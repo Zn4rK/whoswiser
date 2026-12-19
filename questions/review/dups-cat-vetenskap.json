@@ -1,0 +1,72 @@
+[
+ {
+  "reword": "veta-0075",
+  "because_of": "veta-0074",
+  "note": "Names the positron, which is the answer to the antiparticle question"
+ },
+ {
+  "reword": "veta-0108",
+  "because_of": "veta-0107",
+  "note": "Names plasma, which is the answer to the most-common-state question"
+ },
+ {
+  "reword": "veta-0008",
+  "because_of": "veta-0007",
+  "note": "Names the lever (Hävstången), the answer to the Archimedes quote question"
+ },
+ {
+  "reword": "veta-0250",
+  "because_of": "veta-0189",
+  "note": "Uses the word eko, the answer to the echo-definition question"
+ },
+ {
+  "reword": "vetb-0154",
+  "because_of": "vet-0095",
+  "note": "Says diamond and graphite are of carbon, giving away that diamond is Kol"
+ },
+ {
+  "reword": "vetb-0119",
+  "because_of": "vetb-0208",
+  "note": "Mentions spelteorin, the answer to the prisoner's dilemma question"
+ },
+ {
+  "reword": "vetb-0252",
+  "because_of": "vetb-0261",
+  "note": "Says 'en lösning bildas', giving away the answer Lösning"
+ },
+ {
+  "reword": "veta-0154",
+  "because_of": "veta-0033",
+  "note": "Names entropi, the answer to the quantity-S question"
+ },
+ {
+  "reword": "vetb-0183",
+  "because_of": "vetb-0255",
+  "note": "Contains the word geometri, the answer to the branch-of-mathematics question"
+ },
+ {
+  "reword": "veta-0022",
+  "because_of": "veta-0237",
+  "note": "Asks for the density symbol, naming densitet which is the answer to mass/volume"
+ },
+ {
+  "reword": "veta-0216",
+  "because_of": "vet-0033",
+  "note": "Names the unit ohm, the answer to the resistance-unit question"
+ },
+ {
+  "reword": "vetb-0199",
+  "because_of": "vet-0046",
+  "note": "Names holmium, the answer to the element-named-after-Stockholm question"
+ },
+ {
+  "reword": "vetb-0141",
+  "because_of": "vet-0057",
+  "note": "States year 1901, the answer to the first-Nobel-year question"
+ },
+ {
+  "reword": "vet-0102",
+  "because_of": "vet-0057",
+  "note": "States year 1901, the answer to the first-Nobel-year question"
+ }
+]

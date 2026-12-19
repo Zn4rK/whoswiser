@@ -1,0 +1,250 @@
+tekb-0001 [Datorhistoria] Vilken tysk ingenjör byggde 1941 den programmerbara datorn Z3 i Berlin? | 0) Heinz Nixdorf / 1) Konrad Zuse / 2) Hermann Hollerith / 3) Werner von Siemens
+tekb-0002 [Kodknäckarna] Vid vilken brittisk anläggning byggdes kodknäckardatorn Colossus 1943? | 0) Porton Down / 1) Harwell / 2) Bletchley Park / 3) Jodrell Bank
+tekb-0003 [Tänkande maskiner] Vem utformade 1950 ett berömt test för att avgöra om en maskin kan anses tänka? | 0) Alan Turing / 1) Claude Shannon / 2) John von Neumann / 3) Norbert Wiener
+tekb-0004 [Kretsar] Vem tillverkade den första integrerade kretsen 1958 och fick Nobelpriset i fysik för det år 2000? | 0) Gordon Moore / 1) Robert Noyce / 2) Jack Kilby / 3) William Shockley
+tekb-0005 [Mikrochip] Vilket företag lanserade 1971 världens första mikroprocessor? | 0) Intel / 1) Texas Instruments / 2) Motorola / 3) IBM
+tekb-0006 [Mikrochip] Vilken sorts apparat skulle Intels första mikroprocessor 4004 sitta i från början? | 0) Digitalur / 1) Tv-spel / 2) Miniräknare / 3) Kassaregister
+tekb-0007 [Hemdatorer] Vilken hemdator från 1982 räknas som den mest sålda datormodellen genom tiderna? | 0) ZX Spectrum / 1) Commodore 64 / 2) Apple II / 3) Amiga 500
+tekb-0008 [Namnets ursprung] Vad har Apples dator Macintosh fått sitt namn efter? | 0) En regnrock / 1) En äppelsort / 2) En skotsk klan / 3) En av grundarna
+tekb-0009 [Persondatorn] Vilket år presenterade IBM sin första persondator, IBM PC? | 0) 1984 / 1) 1981 / 2) 1975 / 3) 1977
+tekb-0010 [Kalkylark] Till vilken dator släpptes VisiCalc, världens första kalkylprogram, 1979? | 0) Apple II / 1) Amiga 500 / 2) Macintosh / 3) Commodore 64
+tekb-0011 [Mikrodatorer] Vilken byggsatsdator från 1974 brukar räknas som världens första mikrodator? | 0) Altair 8800 / 1) Apple I / 2) Sinclair ZX80 / 3) Commodore PET
+tekb-0012 [Djävulskt pris] Vilket pris i dollar hade Apples första dator, Apple I, när den såldes 1976? | 0) 499,50 / 1) 1 000,00 / 2) 999,99 / 3) 666,66
+tekb-0013 [Hålkort] Vilken amerikansk ingenjör konstruerade på 1800-talet hålkortsmaskiner för databehandling? | 0) Thomas J. Watson / 1) Herman Hollerith / 2) Vannevar Bush / 3) Charles Babbage
+tekb-0014 [Babbages maskin] Vilket år byggdes en fungerande differensmaskin efter Charles Babbages ritningar? | 0) 1871 / 1) 1991 / 2) 1965 / 3) 1946
+tekb-0015 [Nätets fäder] Vem räknas tillsammans med Bob Kahn som en av internets skapare? | 0) Ray Tomlinson / 1) Marc Andreessen / 2) Vint Cerf / 3) Tim Berners-Lee
+tekb-0016 [På nätet] Vilket system översätter domännamn som example.com till IP-adresser? | 0) DNS / 1) HTTP / 2) FTP / 3) SMTP
+tekb-0017 [Webbens barndom] Vilket år blev världens första webbplats tillgänglig för allmänheten? | 0) 1993 / 1) 1995 / 2) 1991 / 3) 1989
+tekb-0018 [Webbläsare] Vilken webbläsare från 1993 blev den första att få ett brett genomslag? | 0) Opera / 1) Mosaic / 2) Netscape Navigator / 3) Internet Explorer
+tekb-0019 [Webbläsare] Vad hette webbläsaren Firefox när den först släpptes 2002? | 0) Phoenix / 1) Navigator / 2) Thunderbird / 3) Seamonkey
+tekb-0020 [Webbläsare] Vilket år släppte Google den första versionen av webbläsaren Chrome? | 0) 2008 / 1) 2001 / 2) 2011 / 3) 2004
+tekb-0021 [Nordisk webb] I vilket land utvecklades webbläsaren Opera? | 0) Danmark / 1) Sverige / 2) Finland / 3) Norge
+tekb-0022 [Små bilder] I vilket land lanserades emojier för mobiltelefoner 1999? | 0) Finland / 1) Japan / 2) Sydkorea / 3) USA
+tekb-0023 [Glada gubbar] Vem föreslog 1982 i ett meddelande att använda emotikoner som :-) på nätet? | 0) Shigetaka Kurita / 1) Scott Fahlman / 2) Tim Berners-Lee / 3) Ray Tomlinson
+tekb-0024 [Snabbt på nätet] Vem skapade 1995 den allra första wikin? | 0) Ward Cunningham / 1) Larry Sanger / 2) Tim Berners-Lee / 3) Jimmy Wales
+tekb-0025 [Sociala medier] På vilken tjänst fick hashtaggar sitt stora genomslag efter att de infördes 2007? | 0) Instagram / 1) Twitter / 2) Myspace / 3) Facebook
+tekb-0026 [Nätverk] Vilket företag konstruerade ursprungligen nätverkstekniken Ethernet på 1970-talet? | 0) Xerox / 1) Cisco / 2) Intel / 3) IBM
+tekb-0027 [Adresser på nätet] Hur många bitar består en IPv4-adress av? | 0) 16 / 1) 64 / 2) 128 / 3) 32
+tekb-0028 [Smulor i datorn] Vad kallas de små datapaket som webbplatser sparar i besökarens webbläsare? | 0) Kakor / 1) Bokmärken / 2) Flikar / 3) Plugins
+tekb-0029 [Är du en robot?] Vid vilket universitet myntades ordet captcha år 2000? | 0) Carnegie Mellon University / 1) Stanford University / 2) MIT / 3) Harvard University
+tekb-0030 [Tidig kod] Vilket företag utvecklade programspråket Fortran på 1950-talet? | 0) Hewlett-Packard / 1) Bell Labs / 2) IBM / 3) Xerox
+tekb-0031 [Tidig kod] Vad står B:et för i det gamla programspråket COBOL? | 0) Boolean / 1) Basic / 2) Business / 3) Binary
+tekb-0032 [Kodens pionjärer] Vem skapade det funktionella programspråket Lisp 1958? | 0) John McCarthy / 1) John Backus / 2) Marvin Minsky / 3) Dennis Ritchie
+tekb-0033 [Kodens pionjärer] Vem utvecklade programspråket C vid Bell Labs kring 1970? | 0) James Gosling / 1) Bjarne Stroustrup / 2) Dennis Ritchie / 3) Niklaus Wirth
+tekb-0034 [Datorns klocka] Från vilken tidpunkt räknas sekunderna i så kallad Unixtid? | 0) 1 januari 1980 / 1) 1 januari 2000 / 2) 1 januari 1900 / 3) 1 januari 1970
+tekb-0035 [Danska koder] Vilken dansk datavetare utvecklade programspråket C++? | 0) Bjarne Stroustrup / 1) Anders Hejlsberg / 2) Rasmus Lerdorf / 3) Peter Naur
+tekb-0036 [Programspråk] I vilket land togs det objektorienterade programspråket Simula fram på 1960-talet? | 0) Nederländerna / 1) Danmark / 2) Norge / 3) Sverige
+tekb-0037 [Kaffe och kod] Vad hette programspråket Java innan det bytte till sitt slutliga namn? | 0) Maple / 1) Oak / 2) Espresso / 3) Pine
+tekb-0038 [Kaffe och kod] Vilket företag presenterade programspråket Java 1995? | 0) Sun Microsystems / 1) Oracle / 2) Microsoft / 3) IBM
+tekb-0039 [Webbens språk] Vad stod PHP för när Rasmus Lerdorf skapade språket 1994? | 0) Hypertext Preprocessor / 1) Personal Home Page / 2) Programmed Hypertext Pages / 3) Public HTML Pages
+tekb-0040 [Svensk kod] Vilket svenskt telebolag utvecklade programspråket Erlang? | 0) Saab / 1) Tele2 / 2) Telia / 3) Ericsson
+tekb-0041 [Kodens pionjärer] Vilken schweizisk datavetare skapade programspråket Pascal 1970? | 0) Edsger Dijkstra / 1) Niklaus Wirth / 2) John Backus / 3) Peter Naur
+tekb-0042 [Tidig kod] Vilka var programspråket BASIC från 1964 främst tänkt för? | 0) Militären / 1) Rymdforskare / 2) Banker / 3) Nybörjare
+tekb-0043 [Moderna språk] Vilket företag utvecklade programspråket Go? | 0) Google / 1) Microsoft / 2) Apple / 3) Mozilla
+tekb-0044 [Appar i koden] Vilket företag lanserade programspråket Swift år 2014? | 0) Samsung / 1) Apple / 2) Google / 3) Microsoft
+tekb-0045 [Moderna språk] I vilket land utvecklade Yukihiro Matsumoto programspråket Ruby? | 0) Taiwan / 1) Japan / 2) Sydkorea / 3) Kanada
+tekb-0046 [Namn i koden] Efter vilken person är programspråket Ada uppkallat? | 0) Emmy Noether / 1) Hedy Lamarr / 2) Grace Hopper / 3) Ada Lovelace
+tekb-0047 [Danska koder] Vilken dansk programmerare skapade Turbo Pascal och ledde utvecklingen av C#? | 0) Anders Hejlsberg / 1) Peter Naur / 2) Bjarne Stroustrup / 3) David Heinemeier Hansson
+tekb-0048 [Moderna språk] Vilket företag står bakom programspråket TypeScript från 2012? | 0) Oracle / 1) Google / 2) Microsoft / 3) Meta
+tekb-0049 [Webbens språk] Vad hette Javascript allra först när Brendan Eich utvecklade språket? | 0) Oak / 1) Espresso / 2) Latte / 3) Mocha
+tekb-0050 [Hej världen] Vem använde frasen hello world i en programmeringstext för första gången 1972? | 0) Brian Kernighan / 1) Ken Thompson / 2) Dennis Ritchie / 3) Donald Knuth
+tekb-0051 [Operativsystem] Vilket äldre operativsystem drev namnet Unix med? | 0) Multics / 1) OS/360 / 2) CP/M / 3) VMS
+tekb-0052 [Fri programvara] Vad står den rekursiva förkortningen GNU för? | 0) GNU's New Userland / 1) Global Network Unix / 2) General Network Utilities / 3) GNU's Not Unix
+tekb-0053 [Operativsystem] Vad hette operativsystemet som Microsoft köpte och gjorde om till MS-DOS? | 0) CP/M / 1) Xenix / 2) OS/2 / 3) QDOS
+tekb-0054 [Startljudet] Vilken musiker skapade ljudet som spelades när Windows 95 startade? | 0) Jean-Michel Jarre / 1) Mike Oldfield / 2) Brian Eno / 3) Vangelis
+tekb-0055 [I mobilen] Vilket företag köpte 2005 upp Android Inc., som utvecklade mobiloperativsystemet Android? | 0) Nokia / 1) Microsoft / 2) Samsung / 3) Google
+tekb-0056 [Nödsignaler] Vilken äldre nödsignal ersattes av SOS år 1908? | 0) XXX / 1) MAYDAY / 2) QRT / 3) CQD
+tekb-0057 [Mobilens barndom] Vilket mobiltelefonsystem, gemensamt för de nordiska länderna, invigdes 1981? | 0) UMTS / 1) GSM / 2) DECT / 3) NMT
+tekb-0058 [Textmeddelanden] I vilket land skickades världens första sms år 1992? | 0) USA / 1) Sverige / 2) England / 3) Finland
+tekb-0059 [Under Atlanten] Mellan vilka två platser lades den första varaktiga transatlantiska telegrafkabeln 1866? | 0) Irland och Newfoundland / 1) Cornwall och New York / 2) Island och Grönland / 3) Bretagne och Boston
+tekb-0060 [Hitta rätt] Vilket lands försvarsdepartement utvecklade satellitnavigeringssystemet GPS? | 0) Frankrike / 1) Storbritannien / 2) Sovjetunionen / 3) USA
+tekb-0061 [Hitta rätt] Vilket land startade satellitnavigeringssystemet Glonass, med en första uppskjutning 1982? | 0) Japan / 1) Sovjetunionen / 2) Frankrike / 3) Kina
+tekb-0062 [Ljus i glas] För vilken teknik fick Charles Kao Nobelpriset i fysik 2009? | 0) Optiska fibrer / 1) Integrerade kretsar / 2) Blå lysdioder / 3) Bildsensorn CCD
+tekb-0063 [Telefonens fader?] Vilken italiensk-amerikansk uppfinnare konstruerade en telefon redan omkring 1849? | 0) Guglielmo Marconi / 1) Alessandro Volta / 2) Antonio Meucci / 3) Elisha Gray
+tekb-0064 [Telefonistorna] I vilket område automatiserades Sveriges sista manuella telefonstation 1972? | 0) Arjeplog / 1) Kiruna / 2) Älvdalen / 3) Gotska Sandön
+tekb-0065 [Första mobilsamtalet] Vem ringde ingenjören Sture Lauhrén i det första svenska mobilsamtalet 1950? | 0) Statsministern / 1) Kungen / 2) Sin fru / 3) Fröken Ur
+tekb-0066 [Ekon i luften] Vilken skotsk fysiker lade 1935 grunden till den moderna radartekniken? | 0) James Clerk Maxwell / 1) John Logie Baird / 2) Alexander Graham Bell / 3) Robert Watson-Watt
+tekb-0067 [Ekon i luften] Vad kallades radar i Sverige när tekniken kom hit på 1940-talet? | 0) Radioöga / 1) Ljudsikt / 2) Ekoradio / 3) Vågspegel
+tekb-0068 [Stjärna och uppfinnare] Vilken Hollywoodstjärna fick 1942 patent på ett system för automatiskt frekvensbyte? | 0) Hedy Lamarr / 1) Greta Garbo / 2) Ingrid Bergman / 3) Marlene Dietrich
+tekb-0069 [Svensk telegraf] Mellan vilka städer byggdes Sveriges första elektriska telegraflinje 1853? | 0) Stockholm och Västerås / 1) Göteborg och Malmö / 2) Stockholm och Uppsala / 3) Stockholm och Göteborg
+tekb-0070 [Svensk telegraf] Vad sändes i det första meddelandet med Edelcrantz optiska telegraf 1794? | 0) En krigsförklaring / 1) En väderrapport / 2) Ett bröllopstal / 3) En födelsedagshälsning till kungen
+tekb-0071 [Satelliter] Vad hette världens första aktiva kommunikationssatellit, uppskjuten 1962? | 0) Sputnik / 1) Telstar / 2) Echo / 3) Intelsat
+tekb-0072 [Snabbare mobilnät] I vilka två städer öppnade Telia Sonera världens första kommersiella 4G-nät 2009? | 0) Köpenhamn och Malmö / 1) Helsingfors och Tallinn / 2) Stockholm och Göteborg / 3) Oslo och Stockholm
+tekb-0073 [Snabbare mobilnät] Vilket år togs de första 5G-näten i kommersiell drift? | 0) 2012 / 1) 2015 / 2) 2019 / 3) 2022
+tekb-0074 [Kärnkraftsolyckor] Vilket år inträffade reaktorolyckan i Tjernobyl? | 0) 1983 / 1) 1991 / 2) 1986 / 3) 1979
+tekb-0075 [Kärnkraftsolyckor] Nära vilken stad ligger Tjernobyls kärnkraftverk i Ukraina? | 0) Kiev / 1) Prypjat / 2) Minsk / 3) Charkiv
+tekb-0076 [Kärnkraftsolyckor] Vilken naturkatastrof utlöste kärnkraftsolyckan i Fukushima 2011? | 0) En tyfon / 1) En jordbävning / 2) Ett jordskred / 3) Ett vulkanutbrott
+tekb-0077 [Kärnkraftsolyckor] I vilken amerikansk delstat ligger kärnkraftverket Three Mile Island, som drabbades av ett haveri 1979? | 0) Pennsylvania / 1) New York / 2) Ohio / 3) Kalifornien
+tekb-0078 [Svensk kärnkraft] Vilket kärnkraftverk vid Öresund hade sina två reaktorer i drift fram till 1999 och 2005? | 0) Forsmark / 1) Ringhals / 2) Oskarshamn / 3) Barsebäck
+tekb-0079 [Svensk kärnkraft] Nära vilken stad ligger kärnkraftverket Ringhals? | 0) Halmstad / 1) Kungsbacka / 2) Falkenberg / 3) Varberg
+tekb-0080 [Svensk kärnkraft] I vilket landskap ligger Forsmarks kärnkraftverk? | 0) Gästrikland / 1) Uppland / 2) Södermanland / 3) Västmanland
+tekb-0081 [Folkomröstningen] Vad kallades de tre alternativen i den svenska folkomröstningen om kärnkraft 1980? | 0) Linje 1, 2 och 3 / 1) Förslag A, B och C / 2) Plan 1, 2 och 3 / 3) Ja, Nej och Avvakta
+tekb-0082 [Stora dammar] Vid vilken flod ligger De tre ravinernas damm i Kina? | 0) Pärlfloden / 1) Yangtze / 2) Mekong / 3) Gula floden
+tekb-0083 [Stora dammar] Vilken flod dämmer Hooverdammen upp? | 0) Columbiafloden / 1) Rio Grande / 2) Coloradofloden / 3) Mississippifloden
+tekb-0084 [Vattenkraft] Vilket fornminne fick flyttas när Assuandammen skapade Nassersjön? | 0) Karnak / 1) Abu Simbel / 2) Pyramiderna i Giza / 3) Konungarnas dal
+tekb-0085 [Vattenkraft] Vilka två länder delar på vattenkraftverket Itaipu? | 0) Brasilien och Uruguay / 1) Argentina och Brasilien / 2) Brasilien och Paraguay / 3) Argentina och Paraguay
+tekb-0086 [Svensk vattenkraft] I vilken stad ligger Olidans kraftverk, svenska statens första vattenkraftprojekt? | 0) Porjus / 1) Motala / 2) Älvkarleby / 3) Trollhättan
+tekb-0087 [Kraftledningar] Vilken spänning hade Harsprångslinjen från 1952, den första kraftledningen i världen av sitt slag? | 0) 400 kV / 1) 765 kV / 2) 220 kV / 3) 130 kV
+tekb-0088 [Solkraft] Var användes solceller först, när tekniken ännu var mycket dyr? | 0) I miniräknare / 1) På segelbåtar / 2) I rymden / 3) I fyrar
+tekb-0089 [Likström till Gotland] Till vilken ö drogs 1954 världens första kommersiella kraftöverföring med högspänd likström? | 0) Bornholm / 1) Öland / 2) Åland / 3) Gotland
+tekb-0090 [Fusion] I vilket land byggs den internationella fusionsreaktorn Iter? | 0) Schweiz / 1) Japan / 2) Frankrike / 3) Tyskland
+tekb-0091 [Fusion] I vilket land uppfanns fusionsmaskinen tokamak på 1950-talet? | 0) Storbritannien / 1) USA / 2) Frankrike / 3) Sovjetunionen
+tekb-0092 [Jordens värme] I vilket land testades världens första geotermiska generator 1904? | 0) USA / 1) Nya Zeeland / 2) Island / 3) Italien
+tekb-0093 [Strömmens pionjärer] Vem konstruerade den första växelströmsmotorn 1882? | 0) Nikola Tesla / 1) Thomas Edison / 2) George Westinghouse / 3) Michael Faraday
+tekb-0094 [Strömmens pionjärer] Var invigdes 1893 världens första kommersiella kraftöverföring med växelström? | 0) Älvkarleby / 1) Motala / 2) Hällsjön / 3) Porjus
+tekb-0095 [Bränsleceller] Vilken engelsman konstruerade den första fungerande bränslecellen? | 0) Michael Faraday / 1) James Joule / 2) Humphry Davy / 3) William Robert Grove
+tekb-0096 [Kända broar] Vilket år invigdes Golden Gate-bron i San Francisco? | 0) 1927 / 1) 1958 / 2) 1949 / 3) 1937
+tekb-0097 [Kända broar] Över vilken flod går Brooklyn Bridge i New York? | 0) Harlem River / 1) Hudson River / 2) Potomac / 3) East River
+tekb-0098 [Hängbroar] I vilket land ligger Akashi Kaikyō-bron, som var världens längsta hängbro när den öppnade 1998? | 0) Taiwan / 1) Sydkorea / 2) Kina / 3) Japan
+tekb-0099 [Hängbroar] I vilket land öppnade 2022 den hängbro som blev längre än Akashi Kaikyō-bron? | 0) Kina / 1) Turkiet / 2) Italien / 3) Grekland
+tekb-0100 [Kända broar] I vilket land ligger den röda järnvägsbron Forth Bridge från 1890? | 0) Skottland / 1) Wales / 2) Irland / 3) England
+tekb-0101 [Kända broar] Vad kallas Sydney Harbour Bridge lokalt på grund av sin bågform? | 0) Harpan / 1) Regnbågen / 2) Galgen / 3) Bumerangen
+tekb-0102 [Svenska broar] Vilken europaväg går över Högakustenbron? | 0) E20 / 1) E14 / 2) E6 / 3) E4
+tekb-0103 [Danska broar] Vilka två öar förbinds av Stora Bältbron? | 0) Fyn och Jylland / 1) Fyn och Själland / 2) Själland och Amager / 3) Själland och Lolland
+tekb-0104 [Broraset] Vilken bro rasade 1980 efter att ha påseglats av fartyget Star Clipper? | 0) Ölandsbron / 1) Almöbron / 2) Sundsvallsbron / 3) Älvsborgsbron
+tekb-0105 [Långa broar] Vilken bro i Portugal blev 1998 Europas längsta och tog över titeln från Ölandsbron? | 0) 25 april-bron / 1) Dom Luís I-bron / 2) Vasco da Gama-bron / 3) Arrábida-bron
+tekb-0106 [London] Vilken typ av bro är Tower Bridge i London? | 0) Bågbro / 1) Pontonbro / 2) Svängbro / 3) Klaffbro
+tekb-0107 [Broraset] Vilket smeknamn fick Tacoma Narrows-bron innan den rasade 1940? | 0) Swinging Sally / 1) Galloping Gertie / 2) Dancing Dolly / 3) Rolling Rosie
+tekb-0108 [Genom Alperna] I vilket land invigdes 2016 Gotthardbastunneln, världens längsta järnvägstunnel? | 0) Frankrike / 1) Österrike / 2) Italien / 3) Schweiz
+tekb-0109 [Under kanalen] Vid vilken engelsk stad mynnar Kanaltunneln på den brittiska sidan? | 0) Folkestone / 1) Brighton / 2) Dover / 3) Southampton
+tekb-0110 [Under havet] Vilka två japanska öar förbinds av Seikantunneln? | 0) Honshu och Shikoku / 1) Kyushu och Okinawa / 2) Honshu och Kyushu / 3) Honshu och Hokkaido
+tekb-0111 [Norska tunnlar] I vilket land ligger Lærdalstunneln, den 24,5 kilometer långa vägtunneln från år 2000? | 0) Island / 1) Österrike / 2) Norge / 3) Schweiz
+tekb-0112 [Svenska tunnlar] Genom vilken ås går den järnvägstunnel som invigdes 2015 efter 23 års bygge? | 0) Hallandsåsen / 1) Söderåsen / 2) Linderödsåsen / 3) Romeleåsen
+tekb-0113 [Under Östersjön] Vilket land erbjöd sig att ensamt finansiera tunneln under Fehmarn Bält? | 0) Tyskland / 1) Nederländerna / 2) Sverige / 3) Danmark
+tekb-0114 [Partikeljakt] Ungefär hur lång är tunneln där protonerna accelereras i Cerns Large Hadron Collider? | 0) 27 kilometer / 1) 57 kilometer / 2) 270 kilometer / 3) 2,7 kilometer
+tekb-0115 [Mot havet] Vilket land byggde det enorma översvämningsskyddet Deltaprojektet efter stormfloden 1953? | 0) Danmark / 1) Tyskland / 2) Nederländerna / 3) Belgien
+tekb-0116 [Kiseldalen] Vilket grundämne har gett Silicon Valley i Kalifornien dess namn? | 0) Germanium / 1) Litium / 2) Kisel / 3) Koppar
+tekb-0117 [På tangentbordet] Vad har tangentbordslayouten QWERTY fått sitt namn efter? | 0) Ett skrivmaskinsmärke / 1) En förkortning för snabbskrivning / 2) Uppfinnarens initialer / 3) De första bokstäverna på översta bokstavsraden
+tekb-0118 [Millenniebuggen] Vad står K:et för i Y2K, smeknamnet på millenniebuggen? | 0) Kod / 1) Kalender / 2) Klocka / 3) Kilo
+tekb-0119 [Maskin mot människa] Vilket datorprogram besegrade 2016 Go-spelaren Lee Se-dol med 4–1? | 0) Watson / 1) Alphago / 2) Deep Blue / 3) Stockfish
+tekb-0120 [Prata med en AI] Vilket år lanserades chattroboten ChatGPT? | 0) 2019 / 1) 2024 / 2) 2022 / 3) 2020
+tekb-0121 [Lagring förr] Ungefär hur mycket vägde den första hårddisken, som IBM tog fram på 1950-talet? | 0) 250 kg / 1) 25 kg / 2) 2,5 kg / 3) 2,5 ton
+tekb-0122 [Lagring förr] Hur mycket data rymde en vanlig 3,5-tums HD-diskett? | 0) 144 KB / 1) 14,4 MB / 2) 650 MB / 3) 1,44 MB
+tekb-0123 [Kontakten] Vad står förkortningen USB för? | 0) Universal Storage Box / 1) Universal System Bus / 2) Universal Serial Bus / 3) Unified Serial Bridge
+tekb-0124 [Laserljus] Vilken färg har laserljuset som läser en Blu-ray-skiva? | 0) Grönt / 1) Infrarött / 2) Rött / 3) Violettblått
+tekb-0125 [Datorns minne] Vilket minne kallas datorns korttidsminne och töms när datorn stängs av? | 0) BIOS / 1) Hårddisken / 2) ROM / 3) RAM
+tekb-0126 [Lysdioder] Vilken färg på lysdioder gav Nobelpriset i fysik 2014? | 0) Blå / 1) Röd / 2) Grön / 3) Vit
+tekb-0127 [Fildelning] Vilken fildelningssajt grundades i Sverige 2003? | 0) Limewire / 1) Napster / 2) The Pirate Bay / 3) Grokster
+tekb-0128 [Fildelning] Vad laddade användarna främst ner via fildelningsprogrammet Napster från 1999? | 0) Filmer / 1) Musik / 2) E-böcker / 3) Datorspel
+tekb-0129 [Nätbedrägerier] Vad kallas bedrägeriförsöken där falska mejl ska lura av mottagaren lösenord och kortuppgifter? | 0) Nätfiske / 1) Trojansk häst / 2) Kryptering / 3) Överbelastningsattack
+tekb-0130 [Maskoter] Vilket djur är operativsystemet Linux maskot Tux? | 0) En pingvin / 1) En sköldpadda / 2) En räv / 3) En uggla
+tekb-0131 [Dokument och ljud] Vilket företag utvecklade dokumentformatet PDF, som introducerades 1993? | 0) IBM / 1) Apple / 2) Microsoft / 3) Adobe
+tekb-0132 [Dokument och ljud] I vilket land utvecklades ljudformatet MP3? | 0) Nederländerna / 1) Tyskland / 2) USA / 3) Japan
+tekb-0133 [Svenska datorer] Vilket svenskt företag sålde datorn ABC 80 från 1978? | 0) Luxor / 1) Saab / 2) Facit / 3) Ericsson
+tekb-0134 [Svenska datorer] Vad hette reformen som lät anställda i Sverige hyra en dator skattefritt via arbetsgivaren? | 0) IT-miljarden / 1) Datorlyftet / 2) Hem-PC-reformen / 3) Bredbandsreformen
+tekb-0135 [Finsk kod] I vilken finländsk stad skapades chattsystemet IRC 1988? | 0) Åbo / 1) Uleåborg / 2) Tammerfors / 3) Helsingfors
+tekb-0136 [Finsk kod] I vilket land utvecklade Tatu Ylönen säkerhetsprotokollet SSH 1995? | 0) Finland / 1) Sverige / 2) Norge / 3) Estland
+tekb-0137 [Mobiltelefoner] I vilket land har mobiltelefontillverkaren Nokia sitt ursprung? | 0) Sverige / 1) Finland / 2) Danmark / 3) Japan
+tekb-0138 [Webbens stilar] Vilken norsk webbpionjär introducerade stilmallsspråket CSS 1994 tillsammans med Bert Bos? | 0) Kristen Nygaard / 1) Jon von Tetzchner / 2) Linus Torvalds / 3) Håkon Wium Lie
+tekb-0139 [I reaktorn] Vad kallas klyvningen av atomkärnor som ger energin i ett kärnkraftverk? | 0) Oxidation / 1) Elektrolys / 2) Fission / 3) Fusion
+tekb-0140 [I reaktorn] Vilket grundämne används framför allt som bränsle i kärnkraftverk? | 0) Radium / 1) Polonium / 2) Uran / 3) Litium
+tekb-0141 [Öresundsförbindelsen] Vad heter den konstgjorda ön i Öresund där tunneln och bron i Öresundsförbindelsen möts? | 0) Amager / 1) Saltholm / 2) Pepparholm / 3) Ven
+tekb-0142 [Fri kunskap] Vilka två personer grundade Wikipedia 2001? | 0) Jimmy Wales och Larry Sanger / 1) Larry Sanger och Tim Berners-Lee / 2) Jimmy Wales och Ward Cunningham / 3) Larry Page och Sergey Brin
+tekb-0143 [Skadlig kod] Hur spreds AIDS-trojanen från 1989, det första kända utpressningsprogrammet? | 0) Via disketter / 1) Via webbsidor / 2) Via sms / 3) Via e-post
+tekb-0144 [Surfplattan] Vilket år presenterade Apple den första Ipaden? | 0) 2005 / 1) 2010 / 2) 2007 / 3) 2012
+tekb-0145 [Teoretiska datorer] Vad kallas den teoretiska beräkningsmodell som Alan Turing beskrev 1936? | 0) Differensmaskin / 1) Enigmamaskin / 2) Turingmaskin / 3) Analytisk maskin
+tekb-0146 [Svenska datorer] Vad hette Sveriges första dator, byggd av telefonreläer och klar 1950? | 0) SMIL / 1) BARK / 2) BESK / 3) SARA
+tekb-0147 [Nätets toppdomäner] Vilken organisation sköter driften av Sveriges toppdomän .se? | 0) Post- och telestyrelsen / 1) Internetstiftelsen / 2) Sunet / 3) Telia
+tekb-0148 [Skadlig kod] Vad hette den första internetmasken, som släpptes lös 1988? | 0) Stuxnet / 1) Morrismasken / 2) Conficker / 3) ILOVEYOU
+tekb-0149 [Skadlig kod] Vilket datorvirus med en falsk kärleksförklaring spreds våren 2000? | 0) ILOVEYOU / 1) WannaCry / 2) Melissa / 3) Conficker
+tekb-0150 [Skadlig kod] Vilka maskiner i Natanz fick kortare livslängd av datormasken Stuxnet? | 0) Robotar / 1) Centrifuger / 2) Turbiner / 3) Pumpar
+tekb-0151 [Skadlig kod] Vilket år slog utpressningsprogrammet WannaCry till mot datorer i 150 länder? | 0) 2013 / 1) 2010 / 2) 2017 / 3) 2020
+tekb-0152 [Telefonens fader] Vilket yrke hade Alexander Graham Bell vid sidan av sina uppfinningar? | 0) Urmakare / 1) Läkare / 2) Präst / 3) Dövlärare
+tekb-0153 [Rör och transistorer] I vilken utrustning används elektronrör fortfarande i konkurrens med halvledare? | 0) Solceller / 1) Gitarrförstärkare / 2) Mobiltelefoner / 3) Miniräknare
+tekb-0154 [Komponenter] Vad betyder förleden di i ordet diod? | 0) Ljus / 1) Två / 2) Genom / 3) Ström
+tekb-0155 [Bygg själv] I vilket land startade projektet med mikrokontrollerkortet Arduino 2005? | 0) Italien / 1) Finland / 2) Storbritannien / 3) Tyskland
+tekb-0156 [Musik i fickan] Vilket år introducerades Sonys första Walkman i Japan? | 0) 1988 / 1) 1972 / 2) 1979 / 3) 1984
+tekb-0157 [Svensk kärnkraft] Vad hette Sveriges första kärnkraftverk som levererade energi till konsumenter? | 0) Oskarshamn / 1) Marviken / 2) Barsebäck / 3) Ågestaverket
+tekb-0158 [Mellan två världsdelar] Under vilket sund går järnvägstunneln Marmaray i Istanbul? | 0) Dardanellerna / 1) Gibraltarsundet / 2) Kertjsundet / 3) Bosporen
+tekb-0159 [Under floden] Under vilken flod byggdes världens första undervattenstunnel på 1800-talet? | 0) Hudson / 1) Seine / 2) Rhen / 3) Themsen
+tekb-0160 [Radiovågor] Vad uppfann den amerikanske elektroingenjören Edwin Armstrong? | 0) FM-radion / 1) Radarn / 2) Transistorn / 3) Telefaxen
+tekb-0161 [Radiovågor] Vilket instrument spelades i den första radiosändningen med röst och musik, julafton 1906? | 0) Trumpet / 1) Piano / 2) Orgel / 3) Fiol
+tekb-0162 [Under Stockholm] Vilket år började tågen gå i Citybanan, pendeltågstunneln under Stockholm? | 0) 2020 / 1) 2014 / 2) 2011 / 3) 2017
+tekb-0163 [Dammbyggen] Efter vilken amerikansk president är Hooverdammen uppkallad? | 0) Franklin D. Roosevelt / 1) Herbert Hoover / 2) Calvin Coolidge / 3) Harry S. Truman
+tekb-0164 [Inuti datorn] Vad står förkortningen CPU för i en dator? | 0) Central processing unit / 1) Core processing upload / 2) Computer power unit / 3) Central program utility
+tekb-0165 [Trådlöst] Vad är Wi-Fi? | 0) Ett mobilnät för samtal / 1) En typ av nätverkskabel / 2) En teknik för trådlösa nätverk / 3) Ett krypteringsprogram
+tekb-0166 [I molnet] Vad kallas IT-tjänster och lagring som sköts över internet i stället för på den egna datorn? | 0) Routern / 1) Molnet / 2) Brandväggen / 3) Hårddisken
+tekb-0167 [Bildpunkter] Vilka två engelska ord har bildat ordet pixel? | 0) Pigment level / 1) Pictorial cell / 2) Picture element / 3) Pixie element
+tekb-0168 [Jordens värme] Vad kallas energin som finns lagrad i jordskorpan och kan användas till värme och el? | 0) Kinetisk energi / 1) Geotermisk energi / 2) Bioenergi / 3) Fossil energi
+tekb-0169 [Romersk ingenjörskonst] Vad kallas en vattenledning som leds över dalar på bågar, som romarna byggde? | 0) Cistern / 1) Viadukt / 2) Sluss / 3) Akvedukt
+tekb-0170 [Betala med mobilen] Vad kopplas bankkontots nummer ihop med i den svenska betaltjänsten Swish? | 0) Mobilnumret / 1) E-postadressen / 2) Personnumret / 3) Kortnumret
+tekb-0171 [Logga in] Vad heter det svenska e-legitimationssystem som ägs av flera banker? | 0) BankID / 1) Swish / 2) Autogiro / 3) Klarna
+tekb-0172 [Logga in] Vad kallas inloggning som kräver flera slags bevis, till exempel lösenord plus en kod i mobilen? | 0) Brandvägg / 1) Lösenordshashning / 2) Multifaktorautentisering / 3) Kryptering
+tekb-0173 [Lurendrejare] Vad kallas ett datorprogram som utger sig för att vara nyttigt men gör något helt annat? | 0) Brandvägg / 1) Webbkaka / 2) Mask / 3) Trojansk häst
+tekb-0174 [Digital gisslan] Vad kallas skadlig kod som krypterar filer och kräver en lösensumma? | 0) Adware / 1) Ransomware / 2) Freeware / 3) Spyware
+tekb-0175 [I mobilen] Vad kallas det lilla kort som sätts i en mobiltelefon för att koppla upp den mot mobilnätet? | 0) SIM-kort / 1) Nätverkskort / 2) Grafikkort / 3) Minneskort
+tekb-0176 [Över Atlanten] Vilket år tog man på Newfoundland emot Marconis första radiosignaler över Atlanten? | 0) 1920 / 1) 1912 / 2) 1901 / 3) 1895
+tekb-0177 [Digitala pengar] Vad kallas digitala valutor som Bitcoin, som saknar en central utgivare? | 0) Kryptovalutor / 1) Fiatvalutor / 2) Växelvalutor / 3) Reservvalutor
+tekb-0178 [Räknemaskiner] Vilken fransk tänkare byggde pascalinen, den första räknemaskinen som såldes? | 0) Voltaire / 1) René Descartes / 2) Blaise Pascal / 3) Pierre de Fermat
+tekb-0179 [Maskin mot människa] I vilket frågesportprogram besegrade IBM:s datorsystem Watson tidigare mästare 2011? | 0) University Challenge / 1) Who Wants to Be a Millionaire? / 2) Mastermind / 3) Jeopardy!
+tekb-0180 [Universitetsnätet] Vad heter datornätverket som kopplar samman Sveriges universitet och högskolor? | 0) Eduroam / 1) Sunet / 2) Telenät / 3) Arpanet
+tekb-0181 [Blippa] Vad kallas standarden för kontaktlöst utbyte av data över mycket korta avstånd, som vid blippbetalning? | 0) DAB / 1) ADSL / 2) NFC / 3) GPS
+tekb-0182 [Brotyper] Vilken typ av bro är Golden Gate-bron? | 0) Klaffbro / 1) Hängbro / 2) Bågbro / 3) Fackverksbro
+tekb-0183 [Rör och transistorer] Vilken komponent ersatte elektronröret i de flesta apparater vid mitten av 1900-talet? | 0) Kondensatorn / 1) Transistorn / 2) Glödlampan / 3) Reläet
+tekb-0184 [Ebb och flod] Vad kallas ett kraftverk som utnyttjar havets ebb och flod? | 0) Kraftvärmeverk / 1) Vågkraftverk / 2) Pumpkraftverk / 3) Tidvattenkraftverk
+tekb-0185 [Förkortningar] Vad står förkortningen IT för? | 0) Industriteknik / 1) Internetteknik / 2) Intelligent teknik / 3) Informationsteknik
+tekb-0186 [Förkortningar] Vad står VR för, som i VR-glasögon? | 0) Virtual reality / 1) Visual recording / 2) Video realism / 3) Variable resolution
+tekb-0187 [På nätet] Vilka två engelska ord har bildat ordet blogg? | 0) Web och blog / 1) Web och log / 2) Blob och log / 3) Book och log
+tekb-0188 [Stora tal] Vilket tal står prefixet tera för, som i terabyte? | 0) En biljon / 1) En triljon / 2) En miljard / 3) En miljon
+tekb-0189 [Grön energi] Vad kallas förnybara bränslen som framställs av biomassa? | 0) Kärnbränslen / 1) Biobränslen / 2) Fossila bränslen / 3) Syntetbränslen
+tekb-0190 [Vattenkraft] Vad kallas maskinen som drivs av strömmande vatten och genererar el i ett vattenkraftverk? | 0) Vattenturbin / 1) Ackumulator / 2) Kompressor / 3) Transformator
+tekb-0191 [Elnätet] Vilket statligt affärsverk förvaltar Sveriges stamnät för el? | 0) Svenska kraftnät / 1) Elsäkerhetsverket / 2) Vattenfall / 3) Energimyndigheten
+tekb-0192 [Stockholms broar] Över vilken ö passerar Västerbron mellan Södermalm och Kungsholmen? | 0) Reimersholme / 1) Lilla Essingen / 2) Skeppsholmen / 3) Långholmen
+tekb-0193 [Svensk vattenkraft] I vilken älv ligger vattenkraftverket Harsprånget? | 0) Indalsälven / 1) Luleälven / 2) Ångermanälven / 3) Umeälven
+tekb-0194 [Film och musik på nätet] Vad kallas det när ljud och video spelas upp samtidigt som filerna överförs över internet? | 0) Synkronisering / 1) Nedladdning / 2) Strömning / 3) Komprimering
+tekb-0195 [Skivor] Vad står förkortningen dvd för? | 0) Digital vision display / 1) Digital versatile disc / 2) Data video drive / 3) Dual volume disc
+tekb-0196 [Nätverk] Vad kallas ett privat datornätverk inom ett företag som är skyddat från omvärlden? | 0) Internet / 1) Arpanet / 2) Darknet / 3) Intranät
+tekb-0197 [Adresser på nätet] Vad står IP för i IP-adress? | 0) Information Path / 1) Internet Protocol / 2) Internal Port / 3) Internet Provider
+tekb-0198 [Post på nätet] Vad står e:et för i ordet e-post? | 0) Elektronisk / 1) Enkel / 2) Extern / 3) Express
+tekb-0199 [Gamla mobiler] Vad stod T9 för, tekniken för textinmatning på gamla knappmobiler? | 0) Touch 9 letters / 1) Text on 9 keys / 2) Telephone 9 / 3) Type 9 times
+tekb-0200 [Tjock-tv] Vilken bildskärmsteknik satt i de gamla tjock-tv-apparaterna? | 0) LCD / 1) Katodstrålerör / 2) OLED / 3) Plasmaskärm
+tekb-0201 [Fri programvara] Vad kallas programvara vars källkod vem som helst får läsa, ändra och sprida? | 0) Öppen källkod / 1) Freeware / 2) Shareware / 3) Proprietär programvara
+tekb-0202 [Uppkopplade saker] Vad kallas det när vardagsföremål som hushållsapparater kopplas upp och utbyter data över nätet? | 0) Smarta elnätet / 1) Molnet / 2) Sakernas internet / 3) Intranät
+tekb-0203 [Inuti datorn] Vad kallas datorns flashbaserade lagringsminne som i många datorer har ersatt hårddisken? | 0) Magnetband / 1) Diskett / 2) RAM / 3) SSD
+tekb-0204 [Inuti datorn] Vad kallas processorn på grafikkortet som är specialiserad på grafik? | 0) GPU / 1) PSU / 2) CPU / 3) RAM
+tekb-0205 [Inuti datorn] Vad heter det grundläggande programmet som körs först när en pc startas? | 0) BIOS / 1) Registret / 2) DOS / 3) Linux
+tekb-0206 [Lärande maskiner] Vad kallas området inom AI där datorer tränas med data i stället för att programmeras med regler? | 0) Kryptografi / 1) Maskininlärning / 2) Robotik / 3) Datakomprimering
+tekb-0207 [Lagra energi] Vad kallas vattenkraftverk som lagrar energi genom att pumpa upp vatten till en högre reservoar? | 0) Strömkraftverk / 1) Tidvattenkraftverk / 2) Kraftvärmeverk / 3) Pumpkraftverk
+tekb-0208 [Batterier] Vilket grundämnes joner vandrar mellan elektroderna i de vanliga uppladdningsbara batterierna i mobiler? | 0) Nickel / 1) Natrium / 2) Bly / 3) Litium
+tekb-0209 [På radion] Vad står FM för i FM-radio? | 0) Fasmodulering / 1) Frekvensmodulering / 2) Amplitudmodulering / 3) Fjärrmottagning
+tekb-0210 [Brotyper] Vad kallas en bro där brobanan är fäst direkt i pylonerna med sneda kablar? | 0) Hängbro / 1) Balkbro / 2) Bågbro / 3) Snedkabelbro
+tekb-0211 [Webbläsare] Vilket företag utvecklar webbläsaren Safari? | 0) Mozilla / 1) Apple / 2) Microsoft / 3) Google
+tekb-0212 [Webbläsare] Vilken webbläsare ersatte Internet Explorer som standardwebbläsare i Windows 10? | 0) Google Chrome / 1) Mozilla Firefox / 2) Microsoft Edge / 3) Opera
+tekb-0213 [Skydda datorn] Vad kallas skyddet som ska avvärja dataintrång genom att kontrollera nätverkstrafiken? | 0) Skärmsläckare / 1) Drivrutin / 2) Brandvägg / 3) Webbläsare
+tekb-0214 [Skydda datorn] Vad kallas program som utan lov samlar in information om användaren och skickar den vidare? | 0) Annonsprogram / 1) Brandväggar / 2) Drivrutiner / 3) Spionprogram
+tekb-0215 [Från kod till maskin] Vad kallas programmet som översätter kod skriven i ett programspråk som C till maskinkod? | 0) Texteditor / 1) Emulator / 2) Debugger / 3) Kompilator
+tekb-0216 [Mobilens barndom] Vilken mobilstandard gjorde sms möjligt och införde SIM-kortet? | 0) Bluetooth / 1) NMT / 2) DECT / 3) GSM
+tekb-0217 [Svensk vattenkraft] Vad hette det statliga verket som bildades 1909 och senare blev Vattenfall? | 0) Televerket / 1) Kungliga Vattenfallsstyrelsen / 2) Statens Kraftverk / 3) Kungliga Elverket
+tekb-0218 [Jordens värme] Vilket nordiskt land fick redan 2004 mer än 15 procent av sin el från geotermisk energi? | 0) Danmark / 1) Finland / 2) Norge / 3) Island
+tekb-0219 [Ring ring] Vad ersattes fingerskivan på fasta telefoner alltmer av fram till 1990-talet? | 0) Röststyrning / 1) Knappar / 2) Telefonister / 3) Pekskärmar
+tekb-0220 [Höga broar] I vilket land ligger Millauviadukten, som stod klar 2004 och länge var världens högsta bro? | 0) Schweiz / 1) Spanien / 2) Italien / 3) Frankrike
+tekb-0221 [Långa broar] Ungefär hur lång är Danyang–Kunshan-bron i Kina, världens längsta bro enligt Guinness sedan 2011? | 0) Cirka 520 km / 1) Cirka 16 km / 2) Cirka 55 km / 3) Cirka 165 km
+tekb-0222 [I mobilen] Vilken var den första mobilen för Android, presenterad 2008? | 0) HTC Dream / 1) Nexus One / 2) Samsung Galaxy S / 3) Motorola Droid
+tekb-0223 [På tangentbordet] Vilken tangentbordslayout används i Frankrike, där A och Z har bytt plats med Q och W? | 0) QWERTY / 1) QWERTZ / 2) Dvorak / 3) AZERTY
+tekb-0224 [Ström och spänning] Vilken komponent omvandlar elektrisk energi mellan olika spänningsnivåer genom induktion? | 0) Resistor / 1) Transformator / 2) Kondensator / 3) Diod
+tekb-0225 [Ström och spänning] Vad kallas kopplingen av dioder som omvandlar växelström till likström? | 0) Växelriktare / 1) Likriktare / 2) Transformator / 3) Säkring
+tekb-0226 [El och värme] Vad kallas en anläggning som producerar både elektricitet och fjärrvärme? | 0) Pumpkraftverk / 1) Kraftvärmeverk / 2) Tidvattenkraftverk / 3) Vattenkraftverk
+tekb-0227 [Tunnelbygge] Vad kallas maskinen som borrar en tunnel till full diameter på en gång, på engelska förkortad TBM? | 0) Fullortsborrmaskin / 1) Bergkross / 2) Skärgrävare / 3) Pålkran
+tekb-0228 [Lagring] Vad kallas det lilla flashbaserade lagringsmediet som också kallas minnessticka eller minnespinne? | 0) USB-minne / 1) Diskett / 2) Hårddisk / 3) Cd-skiva
+tekb-0229 [Operativsystem] Vad heter Apples operativsystem för Mac-datorer? | 0) iOS / 1) macOS / 2) Chrome OS / 3) Windows
+tekb-0230 [Peka och svep] Vad kallas en bildskärm som också fungerar som inenhet när man rör vid den? | 0) Plasmaskärm / 1) Pekskärm / 2) Bildrör / 3) Projektor
+tekb-0231 [Ljus i glas] Vad är det som leds genom de optiska fibrerna i en fiberkabel? | 0) Ljudvågor / 1) Ljus / 2) Elektrisk ström / 3) Radiovågor
+tekb-0232 [Samtal över nätet] Vad kallas röstsamtal som skickas i datapaket via internetprotokollet? | 0) Telegrafi / 1) Radiotelefoni / 2) IP-telefoni / 3) Fast telefoni
+tekb-0233 [Kraft ur havet] Vad kallas utvinning av energi ur havets vattenvågor? | 0) Vågkraft / 1) Havsvindkraft / 2) Vattenkraft / 3) Tidvattenkraft
+tekb-0234 [Grön energi] Vad kallas energi från källor som naturligt fylls på, till exempel vind, sol och vatten? | 0) Fossil energi / 1) Förnybar energi / 2) Kärnenergi / 3) Lägesenergi
+tekb-0235 [Kol och olja] Vad kallas bränslen som kol, olja och naturgas, som bildats av forntida växter och djur? | 0) Syntetiska bränslen / 1) Biobränslen / 2) Kärnbränslen / 3) Fossila bränslen
+tekb-0236 [Stora dammar] Vilken flod dämmer Assuandammen i Egypten upp? | 0) Nilen / 1) Niger / 2) Kongofloden / 3) Eufrat
+tekb-0237 [Datorhistoria] Vad hette den amerikanska digitala datorn som Presper Eckert och John Mauchly fick klar 1946? | 0) ENIAC / 1) UNIVAC / 2) Harvard Mark I / 3) Colossus
+tekb-0238 [Skärmar] Vad står O:et för i skärmtekniken OLED? | 0) Organisk / 1) Oxiderad / 2) Optisk / 3) Oval
+tekb-0239 [Brotyper] Vad kallas en bro som leder väg eller järnväg över land, till exempel över en dalgång? | 0) Pontonbro / 1) Viadukt / 2) Klaffbro / 3) Akvedukt
+tekb-0240 [Vägar för fisk] Vad kallas anläggningen som hjälper vandrande fisk som lax förbi dammar vid vattenkraftverk? | 0) Fiskodling / 1) Fisksump / 2) Fiskgaller / 3) Fisktrappa
+tekb-0241 [Kanaler] Vad kallas vattenbassängen som lyfter och sänker båtar mellan olika vattennivåer i en kanal? | 0) Sluss / 1) Damm / 2) Docka / 3) Akvedukt
+tekb-0242 [Nätets toppdomäner] Vilket år registrerades Sveriges landsdomän .se, en av de allra första i världen? | 0) 1995 / 1) 1979 / 2) 1986 / 3) 1991
+tekb-0243 [Svenska broar] Vilket år invigdes Ölandsbron? | 0) 1958 / 1) 1964 / 2) 1981 / 3) 1972
+tekb-0244 [Svenska broar] I vilken stad ligger hängbron Älvsborgsbron från 1966? | 0) Sundsvall / 1) Göteborg / 2) Malmö / 3) Stockholm
+tekb-0245 [Under kanalen] Vilket engelskt smeknamn har Kanaltunneln mellan Storbritannien och Frankrike? | 0) The Channel Pipe / 1) The Chunnel / 2) The Burrow / 3) The Tube
+tekb-0246 [Vattenkraft] Vilket år färdigställdes De tre ravinernas damm i Kina? | 0) 1998 / 1) 2020 / 2) 2005 / 3) 2012
+tekb-0247 [Radions historia] Vad hette Sveriges Radio mellan 1925 och 1957? | 0) Svensk Rundradio / 1) Rikssändaren / 2) Televerkets radio / 3) Radiotjänst
+tekb-0248 [Lagring förr] Vilket företag lanserade disketten kommersiellt 1971? | 0) IBM / 1) Kodak / 2) Apple / 3) Sony
+tekb-0249 [Solel] Vad kallas apparaten som gör om solcellernas likström till elnätets växelström? | 0) Generator / 1) Transformator / 2) Likriktare / 3) Växelriktare
+tekb-0250 [Hitta rätt] Vad heter det system för satellitnavigering som utvecklas av EU och ESA? | 0) GPS / 1) Beidou / 2) Glonass / 3) Galileo

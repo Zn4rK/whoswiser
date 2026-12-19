@@ -1,0 +1,259 @@
+geob-0001 [Kinesiska städer] Genom vilken kinesisk storstad flyter floden Huangpu? | 0) Wuhan / 1) Peking / 2) Guangzhou / 3) Shanghai
+geob-0002 [Kolonialt arv] Vilken stad i södra Kina grundades som portugisisk koloni år 1557? | 0) Macao / 1) Shenzhen / 2) Hongkong / 3) Xiamen
+geob-0003 [Sjöar i Asien] Vilken är Kinas största sötvattensjö? | 0) Poyangsjön / 1) Dongtingsjön / 2) Taihusjön / 3) Qinghaisjön
+geob-0004 [Tak över Asien] I vilken stad ligger Potalapalatset, dalai lamas gamla vinterresidens? | 0) Lhasa / 1) Thimphu / 2) Shigatse / 3) Katmandu
+geob-0005 [Japanska öar] Vilken är Japans näst största ö? | 0) Hokkaido / 1) Shikoku / 2) Kyushu / 3) Okinawa
+geob-0006 [I Japan] I vilken japansk stad ligger templet Kinkaku-ji, även kallat Guldpaviljongen? | 0) Osaka / 1) Kamakura / 2) Nara / 3) Kyoto
+geob-0007 [Japanska öar] Vilken är den sydligaste av Japans fyra stora öar? | 0) Honshu / 1) Shikoku / 2) Hokkaido / 3) Kyushu
+geob-0008 [Japanska öar] Vilken är den största ön i den japanska ögruppen Ryukyuöarna? | 0) Yakushima / 1) Okinawa / 2) Amami Ōshima / 3) Iriomote
+geob-0009 [Kända öar] På vilken sydkoreansk ö ligger vulkanen Halla-san? | 0) Ulleungdo / 1) Jeju / 2) Geojedo / 3) Ganghwado
+geob-0010 [Gränsfloder] Vilken flod löper längs gränsen mellan Kina och Nordkorea? | 0) Amur / 1) Liao / 2) Yalu / 3) Han
+geob-0011 [Utan kust] Vilket land är världens näst största inlandsstat? | 0) Tchad / 1) Mongoliet / 2) Bolivia / 3) Etiopien
+geob-0012 [Gamla namn] Vilken ö kallades förr ofta Formosa i Europa? | 0) Sri Lanka / 1) Luzon / 2) Hainan / 3) Taiwan
+geob-0013 [Asiens hav] Vilket hav ligger mellan Kina och Koreahalvön? | 0) Östkinesiska havet / 1) Japanska havet / 2) Ochotska havet / 3) Gula havet
+geob-0014 [Kinesiska städer] I vilken stad ligger Förbjudna staden, de kinesiska kejsarnas gamla palats? | 0) Nanjing / 1) Shanghai / 2) Peking / 3) Xi'an
+geob-0015 [Gamla namn] Vilken kinesisk storstad har på svenska traditionellt kallats Kanton? | 0) Shenzhen / 1) Xiamen / 2) Fuzhou / 3) Guangzhou
+geob-0016 [Kolonialt arv] Vilken stad var en brittisk besittning från 1841 till 1997? | 0) Shanghai / 1) Singapore / 2) Macao / 3) Hongkong
+geob-0017 [Öknar] I vilken kinesisk region ligger större delen av öknen Taklamakan? | 0) Qinghai / 1) Xinjiang / 2) Inre Mongoliet / 3) Tibet
+geob-0018 [Kinesiska städer] Vilken kinesisk stad är känd för sin naturskönhet kring Lifloden? | 0) Chengdu / 1) Guiyang / 2) Kunming / 3) Guilin
+geob-0019 [Öriken] Vilken östat i Indiska oceanen består av 26 atoller? | 0) Seychellerna / 1) Maldiverna / 2) Komorerna / 3) Mauritius
+geob-0020 [Floder i Asien] Vilken stor flod kallas Yarlung Tsangpo i Tibet? | 0) Indus / 1) Brahmaputra / 2) Salween / 3) Ganges
+geob-0021 [Floder i Asien] I vilket land ligger det mesta av Gangesdeltat? | 0) Myanmar / 1) Nepal / 2) Indien / 3) Bangladesh
+geob-0022 [Öknar] Vilken öken breder ut sig över gränsen mellan Indien och Pakistan? | 0) Dasht-e Lut / 1) Tharöknen / 2) Karakum / 3) Kyzylkum
+geob-0023 [Gamla namn] Vilken indisk storstad hette officiellt Madras fram till 1996? | 0) Bengaluru / 1) Hyderabad / 2) Chennai / 3) Kolkata
+geob-0024 [Höga toppar] Vilket berg är världens tredje högsta? | 0) Lhotse / 1) Makalu / 2) Kangchenjunga / 3) Annapurna
+geob-0025 [Höga toppar] I vilket land ligger bergsmassivet Annapurna? | 0) Indien / 1) Nepal / 2) Pakistan / 3) Bhutan
+geob-0026 [Höga toppar] Mount Everest ligger på gränsen mellan Kina och vilket annat land? | 0) Nepal / 1) Bhutan / 2) Pakistan / 3) Indien
+geob-0027 [Höga toppar] Vad kallas Mount Everest i Nepal? | 0) Kangchenjunga / 1) Dhaulagiri / 2) Chomolungma / 3) Sagarmatha
+geob-0028 [Sund och kanaler] Vilket sund skiljer Indien från Sri Lanka? | 0) Sundasundet / 1) Palksundet / 2) Malackasundet / 3) Hormuzsundet
+geob-0029 [Asiatiska städer] Vilken är Sri Lankas största stad? | 0) Kandy / 1) Jaffna / 2) Colombo / 3) Galle
+geob-0030 [Bergskedjor] I vilket land ligger huvuddelen av bergskedjan Hindukush? | 0) Iran / 1) Pakistan / 2) Tadzjikistan / 3) Afghanistan
+geob-0031 [Bergspass] Vilka två länder förbinds av det berömda Khyberpasset? | 0) Kina och Pakistan / 1) Pakistan och Afghanistan / 2) Iran och Afghanistan / 3) Indien och Pakistan
+geob-0032 [Asiens hav] Vilket hav ligger mellan Indiska subkontinenten och Malackahalvön? | 0) Sydkinesiska havet / 1) Javasjön / 2) Bengaliska viken / 3) Arabiska havet
+geob-0033 [Grannländer] Vilket land vid Bengaliska viken omges nästan helt av Indien? | 0) Myanmar / 1) Bangladesh / 2) Sri Lanka / 3) Bhutan
+geob-0034 [Kända öar] Till vilket land hör ögrupperna Andamanerna och Nikobarerna? | 0) Indien / 1) Myanmar / 2) Indonesien / 3) Thailand
+geob-0035 [Namnens ursprung] Från vilken flod härstammar namnet Indien? | 0) Ganges / 1) Brahmaputra / 2) Indus / 3) Narmada
+geob-0036 [Högplatåer] Vad heter högplatån som täcker stora delar av södra Indien? | 0) Deccan / 1) Malwa / 2) Punjab / 3) Ladakh
+geob-0037 [Namnens ursprung] Vad betyder bergskedjans namn Himalaya på sanskrit? | 0) Gudarnas tron / 1) Molnens rike / 2) Himlens tak / 3) Snöns boning
+geob-0038 [Floder i Asien] Vid vilken glaciär har Ganges sin källa? | 0) Khumbuglaciären / 1) Siachenglaciären / 2) Baltoroglaciären / 3) Gangotriglaciären
+geob-0039 [Öriken] Vilket land i Sydostasien består av över 13 000 öar? | 0) Malaysia / 1) Filippinerna / 2) Japan / 3) Indonesien
+geob-0040 [Kända öar] Vilken är världens folkrikaste ö? | 0) Sumatra / 1) Honshu / 2) Java / 3) Storbritannien
+geob-0041 [Kända öar] Vilken är världens tredje största ö? | 0) Sumatra / 1) Borneo / 2) Madagaskar / 3) Baffinön
+geob-0042 [Delade öar] Vilka tre länder delar på ön Borneo? | 0) Indonesien, Malaysia och Brunei / 1) Indonesien, Filippinerna och Brunei / 2) Malaysia, Thailand och Brunei / 3) Indonesien, Malaysia och Östtimor
+geob-0043 [Kända öar] Vilken är Filippinernas största ö? | 0) Palawan / 1) Luzon / 2) Mindanao / 3) Cebu
+geob-0044 [Sjöar i Asien] Vilken är Sydostasiens största sötvattensjö? | 0) Inlesjön / 1) Tobasjön / 2) Laguna de Bay / 3) Tonle Sap
+geob-0045 [Utan kust] Vilket land i Sydostasien saknar havskust? | 0) Kambodja / 1) Vietnam / 2) Myanmar / 3) Laos
+geob-0046 [Gamla namn] Vilket land i Sydostasien kallas även Burma? | 0) Thailand / 1) Kambodja / 2) Bangladesh / 3) Myanmar
+geob-0047 [Floder i Asien] Vilken är Myanmars viktigaste flod? | 0) Salween / 1) Irrawaddy / 2) Chao Phraya / 3) Mekong
+geob-0048 [Ö-hopping] Vilken är Thailands största ö? | 0) Phuket / 1) Koh Samui / 2) Koh Chang / 3) Koh Lanta
+geob-0049 [Kejserliga städer] Vilken vietnamesisk stad var huvudstad under Nguyễndynastin? | 0) Hoi An / 1) Da Nang / 2) Hanoi / 3) Huế
+geob-0050 [Delade öar] Vilket land delar ön Timor med Östtimor? | 0) Australien / 1) Filippinerna / 2) Papua Nya Guinea / 3) Indonesien
+geob-0051 [Asiatiska städer] I vilket land ligger staden Mandalay? | 0) Bangladesh / 1) Laos / 2) Myanmar / 3) Thailand
+geob-0052 [Tempel och pagoder] I vilket land ligger ruinområdet Pagan med omkring 2 500 buddhistiska byggnader? | 0) Kambodja / 1) Laos / 2) Sri Lanka / 3) Myanmar
+geob-0053 [Tempel och pagoder] I vilken stad står den gyllene stupan Shwedagon? | 0) Rangoon / 1) Mandalay / 2) Naypyidaw / 3) Bangkok
+geob-0054 [Asiatiska städer] I vilket land ligger den gamla kungastaden Luang Prabang? | 0) Vietnam / 1) Thailand / 2) Laos / 3) Kambodja
+geob-0055 [Tempel och pagoder] I vilken stad ligger Wat Arun, även kallat Gryningstemplet? | 0) Phnom Penh / 1) Bangkok / 2) Vientiane / 3) Chiang Mai
+geob-0056 [Övärlden] Vilken är den största ön som helt och hållet tillhör Indonesien? | 0) Sulawesi / 1) Sumatra / 2) Java / 3) Borneo
+geob-0057 [Sjöar i Asien] Vilken av dessa floder rinner till Aralsjön? | 0) Ural / 1) Amu-Darja / 2) Ili / 3) Irtysj
+geob-0058 [Utan kust] Vilket land i Centralasien är, liksom Liechtenstein, dubbelt kustlöst? | 0) Uzbekistan / 1) Kazakstan / 2) Turkmenistan / 3) Kirgizistan
+geob-0059 [Sjöar i Asien] I vilket land ligger bergssjön Issyk-Kul? | 0) Kirgizistan / 1) Tadzjikistan / 2) Kazakstan / 3) Mongoliet
+geob-0060 [Öknar] Vilken öken täcker nästan hela Turkmenistan? | 0) Karakum / 1) Gobi / 2) Kyzylkum / 3) Taklamakan
+geob-0061 [Märkliga platser] I vilket land ligger byn Darvaza, känd för en ständigt brinnande gaskrater? | 0) Turkmenistan / 1) Azerbajdzjan / 2) Uzbekistan / 3) Kazakstan
+geob-0062 [Heliga landet] Vilken flod mynnar i Döda havet? | 0) Litani / 1) Jordanfloden / 2) Eufrat / 3) Orontes
+geob-0063 [Heliga landet] Vilken sjö i norra Israel genomrinns av Jordanfloden? | 0) Gennesaretsjön / 1) Vansjön / 2) Urmiasjön / 3) Assadsjön
+geob-0064 [Sund och kanaler] Vilket sund förbinder Persiska viken med Omanbukten? | 0) Hormuzsundet / 1) Tiransundet / 2) Bosporen / 3) Bab al-Mandab
+geob-0065 [Sund och kanaler] Vilket sund leder från Adenviken in i Röda havet? | 0) Tiransundet / 1) Suezkanalen / 2) Bab al-Mandab / 3) Hormuzsundet
+geob-0066 [Halvöar] Vilken halvö gränsar i väst mot Suezkanalen och i öst mot Aqabaviken? | 0) Sinaihalvön / 1) Anatolien / 2) Musandamhalvön / 3) Arabiska halvön
+geob-0067 [Arabiska halvön] Vilken saudisk storstad ligger vid Röda havet, omkring 75 kilometer väster om Mecka? | 0) Dammam / 1) Jidda / 2) Riyadh / 3) Medina
+geob-0068 [Öriken] Vilken östat ligger i Persiska viken? | 0) Bahrain / 1) Oman / 2) Qatar / 3) Kuwait
+geob-0069 [Arabiska halvön] Vilket emirat består av en halvö på Arabiska halvöns nordöstkust? | 0) Bahrain / 1) Qatar / 2) Oman / 3) Kuwait
+geob-0070 [Arabiska halvön] Hur många emirat består Förenade arabemiraten av? | 0) Fem / 1) Sex / 2) Nio / 3) Sju
+geob-0071 [Arabiska halvön] Vilket är det till ytan största av Förenade arabemiratens emirat? | 0) Sharjah / 1) Ras al-Khaimah / 2) Dubai / 3) Abu Dhabi
+geob-0072 [Höga toppar] Vilket är Irans högsta berg? | 0) Zard Kuh / 1) Sabalan / 2) Damavand / 3) Ararat
+geob-0073 [Forntida ruiner] I vilket land ligger ruinstaden Persepolis? | 0) Turkiet / 1) Syrien / 2) Iran / 3) Irak
+geob-0074 [Anatolien] I vilket land ligger det historiska landskapet Kappadokien? | 0) Turkiet / 1) Grekland / 2) Armenien / 3) Syrien
+geob-0075 [Anatolien] Vilket är Turkiets högsta berg? | 0) Ararat / 1) Erciyes / 2) Uludağ / 3) Nemrut
+geob-0076 [Anatolien] Vilken är Turkiets största sjö? | 0) Eğirdirsjön / 1) Tuzsjön / 2) Vansjön / 3) Beyşehirsjön
+geob-0077 [Arabiska halvön] Vilket land äger den yttersta, norra delen av halvön Musandam vid Hormuzsundet? | 0) Oman / 1) Qatar / 2) Iran / 3) Förenade arabemiraten
+geob-0078 [Ö-hopping] Till vilket land hör ön Sokotra? | 0) Oman / 1) Jemen / 2) Somalia / 3) Saudiarabien
+geob-0079 [Forntida ruiner] Vid vilken flod låg den antika staden Babylon? | 0) Jordan / 1) Tigris / 2) Eufrat / 3) Nilen
+geob-0080 [Forntida ruiner] I vilket land ligger den antika ökenstaden Palmyra? | 0) Jordanien / 1) Libanon / 2) Irak / 3) Syrien
+geob-0081 [Forntida ruiner] I vilket land ligger den arkeologiska platsen Baalbek i Bekaadalen? | 0) Syrien / 1) Israel / 2) Jordanien / 3) Libanon
+geob-0082 [Vikar och bukter] Vilken israelisk stad ligger vid Aqabavikens nordspets? | 0) Ashdod / 1) Haifa / 2) Eilat / 3) Tel Aviv
+geob-0083 [Öknar] Vilket öken- och halvökenområde täcker stora delar av södra Israel? | 0) Sinai / 1) Nafud / 2) Negev / 3) Rub al-Khali
+geob-0084 [Kring Persiska viken] Vilket land ligger vid nordvästra Persiska viken och gränsar mot Saudiarabien och Irak? | 0) Kuwait / 1) Bahrain / 2) Jordanien / 3) Qatar
+geob-0085 [Tvåflodslandet] Vilken flod bildas när Eufrat och Tigris flyter samman? | 0) Diyala / 1) Shatt al-Arab / 2) Karun / 3) Orontes
+geob-0086 [Forntida ruiner] I vilket land ligger ruinerna av den antika staden Efesos? | 0) Syrien / 1) Libanon / 2) Turkiet / 3) Grekland
+geob-0087 [Gamla namn] Vilken turkisk hamnstad vid Egeiska havet hette tidigare Smyrna? | 0) Izmir / 1) Bursa / 2) Trabzon / 3) Antalya
+geob-0088 [Öknar] I vilket land ligger ökendalen Wadi Rum? | 0) Egypten / 1) Saudiarabien / 2) Jordanien / 3) Israel
+geob-0089 [Tvåflodslandet] I vilket land rinner floden Tigris upp? | 0) Syrien / 1) Irak / 2) Turkiet / 3) Iran
+geob-0090 [Faraonernas land] Vilken egyptisk stad vid Medelhavet grundades år 332 f.Kr.? | 0) Alexandria / 1) Port Said / 2) Damietta / 3) Kairo
+geob-0091 [Faraonernas land] Vilken sjö skapades när Assuandammen byggdes? | 0) Tanasjön / 1) Qarunsjön / 2) Victoriasjön / 3) Nassersjön
+geob-0092 [Faraonernas land] Nära vilken nutida egyptisk stad ligger Konungarnas dal? | 0) Alexandria / 1) Luxor / 2) Assuan / 3) Giza
+geob-0093 [Bergskedjor] Vilken är Atlasbergens högsta topp? | 0) Toubkal / 1) Ighil M'Goun / 2) Jbel Ayachi / 3) Jbel Tazzeka
+geob-0094 [Nordafrikanska städer] Vilken är Marockos största stad? | 0) Casablanca / 1) Rabat / 2) Fès / 3) Marrakech
+geob-0095 [Nordafrikanska städer] Vilken marockansk stad kallas den blå staden? | 0) Tanger / 1) Chefchaouen / 2) Essaouira / 3) Agadir
+geob-0096 [Exklaver] Vilket europeiskt land tillhör staden Ceuta på Afrikas nordkust? | 0) Frankrike / 1) Spanien / 2) Portugal / 3) Italien
+geob-0097 [Ruiner] I vilket land ligger ruinerna av Karthago? | 0) Marocko / 1) Algeriet / 2) Tunisien / 3) Libyen
+geob-0098 [Oaser] I vilket land ligger oasen Siwa, där Amons orakel fanns i forntiden? | 0) Egypten / 1) Sudan / 2) Tunisien / 3) Libyen
+geob-0099 [Sand och sten] Vilket berg är Saharas högsta? | 0) Jebel Marra / 1) Tahat / 2) Toubkal / 3) Emi Koussi
+geob-0100 [Floder i Afrika] Vilken är den längsta floden i Västafrika? | 0) Niger / 1) Gambia / 2) Senegal / 3) Volta
+geob-0101 [Vikar och bukter] I vilken bukt mynnar floden Niger? | 0) Guineabukten / 1) Adenviken / 2) Sidrabukten / 3) Biscayabukten
+geob-0102 [Sjöar i Afrika] Vilken sjö i Centralafrika krympte med upp till 95 procent mellan 1963 och 1998? | 0) Turkanasjön / 1) Victoriasjön / 2) Tanganyikasjön / 3) Tchadsjön
+geob-0103 [Afrikas regioner] Vad kallas den halvtorra zonen direkt söder om Sahara? | 0) Karoo / 1) Sahel / 2) Maghreb / 3) Kalahari
+geob-0104 [Lerstäder] I vilket land ligger staden Djenné, känd för sin stora moské av lera? | 0) Niger / 1) Mali / 2) Senegal / 3) Burkina Faso
+geob-0105 [Namnbyten] Vilket land i Västafrika hette tidigare Guldkusten? | 0) Nigeria / 1) Elfenbenskusten / 2) Ghana / 3) Togo
+geob-0106 [Namnbyten] Vilket land i Västafrika hette Dahomey före 1975? | 0) Togo / 1) Guinea / 2) Benin / 3) Gabon
+geob-0107 [Namnbyten] Vilket land hette Övre Volta mellan 1960 och 1984? | 0) Niger / 1) Mali / 2) Burkina Faso / 3) Ghana
+geob-0108 [Sjöar i Afrika] Vilken sjö i Ghana räknas som världens till ytan största konstgjorda sjö? | 0) Karibasjön / 1) Nassersjön / 2) Voltasjön / 3) Victoriasjön
+geob-0109 [Afrikas tak] Vilket är Afrikas högsta berg? | 0) Toubkal / 1) Kilimanjaro / 2) Mount Kenya / 3) Ruwenzori
+geob-0110 [Afrikas tak] Vilket berg är Afrikas näst högsta? | 0) Mount Kenya / 1) Kamerunberget / 2) Ruwenzori / 3) Mount Elgon
+geob-0111 [Namnens ursprung] Vilket afrikanskt land har fått sitt namn efter sitt högsta berg? | 0) Tanzania / 1) Kamerun / 2) Kenya / 3) Uganda
+geob-0112 [Sjöar i Afrika] Vilken afrikansk sjö är världens näst djupaste, efter Bajkalsjön? | 0) Victoriasjön / 1) Malawisjön / 2) Tanganyikasjön / 3) Turkanasjön
+geob-0113 [Sjöar i Afrika] Vilka tre länder gränsar till Victoriasjön? | 0) Tanzania, Uganda och Kenya / 1) Uganda, Kongo-Kinshasa och Tanzania / 2) Tanzania, Rwanda och Burundi / 3) Kenya, Etiopien och Uganda
+geob-0114 [Nilens väg] Vid vilken stad i Uganda lämnar Vita Nilen Victoriasjön? | 0) Gulu / 1) Kampala / 2) Jinja / 3) Entebbe
+geob-0115 [Utan kust] Vilket land förlorade sin kust när Eritrea blev självständigt? | 0) Somalia / 1) Sudan / 2) Etiopien / 3) Djibouti
+geob-0116 [Kryddöar] Vilken ögrupp utanför Östafrikas kust är ett delvis självstyrande örike i union med Tanzania? | 0) Zanzibar / 1) Lamu / 2) Seychellerna / 3) Komorerna
+geob-0117 [Hamnstäder] Vilken kenyansk stad har Östafrikas största hamn? | 0) Kisumu / 1) Nairobi / 2) Mombasa / 3) Dar es-Salaam
+geob-0118 [Smeknamn] Vilket afrikanskt land kallas ofta 'de tusen kullarnas land'? | 0) Malawi / 1) Uganda / 2) Burundi / 3) Rwanda
+geob-0119 [Sund och kanaler] Vilket sund skiljer Madagaskar från Afrikas fastland? | 0) Bab al-Mandab / 1) Palksundet / 2) Malackasundet / 3) Moçambiquekanalen
+geob-0120 [Öar i Indiska oceanen] Vilken östat ligger i norra änden av Moçambiquekanalen, mellan Moçambique och Madagaskar? | 0) Maldiverna / 1) Mauritius / 2) Komorerna / 3) Seychellerna
+geob-0121 [Nya stater] Vilket afrikanskt land blev självständigt 2011? | 0) Namibia / 1) Zimbabwe / 2) Sydsudan / 3) Eritrea
+geob-0122 [Sjöar i Afrika] Vilken afrikansk sjö hette tidigare Nyasasjön? | 0) Malawisjön / 1) Tanganyikasjön / 2) Turkanasjön / 3) Kivusjön
+geob-0123 [Afrikas tak] Vilken bergskedja i centrala Afrika har historiskt kallats Månbergen? | 0) Atlasbergen / 1) Virungabergen / 2) Ruwenzori / 3) Drakensberg
+geob-0124 [Heta platser] I vilket land ligger huvuddelen av Danakilsänkan? | 0) Eritrea / 1) Somalia / 2) Etiopien / 3) Djibouti
+geob-0125 [Namnens ursprung] Vilket land har fått sitt namn från den grekiska benämningen på Röda havet? | 0) Eritrea / 1) Djibouti / 2) Etiopien / 3) Jemen
+geob-0126 [Afrikas horn] Vilket land på Afrikas horn gränsar till Djibouti, Etiopien och Kenya? | 0) Uganda / 1) Sudan / 2) Somalia / 3) Eritrea
+geob-0127 [Afrikas sjöar] I vilket land ligger större delen av Turkanasjön? | 0) Uganda / 1) Etiopien / 2) Sydsudan / 3) Kenya
+geob-0128 [Öar i Indiska oceanen] Vilket europeiskt land har ett departement på ön Réunion i Indiska oceanen? | 0) Storbritannien / 1) Frankrike / 2) Nederländerna / 3) Portugal
+geob-0129 [Floder i Afrika] Vilken är Afrikas näst längsta flod? | 0) Zambezi / 1) Niger / 2) Oranjefloden / 3) Kongofloden
+geob-0130 [Floder i Afrika] Vilka två huvudstäder ligger mitt emot varandra vid Kongofloden? | 0) Lusaka och Harare / 1) Kinshasa och Brazzaville / 2) Bangui och Yaoundé / 3) Kampala och Kigali
+geob-0131 [Stora länder] Vilket är Afrikas till ytan näst största land? | 0) Sudan / 1) Kongo-Kinshasa / 2) Libyen / 3) Tchad
+geob-0132 [Vattenfall] Mellan vilka två länder ligger Victoriafallen? | 0) Zimbabwe och Botswana / 1) Moçambique och Zambia / 2) Zimbabwe och Zambia / 3) Zambia och Malawi
+geob-0133 [Dammsjöar] I vilken flod har Karibasjön dämts upp? | 0) Oranjefloden / 1) Zambezi / 2) Limpopo / 3) Kongofloden
+geob-0134 [Namnbyten] Vilket land i södra Afrika hette tidigare Rhodesia? | 0) Namibia / 1) Botswana / 2) Zimbabwe / 3) Malawi
+geob-0135 [Kuster] Vilket land har större delen av den ökenkust som kallas Skelettkusten? | 0) Sydafrika / 1) Namibia / 2) Somalia / 3) Moçambique
+geob-0136 [Floder i Afrika] I vilket land ligger Okavangodeltat? | 0) Botswana / 1) Angola / 2) Zambia / 3) Namibia
+geob-0137 [Kapstaden] Över vilken stad reser sig Taffelberget? | 0) Kapstaden / 1) Durban / 2) Port Elizabeth / 3) Johannesburg
+geob-0138 [Uddar och kap] Vilken udde är den afrikanska kontinentens sydligaste punkt? | 0) Kap Bon / 1) Godahoppsudden / 2) Kap Agulhas / 3) Kap Verde
+geob-0139 [Grannländer] Vilket land gränsar endast till Sydafrika och Moçambique? | 0) Eswatini / 1) Zimbabwe / 2) Lesotho / 3) Botswana
+geob-0140 [Sydafrikanska städer] Vilket är Sydafrikas största storstadsområde? | 0) Pretoria / 1) Durban / 2) Johannesburg / 3) Kapstaden
+geob-0141 [Bergskedjor] Vilka berg är de högsta i Sydafrika och Lesotho? | 0) Cederberg / 1) Ruwenzori / 2) Atlasbergen / 3) Drakensberg
+geob-0142 [Sydafrikanska städer] Vilken sydafrikansk stad grundades 1824 under namnet Port Natal? | 0) Durban / 1) Port Elizabeth / 2) Kapstaden / 3) Östra London
+geob-0143 [Öar i Afrika] Till vilket land hör ön Bioko i Guineabukten? | 0) Nigeria / 1) Ekvatorialguinea / 2) Gabon / 3) Kamerun
+geob-0144 [Down under] Vilken är Australiens längsta flod? | 0) Murray / 1) Fitzroy / 2) Flinders / 3) Snowy River
+geob-0145 [Down under] Vilket är det högsta berget på Australiens fastland? | 0) Mount Wellington / 1) Mount Townsend / 2) Uluru / 3) Mount Kosciuszko
+geob-0146 [Down under] Vilken australisk delstat är en ö söder om Melbourne? | 0) Victoria / 1) Queensland / 2) Tasmanien / 3) South Australia
+geob-0147 [Sund och kanaler] Vilket sund skiljer Tasmanien från det australiska fastlandet? | 0) Bass sund / 1) Cooksundet / 2) Magellans sund / 3) Torres sund
+geob-0148 [Smala passager] Vilket sund skiljer Australien från Nya Guinea? | 0) Cooksundet / 1) Makassarsundet / 2) Bass sund / 3) Torres sund
+geob-0149 [Stilla havets hav] Vilket hav ligger mellan Australien och Nya Zeeland? | 0) Korallhavet / 1) Arafurahavet / 2) Timorsjön / 3) Tasmanhavet
+geob-0150 [Down under] I vilket australiskt territorium ligger klippan Uluru? | 0) South Australia / 1) Western Australia / 2) Northern Territory / 3) Queensland
+geob-0151 [Down under] Vilken är Australiens till ytan största delstat? | 0) New South Wales / 1) Queensland / 2) South Australia / 3) Western Australia
+geob-0152 [Kängurulandet] I vilken australisk delstat är Melbourne huvudstad? | 0) Victoria / 1) South Australia / 2) Queensland / 3) New South Wales
+geob-0153 [Kiwilandet] Vilken är Nya Zeelands största ö? | 0) Nordön / 1) Sydön / 2) Stewartön / 3) Chathamön
+geob-0154 [Kiwilandet] Vilket sund skiljer Nordön från Sydön i Nya Zeeland? | 0) Foveauxsundet / 1) Bass sund / 2) Torres sund / 3) Cooksundet
+geob-0155 [Kiwilandet] Vilket är Nya Zeelands högsta berg? | 0) Mount Taranaki / 1) Mount Aspiring / 2) Aoraki/Mount Cook / 3) Mount Ruapehu
+geob-0156 [Kiwilandet] Vad heter Nya Zeeland på maori? | 0) Rarotonga / 1) Tahiti / 2) Aotearoa / 3) Hawaiki
+geob-0157 [Kiwilandet] Vilken är den största staden på Nya Zeelands Sydö? | 0) Queenstown / 1) Wellington / 2) Dunedin / 3) Christchurch
+geob-0158 [Söderhavet] Vilken är Fijis största ö? | 0) Viti Levu / 1) Taveuni / 2) Kadavu / 3) Vanua Levu
+geob-0159 [Söderhavet] Vilket land är världens minsta oberoende republik? | 0) Tuvalu / 1) Palau / 2) San Marino / 3) Nauru
+geob-0160 [Namnbyten] Vilken östat i Stilla havet hette Nya Hebriderna före 1980? | 0) Salomonöarna / 1) Fiji / 2) Samoa / 3) Vanuatu
+geob-0161 [Söderhavet] Vilket polynesiskt kungadöme blev åter självständigt 1970? | 0) Samoa / 1) Fiji / 2) Tuvalu / 3) Tonga
+geob-0162 [Aloha] Vilken är den största av Hawaiiöarna? | 0) Maui / 1) Hawaii / 2) Kauai / 3) Oahu
+geob-0163 [Aloha] På vilken hawaiisk ö ligger Honolulu? | 0) Maui / 1) Kauai / 2) Molokai / 3) Oahu
+geob-0164 [Söderhavet] Vilket land erövrade ön Guam från Spanien år 1898? | 0) USA / 1) Japan / 2) Tyskland / 3) Storbritannien
+geob-0165 [Världsdelar] Vilken är jordens största världsdel? | 0) Asien / 1) Afrika / 2) Antarktis / 3) Nordamerika
+geob-0166 [Världsdelar] Vilken världsdel är jordens näst största till ytan? | 0) Sydamerika / 1) Afrika / 2) Antarktis / 3) Nordamerika
+geob-0167 [Lyxiga Dubai] I vilken stad ligger den palmformade konstgjorda ön Palm Jumeirah? | 0) Muskat / 1) Abu Dhabi / 2) Dubai / 3) Doha
+geob-0168 [Heliga städer] I vilket land ligger Mecka? | 0) Jordanien / 1) Irak / 2) Jemen / 3) Saudiarabien
+geob-0169 [Asiens hav] Vilket hav avskiljer Afrika från Arabiska halvön? | 0) Persiska viken / 1) Arabiska havet / 2) Medelhavet / 3) Röda havet
+geob-0170 [Världshaven] Vilket världshav ligger mellan Afrika, Asien och Australien? | 0) Indiska oceanen / 1) Stilla havet / 2) Södra ishavet / 3) Atlanten
+geob-0171 [Nya Zeeland] Vilket land består av två huvudsakliga landmassor, Nordön och Sydön? | 0) Japan / 1) Fiji / 2) Filippinerna / 3) Nya Zeeland
+geob-0172 [Australien runt] Vilken var Australiens folkrikaste stad vid folkräkningen 2021? | 0) Canberra / 1) Sydney / 2) Brisbane / 3) Melbourne
+geob-0173 [Afrikanska rekord] Vilket är Afrikas folkrikaste land? | 0) Etiopien / 1) Nigeria / 2) Kongo-Kinshasa / 3) Egypten
+geob-0174 [Grannländer] Vilket land gränsar till Egypten i väster? | 0) Tunisien / 1) Libyen / 2) Sudan / 3) Tchad
+geob-0175 [Nytt namn] Vilket afrikanskt land hette tidigare Abessinien? | 0) Etiopien / 1) Somalia / 2) Eritrea / 3) Sudan
+geob-0176 [Bytt namn] Vilket land hade Persien som officiellt namn fram till 1935? | 0) Turkiet / 1) Iran / 2) Irak / 3) Afghanistan
+geob-0177 [Namnens ursprung] Vilket lands namn är en sammanslagning av Tanganyika och Zanzibar? | 0) Uganda / 1) Zambia / 2) Kenya / 3) Tanzania
+geob-0178 [Aloha] Vilken delstat blev USA:s 50:e och senaste år 1959? | 0) Hawaii / 1) Alaska / 2) Puerto Rico / 3) Arizona
+geob-0179 [Söderhavet] Vilken del av Oceanien bildar en triangel mellan Hawaii, Nya Zeeland och Påskön? | 0) Melanesien / 1) Mikronesien / 2) Polynesien / 3) Australasien
+geob-0180 [Afrikanska städer] Vilken är Tanzanias största stad? | 0) Dodoma / 1) Arusha / 2) Mwanza / 3) Dar es-Salaam
+geob-0181 [Asiens hav] Vilket innanhav går in mellan Arabiska halvön och Iran? | 0) Adenviken / 1) Kaspiska havet / 2) Röda havet / 3) Persiska viken
+geob-0182 [Hamnstäder] Vilken stad har Sydkoreas största hamn? | 0) Busan / 1) Ulsan / 2) Seoul / 3) Incheon
+geob-0183 [Kängurulandet] Vilken är Tasmaniens största stad? | 0) Devonport / 1) Darwin / 2) Launceston / 3) Hobart
+geob-0184 [Uddar och kap] Vilka två världshav möts officiellt vid Kap Agulhas? | 0) Atlanten och Stilla havet / 1) Atlanten och Indiska oceanen / 2) Atlanten och Södra ishavet / 3) Stilla havet och Indiska oceanen
+geob-0185 [Kinesiska städer] Vilken kinesisk storstad grundades 1979 som ekonomisk frizon direkt norr om Hongkong? | 0) Shenzhen / 1) Dongguan / 2) Guangzhou / 3) Zhuhai
+geob-0186 [Monument] I vilken indisk stad står monumentet Gateway of India? | 0) Chennai / 1) Mumbai / 2) Delhi / 3) Kolkata
+geob-0187 [Stilla havets öar] Vilken är den största ön i Sällskapsöarna i Franska Polynesien? | 0) Raiatea / 1) Bora Bora / 2) Tahiti / 3) Moorea
+geob-0188 [Ökenstater] Vilket land på Arabiska halvön gränsar till både Röda havet och Adenviken? | 0) Förenade arabemiraten / 1) Jemen / 2) Oman / 3) Saudiarabien
+geob-0189 [Asiatiska städer] I vilket land ligger staden Chiang Mai? | 0) Vietnam / 1) Myanmar / 2) Thailand / 3) Laos
+geob-0190 [Asiatiska städer] Vilken är Pakistans näst största stad? | 0) Faisalabad / 1) Lahore / 2) Peshawar / 3) Islamabad
+geob-0191 [Australien runt] I vilken australisk delstat ligger Stora barriärrevet? | 0) New South Wales / 1) Western Australia / 2) Northern Territory / 3) Queensland
+geob-0192 [Stad i Asien] I vilket land ligger staden Kandy, en gång huvudstad i ett eget kungarike? | 0) Myanmar / 1) Thailand / 2) Sri Lanka / 3) Indien
+geob-0193 [Halvöar] Vilken halvö i Sydostasien kallas även Bortre Indien? | 0) Koreahalvön / 1) Malackahalvön / 2) Indokina / 3) Deccan
+geob-0194 [Bergskedjor] Vilken bergskedja ligger mellan Svarta havet och Kaspiska havet? | 0) Uralbergen / 1) Elburz / 2) Pamir / 3) Kaukasus
+geob-0195 [Afrikanska rekord] Vilket land är det folkrikaste i arabvärlden? | 0) Algeriet / 1) Irak / 2) Egypten / 3) Saudiarabien
+geob-0196 [Öriken] Vilken östat ligger sydost om Indien? | 0) Sri Lanka / 1) Bangladesh / 2) Mauritius / 3) Maldiverna
+geob-0197 [Utan kust] Vilket kustlöst land gränsar till Iran, Pakistan och Turkmenistan? | 0) Kirgizistan / 1) Tadzjikistan / 2) Uzbekistan / 3) Afghanistan
+geob-0198 [Kryddöar] Vilken indonesisk ögrupp kallades förr Kryddöarna? | 0) Sundaöarna / 1) Nikobarerna / 2) Andamanerna / 3) Moluckerna
+geob-0199 [Grannländer] Vilket afrikanskt land har kust mot både Medelhavet och Röda havet? | 0) Tunisien / 1) Sudan / 2) Egypten / 3) Libyen
+geob-0200 [Grannländer] Vilket land ligger direkt söder om Egypten? | 0) Libyen / 1) Tchad / 2) Etiopien / 3) Sudan
+geob-0201 [Mellan haven] Vilken egyptisk stad ligger vid Suezkanalens mynning i Medelhavet? | 0) Ismailia / 1) Alexandria / 2) Suez / 3) Port Said
+geob-0202 [Stränder] I vilken stad ligger den berömda badstranden Bondi Beach? | 0) Sydney / 1) Perth / 2) Melbourne / 3) Brisbane
+geob-0203 [Långt söderut] På vilken av Nya Zeelands huvudöar bor ungefär tre fjärdedelar av befolkningen? | 0) Stewartön / 1) Sydön / 2) Chathamön / 3) Nordön
+geob-0204 [Stilla havets hav] I vilket hav ligger Stora barriärrevet? | 0) Arafurahavet / 1) Timorsjön / 2) Korallhavet / 3) Tasmanhavet
+geob-0205 [Gränsland] Vilket land vid Medelhavet gränsar till både Syrien och Israel? | 0) Jordanien / 1) Turkiet / 2) Libanon / 3) Cypern
+geob-0206 [Heliga landet] I vilket land ligger den antika ökenfästningen Masada nära Döda havet? | 0) Israel / 1) Jordanien / 2) Syrien / 3) Egypten
+geob-0207 [Skyskrapor] I vilken stad står TV-tornet Skytree? | 0) Shanghai / 1) Seoul / 2) Osaka / 3) Tokyo
+geob-0208 [Hamnstäder] Vilken är Iraks främsta hamnstad? | 0) Mosul / 1) Basra / 2) Bagdad / 3) Kirkuk
+geob-0209 [Bakom namnet] Vilket land i Sydostasien är uppkallat efter kung Filip II av Spanien? | 0) Indonesien / 1) Östtimor / 2) Malaysia / 3) Filippinerna
+geob-0210 [Nordafrikanska städer] Vilken marockansk stad ligger vid Gibraltar sund? | 0) Rabat / 1) Tanger / 2) Agadir / 3) Casablanca
+geob-0211 [Afrikanska rekord] Vilken är den till ytan minsta staten på Afrikas fastland? | 0) Gambia / 1) Rwanda / 2) Eswatini / 3) Djibouti
+geob-0212 [Smeknamn] Vilket land kallades under kolonialtiden 'Afrikas pärla'? | 0) Rwanda / 1) Malawi / 2) Kenya / 3) Uganda
+geob-0213 [Asiens metropoler] Vilken indisk stad har blivit ett centrum för landets IT-industri? | 0) Varanasi / 1) Agra / 2) Bangalore / 3) Jaipur
+geob-0214 [Vikar och bukter] Vilken havsvik ligger mellan Jemen och Somalia? | 0) Aqabaviken / 1) Adenviken / 2) Persiska viken / 3) Omanbukten
+geob-0215 [Öar i Indiska oceanen] Vilken östat med 115 öar ligger norr om Madagaskar? | 0) Mauritius / 1) Maldiverna / 2) Seychellerna / 3) Kap Verde
+geob-0216 [Halvöar] Vilken rysk halvö har omkring 160 vulkaner? | 0) Tjuktjerhalvön / 1) Kolahalvön / 2) Jamal / 3) Kamtjatka
+geob-0217 [Norra Asien] Vilket vidsträckt område utgör större delen av norra Asien? | 0) Manchuriet / 1) Mongoliet / 2) Sibirien / 3) Turkestan
+geob-0218 [Norra Asien] Vilken sibirisk storstad ligger vid Bajkalsjöns strand? | 0) Novosibirsk / 1) Omsk / 2) Irkutsk / 3) Krasnojarsk
+geob-0219 [Smala passager] Vilket sund skiljer Java från Sumatra? | 0) Sundasundet / 1) Malackasundet / 2) Makassarsundet / 3) Lomboksundet
+geob-0220 [Öar i Asien] Till vilket land hör ögruppen Langkawi? | 0) Malaysia / 1) Myanmar / 2) Thailand / 3) Indonesien
+geob-0221 [Öar i Asien] I vilket land ligger den långsmala ön Palawan? | 0) Filippinerna / 1) Vietnam / 2) Indonesien / 3) Malaysia
+geob-0222 [Gränsfloder] Vilken flod följer Sydafrikas gräns mot Botswana och Zimbabwe? | 0) Zambezi / 1) Okavango / 2) Limpopo / 3) Oranjefloden
+geob-0223 [Förr hette det] Vilket land hette Nordrhodesia före självständigheten 1964? | 0) Zimbabwe / 1) Zambia / 2) Malawi / 3) Botswana
+geob-0224 [Söderhavsöar] Med vilket land är Cooköarna i fri association sedan 1965? | 0) USA / 1) Storbritannien / 2) Australien / 3) Nya Zeeland
+geob-0225 [I Japan] Vilken är Japans näst största stad? | 0) Osaka / 1) Yokohama / 2) Nagoya / 3) Kyoto
+geob-0226 [Öar i Asien] Vilken kinesisk provins består av en ö i Sydkinesiska havet? | 0) Fujian / 1) Guangdong / 2) Hainan / 3) Zhejiang
+geob-0227 [Bergsbestigning] Vilket berg är jordens högsta mätt i meter över havet? | 0) Mount Everest / 1) Lhotse / 2) Kangchenjunga / 3) K2
+geob-0228 [Torra trakter] Vilken öken på Arabiska halvön kallas 'Det tomma området'? | 0) Rub al-Khali / 1) Syriska öknen / 2) Negev / 3) Nafud
+geob-0229 [Nya Zeeland] Vilket lands ursprungsbefolkning är maorierna? | 0) Samoa / 1) Australien / 2) Fiji / 3) Nya Zeeland
+geob-0230 [Kapstaden] Vilken sydafrikansk stad har smeknamnet 'moderstaden'? | 0) Durban / 1) Johannesburg / 2) Pretoria / 3) Kapstaden
+geob-0231 [Mot toppen] Vilket berg är Nordkoreas högsta? | 0) Myohyangsan / 1) Paektusan / 2) Halla-san / 3) Kumgangsan
+geob-0232 [Kring Persiska viken] Vilket land gränsar till Förenade arabemiraten, Saudiarabien och Jemen? | 0) Kuwait / 1) Bahrain / 2) Qatar / 3) Oman
+geob-0233 [Ett namn, en historia] Vilken östat har ett namn som är ett lokalt uttal av 'Gilberts'? | 0) Kiribati / 1) Nauru / 2) Vanuatu / 3) Tuvalu
+geob-0234 [Stilla havets öar] I vilken östat ligger Bikiniatollen, där USA provsprängde kärnvapen? | 0) Marshallöarna / 1) Palau / 2) Kiribati / 3) Mikronesiens federerade stater
+geob-0235 [Vattenfall] Vilket vattenfall är Afrikas högsta? | 0) Tugelafallen / 1) Victoriafallen / 2) Murchisonfallen / 3) Kalambofallen
+geob-0236 [Asiens hav] Vilket hav ligger mellan Kamtjatka, Kurilerna, Hokkaido och Sibirien? | 0) Ochotska havet / 1) Japanska havet / 2) Berings hav / 3) Gula havet
+geob-0237 [Japanska öar] Vilken är den minsta av Japans fyra stora öar? | 0) Hokkaido / 1) Shikoku / 2) Kyushu / 3) Honshu
+geob-0238 [Floder i Asien] Vid vilken flod ligger Agra, staden med Taj Mahal? | 0) Yamuna / 1) Godavari / 2) Indus / 3) Ganges
+geob-0239 [Bakom namnet] Vilket land har Bharat som officiellt namn vid sidan av sitt mer kända namn? | 0) Nepal / 1) Pakistan / 2) Bangladesh / 3) Indien
+geob-0240 [Halvöar] Vilken halvö i sydvästra Asien utgör större delen av Turkiet? | 0) Krim / 1) Arabiska halvön / 2) Anatolien / 3) Sinaihalvön
+geob-0241 [Förr hette det] Vilken indonesisk ö hette tidigare Celebes? | 0) Timor / 1) Borneo / 2) Sulawesi / 3) Sumatra
+geob-0242 [Delade öar] Vad kallas den indonesiska delen av ön Borneo? | 0) Sabah / 1) Sulawesi / 2) Kalimantan / 3) Sarawak
+geob-0243 [Uddar och kap] Vilket land är det västligaste på Afrikas fastland? | 0) Senegal / 1) Mauretanien / 2) Guinea-Bissau / 3) Gambia
+geob-0244 [Uddar och kap] Vilket land är Afrikas nordligaste? | 0) Marocko / 1) Tunisien / 2) Algeriet / 3) Egypten
+geob-0245 [Uddar och kap] I vilket land ligger Kap Hafun, den afrikanska kontinentens östligaste punkt? | 0) Somalia / 1) Kenya / 2) Eritrea / 3) Djibouti
+geob-0246 [Förr hette det] Vilket namn gav Abel Tasman Australiens kontinent år 1644? | 0) Nya Holland / 1) Nya Zeeland / 2) Nya Guinea / 3) Nya Kaledonien
+geob-0247 [Förr hette det] Vilket land hette Transjordanien när det erkändes som självständig stat 1946? | 0) Syrien / 1) Libanon / 2) Irak / 3) Jordanien
+geob-0248 [Gränsfloder] Vilken flod utgjorde länge gränsen mellan kinesiska Manchuriet och Ryssland? | 0) Lena / 1) Jenisej / 2) Amur / 3) Yalu
+geob-0249 [Norra Asien] Vilken stor rysk ö ligger norr om den japanska ön Hokkaido? | 0) Novaja Zemlja / 1) Wrangelön / 2) Kotelnyj / 3) Sachalin
+geob-0250 [Norra Asien] Vilken är Sibiriens största stad? | 0) Omsk / 1) Novosibirsk / 2) Jakutsk / 3) Krasnojarsk
+geob-0251 [Bergskedjor] Vilket bergsområde ligger i gränstrakterna mellan Kazakstan, Kirgizistan och Xinjiang? | 0) Kunlun / 1) Pamir / 2) Altaj / 3) Tian Shan
+geob-0252 [Floder i Afrika] Vilken är Afrikas längsta flod? | 0) Niger / 1) Nilen / 2) Zambezi / 3) Kongofloden
+geob-0253 [Japanska öar] Vilket land har de fyra största öarna Honshu, Hokkaido, Kyushu och Shikoku? | 0) Filippinerna / 1) Indonesien / 2) Japan / 3) Sydkorea
+geob-0254 [Granne med] Vilka två länder är Nepals enda grannländer? | 0) Kina och Bangladesh / 1) Indien och Pakistan / 2) Indien och Kina / 3) Indien och Bhutan
+geob-0255 [Gränsland] Mellan vilka två länder ligger Mongoliet? | 0) Ryssland och Kina / 1) Kina och Nordkorea / 2) Ryssland och Kazakstan / 3) Kina och Kazakstan
+geob-0256 [Aloha] I vilket världshav ligger Hawaiiöarna? | 0) Stilla havet / 1) Atlanten / 2) Indiska oceanen / 3) Södra ishavet
+geob-0257 [Charterresmål] På vilken halvö ligger den egyptiska turistorten Sharm el-Sheikh? | 0) Malackahalvön / 1) Anatolien / 2) Sinaihalvön / 3) Arabiska halvön
+geob-0258 [Charterresmål] Vid vilket hav ligger den egyptiska turistorten Hurghada? | 0) Persiska viken / 1) Arabiska havet / 2) Medelhavet / 3) Röda havet
+geob-0259 [Charterresmål] Vid vilket hav ligger den turkiska turiststaden Antalya? | 0) Medelhavet / 1) Egeiska havet / 2) Marmarasjön / 3) Svarta havet

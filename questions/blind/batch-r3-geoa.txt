@@ -1,0 +1,252 @@
+geoa-0001 [Öar i Östersjön] Vilken är Tysklands största ö? | 0) Fehmarn / 1) Usedom / 2) Sylt / 3) Rügen
+geoa-0002 [Europas länder] Vilket är det största landet som ligger helt och hållet i Europa? | 0) Tyskland / 1) Ukraina / 2) Frankrike / 3) Spanien
+geoa-0003 [Små stater] Vilket land omger furstendömet Monaco på landsidan? | 0) Italien / 1) Spanien / 2) Schweiz / 3) Frankrike
+geoa-0004 [Små stater] Vilken är världens näst minsta självständiga stat till ytan? | 0) Liechtenstein / 1) Monaco / 2) San Marino / 3) Malta
+geoa-0005 [Vid Medelhavet] Vilket land styr över Gibraltar vid Iberiska halvöns sydspets? | 0) Portugal / 1) Storbritannien / 2) Marocko / 3) Spanien
+geoa-0006 [Kända öar] Söder om vilken ö ligger Malta? | 0) Sardinien / 1) Korsika / 2) Kreta / 3) Sicilien
+geoa-0007 [Kända öar] Utanför vilket lands kust ligger Kanalöarna, som lyder under den brittiska kronan? | 0) Frankrike / 1) Nederländerna / 2) Belgien / 3) Irland
+geoa-0008 [Kända öar] Vilken är Medelhavets största ö? | 0) Sicilien / 1) Cypern / 2) Sardinien / 3) Kreta
+geoa-0009 [Medelhavsöar] Vilken av dessa Medelhavsöar hör till Italien? | 0) Sardinien / 1) Korsika / 2) Mallorca / 3) Kreta
+geoa-0010 [Sund och kanaler] Vilket sund skiljer Sicilien från Italiens fastland? | 0) Siciliensundet / 1) Messinasundet / 2) Bonifaciosundet / 3) Otrantosundet
+geoa-0011 [Kända öar] I vilket hav ligger den grekiska ön Korfu? | 0) Egeiska havet / 1) Liguriska havet / 2) Joniska havet / 3) Adriatiska havet
+geoa-0012 [Spanska höjder] På vilken ö ligger Spaniens högsta berg, vulkanen Teide? | 0) Teneriffa / 1) Mallorca / 2) Gran Canaria / 3) Lanzarote
+geoa-0013 [Spanska höjder] Vilket är Iberiska halvöns högsta berg? | 0) Veleta / 1) Teide / 2) Aneto / 3) Mulhacén
+geoa-0014 [Gränsberg] Vilket är Pyrenéernas högsta berg? | 0) Monte Perdido / 1) Aneto / 2) Canigou / 3) Pic du Midi
+geoa-0015 [Höga toppar] Vilket är Storbritanniens högsta berg? | 0) Ben Lomond / 1) Snowdon / 2) Scafell Pike / 3) Ben Nevis
+geoa-0016 [Höga toppar] Vilket är det högsta berget i Wales? | 0) Snowdon / 1) Scafell Pike / 2) Ben Nevis / 3) Pen y Fan
+geoa-0017 [Höga toppar] Vilket är Tysklands högsta berg? | 0) Zugspitze / 1) Feldberg / 2) Watzmann / 3) Brocken
+geoa-0018 [Höga toppar] Vilket är Österrikes högsta berg? | 0) Grossglockner / 1) Grossvenediger / 2) Wildspitze / 3) Dachstein
+geoa-0019 [Höga toppar] Vilken bergstopp är Schweiz högsta punkt? | 0) Eiger / 1) Dufourspitze / 2) Matterhorn / 3) Jungfrau
+geoa-0020 [I Alperna] På gränsen mellan vilka två länder ligger Matterhorn? | 0) Schweiz och Frankrike / 1) Schweiz och Italien / 2) Schweiz och Österrike / 3) Italien och Frankrike
+geoa-0021 [Bergskedjor] I vilken bergskedja ligger Matterhorn? | 0) Pyrenéerna / 1) Apenninerna / 2) Alperna / 3) Karpaterna
+geoa-0022 [Bergskedjor] I vilken bergskedja ligger Polens högsta berg Rysy? | 0) Alperna / 1) Tatra / 2) Sudeterna / 3) Beskiderna
+geoa-0023 [Bergskedjor] Vilken bergskedja fortsätter österut från Alperna i en stor båge genom bland annat Rumänien? | 0) Balkanbergen / 1) Dinariska alperna / 2) Karpaterna / 3) Sudeterna
+geoa-0024 [Bergskedjor] Vilken bergskedja utgör gränsen mellan Frankrike och Spanien? | 0) Pyrenéerna / 1) Jurabergen / 2) Kantabriska bergen / 3) Alperna
+geoa-0025 [På bulgariska] Vilken bergskedja heter Stara Planina på bulgariska? | 0) Balkanbergen / 1) Karpaterna / 2) Pirin / 3) Rodopibergen
+geoa-0026 [Grekiska halvöar] Vilken större halvö är klosterhalvön Athos den östligaste delen av? | 0) Chalkidike / 1) Attika / 2) Gallipoli / 3) Peloponnesos
+geoa-0027 [Namnets ursprung] Efter vilket lands högsta berg är Dinariska alperna uppkallade? | 0) Slovenien / 1) Serbien / 2) Albanien / 3) Kroatien
+geoa-0028 [Skogar och berg] I sydöstra delen av vilket land ligger det skogklädda bergsområdet Ardennerna? | 0) Tyskland / 1) Belgien / 2) Schweiz / 3) Nederländerna
+geoa-0029 [Floder] I vilket bergsområde rinner Donau upp? | 0) Schwarzwald / 1) Karpaterna / 2) Harz / 3) Alperna
+geoa-0030 [Sjöar] Vilken sjö delas mellan Tyskland, Österrike och Schweiz? | 0) Chiemsee / 1) Genèvesjön / 2) Bodensjön / 3) Zürichsjön
+geoa-0031 [Floder] I vilket hav mynnar Rhen? | 0) Östersjön / 1) Medelhavet / 2) Nordsjön / 3) Engelska kanalen
+geoa-0032 [Floder] Vilken flod rinner genom Genèvesjön? | 0) Rhône / 1) Aare / 2) Inn / 3) Rhen
+geoa-0033 [Floder] Vilken flod flyter samman med Rhône i Lyon? | 0) Durance / 1) Isère / 2) Loire / 3) Saône
+geoa-0034 [Deltan och våtmarker] Mellan vilken flods två mynningsarmar ligger våtmarksområdet Camargue? | 0) Loire / 1) Garonne / 2) Rhône / 3) Seine
+geoa-0035 [Floder] Vilken är den längsta floden som bara flyter inom Frankrikes gränser? | 0) Rhône / 1) Loire / 2) Seine / 3) Garonne
+geoa-0036 [Längs floden] Vilken flod rinner genom Paris? | 0) Marne / 1) Loire / 2) Rhône / 3) Seine
+geoa-0037 [Mynningar] Var mynnar floden Seine? | 0) Nordsjön / 1) Biscayabukten / 2) Engelska kanalen / 3) Medelhavet
+geoa-0038 [Längs floden] Vid vilken flod ligger Toulouse? | 0) Loire / 1) Rhône / 2) Dordogne / 3) Garonne
+geoa-0039 [Längs floden] Vid vilken flod ligger Sevilla? | 0) Ebro / 1) Guadalquivir / 2) Tajo / 3) Guadiana
+geoa-0040 [Mynningar] Vid vilken stad mynnar floden Tajo i Atlanten? | 0) Vigo / 1) Lissabon / 2) Porto / 3) Cádiz
+geoa-0041 [Mynningar] Nära vilken flods mynning ligger den portugisiska staden Porto? | 0) Mondego / 1) Douro / 2) Minho / 3) Tajo
+geoa-0042 [Mynningar] I vilket hav mynnar Spaniens flod Ebro? | 0) Kantabriska havet / 1) Biscayabukten / 2) Medelhavet / 3) Atlanten
+geoa-0043 [Italienska vatten] Vilken är Italiens längsta flod? | 0) Arno / 1) Tibern / 2) Po / 3) Adige
+geoa-0044 [Italienska vatten] Vilken är den största staden som floden Po rinner igenom? | 0) Turin / 1) Verona / 2) Milano / 3) Bologna
+geoa-0045 [Italienska vatten] Vid vilken flod ligger Verona? | 0) Po / 1) Piave / 2) Arno / 3) Adige
+geoa-0046 [Donau] Vilken är Europas näst längsta flod? | 0) Dnepr / 1) Rhen / 2) Elbe / 3) Donau
+geoa-0047 [Donau] Vilken huvudstad passerar Donau mellan Wien och Budapest? | 0) Bratislava / 1) Zagreb / 2) Prag / 3) Ljubljana
+geoa-0048 [Donau] Genom eller längs hur många länder flyter Donau? | 0) Sex / 1) Tolv / 2) Tio / 3) Åtta
+geoa-0049 [Donau] I vilka två länder ligger Donaudeltat? | 0) Moldavien och Ukraina / 1) Rumänien och Ukraina / 2) Bulgarien och Rumänien / 3) Serbien och Rumänien
+geoa-0050 [Donau] Vilken flod mynnar i Donau vid Belgrad? | 0) Sava / 1) Tisza / 2) Morava / 3) Drava
+geoa-0051 [Längs floden] Vid vilken flod ligger Kiev? | 0) Bug / 1) Don / 2) Dnestr / 3) Dnepr
+geoa-0052 [Ryska vatten] Vilken flod rinner från sjön Ladoga till Sankt Petersburg? | 0) Neva / 1) Narva / 2) Svir / 3) Volchov
+geoa-0053 [Mynningar] I vilken vik mynnar floden Daugava (Düna)? | 0) Rigabukten / 1) Finska viken / 2) Pärnuviken / 3) Bottenviken
+geoa-0054 [Ryska vatten] I vilket höjdområde har Volga sina källor? | 0) Karpaterna / 1) Valdajhöjderna / 2) Uralbergen / 3) Kaukasus
+geoa-0055 [Ryska vatten] I vilket hav mynnar Volga? | 0) Svarta havet / 1) Vita havet / 2) Kaspiska havet / 3) Azovska sjön
+geoa-0056 [Längs floden] Vilken flod rinner genom Berlin? | 0) Elbe / 1) Spree / 2) Oder / 3) Main
+geoa-0057 [Brittiska öarna] Vilken är Irlands längsta flod? | 0) Liffey / 1) Boyne / 2) Barrow / 3) Shannon
+geoa-0058 [Brittiska öarna] Vilken är Storbritanniens längsta flod? | 0) Severn / 1) Trent / 2) Clyde / 3) Themsen
+geoa-0059 [Brittiska öarna] Vilken flod delar Dublin i en nordlig och en sydlig sida? | 0) Liffey / 1) Shannon / 2) Boyne / 3) Lee
+geoa-0060 [Namnets ursprung] Efter vilket vattendrag har Amsterdam fått sitt namn? | 0) Vecht / 1) Maas / 2) Amstel / 3) IJ
+geoa-0061 [Belgiska vatten] Vid vilken flod ligger den belgiska hamnstaden Antwerpen? | 0) Schelde / 1) Maas / 2) Senne / 3) Rhen
+geoa-0062 [Schweiz] Vilken flod passerar huvudstaden Bern? | 0) Limmat / 1) Rhône / 2) Rhen / 3) Aare
+geoa-0063 [Gränsfloder] Vilken flod bildar, tillsammans med Neisse, gräns mellan Tyskland och Polen? | 0) Spree / 1) Oder / 2) Elbe / 3) Wisła
+geoa-0064 [Kartans former] Vilket land liknar en stövel till formen? | 0) Italien / 1) Grekland / 2) Portugal / 3) Kroatien
+geoa-0065 [Brittiska öarna] Hur många riksdelar består Storbritannien av? | 0) Fem / 1) Tre / 2) Fyra / 3) Sex
+geoa-0066 [Dracula-land] I vilket land ligger det historiska landskapet Transsylvanien? | 0) Moldavien / 1) Ungern / 2) Rumänien / 3) Bulgarien
+geoa-0067 [Andra namn] Vilket land kallas ofta Holland i vardagligt tal? | 0) Danmark / 1) Luxemburg / 2) Belgien / 3) Nederländerna
+geoa-0068 [Halvöar] På vilken halvö ligger Spanien, Portugal och Andorra? | 0) Balkanhalvön / 1) Apenninska halvön / 2) Iberiska halvön / 3) Bretagne
+geoa-0069 [Halvöar] Vilka två småstater ligger, förutom Italien, på Apenninska halvön? | 0) San Marino och Vatikanstaten / 1) Monaco och Vatikanstaten / 2) Monaco och San Marino / 3) Malta och Vatikanstaten
+geoa-0070 [Semesterkuster] I vilket land ligger turistregionen Algarve? | 0) Spanien / 1) Portugal / 2) Grekland / 3) Italien
+geoa-0071 [Semesterkuster] Vid vilken spansk kust ligger Marbella och Torremolinos? | 0) Costa Blanca / 1) Costa del Sol / 2) Costa Brava / 3) Costa Dorada
+geoa-0072 [I Alperna] I vilket land ligger Dolomiterna? | 0) Slovenien / 1) Schweiz / 2) Österrike / 3) Italien
+geoa-0073 [Grekiska öar] Till vilken ögrupp hör Santorini? | 0) Sporaderna / 1) Kykladerna / 2) Joniska öarna / 3) Dodekanesos
+geoa-0074 [Vid Adriatiska havet] I vilket land ligger den murade gamla staden Dubrovnik? | 0) Kroatien / 1) Montenegro / 2) Albanien / 3) Slovenien
+geoa-0075 [Hav och vikar] Vilket hav ligger mellan Grekland och Turkiets västkust? | 0) Marmarasjön / 1) Egeiska havet / 2) Adriatiska havet / 3) Joniska havet
+geoa-0076 [Semesterkuster] I vilken italiensk region ligger Amalfikusten? | 0) Ligurien / 1) Kalabrien / 2) Kampanien / 3) Apulien
+geoa-0077 [Sjöar] I vilken region i norra Italien ligger Comosjön? | 0) Veneto / 1) Lombardiet / 2) Trentino / 3) Piemonte
+geoa-0078 [Sjöar] I vilket land ligger Plitvicesjöarna? | 0) Montenegro / 1) Slovenien / 2) Kroatien / 3) Bosnien och Hercegovina
+geoa-0079 [Sjöar] I vilket land ligger turistorten Bled med sin berömda sjö? | 0) Österrike / 1) Kroatien / 2) Slovenien / 3) Slovakien
+geoa-0080 [Alpbyar] I vilket land ligger den pittoreska sjöbyn Hallstatt? | 0) Österrike / 1) Slovenien / 2) Tyskland / 3) Schweiz
+geoa-0081 [Naturens under] I vilket land ligger kustklipporna Cliffs of Moher? | 0) Wales / 1) Frankrike / 2) Skottland / 3) Irland
+geoa-0082 [Kloster på klippor] I vilket land ligger klosterkomplexet Meteora? | 0) Bulgarien / 1) Grekland / 2) Serbien / 3) Cypern
+geoa-0083 [I Alperna] I vilken bergsregion i Schweiz ligger berget Jungfrau? | 0) Appenzell / 1) Engadin / 2) Ticino / 3) Berner Oberland
+geoa-0084 [Vallfartsorter] I vilket land ligger vallfartsorten Lourdes? | 0) Frankrike / 1) Italien / 2) Portugal / 3) Spanien
+geoa-0085 [Vallfartsorter] Vilken ort är Portugals viktigaste vallfartsmål? | 0) Fátima / 1) Braga / 2) Coimbra / 3) Évora
+geoa-0086 [Små stater] I vilket land ligger Monte Carlo? | 0) Italien / 1) Frankrike / 2) Monaco / 3) Andorra
+geoa-0087 [Atlantens öar] På vilken ögrupp ligger Portugals högsta punkt? | 0) Madeira / 1) Azorerna / 2) Kanarieöarna / 3) Kap Verde
+geoa-0088 [Skotska vatten] Vid vilken fjord ligger Edinburgh? | 0) Firth of Forth / 1) Moray Firth / 2) Firth of Clyde / 3) Solway Firth
+geoa-0089 [Kanalstäder] I vilket land ligger kanalstaden Brygge (Brügge)? | 0) Luxemburg / 1) Frankrike / 2) Belgien / 3) Nederländerna
+geoa-0090 [Alpstäder] Vid vilken flod ligger Salzburg? | 0) Donau / 1) Salzach / 2) Inn / 3) Mur
+geoa-0091 [Belgien] Vilken region i Belgien är mestadels nederländskspråkig? | 0) Flandern / 1) Vallonien / 2) Limburg / 3) Ardennerna
+geoa-0092 [Halvöar] Vilken fransk halvö avgränsas av Engelska kanalen i norr och Biscayabukten i söder? | 0) Normandie / 1) Vendée / 2) Cotentin / 3) Bretagne
+geoa-0093 [Historiska landskap] I vilket nuvarande land ligger det historiska landskapet Böhmen? | 0) Österrike / 1) Tjeckien / 2) Polen / 3) Slovakien
+geoa-0094 [Gränstrakter] Nära gränsen till vilket land ligger staden Tjernobyl i Ukraina? | 0) Belarus / 1) Polen / 2) Moldavien / 3) Ryssland
+geoa-0095 [Vallfartsorter] I vilken spansk region ligger vallfartsorten Santiago de Compostela? | 0) Navarra / 1) Kastilien och León / 2) Asturien / 3) Galicien
+geoa-0096 [Norska vatten] Vilken är Norges största insjö? | 0) Femunden / 1) Tyrifjorden / 2) Randsfjorden / 3) Mjøsa
+geoa-0097 [Norska vatten] Vilket är Norges längsta vattendrag? | 0) Numedalslågen / 1) Gudbrandsdalslågen / 2) Tana / 3) Glomma
+geoa-0098 [Norska öar] I vilket norskt fylke ligger ögruppen Lofoten? | 0) Trøndelag / 1) Nordland / 2) Finnmark / 3) Troms
+geoa-0099 [Fjordar] Tillsammans med vilken fjord blev Geirangerfjorden världsarv 2005? | 0) Sognefjorden / 1) Nærøyfjorden / 2) Hardangerfjorden / 3) Lysefjorden
+geoa-0100 [Ytterpunkter] Vad heter det europeiska fastlandets nordligaste punkt? | 0) Kinnarodden / 1) Kap Morris Jesup / 2) Nordkap / 3) Knivskjellodden
+geoa-0101 [Arktiska öar] Vilken är den största ön i ögruppen Svalbard? | 0) Spetsbergen / 1) Edgeøya / 2) Nordaustlandet / 3) Björnön
+geoa-0102 [Danska öar] Vilken är Danmarks största ö, om man bortser från Grönland? | 0) Lolland / 1) Själland / 2) Bornholm / 3) Fyn
+geoa-0103 [Gamla städer] Vilken stad brukar räknas som Danmarks äldsta? | 0) Ribe / 1) Roskilde / 2) Odense / 3) Århus
+geoa-0104 [Danska öar] På vilken dansk ö ligger Odense? | 0) Falster / 1) Själland / 2) Lolland / 3) Fyn
+geoa-0105 [Vid polcirkeln] Vilken finsk stad, med tomtelandet Santa Park, ligger vid norra polcirkeln? | 0) Enare / 1) Uleåborg / 2) Rovaniemi / 3) Kemi
+geoa-0106 [Finska sjöar] Vilken finsk stad ligger mellan sjöarna Näsijärvi och Pyhäjärvi? | 0) Jyväskylä / 1) Lahtis / 2) Tammerfors / 3) Tavastehus
+geoa-0107 [Finska vatten] Vilken är Finlands längsta älv? | 0) Kymmene älv / 1) Kemi älv / 2) Torne älv / 3) Ule älv
+geoa-0108 [Finska sjöar] Vilken är Finlands näst största sjö? | 0) Päijänne / 1) Enare träsk / 2) Näsijärvi / 3) Pielisjärvi
+geoa-0109 [Isländska vatten] Vilket isländskt vattenfall omnämns ofta som Europas mäktigaste? | 0) Goðafoss / 1) Gullfoss / 2) Skógafoss / 3) Dettifoss
+geoa-0110 [Isländska under] Vilken isländsk het källa har gett namn åt alla gejsrar? | 0) Geysir / 1) Blå lagunen / 2) Deildartunguhver / 3) Strokkur
+geoa-0111 [Isländska städer] Vilken är den största staden på norra Island? | 0) Húsavík / 1) Akureyri / 2) Egilsstaðir / 3) Ísafjörður
+geoa-0112 [Världsarv i norr] Vilket finländskt område blev 2006 en utvidgning av världsarvet Höga kusten? | 0) Åland / 1) Skärgårdshavet / 2) Karlö / 3) Kvarken
+geoa-0113 [Smeknamn] Vilken norsk stad kallas ofta Nordens Paris och Porten till Ishavet? | 0) Narvik / 1) Bodø / 2) Hammerfest / 3) Tromsø
+geoa-0114 [Isländska toppar] Vilken är Islands högsta topp? | 0) Hvannadalshnjúkur / 1) Hekla / 2) Snæfell / 3) Herðubreið
+geoa-0115 [Färöarna] Vilket är Färöarnas högsta berg? | 0) Gráfelli / 1) Hekla / 2) Kopsenni / 3) Slættaratindur
+geoa-0116 [Svenska sjöar] Vilken är Sveriges näst största sjö? | 0) Mälaren / 1) Hjälmaren / 2) Storsjön / 3) Vättern
+geoa-0117 [Svenska öar] Vilken är Sveriges näst största ö? | 0) Hisingen / 1) Orust / 2) Värmdö / 3) Öland
+geoa-0118 [Svenska öar] Vilken är den största ön i Vättern? | 0) Ven / 1) Kållandsö / 2) Visingsö / 3) Selaön
+geoa-0119 [Svenska öar] Vilken ö är både Mälarens största och Sveriges största insjö-ö? | 0) Kållandsö / 1) Visingsö / 2) Adelsö / 3) Selaön
+geoa-0120 [Svenska vatten] Vilket vattendrag räknas vanligen som Sveriges längsta? | 0) Ume älv / 1) Dalälven / 2) Torne älv / 3) Göta älv–Klarälven
+geoa-0121 [Svenska städer] Vilken å rinner genom centrala Uppsala? | 0) Svartån / 1) Arbogaån / 2) Eskilstunaån / 3) Fyrisån
+geoa-0122 [Svenska städer] Vilken är Sveriges sydligaste stad? | 0) Trelleborg / 1) Malmö / 2) Ystad / 3) Simrishamn
+geoa-0123 [Västgötaberg] Vid vilken sjö ligger berget Kinnekulle? | 0) Vänern / 1) Vättern / 2) Mälaren / 3) Hjälmaren
+geoa-0124 [Västgötaberg] Vilken stad ligger vid foten av platåberget Billingen? | 0) Skara / 1) Lidköping / 2) Falköping / 3) Skövde
+geoa-0125 [Svenska öar] Utanför vilken ö ligger fågelön Stora Karlsö? | 0) Fårö / 1) Gotland / 2) Öland / 3) Gotska Sandön
+geoa-0126 [Svenska landskap] Vilket är Sveriges till ytan största landskap? | 0) Lappland / 1) Jämtland / 2) Härjedalen / 3) Norrbotten
+geoa-0127 [Svenska sjöar] Vilken sjö i Kiruna kommun är Skandinaviens största fjällsjö? | 0) Stora Lulevatten / 1) Akkajaure / 2) Hornavan / 3) Torneträsk
+geoa-0128 [Svenska skogar] Norr om vilken vik ligger skogs- och bergsområdet Kolmården? | 0) Slätbaken / 1) Valdemarsviken / 2) Gamlebyviken / 3) Bråviken
+geoa-0129 [Skärgården] Ungefär hur många öar, holmar och skär har Stockholms skärgård? | 0) Omkring 10 000 / 1) Över 24 000 / 2) Över 80 000 / 3) Omkring 3 000
+geoa-0130 [Kända gator] I vilken stad ligger boulevarden La Rambla? | 0) Madrid / 1) Valencia / 2) Barcelona / 3) Sevilla
+geoa-0131 [Kända gator] I vilken stad ligger avenyn Champs-Élysées? | 0) Marseille / 1) Lyon / 2) Bryssel / 3) Paris
+geoa-0132 [Kända gator] I vilken stad ligger avenyn Unter den Linden? | 0) Berlin / 1) Hamburg / 2) München / 3) Wien
+geoa-0133 [Torg och platser] I vilken stad ligger Röda torget? | 0) Moskva / 1) Sankt Petersburg / 2) Minsk / 3) Kiev
+geoa-0134 [Torg och platser] I vilken stad ligger Markusplatsen? | 0) Milano / 1) Rom / 2) Venedig / 3) Florens
+geoa-0135 [Torg och platser] I vilken stad ligger torget Grand-Place? | 0) Bryssel / 1) Antwerpen / 2) Lille / 3) Amsterdam
+geoa-0136 [Torg och platser] I vilken stad ligger Trafalgar Square? | 0) Manchester / 1) Edinburgh / 2) Dublin / 3) London
+geoa-0137 [Stadsdelar] Vilken stadsdel i norra Paris ligger på en 129 meter hög kulle? | 0) Quartier latin / 1) Belleville / 2) Montmartre / 3) Marais
+geoa-0138 [Stadsparker] I vilken stad ligger parken Prater med sitt berömda pariserhjul? | 0) Wien / 1) München / 2) Budapest / 3) Prag
+geoa-0139 [Stadsdelar] I vilken stad är Alfama den äldsta stadsdelen? | 0) Lissabon / 1) Porto / 2) Sevilla / 3) Granada
+geoa-0140 [Stadsdelar] Vilken stads historiska centrum kallas Plaka? | 0) Nicosia / 1) Aten / 2) Thessaloniki / 3) Istanbul
+geoa-0141 [Medelhavsöar] Till vilket land hör ön Ibiza? | 0) Frankrike / 1) Grekland / 2) Italien / 3) Spanien
+geoa-0142 [Grekiska öar] Vilken är den största ön i ögruppen Tolvöarna (Dodekanesos)? | 0) Karpathos / 1) Rhodos / 2) Patmos / 3) Kos
+geoa-0143 [Medelhavsöar] I vilken bukt ligger ön Capri? | 0) Tarantobukten / 1) Neapelbukten / 2) Salernobukten / 3) Genuabukten
+geoa-0144 [Brittiska öarna] Vilken är Englands största ö, bortsett från Storbritannien självt? | 0) Anglesey / 1) Isle of Man / 2) Isle of Wight / 3) Lundy
+geoa-0145 [Öar i Nordsjön] I vilket hav ligger den tyska ön Helgoland? | 0) Nordsjön / 1) Norska havet / 2) Östersjön / 3) Engelska kanalen
+geoa-0146 [Öar i Östersjön] Till vilket land hör ön Ösel (Saaremaa)? | 0) Estland / 1) Ryssland / 2) Finland / 3) Lettland
+geoa-0147 [Medelhavsöar] Vilken är Maltas näst största ö? | 0) Gozo / 1) Lampedusa / 2) Pantelleria / 3) Comino
+geoa-0148 [Öar i Östersjön] Vilken ö i Östersjön delas mellan Tyskland och Polen? | 0) Usedom / 1) Wolin / 2) Rügen / 3) Fehmarn
+geoa-0149 [Kända öar] Vilken är Europas största ö? | 0) Sicilien / 1) Island / 2) Irland / 3) Storbritannien
+geoa-0150 [Sund och kanaler] Vilket sund skiljer Korsika från Sardinien? | 0) Siciliensundet / 1) Messinasundet / 2) Bonifaciosundet / 3) Otrantosundet
+geoa-0151 [Sund och kanaler] Vilket sund skiljer Italien från Albanien? | 0) Messinasundet / 1) Otrantosundet / 2) Dardanellerna / 3) Bonifaciosundet
+geoa-0152 [Sund och kanaler] Vilket sund förbinder Egeiska havet med Marmarasjön? | 0) Kertjsundet / 1) Dardanellerna / 2) Bosporen / 3) Otrantosundet
+geoa-0153 [Hav och vikar] Vilket innanhav ligger mellan Bosporen och Dardanellerna? | 0) Azovska sjön / 1) Svarta havet / 2) Marmarasjön / 3) Egeiska havet
+geoa-0154 [Grävda kanaler] Vilka två vatten förbinder Korinthkanalen i Grekland? | 0) Korintiska viken och Kretahavet / 1) Egeiska havet och Marmarasjön / 2) Korintiska viken och Saroniska bukten / 3) Joniska havet och Adriatiska havet
+geoa-0155 [Grävda kanaler] Vilken kanal genom Schleswig-Holstein förbinder Östersjön med Nordsjön? | 0) Mittellandkanalen / 1) Kielkanalen / 2) Elbe-Lübeck-kanalen / 3) Ludwigkanalen
+geoa-0156 [Rekordvatten] Vilket hav räknas som världens grundaste? | 0) Östersjön / 1) Azovska sjön / 2) Vita havet / 3) Marmarasjön
+geoa-0157 [Hav och vikar] Vid vilket hav ligger den ryska hamnstaden Archangelsk? | 0) Barents hav / 1) Östersjön / 2) Vita havet / 3) Karahavet
+geoa-0158 [Hav och vikar] Vilken bukt i Atlanten ligger i hörnet mellan Frankrike och Spanien? | 0) Lionbukten / 1) Engelska kanalen / 2) Biscayabukten / 3) Cádizbukten
+geoa-0159 [Över kanalen] Vilken fransk stad ligger vid Doverkanalen, mitt emot Dover? | 0) Le Havre / 1) Calais / 2) Cherbourg / 3) Brest
+geoa-0160 [Landvinning] Vilken nederländsk sjö uppstod 1932 när en damm byggdes i Zuiderzee? | 0) Waddenzee / 1) IJsselmeer / 2) Markermeer / 3) Oosterschelde
+geoa-0161 [Arktiska vatten] Vilket hav ligger mellan Kolahalvön, Svalbard och Novaja Zemlja? | 0) Vita havet / 1) Barents hav / 2) Karahavet / 3) Norska havet
+geoa-0162 [Hav och vikar] Vilket innanhav skiljer Irland från Storbritannien? | 0) Norska havet / 1) Nordsjön / 2) Irländska sjön / 3) Keltiska havet
+geoa-0163 [Sund och kanaler] Vilket sund skiljer Irland från Skottland? | 0) Pentland Firth / 1) Sankt Georgskanalen / 2) Nordkanalen / 3) Doverkanalen
+geoa-0164 [Hav och vikar] Vilket hav ligger mellan Apenninska halvön, Sicilien, Sardinien och Korsika? | 0) Joniska havet / 1) Liguriska havet / 2) Adriatiska havet / 3) Tyrrenska havet
+geoa-0165 [Europas tak] Vilket berg i Kaukasus räknas som Europas högsta? | 0) Mont Blanc / 1) Elbrus / 2) Dufourspitze / 3) Kazbek
+geoa-0166 [Ytterpunkter] I vilket engelskt grevskap ligger udden Land's End? | 0) Cornwall / 1) Dorset / 2) Devon / 3) Kent
+geoa-0167 [Ytterpunkter] Vad heter det europeiska fastlandets västligaste punkt? | 0) Kap Finisterre / 1) Kap Roca / 2) Land's End / 3) Kap São Vicente
+geoa-0168 [Gränssjöar] Vilken stor sjö ligger på gränsen mellan Estland och Ryssland? | 0) Peipus / 1) Ladoga / 2) Ilmen / 3) Onega
+geoa-0169 [Gränssjöar] Mellan vilka två länder ligger Ohridsjön, en av världens äldsta sjöar? | 0) Serbien och Nordmakedonien / 1) Albanien och Nordmakedonien / 2) Bulgarien och Nordmakedonien / 3) Grekland och Albanien
+geoa-0170 [Skotska vatten] Vilken är den till ytan största sjön på ön Storbritannien? | 0) Lough Neagh / 1) Windermere / 2) Loch Lomond / 3) Loch Ness
+geoa-0171 [Gränssjöar] Vilken sjö utgör Schweiz lägsta punkt? | 0) Bodensjön / 1) Genèvesjön / 2) Lago Maggiore / 3) Luganosjön
+geoa-0172 [Gränssjöar] Mellan vilka två länder delas Genèvesjön? | 0) Schweiz och Frankrike / 1) Frankrike och Italien / 2) Schweiz och Tyskland / 3) Schweiz och Italien
+geoa-0173 [Sjöar] Vilken är Europas näst största sjö? | 0) Vänern / 1) Onega / 2) Saimen / 3) Peipus
+geoa-0174 [Vattenfall] Nära vilken schweizisk stad ligger Rhenfallet? | 0) Luzern / 1) Zürich / 2) Basel / 3) Schaffhausen
+geoa-0175 [Donau] Vad heter Donaus trånga passage på gränsen mellan Rumänien och Serbien? | 0) Wachau / 1) Donaukröken / 2) Devinporten / 3) Järnporten
+geoa-0176 [Under jord] I vilket land ligger Postojnagrottan? | 0) Slovenien / 1) Österrike / 2) Italien / 3) Kroatien
+geoa-0177 [Bergspass] Mellan vilka två länder går Brennerpasset? | 0) Österrike och Italien / 1) Österrike och Tyskland / 2) Schweiz och Italien / 3) Frankrike och Italien
+geoa-0178 [Frankrikes landskap] Vilket höglandsområde täcker en sjättedel av Frankrikes yta? | 0) Vogeserna / 1) Ardennerna / 2) Centralmassivet / 3) Jurabergen
+geoa-0179 [Glaciärer] Vilken är Alpernas största glaciär? | 0) Rhôneglaciären / 1) Mer de Glace / 2) Aletsch / 3) Pasterze
+geoa-0180 [Djupa raviner] Vilken flod i Montenegro har grävt ut Europas djupaste kanjon? | 0) Morača / 1) Drina / 2) Tara / 3) Neretva
+geoa-0181 [Förr hette den] Vilken stad hette Leningrad mellan 1924 och 1991? | 0) Kaliningrad / 1) Volgograd / 2) Sankt Petersburg / 3) Moskva
+geoa-0182 [Förr hette den] Vilken rysk stad hette Stalingrad mellan 1925 och 1961? | 0) Volgograd / 1) Saratov / 2) Samara / 3) Kazan
+geoa-0183 [Byte av namn] Vilken polsk stad hette på tyska och äldre svenska Danzig? | 0) Gdańsk / 1) Poznań / 2) Wrocław / 3) Szczecin
+geoa-0184 [Byte av namn] Vilken polsk stad hette tidigare Breslau? | 0) Wrocław / 1) Poznań / 2) Kraków / 3) Szczecin
+geoa-0185 [Byte av namn] Vilken stad var på svenska länge känd under det tyska namnet Pressburg? | 0) Bratislava / 1) Brno / 2) Budapest / 3) Ljubljana
+geoa-0186 [Byte av namn] Vilken stad hette tidigare Reval på tyska, danska och svenska? | 0) Tartu / 1) Tallinn / 2) Narva / 3) Riga
+geoa-0187 [Spanska regioner] I vilken spansk region ligger Barcelona? | 0) Valencia / 1) Aragonien / 2) Baskien / 3) Katalonien
+geoa-0188 [Frankrikes landskap] Vilken historisk provins ligger mellan Rhône, Medelhavet och Alperna? | 0) Provence / 1) Dauphiné / 2) Savojen / 3) Languedoc
+geoa-0189 [Spanska regioner] Vilken spansk region har Sevilla som huvudort? | 0) Kastilien-La Mancha / 1) Andalusien / 2) Murcia / 3) Extremadura
+geoa-0190 [Innanhav] Vilket hav ligger mellan Europa, Afrika och Asien? | 0) Arabiska havet / 1) Medelhavet / 2) Röda havet / 3) Svarta havet
+geoa-0191 [Hamnstäder] Vid vilket hav ligger Odessa? | 0) Azovska sjön / 1) Kaspiska havet / 2) Svarta havet / 3) Östersjön
+geoa-0192 [Öarnas städer] På vilken ö ligger staden Palma? | 0) Ibiza / 1) Mallorca / 2) Menorca / 3) Sardinien
+geoa-0193 [På eget språk] Vilket land heter Elláda på det egna språket? | 0) Bulgarien / 1) Albanien / 2) Grekland / 3) Cypern
+geoa-0194 [På eget språk] Vilket land heter Shqipëria på det egna språket? | 0) Albanien / 1) Nordmakedonien / 2) Montenegro / 3) Bulgarien
+geoa-0195 [Italienska kuster] I vilken italiensk region ligger kuststräckan Cinque Terre? | 0) Kampanien / 1) Piemonte / 2) Ligurien / 3) Toscana
+geoa-0196 [Vulkanön] I vilket land ligger vulkanen Hekla? | 0) Italien / 1) Grekland / 2) Norge / 3) Island
+geoa-0197 [Tre floder] Vilken bayersk stad ligger där Inn och Ilz flyter ut i Donau? | 0) Regensburg / 1) Ulm / 2) Ingolstadt / 3) Passau
+geoa-0198 [Gränsstäder] Vilken schweizisk stad ligger vid gränsen till både Frankrike och Tyskland? | 0) Luzern / 1) Genève / 2) Basel / 3) Zürich
+geoa-0199 [Spanska regioner] I vilken spansk region ligger Bilbao? | 0) Baskien / 1) Kantabrien / 2) Asturien / 3) Navarra
+geoa-0200 [Frankrikes landskap] Vilken tidigare fransk provins var Strasbourg huvudort i? | 0) Lothringen / 1) Champagne / 2) Bourgogne / 3) Alsace
+geoa-0201 [Tyska delstater] I vilket förbundsland ligger Köln? | 0) Niedersachsen / 1) Rheinland-Pfalz / 2) Hessen / 3) Nordrhein-Westfalen
+geoa-0202 [Tyska delstater] Vilket förbundslands huvudstad är Dresden? | 0) Brandenburg / 1) Sachsen / 2) Sachsen-Anhalt / 3) Thüringen
+geoa-0203 [Språkgränser] Vilken schweizisk kanton är, tillsammans med delar av Graubünden, landets italiensktalande del? | 0) Valais / 1) Ticino / 2) Uri / 3) Genève
+geoa-0204 [Längs floden] Vid vilken flod ligger Glasgow? | 0) Clyde / 1) Tay / 2) Tweed / 3) Forth
+geoa-0205 [Mynningar] Vid vilken flods mynning ligger Liverpool? | 0) Humber / 1) Severn / 2) Mersey / 3) Themsen
+geoa-0206 [Tyska floder] Vilken flod flyter genom Stuttgart? | 0) Main / 1) Mosel / 2) Neckar / 3) Isar
+geoa-0207 [Spanska floder] Vid vilken flod ligger Madrid? | 0) Manzanares / 1) Tajo / 2) Ebro / 3) Guadiana
+geoa-0208 [Baltiska floder] Vid sammanflödet av Vilnia och vilken flod ligger Vilnius? | 0) Daugava / 1) Neman / 2) Venta / 3) Neris
+geoa-0209 [Grannar emellan] Vilka tre stater brukar räknas till Baltikum? | 0) Estland, Lettland och Belarus / 1) Estland, Lettland och Litauen / 2) Lettland, Litauen och Polen / 3) Finland, Estland och Lettland
+geoa-0210 [Små stater] Inom vilken stad ligger Vatikanstaten som en enklav? | 0) Neapel / 1) Florens / 2) Milano / 3) Rom
+geoa-0211 [Irländska vatten] Vilken är de Brittiska öarnas största insjö? | 0) Lough Corrib / 1) Loch Lomond / 2) Loch Ness / 3) Lough Neagh
+geoa-0212 [Gränssjöar] Vilken stäppsjö ligger på gränsen mellan Österrike och Ungern? | 0) Neusiedlersjön / 1) Balaton / 2) Chiemsee / 3) Wörthersee
+geoa-0213 [Norr om polcirkeln] Vilken är den största staden norr om norra polcirkeln? | 0) Norilsk / 1) Tromsø / 2) Murmansk / 3) Archangelsk
+geoa-0214 [Skotska öar] Vilken skotsk ögrupp ligger mellan Orkneyöarna, Färöarna och Norge? | 0) Kanalöarna / 1) Hebriderna / 2) Shetlandsöarna / 3) Scillyöarna
+geoa-0215 [Skotska öar] Vilken är den största ön i Hebriderna? | 0) Mull / 1) Skye / 2) Lewis and Harris / 3) Islay
+geoa-0216 [Grekiska halvöar] Vilken grekisk halvö skiljs från övriga fastlandet av Korintiska viken och näset? | 0) Mani / 1) Peloponnesos / 2) Chalkidike / 3) Attika
+geoa-0217 [Halvöar] Till vilket land hör nästan hela halvön Istrien? | 0) Italien / 1) Kroatien / 2) Montenegro / 3) Slovenien
+geoa-0218 [Vid Adriatiska havet] I vilket land ligger Kotorbukten? | 0) Montenegro / 1) Slovenien / 2) Albanien / 3) Kroatien
+geoa-0219 [Tre floder] I vilken tysk stad flyter Mosel ihop med Rhen? | 0) Koblenz / 1) Trier / 2) Bonn / 3) Mainz
+geoa-0220 [Nöjesparker] I vilken stad ligger nöjesparken Tivoli, mittemot centralstationen? | 0) Helsingfors / 1) Oslo / 2) Göteborg / 3) Köpenhamn
+geoa-0221 [Polska städer] I vilket land ligger Kraków? | 0) Slovakien / 1) Polen / 2) Ukraina / 3) Tjeckien
+geoa-0222 [Skotska städer] Vilken är Skottlands största stad? | 0) Edinburgh / 1) Dundee / 2) Aberdeen / 3) Glasgow
+geoa-0223 [Grannländer] Vilket är Danmarks enda grannland på land? | 0) Tyskland / 1) Polen / 2) Nederländerna / 3) Sverige
+geoa-0224 [Grannländer] Mot vilka länder har Norge landgräns, förutom Sverige? | 0) Finland och Island / 1) Ryssland och Finland / 2) Ryssland och Estland / 3) Finland och Danmark
+geoa-0225 [Grannländer] Mot vilka två länder har Estland landgräns? | 0) Lettland och Litauen / 1) Ryssland och Lettland / 2) Ryssland och Litauen / 3) Finland och Lettland
+geoa-0226 [Grannländer] Vilket land gränsar Litauen till i norr? | 0) Belarus / 1) Lettland / 2) Estland / 3) Polen
+geoa-0227 [Grannländer] Vilka två länder gränsar till Moldavien? | 0) Rumänien och Ukraina / 1) Rumänien och Bulgarien / 2) Ungern och Rumänien / 3) Ukraina och Belarus
+geoa-0228 [Brittiska öarna] Vilken del av Storbritannien ligger på ön Irland? | 0) Skottland / 1) Isle of Man / 2) Nordirland / 3) Wales
+geoa-0229 [På franska] Vad kallas Franska rivieran på franska? | 0) Côte d'Azur / 1) Côte d'Opale / 2) Côte d'Argent / 3) Côte Vermeille
+geoa-0230 [Landets tak] Vilket är Kretas högsta berg? | 0) Dikti / 1) Lefka Ori / 2) Taygetos / 3) Psiloritis
+geoa-0231 [Landets tak] Vilket är Balkanhalvöns högsta berg? | 0) Vihren / 1) Olympos / 2) Musala / 3) Triglav
+geoa-0232 [Landets tak] Vilket är Irlands högsta berg? | 0) Croagh Patrick / 1) Lugnaquilla / 2) Slieve Donard / 3) Carrantuohill
+geoa-0233 [Halvöar] Vilken halvö ligger mellan Dardanellerna och Sarosbukten? | 0) Gallipoli / 1) Peloponnesos / 2) Krim / 3) Chalkidike
+geoa-0234 [Stadsparker] I vilken stad ligger Phoenix Park, en av Europas största stadsparker? | 0) Edinburgh / 1) Belfast / 2) Cardiff / 3) Dublin
+geoa-0235 [Grannländer] Vilket land gränsar till Grekland i öster? | 0) Albanien / 1) Turkiet / 2) Bulgarien / 3) Nordmakedonien
+geoa-0236 [Brittiska landskap] I vilken del av Storbritannien ligger Lake District? | 0) England / 1) Wales / 2) Nordirland / 3) Skottland
+geoa-0237 [Brittiska landskap] I vilken historisk region i Skottland ligger Loch Ness? | 0) Southern Uplands / 1) Hebriderna / 2) Skotska lågländerna / 3) Skotska högländerna
+geoa-0238 [Smeknamn] Vilken stad kallas ibland Nordens Aten? | 0) Dublin / 1) Stockholm / 2) Köpenhamn / 3) Edinburgh
+geoa-0239 [Bergskedjor] Vilken bergskedja löper från norr till söder genom den italienska halvön? | 0) Dinariska alperna / 1) Alperna / 2) Dolomiterna / 3) Apenninerna
+geoa-0240 [Smeknamn] Vilken tysk stad kallas ofta Elbflorenz, Florens vid Elbe? | 0) Magdeburg / 1) Dresden / 2) Meissen / 3) Hamburg
+geoa-0241 [Kända trappor] I vilken stad ligger Spanska trappan? | 0) Barcelona / 1) Madrid / 2) Rom / 3) Florens
+geoa-0242 [Stockholm] På vilken holme är Stockholms Gamla stan uppbyggd? | 0) Stadsholmen / 1) Helgeandsholmen / 2) Riddarholmen / 3) Skeppsholmen
+geoa-0243 [Kända gator] Vilken stads huvudgata är Nevskij prospekt? | 0) Minsk / 1) Moskva / 2) Kiev / 3) Sankt Petersburg
+geoa-0244 [Torg och platser] I vilken stad ligger platsen Puerta del Sol? | 0) Lissabon / 1) Valencia / 2) Madrid / 3) Sevilla
+geoa-0245 [Torg och platser] I vilken stad ligger Václavplatsen (Wenzelplatsen)? | 0) Prag / 1) Budapest / 2) Bratislava / 3) Warszawa
+geoa-0246 [Atlantens öar] I vilket världshav ligger Kanarieöarna? | 0) Medelhavet / 1) Indiska oceanen / 2) Atlanten / 3) Stilla havet
+geoa-0247 [På eget språk] Vilket land heter Éire på iriska? | 0) Wales / 1) Skottland / 2) Irland / 3) Island
+geoa-0248 [På eget språk] Vilken riksdel i Storbritannien heter Cymru på sitt eget språk? | 0) Wales / 1) Skottland / 2) Cornwall / 3) Nordirland
+geoa-0249 [På eget språk] Vilket land heter Suomi på det egna språket? | 0) Finland / 1) Estland / 2) Ungern / 3) Island
+geoa-0250 [Mellan två kontinenter] Vilket land ligger på den afrikanska sidan av Gibraltar sund? | 0) Marocko / 1) Algeriet / 2) Libyen / 3) Tunisien
+geoa-0251 [Kartans former] Vilket land kallas ofta l'hexagone efter formen på sin europeiska fastlandsdel? | 0) Frankrike / 1) Spanien / 2) Schweiz / 3) Belgien
+geoa-0252 [Fjällkedjan] Vilken fjällrygg utgör på vissa breddgrader gräns mellan Sverige och Norge? | 0) Dovrefjell / 1) Sarek / 2) Kölen / 3) Jotunheimen

@@ -6,6 +6,7 @@ Everything the server and every client must agree on. Plain TypeScript, consumed
 | --- | --- |
 | `config.ts` | `APP_NAME`, round and set sizes, timings, the invite-code alphabet |
 | `contract.ts` | zod schemas for every HTTP and WebSocket payload, plus the `routes` table |
+| `taxonomy.ts`, `categories.ts` | the categories (id, Swedish and English name), copied from `questions/taxonomy.json` by `npm run categories`; older category names and what replaced them |
 | `questions.ts`, `bank.ts` | question schema, validation, the active Swedish bank |
 | `select.ts` | category choices, round selection (unseen first, mixed scope, never quarantined), fixed pool sets |
 | `slots.ts` | one player's attempt at one question: option order, clock, verdict |
@@ -94,9 +95,9 @@ Suspicion never quarantines by itself; it puts the question on the review list.
 ## Pool sets
 
 `poolCatalog(bank)` builds every set there is: the mixed sets (`s001`, `s002`, …) from the
-whole bank and each category's own sets (`geografi-001`, `djur-och-natur-001`, …) from that
-category's questions. The category is part of the id, so mixed and category sets can never
-collide. A question is in one mixed set and in one set of its category. A category with
+whole bank and each category's own sets (`geografi-001`, `natur-och-vader-001`, …) from that
+category's questions. The category's id from the taxonomy is part of the set id, so mixed and
+category sets can never collide. A question is in one mixed set and in one set of its category. A category with
 fewer than ten questions has no set yet; leftovers that don't fill a set are left out.
 
 `nextPoolSet` chooses for a player: a begun set first, otherwise the unplayed set with the
@@ -104,7 +105,7 @@ fewest questions the player has already seen (in duels or other sets), lowest nu
 tie. A new player therefore starts on set 1, which keeps players together on the same sets.
 A set that contains a quarantined question is skipped.
 
-`POST /api/pool/next` takes `{ "category": "Geografi" }`, or nothing for the mixed sets, and
+`POST /api/pool/next` takes `{ "category": "Geografi" }` (the Swedish name, the id or an older name), or nothing for the mixed sets, and
 `GET /api/pool` returns how many sets exist and are finished, mixed and per category.
 
 The layout is deterministic for a given bank and changes when the bank changes.

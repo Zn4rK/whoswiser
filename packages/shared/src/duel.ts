@@ -3,6 +3,7 @@
  * DuelDO and the browser's LocalBackend both run this file, so the demo and the
  * server can't drift apart. Functions mutate `state`; callers persist it.
  */
+import { canonicalCategory } from "./categories";
 import { DUEL_ROUNDS, QUESTIONS_PER_ROUND, TURN_TIME_MS } from "./config";
 import type { AnswerRequest, AnswerResult, DuelView, QuestionView, Seat, User } from "./contract";
 import { GameError } from "./errors";
@@ -105,7 +106,7 @@ export function joinDuel(state: DuelState, user: User, now: number): void {
 
 export function offeredCategories(state: DuelState, bank: Bank, round: number): string[] {
   const previous = state.rounds[round - 1]?.category ?? null;
-  return categoryChoices(bank, usedQuestionIds(state), previous, createRng(`${state.id}:categories:${round}`));
+  return categoryChoices(bank, usedQuestionIds(state), previous && canonicalCategory(previous), createRng(`${state.id}:categories:${round}`));
 }
 
 /** Starts a round. `seen` is every question id either player has had before; `blocked` are quarantined ids. */

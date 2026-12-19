@@ -58,17 +58,26 @@ No D1, KV or R2 is needed: all state is in Durable Object SQLite storage.
 
 ## Questions
 
-`packages/shared/src/questions/bank.sv.json` is the active bank: 1 438 Swedish questions, each with a
+`packages/shared/src/questions/bank.sv.json` is the active bank: Swedish questions in the categories of
+`questions/taxonomy.json`, each with a
 Wikipedia source and a verbatim evidence passage that a script verifies, and each answered blind by a
 second model. The pipeline lives in `questions/`. Refresh the app bank with:
 
 ```sh
 npm run questions -- path/to/sv.json   # default: questions/sv.json, else the seed
+npm run categories                     # after a change to questions/taxonomy.json
 npm test                               # validates the schema and that a duel and a pool set can be filled
 ```
 
-The script drops `evidence` and `answer_aliases`, so editorial data never reaches a bundle.
-`source` is kept and shown to the player after they have answered; `scope` and `english_ok` are kept too.
+The script ships only what the app reads: `id`, `category`, `topic`, `question`, `options`, `answer`,
+`difficulty`, `explanation`, `scope` and `source` (title and link, shown to the player after they have
+answered). `evidence`, `answer_aliases`, tags and the rest of the editorial data never reach a bundle.
+
+The categories live in `packages/shared/src/taxonomy.ts`, a generated copy of `questions/taxonomy.json`;
+the app never reads `questions/` at runtime. A new category needs a stage colour in
+`apps/web/src/ui/theme.ts` (the typecheck says so, and a test holds every colour to 4.5:1 against white text).
+Names from older banks ("Djur och natur", "Film & TV", …) are mapped to their successors in
+`packages/shared/src/categories.ts`.
 
 ## How the pieces fit
 

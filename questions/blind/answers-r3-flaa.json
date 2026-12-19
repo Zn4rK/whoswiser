@@ -1,0 +1,1556 @@
+[
+ {
+  "id": "flaa-0001",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0002",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0003",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0004",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0005",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0006",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0007",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0008",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0009",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0010",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0011",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0012",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0013",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0014",
+  "answer": 3,
+  "confidence": "medium",
+  "flag": "Cetinje is historic/old royal capital; Podgorica official"
+ },
+ {
+  "id": "flaa-0015",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0016",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0017",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0018",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0019",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0020",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0021",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0022",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0023",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0024",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0025",
+  "answer": 0,
+  "confidence": "medium",
+  "flag": "Nafplio capital from 1823/1829 to 1834; dates imprecise"
+ },
+ {
+  "id": "flaa-0026",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0027",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0028",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0029",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0030",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0031",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0032",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0033",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0034",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0035",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": "Renamed Kristiania 1624; renamed Oslo 1925 not 1924"
+ },
+ {
+  "id": "flaa-0036",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0037",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0038",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0039",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0040",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0041",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0042",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0043",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0044",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0045",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0046",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0047",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0048",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0049",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0050",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0051",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0052",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0053",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0054",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0055",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0056",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0057",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0058",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0059",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0060",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0061",
+  "answer": 1,
+  "confidence": "medium",
+  "flag": "Sucre constitutional; La Paz seat of government - pair with 62; fine"
+ },
+ {
+  "id": "flaa-0062",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0063",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0064",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0065",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0066",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0067",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0068",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0069",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0070",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0071",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0072",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0073",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0074",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0075",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0076",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0077",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0078",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0079",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0080",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0081",
+  "answer": 3,
+  "confidence": "medium",
+  "flag": "Quebec City was capital 1859-65; also alternated Toronto/Quebec earlier"
+ },
+ {
+  "id": "flaa-0082",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0083",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0084",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0085",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0086",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0087",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0088",
+  "answer": 0,
+  "confidence": "low",
+  "flag": "Reason for vertical stripes is debated; Dutch flag distinction is one theory"
+ },
+ {
+  "id": "flaa-0089",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0090",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0091",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0092",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0093",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0094",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0095",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0096",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0097",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0098",
+  "answer": 1,
+  "confidence": "medium",
+  "flag": "Latvia fits (narrow white band); Austria has equal bands - check"
+ },
+ {
+  "id": "flaa-0099",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": "Legend: belt (bälte) kept stripe white"
+ },
+ {
+  "id": "flaa-0100",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0101",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0102",
+  "answer": 3,
+  "confidence": "medium",
+  "flag": "Interpretations vary"
+ },
+ {
+  "id": "flaa-0103",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0104",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0105",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0106",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0107",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0108",
+  "answer": 0,
+  "confidence": "low",
+  "flag": "Green meaning disputed; attributed to hope, sometimes Vasco da Gama/Henry"
+ },
+ {
+  "id": "flaa-0109",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0110",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0111",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": "Malta has George Cross; option text \"Sankt Georgskorset\" imprecise"
+ },
+ {
+  "id": "flaa-0112",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0113",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0114",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0115",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0116",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0117",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0118",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0119",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0120",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0121",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0122",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0123",
+  "answer": 2,
+  "confidence": "low",
+  "flag": "Meaning of blue cross in 1821 Norwegian flag not clear; often tied to French/Swedish"
+ },
+ {
+  "id": "flaa-0124",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0125",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0126",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0127",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0128",
+  "answer": 3,
+  "confidence": "medium",
+  "flag": "Haiti; also fine"
+ },
+ {
+  "id": "flaa-0129",
+  "answer": 0,
+  "confidence": "medium",
+  "flag": "White: purity/peace; snow of Titano is one interpretation"
+ },
+ {
+  "id": "flaa-0130",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0131",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0132",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0133",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0134",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0135",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0136",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0137",
+  "answer": 0,
+  "confidence": "medium",
+  "flag": "Three departments original; interpretation"
+ },
+ {
+  "id": "flaa-0138",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0139",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0140",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0141",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0142",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0143",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0144",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0145",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0146",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0147",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0148",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0149",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0150",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0151",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0152",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0153",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0154",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0155",
+  "answer": 3,
+  "confidence": "medium",
+  "flag": "Reverse has Treasury seal; fine"
+ },
+ {
+  "id": "flaa-0156",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0157",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0158",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0159",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0160",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0161",
+  "answer": 3,
+  "confidence": "medium",
+  "flag": "Red band added 1848 influenced by French tricolor"
+ },
+ {
+  "id": "flaa-0162",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0163",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0164",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0165",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0166",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0167",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0168",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0169",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0170",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0171",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0172",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0173",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0174",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0175",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0176",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0177",
+  "answer": 1,
+  "confidence": "medium",
+  "flag": "Kosovo also used D-mark from 1999"
+ },
+ {
+  "id": "flaa-0178",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0179",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0180",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0181",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0182",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0183",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0184",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0185",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0186",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0187",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0188",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0189",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0190",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0191",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0192",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0193",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0194",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0195",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0196",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0197",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0198",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0199",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0200",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0201",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0202",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0203",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0204",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0205",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0206",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0207",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0208",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0209",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0210",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0211",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0212",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0213",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0214",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0215",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0216",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0217",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0218",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0219",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0220",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0221",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0222",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0223",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0224",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0225",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0226",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0227",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0228",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0229",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0230",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0231",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0232",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0233",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0234",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0235",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0236",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": "Riksvapen also has Folkunga lion; Tre kronor in 1st/4th field"
+ },
+ {
+  "id": "flaa-0237",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0238",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0239",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0240",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0241",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0242",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0243",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0244",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0245",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0246",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0247",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0248",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0249",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0250",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0251",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0252",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0253",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0254",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0255",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0256",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0257",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0258",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flaa-0259",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ }
+]

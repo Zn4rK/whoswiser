@@ -1,0 +1,82 @@
+[
+ {
+  "reword": "spea-0002",
+  "because_of": "var-0032",
+  "note": "names the answer 'rockad' (castling) asked in var-0032"
+ },
+ {
+  "reword": "spea-0060",
+  "because_of": "spo-0046",
+  "note": "wording names Steinitz in the first official 1886 match, giving away spo-0046's answer"
+ },
+ {
+  "reword": "spea-0061",
+  "because_of": "spo-0046",
+  "note": "calls Steinitz 'the first official world champion', giving away spo-0046's answer"
+ },
+ {
+  "reword": "speb-0045",
+  "because_of": "var-0065",
+  "note": "mentions Luigi, the answer to var-0065"
+ },
+ {
+  "reword": "speb-0051",
+  "because_of": "var-0213",
+  "note": "mentions Link, the answer to var-0213"
+ },
+ {
+  "reword": "speb-0120",
+  "because_of": "spo-0181",
+  "note": "mentions Lara Croft, the answer to spo-0181"
+ },
+ {
+  "reword": "speb-0204",
+  "because_of": "speb-0008",
+  "note": "mentions Wii Sports, the answer to speb-0008"
+ },
+ {
+  "reword": "speb-0236",
+  "because_of": "speb-0011",
+  "note": "says 'från 2017', the answer to speb-0011"
+ },
+ {
+  "reword": "speb-0202",
+  "because_of": "speb-0203",
+  "note": "mentions Master Chief, the answer to speb-0203"
+ },
+ {
+  "reword": "speb-0037",
+  "because_of": "speb-0036",
+  "note": "mentions Computer Space, the answer to speb-0036"
+ },
+ {
+  "reword": "speb-0035",
+  "because_of": "var-0037",
+  "note": "says it was made at Atari, the answer to var-0037"
+ },
+ {
+  "reword": "spea-0111",
+  "because_of": "spea-0110",
+  "note": "mentions mancala, the answer to spea-0110"
+ },
+ {
+  "reword": "spea-0081",
+  "because_of": "spea-0026",
+  "note": "names Magnus Carlsen, the answer to spea-0026"
+ },
+ {
+  "reword": "spo-0073",
+  "because_of": "spo-0173",
+  "note": "names Cluedo, the answer to spo-0173"
+ },
+ {
+  "reword": "speb-0047",
+  "because_of": "spo-0178",
+  "note": "mentions Bowser, the answer to spo-0178"
+ },
+ {
+  "reword": "speb-0235",
+  "because_of": "spo-0196",
+  "note": "says 1989, the answer to spo-0196"
+ }
+]

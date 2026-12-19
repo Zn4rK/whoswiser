@@ -1,0 +1,222 @@
+[
+ {
+  "id": "flab-0118",
+  "question": "Vad betyder namnet på Sudans huvudstad på arabiska?"
+ },
+ {
+  "id": "flab-0250",
+  "question": "Vad betyder namnet på Etiopiens huvudstad?"
+ },
+ {
+  "id": "flab-0083",
+  "question": "Vad betyder namnet på Malaysias huvudstad?"
+ },
+ {
+  "id": "flab-0251",
+  "question": "Vad betyder namnet på Mongoliets huvudstad?"
+ },
+ {
+  "id": "flab-0257",
+  "question": "Efter vem har Nya Zeelands huvudstad fått sitt namn?"
+ },
+ {
+  "id": "flab-0127",
+  "question": "Vad hette Demokratiska republiken Kongos huvudstad före 1966?"
+ },
+ {
+  "id": "flab-0128",
+  "question": "Vilken huvudstad ligger mitt emot Demokratiska republiken Kongos huvudstad på andra sidan Kongofloden?"
+ },
+ {
+  "id": "flab-0129",
+  "question": "Efter vem fick Republiken Kongos huvudstad sitt namn?"
+ },
+ {
+  "id": "flab-0179",
+  "question": "Vilket nordafrikanskt land har samma valutanamn som Förenade arabemiraten?"
+ },
+ {
+  "id": "flaa-0216",
+  "question": "Vem skrev texten till USA:s nationalsång?"
+ },
+ {
+  "id": "flaa-0109",
+  "question": "Vilken av dessa små stater har en kvadratisk nationsflagga?"
+ },
+ {
+  "id": "flab-0162",
+  "question": "Vad betyder namnet på Kinas valuta ordagrant?"
+ },
+ {
+  "id": "flab-0190",
+  "question": "Efter vilket område har Sydafrikas valuta fått sitt namn?"
+ },
+ {
+  "id": "flab-0170",
+  "question": "Vilken valuta har en fast växelkurs på ett till ett mot Indiens valuta?"
+ },
+ {
+  "id": "flab-0252",
+  "question": "Vilket land har en blå flagga med unionsflaggan, en stor stjärna och fem mindre vita stjärnor?"
+ },
+ {
+  "id": "flab-0202",
+  "question": "Vilket land har en blå flagga med unionsflaggan och fyra stjärnor?"
+ },
+ {
+  "id": "flaa-0134",
+  "question": "Vad håller fågeln i Mexikos flaggvapen i näbben?"
+ },
+ {
+  "id": "flaa-0121",
+  "question": "I vilket nuvarande land föll Danmarks flagga enligt legenden från himlen under ett slag 1219?"
+ },
+ {
+  "id": "flab-0189",
+  "question": "Vad heter Botswanas valuta?"
+ },
+ {
+  "id": "fora-0082",
+  "question": "Vad hette det sportmärke som Adi Dasslers bror grundade, innan det bytte namn?"
+ },
+ {
+  "id": "fora-0206",
+  "question": "Vilken koncern äger klädkedjan Zara?"
+ },
+ {
+  "id": "fora-0126",
+  "question": "Vad kallades Googles söktjänst i ett tidigt skede?"
+ },
+ {
+  "id": "forb-0175",
+  "question": null
+ },
+ {
+  "id": "mat-0038",
+  "question": null
+ },
+ {
+  "id": "geob-0112",
+  "question": "Vilken afrikansk sjö är världens näst djupaste?"
+ },
+ {
+  "id": "geo-0054",
+  "question": "Vilken ö nordost om Gotland är känd för sina kalkstensformationer?"
+ },
+ {
+  "id": "geob-0238",
+  "question": "Vid vilken flod ligger staden Agra?"
+ },
+ {
+  "id": "geob-0178",
+  "question": "Vilken delstat blev USA:s senaste år 1959?"
+ },
+ {
+  "id": "geoa-0152",
+  "question": "Vilket sund i Turkiet förbinder Egeiska havet med ett innanhav?"
+ },
+ {
+  "id": "var-0194",
+  "question": "Vilka två länder gick med i EU samtidigt som Sverige?"
+ },
+ {
+  "id": "hisb-0216",
+  "question": "Vilket avtal avslutade Sveriges sista krig?"
+ },
+ {
+  "id": "hisa-0120",
+  "question": "Mellan vilka två länder utkämpades kriget 1337–1453?"
+ },
+ {
+  "id": "hisa-0068",
+  "question": "Vilken romersk fältherre besegrade Karthagos fältherre i slaget vid Zama 202 f.Kr.?"
+ },
+ {
+  "id": "vrl-0052",
+  "question": "Vilken aztekisk härskare sände gåvor till den spanske conquistadoren när denne kom till Mexiko?"
+ },
+ {
+  "id": "vrl-0043",
+  "question": "Vilken journalist fann den saknade skotske missionären och upptäcktsresanden 1871?"
+ },
+ {
+  "id": "vet-0145",
+  "question": "I vilken stad föddes dynamitens uppfinnare år 1833?"
+ },
+ {
+  "id": "hisb-0242",
+  "question": "Från vilken engelsk hamnstad seglade skeppet med pilgrimsfäderna år 1620?"
+ },
+ {
+  "id": "hisb-0231",
+  "question": "I vilket nuvarande land ligger Waterloo, där Napoleon besegrades slutgiltigt?"
+ },
+ {
+  "id": "hisa-0151",
+  "question": "Vem gav Grönland dess namn?"
+ },
+ {
+  "id": "hisa-0185",
+  "question": "Vilket slag markerar enligt brittisk tradition slutet på vikingatiden?"
+ },
+ {
+  "id": "hisb-0214",
+  "question": "Vad hette fartyget som byggdes för den norska polarexpeditionen 1893?"
+ },
+ {
+  "id": "hisa-0092",
+  "question": "Vilken av Roms diktators förtrogna fanns bland de sammansvurna som mördade honom?"
+ },
+ {
+  "id": "hisb-0145",
+  "question": "Vilket år friköptes de sista slavarna i Sveriges karibiska koloni?"
+ },
+ {
+  "id": "hisa-0018",
+  "question": "Från vilken tidsålder kommer de berömda ristningarna i Tanum i Bohuslän?"
+ },
+ {
+  "id": "hisa-0154",
+  "question": "Vad kallas den stora stenen i Jelling ofta, eftersom den förkunnar kungens dop?"
+ },
+ {
+  "id": "hisb-0032",
+  "question": "Vilken kejserlig fältherre stod mot Sveriges kung Gustav II Adolf i slaget vid Lützen 1632?"
+ },
+ {
+  "id": "his-0025",
+  "question": "Vilken fred slöts 1648 och avslutade ett långt krig i Europa?"
+ },
+ {
+  "id": "vrl-0078",
+  "question": "Vilken ny stat bildades när Brittiska Indien delades?"
+ },
+ {
+  "id": "hisa-0142",
+  "question": "Vilken sjukdom orsakade Europas stora farsot på 1300-talet?"
+ },
+ {
+  "id": "mata-0023",
+  "question": "Vilken hotellägare samarbetade med en berömd fransk kock på bland annat Savoy i London?"
+ },
+ {
+  "id": "mata-0024",
+  "question": "Vilket år kom den berömda kokboken Le Guide culinaire, med cirka 5 000 recept?"
+ },
+ {
+  "id": "mat-0080",
+  "question": "Vilka två sockerarter består sockret i mjölk av?"
+ },
+ {
+  "id": "matb-0214",
+  "question": "Vad betyder rätten kaiserschmarrn ungefär?"
+ },
+ {
+  "id": "matb-0052",
+  "question": null
+ },
+ {
+  "id": "mata-0161",
+  "question": "Vilken svensk rätt bereds på samma sätt som den norska fermenterade fisken?"
+ }
+]

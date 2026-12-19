@@ -1,0 +1,1550 @@
+[
+ {
+  "id": "flab-0001",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0002",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0003",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": "classes assumed (workers, peasants, intellectuals, youth, soldiers)"
+ },
+ {
+  "id": "flab-0004",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0005",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0006",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0007",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0008",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0009",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0010",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0011",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0012",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0013",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0014",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0015",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0016",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0017",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0018",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0019",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0020",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0021",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0022",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0023",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0024",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0025",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0026",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0027",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0028",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0029",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0030",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0031",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0032",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0033",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0034",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0035",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0036",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0037",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0038",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0039",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0040",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0041",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0042",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0043",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0044",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0045",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0046",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0047",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0048",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0049",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0050",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0051",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0052",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0053",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0054",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0055",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": "light blue = water/rain; Himlen and Regn overlap"
+ },
+ {
+  "id": "flab-0056",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0057",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0058",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0059",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0060",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0061",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0062",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0063",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0064",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0065",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0066",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0067",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0068",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0069",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0070",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0071",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0072",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0073",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0074",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0075",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0076",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0077",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0078",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0079",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0080",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0081",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0082",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0083",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0084",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0085",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0086",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0087",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0088",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0089",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0090",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0091",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0092",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0093",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0094",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0095",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0096",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0097",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0098",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0099",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0100",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0101",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0102",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0103",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0104",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0105",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0106",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0107",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0108",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0109",
+  "answer": 0,
+  "confidence": "medium",
+  "flag": "Aden is seat of internationally recognized govt; Sanaa de jure capital"
+ },
+ {
+  "id": "flab-0110",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0111",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0112",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0113",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0114",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0115",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0116",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0117",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0118",
+  "answer": 3,
+  "confidence": "medium",
+  "flag": "Khartoum = 'elephant trunk' commonly cited"
+ },
+ {
+  "id": "flab-0119",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0120",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0121",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0122",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0123",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": "Dar es Salaam = 'haven of peace'"
+ },
+ {
+  "id": "flab-0124",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0125",
+  "answer": 3,
+  "confidence": "medium",
+  "flag": "Gitega political capital; Bujumbura economic capital"
+ },
+ {
+  "id": "flab-0126",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0127",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0128",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0129",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0130",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": "Freetown is English; Libreville is French - answer Libreville"
+ },
+ {
+  "id": "flab-0131",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0132",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0133",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0134",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0135",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0136",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0137",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0138",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": "Porto-Novo official capital; Cotonou seat of government"
+ },
+ {
+  "id": "flab-0139",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0140",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0141",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0142",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0143",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0144",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0145",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0146",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0147",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0148",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0149",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0150",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0151",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0152",
+  "answer": 1,
+  "confidence": "medium",
+  "flag": "Port Louis named for Louis XV per most sources"
+ },
+ {
+  "id": "flab-0153",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0154",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0155",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0156",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0157",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0158",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0159",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0160",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": "Nauru has no official capital (Yaren de facto)"
+ },
+ {
+  "id": "flab-0161",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0162",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0163",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0164",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0165",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0166",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0167",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0168",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0169",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0170",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0171",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0172",
+  "answer": 0,
+  "confidence": "medium",
+  "flag": "tenge etymology 'balance' assumed"
+ },
+ {
+  "id": "flab-0173",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0174",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0175",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0176",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0177",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0178",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0179",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0180",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0181",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0182",
+  "answer": 0,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "flab-0183",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0184",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0185",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0186",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0187",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0188",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0189",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0190",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0191",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0192",
+  "answer": 1,
+  "confidence": "medium",
+  "flag": "Mauritanian ouguiya is divided into five khoums too; Ariary matches iraimbilanja"
+ },
+ {
+  "id": "flab-0193",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0194",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0195",
+  "answer": 1,
+  "confidence": "medium",
+  "flag": "vatu has no subunit; verify"
+ },
+ {
+  "id": "flab-0196",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0197",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0198",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0199",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0200",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0201",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0202",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0203",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0204",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0205",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0206",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0207",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0208",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0209",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0210",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0211",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": "harambee = 'let us all pull together'"
+ },
+ {
+  "id": "flab-0212",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0213",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0214",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0215",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0216",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0217",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0218",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0219",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0220",
+  "answer": 3,
+  "confidence": "medium",
+  "flag": "both Die Stem and Nkosi Sikelel' were prior anthems; Die Stem assumed (sole former anthem)"
+ },
+ {
+  "id": "flab-0221",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0222",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": "North Korea's anthem is Aegukka too; South Korea assumed"
+ },
+ {
+  "id": "flab-0223",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0224",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0225",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0226",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0227",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0228",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0229",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0230",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0231",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0232",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0233",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0234",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0235",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0236",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0237",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0238",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0239",
+  "answer": 3,
+  "confidence": "medium",
+  "flag": "ZA from Dutch 'Zuid-Afrika'"
+ },
+ {
+  "id": "flab-0240",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0241",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0242",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0243",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0244",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0245",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0246",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0247",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0248",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0249",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0250",
+  "answer": 3,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "flab-0251",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0252",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0253",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0254",
+  "answer": 0,
+  "confidence": "low",
+  "flag": "unsure; Kenya (1963 Maasai shield) also plausible"
+ },
+ {
+  "id": "flab-0255",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0256",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0257",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "flab-0258",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ }
+]

@@ -1,0 +1,171 @@
+REWORD ryma-0060: Efter vem i grekisk mytologi är Mars månar Phobos och Deimos uppkallade? | options: Hades hundar / Poseidons hästar / Zeus döttrar / Krigsguden Ares söner | correct: Krigsguden Ares söner
+   GIVES AWAY vet-0152: Vad heter planeten Mars två månar? → Fobos och Deimos
+   note: names Mars's moons Phobos and Deimos, the answer to vet-0152
+REWORD ryma-0135: Vilken komet ger upphov till meteorregnet perseiderna? | options: Halleys komet / Tempel–Tuttle / Swift–Tuttle / Enckes komet | correct: Swift–Tuttle
+   GIVES AWAY ryma-0134: Vilket meteorregn har sin topp omkring den 12 augusti varje år? → Perseiderna
+   note: wording names the Perseids, the answer to ryma-0134
+REWORD ryma-0218: Efter vilken stjärnbild har meteorregnet perseiderna fått sitt namn? | options: Orion / Perseus / Lejonet / Cassiopeja | correct: Perseus
+   GIVES AWAY ryma-0134: Vilket meteorregn har sin topp omkring den 12 augusti varje år? → Perseiderna
+   note: wording names the Perseids, the answer to ryma-0134
+REWORD ryma-0121: Vilket år förutsade Edmond Halley att hans komet skulle återkomma? | options: 1835 / 1682 / 1705 / 1758 | correct: 1758
+   GIVES AWAY ryma-0120: Efter vem är Halleys komet uppkallad? → Edmond Halley
+   note: names Edmond Halley, the answer to ryma-0120
+REWORD ryma-0242: Vilka upptäckte kometen Hale–Bopp år 1995? | options: En rymdsond / Hubbleteleskopet / Två amatörastronomer / Ett kinesiskt observatorium | correct: Två amatörastronomer
+   GIVES AWAY ryma-0127: Vilken komet kunde ses med blotta ögat i rekordlånga 18 månader 1996–1997? → Hale–Bopp
+   note: names Hale-Bopp, the answer to ryma-0127
+REWORD ryma-0119: Vilken irländsk astronom förutspådde redan 1943 det bälte som oftast kallas Kuiperbältet? | options: Gerard Kuiper / Jan Oort / Kenneth Edgeworth / Ernst Öpik | correct: Kenneth Edgeworth
+   GIVES AWAY ryma-0118: Vad kallas bältet av små isiga himlakroppar bortom Neptunus bana? → Kuiperbältet
+   note: names the Kuiper belt, the answer to ryma-0118
+REWORD rymb-0109: Vilken del av Hubbleteleskopet visade sig vara felaktig efter uppskjutningen 1990? | options: Värmeskölden / Antennen / Spegeln / Solpanelerna | correct: Spegeln
+   GIVES AWAY vet-0151: Vilket rymdteleskop sköt NASA och ESA upp år 1990? → Hubbleteleskopet
+   note: names the Hubble telescope, the answer to vet-0151
+REWORD rymb-0200: Vad hette kommandomodulen på Apollo 11, där Michael Collins stannade kvar runt månen? | options: Intrepid / Columbia / Eagle / Odyssey | correct: Columbia
+   GIVES AWAY vet-0120: Vem stannade kvar i omloppsbana runt månen när Armstrong och Aldrin landade med Apollo 11? → Michael Collins
+   note: says Michael Collins stayed in orbit, the answer to vet-0120
+REWORD vet-0142: Vilket år sköt Sovjetunionen upp Sputnik 1, den första konstgjorda satelliten? | options: 1949 / 1957 / 1969 / 1961 | correct: 1957
+   GIVES AWAY sam-0068: Vilken händelse ledde direkt till att NASA grundades 1958? → Sovjetunionens uppskjutning av Sputnik 1
+   note: names Sputnik 1, the answer to sam-0068
+REWORD rymb-0184: Vad hette den rymdfarkost som Jurij Gagarin flög runt jorden 1961? | options: Sputnik 2 / Sojuz 1 / Voschod 1 / Vostok 1 | correct: Vostok 1
+   GIVES AWAY vrl-0149: Vem blev 1961 den första människan i rymden? → Jurij Gagarin
+   note: names Gagarin's 1961 flight, the answer to vrl-0149
+REWORD rymb-0230: Vad kallades Christer Fuglesangs första rymdfärd år 2006? | options: Celsiusuppdraget / Linnéuppdraget / Vasauppdraget / Nobeluppdraget | correct: Celsiusuppdraget
+   GIVES AWAY vet-0087: Vem blev 2006 den förste svensken i rymden? → Christer Fuglesang
+   note: names Christer Fuglesang 2006, the answer to vet-0087
+REWORD rymb-0189: Hur gammal var John Glenn när han flög ut i rymden igen 1998? | options: 87 år / 77 år / 67 år / 57 år | correct: 77 år
+   GIVES AWAY rymb-0188: Vem blev 1962 den förste amerikanen i omloppsbana runt jorden? → John Glenn
+   note: names John Glenn, the answer to rymb-0188
+REWORD rymb-0141: Vad var SpaceX:s raket Falcon 9 först med? | options: Att skjutas upp från ett flygplan / Att drivas med flytande bränsle / Att nå månen / Ett återanvändbart första steg | correct: Ett återanvändbart första steg
+   GIVES AWAY rymb-0224: Vilket företag har konstruerat bärraketen Falcon 9? → SpaceX
+   note: names Falcon 9 as SpaceX's rocket, the answer to rymb-0224
+REWORD ryma-0114: Vem upptäckte Ceres på nyårsdagen 1801? | options: Carl Friedrich Gauss / William Herschel / Giuseppe Piazzi / Heinrich Olbers | correct: Giuseppe Piazzi
+   GIVES AWAY ryma-0113: Vilken var den första asteroiden som upptäcktes, år 1801? → Ceres
+   note: names Ceres discovered 1801, the answer to ryma-0113
+REWORD rymb-0126: Vad hette Tycho Brahes underjordiska observatorium på Ven? | options: Uraniborg / Rundetårn / Stjärneborg / Kronborg | correct: Stjärneborg
+   GIVES AWAY vet-0048: På vilken ö byggde Tycho Brahe sitt observatorium Uraniborg? → Ven
+   note: says Tycho's observatory is on Ven, the answer to vet-0048
+REWORD ryma-0231: Vilket år publicerades Kopernikus verk Om himlakropparnas kretslopp, med solen i centrum? | options: 1543 / 1492 / 1610 / 1687 | correct: 1543
+   GIVES AWAY vet-0162: Vilken astronom lade på 1500-talet fram vetenskapliga stöd för att jorden och planeterna kretsar kring solen? → Nikolaus Kopernikus
+   note: names Copernicus and heliocentric work, the answer to vet-0162
+REWORD rymb-0247: Vilken typ av stjärna är Proxima Centauri, den närmaste stjärnan efter solen? | options: Röd dvärg / Blå superjätte / Röd jätte / Vit dvärg | correct: Röd dvärg
+   GIVES AWAY vrl-0156: Vilken stjärna ligger närmast solen? → Proxima Centauri
+   note: names Proxima Centauri as nearest star, the answer to vrl-0156
+REWORD vrl-0157: Ungefär hur långt från jorden ligger Proxima Centauri? | options: 424 ljusår / 4,24 ljusår / 42 ljusår / 0,42 ljusår | correct: 4,24 ljusår
+   GIVES AWAY vrl-0156: Vilken stjärna ligger närmast solen? → Proxima Centauri
+   note: names Proxima Centauri, the answer to vrl-0156
+REWORD rymb-0046: I vilken stjärnbild finns natthimlens ljusstarkaste stjärna Sirius? | options: Lilla hunden / Haren / Orion / Stora hunden | correct: Stora hunden
+   GIVES AWAY vrl-0120: Vilken är den starkast lysande stjärnan på natthimlen? → Sirius
+   note: states Sirius is the brightest star, the answer to vrl-0120
+REWORD vrl-0134: I vilken stjärnbild ingår Polstjärnan? | options: Lilla björnen / Stora björnen / Kassiopeja / Draken | correct: Lilla björnen
+   GIVES AWAY vet-0161: Vilken stjärna syns alltid norrut på norra halvklotet och har länge använts för att hitta norr? → Polstjärnan
+   note: names Polaris, the answer to vet-0161
+REWORD rymb-0080: Vilken astronom myntade uttrycket big bang i en radiointervju 1949? | options: Fred Hoyle / George Gamow / Edwin Hubble / Georges Lemaître | correct: Fred Hoyle
+   GIVES AWAY rymb-0078: Vad kallas den mest vedertagna teorin om universums tidiga utveckling? → Big bang
+   note: names big bang, the answer to rymb-0078
+REWORD ryma-0226: Varför räknas Ceres sedan 2006 som dvärgplanet och inte som asteroid? | options: Den har en egen måne / Den har en atmosfär / Den är så massiv att den blivit rund / Den har ringar | correct: Den är så massiv att den blivit rund
+   GIVES AWAY vrl-0136: Vilken av dessa himlakroppar räknas som dvärgplanet? → Ceres
+   note: says Ceres is a dwarf planet, the answer to vrl-0136
+REWORD ryma-0063: Ungefär hur långt är ett dygn på Jupiter? | options: 24 timmar / 12 år / 3 dygn / 10 timmar | correct: 10 timmar
+   GIVES AWAY ryma-0062: Vilken planet har det kortaste dygnet i solsystemet? → Jupiter
+   note: names Jupiter and its day length, the answer to ryma-0062
+REWORD ryma-0016: Ungefär hur lång är en astronomisk enhet? | options: 150 miljoner km / 15 miljoner km / 1,5 miljarder km / 384 000 km | correct: 150 miljoner km
+   GIVES AWAY ryma-0015: Vad kallas längdmåttet som motsvarar medelavståndet mellan jorden och solen? → Astronomisk enhet
+   note: names the astronomical unit, the answer to ryma-0015
+REWORD rymb-0197: Vad heter det berömda fotografi som William Anders tog av jorden under Apollo 8 1968? | options: Den blå pärlan / Bleka blå pricken / Jorduppgång / Skapelsens pelare | correct: Jorduppgång
+   GIVES AWAY rymb-0196: Vilket Apollouppdrag var det första där människor rundade månen, i december 1968? → Apollo 8
+   note: names Apollo 8, the answer to rymb-0196
+REWORD rymb-0030: Vilken svensk astronom kopplade på 1920-talet Krabbnebulosan till en kinesisk ”gäststjärna” från 1054? | options: Anders Celsius / Knut Lundmark / Bertil Lindblad / Anders Ångström | correct: Knut Lundmark
+   GIVES AWAY rymb-0029: Vilken nebulosa består av resterna efter en supernova som sågs år 1054? → Krabbnebulosan
+   note: names Crab Nebula and 1054, the answer to rymb-0029
+REWORD ryma-0067: Vad var ovanligt med kometen Shoemaker–Levy 9 innan den kraschade? | options: Den saknade svans / Den lyste starkare än Venus / Den kretsade runt Jupiter i stället för solen / Den var gjord av järn | correct: Den kretsade runt Jupiter i stället för solen
+   GIVES AWAY ryma-0066: Vilken komet slog ned på Jupiter i flera delar i juli 1994? → Shoemaker–Levy 9
+   note: names Shoemaker-Levy 9, the answer to ryma-0066
+REWORD rymb-0039: Vilken är den minsta av de 88 stjärnbilderna? | options: Pilen / Södra korset / Lilla hunden / Lilla hästen | correct: Södra korset
+   GIVES AWAY rymb-0040: Hur många officiella stjärnbilder har Internationella astronomiska unionen fastställt? → 88
+   note: states 88 constellations, the answer to rymb-0040
+REWORD spea-0002: Vad kallas rockad med det torn som står närmast kungen? | options: Lång rockad / Halv rockad / Snabb rockad / Kort rockad | correct: Kort rockad
+   GIVES AWAY var-0032: Vad heter schackdraget där kungen och ett torn flyttas i samma drag? → Rockad
+   note: names the answer 'rockad' (castling) asked in var-0032
+REWORD spea-0060: Mot vem spelade Wilhelm Steinitz den första officiella VM-matchen i schack 1886? | options: Emanuel Lasker / Paul Morphy / Adolf Anderssen / Johannes Zukertort | correct: Johannes Zukertort
+   GIVES AWAY spo-0046: Vem räknas som schackets förste officielle världsmästare, från 1886? → Wilhelm Steinitz
+   note: wording names Steinitz in the first official 1886 match, giving away spo-0046's answer
+REWORD spea-0061: I vilken stad föddes den förste officielle schackvärldsmästaren Wilhelm Steinitz? | options: Wien / Budapest / Prag / Berlin | correct: Prag
+   GIVES AWAY spo-0046: Vem räknas som schackets förste officielle världsmästare, från 1886? → Wilhelm Steinitz
+   note: calls Steinitz 'the first official world champion', giving away spo-0046's answer
+REWORD speb-0045: Vilken färg har Luigis tröja och keps? | options: Blå / Grön / Gul / Röd | correct: Grön
+   GIVES AWAY var-0065: Vad heter Marios bror i Nintendos spel? → Luigi
+   note: mentions Luigi, the answer to var-0065
+REWORD speb-0051: Vem är skurken som Link ska besegra i det första The Legend of Zelda? | options: Bowser / Dr. Wily / Ridley / Ganon | correct: Ganon
+   GIVES AWAY var-0213: Vad heter pojken som spelaren styr i The Legend of Zelda? → Link
+   note: mentions Link, the answer to var-0213
+REWORD speb-0120: Vad var Lara Croft från början tänkt att heta? | options: Lana Cross / Lara Cortez / Laura Cruz / Laura Crane | correct: Laura Cruz
+   GIVES AWAY spo-0181: Vad heter huvudpersonen i datorspelet Tomb Raider? → Lara Croft
+   note: mentions Lara Croft, the answer to spo-0181
+REWORD speb-0204: Vilken av dessa sporter ingår i Wii Sports från 2006? | options: Ishockey / Fotboll / Bowling / Simning | correct: Bowling
+   GIVES AWAY speb-0008: Vilket spel ingick i paketet när Wii såldes i stora delar av Europa? → Wii Sports
+   note: mentions Wii Sports, the answer to speb-0008
+REWORD speb-0236: Vilken Nintendo-konsol från 2017 är en hybrid som går att spela både bärbart och via tv:n? | options: Nintendo 3DS / Nintendo DS / Nintendo Switch / Wii U | correct: Nintendo Switch
+   GIVES AWAY speb-0011: Vilket år släpptes Nintendo Switch? → 2017
+   note: says 'från 2017', the answer to speb-0011
+REWORD speb-0202: Vad heter den AI som följer Master Chief i Halo-spelen? | options: GLaDOS / SHODAN / EDI / Cortana | correct: Cortana
+   GIVES AWAY speb-0203: Vad heter supersoldaten som är huvudperson i Halo-spelen? → Master Chief
+   note: mentions Master Chief, the answer to speb-0203
+REWORD speb-0037: Vilket företag grundade Nolan Bushnell året efter att han designat Computer Space? | options: Activision / Atari / Sega / Commodore | correct: Atari
+   GIVES AWAY speb-0036: Vilket var det första kommersiella arkadspelet, tillverkat 1971? → Computer Space
+   note: mentions Computer Space, the answer to speb-0036
+REWORD speb-0035: Vilken ingenjör skapade Pong 1972 som ett internt övningsprojekt på Atari? | options: Steve Jobs / Ted Dabney / Steve Wozniak / Allan Alcorn | correct: Allan Alcorn
+   GIVES AWAY var-0037: Vilket företag gav ut arkadspelet Pong 1972? → Atari
+   note: says it was made at Atari, the answer to var-0037
+REWORD spea-0111: Från vilket språk kommer ordet mancala? | options: Arabiska / Swahili / Persiska / Turkiska | correct: Arabiska
+   GIVES AWAY spea-0110: Vad kallas spelfamiljen där man flyttar kulor eller frön mellan gropar i ett bräde? → Mancala
+   note: mentions mancala, the answer to spea-0110
+REWORD spea-0081: Vad blev Magnus Carlsen först i historien med år 2014? | options: Att slå en schackdator i en match / Att nå över 2900 i rating / Att bli stormästare som 12-åring / Att ha alla tre VM-titlarna samtidigt | correct: Att ha alla tre VM-titlarna samtidigt
+   GIVES AWAY spea-0026: Vilken schackspelare nådde i maj 2014 FIDE-ratingtalet 2882? → Magnus Carlsen
+   note: names Magnus Carlsen, the answer to spea-0026
+REWORD spo-0073: Namnet Cluedo kommer av engelskans clue och vilket latinskt ord? | options: Lusus / Ludo / Duo / Credo | correct: Ludo
+   GIVES AWAY spo-0173: I vilket sällskapsspel ska man lista ut mördare, mordvapen och mordplats? → Cluedo
+   note: names Cluedo, the answer to spo-0173
+REWORD speb-0047: Vilken sorts djur är Koopas, Bowsers folk i Super Mario Bros.? | options: Drakar / Sköldpaddor / Ödlor / Krokodiler | correct: Sköldpaddor
+   GIVES AWAY spo-0178: Vem kidnappar prinsessan i Nintendos Super Mario Bros.? → Bowser
+   note: mentions Bowser, the answer to spo-0178
+REWORD speb-0235: Vilken färg hade den ursprungliga Game Boy från 1989? | options: Svart / Vit / Röd / Grå | correct: Grå
+   GIVES AWAY spo-0196: Vilket år introducerades den första Game Boy? → 1989
+   note: says 1989, the answer to spo-0196
+REWORD spoa-0137: Hur många NBA-titlar vann Bill Russell med Boston Celtics? | options: Sex / Elva / Tio / Åtta | correct: Elva
+   GIVES AWAY spoa-0136: Vilket NBA-lag vann åtta raka mästerskap 1959–1966? → Boston Celtics
+   note: mentions Boston Celtics, the answer to the 8-straight-titles question
+REWORD spob-0508: Varför är ledartröjan i Tour de France gul? | options: Tidningen L'Auto trycktes på gult papper / Den förste segraren valde färgen / Gult är Paris stadsfärg / Gult syntes bäst på svartvit film | correct: Tidningen L'Auto trycktes på gult papper
+   GIVES AWAY var-0011: Vilken färg har ledartröjan i Tour de France? → Gul
+   note: says the Tour de France leader jersey is yellow, the answer to var-0011
+REWORD spob-0504: Vilken tidning startade Tour de France 1903 för att höja sin upplaga? | options: L'Auto / Le Petit Parisien / Le Figaro / Le Monde | correct: L'Auto
+   GIVES AWAY var-0150: Vilket år kördes Tour de France för första gången? → 1903
+   note: states the Tour started in 1903, the answer to var-0150
+REWORD spo-0153: Vilket land förlorade VM-finalen i fotboll 1994 på straffsparkar? | options: Bulgarien / Nederländerna / Italien / Sverige | correct: Italien
+   GIVES AWAY spo-0117: Vilket år avgjordes en VM-final i fotboll för första gången på straffsparkar? → 1994
+   note: states the 1994 final was decided on penalties, the answer to spo-0117
+REWORD var-0146: Vid vilket OS fick maratonloppet sin längd på 42 195 meter? | options: Paris 1900 / Aten 1896 / London 1908 / Stockholm 1912 | correct: London 1908
+   GIVES AWAY var-0007: Hur långt är ett maratonlopp? → 42 195 meter
+   note: states the marathon length 42,195 m, the answer to var-0007
+REWORD spob-1018: Hur många poäng ger en perfekt serie i bowling, med tolv raka strikar? | options: 250 / 360 / 200 / 300 | correct: 300
+   GIVES AWAY spo-0004: Vad kallas det i bowling när alla käglor fälls med första klotet? → Strike
+   note: says 'twelve straight strikes', giving away 'Strike'
+REWORD var-0209: Badminton har fått namn efter en egendom som tillhörde vilken adelsman? | options: Hertigen av Marlborough / Hertigen av Wellington / Hertigen av Beaufort / Hertigen av Norfolk | correct: Hertigen av Beaufort
+   GIVES AWAY spo-0170: I vilken racketsport slår man en fjäderboll fram och tillbaka över ett nät? → Badminton
+   note: names badminton, the answer to spo-0170
+REWORD spo-0161: Vad kallas Jan-Ove Waldner bland annat i Kina? | options: Den röda draken / Det evigt gröna trädet / Den svenska tigern / Bordets kejsare | correct: Det evigt gröna trädet
+   GIVES AWAY spo-0162: Vilken svensk var först från ett icke-asiatiskt land att ta OS-guld i bordtennis? → Jan-Ove Waldner
+   note: names Jan-Ove Waldner, the answer to spo-0162
+REWORD spob-0433: På hur många slag gick Annika Sörenstam sin berömda rekordrunda 2001? | options: 59 / 61 / 63 / 62 | correct: 59
+   GIVES AWAY spo-0160: Vilken svensk golfspelare ställde 2003 upp i en tävling på herrarnas PGA-tour? → Annika Sörenstam
+   note: names Annika Sörenstam, the answer to spo-0160
+REWORD spoa-0102: Vilket tröjnummer har pensionerats av alla lag i NHL för att hedra Wayne Gretzky? | options: 99 / 19 / 66 / 9 | correct: 99
+   GIVES AWAY spo-0188: Vilken ishockeyspelare kallas The Great One? → Wayne Gretzky
+   note: names Wayne Gretzky, the answer to 'The Great One'
+REWORD spob-0716: Vad betyder namnet på fäktvapnet florett ursprungligen? | options: Snabb stöt / Lätt klinga / Liten blomma / Kort svärd | correct: Liten blomma
+   GIVES AWAY spob-1015: I vilken sport används vapnet florett? → Fäktning
+   note: calls florett a fencing weapon, giving away 'Fäktning'
+REWORD spo-0108: Under vilket namn hölls vinterspelen i Chamonix 1924? | options: Nordiska spelen / Alpina spelen / Internationella vintersportveckan / Vinterolympiaden | correct: Internationella vintersportveckan
+   GIVES AWAY var-0042: I vilken ort hölls de första olympiska vinterspelen, 1924? → Chamonix
+   note: names Chamonix 1924, the answer to var-0042
+REWORD spoa-0130: Hur många regler skrev James Naismith ursprungligen för basket? | options: 13 / 10 / 7 / 21 | correct: 13
+   GIVES AWAY var-0059: Vem räknas som basketsportens upphovsman? → James Naismith
+   note: names James Naismith, the answer to var-0059

@@ -1,0 +1,254 @@
+mytb-0001 [Asagudar] Vad offrade Oden för att få dricka ur Mimers brunn? | 0) Sitt ena öra / 1) Sitt ena öga / 2) Sin tunga / 3) Sin ena hand
+mytb-0002 [Asagudar] Hur många nätter hängde Oden i världsträdet för att lära sig runornas hemlighet? | 0) Tolv / 1) Sju / 2) Nio / 3) Tre
+mytb-0003 [Gudarnas vapen] Vad heter Odens spjut, som aldrig missar sitt mål? | 0) Gungner / 1) Draupner / 2) Tyrfing / 3) Gram
+mytb-0004 [Odens följe] Vad heter Odens två vargar? | 0) Sköll och Hate / 1) Gere och Freke / 2) Skinfaxe och Rimfaxe / 3) Tandgnissle och Tandgnjost
+mytb-0005 [Asynjor] Vilken gudinna är Odens hustru och Balders mor? | 0) Siv / 1) Frigg / 2) Nanna / 3) Idun
+mytb-0006 [Lokes hyss] Vems guldgula hår klippte Loke av på skämt? | 0) Freja / 1) Frigg / 2) Idun / 3) Siv
+mytb-0007 [Asynjor] Vem är ungdomens gudinna i nordisk mytologi, känd för sina föryngrande äpplen? | 0) Sigyn / 1) Skade / 2) Idun / 3) Frigg
+mytb-0008 [Diktkonst] Vilken gud är skaldekonstens gud i nordisk mytologi? | 0) Ull / 1) Heimdall / 2) Höder / 3) Brage
+mytb-0009 [Gudafamiljer] Vem är far till syskonen Frej och Freja? | 0) Njord / 1) Tor / 2) Ägir / 3) Oden
+mytb-0010 [Gudafamiljer] Vilken gudasläkt tillhör Njord, Frej och Freja? | 0) Vanerna / 1) Alverna / 2) Jättarna / 3) Asarna
+mytb-0011 [Asagudar] Vilken jättinna och gudinna är känd för att jaga med pil och båge på skidor i fjällen? | 0) Sigyn / 1) Idun / 2) Nanna / 3) Skade
+mytb-0012 [Skapelsen] Av vilken urjättes kropp skapade gudarna världen? | 0) Ymer / 1) Trym / 2) Hymer / 3) Surt
+mytb-0013 [Skapelsen] Vad för slags djur var Audhumbla i nordisk mytologi? | 0) En häst / 1) En galt / 2) En ko / 3) En get
+mytb-0014 [Skapelsen] Vad kallas den tomma avgrund som världen uppstod ur i nordisk mytologi? | 0) Ginnungagap / 1) Utgård / 2) Muspelhem / 3) Nifelhem
+mytb-0015 [Balders död] Vilken blind gud dödade, lurad av Loke, sin bror Balder? | 0) Vale / 1) Vidar / 2) Hermod / 3) Höder
+mytb-0016 [Balders död] Vem red till dödsriket för att försöka hämta tillbaka Balder? | 0) Brage / 1) Heimdall / 2) Höder / 3) Hermod
+mytb-0017 [Ragnarök] Vilken gud slukas av Fenrisulven vid Ragnarök? | 0) Frej / 1) Oden / 2) Tyr / 3) Tor
+mytb-0018 [Ragnarök] Vilken av Odens söner hämnas sin far vid Ragnarök? | 0) Balder / 1) Brage / 2) Vidar / 3) Vale
+mytb-0019 [Muspelheim] Vilken eldjätte dödar guden Frej vid Ragnarök? | 0) Surt / 1) Utgårdaloke / 2) Ymer / 3) Trym
+mytb-0020 [Ödets makter] Vad kallas ödesgudinnorna Urd, Verdandi och Skuld? | 0) Valkyrior / 1) Nornor / 2) Asynjor / 3) Diser
+mytb-0021 [Valhall] Vilka kvinnliga väsen i Odens tjänst väljer ut vilka krigare som ska hämtas från slagfältet? | 0) Huldror / 1) Nornor / 2) Alver / 3) Valkyrior
+mytb-0022 [Valhall] Vad kallas de stupade hjältar som Oden tar emot i Valhall? | 0) Bärsärkar / 1) Enhärjar / 2) Jomsvikingar / 3) Väringar
+mytb-0023 [Valhall] Vad heter galten som slaktas varje dag och äts av krigarna i Valhall? | 0) Gyllenborste / 1) Särimner / 2) Svadilfare / 3) Hildisvin
+mytb-0024 [Yggdrasil] Vilket djur är Ratatosk, som kilar upp och ner längs Yggdrasils stam? | 0) En orm / 1) En hjort / 2) En ekorre / 3) En örn
+mytb-0025 [Yggdrasil] Vad heter draken som gnager på världsträdets rötter? | 0) Nidhögg / 1) Garm / 2) Fafner / 3) Jörmungand
+mytb-0026 [Ragnarök] Vilket väsen dräper Tor vid Ragnarök innan han själv dör av dess gift? | 0) Fenrisulven / 1) Nidhögg / 2) Garm / 3) Midgårdsormen
+mytb-0027 [Världens undergång] Av vad är dödsskeppet Nagelfar byggt enligt Snorre Sturlasson? | 0) Ymers tänder / 1) Jättars ben / 2) Drakfjäll / 3) Döda mäns naglar
+mytb-0028 [Ragnarök] Vad kallas den treåriga vinter utan sommar som förebådar Ragnarök? | 0) Nifelvintern / 1) Gudaskymningen / 2) Ginnungagap / 3) Fimbulvintern
+mytb-0029 [Gudaskymning] Vilken gud dödas av varghunden Garm vid Ragnarök? | 0) Tyr / 1) Brage / 2) Njord / 3) Vidar
+mytb-0030 [Skapelsen] Vad hette den första kvinnan i nordisk mytologi? | 0) Idun / 1) Nanna / 2) Embla / 3) Jord
+mytb-0031 [Frejas skatter] Vad är Brisingamen i nordisk mytologi? | 0) Tors järnhandskar / 1) Frejas halssmycke / 2) Odens armring / 3) Frejs svärd
+mytb-0032 [Tors äventyr] Som vilken gudinna klär Tor ut sig för att få tillbaka sin hammare från jätten Trym? | 0) Freja / 1) Siv / 2) Frigg / 3) Idun
+mytb-0033 [Lokes hyss] Vilken av gudarna födde den åttafotade hästen Sleipner? | 0) Loke / 1) Frigg / 2) Freja / 3) Heimdall
+mytb-0034 [Lokes barn] Vem är mor till Fenrisulven, Midgårdsormen och Hel? | 0) Sigyn / 1) Angerboda / 2) Skade / 3) Gerd
+mytb-0035 [Lokes straff] Vilken gudinna håller ett fat över den fängslade Loke för att fånga ormgiftet? | 0) Sigyn / 1) Angerboda / 2) Skade / 3) Idun
+mytb-0036 [Visdomens källa] Vems avhuggna huvud rådfrågade Oden om fördolda ting? | 0) Mimers / 1) Ymers / 2) Suttungs / 3) Kvasers
+mytb-0037 [Gudarnas skatter] Vilken gud äger skeppet Skidbladner, som kan vikas ihop som en duk? | 0) Heimdall / 1) Tor / 2) Frej / 3) Njord
+mytb-0038 [Gudarnas skatter] Vad för slags djur är Frejs Gyllenborste? | 0) En galt / 1) En örn / 2) En häst / 3) En hjort
+mytb-0039 [Asynjor] Vem är den främsta kärleksgudinnan i nordisk mytologi? | 0) Idun / 1) Freja / 2) Hel / 3) Skade
+mytb-0040 [Valhall] Hur många dörrar har Valhall enligt sagorna? | 0) 99 / 1) 540 / 2) 360 / 3) 1000
+mytb-0041 [Himlavalvet] Vad förföljer vargen Sköll över himlen? | 0) Solen / 1) Natten / 2) Morgonstjärnan / 3) Månen
+mytb-0042 [Drakdödare] Vilken hjälte dödar draken Fafner och vinner hans guldskatt? | 0) Ragnar Lodbrok / 1) Didrik av Bern / 2) Beowulf / 3) Sigurd
+mytb-0043 [Balders släkt] Vad heter Balders och Nannas son, som tolkats som rättvisans gud? | 0) Ull / 1) Brage / 2) Forsete / 3) Vale
+mytb-0044 [Tors hammare] Vilka slags väsen smidde Tors hammare Mjölner? | 0) Jättar / 1) Alver / 2) Dvärgar / 3) Vaner
+mytb-0045 [Eddan] Till vilket land har handskriften Codex Regius med Poetiska Eddan återförts? | 0) Island / 1) Norge / 2) Danmark / 3) Sverige
+mytb-0046 [Eddan] Vem är det som talar i eddadikten Völuspá? | 0) En jättekung / 1) En valkyria / 2) En spåkvinna / 3) En skald
+mytb-0047 [Tors äventyr] Vem är egentligen den gamla kvinnan Elle som besegrar Tor i brottning hos Utgårdaloke? | 0) Döden / 1) Tiden / 2) Sömnen / 3) Ålderdomen
+mytb-0048 [Tors utrustning] Vad är Megingjord i nordisk mytologi? | 0) Heimdalls horn / 1) Frejs svärd / 2) Tors styrkebälte / 3) Odens tron
+mytb-0049 [Odens skatter] Vilken magisk ring droppar åtta nya ringar var nionde natt? | 0) Gungner / 1) Andvaranaut / 2) Draupner / 3) Brisingamen
+mytb-0050 [De nio världarna] Vad heter dödsriket dit de som dör av ålder eller sjukdom kommer? | 0) Helheim / 1) Valhall / 2) Folkvang / 3) Gimle
+mytb-0051 [De nio världarna] Vad heter jättarnas värld i nordisk mytologi? | 0) Midgård / 1) Vanaheim / 2) Alfheim / 3) Jotunheim
+mytb-0052 [De nio världarna] Vad heter salen med guldtak där de rättfärdiga ska leva efter Ragnarök? | 0) Folkvang / 1) Valhall / 2) Gimle / 3) Breidablick
+mytb-0053 [Asagudar] Vilken gud hade så skarp hörsel att han kunde höra gräset gro? | 0) Brage / 1) Heimdall / 2) Ull / 3) Tyr
+mytb-0054 [Balders död] Vad hette Balders skepp, på vilket han lades på bål? | 0) Skidbladner / 1) Ellida / 2) Ringhorne / 3) Nagelfar
+mytb-0055 [Tors bockar] Vem knäckte benet på en av Tors bockar så att den blev halt? | 0) Hymer / 1) Trym / 2) Tjalve / 3) Loke
+mytb-0056 [Jättar] Vilken jätte hade huvud, hjärta och sköld av sten? | 0) Rungner / 1) Hymer / 2) Trym / 3) Tjatse
+mytb-0057 [Egyptens gudar] Vilken solgud från Heliopolis blev en av det gamla Egyptens huvudgudar? | 0) Anubis / 1) Thot / 2) Ra / 3) Osiris
+mytb-0058 [Egyptens gudar] Vilken orm försökte varje natt hindra solguden Ra från att gå upp? | 0) Wadjet / 1) Ammit / 2) Apep / 3) Sobek
+mytb-0059 [Vid Nilen] Vem dödade Osiris enligt egyptisk mytologi? | 0) Thot / 1) Horus / 2) Set / 3) Anubis
+mytb-0060 [Egyptens gudar] Vilken gudinna var Osiris hustru och Horus mor? | 0) Hathor / 1) Bastet / 2) Isis / 3) Maat
+mytb-0061 [Egyptens gudar] Vilken egyptisk gud var den främste av gudarna i falkgestalt? | 0) Sobek / 1) Horus / 2) Anubis / 3) Ptah
+mytb-0062 [Egyptens gudar] Vad förklarar myten om hur Horus vänstra öga skadades i striden? | 0) Månens faser / 1) Ökenstormarna / 2) Solförmörkelser / 3) Nilens översvämningar
+mytb-0063 [Mumier] Vilken egyptisk gud var balsameringskonstens särskilda gud? | 0) Ptah / 1) Thot / 2) Anubis / 3) Sobek
+mytb-0064 [Djurhuvuden] Vilken fågels huvud har den egyptiske guden Thot i konsten? | 0) Gam / 1) Ibis / 2) Falk / 3) Häger
+mytb-0065 [Djurhuvuden] Vilken egyptisk gudinna dyrkades som kattgudinna? | 0) Hathor / 1) Sekhmet / 2) Bastet / 3) Neftys
+mytb-0066 [Vid Nilen] Vilken egyptisk gud härskar över de döda i myten om Osiris och Isis? | 0) Osiris / 1) Ra / 2) Horus / 3) Thot
+mytb-0067 [Djurhuvuden] Vilket djur gestaltades den egyptiske guden Sobek som? | 0) Schakal / 1) Flodhäst / 2) Krokodil / 3) Ibis
+mytb-0068 [Djurhuvuden] Vilken egyptisk gudinna kunde gestaltas som en ko eller med kohuvud? | 0) Neftys / 1) Hathor / 2) Bastet / 3) Maat
+mytb-0069 [Livet efter döden] Vad vägde gudinnan Maat mot de dödas själar? | 0) En guldtacka / 1) En fjäder / 2) En skarabé / 3) Ett sädeskorn
+mytb-0070 [Livet efter döden] Vilken demon slukade de syndiga själarna i egyptisk mytologi? | 0) Sfinxen / 1) Ammit / 2) Apep / 3) Bes
+mytb-0071 [Faraonernas gudar] Vilken egyptisk gud var jordens gud och gift med sin syster Nut? | 0) Ptah / 1) Geb / 2) Shu / 3) Amon
+mytb-0072 [Faraonernas gudar] Vilken egyptisk gud från Memfis var hantverkarnas och skulptörernas beskyddare? | 0) Ptah / 1) Amon / 2) Sobek / 3) Thot
+mytb-0073 [Djurhuvuden] Vilket djurs ansikte hade den egyptiska gudinnan Taueret? | 0) Ko / 1) Lejon / 2) Krokodil / 3) Flodhäst
+mytb-0074 [Livet efter döden] Vad användes den egyptiska De dödas bok till? | 0) Som kalender för Nilens flod / 1) Som lagbok för faraonerna / 2) Som vägledning inför efterlivet / 3) Som recept för balsamering
+mytb-0075 [Giza] Vad föreställer Sfinxen i Giza? | 0) En schakal med kohorn / 1) Ett lejon med örnvingar / 2) En farao med lejonkropp / 3) En falk med människohuvud
+mytb-0076 [Sagolika fåglar] Vilken fågel avbildades den egyptiska Benufågeln, fenixens förebild, som? | 0) En gråhäger / 1) En örn / 2) En falk / 3) En ibis
+mytb-0077 [Heliga djur] Vilket djur gestaltades den egyptiske guden Apis som? | 0) Katt / 1) Tjur / 2) Bagge / 3) Krokodil
+mytb-0078 [Horus öga] Vad använde de gamla egyptierna också symbolen Horus öga till att skriva? | 0) Stjärnbilder / 1) Personnamn / 2) Datum / 3) Bråktal
+mytb-0079 [Kung Artur] Vilket svärd kunde bara dras ur stenen av den rättmätige kungen? | 0) Excalibur / 1) Durendal / 2) Gram / 3) Tizona
+mytb-0080 [Arturlegenden] Vem gav i en version av legenden kung Artur svärdet Excalibur? | 0) Damen i sjön / 1) Guinevere / 2) Igraine / 3) Morgan le Fay
+mytb-0081 [Kung Artur] Vad heter kung Arturs slott, där runda bordet fanns? | 0) Lyonesse / 1) Avalon / 2) Camelot / 3) Camlann
+mytb-0082 [Kung Artur] Vem var trollkarl och rådgivare åt kung Artur? | 0) Merlin / 1) Gawain / 2) Lancelot / 3) Mordred
+mytb-0083 [Riddarsagor] Vilken riddare vid kung Arturs hov förälskade sig i drottningen? | 0) Gawain / 1) Lancelot / 2) Galahad / 3) Percival
+mytb-0084 [Riddarsagor] Mot vem stupar kung Artur i slaget vid Camlann? | 0) Gawain / 1) Lancelot / 2) Accolon / 3) Mordred
+mytb-0085 [Arturlegenden] Vart fördes kung Artur enligt legenden för att hans sår skulle läkas? | 0) Tintagel / 1) Avalon / 2) Lyonesse / 3) Camelot
+mytb-0086 [Kung Artur] Vem var kung Arturs far enligt legenden? | 0) Ambrosius Aurelianus / 1) Leodegraunce / 2) Uther Pendragon / 3) Vortigern
+mytb-0087 [Runda bordet] Varför var kung Arturs bord runt enligt legenden? | 0) För att undvika avundsjuka / 1) För att likna solen / 2) För att det var lätt att flytta / 3) För att spara plats
+mytb-0088 [Kung Artur] Vilken trollkunnig drottning av Avalon var kung Arturs halvsyster? | 0) Guinevere / 1) Morgan le Fay / 2) Elaine / 3) Igraine
+mytb-0089 [Riddarsagor] Vad drack Tristan och Isolde av misstag? | 0) Ett odödlighetselixir / 1) Ett gift / 2) En kärleksdryck / 3) Ett sömnmedel
+mytb-0090 [Arturlegenden] Vem fick i uppdrag att ge tillbaka Excalibur till Damen i sjön när Artur dog? | 0) Sir Lancelot / 1) Sir Gawain / 2) Sir Bedivere / 3) Sir Percival
+mytb-0091 [Arturlegenden] Vilken författare gjorde Merlin känd i sin sagohistoria om Britannien från 1135? | 0) Chrétien de Troyes / 1) Thomas Malory / 2) Beda venerabilis / 3) Geoffrey av Monmouth
+mytb-0092 [Robin Hood] I vilken skog håller Robin Hood och hans stråtrövarband till? | 0) Sherwoodskogen / 1) Ardennerna / 2) New Forest / 3) Schwarzwald
+mytb-0093 [Robin Hood] Vem utför förtrycket av folket som Robin Hood kämpar mot? | 0) Biskopen av York / 1) Greven av Kent / 2) Hertigen av Lancaster / 3) Sheriffen av Nottingham
+mytb-0094 [Robin Hood] Varför kallades Robin Hoods kamrat Lille John så? | 0) För att han var Robins lillebror / 1) För att han var mycket kortväxt / 2) För att han var så storvuxen / 3) För att han var gruppens yngste
+mytb-0095 [Robin Hood] Vilken kung är ute på korståg medan prins John regerar i Robin Hood-legenden? | 0) Rikard Lejonhjärta / 1) Henrik II / 2) Edvard I / 3) Vilhelm Erövraren
+mytb-0096 [Robin Hood] Vad heter Robin Hoods käresta? | 0) Lady Elaine / 1) Lady Isolde / 2) Lady Rowena / 3) Lady Marion
+mytb-0097 [Schweiz] Vad tvingades Wilhelm Tell skjuta ner från sin sons huvud? | 0) Ett äpple / 1) En kotte / 2) En nöt / 3) Ett päron
+mytb-0098 [Schweiz] Vilket lands legendariska nationalhjälte är Wilhelm Tell? | 0) Österrike / 1) Tyskland / 2) Liechtenstein / 3) Schweiz
+mytb-0099 [Sägner] Vilket instrument lockar Råttfångaren från Hameln med sig stadens barn med? | 0) Trumma / 1) Säckpipa / 2) Fiol / 3) Flöjt
+mytb-0100 [Sägner] Vilket år utspelar sig sagan om Råttfångaren från Hameln? | 0) 1618 / 1) 1284 / 2) 1348 / 3) 1517
+mytb-0101 [Sägner] I vilken stad skapade rabbinen Loew enligt legenden en golem av lera? | 0) Prag / 1) Budapest / 2) Kraków / 3) Wien
+mytb-0102 [Fabeldjur] Vilket fabeldjur finns som sköldhållare i Skottlands statsvapen? | 0) Drake / 1) Fenix / 2) Enhörning / 3) Grip
+mytb-0103 [Fabeldjur] Vilket djurs tänder såldes ända in på 1600-talet som enhörningshorn i Europa? | 0) Valross / 1) Noshörning / 2) Elefant / 3) Narval
+mytb-0104 [Fabeldjur] Vilken mytisk fågel sägs uppstå på nytt ur askan efter att ha bränt sig själv? | 0) Simurgh / 1) Roc / 2) Fenix / 3) Grip
+mytb-0105 [Havsmonster] I vilket lands sjömanstradition har havsmonstret Kraken främst sitt ursprung? | 0) Grekland / 1) Japan / 2) Norge / 3) Portugal
+mytb-0106 [Varulvar] Vad är enligt en utbredd uppfattning varulvens förvandling knuten till? | 0) Solförmörkelsen / 1) Midnattssolen / 2) Fullmånen / 3) Nymånen
+mytb-0107 [Varulvar] Med vad kan en varulv enligt modern skönlitteratur bara dödas? | 0) En järnspik / 1) En silverkula / 2) En pil av ek / 3) En träpåle
+mytb-0108 [Vampyrer] Vem hittade på att vampyrer inte syns i en spegel? | 0) Edgar Allan Poe / 1) Mary Shelley / 2) Bram Stoker / 3) John Polidori
+mytb-0109 [Vampyrer] Vilken växt ska enligt populärkulturen stöta bort vampyrer? | 0) Mistel / 1) Rosmarin / 2) Lavendel / 3) Vitlök
+mytb-0110 [Fabeldjur] Vilken fågels huvud och vingar har fabeldjuret grip? | 0) Örn / 1) Svan / 2) Uggla / 3) Falk
+mytb-0111 [Fabeldjur] Vilket fabeldjur dödar enligt Plinius den äldre genom sin blick? | 0) Mantikora / 1) Lindorm / 2) Basilisk / 3) Grip
+mytb-0112 [Irländsk folktro] Var gömmer leprechauner sin guldskatt enligt vissa legender? | 0) Vid regnbågens slut / 1) I en brunn / 2) Under en kulle / 3) Under ett gammalt ekträd
+mytb-0113 [Irländsk folktro] Vad förebådar en banshee i irländsk och skotsk folktro? | 0) En storm / 1) En god skörd / 2) Ett bröllop / 3) Ett dödsfall
+mytb-0114 [Kryptozoologi] I vilka berg sägs yetin, den förfärlige snömannen, leva? | 0) Himalaya / 1) Anderna / 2) Klippiga bergen / 3) Alperna
+mytb-0115 [Kryptozoologi] Vilket annat namn har den nordamerikanska varelsen Bigfoot? | 0) Yowie / 1) Sasquatch / 2) Wendigo / 3) Chupacabra
+mytb-0116 [Kryptozoologi] Vad betyder namnet på den mytomspunna varelsen chupacabra ungefär? | 0) Bergsdjävul / 1) Nattjägare / 2) Getsugare / 3) Fårtjuv
+mytb-0117 [Sjöodjur] I vilket land ligger sjön där Nessie sägs leva? | 0) Skottland / 1) Irland / 2) Norge / 3) Wales
+mytb-0118 [Nordisk folktro] Vilket instrument spelar näcken oftast i svensk och norsk folktro? | 0) Lur / 1) Flöjt / 2) Fiol / 3) Trumma
+mytb-0119 [Nordisk folktro] Hur ser skogsrået ofta ut bakifrån i sydsvensk folktro? | 0) Fjällig som en fisk / 1) Ihålig rygg som ett gammalt träd / 2) Täckt av mossa och lav / 3) Med vingar som en fladdermus
+mytb-0120 [Nordisk folktro] Vad gav man traditionellt gårdstomten som tack för hans arbete? | 0) Ett par nya skor / 1) Ett glas mjöd / 2) En bit ost / 3) En skål gröt
+mytb-0121 [Nordisk folktro] Vad händer enligt folktron med vissa troll när solens strålar träffar dem? | 0) De blir osynliga / 1) De krymper / 2) De blir till fåglar / 3) De förstenas
+mytb-0122 [Nordisk folktro] Vilken form har lindormen traditionellt i nordeuropeisk folktro? | 0) En kvinna med svans / 1) En jättelik varg / 2) Ett gigantiskt ormmonster / 3) En häst av vatten
+mytb-0123 [Gilgamesh] Över vilken stad var Gilgamesh kung enligt eposet? | 0) Ur / 1) Uruk / 2) Nineve / 3) Babylon
+mytb-0124 [Gilgamesh] Vem berättar för Gilgamesh om den stora översvämningen i Gilgamesheposet? | 0) Marduk / 1) Enkidu / 2) Utnapishtim / 3) Humbaba
+mytb-0125 [Babylon] Vilken gud var stadsgud i Babylon? | 0) Baal / 1) Enlil / 2) Ashur / 3) Marduk
+mytb-0126 [Babylon] Vilken urgudinna och drakgestalt besegrades av Marduk i babylonisk mytologi? | 0) Lilith / 1) Ereshkigal / 2) Tiamat / 3) Ishtar
+mytb-0127 [Babylon] Vad betyder namnet på det babyloniska skapelseeposet Enuma elish? | 0) När ovan / 1) Den första dagen / 2) I begynnelsen / 3) Gudarnas sång
+mytb-0128 [Keltiska hjältar] Vilket lands främste sagohjälte är Cú Chulainn? | 0) Irland / 1) Skottland / 2) Bretagne / 3) Wales
+mytb-0129 [Keltiska hjältar] Vilken irländsk sagojätte sägs ha byggt Giant's Causeway? | 0) Oisín / 1) Lug / 2) Cú Chulainn / 3) Finn McCool
+mytb-0130 [Keltiska hjältar] Vad tillredde Finn mac Cumhaill när han blev allvetande av att suga på tummen? | 0) Kunskapens lax / 1) Visdomens ål / 2) En gyllene hjort / 3) Ett gyllene äpple
+mytb-0131 [Keltiska gudar] Vilken fransk stad har fått sitt namn efter den keltiske guden Lugus? | 0) Lille / 1) Lyon / 2) Lourdes / 3) Limoges
+mytb-0132 [Keltiska sagovärldar] Vad betyder namnet på den keltiska sagovärlden Tír na nÓg? | 0) De dödas ö / 1) Landet under vågorna / 2) Den eviga ungdomens land / 3) Gudarnas berg
+mytb-0133 [Keltiska präster] Vilket träd sägs ordet druid vara besläktat med? | 0) Rönn / 1) Ek / 2) Ask / 3) Idegran
+mytb-0134 [Keltiska sagor] Från vilket land kommer berättelsesamlingen Mabinogion? | 0) Wales / 1) Bretagne / 2) Skottland / 3) Irland
+mytb-0135 [Keltiska gudar] I vilken fågels skepnad visade sig stridsgudinnan Morrigan på slagfälten? | 0) Svan / 1) Uggla / 2) Örn / 3) Kråka
+mytb-0136 [Indiens gudar] Vilken hinduisk gud brukar avbildas med elefanthuvud? | 0) Ganesha / 1) Shiva / 2) Indra / 3) Hanuman
+mytb-0137 [Indiens gudar] Vilket djur är elefantguden Ganeshas ständige följeslagare? | 0) En kobra / 1) En påfågel / 2) En tiger / 3) En råtta
+mytb-0138 [Indiens gudar] Vilken hinduisk gud avbildas ofta med ett tredje öga? | 0) Ganesha / 1) Shiva / 2) Brahma / 3) Vishnu
+mytb-0139 [Indiens gudar] Vad kallas Shiva i sin berömda avbildning i dansande pose? | 0) Nataraja / 1) Vamana / 2) Ardhanari / 3) Narasimha
+mytb-0140 [Gudarnas riddjur] Vilken örnliknande fågel rider guden Vishnu på? | 0) Jatayu / 1) Fenghuang / 2) Garuda / 3) Simurgh
+mytb-0141 [Gudinnor] Vem är välståndets och rikedomens gudinna inom hinduismen? | 0) Lakshmi / 1) Parvati / 2) Durga / 3) Saraswati
+mytb-0142 [Gudinnor] Vem är kunskapens, musikens och konstens gudinna inom hinduismen? | 0) Kali / 1) Parvati / 2) Saraswati / 3) Lakshmi
+mytb-0143 [Indiska epos] Vilken demonkung dödas av Rama i eposet Ramayana? | 0) Kamsa / 1) Ravana / 2) Mahishasura / 3) Vritra
+mytb-0144 [Indiska epos] Vem är general åt apkungen Sugriva och hjälper Rama i Ramayana? | 0) Hanuman / 1) Arjuna / 2) Garuda / 3) Ganesha
+mytb-0145 [Indiska epos] Ungefär hur många verser omfattar det indiska eposet Mahabharata? | 0) 1 000 000 / 1) 1 000 / 2) 100 000 / 3) 10 000
+mytb-0146 [Indiens gudar] Vilken vedisk gud förknippades med åskan och rider på en vit elefant? | 0) Indra / 1) Varuna / 2) Surya / 3) Agni
+mytb-0147 [Indiens gudar] Vad är Agni gud för i tidig indisk mytologi? | 0) Vinden / 1) Vattnet / 2) Solen / 3) Elden
+mytb-0148 [Gudinnor] Vilken hinduisk gudinna är dödens gudinna och en vild form av Durga? | 0) Sita / 1) Lakshmi / 2) Kali / 3) Saraswati
+mytb-0149 [Gudarnas riddjur] Vilket djur rider gudinnan Durga oftast på? | 0) En påfågel / 1) En vit elefant / 2) En tjur / 3) En tiger eller ett lejon
+mytb-0150 [Avatarer] Hur många avatarer räknar man vanligen med för guden Vishnu? | 0) Tre / 1) Sju / 2) Tolv / 3) Tio
+mytb-0151 [Kinesiska myter] Ur vad föddes Sun Wukong i den kinesiska mytologin? | 0) En magisk sten / 1) En persika / 2) En lotusblomma / 3) Ett gyllene ägg
+mytb-0152 [Kinesiska myter] Vem är himlens härskare i kinesisk folkreligion och daoism? | 0) Drakkungen / 1) Pangu / 2) Gula kejsaren / 3) Jadekejsaren
+mytb-0153 [Skapelsemyter] Ur vad föddes Pangu i den kinesiska skapelsemyten? | 0) Ett ägg / 1) Ett moln / 2) Ett bambuskott / 3) En lotusblomma
+mytb-0154 [Skapelsemyter] Av vad skapade gudinnan Nüwa mänskligheten enligt kinesisk mytologi? | 0) Trä / 1) Ben / 2) Lera / 3) Jade
+mytb-0155 [Månen] Vart drog sig Chang'e efter att ha stulit sin makes odödlighetsdryck? | 0) Till Kunlunberget / 1) Till månen / 2) Till havets botten / 3) Till solen
+mytb-0156 [Bågskytten] Hur många av de tio solarna sköt bågskytten Houyi ner? | 0) Fem / 1) Tre / 2) Nio / 3) Sju
+mytb-0157 [Djurcykeln] Vilket djur kom först i kapplöpningen om platserna i den kinesiska djurcykeln? | 0) Draken / 1) Råttan / 2) Tigern / 3) Oxen
+mytb-0158 [Drakar] Vad saknar den traditionella kinesiska draken, till skillnad från västerländska drakar? | 0) Vingar / 1) Horn / 2) Klor / 3) Fjäll
+mytb-0159 [Sagodjur] Vilket verkligt djur identifierades det kinesiska sagodjuret qilin med under Mingdynastin? | 0) Noshörning / 1) Giraff / 2) Zebra / 3) Okapi
+mytb-0160 [Japanska gudar] Vem är solens gudinna och den viktigaste kami i shinto? | 0) Izanami / 1) Benzaiten / 2) Amaterasu / 3) Inari
+mytb-0161 [Japanska gudar] Vart drog sig solgudinnan Amaterasu tillbaka så att hela världen förmörkades? | 0) In i en grotta / 1) Ner i havet / 2) Till månen / 3) Upp på Fuji
+mytb-0162 [Japanska gudar] Hur många huvuden har draken Yamata no Orochi, som besegras av Susanoo? | 0) Åtta / 1) Sju / 2) Tre / 3) Nio
+mytb-0163 [Japanska gudar] Vem är månens gud i japansk mytologi? | 0) Raijin / 1) Tsukuyomi / 2) Susanoo / 3) Hachiman
+mytb-0164 [Japansk folktro] Vilket djur är en kitsune i japansk folktro? | 0) Katt / 1) Räv / 2) Mårdhund / 3) Grävling
+mytb-0165 [Japansk folktro] Vilket djur är tanuki, en okynnig hamnskiftare i japansk folktro? | 0) Grävling / 1) Tvättbjörn / 2) Mårdhund / 3) Räv
+mytb-0166 [Japansk folktro] Vad kännetecknar tengun i den i dag spridda japanska föreställningen? | 0) Nio svansar / 1) Ett skal på ryggen / 2) En lång näsa / 3) Tre ögon
+mytb-0167 [Japansk folktro] Vad skräms en oni, en japansk demon, iväg med enligt traditionen? | 0) Ingefära / 1) Sake / 2) Ris / 3) Bönor
+mytb-0168 [Japanska sagor] Ur vilken frukt föddes den japanske sagohjälten Momotarō? | 0) En persika / 1) En melon / 2) Ett plommon / 3) En aprikos
+mytb-0169 [Shinto] Vad är en torii? | 0) Klockstapel i ett zenkloster / 1) Takpagod på ett buddhisttempel / 2) Ingång till en shintohelgedom / 3) Altare i ett kejsarpalats
+mytb-0170 [Aztekernas gudar] Vad var Tlaloc gud för hos aztekerna? | 0) Majsen / 1) Kriget / 2) Regnet / 3) Döden
+mytb-0171 [Aztekernas gudar] Vilken aztekisk krigsgud blev med tiden solgud och imperiets beskyddare? | 0) Tlaloc / 1) Tezcatlipoca / 2) Quetzalcóatl / 3) Huitzilopochtli
+mytb-0172 [Mayafolket] Vad kallas underjorden i mayansk mytologi? | 0) Uku Pacha / 1) Mictlan / 2) Xibalbá / 3) Tlalocan
+mytb-0173 [Inkariket] Vem var solens gud i inkafolkets mytologi? | 0) Inti / 1) Pachamama / 2) Kukulkan / 3) Tlaloc
+mytb-0174 [Inkariket] Vilken inkagud gav namn åt Thor Heyerdahls flotte Kon-Tiki? | 0) Manco Capac / 1) Inti / 2) Pachacamac / 3) Viracocha
+mytb-0175 [Inkariket] Vad betyder namnet Pachamama på quechua? | 0) Bergens drottning / 1) Himlens moder / 2) Solens dotter / 3) Moder Jord
+mytb-0176 [Guldlegender] Vad betyder det spanska namnet på den mytiska guldplatsen El Dorado? | 0) Den förlorade / 1) Solens stad / 2) Guldberget / 3) Den förgyllde
+mytb-0177 [Stilla havet] Vilken ögrupps mytologi har vulkangudinnan Pele? | 0) Hawaii / 1) Fiji / 2) Nya Zeeland / 3) Samoa
+mytb-0178 [Stilla havet] Vilken trickster-hjälte fick enligt myterna öarna i Stilla havet att resa sig ur havet? | 0) Maui / 1) Rangi / 2) Tangaroa / 3) Pele
+mytb-0179 [Slavisk folktro] Vad står häxan Baba-Jagas hus på i slavisk tradition? | 0) Styltor av ek / 1) Ett moln / 2) Hönsfötter / 3) En jättesköldpadda
+mytb-0180 [Slavisk folktro] I vad flyger Baba-Jaga omkring i vissa sägner? | 0) En slända / 1) En kvast / 2) En mortel / 3) En kittel
+mytb-0181 [Slavisk mytologi] Vem är åskguden i slavisk mytologi? | 0) Svarog / 1) Dazjbog / 2) Veles / 3) Perun
+mytb-0182 [Kalevala] Vem är den viktigaste hjälten i det finska nationaleposet Kalevala? | 0) Lemminkäinen / 1) Ilmarinen / 2) Väinämöinen / 3) Kullervo
+mytb-0183 [Kalevala] Vad för slags gestalt är Ilmarinen i Kalevala? | 0) En sjökapten / 1) En häxdrottning / 2) En skald / 3) En mästersmed
+mytb-0184 [Kalevala] Vad tolkade Elias Lönnrot det magiska föremålet Sampo som? | 0) Ett svärd / 1) En kvarn / 2) En sköld / 3) En harpa
+mytb-0185 [Persisk mytologi] Från vilket lands mytologi kommer den mytiska fågeln Simurgh? | 0) Indien / 1) Egypten / 2) Kina / 3) Iran
+mytb-0186 [Afrikanska myter] Vilket djur är Anansi i västafrikansk mytologi? | 0) En sköldpadda / 1) En spindel / 2) En schakal / 3) En hare
+mytb-0187 [Persisk mytologi] Vilken är den högste guden inom zoroastrismen? | 0) Ahura Mazda / 1) Marduk / 2) Mithra / 3) Angra Mainyu
+mytb-0188 [Bibliska berättelser] På vilket berg strandade Noas ark enligt Bibeln? | 0) Ararat / 1) Olivberget / 2) Sinai / 3) Karmel
+mytb-0189 [Bibliska berättelser] Med vilket vapen fällde David jätten Goljat? | 0) Spjut / 1) Pilbåge / 2) Svärd / 3) Slunga
+mytb-0190 [Bibliska berättelser] Hur många dagar var Jona inuti den stora fisken enligt Bibeln? | 0) Tolv / 1) Sju / 2) Fyrtio / 3) Tre
+mytb-0191 [Bibliska berättelser] Vad straffades bygget av Babels torn med enligt Bibeln? | 0) Språkförbistring / 1) Tio plågor / 2) Svält i sju år / 3) En syndaflod
+mytb-0192 [Bibliska berättelser] Var satt Simsons styrka enligt Bibeln? | 0) I det långa håret / 1) I hans bälte / 2) I skägget / 3) I hans högra arm
+mytb-0193 [I Gamla testamentet] Hur många år sägs Metusalem ha levat enligt Gamla testamentet? | 0) 969 / 1) 120 / 2) 777 / 3) 1000
+mytb-0194 [Ur Nya testamentet] För hur många silverpenningar förrådde Judas Jesus enligt Bibeln? | 0) Fyrtio / 1) Hundra / 2) Tolv / 3) Trettio
+mytb-0195 [Bibliska berättelser] Vad förvandlades Lots hustru till när hon vände sig om mot Sodom? | 0) En askhög / 1) Ett fikonträd / 2) En saltstod / 3) En stenstod
+mytb-0196 [I Gamla testamentet] Vilket hav ledde Mose israeliterna tvärs över enligt Andra Moseboken? | 0) Röda havet / 1) Galileiska sjön / 2) Döda havet / 3) Medelhavet
+mytb-0197 [Profeter] Ner i vad kastades profeten Daniel enligt Bibeln? | 0) En lejongrop / 1) En brunn / 2) En ormgrop / 3) Ett fängelsetorn
+mytb-0198 [Världsreligioner] På vilket språk är Koranen uppenbarad enligt islam? | 0) Persiska / 1) Arabiska / 2) Hebreiska / 3) Arameiska
+mytb-0199 [Judiska högtider] Hur många dagar varar den judiska högtiden chanukka? | 0) Sju / 1) Tolv / 2) Tre / 3) Åtta
+mytb-0200 [Tyska sagor] Vem sluter Faust en pakt med i den tyska folksagan? | 0) Döden / 1) Djävulen / 2) En drake / 3) En älva
+mytb-0201 [Spökskepp] Vilken udde misslyckades kaptenen på Den flygande holländaren med att runda? | 0) Kap Horn / 1) Godahoppsudden / 2) Kap Verde / 3) Nordkap
+mytb-0202 [Hjältesagor] Vad heter riddaren Rolands svärd i Rolandssången? | 0) Tizona / 1) Balmung / 2) Durendal / 3) Joyeuse
+mytb-0203 [Hjältesagor] Vad föll på Siegfrieds skuldra så att drakblodet inte skyddade honom helt? | 0) En droppe vax / 1) Ett eklöv / 2) Ett lindlöv / 3) En fjäder
+mytb-0204 [Helgonlegender] Vad räddar Sankt Göran en stad eller prinsessa från i legenden? | 0) En sjöorm / 1) En drake / 2) En jätte / 3) Ett lejon
+mytb-0205 [Helgonlegender] Vem representerar Sankt Göran i den berömda skulpturen i Storkyrkan i Stockholm? | 0) Engelbrekt / 1) Gustav Vasa / 2) Karl Knutsson / 3) Sten Sture den äldre
+mytb-0206 [Rhen] Vid vilken flod ligger klippan Lorelei, där en älva enligt legenden förtrollade sjöfarare? | 0) Elbe / 1) Rhen / 2) Donau / 3) Mosel
+mytb-0207 [Danska sägner] Under vilket slott sover Holger Danske enligt sägnen? | 0) Rosenborg / 1) Frederiksborg / 2) Amalienborg / 3) Kronborg
+mytb-0208 [Vikingasagor] Vad kastades Ragnar Lodbrok i av kung Ella enligt sagan? | 0) En brunn / 1) En ormgrop / 2) En björnkula / 3) Ett brinnande skepp
+mytb-0209 [Asagudar] Vem är åskguden Tors far i nordisk mytologi? | 0) Balder / 1) Oden / 2) Ymer / 3) Njord
+mytb-0210 [De nio världarna] Vad heter asarnas hemvist i nordisk mytologi? | 0) Utgård / 1) Midgård / 2) Vanaheim / 3) Asgård
+mytb-0211 [De nio världarna] Vad kallas människornas värld i nordisk mytologi? | 0) Midgård / 1) Asgård / 2) Jotunheim / 3) Alfheim
+mytb-0212 [Lokes barn] Vad ingick enligt myten i repet Gleipner, som band Fenrisulven? | 0) Fiskens andedräkt / 1) Jättens hår / 2) Ormens gift / 3) Drakens tänder
+mytb-0213 [Lokes hyss] Vilken av asagudarna var egentligen son till en jätte? | 0) Brage / 1) Höder / 2) Heimdall / 3) Loke
+mytb-0214 [Fabeldjur] Vilket djur liknar enhörningen oftast i avbildningar? | 0) En hjort / 1) En get / 2) En häst / 3) En antilop
+mytb-0215 [Sjöväsen] Vad har en sjöjungfru i stället för ben? | 0) Fågelklor / 1) En fiskstjärt / 2) Hästhovar / 3) En ormkropp
+mytb-0216 [Robin Hood] Vilket motto levde Robin Hood efter enligt legenden? | 0) Hämnas varje oförrätt / 1) Ta från de rika och ge åt de fattiga / 2) Lyda kyrkan i allt / 3) Försvara kungen till varje pris
+mytb-0217 [Arturlegenden] Vad är den heliga graal enligt medeltida kristen tro? | 0) Moses stavar / 1) Svärdet i stenen / 2) Kung Arturs krona / 3) Bägaren från den sista måltiden
+mytb-0218 [Drakar] Vilket sagodjur förknippades med kejsaren i det kejsartida Kina? | 0) Sköldpaddan / 1) Fenixen / 2) Tigern / 3) Draken
+mytb-0219 [Djurcykeln] Vilket djur kommer sist i den kinesiska djurcykeln? | 0) Tuppen / 1) Grisen / 2) Råttan / 3) Hunden
+mytb-0220 [I Gamla testamentet] Hur många plågor drabbade Egypten enligt Andra Moseboken? | 0) Tolv / 1) Fyrtio / 2) Tio / 3) Sju
+mytb-0221 [Ur Nya testamentet] Hur många apostlar, huvudlärjungar, kallade Jesus enligt evangelierna? | 0) Fyrtio / 1) Sju / 2) Tolv / 3) Tio
+mytb-0222 [I Gamla testamentet] Vilket träd hade Gud förbjudit Adam och Eva att äta av i Edens trädgård? | 0) Fikonträdet / 1) Livets träd / 2) Olivträdet / 3) Kunskapens träd
+mytb-0223 [Ur Nya testamentet] I vilken stad föddes Jesus enligt Nya testamentet? | 0) Nasaret / 1) Jerusalem / 2) Kapernaum / 3) Betlehem
+mytb-0224 [Heliga floder] Vilken flod är hinduismens heligaste? | 0) Ganges / 1) Indus / 2) Yamuna / 3) Brahmaputra
+mytb-0225 [Heliga djur] Vilket djur betraktas som heligt inom hinduismen, med slaktförbud i Indien? | 0) Get / 1) Gris / 2) Kamel / 3) Ko
+mytb-0226 [Sjöodjur] Vad för slags varelse är Leviatan i Gamla testamentet? | 0) Ett ökenlejon / 1) En eldfågel / 2) Ett sjöodjur / 3) En bevingad jätte
+mytb-0227 [Sjunkna riken] Vilken antik filosof omtalar ön Atlantis? | 0) Herodotos / 1) Aristoteles / 2) Platon / 3) Sokrates
+mytb-0228 [Australien] Vilket folks skapelsetro innehåller den så kallade drömtiden? | 0) Inuiternas / 1) Maoriernas / 2) Samernas / 3) Aboriginernas
+mytb-0229 [Arktis] Vems gudinna är Sedna hos inuiterna? | 0) Eldens och härdens / 1) Havets och havsdjurens / 2) Norrskenets och stjärnornas / 3) Vinterns och snöns
+mytb-0230 [Nordamerika] Hur framkallar åskfågeln åska i nordamerikansk mytologi? | 0) Genom att dansa / 1) Genom att skrika / 2) Genom att slå med vingarna / 3) Genom att kasta stenar
+mytb-0231 [Elementarandar] Vilket av de fyra elementen är gnomen kopplad till enligt Paracelsus? | 0) Luften / 1) Elden / 2) Vattnet / 3) Jorden
+mytb-0232 [Karibien] I vilket lands voodootradition har föreställningen om zombier sina rötter? | 0) Kuba / 1) Jamaica / 2) Haiti / 3) Brasilien
+mytb-0233 [Folktro] Vad är irrbloss enligt den vetenskapliga förklaringen? | 0) Lysande insekter / 1) Norrsken nära marken / 2) Reflekterat månljus / 3) Bubblor av sumpgas
+mytb-0234 [Helgonlegender] Vilka djur drev Sankt Patrik ut ur Irland enligt legenden? | 0) Råttorna / 1) Ormarna / 2) Vargarna / 3) Grodorna
+mytb-0235 [Helgonlegender] Vem bar Sankt Kristoffer över floden enligt helgonlegenden? | 0) Jungfru Maria / 1) Johannes döparen / 2) Jesusbarnet / 3) Mose
+mytb-0236 [Svensk folktro] Vart flög häxorna på kvastar under skärtorsdagen enligt svensk folktro? | 0) Kinnekulle / 1) Kullaberg / 2) Brocken / 3) Blåkulla
+mytb-0237 [Svensk folktro] I vilket landskap ligger sjön där Storsjöodjuret sägs leva? | 0) Lappland / 1) Jämtland / 2) Dalarna / 3) Härjedalen
+mytb-0238 [Svensk folktro] Vad trodde man i gammal folktro att dimman över ängarna, älvdansen, var? | 0) Rök från dvärgarnas smedjor / 1) Troll som kokade / 2) Dansande älvor / 3) Vandrande spöken
+mytb-0239 [Nordisk folktro] Var bosatte sig vättarna gärna enligt folktron? | 0) Under människornas boningar / 1) I trädtopparna / 2) Uppe på fjällen / 3) I sjöar och bäckar
+mytb-0240 [Samisk tro] Vad är Beaivi i samisk religion? | 0) Renarnas beskyddare / 1) Månens gudom / 2) Solens gudom / 3) Åskans gudom
+mytb-0241 [Riddarsagor] Vilken riddare var tillräckligt själsren för att träda i den heliga graals närhet? | 0) Lancelot / 1) Gawain / 2) Galahad / 3) Bedivere
+mytb-0242 [Kung Artur] Vad hette kung Arturs drottning? | 0) Guinevere / 1) Isolde / 2) Igraine / 3) Elaine
+mytb-0243 [Arturlegenden] Vem kunde dra svärdet ur stenen och därmed bli kung? | 0) Merlin / 1) Mordred / 2) Artur / 3) Lancelot
+mytb-0244 [Ord från Eddan] Vad betyder ordet ragnarök ungefär? | 0) Jättarnas hämnd / 1) Gudamakternas öde / 2) Askens fall / 3) Den långa vintern
+mytb-0245 [Gudafamiljer] Vilken gudasläkt är Oden den högste och äldste av? | 0) Jättarna / 1) Asarna / 2) Alverna / 3) Vanerna
+mytb-0246 [I Gamla testamentet] På vilken dag vilade Gud enligt skapelseberättelsen i Första Moseboken? | 0) Den sjätte / 1) Den första / 2) Den femte / 3) Den sjunde
+mytb-0247 [Edens trädgård] Vilket djur förledde Eva att äta av kunskapens träd? | 0) Apan / 1) Ormen / 2) Räven / 3) Korpen
+mytb-0248 [Kinesiska myter] Vilket djur är Sun Wukong i kinesisk mytologi? | 0) En tiger / 1) En drake / 2) En apa / 3) En räv
+mytb-0249 [Kinesisk filosofi] Vilken färg har yin, den feminina urkraften i yin och yang? | 0) Gul / 1) Vit / 2) Svart / 3) Röd
+mytb-0250 [Världsreligioner] Hur många uddar har davidsstjärnan? | 0) Fem / 1) Sex / 2) Åtta / 3) Sju
+mytb-0251 [Världsreligioner] Vad kallas den judiska vilodagen? | 0) Jom kippur / 1) Chanukka / 2) Pesach / 3) Sabbat
+mytb-0252 [I Gamla testamentet] Vem dödade Abel enligt Första Moseboken? | 0) Kain / 1) Set / 2) Esau / 3) Ham
+mytb-0253 [Bibelns kungar] Vilken biblisk kung är känd för sin vishet och sitt tempelbygge i Jerusalem? | 0) Saul / 1) David / 2) Josia / 3) Salomo
+mytb-0254 [Avbildningar] Vilken hudfärg har Krishna alltid i nordindiska avbildningar? | 0) Gyllene / 1) Grön / 2) Röd / 3) Mörkblå

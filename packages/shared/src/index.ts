@@ -2,6 +2,8 @@ export * from "./config";
 export * from "./contract";
 export * from "./errors";
 export * from "./rng";
+export * from "./taxonomy";
+export * from "./categories";
 export * from "./questions";
 export * from "./select";
 export * from "./slots";

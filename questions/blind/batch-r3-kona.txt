@@ -1,0 +1,250 @@
+kona-0001 [Grottkonst] Vilket år upptäcktes grottmålningarna i Chauvetgrottan i södra Frankrike? | 0) 1994 / 1) 1968 / 2) 1940 / 3) 1879
+kona-0002 [Stenålderskonst] I vilken stad visas den lilla stenåldersfiguren Venus från Willendorf? | 0) Wien / 1) Budapest / 2) München / 3) Berlin
+kona-0003 [Antik konst] Vilken gud föreställde den jättelika statyn Kolossen på Rhodos? | 0) Zeus / 1) Hermes / 2) Poseidon / 3) Helios
+kona-0004 [Antikens skulptörer] Vilken grekisk skulptör gjorde originalet till Diskuskastaren omkring 450 f.Kr.? | 0) Praxiteles / 1) Fidias / 2) Polykleitos / 3) Myron
+kona-0005 [Antikens skulptörer] Vilken skulptör skapade Zeusstatyn i Olympia, ett av världens sju underverk? | 0) Praxiteles / 1) Fidias / 2) Myron / 3) Lysippos
+kona-0006 [Antik konst] Vilken brittisk ambassadör lät skeppa stora delar av Parthenons skulpturer till Storbritannien? | 0) Lord Nelson / 1) Lord Elgin / 2) Lord Carnarvon / 3) Lord Byron
+kona-0007 [Antik konst] Vad kämpar Laokoon och hans söner mot i den berömda antika skulpturgruppen? | 0) Örnar / 1) Vargar / 2) Ormar / 3) Lejon
+kona-0008 [På museum] På vilket museum står marmorskulpturen Nike från Samothrake? | 0) Louvren / 1) Vatikanmuseerna / 2) British Museum / 3) Akropolismuseet
+kona-0009 [På museum] I vilket museum kan man se Ishtarporten från Babylon? | 0) Pergamonmuseet / 1) Louvren / 2) Metropolitan Museum of Art / 3) British Museum
+kona-0010 [Medeltida konst] I vilken stad visas den illuminerade evangelieboken Book of Kells? | 0) York / 1) London / 2) Edinburgh / 3) Dublin
+kona-0011 [Fresker] I vilken italiensk stad målade Giotto sina fresker i Arenakapellet 1305–1307? | 0) Padua / 1) Florens / 2) Assisi / 3) Siena
+kona-0012 [Flamländska mästare] I vilken belgisk stad finns det altarskåp som bröderna van Eyck färdigställde 1432? | 0) Bryssel / 1) Brygge / 2) Antwerpen / 3) Gent
+kona-0013 [Flamländska mästare] Vem målade Makarna Arnolfinis trolovning? | 0) Jan van Eyck / 1) Hans Memling / 2) Rogier van der Weyden / 3) Pieter Bruegel den äldre
+kona-0014 [Vem målade?] Vem målade triptyken Lustarnas trädgård? | 0) Albrecht Dürer / 1) Pieter Bruegel den äldre / 2) Hans Memling / 3) Hieronymus Bosch
+kona-0015 [Vem målade?] Vem målade Jägarna i snön från 1565? | 0) Peter Paul Rubens / 1) Jan van Eyck / 2) Hieronymus Bosch / 3) Pieter Bruegel den äldre
+kona-0016 [Konststäder] I vilken stad finns tolv av Pieter Bruegel den äldres omkring 45 bevarade målningar? | 0) Madrid / 1) Bryssel / 2) Wien / 3) Antwerpen
+kona-0017 [Mästare i brons] Vem skapade de förgyllda bronsportarna som kallas Paradisporten i Florens? | 0) Lorenzo Ghiberti / 1) Donatello / 2) Benvenuto Cellini / 3) Filippo Brunelleschi
+kona-0018 [Mästare i brons] Vilken florentinsk skulptör gjorde en David i brons, den första fristående skulpturen sedan antiken? | 0) Donatello / 1) Benvenuto Cellini / 2) Michelangelo / 3) Gian Lorenzo Bernini
+kona-0019 [Renässansen] Vilken italiensk målare dog redan vid 26 års ålder men fick stort inflytande genom sitt bruk av centralperspektiv? | 0) Fra Angelico / 1) Masaccio / 2) Rafael / 3) Giotto
+kona-0020 [Tyska mästare] I vilken stad föddes och dog Albrecht Dürer? | 0) Augsburg / 1) Nürnberg / 2) München / 3) Köln
+kona-0021 [Tyska mästare] Vilket djur avbildade Albrecht Dürer i en berömd akvarell från 1502? | 0) Ekorre / 1) Hare / 2) Räv / 3) Uggla
+kona-0022 [Hovmålare] Vilken tysk målare, född i Augsburg, dog 1543 i London efter att ha porträtterat Henrik VIII? | 0) Hans Holbein den yngre / 1) Lucas Cranach den äldre / 2) Anthonis van Dyck / 3) Albrecht Dürer
+kona-0023 [Tyska mästare] Vilken målare var hovmålare i Wittenberg och nära vän till Martin Luther? | 0) Lucas Cranach den äldre / 1) Albrecht Dürer / 2) Matthias Grünewald / 3) Hans Holbein den yngre
+kona-0024 [Altartavlor] I vilken fransk stad finns i dag Matthias Grünewalds Isenheimaltare? | 0) Strasbourg / 1) Lyon / 2) Dijon / 3) Colmar
+kona-0025 [Barocken] Vilken italiensk barockmålare hette egentligen Michelangelo Merisi? | 0) Correggio / 1) Caravaggio / 2) Canaletto / 3) Tintoretto
+kona-0026 [Måleritekniker] Vad kallas måleriets starka kontraster mellan ljus och mörker som präglar Caravaggios verk? | 0) Sfumato / 1) Impasto / 2) Trompe-l'œil / 3) Chiaroscuro
+kona-0027 [Mästare i marmor] Vilken barockskulptör skapade Den heliga Teresas extas i Rom? | 0) Antonio Canova / 1) Gian Lorenzo Bernini / 2) Michelangelo / 3) Francesco Borromini
+kona-0028 [Mästare i marmor] Vad förvandlas nymfen Dafne till i Berninis skulptur Apollo och Dafne? | 0) Ett lagerträd / 1) En svan / 2) En olivkvist / 3) En källa
+kona-0029 [Flamländska mästare] I vilken stad var Peter Paul Rubens huvudsakligen verksam? | 0) Antwerpen / 1) Gent / 2) Amsterdam / 3) Brygge
+kona-0030 [Holländska mästare] I vilken stad föddes Rembrandt 1606? | 0) Haarlem / 1) Delft / 2) Leiden / 3) Utrecht
+kona-0031 [Var hänger den?] I vilken stad hänger Rembrandts Doktor Nicolaes Tulps anatomilektion? | 0) Rotterdam / 1) Haag / 2) Leiden / 3) Amsterdam
+kona-0032 [Holländska mästare] Vad gör kökspigan i Johannes Vermeers berömda målning från omkring 1660? | 0) Knypplar spets / 1) Läser ett brev / 2) Spelar luta / 3) Häller upp mjölk
+kona-0033 [Holländska mästare] I vilken stad levde och dog Johannes Vermeer? | 0) Haarlem / 1) Delft / 2) Utrecht / 3) Leiden
+kona-0034 [Holländska mästare] I vilken nederländsk stad finns ett museum tillägnat porträttmålaren Frans Hals? | 0) Utrecht / 1) Delft / 2) Leiden / 3) Haarlem
+kona-0035 [Spanska mästare] Vem målade Las Meninas, även kallad Hovdamerna? | 0) Bartolomé Esteban Murillo / 1) Diego Velázquez / 2) Francisco de Goya / 3) El Greco
+kona-0036 [Spanska mästare] Hos vilken spansk kung var Diego Velázquez hovmålare? | 0) Filip V / 1) Filip II / 2) Karl II / 3) Filip IV
+kona-0037 [Kvinnor i konsten] Vilken barockmålare blev 1616 den första kvinnan i konstakademin i Florens? | 0) Artemisia Gentileschi / 1) Lavinia Fontana / 2) Judith Leyster / 3) Sofonisba Anguissola
+kona-0038 [Hovmålare] Vilken flamländsk målare blev hovmålare hos den engelske kungen Karl I? | 0) Hans Holbein den yngre / 1) Anthonis van Dyck / 2) Jacob Jordaens / 3) Peter Paul Rubens
+kona-0039 [Barocken] Vilken målare anses vara grundaren av den franska klassicismen? | 0) Nicolas Poussin / 1) Jacques-Louis David / 2) Claude Lorrain / 3) Antoine Watteau
+kona-0040 [Rokoko] Till vilken ö går pilgrimsfärden i titeln på Antoine Watteaus mest berömda målning? | 0) Kreta / 1) Cypern / 2) Kythera / 3) Rhodos
+kona-0041 [Rokoko] Vilken fransk rokokomålare målade Gungan 1767? | 0) Antoine Watteau / 1) François Boucher / 2) Jean-Baptiste Chardin / 3) Jean-Honoré Fragonard
+kona-0042 [Konststäder] Vilken stad är Canaletto mest känd för att ha avbildat i sina stadsvyer? | 0) Neapel / 1) Venedig / 2) Florens / 3) Rom
+kona-0043 [Spanska mästare] Vilken spansk konstnär målade Den 3 maj 1808? | 0) El Greco / 1) Bartolomé Esteban Murillo / 2) Diego Velázquez / 3) Francisco de Goya
+kona-0044 [Spanska mästare] I vilken fransk stad dog Francisco de Goya 1828? | 0) Paris / 1) Toulouse / 2) Marseille / 3) Bordeaux
+kona-0045 [Spanska mästare] På vad målade Goya sina så kallade svarta målningar? | 0) På sidentyg / 1) På kopparplåtar / 2) På husväggarna / 3) På träpaneler
+kona-0046 [Engelska mästare] Vilken engelsk målare målade Den blå pojken omkring 1770? | 0) John Constable / 1) Thomas Gainsborough / 2) William Hogarth / 3) Joshua Reynolds
+kona-0047 [Romantiken] Vem målade Vandraren över dimhavet? | 0) William Turner / 1) Eugène Delacroix / 2) John Constable / 3) Caspar David Friedrich
+kona-0048 [Romantiken] Vilket land tillhörde Greifswald när Caspar David Friedrich föddes där 1774? | 0) Preussen / 1) Danmark / 2) Polen / 3) Sverige
+kona-0049 [Romantiken] Vem målade Medusas flotte, om ett skeppsbrott med 140 döda? | 0) Eugène Delacroix / 1) Théodore Géricault / 2) Jacques-Louis David / 3) Jean-Auguste-Dominique Ingres
+kona-0050 [Romantiken] Vem målade Friheten på barrikaderna 1830? | 0) Théodore Géricault / 1) Jacques-Louis David / 2) Eugène Delacroix / 3) Gustave Courbet
+kona-0051 [Engelska mästare] Vilket engelskt grevskap, hans barndomsbygd, avbildade John Constable allra mest? | 0) Suffolk / 1) Yorkshire / 2) Kent / 3) Cornwall
+kona-0052 [Realismen] Vem målade Axplockerskorna 1857? | 0) Honoré Daumier / 1) Jean-François Millet / 2) Camille Corot / 3) Gustave Courbet
+kona-0053 [Realismen] I vilken by utanför Paris samlades Millet och andra landskapsmålare kring 1850? | 0) Pont-Aven / 1) Argenteuil / 2) Barbizon / 3) Giverny
+kona-0054 [Rysk konst] Vilken rysk målare skildrade pråmdragare på Volga i en berömd målning från 1870-talet? | 0) Ivan Ajvazovskij / 1) Vasilij Kandinskij / 2) Ilja Repin / 3) Ivan Sjisjkin
+kona-0055 [Skandaltavlor] På vilken utställning väckte Manets Frukost i det gröna skandal 1863? | 0) Venedigbiennalen / 1) Världsutställningen / 2) De refuserades salong / 3) Första impressionistutställningen
+kona-0056 [Realismen] Vilken fransk målare från Ornans var ledande inom realismen? | 0) Honoré Daumier / 1) Édouard Manet / 2) Jean-François Millet / 3) Gustave Courbet
+kona-0057 [Japansk konst] Vilken japansk konstnär gjorde träsnittet Under vågen utanför Kanagawa? | 0) Utagawa Hiroshige / 1) Kitagawa Utamaro / 2) Suzuki Harunobu / 3) Katsushika Hokusai
+kona-0058 [Japansk konst] Från vilket land kommer ukiyo-e, träsnitt med motiv ur vardagslivet? | 0) Korea / 1) Japan / 2) Vietnam / 3) Kina
+kona-0059 [Konstnärsgrupper] Vilken brittisk konstnärsgrupp grundades 1848 av Rossetti, Millais och Holman Hunt? | 0) Arts and Crafts-rörelsen / 1) Barbizonskolan / 2) Nazarenerna / 3) Prerafaeliterna
+kona-0060 [Engelska mästare] Vilken prerafaelit målade Ofelia 1851–1852, i dag på Tate Britain? | 0) Dante Gabriel Rossetti / 1) William Holman Hunt / 2) Edward Burne-Jones / 3) John Everett Millais
+kona-0061 [Impressionisterna] Vilket år hölls den första impressionistutställningen i Paris? | 0) 1889 / 1) 1863 / 2) 1900 / 3) 1874
+kona-0062 [Impressionisterna] I vilken fotografs ateljé hölls den första impressionistutställningen? | 0) Félix Nadar / 1) Louis Daguerre / 2) Nicéphore Niépce / 3) Eugène Atget
+kona-0063 [Franska mästare] Vilken fransk katedral målade Claude Monet i en serie vid olika tider på dagen? | 0) Reims / 1) Chartres / 2) Rouen / 3) Notre-Dame i Paris
+kona-0064 [Impressionisterna] Vilken impressionist inledde sin karriär som porslinsmålare i en fabrik? | 0) Camille Pissarro / 1) Claude Monet / 2) Edgar Degas / 3) Auguste Renoir
+kona-0065 [Franska mästare] Vilken fransk konstnär är känd för sina bilder av balettdansöser och kapplöpningar? | 0) Claude Monet / 1) Edgar Degas / 2) Paul Cézanne / 3) Alfred Sisley
+kona-0066 [Impressionisterna] På vilken karibisk ö föddes impressionisten Camille Pissarro? | 0) Guadeloupe / 1) Jamaica / 2) Saint Thomas / 3) Martinique
+kona-0067 [Impressionisterna] Vilken nationalitet hade impressionisten Alfred Sisley, trots att han föddes i Paris? | 0) Amerikansk / 1) Engelsk / 2) Belgisk / 3) Schweizisk
+kona-0068 [Kvinnor i konsten] Från vilket land kom impressionisten Mary Cassatt? | 0) Frankrike / 1) Kanada / 2) Storbritannien / 3) USA
+kona-0069 [Postimpressionisterna] Vad kallas Georges Seurats teknik att måla med små, nästan runda färgprickar? | 0) Kubism / 1) Tachism / 2) Pointillism / 3) Fauvism
+kona-0070 [Vem målade?] Vem målade En söndagseftermiddag på ön La Grande Jatte? | 0) Paul Signac / 1) Georges Seurat / 2) Auguste Renoir / 3) Claude Monet
+kona-0071 [Postimpressionisterna] I vilken stad i södra Frankrike föddes och dog Paul Cézanne? | 0) Marseille / 1) Nice / 2) Arles / 3) Aix-en-Provence
+kona-0072 [Konstrekord] Vilken av Paul Cézannes målningar såldes 2011 för en rekordsumma? | 0) Badande kvinnor / 1) Stilleben med äpplen / 2) Mont Sainte-Victoire / 3) Kortspelarna
+kona-0073 [Postimpressionisterna] På vilken ö i Stilla havet målade Paul Gauguin polynesiska motiv på 1890-talet? | 0) Tahiti / 1) Samoa / 2) Hawaii / 3) Fiji
+kona-0074 [Konstnärskolonier] Vilken bretonsk ort har gett namn åt den målarskola som växte fram kring Paul Gauguin? | 0) Honfleur / 1) Pont-Aven / 2) Barbizon / 3) Giverny
+kona-0075 [Van Gogh] Vilken konstnärsvän bröt med Vincent van Gogh efter händelsen då van Gogh skar sig i örat? | 0) Émile Bernard / 1) Paul Gauguin / 2) Henri de Toulouse-Lautrec / 3) Paul Cézanne
+kona-0076 [Van Gogh] I vilken stad i södra Frankrike hade van Gogh sin mest fruktbara period 1888? | 0) Nice / 1) Marseille / 2) Arles / 3) Avignon
+kona-0077 [Van Gogh] Vad hette Vincent van Goghs yngre bror som stöttade honom ekonomiskt? | 0) Paul / 1) Hendrik / 2) Theo / 3) Jan
+kona-0078 [Van Gogh] Vem målade Potatisätarna 1885? | 0) Jean-François Millet / 1) Vincent van Gogh / 2) Paul Gauguin / 3) Jozef Israëls
+kona-0079 [Var hänger den?] På vilket museum hänger Vincent van Goghs Stjärnenatt? | 0) Musée d'Orsay / 1) National Gallery / 2) Museum of Modern Art / 3) Van Gogh-museet
+kona-0080 [Konststäder] I vilken fransk stad föddes Henri de Toulouse-Lautrec? | 0) Bordeaux / 1) Lyon / 2) Toulouse / 3) Albi
+kona-0081 [Moulin Rouge] Vem porträtterade dansösen La Goulue från Moulin Rouge? | 0) Edgar Degas / 1) Henri de Toulouse-Lautrec / 2) Georges Seurat / 3) Auguste Renoir
+kona-0082 [Naivister] Vilket yrke gav målaren Henri Rousseau hans smeknamn Le douanier? | 0) Brevbärare / 1) Järnvägsman / 2) Polis / 3) Tulltjänsteman
+kona-0083 [Rodin] För vilken fransk stad gjorde Auguste Rodin monumentet över sex borgare? | 0) Calais / 1) Boulogne / 2) Lille / 3) Rouen
+kona-0084 [Rodin] Vilket litterärt verk skildrar Rodins jättelika portal Helvetets portar? | 0) Goethes Faust / 1) Dantes Inferno / 2) Miltons Det förlorade paradiset / 3) Homeros Odyssén
+kona-0085 [Kvinnor i konsten] Vilken fransk skulptör samarbetade med Auguste Rodin och var tidvis hans älskarinna? | 0) Suzanne Valadon / 1) Camille Claudel / 2) Rosa Bonheur / 3) Berthe Morisot
+kona-0086 [Jugend] Från vilket land kom jugendkonstnären Alfons Mucha? | 0) Tjeckien / 1) Österrike / 2) Polen / 3) Ungern
+kona-0087 [Konstnärsgrupper] Vilken konstnärsförening grundade Gustav Klimt med flera i Wien 1897? | 0) Der Blaue Reiter / 1) Wiener Sezession / 2) Bauhaus / 3) Die Brücke
+kona-0088 [Klimt] Vilken stads bysantinska mosaiker inspirerade Gustav Klimts gyllene period? | 0) Palermo / 1) Venedig / 2) Ravenna / 3) Istanbul
+kona-0089 [Var hänger den?] I vilken stad hänger Gustav Klimts Porträtt av Adele Bloch-Bauer I? | 0) Wien / 1) Berlin / 2) New York / 3) London
+kona-0090 [Munch] Hur många versioner av målningen Skriet gjorde Edvard Munch, förutom en litografi? | 0) Sex / 1) Två / 2) Tio / 3) Fyra
+kona-0091 [Konststölder] Vilket år stals Skriet från Munchmuseet tillsammans med målningen Madonna? | 0) 2011 / 1) 1990 / 2) 1994 / 3) 2004
+kona-0092 [Munch] Vad heter Edvard Munchs stora bildserie som fullbordades 1902? | 0) Nattens bilder / 1) Själens resa / 2) Dödsdansen / 3) Livsfrisen
+kona-0093 [Ismer] Vad betyder det franska ordet fauves, som gav fauvismen dess namn? | 0) Barn / 1) Vilddjur / 2) Eldsjälar / 3) Galningar
+kona-0094 [Ismer] Vilken fransk konstnär utgjorde kärnan i fauvismen? | 0) Paul Cézanne / 1) Pablo Picasso / 2) Georges Braque / 3) Henri Matisse
+kona-0095 [Matisse] Vilken teknik blev Henri Matisses signum under hans sista sjuka år? | 0) Etsningar / 1) Glasmosaik / 2) Akvareller / 3) Klippta gouacher
+kona-0096 [Konstnärsgrupper] I vilken stad bildades den expressionistiska konstnärsgruppen Die Brücke 1905? | 0) München / 1) Dresden / 2) Berlin / 3) Wien
+kona-0097 [Konstnärsgrupper] Vad betyder namnet på konstnärskretsen Der Blaue Reiter? | 0) Den blå hästen / 1) Den blå ryttaren / 2) Det blå tornet / 3) Den blå bron
+kona-0098 [Expressionisterna] Vilka djur präglade Franz Marcs konstnärskap, ofta målade i blått? | 0) Elefanter / 1) Lejon / 2) Hästar / 3) Ugglor
+kona-0099 [Bauhaus] Vid vilken konstskola undervisade både Paul Klee och Vasilij Kandinskij? | 0) Bauhaus / 1) Kunstakademie Düsseldorf / 2) Wiener Werkstätte / 3) Black Mountain College
+kona-0100 [Abstrakt konst] I vilken stad föddes den abstrakta konstens pionjär Vasilij Kandinskij? | 0) Sankt Petersburg / 1) Moskva / 2) Odessa / 3) Kiev
+kona-0101 [Ismer] Vilken konstkritiker gav både fauvismen och kubismen deras namn? | 0) Louis Vauxcelles / 1) Guillaume Apollinaire / 2) John Ruskin / 3) Clement Greenberg
+kona-0102 [Picasso] I vilken spansk stad föddes Pablo Picasso? | 0) Málaga / 1) Sevilla / 2) Madrid / 3) Barcelona
+kona-0103 [Picasso] Vilken färg har gett namn åt Picassos period 1901–1904? | 0) Gul / 1) Röd / 2) Grön / 3) Blå
+kona-0104 [Picasso] Vilken målning av Picasso från 1907 anses ha inlett kubismen? | 0) Kvinna som gråter / 1) Flickorna i Avignon / 2) Den gamle gitarristen / 3) Guernica
+kona-0105 [Var hänger den?] På vilket museum i Madrid hänger Picassos Guernica? | 0) Museo Reina Sofía / 1) Thyssen-Bornemisza / 2) Pradomuseet / 3) Museo Sorolla
+kona-0106 [Ismer] Vem skrev det första futuristiska manifestet 1909? | 0) André Breton / 1) Filippo Tommaso Marinetti / 2) Umberto Boccioni / 3) Guillaume Apollinaire
+kona-0107 [Abstrakt konst] Vilken konstriktning grundade Kazimir Malevitj, känd för målningen Svart kvadrat? | 0) Konstruktivism / 1) Suprematism / 2) Futurism / 3) Kubism
+kona-0108 [Dada] I vilken stad föddes dadaismen på Cabaret Voltaire 1916? | 0) Wien / 1) Zürich / 2) Berlin / 3) Paris
+kona-0109 [Dada] Vad kallas Marcel Duchamps konstverk av färdiga vardagsföremål, som Cykelhjulet och Flasktorkaren? | 0) Frottage / 1) Kollage / 2) Readymades / 3) Grisailler
+kona-0110 [Dada] Vilken berömd målning försåg Marcel Duchamp med mustasch i verket L.H.O.O.Q.? | 0) Mona Lisa / 1) Venus födelse / 2) Flicka med pärlörhänge / 3) Las Meninas
+kona-0111 [Surrealismen] Vem skrev surrealismens manifest och definierade riktningen 1924? | 0) André Breton / 1) Guillaume Apollinaire / 2) Tristan Tzara / 3) Paul Éluard
+kona-0112 [Surrealismen] Från vilket land kom surrealisten René Magritte? | 0) Schweiz / 1) Frankrike / 2) Nederländerna / 3) Belgien
+kona-0113 [Surrealismen] Vem målade Minnets envishet med sina smältande klockor? | 0) Joan Miró / 1) René Magritte / 2) Max Ernst / 3) Salvador Dalí
+kona-0114 [Surrealismen] I vilken katalansk stad, hans födelsestad, har Salvador Dalí ett teatermuseum? | 0) Figueres / 1) Cadaqués / 2) Tarragona / 3) Girona
+kona-0115 [Surrealismen] I vilken stad föddes den katalanske konstnären Joan Miró? | 0) Palma / 1) Madrid / 2) Valencia / 3) Barcelona
+kona-0116 [Konstnärsliv] I vilket land föddes den italienske målaren Giorgio de Chirico? | 0) Italien / 1) Grekland / 2) Frankrike / 3) Egypten
+kona-0117 [Konstnärsgrupper] Vilken konstnärsgrupp bildade Piet Mondrian tillsammans med Theo van Doesburg 1917? | 0) CoBrA / 1) De Stijl / 2) Der Blaue Reiter / 3) Bauhaus
+kona-0118 [Modern skulptur] Från vilket land kom skulptören Constantin Brâncuși? | 0) Ungern / 1) Rumänien / 2) Serbien / 3) Bulgarien
+kona-0119 [Modern skulptur] Från vilket land kom Alberto Giacometti, känd för sina långsmala människofigurer? | 0) Schweiz / 1) Frankrike / 2) Österrike / 3) Italien
+kona-0120 [Porträttkonst] Vilken italiensk konstnär är känd för porträtt med förlängda huvuden och långa halsar? | 0) Umberto Boccioni / 1) Gino Severini / 2) Giorgio de Chirico / 3) Amedeo Modigliani
+kona-0121 [Konstnärsliv] Nära vilken stad i nuvarande Belarus föddes Marc Chagall? | 0) Vitebsk / 1) Hrodna / 2) Minsk / 3) Brest
+kona-0122 [Amerikansk konst] Vilken amerikansk konstnär målade Nattugglor (Nighthawks) 1942? | 0) Edward Hopper / 1) Norman Rockwell / 2) Grant Wood / 3) Andrew Wyeth
+kona-0123 [Amerikansk konst] Vad håller mannen i handen i Grant Woods målning American Gothic? | 0) Högaffel / 1) Kratta / 2) Lie / 3) Spade
+kona-0124 [Var hänger den?] I vilken stad hänger Grant Woods American Gothic? | 0) Boston / 1) Chicago / 2) New York / 3) Philadelphia
+kona-0125 [Kvinnor i konsten] Vilken amerikansk målare är mest känd för sina målningar av blommor och växter? | 0) Agnes Martin / 1) Georgia O'Keeffe / 2) Frida Kahlo / 3) Mary Cassatt
+kona-0126 [Mexikansk konst] Vilken mexikansk konstriktning med stora väggmålningar var Diego Rivera en av de främsta inom? | 0) Futurismen / 1) Fauvismen / 2) Surrealismen / 3) Muralismen
+kona-0127 [Mexikansk konst] Vilken konstnär gifte sig Frida Kahlo med 1929? | 0) Diego Rivera / 1) José Clemente Orozco / 2) Rufino Tamayo / 3) David Alfaro Siqueiros
+kona-0128 [Mexikansk konst] Vad heter huset i Coyoacán där Frida Kahlo föddes och som i dag är museum? | 0) La Casa Blanca / 1) La Casa Roja / 2) La Casa Azul / 3) La Casa Verde
+kona-0129 [Modern skulptur] Vilken amerikansk konstnär är mest känd för sina mobiler? | 0) Claes Oldenburg / 1) Alexander Calder / 2) Jean Tinguely / 3) Jeff Koons
+kona-0130 [Konsthistoria] I vilken stad öppnade nazisternas nedsättande utställning Entartete Kunst 1937? | 0) München / 1) Wien / 2) Nürnberg / 3) Berlin
+kona-0131 [Abstrakt expressionism] Inom vilket slags måleri var Jackson Pollock en centralfigur? | 0) Hard edge / 1) Färgfältsmåleri / 2) Action painting / 3) Op art
+kona-0132 [Abstrakt expressionism] I vilken amerikansk stad ligger det fönsterlösa Rothko-kapellet? | 0) Chicago / 1) Dallas / 2) Los Angeles / 3) Houston
+kona-0133 [Abstrakt expressionism] I vilket nuvarande land föddes målaren Mark Rothko? | 0) Ukraina / 1) Litauen / 2) Polen / 3) Lettland
+kona-0134 [Abstrakt expressionism] Vilken stad var centrum för den abstrakta expressionismen på 1940-talet? | 0) Los Angeles / 1) London / 2) Paris / 3) New York
+kona-0135 [Popkonst] I vilket land uppstod popkonsten först, vid mitten av 1950-talet? | 0) USA / 1) Storbritannien / 2) Italien / 3) Frankrike
+kona-0136 [Popkonst] I vilken stad föddes Andy Warhol? | 0) Philadelphia / 1) Pittsburgh / 2) New York / 3) Chicago
+kona-0137 [Popkonst] Vad hette Andy Warhols berömda ateljé i New York? | 0) The Warehouse / 1) The Loft / 2) The Factory / 3) Studio 54
+kona-0138 [Popkonst] I vilken stad föddes Claes Oldenburg, känd för jätteskulpturer av vardagsföremål? | 0) Oslo / 1) Stockholm / 2) Chicago / 3) Köpenhamn
+kona-0139 [Samtidskonst] Vilken byggnad i Berlin packade Christo och Jeanne-Claude in i tyg 1995? | 0) Röda rådhuset / 1) Berlins domkyrka / 2) Riksdagshuset / 3) Brandenburger Tor
+kona-0140 [Samtidskonst] Vilken färg utvecklade Yves Klein och gav sitt eget namn? | 0) Grön / 1) Gul / 2) Blå / 3) Röd
+kona-0141 [Samtidskonst] Vad är kraniet i Damien Hirsts verk For the Love of God från 2007 täckt med? | 0) Guldblad / 1) Pärlor / 2) Rubiner / 3) Diamanter
+kona-0142 [Michelangelo] Vilka kroppsdelar nästan nuddar varandra mitt i Michelangelos fresk Adams skapelse? | 0) Handflatorna / 1) Pekfingrarna / 2) Fotsulorna / 3) Tummarna
+kona-0143 [Michelangelo] Vilken fresk målade Michelangelo på altarväggen i Sixtinska kapellet 1536–1541? | 0) Nattvarden / 1) Kristi förklaring / 2) Skolan i Aten / 3) Yttersta domen
+kona-0144 [Michelangelo] Vilket är det enda verk som Michelangelo signerade? | 0) Moses / 1) Pietà / 2) David / 3) Yttersta domen
+kona-0145 [Leonardo] Vilka två geometriska figurer är mannen inskriven i på Leonardos teckning Vitruvianske mannen? | 0) En oval och en rektangel / 1) En kvadrat och en triangel / 2) En cirkel och en kvadrat / 3) En triangel och en cirkel
+kona-0146 [Konstrekord] Vilket år såldes Salvator Mundi, tillskriven Leonardo da Vinci, för rekordsumman 450 miljoner dollar? | 0) 2021 / 1) 2017 / 2) 2012 / 3) 2008
+kona-0147 [Leonardo] I vilken stad hänger Leonardo da Vincis Damen med hermelinen? | 0) Milano / 1) Kraków / 2) Warszawa / 3) Wien
+kona-0148 [Leonardo] I vilket land dog Leonardo da Vinci 1519? | 0) Spanien / 1) Italien / 2) Frankrike / 3) Schweiz
+kona-0149 [Leonardo] Hur skrev Leonardo da Vinci i sina anteckningsböcker? | 0) Uppochnervänt / 1) I sifferkod / 2) Spegelvänt / 3) Med kilskrift
+kona-0150 [Rafael] Vem målade fresken Skolan i Aten i Vatikanen? | 0) Rafael / 1) Tizian / 2) Michelangelo / 3) Leonardo da Vinci
+kona-0151 [Rafael] Vilka slags personer syns främst på Rafaels fresk Skolan i Aten? | 0) Romerska kejsare / 1) Grekiska filosofer / 2) Bibliska profeter / 3) Medeltida helgon
+kona-0152 [Rafael] I vilken stad föddes Rafael 1483? | 0) Urbino / 1) Florens / 2) Siena / 3) Perugia
+kona-0153 [Var hänger den?] I vilken stad hänger Rafaels Sixtinska madonnan? | 0) Rom / 1) München / 2) Dresden / 3) Wien
+kona-0154 [Vem målade?] Vem målade Primavera, även kallad Våren? | 0) Rafael / 1) Giotto / 2) Sandro Botticelli / 3) Leonardo da Vinci
+kona-0155 [Renässansen] I vilken stad var Tizian verksam och dog 1576? | 0) Venedig / 1) Milano / 2) Florens / 3) Rom
+kona-0156 [Konsthistoria] Vem kallas konsthistoriens fader tack vare sina konstnärsbiografier från 1500-talet? | 0) Giorgio Vasari / 1) Leon Battista Alberti / 2) Cennino Cennini / 3) Benvenuto Cellini
+kona-0157 [Spanska mästare] På vilken ö föddes målaren El Greco? | 0) Sicilien / 1) Kreta / 2) Cypern / 3) Rhodos
+kona-0158 [Manierism] Vilken konstnär är mest känd för porträtt av årstiderna som gestalter sammansatta av föremål? | 0) Pieter Bruegel den äldre / 1) Caravaggio / 2) Giuseppe Arcimboldo / 3) Hieronymus Bosch
+kona-0159 [Konstskatter i Sverige] På vilket svenskt slott finns Arcimboldos porträtt Vertumnus av kejsar Rudolf II? | 0) Gripsholms slott / 1) Skoklosters slott / 2) Läckö slott / 3) Drottningholms slott
+kona-0160 [Svenska mästare] Vilken svensk 1700-talsmålare målade Damen med slöjan? | 0) Lorens Pasch den yngre / 1) Carl Gustaf Pilo / 2) Pehr Hilleström / 3) Alexander Roslin
+kona-0161 [Svenska skulptörer] Vilken svensk skulptör gjorde statyn av Gustav III på Skeppsbron i Stockholm? | 0) Johan Tobias Sergel / 1) Christian Eriksson / 2) Per Hasselberg / 3) Carl Milles
+kona-0162 [Svenska mästare] Vad hette Carl Larssons hustru, som formgav textilierna i hemmet i Sundborn? | 0) Kerstin / 1) Anna / 2) Karin / 3) Emma
+kona-0163 [Svenska skulptörer] I vilken stad står Carl Milles staty Poseidon? | 0) Helsingborg / 1) Malmö / 2) Stockholm / 3) Göteborg
+kona-0164 [Svenska skulptörer] Framför vilken byggnad i Stockholm står Carl Milles Orfeusgruppen? | 0) Konserthuset / 1) Dramaten / 2) Operan / 3) Stadshuset
+kona-0165 [Svenska modernister] Hos vilken fransk konstnär studerade Isaac Grünewald i Paris 1908–1911? | 0) Fernand Léger / 1) Henri Matisse / 2) Paul Cézanne / 3) Pablo Picasso
+kona-0166 [Svenska modernister] Vem målade Den döende dandyn 1918? | 0) Isaac Grünewald / 1) Einar Jolin / 2) Leander Engström / 3) Nils Dardel
+kona-0167 [Svenska museer] På vilket museum visades den jättelika installationen Hon – en katedral 1966? | 0) Nationalmuseum / 1) Liljevalchs konsthall / 2) Louisiana / 3) Moderna Museet
+kona-0168 [Svenska museer] Vilket år invigdes Moderna Museet i Stockholm? | 0) 1978 / 1) 1968 / 2) 1938 / 3) 1958
+kona-0169 [Svenska museer] På vilken holme i Stockholm ligger Nationalmuseum? | 0) Blasieholmen / 1) Riddarholmen / 2) Skeppsholmen / 3) Kastellholmen
+kona-0170 [Svenska museer] På vilken ö i Stockholm ligger Liljevalchs konsthall? | 0) Kungsholmen / 1) Södermalm / 2) Djurgården / 3) Skeppsholmen
+kona-0171 [Svenska museer] I vilken stad ligger Skissernas museum, med världens största samling skisser till offentlig konst? | 0) Lund / 1) Uppsala / 2) Göteborg / 3) Malmö
+kona-0172 [Konsthistoria] Vilket år grundades den svenska Konstakademien? | 0) 1810 / 1) 1735 / 2) 1635 / 3) 1786
+kona-0173 [Folkkonst] Vilken stil inom dalmålning har fått sitt namn efter pumpliknande dekorationer? | 0) Kurbits / 1) Rosmålning / 2) Bonadsmåleri / 3) Marmorering
+kona-0174 [Svenska pionjärer] Vilket år målade Hilma af Klint sin första abstrakta serie? | 0) 1906 / 1) 1886 / 2) 1926 / 3) 1946
+kona-0175 [Fredskonst] Vad föreställer Carl Fredrik Reuterswärds skulptur Non-Violence utanför FN-huset i New York? | 0) En revolver med knut på pipan / 1) Ett svärd smitt till en plog / 2) En bruten kanon / 3) En duva med olivkvist
+kona-0176 [Nordiska mästare] Av vilket material är Gustav Vigelands pelare Monolitten i Frognerparken? | 0) Smidesjärn / 1) Granit / 2) Marmor / 3) Brons
+kona-0177 [Nordiska mästare] Vilken dansk målare var den enda av Skagenmålarna som föddes i Skagen? | 0) Anna Ancher / 1) Holger Drachmann / 2) Michael Ancher / 3) Marie Krøyer
+kona-0178 [Nordiska mästare] Vilken dansk skulptör skapade det döende lejonet som huggits ut i en klippvägg i Luzern? | 0) Bertel Thorvaldsen / 1) Gustav Vigeland / 2) Antonio Canova / 3) Johan Tobias Sergel
+kona-0179 [Nordiska mästare] I vilken stad var Bertel Thorvaldsen verksam under större delen av sitt liv? | 0) Florens / 1) Rom / 2) Paris / 3) Köpenhamn
+kona-0180 [Nordiska mästare] Vilken finländsk konstnär är mest omtalad för sina avskalade självporträtt från ålderdomen? | 0) Akseli Gallen-Kallela / 1) Tove Jansson / 2) Helene Schjerfbeck / 3) Albert Edelfelt
+kona-0181 [Nordiska museer] I vilken stad ligger konstmuseet Ateneum? | 0) Tammerfors / 1) Tallinn / 2) Helsingfors / 3) Åbo
+kona-0182 [Nordiska museer] I vilken stad ligger Munchmuseet? | 0) Stavanger / 1) Bergen / 2) Oslo / 3) Trondheim
+kona-0183 [Konstnärsgrupper] Vilka städer har gett namn åt konstnärsgruppen Cobra, bildad 1948? | 0) Köpenhamn, Berlin och Antwerpen / 1) Kraków, Bern och Aten / 2) Köln, Bryssel och Amsterdam / 3) Köpenhamn, Bryssel och Amsterdam
+kona-0184 [Samtidskonst] Vad skapade Olafur Eliasson i Tate Moderns turbinhall i verket The Weather Project 2003? | 0) En konstgjord regnskog / 1) En konstgjord solnedgång / 2) En jättelik spindel / 3) Ett snöfall inomhus
+kona-0185 [Motiv i konsten] Vad kallas en målning som bara avbildar arrangerade föremål, till exempel frukt och kärl? | 0) Genremålning / 1) Interiör / 2) Stilleben / 3) Veduta
+kona-0186 [Måleritekniker] Vad kallas en väggmålning som utförs på färsk, fortfarande fuktig kalkputs? | 0) Fresk / 1) Gobeläng / 2) Mosaik / 3) Ikon
+kona-0187 [Konstens ord] Vad kallas ett konstverk, till exempel en altartavla, som är indelat i tre delar? | 0) Diptyk / 1) Pentaptyk / 2) Triptyk / 3) Polyptyk
+kona-0188 [Konstens ord] Vad kallas en bild som är sammansatt av små bitar av sten, glas eller porslin? | 0) Kollage / 1) Fresk / 2) Mosaik / 3) Intarsia
+kona-0189 [Konstens ord] Vad kallas ett bildverk av uppklistrade material som tidningsurklipp, tyg och fotografier? | 0) Kollage / 1) Lavering / 2) Frottage / 3) Gravyr
+kona-0190 [Måleritekniker] Vad kallas renässansens teknik med mjuka, rökliknande övergångar som Leonardo da Vinci fulländade? | 0) Grisaille / 1) Chiaroscuro / 2) Impasto / 3) Sfumato
+kona-0191 [Skulpturens ord] Vad kallas en skulptur som avbildar en person till häst? | 0) Torso / 1) Byst / 2) Ryttarstaty / 3) Relief
+kona-0192 [Skulpturens ord] Vad kallas en skulptur som visar en person från hjässan ner till skuldrorna eller bröstet? | 0) Statyett / 1) Relief / 2) Byst / 3) Torso
+kona-0193 [Konstens ord] Vad kallas den kultbild som främst används inom de östortodoxa kyrkorna? | 0) Gobeläng / 1) Relik / 2) Triptyk / 3) Ikon
+kona-0194 [Måleritekniker] Vilket livsmedel innehåller de vanligaste temperafärgerna som bindemedel? | 0) Vin / 1) Olivolja / 2) Honung / 3) Ägg
+kona-0195 [Motiv i konsten] Vilket föremål symboliserar ofta livets förgänglighet i konstens vanitasmotiv? | 0) En duva / 1) En nyckel / 2) En dödskalle / 3) Ett ankare
+kona-0196 [Abstrakt konst] Vilka grundfärger använde Piet Mondrian jämte svart och vitt? | 0) Orange, grönt och lila / 1) Rött, grönt och blått / 2) Gult, grönt och rött / 3) Rött, blått och gult
+kona-0197 [Museijakten] I vilken stad ligger Van Gogh-museet? | 0) Amsterdam / 1) Haag / 2) Utrecht / 3) Rotterdam
+kona-0198 [Museijakten] Vid vilket torg i London ligger konstmuseet National Gallery? | 0) Piccadilly Circus / 1) Russell Square / 2) Trafalgar Square / 3) Leicester Square
+kona-0199 [Museijakten] Vid vilken park på Manhattan ligger Metropolitan Museum of Art? | 0) Bryant Park / 1) Prospect Park / 2) Central Park / 3) Battery Park
+kona-0200 [Museijakten] Vilket museum i Paris är framför allt känt för Claude Monets stora näckrosmålningar? | 0) Louvren / 1) Musée de l'Orangerie / 2) Musée d'Orsay / 3) Centre Pompidou
+kona-0201 [Museer i världen] I vilken stad ligger konstmuseet Galleria Borghese? | 0) Rom / 1) Florens / 2) Milano / 3) Neapel
+kona-0202 [Museer i världen] I vilken stad ligger konstmuseet Getty Center? | 0) San Francisco / 1) Los Angeles / 2) Las Vegas / 3) San Diego
+kona-0203 [Museer i världen] I vilken stad ligger Tretjakovgalleriet med världens främsta samling av rysk konst? | 0) Kiev / 1) Moskva / 2) Sankt Petersburg / 3) Novgorod
+kona-0204 [Konststölder] Vilken Vermeermålning stals 1990 från Isabella Stewart Gardner Museum i Boston? | 0) Brevläsande kvinna i blått / 1) Astronomen / 2) Mjölkerskan / 3) Konserten
+kona-0205 [Konststölder] Vilket år stals Mona Lisa från Louvren? | 0) 1962 / 1) 1871 / 2) 1938 / 3) 1911
+kona-0206 [Stora skulpturer] I vilken stad står Anish Kapoors blanka stålskulptur Cloud Gate? | 0) New York / 1) Chicago / 2) Toronto / 3) London
+kona-0207 [Konst i dag] Vilket mönster är den japanska konstnären Yayoi Kusamas stora favorit? | 0) Spiraler / 1) Rutor / 2) Ränder / 3) Prickar
+kona-0208 [Konst i dag] Vad bestod Ai Weiweis installation Sunflower Seeds på Tate Modern av? | 0) Solrosfrön av glas / 1) Handmålade solrosfrön i porslin / 2) Solrosfrön av guld / 3) Riktiga rostade solrosfrön
+kona-0209 [Konst i dag] Vilken konstform är serbiskan Marina Abramović känd för? | 0) Land art / 1) Gatukonst / 2) Videokonst / 3) Performance
+kona-0210 [Stora skulpturer] I vilken engelsk stad står Antony Gormleys stålskulptur Angel of the North? | 0) Leeds / 1) Gateshead / 2) Birmingham / 3) Liverpool
+kona-0211 [Gatukonst] Var började Keith Haring rita på tomma reklamplatser i New York? | 0) På flygplatser / 1) I skolkorridorer / 2) I tunnelbanan / 3) På parkbänkar
+kona-0212 [Gatukonst] I vilken engelsk stad började Banksy sin bana på gatorna? | 0) Manchester / 1) London / 2) Bristol / 3) Liverpool
+kona-0213 [Samtidskonst] Vad föreställer många av David Hockneys mest kända målningar från Los Angeles? | 0) Filmstjärnor / 1) Motorvägar / 2) Biografer / 3) Swimmingpooler
+kona-0214 [Konstrekord] Vilken brittisk konstnär stod 2018 för det dittills dyraste verket av en levande konstnär, en poolmålning? | 0) David Hockney / 1) Lucian Freud / 2) Damien Hirst / 3) Banksy
+kona-0215 [Konst i dag] Från vilket land kom Fernando Botero, känd för sina fylliga figurer? | 0) Mexiko / 1) Colombia / 2) Peru / 3) Argentina
+kona-0216 [Utställningar] Vilken stad har arrangerat en internationell konstbiennal sedan 1895? | 0) Berlin / 1) Venedig / 2) Paris / 3) São Paulo
+kona-0217 [Utställningar] I vilken tysk stad hålls den stora konstutställningen Documenta vart femte år? | 0) Düsseldorf / 1) Köln / 2) Kassel / 3) Frankfurt am Main
+kona-0218 [Mästare i marmor] Av vilket slags marmor är Michelangelos över fem meter höga David huggen? | 0) Pentelisk marmor / 1) Kolmårdsmarmor / 2) Parisk marmor / 3) Carraramarmor
+kona-0219 [Nyklassicismen] Vilken fransk målare blev Napoleons hovmålare och målade Napoleon korsar Alperna? | 0) Théodore Géricault / 1) Eugène Delacroix / 2) Jacques-Louis David / 3) Jean-Auguste-Dominique Ingres
+kona-0220 [Nyklassicismen] Vilken italiensk skulptör från Possagno var en av nyklassicismens stora namn? | 0) Benvenuto Cellini / 1) Antonio Canova / 2) Gian Lorenzo Bernini / 3) Donatello
+kona-0221 [Leonardo] Vad betyder namnet da Vinci? | 0) Den vise / 1) Son till Vincenzo / 2) Från Vinci / 3) Segraren
+kona-0222 [Konstnärsnamn] Vilken målare hette egentligen Doménikos Theotokópoulos? | 0) Tizian / 1) El Greco / 2) Veronese / 3) Tintoretto
+kona-0223 [Kända statyer] Vad håller Frihetsgudinnan i sin högra hand? | 0) En fackla / 1) En olivkvist / 2) Ett svärd / 3) En spira
+kona-0224 [Kända statyer] I vilken stad står den lilla bronsfontänen Manneken Pis? | 0) Antwerpen / 1) Amsterdam / 2) Köpenhamn / 3) Bryssel
+kona-0225 [Rodin] Av vilket material är Auguste Rodins skulptur Tänkaren gjord? | 0) Granit / 1) Marmor / 2) Brons / 3) Trä
+kona-0226 [Konstrekord] Vad föreställer Jeff Koons skulptur som 2013 gjorde honom till världens dittills högst betalda konstnär? | 0) Ballonghund / 1) Hummer / 2) Hjärta / 3) Kanin
+kona-0227 [Måleritekniker] Vad kallas måleri som utförs ute i naturen i stället för i ateljén? | 0) Trompe-l'œil / 1) Alla prima / 2) Plein air / 3) Al fresco
+kona-0228 [Måleritekniker] Vad kallas en målning med vattenfärg som läggs i genomskinliga skikt på papper? | 0) Akvarell / 1) Pastell / 2) Gouache / 3) Tempera
+kona-0229 [I ateljén] Vad kallas den handhållna skivan som en målare blandar sina färger på? | 0) Staffli / 1) Pannå / 2) Spannram / 3) Palett
+kona-0230 [I ateljén] Vad kallas stödet som en konstnär ställer målningen på medan hen arbetar? | 0) Palett / 1) Staffli / 2) Pannå / 3) Spannram
+kona-0231 [Popkonst] Vilken konstriktning räknas Andy Warhol som en av de främsta företrädarna för? | 0) Minimalism / 1) Abstrakt expressionism / 2) Popkonst / 3) Op art
+kona-0232 [Holländska mästare] Vem målade Nattvakten? | 0) Frans Hals / 1) Peter Paul Rubens / 2) Rembrandt / 3) Johannes Vermeer
+kona-0233 [Mona Lisa] Vad är Mona Lisa framför allt omtalad för? | 0) Sitt hemlighetsfulla leende / 1) Sitt pärlhalsband / 2) Sitt röda hår / 3) Sina blå ögon
+kona-0234 [Ismer] Vilken geometrisk form har gett kubismen dess namn? | 0) Cylindern / 1) Klotet / 2) Pyramiden / 3) Kuben
+kona-0235 [Ismer] Vad hyllade futuristerna i sin konst? | 0) Religionen / 1) Antiken / 2) Maskinen / 3) Naturen
+kona-0236 [Surrealismen] Vad ville surrealisterna låta komma fram genom att ta sig förbi logiken? | 0) Det matematiska / 1) Det gudomliga / 2) Det undermedvetna / 3) Det historiska
+kona-0237 [Konstepoker] Vad betyder portugisiskans barroco, som kan ha gett barocken dess namn? | 0) Brokigt snäckskal / 1) Vriden pelare / 2) Förgylld ram / 3) Oregelbundet bildad pärla
+kona-0238 [Jugend] Vilket namn fick jugendstilen i de flesta länder? | 0) Art nouveau / 1) Biedermeier / 2) Belle époque / 3) Art déco
+kona-0239 [Gatukonst] Vad kallas graffitimålarens mindre, enfärgade och kalligrafiska signatur? | 0) Piece / 1) Throw-up / 2) Tagg / 3) Stencil
+kona-0240 [Konstpriser] Efter vilken målare har det brittiska konstpriset Turnerpriset fått sitt namn? | 0) J.M.W. Turner / 1) Thomas Gainsborough / 2) Francis Bacon / 3) John Constable
+kona-0241 [I ateljén] Vad kallas en konstnärs arbetslokal? | 0) Ateljé / 1) Vernissage / 2) Foajé / 3) Galleri
+kona-0242 [Motiv i konsten] Vad kallas målningar som avbildar motiv från vardagslivet? | 0) Historiemåleri / 1) Stilleben / 2) Landskapsmåleri / 3) Genremåleri
+kona-0243 [Grafik] Vilken grafisk teknik innebär att bilden skärs fram ur ett träblock? | 0) Etsning / 1) Kopparstick / 2) Litografi / 3) Träsnitt
+kona-0244 [Modern skulptur] Vad kallas konst där själva konstverket rör sig fysiskt? | 0) Op art / 1) Kinetisk konst / 2) Land art / 3) Konkret konst
+kona-0245 [Konstens ord] Vad kallas en bild som överdriver en persons karakteristiska drag så att det blir komiskt? | 0) Skiss / 1) Karikatyr / 2) Miniatyr / 3) Silhuett
+kona-0246 [Motiv i konsten] Vad kallas måleri med detaljrika stadsvyer, som Canalettos bilder från Venedig? | 0) Vanitasmåleri / 1) Vedutamåleri / 2) Historiemåleri / 3) Ikonmåleri
+kona-0247 [Konstbrott] Vad kallas det att skapa och sälja konstverk som falskeligen tillskrivs en känd konstnär? | 0) Vandalism / 1) Häleri / 2) Konststöld / 3) Konstförfalskning
+kona-0248 [Konst i dag] Vad kallas på engelska den konstform som omformar landskapet, som Robert Smithsons Spiral Jetty? | 0) Land art / 1) Street art / 2) Body art / 3) Op art
+kona-0249 [Michelangelo] I vilken stad dog Michelangelo 1564? | 0) Venedig / 1) Rom / 2) Florens / 3) Milano
+kona-0250 [Flamländska mästare] I vilket nuvarande land levde och verkade målaren Hieronymus Bosch? | 0) Belgien / 1) Tyskland / 2) Nederländerna / 3) Spanien

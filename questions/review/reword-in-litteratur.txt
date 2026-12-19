@@ -1,0 +1,54 @@
+REWORD lita-0138: Vad heter huvudpersonen som vandrar genom Dublin i James Joyces Ulysses? | options: Gabriel Conroy / Buck Mulligan / Stephen Dedalus / Leopold Bloom | correct: Leopold Bloom
+   GIVES AWAY lita-0266: I vilken stad utspelar sig James Joyces roman Ulysses? → Dublin
+   note: names Dublin, the answer to the Ulysses-city question
+REWORD lita-0297: På vilket språk skrev den Pragfödde författaren Franz Kafka? | options: Ungerska / Jiddisch / Tjeckiska / Tyska | correct: Tyska
+   GIVES AWAY lita-0224: I vilken stad föddes Franz Kafka 1883? → Prag
+   note: 'Pragfödde' gives away Prague, the birthplace answer
+REWORD lita-0117: Vad heter valfångstfartyget som kapten Ahab för befäl över i Moby Dick? | options: Essex / Hispaniola / Nautilus / Pequod | correct: Pequod
+   GIVES AWAY kul-0082: Vad heter kaptenen som jagar valen i Moby Dick? → Ahab
+   note: names 'kapten Ahab', the answer to the Moby Dick captain question
+REWORD lita-0014: För vilken kung berättar Scheherazade sagorna i Tusen och en natt? | options: Saladin / Harun al-Rashid / Shahriâr / Dareios | correct: Shahriâr
+   GIVES AWAY kul-0131: Vad heter kvinnan som berättar sagorna i Tusen och en natt? → Scheherazade
+   note: names Scheherazade, the answer to the narrator question
+REWORD lita-0226: Vad heter Phileas Foggs franske betjänt i Jorden runt på 80 dagar? | options: Aouda / Fix / Passepartout / Rigolo | correct: Passepartout
+   GIVES AWAY kul-0126: Vem slår vad om att han kan resa jorden runt på 80 dagar i Jules Vernes roman? → Phileas Fogg
+   note: names Phileas Fogg, the answer to the bet question
+REWORD kul-0093: Vad heter Frodos trogne följeslagare i Sagan om ringen? | options: Merry Vinbock / Pippin Took / Sam Gamgi / Bilbo Bagger | correct: Sam Gamgi
+   GIVES AWAY litb-0279: Vilken hob ärver härskarringen av Bilbo i början av Sagan om ringen? → Frodo
+   note: 'Frodos följeslagare' gives away Frodo
+REWORD lita-0029: Till vilken ö beordras generalen Othello i Shakespeares pjäs? | options: Kreta / Cypern / Rhodos / Sicilien | correct: Cypern
+   GIVES AWAY lita-0291: Vilken av Shakespeares gestalter kallas moren från Venedig? → Othello
+   note: names Othello, the answer to the 'moren från Venedig' question
+REWORD lita-0028: Vem är den intrigante sergeanten som gör Othello svartsjuk? | options: Cassio / Brabantio / Rodrigo / Jago | correct: Jago
+   GIVES AWAY lita-0291: Vilken av Shakespeares gestalter kallas moren från Venedig? → Othello
+   note: names Othello, the answer to the 'moren från Venedig' question
+REWORD lita-0269: Vad heter Othellos hustru i Shakespeares tragedi? | options: Emilia / Bianca / Desdemona / Ofelia | correct: Desdemona
+   GIVES AWAY lita-0291: Vilken av Shakespeares gestalter kallas moren från Venedig? → Othello
+   note: names Othello, the answer to the 'moren från Venedig' question
+REWORD litb-0055: Vilket yrke har Erica Falck i Camilla Läckbergs Fjällbackaserie? | options: Journalist / Polis / Författare / Advokat | correct: Författare
+   GIVES AWAY kul-0051: I vilket bohuslänskt fiskeläge utspelar sig Camilla Läckbergs deckare? → Fjällbacka
+   note: 'Fjällbackaserie' gives away Fjällbacka
+REWORD litb-0003: I vilket schweiziskt vattenfall störtar Sherlock Holmes under kampen mot Moriarty? | options: Giessbachfallet / Rhenfallet / Reichenbachfallet / Staubbachfallet | correct: Reichenbachfallet
+   GIVES AWAY litb-0001: Vad heter Sherlock Holmes ärkefiende? → Professor Moriarty
+   note: 'kampen mot Moriarty' gives away Moriarty
+REWORD litb-0015: Vilken kapten är Hercule Poirots vän och berättare i flera av romanerna? | options: James Japp / John Watson / Robert Lewis / Arthur Hastings | correct: Arthur Hastings
+   GIVES AWAY litb-0305: Vilken detektiv förlitar sig på sina "små grå celler"? → Hercule Poirot
+   note: names Hercule Poirot, the answer to the 'små grå celler' question
+REWORD kul-0117: Vilket land kommer Agatha Christies detektiv Hercule Poirot från? | options: Schweiz / Belgien / Luxemburg / Frankrike | correct: Belgien
+   GIVES AWAY litb-0305: Vilken detektiv förlitar sig på sina "små grå celler"? → Hercule Poirot
+   note: names Hercule Poirot, the answer to the 'små grå celler' question
+REWORD lita-0133: I vilket landskap utspelar sig Selma Lagerlöfs Gösta Berlings saga? | options: Västergötland / Dalarna / Småland / Värmland | correct: Värmland
+   GIVES AWAY lita-0264: Vilken roman från 1891 var Selma Lagerlöfs debut? → Gösta Berlings saga
+   note: names Gösta Berlings saga, the answer to the debut-novel question
+REWORD lita-0191: Vilken verklig by inspirerade García Márquez fiktiva Macondo? | options: Aracataca / Barranquilla / Santa Marta / Cartagena | correct: Aracataca
+   GIVES AWAY kul-0100: Vad heter den fiktiva byn i Hundra år av ensamhet? → Macondo
+   note: names Macondo, the answer to the fictional-village question
+REWORD litb-0181: Vilken japansk poet räknas som haikuns fader? | options: Matsuo Bashō / Yasunari Kawabata / Haruki Murakami / Yukio Mishima | correct: Matsuo Bashō
+   GIVES AWAY litb-0299: Från vilket land kommer diktformen haiku? → Japan
+   note: 'japansk poet' gives away Japan
+REWORD litb-0218: Vilken världsberömd sång skrev den skotske nationalpoeten Robert Burns? | options: Greensleeves / Danny Boy / Scotland the Brave / Auld Lang Syne | correct: Auld Lang Syne
+   GIVES AWAY litb-0306: Vem räknas som Skottlands nationalpoet? → Robert Burns
+   note: 'nationalpoeten Robert Burns' gives away the national-poet answer
+REWORD litb-0219: Vilken roman av John Steinbeck inspirerades av Robert Burns dikt To a Mouse? | options: Vredens druvor / Det stora Cannery Row / Öster om Eden / Möss och människor | correct: Möss och människor
+   GIVES AWAY litb-0306: Vem räknas som Skottlands nationalpoet? → Robert Burns
+   note: names Robert Burns, the national-poet answer

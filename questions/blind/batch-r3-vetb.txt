@@ -1,0 +1,263 @@
+vetb-0001 [I kemisalen] Vilket ämne betecknas Ag i periodiska systemet? | 0) Aluminium / 1) Silver / 2) Arsenik / 3) Argon
+vetb-0002 [I kemisalen] Vilken tung metall betecknas Pb i periodiska systemet? | 0) Platina / 1) Polonium / 2) Bly / 3) Palladium
+vetb-0003 [Kemiska tecken] Vad heter metallen med det kemiska tecknet Sn? | 0) Natrium / 1) Kisel / 2) Strontium / 3) Tenn
+vetb-0004 [Kemiska tecken] Vilket halvmetalliskt ämne har kemiskt tecken Sb? | 0) Bor / 1) Strontium / 2) Svavel / 3) Antimon
+vetb-0005 [Kemiska tecken] Vilket grundämne skrivs Si i kemiska formler? | 0) Skandium / 1) Svavel / 2) Kisel / 3) Silver
+vetb-0006 [Metallernas ursprung] Efter vilken ö har kopparn fått sitt latinska namn cuprum? | 0) Sicilien / 1) Cypern / 2) Rhodos / 3) Kreta
+vetb-0007 [Spanskt silver] Vilken ädelmetall har fått sitt namn av ett spanskt ord som betyder ”litet silver”? | 0) Iridium / 1) Platina / 2) Palladium / 3) Rodium
+vetb-0008 [Gruvans väsen] Vilket grundämne har fått namn efter kobolder, väsen som sades förtrolla malmen i gruvorna? | 0) Mangan / 1) Vismut / 2) Nickel / 3) Kobolt
+vetb-0009 [Svenska upptäckter] Vilken svensk kemist fastställde 1751 att nickel är ett eget grundämne? | 0) Georg Brandt / 1) Torbern Bergman / 2) Carl Wilhelm Scheele / 3) Axel Fredrik Cronstedt
+vetb-0010 [Svenska upptäckter] Vilken svensk kemist isolerade kobolt på 1730-talet? | 0) Axel Fredrik Cronstedt / 1) Jöns Jacob Berzelius / 2) Georg Brandt / 3) Anders Gustaf Ekeberg
+vetb-0011 [Svenska upptäckter] Vilket grundämne upptäckte Johan August Arfwedson år 1817? | 0) Litium / 1) Natrium / 2) Rubidium / 3) Kalium
+vetb-0012 [Gudomliga ämnen] Efter vilken fornnordisk gudinna, under namnet Vanadis, är grundämnet vanadin uppkallat? | 0) Idun / 1) Freja / 2) Frigg / 3) Skade
+vetb-0013 [Nordiska ämnen] Vilket grundämne har fått sitt namn efter Skandinavien? | 0) Skandium / 1) Europium / 2) Holmium / 3) Ytterbium
+vetb-0014 [Nordiska ämnen] Grundämnet gadolinium är indirekt uppkallat efter vilken kemist? | 0) Carl Gustaf Mosander / 1) Per Teodor Cleve / 2) Johan Gadolin / 3) Anders Gustaf Ekeberg
+vetb-0015 [Himlakroppar] Efter vilken himlakropp har grundämnet selen fått sitt namn? | 0) Venus / 1) Månen / 2) Saturnus / 3) Solen
+vetb-0016 [Gudomliga ämnen] Vilken gestalt i grekisk mytologi har gett namn åt grundämnet tantal? | 0) Sisyfos / 1) Ikaros / 2) Tantalos / 3) Prometheus
+vetb-0017 [Alkemi] Vilket grundämne upptäckte Hennig Brand 1669 när han försökte göra guld av urin? | 0) Svavel / 1) Arsenik / 2) Kväve / 3) Fosfor
+vetb-0018 [Lukta på den] Föreningar med vilket grundämne luktar ofta som ruttna ägg? | 0) Fosfor / 1) Svavel / 2) Kväve / 3) Klor
+vetb-0019 [Gulgrönt] Vilket grundämne har fått sitt namn efter grekiskans ord för gulgrön? | 0) Fluor / 1) Krom / 2) Jod / 3) Klor
+vetb-0020 [Luftens ämnen] Vad kallas den form av syre som har formeln O3? | 0) Kolmonoxid / 1) Väteperoxid / 2) Syrgas / 3) Ozon
+vetb-0021 [Tungmetall] Vilken metall har högst smältpunkt av alla metaller? | 0) Platina / 1) Titan / 2) Järn / 3) Volfram
+vetb-0022 [Smälter i handen] Vilken metall smälter om man håller den i handen en stund? | 0) Tenn / 1) Natrium / 2) Gallium / 3) Magnesium
+vetb-0023 [Tungt värre] Vilket naturligt grundämne har den högsta densiteten? | 0) Osmium / 1) Uran / 2) Bly / 3) Guld
+vetb-0024 [Lysande reklam] Vilken färg får ljuset i ett lysrör fyllt med bara neon? | 0) Blått till violett / 1) Vitt / 2) Rött till orange / 3) Grönt
+vetb-0025 [Mest reaktiv] Vilket grundämne är det mest reaktiva och elektronegativa av alla? | 0) Fluor / 1) Klor / 2) Cesium / 3) Syre
+vetb-0026 [I pennskrinet] Vad består stiftet i en blyertspenna huvudsakligen av? | 0) Grafit / 1) Bly / 2) Kol i form av sot / 3) Tenn
+vetb-0027 [Lättmetall] Vilken metall framställs huvudsakligen ur malmen bauxit? | 0) Aluminium / 1) Koppar / 2) Järn / 3) Zink
+vetb-0028 [Fotografi förr] Vilken metall användes förr i blixtljuspulver för fotoblixtar? | 0) Magnesium / 1) Natrium / 2) Zink / 3) Kalcium
+vetb-0029 [Lätt som...] Vilket är det lättaste grundämnet som är fast vid rumstemperatur? | 0) Natrium / 1) Magnesium / 2) Litium / 3) Beryllium
+vetb-0030 [Gasens upptäckt] Vilken engelsman framställde 1766 en brännbar gas som senare fick namnet väte? | 0) Robert Boyle / 1) John Dalton / 2) Henry Cavendish / 3) Joseph Priestley
+vetb-0031 [Rostfritt?] Vilka två ämnen måste finnas för att järn ska rosta? | 0) Salt och kväve / 1) Vatten och syre / 2) Kväve och syre / 3) Koldioxid och väte
+vetb-0032 [Periodiska systemet] Hur många grupper, lodräta kolumner, har periodiska systemet i standardversionen? | 0) 16 / 1) 8 / 2) 18 / 3) 32
+vetb-0033 [Periodiska systemet] Hur många perioder, vågräta rader, har det vanliga periodiska systemet? | 0) 5 / 1) 12 / 2) 7 / 3) 9
+vetb-0034 [Inne i atomen] Vad anger ett grundämnes atomnummer? | 0) Atomens massa / 1) Antalet neutroner i kärnan / 2) Antalet protoner i kärnan / 3) Antalet elektronskal
+vetb-0035 [Periodiska systemet] Vad kallas grundämnena i periodiska systemets grupp 18, som neon och xenon? | 0) Alkalimetaller / 1) Halogener / 2) Lantanoider / 3) Ädelgaser
+vetb-0036 [Periodiska systemet] Vad kallas metallerna i grupp 1, som natrium och kalium? | 0) Alkaliska jordartsmetaller / 1) Alkalimetaller / 2) Ädelmetaller / 3) Övergångsmetaller
+vetb-0037 [Ordets ursprung] Vilken grupp grundämnen har ett namn som på grekiska betyder ungefär ”saltbildare”? | 0) Ädelgaser / 1) Aktinoider / 2) Halogener / 3) Alkalimetaller
+vetb-0038 [Förutsagt ämne] Vilket grundämne, upptäckt 1886, visade sig vara Mendelejevs förutsagda ”ekakisel”? | 0) Germanium / 1) Gallium / 2) Arsenik / 3) Skandium
+vetb-0039 [Tyngst av alla] Vilket grundämne har atomnummer 118? | 0) Livermorium / 1) Moskovium / 2) Tennessin / 3) Oganesson
+vetb-0040 [Svenska rötter] Vilket var nobelpristagaren Glenn T. Seaborgs första språk i föräldrahemmet? | 0) Tyska / 1) Norska / 2) Svenska / 3) Engelska
+vetb-0041 [Osynlig fara] Vilken radioaktiv ädelgas kan tränga in i hus från berggrund och mark? | 0) Argon / 1) Krypton / 2) Xenon / 3) Radon
+vetb-0042 [Flytande ämnen] Vilket grundämne är en mörk, rödbrun vätska vid rumstemperatur? | 0) Brom / 1) Jod / 2) Klor / 3) Kvicksilver
+vetb-0043 [Inne i atomen] Vad skiljer olika isotoper av samma grundämne åt? | 0) Den elektriska laddningen / 1) Antalet elektroner / 2) Antalet neutroner / 3) Antalet protoner
+vetb-0044 [Tungt väte] Vad kallas den väteisotop vars kärna har en proton och en neutron? | 0) Positronium / 1) Tritium / 2) Deuterium / 3) Protium
+vetb-0045 [Datering] Vem utvecklade kol-14-metoden för datering i slutet av 1940-talet? | 0) Linus Pauling / 1) Glenn T. Seaborg / 2) Harold Urey / 3) Willard Libby
+vetb-0046 [Kemins stora tal] Vilken konstant anger hur många partiklar en mol innehåller? | 0) Avogadros konstant / 1) Plancks konstant / 2) Boltzmanns konstant / 3) Eulers tal
+vetb-0047 [Kall is] Vilket ämne består torris av? | 0) Koldioxid / 1) Ammoniak / 2) Metan / 3) Kväve
+vetb-0048 [Fasövergångar] Vad kallas det när ett ämne övergår direkt från fast form till gas, som torris gör? | 0) Sublimering / 1) Kondensation / 2) Destillation / 3) Avdunstning
+vetb-0049 [I skafferiet] Vilket bakmedel har den kemiska formeln NaHCO3? | 0) Jäst / 1) Pottaska / 2) Bikarbonat / 3) Hjorthornssalt
+vetb-0050 [Krita och marmor] Vilken förening består krita, kalksten och marmor främst av? | 0) Kalciumkarbonat / 1) Kalciumsulfat / 2) Natriumkarbonat / 3) Kiseldioxid
+vetb-0051 [Starka syror] Vilken syra har den kemiska formeln H2SO4? | 0) Fosforsyra / 1) Salpetersyra / 2) Saltsyra / 3) Svavelsyra
+vetb-0052 [Syrlig fråga] Vilken är den enklaste karboxylsyran, även kallad metansyra? | 0) Myrsyra / 1) Mjölksyra / 2) Ättiksyra / 3) Citronsyra
+vetb-0053 [Stickande lukt] Vilken gas, med en lukt som av gammal urin, har formeln NH3? | 0) Lustgas / 1) Svavelväte / 2) Ammoniak / 3) Metan
+vetb-0054 [Hos tandläkaren] Vad kallas dikväveoxid, N2O, i vardagligt tal? | 0) Stadsgas / 1) Lustgas / 2) Gengas / 3) Sumpgas
+vetb-0055 [Ur kärret] Vilken gas kallas även sumpgas, eftersom den bildas i syrefattiga kärr? | 0) Propan / 1) Etan / 2) Metan / 3) Svavelväte
+vetb-0056 [I glaset] Vad heter den alkohol som finns i öl, vin och sprit? | 0) Glykol / 1) Etanol / 2) Metanol / 3) Propanol
+vetb-0057 [Sött värre] Vilka två sockerarter är vanligt strösocker, sackaros, uppbyggt av? | 0) Laktos och glukos / 1) Glukos och galaktos / 2) Fruktos och maltos / 3) Glukos och fruktos
+vetb-0058 [Frätande] Vad kallas en vattenlösning av natriumhydroxid? | 0) Natronlut / 1) Kalkvatten / 2) Klorvatten / 3) Saltsyra
+vetb-0059 [Kalkbruket] Vad kallas kalciumoxid, som framställs genom att hetta upp kalksten? | 0) Cement / 1) Gips / 2) Bränd kalk / 3) Släckt kalk
+vetb-0060 [Krutdurk] Vilket ämne utgör största delen, omkring 75 procent, av svartkrut? | 0) Träkol / 1) Kalk / 2) Salpeter / 3) Svavel
+vetb-0061 [Legeringar] Vilket grundämne är traditionellt viktigast att legera järn med för att få stål? | 0) Kol / 1) Nickel / 2) Mangan / 3) Krom
+vetb-0062 [Tandlagning] Vilken metall ingår alltid i ett amalgam? | 0) Tenn / 1) Silver / 2) Kvicksilver / 3) Koppar
+vetb-0063 [Guld värt] Hur många karat anges rent guld som? | 0) 22 / 1) 100 / 2) 24 / 3) 18
+vetb-0064 [Gammal koppar] Vad kallas den gröna beläggning som bildas på koppar och brons? | 0) Sot / 1) Rost / 2) Ärg / 3) Glödskal
+vetb-0065 [Tyst fara] Vilken giftig gas med formeln CO är både färg- och luktlös? | 0) Klorgas / 1) Koldioxid / 2) Kolmonoxid / 3) Ammoniak
+vetb-0066 [Blekmedel] Vilken förening med formeln H2O2 används bland annat för att bleka hår? | 0) Tungt vatten / 1) Ättiksyra / 2) Ozon / 3) Väteperoxid
+vetb-0067 [Ström genom vatten] Vilka två gaser bildas när vatten spjälkas med elektrolys? | 0) Vätgas och kvävgas / 1) Kvävgas och syrgas / 2) Vätgas och syrgas / 3) Syrgas och koldioxid
+vetb-0068 [Stora tal] Hur många nollor följer efter ettan i talet googol? | 0) 10 / 1) 100 / 2) 1 000 / 3) 1 000 000
+vetb-0069 [Ettor och nollor] Hur skrivs talet 3 i det binära talsystemet? | 0) 101 / 1) 3 / 2) 110 / 3) 11
+vetb-0070 [Talsystem] Vilken bas har det hexadecimala talsystemet? | 0) 12 / 1) 8 / 2) 16 / 3) 6
+vetb-0071 [Matematikens konstanter] Ungefär vilket värde har talet e, basen för den naturliga logaritmen? | 0) 3,142 / 1) 2,718 / 2) 1,414 / 3) 1,618
+vetb-0072 [Grekiska bokstäver] Vilken grekisk bokstav brukar beteckna gyllene snittet? | 0) Fi (φ) / 1) Omega (ω) / 2) Pi (π) / 3) Sigma (σ)
+vetb-0073 [Pappersformat] Vilket tal anger förhållandet mellan längd och bredd på ett papper i A-format, som A4? | 0) Gyllene snittet / 1) Talet 1,5 / 2) Roten ur 2 / 3) Pi
+vetb-0074 [Imaginärt] Vad kallas talet i, vars kvadrat är lika med −1? | 0) Gyllene snittet / 1) Nepers konstant / 2) Imaginära enheten / 3) Eulers tal
+vetb-0075 [Oändligheten] Vad kallas kurvan som formar oändlighetstecknet ∞? | 0) Spiral / 1) Cykloid / 2) Hyperbel / 3) Lemniskata
+vetb-0076 [Lika med] Vilken walesisk matematiker införde likhetstecknet = år 1557? | 0) Isaac Newton / 1) Robert Recorde / 2) John Napier / 3) François Viète
+vetb-0077 [Tårta på tal] Vilket datum firas pi-dagen? | 0) 3 januari / 1) 3 april / 2) 14 mars / 3) 31 mars
+vetb-0078 [Pi med decimaler] Vilken nederländsk matematiker ägnade större delen av sitt liv åt att räkna ut pi med 35 decimaler? | 0) Willebrord Snell / 1) Christiaan Huygens / 2) Ludolph van Ceulen / 3) Simon Stevin
+vetb-0079 [Omöjligt problem] Vem visade 1882 att det är omöjligt att kvadrera cirkeln? | 0) Ferdinand von Lindemann / 1) Bernhard Riemann / 2) Carl Friedrich Gauss / 3) David Hilbert
+vetb-0080 [Primtalsjakt] Vilket berömt påstående säger att varje jämnt tal från 4 och uppåt är summan av två primtal? | 0) Riemannhypotesen / 1) Primtalssatsen / 2) Goldbachs hypotes / 3) Fermats stora sats
+vetb-0081 [Primtalsjakt] Vem formulerade 1859 en berömd hypotes om zetafunktionens nollställen? | 0) Bernhard Riemann / 1) David Hilbert / 2) Leonhard Euler / 3) Carl Friedrich Gauss
+vetb-0082 [Miljonproblem] Hur stor prissumma utlovade Clay-institutet år 2000 för lösningen av varje millennieproblem? | 0) En miljon dollar / 1) Hundra tusen dollar / 2) Tio miljoner dollar / 3) Tio tusen dollar
+vetb-0083 [Bevisat!] Vilken rysk matematiker lade 2002 fram ett bevis för Poincarés förmodan? | 0) Vladimir Arnold / 1) Andrej Kolmogorov / 2) Sergej Novikov / 3) Grigorij Perelman
+vetb-0084 [Färglägg kartan] Hur många färger räcker enligt en sats bevisad 1976 för att grannländer på en karta alltid får olika färg? | 0) Fem / 1) Sex / 2) Fyra / 3) Tre
+vetb-0085 [Sju broar] I vilken stad låg de sju broar som Leonhard Euler 1736 visade att man inte kan promenera över en gång var? | 0) Danzig / 1) Basel / 2) Sankt Petersburg / 3) Königsberg
+vetb-0086 [23 problem] Vilken matematiker presenterade år 1900 en lista med 23 olösta problem vid en konferens i Paris? | 0) Georg Cantor / 1) David Hilbert / 2) Henri Poincaré / 3) Felix Klein
+vetb-0087 [Logikens gränser] Vem lade 1931 fram ofullständighetssatserna om vad som kan bevisas i formella system? | 0) Kurt Gödel / 1) Alan Turing / 2) John von Neumann / 3) Bertrand Russell
+vetb-0088 [Tre dörrar] Hur stor chans att vinna har den som byter dörr i Monty Hall-problemet? | 0) 1/3 / 1) 3/4 / 2) 2/3 / 3) 1/2
+vetb-0089 [Samma födelsedag] Hur många personer räcker det med för att chansen att två fyller år samma dag ska överstiga 50 %? | 0) 366 / 1) 50 / 2) 183 / 3) 23
+vetb-0090 [Paradoxalt] Vilket djur tävlar Akilles mot i Zenons mest kända paradox? | 0) En snigel / 1) En häst / 2) En sköldpadda / 3) En hare
+vetb-0091 [Matematikens nobelpris] Under vilken ålder måste mottagarna av Fieldsmedaljen vara? | 0) 65 år / 1) 50 år / 2) 40 år / 3) 30 år
+vetb-0092 [Matematikens nobelpris] Vem blev 2014 den första kvinnan att tilldelas Fieldsmedaljen? | 0) Emmy Noether / 1) Sofia Kovalevskaja / 2) Karen Uhlenbeck / 3) Maryam Mirzakhani
+vetb-0093 [Svenska matematiker] Vilken svensk matematiker fick Fieldsmedaljen år 1962? | 0) Lennart Carleson / 1) Harald Cramér / 2) Lars Hörmander / 3) Ivar Fredholm
+vetb-0094 [Nordiska genier] Vilken finländsk matematiker var 1936 en av de allra första som fick Fieldsmedaljen? | 0) Ernst Lindelöf / 1) Atle Selberg / 2) Rolf Nevanlinna / 3) Lars Ahlfors
+vetb-0095 [Snöflingan] Vilken svensk matematiker beskrev 1904 en av de första fraktalerna, ”snöflingekurvan”? | 0) Helge von Koch / 1) Ivar Fredholm / 2) Gösta Mittag-Leffler / 3) Lars Hörmander
+vetb-0096 [Fraktaler] Vilken matematiker var frontfigur inom fraktal geometri och har gett namn åt en berömd fraktal? | 0) Benoît Mandelbrot / 1) Georg Cantor / 2) Gaston Julia / 3) Felix Hausdorff
+vetb-0097 [Svensk tidskrift] Vilken svensk matematiker grundade omkring 1882 tidskriften Acta Mathematica? | 0) Ivar Fredholm / 1) Ivar Bendixson / 2) Helge von Koch / 3) Gösta Mittag-Leffler
+vetb-0098 [Perfekta tal] Vilket är det minsta perfekta talet, lika med summan av sina delare utom sig självt? | 0) 6 / 1) 1 / 2) 12 / 3) 28
+vetb-0099 [Grekiska tänkare] På vilken ö föddes Pythagoras? | 0) Rhodos / 1) Kreta / 2) Samos / 3) Sicilien
+vetb-0100 [Ur matteboken] Hur lång är hypotenusan i en rätvinklig triangel vars kateter är 3 och 4 långa? | 0) 6 / 1) 5 / 2) 7 / 3) 12
+vetb-0101 [Geometrins klassiker] Hur många böcker omfattar Euklides berömda verk Elementa? | 0) 24 / 1) 10 / 2) 7 / 3) 13
+vetb-0102 [Antikens Alexandria] I vilken stad levde och verkade filosofen och matematikern Hypatia? | 0) Konstantinopel / 1) Alexandria / 2) Rom / 3) Aten
+vetb-0103 [Mäta jorden] Vad räknade Eratosthenes ut med hjälp av solens vinkel i Syene och Alexandria? | 0) Jordens omkrets / 1) Avståndet till månen / 2) Solens diameter / 3) Årets längd
+vetb-0104 [Primtalsjakt] Vilken sorts tal hittar man med Eratosthenes såll? | 0) Fibonaccital / 1) Perfekta tal / 2) Primtal / 3) Kvadrattal
+vetb-0105 [I badet] Vad ska Arkimedes enligt legenden ha ropat när han sprang genom gatorna efter sin upptäckt i badet? | 0) Carpe diem! / 1) Heureka! / 2) Veni, vidi, vici! / 3) Alea iacta est!
+vetb-0106 [Sista orden] Vilken matematiker ska ha utropat ”Rubba inte mina cirklar!” till en romersk soldat? | 0) Pythagoras / 1) Arkimedes / 2) Thales / 3) Euklides
+vetb-0107 [Ordets ursprung] Vilket begrepp har fått sitt namn efter den persiske matematikern al-Khwarizmi? | 0) Integral / 1) Algoritm / 2) Logaritm / 3) Polynom
+vetb-0108 [Siffror till Europa] I vilket verk från 1202 införde Fibonacci de indisk-arabiska siffrorna i Europa? | 0) Liber Abaci / 1) Principia / 2) Elementa / 3) Almagest
+vetb-0109 [Koordinater] Efter vilken filosof har det kartesiska koordinatsystemet fått sitt namn? | 0) Gottfried Wilhelm Leibniz / 1) Pierre de Fermat / 2) Blaise Pascal / 3) René Descartes
+vetb-0110 [Logaritmer] Vilken skotsk matematiker upptäckte logaritmerna? | 0) Colin Maclaurin / 1) James Gregory / 2) Henry Briggs / 3) John Napier
+vetb-0111 [Taltriangeln] Vilken fransk matematiker har gett namn åt en taltriangel där varje tal är summan av de två ovanför? | 0) Pierre de Fermat / 1) René Descartes / 2) Blaise Pascal / 3) Joseph-Louis Lagrange
+vetb-0112 [Blind men flitig] Vilken schweizisk matematiker fortsatte arbeta trots att han var blind de sista sjutton åren av sitt liv? | 0) Johann Bernoulli / 1) Jakob Bernoulli / 2) Leonhard Euler / 3) Daniel Bernoulli
+vetb-0113 [Matematikens kungar] Vilken matematiker kallas ofta Princeps Mathematicorum, ”matematikernas furste”? | 0) Bernhard Riemann / 1) Carl Friedrich Gauss / 2) Isaac Newton / 3) Leonhard Euler
+vetb-0114 [Taxitalet] Vilket taxinummer, tråkigt enligt Hardy, visade Ramanujan vara den minsta summan av två kuber på två sätt? | 0) 1001 / 1) 1729 / 2) 4096 / 3) 2187
+vetb-0115 [Tragiskt slut] Hur dog den unge franske matematikern Évariste Galois år 1832? | 0) Han drunknade / 1) I en duell / 2) I kolera / 3) Han avrättades
+vetb-0116 [Nordiska genier] Vilken norsk matematiker bevisade att den allmänna femtegradsekvationen inte kan lösas algebraiskt? | 0) Sophus Lie / 1) Niels Henrik Abel / 2) Carl Størmer / 3) Atle Selberg
+vetb-0117 [Datorns logik] Vilken engelsk matematiker skapade den algebra som blivit grunden för datorers aritmetik? | 0) Augustus De Morgan / 1) George Boole / 2) Charles Babbage / 3) John Venn
+vetb-0118 [Mängder] Vilken matematiker räknas som grundare av mängdläran? | 0) David Hilbert / 1) Gottlob Frege / 2) Richard Dedekind / 3) Georg Cantor
+vetb-0119 [Spelteori] Vem räknas tillsammans med Oskar Morgenstern som en ledande teoretiker bakom spelteorin? | 0) Kurt Gödel / 1) John von Neumann / 2) Alan Turing / 3) John Nash
+vetb-0120 [Matte på film] Vilken matematikers liv skildras i filmen A Beautiful Mind? | 0) Alan Turing / 1) John Nash / 2) Srinivasa Ramanujan / 3) John von Neumann
+vetb-0121 [Vem känner vem] Efter vilken ungersk matematiker är ett tal uppkallat som anger hur ”långt” en forskare är från honom? | 0) Paul Erdős / 1) Paul Dirac / 2) John von Neumann / 3) George Pólya
+vetb-0122 [Den förste filosofen] Från vilken stad kom Thales, som ofta kallas den förste filosofen? | 0) Samos / 1) Syrakusa / 2) Miletos / 3) Aten
+vetb-0123 [Svenska matematiker] Vilken svensk matematiker tilldelades Abelpriset år 2006? | 0) Lennart Carleson / 1) Harald Cramér / 2) Lars Hörmander / 3) Gösta Mittag-Leffler
+vetb-0124 [Revolutionens offer] Vilken fransk kemist avrättades med giljotin år 1794? | 0) Joseph Louis Gay-Lussac / 1) Claude Louis Berthollet / 2) Joseph Proust / 3) Antoine Lavoisier
+vetb-0125 [Elden förklarad] Vad visade Antoine Lavoisier att förbränning innebär? | 0) Att ämnen förenas med kväve / 1) Att ämnen förlorar all sin massa / 2) Att ämnen avger flogiston / 3) Att ämnen förenas med syre
+vetb-0126 [Kemistens öga] Vilket synfel hade kemisten John Dalton, som ibland fått namnet daltonism efter honom? | 0) Nattblindhet / 1) Skelning / 2) Närsynthet / 3) Färgblindhet
+vetb-0127 [Två nobelpris] Vilken amerikansk kemist och fredsaktivist fick Nobelpriset i kemi 1954 för sitt arbete med kemiska bindningar? | 0) Robert Oppenheimer / 1) Linus Pauling / 2) Harold Urey / 3) Glenn T. Seaborg
+vetb-0128 [Konstgödselns kemi] Vilken tysk kemist fick Nobelpriset 1918 för att ha framställt ammoniak i industriell skala? | 0) Walther Nernst / 1) Wilhelm Ostwald / 2) Carl Bosch / 3) Fritz Haber
+vetb-0129 [Organisk kemi] Vilket ämne är Friedrich Wöhler mest känd för att ha framställt på konstgjord väg år 1828? | 0) Urea / 1) Glukos / 2) Ättiksyra / 3) Etanol
+vetb-0130 [Ringen sluten] Vilken molekyls ringformade strukturformel ställde August Kekulé upp på 1860-talet? | 0) Metan / 1) Glukos / 2) Bensen / 3) Etanol
+vetb-0131 [Säkrare gruvor] Vad uppfann Humphry Davy år 1815 för att gruvarbetare skulle kunna arbeta tryggare? | 0) Ett tändrör / 1) En säkerhetslampa / 2) En gasmask / 3) En tryckluftsborr
+vetb-0132 [Kvinnor och nobelpris] Vem blev 1964 den tredje kvinnan att få Nobelpriset i kemi, för arbeten med röntgenkristallografi? | 0) Dorothy Hodgkin / 1) Kathleen Lonsdale / 2) Rosalind Franklin / 3) Lise Meitner
+vetb-0133 [I mammas fotspår] Vilken av Marie Curies döttrar fick Nobelpriset i kemi 1935? | 0) Marguerite Perey / 1) Hélène Langevin-Joliot / 2) Irène Joliot-Curie / 3) Ève Curie
+vetb-0134 [Klimatets pionjär] Vilken svensk forskare var 1896 först med att beskriva hur koldioxid i luften påverkar jordens temperatur? | 0) Svante Arrhenius / 1) Anders Ångström / 2) Jöns Jacob Berzelius / 3) Knut Ångström
+vetb-0135 [Svensk upptäckt] Vilken svensk kemist upptäckte klorgasen år 1774? | 0) Axel Fredrik Cronstedt / 1) Torbern Bergman / 2) Jöns Jacob Berzelius / 3) Carl Wilhelm Scheele
+vetb-0136 [Kemins ord] Vem införde 1835 begreppet katalys, i analogi med ordet analys? | 0) Michael Faraday / 1) Svante Arrhenius / 2) Carl Wilhelm Scheele / 3) Jöns Jacob Berzelius
+vetb-0137 [Uppsalakemi] Vilken apparat gav The Svedberg Nobelpriset i kemi 1926? | 0) Elektronmikroskopet / 1) Ultracentrifugen / 2) Masspektrometern / 3) Spektrografen
+vetb-0138 [Uppsalakemi] Vilken metod att separera molekyler med hjälp av ett elektriskt fält är Arne Tiselius känd för? | 0) Kromatografi / 1) Centrifugering / 2) Destillation / 3) Elektrofores
+vetb-0139 [Sprängstoff] Vilken italiensk kemist upptäckte nitroglycerinet? | 0) Alessandro Volta / 1) Ascanio Sobrero / 2) Amedeo Avogadro / 3) Alfred Nobel
+vetb-0140 [Alkemi] Vad trodde alkemisterna att de vises sten kunde förvandla oädla metaller till? | 0) Kvicksilver / 1) Ädla metaller / 2) Ädelstenar / 3) Salt
+vetb-0141 [Det första kemipriset] Vem fick det allra första Nobelpriset i kemi år 1901? | 0) Jacobus van ’t Hoff / 1) Svante Arrhenius / 2) Marie Curie / 3) Emil Fischer
+vetb-0142 [pH-skalan] Vilken dansk kemist införde pH-skalan år 1909? | 0) Hans Christian Ørsted / 1) S.P.L. Sørensen / 2) Johannes Brønsted / 3) Niels Bohr
+vetb-0143 [Surt eller basiskt] Vad kallas lösningar med lågt pH-värde? | 0) Inerta / 1) Sura / 2) Neutrala / 3) Basiska
+vetb-0144 [Indikatorer] Vilken färg får lackmuspapper i en sur lösning? | 0) Blå / 1) Röd / 2) Grön / 3) Gul
+vetb-0145 [Indikatorer] Av vilka organismer framställs färgämnet lackmus? | 0) Alger / 1) Mossor / 2) Lavar / 3) Svampar
+vetb-0146 [Indikatorer] Vilken färg får indikatorn fenolftalein i en svagt basisk lösning? | 0) Rosa / 1) Gul / 2) Blå / 3) Grön
+vetb-0147 [Snabbare reaktioner] Vad kallas ett ämne som påskyndar en kemisk reaktion utan att själv förbrukas? | 0) Katalysator / 1) Reagens / 2) Indikator / 3) Inhibitor
+vetb-0148 [Värme ut] Vad kallas en kemisk reaktion där värme avges? | 0) Endoterm / 1) Isoterm / 2) Exoterm / 3) Adiabatisk
+vetb-0149 [Elektroner i rörelse] Vad kallas en kemisk reaktion där ett ämne avger elektroner? | 0) Polymerisation / 1) Oxidation / 2) Reduktion / 3) Hydrolys
+vetb-0150 [Syra möter bas] Vad bildas när en syra och en bas neutraliserar varandra? | 0) Vatten och ett salt / 1) Vätgas och syre / 2) Koldioxid och vatten / 3) En ester och vatten
+vetb-0151 [Brandskydd] Vilka tre saker krävs enligt brandtriangeln för att en brand ska kunna uppstå? | 0) Bränsle, syre och ljus / 1) Syre, vatten och värme / 2) Bränsle, kväve och värme / 3) Bränsle, syre och värme
+vetb-0152 [Jäsning] Vilka två ämnen bildas när jäst jäser socker? | 0) Metan och koldioxid / 1) Etanol och koldioxid / 2) Mjölksyra och vatten / 3) Etanol och syre
+vetb-0153 [Separera mera] Vilken separationsmetod utnyttjar att vätskor har olika kokpunkter? | 0) Filtrering / 1) Destillation / 2) Kromatografi / 3) Dekantering
+vetb-0154 [Samma ämne, ny form] Vad kallas olika former av samma grundämne, som diamant och grafit av kol? | 0) Polymerer / 1) Isotoper / 2) Allotroper / 3) Isomerer
+vetb-0155 [Fotbollsmolekylen] Vilken sfärisk molekyl består av 60 kolatomer? | 0) Bensen / 1) Grafen / 2) Kolnanorör / 3) Buckminsterfulleren
+vetb-0156 [Kranvatten] Vilket ämne bidrar främst, i form av joner, till att vatten blir hårt? | 0) Klor / 1) Kalcium / 2) Järn / 3) Natrium
+vetb-0157 [Fyrverkerier] Vilket grundämne används inom pyrotekniken för att ge röd lågfärg? | 0) Koppar / 1) Natrium / 2) Strontium / 3) Barium
+vetb-0158 [Fyrverkerier] Vilken lågfärg ger bariumnitrat i fyrverkerier? | 0) Gul / 1) Röd / 2) Grön / 3) Blå
+vetb-0159 [I laboratoriet] Vilken form har en E-kolv, eller Erlenmeyerkolv? | 0) Klotformad / 1) Konformad / 2) Kubisk / 3) Cylindrisk
+vetb-0160 [Ur matteboken] Vilken formel ger arean av en cirkel med radien r? | 0) πr² / 1) 4πr² / 2) 2πr / 3) πd
+vetb-0161 [Ur matteboken] Vilken formel ger volymen av ett klot med radien r? | 0) 4πr³/3 / 1) πr²h / 2) 2πr³ / 3) 4πr²
+vetb-0162 [Arkimedes favorit] Hur många gånger större volym har en cylinder som precis omsluter ett klot, jämfört med klotet? | 0) 3/2 / 1) 2 / 2) 4/3 / 3) π/2
+vetb-0163 [Vinkelmått] Vilken vinkel motsvarar en radian? | 0) Där cirkelbågen och radien är lika långa / 1) En hundradel av ett varv / 2) En sextiondel av en grad / 3) Där cirkelbågen och diametern är lika långa
+vetb-0164 [Krökta rum] Vilket av Euklides axiom gäller inte i en icke-euklidisk geometri? | 0) Parallellaxiomet / 1) Att alla räta vinklar är lika / 2) Att två punkter kan förbindas med en linje / 3) Att en cirkel kan ritas med valfri radie
+vetb-0165 [Krökta rum] Vilken rysk matematiker grundlade den hyperboliska geometrin, där en triangels vinkelsumma är under 180°? | 0) Pafnutij Tjebysjov / 1) Andrej Markov / 2) Sofia Kovalevskaja / 3) Nikolaj Lobatjevskij
+vetb-0166 [Platons kroppar] Hur många platonska kroppar finns det? | 0) Tre / 1) Fem / 2) Sju / 3) Tolv
+vetb-0167 [Rollspelstärningen] Hur många liksidiga trianglar består en ikosaeders yta av? | 0) 12 / 1) 30 / 2) 8 / 3) 20
+vetb-0168 [Rymdgeometri] Vilken form har sidoytorna på en regelbunden dodekaeder? | 0) Kvadrater / 1) Sexhörningar / 2) Trianglar / 3) Femhörningar
+vetb-0169 [Bollens mönster] Av vilka två slags månghörningar består mönstret på en klassisk fotboll? | 0) Femhörningar och åttahörningar / 1) Femhörningar och sexhörningar / 2) Trianglar och kvadrater / 3) Kvadrater och sexhörningar
+vetb-0170 [Kurvor] Vad kallas kurvor som cirkel, ellips och parabel, som uppstår när ett plan skär en kon? | 0) Cykloider / 1) Kägelsnitt / 2) Fraktaler / 3) Spiraler
+vetb-0171 [Flaskan utan insida] Efter vilken matematiker är den ensidiga ytan ”flaskan” uppkallad, beskriven 1882? | 0) August Möbius / 1) Felix Klein / 2) Bernhard Riemann / 3) Henri Poincaré
+vetb-0172 [Månghörningar] Vad kallas en månghörning med sju hörn? | 0) Hexagon / 1) Heptagon / 2) Nonagon / 3) Dekagon
+vetb-0173 [Vinklar] Vad kallas en vinkel som är större än 90 grader men mindre än 180 grader? | 0) Spetsig / 1) Rät / 2) Rak / 3) Trubbig
+vetb-0174 [Trianglar] Vad kallas en triangel där alla tre sidor är lika långa? | 0) Liksidig / 1) Spetsvinklig / 2) Likbent / 3) Rätvinklig
+vetb-0175 [Fyrhörningar] Vad kallas en fyrhörning där alla fyra sidor är lika långa, utan krav på räta vinklar? | 0) Parallelltrapets / 1) Deltoid / 2) Rektangel / 3) Romb
+vetb-0176 [Femkantigt] Hur stor är summan av de inre vinklarna i en femhörning? | 0) 360° / 1) 720° / 2) 450° / 3) 540°
+vetb-0177 [Cirkelns vinklar] Hur stor är medelpunktsvinkeln jämfört med en randvinkel på samma cirkelbåge? | 0) Tre gånger så stor / 1) Dubbelt så stor / 2) Lika stor / 3) Hälften så stor
+vetb-0178 [Munkformen] Vad kallas den matematiska kropp som liknar en flottyrmunk eller badring? | 0) Sfär / 1) Torus / 2) Kon / 3) Ellipsoid
+vetb-0179 [Fyra dimensioner] Vad kallas den fyrdimensionella motsvarigheten till en kub? | 0) Oktaeder / 1) Tetraeder / 2) Hyperbel / 3) Tesserakt
+vetb-0180 [Statistik] Vad kallas det värde som förekommer flest gånger i ett statistiskt material? | 0) Typvärde / 1) Variationsbredd / 2) Medelvärde / 3) Median
+vetb-0181 [Statistik] Vilken sannolikhetsfördelning påminner om en klocka till formen? | 0) Poissonfördelningen / 1) Den likformiga fördelningen / 2) Binomialfördelningen / 3) Normalfördelningen
+vetb-0182 [Första siffran] Vilken siffra är enligt Benfords lag vanligast som förstasiffra i stora datamängder? | 0) 7 / 1) 1 / 2) 5 / 3) 9
+vetb-0183 [Grekiska rötter] Vad betyder ordet geometri ursprungligen på grekiska? | 0) Formlära / 1) Lantmätarkonst / 2) Vinkelräkning / 3) Stjärnkunskap
+vetb-0184 [Svenska talnamn] Hur många nollor har talet en biljon på svenska? | 0) 9 / 1) 15 / 2) 12 / 3) 18
+vetb-0185 [Primtalsjakt] På vilken form skrivs ett Mersenneprimtal? | 0) 3ⁿ − 2 / 1) 2ⁿ + 1 / 2) 2ⁿ − 1 / 3) n² + 1
+vetb-0186 [Vackraste formeln] Vilken ekvation brukar kallas Eulers identitet? | 0) e^(iπ) + 1 = 0 / 1) a² + b² = c² / 2) E = mc² / 3) x² − 1 = 0
+vetb-0187 [Oändligt många rum] Vilken matematiker hittade på ett fiktivt hotell med oändligt många rum för att illustrera oändligheten? | 0) David Hilbert / 1) Bertrand Russell / 2) Kurt Gödel / 3) Georg Cantor
+vetb-0188 [Paradoxalt] Vilken yrkesman förekommer i ett populärt exempel på Russells paradox? | 0) En bibliotekarie / 1) En lögnare / 2) En brevbärare / 3) En barberare
+vetb-0189 [Upp, upp och iväg] Vilken ädelgas används ofta för att fylla ballonger som ska sväva? | 0) Helium / 1) Argon / 2) Neon / 3) Radon
+vetb-0190 [Iskallt] Vid ungefär vilken temperatur kokar flytande kväve? | 0) −78 °C / 1) −273 °C / 2) −196 °C / 3) −120 °C
+vetb-0191 [Ädelgasjägaren] Vilken brittisk kemist upptäckte tillsammans med Morris Travers neon, krypton och xenon? | 0) Henry Cavendish / 1) William Ramsay / 2) John Dalton / 3) Humphry Davy
+vetb-0192 [Konstgjort ämne] Vilket grundämne har fått sitt namn av ett grekiskt ord för konstgjord? | 0) Prometium / 1) Teknetium / 2) Francium / 3) Astat
+vetb-0193 [Städernas ämnen] Vilket grundämne har fått sitt namn efter det forntida namnet på Paris? | 0) Lutetium / 1) Francium / 2) Gallium / 3) Europium
+vetb-0194 [Städernas ämnen] Grundämnet strontium har fått sitt namn efter en by i vilket land? | 0) Wales / 1) Norge / 2) Irland / 3) Skottland
+vetb-0195 [Kungligt vatten] Vilka två syror blandas till kungsvatten, som kan lösa upp guld? | 0) Svavelsyra och saltsyra / 1) Fosforsyra och salpetersyra / 2) Ättiksyra och svavelsyra / 3) Salpetersyra och saltsyra
+vetb-0196 [Sprängämnen] Vilket ämne förkortas TNT? | 0) Ammoniumnitrat / 1) Trinitrotoluen / 2) Pikrinsyra / 3) Nitroglycerin
+vetb-0197 [Gummi] Vilket ämne värms rågummi med vid vulkanisering? | 0) Kol / 1) Klor / 2) Svavel / 3) Kisel
+vetb-0198 [Danska kemister] Vilken dansk kemist definierade 1923 en syra som en protondonator? | 0) Svante Arrhenius / 1) Niels Bohr / 2) S.P.L. Sørensen / 3) Johannes Brønsted
+vetb-0199 [Svenska upptäckter] Vilken svensk kemist upptäckte grundämnena holmium och tulium? | 0) Carl Gustaf Mosander / 1) Per Teodor Cleve / 2) Lars Fredrik Nilson / 3) Jöns Jacob Berzelius
+vetb-0200 [Svenska upptäckter] Vilken svensk kemist och bergsman framställde mangan genom att reducera brunsten med kol? | 0) Torbern Bergman / 1) Carl Wilhelm Scheele / 2) Georg Brandt / 3) Johan Gottlieb Gahn
+vetb-0201 [Finsk kemi] Vilken finländsk kemist fick Nobelpriset 1945 för en metod att konservera djurfoder? | 0) Johan Gadolin / 1) A.I. Ahlqvist / 2) Ragnar Granit / 3) Artturi Virtanen
+vetb-0202 [Metallernas historia] Vilken metall var den första som människan lärde sig att bearbeta? | 0) Koppar / 1) Bly / 2) Tenn / 3) Järn
+vetb-0203 [Starka magneter] Vilken sällsynt jordartsmetall används med järn och bor i mycket starka permanentmagneter? | 0) Cerium / 1) Neodym / 2) Gadolinium / 3) Europium
+vetb-0204 [Gatlyktor] Vilken färg har skenet från en natriumlampa? | 0) Gulaktigt / 1) Blåaktigt / 2) Rödaktigt / 3) Grönaktigt
+vetb-0205 [Fakultet] Vad är 0! (noll fakultet) definierat som? | 0) Odefinierat / 1) 0 / 2) 1 / 3) Oändligheten
+vetb-0206 [Irrationellt] Vilka visade redan på 400-talet f.Kr. att roten ur 2 inte kan skrivas som ett bråk? | 0) Stoikerna / 1) Pythagoréerna / 2) Sofisterna / 3) Epikuréerna
+vetb-0207 [Förbjudet] Hur betraktas division med noll i vanlig aritmetik? | 0) Som lika med talet självt / 1) Som lika med ett / 2) Som lika med noll / 3) Som odefinierad
+vetb-0208 [Spelteori] Inom vilken gren av matematiken är fångarnas dilemma ett känt exempel? | 0) Spelteori / 1) Talteori / 2) Grafteori / 3) Topologi
+vetb-0209 [Kortaste vägen] Vad kallas problemet att hitta den kortaste vägen för någon som ska besöka en rad städer? | 0) Handelsresandeproblemet / 1) Ryggsäcksproblemet / 2) Königsbergsproblemet / 3) Fyrfärgsproblemet
+vetb-0210 [Magiska rutor] Vilket djur dyker upp ur floden i den kinesiska legenden om den första magiska kvadraten? | 0) En karp / 1) En drake / 2) En groda / 3) En sköldpadda
+vetb-0211 [Fler brev än fack] Vad kallas principen att något fack får minst två brev om man har fler brev än postfack? | 0) Induktionsprincipen / 1) Murphys lag / 2) Lådprincipen / 3) Ockhams rakkniv
+vetb-0212 [Sannolikhet] Vad hade matematikern Thomas Bayes, känd för Bayes sats, för yrke vid sidan av matematiken? | 0) Präst / 1) Advokat / 2) Sjökapten / 3) Läkare
+vetb-0213 [Pi på bråkform] Vilket bråk används ofta som en enkel approximation av pi? | 0) 16/5 / 1) 22/7 / 2) 7/2 / 3) 19/6
+vetb-0214 [Kungsvägen] Vilken matematiker ska ha sagt till en kung att det inte finns någon kungsväg till geometrin? | 0) Euklides / 1) Aristoteles / 2) Arkimedes / 3) Pythagoras
+vetb-0215 [Grekiska tänkare] Vad fick medlemmarna i Pythagoras sekt enligt Aristoteles inte äta? | 0) Fisk / 1) Bröd / 2) Oliver / 3) Bönor
+vetb-0216 [Polyedrar] Vad blir antalet hörn minus kanter plus sidor för en konvex polyeder, enligt Eulers formel? | 0) 2 / 1) 0 / 2) 4 / 3) 1
+vetb-0217 [Självlysande] Vilket radioaktivt grundämne användes förr för att göra självlysande klockvisare? | 0) Polonium / 1) Plutonium / 2) Uran / 3) Radium
+vetb-0218 [Strålning inombords] Vilket grundämnes radioaktiva isotop är den största källan till strålning inne i människokroppen? | 0) Radon / 1) Kol / 2) Kalium / 3) Uran
+vetb-0219 [Grekiska rötter] Vad betyder det grekiska ord som kvicksilvrets latinska namn hydrargyrum kommer från? | 0) Månens metall / 1) Flytande guld / 2) Vattensilver / 3) Snabb metall
+vetb-0220 [Luftens ämnen] Ungefär hur stor del av jordens atmosfär består av syre? | 0) 21 procent / 1) 50 procent / 2) 78 procent / 3) 1 procent
+vetb-0221 [Luftens ämnen] Vilken är den vanligaste ädelgasen i jordens atmosfär? | 0) Helium / 1) Argon / 2) Krypton / 3) Neon
+vetb-0222 [Ädelstenar] Vilket grundämne ger rubinen dess röda färg? | 0) Krom / 1) Järn / 2) Mangan / 3) Koppar
+vetb-0223 [Glasbruket] Vilken förening är alltid huvudbeståndsdelen i traditionellt glas? | 0) Aluminiumoxid / 1) Kiseldioxid / 2) Kalciumkarbonat / 3) Natriumklorid
+vetb-0224 [Tvättstugan] Vad består tvål främst av? | 0) Klor och kväve / 1) Natriumsalter av fettsyror / 2) Ättiksyra och socker / 3) Kalciumkarbonat och vatten
+vetb-0225 [För varje hundra] Vad betyder procent ordagrant, efter latinets per centum? | 0) För varje tusende / 1) En av tio / 2) För varje hundrade / 3) Hela summan
+vetb-0226 [Ur matteboken] Hur räknar man ut arean av en triangel? | 0) Summan av sidorna delat med 2 / 1) Basen gånger höjden gånger 2 / 2) Basen gånger höjden delat med 2 / 3) Basen gånger höjden
+vetb-0227 [Kvinnor i matematiken] Vilken matematiker beskrevs av bland andra Einstein som den viktigaste kvinnan i matematikens historia? | 0) Emmy Noether / 1) Sofia Kovalevskaja / 2) Ada Lovelace / 3) Sophie Germain
+vetb-0228 [Stockholmsgeometri] Vilken geometrisk form har fontänen vid Sergels torg i Stockholm? | 0) En parabel / 1) En perfekt cirkel / 2) En regelbunden åttahörning / 3) En superellips
+vetb-0229 [Matte och fotboll] Vilken dansk matematiker tog OS-silver i fotboll år 1908? | 0) Niels Bohr / 1) Johan Jensen / 2) Harald Bohr / 3) Piet Hein
+vetb-0230 [Nordiska genier] Vilken norsk matematiker utvecklade teorin om transformationsgrupper på 1800-talet? | 0) Axel Thue / 1) Carl Størmer / 2) Sophus Lie / 3) Niels Henrik Abel
+vetb-0231 [Svenska matematiker] Vilken svensk var en av förgrundsfigurerna inom statistikteorin under 1900-talet? | 0) Gösta Mittag-Leffler / 1) Helge von Koch / 2) Ivar Fredholm / 3) Harald Cramér
+vetb-0232 [H2O] Hur många väteatomer finns det i en vattenmolekyl? | 0) Fyra / 1) En / 2) Tre / 3) Två
+vetb-0233 [Minsta beståndsdelen] Vad kallas den minsta enheten av ett grundämne som har grundämnets kemiska egenskaper? | 0) Cell / 1) Atom / 2) Molekyl / 3) Jon
+vetb-0234 [Gaser] Vilken färglös gas har den kemiska formeln CO2? | 0) Ozon / 1) Metan / 2) Kolmonoxid / 3) Koldioxid
+vetb-0235 [Blandade metaller] Vad kallas ett material av två eller flera grundämnen, varav minst ett är metall, som brons? | 0) Lösning / 1) Emulsion / 2) Förening / 3) Legering
+vetb-0236 [Ädelt] Vilken av dessa metaller räknas som en ädelmetall? | 0) Zink / 1) Järn / 2) Platina / 3) Bly
+vetb-0237 [Livets kemi] Vilket grundämnes föreningar studeras främst inom den organiska kemin? | 0) Kol / 1) Kisel / 2) Kväve / 3) Syre
+vetb-0238 [Ur matteboken] Vad kallas ett naturligt tal större än 1 som bara är delbart med 1 och sig självt? | 0) Udda tal / 1) Perfekt tal / 2) Primtal / 3) Kvadrattal
+vetb-0239 [Räknesätt] Vad kallas resultatet av en multiplikation? | 0) Kvot / 1) Produkt / 2) Differens / 3) Summa
+vetb-0240 [Månghörningar] Hur många sidor har en hexagon? | 0) Sex / 1) Fem / 2) Åtta / 3) Sju
+vetb-0241 [Vinklar] Hur många grader är en rät vinkel? | 0) 90 / 1) 45 / 2) 180 / 3) 100
+vetb-0242 [Cirkelns delar] Vad kallas avståndet från en cirkels medelpunkt till dess periferi? | 0) Diameter / 1) Radie / 2) Korda / 3) Tangent
+vetb-0243 [Stora tal] Hur många nollor har talet en miljard? | 0) 9 / 1) 12 / 2) 6 / 3) 15
+vetb-0244 [Rymdgeometri] Vad kallas en yta där alla punkter ligger på samma avstånd från en medelpunkt? | 0) Cylinder / 1) Kon / 2) Kub / 3) Sfär
+vetb-0245 [Ur matteboken] Hur skrivs Pythagoras sats, där c är hypotenusan? | 0) a + b = c / 1) 2a + 2b = c² / 2) a² − b² = c² / 3) a² + b² = c²
+vetb-0246 [Bråkdelar] Vad kallas tal som kan uttryckas som ett bråk av två heltal? | 0) Rationella tal / 1) Imaginära tal / 2) Irrationella tal / 3) Primtal
+vetb-0247 [Varken eller] Vilket är det enda reella tal som varken är positivt eller negativt? | 0) 1 / 1) −1 / 2) Oändligheten / 3) 0
+vetb-0248 [Former] Vad kallas en fyrhörning där alla sidor är lika långa och alla vinklar är räta? | 0) Romb / 1) Kvadrat / 2) Parallellogram / 3) Rektangel
+vetb-0249 [Glasstruten] Vilken geometrisk kropp kallas även strut? | 0) Prisma / 1) Cylinder / 2) Pyramid / 3) Kon
+vetb-0250 [Kemins byggstenar] Vad kallas en substans där alla atomer har samma antal protoner i kärnan? | 0) Blandning / 1) Legering / 2) Förening / 3) Grundämne
+vetb-0251 [Kemins byggstenar] Vad kallas en grupp av två eller fler atomer som hålls ihop av kovalenta bindningar? | 0) Molekyl / 1) Jon / 2) Isotop / 3) Kristall
+vetb-0252 [Lösningar] Vad kallas en vätska som löser upp andra ämnen så att en lösning bildas? | 0) Lösningsmedel / 1) Indikator / 2) Katalysator / 3) Emulgeringsmedel
+vetb-0253 [Ordets ursprung] Från vilket språk kommer ordet algebra? | 0) Persiska / 1) Grekiska / 2) Arabiska / 3) Latin
+vetb-0254 [Oändliga decimaler] Vilken sorts tal är pi, eftersom det aldrig kan skrivas ut exakt med siffror? | 0) Heltal / 1) Irrationellt / 2) Imaginärt / 3) Rationellt
+vetb-0255 [Matematikens grenar] Vilken gren av matematiken studerar figurers egenskaper och rumsliga samband? | 0) Algebra / 1) Statistik / 2) Geometri / 3) Talteori
+vetb-0256 [I kemisalen] Vilket grundämne betecknas Ca? | 0) Kol / 1) Cesium / 2) Kadmium / 3) Kalcium
+vetb-0257 [I kemisalen] Vad heter grundämnet med tecknet Na, som ingår i koksalt? | 0) Nickel / 1) Neon / 2) Natrium / 3) Kväve
+vetb-0258 [Jordskorpan] Vilket grundämne är det vanligaste i jordskorpan, räknat i massa? | 0) Syre / 1) Kisel / 2) Aluminium / 3) Järn
+vetb-0259 [Grekiska bokstäver] Vilken grekisk bokstav används i versal form, Σ, som tecken för summa? | 0) Omega / 1) Pi / 2) Sigma / 3) Delta
+vetb-0260 [Jämnt eller udda] Vad kallas ett heltal som inte är en multipel av två? | 0) Jämnt tal / 1) Udda tal / 2) Primtal / 3) Bråktal
+vetb-0261 [Lösningar] Vad kallas en homogen blandning av två eller flera ämnen, som saltvatten? | 0) Suspension / 1) Emulsion / 2) Förening / 3) Lösning
+vetb-0262 [Vinklar] Vad kallas en vinkel som är exakt 180 grader? | 0) Rät vinkel / 1) Trubbig vinkel / 2) Rak vinkel / 3) Full vinkel
+vetb-0263 [Substansmängd] Vilken SI-enhet används för substansmängd? | 0) Mol / 1) Candela / 2) Kelvin / 3) Kilogram

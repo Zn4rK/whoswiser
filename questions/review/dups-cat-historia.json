@@ -1,0 +1,109 @@
+[
+ {
+  "keep": "his-0046",
+  "drop": [
+   "var-0130"
+  ],
+  "why": "Same fact: first Swedish Riksdag election where women voted was 1921."
+ },
+ {
+  "reword": "var-0194",
+  "because_of": "his-0068",
+  "note": "states 1995, the answer to the Sweden-joins-EU year question"
+ },
+ {
+  "reword": "hisb-0216",
+  "because_of": "his-0074",
+  "note": "says war between Sweden and Norway 1814, giving away the answer Norge"
+ },
+ {
+  "reword": "hisa-0120",
+  "because_of": "his-0066",
+  "note": "names the hundred years' war, the answer to the Jeanne d'Arc question"
+ },
+ {
+  "reword": "hisa-0068",
+  "because_of": "his-0037",
+  "note": "names Hannibal, the answer to the Alps/elephants question"
+ },
+ {
+  "reword": "vrl-0052",
+  "because_of": "his-0053",
+  "note": "names Hernan Cortes, the answer to who conquered the Aztecs"
+ },
+ {
+  "reword": "vrl-0043",
+  "because_of": "his-0088",
+  "note": "names David Livingstone, the answer to the Victoria Falls question"
+ },
+ {
+  "reword": "vet-0145",
+  "because_of": "his-0018",
+  "note": "names Alfred Nobel, the answer to who invented dynamite"
+ },
+ {
+  "reword": "hisb-0242",
+  "because_of": "his-0086",
+  "note": "names Mayflower, the answer to the pilgrims' ship question"
+ },
+ {
+  "reword": "hisb-0231",
+  "because_of": "his-0091",
+  "note": "states 1815, the answer to the Waterloo year question"
+ },
+ {
+  "reword": "hisa-0151",
+  "because_of": "his-0085",
+  "note": "names Leif Eriksson, the answer to who reached America around 1000"
+ },
+ {
+  "reword": "hisa-0185",
+  "because_of": "his-0062",
+  "note": "states 1066, the answer to the Hastings year question"
+ },
+ {
+  "reword": "hisb-0214",
+  "because_of": "his-0140",
+  "note": "names Fridtjof Nansen, the answer to the Greenland crossing question"
+ },
+ {
+  "reword": "hisa-0092",
+  "because_of": "his-0011",
+  "note": "names Caesar's murder, the answer to who was killed in the senate 44 BC"
+ },
+ {
+  "reword": "hisb-0145",
+  "because_of": "hisb-0144",
+  "note": "names Saint-Barthelemy, the answer to which island was a Swedish colony"
+ },
+ {
+  "reword": "hisa-0018",
+  "because_of": "hisa-0206",
+  "note": "uses the word hallristningar, the answer to what carved rock figures are called"
+ },
+ {
+  "reword": "hisa-0154",
+  "because_of": "hisa-0216",
+  "note": "uses the word runstenen, the answer to what an inscribed stone is called"
+ },
+ {
+  "reword": "hisb-0032",
+  "because_of": "hisb-0031",
+  "note": "names trettioariga kriget, the answer to the Prague defenestration question"
+ },
+ {
+  "reword": "his-0025",
+  "because_of": "hisb-0031",
+  "note": "names trettioariga kriget, the answer to the Prague defenestration question"
+ },
+ {
+  "reword": "vrl-0078",
+  "because_of": "his-0095",
+  "note": "states 1947, the answer to the India independence year question"
+ },
+ {
+  "reword": "hisa-0142",
+  "because_of": "his-0012",
+  "note": "names digerdoden, the answer to which pandemic hit Europe in the 1300s"
+ }
+]

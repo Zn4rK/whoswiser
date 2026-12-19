@@ -1,0 +1,258 @@
+flab-0001 [Flaggor i ord] Hur många mindre stjärnor omger den stora stjärnan på Folkrepubliken Kinas flagga? | 0) Tre / 1) Fem / 2) Sex / 3) Fyra
+flab-0002 [Flaggkoll] Vilket land har en röd flagga med en enda gul femuddig stjärna i mitten? | 0) Vietnam / 1) Kina / 2) Nordkorea / 3) Laos
+flab-0003 [Stjärnor på duken] Vad står de fem uddarna i stjärnan på Vietnams flagga för? | 0) Fem provinser / 1) Fem stora floder / 2) Fem samhällsklasser / 3) Fem kejsardynastier
+flab-0004 [Flaggor i ord] Vad finns i den vita cirkeln på Nordkoreas flagga? | 0) En gul sol / 1) En röd stjärna / 2) En röd lotusblomma / 3) En blå duva
+flab-0005 [Flaggkoll] Vad finns i mitten av Sydkoreas vita flagga? | 0) En röd-blå taijisymbol / 1) En röd solskiva / 2) En vit stjärna / 3) En gul lotusblomma
+flab-0006 [Flaggornas namn] Vad kallas Sydkoreas flagga på koreanska? | 0) Hinomaru / 1) Jalur Gemilang / 2) Tiranga / 3) Taegeukgi
+flab-0007 [Asiatiska flaggor] Vilket buddhistiskt emblem finns på Mongoliets flagga? | 0) Dharmahjulet / 1) Soyombo / 2) Den eviga knuten / 3) Lotustronen
+flab-0008 [Flaggor i Asien] Vad symboliserar den vita skivan på Laos flagga? | 0) Månen över floden Mekong / 1) Solen över bergen / 2) En vit elefant / 3) Ett riskorn
+flab-0009 [Flaggor i ord] Vilket tempel finns avbildat på Kambodjas flagga? | 0) Borobudur / 1) Shwedagonpagoden / 2) Angkor Wat / 3) Wat Arun
+flab-0010 [Färg och form] Vilken färg har den breda mittranden i Thailands flagga? | 0) Röd / 1) Vit / 2) Gul / 3) Blå
+flab-0011 [Asiatiska flaggor] Vilken symbol finns i mitten av Myanmars flagga sedan 2010? | 0) Ett gyllene hjul / 1) En stor vit stjärna / 2) En påfågel / 3) En vit elefant
+flab-0012 [Ränder och fält] Hur många röda och vita ränder har Malaysias flagga? | 0) 14 / 1) 11 / 2) 13 / 3) 15
+flab-0013 [Flaggornas namn] Vilket land har en flagga som kallas Jalur Gemilang? | 0) Indonesien / 1) Brunei / 2) Singapore / 3) Malaysia
+flab-0014 [Stjärnor på duken] Hur många vita stjärnor finns bredvid halvmånen på Singapores flagga? | 0) Fem / 1) Tre / 2) Fyra / 3) Sju
+flab-0015 [Flaggornas namn] Vad kallas Indonesiens röd-vita flagga på indonesiska? | 0) Jalur Gemilang / 1) Taegeukgi / 2) Sang Merah Putih / 3) Hinomaru
+flab-0016 [Flaggkoll] Hur många strålar har solen på Filippinernas flagga? | 0) Sex / 1) Åtta / 2) Tolv / 3) Sexton
+flab-0017 [Färg och form] Vilken färg har bakgrunden i Bruneis flagga? | 0) Grön / 1) Gul / 2) Röd / 3) Vit
+flab-0018 [Flaggor i Asien] Vilket land antog 2002 en röd flagga med en svart och en gul spets och en vit stjärna? | 0) Papua Nya Guinea / 1) Salomonöarna / 2) Östtimor / 3) Vanuatu
+flab-0019 [Flaggor i ord] Hur många ekrar har hjulet mitt på Indiens flagga? | 0) 12 / 1) 24 / 2) 16 / 3) 32
+flab-0020 [Asiatiska flaggor] Vad står det vita fältet vid stångsidan i Pakistans flagga för? | 0) Freden med Indien / 1) Himalayas snö / 2) Floden Indus / 3) Icke-muslimska minoriteter
+flab-0021 [Färg och form] Vilket land har en röd skiva på grön botten i sin flagga? | 0) Japan / 1) Palau / 2) Laos / 3) Bangladesh
+flab-0022 [Djur på flaggan] Vilket djur håller ett svärd på Sri Lankas flagga? | 0) En tiger / 1) Ett lejon / 2) En elefant / 3) En påfågel
+flab-0023 [Flaggor i Asien] Vilka två himlakroppar finns på Nepals flagga? | 0) Solen och månen / 1) Månen och en stjärna / 2) Solen och en stjärna / 3) Två stjärnor
+flab-0024 [Djur på flaggan] Vilket djur finns mitt på Bhutans flagga? | 0) Ett lejon / 1) En tiger / 2) En drake / 3) En snöleopard
+flab-0025 [Landsnamn] Vad betyder Bhutans namn på språket dzongkha? | 0) Molnens rike / 1) Bergens land / 2) Åskdrakens land / 3) Den gyllene dalen
+flab-0026 [Flaggkoll] Vad finns i den gröna rektangeln på Maldivernas röda flagga? | 0) En vit stjärna / 1) En gul sol / 2) En palm / 3) En vit halvmåne
+flab-0027 [Djur på flaggan] Vilken fågel finns under solen på Kazakstans ljusblå flagga? | 0) En örn / 1) En falk / 2) En svan / 3) En duva
+flab-0028 [Centralasien] Vad har inspirerat mönstret vid stångsidan på Turkmenistans flagga? | 0) Vävda mattor / 1) Sidenvägens karavaner / 2) Kakelmosaiker / 3) Broderade dräkter
+flab-0029 [Flaggor i ord] Hur många strålar har solen på Kirgizistans flagga? | 0) 12 / 1) 24 / 2) 50 / 3) 40
+flab-0030 [Centralasien] Vad föreställer symbolen mitt i solen på Kirgizistans flagga? | 0) Taket till en jurta / 1) En örns vinge / 2) Ett hästhuvud / 3) En sabel
+flab-0031 [Flaggkoll] Vilka symboler finns i vitt på Turkiets röda flagga? | 0) En sol och en stjärna / 1) Ett svärd och en stjärna / 2) En månskära och en stjärna / 3) Två stjärnor
+flab-0032 [Arabvärldens flaggor] Hur många gånger upprepas orden allahu akbar längs fälten på Irans flagga? | 0) 22 / 1) 7 / 2) 12 / 3) 99
+flab-0033 [Arabvärldens flaggor] Vilket föremål finns under trosbekännelsen på Saudiarabiens gröna flagga? | 0) En palm / 1) En dolk / 2) En halvmåne / 3) Ett svärd
+flab-0034 [Arabvärldens flaggor] Vilket land har en vinröd flagga med ett vitt fält och en sågtandad kant med nio spetsar? | 0) Qatar / 1) Bahrain / 2) Kuwait / 3) Oman
+flab-0035 [Arabvärldens flaggor] Vad symboliserar de fem spetsarna i sågskuran på Bahrains flagga? | 0) Islams fem pelare / 1) Landets fem öar / 2) Fem emirat / 3) Fem historiska kungar
+flab-0036 [Mellanöstern] Vilket plagg har inspirerat de två blå banden på Israels flagga? | 0) Bönemanteln tallit / 1) Huvudbonaden kippa / 2) Översteprästens mantel / 3) Sabbatsduken
+flab-0037 [Arabvärldens flaggor] Vilken symbol finns i den röda triangeln på Jordaniens flagga? | 0) En vit stjärna / 1) En vit halvmåne / 2) Ett svärd / 3) En örn
+flab-0038 [Färg och form] Vilka färger har Jemens flagga, uppifrån och ned? | 0) Grönt-vitt-rött / 1) Svart-rött-grönt / 2) Rött-vitt-grönt / 3) Rött-vitt-svart
+flab-0039 [Färg och form] Vilka färger har Armeniens flagga, uppifrån och ned? | 0) Rött, blått och orange / 1) Rött, vitt och grönt / 2) Blått, rött och grönt / 3) Rött, gult och blått
+flab-0040 [Flaggornas namn] Vad kallas Georgiens vita flagga med fem röda kors? | 0) Femkorsflaggan / 1) Korsfanan / 2) Georgsbaneret / 3) Kaukasusflaggan
+flab-0041 [Flaggkoll] Vad finns mitt på Kenyas flagga? | 0) En krontrana / 1) En svart stjärna / 2) En massajsköld och spjut / 3) Ett kugghjul och en machete
+flab-0042 [Fåglar på flaggan] Vilken fågel finns i mitten av Ugandas flagga? | 0) Krontrana / 1) Skrikfiskörn / 2) Paradisfågel / 3) Struts
+flab-0043 [Fåglar på flaggan] Vilken fågel svävar på Zambias gröna flagga? | 0) Krontrana / 1) Marabustork / 2) Sekreterarfågel / 3) Skrikfiskörn
+flab-0044 [Vapen på flaggan] Vilket skjutvapen finns avbildat på Moçambiques flagga? | 0) En musköt / 1) Ett maskingevär / 2) En AK-47 / 3) En pistol
+flab-0045 [Vapen på flaggan] Vad finns tillsammans med en stjärna i emblemet på Angolas flagga? | 0) En hacka och ett gevär / 1) Ett kugghjul och en machete / 2) En sköld och två spjut / 3) Ett svärd och en våg
+flab-0046 [Stjärnor på duken] Vilken färg har stjärnan mitt på Ghanas flagga? | 0) Röd / 1) Svart / 2) Gul / 3) Vit
+flab-0047 [Afrikanska flaggor] Vad finns i den blå cirkeln mitt på Etiopiens flagga? | 0) Ett gult pentagram / 1) Ett lejon med krona / 2) En svart stjärna / 3) Ett gyllene kors
+flab-0048 [Panafrikanska färger] Vilket lands flaggfärger grönt, gult och rött blev förebild för de panafrikanska färgerna? | 0) Ghana / 1) Senegal / 2) Etiopien / 3) Kamerun
+flab-0049 [Nordafrika] Vad finns mitt på Marockos röda flagga? | 0) En grön halvmåne / 1) En vit stjärna / 2) Ett grönt pentagram / 3) Ett grönt svärd
+flab-0050 [Nordafrika] Vilka två färger delar Algeriets flagga på mitten? | 0) Rött och vitt / 1) Grönt och rött / 2) Grönt och vitt / 3) Svart och vitt
+flab-0051 [Nordafrika] Vilket nordafrikanskt land har en röd flagga med en vit cirkel kring en halvmåne och en stjärna? | 0) Tunisien / 1) Marocko / 2) Algeriet / 3) Libyen
+flab-0052 [Fåglar på flaggan] Vilken fågel finns mitt på Egyptens flagga? | 0) Saladins örn / 1) Horusfalken / 2) Den heliga ibisen / 3) Fågel Fenix
+flab-0053 [Flaggans historia] Vilket land hade mellan 1977 och 2011 världens enda helt enfärgade nationsflagga? | 0) Saudiarabien / 1) Pakistan / 2) Libyen / 3) Mauretanien
+flab-0054 [Stjärnor på duken] Vilket land har en ljusblå flagga med en vit femuddig stjärna i mitten? | 0) Djibouti / 1) Eritrea / 2) Somalia / 3) Sudan
+flab-0055 [Vad betyder färgen?] Vad symboliserar den ljusblå färgen i Botswanas flagga? | 0) Himlen / 1) Floden Okavango / 2) Regn / 3) Freden
+flab-0056 [Afrikanska flaggor] Vilken bokstav liknar det gröna gaffelkorset på Sydafrikas flagga? | 0) X / 1) Y / 2) V / 3) T
+flab-0057 [Flaggans historia] Vilket år antogs Sydafrikas nuvarande flagga? | 0) 1994 / 1) 1961 / 2) 1990 / 3) 1999
+flab-0058 [Afrikanska flaggor] Vad finns mitt på Lesothos flagga? | 0) En sköld och två spjut / 1) En krontrana / 2) En svart stjärna / 3) En traditionell huvudbonad
+flab-0059 [Färg och form] Vilket land har en orange, vit och grön trikolor med en orange cirkel i mitten? | 0) Indien / 1) Elfenbenskusten / 2) Niger / 3) Irland
+flab-0060 [Ränder och fält] Hur många röda och vita ränder har Liberias flagga? | 0) Sju / 1) Nio / 2) Tretton / 3) Elva
+flab-0061 [Afrikanska flaggor] Vilket matematiskt förhållande har Togos flagga i sina proportioner? | 0) Talet pi / 1) Kvadratroten ur två / 2) Det gyllene snittet / 3) Förhållandet 1:1
+flab-0062 [Ränder och fält] Hur många vågräta färgfält har Mauritius flagga? | 0) Tre / 1) Fem / 2) Sex / 3) Fyra
+flab-0063 [Vad betyder färgen?] Vad symboliserar det blå bandet i Gabons flagga? | 0) Atlanten / 1) Himlen / 2) Floden Ogooué / 3) Freden
+flab-0064 [Stjärnor på duken] Vilken färg har stjärnan i mitten av Senegals flagga? | 0) Svart / 1) Gul / 2) Vit / 3) Grön
+flab-0065 [Afrikanska flaggor] Vilka färger har Nigerias flagga? | 0) Grönt, gult och grönt / 1) Grönt, vitt och grönt / 2) Vitt, grönt och vitt / 3) Grönt, vitt och orange
+flab-0066 [Lika flaggor] Vilket västafrikanskt land har en trikolor i orange, vitt och grönt utan symboler? | 0) Niger / 1) Elfenbenskusten / 2) Guinea / 3) Mali
+flab-0067 [Vad betyder färgen?] Vad symboliserar det blå bandet i Gambias flagga? | 0) Atlanten / 1) Himlen / 2) Freden / 3) Floden Gambia
+flab-0068 [Söderhavets flaggor] Hur många uddar har den stora ensamma stjärnan under unionsflaggan på Australiens flagga? | 0) Sju / 1) Fem / 2) Sex / 3) Åtta
+flab-0069 [Oceaniens flaggor] Vilken färg har stjärnorna på Nya Zeelands flagga? | 0) Vita / 1) Gula / 2) Blå med vita kanter / 3) Röda med vita kanter
+flab-0070 [Fåglar på flaggan] Vilken fågel finns på Papua Nya Guineas flagga? | 0) Kasuar / 1) Kakadua / 2) Paradisfågel / 3) Fregattfågel
+flab-0071 [Fåglar på flaggan] Vilken fågel flyger över en uppgående sol på Kiribatis flagga? | 0) Fregattfågel / 1) Albatross / 2) Paradisfågel / 3) Pelikan
+flab-0072 [Söderhavets flaggor] Hur många gula stjärnor finns på Tuvalus flagga? | 0) Sju / 1) Nio / 2) Åtta / 3) Tio
+flab-0073 [Oceaniens flaggor] Vad symboliserar den gula randen på Naurus flagga? | 0) Stranden / 1) Ekvatorn / 2) Solen / 3) Fosfatgruvorna
+flab-0074 [Söderhavets flaggor] Vad föreställer den gula skivan på Palaus ljusblå flagga? | 0) Solen / 1) En kokosnöt / 2) En pärla / 3) Fullmånen
+flab-0075 [Oceaniens flaggor] Vad finns i den vita kantonen på Tongas röda flagga? | 0) En röd stjärna / 1) En krona / 2) Ett rött kors / 3) En röd sol
+flab-0076 [Söderhavets flaggor] Vad finns i flaggans kanton på Fijis ljusblå flagga? | 0) Södra korset / 1) En kokospalm / 2) Ett lejon / 3) Den brittiska unionsflaggan
+flab-0077 [Huvudstäder i Asien] Vad heter Kinas huvudstad? | 0) Peking / 1) Shanghai / 2) Hongkong / 3) Nanjing
+flab-0078 [Asien runt] Vad heter Japans huvudstad? | 0) Osaka / 1) Tokyo / 2) Kyoto / 3) Yokohama
+flab-0079 [Huvudstäder i Asien] Vad heter Nordkoreas huvudstad? | 0) Seoul / 1) Kaesong / 2) Busan / 3) Pyongyang
+flab-0080 [Huvudstadskoll] Vilket land har Phnom Penh som huvudstad? | 0) Laos / 1) Kambodja / 2) Thailand / 3) Vietnam
+flab-0081 [Asien runt] Vad heter Thailands huvudstad? | 0) Chiang Mai / 1) Phuket / 2) Bangkok / 3) Pattaya
+flab-0082 [Huvudstäder i Asien] Vad heter Malaysias huvudstad? | 0) Kuala Lumpur / 1) Penang / 2) Johor Bahru / 3) Malacka
+flab-0083 [Vad betyder namnet?] Vad betyder namnet Kuala Lumpur? | 0) Den gyllene staden / 1) Det grumliga sammanflödet / 2) Lejonens hamn / 3) Den nya huvudstaden
+flab-0084 [Vilket land?] Vilket land har Bandar Seri Begawan som huvudstad? | 0) Malaysia / 1) Indonesien / 2) Brunei / 3) Östtimor
+flab-0085 [Asien runt] Vad heter Bangladeshs huvudstad? | 0) Chittagong / 1) Kolkata / 2) Khulna / 3) Dhaka
+flab-0086 [Huvudstadskoll] Vilken stad är Sri Lankas formella huvudstad? | 0) Sri Jayawardenapura Kotte / 1) Colombo / 2) Kandy / 3) Galle
+flab-0087 [Vilket land?] Vilken huvudstad är den enda i världen som saknar trafikljus? | 0) Malé / 1) Thimphu / 2) Katmandu / 3) Vientiane
+flab-0088 [Huvudstäder i Asien] Vad heter Maldivernas huvudstad? | 0) Malé / 1) Addu / 2) Colombo / 3) Victoria
+flab-0089 [Asien runt] Vad heter Afghanistans huvudstad? | 0) Kandahar / 1) Kabul / 2) Herat / 3) Mazar-e Sharif
+flab-0090 [Före detta huvudstäder] Vilken stad var Indiens huvudstad under Brittiska Indien fram till 1911? | 0) Bombay / 1) Calcutta / 2) Madras / 3) Delhi
+flab-0091 [Före detta huvudstäder] Vilken stad valdes till Pakistans huvudstad när landet bildades 1947? | 0) Lahore / 1) Rawalpindi / 2) Peshawar / 3) Karachi
+flab-0092 [Före detta huvudstäder] Vilken stad var Myanmars huvudstad fram till 2005? | 0) Mandalay / 1) Pagan / 2) Rangoon / 3) Moulmein
+flab-0093 [Huvudstäder i Asien] Vad heter Kazakstans huvudstad? | 0) Almaty / 1) Astana / 2) Sjymkent / 3) Karaganda
+flab-0094 [Före detta huvudstäder] Vilken stad var Kazakstans huvudstad från självständigheten 1991 till 1997? | 0) Astana / 1) Tasjkent / 2) Almaty / 3) Bisjkek
+flab-0095 [Gamla namn] Vilket namn hade Kazakstans huvudstad mellan 2019 och 2022? | 0) Nur-Sultan / 1) Akmola / 2) Tselinograd / 3) Alma-Ata
+flab-0096 [Asien runt] Vad heter Uzbekistans huvudstad? | 0) Tasjkent / 1) Samarkand / 2) Buchara / 3) Bisjkek
+flab-0097 [Huvudstadskoll] Vilket land har Asjchabad som huvudstad? | 0) Tadzjikistan / 1) Kirgizistan / 2) Turkmenistan / 3) Azerbajdzjan
+flab-0098 [Gamla namn] Vilken huvudstad hette tidigare Frunze? | 0) Dusjanbe / 1) Tasjkent / 2) Almaty / 3) Bisjkek
+flab-0099 [Vilket land?] Vilket land har Dusjanbe som huvudstad? | 0) Turkmenistan / 1) Uzbekistan / 2) Tadzjikistan / 3) Kirgizistan
+flab-0100 [Huvudstadskoll] Vilket land har Jerevan som huvudstad? | 0) Georgien / 1) Azerbajdzjan / 2) Turkmenistan / 3) Armenien
+flab-0101 [Huvudstäder i Asien] Vad heter Azerbajdzjans huvudstad? | 0) Tbilisi / 1) Baku / 2) Jerevan / 3) Gäncä
+flab-0102 [Mellanösterns huvudstäder] Vad heter Irans huvudstad? | 0) Isfahan / 1) Teheran / 2) Shiraz / 3) Tabriz
+flab-0103 [Mellanöstern] Vad heter Iraks huvudstad? | 0) Basra / 1) Mosul / 2) Erbil / 3) Bagdad
+flab-0104 [Mellanösterns huvudstäder] Vad heter Saudiarabiens huvudstad? | 0) Jeddah / 1) Mecka / 2) Riyadh / 3) Medina
+flab-0105 [Mellanöstern] Vilken stad är huvudstad i Förenade arabemiraten? | 0) Abu Dhabi / 1) Dubai / 2) Sharjah / 3) Ajman
+flab-0106 [Mellanösterns huvudstäder] Vad heter Qatars huvudstad? | 0) Manama / 1) Muskat / 2) Kuwait / 3) Doha
+flab-0107 [Vilket land?] Vilket land har Manama som huvudstad? | 0) Qatar / 1) Kuwait / 2) Oman / 3) Bahrain
+flab-0108 [Mellanöstern] Vad heter Omans huvudstad? | 0) Salalah / 1) Muskat / 2) Doha / 3) Sanaa
+flab-0109 [Mellanösterns huvudstäder] Vad heter Jemens huvudstad? | 0) Sanaa / 1) Aden / 2) Muskat / 3) Taizz
+flab-0110 [Mellanöstern] Vad heter Jordaniens huvudstad? | 0) Amman / 1) Petra / 2) Aqaba / 3) Irbid
+flab-0111 [Mellanösterns huvudstäder] Vad heter Syriens huvudstad? | 0) Aleppo / 1) Homs / 2) Latakia / 3) Damaskus
+flab-0112 [Mellanöstern] Vad heter Libanons huvudstad? | 0) Tripoli / 1) Sidon / 2) Tyros / 3) Beirut
+flab-0113 [Mellanösterns huvudstäder] Vad heter Kuwaits huvudstad? | 0) Al-Ahmadi / 1) Basra / 2) Kuwait / 3) Dammam
+flab-0114 [Afrikas huvudstäder] Vad heter Egyptens huvudstad? | 0) Kairo / 1) Alexandria / 2) Giza / 3) Luxor
+flab-0115 [Afrika runt] Vad heter Libyens huvudstad? | 0) Benghazi / 1) Tripoli / 2) Tobruk / 3) Misrata
+flab-0116 [Afrikanska städer] Vad heter Algeriets huvudstad? | 0) Oran / 1) Constantine / 2) Alger / 3) Tunis
+flab-0117 [Huvudstad i Afrika] Vad heter Sudans huvudstad? | 0) Omdurman / 1) Juba / 2) Port Sudan / 3) Khartoum
+flab-0118 [Ortnamn] Vad betyder namnet Khartoum på arabiska? | 0) Flodens port / 1) Ökenstjärna / 2) Två floder / 3) Elefantsnabel
+flab-0119 [Afrikas huvudstäder] Vad heter Sydsudans huvudstad? | 0) Khartoum / 1) Malakal / 2) Wau / 3) Juba
+flab-0120 [Afrika runt] Vad heter Eritreas huvudstad? | 0) Massawa / 1) Djibouti / 2) Asmara / 3) Mekele
+flab-0121 [Afrikanska städer] Vad heter Somalias huvudstad? | 0) Mogadishu / 1) Hargeisa / 2) Kismayo / 3) Berbera
+flab-0122 [Huvudstadskoll] Vilken stad är Tanzanias officiella huvudstad? | 0) Dodoma / 1) Dar es-Salaam / 2) Arusha / 3) Zanzibar
+flab-0123 [Vad betyder namnet?] Vad betyder namnet Dar es-Salaam på arabiska? | 0) Den vita hamnen / 1) Sultanens stad / 2) Fridens boning / 3) Kryddornas ö
+flab-0124 [Huvudstad i Afrika] Vad heter Rwandas huvudstad? | 0) Bujumbura / 1) Butare / 2) Kigali / 3) Kampala
+flab-0125 [Huvudstadsflyttar] Vilken stad blev Burundis huvudstad 2019 i stället för Bujumbura? | 0) Ngozi / 1) Kigali / 2) Muyinga / 3) Gitega
+flab-0126 [Afrikas huvudstäder] Vad heter Demokratiska republiken Kongos huvudstad? | 0) Lubumbashi / 1) Brazzaville / 2) Kinshasa / 3) Kisangani
+flab-0127 [Gamla namn] Vad hette Kinshasa före 1966? | 0) Stanleyville / 1) Élisabethville / 2) Brazzaville / 3) Léopoldville
+flab-0128 [Grannstäder] Vilken huvudstad ligger mitt emot Kinshasa på andra sidan Kongofloden? | 0) Bangui / 1) Brazzaville / 2) Luanda / 3) Libreville
+flab-0129 [Uppkallade städer] Efter vem fick Brazzaville sitt namn? | 0) Henry Morton Stanley / 1) Pierre Savorgnan de Brazza / 2) David Livingstone / 3) Leopold II
+flab-0130 [Ortnamn] Vilken huvudstads namn är franska och betyder fristad? | 0) Freetown / 1) Monrovia / 2) Libreville / 3) Porto-Novo
+flab-0131 [Vilket land?] Vilken stad är huvudstad i Kamerun? | 0) Yaoundé / 1) Douala / 2) Garoua / 3) Bamenda
+flab-0132 [Före detta huvudstäder] Vilken stad var Nigerias huvudstad fram till 1991? | 0) Ibadan / 1) Kano / 2) Port Harcourt / 3) Lagos
+flab-0133 [Huvudstadskoll] Vilken stad är Elfenbenskustens officiella huvudstad? | 0) Abidjan / 1) Yamoussoukro / 2) Bouaké / 3) Accra
+flab-0134 [Afrika runt] Vad heter Malis huvudstad, som ligger vid floden Niger? | 0) Niamey / 1) Bamako / 2) Timbuktu / 3) Dakar
+flab-0135 [Afrikanska städer] Vad heter landet Nigers huvudstad? | 0) Niamey / 1) Bamako / 2) Agadez / 3) N'Djamena
+flab-0136 [Huvudstad i Afrika] Vad heter Tchads huvudstad? | 0) Niamey / 1) Bangui / 2) Abéché / 3) N'Djamena
+flab-0137 [Afrikas huvudstäder] Vad heter Mauretaniens huvudstad? | 0) Nouakchott / 1) Nouadhibou / 2) Dakar / 3) Bamako
+flab-0138 [Vilket land?] Vilken stad är Benins officiella huvudstad? | 0) Cotonou / 1) Lomé / 2) Porto-Novo / 3) Parakou
+flab-0139 [Afrika runt] Vilken huvudstad grundades 1792 av före detta slavar från Nova Scotia? | 0) Monrovia / 1) Libreville / 2) Freetown / 3) Banjul
+flab-0140 [Vad betyder namnet?] Vilken huvudstad har ett namn som betyder strand på portugisiska? | 0) Luanda / 1) Maputo / 2) Bissau / 3) Praia
+flab-0141 [Afrikanska städer] Vad heter Angolas huvudstad? | 0) Lobito / 1) Huambo / 2) Luanda / 3) Maputo
+flab-0142 [Huvudstad i Afrika] Vad heter Zambias huvudstad? | 0) Lusaka / 1) Ndola / 2) Lilongwe / 3) Livingstone
+flab-0143 [Afrikas huvudstäder] Vad heter Malawis huvudstad? | 0) Blantyre / 1) Lusaka / 2) Zomba / 3) Lilongwe
+flab-0144 [Afrika runt] Vad heter Moçambiques huvudstad? | 0) Beira / 1) Maputo / 2) Luanda / 3) Nampula
+flab-0145 [Afrikanska städer] Vad heter Botswanas huvudstad? | 0) Francistown / 1) Windhoek / 2) Gaborone / 3) Maun
+flab-0146 [Huvudstad i Afrika] Vad heter Namibias huvudstad? | 0) Walvis Bay / 1) Swakopmund / 2) Gaborone / 3) Windhoek
+flab-0147 [Sydafrikas huvudstäder] Vilken stad är Sydafrikas administrativa huvudstad och säte för regeringen? | 0) Kapstaden / 1) Johannesburg / 2) Pretoria / 3) Durban
+flab-0148 [Sydafrikas huvudstäder] I vilken sydafrikansk stad har parlamentet sitt säte? | 0) Pretoria / 1) Bloemfontein / 2) Johannesburg / 3) Kapstaden
+flab-0149 [Sydafrikas huvudstäder] I vilken av Sydafrikas tre huvudstäder ligger de juridiska institutionerna? | 0) Pretoria / 1) Kapstaden / 2) Durban / 3) Bloemfontein
+flab-0150 [Afrikas huvudstäder] Vad heter Lesothos huvudstad? | 0) Maseru / 1) Mbabane / 2) Gaborone / 3) Bloemfontein
+flab-0151 [Afrika runt] Vad heter Madagaskars huvudstad? | 0) Toamasina / 1) Antananarivo / 2) Mahajanga / 3) Port Louis
+flab-0152 [Uppkallade städer] Efter vilken fransk kung är Mauritius huvudstad Port Louis uppkallad? | 0) Ludvig XIV / 1) Ludvig XV / 2) Ludvig XVI / 3) Ludvig XIII
+flab-0153 [Önationer] Vad heter Seychellernas huvudstad? | 0) Port Louis / 1) Moroni / 2) Victoria / 3) Malé
+flab-0154 [Önationer] Vilket land har Moroni som huvudstad? | 0) Komorerna / 1) Seychellerna / 2) Mauritius / 3) Maldiverna
+flab-0155 [Söderhavets huvudstäder] Vad heter Papua Nya Guineas huvudstad? | 0) Port Moresby / 1) Lae / 2) Honiara / 3) Port Vila
+flab-0156 [Söderhavets huvudstäder] Vad heter Fijis huvudstad? | 0) Nadi / 1) Apia / 2) Lautoka / 3) Suva
+flab-0157 [Söderhavets huvudstäder] Vad heter Samoas huvudstad? | 0) Pago Pago / 1) Apia / 2) Suva / 3) Nuku'alofa
+flab-0158 [Söderhavets huvudstäder] Vilket land har Nuku'alofa som huvudstad? | 0) Samoa / 1) Fiji / 2) Tonga / 3) Tuvalu
+flab-0159 [Söderhavets huvudstäder] Vilket land har korallatollen Funafuti som huvudstad? | 0) Kiribati / 1) Tuvalu / 2) Nauru / 3) Marshallöarna
+flab-0160 [Söderhavets huvudstäder] Vilket land i Stilla havet saknar en officiell huvudstad? | 0) Tuvalu / 1) Palau / 2) Nauru / 3) Tonga
+flab-0161 [I plånboken] Vad heter Folkrepubliken Kinas valuta? | 0) Renminbi / 1) Yen / 2) Won / 3) Ringgit
+flab-0162 [Valutans namn] Vad betyder namnet på Kinas valuta renminbi ordagrant? | 0) Himmelens mynt / 1) Kejsarens silver / 2) Folkets valuta / 3) Den röda pengen
+flab-0163 [Valutor] Vilken valuta används i Sydkorea? | 0) Yen / 1) Yuan / 2) Won / 3) Dong
+flab-0164 [Mynt och sedlar] Vilket land har valutan tögrög? | 0) Mongoliet / 1) Kazakstan / 2) Kirgizistan / 3) Bhutan
+flab-0165 [Valutakoll] Vilket land har valutan dong? | 0) Laos / 1) Vietnam / 2) Kambodja / 3) Myanmar
+flab-0166 [Pengar i världen] Vad heter Malaysias valuta? | 0) Rupiah / 1) Baht / 2) Ringgit / 3) Peso
+flab-0167 [I plånboken] Vad heter Indonesiens valuta? | 0) Ringgit / 1) Rupiah / 2) Baht / 3) Rupie
+flab-0168 [Valutor] Vilken valuta används i Filippinerna? | 0) Dollar / 1) Rupiah / 2) Peso / 3) Ringgit
+flab-0169 [Mynt och sedlar] Vilket land har valutan taka? | 0) Bangladesh / 1) Nepal / 2) Sri Lanka / 3) Bhutan
+flab-0170 [Valutakoll] Vilken valuta har en fast växelkurs på ett till ett mot den indiska rupien? | 0) Taka / 1) Rufiyah / 2) Ngultrum / 3) Afghani
+flab-0171 [Pengar i världen] Vad heter Afghanistans valuta? | 0) Afghani / 1) Rial / 2) Rupie / 3) Tenge
+flab-0172 [Valutans namn] Vad betyder ordet som Kazakstans valuta tenge fått sitt namn efter? | 0) Jämvikt / 1) Silver / 2) Häst / 3) Stäpp
+flab-0173 [Mynt och sedlar] Vilken valuta används i både Kirgizistan och Uzbekistan, i var sin variant? | 0) Som / 1) Manat / 2) Tenge / 3) Somoni
+flab-0174 [I plånboken] Vilken valuta används i Turkiet? | 0) Dinar / 1) Lira / 2) Pund / 3) Rial
+flab-0175 [Valutor] Vilken valuta används i Förenade arabemiraten? | 0) Dirham / 1) Rial / 2) Dinar / 3) Lira
+flab-0176 [Pengar i världen] Vad heter Israels valuta? | 0) Shekel / 1) Lira / 2) Dinar / 3) Pund
+flab-0177 [Arabiska pengar] Vilken valuta används i Iran, Oman och Jemen? | 0) Dinar / 1) Dirham / 2) Rial / 3) Lira
+flab-0178 [Arabiska pengar] Vilken valuta används i bland annat Irak, Jordanien och Kuwait? | 0) Dinar / 1) Rial / 2) Dirham / 3) Pund
+flab-0179 [Arabiska pengar] Vilket nordafrikanskt land har, liksom Förenade arabemiraten, valutan dirham? | 0) Marocko / 1) Algeriet / 2) Tunisien / 3) Egypten
+flab-0180 [I plånboken] Vad heter Egyptens valuta? | 0) Dinar / 1) Dirham / 2) Rial / 3) Pund
+flab-0181 [Valutakoll] Vilket land har valutan birr? | 0) Etiopien / 1) Eritrea / 2) Somalia / 3) Sudan
+flab-0182 [Mynt och sedlar] Efter vad har Eritreas valuta nakfa fått sitt namn? | 0) En stad / 1) En flod / 2) En kung / 3) Ett berg
+flab-0183 [Valutor] Vilken valuta används i Kenya? | 0) Rand / 1) Naira / 2) Birr / 3) Shilling
+flab-0184 [Pengar i världen] Vad heter Nigerias valuta? | 0) Cedi / 1) Rand / 2) Naira / 3) Shilling
+flab-0185 [I plånboken] Vad heter Ghanas valuta? | 0) Naira / 1) Leone / 2) Cedi / 3) Dalasi
+flab-0186 [Valutaunioner] Vilken valuta används i bland annat Senegal, Mali, Kamerun och Tchad? | 0) Naira / 1) Cedi / 2) CFA-franc / 3) Dalasi
+flab-0187 [Valutakoll] Vilket land har valutan leone? | 0) Liberia / 1) Guinea / 2) Sierra Leone / 3) Gambia
+flab-0188 [Valutans namn] Vad betyder ordet kwacha, namnet på Zambias och Malawis valutor? | 0) Gryning / 1) Regn / 2) Silver / 3) Snäcka
+flab-0189 [Valutor] Vad heter Botswanas valuta, vars namn betyder regn? | 0) Loti / 1) Rand / 2) Pula / 3) Kwacha
+flab-0190 [Valutans namn] Efter vilket område har Sydafrikas valuta rand fått sitt namn? | 0) Kapprovinsen / 1) Drakensberg / 2) Witwatersrand / 3) Kalahari
+flab-0191 [Mynt och sedlar] Vilket land har valutan lilangeni? | 0) Lesotho / 1) Malawi / 2) Eswatini / 3) Zambia
+flab-0192 [Udda valutor] Vilken valuta delas inte i tiondelar utan i fem iraimbilanja? | 0) Ouguiya / 1) Ariary / 2) Kwacha / 3) Vatu
+flab-0193 [Valutakoll] Vilken valuta används i Mauritius och Seychellerna, i var sin variant? | 0) Rupie / 1) Franc / 2) Shilling / 3) Dollar
+flab-0194 [Ekonomisk historia] Vilket afrikanskt land utvecklade på 2000-talet en inflationstakt utan motstycke i fredstid? | 0) Ghana / 1) Zambia / 2) Zimbabwe / 3) Nigeria
+flab-0195 [Udda valutor] Vilken valuta i Stilla havet saknar helt underenheter? | 0) Tala / 1) Vatu / 2) Pa'anga / 3) Fijidollar
+flab-0196 [Pengar i världen] Vilken valuta används i Nya Zeeland? | 0) Dollar / 1) Pund / 2) Shilling / 3) Tala
+flab-0197 [Söderhavets pengar] Vilken av dessa önationer använder den australiska dollarn som valuta? | 0) Fiji / 1) Samoa / 2) Tonga / 3) Kiribati
+flab-0198 [Söderhavets pengar] Vilket material är de australiska dollarsedlarna gjorda av? | 0) Bomull / 1) Linne / 2) Plast / 3) Rispapper
+flab-0199 [Söderhavets pengar] Vad heter Papua Nya Guineas valuta, uppkallad efter en snäcka? | 0) Vatu / 1) Kina / 2) Tala / 3) Pa'anga
+flab-0200 [Känn igen flaggan] Vilket land har en vit flagga med två blå band och en davidsstjärna? | 0) Grekland / 1) Finland / 2) Argentina / 3) Israel
+flab-0201 [Känn igen flaggan] Vilket land har en flagga i saffran, vitt och grönt med ett blått hjul i mitten? | 0) Niger / 1) Indien / 2) Irland / 3) Elfenbenskusten
+flab-0202 [Känn igen flaggan] Vilket land har en blå flagga med unionsflaggan och fyra röda stjärnor med vita kanter? | 0) Nya Zeeland / 1) Australien / 2) Fiji / 3) Tuvalu
+flab-0203 [Känn igen flaggan] Vilken färg har Saudiarabiens flagga? | 0) Röd / 1) Svart / 2) Vit / 3) Grön
+flab-0204 [Riksvapen] Vilka två djur håller Australiens riksvapen? | 0) Koala och känguru / 1) Emu och dingo / 2) Kakadua och koala / 3) Emu och känguru
+flab-0205 [Heraldik] Vilken blomma utgör Japans riksvapen? | 0) Krysantemum / 1) Körsbärsblomma / 2) Lotus / 3) Pion
+flab-0206 [Riksvapen] Vilken mytisk fågel finns på både Indonesiens och Thailands riksvapen? | 0) Fenix / 1) Roc / 2) Simurgh / 3) Garuda
+flab-0207 [Heraldik] Vad visar Israels riksvapen? | 0) En davidsstjärna / 1) Ett cederträd / 2) En menora / 3) Ett lejon
+flab-0208 [Riksvapen] Vilken byggnad avbildas på Folkrepubliken Kinas riksvapen? | 0) Himmelens tempel / 1) Himmelska fridens port / 2) Kinesiska muren / 3) Sommarpalatset
+flab-0209 [Heraldik] Vilka djur håller skölden i Kenyas riksvapen? | 0) Två elefanter / 1) Två lejon / 2) Två zebror / 3) Två krontranor
+flab-0210 [Riksvapen] Vilken utdöd fågel är en av sköldhållarna i Mauritius riksvapen? | 0) Moa / 1) Garfågel / 2) Vandringsduva / 3) Dodo
+flab-0211 [Heraldik] Vad betyder harambee, valspråket i Kenyas riksvapen? | 0) Frihet och enighet / 1) Gud välsigne Afrika / 2) Låt oss arbeta tillsammans / 3) Ett folk, en nation
+flab-0212 [Nationalsymboler] Vilka fåglar är Nya Zeelands nationalfåglar? | 0) Kivier / 1) Kakapoer / 2) Albatrosser / 3) Pingviner
+flab-0213 [Nationalsymboler] Vad har statyn Merlion i Singapore för kropp, förutom ett lejonhuvud? | 0) En ormkropp / 1) En fiskkropp / 2) En fågelkropp / 3) En drakkropp
+flab-0214 [Nationalsymboler] Var hittades de täljstensskulpturer som Zimbabwefågeln, landets nationalsymbol, kommer ifrån? | 0) Vid Victoriafallen / 1) I ruinstaden Stora Zimbabwe / 2) I Kalahariöknen / 3) På Kilimanjaro
+flab-0215 [Nationalsånger] Vad heter Australiens officiella nationalsång? | 0) Waltzing Matilda / 1) God Defend New Zealand / 2) Song of Australia / 3) Advance Australia Fair
+flab-0216 [Hymner och sånger] Vilken folkvisa brukar kallas Australiens inofficiella nationalsång? | 0) Waltzing Matilda / 1) Botany Bay / 2) Click Go the Shears / 3) Home on the Range
+flab-0217 [Nationalsånger] Vad heter Japans nationalsång? | 0) Kimi ga yo / 1) Sakura Sakura / 2) Kojo no Tsuki / 3) Hinomaru
+flab-0218 [Hymner och sånger] Vad betyder namnet på Israels nationalsång Hatikvah? | 0) Fäderneslandet / 1) Friheten / 2) Hoppet / 3) Ljuset
+flab-0219 [Nationalsånger] Vilken hymn av Enoch Sontonga är Tanzanias nationalsång en swahiliversion av? | 0) Nkosi Sikelel' iAfrika / 1) Die Stem van Suid-Afrika / 2) Ee Mungu Nguvu Yetu / 3) Lift Every Voice and Sing
+flab-0220 [Hymner och sånger] Vilken tidigare nationalsång ingår sedan 1997 i Sydafrikas nationalsång? | 0) God Save the King / 1) Nkosi Sikelel' iAfrika / 2) Ee Mungu Nguvu Yetu / 3) Die Stem van Suid-Afrika
+flab-0221 [Nationalsånger] På vilket språk skrevs texten till Filippinernas nationalsång Lupang Hinirang ursprungligen? | 0) Engelska / 1) Spanska / 2) Tagalog / 3) Portugisiska
+flab-0222 [Hymner och sånger] Vilket lands nationalsång heter Aegukga? | 0) Japan / 1) Mongoliet / 2) Sydkorea / 3) Vietnam
+flab-0223 [Nationalsånger] Vad heter Indonesiens nationalsång? | 0) Negaraku / 1) Indonesia Raya / 2) Lupang Hinirang / 3) Majulah Singapura
+flab-0224 [Hymner och sånger] Vilken sång är, tillsammans med God Defend New Zealand, Nya Zeelands officiella nationalsång? | 0) Advance Australia Fair / 1) God Save the King / 2) Pōkarekare Ana / 3) Rule, Britannia!
+flab-0225 [Nationaldagar] Vilket datum firas Folkrepubliken Kinas nationaldag? | 0) 1 maj / 1) 4 juni / 2) 1 oktober / 3) 10 oktober
+flab-0226 [Högtidsdagar] Vilket datum firas Australiendagen, Australiens nationaldag? | 0) 4 juli / 1) 25 april / 2) 26 januari / 3) 1 januari
+flab-0227 [Nationaldagar] Vilket fördrags undertecknande 1840 firas på Nya Zeelands nationaldag den 6 februari? | 0) Parisfreden / 1) Westminsterstatuten / 2) Waitangifördraget / 3) Aucklandfördraget
+flab-0228 [Högtidsdagar] Vilket datum 1923 utropades Republiken Turkiet, i dag landets nationaldag? | 0) 29 oktober / 1) 23 april / 2) 19 maj / 3) 30 augusti
+flab-0229 [Nationaldagar] Vilket datum blev Singapore suveränt 1965, i dag landets nationaldag? | 0) 31 augusti / 1) 15 augusti / 2) 9 augusti / 3) 17 augusti
+flab-0230 [Högtidsdagar] Vilken festival i Mongoliet inleds på nationaldagen den 11 juli? | 0) Naadam / 1) Tsagaan Sar / 2) Nouruz / 3) Losar
+flab-0231 [Nationaldagar] Vilken dag firas Japans nationaldag, dagen för nationens grundande? | 0) 3 maj / 1) 11 februari / 2) 23 december / 3) 1 januari
+flab-0232 [Toppdomäner] Vilken önation i Stilla havet har toppdomänen .tv? | 0) Tonga / 1) Tuvalu / 2) Vanuatu / 3) Tokelau
+flab-0233 [Toppdomäner] Vilken ö i Stilla havet äger toppdomänen .nu, som blivit populär i Sverige? | 0) Nauru / 1) Tuvalu / 2) Tonga / 3) Niue
+flab-0234 [Toppdomäner] Vilket land har .eg som nationell toppdomän? | 0) Ekvatorialguinea / 1) Egypten / 2) Eritrea / 3) Etiopien
+flab-0235 [Valutakoder] Vilken valuta har valutakoden ZAR? | 0) Rand / 1) Zair / 2) Kwacha / 3) Pula
+flab-0236 [Toppdomäner] Vilket land har den nationella toppdomänen .ly? | 0) Lettland / 1) Liberia / 2) Lesotho / 3) Libyen
+flab-0237 [Toppdomäner] Vilket land har toppdomänen .fm, som blivit populär bland radiostationer? | 0) Fiji / 1) Mikronesiska federationen / 2) Marshallöarna / 3) Mauritius
+flab-0238 [Toppdomäner] Vilket område är toppdomänen .io, populär bland teknikföretag, formellt tilldelad? | 0) Isle of Man / 1) Indonesien / 2) Brittiska territoriet i Indiska oceanen / 3) Irland
+flab-0239 [Landskoder] Från vilket språks namn på Sydafrika kommer landskoden ZA? | 0) Afrikaans / 1) Zulu / 2) Portugisiska / 3) Nederländska
+flab-0240 [På nätet] Vilket land har internetadresser som slutar på .jp? | 0) Jamaica / 1) Jordanien / 2) Japan / 3) Jemen
+flab-0241 [På nätet] Vilket lands nationella toppdomän är .cn? | 0) Kanada / 1) Kamerun / 2) Colombia / 3) Kina
+flab-0242 [På nätet] Vilket land använder toppdomänen .au? | 0) Österrike / 1) Australien / 2) Argentina / 3) Azerbajdzjan
+flab-0243 [På nätet] Vilken stat har fått toppdomänen .in? | 0) Indonesien / 1) Iran / 2) Island / 3) Indien
+flab-0244 [På nätet] Vilket land hör toppdomänen .kr till? | 0) Kroatien / 1) Sydkorea / 2) Kuwait / 3) Kenya
+flab-0245 [Flaggornas namn] Vad kallas Japans flagga i dagligt tal, ett namn som betyder solens skiva? | 0) Taegeukgi / 1) Hinomaru / 2) Sang Merah Putih / 3) Sakura
+flab-0246 [Symboler på flaggor] Vilken religion symboliseras traditionellt av halvmånen och stjärnan på till exempel Pakistans flagga? | 0) Hinduism / 1) Islam / 2) Buddhism / 3) Judendom
+flab-0247 [Landsnamn] Vad betyder de tecken som utgör Japans namn Nihon eller Nippon? | 0) Östra riket / 1) Solens ursprung / 2) De tusen öarnas land / 3) Det heliga berget
+flab-0248 [Nationalsånger] Vad heter Folkrepubliken Kinas nationalsång? | 0) Östern är röd / 1) Internationalen / 2) Den långa marschen / 3) De frivilligas marsch
+flab-0249 [Östafrika] Vad heter Djiboutis huvudstad? | 0) Asmara / 1) Djibouti / 2) Mogadishu / 3) Berbera
+flab-0250 [Ortnamn] Vad betyder stadsnamnet Addis Abeba? | 0) Höga berget / 1) Kejsarens stad / 2) Källans plats / 3) Ny blomma
+flab-0251 [Vad betyder namnet?] Vad betyder stadsnamnet Ulan Bator? | 0) Röde hjälten / 1) Den vita staden / 2) Stäppens hjärta / 3) Khanens läger
+flab-0252 [Känn igen flaggan] Vilket land har en blå flagga med unionsflaggan, en stor sjuuddig stjärna och fem mindre vita stjärnor? | 0) Nya Zeeland / 1) Fiji / 2) Tuvalu / 3) Australien
+flab-0253 [Lika flaggor] Vilket lands flagga har Liberias flagga som förebild, som påminnelse om dess roll i Liberias tillkomst? | 0) Storbritannien / 1) USA / 2) Frankrike / 3) Portugal
+flab-0254 [Flaggans historia] Vilket land var först i Afrika med att avbilda ett traditionellt föremål i sin flagga? | 0) Lesotho / 1) Zimbabwe / 2) Kenya / 3) Uganda
+flab-0255 [Flaggans historia] Hur togs Nigerias flagga fram inför självständigheten? | 0) Av den brittiska kolonialmakten / 1) Av landets förste president / 2) Genom en folkomröstning / 3) Genom en tävling
+flab-0256 [Asien runt] Vilken stad grundades 1995 för att bli Malaysias administrativa huvudstad? | 0) Putrajaya / 1) Kuala Lumpur / 2) Penang / 3) Shah Alam
+flab-0257 [Uppkallade städer] Efter vem har staden Wellington på Nya Zeeland fått sitt namn? | 0) Kapten James Cook / 1) Drottning Victoria / 2) Amiral Nelson / 3) Hertigen av Wellington
+flab-0258 [Symboler på flaggor] Vilken religion är davidsstjärnan på Israels flagga en symbol för? | 0) Judendomen / 1) Kristendomen / 2) Islam / 3) Hinduismen

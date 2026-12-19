@@ -1,0 +1,37 @@
+[
+ {
+  "reword": "djua-0130",
+  "because_of": "djua-0201",
+  "note": "Question text uses 'betar' (tusks), which is the answer to djua-0201"
+ },
+ {
+  "reword": "djub-0212",
+  "because_of": "djub-0211",
+  "note": "Question says 'halssköld', which is the answer to djub-0211"
+ },
+ {
+  "reword": "djua-0062",
+  "because_of": "nat-0006",
+  "note": "Question names 'strutsen' as largest, giving away nat-0006's answer"
+ },
+ {
+  "reword": "dju-0033",
+  "because_of": "nat-0001",
+  "note": "Question names 'blåvalen', the answer to nat-0001"
+ },
+ {
+  "reword": "djub-0134",
+  "because_of": "djub-0246",
+  "note": "Question says 'växtätande ... Diplodocus', giving away djub-0246's answer"
+ },
+ {
+  "reword": "djua-0051",
+  "because_of": "dju-0015",
+  "note": "Question mentions 'bambu', the answer to dju-0015"
+ },
+ {
+  "reword": "djua-0161",
+  "because_of": "nat-0021",
+  "note": "Question says 'fjällrävens', the answer to nat-0021"
+ }
+]

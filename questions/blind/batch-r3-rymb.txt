@@ -1,0 +1,250 @@
+rymb-0001 [Ljusa stjärnor] I vilken stjärnbild finns den röda superjätten Betelgeuse? | 0) Orion / 1) Skorpionen / 2) Oxen / 3) Tvillingarna
+rymb-0002 [Ljusa stjärnor] Vilken färg har superjätten Rigel i Orion? | 0) Gul / 1) Blåvit / 2) Orange / 3) Röd
+rymb-0003 [Ljusa stjärnor] Vilken är den ljusaste stjärnan i stjärnbilden Lyran? | 0) Arcturus / 1) Vega / 2) Altair / 3) Deneb
+rymb-0004 [Polstjärnor] Vilken stjärna var norra polstjärna för omkring 14 000 år sedan? | 0) Vega / 1) Sirius / 2) Thuban / 3) Kapella
+rymb-0005 [Fåglar på himlen] Altair är den starkast lysande stjärnan i vilken stjärnbild? | 0) Örnen / 1) Pegasus / 2) Svanen / 3) Lyran
+rymb-0006 [Stjärnnamn] Vad betyder det arabiska namnet på stjärnan Deneb? | 0) Vinge / 1) Öga / 2) Svans / 3) Hjärta
+rymb-0007 [Stjärnhimlen] Vilka tre stjärnor bildar Sommartriangeln? | 0) Arcturus, Spica och Regulus / 1) Vega, Altair och Deneb / 2) Rigel, Betelgeuse och Bellatrix / 3) Sirius, Procyon och Betelgeuse
+rymb-0008 [Ljusa stjärnor] Vilken är den ljusstarkaste stjärnan i stjärnbilden Oxen? | 0) Betelgeuse / 1) Aldebaran / 2) Regulus / 3) Antares
+rymb-0009 [Stjärnnamn] Vilken stjärna har ett namn som betyder ”motståndare till Mars”? | 0) Betelgeuse / 1) Antares / 2) Aldebaran / 3) Arcturus
+rymb-0010 [Norra stjärnhimlen] I vilken stjärnbild ligger den klara stjärnan Arcturus? | 0) Draken / 1) Björnvaktaren / 2) Stora björnen / 3) Lilla björnen
+rymb-0011 [Djurkretsen] Vilken är den ljusstarkaste stjärnan i stjärnbilden Jungfrun? | 0) Spica / 1) Regulus / 2) Antares / 3) Vega
+rymb-0012 [Ljusa stjärnor] Vilken är natthimlens näst starkast lysande stjärna, efter Sirius? | 0) Canopus / 1) Rigel / 2) Arcturus / 3) Vega
+rymb-0013 [Nära grannar] Hur många stjärnor består Alfa Centauri-systemet av? | 0) Fem / 1) Fyra / 2) Tre / 3) Två
+rymb-0014 [Nära grannar] Vilken röd dvärg har den största kända egenrörelsen på stjärnhimlen? | 0) Barnards stjärna / 1) Proxima Centauri / 2) Wolf 359 / 3) Sirius B
+rymb-0015 [Djurkretsen] Vilken stjärnbild har fått sitt namn av stjärnorna Castor och Pollux? | 0) Kräftan / 1) Tvillingarna / 2) Lejonet / 3) Oxen
+rymb-0016 [Stjärnnamn] Vad betyder det arabiska namnet på stjärnan Algol i Perseus? | 0) Lejonets hjärta / 1) Fiskens mun / 2) Jättens axel / 3) Demonens huvud
+rymb-0017 [Djurkretsen] Vilken är den ljusstarkaste stjärnan i stjärnbilden Lejonet? | 0) Regulus / 1) Spica / 2) Arcturus / 3) Denebola
+rymb-0018 [Stjärnhopar] Vilken stjärnhop i Oxen kallas även Sjustjärnorna? | 0) Plejaderna / 1) Hyaderna / 2) Omega Centauri / 3) Bikupan
+rymb-0019 [Döda stjärnor] Ungefär hur stor diameter har en typisk neutronstjärna? | 0) Cirka 20 km / 1) Cirka 2 000 km / 2) Cirka 2 km / 3) Cirka 200 000 km
+rymb-0020 [Döda stjärnor] Vem upptäckte den första pulsaren år 1967? | 0) Cecilia Payne / 1) Jocelyn Bell / 2) Vera Rubin / 3) Henrietta Leavitt
+rymb-0021 [Döda stjärnor] Ungefär hur stor massa kan en vit dvärg högst ha enligt Chandrasekhargränsen? | 0) 1,4 solmassor / 1) 10 solmassor / 2) 0,5 solmassor / 3) 100 solmassor
+rymb-0022 [Döda stjärnor] Vad kallas en vit dvärg som har svalnat så mycket att den inte längre avger synligt ljus? | 0) Svart hål / 1) Brun dvärg / 2) Svart dvärg / 3) Röd dvärg
+rymb-0023 [Mellan stjärna och planet] Vad kallas ett objekt som är tyngre än de tyngsta gasjättarna men för lätt för att fusionera väte? | 0) Neutronstjärna / 1) Vit dvärg / 2) Brun dvärg / 3) Röd jätte
+rymb-0024 [Stjärnornas liv] Vad kallas det diagonala band i HR-diagrammet där stjärnor omvandlar väte till helium? | 0) Hayashispåret / 1) Hertzsprungluckan / 2) Huvudserien / 3) Jättegrenen
+rymb-0025 [Stjärnornas liv] Vilken spektraltyp har de hetaste stjärnorna i serien O, B, A, F, G, K, M? | 0) O / 1) M / 2) G / 3) A
+rymb-0026 [Kvinnor i astronomin] Vilken amerikansk astronom fastslog 1912 sambandet mellan period och ljusstyrka hos cepheider? | 0) Henrietta Swan Leavitt / 1) Annie Jump Cannon / 2) Maria Mitchell / 3) Cecilia Payne
+rymb-0027 [Variabla stjärnor] Efter vilken stjärnbild har de variabla stjärnorna cepheider fått sitt namn? | 0) Cassiopeja / 1) Perseus / 2) Kentauren / 3) Cepheus
+rymb-0028 [Avstånd i rymden] Vem mätte år 1838 avståndet till stjärnan 61 Cygni, det första till någon annan stjärna än solen? | 0) Edmond Halley / 1) Friedrich Bessel / 2) Christiaan Huygens / 3) William Herschel
+rymb-0029 [Supernovor] Vilken nebulosa består av resterna efter en supernova som sågs år 1054? | 0) Orionnebulosan / 1) Ringnebulosan / 2) Krabbnebulosan / 3) Hästhuvudnebulosan
+rymb-0030 [Svenska astronomer] Vilken svensk astronom kopplade på 1920-talet Krabbnebulosan till en kinesisk ”gäststjärna” från 1054? | 0) Anders Celsius / 1) Knut Lundmark / 2) Bertil Lindblad / 3) Anders Ångström
+rymb-0031 [Supernovor] I vilken stjärnbild syntes Tycho Brahes supernova år 1572? | 0) Svanen / 1) Orion / 2) Ormbäraren / 3) Cassiopeja
+rymb-0032 [Supernovor] Vilket år flammade supernovan Keplers stjärna upp på himlen? | 0) 1054 / 1) 1667 / 2) 1604 / 3) 1572
+rymb-0033 [Stjärnbilder] Vilken stjärnbild är uppkallad efter en jättelik jägare i grekisk mytologi? | 0) Perseus / 1) Kentauren / 2) Orion / 3) Herkules
+rymb-0034 [Stjärnhimlen] Vad kallas Orions bälte också på svenska? | 0) Tre systrarna / 1) Tre kronor / 2) Tre vise männen / 3) Trefaldigheten
+rymb-0035 [Stjärnhimlen] Vilken klar stjärna hittar man om man följer Orions bälte mot sydväst? | 0) Kapella / 1) Aldebaran / 2) Procyon / 3) Sirius
+rymb-0036 [Stjärnbilder] I vilken stjärnbild ingår Karlavagnen? | 0) Stora björnen / 1) Draken / 2) Lilla björnen / 3) Cassiopeja
+rymb-0037 [Stjärnhimlen] Hur många stjärnor brukar man räkna till Karlavagnen? | 0) Sju / 1) Fem / 2) Sex / 3) Åtta
+rymb-0038 [Stjärnnamn] Efter vilken härskare tros Karlavagnen ha fått sitt namn? | 0) Karl XII / 1) Karl den store / 2) Karl XI / 3) Karl Martell
+rymb-0039 [Södra stjärnhimlen] Vilken är den minsta av de 88 stjärnbilderna? | 0) Pilen / 1) Södra korset / 2) Lilla hunden / 3) Lilla hästen
+rymb-0040 [Stjärnbilder] Hur många officiella stjärnbilder har Internationella astronomiska unionen fastställt? | 0) 48 / 1) 88 / 2) 100 / 3) 66
+rymb-0041 [Antikens astronomi] Hur många stjärnbilder listade Ptolemaios i sitt verk Almagest? | 0) 88 / 1) 36 / 2) 48 / 3) 12
+rymb-0042 [Stjärnbilder] Vilken stjärnbild känns igen på att dess stjärnor bildar ett W? | 0) Perseus / 1) Cassiopeja / 2) Andromeda / 3) Lyran
+rymb-0043 [Djurkretsen] Vilken stjärnbild ingår formellt i zodiaken men saknas bland astrologins tolv stjärntecken? | 0) Ormbäraren / 1) Orion / 2) Valfisken / 3) Pegasus
+rymb-0044 [Fåglar på himlen] I vilken stjärnbild finns asterismen Norra korset? | 0) Lyran / 1) Cassiopeja / 2) Svanen / 3) Örnen
+rymb-0045 [Norra stjärnhimlen] Vilken stjärnbild är känd för asterismen ”Den stora kvadraten”? | 0) Lejonet / 1) Andromeda / 2) Orion / 3) Pegasus
+rymb-0046 [Ljusa stjärnor] I vilken stjärnbild finns natthimlens ljusstarkaste stjärna Sirius? | 0) Lilla hunden / 1) Haren / 2) Orion / 3) Stora hunden
+rymb-0047 [Stjärnnamn] Vad betyder namnet på stjärnan Procyon i Lilla hunden? | 0) Hundens öga / 1) Hundens svans / 2) Lilla hunden / 3) Före hunden
+rymb-0048 [Stjärnhimlen] Vilken stjärna bildar Vintertriangeln tillsammans med Sirius och Procyon? | 0) Aldebaran / 1) Kapella / 2) Rigel / 3) Betelgeuse
+rymb-0049 [Stjärnnamn] Vilken tysk astronom gav stjärnorna beteckningar med grekiska bokstäver, som α Tauri? | 0) Charles Messier / 1) Tycho Brahe / 2) Johannes Kepler / 3) Johann Bayer
+rymb-0050 [På grekiska] Efter vad delade Johann Bayer oftast ut de grekiska bokstäverna till stjärnorna i en stjärnbild? | 0) Alfabetisk ordning / 1) Fallande ljusstyrka / 2) Avstånd från jorden / 3) Upptäcktsår
+rymb-0051 [Antikens astronomi] Vilken grekisk astronom gjorde västerlandets första stjärnkatalog? | 0) Hipparchos / 1) Eratosthenes / 2) Aristarchos / 3) Ptolemaios
+rymb-0052 [Vår galax] Vilken typ av galax är Vintergatan? | 0) Stavspiralgalax / 1) Oregelbunden galax / 2) Linsformad galax / 3) Elliptisk galax
+rymb-0053 [Vår galax] Ungefär hur stor diameter har Vintergatan? | 0) Cirka 100 000 ljusår / 1) Cirka 10 miljarder ljusår / 2) Cirka 10 miljoner ljusår / 3) Cirka 1 000 ljusår
+rymb-0054 [Vår galax] Ungefär hur många stjärnor tror man att det finns i Vintergatan? | 0) 200–400 miljarder / 1) 200–400 miljoner / 2) 2–4 biljarder / 3) 2–4 miljoner
+rymb-0055 [Vår galax] Varifrån kommer namnet Vintergatan? | 0) Arabisk astronomi / 1) Fornnordisk mytologi / 2) Grekisk mytologi / 3) Latinsk poesi
+rymb-0056 [Vår galax] I riktning mot vilken stjärnbild ligger Vintergatans centrum? | 0) Svanen / 1) Skytten / 2) Orion / 3) Skorpionen
+rymb-0057 [Vintergatans hjärta] Vad heter radiokällan i Vintergatans centrum som anses vara ett supermassivt svart hål? | 0) Centaurus A / 1) Sagittarius A* / 2) M87* / 3) Cygnus X-1
+rymb-0058 [Vintergatans hjärta] Ungefär hur stor massa har det svarta hålet i Vintergatans centrum? | 0) 4 miljarder solmassor / 1) 4 miljoner solmassor / 2) 4 tusen solmassor / 3) 400 solmassor
+rymb-0059 [Galaxhopar] Vad kallas den grupp av ett 50-tal närbelägna galaxer som Vintergatan ingår i? | 0) Comahopen / 1) Magellanska strömmen / 2) Virgohopen / 3) Lokala galaxhopen
+rymb-0060 [Galaxhopar] Vilken galax är den tredje största i Lokala galaxhopen, efter Andromedagalaxen och Vintergatan? | 0) Triangelgalaxen / 1) Sombrerogalaxen / 2) Malströmsgalaxen / 3) Stora magellanska molnet
+rymb-0061 [Södra stjärnhimlen] Vilka två dvärggalaxer kretsar kring Vintergatan och syns tydligt på södra stjärnhimlen? | 0) Magellanska molnen / 1) Sombrero och Malströmmen / 2) Andromeda och Triangeln / 3) Plejaderna och Hyaderna
+rymb-0062 [Galaxer] Vad tros Vintergatan och Andromedagalaxen bli när de krockar i framtiden? | 0) En klotformig stjärnhop / 1) En stor elliptisk galax / 2) Ett supermassivt svart hål / 3) En kvasar
+rymb-0063 [Messierobjekt] Vilket nummer har Andromedagalaxen i Messiers katalog? | 0) M31 / 1) M45 / 2) M42 / 3) M1
+rymb-0064 [Galaxer] I vilken galax observerade man för första gången en spiralstruktur, cirka 1850? | 0) Sombrerogalaxen / 1) Triangelgalaxen / 2) Malströmsgalaxen / 3) Andromedagalaxen
+rymb-0065 [Messierobjekt] Vad letade Charles Messier egentligen efter när han katalogiserade nebulosor och galaxer? | 0) Asteroider / 1) Dubbelstjärnor / 2) Planeter / 3) Kometer
+rymb-0066 [Galaxer] Vad kallas en extremt ljusstark och avlägsen aktiv galaxkärna? | 0) Kvasar / 1) Pulsar / 2) Magnetar / 3) Nova
+rymb-0067 [Galaxhopar] Vad betyder Laniakea, namnet på den superhop av galaxer som Vintergatan ingår i? | 0) Ljusets väg / 1) Oändligt hav / 2) Vidsträckt himmel / 3) Stjärnornas hem
+rymb-0068 [Nebulosor] Vilken nebulosa syns med blotta ögat som den mittersta ”stjärnan” i Orions svärd? | 0) Ringnebulosan / 1) Krabbnebulosan / 2) Orionnebulosan / 3) Hästhuvudnebulosan
+rymb-0069 [Kvinnor i astronomin] Vem upptäckte Hästhuvudnebulosan år 1888? | 0) Annie Jump Cannon / 1) Henrietta Leavitt / 2) Caroline Herschel / 3) Williamina Fleming
+rymb-0070 [Nebulosor] I vilken stjärnbild ligger den planetariska nebulosan Ringnebulosan? | 0) Lyran / 1) Oxen / 2) Svanen / 3) Orion
+rymb-0071 [Nebulosor] Varför fick planetariska nebulosor sitt namn? | 0) De kretsar runt planeter / 1) De finns bara i solsystemet / 2) De bildas av sönderslagna planeter / 3) De liknar gasjättar i små teleskop
+rymb-0072 [Rymdbilder] I vilken nebulosa finns de berömda ”Skapelsens pelare” som fotograferades av Hubble? | 0) Hästhuvudnebulosan / 1) Krabbnebulosan / 2) Orionnebulosan / 3) Örnnebulosan
+rymb-0073 [Kosmologi] Vem visade 1924 med hjälp av cepheider att Andromedagalaxen ligger utanför Vintergatan? | 0) Edwin Hubble / 1) Carl Sagan / 2) Arthur Eddington / 3) Harlow Shapley
+rymb-0074 [Observatorier] Vid vilket observatorium var Edwin Hubble verksam från 1919? | 0) Palomarobservatoriet / 1) Lickobservatoriet / 2) Mount Wilson-observatoriet / 3) Yerkesobservatoriet
+rymb-0075 [Galaxer] Vilken form har Hubbles klassificeringsdiagram för galaxer? | 0) En spiral / 1) En stämgaffel / 2) Ett träd / 3) En pyramid
+rymb-0076 [Kosmologi] Vad slöt sig Edwin Hubble till när han såg att galaxerna rör sig från varandra? | 0) Att universum står still / 1) Att universum roterar / 2) Att universum expanderar / 3) Att universum krymper
+rymb-0077 [Kosmologi] Vilken belgisk präst och astronom föreslog redan 1927 att universum expanderar? | 0) Fred Hoyle / 1) Edwin Hubble / 2) Georges Lemaître / 3) Arthur Eddington
+rymb-0078 [Universums början] Vad kallas den mest vedertagna teorin om universums tidiga utveckling? | 0) Big bang / 1) Steady state / 2) Relativitetsteorin / 3) Strängteorin
+rymb-0079 [Universums början] För ungefär hur länge sedan började universums utveckling enligt big bang-teorin? | 0) 25 miljarder år / 1) 13,8 miljarder år / 2) 4,6 miljarder år / 3) 1 miljard år
+rymb-0080 [Universums början] Vilken astronom myntade uttrycket big bang i en radiointervju 1949? | 0) Fred Hoyle / 1) George Gamow / 2) Edwin Hubble / 3) Georges Lemaître
+rymb-0081 [Universums början] Vilka två forskare upptäckte av en slump den kosmiska bakgrundsstrålningen på 1960-talet? | 0) Edwin Hubble och Milton Humason / 1) Arno Penzias och Robert Wilson / 2) Antony Hewish och Jocelyn Bell / 3) Saul Perlmutter och Adam Riess
+rymb-0082 [Universums början] Vilka djur misstänktes först ligga bakom bruset när bakgrundsstrålningen upptäcktes? | 0) Fladdermöss / 1) Möss / 2) Getingar / 3) Duvor
+rymb-0083 [Mörk materia] Vad förutsade den schweiziske astronomen Fritz Zwicky, något som då ofta förlöjligades? | 0) Mörk materia / 1) Exoplaneter / 2) Big bang / 3) Svarta hål
+rymb-0084 [Mörk materia] Ungefär hur stor del av universums totala energi utgörs av vanlig materia, enligt mätningar? | 0) 5 procent / 1) 72 procent / 2) 23 procent / 3) 50 procent
+rymb-0085 [Kvinnor i astronomin] Vilken amerikansk astronom blev känd för att galaxernas rotation avviker från den förväntade? | 0) Jocelyn Bell / 1) Henrietta Leavitt / 2) Vera Rubin / 3) Annie Jump Cannon
+rymb-0086 [Kosmologi] Vad fann två forskarlag 1998 när de studerade avlägsna supernovor? | 0) Att universums expansion accelererar / 1) Den första exoplaneten / 2) Att universum krymper / 3) Den kosmiska bakgrundsstrålningen
+rymb-0087 [Universums början] Vem föreslog inflationsteorin om universums allra första ögonblick år 1981? | 0) Alan Guth / 1) Fred Hoyle / 2) Stephen Hawking / 3) Roger Penrose
+rymb-0088 [Svarta hål] Vad kallas en massa med så starkt gravitationsfält att inte ens ljus kan ta sig därifrån? | 0) Svart hål / 1) Vit dvärg / 2) Kvasar / 3) Neutronstjärna
+rymb-0089 [Svarta hål] Vilken brittisk geolog föreslog redan 1783 att det kan finnas kroppar som inte ens ljus kan lämna? | 0) John Michell / 1) Edmond Halley / 2) William Herschel / 3) Isaac Newton
+rymb-0090 [Svarta hål] Vilken fysiker myntade termen svart hål? | 0) Karl Schwarzschild / 1) John Wheeler / 2) Albert Einstein / 3) Stephen Hawking
+rymb-0091 [Rymdbilder] I vilken galax låg det svarta hål som Event Horizon Telescope publicerade en bild av i april 2019? | 0) Andromedagalaxen / 1) Vintergatan / 2) Malströmsgalaxen / 3) Messier 87
+rymb-0092 [Vintergatans hjärta] Vilket år publicerades den första bilden av Vintergatans svarta hål Sagittarius A*? | 0) 2022 / 1) 2012 / 2) 2019 / 3) 2016
+rymb-0093 [Svarta hål] Vad kallas gränsen runt ett svart hål som ingenting, inte ens ljus, kan lämna inifrån? | 0) Händelsehorisonten / 1) Ackretionsskivan / 2) Singulariteten / 3) Fotonsfären
+rymb-0094 [Svarta hål] Hur liten skulle jorden behöva pressas ihop för att bli ett svart hål? | 0) Cirka 9 mm i radie / 1) Cirka 90 km i radie / 2) Cirka 9 m i radie / 3) Cirka 9 km i radie
+rymb-0095 [Einsteins arv] Vilken tysk astronom fann 1916 en lösning på Einsteins fältekvationer som beskriver ett svart hål? | 0) Albert Einstein / 1) Arthur Eddington / 2) Karl Schwarzschild / 3) Max Planck
+rymb-0096 [Svarta hål] Vad kallas platsen i ett svart håls centrum där gravitationen enligt relativitetsteorin är oändligt stark? | 0) Fotonsfär / 1) Singularitet / 2) Händelsehorisont / 3) Ackretionsskiva
+rymb-0097 [Röntgenhimlen] Vilket objekt i Svanen blev det första som identifierades som ett svart hål med en stjärnas massa? | 0) Cygnus X-1 / 1) Messier 87 / 2) Algol / 3) Sagittarius A*
+rymb-0098 [Fysik i rymden] Vilket observatorium med detektorer i Louisiana och Washington ska fånga upp gravitationsvågor? | 0) IceCube / 1) ALMA / 2) LIGO / 3) CERN
+rymb-0099 [Populärvetenskap] Vilken bok av Stephen Hawking från 1988 sålde i över tio miljoner exemplar? | 0) Kosmos: en kort historik / 1) Det eleganta universumet / 2) Korta svar på stora frågor / 3) Universum i ett nötskal
+rymb-0100 [Nobelpris] Vad belönades Andrea Ghez och Reinhard Genzel för med Nobelpriset i fysik 2020? | 0) Den kosmiska bakgrundsstrålningen / 1) Ett supermassivt objekt i Vintergatans centrum / 2) Gravitationsvågor / 3) Den första exoplaneten
+rymb-0101 [Exoplaneter] Vilken exoplanet var den första som bekräftades kretsa kring en normal, solliknande stjärna? | 0) Proxima Centauri b / 1) 51 Pegasi b / 2) Kepler-452b / 3) Trappist-1e
+rymb-0102 [Exoplaneter] Hur många jordliknande planeter hade forskarna 2017 hittat kring stjärnan Trappist-1? | 0) Fem / 1) Tre / 2) Sju / 3) Nio
+rymb-0103 [Exoplaneter] Vad var rymdteleskopet Keplers huvuduppgift? | 0) Att kartlägga mörk materia / 1) Att mäta bakgrundsstrålningen / 2) Att fotografera solens yta / 3) Att leta efter jordliknande planeter
+rymb-0104 [Utomjordiskt liv] Vad försöker Drakes ekvation från 1961 uppskatta? | 0) Antalet stjärnor i Vintergatan / 1) Antalet galaxer i universum / 2) Antalet högteknologiska civilisationer / 3) Universums ålder
+rymb-0105 [Utomjordiskt liv] Vilken fysiker ska år 1950 ha frågat ”Var är de?” om utomjordiska civilisationer? | 0) Frank Drake / 1) Albert Einstein / 2) Carl Sagan / 3) Enrico Fermi
+rymb-0106 [Utomjordiskt liv] Mot vilken stjärnhop skickades Arecibomeddelandet år 1974? | 0) M13 / 1) Omega Centauri / 2) Hyaderna / 3) Plejaderna
+rymb-0107 [Utomjordiskt liv] Vad kallas den starka radiosignal från rymden som fångades upp 1977 och varade i 72 sekunder? | 0) Arecibomeddelandet / 1) Wow-signalen / 2) Lorimer-blixten / 3) Pioneerplaketten
+rymb-0108 [Utomjordiskt liv] Vad söker de forskningsprojekt som går under samlingsnamnet SETI efter? | 0) Intelligent utomjordiskt liv / 1) Gravitationsvågor / 2) Nya kometer / 3) Mörk materia
+rymb-0109 [Rymdteleskop] Vilken del av Hubbleteleskopet visade sig vara felaktig efter uppskjutningen 1990? | 0) Värmeskölden / 1) Antennen / 2) Spegeln / 3) Solpanelerna
+rymb-0110 [Rymdteleskop] Vilket år reparerades Hubbleteleskopets synfel av astronauter i rymden? | 0) 1990 / 1) 1993 / 2) 2009 / 3) 1999
+rymb-0111 [Rymdteleskop] Vilket stort rymdteleskop sköts upp på juldagen 2021? | 0) James Webb-teleskopet / 1) Keplerteleskopet / 2) Hubbleteleskopet / 3) Spitzerteleskopet
+rymb-0112 [Rymdteleskop] Hur många segment består James Webb-teleskopets huvudspegel av? | 0) 36 / 1) 6 / 2) 18 / 3) 12
+rymb-0113 [Rymdteleskop] Vilken typ av strålning registrerar James Webb-teleskopet? | 0) Röntgenstrålning / 1) Gammastrålning / 2) Ultraviolett strålning / 3) Infraröd strålning
+rymb-0114 [Röntgenhimlen] Vilken typ av strålning letar NASA:s Chandra-teleskop efter? | 0) Röntgenstrålning / 1) Radiovågor / 2) Mikrovågor / 3) Infraröd strålning
+rymb-0115 [Rymdteleskop] Vad var huvudsyftet med ESA:s rymdteleskop Gaia? | 0) Att fånga upp gravitationsvågor / 1) Att studera solens korona / 2) Att kartlägga Vintergatans historia och struktur / 3) Att leta efter liv på Mars
+rymb-0116 [Radioteleskop] Var låg det stora radioteleskopet Arecibo-observatoriet? | 0) Hawaii / 1) Kuba / 2) Puerto Rico / 3) Chile
+rymb-0117 [Observatorier] I vilket land ligger Europeiska sydobservatoriets Very Large Telescope? | 0) Australien / 1) Spanien / 2) Sydafrika / 3) Chile
+rymb-0118 [Observatorier] Efter vilket folks ord har Very Large Telescopes fyra teleskop fått sina namn? | 0) Aymara / 1) Maya / 2) Mapuche / 3) Inka
+rymb-0119 [Observatorier] På vilket berg på Hawaii ligger Keck-observatoriet? | 0) Haleakala / 1) Kilauea / 2) Mauna Kea / 3) Mauna Loa
+rymb-0120 [Radioteleskop] I vilka två länder placeras radioteleskopet Square Kilometre Arrays antenner? | 0) Spanien och Portugal / 1) Chile och USA / 2) Sydafrika och Australien / 3) Kina och Indien
+rymb-0121 [Svenska observatorier] Söder om vilken stad ligger Onsala rymdobservatorium? | 0) Kiruna / 1) Uppsala / 2) Lund / 3) Göteborg
+rymb-0122 [Svenska observatorier] På vilken ö ligger Svenska solteleskopet? | 0) Mallorca / 1) Teneriffa / 2) La Palma / 3) Gran Canaria
+rymb-0123 [Svenska observatorier] Vilken känd astronom gav Uppsala dess första egentliga observatorium år 1741? | 0) Pehr Wargentin / 1) Anders Celsius / 2) Anders Ångström / 3) Carl von Linné
+rymb-0124 [Observatorier] Vilken arkitekt började bygga observatoriet i Greenwich år 1675? | 0) Inigo Jones / 1) Edmond Halley / 2) Isaac Newton / 3) Christopher Wren
+rymb-0125 [Radioteleskop] Nära vilken engelsk stad ligger radioobservatoriet Jodrell Bank? | 0) Manchester / 1) Birmingham / 2) Cambridge / 3) Oxford
+rymb-0126 [Tycho Brahe] Vad hette Tycho Brahes underjordiska observatorium på Ven? | 0) Uraniborg / 1) Rundetårn / 2) Stjärneborg / 3) Kronborg
+rymb-0127 [Teleskopets historia] Vilken typ av teleskop byggde Isaac Newton år 1671? | 0) Spegelteleskop / 1) Radioteleskop / 2) Solteleskop / 3) Linsteleskop
+rymb-0128 [Rymdorganisationer] Vilket land står bakom rymdmyndigheten NASA? | 0) Kanada / 1) USA / 2) Australien / 3) Storbritannien
+rymb-0129 [Rymdorganisationer] Vad står förkortningen ESA för? | 0) Europeiska satellitalliansen / 1) Europeiska sydobservatoriet / 2) Europeiska rymdorganisationen / 3) Europeiska stjärnakademien
+rymb-0130 [Rymdorganisationer] I vilken stad har Europeiska rymdorganisationen ESA sitt huvudkontor? | 0) Paris / 1) Bonn / 2) Bryssel / 3) Genève
+rymb-0131 [Rymdbaser] I vilket franskt departement i Sydamerika ligger rymdhamnen i Kourou? | 0) Martinique / 1) Franska Guyana / 2) Guadeloupe / 3) Réunion
+rymb-0132 [Rymdbaser] I vilket land ligger kosmodromen Bajkonur? | 0) Kazakstan / 1) Ukraina / 2) Uzbekistan / 3) Ryssland
+rymb-0133 [Rymdbaser] Varför fick kosmodromen vid Tjuratam namnet Bajkonur? | 0) Efter en närliggande flod / 1) Efter en sovjetisk ledare / 2) Efter en känd kosmonaut / 3) För att förvirra USA
+rymb-0134 [Rymdbaser] I vilken amerikansk delstat ligger Kennedy Space Center? | 0) Florida / 1) Alabama / 2) Kalifornien / 3) Texas
+rymb-0135 [Rymdorganisationer] I vilken stad ligger NASA:s markkontroll för bemannade rymdfärder, Johnson Space Center? | 0) Orlando / 1) Huntsville / 2) Houston / 3) Pasadena
+rymb-0136 [Rymdorganisationer] Vilket lands rymdmyndighet förkortas JAXA? | 0) Indien / 1) Japan / 2) Kina / 3) Sydkorea
+rymb-0137 [Månlandare] Vilket land blev 2023 det fjärde att mjuklanda en farkost på månen? | 0) Israel / 1) Kina / 2) Japan / 3) Indien
+rymb-0138 [Rymdkapplöpningen] Vilka två länder tävlade i rymdkapplöpningen från omkring 1957? | 0) USA och Sovjetunionen / 1) Storbritannien och Frankrike / 2) Sovjetunionen och Kina / 3) USA och Kina
+rymb-0139 [Rymdföretag] Vem grundade rymdföretaget SpaceX år 2002? | 0) Paul Allen / 1) Richard Branson / 2) Elon Musk / 3) Jeff Bezos
+rymb-0140 [Rymdföretag] Vem startade rymdfärdsföretaget Blue Origin år 2000? | 0) Elon Musk / 1) Richard Branson / 2) Bill Gates / 3) Jeff Bezos
+rymb-0141 [Raketer] Vad var SpaceX:s raket Falcon 9 först med? | 0) Att skjutas upp från ett flygplan / 1) Att drivas med flytande bränsle / 2) Att nå månen / 3) Ett återanvändbart första steg
+rymb-0142 [Rymdföretag] Vilken farkost blev 2004 den första privatbyggda att nå rymden? | 0) Crew Dragon / 1) Falcon 1 / 2) New Shepard / 3) SpaceShipOne
+rymb-0143 [Rymdens gräns] På vilken höjd brukar man dra gränsen för var rymden börjar? | 0) 36 000 km / 1) 100 km / 2) 1 000 km / 3) 10 km
+rymb-0144 [Raketer] Under ledning av vilken raketingenjör utvecklades Saturn-raketerna? | 0) Konstantin Tsiolkovskij / 1) Robert Goddard / 2) Wernher von Braun / 3) Sergej Koroljov
+rymb-0145 [Raketer] Ungefär hur hög var månraketen Saturn V? | 0) 110 meter / 1) 30 meter / 2) 60 meter / 3) 250 meter
+rymb-0146 [Rymdfärjor] Hur många gånger flög den sovjetiska rymdfärjan Buran ut i rymden? | 0) Aldrig / 1) Tre gånger / 2) En gång / 3) Tio gånger
+rymb-0147 [Rymdfärjor] Vilken rymdfärja gjorde den allra första rymdfärjeflygningen 1981? | 0) Challenger / 1) Discovery / 2) Atlantis / 3) Columbia
+rymb-0148 [Rymdfärjor] Vilket år förolyckades rymdfärjan Challenger? | 0) 1991 / 1) 1986 / 2) 2003 / 3) 1981
+rymb-0149 [Rymdpionjärer] Vilken rysk pionjär brukar räknas som rymdfartens fader? | 0) Wernher von Braun / 1) Jurij Gagarin / 2) Sergej Koroljov / 3) Konstantin Tsiolkovskij
+rymb-0150 [Rymdpionjärer] Vem avfyrade 1926 världens första raket med flytande bränsle? | 0) Hermann Oberth / 1) Konstantin Tsiolkovskij / 2) Wernher von Braun / 3) Robert Goddard
+rymb-0151 [Rymdpionjärer] Vem var chefskonstruktören bakom Sputnik och Jurij Gagarins rymdfärd? | 0) Aleksej Leonov / 1) Konstantin Tsiolkovskij / 2) Wernher von Braun / 3) Sergej Koroljov
+rymb-0152 [Kosmonauter] Vad heter centrumet för rysk kosmonaututbildning utanför Moskva? | 0) Plesetsk / 1) Stjärnstaden / 2) Bajkonur / 3) Akademgorodok
+rymb-0153 [Kosmonauter] Vad kallas rymdfarare i Rysslands rymdorganisationer? | 0) Spationauter / 1) Vyomanauter / 2) Taikonauter / 3) Kosmonauter
+rymb-0154 [Flaskpost i rymden] Vad skickades med rymdsonderna Voyager 1 och 2 som en flaskpost till eventuella utomjordingar? | 0) En grammofonskiva / 1) En DNA-ampull / 2) En flagga från varje land / 3) Ett exemplar av FN-stadgan
+rymb-0155 [Rymdbilder] Vilken rymdsond tog fotografiet ”Bleka blå pricken” av jorden år 1990? | 0) Galileo / 1) Voyager 2 / 2) Pioneer 10 / 3) Voyager 1
+rymb-0156 [Flaskpost i rymden] Vad fästes på utsidan av rymdsonden Pioneer 10 som ett meddelande till utomjordingar? | 0) En inspelad radiohälsning / 1) En bok med jordens språk / 2) En karta i guld över Vintergatan / 3) En plakett med symboler
+rymb-0157 [Ut ur solsystemet] Mot vilken stjärna är rymdsonden Pioneer 10 på väg? | 0) Proxima Centauri / 1) Sirius / 2) Vega / 3) Aldebaran
+rymb-0158 [Planetbesök] Vilken planet passerade Mariner 2 år 1962, som första rymdsond att flyga förbi en annan planet? | 0) Merkurius / 1) Venus / 2) Mars / 3) Jupiter
+rymb-0159 [Planetbesök] Vilken planet fotograferade rymdsonden Mariner 4 på nära håll i juli 1965? | 0) Venus / 1) Jupiter / 2) Merkurius / 3) Mars
+rymb-0160 [Landning på Mars] Vilket år landade NASA:s landare Viking 1 på Mars? | 0) 1969 / 1) 1983 / 2) 1997 / 3) 1976
+rymb-0161 [Månsonder] Vilken sovjetisk rymdsond blev 1966 den första att mjuklanda på månen? | 0) Lunochod 1 / 1) Luna 2 / 2) Luna 9 / 3) Surveyor 1
+rymb-0162 [Månsonder] Vad hette det sovjetiska fordon som 1970 blev det första att rulla på en annan himlakropp? | 0) Sojourner / 1) Luna 9 / 2) Lunochod 1 / 3) Surveyor 1
+rymb-0163 [Planetbesök] Vilken rymdsond blev 1970 den första att landa på en annan planet och sända data till jorden? | 0) Mariner 2 / 1) Mars 3 / 2) Viking 1 / 3) Venera 7
+rymb-0164 [Landning på Mars] Vad hette den lilla rover som landade på Mars med Mars Pathfinder 1997? | 0) Opportunity / 1) Curiosity / 2) Sojourner / 3) Spirit
+rymb-0165 [Landning på Mars] På vilken planet landade NASA:s rover Curiosity år 2012? | 0) Venus / 1) Månen / 2) Mars / 3) Merkurius
+rymb-0166 [Landning på Mars] Vad för slags farkost var Ingenuity, som följde med rovern Perseverance till Mars? | 0) En borrigg / 1) En ballong / 2) En satellit / 3) En helikopter
+rymb-0167 [Mot de yttre planeterna] Vilken rymdsond sändes upp med rymdfärjan Atlantis 1989 för att utforska Jupiter? | 0) Juno / 1) Voyager 2 / 2) Cassini / 3) Galileo
+rymb-0168 [Mot de yttre planeterna] Hur avslutades rymdsonden Cassinis uppdrag vid Saturnus 2017? | 0) Den störtade in i Saturnus atmosfär / 1) Den återvände till jorden / 2) Den landade på Titan / 3) Den lämnade solsystemet
+rymb-0169 [Mot de yttre planeterna] På vilken måne landade ESA:s landare Huygens år 2005? | 0) Titan / 1) Enceladus / 2) Europa / 3) Ganymedes
+rymb-0170 [Mot de yttre planeterna] Vad var nytt med rymdsonden Juno jämfört med tidigare sonder till Jupiter? | 0) Den var bemannad / 1) Den kunde återvända till jorden / 2) Den hade en landare / 3) Den drevs av solenergi
+rymb-0171 [Kometjägare] Efter vilken historisk fornlämning har ESA:s kometsond Rosetta fått sitt namn? | 0) Kheopspyramiden / 1) Stonehenge / 2) Parthenon / 3) Rosettestenen
+rymb-0172 [Kometjägare] Vad landade ESA:s landare Philae på i november 2014? | 0) Månen / 1) Mars / 2) En komet / 3) En asteroid
+rymb-0173 [Kometjägare] Vad gjorde en del av rymdsonden Deep Impact med kometen Tempel 1 år 2005? | 0) Fotograferade den på avstånd / 1) Hämtade ett prov från den / 2) Kolliderade med den / 3) Landade mjukt på den
+rymb-0174 [Rymdsonder] Vilken typ av motor drev NASA:s rymdsond Dawn till Vesta och Ceres? | 0) Ångmaskin / 1) Solsegel / 2) Jonmotor / 3) Kärnreaktor
+rymb-0175 [På japanska] Vad betyder namnet på den japanska asteroidsonden Hayabusa? | 0) Pilgrimsfalk / 1) Drake / 2) Körsbärsblom / 3) Morgonstjärna
+rymb-0176 [Månsonder] Var på månen landade den kinesiska sonden Chang'e 4 i januari 2019? | 0) På månens nordpol / 1) På månens baksida / 2) Mitt i Stillhetens hav / 3) Vid Apollo 11:s landningsplats
+rymb-0177 [Satelliter] Vad hette USA:s första satellit, uppskjuten 1958? | 0) Vanguard 1 / 1) Pioneer 1 / 2) Telstar 1 / 3) Explorer 1
+rymb-0178 [Satelliter] Vilket strålningsbälte runt jorden upptäcktes med hjälp av satelliten Explorer 1? | 0) Kuiperbältet / 1) Asteroidbältet / 2) Van Allen-bältet / 3) Ozonskiktet
+rymb-0179 [Rymdsonder] Vilken grekisk hjälte har gett namn åt den europeiska solsonden Ulysses? | 0) Herakles / 1) Odysseus / 2) Jason / 3) Akilles
+rymb-0180 [Landning på Mars] Efter vilket fartyg är den brittiska marslandaren Beagle 2 uppkallad? | 0) HMS Beagle / 1) HMS Bounty / 2) HMS Victory / 3) HMS Endeavour
+rymb-0181 [Landning på Mars] Vilket land skickade marssonden Hope, även kallad Al Amal, år 2020? | 0) Saudiarabien / 1) Qatar / 2) Egypten / 3) Förenade Arabemiraten
+rymb-0182 [Kinas rymdfart] Vad heter Kinas första rover som har landat på en annan planet? | 0) Tianwen / 1) Zhurong / 2) Chang'e / 3) Yutu
+rymb-0183 [Djur i rymden] Vilka djur var Belka och Strelka, som sköts upp i omloppsbana 1960? | 0) Katter / 1) Kaniner / 2) Hundar / 3) Apor
+rymb-0184 [Rymdkapplöpningen] Vad hette den rymdfarkost som Jurij Gagarin flög runt jorden 1961? | 0) Sputnik 2 / 1) Sojuz 1 / 2) Voschod 1 / 3) Vostok 1
+rymb-0185 [Rymdkapplöpningen] Ungefär hur länge varade Jurij Gagarins rymdfärd år 1961? | 0) 3 dygn / 1) 25 timmar / 2) 108 minuter / 3) 15 minuter
+rymb-0186 [Kosmonauter] Vem blev 1961 den första människan att sova i rymden? | 0) German Titov / 1) Alan Shepard / 2) Jurij Gagarin / 3) John Glenn
+rymb-0187 [Astronauter] Vem blev 1961 den förste amerikanen i rymden? | 0) Gus Grissom / 1) John Glenn / 2) Alan Shepard / 3) Neil Armstrong
+rymb-0188 [Astronauter] Vem blev 1962 den förste amerikanen i omloppsbana runt jorden? | 0) Gus Grissom / 1) Scott Carpenter / 2) John Glenn / 3) Alan Shepard
+rymb-0189 [Astronauter] Hur gammal var John Glenn när han flög ut i rymden igen 1998? | 0) 87 år / 1) 77 år / 2) 67 år / 3) 57 år
+rymb-0190 [Rymdpromenader] Vem genomförde den första rymdpromenaden år 1965? | 0) Aleksej Leonov / 1) German Titov / 2) Jurij Gagarin / 3) Neil Armstrong
+rymb-0191 [Rymdpromenader] Vem blev 1984 den första kvinnan att göra en rymdpromenad? | 0) Valentina Teresjkova / 1) Sally Ride / 2) Peggy Whitson / 3) Svetlana Savitskaja
+rymb-0192 [Astronauter] Vilket var USA:s första rymdprogram med astronauter, med start 1959? | 0) Apolloprogrammet / 1) Skylabprogrammet / 2) Mercuryprogrammet / 3) Geminiprogrammet
+rymb-0193 [Astronauter] Hur många astronauter rymdes i en kapsel i USA:s Geminiprogram? | 0) Tre / 1) Två / 2) Fyra / 3) En
+rymb-0194 [Rymdkapplöpningen] Vilken amerikansk president lovade att USA skulle sätta en människa på månen före 1960-talets slut? | 0) Richard Nixon / 1) Lyndon B. Johnson / 2) Dwight D. Eisenhower / 3) John F. Kennedy
+rymb-0195 [Apolloprogrammet] Vad hände med Apollo 1 i januari 1967? | 0) En brand utbröt under ett test på marken / 1) Den förstördes vid återinträdet / 2) Den landade på månen / 3) Den kolliderade med en satellit
+rymb-0196 [Apolloprogrammet] Vilket Apollouppdrag var det första där människor rundade månen, i december 1968? | 0) Apollo 10 / 1) Apollo 8 / 2) Apollo 7 / 3) Apollo 11
+rymb-0197 [Rymdbilder] Vad heter det berömda fotografi som William Anders tog av jorden under Apollo 8 1968? | 0) Den blå pärlan / 1) Bleka blå pricken / 2) Jorduppgång / 3) Skapelsens pelare
+rymb-0198 [Månlandningen] Hur många astronauter ingick i besättningen på Apollo 11? | 0) Fyra / 1) Två / 2) Tre / 3) Fem
+rymb-0199 [Månlandningen] Vem blev den andra människan att sätta sin fot på månen? | 0) Pete Conrad / 1) Buzz Aldrin / 2) Alan Shepard / 3) Michael Collins
+rymb-0200 [Månlandningen] Vad hette kommandomodulen på Apollo 11, där Michael Collins stannade kvar runt månen? | 0) Intrepid / 1) Columbia / 2) Eagle / 3) Odyssey
+rymb-0201 [Apolloprogrammet] Hur gick det för besättningen på Apollo 13 år 1970? | 0) Alla tre omkom / 1) De landade på månen som planerat / 2) De fick stanna kvar på en rymdstation / 3) Alla tre kom hem levande
+rymb-0202 [Månpromenader] Vilket fordon hade Apollo 15:s astronauter med sig på månen 1971? | 0) En månbil / 1) En motorcykel / 2) En bandvagn / 3) En helikopter
+rymb-0203 [Månpromenader] Hur många människor gick på månen under Apolloprogrammet? | 0) 24 / 1) 6 / 2) 12 / 3) 18
+rymb-0204 [Månpromenader] Vem var sist in i månlandaren efter den sista månpromenaden under Apollo 17 år 1972? | 0) David Scott / 1) John Young / 2) Harrison Schmitt / 3) Eugene Cernan
+rymb-0205 [Månpromenader] Vilken utbildning hade Apollo 17-astronauten Harrison Schmitt i grunden? | 0) Astronom / 1) Kemist / 2) Läkare / 3) Geolog
+rymb-0206 [Rymdbilder] Under vilket uppdrag togs fotografiet ”Den blå pärlan” av jorden år 1972? | 0) Apollo 8 / 1) Apollo 11 / 2) Apollo 17 / 3) Apollo 13
+rymb-0207 [Rymdstationer] Vad hette världens första rymdstation, uppskjuten av Sovjetunionen 1971? | 0) Skylab / 1) Mir / 2) Saljut 1 / 3) Tiangong 1
+rymb-0208 [Rymdstationer] Vad hette USA:s första bemannade rymdstation, uppskjuten 1973? | 0) Mir / 1) Skylab / 2) Saljut 1 / 3) Freedom
+rymb-0209 [Rymdstationer] Var föll delar av rymdstationen Skylab ned när den störtade år 1979? | 0) Sibirien / 1) Västra Australien / 2) Sahara / 3) Grönland
+rymb-0210 [Rymdstationer] Vilket land byggde rymdstationen Mir, som började sättas ihop 1986? | 0) Kina / 1) Japan / 2) USA / 3) Sovjetunionen
+rymb-0211 [På ryska] Vad betyder namnet på rymdstationen Mir? | 0) Hopp eller framtid / 1) Fred eller värld / 2) Seger eller ära / 3) Stjärna eller ljus
+rymb-0212 [Kosmonauter] Hur många dagar i sträck tillbringade kosmonauten Valerij Poljakov ombord på Mir? | 0) 183 / 1) 437 / 2) 512 / 3) 365
+rymb-0213 [Rymdstationer] Ungefär hur lång tid tar det för ISS att gå ett varv runt jorden? | 0) Cirka 24 timmar / 1) Cirka 9 minuter / 2) Cirka 92 minuter / 3) Cirka 12 timmar
+rymb-0214 [Rymdstationer] På ungefär vilken höjd över jorden kretsar ISS? | 0) 4 000 km / 1) 36 000 km / 2) 40 km / 3) 340–400 km
+rymb-0215 [Rymdpionjärer] Vilket år blev Sally Ride den första amerikanska kvinnan i rymden? | 0) 1983 / 1) 1963 / 2) 1993 / 3) 1973
+rymb-0216 [Kinas rymdfart] Vad hette Kinas första bemannade rymdfarkost, uppskjuten 2003? | 0) Chang'e 1 / 1) Tiangong 1 / 2) Tianwen 1 / 3) Shenzhou 5
+rymb-0217 [Kinas rymdfart] Vilket land driver rymdstationen Tiangong? | 0) Kina / 1) Indien / 2) Sydkorea / 3) Japan
+rymb-0218 [Kinas rymdfart] Vad kallas kinesiska rymdfarare ofta? | 0) Kosmonauter / 1) Taikonauter / 2) Vyomanauter / 3) Spationauter
+rymb-0219 [Rymdturism] Vem blev 2001 världens första rymdturist? | 0) Dennis Tito / 1) Mark Shuttleworth / 2) Richard Branson / 3) Guy Laliberté
+rymb-0220 [Rymdturism] Vem grundade rymdturismföretaget Virgin Galactic? | 0) Elon Musk / 1) Jeff Bezos / 2) Dennis Tito / 3) Richard Branson
+rymb-0221 [Rymdturism] Vad var speciellt med besättningen på rymdfärden Inspiration4 år 2021? | 0) Den bestod bara av kvinnor / 1) Den bestod bara av nobelpristagare / 2) Den bestod helt av civila / 3) Den var helt obemannad
+rymb-0222 [Rymdföretag] Vad heter SpaceX:s återanvändbara rymdkapsel som flyger astronauter till ISS? | 0) Starliner / 1) Dragon / 2) Orion / 3) Sojuz
+rymb-0223 [Rymdföretag] Vilken SpaceX-farkost är tänkt att bli helt återanvändbar och kunna användas för att kolonisera Mars? | 0) Falcon 9 / 1) Dragon / 2) Starship / 3) New Glenn
+rymb-0224 [Rymdföretag] Vilket företag har konstruerat bärraketen Falcon 9? | 0) Arianespace / 1) SpaceX / 2) Boeing / 3) Blue Origin
+rymb-0225 [Rymdfärjor] Vad kallades de farkoster som NASA skickade upp i låg jordbana 1981–2011? | 0) Rymdfärjor / 1) Månlandare / 2) Rymdstationer / 3) Rymdkapslar
+rymb-0226 [Ryska farkoster] Vad heter den serie ryska rymdfarkoster som använts för bemannade färder sedan 1960-talet? | 0) Progress / 1) Voschod / 2) Sojuz / 3) Vostok
+rymb-0227 [Musik i rymden] Vilken David Bowie-låt sjöng astronauten Chris Hadfield i en video från ISS? | 0) Heroes / 1) Life on Mars? / 2) Starman / 3) Space Oddity
+rymb-0228 [Astronauter] Vem blev 1978 den första tysken i rymden? | 0) Ulf Merbold / 1) Thomas Reiter / 2) Sigmund Jähn / 3) Alexander Gerst
+rymb-0229 [Svenskar i rymden] Vem blev 2019 den första svenska kvinnan i rymden? | 0) Samantha Cristoforetti / 1) Jessica Meir / 2) Peggy Whitson / 3) Christina Koch
+rymb-0230 [Svenskar i rymden] Vad kallades Christer Fuglesangs första rymdfärd år 2006? | 0) Celsiusuppdraget / 1) Linnéuppdraget / 2) Vasauppdraget / 3) Nobeluppdraget
+rymb-0231 [Svenskar i rymden] Vilket år sköts den svenske astronauten Marcus Wandt upp till ISS? | 0) 2019 / 1) 2022 / 2) 2024 / 3) 2026
+rymb-0232 [Nordbor i rymden] Vem blev 2015 Danmarks förste astronaut i rymden? | 0) Andreas Mogensen / 1) Marcus Wandt / 2) Christer Fuglesang / 3) Thomas Pesquet
+rymb-0233 [Exoplaneter] Vad kallas en planet som befinner sig utanför vårt eget solsystem? | 0) Protoplanet / 1) Gasjätte / 2) Exoplanet / 3) Dvärgplanet
+rymb-0234 [Vår galax] I vilken galax ligger vårt solsystem? | 0) Stora magellanska molnet / 1) Triangelgalaxen / 2) Andromedagalaxen / 3) Vintergatan
+rymb-0235 [Djurkretsen] I hur många stjärntecken delas zodiaken traditionellt in? | 0) Tolv / 1) Fjorton / 2) Tio / 3) Åtta
+rymb-0236 [Rymdsonder] Vad kallas en obemannad rymdfarkost som samlar in information för forskning? | 0) Rymdstation / 1) Rymdfärja / 2) Rymdsond / 3) Bärraket
+rymb-0237 [Raketer] Vilken raket användes för att skicka Apolloastronauterna mot månen? | 0) Saturn V / 1) Ariane 5 / 2) Falcon 9 / 3) Sojuz
+rymb-0238 [Stjärnornas liv] Vad kallas de största och ljusstarkaste stjärnorna, som Betelgeuse och Rigel? | 0) Neutronstjärnor / 1) Vita dvärgar / 2) Superjättar / 3) Bruna dvärgar
+rymb-0239 [Galaxer] Vad kallas en stor samling stjärnor, gas och stoft som hålls samman av gravitationen? | 0) Nebulosa / 1) Asteroidbälte / 2) Komet / 3) Galax
+rymb-0240 [På grekiska] Vad betyder det grekiska uttryck som har gett oss ordet galax? | 0) Stjärnhjulet / 1) Himmelsvägen / 2) Ljusmolnet / 3) Mjölkringen
+rymb-0241 [Kosmologi] Vad kallas vetenskapen om universums uppkomst, utveckling och storskaliga struktur? | 0) Astrologi / 1) Kosmologi / 2) Meteorologi / 3) Geologi
+rymb-0242 [Populärvetenskap] Vilken astronom var programledare för tv-serien Cosmos från 1980? | 0) Carl Sagan / 1) Patrick Moore / 2) Brian Cox / 3) Stephen Hawking
+rymb-0243 [Raketer] Vilken raketserie har utvecklats inom den europeiska rymdorganisationen ESA? | 0) Atlas / 1) Falcon / 2) Sojuz / 3) Ariane
+rymb-0244 [Ljusets färger] Vad kallas det när ljuset från en källa som rör sig bort från oss får längre våglängd? | 0) Parallax / 1) Blåförskjutning / 2) Rödförskjutning / 3) Aberration
+rymb-0245 [Kosmiska gåtor] Vad frågar sig den så kallade Olbers paradox? | 0) Varför stjärnorna blinkar / 1) Varför månen har faser / 2) Varför det är mörkt på natten / 3) Varför himlen är blå
+rymb-0246 [Avstånd i rymden] Ungefär hur lång sträcka motsvarar ett ljusår? | 0) Cirka 9 461 miljarder km / 1) Cirka 300 000 km / 2) Cirka 150 miljoner km / 3) Cirka 384 000 km
+rymb-0247 [Nära grannar] Vilken typ av stjärna är Proxima Centauri, den närmaste stjärnan efter solen? | 0) Röd dvärg / 1) Blå superjätte / 2) Röd jätte / 3) Vit dvärg
+rymb-0248 [Rymdorganisationer] Vad heter den statliga organisation som ansvarar för Rysslands rymdprogram? | 0) Interkosmos / 1) Roskosmos / 2) Energija / 3) Glavkosmos
+rymb-0249 [Galaxer] Vad finns enligt den gängse förklaringen i centrum av en kvasar? | 0) En neutronstjärna / 1) En pulsar / 2) Ett supermassivt svart hål / 3) En vit dvärg
+rymb-0250 [Rymdkapplöpningen] Vad kallades Apollo-Sojuz-testprojektet 1975, den första dockningen mellan USA och Sovjetunionen, i pressen? | 0) Handslaget i rymden / 1) Fredsringen / 2) Rymdbron / 3) Brödraskapet i rymden

@@ -6,7 +6,7 @@ Cloudflare Worker with Hono for routing and SQLite-backed Durable Objects as the
 | --- | --- | --- | --- |
 | `UserDO` | player | profile, index of duels (the player's own view of each), seen questions, begun and finished pool sets, every answer, skill per category, own reports | the home screen and the profile are single reads |
 | `DuelDO` | duel | the authoritative duel state | single writer, so turns cannot race; `alarm()` forfeits an expired turn; hibernating WebSockets tell an open duel screen to refetch |
-| `SetDO` | pool set, mixed or category | every run, finished results, per-question right counts | addressed by set id, which carries the category (`geografi-003` vs `s003`); ranking and distribution are SQL aggregates over real results only |
+| `SetDO` | pool set, mixed or category | every run, finished results, per-question right counts | addressed by set id, which carries the category id from the taxonomy (`natur-och-vader-003` vs `s003`); ranking and distribution are SQL aggregates over real results only |
 | `DirectoryDO` | (single) | invite code → duel id; the set of quarantined question ids | selecting a round reads the quarantine list in one call |
 | `StatsDO` | shard (16) | per-question statistics and report notes | sharded by a hash of the question id (`STATS_SHARDS` in `env.ts`) |
 | `LadderDO` | (single) | every player's skill per category | answers "better than X % of players" on the profile |

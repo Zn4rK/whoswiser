@@ -1,0 +1,84 @@
+REWORD ryma-0060: Efter vem i grekisk mytologi är Mars månar Phobos och Deimos uppkallade? | options: Hades hundar / Poseidons hästar / Zeus döttrar / Krigsguden Ares söner | correct: Krigsguden Ares söner
+   GIVES AWAY vet-0152: Vad heter planeten Mars två månar? → Fobos och Deimos
+   note: names Mars's moons Phobos and Deimos, the answer to vet-0152
+REWORD ryma-0135: Vilken komet ger upphov till meteorregnet perseiderna? | options: Halleys komet / Tempel–Tuttle / Swift–Tuttle / Enckes komet | correct: Swift–Tuttle
+   GIVES AWAY ryma-0134: Vilket meteorregn har sin topp omkring den 12 augusti varje år? → Perseiderna
+   note: wording names the Perseids, the answer to ryma-0134
+REWORD ryma-0218: Efter vilken stjärnbild har meteorregnet perseiderna fått sitt namn? | options: Orion / Perseus / Lejonet / Cassiopeja | correct: Perseus
+   GIVES AWAY ryma-0134: Vilket meteorregn har sin topp omkring den 12 augusti varje år? → Perseiderna
+   note: wording names the Perseids, the answer to ryma-0134
+REWORD ryma-0121: Vilket år förutsade Edmond Halley att hans komet skulle återkomma? | options: 1835 / 1682 / 1705 / 1758 | correct: 1758
+   GIVES AWAY ryma-0120: Efter vem är Halleys komet uppkallad? → Edmond Halley
+   note: names Edmond Halley, the answer to ryma-0120
+REWORD ryma-0242: Vilka upptäckte kometen Hale–Bopp år 1995? | options: En rymdsond / Hubbleteleskopet / Två amatörastronomer / Ett kinesiskt observatorium | correct: Två amatörastronomer
+   GIVES AWAY ryma-0127: Vilken komet kunde ses med blotta ögat i rekordlånga 18 månader 1996–1997? → Hale–Bopp
+   note: names Hale-Bopp, the answer to ryma-0127
+REWORD ryma-0119: Vilken irländsk astronom förutspådde redan 1943 det bälte som oftast kallas Kuiperbältet? | options: Gerard Kuiper / Jan Oort / Kenneth Edgeworth / Ernst Öpik | correct: Kenneth Edgeworth
+   GIVES AWAY ryma-0118: Vad kallas bältet av små isiga himlakroppar bortom Neptunus bana? → Kuiperbältet
+   note: names the Kuiper belt, the answer to ryma-0118
+REWORD rymb-0109: Vilken del av Hubbleteleskopet visade sig vara felaktig efter uppskjutningen 1990? | options: Värmeskölden / Antennen / Spegeln / Solpanelerna | correct: Spegeln
+   GIVES AWAY vet-0151: Vilket rymdteleskop sköt NASA och ESA upp år 1990? → Hubbleteleskopet
+   note: names the Hubble telescope, the answer to vet-0151
+REWORD rymb-0200: Vad hette kommandomodulen på Apollo 11, där Michael Collins stannade kvar runt månen? | options: Intrepid / Columbia / Eagle / Odyssey | correct: Columbia
+   GIVES AWAY vet-0120: Vem stannade kvar i omloppsbana runt månen när Armstrong och Aldrin landade med Apollo 11? → Michael Collins
+   note: says Michael Collins stayed in orbit, the answer to vet-0120
+REWORD vet-0142: Vilket år sköt Sovjetunionen upp Sputnik 1, den första konstgjorda satelliten? | options: 1949 / 1957 / 1969 / 1961 | correct: 1957
+   GIVES AWAY sam-0068: Vilken händelse ledde direkt till att NASA grundades 1958? → Sovjetunionens uppskjutning av Sputnik 1
+   note: names Sputnik 1, the answer to sam-0068
+REWORD rymb-0184: Vad hette den rymdfarkost som Jurij Gagarin flög runt jorden 1961? | options: Sputnik 2 / Sojuz 1 / Voschod 1 / Vostok 1 | correct: Vostok 1
+   GIVES AWAY vrl-0149: Vem blev 1961 den första människan i rymden? → Jurij Gagarin
+   note: names Gagarin's 1961 flight, the answer to vrl-0149
+REWORD rymb-0230: Vad kallades Christer Fuglesangs första rymdfärd år 2006? | options: Celsiusuppdraget / Linnéuppdraget / Vasauppdraget / Nobeluppdraget | correct: Celsiusuppdraget
+   GIVES AWAY vet-0087: Vem blev 2006 den förste svensken i rymden? → Christer Fuglesang
+   note: names Christer Fuglesang 2006, the answer to vet-0087
+REWORD rymb-0189: Hur gammal var John Glenn när han flög ut i rymden igen 1998? | options: 87 år / 77 år / 67 år / 57 år | correct: 77 år
+   GIVES AWAY rymb-0188: Vem blev 1962 den förste amerikanen i omloppsbana runt jorden? → John Glenn
+   note: names John Glenn, the answer to rymb-0188
+REWORD rymb-0141: Vad var SpaceX:s raket Falcon 9 först med? | options: Att skjutas upp från ett flygplan / Att drivas med flytande bränsle / Att nå månen / Ett återanvändbart första steg | correct: Ett återanvändbart första steg
+   GIVES AWAY rymb-0224: Vilket företag har konstruerat bärraketen Falcon 9? → SpaceX
+   note: names Falcon 9 as SpaceX's rocket, the answer to rymb-0224
+REWORD ryma-0114: Vem upptäckte Ceres på nyårsdagen 1801? | options: Carl Friedrich Gauss / William Herschel / Giuseppe Piazzi / Heinrich Olbers | correct: Giuseppe Piazzi
+   GIVES AWAY ryma-0113: Vilken var den första asteroiden som upptäcktes, år 1801? → Ceres
+   note: names Ceres discovered 1801, the answer to ryma-0113
+REWORD rymb-0126: Vad hette Tycho Brahes underjordiska observatorium på Ven? | options: Uraniborg / Rundetårn / Stjärneborg / Kronborg | correct: Stjärneborg
+   GIVES AWAY vet-0048: På vilken ö byggde Tycho Brahe sitt observatorium Uraniborg? → Ven
+   note: says Tycho's observatory is on Ven, the answer to vet-0048
+REWORD ryma-0231: Vilket år publicerades Kopernikus verk Om himlakropparnas kretslopp, med solen i centrum? | options: 1543 / 1492 / 1610 / 1687 | correct: 1543
+   GIVES AWAY vet-0162: Vilken astronom lade på 1500-talet fram vetenskapliga stöd för att jorden och planeterna kretsar kring solen? → Nikolaus Kopernikus
+   note: names Copernicus and heliocentric work, the answer to vet-0162
+REWORD rymb-0247: Vilken typ av stjärna är Proxima Centauri, den närmaste stjärnan efter solen? | options: Röd dvärg / Blå superjätte / Röd jätte / Vit dvärg | correct: Röd dvärg
+   GIVES AWAY vrl-0156: Vilken stjärna ligger närmast solen? → Proxima Centauri
+   note: names Proxima Centauri as nearest star, the answer to vrl-0156
+REWORD vrl-0157: Ungefär hur långt från jorden ligger Proxima Centauri? | options: 424 ljusår / 4,24 ljusår / 42 ljusår / 0,42 ljusår | correct: 4,24 ljusår
+   GIVES AWAY vrl-0156: Vilken stjärna ligger närmast solen? → Proxima Centauri
+   note: names Proxima Centauri, the answer to vrl-0156
+REWORD rymb-0046: I vilken stjärnbild finns natthimlens ljusstarkaste stjärna Sirius? | options: Lilla hunden / Haren / Orion / Stora hunden | correct: Stora hunden
+   GIVES AWAY vrl-0120: Vilken är den starkast lysande stjärnan på natthimlen? → Sirius
+   note: states Sirius is the brightest star, the answer to vrl-0120
+REWORD vrl-0134: I vilken stjärnbild ingår Polstjärnan? | options: Lilla björnen / Stora björnen / Kassiopeja / Draken | correct: Lilla björnen
+   GIVES AWAY vet-0161: Vilken stjärna syns alltid norrut på norra halvklotet och har länge använts för att hitta norr? → Polstjärnan
+   note: names Polaris, the answer to vet-0161
+REWORD rymb-0080: Vilken astronom myntade uttrycket big bang i en radiointervju 1949? | options: Fred Hoyle / George Gamow / Edwin Hubble / Georges Lemaître | correct: Fred Hoyle
+   GIVES AWAY rymb-0078: Vad kallas den mest vedertagna teorin om universums tidiga utveckling? → Big bang
+   note: names big bang, the answer to rymb-0078
+REWORD ryma-0226: Varför räknas Ceres sedan 2006 som dvärgplanet och inte som asteroid? | options: Den har en egen måne / Den har en atmosfär / Den är så massiv att den blivit rund / Den har ringar | correct: Den är så massiv att den blivit rund
+   GIVES AWAY vrl-0136: Vilken av dessa himlakroppar räknas som dvärgplanet? → Ceres
+   note: says Ceres is a dwarf planet, the answer to vrl-0136
+REWORD ryma-0063: Ungefär hur långt är ett dygn på Jupiter? | options: 24 timmar / 12 år / 3 dygn / 10 timmar | correct: 10 timmar
+   GIVES AWAY ryma-0062: Vilken planet har det kortaste dygnet i solsystemet? → Jupiter
+   note: names Jupiter and its day length, the answer to ryma-0062
+REWORD ryma-0016: Ungefär hur lång är en astronomisk enhet? | options: 150 miljoner km / 15 miljoner km / 1,5 miljarder km / 384 000 km | correct: 150 miljoner km
+   GIVES AWAY ryma-0015: Vad kallas längdmåttet som motsvarar medelavståndet mellan jorden och solen? → Astronomisk enhet
+   note: names the astronomical unit, the answer to ryma-0015
+REWORD rymb-0197: Vad heter det berömda fotografi som William Anders tog av jorden under Apollo 8 1968? | options: Den blå pärlan / Bleka blå pricken / Jorduppgång / Skapelsens pelare | correct: Jorduppgång
+   GIVES AWAY rymb-0196: Vilket Apollouppdrag var det första där människor rundade månen, i december 1968? → Apollo 8
+   note: names Apollo 8, the answer to rymb-0196
+REWORD rymb-0030: Vilken svensk astronom kopplade på 1920-talet Krabbnebulosan till en kinesisk ”gäststjärna” från 1054? | options: Anders Celsius / Knut Lundmark / Bertil Lindblad / Anders Ångström | correct: Knut Lundmark
+   GIVES AWAY rymb-0029: Vilken nebulosa består av resterna efter en supernova som sågs år 1054? → Krabbnebulosan
+   note: names Crab Nebula and 1054, the answer to rymb-0029
+REWORD ryma-0067: Vad var ovanligt med kometen Shoemaker–Levy 9 innan den kraschade? | options: Den saknade svans / Den lyste starkare än Venus / Den kretsade runt Jupiter i stället för solen / Den var gjord av järn | correct: Den kretsade runt Jupiter i stället för solen
+   GIVES AWAY ryma-0066: Vilken komet slog ned på Jupiter i flera delar i juli 1994? → Shoemaker–Levy 9
+   note: names Shoemaker-Levy 9, the answer to ryma-0066
+REWORD rymb-0039: Vilken är den minsta av de 88 stjärnbilderna? | options: Pilen / Södra korset / Lilla hunden / Lilla hästen | correct: Södra korset
+   GIVES AWAY rymb-0040: Hur många officiella stjärnbilder har Internationella astronomiska unionen fastställt? → 88
+   note: states 88 constellations, the answer to rymb-0040

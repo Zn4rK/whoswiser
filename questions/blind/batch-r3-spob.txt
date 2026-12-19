@@ -1,0 +1,252 @@
+spob-0100 [Paralympics] I vilken stad hölls de första paralympiska sommarspelen 1960? | 0) London / 1) Tokyo / 2) Rom / 3) Helsingfors
+spob-0101 [Paralympics] I vilken svensk stad hölls de första paralympiska vinterspelen 1976? | 0) Falun / 1) Östersund / 2) Sundsvall / 3) Örnsköldsvik
+spob-0102 [Paralympics] Vilken neurolog tog initiativ till Stoke Mandeville Games, föregångaren till Paralympics? | 0) Ludwig Guttmann / 1) Sigfrid Edström / 2) Carl Diem / 3) Avery Brundage
+spob-0103 [OS i Asien] Vilken japansk stad stod värd för olympiska vinterspelen 1972? | 0) Osaka / 1) Sapporo / 2) Nagano / 3) Kobe
+spob-0104 [OS i Asien] Vilka olympiska sommarspel var de första som hölls i Asien? | 0) Seoul 1988 / 1) Peking 2008 / 2) Tokyo 1964 / 3) Melbourne 1956
+spob-0105 [OS-städer] Vilken stad blev 2022 den första att ha arrangerat både sommar- och vinter-OS? | 0) Peking / 1) Oslo / 2) Los Angeles / 3) Tokyo
+spob-0106 [OS-städer] Vilken stad blev 2012 den första att ha arrangerat tre olympiska sommarspel? | 0) Tokyo / 1) Los Angeles / 2) London / 3) Paris
+spob-0107 [OS-historia] Vilket år hölls i själva verket de olympiska sommarspelen som kallas Tokyo 2020? | 0) 2022 / 1) 2019 / 2) 2020 / 3) 2021
+spob-0108 [OS-historia] Vilket land ledde bojkotten av sommar-OS i Moskva 1980? | 0) Australien / 1) Frankrike / 2) USA / 3) Storbritannien
+spob-0109 [OS-maskotar] Vilket djur var Waldi, den första officiella OS-maskoten, i München 1972? | 0) En tax / 1) En björn / 2) En örn / 3) En bäver
+spob-0110 [OS-maskotar] Vilket djur var Misja, maskoten vid OS i Moskva 1980? | 0) En tiger / 1) En älg / 2) En brunbjörn / 3) En varg
+spob-0112 [OS-historia] I vilken konstform vann Pierre de Coubertin själv OS-guld 1912? | 0) Skulptur / 1) Litteratur / 2) Måleri / 3) Musik
+spob-0113 [OS-historia] Vilket år avlades den olympiska eden för första gången vid ett OS? | 0) 1912 / 1) 1936 / 2) 1896 / 3) 1920
+spob-0114 [Olympiska legender] Vilken amerikan vann OS-guld i boxning 1920 och i fyrmannabob 1932? | 0) Bob Mathias / 1) Johnny Weissmuller / 2) Eddie Eagan / 3) Jim Thorpe
+spob-0115 [Olympiska legender] Hur många OS-guld tog finländaren Paavo Nurmi vid spelen i Paris 1924? | 0) Tre / 1) Sex / 2) Fyra / 3) Fem
+spob-0116 [Olympiska legender] Vilken sovjetisk gymnast vann 18 OS-medaljer under åren 1956–1964? | 0) Věra Čáslavská / 1) Larisa Latynina / 2) Olga Korbut / 3) Nadia Comăneci
+spob-0117 [Olympiska legender] Hur många OS-medaljer vann simmaren Michael Phelps sammanlagt under sin karriär? | 0) 18 / 1) 33 / 2) 28 / 3) 23
+spob-0118 [Olympiska legender] Vilken nederländska vann fyra guld i friidrott vid OS i London 1948? | 0) Betty Cuthbert / 1) Babe Didrikson / 2) Wilma Rudolph / 3) Fanny Blankers-Koen
+spob-0120 [Olympiska symboler] Vid vilka spel introducerades den olympiska devisen Citius, Altius, Fortius? | 0) Stockholm 1912 / 1) Antwerpen 1920 / 2) Aten 1896 / 3) Paris 1924
+spob-0121 [Olympiska symboler] Vad används för att tända den olympiska elden med solens hjälp i Olympia? | 0) En parabolisk spegel / 1) Ett glasprisma / 2) En solcell / 3) Ett förstoringsglas
+spob-0122 [Vinter-OS] I vilken schweizisk ort hölls de andra olympiska vinterspelen, 1928? | 0) Davos / 1) Gstaad / 2) Sankt Moritz / 3) Zermatt
+spob-0200 [Friidrott] Hur många vattengravar passerar en löpare under 3 000 meter hinder? | 0) 7 / 1) 5 / 2) 12 / 3) 9
+spob-0201 [Friidrott] Vad användes som riktmärke i de tidiga brittiska hinderloppen, vilket gett grenen dess engelska namn? | 0) Fyrtorn / 1) Kyrktorn / 2) Slottsmurar / 3) Väderkvarnar
+spob-0202 [Friidrott] Hur många häckar ska en löpare passera på 110 meter häck? | 0) 14 / 1) 12 / 2) 10 / 3) 8
+spob-0203 [Kast och stötar] Hur mycket väger kulan i kulstötning för herrar? | 0) 5,0 kg / 1) 6,5 kg / 2) 7,26 kg / 3) 8,5 kg
+spob-0204 [Kast och stötar] Hur mycket väger ett tävlingsspjut för herrar? | 0) 800 gram / 1) 1,5 kilo / 2) 1 kilo / 3) 600 gram
+spob-0205 [Maraton] I vilken stad sprang Eliud Kipchoge 2019 som förste person ett maraton på under två timmar? | 0) Wien / 1) Berlin / 2) Chicago / 3) London
+spob-0206 [Hoppgrenar] Vem blev 1985 den förste stavhopparen att klara sex meter? | 0) Sergej Bubka / 1) Renaud Lavillenie / 2) Armand Duplantis / 3) Rodion Gataullin
+spob-0207 [Hoppgrenar] Vilket land representerade höjdhopparen Javier Sotomayor, som hoppade 2,45 meter 1993? | 0) Spanien / 1) Kuba / 2) Puerto Rico / 3) Mexiko
+spob-0208 [Hoppgrenar] I vilken stad hoppade Jonathan Edwards 18,29 meter i tresteg vid VM 1995? | 0) Stuttgart / 1) Helsingfors / 2) Sevilla / 3) Göteborg
+spob-0209 [Svensk friidrott] Vilken höjd klarade Patrik Sjöberg när han satte världsrekord i höjdhopp 1987? | 0) 2,38 meter / 1) 2,42 meter / 2) 2,40 meter / 3) 2,45 meter
+spob-0210 [Svensk friidrott] I vilken gren satte Susanna Kallur världsrekord inomhus 2008? | 0) 60 meter / 1) 400 meter häck / 2) 60 meter häck / 3) 100 meter häck
+spob-0211 [Maraton] Vilket stort maratonlopp vann norskan Grete Waitz hela nio gånger? | 0) Boston Marathon / 1) New York Maraton / 2) Berlin Marathon / 3) London Marathon
+spob-0212 [Friidrotts-VM] I vilken stad hölls de första världsmästerskapen i friidrott 1983? | 0) Helsingfors / 1) Göteborg / 2) Stuttgart / 3) Rom
+spob-0213 [Friidrott] I vilken stad grundades det internationella friidrottsförbundet, i dag World Athletics, år 1912? | 0) Lausanne / 1) London / 2) Stockholm / 3) Paris
+spob-0214 [Hoppgrenar] För vilket land tog stavhopparen Armand Duplantis OS-guld 2021? | 0) USA / 1) Frankrike / 2) Kanada / 3) Sverige
+spob-0215 [Sprintstjärnor] Vilken amerikanska, kallad Den svarta gasellen, vann tre OS-guld i sprint i Rom 1960? | 0) Evelyn Ashford / 1) Babe Didrikson / 2) Wilma Rudolph / 3) Florence Griffith Joyner
+spob-0216 [Sprintstjärnor] Vilka två distanser blev Michael Johnson 1996 den förste att vinna vid ett och samma OS? | 0) 400 och 800 meter / 1) 100 och 400 meter / 2) 100 och 200 meter / 3) 200 och 400 meter
+spob-0217 [Kast och stötar] I vilken gren vann Al Oerter OS-guld fyra gånger i rad 1956–1968? | 0) Spjutkastning / 1) Kulstötning / 2) Diskus / 3) Släggkastning
+spob-0218 [Långdistans] Vilka två distanser vann Mo Farah vid både OS 2012 och OS 2016? | 0) 5 000 m och 10 000 m / 1) 800 m och 1 500 m / 2) 10 000 m och maraton / 3) 1 500 m och 5 000 m
+spob-0219 [Långdistans] Vilken finländare föll i 10 000-metersfinalen vid OS 1972 men vann ändå på världsrekordtid? | 0) Hannes Kolehmainen / 1) Lasse Virén / 2) Paavo Nurmi / 3) Juha Väätäinen
+spob-0220 [Olympiska legender] Vilken löpare tände den olympiska elden vid hemma-OS i Australien 2000 och vann sedan 400 meter? | 0) Marion Jones / 1) Sanya Richards / 2) Cathy Freeman / 3) Marie-José Pérec
+spob-0221 [Medeldistans] Vilken britt tog OS-guld på 1 500 meter både 1980 och 1984? | 0) Steve Ovett / 1) Mo Farah / 2) Steve Cram / 3) Sebastian Coe
+spob-0223 [Sprintstjärnor] Vid vilket mästerskap sprang Usain Bolt 100 meter på 9,58? | 0) OS i Peking 2008 / 1) VM i Berlin 2009 / 2) OS i London 2012 / 3) VM i Moskva 2013
+spob-0224 [Svensk friidrott] I vilken gren tog Ludmila Engquist OS-guld för Sverige 1996? | 0) 100 meter häck / 1) Sjukamp / 2) 400 meter häck / 3) 100 meter
+spob-0225 [Svensk friidrott] Vilken svensk höjdhoppare blev världsmästare i Helsingfors 2005? | 0) Kajsa Bergqvist / 1) Susanna Kallur / 2) Emma Green / 3) Carolina Klüft
+spob-0226 [Svensk friidrott] Vilken svensk trestegshoppare vann OS-guld i Aten 2004? | 0) Patrik Sjöberg / 1) Stefan Holm / 2) Christian Olsson / 3) Johan Wissman
+spob-0227 [Mångkamp] Vilken av dessa grenar ingår i damernas sjukamp? | 0) Spjutkastning / 1) Stavhopp / 2) Diskuskastning / 3) 400 meter
+spob-0228 [Mångkamp] Vilken amerikanska satte världsrekord i sjukamp med 7 291 poäng vid OS i Seoul 1988? | 0) Gail Devers / 1) Florence Griffith Joyner / 2) Marion Jones / 3) Jackie Joyner-Kersee
+spob-0229 [Stafett] Vem får enligt reglerna plocka upp en tappad stafettpinne i friidrott? | 0) Löparen som tappade den / 1) Nästa löpare i laget / 2) Vilken lagmedlem som helst / 3) En funktionär
+spob-0300 [I backen] Vilken svensk backhoppare introducerade V-stilen i internationella tävlingar 1985? | 0) Per-Inge Tällberg / 1) Staffan Tällberg / 2) Kjell Sjöberg / 3) Jan Boklöv
+spob-0301 [Konståkning] Från vilket land kom Ulrich Salchow, som gett namn åt ett konståkningshopp? | 0) Norge / 1) Österrike / 2) Tyskland / 3) Sverige
+spob-0302 [Konståkning] I vilket konståkningshopp roterar man ett halvt varv mer än hoppets namn anger? | 0) Rittberger / 1) Salchow / 2) Lutz / 3) Axel
+spob-0303 [På skridsko] Hur många guld i hastighetsåkning på skridskor vann Eric Heiden vid vinter-OS 1980? | 0) Tre / 1) Fyra / 2) Fem / 3) Sex
+spob-0304 [I backen] Vilken alpin gren blev olympisk först 1988? | 0) Storslalom / 1) Störtlopp / 2) Super-G / 3) Slalom
+spob-0305 [Skidskytte] Under vilket namn fanns skidskytte med vid de första olympiska vinterspelen 1924? | 0) Militärpatrull / 1) Fjällstafett / 2) Skidjakt / 3) Fältskytte
+spob-0306 [Skidskytte] Hur långt är skjutavståndet till måltavlorna i skidskytte? | 0) 100 meter / 1) 50 meter / 2) 25 meter / 3) 150 meter
+spob-0307 [Vintersport] Vilka två grenar ingår i nordisk kombination? | 0) Backhoppning och längdåkning / 1) Backhoppning och slalom / 2) Slalom och störtlopp / 3) Längdåkning och skytte
+spob-0308 [I isrännan] I vilken kälksport ligger åkaren på rygg och åker med fötterna först? | 0) Bob / 1) Rodel / 2) Skicross / 3) Skeleton
+spob-0309 [I isrännan] I vilken vintersport ligger den tävlande på magen på en kälke nedför en isbana? | 0) Skicross / 1) Skeleton / 2) Bob / 3) Rodel
+spob-0310 [Curling] Vad kallas det i curling att ha det sista slaget i en omgång? | 0) Garden / 1) Hammaren / 2) Skipen / 3) Draget
+spob-0311 [Curling] Hur många stenar spelar varje lagmedlem i en omgång i curling? | 0) Tre / 1) Två / 2) Fyra / 3) En
+spob-0312 [Curling] Vid vilket vinter-OS blev curling åter en olympisk gren efter premiären 1924? | 0) Albertville 1992 / 1) Nagano 1998 / 2) Calgary 1988 / 3) Salt Lake City 2002
+spob-0313 [I isrännan] Vilket lands boblag blev känt genom vinter-OS 1988 och filmen Cool Runnings? | 0) Jamaica / 1) Trinidad och Tobago / 2) Barbados / 3) Kenya
+spob-0314 [Skidskytte] I vilken sport vann norrmannen Ole Einar Bjørndalen alla fyra tävlingar vid OS 2002? | 0) Skidskytte / 1) Längdskidåkning / 2) Nordisk kombination / 3) Backhoppning
+spob-0315 [Längdskidor] Hur många OS-medaljer tog den norska längdskidåkaren Marit Bjørgen totalt? | 0) 15 / 1) 10 / 2) 12 / 3) 18
+spob-0316 [I backen] I vilken gren vann finländaren Matti Nykänen alla tre tävlingar vid OS i Calgary 1988? | 0) Längdskidåkning / 1) Backhoppning / 2) Nordisk kombination / 3) Skidskytte
+spob-0317 [I backen] Vilket land representerade backhopparen Eddie the Eagle vid OS i Calgary 1988? | 0) Kanada / 1) Irland / 2) Australien / 3) Storbritannien
+spob-0318 [Alpina legender] Vilken fransman vann alla tre alpina grenarna vid vinter-OS 1968? | 0) Franz Klammer / 1) Toni Sailer / 2) Jean-Claude Killy / 3) Alberto Tomba
+spob-0319 [Alpina legender] I vilken italiensk vinterort tog österrikaren Toni Sailer tre OS-guld 1956? | 0) Cortina d'Ampezzo / 1) Madonna di Campiglio / 2) Val Gardena / 3) Sestriere
+spob-0320 [Längdskidor] Hur många olympiska guld vann längdskidåkaren Gunde Svan? | 0) Sex / 1) Fyra / 2) Tre / 3) Två
+spob-0321 [Alpina legender] I vilken gren tog Pernilla Wiberg OS-guld i Albertville 1992? | 0) Slalom / 1) Störtlopp / 2) Super-G / 3) Storslalom
+spob-0322 [Konståkning] Vilken vintersport fanns med redan vid sommar-OS 1908, 16 år före de första vinterspelen? | 0) Curling / 1) Längdskidåkning / 2) Backhoppning / 3) Konståkning
+spob-0323 [På skridsko] Vad kallas skridskon där hälen sitter löst, ungefär som på en längdskida? | 0) Långfärdsskridsko / 1) Hockeyskridsko / 2) Klappskridsko / 3) Rörskridsko
+spob-0324 [På skridsko] På vilken arena invigdes 1959 världens första konstfrusna 400-metersbana för hastighetsåkning på skridskor? | 0) Råsunda / 1) Ullevi / 2) Stadion / 3) Bislett
+spob-0325 [Längdskidor] Vilken norsk längdskidåkare vann åtta OS-guld under 1990-talet? | 0) Petter Northug / 1) Thomas Alsgaard / 2) Bjørn Dæhlie / 3) Vegard Ulvang
+spob-0400 [Grand Slam] På vilket underlag spelas Australiska öppna i tennis? | 0) Matta / 1) Grus / 2) Gräs / 3) Hard court
+spob-0401 [Vid nätet] I vilken Grand Slam-turnering infördes tiebreak först, år 1970? | 0) Australiska öppna / 1) US Open / 2) Franska öppna / 3) Wimbledon
+spob-0402 [På gräset] Hur länge varade John Isners rekordmatch i Wimbledon 2010, som slutade 70–68 i sista set? | 0) Drygt 11 timmar / 1) Drygt 5 timmar / 2) Drygt 8 timmar / 3) Drygt 15 timmar
+spob-0403 [På gräset] Vem mötte Björn Borg i den berömda Wimbledonfinalen 1980? | 0) John McEnroe / 1) Guillermo Vilas / 2) Jimmy Connors / 3) Ivan Lendl
+spob-0404 [Grand Slam] Vilken australier vann tennisens äkta Grand Slam både 1962 och 1969? | 0) Ken Rosewall / 1) Roy Emerson / 2) John Newcombe / 3) Rod Laver
+spob-0405 [Grand Slam] Vem blev 1938 den förste mannen att vinna en äkta Grand Slam i tennis? | 0) Jack Crawford / 1) Donald Budge / 2) Fred Perry / 3) Bill Tilden
+spob-0406 [På gruset] Vad var Roland Garros, som tennisarenan för Franska öppna är uppkallad efter? | 0) Tennisspelare / 1) Flygpionjär / 2) Fotbollsspelare / 3) Cyklist
+spob-0407 [På gräset] Hur många singeltitlar i Wimbledon vann Martina Navratilova åren 1978–1990? | 0) Sju / 1) Nio / 2) Åtta / 3) Tio
+spob-0408 [Tennislegender] Vem besegrade Billie Jean King i den så kallade kampen mellan könen 1973? | 0) Jimmy Connors / 1) Bobby Riggs / 2) Rod Laver / 3) Arthur Ashe
+spob-0409 [Tennislegender] Vem blev 1975 den förste svarte manlige spelaren att vinna Wimbledon? | 0) James Blake / 1) MaliVai Washington / 2) Arthur Ashe / 3) Yannick Noah
+spob-0410 [På gruset] Vem blev 2009 den förste att besegra Rafael Nadal i Franska öppna? | 0) Juan Martín del Potro / 1) Novak Đoković / 2) Robin Söderling / 3) Roger Federer
+spob-0411 [På gruset] Hur många gånger vann Rafael Nadal Franska öppna i herrsingel? | 0) 14 / 1) 16 / 2) 12 / 3) 10
+spob-0412 [Tennislegender] I vilken stad är tennisstjärnan Roger Federer född? | 0) Basel / 1) Zürich / 2) Genève / 3) Bern
+spob-0413 [På gräset] Vem blev 2013 den förste britten på 77 år att vinna herrsingeln i Wimbledon? | 0) Andy Murray / 1) Greg Rusedski / 2) Tim Henman / 3) Cameron Norrie
+spob-0414 [Tennislegender] Vilken brittisk tennisspelare från 1930-talet grundade ett klädmärke med sitt eget namn? | 0) Bunny Austin / 1) René Lacoste / 2) Henry Cotton / 3) Fred Perry
+spob-0415 [Vid nätet] Vilket år vann Sverige Davis Cup för första gången? | 0) 1985 / 1) 1984 / 2) 1987 / 3) 1975
+spob-0416 [Vid nätet] Vilka färger får officiella tennisbollar ha enligt Internationella tennisförbundet? | 0) Endast gula / 1) Gula eller orange / 2) Vita eller gula / 3) Endast vita
+spob-0417 [På gräset] Vilket annat spel än tennis finns med i namnet på klubben som arrangerar Wimbledon? | 0) Bowls / 1) Cricket / 2) Golf / 3) Krocket
+spob-0418 [I golfbagen] Hur många klubbor får en golfspelare som mest ha med sig under en tävling? | 0) 14 / 1) 18 / 2) 12 / 3) 10
+spob-0419 [Golftermer] Vilket golfuttryck betyder ett slag mer än hålets par? | 0) Bogey / 1) Eagle / 2) Kondor / 3) Birdie
+spob-0420 [Golftermer] Vad kallas det sällsynta resultatet fyra slag under par på ett golfhål? | 0) Eagle / 1) Fenix / 2) Kondor / 3) Albatross
+spob-0421 [Golfens historia] I vilket land förbjöds spelet gowf i lagar från 1400-talet? | 0) Skottland / 1) Nederländerna / 2) Irland / 3) England
+spob-0422 [Golfens historia] I vilket land grundades 1829 den första golfklubben utanför Storbritannien? | 0) Indien / 1) Australien / 2) Kanada / 3) USA
+spob-0423 [Golftermer] Vad kallas det högre gräset vid sidan av fairway på en golfbana? | 0) Green / 1) Bunker / 2) Ruff / 3) Tee
+spob-0424 [Golftermer] Vad kallas ett golfhål som viker av åt höger eller vänster? | 0) Slice / 1) Dogleg / 2) Draw / 3) Links
+spob-0425 [Golfens majors] Vad får segraren i golftävlingen The Masters bära sedan 1959? | 0) En röd kavaj / 1) En gul tröja / 2) En grön kavaj / 3) En blå blazer
+spob-0426 [Golfens majors] Vad heter pokalen som delas ut till segraren i The Open Championship? | 0) Green Jacket / 1) Ryder Cup / 2) Claret Jug / 3) Wanamaker Trophy
+spob-0427 [Golfens majors] Vilket år spelades golfens äldsta tävling The Open Championship för första gången? | 0) 1860 / 1) 1921 / 2) 1895 / 3) 1744
+spob-0428 [Golfens majors] Hur många majortävlingar vann Jack Nicklaus under sin karriär? | 0) 14 / 1) 15 / 2) 22 / 3) 18
+spob-0429 [Golfens majors] Vilken golfspelare skapade tävlingen The Masters tillsammans med Clifford Roberts? | 0) Walter Hagen / 1) Gene Sarazen / 2) Ben Hogan / 3) Bobby Jones
+spob-0430 [Golf] Vad heter damernas motsvarighet till golfens Ryder Cup? | 0) Solheim Cup / 1) Walker Cup / 2) Presidents Cup / 3) Seve Trophy
+spob-0431 [Golfens majors] Vilken majortävling vann Henrik Stenson 2016 som förste svenske man? | 0) US Open / 1) PGA Championship / 2) The Masters / 3) The Open Championship
+spob-0432 [Golf] Vem blev 1988 den första svenska golfaren att vinna en major? | 0) Annika Sörenstam / 1) Helen Alfredsson / 2) Liselotte Neumann / 3) Sophie Gustafson
+spob-0433 [Golf] På hur många slag gick Annika Sörenstam sin berömda rekordrunda 2001? | 0) 59 / 1) 61 / 2) 63 / 3) 62
+spob-0434 [Golf] Vad heter golfspelaren Tiger Woods egentligen i förnamn? | 0) Eldrick / 1) Elliott / 2) Earl / 3) Edward
+spob-0435 [I golfbagen] Vad kallas de små groparna på en golfbolls yta? | 0) Dimples / 1) Grooves / 2) Divots / 3) Pegs
+spob-0500 [Tour de France] På vilken gata i Paris avslutas Tour de France traditionellt sedan 1975? | 0) Avenue Foch / 1) Champs-Élysées / 2) Rue de Rivoli / 3) Boulevard Saint-Germain
+spob-0501 [Tröjornas färger] Vilken färg har poängtröjan i Tour de France? | 0) Vit / 1) Grön / 2) Röd / 3) Blå
+spob-0502 [Tröjornas färger] Vilken tröja bär ledaren i bergspristävlingen i Tour de France? | 0) Den vita / 1) Den blårandiga / 2) Den gröna / 3) Den rödprickiga
+spob-0503 [Tröjornas färger] Hur gammal får man högst vara för att kunna bära den vita ungdomströjan i Tour de France? | 0) Under 21 år / 1) Under 30 år / 2) Under 23 år / 3) Under 25 år
+spob-0504 [Tour de France] Vilken tidning startade Tour de France 1903 för att höja sin upplaga? | 0) L'Auto / 1) Le Petit Parisien / 2) Le Figaro / 3) Le Monde
+spob-0505 [Tour de France] Vilken spanjor blev den förste att vinna Tour de France fem gånger i rad, 1991–1995? | 0) Pedro Delgado / 1) Miguel Indurain / 2) Carlos Sastre / 3) Alberto Contador
+spob-0506 [Tour de France] Vilket land representerade Eddy Merckx, femfaldig segrare i Tour de France? | 0) Nederländerna / 1) Italien / 2) Frankrike / 3) Belgien
+spob-0507 [Tour de France] Vilken amerikansk cyklist fråntogs 2012 sina segrar i Tour de France på grund av dopning? | 0) Lance Armstrong / 1) Jan Ullrich / 2) Miguel Indurain / 3) Greg LeMond
+spob-0508 [Tröjornas färger] Varför är ledartröjan i Tour de France gul? | 0) Tidningen L'Auto trycktes på gult papper / 1) Den förste segraren valde färgen / 2) Gult är Paris stadsfärg / 3) Gult syntes bäst på svartvit film
+spob-0509 [Cykelklassiker] Vilket cykellopp kallas helvetet i norr på grund av sina gatstenssträckor? | 0) Paris–Roubaix / 1) Liège–Bastogne–Liège / 2) Milano–Sanremo / 3) Flandern runt
+spob-0510 [Cykelklassiker] Vilken färg har ledartröjan i Vuelta a España sedan 2010? | 0) Gul / 1) Blå / 2) Röd / 3) Rosa
+spob-0511 [På velodromen] Från vilket land kommer bancykelgrenen keirin? | 0) Nederländerna / 1) Frankrike / 2) Japan / 3) Italien
+spob-0512 [Tour de France] Med hur liten marginal vann Greg LeMond Tour de France 1989? | 0) 38 sekunder / 1) En minut och åtta sekunder / 2) Åtta sekunder / 3) Två sekunder
+spob-0513 [Cykelförbundet] I vilken stad bildades det internationella cykelförbundet UCI år 1900? | 0) Milano / 1) Bryssel / 2) Genève / 3) Paris
+spob-0514 [Giro d'Italia] Vilken italiensk cyklist har gett namn åt den högsta punkten i varje Giro d'Italia? | 0) Fausto Coppi / 1) Marco Pantani / 2) Felice Gimondi / 3) Gino Bartali
+spob-0515 [Cykling] Vid vilket OS blev BMX en olympisk gren? | 0) Peking 2008 / 1) Sydney 2000 / 2) Atlanta 1996 / 3) Aten 2004
+spob-0516 [Svensk cykling] Vilket stort etapplopp vann Gösta Fåglum Pettersson 1971? | 0) Giro d'Italia / 1) Vuelta a España / 2) Tour de Suisse / 3) Tour de France
+spob-0517 [Svensk cykling] I vilken gren blev Bröderna Fåglum världsmästare 1967, 1968 och 1969? | 0) Lagtempo / 1) Terrängcykling / 2) Linjelopp / 3) Lagförföljelse på bana
+spob-0600 [Formel 1] I vilket land kördes det allra första loppet i formel 1-VM 1950? | 0) Storbritannien / 1) Italien / 2) Frankrike / 3) Monaco
+spob-0601 [Formel 1] Vilken argentinare blev världsmästare i formel 1 fem gånger på 1950-talet? | 0) Alberto Ascari / 1) Juan Manuel Fangio / 2) Stirling Moss / 3) Nino Farina
+spob-0602 [Formel 1] I vilken stad körs stadsloppet Monacos Grand Prix? | 0) Menton / 1) Cannes / 2) Monte Carlo / 3) Nice
+spob-0603 [Racerbanor] Hur gick starten till i Le Mans 24-timmars fram till 1969? | 0) Flygande start bakom en pacebil / 1) Förarna sprang över banan till bilarna / 2) Bilarna startade en och en / 3) Bilarna stod i ett rutnät
+spob-0604 [Racerbanor] Vad dricker vinnaren av Indianapolis 500 traditionellt i vinnarcirkeln? | 0) Mjölk / 1) Öl / 2) Champagne / 3) Apelsinjuice
+spob-0605 [Racerförare] Vilken brittisk förare vann Indianapolis 500 1966, Le Mans 1972 och Monacos GP fem gånger? | 0) Jim Clark / 1) Stirling Moss / 2) Jackie Stewart / 3) Graham Hill
+spob-0606 [Flygande finnar] I vilket land är den finländske F1-världsmästaren Keke Rosberg född? | 0) Norge / 1) Tyskland / 2) Finland / 3) Sverige
+spob-0607 [Flygande finnar] Med vilket stall blev Mika Häkkinen världsmästare i formel 1 1998 och 1999? | 0) Benetton / 1) Williams / 2) McLaren / 3) Ferrari
+spob-0608 [Flygande finnar] Vilket smeknamn har den finländske racerföraren Kimi Räikkönen? | 0) The Rain Master / 1) The Baron / 2) The Professor / 3) The Iceman
+spob-0609 [Formel 1] Vilken fransk F1-förare kallades Professorn för sitt analytiska körsätt? | 0) Didier Pironi / 1) Jean Alesi / 2) Alain Prost / 3) René Arnoux
+spob-0610 [Formel 1] Vem slog Niki Lauda i den berömda kampen om F1-titeln 1976? | 0) Emerson Fittipaldi / 1) Mario Andretti / 2) James Hunt / 3) Jody Scheckter
+spob-0611 [Formel 1] Vilken skotsk trefaldig världsmästare i formel 1 drev hårt kravet på bättre säkerhet? | 0) Jim Clark / 1) Jackie Stewart / 2) Graham Hill / 3) David Coulthard
+spob-0612 [Rally] Till vilken stad flyttade Svenska rallyt sin bas 2022, efter över 50 år i Värmland? | 0) Sundsvall / 1) Luleå / 2) Östersund / 3) Umeå
+spob-0613 [Rally] Till vilken världsdel flyttades Dakarrallyt 2009? | 0) Asien / 1) Nordamerika / 2) Sydamerika / 3) Australien
+spob-0614 [Rally] I vilket land låg målstaden för det ursprungliga Paris–Dakar-rallyt? | 0) Senegal / 1) Mali / 2) Mauretanien / 3) Marocko
+spob-0615 [På två hjul] På vilken ö körs motorcykeltävlingen Tourist Trophy sedan 1907? | 0) Jersey / 1) Isle of Man / 2) Guernsey / 3) Isle of Wight
+spob-0616 [På två hjul] Vilken italiensk motorcykelförare kallas The Doctor? | 0) Marco Simoncelli / 1) Max Biaggi / 2) Valentino Rossi / 3) Giacomo Agostini
+spob-0617 [På två hjul] I vilken sport blev Tony Rickardsson sexfaldig individuell världsmästare? | 0) Speedway / 1) Roadracing / 2) Enduro / 3) Motocross
+spob-0618 [Racerförare] Vilken svensk vann racerklassikern Indianapolis 500 år 2022? | 0) Kenny Bräck / 1) Marcus Ericsson / 2) Felix Rosenqvist / 3) Stefan Johansson
+spob-0619 [Rally] Vem blev 1979 den förste officielle världsmästaren i rally? | 0) Hannu Mikkola / 1) Björn Waldegård / 2) Walter Röhrl / 3) Stig Blomqvist
+spob-0700 [I ringen] Vilken form har en boxningsring? | 0) Rund / 1) Kvadratisk / 2) Åttkantig / 3) Sexkantig
+spob-0701 [I ringen] Vilken tungviktsboxare kallades The Brown Bomber? | 0) Jack Johnson / 1) Joe Frazier / 2) Joe Louis / 3) Sonny Liston
+spob-0702 [I ringen] Vem besegrade Muhammad Ali 1978 men var sedan WBC-mästare i bara 31 dagar? | 0) Leon Spinks / 1) Larry Holmes / 2) Joe Frazier / 3) Ken Norton
+spob-0703 [I ringen] Med hur många raka segrar, utan en enda förlust, avslutade Rocky Marciano sin proffskarriär? | 0) 49 / 1) 45 / 2) 52 / 3) 39
+spob-0704 [I ringen] Vilken tjugoåring tog 1986 VM-titeln i tungvikt och slog Floyd Pattersons rekord som yngste mästare? | 0) Mike Tyson / 1) Riddick Bowe / 2) Lennox Lewis / 3) Evander Holyfield
+spob-0705 [I ringen] Vem mötte Muhammad Ali i matchen The Thrilla in Manila 1975? | 0) George Foreman / 1) Sonny Liston / 2) Joe Frazier / 3) Ken Norton
+spob-0706 [Sumo] Vad kallas den högsta rangen inom sumo? | 0) Komusubi / 1) Sekiwake / 2) Ozeki / 3) Yokozuna
+spob-0707 [Sumo] Vad heter ringen som sumobrottare tävlar i? | 0) Dohyo / 1) Basho / 2) Dojo / 3) Tatami
+spob-0708 [Kampsport] Från vilken ö kommer kampsporten karate ursprungligen? | 0) Hokkaido / 1) Okinawa / 2) Taiwan / 3) Kyushu
+spob-0710 [På mattan] I vilken brottningsstil får man inte ta grepp under motståndarens höft? | 0) Glima / 1) Grekisk-romersk stil / 2) Sumo / 3) Fristil
+spob-0711 [Kampsport] Vad kallas bambusvärdet som används i den japanska kampsporten kendo? | 0) Naginata / 1) Katana / 2) Wakizashi / 3) Shinai
+spob-0712 [Kampsport] I vilket land utvecklade afrikanska slavar kampkonsten capoeira? | 0) Brasilien / 1) Jamaica / 2) Kuba / 3) Haiti
+spob-0713 [Kampsport] Vilken familj grundade brasiliansk jiu-jitsu? | 0) Machado / 1) Gracie / 2) Nogueira / 3) Silva
+spob-0714 [På tatamin] Från vilket land kom Anton Geesink, som vann den öppna judoklassen vid OS i Tokyo 1964? | 0) Japan / 1) Sovjetunionen / 2) Frankrike / 3) Nederländerna
+spob-0715 [Kampsport] Vilken kampsport kallas en åttapunkters kampsport eftersom fötter, knän, händer och armbågar används? | 0) Muay thai / 1) Taekwondo / 2) Kickboxning / 3) Savate
+spob-0716 [En garde] Vad betyder namnet på fäktvapnet florett ursprungligen? | 0) Snabb stöt / 1) Lätt klinga / 2) Liten blomma / 3) Kort svärd
+spob-0800 [I simhallen] Vilket simsätt simmas först i en lagkapp medley? | 0) Frisim / 1) Bröstsim / 2) Fjärilsim / 3) Ryggsim
+spob-0801 [I simhallen] Vilket simsätt använder tävlingssimmare i praktiken i grenen frisim? | 0) Bröstsim / 1) Fjärilsim / 2) Ryggsim / 3) Crawl
+spob-0802 [I simhallen] För hur många 2,5 meter breda banor ska det finnas plats i en bassäng med olympiska mått? | 0) 12 / 1) 6 / 2) 8 / 3) 10
+spob-0803 [I bassängen] Hur många utespelare har ett vattenpololag i vattnet utöver målvakten? | 0) Fem / 1) Sex / 2) Sju / 3) Fyra
+spob-0804 [I bassängen] Vilka länder möttes i vattenpolomatchen Blodbadet i Melbourne vid OS 1956? | 0) Sovjetunionen och USA / 1) Jugoslavien och Italien / 2) Ungern och Sovjetunionen / 3) Ungern och Jugoslavien
+spob-0805 [På vattnet] Vilka två universitet tävlar mot varandra i roddtävlingen The Boat Race? | 0) Eton och Harrow / 1) Durham och York / 2) Oxford och Cambridge / 3) Harvard och Yale
+spob-0806 [På vattnet] Vad kallas den person i en roddbåt som styr men inte ror? | 0) Taktroddare / 1) Styrman / 2) Skeppare / 3) Lots
+spob-0807 [Segling] Vilken klubb behöll seglingens America's Cup utan avbrott från 1851 till 1983? | 0) New York Yacht Club / 1) San Diego Yacht Club / 2) Royal Perth Yacht Club / 3) Royal Yacht Squadron
+spob-0808 [På vattnet] Vad står bokstaven K för i kanotklasser som K1, K2 och K4? | 0) Kanadensare / 1) Kajak / 2) Kanot / 3) Kappsegling
+spob-0809 [Simlegender] Vilken filmroll gjorde den olympiske simmaren Johnny Weissmuller berömd? | 0) Flash Gordon / 1) Robin Hood / 2) Tarzan / 3) Zorro
+spob-0810 [Simlegender] Vem blev 1926 den första kvinnan att simma över Engelska kanalen? | 0) Florence Chadwick / 1) Esther Williams / 2) Gertrude Ederle / 3) Dawn Fraser
+spob-0811 [Triathlon] Hur lång är cykeldelen i en Ironman-triathlon? | 0) 250 km / 1) 180 km / 2) 40 km / 3) 90 km
+spob-0812 [Triathlon] Vilket år blev triathlon en gren vid olympiska spelen? | 0) 2008 / 1) 2000 / 2) 1988 / 3) 1996
+spob-0813 [I simhallen] Från hur hög höjd kan man som mest hoppa i simhoppsgrenen höga hopp? | 0) 27 meter / 1) 40 meter / 2) 10 meter / 3) 15 meter
+spob-0814 [Svensk simning] På vilken distans vann Sarah Sjöström OS-guld i Rio de Janeiro 2016? | 0) 200 meter frisim / 1) 50 meter frisim / 2) 100 meter frisim / 3) 100 meter fjärilsim
+spob-0815 [Svensk simning] På vilken distans vann Arne Borg OS-guld i Amsterdam 1928? | 0) 400 m frisim / 1) 200 m bröstsim / 2) 1 500 m frisim / 3) 100 m frisim
+spob-0816 [Svensk simning] Hur lång är huvudsträckan i Vansbrosimningen? | 0) 2 000 meter / 1) 5 000 meter / 2) 1 000 meter / 3) 3 000 meter
+spob-0817 [På vågen] Var har surfingen sitt ursprung? | 0) Kalifornien / 1) Hawaii / 2) Portugal / 3) Australien
+spob-0818 [I bassängen] Sedan vilket år är konstsim, eller artistisk simning, en olympisk gren? | 0) 1984 / 1) 1972 / 2) 1952 / 3) 2000
+spob-0900 [Gymnastik] Hur många redskap tävlar herrarna i inom artistisk gymnastik? | 0) Sex / 1) Åtta / 2) Fyra / 3) Fem
+spob-0901 [Gymnastik] Vilket av dessa redskap ingår i damernas artistiska gymnastik? | 0) Bygelhäst / 1) Räck / 2) Ringar / 3) Bom
+spob-0902 [Gymnastik] Hur bred är bommen i artistisk gymnastik? | 0) 20 cm / 1) 15 cm / 2) 5 cm / 3) 10 cm
+spob-0903 [Gymnastik] Vilken sovjetisk gymnast fick smeknamnet Sparven från Minsk vid OS 1972? | 0) Larisa Latynina / 1) Nadia Comăneci / 2) Olga Korbut / 3) Ljudmila Turisjtjeva
+spob-0904 [Gymnastik] Vilken amerikansk gymnast vann mångkampen vid OS i Rio de Janeiro 2016? | 0) Aly Raisman / 1) Simone Biles / 2) Shawn Johnson / 3) Gabby Douglas
+spob-0905 [Tunga lyft] Vilka två lyft tävlar man i inom olympisk tyngdlyftning sedan 1972? | 0) Ryck och stöt / 1) Bänkpress och marklyft / 2) Press och ryck / 3) Böj och marklyft
+spob-0906 [Hästsport] Vilka tre moment ingår i ridsportens fälttävlan? | 0) Dressyr, banhoppning och terrängritt / 1) Dressyr, voltige och körning / 2) Banhoppning, trav och galopp / 3) Terrängritt, distansritt och polo
+spob-0907 [Mångkamp] Vilken mångkamp, en idé av Pierre de Coubertin, infördes vid OS i Stockholm 1912? | 0) Modern femkamp / 1) Skidskytte / 2) Sjukamp / 3) Triathlon
+spob-0908 [Mångkamp] Vilka två moment kombineras i modern femkamps avslutande LaserRun? | 0) Ridning och skytte / 1) Terränglöpning och skytte / 2) Fäktning och löpning / 3) Simning och löpning
+spob-0911 [Vid darttavlan] Vad måste den sista pilen träffa för att avsluta ett leg i 501 i dart? | 0) En trippel / 1) En dubbel eller bullseye / 2) Trippel 20 / 3) Vilket fält som helst
+spob-0913 [Vid biljardbordet] Hur många poäng är den svarta bollen värd i snooker? | 0) 10 / 1) 6 / 2) 7 / 3) 5
+spob-0914 [Vid biljardbordet] Vem vann de första 15 världsmästerskapen i snooker, åren 1927–1946? | 0) Joe Davis / 1) John Pulman / 2) Steve Davis / 3) Ray Reardon
+spob-0915 [Pingis] Till hur många poäng spelas ett set i bordtennis sedan 2001? | 0) 21 / 1) 15 / 2) 25 / 3) 11
+spob-0916 [Pingis] Vilken diameter har en bordtennisboll? | 0) 30 mm / 1) 40 mm / 2) 50 mm / 3) 45 mm
+spob-0917 [Pingis] Varifrån kommer namnet ping-pong? | 0) Från ljudet bollen ger / 1) Från en kinesisk stad / 2) Från uppfinnarens namn / 3) Från ett engelskt barnspel
+spob-0918 [Pingis] Vilken svensk blev världsmästare i bordtennis i herrsingel 1991? | 0) Jörgen Persson / 1) Stellan Bengtsson / 2) Jan-Ove Waldner / 3) Mikael Appelgren
+spob-0919 [I skogen] Ur vad växte sporten orientering fram i Norden under 1800-talet? | 0) Skolgymnastik / 1) Jaktträning / 2) Lantmäteri / 3) Militärövningar
+spob-0920 [I skogen] Vilka färger har skärmarna som markerar kontrollerna i orientering? | 0) Blå och vit / 1) Orange och vit / 2) Gul och svart / 3) Röd och vit
+spob-0921 [I skogen] Vad kallades orienteringstävlingen O-Ringen tidigare? | 0) Tiomila / 1) 5-dagars / 2) Smålandskavlen / 3) Jukola
+spob-0922 [På väggen] Vilka tre grenar tävlade man i inom sportklättring vid OS i Tokyo? | 0) Speed, lead och boulder / 1) Lead, topprep och isklättring / 2) Boulder, big wall och topprep / 3) Speed, alpint och boulder
+spob-0923 [På väggen] Vad kallas den tjocka madrassen som skyddar vid fall i bouldering? | 0) Drop mat / 1) Crash pad / 2) Belay pad / 3) Boulder bag
+spob-0924 [På brädan] Vilken skateboardåkare blev först i världen med en 900-gradersrotation i en tävling? | 0) Bob Burnquist / 1) Shaun White / 2) Tony Hawk / 3) Rodney Mullen
+spob-0925 [På travbanan] På vilken bana rids galoppklassikern Kentucky Derby? | 0) Belmont Park / 1) Churchill Downs / 2) Saratoga / 3) Pimlico
+spob-0926 [På travbanan] På vilken bana nära Liverpool rids hinderlöpet Grand National? | 0) Cheltenham / 1) Ascot / 2) Aintree / 3) Epsom
+spob-0927 [På travbanan] På vilken travbana avgörs Elitloppet? | 0) Romme / 1) Solvalla / 2) Åby / 3) Jägersro
+spob-1000 [OS-städer] I vilken stad hölls olympiska sommarspelen 2000? | 0) Brisbane / 1) Sydney / 2) Auckland / 3) Melbourne
+spob-1001 [OS-städer] I vilken stad hölls olympiska sommarspelen 1992? | 0) Sevilla / 1) Barcelona / 2) Madrid / 3) Valencia
+spob-1002 [Vinter-OS] I vilket land hölls olympiska vinterspelen 2018? | 0) Kina / 1) Ryssland / 2) Sydkorea / 3) Japan
+spob-1003 [Vinter-OS] I vilken kanadensisk stad hölls olympiska vinterspelen 2010? | 0) Calgary / 1) Toronto / 2) Vancouver / 3) Montréal
+spob-1004 [Vinter-OS] Vilken rysk stad var värd för olympiska vinterspelen 2014? | 0) Kazan / 1) Sotji / 2) Sankt Petersburg / 3) Moskva
+spob-1005 [Elden tänds] Vilken boxare tände den olympiska elden vid OS i Atlanta 1996? | 0) Evander Holyfield / 1) George Foreman / 2) Muhammad Ali / 3) Joe Frazier
+spob-1006 [OS-städer] I vilken stad hölls olympiska sommarspelen 2024? | 0) Rom / 1) Paris / 2) Los Angeles / 3) Madrid
+spob-1007 [Vinter-OS] Vilken stad var värd för olympiska vinterspelen 2006? | 0) Bormio / 1) Milano / 2) Turin / 3) Cortina d'Ampezzo
+spob-1008 [OS i Asien] Vilken stad var värd för olympiska sommarspelen 1988? | 0) Bangkok / 1) Seoul / 2) Tokyo / 3) Peking
+spob-1009 [Olympiska symboler] Vilken färg har bakgrunden på den olympiska flaggan? | 0) Svart / 1) Vit / 2) Blå / 3) Guld
+spob-1010 [På golfbanan] Hur många hål har en golfbana av full storlek? | 0) 9 / 1) 12 / 2) 18 / 3) 24
+spob-1011 [I golfbagen] Vilken golfklubba används för att slå bollen i hål på greenen? | 0) Wedge / 1) Putter / 2) Järn 7 / 3) Driver
+spob-1012 [På cykeln] Hur länge pågår cykelns stora etapplopp, som Tour de France? | 0) Ungefär tre veckor / 1) En vecka / 2) En månad / 3) Två veckor
+spob-1013 [På startlinjen] Vad kallas den främsta startpositionen i ett race? | 0) Grid lead / 1) Pit lane / 2) Pole position / 3) Chicane
+spob-1014 [På tatamin] Vilken färg har bältet hos en judoka med första till femte dan? | 0) Rött / 1) Brunt / 2) Blått / 3) Svart
+spob-1015 [En garde] I vilken sport används vapnet florett? | 0) Fäktning / 1) Kendo / 2) Sportskytte / 3) Bågskytte
+spob-1016 [På travbanan] I vilken hästsport kör kusken en tvåhjulig vagn som kallas sulky? | 0) Trav / 1) Dressyr / 2) Galopp / 3) Hästpolo
+spob-1017 [I bowlinghallen] Vad kallas det i bowling när alla käglor fälls först med det andra klotet? | 0) Turkey / 1) Strike / 2) Split / 3) Spärr
+spob-1018 [I bowlinghallen] Hur många poäng ger en perfekt serie i bowling, med tolv raka strikar? | 0) 250 / 1) 360 / 2) 200 / 3) 300
+spob-1019 [Löparbanan] Hur långt är ett halvmaraton? | 0) Cirka 25 km / 1) Cirka 10 km / 2) Cirka 21 km / 3) Cirka 15 km
+spob-1020 [Skidskytte] Vilka två sporter kombineras i skidskytte? | 0) Backhoppning och skytte / 1) Alpint och skytte / 2) Längdskidåkning och skytte / 3) Skidorientering och skytte
+spob-1022 [Alpina legender] I vilket land ligger Kitzbühel, känt för störtloppet Hahnenkamm? | 0) Tyskland / 1) Österrike / 2) Italien / 3) Schweiz
+spob-1023 [Alpina legender] Vilken av de klassiska alpina grenarna har högst fart? | 0) Störtlopp / 1) Super-G / 2) Slalom / 3) Storslalom
+spob-1024 [Boule] Vad kallas den lilla träkulan som man kastar mot i boule? | 0) Pricken / 1) Lillen / 2) Bollen / 3) Knoppen
+spob-1025 [Hoppgrenar] Efter hur många misslyckade försök i följd blir man utslagen i höjdhopp? | 0) Fyra / 1) Tre / 2) Fem / 3) Två
+spob-1026 [På gräset] Under vilka månader spelas Wimbledonmästerskapen? | 0) Augusti och september / 1) Maj och juni / 2) April och maj / 3) Juni och juli
+spob-1027 [Tennislegender] På vilken ö är tennisspelaren Rafael Nadal född? | 0) Teneriffa / 1) Ibiza / 2) Gran Canaria / 3) Mallorca
+spob-1028 [Tennis] Vilket land representerar tennisspelaren Novak Đoković? | 0) Serbien / 1) Montenegro / 2) Bosnien och Hercegovina / 3) Kroatien
+spob-1029 [Curling] Hur många spelare består ett curlinglag normalt av? | 0) Fem / 1) Fyra / 2) Sex / 3) Tre
+spob-1030 [Längdskidor] Vilken svensk längdskidåkare vann OS-guld på 10 km fristil i Vancouver 2010? | 0) Anna Haag / 1) Frida Karlsson / 2) Stina Nilsson / 3) Charlotte Kalla
+spob-1031 [Skidskytte] I vilken sport vann Magdalena Forsberg världscupen sex år i rad, 1997–2002? | 0) Skidskytte / 1) Längdskidåkning / 2) Skicross / 3) Alpin skidåkning
+spob-1032 [Alpina legender] Vilken svensk vann OS-guld i slalom 2018? | 0) Maria Pietilä Holmner / 1) Frida Hansdotter / 2) Sara Hector / 3) Anja Pärson
+spob-1033 [På skridsko] Hur många OS-guld vann skridskoåkaren Tomas Gustafson? | 0) Fyra / 1) Två / 2) Tre / 3) Ett
+spob-1034 [Tennis] Vem blev 2010 den första danska att toppa världsrankingen i tennis? | 0) Eva Dyrberg / 1) Clara Tauson / 2) Tine Scheuer-Larsen / 3) Caroline Wozniacki
+spob-1100 [Grand Slam] I vilken stad spelas Grand Slam-turneringen US Open i tennis? | 0) Chicago / 1) Los Angeles / 2) Miami / 3) New York
+spob-1101 [Racerbanor] Vilken tid på dagen går starten i Le Mans 24-timmars traditionellt? | 0) Klockan 18.00 / 1) Klockan 14.00 / 2) Klockan 12.00 / 3) Klockan 16.00
+spob-1102 [Tunga lyft] Vilket tyngdlyft görs i ett enda moment från golvet till sträckta armar? | 0) Ryck / 1) Marklyft / 2) Press / 3) Stöt
+spob-1103 [I golfbagen] Vilken typ av golfklubbor används för de längsta slagen? | 0) Wedgar / 1) Träklubbor / 2) Järnklubbor / 3) Puttrar
+spob-1104 [I backen] Vad kallas den gren som utvecklats ur backhoppningen och avgörs i extra stora backar? | 0) Big air / 1) Slopestyle / 2) Skidflygning / 3) Aerials
+spob-1105 [Friidrott] I vilken löpgren springer man över hinder och en vattengrav? | 0) Häcklöpning / 1) Hinderlöpning / 2) Stafettlöpning / 3) Terränglöpning
+spob-1106 [OS-städer] I vilken kanadensisk stad hölls olympiska sommarspelen 1976? | 0) Vancouver / 1) Montréal / 2) Toronto / 3) Calgary
+spob-1107 [Vinter-OS] I vilken fransk ort hölls olympiska vinterspelen 1992? | 0) Chamonix / 1) Albertville / 2) Val d'Isère / 3) Grenoble

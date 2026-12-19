@@ -9,7 +9,6 @@ import {
   isRunFinished,
   mustGet,
   newPoolRun,
-  poolCatalog,
   revealPoolQuestion,
   type AnswerRequest,
   type AnswerResult,
@@ -20,11 +19,10 @@ import {
   type QuestionView,
 } from "@klokduell/shared";
 import { bankSv } from "@klokduell/shared/bank";
+import { catalog } from "./catalog";
 import { userStub, type Env } from "./env";
 import { peekStats, recordAnswer } from "./record";
 import { attempt, type Result } from "./result";
-
-const catalog = poolCatalog(bankSv);
 
 /**
  * One per pool set: every player's run plus the finished results the ranking is

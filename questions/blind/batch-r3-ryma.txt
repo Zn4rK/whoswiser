@@ -1,0 +1,252 @@
+ryma-0001 [Solen] Ungefär hur gammal är solen? | 0) 460 miljoner år / 1) 4,6 miljarder år / 2) 13,8 miljarder år / 3) 46 miljarder år
+ryma-0002 [Solen] Ungefär hur många gånger större än jordens är solens diameter? | 0) 1 090 gånger / 1) 19 gånger / 2) 109 gånger / 3) 10 900 gånger
+ryma-0003 [Solens inre] Vilket grundämne är bränslet i solens kärnfusion? | 0) Syre / 1) Järn / 2) Kol / 3) Väte
+ryma-0004 [Solens inre] Ungefär hur varmt beräknas det vara i solens centrum? | 0) 15 miljoner °C / 1) 15 miljarder °C / 2) 150 000 °C / 3) 15 000 °C
+ryma-0005 [Vår stjärna] Vad kallas strömmen av laddade partiklar som solen ständigt skickar ut genom solsystemet? | 0) Kosmisk strålning / 1) Solstormen / 2) Zodiakalljuset / 3) Solvinden
+ryma-0006 [Vår stjärna] Vad kallas det område kring solen som domineras av solvinden? | 0) Magnetosfären / 1) Fotosfären / 2) Heliosfären / 3) Kromosfären
+ryma-0007 [Solens framtid] Vad kommer solen till slut att sjunka ihop till när bränslet tar slut? | 0) En neutronstjärna / 1) Ett svart hål / 2) En blå jätte / 3) En vit dvärg
+ryma-0008 [Solens framtid] Vad blir solen när den börjar förbränna helium och sväller upp? | 0) En supernova / 1) En brun dvärg / 2) En röd jätte / 3) En vit dvärg
+ryma-0009 [Solens lager] Vad kallas solens yttersta atmosfär, som syns bäst vid en total solförmörkelse? | 0) Koronan / 1) Fotosfären / 2) Konvektionszonen / 3) Kromosfären
+ryma-0010 [Solens lager] Vilken svensk fysiker visade 1941 att solens korona är över en miljon grader varm? | 0) Bengt Edlén / 1) Anders Ångström / 2) Manne Siegbahn / 3) Hannes Alfvén
+ryma-0011 [Solens lager] Vad kallas solens synliga yta, där gasen slutar vara genomskinlig? | 0) Stratosfären / 1) Heliopausen / 2) Koronan / 3) Fotosfären
+ryma-0012 [Solfläckar] Ungefär hur lång är solfläckscykeln i genomsnitt? | 0) 76 år / 1) 3 år / 2) 11 år / 3) 22 månader
+ryma-0013 [Solfläckar] Varför ser solfläckar mörka ut? | 0) De består av kallt stoft / 1) De är hål rakt in till solens kärna / 2) De är svalare än omgivande solyta / 3) De är skuggor av planeter
+ryma-0014 [Solfläckar] Vad kallas perioden 1645–1715 då nästan inga solfläckar syntes? | 0) Daltonminimum / 1) Maunderminimum / 2) Spörerminimum / 3) Lilla istiden
+ryma-0015 [Avstånd i rymden] Vad kallas längdmåttet som motsvarar medelavståndet mellan jorden och solen? | 0) Parsek / 1) Ljusår / 2) Solradie / 3) Astronomisk enhet
+ryma-0016 [Avstånd i rymden] Ungefär hur lång är en astronomisk enhet? | 0) 150 miljoner km / 1) 15 miljoner km / 2) 1,5 miljarder km / 3) 384 000 km
+ryma-0017 [Solen] Ungefär hur lång tid tar det för solen att gå ett varv runt Vintergatans centrum? | 0) 240 miljoner år / 1) 2,4 miljoner år / 2) 24 000 år / 3) 24 miljarder år
+ryma-0018 [Solens inre] Ungefär hur stor andel av solens massa består av väte? | 0) Ungefär tre fjärdedelar / 1) Nästan allt, 99 procent / 2) Ungefär en tiondel / 3) Ungefär hälften
+ryma-0019 [Planeterna] Vilken är solsystemets minsta planet? | 0) Mars / 1) Jorden / 2) Venus / 3) Merkurius
+ryma-0020 [Merkurius] Vad heter den största kända nedslagskratern på Merkurius? | 0) Valhalla / 1) Mare Imbrium / 2) Hellasbassängen / 3) Calorisbassängen
+ryma-0021 [Innerst inne] Vilken teori förklarade till slut den gåtfulla förskjutningen av Merkurius bana? | 0) Allmänna relativitetsteorin / 1) Newtons gravitationslag / 2) Kvantmekaniken / 3) Kontinentaldriften
+ryma-0022 [Merkurius] Ungefär hur många jorddygn varar ett soldygn på Merkurius? | 0) 365 / 1) 176 / 2) 24 / 3) 59
+ryma-0023 [Planetrekord] Vilken planet är den enda vars dygn är längre än dess år? | 0) Venus / 1) Mars / 2) Neptunus / 3) Merkurius
+ryma-0024 [Himlakroppar] Vilken planet kallas både morgonstjärnan och aftonstjärnan? | 0) Jupiter / 1) Venus / 2) Mars / 3) Merkurius
+ryma-0025 [Venus] Vilken gas utgör huvuddelen av Venus atmosfär? | 0) Svaveldioxid / 1) Kväve / 2) Metan / 3) Koldioxid
+ryma-0026 [Morgonstjärnan] Ungefär hur många gånger högre än på jorden är lufttrycket vid Venus yta? | 0) 900 gånger / 1) 90 gånger / 2) 2 gånger / 3) 9 gånger
+ryma-0027 [Solsystemet] Vilka två planeter saknar helt månar? | 0) Mars och Venus / 1) Merkurius och Venus / 2) Venus och Uranus / 3) Merkurius och Mars
+ryma-0028 [Venus] Vilket år inträffar nästa venuspassage, då Venus syns passera framför solskivan? | 0) 2250 / 1) 2030 / 2) 2061 / 3) 2117
+ryma-0029 [Morgonstjärnan] Efter vilken sorts gudinna är planeten Venus uppkallad? | 0) Kärleksgudinna / 1) Jaktgudinna / 2) Visdomsgudinna / 3) Härdens gudinna
+ryma-0030 [Vår planet] Ungefär hur många grader lutar jordens rotationsaxel? | 0) 23,4 grader / 1) 66,6 grader / 2) 45 grader / 3) 8 grader
+ryma-0031 [Jordklotet] Vad är huvudorsaken till att vi har årstider på jorden? | 0) Jordaxelns lutning / 1) Solfläckscykeln / 2) Månens dragningskraft / 3) Avståndet till solen varierar
+ryma-0032 [Planetrekord] Vilken av stenplaneterna har störst densitet? | 0) Venus / 1) Jorden / 2) Merkurius / 3) Mars
+ryma-0033 [Månen] Ungefär hur långt är det i genomsnitt mellan jorden och månen? | 0) 150 miljoner km / 1) 384 000 km / 2) 38 400 km / 3) 3,8 miljoner km
+ryma-0034 [Vår måne] Vad kallas det att månen alltid vänder samma sida mot jorden? | 0) Precession / 1) Nutation / 2) Bunden rotation / 3) Retrograd rotation
+ryma-0035 [Jordens följeslagare] Vad kallas den himlakropp av Mars storlek som tros ha kolliderat med jorden och gett upphov till månen? | 0) Theia / 1) Vulcanus / 2) Nemesis / 3) Phaethon
+ryma-0036 [Månen] Ungefär hur lång tid går det från en fullmåne till nästa? | 0) 24,8 dygn / 1) 27,3 dygn / 2) 29,5 dygn / 3) 31 dygn
+ryma-0037 [Vår måne] Vad består månhaven, de mörka fläckarna på månen, egentligen av? | 0) Skuggor från höga berg / 1) Fruset vatten / 2) Fint damm från kometer / 3) Stelnad lava
+ryma-0038 [Jordens följeslagare] Ungefär hur stor är månens diameter jämfört med jordens? | 0) Hälften / 1) Tre fjärdedelar / 2) En fjärdedel / 3) En tiondel
+ryma-0039 [Månen] Vad heter månens största nedslagskrater, som också är den största kända i solsystemet? | 0) Copernicus / 1) Mare Imbrium / 2) Tycho / 3) Sydpolen–Aitken-bassängen
+ryma-0040 [Vår måne] Solen är ungefär 400 gånger större än månen. Ungefär hur många gånger längre bort ligger den? | 0) 40 gånger / 1) 40 000 gånger / 2) 400 gånger / 3) 4 000 gånger
+ryma-0041 [Månlandskap] I vilket månhav landade Apollo 11, den första bemannade månlandningen? | 0) Stillhetens hav / 1) Stormarnas ocean / 2) Klarhetens hav / 3) Regnets hav
+ryma-0042 [Jordens följeslagare] Vilken plats har jordens måne bland solsystemets största månar? | 0) Femte största / 1) Största / 2) Tredje största / 3) Tionde största
+ryma-0043 [Månen] Vad kallas en andra fullmåne inom samma kalendermånad? | 0) Supermåne / 1) Skördemåne / 2) Blå måne / 3) Blodmåne
+ryma-0044 [Vår måne] Vilken yrkesgrupp tillhörde Richard Nolle, som 1979 myntade ordet supermåne? | 0) Meteorolog / 1) Journalist / 2) Astrolog / 3) Astronaut
+ryma-0045 [Månens faser] Efter hur många år återkommer månens faser på samma datum enligt Metons cykel? | 0) 12 år / 1) 19 år / 2) 33 år / 3) 7 år
+ryma-0046 [Jordens följeslagare] Vad heter månen på latin? | 0) Selene / 1) Terra / 2) Sol / 3) Luna
+ryma-0047 [Gudar i rymden] Vilken planet är uppkallad efter romarnas krigsgud? | 0) Jupiter / 1) Saturnus / 2) Mars / 3) Merkurius
+ryma-0048 [I tur och ordning] Vilken planet är den fjärde i ordningen från solen? | 0) Venus / 1) Jorden / 2) Mars / 3) Jupiter
+ryma-0049 [Ute på Mars] Ungefär hur många jorddygn tar ett år på Mars? | 0) 225 / 1) 687 / 2) 4 333 / 3) 365
+ryma-0050 [Marsresan] Ungefär hur långt är ett dygn på Mars? | 0) 18 timmar / 1) 24 timmar och 40 minuter / 2) 10 timmar / 3) 36 timmar
+ryma-0051 [Röda planeten] Vad kallas ett marsdygn, alltså ett dygn på Mars? | 0) Ares / 1) Lunation / 2) Siderisk dag / 3) Sol
+ryma-0052 [Ute på Mars] Vad heter det enorma kanjonsystemet på Mars, över 4 000 km långt? | 0) Hellas Planitia / 1) Valles Marineris / 2) Olympus Mons / 3) Tharsis Montes
+ryma-0053 [Marsresan] Vad heter det stora nedslagsbäckenet på Mars, ett av solsystemets största kratrar? | 0) Valles Marineris / 1) Caloris / 2) Utopia Planitia / 3) Hellas Planitia
+ryma-0054 [Röda planeten] Ungefär hur stor är Mars diameter jämfört med jordens? | 0) Ungefär en tiondel / 1) Ungefär dubbelt så stor / 2) Ungefär hälften / 3) Ungefär lika stor
+ryma-0055 [Ute på Mars] Vilken planet har nästan exakt samma ytgravitation som Mars? | 0) Venus / 1) Merkurius / 2) Uranus / 3) Jorden
+ryma-0056 [Marsresan] Vilken italiensk astronom kartlade Mars 1877 och gav upphov till myten om kanaler på planeten? | 0) Giovanni Schiaparelli / 1) Angelo Secchi / 2) Galileo Galilei / 3) Giovanni Cassini
+ryma-0057 [Röda planeten] Vilken av Mars månar kretsar närmare sin planet än någon annan måne i solsystemet? | 0) Deimos / 1) Io / 2) Charon / 3) Phobos
+ryma-0058 [Ute på Mars] Vad tros hända med Mars måne Phobos om några tiotals miljoner år? | 0) Den smälter av solvinden / 1) Den slungas ut ur solsystemet / 2) Den bryts upp till en ring / 3) Den fångas in av Jupiter
+ryma-0059 [Marsresan] I vilken satir förutsades redan 1726 att Mars har två månar? | 0) Robinson Crusoe / 1) Candide / 2) Utopia / 3) Gullivers resor
+ryma-0060 [Röda planeten] Efter vem i grekisk mytologi är Mars månar Phobos och Deimos uppkallade? | 0) Hades hundar / 1) Poseidons hästar / 2) Zeus döttrar / 3) Krigsguden Ares söner
+ryma-0061 [Gudar i rymden] Vilken planet är uppkallad efter den högste guden i romersk mytologi? | 0) Jupiter / 1) Saturnus / 2) Mars / 3) Uranus
+ryma-0062 [Planetrekord] Vilken planet har det kortaste dygnet i solsystemet? | 0) Merkurius / 1) Neptunus / 2) Jorden / 3) Jupiter
+ryma-0063 [Jätteplaneten] Ungefär hur långt är ett dygn på Jupiter? | 0) 24 timmar / 1) 12 år / 2) 3 dygn / 3) 10 timmar
+ryma-0064 [Kung Jupiter] Hur stor är Jupiters massa jämfört med alla andra planeter tillsammans? | 0) Ungefär hälften så stor / 1) Ungefär lika stor / 2) Ungefär 100 gånger så stor / 3) Ungefär 2,5 gånger så stor
+ryma-0065 [Jätteplaneten] Vilka två ämnen består Jupiter huvudsakligen av? | 0) Metan och ammoniak / 1) Väte och helium / 2) Kol och järn / 3) Syre och kväve
+ryma-0066 [Kung Jupiter] Vilken komet slog ned på Jupiter i flera delar i juli 1994? | 0) Halleys komet / 1) Hyakutake / 2) Shoemaker–Levy 9 / 3) Hale–Bopp
+ryma-0067 [Jätteplaneten] Vad var ovanligt med kometen Shoemaker–Levy 9 innan den kraschade? | 0) Den saknade svans / 1) Den lyste starkare än Venus / 2) Den kretsade runt Jupiter i stället för solen / 3) Den var gjord av järn
+ryma-0068 [Planetringar] Vilka planeter har ringar? | 0) Saturnus och Uranus / 1) Jupiter, Saturnus, Uranus och Neptunus / 2) Alla planeter utom Merkurius / 3) Bara Saturnus
+ryma-0069 [Jupiters månar] Vilken av Jupiters månar tros dölja ett hav av flytande vatten under sitt istäcke? | 0) Io / 1) Himalia / 2) Europa / 3) Amalthea
+ryma-0070 [Kring Jupiter] Vilken av Jupiters månar har den äldsta och mest kraterfyllda ytan man känner till i solsystemet? | 0) Io / 1) Ganymedes / 2) Europa / 3) Callisto
+ryma-0071 [Stora månar] Vilken planet är mindre än både Jupiters måne Ganymedes och Saturnus måne Titan? | 0) Jorden / 1) Venus / 2) Merkurius / 3) Mars
+ryma-0072 [Jupiters månar] Vad kallade Galileo de fyra månar han upptäckte 1610, för att hedra sin beskyddare? | 0) De mediceiska stjärnorna / 1) De florentinska ljusen / 2) De påvliga stjärnorna / 3) Kungens fyra lyktor
+ryma-0073 [Kring Jupiter] Vad skapar vulkanismen på solsystemets mest geologiskt aktiva måne? | 0) Tidvattenkrafter från Jupiter och grannmånarna / 1) Solvindens uppvärmning / 2) Nedslag av kometer / 3) Radioaktivt uran i kärnan
+ryma-0074 [Ringplaneten] Vad består Saturnus ringar till allra största delen av? | 0) Is / 1) Järn / 2) Gas / 3) Sand
+ryma-0075 [Saturnus] Ungefär hur tjocka är Saturnus ringar? | 0) Mellan 5 och 30 meter / 1) Omkring 100 kilometer / 2) Omkring 1 kilometer / 3) Omkring 10 000 kilometer
+ryma-0076 [Ringplaneten] Vad heter det stora mellanrummet mellan Saturnus A-ring och B-ring? | 0) Roches gräns / 1) Keplers lucka / 2) Cassinis delning / 3) Huygens klyfta
+ryma-0077 [Saturnus] Vem föreslog 1655 att Saturnus omges av en ring? | 0) Isaac Newton / 1) Tycho Brahe / 2) Christiaan Huygens / 3) Galileo Galilei
+ryma-0078 [Ringplaneten] Hur såg Saturnus ut för Galileo när han 1610 betraktade planeten i sitt teleskop? | 0) Som en komet med svans / 1) Som en dubbelstjärna / 2) Som en ring utan planet / 3) Som tre planeter i en klump
+ryma-0079 [I tur och ordning] Vilken planet är den sjätte i ordningen från solen? | 0) Jupiter / 1) Neptunus / 2) Saturnus / 3) Uranus
+ryma-0080 [Saturnus månar] Vilken är den enda månen i solsystemet med en tät atmosfär? | 0) Triton / 1) Titan / 2) Europa / 3) Ganymedes
+ryma-0081 [Kring Saturnus] Vilken gas utgör nästan hela atmosfären på månen Titan? | 0) Väte / 1) Kväve / 2) Koldioxid / 3) Metan
+ryma-0082 [Saturnus månar] Vem upptäckte Saturnus måne Titan år 1655? | 0) Christiaan Huygens / 1) William Herschel / 2) Giovanni Cassini / 3) Johannes Kepler
+ryma-0083 [Kring Saturnus] Vad har man hittat på ytan av månen Titan? | 0) Aktiva lavasjöar / 1) Sjöar av flytande kolväten / 2) Glaciärer av järn / 3) Hav av flytande vatten
+ryma-0084 [Saturnus månar] Vilken av Saturnus månar sprutar ut is och vattenånga ur gejsrar vid sin sydpol? | 0) Titan / 1) Rhea / 2) Enceladus / 3) Mimas
+ryma-0085 [Kring Saturnus] Vad heter den jättelika kratern som täcker en tredjedel av Saturnus måne Mimas diameter? | 0) Herschel / 1) Stickney / 2) Caloris / 3) Valhalla
+ryma-0086 [Saturnus månar] Vilken av Saturnus månar har en halva som är skinande vit och en som är svart som asfalt? | 0) Dione / 1) Enceladus / 2) Iapetus / 3) Titan
+ryma-0087 [Kring Saturnus] Vilken är solsystemets största måne som inte är formad som ett klot? | 0) Phobos / 1) Pan / 2) Hyperion / 3) Phoebe
+ryma-0088 [Isjättar] Ungefär hur lång tid tar det för Uranus att gå ett varv runt solen? | 0) 12 år / 1) 84 år / 2) 29 år / 3) 248 år
+ryma-0089 [Uranus] Vilket ämne i atmosfären ger Uranus dess grönblå färg? | 0) Metan / 1) Syre / 2) Klor / 3) Koppar
+ryma-0090 [Planetkunskap] Vad har Uranus och Neptunus börjat kallas för att skilja dem från Jupiter och Saturnus? | 0) Bruna dvärgar / 1) Stenjättar / 2) Superjordar / 3) Isjättar
+ryma-0091 [Uranus] Efter vilka författares rollfigurer har Uranus månar fått sina namn? | 0) Homeros och Vergilius / 1) Goethe och Schiller / 2) Dante och Petrarca / 3) Shakespeare och Pope
+ryma-0092 [Isjättar] Vad ville upptäckaren av Uranus att planeten skulle heta? | 0) Minerva / 1) Caelus / 2) Britannia / 3) Georgium Sidus
+ryma-0093 [Uranus] Vilken svensk astronom hjälpte 1781 till att visa att den nyupptäckta Uranus var en planet och inte en komet? | 0) Samuel Klingenstierna / 1) Eric Prosperin / 2) Anders Celsius / 3) Pehr Wargentin
+ryma-0094 [I tur och ordning] Vilken planet är den sjunde i ordningen från solen? | 0) Saturnus / 1) Jupiter / 2) Neptunus / 3) Uranus
+ryma-0095 [Uranus] Vilken rymdsond tog 1986 de första närbilderna av Uranus och dess ringar? | 0) Cassini / 1) Voyager 2 / 2) Pioneer 11 / 3) Galileo
+ryma-0096 [Gudar i rymden] Vilken planet är uppkallad efter romarnas havsgud? | 0) Saturnus / 1) Uranus / 2) Merkurius / 3) Neptunus
+ryma-0097 [Planetrekord] Vilken planet ligger längst bort från solen? | 0) Saturnus / 1) Pluto / 2) Uranus / 3) Neptunus
+ryma-0098 [Planetrekord] Vilken planet har solsystemets starkaste vindar? | 0) Venus / 1) Saturnus / 2) Neptunus / 3) Jupiter
+ryma-0099 [Himlakroppar] På vilken planet fanns den stora mörka fläcken som Voyager 2 fotograferade 1989? | 0) Neptunus / 1) Uranus / 2) Saturnus / 3) Jupiter
+ryma-0100 [Längst ut] Mellan vilka år låg Pluto närmare solen än Neptunus? | 0) 1979–1999 / 1) 1930–1950 / 2) 2006–2026 / 3) 1846–1866
+ryma-0101 [Planetjakt] Vilken fransk matematiker räknade på 1840-talet ut var en okänd planet bortom Uranus borde finnas? | 0) Pierre-Simon Laplace / 1) Charles Messier / 2) Joseph-Louis Lagrange / 3) Urbain Le Verrier
+ryma-0102 [Planetjakt] Vilken tysk astronom hittade 1846 en ny planet på den plats som räknats fram i förväg? | 0) Heinrich Olbers / 1) Johann Bode / 2) Friedrich Bessel / 3) Johann Gottfried Galle
+ryma-0103 [Neptunus månar] Vad är unikt med månen Tritons omloppsbana bland solsystemets stora månar? | 0) Den går åt motsatt håll mot planetens rotation / 1) Den går över planetens poler / 2) Den är längst av alla / 3) Den är helt cirkelrund
+ryma-0104 [Neptunus månar] Varifrån tros månen Triton ursprungligen komma? | 0) Oorts moln / 1) Jupiters månsystem / 2) Asteroidbältet / 3) Kuiperbältet
+ryma-0105 [Dvärgplaneter] Vem föreslog namnet Pluto år 1930? | 0) Percival Lowells änka / 1) Walt Disney / 2) Observatoriets direktör / 3) En elvaårig skolflicka i Oxford
+ryma-0106 [Små världar] Efter vilken sorts gud är Pluto uppkallad? | 0) Havets gud / 1) Krigets gud / 2) Himlens gud / 3) Underjordens gud
+ryma-0107 [Dvärgar i rymden] Vad kallade Percival Lowell den okända planet han letade efter bortom Neptunus? | 0) Vulcanus / 1) Planet Nio / 2) Planet X / 3) Nemesis
+ryma-0108 [Dvärgplaneter] Vad består Plutos yta till största delen av? | 0) Torrt stoft / 1) Kväveis / 2) Järn / 3) Vattenis
+ryma-0109 [Små världar] Vilket år upptäcktes Plutos största måne? | 0) 2015 / 1) 1930 / 2) 1978 / 3) 1958
+ryma-0110 [Dvärgar i rymden] Vilket krav för att räknas som planet uppfyller inte en dvärgplanet? | 0) Den är inte rund / 1) Den saknar atmosfär / 2) Den kretsar inte runt solen / 3) Den har inte rensat sin omloppsbana
+ryma-0111 [Dvärgplaneter] Vilken dvärgplanet kallades först inofficiellt Xena och solsystemets tionde planet? | 0) Eris / 1) Haumea / 2) Makemake / 3) Sedna
+ryma-0112 [Små världar] Vad heter dvärgplaneten Eris måne? | 0) Charon / 1) Dysnomia / 2) Hi'iaka / 3) Nix
+ryma-0113 [Dvärgar i rymden] Vilken var den första asteroiden som upptäcktes, år 1801? | 0) Vesta / 1) Pallas / 2) Juno / 3) Ceres
+ryma-0114 [Dvärgplaneter] Vem upptäckte Ceres på nyårsdagen 1801? | 0) Carl Friedrich Gauss / 1) William Herschel / 2) Giuseppe Piazzi / 3) Heinrich Olbers
+ryma-0115 [Små världar] Vilken är den största himlakroppen i asteroidbältet? | 0) Pallas / 1) Ceres / 2) Vesta / 3) Eros
+ryma-0116 [Dvärgar i rymden] Från vilken mytologi kommer namnet på dvärgplaneten Haumea? | 0) Egyptisk / 1) Aztekisk / 2) Hawaiiansk / 3) Nordisk
+ryma-0117 [Dvärgplaneter] Vilket kodnamn hade dvärgplaneten Makemake eftersom den hittades strax efter påsk? | 0) Santa / 1) Easteregg / 2) Yule / 3) Easterbunny
+ryma-0118 [Solsystemet] Vad kallas bältet av små isiga himlakroppar bortom Neptunus bana? | 0) Kuiperbältet / 1) Oorts moln / 2) Asteroidbältet / 3) Van Allen-bältet
+ryma-0119 [Kuiperbältet] Vilken irländsk astronom förutspådde redan 1943 det bälte som oftast kallas Kuiperbältet? | 0) Gerard Kuiper / 1) Jan Oort / 2) Kenneth Edgeworth / 3) Ernst Öpik
+ryma-0120 [Kometer] Efter vem är Halleys komet uppkallad? | 0) Isaac Newton / 1) Edmond Halley / 2) Edwin Hubble / 3) William Halley
+ryma-0121 [Svansstjärnor] Vilket år förutsade Edmond Halley att hans komet skulle återkomma? | 0) 1835 / 1) 1682 / 2) 1705 / 3) 1758
+ryma-0122 [Isiga besökare] På vilket berömt medeltida broderi finns Halleys komet avbildad? | 0) Damen med enhörningen / 1) Bayeuxtapeten / 2) Apokalypstapeterna i Angers / 3) Överhogdalsbonaden
+ryma-0123 [Kometer] Vilket gift upptäckte man i svansen på Halleys komet, vilket ledde till panik 1910? | 0) Stryknin / 1) Cyanid / 2) Kvicksilver / 3) Arsenik
+ryma-0124 [Svansstjärnor] Åt vilket håll pekar en komets svans? | 0) Bort från solen / 1) Alltid mot jorden / 2) Bakåt längs banan / 3) Mot solen
+ryma-0125 [Isiga besökare] Vad kallas det ljusa molnet av gas och stoft som omger en komets kärna? | 0) Halo / 1) Aura / 2) Korona / 3) Koma
+ryma-0126 [Kometer] Hur brukar en komets kärna beskrivas i bildlig mening? | 0) Som ett moln av rök / 1) Som en glödande kolbit / 2) Som en järnkula / 3) Som en smutsig snöboll
+ryma-0127 [Svansstjärnor] Vilken komet kunde ses med blotta ögat i rekordlånga 18 månader 1996–1997? | 0) Hale–Bopp / 1) Halleys komet / 2) Shoemaker–Levy 9 / 3) Kohoutek
+ryma-0128 [Isiga besökare] Vad uppstår när jorden passerar genom resterna i en komets bana? | 0) Halofenomen / 1) Solförmörkelse / 2) Norrsken / 3) Meteorregn
+ryma-0129 [Himlafenomen] Vad kallas ljusstrecket när en liten sten från rymden brinner upp i atmosfären? | 0) Asteroid / 1) Komet / 2) Meteor / 3) Nova
+ryma-0130 [Stenar från rymden] Vad kallas en sten från rymden som har slagit ned på jordens yta? | 0) Meteorit / 1) Asteroid / 2) Meteor / 3) Meteoroid
+ryma-0131 [Stenar från rymden] Vad kallas en liten sten ute i rymden innan den har nått jordens atmosfär? | 0) Meteorit / 1) Komet / 2) Meteoroid / 3) Meteor
+ryma-0132 [Stjärnfall] Ungefär på vilken höjd uppstår ljusskenet från ett stjärnfall? | 0) 1 000 km / 1) 100 km / 2) 10 km / 3) 1 km
+ryma-0133 [Stjärnfall] Vad kallas en extremt ljusstark meteor som lyser starkare än fullmånen? | 0) Bolid / 1) Kvasar / 2) Nova / 3) Pulsar
+ryma-0134 [Meteorregn] Vilket meteorregn har sin topp omkring den 12 augusti varje år? | 0) Geminiderna / 1) Perseiderna / 2) Leoniderna / 3) Orioniderna
+ryma-0135 [Meteorregn] Vilken komet ger upphov till meteorregnet perseiderna? | 0) Halleys komet / 1) Tempel–Tuttle / 2) Swift–Tuttle / 3) Enckes komet
+ryma-0136 [Meteorregn] I vilken månad har meteorregnet leoniderna sitt maximum? | 0) December / 1) Augusti / 2) November / 3) April
+ryma-0137 [Meteorregn] Vilken typ av himlakropp ger upphov till meteorregnet geminiderna i december? | 0) En asteroid / 1) En komet / 2) En måne / 3) En dvärgplanet
+ryma-0138 [Nedslag] I vilket område inträffade den stora Tunguska-explosionen år 1908? | 0) Australiens inland / 1) Sahara / 2) Alaska / 3) Sibirien
+ryma-0139 [Stenar från rymden] I vilket land ligger Hobameteoriten, den största kända meteoriten i ett stycke? | 0) Australien / 1) Mexiko / 2) Kanada / 3) Namibia
+ryma-0140 [Nedslag] I vilken amerikansk delstat ligger Barringerkratern, även kallad Meteor Crater? | 0) Utah / 1) Nevada / 2) Arizona / 3) Texas
+ryma-0141 [Stenar från rymden] I vilket land ligger Vredefortkratern, en av jordens största nedslagskratrar? | 0) Kanada / 1) Ryssland / 2) Sydafrika / 3) Australien
+ryma-0142 [Asteroider] Vilken asteroid kommer att passera bara cirka 30 000 km från jorden fredagen den 13 april 2029? | 0) Apophis / 1) Eros / 2) Vesta / 3) Bennu
+ryma-0143 [Småplaneter] Vad var 'Oumuamua, som upptäcktes 2017? | 0) En ny dvärgplanet bortom Neptunus / 1) Det första kända objektet från en annan stjärna / 2) En ny måne till Jupiter / 3) En komet som kraschade i solen
+ryma-0144 [Asteroider] Vilken asteroidmåne träffades avsiktligt av NASA:s sond DART år 2022? | 0) Dactyl / 1) Didymos / 2) Dimorphos / 3) Phobos
+ryma-0145 [Småplaneter] Från vilken asteroid förde den japanska sonden Hayabusa år 2010 hem det första provet från en asteroid? | 0) Eros / 1) Ryugu / 2) Itokawa / 3) Bennu
+ryma-0146 [Asteroider] Efter vilken romersk gudinna är asteroiden Vesta uppkallad? | 0) Jaktens gudinna / 1) Visdomens gudinna / 2) Eldens och härdens gudinna / 3) Kärlekens gudinna
+ryma-0147 [Småplaneter] Vilken asteroid i asteroidbältet visade sig 1994 ha en egen liten måne, Dactyl? | 0) Mathilde / 1) Gaspra / 2) Vesta / 3) Ida
+ryma-0148 [Asteroider] Vad kallas asteroiderna som delar bana med Jupiter, 60 grader före och efter planeten? | 0) Vulkanoider / 1) Kentaurer / 2) Trojaner / 3) Plutoider
+ryma-0149 [Sol och måne] Vad kallas det när månen passerar mellan jorden och solen och skymmer solen? | 0) Dagjämning / 1) Solförmörkelse / 2) Solstånd / 3) Månförmörkelse
+ryma-0150 [Skuggspel] Under vilken månfas kan en månförmörkelse inträffa? | 0) Halvmåne / 1) Fullmåne / 2) Nymåne / 3) Nedan
+ryma-0151 [Sol och måne] Vad kallas månen när den lyser rödaktig under en total månförmörkelse? | 0) Skördemåne / 1) Supermåne / 2) Blå måne / 3) Blodmåne
+ryma-0152 [Förmörkelser] Varför blir månen rödaktig i stället för helt svart vid en total månförmörkelse? | 0) Mars speglas i månen / 1) Solvinden lyser upp månen / 2) Solljus bryts in genom jordens atmosfär / 3) Månen glöder av värme
+ryma-0153 [Skuggspel] Vad kallas en solförmörkelse där månen är för långt bort för att täcka hela solen? | 0) Hybridförmörkelse / 1) Ringformig solförmörkelse / 2) Partiell månförmörkelse / 3) Halvskuggeförmörkelse
+ryma-0154 [Sol och måne] Ungefär hur länge kan den totala fasen av en solförmörkelse som längst vara? | 0) Tre timmar / 1) Några sekunder / 2) En timme / 3) Drygt 7 minuter
+ryma-0155 [Förmörkelser] Efter hur lång tid upprepas förmörkelser i nästan samma form enligt saroscykeln? | 0) Drygt 11 år / 1) Drygt 4 år / 2) Drygt 18 år / 3) Drygt 76 år
+ryma-0156 [Skuggspel] Vilket år kunde man senast se en total solförmörkelse från Sverige? | 0) 2015 / 1) 1927 / 2) 1954 / 3) 1999
+ryma-0157 [Sol och måne] Vilket år blir det nästa gång möjligt att se en total solförmörkelse från Sverige? | 0) 2200 / 1) 2126 / 2) 2027 / 3) 2061
+ryma-0158 [Förmörkelser] Vilken svensk blev 1733 den förste att beskriva solens protuberanser, vid en solförmörkelse i Göteborg? | 0) Emanuel Swedenborg / 1) Anders Celsius / 2) Birger Wassenius / 3) Pehr Wargentin
+ryma-0159 [Skuggspel] Vad kallas den mörka, centrala delen av skuggan vid en förmörkelse? | 0) Kärnskugga / 1) Motskugga / 2) Slagskugga / 3) Halvskugga
+ryma-0160 [I tur och ordning] Vilken planet ligger mellan Venus och Mars? | 0) Saturnus / 1) Merkurius / 2) Jupiter / 3) Jorden
+ryma-0161 [Solsystemet] Vilken är solsystemets näst största planet? | 0) Uranus / 1) Neptunus / 2) Saturnus / 3) Jupiter
+ryma-0162 [Åtta planeter] Vad kallas de fyra inre planeterna, som mest består av sten och metall? | 0) Dvärgplaneter / 1) Isjättar / 2) Gasjättar / 3) Stenplaneter
+ryma-0163 [Planeterna] Hur många jätteplaneter finns det i vårt solsystem? | 0) Fyra / 1) Tre / 2) Två / 3) Fem
+ryma-0164 [Solsystemet] Vilken planet är nästan lika stor som jorden? | 0) Merkurius / 1) Venus / 2) Uranus / 3) Mars
+ryma-0165 [Åtta planeter] Hur många planeter ligger närmare solen än jorden? | 0) Två / 1) Tre / 2) Ingen / 3) En
+ryma-0166 [Himlakroppar] Vilken är den enda himlakropp där man vet att det finns liv? | 0) Titan / 1) Mars / 2) Europa / 3) Jorden
+ryma-0167 [Planeterna] Vilken av dessa himlakroppar har varit känd sedan förhistorisk tid? | 0) Uranus / 1) Saturnus / 2) Pluto / 3) Neptunus
+ryma-0168 [Jupiters månar] Vilken av Jupiters fyra stora månar delar namn med en världsdel? | 0) Io / 1) Europa / 2) Ganymedes / 3) Callisto
+ryma-0169 [Himlafenomen] Vad kallas en mindre himlakropp av is och stoft som får en lysande svans nära solen? | 0) Komet / 1) Asteroid / 2) Meteorit / 3) Nova
+ryma-0170 [Månens faser] Vad kallas månfasen då månen och solen står på samma sida av jorden och månen inte syns? | 0) Halvmåne / 1) Blodmåne / 2) Fullmåne / 3) Nymåne
+ryma-0171 [Världsbilder] Vad kallas världsbilden där solen står i centrum och planeterna kretsar runt den? | 0) Heliocentrisk / 1) Geocentrisk / 2) Egocentrisk / 3) Kosmocentrisk
+ryma-0172 [Världsbilder] Vilken antik astronom beskrev runt år 150 e.Kr. en världsbild med jorden i centrum och planeter i epicykler? | 0) Aristarchos från Samos / 1) Klaudios Ptolemaios / 2) Eratosthenes / 3) Hipparchos
+ryma-0173 [Världsbilder] Vilken grekisk astronom blev antagligen den förste att beskriva en världsbild med solen i centrum? | 0) Aristarchos från Samos / 1) Ptolemaios / 2) Aristoteles / 3) Pythagoras
+ryma-0174 [Astronomihistoria] Vilken planets faser bekräftade Galileo Galilei med sitt teleskop? | 0) Venus / 1) Saturnus / 2) Mars / 3) Jupiter
+ryma-0175 [Stjärnkikare förr] Hur många lagar om planeternas rörelser formulerade Johannes Kepler? | 0) Sju / 1) Fyra / 2) Tre / 3) Två
+ryma-0176 [Astronomihistoria] I vilket nuvarande svenskt landskap föddes astronomen Tycho Brahe 1546? | 0) Gotland / 1) Halland / 2) Blekinge / 3) Skåne
+ryma-0177 [Stjärnkikare förr] I vilken stad dog Tycho Brahe år 1601? | 0) Lund / 1) Wien / 2) Köpenhamn / 3) Prag
+ryma-0178 [Astronomihistoria] Vilken svensk lade 1734 fram den första versionen av idén att solsystemet bildats ur ett gasmoln? | 0) Carl von Linné / 1) Emanuel Swedenborg / 2) Christopher Polhem / 3) Anders Celsius
+ryma-0179 [Stjärnkikare förr] Vilken astronom, syster till den man som upptäckte Uranus, blev känd för att ha upptäckt flera kometer? | 0) Henrietta Leavitt / 1) Annie Jump Cannon / 2) Maria Mitchell / 3) Caroline Herschel
+ryma-0180 [Himlens mekanik] Vad kallas den tänkta bana på himlen som solen tycks följa under året? | 0) Ekliptikan / 1) Horisonten / 2) Meridianen / 3) Himmelsekvatorn
+ryma-0181 [Himlens mekanik] Vad kallas rörelsen när en himlakropp går i motsatt riktning mot den normala i solsystemet? | 0) Prograd rörelse / 1) Libration / 2) Retrograd rörelse / 3) Precession
+ryma-0182 [Himlens mekanik] Vad kallas de fem punkter där ett litet föremål kan följa med två stora himlakroppar i deras rotation? | 0) Noder / 1) Rochegränser / 2) Apsider / 3) Lagrangepunkter
+ryma-0183 [Himlens mekanik] I vilken stad hölls IAU:s generalförsamling 2006, där begreppet planet fick en ny definition? | 0) Paris / 1) Washington / 2) Prag / 3) Genève
+ryma-0184 [Solsystemet i Sverige] Vilken byggnad i Stockholm föreställer solen i den skalenliga modellen Sweden Solar System? | 0) Globen / 1) Turning Torso / 2) Kaknästornet / 3) Stadshuset
+ryma-0185 [I tur och ordning] Vilken planet är den femte i ordningen från solen? | 0) Jupiter / 1) Saturnus / 2) Uranus / 3) Mars
+ryma-0186 [Längst ut] Vilken färg har Neptunus atmosfär? | 0) Gul / 1) Röd / 2) Grön / 3) Blå
+ryma-0187 [Svansstjärnor] Vad kallas en komet som återkommer till solens närhet med jämna mellanrum? | 0) Solbetande komet / 1) Hyperbolisk komet / 2) Interstellär komet / 3) Periodisk komet
+ryma-0188 [Månen] Vad kallas den sida av månen som aldrig syns från jorden? | 0) Nattsidan / 1) Skuggsidan / 2) Nordsidan / 3) Baksidan
+ryma-0189 [Himlakroppar] Vilken är den enda himlakroppen utöver jorden som människor har landat på? | 0) Mars / 1) Venus / 2) Phobos / 3) Månen
+ryma-0190 [Jordens följeslagare] Ungefär hur mycket väger man på månen jämfört med på jorden? | 0) Lika mycket / 1) En tiondel / 2) Hälften / 3) En sjättedel
+ryma-0191 [Månlandskap] Vilken italiensk vetenskapsman såg tidigt berg och kratrar på månen genom sitt nya teleskop? | 0) Giovanni Cassini / 1) Leonardo da Vinci / 2) Galileo Galilei / 3) Giordano Bruno
+ryma-0192 [Solens inre] Vilken process ger solen dess energi? | 0) Radioaktivt sönderfall / 1) Kärnfusion / 2) Kärnklyvning / 3) Förbränning av kol
+ryma-0193 [Solens framtid] Ungefär hur länge till kommer solen att lysa ungefär som idag? | 0) 5 miljarder år / 1) 5 000 år / 2) 500 miljarder år / 3) 5 miljoner år
+ryma-0194 [Stenar från rymden] Vad kallas gropen som bildas när en stor meteorit slår ned? | 0) Nedslagskrater / 1) Kaldera / 2) Doline / 3) Kittelhål
+ryma-0195 [Solsystemet] Vad kallas himlakroppar som Ceres, Pluto och Eris? | 0) Småplaneter / 1) Kentaurer / 2) Måneplaneter / 3) Dvärgplaneter
+ryma-0196 [Åtta planeter] Vad kallas Jupiter, Saturnus, Uranus och Neptunus ibland, eftersom de ligger utanför asteroidbältet? | 0) De yttre planeterna / 1) De bortre stjärnorna / 2) De nedre planeterna / 3) De kalla världarna
+ryma-0197 [Ord i rymden] Vad betyder ordet planet ursprungligen på grekiska? | 0) Ljus / 1) Klot / 2) Gud / 3) Vandrare
+ryma-0198 [Kung Jupiter] Ungefär hur många gånger större än jordens är Jupiters diameter? | 0) 11 gånger / 1) 109 gånger / 2) 3 gånger / 3) 50 gånger
+ryma-0199 [Jätteplaneten] Varför blev Jupiter aldrig en stjärna, trots att den består av samma ämnen? | 0) Den ligger för långt från solen / 1) Den saknar helium / 2) Den roterar för snabbt / 3) Den hade för liten massa
+ryma-0200 [Kung Jupiter] Ungefär hur många år tar det för Jupiter att gå ett varv runt solen? | 0) 2 år / 1) 29 år / 2) 84 år / 3) 12 år
+ryma-0201 [Ringplaneten] Ungefär hur många år tar det för Saturnus att gå ett varv runt solen? | 0) 12 år / 1) 165 år / 2) 84 år / 3) 29,5 år
+ryma-0202 [Himlens mekanik] Vad kallas det när Jupiter och Saturnus står mycket nära varandra på himlen, ungefär vart 20:e år? | 0) Planetförmörkelse / 1) Stor konjunktion / 2) Stor opposition / 3) Planetpassage
+ryma-0203 [Innerst inne] Varför skiftar yttemperaturen så extremt på Merkurius, från –173 till +427 °C? | 0) Den saknar kärna / 1) Den har nästan ingen atmosfär / 2) Den har ett tjockt istäcke / 3) Den roterar på en timme
+ryma-0204 [Planetjakt] Vilken planet var den första som upptäcktes i modern tid? | 0) Pluto / 1) Uranus / 2) Saturnus / 3) Neptunus
+ryma-0205 [Gudar i rymden] Vilken grekisk gud har gett namn åt planeten Uranus? | 0) Himmelsguden Ouranos / 1) Havsguden Poseidon / 2) Krigsguden Ares / 3) Solguden Helios
+ryma-0206 [Sol och måne] Varför blir det inte solförmörkelse vid varje nymåne? | 0) Solen roterar för snabbt / 1) Jordens atmosfär skymmer / 2) Månen är för liten / 3) Månens bana lutar mot jordens bana
+ryma-0207 [Solfläckar] Vad kallas den kraftigaste typen av utbrott på solen? | 0) Solvind / 1) Spikel / 2) Flare / 3) Granul
+ryma-0208 [Dvärgar i rymden] Dvärgplaneten Eris är uppkallad efter den grekiska gudinnan för vad? | 0) Osämja / 1) Jakt / 2) Visdom / 3) Kärlek
+ryma-0209 [Dvärgplaneter] Vilken Disneyfigur från 1930 tros ha fått sitt namn efter en nyupptäckt himlakropp? | 0) Kalle Anka / 1) Långben / 2) Mimmi Pigg / 3) Pluto
+ryma-0210 [Himlafenomen] Vad kallas de mörka områden som ibland syns på solens yta? | 0) Solskuggor / 1) Solvirvlar / 2) Solhål / 3) Solfläckar
+ryma-0211 [Himlakroppar] Vilken är den närmaste stjärnan sett från jorden? | 0) Solen / 1) Proxima Centauri / 2) Polstjärnan / 3) Sirius
+ryma-0212 [Månens faser] Ungefär hur lång tid efter nymåne är det fullmåne? | 0) En månad / 1) Två veckor / 2) En vecka / 3) Tre veckor
+ryma-0213 [Månlandskap] Vad har skapat de flesta kratrarna på månen? | 0) Solvinden / 1) Utdöda vulkaner / 2) Nedslag av asteroider och kometer / 3) Månbävningar
+ryma-0214 [Månlandskap] Varför har månens kratrar bevarats så väl genom årmiljarderna? | 0) Kratrarna fylls på av nya nedslag / 1) Månen saknar atmosfär och väder / 2) Månen är täckt av is / 3) Månen saknar gravitation
+ryma-0215 [Månlandskap] Vad kallas de ljusa områdena på månen, som ligger högre än månhaven? | 0) Månfälten / 1) Högländerna / 2) Kraterslätterna / 3) Ljushaven
+ryma-0216 [Månens faser] Vad kallas det när jordens reflekterade solljus svagt lyser upp månens mörka del? | 0) Månglöd / 1) Zodiakalljus / 2) Norrsken / 3) Jordsken
+ryma-0217 [Månen] Vad kallas i engelsktalande länder fullmånen närmast höstdagjämningen? | 0) Vargmåne / 1) Blå måne / 2) Blodmåne / 3) Skördemåne
+ryma-0218 [Meteorregn] Efter vilken stjärnbild har meteorregnet perseiderna fått sitt namn? | 0) Orion / 1) Perseus / 2) Lejonet / 3) Cassiopeja
+ryma-0219 [Månar] Vilken planet har månarna Titania, Oberon och Miranda? | 0) Neptunus / 1) Saturnus / 2) Uranus / 3) Jupiter
+ryma-0220 [Uranus] Vilken astronom, som också gett namn åt ett bälte i solsystemet, upptäckte Uranus måne Miranda 1948? | 0) Carl Sagan / 1) Jan Oort / 2) Edwin Hubble / 3) Gerard Kuiper
+ryma-0221 [Merkurius] Vilket grundämne är Merkurius stora kärna mycket rik på? | 0) Kol / 1) Kisel / 2) Guld / 3) Järn
+ryma-0222 [Vår planet] Vilket latinskt namn används ibland för jorden i astronomiska sammanhang? | 0) Sol / 1) Gaia / 2) Luna / 3) Tellus
+ryma-0223 [Jordklotet] När på året är jorden som närmast solen? | 0) Vid sommarsolståndet / 1) Vid höstdagjämningen / 2) Vid vårdagjämningen / 3) Ungefär två veckor efter vintersolståndet
+ryma-0224 [Himlakroppar] Vilken är den enda stenplaneten med aktiv plattektonik? | 0) Merkurius / 1) Jorden / 2) Venus / 3) Mars
+ryma-0225 [Småplaneter] Vad kallas asteroider och kometer vars banor för dem nära jordens bana? | 0) Inre kometer / 1) Jordnära objekt / 2) Jordtrojaner / 3) Månfångare
+ryma-0226 [Små världar] Varför räknas Ceres sedan 2006 som dvärgplanet och inte som asteroid? | 0) Den har en egen måne / 1) Den har en atmosfär / 2) Den är så massiv att den blivit rund / 3) Den har ringar
+ryma-0227 [Ute på Mars] Hur skiljer sig Mars atmosfär från jordens? | 0) Den är tjockare och mest kväve / 1) Den är mycket tunnare och mest koldioxid / 2) Den är giftig klorgas / 3) Den är lika tjock men kallare
+ryma-0228 [Marsresan] I vilken form finns det mesta vattnet på Mars i dag? | 0) Som ånga i atmosfären / 1) Som flytande hav / 2) Som moln / 3) Som is
+ryma-0229 [Solens lager] Vilket lager av solens atmosfär ligger mellan fotosfären och koronan? | 0) Kromosfären / 1) Konvektionszonen / 2) Stratosfären / 3) Heliosfären
+ryma-0230 [Astronomihistoria] I vilket nuvarande land föddes astronomen Nikolaus Kopernikus? | 0) Österrike / 1) Italien / 2) Polen / 3) Tyskland
+ryma-0231 [Stjärnkikare förr] Vilket år publicerades Kopernikus verk Om himlakropparnas kretslopp, med solen i centrum? | 0) 1543 / 1) 1492 / 2) 1610 / 3) 1687
+ryma-0232 [Månar] Vilken planet har den största månen i förhållande till planetens egen storlek? | 0) Saturnus / 1) Jupiter / 2) Jorden / 3) Neptunus
+ryma-0233 [Isjättar] Hur länge varar vintern vid Uranus poler, på grund av planetens extrema axellutning? | 0) 1 år / 1) 42 år / 2) 3 månader / 3) 84 år
+ryma-0234 [Kuiperbältet] Vad kallas himlakroppar som kretsar kring solen på större avstånd än Neptunus? | 0) Transneptunska objekt / 1) Jordnära objekt / 2) Kentaurer / 3) Trojaner
+ryma-0235 [Gudar i rymden] Planeten Saturnus är uppkallad efter en romersk gud som dyrkades för vad? | 0) Hav och stormar / 1) Krig och strid / 2) Kärlek och skönhet / 3) Sådd och fruktbarhet
+ryma-0236 [Innerst inne] När på dygnet kan man se planeten Merkurius från jorden? | 0) Bara en kort stund morgon eller kväll / 1) Mitt i natten / 2) Bara mitt på dagen / 3) Hela natten
+ryma-0237 [Merkurius] Vilken himlakropps yta liknar Merkurius yta mest? | 0) Månens / 1) Venus / 2) Jordens / 3) Io:s
+ryma-0238 [Venus] Varför kan man inte se Venus yta med ett vanligt teleskop från jorden? | 0) Solen bländar alltid / 1) Ytan är svart som kol / 2) Planeten är helt täckt av moln / 3) Den är för långt bort
+ryma-0239 [Kring Jupiter] Vilken av Jupiters månar är den näst största, nästan lika stor som Merkurius? | 0) Amalthea / 1) Europa / 2) Callisto / 3) Io
+ryma-0240 [Jupiters månar] Varför har Jupiters måne Europa nästan inga kratrar? | 0) Den har en tjock atmosfär / 1) Den skyddas av Jupiters ringar / 2) Den är täckt av is / 3) Den är för liten för nedslag
+ryma-0241 [Saturnus månar] Vilken astronom upptäckte Saturnus måne Iapetus år 1671? | 0) Galileo Galilei / 1) William Herschel / 2) Giovanni Cassini / 3) Christiaan Huygens
+ryma-0242 [Isiga besökare] Vilka upptäckte kometen Hale–Bopp år 1995? | 0) En rymdsond / 1) Hubbleteleskopet / 2) Två amatörastronomer / 3) Ett kinesiskt observatorium
+ryma-0243 [Vår stjärna] Ungefär hur många jordklot skulle rymmas i solen? | 0) Drygt en miljon / 1) Drygt en miljard / 2) Drygt tusen / 3) Drygt hundra
+ryma-0244 [Stenar från rymden] Vilken typ av meteorit är Hobameteoriten? | 0) Järnmeteorit / 1) Glasmeteorit / 2) Ismeteorit / 3) Stenmeteorit
+ryma-0245 [Vår planet] Vad kallas området kring jorden där magnetfältet leder solvinden runt planeten? | 0) Stratosfären / 1) Heliosfären / 2) Jonosfären / 3) Magnetosfären
+ryma-0246 [Förmörkelser] Vilken sorts solförmörkelse är vanligast av totala och ringformiga? | 0) De är exakt lika vanliga / 1) Ringformiga / 2) Det varierar med årstiden / 3) Totala
+ryma-0247 [Gudar i rymden] Vilken planet bär samma namn som romarnas gud för handel och köpmän? | 0) Merkurius / 1) Jupiter / 2) Mars / 3) Saturnus
+ryma-0248 [Kuiperbältet] Vilken himlakropp var det första kända objektet bortom Neptunus bana? | 0) Eris / 1) Charon / 2) Pluto / 3) Sedna
+ryma-0249 [Himlens mekanik] Var i sin bana runt solen rör sig en planet snabbast? | 0) Där den är närmast solen / 1) Lika snabbt överallt / 2) Där den är längst från solen / 3) Mitt emellan
+ryma-0250 [Kometer] Varför bildas en svans när en komet närmar sig solen? | 0) Kometen krockar med planeter / 1) Solens gravitation drar isär den / 2) Solvärmen får isen att förångas / 3) Kometen börjar brinna
+ryma-0251 [Meteorregn] Från vilken stjärnbild tycks meteorerna i leoniderna stråla ut? | 0) Tvillingarna / 1) Oxen / 2) Lejonet / 3) Skytten
+ryma-0252 [Solens framtid] Hur ljusstark var solen när solsystemet bildades, jämfört med i dag? | 0) Ungefär lika ljusstark / 1) Ungefär 10 procent av dagens / 2) Dubbelt så ljusstark / 3) Ungefär 70 procent av dagens

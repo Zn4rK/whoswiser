@@ -7,7 +7,6 @@ import {
   PickCategoryRequestSchema,
   ReportRequestSchema,
   planNextSet,
-  poolCatalog,
   poolOverview,
   PoolStartRequestSchema,
   SignUpRequestSchema,
@@ -16,8 +15,8 @@ import {
   type Session,
   type User,
 } from "@klokduell/shared";
-import { bankSv } from "@klokduell/shared/bank";
 import { signToken, verifyToken } from "./auth";
+import { catalog } from "./catalog";
 import { directoryStub, duelStub, setStub, STATS_SHARDS, statsShard, statsStub, userStub, type Env } from "./env";
 import { unwrap } from "./result";
 
@@ -29,7 +28,6 @@ export { SetDO } from "./set-do";
 export { UserDO } from "./user-do";
 
 type App = { Bindings: Env; Variables: { userId: string } };
-const catalog = poolCatalog(bankSv);
 const fail = (code: ErrorCode, message: string = code) => Response.json({ error: { code, message } }, { status: HTTP_STATUS[code] });
 
 const app = new Hono<App>().basePath("/api");

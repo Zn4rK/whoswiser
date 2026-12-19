@@ -1,0 +1,60 @@
+REWORD var-0194: Vilka två länder gick med i EU samtidigt som Sverige 1995? | options: Finland och Österrike / Polen och Ungern / Norge och Finland / Danmark och Österrike | correct: Finland och Österrike
+   GIVES AWAY his-0068: Vilket år blev Sverige medlem i EU? → 1995
+   note: states 1995, the answer to the Sweden-joins-EU year question
+REWORD hisb-0216: Vilket avtal avslutade kriget mellan Sverige och Norge år 1814? | options: Konventionen i Moss / Freden i Kiel / Karlstadskonventionen / Eidsvollsavtalet | correct: Konventionen i Moss
+   GIVES AWAY his-0074: Mot vilket land utkämpade Sverige sitt senaste krig, 1814? → Norge
+   note: says war between Sweden and Norway 1814, giving away the answer Norge
+REWORD hisa-0120: Mellan vilka två länder utkämpades hundraårskriget 1337–1453? | options: Frankrike och Burgund / Frankrike och Spanien / England och Frankrike / England och Skottland | correct: England och Frankrike
+   GIVES AWAY his-0066: Under vilket krig ledde Jeanne d'Arc franska trupper? → Hundraåriga kriget
+   note: names the hundred years' war, the answer to the Jeanne d'Arc question
+REWORD hisa-0068: Vilken romersk fältherre besegrade Hannibal i slaget vid Zama 202 f.Kr.? | options: Marcus Claudius Marcellus / Scipio Africanus / Gaius Marius / Fabius Maximus | correct: Scipio Africanus
+   GIVES AWAY his-0037: Vilken kartagisk fältherre gick över Alperna med krigselefanter? → Hannibal
+   note: names Hannibal, the answer to the Alps/elephants question
+REWORD vrl-0052: Vilken aztekisk härskare sände gåvor till Hernán Cortés när denne kom till Mexiko? | options: Tízoc / Nezahualcóyotl / Moctezuma II / Itzcóatl | correct: Moctezuma II
+   GIVES AWAY his-0053: Vilken spansk conquistador erövrade aztekernas rike? → Hernán Cortés
+   note: names Hernan Cortes, the answer to who conquered the Aztecs
+REWORD vrl-0043: Vilken journalist fann den saknade upptäcktsresanden David Livingstone 1871? | options: Richard Burton / John Hanning Speke / Henry Morton Stanley / Cecil Rhodes | correct: Henry Morton Stanley
+   GIVES AWAY his-0088: Vilken skotsk missionär utforskade södra Afrika och beskrev Victoriafallen? → David Livingstone
+   note: names David Livingstone, the answer to the Victoria Falls question
+REWORD vet-0145: I vilken stad föddes Alfred Nobel år 1833? | options: Göteborg / San Remo / Karlskoga / Stockholm | correct: Stockholm
+   GIVES AWAY his-0018: Vilken svensk uppfann dynamiten? → Alfred Nobel
+   note: names Alfred Nobel, the answer to who invented dynamite
+REWORD hisb-0242: Från vilken engelsk hamnstad seglade Mayflower år 1620? | options: Dover / Plymouth / Bristol / Southampton | correct: Plymouth
+   GIVES AWAY his-0086: Vad hette skeppet som förde pilgrimsfäderna till Amerika 1620? → Mayflower
+   note: names Mayflower, the answer to the pilgrims' ship question
+REWORD hisb-0231: I vilket nuvarande land ligger Waterloo, där Napoleon besegrades 1815? | options: Tyskland / Nederländerna / Frankrike / Belgien | correct: Belgien
+   GIVES AWAY his-0091: Vilket år besegrades Napoleon slutgiltigt vid Waterloo? → 1815
+   note: states 1815, the answer to the Waterloo year question
+REWORD hisa-0151: Vem namngav Grönland och var far till Leif Eriksson? | options: Bjarne Herjulfsson / Erik Röde / Ingolf Arnarson / Gardar Svavarsson | correct: Erik Röde
+   GIVES AWAY his-0085: Vilken islänning anses ha nått det amerikanska fastlandet omkring år 1000? → Leif Eriksson
+   note: names Leif Eriksson, the answer to who reached America around 1000
+REWORD hisa-0185: Vilket slag år 1066 markerar enligt brittisk tradition slutet på vikingatiden? | options: Slaget vid Clontarf / Slaget vid Svolder / Slaget vid Hastings / Slaget vid Stamford Bridge | correct: Slaget vid Stamford Bridge
+   GIVES AWAY his-0062: Vilket år besegrade Vilhelm Erövraren engelsmännen vid Hastings? → 1066
+   note: states 1066, the answer to the Hastings year question
+REWORD hisb-0214: Vad hette fartyget som byggdes för Fridtjof Nansens polarfärd 1893? | options: Maud / Gjøa / Vega / Fram | correct: Fram
+   GIVES AWAY his-0140: Vem ledde den första expeditionen över Grönlands inlandsis 1888? → Fridtjof Nansen
+   note: names Fridtjof Nansen, the answer to the Greenland crossing question
+REWORD hisa-0092: Vilken av Caesars förtrogna fanns bland de sammansvurna som mördade honom? | options: Marcus Junius Brutus / Octavianus / Marcus Antonius / Lepidus | correct: Marcus Junius Brutus
+   GIVES AWAY his-0011: Vem mördades i den romerska senaten år 44 f.Kr.? → Julius Caesar
+   note: names Caesar's murder, the answer to who was killed in the senate 44 BC
+REWORD hisb-0145: Vilket år friköptes de sista slavarna på svenska Saint-Barthélemy? | options: 1813 / 1847 / 1878 / 1792 | correct: 1847
+   GIVES AWAY hisb-0144: Vilken karibisk ö var svensk koloni 1784–1878? → Saint-Barthélemy
+   note: names Saint-Barthelemy, the answer to which island was a Swedish colony
+REWORD hisa-0018: Från vilken tidsålder kommer hällristningarna i Tanum i Bohuslän? | options: Bronsåldern / Järnåldern / Vikingatiden / Stenåldern | correct: Bronsåldern
+   GIVES AWAY hisa-0206: Vad kallas figurer som under forntiden höggs in på berghällar? → Hällristningar
+   note: uses the word hallristningar, the answer to what carved rock figures are called
+REWORD hisa-0154: Vad kallas den stora runstenen i Jelling ofta, eftersom den förkunnar kungens dop? | options: Nordens bibel / Danmarks dopattest / Kungens testamente / Danmarks grundlag | correct: Danmarks dopattest
+   GIVES AWAY hisa-0216: Vad kallas en sten som försetts med inhuggna runor? → Runsten
+   note: uses the word runstenen, the answer to what an inscribed stone is called
+REWORD hisb-0032: Vilken kejserlig fältherre stod mot Gustav II Adolf i slaget vid Lützen 1632? | options: Albrecht von Wallenstein / Johann Tserclaes Tilly / Ottavio Piccolomini / Gottfried zu Pappenheim | correct: Albrecht von Wallenstein
+   GIVES AWAY hisb-0031: Vilket krig fick sin upptakt i defenestrationen i Prag 1618? → Trettioåriga kriget
+   note: names trettioariga kriget, the answer to the Prague defenestration question
+REWORD his-0025: Vilken fred avslutade trettioåriga kriget 1648? | options: Westfaliska freden / Freden i Utrecht / Freden i Prag / Freden i Roskilde | correct: Westfaliska freden
+   GIVES AWAY hisb-0031: Vilket krig fick sin upptakt i defenestrationen i Prag 1618? → Trettioåriga kriget
+   note: names trettioariga kriget, the answer to the Prague defenestration question
+REWORD vrl-0078: Vilken ny stat bildades när Brittiska Indien delades 1947? | options: Burma / Bangladesh / Pakistan / Sri Lanka | correct: Pakistan
+   GIVES AWAY his-0095: Vilket år blev Indien självständigt från Storbritannien? → 1947
+   note: states 1947, the answer to the India independence year question
+REWORD hisa-0142: Vilken sjukdom var det som härjade under digerdöden? | options: Spetälska / Kolera / Smittkoppor / Pest | correct: Pest
+   GIVES AWAY his-0012: Vilken pandemi drabbade Europa hårt i mitten av 1300-talet? → Digerdöden
+   note: names digerdoden, the answer to which pandemic hit Europe in the 1300s

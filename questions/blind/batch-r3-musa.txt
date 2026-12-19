@@ -1,0 +1,264 @@
+musa-0001 [Barockens mästare] Vilket smeknamn fick Antonio Vivaldi på grund av sin hårfärg? | 0) Den gyllene munken / 1) Den svarte abboten / 2) Den röde prästen / 3) Den vite kantorn
+musa-0002 [Född i …] I vilken stad föddes Antonio Vivaldi 1678? | 0) Rom / 1) Neapel / 2) Venedig / 3) Florens
+musa-0003 [Barockens mästare] Vilket instrument var Antonio Vivaldis huvudinstrument? | 0) Violin / 1) Cembalo / 2) Orgel / 3) Flöjt
+musa-0004 [Född i …] I vilken tysk stad föddes Georg Friedrich Händel 1685? | 0) Hamburg / 1) Leipzig / 2) Halle / 3) Dresden
+musa-0005 [Barockens mästare] Vilka två stora barocktonsättare föddes båda år 1685? | 0) Bach och Händel / 1) Bach och Vivaldi / 2) Händel och Purcell / 3) Vivaldi och Telemann
+musa-0006 [Barockens mästare] På vilken flod framfördes Händels Vattenmusiken 1717? | 0) Rhen / 1) Seine / 2) Donau / 3) Themsen
+musa-0007 [Barockens mästare] För vilket slags festligheter skrev Händel en berömd orkestersvit 1749? | 0) Kröning / 1) Kungabröllop / 2) Skeppsdop / 3) Fyrverkerier
+musa-0008 [Sista vilan] I vilken kyrka begravdes Georg Friedrich Händel 1759? | 0) Westminster Abbey / 1) Sankt Paulskatedralen / 2) Thomaskyrkan / 3) Notre-Dame
+musa-0009 [Född i …] I vilken stad föddes Johann Sebastian Bach 1685? | 0) Eisenach / 1) Leipzig / 2) Weimar / 3) Köthen
+musa-0010 [Bach] Vilken tonsättare ledde återupptäckten av Bachs Matteuspassion på 1800-talet? | 0) Felix Mendelssohn / 1) Robert Schumann / 2) Franz Liszt / 3) Johannes Brahms
+musa-0011 [Bach] För vilket instrument skrev Bach Goldbergvariationerna? | 0) Orgel / 1) Luta / 2) Cello / 3) Cembalo
+musa-0012 [Bach] I hur många tonarter finns preludier och fugor i Bachs Das wohltemperierte Klavier? | 0) 12 / 1) 7 / 2) 48 / 3) 24
+musa-0013 [Barockens mästare] Vilket verk gjorde Johann Pachelbel känd även i modern populärkultur? | 0) Kanon i D-dur / 1) Air på G-strängen / 2) Adagio i g-moll / 3) Toccata och fuga i d-moll
+musa-0014 [Tidig opera] Vilken tonsättare skrev operan Orfeo, som hade premiär 1607? | 0) Jacopo Peri / 1) Antonio Vivaldi / 2) Claudio Monteverdi / 3) Christoph Willibald Gluck
+musa-0015 [Tidig opera] Vilken engelsk tonsättare skrev operan Dido och Aeneas? | 0) Georg Friedrich Händel / 1) Henry Purcell / 2) Thomas Tallis / 3) William Byrd
+musa-0016 [Ödesdigra slag] Vad orsakade att hovtonsättaren Jean-Baptiste Lully dog 1687? | 0) Han slog taktstaven i foten / 1) Han föll från en scen / 2) Han blev förgiftad / 3) Han drunknade i Seine
+musa-0017 [Barocken] Hur många sonater för klaver är Domenico Scarlatti mest känd för? | 0) 104 / 1) 555 / 2) 32 / 3) 1 000
+musa-0018 [Barocken] I vilken stad verkade tonsättaren Georg Philipp Telemann under större delen av sitt liv? | 0) Wien / 1) Prag / 2) Venedig / 3) Hamburg
+musa-0019 [Wienklassiker] Vilket tillnamn har Joseph Haydns symfoni nr 94? | 0) Klocksymfonin / 1) Avskedssymfonin / 2) Pukslagssymfonin / 3) Militärsymfonin
+musa-0020 [Wienklassiker] Vilket oratorium av Joseph Haydn handlar om världens tillblivelse? | 0) Skapelsen / 1) Messias / 2) Årstiderna / 3) Elias
+musa-0021 [Wienklassiker] Ungefär hur många symfonier komponerade Joseph Haydn? | 0) Nio / 1) 41 / 2) Omkring 20 / 3) Över 100
+musa-0022 [Mozart] Vilken bokstav står före numren i förteckningen över Mozarts verk? | 0) BWV / 1) Op / 2) K / 3) D
+musa-0023 [Mozart] Vem skrev librettot till Mozarts Figaros bröllop? | 0) Emanuel Schikaneder / 1) Pietro Metastasio / 2) Lorenzo Da Ponte / 3) Carlo Goldoni
+musa-0024 [Mozart] I vilken stad hade Mozarts Don Giovanni premiär 1787? | 0) Wien / 1) Salzburg / 2) München / 3) Prag
+musa-0025 [Mozart] Vem skrev librettot till Mozarts Trollflöjten? | 0) Emanuel Schikaneder / 1) Lorenzo Da Ponte / 2) Johann Wolfgang von Goethe / 3) Friedrich Schiller
+musa-0026 [Mozart] Vilken elev fullbordade Mozarts ofullbordade Requiem? | 0) Antonio Salieri / 1) Ludwig van Beethoven / 2) Carl Czerny / 3) Franz Xaver Süssmayr
+musa-0027 [Mozart] Vilket smeknamn har Mozarts sista symfoni, nr 41? | 0) Pragsymfonin / 1) Jupitersymfonin / 2) Linzsymfonin / 3) Hjältesymfonin
+musa-0028 [På filmduken] Vilken tonsättare framställs som Mozarts avundsjuka rival i filmen Amadeus? | 0) Joseph Haydn / 1) Christoph Willibald Gluck / 2) Antonio Salieri / 3) Muzio Clementi
+musa-0029 [Wolfgang Amadeus] Vad hette Mozarts far, som själv var violinist och tonsättare? | 0) Joseph / 1) Johann / 2) Franz / 3) Leopold
+musa-0030 [Wolfgang Amadeus] Vilket smeknamn hade Mozarts musikaliska syster Maria Anna? | 0) Gretel / 1) Nannerl / 2) Liesl / 3) Mitzi
+musa-0031 [Beethoven] Vad heter Beethovens enda opera? | 0) Egmont / 1) Missa solemnis / 2) Fidelio / 3) Coriolan
+musa-0032 [Beethoven] Vem var ursprungligen tillägnad Beethovens tredje symfoni, Eroica? | 0) Napoleon Bonaparte / 1) Kejsar Frans II / 2) George Washington / 3) Ärkehertig Rudolf
+musa-0033 [Sista vilan] I vilken stad dog Ludwig van Beethoven 1827? | 0) Bonn / 1) Berlin / 2) Wien / 3) Salzburg
+musa-0034 [Beethoven] Vilken känd tonsättare var Beethovens lärare i Wien på 1790-talet? | 0) Wolfgang Amadeus Mozart / 1) Antonio Vivaldi / 2) Franz Schubert / 3) Joseph Haydn
+musa-0035 [Beethoven] Vilken av Beethovens pianosonater är mest känd under namnet Månskenssonaten? | 0) Nr 14 / 1) Nr 8 / 2) Nr 23 / 3) Nr 32
+musa-0036 [Beethoven] Vem gav Beethovens Månskenssonaten dess smeknamn? | 0) Beethoven själv / 1) Franz Liszt / 2) Hans förläggare i Wien / 3) Musikkritikern Ludwig Rellstab
+musa-0037 [Beethoven] Vad är den officiella beteckningen på Beethovens pianostycke Für Elise? | 0) Nocturne / 1) Etyd / 2) Bagatell / 3) Impromptu
+musa-0038 [Ludwig van B] Hur många satser har Beethovens Pastoralsymfoni, i stället för de vanliga fyra? | 0) Tre / 1) Sex / 2) Fem / 3) Sju
+musa-0039 [Ludwig van B] Vilket tillnamn har Beethovens femte symfoni? | 0) Hjältesymfonin / 1) Segersymfonin / 2) Körsymfonin / 3) Ödessymfonin
+musa-0040 [Romantiker] Vid vilken ålder dog tonsättaren Franz Schubert 1828? | 0) 27 år / 1) 45 år / 2) 56 år / 3) 31 år
+musa-0041 [Romantiker] Vilket tillnamn har Franz Schuberts symfoni i h-moll? | 0) Den tragiska / 1) Den stora / 2) Den ofullbordade / 3) Den italienska
+musa-0042 [Romantiker] Vad hette Robert Schumanns hustru, en av sin tids främsta pianister? | 0) Fanny / 1) Cosima / 2) Clara / 3) Alma
+musa-0043 [Romantiker] Till vilken Shakespearepjäs skrev Felix Mendelssohn den berömda bröllopsmarschen? | 0) Romeo och Julia / 1) Stormen / 2) En midsommarnattsdröm / 3) Som ni behagar
+musa-0044 [Romantiker] Hur gammal var Felix Mendelssohn när han skrev ouvertyren till En midsommarnattsdröm? | 0) 12 år / 1) 17 år / 2) 25 år / 3) 34 år
+musa-0045 [Pianopoeter] I vilket land ligger Frédéric Chopins hjärta bevarat? | 0) Polen / 1) Frankrike / 2) Österrike / 3) Schweiz
+musa-0046 [Pianopoeter] I vilken stad dog Frédéric Chopin 1849? | 0) Paris / 1) Warszawa / 2) Wien / 3) London
+musa-0047 [Pianopoeter] Vilken berömd tonsättare var far till Richard Wagners hustru Cosima? | 0) Franz Liszt / 1) Robert Schumann / 2) Hector Berlioz / 3) Johannes Brahms
+musa-0048 [Pianopoeter] Vilket land räknade pianovirtuosen Franz Liszt som sitt? | 0) Polen / 1) Ungern / 2) Tjeckien / 3) Rumänien
+musa-0049 [Romantiker] Vilken fransk tonsättare skrev Symphonie fantastique, uruppförd 1830? | 0) Camille Saint-Saëns / 1) Claude Debussy / 2) Hector Berlioz / 3) Georges Bizet
+musa-0050 [Född i …] I vilken stad föddes tonsättaren Johannes Brahms 1833? | 0) Wien / 1) Hamburg / 2) Leipzig / 3) Bremen
+musa-0051 [1800-talets toner] Vilken samling danser skrev Johannes Brahms med inspiration från romsk musik? | 0) Ungerska danser / 1) Slaviska danser / 2) Polovtsiska danser / 3) Norska danser
+musa-0052 [Virtuoser] Vilket instrument spelade virtuosen Niccolò Paganini? | 0) Piano / 1) Gitarr / 2) Violin / 3) Cello
+musa-0053 [Virtuoser] Vad påstods om Niccolò Paganini på grund av hans häpnadsväckande skicklighet? | 0) Att han hade sex fingrar / 1) Att han var döv / 2) Att han sålt sin själ till Djävulen / 3) Att han aldrig övade
+musa-0054 [Virtuoser] Hur många capricer för soloviolin skrev Niccolò Paganini? | 0) 12 / 1) 6 / 2) 24 / 3) 32
+musa-0055 [Operakvällen] Vilken roman av Alexandre Dumas den yngre bygger Verdis La traviata på? | 0) De tre musketörerna / 1) Greven av Monte Cristo / 2) Kameliadamen / 3) Den svarta tulpanen
+musa-0056 [Operakvällen] Vilket yrke har titelfiguren i Verdis opera Rigoletto? | 0) Hovnarr / 1) Barberare / 2) Fågelfångare / 3) Tjurfäktare
+musa-0057 [Operakvällen] Vilken författares drama ligger bakom Verdis opera Rigoletto? | 0) Victor Hugo / 1) Friedrich Schiller / 2) William Shakespeare / 3) Alexandre Dumas
+musa-0058 [Operakvällen] Vilken händelse skulle firas med en festopera i Kairo, vilket ledde till Verdis Aida? | 0) Khedivens kröning / 1) Järnvägens öppnande / 2) Nilbroarnas invigning / 3) Suezkanalens invigning
+musa-0059 [Operakvällen] Vilken var Giuseppe Verdis sista opera, uruppförd på La Scala 1893? | 0) Otello / 1) Aida / 2) Don Carlos / 3) Falstaff
+musa-0060 [Operakvällen] Vilken italiensk operatonsättare föddes 1813, samma år som Richard Wagner? | 0) Giacomo Puccini / 1) Gioacchino Rossini / 2) Gaetano Donizetti / 3) Giuseppe Verdi
+musa-0061 [Bakom ridån] I vilken stad utspelar sig Puccinis opera Tosca? | 0) Venedig / 1) Neapel / 2) Rom / 3) Milano
+musa-0062 [Bakom ridån] I vilken stad utspelar sig Puccinis opera Turandot? | 0) Peking / 1) Tokyo / 2) Samarkand / 3) Bagdad
+musa-0063 [Bakom ridån] Vem fullbordade Puccinis opera Turandot efter tonsättarens död? | 0) Franco Alfano / 1) Arturo Toscanini / 2) Pietro Mascagni / 3) Ruggero Leoncavallo
+musa-0064 [Född i …] I vilken toskansk stad föddes Giacomo Puccini 1858? | 0) Florens / 1) Siena / 2) Lucca / 3) Pisa
+musa-0065 [Bakom ridån] Vem komponerade operan Barberaren i Sevilla, uruppförd i Rom 1816? | 0) Wolfgang Amadeus Mozart / 1) Gaetano Donizetti / 2) Gioacchino Rossini / 3) Vincenzo Bellini
+musa-0066 [Skottdagsbarn] Vilket ovanligt datum föddes operatonsättaren Gioacchino Rossini 1792? | 0) 31 december / 1) 29 februari / 2) 1 januari / 3) 24 december
+musa-0067 [Bakom ridån] Vilken frihetshjälte handlar Rossinis opera från 1829 om? | 0) Robin Hood / 1) Giuseppe Garibaldi / 2) Jeanne d'Arc / 3) Wilhelm Tell
+musa-0068 [Bakom ridån] Vems kortroman bygger Bizets opera Carmen på? | 0) Victor Hugo / 1) Alexandre Dumas / 2) Prosper Mérimée / 3) Gustave Flaubert
+musa-0069 [I operalogen] Vilken röstkategori sjunger huvudrollen i Bizets Carmen? | 0) Mezzosopran / 1) Sopran / 2) Alt / 3) Koloratursopran
+musa-0070 [I operalogen] Vilken berömd aria i Carmen bygger på en schlager av Sebastián Yradier? | 0) Habanera / 1) Toreadorsången / 2) Seguidilla / 3) Blomsterarian
+musa-0071 [Wagner] I vilken stad dog Richard Wagner 1883? | 0) Venedig / 1) Bayreuth / 2) München / 3) Zürich
+musa-0072 [Wagner] Vilken bayersk kung blev Richard Wagners store beskyddare 1864? | 0) Maximilian II / 1) Ludwig I / 2) Ludwig II / 3) Otto I
+musa-0073 [Wagner] Vad kallas Wagners teknik att knyta en återkommande melodi till en person eller idé? | 0) Ostinato / 1) Kontrapunkt / 2) Ledmotiv / 3) Recitativ
+musa-0074 [Wagner] Vilket berömt orkesterstycke inleder tredje akten av Wagners Valkyrian? | 0) Valkyrieritten / 1) Brudkören / 2) Pilgrimskören / 3) Sorgmarschen
+musa-0075 [Wagner] Vilket yrke har Hans Sachs i Wagners Mästersångarna i Nürnberg? | 0) Smed / 1) Bagare / 2) Skräddare / 3) Skomakare
+musa-0076 [Ryska mästare] Vilken historisk händelse firar Tjajkovskijs berömda ouvertyr med kanonskott? | 0) Slaget vid Poltava / 1) Napoleons misslyckade invasion av Ryssland / 2) Krimkrigets slut / 3) Tsar Alexander II:s kröning
+musa-0077 [Ryska mästare] Vilken fransk sång citeras i Tjajkovskijs ouvertyr 1812? | 0) Marseljäsen / 1) Frère Jacques / 2) Sur le pont d'Avignon / 3) La Vie en rose
+musa-0078 [Ryska mästare] Vilken rik beundrarinna gav Tjajkovskij ett generöst årligt underhåll i många år? | 0) Nadezjda von Meck / 1) Katarina den stora / 2) Anna Pavlova / 3) Natalja Gontjarova
+musa-0079 [Ryska mästare] Vilken av dessa baletter komponerade Pjotr Tjajkovskij? | 0) Giselle / 1) Coppélia / 2) Eldfågeln / 3) Törnrosa
+musa-0080 [I balettsalongen] Vad heter flickan som får nötknäpparen i Tjajkovskijs balett, i de flesta uppsättningar? | 0) Odette / 1) Giselle / 2) Clara / 3) Aurora
+musa-0081 [I balettsalongen] Vilken prinsessa förvandlas till en vit svan i baletten Svansjön? | 0) Odette / 1) Odile / 2) Aurora / 3) Giselle
+musa-0082 [I balettsalongen] Vem komponerade musiken till baletten Giselle, uruppförd i Paris 1841? | 0) Adolphe Adam / 1) Léo Delibes / 2) Hector Berlioz / 3) Jacques Offenbach
+musa-0083 [I balettsalongen] Vem komponerade musiken till baletten Coppélia från 1870? | 0) Adolphe Adam / 1) Léo Delibes / 2) Camille Saint-Saëns / 3) Jules Massenet
+musa-0084 [I balettsalongen] Vilken tonsättare skrev baletten Eldfågeln 1910? | 0) Sergej Prokofjev / 1) Nikolaj Rimskij-Korsakov / 2) Igor Stravinskij / 3) Pjotr Tjajkovskij
+musa-0085 [I balettsalongen] Vad är Petrusjka i Stravinskijs balett med samma namn? | 0) En docka / 1) En prins / 2) En häst / 3) En fågel
+musa-0086 [På tå] Vem grundade balettensemblen Ballets Russes i Paris 1909? | 0) Vaslav Nijinskij / 1) Michail Fokin / 2) Anna Pavlova / 3) Sergej Djagilev
+musa-0087 [Skandalpremiärer] Vad hände i salongen vid uruppförandet av Stravinskijs Våroffer i Paris 1913? | 0) Publiken somnade / 1) Strömmen gick / 2) Orkestern vägrade spela / 3) Tumult uppstod och polis tillkallades
+musa-0088 [På tå] Vilken balett av Aram Chatjaturjan innehåller den berömda Sabeldansen? | 0) Spartacus / 1) Svansjön / 2) Gajane / 3) Petrusjka
+musa-0089 [På tå] Vilken tonsättare skrev baletten Romeo och Julia på 1930-talet? | 0) Sergej Prokofjev / 1) Igor Stravinskij / 2) Pjotr Tjajkovskij / 3) Dmitrij Sjostakovitj
+musa-0090 [Ödets ironi] Vilken sovjetisk ledare dog samma dag som tonsättaren Sergej Prokofjev, 5 mars 1953? | 0) Vladimir Lenin / 1) Nikita Chrusjtjov / 2) Josef Stalin / 3) Leonid Brezjnev
+musa-0091 [På tå] Som vad skapades Ravels Boléro ursprungligen? | 0) En filmmusik / 1) En operaouvertyr / 2) En militärmarsch / 3) Ett balettstycke
+musa-0092 [Symfoniskt] Vem komponerade symfonin Från Nya världen 1893? | 0) Bedřich Smetana / 1) Leoš Janáček / 2) Antonín Dvořák / 3) Gustav Mahler
+musa-0093 [Symfoniskt] Vilken flod skildrar Smetanas berömda tondikt Moldau? | 0) Donau / 1) Elbe / 2) Vltava / 3) Oder
+musa-0094 [Symfoniskt] I vilken samling symfoniska dikter av Bedřich Smetana ingår Moldau? | 0) Má vlast / 1) Slaviska danser / 2) Slaviska rapsodier / 3) Tavlor på en utställning
+musa-0095 [Symfoniskt] Vilken tonsättare skrev pianosviten Tavlor på en utställning 1874? | 0) Nikolaj Rimskij-Korsakov / 1) Modest Musorgskij / 2) Pjotr Tjajkovskij / 3) Sergej Rachmaninov
+musa-0096 [Symfoniskt] Vilken fransk tonsättare gjorde 1922 en berömd orkestrering av pianosviten Tavlor på en utställning? | 0) Maurice Ravel / 1) Claude Debussy / 2) Camille Saint-Saëns / 3) Erik Satie
+musa-0097 [Symfoniskt] I vilken opera ingår orkesterstycket Humlans flykt? | 0) Guldtuppen / 1) Sagan om tsar Saltan / 2) Snöflickan / 3) Sadko
+musa-0098 [Orkesterverk] Vem komponerade Humlans flykt? | 0) Modest Musorgskij / 1) Pjotr Tjajkovskij / 2) Nikolaj Rimskij-Korsakov / 3) Aleksandr Borodin
+musa-0099 [Dubbla yrken] Vilket vetenskapsområde var tonsättaren Aleksandr Borodin professor i? | 0) Astronomi / 1) Botanik / 2) Matematik / 3) Kemi
+musa-0100 [Orkesterverk] Vilken av Camille Saint-Saëns symfonier kallas orgelsymfonin? | 0) Nr 3 / 1) Nr 1 / 2) Nr 5 / 3) Nr 9
+musa-0101 [Orkesterverk] Vilken filosofs verk inspirerade Richard Strauss tondikt Also sprach Zarathustra från 1896? | 0) Arthur Schopenhauer / 1) Friedrich Nietzsche / 2) Immanuel Kant / 3) Søren Kierkegaard
+musa-0102 [Orkesterverk] Vem komponerade marschen Pomp and Circumstance nr 1 år 1901? | 0) Edward Elgar / 1) Gustav Holst / 2) Ralph Vaughan Williams / 3) Benjamin Britten
+musa-0103 [Orkesterverk] Vilken planet saknar en egen sats i Gustav Holsts orkestersvit Planeterna? | 0) Jorden / 1) Mars / 2) Saturnus / 3) Neptunus
+musa-0104 [Orkesterverk] Hur många satser har Gustav Holsts orkestersvit Planeterna? | 0) Fem / 1) Åtta / 2) Nio / 3) Sju
+musa-0105 [Impressionister] Vilket verk av Claude Debussy från 1894 blev hans första stora framgång? | 0) La mer / 1) Förspel till en fauns eftermiddag / 2) Pelléas et Mélisande / 3) Clair de lune
+musa-0106 [Impressionister] Med vilken musikstil förknippas Claude Debussy, trots att han själv avfärdade termen? | 0) Serialism / 1) Impressionism / 2) Minimalism / 3) Verism
+musa-0107 [Impressionister] Vad heter Debussys orkesterverk om havet från 1905? | 0) L'eau / 1) La plage / 2) Les vagues / 3) La mer
+musa-0108 [Impressionister] Vilka korta pianostycken från 1888 är Erik Satie mest känd för? | 0) Nocturner / 1) Préludes / 2) Gymnopédies / 3) Arabesker
+musa-0109 [Impressionister] Vad heter Maurice Ravels pianostycke Pavane pour une infante défunte på svenska? | 0) Dans för en drottning / 1) Vals för en saknad vän / 2) Sorgmarsch för en kung / 3) Pavane för en död prinsessa
+musa-0110 [Körklassiker] Från vilken tid kommer dikterna i Carmina Burana, tonsatta 1937? | 0) Antiken / 1) Medeltiden / 2) Renässansen / 3) Romantiken
+musa-0111 [Körklassiker] Vem tonsatte Carmina Burana, uruppförd 1937? | 0) Richard Strauss / 1) Carl Orff / 2) Paul Hindemith / 3) Kurt Weill
+musa-0112 [I konserthuset] Vilken prestigefylld tjänst fick Gustav Mahler i Wien 1897? | 0) Ledare för Hovoperan / 1) Kapellmästare i Stefansdomen / 2) Rektor för konservatoriet / 3) Dirigent för Wiener Sängerknaben
+musa-0113 [Nordiska toner] Vad heter Jean Sibelius hem i Träskända, där han komponerade och i dag finns ett museum? | 0) Ainola / 1) Troldhaugen / 2) Sommarhagen / 3) Villa Lante
+musa-0114 [Nordiska toner] Hur många symfonier komponerade Jean Sibelius? | 0) Fem / 1) Sju / 2) Nio / 3) Elva
+musa-0115 [Född i …] I vilken stad föddes Jean Sibelius 1865? | 0) Helsingfors / 1) Åbo / 2) Borgå / 3) Tavastehus
+musa-0116 [Nordiska toner] Vilket orkesterstycke av Jean Sibelius har ett franskt namn som betyder sorgsen vals? | 0) Valse lente / 1) Valse noble / 2) Valse brillante / 3) Valse triste
+musa-0117 [Nordiska toner] Vad heter Edvard Griegs villa vid Bergen, där han bosatte sig 1885? | 0) Ainola / 1) Lysøen / 2) Troldhaugen / 3) Gamlehaugen
+musa-0118 [Nordiska toner] I vilken tonart går Edvard Griegs berömda pianokonsert? | 0) a-moll / 1) C-dur / 2) d-moll / 3) Ess-dur
+musa-0119 [Nordiska toner] I vilken tysk stad studerade Edvard Grieg vid konservatoriet från 15 års ålder? | 0) Berlin / 1) München / 2) Dresden / 3) Leipzig
+musa-0120 [Norden runt] I vilken amerikansk delstat grundade violinisten Ole Bull bosättningen New Norway 1852? | 0) Pennsylvania / 1) Minnesota / 2) Wisconsin / 3) Iowa
+musa-0121 [Norden runt] Vilken tonsättares musik var norska sopranen Kirsten Flagstad främst känd för att tolka? | 0) Richard Wagners / 1) Giuseppe Verdis / 2) Edvard Griegs / 3) Giacomo Puccinis
+musa-0122 [Norden runt] Vilken dansk tonsättare skrev Tango Jalousie, en av världens mest spelade melodier? | 0) Carl Nielsen / 1) Hans Christian Lumbye / 2) Niels W. Gade / 3) Jacob Gade
+musa-0123 [Norden runt] Vilket glatt stycke är dansken Hans Christian Lumbye mest känd för? | 0) Radetzkymarschen / 1) Champagnegaloppen / 2) Kejsarvalsen / 3) Annenpolkan
+musa-0124 [Norden runt] Vilken opera av Carl Nielsen räknas som Danmarks nationalopera? | 0) Maskarade / 1) Saul og David / 2) Aladdin / 3) Drot og Marsk
+musa-0125 [Svenska tonsättare] Vilket annat yrke hade tonsättaren Franz Berwald, som drev ett medicinskt gymnastikinstitut? | 0) Ortoped / 1) Tandläkare / 2) Apotekare / 3) Fältskär
+musa-0126 [Svenska tonsättare] Vilken svensk tonsättare kallas ofta den svenska musikens fader? | 0) Franz Berwald / 1) Carl Michael Bellman / 2) Joseph Martin Kraus / 3) Johan Helmich Roman
+musa-0127 [Svenska tonsättare] Vilken orkester var Wilhelm Stenhammar chefsdirigent för 1907–1922? | 0) Kungliga Filharmonikerna / 1) Göteborgs Symfoniker / 2) Hovkapellet / 3) Sveriges Radios symfoniorkester
+musa-0128 [Svenska tonsättare] Vilket landskap förknippas med Wilhelm Peterson-Berger och hans Frösöblomster? | 0) Dalarna / 1) Hälsingland / 2) Värmland / 3) Jämtland
+musa-0129 [Svenska röster] Vilket New York-operahus invigde den svenska sopranen Kristina Nilsson 1883? | 0) Carnegie Hall / 1) Metropolitan Opera / 2) New York City Opera / 3) Radio City Music Hall
+musa-0130 [Svenska röster] I vilket landskap föddes operasångerskan Birgit Nilsson 1918? | 0) Småland / 1) Halland / 2) Blekinge / 3) Skåne
+musa-0131 [Svensk jazz] Vilken svensk jazzpianist gav 1964 ut albumet Jazz på svenska? | 0) Jan Johansson / 1) Bengt Hallberg / 2) Esbjörn Svensson / 3) Lars Gullin
+musa-0132 [Svensk jazz] Vilket stycke inleder Jan Johanssons album Jazz på svenska? | 0) Visa från Utanmyra / 1) Emigrantvisa / 2) Polska från Bingsjö / 3) Gånglåt från Mockfjärd
+musa-0133 [Svensk jazz] Med vilken amerikansk jazzlegend samarbetade sångerskan Alice Babs från 1963? | 0) Count Basie / 1) Benny Goodman / 2) Duke Ellington / 3) Louis Armstrong
+musa-0134 [Jazzklubben] Vilket år gjordes de första kända jazzinspelningarna, av Original Dixieland Jass Band? | 0) 1917 / 1) 1899 / 2) 1929 / 3) 1936
+musa-0135 [Jazzklubben] Vilken sångstil, med ordlösa stavelser, var Louis Armstrong en av de första att ägna sig åt? | 0) Jojk / 1) Jodel / 2) Scatsång / 3) Rap
+musa-0136 [Jazzklubben] Vilket datum uppgav Louis Armstrong ofta som sin födelsedag? | 0) 1 januari 1900 / 1) 4 juli 1900 / 2) 25 december 1899 / 3) 4 augusti 1901
+musa-0137 [Jazzklubben] På vilken klubb i Harlem fick Duke Ellingtons orkester sitt genombrott 1927? | 0) Savoy Ballroom / 1) Birdland / 2) Cotton Club / 3) Village Vanguard
+musa-0138 [Jazzklubben] I vilken stad föddes Duke Ellington 1899? | 0) New Orleans / 1) Chicago / 2) Kansas City / 3) Washington D.C.
+musa-0139 [Jazzklubben] Vem komponerade jazzstandarden Take the A Train 1941? | 0) Billy Strayhorn / 1) Duke Ellington / 2) Count Basie / 3) Fats Waller
+musa-0140 [Blå toner] Vad syftar A:et i jazzlåten Take the A Train på? | 0) En tunnelbanelinje i New York / 1) En betygsgrad / 2) En ton i skalan / 3) En motorväg i Kalifornien
+musa-0141 [Blå toner] Vilken hederstitel fick orkesterledaren Benny Goodman? | 0) King of Jazz / 1) The Duke / 2) The Count / 3) King of Swing
+musa-0142 [Blå toner] Vilket instrument spelade orkesterledaren Benny Goodman? | 0) Klarinett / 1) Trumpet / 2) Trombon / 3) Saxofon
+musa-0143 [Blå toner] Över vilket vatten försvann orkesterledaren Glenn Miller 1944? | 0) Nordsjön / 1) Atlanten / 2) Medelhavet / 3) Engelska kanalen
+musa-0144 [Blå toner] Vilken storbandsledare spelade in In the Mood och Moonlight Serenade? | 0) Duke Ellington / 1) Benny Goodman / 2) Glenn Miller / 3) Count Basie
+musa-0145 [Blå toner] Vad var speciellt med Dizzy Gillespies trumpet? | 0) Den var gjord av plast / 1) Den hade två klockstycken / 2) Den saknade ventiler / 3) Klockstycket var böjt uppåt
+musa-0146 [Jazzlegender] Vilken jazzmusiker gav 1959 ut Kind of Blue, världens mest sålda jazzskiva? | 0) John Coltrane / 1) Dave Brubeck / 2) Charles Mingus / 3) Miles Davis
+musa-0147 [Jazzlegender] Vilken saxofonist spelade 1959 in den banbrytande låten Giant Steps? | 0) Charlie Parker / 1) John Coltrane / 2) Sonny Rollins / 3) Stan Getz
+musa-0148 [Jazzlegender] Vilken jazzsångerska kallades Lady Day? | 0) Ella Fitzgerald / 1) Billie Holiday / 2) Sarah Vaughan / 3) Nina Simone
+musa-0149 [Smeknamn] Vilken hedersbenämning fick Ella Fitzgerald? | 0) The Queen of Soul / 1) The First Lady of Jazz / 2) The Divine One / 3) Lady Day
+musa-0150 [Jazzlegender] I vilken taktart går Dave Brubeck-kvartettens Take Five? | 0) 3/4 / 1) 6/8 / 2) 7/8 / 3) 5/4
+musa-0151 [Jazzlegender] Vem komponerade jazzlåten Take Five, utgiven på albumet Time Out 1959? | 0) Dave Brubeck / 1) Miles Davis / 2) Herbie Hancock / 3) Paul Desmond
+musa-0152 [Jazzlegender] Vad hände med gitarristen Django Reinhardts vänstra hand när han var 18 år? | 0) Den krossades i en olycka / 1) Två fingrar skadades i en brand / 2) Han förlorade tummen / 3) Den förlamades av polio
+musa-0153 [All that jazz] Vilken violinist spelade med Django Reinhardt i Franska Hotkvintetten? | 0) Jean-Luc Ponty / 1) Yehudi Menuhin / 2) Joe Venuti / 3) Stéphane Grappelli
+musa-0154 [Ragtime] Vilket stycke av Scott Joplin blev ragtimens första stora hit 1899? | 0) Maple Leaf Rag / 1) The Entertainer / 2) Elite Syncopations / 3) Solace
+musa-0155 [Ragtime] I vilken Oscarsbelönad film från 1973 blev Scott Joplins The Entertainer världsberömd? | 0) Gudfadern / 1) Butch Cassidy och Sundance Kid / 2) Blåsningen / 3) Borta med vinden
+musa-0156 [All that jazz] Vilken jazzstil fick sitt namn från ett album av Ornette Coleman 1960? | 0) Freejazz / 1) Hardbop / 2) Fusion / 3) Cool jazz
+musa-0157 [All that jazz] Vilket jazzskivbolag bildades i New York 1939 av Alfred Lion och Max Margulis? | 0) Verve / 1) Impulse! / 2) Blue Note / 3) Columbia
+musa-0158 [Instrumentkunskap] Vad är speciellt med oboens munstycke? | 0) Det är kopparformat / 1) Det saknar rörblad / 2) Det har dubbelt rörblad / 3) Det har enkelt rörblad
+musa-0159 [Instrumentkunskap] Vilket av dessa träblåsinstrument har enkelt rörblad? | 0) Oboe / 1) Klarinett / 2) Fagott / 3) Engelskt horn
+musa-0160 [Instrumentkunskap] Vilket stort träblåsinstrument har ett resonansrör som är vikt dubbelt? | 0) Klarinett / 1) Fagott / 2) Oboe / 3) Tvärflöjt
+musa-0161 [Instrumentkunskap] Från vilket instrument utvecklades valthornet? | 0) Lurar / 1) Jakthornet / 2) Trumpeten / 3) Tuban
+musa-0162 [Instrumentkunskap] Vilket bleckblåsinstrument spelas med en dragbygel? | 0) Trombon / 1) Trumpet / 2) Tuba / 3) Valthorn
+musa-0163 [Instrumentkunskap] Vad betyder det italienska ordet trombone ordagrant? | 0) Långt rör / 1) Stor trumpet / 2) Djup röst / 3) Dragen ton
+musa-0164 [I orkesterdiket] Vilket instrument är stråkfamiljens altmedlem? | 0) Cello / 1) Kontrabas / 2) Violin / 3) Viola
+musa-0165 [I orkesterdiket] Hur många pedaler har en pedalharpa? | 0) Sju / 1) Två / 2) Fem / 3) Tolv
+musa-0166 [I orkesterdiket] Hur spelas ett theremin? | 0) Med stråke / 1) Genom att man blåser / 2) Med fötterna / 3) Utan att man rör instrumentet
+musa-0167 [I orkesterdiket] Vilket år uppfanns det elektroniska instrumentet theremin? | 0) 1889 / 1) 1948 / 2) 1919 / 3) 1965
+musa-0168 [I orkesterdiket] Vilken amerikansk statsman uppfann glasharmonikan 1763? | 0) Benjamin Franklin / 1) Thomas Jefferson / 2) George Washington / 3) Alexander Hamilton
+musa-0169 [I orkesterdiket] Vad slår man på när man spelar xylofon? | 0) Metallrör / 1) Glasskålar / 2) Träplattor / 3) Trumskinn
+musa-0170 [Instrumentlådan] Vilket klaverinstrument har metallstavar i stället för strängar? | 0) Cembalo / 1) Klavikord / 2) Celesta / 3) Spinett
+musa-0171 [Instrumentlådan] Vad är timpani det italienska ordet för? | 0) Pukor / 1) Cymbaler / 2) Trianglar / 3) Klockor
+musa-0172 [Instrumentlådan] Vilket stråkinstrument kallas också basfiol eller ståbas? | 0) Kontrabas / 1) Cello / 2) Viola da gamba / 3) Altfiol
+musa-0173 [Instrumentlådan] Vilka instrument ingår i en klassisk stråkkvartett? | 0) Fyra violiner / 1) Violin, viola, cello och kontrabas / 2) Två violiner och två celli / 3) Två violiner, viola och cello
+musa-0174 [Instrumentlådan] Ungefär hur många musiker består en symfoniorkester av? | 0) 60–150 / 1) 10–20 / 2) 25–40 / 3) 200–300
+musa-0175 [Noterna säger] Vad betyder tempobeteckningen presto? | 0) Mycket hastigt / 1) Måttligt / 2) Sakta / 3) Allvarligt
+musa-0176 [Noterna säger] Vad betyder tempobeteckningen adagio? | 0) Glatt och hastigt / 1) Sakta / 2) Livligt / 3) Mycket hastigt
+musa-0177 [Noterna säger] Vad betyder tempobeteckningen andante? | 0) Mycket hastigt / 1) Fritt i tempot / 2) Lugnt gående / 3) Gradvis snabbare
+musa-0178 [Noterna säger] Vad innebär det när en ton ska spelas staccato? | 0) Den ska hållas ut extra länge / 1) Den ska spelas kort och avskild / 2) Den ska spelas starkt / 3) Den ska bindas till nästa ton
+musa-0179 [Noterna säger] Vad betyder legato i noter? | 0) Tonerna ska bindas samman / 1) Tonerna ska spelas korta / 2) Starkt och tydligt / 3) Gradvis svagare
+musa-0180 [Noterna säger] Vad gör en stråkmusiker när det står pizzicato i noterna? | 0) Spelar med stråkens träsida / 1) Spelar så tyst som möjligt / 2) Knäpper på strängarna / 3) Slår på instrumentkroppen
+musa-0181 [Musikens ABC] Vad betyder en fermat, en punkt med en båge över, i noter? | 0) Tonen ska upprepas / 1) Tonen ska spelas en oktav högre / 2) Stycket ska börja om / 3) Tonen ska hållas ut längre
+musa-0182 [Musikens ABC] Vad betyder tutti i ett orkesterstycke? | 0) Alla spelar / 1) En spelar ensam / 2) Paus för alla / 3) Sista takten
+musa-0183 [Musikens ABC] Vad kallas noterna där alla stämmor i ett verk står under varandra, som dirigenten läser? | 0) Libretto / 1) Partitur / 2) Ackordblad / 3) Repertoar
+musa-0184 [Musikens ABC] Vad kallas texten till en opera? | 0) Libretto / 1) Partitur / 2) Prolog / 3) Synopsis
+musa-0185 [Musikens ABC] Vad kallas den talsång i opera där textens rytm styr melodin? | 0) Aria / 1) Duett / 2) Recitativ / 3) Kavatina
+musa-0186 [Musikens ABC] Vad kallas det inledande orkesterstycket till en opera? | 0) Final / 1) Kadens / 2) Coda / 3) Ouvertyr
+musa-0187 [På notpappret] Vad betyder opus, som ofta står före numret på ett musikverk? | 0) Nummer / 1) Samling / 2) Verk / 3) Utgåva
+musa-0188 [På notpappret] Vad är frekvensförhållandet mellan två toner som ligger en oktav från varandra? | 0) 3:2 / 1) 2:1 / 2) 4:3 / 3) 5:4
+musa-0189 [På notpappret] Vad kallas virtuosa utsmyckningar i sång med snabba löpningar och drillar? | 0) Koloratur / 1) Vibrato / 2) Falsett / 3) Glissando
+musa-0190 [På notpappret] Vad kallas en förskjutning av betoningen i takten, typisk för jazz och ragtime? | 0) Synkop / 1) Fermat / 2) Tremolo / 3) Kadens
+musa-0191 [I operalogen] Vilken sorts sångare var 1700-talsstjärnan Farinelli? | 0) Basso profondo / 1) Barytonsångare / 2) Kastratsångare / 3) Gosssopran
+musa-0192 [Stora röster] I vilken italiensk stad föddes och dog tenoren Luciano Pavarotti? | 0) Modena / 1) Neapel / 2) Milano / 3) Verona
+musa-0193 [Stora röster] Vilken tenor bildade De tre tenorerna tillsammans med Luciano Pavarotti och Plácido Domingo? | 0) Andrea Bocelli / 1) Enrico Caruso / 2) José Carreras / 3) Roberto Alagna
+musa-0194 [Stora röster] I vilken stad framträdde De tre tenorerna för första gången 1990? | 0) Rom / 1) Paris / 2) Barcelona / 3) Los Angeles
+musa-0195 [Stora röster] I vilken stad föddes operasångerskan Maria Callas 1923? | 0) Aten / 1) New York / 2) Paris / 3) Milano
+musa-0196 [Stora röster] Vilket smeknamn fick sopranen Maria Callas? | 0) La Stupenda / 1) Bel Canto / 2) La Divina / 3) La Diva Assoluta
+musa-0197 [Stora röster] Vilken italiensk tenor var en av de första stjärnorna på grammofonskiva i början av 1900-talet? | 0) Luciano Pavarotti / 1) Beniamino Gigli / 2) Mario Lanza / 3) Enrico Caruso
+musa-0198 [På podiet] Vilken orkester utsågs Herbert von Karajan till chefsdirigent på livstid för 1954? | 0) Berliner Philharmoniker / 1) Wiener Philharmoniker / 2) London Symphony Orchestra / 3) Concertgebouworkestern
+musa-0199 [På podiet] Vem skrev musiken till musikalen West Side Story från 1957? | 0) George Gershwin / 1) Leonard Bernstein / 2) Richard Rodgers / 3) Cole Porter
+musa-0200 [På podiet] Vilken Shakespearepjäs är West Side Story en nytolkning av? | 0) Hamlet / 1) Romeo och Julia / 2) Othello / 3) En midsommarnattsdröm
+musa-0201 [På podiet] Vilken italiensk dirigent ansågs allmänt vara sin tids störste och var känd för sitt fotografiska minne? | 0) Claudio Abbado / 1) Arturo Toscanini / 2) Riccardo Muti / 3) Carlo Maria Giulini
+musa-0202 [Virtuoser] Vilket instrument spelar Yo-Yo Ma? | 0) Violin / 1) Piano / 2) Gitarr / 3) Cello
+musa-0203 [Virtuoser] Vilken kanadensisk pianist slog igenom 1955 med en inspelning av Bachs Goldbergvariationer? | 0) Glenn Gould / 1) Oscar Peterson / 2) Vladimir Horowitz / 3) Arthur Rubinstein
+musa-0204 [Operahus] I vilken stad ligger operahuset La Scala? | 0) Rom / 1) Venedig / 2) Milano / 3) Neapel
+musa-0205 [Operahus] I vilket område i London ligger Royal Opera House? | 0) Soho / 1) Kensington / 2) Covent Garden / 3) Westminster
+musa-0206 [Operahus] I vilken stad ligger konserthuset Carnegie Hall? | 0) Boston / 1) Chicago / 2) New York / 3) Philadelphia
+musa-0207 [Operahus] Med vilken tonsättares opera invigdes La Scala 1778? | 0) Wolfgang Amadeus Mozart / 1) Antonio Salieri / 2) Christoph Willibald Gluck / 3) Giuseppe Verdi
+musa-0208 [Opera på engelska] I vilken amerikansk stad utspelar sig operan Porgy och Bess? | 0) Charleston / 1) New Orleans / 2) Atlanta / 3) Memphis
+musa-0209 [Opera på engelska] Vem komponerade operan Porgy och Bess från 1935? | 0) Leonard Bernstein / 1) Aaron Copland / 2) George Gershwin / 3) Scott Joplin
+musa-0210 [Avantgarde] Vad hör publiken i John Cages verk 4′33″ från 1952? | 0) Ett enda ackord / 1) Fågelsång / 2) En ensam trumma / 3) Tystnad
+musa-0211 [I konserthuset] Vilken amerikansk tonsättare skrev Adagio för stråkar 1936? | 0) Samuel Barber / 1) Aaron Copland / 2) Charles Ives / 3) Leonard Bernstein
+musa-0212 [1900-talets mästare] Vilken stad skildrar Dmitrij Sjostakovitjs sjunde symfoni belägringen av? | 0) Stalingrad / 1) Moskva / 2) Kiev / 3) Leningrad
+musa-0213 [1900-talets mästare] Med vilket begrepp förknippas Arnold Schönbergs nyskapande musik? | 0) Impressionism / 1) Minimalism / 2) Atonalitet / 3) Verism
+musa-0214 [1900-talets mästare] Från vilket land kommer tonsättaren Arvo Pärt? | 0) Lettland / 1) Finland / 2) Litauen / 3) Estland
+musa-0215 [1900-talets mästare] Vilken musikstil är amerikanen Philip Glass mest känd för? | 0) Minimalism / 1) Serialism / 2) Bebop / 3) Impressionism
+musa-0216 [1900-talets mästare] Till vilket land flyttade Sergej Rachmaninov och levde till sin död 1943? | 0) Frankrike / 1) USA / 2) Schweiz / 3) Storbritannien
+musa-0217 [Wienervals] Vem komponerade operetten Läderlappen? | 0) Franz Lehár / 1) Jacques Offenbach / 2) Johann Strauss den äldre / 3) Johann Strauss den yngre
+musa-0218 [Wienervals] Vem komponerade Radetzkymarschen 1848? | 0) Johann Strauss den yngre / 1) Johann Strauss den äldre / 2) Franz von Suppé / 3) Joseph Haydn
+musa-0219 [Wienervals] Vad gör publiken traditionellt när Radetzkymarschen spelas? | 0) Reser sig och sjunger / 1) Klappar i takt / 2) Viftar med näsdukar / 3) Visslar melodin
+musa-0220 [Wienervals] Vilken dans förknippas sedan Moulin Rouge med galoppen ur Offenbachs Orfeus i underjorden? | 0) Cancan / 1) Tango / 2) Polka / 3) Charleston
+musa-0221 [I operalogen] Vem komponerade sagooperan Hans och Greta? | 0) Richard Strauss / 1) Engelbert Humperdinck / 2) Carl Maria von Weber / 3) Max Bruch
+musa-0222 [I operalogen] Vilken fransk tonsättare skrev operan Faust 1859? | 0) Hector Berlioz / 1) Jules Massenet / 2) Georges Bizet / 3) Charles Gounod
+musa-0223 [I operalogen] Vilken Puccinioperas tenoraria heter Nessun dorma? | 0) Tosca / 1) La Bohème / 2) Turandot / 3) Madama Butterfly
+musa-0224 [Aria och akt] Vad kallas det mest kända numret, Va, pensiero, i Verdis opera Nabucco? | 0) Zigenarkören / 1) Pilgrimskören / 2) Fångarnas kör / 3) Triumfmarschen
+musa-0225 [På tå] Vid vilken högtid börjar handlingen i baletten Nötknäpparen? | 0) Jul / 1) Påsk / 2) Nyår / 3) Midsommar
+musa-0226 [Wolfgang Amadeus] Vid vilken ålder spelade Mozart för kejsaren i Wien? | 0) Tolv år / 1) Tre år / 2) Femton år / 3) Sex år
+musa-0227 [Barocken] I vilket land tillbringade Georg Friedrich Händel större delen av sitt liv? | 0) Italien / 1) England / 2) Frankrike / 3) Nederländerna
+musa-0228 [Barocken] För vilket instrument skrev Bach sin berömda Toccata och fuga i d-moll? | 0) Cembalo / 1) Violin / 2) Orgel / 3) Luta
+musa-0229 [Chopin] Vilket instrument skrev Frédéric Chopin nästan all sin musik för? | 0) Violin / 1) Orgel / 2) Piano / 3) Cello
+musa-0230 [Pianopoeter] Vilken tonsättare skrev de ungerska rapsodierna för piano? | 0) Béla Bartók / 1) Johannes Brahms / 2) Franz Liszt / 3) Zoltán Kodály
+musa-0231 [På notpappret] Vad kallas ett solosångnummer med ackompanjemang i en opera? | 0) Aria / 1) Recitativ / 2) Kör / 3) Ouvertyr
+musa-0232 [På notpappret] Vad skiljer ett oratorium från en opera? | 0) Det framförs inte sceniskt / 1) Det saknar kör / 2) Det sjungs alltid på latin / 3) Det har ingen orkester
+musa-0233 [Musiklektionen] Vad kallas den lättare formen av musikteater med sång och talad dialog, som Läderlappen? | 0) Oratorium / 1) Operett / 2) Kantat / 3) Opera seria
+musa-0234 [Musiklektionen] Hur många toner består en kromatisk skala av? | 0) 7 / 1) 8 / 2) 24 / 3) 12
+musa-0235 [Musiklektionen] Vilken känd barnvisa sjungs ofta som kanon? | 0) Blinka lilla stjärna / 1) Bä, bä, vita lamm / 2) Imse vimse spindel / 3) Broder Jakob
+musa-0236 [På podiet] Vilken tonsättare introducerade taktpinnen på en konsert i Dresden 1817? | 0) Felix Mendelssohn / 1) Ludwig van Beethoven / 2) Carl Maria von Weber / 3) Richard Wagner
+musa-0237 [Instrumentlådan] Varifrån kommer namnet på flygeln, den liggande formen av piano? | 0) Tyskans ord för vinge / 1) Franskans ord för flygande / 2) Ett pianomärke / 3) Latinets ord för låda
+musa-0238 [Klingande ting] Vilken instrumentgrupp hör trumpet, trombon och tuba till? | 0) Träblås / 1) Slagverk / 2) Bleckblås / 3) Stråk
+musa-0239 [Klingande ting] Hur bildas tonen i ett bleckblåsinstrument? | 0) Med läpparna mot ett munstycke / 1) Med ett rörblad / 2) Genom att luft blåses mot en kant / 3) Med en bälg
+musa-0240 [All that jazz] Vilket instrument spelade bebopgiganten Charlie Parker? | 0) Trumpet / 1) Tenorsaxofon / 2) Altsaxofon / 3) Klarinett
+musa-0241 [All that jazz] Ungefär hur många musiker har ett storband? | 0) 4–6 / 1) 10–20 / 2) 30–40 / 3) Över 60
+musa-0242 [Ludwig van B] Vilken europeisk hymn bygger sedan 1972 på finalen i Beethovens nionde symfoni? | 0) Olympiska hymnen / 1) FN:s hymn / 2) Champions League-hymnen / 3) Europahymnen
+musa-0243 [Wolfgang Amadeus] Vilken spansk sagofigur, en ökänd kvinnotjusare, är förebild för Mozarts Don Giovanni? | 0) Don Quijote / 1) Don Juan / 2) El Cid / 3) Figaro
+musa-0244 [Wolfgang Amadeus] Vad hette kvinnan som Mozart gifte sig med 1782? | 0) Nannerl Mozart / 1) Aloysia Lange / 2) Constanze Weber / 3) Clara Wieck
+musa-0245 [I konserthuset] Vilken tonsättare brukar tillskrivas att ha skapat symfonin som vi känner den i dag? | 0) Johann Sebastian Bach / 1) Ludwig van Beethoven / 2) Joseph Haydn / 3) Antonio Vivaldi
+musa-0246 [I konserthuset] Hur många symfonier skrev Wolfgang Amadeus Mozart enligt den vanliga numreringen? | 0) 9 / 1) 41 / 2) 27 / 3) 104
+musa-0247 [Ludwig van B] Hur många symfonier skrev Ludwig van Beethoven? | 0) Sju / 1) Tolv / 2) 41 / 3) Nio
+musa-0248 [Röstlägen] Vad kallas den manliga sångröst som har det lägsta röstomfånget? | 0) Baryton / 1) Tenor / 2) Bas / 3) Kontratenor
+musa-0249 [Röstlägen] Vad kallas det högsta manliga röstläget, vanligt i barockmusik? | 0) Kontratenor / 1) Tenor / 2) Baryton / 3) Bas
+musa-0250 [Röstlägen] Vad kallas det mörkare kvinnliga röstläget, under sopranen i en kör? | 0) Tenor / 1) Diskant / 2) Bas / 3) Alt
+musa-0251 [Klingande ting] Vilket instrument är hälften så stort som en tvärflöjt och klingar en oktav högre? | 0) Piccolaflöjt / 1) Blockflöjt / 2) Panflöjt / 3) Altflöjt
+musa-0252 [All that jazz] Med vilken trumpetare spelade Ella Fitzgerald in albumet Ella and Louis 1956? | 0) Dizzy Gillespie / 1) Miles Davis / 2) Chet Baker / 3) Louis Armstrong
+musa-0253 [Jazzens värld] Vilken tidig jazzstil uppstod ur ragtime på 1910-talet och förknippas med New Orleans? | 0) Bebop / 1) Swing / 2) Dixieland / 3) Cool jazz
+musa-0254 [I konserthuset] Vilken samling orkesterdanser hör till Antonín Dvořáks mest kända verk? | 0) Slaviska danser / 1) Ungerska danser / 2) Norska danser / 3) Polovtsiska danser
+musa-0255 [Jazzens värld] Vilket instrument spelade Louis Armstrong? | 0) Saxofon / 1) Trumpet / 2) Trombon / 3) Klarinett
+musa-0256 [Musiklektionen] Vad betyder tempobeteckningen allegro? | 0) Mycket långsamt / 1) Måttligt gående / 2) Glatt, hastigt / 3) Allvarligt, tungt
+musa-0257 [Musiklektionen] Vad gör korsförtecknet ♯ med en ton? | 0) Sänker den ett halvt tonsteg / 1) Höjer den en oktav / 2) Förlänger den / 3) Höjer den ett halvt tonsteg
+musa-0258 [Musiklektionen] Vilken klav används vanligen för låga toner, till exempel i pianots vänsterhandsstämma? | 0) Diskantklav / 1) Altklav / 2) Basklav / 3) Tenorklav
+musa-0259 [Notkunskap] Vilket är det längsta notvärdet som har en egen symbol? | 0) Halvnot / 1) Fjärdedelsnot / 2) Helnot / 3) Åttondelsnot
+musa-0260 [Notkunskap] Vad kallas ett musikverk för ett soloinstrument och orkester? | 0) Symfoni / 1) Konsert / 2) Sonat / 3) Svit
+musa-0261 [Aria och akt] Vad betyder primadonna, titeln på operans främsta stjärna? | 0) Första damen / 1) Den gudomliga / 2) Sångfågeln / 3) Den älskade
+musa-0262 [På podiet] Vilket tilltalsord används på många språk till dirigenter? | 0) Maestro / 1) Monsieur / 2) Signore / 3) Don
+musa-0263 [Wolfgang Amadeus] Hur gammal blev Wolfgang Amadeus Mozart? | 0) 35 år / 1) 27 år / 2) 46 år / 3) 59 år
+musa-0264 [I konserthuset] Från vilket land kom tonsättaren Antonín Dvořák? | 0) Polen / 1) Ungern / 2) Tjeckien / 3) Slovakien

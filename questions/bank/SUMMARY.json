@@ -1,32 +1,43 @@
 {
  "built": "2026-12-19",
- "active": 2573,
- "dropped": 34,
- "blind_pending": 159,
- "duplicates_pending": 228,
+ "active": 15025,
+ "dropped": 78,
+ "blind_pending": 0,
+ "duplicates_pending": 0,
  "by_category": {
-  "Geografi": 308,
-  "Sport och spel": 294,
-  "Djur och natur": 258,
-  "Musik": 232,
-  "Film och tv": 227,
-  "Mat och dryck": 218,
-  "Historia": 214,
-  "Samhälle": 194,
-  "Språk": 184,
-  "Vetenskap": 181,
-  "Litteratur": 123,
-  "Konst och kultur": 100,
-  "Kropp och knopp": 40
+  "Musik": 767,
+  "Geografi": 754,
+  "Sport": 714,
+  "Språk och ord": 712,
+  "Film": 710,
+  "Kropp och knopp": 707,
+  "Mat och dryck": 706,
+  "Historia": 677,
+  "Djur": 666,
+  "Litteratur": 651,
+  "Natur och väder": 614,
+  "Vardag och traditioner": 598,
+  "Vetenskap": 595,
+  "Konst och design": 584,
+  "Spel": 578,
+  "Flaggor och huvudstäder": 574,
+  "Företag och varumärken": 569,
+  "Rymden": 565,
+  "Barn och unga": 564,
+  "Teknik och uppfinningar": 558,
+  "Kungligheter och makthavare": 551,
+  "Mytologi och legender": 549,
+  "Tv-serier": 546,
+  "Fordon och resor": 516
  },
  "by_scope": {
-  "global": 1832,
-  "se": 539,
-  "nordic": 202
+  "global": 12672,
+  "se": 1671,
+  "nordic": 682
  },
  "by_difficulty": {
-  "1": 833,
-  "2": 1249,
-  "3": 491
+  "1": 4551,
+  "2": 7404,
+  "3": 3070
  }
 }

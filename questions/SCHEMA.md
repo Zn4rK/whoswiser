@@ -29,6 +29,7 @@ by `tools/bank.py` and can always be regenerated.
 | `source` | `{title, url, qid?}` | The article that proves the answer; `qid` is its Wikidata id, which gives the English article. Shown to players after answering. |
 | `evidence` | string | Verbatim passage from the source that contains the answer. Editorial only, never shipped to clients. |
 | `answer_aliases` | string[]? | Other spellings of the answer that occur in the evidence. |
+| `avoid_with` | string[]? | Ids of questions whose answer this question's wording gives away (and that could not be reworded). Don't serve them in the same round. |
 | `status` | `"active"` / `"dropped"` / `"quarantined"` | Only active questions are played. |
 | `status_reason` | string? | Why a question was dropped (duplicate of…, disputed fact…). |
 | `checks.evidence` | `"pass"` | The evidence was found verbatim in the source by `tools/wiki.py check`. |
@@ -50,5 +51,7 @@ SELECT id, question FROM question_fts WHERE question_fts MATCH 'Vasa';
 ## Sources and the corpus
 
 Swedish sources are checked against a local copy of Swedish Wikipedia (CirrusSearch dump 2025-12-15, built by
-`tools/corpus.py`); English sources against the live API. Fetched article texts are cached in `tools/cache/`.
-Neither the corpus nor the cache is committed; both can be rebuilt.
+`tools/corpus.py`). English sources, and some Swedish ones fetched before the dump was set up, came from the live
+API; their exact text is frozen in `sources/live-snapshot.jsonl.gz` (built by `tools/snapshot.py`), so the source
+check gives the same result later. Fetched article texts are also cached in `tools/cache/`. Neither the corpus nor
+the cache is committed; both can be rebuilt.

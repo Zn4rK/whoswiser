@@ -1,0 +1,265 @@
+sprb-0001 [Världens språk] Vilket av dessa språk är släkt med ungerskan? | 0) Rumänska / 1) Finska / 2) Slovakiska / 3) Turkiska
+sprb-0002 [Språkfamiljer] Språket på Madagaskar har många gemensamma ord med ett språk som talas på vilken ö? | 0) Sri Lanka / 1) Zanzibar / 2) Mauritius / 3) Borneo
+sprb-0003 [Tungomål] Vilken grupp av språk tillhör swahili? | 0) Bantuspråk / 1) Semitiska språk / 2) Kusjitiska språk / 3) Nilotiska språk
+sprb-0004 [Språkkartan] Vilket europeiskt språk utgör en egen gren i den indoeuropeiska språkfamiljen? | 0) Rumänska / 1) Slovenska / 2) Albanska / 3) Litauiska
+sprb-0005 [Runt jorden] Vilket av dessa språk är ett romanskt språk, släkt med latin? | 0) Ungerska / 1) Albanska / 2) Rumänska / 3) Bulgariska
+sprb-0006 [Modersmål] Vilka två levande språk utgör de baltiska språken? | 0) Lettiska och litauiska / 1) Estniska och lettiska / 2) Litauiska och polska / 3) Estniska och litauiska
+sprb-0007 [Talat språk] Från vilket europeiskt språk har afrikaans utvecklats? | 0) Tyska / 1) Engelska / 2) Nederländska / 3) Franska
+sprb-0008 [Världens språk] I vilket land är kreolspråket tok pisin ett av de officiella språken? | 0) Papua Nya Guinea / 1) Fiji / 2) Salomonöarna / 3) Vanuatu
+sprb-0009 [Språkfamiljer] I vilket land är guaraní officiellt språk och talas av omkring 80 procent av befolkningen? | 0) Uruguay / 1) Chile / 2) Peru / 3) Paraguay
+sprb-0010 [Tungomål] Vilket språk var det officiella språket i Inkariket? | 0) Nahuatl / 1) Guaraní / 2) Quechua / 3) Maya
+sprb-0011 [Språkkartan] Vilket språk talades i aztekernas rike? | 0) Quechua / 1) Guaraní / 2) Nahuatl / 3) Aymara
+sprb-0012 [Runt jorden] Vilket språk var sannolikt Jesus modersmål? | 0) Hebreiska / 1) Grekiska / 2) Arameiska / 3) Latin
+sprb-0013 [Modersmål] Vilket språk är hinduismens främsta liturgiska språk? | 0) Pali / 1) Sanskrit / 2) Tamil / 3) Hindi
+sprb-0014 [Talat språk] Vem återupplivade hebreiskan som vardagsspråk och skrev den första ordboken i modern hebreiska? | 0) Theodor Herzl / 1) Eliezer Ben-Jehuda / 2) Martin Buber / 3) Chaim Weizmann
+sprb-0015 [Världens språk] Vilket är det officiella språket i katolska kyrkans kuria i Rom? | 0) Latin / 1) Italienska / 2) Grekiska / 3) Franska
+sprb-0016 [Språkfamiljer] Vilket är det enda officiella språket i Andorra? | 0) Spanska / 1) Franska / 2) Katalanska / 3) Occitanska
+sprb-0017 [Tungomål] Vilka två officiella språk har Haiti? | 0) Spanska och haitisk kreol / 1) Franska och haitisk kreol / 2) Franska och engelska / 3) Engelska och haitisk kreol
+sprb-0018 [Språkkartan] Vilket av dessa språk är ett av Singapores fyra officiella språk? | 0) Hindi / 1) Thai / 2) Japanska / 3) Tamil
+sprb-0019 [Runt jorden] Vilket språk är det officiella språket i Pakistan, vid sidan av engelska? | 0) Urdu / 1) Hindi / 2) Punjabi / 3) Persiska
+sprb-0020 [Modersmål] Vilket språk kan hinditalande vanligen förstå i tal, eftersom det är så likt hindi? | 0) Bengali / 1) Urdu / 2) Tamil / 3) Nepali
+sprb-0021 [Talat språk] Vilken tysk präst skapade planspråket volapük, som offentliggjordes 1879? | 0) Ludwik Zamenhof / 1) Wilhelm von Humboldt / 2) Johann Martin Schleyer / 3) Jacob Grimm
+sprb-0022 [Konstgjorda språk] Vem konstruerade det klingonska språket för filmen Star Trek III? | 0) Marc Okrand / 1) J.R.R. Tolkien / 2) David J. Peterson / 3) Gene Roddenberry
+sprb-0023 [Världens språk] Vilket indianspråk använde USA:s militär som grund för en kod under andra världskriget? | 0) Cherokee / 1) Navajo / 2) Lakota / 3) Apache
+sprb-0024 [Döda språk] Vilket språk översatte biskop Wulfila bibeln till på 300-talet? | 0) Fornnordiska / 1) Gotiska / 2) Fornengelska / 3) Latin
+sprb-0025 [Döda språk] Vilket språk är det äldsta kända av de indoeuropeiska språken? | 0) Hettitiska / 1) Sanskrit / 2) Latin / 3) Fornpersiska
+sprb-0026 [Döda språk] Vilket forntida språk i Mesopotamien är inte släkt med något känt språk? | 0) Sumeriska / 1) Akkadiska / 2) Arameiska / 3) Babyloniska
+sprb-0027 [Språkfamiljer] Till vilken språkfamilj hör tamil, malayalam och telugu? | 0) Dravidiska språk / 1) Indoariska språk / 2) Austroasiatiska språk / 3) Sinotibetanska språk
+sprb-0028 [Tungomål] Vilket av dessa språk är nära besläktat med turkiska? | 0) Persiska / 1) Azerbajdzjanska / 2) Armeniska / 3) Georgiska
+sprb-0029 [Språkkartan] I vilket land har språket romani sitt ursprung? | 0) Indien / 1) Egypten / 2) Rumänien / 3) Iran
+sprb-0030 [Runt jorden] På vilket språk är jiddisch i grunden baserat? | 0) Hebreiska / 1) Tyska / 2) Polska / 3) Ryska
+sprb-0031 [Modersmål] Klickljud är vanliga i vilket av dessa språk? | 0) Afrikaans / 1) Swahili / 2) Amhariska / 3) Xhosa
+sprb-0032 [Talat språk] Vad heter det engelskbaserade kreolspråk som är lingua franca i Papua Nya Guinea? | 0) Tok pisin / 1) Bislama / 2) Papiamento / 3) Sranan tongo
+sprb-0033 [Språkvetenskap] Från vilket engelskt ord, uttalat på kinesiskt vis, kommer ordet pidgin? | 0) Pigeon / 1) Pitch / 2) Business / 3) Bargain
+sprb-0034 [Språkvetenskap] Vad betyder lingua franca ordagrant? | 0) Fritt tal / 1) Franskt språk / 2) Handelns tunga / 3) Frankisk tunga
+sprb-0035 [Språkvetenskap] Vad kallas ett språk som inte har några kända besläktade språk? | 0) Pidginspråk / 1) Kreolspråk / 2) Konstspråk / 3) Isolatspråk
+sprb-0036 [Språkvetenskap] Vad kallas ett pidginspråk som har fått egna modersmålstalare? | 0) Dialekt / 1) Kreolspråk / 2) Sociolekt / 3) Isolatspråk
+sprb-0037 [Språkvetenskap] Vad kallas en person som behärskar många språk? | 0) Polyglott / 1) Polymat / 2) Filolog / 3) Lingvist
+sprb-0038 [Världens språk] Vilket språk räknas, efter lågskotska, som engelskans närmaste levande släkting? | 0) Nederländska / 1) Frisiska / 2) Danska / 3) Tyska
+sprb-0039 [Språkfamiljer] Vilket av dessa språk är ett keltiskt språk? | 0) Bretonska / 1) Baskiska / 2) Flamländska / 3) Katalanska
+sprb-0040 [Tungomål] På vilken ö talas det keltiska språket manx? | 0) Isle of Wight / 1) Isle of Man / 2) Anglesey / 3) Jersey
+sprb-0041 [Språkkartan] Vilket språk är det officiella språket på Grönland sedan 2009? | 0) Danska / 1) Grönländska / 2) Isländska / 3) Engelska
+sprb-0042 [Nordiska språk] Vilket språk har skriven färöiska många likheter med? | 0) Danska / 1) Isländska / 2) Norska bokmål / 3) Svenska
+sprb-0043 [Runt jorden] Vilket språk är det officiella språket i Etiopien och är, efter arabiska, det mest utbredda semitiska språket? | 0) Somaliska / 1) Swahili / 2) Amhariska / 3) Tigrinja
+sprb-0044 [Modersmål] Vilket språk är indonesiskan en variant av? | 0) Malajiska / 1) Javanesiska / 2) Tagalog / 3) Thai
+sprb-0045 [Talat språk] Vilket språk är grunden för filipino, Filippinernas officiella språk? | 0) Cebuano / 1) Malajiska / 2) Tagalog / 3) Spanska
+sprb-0046 [Alfabeten] Vilken är den sista bokstaven i det grekiska alfabetet? | 0) Ypsilon / 1) Zeta / 2) Omega / 3) Psi
+sprb-0047 [Bokstavsläran] Hur många bokstäver har det nuvarande grekiska alfabetet? | 0) 22 / 1) 24 / 2) 26 / 3) 28
+sprb-0048 [Ordens ursprung] Vad syftar ordet delta i floddelta ursprungligen på? | 0) En egyptisk gud / 1) En fenicisk hamnstad / 2) En grekisk bokstav / 3) En romersk siffra
+sprb-0049 [Alfabeten] Ordet alfabet kommer av de två första bokstäverna i vilket alfabet? | 0) Det latinska / 1) Det kyrilliska / 2) Det grekiska / 3) Det gotiska
+sprb-0050 [Skriftens historia] Ur vilket folks skrift utvecklades sannolikt det grekiska alfabetet? | 0) Egyptierna / 1) Fenicierna / 2) Sumererna / 3) Etruskerna
+sprb-0051 [Bokstavsläran] Hur många bokstäver har det hebreiska alfabetet? | 0) 24 / 1) 26 / 2) 22 / 3) 28
+sprb-0052 [Skrivriktning] Åt vilket håll skrivs det hebreiska alfabetet? | 0) Från vänster till höger / 1) Från höger till vänster / 2) Uppifrån och ned / 3) Växelvis åt båda hållen
+sprb-0053 [Alfabeten] Hur många bokstäver har det arabiska alfabetet? | 0) 22 / 1) 24 / 2) 28 / 3) 32
+sprb-0054 [Skriftsystem] Vilken skrift används för att skriva hindi och sanskrit? | 0) Hangul / 1) Ge'ez / 2) Devanagari / 3) Tifinagh
+sprb-0055 [Skriftsystem] Vilken japansk stavelseskrift används främst för lånord och utländska namn? | 0) Hiragana / 1) Kanji / 2) Katakana / 3) Romaji
+sprb-0056 [Skriftsystem] Vad betyder det japanska ordet kanji? | 0) Japanska stavelser / 1) Heliga tecken / 2) Penselskrift / 3) Kinesiska tecken
+sprb-0057 [Tidig skrift] Vem uppfann det armeniska alfabetet år 405, tillsammans med patriarken Isak den store? | 0) Mesrop Masjtots / 1) Kyrillos / 2) Wulfila / 3) Gregorius Upplysaren
+sprb-0058 [Skriftens historia] Vilken cherokes skapade en egen stavelseskrift för sitt språk på 1800-talet? | 0) Sitting Bull / 1) Tecumseh / 2) Geronimo / 3) Sequoyah
+sprb-0059 [Tidig skrift] Vilket tidigmedeltida alfabet kallas ibland ”det keltiska träalfabetet”? | 0) Futhark / 1) Ogam / 2) Glagolitiska / 3) Gotiska
+sprb-0060 [Runor] Vad har runraden futhark fått sitt namn efter? | 0) En runristare / 1) En gud / 2) En plats i Danmark / 3) Sina första runor
+sprb-0061 [Grekiska ord] Vad betyder det grekiska ordet bakom hieroglyfer? | 0) Faraos ord / 1) Gamla bokstäver / 2) Heliga tecken / 3) Bilder av ljud
+sprb-0062 [Skriftens historia] Vilken fransk blindlärare skapade punktskriften? | 0) Louis Braille / 1) Valentin Haüy / 2) Charles Barbier / 3) Samuel Morse
+sprb-0063 [Morse] Vad var Samuel Morse, som gett namn åt morsealfabetet, egentligen till yrket? | 0) Präst / 1) Sjökapten / 2) Läkare / 3) Konstnär
+sprb-0064 [Morse] Vilken bokstav inleder frekvenslistan för engelska och fick därför en av morsealfabetets kortaste koder? | 0) E / 1) A / 2) T / 3) S
+sprb-0065 [Skriftsystem] Vilken skrift skrivs lodrätt och med kolumnerna i ordning från vänster till höger? | 0) Kinesisk skrift / 1) Japansk kana / 2) Mongolisk skrift / 3) Koreansk hangul
+sprb-0066 [Tidig skrift] Vilket är det äldsta kända slaviska alfabetet, skapat av bröderna Kyrillos och Methodios? | 0) Glagolitiska alfabetet / 1) Kyrilliska alfabetet / 2) Gotiska alfabetet / 3) Grekiska alfabetet
+sprb-0067 [Skriftens historia] Vilken förcolumbiansk kulturs skrift är det enda mesoamerikanska skriftsystem som har dechiffrerats? | 0) Aztekkulturen / 1) Olmekkulturen / 2) Mayakulturen / 3) Zapotekkulturen
+sprb-0068 [Skriftsystem] Vad heter det dominerande systemet för att återge standardkinesiskt uttal med latinska bokstäver? | 0) Pinyin / 1) Hangul / 2) Romaji / 3) Kana
+sprb-0069 [Förkortningar] Vad står förkortningen IPA för inom språkvetenskapen? | 0) Internationella fonetiska alfabetet / 1) Indoeuropeiska protoalfabetet / 2) Internationella pressalliansen / 3) Internationella publiceringsavtalet
+sprb-0070 [Skriftsystem] Vad kallas ett skrivtecken som står för ett helt ord eller morfem, som de kinesiska tecknen? | 0) Fonogram / 1) Logogram / 2) Ligatur / 3) Diakrit
+sprb-0071 [Från grekiskan] Vad betyder det grekiska ord som gett namn åt diakritiska tecken, som accenter och prickar? | 0) Upphöjd / 1) Betonande / 2) Prydande / 3) Särskiljande
+sprb-0072 [Tecken och symboler] På nederländska kallas tecknet @ apenstaartje. Vad betyder det? | 0) Snigelhus / 1) Apsvans / 2) Kattöra / 3) Grisknorr
+sprb-0073 [Skiljetecken] Vad heter skiljetecknet ‽, en kombination av frågetecken och utropstecken? | 0) Obelus / 1) Alinea / 2) Interrobang / 3) Cedilj
+sprb-0074 [Skiljetecken] I vilket språk skriver man mellanslag innanför citattecknen, som i « mot »? | 0) Franska / 1) Tyska / 2) Spanska / 3) Engelska
+sprb-0075 [Skiljetecken] Vilket tecken används som frågetecken på grekiska? | 0) Kolon / 1) Upp-och-nedvänt frågetecken / 2) Semikolon / 3) Utropstecken
+sprb-0076 [Tecken och symboler] Vad kallas det typografiska tecknet ¶, som markerar början på ett nytt stycke? | 0) Alinea / 1) Paragraftecken / 2) Obelus / 3) Tilde
+sprb-0077 [Tecken och symboler] Vad kallas divisionstecknet ÷ också? | 0) Alinea / 1) Asterisk / 2) Obelus / 3) Interpunkt
+sprb-0078 [Skiljetecken] Vad kallas skrivtecknet ’, som bland annat markerar att bokstäver har utelämnats? | 0) Apostrof / 1) Akut accent / 2) Cedilj / 3) Tankstreck
+sprb-0079 [Bokstäver] Vad kallas det lilla tecknet under c i franskans ç? | 0) Tilde / 1) Trema / 2) Cedilj / 3) Ogonek
+sprb-0080 [Bokstäver] Vad kallas tecknet över n i spanskans ñ? | 0) Cedilj / 1) Cirkumflex / 2) Tilde / 3) Trema
+sprb-0081 [Bokstäver] Vad betyder det tyska ordet Umlaut, som används om prickarna i ä, ö och ü? | 0) Dubbelpunkt / 1) Prickning / 2) Tonhöjd / 3) Omljud
+sprb-0082 [Bokstäver] Vilket nordiskt språk använder fortfarande bokstaven þ (thorn)? | 0) Färöiska / 1) Norska / 2) Danska / 3) Isländska
+sprb-0083 [Bokstavsläran] Hur många bokstäver har det hawaiiska alfabetet? | 0) 18 / 1) 12 / 2) 21 / 3) 26
+sprb-0084 [Alfabeten] Vilket år bytte Turkiet från arabiskbaserad till latinsk skrift? | 0) 1918 / 1) 1928 / 2) 1938 / 3) 1946
+sprb-0085 [Bokstavsläran] Vilket asiatiskt språk skrivs i dag med latinska bokstäver och diakritiska tecken för tonerna? | 0) Vietnamesiska / 1) Thai / 2) Khmer / 3) Burmesiska
+sprb-0086 [Alfabeten] Vilket språk skrivs officiellt med både kyrilliska och latinska alfabetet? | 0) Bulgariska / 1) Serbiska / 2) Ryska / 3) Ukrainska
+sprb-0087 [Bokstavsläran] Vilket är det enda officiella EU-språket som skrivs med kyrilliska alfabetet? | 0) Grekiska / 1) Bulgariska / 2) Rumänska / 3) Kroatiska
+sprb-0088 [På latin] Vad betyder veni, vidi, vici? | 0) Jag levde, jag älskade, jag dog / 1) Jag kom, jag stred, jag föll / 2) Jag tänkte, jag skrev, jag vann / 3) Jag kom, jag såg, jag segrade
+sprb-0089 [Latinska citat] Vad betyder alea iacta est, som Caesar sa vid floden Rubicon? | 0) Floden är korsad / 1) Rom är vårt / 2) Lyckan står den djärve bi / 3) Tärningen är kastad
+sprb-0090 [Romarnas språk] Vad finns i vinet enligt det latinska talesättet in vino veritas? | 0) Glädjen / 1) Sanningen / 2) Visdomen / 3) Döden
+sprb-0091 [Lärda uttryck] Vart når man genom svårigheter, enligt talesättet per aspera ad astra? | 0) Till stjärnorna / 1) Till Rom / 2) Till himlen / 3) Till toppen
+sprb-0092 [Latin för alla] Vad ska man förbereda sig för om man vill ha fred, enligt Vegetius talesätt si vis pacem? | 0) Förhandling / 1) Vinter / 2) Svält / 3) Krig
+sprb-0093 [Latinlektionen] Vad betyder quid pro quo? | 0) Något för något / 1) Vem mot vem / 2) Hur som helst / 3) Vad som än händer
+sprb-0094 [Döda språkets ord] Vad betyder deus ex machina ordagrant? | 0) Gudarnas vilja / 1) Maskinens själ / 2) Gud i himlen / 3) Gud ur maskinen
+sprb-0095 [På latin] Vad betyder alma mater, som används om det lärosäte man har studerat vid? | 0) Den kloka läraren / 1) Det gamla huset / 2) Den stora skolan / 3) Den hulda modern
+sprb-0096 [Latinska citat] Vad betyder ad hoc ordagrant? | 0) Till sist / 1) Utan plan / 2) För detta / 3) I hast
+sprb-0097 [Romarnas språk] Vilket latinskt uttryck är motsatsen till de facto, ”i praktiken”? | 0) De jure / 1) Ad hoc / 2) Ipso facto / 3) Pro forma
+sprb-0098 [Lärda uttryck] Vad betyder terra incognita? | 0) Okänt land / 1) Fast mark / 2) Förlovat land / 3) Ingenmansland
+sprb-0099 [Latin för alla] Vad betyder post mortem? | 0) Före döden / 1) Efter kriget / 2) Efter middagen / 3) Efter döden
+sprb-0100 [Latinlektionen] Vad betyder ad infinitum? | 0) Till sist / 1) Till hälften / 2) I förväg / 3) I det oändliga
+sprb-0101 [Döda språkets ord] Vad betyder mea culpa? | 0) Jag är oskyldig / 1) Jag vet ingenting / 2) Jag ger upp / 3) Jag är ansvarig
+sprb-0102 [På latin] Vad betyder quo vadis? | 0) Vem är du? / 1) Vart går du? / 2) Varifrån kommer du? / 3) Vad vill du?
+sprb-0103 [Latinska citat] Vad betyder sic transit gloria mundi? | 0) Så segrar den rättfärdige / 1) Så förgår all världens härlighet / 2) Så lyder världens lag / 3) Så går solen ner över Rom
+sprb-0104 [Bevingade ord] Vem tillskrivs talesättet ars longa, vita brevis – konsten är lång, livet är kort? | 0) Hippokrates / 1) Seneca / 2) Cicero / 3) Horatius
+sprb-0105 [Romarnas språk] Vad varnade inskriptionen cave canem för vid ingången till romerska hus? | 0) Ägaren / 1) Trappan / 2) Hunden / 3) Tjuvar
+sprb-0106 [Lärda uttryck] Vad betyder fiat lux, från bibelns skapelseberättelse? | 0) Gud är stor / 1) Ljuset segrar / 2) Låt oss be / 3) Varde ljus
+sprb-0107 [Latin för alla] Vilket latinskt uttryck betyder en ej önskad eller icke välkommen person? | 0) Primus inter pares / 1) Casus belli / 2) Persona non grata / 3) Terra nullius
+sprb-0108 [Latinlektionen] Vilket latinskt uttryck betyder ”oförändrat förhållande eller sakläge”? | 0) Ad hoc / 1) Pro forma / 2) Status quo / 3) Quid pro quo
+sprb-0109 [Kända citat] Var stod enligt traditionen sentensen ”Känn dig själv”? | 0) Parthenon i Aten / 1) Pantheon i Rom / 2) Apollons tempel i Delfi / 3) Zeus tempel i Olympia
+sprb-0110 [Bevingade ord] Vilken grekisk filosof förknippas med uttrycket panta rei – ”allt flyter”? | 0) Herakleitos / 1) Sokrates / 2) Platon / 3) Aristoteles
+sprb-0111 [Döda språkets ord] Vilken yrkesgrupps grundprincip är primum non nocere – ”för det första, gör ingen skada”? | 0) Läkare / 1) Domare / 2) Präster / 3) Soldater
+sprb-0112 [Akronymer] Vad står R.I.P. på gravstenar för på latin? | 0) Requiem in perpetuum / 1) Resurgam in paradiso / 2) Requiescat in pace / 3) Rex in pace
+sprb-0113 [Kända citat] Vilken filosof förknippas med uppmaningen sapere aude – ”våga veta”? | 0) Voltaire / 1) René Descartes / 2) Immanuel Kant / 3) Baruch Spinoza
+sprb-0114 [Bevingade ord] Vilken romersk kejsare sa pecunia non olet – ”pengar luktar inte” – om en skatt på urinoarer? | 0) Nero / 1) Caligula / 2) Hadrianus / 3) Vespasianus
+sprb-0115 [Kända citat] Vilken romersk fältherre sa enligt traditionen ”att segla är nödvändigt, att leva är inte nödvändigt”? | 0) Julius Caesar / 1) Scipio / 2) Pompejus / 3) Marcus Antonius
+sprb-0116 [På latin] Vad gör tiden enligt latinets tempus fugit? | 0) Flyr / 1) Läker / 2) Står still / 3) Väntar
+sprb-0117 [Latinska citat] Vad betyder panem et circenses? | 0) Vin och sång / 1) Fred och frihet / 2) Bröd och vatten / 3) Bröd och skådespel
+sprb-0118 [Bevingade ord] Vilken romersk författare skrev om en sund själ i en sund kropp – mens sana in corpore sano? | 0) Horatius / 1) Juvenalis / 2) Vergilius / 3) Ovidius
+sprb-0119 [Romarnas språk] Vilken politisk grundsats heter divide et impera på latin? | 0) Söndra och härska / 1) Kom, såg och segra / 2) Bröd och skådespel / 3) Fred genom styrka
+sprb-0120 [Kända citat] Vilket folk fruktar man ”även när de kommer med gåvor”, enligt Vergilius? | 0) Gallerna / 1) Kartagerna / 2) Germanerna / 3) Grekerna
+sprb-0121 [Lärda uttryck] Vad betyder memento mori? | 0) Kom ihåg att leva / 1) Kom ihåg att du är dödlig / 2) Glöm aldrig de döda / 3) Minns dina förfäder
+sprb-0122 [Vad står det för?] Vad står förkortningen SPQR för? | 0) Roms fyra provinser / 1) Senaten och det romerska folket / 2) Romarrikets heliga kejsare / 3) Senatens präster och råd
+sprb-0123 [Latin för alla] Vad betyder casus belli? | 0) Krigsorsak / 1) Krigsbyte / 2) Fredsavtal / 3) Vapenvila
+sprb-0124 [Bevingade ord] Vem formulerade natura non facit saltus – ”naturen gör inga språng”? | 0) Charles Darwin / 1) Isaac Newton / 2) Aristoteles / 3) Carl von Linné
+sprb-0125 [Latinlektionen] Vad betyder vice versa? | 0) Tvärtom / 1) Om och om igen / 2) Var för sig / 3) Till exempel
+sprb-0126 [Döda språkets ord] Vad betyder ab ovo, som används om att börja från allra första början? | 0) Från roten / 1) Från källan / 2) Från ägget / 3) Från vaggan
+sprb-0127 [Kortformer] Vad står förkortningen e.g. för på latin? | 0) Ergo generalis / 1) Et genera / 2) Exempli gratia / 3) Ex gratia
+sprb-0128 [Bokstavssoppa] Vad betyder förkortningen i.e., av latinets id est? | 0) Det vill säga / 1) Till exempel / 2) Och så vidare / 3) Med flera
+sprb-0129 [Grekiska rötter] Vad betyder grekiskans demos, förleden i ordet demokrati? | 0) Folk / 1) Makt / 2) Stad / 3) Lag
+sprb-0130 [Ordets rötter] Vad betyder ordet filosofi ordagrant? | 0) Kärlek till vishet / 1) Läran om tanken / 2) Konsten att tvivla / 3) Sökandet efter sanning
+sprb-0131 [Etymologi] Vad betyder det grekiska ordet atomos, som gett atomen dess namn? | 0) Osynlig / 1) Minst / 2) Evig / 3) Odelbar
+sprb-0132 [Ordens ursprung] Vad syftar grekiskans galaxias, som gett oss ordet galax, på? | 0) Mjölk / 1) Ljus / 2) Virvel / 3) Stjärnstoft
+sprb-0133 [Etymologi] Vilket djur har gett Arktis dess namn, via grekiskan? | 0) Sälen / 1) Vargen / 2) Örnen / 3) Björnen
+sprb-0134 [Ordens ursprung] Vilka två grekiska ord bildar ordet helikopter? | 0) Sol och fågel / 1) Spiral och vinge / 2) Luft och hjul / 3) Snurra och flyga
+sprb-0135 [Grekiskt arv] Vad betyder förleden akro- i akropol? | 0) Helig / 1) Överst / 2) Gammal / 3) Stark
+sprb-0136 [Antikens ord] Vad betyder nekropol? | 0) De dödas stad / 1) Den nya staden / 2) Gudarnas stad / 3) Den heliga staden
+sprb-0137 [Grekiska ord] Vad betyder grekiskans metropolis ordagrant? | 0) Storstad / 1) Huvudstad / 2) Världsstad / 3) Moderstad
+sprb-0138 [Från grekiskan] Vad betyder namnet Polynesien? | 0) De små öarna / 1) De svarta öarna / 2) De många öarna / 3) De avlägsna öarna
+sprb-0139 [Ortnamn] Vad betyder stadsnamnet Philadelphia på grekiska? | 0) Frihetens stad / 1) Broderlig kärlek / 2) Ny början / 3) Vänskapens hamn
+sprb-0140 [Grekiska rötter] Vad betyder grekiskans ta biblia, som gett Bibeln dess namn? | 0) De heliga orden / 1) Böckerna / 2) Rullarna / 3) Budskapet
+sprb-0141 [Ordets rötter] Från vilken fenicisk hamnstad kommer troligen det grekiska ordet för bok? | 0) Byblos / 1) Tyros / 2) Sidon / 3) Karthago
+sprb-0142 [Grekiskt arv] Vad betyder titeln Kristus? | 0) Den utvalde / 1) Den smorde / 2) Frälsaren / 3) Herren
+sprb-0143 [Antikens ord] Vad betyder det grekiska ordet evangelium? | 0) Heliga skrifter / 1) Lärjungarnas ord / 2) Sann berättelse / 3) Glatt budskap
+sprb-0144 [Grekiska ord] Vad betyder grekiskans idios, som ordet idiot kommer av? | 0) Dum / 1) Egen / 2) Ensam / 3) Galen
+sprb-0145 [Från grekiskan] Vad betydde grekiskans scholē, som gett oss ordet skola? | 0) Lärdom / 1) Ledighet / 2) Lydnad / 3) Samling
+sprb-0146 [Grekiska rötter] Vad betyder grekiskans gymnos, som gett namn åt gymnasium och gymnastik? | 0) Stark / 1) Ung / 2) Snabb / 3) Naken
+sprb-0147 [Ordets rötter] Vad betyder ordet tragedi egentligen? | 0) Hjältedikt / 1) Gudarnas dom / 2) Dödens dans / 3) Bocksång
+sprb-0148 [Grekiskt arv] Vad var orkestra ursprungligen i den antika grekiska teatern? | 0) Platsen för dans / 1) Musikernas läktare / 2) Scenens bakgrund / 3) Härskarens loge
+sprb-0149 [Antikens ord] Vad betyder ordet metafor ordagrant? | 0) Förklädnad / 1) Spegling / 2) Överföring / 3) Förvandling
+sprb-0150 [Grekiska ord] Vad betyder pseudonym ordagrant? | 0) Hemligt namn / 1) Eget namn / 2) Falskt namn / 3) Nytt namn
+sprb-0151 [Från grekiskan] Vad betyder grekiskans oikos, förleden i ordet ekonomi? | 0) Hus / 1) Pengar / 2) Handel / 3) Lag
+sprb-0152 [Grekiska rötter] Vad betyder grekiskans enkyklios paideia, som gett oss ordet encyklopedi? | 0) Samlad visdom / 1) Alla böcker / 2) Den stora ordboken / 3) Rundad bildning
+sprb-0153 [På japanska] Vilken japansk konst betyder ordagrant ”vika papper”? | 0) Ikebana / 1) Bonsai / 2) Haiku / 3) Origami
+sprb-0154 [På japanska] Vad betyder ”bon” i det japanska ordet bonsai? | 0) Träd / 1) Kruka / 2) Liten / 3) Gammal
+sprb-0155 [På japanska] Vad betyder det japanska ordet samurai? | 0) Att tjäna / 1) Svärdets väg / 2) Den starke / 3) Att segra
+sprb-0156 [På japanska] Vad betyder ordet kimono bokstavligen? | 0) Sidenrock / 1) Festdräkt / 2) Långa ärmar / 3) Något man har på sig
+sprb-0157 [På japanska] Vilken japansk titel förknippas utanför Japan främst med lärare i kampsport? | 0) Shogun / 1) Daimyo / 2) Ronin / 3) Sensei
+sprb-0158 [På japanska] Vad kallas japanska tecknade serier? | 0) Anime / 1) Kabuki / 2) Haiku / 3) Manga
+sprb-0159 [På kinesiska] Vad betyder feng shui bokstavligen? | 0) Eld och jord / 1) Himmel och berg / 2) Ljus och skugga / 3) Vind och vatten
+sprb-0160 [På kinesiska] Vad betyder kinesiskans kung fu ungefär? | 0) Den mjuka vägen / 1) Skicklighet genom hårt arbete / 2) Tom hand / 3) Knytnävens väg
+sprb-0161 [Ortnamn] Vad betyder stadsnamnet Beijing, Peking? | 0) Himmelska staden / 1) Norra huvudstaden / 2) Förbjudna staden / 3) Drakens stad
+sprb-0162 [På hebreiska] Vad betyder det hebreiska ordet shalom? | 0) Välkommen / 1) Tack / 2) Fred / 3) Ljus
+sprb-0163 [Etymologi] Vad betyder ordet amen ungefär? | 0) Gud är stor / 1) Tack och lov / 2) Sannerligen / 3) Var hälsad
+sprb-0164 [På sanskrit] Vad betyder hälsningen namaste bokstavligen? | 0) Frid vare med dig / 1) Jag bugar för dig / 2) Gud är god / 3) Välkommen hem
+sprb-0165 [På sanskrit] Vad betyder sanskritroten yuj, som ordet yoga kommer av? | 0) Att förena / 1) Att andas / 2) Att sträcka / 3) Att vila
+sprb-0166 [På sanskrit] Vad betyder sanskritordet karma? | 0) Öde / 1) Själ / 2) Handling / 3) Lycka
+sprb-0167 [På sanskrit] Vad betyder nirvana ordagrant? | 0) Paradis / 1) Upplysning / 2) Stillhet / 3) Utslocknande
+sprb-0168 [På sanskrit] Vad betyder sanskritordet avatar? | 0) Skugga / 1) Förklädnad / 2) Spegelbild / 3) Nedstigande
+sprb-0169 [På ryska] Vad betyder det ryska ordet babusjka? | 0) Docka / 1) Liten flicka / 2) Farmor eller mormor / 3) Moster
+sprb-0170 [Ryska ord] Vilket ryskt flicknamn har gett namn åt matrjosjkadockorna? | 0) Matrjona / 1) Natasja / 2) Anastasia / 3) Tatiana
+sprb-0171 [På ryska] Vad betyder vodka ordagrant? | 0) Klart vin / 1) Litet vatten / 2) Brinnande dryck / 3) Rent bröd
+sprb-0172 [Ryska ord] Vad betyder det ryska ordet kreml? | 0) Palats / 1) Torg / 2) Kyrka / 3) Borg
+sprb-0173 [På ryska] Vad betyder namnet på den sovjetiska tidningen Pravda? | 0) Nyheter / 1) Frihet / 2) Sanning / 3) Folket
+sprb-0174 [Ryska ord] Vad betyder perestrojka, namnet på Gorbatjovs reformer? | 0) Öppenhet / 1) Framsteg / 2) Ombyggnad / 3) Fred
+sprb-0175 [På ryska] Vad betyder det ryska ordet trojka? | 0) Grupp om tre / 1) Snöstorm / 2) Kosackdans / 3) Vinterväg
+sprb-0176 [Ryska ord] Vad betyder förleden samo i det ryska ordet samovar? | 0) Varm / 1) Te / 2) Själv / 3) Koppar
+sprb-0177 [På ryska] Vad betyder ordet bolsjevik ordagrant? | 0) Revolutionär / 1) Majoritetsman / 2) Arbetare / 3) Rödgardist
+sprb-0178 [Ryska ord] Vad är ordet gulag ursprungligen? | 0) Ett ortnamn / 1) Ett efternamn / 2) En förkortning / 3) Ett tatariskt ord
+sprb-0179 [På franska] Vad betyder franskans faux pas egentligen? | 0) Falsk vän / 1) Felsteg / 2) Dålig ton / 3) Fel dans
+sprb-0180 [Franska ord] Vad betyder coup d'état ordagrant? | 0) En stats fall / 1) Ett nytt styre / 2) Ett hemligt råd / 3) Ett slag mot en stat
+sprb-0181 [På franska] Vad betyder carte blanche ordagrant? | 0) Fritt pass / 1) Öppen dörr / 2) Vitt blad / 3) Blankt svärd
+sprb-0182 [Franska ord] Vad betyder laissez-faire? | 0) Gör om / 1) Håll i / 2) Låt göra / 3) Låt bli
+sprb-0183 [På franska] Vad betyder avantgarde på franska? | 0) Förtrupp / 1) Bakvakt / 2) Konstskola / 3) Framtid
+sprb-0184 [Franska ord] Vad betyder papier-mâché ordagrant? | 0) Tuggat papper / 1) Vått papper / 2) Klistrat papper / 3) Format papper
+sprb-0185 [På franska] Vad betyder franskans mousse? | 0) Skum / 1) Kräm / 2) Luft / 3) Grädde
+sprb-0186 [Franska ord] Vad betyder femme fatale ordagrant? | 0) Fin dam / 1) Ödesdiger kvinna / 2) Falsk vän / 3) Hemlig älskarinna
+sprb-0187 [På franska] Inom vilken sport ropar man touché, ”träffad”? | 0) Fäktning / 1) Boxning / 2) Brottning / 3) Tennis
+sprb-0188 [Franska ord] Vad betyder fait accompli? | 0) Fritt fall / 1) Fin form / 2) Fast avtal / 3) Fullbordat faktum
+sprb-0189 [Ordens ursprung] Vilken fransk soldat från Napoleonkrigen har gett namn åt ordet chauvinism? | 0) Michel Ney / 1) Nicolas Chauvin / 2) Joachim Murat / 3) Jean Lannes
+sprb-0190 [Etymologi] Vad betyder franskans restaurer, som gett oss ordet restaurang? | 0) Servera / 1) Vederkvicka / 2) Laga mat / 3) Bjuda in
+sprb-0191 [På spanska] Vad betyder det spanska ordet guerrilla? | 0) Skogskrigare / 1) Frihetskamp / 2) Bakhåll / 3) Litet krig
+sprb-0192 [På spanska] Vad betyder det spanska ord som gett sangria dess namn? | 0) Frukt / 1) Sommar / 2) Blod / 3) Vin
+sprb-0193 [På italienska] Vad betyder italienskans banco rotto, som gett oss ordet bankrutt? | 0) Tom kassa / 1) Förlorad bank / 2) Stängd dörr / 3) Bruten bänk
+sprb-0194 [Ordens ursprung] I vilken stad har ordet getto sitt ursprung? | 0) Venedig / 1) Rom / 2) Florens / 3) Prag
+sprb-0195 [Initialer] Vad står F:et i UFO för? | 0) Flying / 1) Foreign / 2) Floating / 3) Fast
+sprb-0196 [Förkortningar] Vad står förkortningen VIP för? | 0) Visiting International Partner / 1) Very Important Person / 2) Valued Individual Patron / 3) Very Impressive People
+sprb-0197 [Akronymer] Vad står det första A:et i NASA för? | 0) American / 1) Aerospace / 2) Astronautics / 3) Aeronautics
+sprb-0198 [Vad står det för?] Vad står P:et i Opec för? | 0) Producing / 1) Petroleum / 2) Pacific / 3) Power
+sprb-0199 [Kortformer] Vad står U:et i fotbollsförbundet Uefa för? | 0) United / 1) Universal / 2) Union / 3) Unity
+sprb-0200 [Bokstavssoppa] Vad stod C:et i forskningscentret Cern ursprungligen för? | 0) Centre / 1) Comité / 2) Conseil / 3) Commission
+sprb-0201 [Initialer] Vad står R:et i början av ordet radar för? | 0) Ray / 1) Reflection / 2) Radio / 3) Rotating
+sprb-0202 [Förkortningar] Vad står ”so” i ordet sonar för? | 0) Sonic / 1) Sound / 2) Solar / 3) Sonde
+sprb-0203 [Akronymer] Vilka två ord har slagits ihop till ordet modem? | 0) Mobil och dator / 1) Modern och medium / 2) Modulator och demodulator / 3) Motor och minne
+sprb-0204 [Vad står det för?] Vad står P:et i filformatet PDF för? | 0) Printable / 1) Public / 2) Portable / 3) Protected
+sprb-0205 [Kortformer] Vad står D:et i LED, engelskans namn på lysdioden, för? | 0) Display / 1) Device / 2) Digital / 3) Diode
+sprb-0206 [Bokstavssoppa] Vad står S:et i SIM-kort för? | 0) System / 1) Subscriber / 2) Secure / 3) Signal
+sprb-0207 [Initialer] Vad står PIN i PIN-kod för? | 0) Private internet number / 1) Protected ID note / 2) Personal index number / 3) Personal identification number
+sprb-0208 [Förkortningar] Vilket ord står B:et för i ISBN? | 0) Bank / 1) Binding / 2) Bureau / 3) Book
+sprb-0209 [Akronymer] Vad står det andra B:et i BBC för? | 0) Broadcasting / 1) Business / 2) Bureau / 3) Board
+sprb-0210 [Vad står det för?] Vilken plats står G:et för i tidsbeteckningen GMT? | 0) Glasgow / 1) Geneva / 2) Gibraltar / 3) Greenwich
+sprb-0211 [Kortformer] Förkortningen UTC är en kompromiss mellan engelska och vilket annat språk? | 0) Tyska / 1) Latin / 2) Spanska / 3) Franska
+sprb-0212 [Bokstavssoppa] Varifrån kommer namnet ISO på den internationella standardiseringsorganisationen? | 0) En engelsk förkortning / 1) En fransk förkortning / 2) Grekiskans ord för ”lika” / 3) Latinets ord för ”regel”
+sprb-0213 [Initialer] Vad står B:et i bilmärket BMW för? | 0) Berliner / 1) Bayerische / 2) Bremer / 3) Badische
+sprb-0214 [Förkortningar] Vilken stad står T:et för i bilmärket Fiat? | 0) Trieste / 1) Turin / 2) Toscana / 3) Taranto
+sprb-0215 [Akronymer] Vad betyder K:et i det nederländska flygbolaget KLM? | 0) Kunglig / 1) Kontinental / 2) Koloniala / 3) Kommersiell
+sprb-0216 [Vad står det för?] Från vilken bokserie kommer namnet på elchockvapnet Taser? | 0) Hardy Boys / 1) Tom Swift / 2) Buck Rogers / 3) Flash Gordon
+sprb-0217 [Kortformer] Vilka tre länder har gett namn åt Benelux? | 0) Belgien, Nederländerna och Luxemburg / 1) Belgien, Nederländerna och Lettland / 2) Belgien, Norge och Luxemburg / 3) Bulgarien, Estland och Litauen
+sprb-0218 [Bokstavssoppa] Vad betyder latinets ante meridiem, förkortat a.m.? | 0) Efter middag / 1) Före midnatt / 2) Före middag / 3) Mitt på dagen
+sprb-0219 [Initialer] Vad betyder Anno Domini, förkortat A.D.? | 0) Efter Kristi död / 1) I Herrens år / 2) Det nya året / 3) I Guds namn
+sprb-0220 [Förkortningar] Vad betyder curriculum vitae, förkortat CV, ordagrant? | 0) Livets lopp / 1) Livets verk / 2) Mina meriter / 3) Min historia
+sprb-0221 [Akronymer] Vad står nödsignalen SOS egentligen för? | 0) Ingenting / 1) Save Our Souls / 2) Save Our Ship / 3) Stop Other Signals
+sprb-0222 [Officiella språk] Vilket av dessa är ett av FN:s officiella språk? | 0) Tyska / 1) Portugisiska / 2) Ryska / 3) Hindi
+sprb-0223 [Konstgjorda språk] Vad betyder pseudonymen Doktoro Esperanto, som gett språket esperanto dess namn? | 0) En doktor som talar / 1) En doktor som hoppas / 2) En doktor som reser / 3) En doktor som drömmer
+sprb-0224 [Landets språk] Hur många officiella språk har Schweiz? | 0) Två / 1) Tre / 2) Fem / 3) Fyra
+sprb-0225 [Officiella språk] Vilka två officiella språk har Kanada? | 0) Engelska och spanska / 1) Engelska och franska / 2) Franska och inuktitut / 3) Engelska och inuktitut
+sprb-0226 [Landets språk] Vilket är det officiella språket i Brasilien? | 0) Spanska / 1) Portugisiska / 2) Brasilianska / 3) Italienska
+sprb-0227 [Kinesiska] Vilket kinesiskt språk talas främst i södra Kina och i Hongkong? | 0) Mandarin / 1) Wu / 2) Tibetanska / 3) Kantonesiska
+sprb-0228 [Ortnamn] Vad betyder namnet Costa Rica? | 0) Den gröna kusten / 1) Den rika kusten / 2) Den heliga kusten / 3) Den långa kusten
+sprb-0229 [Ortnamn] Vad betyder stadsnamnet Casablanca? | 0) Vita stranden / 1) Stora huset / 2) Vita staden / 3) Vita huset
+sprb-0230 [Ortnamn] Vad betyder namnet Montenegro? | 0) Gröna berget / 1) Höga berget / 2) Svarta berget / 3) Kalla berget
+sprb-0231 [Ortnamn] Vad betyder spanskans La Florida, namnet som Juan Ponce de León gav området? | 0) Blommigt land / 1) Soligt land / 2) Grönt land / 3) Fritt land
+sprb-0232 [Ortnamn] Efter vad har Sierra Leone fått sitt namn? | 0) En lejonformad ö / 1) En portugisisk kung / 2) En flod full av lejon / 3) Lejonbergen
+sprb-0233 [Lånord] Vilket ord är det finska språkets största lånord i andra språk? | 0) Sisu / 1) Kantele / 2) Puukko / 3) Sauna
+sprb-0234 [Lånord] Vad betyder ordet kajak på inuktitut? | 0) Båt av skinn / 1) Flytande ö / 2) Snabb båt / 3) Farkost för män
+sprb-0235 [Lånord] Från vilket språk kommer ordet anorak? | 0) Inuktitut / 1) Samiska / 2) Ryska / 3) Isländska
+sprb-0236 [Lånord] Från vilket språk kommer ordet tabu? | 0) Maori / 1) Hawaiiska / 2) Tonganska / 3) Malajiska
+sprb-0237 [Lånord] Från vilket språkområde kommer ordet tatuering? | 0) Japan / 1) Polynesien / 2) Arabvärlden / 3) Irland
+sprb-0238 [Lånord] Vad betyder apartheid ordagrant? | 0) Åtskildhet / 1) Ojämlikhet / 2) Förtryck / 3) Gränsland
+sprb-0239 [Nordiska ord] Från vilket språk kommer ordet fjord ytterst? | 0) Latin / 1) Keltiska / 2) Fornnordiska / 3) Lågtyska
+sprb-0240 [Nordiska ord] Vad betyder fornnordiskans berserkr, som gett ordet bärsärk? | 0) Vargkrigare / 1) Galen kämpe / 2) Järnhand / 3) Björnskjorta
+sprb-0241 [Engelska ord] Vilket engelskt pronomen har lånats in från fornnordiskan? | 0) He / 1) We / 2) They / 3) You
+sprb-0242 [Engelska ord] Vilken händelse år 1066 gav engelskan tusentals franska lånord? | 0) Hundraårskriget / 1) Det första korståget / 2) Magna Carta / 3) Den normandiska invasionen
+sprb-0243 [Engelska ord] Vad betyder franskans lieu tenant, som gett oss ordet löjtnant? | 0) Fanbärare / 1) Livvakt / 2) Ställföreträdare / 3) Budbärare
+sprb-0244 [Vad står det för?] Vad står internetslangen LOL för? | 0) Laughing out loud / 1) Lost on line / 2) Laugh or lie / 3) Long online lag
+sprb-0245 [Kortformer] Vad står förkortningen CD för? | 0) Computer Data / 1) Compact Disc / 2) Central Disc / 3) Coded Digits
+sprb-0246 [Bokstavssoppa] Vad stod WWF ursprungligen för? | 0) World Water Forum / 1) World Wilderness Foundation / 2) Wild World Federation / 3) World Wildlife Fund
+sprb-0247 [Officiella språk] I vilket land talas flamländska? | 0) Belgien / 1) Luxemburg / 2) Schweiz / 3) Österrike
+sprb-0248 [Landets språk] Vilket språk är officiellt i Wales tillsammans med engelska? | 0) Iriska / 1) Kymriska / 2) Skotsk gaeliska / 3) Korniska
+sprb-0249 [Officiella språk] Vilket är det officiella språket i Iran? | 0) Persiska / 1) Arabiska / 2) Turkiska / 3) Kurdiska
+sprb-0250 [På japanska] Vad kallas japanska skrivet med latinska bokstäver? | 0) Kanji / 1) Kana / 2) Hangul / 3) Romaji
+sprb-0251 [Ordets rötter] Vad betyder grekiskans tele, som i telefon? | 0) Ljud / 1) Tråd / 2) Fjärran / 3) Snabb
+sprb-0252 [Grekiskt arv] Vad betyder grekiskans ge, förleden i geografi? | 0) Hav / 1) Karta / 2) Himmel / 3) Jord
+sprb-0253 [Antikens ord] Vad betyder grekiskans potamos i ordet hippopotamus? | 0) Tjock / 1) Stor / 2) Flod / 3) Gräs
+sprb-0254 [Grekiska ord] Vad betyder grekiskans psyche, som i psykologi? | 0) Hjärna / 1) Tanke / 2) Själ / 3) Dröm
+sprb-0255 [Från grekiskan] Vad betyder grekiskans bios, som i biologi? | 0) Djur / 1) Liv / 2) Natur / 3) Växt
+sprb-0256 [Grekiska rötter] Vad är kalligrafi? | 0) Konsten att rita kartor / 1) Konsten att skriva vackert / 2) Konsten att skriva snabbt / 3) Konsten att skriva hemligt
+sprb-0257 [Ordets rötter] Vad var en hippodrom i antikens Grekland? | 0) En friluftsteater / 1) Ett badhus / 2) En bana för kappridning / 3) Ett torg
+sprb-0258 [Grekiskt arv] Vad betyder grekiskans mikros, som i mikroskop? | 0) Nära / 1) Skarpt / 2) Litet / 3) Dolt
+sprb-0259 [På latin] Vad betyder per capita? | 0) Per huvud / 1) Per stad / 2) Per år / 3) Per land
+sprb-0260 [Latinska citat] Vad betyder pro forma? | 0) För säkerhets skull / 1) I god form / 2) För formens skull / 3) Utan formalia
+sprb-0261 [Romarnas språk] Vad betyder hic et nunc? | 0) Hit och dit / 1) Här och nu / 2) Nu eller aldrig / 3) Hela tiden
+sprb-0262 [Lärda uttryck] Vad betyder primus inter pares? | 0) Först till kvarn / 1) Den främste bland likar / 2) Den förste och den siste / 3) Ledare för alla
+sprb-0263 [Latin för alla] Vad är en lapsus linguae? | 0) Ett tungomål / 1) En tungvrickare / 2) Ett lånord / 3) En felsägning
+sprb-0264 [Latinlektionen] Vad betyder rara avis, som sägs om något mycket ovanligt? | 0) Gyllene ägg / 1) Ensam stjärna / 2) Udda fisk / 3) Sällsynt fågel
+sprb-0265 [Döda språkets ord] Vem ska gynnas vid tvivel enligt rättsprincipen in dubio pro reo? | 0) Den tilltalade / 1) Målsäganden / 2) Staten / 3) Domaren

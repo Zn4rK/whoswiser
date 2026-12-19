@@ -1,0 +1,67 @@
+[
+ {
+  "reword": "spoa-0137",
+  "because_of": "spoa-0136",
+  "note": "mentions Boston Celtics, the answer to the 8-straight-titles question"
+ },
+ {
+  "reword": "spob-0508",
+  "because_of": "var-0011",
+  "note": "says the Tour de France leader jersey is yellow, the answer to var-0011"
+ },
+ {
+  "reword": "spob-0504",
+  "because_of": "var-0150",
+  "note": "states the Tour started in 1903, the answer to var-0150"
+ },
+ {
+  "reword": "spo-0153",
+  "because_of": "spo-0117",
+  "note": "states the 1994 final was decided on penalties, the answer to spo-0117"
+ },
+ {
+  "reword": "var-0146",
+  "because_of": "var-0007",
+  "note": "states the marathon length 42,195 m, the answer to var-0007"
+ },
+ {
+  "reword": "spob-1018",
+  "because_of": "spo-0004",
+  "note": "says 'twelve straight strikes', giving away 'Strike'"
+ },
+ {
+  "reword": "var-0209",
+  "because_of": "spo-0170",
+  "note": "names badminton, the answer to spo-0170"
+ },
+ {
+  "reword": "spo-0161",
+  "because_of": "spo-0162",
+  "note": "names Jan-Ove Waldner, the answer to spo-0162"
+ },
+ {
+  "reword": "spob-0433",
+  "because_of": "spo-0160",
+  "note": "names Annika Sörenstam, the answer to spo-0160"
+ },
+ {
+  "reword": "spoa-0102",
+  "because_of": "spo-0188",
+  "note": "names Wayne Gretzky, the answer to 'The Great One'"
+ },
+ {
+  "reword": "spob-0716",
+  "because_of": "spob-1015",
+  "note": "calls florett a fencing weapon, giving away 'Fäktning'"
+ },
+ {
+  "reword": "spo-0108",
+  "because_of": "var-0042",
+  "note": "names Chamonix 1924, the answer to var-0042"
+ },
+ {
+  "reword": "spoa-0130",
+  "because_of": "var-0059",
+  "note": "names James Naismith, the answer to var-0059"
+ }
+]

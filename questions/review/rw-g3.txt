@@ -1,0 +1,144 @@
+REWORD kul-0195: Vem ritade skyskrapan Turning Torso i Malmö? | options: Norman Foster / Zaha Hadid / Santiago Calatrava / Frank Gehry | correct: Santiago Calatrava
+   GIVES AWAY geo-0072: I vilken stad står skyskrapan Turning Torso? → Malmö
+   note: names Malmö, the answer to where Turning Torso stands
+REWORD kul-0194: Vilken arkitekt ritade Sagrada Família i Barcelona? | options: Rafael Moneo / Antoni Gaudí / Le Corbusier / Santiago Calatrava | correct: Antoni Gaudí
+   GIVES AWAY geo-0021: I vilken stad står Sagrada Família? → Barcelona
+   note: says 'i Barcelona', the answer to where Sagrada Família stands
+REWORD konb-0188: Vilket år invigdes operahuset i Sydney? | options: 1959 / 1973 / 1966 / 1988 | correct: 1973
+   GIVES AWAY geo-0227: I vilken stad står operahuset som ritades av dansken Jørn Utzon? → Sydney
+   note: names Sydney, the answer to which city has the Utzon opera house
+REWORD kul-0197: Vilken arkitekt ritade Stockholms stadshus? | options: Ferdinand Boberg / Isak Gustaf Clason / Ragnar Östberg / Gunnar Asplund | correct: Ragnar Östberg
+   GIVES AWAY kul-0196: I vilken byggnad hålls Nobelfesten i Stockholm? → Stadshuset
+   note: names Stockholms stadshus, the answer to where the Nobel banquet is held
+REWORD kul-0192: Vilken fransk skulptör ritade Frihetsgudinnan? | options: Auguste Bartholdi / Gustave Eiffel / Camille Claudel / Auguste Rodin | correct: Auguste Bartholdi
+   GIVES AWAY kul-0191: Vilket land gav Frihetsgudinnan i gåva till USA? → Frankrike
+   note: says 'fransk skulptör', hinting that France gave the Statue of Liberty
+REWORD konb-0207: Vilket italienskt modehus var Karl Lagerfeld chefsdesigner för fram till sin död 2019, vid sidan av Chanel? | options: Gucci / Fendi / Prada / Versace | correct: Fendi
+   GIVES AWAY konb-0132: Vilket modehus tog Karl Lagerfeld över som chefsdesigner 1983? → Chanel
+   note: says 'vid sidan av Chanel', giving away the house Lagerfeld took over in 1983
+REWORD konb-0240: Av vilket tyg tillverkas jeans traditionellt? | options: Denim / Tweed / Manchester / Gabardin | correct: Denim
+   GIVES AWAY konb-0225: Vilket plagg räknas Levi Strauss som skapare av? → Jeans
+   note: names jeans, the answer to what Levi Strauss created
+REWORD konb-0140: Från vilken fransk stad har tyget denim fått sitt namn? | options: Nîmes / Lyon / Nantes / Nice | correct: Nîmes
+   GIVES AWAY konb-0240: Av vilket tyg tillverkas jeans traditionellt? → Denim
+   note: contains 'denim', the answer to what jeans are made of
+REWORD konb-0209: Vilket vattentåligt tyg uppfann Thomas Burberry 1880? | options: Tweed / Poplin / Denim / Gabardin | correct: Gabardin
+   GIVES AWAY konb-0138: Vem skapade den klassiska trenchcoaten? → Thomas Burberry
+   note: names Thomas Burberry, the answer to who created the trench coat
+REWORD kona-0205: Vilket år stals Mona Lisa från Louvren? | options: 1962 / 1871 / 1938 / 1911 | correct: 1911
+   GIVES AWAY kul-0160: På vilket museum hänger Mona Lisa? → Louvren
+   note: says Mona Lisa was stolen from Louvren, the answer to where it hangs
+REWORD kona-0090: Hur många versioner av målningen Skriet gjorde Edvard Munch, förutom en litografi? | options: Sex / Två / Tio / Fyra | correct: Fyra
+   GIVES AWAY kul-0020: Vem målade Skriet? → Edvard Munch
+   note: states Edvard Munch made Skriet, the answer to who painted it
+REWORD kona-0105: På vilket museum i Madrid hänger Picassos Guernica? | options: Museo Reina Sofía / Thyssen-Bornemisza / Pradomuseet / Museo Sorolla | correct: Museo Reina Sofía
+   GIVES AWAY kul-0161: Vem målade Guernica? → Pablo Picasso
+   note: names Picasso's Guernica, giving away who painted it
+REWORD kona-0079: På vilket museum hänger Vincent van Goghs Stjärnenatt? | options: Musée d'Orsay / National Gallery / Museum of Modern Art / Van Gogh-museet | correct: Museum of Modern Art
+   GIVES AWAY kul-0162: Vem målade Stjärnenatt? → Vincent van Gogh
+   note: names van Gogh's Stjärnenatt, giving away who painted it
+REWORD kul-0164: På vilket museum hänger Rembrandts Nattvakten? | options: Louvren / Rijksmuseum / Mauritshuis / National Gallery | correct: Rijksmuseum
+   GIVES AWAY kona-0232: Vem målade Nattvakten? → Rembrandt
+   note: says 'Rembrandts Nattvakten', giving away who painted it
+REWORD kona-0225: Av vilket material är Auguste Rodins skulptur Tänkaren gjord? | options: Granit / Marmor / Brons / Trä | correct: Brons
+   GIVES AWAY kul-0026: Vem skapade skulpturen Tänkaren? → Auguste Rodin
+   note: names Rodin's Tänkaren, giving away who made it
+REWORD kona-0131: Inom vilket slags måleri var Jackson Pollock en centralfigur? | options: Hard edge / Färgfältsmåleri / Action painting / Op art | correct: Action painting
+   GIVES AWAY kul-0172: Vilken amerikansk konstnär droppade och stänkte färg på dukar som låg på golvet? → Jackson Pollock
+   note: names Pollock as the central action-painting figure, the answer to who dripped paint
+REWORD kona-0151: Vilka slags personer syns främst på Rafaels fresk Skolan i Aten? | options: Romerska kejsare / Grekiska filosofer / Bibliska profeter / Medeltida helgon | correct: Grekiska filosofer
+   GIVES AWAY kona-0150: Vem målade fresken Skolan i Aten i Vatikanen? → Rafael
+   note: says 'Rafaels fresk Skolan i Aten', giving away who painted it
+REWORD konb-0116: Vem blev 2004 den första kvinnan att få Pritzkerpriset? | options: Kazuyo Sejima / Denise Scott Brown / Anne Lacaton / Zaha Hadid | correct: Zaha Hadid
+   GIVES AWAY konb-0115: Vilket pris brukar räknas som arkitekturens motsvarighet till Nobelpriset? → Pritzkerpriset
+   note: says Pritzkerpriset, the answer to which prize is architecture's Nobel
+REWORD konb-0161: Vem grundade Polaroid och utvecklade direktbildskameran? | options: Edwin Land / George Eastman / Oskar Barnack / Victor Hasselblad | correct: Edwin Land
+   GIVES AWAY konb-0229: Vilket varumärke har blivit synonymt med direktbildskameror? → Polaroid
+   note: names Polaroid and the instant camera, the answer to which brand is synonymous with them
+REWORD konb-0054: Vilken spansk arkitekt ritade Moderna museets byggnad från 1998 på Skeppsholmen? | options: Santiago Calatrava / Rafael Moneo / Ricardo Bofill / Enric Miralles | correct: Rafael Moneo
+   GIVES AWAY kul-0228: På vilken ö i Stockholm ligger Moderna museet? → Skeppsholmen
+   note: says 'på Skeppsholmen', the answer to where Moderna museet lies
+REWORD kona-0162: Vad hette Carl Larssons hustru, som formgav textilierna i hemmet i Sundborn? | options: Kerstin / Anna / Karin / Emma | correct: Karin
+   GIVES AWAY kul-0177: I vilken by ligger Carl Larssons hem Lilla Hyttnäs? → Sundborn
+   note: mentions the home in Sundborn, the answer to where Carl Larssons home is
+REWORD kona-0177: Vilken dansk målare var den enda av Skagenmålarna som föddes i Skagen? | options: Anna Ancher / Holger Drachmann / Michael Ancher / Marie Krøyer | correct: Anna Ancher
+   GIVES AWAY kul-0184: Vid vilken dansk ort samlades en känd konstnärskoloni kring bland andra P.S. Krøyer? → Skagen
+   note: names Skagenmålarna/Skagen, the answer to where the artists' colony gathered
+REWORD kona-0238: Vilket namn fick jugendstilen i de flesta länder? | options: Art nouveau / Biedermeier / Belle époque / Art déco | correct: Art nouveau
+   GIVES AWAY kul-0218: Vilken stilriktning har fått sitt namn efter en tidskrift som gavs ut i München? → Jugend
+   note: contains 'jugendstilen', the answer to which style is named after a Munich magazine
+REWORD konb-0062: Vilket norskt arkitektkontor ritade Operahuset i Oslo? | options: Snøhetta / Henning Larsen / BIG / White arkitekter | correct: Snøhetta
+   GIVES AWAY konb-0063: Från vilket land kom arkitektkontoret som ritade det nya biblioteket i Alexandria? → Norge
+   note: says 'norskt arkitektkontor', giving away that Snøhetta's country is Norway
+REWORD kona-0246: Vad kallas måleri med detaljrika stadsvyer, som Canalettos bilder från Venedig? | options: Vanitasmåleri / Vedutamåleri / Historiemåleri / Ikonmåleri | correct: Vedutamåleri
+   GIVES AWAY kona-0042: Vilken stad är Canaletto mest känd för att ha avbildat i sina stadsvyer? → Venedig
+   note: mentions Canalettos Venice views, the answer to which city Canaletto depicted
+REWORD konb-0019: Vilken schweizisk arkitektfirma ritade Elbphilharmonie i Hamburg? | options: Snøhetta / OMA / Diener & Diener / Herzog & de Meuron | correct: Herzog & de Meuron
+   GIVES AWAY konb-0018: I vilken stad ligger konserthuset Elbphilharmonie? → Hamburg
+   note: says 'Elbphilharmonie i Hamburg', the answer to which city it is in
+REWORD kona-0174: Vilket år målade Hilma af Klint sin första abstrakta serie? | options: 1906 / 1886 / 1926 / 1946 | correct: 1906
+   GIVES AWAY kul-0180: Vilken svensk konstnär räknas som en pionjär inom det abstrakta måleriet? → Hilma af Klint
+   note: says Hilma af Klint painted the first abstract series, giving away she was an abstract pioneer
+REWORD kona-0213: Vad föreställer många av David Hockneys mest kända målningar från Los Angeles? | options: Filmstjärnor / Motorvägar / Biografer / Swimmingpooler | correct: Swimmingpooler
+   GIVES AWAY kona-0214: Vilken brittisk konstnär stod 2018 för det dittills dyraste verket av en levande konstnär, en poolmålning? → David Hockney
+   note: says Hockney's famous LA paintings show pools, giving away the 'poolmålning' of kona-0214
+REWORD kopb-0173: Vad kallas motsatsen till placeboeffekten, när negativa förväntningar förvärrar symtomen? | options: Hawthorneeffekten / Pygmalioneffekten / Noceboeffekten / Reboundeffekten | correct: Noceboeffekten
+   GIVES AWAY kop-0058: Vad kallas det när en behandling utan verksamt innehåll ändå ger en gynnsam effekt? → Placeboeffekt
+   note: Names 'placeboeffekten', which is the answer to the placebo-effect question
+REWORD kopb-0214: Vilket år gav Andreas Vesalius ut sitt banbrytande anatomiska verk De humani corporis fabrica? | options: 1443 / 1543 / 1643 / 1743 | correct: 1543
+   GIVES AWAY kop-0079: Vilken läkare från Bryssel räknas ofta som grundaren av den moderna anatomin? → Andreas Vesalius
+   note: Names Vesalius, the answer to the question about the Brussels physician and founder of modern anatomy
+REWORD kopb-0215: I vilken stad föddes den grekiske läkaren Galenos? | options: Efesos / Alexandria / Aten / Pergamon | correct: Pergamon
+   GIVES AWAY kop-0080: Vilken grekisk läkare, verksam i Rom, förblev medicinens främsta auktoritet ända fram till 1500-talet? → Galenos
+   note: Names Galenos, the answer to the question about the Greek physician in Rome
+REWORD kopb-0239: På vilken grekisk ö föddes Hippokrates? | options: Kos / Kreta / Rhodos / Samos | correct: Kos
+   GIVES AWAY vrl-0104: Vilken grek kallas läkekonstens fader? → Hippokrates
+   note: Names Hippokrates, the answer to 'läkekonstens fader'
+REWORD kopb-0160: Med vilka delade Alexander Fleming Nobelpriset 1945 för penicillinet? | options: Frederick Banting och Charles Best / James Watson och Francis Crick / Howard Florey och Ernst Chain / Jonas Salk och Albert Sabin | correct: Howard Florey och Ernst Chain
+   GIVES AWAY vet-0109: Vem upptäckte penicillinet år 1928? → Alexander Fleming
+   note: Names Alexander Fleming and penicillin, giving away who discovered penicillin
+REWORD kopb-0210: Det ursprungliga Rorschachtestet består av hur många tavlor med bläckplumpar? | options: Fem / Tjugo / Tio / Femtio | correct: Tio
+   GIVES AWAY kop-0033: Vad får testpersonen tolka i ett Rorschachtest? → Bläckplumpar
+   note: Mentions 'bläckplumpar', the answer to what is interpreted in a Rorschach test
+REWORD kopb-0208: Vilket behov ligger högst upp i Maslows behovstrappa? | options: Trygghet / Kärlek / Självhävdelse / Självförverkligande | correct: Självförverkligande
+   GIVES AWAY kop-0026: Vilken amerikansk psykolog presenterade 1943 den modell av människans behov som brukar kallas behovstrappan? → Abraham Maslow
+   note: Names Maslow's behovstrappa, giving away the answer 'Abraham Maslow'
+REWORD kop-0117: Vad heter närsynthet på fackspråk? | options: Astigmatism / Presbyopi / Myopi / Hyperopi | correct: Myopi
+   GIVES AWAY kopb-0027: Vad kallas synfelet då man ser bra på nära håll men suddigt på långt håll? → Närsynthet
+   note: Names 'närsynthet', the answer to the question describing that vision defect
+REWORD kopa-0207: Vad heter struphuvudet på fackspråk? | options: Farynx / Epiglottis / Trakea / Larynx | correct: Larynx
+   GIVES AWAY kop-0031: I vilken del av halsen sitter stämbanden? → Struphuvudet
+   note: Names 'struphuvudet', the answer to where the vocal cords sit
+REWORD kopa-0242: Efter vilken grekisk hjälte har hälsenan fått sitt andra namn? | options: Akilles / Odysseus / Herakles / Perseus | correct: Akilles
+   GIVES AWAY vet-0117: Vilken sena förbinder vadmuskeln med hälen? → Hälsenan
+   note: Names 'hälsenan', the answer to which tendon joins calf muscle to heel
+REWORD kopa-0030: Vilken muskel på överarmens baksida rätar ut armen och är bicepsens motspelare? | options: Latissimus dorsi / Deltamuskeln / Brachialis / Triceps | correct: Triceps
+   GIVES AWAY kopa-0225: Vilken muskel på överarmens framsida har som främsta uppgift att böja armbågen? → Biceps
+   note: Names 'biceps', the answer to the question about the front upper-arm muscle
+REWORD kopa-0061: Vilken del av hjärtats retledningssystem tar emot impulsen direkt efter sinusknutan? | options: Hiska bunten / Kranskärlen / AV-knutan / Purkinjefibrerna | correct: AV-knutan
+   GIVES AWAY kop-0023: Vad heter den samling celler i hjärtats högra förmak som fungerar som hjärtats naturliga pacemaker? → Sinusknutan
+   note: Names 'sinusknutan', the answer to the pacemaker-cell question
+REWORD kopb-0166: Vilken massageform, i dag den mest spridda i västvärlden, utvecklades av Pehr Henrik Ling? | options: Svensk massage / Thaimassage / Shiatsu / Ayurvedisk massage | correct: Svensk massage
+   GIVES AWAY kop-0114: Vem grundade Gymnastiska centralinstitutet i Stockholm och kallas den svenska gymnastikens fader? → Pehr Henrik Ling
+   note: Names Pehr Henrik Ling, the answer to who founded the Gymnastiska centralinstitutet
+REWORD kop-0028: Vad heter knäskålen på latin? | options: Fibula / Patella / Tibia / Scapula | correct: Patella
+   GIVES AWAY kopa-0008: Vilket ben är kroppens största sesamben, alltså ett ben som sitter inbäddat i en sena? → Knäskålen
+   note: Names 'knäskålen', the answer to which bone is the largest sesamoid bone
+REWORD kopa-0160: Vad kallas skenbenet även i vardagligt svenskt tal? | options: Språngbenet / Smalbenet / Fotbenet / Vadbenet | correct: Smalbenet
+   GIVES AWAY kopa-0020: Vilket ben heter tibia på latin? → Skenbenet
+   note: Names 'skenbenet', the answer to what tibia is in Latin
+REWORD kopa-0164: Vad heter lårbenet på latin? | options: Tibia / Femur / Humerus / Fibula | correct: Femur
+   GIVES AWAY vet-0121: Vilket är människokroppens längsta ben? → Lårbenet
+   note: Names 'lårbenet', the answer to the longest-bone question
+REWORD kopa-0150: Vad består fostervattnet till största delen av senare under graviditeten? | options: Fostrets urin / Lymfa / Moderns blodplasma / Saltvatten från moderkakan | correct: Fostrets urin
+   GIVES AWAY kopa-0149: Vad kallas vätskan som omger fostret i livmodern? → Fostervatten
+   note: Names 'fostervattnet', the answer to what surrounds the fetus
+REWORD kopb-0020: Människans näthinna har tappar för färgseendet – hur många sorter finns det? | options: Tre / Två / Fyra / Sex | correct: Tre
+   GIVES AWAY kopb-0019: Vilka synceller i näthinnan behövs för att vi ska kunna se färger? → Tapparna
+   note: Mentions 'tappar', the answer to which retinal cells give colour vision
+REWORD kop-0091: Brist på vilket vitamin kan leda till sjukdomen beriberi? | options: K-vitamin / B1-vitamin (tiamin) / A-vitamin / C-vitamin | correct: B1-vitamin (tiamin)
+   GIVES AWAY kopb-0147: Genom studier av vilken bristsjukdom blev Christiaan Eijkman en av vitaminlärans grundläggare? → Beriberi
+   note: Names 'beriberi', the answer to which deficiency disease Eijkman studied
+REWORD kop-0089: Varför fick K-vitaminet, som dansken Henrik Dam upptäckte, just bokstaven K? | options: Efter Köpenhamn / Efter grönsaken kål / Efter grundämnet kalium / Efter ordet koagulation | correct: Efter ordet koagulation
+   GIVES AWAY kopa-0099: Vilket vitamin bidrar kolibakterierna i tarmen till att bilda? → K-vitamin
+   note: Names K-vitamin, the answer to what the gut bacteria help form

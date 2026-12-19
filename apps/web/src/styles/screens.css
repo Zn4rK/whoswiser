@@ -348,7 +348,8 @@
 }
 .board-row {
   display: grid;
-  grid-template-columns: 1fr auto 1fr;
+  /* The marks keep their width; the category gets the middle and wraps when its name is long. */
+  grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: center;
   gap: 10px;
   padding: 10px 12px;
@@ -366,18 +367,36 @@
   justify-content: flex-end;
 }
 .board-category {
+  justify-self: center;
+  max-width: 100%;
   padding: 4px 12px 5px;
-  border-radius: 999px;
+  border-radius: 14px;
   background: var(--stage);
   color: #fff;
   font-size: 14.5px;
   font-weight: 600;
-  white-space: nowrap;
+  line-height: 1.2;
+  text-align: center;
+  text-wrap: balance;
 }
 .board-category--empty {
   background: none;
   color: var(--haze);
   filter: brightness(1.5);
+  white-space: nowrap;
+}
+/* The narrowest phones: tighten the row so a long category name still fits between the marks. */
+@media (max-width: 350px) {
+  .board-row {
+    gap: 6px;
+    padding: 10px 6px;
+  }
+  .board-category {
+    padding: 4px 8px 5px;
+    font-size: 12.5px;
+    hyphens: auto;
+    overflow-wrap: anywhere;
+  }
 }
 .duel-action {
   margin-top: auto;
@@ -495,8 +514,9 @@
 }
 .summary-kicker {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 10px;
+  gap: 6px 10px;
   color: var(--mist);
   font-size: 15.5px;
 }
@@ -799,7 +819,9 @@
   gap: 6px;
 }
 .category-card b {
-  font-size: 40px;
+  font-size: clamp(31px, 10.2vw, 40px);
+  hyphens: auto;
+  overflow-wrap: break-word;
 }
 .category-card span {
   font-family: var(--body);
@@ -846,9 +868,10 @@
   font-weight: 600;
 }
 .profile-card b {
-  font-size: 25px;
+  font-size: clamp(20px, 6.4vw, 25px);
   line-height: 1;
-  overflow-wrap: anywhere;
+  hyphens: auto;
+  overflow-wrap: break-word;
 }
 .profile-hint,
 .profile-empty {
@@ -891,6 +914,12 @@
 }
 .skill-head b {
   font-size: 17.5px;
+  text-align: left;
+}
+/* A long subject name wraps; the level or "Inte spelat än" beside it stays on one line. */
+.skill-head > :last-child {
+  flex: none;
+  white-space: nowrap;
 }
 .skill-level {
   font-size: 20px;
@@ -957,7 +986,7 @@
   font-size: 36px;
 }
 .pool-mixed > span:not(.tile-bars) {
-  max-width: 22ch;
+  max-width: min(22ch, 100% - 104px);
   color: var(--mist);
   font-size: 15.5px;
   font-weight: 500;
@@ -989,7 +1018,8 @@
   display: flex;
   flex-direction: column;
   gap: 3px;
-  min-height: 132px;
+  min-width: 0;
+  min-height: 118px;
   padding: 14px 14px 22px;
   border-radius: 20px;
   background: var(--stage);
@@ -1008,11 +1038,14 @@
   box-shadow: 0 0 0 color-mix(in oklab, var(--stage), #0a0624 48%);
   transition-duration: 0.06s;
 }
+/* Two dozen subjects, some with long names: the name scales with the phone and breaks rather than clips. */
 .pool-tile b {
   margin-bottom: auto;
   padding-bottom: 8px;
-  font-size: 25px;
+  font-size: clamp(20px, 6.4vw, 25px);
   line-height: 0.98;
+  hyphens: auto;
+  overflow-wrap: break-word;
 }
 /* An odd number of categories: the last tile takes the full row instead of leaving a hole. */
 .pool-tile:last-child:nth-child(odd) {
@@ -1054,7 +1087,9 @@
   justify-self: start;
 }
 .category-sheet h2 {
-  font-size: 40px;
+  font-size: clamp(31px, 10.2vw, 40px);
+  hyphens: auto;
+  overflow-wrap: break-word;
 }
 .category-sheet p {
   margin: -4px 0 6px;

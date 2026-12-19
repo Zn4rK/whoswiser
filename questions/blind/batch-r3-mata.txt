@@ -1,0 +1,263 @@
+mata-0001 [Nationalrätter] Vilken råvara är grunden i den portugisiska rätten bacalhau? | 0) Rökt sardin / 1) Saltad, torkad torsk / 2) Färsk tonfisk / 3) Saltad sill
+mata-0002 [Nationalrätter] I vilket land är risrätten nasi lemak, kokt i kokosmjölk, nationalrätt? | 0) Vietnam / 1) Filippinerna / 2) Kambodja / 3) Malaysia
+mata-0003 [Nationalrätter] Vilket land räknar de grillade färsrullarna ćevapčići som sin nationalrätt? | 0) Bosnien och Hercegovina / 1) Grekland / 2) Ungern / 3) Polen
+mata-0004 [Nationalrätter] I vilket land ses dal bhat, ris med linssoppa, framför allt som nationalrätten? | 0) Thailand / 1) Mongoliet / 2) Nepal / 3) Iran
+mata-0005 [Nationalrätter] Vilket land har de fyllda potatisbollarna cepelinai som nationalrätt? | 0) Lettland / 1) Polen / 2) Litauen / 3) Estland
+mata-0006 [På koreanska] Vad betyder namnet på den koreanska rätten bibimbap? | 0) Blandat mål / 1) Eldkött / 2) Kungens skål / 3) Fem färger
+mata-0007 [Nationalrätter] Vilken ris- och bönrätt räknas som nationalrätt i både Costa Rica och Nicaragua? | 0) Feijoada / 1) Jambalaya / 2) Gallo pinto / 3) Paella
+mata-0008 [Landets rätt] Vad är ugali, som räknas som Tanzanias nationalrätt? | 0) Fast gröt / 1) Kryddig fiskgryta / 2) Grillade getspett / 3) Friterade bönbullar
+mata-0009 [Smaka på världen] Vilket kött ingår i Maltas nationalrätt stuffat tal-fenek? | 0) Get / 1) Lamm / 2) Duva / 3) Kanin
+mata-0010 [Landets rätt] Vilket land har vepřo-knedlo-zelo, fläsk med knödel och surkål, som nationalrätt? | 0) Polen / 1) Österrike / 2) Tjeckien / 3) Ungern
+mata-0011 [På indonesiska] Vad betyder nasi goreng på indonesiska? | 0) Kokt ris / 1) Kryddigt ris / 2) Stekt ris / 3) Ris med kyckling
+mata-0012 [Indonesien] Från vilken indonesisk ö kommer den kryddiga kötträtten rendang? | 0) Java / 1) Bali / 2) Sumatra / 3) Borneo
+mata-0013 [Gatumat] Vilken sorts rätt är laksa från Malaysia och Singapore? | 0) Friterad risboll / 1) Kryddig nudelsoppa / 2) Grillat kycklingspett / 3) Söt kokospudding
+mata-0014 [Smaka på världen] Vilket land har den grillade rätten chelo kabab som en av sina nationalrätter? | 0) Turkiet / 1) Iran / 2) Grekland / 3) Marocko
+mata-0015 [Sydamerika] Av vad görs arepan, som både Colombia och Venezuela räknar som nationalrätt? | 0) Majsmjöl / 1) Vetemjöl / 2) Kassavamjöl / 3) Rismjöl
+mata-0016 [Tibet] Vilket rostat sädesslag mals till tsampa, som brukar kallas Tibets nationalrätt? | 0) Ris / 1) Vete / 2) Korn / 3) Hirs
+mata-0017 [Afrikas kök] Vilket land har grytan ndolé, med bitterblad och nötter, som nationalrätt? | 0) Kenya / 1) Kamerun / 2) Etiopien / 3) Marocko
+mata-0018 [Landets rätt] Vad är asado, Argentinas nationalrätt? | 0) Bönstuvning / 1) Majsgröt / 2) Fiskgryta / 3) Grillat nötkött
+mata-0019 [Gatumat] Av vilka bönor görs falafel i Egypten, där den kallas tameya? | 0) Bondbönor / 1) Kikärter / 2) Linser / 3) Kidneybönor
+mata-0020 [Smaka på världen] Vilket land har rökt fläskkarré med bondbönor, judd mat gaardebounen, som nationalrätt? | 0) Belgien / 1) Luxemburg / 2) Nederländerna / 3) Schweiz
+mata-0021 [Georgien] Från vilket land kommer det ostfyllda brödet khachapuri? | 0) Armenien / 1) Turkiet / 2) Georgien / 3) Grekland
+mata-0022 [Kända kockar] Vilken kock har kallats ”kockarnas kung och kungarnas kock”? | 0) Auguste Escoffier / 1) Paul Bocuse / 2) Fernand Point / 3) Joël Robuchon
+mata-0023 [Kända kockar] Vilken hotellägare samarbetade kocken Auguste Escoffier med på bland annat Savoy i London? | 0) Conrad Hilton / 1) César Ritz / 2) Franz Sacher / 3) Oscar Tschirky
+mata-0024 [Kända kockar] Vilket år kom Auguste Escoffiers kokbok Le Guide culinaire, med cirka 5 000 recept? | 0) 1853 / 1) 1903 / 2) 1878 / 3) 1931
+mata-0025 [Kända kockar] Vilken fransk kejsare var en av kocken Marie-Antoine Carêmes arbetsgivare? | 0) Napoleon I / 1) Napoleon III / 2) Karl den store / 3) Ludvig XVI
+mata-0026 [Smakens fysiologi] Vilken fransk gastronom skrev boken Physiologie du goût, utgiven 1825? | 0) Jean Anthelme Brillat-Savarin / 1) Auguste Escoffier / 2) Alexandre Dumas / 3) Marie-Antoine Carême
+mata-0027 [Antikens kök] Vad var garum i det antika romerska köket? | 0) En fisksås / 1) Ett vetebröd / 2) En vinsort / 3) En honungskaka
+mata-0028 [Antikens kök] Vad är Apicius, uppkallad efter en romersk gourmet? | 0) En grekisk vinsort / 1) En romersk receptsamling / 2) En romersk ostsort / 3) En antik kryddblandning
+mata-0029 [Kokböcker] Vem är känd för boken Book of Household Management från 1861? | 0) Mrs Beeton / 1) Fannie Farmer / 2) Hannah Glasse / 3) Eliza Acton
+mata-0030 [Kända kockar] Vilken kock fick 1933 tre stjärnor i Michelinguiden för restaurangen La Pyramide? | 0) Paul Bocuse / 1) Fernand Point / 2) Auguste Escoffier / 3) Joël Robuchon
+mata-0031 [Restaurangens historia] Vad sålde Boulanger, mannen bakom ordet restaurang, år 1765? | 0) Bröd / 1) Vin / 2) Glass / 3) Soppor
+mata-0032 [Italienska kokböcker] Vem skrev den berömda italienska kokboken La scienza in cucina e l'arte di mangiare bene? | 0) Pellegrino Artusi / 1) Bartolomeo Scappi / 2) Marcella Hazan / 3) Gualtiero Marchesi
+mata-0033 [Svensk mathistoria] Vem skrev 1700-talets inflytelserika kokbok Hjelpreda i hushållningen för unga fruentimber? | 0) Hemmets Kristina / 1) Charlotta Hall / 2) Cajsa Warg / 3) Anna Wallenberg
+mata-0034 [Kokböcker] Vilken kokbok gav Julia Child ut 1961 tillsammans med Simone Beck och Louisette Bertholle? | 0) The Joy of Cooking / 1) Larousse Gastronomique / 2) Kitchen Confidential / 3) Mastering the Art of French Cooking
+mata-0035 [Kocktävlingar] Efter vilken kock är tävlingen Bocuse d'Or, ofta kallad Kock-VM, uppkallad? | 0) Auguste Escoffier / 1) Fernand Point / 2) Joël Robuchon / 3) Paul Bocuse
+mata-0036 [Restaurangens historia] I vilken stad uppkom den moderna restaurangen i slutet av 1700-talet? | 0) London / 1) Paris / 2) Wien / 3) Rom
+mata-0037 [Pizza] Vilka färger ska pizza Margherita enligt en spridd historia efterlikna? | 0) Den italienska flaggans / 1) Neapels stadsvapens / 2) Vatikanens flaggas / 3) Det italienska kungahusets
+mata-0038 [På italienska] Vad betyder ”al forno” i lasagne al forno? | 0) Med kött / 1) Från ugnen / 2) På gammalt vis / 3) I lager
+mata-0039 [Nudlar] Vilket lands nudelsoppa är förebild till japansk ramen? | 0) Kina / 1) Korea / 2) Vietnam / 3) Thailand
+mata-0040 [På spanska] Vad betyder ordet burrito på spanska? | 0) Litet paket / 1) Liten åsna / 2) Rullad filt / 3) Liten tjur
+mata-0041 [Tex-mex] Vilket mansnamn är nacho ett spanskt smeknamn för? | 0) Nicolás / 1) Ignacio / 2) Natalio / 3) Narciso
+mata-0042 [Spanska köket] Vad har paella fått sitt namn efter? | 0) En fiskarby / 1) Kärlet den tillagas i / 2) En valenciansk kock / 3) Ett risslag
+mata-0043 [Spanska köket] I eller kring vilken stad tog paellan form som rätt under 1700-talet? | 0) Sevilla / 1) Barcelona / 2) Valencia / 3) Bilbao
+mata-0044 [Gatumat] Till vilket land spreds dönerkebaben med turkiska invandrare på 1970-talet och blev gatukökssuccé? | 0) Västtyskland / 1) Frankrike / 2) Storbritannien / 3) Sverige
+mata-0045 [På grekiska] Vad betyder det grekiska ordet gyros? | 0) Bröd eller kaka / 1) Spett eller pinne / 2) Varv eller sväng / 3) Kött eller fläsk
+mata-0046 [Grekiska köket] Vad är grekisk souvlaki? | 0) Fyllda vinblad / 1) Fårostpaj / 2) Grillspett / 3) Auberginegratäng
+mata-0047 [Gatumat] Vad betyder det turkiska ord som gett namn åt shawarma? | 0) Kryddad / 1) Roterande / 2) Grillad / 3) Inrullad
+mata-0048 [Spanska köket] Vad innehåller en klassisk spansk tortilla, förutom ägg? | 0) Ris / 1) Bönor / 2) Potatis / 3) Majs
+mata-0049 [På spanska] Vad betyder verbet empanar, som gett empanadan dess namn? | 0) Att fylla / 1) Att vika / 2) Att panera / 3) Att steka
+mata-0050 [Brittiska köket] Vad slogs fish and chips traditionellt in i? | 0) Bananblad / 1) Tidningspapper / 2) Smörpapper / 3) Vaxduk
+mata-0051 [Franska köket] Vilket djur ska enligt originalreceptet kokas i rödvin i coq au vin? | 0) Kanin / 1) Anka / 2) Tupp / 3) Kalv
+mata-0052 [Franska köket] Vad äter man i den franska rätten escargots de Bourgogne? | 0) Grodlår / 1) Snäckor / 2) Ostron / 3) Musslor
+mata-0053 [Franska köket] Vilken ingrediens saknas i en äkta fransk quiche lorraine men finns ofta i svenska varianter? | 0) Ägg / 1) Sidfläsk / 2) Ost / 3) Smör
+mata-0054 [Franska köket] Vilken baljväxt är basen i den franska grytan cassoulet? | 0) Linser / 1) Kikärter / 2) Vita bönor / 3) Gröna ärter
+mata-0055 [På franska] Vad betyder namnet på den franska rätten pot-au-feu? | 0) Kött i kruka / 1) Bondens soppa / 2) Gryta på elden / 3) Söndagsgryta
+mata-0056 [Soppor] Vad är den franska soppan vichyssoise gjord på? | 0) Tomat och gurka / 1) Lök och ost / 2) Fisk och saffran / 3) Potatis och purjolök
+mata-0057 [Provence] Vad betyder det occitanska ordet tapena, som gett namn åt tapenade? | 0) Kapris / 1) Oliv / 2) Sardell / 3) Vitlök
+mata-0058 [Såser] Vad betyder namnet aioli bokstavligen? | 0) Ägg och olja / 1) Vitlök och citron / 2) Gul sås / 3) Vitlök och olja
+mata-0059 [Restaurangklassiker] I vilken stad serverades waldorfsalladen första gången? | 0) London / 1) New York / 2) Chicago / 3) Paris
+mata-0060 [Restaurangklassiker] Vilken sås hör till ägg Benedict? | 0) Bearnaisesås / 1) Béchamelsås / 2) Majonnäs / 3) Hollandaisesås
+mata-0061 [Restaurangklassiker] Vad byts skinkan ut mot när ägg Benedict blir ägg Florentine? | 0) Rökt lax / 1) Svamp / 2) Spenat / 3) Avokado
+mata-0062 [Restaurangklassiker] Vem är oxfilérätten chateaubriand uppkallad efter? | 0) En fransk författare / 1) En fransk general / 2) En fransk kock / 3) Ett franskt slott
+mata-0063 [Restaurangklassiker] Vem ska ha serverats den första kyckling Marengo i samband med ett slag år 1800? | 0) Wellington / 1) Nelson / 2) Suvorov / 3) Napoleon
+mata-0064 [Restaurangklassiker] I vilken stad har cobbsalladen sitt ursprung? | 0) Los Angeles / 1) New York / 2) Chicago / 3) San Francisco
+mata-0065 [Desserter] Vad kallas desserten baked Alaska i Frankrike? | 0) Omelette suédoise / 1) Bombe islandaise / 2) Omelette norvégienne / 3) Glace russe
+mata-0066 [Pasta] Vilka två filmstjärnor gjorde fettuccine Alfredo berömd när de åt den i Rom 1927? | 0) Douglas Fairbanks och Mary Pickford / 1) Charlie Chaplin och Paulette Goddard / 2) Rudolph Valentino och Pola Negri / 3) Clark Gable och Carole Lombard
+mata-0067 [Ordets ursprung] Efter vilket folk har biff tartar fått sitt namn? | 0) Mongolerna / 1) Kosackerna / 2) Tatarerna / 3) Hunnerna
+mata-0068 [Kinesiska köket] Under vilken dynasti kan pekingankans historia spåras tillbaka till? | 0) Yuandynastin / 1) Tangdynastin / 2) Handynastin / 3) Songdynastin
+mata-0069 [Kinesiska köket] Vilket regionalt kinesiskt kök brukar Kung Paos kyckling räknas till? | 0) Sichuanesiska köket / 1) Kantonesiska köket / 2) Shandongköket / 3) Fujianköket
+mata-0070 [Kinesiska köket] Var uppfanns den kinesiska rätten chop suey i slutet av 1800-talet? | 0) I Hongkong / 1) I Nordamerika / 2) I Kanton / 3) I Taiwan
+mata-0071 [Kinesiska köket] Vad är kinesisk baozi? | 0) Friterad vårrulle / 1) Stekt nudelrätt / 2) Kall risnudelsallad / 3) Ångkokt fyllt bröd
+mata-0072 [Japanska köket] Vilken japansk rätt brukar ibland kallas ”Japans pizza”? | 0) Takoyaki / 1) Okonomiyaki / 2) Onigiri / 3) Sukiyaki
+mata-0073 [Japanska köket] Vad är japansk yakitori? | 0) Friterade räkor / 1) Rå tonfisk på ris / 2) Grillad kyckling på spett / 3) Nudlar i buljong
+mata-0074 [På japanska] Vad betyder ordet teriyaki ungefär? | 0) Glänsande stekning / 1) Söt sås / 2) Grillat kött / 3) Snabbstekt fisk
+mata-0075 [Nudlar] Av vad görs japanska sobanudlar framför allt? | 0) Ris / 1) Vete / 2) Bovete / 3) Mungbönor
+mata-0076 [Japanska köket] I vilken japansk prefektur föds tajimanötdjuren som ger kobebiff upp? | 0) Hyōgo / 1) Hokkaido / 2) Okinawa / 3) Kyoto
+mata-0077 [Koreanska köket] Vilket kött görs koreansk bulgogi traditionellt av? | 0) Fläskkött / 1) Kyckling / 2) Nötkött / 3) Lammkött
+mata-0078 [Indiska köket] Från vilket språk kommer namnet på risrätten biryani? | 0) Persiska / 1) Hindi / 2) Arabiska / 3) Turkiska
+mata-0079 [Indiska köket] Vad täcks kycklingen med innan tandoorikyckling tillagas? | 0) Kokosmjölk och curry / 1) Honung och soja / 2) Yoghurt och tandoori masala / 3) Ghee och mandel
+mata-0080 [Indiska köket] Vilken kolonialmakts matlagning gav upphov till den indiska rätten vindaloo? | 0) Storbritanniens / 1) Frankrikes / 2) Portugals / 3) Nederländernas
+mata-0081 [Krogspråk] Vad betyder uttrycket à la carte? | 0) Till bordet / 1) Efter kockens val / 2) På kortet / 3) Enligt matsedeln
+mata-0082 [Krogspråk] Vad kallas en färdigkomponerad meny, till skillnad från à la carte? | 0) Amuse-bouche / 1) Mise en place / 2) Hors d'œuvre / 3) Table d'hôte
+mata-0083 [Krogspråk] Vad kallas den lilla aptitretare som finare restauranger bjuder på före förrätten? | 0) Sorbet / 1) Amuse-bouche / 2) Digestif / 3) Petit four
+mata-0084 [På franska] Vad betyder hors d'œuvre egentligen? | 0) Före maten / 1) Utanför verket / 2) Små bitar / 3) Till vinet
+mata-0085 [I köket] Vad gör man när man confiterar till exempel anklår? | 0) Kokar långsamt i fett / 1) Kallröker dem / 2) Soltorkar dem / 3) Kokar in dem i socker
+mata-0086 [Grundsåser] Vad betyder namnet på den franska grundsåsen velouté? | 0) Gyllene / 1) Sammetslen / 2) Lätt som luft / 3) Krämig
+mata-0087 [Grundsåser] Vilken brun grundsås blandas med mörk buljong och reduceras till demi-glace? | 0) Béchamelsås / 1) Espagnolesås / 2) Hollandaisesås / 3) Veloutésås
+mata-0088 [I köket] Vad är en bouquet garni? | 0) En blomsterdekoration / 1) En grönsaksbuljong / 2) Ett kryddsmör / 3) En örtblandning
+mata-0089 [Soppor] Vad brukar man klara buljongen med när man gör consommé? | 0) Gelatin / 1) Mjöl / 2) Grädde / 3) Äggvita
+mata-0090 [På italienska] Vad betyder italienskans antipasto ordagrant? | 0) Utan pasta / 1) Före måltiden / 2) Mot hungern / 3) Liten tallrik
+mata-0091 [Pastaskolan] Vad betyder ordet spaghetti på italienska? | 0) Små snören / 1) Små maskar / 2) Små tungor / 3) Små rör
+mata-0092 [Pastaskolan] Vad betyder pastanamnet linguine på italienska? | 0) Små snören / 1) Små linjer / 2) Små band / 3) Små tungor
+mata-0093 [Pastaskolan] Vad betyder pastanamnet penne? | 0) Fjädrar / 1) Pinnar / 2) Rör / 3) Tänder
+mata-0094 [På italienska] Vad betyder namnet på kalvrätten saltimbocca ungefär? | 0) Salt i munnen / 1) Kalv med salvia / 2) Söndagsstek / 3) Hoppar in i munnen
+mata-0095 [Italienska köket] Vilken köttdel används i den milanesiska grytan ossobuco? | 0) Kalvkind / 1) Oxsvans / 2) Lammbringa / 3) Kalvlägg
+mata-0096 [Italienska köket] Vad består en enkel bruschetta i grunden av? | 0) Friterade risbollar / 1) Tunt skivat rått kött / 2) Grillat bröd med vitlök / 3) Fylld pastarulle
+mata-0097 [Italienska köket] Vilken av dessa rissorter brukar rekommenderas till risotto? | 0) Arborio / 1) Basmati / 2) Jasmin / 3) Vildris
+mata-0098 [Sicilien] Vad har de sicilianska risbollarna arancini fått sitt namn efter? | 0) Apelsiner / 1) Citroner / 2) Kanonkulor / 3) Lökar
+mata-0099 [Sicilien] Vilken grönsak är basen i den sicilianska röran caponata? | 0) Zucchini / 1) Paprika / 2) Kronärtskocka / 3) Aubergine
+mata-0100 [Italienska köket] Vad är italiensk minestrone? | 0) En risrätt / 1) En pastagratäng / 2) En sallad / 3) En soppa
+mata-0101 [Italienska köket] Vad är gnocchi? | 0) Fyllda pastakuddar / 1) Friterade risbollar / 2) Platta pastaband / 3) Mjuka klimpar
+mata-0102 [Amerikanska köket] Från vilken amerikansk delstat kommer grytan gumbo? | 0) Texas / 1) Louisiana / 2) Georgia / 3) Florida
+mata-0103 [Amerikanska köket] Vilken spansk rätt har inspirerat risrätten jambalaya från Louisiana? | 0) Gazpacho / 1) Paella / 2) Tortilla / 3) Fabada
+mata-0104 [Amerikanska köket] Vilken amerikansk delstat har sedan 2006 key lime pie som sin officiella paj? | 0) Florida / 1) Kalifornien / 2) Georgia / 3) Hawaii
+mata-0105 [Ordets ursprung] Vilket språks ord för att konservera tros ha gett pastrami dess namn? | 0) Jiddisch / 1) Ungerska / 2) Rumänska / 3) Polska
+mata-0106 [Mexikanska köket] Vad betyder nahuatlordet tamalli, som gett tamales dess namn? | 0) Något som är kokt / 1) Majsdeg / 2) En liten gåva / 3) Något som är insvept
+mata-0107 [Mexikanska köket] Vilken frukt står för den röda färgen i den mexikanska rätten chiles en nogada? | 0) Körsbär / 1) Tomat / 2) Granatäpple / 3) Jordgubbe
+mata-0108 [Såser] Varifrån tros den argentinska grillsåsen chimichurri ursprungligen komma? | 0) Andalusien / 1) Sicilien / 2) Baskien / 3) Portugal
+mata-0109 [Brasilien] I vilken olja friteras de afrobrasilianska bönbollarna acarajé? | 0) Olivolja / 1) Kokosolja / 2) Palmolja / 3) Jordnötsolja
+mata-0110 [Gatumat] I vilket land är den vegetariska blandrätten koshari, med ris, linser och makaroner, något av en nationalrätt? | 0) Egypten / 1) Marocko / 2) Libanon / 3) Turkiet
+mata-0111 [Gatumat] Var har den fyllda degrätten burek, eller börek, sitt ursprung? | 0) Anatolien / 1) Kaukasus / 2) Persien / 3) Egypten
+mata-0112 [Ordets ursprung] Vad betyder persiskans kufte, som gett köfte dess namn? | 0) Grillad / 1) Rund / 2) Knådad / 3) Kryddad
+mata-0113 [Centralasien] Vilken sorts rätt är manti, populär i Turkiet och Uzbekistan? | 0) Grillade köttspett / 1) Kryddig risgryta / 2) Köttfyllda degknyten / 3) Tjock linssoppa
+mata-0114 [Afrikas kök] Vad görs fufu vanligtvis av i Västafrika? | 0) Ris / 1) Vete / 2) Quinoa / 3) Jams
+mata-0115 [Landets rätt] Vilket lands nationalrätt är grytan bigos, med surkål och flera sorters kött? | 0) Ungern / 1) Tjeckien / 2) Polen / 3) Rumänien
+mata-0116 [Gatukök] Från vilket land kommer den friterade degrätten lángos? | 0) Ungern / 1) Polen / 2) Österrike / 3) Rumänien
+mata-0117 [Österrike] Från vilket land kommer den strimlade pannkakan kaiserschmarrn? | 0) Schweiz / 1) Ungern / 2) Tjeckien / 3) Österrike
+mata-0118 [Schweiz] I vilken del av Schweiz har potatisrätten rösti sitt ursprung? | 0) Den fransktalande / 1) Den tysktalande / 2) Den italiensktalande / 3) Den rätoromanska
+mata-0119 [Nederländerna] Från vilket land kommer de friterade köttbollarna bitterballen? | 0) Nederländerna / 1) Danmark / 2) Tyskland / 3) Österrike
+mata-0120 [Irland] Vad blandas med potatismoset i den irländska rätten colcannon? | 0) Ärtor / 1) Lök / 2) Morötter / 3) Kål
+mata-0121 [Brittiska köket] Vad liknar yorkshirepudding mest, trots namnet? | 0) Sockerkaka / 1) Ugnspannkaka / 2) Blodpudding / 3) Risgrynsgröt
+mata-0122 [Brittiska köket] Vad är Welsh rarebit? | 0) Kaninstuvning / 1) Rostat bröd med en sås av ost / 2) Lammgryta / 3) Purjolökssoppa
+mata-0123 [Brittiska köket] Vilket Londonvaruhus hävdar att det skapade scotch egg på 1700-talet? | 0) Fortnum & Mason / 1) Harrods / 2) Selfridges / 3) Liberty
+mata-0124 [Brittiska köket] I vilken stad uppstod chicken tikka masala enligt en vanlig uppgift? | 0) London / 1) Birmingham / 2) Delhi / 3) Glasgow
+mata-0125 [Ryska köket] Vilken rysk rätt av fyllda degknyten liknar italiensk ravioli? | 0) Pelmeni / 1) Blinier / 2) Borsjtj / 3) Soljanka
+mata-0126 [Ryska köket] Av vilket mjöl bakas ryska blinier traditionellt? | 0) Rågmjöl / 1) Majsmjöl / 2) Bovetemjöl / 3) Potatismjöl
+mata-0127 [Ryska köket] Vilket kött bestod den tatariska spetträtten sjasjlyk ursprungligen av? | 0) Hästkött / 1) Nötkött / 2) Lammkött / 3) Fläskkött
+mata-0128 [Balkan] Vad betyder det turkiska ord som gett namn åt paprikaröran ajvar? | 0) Kaviar / 1) Röd sås / 2) Grillad / 3) Bondens smör
+mata-0129 [Ordets ursprung] Vad betyder turkiskans dolma, som gett dolmar deras namn? | 0) Fyllning / 1) Blad / 2) Gåva / 3) Liten bit
+mata-0130 [Balkan] I vilket land har pannbiffrätten pljeskavica sitt ursprung? | 0) Serbien / 1) Kroatien / 2) Bulgarien / 3) Albanien
+mata-0131 [Georgien] Vilken del av de georgiska klimparna chinkali brukar man låta bli att äta? | 0) Den nedersta delen / 1) Köttfyllningen / 2) Buljongen inuti / 3) Den översta delen
+mata-0132 [Centralasien] Vad betyder namnet på besjbarmak, en populär rätt i Kirgizistan? | 0) Fem fingrar / 1) Hästens gåva / 2) Nomadens gryta / 3) Kokt kött
+mata-0133 [Indiska köket] Vad är indisk pakora? | 0) En linssoppa / 1) En rispudding / 2) Ett tunnbröd / 3) En friterad smårätt
+mata-0134 [Indiska köket] Vad är indisk kulfi? | 0) En friterad sirapsboll / 1) En frusen dessert / 2) En kryddad yoghurtdryck / 3) En söt risgröt
+mata-0135 [Snabbt och gott] Vilken sås serveras vanligen till de grillade spetten satay? | 0) Sojasås / 1) Jordnötssås / 2) Currysås / 3) Sötsur sås
+mata-0136 [Filippinerna] Vad betyder namnet på den filippinska desserten halo-halo? | 0) Blandning / 1) Kall is / 2) Glädje / 3) Regnbåge
+mata-0137 [Japanska köket] Vad är japansk onigiri? | 0) Nudelsoppa / 1) Stekt tofu / 2) Fiskpannkakor / 3) Risbollar
+mata-0138 [På japanska] Vad betyder japanska bentō? | 0) Risskål / 1) Picknickfilt / 2) Lunchlåda / 3) Ätpinnar
+mata-0139 [Japanska köket] Vad tillverkas den japanska, segt slemmiga nattō av? | 0) Ris / 1) Sojabönor / 2) Fisk / 3) Tång
+mata-0140 [Japanska köket] Vilka två ingredienser används oftast till den japanska buljongen dashi? | 0) Miso och tofu / 1) Kombu och katsuobushi / 2) Ris och sake / 3) Shiitake och soja
+mata-0141 [Japansk mat] Vid vilken högtid äts japansk mochi framför allt av tradition? | 0) Nyåret / 1) Obon / 2) Körsbärsblomningen / 3) Barnens dag
+mata-0142 [Koreanska köket] Vad görs glasnudlarna i koreansk japchae av? | 0) Ris / 1) Sötpotatis / 2) Vete / 3) Bovete
+mata-0143 [Koreanska köket] Vad kallas de små sidorätter som serveras med riset i koreansk matkultur? | 0) Bento / 1) Meze / 2) Dim sum / 3) Banchan
+mata-0144 [Ordets ursprung] Vad betyder persiskans maza, som gett ordet meze? | 0) Att dela / 1) Att smaka / 2) Små fat / 3) Före maten
+mata-0145 [Grekiska köket] Vad är grekisk taramosalata gjord på? | 0) Aubergine / 1) Fiskrom / 2) Kikärter / 3) Fetaost
+mata-0146 [Tapas] Vad är tapasrätten patatas bravas? | 0) Friterade bläckfiskringar / 1) Potatisomelett / 2) Vitlöksstekta räkor / 3) Stekta potatisbitar med het sås
+mata-0147 [Spanska köket] Från vilken stad kommer den kalla tomat- och brödsoppan salmorejo? | 0) Sevilla / 1) Granada / 2) Málaga / 3) Córdoba
+mata-0148 [Portugisiska köket] Vilken grönsak ger den portugisiska soppan caldo verde dess gröna färg? | 0) Grönkål / 1) Spenat / 2) Gröna ärtor / 3) Purjolök
+mata-0149 [Gatukök] Av vilket mjöl görs pannkakan socca, även kallad farinata? | 0) Majsmjöl / 1) Bovetemjöl / 2) Kikärtsmjöl / 3) Rismjöl
+mata-0150 [Tyska köket] Vad betyder namnet på den sydtyska degrätten spätzle? | 0) Liten mask / 1) Liten klimp / 2) Liten sparv / 3) Liten spade
+mata-0151 [Tyska köket] Vad betyder den sydtyska köttspecialiteten Leberkäse bokstavligen? | 0) Leverost / 1) Leverkorv / 2) Köttlimpa / 3) Fläskost
+mata-0152 [Ungerska köket] Vilken fransk rätt brukar den ungerska grönsaksröran lecsó jämföras med? | 0) Bouillabaisse / 1) Cassoulet / 2) Pot-au-feu / 3) Ratatouille
+mata-0153 [På arabiska] Vad betyder namnet på den levantinska risrätten maqluba? | 0) Gyllene / 1) Lager på lager / 2) Festgryta / 3) Uppochned
+mata-0154 [Afrikas kök] Vilket land har den traditionella rätten thieboudienne, med fisk, ris och tomatsås? | 0) Nigeria / 1) Senegal / 2) Ghana / 3) Elfenbenskusten
+mata-0155 [Oceanien] Vad tillagas maten med i den maoriska matlagningsmetoden hāngi? | 0) Uppvärmda stenar / 1) Spett över öppen eld / 2) Varma källor / 3) Solvärme
+mata-0156 [Oceanien] Vilken brittisk produkt var förebild för det australiska pålägget Vegemite? | 0) Bovril / 1) HP Sauce / 2) Branston Pickle / 3) Marmite
+mata-0157 [Smaka på världen] Vilket lands nationalrätt är smörgåsen chivito, med grillat nötkött, skinka och ägg? | 0) Paraguay / 1) Chile / 2) Bolivia / 3) Uruguay
+mata-0158 [Husmanskost] Vilket kött görs en klassisk wallenbergare av? | 0) Fläskkött / 1) Lammkött / 2) Viltkött / 3) Kalvkött
+mata-0159 [Finska köket] Vad är skalet på en karelsk pirog gjort av? | 0) Smördeg / 1) Potatisdeg / 2) Majsdeg / 3) Rågdeg
+mata-0160 [Finska köket] Vilken finsk rätt från Savolax kallas ibland ”världens äldsta konserv”? | 0) Karelsk pirog / 1) Kalakukko / 2) Leipäjuusto / 3) Mustamakkara
+mata-0161 [Nordiska köket] Vilken svensk rätt bereds på samma sätt som den norska rakfisken? | 0) Gravlax / 1) Surströmming / 2) Lutfisk / 3) Inlagd sill
+mata-0162 [Bordsskick] I vilket land blev gaffeln populär bland furstehusen redan på 1300-talet? | 0) Frankrike / 1) Spanien / 2) Italien / 3) England
+mata-0163 [Snabbmat] Vem uppfann snabbnudlarna och grundade Nissin Foods? | 0) Kikunae Ikeda / 1) Masaru Ibuka / 2) Momofuku Ando / 3) Konosuke Matsushita
+mata-0164 [Mathistoria] Vilken fransk farmaceut vann ett pris 1769 med en skrift om potatisodling? | 0) Louis Pasteur / 1) Antoine Parmentier / 2) Nicolas Appert / 3) Antoine Lavoisier
+mata-0165 [Ordets ursprung] Vad betyder grekiskans gastros, som gett oss ordet gastronomi? | 0) Mage / 1) Smak / 2) Kök / 3) Måltid
+mata-0166 [I köket] Vad kallas den höga vita kockmössan? | 0) Basker / 1) Fez / 2) Toque / 3) Kalott
+mata-0167 [Kända kockar] Vilken fransk kock hade 2016 hela 32 Michelinstjärnor, det högsta antalet någonsin? | 0) Alain Ducasse / 1) Paul Bocuse / 2) Pierre Gagnaire / 3) Joël Robuchon
+mata-0168 [Stjärnkockar] Vilken brittisk kock är känd för restaurangen The Fat Duck och för naturvetenskap i köket? | 0) Gordon Ramsay / 1) Jamie Oliver / 2) Marco Pierre White / 3) Heston Blumenthal
+mata-0169 [Hovets kök] Vilken vispgrädde med vanilj sägs hovmästaren François Vatel ha skapat? | 0) Crème fraîche / 1) Crème anglaise / 2) Crème Chantilly / 3) Crème pâtissière
+mata-0170 [Sushins historia] Vad var sushi ursprungligen? | 0) Fisk som lagts in med ris och salt / 1) Risbollar till tempeloffer / 2) Rå fisk till kejsarens fester / 3) Torkad tång med ris
+mata-0171 [Pizza] I vilken stad öppnade Lombardi's, USA:s första pizzeria, år 1905? | 0) Chicago / 1) New York / 2) Boston / 3) Philadelphia
+mata-0172 [Korvar] Vad kallas wienerkorven i Wien? | 0) Wiener / 1) Bratwurst / 2) Krakauer / 3) Frankfurter
+mata-0173 [Kocktävlingar] Vilken svensk kock vann Bocuse d'Or år 1997? | 0) Leif Mannerström / 1) Marcus Samuelsson / 2) Mathias Dahlgren / 3) Magnus Nilsson
+mata-0174 [Svenska krogar] Vilken författare var med och grundade Gastronomiska akademien 1958? | 0) Evert Taube / 1) Hjalmar Gullberg / 2) Fritiof Nilsson Piraten / 3) Albert Engström
+mata-0175 [Svenska krogar] På vilken Stockholmsrestaurang blev schweizaren Werner Vögeli kökschef på 1950-talet? | 0) Operakällaren / 1) Grand Hôtel / 2) Riche / 3) Den Gyldene Freden
+mata-0176 [Världens kök] Från vilket land kommer sushi? | 0) Kina / 1) Korea / 2) Japan / 3) Thailand
+mata-0177 [Världens kök] Från vilket land kommer tacon? | 0) Spanien / 1) Mexiko / 2) Peru / 3) Kuba
+mata-0178 [Schweiz] Vad doppar man traditionellt i en ostfondue? | 0) Potatis / 1) Korvbitar / 2) Brödbitar / 3) Äppelklyftor
+mata-0179 [Tex-mex] Vad betyder chili con carne? | 0) Het köttgryta / 1) Chilipeppar med kött / 2) Chili med bönor / 3) Röd peppar och ris
+mata-0180 [I köket] Vad kallas den tunna, rundbottnade stekpannan från Kina? | 0) Tagine / 1) Paella / 2) Tandoor / 3) Wok
+mata-0181 [Sydamerika] I vad marineras den råa fisken när man gör ceviche? | 0) Sojasås / 1) Rödvin / 2) Lime / 3) Olivolja
+mata-0182 [Brittiska köket] Under vilken epok standardiserades innehållet i den engelska frukosten? | 0) Tudortiden / 1) Edvardiansk tid / 2) Viktoriansk tid / 3) Efterkrigstiden
+mata-0183 [Brittisk mat] Vilka bönor ingår i en traditionell engelsk frukost? | 0) Vita bönor i tomatsås / 1) Svarta bönor / 2) Kidneybönor i chili / 3) Gröna bönor
+mata-0184 [Karibien] Från vilket land kommer grillkryddningen jerk? | 0) Jamaica / 1) Kuba / 2) Trinidad och Tobago / 3) Haiti
+mata-0185 [Husmanskost] Via vilket företags restauranger har den svenska köttbullen fått global spridning? | 0) Ikea / 1) H&M / 2) Volvo / 3) Max
+mata-0186 [Pizza] Vilken ost hör till en klassisk pizza Margherita? | 0) Gorgonzola / 1) Mozzarella / 2) Cheddar / 3) Feta
+mata-0187 [Italienska köket] Vilken ört ger grön pesto dess färg? | 0) Basilika / 1) Persilja / 2) Koriander / 3) Rucola
+mata-0188 [Franska köket] Vad är franska crêpes? | 0) Fyllda bakelser / 1) Ostgratänger / 2) Ugnsbakade ägg / 3) Tunna pannkakor
+mata-0189 [Belgien] Vad serveras med pommes frites i Belgiens nationalrätt moules frites? | 0) Räkor / 1) Musslor / 2) Ål / 3) Biff
+mata-0190 [Spanska köket] Vad kan verbet tapar, som gett tapas dess namn, översättas med? | 0) Att smaka / 1) Att täcka / 2) Att dela / 3) Att vänta
+mata-0191 [Kinesiska köket] Från vilket land kommer vårrullen? | 0) Japan / 1) Indien / 2) Korea / 3) Kina
+mata-0192 [Japan runt] Vad kallas den japanska rätten med panerade och friterade räkor och grönsaker? | 0) Teriyaki / 1) Sukiyaki / 2) Tempura / 3) Yakitori
+mata-0193 [Kinesiska köket] Vad är kinesisk jiaozi, som i Sverige ofta kallas dumplings? | 0) Friterade nudlar / 1) Rostad anka / 2) Ångkokt ris / 3) Fyllda degknyten
+mata-0194 [Indiska köket] Vad är en indisk samosa? | 0) Ett friterat degknyte / 1) En linsgryta / 2) Ett tunnbröd / 3) En risrätt
+mata-0195 [Tex-mex] Vad består nachos av? | 0) Tortillachips med smält ost / 1) Friterade bönbollar / 2) Fyllda majsblad / 3) Grillade majskolvar
+mata-0196 [Mexikanska köket] Vad fylls en quesadilla med, förutom kött eller grönsaker? | 0) Bönor / 1) Ost / 2) Ris / 3) Ägg
+mata-0197 [Korvar] Från vilket land kommer korven bratwurst? | 0) Polen / 1) Österrike / 2) Ungern / 3) Tyskland
+mata-0198 [Soppor] Vad flyter traditionellt i en fransk löksoppa, ibland gratinerat med ost? | 0) En kokt potatis / 1) En brödskiva / 2) Ett pocherat ägg / 3) En köttbulle
+mata-0199 [Krogspråk] Vad kallas en person på restaurang med särskild kunskap om viner? | 0) Hovmästare / 1) Kallskänka / 2) Sommelier / 3) Sous-chef
+mata-0200 [Krogspråk] Vad betydde det franska ordet brasserie ursprungligen? | 0) Grillhus / 1) Vinkällare / 2) Bryggeri / 3) Bageri
+mata-0201 [Krogspråk] Vad är en italiensk trattoria? | 0) Ett glasscafé / 1) En vinodling / 2) Ett enkelt matställe / 3) En pizzaugn
+mata-0202 [På krogen] Vad kallas restaurangens arbetsledare för serveringspersonalen? | 0) Kökschef / 1) Hovmästare / 2) Sommelier / 3) Kallskänka
+mata-0203 [I glaset] Vilken sprit ingår i drinken mojito? | 0) Gin / 1) Vodka / 2) Rom / 3) Tequila
+mata-0204 [I glaset] Varifrån kommer drinken piña colada ursprungligen? | 0) Kuba / 1) Jamaica / 2) Puerto Rico / 3) Mexiko
+mata-0205 [I glaset] I vilken stad skapades drinken Bellini, på Harry's Bar? | 0) Rom / 1) Milano / 2) Florens / 3) Venedig
+mata-0206 [I glaset] Vad ger det grekiska vinet retsina dess speciella smak? | 0) Anis / 1) Kåda från tall / 2) Ekfat / 3) Honung
+mata-0207 [Pizza] Vilket år blev konsten att tillaga napolitansk pizza immateriellt kulturarv hos Unesco? | 0) 1997 / 1) 2005 / 2) 2011 / 3) 2017
+mata-0208 [Världens kök] Vilket lands kök upptogs 2010 på Unescos lista över immateriella kulturarv? | 0) Tysklands / 1) Storbritanniens / 2) Rysslands / 3) Frankrikes
+mata-0209 [Mexikanska köket] Vilken av dessa ingredienser kan ingå i den mexikanska såsen mole? | 0) Choklad / 1) Mascarpone / 2) Lakrits / 3) Sojasås
+mata-0210 [Grekiska köket] Vilket bröd serveras gyros ofta i? | 0) Baguette / 1) Naan / 2) Tortilla / 3) Pitabröd
+mata-0211 [Mathistoria] När kom curryrecepten till Storbritannien med invandrare från Indien? | 0) I mitten av 1500-talet / 1) I början av 1900-talet / 2) Efter andra världskriget / 3) I slutet av 1700-talet
+mata-0212 [Afrikas kök] Vilket folk i Senegal anses ha gett upphov till risrätten jollof rice? | 0) Yoruba / 1) Ashanti / 2) Wolof / 3) Zulu
+mata-0213 [Mellanöstern] Vad pocheras i den kryddiga tomatsåsen i shakshouka? | 0) Fisk / 1) Ägg / 2) Köttbullar / 3) Halloumi
+mata-0214 [Mellanöstern] Vad ingår i den libanesiska salladen fattoush, förutom grönsaker? | 0) Bulgur / 1) Rostat pitabröd / 2) Fetaost / 3) Kokt ris
+mata-0215 [Mellanöstern] Vilket gryn är basen i den levantinska rätten kibbeh? | 0) Bulgur / 1) Couscous / 2) Mannagryn / 3) Freekeh
+mata-0216 [Italiensk mat] Vad kokas riset i när man gör risotto? | 0) Mjölk / 1) Buljong / 2) Kokosmjölk / 3) Tomatjuice
+mata-0217 [Buon appetito] Vad varvas pastaplattorna med i en klassisk lasagne? | 0) Béchamelsås, ost och köttfärssås / 1) Pesto och potatis / 2) Musslor och vitlök / 3) Ris och saffran
+mata-0218 [Kokböcker] Vilken brittisk kokboksförfattare anses mest ha lanserat franska och italienska köket i Storbritannien? | 0) Delia Smith / 1) Mrs Beeton / 2) Elizabeth David / 3) Nigella Lawson
+mata-0219 [Kokböcker] Vem gav 1896 ut kokboksklassikern Boston Cooking-School Cook Book? | 0) Julia Child / 1) Fannie Farmer / 2) Mrs Beeton / 3) Irma Rombauer
+mata-0220 [Restaurangvärlden] Vilken Parisrestaurang beskrivs som Paris sociala och kulinariska centrum under belle époque? | 0) Maxim's / 1) La Tour d'Argent / 2) Café de Flore / 3) Le Procope
+mata-0221 [Restaurangvärlden] I vilken spansk region låg den experimentella stjärnrestaurangen El Bulli? | 0) Katalonien / 1) Baskien / 2) Andalusien / 3) Galicien
+mata-0222 [Franska köket] Vad kännetecknar nouvelle cuisine jämfört med det äldre franska köket? | 0) Större portioner / 1) Mer grädde och smör / 2) Avsaknad av fettrika såser / 3) Enbart vegetariska rätter
+mata-0223 [Fransk mat] Under vilket århundrade skapades begreppet haute cuisine i Frankrike? | 0) 1400-talet / 1) 1600-talet / 2) 1800-talet / 3) 1900-talet
+mata-0224 [Mathistoria] Vilken gröda trodde många i Europa på 1700- och 1800-talen var giftig? | 0) Gurkan / 1) Moroten / 2) Löken / 3) Tomaten
+mata-0225 [Bon appétit] Från vilken fransk region kommer den vinkokta köttgrytan bœuf bourguignon? | 0) Provence / 1) Bourgogne / 2) Normandie / 3) Alsace
+mata-0226 [Grundsåser] Vad tillsätts bland annat en béchamelsås för att den ska bli mornaysås? | 0) Dragon / 1) Riven ost / 2) Tomatpuré / 3) Senap
+mata-0227 [I köket] Vad blandas i potatismoset när man gör pommes duchesse? | 0) Senap / 1) Pepparrot / 2) Spenat / 3) Äggula
+mata-0228 [Sushibaren] Vad är gari, som serveras till sushi? | 0) Rå tonfisk / 1) Inlagd ingefära / 2) Torkad tång / 3) Söt omelett
+mata-0229 [På spanska] Vad betyder det spanska ordet salsa? | 0) Kryddig / 1) Tomat / 2) Dans / 3) Sås
+mata-0230 [Kinesisk mat] Vad rullar man traditionellt in skivorna av pekingankans skinn i? | 0) Salladsblad / 1) Risnudlar / 2) Små ångade pannkakor / 3) Noriblad
+mata-0231 [Italiensk mat] Vilken stad har gett namn åt köttfärssåsen bolognese? | 0) Bologna / 1) Bergamo / 2) Verona / 3) Parma
+mata-0232 [Mathistoria] Vilka skapade ursprungligen köttkonserven pemmikan? | 0) Samerna / 1) Mongolerna / 2) Australiens aboriginer / 3) Nordamerikas ursprungsbefolkning
+mata-0233 [I glaset] Från vilket land kommer drinken caipirinha? | 0) Mexiko / 1) Kuba / 2) Argentina / 3) Brasilien
+mata-0234 [Restauranglivet] Vad kallas ett bord där gästerna själva förser sig med mat och dryck? | 0) À la carte / 1) Bistro / 2) Table d'hôte / 3) Buffé
+mata-0235 [På krogen] Vad kallas kocken som assisterar köksmästaren och tar över köket när denne är borta? | 0) Souschef / 1) Sommelier / 2) Hovmästare / 3) Commis
+mata-0236 [Japansk mat] Vilken sojaprodukt finns ofta i tärningar i misosoppa? | 0) Tempeh / 1) Edamame / 2) Tofu / 3) Sojasås
+mata-0237 [Engelska bordet] Vilken ugnsstekt kötträtt räknas ofta som Englands nationalrätt? | 0) Wienerschnitzel / 1) Rostbiff / 2) Köttbullar / 3) Gulasch
+mata-0238 [Hawaii] Vad består den hawaiianska nationalrätten poke främst av? | 0) Rå fisk i bitar / 1) Grillat fläsk / 2) Kokt taro / 3) Stekt ris med ägg
+mata-0239 [Kina runt] Vad kallas den kinesiska formen av fondue, där man kokar råvaror i en gemensam buljong? | 0) Dim sum / 1) Wok / 2) Eldgryta / 3) Chop suey
+mata-0240 [På menyn] Vilken av dessa frukter ingår i en waldorfsallad? | 0) Ananas / 1) Apelsin / 2) Mango / 3) Äpple
+mata-0241 [Pastaskolan] Vad kallas den kuddformade italienska pastan med fyllning? | 0) Penne / 1) Fusilli / 2) Ravioli / 3) Farfalle
+mata-0242 [Pastaskolan] Från vilken italiensk region kommer pastan tagliatelle? | 0) Toscana / 1) Ligurien / 2) Kampanien / 3) Emilia-Romagna
+mata-0243 [Pastaskolan] Hur ska äkta tortellini serveras enligt traditionen i Bologna? | 0) Med pesto / 1) Med tomatsås / 2) I buljong / 3) Friterad
+mata-0244 [Brittisk mat] Vilken fisk är vanligast i fish and chips? | 0) Torsk / 1) Lax / 2) Makrill / 3) Sill
+mata-0245 [På japanska] Vad betyder ”yaki” i japanska rätter som yakitori och okonomiyaki? | 0) Kyckling / 1) Grilla eller steka / 2) Smak / 3) Spett
+mata-0246 [Tex-mex] Vilka två områdens matkulturer blandas i tex-mex-köket? | 0) Texas och Kalifornien / 1) Mexiko och Kuba / 2) Texas och Louisiana / 3) Texas och Mexiko
+mata-0247 [Antikens kök] Vad hette spartanernas soppa på griskött, vin och vinäger? | 0) Melas zomos / 1) Avgolemono / 2) Kakavia / 3) Fasolada
+mata-0248 [Landets rätt] Vilket land räknar bryndzové halušky, potatisbitar med fårost och bacon, som en nationalrätt? | 0) Tjeckien / 1) Slovakien / 2) Ungern / 3) Polen
+mata-0249 [Restaurangvärlden] Hur går bedömningen av restaurangerna i Michelinguiden till? | 0) Inspektörer skickas ut i hemlighet / 1) Gästerna röstar på nätet / 2) Kockarna bedömer varandra / 3) Restaurangerna skickar in provmenyer
+mata-0250 [Restaurangvärlden] Vilket år gavs Michelinguiden ut för första gången? | 0) 1889 / 1) 1926 / 2) 1955 / 3) 1900
+mata-0251 [Tapas] Vad kallas traditionen att gå från bar till bar och äta tapas i Spanien? | 0) Paseo / 1) Sobremesa / 2) Tapeo / 3) Botellón
+mata-0252 [Restaurangvärlden] Vilken rätt är Parisrestaurangen La Tour d'Argent mest känd för? | 0) Grodlår / 1) Sniglar i vitlökssmör / 2) Bouillabaisse / 3) Pressad anka
+mata-0253 [Smaka på världen] Vilken frukt ingår i Grenadas nationalrätt oil down? | 0) Mango / 1) Ananas / 2) Brödfrukt / 3) Papaya
+mata-0254 [Landets rätt] Vilket område räknar den brödliknande rätten calentita som sin nationalrätt? | 0) Malta / 1) Andorra / 2) Gibraltar / 3) Monaco
+mata-0255 [Polska köket] Sedan vilket århundrade ingår pierogi i det polska köket? | 0) 1500-talet / 1) 1200-talet / 2) 1700-talet / 3) 1800-talet
+mata-0256 [Grekiska köket] Från vilket språk kommer namnet på den grekiska ugnsrätten pastitsio? | 0) Turkiska / 1) Italienska / 2) Arabiska / 3) Latin
+mata-0257 [Belgien] Vilken dryck marineras nötköttet i när man gör den belgiska grytan carbonade flamande? | 0) Rödvin / 1) Cider / 2) Mörkt öl / 3) Konjak
+mata-0258 [Österrike] Efter vilken stad har wienerschnitzeln fått sitt namn? | 0) Salzburg / 1) Graz / 2) Wien / 3) München
+mata-0259 [Österrike] Vilken rätt ska fältmarskalken Radetzky enligt en teori ha tagit med till Wien 1857? | 0) Cotoletta alla milanese / 1) Ossobuco / 2) Saltimbocca / 3) Vitello tonnato
+mata-0260 [Grekiska köket] Vilka två länder är moussakan närmast förknippad med? | 0) Italien och Frankrike / 1) Spanien och Portugal / 2) Grekland och Turkiet / 3) Marocko och Tunisien
+mata-0261 [Såser] Vilken indisk sås anses den grekiska tzatzikin ha sitt ursprung i? | 0) Chutney / 1) Raita / 2) Korma / 3) Dal
+mata-0262 [Pizza] I vilket land anses kebabpizzan ha kommit till? | 0) Tyskland / 1) Sverige / 2) Turkiet / 3) Italien
+mata-0263 [På italienska] Vad betyder ”alle vongole” i pastarätten linguine alle vongole? | 0) Med vitlök / 1) Med tomater / 2) Med räkor / 3) Med musslor

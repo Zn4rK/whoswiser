@@ -1,0 +1,252 @@
+kopb-0001 [Hjärnan] Vilken av hjärnans lober är den sista att mogna, först i 25–30-årsåldern? | 0) Nackloben / 1) Pannloben / 2) Tinningloben / 3) Hjässloben
+kopb-0002 [Hjärnan] Ungefär hur många nervceller finns i en vuxen människas hjärna? | 0) Cirka 85 miljoner / 1) Cirka 850 miljoner / 2) Cirka 850 miljarder / 3) Cirka 85 miljarder
+kopb-0003 [Hjärnan] Vad heter hjärnstammens nedersta del, som ligger närmast ryggmärgen? | 0) Hjärnbryggan / 1) Mitthjärnan / 2) Förlängda märgen / 3) Lillhjärnan
+kopb-0004 [Hjärnan] Vilken del av hjärnan, belägen under talamus, kopplar ihop hjärnan med kroppens hormonsystem? | 0) Hippocampus / 1) Amygdala / 2) Hypotalamus / 3) Lillhjärnan
+kopb-0005 [Hjärnan] Vilken tysk läkare har gett namn åt hjärnans centrum för språkförståelse? | 0) Alois Alzheimer / 1) Paul Broca / 2) Carl Wernicke / 3) Korbinian Brodmann
+kopb-0006 [Nervsystemet] Kranialnerverna utgår direkt från hjärnan – hur många par har människan? | 0) 8 / 1) 10 / 2) 12 / 3) 16
+kopb-0007 [Nervsystemet] Vilken nerv har ett latinskt namn som betyder ungefär den kringirrande nerven? | 0) Ischiasnerven / 1) Synnerven / 2) Trigeminusnerven / 3) Vagusnerven
+kopb-0008 [Nervsystemet] Vilken del av nervsystemet styr kroppens kamp-eller-flykt-läge? | 0) Parasympatiska nervsystemet / 1) Centrala nervsystemet / 2) Sympatiska nervsystemet / 3) Enteriska nervsystemet
+kopb-0009 [Nervsystemet] Hjärnan och ryggmärgen skyddas av tunna hinnor – hur många är de? | 0) Två / 1) Fyra / 2) Tre / 3) Fem
+kopb-0010 [Nervsystemet] Vad heter den yttersta hjärnhinnan, som sitter fast i kraniet? | 0) Mjuka hjärnhinnan / 1) Hårda hjärnhinnan / 2) Spindelvävshinnan / 3) Trumhinnan
+kopb-0011 [Hjärnans gåtor] Vad drevs rakt igenom huvudet på järnvägsarbetaren Phineas Gage 1848, som han överlevde? | 0) En järnstång / 1) En pil / 2) En träpåle / 3) En kniv
+kopb-0012 [Hjärnans gåtor] Vilken förmåga förlorade patienten Henry Molaison efter att delar av hans hippocampus opererats bort 1953? | 0) Att lagra nya minnen / 1) Att känna lukter / 2) Att tala / 3) Att se färger
+kopb-0013 [Nervcellens pionjärer] Vem delade Nobelpriset 1906 med Camillo Golgi för studier av nervsystemets struktur? | 0) Ivan Pavlov / 1) Robert Koch / 2) Santiago Ramón y Cajal / 3) Charles Sherrington
+kopb-0014 [Hjärnkirurgi] Läkaren Egas Moniz fick Nobelpriset 1949 för lobotomin – vilket land kom han från? | 0) Spanien / 1) Brasilien / 2) Italien / 3) Portugal
+kopb-0015 [Delad hjärna] Vad upptäckte Roger Sperry, som fick Nobelpriset 1981, genom att studera patienter med avskuren hjärnbalk? | 0) Att hjärnan kan bilda nya nervceller / 1) Att hjärnhalvorna har olika funktioner / 2) Att minnen lagras i lillhjärnan / 3) Att drömmar uppstår i hjärnstammen
+kopb-0016 [Sjukdomshistoria] Vilken sjukdom beskrevs noggrant 1817 i boken An Essay on the Shaking Palsy? | 0) Parkinsons sjukdom / 1) Alzheimers sjukdom / 2) Epilepsi / 3) Multipel skleros
+kopb-0017 [Sjukdomshistoria] Vilket år beskrev Alois Alzheimer för första gången den sjukdom som fått hans namn? | 0) 1856 / 1) 1906 / 2) 1886 / 3) 1936
+kopb-0018 [Sjukdomshistoria] Efter vilken idrottsman kallas sjukdomen ALS ofta i Nordamerika? | 0) Babe Ruth / 1) Muhammad Ali / 2) Jesse Owens / 3) Lou Gehrig
+kopb-0019 [Ögat] Vilka synceller i näthinnan behövs för att vi ska kunna se färger? | 0) Stavarna / 1) Hårcellerna / 2) Gliacellerna / 3) Tapparna
+kopb-0020 [Ögat] Människans näthinna har tappar för färgseendet – hur många sorter finns det? | 0) Tre / 1) Två / 2) Fyra / 3) Sex
+kopb-0021 [Ögat] Vad kallas stället på näthinnan där nervtrådarna samlas och bildar synnerven? | 0) Gula fläcken / 1) Blinda fläcken / 2) Pupillen / 3) Glaskroppen
+kopb-0022 [Ögat] Vad kallas området på näthinnan där vi ser skarpast? | 0) Blinda fläcken / 1) Hornhinnan / 2) Regnbågshinnan / 3) Gula fläcken
+kopb-0023 [Ögonen] Vad heter den färgade delen av ögat som styr hur mycket ljus som når näthinnan? | 0) Hornhinnan / 1) Senhinnan / 2) Regnbågshinnan / 3) Åderhinnan
+kopb-0024 [Ögonen] Vad kallas det när en person har olika färg på ögonen? | 0) Albinism / 1) Astigmatism / 2) Daltonism / 3) Heterokromi
+kopb-0025 [Ögat] Vilken del av ögat står för ungefär två tredjedelar av ljusets brytning? | 0) Linsen / 1) Glaskroppen / 2) Pupillen / 3) Hornhinnan
+kopb-0026 [Ögonen] Vad kallas den geléartade massan som fyller ut ögats insida? | 0) Kammarvätskan / 1) Linsen / 2) Senhinnan / 3) Glaskroppen
+kopb-0027 [Synfel] Vad kallas synfelet då man ser bra på nära håll men suddigt på långt håll? | 0) Översynthet / 1) Ålderssynthet / 2) Närsynthet / 3) Skelning
+kopb-0028 [Synfel] Ålderssynthet brukar börja märkas vid ungefär vilken ålder? | 0) 25 år / 1) 40 år / 2) 55 år / 3) 70 år
+kopb-0029 [Synfel] Vilket synfel beror på att hornhinnan har ojämn form? | 0) Närsynthet / 1) Grön starr / 2) Astigmatism / 3) Skelning
+kopb-0030 [Färgblindhet] Vilken kemist skrev 1794 den första vetenskapliga avhandlingen om färgblindhet, som han själv hade? | 0) John Dalton / 1) Isaac Newton / 2) Humphry Davy / 3) Michael Faraday
+kopb-0031 [Färgblindhet] Vilken är den vanligaste formen av färgblindhet? | 0) Blå-gulblindhet / 1) Total färgblindhet / 2) Röd-grönblindhet / 3) Violettblindhet
+kopb-0032 [Örat] Vilket av hörselbenen sitter fast i trumhinnan? | 0) Hammaren / 1) Städet / 2) Stigbygeln / 3) Tungbenet
+kopb-0033 [Örat] Inom vilket ungefärliga frekvensområde kan en ung människa höra ljud? | 0) 20–20 000 Hz / 1) 2–2 000 Hz / 2) 50–5 000 Hz / 3) 200–200 000 Hz
+kopb-0034 [Balans] Vilken del av innerörat registrerar huvudets rörelser och ger yrsel när man snurrat länge? | 0) Hörselsnäckan / 1) Trumhinnan / 2) Örontrumpeten / 3) Båggångarna
+kopb-0035 [Örat] Vilken gång mellan mellanörat och svalget öppnas för att utjämna trycket, till exempel i ett flygplan? | 0) Örontrumpeten / 1) Hörselgången / 2) Tårkanalen / 3) Luftstrupen
+kopb-0036 [Örat] Vad kallas det att höra ringande eller pipande ljud som saknar yttre ljudkälla? | 0) Vertigo / 1) Afasi / 2) Hyperakusi / 3) Tinnitus
+kopb-0037 [Ljud] Efter vilken uppfinnare är måttet decibel uppkallat? | 0) Thomas Edison / 1) Alexander Graham Bell / 2) Heinrich Hertz / 3) Alessandro Volta
+kopb-0038 [Näsan] Vilka två forskare fick Nobelpriset 2004 för att ha visat hur luktsinnet fungerar? | 0) David Hubel och Torsten Wiesel / 1) James Watson och Francis Crick / 2) Richard Axel och Linda Buck / 3) David Julius och Ardem Patapoutian
+kopb-0039 [Näsan] Ungefär hur många olika lukter kan en människa skilja på? | 0) Cirka 100 / 1) Cirka 10 000 / 2) Cirka 1 000 / 3) Cirka 10 miljoner
+kopb-0040 [Grundsmaker] Vilken grundsmak är känd under sitt japanska namn? | 0) Umami / 1) Wasabi / 2) Kokumi / 3) Sansho
+kopb-0041 [Grundsmaker] Vilken japansk kemist slog 1908 fast vad som ger grundsmaken umami? | 0) Kikunae Ikeda / 1) Hideki Yukawa / 2) Jokichi Takamine / 3) Kitasato Shibasaburo
+kopb-0042 [På tungan] Vad stämmer om den gamla tungkartan, där olika delar av tungan känner olika smaker? | 0) Den gäller bara för barn / 1) Den stämmer för sött och salt / 2) Den stämmer helt / 3) Den är en missuppfattning
+kopb-0043 [På tungan] Ungefär hur många smaklökar har en vuxen människa? | 0) 50–100 / 1) 5 000–10 000 / 2) 500–1 000 / 3) 500 000–1 miljon
+kopb-0044 [Känseln] Vad kallas förmågan att känna var de egna kroppsdelarna befinner sig, även med slutna ögon? | 0) Synestesi / 1) Proprioception / 2) Empati / 3) Pareidoli
+kopb-0045 [Känseln] Vad är den brännande känslan av chilipeppar på tungan egentligen för slags förnimmelse? | 0) Smak / 1) Kyla / 2) Smärta / 3) Lukt
+kopb-0046 [Känseln] För upptäckter av receptorer för vad fick David Julius och Ardem Patapoutian Nobelpriset 2021? | 0) Lukt och smak / 1) Ljus och färg / 2) Temperatur och beröring / 3) Ljud och balans
+kopb-0047 [Nobelpriset] Med vilken forskare delade svensken Torsten Wiesel Nobelpriset 1981 för upptäckter om synen? | 0) Roger Sperry / 1) Eric Kandel / 2) Francis Crick / 3) David Hubel
+kopb-0048 [Nordiska pristagare] Nobelpristagaren Ragnar Granit, som forskade om synsinnet, föddes i vilket land? | 0) Finland / 1) Sverige / 2) Estland / 3) Norge
+kopb-0049 [Örat] För forskning om vilken del av örat fick ungraren Georg von Békésy Nobelpriset 1961? | 0) Hörselsnäckan / 1) Trumhinnan / 2) Båggångarna / 3) Örontrumpeten
+kopb-0050 [Glasögon] Glasögonen antas ha uppfunnits på 1200-talet – i vilken stad? | 0) Florens / 1) Paris / 2) Nürnberg / 3) Venedig
+kopb-0051 [Kända öden] Vad hette lärarinnan som lärde den dövblinda Helen Keller att kommunicera? | 0) Florence Nightingale / 1) Anne Sullivan / 2) Maria Montessori / 3) Laura Bridgman
+kopb-0052 [Kända öden] Vad blev Helen Keller först i världen med som dövblind? | 0) Att bli kongressledamot / 1) Att få Nobelpriset / 2) Att avlägga en akademisk examen / 3) Att bestiga Mount Everest
+kopb-0053 [Sömnen] Hur länge varar en sömncykel i genomsnitt? | 0) 10–20 minuter / 1) 90–120 minuter / 2) 30–45 minuter / 3) 4–5 timmar
+kopb-0054 [Sömnen] I hur många stadier delas den sömn som inte är REM-sömn, NREM-sömnen, in? | 0) Två / 1) Fem / 2) Tre / 3) Sju
+kopb-0055 [Sömnen] Vad händer med de viljestyrda musklerna under REM-sömnen? | 0) De är extra spända / 1) De rör sig i takt med drömmen / 2) De är förlamade / 3) De växer snabbare
+kopb-0056 [Nattens gåtor] Vad kallas det när man vaknar men tillfälligt inte kan röra sig eller tala? | 0) Narkolepsi / 1) Somnambulism / 2) Sömnparalys / 3) Sömnapné
+kopb-0057 [Nattens gåtor] Vad är det medicinska ordet för sömngång? | 0) Narkolepsi / 1) Insomni / 2) Apné / 3) Somnambulism
+kopb-0058 [Nattens gåtor] Vilka drabbas framför allt av nattskräck? | 0) Tonåringar / 1) Medelålders män / 2) Äldre kvinnor / 3) Små barn
+kopb-0059 [Drömmar] Vad kallas det när man är medveten om att man drömmer, mitt i drömmen? | 0) Dagdrömmeri / 1) Sömnparalys / 2) Klardrömmande / 3) Hypnos
+kopb-0060 [Nattens gåtor] Vilken sjukdom kännetecknas av obetvingliga sömnattacker mitt på dagen? | 0) Sömnapné / 1) Insomni / 2) Migrän / 3) Narkolepsi
+kopb-0061 [Sömnen] Vad kallas andningsuppehåll under sömnen? | 0) Sömnparalys / 1) Narkolepsi / 2) Sömnapné / 3) Somnambulism
+kopb-0062 [Dygnet runt] Vad betyder det latinska uttryck som gett namn åt de cirkadiska rytmerna? | 0) Runt solen / 1) Hela natten / 2) Varje timme / 3) Ungefär en dag
+kopb-0063 [Dygnet runt] Vad kallas tröttheten som uppstår när man snabbt reser över flera tidszoner? | 0) Burnout / 1) Höjdsjuka / 2) Jetlag / 3) Åksjuka
+kopb-0064 [Dygnet runt] Åt vilket håll tycker de flesta att det är svårast att resa när det gäller jetlag? | 0) Österut / 1) Västerut / 2) Norrut / 3) Söderut
+kopb-0065 [Kaffe och sömn] Vilken tröttande signalsubstans blockerar koffein i hjärnan? | 0) Dopamin / 1) Adenosin / 2) Melatonin / 3) Serotonin
+kopb-0066 [Drömmar] Vad hette Sigmund Freuds grundläggande bok från 1900 om drömmar och det omedvetna? | 0) Jaget och detet / 1) Drömtydning / 2) Totem och tabu / 3) Vardagslivets psykopatologi
+kopb-0067 [Freud] Vilken möbel fick Sigmund Freuds patienter ligga på medan de berättade fritt? | 0) En gungstol / 1) En soffa / 2) En sjukhussäng / 3) En hängmatta
+kopb-0068 [Freud] Sigmund Freud avled 1939 – i vilken stad? | 0) Wien / 1) London / 2) Zürich / 3) New York
+kopb-0069 [Hypnos] Från det grekiska ordet för vad kommer ordet hypnos? | 0) Sömn / 1) Dröm / 2) Själ / 3) Tanke
+kopb-0070 [Hypnos] Efter vilken tysk läkare på 1700-talet har mesmerism fått sitt namn? | 0) Franz Gall / 1) Franz Mesmer / 2) Samuel Hahnemann / 3) Johann Lavater
+kopb-0071 [Minnet] Vad kallas fenomenet att man minns oavslutade uppgifter bättre än avslutade? | 0) Stroopeffekten / 1) Hawthorneeffekten / 2) Zeigarnikeffekten / 3) Dunning–Kruger-effekten
+kopb-0072 [Litterära minnen] Vilken kaka väcker barndomsminnen hos berättaren i Marcel Prousts På spaning efter den tid som flytt? | 0) Madeleinekaka / 1) Croissant / 2) Macaron / 3) Éclair
+kopb-0073 [Minnet] Vad kallas minnesförlust då man inte kan lagra nya minnen från en viss tidpunkt och framåt? | 0) Retrograd amnesi / 1) Anterograd amnesi / 2) Barndomsamnesi / 3) Afasi
+kopb-0074 [Minnet] Före ungefär vilken ålder kan de flesta vuxna inte minnas sina upplevelser? | 0) Ett år / 1) Sex år / 2) Nio år / 3) Tre år
+kopb-0075 [Minnet] Hur många saker brukar man enligt en klassisk tumregel kunna hålla i korttidsminnet samtidigt? | 0) 7 ± 2 / 1) 3 ± 1 / 2) 12 ± 3 / 3) 20 ± 5
+kopb-0076 [Minnesknep] Vad kallas det att gruppera information, till exempel siffror, i block för att minnas den lättare? | 0) Priming / 1) Minnespalats / 2) Chunking / 3) Mindmapping
+kopb-0077 [Minnet] Vilken amerikansk psykolog är känd för sina studier om falska minnen? | 0) Elizabeth Loftus / 1) Mary Ainsworth / 2) Karen Horney / 3) Elisabeth Kübler-Ross
+kopb-0078 [Synvillor] Vilka figurer bygger den klassiska Müller-Lyer-illusionen på? | 0) Cirklar / 1) Kuber / 2) Spiraler / 3) Pilar
+kopb-0079 [Synvillor] Vad kallas det snedbyggda rum som från ingången ser ut att vara kubformat, en klassisk synvilla? | 0) Faradays bur / 1) Ames rum / 2) Skinners låda / 3) Penroses trappa
+kopb-0080 [Månen lurar] Var på himlen ser månen ut att vara som störst? | 0) Högt uppe på himlen / 1) Rakt i söder / 2) Nära horisonten / 3) Mitt på himlen vid fullmåne
+kopb-0081 [Perception] Vilken psykologisk inriktning menar att människan uppfattar saker som helheter snarare än som delar? | 0) Gestaltpsykologi / 1) Behaviorism / 2) Psykoanalys / 3) Strukturalism
+kopb-0082 [Perception] Vad upptäckte Max Wertheimer 1912, en skenbar rörelse mellan två ljus som tänds växelvis? | 0) Phi-fenomenet / 1) Stroopeffekten / 2) McGurk-effekten / 3) Dopplereffekten
+kopb-0083 [Hörselvillor] Vad kallas effekten när det vi ser av en talares läppar ändrar det ljud vi tycker oss höra? | 0) Cocktailpartyeffekten / 1) McGurk-effekten / 2) Dopplereffekten / 3) Placeboeffekten
+kopb-0084 [Perception] Vad kallas förmågan att uppfatta sitt eget namn i sorlet från ett samtal man inte deltar i? | 0) Hawthorneeffekten / 1) Cocktailpartyeffekten / 2) McGurk-effekten / 3) Zeigarnikeffekten
+kopb-0085 [Smärta] Vad kallas smärta som upplevs komma från en kroppsdel som har amputerats? | 0) Fantomsmärta / 1) Refererad smärta / 2) Neuralgi / 3) Ischias
+kopb-0086 [Tvetydiga figurer] Vilken fågel kan man se i den tvetydiga figuren som också kan föreställa en hare? | 0) En uggla / 1) En pelikan / 2) En anka / 3) En svan
+kopb-0087 [Synvillor] I vilken illusion tycker man sig se en vit triangel som egentligen inte finns? | 0) Penrosetriangeln / 1) Neckers kub / 2) Ponzo-illusionen / 3) Kanizsas triangel
+kopb-0088 [Färgseende] Vilka färger får efterbilden när man stirrat länge på en färgad bild och sedan tittar på en vit yta? | 0) Samma färger / 1) Bara gråtoner / 2) Pastellfärger / 3) Komplementfärger
+kopb-0089 [Perception] Vilken tysk forskare grundade psykofysiken med verket Elemente der Psychophysik 1860? | 0) Wilhelm Wundt / 1) Gustav Fechner / 2) Hermann von Helmholtz / 3) Ernst Mach
+kopb-0090 [Synen] Vad kallas förmågan att bedöma avstånd genom att använda båda ögonen samtidigt? | 0) Tunnelseende / 1) Djupseende / 2) Mörkerseende / 3) Färgseende
+kopb-0091 [Uppmärksamhet] Vad kallas det när man inte lägger märke till en ganska stor och uppenbar förändring i det man ser? | 0) Förändringsblindhet / 1) Färgblindhet / 2) Ansiktsblindhet / 3) Nattblindhet
+kopb-0092 [Fobier] Vad är man rädd för om man lider av klaustrofobi? | 0) Höga höjder / 1) Främlingar / 2) Att bli instängd / 3) Mörker
+kopb-0093 [Fobier] Vad kallas fobin för offentliga platser, ibland kallad torgskräck? | 0) Akrofobi / 1) Klaustrofobi / 2) Agorafobi / 3) Xenofobi
+kopb-0094 [Fobier] Vilket tal är man rädd för om man lider av triskaidekafobi? | 0) 4 / 1) 7 / 2) 666 / 3) 13
+kopb-0095 [Fobier] Vad är man obehagligt till mods inför om man har trypofobi? | 0) Spetsiga föremål / 1) Mönster av hål / 2) Starka färger / 3) Speglar
+kopb-0096 [Fobier] Vad är man rädd för om man har glossofobi? | 0) Att svälja / 1) Att resa med båt / 2) Att tala inför andra / 3) Att bli smutsig
+kopb-0097 [Känslor] Vad kallas förmågan att uppleva och förstå en annan persons känslor? | 0) Apati / 1) Empati / 2) Antipati / 3) Telepati
+kopb-0098 [Kända experiment] Vilket djur fick den lille Albert lära sig att frukta i John B. Watsons berömda experiment? | 0) En svart spindel / 1) En vit råtta / 2) En grön orm / 3) En gul kanariefågel
+kopb-0099 [Barnets utveckling] Jean Piaget, en av utvecklingspsykologins giganter, var psykolog från vilket land? | 0) Frankrike / 1) Schweiz / 2) Belgien / 3) Österrike
+kopb-0100 [Barnets utveckling] Vilken sovjetisk psykolog är känd för begreppet den proximala utvecklingszonen? | 0) Ivan Pavlov / 1) Aleksandr Lurija / 2) Ivan Setjenov / 3) Lev Vygotskij
+kopb-0101 [Barnets utveckling] Erik H. Eriksons teori om utvecklingen genom hela livet består av hur många faser? | 0) Åtta / 1) Fyra / 2) Fem / 3) Tolv
+kopb-0102 [Kända experiment] Av vilket material var den konstgjorda mamma som Harry Harlows apungar föredrog, även utan mat? | 0) Ståltråd / 1) Trä / 2) Tyg / 3) Gummi
+kopb-0103 [Barnets utveckling] Vilken teori om barns band till sina vårdnadshavare var den brittiske psykiatern John Bowlby en pionjär inom? | 0) Anknytningsteorin / 1) Behaviorismen / 2) Gestaltpsykologin / 3) Inlärd hjälplöshet
+kopb-0104 [Kända experiment] Vad kallas Mary Ainsworths metod för att bedöma små barns anknytning? | 0) Marshmallowtestet / 1) Spegeltestet / 2) Sally–Anne-testet / 3) Främmandesituationen
+kopb-0105 [Beteende] Vad kallas inlärningen som Konrad Lorenz beskrev, där unga djur snabbt lär sig hur arten ser ut? | 0) Prägling / 1) Habituering / 2) Betingning / 3) Imitation
+kopb-0106 [Personlighet] Vilken akronym används ofta för att minnas de fem personlighetsdragen i femfaktormodellen? | 0) SMART / 1) PERMA / 2) OCEAN / 3) SWOT
+kopb-0107 [Psykologer] Vilken psykolog fick ekonomipriset till Nobels minne 2002 och skrev boken Tänka, snabbt och långsamt? | 0) Amos Tversky / 1) Richard Thaler / 2) Steven Pinker / 3) Daniel Kahneman
+kopb-0108 [Lycka och olycka] Vilket begrepp myntade Martin Seligman 1967 efter experiment med hundar? | 0) Klassisk betingning / 1) Kognitiv dissonans / 2) Flow / 3) Inlärd hjälplöshet
+kopb-0109 [Lycka och olycka] Vilket begrepp, om att gå helt upp i en uppgift, är psykologen Mihaly Csikszentmihalyi mest känd för? | 0) Mindfulness / 1) Flow / 2) Grit / 3) Hygge
+kopb-0110 [Känslor] I hur många känslomässiga faser delar Kübler-Ross-modellen in reaktionen inför döden? | 0) Fem / 1) Tre / 2) Sju / 3) Tio
+kopb-0111 [Psykologer] Vilken amerikansk psykolog var en av grundarna till den humanistiska psykologin och utvecklade klientcentrerad terapi? | 0) Albert Ellis / 1) Aaron Beck / 2) Carl Rogers / 3) B.F. Skinner
+kopb-0112 [Psykoanalys] Vilken del av psyket betecknar samvetet enligt psykoanalysen? | 0) Detet / 1) Jaget / 2) Överjaget / 3) Libido
+kopb-0113 [Psykoanalys] Vilket begrepp förknippas främst med Alfred Adler, grundaren av individualpsykologin? | 0) Kollektiva omedvetna / 1) Kognitiv dissonans / 2) Behovstrappan / 3) Mindervärdeskomplex
+kopb-0114 [Freud] Vad hette Sigmund Freuds dotter som blev en känd barnpsykoanalytiker i England? | 0) Mathilde Freud / 1) Sophie Freud / 2) Anna Freud / 3) Martha Freud
+kopb-0115 [Kändisbröder] Vilken känd författare var bror till psykologen William James? | 0) Mark Twain / 1) Herman Melville / 2) Henry James / 3) Edgar Allan Poe
+kopb-0116 [Intelligens] Vilket värde är medelvärdet på en IQ-skala? | 0) 50 / 1) 100 / 2) 120 / 3) 150
+kopb-0117 [Intelligens] Efter arbeten av vilken tysk psykolog har begreppet intelligenskvot, IQ, kommit till? | 0) William Stern / 1) Alfred Binet / 2) Wilhelm Wundt / 3) Hermann Ebbinghaus
+kopb-0118 [Intelligens] Vad kallas tendensen att resultaten på intelligenstester under lång tid har blivit högre för varje år? | 0) Dunning–Kruger-effekten / 1) Pygmalioneffekten / 2) Flynneffekten / 3) Mozarteffekten
+kopb-0119 [Intelligens] Vilken psykolog lanserade 1983 teorin om multipla intelligenser? | 0) Charles Spearman / 1) Howard Gardner / 2) Daniel Goleman / 3) Robert Sternberg
+kopb-0120 [Hjärnans gåtor] Vilken neurolog skrev boken Mannen som förväxlade sin hustru med en hatt? | 0) Antonio Damasio / 1) V.S. Ramachandran / 2) Oliver Sacks / 3) Steven Pinker
+kopb-0121 [Pseudovetenskap] Vad trodde anhängarna av frenologin att man kunde läsa ut av skallens form? | 0) Personens livslängd / 1) Personens framtid / 2) Personens blodgrupp / 3) Personens karaktär
+kopb-0122 [Tankefällor] Vad kallas fenomenet att den med lite kunskap ofta överskattar sin egen förmåga? | 0) Dunning–Kruger-effekten / 1) Haloeffekten / 2) Barnumeffekten / 3) Placeboeffekten
+kopb-0123 [Tankefällor] Vad kallas tesen att elever presterar bättre när lärarna har höga förväntningar på dem? | 0) Hawthorneeffekten / 1) Pygmalioneffekten / 2) Zeigarnikeffekten / 3) Flynneffekten
+kopb-0124 [Socialpsykologi] Vad kallas fenomenet att ju fler åskådare som finns, desto mindre troligt är det att någon hjälper ett offer? | 0) Grupptryck / 1) Åskådareffekten / 2) Flockeffekten / 3) Haloeffekten
+kopb-0125 [Kända experiment] Vilka var försökspersoner i Muzafer Sherifs Robbers Cave-experiment om vänskap och fiendskap mellan grupper? | 0) Pojkar på sommarläger / 1) Fångar på ett fängelse / 2) Soldater i en kasern / 3) Studenter på ett universitet
+kopb-0126 [Socialpsykologi] Vilket begrepp, myntat av Irving Janis, beskriver när en grupps strävan efter enighet går före kritiskt tänkande? | 0) Åskådareffekt / 1) Kognitiv dissonans / 2) Social facilitering / 3) Grupptänkande
+kopb-0127 [Sinnena] Syn och hörsel räknas till de traditionella sinnena – hur många är de sammanlagt? | 0) Fem / 1) Tre / 2) Fyra / 3) Sex
+kopb-0128 [Sinnena] De klassiska fem sinnena fastslogs av vilken antik tänkare? | 0) Aristoteles / 1) Platon / 2) Sokrates / 3) Pythagoras
+kopb-0129 [Nervcellen] Vad kallas nervcellens förgrenade utskott som tar emot nervsignaler? | 0) Dendriter / 1) Axoner / 2) Synapser / 3) Ribosomer
+kopb-0130 [Nervcellen] Vad bildar en bunt axoner från flera nervceller tillsammans? | 0) En muskel / 1) En nerv / 2) En sena / 3) En synaps
+kopb-0131 [Grå celler] Den så kallade grå substansen har en annan färg i en levande hjärna – vilken? | 0) Rosa / 1) Grå / 2) Vit / 3) Gul
+kopb-0132 [Ryggmärgen] Vad kallas de automatiska rörelser som ryggmärgen kan styra utan att först fråga hjärnan? | 0) Impulser / 1) Ryckningar / 2) Reflexer / 3) Kramper
+kopb-0133 [Signalsubstanser] Vilken signalsubstans var den första som Otto Loewi identifierade, en upptäckt som gav honom Nobelpriset 1936? | 0) Dopamin / 1) Serotonin / 2) Acetylkolin / 3) Adrenalin
+kopb-0134 [Sömnen] Vad är den medicinska termen för sömnlöshet? | 0) Narkolepsi / 1) Apné / 2) Amnesi / 3) Insomni
+kopb-0135 [Näsan] Vilket sinne har man förlorat om man har anosmi? | 0) Smaksinnet / 1) Luktsinnet / 2) Hörseln / 3) Känseln
+kopb-0136 [Pandemier] Vilken sorts sjukdom var spanska sjukan 1918–1920? | 0) Influensa / 1) Kolera / 2) Tyfus / 3) Pest
+kopb-0137 [Pandemier] Varför fick spanska sjukan sitt namn, trots att den inte uppstod i Spanien? | 0) Den upptäcktes av en spansk läkare / 1) Den spreds av spanska soldater / 2) Spanien drabbades värst / 3) Den fick först stor pressbevakning där
+kopb-0138 [Pandemier] Vilken bakterie orsakade digerdöden? | 0) Vibrio cholerae / 1) Salmonella typhi / 2) Mycobacterium tuberculosis / 3) Yersinia pestis
+kopb-0139 [Läkekonstens symboler] Vad ringlar sig kring asklepiosstaven, läkekonstens internationella symbol? | 0) En orm / 1) Två ormar / 2) En vinranka / 3) En drake
+kopb-0140 [Sjuksköterskor] Florence Nightingale fick sitt förnamn efter sin födelsestad – vilken? | 0) London / 1) Paris / 2) Wien / 3) Florens
+kopb-0141 [Läkekonst] Vad kallas den ed som traditionellt avläggs av läkare och som tillskrivs en grekisk läkare? | 0) Nürnbergkoden / 1) Genèvekonventionen / 2) Hippokrates ed / 3) Helsingforsdeklarationen
+kopb-0142 [Bedövning] Vilket bedövningsmedel visade den skotske läkaren James Young Simpson användbarheten av 1847? | 0) Eter / 1) Kloroform / 2) Lustgas / 3) Kloretyl
+kopb-0143 [Epidemier] Vilken sjukdoms utbrott i London 1854 spårade läkaren John Snow till en vattenpump? | 0) Kolera / 1) Pest / 2) Tyfus / 3) Smittkoppor
+kopb-0144 [Nobelpriset] Vilken sjukdom studerade Ronald Ross vid indiska sjukhus, forskning som gav honom Nobelpriset 1902? | 0) Kolera / 1) Lepra / 2) Tuberkulos / 3) Malaria
+kopb-0145 [Till sjöss] Vad visade sig bäst mot skörbjugg i James Linds berömda försök med sjömän 1747? | 0) Citrusfrukter / 1) Cider / 2) Vinäger / 3) Havsvatten
+kopb-0146 [Vitaminer] Vilket kemiskt ord ingår i ordet vitamin, som myntades av Casimir Funk 1912? | 0) Alkohol / 1) Amin / 2) Fosfat / 3) Karbonat
+kopb-0147 [Vitaminer] Genom studier av vilken bristsjukdom blev Christiaan Eijkman en av vitaminlärans grundläggare? | 0) Beriberi / 1) Skörbjugg / 2) Pellagra / 3) Engelska sjukan
+kopb-0148 [Medicinska milstolpar] Louise Brown blev världens första barn efter IVF-behandling – vilket år föddes hon? | 0) 1958 / 1) 1968 / 2) 1988 / 3) 1978
+kopb-0149 [Medicinsk teknik] Vilket skivbolag, rikt tack vare The Beatles, satsade på den första datortomografen? | 0) EMI / 1) Decca / 2) Philips / 3) Sony
+kopb-0150 [Vaccin] Vem utvecklade ett poliovaccin som ges genom munnen, ett så kallat oralt vaccin? | 0) Jonas Salk / 1) Albert Sabin / 2) Edward Jenner / 3) Louis Pasteur
+kopb-0151 [Vaccin] Vilken engelsk adelsdam verkade för ympning mot smittkoppor efter att ha sett metoden i Turkiet? | 0) Florence Nightingale / 1) Mary Shelley / 2) Mary Wortley Montagu / 3) Ada Lovelace
+kopb-0152 [Läkekonst] Vilken läkare och alkemist från 1500-talet hette egentligen Theophrastus Bombastus von Hohenheim? | 0) Paracelsus / 1) Nostradamus / 2) Vesalius / 3) Galenos
+kopb-0153 [Antik läkekonst] Vad handlar Edwin Smith-papyrusen om, den äldsta bevarade skriften i sitt ämne? | 0) Astronomi / 1) Kirurgi / 2) Matematik / 3) Mumifiering
+kopb-0154 [Antik läkekonst] Vilken egyptisk arkitekt är också historiens första läkare som är känd vid namn? | 0) Imhotep / 1) Hemiunu / 2) Senenmut / 3) Keops
+kopb-0155 [Antik läkekonst] Vad kallas ingreppet att öppna ett hål i skallbenet, som förekom redan under stenåldern? | 0) Lobotomi / 1) Trepanation / 2) Amputation / 3) Kauterisering
+kopb-0156 [Kirurgi] Vad införde Ambroise Paré vid amputationer i stället för att bränna med glödjärn? | 0) Underbindning av artärerna / 1) Bedövning med eter / 2) Handtvätt med klorkalk / 3) Blodtransfusion
+kopb-0157 [Gammal medicin] Vilka djur användes förr inom medicinen vid åderlåtning? | 0) Fladdermöss / 1) Myror / 2) Grodor / 3) Blodiglar
+kopb-0158 [Pionjärer] Vem räknas som den första kvinnliga läkaren i både USA och Storbritannien? | 0) Elizabeth Blackwell / 1) Florence Nightingale / 2) Clara Barton / 3) Marie Curie
+kopb-0159 [Celler] Vilken latinsk sats, om att varje cell uppstår ur en annan cell, förknippas med Rudolf Virchow? | 0) Primum non nocere / 1) Omnis cellula e cellula / 2) Mens sana in corpore sano / 3) Similia similibus curentur
+kopb-0160 [Penicillin] Med vilka delade Alexander Fleming Nobelpriset 1945 för penicillinet? | 0) Frederick Banting och Charles Best / 1) James Watson och Francis Crick / 2) Howard Florey och Ernst Chain / 3) Jonas Salk och Albert Sabin
+kopb-0161 [Antibiotika] Vilket antibiotikum, använt mot tuberkulos, upptäcktes genom Selman Waksmans studier av jordens mikrober? | 0) Streptomycin / 1) Penicillin / 2) Kinin / 3) Insulin
+kopb-0162 [Nordisk medicin] Vilken dansk läkare uppfann på 1880-talet en metod för att färga bakterier som fortfarande används? | 0) Christian Gram / 1) Niels Finsen / 2) August Krogh / 3) Niels Stensen
+kopb-0163 [Nordisk medicin] Med vad behandlade dansken Niels Finsen hudtuberkulos, vilket gav honom Nobelpriset 1903? | 0) Radium / 1) Kyla / 2) Elektricitet / 3) Ljus
+kopb-0164 [Nordisk medicin] Vad upptäckte norrmännen May-Britt och Edvard Moser, som fick Nobelpriset 2014? | 0) Luktsinnets receptorer / 1) Dygnsrytmens gener / 2) Hjärnans positioneringssystem / 3) Smärtans receptorer
+kopb-0165 [Svensk medicin] Karolinska Institutet grundades 1810 bland annat för att utbilda fler av vilka? | 0) Präster / 1) Apotekare / 2) Barnmorskor / 3) Fältskärer
+kopb-0166 [Svensk medicin] Vilken massageform, i dag den mest spridda i västvärlden, utvecklades av Pehr Henrik Ling? | 0) Svensk massage / 1) Thaimassage / 2) Shiatsu / 3) Ayurvedisk massage
+kopb-0167 [Svensk medicin] Vilket instrument utvecklade neurokirurgen Lars Leksell för hjärnkirurgi utan att skallbenet behöver öppnas? | 0) Strålkniven / 1) Pacemakern / 2) Dialysapparaten / 3) Ultraljudet
+kopb-0168 [Ögonen] Varför ser pupillen svart ut? | 0) Den är täckt av svart pigment / 1) Den är fylld av mörk vätska / 2) Den består av mörka synceller / 3) Ljuset absorberas inne i ögat
+kopb-0169 [Ljud] Vad kallas ljud med en frekvens under 20 hertz, som människan mest uppfattar som vibrationer? | 0) Ultraljud / 1) Basljud / 2) Infraljud / 3) Vitt brus
+kopb-0170 [Hjärnans sjukdomar] Vilken sjukdom är den vanligaste orsaken till demens? | 0) Parkinsons sjukdom / 1) Alzheimers sjukdom / 2) Multipel skleros / 3) Huntingtons sjukdom
+kopb-0171 [Grå celler] Vad kallas nervsystemets förmåga att förändras som svar på det som händer i och omkring oss? | 0) Homeostas / 1) Myelinisering / 2) Synestesi / 3) Neuroplasticitet
+kopb-0172 [Sinnena] Vad kallas ett sinnesintryck som uppstår utan någon motsvarande yttre retning? | 0) Hallucination / 1) Illusion / 2) Vanföreställning / 3) Déjà vu
+kopb-0173 [Förväntningar] Vad kallas motsatsen till placeboeffekten, när negativa förväntningar förvärrar symtomen? | 0) Hawthorneeffekten / 1) Pygmalioneffekten / 2) Noceboeffekten / 3) Reboundeffekten
+kopb-0174 [Förväntningar] Vad betyder det latinska ordet placebo? | 0) Jag ska läka / 1) Jag ska lugna / 2) Jag ska lura / 3) Jag ska behaga
+kopb-0175 [Yrken] Vad kallas en läkare som är specialiserad på psykiska sjukdomar? | 0) Psykolog / 1) Psykiater / 2) Neurolog / 3) Kurator
+kopb-0176 [Yrken] Vad kallas en läkare med specialistkompetens i ögonsjukdomar? | 0) Oftalmolog / 1) Optiker / 2) Ortoped / 3) Audionom
+kopb-0177 [Nattens gåtor] Vad kallas det att tala i sömnen? | 0) Somnilogi / 1) Somnambulism / 2) Bruxism / 3) Insomni
+kopb-0178 [Drömmar] Från vilket folktroväsen kommer ordet mardröm? | 0) Näcken / 1) Trollet / 2) Skogsrået / 3) Maran
+kopb-0179 [Psykologi] Vad kallas vetenskapen om själslivet, det vill säga beteenden, medvetande, känslor och tänkande? | 0) Psykiatri / 1) Filosofi / 2) Psykologi / 3) Sociologi
+kopb-0180 [Tankefällor] Vad kallas tendensen att mest lägga märke till information som bekräftar det man redan tror? | 0) Konfirmeringsbias / 1) Haloeffekten / 2) Förankringseffekten / 3) Dunning–Kruger-effekten
+kopb-0181 [Tankefällor] Vad kallas en falsk förutsägelse som går i uppfyllelse just för att folk tror på den? | 0) Placeboeffekt / 1) Självuppfyllande profetia / 2) Kognitiv dissonans / 3) Konfirmeringsbias
+kopb-0182 [Penicillin] Vilken sorts organism alstrar penicillin? | 0) En bakterie / 1) En mögelsvamp / 2) En alg / 3) En lav
+kopb-0183 [Antibiotika] Mot vad verkar antibiotika? | 0) Virus / 1) Allergier / 2) Smärta / 3) Bakterier
+kopb-0184 [Smittskydd] Vad kallas det indirekta skydd som uppstår när en stor andel av befolkningen är immun mot en sjukdom? | 0) Karantän / 1) Smittspårning / 2) Vaccinationsplikt / 3) Flockimmunitet
+kopb-0185 [Smittbärare] Vilken sjukdom spred Mary Mallon, den första kända symtomfria smittbäraren i USA? | 0) Kolera / 1) Tuberkulos / 2) Smittkoppor / 3) Tyfoidfeber
+kopb-0186 [Sjukdomsnamn] Vad har sjukdomen ebola fått sitt namn efter? | 0) En forskare / 1) En by / 2) En flod / 3) En apa
+kopb-0187 [Sjukdomsnamn] Efter vilken sorts sammankomst har legionärssjukan fått sitt namn? | 0) Ett konvent för krigsveteraner / 1) En militärparad / 2) En fotbollsturnering / 3) En rockfestival
+kopb-0188 [Svensk medicin] Botanikern Carl von Linné arbetade 1738–1741 i Stockholm – i vilket yrke? | 0) Präst / 1) Apotekare / 2) Läkare / 3) Trädgårdsmästare
+kopb-0189 [Nobelpriset] Vilken kinesisk forskare fick Nobelpriset 2015 för ett nytt läkemedel mot malaria? | 0) Yuan Longping / 1) Chen Ning Yang / 2) Tu Youyou / 3) Wang Zhenyi
+kopb-0190 [Vaccin] Vilken typ av vaccin möjliggjordes av upptäckter som gav Katalin Karikó och Drew Weissman Nobelpriset 2023? | 0) Levande försvagat vaccin / 1) mRNA-vaccin / 2) Avdödat vaccin / 3) Toxoidvaccin
+kopb-0191 [Läkekonst] Akupunktur är en central del av den traditionella medicinen i vilket land? | 0) Indien / 1) Japan / 2) Kina / 3) Grekland
+kopb-0192 [Känslor] Vem skrev 1872 en bok om känslouttryck där rodnaden kallas människans mest mänskliga uttryck? | 0) Sigmund Freud / 1) William James / 2) Paul Ekman / 3) Charles Darwin
+kopb-0193 [Svensk medicin] Vilken svensk fysiolog, son till en nobelpristagare i kemi, fick själv Nobelpriset i medicin 1970? | 0) Hugo Theorell / 1) Sune Bergström / 2) Ulf von Euler / 3) Ragnar Granit
+kopb-0194 [Märkliga syndrom] Vad sägs kunna utlösa Stendhals syndrom, med hjärtklappning och yrsel? | 0) Konst / 1) Kyla / 2) Folkmassor / 3) Starkt ljus
+kopb-0195 [Märkliga syndrom] Vilka turister drabbas oftast av det så kallade Parissyndromet? | 0) Amerikanska turister / 1) Japanska turister / 2) Brittiska turister / 3) Kinesiska turister
+kopb-0196 [Märkliga syndrom] Vad är en person med Capgras syndrom övertygad om? | 0) Att hen själv är död / 1) Att en närstående ersatts av en kopia / 2) Att hen kan läsa tankar / 3) Att hen är en känd person
+kopb-0197 [Märkliga syndrom] Vad kallas det när framgångsrika personer ändå är övertygade om att de är bluffar? | 0) Dunning–Kruger-effekten / 1) Bluffsyndromet / 2) Stockholmssyndromet / 3) Haloeffekten
+kopb-0198 [Personlighet] På vems teorier om psykologiska typer bygger personlighetstestet Myers-Briggs? | 0) Sigmund Freud / 1) Alfred Adler / 2) Carl Gustav Jung / 3) Hans Eysenck
+kopb-0199 [Inlärning] Vad kallas inlärning där beteenden förstärks eller släcks ut beroende på sina konsekvenser? | 0) Operant betingning / 1) Klassisk betingning / 2) Prägling / 3) Habituering
+kopb-0200 [Psykoanalys] Vad kallas en felsägning som enligt psykoanalysen avslöjar vad man egentligen menar? | 0) Spoonerism / 1) Malapropism / 2) Freudiansk felsägning / 3) Tungvrickare
+kopb-0201 [Psykoanalys] Vad kallade Carl Gustav Jung det medfödda omedvetna som är gemensamt för alla människor? | 0) Det kollektiva omedvetna / 1) Överjaget / 2) Detet / 3) Det förmedvetna
+kopb-0202 [På tungan] Vad kallas oförmågan att känna någon smak alls? | 0) Anosmi / 1) Ageusi / 2) Afasi / 3) Apraxi
+kopb-0203 [Synen] Brist på vilket vitamin är den vanligaste orsaken till nattblindhet? | 0) B12-vitamin / 1) A-vitamin / 2) C-vitamin / 3) D-vitamin
+kopb-0204 [Hjärnans skydd] Vad kallas de täta kapillärväggarna som skyddar hjärnan mot många ämnen i blodet? | 0) Blod-hjärnbarriären / 1) Hjärnhinnorna / 2) Hjärnbalken / 3) Myelinskidan
+kopb-0205 [Hjärnans skydd] Vad kallas den färglösa vätska som omger hjärnan och ryggmärgen? | 0) Lymfa / 1) Ledvätska / 2) Cerebrospinalvätska / 3) Kammarvätska
+kopb-0206 [Hjärnans sjukdomar] Vilken grupp av sjukdomar i hjärnan ger återkommande anfall, till exempel med ryckningar i armar och ben? | 0) Migrän / 1) Epilepsi / 2) Narkolepsi / 3) Demens
+kopb-0207 [Psykologer] Ivan Pavlov, känd för sina hundförsök, var fysiolog från vilket land? | 0) Polen / 1) Tyskland / 2) Ukraina / 3) Ryssland
+kopb-0208 [Behov] Vilket behov ligger högst upp i Maslows behovstrappa? | 0) Trygghet / 1) Kärlek / 2) Självhävdelse / 3) Självförverkligande
+kopb-0209 [Kända experiment] Vad var sant om elchockerna i Milgrams lydnadsexperiment? | 0) De var livsfarliga / 1) De gavs till försöksledaren / 2) De gavs bara till frivilliga studenter / 3) Inga stötar delades ut på riktigt
+kopb-0210 [Kända experiment] Det ursprungliga Rorschachtestet består av hur många tavlor med bläckplumpar? | 0) Fem / 1) Tjugo / 2) Tio / 3) Femtio
+kopb-0211 [Arbetsliv] Vad var Hawthorne, som gett namn åt Hawthorneeffekten? | 0) En fabrik / 1) En skola / 2) Ett sjukhus / 3) Ett fängelse
+kopb-0212 [Socialpsykologi] Ungefär hur många stabila sociala relationer kan en människa ha enligt Dunbars tal? | 0) 15 / 1) 150 / 2) 50 / 3) 1 500
+kopb-0213 [Transplantationer] I vilken stad gjordes den första framgångsrika njurtransplantationen 1954? | 0) London / 1) Boston / 2) Stockholm / 3) Kapstaden
+kopb-0214 [Anatomins historia] Vilket år gav Andreas Vesalius ut sitt banbrytande anatomiska verk De humani corporis fabrica? | 0) 1443 / 1) 1543 / 2) 1643 / 3) 1743
+kopb-0215 [Antik läkekonst] I vilken stad föddes den grekiske läkaren Galenos? | 0) Efesos / 1) Alexandria / 2) Aten / 3) Pergamon
+kopb-0216 [Smittskydd] Hur många dagar syftar ordet karantän ursprungligen på? | 0) Fyrtio / 1) Tio / 2) Sju / 3) Hundra
+kopb-0217 [Medicinsk teknik] Vilken sjukdom gjorde att många barn behövde en järnlunga för att kunna andas? | 0) Tuberkulos / 1) Polio / 2) Astma / 3) Difteri
+kopb-0218 [Bedövning] Med vilket medel bedövades tandläkaren Horace Wells när en kollega drog ut en av hans tänder 1844? | 0) Lustgas / 1) Eter / 2) Kloroform / 3) Kloretyl
+kopb-0219 [Tvetydiga figurer] Vad kan man se i stället för en vas i den kända figuren Rubins vas? | 0) En fågel / 1) En dödskalle / 2) Ett träd / 3) Två ansikten i profil
+kopb-0220 [Kirurgi] Vilket ämne införde Joseph Lister för att desinficera kirurgiska instrument och sår? | 0) Klor / 1) Karbolsyra / 2) Sprit / 3) Väteperoxid
+kopb-0221 [Tvetydiga figurer] Vad kallas den trådkub som kan uppfattas med två olika sidor vända framåt? | 0) Penrosetriangeln / 1) Neckers kub / 2) Kanizsas triangel / 3) Ames rum
+kopb-0222 [Hörselvillor] Vilket ord hörde många i stället för Yanny i den omtalade ljudillusionen från 2018? | 0) Laurel / 1) Laura / 2) Lenny / 3) Larry
+kopb-0223 [Nobelpriset] Vilket havsdjur studerade Eric Kandel för att förstå hur inlärning och minne fungerar? | 0) Bläckfisken Octopus / 1) Sjöstjärnan Asterias / 2) Maneten Aurelia / 3) Havssnigeln Aplysia
+kopb-0224 [Hjärnans sjukdomar] Vilken neurologisk sjukdom i hjärna och ryggmärg förkortas MS? | 0) Muskeldystrofi / 1) Multipel skleros / 2) Myasthenia gravis / 3) Migrän
+kopb-0225 [Hjärnans sjukdomar] Vad kallas tillståndet när syrebrist i en del av hjärnan, till exempel av en blodpropp, leder till celldöd? | 0) Hjärnskakning / 1) Epilepsi / 2) Stroke / 3) Migrän
+kopb-0226 [Hjärnans skydd] Vad uppstår när hjärnan vid ett hårt slag mot huvudet krockar mot insidan av skallbenet? | 0) Stroke / 1) Hjärnskakning / 2) Hjärnhinneinflammation / 3) Migrän
+kopb-0227 [Synen] Vad heter skelning på fackspråk? | 0) Astigmatism / 1) Strabism / 2) Nystagmus / 3) Diplopi
+kopb-0228 [Synen] Vad heter grå starr, en grumling av ögonlinsen, på fackspråk? | 0) Glaukom / 1) Keratit / 2) Katarakt / 3) Makuladegeneration
+kopb-0229 [Synen] Vilken ögonsjukdom, som skadar synnerven, kallas på svenska grön starr? | 0) Katarakt / 1) Keratokonus / 2) Glaukom / 3) Konjunktivit
+kopb-0230 [Synen] Vad kallas ögats förmåga att ställa om fokus för olika avstånd? | 0) Adaptation / 1) Refraktion / 2) Pigmentering / 3) Ackommodation
+kopb-0231 [Nervsystemet] Vilken nerv leder synintrycken från ögat till hjärnan? | 0) Vagusnerven / 1) Trigeminusnerven / 2) Synnerven / 3) Ansiktsnerven
+kopb-0232 [Fobier] Vad kallas rädsla för mörker med ett fackord? | 0) Nyktofobi / 1) Akrofobi / 2) Hydrofobi / 3) Agorafobi
+kopb-0233 [Rädslor] Vad är man rädd för om man lider av hemofobi? | 0) Höjder / 1) Hundar / 2) Vatten / 3) Blod
+kopb-0234 [Rädslor] Vad är man rädd för om man lider av aerofobi? | 0) Att drunkna / 1) Att bli smittad / 2) Att flyga / 3) Att tala inför folk
+kopb-0235 [Yrken] Vad kallas en läkare som är specialist på narkos och bedövning? | 0) Radiolog / 1) Neurolog / 2) Kardiolog / 3) Anestesiolog
+kopb-0236 [Yrken] Vad kallas en läkare som är specialist på nervsystemets sjukdomar? | 0) Nefrolog / 1) Neurolog / 2) Psykolog / 3) Urolog
+kopb-0237 [Pandemier] Vad kallas en epidemi som sprids över stora delar av världen? | 0) Endemi / 1) Pandemi / 2) Zoonos / 3) Karantän
+kopb-0238 [Smittskydd] Vad kallas sjukdomar som sprids naturligt från djur till människa? | 0) Pandemier / 1) Zoonoser / 2) Allergier / 3) Autoimmuna sjukdomar
+kopb-0239 [Antik läkekonst] På vilken grekisk ö föddes Hippokrates? | 0) Kos / 1) Kreta / 2) Rhodos / 3) Samos
+kopb-0240 [Vanor] Vad kallas vanemässigt uppskjutande av planerade uppgifter och beslut? | 0) Prokrastinering / 1) Perfektionism / 2) Rumination / 3) Apati
+kopb-0241 [Grekiska ord] Vad betyder ordet nostalgi ordagrant, av grekiskans nostos och algos? | 0) Glädjen över minnen / 1) Smärtan av hemlängtan / 2) Rädslan för framtiden / 3) Längtan efter havet
+kopb-0242 [Känslor] Vad kallas det att hjälpa andra utan att önska något i gengäld? | 0) Egoism / 1) Hedonism / 2) Altruism / 3) Stoicism
+kopb-0243 [Terapi] Vad står förkortningen KBT för? | 0) Kognitiv beteendeterapi / 1) Klinisk beteendeträning / 2) Kognitiv bearbetningsteknik / 3) Kroppslig balansterapi
+kopb-0244 [Epidemier] Vilket organ drabbar tuberkulos framför allt? | 0) Levern / 1) Hjärtat / 2) Njurarna / 3) Lungorna
+kopb-0245 [Epidemier] Vilken sorts smittämne orsakade smittkoppor? | 0) En bakterie / 1) En parasit / 2) Ett virus / 3) En svamp
+kopb-0246 [Känslor] Vilken amerikansk psykolog är känd för sin forskning om sambandet mellan känslor och ansiktsuttryck? | 0) Daniel Goleman / 1) Martin Seligman / 2) Philip Zimbardo / 3) Paul Ekman
+kopb-0247 [Känslor] Vilka två känslor är de flesta forskare överens om räknas som grundkänslor? | 0) Avund och skam / 1) Stolthet och skuld / 2) Nostalgi och hopp / 3) Ilska och rädsla
+kopb-0248 [Minnesknep] Vad kallas det motoriska minnet för kroppens rörelser i vardagligt tal? | 0) Arbetsminne / 1) Bildminne / 2) Muskelminne / 3) Episodiskt minne
+kopb-0249 [Minnesknep] Ungefär hur länge kan korttidsminnet hålla kvar information? | 0) Cirka 3 sekunder / 1) Cirka 30 minuter / 2) Cirka 30 sekunder / 3) Cirka 3 timmar
+kopb-0250 [Örat] Inom vilket frekvensområde är det mänskliga örat som känsligast? | 0) 3 000–4 000 Hz / 1) 30–40 Hz / 2) 300–400 Hz / 3) 13 000–14 000 Hz
+kopb-0251 [Känseln] Vilket ämne aktiverar samma receptor i kroppen som registrerar kyla? | 0) Kapsaicin / 1) Mentol / 2) Koffein / 3) Vanillin
+kopb-0252 [Nattens gåtor] Vad kallas de plötsliga förlusterna av muskelspänning vid starka känslor som ofta följer med narkolepsi? | 0) Kataplexi / 1) Katalepsi / 2) Ataxi / 3) Apraxi

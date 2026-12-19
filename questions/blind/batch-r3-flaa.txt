@@ -1,0 +1,259 @@
+flaa-0001 [Europas huvudstäder] Vad heter Albaniens huvudstad? | 0) Durrës / 1) Shkodër / 2) Vlorë / 3) Tirana
+flaa-0002 [Mikrostater] Vad heter Andorras huvudstad? | 0) Sant Julià de Lòria / 1) Encamp / 2) Escaldes-Engordany / 3) Andorra la Vella
+flaa-0003 [Östeuropa] Vad heter Belarus huvudstad? | 0) Homel / 1) Hrodna / 2) Minsk / 3) Brest
+flaa-0004 [På Balkan] Vad heter Bosnien och Hercegovinas huvudstad? | 0) Tuzla / 1) Mostar / 2) Sarajevo / 3) Banja Luka
+flaa-0005 [På Balkan] Vad heter Bulgariens huvudstad? | 0) Varna / 1) Plovdiv / 2) Burgas / 3) Sofia
+flaa-0006 [På Balkan] Vad heter Kroatiens huvudstad? | 0) Rijeka / 1) Dubrovnik / 2) Zagreb / 3) Split
+flaa-0007 [Historiska landskap] Brno är huvudstad i vilket historiskt landskap i Tjeckien? | 0) Böhmen / 1) Galizien / 2) Schlesien / 3) Mähren
+flaa-0008 [Vid Östersjön] Vad heter Estlands huvudstad? | 0) Tallinn / 1) Pärnu / 2) Tartu / 3) Narva
+flaa-0009 [Vid Östersjön] Vad heter Lettlands huvudstad? | 0) Jelgava / 1) Riga / 2) Liepāja / 3) Daugavpils
+flaa-0010 [Forna huvudstäder] Vilken stad fungerade som Litauens huvudstad under mellankrigstiden? | 0) Šiauliai / 1) Vilnius / 2) Klaipėda / 3) Kaunas
+flaa-0011 [Mikrostater] Vad heter Liechtensteins huvudstad? | 0) Triesen / 1) Vaduz / 2) Balzers / 3) Schaan
+flaa-0012 [Huvudstadsjakt] Vilken huvudstad är den minsta i EU? | 0) Luxemburg / 1) Nicosia / 2) Ljubljana / 3) Valletta
+flaa-0013 [Europas huvudstäder] Vad heter Moldaviens huvudstad? | 0) Tiraspol / 1) Bălți / 2) Chișinău / 3) Iași
+flaa-0014 [På Balkan] Vad heter Montenegros huvudstad? | 0) Cetinje / 1) Budva / 2) Kotor / 3) Podgorica
+flaa-0015 [På Balkan] Vad heter Nordmakedoniens huvudstad? | 0) Skopje / 1) Ohrid / 2) Bitola / 3) Tetovo
+flaa-0016 [Gamla maktcentrum] Vilken stad blev säte för det portugisiska hovet efter flykten undan Napoleon 1808? | 0) Funchal / 1) Belém / 2) Rio de Janeiro / 3) Luanda
+flaa-0017 [Östeuropa] Vad heter Rumäniens huvudstad? | 0) Bukarest / 1) Timișoara / 2) Cluj-Napoca / 3) Iași
+flaa-0018 [Mikrostater] Vad heter San Marinos huvudstad? | 0) Domagnano / 1) Serravalle / 2) Borgo Maggiore / 3) San Marino
+flaa-0019 [På Balkan] Vad heter Serbiens huvudstad? | 0) Kragujevac / 1) Novi Sad / 2) Niš / 3) Belgrad
+flaa-0020 [Maktens säte] Vad heter Slovakiens huvudstad? | 0) Žilina / 1) Bratislava / 2) Nitra / 3) Košice
+flaa-0021 [Forna huvudstäder] Vilken stad, i dag huvudstad i ett annat land, blev Ungerns huvudstad 1536? | 0) Debrecen / 1) Buda / 2) Esztergom / 3) Bratislava
+flaa-0022 [Östeuropa] Vad heter Ukrainas huvudstad? | 0) Lviv / 1) Kiev / 2) Charkiv / 3) Odessa
+flaa-0023 [Europas huvudstäder] Vad heter Ungerns huvudstad? | 0) Szeged / 1) Debrecen / 2) Budapest / 3) Győr
+flaa-0024 [Huvudstadsjakt] Vad heter Irlands huvudstad? | 0) Dublin / 1) Cork / 2) Galway / 3) Limerick
+flaa-0025 [Historiska huvudstäder] Vilken stad var Greklands huvudstad 1824–1834, innan Aten tog över? | 0) Nafplion / 1) Patras / 2) Korinth / 3) Thessaloniki
+flaa-0026 [Gamla maktcentrum] Från vilken stad flyttades det spanska kungliga residenset till Madrid 1561? | 0) Granada / 1) Sevilla / 2) Toledo / 3) Córdoba
+flaa-0027 [Forna huvudstäder] Vilken stad var Västtysklands huvudstad 1949–1990? | 0) Bonn / 1) Frankfurt am Main / 2) Hamburg / 3) Köln
+flaa-0028 [Historiska huvudstäder] Vilken stad var Rysslands huvudstad, med ett kort avbrott, från 1712 till 1918? | 0) Novgorod / 1) Sankt Petersburg / 2) Moskva / 3) Kazan
+flaa-0029 [Gamla maktcentrum] Vilken stad var det enade Italiens första huvudstad 1861–1865? | 0) Turin / 1) Florens / 2) Neapel / 3) Milano
+flaa-0030 [Historiska huvudstäder] Vilken stad var Polens huvudstad fram till 1596? | 0) Kraków / 1) Wrocław / 2) Poznań / 3) Gdańsk
+flaa-0031 [I EU] Vilken stad är Nederländernas officiella huvudstad? | 0) Rotterdam / 1) Haag / 2) Utrecht / 3) Amsterdam
+flaa-0032 [Brittiska öarna] Vad heter Skottlands huvudstad? | 0) Dundee / 1) Aberdeen / 2) Glasgow / 3) Edinburgh
+flaa-0033 [Brittiska öarna] Vad heter Nordirlands huvudstad? | 0) Armagh / 1) Newry / 2) Belfast / 3) Londonderry
+flaa-0034 [Forna huvudstäder] Vilken stad var Finlands huvudstad innan Helsingfors tog över 1812? | 0) Tammerfors / 1) Borgå / 2) Åbo / 3) Viborg
+flaa-0035 [Nordiska huvudstäder] Vad hette Oslo från 1624 fram till 1924? | 0) Bjørgvin / 1) Fredrikshald / 2) Kristiania / 3) Nidaros
+flaa-0036 [Öar och huvudorter] Vad heter Korsikas huvudstad? | 0) Ajaccio / 1) Bastia / 2) Calvi / 3) Bonifacio
+flaa-0037 [Ö-huvudstäder] Vilken stad är huvudort på Sardinien? | 0) Olbia / 1) Alghero / 2) Sassari / 3) Cagliari
+flaa-0038 [Öar och huvudorter] Vilken stad är huvudort på Sicilien? | 0) Catania / 1) Messina / 2) Palermo / 3) Syrakusa
+flaa-0039 [Ö-huvudstäder] Vilken stad är huvudstad för den grekiska regionen Kreta? | 0) Rethymno / 1) Agios Nikolaos / 2) Chania / 3) Heraklion
+flaa-0040 [Brittiska öarna] Vad heter huvudstaden på Isle of Man? | 0) Douglas / 1) Castletown / 2) Ramsey / 3) Peel
+flaa-0041 [Brittiska öarna] Vad heter huvudstaden på Kanalön Jersey? | 0) Saint Helier / 1) Saint Aubin / 2) Gorey / 3) Saint Peter Port
+flaa-0042 [I Alperna] Vilken stad är huvudstad i det österrikiska förbundslandet Tyrolen? | 0) Linz / 1) Innsbruck / 2) Salzburg / 3) Graz
+flaa-0043 [Öar och huvudorter] Vilken stad delar rollen som huvudstad på Kanarieöarna med Santa Cruz de Tenerife? | 0) Las Palmas de Gran Canaria / 1) Arrecife / 2) Puerto del Rosario / 3) Valverde
+flaa-0044 [Latinamerika] Vad heter Mexikos huvudstad? | 0) Mexico City / 1) Guadalajara / 2) Monterrey / 3) Puebla
+flaa-0045 [Gamla maktcentrum] Vilken kolonial huvudstad förstördes av en jordbävning, varpå huvudstaden flyttades till Guatemala City? | 0) Flores / 1) Quetzaltenango / 2) Antigua Guatemala / 3) Cobán
+flaa-0046 [Centralamerika] Vad heter Honduras huvudstad? | 0) La Ceiba / 1) Comayagua / 2) Tegucigalpa / 3) San Pedro Sula
+flaa-0047 [Centralamerika] Vad heter El Salvadors huvudstad? | 0) San Salvador / 1) San Miguel / 2) Santa Ana / 3) Sonsonate
+flaa-0048 [Centralamerika] Vad heter Nicaraguas huvudstad? | 0) Managua / 1) Masaya / 2) León / 3) Granada
+flaa-0049 [Centralamerika] Vad heter Costa Ricas huvudstad? | 0) Alajuela / 1) San José / 2) Limón / 3) Cartago
+flaa-0050 [Latinamerika] Vad heter Panamas huvudstad? | 0) Panama City / 1) Colón / 2) Santiago de Veraguas / 3) David
+flaa-0051 [I Västindien] Vad heter Jamaicas huvudstad? | 0) Kingston / 1) Ocho Rios / 2) Montego Bay / 3) Spanish Town
+flaa-0052 [Karibiska huvudstäder] Vad heter Haitis huvudstad? | 0) Cap-Haïtien / 1) Port-au-Prince / 2) Les Cayes / 3) Gonaïves
+flaa-0053 [I Västindien] Vad heter Dominikanska republikens huvudstad? | 0) Santo Domingo / 1) Santiago de los Caballeros / 2) La Romana / 3) Puerto Plata
+flaa-0054 [Karibiska huvudstäder] Vad heter Bahamas huvudstad? | 0) Nassau / 1) Castries / 2) Basseterre / 3) Bridgetown
+flaa-0055 [I Västindien] Vad heter Barbados huvudstad? | 0) Roseau / 1) Bridgetown / 2) Nassau / 3) Kingstown
+flaa-0056 [Karibiska huvudstäder] Vad heter Trinidad och Tobagos huvudstad? | 0) Chaguanas / 1) Port of Spain / 2) Scarborough / 3) San Fernando
+flaa-0057 [Sydamerika] Vad heter Colombias huvudstad? | 0) Bogotá / 1) Medellín / 2) Cali / 3) Cartagena
+flaa-0058 [Under Södra korset] Vad heter Venezuelas huvudstad? | 0) Barquisimeto / 1) Caracas / 2) Valencia / 3) Maracaibo
+flaa-0059 [Sydamerika] Vad heter Ecuadors huvudstad? | 0) Manta / 1) Guayaquil / 2) Cuenca / 3) Quito
+flaa-0060 [Under Södra korset] Vad heter Perus huvudstad? | 0) Lima / 1) Trujillo / 2) Cusco / 3) Arequipa
+flaa-0061 [I Anderna] Vilken stad är Bolivias konstitutionella huvudstad? | 0) La Paz / 1) Sucre / 2) Cochabamba / 3) Santa Cruz de la Sierra
+flaa-0062 [I Anderna] I vilken stad har Bolivias regering sitt säte? | 0) La Paz / 1) Sucre / 2) Potosí / 3) Cochabamba
+flaa-0063 [Sydamerika] Vad heter Chiles huvudstad? | 0) Valparaíso / 1) Concepción / 2) Santiago / 3) Antofagasta
+flaa-0064 [Under Södra korset] Vad heter Argentinas huvudstad? | 0) Buenos Aires / 1) Mendoza / 2) Córdoba / 3) Rosario
+flaa-0065 [Sydamerika] Vad heter Uruguays huvudstad? | 0) Montevideo / 1) Salto / 2) Colonia del Sacramento / 3) Punta del Este
+flaa-0066 [Maktens säte] Vad heter Guyanas huvudstad? | 0) Cayenne / 1) Paramaribo / 2) Georgetown / 3) Bridgetown
+flaa-0067 [Huvudstadsjakt] Vad heter Surinams huvudstad? | 0) Georgetown / 1) Willemstad / 2) Cayenne / 3) Paramaribo
+flaa-0068 [Maktens säte] Vilken stad är huvudort i Franska Guyana? | 0) Kourou / 1) Cayenne / 2) Saint-Laurent-du-Maroni / 3) Fort-de-France
+flaa-0069 [I Västindien] Vad heter Puerto Ricos huvudstad? | 0) Bayamón / 1) San Juan / 2) Mayagüez / 3) Ponce
+flaa-0070 [Ö-huvudstäder] Vad heter huvudstaden på Bermuda? | 0) Nassau / 1) Kingstown / 2) George Town / 3) Hamilton
+flaa-0071 [Öar och huvudorter] Vad heter huvudstaden på Curaçao? | 0) Kralendijk / 1) Philipsburg / 2) Willemstad / 3) Oranjestad
+flaa-0072 [Ö-huvudstäder] Vad heter huvudorten på Falklandsöarna? | 0) Port Louis / 1) Grytviken / 2) Goose Green / 3) Stanley
+flaa-0073 [Historiska huvudstäder] Vilken stad var USA:s huvudstad under 1790-talet, innan Washington, D.C. tog över? | 0) New York / 1) Boston / 2) Baltimore / 3) Philadelphia
+flaa-0074 [Gamla maktcentrum] Vilken stad var USA:s huvudstad mellan 1785 och 1790? | 0) Baltimore / 1) Boston / 2) New York / 3) Philadelphia
+flaa-0075 [Washington, D.C.] Vad står förkortningen D.C. för i Washington, D.C.? | 0) District of Columbia / 1) Delaware County / 2) Democratic Capital / 3) District Capital
+flaa-0076 [USA:s delstater] Vilken stad är huvudstad i delstaten Kalifornien? | 0) San Francisco / 1) San Diego / 2) Sacramento / 3) Los Angeles
+flaa-0077 [USA:s delstater] Vilken stad är huvudstad i delstaten New York? | 0) Rochester / 1) New York City / 2) Albany / 3) Buffalo
+flaa-0078 [USA:s delstater] Vilken stad är huvudstad i delstaten Texas? | 0) Austin / 1) San Antonio / 2) Dallas / 3) Houston
+flaa-0079 [USA:s delstater] Vilken stad är huvudstad i delstaten Florida? | 0) Jacksonville / 1) Tallahassee / 2) Orlando / 3) Miami
+flaa-0080 [USA:s delstater] Vilken stad är huvudstad i delstaten Nevada? | 0) Carson City / 1) Las Vegas / 2) Reno / 3) Henderson
+flaa-0081 [Gamla maktcentrum] Vilken stad var Kanadas huvudstad 1859–1865, innan Ottawa tog över? | 0) Kingston / 1) Montréal / 2) Toronto / 3) Québec
+flaa-0082 [Kanadas provinser] Vilken stad är huvudstad i den kanadensiska provinsen British Columbia? | 0) Vancouver / 1) Kelowna / 2) Surrey / 3) Victoria
+flaa-0083 [Kanadas provinser] Vilken stad är huvudstad i den kanadensiska provinsen Alberta? | 0) Lethbridge / 1) Red Deer / 2) Edmonton / 3) Calgary
+flaa-0084 [Kanadas provinser] Vilken stad är huvudstad i den kanadensiska provinsen Ontario? | 0) London / 1) Hamilton / 2) Ottawa / 3) Toronto
+flaa-0085 [Karibiska huvudstäder] Vad heter Saint Lucias huvudstad? | 0) Kingstown / 1) Castries / 2) Basseterre / 3) Roseau
+flaa-0086 [Historiska huvudstäder] Vilken stad var Brasiliens huvudstad fram till 1763? | 0) Salvador / 1) São Paulo / 2) Recife / 3) Belém
+flaa-0087 [Flaggor i Europa] Vilket land har en trikolor med lodräta fält i blått, vitt och rött? | 0) Nederländerna / 1) Luxemburg / 2) Ryssland / 3) Frankrike
+flaa-0088 [Flaggans historia] Varför gjordes fälten i Frankrikes trikolor om från vågräta till lodräta? | 0) För att inte förväxlas med Nederländernas flagga / 1) För att synas bättre till sjöss / 2) För att likna Italiens flagga / 3) För att hedra Napoleons kröning
+flaa-0089 [Europas färger] Vilket europeiskt land har en flagga med tre lodräta band i grönt, vitt och rött? | 0) Ungern / 1) Italien / 2) Bulgarien / 3) Irland
+flaa-0090 [Flaggor förr] Vilket vapen satt i det vita fältet på Italiens flagga fram till 1946? | 0) Kyrkostatens vapen / 1) Kungahuset Savojens vapen / 2) Napoleons örn / 3) Huset Medicis vapen
+flaa-0091 [Flaggor i Europa] Vilka färger har Tysklands flagga, uppifrån och ned? | 0) Rött, svart och guld / 1) Svart, rött och guld / 2) Rött, guld och svart / 3) Svart, guld och rött
+flaa-0092 [Europas färger] Vilket land har en flagga med lodräta fält i svart, gult och rött? | 0) Litauen / 1) Belgien / 2) Tyskland / 3) Rumänien
+flaa-0093 [Flaggans historia] Vilken färg fanns i Nederländernas tidiga flagga, ”prinsens flagga”, där det i dag är rött? | 0) Grönt / 1) Gult / 2) Orange / 3) Svart
+flaa-0094 [Färgernas betydelse] Vad står den orange färgen i Irlands flagga för, enligt en vanlig tolkning? | 0) Den katolska majoriteten / 1) Den protestantiska minoriteten / 2) Påskupproret 1916 / 3) Freden mellan folken
+flaa-0095 [Flaggor i Europa] Vilket lands flagga har vågräta fält i rött, vitt och grönt, med rött överst? | 0) Irland / 1) Ungern / 2) Bulgarien / 3) Italien
+flaa-0096 [Europas färger] Vilket lands flagga har vågräta fält i vitt, grönt och rött, uppifrån och ned? | 0) Bulgarien / 1) Italien / 2) Ungern / 3) Litauen
+flaa-0097 [Flaggor i Europa] Vilket land har en flagga i blått, svart och vitt? | 0) Estland / 1) Litauen / 2) Lettland / 3) Finland
+flaa-0098 [Europas färger] Vilket land har en mörkröd flagga med ett smalare vitt vågrätt band i mitten? | 0) Österrike / 1) Lettland / 2) Polen / 3) Danmark
+flaa-0099 [Flaggans legender] Enligt legenden om Österrikes flagga – vad skyddade mitten av hertig Leopold V:s tunika från blodet? | 0) Hans mantel / 1) Hans brynja / 2) Hans bälte / 3) Hans sköld
+flaa-0100 [Lika som bär] Vilket asiatiskt land har en flagga med samma fält och färger som Monacos? | 0) Japan / 1) Singapore / 2) Filippinerna / 3) Indonesien
+flaa-0101 [Färgsymbolik] Vilken furstesläkts färger är rött och vitt i Monacos flagga? | 0) Savojen / 1) Bourbon / 2) Grimaldi / 3) Habsburg
+flaa-0102 [Färgernas betydelse] Vad symboliserar det blå och det gula i Ukrainas flagga? | 0) Freden och friheten / 1) Havet och sandstränderna / 2) Floden Dnepr och solen / 3) Sädesfälten under en blå himmel
+flaa-0103 [Flaggor förr] Under vilken tsar började Rysslands vit-blå-röda trikolor användas? | 0) Katarina den stora / 1) Peter den store / 2) Ivan den förskräcklige / 3) Alexander I
+flaa-0104 [Lika som bär] Vilket afrikanskt lands flagga har samma utformning som Rumäniens, men med en något mörkare blå nyans? | 0) Guinea / 1) Mali / 2) Tchad / 3) Kamerun
+flaa-0105 [Flaggor i Europa] Hur breda är de röda fälten i Spaniens flagga jämfört med det gula? | 0) En tredjedel så breda / 1) Lika breda / 2) Dubbelt så breda / 3) Hälften så breda
+flaa-0106 [Flaggans historia] Vilken färg ingick i den spanska republikens flagga från 1931, tillsammans med gult och rött? | 0) Orange / 1) Svart / 2) Lila / 3) Grönt
+flaa-0107 [Flaggans motiv] Vilket gammalt navigationsinstrument finns i emblemet på Portugals flagga? | 0) Astrolabium / 1) Armillarsfär / 2) Sextant / 3) Kompassros
+flaa-0108 [Färgsymbolik] Vem står den gröna färgen i Portugals flagga för? | 0) Vasco da Gama / 1) Bartolomeu Dias / 2) Henrik Sjöfararen / 3) Ferdinand Magellan
+flaa-0109 [Flaggans form] Vilken stat har, liksom Schweiz, en kvadratisk nationsflagga? | 0) San Marino / 1) Liechtenstein / 2) Monaco / 3) Vatikanstaten
+flaa-0110 [På flaggstången] Vilka föremål, förknippade med en apostel, finns på Vatikanstatens flagga? | 0) Paulus svärd / 1) Andreas kors / 2) Jakobs snäcka / 3) Petrus nycklar
+flaa-0111 [Vexillologi] Vilken utmärkelse från andra världskriget finns avbildad på Maltas flagga? | 0) Victoriakorset / 1) Hederslegionen / 2) Sankt Georgskorset / 3) Järnkorset
+flaa-0112 [Flaggans motiv] Vilket lands flagga visar en svart dubbelhövdad örn på röd botten? | 0) Albanien / 1) Montenegro / 2) Serbien / 3) Ryssland
+flaa-0113 [På flaggstången] Vilken geometrisk figur i gult finns på Bosnien och Hercegovinas flagga? | 0) Halvmåne / 1) Triangel / 2) Romb / 3) Cirkel
+flaa-0114 [Vexillologi] Vad föreställer den gula symbolen på Nordmakedoniens röda flagga? | 0) Stjärna / 1) Örn / 2) Lejon / 3) Sol
+flaa-0115 [Flaggans motiv] Vilket berg avbildas i vapnet på Sloveniens flagga? | 0) Triglav / 1) Großglockner / 2) Olympos / 3) Mont Blanc
+flaa-0116 [Färgernas betydelse] Vad symboliserar de nio ränderna i Greklands flagga? | 0) Nio segrar mot osmanerna / 1) De nio muserna / 2) Valspråket Frihet eller död / 3) Greklands nio största öar
+flaa-0117 [Union Jack] Vilken del av Storbritannien är inte representerad i unionsflaggan? | 0) Nordirland / 1) England / 2) Skottland / 3) Wales
+flaa-0118 [Union Jack] Vilket helgons kors finns på Englands flagga? | 0) Sankt Andreas / 1) Sankt Georg / 2) Sankt David / 3) Sankt Patrik
+flaa-0119 [Union Jack] Vad kallas det vita diagonalkorset på Skottlands blå flagga? | 0) Georgskors / 1) Patrikskors / 2) Andreaskors / 3) Lorrainekors
+flaa-0120 [På flaggstången] Vad föreställer triskelen på Isle of Mans flagga? | 0) Tre lejon / 1) En röd drake / 2) Ett vikingaskepp / 3) Tre böjda ben
+flaa-0121 [Flaggans legender] I vilket nuvarande land föll Dannebrog enligt legenden från himlen under ett slag 1219? | 0) Sverige / 1) Tyskland / 2) Polen / 3) Estland
+flaa-0122 [Nordiska flaggor] Vilket lands flagga anses möjligen vara världens äldsta nu officiella flagga? | 0) Österrike / 1) Danmark / 2) Nederländerna / 3) Sverige
+flaa-0123 [Nordiska flaggor] Vad symboliserade det blå korset i Norges flagga när den antogs 1821? | 0) Kristendomen / 1) Fjordarna / 2) Unionen med Sverige / 3) Havet runt Norge
+flaa-0124 [Nordiska flaggor] Vilket självstyrande område har en blå flagga med ett rött kors med gula kanter? | 0) Färöarna / 1) Shetland / 2) Åland / 3) Grönland
+flaa-0125 [Nordiska flaggor] Vad heter Färöarnas flagga? | 0) Erfalasorput / 1) Dannebrog / 2) Merkið / 3) Sámi leavga
+flaa-0126 [Nordiska flaggor] Vad föreställer cirkeln mitt på Grönlands flagga? | 0) Jordklotet / 1) Månen / 2) Solen / 3) Ett isberg
+flaa-0127 [Nordiska flaggor] Vad representerar cirkelns röda och blå halvor på den samiska flaggan? | 0) Elden och vattnet / 1) Solen och månen / 2) Renen och fjällen / 3) Sommaren och vintern
+flaa-0128 [Lika som bär] Med vilket lands flagga visade sig Liechtensteins flagga vara identisk vid OS 1936? | 0) Dominikanska republiken / 1) Panama / 2) Kuba / 3) Haiti
+flaa-0129 [Färgsymbolik] Vad står den vita färgen i San Marinos flagga för? | 0) Snön på Monte Titano / 1) Fred och neutralitet / 2) Saltet från Adriatiska havet / 3) Kyrkans renhet
+flaa-0130 [Stjärnor och ränder] Hur många stjärnor fick USA:s flagga när den antogs i sin nuvarande form 1960? | 0) 48 / 1) 50 / 2) 52 / 3) 51
+flaa-0131 [Stjärnor och ränder] Vilket smeknamn på USA:s flagga gav även namn åt landets nationalsång? | 0) The Star-Spangled Banner / 1) Stars and Stripes / 2) The Old Red / 3) Old Glory
+flaa-0132 [Lönnlövet] Vilket år antogs Kanadas lönnlövsflagga officiellt? | 0) 1982 / 1) 1965 / 2) 1931 / 3) 1867
+flaa-0133 [Lönnlövet] Hur många uddar har det stiliserade lönnlövet på Kanadas flagga? | 0) 11 / 1) 7 / 2) 13 / 3) 9
+flaa-0134 [Vexillologi] Vad håller örnen i Mexikos flaggvapen i näbben? | 0) En orm / 1) En majskolv / 2) En olivkvist / 3) En fisk
+flaa-0135 [Centralamerika] Vad representerar de fem stjärnorna på Honduras flagga? | 0) Landets fem största städer / 1) Centralamerikanska federationens stater / 2) Fem frihetshjältar / 3) Fem vulkaner
+flaa-0136 [Flaggans motiv] Vilket väderfenomen finns i vapnet på Nicaraguas flagga, ovanför fem vulkaner? | 0) Ett moln / 1) En blixt / 2) En regnbåge / 3) En solnedgång
+flaa-0137 [Färgernas betydelse] Vad symboliserar de tre blå ränderna på Kubas flagga? | 0) Landets tre ursprungliga provinser / 1) Tre revolutionsår / 2) Tre stora floder / 3) Tre frihetshjältar
+flaa-0138 [Lika som bär] Vilket lands flagga användes som förlaga till Puerto Ricos, fast med omkastade färger? | 0) Panama / 1) USA / 2) Kuba / 3) Dominikanska republiken
+flaa-0139 [På flaggstången] Vilket slags kors finns i gult på Jamaicas flagga? | 0) Grekiskt kors / 1) Andreaskors / 2) Georgskors / 3) Nordiskt kors
+flaa-0140 [Vexillologi] Vilket motto står på Dominikanska republikens flagga? | 0) Unión, paz y libertad / 1) Libertad y orden / 2) Patria o muerte / 3) Dios, patria, libertad
+flaa-0141 [Flaggor förr] Vilket fält rev Dessalines enligt traditionen bort ur den franska trikoloren när Haitis flagga skapades? | 0) Den kungliga liljan / 1) Det vita fältet / 2) Det röda fältet / 3) Det blå fältet
+flaa-0142 [Flaggans motiv] Vilket föremål, havsguden Neptunus vapen, finns på Barbados flagga? | 0) Ankare / 1) Treudd / 2) Snäcka / 3) Åra
+flaa-0143 [På flaggstången] Vad representerar triangeln på Saint Lucias flagga? | 0) En hydda / 1) En vulkan / 2) Ett segel / 3) Två bergstoppar
+flaa-0144 [Vexillologi] Vilken krydda finns avbildad på Grenadas flagga? | 0) Kanel / 1) Muskot / 2) Vanilj / 3) Kryddnejlika
+flaa-0145 [Gult och grönt] Vilken geometrisk figur i gult finns på Brasiliens flagga? | 0) Romb / 1) Triangel / 2) Femhörning / 3) Kvadrat
+flaa-0146 [Gult och grönt] Vad visar den blå cirkeln på Brasiliens flagga? | 0) Atlanten / 1) Amazonfloden / 2) Jordklotet / 3) Stjärnhimlen över Rio de Janeiro
+flaa-0147 [Solen på flaggan] Vad kallas solsymbolen på Argentinas och Uruguays flaggor? | 0) Majsolen / 1) Frihetssolen / 2) Inkasolen / 3) Andernas sol
+flaa-0148 [Stjärnor och ränder] Hur många vågräta ränder har Uruguays flagga? | 0) Sju / 1) Tretton / 2) Nio / 3) Elva
+flaa-0149 [Färgsymbolik] Vad står det vita fältet i Chiles flagga för? | 0) Molnen över Stilla havet / 1) De snöklädda Anderna / 2) Freden / 3) Atacamaöknens salt
+flaa-0150 [Gult och grönt] Vilken färg har det största fältet på Colombias flagga? | 0) Rött / 1) Grönt / 2) Gult / 3) Blått
+flaa-0151 [Lika som bär] Vilka två länders flaggor har, liksom Colombias, sitt ursprung i Francisco de Mirandas flagga? | 0) Chile och Argentina / 1) Panama och Costa Rica / 2) Peru och Bolivia / 3) Ecuador och Venezuela
+flaa-0152 [Stjärnor och ränder] Hur många stjärnor finns i bågen på Venezuelas flagga? | 0) Åtta / 1) Sju / 2) Fem / 3) Nio
+flaa-0153 [Flaggans legender] Enligt traditionen inspirerades färgerna i Perus flagga av en flock av vilka fåglar? | 0) Pelikaner / 1) Kondorer / 2) Papegojor / 3) Flamingor
+flaa-0154 [Flaggor i Amerika] Vilket land har en flagga med fälten rött, gult och grönt, uppifrån och ned? | 0) Bolivia / 1) Guinea / 2) Etiopien / 3) Litauen
+flaa-0155 [Flaggans motiv] Paraguays flagga har statsvapnet på framsidan – vad finns på baksidan? | 0) Landets karta / 1) Samma statsvapen spegelvänt / 2) Ingenting / 3) Finansdepartementets emblem
+flaa-0156 [Flaggnamn] Vad kallas Guyanas flagga? | 0) Regnskogens sköld / 1) Den gyllene floden / 2) Den gröna lansen / 3) Den gyllene pilspetsen
+flaa-0157 [På flaggstången] Vad finns mitt på Surinams flagga? | 0) En grön palm / 1) En gul stjärna / 2) En röd sol / 3) En vit duva
+flaa-0158 [Delstatsflaggor] Vilket djur har gett namn åt Kaliforniens flagga? | 0) Björn / 1) Puma / 2) Varg / 3) Örn
+flaa-0159 [Delstatsflaggor] Vad kallas Texas flagga? | 0) Old Glory / 1) The Bonnie Blue Flag / 2) The Bear Flag / 3) The Lone Star Flag
+flaa-0160 [Delstatsflaggor] Vilken symbol finns i fyra exemplar på den kanadensiska provinsen Québecs flagga? | 0) Fransk lilja / 1) Ankare / 2) Krona / 3) Lönnlöv
+flaa-0161 [Flaggans historia] Varifrån hämtades det röda bandet i Costa Ricas flagga? | 0) USA:s flagga / 1) Storbritanniens flagga / 2) Spaniens flagga / 3) Den franska trikoloren
+flaa-0162 [Plånboken] Vilken valuta ersatte den ungerska pengőn 1946? | 0) Forint / 1) Złoty / 2) Lev / 3) Koruna
+flaa-0163 [Valutanamn] Vad betyder namnet på Polens valuta złoty? | 0) Mynt / 1) Guld / 2) Krona / 3) Silver
+flaa-0164 [Växelkassan] Vilken valuta infördes i Tjeckien 1993, när Tjeckoslovakien delades? | 0) Złoty / 1) Forint / 2) Tjeckisk krona / 3) Euro
+flaa-0165 [Myntets namn] Vad betyder namnet på Rumäniens valuta leu? | 0) Varg / 1) Örn / 2) Lejon / 3) Björn
+flaa-0166 [Farväl till valutan] Vilken valuta ersattes i Kroatien av euron 2023? | 0) Tolar / 1) Kuna / 2) Lev / 3) Dinar
+flaa-0167 [Valutanamn] Vilken metall syftar ”sterling” i pund sterling på? | 0) Silver / 1) Koppar / 2) Guld / 3) Tenn
+flaa-0168 [Småmynt] Vad heter hundradelen av en rysk rubel? | 0) Lipa / 1) Fillér / 2) Haléř / 3) Kopek
+flaa-0169 [Plånboken] Vad heter Ukrainas valuta? | 0) Lev / 1) Lari / 2) Hryvnia / 3) Rubel
+flaa-0170 [Växelkassan] Vilken valuta använder Serbien? | 0) Lek / 1) Euro / 2) Kuna / 3) Dinar
+flaa-0171 [Plånboken] Vad heter Albaniens valuta? | 0) Dinar / 1) Lek / 2) Denar / 3) Leu
+flaa-0172 [Växelkassan] Vad heter Bosnien och Hercegovinas valuta? | 0) Dinar / 1) Euro / 2) Kuna / 3) Konvertibel mark
+flaa-0173 [Plånboken] Vad heter Belarus valuta? | 0) Litas / 1) Hryvnia / 2) Rubel / 3) Złoty
+flaa-0174 [Mikrostater] Vilken valuta används i Liechtenstein? | 0) Euro / 1) Österrikisk schilling / 2) Schweizisk franc / 3) Tysk mark
+flaa-0175 [Mikrostater] Vilka två valutor användes i Andorra innan landet gick över till euro? | 0) Spanska pesetas och schweiziska franc / 1) Franska franc och italienska lire / 2) Spanska pesetas och franska franc / 3) Katalanska reales och franska franc
+flaa-0176 [Euron] Vad avbildas på baksidan av eurosedlarna? | 0) Broar / 1) Kända personer / 2) Djur / 3) Berg
+flaa-0177 [Euron] Vilket land på Balkan började 1999 använda D-mark, som sedan omvandlades till euro? | 0) Serbien / 1) Montenegro / 2) Albanien / 3) Nordmakedonien
+flaa-0178 [Före euron] Vad hette Tysklands valuta närmast före euron? | 0) Gulden / 1) Reichsmark / 2) Schilling / 3) D-mark
+flaa-0179 [Före euron] Vilken valuta hade Spanien innan euron infördes? | 0) Real / 1) Lira / 2) Escudo / 3) Peseta
+flaa-0180 [Före euron] Vilken valuta bytte Portugal ut mot euron? | 0) Cruzado / 1) Escudo / 2) Peseta / 3) Real
+flaa-0181 [Före euron] Vilken valuta hade Grekland innan euron? | 0) Lev / 1) Drachma / 2) Dinar / 3) Lira
+flaa-0182 [Före euron] Vad hette Nederländernas valuta före euron? | 0) Franc / 1) Mark / 2) Krona / 3) Gulden
+flaa-0183 [Före euron] Vilken valuta ersattes av euron i Italien? | 0) Franc / 1) Lira / 2) Escudo / 3) Peseta
+flaa-0184 [Nordisk plånbok] Vilken valuta använde Finland innan euron infördes 2002? | 0) Mark / 1) Taler / 2) Rubel / 3) Krona
+flaa-0185 [Farväl till valutan] Vilket år ersatte euron den estniska kroonen? | 0) 2014 / 1) 2004 / 2) 2011 / 3) 2007
+flaa-0186 [Farväl till valutan] Vad hette Lettlands valuta före euron? | 0) Lats / 1) Rubel / 2) Litas / 3) Kroon
+flaa-0187 [Farväl till valutan] Vilken valuta använde Slovenien fram till 2007? | 0) Kuna / 1) Lev / 2) Dinar / 3) Tolar
+flaa-0188 [Myntets namn] Från vilket ord, ursprungligen namnet på ett silvermynt, kommer ordet dollar? | 0) Denar / 1) Thaler / 2) Dobla / 3) Dukat
+flaa-0189 [Dollarns väg] Vilken valuta ersatte Ecuador sin sucre med år 2000? | 0) Colombiansk peso / 1) Euro / 2) Peruansk sol / 3) USA-dollar
+flaa-0190 [Växelkassan] Vad heter Mexikos valuta? | 0) Colón / 1) Real / 2) Sol / 3) Peso
+flaa-0191 [Valutanamn] Vad heter Guatemalas valuta? | 0) Córdoba / 1) Lempira / 2) Quetzal / 3) Colón
+flaa-0192 [Myntets namn] Efter vem har Honduras valuta lempira fått sitt namn? | 0) En spansk conquistador / 1) En frihetshjälte från 1800-talet / 2) En lencahövding / 3) En mayakung
+flaa-0193 [Valutanamn] Efter vilken upptäcktsresande har Panamas valuta fått sitt namn? | 0) Vasco Núñez de Balboa / 1) Francisco Pizarro / 2) Hernán Cortés / 3) Christofer Columbus
+flaa-0194 [Myntets namn] Efter vem är Venezuelas valuta bolívar uppkallad? | 0) José de San Martín / 1) Francisco de Miranda / 2) Bernardo O'Higgins / 3) Simón Bolívar
+flaa-0195 [Plånboken] Vad heter Perus valuta? | 0) Sol / 1) Inti / 2) Real / 3) Peso
+flaa-0196 [Valutanamn] Vilken valuta, uppkallad efter ett ursprungsfolk, används i Paraguay? | 0) Guarani / 1) Boliviano / 2) Austral / 3) Sucre
+flaa-0197 [Växelkassan] Vad heter Haitis valuta? | 0) Franc / 1) Peso / 2) Livre / 3) Gourde
+flaa-0198 [Euron] Vilken valuta används i Franska Guyana i Sydamerika? | 0) USA-dollar / 1) Guyanesisk dollar / 2) Franc / 3) Euro
+flaa-0199 [Nationaldagar] Vilket datum firar USA sin självständighetsdag? | 0) 4 juli / 1) 14 juli / 2) 1 juli / 3) 16 september
+flaa-0200 [Flaggdagar] Vilket datum firas Kanadas nationaldag, Canada Day? | 0) 4 juli / 1) 1 augusti / 2) 24 maj / 3) 1 juli
+flaa-0201 [I almanackan] Vilket datum är Tysklands nationaldag? | 0) 23 maj / 1) 3 oktober / 2) 9 november / 3) 8 maj
+flaa-0202 [Nationaldagar] Vilket datum firar Schweiz sin nationaldag? | 0) 15 augusti / 1) 11 november / 2) 1 augusti / 3) 1 juli
+flaa-0203 [Flaggdagar] Vilket helgon firas på Irlands nationaldag den 17 mars? | 0) Georg / 1) Patrick / 2) David / 3) Andreas
+flaa-0204 [I almanackan] Vad minns Italien på sin nationaldag den 2 juni? | 0) Garibaldis intåg i Neapel / 1) Italiens enande 1861 / 2) Folkomröstningen om republik 1946 / 3) Befrielsen 1945
+flaa-0205 [Nationaldagar] Vems död år 1580 minns Portugal på nationaldagen den 10 juni? | 0) Fernando Pessoa / 1) Vasco da Gama / 2) Henrik Sjöfararen / 3) Luís de Camões
+flaa-0206 [Flaggdagar] Vad minns Polen på nationaldagen den 3 maj? | 0) Självständigheten 1918 / 1) Solidaritets grundande 1980 / 2) Slaget vid Grunwald 1410 / 3) Antagandet av den nya konstitutionen 1791
+flaa-0207 [I almanackan] Vad minns Grekland på nationaldagen den 25 mars? | 0) De första moderna olympiska spelen / 1) Demokratins återinförande 1974 / 2) Kung Ottos kröning / 3) Självständighetsförklaringen från Osmanska riket
+flaa-0208 [Nationaldagar] Vilken revolution 1810 minns Argentina på nationaldagen den 25 maj? | 0) Majrevolutionen / 1) Februarirevolutionen / 2) Nejlikerevolutionen / 3) Julirevolutionen
+flaa-0209 [Flaggdagar] Vilken kungs födelsedag firades när Nederländerna för första gången höll Koningsdag 2014? | 0) Drottning Wilhelmina / 1) Drottning Beatrix / 2) Vilhelm av Oranien / 3) Kung Willem-Alexander
+flaa-0210 [Nordiska högtidsdagar] Vilket datum firar Finland sin självständighetsdag? | 0) 17 maj / 1) 6 juni / 2) 6 december / 3) 5 juni
+flaa-0211 [Nordiska högtidsdagar] Vilket datum är Islands nationaldag? | 0) 5 juni / 1) 17 maj / 2) 1 december / 3) 17 juni
+flaa-0212 [Nordiska högtidsdagar] Vilket datum firas samernas nationaldag? | 0) 13 januari / 1) 6 februari / 2) 6 juni / 3) 21 juni
+flaa-0213 [Nordiska högtidsdagar] Vilken helgonkung firas på Färöarnas nationaldag Ólavsøka? | 0) Magnus den gode / 1) Olav den helige / 2) Erik den helige / 3) Knut den helige
+flaa-0214 [Nordiska högtidsdagar] Vad firar danskarna på grundlovsdagen den 5 juni? | 0) Dannebrogs nedfall från himlen / 1) Kung Kristian IV:s födelse / 2) Landets första grundlag från 1849 / 3) Befrielsen 1945
+flaa-0215 [Nationalsånger] Efter vilken stads frivilliga soldater har Frankrikes nationalsång fått sitt namn? | 0) Strasbourg / 1) Marseille / 2) Bordeaux / 3) Lyon
+flaa-0216 [Hymner] Vem skrev texten till USA:s nationalsång The Star-Spangled Banner? | 0) Thomas Jefferson / 1) Benjamin Franklin / 2) Walt Whitman / 3) Francis Scott Key
+flaa-0217 [Nationalsånger] Vilket europeiskt lands nationalsång, Marcha Real, saknar sångtext? | 0) Spanien / 1) Frankrike / 2) Portugal / 3) Italien
+flaa-0218 [Hymner] Vilket lands nationalsång, Wilhelmus, räknas som världens äldsta? | 0) Nederländerna / 1) Danmark / 2) Spanien / 3) Storbritannien
+flaa-0219 [Nationalsånger] Vilket lands nationalsång har samma melodi som den brittiska God Save the King? | 0) Österrike / 1) Luxemburg / 2) Belgien / 3) Liechtenstein
+flaa-0220 [Hymner] Vilken nationalsång har samma melodi som Sovjetunionens gamla hymn? | 0) Rysslands / 1) Ukrainas / 2) Belarus / 3) Kazakstans
+flaa-0221 [Nationalsånger] Vilket lands nationalsång har musik av Fredrik Pacius, liksom Finlands Vårt land? | 0) Island / 1) Estland / 2) Lettland / 3) Norge
+flaa-0222 [Hymner] Vilken polsk nationalsång börjar med orden ”Än är Polen ej förlorat”? | 0) Warszawianka / 1) Rota / 2) Bogurodzica / 3) Mazurek Dąbrowskiego
+flaa-0223 [Nationalsånger] Vilken poet gav namn åt Italiens nationalsång, ofta kallad ”l'Inno di Mameli”? | 0) Alessandro Manzoni / 1) Giuseppe Garibaldi / 2) Goffredo Mameli / 3) Giuseppe Verdi
+flaa-0224 [Nationalsymboler] Vad heter kvinnofiguren som symboliserar den franska republiken? | 0) Britannia / 1) Marianne / 2) Germania / 3) Helvetia
+flaa-0225 [Nationalsymboler] Vilken figur, klädd i stjärnbanerets färger, personifierar USA:s statsmakt? | 0) Onkel Sam / 1) Yankee Doodle / 2) Johnny Appleseed / 3) John Bull
+flaa-0226 [Nationalsymboler] Vilken figur är en manlig nationspersonifikation för England och Storbritannien? | 0) Ola Nordmann / 1) Robin Hood / 2) Onkel Sam / 3) John Bull
+flaa-0227 [Nationalsymboler] Vad heter den kvinnliga nationspersonifikationen av Schweiz? | 0) Britannia / 1) Marianne / 2) Helvetia / 3) Germania
+flaa-0228 [Svenska symboler] Vad heter Sveriges kvinnliga nationspersonifikation, ofta avbildad med lejon? | 0) Fru Justitia / 1) Moder Svea / 2) Mor Danmark / 3) Sankta Birgitta
+flaa-0229 [Djur som symboler] Vilket djur har sedan tidigt 1800-tal varit en nationalsymbol för Frankrike? | 0) Tjuren / 1) Tuppen / 2) Lejonet / 3) Björnen
+flaa-0230 [Djur som symboler] Vilken fågel röstades 2015 fram som Storbritanniens nationalfågel? | 0) Rödhake / 1) Knölsvan / 2) Tornuggla / 3) Koltrast
+flaa-0231 [Vapen och sköldar] Vilket musikinstrument finns i Irlands riksvapen? | 0) Flöjt / 1) Fiol / 2) Harpa / 3) Säckpipa
+flaa-0232 [Nationalsymboler] Vad kallas treklövern när den används som symbol för irländarna? | 0) Tudorros / 1) Fleur-de-lis / 2) Tistel / 3) Shamrock
+flaa-0233 [Nationalsymboler] Vilken grönsak är en heraldisk symbol för Wales? | 0) Kål / 1) Rova / 2) Purjolök / 3) Potatis
+flaa-0234 [Djur som symboler] Vilket djur är Kanadas nationaldjur och finns på landets femcentsmynt? | 0) Bäver / 1) Älg / 2) Grizzlybjörn / 3) Kanadagås
+flaa-0235 [Vapen och sköldar] Vad håller lejonet i Norges riksvapen mellan framtassarna? | 0) Spira / 1) Yxa / 2) Svärd / 3) Hammare
+flaa-0236 [Svenska symboler] Vilket motiv representerar Sverige i det svenska riksvapnet? | 0) Tre lejon / 1) Ett lejon / 2) Tre kronor / 3) En vase
+flaa-0237 [Motton] Vilket lands motto är ”Frihet, jämlikhet, broderskap”? | 0) Belgien / 1) Italien / 2) Frankrike / 3) USA
+flaa-0238 [Motton] Vilket lands officiella valspråk är Plus ultra? | 0) Italien / 1) Mexiko / 2) Portugal / 3) Spanien
+flaa-0239 [Motton] Vilket är Europeiska unionens motto? | 0) Förenade i mångfalden / 1) Ett folk, många språk / 2) Fred genom handel / 3) Enighet ger styrka
+flaa-0240 [Motton] Vilket motto antog den amerikanska kongressen som USA:s nationella motto 1956? | 0) In God We Trust / 1) E pluribus unum / 2) Don't Tread on Me / 3) Liberty and Justice for All
+flaa-0241 [Motton] Vad betyder Kanadas latinska motto A Mari Usque Ad Mare? | 0) Från hav till hav / 1) Starka och fria / 2) Enade i frihet / 3) Norr om allt
+flaa-0242 [Landskoder] Vad står bokstäverna CH för i Schweiz landskod? | 0) Civitas Helvetiorum / 1) Corona Helvetica / 2) Cantones Helvetiae / 3) Confoederatio Helvetica
+flaa-0243 [Koder och prefix] Vilket land har nationalitetsmärket CDN på bilar? | 0) Colombia / 1) Kuba / 2) Chile / 3) Kanada
+flaa-0244 [Landskoder] Vilket land har ES som nationalitetsbeteckning för motorfordon? | 0) El Salvador / 1) Ecuador / 2) Spanien / 3) Estland
+flaa-0245 [Koder och prefix] Vilket av dessa länder delar landsnummer 1 med USA? | 0) Mexiko / 1) Storbritannien / 2) Kanada / 3) Kuba
+flaa-0246 [Landskoder] Vilket av dessa länder har landsnummer 7? | 0) Ryssland / 1) Tyskland / 2) Kina / 3) Indien
+flaa-0247 [Svenska koder] Vilket landsnummer har Sverige? | 0) 45 / 1) 358 / 2) 47 / 3) 46
+flaa-0248 [Koder och prefix] Vilken nationell toppdomän används för Storbritannien? | 0) .br / 1) .en / 2) .uk / 3) .gb
+flaa-0249 [Landskoder] Vilket självstyrande område har den nationella toppdomänen .ax? | 0) Azerbajdzjan / 1) Australien / 2) Åland / 3) Anguilla
+flaa-0250 [Koder och prefix] Vilket land har toppdomänen .ee? | 0) Ecuador / 1) Etiopien / 2) Estland / 3) Egypten
+flaa-0251 [Huvudstadsjakt] Vad heter Portugals huvudstad? | 0) Coimbra / 1) Lissabon / 2) Faro / 3) Porto
+flaa-0252 [Östeuropa] Vad heter Rysslands huvudstad? | 0) Kazan / 1) Novosibirsk / 2) Sankt Petersburg / 3) Moskva
+flaa-0253 [Europas huvudstäder] Vad heter Österrikes huvudstad? | 0) Wien / 1) Graz / 2) Linz / 3) Salzburg
+flaa-0254 [Europas färger] Vilket land har en kvadratisk röd flagga med ett vitt, likarmat kors? | 0) Österrike / 1) Georgien / 2) Danmark / 3) Schweiz
+flaa-0255 [Flaggor i Europa] Vilket land har en trikolor i grönt, vitt och orange? | 0) Irland / 1) Bulgarien / 2) Italien / 3) Ungern
+flaa-0256 [Union Jack] Vilket lands flagga kallas ofta Union Jack? | 0) Kanada / 1) Irland / 2) Australien / 3) Storbritannien
+flaa-0257 [Maktens säte] Vad heter Spaniens huvudstad? | 0) Sevilla / 1) Valencia / 2) Barcelona / 3) Madrid
+flaa-0258 [Europas huvudstäder] Vad heter Greklands huvudstad? | 0) Aten / 1) Patras / 2) Thessaloniki / 3) Heraklion
+flaa-0259 [I EU] Vad heter Belgiens huvudstad? | 0) Brygge / 1) Bryssel / 2) Gent / 3) Antwerpen

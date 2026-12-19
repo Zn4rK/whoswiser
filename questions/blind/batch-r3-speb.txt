@@ -1,0 +1,258 @@
+speb-0001 [Konsolhistoria] Vilken var den första spelkonsolen för hemmabruk, släppt 1972? | 0) Fairchild Channel F / 1) Magnavox Odyssey / 2) Atari 2600 / 3) Intellivision
+speb-0002 [Spelpionjärer] Vilken uppfinnare brukar kallas tv-spelens fader och belönades 2006 för att ha uppfunnit hemkonsolen? | 0) Nolan Bushnell / 1) Ralph Baer / 2) Gunpei Yokoi / 3) William Higinbotham
+speb-0003 [Retrokonsoler] Vilket år släpptes spelkonsolen Atari 2600? | 0) 1977 / 1) 1972 / 2) 1983 / 3) 1980
+speb-0004 [Spelmaskiner] Under vilket namn såldes Atari 2600 innan den bytte namn 1982? | 0) Atari XE / 1) Atari VCS / 2) Atari ST / 3) Atari Lynx
+speb-0005 [Konsolhistoria] Under vilket namn såldes Sega Mega Drive i Nordamerika? | 0) Sega Nomad / 1) Sega Genesis / 2) Sega Saturn / 3) Sega Pico
+speb-0006 [Retrokonsoler] Vilken Sega-konsol slutade tillverkas redan 2001, knappt ett och ett halvt år efter Europalanseringen? | 0) Dreamcast / 1) Saturn / 2) Mega Drive / 3) Game Gear
+speb-0007 [Spelmaskiner] Vilken Nintendo-konsol från 2001 använde små optiska skivor i ett eget format? | 0) Wii U / 1) Wii / 2) Nintendo 64 / 3) Gamecube
+speb-0008 [Nintendo] Vilket spel ingick i paketet när Wii såldes i stora delar av Europa? | 0) Wii Sports / 1) Mario Kart Wii / 2) Wii Fit / 3) Wii Play
+speb-0009 [Nintendo-konsoler] Under vilket projektnamn var Nintendo Switch känd innan den släpptes? | 0) NX / 1) Revolution / 2) Dolphin / 3) Project Reality
+speb-0010 [Nintendo] Vad heter de avtagbara handkontrollerna till Nintendo Switch? | 0) Nunchuk / 1) Joy-Con / 2) Wiimote / 3) DualShock
+speb-0011 [Nintendo-konsoler] Vilket år släpptes Nintendo Switch? | 0) 2015 / 1) 2018 / 2) 2016 / 3) 2017
+speb-0012 [Bärbart] Vad var speciellt med den övre skärmen på Nintendo 3DS? | 0) Den var pekkänslig / 1) Den visade 3D utan glasögon / 2) Den var svartvit / 3) Den gick att ta loss
+speb-0013 [Nintendo] Vilken Nintendo-konsol från 1995 visade sin grafik i nyanser av rött? | 0) Nintendo 64 / 1) Pokémon Mini / 2) Virtual Boy / 3) Game Boy Pocket
+speb-0014 [Sony] Vilket skivformat använde Playstation 2 för sina spel? | 0) Blu-ray / 1) UMD / 2) Dvd / 3) Cd
+speb-0015 [Playstation] Vilken sorts skivspelare var inbyggd i Playstation 3? | 0) HD DVD / 1) Laserdisc / 2) Blu-ray / 3) Dvd
+speb-0016 [Microsoft] Till vilken konsol lanserade Microsoft rörelsekameran Kinect 2010? | 0) Wii / 1) Xbox Series X / 2) Playstation 3 / 3) Xbox 360
+speb-0017 [Sega] Vilken Sega-konsol släpptes i Japan 1994 som svar på Sonys Playstation? | 0) Sega Master System / 1) Sega Dreamcast / 2) Sega Mega Drive / 3) Sega Saturn
+speb-0018 [I fickformat] Vem designade Nintendos första Game Boy? | 0) Shigeru Miyamoto / 1) Ken Kutaragi / 2) Gunpei Yokoi / 3) Satoru Iwata
+speb-0019 [Bärbart] Vad står DS för i namnet Nintendo DS? | 0) Direct Stylus / 1) Digital System / 2) Double Speed / 3) Dual Screen
+speb-0020 [Nintendo-konsoler] Vad var NES Zapper, som användes i spel som Duck Hunt? | 0) En ratt / 1) En spelrobot / 2) En dansmatta / 3) En ljuspistol
+speb-0021 [Nintendo] Vilket spel följde med Super Nintendo när konsolen släpptes i Europa 1992? | 0) Super Mario Kart / 1) Street Fighter II / 2) Super Mario World / 3) Donkey Kong Country
+speb-0022 [I fickformat] Vilket år kom Game Boy Color, den första Game Boy med färgskärm? | 0) 1998 / 1) 1994 / 2) 1996 / 3) 2001
+speb-0023 [Nintendo-konsoler] Vilken Nintendo-konsol från 2012 styrdes med en GamePad med inbyggd skärm? | 0) Nintendo 3DS / 1) Wii / 2) Wii U / 3) Nintendo Switch
+speb-0024 [Bärbart] Vilken bärbar spelkonsol från 1989 var den första med färgskärm? | 0) Nintendo Game & Watch / 1) Atari Lynx / 2) Game Boy / 3) Sega Game Gear
+speb-0025 [Konsolhistoria] Vilken konsol marknadsfördes 1993 som världens första 64-bitars spelkonsol? | 0) Atari Jaguar / 1) 3DO / 2) Nintendo 64 / 3) Sega Saturn
+speb-0026 [Nordiskt spelande] Vilket företag lanserade N-Gage, en kombinerad mobiltelefon och spelkonsol, 2003? | 0) Samsung / 1) Sony Ericsson / 2) Motorola / 3) Nokia
+speb-0027 [Sony] Vilket lagringsmedium använde den första Playstation för sina spel? | 0) Cd-skivor / 1) Dvd-skivor / 2) Disketter / 3) Kassetter
+speb-0028 [Playstation] Vem var den drivande kraften bakom utvecklingen av Sonys Playstation? | 0) Akio Morita / 1) Ken Kutaragi / 2) Satoru Iwata / 3) Hideo Kojima
+speb-0029 [Hemdatorer] Vem låg bakom hemdatorn ZX Spectrum och blev adlad för den? | 0) Steve Wozniak / 1) Jack Tramiel / 2) Chuck Peddle / 3) Clive Sinclair
+speb-0030 [Retrokonsoler] Vilken spelkonsol från 1982 hade en inbyggd skärm med vektorgrafik? | 0) Colecovision / 1) Intellivision / 2) Vectrex / 3) Atari 5200
+speb-0031 [Nintendo] Vad inspirerade Gunpei Yokoi att skapa Game & Watch? | 0) En flipperspelare på ett kafé / 1) En affärsman som lekte med en miniräknare / 2) En kollega som löste korsord / 3) Ett barn som tittade på sitt armbandsur
+speb-0032 [Arkadhallen] Vem skapade arkadspelet Pac-Man 1980? | 0) Toru Iwatani / 1) Masaya Nakamura / 2) Shigeru Miyamoto / 3) Tomohiro Nishikado
+speb-0033 [Myntslukare] Vilket av dessa namn bär ett av spökena i Pac-Man? | 0) Casper / 1) Clyde / 2) Boo / 3) Spooky
+speb-0034 [Arkadklassiker] Vem programmerade arkadspelet Space Invaders 1978? | 0) Toru Iwatani / 1) Yu Suzuki / 2) Tomohiro Nishikado / 3) Gunpei Yokoi
+speb-0035 [Arkadhallen] Vilken ingenjör skapade Pong 1972 som ett internt övningsprojekt på Atari? | 0) Steve Jobs / 1) Ted Dabney / 2) Steve Wozniak / 3) Allan Alcorn
+speb-0036 [Myntslukare] Vilket var det första kommersiella arkadspelet, tillverkat 1971? | 0) Computer Space / 1) Pong / 2) Tennis for Two / 3) Spacewar!
+speb-0037 [Spelpionjärer] Vilket företag grundade Nolan Bushnell året efter att han designat Computer Space? | 0) Activision / 1) Atari / 2) Sega / 3) Commodore
+speb-0038 [Tidiga datorspel] Vilken apparat visade bilden i det tidiga datorspelet Tennis for Two från 1958? | 0) Ett oscilloskop / 1) En tv-apparat / 2) En radarskärm / 3) En teleprinter
+speb-0039 [Arkadklassiker] Vilket företag utvecklade arkadspelet Frogger från 1981? | 0) Taito / 1) Capcom / 2) Konami / 3) Namco
+speb-0040 [Arkadhallen] Vilket företag gav ut arkadspelet Asteroids 1979? | 0) Taito / 1) Williams / 2) Atari / 3) Namco
+speb-0041 [Myntslukare] Vilken animatör tecknade grafiken i arkadspelet Dragon's Lair från 1983? | 0) Chuck Jones / 1) Hayao Miyazaki / 2) Don Bluth / 3) Ralph Bakshi
+speb-0042 [Marios värld] Under vilket namn gjorde Mario debut i Donkey Kong 1981? | 0) Plumberman / 1) Hammerman / 2) Mr. Video / 3) Jumpman
+speb-0043 [Svampriket] Vilket yrke hade Mario i sitt debutspel Donkey Kong? | 0) Snickare / 1) Rörmokare / 2) Brandman / 3) Murare
+speb-0044 [Super Mario] Efter vem fick Nintendos Mario sitt namn? | 0) En amerikansk boxare / 1) Miyamotos svärfar / 2) Nintendos hyresvärd / 3) En italiensk kock
+speb-0045 [Marios värld] Vilken färg har Luigis tröja och keps? | 0) Blå / 1) Grön / 2) Gul / 3) Röd
+speb-0046 [Svampriket] I vilket rike är Prinsessan Peach kronprinsessa? | 0) Svampriket / 1) Hyrule / 2) Drömlandet / 3) Sarasaland
+speb-0047 [Super Mario] Vilken sorts djur är Koopas, Bowsers folk i Super Mario Bros.? | 0) Drakar / 1) Sköldpaddor / 2) Ödlor / 3) Krokodiler
+speb-0048 [Marios värld] I vilket spel från 1990 gjorde Yoshi sin debut? | 0) Super Mario Bros. 3 / 1) Super Mario World / 2) Super Mario Kart / 3) Super Mario Land
+speb-0049 [Svampriket] I vilket Game Boy-spel dök Wario upp för första gången 1992? | 0) Dr. Mario / 1) Super Mario Land 2 / 2) Super Mario Kart / 3) Wario Land
+speb-0050 [Zelda] I vilket land utspelar sig det första The Legend of Zelda från 1986? | 0) Termina / 1) Hyrule / 2) Drömlandet / 3) Svampriket
+speb-0051 [Zelda] Vem är skurken som Link ska besegra i det första The Legend of Zelda? | 0) Bowser / 1) Dr. Wily / 2) Ridley / 3) Ganon
+speb-0052 [Zelda] Vad letar Link efter åtta delar av i det första The Legend of Zelda? | 0) Kaossmaragderna / 1) Mästarsvärdet / 2) Triforce / 3) Tidens ocarina
+speb-0053 [Zelda] Vilket Zelda-spel från 1998 var det första i serien med 3D-grafik? | 0) A Link to the Past / 1) Twilight Princess / 2) Ocarina of Time / 3) Majora's Mask
+speb-0054 [Prisade spel] Vilket år vann The Legend of Zelda: Breath of the Wild Game of the Year på The Game Awards? | 0) 2017 / 1) 2019 / 2) 2016 / 3) 2018
+speb-0055 [Prisade spel] Vilket spel vann Game of the Year på The Game Awards 2021? | 0) It Takes Two / 1) Resident Evil Village / 2) Metroid Dread / 3) Deathloop
+speb-0056 [Svenska spelskapare] Vilken svensk filmregissör grundade spelstudion Hazelight 2014? | 0) Tomas Alfredson / 1) Lukas Moodysson / 2) Ruben Östlund / 3) Josef Fares
+speb-0057 [Sonic] Vilken färg har Sonics skor? | 0) Gula / 1) Vita / 2) Röda / 3) Blå
+speb-0058 [Sonic] Vilken sorts djur är Sonics vän Tails? | 0) En vessla / 1) En hare / 2) En ekorre / 3) En räv
+speb-0059 [Sonic] Vilken sorts djur är Knuckles i Sonic-spelen? | 0) Ett myrpiggsvin / 1) Ett bältdjur / 2) Ett näbbdjur / 3) En igelkott
+speb-0060 [Sonic] Vilket annat namn har Sonics ärkefiende Dr. Eggman? | 0) Nefarious / 1) Robotnik / 2) Mephisto / 3) Wily
+speb-0061 [Sonic] Vad samlar Sonic på för att klara sig när han nuddar en fiende? | 0) Mynt / 1) Bananer / 2) Ringar / 3) Stjärnor
+speb-0062 [Sega] Vilka två ord har gett Sega dess namn? | 0) Sega Enterprises / 1) Sports Games / 2) Service Games / 3) Super Electronics Games
+speb-0063 [Sega] I vilken stad grundades Sega år 1940? | 0) Tokyo / 1) Los Angeles / 2) Osaka / 3) Honolulu
+speb-0064 [Pokémon] Hur många olika pokémon finns i de första spelen Pokémon Röd och Blå? | 0) 251 / 1) 151 / 2) 386 / 3) 120
+speb-0065 [Pokémonvärlden] I vilken region utspelar sig Pokémon Röd och Blå? | 0) Kanto / 1) Sinnoh / 2) Hoenn / 3) Johto
+speb-0066 [Pokémon] Vilket företag utvecklade mobilspelet Pokémon Go från 2016? | 0) Zynga / 1) Niantic / 2) Game Freak / 3) Supercell
+speb-0067 [Pokémonvärlden] Vilket nummer har Bulbasaur i den nationella Pokédexen? | 0) Nummer 151 / 1) Nummer 100 / 2) Nummer 1 / 3) Nummer 25
+speb-0068 [Pokémon] Vilka färger bar namnen på de första japanska Pokémon-spelen 1996? | 0) Guld och Silver / 1) Röd och Blå / 2) Röd och Grön / 3) Svart och Vit
+speb-0069 [Nintendos figurer] Vem skapade Nintendos rosa figur Kirby? | 0) Shigeru Miyamoto / 1) Satoru Iwata / 2) Koji Kondo / 3) Masahiro Sakurai
+speb-0070 [Spelhjältar] Vilken färg har Nintendos runda figur Kirby? | 0) Rosa / 1) Blå / 2) Gul / 3) Grön
+speb-0071 [Nintendos figurer] På vilken planet utspelar sig det första Metroid-spelet? | 0) SR388 / 1) Tallon IV / 2) Zebes / 3) Corneria
+speb-0072 [Spelhjältar] Vad visade sig hjälten Samus Aran i Metroid från 1986 vara? | 0) En utomjording / 1) En robot / 2) Ett barn / 3) En kvinna
+speb-0073 [Nintendos figurer] Vilken studio utvecklade Donkey Kong Country till Super Nintendo 1994? | 0) Retro Studios / 1) HAL Laboratory / 2) Rare / 3) Intelligent Systems
+speb-0074 [Racing] Vilket år släpptes det första Mario Kart-spelet, Super Mario Kart? | 0) 1996 / 1) 1994 / 2) 1992 / 3) 1990
+speb-0075 [Spelhjältar] Vad kan figurerna Inklings i Splatoon förvandla sig till? | 0) En manet / 1) En fisk / 2) En bläckfisk / 3) En groda
+speb-0076 [Nintendos figurer] Vad heter kaptenen som kraschlandar på en okänd planet i Pikmin? | 0) Olimar / 1) Pepper / 2) Toad / 3) Falcon
+speb-0077 [Nintendos historia] Vem grundade Nintendo år 1889? | 0) Fusajiro Yamauchi / 1) Hiroshi Yamauchi / 2) Sekiryo Yamauchi / 3) Gunpei Yokoi
+speb-0078 [Nintendos historia] Vem var Nintendos vd från 2002 till sin död 2015? | 0) Shigeru Miyamoto / 1) Reggie Fils-Aimé / 2) Hiroshi Yamauchi / 3) Satoru Iwata
+speb-0079 [Spelskapare] Vilken utbildning hade Shigeru Miyamoto när han kom till Nintendo 1977? | 0) Elektroteknik / 1) Datavetenskap / 2) Arkitektur / 3) Industridesign
+speb-0080 [Spelskapare] Vilken spelserie inspirerades av Shigeru Miyamotos utflykter i grottor utanför Kyoto? | 0) Donkey Kong / 1) Pikmin / 2) The Legend of Zelda / 3) Super Mario
+speb-0081 [Spelmusik] Vem komponerade originalmusiken till Super Mario Bros.? | 0) Nobuo Uematsu / 1) Koji Kondo / 2) Koichi Sugiyama / 3) Yuzo Koshiro
+speb-0082 [Spelskapare] Vilken del av handkontrollen utvecklade Gunpei Yokoi på Nintendo? | 0) Styrkorset / 1) Pekskärmen / 2) Vibrationsfunktionen / 3) Analogspaken
+speb-0083 [Skjutspel] Kring vilken planet kretsar månarna där Doom från 1993 utspelar sig? | 0) Venus / 1) Mars / 2) Saturnus / 3) Jupiter
+speb-0084 [Skjutspel] Vilket id Software-spel från 1992 blev genombrottet för förstapersonsskjutare? | 0) Quake / 1) Wolfenstein 3D / 2) Commander Keen / 3) Doom
+speb-0085 [Skjutspel] Vilket id Software-spel från 1996 använde äkta 3D-modeller i stället för platta sprites? | 0) Wolfenstein 3D / 1) Heretic / 2) Doom II / 3) Quake
+speb-0086 [Valve] Vad heter den tystlåtne fysikern man spelar som i Half-Life? | 0) Adam Jensen / 1) Isaac Clarke / 2) B.J. Blazkowicz / 3) Gordon Freeman
+speb-0087 [Half-Life och Portal] Vilket vapen är mest förknippat med Gordon Freeman i Half-Life? | 0) Motorsågen / 1) Slägghammaren / 2) Kofoten / 3) Yxan
+speb-0088 [Valve] I vilken amerikansk delstats öken ligger forskningsanläggningen Black Mesa i Half-Life? | 0) New Mexico / 1) Utah / 2) Arizona / 3) Nevada
+speb-0089 [Half-Life och Portal] Vilket var Valves första spel, släppt 1998? | 0) Half-Life / 1) Portal / 2) Team Fortress / 3) Counter-Strike
+speb-0090 [Valve] Från vilket företag kom Valves grundare Gabe Newell och Mike Harrington? | 0) IBM / 1) Sierra On-Line / 2) Microsoft / 3) Apple
+speb-0091 [Half-Life och Portal] Vilket år lanserade Valve spelplattformen Steam? | 0) 2006 / 1) 1998 / 2) 2009 / 3) 2003
+speb-0092 [Pusselspel] Vilken figur sjunger sången Still Alive i slutet av Portal? | 0) Cortana / 1) Chell / 2) GLaDOS / 3) Wheatley
+speb-0093 [Skjutspel] Vilket spel var Counter-Strike från början en modifikation av? | 0) Quake / 1) Half-Life / 2) Unreal Tournament / 3) Doom
+speb-0094 [Blizzard] Vilka två sidor står mot varandra i World of Warcraft? | 0) The Empire och The Rebels / 1) The Alliance och The Horde / 2) The Light och The Shadow / 3) The Covenant och The UNSC
+speb-0095 [Blizzard] Vilket år släpptes onlinerollspelet World of Warcraft i USA? | 0) 2002 / 1) 2004 / 2) 2007 / 3) 2001
+speb-0096 [Blizzard] Vilket folk kan man spela som i Starcraft, förutom Terran och Protoss? | 0) Zerg / 1) Chimera / 2) Orcher / 3) Covenant
+speb-0097 [Rollspel] Vad heter draken som enligt en profetia ska förstöra världen i Skyrim? | 0) Smaug / 1) Alduin / 2) Ridley / 3) Deathwing
+speb-0098 [Rollspel] I vilken fiktiv värld ligger provinsen Skyrim? | 0) Azeroth / 1) Tamriel / 2) Midgård / 3) Thedas
+speb-0099 [Grand Theft Auto] Vilken verklig stad är Liberty City i GTA III baserad på? | 0) Chicago / 1) New York / 2) Philadelphia / 3) Boston
+speb-0100 [Grand Theft Auto] Vilken verklig stad är Vice City i GTA baserad på? | 0) New Orleans / 1) Havanna / 2) Miami / 3) Tampa
+speb-0101 [Grand Theft Auto] Vilken verklig stad är San Fierro i GTA: San Andreas baserad på? | 0) Sacramento / 1) San Francisco / 2) Seattle / 3) San Diego
+speb-0102 [Grand Theft Auto] Hur mycket drog GTA V in under sina tre första dagar 2013? | 0) 5 miljarder dollar / 1) 300 miljoner dollar / 2) 100 miljoner dollar / 3) 1 miljard dollar
+speb-0103 [Spelstudior] Vilka bröder var med och grundade Rockstar Games 1998? | 0) Sam och Dan Houser / 1) Philip och Andrew Oliver / 2) David och Richard Darling / 3) Tim och Chris Stamper
+speb-0104 [Vilda västern] Vad heter huvudpersonen i Red Dead Redemption från 2010? | 0) Cole Phelps / 1) Niko Bellic / 2) John Marston / 3) Arthur Morgan
+speb-0105 [Plattformsspel] Vilken sorts djur är Crash Bandicoot? | 0) En räv / 1) Ett pungdjur / 2) En tvättbjörn / 3) En hund
+speb-0106 [Plattformsspel] Vad heter skurken som Crash Bandicoot ska stoppa i det första spelet? | 0) Doctor Wily / 1) Doctor Neo Cortex / 2) Doctor Robotnik / 3) Doctor Nefarious
+speb-0107 [Spelbolag] Vilken studio utvecklade det första Crash Bandicoot 1996? | 0) Insomniac Games / 1) Santa Monica Studio / 2) Sucker Punch / 3) Naughty Dog
+speb-0108 [Äventyrsspel] Vad heter de två huvudpersonerna i The Last of Us från 2013? | 0) Joel och Ellie / 1) Lee och Clementine / 2) Nathan och Elena / 3) Kratos och Atreus
+speb-0109 [Myter i spel] Vilken mytologi bygger det första God of War från 2005 på? | 0) Grekisk / 1) Nordisk / 2) Romersk / 3) Egyptisk
+speb-0110 [Myter i spel] Vilken gud har Kratos fått i uppdrag att döda i det första God of War? | 0) Hades / 1) Poseidon / 2) Ares / 3) Zeus
+speb-0111 [Spelstudior] I vilket land har spelföretaget Ubisoft sitt huvudkontor? | 0) Kanada / 1) Schweiz / 2) Belgien / 3) Frankrike
+speb-0112 [Historiska spel] Under vilket korståg utspelar sig det första Assassin's Creed? | 0) Det andra / 1) Det fjärde / 2) Det tredje / 3) Det första
+speb-0113 [Historiska spel] Vad heter maskinen som låter Desmond Miles återuppleva sina förfäders minnen i Assassin's Creed? | 0) Matrix / 1) Tardis / 2) Animus / 3) Abstergo
+speb-0114 [Spelbolag] Vem grundade Electronic Arts 1982? | 0) Bobby Kotick / 1) Trip Hawkins / 2) Gabe Newell / 3) Nolan Bushnell
+speb-0115 [Spelstudior] Från vilket företag kom fyra av Activisions fem grundare 1979? | 0) Nintendo / 1) Atari / 2) Apple / 3) Mattel
+speb-0116 [Spelbolag] Vem grundade Epic Games 1991? | 0) John Carmack / 1) Gabe Newell / 2) Tim Sweeney / 3) Cliff Bleszinski
+speb-0117 [Spelmotorer] Vad heter Epic Games spelmotor, som andra utvecklare kan licensiera? | 0) Frostbite / 1) Unreal Engine / 2) Source / 3) Unity
+speb-0118 [Battle royale] Hur många spelare kan som mest mötas i en match i Fortnite Battle Royale? | 0) 100 / 1) 200 / 2) 64 / 3) 50
+speb-0119 [Xbox] Vilket spel från 2001 var en av lanseringstitlarna till den första Xbox? | 0) Gears of War / 1) Forza Motorsport / 2) Fable / 3) Halo: Combat Evolved
+speb-0120 [Tomb Raider] Vad var Lara Croft från början tänkt att heta? | 0) Lana Cross / 1) Lara Cortez / 2) Laura Cruz / 3) Laura Crane
+speb-0121 [Tomb Raider] Vilket yrke har Tomb Raiders Lara Croft? | 0) Journalist / 1) Polis / 2) Arkeolog / 3) Pilot
+speb-0122 [Tomb Raider] Vilken studio utvecklade det första Tomb Raider 1996? | 0) Rare / 1) Bullfrog / 2) Core Design / 3) Psygnosis
+speb-0123 [Krigsspel] Under vilket krig utspelar sig det första Call of Duty? | 0) Andra världskriget / 1) Första världskriget / 2) Vietnamkriget / 3) Koreakriget
+speb-0124 [Krigsspel] Vilken studio utvecklade det första Call of Duty? | 0) DICE / 1) Infinity Ward / 2) Sledgehammer Games / 3) Treyarch
+speb-0125 [Spelstudior] Vilken spelserie var polska CD Projekts debut som spelutvecklare? | 0) Cyberpunk / 1) The Witcher / 2) This War of Mine / 3) Dying Light
+speb-0126 [Final Fantasy] Varför fick spelet Final Fantasy från 1987 sitt namn? | 0) Skaparen trodde att det blev hans sista spel / 1) Det döptes efter en roman / 2) Det var det sista spelet till Famicom / 3) Det avslutade en trilogi
+speb-0127 [Final Fantasy] Vem skapade det första Final Fantasy? | 0) Tetsuya Nomura / 1) Hideo Kojima / 2) Yuji Horii / 3) Hironobu Sakaguchi
+speb-0128 [Spelmusik] Vilken kompositör skrev musiken till Final Fantasy-spelen från starten 1987? | 0) Yoko Shimomura / 1) Koji Kondo / 2) Koichi Sugiyama / 3) Nobuo Uematsu
+speb-0129 [Rollspel] Vilken mangatecknare, känd för Dragon Ball, designade figurerna i Dragon Quest? | 0) Osamu Tezuka / 1) Akira Toriyama / 2) Eiichiro Oda / 3) Rumiko Takahashi
+speb-0130 [Spelskapare] Vilken japansk spelutvecklare skapade Metal Gear Solid? | 0) Shinji Mikami / 1) Hironobu Sakaguchi / 2) Hidetaka Miyazaki / 3) Hideo Kojima
+speb-0131 [Smygspel] Vad heter huvudpersonen i Metal Gear Solid från 1998? | 0) Revolver Ocelot / 1) Liquid Snake / 2) Raiden / 3) Solid Snake
+speb-0132 [Skräckspel] Under vilket namn är Resident Evil känt i Japan? | 0) Outbreak / 1) Biohazard / 2) Zombie Crisis / 3) Dead Rising
+speb-0133 [Genrer] Vilken spelgenre myntades av spelserien Resident Evil? | 0) Roguelike / 1) Metroidvania / 2) Survival horror / 3) Battle royale
+speb-0134 [Skräckspel] Utanför vilken fiktiv stad utspelar sig det första Resident Evil? | 0) Gotham City / 1) Twin Peaks / 2) Raccoon City / 3) Silent Hill
+speb-0135 [Slagsmål] Vilket företag utvecklade fightingspelet Street Fighter II från 1991? | 0) SNK / 1) Capcom / 2) Sega / 3) Namco
+speb-0136 [Slagsmål] Vilket företag utvecklade arkadspelet Mortal Kombat från 1992? | 0) Capcom / 1) SNK / 2) Midway Games / 3) Acclaim
+speb-0137 [Slagsmål] Vilken Mortal Kombat-figur fryser sina motståndare till is? | 0) Liu Kang / 1) Scorpion / 2) Raiden / 3) Sub-Zero
+speb-0138 [Capcom] Vad heter den blå roboten Mega Man i Japan? | 0) Metal Man / 1) Rockman / 2) Astro Boy / 3) Robo Kid
+speb-0139 [Skräckspel] Vilken släkt kämpar mot greve Dracula i Castlevania-serien? | 0) Frankenstein / 1) Van Helsing / 2) Harker / 3) Belmont
+speb-0140 [Fusk och koder] Hur börjar den klassiska Konamikoden? | 0) Upp, upp, ner, ner / 1) Upp, ner, upp, ner / 2) Vänster, höger, vänster, höger / 3) B, A, B, A
+speb-0141 [Fusk och koder] I vilket spel användes Konamikoden för första gången, 1986? | 0) Metal Gear / 1) Contra / 2) Castlevania / 3) Gradius
+speb-0142 [Rollspel] Vilken fantasyförfattare bidrog med material till spelet Elden Ring från 2022? | 0) Brandon Sanderson / 1) Neil Gaiman / 2) George R.R. Martin / 3) Patrick Rothfuss
+speb-0143 [Genrer] Vilken spelserie har tillsammans med Castlevania gett namn åt genren metroidvania? | 0) Metro / 1) Metal Gear / 2) Mega Man / 3) Metroid
+speb-0144 [Genrer] Vad kännetecknar traditionellt spel i genren roguelike? | 0) Matcher med hundra spelare / 1) Spelande via ljuspistol / 2) Knapptryck i takt med musik / 3) Permanent död för spelarfiguren
+speb-0145 [Förkortningar] Vad står första M:et i spelförkortningen MMORPG för? | 0) Modern / 1) Massively / 2) Multiple / 3) Mega
+speb-0146 [Förkortningar] Vad står förkortningen NPC för i datorspel? | 0) Non-player character / 1) Network play client / 2) Next power controller / 3) New player campaign
+speb-0147 [Speltermer] Vad kallas dolda överraskningar i spel, som rummet med utvecklarens namn i Ataris Adventure 1979? | 0) Fuskkoder / 1) Påskägg / 2) Buggar / 3) Moddar
+speb-0148 [Genrer] Efter vad har spelgenren battle royale, med spel som Fortnite, fått sitt namn? | 0) En film / 1) En brottningsgala / 2) Ett brädspel / 3) En musikal
+speb-0149 [Tidiga datorspel] Vilket år patenterades Cathode-Ray Tube Amusement Device, det första kända elektroniska spelet? | 0) 1938 / 1) 1958 / 2) 1947 / 3) 1962
+speb-0150 [Tetris] Vad betyder prefixet tetra i namnet Tetris? | 0) Block / 1) Fall / 2) Fyra / 3) Spel
+speb-0151 [Tetris] För vilken dator skrevs den allra första versionen av Tetris? | 0) Elektronika 60 / 1) Commodore 64 / 2) IBM PC / 3) ZX Spectrum
+speb-0152 [Tetris] Vilket spel följde med Game Boy när den lanserades i Nordamerika 1989? | 0) Alleyway / 1) Dr. Mario / 2) Tetris / 3) Super Mario Land
+speb-0153 [Simulatorer] Vem skapade livssimulatorn The Sims, som släpptes 2000? | 0) Will Wright / 1) Peter Molyneux / 2) Richard Garriott / 3) Sid Meier
+speb-0154 [Simulatorer] Vilken roll har spelaren i Simcity från 1989? | 0) Borgmästare / 1) Kung / 2) Polischef / 3) Arkitekt
+speb-0155 [Strategispel] Vilken spelserie är Sid Meier mest känd för? | 0) Command & Conquer / 1) Civilization / 2) Age of Empires / 3) Simcity
+speb-0156 [Strategispel] I vilken tidsålder börjar spelaren sin civilisation i Age of Empires från 1997? | 0) Medeltiden / 1) Bronsåldern / 2) Järnåldern / 3) Stenåldern
+speb-0157 [Strategispel] Vad heter den giftiga utomjordiska substansen i Command & Conquer? | 0) Vespene / 1) Tiberium / 2) Unobtanium / 3) Kryptonit
+speb-0158 [Strategispel] Vilken studio skapade realtidsstrategispelet Command & Conquer? | 0) Westwood Studios / 1) Blizzard Entertainment / 2) Relic Entertainment / 3) Ensemble Studios
+speb-0159 [Äventyrsspel] Vad vill Guybrush Threepwood bli i The Secret of Monkey Island? | 0) Trollkarl / 1) Detektiv / 2) Pirat / 3) Riddare
+speb-0160 [Äventyrsspel] Vilket spelbolag gav ut peka-och-klicka-äventyret The Secret of Monkey Island 1990? | 0) Infocom / 1) Sierra On-Line / 2) Lucasfilm Games / 3) Cinemaware
+speb-0161 [Plattformsspel] Hur lång tid har spelaren på sig att rädda prinsessan i Prince of Persia från 1989? | 0) Tolv timmar / 1) Ett dygn / 2) En timme / 3) En halvtimme
+speb-0162 [Atari-eran] Vilket Atari-spel från 1982 har kallats historiens sämsta tv-spel? | 0) E.T. the Extra-Terrestrial / 1) Yars' Revenge / 2) Raiders of the Lost Ark / 3) Combat
+speb-0163 [Atari-eran] I vilken ort i New Mexico grävde Atari 1983 ner tusentals osålda spelkassetter? | 0) Roswell / 1) Alamogordo / 2) Santa Fe / 3) Albuquerque
+speb-0164 [Atari-eran] Vilket år drabbades Nordamerika av den stora tv-spelskraschen? | 0) 1979 / 1) 1991 / 2) 1983 / 3) 1987
+speb-0165 [Textäventyr] Vid vilket universitet skapades textäventyret Zork? | 0) Berkeley / 1) MIT / 2) Harvard / 3) Stanford
+speb-0166 [Minecraft] Vad heter den växtliknande varelse i Minecraft som spränger sig själv? | 0) Creeper / 1) Slime / 2) Enderman / 3) Ghast
+speb-0167 [Minecraft] Under vilket smeknamn är Minecrafts skapare Markus Persson känd? | 0) Herobrine / 1) Jeb / 2) Dinnerbone / 3) Notch
+speb-0168 [Minecraft] Vilket år släpptes version 1.0 av Minecraft? | 0) 2013 / 1) 2010 / 2) 2011 / 3) 2009
+speb-0169 [Svenska spelskapare] Hos vilket spelbolag arbetade Markus Persson innan han grundade Mojang? | 0) Paradox / 1) Starbreeze / 2) DICE / 3) King
+speb-0170 [Svenska spelstudior] I vilken stad grundades spelstudion DICE 1992? | 0) Umeå / 1) Skövde / 2) Växjö / 3) Malmö
+speb-0171 [Svenska spelstudior] Med vilka Amiga-spel slog svenska DICE igenom i början av 1990-talet? | 0) Fotbollsspel / 1) Racingspel / 2) Skjutspel / 3) Flipperspel
+speb-0172 [Svenska spelstudior] Vilken svensk spelförläggare är känd för strategispelen Europa Universalis och Hearts of Iron? | 0) Avalanche Studios / 1) Paradox Interactive / 2) Starbreeze / 3) Embracer
+speb-0173 [Svenska spelstudior] I vilken stad ligger Ubisofts svenska studio Massive Entertainment? | 0) Stockholm / 1) Göteborg / 2) Umeå / 3) Malmö
+speb-0174 [Svenska spelstudior] Vilket var svenska Avalanche Studios första spel, släppt 2006? | 0) Payday / 1) Battlefield 2 / 2) Just Cause / 3) Mad Max
+speb-0175 [Svenska spelstudior] Vilken förstapersonsskjutare är svenska Starbreeze mest känt för? | 0) Payday / 1) Battlefield / 2) Wolfenstein / 3) Just Cause
+speb-0176 [Överlevnad] I vilken miljö utspelar sig överlevnadsspelet Valheim från svenska Iron Gate? | 0) Vilda västern / 1) Vikingamiljö / 2) Rymden / 3) Antikens Rom
+speb-0177 [Udda spel] Vilket datum släpptes Goat Simulator på Steam 2014? | 0) 24 december / 1) 1 maj / 2) 31 oktober / 3) 1 april
+speb-0178 [Nordiskt spelande] I vilket land ligger Remedy Entertainment, studion bakom Max Payne och Alan Wake? | 0) Norge / 1) Sverige / 2) Danmark / 3) Finland
+speb-0179 [Skjutspel] I vilken stad utspelar sig Max Payne från 2001? | 0) Chicago / 1) New York / 2) Detroit / 3) Los Angeles
+speb-0180 [Nordiskt spelande] Från vilket land kommer IO Interactive, som gör Hitman-spelen? | 0) Finland / 1) Sverige / 2) Danmark / 3) Norge
+speb-0181 [Smygspel] Vad kallas yrkesmördaren i spelserien Hitman? | 0) Agent 99 / 1) Agent 13 / 2) Agent 47 / 3) Agent 007
+speb-0182 [Indiespel] Vad letar pojken efter i spelet Limbo från 2010? | 0) Sin hund / 1) Sin bror / 2) Sin mamma / 3) Sin syster
+speb-0183 [Nordiskt spelande] Från vilket land kommer CCP Games, utvecklaren av rymdspelet EVE Online? | 0) Finland / 1) Island / 2) Norge / 3) Estland
+speb-0184 [Mobilspel] Vilket finländskt spelbolag gjorde mobilspelet Clash of Clans 2012? | 0) Rovio / 1) Housemarque / 2) Remedy / 3) Supercell
+speb-0185 [Mobilspel] Vilka djur har stulit fåglarnas ägg i Angry Birds? | 0) Rävar / 1) Katter / 2) Grisar / 3) Ormar
+speb-0186 [Nordiskt spelande] Från vilket land kommer spelföretaget Funcom, känt för Anarchy Online och Age of Conan? | 0) Danmark / 1) Finland / 2) Island / 3) Norge
+speb-0187 [Mobilspel] Vilket klassiskt spel fanns med i mobiltelefonen Nokia 3310? | 0) Tetris / 1) Pac-Man / 2) Snake / 3) Space Invaders
+speb-0188 [E-sportens historia] Vad vann segraren i världens tidigaste kända spelturnering 1972? | 0) En Atari-konsol / 1) 1 000 dollar / 2) En prenumeration på Rolling Stone / 3) En Ferrari
+speb-0189 [E-sportens historia] Vad var förstapriset när Dennis Fong vann en Quake-turnering 1997? | 0) En Harley-Davidson / 1) En miljon dollar / 2) En Ferrari / 3) En Porsche
+speb-0190 [E-sportens historia] I vilket land myntades begreppet e-sport i slutet av 1990-talet? | 0) Japan / 1) Sverige / 2) Sydkorea / 3) USA
+speb-0191 [E-sport] Vilket spel avgörs i e-sportturneringen The International? | 0) Dota 2 / 1) League of Legends / 2) Starcraft II / 3) Counter-Strike
+speb-0192 [Svensk e-sport] I vilken ort grundades spelfestivalen Dreamhack 1994? | 0) Jönköping / 1) Skövde / 2) Malung / 3) Borlänge
+speb-0193 [Svensk e-sport] Vilket svenskt lag vann det första världsmästerskapet CPL Winter i Counter-Strike 2001? | 0) Fnatic / 1) SK Gaming / 2) Alliance / 3) Ninjas in Pyjamas
+speb-0194 [Svensk e-sport] Vilket svenskt lag vann The International i Dota 2 år 2013? | 0) Alliance / 1) Ninjas in Pyjamas / 2) Natus Vincere / 3) Fnatic
+speb-0195 [E-sport] Till vilket spel var Defense of the Ancients, föregångaren till Dota 2, ursprungligen en karta? | 0) Command & Conquer / 1) Age of Empires II / 2) Warcraft III / 3) Starcraft
+speb-0196 [E-sport] Vilket företag utvecklade League of Legends från 2009? | 0) Riot Games / 1) Valve / 2) Blizzard Entertainment / 3) Epic Games
+speb-0197 [Arkadklassiker] Vilken färg har Pac-Man? | 0) Orange / 1) Gul / 2) Grön / 3) Röd
+speb-0198 [Arkadhallen] Vad händer med spökena när Pac-Man äter ett av de stora pillren? | 0) De blir osynliga / 1) De blir dubbelt så snabba / 2) De blir blå och kan ätas upp / 3) De delar sig i två
+speb-0199 [Spelhjältar] Vilken sorts djur är Nintendos Donkey Kong? | 0) En gorilla / 1) En schimpans / 2) En babian / 3) En orangutang
+speb-0200 [Nintendos figurer] Vad har King K. Rool stulit från Donkey Kong i Donkey Kong Country? | 0) Hans bananer / 1) Hans krona / 2) Hans kokosnötter / 3) Hans tunnor
+speb-0201 [Pokémonvärlden] Vilket djur är Pikachu utformad som? | 0) En ekorre / 1) En mus / 2) En hamster / 3) En kanin
+speb-0202 [Xbox] Vad heter den AI som följer Master Chief i Halo-spelen? | 0) GLaDOS / 1) SHODAN / 2) EDI / 3) Cortana
+speb-0203 [Xbox] Vad heter supersoldaten som är huvudperson i Halo-spelen? | 0) Marcus Fenix / 1) Commander Shepard / 2) Doomguy / 3) Master Chief
+speb-0204 [Wii] Vilken av dessa sporter ingår i Wii Sports från 2006? | 0) Ishockey / 1) Fotboll / 2) Bowling / 3) Simning
+speb-0205 [Wii] Vad påminner Wiis handkontroll Wii Remote om till utseendet? | 0) En fjärrkontroll / 1) En mobiltelefon / 2) En ratt / 3) En pistol
+speb-0206 [Wii] Vilket tillbehör att stå på följde med spelet Wii Fit? | 0) Wii Wheel / 1) Wii Balance Board / 2) Wii Zapper / 3) Wii MotionPlus
+speb-0207 [Sony] Vilket år lanserades Playstation 5? | 0) 2021 / 1) 2019 / 2) 2018 / 3) 2020
+speb-0208 [Playstation] Till vilka konsoler hör handkontrollerna i serien Dualshock? | 0) Playstation / 1) Nintendo 64 / 2) Sega Saturn / 3) Xbox
+speb-0209 [Sony] Vilket japanskt teknikföretag tillverkar Playstation-konsolerna? | 0) Toshiba / 1) Sony / 2) Hitachi / 3) Panasonic
+speb-0210 [Förkortningar] Vad står förkortningen FPS för som spelgenre? | 0) First-person shooter / 1) Full party system / 2) Free play simulator / 3) Fast player strategy
+speb-0211 [Förkortningar] Vilken spelgenre förkortas RTS? | 0) Rollspelsstrategi / 1) Realtidsstrategi / 2) Racingsimulator / 3) Rundbaserad taktik
+speb-0212 [Gamerspråk] Vad kallas den extra starka fiende man ofta möter i slutet av en bana? | 0) Boss / 1) NPC / 2) Spawn / 3) Avatar
+speb-0213 [Speltermer] Vad kallas det att försöka klara ett datorspel på kortast möjliga tid? | 0) Rage quit / 1) Grinding / 2) Speedrun / 3) Respawn
+speb-0214 [Förkortningar] Vad står LAN för i LAN-party? | 0) Live Action Night / 1) Local Area Network / 2) Linked Arcade Network / 3) Large Access Node
+speb-0215 [Streaming] Vilket företag köpte streamingtjänsten Twitch 2014? | 0) Amazon / 1) Google / 2) Microsoft / 3) Facebook
+speb-0216 [Spelbranschen] Vad anger den europeiska PEGI-märkningen på datorspel? | 0) Speltid / 1) Svårighetsgrad / 2) Antal spelare / 3) Rekommenderad ålder
+speb-0217 [Spelmässor] I vilken stad hölls spelmässan E3 nästan varje år från 1995? | 0) Los Angeles / 1) Seattle / 2) Las Vegas / 3) San Francisco
+speb-0218 [Spelmässor] I vilken tysk stad arrangeras spelmässan Gamescom? | 0) Leipzig / 1) Köln / 2) München / 3) Berlin
+speb-0219 [Youtube] Vilken youtubare hade världens största youtubekanal mellan 2013 och 2019? | 0) Ninja / 1) Markiplier / 2) Pewdiepie / 3) Jacksepticeye
+speb-0220 [Indiespel] Var utspelar sig flerspelarspelet Among Us? | 0) På en ubåt / 1) På ett slott / 2) På ett tåg / 3) På ett rymdskepp
+speb-0221 [Indiespel] Vad tar spelaren över efter sin farfar eller morfar i Stardew Valley? | 0) En bondgård / 1) En fiskebåt / 2) En gruva / 3) Ett slott
+speb-0222 [Indiespel] Vem utvecklade indiespelet Undertale från 2015? | 0) Toby Fox / 1) Eric Barone / 2) Jonathan Blow / 3) Lucas Pope
+speb-0223 [Indiespel] Vilket årtiondes tecknade filmer har inspirerat grafiken i Cuphead? | 0) 1990-talets / 1) 1950-talets / 2) 1970-talets / 3) 1930-talets
+speb-0224 [Indiespel] Vilket byggspel från 2011 liknar Minecraft men utspelar sig i 2D? | 0) Terraria / 1) Stardew Valley / 2) Starbound / 3) Spelunky
+speb-0225 [Mobilspel] Varför försvann mobilspelet Flappy Bird från appbutikerna 2014? | 0) Det förbjöds i USA / 1) Det innehöll ett virus / 2) Skaparen tog själv bort det / 3) Nintendo stämde skaparen
+speb-0226 [Partyspel] Vad behöver man för att sjunga i Sonys Singstar? | 0) En dansmatta / 1) En ljuspistol / 2) Mikrofoner / 3) En gitarrkontroll
+speb-0227 [Sportspel] Vilken sport spelar man med raketbilar i Rocket League? | 0) Rugby / 1) Fotboll / 2) Basket / 3) Ishockey
+speb-0228 [Filmspel] Vilken film hade premiär i samband med Lego Star Wars: The Video Game 2005? | 0) Klonerna anfaller / 1) Mörkrets hämnd / 2) Det mörka hotet / 3) The Force Awakens
+speb-0229 [Racing] Vilket företag står bakom racingspelserien Need for Speed? | 0) Ubisoft / 1) Activision / 2) Electronic Arts / 3) Codemasters
+speb-0230 [Plattformsspel] Vilket Mario-spel från 1996 var ett av de första plattformsspelen i 3D? | 0) Super Mario World / 1) Super Mario Sunshine / 2) Super Mario Galaxy / 3) Super Mario 64
+speb-0231 [Sega] Vilket spelföretags maskot är Sonic the Hedgehog? | 0) Sega / 1) Nintendo / 2) Capcom / 3) Namco
+speb-0232 [Super Mario] Vad förvandlar Mario till Super Mario i Super Mario Bros.? | 0) Ett guldmynt / 1) En stjärna / 2) En magisk svamp / 3) En eldblomma
+speb-0233 [Marios värld] Hur många världar har det första Super Mario Bros.? | 0) Åtta / 1) Sex / 2) Tio / 3) Fyra
+speb-0234 [Svampriket] Vad heter Marios dinosauriekompis i Nintendos spel? | 0) Koopa / 1) Toad / 2) Yoshi / 3) Birdo
+speb-0235 [I fickformat] Vilken färg hade den ursprungliga Game Boy från 1989? | 0) Svart / 1) Vit / 2) Röd / 3) Grå
+speb-0236 [Konsolkoll] Vilken Nintendo-konsol från 2017 är en hybrid som går att spela både bärbart och via tv:n? | 0) Nintendo 3DS / 1) Nintendo DS / 2) Nintendo Switch / 3) Wii U
+speb-0237 [Pussel på skärmen] Vilket klassiskt spel går ut på att ordna olika fallande figurer? | 0) Tetris / 1) Minesweeper / 2) Pac-Man / 3) Candy Crush Saga
+speb-0238 [Minecraft] I vilket spel utforskar och överlever man i en värld byggd av kubformade block? | 0) The Sims / 1) Pokémon Go / 2) Minecraft / 3) Fortnite
+speb-0239 [Valve] Vad är Valves tjänst Steam? | 0) En spelmotor / 1) En spelkonsol / 2) En handkontroll / 3) En spelportal
+speb-0240 [Bärbart] Vilken var Sonys första bärbara spelkonsol? | 0) Playstation Portable / 1) Game Gear / 2) Playstation Vita / 3) Neo Geo Pocket
+speb-0241 [Simulatorer] Vad heter det påhittade språket som figurerna talar i The Sims? | 0) Klingonska / 1) Simlish / 2) Esperanto / 3) Sindarin
+speb-0242 [Gamerspråk] Vad kallas extramaterial till ett spel som laddas ner via internet efter utgivningen? | 0) DLC / 1) FPS / 2) NPC / 3) HUD
+speb-0243 [Speltermer] Vad kallas spel där man får tillgång till det mesta av innehållet gratis? | 0) Pay-to-win / 1) Season pass / 2) Free-to-play / 3) Early access
+speb-0244 [Gamerspråk] Vad kallas speldesign där spelaren fritt kan ströva omkring i en stor virtuell värld? | 0) Sidscroller / 1) Tornförsvar / 2) Öppen värld / 3) Bullet hell
+speb-0245 [Speltermer] Vad kallas ett virtuellt föremål som ger ett slumpmässigt urval av andra föremål? | 0) Checkpoint / 1) Power-up / 2) Skin / 3) Lootlåda
+speb-0246 [Sportspel] Vilken sport handlar EA Sports spelserie FIFA om? | 0) Basket / 1) Fotboll / 2) Ishockey / 3) Amerikansk fotboll
+speb-0247 [Plattformsspel] Vilken genre tillhör det klassiska Super Mario Bros.? | 0) Pusselspel / 1) Strategispel / 2) Plattformsspel / 3) Racingspel
+speb-0248 [Battle royale] Vilket företag utvecklade Fortnite? | 0) Blizzard Entertainment / 1) Riot Games / 2) Valve / 3) Epic Games
+speb-0249 [Pokémon] Vilken teknik använder Pokémon Go för att visa pokémon i den riktiga världen? | 0) Virtuell verklighet / 1) Förstärkt verklighet / 2) 3D-glasögon / 3) Hologram
+speb-0250 [Racing] I vilken sorts fordon tävlar Mario och hans vänner i Mario Kart? | 0) Motorcyklar / 1) Flygplan / 2) Båtar / 3) Gokart
+speb-0251 [Slagsmål] Vilket land representerar Chun-Li i Street Fighter II? | 0) Sydkorea / 1) Vietnam / 2) Japan / 3) Kina
+speb-0252 [Spelhjältar] Vad kan Kirby få när han sväljer en fiende? | 0) En ny färg / 1) Ett extraliv / 2) Fiendens krafter / 3) Dubbel storlek
+speb-0253 [Super Mario] Vad använder Yoshi för att fånga och äta upp saker? | 0) Sin svans / 1) Sina händer / 2) Sin näsa / 3) Sin långa tunga
+speb-0254 [Mobilspel] Vad använder spelaren för att skjuta iväg fåglarna i Angry Birds? | 0) En studsmatta / 1) En kanon / 2) En pilbåge / 3) En slangbella
+speb-0255 [Arkadklassiker] Vilken sport simulerar arkadspelet Pong från 1972? | 0) Volleyboll / 1) Ishockey / 2) Bordtennis / 3) Badminton
+speb-0256 [Spelbolag] Från vilket land kommer spelföretaget Nintendo? | 0) USA / 1) Kina / 2) Sydkorea / 3) Japan
+speb-0257 [Final Fantasy] Vilken spelgenre tillhör det första Final Fantasy från 1987? | 0) Plattformsspel / 1) Fightingspel / 2) Racingspel / 3) Rollspel
+speb-0258 [Atari-eran] Vilken sorts handkontroller följde med spelkonsolen Atari 2600? | 0) Rattar / 1) Rörelsekontroller / 2) Ljuspistoler / 3) Joysticks

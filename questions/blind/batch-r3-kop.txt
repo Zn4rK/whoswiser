@@ -1,0 +1,165 @@
+kop-0001 [Inre organ] Vilket är människokroppens största körtel? | 0) Sköldkörteln / 1) Bukspottkörteln / 2) Levern / 3) Öronspottkörteln
+kop-0002 [Inre organ] Vilka organ bildar urin? | 0) Mjälten / 1) Njurarna / 2) Levern / 3) Gallblåsan
+kop-0003 [Inre organ] Vilket organ i buken bryter ner gamla blodkroppar och bildar vita blodkroppar till immunförsvaret? | 0) Bukspottkörteln / 1) Mjälten / 2) Njurarna / 3) Gallblåsan
+kop-0004 [Kroppens kuriosa] Vad är det som drar ihop sig ofrivilligt när man har hicka? | 0) Matstrupen / 1) Mellangärdet / 2) Tungan / 3) Raka bukmuskeln
+kop-0005 [Hormoner] Vilket grundämne behöver sköldkörteln för att kunna bilda sina hormoner? | 0) Jod / 1) Zink / 2) Järn / 3) Kalcium
+kop-0006 [Hormoner] I vilka körtlar bildas stresshormonerna adrenalin och kortisol? | 0) Hypofysen / 1) Sköldkörteln / 2) Bisköldkörtlarna / 3) Binjurarna
+kop-0007 [Hormoner] Vilket hormon, som hjälper till att styra dygnsrytmen, bildas i tallkottkörteln? | 0) Serotonin / 1) Kortisol / 2) Insulin / 3) Melatonin
+kop-0008 [I blodet] Ungefär hur länge lever en röd blodkropp hos en vuxen människa? | 0) Cirka 3 år / 1) Cirka 12 dagar / 2) Cirka 120 dagar / 3) Cirka ett dygn
+kop-0009 [I blodet] Vad saknar människans mogna röda blodkroppar, till skillnad från de flesta andra celler? | 0) Järn / 1) Cellkärna / 2) Cellmembran / 3) Hemoglobin
+kop-0010 [I blodet] Vilka små cellfragment i blodet täpper igen sår och hejdar blödningar? | 0) Vita blodkroppar / 1) Plasmaceller / 2) Röda blodkroppar / 3) Blodplättar
+kop-0011 [I blodet] Ungefär hur mycket blod har en vuxen människa som väger 70 kilo? | 0) Cirka 5 liter / 1) Cirka 15 liter / 2) Cirka 2 liter / 3) Cirka 10 liter
+kop-0012 [Musklerna] Vilken är människokroppens längsta muskel? | 0) Stora sätesmuskeln / 1) Skräddarmuskeln / 2) Raka bukmuskeln / 3) Fyrhövdade lårmuskeln
+kop-0013 [Skelettet] Vilket ben i halsen är det enda i kroppen som inte har ledkontakt med något annat ben? | 0) Bröstbenet / 1) Nyckelbenet / 2) Tungbenet / 3) Atlaskotan
+kop-0014 [Skelettet] Vad kallas den nedersta delen av ryggraden, som är en rest av en svans? | 0) Atlaskotan / 1) Ländkotan / 2) Korsbenet / 3) Svansbenet
+kop-0015 [Skelettet] Hur många revben har de flesta människor? | 0) 20 / 1) 28 / 2) 24 / 3) 32
+kop-0016 [Psykologi] Vilken behandlingsmetod och teori om själslivet grundade Sigmund Freud? | 0) Gestaltpsykologin / 1) Kognitiv beteendeterapi / 2) Behaviorismen / 3) Psykoanalysen
+kop-0017 [Psykologi] I vilken stad bodde och verkade Sigmund Freud under större delen av sitt liv? | 0) Wien / 1) Zürich / 2) Prag / 3) Berlin
+kop-0018 [Psykologi] Vilken schweizisk psykiater lanserade begreppen introvert och extravert som personlighetstyper? | 0) Carl Gustav Jung / 1) Alfred Adler / 2) Sigmund Freud / 3) Erik Erikson
+kop-0019 [Kända experiment] Vad ville Stanley Milgram undersöka med sina berömda experiment som inleddes 1961? | 0) Lydnad mot auktoriteter / 1) Hur färger påverkar humöret / 2) Korttidsminnets kapacitet / 3) Barns förmåga att vänta på belöning
+kop-0020 [Kända experiment] Vilken psykolog ledde Stanfordexperimentet 1971, där studenter fick spela fångar och fångvaktare? | 0) Philip Zimbardo / 1) Stanley Milgram / 2) Albert Bandura / 3) Solomon Asch
+kop-0021 [Kända experiment] Vad fick försökspersonerna jämföra i Solomon Aschs klassiska experiment om grupptryck? | 0) Tonhöjden på ljud / 1) Vikten på lådor / 2) Färgen på kort / 3) Längden på linjer
+kop-0022 [Nerver] Vilken är människokroppens längsta och tjockaste nerv? | 0) Vagusnerven / 1) Ischiasnerven / 2) Synnerven / 3) Lårbensnerven
+kop-0023 [Hjärtat] Vad heter den samling celler i hjärtats högra förmak som fungerar som hjärtats naturliga pacemaker? | 0) Papillarmusklerna / 1) Kranskärlen / 2) Sinusknutan / 3) Mitralisklaffen
+kop-0024 [Kända experiment] Vilken godsak har gett namn åt Walter Mischels berömda test av barns förmåga att vänta på en belöning? | 0) Chokladpralin / 1) Marshmallow / 2) Kanelbulle / 3) Lakritsbit
+kop-0025 [Psykologins historia] Vilken psykologisk inriktning förespråkade den amerikanske psykologen B.F. Skinner? | 0) Behaviorism / 1) Gestaltpsykologi / 2) Psykoanalys / 3) Humanistisk psykologi
+kop-0026 [Psykologins historia] Vilken amerikansk psykolog presenterade 1943 den modell av människans behov som brukar kallas behovstrappan? | 0) Abraham Maslow / 1) Erich Fromm / 2) B.F. Skinner / 3) Carl Rogers
+kop-0027 [Psykologins historia] Vilken sorts inlärning upptäckte Ivan Pavlov när han forskade om matsmältningen hos hundar? | 0) Operant betingning / 1) Prägling / 2) Klassisk betingning / 3) Härmningsinlärning
+kop-0028 [Kroppen på latin] Vad heter knäskålen på latin? | 0) Fibula / 1) Patella / 2) Tibia / 3) Scapula
+kop-0029 [Kroppen på latin] Vilket ben heter clavicula på latin? | 0) Överarmsbenet / 1) Nyckelbenet / 2) Bröstbenet / 3) Skulderbladet
+kop-0030 [I halsen] Vad heter det som fälls ner när vi sväljer, så att maten inte hamnar i luftstrupen? | 0) Gomspenen / 1) Stämbanden / 2) Struplocket / 3) Tungbenet
+kop-0031 [I halsen] I vilken del av halsen sitter stämbanden? | 0) Sköldkörteln / 1) Struphuvudet / 2) Luftstrupen / 3) Matstrupen
+kop-0032 [I halsen] Vilket brosk bildar det utskott på halsen som kallas adamsäpple? | 0) Ringbrosket / 1) Sköldbrosket / 2) Kannbrosket / 3) Revbensbrosket
+kop-0033 [Psykologi] Vad får testpersonen tolka i ett Rorschachtest? | 0) Bläckplumpar / 1) Drömmar / 2) Ansiktsuttryck / 3) Handstil
+kop-0034 [Knepigt för knoppen] Vad kallas effekten att det tar längre tid att säga vilken färg ett ord är skrivet i när ordet betyder en annan färg? | 0) Stroopeffekten / 1) Placeboeffekten / 2) Dunning–Kruger-effekten / 3) Haloeffekten
+kop-0035 [Synvillor] Vilken svensk konstnär publicerade 1934 en omöjlig triangel av kuber, långt innan den blev känd som Penrosetriangeln? | 0) Öyvind Fahlström / 1) Carl Fredrik Reuterswärd / 2) Oscar Reutersvärd / 3) Bror Hjorth
+kop-0036 [Synvillor] Vilka färger hade klänningen egentligen, den som 2015 fick internet att bråka om huruvida den var vit och guld? | 0) Rosa och brun / 1) Grön och silver / 2) Blå och svart / 3) Vit och guld
+kop-0037 [Sinnena] Vad kallas fenomenet där sinnen är sammankopplade, så att man till exempel kan höra färger eller se ljud? | 0) Pareidoli / 1) Synestesi / 2) Hallucination / 3) Prosopagnosi
+kop-0038 [I blodet] Vad kallas kroppens minsta blodkärl? | 0) Kranskärl / 1) Lymfkärl / 2) Kapillärer / 3) Arterioler
+kop-0039 [Hjärtat] Vad kallas blodets kretslopp mellan hjärtat och lungorna? | 0) Portakretsloppet / 1) Kranskretsloppet / 2) Stora kretsloppet / 3) Lilla kretsloppet
+kop-0040 [Musklerna] Vad kallas de sega band av bindväv som fäster musklerna vid skelettet? | 0) Ledband / 1) Menisker / 2) Senor / 3) Brosk
+kop-0041 [Huden] Vilket protein utgör grunden i hår och naglar? | 0) Elastin / 1) Keratin / 2) Myosin / 3) Kollagen
+kop-0042 [Kroppens kemi] Vilket fiberprotein utgör ungefär en tredjedel av allt protein hos däggdjur? | 0) Keratin / 1) Kollagen / 2) Hemoglobin / 3) Aktin
+kop-0043 [Huden] Vilket pigment är viktigast för att bestämma hudens färg? | 0) Melanin / 1) Karoten / 2) Hemoglobin / 3) Klorofyll
+kop-0044 [Psykologi] Vilket psykologiskt begrepp fick sitt namn efter gisslandramat vid Norrmalmstorg 1973? | 0) Jerusalemsyndromet / 1) Stockholmssyndromet / 2) Parissyndromet / 3) Helsingforssyndromet
+kop-0045 [Knepigt för knoppen] Vad kallas fenomenet att man ser ansikten i till exempel moln eller vardagsföremål? | 0) Synestesi / 1) Pareidoli / 2) Déjà vu / 3) Prosopagnosi
+kop-0046 [Knepigt för knoppen] Vad heter ansiktsblindhet, en ovanligt svag förmåga att känna igen ansikten, på fackspråk? | 0) Prosopagnosi / 1) Afasi / 2) Dyslexi / 3) Akromatopsi
+kop-0047 [Kroppens kuriosa] Ungefär hur stor andel av alla människor är vänsterhänta? | 0) Cirka 10 procent / 1) Cirka 25 procent / 2) Cirka 40 procent / 3) Cirka 2 procent
+kop-0048 [Hormoner] Vilket hormon, som ibland kallas kärlekshormonet, tros frisättas vid beröring och värme? | 0) Kortisol / 1) Oxytocin / 2) Adrenalin / 3) Testosteron
+kop-0049 [Hormoner] Vilket smärtlindrande ämne tillverkar kroppen själv, bland annat vid skratt och motion? | 0) Histamin / 1) Adrenalin / 2) Insulin / 3) Endorfin
+kop-0050 [Knepigt för knoppen] Vad kallas fenomenet att den som anses vara snygg också bedöms som vänligare och mer kompetent? | 0) Mandelaeffekten / 1) Stroopeffekten / 2) Placeboeffekten / 3) Haloeffekten
+kop-0051 [Hjärnan] Vad heter det band av nervfibrer som förbinder hjärnans två halvor? | 0) Hjärnstammen / 1) Talamus / 2) Hypofysstjälken / 3) Hjärnbalken
+kop-0052 [Hjärnan] Ungefär hur mycket väger en vuxen människas hjärna? | 0) 4–5 kilo / 1) 1,2–1,4 kilo / 2) 2,5–3 kilo / 3) 0,4–0,6 kilo
+kop-0053 [Hjärnkoll] Ungefär hur stor del av kroppens energi kan hjärnan förbruka? | 0) Cirka 2 procent / 1) Cirka 20 procent / 2) Cirka 50 procent / 3) Cirka 75 procent
+kop-0054 [Minnet] Vilken del av hjärnan, vars namn betyder sjöhäst, är viktig när korttidsminnen blir långtidsminnen? | 0) Amygdala / 1) Hippocampus / 2) Hypotalamus / 3) Talamus
+kop-0055 [Kropp och känsla] Vilken mandelformad struktur djupt inne i hjärnan är central för förmågan att känna rädsla? | 0) Tallkottkörteln / 1) Amygdala / 2) Hippocampus / 3) Talamus
+kop-0056 [Psykologins historia] Vilken fransk psykolog anses ha skapat det första intelligenstestet? | 0) Jean Piaget / 1) Alfred Binet / 2) Pierre Janet / 3) Jean-Martin Charcot
+kop-0057 [Rädslor] Vad är man rädd för om man lider av araknofobi? | 0) Spindlar / 1) Ormar / 2) Höjder / 3) Trånga utrymmen
+kop-0058 [Knepigt för knoppen] Vad kallas det när en behandling utan verksamt innehåll ändå ger en gynnsam effekt? | 0) Noceboeffekt / 1) Hawthorneeffekt / 2) Placeboeffekt / 3) Haloeffekt
+kop-0059 [Kända experiment] Vad visade Albert Banduras berömda experiment med den uppblåsbara Bobodockan på 1960-talet? | 0) Att barn lär sig genom att iaktta andra / 1) Att barn föredrar leksaker i sin egen färg / 2) Att barn kan vänta på en större belöning / 3) Att barn minns ansikten bättre än namn
+kop-0060 [Minnet] Vilken grekisk poet förknippas traditionellt med minnestekniken där man placerar saker i ett tänkt rum, ett minnespalats? | 0) Sapfo / 1) Simonides från Keos / 2) Homeros / 3) Pindaros
+kop-0061 [Hjärnan] Vad kallas nervceller som är aktiva både när man själv utför en handling och när man ser någon annan utföra den? | 0) Purkinjeceller / 1) Motorneuroner / 2) Spegelneuroner / 3) Gliaceller
+kop-0062 [Hjärnan] Vilken fransk läkare har gett namn åt det område i hjärnan som styr den motoriska talförmågan? | 0) Carl Wernicke / 1) Jean-Martin Charcot / 2) Paul Broca / 3) Louis Pasteur
+kop-0063 [Nerver] Vad kallas kontaktpunkten där en nervcell för över signaler till en annan? | 0) Myelinskida / 1) Dendrit / 2) Synaps / 3) Axon
+kop-0064 [Nerver] Vad består det centrala nervsystemet av? | 0) Hjärnan och ögonen / 1) Hjärnan och hjärtat / 2) Ryggmärgen och armarnas nerver / 3) Hjärnan och ryggmärgen
+kop-0065 [Hjärnan] Vilken av hjärnans lober bearbetar främst synintryck? | 0) Pannloben / 1) Tinningloben / 2) Hjässloben / 3) Nackloben
+kop-0066 [Sömn och dröm] Vad syftar REM på i ordet REM-sömn, den fas då vi oftast drömmer? | 0) Långsamma hjärnvågor / 1) Snabba ögonrörelser / 2) Avslappnade muskler / 3) Regelbunden andning
+kop-0067 [Sömn och dröm] Vad hade Jeffrey Hall, Michael Rosbash och Michael Young forskat om när de fick Nobelpriset i fysiologi eller medicin 2017? | 0) Hörseln / 1) Dygnsrytmen / 2) Immunförsvaret / 3) Luktsinnet
+kop-0068 [Immunförsvaret] Vilken bokstav liknar antikropparna i vårt immunförsvar till formen? | 0) T / 1) Y / 2) O / 3) X
+kop-0069 [Immunförsvaret] Vilka vita blodceller bildar antikroppar? | 0) Neutrofiler / 1) Makrofager / 2) B-celler / 3) T-celler
+kop-0070 [Immunförsvaret] I vilket organ, som gett dem deras namn, mognar immunförsvarets T-celler? | 0) Tonsillerna / 1) Sköldkörteln / 2) Brässen (tymus) / 3) Mjälten
+kop-0071 [På mottagningen] Vilket instrument konstruerade den franske läkaren René Laënnec för att lyssna på hjärta och lungor? | 0) Stetoskopet / 1) Termometern / 2) Oftalmoskopet / 3) Blodtrycksmätaren
+kop-0072 [Medicinens historia] Vilket ämne använde tandläkaren William Morton när han sövde en patient inför publik i Boston 1846? | 0) Kamfer / 1) Lustgas / 2) Eter / 3) Kloroform
+kop-0073 [Läkekonstens pionjärer] Vilken ungersk läkare visade på 1840-talet att handtvätt kunde minska barnsängsfebern drastiskt? | 0) Joseph Lister / 1) Robert Koch / 2) Rudolf Virchow / 3) Ignaz Semmelweis
+kop-0074 [Stora upptäckter] Vilken sjukdoms bakterie upptäckte tysken Robert Koch år 1882? | 0) Stelkramp / 1) Lepra / 2) Pest / 3) Tuberkulos
+kop-0075 [Stora upptäckter] I vilket land genomfördes världens första hjärttransplantation på en människa 1967? | 0) USA / 1) Sydafrika / 2) Storbritannien / 3) Sverige
+kop-0076 [Stora upptäckter] Vem utvecklade 1955 det första poliovaccinet? | 0) Albert Sabin / 1) Alexander Fleming / 2) Jonas Salk / 3) Louis Pasteur
+kop-0077 [Medicinens historia] Vilket år förklarade WHO att smittkopporna var utrotade i världen? | 0) 1965 / 1) 1980 / 2) 1991 / 3) 1972
+kop-0078 [Stora upptäckter] Vilken nederländsk naturforskare, som byggde omkring 400 mikroskop, blev den förste att se bakterier? | 0) Antonie van Leeuwenhoek / 1) Jan Swammerdam / 2) Robert Hooke / 3) Christiaan Huygens
+kop-0079 [Läkekonstens pionjärer] Vilken läkare från Bryssel räknas ofta som grundaren av den moderna anatomin? | 0) Galenos / 1) Ambroise Paré / 2) Andreas Vesalius / 3) William Harvey
+kop-0080 [Antikens läkare] Vilken grekisk läkare, verksam i Rom, förblev medicinens främsta auktoritet ända fram till 1500-talet? | 0) Aristoteles / 1) Asklepiades / 2) Hippokrates / 3) Galenos
+kop-0081 [Antikens läkare] Enligt antikens lära om kroppsvätskorna fanns blod, slem, gul galla och vilken fjärde vätska? | 0) Svett / 1) Lymfa / 2) Svart galla / 3) Saliv
+kop-0082 [Läkekonstens pionjärer] Vilken persisk läkare och filosof skrev den inflytelserika medicinska encyklopedin Kanon? | 0) Omar Khayyam / 1) Avicenna / 2) Averroës / 3) al-Khwarizmi
+kop-0083 [Nobelpriset] Vilken institution utser pristagarna i Nobelpriset i fysiologi eller medicin? | 0) Uppsala universitet / 1) Kungliga Vetenskapsakademien / 2) Svenska Akademien / 3) Karolinska institutet
+kop-0084 [På mottagningen] Vad står MR för i MR-kamera? | 0) Molekylär respons / 1) Medicinsk röntgen / 2) Magnetresonans / 3) Mikroradiografi
+kop-0085 [Medicinens historia] Efter vilket växtsläkte, med salicylsyra i barken, har acetylsalicylsyran i aspirin fått sitt namn? | 0) Björk (Betula) / 1) Ek (Quercus) / 2) Lind (Tilia) / 3) Pil (Salix)
+kop-0086 [Svensk medicin] Vem blev Sveriges första kvinnliga läkare? | 0) Elsa Brändström / 1) Karolina Widerström / 2) Ada Nilsson / 3) Sophie Adlersparre
+kop-0087 [Svensk medicin] Vilken metall upptäckte svensken Per-Ingvar Brånemark kunde växa fast i benvävnad? | 0) Kobolt / 1) Titan / 2) Guld / 3) Platina
+kop-0088 [Nordiska forskare] Vilken sjukdoms bakterie observerade norrmannen Gerhard Armauer Hansen för första gången 1873? | 0) Difteri / 1) Lepra / 2) Kolera / 3) Tuberkulos
+kop-0089 [Nordiska forskare] Varför fick K-vitaminet, som dansken Henrik Dam upptäckte, just bokstaven K? | 0) Efter Köpenhamn / 1) Efter grönsaken kål / 2) Efter grundämnet kalium / 3) Efter ordet koagulation
+kop-0090 [Vitaminer] Hur många vitaminer räknar man med att människan behöver? | 0) 26 / 1) 20 / 2) 7 / 3) 13
+kop-0091 [Vitaminer] Brist på vilket vitamin kan leda till sjukdomen beriberi? | 0) K-vitamin / 1) B1-vitamin (tiamin) / 2) A-vitamin / 3) C-vitamin
+kop-0092 [Arvet] Vilken kvävebas binder alltid till adenin i DNA-molekylen? | 0) Uracil / 1) Cytosin / 2) Tymin / 3) Guanin
+kop-0093 [Arvet] Vad står förkortningen DNA för på svenska? | 0) Deoxiribonukleinsyra / 1) Deoxiribonatriumsyra / 2) Dinukleotidaminosyra / 3) Dubbelnukleär aminosyra
+kop-0094 [Gener och DNA] Vilken brittisk forskares röntgenstudier bidrog till att visa att DNA har formen av en dubbelspiral? | 0) Rosalind Franklin / 1) Barbara McClintock / 2) Dorothy Hodgkin / 3) Marie Curie
+kop-0095 [Gener och DNA] Vad hette fåret som 1996 blev det första däggdjur som klonats från en cell från ett vuxet djur? | 0) Molly / 1) Daisy / 2) Dolly / 3) Polly
+kop-0096 [Celler] Vilka delar av cellen brukar beskrivas som cellens kraftstationer? | 0) Golgiapparaten / 1) Mitokondrierna / 2) Cellkärnan / 3) Ribosomerna
+kop-0097 [Arvet] Från vem ärver man sitt mitokondriella DNA? | 0) Från morföräldrarna och farföräldrarna / 1) Från fadern / 2) Hälften från var förälder / 3) Från modern
+kop-0098 [Arvet] Vilket av följande gäller alltid för enäggstvillingar? | 0) De föds med samma vikt / 1) De är båda vänsterhänta / 2) De har identiska fingeravtryck / 3) De har samma kön
+kop-0099 [Arvet] Vilka två forskare fick Nobelpriset i kemi 2020 för gensaxen CRISPR/Cas9? | 0) May-Britt och Edvard Moser / 1) Frances Arnold och George Smith / 2) Emmanuelle Charpentier och Jennifer Doudna / 3) Katalin Karikó och Drew Weissman
+kop-0100 [Gener och DNA] Vid vilket svenskt universitet gjorde Emmanuelle Charpentier en del av sin forskning om gensaxen CRISPR? | 0) Uppsala universitet / 1) Göteborgs universitet / 2) Umeå universitet / 3) Lunds universitet
+kop-0101 [I blodet] Efter vilket djur har Rh-faktorn i blodet fått sitt namn? | 0) Marsvinet / 1) Hästen / 2) Kaninen / 3) Rhesusapan
+kop-0102 [Näringslära] Vilka byggstenar består proteiner av? | 0) Monosackarider / 1) Aminosyror / 2) Nukleotider / 3) Fettsyror
+kop-0103 [Kroppens kemi] Vilken energienhet definierades ursprungligen som den energi som krävs för att värma ett gram vatten en grad Celsius? | 0) Kalori / 1) Wattimme / 2) Joule / 3) Newton
+kop-0104 [I magen] Vilket enzym i saliven börjar bryta ner stärkelse redan i munnen? | 0) Pepsin / 1) Lipas / 2) Amylas / 3) Laktas
+kop-0105 [I magen] Vilken syra finns i magsaften? | 0) Saltsyra / 1) Svavelsyra / 2) Citronsyra / 3) Ättiksyra
+kop-0106 [I magen] Ungefär hur lång är en människas tunntarm normalt? | 0) 3–5 meter / 1) 10–12 meter / 2) 50–80 centimeter / 3) 20–25 meter
+kop-0107 [I magen] Vad kallas de rytmiska muskelsammandragningar som för maten framåt genom tarmen? | 0) Diffusion / 1) Osmos / 2) Peristaltik / 3) Spasmer
+kop-0108 [I magen] Vilket enzym bryter ner mjölksockret laktos? | 0) Amylas / 1) Lipas / 2) Pepsin / 3) Laktas
+kop-0109 [Celler] Vilken molekyl spelar en central roll i alla cellers energihantering? | 0) Hemoglobin / 1) Kolesterol / 2) DNA / 3) ATP
+kop-0110 [Träningslära] Vilket energilager i lever och muskler tar slut när en långdistanslöpare går in i väggen? | 0) Glykogen / 1) Fett / 2) Protein / 3) Kalcium
+kop-0111 [Träningslära] Vad mäter man med måttet VO2 max? | 0) Högsta möjliga puls / 1) Maximal syreupptagningsförmåga / 2) Maximal muskelstyrka / 3) Lungornas totala volym
+kop-0112 [Svensk motion] Vilken svensk psykolog har gett namn åt den skala som används världen över för att uppskatta upplevd ansträngning? | 0) Gunnar Borg / 1) Bengt Saltin / 2) Pehr Henrik Ling / 3) Per-Olof Åstrand
+kop-0113 [Svensk motion] Vilken svensk fysiolog har gett namn åt ett klassiskt konditionstest på cykel från 1954? | 0) Bengt Saltin / 1) Per-Olof Åstrand / 2) Gunnar Borg / 3) Pehr Henrik Ling
+kop-0114 [Svensk motion] Vem grundade Gymnastiska centralinstitutet i Stockholm och kallas den svenska gymnastikens fader? | 0) Viktor Balck / 1) Per-Olof Åstrand / 2) Johan Holmsäter / 3) Pehr Henrik Ling
+kop-0115 [Svensk motion] Vad kallar Friskis & Svettis den motionsgymnastik som föreningen började med 1978? | 0) Jympa / 1) Aerobics / 2) Bodypump / 3) Spinning
+kop-0116 [Träningslära] I vilket land föddes idén att alla borde gå 10 000 steg om dagen, inför ett OS på 1960-talet? | 0) Japan / 1) Tyskland / 2) USA / 3) Sverige
+kop-0117 [Ögat] Vad heter närsynthet på fackspråk? | 0) Astigmatism / 1) Presbyopi / 2) Myopi / 3) Hyperopi
+kop-0118 [Huden] Vad kallas de små åsar i huden som bildar fingeravtryckens mönster? | 0) Hudveck / 1) Langerlinjer / 2) Porlinjer / 3) Papillarlinjer
+kop-0119 [Nerver] Vilken nerv träffar man när man får en änkestöt i armbågen? | 0) Nervus medianus / 1) Nervus radialis / 2) Nervus ischiadicus / 3) Nervus ulnaris
+kop-0120 [Huden] Vilken av kroppens funktioner hör gåshud egentligen till? | 0) Temperaturregleringen / 1) Matsmältningen / 2) Balanssinnet / 3) Immunförsvaret
+kop-0121 [Körtlar] I vilken körtel bildas tillväxthormon? | 0) Tallkottkörteln / 1) Hypofysen / 2) Sköldkörteln / 3) Binjurarna
+kop-0122 [Nerver] Vad heter det isolerande lager runt många nervtrådar som gör att nervimpulserna går fortare? | 0) Kollagen / 1) Elastin / 2) Lanolin / 3) Myelin
+kop-0123 [Musklerna] Vilken är människokroppens minsta skelettmuskel? | 0) Ögonlocksmuskeln / 1) Stigbygelmuskeln / 2) Tuggmuskeln / 3) Lillfingrets böjmuskel
+kop-0124 [Kroppens kuriosa] Vilken är den ovanligaste naturliga hårfärgen hos människor? | 0) Blont / 1) Svart / 2) Brunt / 3) Rött
+kop-0125 [Kroppens kuriosa] Vad utlöser nysningar hos den som har så kallad fotisk nysreflex? | 0) Starkt ljus / 1) Kyla / 2) Damm / 3) Höga ljud
+kop-0126 [Kroppens kuriosa] Ungefär hur lång tid tar det för en fingernagel att växa ut helt? | 0) 12–18 månader / 1) 3–4 år / 2) 3–6 månader / 3) 3–6 veckor
+kop-0127 [Minnet] Vad minns många felaktigt enligt det som gav Mandelaeffekten dess namn? | 0) Att Mandela fick fredspriset två gånger / 1) Att Mandela flydde från Robben Island / 2) Att Mandela dog i fängelse på 1980-talet / 3) Att Mandela aldrig blev president
+kop-0128 [Knepigt för knoppen] Vad kallas fenomenet att något man nyss lärt sig plötsligt tycks dyka upp överallt? | 0) Zeigarnikeffekten / 1) Dunning–Kruger-effekten / 2) Baader–Meinhof-fenomenet / 3) Stroopeffekten
+kop-0129 [Kända experiment] Vad missade många försökspersoner i det berömda experimentet om uppmärksamhet som publicerades 1999? | 0) En clown på enhjuling / 1) Att bollen bytte färg / 2) En person i gorilladräkt / 3) En hund som sprang förbi
+kop-0130 [Synvillor] Vad kallas effekten att förändringar i ett ansikte är svåra att upptäcka när ansiktet är upp och ner? | 0) Haloeffekten / 1) Thatchereffekten / 2) Stroopeffekten / 3) Mandelaeffekten
+kop-0131 [Kropp och känsla] Vad kallas vetenskapen om skratt och dess effekter på kroppen? | 0) Oneirologi / 1) Somnologi / 2) Kinesiologi / 3) Gelotologi
+kop-0132 [Träningslära] Vilken typ av muskelarbete, där musklerna bromsar en rörelse, ger oftast mest träningsvärk? | 0) Isometriskt / 1) Plyometriskt / 2) Koncentriskt / 3) Excentriskt
+kop-0133 [Toppform] Varför tränar många uthållighetsidrottare på hög höjd? | 0) För att kroppen ska bilda fler röda blodkroppar / 1) För att pulsen ska sjunka / 2) För att lungorna ska växa / 3) För att musklerna ska bli större
+kop-0134 [Träningslära] Hur länge springer man i Coopers konditionstest? | 0) 6 minuter / 1) 12 minuter / 2) 30 minuter / 3) 20 minuter
+kop-0135 [Toppform] Vilka två klättrare nådde 1978, som de första, toppen av Mount Everest utan syrgastuber? | 0) George Mallory och Andrew Irvine / 1) Reinhold Messner och Peter Habeler / 2) Edmund Hillary och Tenzing Norgay / 3) Kurt Diemberger och Hermann Buhl
+kop-0136 [Toppform] Vilket amerikanskt universitets idrottslag har gett namn åt sportdrycken Gatorade? | 0) Texas Longhorns / 1) Florida Gators / 2) Miami Hurricanes / 3) Georgia Bulldogs
+kop-0137 [Kroppens kemi] Vilken sockerart kallas inom medicinen blodsocker? | 0) Fruktos / 1) Sackaros / 2) Laktos / 3) Glukos
+kop-0138 [Vitaminer] Vilket grundämne har gett namn åt B12-vitaminet kobalamin? | 0) Koppar / 1) Kobolt / 2) Kväve / 3) Kalcium
+kop-0139 [Medicinens historia] Vad kunde fyllas i näbben på de fågelliknande masker som pestläkare bar? | 0) Is för att kyla luften / 1) Väldoftande örter och blommor / 2) Sand som filter / 3) Varmt vatten
+kop-0140 [Svensk medicin] Vilket sjukhus i Stockholm, öppnat 1752, var Sveriges första sjukhus? | 0) Akademiska sjukhuset / 1) Danderyds sjukhus / 2) Sahlgrenska sjukhuset / 3) Serafimerlasarettet
+kop-0141 [Kroppens kemi] Vilken svensk kemist var den förste att använda namnet protein? | 0) Svante Arrhenius / 1) Carl Wilhelm Scheele / 2) Jöns Jacob Berzelius / 3) Torbern Bergman
+kop-0142 [Nordiska forskare] Vad handlade polarforskaren Fridtjof Nansens doktorsavhandling från 1888 om? | 0) Glaciärer / 1) Nervsystemet / 2) Havsströmmar / 3) Norrsken
+kop-0143 [Svensk medicin] Vad finns på taket till Gustavianum, Uppsala universitets äldsta bevarade byggnad? | 0) Ett observatorium / 1) En botanisk trädgård / 2) Ett klockspel / 3) En anatomisk teater
+kop-0144 [Hjärtat] Ungefär hur många gånger per minut slår en vuxen människas hjärta i vila? | 0) Omkring 70 gånger / 1) Omkring 20 gånger / 2) Omkring 150 gånger / 3) Omkring 300 gånger
+kop-0145 [Huden] Ungefär hur mycket väger huden hos en vuxen människa? | 0) 4–5 kilo / 1) 10–12 kilo / 2) 0,5–1 kilo / 3) 20–25 kilo
+kop-0146 [Gener och DNA] Vilken metod för att mångfaldiga DNA fick Kary Mullis Nobelpriset i kemi 1993 för? | 0) CRISPR / 1) ELISA / 2) PCR / 3) Gelelektrofores
+kop-0147 [Läkarlatin] Vad kallas en läkare som är specialist på hjärtat? | 0) Neurolog / 1) Dermatolog / 2) Nefrolog / 3) Kardiolog
+kop-0148 [Läkarlatin] Vad kallas en läkare som är specialist på huden och dess sjukdomar? | 0) Dermatolog / 1) Gastroenterolog / 2) Oftalmolog / 3) Kardiolog
+kop-0149 [Läkarlatin] Vad kallas en barnläkare med ett annat ord? | 0) Geriatriker / 1) Gynekolog / 2) Ortoped / 3) Pediatriker
+kop-0150 [Näringslära] Vilken sorts näringsämne är stärkelse? | 0) Fett / 1) Kolhydrat / 2) Vitamin / 3) Protein
+kop-0151 [Immunförsvaret] Vilka celler i blodet ingår i immunförsvaret och skyddar kroppen mot infektioner? | 0) Vita blodkroppar / 1) Fettceller / 2) Blodplättar / 3) Röda blodkroppar
+kop-0152 [Musklerna] Vilken muskel står oftast för den största delen av överarmens omfång? | 0) Deltoideus / 1) Brachialis / 2) Biceps / 3) Triceps
+kop-0153 [Medicinens historia] Vilket djur har gett namn åt ordet vaccin? | 0) Kon / 1) Fåret / 2) Hästen / 3) Grisen
+kop-0154 [Andningen] Vilken gas avger vi som restprodukt när vi andas ut? | 0) Helium / 1) Vätgas / 2) Syrgas / 3) Koldioxid
+kop-0155 [Kroppens kemi] Var i kroppen finns nästan allt vårt kalcium? | 0) I musklerna / 1) I huden / 2) I skelettet / 3) I blodet
+kop-0156 [Hjärnkoll] I vilken hjärnhalva sitter språkfunktioner som tal och skrift hos de flesta människor? | 0) Det skiftar med åldern / 1) Den vänstra / 2) Den högra / 3) Båda lika mycket
+kop-0157 [Hjärnkoll] Stämmer det att människor är antingen höger- eller vänsterhjärniga, kreativa eller logiska? | 0) Ja, kreativa är högerhjärniga / 1) Ja, men bara bland vuxna / 2) Nej, det är en myt / 3) Ja, det avgörs av skrivhanden
+kop-0158 [Kroppens kuriosa] Vad kallas en person som är lika skicklig med båda händerna? | 0) Ambivert / 1) Bilateral / 2) Ambidexter / 3) Dextral
+kop-0159 [Ögat] Vilken är tårvätskans viktigaste uppgift? | 0) Att ge ögonen färg / 1) Att göra sig av med salt / 2) Att kyla ner hjärnan / 3) Att hålla hornhinnan fuktig
+kop-0160 [Sömn och dröm] Vad är det som vibrerar och ger ljud när man snarkar? | 0) Lungorna / 1) Stämbanden / 2) Mjukdelar i de övre luftvägarna / 3) Trumhinnorna
+kop-0161 [Skelettet] Vilken typ av led är höftleden? | 0) Gångjärnsled / 1) Sadelled / 2) Vridled / 3) Kulled
+kop-0162 [Kroppen på latin] Vad heter gomspenen, den lilla fliken längst bak i gommen, på latin? | 0) Larynx / 1) Epiglottis / 2) Uvula / 3) Tonsilla
+kop-0163 [Näringslära] Vilket av de energigivande näringsämnena innehåller mest energi per gram? | 0) Fett / 1) Fibrer / 2) Kolhydrater / 3) Protein
+kop-0164 [Näringslära] Vad kallas de delar av maten som kroppens enzymer inte kan bryta ner, så att de når tjocktarmen? | 0) Kostfiber / 1) Laktos / 2) Glykogen / 3) Stärkelse
+kop-0165 [Näringslära] Vilken sockerart kallas i dagligt tal fruktsocker? | 0) Glukos / 1) Sackaros / 2) Fruktos / 3) Maltos

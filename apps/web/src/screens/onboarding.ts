@@ -7,7 +7,7 @@ import { categoryColor } from "../ui/theme";
 
 const SAMPLE_TOPICS: [topic: string, category: string, tilt: number][] = [
   ["Ur matteboken", "Vetenskap", -7],
-  ["På franska", "Språk", 5],
+  ["På franska", "Språk och ord", 5],
   ["Kända öar", "Geografi", -2],
 ];
 

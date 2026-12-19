@@ -1,0 +1,27 @@
+[
+ {
+  "reword": "fora-0082",
+  "because_of": "sam-0029",
+  "note": "names Puma and Rudolf Dassler as founder, giving away sam-0029's answer (Puma)"
+ },
+ {
+  "reword": "fora-0206",
+  "because_of": "fora-0075",
+  "note": "'Vilken spansk koncern' reveals Zara is Spanish, the answer to fora-0075"
+ },
+ {
+  "reword": "fora-0126",
+  "because_of": "sam-0060",
+  "note": "'vid Stanford' gives away sam-0060's answer (Stanford)"
+ },
+ {
+  "reword": "forb-0175",
+  "because_of": "forb-0174",
+  "note": "names David Ogilvy, the answer to forb-0174"
+ },
+ {
+  "reword": "mat-0038",
+  "because_of": "fora-0024",
+  "note": "names Wasabröd, the answer to fora-0024"
+ }
+]

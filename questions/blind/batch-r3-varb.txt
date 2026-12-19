@@ -1,0 +1,250 @@
+varb-0001 [Månadens namn] Efter vilken romersk kejsare har månaden augusti fått sitt namn? | 0) Nero / 1) Hadrianus / 2) Augustus / 3) Tiberius
+varb-0002 [Månadens namn] Vad betyder namnet september egentligen, trots att det är årets nionde månad? | 0) Den sjunde månaden / 1) Skördemånaden / 2) Den sista månaden / 3) Den nionde månaden
+varb-0003 [Månadens namn] Vilken månad var helgad åt romarnas krigsgud? | 0) Maj / 1) April / 2) Mars / 3) Juni
+varb-0004 [Månadens namn] Från vilken etruskisk gud kommer namnet februari? | 0) Fortuna / 1) Faunus / 2) Februus / 3) Vulcanus
+varb-0005 [Veckans dagar] Vilken veckodag är i Norden uppkallad efter åskguden Tor? | 0) Fredag / 1) Tisdag / 2) Onsdag / 3) Torsdag
+varb-0006 [Veckans dagar] Vilken romersk gudinna har gett fredagen dess namn på bland annat franska och spanska? | 0) Juno / 1) Diana / 2) Minerva / 3) Venus
+varb-0007 [Veckans dagar] Efter vilken romersk gud har engelskans Saturday, lördag, fått sitt namn? | 0) Jupiter / 1) Mars / 2) Merkurius / 3) Saturnus
+varb-0008 [Veckans dagar] Efter vilken himlakropp är måndagen uppkallad? | 0) Månen / 1) Mars / 2) Solen / 3) Venus
+varb-0009 [Sju dagar] Vilken romersk kejsare slog år 321 fast att veckan skulle ha sju dagar uppkallade efter himlakropparna? | 0) Konstantin den store / 1) Diocletianus / 2) Theodosius / 3) Augustus
+varb-0010 [Sju dagar] Vilket land experimenterade 1929 med en vecka på bara fem dagar? | 0) Sovjetunionen / 1) Frankrike / 2) Italien / 3) Kina
+varb-0011 [Sju dagar] Vilken veckodag är veckans första enligt den internationella standarden från 1973? | 0) Lördag / 1) Söndag / 2) Fredag / 3) Måndag
+varb-0012 [Gamla och nya stilen] Hur många dagar ströks ur kalendern när den gregorianska kalendern infördes 1582? | 0) 3 / 1) 10 / 2) 13 / 3) 7
+varb-0013 [Gamla och nya stilen] Vilket land gick över till den gregorianska kalendern den 1 mars 1923? | 0) Grekland / 1) Bulgarien / 2) Rumänien / 3) Ryssland
+varb-0014 [Gamla och nya stilen] Vilket år gick Storbritannien med kolonier över till den gregorianska kalendern? | 0) 1800 / 1) 1752 / 2) 1582 / 3) 1700
+varb-0015 [Romersk tideräkning] Vilket år f.Kr. genomförde Julius Caesar sin kalenderreform? | 0) 12 f.Kr. / 1) 100 f.Kr. / 2) 73 f.Kr. / 3) 46 f.Kr.
+varb-0016 [Världens kalendrar] Från vilken händelse räknar den judiska kalendern sina år? | 0) Abrahams födelse / 1) Uttåget ur Egypten / 2) Världens skapelse / 3) Templets invigning
+varb-0017 [Världens kalendrar] Hur många månader har ett år i den etiopiska kalendern? | 0) 13 / 1) 12 / 2) 14 / 3) 10
+varb-0018 [Revolutionens kalender] Hur många dagar hade veckan, dekaden, i den franska revolutionskalendern? | 0) 8 / 1) 12 / 2) 10 / 3) 5
+varb-0019 [Revolutionens kalender] Vilken kalender hade månader som brumaire, thermidor och germinal? | 0) Julianska kalendern / 1) Etiopiska kalendern / 2) Franska revolutionskalendern / 3) Mayakalendern
+varb-0020 [Kalendrar] Hur många dagar omfattade mayafolkets rituella kalender tzolkin? | 0) 365 / 1) 52 / 2) 360 / 3) 260
+varb-0021 [Tideräkning] Vilket år följer direkt efter år 1 f.Kr. i vår vanliga tideräkning? | 0) År 2 e.Kr. / 1) År 1 e.Kr. / 2) År 0 / 3) År 10 e.Kr.
+varb-0022 [Tideräkning] Vilken munk räknade på 500-talet fram det år 1 som vår tideräkning utgår från? | 0) Beda venerabilis / 1) Thomas av Aquino / 2) Dionysius Exiguus / 3) Benedikt av Nursia
+varb-0023 [Sommartid] I vilket land kom George Vernon Hudson ifrån, han som 1895 föreslog modern sommartid? | 0) Storbritannien / 1) Nya Zeeland / 2) Australien / 3) Kanada
+varb-0024 [Sommartid] Vilken amerikan anförs ofta anekdotiskt som sommartidens upphovsman, efter ett förslag i Paris 1784? | 0) George Washington / 1) Thomas Edison / 2) Thomas Jefferson / 3) Benjamin Franklin
+varb-0025 [Sommartid] Under vilket krig infördes officiell sommartid för första gången? | 0) Andra världskriget / 1) Första världskriget / 2) Fransk-tyska kriget / 3) Krimkriget
+varb-0026 [Sommartid] Vilket år infördes sommartid i Sverige igen efter det impopulära försöket 1916? | 0) 1995 / 1) 1980 / 2) 1967 / 3) 1945
+varb-0027 [Datumgränsen] Vilken ö-nation i Stilla havet hoppade över en hel dag i december 2011 när den bytte sida om datumgränsen? | 0) Fiji / 1) Samoa / 2) Tonga / 3) Kiribati
+varb-0028 [Nollmeridianen] Vilket land avstod från att rösta när Greenwich valdes till nollmeridian 1884 och höll länge fast vid sin egen? | 0) Spanien / 1) Ryssland / 2) Tyskland / 3) Frankrike
+varb-0029 [Nollmeridianen] I vilken stad hölls meridiankonferensen 1884, där Greenwich blev nollmeridian? | 0) Washington / 1) Paris / 2) Genève / 3) London
+varb-0030 [Sekund för sekund] Vad kallas den extra sekund som ibland skjuts in för att hålla klockan i takt med jordens rotation? | 0) Atomsekund / 1) Nollsekund / 2) Polsekund / 3) Skottsekund
+varb-0031 [Sekund för sekund] Hur många sekunder går det på ett dygn? | 0) 36 000 / 1) 86 400 / 2) 144 000 / 3) 60 480
+varb-0032 [Världstid] Vilken bokstav betecknar tidszonen kring Greenwich, ofta bokstaverad Zulu? | 0) G / 1) Z / 2) A / 3) U
+varb-0033 [Datum och format] I vilken ordning skriver man vanligen datum med siffror i USA? | 0) Dag, månad, år / 1) Månad, dag, år / 2) År, dag, månad / 3) År, månad, dag
+varb-0034 [Datum och format] I vilken ordning anges ett datum enligt den internationella standarden ISO 8601? | 0) Dag, år, månad / 1) Månad, dag, år / 2) År, månad, dag / 3) Dag, månad, år
+varb-0035 [Almanackan] Vilken akademi fick 1747 ensamrätt att ge ut tryckta almanackor i Sverige? | 0) Vitterhetsakademien / 1) Svenska Akademien / 2) Kungliga Vetenskapsakademien / 3) Musikaliska akademien
+varb-0036 [Jubileum] Vilken yrkesgrupps branschorganisation skapade 1937 den utökade amerikanska listan över bröllopsdagarnas gåvor? | 0) Blomsterhandlarnas / 1) Juvelerarnas / 2) Bagarnas / 3) Bokhandlarnas
+varb-0037 [Tum och fot] Hur lång är en engelsk fot enligt dagens internationella definition? | 0) 25,4 cm / 1) 30,48 cm / 2) 33,3 cm / 3) 29,6 cm
+varb-0038 [Tum och fot] Hur många engelska fot går det på en yard? | 0) Fyra / 1) Tre / 2) Tolv / 3) Två
+varb-0039 [Tum och fot] Vilken engelsk kung sägs ha bestämt att en yard var avståndet från hans nästipp till tummen? | 0) Henrik I / 1) Vilhelm Erövraren / 2) Rikard Lejonhjärta / 3) Edvard I
+varb-0040 [Långa avstånd] Hur många fot är en engelsk mil? | 0) 6 080 / 1) 1 760 / 2) 3 000 / 3) 5 280
+varb-0041 [Långa avstånd] Vad betydde det romerska mille passuum, som gett milen dess namn? | 0) Tusen dubbelsteg / 1) Tusen hästlängder / 2) Tusen spjutlängder / 3) En dagsmarsch
+varb-0042 [På puben] Ungefär hur mycket rymmer en brittisk pint, som öl serveras i? | 0) 0,75 liter / 1) 0,57 liter / 2) 0,33 liter / 3) 1 liter
+varb-0043 [Vid pumpen] Ungefär hur många liter rymmer en amerikansk gallon? | 0) 2,5 liter / 1) 4,5 liter / 2) 5 liter / 3) 3,8 liter
+varb-0044 [På vågen] Ungefär hur många gram väger ett uns, engelska ounce? | 0) 50 gram / 1) 28 gram / 2) 14 gram / 3) 100 gram
+varb-0045 [På vågen] Ungefär hur många gram väger ett engelskt pund? | 0) 375 gram / 1) 425 gram / 2) 500 gram / 3) 454 gram
+varb-0046 [På vågen] Hur många uns går det på ett pund? | 0) 16 / 1) 10 / 2) 20 / 3) 12
+varb-0047 [På vågen] Hur många pund är en stone, som britter ofta anger kroppsvikt i? | 0) 10 / 1) 12 / 2) 14 / 3) 16
+varb-0048 [Till sjöss] Vilken hastighet är en knop? | 0) En sjömil i timmen / 1) En engelsk mil i timmen / 2) En meter i sekunden / 3) En kilometer i timmen
+varb-0049 [Räkna stycken] Hur många stycken är ett bagardussin? | 0) 12 / 1) 11 / 2) 13 / 3) 15
+varb-0050 [Räkna stycken] Hur många stycken är en skock? | 0) 100 / 1) 40 / 2) 60 / 3) 30
+varb-0051 [Oljepriset] Ungefär hur många liter rymmer ett fat, en barrel, som oljepriset anges per? | 0) 159 liter / 1) 100 liter / 2) 200 liter / 3) 120 liter
+varb-0052 [Gamla mått] Hur många alnar var en svensk famn? | 0) Sex / 1) Två / 2) Tre / 3) Fyra
+varb-0053 [Gamla mått] Ungefär hur mycket vägde ett svenskt skålpund? | 0) 375 gram / 1) 425 gram / 2) 500 gram / 3) 250 gram
+varb-0054 [Metersystemet] I vilket land fastställdes metersystemet efter en revolution på 1700-talet? | 0) Frankrike / 1) Storbritannien / 2) Nederländerna / 3) USA
+varb-0055 [Metersystemet] Vilken bråkdel av avståndet från nordpolen till ekvatorn var metern ursprungligen tänkt att vara? | 0) En hundratusendel / 1) En tiomiljondel / 2) En miljondel / 3) En hundramiljondel
+varb-0056 [Metersystemet] Vilket år blev metersystemet ensamt tillåtet i Sverige, efter en tioårig övergång? | 0) 1809 / 1) 1921 / 2) 1889 / 3) 1855
+varb-0057 [I köket] Hur många milliliter rymmer en matsked i köksmått, till exempel i Sverige och Storbritannien? | 0) 5 / 1) 10 / 2) 15 / 3) 25
+varb-0058 [I köket] I vilket land är en matsked i recept 20 milliliter i stället för 15? | 0) Irland / 1) Kanada / 2) Sydafrika / 3) Australien
+varb-0059 [I köket] Ungefär hur mycket rymmer en amerikansk kopp, cup, i köksmått? | 0) 5 dl / 1) 1 dl / 2) 3,3 dl / 3) 2,4 dl
+varb-0060 [I köket] Hur mycket rymmer en tesked i köksmått? | 0) 10 ml / 1) 1 ml / 2) 5 ml / 3) 2 ml
+varb-0061 [Skoaffären] Vad kallas enheten på två tredjedels centimeter som europeiska skostorlekar anges i? | 0) Pied / 1) Paris point / 2) Linje / 3) Barleycorn
+varb-0062 [Papper och format] Hur stor yta har ett pappersark i formatet A0? | 0) En kvadratmeter / 1) En halv kvadratmeter / 2) Två kvadratmeter / 3) En kvarts kvadratmeter
+varb-0063 [Papper och format] Vilket pappersformat används vanligen i USA och Kanada där andra länder använder A4? | 0) Letter / 1) Quarto / 2) Folio / 3) Tabloid
+varb-0064 [Ädelstenar] Hur mycket väger en karat, carat, när man väger diamanter? | 0) 2 gram / 1) 1 gram / 2) 0,5 gram / 3) 0,2 gram
+varb-0065 [Lampor och el] Vad anger siffrorna i lampsockeln E27? | 0) Gängans diameter i millimeter / 1) Lampans effekt i watt / 2) Sockelns längd i millimeter / 3) Spänningen i volt
+varb-0066 [Lampor och el] Vilken nätfrekvens har elnätet i till exempel USA, till skillnad från de flesta andra länder? | 0) 120 Hz / 1) 50 Hz / 2) 100 Hz / 3) 60 Hz
+varb-0067 [Stickkontakter] I vilket land används stickkontakten typ G med tre platta stift? | 0) Storbritannien / 1) Tyskland / 2) Italien / 3) Frankrike
+varb-0068 [Stickkontakter] Vad kallas den jordade stickkontakten med två runda stift som används i Sverige och Tyskland? | 0) Europlugg / 1) Schukokontakt / 2) Edisonkontakt / 3) Diazedkontakt
+varb-0069 [Vägmärken] I vilket land har stoppskylten formen av en röd triangel i stället för en åttahörning? | 0) Kina / 1) Sydkorea / 2) Thailand / 3) Japan
+varb-0070 [Vägmärken] I vilket europeiskt land är varningsmärkena inte triangelformade med röd ram? | 0) Irland / 1) Portugal / 2) Island / 3) Malta
+varb-0071 [Trafikljuset] Vilken amerikansk stad fick 1914 världens första elektriska trafikljus med både rött och grönt samt varningssignal? | 0) Boston / 1) Chicago / 2) Cleveland / 3) Detroit
+varb-0072 [Skyltar och tecken] Vilken färg har skyltar för nödutgång oftast i Europa? | 0) Blå / 1) Grön / 2) Röd / 3) Gul
+varb-0073 [Skyltar och tecken] Hur många uddar har Star of Life, den blå stjärnan på många ambulanser? | 0) Sex / 1) Åtta / 2) Fyra / 3) Fem
+varb-0074 [Symbolernas värld] Vilka två bokstäver i semaforalfabetet bildar den kända fredssymbolen? | 0) F och R / 1) P och C / 2) N och P / 3) N och D
+varb-0075 [Symbolernas värld] Vilken brittisk organisation använde i slutet av 1950-talet det märke som sedan blivit en allmän fredssymbol? | 0) Röda korset / 1) Amnesty International / 2) Campaign for Nuclear Disarmament / 3) Greenpeace
+varb-0076 [Symbolernas värld] Vad kallas piratflaggan med dödskalle? | 0) Union Jack / 1) Black Pearl / 2) Jolly Roger / 3) Blue Peter
+varb-0077 [Symbolernas värld] Vilket gammalt musikinstrument är symbol för postväsendet i de flesta europeiska länder? | 0) Klocka / 1) Trumpet / 2) Posthorn / 3) Lur
+varb-0078 [Märkt vara] Vad heter Nordens officiella miljömärkning, som funnits sedan 1989? | 0) Krav / 1) Svanen / 2) Bra miljöval / 3) EU-blomman
+varb-0079 [Märkt vara] Inom vilken union visar CE-märkningen att en produkt uppfyller kraven för att få säljas? | 0) Afrikanska unionen / 1) Europeiska unionen / 2) Eurasiska ekonomiska unionen / 3) Nordiska rådet
+varb-0080 [Tvättlappen] Vilken högsta temperatur tillåter tvättsymbolen för strykning med hög temperatur? | 0) 250 °C / 1) 120 °C / 2) 150 °C / 3) 200 °C
+varb-0081 [Förenta nationerna] Vilket datum firas FN-dagen? | 0) 24 oktober / 1) 10 december / 2) 9 maj / 3) 1 september
+varb-0082 [FN-huset] Hur många stater var medlemmar i FN när organisationen grundades 1945? | 0) 51 / 1) 75 / 2) 23 / 3) 100
+varb-0083 [Säkerhetsrådet] Hur många stater ingår sammanlagt i FN:s säkerhetsråd? | 0) 21 / 1) 5 / 2) 15 / 3) 10
+varb-0084 [Säkerhetsrådet] Hur långa mandatperioder har de icke-permanenta medlemmarna i FN:s säkerhetsråd? | 0) Ett år / 1) Fyra år / 2) Två år / 3) Fem år
+varb-0085 [Förenta nationerna] Vem var FN:s förste generalsekreterare, från 1946? | 0) Dag Hammarskjöld / 1) U Thant / 2) Kurt Waldheim / 3) Trygve Lie
+varb-0086 [FN-huset] Vilken organisation var FN:s föregångare mellan 1920 och 1946? | 0) Haagkonventionen / 1) Nationernas förbund / 2) Heliga alliansen / 3) Europarådet
+varb-0087 [Mänskliga rättigheter] Vilket år antog FN den allmänna förklaringen om de mänskliga rättigheterna? | 0) 1948 / 1) 1961 / 2) 1950 / 3) 1945
+varb-0088 [Domstolar] I vilken stad har både Internationella domstolen och Internationella brottmålsdomstolen sitt säte? | 0) Genève / 1) Strasbourg / 2) Haag / 3) Bryssel
+varb-0089 [Domstolar] I vilken byggnad har FN:s Internationella domstolen sitt säte? | 0) Fredspalatset / 1) Berlaymont / 2) Binnenhof / 3) Palais des Nations
+varb-0090 [Domstolar] I vilken stad hölls konferensen 1998 som skapade regelverket för Internationella brottmålsdomstolen? | 0) Paris / 1) Haag / 2) Rom / 3) Genève
+varb-0091 [FN-familjen] I vilken stad har Unesco sitt säte? | 0) Wien / 1) Rom / 2) Genève / 3) Paris
+varb-0092 [FN-familjen] I vilken stad har FN:s livsmedels- och jordbruksorganisation FAO sitt huvudkontor? | 0) New York / 1) Nairobi / 2) Genève / 3) Rom
+varb-0093 [FN:s fackorgan] I vilken stad har Internationella atomenergiorganet IAEA sitt huvudkontor? | 0) Haag / 1) Paris / 2) Genève / 3) Wien
+varb-0094 [FN:s fackorgan] Vilken organisation, i dag ett FN-organ, grundades redan 1919 och har sitt säte i Genève? | 0) Världshälsoorganisationen / 1) Världsbanken / 2) Internationella arbetsorganisationen / 3) Unicef
+varb-0095 [FN-familjen] Vilken FN-organisation har fått Nobels fredspris två gånger, 1954 och 1981? | 0) Unesco / 1) Unicef / 2) FN:s livsmedelsprogram / 3) FN:s flyktingkommissariat
+varb-0096 [FN-familjen] Vilken FN-organisation fick Nobels fredspris 2020 för sitt arbete mot hunger? | 0) FN:s flyktingkommissariat / 1) Världshälsoorganisationen / 2) Unicef / 3) FN:s livsmedelsprogram
+varb-0097 [Pengar och handel] Vilket handelsavtal från 1947 togs över av Världshandelsorganisationen WTO när den bildades 1995? | 0) OEEC / 1) Nafta / 2) Efta / 3) GATT
+varb-0098 [Pengar och handel] Vilken hjälpplan efter andra världskriget samordnade OEEC, föregångaren till OECD? | 0) Morgenthauplanen / 1) Schumanplanen / 2) Dawesplanen / 3) Marshallplanen
+varb-0099 [Pengar och handel] Vilket land ingick i gruppen 1997–2014, då G7 kallades G8? | 0) Brasilien / 1) Ryssland / 2) Indien / 3) Kina
+varb-0100 [Pengar och handel] I vilken stad har oljeexportländernas organisation Opec haft sitt högkvarter sedan 1965? | 0) Bagdad / 1) Genève / 2) Riyadh / 3) Wien
+varb-0101 [Försvarsallianser] Vilket år undertecknades Nordatlantiska fördraget, som skapade Nato? | 0) 1945 / 1) 1961 / 2) 1955 / 3) 1949
+varb-0102 [Försvarsallianser] Vilken artikel i Natofördraget säger att ett angrepp på ett medlemsland är ett angrepp mot alla? | 0) Artikel 1 / 1) Artikel 10 / 2) Artikel 42 / 3) Artikel 5
+varb-0103 [Försvarsallianser] Vilken militärallians bildade östblocket 1955 som motvikt till Nato? | 0) Moskvapakten / 1) Warszawapakten / 2) Comecon / 3) Kominform
+varb-0104 [Europa] I vilken stad har Europaparlamentet sitt officiella säte? | 0) Bryssel / 1) Frankfurt / 2) Strasbourg / 3) Luxemburg
+varb-0105 [Europa] I vilken stad har Europeiska unionens domstol sitt säte? | 0) Luxemburg / 1) Bryssel / 2) Strasbourg / 3) Haag
+varb-0106 [Regionala förbund] I vilken stad har Arabförbundet sitt huvudkontor? | 0) Damaskus / 1) Riyadh / 2) Kairo / 3) Amman
+varb-0107 [Regionala förbund] I vilken stad har Sydostasiatiska nationers förbund, Asean, sitt sekretariat? | 0) Singapore / 1) Jakarta / 2) Bangkok / 3) Manila
+varb-0108 [Världens samarbeten] Vilket land lämnade Samväldet 1949 när det blev republik? | 0) Irland / 1) Pakistan / 2) Indien / 3) Sydafrika
+varb-0109 [Världens samarbeten] I vilken schweizisk stad har Världspostföreningen sitt säte? | 0) Genève / 1) Basel / 2) Zürich / 3) Bern
+varb-0110 [Världens samarbeten] Vilken nuvarande FN-organisation bildades redan 1865 som International Telegraph Union? | 0) Internationella arbetsorganisationen / 1) Unesco / 2) Internationella teleunionen / 3) Världspostföreningen
+varb-0111 [Hjälporganisationer] Hur många gånger har Internationella rödakorskommittén fått Nobels fredspris? | 0) En / 1) Fem / 2) Två / 3) Tre
+varb-0112 [Hjälporganisationer] Vilken engelsk advokat grundade Amnesty International 1961? | 0) Bernard Kouchner / 1) William Booth / 2) Peter Benenson / 3) Eglantyne Jebb
+varb-0113 [Hjälporganisationer] Vem startade den första Rädda Barnen-organisationen, Save the Children, i London 1919? | 0) Florence Nightingale / 1) Eleanor Roosevelt / 2) Jane Addams / 3) Eglantyne Jebb
+varb-0114 [Hjälporganisationer] Från vilket land kom läkarna som grundade Läkare utan gränser 1971? | 0) Belgien / 1) Schweiz / 2) Frankrike / 3) Storbritannien
+varb-0115 [Hjälporganisationer] I vilket land har Världsnaturfonden WWF sitt huvudkontor? | 0) Storbritannien / 1) Nederländerna / 2) USA / 3) Schweiz
+varb-0116 [Föreningsliv] Vem grundade scoutrörelsen med ett läger på Brownsea Island 1907? | 0) Robert Baden-Powell / 1) Cecil Rhodes / 2) William Booth / 3) Thomas Hughes
+varb-0117 [Föreningsliv] I vilken stad grundades den första Rotaryklubben 1905? | 0) Boston / 1) New York / 2) Chicago / 3) London
+varb-0118 [Tidens enheter] Hur många år är ett millennium? | 0) 1 000 / 1) 100 / 2) 10 000 / 3) 500
+varb-0119 [Tidens enheter] Hur många år är ett decennium? | 0) Tolv / 1) Fem / 2) Hundra / 3) Tio
+varb-0120 [Romerska siffror] Vilket tal står den romerska siffran M för? | 0) 500 / 1) 100 / 2) 1 000 / 3) 1 000 000
+varb-0121 [Skärmar och mått] Vilken längdenhet anges tv-apparaters och mobiltelefoners skärmstorlek ofta i? | 0) Fot / 1) Tum / 2) Centimeter / 3) Millimeter
+varb-0122 [Termometern] Vilken temperaturenhet dominerar i vardagen i USA? | 0) Grader Fahrenheit / 1) Grader Réaumur / 2) Grader Celsius / 3) Kelvin
+varb-0123 [Räkna stycken] Hur många stycken är ett dussin? | 0) 13 / 1) 20 / 2) 12 / 3) 10
+varb-0124 [Flaggor som signaler] Vad visar man med en vit flagga, parlamentärflagga, i en väpnad konflikt? | 0) Att man väntar förstärkning / 1) Att man förklarar krig / 2) Att man kommer för att förhandla / 3) Att det finns smitta ombord
+varb-0125 [Flaggor som signaler] Vid vilka tillfällen är det vanligt att flagga på halv stång? | 0) Vid storm / 1) Vid bröllop / 2) Vid dödsfall och begravning / 3) Vid nationaldagen
+varb-0126 [Flaggor som signaler] Vilken färg har FN-flaggan? | 0) Vit med blått emblem / 1) Grön med vitt emblem / 2) Ljusblå med vitt emblem / 3) Mörkblå med guldstjärnor
+varb-0127 [Nätet] Vad kallas ett sökord som föregås av tecknet # på sociala medier? | 0) Tagline / 1) Hashtag / 2) Meme / 3) Emoji
+varb-0128 [Ring och larma] Vilket nödnummer används i USA och Kanada? | 0) 999 / 1) 112 / 2) 000 / 3) 911
+varb-0129 [Ring och larma] Vilket nödnummer hade Sverige innan 112 infördes 1996? | 0) 110 / 1) 90 000 / 2) 99 999 / 3) 000
+varb-0130 [Kongressen] Hur många senatorer har varje delstat i USA:s senat? | 0) Det beror på folkmängden / 1) Två / 2) Tre / 3) En
+varb-0131 [Kongressen] Hur lång är mandatperioden för en senator i USA? | 0) Fyra år / 1) Sex år / 2) Åtta år / 3) Två år
+varb-0132 [Kongressen] Hur många domare har USA:s högsta domstol? | 0) Sju / 1) Tolv / 2) Femton / 3) Nio
+varb-0133 [Presidentvalet] Hur många elektorer har det amerikanska elektorskollegiet haft sedan valet 1968? | 0) 270 / 1) 500 / 2) 538 / 3) 435
+varb-0134 [Presidentvalet] Hur många gånger kan man sedan 1951 väljas till USA:s president? | 0) Obegränsat / 1) Tre / 2) Två / 3) En
+varb-0135 [Presidentvalet] Vilket datum tillträder en nyvald amerikansk president sitt ämbete? | 0) 3 november / 1) 20 januari / 2) 1 januari / 3) 4 juli
+varb-0136 [Presidentvalet] På vilken veckodag hålls presidentvalet i USA? | 0) Tisdag / 1) Söndag / 2) Måndag / 3) Lördag
+varb-0137 [Makten i USA] På vilken adress ligger Vita huset i Washington? | 0) 10 Downing Street / 1) 1 Constitution Avenue / 2) 1600 Pennsylvania Avenue / 3) 221B Baker Street
+varb-0138 [Maktens adresser] Vilken adress i London är den brittiske premiärministerns officiella residens? | 0) Buckingham Palace / 1) 1 Whitehall / 2) 10 Downing Street / 3) 221B Baker Street
+varb-0139 [Maktens adresser] Vad heter den franske presidentens officiella residens i Paris? | 0) Louvren / 1) Élyséepalatset / 2) Palais-Royal / 3) Versailles
+varb-0140 [Maktens adresser] Vilken byggnad i Stockholm är säte för Sveriges regering? | 0) Arvfurstens palats / 1) Sagerska huset / 2) Riksdagshuset / 3) Rosenbad
+varb-0141 [Parlament] Vad heter Norges parlament? | 0) Alltinget / 1) Folketinget / 2) Stortinget / 3) Lagtinget
+varb-0142 [Parlament] Vilket lands parlament heter Cortes Generales? | 0) Portugal / 1) Mexiko / 2) Spanien / 3) Argentina
+varb-0143 [Parlament] Vad heter underhuset i Polens parlament? | 0) Duman / 1) Rada / 2) Sejm / 3) Sabor
+varb-0144 [Parlament] Vilket lands parlament heter Verchovna Rada? | 0) Ukraina / 1) Ryssland / 2) Belarus / 3) Bulgarien
+varb-0145 [Parlament] Vilken ö har parlamentet Tynwald, som påstås ha funnits sedan år 979? | 0) Isle of Man / 1) Isle of Wight / 2) Jersey / 3) Guernsey
+varb-0146 [Statsöverhuvuden] Vilket lands regeringschef kallas Taoiseach? | 0) Irlands / 1) Skottlands / 2) Islands / 3) Wales
+varb-0147 [Statsöverhuvuden] Hur många ledamöter har Schweiz regering, förbundsrådet? | 0) Fem / 1) Tolv / 2) Sju / 3) Nio
+varb-0148 [Statsöverhuvuden] Hur många personer delar på ämbetet som statschef i San Marino? | 0) En / 1) Tre / 2) Sju / 3) Två
+varb-0149 [Statsöverhuvuden] Vilken spansk biskop fick på 800-talet makten över Andorra, som han senare fick dela med en fransk greve? | 0) Biskopen av Zaragoza / 1) Biskopen av Toledo / 2) Biskopen av Urgell / 3) Biskopen av Barcelona
+varb-0150 [Europa] Vilket år röstade britterna i en folkomröstning för att lämna EU? | 0) 2019 / 1) 2008 / 2) 2016 / 3) 2012
+varb-0151 [Europa] Vilket land höll folkomröstningar om EU-medlemskap både 1972 och 1994? | 0) Sverige / 1) Norge / 2) Island / 3) Finland
+varb-0152 [Vid bordet] På vilken sida om tallriken placeras gaffeln vid en vanlig västerländsk dukning? | 0) Vänster / 1) Ovanför / 2) Höger / 3) På tallriken
+varb-0153 [Vid bordet] I vilket av dessa länder placeras gaffeln till höger om tallriken vid formella dukningar? | 0) Frankrike / 1) Storbritannien / 2) Italien / 3) Turkiet
+varb-0154 [Klädkod] Vilken engelsk benämning har klädkoden för smoking? | 0) Smart casual / 1) White tie / 2) Black tie / 3) Morning dress
+varb-0155 [Klädkod] Vilken brittisk kung påstås ha introducerat rökrocken, smokingens föregångare, innan han blev kung? | 0) Vilhelm IV / 1) Georg V / 2) Edvard VII / 3) Edvard VIII
+varb-0156 [Klädkod] Efter vad har smokingen fått sitt amerikanska namn tuxedo? | 0) En indianstam / 1) En klubb i Tuxedo Park / 2) En hästkapplöpning / 3) En skräddare i New York
+varb-0157 [Klädkod] Vilken högtidsdräkt för herrar är avsedd att bäras dagtid, till exempel vid bröllop? | 0) Frack / 1) Jackett / 2) Smoking / 3) Kavaj
+varb-0158 [Klädkod] Vad bär män om högtidsdräkt är påbjuden på kvällen enligt svensk klädkod? | 0) Frack / 1) Smoking / 2) Mörk kostym / 3) Kavaj
+varb-0159 [Tilltal och hälsning] Vad kallas den traditionella hälsningsgesten där kvinnor och flickor böjer på knäna? | 0) Reverens / 1) Knäfall / 2) Bugning / 3) Nigning
+varb-0160 [Vidskepelse] Vilket tal undviks ofta i Kina, Japan och Korea eftersom det låter som ordet för död? | 0) Sju / 1) Tretton / 2) Fyra / 3) Nio
+varb-0161 [Nätvett] Hur kan det uppfattas om man skriver ett inlägg på nätet med bara versaler? | 0) Att man skriker / 1) Att man skämtar / 2) Att man är ironisk / 3) Att man viskar
+varb-0162 [Artighet] Vad skulle mottagaren av dricks ursprungligen göra med slanten, enligt traditionen? | 0) Dricka en skål för givaren / 1) Köpa bröd till familjen / 2) Spara den till vintern / 3) Lägga den i kyrkans kollekt
+varb-0163 [Tilltal och hälsning] Vem förknippas mest med du-reformen, sedan han 1967 meddelade att han tänkte säga du till alla? | 0) Bror Rexed / 1) Olof Palme / 2) Gunnar Myrdal / 3) Tage Erlander
+varb-0164 [Artighet] I vilket land blev visitkort vanliga under 1600-talet, som ett sätt att förenkla aristokratins artighetsvisiter? | 0) Frankrike / 1) England / 2) Spanien / 3) Nederländerna
+varb-0165 [Tilltal och hälsning] Vilken hälsningsgest, där man böjer överkroppen, är vanlig bland både män och kvinnor i många östasiatiska kulturer? | 0) Kindpuss / 1) Nigning / 2) Bugning / 3) Handskakning
+varb-0166 [Tidszoner] Över hur många tidszoner sträcker sig Ryssland? | 0) Nio / 1) Elva / 2) Fjorton / 3) Sju
+varb-0167 [Almanackan] Vilken akademi har tagit fram den svenska namnsdagslängden sedan 2001? | 0) Kungliga Vetenskapsakademien / 1) Kungliga Musikaliska Akademien / 2) Vitterhetsakademien / 3) Svenska Akademien
+varb-0168 [Metersystemet] I vilket land har metersystemet fått särskilt litet genomslag i vardagen? | 0) Australien / 1) USA / 2) Kanada / 3) Storbritannien
+varb-0169 [Typografi] Vilken måttenhet anger man bokstävers storlek i inom typografin? | 0) Grad / 1) Tum / 2) Pixel / 3) Punkt
+varb-0170 [Ädelmetaller] Vad garanterar en kontrollstämpel i ett föremål av guld eller silver? | 0) Föremålets ålder / 1) Försäkringsvärdet / 2) Att det är handgjort / 3) Metallens finhalt
+varb-0171 [Vägmärken] Vilken form har varningsmärken i nästan hela Europa? | 0) Cirkel / 1) Kvadrat / 2) Åttahörning / 3) Triangel
+varb-0172 [Trafikskyltar] Vilken bakgrundsfärg har varningsmärken i Sverige och Finland, till skillnad från de flesta europeiska länder? | 0) Blå / 1) Orange / 2) Vit / 3) Gul
+varb-0173 [Trafikskyltar] Vad heter figuren på det svenska vägmärket för övergångsställe? | 0) Herr Zebra / 1) Gubben Gul / 2) Herr Gårman / 3) Herr Gående
+varb-0174 [Trafikljuset] I vilket land skapades trafikljusgubben Ampelmännchen, med hatt, år 1961? | 0) Schweiz / 1) Västtyskland / 2) Östtyskland / 3) Österrike
+varb-0175 [Märkt vara] Vilken färg har ramen på de faropiktogram som enligt FN:s system GHS märker farliga kemikalier? | 0) Orange / 1) Röd / 2) Gul / 3) Svart
+varb-0176 [I bokhyllan] I vilket land skapades bokens identifieringssystem ISBN år 1966? | 0) Storbritannien / 1) Tyskland / 2) Frankrike / 3) USA
+varb-0177 [Säkerhetsrådet] Vilket av dessa länder är permanent medlem i FN:s säkerhetsråd? | 0) Indien / 1) Frankrike / 2) Tyskland / 3) Japan
+varb-0178 [FN-huset] Vilken byggnad i Genève, tidigare Nationernas förbunds högkvarter, tog FN över 1946? | 0) Palais de l'Europe / 1) Fredspalatset / 2) Wilsonpalatset / 3) Nationernas palats
+varb-0179 [Försvarsallianser] Vilket land tog president de Gaulle 1966 ur Natos militära samarbete? | 0) Turkiet / 1) Frankrike / 2) Grekland / 3) Spanien
+varb-0180 [Europa] Vilket år tilldelades Europeiska unionen Nobels fredspris? | 0) 2002 / 1) 2019 / 2) 2012 / 3) 1993
+varb-0181 [EU-kunskap] Hur länge innehar ett medlemsland ordförandeskapet i Europeiska unionens råd? | 0) Två år / 1) Sex månader / 2) Tre månader / 3) Ett år
+varb-0182 [EU-kunskap] Hur ofta hålls val till Europaparlamentet? | 0) Vart femte år / 1) Vart sjätte år / 2) Vart tredje år / 3) Vart fjärde år
+varb-0183 [Mänskliga rättigheter] Vilken organisation står bakom Europakonventionen om de mänskliga rättigheterna från 1950? | 0) Europeiska unionen / 1) Europarådet / 2) Nato / 3) OSSE
+varb-0184 [Hjälporganisationer] Vilken amerikansk komiker blev Unicefs förste goodwillambassadör 1953? | 0) Bob Hope / 1) Danny Kaye / 2) Jerry Lewis / 3) Charlie Chaplin
+varb-0185 [Regionala förbund] I vilken stad antogs 1996 den deklaration som bildade Arktiska rådet? | 0) Rovaniemi / 1) Reykjavik / 2) Ottawa / 3) Tromsø
+varb-0186 [Regionala förbund] Efter vilken huvudstad är fördraget som grundade det sydamerikanska samarbetet Mercosur 1991 uppkallat? | 0) Buenos Aires / 1) Montevideo / 2) Asunción / 3) Brasília
+varb-0187 [Norden tillsammans] Vilket nordiskt samarbete ger nordbor rätt att resa inom Norden utan pass? | 0) Helsingforsavtalet / 1) Nordiska rådet / 2) Nordiska passunionen / 3) Schengenavtalet
+varb-0188 [Folkvalda församlingar] Vilket nordiskt land har haft ett parlament med bara en kammare sedan 1906? | 0) Finland / 1) Danmark / 2) Sverige / 3) Norge
+varb-0189 [Folkvalda församlingar] Vad heter Finlands riksdag på finska? | 0) Eduskunta / 1) Storting / 2) Riigikogu / 3) Saeima
+varb-0190 [Folkvalda församlingar] Vad heter Japans parlament på japanska? | 0) Bakufu / 1) Kokkai / 2) Daimyo / 3) Shogunat
+varb-0191 [Folkvalda församlingar] Vad heter det brittiska parlamentets överhus på engelska? | 0) House of Peers / 1) House of Lords / 2) House of Keys / 3) House of Commons
+varb-0192 [Rösta] I vilket av dessa länder är det plikt att rösta i allmänna val? | 0) Australien / 1) USA / 2) Storbritannien / 3) Sverige
+varb-0193 [Rösta] I vilken månad hålls ordinarie riksdagsval i Sverige? | 0) Juni / 1) Maj / 2) Oktober / 3) September
+varb-0194 [Tilltal och hälsning] Vilken hand griper man om vid en vanlig handskakning? | 0) Vänster hand / 1) Båda händerna / 2) Höger hand / 3) Den som är närmast
+varb-0195 [Månadens dagar] Hur många dagar har april? | 0) 28 / 1) 30 / 2) 29 / 3) 31
+varb-0196 [Veckans dagar] Vilken veckodag är i Norden uppkallad efter solen? | 0) Onsdag / 1) Söndag / 2) Måndag / 3) Lördag
+varb-0197 [Världens kalendrar] Vilket land har Sakakalendern som ett av sina två officiella kalendersystem? | 0) Indien / 1) Nepal / 2) Sri Lanka / 3) Thailand
+varb-0198 [Världens kalendrar] Vilket år i den thailändska solkalendern motsvarar det gregorianska året 2025? | 0) 1446 / 1) 5785 / 2) 2025 / 3) 2568
+varb-0199 [Gamla och nya stilen] Vad kallas datum enligt den äldre julianska kalendern i svensk historieskrivning? | 0) Romerska stilen / 1) Kyrkostilen / 2) Gamla stilen / 3) Bondestilen
+varb-0200 [Sommartid] Vilken engelsk minnesramsa används i USA för hur klockan ställs om vår och höst? | 0) Spring forward, fall back / 1) Early bird, late owl / 2) Up in May, down in fall / 3) Tick tock, turn the clock
+varb-0201 [Tum och fot] Hur många tum går det på en engelsk fot? | 0) 12 / 1) 10 / 2) 16 / 3) 8
+varb-0202 [Ytor och volymer] Hur många kvadratmeter är en ar? | 0) 100 / 1) 1 000 / 2) 10 000 / 3) 10
+varb-0203 [Ytor och volymer] Hur många liter är en hektoliter? | 0) 10 / 1) 50 / 2) 100 / 3) 1 000
+varb-0204 [Trafikskyltar] Vilket utseende har förbudsmärken, till exempel för förbud mot omkörning? | 0) Trekantiga med röd ram / 1) Runda med röd ram / 2) Fyrkantiga och blå / 3) Runda och helt blå
+varb-0205 [Trafikskyltar] Vilken färg har påbudsmärken i nästan hela Europa? | 0) Gul / 1) Blå / 2) Röd / 3) Grön
+varb-0206 [Trafikljuset] Vilka två färger kunde världens första trafikljus från 1868 visa? | 0) Rött och vitt / 1) Rött och grönt / 2) Rött och gult / 3) Gult och grönt
+varb-0207 [Tecken och symboler] Vad kallas tecknet §, som används för att märka avsnitt i lagtext? | 0) Styckemärke / 1) Paragraftecken / 2) Lagstreck / 3) Kapitelkors
+varb-0208 [Tecken och symboler] Vad betyder symbolen ®, ett inringat R, efter ett namn? | 0) Reklamfinansierad / 1) Reserverat namn / 2) Rättigheter förbehållna / 3) Registrerat varumärke
+varb-0209 [Tecken och symboler] Vad står ett upphöjt TM efter ett namn eller en logotyp för? | 0) Trade Mark, varumärke / 1) Tested Material / 2) Trusted Member / 3) Total Merit
+varb-0210 [Tecken och symboler] Vilket tecken kallas på svenska bland annat brädgård? | 0) * / 1) & / 2) @ / 3) #
+varb-0211 [Märkt vara] Vad visar energimärkningen på till exempel en kyl eller en tvättmaskin? | 0) Hur energikrävande varan är / 1) Hur bullrig varan är / 2) Var varan är tillverkad / 3) Hur länge garantin gäller
+varb-0212 [Märkt vara] Vad syftar produktmärkningen Fairtrade till att förbättra? | 0) Odlares och anställdas villkor i fattiga länder / 1) Djurens välfärd på gårdar / 2) Förpackningarnas återvinning / 3) Matens näringsvärde
+varb-0213 [Märkt vara] Vad är Blå Flagg, som kan hissas vid badplatser och småbåtshamnar? | 0) En flagga för stängt bad / 1) En miljöutmärkelse / 2) Ett tecken på att badvakt finns / 3) En varning för maneter
+varb-0214 [FN-familjen] Vilken FN-organisation har som syfte att alla människor ska uppnå så god hälsa som möjligt? | 0) Unicef / 1) Unesco / 2) FAO / 3) WHO
+varb-0215 [Försvarsallianser] Vilket år blev Finland medlem i Nato? | 0) 2009 / 1) 2024 / 2) 2023 / 3) 1995
+varb-0216 [Statsskick] Vad kallas ett statsskick där statschefen är en monark, till exempel en kung? | 0) Oligarki / 1) Republik / 2) Teokrati / 3) Monarki
+varb-0217 [Statsskick] Från vilket latinskt uttryck, ungefär 'allmän sak', kommer ordet republik? | 0) Pax romana / 1) Rex publicus / 2) Vox populi / 3) Res publica
+varb-0218 [Statsskick] Vad kallas en regering som saknar egen majoritet i parlamentet? | 0) Samlingsregering / 1) Expeditionsregering / 2) Övergångsregering / 3) Minoritetsregering
+varb-0219 [Statsskick] Vad kallas verktyget som en folkvald församling kan använda för att avsätta en regering eller en minister? | 0) Interpellation / 1) Misstroendeförklaring / 2) Votering / 3) Veto
+varb-0220 [Rösta] Vad kallas en folkomröstning också, med ett latinskt ord? | 0) Referendum / 1) Kvorum / 2) Konsensus / 3) Mandat
+varb-0221 [Kongressen] Vem är ordförande i USA:s senat? | 0) Högsta domstolens ordförande / 1) Utrikesministern / 2) Presidenten / 3) Vicepresidenten
+varb-0222 [Presidentvalet] Hur lång är en amerikansk presidents mandatperiod? | 0) Fem år / 1) Sex år / 2) Fyra år / 3) Åtta år
+varb-0223 [Ring och larma] Vilket telefonnummer ringer man i Sverige för att kontakta polisen när det inte är akut? | 0) 114 14 / 1) 113 13 / 2) 112 / 3) 1177
+varb-0224 [Ring och larma] Vilket nummer ringer man i Sverige för sjukvårdsrådgivning? | 0) 1919 / 1) 1177 / 2) 114 14 / 3) 112
+varb-0225 [Inbjudan] Vad betyder förkortningen o.s.a. på en svensk inbjudan? | 0) Om sällskap anmäls / 1) Om svar anhålles / 2) Ordinarie sällskapsattiralj / 3) Officiell samling anordnas
+varb-0226 [Månadens dagar] Hur många dagar har februari ett vanligt år, när det inte är skottår? | 0) 28 / 1) 29 / 2) 30 / 3) 27
+varb-0227 [Tidens enheter] Hur många år är ett sekel? | 0) 100 / 1) 1 000 / 2) 50 / 3) 10
+varb-0228 [Sommartid] Hur mycket skiljer sommartiden från normaltiden? | 0) En timme / 1) Tio minuter / 2) Två timmar / 3) En halvtimme
+varb-0229 [Långa avstånd] Ungefär hur lång är en engelsk mil? | 0) 1 km / 1) 1,2 km / 2) 1,6 km / 3) 2 km
+varb-0230 [Tum och fot] Ungefär hur lång är en yard? | 0) 75 cm / 1) 1 m 50 cm / 2) 1 m 20 cm / 3) 91 cm
+varb-0231 [Symbolernas värld] Vad är hjärtsymbolen ♥ oftast en symbol för? | 0) Kärlek / 1) Hopp / 2) Fred / 3) Hälsa
+varb-0232 [Symbolernas värld] Vad betecknar en olivkvist i heraldiken? | 0) Visdom / 1) Fred / 2) Seger / 3) Rikedom
+varb-0233 [Band för en sak] Kampen mot vilken sjukdom symboliseras av det rosa bandet, Pink Ribbon? | 0) Malaria / 1) Diabetes / 2) Bröstcancer / 3) Hjärtinfarkt
+varb-0234 [Band för en sak] Solidaritet med människor som lever med vilken sjukdom symboliseras av det röda bandet? | 0) Polio / 1) Tuberkulos / 2) Leukemi / 3) Hiv och aids
+varb-0235 [Allas rätt] Vad kallas principen att alla har rätt att ta del av allmänna handlingar som inte är sekretessbelagda? | 0) Meddelarfriheten / 1) Offentlighetsprincipen / 2) Legalitetsprincipen / 3) Allemansrätten
+varb-0236 [Trafikskyltar] För vilket stort djur finns varningsskyltar i bland annat Sverige, Finland, Norge, Estland och Ryssland? | 0) Lodjur / 1) Visent / 2) Varg / 3) Älg
+varb-0237 [Maktens adresser] Vilken fästning i Moskva är hem för den ryska regeringen och presidenten? | 0) Lubjanka / 1) Kitaj-gorod / 2) Peterhof / 3) Kreml
+varb-0238 [Säkerhetsrådet] Vad betyder det latinska ordet veto? | 0) Jag avstår / 1) Jag förbjuder / 2) Jag väljer / 3) Jag röstar
+varb-0239 [FN-huset] Vilken kris ledde till att FN:s första fredsbevarande styrka bildades 1956? | 0) Kubakrisen / 1) Suezkrisen / 2) Kongokrisen / 3) Koreakriget
+varb-0240 [Tidszoner] Vilket av dessa länder har en tid som avviker en halvtimme från de vanliga hela timmarna mot UTC? | 0) Turkiet / 1) Egypten / 2) Saudiarabien / 3) Iran
+varb-0241 [Sju dagar] Vilken veckodag räknas allmänt som veckans första i bland annat USA, Kanada och Japan? | 0) Söndag / 1) Fredag / 2) Lördag / 3) Måndag
+varb-0242 [Regionala förbund] Vilket ord togs 1949 bort ur namnet på Samväldet för att visa att Storbritannien inte har någon särställning? | 0) Engelska / 1) Kungliga / 2) Imperiala / 3) Brittiska
+varb-0243 [Statsöverhuvuden] I vilket land består förbundsförsamlingen av Nationalrådet och Ständerrådet? | 0) Schweiz / 1) Tyskland / 2) Belgien / 3) Österrike
+varb-0244 [FN-huset] Vilket FN-organ beslutar om nya medlemsländer, efter att säkerhetsrådet tillstyrkt? | 0) Sekretariatet / 1) Generalförsamlingen / 2) Ekonomiska och sociala rådet / 3) Internationella domstolen
+varb-0245 [Tidszoner] Vilken tid har Island valt att använda som normaltid sedan 1968? | 0) UTC+1 / 1) UTC+2 / 2) UTC−1 / 3) UTC
+varb-0246 [FN-familjen] I vilken stad har FN:s flyktingkommissariat UNHCR sitt säte? | 0) Wien / 1) Bryssel / 2) New York / 3) Genève
+varb-0247 [Vid pumpen] Hur många quarts går det på en gallon? | 0) Sex / 1) Två / 2) Åtta / 3) Fyra
+varb-0248 [Skyltar och tecken] Vilken symbol finns i mitten av Star of Life, den blå stjärnan som märker ambulanssjukvård? | 0) En duva / 1) En våg / 2) Asklepiosstaven / 3) Ett rött kors
+varb-0249 [FN-huset] Vilken titel har den högsta tjänstemannen som leder FN-sekretariatet? | 0) Ordförande / 1) Kansler / 2) Generalsekreterare / 3) Generaldirektör
+varb-0250 [Barnens FN] Vilket år grundades FN:s barnfond Unicef? | 0) 1959 / 1) 1965 / 2) 1945 / 3) 1946

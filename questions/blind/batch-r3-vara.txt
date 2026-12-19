@@ -1,0 +1,260 @@
+vara-0001 [Julens ursprung] I vilken stad var Sankt Nikolaus, en av jultomtens förebilder, ärkebiskop? | 0) Bari / 1) Antiokia / 2) Efesos / 3) Myra
+vara-0002 [Helgondagar] Vilket datum är Sankt Nikolaus festdag? | 0) 13 december / 1) 1 december / 2) 6 december / 3) 11 november
+vara-0003 [Julens figurer] Vilket varuhus lät 1939 skapa sagan om renen Rudolf med röda mulen? | 0) Macy's / 1) Montgomery Ward / 2) Sears / 3) Woolworth
+vara-0004 [Julgranen] I vilket land har den moderna julgranen sitt ursprung? | 0) England / 1) Sverige / 2) Tyskland / 3) Nederländerna
+vara-0005 [Julgranen] Var stod den första dokumenterade julgranen inomhus i Sverige, år 1741? | 0) På en herrgård i Södermanland / 1) På Stockholms slott / 2) I Uppsala domkyrka / 3) På ett värdshus i Göteborg
+vara-0006 [Julpost] Vilket år gjordes det första julkortet i England? | 0) 1843 / 1) 1795 / 2) 1871 / 3) 1902
+vara-0007 [Alpernas advent] Vilken djävulslik gestalt följer Sankt Nikolaus i bland annat Österrike och Bayern? | 0) Befana / 1) Krampus / 2) Grýla / 3) Baba Jaga
+vara-0008 [Holländsk jul] Från vilket land anländer Sinterklaas med ångbåt till Nederländerna varje november? | 0) Turkiet / 1) Italien / 2) Spanien / 3) Belgien
+vara-0009 [Rysk nyårsfest] Vad heter Farbror Frosts barnbarn, som följer honom när han delar ut nyårsklappar? | 0) Snödrottningen / 1) Isprinsessan / 2) Snöflickan / 3) Vinterbruden
+vara-0010 [Rysk nyårsfest] Vilken kväll delar Farbror Frost, Ded Moroz, traditionellt ut presenter i Ryssland? | 0) Julafton / 1) Trettondagsafton / 2) Nikolausafton / 3) Nyårsafton
+vara-0011 [Julkalendern] Vilket land visade 1962 den första tv-julkalendern utanför Sverige? | 0) Danmark / 1) Norge / 2) Finland / 3) Tyskland
+vara-0012 [Julkalendern] Vad gjorde man i protestantiska Tyskland för att räkna dagarna till jul, innan julkalendern fanns? | 0) Tände ett ljus i fönstret / 1) Knöt en knut på ett snöre / 2) Ett kritstreck på dörren varje dag / 3) Åt en pepparkaka varje kväll
+vara-0013 [Isländsk folktro] Vilka slukar julkatten i isländsk folktro? | 0) De som inte ätit julgröt / 1) De som somnat före midnatt / 2) De som inte fått nya kläder till jul / 3) De som glömt att tända ljus
+vara-0014 [Brittisk jul] Vad kallas annandag jul i Storbritannien? | 0) Twelfth Night / 1) Plough Monday / 2) Boxing Day / 3) Stir-up Sunday
+vara-0015 [Helgondagar] Vilket helgon firas på annandag jul? | 0) Nikolaus / 1) Lucia / 2) Martin / 3) Stefanus
+vara-0016 [Trettondagen] Vad betyder namnet epifania, som trettondedag jul också kallas? | 0) Uppenbarelse / 1) Återkomst / 2) Ljusfest / 3) Konungadag
+vara-0017 [De vise männen] Varför har man i västlig tradition antagit att de vise männen var just tre? | 0) Bibeln säger det / 1) De gav tre gåvor / 2) De red på tre kameler / 3) De följde tre stjärnor
+vara-0018 [Fransk jul] Vad betyder bûche i det franska julbakverket bûche de Noël? | 0) Stubbe / 1) Rulle / 2) Krona / 3) Vedträ
+vara-0019 [Brittisk jul] Vad hälls ofta över en Christmas pudding innan den flamberas? | 0) Whisky / 1) Gin / 2) Brandy / 3) Portvin
+vara-0020 [Julbordet] I vilken stad sålde sötsakstillverkaren Tom Smith 1847 de första smällkaramellerna? | 0) Paris / 1) Edinburgh / 2) London / 3) Wien
+vara-0021 [Julbordet] Vad bär man ofta på huvudet efter att ha dragit en engelsk smällkaramell? | 0) En papperskrona / 1) En tomteluva / 2) En mistelkrans / 3) En ljuskrona
+vara-0022 [Julseder] Vad ska två personer göra som hamnar under en mistel vid jul? | 0) Kyssa varandra / 1) Skåla / 2) Byta en gåva / 3) Sjunga en sång
+vara-0023 [Jul i Mexiko] Hur många kvällar varar den mexikanska jultraditionen Las Posadas? | 0) Tre / 1) Sju / 2) Tolv / 3) Nio
+vara-0024 [Julmarknader] Vilken stad har en av Tysklands äldsta julmarknader, Striezelmarkt, med anor från 1434? | 0) Nürnberg / 1) Dresden / 2) München / 3) Lübeck
+vara-0025 [Julmarknader] Vad heter julmarknaden i Strasbourg, som började 1570? | 0) Striezelmarkt / 1) Marché de Noël d'Alsace / 2) Weihnachtsdorf / 3) Christkindelsmärik
+vara-0026 [Julsånger] I vilket land framfördes julsången Stilla natt första gången, julafton 1818? | 0) Österrike / 1) Tyskland / 2) Schweiz / 3) England
+vara-0027 [Julsånger] Vilket instrument ackompanjerade Stilla natt när den framfördes första gången 1818? | 0) Orgel / 1) Gitarr / 2) Fiol / 3) Piano
+vara-0028 [Vinterdrycker] Vad kallas det varma kryddade vinet glögg i tysktalande länder? | 0) Glühwein / 1) Feuerzangenbowle / 2) Eierpunsch / 3) Federweißer
+vara-0029 [Vinterdrycker] Från vilket äldre verb kommer ordet glögg? | 0) Glödga / 1) Glugga / 2) Glimma / 3) Glöda upp
+vara-0030 [Svensk jul] Vilken svensk stad är känd för sin jättelika julbock av halm, som ofta bränns ned? | 0) Mora / 1) Falun / 2) Sundsvall / 3) Gävle
+vara-0031 [Svensk jul] Vad betyder det finska ordet joulupukki ordagrant? | 0) Julgubbe / 1) Julgran / 2) Julbock / 3) Julstjärna
+vara-0032 [Julens ursprung] Vilket nederländskt namn är det amerikanska Santa Claus baserat på? | 0) Kerstman / 1) Sint-Maarten / 2) Klaas Vaak / 3) Sinterklaas
+vara-0033 [Julens ursprung] Vilken reklamtecknare skapade Coca-Colas berömda jultomtebilder på 1930-talet? | 0) Norman Rockwell / 1) Thomas Nast / 2) Haddon Sundblom / 3) Walt Disney
+vara-0034 [Halloween] Vad betyder namnet halloween ursprungligen? | 0) De dödas natt / 1) Skördens slut / 2) Häxornas kväll / 3) Alla helgons afton
+vara-0035 [Halloween] I vilka länder har halloween sitt ursprung? | 0) Irland och Skottland / 1) USA och Kanada / 2) England och Wales / 3) Frankrike och Belgien
+vara-0036 [Halloween] Vilken keltisk högtid anses vara en av halloweens rötter? | 0) Beltane / 1) Samhain / 2) Imbolc / 3) Lughnasadh
+vara-0037 [Pumpalyktor] Vad gjorde man ursprungligen halloweenlyktor av på Irland, innan pumpan tog över? | 0) Meloner / 1) Rovor och kålrötter / 2) Lerkrukor / 3) Äpplen
+vara-0038 [Pumpalyktor] Vem bär enligt irländsk sägen den lykta som gett namn åt jack-o'-lantern? | 0) En sjöman som förliste / 1) En munk som gick vilse / 2) En snål smed som lurat djävulen / 3) En häxa som jagades bort
+vara-0039 [Nya seder] Under vilket årtionde började halloween på allvar lanseras i Sverige? | 0) 1950-talet / 1) 1990-talet / 2) 1970-talet / 3) 2010-talet
+vara-0040 [De dödas dag] I vilket land firas de dödas dag, Día de los Muertos, som en av de största högtiderna? | 0) Spanien / 1) Peru / 2) Brasilien / 3) Mexiko
+vara-0041 [De dödas dag] Vilken blomma anses locka de dödas själar med sin doft under Mexikos de dödas dag? | 0) Tagetes / 1) Ros / 2) Lilja / 3) Krysantemum
+vara-0042 [De dödas dag] Vad kallas altaren med offergåvor som familjer bygger till de dödas dag i Mexiko? | 0) Calaveras / 1) Ofrendas / 2) Piñatas / 3) Retablos
+vara-0043 [De dödas dag] Vem skapade ursprungligen den eleganta skelettfiguren La Catrina? | 0) Diego Rivera / 1) Frida Kahlo / 2) José Guadalupe Posada / 3) Rufino Tamayo
+vara-0044 [De dödas dag] Vilka minns man i första hand den 1 november under Mexikos de dödas dag? | 0) Barn som har dött / 1) Stupade soldater / 2) Förfäder i sju led / 3) Helgon och martyrer
+vara-0045 [Allhelgona] Vilket år flyttades alla helgons dag i Sverige till en lördag? | 0) 1772 / 1) 1901 / 2) 1953 / 3) 1972
+vara-0046 [Thanksgiving] Vilken dag firas thanksgiving i USA? | 0) Sista torsdagen i oktober / 1) Första måndagen i november / 2) Andra söndagen i november / 3) Fjärde torsdagen i november
+vara-0047 [Thanksgiving] När firar Kanada sin thanksgiving? | 0) Fjärde torsdagen i november / 1) Första söndagen i september / 2) Sista fredagen i oktober / 3) Andra måndagen i oktober
+vara-0048 [Thanksgiving] Vilket år hölls det som brukar kallas den första thanksgiving, med pilgrimerna? | 0) 1492 / 1) 1621 / 2) 1588 / 3) 1776
+vara-0049 [Thanksgiving] Vad heter Sveriges motsvarighet till thanksgiving, som infaller andra söndagen i oktober? | 0) Skördedagen / 1) Mickelsmäss / 2) Tacksägelsedagen / 3) Kyndelsmäss
+vara-0050 [Skottland] Vad heter Skottlands firande av nyårsafton? | 0) Burns Night / 1) Beltane / 2) Up Helly Aa / 3) Hogmanay
+vara-0051 [Nyår] Vilken sång förknippas starkt med det skotska nyårsfirandet Hogmanay? | 0) Auld Lang Syne / 1) Scotland the Brave / 2) Loch Lomond / 3) Flower of Scotland
+vara-0052 [Nyår] Vilken engelsk diktare skrev Nyårsklockan, som läses på Skansen strax före tolvslaget? | 0) Alfred Tennyson / 1) Lord Byron / 2) William Wordsworth / 3) Robert Burns
+vara-0053 [Kinesiskt nyår] Vad kallas det kinesiska nyåret också? | 0) Lyktfesten / 1) Vårfesten / 2) Månfesten / 3) Drakbåtsfesten
+vara-0054 [Kinesiskt nyår] Varför är fisk en obligatorisk rätt vid kinesiskt nyår i stora delar av Kina? | 0) Fisken symboliserar kejsaren / 1) Fisk skrämmer bort onda andar / 2) Fisk var nyårsgudens favoriträtt / 3) Ordet låter som ordet för överflöd
+vara-0055 [Kinesiskt nyår] Vilken siffra bör helst ingå i nyårspengen som kinesiska barn får i ett rött kuvert? | 0) 4 / 1) 7 / 2) 8 / 3) 9
+vara-0056 [Kinesiskt nyår] Vilken färg har kuvertet som kinesiska barn får sina nyårspengar i? | 0) Rött / 1) Gult / 2) Vitt / 3) Grönt
+vara-0057 [Asiens nyår] Vad heter det vietnamesiska nyåret? | 0) Tết / 1) Songkran / 2) Losar / 3) Seollal
+vara-0058 [Asiens nyår] Vad kastar man på varandra när Thailand firar nyåret Songkran? | 0) Färgpulver / 1) Vatten / 2) Ris / 3) Blomblad
+vara-0059 [Asiens nyår] I vilken månad firas det thailändska nyåret Songkran? | 0) Januari / 1) April / 2) Februari / 3) Oktober
+vara-0060 [Persiskt nyår] Vid vilken tidpunkt infaller det persiska nyåret nouruz? | 0) Vintersolståndet / 1) Sommarsolståndet / 2) Höstdagjämningen / 3) Vårdagjämningen
+vara-0061 [Persiskt nyår] Vad betyder ordet nouruz på persiska? | 0) Nytt ljus / 1) Ny dag / 2) Ny vår / 3) Ny eld
+vara-0062 [Persiskt nyår] På vilken bokstav ska de sju sakerna på det persiska nyårsbordet haft sin börja? | 0) N / 1) A / 2) H / 3) S
+vara-0063 [Persiskt nyår] Vad hoppar man över under den persiska eldfesten före nyår? | 0) Små eldar / 1) Rep / 2) Vattenpölar / 3) Halmkärvar
+vara-0064 [Ljusfesten] Vad betyder namnet på den hinduiska högtiden diwali? | 0) Färgernas fest / 1) Skyddets band / 2) Nio nätter / 3) Rad av ljus
+vara-0065 [Ljusfesten] Vems återkomst till Ayodhya högtidlighåller många hinduer under diwali? | 0) Krishna / 1) Rama / 2) Buddha / 3) Ganesha
+vara-0066 [Indiska högtider] Vilken hinduisk högtid kallas färgernas fest? | 0) Diwali / 1) Onam / 2) Pongal / 3) Holi
+vara-0067 [Indiska högtider] Vad tänds första dagen av holi, som symbol för brännandet av Holika? | 0) Tusen oljelampor / 1) En rad med facklor / 2) Ett fyrverkeri / 3) En vårbrasa
+vara-0068 [Syskonfest] Vad knyter en syster kring sin brors handled under den hinduiska högtiden raksha bandhan? | 0) Ett guldarmband / 1) En blomkrans / 2) Ett rött band av siden / 3) En helig tråd
+vara-0069 [Vallfärder] Vilken vallfärd räknas som världens största och hålls fyra gånger på tolv år i Indien? | 0) Kumbh Mela / 1) Hajj / 2) Arbain / 3) Rath Yatra
+vara-0070 [Buddhism] Vilka tre händelser i Buddhas liv firas under högtiden vesak? | 0) Födelse, giftermål och död / 1) Födelse, uppvaknande och död / 2) Flykt, fasta och uppvaknande / 3) Första predikan, resa och död
+vara-0071 [Påskharen] I vilket land uppstod traditionen med påskharen som gömmer ägg? | 0) England / 1) Nederländerna / 2) USA / 3) Tyskland
+vara-0072 [Påsken] Vad betyder det hebreiska ordet pesach, som gett påsken dess namn? | 0) Befria / 1) Passera / 2) Uppstå / 3) Offra
+vara-0073 [Äggfärgning] Vilken färg får ett ägg som kokas tillsammans med lökskal? | 0) Gulaktig / 1) Blåaktig / 2) Grönaktig / 3) Svart
+vara-0074 [Påsken] Varför fanns det enligt traditionen ett överskott av ägg till påsk? | 0) Hönsen värper mest på våren / 1) Man åt inga ägg under fastan / 2) Kyrkan samlade in ägg som skatt / 3) Ägg förvarades över vintern
+vara-0075 [Påskkärringar] Vad överlämnar finskspråkiga barn traditionellt när de går runt vid påsk? | 0) Målade ägg / 1) Videkvistar / 2) Påskliljor / 3) Små kakor
+vara-0076 [Påskveckan] Vad betyder skär i skärtorsdagen? | 0) Ren / 1) Rosa / 2) Sista / 3) Helig
+vara-0077 [Påskveckan] Vad gjorde Jesus enligt traditionen på skärtorsdagen före måltiden? | 0) Red in i Jerusalem / 1) Rensade templet / 2) Tvättade lärjungarnas fötter / 3) Botade en blind man
+vara-0078 [Påskveckan] Vilket djur red Jesus på vid intåget i Jerusalem, som minns på palmsöndagen? | 0) En häst / 1) En kamel / 2) En åsna / 3) En mula
+vara-0079 [Påskveckan] Vilken händelse minns kristna på långfredagen? | 0) Jesu födelse / 1) Jesu uppståndelse / 2) Jesu dop / 3) Jesu korsfästelse
+vara-0080 [Påskveckan] Vad symboliserar påskriset enligt en tolkning? | 0) Törnekronan / 1) Korset på Golgata / 2) Palmbladen vid Jesu intåg i Jerusalem / 3) Den brinnande busken
+vara-0081 [Fastan] Vad tecknar prästen på deltagarnas pannor under askonsdagens mässa? | 0) Ett hjärta av olja / 1) En fisk av salt / 2) Ett kors av aska / 3) En cirkel av vatten
+vara-0082 [Fastan] Hur många dagar varar påskfastan i västkyrkan, söndagar oräknade? | 0) 30 / 1) 40 / 2) 46 / 3) 50
+vara-0083 [Karneval] Vad betyder carne vale, som ordet karneval ofta sägs komma ifrån? | 0) Kött och vin / 1) Farväl till köttet / 2) Köttets fest / 3) Leve kroppen
+vara-0084 [Karneval] Vilken karneval räknas som Europas största, med uppemot två miljoner besökare? | 0) Karnevalen i Venedig / 1) Karnevalen i Köln / 2) Karnevalen i Nice / 3) Notting Hill-karnevalen i London
+vara-0085 [Karneval] Vilket år återuppstod karnevalen i Venedig efter nästan två sekler? | 0) 1979 / 1) 1848 / 2) 1922 / 3) 1956
+vara-0086 [Karneval] Vad heter platsen där Rios sambaskolor paraderar under karnevalen? | 0) Maracanã / 1) Copacabana / 2) Corcovado / 3) Sambadromen
+vara-0087 [Folkfester] Vilket kungligt bröllop 1810 gav upphov till Oktoberfest? | 0) Kronprins Ludvigs och Thereses / 1) Kejsar Napoleons och Marie-Louises / 2) Kung Ottos och Amalias / 3) Kronprins Fredriks och Luises
+vara-0088 [Folkfester] Vad heter festplatsen där Oktoberfest hålls? | 0) Marienplatz / 1) Englischer Garten / 2) Olympiapark / 3) Theresienwiese
+vara-0089 [Folkfester] I vilken månad börjar Oktoberfest? | 0) September / 1) Oktober / 2) Augusti / 3) November
+vara-0090 [Spanska fester] Vad kastar deltagarna på varandra under festivalen Tomatina i Buñol? | 0) Apelsiner / 1) Mjöl / 2) Tomater / 3) Ägg
+vara-0091 [Spanska fester] I vilken stad springer folk framför tjurar under San Fermín-festivalen? | 0) Sevilla / 1) Bilbao / 2) Pamplona / 3) Valencia
+vara-0092 [Spanska fester] Vad bränns upp natten mellan 19 och 20 mars under festen Las Fallas i Valencia? | 0) Stora figurer av papier-maché / 1) En halmdocka av vintern / 2) Gamla fiskebåtar / 3) Julgranar
+vara-0093 [Kärlekens dag] Vilket datum firas alla hjärtans dag? | 0) 14 februari / 1) 14 mars / 2) 1 februari / 3) 14 april
+vara-0094 [Kärlekens dag] Vilken naturföreteelse i mitten av februari sägs ha kopplat Valentindagen till kärlek? | 0) Att isarna började smälta / 1) Att de första blommorna slog ut / 2) Att fåglarna fann sin partner / 3) Att dagarna blev längre än nätterna
+vara-0095 [Första april] Vad kallas den som blir lurad den 1 april i Frankrike? | 0) Aprilgök / 1) Aprilnarr / 2) Aprilhare / 3) Aprilfisk
+vara-0096 [Första april] Vilken ö påstod Göteborgs-Posten den 1 april 1950 hade lossnat från havsbotten? | 0) Gotland / 1) Orust / 2) Ven / 3) Öland
+vara-0097 [Första april] Vad skulle tv-tittarna sätta över rutan för att få färg-tv i SVT:s aprilskämt 1962? | 0) En nylonstrumpa / 1) Ett färgat glas / 2) Cellofanpapper / 3) En sidenduk
+vara-0098 [Mors dag] Vem tog initiativet till mors dag i USA, efter sin mors död? | 0) Eleanor Roosevelt / 1) Anna Jarvis / 2) Julia Ward Howe / 3) Clara Barton
+vara-0099 [Mors dag] Vilken blomma delades ut till alla besökare vid det första morsdagsfirandet 1908? | 0) Röda rosor / 1) Vita nejlikor / 2) Liljekonvaljer / 3) Tulpaner
+vara-0100 [Mors dag] Vilken söndag firas mors dag i Sverige? | 0) Sista söndagen i maj / 1) Andra söndagen i maj / 2) Första söndagen i maj / 3) Första söndagen i juni
+vara-0101 [Fars dag] När firas fars dag i Sverige och övriga Norden? | 0) Tredje söndagen i juni / 1) Andra söndagen i november / 2) Första söndagen i oktober / 3) Sista söndagen i maj
+vara-0102 [Fars dag] I vilket land har fars dag sitt ursprung på 1910-talet? | 0) Storbritannien / 1) Tyskland / 2) Kanada / 3) USA
+vara-0103 [Kvinnodagen] Vem tog initiativet till internationella kvinnodagen 1910? | 0) Clara Zetkin / 1) Rosa Luxemburg / 2) Emmeline Pankhurst / 3) Alexandra Kollontaj
+vara-0104 [Kvinnodagen] I vilken stad föreslogs en internationell kvinnodag vid en konferens 1910? | 0) Berlin / 1) Stockholm / 2) Wien / 3) Köpenhamn
+vara-0105 [Kvinnodagen] Vilket datum infaller internationella kvinnodagen? | 0) 1 maj / 1) 8 april / 2) 8 mars / 3) 24 oktober
+vara-0106 [Kinesiska högtider] Vilket bakverk äter man särskilt under den kinesiska månfesten? | 0) Risbollar / 1) Vårrullar / 2) Lyckokakor / 3) Månkakor
+vara-0107 [Kinesiska högtider] Vilken gestalt svävade enligt myten upp till månen och firas under den kinesiska månfesten? | 0) Guanyin / 1) Nüwa / 2) Mazu / 3) Chang'e
+vara-0108 [Kinesiska högtider] Till minne av vem firas den kinesiska drakbåtsfesten? | 0) Poeten Qu Yuan / 1) Filosofen Konfucius / 2) Kejsaren Qin Shi Huang / 3) Sjöfararen Zheng He
+vara-0109 [Kinesiska högtider] Vad heter risknytena som äts under den kinesiska drakbåtsfesten? | 0) Jiaozi / 1) Zongzi / 2) Baozi / 3) Tangyuan
+vara-0110 [Kinesiska högtider] Vilken var den första kinesiska högtiden på Unescos lista över immateriellt kulturarv, 2009? | 0) Vårfesten / 1) Drakbåtsfesten / 2) Månfesten / 3) Lyktfesten
+vara-0111 [Kinesiska högtider] Vad bränner man som gåva till de döda under den kinesiska spökfesten? | 0) Rökelsepinnar av guld / 1) Papperspengar / 2) Gamla kläder / 3) Risstrån
+vara-0112 [Kinesisk kalender] Hur många år tar det innan samma djur och element i kinesisk astrologi återkommer? | 0) 12 / 1) 24 / 2) 100 / 3) 60
+vara-0113 [Japanska högtider] Vilket datum firar Japan barnens dag, kodomo no hi? | 0) 5 maj / 1) 3 mars / 2) 7 juli / 3) 15 november
+vara-0114 [Japanska högtider] Vad heter den japanska högtid då flickor firas den tredje dagen i tredje månaden? | 0) Tanabata / 1) Obon / 2) Hinamatsuri / 3) Setsubun
+vara-0115 [Koreanska högtider] Vad heter Koreas stora skördefest, då familjer besöker sina förfäders gravar? | 0) Chuseok / 1) Seollal / 2) Dano / 3) Hanshik
+vara-0116 [Midsommar] Vilket helgons födelse firar kyrkan den 24 juni, nära midsommar? | 0) Johannes Döparen / 1) Jungfru Maria / 2) Sankt Olof / 3) Aposteln Petrus
+vara-0117 [Nordens midsommar] Vad kallas midsommar i Danmark och Norge? | 0) Jonsmäss / 1) Juhannus / 2) Sankthans / 3) Ligo
+vara-0118 [Nordens midsommar] Vad kallas midsommar på finska? | 0) Vappu / 1) Juhannus / 2) Joulu / 3) Laskiainen
+vara-0119 [Nordens midsommar] I vilka två länder är midsommardagen en helgdag? | 0) Sverige och Norge / 1) Norge och Danmark / 2) Finland och Estland / 3) Sverige och Finland
+vara-0120 [Baltiska fester] Vad bär alla män som heter Jānis på huvudet under den lettiska midsommarfesten? | 0) En blomsterkrans / 1) En halmhatt / 2) En ekkrans / 3) En björklövskrans
+vara-0121 [Majstången] Vad syftar ordet maj i majstång ursprungligen på? | 0) Månaden maj / 1) Jungfru Maria / 2) En gammal dans / 3) Gröna löv och kvistar
+vara-0122 [Majstången] Från vilket land kom traditionen med majstång troligen till Sverige? | 0) Tyskland / 1) England / 2) Danmark / 3) Ryssland
+vara-0123 [Valborg] Vilket tyskt helgon har gett namn åt valborgsmässoafton? | 0) Gertrud / 1) Walpurgis / 2) Hildegard / 3) Ursula
+vara-0124 [Valborg] Till vilket berg red häxorna på valborgsnatten enligt tysk folktro? | 0) Zugspitze / 1) Feldberg / 2) Watzmann / 3) Brocken
+vara-0125 [Valborg] Vad dricker många finländare traditionellt till valborg, vappen? | 0) Glögg / 1) Punsch / 2) Kvass / 3) Mjöd
+vara-0126 [Lucia] Vad symboliserar det röda bandet om luciadräktens midja? | 0) Kärleken / 1) Julens glädje / 2) Elden i ljusen / 3) Lucias martyrdöd
+vara-0127 [Lucia] Vilken stads skyddshelgon är Sankta Lucia? | 0) Neapel / 1) Syrakusa / 2) Palermo / 3) Venedig
+vara-0128 [Lucia] Vad var speciellt med lucianatten i Sverige på 1300-talet? | 0) Den var årets längsta natt / 1) Då hölls årets första marknad / 2) Då kröntes nya kungar / 3) Då släpptes korna ut på bete
+vara-0129 [Skansen] Vilket år tog Skansen upp luciatraditionen i Bollnässtugan? | 0) 1827 / 1) 1893 / 2) 1927 / 3) 1955
+vara-0130 [Lussebak] Varför färgades lussekatterna gula enligt en tolkning? | 0) För att likna solen / 1) För att visa välstånd / 2) För att hedra kungen / 3) För att hålla djävulen borta
+vara-0131 [Advent] Vad betyder det latinska ordet adventus? | 0) Väntan / 1) Ankomst / 2) Ljus / 3) Förberedelse
+vara-0132 [Advent] Vilket land kommer den elektriska adventsljusstaken med sju ljus ursprungligen från? | 0) Sverige / 1) Tyskland / 2) Danmark / 3) Nederländerna
+vara-0133 [Advent] Vilket år tillverkade Oscar Andersson världens första elektriska adventsljusstake? | 0) 1908 / 1) 1952 / 2) 1967 / 3) 1934
+vara-0134 [Advent] I vilken tysk ort utvecklades den första vitt spridda adventsstjärnan? | 0) Nürnberg / 1) Herrnhut / 2) Dresden / 3) Oberammergau
+vara-0135 [Julbordet] Vilken rätt blev vanlig på det svenska julbordet först på 1970-talet? | 0) Sill / 1) Lutfisk / 2) Risgrynsgröt / 3) Köttbullar
+vara-0136 [Julens slut] Vilket datum är tjugondag Knut, då julen dansas ut? | 0) 6 januari / 1) 13 januari / 2) 20 januari / 3) 2 februari
+vara-0137 [Julens slut] Efter vilken dansk prins, mördad 1131, har tjugondag Knut fått sitt namn? | 0) Knut den store / 1) Knut den helige / 2) Knut Eriksson / 3) Knut Lavard
+vara-0138 [Islams högtider] Vilken högtid avslutar den muslimska fastemånaden ramadan? | 0) Id al-adha / 1) Mawlid / 2) Id al-fitr / 3) Ashura
+vara-0139 [Islams högtider] Vad kallas id al-fitr i Turkiet, efter det som traditionellt serveras? | 0) Brödets fest / 1) Lammets fest / 2) Sötsakernas fest / 3) Ljusets fest
+vara-0140 [Islams högtider] Vems villighet att offra sin son minns muslimer under offerhögtiden id al-adha? | 0) Mose / 1) Ibrahims (Abrahams) / 2) Noas / 3) Davids
+vara-0141 [Islams högtider] Vad kallas den måltid som bryter fastan efter solnedgången under ramadan? | 0) Iftar / 1) Suhur / 2) Zakat / 3) Salat
+vara-0142 [Islams högtider] Med vilken frukt bryter många muslimer traditionellt fastan under ramadan? | 0) Fikon / 1) Oliver / 2) Dadlar / 3) Granatäpplen
+vara-0143 [Islams högtider] Ungefär hur många dagar tidigare infaller ramadan för varje år i den gregorianska kalendern? | 0) Elva / 1) Tre / 2) Sju / 3) Femton
+vara-0144 [Försoningsdagen] Vad kallas den judiska högtiden jom kippur på svenska? | 0) Lövhyddohögtiden / 1) Försoningsdagen / 2) Veckofesten / 3) Ljusfesten
+vara-0145 [Lövhyddohögtiden] Vad bygger många familjer under den judiska högtiden sukkot? | 0) Ljusstakar av lera / 1) Altare av sten / 2) Små båtar / 3) Hyddor med lövtak
+vara-0146 [Purim] Vad gör barnen när skurken Hamans namn läses upp under purim? | 0) Skakar skallror och för oväsen / 1) Klappar i händerna / 2) Blåser i ett horn / 3) Kastar godis
+vara-0147 [Purim] Vilken drottning står i centrum för den judiska högtiden purim? | 0) Rut / 1) Saba / 2) Ester / 3) Batseba
+vara-0148 [Judiska högtider] Vad betyder namnet på den judiska högtiden shavuot? | 0) Hyddor / 1) Veckor / 2) Lotter / 3) Ljus
+vara-0149 [Myndighetsfester] Vid vilken ålder når en judisk pojke sin religiösa myndighetsålder, bar mitzva? | 0) 12 år / 1) 13 år / 2) 15 år / 3) 18 år
+vara-0150 [Myndighetsfester] Vid vilken ålder firar en judisk flicka sin bat mitzva? | 0) 10 år / 1) 14 år / 2) 16 år / 3) 12 år
+vara-0151 [Pesach] Vad påminner det osyrade brödet matza om vid sedermåltiden under pesach? | 0) Den långa ökenvandringen / 1) Att brödet inte hann jäsa / 2) Templets förstörelse / 3) Manna från himlen
+vara-0152 [Judiskt nyår] Vad doppar man äpple i under judiska nyåret, rosh ha-shana? | 0) Salt / 1) Vin / 2) Honung / 3) Olivolja
+vara-0153 [Judiskt nyår] Av vad är det horn, shofar, som blåses vid rosh ha-shana gjort? | 0) En elfenbensbete / 1) Ett snäckskal / 2) Ett vädurshorn / 3) En oxbjällra
+vara-0154 [Chanukka] Vilken leksak hör traditionellt till chanukka? | 0) En jojo / 1) En snurra / 2) En drake / 3) En skallra
+vara-0155 [Chanukka] Hur många ljus får plats i chanukkans ljusstake, med tjänarljuset inräknat? | 0) Nio / 1) Sju / 2) Åtta / 3) Tolv
+vara-0156 [Amerikanska helgdagar] Vad firas på den amerikanska helgdagen Juneteenth? | 0) Självständigheten / 1) Slaveriets slut / 2) Kvinnlig rösträtt / 3) Inbördeskrigets början
+vara-0157 [Amerikanska helgdagar] Vilket år blev Juneteenth en federal helgdag i USA? | 0) 1965 / 1) 1986 / 2) 2008 / 3) 2021
+vara-0158 [Amerikanska helgdagar] Vilken måndag firas Martin Luther King-dagen i USA? | 0) Första måndagen i april / 1) Tredje måndagen i januari / 2) Sista måndagen i februari / 3) Andra måndagen i oktober
+vara-0159 [Minnesdagar] Vad hette den amerikanska Memorial Day ursprungligen? | 0) Veterans Day / 1) Decoration Day / 2) Remembrance Day / 3) Union Day
+vara-0160 [Långhelger] Vilken amerikansk helgdag brukar räknas som sommarsäsongens slut? | 0) Memorial Day / 1) Labor Day / 2) Columbus Day / 3) Thanksgiving
+vara-0161 [Långhelger] I vilket land firades Labor Day redan innan den spreds till USA? | 0) Storbritannien / 1) Australien / 2) Irland / 3) Kanada
+vara-0162 [Kwanzaa] Vad betyder namnet på högtiden kwanzaa, från swahili? | 0) Sju ljus / 1) Gemenskap / 2) Första frukterna / 3) Nytt år
+vara-0163 [Kwanzaa] Varför stavas kwanzaa med ett extra a på slutet? | 0) För att skilja det från ett ortnamn / 1) Efter ett stavfel på första affischen / 2) För att det låter mer högtidligt / 3) För att namnet skulle få sju bokstäver
+vara-0164 [Mexikanska dagar] Vad firas egentligen på den mexikanska dagen Cinco de Mayo? | 0) Mexikos självständighet / 1) Segern i slaget vid Puebla 1862 / 2) Revolutionen 1910 / 3) Grundandet av Mexico City
+vara-0165 [Mexikanska dagar] Mot vilket lands styrkor vann Mexiko slaget vid Puebla, som firas på Cinco de Mayo? | 0) Spanien / 1) USA / 2) Frankrike / 3) Storbritannien
+vara-0166 [Latinamerika] Vilken födelsedag firas stort med en quinceañera i Latinamerika? | 0) En flickas 15-årsdag / 1) En pojkes 13-årsdag / 2) En flickas 18-årsdag / 3) Ett barns 1-årsdag
+vara-0167 [Brittiska seder] Vad placeras ovanpå brasan under brittiska Guy Fawkes Night? | 0) En gammal båt / 1) En häxa av papper / 2) En halmdocka föreställande Guy Fawkes / 3) En jättelik pumpa
+vara-0168 [Brittiska seder] Vilket datum firas Guy Fawkes Night? | 0) 31 oktober / 1) 5 november / 2) 11 november / 3) 1 december
+vara-0169 [Minnesdagar] Vid vilket klockslag upphörde striderna på västfronten den 11 november 1918? | 0) Klockan 12 / 1) Klockan 6 / 2) Klockan 18 / 3) Klockan 11
+vara-0170 [Minnesdagar] Vilken händelse 1915 hedras på Anzac Day i Australien och Nya Zeeland? | 0) Slaget vid Somme / 1) Sänkningen av Lusitania / 2) Landstigningen vid Gallipoli / 3) Erövringen av Jerusalem
+vara-0171 [Väderspådomar] Vilket djur ska förutsäga vårens ankomst på Groundhog Day den 2 februari? | 0) En björn / 1) En jordekorre / 2) Ett murmeldjur / 3) En grävling
+vara-0172 [Väderspådomar] Hur länge till varar vintern om djuret ser sin skugga på Groundhog Day? | 0) Två veckor / 1) En månad / 2) Tre månader / 3) Sex veckor
+vara-0173 [Shoppingdagar] I vilken stad sägs namnet Black Friday ha uppstått, om trafiken dagen efter thanksgiving? | 0) New York / 1) Philadelphia / 2) Chicago / 3) Boston
+vara-0174 [Temadagar] Vilket datum arrangeras musikfesten Fête de la Musique? | 0) 14 juli / 1) 1 maj / 2) 21 juni / 3) 21 mars
+vara-0175 [Temadagar] Vilket år firades Jordens dag, Earth Day, för första gången? | 0) 1955 / 1) 1985 / 2) 1992 / 3) 1970
+vara-0176 [Festivaler] I vilken öken hålls det årliga evenemanget Burning Man? | 0) Mojaveöknen / 1) Sonoraöknen / 2) Black Rock Desert / 3) Death Valley
+vara-0177 [Festivaler] Vad bränns rituellt under festivalen Burning Man? | 0) En vikingabåt / 1) En halmbock / 2) En stor människofigur i trä / 3) Ett pappershus
+vara-0178 [Skottland] Vilken gren är den mest kända i de skotska Highland games? | 0) Stockstötning / 1) Släggkastning / 2) Dragkamp / 3) Stenlyft
+vara-0179 [Bröllop] Vad gav en romersk man sin fru på deras femtionde bröllopsdag? | 0) En guldring / 1) En silverskål / 2) Ett guldmynt / 3) En guldkrans
+vara-0180 [Bröllop] Vad krossar gästerna kvällen före bröllopet enligt den tyska seden polterabend? | 0) Porslin / 1) Glas / 2) Ägg / 3) Tegelpannor
+vara-0181 [Födelsedagar] Vad hette sången Happy Birthday to You ursprungligen, när systrarna Hill skrev melodin? | 0) Hello to You All / 1) Happy Day to You / 2) Good Morning to All / 3) Good Day, Dear Teacher
+vara-0182 [Födelsedagar] Vilket år skrev systrarna Hill melodin till Happy Birthday to You? | 0) 1852 / 1) 1921 / 2) 1893 / 3) 1935
+vara-0183 [Födelsedagar] Vad firade man förr ofta i stället för födelsedagar i Sverige? | 0) Dopdagar / 1) Konfirmationsdagar / 2) Namnsdagar / 3) Midvinterdagar
+vara-0184 [Bröllop] Vad kallas brudparets första månad efter bröllopet på svenska? | 0) Honungsmånad / 1) Kärleksmånad / 2) Brudmånad / 3) Smekmånad
+vara-0185 [Nordens fester] Vilket år grundades Jokkmokks marknad? | 0) 1605 / 1) 1532 / 2) 1721 / 3) 1809
+vara-0186 [Nordens fester] Vilken månad hålls Jokkmokks marknad? | 0) Februari / 1) December / 2) Mars / 3) Juni
+vara-0187 [Nordens fester] Vilket land firar midvinterfesten þorrablót med bland annat fermenterad haj? | 0) Island / 1) Färöarna / 2) Norge / 3) Grönland
+vara-0188 [Nordens fester] Vad kallas sistaårseleverna på gymnasiet i Norge, kända för sina färgade overaller? | 0) Abiturienter / 1) Studs / 2) Russ / 3) Kandidater
+vara-0189 [Nordens fester] Vad fick norska studenter fäst i pannan på 1700-talet efter sin examen, innan resultatet kom? | 0) En fjäder / 1) En lagerkrans / 2) Ett vaxsigill / 3) Ett horn
+vara-0190 [Studenttraditioner] Var i Uppsala tar studenterna på sig mössorna på valborgsmässoafton klockan 15? | 0) Carolinabacken / 1) Domkyrkoplan / 2) Fyristorg / 3) Slottsbacken
+vara-0191 [Bastu] Vilken finsk stad har utnämnts till världens bastuhuvudstad? | 0) Helsingfors / 1) Tammerfors / 2) Åbo / 3) Uleåborg
+vara-0192 [Bus eller godis] Vad säger barnen när de knackar på dörrar på halloween? | 0) Bus eller godis / 1) Glad allhelgona / 2) Godis eller gåva / 3) Spöken ute
+vara-0193 [Halloween] Vilket datum infaller halloween? | 0) 1 november / 1) 31 oktober / 2) 30 oktober / 3) 2 november
+vara-0194 [Thanksgiving] Vilken fågel äts traditionellt till thanksgiving i USA? | 0) Gås / 1) Anka / 2) Fasan / 3) Kalkon
+vara-0195 [Folkfester] I vilken stad hålls Oktoberfest, världens största folkfest? | 0) München / 1) Berlin / 2) Wien / 3) Köln
+vara-0196 [Karneval] Vilken italiensk stads karneval är berömd för sina masker? | 0) Rom / 1) Neapel / 2) Venedig / 3) Florens
+vara-0197 [Karneval] Vad heter den stora karnevalen i New Orleans? | 0) Mardi Gras / 1) Fiesta / 2) Carnaval / 3) Junkanoo
+vara-0198 [Advent] Hur många söndagar i advent är det före jul? | 0) Tre / 1) Fem / 2) Fyra / 3) Sex
+vara-0199 [Påskharen] Vilket djur kommer med påskägg till barnen enligt traditionen? | 0) Haren / 1) Kycklingen / 2) Lammet / 3) Räven
+vara-0200 [Påsken] Vilken händelse firar kristna på påskdagen? | 0) Jesu födelse / 1) Jesu dop / 2) Jesu uppståndelse / 3) Den sista måltiden
+vara-0201 [Kyrkoåret] Vad firar kristna på pingsten? | 0) Att den helige Ande gavs till apostlarna / 1) Att Jesus föddes / 2) Att Jesus steg upp till himlen / 3) Att Maria fick bebådelsen
+vara-0202 [Kyrkoåret] Den hur många dagen efter påskdagen infaller Kristi himmelsfärdsdag? | 0) 40:e / 1) 7:e / 2) 30:e / 3) 50:e
+vara-0203 [Kyrkoåret] Vad minns kyrkan på kyndelsmässodagen den 2 februari? | 0) Jesu dop i Jordan / 1) De vise männens besök / 2) Bröllopet i Kana / 3) När Jesus bars fram i templet
+vara-0204 [Kyrkoåret] Vilken ärkeängel firas på mickelsmäss den 29 september? | 0) Mikael / 1) Gabriel / 2) Rafael / 3) Uriel
+vara-0205 [Julens figurer] Vad heter jultomtens ren med röd mule? | 0) Blixten / 1) Komet / 2) Dasher / 3) Rudolf
+vara-0206 [Julens figurer] Hur tar sig tomten in i husen enligt dikten The Night Before Christmas från 1823? | 0) Genom källaren / 1) Genom skorstenen / 2) Genom fönstret / 3) Genom ytterdörren
+vara-0207 [Julens figurer] Hur många renar drar Sankt Nikolaus släde i dikten The Night Before Christmas? | 0) Åtta / 1) Sex / 2) Nio / 3) Tolv
+vara-0208 [Julens figurer] Var bor julgubben enligt finsk tradition? | 0) Rovaniemi / 1) Saariselkä / 2) Korvatunturi / 3) Inari
+vara-0209 [Jul på sommaren] Vad drar jultomtens släde i australisk jultradition? | 0) Emuer / 1) Koalor / 2) Kängurur / 3) Delfiner
+vara-0210 [Jul på sommaren] Vilken årstid är det när Australien firar jul? | 0) Vinter / 1) Höst / 2) Sommar / 3) Vår
+vara-0211 [Jul på sommaren] Vilken kappsegling startar i Australien på boxing day? | 0) Sydney–Hobart / 1) America's Cup / 2) Volvo Ocean Race / 3) Fastnet Race
+vara-0212 [Jul i Japan] Från vilken snabbmatskedja äter många japaner kyckling till jul? | 0) McDonald's / 1) Burger King / 2) Wendy's / 3) Kentucky Fried Chicken
+vara-0213 [Jul i Japan] Vilket bär dekorerar den traditionella japanska julkakan? | 0) Hallon / 1) Blåbär / 2) Jordgubbar / 3) Körsbär
+vara-0214 [Ortodox jul] Vilket datum infaller juldagen enligt ortodox tradition i Ryssland? | 0) 6 januari / 1) 25 december / 2) 7 januari / 3) 19 januari
+vara-0215 [Spansk jul] Vem kommer enligt sägen med de flesta julklapparna till spanska barn den 6 januari? | 0) Jultomten / 1) Befana / 2) De tre vise männen / 3) Jesusbarnet
+vara-0216 [Spansk jul] Vad får olydiga barn i Spanien enligt traditionen i stället för julklappar? | 0) Potatis / 1) Ris / 2) Kol / 3) Stenar
+vara-0217 [Spansk jul] Vilken spansk dag den 28 december påminner om första april, då man lurar varandra? | 0) Värnlösa barns dag / 1) Sankt Stefans dag / 2) Nyårsafton / 3) Trettondagsafton
+vara-0218 [Jul i världen] Vem delar enligt sägen ut julklapparna i Frankrike? | 0) Saint Nicolas / 1) Petit Jésus / 2) Père Noël / 3) Le Bonhomme Hiver
+vara-0219 [Jul i världen] Vem införde julgranen i Storbritannien vid mitten av 1800-talet? | 0) Drottning Viktoria / 1) Charles Dickens / 2) Prins Albert / 3) Kung Georg III
+vara-0220 [Tysk jul] Vad ställer tyska barn fram kvällen innan Sankt Nikolaus kommer? | 0) En tallrik med kakor / 1) En strumpa vid spisen / 2) En sko eller stövel / 3) Ett ljus i fönstret
+vara-0221 [Tysk jul] Vilken stekt fågel är tyskarnas favorit på juldagen? | 0) Kalkon / 1) Anka / 2) Kyckling / 3) Gås
+vara-0222 [Jul i Norden] Vad får olydiga barn av de isländska jultomtarna enligt traditionen? | 0) Kol / 1) Ris / 2) Ruttna potatisar / 3) Fiskhuvuden
+vara-0223 [Jul i Norden] Hur många jultomtar, jólasveinar, finns det enligt isländsk tradition? | 0) 7 / 1) 9 / 2) 24 / 3) 13
+vara-0224 [Jul i Norden] Vilket trollpar är föräldrar till de isländska jultomtarna? | 0) Grýla och Leppalúði / 1) Grendel och hans mor / 2) Surt och Sinmara / 3) Baba Jaga och Kosjtjej
+vara-0225 [Jul i Norden] I vilken stad utlyses julfreden i Finland klockan tolv på julafton? | 0) Åbo / 1) Helsingfors / 2) Borgå / 3) Tammerfors
+vara-0226 [Jul i Norden] Vilken efterrätt med körsbärssås äter många danskar på julafton? | 0) Æbleskiver / 1) Risalamande / 2) Rødgrød / 3) Kransekage
+vara-0227 [Jul i Norden] Vad händer enligt folktron med den som får mandeln i julgröten? | 0) Får tur i spel / 1) Blir gift följande år / 2) Får dela ut julklapparna / 3) Slipper diska
+vara-0228 [Svensk jul] Vad doppar man brödet i när man äter dopp i grytan? | 0) Glögg / 1) Mjölk / 2) Kaffe / 3) Skinkspad
+vara-0229 [Svensk jul] Vilken dag kulminerar julfirandet i Sverige, till skillnad från i USA? | 0) Julafton / 1) Juldagen / 2) Annandag jul / 3) Lillejulafton
+vara-0230 [Lucia] Vad bär lucian på huvudet i luciatåget? | 0) En blomsterkrans / 1) En guldkrona / 2) En ljuskrona / 3) En vit slöja
+vara-0231 [Lucia] Vilket datum firas lucia? | 0) 13 december / 1) 6 december / 2) 1 december / 3) 21 december
+vara-0232 [Midsommar] Vad läggs enligt tradition under huvudkudden på midsommarnatten? | 0) En björkkvist / 1) Sju sorters blommor / 2) Ett äpple / 3) En silverslant
+vara-0233 [Valborg] Vad tänder man traditionellt på valborgsmässoafton i Sverige och Finland? | 0) Marschaller / 1) Bål / 2) Lyktor / 3) Kyrkljus
+vara-0234 [Första maj] Vad krävde man vid de första internationella förstamajdemonstrationerna 1890? | 0) Allmän rösträtt / 1) Fri sjukvård / 2) Semester för alla / 3) Åtta timmars arbetsdag
+vara-0235 [Första maj] I vilken stad inträffade Haymarketmassakern 1886, som första maj också minns? | 0) Chicago / 1) New York / 2) Pittsburgh / 3) Detroit
+vara-0236 [Nyår] Vad faller vid tolvslaget på Times Square i New York på nyårsafton? | 0) Konfetti av guld / 1) En jättelik klocka / 2) En stjärna / 3) En lysande boll
+vara-0237 [Nyår] Vilket år inleddes nyårsfirandet med fallande boll på Times Square? | 0) 1888 / 1) 1933 / 2) 1952 / 3) 1907
+vara-0238 [Irland] Vad sägs Sankt Patrick ha använt den trebladiga shamrocken för att förklara? | 0) Treenigheten / 1) De tre vise männen / 2) Irlands tre provinser / 3) Tro, hopp och kärlek
+vara-0239 [Äggfärgning] Vilket land har det dekorerade påskägget pysanka? | 0) Polen / 1) Ukraina / 2) Grekland / 3) Ungern
+vara-0240 [Äggfärgning] Vad använder man för att göra mönster på ukrainska påskägg, pysanky? | 0) Lim och glitter / 1) Lökskal / 2) Tusch / 3) Smält bivax
+vara-0241 [Rysk fastlag] Vad betyder namnet på den ryska festveckan maslenitsa? | 0) Solveckan / 1) Smörveckan / 2) Snöveckan / 3) Ölveckan
+vara-0242 [Karibien] Vilket land förknippas främst med gatuparaden junkanoo? | 0) Jamaica / 1) Bahamas / 2) Kuba / 3) Barbados
+vara-0243 [Scouter] Vilket helgon är scouternas skyddshelgon och firas den 23 april? | 0) Sankt Kristoffer / 1) Sankt Franciskus / 2) Sankt Martin / 3) Sankt Göran
+vara-0244 [Kinesiskt nyår] Vilket djur föreställer den kinesiska dansen sing si, som dansas på helgdagar? | 0) En drake / 1) En tiger / 2) En häst / 3) Ett lejon
+vara-0245 [Svenska temadagar] Vilken kungs dödsdag minns man på Gustav Adolfsdagen den 6 november? | 0) Gustav Vasa / 1) Gustav III / 2) Gustav II Adolf / 3) Karl XII
+vara-0246 [Keltiska fester] Vad betyder samhain på några keltiska språk? | 0) Oktober / 1) November / 2) Vinter / 3) Eld
+vara-0247 [Trettondagen] Vilket datum är trettondedag jul? | 0) 13 januari / 1) 1 januari / 2) 6 januari / 3) 26 december
+vara-0248 [Lussebak] Vilken krydda färgar lussekatter gula? | 0) Gurkmeja / 1) Saffran / 2) Kardemumma / 3) Ingefära
+vara-0249 [Majstången] Vad dansar man traditionellt runt på svensk midsommarafton? | 0) Midsommarstången / 1) Brasan / 2) Brunnen / 3) Julgranen
+vara-0250 [Fastan] Vilken dag är den första dagen i fastetiden före påsk? | 0) Fettisdagen / 1) Palmsöndagen / 2) Askonsdagen / 3) Skärtorsdagen
+vara-0251 [Kyrkoåret] Vad minns kristna på Kristi himmelsfärdsdag? | 0) Att Jesus föddes / 1) Att Jesus fördes upp till himlen / 2) Att Jesus döptes / 3) Att Jesus korsfästes
+vara-0252 [Påskveckan] Vilken söndag inleder stilla veckan före påsk? | 0) Fastlagssöndagen / 1) Palmsöndagen / 2) Midfastosöndagen / 3) Trefaldighetssöndagen
+vara-0253 [Shoppingdagar] Vad kallas dagen efter thanksgiving i USA, känd för sina reor? | 0) Black Friday / 1) Cyber Monday / 2) Boxing Day / 3) Super Saturday
+vara-0254 [De vise männen] Vilken av dessa var en av de vise männens gåvor till Jesusbarnet? | 0) Silver / 1) Myrra / 2) Saffran / 3) Elfenben
+vara-0255 [Första maj] Vilken rörelses internationella högtidsdag är första maj? | 0) Kvinnorörelsens / 1) Fredsrörelsens / 2) Arbetarrörelsens / 3) Miljörörelsens
+vara-0256 [Temadagar] Vilket datum firas Jordens dag, Earth Day? | 0) 5 juni / 1) 22 april / 2) 22 mars / 3) 1 september
+vara-0257 [Påskkärringar] Vad klär sig barn i Sverige och Finland ut till vid påsk? | 0) Påskkärringar / 1) Påskharar / 2) Troll / 3) Tomtar
+vara-0258 [Valborg] Vilket datum infaller valborgsmässoafton? | 0) 1 maj / 1) 31 mars / 2) 30 april / 3) 30 maj
+vara-0259 [Allhelgona] Vilket datum infaller alla helgons dag i de flesta länder? | 0) 31 oktober / 1) 1 november / 2) 2 november / 3) 11 november
+vara-0260 [Ljusfesten] Under vilken tid på året firas diwali? | 0) Mars–april / 1) Oktober–november / 2) Juni–juli / 3) December–januari

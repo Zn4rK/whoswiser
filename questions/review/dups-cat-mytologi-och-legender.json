@@ -1,0 +1,121 @@
+[
+ {
+  "keep": "mytb-0243",
+  "drop": [
+   "mytb-0079"
+  ],
+  "why": "Sword in the stone: only Arthur could draw it; 0079 also muddles Excalibur with the Lady of the Lake sword"
+ },
+ {
+  "keep": "myta-0043",
+  "drop": [
+   "myta-0243"
+  ],
+  "why": "Same Eros=Amor equivalence asked in both directions"
+ },
+ {
+  "reword": "myta-0115",
+  "because_of": "kul-0283",
+  "note": "names the golden fleece, the answer of kul-0283"
+ },
+ {
+  "reword": "myta-0116",
+  "because_of": "kul-0283",
+  "note": "names the golden fleece, the answer of kul-0283"
+ },
+ {
+  "reword": "myta-0141",
+  "because_of": "myta-0142",
+  "note": "names Thetis, the answer of myta-0142"
+ },
+ {
+  "reword": "myta-0156",
+  "because_of": "kul-0280",
+  "note": "names Polyfemos, the answer of kul-0280"
+ },
+ {
+  "reword": "myta-0096",
+  "because_of": "myta-0237",
+  "note": "states turning to stone, the answer of myta-0237"
+ },
+ {
+  "reword": "mytb-0033",
+  "because_of": "kul-0028",
+  "note": "names Sleipner, the answer of kul-0028"
+ },
+ {
+  "reword": "mytb-0044",
+  "because_of": "kul-0250",
+  "note": "names Mjolner, the answer of kul-0250"
+ },
+ {
+  "reword": "mytb-0010",
+  "because_of": "mytb-0009",
+  "note": "names Njord, the answer of mytb-0009"
+ },
+ {
+  "reword": "mytb-0090",
+  "because_of": "mytb-0080",
+  "note": "names Damen i sjon, the answer of mytb-0080"
+ },
+ {
+  "reword": "mytb-0137",
+  "because_of": "mytb-0136",
+  "note": "calls Ganesha the elephant god, giving away mytb-0136"
+ },
+ {
+  "reword": "mytb-0161",
+  "because_of": "mytb-0160",
+  "note": "names Amaterasu, the answer of mytb-0160"
+ },
+ {
+  "reword": "myta-0121",
+  "because_of": "myta-0123",
+  "note": "names Oidipus, the answer of myta-0123"
+ },
+ {
+  "reword": "myta-0152",
+  "because_of": "myta-0151",
+  "note": "names Kassandra, the answer of myta-0151"
+ },
+ {
+  "reword": "myta-0103",
+  "because_of": "myta-0099",
+  "note": "names Pegasos, the answer of myta-0099"
+ },
+ {
+  "reword": "myta-0079",
+  "because_of": "myta-0078",
+  "note": "names Pandora, the answer of myta-0078"
+ },
+ {
+  "reword": "myta-0182",
+  "because_of": "myta-0181",
+  "note": "names Charon, the answer of myta-0181"
+ },
+ {
+  "reword": "myta-0206",
+  "because_of": "myta-0194",
+  "note": "names Helios, the answer of myta-0194"
+ },
+ {
+  "reword": "myta-0047",
+  "because_of": "kul-0271",
+  "note": "names Janus as two-faced, the answer of kul-0271"
+ },
+ {
+  "reword": "myta-0024",
+  "because_of": "myta-0241",
+  "note": "names Artemis as hunting goddess, the answer of myta-0241"
+ },
+ {
+  "reword": "mytb-0247",
+  "because_of": "mytb-0222",
+  "note": "names the tree of knowledge, the answer of mytb-0222"
+ },
+ {
+  "reword": "myta-0089",
+  "because_of": "myta-0088",
+  "note": "mentions the golden apples, the answer of myta-0088"
+ }
+]

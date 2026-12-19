@@ -1,0 +1,250 @@
+kuna-0001 [Kröningar] Vilken dag 1066 kröntes Vilhelm Erövraren till kung i Westminster Abbey? | 0) Midsommardagen / 1) Påskdagen / 2) Nyårsdagen / 3) Juldagen
+kuna-0002 [Kröningskyrkan] I vilken kyrka har engelska och brittiska monarker krönts sedan 1066? | 0) St Paul's Cathedral / 1) Westminster Abbey / 2) Canterbury Cathedral / 3) Westminster Cathedral
+kuna-0003 [Lejonhjärtat] I vilket korståg deltog den engelske kungen Rikard Lejonhjärta? | 0) Det fjärde korståget / 1) Det tredje korståget / 2) Det andra korståget / 3) Det första korståget
+kuna-0004 [Rosornas krig] Vilken engelsk kung var den siste att stupa i strid, vid Bosworth 1485? | 0) Rikard III / 1) Henrik VI / 2) Edvard IV / 3) Rikard II
+kuna-0005 [Kunglig grav] Under vad hittades Rikard III:s grav i Leicester 2012? | 0) En järnvägsstation / 1) En fotbollsplan / 2) En parkeringsplats / 3) Ett köpcentrum
+kuna-0006 [Henrik VIII:s fruar] Vilken av Henrik VIII:s hustrur var mor till Elisabet I? | 0) Jane Seymour / 1) Katarina av Aragonien / 2) Katarina Parr / 3) Anne Boleyn
+kuna-0007 [Kungahus] Vilket kungahus grundades när Henrik VII tog Englands tron 1485? | 0) York / 1) Stuart / 2) Tudor / 3) Plantagenet
+kuna-0008 [Öknamn] Vilken engelsk drottning fick öknamnet Bloody Mary? | 0) Maria I / 1) Maria Stuart / 2) Maria II / 3) Elisabet I
+kuna-0009 [Kortast på tronen] Vilken engelsk regent kallas niodagarsdrottningen? | 0) Katarina Howard / 1) Anne Boleyn / 2) Maria I / 3) Jane Grey
+kuna-0010 [Krutkonspirationen] Vilken kung skulle mördas i krutkonspirationen 1605? | 0) Henrik VIII / 1) Elisabet I / 2) Karl I / 3) Jakob I
+kuna-0011 [Avsatt kung] Vilken engelsk kung avrättades i Westminster i januari 1649? | 0) Jakob II / 1) Karl II / 2) Karl I / 3) Rikard II
+kuna-0012 [Restaurationen] Vilket år återupprättades monarkin i England under Karl II? | 0) 1649 / 1) 1660 / 2) 1688 / 3) 1653
+kuna-0013 [Ärorika revolutionen] Vilken nederländsk ståthållare tog Englands tron vid ärorika revolutionen 1688? | 0) Vilhelm III av Oranien / 1) Fredrik Henrik av Oranien / 2) Johan de Witt / 3) Moritz av Oranien
+kuna-0014 [Storbritannien föds] Vem blev Storbritanniens första regent när England och Skottland enades 1707? | 0) Maria II / 1) Vilhelm III / 2) Anna / 3) Georg I
+kuna-0015 [Tysk på tronen] Vilket språk föredrog Georg I, som aldrig lärde sig tala engelska ordentligt? | 0) Danska / 1) Nederländska / 2) Tyska / 3) Franska
+kuna-0016 [Nytt husnamn] Vilket namn bytte det brittiska kungahuset bort 1917 när det började kallas Windsor? | 0) Saxe-Coburg-Gotha / 1) Oldenburg / 2) Stuart / 3) Hannover
+kuna-0017 [Abdikationen] Vem ville Edvard VIII gifta sig med, vilket ledde till hans abdikation 1936? | 0) Grace Kelly / 1) Wallis Simpson / 2) Jacqueline Bouvier / 3) Nancy Astor
+kuna-0018 [Kungens tal] Vilket talfel kämpade den brittiske kungen Georg VI med? | 0) Stamning / 1) Läspning / 2) Heshet / 3) Sluddring
+kuna-0019 [Kröningar] Vilket år kröntes Elizabeth II i Westminster Abbey? | 0) 1947 / 1) 1956 / 2) 1952 / 3) 1953
+kuna-0020 [Kungliga slott] På vilket slott dog drottning Elizabeth II 2022? | 0) Sandringham House / 1) Buckingham Palace / 2) Windsor Castle / 3) Balmoral Castle
+kuna-0021 [Kungligt bröllop] I vilken kyrka gifte sig prins Charles och Diana Spencer 1981? | 0) Westminster Abbey / 1) Sankt Pauls-katedralen / 2) Canterbury Cathedral / 3) St George's Chapel
+kuna-0022 [Folkets prinsessa] I vilken stad omkom prinsessan Diana i en bilolycka 1997? | 0) London / 1) Paris / 2) Rom / 3) Monaco
+kuna-0023 [Kungliga slott] Vilken monark gjorde först Buckingham Palace till officiellt palats, 1837? | 0) Vilhelm IV / 1) Viktoria / 2) Edvard VII / 3) Georg IV
+kuna-0024 [Kungliga slott] Vilket slott brukar räknas som världens största bebodda slott? | 0) Windsor Castle / 1) Edinburgh Castle / 2) Balmoral Castle / 3) Neuschwanstein
+kuna-0025 [Kronjuvelerna] I vilken byggnad i London förvaras de brittiska kronjuvelerna? | 0) Tower of London / 1) Buckingham Palace / 2) British Museum / 3) Westminster Abbey
+kuna-0026 [Kröningsstenen] Till vilket land återlämnades kröningsstenen Sconestenen 1996? | 0) Wales / 1) Irland / 2) Skottland / 3) Nordirland
+kuna-0027 [Anglosaxare] Vilket anglosaxiskt kungarike styrde Alfred den store? | 0) Wessex / 1) Northumbria / 2) Mercia / 3) East Anglia
+kuna-0028 [Tronföljare] Vilken engelsk kung erövrade Wales och lät titeln prins av Wales börja användas 1301? | 0) Henrik II / 1) Edvard I / 2) Edvard III / 3) Rikard I
+kuna-0029 [Ordnar] Vilken engelsk kung instiftade Strumpebandsorden 1348? | 0) Edvard III / 1) Edvard I / 2) Henrik V / 3) Rikard II
+kuna-0030 [Skotska drottningar] Vilken drottning avrättades på Fotheringhay Castle 1587? | 0) Jane Grey / 1) Katarina Howard / 2) Anne Boleyn / 3) Maria Stuart
+kuna-0031 [Skotska kungar] Vilken skotsk kung, känd från en Shakespearepjäs, regerade 1040–1057? | 0) Macbeth / 1) Malcolm III / 2) Duncan I / 3) Kenneth MacAlpin
+kuna-0032 [Nordsjöväldet] Vilken kung styrde både England, Danmark och Norge på 1000-talet? | 0) Magnus den gode / 1) Knut den store / 2) Harald Hårdråde / 3) Olav den helige
+kuna-0033 [Klosterkyrkan] Vilken kung grundade Westminster Abbey på 1000-talet? | 0) Vilhelm Erövraren / 1) Edvard Bekännaren / 2) Harald Godwinson / 3) Knut den store
+kuna-0034 [Mysterier] Vilken engelsk kung var en av de så kallade prinsarna i Towern? | 0) Edvard VI / 1) Henrik VI / 2) Edvard V / 3) Rikard II
+kuna-0035 [Kungliga slott] Vilken lordkansler lät 1515 bygga om en herrgård till Hampton Court? | 0) Thomas Cranmer / 1) Thomas Cromwell / 2) Thomas More / 3) Thomas Wolsey
+kuna-0036 [Kungliga slott] Vilket kungligt palats i Edinburgh har ett namn som betyder heliga korsets palats? | 0) Falkland Palace / 1) Linlithgow Palace / 2) Edinburgh Castle / 3) Palace of Holyroodhouse
+kuna-0037 [Två kronor] Under vilket namn var Englands kung Jakob I redan kung av Skottland? | 0) Jakob IV / 1) Jakob VI / 2) Jakob V / 3) Karl I
+kuna-0038 [Viktoriansk tid] Vilken ny titel fick drottning Viktoria 1876? | 0) Drottning av Kanada / 1) Kejsarinna av Indien / 2) Kejsarinna av Afrika / 3) Drottning av Australien
+kuna-0039 [Kungliga slott] På vilket palats i London föddes drottning Viktoria 1819? | 0) St James's Palace / 1) Buckingham Palace / 2) Kensington Palace / 3) Hampton Court Palace
+kuna-0040 [Europas mormor] Vilken brittisk monark kallades Europas mormor på grund av sina släktband? | 0) Anna / 1) Maria av Teck / 2) Viktoria / 3) Elizabeth II
+kuna-0041 [Dynastinamn] Efter vilken växt har den engelska dynastin Plantagenet fått sitt namn? | 0) Ek / 1) Ros / 2) Murgröna / 3) Ginst
+kuna-0042 [Skottarnas hammare] Vilken engelsk kung kallades Longshanks och Skottarnas hammare? | 0) Edvard I / 1) Rikard I / 2) Henrik II / 3) Edvard III
+kuna-0043 [Två kronor] Vilken kvinna var drottning av både Frankrike och England på 1100-talet? | 0) Mathilda av Flandern / 1) Blanka av Kastilien / 2) Isabella av Frankrike / 3) Eleonora av Akvitanien
+kuna-0044 [Frankerkungar] Vilken frankisk kung lät döpa sig i Reims, enligt traditionen år 496? | 0) Karl Martell / 1) Dagobert I / 2) Pippin den lille / 3) Klodvig I
+kuna-0045 [Ny dynasti] Vem blev den förste karolingiske kungen när den siste merovingern sattes i kloster? | 0) Karl Martell / 1) Karl den store / 2) Ludvig den fromme / 3) Pippin den lille
+kuna-0046 [Franska kungar] Vilket år kröntes Hugo Capet, stamfader för den capetingiska ätten? | 0) 843 / 1) 1066 / 2) 911 / 3) 987
+kuna-0047 [Helgonkungen] Vilken fransk kung dog under ett korståg vid Tunis 1270 och vördas som helgon? | 0) Filip II August / 1) Filip IV / 2) Ludvig IX / 3) Ludvig VII
+kuna-0048 [Tempelherrarna] Vilken fransk kung inledde förföljelsen av Tempelherreorden i början av 1300-talet? | 0) Filip II August / 1) Ludvig IX / 2) Karl V / 3) Filip IV
+kuna-0049 [Jungfrun av Orléans] Vilken fransk kung kunde krönas i Reims tack vare Jeanne d'Arc? | 0) Ludvig XI / 1) Karl VII / 2) Karl VI / 3) Karl VIII
+kuna-0050 [Renässanskung] För vilken fransk kung arbetade Leonardo da Vinci från 1516? | 0) Frans I / 1) Ludvig XII / 2) Henrik II / 3) Karl VIII
+kuna-0051 [Loireslott] Vilket renässansslott i Loiredalen lät Frans I påbörja? | 0) Chambord / 1) Cheverny / 2) Ussé / 3) Chenonceau
+kuna-0052 [Kungahus] Vilket franskt kungahus grundades av Henrik IV? | 0) Capet / 1) Valois / 2) Bourbon / 3) Orléans
+kuna-0053 [Rekord på tronen] Vilken fransk kung satt på tronen i 72 år, längst i Europas historia? | 0) Frans I / 1) Ludvig XIII / 2) Ludvig XV / 3) Ludvig XIV
+kuna-0054 [Versailles] Från vilket år var Versailles hovets och maktens centrum under Ludvig XIV? | 0) 1700 / 1) 1715 / 2) 1682 / 3) 1661
+kuna-0055 [Versailles] Vilken kung lät 1623 uppföra jaktslottet som blev Versailles? | 0) Ludvig XIII / 1) Ludvig XV / 2) Henrik IV / 3) Ludvig XIV
+kuna-0056 [Kungliga mätresser] Vilken mätress fick från 1745 stort politiskt inflytande över Ludvig XV? | 0) Madame du Barry / 1) Madame de Pompadour / 2) Madame de Maintenon / 3) Diane de Poitiers
+kuna-0057 [Revolutionen] På vilket nuvarande torg i Paris avrättades Ludvig XVI 1793? | 0) Place de la Bastille / 1) Place Vendôme / 2) Place de la Concorde / 3) Place de la République
+kuna-0058 [Habsburgsk dotter] Vem var Marie-Antoinettes mor? | 0) Maria Teresia / 1) Elisabet av Österrike / 2) Maria Leszczyńska / 3) Katarina den stora
+kuna-0059 [Versailles] Vad heter den lantliga by som Marie-Antoinette lät bygga vid Petit Trianon 1787? | 0) Malmaison / 1) Grand Trianon / 2) Bagatelle / 3) Hameau de la Reine
+kuna-0060 [Kejsarkröningen] Vem satte kejsarkronan på Napoleons huvud vid kröningen 1804? | 0) Påven Pius VII / 1) Napoleon själv / 2) Joséphine / 3) Ärkebiskopen av Paris
+kuna-0061 [Kejsarkröningen] I vilken kyrka kröntes Napoleon till kejsare 1804? | 0) Saint-Denis / 1) Notre-Dame de Reims / 2) Notre-Dame de Paris / 3) Sacré-Cœur
+kuna-0062 [Napoleon] På vilken ö föddes Napoleon Bonaparte? | 0) Sicilien / 1) Korsika / 2) Sardinien / 3) Elba
+kuna-0063 [Napoleon] På vilken ö i Atlanten dog Napoleon 1821? | 0) Madeira / 1) Elba / 2) Sankt Helena / 3) Ascension
+kuna-0064 [Kejsarinnor] Vad hette Napoleons första hustru? | 0) Hortense de Beauharnais / 1) Joséphine de Beauharnais / 2) Marie Louise / 3) Désirée Clary
+kuna-0065 [Napoleons comeback] Vad kallas Napoleons återkomst till makten 1815, efter flykten från Elba? | 0) Restaurationen / 1) De hundra dagarna / 2) Direktoriet / 3) Julirevolutionen
+kuna-0066 [Kejsarfamiljen] Hur var kejsar Napoleon III släkt med Napoleon I? | 0) Kusin / 1) Brorson / 2) Sonson / 3) Son
+kuna-0067 [Andra kejsardömet] Vilket år utropades Napoleon III till fransmännens kejsare? | 0) 1804 / 1) 1852 / 2) 1848 / 3) 1870
+kuna-0068 [Julimonarkin] Vem valdes 1830 till fransmännens konung efter Karl X? | 0) Ludvig Filip I / 1) Ludvig XVIII / 2) Napoleon III / 3) Ludvig XVII
+kuna-0069 [Sista kröningen] Vilken fransk kung var den siste som kröntes i katedralen i Reims, 1825? | 0) Ludvig XVIII / 1) Karl X / 2) Ludvig XVI / 3) Ludvig Filip I
+kuna-0070 [Kröningsstaden] I vilken stads katedral kröntes de franska kungarna? | 0) Reims / 1) Chartres / 2) Orléans / 3) Paris
+kuna-0071 [Kungagravar] Vilken kyrka norr om Paris var de franska kungarnas gravkyrka? | 0) Sainte-Chapelle / 1) Panthéon / 2) Saint-Denis / 3) Saint-Sulpice
+kuna-0072 [Från slott till museum] Vilket berömt museum i Paris var tidigare ett kungligt palats? | 0) Centre Pompidou / 1) Musée Rodin / 2) Louvren / 3) Musée d'Orsay
+kuna-0073 [Farväl] På vilket slott tog Napoleon farväl av sitt garde och gick i exil 1814? | 0) Tuilerierna / 1) Malmaison / 2) Fontainebleau / 3) Versailles
+kuna-0074 [Blodbad] Vilken drottning har historiskt fått skulden för Bartolomeinattens blodbad 1572? | 0) Maria av Medici / 1) Katarina av Medici / 2) Anna av Österrike / 3) Margareta av Valois
+kuna-0075 [Tronföljare] Vad betyder dauphin, titeln för den franske tronföljaren? | 0) Örn / 1) Lejon / 2) Lilja / 3) Delfin
+kuna-0076 [Kardinalen] Vilken kardinal fick 1624 styra Frankrike åt Ludvig XIII? | 0) Wolsey / 1) Mazarin / 2) Fleury / 3) Richelieu
+kuna-0077 [Kejsarkröningar] Vilken tysk kung lät kröna sig till kejsare i Rom år 962? | 0) Karl den store / 1) Otto I / 2) Henrik I / 3) Konrad II
+kuna-0078 [Rikets slut] Vilken kejsare avsade sig den tysk-romerska kejsarvärdigheten 1806? | 0) Frans Josef I / 1) Frans II / 2) Josef II / 3) Leopold II
+kuna-0079 [Korsfararkejsaren] Vilken tysk-romersk kejsare drunknade i en flod under tredje korståget 1190? | 0) Konrad III / 1) Fredrik II / 2) Henrik VI / 3) Fredrik I Barbarossa
+kuna-0080 [Smeknamn] Vad betyder kejsar Fredrik I:s smeknamn Barbarossa? | 0) Rödskägg / 1) Lejonhjärta / 2) Svartskägg / 3) Järnhand
+kuna-0081 [Habsburgarna] I vilket nuvarande land ligger borgen Habsburg, som gett dynastin dess namn? | 0) Österrike / 1) Ungern / 2) Schweiz / 3) Tyskland
+kuna-0082 [Habsburgarna] Vilken habsburgare var tysk-romersk kung 1273–1291? | 0) Rudolf I / 1) Maximilian I / 2) Fredrik III / 3) Albrekt II
+kuna-0083 [Stor familj] Hur många barn födde den österrikiska härskarinnan Maria Teresia? | 0) 6 / 1) 21 / 2) 16 / 3) 10
+kuna-0084 [Långa regeringar] Vilken kejsare regerade i Österrike från 1848 till 1916? | 0) Frans Josef I / 1) Ferdinand I / 2) Karl I / 3) Frans II
+kuna-0085 [Kejsarinnan Sisi] I vilken stad mördades den österrikiska kejsarinnan Elisabeth, kallad Sisi, 1898? | 0) Budapest / 1) Genève / 2) Wien / 3) München
+kuna-0086 [Slottsparker] Vad anlades 1752 i Schönbrunns slottspark och räknas som världens första i sitt slag? | 0) En labyrint / 1) En botanisk trädgård / 2) Ett zoo / 3) Ett palmhus
+kuna-0087 [Dubbelmonarkin] Vilket år bildades dubbelmonarkin Österrike-Ungern? | 0) 1867 / 1) 1848 / 2) 1815 / 3) 1871
+kuna-0088 [Exil] På vilken ö dog Österrikes siste kejsare Karl I i exil 1922? | 0) Malta / 1) Elba / 2) Korfu / 3) Madeira
+kuna-0089 [Fredrik den store] Vid vilket slott i Potsdam begravdes Fredrik den store till slut 1991? | 0) Cecilienhof / 1) Charlottenburg / 2) Nymphenburg / 3) Sanssouci
+kuna-0090 [Musikalisk kung] Vilket instrument spelade Fredrik den store, till sin fars förtret? | 0) Harpa / 1) Cembalo / 2) Fiol / 3) Flöjt
+kuna-0091 [Soldatkungen] Vilken preussisk kung kallades Soldatkungen? | 0) Fredrik Vilhelm II / 1) Fredrik II / 2) Fredrik Vilhelm I / 3) Fredrik I
+kuna-0092 [Kejsarens exil] Till vilket land gick den tyske kejsaren Vilhelm II i exil 1918? | 0) Schweiz / 1) Sverige / 2) Nederländerna / 3) Danmark
+kuna-0093 [Spegelsalen] Vem utropades till förste kejsare av Tyska riket i Versailles 1871? | 0) Ludvig II av Bayern / 1) Fredrik III / 2) Vilhelm II / 3) Vilhelm I
+kuna-0094 [Trekejsaråret] Hur länge regerade den tyske kejsaren Fredrik III under trekejsaråret 1888? | 0) 99 dagar / 1) Ett år / 2) Tre år / 3) 9 dagar
+kuna-0095 [Sagokungen] I vilken sjö dog Bayerns kung Ludvig II under oklara omständigheter 1886? | 0) Ammersee / 1) Chiemsee / 2) Starnbergsjön / 3) Bodensjön
+kuna-0096 [Tyska dynastier] Vilken ätt var Bayerns kungahus? | 0) Wittelsbach / 1) Hohenzollern / 2) Welf / 3) Wettin
+kuna-0097 [Tyska dynastier] Vilken ätt fick kurfurstendömet Brandenburg på 1400-talet och blev senare tyskt kejsarhus? | 0) Habsburg / 1) Wittelsbach / 2) Wettin / 3) Hohenzollern
+kuna-0098 [Kurfurstarna] Vilken kejsare utfärdade 1356 den gyllene bulla som reglerade kejsarvalet? | 0) Karl IV / 1) Karl V / 2) Sigismund / 3) Fredrik II
+kuna-0099 [Prag] Under vilken kejsares regeringstid byggdes Karlsbron i Prag? | 0) Karl VI / 1) Karl V / 2) Karl den store / 3) Karl IV
+kuna-0100 [Botgöring] Till vilken borg i Italien gjorde kejsar Henrik IV en berömd botvandring 1077? | 0) Avignon / 1) Ravenna / 2) Canossa / 3) Montecassino
+kuna-0101 [Karl V] Vid vilket kloster i Spanien dog kejsar Karl V 1558? | 0) El Escorial / 1) Guadalupe / 2) Yuste / 3) Montserrat
+kuna-0102 [Karl V] I vilken stad i nuvarande Belgien föddes kejsar Karl V år 1500? | 0) Brygge / 1) Bryssel / 2) Gent / 3) Antwerpen
+kuna-0103 [Giftermål] Vilket område fick Maximilian I genom giftermålet med Maria av Burgund 1477? | 0) Ungern / 1) Milano / 2) Böhmen / 3) Nederländerna
+kuna-0104 [Prag] I vilken stad residerade kejsar Rudolf II helst? | 0) Prag / 1) Wien / 2) Innsbruck / 3) Graz
+kuna-0105 [Karl den store] Från vilken stad styrde Karl den store sitt frankiska rike? | 0) Paris / 1) Köln / 2) Rom / 3) Aachen
+kuna-0106 [Tsarer] Vem blev 1547 den förste härskaren i Moskva att officiellt ta titeln tsar? | 0) Peter den store / 1) Ivan den förskräcklige / 2) Ivan den store / 3) Boris Godunov
+kuna-0107 [Ordets ursprung] Från vilken romersk titel härstammar ordet tsar? | 0) Caesar / 1) Imperator / 2) Augustus / 3) Konsul
+kuna-0108 [Peter den store] Vilket år anlade Peter den store staden Sankt Petersburg? | 0) 1703 / 1) 1689 / 2) 1712 / 3) 1721
+kuna-0109 [Peter den store] Vad tvingade Peter den store ryska män att göra med sina skägg? | 0) Fläta dem / 1) Täcka dem / 2) Färga dem / 3) Raka av dem
+kuna-0110 [Katarina den stora] Vilken rysk härskarinna föddes som den tyska prinsessan Sophie av Anhalt-Zerbst? | 0) Elisabet / 1) Katarina den stora / 2) Anna / 3) Katarina I
+kuna-0111 [Konstskatter] Vilket berömt museum i Sankt Petersburg lät Katarina den stora bygga? | 0) Ryska museet / 1) Pusjkinmuseet / 2) Tretjakovgalleriet / 3) Eremitaget
+kuna-0112 [Favoriter] Vem var den mest kände av Katarina den storas favoriter? | 0) Aleksandr Suvorov / 1) Grigorij Potemkin / 2) Aleksandr Mensjikov / 3) Grigorij Rasputin
+kuna-0113 [Tsarer] Vilken tsar var gift med Katarina den stora? | 0) Paul I / 1) Ivan VI / 2) Peter III / 3) Peter II
+kuna-0114 [Kejsarinnor] Vilken rysk kejsarinna var dotter till Peter den store? | 0) Katarina II / 1) Katarina I / 2) Alexandra / 3) Elisabet
+kuna-0115 [Från piga till tron] Vilken rysk kejsarinna hade som ung arbetat som kökspiga hos en kyrkoherde? | 0) Anna / 1) Katarina II / 2) Katarina I / 3) Elisabet
+kuna-0116 [Sista tsaren] Vem var Rysslands siste tsar? | 0) Nikolaj I / 1) Alexander III / 2) Alexander II / 3) Nikolaj II
+kuna-0117 [Tsarfamiljen] I vilken stad dödades Nikolaj II och hans familj 1918? | 0) Moskva / 1) Tobolsk / 2) Jekaterinburg / 3) Sankt Petersburg
+kuna-0118 [Tsarfamiljen] Vilken mystiker fick inflytande vid tsarhovet genom att försöka lindra tronföljarens blödarsjuka? | 0) Sergej Witte / 1) Grigorij Rasputin / 2) Grigorij Potemkin / 3) Ivan Kronstadtskij
+kuna-0119 [Mysterier] Vilken av tsarens döttrar påstod Anna Anderson att hon var? | 0) Maria / 1) Olga / 2) Tatiana / 3) Anastasia
+kuna-0120 [Reformer] Vilken tsar avskaffade livegenskapen i Ryssland 1861? | 0) Alexander III / 1) Alexander I / 2) Nikolaj I / 3) Alexander II
+kuna-0121 [Före Romanov] Vilken dynasti styrde i Ryssland fram till 1598? | 0) Jagellonerna / 1) Rurikdynastin / 2) Piasterna / 3) Holstein-Gottorp
+kuna-0122 [Romanovs början] Vem var den förste Romanov på den ryska tronen, från 1613? | 0) Michail Romanov / 1) Fjodor Romanov / 2) Aleksej Romanov / 3) Peter den store
+kuna-0123 [Tsarer] Vem var rysk tsar 1598–1605? | 0) Fjodor I / 1) Boris Godunov / 2) Vasilij Sjujskij / 3) Michail Romanov
+kuna-0124 [Kröningar] Vilken anläggning i Moskva hyser tsarernas gamla kröningskyrka? | 0) Vinterpalatset / 1) Peterhof / 2) Kreml / 3) Kolomenskoje
+kuna-0125 [Ryska palats] Vilket tsarpalats vid Finska viken kallas Rysslands Versailles? | 0) Vinterpalatset / 1) Katarinapalatset / 2) Peterhof / 3) Pavlovsk
+kuna-0126 [Ryska palats] I vilket palats i Tsarskoje Selo finns Bärnstensrummet i dag? | 0) Pavlovsk / 1) Katarinapalatset / 2) Peterhof / 3) Vinterpalatset
+kuna-0127 [Upproret] Efter vilken månad har dekabristupproret i Ryssland 1825 fått sitt namn? | 0) Juli / 1) December / 2) Oktober / 3) Februari
+kuna-0128 [Upptäcktsresor] Vilken drottning stödde Christofer Columbus och slutförde reconquistan tillsammans med sin make? | 0) Maria av Portugal / 1) Johanna av Kastilien / 2) Katarina av Aragonien / 3) Isabella I av Kastilien
+kuna-0129 [Palatsnamn] Vad betyder palatsnamnet Alhambra på arabiska? | 0) Den röda / 1) Den höga / 2) Den vita / 3) Den gyllene
+kuna-0130 [Påvens gåva] Vilken påve gav Ferdinand och Isabella titeln de katolska monarkerna? | 0) Alexander VI / 1) Julius II / 2) Leo X / 3) Sixtus IV
+kuna-0131 [Spanska slott] Vilken spansk kung lät uppföra slottet och klostret El Escorial? | 0) Ferdinand II / 1) Filip III / 2) Karl V / 3) Filip II
+kuna-0132 [Kungliga äktenskap] Vilken engelsk drottning var gift med Spaniens kung Filip II? | 0) Maria I / 1) Elisabet I / 2) Katarina av Aragonien / 3) Maria Stuart
+kuna-0133 [Öknamn] Vilket öknamn fick Karl V:s mor, drottning Johanna av Kastilien? | 0) Den vansinniga / 1) Den fromma / 2) Den heliga / 3) Den blodiga
+kuna-0134 [Öknamn] Vilket öknamn hade Karl II, den siste spanske habsburgaren? | 0) Den grymme / 1) Den förhäxade / 2) Den galne / 3) Den late
+kuna-0135 [Spanska dynastier] Vem blev Spaniens förste kung av huset Bourbon, år 1700? | 0) Karl III / 1) Ferdinand VI / 2) Karl IV / 3) Filip V
+kuna-0136 [Kung i exil] Vilket år lämnade Alfons XIII Spanien när republiken utropades? | 0) 1936 / 1) 1939 / 2) 1923 / 3) 1931
+kuna-0137 [Sista kungen] Vem var Portugals siste kung, avsatt 1910? | 0) Ludvig I / 1) Johan VI / 2) Karl I / 3) Manuel II
+kuna-0138 [Sjöfarare] Vilken portugisisk prins är känd för att ha stött upptäcktsfärder längs Afrikas västkust? | 0) Manuel I / 1) Henrik Sjöfararen / 2) Pedro av Coimbra / 3) Johan II
+kuna-0139 [Dynastier] Vilken dynasti regerade både Portugal och Brasilien under 1800-talet? | 0) Habsburg / 1) Avis / 2) Bourbon / 3) Bragança
+kuna-0140 [Italiens enande] Vem blev det enade Italiens förste kung 1861? | 0) Viktor Emanuel II / 1) Karl Albert / 2) Viktor Emanuel III / 3) Umberto I
+kuna-0141 [Italiens kungar] Hur länge var Umberto II kung av Italien 1946? | 0) Ett år / 1) En dag / 2) Fem år / 3) En månad
+kuna-0142 [Frihetskämpe] Vilket tillnamn har Vilhelm I av Oranien, ledare för det nederländska upproret? | 0) Den tyste / 1) Den store / 2) Den djärve / 3) Den gode
+kuna-0143 [Frihetskämpe] I vilken stad mördades Vilhelm av Oranien 1584? | 0) Haag / 1) Delft / 2) Leiden / 3) Amsterdam
+kuna-0144 [Nederländska drottningar] Vilken drottning regerade Nederländerna från 1890 till 1948? | 0) Beatrix / 1) Vilhelmina / 2) Juliana / 3) Emma
+kuna-0145 [Belgiska kungar] Vem blev belgarnas kung 1831? | 0) Albert I / 1) Leopold I / 2) Vilhelm I / 3) Leopold II
+kuna-0146 [Belgiska kungar] Vilken belgisk kung styrde Kongostaten som sitt eget territorium? | 0) Baudouin / 1) Albert I / 2) Leopold II / 3) Leopold I
+kuna-0147 [Sagobröllop] Vilken Hollywoodstjärna gifte sig med furst Rainier III av Monaco 1956? | 0) Grace Kelly / 1) Marilyn Monroe / 2) Rita Hayworth / 3) Audrey Hepburn
+kuna-0148 [Wiens befriare] Vilken polsk kung ledde undsättningen av Wien 1683? | 0) Johan III Sobieski / 1) August den starke / 2) Stefan Batory / 3) Sigismund III Vasa
+kuna-0149 [Polens krona] Vilken titel fick Hedvig när hon kröntes 1384, trots att hon var kvinna? | 0) Polens drottning / 1) Polens regentinna / 2) Polens storfurstinna / 3) Polens kung
+kuna-0150 [Ungerns kungar] Vem blev Ungerns förste kung, år 1000? | 0) Ladislaus I / 1) Stefan I / 2) Géza / 3) Béla I
+kuna-0151 [Grekisk kung] Från vilket tyskt furstehus kom Greklands förste kung i modern tid, Otto? | 0) Hohenzollern / 1) Habsburg / 2) Wittelsbach / 3) Glücksburg
+kuna-0152 [Grekisk kung] Vilket år avskaffade militärjuntan officiellt den grekiska monarkin? | 0) 1981 / 1) 1967 / 2) 1949 / 3) 1973
+kuna-0153 [Balkankungar] Vilket land styrde kung Zog I 1928–1939? | 0) Montenegro / 1) Albanien / 2) Serbien / 3) Bulgarien
+kuna-0154 [Balkankungar] Vilket lands kung blev Carol I av Hohenzollern 1881? | 0) Bulgarien / 1) Rumänien / 2) Grekland / 3) Serbien
+kuna-0155 [Romerska kejsare] Vilken romersk kejsare sammankallade konciliet i Nicaea 325? | 0) Theodosius I / 1) Konstantin den store / 2) Diocletianus / 3) Justinianus I
+kuna-0156 [Filosofkejsaren] Vilken filosofi tog kejsar Marcus Aurelius intryck av redan i ungdomen? | 0) Skepticismen / 1) Kynismen / 2) Epikureismen / 3) Stoicismen
+kuna-0157 [Kejsarpalats] I vilken nuvarande kroatisk stad byggde kejsar Diocletianus sitt stora palats? | 0) Split / 1) Dubrovnik / 2) Zadar / 3) Pula
+kuna-0158 [Västroms fall] Vem räknas oftast som den siste kejsaren i Västrom? | 0) Theodosius I / 1) Honorius / 2) Valentinianus III / 3) Romulus Augustulus
+kuna-0159 [Bysans] Vem var den siste bysantinske kejsaren, död vid Konstantinopels fall 1453? | 0) Konstantin XI / 1) Mikael VIII / 2) Manuel II / 3) Johannes VIII
+kuna-0160 [Bysans] Vilken kejsare var gift med den bysantinska kejsarinnan Theodora? | 0) Herakleios / 1) Justinianus I / 2) Theodosius II / 3) Konstantin den store
+kuna-0161 [Galna kejsare] Vilken romersk kejsare ska enligt anekdoter ha velat göra sin häst till konsul? | 0) Tiberius / 1) Nero / 2) Caligula / 3) Commodus
+kuna-0162 [Segermonument] Vilken kejsares fälttåg mot dakerna skildras på en berömd kolonn i Rom? | 0) Augustus / 1) Trajanus / 2) Marcus Aurelius / 3) Hadrianus
+kuna-0163 [Kejsarens ö] Till vilken ö drog sig kejsar Tiberius tillbaka år 27? | 0) Ischia / 1) Capri / 2) Korsika / 3) Sicilien
+kuna-0164 [Romersk erövring] Under vilken kejsare inleddes den romerska erövringen av Britannien år 43? | 0) Caligula / 1) Nero / 2) Claudius / 3) Hadrianus
+kuna-0165 [Kejsare på film] Vilken romersk kejsares regeringstid skildras fritt i filmen Gladiator från år 2000? | 0) Nero / 1) Caligula / 2) Commodus / 3) Domitianus
+kuna-0166 [Svenska kungar] Vilken kung var först med att prägla mynt i Sverige? | 0) Erik Segersäll / 1) Erik den helige / 2) Olof Skötkonung / 3) Anund Jakob
+kuna-0167 [Helgonkungen] Vilken kung är Stockholms skyddshelgon? | 0) Olof Skötkonung / 1) Erik den helige / 2) Olav den helige / 3) Knut Eriksson
+kuna-0168 [Unionstiden] Vilken kung besegrades och tillfångatogs av drottning Margaretas trupper vid Åsle 1389? | 0) Erik av Pommern / 1) Håkan Magnusson / 2) Magnus Eriksson / 3) Albrekt av Mecklenburg
+kuna-0169 [Unionskungen] Vilket namn hade unionskungen Erik av Pommern från början? | 0) Wartislaw / 1) Kasimir / 2) Bogislav / 3) Barnim
+kuna-0170 [Tre gånger kung] Vilken svensk kung satt på tronen vid tre olika tillfällen under 1400-talet? | 0) Kristoffer av Bayern / 1) Karl Knutsson / 2) Erik av Pommern / 3) Kristian I
+kuna-0171 [Kärlek vid hovet] Vilken svensk kung gifte sig med knektdottern Karin Månsdotter? | 0) Karl IX / 1) Gustav Vasa / 2) Johan III / 3) Erik XIV
+kuna-0172 [Mordgåtor] Med vilken maträtt ska Erik XIV enligt traditionen ha förgiftats? | 0) Fisksoppa / 1) Kålsoppa / 2) Havregröt / 3) Ärtsoppa
+kuna-0173 [Slottsnamn] Efter vilken drottning fick Drottningholm sitt namn 1579? | 0) Hedvig Eleonora / 1) Lovisa Ulrika / 2) Kristina / 3) Katarina Jagellonica
+kuna-0174 [Två kronor] Vilken svensk kung var samtidigt kung av Polen? | 0) Karl IX / 1) Karl X Gustav / 2) Johan III / 3) Sigismund
+kuna-0175 [Stadsgrundare] Vilken kung tog initiativ till Göteborg, som fick stadsprivilegier 1621? | 0) Karl XI / 1) Gustav Vasa / 2) Kristina / 3) Gustav II Adolf
+kuna-0176 [Filosof vid hovet] Vilken fransk filosof bjöd drottning Kristina in till sitt hov 1649? | 0) Blaise Pascal / 1) Michel de Montaigne / 2) Voltaire / 3) René Descartes
+kuna-0177 [Drottning Kristina] I vilken kyrka i Rom ligger drottning Kristina begravd? | 0) Pantheon / 1) Lateranbasilikan / 2) Santa Maria Maggiore / 3) Peterskyrkan
+kuna-0178 [Drottning Kristina] Med vilken titel kröntes Kristina 1650? | 0) Regentinna / 1) Drottning / 2) Kung / 3) Kejsarinna
+kuna-0179 [Skånska kriget] Vilken svensk kung ledde armén i slaget vid Lund 1676? | 0) Karl XII / 1) Karl XI / 2) Gustav II Adolf / 3) Karl X Gustav
+kuna-0180 [Karl XII] Nära vilken stad i Osmanska riket låg Karl XII:s läger när kalabaliken utbröt 1713? | 0) Bender / 1) Konstantinopel / 2) Poltava / 3) Adrianopel
+kuna-0181 [Frihetstiden] Vem var gift med drottning Ulrika Eleonora och efterträdde henne som kung 1720? | 0) Adolf Fredrik / 1) Karl XII / 2) Fredrik I / 3) Fredrik IV
+kuna-0182 [Fettisdagen] Vilken svensk kung sägs ha dött efter en riklig måltid med bland annat hetvägg 1771? | 0) Adolf Fredrik / 1) Karl XII / 2) Gustav III / 3) Fredrik I
+kuna-0183 [Kunglig syskonskara] Vilken preussisk kung var bror till Sveriges drottning Lovisa Ulrika? | 0) Fredrik Vilhelm II / 1) Fredrik II / 2) Vilhelm I / 3) Fredrik I
+kuna-0184 [Gustavianska tiden] Vilket år genomförde Gustav III sin statskupp? | 0) 1789 / 1) 1792 / 2) 1771 / 3) 1772
+kuna-0185 [Ny kungaätt] Efter vem fick Karl XIV Johan namnet Karl? | 0) Karl IX / 1) Karl XI / 2) Karl XII / 3) Karl XIII
+kuna-0186 [Ny kungaätt] I vilken fransk stad föddes Karl XIV Johan? | 0) Marseille / 1) Toulouse / 2) Pau / 3) Bordeaux
+kuna-0187 [Sista kröningen] Vem var den siste kungen som kröntes i Sverige? | 0) Gustaf V / 1) Karl XV / 2) Oscar I / 3) Oscar II
+kuna-0188 [Kungaval] Vid vilken plats i Uppland hyllades nyvalda svenska kungar under medeltiden? | 0) Sigtuna / 1) Gamla Uppsala / 2) Strängnäs / 3) Mora sten
+kuna-0189 [Kungagravar] Vilken kyrka i Stockholm är svenska kungars traditionella begravningskyrka? | 0) Riddarholmskyrkan / 1) Klara kyrka / 2) Jakobs kyrka / 3) Storkyrkan
+kuna-0190 [Slottsbranden] Vilket slott i Stockholm förstördes i en brand 1697? | 0) Drottningholm / 1) Karlberg / 2) Tre Kronor / 3) Ulriksdal
+kuna-0191 [Porträttsamlingen] Vilket slott inrymmer Statens porträttsamling? | 0) Drottningholms slott / 1) Gripsholms slott / 2) Vadstena slott / 3) Kalmar slott
+kuna-0192 [Sommarslott] Vilken drottning tog initiativ till slottet Solliden på Öland? | 0) Victoria / 1) Desideria / 2) Lovisa / 3) Sofia
+kuna-0193 [Kunglig trädgård] Vilken kung hade en plantskola på Sofiero fram till sin död 1973? | 0) Gustaf VI Adolf / 1) Gustaf V / 2) Karl XV / 3) Oscar II
+kuna-0194 [Kunglig hobby] Vilket vetenskapligt intresse var kung Gustaf VI Adolf känd för? | 0) Astronomi / 1) Arkeologi / 2) Geologi / 3) Ornitologi
+kuna-0195 [Öknamn] Vilket tillnamn fick danske Kristian II i Sverige efter Stockholms blodbad? | 0) Tyrann / 1) den grymme / 2) den stränge / 3) den onde
+kuna-0196 [Stormaktstiden] Vilken prinsessa av ätten Hohenzollern gifte sig Gustav II Adolf med? | 0) Kristina av Holstein / 1) Hedvig Eleonora / 2) Maria Eleonora / 3) Ulrika Eleonora
+kuna-0197 [Danska kungar] Vem var far till den danske kungen Harald Blåtand? | 0) Hardeknut / 1) Gorm den gamle / 2) Sven Tveskägg / 3) Knut den store
+kuna-0198 [Vikingakungar] Vilken dansk kung var även kung av England 1013–1014? | 0) Gorm den gamle / 1) Hardeknut / 2) Sven Tveskägg / 3) Harald Blåtand
+kuna-0199 [Byggarkungen] Vad miste Kristian IV i ett sjöslag mot svenskarna 1644? | 0) Ett ben / 1) Synen på ena ögat / 2) Hörseln på ena örat / 3) Sin högra hand
+kuna-0200 [Grundlagen] Vilken dansk kung undertecknade Danmarks grundlag 1849? | 0) Kristian IX / 1) Kristian VIII / 2) Fredrik VI / 3) Fredrik VII
+kuna-0201 [Danska slott] Vilket slott i Köpenhamn hyser både Folketinget och Danmarks högsta domstol? | 0) Rosenborg / 1) Frederiksborg / 2) Amalienborg / 3) Christiansborg
+kuna-0202 [Danska slott] Av hur många separata palats består Amalienborg i Köpenhamn? | 0) Två / 1) Sex / 2) Fyra / 3) Tre
+kuna-0203 [Danska slott] I vilken stad ligger Frederiksborgs slott, Skandinaviens största renässansslott? | 0) Hillerød / 1) Helsingør / 2) Odense / 3) Roskilde
+kuna-0204 [Danska regalier] På vilket slott i Köpenhamn visas de danska riksregalierna? | 0) Christiansborg / 1) Amalienborg / 2) Rosenborg / 3) Kronborg
+kuna-0205 [Norges enande] Vilket slag är Harald Hårfagers mest kända seger? | 0) Slaget vid Stiklestad / 1) Slaget vid Svolder / 2) Slaget vid Stamford Bridge / 3) Slaget i Hafrsfjord
+kuna-0206 [Sjöslag] I vilket sjöslag stupade den norske kungen Olav Tryggvason år 1000? | 0) Stiklestad / 1) Svolder / 2) Helgeå / 3) Hafrsfjord
+kuna-0207 [Norges kung 1905] Vad hette Norges kung Haakon VII innan han valdes till kung 1905? | 0) Prins Carl av Danmark / 1) Prins Valdemar av Danmark / 2) Prins Eugen av Sverige / 3) Prins Georg av Grekland
+kuna-0208 [Kunglig idrott] I vilken sport vann Norges blivande kung Olav V OS-guld 1928? | 0) Rodd / 1) Segling / 2) Backhoppning / 3) Skridsko
+kuna-0209 [Kröningskyrka] Vilken katedral är Norges traditionella kröningskyrka? | 0) Nidarosdomen / 1) Bergens domkyrka / 2) Stavangers domkyrka / 3) Oslo domkyrka
+kuna-0210 [Kung av Finland] Vilken tysk prins valdes 1918 till kung av Finland men tillträdde aldrig? | 0) Adolf Fredrik av Mecklenburg / 1) Fredrik Karl av Hessen / 2) Ernst Ludwig av Hessen / 3) Wilhelm av Wied
+kuna-0211 [Islands kung] Vilken dansk kung var även kung av Island från 1918 till 1944? | 0) Kristian X / 1) Kristian IX / 2) Fredrik IX / 3) Fredrik VIII
+kuna-0212 [Stadsgrundare] Vilken svensk kung grundade Helsingfors 1550? | 0) Gustav Vasa / 1) Johan III / 2) Erik XIV / 3) Gustav II Adolf
+kuna-0213 [Danska helgon] I vilken stad dödades den danske kungen Knut den helige 1086? | 0) Odense / 1) Ribe / 2) Roskilde / 3) Lund
+kuna-0214 [Kungliga par] Vem gifte sig prinsessan Elizabeth, sedermera Elizabeth II, med 1947? | 0) Philip Mountbatten / 1) Peter Townsend / 2) Henry av Gloucester / 3) Louis Mountbatten
+kuna-0215 [Kunglig familj] Vem var drottning Elizabeth II:s far? | 0) Edvard VIII / 1) Georg VI / 2) Edvard VII / 3) Georg V
+kuna-0216 [Kungliga ord] Vad kallas det när en monark formellt avsäger sig tronen? | 0) Abdikation / 1) Detronisering / 2) Interregnum / 3) Regentskap
+kuna-0217 [Kungliga ord] Vad kallas en monarks äkta make eller maka? | 0) Regent / 1) Dauphin / 2) Gemål / 3) Kurfurste
+kuna-0218 [Kungliga ord] Vad kallas en union mellan självständiga stater med gemensam statschef? | 0) Konfederation / 1) Personalunion / 2) Federation / 3) Realunion
+kuna-0219 [Regalier] Vad kallas det klotformade regalium som är prytt med ett kors? | 0) Smörjelsehorn / 1) Riksnyckel / 2) Riksäpple / 3) Spira
+kuna-0220 [Kungliga ord] Vad kallas styrelseskick där härskaren har absolut makt utan maktdelning? | 0) Oligarki / 1) Envälde / 2) Parlamentarism / 3) Feodalism
+kuna-0221 [Kungliga ord] Vad kallas tiden mellan en härskares död och efterträdarens maktövertagande? | 0) Abdikation / 1) Regentskap / 2) Konklav / 3) Interregnum
+kuna-0222 [Henrik VIII:s fruar] Vilken av Henrik VIII:s hustrur födde honom sonen Edvard? | 0) Jane Seymour / 1) Anne Boleyn / 2) Katarina av Aragonien / 3) Anna av Kleve
+kuna-0223 [Henrik VIII:s fruar] Vem var mor till Englands drottning Maria I? | 0) Isabella av Kastilien / 1) Jane Seymour / 2) Katarina av Aragonien / 3) Anne Boleyn
+kuna-0224 [Edvardianska tiden] Vilken brittisk kung regerade från 1901 till 1910? | 0) Edvard VIII / 1) Edvard VII / 2) Vilhelm IV / 3) Georg V
+kuna-0225 [Kejsarinnor] Vilken österrikisk ärkehertiginna gifte sig Napoleon med 1810? | 0) Maria Anna / 1) Maria Karolina / 2) Marie Louise / 3) Maria Leopoldina
+kuna-0226 [Napoleon] Vilken titel tog Napoleon Bonaparte i maj 1804? | 0) Frankrikes kung / 1) Förste konsul / 2) Republikens president / 3) Fransmännens kejsare
+kuna-0227 [Kejsarstaden] I vilken stad ligger det före detta kejserliga residenset Hofburg? | 0) München / 1) Wien / 2) Budapest / 3) Prag
+kuna-0228 [Sagokungen] Vilken bayersk kung lät bygga slotten Neuschwanstein, Linderhof och Herrenchiemsee? | 0) Maximilian II / 1) Ludvig I / 2) Ludvig II / 3) Otto I
+kuna-0229 [Kungagravar] Var ligger Spaniens monarker sedan Karl V begravda? | 0) Toledos katedral / 1) Almudenakatedralen / 2) Alhambra / 3) El Escorial
+kuna-0230 [Lejonet från Norden] Vilken svensk kung framställdes som Lejonet från Norden i tyska flygblad? | 0) Gustav Vasa / 1) Karl X Gustav / 2) Karl XII / 3) Gustav II Adolf
+kuna-0231 [Byggarkungen] Vilken dansk kung lät bygga Rundetårn i Köpenhamn? | 0) Fredrik II / 1) Kristian IV / 2) Kristian V / 3) Fredrik III
+kuna-0232 [Karl XII] Vem var Karl XII:s far? | 0) Karl XI / 1) Karl XIII / 2) Karl X Gustav / 3) Gustav II Adolf
+kuna-0233 [Kungahus] Vilket kungahus efterträdde Tudor på Englands tron 1603? | 0) Stuart / 1) Windsor / 2) Hannover / 3) York
+kuna-0234 [Kungliga par] Vilken fransk kung var Marie-Antoinette gift med? | 0) Ludvig XV / 1) Ludvig XVI / 2) Ludvig XVIII / 3) Karl X
+kuna-0235 [Släktband] Vem var mormor till den tyske kejsaren Vilhelm II? | 0) Kejsarinnan Elisabeth / 1) Drottning Lovisa / 2) Drottning Viktoria / 3) Kejsarinnan Augusta
+kuna-0236 [Sista kejsarinnan] Vad hette Rysslands sista kejsarinna, gift med Nikolaj II? | 0) Olga / 1) Alexandra / 2) Maria / 3) Anastasia
+kuna-0237 [1066] Vem var Englands siste saxiske kung, dödad vid Hastings 1066? | 0) Harald Godwinsson / 1) Edvard Bekännaren / 2) Harald Hårdråde / 3) Edgar Ætheling
+kuna-0238 [Preussen] Vem blev den förste kungen i Preussen 1701? | 0) Fredrik II / 1) Fredrik Vilhelm II / 2) Fredrik Vilhelm I / 3) Fredrik I
+kuna-0239 [Tudortiden] Vilket år blev Elisabet I drottning av England? | 0) 1558 / 1) 1553 / 2) 1603 / 3) 1547
+kuna-0240 [Karolingerna] Vem var far till Karl den store? | 0) Pippin den lille / 1) Ludvig den fromme / 2) Karl Martell / 3) Karloman
+kuna-0241 [Kunglig hemlighet] Vilken fransk hovdam var Ludvig XIV:s morganatiska hustru från 1684? | 0) Madame de Maintenon / 1) Louise de La Vallière / 2) Madame de Pompadour / 3) Madame de Montespan
+kuna-0242 [Kvinnlig tronföljd] Vad kallas dokumentet från 1713 där Karl VI säkrade kvinnlig tronföljd i det habsburgska riket? | 0) Pragmatiska sanktionen / 1) Saliska lagen / 2) Gyllene bullan / 3) Westfaliska freden
+kuna-0243 [Kardinalen] Vilken italienskfödd kardinal var Frankrikes försteminister från 1642 till 1661? | 0) Kardinal Richelieu / 1) Jules Mazarin / 2) André-Hercule de Fleury / 3) Giulio Alberoni
+kuna-0244 [Kungagravar] I vilken stads domkyrka ligger Sigismund, kung av Polen och Sverige, begravd? | 0) Warszawa / 1) Gniezno / 2) Kraków / 3) Uppsala
+kuna-0245 [Kejsarpalats] Vad kallades det palatskomplex som Nero lät bygga i Rom efter den stora branden? | 0) Castel Sant'Angelo / 1) Ara Pacis / 2) Domus Aurea / 3) Villa Hadriana
+kuna-0246 [Danska slott] Vilken dansk kung lade 1574 grundstenen till Kronborg i Helsingør? | 0) Kristian IV / 1) Fredrik II / 2) Kristian III / 3) Erik av Pommern
+kuna-0247 [Ny kungaätt] Under vilket namn blev Karl XIV Johans hustru Désirée Clary drottning? | 0) Sofia / 1) Josefina / 2) Desideria / 3) Lovisa
+kuna-0248 [Storfurstendömet] Vilken titel bar Nikolaj II som härskare över Finland? | 0) Hertig / 1) Ståthållare / 2) Kung / 3) Storfurste
+kuna-0249 [Skotska drottningar] Vem var mor till Jakob I av England, tidigare Jakob VI av Skottland? | 0) Maria av Guise / 1) Elisabet I / 2) Margareta Tudor / 3) Maria Stuart
+kuna-0250 [Grekisk kung] Från vilket lands kungahus kom Greklands kung Georg I? | 0) Sverige / 1) Bayern / 2) Danmark / 3) Storbritannien

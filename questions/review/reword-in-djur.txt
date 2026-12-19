@@ -1,0 +1,21 @@
+REWORD djua-0130: Vilka tänder är det som bildar elefantens betar? | options: Kindtänder / Framtänder / Visdomständer / Hörntänder | correct: Framtänder
+   GIVES AWAY djua-0201: Vad kallas elefantens långa tänder av elfenben? → Betar
+   note: Question text uses 'betar' (tusks), which is the answer to djua-0201
+REWORD djub-0212: Vad spänner kobran ut när den bildar sin halssköld? | options: Extra hudveck / Uppblåsta luftsäckar / Broskplattor / Förlängda revben | correct: Förlängda revben
+   GIVES AWAY djub-0211: Vad gör en kobra när den blir skrämd eller uppretad? → Breder ut halsen till en sköld
+   note: Question says 'halssköld', which is the answer to djub-0211
+REWORD djua-0062: Vilken fågel är den näst tyngsta i världen efter strutsen? | options: Emu / Hjälmkasuar / Kejsarpingvin / Större nandu | correct: Hjälmkasuar
+   GIVES AWAY nat-0006: Vilken är världens största nu levande fågel? → Struts
+   note: Question names 'strutsen' as largest, giving away nat-0006's answer
+REWORD dju-0033: Vad lever blåvalen främst av? | options: Sill / Bläckfisk / Krill / Maneter | correct: Krill
+   GIVES AWAY nat-0001: Vilket är världens största däggdjur? → Blåval
+   note: Question names 'blåvalen', the answer to nat-0001
+REWORD djub-0134: Ungefär hur lång kunde den växtätande dinosaurien Diplodocus bli? | options: Upp till 30 meter / Upp till 60 meter / Upp till 5 meter / Upp till 10 meter | correct: Upp till 30 meter
+   GIVES AWAY djub-0246: Vilken av dessa dinosaurier var växtätare? → Diplodocus
+   note: Question says 'växtätande ... Diplodocus', giving away djub-0246's answer
+REWORD djua-0051: Vilket förstorat ben fungerar som en extra tumme när jättepandan greppar bambu? | options: Lillfingret / Armbågen / Stortån / Handlovsbenet | correct: Handlovsbenet
+   GIVES AWAY dju-0015: Vad äter jättepandan främst? → Bambu
+   note: Question mentions 'bambu', the answer to dju-0015
+REWORD djua-0161: Vad kallas fjällrävens ljusgrå eller stålblå färgvariant? | options: Korsräv / Gråräv / Blåräv / Silverräv | correct: Blåräv
+   GIVES AWAY nat-0021: Vilket djur kallas också polarräv? → Fjällräv
+   note: Question says 'fjällrävens', the answer to nat-0021

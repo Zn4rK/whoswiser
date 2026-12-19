@@ -1,0 +1,142 @@
+[
+ {
+  "reword": "kul-0195",
+  "because_of": "geo-0072",
+  "note": "names Malmö, the answer to where Turning Torso stands"
+ },
+ {
+  "reword": "kul-0194",
+  "because_of": "geo-0021",
+  "note": "says 'i Barcelona', the answer to where Sagrada Família stands"
+ },
+ {
+  "reword": "konb-0188",
+  "because_of": "geo-0227",
+  "note": "names Sydney, the answer to which city has the Utzon opera house"
+ },
+ {
+  "reword": "kul-0197",
+  "because_of": "kul-0196",
+  "note": "names Stockholms stadshus, the answer to where the Nobel banquet is held"
+ },
+ {
+  "reword": "kul-0192",
+  "because_of": "kul-0191",
+  "note": "says 'fransk skulptör', hinting that France gave the Statue of Liberty"
+ },
+ {
+  "reword": "konb-0207",
+  "because_of": "konb-0132",
+  "note": "says 'vid sidan av Chanel', giving away the house Lagerfeld took over in 1983"
+ },
+ {
+  "reword": "konb-0240",
+  "because_of": "konb-0225",
+  "note": "names jeans, the answer to what Levi Strauss created"
+ },
+ {
+  "reword": "konb-0140",
+  "because_of": "konb-0240",
+  "note": "contains 'denim', the answer to what jeans are made of"
+ },
+ {
+  "reword": "konb-0209",
+  "because_of": "konb-0138",
+  "note": "names Thomas Burberry, the answer to who created the trench coat"
+ },
+ {
+  "reword": "kona-0205",
+  "because_of": "kul-0160",
+  "note": "says Mona Lisa was stolen from Louvren, the answer to where it hangs"
+ },
+ {
+  "reword": "kona-0090",
+  "because_of": "kul-0020",
+  "note": "states Edvard Munch made Skriet, the answer to who painted it"
+ },
+ {
+  "reword": "kona-0105",
+  "because_of": "kul-0161",
+  "note": "names Picasso's Guernica, giving away who painted it"
+ },
+ {
+  "reword": "kona-0079",
+  "because_of": "kul-0162",
+  "note": "names van Gogh's Stjärnenatt, giving away who painted it"
+ },
+ {
+  "reword": "kul-0164",
+  "because_of": "kona-0232",
+  "note": "says 'Rembrandts Nattvakten', giving away who painted it"
+ },
+ {
+  "reword": "kona-0225",
+  "because_of": "kul-0026",
+  "note": "names Rodin's Tänkaren, giving away who made it"
+ },
+ {
+  "reword": "kona-0131",
+  "because_of": "kul-0172",
+  "note": "names Pollock as the central action-painting figure, the answer to who dripped paint"
+ },
+ {
+  "reword": "kona-0151",
+  "because_of": "kona-0150",
+  "note": "says 'Rafaels fresk Skolan i Aten', giving away who painted it"
+ },
+ {
+  "reword": "konb-0116",
+  "because_of": "konb-0115",
+  "note": "says Pritzkerpriset, the answer to which prize is architecture's Nobel"
+ },
+ {
+  "reword": "konb-0161",
+  "because_of": "konb-0229",
+  "note": "names Polaroid and the instant camera, the answer to which brand is synonymous with them"
+ },
+ {
+  "reword": "konb-0054",
+  "because_of": "kul-0228",
+  "note": "says 'på Skeppsholmen', the answer to where Moderna museet lies"
+ },
+ {
+  "reword": "kona-0162",
+  "because_of": "kul-0177",
+  "note": "mentions the home in Sundborn, the answer to where Carl Larssons home is"
+ },
+ {
+  "reword": "kona-0177",
+  "because_of": "kul-0184",
+  "note": "names Skagenmålarna/Skagen, the answer to where the artists' colony gathered"
+ },
+ {
+  "reword": "kona-0238",
+  "because_of": "kul-0218",
+  "note": "contains 'jugendstilen', the answer to which style is named after a Munich magazine"
+ },
+ {
+  "reword": "konb-0062",
+  "because_of": "konb-0063",
+  "note": "says 'norskt arkitektkontor', giving away that Snøhetta's country is Norway"
+ },
+ {
+  "reword": "kona-0246",
+  "because_of": "kona-0042",
+  "note": "mentions Canalettos Venice views, the answer to which city Canaletto depicted"
+ },
+ {
+  "reword": "konb-0019",
+  "because_of": "konb-0018",
+  "note": "says 'Elbphilharmonie i Hamburg', the answer to which city it is in"
+ },
+ {
+  "reword": "kona-0174",
+  "because_of": "kul-0180",
+  "note": "says Hilma af Klint painted the first abstract series, giving away she was an abstract pioneer"
+ },
+ {
+  "reword": "kona-0213",
+  "because_of": "kona-0214",
+  "note": "says Hockney's famous LA paintings show pools, giving away the 'poolmålning' of kona-0214"
+ }
+]

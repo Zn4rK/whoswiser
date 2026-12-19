@@ -1,4 +1,5 @@
 /** A player's record per category: the numbers behind "Din profil". Pure, shared by UserDO and LocalBackend. */
+import { canonicalCategory } from "./categories";
 import type { ProfileView } from "./contract";
 import { skillBar, skillLevel, updateRatings } from "./rating";
 
@@ -28,6 +29,24 @@ export function applyAnswer(row: SkillRow, correct: boolean, ms: number, b: numb
   if (correct) row.correct++;
 }
 
+/** Rows saved under an older category name count towards the category that replaced it. */
+function foldLegacy(rows: readonly SkillRow[]): Map<string, SkillRow> {
+  const folded = new Map<string, SkillRow>();
+  for (const row of rows) {
+    const category = canonicalCategory(row.category);
+    const known = folded.get(category);
+    const answers = (known?.answers ?? 0) + row.answers;
+    folded.set(category, {
+      category,
+      theta: known && answers > 0 ? (known.theta * known.answers + row.theta * row.answers) / answers : row.theta,
+      answers,
+      correct: (known?.correct ?? 0) + row.correct,
+      totalMs: (known?.totalMs ?? 0) + row.totalMs,
+    });
+  }
+  return folded;
+}
+
 export function buildProfile(
   name: string,
   categories: readonly string[],
@@ -36,7 +55,7 @@ export function buildProfile(
   percentiles: Readonly<Record<string, number>>,
   simulated: boolean,
 ): ProfileView {
-  const byCategory = new Map(rows.map((row) => [row.category, row]));
+  const byCategory = foldLegacy(rows);
   const all = categories.map((category) => byCategory.get(category) ?? newSkillRow(category));
   const ranked = all.filter((row) => row.answers >= MIN_ANSWERS_TO_RANK).sort((a, b) => b.theta - a.theta);
   return {

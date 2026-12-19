@@ -36,3 +36,49 @@ kul-0220
 # after round-two blind check
 spo-0127  # origin of the international name "handball" is disputed (German/Danish/Swedish)
 sam-0104  # 14 carat is also common, so the answer is arguable
+# after round-three blind check
+flaa-0108  # meaning of green in Portugal's flag is disputed
+flaa-0088  # reason the French tricolour became vertical is debated
+flaa-0123  # meaning of the blue in Norway's 1821 flag is unclear
+musa-0058  # Aida-for-Suez is a popular myth; commissioned for the Cairo opera
+sprb-0083  # Hawaiian alphabet: 12 vs 13 (ʻokina) vs 18 letters
+sprb-0124  # "natura non facit saltus": Linné, Leibniz and Darwin all credited
+spra-0141  # Greek origin of "alla katter är grå i mörkret" is doubtful
+bara-0241  # Ole Lund Kirkegaard was a teacher when he began writing; sailor claim shaky
+flab-0220  # Nkosi Sikelel' iAfrika was also a former (co-)anthem, so two options fit
+kopb-0050  # where spectacles were invented (Venice vs Pisa/Florence) is disputed
+lita-0227  # Fogg's trip: 79 vs 80 days depends on how you count
+tekb-0121  # IBM 350 weighed about a tonne, not 250 kg
+kunb-0140  # southward expansion to Chile/Argentina is usually credited to Túpac Inca Yupanqui
+lita-0289  # origin of Tusen och en natt (Persian, Indian, Arabic) is disputed
+rymb-0055  # the name Vintergatan's link to Norse mythology is shaky; Greek myth is a plausible answer
+natb-0060  # Xenophanes and others described fossils as former life before Leonardo
+fila-0167  # Guinness plays eight or nine roles depending on the count
+spea-0124  # first Swedish Monopol: 1936 vs 1937 in sources
+spea-0011  # modern chess rules: Spain vs Italy both claimed
+fora-0047  # PayPal (Confinity) 1998 was founded by Thiel, Levchin and Nosek; Musk's X.com merged in later
+fora-0244  # Marks & Spencer started in Leeds in 1884
+fora-0243  # Harrods' 1849 start is usually given as grocer and tea merchant, not greengrocer
+fora-0189  # Pirelli began with rubber goods; cables came in 1879
+fora-0040  # Yahoo's precursor name was "Jerry and David's Guide to the World Wide Web"; options too close
+fdna-0207  # first roundabout: several competing claims (1905–1909)
+spoa-0124  # origin of the international name "handball" is disputed (same as spo-0127)
+spoa-0239  # volleyball net contact is only a fault in some situations; "never" is too strong
+# after semantic duplicate review (review/dups-*.json)
+var-0130  # same fact as his-0046 (women first voted 1921)
+tvsa-0119  # same fact as fdna-0236 (KITT is a Pontiac Trans Am)
+flab-0235  # same fact as geo-0240 (rand)
+geob-0228  # same fact as geo-0183 (Rub al-Khali on the Arabian peninsula)
+kopa-0182  # same fact as vet-0097 (insulin from the pancreas)
+var-0115  # same fact as his-0004 (Gustav Vasa elected 1523)
+mytb-0079  # same fact as mytb-0243 (sword in the stone)
+myta-0243  # same fact as myta-0043 (Amor = Eros)
+spr-0087  # same fact as geo-0090 (Turku = Åbo)
+nat-0057  # same fact as geo-0084 (gejser from Iceland)
+spr-0031  # same fact as spo-0210 (Lego = leg godt)
+spr-0069  # same fact as kul-0258 (onsdag after Oden)
+var-0153  # same fact as spr-0036 (Haribo = Hans Riegel Bonn)
+sprb-0032  # same fact as sprb-0008 (Tok pisin in Papua New Guinea)
+vara-0127  # same fact as var-0140 (Lucia from Syracuse, Sicily)
+matb-0044  # not every pepper variety is green before ripening
+spr-0074  # same question as kul-0300 (Svenska Akademiens valspråk)

@@ -14,6 +14,9 @@ export const MIXED_NAME = "Blandat";
 export const poolPlayPath = (category: string | null) => (category ? `pool/play?category=${encodeURIComponent(category)}` : "pool/play");
 export const startPool = (app: App, category: string | null) => (haptic("tap"), app.go(poolPlayPath(category), { flood: category ? categoryColor(category) : MIXED_COLOR }));
 
+/** Only the first screenful arrives one by one; with two dozen tiles the rest would keep the player waiting. */
+const stagger = (i: number) => Math.min(i, 8);
+
 const setsLeft = (left: number) => (left === 0 ? "Alla set körda" : left === 1 ? "1 set kvar" : `${left} set kvar`);
 
 function categoryTile(app: App, shelf: { category: string; setsTotal: number; setsPlayed: number }, mine: CategoryProfile | undefined): HTMLElement {
@@ -54,9 +57,9 @@ export async function poolPickerScreen(app: App): Promise<Screen> {
     el,
     entered() {
       [mixed, ...tiles].forEach((tile, i) =>
-        void animate(tile, [{ opacity: 0, transform: `translateY(28px) scale(0.92) rotate(${i % 2 ? 2 : -2}deg)` }, { opacity: 1, transform: "none" }], { duration: 640, delay: 80 + i * 42, easing: ease.spring }),
+        void animate(tile, [{ opacity: 0, transform: `translateY(28px) scale(0.92) rotate(${i % 2 ? 2 : -2}deg)` }, { opacity: 1, transform: "none" }], { duration: 640, delay: 80 + stagger(i) * 42, easing: ease.spring }),
       );
-      el.querySelectorAll(".pool-tile-skill i").forEach((bar, i) => void animate(bar, [{ transform: "scaleX(0)" }, { transform: "scaleX(1)" }], { duration: 800, delay: 420 + i * 42, easing: ease.spring }));
+      el.querySelectorAll(".pool-tile-skill i").forEach((bar, i) => void animate(bar, [{ transform: "scaleX(0)" }, { transform: "scaleX(1)" }], { duration: 800, delay: 420 + stagger(i) * 42, easing: ease.spring }));
     },
   };
 }

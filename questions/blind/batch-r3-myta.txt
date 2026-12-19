@@ -1,0 +1,256 @@
+myta-0001 [Romerska namn] Vad hette Zeus, gudarnas konung, i romersk mytologi? | 0) Mars / 1) Neptunus / 2) Saturnus / 3) Jupiter
+myta-0002 [Gudarnas barndom] På vilken ö gömde Rhea den nyfödde Zeus för hans far Kronos? | 0) Kreta / 1) Rhodos / 2) Naxos / 3) Cypern
+myta-0003 [Heliga träd] Vilket träd var helgat åt guden Zeus? | 0) Eken / 1) Olivträdet / 2) Cypressen / 3) Lagerträdet
+myta-0004 [Gudarnas djur] Vilken fågel var guden Zeus heliga djur? | 0) Påfågeln / 1) Ugglan / 2) Örnen / 3) Duvan
+myta-0005 [Titaner] Vad gjorde titanen Kronos med sina barn för att inte bli störtad av dem? | 0) Spärrade in dem i ett berg / 1) Kastade dem i havet / 2) Gjorde dem till stjärnor / 3) Åt upp dem
+myta-0006 [Gudarnas barndom] Vad gav Rhea Kronos att svälja i stället för den nyfödde Zeus? | 0) Ett nyfött lamm / 1) Ett gyllene ägg / 2) En sten inlindad i tyg / 3) Ett vedträ
+myta-0007 [På Olympen] Hur avgjorde Zeus, Poseidon och Hades vem som skulle härska över himlen, havet och underjorden? | 0) De brottades / 1) De drog lott / 2) Kronos bestämde det / 3) De tävlade i löpning
+myta-0008 [På latin] Vilket namn hade havsguden Poseidon hos romarna? | 0) Merkurius / 1) Vulcanus / 2) Neptunus / 3) Saturnus
+myta-0009 [Gudarnas attribut] Vilket föremål är havsguden Poseidons främsta attribut? | 0) Pilbågen / 1) Klubban / 2) Treudden / 3) Åskviggen
+myta-0010 [Djur i myterna] Vilket djur skapade havsguden Poseidon enligt myten? | 0) Lejonet / 1) Hästen / 2) Hjorten / 3) Tjuren
+myta-0011 [Havets gudar] Vilken havsnymf var gift med Poseidon? | 0) Kalypso / 1) Amfitrite / 2) Galatea / 3) Thetis
+myta-0012 [Romerska namn] Vad hette underjordens gud Hades i romersk mytologi? | 0) Vulcanus / 1) Pluto / 2) Saturnus / 3) Janus
+myta-0013 [Gudarnas attribut] Vilken förmåga gav Hades mantel, eller hjälm, sin bärare? | 0) Osynlighet / 1) Övermänsklig styrka / 2) Odödlighet / 3) Förmågan att flyga
+myta-0014 [Gudinnor] Vilken gudinna var äktenskapets gudinna och Olympens drottning? | 0) Athena / 1) Hera / 2) Demeter / 3) Afrodite
+myta-0015 [På latin] Vad hette gudinnan Hera hos romarna? | 0) Vesta / 1) Diana / 2) Minerva / 3) Juno
+myta-0016 [Gudarnas barndom] Ur vilken del av Zeus kropp föddes gudinnan Athena? | 0) Huvudet / 1) Revbenen / 2) Låret / 3) Hjärtat
+myta-0017 [Gudarnas djur] Vilken fågel var vishetsgudinnan Athenas ständiga följeslagare? | 0) Ugglan / 1) Korpen / 2) Duvan / 3) Örnen
+myta-0018 [Romarnas gudar] Vad hette vishetsgudinnan Athena i den romerska mytologin? | 0) Diana / 1) Venus / 2) Minerva / 3) Juno
+myta-0019 [Grekiska myter] Vilken gåva gav Athena staden Aten när hon tävlade med Poseidon om den? | 0) Ett olivträd / 1) En vinstock / 2) En häst / 3) En saltkälla
+myta-0020 [Gudarnas barndom] På vilken ö föddes tvillingarna Apollon och Artemis? | 0) Kreta / 1) Samos / 2) Lesbos / 3) Delos
+myta-0021 [Olympens gudar] Vem var guden Apollons tvillingsyster? | 0) Persefone / 1) Athena / 2) Artemis / 3) Afrodite
+myta-0022 [Gudarnas barn] Vem var mor till Apollon och Artemis? | 0) Maia / 1) Hera / 2) Leto / 3) Semele
+myta-0023 [Monster och vidunder] Vilken gud dödade den jättelika ormen Python vid Delfi? | 0) Herakles / 1) Hermes / 2) Apollon / 3) Zeus
+myta-0024 [Gudar i Rom] Vad hette jaktgudinnan Artemis hos romarna? | 0) Diana / 1) Ceres / 2) Minerva / 3) Vesta
+myta-0025 [Romerska namn] Vilken romersk gud likställdes med den grekiske krigsguden Ares? | 0) Vulcanus / 1) Merkurius / 2) Mars / 3) Jupiter
+myta-0026 [Djur i myterna] Vilken fågel var helig för den romerske krigsguden Mars? | 0) Hackspetten / 1) Korpen / 2) Örnen / 3) Svanen
+myta-0027 [Gudinnor och nymfer] Ur vad uppstod Afrodite enligt en av myterna om hennes födelse? | 0) Ett gyllene ägg / 1) En lotusblomma / 2) Zeus huvud / 3) Havets skum
+myta-0028 [Kärlek och myter] Vilken gud var kärleksgudinnan Afrodite gift med? | 0) Poseidon / 1) Hermes / 2) Apollon / 3) Hefaistos
+myta-0029 [Gudavärlden] Vilken grekisk gud var smideskonstens gud och avbildades som halt? | 0) Hefaistos / 1) Apollon / 2) Hermes / 3) Ares
+myta-0030 [Gudarnas smedja] Vilken gud smidde den nya rustning som Akilles bar mot Hektor? | 0) Hefaistos / 1) Ares / 2) Athena / 3) Poseidon
+myta-0031 [Gudarnas barn] Vilken gud var son till Zeus och den dödliga kvinnan Semele? | 0) Apollon / 1) Hermes / 2) Ares / 3) Dionysos
+myta-0032 [Gudarnas attribut] Vad kallas vinguden Dionysos stav, som är prydd med en kotte? | 0) Kaducé / 1) Lituus / 2) Thyrsos / 3) Treudd
+myta-0033 [Romarnas fester] Vad kallades romarnas vilda fester till vinguden Bacchus ära? | 0) Saturnalier / 1) Backanaler / 2) Floralier / 3) Lupercalier
+myta-0034 [Romarnas gudar] Vilken romersk gudinna motsvarade grekernas skördegudinna Demeter? | 0) Ceres / 1) Fortuna / 2) Vesta / 3) Juno
+myta-0035 [Gudinnor] I vilken ort dyrkades skördegudinnan Demeter framför allt? | 0) Delfi / 1) Olympia / 2) Dodona / 3) Eleusis
+myta-0036 [Gudinnor och nymfer] Vilken grekisk gudinna vakade över hemmets härd? | 0) Demeter / 1) Hestia / 2) Hera / 3) Hekate
+myta-0037 [På latin] Vad hette härdens gudinna Hestia hos romarna? | 0) Venus / 1) Vesta / 2) Victoria / 3) Juno
+myta-0038 [Olympens gudar] Vilken gud var gudarnas budbärare i grekisk mytologi? | 0) Hermes / 1) Hefaistos / 2) Apollon / 3) Ares
+myta-0039 [Gudarnas attribut] Vad kallas guden Hermes häroldsstav? | 0) Lituus / 1) Thyrsos / 2) Treudd / 3) Kaducé
+myta-0040 [Grekiska myter] Av vad tillverkade den unge Hermes den lyra som han gav till Apollon? | 0) En urholkad gren / 1) Ett hjorthorn / 2) Ett sköldpaddsskal / 3) En snäcka
+myta-0041 [Gudarnas barn] Vem var guden Hermes mor? | 0) Alkmene / 1) Leto / 2) Semele / 3) Maia
+myta-0042 [Gudomlig kärlek] Vilken kungadotter förälskade sig Amor i enligt Apuleius saga? | 0) Andromeda / 1) Ariadne / 2) Dafne / 3) Psyche
+myta-0043 [Kärlek och myter] Vilken grekisk gud motsvaras av romarnas kärleksgud Amor? | 0) Pan / 1) Hermes / 2) Adonis / 3) Eros
+myta-0044 [Gudar i Rom] Vilken romersk gud identifierades med titanen Kronos? | 0) Pluto / 1) Janus / 2) Saturnus / 3) Jupiter
+myta-0045 [Romarnas fester] I vilken månad firade romarna festen Saturnalia? | 0) September / 1) December / 2) Mars / 3) Juni
+myta-0046 [Ord från myterna] Efter vilken romersk gudinna har månaden juni fått sitt namn? | 0) Minerva / 1) Juno / 2) Venus / 3) Diana
+myta-0047 [Ordets ursprung] Vilken månad har fått sitt namn efter den tvåansiktade guden Janus? | 0) Mars / 1) Juli / 2) Juni / 3) Januari
+myta-0048 [Roms legender] När hölls portarna till Janustemplet i Rom öppna? | 0) Under skördetiden / 1) När det rådde krig / 2) Vid nyår / 3) När en kejsare kröntes
+myta-0049 [Romerska namn] Vad hette segergudinnan Nike hos romarna? | 0) Fortuna / 1) Victoria / 2) Aurora / 3) Vesta
+myta-0050 [Gudinnor] Vad var gudinnan Iris en personifiering av? | 0) Blixten / 1) Regnbågen / 2) Morgonstjärnan / 3) Gryningen
+myta-0051 [Himlens myter] Vad hette gryningens gudinna Eos hos romarna? | 0) Flora / 1) Luna / 2) Aurora / 3) Fortuna
+myta-0052 [Myter på himlen] Vad bildar enligt myten gryningsgudinnan Eos tårar när de faller på jorden? | 0) Daggen / 1) Dimman / 2) Havet / 3) Regnet
+myta-0053 [Ord från myterna] Vilket grundämne har fått sitt namn efter solguden Helios? | 0) Selen / 1) Uran / 2) Helium / 3) Titan
+myta-0054 [Mytiska ord] Vilket läkemedel har fått sitt namn efter drömmarnas gud Morfeus? | 0) Morfin / 1) Kinin / 2) Kodein / 3) Aspirin
+myta-0055 [Gudarnas barn] Vem var tvillingbror till sömnens gud Hypnos? | 0) Thanatos / 1) Eros / 2) Morfeus / 3) Kronos
+myta-0056 [Gudinnor och nymfer] Vad var Nemesis gudinna för i grekisk mytologi? | 0) Visdom / 1) Jakt / 2) Fruktbarhet / 3) Vedergällning
+myta-0057 [Romarnas gudar] Vad var Fortuna gudinna för i romersk mytologi? | 0) Havet och stormarna / 1) Slumpen och lyckan / 2) Hemmet och härden / 3) Kriget och segern
+myta-0058 [Gudar i Rom] Vilken blomma var den romerska blomstergudinnan Floras främsta? | 0) Liljan / 1) Vallmon / 2) Rosen / 3) Violen
+myta-0059 [Förvandlingar] Vad förvandlade sig nymfen Syrinx till för att undkomma guden Pan? | 0) Ett lagerträd / 1) Vass / 2) En källa / 3) En näktergal
+myta-0060 [Ord från myterna] Vilket ord kommer från herdeguden Pan, som kunde skrämma hela boskapshjordar? | 0) Pantomim / 1) Panorama / 2) Panik / 3) Pandemi
+myta-0061 [På latin] Vad hette herdeguden Pan hos romarna? | 0) Janus / 1) Bacchus / 2) Faunus / 3) Vulcanus
+myta-0062 [Läkekonst] Varför dödade Zeus läkekonstens gud Asklepios? | 0) Han stal elden / 1) Han förrådde Troja / 2) Han väckte döda till liv / 3) Han förolämpade Hera
+myta-0063 [Gudarnas tjänare] Vilken trojansk prins fördes till Olympen för att bli gudarnas munskänk? | 0) Hyakinthos / 1) Paris / 2) Ganymedes / 3) Troilos
+myta-0064 [Muserna] Hur många muser fanns det enligt Hesiodos? | 0) Tolv / 1) Tre / 2) Nio / 3) Sju
+myta-0065 [Muserna] Vilken gudinna var mor till muserna? | 0) Hera / 1) Themis / 2) Mnemosyne / 3) Leto
+myta-0066 [Muserna] Vilken av muserna var astronomins musa? | 0) Urania / 1) Klio / 2) Erato / 3) Thalia
+myta-0067 [Ödets gudinnor] Vilken av de tre ödesgudinnorna klipper av människans livstråd? | 0) Nemesis / 1) Klotho / 2) Atropos / 3) Lachesis
+myta-0068 [Gudinnor] Vad kallas de tre behagens gudinnor i grekisk mytologi? | 0) Chariterna / 1) Horerna / 2) Moirerna / 3) Erinyerna
+myta-0069 [Romerska namn] Vad kallade romarna de grekiska hämndgudinnorna erinyerna? | 0) Parcer / 1) Harpyor / 2) Furier / 3) Vestaler
+myta-0070 [Titaner] Vem var far till de sju plejaderna i grekisk mytologi? | 0) Zeus / 1) Prometheus / 2) Atlas / 3) Poseidon
+myta-0071 [Nymfer] Vad kallas havsnymferna som var döttrar till havsguden Nereus? | 0) Oreader / 1) Najader / 2) Nereider / 3) Dryader
+myta-0072 [Nymfer] Vad kallas trädnymferna i grekisk mytologi? | 0) Nereider / 1) Najader / 2) Sirener / 3) Dryader
+myta-0073 [Urtidens gudar] Vilken gudinna var Moder jord i grekisk mytologi? | 0) Hera / 1) Gaia / 2) Selene / 3) Rhea
+myta-0074 [Urtidens gudar] Vilken urtida gud var himlavalvets personifikation och far till titanerna? | 0) Uranos / 1) Hyperion / 2) Kronos / 3) Okeanos
+myta-0075 [Titaner] Vilken titan straffades med att bära himlen på sina axlar? | 0) Kronos / 1) Okeanos / 2) Atlas / 3) Prometheus
+myta-0076 [Straff från gudarna] Vilket organ hackade en örn ut ur den fastkedjade Prometheus? | 0) Njurarna / 1) Hjärtat / 2) Lungorna / 3) Levern
+myta-0077 [Namn och betydelser] Vad betyder namnet Prometheus? | 0) Den som tänker efteråt / 1) Den starke / 2) Eldbäraren / 3) Den som tänker före
+myta-0078 [Grekiska myter] Vem var enligt grekisk mytologi den första kvinnan? | 0) Pandora / 1) Rhea / 2) Pyrrha / 3) Psyche
+myta-0079 [Grekiska myter] Vad var det enda som fanns kvar i Pandoras ask när hon stängde den? | 0) Visheten / 1) Hoppet / 2) Kärleken / 3) Döden
+myta-0080 [Jättar] Vad hette de jättar i grekisk mytologi som hade hundra händer? | 0) Titanerna / 1) Giganterna / 2) Cykloperna / 3) Hekatoncheirerna
+myta-0081 [Jättar] Vilka smidde enligt Hesiodos Zeus åskvigg och Poseidons treudd? | 0) Kentaurerna / 1) Cykloperna / 2) Titanerna / 3) Giganterna
+myta-0082 [Odjur] Hur många ögon hade en cyklop i grekisk mytologi? | 0) Hundra / 1) Två / 2) Ett / 3) Tre
+myta-0083 [Herakles] Vem var hjälten Herakles far? | 0) Apollon / 1) Ares / 2) Poseidon / 3) Zeus
+myta-0084 [Namn och betydelser] Vad betyder namnet Herakles på grekiska? | 0) Zeus son / 1) Heras ära / 2) Lejondödaren / 3) Den starke
+myta-0085 [Herakles stordåd] Hur många nya huvuden växte ut på hydran för varje huvud Herakles högg av? | 0) Två / 1) Sju / 2) Ett / 3) Tre
+myta-0086 [Tolv stordåd] Hur lyckades Herakles rengöra kung Augias stall på en enda dag? | 0) Han lät jättar bära ut den / 1) Han bad Zeus om skyfall / 2) Han brände upp gödseln / 3) Han ledde en flod genom stallet
+myta-0087 [Herakles stordåd] Hur dödade Herakles det nemeiska lejonet? | 0) Han dränkte det / 1) Han högg huvudet av det / 2) Han kramade ihjäl det / 3) Han sköt det med pilar
+myta-0088 [Tolv stordåd] Vad skulle Herakles hämta från hesperidernas trädgård? | 0) Gyllene äpplen / 1) En gyllene lyra / 2) Ambrosia / 3) Ett gyllene skinn
+myta-0089 [Drakar] Vad hette draken som vaktade hesperidernas gyllene äpplen? | 0) Python / 1) Fafner / 2) Ladon / 3) Tyfon
+myta-0090 [Herakles stordåd] Vad skulle Herakles hämta från amasonernas drottning Hippolyte? | 0) En vit häst / 1) En båge av guld / 2) En silverhjälm / 3) Ett gyllene bälte
+myta-0091 [Herakles] Vilket sund skapade Herakles enligt myten när han bröt upp en väg ut till oceanen? | 0) Bosporen / 1) Dardanellerna / 2) Gibraltar sund / 3) Messinasundet
+myta-0092 [Herakles] Vilket vapen bär Herakles oftast i konsten? | 0) En klubba / 1) En yxa / 2) En treudd / 3) Ett spjut
+myta-0093 [Herakles] Vilken kentaurs blod gjorde att Herakles till slut dog? | 0) Chiron / 1) Folos / 2) Eurytion / 3) Nessos
+myta-0094 [Herakles] Vilken gudinna fick Herakles till hustru när han togs upp till Olympen? | 0) Hebe / 1) Iris / 2) Athena / 3) Artemis
+myta-0095 [Perseus] I vilken skepnad besökte Zeus Danaë, mor till Perseus? | 0) Som en örn / 1) Som ett guldregn / 2) Som en tjur / 3) Som en svan
+myta-0096 [Perseus] Hur kunde Perseus se Medusa utan att förvandlas till sten? | 0) Han blundade och lyssnade / 1) Han såg hennes spegelbild i sin sköld / 2) Han bar en förtrollad ögonbindel / 3) Han anföll henne i totalt mörker
+myta-0097 [Monster och vidunder] Vad hade gorgonen Medusa i stället för hår? | 0) Spindelväv / 1) Eldslågor / 2) Fågelfjädrar / 3) Levande ormar
+myta-0098 [Odjur] Vilken av de tre gorgonerna var den enda dödliga? | 0) Medusa / 1) Euryale / 2) Stheino / 3) Echidna
+myta-0099 [Fabeldjur] Vilken bevingad häst föddes ur Medusas blod? | 0) Areion / 1) Pegasos / 2) Xanthos / 3) Bukefalos
+myta-0100 [Perseus] Vad hade de tre graierna bara ett av att dela på? | 0) En vinge och ett ben / 1) En arm och en sköld / 2) Ett öga och en tand / 3) Ett hjärta och en röst
+myta-0101 [Hjältar och hjältinnor] Vilken prinsessa räddade Perseus från ett havsmonster? | 0) Ariadne / 1) Kassiopeia / 2) Medea / 3) Andromeda
+myta-0102 [Spådomar] Hur dödade Perseus av misstag sin morfar Akrisios? | 0) Med ett spjut på jakt / 1) Med en kastad diskus / 2) Med en förgiftad pil / 3) Med Medusas huvud
+myta-0103 [Hjältar och hjältinnor] Vilken hjälte red på Pegasos och besegrade monstret Chimaira? | 0) Theseus / 1) Jason / 2) Perseus / 3) Bellerofon
+myta-0104 [Fabeldjur] Vilka tre djur var monstret Chimaira sammansatt av? | 0) Lejon, örn och orm / 1) Lejon, hund och skorpion / 2) Tjur, get och drake / 3) Lejon, get och orm
+myta-0105 [Labyrinten] Vad gav Ariadne Theseus så att han hittade ut ur labyrinten? | 0) En gyllene nyckel / 1) Ett trådnystan / 2) En fackla / 3) En karta
+myta-0106 [Labyrinten] Vilket djur var Minotauros till hälften? | 0) Örn / 1) Tjur / 2) Lejon / 3) Häst
+myta-0107 [Labyrinten] Vem byggde labyrinten åt Minotauros på Kreta? | 0) Theseus / 1) Daidalos / 2) Ikaros / 3) Hefaistos
+myta-0108 [Namn och betydelser] Efter vilken kung har Minotauros fått sitt namn? | 0) Midas / 1) Aigeus / 2) Minos / 3) Menelaos
+myta-0109 [Labyrinten] Hur stor var den tribut av unga atenare som skickades till Minotauros? | 0) Fem unga män och fem jungfrur / 1) Tre unga män och tre jungfrur / 2) Tolv unga män och tolv jungfrur / 3) Sju unga män och sju jungfrur
+myta-0110 [Havets namn] Vilket hav fick enligt myten sitt namn efter Theseus far, som kastade sig i det? | 0) Adriatiska havet / 1) Tyrrenska havet / 2) Joniska havet / 3) Egeiska havet
+myta-0111 [Labyrinten] Vilken färg hade seglet som fick kung Aigeus att tro att Theseus var död? | 0) Rött / 1) Lila / 2) Svart / 3) Vitt
+myta-0112 [Gudomlig kärlek] Vilken gud gifte sig med Ariadne sedan Theseus övergett henne på Naxos? | 0) Apollon / 1) Hermes / 2) Dionysos / 3) Ares
+myta-0113 [Flykten från Kreta] Till vilken ö flög Daidalos med sina hemmagjorda vingar? | 0) Cypern / 1) Sardinien / 2) Sicilien / 3) Malta
+myta-0114 [Argonauterna] Vad hette skeppet som Jason och argonauterna seglade med? | 0) Argo / 1) Okeanos / 2) Atlantis / 3) Alkyone
+myta-0115 [Argonauterna] Från vilket land skulle Jason hämta det gyllene skinnet? | 0) Troja / 1) Kolchis / 2) Frygien / 3) Lydien
+myta-0116 [Argonauterna] Vilken trolldomskunnig kungadotter hjälpte Jason att vinna det gyllene skinnet? | 0) Medea / 1) Kassandra / 2) Kirke / 3) Ariadne
+myta-0117 [Kentaurer] Vilken vis kentaur var lärare åt hjältar som Akilles och Jason? | 0) Folos / 1) Chiron / 2) Eurytion / 3) Nessos
+myta-0118 [Sfinxens gåta] Vad är svaret på sfinxens gåta om vad som går på fyra, två och tre ben? | 0) Människan / 1) Tiden / 2) Hästen / 3) Solen
+myta-0119 [Sfinxens gåta] Vilken stad räddade Oidipus från sfinxen? | 0) Korinth / 1) Thebe / 2) Sparta / 3) Aten
+myta-0120 [Namn och betydelser] Vad betyder namnet Oidipus? | 0) Faderns dräpare / 1) Gåtans lösare / 2) Med svullna fötter / 3) Den blinde kungen
+myta-0121 [Grekiska tragedier] Vad gjorde Oidipus när han förstod att han dödat sin far och gift sig med sin mor? | 0) Stack ut sina ögon / 1) Kastade sig i havet / 2) Flydde till Kreta / 3) Blev präst hos Apollon
+myta-0122 [Spådomar] Vilken blind siare avslöjade för Oidipus att han själv var mördaren han sökte? | 0) Kalchas / 1) Mopsos / 2) Melampus / 3) Teiresias
+myta-0123 [Grekiska tragedier] Vilken mytisk kung dödade ovetande sin far och gifte sig med sin mor? | 0) Priamos / 1) Minos / 2) Oidipus / 3) Agamemnon
+myta-0124 [I dödsriket] Vad fick Orfeus inte göra när han ledde Eurydike upp ur dödsriket? | 0) Äta eller dricka / 1) Vända sig om och se på henne / 2) Tala med henne / 3) Spela på sin lyra
+myta-0125 [Kärlek och myter] Vad hette Orfeus hustru, som han försökte hämta tillbaka från dödsriket? | 0) Penelope / 1) Eurydike / 2) Andromache / 3) Persefone
+myta-0126 [Musik i myterna] Vilket instrument spelade sångaren Orfeus? | 0) Lyra / 1) Panflöjt / 2) Trumma / 3) Lur
+myta-0127 [Muserna] Vilken musa var mor till sångaren Orfeus? | 0) Klio / 1) Kalliope / 2) Urania / 3) Thalia
+myta-0128 [Hjältar och hjältinnor] Vad sådde Kadmos i jorden på Athenas inrådan? | 0) Granatäpplekärnor / 1) Stenar från Olympen / 2) Gyllene äpplen / 3) Tänder från en drake
+myta-0129 [Hjältar och hjältinnor] Vad användes för att få löparen Atalante att förlora en kapplöpning? | 0) Tre gyllene äpplen / 1) En talande korp / 2) En sövande flöjtmelodi / 3) Ett gyllene halsband
+myta-0130 [Tvillingar] Vad kallas tvillingbröderna Kastor och Polydeukes med ett samlingsnamn? | 0) Myrmidonerna / 1) Atriderna / 2) Dioskurerna / 3) Aloaderna
+myta-0131 [Paris dom] Vilken gudinna kastade in tvistens gyllene äpple på ett gudabröllop? | 0) Nemesis / 1) Hekate / 2) Eris / 3) Hera
+myta-0132 [Paris dom] Vad stod det på det gyllene äpple som gudinnorna började tvista om? | 0) Till den visaste / 1) Till den skönaste / 2) Till den starkaste / 3) Till gudarnas drottning
+myta-0133 [Paris dom] Vilken gudinna fick det gyllene äpplet när Paris skulle döma vem som var vackrast? | 0) Afrodite / 1) Artemis / 2) Athena / 3) Hera
+myta-0134 [Trojanska kriget] Vilken stad var Helena prinsessa i innan hon fördes till Troja? | 0) Mykene / 1) Aten / 2) Sparta / 3) Korinth
+myta-0135 [Kriget om Troja] Vilken kung var Helena gift med när Paris förde henne till Troja? | 0) Nestor / 1) Agamemnon / 2) Menelaos / 3) Diomedes
+myta-0136 [Trojanska kriget] Vilket djur ammade enligt myten den utsatte spädbarnet Paris på berget Ida? | 0) En varginna / 1) En björnhona / 2) En get / 3) En hind
+myta-0137 [Kriget om Troja] Vem ledde de grekiska härarna i kriget mot Troja? | 0) Nestor / 1) Odysseus / 2) Menelaos / 3) Agamemnon
+myta-0138 [Offer till gudarna] Vilken av sina döttrar offrade Agamemnon för att få vind till färden mot Troja? | 0) Polyxena / 1) Elektra / 2) Ifigenia / 3) Kassandra
+myta-0139 [Trojanska kriget] Vem mördade kung Agamemnon när han kom hem från Troja? | 0) Hans son Orestes / 1) Hans hustru Klytaimnestra / 2) Kassandra / 3) Hans bror Menelaos
+myta-0140 [Kungar i myterna] Hur många söner hade Trojas kung Priamos enligt myten? | 0) 50 / 1) 12 / 2) 7 / 3) 100
+myta-0141 [Akilles] I vilken flod doppade Thetis Akilles för att göra honom osårbar? | 0) Styx / 1) Nilen / 2) Acheron / 3) Lethe
+myta-0142 [Akilles] Vad hette hjälten Akilles mor? | 0) Leto / 1) Thetis / 2) Hera / 3) Amfitrite
+myta-0143 [Akilles] Vilket folk var Akilles far Peleus kung över? | 0) Spartanerna / 1) Lapiterna / 2) Akajerna / 3) Myrmidonerna
+myta-0144 [Akilles] Vem dödade enligt myten den store hjälten Akilles? | 0) Paris / 1) Hektor / 2) Priamos / 3) Aeneas
+myta-0145 [Akilles] Vilken trojansk prins dödade Akilles vän Patroklos? | 0) Paris / 1) Aeneas / 2) Troilos / 3) Hektor
+myta-0146 [Akilles] På vilken ö gömde Thetis den unge Akilles för att han inte skulle gå i kriget? | 0) Naxos / 1) Skyros / 2) Ithaka / 3) Lesbos
+myta-0147 [Kriget om Troja] Vad hette den trojanske hjälten Hektors hustru? | 0) Helena / 1) Andromache / 2) Andromeda / 3) Hekabe
+myta-0148 [Trojanska hästen] Hur länge hade grekerna belägrat Troja när de kom på idén med trähästen? | 0) Sju år / 1) Tre år / 2) Tjugo år / 3) Tio år
+myta-0149 [Trojanska hästen] Vad hette den grekiske spion som lurade trojanerna att ta in trähästen? | 0) Sinon / 1) Epeios / 2) Kalchas / 3) Palamedes
+myta-0150 [Trojanska hästen] Vilken trojansk präst ville kasta sitt spjut mot trähästen för att avslöja grekerna? | 0) Laokoon / 1) Kalchas / 2) Teiresias / 3) Anchises
+myta-0151 [Spådomar] Vilken trojansk prinsessa kunde se framtiden men blev aldrig trodd? | 0) Hekabe / 1) Polyxena / 2) Kassandra / 3) Andromache
+myta-0152 [Spådomar] Vilken gud gav Kassandra förmågan att se framtiden? | 0) Zeus / 1) Poseidon / 2) Apollon / 3) Hermes
+myta-0153 [Trojanska kriget] Vad var Stentor, vars namn gett upphov till ordet stentorsröst? | 0) Härold i trojanska kriget / 1) Kung på Kreta / 2) Sjöodjur i Odysséen / 3) Musernas ledare
+myta-0154 [Från Troja till Rom] Vilken trojansk hjälte blev enligt sagan stamfader för det romerska folket? | 0) Troilos / 1) Hektor / 2) Aeneas / 3) Paris
+myta-0155 [Från Troja till Rom] Vilken stad grundade Aeneas son Ascanius enligt sagan? | 0) Lavinium / 1) Rom / 2) Alba Longa / 3) Kartago
+myta-0156 [Odysseus irrfärder] Vilket namn uppgav Odysseus för cyklopen Polyfemos? | 0) Ingen / 1) Någon / 2) Vandraren / 3) Främling
+myta-0157 [Odysseus resa] Vad förvandlade trollkvinnan Kirke Odysseus färdkamrater till? | 0) Svin / 1) Hundar / 2) Getter / 3) Åsnor
+myta-0158 [Odysseus irrfärder] Hur skyddade sig Odysseus roddare mot sirenernas sång? | 0) De sov i lastrummet / 1) De täppte till öronen med vax / 2) De sjöng högre själva / 3) De rodde med förbundna ögon
+myta-0159 [Odysseus resa] Vilken vindgud gav Odysseus en säck med alla vindar inspärrade? | 0) Zefyros / 1) Boreas / 2) Aiolos / 3) Triton
+myta-0160 [Odysseus irrfärder] Vilka två sjöodjur hotade Odysseus i ett smalt sund? | 0) Ladon och Python / 1) Tyfon och Echidna / 2) Skylla och Charybdis / 3) Kerberos och Orthos
+myta-0161 [Monster och vidunder] I vilket sund placeras sjöodjuren Skylla och Karybdis traditionellt? | 0) Bosporen / 1) Gibraltar sund / 2) Messinasundet / 3) Dardanellerna
+myta-0162 [Hemkomsten] Vem var först med att känna igen Odysseus när han kom hem förklädd till tiggare? | 0) Hunden Argos / 1) Fadern Laertes / 2) Hustrun Penelope / 3) Sonen Telemachos
+myta-0163 [Hemkomsten] Hur länge var Odysseus borta från sitt hem på Ithaka? | 0) 20 år / 1) 10 år / 2) 7 år / 3) 30 år
+myta-0164 [Hemkomsten] Vilken tävling avslöjade Odysseus identitet för Penelopes friare? | 0) Kapplöpning / 1) Diskuskastning / 2) Brottning / 3) Bågskytte
+myta-0165 [Odysseus resa] Vad åt lotofagerna, som Odysseus mötte på sina irrfärder? | 0) Lotus / 1) Fikon / 2) Granatäpplen / 3) Oliver
+myta-0166 [Odysseus irrfärder] Vilken kungadotter fann Odysseus naken på stranden i faiakernas land? | 0) Medea / 1) Nausikaa / 2) Kalypso / 3) Kirke
+myta-0167 [Havets gudar] Vilken gud var Odysseus fiende eftersom Odysseus bländat hans son? | 0) Poseidon / 1) Ares / 2) Hades / 3) Apollon
+myta-0168 [Namn och betydelser] Vad kallades Odysseus på latin? | 0) Aeneas / 1) Ulfilas / 2) Achates / 3) Ulysses
+myta-0169 [Ordets ursprung] Vem var Mentor, vars namn blivit ett ord för en erfaren rådgivare? | 0) Akilles vapendragare / 1) Zeus budbärare / 2) Kung på Kreta / 3) Odysseus vän och rådgivare
+myta-0170 [Ord från myterna] Vad har ordet odyssé kommit att betyda i bildlig mening? | 0) Ett hjältemodigt slag / 1) Ett listigt svek / 2) En lång upptäcktsfärd / 3) En svår gåta
+myta-0171 [Fabeldjur] Vilka två varelser är en kentaur en blandning av? | 0) Lejon och örn / 1) Människa och häst / 2) Människa och get / 3) Människa och tjur
+myta-0172 [Fabeldjur] Vad kallas de bockliknande naturväsen som följde vinguden Dionysos? | 0) Nereider / 1) Kentaurer / 2) Satyrer / 3) Cykloper
+myta-0173 [Fabeldjur] Hur avbildas sirenerna oftast i antik konst? | 0) Som fåglar med kvinnohuvuden / 1) Som bevingade hästar / 2) Som fiskar med kvinnohuvuden / 3) Som ormar med lejonhuvud
+myta-0174 [Odjur] Vilken varelse kallades i grekisk mytologi för moder till alla monster? | 0) Skylla / 1) Echidna / 2) Medusa / 3) Lamia
+myta-0175 [Jättar] Hur många ögon hade jätten Argos, som Hera satte att vakta Io? | 0) Tusen / 1) Tre / 2) Hundra / 3) Femtio
+myta-0176 [Djur i myterna] Vilken fågels stjärt prydde Hera med den dödade jätten Argos ögon? | 0) Örnens / 1) Svanens / 2) Ugglans / 3) Påfågelns
+myta-0177 [Monster och vidunder] Vilka mytiska väsen sades ha rövat bort människor som spårlöst försvunnit? | 0) Muserna / 1) Sirenerna / 2) Nereiderna / 3) Harpyorna
+myta-0178 [Odjur] Hur många gånger om dagen sög Karybdis upp havets vatten? | 0) Tolv / 1) Sju / 2) En / 3) Tre
+myta-0179 [Hjältar och hjältinnor] Vad var amasonerna i grekisk mytologi? | 0) Ett släkte havsnymfer / 1) Ett folk av kvinnokrigare / 2) Enögda jättar / 3) Bevingade hästar
+myta-0180 [I dödsriket] Vilka själar släppte hunden Kerberos förbi in i dödsriket? | 0) De som begravts ordentligt / 1) De som offrat till Zeus / 2) De som stupat i strid / 3) De som löst hans gåta
+myta-0181 [I dödsriket] Vad hette färjkarlen som förde de dödas själar över floden till dödsriket? | 0) Kerberos / 1) Hermes / 2) Thanatos / 3) Charon
+myta-0182 [I dödsriket] Vad lade man i den dödes mun som betalning till färjkarlen Charon? | 0) En nyckel / 1) Ett mynt / 2) En pärla / 3) Ett frö
+myta-0183 [Under jorden] Vilken flod i dödsriket var glömskans flod? | 0) Acheron / 1) Lethe / 2) Eridanos / 3) Styx
+myta-0184 [Under jorden] Vad kallas platsen dit goda människor kom när de dog, enligt grekisk-romersk mytologi? | 0) Tartaros / 1) Erebos / 2) Olympen / 3) Elyseiska fälten
+myta-0185 [Under jorden] I vilken del av underjorden spärrades titanerna in? | 0) Tartaros / 1) Olympen / 2) Arkadien / 3) Elyseiska fälten
+myta-0186 [Straff från gudarna] Hur straffades kung Tantalos i underjorden? | 0) Mat och vatten drog sig alltid undan honom / 1) Han fyllde ett kärl med hål i / 2) Han rullade en sten uppför ett berg / 3) En örn åt av hans lever
+myta-0187 [Straff från gudarna] Vad dömdes danaiderna att göra i all evighet? | 0) Bära himlen / 1) Rulla stenar / 2) Fylla kärl med hål i / 3) Väva ett oändligt tyg
+myta-0188 [Persefone] Vem rövade bort Demeters dotter Persefone till underjorden? | 0) Ares / 1) Hades / 2) Hermes / 3) Poseidon
+myta-0189 [Persefone] Vilken frukt åt Persefone, vilket tvingade henne att återvända till underjorden? | 0) Druva / 1) Granatäpple / 2) Äpple / 3) Fikon
+myta-0190 [Persefone] Vad förklarar myten om Demeter och hennes dotter Persefone? | 0) Regnbågens färger / 1) Åskan / 2) Tidvattnet / 3) Årstidernas växlingar
+myta-0191 [På Olympen] Hur många var de olympiska gudarna? | 0) Tolv / 1) Tjugo / 2) Sju / 3) Nio
+myta-0192 [På Olympen] På vilket berg ansågs de grekiska huvudgudarna bo? | 0) Olympos / 1) Parnassos / 2) Ida / 3) Athos
+myta-0193 [Gudavärlden] Vad var Ares gud för i grekisk mytologi? | 0) Jakten / 1) Kriget / 2) Vinet / 3) Havet
+myta-0194 [Himlens myter] Vilken grekisk gud var en personifiering av solen? | 0) Eos / 1) Hermes / 2) Helios / 3) Selene
+myta-0195 [På Olympen] Vad var tillsammans med nektar gudarnas mat i grekisk mytologi? | 0) Ambrosia / 1) Manna / 2) Soma / 3) Mjöd
+myta-0196 [Gudarnas barndom] Vilken get födde upp Zeus och ägde enligt en version ymnighetshornet? | 0) Amalthea / 1) Io / 2) Galatea / 3) Heidrun
+myta-0197 [Förvandlingar] Vad förälskade sig den vackre ynglingen Narkissos i? | 0) En stum nymf / 1) En marmorstaty / 2) Månen / 3) Sin egen spegelbild
+myta-0198 [Förvandlingar] Vilken blomma förvandlades Narkissos till enligt myten? | 0) Narciss / 1) Anemon / 2) Hyacint / 3) Ros
+myta-0199 [Gudomlig kärlek] Vilken nymf kunde bara upprepa de sista ord hon hört? | 0) Dafne / 1) Kalypso / 2) Syrinx / 3) Echo
+myta-0200 [Förvandlingar] Vilken kung på Cypern förälskade sig i en kvinnostaty som han själv skulpterat? | 0) Pygmalion / 1) Kinyras / 2) Minos / 3) Midas
+myta-0201 [Kungar i myterna] Vad hände med allt som kung Midas rörde vid efter hans önskan? | 0) Det frös till is / 1) Det började blomma / 2) Det blev till sten / 3) Det blev till guld
+myta-0202 [Kungar i myterna] Vad gav Apollon kung Midas som straff för att han föredrog Pans musik? | 0) Bockhorn / 1) Åsneöron / 2) En grisnos / 3) En hästsvans
+myta-0203 [Förvandlingar] Vad förvandlades vävaren Arachne till enligt grekisk mytologi? | 0) En fjäril / 1) En spindel / 2) En svala / 3) En silkesmask
+myta-0204 [Zeus förvandlingar] I vilken skepnad rövade Zeus bort den feniciska prinsessan Europa? | 0) Som en örn / 1) Som en tjur / 2) Som en svan / 3) Som ett guldregn
+myta-0205 [Zeus förvandlingar] Ur vad kläcktes Helena och Polydeukes enligt myten om Leda och svanen? | 0) En blomma / 1) Ett ägg / 2) Ett moln / 3) En snäcka
+myta-0206 [Myter på himlen] Vem fick köra sin far Helios solvagn men förlorade kontrollen över den? | 0) Faethon / 1) Hyperion / 2) Ikaros / 3) Bellerofon
+myta-0207 [Kärlek och myter] Vilket djur dödade den vackre Adonis när han var ute på jakt? | 0) En björn / 1) Ett lejon / 2) Ett vildsvin / 3) En varg
+myta-0208 [Blommor i myterna] Vilken blomma skapade Apollon ur den döde Hyakinthos blod? | 0) Anemonen / 1) Narcissen / 2) Hyacinten / 3) Rosen
+myta-0209 [Mytiska ord] Vilket sund har enligt myten om Io fått sitt namn, som betyder kons vadställe? | 0) Otrantosundet / 1) Bosporen / 2) Messinasundet / 3) Dardanellerna
+myta-0210 [Grekiska myter] Vem är den grekiska mytologins motsvarighet till Noa och överlevde en syndaflod? | 0) Kadmos / 1) Epimetheus / 2) Deukalion / 3) Prometheus
+myta-0211 [Grekiska myter] Vilket gammalt par var de enda som tog emot de förklädda gudarna Zeus och Hermes? | 0) Filemon och Baukis / 1) Orfeus och Eurydike / 2) Pyramus och Thisbe / 3) Deukalion och Pyrrha
+myta-0212 [Himlens myter] Vilken mångudinna förälskade sig i den sovande ynglingen Endymion? | 0) Selene / 1) Eos / 2) Hekate / 3) Iris
+myta-0213 [Förvandlingar] Vad förvandlades jägaren Aktaion till efter att ha sett jaktgudinnan bada? | 0) En björn / 1) Ett vildsvin / 2) En hjort / 3) En varg
+myta-0214 [Myter på himlen] Vilken stjärnbild blev Kallisto enligt myten? | 0) Kassiopeja / 1) Stora björnen / 2) Lyran / 3) Jungfrun
+myta-0215 [Himlens myter] Vad dödade jägaren Orion i myten om jaktgudinnan Artemis? | 0) Ett vildsvin / 1) Ormar / 2) Skorpioner / 3) En björn
+myta-0216 [Gudomlig kärlek] Hur kommunicerade de älskande Pyramus och Thisbe i Ovidius berättelse? | 0) Genom en spricka i väggen / 1) Genom en budbärare / 2) Med ljussignaler / 3) Med brevduvor
+myta-0217 [Straff från gudarna] Vilken mytisk drottning hånade Leto för att hon bara hade två barn? | 0) Niobe / 1) Medea / 2) Hekabe / 3) Iokaste
+myta-0218 [Roms grundare] Vem dödade enligt legenden Remus? | 0) Krigsguden Mars / 1) Hans bror Romulus / 2) Kung Amulius / 3) En varginna
+myta-0219 [Roms grundare] Vilken gud var enligt legenden far till Romulus och Remus? | 0) Mars / 1) Vulcanus / 2) Neptunus / 3) Jupiter
+myta-0220 [Roms grundare] Vad var Rea Silvia, mor till Romulus och Remus? | 0) En vestal / 1) En nymf / 2) En sibylla / 3) En drottning av Kartago
+myta-0221 [Roms grundare] I vilken flod sattes tvillingarna Romulus och Remus ut i ett tråg? | 0) Tibern / 1) Rubicon / 2) Arno / 3) Po
+myta-0222 [Roms legender] Vilket grannfolks kvinnor förde romarna bort enligt legenden om Romulus? | 0) Gallernas / 1) Etruskernas / 2) Samniternas / 3) Sabinernas
+myta-0223 [Roms legender] Vilken stad grundade drottning Dido enligt sagan? | 0) Troja / 1) Karthago / 2) Tyros / 3) Alexandria
+myta-0224 [Roms legender] Hur mycket land lovade kung Jarbas den flyende drottning Dido? | 0) Så långt en pil kunde nå / 1) Så mycket en oxe kunde plöja / 2) Så mycket hon hann gå runt på en dag / 3) Så mycket en oxhud kunde omsluta
+myta-0225 [Romarnas gudar] Vad var vestalernas främsta uppgift i antikens Rom? | 0) Att sköta gudarnas trädgårdar / 1) Att leda gladiatorspelen / 2) Att tolka fåglarnas flykt / 3) Att vakta den heliga elden
+myta-0226 [Gudar i Rom] Vad var penaterna i romersk religion? | 0) Skyddsgudar för hus och härd / 1) Krigsgudinnor / 2) Havsodjur / 3) Underjordens domare
+myta-0227 [Antika legender] Hur löste Alexander den store den gordiska knuten enligt legenden? | 0) Han brände upp den / 1) Han lirkade upp den med list / 2) Han lät en präst lösa den / 3) Han högg av den med sitt svärd
+myta-0228 [Antika legender] Vilken hovman fick sitta under ett svärd som hängde i ett tagelstrå? | 0) Diogenes / 1) Demosthenes / 2) Dionysios / 3) Damokles
+myta-0229 [Rövare och skurkar] Vad gjorde rövaren Prokrustes med gäster som var för korta för hans säng? | 0) Sträckte ut dem / 1) Gav dem en mindre säng / 2) Kastade ut dem / 3) Högg av deras ben
+myta-0230 [Ord från myterna] Vad kallas ett arbete som kräver väldiga ansträngningar, med anspelning på en grekisk hjälte? | 0) Herkulesarbete / 1) Akillesarbete / 2) Sisyfosarbete / 3) Odysseusarbete
+myta-0231 [Ordets ursprung] Vilka två gudar var föräldrar till Hermafroditos, som gett namn åt ordet hermafrodit? | 0) Apollon och Artemis / 1) Zeus och Hera / 2) Hermes och Afrodite / 3) Ares och Afrodite
+myta-0232 [Ord från myterna] Vad kallas det i psykologin när någon varnar för något som ingen tar på allvar? | 0) Oidipuskomplex / 1) Kassandrakomplex / 2) Narcissism / 3) Elektrakomplex
+myta-0233 [Mytiska ord] Vilket av dessa ord har sitt ursprung i muserna i grekisk mytologi? | 0) Musköt / 1) Muskel / 2) Mustasch / 3) Museum
+myta-0234 [Ord från myterna] Vilket ord kommer från titanen Okeanos namn? | 0) Orkan / 1) Oas / 2) Ozon / 3) Ocean
+myta-0235 [Ordets ursprung] Vilken kartograf gav upphov till ordet atlas genom att avbilda titanen Atlas i sin kartsamling? | 0) Martin Waldseemüller / 1) Abraham Ortelius / 2) Klaudios Ptolemaios / 3) Gerhard Mercator
+myta-0236 [Kärlek och myter] Vilken gud fick Apollon att förälska sig i Dafne genom att skjuta honom med en pil? | 0) Pan / 1) Hermes / 2) Ares / 3) Eros
+myta-0237 [Monster och vidunder] Vad hände med den som såg gorgonen Medusa i ögonen? | 0) Den blev blind / 1) Den blev galen / 2) Den somnade för evigt / 3) Den förvandlades till sten
+myta-0238 [Trojanska hästen] Vilket material var den trojanska hästen byggd av? | 0) Brons / 1) Sten / 2) Guld / 3) Trä
+myta-0239 [Gudarnas attribut] Vilket vapen kunde Zeus kasta mot sina motståndare? | 0) Treudden / 1) Åskviggen / 2) Pilbågen / 3) Klubban
+myta-0240 [Olympens gudar] Vilken grekisk gud betraktades som ljusets och konsternas gud? | 0) Ares / 1) Apollon / 2) Hermes / 3) Hefaistos
+myta-0241 [Grekiska gudinnor] Vilken grekisk gudinna var jaktens gudinna? | 0) Artemis / 1) Hera / 2) Demeter / 3) Athena
+myta-0242 [Grekiska gudinnor] Vilken grekisk gudinna var kärlekens och fruktbarhetens gudinna? | 0) Artemis / 1) Hestia / 2) Athena / 3) Afrodite
+myta-0243 [Romarnas gudar] Vilken gud var kärleksguden i romersk mytologi? | 0) Janus / 1) Mars / 2) Amor / 3) Pluto
+myta-0244 [Labyrinten] Vilken hjälte dödade Minotauros? | 0) Herakles / 1) Theseus / 2) Perseus / 3) Jason
+myta-0245 [Gudavärlden] Vilken grekisk gud var sömnens gud? | 0) Hypnos / 1) Eros / 2) Helios / 3) Thanatos
+myta-0246 [Olympens gudar] Vilken grekisk gud avbildas med lurviga ben och bockfötter? | 0) Pan / 1) Hermes / 2) Dionysos / 3) Apollon
+myta-0247 [På latin] Vad kallades hjälten Herakles i romersk mytologi? | 0) Hercules / 1) Horatius / 2) Hyperion / 3) Hektor
+myta-0248 [Gudavärlden] Vilken grekisk gud var rusets och vinets gud? | 0) Apollon / 1) Hermes / 2) Poseidon / 3) Dionysos
+myta-0249 [Gudarnas barndom] Vilken gudinna kastade ned den nyfödde Hefaistos från Olympen? | 0) Athena / 1) Rhea / 2) Hera / 3) Leto
+myta-0250 [Kungar i myterna] Vilken kung i Troja var far till Hektor, Paris och Kassandra? | 0) Laomedon / 1) Menelaos / 2) Agamemnon / 3) Priamos
+myta-0251 [Tolv stordåd] Vilken hjälte förde upp hunden Kerberos från underjorden? | 0) Herakles / 1) Theseus / 2) Orfeus / 3) Odysseus
+myta-0252 [Herakles stordåd] Vad var stymfaliderna som Herakles skulle döda? | 0) Jättelika rovfåglar / 1) Vilda tjurar / 2) Enögda jättar / 3) Havsormar
+myta-0253 [Tolv stordåd] Vad var speciellt med den thrakiske kungen Diomedes hästar? | 0) De kunde flyga / 1) De sprutade eld / 2) De åt människor / 3) De var odödliga
+myta-0254 [Spådomar] Vad kallades orakelprästinnan i Apollons tempel i Delfi? | 0) Menad / 1) Kassandra / 2) Pythia / 3) Vestal
+myta-0255 [Roms grundare] Under vilket namn dyrkades Romulus som gud efter sin död? | 0) Janus / 1) Silvanus / 2) Quirinus / 3) Faunus
+myta-0256 [Roms grundare] Vid vilken av Roms kullar flöt tvillingarna Romulus och Remus i land? | 0) Aventinen / 1) Esquilinen / 2) Kapitolium / 3) Palatinen

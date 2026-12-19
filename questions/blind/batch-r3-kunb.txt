@@ -1,0 +1,263 @@
+kunb-0001 [Faraonernas Egypten] Vilken farao lät bygga den stora pyramiden i Giza, ett av världens sju underverk? | 0) Chefren / 1) Mykerinos / 2) Djoser / 3) Cheops
+kunb-0002 [Pyramidbyggare] Vilken farao lät bygga Egyptens första pyramid, trappstegspyramiden i Sakkara? | 0) Cheops / 1) Snofru / 2) Djoser / 3) Narmer
+kunb-0003 [Faraonernas Egypten] Vilken arkitekt ledde bygget av farao Djosers trappstegspyramid? | 0) Hemiunu / 1) Imhotep / 2) Senenmut / 3) Ineni
+kunb-0004 [Drottning eller farao?] Vilken kvinna regerade Egypten som farao 1479–1457 f.Kr.? | 0) Nefertiti / 1) Kleopatra VII / 2) Ankhesenamon / 3) Hatshepsut
+kunb-0005 [Faraonernas Egypten] Vilken farao förbjöd de gamla gudarna och lät dyrka solskivan Aton som ende gud? | 0) Akhenaton / 1) Tutankhamon / 2) Ramses II / 3) Thutmosis III
+kunb-0006 [Faraonernas Egypten] Vilken plats var Akhenatons nyanlagda huvudstad, som han kallade Atons horisont? | 0) Luxor / 1) Memfis / 2) Amarna / 3) Giza
+kunb-0007 [Barnkungen] Hur gammal var Tutankhamon när han blev farao? | 0) 9 år / 1) 4 år / 2) 15 år / 3) 19 år
+kunb-0008 [Faraonernas Egypten] Vem var enligt ett DNA-test från 2010 troligen Tutankhamons far? | 0) Ramses II / 1) Akhenaton / 2) Amenhotep III / 3) Thutmosis III
+kunb-0009 [Smeknamn] Vilken erövrande farao har kallats Egyptens Napoleon? | 0) Ramses II / 1) Seti I / 2) Thutmosis III / 3) Akhenaton
+kunb-0010 [Titlar] Vad betyder titeln farao ursprungligen? | 0) Solens son / 1) Det stora huset / 2) Nilens herre / 3) Den gudomlige
+kunb-0011 [På museum] I vilken stad finns den berömda bysten av drottning Nefertiti? | 0) London / 1) Berlin / 2) Paris / 3) Kairo
+kunb-0012 [Gizaplatån] Vilken farao förknippas med den näst största pyramiden i Giza och sfinxen? | 0) Cheops / 1) Chefren / 2) Mykerinos / 3) Snofru
+kunb-0013 [Gizaplatån] Vilken farao lät uppföra den minsta av de tre stora pyramiderna i Giza? | 0) Chefren / 1) Mykerinos / 2) Cheops / 3) Djoser
+kunb-0014 [Pyramidbyggare] Vilken farao lät bygga den så kallade böjda pyramiden? | 0) Cheops / 1) Djoser / 2) Snofru / 3) Chefren
+kunb-0015 [Kända stenar] Vilken kung utfärdade dekretet som står inristat på Rosettestenen? | 0) Ptolemaios I / 1) Ptolemaios V / 2) Ramses II / 3) Kleopatra VII
+kunb-0016 [Kleopatra] Vad kallades den son som Kleopatra fick med Julius Caesar? | 0) Alexander Helios / 1) Caesarion / 2) Ptolemaios XIII / 3) Antyllus
+kunb-0017 [Kleopatra] Vilken drottning räknas som Egyptens sista farao? | 0) Kleopatra VII / 1) Hatshepsut / 2) Nefertiti / 3) Berenike IV
+kunb-0018 [Efter Alexander] Vilken av Alexander den stores generaler tog makten i Egypten efter hans död? | 0) Seleukos I / 1) Ptolemaios I / 2) Antigonos I / 3) Kassandros
+kunb-0019 [Egyptens enare] Vilken kung ses traditionellt som den som enade Övre och Nedre Egypten? | 0) Djoser / 1) Menes / 2) Cheops / 3) Snofru
+kunb-0020 [Byggherrar] Vilken farao lät uppföra Memnons stoder i Thebe? | 0) Ramses II / 1) Amenhotep III / 2) Seti I / 3) Thutmosis III
+kunb-0021 [Världens underverk] Vilken kung lät enligt legenden anlägga de hängande trädgårdarna som gåva till sin hustru? | 0) Nebukadnessar II / 1) Hammurabi / 2) Assurbanipal / 3) Sargon av Akkad
+kunb-0022 [Babylon] Vilken stad erövrade den babyloniske kungen Nebukadnessar II år 597 f.Kr.? | 0) Damaskus / 1) Tyros / 2) Jerusalem / 3) Nineve
+kunb-0023 [Lertavlor] Vilken assyrisk kung lät anlägga ett stort bibliotek av lertavlor i Nineve? | 0) Sanherib / 1) Assurbanipal / 2) Esarhaddon / 3) Nebukadnessar II
+kunb-0024 [Perserriket] Vem räknas som den förste verklige kungen i den persiska akemeniddynastin? | 0) Dareios I / 1) Xerxes I / 2) Kambyses II / 3) Kyros II
+kunb-0025 [Kungliga fynd] Vilken persisk kung lät inskriva den lercylinder som ibland kallas den första deklarationen om mänskliga rättigheter? | 0) Dareios I / 1) Xerxes I / 2) Kyros II / 3) Artaxerxes I
+kunb-0026 [Perserriket] Vilken persisk storkung lät börja bygga staden Persepolis år 521 f.Kr.? | 0) Kyros II / 1) Xerxes I / 2) Dareios I / 3) Kambyses II
+kunb-0027 [Perserkrigen] Vilken persisk kung ledde sin flotta i nederlaget vid Salamis 480 f.Kr.? | 0) Dareios I / 1) Kyros II / 2) Xerxes I / 3) Kambyses II
+kunb-0028 [Alexanders motståndare] Vilken persisk storkung besegrades av Alexander den store i slaget vid Issos? | 0) Xerxes I / 1) Dareios I / 2) Dareios III / 3) Artaxerxes III
+kunb-0029 [Perserriket] Vilken persisk kung erövrade Egypten år 525 f.Kr.? | 0) Kyros II / 1) Kambyses II / 2) Dareios I / 3) Xerxes I
+kunb-0030 [Drottningar] Vilken ökenstad var Zenobia drottning av på 200-talet? | 0) Petra / 1) Kartago / 2) Antiokia / 3) Palmyra
+kunb-0031 [Fångad kejsare] Vilken romersk kejsare tillfångatogs av den persiske kungen Shapur I år 260? | 0) Aurelianus / 1) Decius / 2) Gordianus III / 3) Valerianus
+kunb-0032 [Rik som ...] Vilken sagolikt rik kung av Lydien förlorade sitt rike till perserkungen Kyros II? | 0) Krösus / 1) Midas / 2) Gyges / 3) Alyattes
+kunb-0033 [Tusen och en natt] Vilken kalif i Bagdad förekommer i flera av sagorna i Tusen och en natt? | 0) Al-Mansur / 1) Harun al-Rashid / 2) Saladin / 3) Al-Mamun
+kunb-0034 [Grundade städer] Vilken stad grundade kalifen al-Mansur år 762? | 0) Bagdad / 1) Damaskus / 2) Kairo / 3) Basra
+kunb-0035 [Korstågen] Vilken dynasti grundade sultanen Saladin? | 0) Mamlukerna / 1) Ayyubiderna / 2) Fatimiderna / 3) Abbasiderna
+kunb-0036 [Namngivare] Vilken hövding grundade Osmanska riket, som också fick sitt namn efter honom? | 0) Osman I / 1) Orhan / 2) Ertuğrul / 3) Mehmet I
+kunb-0037 [Sultaner] Vilken osmansk sultan erövrade Konstantinopel och gjorde slut på Bysantinska riket? | 0) Süleyman I / 1) Selim I / 2) Murad II / 3) Mehmet II
+kunb-0038 [Palats] Vilket palats i Istanbul var de osmanska sultanernas residens från 1465 till 1853? | 0) Dolmabahçepalatset / 1) Yıldızpalatset / 2) Beylerbeyipalatset / 3) Topkapıpalatset
+kunb-0039 [Sultaner] Vilken osmansk sultan kallas ofta den magnifike? | 0) Mehmet II / 1) Selim I / 2) Süleyman I / 3) Murad IV
+kunb-0040 [Haremet] Vilken inflytelserik hustru till Süleyman I kom ursprungligen från Ukraina? | 0) Kösem / 1) Mihrimah / 2) Roxelana / 3) Hafsa Sultan
+kunb-0041 [Kalifer] Vem blev den förste kalifen efter Muhammeds död år 632? | 0) Abu Bakr / 1) Umar / 2) Uthman / 3) Ali
+kunb-0042 [Bibliska kungar] Vilken romersk lydkung i Judeen påbörjade en stor ombyggnad av templet i Jerusalem? | 0) Herodes den store / 1) Herodes Antipas / 2) Agrippa I / 3) Salomo
+kunb-0043 [Persiska dynastier] Vilken dynasti tillhörde Shah Abbas den store? | 0) Kajarerna / 1) Pahlavi / 2) Safaviderna / 3) Afshariderna
+kunb-0044 [Kungliga troner] Vilken persisk härskare tog påfågelstronen som byte när han erövrade Delhi 1739? | 0) Nadir Shah / 1) Abbas den store / 2) Shah Jahan / 3) Karim Khan
+kunb-0045 [Irans siste shah] Vilket år lämnade Irans siste shah, Mohammad Reza Pahlavi, landet? | 0) 1953 / 1) 1967 / 2) 1989 / 3) 1979
+kunb-0046 [Persiska dynastier] Vilken shah brukar betraktas som det moderna Irans grundare? | 0) Nadir Shah / 1) Mohammad Reza Pahlavi / 2) Reza Shah Pahlavi / 3) Abbas den store
+kunb-0047 [Moderna Egypten] Vilken osmansk pascha brukar ibland kallas grundaren av det moderna Egypten? | 0) Muhammed Ali / 1) Ibrahim pascha / 2) Ismail pascha / 3) Said pascha
+kunb-0048 [Indiska riken] Vem grundade det indiska Mauryariket? | 0) Ashoka / 1) Bindusara / 2) Chandragupta Maurya / 3) Harsha
+kunb-0049 [Stormoguler] Vem grundade Mogulriket i Indien? | 0) Akbar / 1) Humajun / 2) Babur / 3) Timur Lenk
+kunb-0050 [Stormoguler] Vilken stormogul lät bygga staden Fatehpur Sikri på 1500-talet? | 0) Akbar den store / 1) Shah Jahan / 2) Aurangzeb / 3) Babur
+kunb-0051 [Stormoguler] Vilken stormogul tog makten 1658 genom att spärra in sin far i fortet i Agra? | 0) Aurangzeb / 1) Djahangir / 2) Dara Shikoh / 3) Akbar den store
+kunb-0052 [Indiska riken] Vem grundade det indiska marathaväldet? | 0) Shivaji / 1) Tipu Sultan / 2) Ranjit Singh / 3) Haider Ali
+kunb-0053 [Furstar i Indien] Vilket indiskt furstendöme styrde Tipu Sultan 1782–1799? | 0) Mysore / 1) Hyderabad / 2) Bengalen / 3) Punjab
+kunb-0054 [Furstar i Indien] Vilken sikhisk maharaja erövrade Lahore 1799 och gjorde staden till sin huvudstad? | 0) Ranjit Singh / 1) Duleep Singh / 2) Tipu Sultan / 3) Haider Ali
+kunb-0055 [Kungliga juveler] Vilken diamant från Indien finns i dag infattad i en av det brittiska kungahusets kronor? | 0) Hopediamanten / 1) Orlov / 2) Koh-i-noor / 3) Regenten
+kunb-0056 [Stormoguler] Till vilken stad förvisades stormogulen Bahadur Shah II 1859? | 0) Kabul / 1) Calcutta / 2) Colombo / 3) Rangoon
+kunb-0057 [Indiens ledare] Vem var Indiens förste premiärminister? | 0) Jawaharlal Nehru / 1) Mahatma Gandhi / 2) Sardar Patel / 3) Lal Bahadur Shastri
+kunb-0058 [Kvinnor vid makten] Vem blev 1966 Indiens första kvinnliga premiärminister? | 0) Sonia Gandhi / 1) Pratibha Patil / 2) Sarojini Naidu / 3) Indira Gandhi
+kunb-0059 [Kvinnor vid makten] Vem blev 1988 den första kvinnliga regeringschefen i ett muslimskt land? | 0) Tansu Çiller / 1) Benazir Bhutto / 2) Khaleda Zia / 3) Megawati Sukarnoputri
+kunb-0060 [Kvinnor vid makten] Vem blev 1960 världens första kvinnliga regeringschef? | 0) Sirimavo Bandaranaike / 1) Indira Gandhi / 2) Golda Meir / 3) Margaret Thatcher
+kunb-0061 [Frihetskämpar] I vilket land levde Mahatma Gandhi en tid innan han återvände till Indien 1914? | 0) Sydafrika / 1) Storbritannien / 2) Kenya / 3) Burma
+kunb-0062 [Kinas kejsare] Vilken kejsares mausoleum vaktas av Terrakottaarmén? | 0) Han Wudi / 1) Qin Shi Huangdi / 2) Kublai khan / 3) Yongle
+kunb-0063 [Kinesiska dynastier] Vem var den förste kejsaren av Handynastin? | 0) Han Wudi / 1) Xiang Yu / 2) Qin Shi Huangdi / 3) Liu Bang
+kunb-0064 [Kejsarinnor] Vem var Kinas enda kvinnliga kejsare? | 0) Cixi / 1) Ci'an / 2) Yang Guifei / 3) Wu Zetian
+kunb-0065 [Kinas kejsare] Vilken Mingkejsare flyttade rikets huvudstad till Peking? | 0) Yongle / 1) Hongwu / 2) Jianwen / 3) Wanli
+kunb-0066 [Från munk till kejsare] Vilken fattig bondson och före detta tiggarmunk grundade Mingdynastin 1368? | 0) Yongle / 1) Kublai khan / 2) Li Zicheng / 3) Hongwu
+kunb-0067 [Kinas kejsare] Vilken Qingkejsare regerade över Kina från 1661 till 1722? | 0) Qianlong / 1) Kangxi / 2) Yongzheng / 3) Shunzhi
+kunb-0068 [Kinesiska dynastier] Vilket folk tillhörde kejsarna under Kinas Qingdynasti? | 0) Manchuer / 1) Mongoler / 2) Hankineser / 3) Tibetaner
+kunb-0069 [Kvinnor vid makten] Vilken änkekejsarinna var Kinas faktiska ledare i totalt 47 år under sena Qingdynastin? | 0) Wu Zetian / 1) Ci'an / 2) Longyu / 3) Cixi
+kunb-0070 [Den siste kejsaren] Vem var Kinas siste kejsare? | 0) Guangxu / 1) Puyi / 2) Tongzhi / 3) Xianfeng
+kunb-0071 [Den siste kejsaren] Över vilken japansk marionettstat utropades Puyi till kejsare 1934? | 0) Mengjiang / 1) Manchukuo / 2) Formosa / 3) Korea
+kunb-0072 [Republiken Kina] Vem grundade det kinesiska partiet Kuomintang? | 0) Chiang Kai-shek / 1) Sun Yat-sen / 2) Yuan Shikai / 3) Mao Zedong
+kunb-0073 [Republiken Kina] Vem blev 1912, efter Sun Yat-sen, den nya Republiken Kinas andra president? | 0) Chiang Kai-shek / 1) Yuan Shikai / 2) Li Yuanhong / 3) Wang Jingwei
+kunb-0074 [Republiken Kina] Till vilken ö flyttade Chiang Kai-shek Republiken Kinas regering 1949? | 0) Hainan / 1) Hongkong / 2) Taiwan / 3) Okinawa
+kunb-0075 [Folkrepubliken] Vilket år inledde Mao Zedong den så kallade kulturrevolutionen? | 0) 1949 / 1) 1958 / 2) 1976 / 3) 1966
+kunb-0076 [Folkrepubliken] Vem blev Folkrepubliken Kinas förste premiärminister 1949? | 0) Deng Xiaoping / 1) Zhou Enlai / 2) Liu Shaoqi / 3) Lin Biao
+kunb-0077 [Folkrepubliken] Vem var Kinas högste ledare från 1978 fram till sin död 1997? | 0) Hua Guofeng / 1) Jiang Zemin / 2) Deng Xiaoping / 3) Zhao Ziyang
+kunb-0078 [Kinas kejsare] Vilken kinesisk kejsare tog makten år 626 vid incidenten vid Xuanwuporten? | 0) Tang Gaozu / 1) Sui Wendi / 2) Tang Xuanzong / 3) Tang Taizong
+kunb-0079 [Shogunatet] Vilket år blev Tokugawa Ieyasu utnämnd till shogun? | 0) 1603 / 1) 1568 / 2) 1600 / 3) 1615
+kunb-0080 [Samurajernas Japan] Vem räknas med Toyotomi Hideyoshi och Tokugawa Ieyasu som de tre krigsherrar som enade Japan? | 0) Oda Nobunaga / 1) Minamoto no Yoritomo / 2) Takeda Shingen / 3) Ashikaga Takauji
+kunb-0081 [Samurajernas Japan] Vilken japansk krigsherre av bondehärkomst styrde landet med titeln kampaku på 1580-talet? | 0) Toyotomi Hideyoshi / 1) Oda Nobunaga / 2) Tokugawa Ieyasu / 3) Date Masamune
+kunb-0082 [Shogunatet] Vem var Japans siste shogun? | 0) Tokugawa Iemochi / 1) Tokugawa Yoshinobu / 2) Tokugawa Ieyasu / 3) Ashikaga Yoshiaki
+kunb-0083 [Japans kejsare] Vilken japansk kejsare har gett namn åt restaurationen då kejsarmakten återinfördes på 1860-talet? | 0) Komei / 1) Taisho / 2) Meiji / 3) Jimmu
+kunb-0084 [Japans kejsare] Vilken japansk kejsare regerade från 1926 till sin död 1989? | 0) Akihito / 1) Meiji / 2) Taisho / 3) Hirohito
+kunb-0085 [Legendariska kungar] Vem var enligt legenden Japans förste kejsare? | 0) Jimmu / 1) Suizei / 2) Ninigi / 3) Yamato Takeru
+kunb-0086 [Titlar] Vad är den japanska titeln för landets kejsare? | 0) Shogun / 1) Tennō / 2) Daimyo / 3) Kampaku
+kunb-0087 [Andra världskriget] Vem var Japans premiärminister 1941–1944? | 0) Fumimaro Konoe / 1) Isoroku Yamamoto / 2) Hideki Tōjō / 3) Kantaro Suzuki
+kunb-0088 [Koreanska kungar] Vem var den förste monarken av Joseondynastin i Korea? | 0) Sejong / 1) Gojong / 2) Wang Geon / 3) Taejo
+kunb-0089 [Koreanska halvön] Vem var Nordkoreas ledare från 1948 fram till sin död 1994? | 0) Kim Jong-il / 1) Kim Il-sung / 2) Syngman Rhee / 3) Kim Dae-jung
+kunb-0090 [Koreanska halvön] Vem var Sydkoreas förste president? | 0) Park Chung-hee / 1) Syngman Rhee / 2) Kim Dae-jung / 3) Chun Doo-hwan
+kunb-0091 [Drottningar] Vilket koreanskt rike styrdes av drottning Seondeok på 600-talet? | 0) Silla / 1) Goguryeo / 2) Baekje / 3) Joseon
+kunb-0092 [Koreanska halvön] Vilken general var Sydkoreas ledare från 1961 fram till sin död 1979? | 0) Syngman Rhee / 1) Chun Doo-hwan / 2) Roh Tae-woo / 3) Park Chung-hee
+kunb-0093 [Tempelbyggare] Vilken khmerkung lät uppföra templet Angkor Wat? | 0) Jayavarman VII / 1) Jayavarman II / 2) Norodom / 3) Suryavarman II
+kunb-0094 [Kungabesök] Vilken kung av Siam besökte Stockholmsutställningen 1897? | 0) Mongkut / 1) Vajiravudh / 2) Bhumibol / 3) Chulalongkorn
+kunb-0095 [Kungar i Asien] Vilken kung av Siam fick smeknamnet Fadern av vetenskap och teknologi? | 0) Chulalongkorn / 1) Mongkut / 2) Bhumibol / 3) Vajiravudh
+kunb-0096 [Nya stater] Vem var det självständiga Indonesiens förste president? | 0) Suharto / 1) Mohammad Hatta / 2) Sukarno / 3) Megawati Sukarnoputri
+kunb-0097 [Nya stater] Vem efterträdde Sukarno och var Indonesiens president 1967–1998? | 0) Mohammad Hatta / 1) Habibie / 2) Abdurrahman Wahid / 3) Suharto
+kunb-0098 [Stadsstaten] Vem var Singapores förste premiärminister, från 1959 till 1990? | 0) Lee Kuan Yew / 1) Goh Chok Tong / 2) Lee Hsien Loong / 3) Tunku Abdul Rahman
+kunb-0099 [Diktatorer] Vem var Filippinernas president 1965–1986? | 0) Corazon Aquino / 1) Ferdinand Marcos / 2) Ramon Magsaysay / 3) Diosdado Macapagal
+kunb-0100 [Första kvinnan] Vem blev 1986 Filippinernas första kvinnliga president? | 0) Corazon Aquino / 1) Gloria Macapagal Arroyo / 2) Imelda Marcos / 3) Leni Robredo
+kunb-0101 [Landsfäder] Vem betraktas som landsfader och grundare av det moderna Burma? | 0) Aung San Suu Kyi / 1) U Thant / 2) Ne Win / 3) Aung San
+kunb-0102 [Diktatorer] Vilken kambodjansk ledare för Röda khmererna hette egentligen Saloth Sar? | 0) Pol Pot / 1) Ieng Sary / 2) Khieu Samphan / 3) Lon Nol
+kunb-0103 [Mongolväldet] Vad hette Djingis khan egentligen? | 0) Temüdjin / 1) Tolui / 2) Jochi / 3) Toghrul
+kunb-0104 [Mongolväldet] Vilket år lät sig Djingis khan utropas till khanernas khan vid en riksförsamling? | 0) 1162 / 1) 1227 / 2) 1206 / 3) 1241
+kunb-0105 [Arvtagare] Vilken av Djingis khans söner efterträdde honom som khan över Mongolväldet? | 0) Ögödei / 1) Jochi / 2) Tolui / 3) Chagatai
+kunb-0106 [Mongoler i Kina] Vilken mongolhärskare flyttade 1264 rikets huvudstad till dagens Peking? | 0) Kublai khan / 1) Djingis khan / 2) Möngke / 3) Ögödei
+kunb-0107 [Mongoler i Kina] Vad hette Yuandynastins sommarhuvudstad, även kallad Shangdu? | 0) Karakorum / 1) Xanadu / 2) Khanbalik / 3) Sarai
+kunb-0108 [Gudavinden] Vems flotta skingrades 1281 av den storm som japanerna kallade kamikaze? | 0) Djingis khan / 1) Ögödei / 2) Timur Lenk / 3) Kublai khan
+kunb-0109 [Mongolväldet] Vilken mongolledare, sonson till Djingis khan, ledde invasionen av Östeuropa på 1200-talet? | 0) Hülegü / 1) Kublai khan / 2) Möngke / 3) Batu khan
+kunb-0110 [Mongolväldet] Vilken mongolisk härskare plundrade Bagdad år 1258? | 0) Batu khan / 1) Timur Lenk / 2) Hülegü / 3) Ögödei
+kunb-0111 [Erövrare] Vilken stad gjorde Timur Lenk till sin praktfulla huvudstad? | 0) Buchara / 1) Herat / 2) Tabriz / 3) Samarkand
+kunb-0112 [Smeknamn] Vilken hunnerkung kallades av samtiden Guds gissel? | 0) Bleda / 1) Alarik / 2) Geiserik / 3) Attila
+kunb-0113 [Stäppens folk] Vad kallades mongolernas stamråd där de viktigaste besluten fattades? | 0) Jurta / 1) Kurultai / 2) Yassa / 3) Tumen
+kunb-0114 [Afrikas riken] Vilken härskare över Maliriket blev berömd för sin påkostade pilgrimsfärd till Mecka 1324? | 0) Sundiata Keita / 1) Mansa Musa / 2) Askia Muhammad / 3) Sonni Ali
+kunb-0115 [Afrikas riken] Vilken härskare var mansa i Maliriket från cirka 1235 till 1255? | 0) Mansa Musa / 1) Sundiata Keita / 2) Askia Muhammad / 3) Sonni Ali
+kunb-0116 [Afrikas riken] Vilket västafrikanskt rike leddes av Askia Muhammad den store kring år 1500? | 0) Maliriket / 1) Ghanariket / 2) Songhairiket / 3) Kanem-Bornu
+kunb-0117 [Kungar i Afrika] Vilken kung enade på 1800-talet flera ngunifolk till kungadömet Zululand? | 0) Cetshwayo / 1) Dingane / 2) Moshoeshoe I / 3) Shaka
+kunb-0118 [Kungar i Afrika] Vilken zulukung besegrades av britterna i anglo-zulukriget 1879? | 0) Shaka / 1) Dingane / 2) Cetshwayo / 3) Mpande
+kunb-0119 [Kungar i Afrika] Vilket nuvarande land var Moshoeshoe I kung över? | 0) Eswatini / 1) Botswana / 2) Malawi / 3) Lesotho
+kunb-0120 [Etiopien] Vem övertog Etiopiens kejsartron när Yohannes IV dödades i ett slag 1889? | 0) Menelik II / 1) Haile Selassie / 2) Tewodros II / 3) Lij Iyasu
+kunb-0121 [Etiopien] Vilken etiopisk kejsare hette Ras Tafari innan han kröntes 1930? | 0) Menelik II / 1) Tewodros II / 2) Yohannes IV / 3) Haile Selassie
+kunb-0122 [Självständighet] Vem ledde den brittiska kolonin Guldkusten till självständighet som Ghana 1957? | 0) Jomo Kenyatta / 1) Kwame Nkrumah / 2) Julius Nyerere / 3) Jerry Rawlings
+kunb-0123 [Landsfäder] Vem betraktas som Kenyas landsfader och var landets förste president? | 0) Daniel arap Moi / 1) Jomo Kenyatta / 2) Julius Nyerere / 3) Tom Mboya
+kunb-0124 [Självständighet] Vilken tanzanisk landsfader införde swahili som nationellt språk? | 0) Julius Nyerere / 1) Jomo Kenyatta / 2) Kenneth Kaunda / 3) Milton Obote
+kunb-0125 [Självständighet] Vem blev Kongos förste premiärminister vid självständigheten 1960? | 0) Joseph Kasavubu / 1) Patrice Lumumba / 2) Mobutu Sese Seko / 3) Moïse Tshombe
+kunb-0126 [Suezkanalen] Vilken egyptisk ledare nationaliserade Suezkanalen 1956? | 0) Anwar Sadat / 1) Gamal Abdel Nasser / 2) Hosni Mubarak / 3) Muhammad Naguib
+kunb-0127 [Fredspris] Tillsammans med vilken israelisk premiärminister fick Anwar Sadat Nobels fredspris 1978? | 0) Golda Meir / 1) Menachem Begin / 2) Yitzhak Rabin / 3) David Ben-Gurion
+kunb-0128 [Envåldshärskare] Vem var Ugandas president och diktator 1971–1979? | 0) Milton Obote / 1) Idi Amin / 2) Tito Okello / 3) Jean-Bédel Bokassa
+kunb-0129 [Gamla landsnamn] Vad hette Kongo-Kinshasa under Mobutu Sese Sekos styre? | 0) Katanga / 1) Belgiska Kongo / 2) Kongo-Brazzaville / 3) Zaire
+kunb-0130 [Självutnämnda kejsare] Vilken centralafrikansk ledare lät utropa sig till kejsare 1976? | 0) Idi Amin / 1) Jean-Bédel Bokassa / 2) Mobutu Sese Seko / 3) David Dacko
+kunb-0131 [Statskupper] Vilken libysk kung störtades av Muammar al-Gaddafi 1969? | 0) Farouk / 1) Idris I / 2) Hassan II / 3) Faisal II
+kunb-0132 [Drottningar] Vilken ö styrdes av drottning Ranavalona I från 1828 till 1861? | 0) Mauritius / 1) Zanzibar / 2) Madagaskar / 3) Réunion
+kunb-0133 [Poeter vid makten] Vilket land fick poeten Léopold Sédar Senghor som sin förste president 1960? | 0) Elfenbenskusten / 1) Senegal / 2) Mali / 3) Guinea
+kunb-0134 [Smeknamn] Vilken president i Burkina Faso kallas ofta Afrikas Che Guevara? | 0) Blaise Compaoré / 1) Kwame Nkrumah / 2) Patrice Lumumba / 3) Thomas Sankara
+kunb-0135 [Sydafrika] Vem efterträdde Nelson Mandela som Sydafrikas president 1999? | 0) Jacob Zuma / 1) Thabo Mbeki / 2) F.W. de Klerk / 3) Kgalema Motlanthe
+kunb-0136 [Långa maktinnehav] Vem ledde Zimbabwe från självständigheten 1980 till 2017? | 0) Joshua Nkomo / 1) Ian Smith / 2) Robert Mugabe / 3) Kenneth Kaunda
+kunb-0137 [Förste presidenten] Vilket land fick Kenneth Kaunda som sin förste president 1964? | 0) Zimbabwe / 1) Malawi / 2) Zambia / 3) Botswana
+kunb-0138 [Nordafrika] Vem var det självständiga Tunisiens förste president 1957–1987? | 0) Zine El Abidine Ben Ali / 1) Ahmed Ben Bella / 2) Mohammed V / 3) Habib Bourguiba
+kunb-0139 [Inkariket] Vilken inka lät bygga Machu Picchu omkring 1440? | 0) Atahualpa / 1) Huayna Cápac / 2) Manco Cápac / 3) Pachacútec
+kunb-0140 [Inkariket] Vilken inka utvidgade riket söderut till dagens Chile och Argentina? | 0) Huayna Cápac / 1) Atahualpa / 2) Manco Cápac / 3) Túpac Amaru
+kunb-0141 [Inkariket] Mot vilken halvbror utkämpade Atahualpa ett inbördeskrig om inkariket? | 0) Manco Inca / 1) Túpac Amaru / 2) Huáscar / 3) Titu Cusi
+kunb-0142 [Legender] I vilken sjö steg inkarikets grundare Manco Cápac enligt legenden ned från himlen? | 0) Nicaraguasjön / 1) Titicacasjön / 2) Poopósjön / 3) Maracaibosjön
+kunb-0143 [Inkariket] Vem var den siste ledaren av inkastaten i Vilcabamba och avrättades av spanjorerna 1572? | 0) Atahualpa / 1) Manco Inca / 2) Túpac Amaru / 3) Huáscar
+kunb-0144 [Aztekerna] Vem var aztekernas siste härskare och regerade 1520–1521? | 0) Cuauhtémoc / 1) Moctezuma II / 2) Cuitláhuac / 3) Itzcóatl
+kunb-0145 [Titlar] Vad kallades härskaren i aztekernas stadsstater, med en titel som betyder talare? | 0) Sapa Inka / 1) Cacique / 2) Ajaw / 3) Tlatoani
+kunb-0146 [Poeter vid makten] Vilken stadsstat styrdes av härskaren och poeten Nezahualcóyotl på 1400-talet? | 0) Tlacopán / 1) Tlaxcala / 2) Cholula / 3) Texcoco
+kunb-0147 [USA:s presidenter] Vem var USA:s förste president? | 0) Thomas Jefferson / 1) George Washington / 2) John Adams / 3) Benjamin Franklin
+kunb-0148 [Vita huset] Vilken president blev den förste att flytta in i Vita huset år 1800? | 0) George Washington / 1) Thomas Jefferson / 2) John Adams / 3) James Madison
+kunb-0149 [Far och son] Vilken amerikansk president var äldste son till presidenten John Adams? | 0) John Quincy Adams / 1) Samuel Adams / 2) James Monroe / 3) Andrew Jackson
+kunb-0150 [Grundlagsfäder] Vilken av USA:s presidenter brukar räknas som en av konstitutionens fäder och författade Federalist Papers? | 0) John Adams / 1) James Monroe / 2) Thomas Jefferson / 3) James Madison
+kunb-0151 [Partigrundare] Vilken amerikansk president brukar ses som grundaren av Demokratiska partiet? | 0) Andrew Jackson / 1) John Quincy Adams / 2) John Tyler / 3) James K. Polk
+kunb-0152 [Kort sejour] Vilken amerikansk president, vald 1840, dog redan i april 1841? | 0) James Garfield / 1) Zachary Taylor / 2) William Henry Harrison / 3) John Tyler
+kunb-0153 [Inbördeskriget] Vilket parti tillhörde Abraham Lincoln? | 0) Republikanerna / 1) Demokraterna / 2) Whigpartiet / 3) Federalisterna
+kunb-0154 [Kända tal] Efter vilket slag höll Abraham Lincoln sitt berömda tal 1863? | 0) Antietam / 1) Gettysburg / 2) Bull Run / 3) Vicksburg
+kunb-0155 [Attentat] Vilken skådespelare mördade Abraham Lincoln år 1865? | 0) Lee Harvey Oswald / 1) Charles Guiteau / 2) John Wilkes Booth / 3) Leon Czolgosz
+kunb-0156 [Inbördeskriget] Vem var president i Amerikas konfedererade stater? | 0) Robert E. Lee / 1) John C. Calhoun / 2) Andrew Johnson / 3) Jefferson Davis
+kunb-0157 [Riksrätt] Vilken president efterträdde Lincoln och frikändes i riksrätt med en rösts marginal? | 0) Ulysses S. Grant / 1) Rutherford B. Hayes / 2) Chester A. Arthur / 3) Andrew Johnson
+kunb-0158 [Generaler som presidenter] Vilken general från amerikanska inbördeskriget blev USA:s 18:e president? | 0) William T. Sherman / 1) George McClellan / 2) Ulysses S. Grant / 3) Robert E. Lee
+kunb-0159 [Två omgångar] Vilken amerikansk president var både landets 22:a och 24:e president? | 0) Grover Cleveland / 1) Benjamin Harrison / 2) Chester A. Arthur / 3) William McKinley
+kunb-0160 [Attentat] Vilken amerikansk president mördades i Buffalo 1901? | 0) James Garfield / 1) William McKinley / 2) Abraham Lincoln / 3) Warren G. Harding
+kunb-0161 [Attentat] Vilken president satt bara från mars till september 1881 innan han dog efter ett attentat? | 0) William McKinley / 1) Chester A. Arthur / 2) Rutherford B. Hayes / 3) James Garfield
+kunb-0162 [Fredspris] Vilken amerikansk president fick Nobels fredspris 1906 för sin medling i rysk-japanska kriget? | 0) Woodrow Wilson / 1) William McKinley / 2) William Howard Taft / 3) Theodore Roosevelt
+kunb-0163 [Domare och president] Vilken amerikansk president blev senare chefsdomare i USA:s högsta domstol? | 0) Theodore Roosevelt / 1) William Howard Taft / 2) Woodrow Wilson / 3) Herbert Hoover
+kunb-0164 [Född på nationaldagen] Vilken amerikansk president, i tjänst 1923–1929, föddes den 4 juli? | 0) Herbert Hoover / 1) Warren G. Harding / 2) Calvin Coolidge / 3) Woodrow Wilson
+kunb-0165 [Depressionen] Vilken president styrde USA 1929–1933, i början av den stora depressionen? | 0) Calvin Coolidge / 1) Herbert Hoover / 2) Franklin D. Roosevelt / 3) Warren G. Harding
+kunb-0166 [Fyra val] Vilken amerikansk president vann fyra presidentval? | 0) Theodore Roosevelt / 1) Woodrow Wilson / 2) Franklin D. Roosevelt / 3) Dwight D. Eisenhower
+kunb-0167 [Depressionen] Vad kallades Franklin D. Roosevelts reformprogram mot den stora depressionen? | 0) Fair Deal / 1) Great Society / 2) New Deal / 3) New Frontier
+kunb-0168 [Efterträdare] Vem efterträdde Franklin D. Roosevelt som USA:s president 1945? | 0) Dwight D. Eisenhower / 1) Henry Wallace / 2) Thomas Dewey / 3) Harry S. Truman
+kunb-0169 [Generaler som presidenter] Vilken amerikansk president hade varit de allierades överbefälhavare i Europa under andra världskriget? | 0) Dwight D. Eisenhower / 1) Harry S. Truman / 2) John F. Kennedy / 3) Gerald Ford
+kunb-0170 [Attentat] I vilken stad mördades John F. Kennedy 1963? | 0) Houston / 1) Washington D.C. / 2) Los Angeles / 3) Dallas
+kunb-0171 [Efterträdare] Vem blev USA:s president efter mordet på John F. Kennedy 1963? | 0) Richard Nixon / 1) Hubert Humphrey / 2) Lyndon B. Johnson / 3) Robert Kennedy
+kunb-0172 [Statsbesök] Vilken amerikansk president blev 1972 den förste att besöka Kina? | 0) Gerald Ford / 1) Richard Nixon / 2) Lyndon B. Johnson / 3) Jimmy Carter
+kunb-0173 [Bytte namn] Vilken amerikansk president hette ursprungligen Leslie Lynch King Jr.? | 0) Bill Clinton / 1) Ronald Reagan / 2) Gerald Ford / 3) Richard Nixon
+kunb-0174 [Fredsavtal] Vilken amerikansk president låg bakom Camp David-avtalen 1978 mellan Egypten och Israel? | 0) Ronald Reagan / 1) Gerald Ford / 2) Jimmy Carter / 3) Richard Nixon
+kunb-0175 [Från Hollywood] Vilken amerikansk president hade tidigare arbetat som skådespelare? | 0) Ronald Reagan / 1) Jimmy Carter / 2) Gerald Ford / 3) George H.W. Bush
+kunb-0176 [Huggna i sten] Vilken av presidenterna på Mount Rushmore var president på 1900-talet? | 0) Theodore Roosevelt / 1) Abraham Lincoln / 2) Thomas Jefferson / 3) George Washington
+kunb-0177 [Befriare] Vilken stat, med bland annat Colombia och Venezuela, valde Simón Bolívar till president 1819? | 0) Peru-bolivianska förbundet / 1) Förenade provinserna i Río de la Plata / 2) Storcolombia / 3) Centralamerikanska förbundsrepubliken
+kunb-0178 [Befriare] Vilken sydamerikansk självständighetsledare hade ärvt sitt efternamn från en irländsk far? | 0) José Miguel Carrera / 1) Arturo Prat / 2) Bernardo O'Higgins / 3) Diego Portales
+kunb-0179 [Landsfäder] Vilken katolsk präst hyllas som Mexikos fader och startade befrielsekriget mot Spanien? | 0) Benito Juárez / 1) Miguel Hidalgo / 2) José María Morelos / 3) Agustín de Iturbide
+kunb-0180 [Presidenter i Mexiko] Vem var Latinamerikas första indianska president? | 0) Benito Juárez / 1) Antonio López de Santa Anna / 2) Agustín de Iturbide / 3) Francisco Madero
+kunb-0181 [Kejsare i Amerika] Vilken österrikisk ärkehertig var kejsare av Mexiko 1864–1867? | 0) Rudolf / 1) Maximilian / 2) Frans Josef / 3) Karl Ludvig
+kunb-0182 [Kejsare i Amerika] Vem förklarade Brasilien självständigt 1822 och blev landets förste kejsare? | 0) Pedro II / 1) Johan VI / 2) Mikael I / 3) Pedro I
+kunb-0183 [Barnkejsaren] Hur gammal var Pedro II när han blev kejsare av Brasilien 1831? | 0) 2 år / 1) 12 år / 2) 18 år / 3) 5 år
+kunb-0184 [Presidentpar] Vilken argentinsk president var gift med Eva Perón, kallad Evita? | 0) Carlos Menem / 1) Raúl Alfonsín / 2) Juan Perón / 3) Hipólito Yrigoyen
+kunb-0185 [Revolutioner] Vilken diktator störtade Fidel Castro när han tog makten på Kuba 1959? | 0) Gerardo Machado / 1) Rafael Trujillo / 2) Fulgencio Batista / 3) Anastasio Somoza
+kunb-0186 [Statskupper] Vilken chilensk president dog under militärkuppen 1973? | 0) Eduardo Frei / 1) Salvador Allende / 2) Augusto Pinochet / 3) Patricio Aylwin
+kunb-0187 [Diktatorer] Vem tog makten i Chile genom militärkuppen 1973 och styrde landet till 1990? | 0) Salvador Allende / 1) Augusto Pinochet / 2) Jorge Videla / 3) Alfredo Stroessner
+kunb-0188 [Regimer] Vad kallades Getúlio Vargas auktoritära regim i Brasilien 1937–1945? | 0) Nova República / 1) Estado Novo / 2) Regime Militar / 3) Primeira República
+kunb-0189 [Revolutioner] Vem ledde slavupproret i den franska kolonin Saint-Domingue, dagens Haiti, på 1790-talet? | 0) Simón Bolívar / 1) José Martí / 2) Miguel Hidalgo / 3) Toussaint l'Ouverture
+kunb-0190 [Kungar i Amerika] Vilken haitisk ledare styrde som kung Henri I och lät bygga det berömda Citadellet? | 0) Jean-Jacques Dessalines / 1) Alexandre Pétion / 2) Henri Christophe / 3) Toussaint l'Ouverture
+kunb-0191 [Diktatorer] Vem var Dominikanska republikens diktator från 1930 till 1961? | 0) Fulgencio Batista / 1) François Duvalier / 2) Anastasio Somoza / 3) Rafael Trujillo
+kunb-0192 [Revolutioner] Vilken mexikansk revolutionär ledde indianböndernas kamp i Morelos på 1910-talet? | 0) Pancho Villa / 1) Emiliano Zapata / 2) Francisco Madero / 3) Venustiano Carranza
+kunb-0193 [Revolutionen på film] Vilken mexikansk revolutionär skrev 1914 kontrakt med ett Hollywoodbolag om att filma hans strider? | 0) Emiliano Zapata / 1) Porfirio Díaz / 2) Venustiano Carranza / 3) Pancho Villa
+kunb-0194 [Presidenter i Mexiko] Vilken mexikansk general var landets president vid 11 tillfällen? | 0) Porfirio Díaz / 1) Agustín de Iturbide / 2) Vicente Guerrero / 3) Antonio López de Santa Anna
+kunb-0195 [Kungar i Stilla havet] Vem enade Hawaiiöarna och blev konungadömet Hawaiis förste kung 1810? | 0) Kalākaua / 1) Kamehameha III / 2) Kamehameha I / 3) Kaumualiʻi
+kunb-0196 [Drottningar] Vem var den sista regenten i kungariket Hawaii? | 0) Kaʻahumanu / 1) Emma / 2) Keōpūolani / 3) Liliʻuokalani
+kunb-0197 [Premiärministrar] Vem räknas som Storbritanniens förste premiärminister? | 0) William Pitt den äldre / 1) Lord North / 2) Benjamin Disraeli / 3) Robert Walpole
+kunb-0198 [Unga ledare] Hur gammal var William Pitt den yngre när han blev brittisk premiärminister? | 0) 21 år / 1) 29 år / 2) 24 år / 3) 33 år
+kunb-0199 [Premiärministrar] Vilken brittisk premiärminister hade en varm vänskap med drottning Victoria, som avskydde hans rival Gladstone? | 0) Benjamin Disraeli / 1) Lord Palmerston / 2) Robert Peel / 3) Lord Salisbury
+kunb-0200 [Premiärministrar] Vilken liberal brittisk premiärminister innehade posten i fyra omgångar på 1800-talet? | 0) William Ewart Gladstone / 1) Benjamin Disraeli / 2) Lord Palmerston / 3) Robert Peel
+kunb-0201 [Andra världskriget] Vilken brittisk premiärminister förknippas med eftergiftspolitiken mot Hitler före andra världskriget? | 0) Stanley Baldwin / 1) Winston Churchill / 2) Ramsay MacDonald / 3) Neville Chamberlain
+kunb-0202 [Smeknamn] Vilken brittisk premiärminister fick av en sovjetisk journalist smeknamnet Järnladyn? | 0) Theresa May / 1) Edward Heath / 2) John Major / 3) Margaret Thatcher
+kunb-0203 [Efterkrigstiden] Vilken Labourledare var brittisk premiärminister 1945–1951? | 0) Harold Wilson / 1) Clement Attlee / 2) Ramsay MacDonald / 3) Hugh Gaitskell
+kunb-0204 [Franska revolutionen] Vilken revolutionär var en av de ledande gestalterna under skräckväldet i Frankrike 1793–1794? | 0) Lafayette / 1) Napoleon Bonaparte / 2) Maximilien de Robespierre / 3) Mirabeau
+kunb-0205 [Femte republiken] Vem blev den förste presidenten i Frankrikes femte republik? | 0) Georges Pompidou / 1) Valéry Giscard d'Estaing / 2) Charles de Gaulle / 3) Vincent Auriol
+kunb-0206 [Smeknamn] Vilken tysk statsman kallades järnkanslern? | 0) Konrad Adenauer / 1) Paul von Hindenburg / 2) Gustav Stresemann / 3) Otto von Bismarck
+kunb-0207 [Förbundskanslern] Vem blev Västtysklands förste förbundskansler 1949? | 0) Ludwig Erhard / 1) Willy Brandt / 2) Konrad Adenauer / 3) Theodor Heuss
+kunb-0208 [Fredspris] Vilken västtysk förbundskansler fick Nobels fredspris 1971 för sin östpolitik? | 0) Helmut Schmidt / 1) Konrad Adenauer / 2) Willy Brandt / 3) Helmut Kohl
+kunb-0209 [Återföreningen] Vem blev det återförenade Tysklands förste förbundskansler 1990? | 0) Helmut Schmidt / 1) Gerhard Schröder / 2) Willy Brandt / 3) Helmut Kohl
+kunb-0210 [Italiens enande] Vem var det enade Italiens förste premiärminister 1861? | 0) Camillo di Cavour / 1) Giuseppe Garibaldi / 2) Giuseppe Mazzini / 3) Francesco Crispi
+kunb-0211 [Diktatorer] Vilket år genomförde Mussolinis fascister den så kallade marschen mot Rom? | 0) 1919 / 1) 1925 / 2) 1936 / 3) 1922
+kunb-0212 [Titlar] Vilken titel bar Francisco Franco som Spaniens diktator? | 0) Il Duce / 1) El Libertador / 2) El Caudillo / 3) El Presidente
+kunb-0213 [Envåldshärskare] Vem var Portugals regeringschef och diktator 1932–1968? | 0) António de Oliveira Salazar / 1) Marcelo Caetano / 2) Mário Soares / 3) Óscar Carmona
+kunb-0214 [Täcknamn] Vilket efternamn hade Lenin egentligen? | 0) Dzjugasjvili / 1) Bronstein / 2) Skrjabin / 3) Uljanov
+kunb-0215 [Sovjetunionen] I vilket nuvarande land föddes Josef Stalin? | 0) Georgien / 1) Ukraina / 2) Armenien / 3) Azerbajdzjan
+kunb-0216 [Sovjetunionen] Vem var Sovjetunionens ledare från 1964 till sin död 1982? | 0) Leonid Brezjnev / 1) Nikita Chrusjtjov / 2) Jurij Andropov / 3) Aleksej Kosygin
+kunb-0217 [Kubakrisen] Vem var Sovjetunionens ledare under Kubakrisen 1962? | 0) Leonid Brezjnev / 1) Josef Stalin / 2) Georgij Malenkov / 3) Nikita Chrusjtjov
+kunb-0218 [Fredspris] Vilken sovjetisk ledare fick Nobels fredspris 1990? | 0) Boris Jeltsin / 1) Andrej Sacharov / 2) Eduard Sjevardnadze / 3) Michail Gorbatjov
+kunb-0219 [Jugoslavien] Vilken ledare styrde Jugoslavien från 1945 till sin död 1980? | 0) Josip Broz Tito / 1) Slobodan Milošević / 2) Enver Hoxha / 3) Nicolae Ceaușescu
+kunb-0220 [Statsgrundare] Vem var Tjeckoslovakiens förste president 1918–1935? | 0) Edvard Beneš / 1) Václav Havel / 2) Alexander Dubček / 3) Tomáš Masaryk
+kunb-0221 [Från scen till slott] Vilken dramatiker blev Tjeckoslovakiens president 1989? | 0) Alexander Dubček / 1) Milan Kundera / 2) Lech Wałęsa / 3) Václav Havel
+kunb-0222 [Statsgrundare] Vem var det självständiga Polens första statschef 1918? | 0) Lech Wałęsa / 1) Roman Dmowski / 2) Władysław Sikorski / 3) Józef Piłsudski
+kunb-0223 [Hedersnamn] Vad betyder hedersnamnet Atatürk, som Mustafa Kemal fick 1933? | 0) Turkarnas ledare / 1) Turkarnas fader / 2) Den segrande / 3) Republikens son
+kunb-0224 [Nya stater] Vem utropade den självständiga staten Israel i Tel Aviv den 14 maj 1948? | 0) Chaim Weizmann / 1) David Ben-Gurion / 2) Golda Meir / 3) Menachem Begin
+kunb-0225 [Kvinnor vid makten] Vem var Israels premiärminister 1969–1974? | 0) Yitzhak Rabin / 1) Golda Meir / 2) Levi Eshkol / 3) Menachem Begin
+kunb-0226 [Förste premiärministern] Vem var Kanadas förste premiärminister från 1867? | 0) Wilfrid Laurier / 1) John A. Macdonald / 2) George-Étienne Cartier / 3) Alexander Mackenzie
+kunb-0227 [Förste premiärministern] Vem blev Australiens förste premiärminister? | 0) Robert Menzies / 1) Edmund Barton / 2) Henry Parkes / 3) Alfred Deakin
+kunb-0228 [Född i New York] Vilken irländsk premiärminister och president var född i New York? | 0) Michael Collins / 1) Éamon de Valera / 2) Seán Lemass / 3) Arthur Griffith
+kunb-0229 [Svenska statsministrar] Vem blev Sveriges förste statsminister 1876? | 0) Louis De Geer / 1) Arvid Posse / 2) Gillis Bildt / 3) Erik Gustaf Boström
+kunb-0230 [Svenska statsministrar] Vem blev 1920 Sveriges första socialdemokratiska statsminister? | 0) Per Albin Hansson / 1) Rickard Sandler / 2) Fredrik Thorsson / 3) Hjalmar Branting
+kunb-0231 [Folkhemmet] Vilken svensk statsminister förknippas med begreppet folkhemmet? | 0) Tage Erlander / 1) Hjalmar Branting / 2) Per Albin Hansson / 3) Olof Palme
+kunb-0232 [Svenska statsministrar] Vem var Sveriges statsminister 1946–1969? | 0) Per Albin Hansson / 1) Tage Erlander / 2) Olof Palme / 3) Gunnar Sträng
+kunb-0233 [Frihetstiden] Vilken kanslipresident ledde Sveriges politik under frihetstidens första decennier? | 0) Carl Gustaf Tessin / 1) Axel Oxenstierna / 2) Anders Johan von Höpken / 3) Arvid Horn
+kunb-0234 [Regeringsskifte] Vem blev 1976 Sveriges första borgerliga statsminister sedan 1936? | 0) Gösta Bohman / 1) Thorbjörn Fälldin / 2) Ola Ullsten / 3) Carl Bildt
+kunb-0235 [Svenska statsministrar] Vilket år blev Olof Palme statsminister för första gången? | 0) 1966 / 1) 1973 / 2) 1969 / 3) 1976
+kunb-0236 [Amiralen] Vilken svensk statsminister var sjöofficer och omtalades ofta som amiralen? | 0) Christian Lundeberg / 1) Arvid Lindman / 2) Hjalmar Hammarskjöld / 3) Karl Staaff
+kunb-0237 [Finlands presidenter] Vilken finsk president satt vid makten 1956–1981? | 0) Mauno Koivisto / 1) Juho Kusti Paasikivi / 2) Gustaf Mannerheim / 3) Urho Kekkonen
+kunb-0238 [Finlands presidenter] Vem var republiken Finlands förste president 1919–1925? | 0) Pehr Evind Svinhufvud / 1) Kaarlo Juho Ståhlberg / 2) Gustaf Mannerheim / 3) Lauri Kristian Relander
+kunb-0239 [Unionsupplösningen] Vilken norsk statsminister ledde unionsupplösningen med Sverige 1905? | 0) Johan Sverdrup / 1) Christian Michelsen / 2) Jørgen Løvland / 3) Gunnar Knudsen
+kunb-0240 [Landsfäder] Vilken norsk statsminister blir ihågkommen som landsfadern? | 0) Einar Gerhardsen / 1) Trygve Lie / 2) Johan Nygaardsvold / 3) Odvar Nordli
+kunb-0241 [Första kvinnan] Vem blev 1980 världens första demokratiskt valda kvinnliga statsöverhuvud? | 0) Gro Harlem Brundtland / 1) Corazon Aquino / 2) Golda Meir / 3) Vigdís Finnbogadóttir
+kunb-0242 [Danska statsministrar] Vem blev 1924 Danmarks första socialdemokratiska statsminister? | 0) Thorvald Stauning / 1) Hans Hedtoft / 2) Jens Otto Krag / 3) Viggo Kampmann
+kunb-0243 [Kalla kriget] Vilken rumänsk diktator avrättades på juldagen 1989? | 0) Todor Zjivkov / 1) Nicolae Ceaușescu / 2) Erich Honecker / 3) Enver Hoxha
+kunb-0244 [Östtyskland] Vem var Östtysklands politiske ledare 1971–1989? | 0) Walter Ulbricht / 1) Egon Krenz / 2) Willi Stoph / 3) Erich Honecker
+kunb-0245 [Östtyskland] Vilken östtysk ledare anses vara upphovsman till Berlinmuren? | 0) Erich Honecker / 1) Walter Ulbricht / 2) Egon Krenz / 3) Wilhelm Pieck
+kunb-0246 [Kända tal] Vilken brittisk premiärminister lovade sina landsmän blod, möda, tårar och svett? | 0) Winston Churchill / 1) Neville Chamberlain / 2) Clement Attlee / 3) Anthony Eden
+kunb-0247 [Titlar] Vilken titel, som betyder ledaren, antog Benito Mussolini? | 0) Il Capo / 1) Il Duce / 2) Il Padrone / 3) Il Re
+kunb-0248 [Andra världskriget] Vilket år utnämndes Adolf Hitler till Tysklands rikskansler? | 0) 1929 / 1) 1931 / 2) 1933 / 3) 1936
+kunb-0249 [Mellanöstern] Vilket år störtades Saddam Husseins regim i Irak? | 0) 1991 / 1) 1998 / 2) 2006 / 3) 2003
+kunb-0250 [Revolutioner] Vilken ayatolla återvände till Iran från sin exil i Frankrike den 1 februari 1979? | 0) Ruhollah Khomeini / 1) Ali Shariati / 2) Mohammad Mossadegh / 3) Abolhassan Banisadr
+kunb-0251 [Egyptens presidenter] Vem var Egyptens president från 1981 till 2011? | 0) Hosni Mubarak / 1) Gamal Abdel Nasser / 2) Muhammad Naguib / 3) Mohamed Morsi
+kunb-0252 [Franska presidenter] Vem var Frankrikes president 1981–1995? | 0) Jacques Chirac / 1) François Mitterrand / 2) Valéry Giscard d'Estaing / 3) Georges Pompidou
+kunb-0253 [Kalla kriget] Vilket land utropades till världens första ateistiska stat 1967 under Enver Hoxha? | 0) Bulgarien / 1) Albanien / 2) Jugoslavien / 3) Nordkorea
+kunb-0254 [Sovjetunionen] Vem tog över makten i Sovjetunionen efter Lenins död 1924? | 0) Lev Trotskij / 1) Nikita Chrusjtjov / 2) Josef Stalin / 3) Grigorij Zinovjev
+kunb-0255 [Kennedy] Vem var USA:s förste katolske president? | 0) John F. Kennedy / 1) Richard Nixon / 2) Lyndon B. Johnson / 3) Dwight D. Eisenhower
+kunb-0256 [Sovjetunionens fall] Vem valdes till Rysslands president i juni 1991? | 0) Michail Gorbatjov / 1) Gennadij Zjuganov / 2) Aleksandr Rutskoj / 3) Boris Jeltsin
+kunb-0257 [Mellanöstern] Vem var PLO:s ordförande från 1969 till 2004? | 0) Ahmad Shukeiri / 1) George Habash / 2) Faisal Husseini / 3) Yassir Arafat
+kunb-0258 [Inbördeskriget] Vem var USA:s president under amerikanska inbördeskriget? | 0) George Washington / 1) Abraham Lincoln / 2) James Buchanan / 3) Ulysses S. Grant
+kunb-0259 [Härskartitlar] Vilken titel bar Persiens och senare Irans monarker? | 0) Sultan / 1) Emir / 2) Shah / 3) Khan
+kunb-0260 [Mogulriket] Vilken titel antog Babur 1526 som härskare över det indiska Mogulriket? | 0) Stormogul / 1) Maharaja / 2) Shah / 3) Negus
+kunb-0261 [Härskartitlar] Vilken titel bar inkarikets härskare? | 0) Tlatoani / 1) Cacique / 2) Ajaw / 3) Sapa Inka
+kunb-0262 [Solidaritet] Vilken fackföreningsledare från varvet i Gdańsk blev Polens president 1990? | 0) Lech Wałęsa / 1) Wojciech Jaruzelski / 2) Tadeusz Mazowiecki / 3) Aleksander Kwaśniewski
+kunb-0263 [Stäppens herrar] Vilken härskartitel av turkiskt eller mongoliskt ursprung betyder furste eller härskare? | 0) Shah / 1) Sultan / 2) Emir / 3) Khan

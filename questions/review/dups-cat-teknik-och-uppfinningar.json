@@ -1,0 +1,117 @@
+[
+ {
+  "reword": "vrl-0110",
+  "because_of": "vet-0132",
+  "note": "names Ada Lovelace, the answer of vet-0132"
+ },
+ {
+  "reword": "vrl-0110",
+  "because_of": "tekb-0046",
+  "note": "names Ada Lovelace, the answer of tekb-0046"
+ },
+ {
+  "reword": "tekb-0142",
+  "because_of": "sam-0037",
+  "note": "says 'grundade Wikipedia 2001', giving away the year"
+ },
+ {
+  "reword": "tekb-0130",
+  "because_of": "vet-0054",
+  "note": "names Linux, the answer of vet-0054"
+ },
+ {
+  "reword": "tekb-0053",
+  "because_of": "sam-0124",
+  "note": "says Microsoft turned it into MS-DOS, the answer of sam-0124"
+ },
+ {
+  "reword": "teka-0223",
+  "because_of": "teka-0035",
+  "note": "names Elias Howe, the answer of teka-0035"
+ },
+ {
+  "reword": "teka-0068",
+  "because_of": "teka-0183",
+  "note": "mentions Xerox, the answer of teka-0183"
+ },
+ {
+  "reword": "tekb-0216",
+  "because_of": "tekb-0175",
+  "note": "says GSM introduced the SIM card, the answer of tekb-0175"
+ },
+ {
+  "reword": "teka-0180",
+  "because_of": "var-0051",
+  "note": "mentions dynamite, the answer of var-0051"
+ },
+ {
+  "reword": "teka-0139",
+  "because_of": "var-0126",
+  "note": "names Johan Petter Johansson, the answer of var-0126"
+ },
+ {
+  "reword": "var-0028",
+  "because_of": "teka-0112",
+  "note": "names Gustaf Dalén, the answer of teka-0112"
+ },
+ {
+  "reword": "tekb-0152",
+  "because_of": "var-0076",
+  "note": "names Alexander Graham Bell, the answer of var-0076"
+ },
+ {
+  "reword": "teka-0169",
+  "because_of": "vrl-0113",
+  "note": "names Thomas Edison, the answer of vrl-0113"
+ },
+ {
+  "reword": "vet-0131",
+  "because_of": "vrl-0113",
+  "note": "names Thomas Edison, the answer of vrl-0113"
+ },
+ {
+  "reword": "teka-0116",
+  "because_of": "vet-0133",
+  "note": "'Franklinglas' gives away Benjamin Franklin, the answer of vet-0133"
+ },
+ {
+  "reword": "tekb-0145",
+  "because_of": "tekb-0003",
+  "note": "'Turingmaskin' gives away Alan Turing, the answer of tekb-0003"
+ },
+ {
+  "reword": "tekb-0176",
+  "because_of": "sam-0045",
+  "note": "names Marconi, the answer of sam-0045"
+ },
+ {
+  "reword": "teka-0062",
+  "because_of": "var-0175",
+  "note": "names Gutenberg, the answer of var-0175"
+ },
+ {
+  "reword": "teka-0247",
+  "because_of": "teka-0054",
+  "note": "names Hasselblad, the answer of teka-0054"
+ },
+ {
+  "reword": "teka-0088",
+  "because_of": "teka-0089",
+  "note": "names Teflon, the answer of teka-0089"
+ },
+ {
+  "reword": "teka-0133",
+  "because_of": "teka-0016",
+  "note": "says tryckkokare, the answer of teka-0016"
+ },
+ {
+  "reword": "teka-0009",
+  "because_of": "teka-0197",
+  "note": "says timglas, the answer of teka-0197"
+ },
+ {
+  "reword": "teka-0214",
+  "because_of": "teka-0096",
+  "note": "says hissar, the answer of teka-0096"
+ }
+]

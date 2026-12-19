@@ -1,0 +1,54 @@
+REWORD fila-0198: Vem spelar riddaren som spelar schack med Döden i Det sjunde inseglet från 1957? | options: Bengt Ekerot / Nils Poppe / Gunnar Björnstrand / Max von Sydow | correct: Max von Sydow
+   GIVES AWAY fil-0060: Vilket spel spelar riddaren mot Döden i Ingmar Bergmans Det sjunde inseglet? → Schack
+   note: Asks who plays the knight playing chess with Death; 'schack' gives away fil-0060's answer.
+REWORD filb-0199: Vem spelar skurken Le Chiffre i Bondfilmen Casino Royale från 2006? | options: Javier Bardem / Mads Mikkelsen / Mathieu Amalric / Christoph Waltz | correct: Mads Mikkelsen
+   GIVES AWAY filb-0041: Vilken Bondfilm var Daniel Craigs första som agent 007? → Casino Royale
+   note: Wording 'Bondfilmen Casino Royale' gives away the answer to filb-0041.
+REWORD filb-0207: Vem regisserade Toy Story, den första helt datoranimerade långfilmen, från 1995? | options: Brad Bird / John Lasseter / Pete Docter / Andrew Stanton | correct: John Lasseter
+   GIVES AWAY noj-0043: Vilken var filmhistoriens första helt 3D-animerade långfilm? → Toy Story
+   note: Calls Toy Story the first fully computer-animated feature, giving away noj-0043's answer.
+REWORD filb-0060: Vem vann Oscar för bästa regi 2016 för The Revenant? | options: Tom McCarthy / Alfonso Cuarón / Alejandro González Iñárritu / George Miller | correct: Alejandro González Iñárritu
+   GIVES AWAY filb-0061: För vilken film fick Leonardo DiCaprio Oscar för bästa manliga huvudroll? → The Revenant
+   note: 'for The Revenant' gives away the answer to filb-0061.
+REWORD filb-0099: Vilken artist skrev Streets of Philadelphia, som vann Oscar för bästa sång i filmen Philadelphia? | options: Bob Dylan / Bruce Springsteen / Neil Young / Billy Joel | correct: Bruce Springsteen
+   GIVES AWAY filb-0071: För vilken film fick Tom Hanks sin första Oscar för bästa manliga huvudroll? → Philadelphia
+   note: 'i filmen Philadelphia' gives away the answer to filb-0071.
+REWORD filb-0225: Vem spelar seriemördaren Hannibal Lecter i När lammen tystnar från 1991? | options: Brian Cox / Gary Oldman / Ralph Fiennes / Anthony Hopkins | correct: Anthony Hopkins
+   GIVES AWAY filb-0072: Vilken film blev vid galan 1992 den första skräckfilmen att vinna Oscar för bästa film? → När lammen tystnar
+   note: Names När lammen tystnar, the answer to filb-0072.
+REWORD filb-0014: Vem fick Oscar för bästa manliga huvudroll vid galan 2020 för titelrollen i Joker? | options: Adam Driver / Jared Leto / Leonardo DiCaprio / Joaquin Phoenix | correct: Joaquin Phoenix
+   GIVES AWAY filb-0094: För vilken film från 2019 fick isländska Hildur Guðnadóttir Oscar för bästa filmmusik? → Joker
+   note: 'titelrollen i Joker' gives away the answer to filb-0094.
+REWORD fila-0064: Hur många Oscar fick Det hände en natt med Clark Gable och Claudette Colbert från 1934? | options: Elva / Fem / Sju / Tre | correct: Fem
+   GIVES AWAY fila-0134: Vilken film vann 1935 som första film de fem tyngsta Oscarsstatyetterna? → Det hände en natt
+   note: Names Det hände en natt (answer of fila-0134); fila-0134 in turn mentions 'fem'.
+REWORD fil-0052: Vilket företag köpte rättigheterna till Star Wars av George Lucas 2012? | options: Warner Bros. / Universal Pictures / Sony Pictures / Walt Disney Company | correct: Walt Disney Company
+   GIVES AWAY noj-0078: Vem skapade Star Wars, vars första film hade premiär 1977? → George Lucas
+   note: 'av George Lucas' gives away the answer to noj-0078.
+REWORD fil-0047: Vilken westernfilm från 1960 är en nyinspelning av Akira Kurosawas De sju samurajerna? | options: Den vilda jakten / Rio Bravo / Sheriffen / 7 vågade livet | correct: 7 vågade livet
+   GIVES AWAY noj-0139: Vem regisserade De sju samurajerna från 1954? → Akira Kurosawa
+   note: 'Akira Kurosawas De sju samurajerna' gives away the answer to noj-0139.
+REWORD noj-0064: Vad heter ledaren för ligan i den danska filmserien Olsen-banden? | options: Egon Olsen / Benny Frandsen / Kjeld Jensen / Børge Jensen | correct: Egon Olsen
+   GIVES AWAY noj-0029: Vilken dansk filmserie låg bakom idén till Jönssonligan? → Olsen-banden
+   note: 'danska filmserien Olsen-banden' gives away the answer to noj-0029.
+REWORD fila-0111: Vem spelar Mrs. Robinson, som förför Benjamin Braddock i Mandomsprovet från 1967? | options: Faye Dunaway / Katharine Ross / Shirley MacLaine / Anne Bancroft | correct: Anne Bancroft
+   GIVES AWAY fila-0110: Vilken film från 1967 blev Dustin Hoffmans stora genombrott, med Simon & Garfunkel på soundtracket? → Mandomsprovet
+   note: Names Mandomsprovet, the answer to fila-0110.
+REWORD noj-0132: Vilken blev 1952 den första svenska filmen att vinna Guldbjörnen i Berlin? | options: Smultronstället / Sommaren med Monika / Hon dansade en sommar / Det sjunde inseglet | correct: Hon dansade en sommar
+   GIVES AWAY noj-0082: I vilken stad delas filmpriset Guldbjörnen ut? → Berlin
+   note: 'Guldbjörnen i Berlin' gives away the answer (Berlin) to noj-0082.
+REWORD filb-0116: Vem regisserade Poor Things, som vann Guldlejonet vid filmfestivalen i Venedig 2023? | options: Pablo Larraín / Luca Guadagnino / Yorgos Lanthimos / Paolo Sorrentino | correct: Yorgos Lanthimos
+   GIVES AWAY noj-0081: Vid vilken filmfestival delas Guldlejonet ut? → Venedig
+   note: 'Guldlejonet ... i Venedig' gives away the answer to noj-0081.
+REWORD fil-0011: Vilket år instiftades Guldpalmen vid filmfestivalen i Cannes? | options: 1939 / 1946 / 1968 / 1955 | correct: 1955
+   GIVES AWAY noj-0016: Vid vilken filmfestival delas Guldpalmen ut? → Cannes
+   note: 'Guldpalmen vid filmfestivalen i Cannes' gives away the answer to noj-0016.
+REWORD fila-0031: Vem fick den första Oscarn för bästa kvinnliga huvudroll, vid galan 1929? | options: Gloria Swanson / Janet Gaynor / Greta Garbo / Mary Pickford | correct: Janet Gaynor
+   GIVES AWAY fil-0009: Vilket år delades Oscarspriserna ut för första gången? → 1929
+   note: 'vid galan 1929' gives away the answer (1929) to fil-0009.
+REWORD filb-0201: Vilken film från 1998 var den första som följde Dogma 95-manifestet? | options: Mifunes sista sång / Breaking the Waves / Festen / Idioterna | correct: Festen
+   GIVES AWAY fil-0085: Vilken filmrörelse var Lars von Trier med och grundade? → Dogma 95
+   note: 'följde Dogma 95-manifestet' gives away the answer to fil-0085.
+REWORD filb-0078: Vad bär den lilla flickan som Oskar Schindler lägger märke till i Schindler's List? | options: En grön mössa / En blå klänning / En gul halsduk / En röd jacka | correct: En röd jacka
+   GIVES AWAY fil-0054: För vilken film fick Steven Spielberg sin första Oscar för bästa regi? → Schindler's List
+   note: Names Schindler's List, the answer to fil-0054.

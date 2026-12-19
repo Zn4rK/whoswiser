@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { PoolOverviewSchema, PoolResultSchema, type AnswerResult, type PoolNext, type PoolOverview, type QuestionView } from "@klokduell/shared";
+import { findCategory, PoolOverviewSchema, PoolResultSchema, type AnswerResult, type PoolNext, type PoolOverview, type QuestionView } from "@klokduell/shared";
 import { bankSv } from "@klokduell/shared/bank";
 import { Player } from "./client";
 
@@ -105,5 +105,36 @@ describe("pool mode over HTTP", () => {
     expect((await eva.call<{ players: number }>("GET", `/pool/sets/${setId}/result`)).players).toBe(result.players + 1);
 
     expect((await eva.raw("POST", "/pool/next", { category: "Finns inte" })).status).toBe(400);
+  });
+
+  it("names every category's sets after its id in the taxonomy and gives each its own SetDO", async () => {
+    const gun = await Player.signUp("Gun");
+    const overview = PoolOverviewSchema.parse(await gun.call("GET", "/pool"));
+    expect(overview.categories.map((c) => c.category)).toEqual(bankSv.categories);
+    const setIds = new Set<string>();
+    for (const { category, setsTotal } of overview.categories) {
+      const known = findCategory(category);
+      expect(known, category).toBeDefined();
+      if (setsTotal === 0) continue;
+      // The Swedish name and the id ask for the same set.
+      const byName = await gun.call<PoolNext>("POST", "/pool/next", { category });
+      const byId = await gun.call<PoolNext>("POST", "/pool/next", { category: known!.id });
+      expect(byName.ticket!.setId).toMatch(new RegExp(`^${known!.id}-\\d{3}$`));
+      expect(byId).toEqual(byName);
+      setIds.add(byName.ticket!.setId);
+    }
+    expect(setIds.size).toBe(overview.categories.filter((c) => c.setsTotal > 0).length);
+
+    // One set from a category with a long, accented name, start to finish.
+    const category = overview.categories.filter((c) => c.setsTotal > 0 && /[åäö]/.test(c.category)).at(-1)?.category ?? overview.categories[0]!.category;
+    const { ticket } = await gun.call<PoolNext>("POST", "/pool/next", { category });
+    const first = await gun.call<QuestionView>("POST", `/pool/sets/${ticket!.setId}/reveal`);
+    expect(first.category).toBe(category);
+    await gun.call("POST", `/pool/sets/${ticket!.setId}/answer`, { round: 0, index: 0, choice: 0 });
+    await playSet(gun, ticket!.setId, () => 0);
+    expect(PoolResultSchema.parse(await gun.call("GET", `/pool/sets/${ticket!.setId}/result`))).toMatchObject({ setId: ticket!.setId, category, simulated: false });
+    // An older name still reaches the category that replaced it.
+    const legacy = await gun.raw("POST", "/pool/next", { category: "Djur och natur" });
+    if (bankSv.categories.includes("Djur")) expect(((await legacy.json()) as PoolNext).category).toBe("Djur");
   });
 });

@@ -1,0 +1,253 @@
+matb-0001 [Kryddhyllan] Vilket land är världens största exportör av kardemumma? | 0) Indonesien / 1) Sri Lanka / 2) Guatemala / 3) Indien
+matb-0002 [Kryddornas kung] I vilket land växer svartpeppar naturligt? | 0) Brasilien / 1) Indien / 2) Madagaskar / 3) Indonesien
+matb-0003 [Kryddhyllan] Från vilket land kommer ceylonkanel, även kallad äkta kanel? | 0) Sri Lanka / 1) Kina / 2) Indonesien / 3) Indien
+matb-0004 [Kryddkemi] Vilket ämne, som i stora mängder kan skada levern, finns det mest av i kassiakanel? | 0) Koffein / 1) Kapsaicin / 2) Solanin / 3) Kumarin
+matb-0005 [Vaniljens väg] På vilken ö kom en tolvårig pojke 1841 på hur man handpollinerar vanilj? | 0) Jamaica / 1) Mauritius / 2) Madagaskar / 3) Réunion
+matb-0006 [Vaniljens väg] Vilket land var världens största vaniljproducent fram till mitten av 1800-talet? | 0) Madagaskar / 1) Indonesien / 2) Mexiko / 3) Brasilien
+matb-0007 [Kryddblandningar] Vad betyder namnet på den nordafrikanska kryddblandningen ras el hanout? | 0) Butikens topp / 1) Öknens guld / 2) Sju kryddor / 3) Sultanens salt
+matb-0008 [Het på gröten] Vad mäter man med Scovilleskalan? | 0) Fetthalt i ost / 1) Hetta i chilipeppar / 2) Sötma i frukt / 3) Syra i vin
+matb-0009 [Örtagården] Vad betyder rosmarinens latinska släktnamn rosmarinus? | 0) Marias ros / 1) Sjömannens ört / 2) Bergets doft / 3) Havets dagg
+matb-0010 [Kryddhyllan] Vilken av dessa pepparsorter är inte alls släkt med svartpeppar? | 0) Vitpeppar / 1) Rosépeppar / 2) Tellicherrypeppar / 3) Grönpeppar
+matb-0011 [Kryddhyllan] På vilken ö har kryddpepparn sitt ursprung och sin största produktion? | 0) Jamaica / 1) Sri Lanka / 2) Grenada / 3) Zanzibar
+matb-0012 [Svenska kryddnamn] Vilken illaluktande krydda kallades förr dyvelsträck på svenska? | 0) Bockhornsklöver / 1) Galangal / 2) Asafoetida / 3) Spiskummin
+matb-0013 [Kryddblandningar] Vilken syrlig, röd krydda blandas med sesamfrön i kryddblandningen za'atar? | 0) Sumak / 1) Gurkmeja / 2) Saffran / 3) Kardemumma
+matb-0014 [Kryddblandningar] Vad betyder ordet garam i den indiska kryddblandningen garam masala? | 0) Gul / 1) Blandad / 2) Het / 3) Söt
+matb-0015 [Smaksättare] Vilken fransk stad har gett namn åt en skarp senap gjord på svartsenap? | 0) Reims / 1) Dijon / 2) Bordeaux / 3) Lyon
+matb-0016 [Örtagården] Vilken krydda hör till samma växtsläkte, Origanum, som oregano? | 0) Salvia / 1) Basilika / 2) Timjan / 3) Mejram
+matb-0017 [Kryddor på engelska] Vad heter spiskummin på engelska? | 0) Coriander / 1) Cardamom / 2) Cumin / 3) Caraway
+matb-0018 [Japansk krydda] Var växer wasabi naturligt? | 0) På vulkansluttningar / 1) I bambuskog / 2) På sanddyner / 3) I strömmande vattendrag
+matb-0019 [Citrusfamiljen] I vilket land verkade ordensbrodern som clementinen har fått sitt namn efter? | 0) Algeriet / 1) Tunisien / 2) Spanien / 3) Marocko
+matb-0020 [Fruktens ursprung] I vilket land har persikan troligen sina rötter, trots sitt namn? | 0) Turkiet / 1) Kina / 2) Iran / 3) Indien
+matb-0021 [Fruktens ursprung] Vilket land syftar aprikosens vetenskapliga namn Prunus armeniaca på? | 0) Algeriet / 1) Argentina / 2) Armenien / 3) Albanien
+matb-0022 [I trädgårdslandet] Vilket ämne gör att man inte äter rabarberns blad? | 0) Kapsaicin / 1) Solanin / 2) Blåsyra / 3) Oxalsyra
+matb-0023 [Ordens ursprung] Vilken frukts portugisiska namn har sannolikt gett oss ordet marmelad? | 0) Kvitten / 1) Apelsin / 2) Plommon / 3) Aprikos
+matb-0024 [Nötter och kärnor] Från vilket land kommer cashewträdet ursprungligen? | 0) Elfenbenskusten / 1) Brasilien / 2) Indien / 3) Vietnam
+matb-0025 [Lurad i butiken] Vilket ämne används oftast för att färga gröna oliver svarta? | 0) Sockerkulör / 1) Järnglukonat / 2) Bläckfiskbläck / 3) Aktivt kol
+matb-0026 [Äppelsorter] I vilket land hittade odlaren Maria Ann Smith äppelsorten Granny Smith? | 0) Kanada / 1) England / 2) Nya Zeeland / 3) Australien
+matb-0027 [Ordens ursprung] Från vilket språk kommer ordet avokado ytterst? | 0) Nahuatl / 1) Maya / 2) Guaraní / 3) Quechua
+matb-0028 [Citrusfamiljen] På vilken ö odlas främst blodapelsiner? | 0) Kreta / 1) Cypern / 2) Sicilien / 3) Mallorca
+matb-0029 [Fruktens ursprung] I vilket land odlades litchi redan 2 000 år före Kristus? | 0) Thailand / 1) Kina / 2) Indien / 3) Brasilien
+matb-0030 [Matkemi] Vilket enzym från papaya används bland annat för att möra kött? | 0) Laktas / 1) Amylas / 2) Papain / 3) Pepsin
+matb-0031 [Ordens ursprung] Vilken stad syftar ordet sviskon ursprungligen på? | 0) Sevilla / 1) Bagdad / 2) Smyrna / 3) Damaskus
+matb-0032 [Grönsaksdisken] Vilken växt är broccoli en odlad variant av? | 0) Kål / 1) Spenat / 2) Sparris / 3) Selleri
+matb-0033 [Grönsaksdisken] I vilket land odlades brysselkål ursprungligen? | 0) Frankrike / 1) Nederländerna / 2) Belgien / 3) Tyskland
+matb-0034 [Grönsaksdisken] Vilken del av kronärtskockan är det man äter? | 0) Stjälken / 1) Roten / 2) Fröna / 3) Blomknoppen
+matb-0035 [Grönsaksdisken] Vilken växt hör jordärtskockan till samma släkte som? | 0) Solros / 1) Maskros / 2) Kronärtskocka / 3) Potatis
+matb-0036 [Rotfrukter] Vilken amerikansk gröda odlades på Påskön, Nya Zeeland och Hawaii långt innan européerna kom dit? | 0) Potatis / 1) Sötpotatis / 2) Maniok / 3) Majs
+matb-0037 [På engelska] Vad kallas kålrot oftast i Storbritannien? | 0) Swede / 1) Parsnip / 2) Celeriac / 3) Turnip
+matb-0038 [Potatislandet] Vilket giftigt ämne bildas när potatis utsätts för ljus och blir grön? | 0) Blåsyra / 1) Oxalsyra / 2) Solanin / 3) Kumarin
+matb-0039 [Potatislandet] Vem var den förste svensk som odlade potatis för dess nytta? | 0) Christopher Polhem / 1) Jonas Alströmer / 2) Anders Celsius / 3) Carl von Linné
+matb-0040 [Rotfrukter] Vilken färg hade morötterna i Europa på 900-talet? | 0) Vit / 1) Svart / 2) Orange / 3) Lila
+matb-0041 [Myter i köket] Vad ska enligt en spridd faktoid ha fått spenat att verka tio gånger mer järnrik än den är? | 0) En förfalskad doktorsavhandling / 1) Ett felplacerat decimalkomma / 2) En tecknad serie / 3) En reklamkampanj
+matb-0042 [Grönsaksdisken] Ungefär hur stor del av en vanlig gurka är vatten? | 0) Cirka 75 procent / 1) Cirka 85 procent / 2) Cirka 60 procent / 3) Cirka 96 procent
+matb-0043 [Kryddkemi] Vilket ämne ger den kraftiga doften när man pressar vitlök? | 0) Allicin / 1) Mentol / 2) Kapsaicin / 3) Solanin
+matb-0044 [I grönsakslandet] Vilken färg har en paprika alltid innan den mognar? | 0) Gul / 1) Lila / 2) Grön / 3) Vit
+matb-0045 [Ostbrickan] I vilket land ligger staden som gett namn åt osten gouda? | 0) Belgien / 1) Schweiz / 2) Danmark / 3) Nederländerna
+matb-0046 [Ostdisken] Vad är edamerost traditionellt förpackad i? | 0) Röd paraffin / 1) Aska / 2) Bivax / 3) Vinblad
+matb-0047 [Från mejeriet] I vilket land ligger regionen som har gett namn åt osten gruyère? | 0) Italien / 1) Schweiz / 2) Frankrike / 3) Österrike
+matb-0048 [Ostdisken] Var får den engelska blåmögelosten Stilton inte tillverkas, trots namnet? | 0) I Leicestershire / 1) I Derbyshire / 2) I orten Stilton / 3) I Nottinghamshire
+matb-0049 [I osthyllan] Utanför vilken storstad ligger byn som gett namn åt osten gorgonzola? | 0) Bologna / 1) Milano / 2) Turin / 3) Verona
+matb-0050 [Från mejeriet] Vilket djurs mjölk görs den italienska osten pecorino av? | 0) Får / 1) Buffel / 2) Get / 3) Ko
+matb-0051 [På italienska] Vad betyder namnet ricotta? | 0) Mjuk / 1) Färsk / 2) Omkokt / 3) Vit
+matb-0052 [Ostbrickan] I vilken schweizisk kanton ligger dalen Emmental, som gett namn åt emmentalerosten? | 0) Fribourg / 1) Zürich / 2) Luzern / 3) Bern
+matb-0053 [I osthyllan] Vilket djurs mjölk görs äkta mozzarella di bufala av? | 0) Get / 1) Vattenbuffel / 2) Bison / 3) Jak
+matb-0054 [Ostdisken] Vilken italiensk region är den krämfyllda osten burrata typisk för? | 0) Apulien / 1) Piemonte / 2) Sicilien / 3) Toscana
+matb-0055 [Ostbrickan] Vad tillsätts den varma mjölken när man ystar indisk paneer? | 0) Salt / 1) Löpe / 2) Jäst / 3) Citronsaft
+matb-0056 [Nordiska ostar] I vilket land ligger gården som osten havarti är uppkallad efter? | 0) Norge / 1) Nederländerna / 2) Danmark / 3) Schweiz
+matb-0057 [Svenska ostar] Vad betyder det spanska ord som varumärket Keso bygger på? | 0) Grädde / 1) Ost / 2) Gryn / 3) Mjölk
+matb-0058 [Svenska ostar] Vilken schweizisk ost är den svenska grevéosten inspirerad av? | 0) Gruyère / 1) Appenzeller / 2) Emmentaler / 3) Raclette
+matb-0059 [Bageriet] Vilket sädesslag bakas det tyska brödet pumpernickel av? | 0) Råg / 1) Dinkel / 2) Havre / 3) Korn
+matb-0060 [Bageriet] Från vilken italiensk region kommer brödet focaccia ursprungligen? | 0) Kampanien / 1) Sicilien / 2) Toscana / 3) Ligurien
+matb-0061 [Bakkemi] Vad ger surdegsbröd dess syrliga smak? | 0) Askorbin- och vinsyra / 1) Citron- och äppelsyra / 2) Kol- och fosforsyra / 3) Mjölk- och ättiksyra
+matb-0062 [Bageriet] Varför hade knäckebröd förr ett hål i mitten? | 0) För att hängas på torkstänger / 1) För att gräddas jämnare / 2) För att spara deg / 3) För att kunna rullas
+matb-0063 [Bakkemi] Vad framställdes jäsmedlet hjorthornssalt förr av? | 0) Havssalt och aska / 1) Horn och klövar / 2) Bränd kalk / 3) Fiskben
+matb-0064 [Bakkemi] Vem uppfann bakpulvret? | 0) Justus von Liebig / 1) Henri Nestlé / 2) Alfred Bird / 3) Louis Pasteur
+matb-0065 [Bakkemi] Vilken gas bildas när bakpulver kommer i kontakt med vatten och får degen att jäsa? | 0) Koldioxid / 1) Vätgas / 2) Syrgas / 3) Kvävgas
+matb-0066 [Bakkemi] Vilket ämne i äggen gör att briochedeg kan binda stora mängder smör? | 0) Pektin / 1) Lecitin / 2) Gluten / 3) Kasein
+matb-0067 [Bageriet] Vad sägs knuten i mitten av en pretzel symbolisera? | 0) Ett ankare / 1) Ett hjärta / 2) Två händer knäppta till bön / 3) En orm
+matb-0068 [Konditoriet] Vad betyder det franska namnet på bakelsen mille-feuille? | 0) Hundra smaker / 1) Kejsarens kaka / 2) Tunna vingar / 3) Tusen blad
+matb-0069 [Konditoriet] Vilken nöt mals och ingår i franska macarons? | 0) Pistagenöt / 1) Mandel / 2) Kokos / 3) Hasselnöt
+matb-0070 [Konditoriet] Vilket brännvin stänks traditionellt på bottnarna i en schwarzwaldtårta? | 0) Amaretto / 1) Konjak / 2) Körsbärsbrännvin / 3) Rom
+matb-0071 [Kakburken] I vilken nederländsk stad tros sirapsvåfflan stroopwafel ha kommit till? | 0) Delft / 1) Edam / 2) Haarlem / 3) Gouda
+matb-0072 [Chokladfabriken] I vilket land började mjölkchoklad tillverkas år 1875? | 0) Schweiz / 1) Nederländerna / 2) England / 3) Belgien
+matb-0073 [Godisskålen] Vilka två ingredienser består marsipan av? | 0) Socker och mandel / 1) Äggvita och kokos / 2) Socker och jordnöt / 3) Honung och hasselnöt
+matb-0074 [Godisskålen] Från vilken nordtysk hansestad spreds fin marsipankonfekt internationellt under 1800-talet? | 0) Nürnberg / 1) Lübeck / 2) Aachen / 3) Dresden
+matb-0075 [Godisskålen] Vilken fransk stad har gett ett äldre namn åt vit nougat? | 0) Lyon / 1) Dijon / 2) Montélimar / 3) Nice
+matb-0076 [Godisskålen] Vilken sorts halva är den mest spridda i världen? | 0) Vetemjölshalva / 1) Morotshalva / 2) Mannagrynshalva / 3) Sesamhalva
+matb-0077 [Godisskålen] Efter vilken växt har marshmallows fått sitt namn? | 0) Vanilj / 1) Pors / 2) Läkemalva / 3) Kaveldun
+matb-0078 [Matkemi] Vilket gelémedel utvinns ur rödalger? | 0) Agar / 1) Xantan / 2) Pektin / 3) Gelatin
+matb-0079 [Matkemi] Vilket protein utvinns gelatin ur? | 0) Kasein / 1) Gluten / 2) Keratin / 3) Kollagen
+matb-0080 [Bakverk] Vilka två ingredienser består en maräng huvudsakligen av? | 0) Mjöl och smör / 1) Äggvita och socker / 2) Grädde och socker / 3) Äggula och socker
+matb-0081 [Glassbaren] Vad innehåller sorbet aldrig, till skillnad från vanlig glass? | 0) Vatten / 1) Socker / 2) Frukt / 3) Mjölk eller grädde
+matb-0082 [Kaffekoppen] Vilket land var världens största kaffeproducent år 2020? | 0) Etiopien / 1) Brasilien / 2) Colombia / 3) Vietnam
+matb-0083 [På italienska] Vad betyder latte macchiato på italienska? | 0) Fläckig mjölk / 1) Stark mjölk / 2) Varm mjölk / 3) Skummad mjölk
+matb-0084 [Kaffekoppen] Vilka började dricka caffè americano under andra världskriget? | 0) Italienska partisaner / 1) Brittiska piloter / 2) Amerikanska soldater / 3) Franska sjömän
+matb-0085 [Kaffekoppen] Var skapades drinken Irish coffee på 1940-talet, för att värma frusna flygpassagerare? | 0) Cork / 1) Foynes / 2) Belfast / 3) Dublin
+matb-0086 [Kaffekoppen] Hur görs en espresso? | 0) Hett vatten pressas genom kaffet under högt tryck / 1) Kallt vatten droppar genom kaffet i timmar / 2) Kaffet bryggs i ett pappersfilter / 3) Kaffet kokas upp i en kastrull
+matb-0087 [Tekoppen] Vilket material var de första tepåsarna gjorda av, när de delades ut som varuprover 1908? | 0) Linne / 1) Bomull / 2) Papper / 3) Siden
+matb-0088 [Tekoppen] Vilken tesort ligger mellan grönt och svart te i oxidationsgrad? | 0) Lapsang souchong / 1) Matcha / 2) Oolong / 3) Rooibos
+matb-0089 [Tekoppen] Vad kallas koffein ibland när det förekommer i te? | 0) Teanin / 1) Tannin / 2) Tein / 3) Teobromin
+matb-0090 [Tekoppen] Vem anses ha skapat den brittiska traditionen med eftermiddagste omkring år 1840? | 0) Anna Russell / 1) Katarina av Braganza / 2) Drottning Victoria / 3) Jane Austen
+matb-0091 [Tekoppen] Vilken dryck görs genom att jäsa sötat te med bakterier och jäst? | 0) Kefir / 1) Ayran / 2) Kvass / 3) Kombucha
+matb-0092 [Tedags] Vad blandas med grönt te i det japanska teet genmaicha? | 0) Citronskal / 1) Rostat ris / 2) Torkad jasmin / 3) Ingefära
+matb-0093 [Tedags] Vad betyder masala chai? | 0) Morgonte / 1) Sött te / 2) Kryddat te / 3) Mjölkte
+matb-0094 [Läskbacken] Vilken åkomma har gett namn åt läskedrycken Pepsi? | 0) Gastrit / 1) Dyspepsi / 2) Kolik / 3) Migrän
+matb-0095 [Läskbacken] Vilket ämne innehöll läskedrycken 7 Up när den lanserades 1929? | 0) Litiumcitrat / 1) Kokain / 2) Guarana / 3) Kinin
+matb-0096 [Världens drycker] Vad görs den östeuropeiska drycken kvass traditionellt av? | 0) Potatis / 1) Honung / 2) Björksav / 3) Rågbröd
+matb-0097 [Världens drycker] Vad pressar man för att göra den valencianska drycken horchata de chufa? | 0) Kikärter / 1) Sötmandel / 2) Jordmandlar / 3) Pinjenötter
+matb-0098 [Världens drycker] Vad blandas den turkiska drycken ayran av? | 0) Te, socker och mynta / 1) Yoghurt, vatten och salt / 2) Mjölk, honung och kanel / 3) Granatäpple och vatten
+matb-0099 [Bubbel och vatten] Vilken brustablett har sitt namn från samma tyska ort som seltersvatten? | 0) Berocca / 1) Treo / 2) Resorb / 3) Alka-Seltzer
+matb-0100 [I vinkällaren] Vilka två orter är huvudorter för produktionen av champagne? | 0) Reims och Épernay / 1) Bordeaux och Cognac / 2) Nantes och Angers / 3) Lyon och Dijon
+matb-0101 [I vinkällaren] Vilken spansk stad har gett namn åt starkvinet sherry? | 0) Sevilla / 1) Jerez / 2) Málaga / 3) Valencia
+matb-0102 [Barhyllan] Vilken ört har gett spritdrycken absint dess namn? | 0) Kummin / 1) Enbär / 2) Rosmarin / 3) Malört
+matb-0103 [Barhyllan] Vad smaksätts den italienska likören limoncello med? | 0) Citronskal / 1) Kaffe / 2) Apelsinskal / 3) Mandel
+matb-0104 [Barhyllan] Vilken smak har den grekiska spritdrycken ouzo? | 0) Citron / 1) Kanel / 2) Anis / 3) Mynta
+matb-0105 [Barhyllan] Vad är det italienska brännvinet grappa gjort av? | 0) Jäst honung / 1) Sockerrör / 2) Fermenterade fikon / 3) Druvrester från vinframställning
+matb-0106 [Matkemi] Vad kallas det när socker hettas upp till över 165 °C och bryts ned till brunt? | 0) Maillardreaktion / 1) Karamellisering / 2) Kristallisering / 3) Pastörisering
+matb-0107 [Matens historia] Vilken kejsare utlyste en belöning som ledde till att margarinet uppfanns 1869? | 0) Frans Josef / 1) Napoleon I / 2) Napoleon III / 3) Vilhelm I
+matb-0108 [Från mejeriet] Vad händer med mjölken när den homogeniseras? | 0) Fettkulorna slås sönder till mindre / 1) En del av vattnet dunstar / 2) Laktosen bryts ned / 3) Bakterierna dödas genom upphettning
+matb-0109 [E-nummer] Vilket vitamin används som livsmedelstillsatsen E 300? | 0) A-vitamin / 1) D-vitamin / 2) C-vitamin / 3) B12-vitamin
+matb-0110 [Havets delikatesser] I vilket land anses den giftiga blåsfisken fugu vara en delikatess? | 0) Japan / 1) Kina / 2) Thailand / 3) Filippinerna
+matb-0111 [I köttdisken] Vad kallas de japanska nötkreatursraserna som är kända för sitt kraftigt marmorerade kött? | 0) Angus / 1) Wagyu / 2) Charolais / 3) Hereford
+matb-0112 [I köttdisken] Vad äter grisarna som ger den finaste spanska skinkan, jamón ibérico de bellota? | 0) Kastanjer / 1) Fikon / 2) Oliver / 3) Ekollon
+matb-0113 [På italienska] Vad betyder det italienska ordet prosciutto? | 0) Bacon / 1) Korv / 2) Skinka / 3) Kotlett
+matb-0114 [Charkdisken] Vilken italiensk stad förknippas med korven mortadella? | 0) Verona / 1) Parma / 2) Milano / 3) Bologna
+matb-0115 [Charkdisken] Vilken krydda ger spansk chorizo dess röda färg? | 0) Rökt paprika / 1) Saffran / 2) Kanel / 3) Gurkmeja
+matb-0116 [Svensk husmanskost] Vilken fisk görs den svenska fiskkonserven ansjovis oftast av? | 0) Strömming / 1) Skarpsill / 2) Sardin / 3) Sardell
+matb-0117 [Nordiska råvaror] Till vilket land går en stor del av Norges torrfisk på export? | 0) Grekland / 1) Italien / 2) Frankrike / 3) Turkiet
+matb-0118 [Svensk husmanskost] Hur konserveras surströmming? | 0) Genom torkning / 1) Genom rökning / 2) Genom jäsning / 3) I ättikslag
+matb-0119 [Färgkemi] Vilket färgämne ger både laxkött och flamingor deras rosa färg? | 0) Astaxantin / 1) Betakaroten / 2) Lykopen / 3) Antocyanin
+matb-0120 [Svensk husmanskost] Vilka kryddor ger svensk matjessill dess typiska smak? | 0) Senap och dragon / 1) Dill och kummin / 2) Ingefära och nejlika / 3) Sandelträ och kanel
+matb-0121 [Sött och klibbigt] Vilket land producerar större delen av världens lönnsirap? | 0) Kanada / 1) Norge / 2) Japan / 3) USA
+matb-0122 [Japanska köket] Vad är nori, som används till bland annat sushi? | 0) Sojablad / 1) Rispapper / 2) Torkad fisk / 3) Ätbara alger
+matb-0123 [Lyxråvaror] Vad är tryffel för slags organism? | 0) En rotknöl / 1) En svamp / 2) En alg / 3) En lav
+matb-0124 [Lyxråvaror] Från vilken stad i Piemonte kommer det mesta av Italiens vita tryffel? | 0) Biella / 1) Cuneo / 2) Alba / 3) Asti
+matb-0125 [Smaksättare] Vilka är, förutom salt och vatten, grundingredienserna i sojasås? | 0) Sojabönor och ris / 1) Sojabönor och vete / 2) Sojabönor och majs / 3) Sojabönor och sesam
+matb-0126 [Smaksättare] Vilken syra ger vinäger dess sura smak? | 0) Saltsyra / 1) Mjölksyra / 2) Ättiksyra / 3) Citronsyra
+matb-0127 [Från mejeriet] Vad kallas vätskan som blir över när man kärnar smör? | 0) Kärnmjölk / 1) Filmjölk / 2) Skummjölk / 3) Vassla
+matb-0128 [Näringslära] Vilken sockerart kallas även mjölksocker? | 0) Sackaros / 1) Maltos / 2) Fruktos / 3) Laktos
+matb-0129 [Pastafabriken] Vem har kineserna hävdat tog med sig pastan från Kina till Italien? | 0) Ibn Battuta / 1) Vasco da Gama / 2) Marco Polo / 3) Christofer Columbus
+matb-0130 [Skafferiet] Vad görs tahini av? | 0) Sesamfrön / 1) Jordnötter / 2) Solrosfrön / 3) Kikärter
+matb-0131 [Skafferiet] Vad kokas den italienska gröten polenta på? | 0) Bovetemjöl / 1) Rismjöl / 2) Kikärtsmjöl / 3) Majsmjöl
+matb-0132 [Sädesslagen] Vad består bulgur av? | 0) Hirs / 1) Vetekärnor / 2) Riskorn / 3) Majskorn
+matb-0133 [Sädesslagen] Vad betyder namnet basmati på hindi? | 0) Väldoftande / 1) Vitt guld / 2) Bergsris / 3) Långkornig
+matb-0134 [Sädesslagen] Vilken växt är bovete nära släkt med, trots namnet? | 0) Ärtor / 1) Havre / 2) Vete / 3) Rabarber
+matb-0135 [Näringslära] Vilket ämne kan personer med celiaki inte tåla? | 0) Laktos / 1) Kasein / 2) Gluten / 3) Kollagen
+matb-0136 [Chokladfabriken] Vilket ämne i choklad är giftigt för hundar? | 0) Solanin / 1) Teobromin / 2) Tannin / 3) Kapsaicin
+matb-0137 [Från bikupan] Vad gör honungsbin honung av? | 0) Nektar / 1) Pollen / 2) Bladsav / 3) Kåda
+matb-0138 [Från mejeriet] Vad tillsätts mjölken för att göra kefir? | 0) Bikarbonat / 1) Citronsaft / 2) Löpe / 3) Kefirkorn
+matb-0139 [Mejerihyllan] Var har yoghurten sitt ursprung? | 0) I Nordindien / 1) I Turkiet och sydöstra Europa / 2) I Mongoliet / 3) I Skandinavien
+matb-0140 [Svenska bakverk] Vad kallas ibland en prinsesstårta med gult marsipanöverdrag? | 0) Silviatårta / 1) Bernadottetårta / 2) Carl Gustaf-tårta / 3) Victoriatårta
+matb-0141 [Svenska bakverk] Vad fylls en svensk semla med, förutom grädde? | 0) Sylt / 1) Vaniljkräm / 2) Mandelmassa / 3) Kanelsmör
+matb-0142 [Sötsaker] Ur vad framställs äkta lakrits? | 0) Trädkåda / 1) Torkade bär / 2) Bladen av en växt / 3) Roten av en växt
+matb-0143 [Världens bakverk] Vad brukar spanska churros ätas tillsammans med? | 0) En kopp varm choklad / 1) Ett glas sangria / 2) En skål tomatsoppa / 3) En kopp grönt te
+matb-0144 [Smörgåsbordet] Vilken nöt ingår i pålägget Nutella? | 0) Mandel / 1) Hasselnöt / 2) Jordnöt / 3) Valnöt
+matb-0145 [Nordiska bakverk] Vad fylls en karelsk pirog traditionellt med? | 0) Surkål / 1) Rökt lax / 2) Lingonsylt / 3) Risgrynsgröt
+matb-0146 [Nordiska bakverk] I vilket land är det tunna, mjuka brödet lefse särskilt vanligt? | 0) Danmark / 1) Island / 2) Norge / 3) Estland
+matb-0147 [Nordiska bakverk] Vad innehåller danska æbleskiver, trots namnet, inte? | 0) Mjölk / 1) Äpple / 2) Mjöl / 3) Ägg
+matb-0148 [Svenska bakverk] Vilken krydda innehåller den svenska kanelbullen ofta, förutom kanel? | 0) Kardemumma / 1) Muskot / 2) Ingefära / 3) Kryddnejlika
+matb-0149 [Nordiska råvaror] Vad kallas fisk som konserverats genom fermentering i Norge? | 0) Stockfisk / 1) Klippfisk / 2) Lutfisk / 3) Rakfisk
+matb-0150 [Fruktdisken] Vilken frukt är nektarinen en varietet av? | 0) Plommon / 1) Persika / 2) Aprikos / 3) Äpple
+matb-0151 [Fruktdisken] Vad har kiwifrukten fått sitt moderna namn efter? | 0) Ett handelsfartyg / 1) En kinesisk provins / 2) Nya Zeelands fågel kivi / 3) En maorisk gud
+matb-0152 [Fruktens ursprung] Från vilken öken kommer vattenmelonen ursprungligen? | 0) Kalahari / 1) Atacama / 2) Gobi / 3) Sahara
+matb-0153 [Citrusfamiljen] Vilken bitter citrusfrukt används färsk i marmelad och till att smaksätta likörer? | 0) Clementin / 1) Pomelo / 2) Lime / 3) Pomerans
+matb-0154 [Citrusfamiljen] Hur brukar man äta den lilla citrusfrukten kumquat? | 0) Hel och oskalad / 1) Skalad som en apelsin / 2) Bara som marmelad / 3) Kokt med socker
+matb-0155 [Grönt på tallriken] Var skördas vit sparris? | 0) I vatten / 1) I skuggan av träd / 2) Under jord / 3) I mörka växthus
+matb-0156 [I grönsakslandet] Till vilken växtfamilj hör auberginen? | 0) Korsblommiga växter / 1) Potatisväxter / 2) Gurkväxter / 3) Ärtväxter
+matb-0157 [Grönt på tallriken] Vilken grönsak görs surkål av? | 0) Grönkål / 1) Rödkål / 2) Vitkål / 3) Brysselkål
+matb-0158 [Sötningsmedel] Vilket var det först upptäckta artificiella sötningsmedlet? | 0) Stevia / 1) Sackarin / 2) Aspartam / 3) Sukralos
+matb-0159 [På franska] Vad betyder foie gras? | 0) Fylld anka / 1) Fint bröst / 2) Gåspastej / 3) Fet lever
+matb-0160 [Charkdisken] Vad är kassler? | 0) Saltat och rökt fläskkött / 1) Torkat nötkött / 2) Kokt kalvtunga / 3) Rimmad lammstek
+matb-0161 [Charkdisken] Vilken del av grisen görs bacon av? | 0) Bog / 1) Sidfläsk / 2) Skinka / 3) Karré
+matb-0162 [På franska] Vad betyder styckdetaljen entrecôte ordagrant? | 0) Mellan revbenen / 1) Ryggens hjärta / 2) Bästa biten / 3) Under skuldran
+matb-0163 [I köttdisken] Vilka använde traditionellt det soltorkade köttet biltong under långfärder? | 0) Inuiterna / 1) Mongolerna / 2) Boerna / 3) Maorierna
+matb-0164 [På spanska] Vad syftar ordet serrano i jamón serrano på? | 0) Svarta klövar / 1) Lufttorkning / 2) Ekskog / 3) Berg
+matb-0165 [Dessertmenyn] Vad är det som gör att glassen inte smälter när en baked Alaska gräddas i ugnen? | 0) Marängen isolerar / 1) Sockerkakan kyler / 2) Glassen är fryst till −40 °C / 3) Ugnen är bara ljummen
+matb-0166 [Dessertmenyn] Vilken frukt läggs typiskt i den franska efterrätten clafoutis? | 0) Päron / 1) Plommon / 2) Äpplen / 3) Körsbär
+matb-0167 [Dessertmenyn] Vilket vin smaksätter oftast den italienska äggkrämen zabaglione? | 0) Portvin / 1) Madeira / 2) Marsala / 3) Sherry
+matb-0168 [Dessertmenyn] Vad kokas länge på svag värme för att göra dulce de leche? | 0) Kokosmjölk och lime / 1) Mjölk och socker / 2) Smör och farinsocker / 3) Grädde och honung
+matb-0169 [Japanska köket] Vad görs japansk mochi av? | 0) Bovete / 1) Sötpotatis / 2) Sojabönor / 3) Klibbigt ris
+matb-0170 [Sötsaker] I vilket land är chokladbollen brigadeiro en klassiker? | 0) Colombia / 1) Argentina / 2) Brasilien / 3) Mexiko
+matb-0171 [Glassbaren] På vilken världsutställning hade fyllda våffelstrutar premiär år 1904? | 0) Saint Louis / 1) Paris / 2) London / 3) Chicago
+matb-0172 [Kaffebönan] Vad är kaffebönor botaniskt sett? | 0) Rotknölar / 1) Frön / 2) Nötter / 3) Baljväxter
+matb-0173 [På spanska] Vad betyder kaffedrycken cortado på spanska? | 0) Skuren / 1) Stark / 2) Kort / 3) Liten
+matb-0174 [Kaffebönan] Vad heter den lilla kanna där turkiskt kaffe kokas? | 0) Samovar / 1) Dallah / 2) Cezve / 3) Karaff
+matb-0175 [Te i världen] Vad är en samovar? | 0) En tekopp / 1) En kryddblandning / 2) En bakugn / 3) En vattenkokare
+matb-0176 [Te i världen] Vilket smör används traditionellt i tibetanskt smörte? | 0) Getsmör / 1) Jaksmör / 2) Kamelsmör / 3) Buffelsmör
+matb-0177 [Läskbacken] I vilket land tillverkas den populära läskedrycken Inca Kola? | 0) Chile / 1) Peru / 2) Bolivia / 3) Ecuador
+matb-0178 [Läskbacken] Vilken krydda smaksätter ginger ale? | 0) Kardemumma / 1) Lakrits / 2) Ingefära / 3) Kanel
+matb-0179 [Läskbacken] Vilken växt smaksätter klassisk amerikansk root beer främst? | 0) Ingefära / 1) Lakritsrot / 2) Humle / 3) Sassafras
+matb-0180 [Svenska drycker] Vilka två drycker har gett den svenska läskedrycken Pommac dess namn? | 0) Pommery och cognac / 1) Pomerans och arrak / 2) Pommes och calvados / 3) Pomona och cider
+matb-0181 [Svenska drycker] Vilka smaker har den svenska läskedrycken Trocadero? | 0) Citron och lime / 1) Apelsin och äpple / 2) Hallon och blåbär / 3) Päron och ingefära
+matb-0182 [Uppiggande] Vilket ämne innehåller guaranafrön ungefär dubbelt så mycket av som kaffebönor? | 0) Kinin / 1) Socker / 2) Koffein / 3) Teobromin
+matb-0183 [Världens drycker] Från vilken region kommer yoghurtdrycken lassi ursprungligen? | 0) Goa / 1) Kerala / 2) Bengalen / 3) Punjab
+matb-0184 [Skafferiet] Vad kallas den torkade frövitan i kokosnöten, som man pressar kokosolja ur? | 0) Kopra / 1) Copal / 2) Ghee / 3) Sago
+matb-0185 [Svampkorgen] Vilken svamp, även kallad ekmussling, används flitigt i det japanska köket? | 0) Karljohan / 1) Kantarell / 2) Shiitake / 3) Enoki
+matb-0186 [Matsäkerhet] Varför ska kidneybönor inte ätas råa eller dåligt tillagade? | 0) De innehåller lektinet fytohemagglutinin / 1) De innehåller blåsyra / 2) De innehåller solanin / 3) De innehåller oxalsyra
+matb-0187 [Sädesslagen] Vad kallas speltvete också? | 0) Emmer / 1) Durum / 2) Kamut / 3) Dinkel
+matb-0188 [Sädesslagen] Av vilket sädesslag görs mannagryn i handeln vanligtvis? | 0) Ris / 1) Vete / 2) Majs / 3) Havre
+matb-0189 [Torkat och gott] Vad är russin? | 0) Torkade vindruvor / 1) Torkade fikon / 2) Torkade plommon / 3) Torkade tranbär
+matb-0190 [I äppellådan] Vilken frukt görs cider vanligen av? | 0) Vindruvor / 1) Plommon / 2) Äpple / 3) Körsbär
+matb-0191 [Ostkemi] Vilket ämne, uppkallat efter latinets ord för get, ger getost dess karaktäristiska smak? | 0) Propionsyra / 1) Kaprinsyra / 2) Mjölksyra / 3) Smörsyra
+matb-0192 [Svenska bär] Vad innebär det att servera lingon rårörda? | 0) De läggs in i ättika / 1) De kokas ihop med socker / 2) De torkas i ugn / 3) De krossas med socker utan kokning
+matb-0193 [Het på gröten] Efter vilken mexikansk stad har chilin jalapeño fått sitt namn? | 0) Acapulco / 1) Xalapa / 2) Puebla / 3) Oaxaca
+matb-0194 [Skafferiet] Vad är kapris? | 0) Inlagda omogna blomknoppar / 1) Omogna oliver / 2) Torkade frön av dill / 3) Små gröna pepparkorn
+matb-0195 [På italienska] Vad betyder gelato på italienska? | 0) Fryst / 1) Kall / 2) Grädde / 3) Glass
+matb-0196 [Äppelsorter] I vilket land hittades äppelsorten Golden Delicious på 1890-talet? | 0) Frankrike / 1) Kanada / 2) USA / 3) England
+matb-0197 [Svenskt bröd] Vilket sädesslag bakades det traditionella tunnbrödet av i norra Sverige? | 0) Korn / 1) Vete / 2) Havre / 3) Råg
+matb-0198 [Julgodis] Vilka tre ingredienser kokas ihop i lika delar till knäck? | 0) Mjölk, kakao och smör / 1) Sirap, socker och grädde / 2) Honung, mandel och äggvita / 3) Smör, socker och mjöl
+matb-0199 [Julbak] Vilken av dessa kryddor ingår i klassiska pepparkakor? | 0) Spiskummin / 1) Oregano / 2) Saffran / 3) Ingefära
+matb-0200 [Julbordet] Vilken juldessert består av kall risgrynsgröt blandad med vispad grädde? | 0) Panna cotta / 1) Ostkaka / 2) Ris à la Malta / 3) Fruktsoppa
+matb-0201 [Till teet] I vilket land har bakverket scones sitt ursprung? | 0) England / 1) Skottland / 2) Wales / 3) Irland
+matb-0202 [Skafferiet] Vad kallas den finaste kvalitetsklassen av olivolja? | 0) Pomaceolja / 1) Jungfruolja / 2) Extra jungfruolja / 3) Raffinerad olivolja
+matb-0203 [Skafferiet] Vad är ister? | 0) Kokosfett / 1) Talg från nötkreatur / 2) Klarnat smör / 3) Smält fett från gris
+matb-0204 [Exotiska frukter] Vilken frukt får formen av en femuddig stjärna när man skivar den? | 0) Carambola / 1) Kiwano / 2) Physalis / 3) Pitahaya
+matb-0205 [Nordiska ostar] I vilket land ligger det gamla landskap som gett namn åt osten Jarlsberg? | 0) Island / 1) Norge / 2) Danmark / 3) Sverige
+matb-0206 [Nötter och kärnor] Vad är mandel botaniskt sett? | 0) En äkta nöt / 1) En rotknöl / 2) Fröet i en stenfrukt / 3) En baljväxt
+matb-0207 [Nötter och kärnor] Vilket land har historiskt haft det bästa odlingsområdet för pistaschnötter? | 0) Iran / 1) Italien / 2) Turkiet / 3) Grekland
+matb-0208 [Nötter och kärnor] Vilket spårämne är paranötter kända för att innehålla mycket av? | 0) Jod / 1) Litium / 2) Fluor / 3) Selen
+matb-0209 [Nötter och kärnor] Vilken amerikansk delstat har pekanträdet som symbol? | 0) Texas / 1) Kalifornien / 2) Florida / 3) Georgia
+matb-0210 [Ostdisken] Vilken är den enda tillåtna tillsatsen i Parmigiano-Reggiano? | 0) Färgämne / 1) Socker / 2) Salt / 3) Konserveringsmedel
+matb-0211 [Ostdisken] Från vilken italiensk region kommer färskosten mascarpone ursprungligen? | 0) Kampanien / 1) Lombardiet / 2) Toscana / 3) Sicilien
+matb-0212 [Ostdisken] Vem ska ha uppfunnit camembertosten år 1791? | 0) Madame de Pompadour / 1) Marie-Antoinette / 2) Barbe-Nicole Clicquot / 3) Marie Harel
+matb-0213 [Julgodis] Vad är spanskt turrón? | 0) En nougat / 1) En lakritskonfekt / 2) En marsipankaka / 3) En brödpudding
+matb-0214 [Wienerkonditoriet] Vad betyder den österrikiska pannkaksrätten kaiserschmarrn ungefär? | 0) Kungens tårta / 1) Alpbröd / 2) Herdens gröt / 3) Kejserlig spis
+matb-0215 [Wienerkonditoriet] I vilken stad skapades chokladpralinen Mozartkugel år 1881? | 0) Innsbruck / 1) Graz / 2) Salzburg / 3) Wien
+matb-0216 [Julbak] Vad är stollen? | 0) En italiensk korv / 1) En tysk julkaka / 2) En österrikisk punsch / 3) En fransk ost
+matb-0217 [Kakbordet] Vilken sorts ost är fyllningen i en cheesecake? | 0) Halloumi / 1) Parmesan / 2) Färskost / 3) Blåmögelost
+matb-0218 [Sött och klibbigt] Vad består farinsocker av? | 0) Sockerkristaller och rörsockersirap / 1) Bränt strösocker / 2) Torkad dadelpuré / 3) Honung och socker
+matb-0219 [Från bikupan] I vilket land har manukahonung sitt ursprung? | 0) Kanada / 1) Nya Zeeland / 2) Australien / 3) Chile
+matb-0220 [Chokladfabriken] Ungefär vid vilken temperatur smälter kakaosmör? | 0) 60–65 °C / 1) 45–50 °C / 2) 18–22 °C / 3) 32–36 °C
+matb-0221 [Chokladfabriken] Vad blandas till ganache? | 0) Grädde och choklad / 1) Smör och socker / 2) Äggvita och socker / 3) Mjölk och majsstärkelse
+matb-0222 [Glassbaren] Vad är italiensk granita? | 0) En mandelkaka / 1) En ostkaka / 2) En kaffelikör / 3) Smaksatt is
+matb-0223 [E-nummer] Var är de livsmedelstillsatser som har E-nummer godkända? | 0) Bara i Norden / 1) I hela världen / 2) I Europa / 3) I USA
+matb-0224 [Näringslära] I vilken sorts livsmedel finns vitamin B12 naturligt? | 0) Frukt och bär / 1) Animaliska livsmedel / 2) Fullkornsprodukter / 3) Rotfrukter
+matb-0225 [Mjölkens värld] Ungefär vid vilken temperatur värmebehandlas UHT-mjölk? | 0) 72 °C / 1) 135–140 °C / 2) 180–200 °C / 3) 100 °C
+matb-0226 [Matsäkerhet] Varför avråder man från att ge honung till barn under ett år? | 0) Risken för botulism / 1) Risken för laktosintolerans / 2) Risken för järnbrist / 3) Risken för karies
+matb-0227 [Mejerihyllan] Hur hög fetthalt har svensk standardmjölk? | 0) 5 procent / 1) 0,5 procent / 2) 3 procent / 3) 1,5 procent
+matb-0228 [Ordens ursprung] Från vilket språk kommer ordet sago, som i sagogryn? | 0) Tamil / 1) Arabiska / 2) Sanskrit / 3) Malajiska
+matb-0229 [Växtprotein] Från vilket land kommer tempeh ursprungligen? | 0) Kina / 1) Japan / 2) Thailand / 3) Indonesien
+matb-0230 [Växtprotein] Vad är köttersättningen seitan gjord av? | 0) Ärtprotein / 1) Vetegluten / 2) Sojaprotein / 3) Svampmycel
+matb-0231 [Svenska bär] Vilket vitamin innehåller torkade nypon väldigt mycket av? | 0) B12-vitamin / 1) K-vitamin / 2) C-vitamin / 3) D-vitamin
+matb-0232 [Äppelsorter] På vilken dansk ö har äppelsorten Ingrid Marie sitt ursprung? | 0) Fyn / 1) Lolland / 2) Bornholm / 3) Själland
+matb-0233 [Färgkemi] Vilket rött färgämne, E162, framställs av rödbetor? | 0) Antocyanin / 1) Karmin / 2) Lykopen / 3) Betanin
+matb-0234 [Kaffebönan] Vilken växt har historiskt använts som kaffesurrogat? | 0) Rabarber / 1) Fänkål / 2) Cikoria / 3) Kummin
+matb-0235 [Örtagården] Vilken ört kallas på tyska Maggikraut, eftersom den smakar som buljongkryddan Maggi? | 0) Dragon / 1) Libbsticka / 2) Körvel / 3) Isop
+matb-0236 [Sädesslagen] Vilket sädesslag är det som vanligen mältas? | 0) Korn / 1) Råg / 2) Vete / 3) Havre
+matb-0237 [Superfrön] Var användes chiafrön som basföda? | 0) I Sydostasien / 1) I Mellanöstern / 2) I Mesoamerika / 3) I Västafrika
+matb-0238 [Frukostbordet] Hur görs havregryn? | 0) Havren jäses och torkas / 1) Havren mals till mjöl / 2) Havren rostas och krossas / 3) Havrekärnor ångas och valsas
+matb-0239 [På italienska] Vad betyder ordet barista på italienska? | 0) Bagare / 1) Bartender / 2) Kaffebryggare / 3) Servitör
+matb-0240 [Svenska bakverk] Vem är bakverket mazarin troligen uppkallat efter? | 0) Kardinal Mazarin / 1) Madame de Pompadour / 2) Ludvig XIV / 3) Kardinal Richelieu
+matb-0241 [Svenska bakverk] Vilket annat namn har långpannekakan kärleksmums? | 0) Finska pinnar / 1) Mockarutor / 2) Hallongrottor / 3) Drömmar
+matb-0242 [Svensk sommar] Vilken ört används i Sverige bland annat till färskpotatis och kräftor? | 0) Gräslök / 1) Persilja / 2) Basilika / 3) Dill
+matb-0243 [På franska] Vad betyder ordet baguette på franska? | 0) Liten käpp / 1) Vitt bröd / 2) Långt bröd / 3) Frasig skorpa
+matb-0244 [Charkdisken] Vilken italiensk stad har gett namn åt en av världens mest kända lufttorkade skinkor? | 0) Bologna / 1) Neapel / 2) Parma / 3) Milano
+matb-0245 [Torkat och gott] Vilken frukt torkas till sviskon? | 0) Fikon / 1) Dadlar / 2) Plommon / 3) Aprikos
+matb-0246 [Exotiska frukter] Vad kallas den vätska inuti en ung kokosnöt som brukar drickas kyld? | 0) Kopra / 1) Kokosgrädde / 2) Kokosmjölk / 3) Kokosvatten
+matb-0247 [Mjölkens värld] Vilket protein står för omkring 80 procent av proteinet i komjölk? | 0) Kollagen / 1) Kasein / 2) Gluten / 3) Keratin
+matb-0248 [Svenska drycker] Vilken spritdryck är svensk punsch baserad på? | 0) Arrak / 1) Rom / 2) Brännvin / 3) Konjak
+matb-0249 [Torsdagsmat] Vilken sorts ärtor används i klassisk svensk ärtsoppa? | 0) Sockerärtor / 1) Gula ärtor / 2) Gröna ärtor / 3) Kikärter
+matb-0250 [Bananrepubliken] Vilken bananssort har sedan 1950-talet varit den mest internationellt handlade? | 0) Blue Java / 1) Gros Michel / 2) Cavendish / 3) Lady Finger
+matb-0251 [Chokladfabriken] Vad betyder kakaoträdets grekiska släktnamn Theobroma? | 0) Gudarnas föda / 1) Skogens guld / 2) Bruna bönor / 3) Bittert vatten
+matb-0252 [Svenska kakor] Vilka klassiska småkakor bakas ofta med jäsmedlet hjorthornssalt? | 0) Pepparkakor / 1) Hallongrottor / 2) Kolakakor / 3) Drömmar
+matb-0253 [Mejerihyllan] Med vilken sorts organismer syras filmjölk? | 0) Jästsvampar / 1) Bakterier / 2) Alger / 3) Mögelsvampar

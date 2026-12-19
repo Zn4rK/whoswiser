@@ -4,7 +4,8 @@ import { POOL_SET_SIZE } from "../src/config";
 import { isLocal, loadBank, type Question } from "../src/questions";
 import { createRng } from "../src/rng";
 import { answeredCount, newPoolRun, planNextSet, poolOverview } from "../src/pool";
-import { categoryPoolSets, categorySlug, nextPoolSet, poolCatalog, poolSets, selectRound } from "../src/select";
+import { categorySlug } from "../src/categories";
+import { categoryPoolSets, nextPoolSet, poolCatalog, poolSets, selectRound } from "../src/select";
 
 /** One category; the first `locals` questions are Swedish or Nordic. */
 function scoped(total: number, locals: number, category = "Cat"): Question[] {
@@ -81,7 +82,12 @@ describe("scope balance in pool sets", () => {
       const locals = localCount(bankSv, set.questionIds);
       expect(locals).toBeLessThanOrEqual(scopedBank ? 5 : 0);
     }
-    if (scopedBank) expect(sets.filter((set) => localCount(bankSv, set.questionIds) >= 2).length).toBeGreaterThan(sets.length * 0.9);
+    if (scopedBank) {
+      // Local questions are dealt evenly: every set gets at least its fair share (capped at half a set).
+      const fairShare = Math.min(5, Math.floor(localCount(bankSv, bankSv.all.map((q) => q.id)) / sets.length));
+      expect(fairShare).toBeGreaterThanOrEqual(1);
+      expect(sets.every((set) => localCount(bankSv, set.questionIds) >= fairShare)).toBe(true);
+    }
   });
 
   it("skips a set that contains a quarantined question", () => {
@@ -95,25 +101,25 @@ describe("scope balance in pool sets", () => {
 });
 
 describe("category sets", () => {
-  const bank = loadBank([...scoped(47, 12, "Djur och natur"), ...scoped(30, 30, "Samhälle"), ...scoped(8, 0, "Språk")]);
+  const bank = loadBank([...scoped(47, 12, "Natur och väder"), ...scoped(30, 30, "Vardag och traditioner"), ...scoped(8, 0, "Språk och ord")]);
   const catalog = poolCatalog(bank);
 
   it("builds each category's own full sets, deterministically", () => {
-    const sets = categoryPoolSets(bank, "Djur och natur");
-    expect(sets.map((s) => s.id)).toEqual(["djur-och-natur-001", "djur-och-natur-002", "djur-och-natur-003", "djur-och-natur-004"]);
-    expect(sets.every((s) => s.category === "Djur och natur" && s.questionIds.length === POOL_SET_SIZE)).toBe(true);
-    expect(sets.flatMap((s) => s.questionIds).every((id) => bank.byId.get(id)!.category === "Djur och natur")).toBe(true);
+    const sets = categoryPoolSets(bank, "Natur och väder");
+    expect(sets.map((s) => s.id)).toEqual(["natur-och-vader-001", "natur-och-vader-002", "natur-och-vader-003", "natur-och-vader-004"]);
+    expect(sets.every((s) => s.category === "Natur och väder" && s.questionIds.length === POOL_SET_SIZE)).toBe(true);
+    expect(sets.flatMap((s) => s.questionIds).every((id) => bank.byId.get(id)!.category === "Natur och väder")).toBe(true);
     expect(new Set(sets.flatMap((s) => s.questionIds)).size).toBe(40);
-    expect(categoryPoolSets(bank, "Djur och natur")).toEqual(sets);
-    expect(categoryPoolSets(bank, "Språk")).toEqual([]); // fewer than ten questions: no set yet
+    expect(categoryPoolSets(bank, "Natur och väder")).toEqual(sets);
+    expect(categoryPoolSets(bank, "Språk och ord")).toEqual([]); // fewer than ten questions: no set yet
     expect(categorySlug("Mat och dryck")).toBe("mat-och-dryck");
     expect(categorySlug("Samhälle")).toBe("samhalle");
   });
 
   it("keeps the scope mix where the category allows it", () => {
-    for (const set of categoryPoolSets(bank, "Djur och natur")) expect(localCount(bank, set.questionIds)).toBe(3);
+    for (const set of categoryPoolSets(bank, "Natur och väder")) expect(localCount(bank, set.questionIds)).toBe(3);
     // An all-Swedish category still gets its sets.
-    expect(categoryPoolSets(bank, "Samhälle")).toHaveLength(3);
+    expect(categoryPoolSets(bank, "Vardag och traditioner")).toHaveLength(3);
   });
 
   it("never lets mixed and category sets share an id", () => {
@@ -124,36 +130,36 @@ describe("category sets", () => {
   });
 
   it("hands out the set with the fewest seen questions, a begun set first", () => {
-    const sets = catalog.categories.get("Djur och natur")!;
+    const sets = catalog.categories.get("Natur och väder")!;
     const seen = new Set([...sets[0]!.questionIds.slice(0, 4), ...sets[1]!.questionIds.slice(0, 1), ...sets[2]!.questionIds.slice(0, 1)]);
-    expect(nextPoolSet(sets, { played: new Set(), seen })?.id).toBe("djur-och-natur-004");
-    expect(nextPoolSet(sets, { played: new Set(["djur-och-natur-004"]), seen })?.id).toBe("djur-och-natur-002"); // tie: lowest number
-    expect(nextPoolSet(sets, { played: new Set(), seen, started: new Set(["djur-och-natur-001"]) })?.id).toBe("djur-och-natur-001");
-    expect(nextPoolSet(sets, { played: new Set(["djur-och-natur-001"]), started: new Set(["djur-och-natur-001"]) })?.id).toBe("djur-och-natur-002");
+    expect(nextPoolSet(sets, { played: new Set(), seen })?.id).toBe("natur-och-vader-004");
+    expect(nextPoolSet(sets, { played: new Set(["natur-och-vader-004"]), seen })?.id).toBe("natur-och-vader-002"); // tie: lowest number
+    expect(nextPoolSet(sets, { played: new Set(), seen, started: new Set(["natur-och-vader-001"]) })?.id).toBe("natur-och-vader-001");
+    expect(nextPoolSet(sets, { played: new Set(["natur-och-vader-001"]), started: new Set(["natur-och-vader-001"]) })?.id).toBe("natur-och-vader-002");
   });
 
   it("plans the next set per category and reports when a category is finished", () => {
     const none = () => 0;
     expect(planNextSet(catalog, null, { played: new Set() }, none)).toMatchObject({ category: null, setsTotal: 8, setsPlayed: 0, ticket: { setId: "s001", category: null } });
-    const first = planNextSet(catalog, "Samhälle", { played: new Set(["s001"]) }, none);
-    expect(first).toMatchObject({ category: "Samhälle", setsTotal: 3, setsPlayed: 0, ticket: { setId: "samhalle-001", number: 1, category: "Samhälle", questionCount: 10 } });
+    const first = planNextSet(catalog, "Vardag och traditioner", { played: new Set(["s001"]) }, none);
+    expect(first).toMatchObject({ category: "Vardag och traditioner", setsTotal: 3, setsPlayed: 0, ticket: { setId: "vardag-och-traditioner-001", number: 1, category: "Vardag och traditioner", questionCount: 10 } });
 
-    const run = newPoolRun(catalog.byId.get("samhalle-001")!, "u");
-    expect(planNextSet(catalog, "Samhälle", { played: new Set() }, () => answeredCount(run)).ticket?.answered).toBe(0);
+    const run = newPoolRun(catalog.byId.get("vardag-och-traditioner-001")!, "u");
+    expect(planNextSet(catalog, "Vardag och traditioner", { played: new Set() }, () => answeredCount(run)).ticket?.answered).toBe(0);
 
-    const all = new Set(catalog.categories.get("Samhälle")!.map((s) => s.id));
-    expect(planNextSet(catalog, "Samhälle", { played: all }, none)).toMatchObject({ ticket: null, setsPlayed: 3, setsTotal: 3 });
-    expect(planNextSet(catalog, "Språk", { played: new Set() }, none)).toMatchObject({ ticket: null, setsTotal: 0 });
+    const all = new Set(catalog.categories.get("Vardag och traditioner")!.map((s) => s.id));
+    expect(planNextSet(catalog, "Vardag och traditioner", { played: all }, none)).toMatchObject({ ticket: null, setsPlayed: 3, setsTotal: 3 });
+    expect(planNextSet(catalog, "Språk och ord", { played: new Set() }, none)).toMatchObject({ ticket: null, setsTotal: 0 });
     expect(() => planNextSet(catalog, "Finns inte", { played: new Set() }, none)).toThrow(/Unknown category/);
   });
 
   it("summarises progress for the picker", () => {
-    const overview = poolOverview(catalog, new Set(["s001", "s002", "djur-och-natur-003"]));
+    const overview = poolOverview(catalog, new Set(["s001", "s002", "natur-och-vader-003"]));
     expect(overview.mixed).toEqual({ setsTotal: 8, setsPlayed: 2 });
     expect(overview.categories).toEqual([
-      { category: "Djur och natur", setsTotal: 4, setsPlayed: 1 },
-      { category: "Samhälle", setsTotal: 3, setsPlayed: 0 },
-      { category: "Språk", setsTotal: 0, setsPlayed: 0 },
+      { category: "Natur och väder", setsTotal: 4, setsPlayed: 1 },
+      { category: "Språk och ord", setsTotal: 0, setsPlayed: 0 },
+      { category: "Vardag och traditioner", setsTotal: 3, setsPlayed: 0 },
     ]);
   });
 

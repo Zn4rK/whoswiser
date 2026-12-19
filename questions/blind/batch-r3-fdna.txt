@@ -1,0 +1,250 @@
+fdna-0001 [Emblem och märken] Vilket djur finns i Ferraris emblem? | 0) Tjur / 1) Örn / 2) Häst / 3) Lejon
+fdna-0002 [Italienska bilar] I vilken stad tillverkas Ferraris bilar? | 0) Sant'Agata Bolognese / 1) Milano / 2) Maranello / 3) Turin
+fdna-0003 [Italienska bilar] Vad tillverkade Ferruccio Lamborghini innan han började bygga sportbilar? | 0) Traktorer / 1) Flygplansmotorer / 2) Motorcyklar / 3) Symaskiner
+fdna-0004 [Italienska bilar] Vilket bilmärke köpte Ferruccio Lamborghini 1958, för att sedan klaga på bilen hos grundaren själv? | 0) Jaguar / 1) Ferrari / 2) Alfa Romeo / 3) Maserati
+fdna-0005 [Tyska bilar] Vilket bilmärke protesterade så att Porsche 901 fick byta namn till 911? | 0) Renault / 1) Citroën / 2) Fiat / 3) Peugeot
+fdna-0006 [Tyska bilar] I vilken stad har sportbilstillverkaren Porsche sitt säte? | 0) München / 1) Wolfsburg / 2) Stuttgart / 3) Ingolstadt
+fdna-0007 [Klassiska bilar] Vilken konstruktör låg bakom Volkswagens Bubbla, Typ 1? | 0) Ferdinand Piëch / 1) Ferdinand Porsche / 2) August Horch / 3) Gottlieb Daimler
+fdna-0008 [Bilstäder] Vilken tysk stad hette KdF-Stadt när Volkswagenfabriken byggdes där 1938? | 0) Ingolstadt / 1) Wolfsburg / 2) Zwickau / 3) Hannover
+fdna-0009 [Klassiska bilar] Vilken modell ersatte Bubblan när den slutade tillverkas i Tyskland 1974? | 0) Volkswagen Golf / 1) Volkswagen Jetta / 2) Volkswagen Polo / 3) Volkswagen Passat
+fdna-0010 [Brittiska bilar] Vem konstruerade den brittiska småbilen Mini från 1959? | 0) John Cooper / 1) Colin Chapman / 2) Alec Issigonis / 3) William Lyons
+fdna-0011 [Svenska smeknamn] Vilket smeknamn fick den klassiska Minin i Sverige? | 0) Lingonplockaren / 1) Grodan / 2) Bubblan / 3) Hundkojan
+fdna-0012 [Bilnamn] Vad betyder namnet på Citroëns folkbil 2CV? | 0) Två hästar / 1) Två hjulaxlar / 2) Två cylindrar / 3) Andra versionen
+fdna-0013 [Franska bilar] Vilka var Citroën 2CV främst tänkt för när den konstruerades? | 0) Taxiförare / 1) Postverket / 2) Fattiga jordbrukare / 3) Militären
+fdna-0014 [Småbilar] Vilket år introducerades den klassiska småbilen Fiat Nuova 500? | 0) 1968 / 1) 1957 / 2) 1949 / 3) 1963
+fdna-0015 [Lyxbilar] Vad heter kvinnofiguren som pryder kylaren på Rolls-Royce? | 0) Flying Spur / 1) Spirit of Ecstasy / 2) Silver Lady / 3) Silver Ghost
+fdna-0016 [Bilaffärer] Vilket företag köpte bilmärket Bentley 1931? | 0) Jaguar / 1) Aston Martin / 2) Austin / 3) Rolls-Royce
+fdna-0017 [Brittiska bilar] Vems initialer står DB för i Aston Martins modellnamn? | 0) Derek Bell / 1) David Brown / 2) Donald Bryce / 3) Dennis Bentley
+fdna-0018 [Brittiska bilar] Vad tillverkade företaget bakom Jaguar från början? | 0) Sidovagnar till motorcyklar / 1) Symaskiner / 2) Flygplansdelar / 3) Cyklar
+fdna-0019 [Terrängbilar] Land Rover från 1948 slog igenom som britternas svar på vilket fordon? | 0) Unimog / 1) Kübelwagen / 2) Jeepen / 3) Folkvagnen
+fdna-0020 [Japanska bilar] Vilken bil blev 1997 den första serietillverkade hybridbilen? | 0) Toyota Prius / 1) Chevrolet Volt / 2) Honda Insight / 3) Lexus RX 400h
+fdna-0021 [Japanska bilar] Vilket år lanserades Toyota Corolla? | 0) 1979 / 1) 1958 / 2) 1966 / 3) 1972
+fdna-0022 [Japanska bilar] Vem grundade Toyota Motor Company 1937? | 0) Sakichi Toyoda / 1) Kiichiro Toyoda / 2) Eiji Toyoda / 3) Soichiro Honda
+fdna-0023 [Japanska bilar] Under vilket märkesnamn sålde Nissan sina bilar fram till 1983? | 0) Datsun / 1) Daihatsu / 2) Isuzu / 3) Infiniti
+fdna-0024 [Emblem och märken] Vilken stjärnhop har gett namn åt det japanska bilmärket Subaru? | 0) Karlavagnen / 1) Södra korset / 2) Plejaderna / 3) Orions bälte
+fdna-0025 [Japanska bilar] Vad tillverkade Mazda från början, när företaget grundades 1920? | 0) Vävstolar / 1) Symaskiner / 2) Korkprodukter / 3) Pianon
+fdna-0026 [Under huven] Vilken motortyp är Mazda särskilt känt för att ha satsat på i sina sportbilar? | 0) Wankelmotor / 1) Dieselmotor / 2) Boxermotor / 3) V12-motor
+fdna-0027 [Bilaffärer] Vilken biltillverkare köpte Kia 1998? | 0) Daewoo / 1) Mazda / 2) Hyundai / 3) SsangYong
+fdna-0028 [Från cykel till bil] Vad började Laurin och Klement, grundarna av det som blev Škoda, med att tillverka? | 0) Vapen / 1) Cyklar / 2) Symaskiner / 3) Bryggeriutrustning
+fdna-0029 [Östeuropeiska bilar] Vilken italiensk bilmodell byggde den sovjetiska folkbilen Lada på? | 0) Alfa Romeo Giulia / 1) Lancia Fulvia / 2) Fiat 124 / 3) Fiat 500
+fdna-0030 [Östeuropeiska bilar] Efter vem döptes Ladafabrikens stad Toljatti vid Volga? | 0) Enrico Berlinguer / 1) Antonio Gramsci / 2) Palmiro Togliatti / 3) Giovanni Agnelli
+fdna-0031 [Östeuropeiska bilar] Av vilket material gjordes karosspanelerna på östtyska Trabant? | 0) Hårdplast / 1) Trä / 2) Rostfritt stål / 3) Aluminium
+fdna-0032 [Östeuropeiska bilar] I vilket land tillverkades bilen Trabant? | 0) Östtyskland / 1) Sovjetunionen / 2) Tjeckoslovakien / 3) Polen
+fdna-0033 [Från kvarn till bil] Vilka köksredskap tillverkar Peugeot än i dag, med rötter i 1800-talet? | 0) Peppar- och kaffekvarnar / 1) Kökknivar / 2) Kastruller / 3) Brödrostar
+fdna-0034 [Franska bilar] Vilket år byggde Louis Renault sin första bil? | 0) 1919 / 1) 1908 / 2) 1885 / 3) 1898
+fdna-0035 [Designklassiker] Vilken futuristisk Citroënmodell presenterades 1955? | 0) Citroën SM / 1) Citroën Traction Avant / 2) Citroën CX / 3) Citroën DS
+fdna-0036 [Emblem och märken] Vad symboliserar de fyra ringarna i Audis emblem? | 0) Fyra bilmärken som gick samman / 1) Fyra fabriker / 2) Fyra grundare / 3) Fyrhjulsdrift
+fdna-0037 [Tyska bilar] Vad tillverkade BMW innan företaget började med motorcyklar och bilar? | 0) Traktorer / 1) Lastbilar / 2) Flygmotorer / 3) Cyklar
+fdna-0038 [Tyska bilar] Vad tillverkade Adam Opel innan företaget började med cyklar och bilar? | 0) Klockor / 1) Vapen / 2) Symaskiner / 3) Vävstolar
+fdna-0039 [Bilaffärer] Vilket amerikanskt företag köpte Opel 1929? | 0) Ford / 1) Chrysler / 2) Studebaker / 3) General Motors
+fdna-0040 [Bilmodeller] Vilket år presenterades den första Ford Mustang? | 0) 1955 / 1) 1973 / 2) 1964 / 3) 1969
+fdna-0041 [Amerikanska bilar] Från vilket land kom racerföraren Louis Chevrolet, som gett namn åt bilmärket? | 0) Kanada / 1) Belgien / 2) Frankrike / 3) Schweiz
+fdna-0042 [Amerikanska bilar] Vilket bilmärke tillverkar sportbilen Corvette? | 0) Cadillac / 1) Ford / 2) Dodge / 3) Chevrolet
+fdna-0043 [Bilaffärer] Vilken amerikansk biljätte ägde Saab 1990–2010? | 0) Tesla / 1) Chrysler / 2) General Motors / 3) Ford
+fdna-0044 [Terrängbilar] Vilken förkortning tros ofta ligga bakom namnet Jeep? | 0) JV (Jungle Vehicle) / 1) GP (General Purpose) / 2) JP (Joint Patrol) / 3) GV (General Vehicle)
+fdna-0045 [Bilnamn] Bilmärket Cadillac är uppkallat efter en fransman som 1701 grundade vilken stad? | 0) New Orleans / 1) Detroit / 2) Montréal / 3) Chicago
+fdna-0046 [Amerikanska bilar] Vilket amerikanskt bilmärke grundades 1899 och räknas som ett av världens äldsta? | 0) Chrysler / 1) Buick / 2) Cadillac / 3) Chevrolet
+fdna-0047 [Elbilar] Vilken var Teslas första bilmodell, lanserad 2008? | 0) Tesla Model S / 1) Tesla Roadster / 2) Tesla Model X / 3) Tesla Model 3
+fdna-0048 [Bilar i rymden] Vilken last skickades upp när raketen Falcon Heavy sköts upp första gången 2018? | 0) En Tesla Roadster / 1) En Ford Mustang / 2) En Volkswagen Bubbla / 3) En månbil
+fdna-0049 [Motorcyklar] Vilket amerikanskt motorcykelmärke grundades 1903 i Milwaukee? | 0) Excelsior / 1) Harley-Davidson / 2) Buell / 3) Indian
+fdna-0050 [Motorcyklar] Vilket amerikanskt motorcykelmärke grundades 1901 med hjälp av svenskfödde Oscar Hedström? | 0) Excelsior / 1) Harley-Davidson / 2) Henderson / 3) Indian
+fdna-0051 [Motorcykelmärken] Inom vilken bransch startade Ducati 1926, innan det blev motorcyklar? | 0) Cykeltillverkning / 1) Flygplansmotorer / 2) Skrivmaskiner / 3) Radiokommunikation
+fdna-0052 [På italienska] Vad betyder skoternamnet Vespa på italienska? | 0) Svala / 1) Geting / 2) Bi / 3) Fluga
+fdna-0053 [Skotrar] Vilket italienskt företag tillverkar skotern Vespa? | 0) Aprilia / 1) Ducati / 2) Piaggio / 3) Innocenti
+fdna-0054 [Skotrar] Efter vad har skotern Lambretta fått sitt namn? | 0) En stadsdel i Turin / 1) Floden Lambro / 2) Ett bergspass i Alperna / 3) Grundarens dotter
+fdna-0055 [Japanska märken] Vad var Yamaha världens största tillverkare av innan företaget började bygga motorcyklar 1955? | 0) Vävstolar / 1) Kameror / 2) Symaskiner / 3) Pianon
+fdna-0056 [På två hjul] Till vilket land flyttade den brittiska motorcykeltillverkaren Royal Enfield sin tillverkning? | 0) Taiwan / 1) Kina / 2) Malaysia / 3) Indien
+fdna-0057 [Svenska märken] Vad tillverkade Husqvarna när verksamheten startade 1689? | 0) Gevär / 1) Spisar / 2) Cyklar / 3) Symaskiner
+fdna-0058 [Motorhistoria] Vad kallades Daimlers och Maybachs fordon från 1885, en tidig motorcykel med stödhjul? | 0) Draisin / 1) Motorwagen / 2) Reitwagen / 3) Velociped
+fdna-0059 [Klassiska bilar] Vilken färg hade alla T-Fordar när de massproducerades på löpande band? | 0) Röd / 1) Svart / 2) Grön / 3) Vit
+fdna-0060 [Motorhistoria] Vilket år började Henry Ford masstillverka bilar på löpande band? | 0) 1903 / 1) 1913 / 2) 1896 / 3) 1927
+fdna-0061 [Klassiska bilar] Ungefär hur många T-Fordar tillverkades mellan 1908 och 1927? | 0) 15 miljoner / 1) 50 miljoner / 2) 1,5 miljoner / 3) 5 miljoner
+fdna-0062 [Svenska bilar] Vad står ÖV för i namnet på Volvos första bilmodell, ÖV 4? | 0) Överlandsvagn / 1) Övre Volvo / 2) Öppen vagn / 3) Östgöta vagn
+fdna-0063 [Svenska bilar] Vilket smeknamn har Volvos första bilmodell ÖV 4 fått i efterhand? | 0) Olle / 1) Gustaf / 2) Assar / 3) Jakob
+fdna-0064 [Grundarna] Vilka två män räknas som Volvos grundare? | 0) Philip Wersén och Gustaf Erikson / 1) Assar Gabrielsson och Gustaf Larson / 2) Marcus och Jacob Wallenberg / 3) Gunnar Ljungström och Sixten Sason
+fdna-0065 [Bilaffärer] Vilket amerikanskt bilföretag köpte Volvo Personvagnar 1999? | 0) General Motors / 1) Ford / 2) Chrysler / 3) Tesla
+fdna-0066 [Bilköp] Vilket kinesiskt företag köpte Volvo Personvagnar 2010? | 0) Geely / 1) BYD / 2) Great Wall / 3) SAIC
+fdna-0067 [Svenska bilar] Vilken färg hade alla Saab 92 när modellen var ny? | 0) Röd / 1) Buteljgrön / 2) Svart / 3) Gräddvit
+fdna-0068 [Svenska märken] Vilket år gick Saab Automobile i konkurs? | 0) 2008 / 1) 2009 / 2) 2014 / 3) 2011
+fdna-0069 [Bilstäder] I vilken stad startade serieproduktionen av Saab 92 år 1949? | 0) Linköping / 1) Södertälje / 2) Göteborg / 3) Trollhättan
+fdna-0070 [Lastbilar och bussar] Vilket fabeldjur har Scania i sitt märke? | 0) Enhörning / 1) Grip / 2) Drake / 3) Lindorm
+fdna-0071 [Lastbilar och bussar] Vad tillverkade Vabis, en av Scanias föregångare, när företaget startade 1891? | 0) Lantbruksmaskiner / 1) Järnvägsvagnar / 2) Gevär / 3) Cyklar
+fdna-0072 [Superbilar] Utanför vilken stad tillverkar Koenigsegg sina superbilar? | 0) Trollhättan / 1) Ängelholm / 2) Södertälje / 3) Halmstad
+fdna-0073 [Säkerhet på vägen] Vilken Volvomodell fick 1959 som första serietillverkade bil trepunktsbälte som standard? | 0) Volvo PV 444 / 1) Volvo Amazon / 2) Volvo 140 / 3) Volvo Duett
+fdna-0074 [Svenska bilar] Vilken Volvomodell tillverkades 1974–1993 och blev Volvos mest tillverkade modellserie? | 0) Volvo 240 / 1) Volvo 140 / 2) Volvo Amazon / 3) Volvo 740
+fdna-0075 [Emblem och märken] Vad föreställer Mercedes-Benz logotyp? | 0) En propeller / 1) Fyra ringar / 2) Ett lejon / 3) En treuddig stjärna
+fdna-0076 [Tyska bilar] I vilken stad har BMW sitt huvudkontor? | 0) Stuttgart / 1) Berlin / 2) München / 3) Wolfsburg
+fdna-0077 [Japanska märken] Vilken japansk biltillverkare står bakom lyxmärket Lexus? | 0) Mazda / 1) Toyota / 2) Honda / 3) Nissan
+fdna-0078 [Bilstäder] Vad heter den japanska stad där Toyota har sitt huvudsäte? | 0) Nagoya / 1) Toyota / 2) Osaka / 3) Yokohama
+fdna-0079 [Elbilar] Efter vilken uppfinnare är biltillverkaren Tesla uppkallad? | 0) Nikola Tesla / 1) Michael Faraday / 2) Thomas Edison / 3) Alessandro Volta
+fdna-0080 [Bilmärken] Från vilket land kommer bilmärket SEAT? | 0) Italien / 1) Portugal / 2) Mexiko / 3) Spanien
+fdna-0081 [Bilmärken] Från vilket land kommer bilmärket Škoda? | 0) Polen / 1) Slovakien / 2) Ungern / 3) Tjeckien
+fdna-0082 [Koreanska bilar] I vilket land grundades Hyundai 1947? | 0) Taiwan / 1) Sydkorea / 2) Kina / 3) Japan
+fdna-0083 [Smart idé] Vilket klockföretag var med och skapade bilmärket Smart? | 0) Tissot / 1) Rolex / 2) Omega / 3) Swatch
+fdna-0084 [Tv-bilar] Vilken Volvomodell körde Roger Moore i tv-serien Helgonet? | 0) Volvo 240 / 1) Volvo Amazon / 2) Volvo P1800 / 3) Volvo PV 444
+fdna-0085 [Bilsmeknamn] Vilket smeknamn fick Mercedes-Benz 300 SL efter sina uppåtöppnande dörrar? | 0) Måsvingen / 1) Fjärilen / 2) Svalan / 3) Örnen
+fdna-0086 [Emblem och märken] Vilken fontän i Bologna har gett Maserati dess emblem, en treudd? | 0) Fontana del Moro / 1) Neptunfontänen / 2) Fontana di Trevi / 3) Fontana Maggiore
+fdna-0087 [Superbilar] I vilken region grundade Ettore Bugatti sin biltillverkning 1909? | 0) Lombardiet / 1) Piemonte / 2) Alsace (Elsass) / 3) Bayern
+fdna-0088 [Superbilar] Efter vem har sportbilen Bugatti Veyron fått sitt namn? | 0) Grundarens son / 1) En italiensk ingenjör / 2) En fransk flygpionjär / 3) En fransk racerförare
+fdna-0089 [Bilstäder] I vilken stad grundades Alfa Romeo 1910? | 0) Turin / 1) Bologna / 2) Milano / 3) Neapel
+fdna-0090 [Brittiska bilar] Vem grundade sportbilsmärket Lotus 1952? | 0) John Cooper / 1) Colin Chapman / 2) Bruce McLaren / 3) William Lyons
+fdna-0091 [Småbilar] Vilken bubbelbil med framdörr tillverkade BMW på licens 1955–1962? | 0) Messerschmitt KR200 / 1) Isetta / 2) Heinkel Kabine / 3) Fiat Topolino
+fdna-0092 [Småbilar] Vilken indisk bil från 2008 omtalades som världens billigaste? | 0) Tata Nano / 1) Maruti 800 / 2) Hindustan Ambassador / 3) Mahindra Thar
+fdna-0093 [Klassiska bilar] Vilken bilmodell har tilldelats utmärkelsen Car of the Century? | 0) Volkswagen Bubbla / 1) Citroën DS / 2) T-Forden / 3) Mini
+fdna-0094 [Bilhistoria] Vilken fransman byggde 1769 en ångvagn som räknas som det första maskindrivna fordonet? | 0) Étienne Lenoir / 1) Nicolas-Joseph Cugnot / 2) Joseph Montgolfier / 3) Denis Papin
+fdna-0095 [Bilhistoria] Vad krockade Cugnots ångvagn med 1771, i det som brukar kallas världens första bilkrasch? | 0) En häst / 1) Ett träd / 2) En vägg / 3) En annan vagn
+fdna-0096 [Bilhistoria] Vem körde 1888 den första längre bilturen, från Mannheim till Pforzheim? | 0) Bertha Benz / 1) Carl Benz / 2) Gottlieb Daimler / 3) Wilhelm Maybach
+fdna-0097 [Första bilresan] Var köpte Bertha Benz bränsle under sin berömda biltur 1888? | 0) På värdshus / 1) På apotek / 2) Hos smeder / 3) Hos bönder
+fdna-0098 [Bilhistoria] Vilket år är Carl Benz patent på sin motorvagn daterat? | 0) 1886 / 1) 1876 / 2) 1896 / 3) 1903
+fdna-0099 [Bakom ratten] Vem fick det som räknas som världens äldsta körkort, utfärdat 1888? | 0) Bertha Benz / 1) Carl Benz / 2) Gottlieb Daimler / 3) Henry Ford
+fdna-0100 [Trafikhistoria] Vilket år togs de första trafiksignalerna i drift i Sverige? | 0) 1938 / 1) 1906 / 2) 1950 / 3) 1925
+fdna-0101 [Däck och hjul] Till vad använde John Boyd Dunlop sina första luftfyllda ringar 1887? | 0) En barnvagn / 1) En hästdroska / 2) Sin sons trehjuliga cykel / 3) Sin egen bil
+fdna-0102 [Däck och hjul] Vilket yrke hade däckpionjären John Boyd Dunlop? | 0) Smed / 1) Veterinär / 2) Läkare / 3) Präst
+fdna-0103 [Tunnelbanor] Vad kallas Londons tunnelbana i folkmun? | 0) The Pipe / 1) The Subway / 2) The Tube / 3) The Metro
+fdna-0104 [Spårvagnar] I vilken stad är de manuellt styrda kabelspårvagnarna en välkänd stadssymbol? | 0) Seattle / 1) Boston / 2) Lissabon / 3) San Francisco
+fdna-0105 [Taxi på tre hjul] Vilket trehjuligt motorfordon är vanligt som taxi i Bangkok? | 0) Matatu / 1) Tuk-tuk / 2) Riksha / 3) Jeepney
+fdna-0106 [Kollektivtrafik] Vad kallas en elbuss som får ström från två luftledningar via strömavtagare? | 0) Ledbuss / 1) Trådbuss / 2) Linbuss / 3) Spårbuss
+fdna-0107 [Kollektivtrafik] Vad kallas en bana där tåget går på eller hänger under en enda balk? | 0) Monorail / 1) Bergbana / 2) Maglev / 3) Spårväg
+fdna-0108 [Snabbtåg] Vad heter Tysklands höghastighetståg? | 0) Eurostar / 1) TGV / 2) AVE / 3) ICE
+fdna-0109 [Snabbtåg] I vilket land går höghastighetstågen TGV? | 0) Italien / 1) Belgien / 2) Spanien / 3) Frankrike
+fdna-0110 [Snabbtåg] Mellan vilka städer gick den första TGV-linjen 1981? | 0) Paris och Marseille / 1) Paris och Lille / 2) Paris och Lyon / 3) Lyon och Marseille
+fdna-0111 [Snabbtåg] Vilket snabbtåg går genom tunneln under Engelska kanalen? | 0) Eurostar / 1) Thalys / 2) TGV Lyria / 3) Intercity 125
+fdna-0112 [Tågstationer] Från vilken station i London avgår snabbtågen genom Kanaltunneln till kontinenten? | 0) Euston / 1) St Pancras International / 2) Victoria / 3) Paddington
+fdna-0113 [Berömda tåg] Vilket lyxtåg gick från 1883 mellan Paris och Konstantinopel? | 0) Orientexpressen / 1) Glaciärexpressen / 2) Blå tåget / 3) Nordexpressen
+fdna-0114 [Berömda tåg] Vilken belgare låg bakom lyxtåget som från 1883 gick mellan Paris och Konstantinopel? | 0) George Pullman / 1) Georges Nagelmackers / 2) Ernest Solvay / 3) Thomas Cook
+fdna-0115 [Berömda tåg] Vilket schweiziskt tåg kallas ofta världens långsammaste snabbtåg? | 0) Bernina Express / 1) Glacier Express / 2) Gotthard Panorama Express / 3) Golden Pass Line
+fdna-0116 [Järnvägshistoria] Mellan vilka orter invigdes världens första offentliga järnväg 1825? | 0) Newcastle och Carlisle / 1) Stockton och Darlington / 2) Liverpool och Manchester / 3) London och Birmingham
+fdna-0117 [Ånglok] Vad hette George Stephensons ånglok som drog tåget på världens första offentliga järnväg 1825? | 0) Rocket / 1) Puffing Billy / 2) Novelty / 3) Locomotion
+fdna-0118 [Ånglok] Vilket lok vann lokomotivtävlingen i Rainhill 1829? | 0) Sans Pareil / 1) Novelty / 2) Rocket / 3) Locomotion
+fdna-0119 [Svenska uppfinnare] Vilken svensk uppfinnare ställde upp med loket Novelty i lokomotivtävlingen i Rainhill 1829? | 0) Alfred Nobel / 1) John Ericsson / 2) Nils Ericson / 3) Carl Edvard Norström
+fdna-0120 [Ånglok] Vem byggde världens första fungerande lok för järnvägsdrift, presenterat 1804? | 0) Matthew Murray / 1) James Watt / 2) Richard Trevithick / 3) George Stephenson
+fdna-0121 [Ånglok] Vilken fart blev ångloket Flying Scotsman 1934 det första loket att överskrida? | 0) 125 mph / 1) 80 mph / 2) 60 mph / 3) 100 mph
+fdna-0122 [Rekordfart] Vilket brittiskt lok satte 1938 hastighetsrekordet för ånglok, 202,8 km/h? | 0) Flying Scotsman / 1) Rocket / 2) Mallard / 3) Big Boy
+fdna-0123 [Jättelok] Vad kallas Union Pacifics jättelok som ibland anses vara världens största ånglok? | 0) Iron Horse / 1) The General / 2) Mallard / 3) Big Boy
+fdna-0124 [Spårvidd] Hur bred är normalspår, den vanligaste spårvidden? | 0) 1 668 millimeter / 1) 1 524 millimeter / 2) 1 435 millimeter / 3) 1 067 millimeter
+fdna-0125 [Spårvidd] Vad kallas avståndet mellan rälerna på ett järnvägsspår? | 0) Slipersavstånd / 1) Hjulbas / 2) Banvall / 3) Spårvidd
+fdna-0126 [Framtidståg] Vad kallas tåg som svävar och drivs fram med hjälp av magnetiska krafter? | 0) Hängbana / 1) Kuggstångståg / 2) Monorail / 3) Maglevtåg
+fdna-0127 [Framtidståg] I vilken stad öppnade 2004 en kommersiell maglevlinje med tyska Transrapid? | 0) Tokyo / 1) München / 2) Peking / 3) Shanghai
+fdna-0128 [Tågresor] Till vilken stad går världens högst belägna järnväg, klar hela vägen 2006? | 0) Lhasa / 1) Thimphu / 2) Ürümqi / 3) Katmandu
+fdna-0129 [Bergsbanor] Vad kallas indiska Darjeeling Himalayan Railway ibland på grund av sin smala spårvidd? | 0) Cloud train / 1) Toy train / 2) Snail train / 3) Tea train
+fdna-0130 [Hängbanor] I vilken tysk stad går hängbanan Schwebebahn sedan 1901? | 0) Dortmund / 1) Essen / 2) Wuppertal / 3) Düsseldorf
+fdna-0131 [Hängbanor] Vilket cirkusdjur hoppade 1950 ut från en vagn på en tysk hängbana ner i en flod? | 0) En elefant / 1) En ko / 2) En häst / 3) En björn
+fdna-0132 [Bergsbanor] Vilken schweizisk järnväg räknas som världens brantaste, med upp till 48 procents lutning? | 0) Jungfraubahn / 1) Gornergratbahn / 2) Rigibahn / 3) Pilatusbahn
+fdna-0133 [Bergsbanor] Vad kallas en järnväg där tåget tar sig uppför branta backar med en kuggstång mellan skenorna? | 0) Kuggstångsbana / 1) Smalspårsbana / 2) Linbana / 3) Bergbana
+fdna-0134 [Tunnelbanor] Vilket år invigdes Paris metro? | 0) 1900 / 1) 1889 / 2) 1863 / 3) 1912
+fdna-0135 [Tunnelbanor] Vilket år kördes New Yorks tunnelbana för första gången? | 0) 1925 / 1) 1904 / 2) 1863 / 3) 1890
+fdna-0136 [Tunnelbanor] Vilken stads tunnelbana, öppnad 1935, är känd för stationer med kristallkronor och mosaiker? | 0) Warszawa / 1) Sankt Petersburg / 2) Kiev / 3) Moskva
+fdna-0137 [Tunnelbanor] Vilken stad har världens näst äldsta tunnelbana, öppnad 1896? | 0) Budapest / 1) Paris / 2) Wien / 3) Berlin
+fdna-0138 [Nordiska tunnelbanor] Vad är speciellt med tågen i Köpenhamns metro, som öppnade 2002? | 0) De går under Öresund / 1) De drivs med vätgas / 2) De är förarlösa / 3) De går på gummihjul
+fdna-0139 [Nordiska tunnelbanor] Vilken stad har världens nordligaste tunnelbana? | 0) Sankt Petersburg / 1) Helsingfors / 2) Oslo / 3) Stockholm
+fdna-0140 [Spårvagnar] Vilken stad har Nordens största spårvägssystem? | 0) Helsingfors / 1) Stockholm / 2) Oslo / 3) Göteborg
+fdna-0141 [Spårvagnar] Vilka djur drog Lissabons första spårvagnar 1873? | 0) Mulor / 1) Åsnor / 2) Hästar / 3) Oxar
+fdna-0142 [Spårvagnar] Nära vilken stad öppnade världens första permanenta elektriska spårväg 1881? | 0) Berlin / 1) Paris / 2) Wien / 3) London
+fdna-0143 [Bussar] I vilken stad är de röda dubbeldäckarbussarna av typen Routemaster en symbol? | 0) London / 1) Dublin / 2) Hongkong / 3) Edinburgh
+fdna-0144 [Bussar] Vad kallas en buss med två våningar? | 0) Ledbuss / 1) Boggibuss / 2) Dubbeldäckare / 3) Trådbuss
+fdna-0145 [Bussar] Vad kallas en lång buss som är uppdelad i två sammanfogade delar? | 0) Dubbeldäckare / 1) Minibuss / 2) Ledbuss / 3) Trådbuss
+fdna-0146 [Kollektivtrafik] I vilket land är jeepneyn, en förlängd militärjeep, ett vanligt kollektivtrafikmedel? | 0) Filippinerna / 1) Thailand / 2) Vietnam / 3) Indonesien
+fdna-0147 [Ordets ursprung] Från vilket språk kommer ordet riksha, för en vagn som dras av en person? | 0) Japanska / 1) Thailändska / 2) Kinesiska / 3) Hindi
+fdna-0148 [Taxi] Vem byggde den första motordrivna taxin med taxameter, levererad i Stuttgart 1897? | 0) Ferdinand Porsche / 1) Wilhelm Maybach / 2) Gottlieb Daimler / 3) Carl Benz
+fdna-0149 [Cykelhistoria] Vem visade 1817 upp ett tvåhjuligt sparkfordon som räknas som cykelns föregångare? | 0) Karl Drais / 1) Kirkpatrick MacMillan / 2) Pierre Michaux / 3) John Kemp Starley
+fdna-0150 [Cykelhistoria] Var satte fransmannen Pierre Michaux pedalerna på sin velociped omkring 1861? | 0) På styret / 1) Mellan hjulen med kedja / 2) På bakhjulet / 3) På framhjulet
+fdna-0151 [Cykelhistoria] Efter vad har höghjulingen fått sitt engelska namn penny-farthing? | 0) Två brittiska mynt / 1) Två uppfinnare / 2) Priset för en tur / 3) En gata i London
+fdna-0152 [Cykelhistoria] Vad hette John Kemp Starleys säkerhetscykel från 1885 med kedja och lika stora hjul? | 0) Bianchi / 1) Ordinary / 2) Raleigh / 3) Rover
+fdna-0153 [På två hjul] Vad kallas en cykel byggd för att flera personer ska cykla på den samtidigt? | 0) Trehjuling / 1) Lastcykel / 2) Liggcykel / 3) Tandemcykel
+fdna-0154 [Förkortningar] Vad står förkortningen BMX för? | 0) Bicycle multi-terrain / 1) Bicycle motocross / 2) Bike max extreme / 3) British mountain cross
+fdna-0155 [På två hjul] Vilken cykeltyp är framför allt gjord för att köras i terräng? | 0) Mountainbike / 1) Tandemcykel / 2) Racercykel / 3) Hybridcykel
+fdna-0156 [På två hjul] Vad kallas en trampcykel med en elmotor som förstärker cyklistens trampkraft? | 0) Motorcykel / 1) Elsparkcykel / 2) Elcykel / 3) Moped
+fdna-0157 [Lånecyklar] I vilken stad ställdes 50 vita cyklar ut för fri användning 1965? | 0) Köpenhamn / 1) Stockholm / 2) Paris / 3) Amsterdam
+fdna-0158 [Svenska märken] I vilken stad grundades cykelmärket Monark 1908? | 0) Uppsala / 1) Huskvarna / 2) Varberg / 3) Landskrona
+fdna-0159 [Svenska märken] Var kom cykelmärket Crescent ursprungligen ifrån? | 0) Danmark / 1) Tyskland / 2) USA / 3) England
+fdna-0160 [Antika vägar] Antikens Via Appia var den viktigaste tillfartsvägen söderifrån till vilken stad? | 0) Florens / 1) Rom / 2) Neapel / 3) Pompeji
+fdna-0161 [Motorvägar] Vilken blivande förbundskansler invigde motorvägen Köln–Bonn 1932 som borgmästare i Köln? | 0) Ludwig Erhard / 1) Helmut Schmidt / 2) Willy Brandt / 3) Konrad Adenauer
+fdna-0162 [Motorvägar] I vilket land byggdes de allra första vanliga motorvägarna under 1920-talet? | 0) Italien / 1) Storbritannien / 2) Tyskland / 3) USA
+fdna-0163 [Höger eller vänster] Vilket av dessa länder har vänstertrafik? | 0) Kanada / 1) USA / 2) Australien / 3) Brasilien
+fdna-0164 [Höger eller vänster] I vilket av dessa EU-länder kör man på vänster sida av vägen? | 0) Danmark / 1) Malta / 2) Grekland / 3) Portugal
+fdna-0165 [Höger eller vänster] Varför kör man till vänster i Japan, enligt en vanlig förklaring? | 0) Landet var brittisk koloni / 1) För att följa Kinas regler / 2) USA beslutade det efter kriget / 3) Britter byggde landets första järnväg
+fdna-0166 [Höger eller vänster] Vilken önation bytte från höger- till vänstertrafik 2009? | 0) Samoa / 1) Tonga / 2) Vanuatu / 3) Fiji
+fdna-0167 [Höger eller vänster] Vilket nordiskt land gick över till högertrafik 1968? | 0) Norge / 1) Island / 2) Finland / 3) Danmark
+fdna-0168 [Trafikhistoria] Under vems styre spred sig högertrafiken till fler länder i Europa? | 0) Otto von Bismarck / 1) Karl den store / 2) Napoleon / 3) Ludvig XIV
+fdna-0169 [Trafikhistoria] Hur stor andel röstade för fortsatt vänstertrafik i den svenska folkomröstningen 1955? | 0) 51,2 procent / 1) 64,7 procent / 2) 82,9 procent / 3) 38,4 procent
+fdna-0170 [Bakom ratten] Vilket år infördes körkort i Sverige? | 0) 1936 / 1) 1906 / 2) 1888 / 3) 1923
+fdna-0171 [Bilteknik] Vad gör ABS-systemet i en bil? | 0) Fäller ut krockkudden / 1) Sänker motorns varvtal / 2) Håller avståndet till bilen framför / 3) Hindrar hjulen från att låsa sig
+fdna-0172 [Bilteknik] Vad kallas en bil som drivs av både en förbränningsmotor och en elmotor? | 0) Hybridbil / 1) Gasbil / 2) Vätgasbil / 3) Flexifuelbil
+fdna-0173 [Instrumentpanelen] Vad mäter en vägmätare i en bil? | 0) Bränslenivån / 1) Motorns varvtal / 2) Hur långt bilen har rullat / 3) Bilens hastighet
+fdna-0174 [Bilteknik] Vad kallas det när en vattenfilm mellan däck och vägbana gör att bilen inte går att styra? | 0) Vattenplaning / 1) Överstyrning / 2) Understyrning / 3) Hjulspinn
+fdna-0175 [Under huven] Vad kallas en motor med liggande cylindrar på var sin sida om vevaxeln? | 0) V-motor / 1) Boxermotor / 2) Radmotor / 3) Wankelmotor
+fdna-0176 [Motorcyklar] Från vilket land kommer motorcykeltillverkaren Ducati? | 0) Spanien / 1) Österrike / 2) Frankrike / 3) Italien
+fdna-0177 [Motorcykelmärken] Vilket av dessa motorcykelmärken är japanskt? | 0) Triumph / 1) KTM / 2) Kawasaki / 3) Ducati
+fdna-0178 [Motorcykelmärken] Från vilket land kommer motorcykeltillverkaren KTM? | 0) Schweiz / 1) Österrike / 2) Tyskland / 3) Nederländerna
+fdna-0179 [Malmbanan] Till vilka två hamnar fraktar LKAB järnmalm från Kiruna och Malmberget längs Malmbanan? | 0) Narvik och Umeå / 1) Narvik och Luleå / 2) Bodø och Piteå / 3) Tromsø och Luleå
+fdna-0180 [Nordiska järnvägar] Vad heter den norska delen av Malmbanan? | 0) Dovrebanen / 1) Nordlandsbanen / 2) Ofotbanen / 3) Raumabanen
+fdna-0181 [Svenska järnvägar] Mellan vilka orter gick Inlandsbanan ursprungligen? | 0) Örebro och Luleå / 1) Karlstad och Boden / 2) Kristinehamn och Gällivare / 3) Göteborg och Kiruna
+fdna-0182 [Svenska järnvägar] Vem blev 1856 förste chef för Styrelsen för statens järnvägsbyggnader? | 0) John Ericsson / 1) Adolf Eugène von Rosen / 2) Claes Adelsköld / 3) Nils Ericson
+fdna-0183 [Svenska järnvägar] Vilket år gick det första ånglokdragna persontåget officiellt på järnväg i Sverige? | 0) 1856 / 1) 1836 / 2) 1876 / 3) 1866
+fdna-0184 [Snabbtåg] Vad gör vagnarna på snabbtåget X 2000 i kurvor för passagerarnas komfort? | 0) De bromsar automatiskt / 1) De lutar utåt / 2) De lutar inåt / 3) De sänks ner mot rälsen
+fdna-0185 [Tågresor] Vid vilken station på Bergensbanan spelades isplaneten Hoth in för Star Wars 1979? | 0) Voss / 1) Myrdal / 2) Finse / 3) Geilo
+fdna-0186 [Tågresor] Vilken norsk turistjärnväg går från Myrdal ner till en by vid Aurlandsfjorden? | 0) Rjukanbanen / 1) Ofotbanen / 2) Raumabanen / 3) Flåmsbanan
+fdna-0187 [Spårvidd] Vilken spårvidd, unik för Sverige, har Roslagsbanan? | 0) 891 mm / 1) 600 mm / 2) 1 067 mm / 3) 1 000 mm
+fdna-0188 [Rekordfart] Vilket svenskt bilmärke satte 2017 toppfartsrekord för serietillverkad bil, 447 km/h? | 0) Saab / 1) Polestar / 2) Volvo / 3) Koenigsegg
+fdna-0189 [Svenska smeknamn] Vad kallas Volkswagens skåpbil Typ 2 ofta i Sverige? | 0) Grodan / 1) Hundkojan / 2) Folkabussen / 3) Brödskivan
+fdna-0190 [Svenska fordon] Vad kallades en personbil som byggts om enligt reglerna för jordbruksmaskin? | 0) Folkvagnstraktor / 1) Raggarbil / 2) EPA-traktor / 3) Bondbil
+fdna-0191 [Lastbilar och bussar] I vilken stad har lastbilstillverkaren Scania sitt huvudkontor? | 0) Göteborg / 1) Malmö / 2) Eskilstuna / 3) Södertälje
+fdna-0192 [Nordiska tunnelbanor] Vilken nordisk huvudstad har en tunnelbana som kallas T-banen? | 0) Köpenhamn / 1) Reykjavik / 2) Oslo / 3) Helsingfors
+fdna-0193 [Förkortningar] Vad stod Saab ursprungligen för? | 0) Skandinaviska Aero och Bil / 1) Svenska Automobil AB / 2) Svenska Aeroplan Aktiebolaget / 3) Svenska Allmänna Bilbolaget
+fdna-0194 [Förkortningar] Vad stod det danska järnvägsbolaget DSB ursprungligen för? | 0) Danske Statsbaner / 1) Dansk Spor og Bane / 2) De Sjællandske Baner / 3) Danmarks Store Baner
+fdna-0195 [Spårvidd] Vilken spårvidd har Finlands järnvägar, nästan samma som Rysslands? | 0) 1 435 mm / 1) 1 668 mm / 2) 1 067 mm / 3) 1 524 mm
+fdna-0196 [Nordiska smeknamn] Vilken bil kallades i folkmun Lingonplockare i det svenskspråkiga Finland? | 0) Renault 4 / 1) Volkswagen Typ 1 / 2) Citroën 2CV / 3) Fiat 500
+fdna-0197 [Svenska smeknamn] Vilket smeknamn fick T-Forden eftersom den hoppade på grusvägarna? | 0) Studsfordet / 1) Fordgrodan / 2) Fordloppa / 3) Kängurun
+fdna-0198 [Rekordfart] Vilket år blev Thrust SSC det första landfordonet att officiellt spränga ljudvallen? | 0) 1983 / 1) 1997 / 2) 2005 / 3) 1991
+fdna-0199 [Rekordfart] Vad hette Donald Campbells rekordfarkoster, både bilar och båtar? | 0) Spirit of America / 1) Golden Arrow / 2) Bluebird / 3) Thunderbolt
+fdna-0200 [Trafikhistoria] Vad krävde den brittiska Red Flag Act från 1865 framför motorfordon på vägen? | 0) En klocka som ringde / 1) En lykta även dagtid / 2) En ryttare som blåste i horn / 3) En person som gick före med röd flagga
+fdna-0201 [Vägmärken] Vilken form har stoppskylten i många länder? | 0) Sexhörning / 1) Cirkel / 2) Åttahörning / 3) Triangel
+fdna-0202 [Rekordfart] Vilket land satte 2015 hastighetsrekord för tåg med ett maglevtåg i 603 km/h? | 0) Tyskland / 1) Kina / 2) Frankrike / 3) Japan
+fdna-0203 [Bilsalonger] På vilken bilsalong visades Lamborghini Countach första gången 1971? | 0) Paris / 1) Detroit / 2) Frankfurt / 3) Genève
+fdna-0204 [Fordhistoria] Vilken Fordmodell ersatte T-Forden 1927? | 0) Ford Thunderbird / 1) Ford Model A / 2) Ford Model K / 3) Ford Model B
+fdna-0205 [Traktorer] Under vilket märkesnamn tillverkade Fords bolag traktorer? | 0) Fordmobile / 1) Fordson / 2) Mercury / 3) Lincoln
+fdna-0206 [Bilmodeller] Vilken bilmodell har gett namn åt en hel storleksklass av bilar? | 0) Opel Astra / 1) Toyota Corolla / 2) Ford Focus / 3) Volkswagen Golf
+fdna-0207 [Vägar och korsningar] I vilket land byggdes den första cirkulationsplatsen 1906? | 0) Frankrike / 1) Storbritannien / 2) USA / 3) Tyskland
+fdna-0208 [Vägar och korsningar] Vad kallas en cirkelformad korsning med egna trafikregler, i vardagligt tal rondell? | 0) Cirkulationsplats / 1) Klöverbladskorsning / 2) Trafikplats / 3) Fyrvägskorsning
+fdna-0209 [Järnvägshistoria] Vad uppfann George Pullman 1864? | 0) Sovvagnen / 1) Restaurangvagnen / 2) Tryckluftsbromsen / 3) Järnvägssemaforen
+fdna-0210 [Järnvägshistoria] Vad gjorde det på 1800-talet ohållbart med lokala soltider och drev fram gemensam normaltid? | 0) Ångfartygen / 1) Fabrikerna / 2) Järnvägen / 3) Telegrafen
+fdna-0211 [Kända vägar] Vilka två länder förbinder Karakoramvägen, världens högst belägna asfalterade väg? | 0) Afghanistan och Pakistan / 1) Pakistan och Kina / 2) Indien och Kina / 3) Nepal och Kina
+fdna-0212 [Motorcykelmärken] Vid vilken italiensk sjö ligger Moto Guzzis gamla fabrik? | 0) Gardasjön / 1) Iseosjön / 2) Comosjön / 3) Lago Maggiore
+fdna-0213 [Linbanor] I vilken stad uppfördes den första beskrivna linbanan 1644? | 0) Danzig / 1) Salzburg / 2) Innsbruck / 3) Genua
+fdna-0214 [Lyxbilar] Vilket är Ford Motor Companys lyxbilsmärke? | 0) Cadillac / 1) Lincoln / 2) Buick / 3) Chrysler
+fdna-0215 [I snön] Vad kallas terrängfordonet med larvband och skidor som körs i snö? | 0) Pistmaskin / 1) Snöskoter / 2) Bandvagn / 3) Snöslunga
+fdna-0216 [Elbilar] Vilket företag tillverkar elbilen Model S? | 0) Polestar / 1) BYD / 2) Tesla / 3) Nissan
+fdna-0217 [Italienska bilar] Vilken färg är Ferraris bilar traditionellt lackerade i? | 0) Röd / 1) Silver / 2) Gul / 3) Svart
+fdna-0218 [Karosser] Vad kallas en bil med avtagbart eller nedfällbart tak? | 0) Coupé / 1) Cabriolet / 2) Sedan / 3) Halvkombi
+fdna-0219 [Karosser] Vad kallas en bil med fast tak, oftast två dörrar och sportig form? | 0) Coupé / 1) Kombi / 2) Pickup / 3) Cabriolet
+fdna-0220 [Karosser] Vad kallas en hatchback, en bil med baklucka som är mindre än en kombi, på svenska? | 0) Skåpbil / 1) Halvkombi / 2) Sedan / 3) Kupé
+fdna-0221 [Instrumentpanelen] Vad visar en varvräknare, eller takometer, i en bil? | 0) Bilens hastighet / 1) Körd sträcka / 2) Oljetrycket / 3) Motorns rotationshastighet
+fdna-0222 [Under huven] Vilken färg har dieseltillsatsen AdBlue? | 0) Gul / 1) Blå / 2) Den är färglös / 3) Grön
+fdna-0223 [Före bilen] Vad kallades 1800-talets hästdragna kollektivtrafik på linjer i städerna? | 0) Diligens / 1) Kalesch / 2) Droska / 3) Hästomnibus
+fdna-0224 [Före bilen] Vad kallades den täckta hästvagn som förr befordrade resande och post mellan avlägsna orter? | 0) Kalesch / 1) Droska / 2) Landå / 3) Diligens
+fdna-0225 [Före bilen] I vilken stad gick det 1662 för första gången vagnar i linjetrafik enligt tidtabell? | 0) Amsterdam / 1) London / 2) Rom / 3) Paris
+fdna-0226 [Asiatiska bilar] I vilket land grundades biltillverkaren Proton 1985? | 0) Malaysia / 1) Thailand / 2) Indonesien / 3) Singapore
+fdna-0227 [Tågstationer] Vilken järnvägsstation är världens största räknat i antal plattformar? | 0) Grand Central Terminal / 1) Gare du Nord / 2) Penn Station / 3) Shinjuku
+fdna-0228 [Tågresor] Mellan vilka städer går det australiska fjärrtåget Indian Pacific? | 0) Sydney och Perth / 1) Adelaide och Darwin / 2) Melbourne och Brisbane / 3) Sydney och Darwin
+fdna-0229 [Järnvägshistoria] Vilken amerikan fick 1872 patent på en tryckluftsbroms som blev grund för tågbromsar? | 0) George Pullman / 1) George Westinghouse / 2) Thomas Edison / 3) Cornelius Vanderbilt
+fdna-0230 [Militärfordon] Vad kallas den amerikanska militära terrängbilen HMMWV i dagligt tal? | 0) Stryker / 1) Bradley / 2) Jeep / 3) Humvee
+fdna-0231 [På tivoli] Vad kallas de små eldrivna bilarna man kör och krockar med på nöjesfält? | 0) Minibilar / 1) Trampbilar / 2) Gokartar / 3) Radiobilar
+fdna-0232 [Motorcyklar] Vilken Hondamodell från 1969 var den första japanska motorcykeln med rak fyrcylindrig motor? | 0) Honda Gold Wing / 1) Honda Super Cub / 2) Honda CBR600 / 3) Honda CB750
+fdna-0233 [Tyska motorcyklar] Vad hette BMW:s första motorcykel, tillverkad från 1923? | 0) K100 / 1) R32 / 2) R75 / 3) GS1
+fdna-0234 [På två hjul] Vad kallas en större cykel med flak eller låda för att frakta gods eller barn? | 0) Lastcykel / 1) Racercykel / 2) Liggcykel / 3) Tandemcykel
+fdna-0235 [Filmbilar] Vilken Aston Martin-modell är mest känd från Bondfilmer som Goldfinger? | 0) Vanquish / 1) Vantage / 2) DB5 / 3) DB9
+fdna-0236 [Tv-bilar] Vilken bilmodell liknar den talande bilen KITT i tv-serien Knight Rider? | 0) Chevrolet Camaro / 1) Dodge Charger / 2) Ford Mustang / 3) Pontiac Trans Am
+fdna-0237 [Bilnamn] Vad betyder det tyska bilmärket Volkswagen? | 0) Rikets vagn / 1) Folkmotor / 2) Bilverkstad / 3) Folkvagn
+fdna-0238 [Fransk bilhistoria] Vilken framhjulsdriven Citroënmodell från 1934 blev märkets första storsäljare? | 0) Citroën 2CV / 1) Citroën DS / 2) Citroën Type A / 3) Traction Avant
+fdna-0239 [Elbilar] Vilken japansk elbil började tillverkas 2010 och utsågs till årets bil 2011? | 0) Toyota Prius / 1) Mitsubishi i-MiEV / 2) Nissan Leaf / 3) Honda e
+fdna-0240 [Sportbilar] Vilken tvåsitsig japansk sportbil räknas som världens mest sålda sportbil? | 0) Mazda MX-5 / 1) Toyota GT86 / 2) Honda S2000 / 3) Nissan 350Z
+fdna-0241 [Indiska bilar] Vilken brittisk bil byggde den indiska klassikern Hindustan Ambassador på? | 0) Hillman Minx / 1) Morris Oxford / 2) Ford Anglia / 3) Austin Cambridge
+fdna-0242 [Motorvagnen] Hur många hjul hade Carl Benz självgående motorvagn från 1886? | 0) Två / 1) Sex / 2) Tre / 3) Fyra
+fdna-0243 [Tågresor] Vilket tåg går utan mellanliggande stopp mellan Stockholm C och Arlanda flygplats? | 0) Norrtåg / 1) Upptåget / 2) Arlanda Express / 3) Mälartåg
+fdna-0244 [Bilmärken] Vilket av dessa bilmärken är sydkoreanskt? | 0) Tata / 1) Mazda / 2) Proton / 3) Kia
+fdna-0245 [Franska bilar] Vilket av dessa bilmärken är franskt? | 0) Škoda / 1) Renault / 2) Seat / 3) Fiat
+fdna-0246 [Brittiska bilar] Vilket av dessa sportbilsmärken är brittiskt? | 0) Aston Martin / 1) Maserati / 2) Lancia / 3) Alfa Romeo
+fdna-0247 [Taxi] Vilken färg har New Yorks klassiska taxibilar som får ta upp passagerare i hela staden? | 0) Svart / 1) Vit / 2) Röd / 3) Gul
+fdna-0248 [Nya fordon] Vad kallas det tvåhjuliga, självbalanserande eldrivna fordonet där föraren står upp? | 0) Elsparkcykel / 1) Segway / 2) Kickbike / 3) Gokart
+fdna-0249 [Ånglok] Vilken loktyp var den första användbara? | 0) Diesellok / 1) Gasturbinlok / 2) Ellok / 3) Ånglok
+fdna-0250 [Järnvägshistoria] Vilket företag tillverkade det första elloket år 1879? | 0) Siemens / 1) ASEA / 2) General Electric / 3) AEG

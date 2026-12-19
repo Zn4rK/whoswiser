@@ -1,0 +1,92 @@
+[
+ {
+  "reword": "natb-0173",
+  "because_of": "natb-0247",
+  "note": "says 'halon' (answer of natb-0247)"
+ },
+ {
+  "reword": "natb-0102",
+  "because_of": "natb-0101",
+  "note": "says 'permafrostområden' (answer of natb-0101)"
+ },
+ {
+  "reword": "natb-0030",
+  "because_of": "natb-0256",
+  "note": "'Vilken förkastning' gives away answer Förkastning"
+ },
+ {
+  "reword": "natb-0068",
+  "because_of": "natb-0069",
+  "note": "'en grön variant' gives away answer Grön"
+ },
+ {
+  "reword": "natb-0070",
+  "because_of": "natb-0067",
+  "note": "'korund' in question is the answer of natb-0067"
+ },
+ {
+  "reword": "nata-0029",
+  "because_of": "dju-0058",
+  "note": "'rafflesian ... världens största blomma' gives away Rafflesia"
+ },
+ {
+  "reword": "nata-0097",
+  "because_of": "nata-0096",
+  "note": "'saknar xylem' is the answer of nata-0096"
+ },
+ {
+  "reword": "natb-0019",
+  "because_of": "dju-0090",
+  "note": "'Anak Krakatau' contains the answer Krakatau"
+ },
+ {
+  "reword": "natb-0049",
+  "because_of": "dju-0096",
+  "note": "'superkontinenten Pangea' is the answer of dju-0096"
+ },
+ {
+  "reword": "dju-0096",
+  "because_of": "vet-0137",
+  "note": "'kontinentaldriften' is the answer of vet-0137"
+ },
+ {
+  "reword": "natb-0130",
+  "because_of": "natb-0129",
+  "note": "'kallfront' is the answer of natb-0129"
+ },
+ {
+  "reword": "natb-0134",
+  "because_of": "natb-0229",
+  "note": "'frusen dagg' gives away answer Dagg"
+ },
+ {
+  "reword": "natb-0177",
+  "because_of": "natb-0175",
+  "note": "'hägringen' is the answer of natb-0175"
+ },
+ {
+  "reword": "nata-0153",
+  "because_of": "nata-0152",
+  "note": "'på Borneo' is the answer of nata-0152"
+ },
+ {
+  "reword": "natb-0120",
+  "because_of": "natb-0234",
+  "note": "'orkan' is the answer of natb-0234"
+ },
+ {
+  "reword": "nata-0239",
+  "because_of": "nata-0213",
+  "note": "'pistillens märke' gives away Pistill (and ståndare)"
+ },
+ {
+  "reword": "natb-0246",
+  "because_of": "natb-0222",
+  "note": "'ordet glaciär' is the answer of natb-0222"
+ },
+ {
+  "reword": "nata-0044",
+  "because_of": "nata-0043",
+  "note": "'mykologins fader' is the answer of nata-0043"
+ }
+]

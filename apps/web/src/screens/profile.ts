@@ -101,7 +101,8 @@ export async function profileScreen(app: App): Promise<Screen> {
       cards.forEach((card, i) =>
         void animate(card, [{ opacity: 0, transform: `translateY(24px) rotate(${i ? 3 : -3}deg) scale(0.94)` }, { opacity: 1, transform: "none" }], { duration: 700, delay: 150 + i * 110, easing: ease.spring }),
       );
-      rows.forEach((row, i) => {
+      rows.forEach((row, n) => {
+        const i = Math.min(n, 10); // the rows below the fold arrive together
         void animate(row.el, [{ opacity: 0, transform: "translateY(14px)" }, { opacity: 1, transform: "none" }], { duration: 460, delay: 260 + i * 45, easing: ease.soft });
         if (row.fill) void animate(row.fill, [{ transform: "scaleX(0)" }, { transform: "scaleX(1)" }], { duration: 900, delay: 380 + i * 45, easing: ease.spring });
       });

@@ -1,0 +1,263 @@
+djub-0001 [Hajar] Vilken haj är världens största nu levande rovfisk? | 0) Vithaj / 1) Tigerhaj / 2) Tjurhaj / 3) Makohaj
+djub-0002 [Havets jättar] Vilken fisk räknas som den största nu levande benfisken, med en genomsnittsvikt på över ett ton? | 0) Hälleflundra / 1) Klumpfisk / 2) Svärdfisk / 3) Blåfenad tonfisk
+djub-0003 [Fiskrekord] Vilken fisk är världens längsta benfisk? | 0) Sillkung / 1) Svärdfisk / 2) Arapaima / 3) Europeisk ål
+djub-0004 [Fartfyllt] Vilken fisk med en stor seglande ryggfena kan enligt uppgift simma i 109 km/h? | 0) Segelfisk / 1) Blåfenad tonfisk / 2) Gädda / 3) Makohaj
+djub-0005 [Under ytan] Vad använder svärdfisken sitt långa svärd till? | 0) Försvara sina ägg / 1) Locka till sig honor / 2) Gräva efter mat i sanden / 3) Slå och bedöva bytesfisk
+djub-0006 [Havets jättar] Vilken rocka kan som fullvuxen mäta mer än sju meter mellan vingspetsarna? | 0) Darrocka / 1) Jättemanta / 2) Stingrocka / 3) Knaggrocka
+djub-0007 [Lurig jägare] Vilken fisk lockar till sig byten med ett fiskespöliknande utskott ovanför ögonen? | 0) Marulk / 1) Kummel / 2) Havskatt / 3) Rödspotta
+djub-0008 [Flygande fisk] Vilka fenor använder flygfiskar när de glidflyger ovanför havsytan? | 0) Stjärtfenan / 1) Bröstfenorna / 2) Analfenan / 3) Ryggfenan
+djub-0009 [Platt och listig] Vad händer med det ena ögat hos en plattfisk under uppväxten? | 0) Det blir dubbelt så stort / 1) Det flyttar över till samma sida som det andra / 2) Det sjunker in under huden / 3) Det växer igen och försvinner
+djub-0010 [I akvariet] I vilket land domesticerades guldfisken först? | 0) Japan / 1) Thailand / 2) Kina / 3) Indien
+djub-0011 [Japanska dammar] Vilken fisk är de färgglada koi-fiskarna i japanska dammar en variant av? | 0) Gädda / 1) Sutare / 2) Guldfisk / 3) Karp
+djub-0012 [I akvariet] Vad bygger hanen hos den siamesiska kampfisken i vattenytan inför leken? | 0) En matta av skum / 1) En hög av småsten / 2) En kokong av växtdelar / 3) En grop i sanden
+djub-0013 [Urtida fiskar] Vilka ålliknande djur har en tandförsedd, trattlik sugmun? | 0) Pirålar / 1) Nejonögon / 2) Darrålar / 3) Muränor
+djub-0014 [Slemmigt] Vilka ålliknande havsdjur har upp till 200 slemkörtlar längs kroppens sidor? | 0) Muränor / 1) Nejonögon / 2) Pirålar / 3) Havsålar
+djub-0015 [Giftiga djur] Vilken kamouflerad fisk med giftiga taggar anses vara världens giftigaste fisk? | 0) Stenfisk / 1) Fjärsing / 2) Kirurgfisk / 3) Drakfisk
+djub-0016 [Laxfiskar] Var finns regnbågens ursprungliga utbredningsområde? | 0) Norra Atlanten / 1) Medelhavet / 2) Norra Stilla havet / 3) Östersjön
+djub-0017 [Kalla vatten] Vilken fisk är världens nordligaste sötvattensfisk? | 0) Harr / 1) Gädda / 2) Sik / 3) Fjällröding
+djub-0018 [Ålens liv] Vad kallas de genomskinliga ålungarna som når Europas kuster? | 0) Gulålar / 1) Silverålar / 2) Blankålar / 3) Glasålar
+djub-0019 [Laxens liv] Vad kallas unga laxar som bleknar till silverfärg och vandrar ut i havet? | 0) Besa / 1) Grilse / 2) Stirr / 3) Smolt
+djub-0020 [I akvariet] Hur får guppyn sina ungar? | 0) Honan gömmer äggen i sanden / 1) Den lägger ägg i ett skumbo / 2) Hanen ruvar äggen i munnen / 3) Den föder levande ungar
+djub-0021 [Lyxig rom] Från vilken fiskfamilj kommer rommen i äkta kaviar? | 0) Torskfiskar / 1) Laxfiskar / 2) Störar / 3) Sillfiskar
+djub-0022 [Bläckfiskar] Vilken färg har bläckfiskarnas blod? | 0) Blått / 1) Gult / 2) Grönt / 3) Rött
+djub-0023 [Bläckfiskar] Till vilken djurgrupp hör bläckfiskarna? | 0) Tagghudingar / 1) Kräftdjur / 2) Blötdjur / 3) Nässeldjur
+djub-0024 [Latinska namn] Vad betyder bläckfiskarnas vetenskapliga namn Cephalopoda? | 0) Huvudfoting / 1) Havsspindel / 2) Mjukkropp / 3) Åttaarm
+djub-0025 [Havets jättar] Vilka djur är de största kända ryggradslösa djuren? | 0) Japanska spindelkrabbor / 1) Amerikanska humrar / 2) Jättemusslor / 3) Jättebläckfiskar
+djub-0026 [Bläckfiskar] Vilka bläckfiskar har ett yttre, spiralformat skal med luftfyllda kammare? | 0) Kalmarer / 1) Sepiabläckfiskar / 2) Åttaarmade bläckfiskar / 3) Pärlbåtar
+djub-0027 [Giftiga djur] Vid vilken kontinents kuster lever de mycket giftiga blåringade bläckfiskarna? | 0) Australien / 1) Afrika / 2) Europa / 3) Sydamerika
+djub-0028 [Maneter] Vilka nässeldjur, däribland havsgeting och irukandji, räknas till världens giftigaste djur? | 0) Kubmaneter / 1) Koralldjur / 2) Brännmaneter / 3) Öronmaneter
+djub-0029 [Maneter] Hur många gropögon har en kubmanet? | 0) 8 / 1) 12 / 2) 24 / 3) 2
+djub-0030 [Inte en manet] Vilket manetliknande havsdjur är egentligen en koloni av många sammanlänkade individer? | 0) Portugisisk örlogsman / 1) Öronmanet / 2) Kubmanet / 3) Röd brännmanet
+djub-0031 [Djurstammar] Till vilken djurstam hör både maneter och koraller? | 0) Tagghudingar / 1) Nässeldjur / 2) Svampdjur / 3) Blötdjur
+djub-0032 [Korallrev] Vilket är världens största system av korallrev? | 0) Stora barriärrevet / 1) Nya Kaledoniens barriärrev / 2) Röda havets korallrev / 3) Belizes barriärrev
+djub-0033 [Havets igelkottar] Vilket landdjur har gett sjöborrarna smeknamnet havets ...? | 0) Bältdjur / 1) Myrpiggsvin / 2) Piggsvin / 3) Igelkottar
+djub-0034 [Djurstammar] Till vilken djurstam hör sjöborrar? | 0) Svampdjur / 1) Blötdjur / 2) Nässeldjur / 3) Tagghudingar
+djub-0035 [Enkla djur] Vilken djurstam räknas som den mest primitiva typen av flercelliga djur? | 0) Nässeldjur / 1) Svampdjur / 2) Tagghudingar / 3) Plattmaskar
+djub-0036 [På stranden] Vad bär eremitkräftan runt sin mjuka bakkropp som skydd? | 0) Tång som den klistrar ihop / 1) En kokong av sand och slem / 2) Ett skal från en död snäcka / 3) Ett eget skal av kalk
+djub-0037 [Långt liv] Vilken mussla från Nordatlanten har hittats i exemplar som var över 400 år gamla? | 0) Hjärtmussla / 1) Islandsmussla / 2) Ostron / 3) Blåmussla
+djub-0038 [Fastsittande] Till vilken djurgrupp hör havstulpanerna som sitter fast på klippor och båtskrov? | 0) Tagghudingar / 1) Blötdjur / 2) Kräftdjur / 3) Nässeldjur
+djub-0039 [Korallrev] Vilka musslor på korallrev kan bli över 1,2 meter långa och väga över 200 kilo? | 0) Pilgrimsmusslor / 1) Blåmusslor / 2) Jättemusslor / 3) Ostron
+djub-0040 [Levande fossil] Vilka havslevande leddjur med blått blod är avlägset släkt med spindlar? | 0) Dolksvansar / 1) Strandkrabbor / 2) Havstulpaner / 3) Eremitkräftor
+djub-0041 [Högljutt] Vilket litet kräftdjur kan med sin förstorade klo skapa en smäll på upp till 218 decibel? | 0) Hummer / 1) Eremitkräfta / 2) Pistolräka / 3) Strandkrabba
+djub-0042 [Fiskens sinnen] Vilket sinnesorgan längs kroppen hjälper fiskar att känna rörelser och tryckförändringar i vattnet? | 0) Sidolinjeorganet / 1) Fettfenan / 2) Gälbågarna / 3) Simblåsan
+djub-0043 [Levande ljus] Vad kallas det när levande organismer själva alstrar ljus? | 0) Fotosyntes / 1) Fluorescens / 2) Fosforescens / 3) Bioluminiscens
+djub-0044 [Pärlor] Vilka djur skapar pärlor? | 0) Sjöborrar / 1) Musslor / 2) Koraller / 3) Sjöstjärnor
+djub-0045 [Sjöstjärnor] Hur äter en sjöstjärna en mussla som den har bänt upp? | 0) Den spottar in sin mage i musslan / 1) Den borrar ett hål med tungan / 2) Den löser upp skalet med syra / 3) Den krossar skalet med tänderna
+djub-0046 [Korallrevets fiskar] Vad kan den största hanen hos clownfiskar göra om den dominanta honan dör? | 0) Ruva äggen i munnen / 1) Lämna anemonen för gott / 2) Byta färg till svart / 3) Byta kön
+djub-0047 [Sjöhästar] I vilken ställning simmar sjöhästar? | 0) Liggande på sidan / 1) Upp och ner / 2) På rygg / 3) Upprätt
+djub-0048 [Insektskroppen] På vilken kroppsdel sitter en fullbildad insekts ben? | 0) Både mellan- och bakkroppen / 1) Mellankroppen / 2) Bakkroppen / 3) Huvudet
+djub-0049 [Ordets ursprung] Vad betyder insekternas latinska namn insecta? | 0) Liten flygare / 1) Uppdelat / 2) Sexbent / 3) Krypande
+djub-0050 [Spindlar] Var på spindelns kropp sitter spinnvårtorna som tillverkar silke? | 0) Under frambenen / 1) Vid käkarna / 2) Bak på bakkroppen / 3) På huvudets ovansida
+djub-0051 [Giftiga djur] Vilken form har den röda fläcken på undersidan av svarta änkans bakkropp? | 0) Timglas / 1) Kors / 2) Stjärna / 3) Hjärta
+djub-0052 [Under ytan] Hur kan vattenspindeln leva under vatten fast den andas luft? | 0) Den tar upp syre genom huden / 1) Den andas genom ett rör / 2) Den samlar luft i ett nät / 3) Den har gälar
+djub-0053 [Svenska spindlar] Vilken är Sveriges största spindelart sett till bakkroppen? | 0) Korsspindel / 1) Vargspindel / 2) Krabbspindel / 3) Husspindel
+djub-0054 [Spindlar] Vilken spindelfamilj har bäst syn av alla spindlar? | 0) Hoppspindlar / 1) Krabbspindlar / 2) Vargspindlar / 3) Hjulspindlar
+djub-0055 [Inte spindlar] Vilka åttabenta spindeldjur kan varken producera gift eller silke? | 0) Hoppspindlar / 1) Lockespindlar / 2) Krabbspindlar / 3) Fågelspindlar
+djub-0056 [Håriga spindlar] Vad kan många fågelspindlar slunga iväg mot en angripare? | 0) Brännhår / 1) Små sandkorn / 2) Klibbiga silkestrådar / 3) Giftdroppar
+djub-0057 [Skorpioner] Hur skyddar skorpionhonan sina nyfödda ungar? | 0) Hon spinner in dem i en kokong / 1) Hon gräver ner dem i sanden / 2) Hon bär dem i munnen / 3) Hon bär dem på ryggen
+djub-0058 [Urgamla djur] Ungefär hur länge har skorpioner funnits på jorden? | 0) Över 400 miljoner år / 1) Cirka en miljard år / 2) Cirka 65 miljoner år / 3) Cirka 10 miljoner år
+djub-0059 [Myrornas trädgård] Vad använder bladskärarmyror de insamlade bladbitarna till? | 0) Att bygga tak över boet / 1) Att mata larverna direkt / 2) Att täta boet mot regn / 3) Att odla svamp som de äter
+djub-0060 [Getingar] Varför kan en geting sticka flera gånger? | 0) Gadden växer ut igen / 1) Gadden saknar hullingar / 2) Giftet fylls på direkt / 3) Den har flera gaddar
+djub-0061 [I bikupan] Vad matas framför allt de larver som ska bli bidrottningar med? | 0) Bivax / 1) Drottninggelé / 2) Honung / 3) Pollen
+djub-0062 [Biets kropp] Var sitter honungsbiets vaxkörtlar? | 0) På undersidan av bakkroppen / 1) Vid käkarna i munnen / 2) Under vingfästena / 3) På bakbenens insida
+djub-0063 [I bikupan] Vad kallas den utvidgade del av matstrupen där honungsbiet förvarar nektar? | 0) Vaxsäcken / 1) Kräván / 2) Honungsmagen / 3) Pollenkorgen
+djub-0064 [Getingar] Vilken är den största samhällsbyggande getingen i Europa? | 0) Bålgeting / 1) Tysk geting / 2) Vanlig geting / 3) Skogsgeting
+djub-0065 [Humlor] Hur varm måste humlans mellankropp vara för att den ska kunna flyga? | 0) Över 30 °C / 1) Över 10 °C / 2) Över 20 °C / 3) Över 45 °C
+djub-0066 [Fjärilar] Vad betyder fjärilarnas vetenskapliga namn Lepidoptera? | 0) Färgade vingar / 1) Mjuka vingar / 2) Fjälliga vingar / 3) Lätta vingar
+djub-0067 [Jättefjärilar] Vilken sydostasiatisk fjäril är en av världens största med en vingbredd på omkring 25 centimeter? | 0) Svalstjärt / 1) Amiral / 2) Atlasspinnare / 3) Påfågelöga
+djub-0068 [Fjärilar] Vilken stor fjäril är känd för att ta honung från bikupor? | 0) Påfågelöga / 1) Citronfjäril / 2) Dödskallesvärmare / 3) Atlasspinnare
+djub-0069 [Kort liv] Vilka insekter har så förkrympta mundelar att de inte äter alls som vuxna? | 0) Myggor / 1) Trollsländor / 2) Dagsländor / 3) Gräshoppor
+djub-0070 [Trollsländor] Vad kallas trollsländenymfens ombildade underläpp som den griper byten med? | 0) Fångstmask / 1) Gripklo / 2) Sugsnabel / 3) Käktång
+djub-0071 [Trollsländor] Var lever trollsländornas nymfer? | 0) I myrstackar / 1) I ruttnande trä / 2) I marken / 3) I vatten
+djub-0072 [Sommarkväll] Hur frambringar syrsan sitt sjungande ljud? | 0) Blåser luft genom andningshålen / 1) Gnider bakbenen mot vingarna / 2) Gnider täckvingarna mot varandra / 3) Vibrerar en hinna på bakkroppen
+djub-0073 [Bönsyrsor] Vad har hos bönsyrsor omvandlats till kloförsedda fångstredskap? | 0) Käkarna / 1) Det främre benparet / 2) Antennerna / 3) Det bakre benparet
+djub-0074 [Släktband] Vilka insekter är termiterna närmast besläktade med? | 0) Getingar / 1) Myror / 2) Kackerlackor / 3) Bin
+djub-0075 [Söt belöning] Vad kallas den söta vätska som bladlöss utsöndrar och som myror gärna äter? | 0) Honungsdagg / 1) Kåda / 2) Mjöldagg / 3) Nektar
+djub-0076 [Fällor i sanden] Vad gör myrlejonet, larven till en myrlejonslända, för att fånga myror? | 0) Gräver trattformiga gropar i sand / 1) Lurar dem med doftämnen / 2) Spinner klibbiga nät / 3) Bygger små torn av lera
+djub-0077 [Lång väntan] Hur lång tid kan utvecklingen till vuxen insekt som längst ta hos vissa cikador? | 0) 17 år / 1) 7 år / 2) 30 år / 3) 3 år
+djub-0078 [Kamouflage] Hur förökar sig många arter av vandrande pinnar som nästan bara består av honor? | 0) Knoppning / 1) Delning / 2) Äggläggning i par / 3) Jungfrufödsel
+djub-0079 [Skalbaggar] Vilken insektsordning är den artrikaste i hela djurriket? | 0) Fjärilar / 1) Steklar / 2) Skalbaggar / 3) Tvåvingar
+djub-0080 [Nyckelpigor] Hur många svarta prickar har varje täckvinge hos en sjuprickig nyckelpiga? | 0) Två / 1) Fyra / 2) Tre / 3) Sju
+djub-0081 [Lysande djur] Vad för slags djur är en lysmask? | 0) Fluga / 1) Skalbagge / 2) Daggmask / 3) Fjärilslarv
+djub-0082 [Jättebaggar] Vilka afrikanska skalbaggar hör till de största insekterna räknat i storlek, volym och vikt? | 0) Ekoxar / 1) Goliatbaggar / 2) Titanbaggar / 3) Herkulesbaggar
+djub-0083 [Jättebaggar] Vad får herkulesbaggens skal att skifta mellan grönt och svart? | 0) Dagsljuset / 1) Luftfuktigheten / 2) Temperaturen / 3) Födan
+djub-0084 [Forntida Egypten] Vilken skalbagge hölls helig av de gamla egyptierna? | 0) Lysmask / 1) Pillerbagge / 2) Nyckelpiga / 3) Ekoxe
+djub-0085 [Folktro] Vad ansågs tordyveln vara i svensk folktro? | 0) En lyckobringare / 1) Ett olyckstecken / 2) Häxornas budbärare / 3) Ett tecken på regn
+djub-0086 [Nyckelpigor] Vilket är det vanligaste bytet för större arter av nyckelpigor? | 0) Bladlöss / 1) Fjärilslarver / 2) Myggor / 3) Myror
+djub-0087 [Flugor] Vad har flugornas bakre vingpar omvandlats till? | 0) Vingfjäll / 1) Svängkolvar / 2) Antenner / 3) Täckvingar
+djub-0088 [Smittspridare] Vilket myggsläkte sprider malaria? | 0) Culex / 1) Glossina / 2) Anopheles / 3) Aedes
+djub-0089 [Smittspridare] Vilken sjukdom sprids av tsetseflugor i Afrika? | 0) Sömnsjuka / 1) Gula febern / 2) Malaria / 3) Denguefeber
+djub-0090 [I labbet] Vilken liten fluga är en av de mest använda modellorganismerna inom biologin? | 0) Spyfluga / 1) Husfluga / 2) Bananfluga / 3) Tsetsefluga
+djub-0091 [Smittspridare] Vilken sjukdom kan råttloppor och pestloppor föra över till människor? | 0) Sömnsjuka / 1) Böldpest / 2) Borrelia / 3) Malaria
+djub-0092 [På vattenytan] Vad gör att skräddarna kan gå på vattenytan? | 0) Små simblåsor / 1) Luftbubblor under fötterna / 2) Vattnets ytspänning / 3) Snabba vingslag
+djub-0093 [Ormar] Vad har ormar, i motsats till de flesta ödlor, över ögonen? | 0) Rörliga ögonlock av hud / 1) Inget skydd alls över ögonen / 2) Ett tredje ögonlock av brosk / 3) Sammanvuxna och genomskinliga ögonlock
+djub-0094 [Ormskelettet] Vilket av dessa ben saknar ormar? | 0) Ryggkotor / 1) Skalleben / 2) Revben / 3) Bröstben
+djub-0095 [Giftormar] Vilken är världens största giftorm? | 0) Kungskobra / 1) Gabonhuggorm / 2) Svart mamba / 3) Inlandstaipan
+djub-0096 [Ormrekord] Vilken orm är världens längsta? | 0) Kungskobra / 1) Tigerpyton / 2) Nätpyton / 3) Grön anakonda
+djub-0097 [Giftormar] Vad har den svarta mamban fått sitt namn efter? | 0) Den svarta färgen på tungan / 1) Den svarta färgen på insidan av munnen / 2) Den svarta färgen på fjällen / 3) Den svarta färgen på ögonen
+djub-0098 [Skallror] Vad händer med skallerormens skallra vid varje skinnömsning? | 0) Den faller av och växer ut igen / 1) Den byter färg / 2) Den får ett nytt segment / 3) Den krymper
+djub-0099 [Krokodildjur] Vilket krokodildjur med mycket smal nos lever främst i floden Ganges? | 0) Nilkrokodil / 1) Kajman / 2) Gavial / 3) Mississippialligator
+djub-0100 [Krokodildjur] Hur skiljer sig alligatorernas huvud från krokodilernas? | 0) Smalare och längre / 1) Saknar synliga tänder / 2) Bredare och kortare / 3) Har horn ovanför ögonen
+djub-0101 [Krokodildjur] I vilket asiatiskt land lever en av världens bara två alligatorarter? | 0) Indien / 1) Thailand / 2) Kina / 3) Indonesien
+djub-0102 [Sköldpaddor] Vad kallas den undre, ganska platta delen av sköldpaddans skal? | 0) Halssköld / 1) Stjärtsköld / 2) Buksköld / 3) Ryggsköld
+djub-0103 [Sköldpaddor] Hur många tänder har en sköldpadda? | 0) Omkring 20 / 1) Över 100 / 2) Omkring 50 / 3) Inga
+djub-0104 [Sista i sitt slag] Vad kallades den jättesköldpadda från ön Pinta som var den sista av sin art och dog 2012? | 0) Ensamme George / 1) Harriet / 2) Gamle Darwin / 3) Jonathan
+djub-0105 [Galápagos] På vilka öar lever havsleguanen, den enda nutida ödla som hämtar sin föda i havet? | 0) Seychellerna / 1) Hawaiiöarna / 2) Kanarieöarna / 3) Galápagosöarna
+djub-0106 [Salt i maten] Hur gör sig havsleguanen av med överflödigt salt från födan? | 0) Genom att dricka sötvatten / 1) Med svansens fjäll / 2) Via huden när den solar / 3) Från körtlar vid nosen
+djub-0107 [Gå på vatten] Vilka ödlor är kända för att kunna springa på bakbenen över vattenytor? | 0) Kragödlor / 1) Basilisker / 2) Geckoödlor / 3) Kameleonter
+djub-0108 [Giftiga ödlor] Vilken giftig ödla lever i sydvästra USA och nordvästra Mexiko? | 0) Gilaödla / 1) Kragödla / 2) Komodovaran / 3) Grön leguan
+djub-0109 [Australiens djur] Den australiska taggagamen kan äta upp till 2 500 av vilka djur under en måltid? | 0) Gräshoppor / 1) Skorpioner / 2) Myror / 3) Spindlar
+djub-0110 [Ödlor] Vad kallas ödlors förmåga att släppa svansen för att komma undan fiender? | 0) Metamorfos / 1) Regeneration / 2) Mimikry / 3) Autotomi
+djub-0111 [Kameleonter] Vad är speciellt med kameleontens ögon? | 0) De sitter på stjälkar / 1) De rör sig oberoende av varandra / 2) De ser bara i svartvitt / 3) De saknar pupiller
+djub-0112 [Kameleonter] Var finns nästan hälften av världens kameleontarter? | 0) Indien / 1) Australien / 2) Borneo / 3) Madagaskar
+djub-0113 [Huggormen] Vilket mönster har huggormen oftast längs ryggen? | 0) Ljusa längsgående streck / 1) Ett mörkt sicksackband / 2) Röda tvärränder / 3) Gula fläckar i nacken
+djub-0114 [Ormungar] Vad kallas huggormens ungar? | 0) Äspingar / 1) Ormlingar / 2) Kräk / 3) Slingor
+djub-0115 [Nordliga ödlor] Vad gör skogsödlan i större delen av sitt utbredningsområde, till skillnad från de flesta ödlor? | 0) Lever i vatten / 1) Ruvar sina ägg / 2) Saknar ben / 3) Föder levande ungar
+djub-0116 [Varaner] I vilket land lever komodovaranen? | 0) Malaysia / 1) Papua Nya Guinea / 2) Filippinerna / 3) Indonesien
+djub-0117 [Varaner] I vilka fåglars övergivna bon lägger komodovaranen sina ägg? | 0) Kasuarer / 1) Strutsar / 2) Storfothöns / 3) Pelikaner
+djub-0118 [Groddjur] Vad betyder ordet amfibie ungefär? | 0) Hal hud / 1) Dubbelt levande / 2) Vattenkrypare / 3) Fyrfotad
+djub-0119 [Groddjur] Hur kan groddjur ta upp syre förutom med lungorna? | 0) Genom ögonen / 1) Genom hudandning / 2) Genom tarmen / 3) Genom svansen
+djub-0120 [Invasiva arter] Varför infördes agapaddan till Australien 1935? | 0) Som husdjur i trädgårdsdammar / 1) För att äta upp invasiva kaniner / 2) För att utvinna gift till medicin / 3) För att bekämpa skadedjur i sockerrörsodlingar
+djub-0121 [Färgglada grodor] Var är pilgiftsgrodorna inhemska? | 0) Sydostasien och Australien / 1) Centralamerika och Sydamerika / 2) Sydeuropa och Nordafrika / 3) Afrika och Madagaskar
+djub-0122 [Giftiga djur] Vilken liten colombiansk groda räknas allmänt som världens giftigaste ryggradsdjur? | 0) Gyllene kokoigiftgroda / 1) Blå pilgiftsgroda / 2) Rödögd lövgroda / 3) Agapadda
+djub-0123 [Genomskinligt] Vad kan man se genom glasgrodornas genomskinliga bukhud? | 0) Hjärtat, tarmen och äggen / 1) Bara skelettet / 2) Gälarna och lungorna / 3) Hjärnan och ryggmärgen
+djub-0124 [Groddjursrekord] Vilket djur anses vara världens största groddjur? | 0) Kinesisk jättesalamander / 1) Goliatgroda / 2) Agapadda / 3) Axolotl
+djub-0125 [I grottans mörker] I vilket land lever den blinda grottsalamandern olm framför allt? | 0) Grekland / 1) Schweiz / 2) Norge / 3) Slovenien
+djub-0126 [Evig larv] Vad är speciellt med den vuxna axolotln jämfört med de flesta andra salamandrar? | 0) Den lägger ägg på land / 1) Den lever i saltvatten / 2) Den behåller larvformen hela livet / 3) Den saknar helt lungor
+djub-0127 [T. rex] Hur många brukbara fingrar hade Tyrannosaurus på sina små framben? | 0) Tre / 1) Fem / 2) Två / 3) Fyra
+djub-0128 [Dinosaurier] Vilken dinosaurie tros ha haft det starkaste bettet av alla landlevande djur? | 0) Spinosaurus / 1) Tyrannosaurus / 2) Velociraptor / 3) Allosaurus
+djub-0129 [T. rex] På vilken kontinent har fossil av Tyrannosaurus rex påträffats? | 0) Nordamerika / 1) Sydamerika / 2) Afrika / 3) Asien
+djub-0130 [Dinosaurier] I vilket nuvarande land levde Velociraptor för 70–75 miljoner år sedan? | 0) Kanada / 1) Argentina / 2) Mongoliet / 3) USA
+djub-0131 [Fossilfynd] Vilken dinosaurie ligger fossiliserad i strid med en Velociraptor i ett berömt fynd från Mongoliet? | 0) Triceratops / 1) Protoceratops / 2) Oviraptor / 3) Stegosaurus
+djub-0132 [Dinosaurier] Vad åt den enorma dinosaurien Spinosaurus främst? | 0) Växter / 1) Insekter / 2) Fisk / 3) Ägg
+djub-0133 [Rovdinosaurier] Vilken dinosaurie är den längsta kända theropoden, alltså köttätande tvåbent dinosaurie? | 0) Giganotosaurus / 1) Tyrannosaurus / 2) Allosaurus / 3) Spinosaurus
+djub-0134 [Långhalsar] Ungefär hur lång kunde den växtätande dinosaurien Diplodocus bli? | 0) Upp till 30 meter / 1) Upp till 60 meter / 2) Upp till 5 meter / 3) Upp till 10 meter
+djub-0135 [Pansardinosaurier] Vilken bepansrad växtätare hade en tydligt klubbformad svans? | 0) Iguanodon / 1) Ankylosaurus / 2) Triceratops / 3) Stegosaurus
+djub-0136 [Dinosauriehistoria] Vilken växtätande dinosaurie blev tillsammans med Megalosaurus den första som fick ett namn? | 0) Stegosaurus / 1) Iguanodon / 2) Brachiosaurus / 3) Triceratops
+djub-0137 [Dinosauriehistoria] I vilket land hittades Megalosaurus, en av de allra först beskrivna dinosaurierna? | 0) England / 1) Frankrike / 2) Tyskland / 3) USA
+djub-0138 [Dinosauriernamn] Vad betyder namnet Maiasaura? | 0) God moder-ödla / 1) Ödla från maj / 2) Stor jätteödla / 3) Majestätisk ödla
+djub-0139 [Fel om dinosaurien] Vilken dinosaurie fick ett namn som betyder äggtjuv, fast äggen den låg vid visade sig vara dess egna? | 0) Oviraptor / 1) Maiasaura / 2) Protoceratops / 3) Velociraptor
+djub-0140 [Kammar och horn] Vad hade Parasaurolophus på huvudet? | 0) Tre långa horn / 1) En benig krage / 2) En lång rörformad kam / 3) Ett par stora plattor
+djub-0141 [Hårda huvuden] Vilken dinosaurie hade en skalle av mycket tjockt ben? | 0) Parasaurolophus / 1) Pachycephalosaurus / 2) Compsognathus / 3) Iguanodon
+djub-0142 [Små dinosaurier] Vilken liten köttätande dinosaurie från Tyskland och Frankrike har blivit känd som en av de minsta dinosaurierna? | 0) Megalosaurus / 1) Compsognathus / 2) Spinosaurus / 3) Allosaurus
+djub-0143 [Dinosaurier] Under vilken period levde Allosaurus? | 0) Jura / 1) Trias / 2) Krita / 3) Perm
+djub-0144 [Rovdinosaurier] På vilken kontinent levde den enorma rovdinosaurien Giganotosaurus? | 0) Asien / 1) Nordamerika / 2) Afrika / 3) Sydamerika
+djub-0145 [Dinosauriernamn] Vilken fågelliknande dinosaurie har ett namn som betyder förskräcklig klo? | 0) Velociraptor / 1) Iguanodon / 2) Allosaurus / 3) Deinonychus
+djub-0146 [Urtidens himmel] Vilken flygödla räknas som sannolikt den största varelse som någonsin flugit? | 0) Quetzalcoatlus / 1) Pteranodon / 2) Rhamphorhynchus / 3) Pterodactylus
+djub-0147 [Fossiljägare] Vilken brittisk fossilsamlare, född 1799 i Lyme Regis, gjorde berömda fynd av fisködlor? | 0) Mary Anning / 1) William Buckland / 2) Gideon Mantell / 3) Charles Lyell
+djub-0148 [Havsreptiler] Efter vilken flod har den utdöda havsödlan Mosasaurus fått sitt namn? | 0) Themsen / 1) Rhen / 2) Seine / 3) Meuse
+djub-0149 [Jordens historia] Vilka tre perioder omfattar mesozoikum, dinosauriernas tid? | 0) Trias, jura och krita / 1) Perm, trias och jura / 2) Kambrium, ordovicium och silur / 3) Jura, krita och paleogen
+djub-0151 [Nedslaget] Hur stor diameter tros meteoriten som skapade Chicxulubkratern ha haft? | 0) 100 km / 1) 1 km / 2) 10 km / 3) 100 meter
+djub-0152 [Urtidens jättar] Ungefär hur lång kan den utdöda hajen megalodon ha blivit? | 0) Uppemot 40 meter / 1) Uppemot 5 meter / 2) Uppemot 100 meter / 3) Uppemot 15 meter
+djub-0153 [Urtidens hav] Vilka utdöda havslevande leddjur levde i nästan 300 miljoner år, från kambrium till perm? | 0) Ammoniter / 1) Dolksvansar / 2) Trilobiter / 3) Belemniter
+djub-0154 [Inte en dinosaurie] Vad var den segelryggade Dimetrodon, som ofta misstas för en dinosaurie? | 0) En tidig flygödla / 1) En havslevande fisködla / 2) En förfader till krokodilerna / 3) Ett däggdjurslikt kräldjur
+djub-0155 [Från vatten till land] Vilket djur från devon för 375 miljoner år sedan räknas som en länk mellan fiskar och fyrfota landdjur? | 0) Dimetrodon / 1) Archaeopteryx / 2) Tiktaalik / 3) Trilobit
+djub-0156 [Urtidens hav] Vilka utdöda havsdjur, ofta med spiralskal, var bläckfiskar som dog ut vid slutet av krita? | 0) Trilobiter / 1) Sjöliljor / 2) Ammoniter / 3) Armfotingar
+djub-0157 [Jätteormen] I vilket land hittades fossil av jätteormen Titanoboa? | 0) Venezuela / 1) Colombia / 2) Peru / 3) Brasilien
+djub-0158 [Istidens djur] Vilket nu levande djur påminde den utdöda jätten Glyptodon om? | 0) Bältdjur / 1) Myrkott / 2) Noshörning / 3) Piggsvin
+djub-0159 [Istidens djur] Vilket slags djur var den sex meter långa Megatherium i Sydamerika? | 0) Jättesengångare / 1) Jättebältdjur / 2) Jättebäver / 3) Jättemyrslok
+djub-0160 [Sabeltänder] Till vilken djurfamilj hörde den sabeltandade Smilodon? | 0) Björnar / 1) Hunddjur / 2) Kattdjur / 3) Hyenor
+djub-0161 [Fossilforskning] Vad kallas den som studerar förhistoriskt liv och fossil? | 0) Arkeolog / 1) Paleontolog / 2) Antropolog / 3) Geolog
+djub-0162 [Fossilforskning] Vad är en koprolit? | 0) Fossiliserad avföring / 1) Ett fossilt dinosaurieägg / 2) En förstenad tand / 3) Ett fossilt fotspår
+djub-0163 [Fångad i tiden] I vilken fossil kåda kan man hitta inneslutna insekter från urtiden? | 0) Gagat / 1) Bärnsten / 2) Obsidian / 3) Pärlemor
+djub-0164 [Massutdöenden] Vilket är det största massutdöendet i jordens historia? | 0) Ordovicium–silur-utdöendet / 1) Krita–paleogen-utdöendet / 2) Trias–jura-utdöendet / 3) Perm–trias-utdöendet
+djub-0165 [Livets explosion] För ungefär hur länge sedan inträffade den kambriska explosionen av komplext djurliv? | 0) Cirka 250 miljoner år sedan / 1) Cirka 66 miljoner år sedan / 2) Cirka 4 miljarder år sedan / 3) Cirka 540 miljoner år sedan
+djub-0166 [Fossilplatser] I vilket land ligger Burgesskiffern med sina välbevarade fossil från kambrium? | 0) Kanada / 1) USA / 2) Kina / 3) Australien
+djub-0167 [Jätteinsekter] Vilka nu levande insekter liknade och var släkt med jätteinsekten Meganeura från karbon? | 0) Fjärilar / 1) Trollsländor / 2) Gräshoppor / 3) Bin
+djub-0168 [Jätteinsekter] Vilket slags djur var den jättelika Arthropleura från karbon? | 0) Mångfoting / 1) Skorpion / 2) Spindel / 3) Trollslända
+djub-0169 [Urtidens hav] Vilket slags djur var den 4,6 meter långa Archelon från krita? | 0) Krokodil / 1) Havssköldpadda / 2) Fisködla / 3) Haj
+djub-0170 [Dinosauriegrupper] Till vilken av dinosauriernas två huvudgrupper hörde de långhalsade sauropoderna? | 0) Ödlehöftade dinosaurier / 1) Flygödlor / 2) Fisködlor / 3) Fågelhöftade dinosaurier
+djub-0171 [Expeditioner] I vilken öken hittade Roy Chapman Andrews i början av 1900-talet ett bo med dinosaurieägg? | 0) Sahara / 1) Kalahari / 2) Atacamaöknen / 3) Gobiöknen
+djub-0172 [Benkriget] Vilka två paleontologer var rivaler i det så kallade benkriget i slutet av 1800-talet? | 0) Cuvier och Lamarck / 1) Marsh och Cope / 2) Owen och Mantell / 3) Ostrom och Huxley
+djub-0173 [Benkriget] Vilket misstag hade Cope gjort i sin rekonstruktion av havsödlan Elasmosaurus? | 0) Den hade fått vingar / 1) Huvudet satt i fel ände / 2) Svansen var för kort / 3) Benen satt baklänges
+djub-0174 [Fåglarnas förfäder] Vilken paleontolog visade på 1960-talet att dinosaurier mer liknar fåglar än ödlor? | 0) Gideon Mantell / 1) John Ostrom / 2) Othniel Marsh / 3) Richard Owen
+djub-0175 [Dinosaurier i Sverige] I vilket landskap har man hittat fossila fotspår som kan vara efter dinosaurien Plateosaurus? | 0) Öland / 1) Västergötland / 2) Gotland / 3) Skåne
+djub-0176 [Dinosauriernas tid] Från slutet av vilken period dominerade dinosaurierna landlivet på alla kontinenter? | 0) Jura / 1) Trias / 2) Perm / 3) Krita
+djub-0177 [Korallrevets fiskar] Vad täcker papegojfiskar sig med på natten som skydd mot rovdjur? | 0) Korallbitar / 1) Sand / 2) Tång / 3) Ett lager slem
+djub-0178 [Korallrevets fiskar] Varför har kirurgfiskarna fått sitt namn? | 0) Deras fenor liknar saxar / 1) De putsar parasiter från andra fiskar / 2) En skalpellik tagg vid stjärtfenan / 3) De är vita som läkarrockar
+djub-0179 [Platta jättar] Vilken är den största plattfisken i Atlanten? | 0) Tunga / 1) Hälleflundra / 2) Rödspotta / 3) Piggvar
+djub-0180 [Korallrev] Vad händer när koraller drabbas av korallblekning? | 0) De täcks av salt / 1) De angrips av sjöstjärnor / 2) Deras skelett löses upp av syra / 3) De förlorar sina symbiotiska alger
+djub-0181 [Vattenrenare] Ungefär hur mycket vatten filtrerar en blåmussla per timme? | 0) 30 liter / 1) 3 deciliter / 2) 3 liter / 3) 300 liter
+djub-0182 [Uppblåst] Vad gör blåsfiskar när de hotas? | 0) Blåser upp sig / 1) Gräver ner sig i sanden / 2) Byter färg till svart / 3) Sprutar bläck
+djub-0183 [Hajar] Vad har tigerhajen fått sitt namn efter? | 0) Mörka streck som den har som ung / 1) Sin orangea färg / 2) Att den jagar i skymningen / 3) Sina vassa hörntänder
+djub-0184 [Hajar] Vad har pigghajen framför båda ryggfenorna? | 0) En giftig tagg / 1) En extra gälöppning / 2) En sugskiva / 3) En lysande fläck
+djub-0185 [Torskfiskar] Vilken är den enda torskfisken som lever i sötvatten? | 0) Lake / 1) Vitling / 2) Kolja / 3) Sej
+djub-0186 [Nationalfiskar] Vilken fisk är Finlands nationalfisk? | 0) Siklöja / 1) Lax / 2) Gädda / 3) Abborre
+djub-0187 [Folktro] Enligt en folksägen fick abborren sina ränder när den vägrade hämta vems nycklar? | 0) Tors / 1) Jungfru Marias / 2) Sankte Pers / 3) Kung Salomos
+djub-0188 [Landskapsfiskar] Vilken fisk är Bohusläns landskapsfisk? | 0) Sill / 1) Makrill / 2) Torsk / 3) Rödspotta
+djub-0189 [Sötvattensfiskar] På vilka kontinenter förekommer gäddan naturligt? | 0) Bara i norra Europa / 1) Europa, Afrika och Sydamerika / 2) Asien, Afrika och Australien / 3) Europa, Asien och Nordamerika
+djub-0190 [Hajar] Hur stor vertikal synvinkel ger hammarhajens ögonplacering längst ut på hammaren? | 0) 180 grader / 1) 360 grader / 2) 90 grader / 3) 270 grader
+djub-0191 [Hajens sinnen] Vad kallas de små porer som hajar känner av elektriska fält med? | 0) Lorenzinska ampuller / 1) Sidolinjeorgan / 2) Gälspringor / 3) Spirakler
+djub-0192 [Hajar] Vad är speciellt med hajars tänder? | 0) De saknar helt emalj / 1) De byts ut hela tiden / 2) Bara honorna har tänder / 3) De sitter fast hela livet
+djub-0193 [Hajar] Vad hjälper hajar att hålla sig flytande, eftersom de saknar simblåsa? | 0) Luftfyllda fenor / 1) Ett extra par gälar / 2) Fettfyllda ben / 3) En stor oljefylld lever
+djub-0194 [Färgnamn] Vilket djur har gett namn åt färgtonen sepia? | 0) Ostron / 1) Bläckfisk / 2) Sjöstjärna / 3) Krabba
+djub-0195 [Sötvattensmusslor] Vilka fiskar är flodpärlmusslan beroende av för sin fortplantning? | 0) Ål och lake / 1) Mört och braxen / 2) Gädda och abborre / 3) Lax och öring
+djub-0196 [Maneter] Vad kallas manetens fastsittande utvecklingsstadium? | 0) Medusa / 1) Nymf / 2) Polyp / 3) Puppa
+djub-0197 [Märkligt försvar] Vad kan sjögurkor göra när de utsätts för stark retning? | 0) Kasta ut sina inälvor / 1) Spruta bläck / 2) Blåsa upp sig / 3) Byta färg till röd
+djub-0198 [Det bränns] Vad kallas de celler som maneter och koraller fångar byten och bränns med? | 0) Pigmentceller / 1) Nässelceller / 2) Kragceller / 3) Gliaceller
+djub-0199 [Vårtecken] I vilket stadium övervintrar citronfjärilen, så att den kan ses tidigt på våren? | 0) Som fullbildad fjäril / 1) Som larv i marken / 2) Som ägg på en värdväxt / 3) Som puppa under bark
+djub-0200 [Insektsord] Vad kallas en fullbildad, vuxen insekt? | 0) Puppa / 1) Imago / 2) Larv / 3) Nymf
+djub-0201 [I grönsakslandet] Vad kallas kålfjärilens larv? | 0) Bladmask / 1) Kållus / 2) Kålorm / 3) Kålmask
+djub-0202 [I bikupan] Vilket kittliknande ämne gör bin av kåda för att täta springor i boet? | 0) Bivax / 1) Propolis / 2) Pollen / 3) Drottninggelé
+djub-0203 [Insektskroppen] Vad kallas kroppsvätskan hos insekter och andra leddjur med öppet blodomlopp? | 0) Hemolymfa / 1) Kitin / 2) Plasma / 3) Lymfa
+djub-0204 [Insektskroppen] Vad kallas insekternas sammansatta ögon som består av många små linser? | 0) Linsögon / 1) Gropögon / 2) Punktögon / 3) Fasettögon
+djub-0205 [Insektskroppen] Vad kallas de förgrenade luftrör som insekter andas med? | 0) Boklungor / 1) Luftsäckar / 2) Trakéer / 3) Gälblad
+djub-0206 [Getingar] Av vad bygger getingar oftast sina bon? | 0) Lera och sand från stränder / 1) Tuggat trä blandat med saliv / 2) Löv och strån som de flätar / 3) Vax från egna körtlar
+djub-0207 [Myror] Vad bygger vandringsmyror sitt tillfälliga bo av? | 0) Sina egna kroppar / 1) Löv och kvistar / 2) Lera och sand / 3) Tuggat trä
+djub-0208 [Sommarljud] Hur frambringar gräshoppor sitt läte? | 0) Slår käkarna mot varandra / 1) Gnider täckvingarna mot varandra / 2) Gnider bakbenen mot vingarna / 3) Vibrerar en hinna på bakkroppen
+djub-0209 [Insektsordningar] Till vilken insektsordning hör honungsbiet? | 0) Steklar / 1) Nätvingar / 2) Tvåvingar / 3) Halvvingar
+djub-0210 [Små parasiter] Vad lever huvudlöss av? | 0) Hårstrån / 1) Blod / 2) Hudflagor / 3) Talg
+djub-0211 [Kobror] Vad gör en kobra när den blir skrämd eller uppretad? | 0) Rullar ihop sig till en boll / 1) Skramlar med svansen / 2) Spelar död på rygg / 3) Breder ut halsen till en sköld
+djub-0212 [Kobror] Vad spänner kobran ut när den bildar sin halssköld? | 0) Extra hudveck / 1) Uppblåsta luftsäckar / 2) Broskplattor / 3) Förlängda revben
+djub-0213 [Ormar] Hur dödar boaormar sina byten? | 0) Med ett starkt nervgift / 1) Med elektriska stötar / 2) Kramar ihjäl sina byten / 3) Genom att spotta gift
+djub-0214 [Havssköldpaddor] Vart återvänder många havssköldpaddor för att lägga sina ägg? | 0) Till stranden där de kläcktes / 1) Till floder med sötvatten / 2) Till närmaste korallrev / 3) Till öppet hav långt från land
+djub-0215 [Havssköldpaddor] Vad kan havssköldpaddor, till skillnad från landsköldpaddor, inte göra? | 0) Dra in huvudet i skalet / 1) Andas luft vid ytan / 2) Lägga ägg på land / 3) Dyka ner under vattnet
+djub-0216 [Havssköldpaddor] Vad äter vuxna gröna havssköldpaddor huvudsakligen? | 0) Fisk / 1) Maneter / 2) Sjögräs / 3) Musslor
+djub-0217 [Djupfryst] Vilken nordamerikansk groda överlever att frysa på vintern tack vare mycket glukos i vävnaderna? | 0) Oxgroda / 1) Agapadda / 2) Lövgroda / 3) Skogsgroda
+djub-0218 [Gamla namn] Vad kallades strandpaddan förr på grund av sitt illaluktande sekret? | 0) Skunkpadda / 1) Ruttenpadda / 2) Stinkpadda / 3) Svavelpadda
+djub-0219 [Havsreptiler] Vilka nu levande djur liknade fisködlorna mest till utseendet? | 0) Sälar / 1) Krokodiler / 2) Sköldpaddor / 3) Delfiner
+djub-0220 [Havsreptiler] Hur fick fisködlorna sina ungar? | 0) Lade ägg på stränder / 1) Födde levande ungar / 2) Lade ägg i tångruskor / 3) Ruvade ägg i munnen
+djub-0221 [Flygödlor] Vad betyder flygödlenamnet Pteranodon? | 0) Fjäderlös vinge / 1) Tandlös vinge / 2) Snabb vinge / 3) Stor vinge
+djub-0222 [Stegosaurus] Vad trodde forskare en gång att Stegosaurus hade på buken på grund av dess lilla hjärna? | 0) En andra hjärna / 1) En pung för ungarna / 2) Ett par gälar / 3) Ett extra hjärta
+djub-0223 [Dinosauriefärger] Vilka färger hade den befjädrade dinosaurien Sinosauropteryx enligt bevarade färgämnen? | 0) Svart och gul / 1) Vit och orange / 2) Grön och brun / 3) Blå och röd
+djub-0224 [Urtidens vatten] Vilka utdöda leddjur levde trots sitt namn i både salt och sött vatten? | 0) Dolksvansar / 1) Trilobiter / 2) Ammoniter / 3) Havsskorpioner
+djub-0225 [Kambrium] Vilket köttätande leddjur på upp till 60 cm var det största djuret under kambrium? | 0) Trilobit / 1) Anomalocaris / 2) Opabinia / 3) Hallucigenia
+djub-0226 [Dinosauriegrupper] Vilken dinosauriefamilj kallas också anknäbbsdinosaurier? | 0) Hadrosaurider / 1) Ceratopsier / 2) Sauropoder / 3) Ankylosaurider
+djub-0227 [Långhalsar] Vilken dinosaurie var länge den största kända, innan bland annat Argentinosaurus hittades? | 0) Brachiosaurus / 1) Tyrannosaurus / 2) Diplodocus / 3) Stegosaurus
+djub-0228 [Levande fossil] Vad kallas arter som dolksvansar, som knappt har förändrats på hundratals miljoner år? | 0) Kryptider / 1) Mellanformer / 2) Levande fossil / 3) Endemiska arter
+djub-0229 [Fisk eller inte] Vilket av dessa havsdjur är en fisk? | 0) Val / 1) Delfin / 2) Haj / 3) Säl
+djub-0230 [Småkryp] Vilket av dessa småkryp är inte en insekt? | 0) Fluga / 1) Spindel / 2) Myra / 3) Skalbagge
+djub-0231 [Ormar] Vilken orm varnar med ett skramlande organ längst ut på svansen? | 0) Pytonorm / 1) Mamba / 2) Skallerorm / 3) Kobra
+djub-0232 [Krokodiler] I vilken världsdel lever nilkrokodilen? | 0) Afrika / 1) Sydamerika / 2) Australien / 3) Asien
+djub-0233 [Dinosauriernas slut] För ungefär hur länge sedan dog de flesta dinosaurierna ut? | 0) Cirka 650 miljoner år sedan / 1) Cirka 65 000 år sedan / 2) Cirka 6,5 miljoner år sedan / 3) Cirka 65 miljoner år sedan
+djub-0236 [Flugor] Hur många par vingar har en fluga? | 0) Ett par / 1) Fyra par / 2) Två par / 3) Tre par
+djub-0237 [Getingar] Hur många vingar har en geting? | 0) Åtta / 1) Två / 2) Sex / 3) Fyra
+djub-0238 [Djurklasser] Till vilken djurklass hör ormar och ödlor? | 0) Kräldjur / 1) Groddjur / 2) Däggdjur / 3) Fiskar
+djub-0239 [Djurklasser] Till vilken djurklass hör salamandrar? | 0) Kräldjur / 1) Insekter / 2) Fiskar / 3) Groddjur
+djub-0240 [Kroppsvärme] Vad kallas djur som ormar och ödlor, vars kroppstemperatur följer omgivningens? | 0) Växelvarma / 1) Varmblodiga / 2) Jämnvarma / 3) Ryggradslösa
+djub-0241 [I bikupan] Vad gör honungsbin av blommornas nektar? | 0) Vax / 1) Honung / 2) Propolis / 3) Drottninggelé
+djub-0242 [I bikupan] Vad kallas den enda fullmogna honan som lägger ägg i ett bisamhälle? | 0) Drönare / 1) Drottning / 2) Ammebi / 3) Arbetsbi
+djub-0243 [Bisamhället] Ungefär hur många arbetsbin kan som mest finnas i ett bisamhälle? | 0) Uppåt 900 000 / 1) Uppåt 900 / 2) Uppåt 9 000 / 3) Uppåt 90 000
+djub-0244 [Fiskar] Vad kallas en stor grupp fiskar som simmar tillsammans? | 0) Stim / 1) Flock / 2) Svärm / 3) Hjord
+djub-0245 [Sötvattensfiskar] Vilken av dessa fiskar lever i sötvatten? | 0) Makrill / 1) Torsk / 2) Gädda / 3) Rödspotta
+djub-0246 [Dinosauriers föda] Vilken av dessa dinosaurier var växtätare? | 0) Tyrannosaurus / 1) Diplodocus / 2) Allosaurus / 3) Velociraptor
+djub-0247 [I sidled] Vilket havsdjur är känt för att gå i sidled? | 0) Hummer / 1) Sjöstjärna / 2) Räka / 3) Krabba
+djub-0248 [Nyckelpigor] Vilken färg har den sjuprickiga nyckelpigans täckvingar? | 0) Svarta / 1) Röda / 2) Orange / 3) Gula
+djub-0249 [Paddor] Vilket groddjur känns igen på sin påtagligt vårtiga hud? | 0) Salamander / 1) Groda / 2) Axolotl / 3) Padda
+djub-0250 [Fiskens kropp] Vad kallas de organ som fiskar andas med under vattnet? | 0) Trakéer / 1) Simblåsor / 2) Lungor / 3) Gälar
+djub-0251 [Fiskens kropp] Vad kallas benplattorna som skyddar fiskarnas gälar? | 0) Gällock / 1) Käkben / 2) Fjäll / 3) Fenstrålar
+djub-0252 [Mångfotingar] Hur många benpar per kroppssegment har dubbelfotingar? | 0) Tre par / 1) Två par / 2) Fyra par / 3) Ett par
+djub-0253 [Fjärilar] Vilken fjäril känns igen på tydliga blå ögonfläckar mot rödbrun botten? | 0) Kålfjäril / 1) Citronfjäril / 2) Amiral / 3) Påfågelöga
+djub-0254 [Humlor] Var samlar humlehonorna det pollen de bär hem? | 0) I en pollenkorg på bakbenet / 1) I en säck på bakkroppen / 2) I munnen bland käkarna / 3) Under vingarna på ryggen
+djub-0255 [Dinosaurier] Vilken av dessa dinosaurier var minst? | 0) Triceratops / 1) Brachiosaurus / 2) Tyrannosaurus / 3) Velociraptor
+djub-0256 [Sjöstjärnor] Vad händer om en sjöstjärna förlorar en arm? | 0) En ny arm växer ut / 1) Sjöstjärnan dör / 2) Den kan inte längre röra sig / 3) Den byter färg
+djub-0257 [Kameleonter] Hur långt kan en kameleont skjuta ut sin tunga? | 0) Lika långt som sin kroppslängd / 1) Fem gånger kroppslängden / 2) En tiondel av kroppslängden / 3) Tio gånger kroppslängden
+djub-0258 [Platt och listig] På vilken sida av kroppen sitter piggvarens ögon? | 0) På undersidan / 1) Vänstra sidan / 2) Högra sidan / 3) På var sin sida
+djub-0259 [Fiskens kropp] Vilken av dessa fiskar har en kraftig skäggtöm på hakan? | 0) Lax / 1) Torsk / 2) Makrill / 3) Sill
+djub-0260 [Myggor] Vad lever stickmyggornas hanar av? | 0) Blod / 1) Små insekter / 2) Svett / 3) Nektar
+djub-0261 [Ödlor] Vad känns sandödlehanen lätt igen på under parningstiden? | 0) Den röda strupen / 1) Den gröna färgen / 2) Det gula huvudet / 3) Den blå svansen
+djub-0262 [Fossil i trappan] Vilka fossil är vanliga i gamla trappor belagda med kalksten? | 0) Dinosauriespår / 1) Ortoceratiter / 2) Ammoniter / 3) Trilobiter
+djub-0263 [Korallrev] Av vilket ämne bygger många koralldjur sitt gemensamma skelett? | 0) Kisel / 1) Kalciumkarbonat / 2) Järnoxid / 3) Kitin
+djub-0264 [Luftandare] Vad kallas organet vid gälarna som låter vissa akvariefiskar andas luft från ytan? | 0) Sidolinjeorganet / 1) Gällocket / 2) Labyrintorganet / 3) Simblåsan
+djub-0265 [Elektriska fiskar] Vilka rockor kan alstra elstötar för försvar och för att fånga föda? | 0) Sågfiskar / 1) Stingrockor / 2) Mantor / 3) Darrockor
+djub-0266 [Myror] Vad kallas de doftämnen som myror främst kommunicerar med? | 0) Toxiner / 1) Enzymer / 2) Hormoner / 3) Feromoner

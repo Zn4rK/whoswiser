@@ -1,0 +1,49 @@
+[
+ {
+  "keep": "geo-0090",
+  "drop": [
+   "spr-0087"
+  ],
+  "why": "Same fact reversed: Turku = Åbo."
+ },
+ {
+  "keep": "geo-0084",
+  "drop": [
+   "nat-0057"
+  ],
+  "why": "Both ask where the word gejser comes from (Iceland/Icelandic)."
+ },
+ {
+  "keep": "spo-0210",
+  "drop": [
+   "spr-0031"
+  ],
+  "why": "Both ask the meaning of Lego from Danish 'leg godt'."
+ },
+ {
+  "keep": "kul-0258",
+  "drop": [
+   "spr-0069"
+  ],
+  "why": "Both: Wednesday is named after Odin."
+ },
+ {
+  "keep": "spr-0036",
+  "drop": [
+   "var-0153"
+  ],
+  "why": "Haribo = Hans Riegel Bonn; the Bonn question is a subset of the full expansion."
+ },
+ {
+  "keep": "sprb-0008",
+  "drop": [
+   "sprb-0032"
+  ],
+  "why": "Same fact reversed: Tok Pisin is the creole official in Papua New Guinea."
+ },
+ {
+  "reword": "spra-0173",
+  "because_of": "spra-0016",
+  "note": "Wording says Hin håle is a noaord for Satan, which gives away the answer 'Satan' to the 'ett hår av Hin' question."
+ }
+]

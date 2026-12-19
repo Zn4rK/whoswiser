@@ -1,3 +1,4 @@
+import { canonicalCategory, categoryIdOf } from "./categories";
 import { CATEGORY_CHOICES, POOL_SET_SIZE, QUESTIONS_PER_ROUND } from "./config";
 import { isLocal, type Bank, type Question } from "./questions";
 import { createRng, shuffled, type Rng } from "./rng";
@@ -12,7 +13,7 @@ export function categoryChoices(bank: Bank, used: ReadonlySet<string>, previous:
   const viable = bank.categories.filter(
     (category) =>
       category !== previous &&
-      bank.all.filter((q) => q.category === category && !used.has(q.id)).length >= QUESTIONS_PER_ROUND,
+      (bank.byCategory.get(category) ?? []).filter((q) => !used.has(q.id)).length >= QUESTIONS_PER_ROUND,
   );
   return viable.length > 0 ? shuffled(viable, rng).slice(0, CATEGORY_CHOICES) : [MIXED_CATEGORY];
 }
@@ -83,15 +84,6 @@ export interface PoolSet {
   questionIds: string[];
 }
 
-/** "Djur och natur" → "djur-och-natur": the stable part of a category set id. */
-export const categorySlug = (category: string) =>
-  category
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-|-$/g, "");
-
 /**
  * Cuts questions into fixed sets, deterministically. Local questions are dealt
  * round-robin over all sets (at most half a set each) and the rest is filled
@@ -110,11 +102,12 @@ function buildSets(questions: readonly Question[], seed: string, category: strin
     else leftover.push(q);
   });
   const fill = [...all.filter((q) => !isLocal(q)), ...leftover];
+  let next = 0;
   return groups.map((group, i) => {
-    while (group.length < size) group.push(fill.shift()!);
+    while (group.length < size) group.push(fill[next++]!);
     const number = i + 1;
     const serial = String(number).padStart(3, "0");
-    return { id: category === null ? `s${serial}` : `${categorySlug(category)}-${serial}`, number, category, questionIds: shuffled(group, rng).map((q) => q.id) };
+    return { id: category === null ? `s${serial}` : `${categoryIdOf(category)}-${serial}`, number, category, questionIds: shuffled(group, rng).map((q) => q.id) };
   });
 }
 
@@ -125,9 +118,9 @@ function buildSets(questions: readonly Question[], seed: string, category: strin
  */
 export const poolSets = (bank: Bank, size = POOL_SET_SIZE): PoolSet[] => buildSets(bank.all, "pool-v2", null, size);
 
-/** One category's own sets. Their ids carry the category, so they never collide with the mixed sets. */
+/** One category's own sets. Their ids carry the category id ("natur-och-vader-001"), so they never collide with the mixed sets. */
 export const categoryPoolSets = (bank: Bank, category: string, size = POOL_SET_SIZE): PoolSet[] =>
-  buildSets(bank.all.filter((q) => q.category === category), `pool-v2:${category}`, category, size);
+  buildSets(bank.byCategory.get(category) ?? [], `pool-v2:${category}`, category, size);
 
 export interface PoolCatalog {
   mixed: PoolSet[];
@@ -143,9 +136,9 @@ export function poolCatalog(bank: Bank, size = POOL_SET_SIZE): PoolCatalog {
   return { mixed, categories, byId };
 }
 
-/** The sets for a category, or the mixed ones for null. Undefined for an unknown category. */
+/** The sets for a category (Swedish name, id or an older name), or the mixed ones for null. Undefined for an unknown category. */
 export const setsOf = (catalog: PoolCatalog, category: string | null): PoolSet[] | undefined =>
-  category === null ? catalog.mixed : catalog.categories.get(category);
+  category === null ? catalog.mixed : catalog.categories.get(canonicalCategory(category));
 
 export interface PoolProgress {
   /** Finished set ids. */

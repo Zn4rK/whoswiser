@@ -1,0 +1,253 @@
+litb-0001 [Mästerdetektiven] Vad heter Sherlock Holmes ärkefiende? | 0) Mycroft Holmes / 1) Professor Moriarty / 2) Irene Adler / 3) Kommissarie Lestrade
+litb-0002 [Baker Street] Vad heter Sherlock Holmes hyresvärdinna på Baker Street? | 0) Mrs Harris / 1) Mrs Hudson / 2) Mrs Hughes / 3) Mrs Hastings
+litb-0003 [Elementärt!] I vilket schweiziskt vattenfall störtar Sherlock Holmes under kampen mot Moriarty? | 0) Giessbachfallet / 1) Rhenfallet / 2) Reichenbachfallet / 3) Staubbachfallet
+litb-0004 [Mästerdetektiven] I vilken roman gjorde Sherlock Holmes entré 1887? | 0) En studie i rött / 1) Baskervilles hund / 2) Dalen av fruktan / 3) De fyras tecken
+litb-0005 [Baker Street] I vilken tidskrift publicerades de första novellerna om Sherlock Holmes? | 0) Punch / 1) Harper's Magazine / 2) The Strand Magazine / 3) The Spectator
+litb-0006 [Deckarnas fäder] Vilket yrke var Arthur Conan Doyle utbildad till? | 0) Präst / 1) Advokat / 2) Polis / 3) Läkare
+litb-0007 [Deckarnas fäder] I vilken stad föddes Sherlock Holmes skapare Arthur Conan Doyle? | 0) Dublin / 1) Edinburgh / 2) Glasgow / 3) London
+litb-0008 [Elementärt!] På vilka hedar i Devon härjar hunden i Baskervilles hund? | 0) Bodmin Moor / 1) Dartmoor / 2) North York Moors / 3) Exmoor
+litb-0009 [Deckarnas fäder] Vad heter Edgar Allan Poes detektiv, ofta kallad den första fiktiva detektiven? | 0) Eugène Vidocq / 1) Hercule Flambeau / 2) Auguste Dupin / 3) Monsieur Lecoq
+litb-0010 [Hårdkokt] I vilken stad har Raymond Chandlers privatdetektiv Philip Marlowe sin bas? | 0) San Francisco / 1) Chicago / 2) New York / 3) Los Angeles
+litb-0011 [Hårdkokt] Vilken privatdetektiv är huvudperson i Dashiell Hammetts Riddarfalken från Malta? | 0) Mike Hammer / 1) Philip Marlowe / 2) Lew Archer / 3) Sam Spade
+litb-0012 [Kommissarier] Vilken kommissarie skapade den belgiske författaren Georges Simenon? | 0) Rebus / 1) Morse / 2) Montalbano / 3) Maigret
+litb-0014 [Engelska deckare] Vem skapade den prästerlige amatördetektiven Fader Brown? | 0) Arthur Conan Doyle / 1) G.K. Chesterton / 2) Dorothy L. Sayers / 3) Wilkie Collins
+litb-0015 [Christies värld] Vilken kapten är Hercule Poirots vän och berättare i flera av romanerna? | 0) James Japp / 1) John Watson / 2) Robert Lewis / 3) Arthur Hastings
+litb-0016 [Deckardrottningen] Vad får tåget att stanna i Agatha Christies Mordet på Orientexpressen? | 0) En strejk / 1) En översvämning / 2) En snödriva / 3) Ett stenras
+litb-0017 [Christies värld] Vilken pjäs av Agatha Christie har spelats längst tid i världen? | 0) Spindelnätet / 1) Åklagarens vittne / 2) Råttfällan / 3) Den oväntade gästen
+litb-0018 [Deckardrottningen] Under vilken pseudonym skrev Agatha Christie kärleksromaner? | 0) Elizabeth Ferrars / 1) Barbara Vine / 2) Mary Westmacott / 3) Agatha Miller
+litb-0021 [Christies värld] Vilken roman räknas som världens mest sålda deckare? | 0) Döden på Nilen / 1) Mordet på Orientexpressen / 2) Och så var de bara en / 3) Baskervilles hund
+litb-0024 [Deckarnas fäder] Vilken roman av Wilkie Collins räknas som den första engelskspråkiga kriminalromanen? | 0) Månstenen / 1) Dolken från Tunis / 2) Baskervilles hund / 3) Kvinnan i vitt
+litb-0025 [Mästertjuvar] Vilken fransk författare skapade gentlemannatjuven Arsène Lupin? | 0) Alexandre Dumas / 1) Maurice Leblanc / 2) Gaston Leroux / 3) Georges Simenon
+litb-0026 [Spänning] Vem skrev de fem romanerna om Tom Ripley? | 0) Ruth Rendell / 1) Patricia Highsmith / 2) Agatha Christie / 3) Gillian Flynn
+litb-0027 [Spänning] Vilket yrke har Thomas Harris seriemördare Hannibal Lecter? | 0) Tandläkare / 1) Psykiater / 2) Kirurg / 3) Patolog
+litb-0029 [Mord i klostret] Vem skrev den historiska deckaren Rosens namn? | 0) Alberto Moravia / 1) Italo Calvino / 2) Umberto Eco / 3) Primo Levi
+litb-0030 [Konspirationer] I vilket museum begås mordet som inleder Dan Browns Da Vinci-koden? | 0) Prado / 1) Vatikanmuseerna / 2) Uffizierna / 3) Louvren
+litb-0031 [Konspirationer] Vad heter Dan Browns professor i religionssymbolik? | 0) Jack Ryan / 1) Indiana Jones / 2) Jason Bourne / 3) Robert Langdon
+litb-0032 [Brittiska poliser] I vilken stad utspelar sig Ian Rankins böcker om kommissarie Rebus? | 0) Aberdeen / 1) Glasgow / 2) Edinburgh / 3) Belfast
+litb-0033 [Brittiska poliser] I vilken universitetsstad verkar Colin Dexters kommissarie Morse? | 0) Bath / 1) Cambridge / 2) Durham / 3) Oxford
+litb-0035 [Bakom pseudonymen] Vilka stod bakom deckarpseudonymen Ellery Queen? | 0) Ett äkta par / 1) Två systrar / 2) Två bröder / 3) Två kusiner
+litb-0036 [I rättssalen] Vilket yrke har Erle Stanley Gardners romanfigur Perry Mason? | 0) Försvarsadvokat / 1) Privatdetektiv / 2) Domare / 3) Åklagare
+litb-0037 [Spioner] Vilken underrättelseman förekommer i nio av John le Carrés romaner? | 0) James Bond / 1) George Smiley / 2) Harry Palmer / 3) Jack Ryan
+litb-0038 [Bakom pseudonymen] Vad hette spionförfattaren John le Carré egentligen? | 0) Samuel Langhorne Clemens / 1) David John Moore Cornwell / 2) Charles Lutwidge Dodgson / 3) Eric Arthur Blair
+litb-0039 [Agent 007] Vilken var den första romanen om James Bond, utgiven 1953? | 0) Från Ryssland med kärlek / 1) Casino Royale / 2) Goldfinger / 3) Dr. No
+litb-0040 [Agent 007] På vilken ö låg Ian Flemings semesterhus Goldeneye? | 0) Bahamas / 1) Jamaica / 2) Barbados / 3) Kuba
+litb-0041 [Kommissarier] På vilken ö utspelar sig Andrea Camilleris deckare om kommissarie Montalbano? | 0) Malta / 1) Sardinien / 2) Korsika / 3) Sicilien
+litb-0042 [Världens deckare] I vilket land driver Mma Ramotswe sin detektivbyrå i Alexander McCall Smiths böcker? | 0) Zimbabwe / 1) Sydafrika / 2) Kenya / 3) Botswana
+litb-0043 [Spänning] Vilken brittisk författare fick sitt genombrott med thrillern Schakalen? | 0) John le Carré / 1) Frederick Forsyth / 2) Ken Follett / 3) Robert Ludlum
+litb-0044 [Spänning] Vilken av Tom Clancys romanfigurer blir till slut USA:s president? | 0) Ethan Hunt / 1) Jack Reacher / 2) Jason Bourne / 3) Jack Ryan
+litb-0045 [Deckarpriser] Efter vilken författare är det amerikanska deckarpriset Edgar uppkallat? | 0) Edgar Wallace / 1) Edgar Rice Burroughs / 2) Edgar Allan Poe / 3) Edgar Lee Masters
+litb-0046 [Nordic noir] Vilken sorts musik älskar Henning Mankells kommissarie Kurt Wallander? | 0) Dansbandsmusik / 1) Countrymusik / 2) Jazz / 3) Opera
+litb-0048 [Nordic noir] I vilket afrikanskt land bodde Henning Mankell under många år, växelvis med Sverige? | 0) Moçambique / 1) Kenya / 2) Angola / 3) Tanzania
+litb-0049 [Svenska deckare] Vilken är den första boken om Sjöwall och Wahlöös kommissarie Martin Beck? | 0) Den skrattande polisen / 1) Polismördaren / 2) Roseanna / 3) Brandbilen som försvann
+litb-0050 [Svenska mord] Hur många originalböcker om Martin Beck skrev Maj Sjöwall och Per Wahlöö? | 0) Tio / 1) Tolv / 2) Sex / 3) Åtta
+litb-0051 [Millennium] Vilken är den första romanen i Stieg Larssons Millennium-serie? | 0) Det som inte dödar oss / 1) Flickan som lekte med elden / 2) Män som hatar kvinnor / 3) Luftslottet som sprängdes
+litb-0052 [Millennium] Vad heter journalisten som är en av huvudpersonerna i Stieg Larssons Millennium-serie? | 0) Paul Hjelm / 1) Johan Falk / 2) Mikael Blomkvist / 3) Patrik Hedström
+litb-0053 [Millennium] Vilket djur har Lisbeth Salander tatuerat på ryggen? | 0) En örn / 1) En skorpion / 2) En drake / 3) En orm
+litb-0055 [Brott på svenska] Vilket yrke har Erica Falck i Camilla Läckbergs Fjällbackaserie? | 0) Journalist / 1) Polis / 2) Författare / 3) Advokat
+litb-0056 [Nordic noir] Vad heter Jo Nesbøs norske polis i en rad kriminalromaner? | 0) Varg Veum / 1) Harry Hole / 2) William Wisting / 3) Konrad Sejer
+litb-0058 [Nordic noir] I vilken stad arbetar Jussi Adler-Olsens Carl Mørck med Avdelning Q? | 0) Odense / 1) Århus / 2) Malmö / 3) Köpenhamn
+litb-0060 [Deckarpriser] Efter vilken författares roman har det nordiska deckarpriset Glasnyckeln fått sitt namn? | 0) Agatha Christie / 1) Edgar Allan Poe / 2) Raymond Chandler / 3) Dashiell Hammett
+litb-0061 [Svenska deckare] I vilken fiktiv stad arbetar Håkan Nessers kommissarie Van Veeteren? | 0) Ankeborg / 1) Maardam / 2) Skoga / 3) Kymlinge
+litb-0062 [Bakom pseudonymen] Vad hette deckarförfattaren Maria Lang egentligen? | 0) Dagny Larsson / 1) Dagmar Lange / 2) Maria Langeby / 3) Margit Lind
+litb-0064 [Svenska mord] Vilket yrke har Liza Marklunds romanfigur Annika Bengtzon? | 0) Präst / 1) Journalist / 2) Advokat / 3) Polis
+litb-0065 [Bakom pseudonymen] Vilka döljer sig bakom deckarpseudonymen Lars Kepler? | 0) En far och hans son / 1) Ett äkta par / 2) Två systrar / 3) Två bröder
+litb-0066 [Nordic noir] Vem skrev romanen Fröken Smillas känsla för snö? | 0) Peter Høeg / 1) Jens Christian Grøndahl / 2) Henrik Pontoppidan / 3) Jussi Adler-Olsen
+litb-0068 [Svenska spioner] Vad heter Jan Guillous underrättelseofficer, introducerad i Coq Rouge 1986? | 0) Martin Beck / 1) Johan Falk / 2) Arn Magnusson / 3) Carl Hamilton
+litb-0070 [Brott på svenska] Vilken deckarförfattare var professor i kriminologi vid Rikspolisstyrelsen? | 0) Jan Guillou / 1) Henning Mankell / 2) Håkan Nesser / 3) Leif GW Persson
+litb-0071 [Historiska deckare] Vilket årtal har Niklas Natt och Dag som titel på sin debutroman från 2017? | 0) 1718 / 1) 1793 / 2) 1772 / 3) 1809
+litb-0072 [Svenska deckare] I vilken ort i Stockholms skärgård utspelar sig Viveca Stens deckare? | 0) Utö / 1) Möja / 2) Vaxholm / 3) Sandhamn
+litb-0073 [Svenska mord] På vilken ö utspelar sig Johan Theorins romaner Skumtimmen och Nattfåk? | 0) Orust / 1) Öland / 2) Gotland / 3) Tjörn
+litb-0074 [Tolkiens värld] I vilket nuvarande land föddes J.R.R. Tolkien? | 0) Sydafrika / 1) Nya Zeeland / 2) Indien / 3) England
+litb-0075 [Midgård] I vilket ämne var J.R.R. Tolkien professor vid universitetet i Oxford? | 0) Latin / 1) Keltiska språk / 2) Fornengelska / 3) Fornnordiska
+litb-0076 [Ringens väktare] I vilken litterär klubb i Oxford var Tolkien och C.S. Lewis båda medlemmar? | 0) The Inklings / 1) The Detection Club / 2) Bloomsburygruppen / 3) Apostlarna
+litb-0077 [Hobbitar och alver] Vad heter draken som vaktar skatten i Tolkiens Bilbo – En hobbits äventyr? | 0) Ancalagon / 1) Glaurung / 2) Fafner / 3) Smaug
+litb-0078 [Tolkiens värld] Vilket år publicerades Tolkiens The Hobbit (Bilbo) för första gången? | 0) 1954 / 1) 1937 / 2) 1925 / 3) 1949
+litb-0079 [Midgård] I vilket berg måste härskarringen förstöras i Sagan om ringen? | 0) Väderklint / 1) Ensamma berget / 2) Domedagsberget / 3) Caradhras
+litb-0080 [Ringens väktare] Vem smidde den härskarring som står i centrum i Sagan om ringen? | 0) Sauron / 1) Morgoth / 2) Häxkungen av Angmar / 3) Saruman
+litb-0081 [Hobbitar och alver] Vad hette Gollum ursprungligen i Tolkiens berättelser? | 0) Déagol / 1) Radagast / 2) Sméagol / 3) Gríma
+litb-0082 [Tolkiens värld] Från vilken mytologi lånade Tolkien namnet Midgård? | 0) Den grekiska / 1) Den keltiska / 2) Den egyptiska / 3) Den fornnordiska
+litb-0083 [Midgård] Vem har sitt hus i alvernas tillflyktsort Vattnadal i Sagan om ringen? | 0) Galadriel / 1) Elrond / 2) Thranduil / 3) Círdan
+litb-0084 [Ringens väktare] Vem sammanställde Tolkiens Silmarillion, som gavs ut efter hans död? | 0) Sonen Christopher Tolkien / 1) Dottern Priscilla Tolkien / 2) Kollegan E.V. Gordon / 3) Vännen C.S. Lewis
+litb-0085 [Hobbitar och alver] Vilket folk tillhör Legolas i Ringens brödraskap? | 0) Dvärgarna / 1) Hobbitarna / 2) Alverna / 3) Människorna
+litb-0087 [Tolkiens värld] Vems arvtagare är Aragorn i Sagan om ringen? | 0) Denethors / 1) Isildurs / 2) Thranduils / 3) Théodens
+litb-0088 [Midgård] I hur många volymer gavs Sagan om ringen ut första gången 1954–1955? | 0) Tre / 1) Sex / 2) Två / 3) Fyra
+litb-0090 [Is och eld] Vad heter den första boken i Sagan om is och eld från 1996? | 0) Kampen om järntronen / 1) Svärdets storm / 2) Drakarnas dans / 3) Kungarnas krig
+litb-0091 [Skivvärlden] Vad bär upp Terry Pratchetts platta Skivvärld? | 0) En jätte / 1) Tre valar / 2) Fyra elefanter / 3) Fyra drakar
+litb-0092 [Skivvärlden] Vilken författare skrev romanen Goda omen tillsammans med Neil Gaiman? | 0) Douglas Adams / 1) Terry Pratchett / 2) Philip Pullman / 3) Alan Moore
+litb-0093 [Fantasy] Vilken tecknad serie är författaren Neil Gaiman känd för? | 0) The Sandman / 1) Watchmen / 2) Maus / 3) Hellboy
+litb-0095 [Fantasy] Vad bygger magin på i Ursula K. Le Guins böcker om Övärlden? | 0) Att samla kraft från månen / 1) Att bära stavar av ek / 2) Att känna till sakers sanna namn / 3) Att dricka drakblod
+litb-0096 [Fantasy] Från vilket land kommer Andrzej Sapkowski, som skrev böckerna om häxkarlen (The Witcher)? | 0) Tjeckien / 1) Ryssland / 2) Ukraina / 3) Polen
+litb-0097 [Fantasy] Vad heter häxkarlen i Andrzej Sapkowskis böcker? | 0) Drizzt / 1) Kvothe / 2) Geralt / 3) Elric
+litb-0098 [Svärd och trolldom] Vem skapade barbarkrigaren Conan? | 0) Fritz Leiber / 1) H.P. Lovecraft / 2) Edgar Rice Burroughs / 3) Robert E. Howard
+litb-0103 [Kung Artur] Vilken sagokung handlar T.H. Whites romansvit The Once and Future King om? | 0) Kung Artur / 1) Karl den store / 2) Kung Salomo / 3) Kung Lear
+litb-0107 [Fantasy] Vem skrev romanen The Princess Bride från 1973? | 0) Terry Brooks / 1) William Goldman / 2) Peter S. Beagle / 3) Neil Gaiman
+litb-0108 [Nordisk fantasy] Vem skrev den långa bokserien Sagan om Isfolket? | 0) Kerstin Ekman / 1) Maria Gripe / 2) Margit Sandemo / 3) Sigrid Undset
+litb-0109 [Svensk skräck] I vilken Stockholmsförort utspelar sig John Ajvide Lindqvists Låt den rätte komma in? | 0) Vällingby / 1) Blackeberg / 2) Farsta / 3) Rinkeby
+litb-0110 [Svensk skräck] Vilken sorts skräckroman är John Ajvide Lindqvists genombrott Låt den rätte komma in? | 0) En vampyrroman / 1) En spökhistoria / 2) En zombieroman / 3) En varulvsroman
+litb-0111 [Skräckklassiker] Vem skrev skräckromanen Dracula från 1897? | 0) John Polidori / 1) Robert Louis Stevenson / 2) Sheridan Le Fanu / 3) Bram Stoker
+litb-0112 [Gotisk skräck] Till vilken region reser Jonathan Harker för att träffa greve Dracula? | 0) Moldavien / 1) Valakiet / 2) Böhmen / 3) Transsylvanien
+litb-0113 [Rysare] Från vilken stad kommer vampyrjägaren professor Van Helsing i Dracula? | 0) Amsterdam / 1) Wien / 2) Prag / 3) Berlin
+litb-0115 [Skräckens mästare] I vilken amerikansk delstat utspelar sig många av Stephen Kings berättelser? | 0) Oregon / 1) Maine / 2) Vermont / 3) Montana
+litb-0116 [Bakom pseudonymen] Under vilken pseudonym har Stephen King gett ut sju romaner? | 0) Richard Bachman / 1) Dan Kavanagh / 2) Robert Galbraith / 3) Richard Stark
+litb-0117 [Skräckens mästare] Vilken är Stephen Kings debutroman? | 0) Det / 1) Jurtjyrkogården / 2) Varsel / 3) Carrie
+litb-0118 [Skräckens mästare] Vad heter den onde clownen i Stephen Kings roman Det? | 0) Twisty / 1) Bozo / 2) Krusty / 3) Pennywise (Snåljåp)
+litb-0120 [Skräckens mästare] Vad heter hotellet där familjen Torrance övervintrar i Stephen Kings Varsel (The Shining)? | 0) Overlook Hotel / 1) Bates Motel / 2) Hotel Dolphin / 3) Hotel Cortez
+litb-0121 [Kosmisk skräck] I vilken sjunken stad ligger Cthulhu och drömmer enligt H.P. Lovecraft? | 0) Atlantis / 1) R'lyeh / 2) Ys / 3) Arkham
+litb-0123 [Kosmisk skräck] Vad heter den påhittade magiska boken i H.P. Lovecrafts berättelser? | 0) Necronomicon / 1) Codex Gigas / 2) Grimorium Verum / 3) Malleus Maleficarum
+litb-0124 [Skräckklassiker] I vilken stad studerar Victor Frankenstein i Mary Shelleys roman? | 0) Heidelberg / 1) Wittenberg / 2) Genève / 3) Ingolstadt
+litb-0125 [Gotisk skräck] Vid vilken sjö tillbringade Mary Shelley sommaren 1816 med Lord Byron? | 0) Genèvesjön / 1) Gardasjön / 2) Bodensjön / 3) Comosjön
+litb-0126 [Rysare] Vilken berättelse skrev John Polidori under sommaren i Villa Diodati 1816? | 0) Varney the Vampire / 1) Carmilla / 2) The Vampyre / 3) The Monk
+litb-0127 [Skräckklassiker] Vem skrev The Legend of Sleepy Hollow från 1820? | 0) Nathaniel Hawthorne / 1) Edgar Allan Poe / 2) Washington Irving / 3) James Fenimore Cooper
+litb-0128 [Gotisk skräck] Vem skrev romanen Fantomen på Operan från 1910? | 0) Jules Verne / 1) Victor Hugo / 2) Gaston Leroux / 3) Maurice Leblanc
+litb-0129 [Rysare] Vad heter Fantomen på Operan egentligen i Gaston Leroux roman? | 0) Erik / 1) Lucien / 2) Raoul / 3) Christian
+litb-0130 [Vampyrer] Vilken kortroman av Sheridan Le Fanu räknas som den första med en kvinnlig vampyr? | 0) Varney the Vampire / 1) Carmilla / 2) The Vampyre / 3) Lamia
+litb-0131 [Vampyrer] Vilken vampyr handlar Anne Rices En vampyrs bekännelse (Interview with the Vampire) om? | 0) Marius / 1) Armand / 2) Akasha / 3) Louis
+litb-0132 [Skräckklassiker] Vad heter doktor Jekyll i förnamn i Robert Louis Stevensons kortroman? | 0) Edward / 1) Gabriel / 2) Victor / 3) Henry
+litb-0133 [Moderna skräckromaner] Vem skrev romanen Rosemarys baby från 1967? | 0) Ira Levin / 1) Peter Straub / 2) Stephen King / 3) William Peter Blatty
+litb-0135 [Moderna skräckromaner] Vilken skräckfilm från 1987 bygger på Clive Barkers egen bok The Hellbound Heart? | 0) Nightbreed / 1) The Fly / 2) Hellraiser / 3) Candyman
+litb-0138 [Spökhistorier] Vilken spökroman från 1959 räknas till Shirley Jacksons mest kända verk? | 0) The Woman in Black / 1) The Amityville Horror / 2) The Haunting of Hill House / 3) The Turn of the Screw
+litb-0139 [Poes skräck] Vad tycker sig berättaren höra i Edgar Allan Poes novell Det skvallrande hjärtat? | 0) Ett hjärta som slår / 1) En klocka som tickar / 2) En korp som knackar / 3) Ett barn som gråter
+litb-0140 [Moderna skräckromaner] Vem skrev romanen I Am Legend från 1954? | 0) Ray Bradbury / 1) Stephen King / 2) Richard Matheson / 3) Robert A. Heinlein
+litb-0141 [Robotar] Vilken författare formulerade robotikens tre lagar? | 0) Karel Čapek / 1) Isaac Asimov / 2) Philip K. Dick / 3) Arthur C. Clarke
+litb-0142 [Science fiction] Vad kallas vetenskapen som Hari Seldon använder för att förutse imperiets fall i Asimovs Stiftelsen? | 0) Kronodynamik / 1) Futurologi / 2) Psykohistoria / 3) Xenosociologi
+litb-0143 [Rymdodyssén] I vilket land bodde Arthur C. Clarke från 1956 fram till sin död? | 0) Sri Lanka / 1) Kenya / 2) Indien / 3) Australien
+litb-0144 [Rymdodyssén] Vilken satellitbana kallas ibland Clarkebanan efter författaren Arthur C. Clarke? | 0) Molnijabanan / 1) Den geostationära banan / 2) Den låga jordbanan / 3) Den polära banan
+litb-0146 [Ökenplaneten] Vad heter ökenplaneten i Frank Herberts roman Dune? | 0) Trantor / 1) Tatooine / 2) Gethen / 3) Arrakis
+litb-0147 [Ökenplaneten] Vad heter den dyrbara kryddan i Frank Herberts Dune? | 0) Melange / 1) Unobtanium / 2) Vibranium / 3) Kryptonit
+litb-0148 [Androider] Vilken film bygger på Philip K. Dicks roman Do Androids Dream of Electric Sheep? | 0) Blade Runner / 1) The Matrix / 2) Minority Report / 3) Total Recall
+litb-0149 [Cyberpunk] Vem skrev cyberpunkromanen Neuromancer från 1984? | 0) Philip K. Dick / 1) Neal Stephenson / 2) Bruce Sterling / 3) William Gibson
+litb-0150 [Marsianer] Vem regisserade radioversionen av Världarnas krig som skapade panik i USA 1938? | 0) Cecil B. DeMille / 1) Alfred Hitchcock / 2) Frank Capra / 3) Orson Welles
+litb-0152 [Jules Verne] Vad heter kaptenen på ubåten Nautilus i Jules Vernes En världsomsegling under havet? | 0) Flint / 1) Ahab / 2) Nemo / 3) Haddock
+litb-0154 [Jules Verne] Var tillverkades rammen till ubåten Nautilus enligt Jules Vernes roman? | 0) Götaverken / 1) Bofors / 2) Motala Verkstad / 3) Kockums
+litb-0155 [Liftarens guide] Vad är svaret på den yttersta frågan om livet, universum och allting i Liftarens guide till galaxen? | 0) 1729 / 1) 101 / 2) 7 / 3) 42
+litb-0156 [Liftarens guide] Vilket föremål ska man enligt Liftarens guide till galaxen alltid ha med sig? | 0) En ficklampa / 1) En tandborste / 2) Ett paraply / 3) En handduk
+litb-0157 [Liftarens guide] Vad heter jordbon som är huvudperson i Liftarens guide till galaxen? | 0) Ford Prefect / 1) Arthur Dent / 2) Dirk Gently / 3) Zaphod Beeblebrox
+litb-0158 [Krigsromaner] Vilken händelse under andra världskriget står i centrum i Kurt Vonneguts Slakthus 5? | 0) Attacken mot Pearl Harbor / 1) Bombningen av Dresden / 2) Slaget vid Stalingrad / 3) Landstigningen i Normandie
+litb-0159 [Brandmän] Vad syftar titeln Fahrenheit 451 på i Ray Bradburys roman? | 0) Ett husnummer i staden / 1) Antalet förbjudna böcker / 2) Året då handlingen utspelar sig / 3) Temperaturen då papper självantänds
+litb-0160 [Brandmän] Vilket yrke har Guy Montag i Ray Bradburys Fahrenheit 451? | 0) Bibliotekarie / 1) Brandman / 2) Polis / 3) Lärare
+litb-0161 [Dystopier] Varför kallas huvudpersonen Offred i Margaret Atwoods Tjänarinnans berättelse? | 0) Hennes man heter Fred / 1) Hennes befälhavare heter Fred / 2) Hon kommer från staden Offa / 3) Hon föddes en fredag
+litb-0162 [Framtidsmardrömmar] Vilket pris fick Margaret Atwoods Gileads döttrar, uppföljaren till Tjänarinnans berättelse, 2019? | 0) Hugopriset / 1) Bookerpriset / 2) Pulitzerpriset / 3) Nobelpriset
+litb-0163 [Dystopier] Vilken rysk författare skrev den tidiga dystopin Vi på 1920-talet? | 0) Jevgenij Zamjatin / 1) Michail Bulgakov / 2) Maksim Gorkij / 3) Boris Pasternak
+litb-0164 [Science fiction] Vilken polsk författare skrev romanen Solaris från 1961? | 0) Andrzej Sapkowski / 1) Witold Gombrowicz / 2) Czesław Miłosz / 3) Stanisław Lem
+litb-0165 [Science fiction] Vad täcker nästan hela ytan på planeten i Stanisław Lems Solaris? | 0) En is / 1) En skog / 2) Ett hav / 3) En öken
+litb-0166 [Science fiction] Vilken film av Andrej Tarkovskij bygger på en roman av bröderna Strugatskij? | 0) Andrej Rubljov / 1) Spegeln / 2) Stalker / 3) Solaris
+litb-0167 [Science fiction] Vilken prisbelönt science fiction-roman är Orson Scott Card mest känd för? | 0) Enders spel / 1) Neuromancer / 2) Hyperion / 3) Dune
+litb-0168 [Science fiction] Vilken kinesisk författare blev den första asiaten att få Hugopriset? | 0) Liu Cixin / 1) Yu Hua / 2) Gao Xingjian / 3) Mo Yan
+litb-0169 [Djungel och Mars] Vilken djungelhjälte skapade Edgar Rice Burroughs? | 0) Tarzan / 1) Fantomen / 2) Mowgli / 3) Djungel-Jim
+litb-0171 [Framtidsmardrömmar] Vad heter slangspråket som Anthony Burgess uppfann för En apelsin med urverk? | 0) Klingonska / 1) Nadsat / 2) Nadja / 3) Newspeak
+litb-0172 [Robotar] I vilken pjäs använde Karel Čapek ordet robot om människolika maskiner? | 0) Insekternas liv / 1) Fallet Makropulos / 2) R.U.R. / 3) Den vita sjukan
+litb-0173 [Sf-priser] Efter vem har science fiction-priset Hugo fått sitt namn? | 0) Hugo von Hofmannsthal / 1) Hugo Gernsback / 2) Hugo Ball / 3) Victor Hugo
+litb-0175 [Rymdepos] Vad heter den allvetande maskinen ombord på rymdskeppet i Harry Martinsons Aniara? | 0) Chefone / 1) Doris / 2) Goldonda / 3) Miman
+litb-0176 [Dystopier] Vad är kallocain i Karin Boyes roman med samma namn? | 0) En vapentyp / 1) En stad / 2) En maskin / 3) En drog
+litb-0177 [Postapokalyps] Vilken roman av Cormac McCarthy belönades med Pulitzerpriset? | 0) Alla vackra hästar / 1) Vägen / 2) Ingen plats för gamla män / 3) Blodets meridian
+litb-0178 [Versmått] Vem skrev en berömd samling av 154 sonetter? | 0) John Milton / 1) Francesco Petrarca / 2) William Shakespeare / 3) Christopher Marlowe
+litb-0179 [Versmått] Hur många rader har en klassisk sonett? | 0) 16 / 1) 14 / 2) 10 / 3) 12
+litb-0180 [Versmått] Vilket stavelsemönster har en traditionell haiku i västerländsk form? | 0) 5-5-7 / 1) 5-7-5 / 2) 7-5-7 / 3) 3-5-3
+litb-0181 [Poeter i världen] Vilken japansk poet räknas som haikuns fader? | 0) Matsuo Bashō / 1) Yasunari Kawabata / 2) Haruki Murakami / 3) Yukio Mishima
+litb-0182 [Versmått] Hur många rader har en limerick? | 0) Fem / 1) Tre / 2) Sex / 3) Fyra
+litb-0184 [Versmått] Vilken versform utformade Dante för Den gudomliga komedin? | 0) Sonetten / 1) Terzinen / 2) Hexametern / 3) Alexandrinen
+litb-0185 [Kärlekspoesi] Vilken kvinna ägnade Francesco Petrarca sina sonetter åt? | 0) Stella / 1) Fiammetta / 2) Laura / 3) Beatrice
+litb-0186 [Poeter i världen] Från vilket land kom poeten Pablo Neruda? | 0) Argentina / 1) Chile / 2) Mexiko / 3) Colombia
+litb-0189 [Amerikansk poesi] Vilken amerikansk poet gav ut diktsamlingen Leaves of Grass i flera omarbetade upplagor? | 0) Edgar Allan Poe / 1) Ralph Waldo Emerson / 2) Walt Whitman / 3) Henry Wadsworth Longfellow
+litb-0190 [Amerikansk poesi] Vilken poet från Amherst fick färre än ett dussin av sina nära 1 800 dikter publicerade under sin livstid? | 0) Sylvia Plath / 1) Elizabeth Bishop / 2) Emily Dickinson / 3) Anne Sexton
+litb-0191 [Poesi på scen] Vilken musikal bygger på en diktsamling av T.S. Eliot? | 0) Cats / 1) Chess / 2) Les Misérables / 3) Evita
+litb-0192 [Modernism] Till vilken poet är T.S. Eliots Det öde landet dedicerad? | 0) Wallace Stevens / 1) Ezra Pound / 2) Robert Frost / 3) W.B. Yeats
+litb-0193 [Romantiska poeter] I vilket land dog Lord Byron 1824? | 0) Portugal / 1) Schweiz / 2) Italien / 3) Grekland
+litb-0194 [Romantiska poeter] Hur dog poeten Percy Bysshe Shelley 1822? | 0) Han föll från en häst / 1) Han dog i en duell / 2) Han drunknade / 3) Han dog av tuberkulos
+litb-0195 [Romantiska poeter] I vilken stad dog den engelske poeten John Keats 1821? | 0) Neapel / 1) Florens / 2) Rom / 3) London
+litb-0196 [Romantiska poeter] Vilket yrke utbildade sig poeten William Blake till? | 0) Bokbindare / 1) Gravör / 2) Silversmed / 3) Glasblåsare
+litb-0197 [Romantiska poeter] Vem gav ut Lyrical Ballads 1798 tillsammans med William Wordsworth? | 0) Lord Byron / 1) John Keats / 2) Percy Bysshe Shelley / 3) Samuel Taylor Coleridge
+litb-0198 [Romantiska poeter] Vilken dikt av Coleridge är inspirerad av staden Xanadu? | 0) Christabel / 1) Ozymandias / 2) Tintern Abbey / 3) Kubla Khan
+litb-0200 [Brittisk poesi] I vilket land föddes poeten Dylan Thomas? | 0) Skottland / 1) Irland / 2) Wales / 3) England
+litb-0201 [Poetpar] Vilken engelsk poet var Sylvia Plath gift med? | 0) Seamus Heaney / 1) Ted Hughes / 2) Robert Lowell / 3) Philip Larkin
+litb-0202 [Amerikansk poesi] Vilken litterär rörelse var Allen Ginsberg en av de mest kända gestalterna i? | 0) Bloomsburygruppen / 1) Harlemrenässansen / 2) Beatnikrörelsen / 3) Imagismen
+litb-0203 [Amerikansk poesi] Vilken kulturell rörelse var Langston Hughes en av förgrundsgestalterna i? | 0) Beatnikrörelsen / 1) Transcendentalismen / 2) Harlemrenässansen / 3) Imagismen
+litb-0204 [Amerikansk poesi] Vem skrev den självbiografiska romanen Jag vet varför burfågeln sjunger? | 0) Zora Neale Hurston / 1) Toni Morrison / 2) Maya Angelou / 3) Alice Walker
+litb-0205 [Fransk poesi] Vem skrev diktsamlingen Les Fleurs du mal (Ondskans blommor) från 1857? | 0) Paul Verlaine / 1) Victor Hugo / 2) Charles Baudelaire / 3) Arthur Rimbaud
+litb-0206 [Fransk poesi] Vilken fransk poet slutade skriva redan i tjugoårsåldern och blev handelsman i Harar? | 0) Stéphane Mallarmé / 1) Guillaume Apollinaire / 2) Arthur Rimbaud / 3) Paul Verlaine
+litb-0207 [Fransk poesi] Vilken poet sköt vid ett tillfälle Arthur Rimbaud i handen? | 0) Charles Baudelaire / 1) Paul Verlaine / 2) Victor Hugo / 3) Stéphane Mallarmé
+litb-0212 [Nationalsånger] Vilka två länders nationalsånger skrev Rabindranath Tagore? | 0) Indiens och Nepals / 1) Indiens och Pakistans / 2) Nepals och Bhutans / 3) Indiens och Bangladeshs
+litb-0213 [Kinesisk poesi] Vad försökte poeten Li Bai enligt legenden omfamna när han drunknade? | 0) En gyllene karp / 1) Månens spegelbild / 2) En lotusblomma / 3) Sin egen skugga
+litb-0214 [Antik poesi] Från vilken ö kom den antika grekiska lyrikern Sapfo? | 0) Lesbos / 1) Rhodos / 2) Kreta / 3) Samos
+litb-0216 [Engelska klassiker] Vem blev den förste att begravas i det som kom att kallas Poets' Corner i Westminster Abbey? | 0) John Milton / 1) William Shakespeare / 2) Edmund Spenser / 3) Geoffrey Chaucer
+litb-0218 [Skotsk poesi] Vilken världsberömd sång skrev den skotske nationalpoeten Robert Burns? | 0) Greensleeves / 1) Danny Boy / 2) Scotland the Brave / 3) Auld Lang Syne
+litb-0219 [Skotsk poesi] Vilken roman av John Steinbeck inspirerades av Robert Burns dikt To a Mouse? | 0) Vredens druvor / 1) Det stora Cannery Row / 2) Öster om Eden / 3) Möss och människor
+litb-0220 [Nobelpriset] Vilken institution utser vinnaren av Nobelpriset i litteratur? | 0) Svenska Akademien / 1) Nobelstiftelsen / 2) Kungliga Vetenskapsakademien / 3) Karolinska institutet
+litb-0221 [Nobelpriset] I vilken byggnad i Stockholm tillkännages Nobelpriset i litteratur? | 0) Börshuset / 1) Konserthuset / 2) Kungliga slottet / 3) Stockholms stadshus
+litb-0223 [Nobelpristagare] Vem blev 1913 den förste icke-europé som fick Nobelpriset i litteratur? | 0) Pearl S. Buck / 1) Rabindranath Tagore / 2) Yasunari Kawabata / 3) Naguib Mahfouz
+litb-0224 [Prisade pennor] Till vilket lands folk skänkte Ernest Hemingway sitt Nobelpris? | 0) Frankrike / 1) Kuba / 2) Italien / 3) Spanien
+litb-0225 [Med Nobelpris] Vilken fransk författare och filosof fick Nobelpriset i litteratur 1957? | 0) Albert Camus / 1) André Gide / 2) Jean-Paul Sartre / 3) François Mauriac
+litb-0227 [Världens pristagare] Vem blev 1993 den första svarta kvinnan att få Nobelpriset i litteratur? | 0) Alice Walker / 1) Maya Angelou / 2) Toni Morrison / 3) Nadine Gordimer
+litb-0228 [Nobelpristagare] Från vilket land kom nobelpristagaren Gabriel García Márquez? | 0) Peru / 1) Venezuela / 2) Mexiko / 3) Colombia
+litb-0229 [Prisade pennor] Vilken egyptisk författare, känd för Kairotrilogin, fick Nobelpriset i litteratur 1988? | 0) Taha Hussein / 1) Khalil Gibran / 2) Tawfiq al-Hakim / 3) Naguib Mahfouz
+litb-0230 [Med Nobelpris] Vem blev 1986 den förste afrikan att få Nobelpriset i litteratur? | 0) Chinua Achebe / 1) Ngũgĩ wa Thiong'o / 2) Nadine Gordimer / 3) Wole Soyinka
+litb-0231 [Världens pristagare] Vilken japansk författare fick Nobelpriset i litteratur 1968? | 0) Yasunari Kawabata / 1) Kenzaburō Ōe / 2) Haruki Murakami / 3) Yukio Mishima
+litb-0232 [Nobelpristagare] Vilken brittisk författare född i Nagasaki fick Nobelpriset i litteratur 2017? | 0) Ian McEwan / 1) Julian Barnes / 2) Salman Rushdie / 3) Kazuo Ishiguro
+litb-0233 [Prisade pennor] Från vilket land kommer Han Kang, som fick Nobelpriset i litteratur 2024? | 0) Kina / 1) Japan / 2) Sydkorea / 3) Taiwan
+litb-0234 [Med Nobelpris] Vilken fransk författare fick Nobelpriset i litteratur 2022? | 0) Patrick Modiano / 1) Annie Ernaux / 2) Marguerite Duras / 3) Michel Houellebecq
+litb-0236 [Nobelpriset] Vilket års Nobelpris i litteratur delades ut i efterhand 2019, till Olga Tokarczuk? | 0) 2020 / 1) 2016 / 2) 2017 / 3) 2018
+litb-0237 [Världens pristagare] I vilket nuvarande land föddes nobelpristagaren Doris Lessing? | 0) Iran / 1) Sydafrika / 2) Zimbabwe / 3) Indien
+litb-0238 [Nobelpristagare] Vad betyder Mo Yan, pseudonymen för Kinas nobelpristagare i litteratur 2012? | 0) Gamla berget / 1) Tyst flod / 2) Röda fältet / 3) Tala inte
+litb-0239 [Prisade pennor] Vilken litterär form kallades Alice Munro mästare på när hon fick Nobelpriset 2013? | 0) Sonetten / 1) Dramat / 2) Novellen / 3) Essän
+litb-0240 [Med Nobelpris] Vilken filosof och matematiker fick Nobelpriset i litteratur 1950? | 0) Ludwig Wittgenstein / 1) Karl Popper / 2) Bertrand Russell / 3) Alfred North Whitehead
+litb-0241 [Världens pristagare] För vilken roman fick Thomas Mann främst Nobelpriset i litteratur 1929? | 0) Buddenbrooks / 1) Bergtagen / 2) Döden i Venedig / 3) Doktor Faustus
+litb-0242 [Nobelpristagare] Vilket land skildrade Pearl S. Buck i de romaner som gav henne Nobelpriset 1938? | 0) Japan / 1) Kina / 2) Korea / 3) Indien
+litb-0244 [Prisade pennor] Vilken chilensk poet fick Nobelpriset i litteratur 1945? | 0) Vicente Huidobro / 1) Pablo Neruda / 2) Nicanor Parra / 3) Gabriela Mistral
+litb-0246 [Med Nobelpris] Vem blev 1923 den förste irländare att få Nobelpriset i litteratur? | 0) James Joyce / 1) W.B. Yeats / 2) George Bernard Shaw / 3) Samuel Beckett
+litb-0247 [Världens pristagare] Vilket fornengelskt hjälteepos har nobelpristagaren Seamus Heaney översatt? | 0) Canterburysägner / 1) Sir Gawain och den gröne riddaren / 2) Sången om Roland / 3) Beowulf
+litb-0249 [Nobelpristagare] Vilken polsk poet fick Nobelpriset i litteratur 1996? | 0) Wisława Szymborska / 1) Olga Tokarczuk / 2) Czesław Miłosz / 3) Zbigniew Herbert
+litb-0250 [Litteraturpriser] Efter vilken tidningsman är det amerikanska Pulitzerpriset uppkallat? | 0) William Randolph Hearst / 1) Joseph Pulitzer / 2) Henry Luce / 3) Adolph Ochs
+litb-0251 [Litteraturpriser] I vilket land är Goncourtpriset det mest prestigefyllda litteraturpriset? | 0) Frankrike / 1) Schweiz / 2) Belgien / 3) Kanada
+litb-0252 [Litteraturpriser] Vilket språks litteratur belönas med Cervantespriset? | 0) Spanskans / 1) Portugisiskans / 2) Italienskans / 3) Katalanskans
+litb-0253 [Litteraturpriser] Vem blev den första kvinnan att vinna Bookerpriset två gånger, för Wolf Hall och dess uppföljare? | 0) Iris Murdoch / 1) Hilary Mantel / 2) A.S. Byatt / 3) Margaret Atwood
+litb-0254 [Litteraturpriser] Vilken roman av Salman Rushdie har två gånger utsetts till den bästa Bookerprisvinnaren genom tiderna? | 0) Skam / 1) Midnattsbarnen / 2) Maurens sista suck / 3) Satansverserna
+litb-0256 [Nordiska pristagare] Vilken svensk författare fick Nobelpriset i litteratur 1916? | 0) August Strindberg / 1) Verner von Heidenstam / 2) Hjalmar Söderberg / 3) Pär Lagerkvist
+litb-0258 [Nordiska pristagare] Vilken roman av Knut Hamsun skildrar nybyggaren Isaks odlingsarbete? | 0) Pan / 1) Mysterier / 2) Svält / 3) Markens gröda
+litb-0259 [Nordiska pristagare] Vilken finländsk författare fick Nobelpriset i litteratur 1939? | 0) Aleksis Kivi / 1) Väinö Linna / 2) Frans Eemil Sillanpää / 3) Mika Waltari
+litb-0261 [Nordiska pristagare] Vilket år fick Pär Lagerkvist Nobelpriset i litteratur? | 0) 1966 / 1) 1946 / 2) 1958 / 3) 1951
+litb-0262 [Nordiska pristagare] Vilken tysk-svensk poet, bosatt i Sverige från 1940, delade Nobelpriset i litteratur 1966? | 0) Nelly Sachs / 1) Hilde Domin / 2) Karin Boye / 3) Edith Södergran
+litb-0263 [Svenska poeter] Vilket yrke hade nobelpristagaren Tomas Tranströmer vid sidan av diktandet? | 0) Psykolog / 1) Bibliotekarie / 2) Läkare / 3) Präst
+litb-0264 [Nordiska priser] Vilket verk av den samiske poeten Nils-Aslak Valkeapää fick Nordiska rådets litteraturpris 1991? | 0) Vidderna sjunger / 1) Solen, min far / 2) Jojkens hjärta / 3) Fjällets röst
+litb-0266 [Svenska priser] Vem delar ut Augustpriset? | 0) Kungliga biblioteket / 1) Sveriges Författarförbund / 2) Svenska Akademien / 3) Svenska Förläggareföreningen
+litb-0268 [Nordisk poesi] Vilken finlandssvensk modernistisk poet dog 1923 i Raivola på Karelska näset? | 0) Elmer Diktonius / 1) Gunnar Björling / 2) Karin Boye / 3) Edith Södergran
+litb-0269 [Svenska skalder] Med vilken diktsamling fick Gunnar Ekelöf sitt genombrott 1941? | 0) Strountes / 1) Diwan över fursten av Emgión / 2) Sent på jorden / 3) Färjesång
+litb-0270 [Svenska poeter] Vilken bohemkrets i Stockholm räknas Nils Ferlin som förgrundsgestalt i? | 0) Fyrtiotalisterna / 1) Fem unga / 2) Klarabohemerna / 3) De unga
+litb-0271 [Svenska skalder] Vilken poet skrev Kolarhistorier och Kolvaktarens visor? | 0) Erik Axel Karlfeldt / 1) Dan Andersson / 2) Nils Ferlin / 3) Gustaf Fröding
+litb-0272 [Svenska poeter] I vilket landskap föddes skalden Gustaf Fröding? | 0) Närke / 1) Dalarna / 2) Dalsland / 3) Värmland
+litb-0273 [Svenska skalder] Vad heter Birger Sjöbergs vissamling från 1922? | 0) Fritiof Anderssons visor / 1) Fredmans epistlar / 2) Kolvaktarens visor / 3) Fridas bok
+litb-0274 [Nordisk poesi] Vilken matematisk talföljd bygger Inger Christensens diktverk Alfabet på? | 0) Primtalen / 1) Pascals triangel / 2) Kvadrattalen / 3) Fibonaccis talföljd
+litb-0275 [Nordisk poesi] Vilken arbetarstadsdel i Köpenhamn skildrar Tove Ditlevsen i Barndomens gata? | 0) Vesterbro / 1) Østerbro / 2) Christianshavn / 3) Nørrebro
+litb-0276 [Svenska poeter] På vilken ö föddes romantikens skald Erik Johan Stagnelius? | 0) Ven / 1) Gotland / 2) Öland / 3) Orust
+litb-0277 [Svenska skalder] Vem skrev dikten Tomten från 1881? | 0) Erik Axel Karlfeldt / 1) Viktor Rydberg / 2) Esaias Tegnér / 3) Zacharias Topelius
+litb-0278 [I bokhyllan] Vem skrev Sagan om ringen? | 0) C.S. Lewis / 1) George R.R. Martin / 2) J.R.R. Tolkien / 3) Terry Pratchett
+litb-0279 [Ringens väktare] Vilken hob ärver härskarringen av Bilbo i början av Sagan om ringen? | 0) Pippin / 1) Frodo / 2) Merry / 3) Sam
+litb-0280 [I bokhyllan] Vem skrev deckaren Mordet på Orientexpressen? | 0) P.D. James / 1) Agatha Christie / 2) Ruth Rendell / 3) Dorothy L. Sayers
+litb-0281 [Mästerdetektiven] Vad heter Sherlock Holmes följeslagare och levnadstecknare? | 0) Doktor Watson / 1) Kapten Hastings / 2) Kommissarie Lestrade / 3) Mycroft Holmes
+litb-0282 [I bokhyllan] Vilken författare skapade Sherlock Holmes? | 0) Agatha Christie / 1) Edgar Allan Poe / 2) Wilkie Collins / 3) Arthur Conan Doyle
+litb-0283 [Baker Street] Vilket instrument spelar Sherlock Holmes? | 0) Fiol / 1) Cello / 2) Flöjt / 3) Piano
+litb-0284 [Deckardrottningen] Vad heter Agatha Christies äldre ogifta detektiv från en liten engelsk by? | 0) Ariadne Oliver / 1) Mrs Hudson / 2) Miss Marple / 3) Miss Lemon
+litb-0285 [Nordic noir] Vilken författare skapade kommissarie Kurt Wallander? | 0) Håkan Nesser / 1) Leif GW Persson / 2) Henning Mankell / 3) Arne Dahl
+litb-0286 [Millennium] Vem skrev deckarserien Millennium? | 0) Stieg Larsson / 1) Jan Guillou / 2) Liza Marklund / 3) Henning Mankell
+litb-0287 [Skräckens mästare] Vem skrev skräckromanen Det (It) från 1986? | 0) Peter Straub / 1) Stephen King / 2) Dean Koontz / 3) Clive Barker
+litb-0288 [Liftarens guide] Vem skrev Liftarens guide till galaxen? | 0) Terry Pratchett / 1) Kurt Vonnegut / 2) Neil Gaiman / 3) Douglas Adams
+litb-0289 [Rymdodyssén] Vem skrev romanen 2001 – En rymdodyssé? | 0) Stanley Kubrick / 1) Arthur C. Clarke / 2) Isaac Asimov / 3) Ray Bradbury
+litb-0290 [Marsianer] Vem skrev science fiction-romanen Världarnas krig från 1898? | 0) Arthur Conan Doyle / 1) H.G. Wells / 2) Orson Welles / 3) Jules Verne
+litb-0291 [Jules Verne] Vem skrev En världsomsegling under havet från 1870? | 0) H.G. Wells / 1) Jules Verne / 2) Alexandre Dumas / 3) Victor Hugo
+litb-0293 [Vampyrer] Vilket slags varelse är greve Dracula i Bram Stokers roman? | 0) En varulv / 1) En vampyr / 2) Ett spöke / 3) En zombie
+litb-0294 [Agent 007] Vilken brittisk underrättelsetjänst arbetar James Bond för? | 0) MI5 / 1) GCHQ / 2) Scotland Yard / 3) MI6
+litb-0295 [Urtidsdjur] Vilken författare och utbildad läkare skrev Jurassic Park-böckerna? | 0) John Grisham / 1) Michael Crichton / 2) Dan Brown / 3) Stephen King
+litb-0296 [Framtidsmardrömmar] Vem skrev romanen Tjänarinnans berättelse? | 0) Ursula K. Le Guin / 1) Doris Lessing / 2) Margaret Atwood / 3) Alice Munro
+litb-0297 [Konspirationer] Vem skrev thrillern Da Vinci-koden? | 0) Dan Brown / 1) Robert Ludlum / 2) John Grisham / 3) Ken Follett
+litb-0298 [Ökenplaneten] Vem skrev science fiction-romanen Dune? | 0) Arthur C. Clarke / 1) Robert A. Heinlein / 2) Frank Herbert / 3) Isaac Asimov
+litb-0299 [Versmått] Från vilket land kommer diktformen haiku? | 0) Japan / 1) Vietnam / 2) Kina / 3) Korea
+litb-0300 [Gotisk skräck] Vem skrev kortromanen Dr Jekyll och mr Hyde från 1886? | 0) Oscar Wilde / 1) H.G. Wells / 2) Bram Stoker / 3) Robert Louis Stevenson
+litb-0301 [Dystopier] Vem skrev den dystopiska romanen Du sköna nya värld från 1932? | 0) H.G. Wells / 1) Anthony Burgess / 2) George Orwell / 3) Aldous Huxley
+litb-0302 [Framtidsmardrömmar] Vad heter drogen som håller människorna nöjda i Du sköna nya värld? | 0) Melange / 1) Soma / 2) Kallocain / 3) Nepenthe
+litb-0303 [Dystopier] Vem är Partiets ledare i George Orwells roman 1984? | 0) Napoleon / 1) Emmanuel Goldstein / 2) O'Brien / 3) Storebror
+litb-0304 [Agent 007] Med vilken bokstav kallas James Bonds chef? | 0) Q / 1) C / 2) M / 3) K
+litb-0305 [Christies värld] Vilken detektiv förlitar sig på sina "små grå celler"? | 0) Hercule Poirot / 1) Jules Maigret / 2) Sherlock Holmes / 3) Philip Marlowe
+litb-0306 [Skotsk poesi] Vem räknas som Skottlands nationalpoet? | 0) Walter Scott / 1) Robert Burns / 2) Lord Byron / 3) Robert Louis Stevenson
+litb-0307 [Brott på svenska] Vilken deckarförfattare debuterade 2003 med romanen Isprinsessan? | 0) Viveca Sten / 1) Camilla Läckberg / 2) Åsa Larsson / 3) Liza Marklund
+litb-0309 [Poes skräck] Vilken amerikansk författare skrev novellen Det skvallrande hjärtat? | 0) Edgar Allan Poe / 1) Washington Irving / 2) H.P. Lovecraft / 3) Nathaniel Hawthorne
+litb-0310 [Hobbitar och alver] Vilket folk representerar Gimli i Ringens brödraskap? | 0) Människorna / 1) Alverna / 2) Dvärgarna / 3) Hobbitarna
+litb-0311 [Marsianer] Från vilken planet kommer inkräktarna i H.G. Wells Världarnas krig? | 0) Jupiter / 1) Venus / 2) Mars / 3) Saturnus

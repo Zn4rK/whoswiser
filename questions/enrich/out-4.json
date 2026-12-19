@@ -1,3 +1,6908 @@
 [
-{"id": "spo-0168", "category": "Sport", "tags": ["alpint", "ingemar stenmark", "världscupen"], "region": ["SE"], "era": "1900-talet", "answer_type": "number", "translation_note": "Swedish sports context."}
+ {
+  "id": "nat-0105",
+  "category": "Natur och väder",
+  "tags": [
+   "växter",
+   "köttätande växter",
+   "usa"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0001",
+  "category": "Musik",
+  "tags": [
+   "musiktermer",
+   "dynamik"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "term",
+  "translation_note": "Italian term"
+ },
+ {
+  "id": "noj-0002",
+  "category": "Musik",
+  "tags": [
+   "instrument",
+   "gitarr"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0003",
+  "category": "Musik",
+  "tags": [
+   "instrument",
+   "piano"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "object",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0004",
+  "category": "Musik",
+  "tags": [
+   "instrument",
+   "stråkinstrument"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "object",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0005",
+  "category": "Musik",
+  "tags": [
+   "eurovision",
+   "abba",
+   "schlager"
+  ],
+  "region": [
+   "SE",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "work",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0006",
+  "category": "Musik",
+  "tags": [
+   "eurovision",
+   "abba"
+  ],
+  "region": [
+   "GB",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0007",
+  "category": "Musik",
+  "tags": [
+   "klassisk musik",
+   "tonsättare"
+  ],
+  "region": [
+   "EU"
+  ],
+  "era": "1800-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0008",
+  "category": "Musik",
+  "tags": [
+   "klassisk musik",
+   "symfoni",
+   "beethoven"
+  ],
+  "region": [
+   "DE",
+   "EU"
+  ],
+  "era": "1800-talet",
+  "answer_type": "other",
+  "translation_note": "Symphony No. 9"
+ },
+ {
+  "id": "noj-0009",
+  "category": "Musik",
+  "tags": [
+   "barock",
+   "klassisk musik"
+  ],
+  "region": [
+   "IT",
+   "EU"
+  ],
+  "era": "1700-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0010",
+  "category": "Musik",
+  "tags": [
+   "opera",
+   "tonsättare"
+  ],
+  "region": [
+   "FR",
+   "EU"
+  ],
+  "era": "1800-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0011",
+  "category": "Musik",
+  "tags": [
+   "popmusik",
+   "the beatles"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0012",
+  "category": "Musik",
+  "tags": [
+   "rock",
+   "album",
+   "progrock"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": "1900-talet",
+  "answer_type": "organisation",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0013",
+  "category": "Musik",
+  "tags": [
+   "nationalsång",
+   "svensk musik"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": null,
+  "answer_type": "work",
+  "translation_note": "Sweden's national anthem"
+ },
+ {
+  "id": "noj-0014",
+  "category": "Film",
+  "tags": [
+   "regissörer",
+   "skräckfilm",
+   "hitchcock"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0015",
+  "category": "Film",
+  "tags": [
+   "svensk film",
+   "bergman"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0016",
+  "category": "Film",
+  "tags": [
+   "filmfestival",
+   "priser"
+  ],
+  "region": [
+   "FR",
+   "EU"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": "Palme d'Or"
+ },
+ {
+  "id": "noj-0017",
+  "category": "Tv-serier",
+  "tags": [
+   "jul",
+   "svensk tradition",
+   "disney"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "year",
+  "translation_note": "Swedish Christmas Eve TV tradition; needs explaining"
+ },
+ {
+  "id": "noj-0018",
+  "category": "Musik",
+  "tags": [
+   "operasång",
+   "1800-talet",
+   "turné"
+  ],
+  "region": [
+   "SE",
+   "US"
+  ],
+  "era": "1800-talet",
+  "answer_type": "person",
+  "translation_note": "Jenny Lind is a Swedish soprano; explain"
+ },
+ {
+  "id": "noj-0019",
+  "category": "Musik",
+  "tags": [
+   "svensk pop",
+   "duo"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0020",
+  "category": "Musik",
+  "tags": [
+   "dj",
+   "svensk pop",
+   "artistnamn"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "2000-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0021",
+  "category": "Musik",
+  "tags": [
+   "eurovision",
+   "schlager"
+  ],
+  "region": [
+   "SE",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "work",
+  "translation_note": "Swedish title; give English title Captured by a Lovestorm"
+ },
+ {
+  "id": "noj-0022",
+  "category": "Musik",
+  "tags": [
+   "eurovision",
+   "tiebreak"
+  ],
+  "region": [
+   "SE",
+   "FR",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0023",
+  "category": "Musik",
+  "tags": [
+   "eurovision",
+   "melodifestivalen"
+  ],
+  "region": [
+   "SE",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "organisation",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0024",
+  "category": "Musik",
+  "tags": [
+   "eurovision",
+   "schlager"
+  ],
+  "region": [
+   "SE",
+   "EU"
+  ],
+  "era": "2000-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0025",
+  "category": "Film",
+  "tags": [
+   "regissörer",
+   "blockbuster",
+   "titanic"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0026",
+  "category": "Film",
+  "tags": [
+   "oscar",
+   "titanic",
+   "priser"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0027",
+  "category": "Tv-serier",
+  "tags": [
+   "astrid lindgren",
+   "barn-tv",
+   "pippi"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": "Swedish TV series; explain Pippi Longstocking"
+ },
+ {
+  "id": "noj-0028",
+  "category": "Tv-serier",
+  "tags": [
+   "pippi långstrump",
+   "inspelningsplatser"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0029",
+  "category": "Film",
+  "tags": [
+   "svensk film",
+   "komedi",
+   "jönssonligan"
+  ],
+  "region": [
+   "SE",
+   "DK"
+  ],
+  "era": "1900-talet",
+  "answer_type": "work",
+  "translation_note": "Swedish/Danish; explain series"
+ },
+ {
+  "id": "noj-0030",
+  "category": "Film",
+  "tags": [
+   "jönssonligan",
+   "svensk komedi"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "other",
+  "translation_note": "Nickname Sickan; Swedish local"
+ },
+ {
+  "id": "noj-0031",
+  "category": "Tv-serier",
+  "tags": [
+   "astrid lindgren",
+   "saltkråkan",
+   "hund"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "other",
+  "translation_note": "Swedish name of dog Båtsman; local"
+ },
+ {
+  "id": "noj-0032",
+  "category": "Film",
+  "tags": [
+   "sedlar",
+   "regissörer",
+   "bergman"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": "Swedish banknote; local"
+ },
+ {
+  "id": "noj-0033",
+  "category": "Musik",
+  "tags": [
+   "folkmusik",
+   "instrument",
+   "sverige"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": null,
+  "answer_type": "object",
+  "translation_note": "Nyckelharpa; keep Swedish name"
+ },
+ {
+  "id": "noj-0034",
+  "category": "Musik",
+  "tags": [
+   "instrument",
+   "blåsinstrument",
+   "saxofon"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "term",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0036",
+  "category": "Tv-serier",
+  "tags": [
+   "deckare",
+   "nordic noir",
+   "bron"
+  ],
+  "region": [
+   "SE",
+   "DK"
+  ],
+  "era": "2000-talet",
+  "answer_type": "person",
+  "translation_note": "The Bridge (Bron)"
+ },
+ {
+  "id": "noj-0037",
+  "category": "Film",
+  "tags": [
+   "svensk komedi",
+   "sällskapsresan"
+  ],
+  "region": [
+   "SE",
+   "ES"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": "Swedish cult film; local"
+ },
+ {
+  "id": "noj-0038",
+  "category": "Film",
+  "tags": [
+   "bergman",
+   "svensk film"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0039",
+  "category": "Musik",
+  "tags": [
+   "popgrupp",
+   "80-tal",
+   "a-ha"
+  ],
+  "region": [
+   "NO"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0040",
+  "category": "Musik",
+  "tags": [
+   "festival",
+   "woodstock",
+   "rock"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "year",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0041",
+  "category": "Musik",
+  "tags": [
+   "popalbum",
+   "michael jackson"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0042",
+  "category": "Musik",
+  "tags": [
+   "nobelpriset",
+   "litteratur",
+   "bob dylan"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "2000-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0043",
+  "category": "Film",
+  "tags": [
+   "animation",
+   "pixar"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "work",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0044",
+  "category": "Film",
+  "tags": [
+   "disney",
+   "lejonkungen"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0045",
+  "category": "Film",
+  "tags": [
+   "disney",
+   "shakespeare",
+   "lejonkungen"
+  ],
+  "region": [
+   "US",
+   "GB"
+  ],
+  "era": "1900-talet",
+  "answer_type": "work",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0046",
+  "category": "Tv-serier",
+  "tags": [
+   "sitcom",
+   "vänner"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": "Friends"
+ },
+ {
+  "id": "noj-0047",
+  "category": "Tv-serier",
+  "tags": [
+   "simpsons",
+   "animerat"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0048",
+  "category": "Musik",
+  "tags": [
+   "opera",
+   "tenor",
+   "svensk musik"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "term",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0049",
+  "category": "Musik",
+  "tags": [
+   "svensk pop",
+   "ace of base"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0050",
+  "category": "Musik",
+  "tags": [
+   "trubadur",
+   "visor",
+   "cornelis"
+  ],
+  "region": [
+   "SE",
+   "NL"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": "Cornelis Vreeswijk; Swedish troubadour"
+ },
+ {
+  "id": "noj-0051",
+  "category": "Musik",
+  "tags": [
+   "musikproducent",
+   "popmusik",
+   "svensk export"
+  ],
+  "region": [
+   "SE",
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0052",
+  "category": "Musik",
+  "tags": [
+   "eurovision",
+   "hårdrock",
+   "finland"
+  ],
+  "region": [
+   "FI",
+   "EU"
+  ],
+  "era": "2000-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0053",
+  "category": "Musik",
+  "tags": [
+   "eurovision",
+   "norge"
+  ],
+  "region": [
+   "NO",
+   "EU"
+  ],
+  "era": "2000-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0054",
+  "category": "Musik",
+  "tags": [
+   "eurovision",
+   "melodifestivalen"
+  ],
+  "region": [
+   "SE",
+   "IL",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0055",
+  "category": "Musik",
+  "tags": [
+   "eurovision",
+   "danmark"
+  ],
+  "region": [
+   "DK",
+   "EU"
+  ],
+  "era": "2000-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0056",
+  "category": "Musik",
+  "tags": [
+   "eurovision",
+   "historia"
+  ],
+  "region": [
+   "CH",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0057",
+  "category": "Musik",
+  "tags": [
+   "melodifestivalen",
+   "eurovision",
+   "tradition"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "year",
+  "translation_note": "Swedish selection show; explain"
+ },
+ {
+  "id": "noj-0058",
+  "category": "Film",
+  "tags": [
+   "utvandrarna",
+   "svensk film",
+   "skådespelare"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": "The Emigrants"
+ },
+ {
+  "id": "noj-0059",
+  "category": "Film",
+  "tags": [
+   "regissörer",
+   "svensk film"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": "My Life as a Dog"
+ },
+ {
+  "id": "noj-0060",
+  "category": "Film",
+  "tags": [
+   "cannes",
+   "guldpalmen",
+   "regissörer"
+  ],
+  "region": [
+   "SE",
+   "FR"
+  ],
+  "era": "2000-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0061",
+  "category": "Film",
+  "tags": [
+   "filmstjärnor",
+   "greta garbo",
+   "artistnamn"
+  ],
+  "region": [
+   "SE",
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "other",
+  "translation_note": "Surname Gustafsson"
+ },
+ {
+  "id": "noj-0062",
+  "category": "Film",
+  "tags": [
+   "stumfilm",
+   "greta garbo",
+   "stiller"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "work",
+  "translation_note": "Swedish silent film; The Saga of Gösta Berling"
+ },
+ {
+  "id": "noj-0063",
+  "category": "Tv-serier",
+  "tags": [
+   "barn-tv",
+   "svensk tv",
+   "komik"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": "Swedish children's TV; local"
+ },
+ {
+  "id": "noj-0064",
+  "category": "Film",
+  "tags": [
+   "olsen-banden",
+   "dansk film",
+   "komedi"
+  ],
+  "region": [
+   "DK"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0065",
+  "category": "Film",
+  "tags": [
+   "oscar",
+   "skådespelare",
+   "alicia vikander"
+  ],
+  "region": [
+   "SE",
+   "US"
+  ],
+  "era": "2000-talet",
+  "answer_type": "work",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0066",
+  "category": "Film",
+  "tags": [
+   "tecknad film",
+   "svensk film",
+   "katter"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": "Swedish animated film; local"
+ },
+ {
+  "id": "noj-0067",
+  "category": "Företag och varumärken",
+  "tags": [
+   "spotify",
+   "streaming",
+   "startup"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "2000-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0068",
+  "category": "Musik",
+  "tags": [
+   "tonsättare",
+   "peer gynt",
+   "norge"
+  ],
+  "region": [
+   "NO",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0069",
+  "category": "Musik",
+  "tags": [
+   "opera",
+   "svensk historia",
+   "gustav iii"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1800-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0070",
+  "category": "Musik",
+  "tags": [
+   "jazz",
+   "svensk musik",
+   "album"
+  ],
+  "region": [
+   "SE",
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0071",
+  "category": "Musik",
+  "tags": [
+   "svensk rock",
+   "band"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0072",
+  "category": "Musik",
+  "tags": [
+   "musikal",
+   "utvandrare",
+   "moberg"
+  ],
+  "region": [
+   "SE",
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": "Swedish musical; explain Kristina from Duvemåla"
+ },
+ {
+  "id": "noj-0073",
+  "category": "Film",
+  "tags": [
+   "science fiction",
+   "kubrick",
+   "dator"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "object",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0074",
+  "category": "Film",
+  "tags": [
+   "maffia",
+   "gudfadern",
+   "romaner"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0075",
+  "category": "Film",
+  "tags": [
+   "cannes",
+   "guldpalmen",
+   "tarantino"
+  ],
+  "region": [
+   "FR",
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "work",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0076",
+  "category": "Film",
+  "tags": [
+   "stumfilm",
+   "chaplin"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": "Modern Times"
+ },
+ {
+  "id": "noj-0077",
+  "category": "Film",
+  "tags": [
+   "klassiker",
+   "casablanca",
+   "skådespelare"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": "Note: actress is Ingrid Bergman; 'Swedish' in question"
+ },
+ {
+  "id": "noj-0078",
+  "category": "Film",
+  "tags": [
+   "science fiction",
+   "star wars",
+   "regissörer"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0079",
+  "category": "Film",
+  "tags": [
+   "science fiction",
+   "matrix"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0080",
+  "category": "Film",
+  "tags": [
+   "bollywood",
+   "filmindustri",
+   "indien"
+  ],
+  "region": [
+   "IN"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0081",
+  "category": "Film",
+  "tags": [
+   "filmfestival",
+   "venedig",
+   "priser"
+  ],
+  "region": [
+   "IT",
+   "EU"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": "Golden Lion"
+ },
+ {
+  "id": "noj-0082",
+  "category": "Film",
+  "tags": [
+   "filmfestival",
+   "berlinale",
+   "priser"
+  ],
+  "region": [
+   "DE",
+   "EU"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": "Golden Bear"
+ },
+ {
+  "id": "noj-0083",
+  "category": "Film",
+  "tags": [
+   "guldbaggen",
+   "svensk film",
+   "priser"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "year",
+  "translation_note": "Swedish film award; local"
+ },
+ {
+  "id": "noj-0084",
+  "category": "Film",
+  "tags": [
+   "pixar",
+   "animation",
+   "hitta nemo"
+  ],
+  "region": [
+   "US",
+   "OC"
+  ],
+  "era": "2000-talet",
+  "answer_type": "place",
+  "translation_note": "Finding Nemo"
+ },
+ {
+  "id": "noj-0085",
+  "category": "Film",
+  "tags": [
+   "pixar",
+   "råttatouille",
+   "matlagning"
+  ],
+  "region": [
+   "US",
+   "FR"
+  ],
+  "era": "2000-talet",
+  "answer_type": "other",
+  "translation_note": "Ratatouille"
+ },
+ {
+  "id": "noj-0086",
+  "category": "Tv-serier",
+  "tags": [
+   "dockor",
+   "mupparna",
+   "barn-tv"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": "The Muppet Show"
+ },
+ {
+  "id": "noj-0087",
+  "category": "Tv-serier",
+  "tags": [
+   "fantasy",
+   "game of thrones",
+   "romaner"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "2000-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0088",
+  "category": "Tv-serier",
+  "tags": [
+   "brittisk humor",
+   "komik"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0089",
+  "category": "Musik",
+  "tags": [
+   "elvis",
+   "rock",
+   "memphis"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0090",
+  "category": "Musik",
+  "tags": [
+   "tonsättare",
+   "finland",
+   "sibelius"
+  ],
+  "region": [
+   "FI",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0092",
+  "category": "Musik",
+  "tags": [
+   "svensk klassisk musik",
+   "tonsättare"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": "Swedish Rhapsody; local"
+ },
+ {
+  "id": "noj-0093",
+  "category": "Musik",
+  "tags": [
+   "mozart",
+   "tonsättare",
+   "salzburg"
+  ],
+  "region": [
+   "AT",
+   "EU"
+  ],
+  "era": "1800-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0094",
+  "category": "Musik",
+  "tags": [
+   "mozart",
+   "opera"
+  ],
+  "region": [
+   "AT",
+   "EU"
+  ],
+  "era": "1800-talet",
+  "answer_type": "work",
+  "translation_note": "The Magic Flute"
+ },
+ {
+  "id": "noj-0095",
+  "category": "Musik",
+  "tags": [
+   "mozart",
+   "serenad"
+  ],
+  "region": [
+   "AT",
+   "EU"
+  ],
+  "era": "1800-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0096",
+  "category": "Musik",
+  "tags": [
+   "händel",
+   "oratorium",
+   "barock"
+  ],
+  "region": [
+   "IE",
+   "GB",
+   "EU"
+  ],
+  "era": "1800-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0097",
+  "category": "Musik",
+  "tags": [
+   "balett",
+   "tjajkovskij"
+  ],
+  "region": [
+   "RU",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": "Swan Lake"
+ },
+ {
+  "id": "noj-0098",
+  "category": "Musik",
+  "tags": [
+   "balett",
+   "tjajkovskij",
+   "nötknäpparen"
+  ],
+  "region": [
+   "RU",
+   "DE",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": "The Nutcracker"
+ },
+ {
+  "id": "noj-0099",
+  "category": "Musik",
+  "tags": [
+   "opera",
+   "verdi"
+  ],
+  "region": [
+   "IT",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0100",
+  "category": "Musik",
+  "tags": [
+   "opera",
+   "puccini",
+   "japan"
+  ],
+  "region": [
+   "IT",
+   "JP"
+  ],
+  "era": "2000-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0101",
+  "category": "Musik",
+  "tags": [
+   "opera",
+   "wagner"
+  ],
+  "region": [
+   "DE",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": "The Ring Cycle"
+ },
+ {
+  "id": "noj-0102",
+  "category": "Musik",
+  "tags": [
+   "klassisk musik",
+   "ravel",
+   "frankrike"
+  ],
+  "region": [
+   "FR",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0103",
+  "category": "Musik",
+  "tags": [
+   "chopin",
+   "pianomusik",
+   "tonsättare"
+  ],
+  "region": [
+   "PL",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0104",
+  "category": "Musik",
+  "tags": [
+   "rock",
+   "u2",
+   "irland"
+  ],
+  "region": [
+   "IE",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0105",
+  "category": "Musik",
+  "tags": [
+   "hårdrock",
+   "ac/dc",
+   "australien"
+  ],
+  "region": [
+   "AU",
+   "OC"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0106",
+  "category": "Musik",
+  "tags": [
+   "reggae",
+   "bob marley",
+   "jamaica"
+  ],
+  "region": [
+   "JM",
+   "NA"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0107",
+  "category": "Musik",
+  "tags": [
+   "live aid",
+   "välgörenhet",
+   "konsert"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": "1900-talet",
+  "answer_type": "year",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0108",
+  "category": "Musik",
+  "tags": [
+   "queen",
+   "freddie mercury",
+   "rock"
+  ],
+  "region": [
+   "TZ",
+   "GB",
+   "AF"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0109",
+  "category": "Musik",
+  "tags": [
+   "stradivari",
+   "violin",
+   "instrumentbyggare"
+  ],
+  "region": [
+   "IT",
+   "EU"
+  ],
+  "era": "1700-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0110",
+  "category": "Musik",
+  "tags": [
+   "notskrift",
+   "musikteori"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0111",
+  "category": "Musik",
+  "tags": [
+   "musiktermer",
+   "sång"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "term",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0112",
+  "category": "Musik",
+  "tags": [
+   "instrument",
+   "didgeridoo",
+   "världsmusik"
+  ],
+  "region": [
+   "AU"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0113",
+  "category": "Musik",
+  "tags": [
+   "instrument",
+   "sitar",
+   "världsmusik"
+  ],
+  "region": [
+   "IN"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0114",
+  "category": "Tv-serier",
+  "tags": [
+   "tv-deckare",
+   "theremin",
+   "signaturmelodi"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": "2000-talet",
+  "answer_type": "work",
+  "translation_note": "Midsomer Murders; British TV"
+ },
+ {
+  "id": "noj-0115",
+  "category": "Musik",
+  "tags": [
+   "gershwin",
+   "jazz",
+   "klassisk musik"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0116",
+  "category": "Musik",
+  "tags": [
+   "musiksaga",
+   "prokofjev",
+   "barn"
+  ],
+  "region": [
+   "RU",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": "Peter and the Wolf"
+ },
+ {
+  "id": "noj-0117",
+  "category": "Film",
+  "tags": [
+   "disney",
+   "h.c. andersen",
+   "frost"
+  ],
+  "region": [
+   "US",
+   "DK"
+  ],
+  "era": "2000-talet",
+  "answer_type": "work",
+  "translation_note": "Frozen; Swedish title 'Frost'"
+ },
+ {
+  "id": "noj-0118",
+  "category": "Film",
+  "tags": [
+   "anime",
+   "studio ghibli",
+   "oscar"
+  ],
+  "region": [
+   "JP"
+  ],
+  "era": "2000-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0119",
+  "category": "Film",
+  "tags": [
+   "animation",
+   "shrek",
+   "bilderböcker"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "2000-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0120",
+  "category": "Film",
+  "tags": [
+   "fantasy",
+   "sagan om ringen",
+   "regissörer"
+  ],
+  "region": [
+   "NZ",
+   "US"
+  ],
+  "era": "2000-talet",
+  "answer_type": "person",
+  "translation_note": "The Lord of the Rings"
+ },
+ {
+  "id": "noj-0121",
+  "category": "Film",
+  "tags": [
+   "james bond",
+   "agent 007",
+   "skådespelare"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": "Dr. No"
+ },
+ {
+  "id": "noj-0122",
+  "category": "Film",
+  "tags": [
+   "filmhistoria",
+   "lumière",
+   "biograf"
+  ],
+  "region": [
+   "FR",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "year",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0123",
+  "category": "Tv-serier",
+  "tags": [
+   "doctor who",
+   "tidsresa",
+   "science fiction"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": "1900-talet",
+  "answer_type": "other",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0124",
+  "category": "Tv-serier",
+  "tags": [
+   "breaking bad",
+   "drama"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "2000-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0125",
+  "category": "Tv-serier",
+  "tags": [
+   "twin peaks",
+   "kultserie",
+   "regissörer"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0126",
+  "category": "Musik",
+  "tags": [
+   "glamrock",
+   "bowie",
+   "alter ego"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0127",
+  "category": "Musik",
+  "tags": [
+   "elektronisk musik",
+   "kraftwerk",
+   "tyskland"
+  ],
+  "region": [
+   "DE",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0128",
+  "category": "Musik",
+  "tags": [
+   "eurovision",
+   "céline dion"
+  ],
+  "region": [
+   "CH",
+   "CA",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0129",
+  "category": "Musik",
+  "tags": [
+   "eurovision",
+   "johnny logan",
+   "irland"
+  ],
+  "region": [
+   "IE",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0130",
+  "category": "Film",
+  "tags": [
+   "bergman",
+   "svensk film",
+   "skådespelare"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": "Wild Strawberries"
+ },
+ {
+  "id": "noj-0131",
+  "category": "Film",
+  "tags": [
+   "dansk film",
+   "oscar",
+   "blixen"
+  ],
+  "region": [
+   "DK"
+  ],
+  "era": "1900-talet",
+  "answer_type": "work",
+  "translation_note": "Babette's Feast"
+ },
+ {
+  "id": "noj-0132",
+  "category": "Film",
+  "tags": [
+   "berlinale",
+   "svensk film",
+   "guldbjörnen"
+  ],
+  "region": [
+   "SE",
+   "DE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "work",
+  "translation_note": "Swedish title; Hon dansade en sommar (One Summer of Happiness)"
+ },
+ {
+  "id": "noj-0133",
+  "category": "Musik",
+  "tags": [
+   "wienervals",
+   "strauss",
+   "tonsättare"
+  ],
+  "region": [
+   "AT",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "work",
+  "translation_note": "The Blue Danube"
+ },
+ {
+  "id": "noj-0134",
+  "category": "Musik",
+  "tags": [
+   "gitarrist",
+   "hendrix",
+   "rock"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0135",
+  "category": "Musik",
+  "tags": [
+   "country",
+   "johnny cash",
+   "smeknamn"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "other",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0136",
+  "category": "Musik",
+  "tags": [
+   "jazz",
+   "louis armstrong",
+   "smeknamn"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0137",
+  "category": "Musik",
+  "tags": [
+   "disco",
+   "bee gees",
+   "band"
+  ],
+  "region": [
+   "AU",
+   "GB"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0138",
+  "category": "Musik",
+  "tags": [
+   "punk",
+   "sex pistols",
+   "sångare"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0139",
+  "category": "Film",
+  "tags": [
+   "japansk film",
+   "kurosawa",
+   "regissörer"
+  ],
+  "region": [
+   "JP"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": "Seven Samurai"
+ },
+ {
+  "id": "noj-0140",
+  "category": "Film",
+  "tags": [
+   "klassiker",
+   "citizen kane",
+   "welles"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "other",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0141",
+  "category": "Film",
+  "tags": [
+   "stumfilm",
+   "science fiction",
+   "tyskland"
+  ],
+  "region": [
+   "DE",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0142",
+  "category": "Film",
+  "tags": [
+   "science fiction",
+   "avatar",
+   "rymden"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "2000-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0143",
+  "category": "Film",
+  "tags": [
+   "klassiker",
+   "gone with the wind",
+   "inbördeskriget"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": "Gone with the Wind"
+ },
+ {
+  "id": "noj-0144",
+  "category": "Film",
+  "tags": [
+   "hollywood",
+   "hollywoodskylten",
+   "los angeles"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "other",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0145",
+  "category": "Film",
+  "tags": [
+   "musikal",
+   "sound of music",
+   "österrike"
+  ],
+  "region": [
+   "US",
+   "AT"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0146",
+  "category": "Film",
+  "tags": [
+   "bibelfilm",
+   "ben-hur",
+   "skådespelare"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0147",
+  "category": "Musik",
+  "tags": [
+   "balett",
+   "stravinskij",
+   "paris"
+  ],
+  "region": [
+   "RU",
+   "FR",
+   "EU"
+  ],
+  "era": "2000-talet",
+  "answer_type": "person",
+  "translation_note": "The Rite of Spring"
+ },
+ {
+  "id": "noj-0148",
+  "category": "Musik",
+  "tags": [
+   "haydn",
+   "wienklassicism",
+   "kapellmästare"
+  ],
+  "region": [
+   "AT",
+   "HU",
+   "EU"
+  ],
+  "era": "1800-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0149",
+  "category": "Film",
+  "tags": [
+   "oscar",
+   "forrest gump",
+   "skådespelare"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0150",
+  "category": "Film",
+  "tags": [
+   "filmpriser",
+   "frankrike",
+   "césar"
+  ],
+  "region": [
+   "FR",
+   "EU"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0151",
+  "category": "Film",
+  "tags": [
+   "animation",
+   "wallace och gromit",
+   "aardman"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": "2000-talet",
+  "answer_type": "other",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0152",
+  "category": "Film",
+  "tags": [
+   "disney",
+   "bambi",
+   "romaner"
+  ],
+  "region": [
+   "US",
+   "AT"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "noj-0153",
+  "category": "Tv-serier",
+  "tags": [
+   "tv-serie",
+   "koreakriget",
+   "komedi"
+  ],
+  "region": [
+   "US",
+   "KR"
+  ],
+  "era": "1900-talet",
+  "answer_type": "event",
+  "translation_note": "M*A*S*H"
+ },
+ {
+  "id": "noj-0154",
+  "category": "Tv-serier",
+  "tags": [
+   "brittisk humor",
+   "sitcom",
+   "hotell"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": "Fawlty Towers; Swedish title 'Pang i bygget'"
+ },
+ {
+  "id": "sam-0001",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "röda korset",
+   "hjälporganisation",
+   "humanitär"
+  ],
+  "region": [
+   "CH",
+   "WORLD"
+  ],
+  "era": "1800-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0002",
+  "category": "Historia",
+  "tags": [
+   "nationernas förbund",
+   "första världskriget"
+  ],
+  "region": [
+   "US",
+   "CH"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": "League of Nations"
+ },
+ {
+  "id": "sam-0003",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "fn",
+   "fn-stadgan",
+   "san francisco"
+  ],
+  "region": [
+   "US",
+   "WORLD"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0004",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "fn",
+   "säkerhetsrådet"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0005",
+  "category": "Språk och ord",
+  "tags": [
+   "fn",
+   "arabiska",
+   "officiella språk"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": "1900-talet",
+  "answer_type": "other",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0006",
+  "category": "Historia",
+  "tags": [
+   "eu",
+   "romfördraget",
+   "eeg"
+  ],
+  "region": [
+   "EU",
+   "IT"
+  ],
+  "era": "1900-talet",
+  "answer_type": "work",
+  "translation_note": "Treaty of Rome"
+ },
+ {
+  "id": "sam-0007",
+  "category": "Historia",
+  "tags": [
+   "eu",
+   "maastricht",
+   "fördrag"
+  ],
+  "region": [
+   "EU",
+   "NL"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0008",
+  "category": "Flaggor och huvudstäder",
+  "tags": [
+   "eu",
+   "flaggor",
+   "stjärnor"
+  ],
+  "region": [
+   "EU"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0009",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "europarådet",
+   "strasbourg"
+  ],
+  "region": [
+   "EU",
+   "FR"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0010",
+  "category": "Företag och varumärken",
+  "tags": [
+   "ecb",
+   "bank",
+   "euron"
+  ],
+  "region": [
+   "EU",
+   "DE"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0011",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "who",
+   "hälsa",
+   "genève"
+  ],
+  "region": [
+   "CH",
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0012",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "opec",
+   "olja",
+   "organisation"
+  ],
+  "region": [
+   "IQ",
+   "AS"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0013",
+  "category": "Flaggor och huvudstäder",
+  "tags": [
+   "amnesty",
+   "symboler",
+   "mänskliga rättigheter"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": "1900-talet",
+  "answer_type": "other",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0014",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "greenpeace",
+   "miljö",
+   "organisation"
+  ],
+  "region": [
+   "CA"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0015",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "läkare utan gränser",
+   "nigeria",
+   "hjälporganisation"
+  ],
+  "region": [
+   "NG",
+   "FR"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": "Médecins Sans Frontières"
+ },
+ {
+  "id": "sam-0016",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "interpol",
+   "polis",
+   "lyon"
+  ],
+  "region": [
+   "FR",
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0017",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "schengen",
+   "eu",
+   "luxemburg"
+  ],
+  "region": [
+   "LU",
+   "EU"
+  ],
+  "era": "2000-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0018",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "norden",
+   "nordiska rådet"
+  ],
+  "region": [
+   "SE",
+   "NO",
+   "DK",
+   "FI",
+   "IS"
+  ],
+  "era": "1900-talet",
+  "answer_type": "year",
+  "translation_note": "Nordic Council; Nordic context"
+ },
+ {
+  "id": "sam-0019",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "fn",
+   "unicef",
+   "barn"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "organisation",
+  "translation_note": "UN Children's Fund; Swedish name"
+ },
+ {
+  "id": "sam-0020",
+  "category": "Företag och varumärken",
+  "tags": [
+   "världsbanken",
+   "bretton woods",
+   "ekonomi"
+  ],
+  "region": [
+   "US",
+   "WORLD"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0021",
+  "category": "Historia",
+  "tags": [
+   "eu",
+   "europaparlamentet",
+   "val"
+  ],
+  "region": [
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "year",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0022",
+  "category": "Historia",
+  "tags": [
+   "eu",
+   "kol",
+   "stål"
+  ],
+  "region": [
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "other",
+  "translation_note": "European Coal and Steel Community"
+ },
+ {
+  "id": "sam-0023",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "europadagen",
+   "eu",
+   "datum"
+  ],
+  "region": [
+   "EU"
+  ],
+  "era": null,
+  "answer_type": "other",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0024",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "röda korset",
+   "emblem",
+   "hjälporganisation"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": "2000-talet",
+  "answer_type": "other",
+  "translation_note": "Red Crystal"
+ },
+ {
+  "id": "sam-0025",
+  "category": "Historia",
+  "tags": [
+   "genèvekonventionen",
+   "krigets lagar",
+   "röda korset"
+  ],
+  "region": [
+   "CH",
+   "WORLD"
+  ],
+  "era": "1800-talet",
+  "answer_type": "year",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0026",
+  "category": "Företag och varumärken",
+  "tags": [
+   "amazon",
+   "e-handel",
+   "böcker"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "2000-talet",
+  "answer_type": "other",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0027",
+  "category": "Företag och varumärken",
+  "tags": [
+   "facebook",
+   "harvard",
+   "sociala medier"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "2000-talet",
+  "answer_type": "organisation",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0028",
+  "category": "Företag och varumärken",
+  "tags": [
+   "toyota",
+   "bilmärken",
+   "historia"
+  ],
+  "region": [
+   "JP"
+  ],
+  "era": "1900-talet",
+  "answer_type": "object",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0029",
+  "category": "Företag och varumärken",
+  "tags": [
+   "adidas",
+   "puma",
+   "sportmärken"
+  ],
+  "region": [
+   "DE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "organisation",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0030",
+  "category": "Företag och varumärken",
+  "tags": [
+   "nike",
+   "mytologi",
+   "sportmärken"
+  ],
+  "region": [
+   "US",
+   "GR"
+  ],
+  "era": null,
+  "answer_type": "other",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0031",
+  "category": "Företag och varumärken",
+  "tags": [
+   "mercedes",
+   "bilmärken",
+   "namn"
+  ],
+  "region": [
+   "DE",
+   "AT"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0032",
+  "category": "Företag och varumärken",
+  "tags": [
+   "ford",
+   "t-forden",
+   "bilar"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "year",
+  "translation_note": "Model T"
+ },
+ {
+  "id": "sam-0033",
+  "category": "Företag och varumärken",
+  "tags": [
+   "mcdonalds",
+   "snabbmat",
+   "franchise"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0034",
+  "category": "Företag och varumärken",
+  "tags": [
+   "starbucks",
+   "kaffe",
+   "seattle"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0035",
+  "category": "Företag och varumärken",
+  "tags": [
+   "twitter",
+   "sociala medier",
+   "tecken"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "2000-talet",
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0036",
+  "category": "Teknik och uppfinningar",
+  "tags": [
+   "youtube",
+   "internet",
+   "video"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "2000-talet",
+  "answer_type": "work",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0037",
+  "category": "Teknik och uppfinningar",
+  "tags": [
+   "wikipedia",
+   "internet",
+   "uppslagsverk"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": "2000-talet",
+  "answer_type": "year",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0038",
+  "category": "Företag och varumärken",
+  "tags": [
+   "electrolux",
+   "svenska företag",
+   "dammsugare"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "object",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0039",
+  "category": "Företag och varumärken",
+  "tags": [
+   "skf",
+   "kullager",
+   "svenska uppfinnare"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "2000-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0040",
+  "category": "Företag och varumärken",
+  "tags": [
+   "marabou",
+   "choklad",
+   "svenska varumärken"
+  ],
+  "region": [
+   "SE",
+   "NO"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": "Swedish brand; local"
+ },
+ {
+  "id": "sam-0041",
+  "category": "Företag och varumärken",
+  "tags": [
+   "carlsberg",
+   "bryggeri",
+   "danmark"
+  ],
+  "region": [
+   "DK"
+  ],
+  "era": "1900-talet",
+  "answer_type": "other",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0042",
+  "category": "Teknik och uppfinningar",
+  "tags": [
+   "glödlampa",
+   "uppfinnare",
+   "elektricitet"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0043",
+  "category": "Teknik och uppfinningar",
+  "tags": [
+   "ångmaskin",
+   "industriella revolutionen",
+   "gruvor"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": "1800-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0044",
+  "category": "Teknik och uppfinningar",
+  "tags": [
+   "telegraf",
+   "morse",
+   "kommunikation"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0045",
+  "category": "Teknik och uppfinningar",
+  "tags": [
+   "radio",
+   "marconi",
+   "nobelpriset"
+  ],
+  "region": [
+   "IT"
+  ],
+  "era": "2000-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0046",
+  "category": "Teknik och uppfinningar",
+  "tags": [
+   "television",
+   "uppfinnare",
+   "baird"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0047",
+  "category": "Teknik och uppfinningar",
+  "tags": [
+   "tändstickor",
+   "jönköping",
+   "svenska uppfinningar"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": "Swedish; safety matches"
+ },
+ {
+  "id": "sam-0048",
+  "category": "Teknik och uppfinningar",
+  "tags": [
+   "john ericsson",
+   "inbördeskriget",
+   "krigsfartyg"
+  ],
+  "region": [
+   "US",
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "object",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0049",
+  "category": "Teknik och uppfinningar",
+  "tags": [
+   "datormus",
+   "datorhistoria",
+   "uppfinnare"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0050",
+  "category": "Teknik och uppfinningar",
+  "tags": [
+   "qr-kod",
+   "japan",
+   "uppfinning"
+  ],
+  "region": [
+   "JP"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0051",
+  "category": "Teknik och uppfinningar",
+  "tags": [
+   "arpanet",
+   "internet",
+   "historia"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "year",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0052",
+  "category": "Teknik och uppfinningar",
+  "tags": [
+   "moores lag",
+   "transistorer",
+   "datorer"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "other",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0053",
+  "category": "Teknik och uppfinningar",
+  "tags": [
+   "javascript",
+   "webbläsare",
+   "netscape"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "object",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0054",
+  "category": "Teknik och uppfinningar",
+  "tags": [
+   "datorbuggar",
+   "grace hopper",
+   "datorhistoria"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0055",
+  "category": "Teknik och uppfinningar",
+  "tags": [
+   "sms",
+   "mobiltelefon",
+   "kommunikation"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0056",
+  "category": "Teknik och uppfinningar",
+  "tags": [
+   "mobiltelefon",
+   "motorola",
+   "första samtalet"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "organisation",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0057",
+  "category": "Teknik och uppfinningar",
+  "tags": [
+   "kulspetspenna",
+   "uppfinningar",
+   "skrivdon"
+  ],
+  "region": [
+   "HU",
+   "AR"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0058",
+  "category": "Teknik och uppfinningar",
+  "tags": [
+   "dialys",
+   "gambro",
+   "svenska uppfinningar"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "organisation",
+  "translation_note": "Swedish medical company"
+ },
+ {
+  "id": "sam-0059",
+  "category": "Teknik och uppfinningar",
+  "tags": [
+   "ultraljud",
+   "medicinsk teknik",
+   "lund"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0060",
+  "category": "Företag och varumärken",
+  "tags": [
+   "google",
+   "stanford",
+   "internet"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "2000-talet",
+  "answer_type": "organisation",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0061",
+  "category": "Teknik och uppfinningar",
+  "tags": [
+   "bitcoin",
+   "kryptovaluta",
+   "satoshi nakamoto"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": "2000-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0062",
+  "category": "Teknik och uppfinningar",
+  "tags": [
+   "cd-skiva",
+   "sony",
+   "philips"
+  ],
+  "region": [
+   "JP",
+   "NL"
+  ],
+  "era": "1900-talet",
+  "answer_type": "organisation",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0063",
+  "category": "Historia",
+  "tags": [
+   "kina",
+   "uppfinningar",
+   "kompass"
+  ],
+  "region": [
+   "CN",
+   "AS"
+  ],
+  "era": "antiken",
+  "answer_type": "object",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0064",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "romerska siffror",
+   "tal"
+  ],
+  "region": [
+   "EU"
+  ],
+  "era": "antiken",
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0065",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "tidszoner",
+   "kina",
+   "klockan"
+  ],
+  "region": [
+   "CN",
+   "AS"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0066",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "tidszoner",
+   "längdgrader"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0067",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "tidszoner",
+   "utc",
+   "sverige"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": "Central European Time; Swedish context"
+ },
+ {
+  "id": "sam-0068",
+  "category": "Rymden",
+  "tags": [
+   "nasa",
+   "sputnik",
+   "rymdkapplöpningen"
+  ],
+  "region": [
+   "US",
+   "RU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "event",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0069",
+  "category": "Rymden",
+  "tags": [
+   "iss",
+   "rymdstationen",
+   "bemanning"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": "2000-talet",
+  "answer_type": "year",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0070",
+  "category": "Fordon och resor",
+  "tags": [
+   "concorde",
+   "överljud",
+   "flyg"
+  ],
+  "region": [
+   "GB",
+   "FR"
+  ],
+  "era": "2000-talet",
+  "answer_type": "year",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0071",
+  "category": "Fordon och resor",
+  "tags": [
+   "kanaltunneln",
+   "tunnel",
+   "storbritannien"
+  ],
+  "region": [
+   "GB",
+   "FR",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "year",
+  "translation_note": "Channel Tunnel"
+ },
+ {
+  "id": "sam-0072",
+  "category": "Fordon och resor",
+  "tags": [
+   "öresundsbron",
+   "broar",
+   "sverige"
+  ],
+  "region": [
+   "SE",
+   "DK"
+  ],
+  "era": "2000-talet",
+  "answer_type": "year",
+  "translation_note": "Öresund Bridge; Nordic"
+ },
+ {
+  "id": "sam-0073",
+  "category": "Fordon och resor",
+  "tags": [
+   "shinkansen",
+   "tåg",
+   "japan"
+  ],
+  "region": [
+   "JP"
+  ],
+  "era": "1900-talet",
+  "answer_type": "event",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0074",
+  "category": "Fordon och resor",
+  "tags": [
+   "tunnelbana",
+   "london",
+   "transport"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": "1800-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0075",
+  "category": "Konst och design",
+  "tags": [
+   "tunnelbana",
+   "konst",
+   "stockholm"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": null,
+  "answer_type": "other",
+  "translation_note": "Stockholm Metro; local"
+ },
+ {
+  "id": "sam-0076",
+  "category": "Fordon och resor",
+  "tags": [
+   "tunnelbana",
+   "stockholm",
+   "historia"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "year",
+  "translation_note": "Stockholm Metro; local"
+ },
+ {
+  "id": "sam-0077",
+  "category": "Fordon och resor",
+  "tags": [
+   "sas",
+   "flygbolag",
+   "skandinavien"
+  ],
+  "region": [
+   "SE",
+   "NO",
+   "DK"
+  ],
+  "era": "1900-talet",
+  "answer_type": "other",
+  "translation_note": "Scandinavian Airlines"
+ },
+ {
+  "id": "sam-0078",
+  "category": "Rymden",
+  "tags": [
+   "voyager",
+   "rymdsond",
+   "solsystemet"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "2000-talet",
+  "answer_type": "object",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0079",
+  "category": "Fordon och resor",
+  "tags": [
+   "transsibiriska järnvägen",
+   "tåg",
+   "ryssland"
+  ],
+  "region": [
+   "RU",
+   "AS"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": "Trans-Siberian Railway"
+ },
+ {
+  "id": "sam-0080",
+  "category": "Fordon och resor",
+  "tags": [
+   "hurtigruten",
+   "norge",
+   "båtresor"
+  ],
+  "region": [
+   "NO"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0081",
+  "category": "Fordon och resor",
+  "tags": [
+   "arlanda",
+   "bromma",
+   "flygplatser"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": "Swedish airports; local"
+ },
+ {
+  "id": "sam-0082",
+  "category": "Företag och varumärken",
+  "tags": [
+   "ekonomi",
+   "deflation",
+   "prisnivå"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "term",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0083",
+  "category": "Företag och varumärken",
+  "tags": [
+   "riksbanken",
+   "inflation",
+   "ekonomi"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "2000-talet",
+  "answer_type": "number",
+  "translation_note": "Swedish central bank; local"
+ },
+ {
+  "id": "sam-0084",
+  "category": "Företag och varumärken",
+  "tags": [
+   "ekonomi",
+   "förkortningar",
+   "kpi"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "term",
+  "translation_note": "CPI"
+ },
+ {
+  "id": "sam-0085",
+  "category": "Företag och varumärken",
+  "tags": [
+   "adam smith",
+   "ekonomi",
+   "marknad"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": "1800-talet",
+  "answer_type": "term",
+  "translation_note": "The invisible hand"
+ },
+ {
+  "id": "sam-0086",
+  "category": "Företag och varumärken",
+  "tags": [
+   "stockholms banco",
+   "sedlar",
+   "pengar"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1700-talet",
+  "answer_type": "object",
+  "translation_note": "Swedish historical context"
+ },
+ {
+  "id": "sam-0087",
+  "category": "Företag och varumärken",
+  "tags": [
+   "ekonomipriset",
+   "nobelpriset",
+   "riksbanken"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "2000-talet",
+  "answer_type": "organisation",
+  "translation_note": "Sveriges Riksbank prize; Swedish"
+ },
+ {
+  "id": "sam-0088",
+  "category": "Företag och varumärken",
+  "tags": [
+   "recession",
+   "ekonomi",
+   "tillväxt"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "term",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0089",
+  "category": "Företag och varumärken",
+  "tags": [
+   "swish",
+   "betaltjänst",
+   "sverige"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "2000-talet",
+  "answer_type": "year",
+  "translation_note": "Swish; Swedish payment service"
+ },
+ {
+  "id": "sam-0090",
+  "category": "Historia",
+  "tags": [
+   "usa",
+   "konstitutionen",
+   "philadelphia"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1800-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0091",
+  "category": "Historia",
+  "tags": [
+   "franska revolutionen",
+   "mänskliga rättigheter"
+  ],
+  "region": [
+   "FR"
+  ],
+  "era": "1800-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0092",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "parlament",
+   "storbritannien",
+   "westminster"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": "Palace of Westminster"
+ },
+ {
+  "id": "sam-0093",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "tyskland",
+   "parlament",
+   "reichstag"
+  ],
+  "region": [
+   "DE"
+  ],
+  "era": "2000-talet",
+  "answer_type": "organisation",
+  "translation_note": "Bundestag"
+ },
+ {
+  "id": "sam-0094",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "parlament",
+   "israel",
+   "knesset"
+  ],
+  "region": [
+   "IL",
+   "AS"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0095",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "parlament",
+   "ryssland",
+   "duman"
+  ],
+  "region": [
+   "RU"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0096",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "usa",
+   "kongressen",
+   "kapitolium"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": "Capitol"
+ },
+ {
+  "id": "sam-0097",
+  "category": "Historia",
+  "tags": [
+   "norge",
+   "grundlagen",
+   "nationaldag"
+  ],
+  "region": [
+   "NO"
+  ],
+  "era": "1900-talet",
+  "answer_type": "other",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0098",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "finland",
+   "riksdag",
+   "parlament"
+  ],
+  "region": [
+   "FI"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": "Nordic"
+ },
+ {
+  "id": "sam-0099",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "sverige",
+   "regeringsformen",
+   "grundlag"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "2000-talet",
+  "answer_type": "year",
+  "translation_note": "Swedish constitution; local"
+ },
+ {
+  "id": "sam-0100",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "datumgränsen",
+   "tidszoner",
+   "stilla havet"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0101",
+  "category": "Vetenskap",
+  "tags": [
+   "fahrenheit",
+   "temperatur",
+   "enheter"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0102",
+  "category": "Vetenskap",
+  "tags": [
+   "hästkraft",
+   "james watt",
+   "enheter"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": "1800-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0103",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "påsk",
+   "kalender",
+   "högtid"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "other",
+  "translation_note": "Easter date rule"
+ },
+ {
+  "id": "sam-0105",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "pappersformat",
+   "a4",
+   "mått"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "other",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0106",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "räknemått",
+   "gross",
+   "tal"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0107",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "räknemått",
+   "tjog",
+   "tal"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": "Swedish counting unit 'tjog'; needs note (score)"
+ },
+ {
+  "id": "sam-0108",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "sjömil",
+   "mått",
+   "sjöfart"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": "Nautical mile"
+ },
+ {
+  "id": "sam-0109",
+  "category": "Språk och ord",
+  "tags": [
+   "snabel-a",
+   "symboler",
+   "tecken"
+  ],
+  "region": [
+   "SE",
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "term",
+  "translation_note": "Swedish name 'snabel-a' for @; local"
+ },
+ {
+  "id": "sam-0110",
+  "category": "Teknik och uppfinningar",
+  "tags": [
+   "e-post",
+   "@",
+   "ray tomlinson"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0111",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "postnummer",
+   "sverige",
+   "post"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": "Swedish postal codes; local"
+ },
+ {
+  "id": "sam-0112",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "tidszoner",
+   "finland",
+   "norden"
+  ],
+  "region": [
+   "FI"
+  ],
+  "era": null,
+  "answer_type": "other",
+  "translation_note": "Eastern European Time"
+ },
+ {
+  "id": "sam-0113",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "sommartid",
+   "island",
+   "norden"
+  ],
+  "region": [
+   "IS"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0114",
+  "category": "Företag och varumärken",
+  "tags": [
+   "ekonomi",
+   "bnp",
+   "begrepp"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "term",
+  "translation_note": "GDP"
+ },
+ {
+  "id": "sam-0115",
+  "category": "Företag och varumärken",
+  "tags": [
+   "statistik",
+   "bnp",
+   "sverige"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": null,
+  "answer_type": "organisation",
+  "translation_note": "Statistics Sweden"
+ },
+ {
+  "id": "sam-0116",
+  "category": "Företag och varumärken",
+  "tags": [
+   "twitter",
+   "x",
+   "sociala medier"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "2000-talet",
+  "answer_type": "other",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0117",
+  "category": "Företag och varumärken",
+  "tags": [
+   "börsen",
+   "aktier",
+   "utdelning"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "term",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0118",
+  "category": "Företag och varumärken",
+  "tags": [
+   "ikea",
+   "ingvar kamprad",
+   "svenska företag"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0119",
+  "category": "Företag och varumärken",
+  "tags": [
+   "lego",
+   "legoland",
+   "danmark"
+  ],
+  "region": [
+   "DK"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0120",
+  "category": "Företag och varumärken",
+  "tags": [
+   "bang & olufsen",
+   "danmark",
+   "hemelektronik"
+  ],
+  "region": [
+   "DK"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0121",
+  "category": "Företag och varumärken",
+  "tags": [
+   "levi's",
+   "jeans",
+   "klädmärken"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0122",
+  "category": "Företag och varumärken",
+  "tags": [
+   "netflix",
+   "streaming",
+   "dvd"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "2000-talet",
+  "answer_type": "other",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0123",
+  "category": "Teknik och uppfinningar",
+  "tags": [
+   "iphone",
+   "apple",
+   "mobiltelefon"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "2000-talet",
+  "answer_type": "year",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0124",
+  "category": "Teknik och uppfinningar",
+  "tags": [
+   "windows",
+   "microsoft",
+   "ms-dos"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "object",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0125",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "röda halvmånen",
+   "hjälporganisation",
+   "emblem"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "other",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0126",
+  "category": "Företag och varumärken",
+  "tags": [
+   "amazon",
+   "jeff bezos",
+   "e-handel"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "2000-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0127",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "eu",
+   "europeiska kommissionen",
+   "bryssel"
+  ],
+  "region": [
+   "EU",
+   "BE"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0128",
+  "category": "Flaggor och huvudstäder",
+  "tags": [
+   "fn",
+   "emblem",
+   "olivkvistar"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "other",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0129",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "unesco",
+   "världsarv",
+   "fn"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "organisation",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0130",
+  "category": "Vardag och traditioner",
+  "tags": [
+   "fn",
+   "generalförsamlingen",
+   "röster"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "sam-0131",
+  "category": "Företag och varumärken",
+  "tags": [
+   "carlsberg",
+   "pripps",
+   "bryggeri"
+  ],
+  "region": [
+   "SE",
+   "DK"
+  ],
+  "era": "2000-talet",
+  "answer_type": "organisation",
+  "translation_note": "Pripps is a Swedish brewery; local"
+ },
+ {
+  "id": "spo-0001",
+  "category": "Sport",
+  "tags": [
+   "golf",
+   "termer"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "term",
+  "translation_note": "Double eagle in US English"
+ },
+ {
+  "id": "spo-0002",
+  "category": "Sport",
+  "tags": [
+   "golf",
+   "regler",
+   "skottland"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0003",
+  "category": "Sport",
+  "tags": [
+   "friidrott",
+   "bana",
+   "mått"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0004",
+  "category": "Sport",
+  "tags": [
+   "bowling",
+   "termer"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "term",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0005",
+  "category": "Spel",
+  "tags": [
+   "dart",
+   "poäng"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0006",
+  "category": "Spel",
+  "tags": [
+   "snooker",
+   "biljard",
+   "poäng"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0007",
+  "category": "Spel",
+  "tags": [
+   "snooker",
+   "biljard",
+   "historia"
+  ],
+  "region": [
+   "IN",
+   "GB",
+   "AS"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0008",
+  "category": "Sport",
+  "tags": [
+   "baseboll",
+   "regler"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0009",
+  "category": "Sport",
+  "tags": [
+   "basket",
+   "mått",
+   "regler"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0010",
+  "category": "Sport",
+  "tags": [
+   "basket",
+   "naismith",
+   "historia"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "object",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0011",
+  "category": "Sport",
+  "tags": [
+   "curling",
+   "svensk idrottshistoria"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": "Swedish history; local"
+ },
+ {
+  "id": "spo-0012",
+  "category": "Sport",
+  "tags": [
+   "triathlon",
+   "gren"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "term",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0013",
+  "category": "Sport",
+  "tags": [
+   "fotboll",
+   "regler",
+   "straff"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0014",
+  "category": "Sport",
+  "tags": [
+   "ishockey",
+   "traditioner",
+   "hattrick"
+  ],
+  "region": [
+   "CA"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0015",
+  "category": "Sport",
+  "tags": [
+   "judo",
+   "kampsport",
+   "termer"
+  ],
+  "region": [
+   "JP"
+  ],
+  "era": null,
+  "answer_type": "term",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0016",
+  "category": "Sport",
+  "tags": [
+   "judo",
+   "kampsport",
+   "japan"
+  ],
+  "region": [
+   "JP"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0017",
+  "category": "Sport",
+  "tags": [
+   "taekwondo",
+   "kampsport",
+   "korea"
+  ],
+  "region": [
+   "KR"
+  ],
+  "era": null,
+  "answer_type": "term",
+  "translation_note": "Korean origin"
+ },
+ {
+  "id": "spo-0018",
+  "category": "Sport",
+  "tags": [
+   "amerikansk fotboll",
+   "poäng"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0019",
+  "category": "Sport",
+  "tags": [
+   "antikens os",
+   "romarriket",
+   "förbud"
+  ],
+  "region": [
+   "IT",
+   "GR",
+   "EU"
+  ],
+  "era": "antiken",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0020",
+  "category": "Sport",
+  "tags": [
+   "antikens os",
+   "löpning"
+  ],
+  "region": [
+   "GR",
+   "EU"
+  ],
+  "era": "antiken",
+  "answer_type": "other",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0021",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "kalender",
+   "vinterspel"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": "1900-talet",
+  "answer_type": "year",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0022",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "svensk idrottshistoria",
+   "ramlösa"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": "Swedish history; local"
+ },
+ {
+  "id": "spo-0023",
+  "category": "Sport",
+  "tags": [
+   "ioc",
+   "os",
+   "lausanne"
+  ],
+  "region": [
+   "CH",
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0024",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "fäktning",
+   "moderna spel"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "other",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0025",
+  "category": "Konst och design",
+  "tags": [
+   "os",
+   "konsttävlingar",
+   "historia"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": "1900-talet",
+  "answer_type": "other",
+  "translation_note": "Art competitions at the Olympics"
+ },
+ {
+  "id": "spo-0026",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "jim thorpe",
+   "skandal"
+  ],
+  "region": [
+   "US",
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0027",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "basket",
+   "drömlaget",
+   "nba"
+  ],
+  "region": [
+   "US",
+   "ES"
+  ],
+  "era": "1900-talet",
+  "answer_type": "year",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0028",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "invigning",
+   "grekland"
+  ],
+  "region": [
+   "GR",
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0029",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "inställda spel",
+   "världskriget"
+  ],
+  "region": [
+   "DE",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0030",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "sovjetunionen",
+   "kalla kriget"
+  ],
+  "region": [
+   "RU",
+   "FI",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "year",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0031",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "protest",
+   "mexico city",
+   "medborgarrätt"
+  ],
+  "region": [
+   "US",
+   "MX"
+  ],
+  "era": "1900-talet",
+  "answer_type": "event",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0032",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "bojkott",
+   "kalla kriget",
+   "los angeles"
+  ],
+  "region": [
+   "US",
+   "RO"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0033",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "dopning",
+   "femkamp",
+   "svensk idrottshistoria"
+  ],
+  "region": [
+   "SE",
+   "MX"
+  ],
+  "era": "1900-talet",
+  "answer_type": "other",
+  "translation_note": "Swedish; modern pentathlon"
+ },
+ {
+  "id": "spo-0034",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "dopning",
+   "sprinter",
+   "seoul"
+  ],
+  "region": [
+   "CA",
+   "KR"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0035",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "kvinnor",
+   "paris",
+   "historia"
+  ],
+  "region": [
+   "FR",
+   "WORLD"
+  ],
+  "era": "1900-talet",
+  "answer_type": "event",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0036",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "sverige",
+   "st. louis"
+  ],
+  "region": [
+   "SE",
+   "US"
+  ],
+  "era": "2000-talet",
+  "answer_type": "event",
+  "translation_note": "Swedish history; local"
+ },
+ {
+  "id": "spo-0037",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "rio de janeiro",
+   "sydamerika"
+  ],
+  "region": [
+   "BR",
+   "SA"
+  ],
+  "era": "2000-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0038",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "olympiska elden",
+   "amsterdam"
+  ],
+  "region": [
+   "NL",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "event",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0039",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "olympiska facklan",
+   "berlin",
+   "1936"
+  ],
+  "region": [
+   "DE",
+   "GR",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "event",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0040",
+  "category": "Spel",
+  "tags": [
+   "schack",
+   "pjäser",
+   "springare"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "object",
+  "translation_note": "Knight"
+ },
+ {
+  "id": "spo-0041",
+  "category": "Spel",
+  "tags": [
+   "schack",
+   "bonde",
+   "regler"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "term",
+  "translation_note": "Promotion"
+ },
+ {
+  "id": "spo-0042",
+  "category": "Spel",
+  "tags": [
+   "schack",
+   "regler",
+   "franska"
+  ],
+  "region": [
+   "FR",
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "term",
+  "translation_note": "En passant; French term"
+ },
+ {
+  "id": "spo-0043",
+  "category": "Spel",
+  "tags": [
+   "schack",
+   "regler",
+   "remi"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "term",
+  "translation_note": "Stalemate"
+ },
+ {
+  "id": "spo-0044",
+  "category": "Spel",
+  "tags": [
+   "schack",
+   "ursprung",
+   "indien"
+  ],
+  "region": [
+   "IN",
+   "AS"
+  ],
+  "era": "forntid",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0045",
+  "category": "Spel",
+  "tags": [
+   "schack",
+   "franska",
+   "regler"
+  ],
+  "region": [
+   "FR",
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "term",
+  "translation_note": "J'adoube"
+ },
+ {
+  "id": "spo-0046",
+  "category": "Spel",
+  "tags": [
+   "schack",
+   "världsmästare",
+   "steinitz"
+  ],
+  "region": [
+   "AT",
+   "US"
+  ],
+  "era": "1800-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0047",
+  "category": "Spel",
+  "tags": [
+   "schack",
+   "världsmästare",
+   "kuba"
+  ],
+  "region": [
+   "CU",
+   "NA"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0048",
+  "category": "Spel",
+  "tags": [
+   "schack",
+   "fischer",
+   "karpov",
+   "världsmästerskap"
+  ],
+  "region": [
+   "US",
+   "RU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0049",
+  "category": "Spel",
+  "tags": [
+   "schack",
+   "pjäser",
+   "damen"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "object",
+  "translation_note": "Queen"
+ },
+ {
+  "id": "spo-0050",
+  "category": "Spel",
+  "tags": [
+   "schack",
+   "carlsen",
+   "världsmästare"
+  ],
+  "region": [
+   "NO",
+   "EU"
+  ],
+  "era": "2000-talet",
+  "answer_type": "year",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0051",
+  "category": "Spel",
+  "tags": [
+   "schack",
+   "bönder",
+   "uppställning"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0052",
+  "category": "Sport",
+  "tags": [
+   "tennis",
+   "historia",
+   "wingfield"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": "1900-talet",
+  "answer_type": "work",
+  "translation_note": "Sphairistike"
+ },
+ {
+  "id": "spo-0053",
+  "category": "Sport",
+  "tags": [
+   "tennis",
+   "wimbledon",
+   "historia"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0054",
+  "category": "Sport",
+  "tags": [
+   "tennis",
+   "davis cup",
+   "historia"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "year",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0055",
+  "category": "Sport",
+  "tags": [
+   "tennis",
+   "öppna eran",
+   "grand slam"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": "1900-talet",
+  "answer_type": "year",
+  "translation_note": "Open Era"
+ },
+ {
+  "id": "spo-0056",
+  "category": "Sport",
+  "tags": [
+   "tennis",
+   "proffs",
+   "lenglen"
+  ],
+  "region": [
+   "FR",
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0057",
+  "category": "Kungligheter och makthavare",
+  "tags": [
+   "gustaf v",
+   "tennis",
+   "kungligt"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": "Swedish king; local"
+ },
+ {
+  "id": "spo-0058",
+  "category": "Sport",
+  "tags": [
+   "tennis",
+   "termer",
+   "poäng"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "term",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0059",
+  "category": "Sport",
+  "tags": [
+   "fotboll",
+   "vm",
+   "värdländer"
+  ],
+  "region": [
+   "KR",
+   "JP",
+   "AS"
+  ],
+  "era": "2000-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0060",
+  "category": "Sport",
+  "tags": [
+   "fotboll",
+   "vm",
+   "afrika"
+  ],
+  "region": [
+   "ZA",
+   "AF"
+  ],
+  "era": "2000-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0061",
+  "category": "Sport",
+  "tags": [
+   "fotboll",
+   "vm",
+   "brasilien",
+   "pokal"
+  ],
+  "region": [
+   "BR",
+   "SA"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0062",
+  "category": "Sport",
+  "tags": [
+   "fotboll",
+   "vm",
+   "bojkott"
+  ],
+  "region": [
+   "UY",
+   "IT",
+   "SA"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0063",
+  "category": "Sport",
+  "tags": [
+   "fotboll",
+   "vm",
+   "lag"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": "2000-talet",
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0064",
+  "category": "Sport",
+  "tags": [
+   "boxning",
+   "regler",
+   "historia"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": "1900-talet",
+  "answer_type": "other",
+  "translation_note": "Marquess of Queensberry rules"
+ },
+ {
+  "id": "spo-0065",
+  "category": "Sport",
+  "tags": [
+   "boxning",
+   "rond",
+   "regler"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0066",
+  "category": "Sport",
+  "tags": [
+   "boxning",
+   "sverige",
+   "förbud"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "2000-talet",
+  "answer_type": "year",
+  "translation_note": "Swedish history; local"
+ },
+ {
+  "id": "spo-0067",
+  "category": "Spel",
+  "tags": [
+   "sudoku",
+   "pussel",
+   "uppfinning"
+  ],
+  "region": [
+   "JP",
+   "US"
+  ],
+  "era": "2000-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0068",
+  "category": "Spel",
+  "tags": [
+   "backgammon",
+   "brädspel",
+   "pjäser"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0069",
+  "category": "Spel",
+  "tags": [
+   "monopol",
+   "brädspel",
+   "historia"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "2000-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0070",
+  "category": "Spel",
+  "tags": [
+   "monopol",
+   "brädspel",
+   "atlantic city"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "2000-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0071",
+  "category": "Spel",
+  "tags": [
+   "monopol",
+   "brädspel",
+   "spelplan"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "2000-talet",
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0072",
+  "category": "Spel",
+  "tags": [
+   "scrabble",
+   "ordspel",
+   "sverige"
+  ],
+  "region": [
+   "SE",
+   "US"
+  ],
+  "era": "2000-talet",
+  "answer_type": "work",
+  "translation_note": "Swedish name Alfapet; local"
+ },
+ {
+  "id": "spo-0073",
+  "category": "Spel",
+  "tags": [
+   "cluedo",
+   "brädspel",
+   "latin"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": "2000-talet",
+  "answer_type": "other",
+  "translation_note": "Latin 'ludo' = I play"
+ },
+ {
+  "id": "spo-0074",
+  "category": "Sport",
+  "tags": [
+   "ishockey",
+   "regler",
+   "spelare"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0075",
+  "category": "Sport",
+  "tags": [
+   "svensk idrottshistoria",
+   "ishockey",
+   "bandy"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "other",
+  "translation_note": "Swedish sports history; local"
+ },
+ {
+  "id": "spo-0076",
+  "category": "Sport",
+  "tags": [
+   "ishockey",
+   "os",
+   "historia"
+  ],
+  "region": [
+   "BE",
+   "WORLD"
+  ],
+  "era": "1900-talet",
+  "answer_type": "year",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0077",
+  "category": "Sport",
+  "tags": [
+   "bandy",
+   "ryssland",
+   "nordisk sport"
+  ],
+  "region": [
+   "RU",
+   "SE",
+   "FI"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0078",
+  "category": "Sport",
+  "tags": [
+   "amerikansk fotboll",
+   "college",
+   "historia"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "organisation",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0079",
+  "category": "Sport",
+  "tags": [
+   "amerikansk fotboll",
+   "super bowl",
+   "nfl"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "organisation",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0080",
+  "category": "Sport",
+  "tags": [
+   "curling",
+   "sten",
+   "skottland"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0081",
+  "category": "Spel",
+  "tags": [
+   "dart",
+   "poäng",
+   "bullseye"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0082",
+  "category": "Sport",
+  "tags": [
+   "volleyboll",
+   "os",
+   "historia"
+  ],
+  "region": [
+   "JP",
+   "WORLD"
+  ],
+  "era": "1900-talet",
+  "answer_type": "year",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0083",
+  "category": "Sport",
+  "tags": [
+   "vasaloppet",
+   "längdskidor",
+   "sverige"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": "Swedish ski race; local"
+ },
+ {
+  "id": "spo-0084",
+  "category": "Sport",
+  "tags": [
+   "vasaloppet",
+   "mora-nisse",
+   "svensk idrottshistoria"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": "Swedish; local"
+ },
+ {
+  "id": "spo-0085",
+  "category": "Sport",
+  "tags": [
+   "vasaloppet",
+   "finland",
+   "historia"
+  ],
+  "region": [
+   "SE",
+   "FI"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": "Swedish; local"
+ },
+ {
+  "id": "spo-0086",
+  "category": "Sport",
+  "tags": [
+   "vasaloppet",
+   "kungen",
+   "carl xvi gustaf"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": "Swedish; local"
+ },
+ {
+  "id": "spo-0087",
+  "category": "Sport",
+  "tags": [
+   "vasaloppet",
+   "kvinnor",
+   "historia"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "year",
+  "translation_note": "Swedish; local"
+ },
+ {
+  "id": "spo-0088",
+  "category": "Företag och varumärken",
+  "tags": [
+   "nintendo",
+   "japan",
+   "varumärke"
+  ],
+  "region": [
+   "JP"
+  ],
+  "era": null,
+  "answer_type": "other",
+  "translation_note": "Japanese company name meaning"
+ },
+ {
+  "id": "spo-0089",
+  "category": "Spel",
+  "tags": [
+   "nintendo",
+   "nes",
+   "spelkonsol"
+  ],
+  "region": [
+   "JP"
+  ],
+  "era": "1900-talet",
+  "answer_type": "work",
+  "translation_note": "Famicom"
+ },
+ {
+  "id": "spo-0090",
+  "category": "Spel",
+  "tags": [
+   "nintendo",
+   "game & watch",
+   "handhållet"
+  ],
+  "region": [
+   "JP"
+  ],
+  "era": "1900-talet",
+  "answer_type": "work",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0091",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "stockholm",
+   "1912"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "other",
+  "translation_note": "Sunshine Olympics; Swedish nickname"
+ },
+ {
+  "id": "spo-0092",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "stockholm",
+   "skytte"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "2000-talet",
+  "answer_type": "person",
+  "translation_note": "Swedish history; running deer shooting"
+ },
+ {
+  "id": "spo-0093",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "stockholm",
+   "kvinnor",
+   "simhopp"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": "Swedish history; local"
+ },
+ {
+  "id": "spo-0094",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "maraton",
+   "stockholm",
+   "japan"
+  ],
+  "region": [
+   "JP",
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0095",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "stockholm",
+   "löpning",
+   "finland"
+  ],
+  "region": [
+   "FI",
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0096",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "simning",
+   "hawaii",
+   "stockholm"
+  ],
+  "region": [
+   "US",
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0097",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "aten",
+   "första spelen"
+  ],
+  "region": [
+   "US",
+   "GR"
+  ],
+  "era": "1900-talet",
+  "answer_type": "other",
+  "translation_note": "Triple jump"
+ },
+ {
+  "id": "spo-0098",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "aten",
+   "medaljer"
+  ],
+  "region": [
+   "GR"
+  ],
+  "era": "1900-talet",
+  "answer_type": "object",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0099",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "aten",
+   "tyngdlyftning"
+  ],
+  "region": [
+   "DK",
+   "GR"
+  ],
+  "era": "1900-talet",
+  "answer_type": "other",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0100",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "aten",
+   "maraton"
+  ],
+  "region": [
+   "GR"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0101",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "vinter-os",
+   "sverige",
+   "östersund"
+  ],
+  "region": [
+   "SE",
+   "NO"
+  ],
+  "era": "2000-talet",
+  "answer_type": "place",
+  "translation_note": "Swedish; local"
+ },
+ {
+  "id": "spo-0102",
+  "category": "Sport",
+  "tags": [
+   "vinter-os",
+   "sarajevo"
+  ],
+  "region": [
+   "BA",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0103",
+  "category": "Sport",
+  "tags": [
+   "vinter-os",
+   "olympiska elden",
+   "oslo"
+  ],
+  "region": [
+   "NO"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0104",
+  "category": "Sport",
+  "tags": [
+   "vinter-os",
+   "skridsko",
+   "oslo"
+  ],
+  "region": [
+   "NO"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0105",
+  "category": "Sport",
+  "tags": [
+   "vinter-os",
+   "bandy",
+   "oslo"
+  ],
+  "region": [
+   "NO",
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "other",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0106",
+  "category": "Sport",
+  "tags": [
+   "konståkning",
+   "vinter-os",
+   "sonja henie"
+  ],
+  "region": [
+   "NO",
+   "FR"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0107",
+  "category": "Sport",
+  "tags": [
+   "konståkning",
+   "vinter-os",
+   "grafström"
+  ],
+  "region": [
+   "SE",
+   "FR"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": "Swedish; local"
+ },
+ {
+  "id": "spo-0108",
+  "category": "Sport",
+  "tags": [
+   "vinter-os",
+   "chamonix",
+   "historia"
+  ],
+  "region": [
+   "FR",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "other",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0109",
+  "category": "Sport",
+  "tags": [
+   "boxning",
+   "os",
+   "ungern"
+  ],
+  "region": [
+   "HU",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0110",
+  "category": "Sport",
+  "tags": [
+   "fotboll",
+   "vm",
+   "uruguay",
+   "1930"
+  ],
+  "region": [
+   "UY",
+   "AR",
+   "SA"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0111",
+  "category": "Sport",
+  "tags": [
+   "fotboll",
+   "vm",
+   "1930",
+   "frankrike"
+  ],
+  "region": [
+   "FR",
+   "UY"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0112",
+  "category": "Sport",
+  "tags": [
+   "fotboll",
+   "vm",
+   "1930",
+   "final"
+  ],
+  "region": [
+   "UY",
+   "AR"
+  ],
+  "era": "1900-talet",
+  "answer_type": "other",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0113",
+  "category": "Sport",
+  "tags": [
+   "fotboll",
+   "vm",
+   "montevideo",
+   "arenor"
+  ],
+  "region": [
+   "UY",
+   "SA"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0114",
+  "category": "Sport",
+  "tags": [
+   "fotboll",
+   "vm",
+   "sverige",
+   "1958"
+  ],
+  "region": [
+   "SE",
+   "FR"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": "Swedish context"
+ },
+ {
+  "id": "spo-0115",
+  "category": "Sport",
+  "tags": [
+   "fotboll",
+   "vm",
+   "wembley",
+   "england"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0116",
+  "category": "Sport",
+  "tags": [
+   "fotboll",
+   "vm",
+   "1966",
+   "skräll"
+  ],
+  "region": [
+   "KP",
+   "IT",
+   "GB"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0117",
+  "category": "Sport",
+  "tags": [
+   "fotboll",
+   "vm",
+   "straffar"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "year",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0118",
+  "category": "Sport",
+  "tags": [
+   "fotboll",
+   "vm",
+   "1994",
+   "sverige"
+  ],
+  "region": [
+   "SE",
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": "Swedish sports moment; local"
+ },
+ {
+  "id": "spo-0119",
+  "category": "Sport",
+  "tags": [
+   "ishockey",
+   "stanley cup",
+   "pokal"
+  ],
+  "region": [
+   "CA"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0120",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "ringar",
+   "symboler"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "other",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0121",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "flaggan",
+   "antwerpen",
+   "1920"
+  ],
+  "region": [
+   "BE",
+   "EU"
+  ],
+  "era": "2000-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0122",
+  "category": "Spel",
+  "tags": [
+   "kortspel",
+   "kortlek",
+   "termer"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "term",
+  "translation_note": "Face cards / court cards"
+ },
+ {
+  "id": "spo-0123",
+  "category": "Spel",
+  "tags": [
+   "brädspel",
+   "fia med knuff",
+   "tyskland"
+  ],
+  "region": [
+   "DE",
+   "SE"
+  ],
+  "era": null,
+  "answer_type": "work",
+  "translation_note": "Ludo/Parcheesi variant; Swedish name Fia med knuff"
+ },
+ {
+  "id": "spo-0124",
+  "category": "Sport",
+  "tags": [
+   "fotboll",
+   "landskamp",
+   "historia"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": "1900-talet",
+  "answer_type": "event",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0125",
+  "category": "Sport",
+  "tags": [
+   "fotboll",
+   "england",
+   "historia"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": "1900-talet",
+  "answer_type": "year",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0126",
+  "category": "Sport",
+  "tags": [
+   "handboll",
+   "regler",
+   "danmark"
+  ],
+  "region": [
+   "DK",
+   "EU"
+  ],
+  "era": "2000-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0128",
+  "category": "Sport",
+  "tags": [
+   "handboll",
+   "os",
+   "berlin",
+   "1936"
+  ],
+  "region": [
+   "DE",
+   "EU"
+  ],
+  "era": "1900-talet",
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0129",
+  "category": "Sport",
+  "tags": [
+   "basket",
+   "poäng",
+   "regler"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0130",
+  "category": "Sport",
+  "tags": [
+   "tennis",
+   "wimbledon",
+   "london"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": null,
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0131",
+  "category": "Spel",
+  "tags": [
+   "schack",
+   "termer",
+   "remi"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "term",
+  "translation_note": "Draw"
+ },
+ {
+  "id": "spo-0132",
+  "category": "Spel",
+  "tags": [
+   "schack",
+   "kungen",
+   "matt"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "object",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0133",
+  "category": "Spel",
+  "tags": [
+   "schack",
+   "regler",
+   "vit"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "other",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0134",
+  "category": "Sport",
+  "tags": [
+   "fotboll",
+   "regler",
+   "tid"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0135",
+  "category": "Sport",
+  "tags": [
+   "handboll",
+   "regler",
+   "tid"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "other",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0136",
+  "category": "Sport",
+  "tags": [
+   "tennis",
+   "grand slam",
+   "termer"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "term",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0137",
+  "category": "Sport",
+  "tags": [
+   "tennis",
+   "volley",
+   "slag"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "term",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0138",
+  "category": "Sport",
+  "tags": [
+   "tennis",
+   "ess",
+   "termer"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "term",
+  "translation_note": "Ace"
+ },
+ {
+  "id": "spo-0139",
+  "category": "Sport",
+  "tags": [
+   "amerikansk fotboll",
+   "touchdown",
+   "termer"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": null,
+  "answer_type": "term",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0140",
+  "category": "Sport",
+  "tags": [
+   "hattrick",
+   "cricket",
+   "ordets ursprung"
+  ],
+  "region": [
+   "GB"
+  ],
+  "era": "1900-talet",
+  "answer_type": "term",
+  "translation_note": "Cricket origin of hat-trick"
+ },
+ {
+  "id": "spo-0141",
+  "category": "Sport",
+  "tags": [
+   "golf",
+   "green",
+   "termer"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "term",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0142",
+  "category": "Sport",
+  "tags": [
+   "os",
+   "sommarspel",
+   "kalender"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "other",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0143",
+  "category": "Sport",
+  "tags": [
+   "antikens os",
+   "olympia",
+   "grekland"
+  ],
+  "region": [
+   "GR",
+   "EU"
+  ],
+  "era": "antiken",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0144",
+  "category": "Mytologi och legender",
+  "tags": [
+   "antikens os",
+   "zeus",
+   "grekland"
+  ],
+  "region": [
+   "GR",
+   "EU"
+  ],
+  "era": "antiken",
+  "answer_type": "person",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0145",
+  "category": "Sport",
+  "tags": [
+   "boxning",
+   "termer",
+   "knockout"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "term",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0146",
+  "category": "Spel",
+  "tags": [
+   "sudoku",
+   "pussel",
+   "siffror"
+  ],
+  "region": [
+   "JP"
+  ],
+  "era": null,
+  "answer_type": "other",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0147",
+  "category": "Spel",
+  "tags": [
+   "kortspel",
+   "kortlek",
+   "färger"
+  ],
+  "region": [
+   "WORLD"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0148",
+  "category": "Spel",
+  "tags": [
+   "brädspel",
+   "fia med knuff",
+   "pjäser"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": null,
+  "answer_type": "number",
+  "translation_note": "Swedish name Fia med knuff (Ludo)"
+ },
+ {
+  "id": "spo-0149",
+  "category": "Sport",
+  "tags": [
+   "vasaloppet",
+   "gustav vasa",
+   "sverige"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1500-talet",
+  "answer_type": "person",
+  "translation_note": "Swedish history; local"
+ },
+ {
+  "id": "spo-0150",
+  "category": "Sport",
+  "tags": [
+   "ishockey",
+   "puck",
+   "utrustning"
+  ],
+  "region": [
+   "CA"
+  ],
+  "era": null,
+  "answer_type": "object",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0151",
+  "category": "Spel",
+  "tags": [
+   "xbox",
+   "microsoft",
+   "spelkonsol"
+  ],
+  "region": [
+   "US"
+  ],
+  "era": "2000-talet",
+  "answer_type": "organisation",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0152",
+  "category": "Sport",
+  "tags": [
+   "vinter-os",
+   "lillehammer",
+   "norge"
+  ],
+  "region": [
+   "NO"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0153",
+  "category": "Sport",
+  "tags": [
+   "fotboll",
+   "vm",
+   "1994",
+   "straffar"
+  ],
+  "region": [
+   "IT",
+   "BR",
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": ""
+ },
+ {
+  "id": "spo-0154",
+  "category": "Sport",
+  "tags": [
+   "tennis",
+   "mats wilander",
+   "svensk idrott"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": "Swedish; local"
+ },
+ {
+  "id": "spo-0155",
+  "category": "Sport",
+  "tags": [
+   "tennis",
+   "stefan edberg",
+   "juniorer"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": "Swedish; local"
+ },
+ {
+  "id": "spo-0156",
+  "category": "Sport",
+  "tags": [
+   "fotboll",
+   "gre-no-li",
+   "ac milan"
+  ],
+  "region": [
+   "SE",
+   "IT"
+  ],
+  "era": "1900-talet",
+  "answer_type": "organisation",
+  "translation_note": "Swedish; Gre-No-Li explain"
+ },
+ {
+  "id": "spo-0157",
+  "category": "Sport",
+  "tags": [
+   "fotboll",
+   "os",
+   "1948",
+   "london"
+  ],
+  "region": [
+   "SE",
+   "GB"
+  ],
+  "era": "1900-talet",
+  "answer_type": "place",
+  "translation_note": "Swedish; local"
+ },
+ {
+  "id": "spo-0158",
+  "category": "Sport",
+  "tags": [
+   "boxning",
+   "ingemar johansson",
+   "världsmästare"
+  ],
+  "region": [
+   "SE",
+   "US"
+  ],
+  "era": "1900-talet",
+  "answer_type": "person",
+  "translation_note": "Swedish; local"
+ },
+ {
+  "id": "spo-0159",
+  "category": "Sport",
+  "tags": [
+   "boxning",
+   "ingemar johansson",
+   "smeknamn"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "other",
+  "translation_note": "Swedish; local"
+ },
+ {
+  "id": "spo-0160",
+  "category": "Sport",
+  "tags": [
+   "golf",
+   "annika sörenstam",
+   "pga tour"
+  ],
+  "region": [
+   "SE",
+   "US"
+  ],
+  "era": "2000-talet",
+  "answer_type": "person",
+  "translation_note": "Swedish; local"
+ },
+ {
+  "id": "spo-0161",
+  "category": "Sport",
+  "tags": [
+   "bordtennis",
+   "waldner",
+   "kina"
+  ],
+  "region": [
+   "SE",
+   "CN"
+  ],
+  "era": "2000-talet",
+  "answer_type": "other",
+  "translation_note": "Swedish; local"
+ },
+ {
+  "id": "spo-0162",
+  "category": "Sport",
+  "tags": [
+   "bordtennis",
+   "os",
+   "waldner"
+  ],
+  "region": [
+   "SE",
+   "CN"
+  ],
+  "era": "2000-talet",
+  "answer_type": "person",
+  "translation_note": "Swedish; local"
+ },
+ {
+  "id": "spo-0163",
+  "category": "Sport",
+  "tags": [
+   "friidrott",
+   "carolina klüft",
+   "mångkamp"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "2000-talet",
+  "answer_type": "term",
+  "translation_note": "Heptathlon; Swedish; local"
+ },
+ {
+  "id": "spo-0164",
+  "category": "Sport",
+  "tags": [
+   "fotboll",
+   "ifk göteborg",
+   "klubbar"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": null,
+  "answer_type": "organisation",
+  "translation_note": "Swedish; local"
+ },
+ {
+  "id": "spo-0165",
+  "category": "Sport",
+  "tags": [
+   "fotboll",
+   "ifk göteborg",
+   "uefacupen"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "1900-talet",
+  "answer_type": "work",
+  "translation_note": "UEFA Cup; Swedish; local"
+ },
+ {
+  "id": "spo-0166",
+  "category": "Sport",
+  "tags": [
+   "alpint",
+   "anja pärson",
+   "os"
+  ],
+  "region": [
+   "SE",
+   "IT"
+  ],
+  "era": "2000-talet",
+  "answer_type": "other",
+  "translation_note": "Slalom; Swedish; local"
+ },
+ {
+  "id": "spo-0167",
+  "category": "Tv-serier",
+  "tags": [
+   "gunde svan",
+   "svensk tv",
+   "längdskidor"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "2000-talet",
+  "answer_type": "work",
+  "translation_note": "Swedish TV show; local"
+ },
+ {
+  "id": "spo-0168",
+  "category": "Sport",
+  "tags": [
+   "alpint",
+   "ingemar stenmark",
+   "världscupen"
+  ],
+  "region": [
+   "SE"
+  ],
+  "era": "2000-talet",
+  "answer_type": "number",
+  "translation_note": "Swedish; local"
+ }
 ]

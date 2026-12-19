@@ -3,6 +3,7 @@
  * ranked against everyone else who played the same set. Pure, like duel.ts.
  */
 import type { AnswerRequest, AnswerResult, Mark, PoolNext, PoolOverview, PoolResult, QuestionView } from "./contract";
+import { canonicalCategory } from "./categories";
 import { GameError } from "./errors";
 import { mustGet, type Bank } from "./questions";
 import { nextPoolSet, setsOf, type PoolCatalog, type PoolProgress, type PoolSet } from "./select";
@@ -120,6 +121,7 @@ export function buildPoolResult(set: PoolSet, mine: PoolEntry, stats: PoolAggreg
 
 /** Picks the player's next set in a category (null = mixed). `answered` says how far a begun set has come. */
 export function planNextSet(catalog: PoolCatalog, category: string | null, progress: PoolProgress, answered: (set: PoolSet) => number): PoolNext {
+  if (category !== null) category = canonicalCategory(category);
   const sets = setsOf(catalog, category);
   if (!sets) throw new GameError("invalid_category", "Unknown category");
   const set = nextPoolSet(sets, progress);

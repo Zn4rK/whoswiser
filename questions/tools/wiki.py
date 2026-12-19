@@ -72,11 +72,32 @@ def _local_sv(title):
     return None
 
 
+_SNAPSHOT = None
+
+
+def _snapshot(lang, title):
+    """Frozen live-API articles (sources/live-snapshot.jsonl.gz, built by tools/snapshot.py)."""
+    global _SNAPSHOT
+    if _SNAPSHOT is None:
+        import gzip
+        _SNAPSHOT = {}
+        f = Path(__file__).resolve().parent.parent / "sources" / "live-snapshot.jsonl.gz"
+        if f.exists():
+            with gzip.open(f, "rt", encoding="utf-8") as fh:
+                for line in fh:
+                    r = json.loads(line)
+                    _SNAPSHOT[f"{r['lang']}:{r['title']}"] = {"title": r["resolved"] or r["title"], "missing": r["missing"], "text": r["text"], "via": "live-snapshot"}
+    return _SNAPSHOT.get(f"{lang}:{title}")
+
+
 def article_text(url):
     lang, title = parse_url(url)
     key = CACHE / (hashlib.sha1(f"{lang}:{title}".encode()).hexdigest() + ".json")
     if key.exists():
         return json.loads(key.read_text())
+    snap = _snapshot(lang, title)
+    if snap:
+        return snap
     if lang == "sv":
         local = _local_sv(title)
         if local:
@@ -156,9 +177,17 @@ def check_item(it):
     return errs
 
 
+def _dropped():
+    f = Path(__file__).resolve().parent.parent / "drop.txt"
+    if not f.exists():
+        return set()
+    return {l.split("#")[0].strip() for l in f.read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")}
+
+
 def check(paths):
     total = bad = 0
     ids, qs = set(), set()
+    dropped = _dropped()  # dropped questions are not in the bank, so they don't count as duplicates
     for p in paths:
         for ln, line in enumerate(Path(p).read_text(encoding="utf-8").splitlines(), 1):
             if not line.strip():
@@ -173,10 +202,11 @@ def check(paths):
             errs = check_item(it)
             if it.get("id") in ids:
                 errs.append("duplicate id")
-            if norm(it.get("question", "")) in qs:
-                errs.append("duplicate question")
+            if it.get("id") not in dropped:
+                if norm(it.get("question", "")) in qs:
+                    errs.append("duplicate question")
+                qs.add(norm(it.get("question", "")))
             ids.add(it.get("id"))
-            qs.add(norm(it.get("question", "")))
             if errs:
                 bad += 1
                 print(f"{p}:{ln} {it.get('id')}: " + "; ".join(errs))

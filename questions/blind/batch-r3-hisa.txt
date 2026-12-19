@@ -1,0 +1,250 @@
+hisa-0001 [Grottkonst] I vilket land ligger grottan Altamira med sina berömda målningar från stenåldern? | 0) Frankrike / 1) Portugal / 2) Italien / 3) Spanien
+hisa-0002 [Gåtfulla stenar] I vilket nuvarande land ligger Göbekli Tepe, en av världens äldsta kända kultplatser av sten? | 0) Iran / 1) Turkiet / 2) Irak / 3) Syrien
+hisa-0003 [Urmänniskor] I vilket land ligger dalen som har gett neandertalmänniskan sitt namn? | 0) Tyskland / 1) Belgien / 2) Österrike / 3) Frankrike
+hisa-0004 [Jordbrukets början] I vilket område i Mellanöstern började människan tidigt med jordbruk och boskapsskötsel? | 0) Gröna bältet / 1) Gyllene triangeln / 2) Gyllene halvmånen / 3) Bördiga halvmånen
+hisa-0005 [Folk som gav namn] Vilket germanskt folk har gett namn åt den italienska regionen Lombardiet? | 0) Burgunderna / 1) Ostrogoterna / 2) Langobarderna / 3) Vandalerna
+hisa-0006 [Forntidens epoker] Från vilket land kom arkeologen som på 1820-talet delade in forntiden i sten-, brons- och järnålder? | 0) England / 1) Sverige / 2) Danmark / 3) Tyskland
+hisa-0007 [Stenåldersbyar] På vilken ögrupp ligger den välbevarade stenåldersbyn Skara Brae? | 0) Shetlandsöarna / 1) Orkneyöarna / 2) Färöarna / 3) Hebriderna
+hisa-0008 [Gåtfulla stenar] Vid vilken årlig händelse lyser solen ända in i gravkammaren i Newgrange på Irland? | 0) Sommarsolståndet / 1) Vårdagjämningen / 2) Vintersolståndet / 3) Höstdagjämningen
+hisa-0009 [Urmänniskor] I vilket land ligger Olduvaiklyftan, känd för fynd av tidiga människoarter? | 0) Etiopien / 1) Kenya / 2) Tanzania / 3) Uganda
+hisa-0010 [Urmänniskor] På vilken ö har man hittat den lilla människoarten Homo floresiensis, kallad hobbiten? | 0) Flores / 1) Sumatra / 2) Java / 3) Borneo
+hisa-0011 [Urmänniskor] I vilket land ligger Denisovagrottan, där en tidigare okänd människoform upptäcktes 2010? | 0) Ryssland / 1) Mongoliet / 2) Kina / 3) Kazakstan
+hisa-0012 [Människans ursprung] Vad kallas de första fossila fynden av vår egen art, Homo sapiens, i Europa? | 0) Neandertalmänniskan / 1) Javamänniskan / 2) Heidelbergmänniskan / 3) Cromagnonmänniskan
+hisa-0013 [Till Amerika] Mellan vilka två nuvarande områden gick landbryggan Beringia under istiden? | 0) Japan och Korea / 1) Grönland och Kanada / 2) Alaska och Sibirien / 3) Island och Grönland
+hisa-0014 [Mesopotamien] Vid vilken flod låg den sumeriska staden Uruk? | 0) Jordan / 1) Tigris / 2) Nilen / 3) Eufrat
+hisa-0015 [Mossliken] I vilken del av Danmark hittades mossliket Tollundmannen år 1950? | 0) Fyn / 1) Själland / 2) Bornholm / 3) Jylland
+hisa-0016 [Danska fynd] I vad låg Egtvedflickan begravd när hon hittades i en dansk bronsåldershög 1921? | 0) Ett vikingaskepp / 1) En ekkista / 2) En stenkista / 3) En lerurna
+hisa-0017 [Danska fynd] Vilket djur drar solskivan på den danska bronsåldersskulpturen Trundholmsvagnen? | 0) Häst / 1) Örn / 2) Oxe / 3) Svan
+hisa-0018 [Hällristningar] Från vilken tidsålder kommer hällristningarna i Tanum i Bohuslän? | 0) Bronsåldern / 1) Järnåldern / 2) Vikingatiden / 3) Stenåldern
+hisa-0019 [Svensk forntid] Av hur många stenar består skeppssättningen Ales stenar på Österlen? | 0) 33 / 1) 59 / 2) 77 / 3) 42
+hisa-0020 [Svensk forntid] I vilket skånskt fiskeläge ligger den stora bronsåldersgraven Kungagraven? | 0) Kivik / 1) Skanör / 2) Kåseberga / 3) Brantevik
+hisa-0021 [Stenåldern] Vad kallas den första och längsta perioden av stenåldern? | 0) Neolitikum / 1) Kalkolitikum / 2) Mesolitikum / 3) Paleolitikum
+hisa-0022 [Stenåldern] Vad etablerades i samhället under den yngre stenåldern, neolitikum? | 0) Järnsmide / 1) Myntade pengar / 2) Bokstavsskrift / 3) Jordbruk och boskapsskötsel
+hisa-0023 [Gåtfulla stenar] I vilken fransk region står tusentals resta stenar i långa rader vid Carnac? | 0) Provence / 1) Normandie / 2) Bretagne / 3) Bourgogne
+hisa-0024 [Urmänniskor] Vilken tidig människoart kallas den händiga människan? | 0) Homo erectus / 1) Homo habilis / 2) Homo sapiens / 3) Homo ergaster
+hisa-0025 [Människans ursprung] Vilken art av förmänniska tillhörde fossilen som kallas Pekingmänniskan? | 0) Homo neanderthalensis / 1) Homo erectus / 2) Australopithecus / 3) Homo habilis
+hisa-0026 [Svensk forntid] Vad kallas den äldsta formen av megalitgrav i Norden? | 0) Röse / 1) Hällkista / 2) Dös / 3) Gånggrift
+hisa-0027 [Svensk forntid] Vilken period av yngre järnåldern har fått namn efter rika båtgravar norr om Uppsala? | 0) Folkvandringstiden / 1) Vendeltiden / 2) Vikingatiden / 3) Romersk järnålder
+hisa-0028 [Forntida Egypten] Av vad tillverkades papyrus, skrivmaterialet i det forntida Egypten? | 0) Björkbark / 1) En vattenväxt / 2) Lera / 3) Djurhud
+hisa-0029 [Forntida Egypten] Vilket organ lämnade de forntida egyptierna kvar i kroppen när de mumifierade en död? | 0) Hjärtat / 1) Hjärnan / 2) Lungorna / 3) Levern
+hisa-0030 [Fornfolk] Mot vilket folk stred egyptierna i slaget vid Kadesh på 1200-talet f.Kr.? | 0) Perserna / 1) Hyksos / 2) Assyrierna / 3) Hettiterna
+hisa-0031 [Antikens lärdom] I vilken stad låg antikens största bibliotek? | 0) Pergamon / 1) Rom / 2) Aten / 3) Alexandria
+hisa-0032 [Afrikas forntid] I vilket nuvarande land låg det forntida riket Kush, även kallat Nubien? | 0) Etiopien / 1) Sudan / 2) Libyen / 3) Somalia
+hisa-0033 [Forntida Egypten] Vad kallade egyptierna den främmande härskardynasti från Asien som tog makten i Nildeltat omkring 1650 f.Kr.? | 0) Sjöfolken / 1) Nubierna / 2) Hettiterna / 3) Hyksos
+hisa-0034 [Forntida Egypten] Under vilken epok i Egyptens historia byggdes pyramiderna i Giza? | 0) Ptolemeisk tid / 1) Mellersta riket / 2) Gamla riket / 3) Nya riket
+hisa-0035 [Egypten och Rom] Vilket år blev Egypten en provins i det romerska riket? | 0) 30 f.Kr. / 1) 44 f.Kr. / 2) 27 e.Kr. / 3) 146 f.Kr.
+hisa-0036 [Mesopotamien] I vilket nuvarande land ligger huvuddelen av det forntida Mesopotamien? | 0) Turkiet / 1) Iran / 2) Syrien / 3) Irak
+hisa-0037 [Fornfolk] Vilken färg var fenicierna berömda för att framställa ur snäckor? | 0) Indigo / 1) Saffransgult / 2) Ockra / 3) Purpur
+hisa-0038 [Fornfolk] Vilket folk grundade staden Karthago i Nordafrika? | 0) Romarna / 1) Grekerna / 2) Fenicierna / 3) Egyptierna
+hisa-0039 [Pengarnas historia] I vilket antikt rike präglades de första kända mynten, omkring 600 f.Kr.? | 0) Fenicien / 1) Egypten / 2) Lydien / 3) Persien
+hisa-0040 [Perserriket] Vilket persiskt rike hade Persepolis som huvudstad? | 0) Seleukiderriket / 1) Sasaniderriket / 2) Partherriket / 3) Akemeniderriket
+hisa-0041 [Kända fynd] Nära vilken utgrävningsplats hittades Dödahavsrullarna? | 0) Masada / 1) Qumran / 2) Megiddo / 3) Jeriko
+hisa-0042 [Belägringar] Mot vilka höll judiska motståndsmän stånd under den långa belägringen av Masada? | 0) Babylonierna / 1) Perserna / 2) Romarna / 3) Assyrierna
+hisa-0043 [Mesopotamien] Vilket mesopotamiskt rike brukar kallas världens första imperium? | 0) Babylonien / 1) Assyrien / 2) Akkad / 3) Elam
+hisa-0044 [Mesopotamien] Vilket folk uppfann talsystemet med bas 60, som gett timmen dess 60 minuter? | 0) Grekerna / 1) Egyptierna / 2) Sumererna / 3) Mayafolket
+hisa-0045 [Lagens historia] I vilket museum förvaras stelen med Hammurabis lagar i dag? | 0) British Museum / 1) Louvren / 2) Irakiska nationalmuseet / 3) Pergamonmuseet
+hisa-0046 [Antikens Grekland] Vilken atensk general ledde grekerna till seger i sjöslaget vid Salamis 480 f.Kr.? | 0) Perikles / 1) Alkibiades / 2) Miltiades / 3) Themistokles
+hisa-0047 [Antikens Grekland] Vilken stadsstat ledde det peloponnesiska förbundet i kriget mot Aten? | 0) Thebe / 1) Argos / 2) Korinth / 3) Sparta
+hisa-0048 [Historiens fäder] Vilken grek brukar räknas som historieämnets fader? | 0) Plutarchos / 1) Herodotos / 2) Homeros / 3) Thukydides
+hisa-0049 [Historiens fäder] Vem skrev verket Historia om det peloponnesiska kriget? | 0) Herodotos / 1) Polybios / 2) Thukydides / 3) Strabon
+hisa-0050 [Filosofernas Aten] Vilket gift sägs Sokrates ha druckit när han dömts till döden? | 0) Belladonna / 1) Odört / 2) Arsenik / 3) Stryknin
+hisa-0051 [Filosofernas Aten] Vem grundade Akademien i Aten omkring 387 f.Kr.? | 0) Sokrates / 1) Platon / 2) Aristoteles / 3) Pythagoras
+hisa-0052 [Antikens Grekland] Vilken plats ansåg de gamla grekerna vara jordens medelpunkt? | 0) Olympia / 1) Delfi / 2) Knossos / 3) Aten
+hisa-0053 [Antikens OS] Vilket år började den första historiskt kända olympiaden? | 0) 776 f.Kr. / 1) 1200 f.Kr. / 2) 490 f.Kr. / 3) 753 f.Kr.
+hisa-0054 [Antikens Grekland] Efter vilken atensk lagstiftare kallas mycket stränga straff för drakoniska? | 0) Solon / 1) Lykurgos / 2) Drakon / 3) Perikles
+hisa-0055 [Bronsålderns Grekland] På vilken ö blomstrade den minoiska kulturen under bronsåldern? | 0) Cypern / 1) Sicilien / 2) Rhodos / 3) Kreta
+hisa-0056 [Arkeologer] Vilken brittisk arkeolog ledde utgrävningarna av palatset i Knossos? | 0) Leonard Woolley / 1) Arthur Evans / 2) Howard Carter / 3) Heinrich Schliemann
+hisa-0057 [Bronsålderns Grekland] I vilken antik borg finns den berömda Lejonporten från omkring 1250 f.Kr.? | 0) Mykene / 1) Troja / 2) Tiryns / 3) Knossos
+hisa-0058 [Kända fynd] Vad är Antikytheramekanismen, som hittades i ett grekiskt skeppsvrak år 1901? | 0) En belägringsmaskin / 1) En vattenklocka / 2) En analog dator / 3) En skeppskompass
+hisa-0059 [Sju underverk] Vad förstörde Kolossen på Rhodos år 226 f.Kr.? | 0) En brand / 1) En belägring / 2) En jordbävning / 3) En storm
+hisa-0060 [Antikens Grekland] I vilken stad brukar den direkta demokratin anses ha uppstått? | 0) Sparta / 1) Aten / 2) Rom / 3) Korinth
+hisa-0061 [Grekiska kolonier] Vilken fransk stad grundades av greker på 600-talet f.Kr. under namnet Massalia? | 0) Lyon / 1) Nice / 2) Montpellier / 3) Marseille
+hisa-0062 [Grekiska kolonier] Vilken nuvarande storstad började som den grekiska kolonin Byzantion? | 0) Izmir / 1) Thessaloniki / 2) Aten / 3) Istanbul
+hisa-0063 [Sparta] Vad kallades den livegna befolkning som odlade jorden åt spartanerna? | 0) Heloter / 1) Perioiker / 2) Metoiker / 3) Hopliter
+hisa-0064 [Antikens epoker] Vad kallas epoken som började med Alexander den stores död 323 f.Kr.? | 0) Arkaisk tid / 1) Mykensk tid / 2) Hellenismen / 3) Klassisk tid
+hisa-0065 [Sju underverk] Vem brände ned Artemistemplet i Efesos år 356 f.Kr. för att bli berömd? | 0) Empedokles / 1) Herostratos / 2) Diogenes / 3) Alkibiades
+hisa-0066 [Upptäcktsresande] Vilken grek från Massalia blev omkring 325 f.Kr. den förste att beskriva midnattssolen? | 0) Pytheas / 1) Eratosthenes / 2) Herodotos / 3) Strabon
+hisa-0067 [Rom mot Karthago] Under vilket krig utkämpades slaget vid Cannae år 216 f.Kr.? | 0) Första puniska kriget / 1) Andra puniska kriget / 2) Tredje puniska kriget / 3) Gallerkriget
+hisa-0068 [Rom mot Karthago] Vilken romersk fältherre besegrade Hannibal i slaget vid Zama 202 f.Kr.? | 0) Marcus Claudius Marcellus / 1) Scipio Africanus / 2) Gaius Marius / 3) Fabius Maximus
+hisa-0069 [Caesars krig] Vilken gallisk ledare besegrades av Julius Caesar i slaget vid Alesia 52 f.Kr.? | 0) Ambiorix / 1) Vercingetorix / 2) Arminius / 3) Brennus
+hisa-0070 [Germanerna] Hur många romerska legioner förintades i slaget i Teutoburgerskogen år 9? | 0) Sju / 1) En / 2) Tre / 3) Fem
+hisa-0071 [Upproret i Britannien] Vilket keltiskt folk i Britannien leddes av Boudicca i upproret mot romarna? | 0) Belgerna / 1) Silurerna / 2) Icenerna / 3) Pikterna
+hisa-0072 [Vesuvius år 79] Vilken romersk författare och flottchef omkom vid Vesuvius utbrott år 79? | 0) Plinius den yngre / 1) Tacitus / 2) Seneca / 3) Plinius den äldre
+hisa-0073 [Slavupproret] Från vilket område kom slavupprorets ledare Spartacus? | 0) Germanien / 1) Thrakien / 2) Gallien / 3) Numidien
+hisa-0074 [Alla vägar] Vilken antik väg var den viktigaste tillfartsvägen till Rom söderifrån? | 0) Via Flaminia / 1) Via Appia / 2) Via Egnatia / 3) Via Aurelia
+hisa-0075 [Roms fall] Vilket folk stormade in i Rom den 24 augusti år 410? | 0) Frankerna / 1) Goterna / 2) Vandalerna / 3) Hunnerna
+hisa-0076 [Roms fall] Vilket år plundrade vandalerna Rom? | 0) 378 / 1) 476 / 2) 455 / 3) 410
+hisa-0077 [Romerska nederlag] Vilket folk krossade Crassus romerska armé vid Carrhae 53 f.Kr.? | 0) Kelterna / 1) Parterna / 2) Armenierna / 3) Skyterna
+hisa-0078 [Romerska republiken] Vilka två slöt år 60 f.Kr. det första triumviratet med Julius Caesar? | 0) Antonius och Lepidus / 1) Cicero och Cato / 2) Brutus och Cassius / 3) Crassus och Pompejus
+hisa-0079 [Bevingade ord] Efter vilket slag sägs Julius Caesar ha sagt Veni, vidi, vici? | 0) Slaget vid Farsalos / 1) Slaget vid Actium / 2) Slaget vid Alesia / 3) Slaget vid Zela
+hisa-0080 [Romerska republiken] Vad kallades den privilegierade adelsklassen i det tidiga Rom, i motsats till plebejerna? | 0) Libertiner / 1) Patricier / 2) Pretorianer / 3) Proletärer
+hisa-0081 [Romerska städer] Vilken nuvarande huvudstad hette Lutetia under romartiden? | 0) Wien / 1) Bryssel / 2) Bern / 3) Paris
+hisa-0082 [Romerska städer] Vad hette London under romartiden? | 0) Camulodunum / 1) Eboracum / 2) Lutetia / 3) Londinium
+hisa-0083 [Romerska monument] Vilken stads erövring år 70 hyllas på Titusbågen i Rom? | 0) Jerusalem / 1) Korinth / 2) Karthago / 3) Alexandria
+hisa-0084 [Romerska provinser] Vilket nuvarande land motsvarar ungefär det antika Dakien? | 0) Ungern / 1) Rumänien / 2) Bulgarien / 3) Serbien
+hisa-0085 [Romerska riket] Vad kallas perioden av inre fred i Romarriket från Augustus till Marcus Aurelius? | 0) Pax Romana / 1) Pax Mongolica / 2) Pax Hispanica / 3) Pax Britannica
+hisa-0086 [Romerska republiken] Vilket år grundades den romerska republiken enligt traditionen? | 0) 753 f.Kr. / 1) 390 f.Kr. / 2) 264 f.Kr. / 3) 509 f.Kr.
+hisa-0087 [Romarriket och kristendomen] Vilket år kom ediktet i Milano, som i praktiken stoppade förföljelsen av de kristna? | 0) 395 / 1) 476 / 2) 313 / 3) 330
+hisa-0088 [Romerska riket] Vilket år delades det romerska kejsardömet i Västrom och Östrom? | 0) 395 / 1) 330 / 2) 476 / 3) 410
+hisa-0089 [Nya Rom] Till vilken stad flyttade Konstantin den store Romarrikets huvudstad år 330? | 0) Antiokia / 1) Ravenna / 2) Byzantion / 3) Milano
+hisa-0090 [Romerska armén] Vad kallades den huvudsakliga officersgraden i den romerska armén? | 0) Centurion / 1) Konsul / 2) Legat / 3) Tribun
+hisa-0091 [Före romarna] Vilket folk har gett namn åt den italienska regionen Toscana? | 0) Samniterna / 1) Sabinerna / 2) Latinerna / 3) Etruskerna
+hisa-0092 [Mordet på Caesar] Vilken av Caesars förtrogna fanns bland de sammansvurna som mördade honom? | 0) Marcus Junius Brutus / 1) Octavianus / 2) Marcus Antonius / 3) Lepidus
+hisa-0093 [Kinesiska sjöfarare] Vilken kinesisk amiral ledde sju stora expeditioner till Indiska oceanen mellan 1405 och 1433? | 0) Xuanzang / 1) Zheng He / 2) Zhang Qian / 3) Sun Zi
+hisa-0094 [Kinesiska klassiker] Vems dialoger med sina lärjungar finns samlade i den kinesiska urkunden Analekterna? | 0) Konfucius / 1) Sun Zi / 2) Lao Zi / 3) Mencius
+hisa-0095 [Mongolerna] Vad kallades det mongoliska rike som på 1200-talet erövrade östra Europa? | 0) Tjagataikhanatet / 1) Gyllene horden / 2) Ilkhanatet / 3) Yuanriket
+hisa-0096 [Mongolerna] Vilka besegrade mongolerna i slaget vid Ain Jalut år 1260? | 0) Korsfararna / 1) Osmanerna / 2) Mamlukerna / 3) Seldjukerna
+hisa-0097 [Mongolerna] Vilken stad var under en period huvudort i Mongolväldet? | 0) Buchara / 1) Karakorum / 2) Ulan Bator / 3) Samarkand
+hisa-0098 [Mongolerna] Vilka erövrade Bagdad år 1258? | 0) Korsfararna / 1) Seldjukerna / 2) Mongolerna / 3) Osmanerna
+hisa-0099 [Islams guldålder] I vilken stad låg Visdomens hus, ett berömt bibliotek och en akademi under medeltiden? | 0) Córdoba / 1) Kairo / 2) Damaskus / 3) Bagdad
+hisa-0100 [Kinesiska dynastier] Vilken kinesisk dynasti har gett namn åt Kinas största folkgrupp? | 0) Tangdynastin / 1) Mingdynastin / 2) Handynastin / 3) Qindynastin
+hisa-0101 [Japans historia] Vad kallades de adliga krigarna i det feodala Japan? | 0) Shoguner / 1) Ninjor / 2) Samurajer / 3) Mandariner
+hisa-0102 [Japans historia] Vilken japansk stad blev landets huvudstad år 710? | 0) Osaka / 1) Kamakura / 2) Nara / 3) Edo
+hisa-0103 [Japans historia] Vilken period i Japans historia inleddes när Minamoto no Yoritomo utnämndes till shogun 1192? | 0) Kamakuraperioden / 1) Muromachiperioden / 2) Edoperioden / 3) Heianperioden
+hisa-0104 [Sydostasien] Vilket rike hade Angkor som huvudstad och religiöst centrum? | 0) Champa / 1) Srivijaya / 2) Ayutthaya / 3) Khmerriket
+hisa-0105 [Folkvandringstiden] Vilket folk besegrades av Västrom och visigoterna i slaget på Katalauniska fälten år 451? | 0) Frankerna / 1) Langobarderna / 2) Vandalerna / 3) Hunnerna
+hisa-0106 [Uppfinningars väg] Efter vilket slag år 751 började kinesiska krigsfångar tillverka papper i Samarkand? | 0) Slaget vid Talas / 1) Slaget vid Poitiers / 2) Slaget vid Ain Jalut / 3) Slaget vid Manzikert
+hisa-0107 [Osmanerna] Vilket rike stred mot serberna i slaget på Trastfältet 1389? | 0) Bysantinska riket / 1) Osmanska riket / 2) Ungern / 3) Venedig
+hisa-0108 [Frankerriket] Vilken frankisk ledare besegrade en arabisk armé i slaget vid Tours år 732? | 0) Klodvig / 1) Pippin den lille / 2) Karl Martell / 3) Karl den store
+hisa-0109 [Morerna i Spanien] Vilken stad var morernas sista fäste i Spanien, tills den föll 1492? | 0) Córdoba / 1) Granada / 2) Toledo / 3) Sevilla
+hisa-0110 [Morerna i Spanien] Vilket år nådde den islamiska expansionen Iberiska halvön? | 0) 711 / 1) 732 / 2) 622 / 3) 1066
+hisa-0111 [Korstågen] Vilket slag 1187 lade grunden för Saladins erövring av Jerusalem? | 0) Slaget vid Arsuf / 1) Slaget vid Manzikert / 2) Slaget vid Ain Jalut / 3) Slaget vid Hattin
+hisa-0112 [Korstågen] Vilken stad intogs och skövlades av korsfararna under fjärde korståget 1204? | 0) Antiokia / 1) Alexandria / 2) Jerusalem / 3) Konstantinopel
+hisa-0113 [Korstågen] Vilken stad var korsfararnas sista fäste i Heliga landet, tills den föll 1291? | 0) Antiokia / 1) Akko / 2) Jerusalem / 3) Tripoli
+hisa-0114 [Korstågen] Vilken påve kallade till det första korståget vid kyrkomötet i Clermont 1095? | 0) Innocentius III / 1) Urban II / 2) Leo IX / 3) Gregorius VII
+hisa-0115 [Riddarordnar] Vilken dag år 1307 fängslades större delen av tempelherreorden i Frankrike? | 0) Långfredagen / 1) Juldagen / 2) Nyårsdagen / 3) Fredagen den 13 oktober
+hisa-0116 [Riddarordnar] Vilken riddarorden besegrades av Polen och Litauen i slaget vid Grunwald 1410? | 0) Tyska orden / 1) Svärdsriddarorden / 2) Tempelherreorden / 3) Johanniterorden
+hisa-0117 [Medeltidens England] I vilken stads katedral mördades ärkebiskop Thomas Becket år 1170? | 0) Canterbury / 1) York / 2) Westminster / 3) Winchester
+hisa-0118 [Medeltidens England] Vilken händelse skildras på den broderade Bayeuxtapeten? | 0) Vikingarnas belägring av Paris / 1) Hundraårskrigets slut / 2) Det första korståget / 3) Normandernas erövring av England
+hisa-0119 [Medeltidens England] Vad är Domesday Book, som blev klar år 1086? | 0) En jordebok över England / 1) En samling helgonlegender / 2) En krönika om korstågen / 3) En lagbok för Normandie
+hisa-0120 [Hundraårskriget] Mellan vilka två länder utkämpades hundraårskriget 1337–1453? | 0) Frankrike och Burgund / 1) Frankrike och Spanien / 2) England och Frankrike / 3) England och Skottland
+hisa-0121 [Hundraårskriget] Med vilket vapen var de flesta i den engelska hären vid Azincourt 1415 beväpnade? | 0) Musköt / 1) Hillebard / 2) Långbåge / 3) Armborst
+hisa-0122 [Hundraårskriget] Jeanne d'Arc kallas Jungfrun av vilken stad? | 0) Orléans / 1) Reims / 2) Rouen / 3) Paris
+hisa-0123 [Kyrkans splittring] Vilket år skildes den östortodoxa och den romersk-katolska kyrkan åt i den stora schismen? | 0) 1054 / 1) 1204 / 2) 1095 / 3) 1517
+hisa-0124 [Före reformationen] Vilken böhmisk reformator dömdes vid kyrkomötet i Konstanz och dog där 1415? | 0) Martin Luther / 1) John Wycliffe / 2) Jan Hus / 3) Jan Žižka
+hisa-0125 [Frankerriket] Genom vilket fördrag delades Frankerriket i tre delar år 843? | 0) Fördraget i Meerssen / 1) Konkordatet i Worms / 2) Fördraget i Verdun / 3) Fördraget i Ribemont
+hisa-0126 [Rosornas krig] Vilket slag år 1485 brukar räknas som slutet på rosornas krig? | 0) Slaget vid Tewkesbury / 1) Slaget vid Bosworth / 2) Slaget vid Towton / 3) Slaget vid Hastings
+hisa-0127 [Digerdöden] Vilken stad på Sicilien nådde digerdöden hösten 1347, troligen med fartyg från Krim? | 0) Messina / 1) Catania / 2) Palermo / 3) Syrakusa
+hisa-0128 [Klosterliv] Vilken munkorden fick sitt moderkloster på Monte Cassino omkring år 529? | 0) Benediktinorden / 1) Dominikanorden / 2) Cistercienserorden / 3) Franciskanorden
+hisa-0129 [Städers födelse] Vilken nuvarande huvudstad grundades år 1147 som ett fort vid en flodstrand? | 0) Kiev / 1) Vilnius / 2) Warszawa / 3) Moskva
+hisa-0130 [Bysantinska riket] Vilket rike använde det fruktade brandvapnet grekisk eld? | 0) Osmanska riket / 1) Venedig / 2) Persien / 3) Bysantinska riket
+hisa-0131 [Skottlands frihet] Vilken skotsk frihetskämpe besegrade en engelsk armé vid Stirling år 1297? | 0) Macbeth / 1) Robert the Bruce / 2) Rob Roy / 3) William Wallace
+hisa-0132 [Portugals expansion] Vilken nordafrikansk stad erövrades av portugiserna år 1415? | 0) Melilla / 1) Ceuta / 2) Tanger / 3) Alger
+hisa-0133 [Världen delas] Vilka två länder delade upp sina utomeuropeiska besittningar i Tordesillasfördraget 1494? | 0) Spanien och England / 1) Spanien och Portugal / 2) Portugal och Frankrike / 3) England och Nederländerna
+hisa-0134 [Upptäcktsresande] Vilken sjöfarare seglade från Bristol 1497 och nådde Nordamerikas kust? | 0) Jacques Cartier / 1) Martin Frobisher / 2) John Cabot / 3) Henry Hudson
+hisa-0135 [Medeltida resenärer] I vilken stad föddes den medeltida världsresenären Ibn Battuta? | 0) Tanger / 1) Kairo / 2) Córdoba / 3) Fès
+hisa-0136 [Medeltidens samhälle] Vad kallas det medeltida samhällssystem som byggde på förläningar av land i utbyte mot tjänster? | 0) Merkantilism / 1) Kapitalism / 2) Absolutism / 3) Feodalism
+hisa-0137 [Påvar] I vilken fransk stad residerade påvarna 1309–1377? | 0) Lyon / 1) Reims / 2) Marseille / 3) Avignon
+hisa-0138 [Bondeuppror] Vem ledde det stora bondeupproret i England år 1381? | 0) Wat Tyler / 1) John Ball / 2) Robin Hood / 3) Jack Cade
+hisa-0139 [Klosterliv] Vad kallades rummet i ett medeltida kloster där munkar kopierade handskrifter? | 0) Kapitelsal / 1) Dormitorium / 2) Refektorium / 3) Scriptorium
+hisa-0140 [Bysantinska riket] Vilken stad var huvudstad i Bysantinska riket? | 0) Konstantinopel / 1) Aten / 2) Thessaloniki / 3) Antiokia
+hisa-0141 [Medeltiden] Vilket år brukar ofta anges som medeltidens slut för Europa som helhet? | 0) 1650 / 1) 1789 / 2) 1300 / 3) 1500
+hisa-0142 [Digerdöden] Vilken sjukdom var det som härjade under digerdöden? | 0) Spetälska / 1) Kolera / 2) Smittkoppor / 3) Pest
+hisa-0143 [Mayafolket] Vilken kultur byggde staden Chichén Itzá på Yucatánhalvön? | 0) Aztekerna / 1) Inkafolket / 2) Mayakulturen / 3) Olmekerna
+hisa-0144 [Riddartid] Vilken medeltida titel stod närmast under riddare i rang? | 0) Page / 1) Härold / 2) Väpnare / 3) Fogde
+hisa-0145 [Riddartid] Vad kallades riddarnas tävlingar i kamp till häst under medeltiden? | 0) Gyckelspel / 1) Gästabud / 2) Mysteriespel / 3) Tornerspel
+hisa-0146 [Romerska republiken] Hur många konsuler valdes varje år i den romerska republiken? | 0) Två / 1) Tre / 2) En / 3) Fyra
+hisa-0147 [Vikingar i väst] Vilken fransk provins har fått sitt namn efter vikingar som fick den som län år 911? | 0) Normandie / 1) Bretagne / 2) Flandern / 3) Picardie
+hisa-0148 [Vikingar i öst] Vad kallades den bysantinske kejsarens elitgarde av nordiska legosoldater? | 0) Pretoriangardet / 1) Janitsjarerna / 2) Schweizergardet / 3) Väringagardet
+hisa-0149 [Vikingar i väst] På vilken ö ligger L'Anse aux Meadows, den enda säkra vikingabosättningen i Nordamerika? | 0) Grönland / 1) Newfoundland / 2) Baffinön / 3) Prince Edward Island
+hisa-0150 [Vikingar i väst] Vad kallades den del av England som stod under danska herrars överhöghet på 800- och 900-talen? | 0) Wessex / 1) Cornwall / 2) Danelagen / 3) Strathclyde
+hisa-0151 [Vikingar i väst] Vem namngav Grönland och var far till Leif Eriksson? | 0) Bjarne Herjulfsson / 1) Erik Röde / 2) Ingolf Arnarson / 3) Gardar Svavarsson
+hisa-0152 [Vikingatida handel] Vid vilken nuvarande tysk stad låg vikingatidens handelsplats Hedeby? | 0) Schleswig / 1) Kiel / 2) Lübeck / 3) Flensburg
+hisa-0153 [Vikingaskepp] I vilket land hittades vikingaskeppet Osebergsskeppet år 1903? | 0) Sverige / 1) Danmark / 2) Norge / 3) Island
+hisa-0154 [Runstenar] Vad kallas den stora runstenen i Jelling ofta, eftersom den förkunnar kungens dop? | 0) Nordens bibel / 1) Danmarks dopattest / 2) Kungens testamente / 3) Danmarks grundlag
+hisa-0155 [Norges historia] I vilket slag år 1030 stupade Olof Haraldsson, senare känd som Olav den helige? | 0) Slaget vid Stiklestad / 1) Slaget vid Fyrisvallarna / 2) Slaget vid Svolder / 3) Slaget vid Hjörungavåg
+hisa-0156 [Vikingaskatter] På vilken ö hittades Spillingsskatten, världens största vikingatida silverskatt? | 0) Bornholm / 1) Åland / 2) Gotland / 3) Öland
+hisa-0157 [Gamla Uppsala] Vad kallas de tre stora gravhögarna i Gamla Uppsala oftast? | 0) Kungshögarna / 1) Jättehögarna / 2) Gudahögarna / 3) Asahögarna
+hisa-0158 [Svenska städer] Vilken stad vid Mälaren grundades enligt traditionen av Erik Segersäll omkring år 980? | 0) Strängnäs / 1) Sigtuna / 2) Uppsala / 3) Västerås
+hisa-0159 [Kristnandet] Vilken missionär har kallats Nordens apostel? | 0) Botvid / 1) Ansgar / 2) Eskil / 3) Sigfrid
+hisa-0160 [Runristningar] Vilken sagohjälte avbildas på Ramsundsristningen i Södermanland? | 0) Sigurd Fafnesbane / 1) Beowulf / 2) Starkotter / 3) Ragnar Lodbrok
+hisa-0161 [Österled] Vad kallas det svenska vikingatåg i österled 1036–1041 som slutade i en katastrof? | 0) Ingvarståget / 1) Ruriks tåg / 2) Bjarmalandsfärden / 3) Ottarståget
+hisa-0162 [Svensk medeltid] Vad kallas händelsen 1317 då kung Birger fängslade sina bröder på Nyköpingshus? | 0) Stockholms blodbad / 1) Håtunaleken / 2) Kalmar recess / 3) Nyköpings gästabud
+hisa-0163 [Nordiska unioner] Vilka tre riken förenades i Kalmarunionen 1397? | 0) Norge, Danmark och Finland / 1) Danmark, Sverige och Island / 2) Sverige, Finland och Norge / 3) Danmark, Norge och Sverige
+hisa-0164 [Klosterliv] Vem planerade Vadstena kloster, som invigdes 1384? | 0) Drottning Margareta / 1) Katarina av Vadstena / 2) Heliga Birgitta / 3) Sankta Ingrid
+hisa-0165 [Lärosäten] Vilket är Nordens äldsta universitet, grundat 1477? | 0) Lunds universitet / 1) Åbo Akademi / 2) Uppsala universitet / 3) Köpenhamns universitet
+hisa-0166 [Kyrkan i Norden] Vilken stad blev ärkebiskopssäte för hela Norden i början av 1100-talet? | 0) Uppsala / 1) Lund / 2) Trondheim / 3) Roskilde
+hisa-0167 [Klosterliv] Vilken munkorden hörde Alvastra kloster, grundat 1143, till? | 0) Benediktinorden / 1) Cistercienserorden / 2) Franciskanorden / 3) Birgittinorden
+hisa-0168 [Stockholm] Vilket år nämns Stockholm för första gången i skrift? | 0) 1397 / 1) 1323 / 2) 1187 / 3) 1252
+hisa-0169 [Finlands medeltid] Vilken finsk stads historia brukar räknas från ett påvebrev 1229 om att flytta biskopssätet? | 0) Borgå / 1) Åbo / 2) Viborg / 3) Helsingfors
+hisa-0170 [Vikingatida försvar] Vad kallas den vikingatida försvarsvallen tvärs över södra Jylland? | 0) Trelleborg / 1) Danevirke / 2) Fyrkat / 3) Jelling
+hisa-0171 [Fredsslut] Vilken fred slöt Sverige och Novgorod år 1323? | 0) Freden i Stolbova / 1) Freden i Nöteborg / 2) Freden i Teusina / 3) Freden i Nystad
+hisa-0172 [Landskapslagar] Vilken är den äldsta av de svenska landskapslagarna? | 0) Gutalagen / 1) Upplandslagen / 2) Västgötalagen / 3) Östgötalagen
+hisa-0173 [Landskapslagar] Vad kallas Sveriges första riksomfattande lagsamling, från 1350-talet? | 0) Alsnö stadga / 1) Kristoffers landslag / 2) Upplandslagen / 3) Magnus Erikssons landslag
+hisa-0174 [Danska skatter] Vad hände med guldhornen från Gallehus natten mellan den 4 och 5 maj 1802? | 0) De såldes till England / 1) De stals / 2) De brann upp / 3) De sjönk med ett skepp
+hisa-0175 [Digerdöden] Vilket år spreds digerdöden till Sverige? | 0) 1397 / 1) 1350 / 2) 1361 / 3) 1347
+hisa-0176 [Island] Vilket år inrättades tinget på Þingvellir, som gett namn åt Islands alltinget? | 0) 1000 / 1) 930 / 2) 874 / 3) 1262
+hisa-0177 [Island] Vem var enligt islänningasagorna den förste nordbo som bosatte sig permanent på Island? | 0) Naddodd / 1) Leif Eriksson / 2) Ingolf Arnarson / 3) Erik Röde
+hisa-0178 [Vikingatidens samhälle] Vad kallades de församlingar där man stiftade lag och dömde i det forntida Norden? | 0) Gillen / 1) Ting / 2) Härader / 3) Konvent
+hisa-0179 [Vikingatidens samhälle] Vad kallades en slav under nordisk järnålder och medeltid? | 0) Jarl / 1) Karl / 2) Träl / 3) Bonde
+hisa-0180 [Svensk medeltid] Vad kallades de samhällsgrupper som under medeltiden var befriade från att betala skatt? | 0) Allmoge / 1) Frälse / 2) Borgerskap / 3) Statare
+hisa-0181 [Österled] Vad kallades vikingarnas färder österut mot Ryssland och Konstantinopel? | 0) Österled / 1) Bärnstensvägen / 2) Västerled / 3) Nordvägen
+hisa-0182 [Kyrkan i Norden] Vilket år fick Sverige en egen ärkebiskop, med säte i Uppsala? | 0) 1248 / 1) 1104 / 2) 1164 / 3) 1477
+hisa-0183 [Indusdalen] Kring vilken flod uppstod en högkultur omkring 2600 f.Kr. i nuvarande Pakistan? | 0) Brahmaputra / 1) Indus / 2) Ganges / 3) Eufrat
+hisa-0184 [Handelns historia] Vad kallades förbundet av främst tyska städer som dominerade handeln i Nord- och Östersjön? | 0) Hansan / 1) Schwabiska förbundet / 2) Rhenförbundet / 3) Kalmarunionen
+hisa-0185 [Vikingatidens slut] Vilket slag år 1066 markerar enligt brittisk tradition slutet på vikingatiden? | 0) Slaget vid Clontarf / 1) Slaget vid Svolder / 2) Slaget vid Hastings / 3) Slaget vid Stamford Bridge
+hisa-0186 [Inkariket] Vad kallades inkafolkets knutna trådknippen som användes för att bära information? | 0) Quipu / 1) Glyfer / 2) Wampum / 3) Codex
+hisa-0187 [Gåtor i öknen] Vad är Nascalinjerna nära den peruanska kusten? | 0) Bevattningskanaler / 1) Inkafolkets vägar / 2) Geoglyfer i öknen / 3) Gamla gruvgångar
+hisa-0188 [Nordamerikas forntid] I vilken nuvarande amerikansk delstat låg den förcolumbianska staden Cahokia? | 0) Illinois / 1) Tennessee / 2) Ohio / 3) Missouri
+hisa-0189 [Britanniens folk] Vilket folk av okänt ursprung bodde i Skottland under senantiken och tidig medeltid? | 0) Bretonerna / 1) Gallerna / 2) Pikterna / 3) Icenerna
+hisa-0190 [Afrikas riken] Vilket afrikanskt land har tagit sitt namn från en medeltida stenstad? | 0) Moçambique / 1) Botswana / 2) Zimbabwe / 3) Zambia
+hisa-0191 [Mesoamerika] Vilken kultur har kallats Mesoamerikas modercivilisation? | 0) Aztekerna / 1) Toltekerna / 2) Mayakulturen / 3) Olmekerna
+hisa-0192 [Afrikas riken] Vilken västafrikansk stad blev på 1300-talet en mötesplats för poeter, arkitekter och lärde? | 0) Gao / 1) Timbuktu / 2) Djenné / 3) Kano
+hisa-0193 [Afrikas riken] Vad betydde ordet ghana, som gett namn åt det medeltida Ghanariket? | 0) Guld / 1) Kung / 2) Flod / 3) Land
+hisa-0194 [Mayafolket] Vilket tal byggde mayafolkets talsystem på? | 0) 20 / 1) 10 / 2) 60 / 3) 12
+hisa-0195 [Aztekerna] Vad kallade aztekerna sig själva? | 0) Olmeker / 1) Tolteker / 2) Zapoteker / 3) Mexica
+hisa-0196 [Folk som gav namn] Efter vilken germansk stam har England fått sitt namn? | 0) Danerna / 1) Anglerna / 2) Jutarna / 3) Saxarna
+hisa-0197 [Folk som gav namn] Vilket germanskt folk har gett namn åt Frankrike? | 0) Normanderna / 1) Frankerna / 2) Burgunderna / 3) Goterna
+hisa-0198 [Morerna i Spanien] Vad kallade muslimerna de områden de kontrollerade på Iberiska halvön? | 0) Hispania / 1) al-Andalus / 2) Maghreb / 3) Levanten
+hisa-0199 [Borgar] Vad kallas det centrala försvars- och bostadstornet i en medeltida borg? | 0) Barbakan / 1) Vindbrygga / 2) Kärntorn / 3) Skottglugg
+hisa-0200 [Borgar] Vad kallas den breda, ofta vattenfyllda graven runt en borgs murar? | 0) Bastion / 1) Vallgrav / 2) Palissad / 3) Barbakan
+hisa-0201 [Riddartid] Vad kallas skyddsplagget av sammanlänkade metallringar som bars av medeltida krigare? | 0) Vapenrock / 1) Harnesk / 2) Kyller / 3) Ringbrynja
+hisa-0202 [Grekiska städer] Vad kallades torget och mötesplatsen i antika grekiska städer? | 0) Forum / 1) Agora / 2) Stoa / 3) Akropol
+hisa-0203 [Grekiska städer] Vad kallas en befäst stad på en klipphöjd i antikens Grekland? | 0) Nekropol / 1) Agora / 2) Akropol / 3) Gymnasion
+hisa-0204 [Människans ursprung] I vilken världsdel tros vår art, Homo sapiens, ha utvecklats? | 0) Asien / 1) Afrika / 2) Australien / 3) Europa
+hisa-0205 [Ismannen] Vad var ismannen Ötzis dyrbaraste föremål? | 0) En järnkniv / 1) En bronsdolk / 2) En kopparyxa / 3) En guldring
+hisa-0206 [Hällristningar] Vad kallas figurer som under forntiden höggs in på berghällar? | 0) Hällristningar / 1) Mosaiker / 2) Hällmålningar / 3) Bildstenar
+hisa-0207 [Kinesiska klassiker] Vem skrev den kinesiska militärklassikern Krigskonsten? | 0) Mencius / 1) Lao Zi / 2) Konfucius / 3) Sun Zi
+hisa-0208 [Kalifaten] Till vilken stad flyttade umayyaderna sitt rikes huvudstad? | 0) Damaskus / 1) Mecka / 2) Bagdad / 3) Kairo
+hisa-0209 [Kristnandet] Vilket år blev kristendomen officiell religion i Kievriket? | 0) 1054 / 1) 988 / 2) 911 / 3) 862
+hisa-0210 [Lärosäten] Vilket är det äldsta universitetet i den engelskspråkiga världen? | 0) Cambridge / 1) Oxford / 2) Harvard / 3) St Andrews
+hisa-0211 [Stenåldern] Varför kallas stenåldern just stenåldern? | 0) Man byggde alla hus av sten / 1) De flesta verktygen var av sten / 2) De döda begravdes under stenar / 3) Man ristade bilder i sten
+hisa-0212 [Bysantinska riket] Vilka besegrade den bysantinska armén i slaget vid Manzikert 1071? | 0) Normanderna / 1) Osmanerna / 2) Seldjukerna / 3) Mongolerna
+hisa-0213 [Fenicierna] Vilken spansk stad anlades av fenicierna omkring 1100 f.Kr.? | 0) Cádiz / 1) Valencia / 2) Toledo / 3) Barcelona
+hisa-0214 [Romarnas nöjen] Vad kallades de slagskämpar som tvingades kämpa inför publik i antikens Rom? | 0) Centurioner / 1) Pretorianer / 2) Gladiatorer / 3) Legionärer
+hisa-0215 [Forntida Egypten] Vilken flods årliga översvämningar gjorde det forntida Egypten bördigt? | 0) Nilen / 1) Jordan / 2) Eufrat / 3) Niger
+hisa-0216 [Runstenar] Vad kallas en sten som försetts med inhuggna runor? | 0) Gränssten / 1) Milsten / 2) Runsten / 3) Bautasten
+hisa-0217 [Forskarnas verktyg] Vad kallas vetenskapen som studerar de materiella lämningar människan lämnat efter sig? | 0) Arkeologi / 1) Antropologi / 2) Etnologi / 3) Paleontologi
+hisa-0218 [Västroms sista tid] Till vilken stad flyttades Västroms huvudstad år 402, bland annat för att den var omgiven av träsk? | 0) Ravenna / 1) Konstantinopel / 2) Milano / 3) Trier
+hisa-0219 [Filosofernas Aten] I vilken filosofs krets rörde sig Platon i sin ungdom? | 0) Aristoteles / 1) Pythagoras / 2) Sokrates / 3) Diogenes
+hisa-0220 [Skråväsendet] Vad kallas en hantverkare som har avlagt ett godkänt gesällprov? | 0) Mästare / 1) Åldermann / 2) Lärling / 3) Gesäll
+hisa-0221 [Inkariket] Vilket djur var mycket betydelsefullt för inkafolkets civilisation? | 0) Åsnan / 1) Laman / 2) Hästen / 3) Kamelen
+hisa-0222 [Romerska armén] Vad kallades den romerska arméns största taktiska enhet? | 0) Legion / 1) Centuria / 2) Kohort / 3) Falang
+hisa-0223 [Medeltidens England] Vad kallas avtalet som 1215 slöts mellan Englands kung, adeln och prästerna? | 0) Habeas Corpus / 1) Bill of Rights / 2) Domesday Book / 3) Magna Charta
+hisa-0224 [Vikingatiden] Vad kallas den period i Nordens historia som varade från slutet av 700-talet till mitten av 1000-talet? | 0) Vikingatiden / 1) Folkvandringstiden / 2) Vendeltiden / 3) Medeltiden
+hisa-0225 [Grekiska krigare] Vad kallades de tungt bepansrade fotsoldaterna i antikens Grekland? | 0) Mamluker / 1) Hopliter / 2) Legionärer / 3) Peltaster
+hisa-0226 [Korstågen] Vad kallas de religiöst inspirerade fälttåg mot Levanten som västerländska kristna inledde i slutet av 1000-talet? | 0) Vikingatåg / 1) Reconquista / 2) Korståg / 3) Folkvandringar
+hisa-0227 [Medeltida böcker] Vilket språk var romarrikets skriftspråk och dominerade Europas skrift under medeltiden? | 0) Arameiska / 1) Latin / 2) Grekiska / 3) Franska
+hisa-0228 [Romerska republiken] Vad betyder latinets senatus, som gett namn åt romerska senaten? | 0) Folkets röst / 1) De äldres råd / 2) De rikas hus / 3) Gudarnas tempel
+hisa-0229 [Romarnas nöjen] Vad kallades de stora romerska badanläggningarna? | 0) Termer / 1) Akvedukter / 2) Basilikor / 3) Atrier
+hisa-0230 [Medeltidens samhälle] Vad kallas systemet där bönder var lagligen bundna till ett gods och inte fick flytta därifrån? | 0) Livegenskap / 1) Skråväsende / 2) Merkantilism / 3) Statarsystem
+hisa-0231 [Mongolerna] Vilket rike blev år 1279 världshistoriens största sammanhängande imperium? | 0) Brittiska imperiet / 1) Persiska riket / 2) Mongolväldet / 3) Romarriket
+hisa-0232 [Stenåldern] Vad kallas samhällen där människor livnär sig helt på jakt, fiske och insamling av växter? | 0) Herdesamhällen / 1) Feodalsamhällen / 2) Jordbrukssamhällen / 3) Jägar- och samlarsamhällen
+hisa-0233 [Metallernas tid] Vad kallas den kopparstenålder som i vissa områden räknas mellan stenåldern och bronsåldern? | 0) Mesolitikum / 1) Neolitikum / 2) Kalkolitikum / 3) Paleolitikum
+hisa-0234 [Perserkrigen] Vad kallas krigen mellan grekerna och perserriket som började omkring 490 f.Kr.? | 0) Perserkrigen / 1) Peloponnesiska kriget / 2) Trojanska kriget / 3) Puniska krigen
+hisa-0235 [Grekiska förbund] Vilken stad ledde Attiska sjöförbundet mot perserna? | 0) Aten / 1) Sparta / 2) Korinth / 3) Thebe
+hisa-0236 [Romerska provinser] Vad kallade romarna regionen som ungefär motsvarar dagens Frankrike? | 0) Helvetien / 1) Germanien / 2) Hispania / 3) Gallien
+hisa-0237 [Riddarordnar] I vilket nuvarande land ligger Malbork, med Tyska ordens stora borg Marienburg? | 0) Polen / 1) Litauen / 2) Lettland / 3) Tyskland
+hisa-0238 [Boktryckarkonsten] På vilket språk var Gutenbergs bibel tryckt? | 0) Hebreiska / 1) Tyska / 2) Latin / 3) Grekiska
+hisa-0239 [Japans historia] Vad kallas den hederskodex som samurajerna följde? | 0) Ikebana / 1) Kabuki / 2) Shinto / 3) Bushidō
+hisa-0240 [Vikingastäder] Vilken nuvarande huvudstad grundades som en vikingabosättning? | 0) Edinburgh / 1) Dublin / 2) Amsterdam / 3) Cardiff
+hisa-0241 [Vikingar i väst] Vad kallades tributen som anglosaxiska kungar betalade för att slippa vikingarnas plundring? | 0) Danagäld / 1) Peterspenning / 2) Skeppsskatt / 3) Tionde
+hisa-0242 [Stenåldern] Vilken bergart användes främst för att göra redskap under stenåldern? | 0) Granit / 1) Sandsten / 2) Flinta / 3) Marmor
+hisa-0243 [Människans ursprung] Vilken art tillhörde det berömda fossilet Lucy? | 0) Australopithecus afarensis / 1) Homo erectus / 2) Homo habilis / 3) Homo neanderthalensis
+hisa-0244 [Hansan] Vilken skeppstyp etablerades av den tyska Hansan under medeltiden? | 0) Kogg / 1) Galär / 2) Karavell / 3) Långskepp
+hisa-0245 [Egyptens kalender] Hur många dagar hade ett år i den forntida egyptiska kalendern? | 0) 365 / 1) 366 / 2) 360 / 3) 354
+hisa-0246 [Australiens urfolk] Hur länge har Australiens aboriginer levt i Australien? | 0) Omkring 4 000 år / 1) Omkring 2 000 år / 2) Minst 40 000 år / 3) Omkring 1 000 år
+hisa-0247 [Romarriket] Vilken grekisk stad utplånades av romarna år 146 f.Kr.? | 0) Sparta / 1) Korinth / 2) Aten / 3) Thebe
+hisa-0248 [Morerna i Spanien] Vad kallades de muslimer som erövrade och bebodde Iberiska halvön från 700-talet? | 0) Tatarer / 1) Morer / 2) Seldjuker / 3) Mamluker
+hisa-0249 [Lagens historia] Vad kallas den lagsamling som publicerades 529–534 på uppdrag av den bysantinske kejsaren Justinianus? | 0) Lex Salica / 1) Codex Theodosianus / 2) Corpus juris civilis / 3) Sachsenspiegel
+hisa-0250 [Kända fynd] Vilket folk anlade begravningsplatsen Sutton Hoo i östra England? | 0) Vikingarna / 1) Anglosaxarna / 2) Romarna / 3) Kelterna

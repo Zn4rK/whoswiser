@@ -17,6 +17,9 @@ sys.path.insert(0, str(Path(__file__).parent))
 
 ROUND_1 = {"geo", "his", "vet", "nat", "spr", "kul", "noj", "var"}
 ROUND_2 = {"fil", "mus", "spo", "mat", "sam", "dju", "vrl", "kop"}
+# The 13 first-round categories that were split or renamed in taxonomy v2.
+LEGACY = {"Djur och natur": "Djur", "Språk": "Språk och ord", "Konst och kultur": "Konst och design",
+          "Film och tv": "Film", "Film & TV": "Film", "Sport och spel": "Sport", "Samhälle": "Vardag och traditioner"}
 
 
 def slug(category):
@@ -99,6 +102,8 @@ def main():
         e = enrich.get(qid, {})
         if e.get("category") in cat_id:
             q = {**q, "category": e["category"]}
+        elif q.get("category") not in cat_id and q.get("category") in LEGACY:
+            q = {**q, "category": LEGACY[q["category"]]}  # dropped first-round questions never got an overlay
         for k in ("tags", "region", "era", "answer_type", "translation_note"):
             if k not in q and k in e:
                 q = {**q, k: e[k]}
@@ -106,7 +111,7 @@ def main():
         rec["category_id"] = cat_id.get(q["category"], slug(q["category"]))
         rec["lang"] = "sv"
         for k in ("explanation", "scope", "english_ok", "tags", "region", "era", "answer_type", "translation_note",
-                  "source", "evidence", "answer_aliases", "answer_wiki"):
+                  "source", "evidence", "answer_aliases", "answer_wiki", "avoid_with"):
             if k in q and q[k] not in (None, [], ""):
                 rec[k] = q[k]
         src = dict(rec.get("source", {}))

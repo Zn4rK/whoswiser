@@ -1,0 +1,275 @@
+musb-0001 [Rock'n'roll] I vilken västtysk stad tillbringade Elvis Presley större delen av sin militärtjänst? | 0) Bad Nauheim / 1) Wiesbaden / 2) Ramstein / 3) Heidelberg
+musb-0002 [Kungen av rock] Till vilket skivbolag gick Elvis Presley från Sun Records i november 1955? | 0) Decca / 1) Capitol / 2) Columbia / 3) RCA Victor
+musb-0003 [Kungen av rock] Vilken Elvislåt spelades in i januari 1956 och nådde förstaplatsen på Billboard? | 0) Heartbreak Hotel / 1) Burning Love / 2) Jailhouse Rock / 3) Suspicious Minds
+musb-0004 [Rock'n'roll] Vilken Don McLean-låt från 1971 anspelar på dagen då Buddy Holly omkom? | 0) Mrs. Robinson / 1) Hotel California / 2) Bye Bye Love / 3) American Pie
+musb-0005 [Rockens pionjärer] Vilket år omkom Buddy Holly och Ritchie Valens i en flygkrasch? | 0) 1959 / 1) 1961 / 2) 1963 / 3) 1957
+musb-0006 [Rockens pionjärer] Vad hette Buddy Hollys band? | 0) The Crickets / 1) The Shadows / 2) The Drifters / 3) The Comets
+musb-0007 [Rockens pionjärer] Vad inspirerade namnet på gruppen Bill Haley & His Comets? | 0) Stjärnbilden Orion / 1) En cirkustrupp / 2) Halleys komet / 3) En bilmodell
+musb-0008 [På bioduken] I vilken film från 1955 gjorde låten Rock Around the Clock succé? | 0) Jailhouse Rock / 1) Rebel Without a Cause / 2) The Wild One / 3) Blackboard Jungle
+musb-0009 [Smeknamn] Vilket smeknamn hade rockpianisten Jerry Lee Lewis? | 0) The King / 1) The Boss / 2) The Fat Man / 3) The Killer
+musb-0010 [Rockens pionjärer] Från vilken stad kom pianisten Fats Domino? | 0) New Orleans / 1) Chicago / 2) Detroit / 3) Memphis
+musb-0011 [Femtiotalsrock] Vem skrev och spelade in rockklassikern Johnny B. Goode 1958? | 0) Chuck Berry / 1) Bo Diddley / 2) Little Richard / 3) Buddy Holly
+musb-0012 [Femtiotalsrock] Vem släppte låten Tutti Frutti 1955? | 0) Chuck Berry / 1) Jerry Lee Lewis / 2) Fats Domino / 3) Little Richard
+musb-0013 [Riktiga namn] Vilket efternamn hade soulsångaren Ray Charles från födseln? | 0) Robinson / 1) Jackson / 2) Johnson / 3) Williams
+musb-0014 [Hall of fame] I vilken stad ligger Rock and Roll Hall of Fame and Museum? | 0) Nashville / 1) Memphis / 2) Detroit / 3) Cleveland
+musb-0015 [Hall of fame] Hur många år efter debutskivan kan en artist tidigast väljas in i Rock and Roll Hall of Fame? | 0) 40 år / 1) 15 år / 2) 25 år / 3) 10 år
+musb-0016 [Rockabilly] Vem skrev och spelade in originalet av Blue Suede Shoes 1956? | 0) Eddie Cochran / 1) Carl Perkins / 2) Elvis Presley / 3) Johnny Cash
+musb-0017 [Rockens pionjärer] Vem spelade in Great Balls of Fire på Sun Records 1957? | 0) Johnny Cash / 1) Carl Perkins / 2) Jerry Lee Lewis / 3) Roy Orbison
+musb-0018 [Född i …] I vilket land föddes popsångaren Cliff Richard? | 0) Indien / 1) Australien / 2) Sydafrika / 3) Kanada
+musb-0019 [Brittisk rock] Vad hette The Shadows ursprungligen innan en namntvist tvingade fram ett byte? | 0) The Comets / 1) The Drifters / 2) The Crickets / 3) The Quarrymen
+musb-0020 [Soulens historia] I vilken stad grundades skivbolaget Motown? | 0) Philadelphia / 1) Detroit / 2) Memphis / 3) Chicago
+musb-0021 [Soulens historia] Vem grundade skivbolaget Motown 1959? | 0) Ahmet Ertegün / 1) Quincy Jones / 2) Berry Gordy / 3) Phil Spector
+musb-0022 [Fab Four] Vad heter Beatlestrummisen Ringo Starr egentligen? | 0) Ronald Sturridge / 1) Richard Starkey / 2) Richard Stanley / 3) Robert Starkey
+musb-0023 [Fab Four] Vem var The Beatles trummis innan Ringo Starr tog över? | 0) Charlie Watts / 1) Stuart Sutcliffe / 2) Keith Moon / 3) Pete Best
+musb-0024 [Fab Four] Vilket år släppte The Beatles albumet Sgt. Pepper's Lonely Hearts Club Band? | 0) 1964 / 1) 1965 / 2) 1969 / 3) 1967
+musb-0025 [Skivomslag] Vad gör Beatlesmedlemmarna på omslaget till albumet Abbey Road? | 0) Sitter på en trappa / 1) Går över ett övergångsställe / 2) Åker i en gul ubåt / 3) Står på ett hustak
+musb-0026 [Beatlemania] Till vem skrevs Beatleslåten Hey Jude från början? | 0) Jane Asher / 1) Julian Lennon / 2) Brian Epstein / 3) Yoko Ono
+musb-0027 [Liverpoolfyran] På taket till vilket företag gav The Beatles sin sista officiella konsert 1969? | 0) Decca / 1) EMI / 2) Apple Corps / 3) Parlophone
+musb-0028 [Beatlemania] Vilken Beatlesmedlem sjunger Yellow Submarine? | 0) Paul McCartney / 1) Ringo Starr / 2) John Lennon / 3) George Harrison
+musb-0029 [Bakom spakarna] Vem blev The Beatles huvudsakliga skivproducent efter en audition hos Parlophone? | 0) Brian Eno / 1) Phil Spector / 2) Quincy Jones / 3) George Martin
+musb-0030 [Liverpoolfyran] I vilket tv-program gjorde The Beatles sitt första framträdande i USA? | 0) American Bandstand / 1) The Tonight Show / 2) The Dick Cavett Show / 3) The Ed Sullivan Show
+musb-0031 [Fab Four] Vilken premiärminister nominerade The Beatles till Brittiska imperieorden 1965? | 0) Harold Macmillan / 1) James Callaghan / 2) Edward Heath / 3) Harold Wilson
+musb-0032 [Beatlemania] Vilket album av The Beatles vann en Oscar för bästa filmmusik? | 0) A Hard Day's Night / 1) Yellow Submarine / 2) Let It Be / 3) Help!
+musb-0033 [Solo efter Beatles] Vilken sång, ofta kallad hans mest berömda, gav John Lennon ut på singel 1971? | 0) Hey Jude / 1) Let It Be / 2) Yesterday / 3) Imagine
+musb-0034 [Minnesplatser] Vad heter minnesplatsen för John Lennon i New Yorks Central Park? | 0) Penny Lane / 1) Imagine Square / 2) Abbey Road / 3) Strawberry Fields
+musb-0035 [Rullande stenar] Vilken låt blev The Rolling Stones första singeletta i USA 1965? | 0) Jumpin' Jack Flash / 1) Paint It Black / 2) Brown Sugar / 3) (I Can't Get No) Satisfaction
+musb-0036 [Rullande stenar] Vilket år bildades The Rolling Stones i London? | 0) 1958 / 1) 1968 / 2) 1962 / 3) 1965
+musb-0037 [Rullande stenar] Vem var The Rolling Stones frontfigur i början, innan Jagger och Richards tog över? | 0) Ian Stewart / 1) Ronnie Wood / 2) Bill Wyman / 3) Brian Jones
+musb-0038 [Bakom trummorna] Vem var trummis i The Rolling Stones från 1960-talet fram till sin död 2021? | 0) Ginger Baker / 1) Keith Moon / 2) Bill Wyman / 3) Charlie Watts
+musb-0039 [Rockoperor] Vilket band gav 1969 ut rockoperan Tommy? | 0) The Kinks / 1) Genesis / 2) The Who / 3) Pink Floyd
+musb-0040 [Bakom trummorna] Vem var trummis i rockbandet The Who? | 0) Keith Moon / 1) John Bonham / 2) Ginger Baker / 3) Mitch Mitchell
+musb-0041 [Brödraband] Vilka bröder ledde den engelska rockgruppen The Kinks? | 0) Barry och Robin Gibb / 1) Don och Phil Everly / 2) Ray och Dave Davies / 3) Liam och Noel Gallagher
+musb-0042 [Brittisk rock] Vad hette The Kinks innan bandet bytte namn 1964? | 0) The Ravens / 1) The High Numbers / 2) The Quarrymen / 3) The Detours
+musb-0043 [Surfrock] I vilken amerikansk delstat bildades The Beach Boys 1961? | 0) Florida / 1) Hawaii / 2) Texas / 3) Kalifornien
+musb-0044 [Klassiska album] Vilken Beach Boys-medlem producerade albumet Pet Sounds 1966? | 0) Mike Love / 1) Brian Wilson / 2) Bruce Johnston / 3) Al Jardine
+musb-0045 [Psykedelia] Vilken roll saknade rockbandet The Doors en ordinarie medlem för? | 0) Trummis / 1) Gitarrist / 2) Keyboardist / 3) Basist
+musb-0046 [Sista vilan] I vilken stad ligger Doorssångaren Jim Morrison begravd? | 0) New Orleans / 1) London / 2) Paris / 3) Los Angeles
+musb-0047 [Sextiotalets röster] I vilken delstat föddes sångerskan Janis Joplin? | 0) Kalifornien / 1) Louisiana / 2) Tennessee / 3) Texas
+musb-0048 [Folkrock] Vilket blev Simon & Garfunkels sista studioalbum, utgivet 1970? | 0) Bridge over Troubled Water / 1) Graceland / 2) Bookends / 3) Sounds of Silence
+musb-0049 [Supergrupper] Vilken gitarrist bildade trion Cream med Jack Bruce och Ginger Baker 1966? | 0) Jeff Beck / 1) Jimmy Page / 2) Eric Clapton / 3) Pete Townshend
+musb-0050 [Festivalminnen] Vid vilken festival 1967 slog Jimi Hendrix igenom i USA? | 0) Monterey Pop Festival / 1) Isle of Wight-festivalen / 2) Woodstock / 3) Newport Folk Festival
+musb-0051 [Gitarrhjältar] I vilken stad dog Jimi Hendrix 1970? | 0) Paris / 1) London / 2) Seattle / 3) New York
+musb-0052 [Gitarrhjältar] Vilken gitarrist släppte balladen Tears in Heaven 1992? | 0) Bryan Adams / 1) Carlos Santana / 2) Mark Knopfler / 3) Eric Clapton
+musb-0053 [New York-rock] Vem bildade The Velvet Underground tillsammans med John Cale? | 0) Patti Smith / 1) Iggy Pop / 2) Lou Reed / 3) David Byrne
+musb-0054 [Soulens drottning] Vilken sångerska fick smeknamnet The Queen of Soul? | 0) Tina Turner / 1) Diana Ross / 2) Aretha Franklin / 3) Gladys Knight
+musb-0055 [Soulklassiker] Vem skrev soullåten Respect, som Aretha Franklin gjorde till en klassiker? | 0) Sam Cooke / 1) Smokey Robinson / 2) Otis Redding / 3) Marvin Gaye
+musb-0056 [Smeknamn] Vilket smeknamn har soul- och funkartisten James Brown fått? | 0) The Prince of Motown / 1) The Godfather of Soul / 2) The King of Pop / 3) The Boss
+musb-0057 [Soulklassiker] Vilken låt blev Otis Reddings enda singeletta, släppt efter hans död 1967? | 0) Try a Little Tenderness / 1) Respect / 2) (Sittin' On) The Dock of the Bay / 3) Stand by Me
+musb-0058 [Skivbolag] I vilken stad låg soulskivbolaget Stax Records? | 0) Detroit / 1) Memphis / 2) Chicago / 3) Atlanta
+musb-0059 [Soulklassiker] Vilket politiskt album släppte Marvin Gaye 1971? | 0) Let's Get It On / 1) What's Going On / 2) Innervisions / 3) Songs in the Key of Life
+musb-0060 [Underbarn] Hur gammal var Stevie Wonder när han fick sin första stora hit, Fingertips? | 0) 13 år / 1) 16 år / 2) 19 år / 3) 10 år
+musb-0061 [Motownlegender] Vilken sångerska slog igenom med Motowngruppen The Supremes? | 0) Diana Ross / 1) Martha Reeves / 2) Gladys Knight / 3) Tina Turner
+musb-0062 [Reggaens rötter] I vilket fattigt kvarter i Kingston växte Bob Marley upp? | 0) Trenchtown / 1) Port Royal / 2) Half Way Tree / 3) New Kingston
+musb-0063 [Reggaens rötter] I vilken stad spelade Bob Marley & The Wailers in albumet Exodus 1977? | 0) New York / 1) Kingston / 2) London / 3) Miami
+musb-0064 [Reggaens rötter] Vid vilken konsert 1978 fick Bob Marley två rivaliserande jamaicanska politiker att skaka hand? | 0) One Love Peace Concert / 1) Concert for Bangladesh / 2) Live Aid / 3) Reggae Sunsplash
+musb-0065 [Reggaens rötter] Vilket år dog Bob Marley? | 0) 1977 / 1) 1981 / 2) 1985 / 3) 1987
+musb-0066 [Riktiga namn] Vilken reggaeprofil hette egentligen Winston Hubert McIntosh? | 0) Bunny Wailer / 1) Peter Tosh / 2) Jimmy Cliff / 3) Lee Perry
+musb-0067 [Reggaens rötter] Ur vilken jamaicansk musikstil växte reggaen fram? | 0) Ska / 1) Salsa / 2) Zydeco / 3) Calypso
+musb-0068 [Reggae på film] För vilken film från 1972 är reggaesångaren Jimmy Cliff kanske mest känd? | 0) The Harder They Come / 1) Countryman / 2) Rockers / 3) Cool Runnings
+musb-0069 [Bandnamn] Vad gav reggaegruppen UB40 dess namn? | 0) En busslinje i Birmingham / 1) En blankett för arbetslöshetsersättning / 2) Ett postnummer / 3) Ett ubåtsnamn
+musb-0070 [Reggaens rötter] Vilken grupp gav 1968 ut Do the Reggay, där ordet reggae först dök upp i en låttitel? | 0) The Wailers / 1) Toots and the Maytals / 2) Third World / 3) Black Uhuru
+musb-0071 [Smeknamn] Vilket smeknamn hade reggaeproducenten Lee Perry, förutom Scratch? | 0) The Professor / 1) The Governor / 2) The Mixmaster / 3) The Upsetter
+musb-0072 [Bakom artistnamnet] Vilken reggaeartist hette egentligen Orville Richard Burrell? | 0) Sean Paul / 1) Beenie Man / 2) Shaggy / 3) Shabba Ranks
+musb-0073 [Discofeber] Vilken sångerska fick epitetet The Queen of Disco? | 0) Donna Summer / 1) Grace Jones / 2) Gloria Gaynor / 3) Diana Ross
+musb-0074 [Discofeber] Vilken producent skrev I Feel Love tillsammans med Donna Summer och Pete Bellotte? | 0) Quincy Jones / 1) Frank Farian / 2) Giorgio Moroder / 3) Nile Rodgers
+musb-0075 [Discofeber] Vem spelade först in discolåten I Will Survive 1978? | 0) Gloria Gaynor / 1) Tina Turner / 2) Diana Ross / 3) Donna Summer
+musb-0076 [Discofeber] Från vilket land kom Jacques Morali, som bildade Village People 1977? | 0) Italien / 1) Kanada / 2) Belgien / 3) Frankrike
+musb-0077 [Nattklubbar] Vad hade lokalerna till New York-klubben Studio 54 tidigare varit? | 0) En biograf / 1) En kyrka / 2) En tv-studio / 3) En bilfabrik
+musb-0078 [Discofeber] Vilken producent skapade discogruppen Boney M. 1975? | 0) Giorgio Moroder / 1) Jacques Morali / 2) Frank Farian / 3) Dieter Bohlen
+musb-0079 [Välgörenhet] Vem skrev We Are the World 1985 tillsammans med Michael Jackson? | 0) Lionel Richie / 1) Prince / 2) Bob Geldof / 3) Stevie Wonder
+musb-0080 [Välgörenhet] Till vilket land gick pengarna från Band Aids julsingel 1984? | 0) Kenya / 1) Sudan / 2) Somalia / 3) Etiopien
+musb-0081 [Musikvideor] Vilken musikvideo var den första som visades när MTV startade 1981? | 0) Money for Nothing / 1) Video Killed the Radio Star / 2) Thriller / 3) Take on Me
+musb-0082 [Musikvideor] Vilken Dire Straits-låt blev den första video som visades på MTV Europe? | 0) Walk of Life / 1) Brothers in Arms / 2) Sultans of Swing / 3) Money for Nothing
+musb-0083 [Prinsen av pop] I vilken stad föddes artisten Prince? | 0) Los Angeles / 1) Minneapolis / 2) Detroit / 3) Chicago
+musb-0084 [Prinsen av pop] Vad bytte Prince sitt artistnamn till under åren 1993–2000? | 0) Bokstaven P / 1) Siffran 7 / 2) En icke uttalbar symbol / 3) Sitt efternamn Nelson
+musb-0085 [Prinsen av pop] Vad hette Princes kompband på albumet Purple Rain från 1984? | 0) The Heartbreakers / 1) The E Street Band / 2) The New Power Generation / 3) The Revolution
+musb-0086 [Popkungen] Vilket år gav Michael Jackson ut albumet Bad? | 0) 1985 / 1) 1983 / 2) 1987 / 3) 1991
+musb-0087 [Popkungen] Vem producerade Michael Jacksons Billie Jean? | 0) Prince / 1) Quincy Jones / 2) Nile Rodgers / 3) Giorgio Moroder
+musb-0088 [Irländsk rock] Vilket band gav 1987 ut albumet The Joshua Tree? | 0) U2 / 1) Simple Minds / 2) R.E.M. / 3) The Cure
+musb-0089 [Riktiga namn] Vad heter U2-gitarristen The Edge egentligen? | 0) Paul David Hewson / 1) Adam Charles Clayton / 2) David Howell Evans / 3) Laurence Joseph Mullen
+musb-0090 [Gitarrhjältar] Vem var sångare och gitarrist i Dire Straits? | 0) Eric Clapton / 1) Sting / 2) Mark Knopfler / 3) Chris Rea
+musb-0091 [Hårdrock] Vad heter Guns N' Roses debutalbum? | 0) Appetite for Destruction / 1) Slippery When Wet / 2) Use Your Illusion I / 3) Master of Puppets
+musb-0092 [Hårdrock] Vem var sångare i Guns N' Roses klassiska uppsättning? | 0) Jon Bon Jovi / 1) Vince Neil / 2) Axl Rose / 3) Sebastian Bach
+musb-0093 [Metal] Vilket band räknas med Metallica, Slayer och Anthrax till thrash metalens Big Four? | 0) Megadeth / 1) Pantera / 2) Judas Priest / 3) Iron Maiden
+musb-0094 [Metal] Från vilket land kommer Metallicas trummis och medgrundare Lars Ulrich? | 0) Tyskland / 1) Danmark / 2) Norge / 3) Nederländerna
+musb-0095 [Hårdrock] I vilken delstat bildades rockbandet Bon Jovi 1983? | 0) New Jersey / 1) New York / 2) Pennsylvania / 3) Kalifornien
+musb-0096 [Hårdrock] Från vilket Bon Jovi-album kommer Livin' on a Prayer? | 0) Slippery When Wet / 1) New Jersey / 2) Crush / 3) Keep the Faith
+musb-0097 [Bakom trummorna] Vilken Def Leppard-medlem fortsatte spela trummor trots att han förlorade en arm 1984? | 0) Lars Ulrich / 1) Phil Collen / 2) Rick Allen / 3) Joe Elliott
+musb-0098 [Åttiotalspop] Vilken musikvåg i början av 1980-talet blev Duran Duran en del av? | 0) Grunge / 1) Britpop / 2) Shoegaze / 3) New romantic
+musb-0099 [Åttiotalspop] Vem bildade popduon Wham! tillsammans med George Michael? | 0) Simon Le Bon / 1) Tony Hadley / 2) Boy George / 3) Andrew Ridgeley
+musb-0100 [Julmusik] Vilken popduo släppte julsången Last Christmas 1984? | 0) Erasure / 1) Pet Shop Boys / 2) Tears for Fears / 3) Wham!
+musb-0101 [Åttiotalspop] Med vilket album inledde George Michael sin egentliga solokarriär 1987? | 0) Older / 1) Patience / 2) Listen Without Prejudice / 3) Faith
+musb-0102 [Åttiotalspop] Vem var sångare i popgruppen Culture Club? | 0) Simon Le Bon / 1) George Michael / 2) Marc Almond / 3) Boy George
+musb-0103 [Syntpop] I vilken engelsk stad bildades syntpopbandet Depeche Mode 1980? | 0) Bristol / 1) Sheffield / 2) Manchester / 3) Basildon
+musb-0104 [Manchesterljudet] Vem var gitarrist i The Smiths vid sidan av sångaren Morrissey? | 0) Noel Gallagher / 1) Peter Hook / 2) Johnny Marr / 3) Bernard Sumner
+musb-0105 [Manchesterljudet] Vilket band bildade de kvarvarande medlemmarna i Joy Division 1980? | 0) New Order / 1) The Cure / 2) The Smiths / 3) The Stone Roses
+musb-0106 [Manchesterljudet] Vilken New Order-låt från 1983 är världens mest sålda maxisingel? | 0) Blue Monday / 1) Regret / 2) True Faith / 3) Bizarre Love Triangle
+musb-0107 [Rap möter rock] Vilket band framförde ursprungligen Walk This Way, som Run-DMC gjorde en cover på 1986? | 0) Aerosmith / 1) Def Leppard / 2) Kiss / 3) Van Halen
+musb-0108 [Hiphopens gryning] Vilken hiphopgrupp bestod av Mike D, Ad-Rock och MCA? | 0) Public Enemy / 1) Cypress Hill / 2) Beastie Boys / 3) Run-DMC
+musb-0109 [Riktiga namn] Vad heter Sting egentligen i förnamn? | 0) Gareth / 1) Gordon / 2) George / 3) Graham
+musb-0110 [Trion The Police] Vilket instrument spelade Sting i The Police? | 0) Trummor / 1) Keyboard / 2) Basgitarr / 3) Gitarr
+musb-0111 [Bossens album] Vilket år gav Bruce Springsteen ut albumet Born in the USA? | 0) 1980 / 1) 1984 / 2) 1975 / 3) 1987
+musb-0112 [Bossens album] Vad heter Bruce Springsteens kompband? | 0) The Heartbreakers / 1) Crazy Horse / 2) The Revolution / 3) E Street Band
+musb-0113 [Rockdrottningen] I vilket land blev Tina Turner medborgare 2013? | 0) Frankrike / 1) Schweiz / 2) Storbritannien / 3) Tyskland
+musb-0114 [Progg och pop] Vem tog över som sångare i Genesis när Peter Gabriel lämnade gruppen 1975? | 0) Tony Banks / 1) Steve Hackett / 2) Mike Rutherford / 3) Phil Collins
+musb-0115 [Musikvideor] Vilken låt från Peter Gabriels album So fick en banbrytande musikvideo 1986? | 0) Biko / 1) Solsbury Hill / 2) Games Without Frontiers / 3) Sledgehammer
+musb-0116 [Romaner i pop] Vilken författares roman inspirerade Kate Bushs debutsingel Wuthering Heights? | 0) Jane Austen / 1) Mary Shelley / 2) Emily Brontë / 3) Charlotte Brontë
+musb-0117 [Comeback] Vilken Kate Bush-låt från 1985 toppade den brittiska singellistan 2022? | 0) Babooshka / 1) Wuthering Heights / 2) Running Up That Hill / 3) Cloudbusting
+musb-0118 [Syntpop] Vem bildade duon Eurythmics tillsammans med Annie Lennox? | 0) Dave Stewart / 1) Dave Gahan / 2) Andrew Ridgeley / 3) Rod Stewart
+musb-0119 [Metal] Vad heter heavy metal-bandet Iron Maidens monsterlika maskot? | 0) Snaggletooth / 1) Vic Rattlehead / 2) Eddie / 3) Skeletor
+musb-0120 [Kanadensisk rock] Från vilket land kommer rockartisten Bryan Adams? | 0) Kanada / 1) Irland / 2) USA / 3) Australien
+musb-0121 [Svensk exportrock] Vilken svensk rockgrupp fick en världshit med The Final Countdown 1986? | 0) Roxette / 1) Europe / 2) Treat / 3) Gyllene Tider
+musb-0122 [Svensk exportrock] Vem skrev Europes The Final Countdown? | 0) Max Martin / 1) John Norum / 2) Per Gessle / 3) Joey Tempest
+musb-0123 [Metal] Vem var sångare och basist i Motörhead? | 0) Bruce Dickinson / 1) Lemmy Kilmister / 2) Ozzy Osbourne / 3) Ronnie James Dio
+musb-0124 [Roxettes topplåtar] Vilken av dessa Roxettelåtar toppade Billboardlistan i USA? | 0) Dangerous / 1) Dressed for Success / 2) Joyride / 3) Fading Like a Flower
+musb-0125 [Grunge] Vilken stad förknippas främst med grungemusiken? | 0) Portland / 1) Chicago / 2) Los Angeles / 3) Seattle
+musb-0126 [Grunge] Vilket band har Nirvanas förre trummis Dave Grohl lett sedan 1995? | 0) Soundgarden / 1) Foo Fighters / 2) Pearl Jam / 3) Queens of the Stone Age
+musb-0127 [Grunge] Vilket av dessa band räknas till grungens fyra stora från Seattle? | 0) Pearl Jam / 1) Green Day / 2) Weezer / 3) The Offspring
+musb-0128 [Britpop] Vilken Oasismedlem skrev låten Wonderwall? | 0) Paul Arthurs / 1) Damon Albarn / 2) Liam Gallagher / 3) Noel Gallagher
+musb-0129 [Britpop] Vad heter Oasis debutalbum? | 0) Different Class / 1) Definitely Maybe / 2) Be Here Now / 3) Parklife
+musb-0130 [Britpop] Från vilken stad kommer rockbandet Oasis? | 0) London / 1) Manchester / 2) Sheffield / 3) Liverpool
+musb-0131 [Britpop] Vem var sångare i britpopbandet Blur? | 0) Brett Anderson / 1) Damon Albarn / 2) Liam Gallagher / 3) Jarvis Cocker
+musb-0132 [Alternativ rock] Vilken låt var Radioheads debutsingel 1992? | 0) Paranoid Android / 1) Karma Police / 2) No Surprises / 3) Creep
+musb-0133 [Alternativ rock] Vilket band gav 1997 ut albumet OK Computer? | 0) Blur / 1) Radiohead / 2) Coldplay / 3) Muse
+musb-0134 [Tjejgrupper] Vilket smeknamn fick Victoria Beckham i Spice Girls? | 0) Baby Spice / 1) Ginger Spice / 2) Posh Spice / 3) Sporty Spice
+musb-0135 [Tjejgrupper] Vem var manager för Spice Girls? | 0) Malcolm McLaren / 1) Lou Pearlman / 2) Simon Cowell / 3) Simon Fuller
+musb-0136 [Pojkband] Till vilket pojkband återvände Robbie Williams 2010? | 0) Boyzone / 1) Take That / 2) Westlife / 3) East 17
+musb-0137 [Pojkband] I vilken tv-tävling bildades pojkbandet One Direction 2010? | 0) Britain's Got Talent / 1) The X Factor / 2) Pop Idol / 3) The Voice
+musb-0138 [Hiphopens gryning] Vilken grupp släppte Rapper's Delight, den första hiphopsingeln som blev en topplistehit? | 0) The Sugarhill Gang / 1) Grandmaster Flash and the Furious Five / 2) Run-DMC / 3) Beastie Boys
+musb-0139 [Samplingar] Vilken Chic-låt bygger hiphopklassikern Rapper's Delight från 1979 på? | 0) Everybody Dance / 1) I Want Your Love / 2) Le Freak / 3) Good Times
+musb-0140 [Hiphopens gryning] I vilket land föddes hiphoppionjären Grandmaster Flash? | 0) Trinidad och Tobago / 1) Haiti / 2) Barbados / 3) Jamaica
+musb-0141 [Riktiga namn] Vad heter rapparen Eminem egentligen? | 0) Curtis Jackson / 1) Shawn Carter / 2) Marshall Mathers / 3) Calvin Broadus
+musb-0142 [Oscarsmusik] Vilken Eminemlåt belönades med en Oscar för bästa sång? | 0) Lose Yourself / 1) Stan / 2) The Real Slim Shady / 3) Without Me
+musb-0143 [Hiphop på film] I vilken stad utspelar sig Eminems film 8 Mile? | 0) Cleveland / 1) Detroit / 2) Philadelphia / 3) Chicago
+musb-0144 [Bakom artistnamnet] Vilken rappare hette egentligen Christopher Wallace? | 0) Nas / 1) Tupac Shakur / 2) The Notorious B.I.G. / 3) 50 Cent
+musb-0145 [Alias] Vilket av dessa artistnamn använde rapparen Tupac Shakur? | 0) Biggie Smalls / 1) Makaveli / 2) Slim Shady / 3) Hova
+musb-0146 [Skivbolag] På vilket skivbolag gav Dr. Dre ut albumet The Chronic 1992? | 0) Aftermath / 1) Death Row Records / 2) Def Jam / 3) Bad Boy Records
+musb-0147 [Bakom artistnamnet] Vilken rappare heter egentligen Cordozar Calvin Broadus? | 0) Ice Cube / 1) Snoop Dogg / 2) Warren G / 3) Dr. Dre
+musb-0148 [Hiphopbossar] Vilken rappare grundade skivbolaget Roc-A-Fella Records? | 0) Jay-Z / 1) Puff Daddy / 2) Kanye West / 3) Dr. Dre
+musb-0149 [Hiphopens New York] Från vilken stadsdel i New York kommer hiphopkollektivet Wu-Tang Clan? | 0) Bronx / 1) Queens / 2) Staten Island / 3) Brooklyn
+musb-0150 [Södern rappar] Från vilken stad kommer hiphopduon Outkast? | 0) Atlanta / 1) New Orleans / 2) Memphis / 3) Houston
+musb-0151 [Södern rappar] Vem skrev och producerade Outkasts Hey Ya! från 2003? | 0) Big Boi / 1) Pharrell Williams / 2) André 3000 / 3) Timbaland
+musb-0152 [Prisade rappare] Vilken rappare tilldelades Pulitzerpriset för musik? | 0) Eminem / 1) Jay-Z / 2) Kendrick Lamar / 3) Kanye West
+musb-0153 [Hiphoptrion] Vilken sångerska ingick i hiphoptrion Fugees med Wyclef Jean och Pras? | 0) Erykah Badu / 1) Lauryn Hill / 2) Missy Elliott / 3) Mary J. Blige
+musb-0154 [R&B-stjärnor] I vilken grupp inledde Beyoncé sin karriär som sångerska? | 0) Destiny's Child / 1) En Vogue / 2) The Pussycat Dolls / 3) TLC
+musb-0155 [Född i …] I vilken stad föddes Beyoncé? | 0) Atlanta / 1) Houston / 2) New Orleans / 3) Dallas
+musb-0156 [R&B-stjärnor] Vem hade en hit med Crazy in Love 2003? | 0) Beyoncé / 1) Rihanna / 2) Alicia Keys / 3) Christina Aguilera
+musb-0157 [Karibisk pop] Från vilket land kommer sångerskan Rihanna? | 0) Trinidad och Tobago / 1) Barbados / 2) Jamaica / 3) Bahamas
+musb-0158 [Karibisk pop] Vilken artist släppte hitlåten Umbrella 2007? | 0) Rihanna / 1) Nelly Furtado / 2) Leona Lewis / 3) Beyoncé
+musb-0159 [Britpop-arvtagare] Vad hette Coldplays debutalbum från 2000? | 0) A Rush of Blood to the Head / 1) X&Y / 2) Viva la Vida / 3) Parachutes
+musb-0160 [Britpop-arvtagare] Vem är sångare i Coldplay? | 0) Thom Yorke / 1) Brandon Flowers / 2) Chris Martin / 3) Matt Bellamy
+musb-0161 [Soulröster] Vad hette Amy Winehouses debutalbum från 2003? | 0) Back to Black / 1) Frank / 2) Lioness / 3) 19
+musb-0162 [Soulröster] Vilken hitsingel kom ut 2006 tillsammans med Amy Winehouses album Back to Black? | 0) Hometown Glory / 1) Mercy / 2) Rehab / 3) Rolling in the Deep
+musb-0163 [Prisregn] Vilken sångerska blev först att vinna den nyinstiftade kategorin Kritikernas val på BRIT Awards? | 0) Duffy / 1) Florence Welch / 2) Amy Winehouse / 3) Adele
+musb-0164 [Låtskrivare] Tillsammans med vilken producent skrev Adele Rolling in the Deep? | 0) Rick Rubin / 1) Paul Epworth / 2) Mark Ronson / 3) Max Martin
+musb-0165 [Bakom artistnamnet] Vad heter Lady Gaga egentligen i efternamn? | 0) Germanotta / 1) Ciccone / 2) Fenty / 3) Knowles
+musb-0166 [Popdebuter] Vad heter Lady Gagas debutalbum från 2008? | 0) The Fame / 1) Born This Way / 2) Chromatica / 3) Artpop
+musb-0167 [Oscarsmusik] Från vilken film kommer Lady Gagas Oscarsbelönade duett Shallow? | 0) Bohemian Rhapsody / 1) The Greatest Showman / 2) La La Land / 3) A Star Is Born
+musb-0168 [Countryrötter] Till vilken stad flyttade Taylor Swift som 15-åring för att satsa på countrymusik? | 0) Los Angeles / 1) Memphis / 2) Nashville / 3) Austin
+musb-0169 [Matte i musiken] Vad heter Ed Sheerans debutalbum från 2011, utskrivet med bokstäver? | 0) Multiply / 1) Divide / 2) Equals / 3) Plus
+musb-0170 [Hitlåtar] Vilken artist släppte Shape of You i januari 2017? | 0) Sam Smith / 1) Ed Sheeran / 2) Shawn Mendes / 3) Lewis Capaldi
+musb-0171 [Född i …] I vilken delstat föddes Bruno Mars? | 0) Kalifornien / 1) Nevada / 2) Hawaii / 3) Florida
+musb-0172 [K-pop] Med vilken låt blev sydkoreanen Psy internationellt känd 2012? | 0) Gangnam Style / 1) Despacito / 2) Dynamite / 3) Gentleman
+musb-0173 [Youtuberekord] Vilken video gick 2017 om Gangnam Style som mest sedda på Youtube? | 0) Uptown Funk / 1) Shape of You / 2) See You Again / 3) Hello
+musb-0174 [K-pop] Från vilket land kommer gruppen BTS? | 0) Kina / 1) Japan / 2) Sydkorea / 3) Taiwan
+musb-0175 [K-pop] Hur många medlemmar har den sydkoreanska gruppen BTS? | 0) Nio / 1) Sex / 2) Sju / 3) Fem
+musb-0176 [Popdebuter] Med vilken singel debuterade Billie Eilish 2016? | 0) Lovely / 1) Ocean Eyes / 2) Happier Than Ever / 3) Bad Guy
+musb-0177 [Popdebuter] Från vilket land kommer sångerskan Lorde? | 0) Irland / 1) Kanada / 2) Australien / 3) Nya Zeeland
+musb-0178 [Latinpop] Vilken sångare släppte Despacito med Daddy Yankee som gästartist? | 0) Luis Fonsi / 1) J Balvin / 2) Enrique Iglesias / 3) Ricky Martin
+musb-0179 [Latinpop] Från vilket land kommer Shakira, känd för Hips Don't Lie? | 0) Argentina / 1) Mexiko / 2) Venezuela / 3) Colombia
+musb-0180 [Hitlåtar] Vilken artist släppte Blinding Lights 2019? | 0) Bruno Mars / 1) The Weeknd / 2) Drake / 3) Dua Lipa
+musb-0181 [Bakom artistnamnet] Vad heter artisten The Weeknd egentligen? | 0) Jacques Webster / 1) Austin Post / 2) Abel Tesfaye / 3) Aubrey Graham
+musb-0182 [Namnbyten] Vilket namn bytte Kanye West till i oktober 2021? | 0) Ye / 1) Kanye Omari / 2) West / 3) Yeezy
+musb-0183 [Australisk pop] Vilken australisk sångerska spelade in Can't Get You Out of My Head 2001? | 0) Sia / 1) Natalie Imbruglia / 2) Kylie Minogue / 3) Dannii Minogue
+musb-0184 [Garagerock] Vilket band släppte Seven Nation Army 2003? | 0) The Black Keys / 1) The Strokes / 2) The White Stripes / 3) Arctic Monkeys
+musb-0185 [Pojkband] Vilket pojkband spelade in I Want It That Way 1999? | 0) Backstreet Boys / 1) Westlife / 2) *NSYNC / 3) Boyzone
+musb-0186 [Tjejgrupper] Vilken popgrupp har Wannabe som något av en signaturmelodi? | 0) All Saints / 1) Girls Aloud / 2) Spice Girls / 3) Sugababes
+musb-0187 [Arenarock] Vilket rockband lanserade Don't Stop Believin' 1981? | 0) Foreigner / 1) Journey / 2) Boston / 3) REO Speedwagon
+musb-0188 [Visklassiker] Vem skrev Blowin' in the Wind? | 0) Woody Guthrie / 1) Joan Baez / 2) Bob Dylan / 3) Pete Seeger
+musb-0189 [Tidernas bästa] Vilken låt toppade tidningen Rolling Stones lista över de 500 bästa låtarna 2004? | 0) (I Can't Get No) Satisfaction / 1) Imagine / 2) Like a Rolling Stone / 3) What's Going On
+musb-0190 [Visklassiker] Vem skrev och spelade först in sången Hallelujah 1984? | 0) Bob Dylan / 1) Paul Simon / 2) Jeff Buckley / 3) Leonard Cohen
+musb-0191 [Rockoperor] Vem skrev Queens Bohemian Rhapsody? | 0) Brian May / 1) Roger Taylor / 2) Freddie Mercury / 3) John Deacon
+musb-0192 [Rockoperor] På vilket Queenalbum från 1975 finns Bohemian Rhapsody? | 0) A Day at the Races / 1) A Night at the Opera / 2) News of the World / 3) Sheer Heart Attack
+musb-0193 [Queen] Vem var basist i Queen? | 0) Brian May / 1) John Deacon / 2) John Paul Jones / 3) Roger Taylor
+musb-0194 [Queen] Vilken Queenmedlem är även astrofysiker? | 0) John Deacon / 1) Roger Taylor / 2) Brian May / 3) Freddie Mercury
+musb-0195 [Gitarriff] Vilket band spelade in Smoke on the Water? | 0) Deep Purple / 1) Led Zeppelin / 2) Black Sabbath / 3) Uriah Heep
+musb-0196 [Gitarriff] I vilken schweizisk stad utspelar sig händelsen som Smoke on the Water handlar om? | 0) Zürich / 1) Genève / 2) Montreux / 3) Lausanne
+musb-0197 [Countryrock] Vilket band gav 1976 ut albumet Hotel California? | 0) Fleetwood Mac / 1) The Doobie Brothers / 2) Lynyrd Skynyrd / 3) Eagles
+musb-0198 [Storsäljare] Vilket band gav 1977 ut storsäljaren Rumours? | 0) Fleetwood Mac / 1) Steely Dan / 2) Eagles / 3) Supertramp
+musb-0199 [Storsäljare] Vilken Fleetwood Mac-medlem skrev och sjöng Dreams? | 0) John McVie / 1) Stevie Nicks / 2) Lindsey Buckingham / 3) Christine McVie
+musb-0200 [Sjuttiotalsrock] Vilken figur spelade basisten Gene Simmons i Kiss? | 0) Demon / 1) Catman / 2) Spaceman / 3) Starchild
+musb-0201 [Punk] Vems resealias inspirerade punkbandet Ramones namn? | 0) Bob Dylan / 1) Elvis Presley / 2) Mick Jagger / 3) Paul McCartney
+musb-0202 [Punk] Vilka musikgenrer står namnet på New York-klubben CBGB för? | 0) Cajun, bossa och bop / 1) Country, bluegrass och blues / 2) Cool jazz, beat och gospel / 3) Calypso, boogie och bebop
+musb-0203 [Punk] Vem var sångare i punkbandet The Clash? | 0) Johnny Rotten / 1) Billy Idol / 2) Joe Strummer / 3) Sid Vicious
+musb-0204 [New wave] Vem bildade gruppen Blondie 1974 tillsammans med gitarristen Chris Stein? | 0) Siouxsie Sioux / 1) Patti Smith / 2) Chrissie Hynde / 3) Debbie Harry
+musb-0205 [Pink Floyd] Vilket Pink Floyd-album från 1979 är en rockopera om social isolering? | 0) The Final Cut / 1) The Wall / 2) Animals / 3) Wish You Were Here
+musb-0206 [Pink Floyd] Vilken tidigare medlem handlar Pink Floyds album Wish You Were Here från 1975 främst om? | 0) Bob Klose / 1) Richard Wright / 2) Syd Barrett / 3) Roger Waters
+musb-0207 [Pink Floyd] Vilket uppblåsbart djur svävade över Pink Floyds konserter från Animals-turnén 1977? | 0) En ko / 1) En gris / 2) En elefant / 3) En val
+musb-0208 [Glamrock] Vad hette David Bowie egentligen? | 0) David Robert Jones / 1) David Michael Evans / 2) David John Smith / 3) David Paul Hewson
+musb-0209 [Glamrock] Med vilken musiker skapade David Bowie sin Berlintrilogi i slutet av 1970-talet? | 0) Mick Ronson / 1) Brian Eno / 2) Nile Rodgers / 3) Freddie Mercury
+musb-0210 [Glamrock] Vilket blev David Bowies sista album, släppt på hans 69-årsdag 2016? | 0) Low / 1) Blackstar / 2) Heroes / 3) The Next Day
+musb-0211 [Bakom artistnamnet] Vad hette Elton John från början? | 0) Reginald Davies / 1) Richard Dwight / 2) Reginald Dwight / 3) Roger Daltrey
+musb-0212 [Låtskrivarpar] Vem har skrivit texterna till de flesta av Elton Johns låtar? | 0) Tim Rice / 1) Hal David / 2) Bernie Taupin / 3) Carole King
+musb-0213 [Låtskrivarpar] Till vems begravning skrevs Candle in the Wind om 1997? | 0) Gianni Versace / 1) John Lennon / 2) Prinsessan Diana / 3) Drottning Elizabeth
+musb-0214 [Sjuttiotalshits] Vilken artist hade en hit med Rocket Man 1972? | 0) Elton John / 1) David Bowie / 2) Rod Stewart / 3) Billy Joel
+musb-0215 [Heavy metal] I vilken stad bildades Black Sabbath 1968? | 0) London / 1) Liverpool / 2) Birmingham / 3) Manchester
+musb-0216 [Heavy metal] Vem var sångare i Black Sabbath när bandet bildades? | 0) Lemmy Kilmister / 1) Bruce Dickinson / 2) Ozzy Osbourne / 3) Ronnie James Dio
+musb-0217 [Hårdrock] Vilket AC/DC-album från 1979 blev det sista med sångaren Bon Scott? | 0) Highway to Hell / 1) Powerage / 2) Back in Black / 3) Let There Be Rock
+musb-0218 [Bossens album] Vilket album från 1975 blev Bruce Springsteens stora genombrott? | 0) Born to Run / 1) The River / 2) Nebraska / 3) Born in the USA
+musb-0219 [Gitarrhjältar] Vilken rocktrio lanserade Purple Haze 1967? | 0) The Jimi Hendrix Experience / 1) The Doors / 2) The Who / 3) Cream
+musb-0220 [Elektroniska pionjärer] I vilken stad lockade Jean-Michel Jarres största utomhuskonsert 1997 över tre miljoner åskådare? | 0) Moskva / 1) Paris / 2) Peking / 3) Houston
+musb-0221 [Syntar och maskiner] Vilket slags instrument är Robert Moog känd för att ha skapat? | 0) Elgitarr / 1) Synthesizer / 2) Hammondorgel / 3) Trummaskin
+musb-0222 [Syntar och maskiner] Vad för slags instrument är Roland TR-808, tillverkad 1980–1983? | 0) Trummaskin / 1) Skivspelare / 2) Elbas / 3) Synthesizer med tangenter
+musb-0223 [Dansgolvet] I vilken stad uppstod technomusiken i mitten av 1980-talet? | 0) Frankfurt / 1) Detroit / 2) Manchester / 3) Berlin
+musb-0224 [Franska robotar] Varifrån fick duon Daft Punk sitt namn? | 0) En fransk barnvisa / 1) Ett datorspel / 2) En film av Godard / 3) En recension i Melody Maker
+musb-0225 [Franska robotar] Vad bar Daft Punk vid sina officiella framträdanden från 1999? | 0) Djurmasker / 1) Clownmasker / 2) Robothjälmar / 3) Svetsmasker
+musb-0226 [Franska robotar] Vem sjöng på Daft Punks singel Get Lucky 2013? | 0) Pharrell Williams / 1) Justin Timberlake / 2) Bruno Mars / 3) Kanye West
+musb-0227 [Franska robotar] Vad hette Daft Punks första fullängdsalbum från 1997? | 0) Human After All / 1) Random Access Memories / 2) Discovery / 3) Homework
+musb-0228 [Artistnamn] Vilken roman har gett artisten Moby hans artistnamn? | 0) Ulysses / 1) Robinson Crusoe / 2) Moby Dick / 3) Skattkammarön
+musb-0229 [Dansgolvet] Vad hette The Chemical Brothers innan de bytte namn? | 0) Basement Jaxx / 1) The Dust Brothers / 2) The Acid Brothers / 3) The Chemical Twins
+musb-0230 [Dansgolvet] Vilken engelsk stad förknippas främst med triphopen? | 0) Sheffield / 1) Liverpool / 2) Manchester / 3) Bristol
+musb-0231 [Artistnamn] Vilket djur syftar dj:n deadmau5 artistnamn på? | 0) En fladdermus / 1) En katt / 2) En råtta / 3) En mus
+musb-0232 [Superdj:ar] Från vilket land kommer dj:n David Guetta? | 0) Schweiz / 1) Belgien / 2) Nederländerna / 3) Frankrike
+musb-0233 [Superdj:ar] Från vilken del av Storbritannien kommer dj:n Calvin Harris? | 0) Skottland / 1) Wales / 2) England / 3) Nordirland
+musb-0234 [Festivaler] I vilket land arrangeras dansmusikfestivalen Tomorrowland? | 0) Belgien / 1) Tyskland / 2) Spanien / 3) Nederländerna
+musb-0235 [Festivaler] I vilken stad har technofestivalen Love Parade hållits med centrum i parken Tiergarten? | 0) München / 1) Zürich / 2) Berlin / 3) Amsterdam
+musb-0236 [Festivaler] Vem startade Glastonburyfestivalen på sin bondgård 1970? | 0) Harvey Goldsmith / 1) Michael Eavis / 2) Bob Geldof / 3) Richard Branson
+musb-0237 [Festivalsommar] I vilket engelskt grevskap hålls Glastonburyfestivalen? | 0) Kent / 1) Devon / 2) Somerset / 3) Cornwall
+musb-0238 [Festivalsommar] I vilken kaliforniensisk stad hålls Coachellafestivalen? | 0) Indio / 1) Palm Springs / 2) Fresno / 3) San Diego
+musb-0239 [Festivaler] Vem grundade musikfestivalen Lollapalooza 1991? | 0) Perry Farrell / 1) Trent Reznor / 2) Kurt Cobain / 3) Eddie Vedder
+musb-0240 [Festivaler] Vilket år startades Roskildefestivalen? | 0) 1975 / 1) 1971 / 2) 1967 / 3) 1980
+musb-0241 [Musikpriser] Vad föreställer statyetten som delas ut vid Grammy Awards? | 0) En not / 1) En grammofon / 2) En mikrofon / 3) En gitarr
+musb-0242 [Musikpriser] Sedan vilket år delas Grammy Awards ut? | 0) 1959 / 1) 1965 / 2) 1971 / 3) 1949
+musb-0243 [Musikpriser] Vad föreställer statyetten vid MTV Video Music Awards? | 0) En tv-apparat / 1) En videokamera / 2) En guldskiva / 3) En man på månen
+musb-0244 [Musikpriser] Vad premieras med det brittiska Mercury Prize? | 0) Bästa singel / 1) Bästa album / 2) Bästa musikvideo / 3) Bästa liveakt
+musb-0245 [Musikpriser] Vem instiftade Polarpriset 1989? | 0) Björn Ulvaeus / 1) Stikkan Anderson / 2) Max Martin / 3) Benny Andersson
+musb-0246 [Musikpriser] Vem blev den förste pristagaren av Polarpriset? | 0) Elton John / 1) Bob Dylan / 2) Stevie Wonder / 3) Paul McCartney
+musb-0247 [Schlagerfinal] Med vilken låt vann Conchita Wurst Eurovision Song Contest 2014? | 0) Arcade / 1) Rise Like a Phoenix / 2) Only Teardrops / 3) Euphoria
+musb-0248 [Schlagerfinal] Med vilken låt vann Duncan Laurence Eurovision Song Contest 2019 för Nederländerna? | 0) Fuego / 1) Arcade / 2) Heroes / 3) Toy
+musb-0249 [Bandnamn] Vad betyder namnet på det italienska rockbandet Måneskin? | 0) Stjärnfall / 1) Midnattssol / 2) Månsken / 3) Norrsken
+musb-0250 [Schlagerfinal] Med vilken låt vann Måneskin Eurovision Song Contest 2021? | 0) Soldi / 1) Zitti e buoni / 2) Beggin' / 3) Arcade
+musb-0251 [Schlagerfinal] Vad har gruppen Bucks Fizz, som vann Eurovision 1981, fått sitt namn efter? | 0) En läskedryck / 1) En fotbollsklubb / 2) En tv-serie / 3) En cocktail
+musb-0252 [Schlagerfinal] Vilken grupp vann Eurovision Song Contest 1997 för Storbritannien? | 0) Bucks Fizz / 1) Brotherhood of Man / 2) Take That / 3) Katrina and the Waves
+musb-0253 [ABBA] Vad är speciellt med ABBA:s logotyp? | 0) Sista A:et saknar tvärstreck / 1) Första B:et är spegelvänt / 2) Båda A:na står upp och ned / 3) Bokstäverna står på varandra
+musb-0254 [ABBA] Vad heter ABBA:s studioalbum från 2021? | 0) Arrival / 1) The Visitors / 2) Super Trouper / 3) Voyage
+musb-0255 [ABBA] I vilken stad byggdes Abba Arena för konsertupplevelsen Abba Voyage? | 0) Berlin / 1) Stockholm / 2) Las Vegas / 3) London
+musb-0256 [ABBA] I vilket land föddes ABBA-sångerskan Anni-Frid Lyngstad? | 0) Sverige / 1) Norge / 2) Tyskland / 3) Finland
+musb-0257 [Före ABBA] I vilken grupp sjöng Björn Ulvaeus innan ABBA? | 0) Spotnicks / 1) Hep Stars / 2) Tages / 3) Hootenanny Singers
+musb-0258 [Före ABBA] Vilken blivande ABBA-medlem spelade orgel i Hep Stars? | 0) Björn Ulvaeus / 1) Anni-Frid Lyngstad / 2) Benny Andersson / 3) Agnetha Fältskog
+musb-0259 [Svensk pop i världen] Vem sjöng på Aviciis singel Wake Me Up från 2013? | 0) John Legend / 1) Aloe Blacc / 2) Pharrell Williams / 3) Rita Ora
+musb-0260 [Svensk pop i världen] Vilken brittisk artist var med och skrev Icona Pops hit I Love It? | 0) Jessie J / 1) Dua Lipa / 2) Rita Ora / 3) Charli XCX
+musb-0261 [Svensk pop i världen] Vilken Robynlåt toppade Rolling Stones lista över 2010-talets bästa låtar? | 0) With Every Heartbeat / 1) Call Your Girlfriend / 2) Show Me Love / 3) Dancing on My Own
+musb-0262 [Svensk pop i världen] Vilken Steve Winwood-låt bygger Eric Prydz Call on Me från 2004 på? | 0) Higher Love / 1) Roll with It / 2) While You See a Chance / 3) Valerie
+musb-0263 [Svensk pop i världen] Till vilken amerikansk film från 1996 fanns The Cardigans Lovefool med på soundtracket? | 0) Romeo & Julia / 1) Clueless / 2) Titanic / 3) Scream
+musb-0264 [Metal] Vilken metalgenre ses Göteborgsbandet In Flames som pionjärer inom? | 0) Power metal / 1) Doom metal / 2) Black metal / 3) Melodisk death metal
+musb-0265 [Svensk rock] Från vilken stad kommer det maskerade rockbandet Ghost? | 0) Örebro / 1) Umeå / 2) Linköping / 3) Göteborg
+musb-0266 [Svensk rock] Från vilken ort kommer garagerockbandet The Hives? | 0) Umeå / 1) Fagersta / 2) Eskilstuna / 3) Halmstad
+musb-0267 [Svenska talanger] Vilken tv-tävling vann Zara Larsson som tioåring 2008? | 0) Melodifestivalen / 1) Fame Factory / 2) Talang / 3) Idol
+musb-0268 [Nordiska röster] Från vilket land kommer sångerskan Björk? | 0) Norge / 1) Island / 2) Irland / 3) Finland
+musb-0269 [Nordiska röster] Vilket band blev Björks stora internationella genombrott? | 0) Sigur Rós / 1) Of Monsters and Men / 2) Múm / 3) The Sugarcubes
+musb-0270 [Nordiska röster] Vilket isländskt postrockband är känt för sångaren Jónsis falsettsång? | 0) The Sugarcubes / 1) Sigur Rós / 2) Of Monsters and Men / 3) Múm
+musb-0271 [Nordiska dj:ar] I vilket land föddes den norske dj:n Kygo? | 0) USA / 1) Norge / 2) Australien / 3) Singapore
+musb-0272 [Nordiska dj:ar] Vilken låt är den brittisk-norske dj:n Alan Walker bland annat känd för? | 0) Lean On / 1) Sandstorm / 2) Firestone / 3) Faded
+musb-0273 [Nordiska dj:ar] Vilken är den finländske dj:n Darudes mest kända låt? | 0) Sandstorm / 1) Levels / 2) Blue (Da Ba Dee) / 3) Children
+musb-0274 [Norsk pop] Vilken a-ha-medlem skrev syntriffet i Take on Me som 15-åring? | 0) Pål Waaktaar-Savoy / 1) Rolf Løvland / 2) Magne Furuholmen / 3) Morten Harket
+musb-0275 [Dansk pop] Vad hette popgruppen Aqua när den bildades 1994? | 0) Joyspeed / 1) Aquarius / 2) Bubblegum / 3) Joyride

@@ -1,0 +1,261 @@
+konb-0001 [Skyskrapor] Vilket år invigdes Empire State Building i New York? | 0) 1913 / 1) 1925 / 2) 1949 / 3) 1931
+konb-0002 [Skyskrapor] Vilken stil är Chrysler Building i New York ett känt exempel på? | 0) Jugend / 1) Brutalism / 2) Nygotik / 3) Art déco
+konb-0003 [Skyskrapor] Ungefär hur hög är Burj Khalifa? | 0) 541 meter / 1) 632 meter / 2) 1 007 meter / 3) 828 meter
+konb-0004 [Skyskrapor] Vilken byggnad var världens högsta skyskrapa innan Burj Khalifa invigdes 2010? | 0) Petronas Towers / 1) Shanghai Tower / 2) Sears Tower / 3) Taipei 101
+konb-0005 [Romarriket] Av vilket material är Pantheons väldiga kupol i Rom gjuten? | 0) Marmor / 1) Granit / 2) Betong / 3) Tegel
+konb-0006 [Kyrkor och katedraler] Ungefär hur lång tid tog det att bygga klart Kölnerdomen? | 0) Omkring 100 år / 1) Omkring 250 år / 2) Över 600 år / 3) Omkring 400 år
+konb-0007 [Kyrkor och katedraler] Vem utnämndes 1546 till chefsarkitekt för Peterskyrkan i Rom? | 0) Rafael / 1) Bernini / 2) Bramante / 3) Michelangelo
+konb-0008 [Kyrkor och katedraler] Vilken arkitekt ritade Sankt Paulskatedralen i London? | 0) Christopher Wren / 1) Inigo Jones / 2) Nicholas Hawksmoor / 3) John Nash
+konb-0009 [Broar] Vilket år öppnades Tower Bridge i London? | 0) 1851 / 1) 1875 / 2) 1912 / 3) 1894
+konb-0010 [Londons silhuett] Vilken italiensk arkitekt ritade skyskrapan The Shard i London? | 0) Aldo Rossi / 1) Gae Aulenti / 2) Massimiliano Fuksas / 3) Renzo Piano
+konb-0011 [Londons silhuett] Vilken brittisk arkitekt ritade skyskrapan 30 St Mary Axe, kallad The Gherkin, i London? | 0) Richard Rogers / 1) David Chipperfield / 2) Norman Foster / 3) Terry Farrell
+konb-0012 [Moderna museer] Vilka två arkitekter vann tävlingen om Centre Pompidou i Paris tillsammans med Gianfranco Franchini? | 0) Norman Foster och Richard Rogers / 1) Renzo Piano och Richard Rogers / 2) Jean Nouvel och Renzo Piano / 3) I.M. Pei och Norman Foster
+konb-0013 [Kända hus] Vilken arkitekt ritade Villa Savoye utanför Paris? | 0) Auguste Perret / 1) Robert Mallet-Stevens / 2) Adolf Loos / 3) Le Corbusier
+konb-0014 [Kända hus] Över vilket naturfenomen byggde Frank Lloyd Wright huset Fallingwater? | 0) En klyfta / 1) En varm källa / 2) Ett vattenfall / 3) En grotta
+konb-0015 [Huvudstäder] Vilken arkitekt ritade de flesta offentliga byggnaderna i Brasília? | 0) Lúcio Costa / 1) Lina Bo Bardi / 2) Oscar Niemeyer / 3) Paulo Mendes da Rocha
+konb-0016 [Modernism] Vilken arkitekt ritade Tysklands paviljong vid världsutställningen i Barcelona 1929? | 0) Ludwig Mies van der Rohe / 1) Walter Gropius / 2) Peter Behrens / 3) Erich Mendelsohn
+konb-0017 [Modernism] Vilka två arkitekter ritade Seagram Building i New York? | 0) Mies van der Rohe och Philip Johnson / 1) Le Corbusier och Oscar Niemeyer / 2) Walter Gropius och Marcel Breuer / 3) Frank Lloyd Wright och Louis Sullivan
+konb-0018 [Konserthus] I vilken stad ligger konserthuset Elbphilharmonie? | 0) Berlin / 1) München / 2) Köln / 3) Hamburg
+konb-0019 [Konserthus] Vilken schweizisk arkitektfirma ritade Elbphilharmonie i Hamburg? | 0) Snøhetta / 1) OMA / 2) Diener & Diener / 3) Herzog & de Meuron
+konb-0020 [Olympiska byggen] Vilket smeknamn har Pekings nationalstadion från OS 2008? | 0) Vattenkuben / 1) Draken / 2) Fågelboet / 3) Lotusblomman
+konb-0021 [Konserthus] Vem var arkitekt för Walt Disney Concert Hall i Los Angeles? | 0) Richard Meier / 1) Thom Mayne / 2) Frank Gehry / 3) Rafael Moneo
+konb-0022 [Bryssel] Inför vilken världsutställning skapades Atomium i Bryssel? | 0) Expo 67 / 1) Expo 70 / 2) Expo 58 / 3) Expo 92
+konb-0023 [Höga torn] I vilken stad byggdes tornet Space Needle till världsutställningen 1962? | 0) San Francisco / 1) Seattle / 2) Chicago / 3) Vancouver
+konb-0024 [Höga torn] I vilken stad står TV-tornet CN Tower? | 0) Montréal / 1) Vancouver / 2) Ottawa / 3) Toronto
+konb-0025 [Hotell] Vad ska hotellet Burj al-Arab i Dubai föreställa? | 0) Ett segel / 1) En palm / 2) En pärla / 3) En fyr
+konb-0026 [Gaudí] Vad heter Gaudís bostadshus i Barcelona som också kallas La Pedrera? | 0) Casa Batlló / 1) Casa Milà / 2) Casa Vicens / 3) Palau Güell
+konb-0027 [Kända hus] Vad växer ut genom fönstren på Hundertwasserhaus i Wien? | 0) Vinrankor / 1) Träd / 2) Bambu / 3) Solrosor
+konb-0028 [London 1851] Vem utformade Kristallpalatset i London till världsutställningen 1851? | 0) Isambard Kingdom Brunel / 1) Charles Barry / 2) John Nash / 3) Joseph Paxton
+konb-0029 [Broar] Vad kallas den typiska färgen på Golden Gate-bron? | 0) Pacific Red / 1) Golden Rust / 2) California Copper / 3) International Orange
+konb-0030 [Monument] Till minne av vilket slag lät Napoleon bygga Triumfbågen i Paris? | 0) Slaget vid Jena / 1) Slaget vid Borodino / 2) Slaget vid Marengo / 3) Slaget vid Austerlitz
+konb-0031 [Kyrkor och katedraler] Vilket århundrade påbörjades bygget av Notre-Dame i Paris? | 0) 900-talet / 1) 1300-talet / 2) 1100-talet / 3) 1400-talet
+konb-0032 [Renässansen] Vem konstruerade den stora kupolen på Florens domkyrka? | 0) Leon Battista Alberti / 1) Donato Bramante / 2) Lorenzo Ghiberti / 3) Filippo Brunelleschi
+konb-0033 [Renässansen] Vilken arkitekt ritade Villa Rotonda utanför Vicenza? | 0) Giulio Romano / 1) Jacopo Sansovino / 2) Andrea Palladio / 3) Baldassare Peruzzi
+konb-0034 [Slott i Frankrike] Vilken renässansgeni tros ha varit inblandad i utformningen av slottet Chambord? | 0) Michelangelo / 1) Rafael / 2) Donato Bramante / 3) Leonardo da Vinci
+konb-0035 [Mausoleer] Över vem lät Shah Jahan uppföra Taj Mahal? | 0) Sin mor / 1) Sin far Jahangir / 2) Sin dotter Jahanara / 3) Sin hustru Mumtaz Mahal
+konb-0036 [Moriskt] Vilken dynasti uppförde i huvudsak Alhambra i Granada? | 0) Umayyaderna / 1) Nasriddynastin / 2) Almohaderna / 3) Abbasiderna
+konb-0037 [Antikens Grekland] Vem var arkitekt bakom Parthenon på Akropolis? | 0) Fidias / 1) Perikles / 2) Vitruvius / 3) Iktinos
+konb-0038 [Pyramider] Vilken byggnad var världens högsta i över 3 800 år? | 0) Fyren på Faros / 1) Cheopspyramiden / 2) Kölnerdomen / 3) Chefrenpyramiden
+konb-0039 [Monument] Vilken finsk-amerikansk arkitekt formgav Gateway Arch i St. Louis? | 0) Eliel Saarinen / 1) Alvar Aalto / 2) Louis Kahn / 3) Eero Saarinen
+konb-0040 [Hotell] Vilken arkitekt ritade Marina Bay Sands i Singapore? | 0) Zaha Hadid / 1) Moshe Safdie / 2) Kisho Kurokawa / 3) Ole Scheeren
+konb-0041 [Bostäder] I vilken stad ligger bostadskomplexet Habitat 67? | 0) Toronto / 1) Montréal / 2) Québec / 3) Vancouver
+konb-0042 [Washington] Vilken antik byggnadstyp liknar Lincolnmonumentet i Washington? | 0) En romersk triumfbåge / 1) En egyptisk pyramid / 2) Ett grekiskt doriskt tempel / 3) Ett bysantinskt kupolkapell
+konb-0043 [London] Efter vem är konserthuset Royal Albert Hall i London uppkallat? | 0) Kung Albert I av Belgien / 1) Prins Albert av Monaco / 2) Prins Albert, drottning Victorias gemål / 3) Albert Einstein
+konb-0044 [Designklassiker] Vilken arkitekt ritade den klassiska röda brittiska telefonkiosken? | 0) Edwin Lutyens / 1) Charles Rennie Mackintosh / 2) Christopher Wren / 3) Giles Gilbert Scott
+konb-0045 [Svensk arkitektur] Vilken arkitekt ritade Stockholms stadsbibliotek vid Sveavägen? | 0) Ragnar Östberg / 1) Ivar Tengbom / 2) Gunnar Asplund / 3) Sigurd Lewerentz
+konb-0046 [Svensk arkitektur] Vilken arena i Stockholm var världens största sfäriska byggnad fram till 2023? | 0) Globen / 1) Hovet / 2) Tele2 Arena / 3) Friends Arena
+konb-0047 [Svenska kyrkor] I vilken stil är Lunds domkyrka byggd? | 0) Gotisk stil / 1) Barockstil / 2) Nygotisk stil / 3) Romansk stil
+konb-0048 [Svenska kyrkor] Vilken är Nordens största domkyrka? | 0) Nidarosdomen / 1) Lunds domkyrka / 2) Roskilde domkyrka / 3) Uppsala domkyrka
+konb-0049 [Svensk arkitektur] Vilken arkitekt ritade Konserthuset vid Hötorget i Stockholm? | 0) Ivar Tengbom / 1) Ragnar Östberg / 2) Carl Westman / 3) Isak Gustaf Clason
+konb-0050 [Svenska kyrkor] Vilken kyrka i Norrland flyttades i sin helhet till en ny stadskärna i augusti 2025? | 0) Gällivare kyrka / 1) Jukkasjärvi kyrka / 2) Kiruna kyrka / 3) Luleå domkyrka
+konb-0051 [Svenskt byggande] Vad kallas det svenska bostadsbyggnadsprogrammet åren 1965–1975? | 0) Miljonprogrammet / 1) Folkhemsbygget / 2) Egnahemsrörelsen / 3) Rekordåren
+konb-0052 [Svensk arkitektur] Vilken världsberömd arkitekt var först påtänkt som utställningsarkitekt för Stockholmsutställningen 1930? | 0) Walter Gropius / 1) Alvar Aalto / 2) Le Corbusier / 3) Frank Lloyd Wright
+konb-0053 [I huvudstaden] Vilken arkitekt ritade det nuvarande Stockholms slott efter branden 1697? | 0) Nicodemus Tessin den yngre / 1) Carl Hårleman / 2) Jean de la Vallée / 3) Erik Dahlbergh
+konb-0054 [I huvudstaden] Vilken spansk arkitekt ritade Moderna museets byggnad från 1998 på Skeppsholmen? | 0) Santiago Calatrava / 1) Rafael Moneo / 2) Ricardo Bofill / 3) Enric Miralles
+konb-0055 [Inredning] Vem grundade inredningsfirman Svenskt Tenn 1924? | 0) Märta Måås-Fjetterström / 1) Greta Magnusson Grossman / 2) Estrid Ericson / 3) Astrid Sampe
+konb-0056 [Möbler] Vem formgav Ikeas bokhylla Billy från 1979? | 0) Bruno Mathsson / 1) Carl Malmsten / 2) Ingvar Kamprad / 3) Gillis Lundgren
+konb-0057 [Porslin] Vilken formgivare skapade serviserna Berså och Spisa Ribb för Gustavsberg? | 0) Wilhelm Kåge / 1) Stig Lindberg / 2) Lisa Larson / 3) Carl-Harry Stålhane
+konb-0058 [Svensk form] Vilken svensk formgivare skapade stolen Eva i böjträ? | 0) Bruno Mathsson / 1) Carl Malmsten / 2) Yngve Ekström / 3) Sven Markelius
+konb-0059 [Industridesign] Vilken svensk industridesigner formgav både Saabs bilar och Hasselbladkameran? | 0) Sigvard Bernadotte / 1) Björn Envall / 2) Folke Ohlsson / 3) Sixten Sason
+konb-0060 [Svenska fotografer] Vilken svensk fotograf är känd för boken Ett barn blir till? | 0) Christer Strömholm / 1) Lennart Nilsson / 2) Pål-Nils Nilsson / 3) Hans Hammarskiöld
+konb-0061 [Kameror] Vilket företag föreslog att Victor Hasselblads kamera skulle få namnet Hasselblad? | 0) Leica / 1) Kodak / 2) Zeiss / 3) Agfa
+konb-0062 [Nordisk arkitektur] Vilket norskt arkitektkontor ritade Operahuset i Oslo? | 0) Snøhetta / 1) Henning Larsen / 2) BIG / 3) White arkitekter
+konb-0063 [Nordisk arkitektur] Från vilket land kom arkitektkontoret som ritade det nya biblioteket i Alexandria? | 0) Norge / 1) Danmark / 2) Finland / 3) Sverige
+konb-0064 [Finsk arkitektur] Vilken arkitekt ritade Finlandiahuset i Helsingfors? | 0) Eliel Saarinen / 1) Alvar Aalto / 2) Juha Leiviskä / 3) Reima Pietilä
+konb-0065 [Finsk arkitektur] Vad är speciellt med Tempelplatsens kyrka i Helsingfors? | 0) Den är insprängd i berget / 1) Den är byggd helt av is / 2) Den flyter på en pråm / 3) Den saknar tak
+konb-0066 [Isländskt] I vilken stad står kyrkan Hallgrímskirkja? | 0) Akureyri / 1) Tórshavn / 2) Reykjavik / 3) Bergen
+konb-0067 [Isländskt] Vilken konstnär samarbetade med arkitekterna kring konserthuset Harpa i Reykjavik? | 0) Björk / 1) Erró / 2) Olafur Eliasson / 3) Ragnar Kjartansson
+konb-0068 [Nordisk arkitektur] Vad kallas medeltida norska träkyrkor som Urnes och Borgund? | 0) Timmerkyrkor / 1) Bulkyrkor / 2) Stavkyrkor / 3) Korsvirkeskyrkor
+konb-0069 [Dansk design] Hur många ben hade Arne Jacobsens stol Myran i sitt första utförande? | 0) Tre / 1) Två / 2) Fyra / 3) Fem
+konb-0070 [Dansk design] Vilken dansk formgivare skapade 1960 en stol i plast gjuten i ett enda stycke? | 0) Arne Jacobsen / 1) Hans J. Wegner / 2) Verner Panton / 3) Finn Juhl
+konb-0071 [Dansk design] Vilken dansk formgivare gav sina initialer åt de klassiska PH-lamporna? | 0) Peter Hvidt / 1) Poul Kjærholm / 2) Piet Hein / 3) Poul Henningsen
+konb-0072 [Finsk design] Vilken arkitekt formgav glasvasen Savoy år 1936? | 0) Tapio Wirkkala / 1) Alvar Aalto / 2) Kaj Franck / 3) Timo Sarpaneva
+konb-0073 [Finsk design] Från vilket land kommer formgivaren Eero Aarnio, känd för plastfåtöljer som Bubblan? | 0) Danmark / 1) Italien / 2) Nederländerna / 3) Finland
+konb-0074 [Typsnitt] Vilket land har gett namn åt typsnittet Helvetica? | 0) Schweiz / 1) Sverige / 2) Nederländerna / 3) Belgien
+konb-0075 [Typsnitt] Efter vilken tidning har typsnittet Times New Roman fått sitt namn? | 0) The Times / 1) The Guardian / 2) The New York Times / 3) Financial Times
+konb-0076 [Typsnitt] För vilket företag skapades typsnittet Comic Sans 1994? | 0) Apple / 1) Adobe / 2) IBM / 3) Microsoft
+konb-0077 [Typsnitt] Från vilket land kom typografen som gett namn åt typsnittet Garamond? | 0) Frankrike / 1) Italien / 2) Nederländerna / 3) Tyskland
+konb-0078 [Grafisk design] Vem formgav Londons klassiska tunnelbanekarta 1931? | 0) Edward Johnston / 1) Frank Pick / 2) Harry Beck / 3) Eric Gill
+konb-0079 [Grafisk design] Vilken grafisk designer skapade logotypen I ♥ NY? | 0) Milton Glaser / 1) Paul Rand / 2) Saul Bass / 3) Andy Warhol
+konb-0080 [Grafisk design] Vilken amerikansk grafiker skapade logotyper för bland andra IBM, UPS och ABC? | 0) Milton Glaser / 1) Paul Rand / 2) Saul Bass / 3) Massimo Vignelli
+konb-0081 [Grafisk design] Vilken grafisk designer blev stilbildande med sina titelsekvenser för filmer? | 0) Paul Rand / 1) Milton Glaser / 2) Saul Bass / 3) Alvin Lustig
+konb-0082 [Grafisk design] Vem formgav de berömda piktogrammen för sommar-OS 1972 i München? | 0) Dieter Rams / 1) Max Bill / 2) Otl Aicher / 3) Adrian Frutiger
+konb-0083 [Symboler] Vem skapade den gula smileyn 1963? | 0) Milton Glaser / 1) Paul Rand / 2) Harvey Ball / 3) Charles Schulz
+konb-0084 [Grafisk design] Vad är Pantone Matching System? | 0) Ett typsnittsbibliotek / 1) Ett färgsystem / 2) Ett pappersformat / 3) Ett bildformat för webben
+konb-0085 [Möbelklassiker] Vilken teknik använde Michael Thonet för sina berömda caféstolar? | 0) Stålrör / 1) Formgjuten plast / 2) Böjträ / 3) Rotting
+konb-0086 [Möbelklassiker] Vilken nederländsk formgivare skapade Röd och blå stol 1918? | 0) Gerrit Rietveld / 1) Piet Mondrian / 2) Theo van Doesburg / 3) Mart Stam
+konb-0087 [Designföremål] Vad är Philippe Starcks berömda Juicy Salif? | 0) En stol / 1) En bordslampa / 2) En citruspress / 3) En vattenkokare
+konb-0088 [Designföremål] Från vilket land kommer designföretaget Alessi? | 0) Italien / 1) Frankrike / 2) Spanien / 3) Schweiz
+konb-0089 [Industridesign] För vilket företag var Dieter Rams chefsdesigner i över 30 år? | 0) Siemens / 1) Bosch / 2) Braun / 3) AEG
+konb-0090 [Industridesign] Vilken brittisk formgivare är känd för att ha designat Apples iMac och iPod? | 0) Jony Ive / 1) James Dyson / 2) Marc Newson / 3) Jasper Morrison
+konb-0091 [Industridesign] Vilken industridesigner formgav Lucky Strike-paketet och Greyhoundbussarna? | 0) Raymond Loewy / 1) Henry Dreyfuss / 2) Norman Bel Geddes / 3) Walter Dorwin Teague
+konb-0092 [Italiensk design] För vilket företag designade Ettore Sottsass reseskrivmaskinen Valentine? | 0) Fiat / 1) Pirelli / 2) Olivetti / 3) Alessi
+konb-0093 [Möbelklassiker] Vilket amerikanskt formgivarpar hette Charles och Ray i förnamn? | 0) Saarinen / 1) Nelson / 2) Eames / 3) Bertoia
+konb-0094 [Möbelklassiker] Vilket material använde Marcel Breuer i sina banbrytande möbler på 1920-talet? | 0) Böjträ / 1) Formgjuten plast / 2) Glasfiber / 3) Stålrör
+konb-0095 [Designhistoria] Vilken rörelse var William Morris en av förgrundsfigurerna i? | 0) Art déco / 1) Bauhaus / 2) Arts and Crafts / 3) Wiener Werkstätte
+konb-0096 [Designhistoria] I vilken stad föddes arkitekten och formgivaren Charles Rennie Mackintosh? | 0) Edinburgh / 1) Glasgow / 2) Dublin / 3) Manchester
+konb-0097 [Designhistoria] Vilket material är Louis Comfort Tiffany främst känd för att ha arbetat med? | 0) Silver / 1) Keramik / 2) Gjutjärn / 3) Glas
+konb-0098 [Juveler] Åt vem gjorde Peter Carl Fabergé och hans firma de berömda juvelbesatta påskäggen? | 0) Den brittiske kungen / 1) Den franske kejsaren / 2) Den osmanske sultanen / 3) Den ryske tsaren
+konb-0099 [Designhistoria] Vad angrep arkitekten Adolf Loos i sin polemiska skrift från 1908? | 0) Ornament / 1) Betong / 2) Skyskrapor / 3) Starka färger
+konb-0100 [Industridesign] För vilket tyskt företag skapade Peter Behrens en av de första enhetliga företagsprofilerna? | 0) AEG / 1) Siemens / 2) Krupp / 3) Bosch
+konb-0101 [Svensk-amerikanskt] Vilken svensk glasingenjör står på patentet för Coca-Colas klassiska flaska från 1915? | 0) Gustaf Dalén / 1) Carl Edvard Johansson / 2) Alexander Samuelson / 3) Alexander Lagerman
+konb-0102 [Bauhaus] Till vilken stad flyttade designskolan Bauhaus år 1925? | 0) Berlin / 1) München / 2) Stuttgart / 3) Dessau
+konb-0103 [Bauhaus] Vilket år stängdes designskolan Bauhaus? | 0) 1925 / 1) 1933 / 2) 1939 / 3) 1945
+konb-0104 [Kända citat] Vilken arkitekt förknippas med parollen Less is more? | 0) Le Corbusier / 1) Walter Gropius / 2) Ludwig Mies van der Rohe / 3) Frank Lloyd Wright
+konb-0105 [Kända citat] Vilken arkitekt förknippas med principen att formen ska följa funktionen? | 0) Louis Sullivan / 1) Adolf Loos / 2) Le Corbusier / 3) Walter Gropius
+konb-0106 [Pseudonymer] Vad hette arkitekten Le Corbusier egentligen? | 0) Charles-Édouard Jeanneret / 1) Pierre Jeanneret / 2) Auguste Perret / 3) Robert Mallet-Stevens
+konb-0107 [Modernism] I vilken stad står Le Corbusiers första och mest kända Unité d'Habitation? | 0) Lyon / 1) Nantes / 2) Marseille / 3) Bordeaux
+konb-0108 [Arkitekturstilar] Vad betyder franskans béton brut, som tros ha gett namn åt brutalismen? | 0) Brutal sten / 1) Grov puts / 2) Bränt tegel / 3) Rå betong
+konb-0109 [Gotiken] Vad kallas bågarna som för över valvens tryck till fristående stöd på gotiska kyrkor? | 0) Strävbågar / 1) Spetsbågar / 2) Kryssvalv / 3) Rundbågar
+konb-0110 [Gotiken] Vad kallas det stora runda fönstret med glasmålningar i gotiska kyrkofasader? | 0) Lanternin / 1) Rosettfönster / 2) Lunett / 3) Triforium
+konb-0111 [Arkitekturstilar] Vilken arkitekturstil kallas ibland rundbågestilen? | 0) Gotik / 1) Romansk stil / 2) Barock / 3) Renässans
+konb-0112 [Arkitekturstilar] Vilken stil har fått sitt namn av franskans rocaille, oregelbunden klippformation? | 0) Rokoko / 1) Barock / 2) Manierism / 3) Empir
+konb-0113 [Arkitekturstilar] Vilket år hölls utställningen i Paris som gett stilen art déco dess namn? | 0) 1889 / 1) 1900 / 2) 1925 / 3) 1937
+konb-0114 [Arkitekturstilar] Vilken filosof inspirerade arkitekturriktningen dekonstruktivism? | 0) Jacques Derrida / 1) Michel Foucault / 2) Jean-Paul Sartre / 3) Roland Barthes
+konb-0115 [Arkitekturpriser] Vilket pris brukar räknas som arkitekturens motsvarighet till Nobelpriset? | 0) Stirlingpriset / 1) Aga Khan-priset / 2) Pritzkerpriset / 3) RIBA:s guldmedalj
+konb-0116 [Arkitekturpriser] Vem blev 2004 den första kvinnan att få Pritzkerpriset? | 0) Kazuyo Sejima / 1) Denise Scott Brown / 2) Anne Lacaton / 3) Zaha Hadid
+konb-0117 [Japansk arkitektur] Vilket material förknippas främst med den japanske arkitekten Tadao Ando? | 0) Bambu / 1) Papp / 2) Cederträ / 3) Obehandlad betong
+konb-0118 [Japansk arkitektur] Vilket ovanligt byggmaterial är den japanske arkitekten Shigeru Ban känd för? | 0) Is / 1) Bambu / 2) Papp / 3) Glasfiber
+konb-0119 [Jugend] Vad formgav Hector Guimard i Paris kring sekelskiftet 1900? | 0) Gatlyktor vid Seine / 1) Tunnelbanenedgångar / 2) Eiffeltornets hissar / 3) Parkbänkar i Tuilerierna
+konb-0120 [Antiken] Vilken romersk arkitekt skrev verket De architectura? | 0) Apollodoros / 1) Plinius den äldre / 2) Agrippa / 3) Vitruvius
+konb-0121 [Antiken] Vilken kolonnordning känns igen på kapitäl med akantusblad? | 0) Dorisk / 1) Jonisk / 2) Toskansk / 3) Korintisk
+konb-0122 [Antiken] Vad kallas en kvinnoskulptur som bär upp ett tak i stället för en kolonn? | 0) Atlant / 1) Karyatid / 2) Kapitäl / 3) Sfinx
+konb-0123 [Moské och tempel] Vad kallas tornet vid en moské varifrån man kallar till bön? | 0) Minaret / 1) Mihrab / 2) Kupol / 3) Minbar
+konb-0124 [Moské och tempel] Vad kallas de pyramidliknande tempelbyggnaderna i det gamla Mesopotamien? | 0) Stupor / 1) Pagoder / 2) Ziqqurater / 3) Mastabor
+konb-0125 [Korsvirke] Vad kallas byggtekniken med en stomme av korsande träbjälkar och utfyllda fack? | 0) Knuttimring / 1) Skiftesverk / 2) Korsvirke / 3) Resvirke
+konb-0126 [Modehus] Vilken modeskapare lanserade den lilla svarta klänningen 1926? | 0) Coco Chanel / 1) Elsa Schiaparelli / 2) Christian Dior / 3) Jeanne Lanvin
+konb-0127 [Parfym] Vilket år lanserade Coco Chanel parfymen Chanel No 5? | 0) 1921 / 1) 1905 / 2) 1936 / 3) 1947
+konb-0128 [Modehus] Vad kallades Christian Diors banbrytande kollektion från 1947? | 0) The New Look / 1) Le Smoking / 2) The Sack Dress / 3) Swinging London
+konb-0129 [Modeskapare] I vilket land föddes modeskaparen Yves Saint Laurent? | 0) Marocko / 1) Algeriet / 2) Tunisien / 3) Frankrike
+konb-0130 [Haute couture] Hur gammal var Yves Saint Laurent när han efterträdde Christian Dior som chef för modehuset 1957? | 0) 18 år / 1) 26 år / 2) 21 år / 3) 33 år
+konb-0131 [Mode och film] Vilken skådespelerska var Hubert de Givenchys musa och klädde sig i hans modeller i flera filmer? | 0) Audrey Hepburn / 1) Grace Kelly / 2) Marilyn Monroe / 3) Brigitte Bardot
+konb-0132 [Modehus] Vilket modehus tog Karl Lagerfeld över som chefsdesigner 1983? | 0) Dior / 1) Givenchy / 2) Chanel / 3) Yves Saint Laurent
+konb-0133 [Italienskt mode] Vad tänkte Giorgio Armani först utbilda sig till innan han gick in i modebranschen? | 0) Arkitekt / 1) Läkare / 2) Advokat / 3) Kock
+konb-0134 [Italienskt mode] I vilken stad öppnade Valentino sin första studio 1959? | 0) Milano / 1) Rom / 2) Florens / 3) Paris
+konb-0135 [Italienskt mode] I vilken stad grundade Guccio Gucci sitt modehus 1921? | 0) Milano / 1) Rom / 2) Florens / 3) Venedig
+konb-0136 [Italienskt mode] I vilken stad har modehuset Dolce & Gabbana sitt huvudkontor? | 0) Rom / 1) Palermo / 2) Florens / 3) Milano
+konb-0137 [Väskor] Vilket modehus tillverkar handväskorna Birkin och Kelly? | 0) Hermès / 1) Chanel / 2) Louis Vuitton / 3) Gucci
+konb-0138 [Brittiskt mode] Vem skapade den klassiska trenchcoaten? | 0) Charles Macintosh / 1) John Barbour / 2) Thomas Burberry / 3) Henry Poole
+konb-0139 [Jeans] Vilket år fick Levi Strauss och Jacob Davis patent på nitförstärkta byxor? | 0) 1873 / 1) 1849 / 2) 1901 / 3) 1920
+konb-0140 [Jeans] Från vilken fransk stad har tyget denim fått sitt namn? | 0) Nîmes / 1) Lyon / 2) Nantes / 3) Nice
+konb-0141 [Swinging sixties] Vilken brittisk modeskapare förknippas med minikjolen på 1960-talet? | 0) Vivienne Westwood / 1) Mary Quant / 2) Laura Ashley / 3) Stella McCartney
+konb-0142 [Brittiskt mode] Vilken modeskapare förknippades på 1970-talet med punken och Sex Pistols? | 0) Mary Quant / 1) Alexander McQueen / 2) Vivienne Westwood / 3) Jean-Paul Gaultier
+konb-0143 [Brittiskt mode] På vilken berömd skräddargata i London utbildade sig Alexander McQueen? | 0) Carnaby Street / 1) Savile Row / 2) Bond Street / 3) Jermyn Street
+konb-0144 [Modeskapare] Från vilket land kom modeskaparen Cristóbal Balenciaga? | 0) Italien / 1) Portugal / 2) Argentina / 3) Spanien
+konb-0145 [Modehistoria] Vilket plagg är Paul Poiret känd för att ha befriat kvinnor från till vardags? | 0) Hatten / 1) Handskarna / 2) Den långa kjolen / 3) Korsetten
+konb-0146 [Skor] Vilken italiensk skodesigner introducerade kilklacken? | 0) Manolo Blahnik / 1) Christian Louboutin / 2) Roger Vivier / 3) Salvatore Ferragamo
+konb-0147 [Skor] Vad känns skor från Christian Louboutin igen på? | 0) Guldfärgade klackar / 1) Röda sulor / 2) Blå skosnören / 3) Leopardmönstrat foder
+konb-0148 [Badmode] Vem presenterade baddräkten bikini i juli 1946? | 0) Louis Réard / 1) Coco Chanel / 2) Christian Dior / 3) Pierre Cardin
+konb-0149 [Hattar] I vilket land tillverkades panamahatten ursprungligen? | 0) Panama / 1) Colombia / 2) Mexiko / 3) Ecuador
+konb-0150 [Modetermer] Vad kallas den högsta formen av sömnadskonst, med måttsydda plagg från exklusiva modehus? | 0) Prêt-à-porter / 1) Haute couture / 2) Fast fashion / 3) Konfektion
+konb-0151 [Modetermer] Vad betyder det franska modeuttrycket prêt-à-porter? | 0) Gjord för hand / 1) Ny säsong / 2) Färdig att bära / 3) Bara för kvällen
+konb-0152 [Modetidningar] Vilket år grundades modetidningen Vogue i New York? | 0) 1892 / 1) 1867 / 2) 1913 / 3) 1936
+konb-0153 [Modehistoria] Vilken konstriktning påverkade Elsa Schiaparellis modeskapande allt mer? | 0) Kubismen / 1) Impressionismen / 2) Surrealismen / 3) Futurismen
+konb-0154 [Modeskapare] Vilken av dessa modedesigner är dotter till en av medlemmarna i The Beatles? | 0) Stella Tennant / 1) Stella McCartney / 2) Phoebe Philo / 3) Victoria Beckham
+konb-0155 [Modeikoner] Vilken brittisk fotomodell var en av 1960-talets mest kända och gjorde den mycket smala kroppen till ett ideal? | 0) Jean Shrimpton / 1) Kate Moss / 2) Twiggy / 3) Naomi Campbell
+konb-0156 [Folkdräkter] Vad heter det rutiga ylletyget i den skotska höglandsdräkten? | 0) Tweed / 1) Paisley / 2) Harristweed / 3) Tartan
+konb-0157 [Svenskt mode] Vad står ACNE för i klädmärket Acne Studios enligt dess chefsdesigner? | 0) Ambition to Create Novel Expressions / 1) A Clothing Network Experiment / 2) Art, Culture, Nature, Elegance / 3) Alternative Clothing for New Europe
+konb-0158 [Svenskt mode] I vilken stad grundades jeansföretaget Nudie Jeans 2001? | 0) Stockholm / 1) Malmö / 2) Borås / 3) Göteborg
+konb-0159 [Fotohistoria] Vilket år presenterades Daguerres fotografiska uppfinning för Franska vetenskapsakademin? | 0) 1801 / 1) 1826 / 2) 1839 / 3) 1861
+konb-0160 [Fotohistoria] Vad betyder ordet fotografi ungefär, utifrån grekiskan? | 0) Att skriva med ljus / 1) Att se på avstånd / 2) Att frysa tiden / 3) Att fånga skuggor
+konb-0161 [Kameror] Vem grundade Polaroid och utvecklade direktbildskameran? | 0) Edwin Land / 1) George Eastman / 2) Oskar Barnack / 3) Victor Hasselblad
+konb-0162 [Kameror] Vem utvecklade den första Leica-kameran, den så kallade Ur-Leican? | 0) Oskar Barnack / 1) Ernst Leitz / 2) Carl Zeiss / 3) Ernst Abbe
+konb-0163 [Kameran] Vad kallas anordningen i en kamera som reglerar hur mycket ljus som släpps in? | 0) Slutare / 1) Bländare / 2) Sökare / 3) Objektivlock
+konb-0164 [Kameran] Vad kallas den estetiska kvaliteten hos det suddiga partiet i en bild som inte är i fokus? | 0) Vinjettering / 1) Brus / 2) Bokeh / 3) Kornighet
+konb-0165 [Kameran] I hur många delar delar man bilden enligt tredjedelsregeln? | 0) Sex / 1) Fyra / 2) Tolv / 3) Nio
+konb-0166 [Kända fotografer] Vilken fotograf är känd för sina svartvita bilder från Yosemite nationalpark? | 0) Edward Weston / 1) Walker Evans / 2) Ansel Adams / 3) Alfred Stieglitz
+konb-0167 [Bildbyråer] Vilken bildbyrå grundades 1947 av bland andra Robert Capa och Henri Cartier-Bresson? | 0) Getty Images / 1) Associated Press / 2) Corbis / 3) Magnum Photos
+konb-0168 [Krigsfotografer] Vilket land föddes krigsfotografen Robert Capa i, ursprungligen under namnet Endre Friedmann? | 0) Ungern / 1) Polen / 2) Österrike / 3) Tjeckoslovakien
+konb-0169 [Ikoniska bilder] Vilken fotograf tog bilden Migrant Mother 1936? | 0) Dorothea Lange / 1) Walker Evans / 2) Margaret Bourke-White / 3) Diane Arbus
+konb-0170 [Kända fotografer] Vilken porträttfotograf har arbetat för Rolling Stone, Vanity Fair och Vogue? | 0) Diane Arbus / 1) Annie Leibovitz / 2) Cindy Sherman / 3) Nan Goldin
+konb-0171 [Modefoto] Vilken modefotograf arbetade för Harper's Bazaar från 1945 och för Vogue från 1966? | 0) Richard Avedon / 1) Helmut Newton / 2) Irving Penn / 3) Cecil Beaton
+konb-0172 [Fotokonst] Vilken amerikansk fotograf hade en viktig roll i dadaismen och surrealismen? | 0) Man Ray / 1) Alfred Stieglitz / 2) Edward Steichen / 3) Walker Evans
+konb-0173 [Fotohistoria] Vad ville man avgöra med Eadweard Muybridges berömda bildserie av en galopperande häst? | 0) Hur snabbt en häst kan springa / 1) Hur långt ett galoppsprång är / 2) Om alla hovar lämnar marken samtidigt / 3) Vilket ben hästen sätter ned först
+konb-0174 [Ikoniska bilder] Vilken fotograf tog bilden V-J Day in Times Square, där en sjöman kysser en främling? | 0) Alfred Eisenstaedt / 1) Robert Doisneau / 2) Robert Capa / 3) Joe Rosenthal
+konb-0175 [Ikoniska bilder] Framför vilken byggnad kysser paret i Robert Doisneaus berömda fotografi Le baiser de l'hôtel de ville? | 0) Paris stadshus / 1) Eiffeltornet / 2) Notre-Dame / 3) Louvren
+konb-0176 [Ikoniska bilder] Vilken fotograf vann Pulitzerpriset för bilden av flagghissningen på Iwo Jima 1945? | 0) Robert Capa / 1) Alfred Eisenstaedt / 2) Joe Rosenthal / 3) Eddie Adams
+konb-0177 [Fotokonst] Vilken amerikansk fotokonstnär använder ofta sig själv som modell i sina bildserier? | 0) Diane Arbus / 1) Cindy Sherman / 2) Nan Goldin / 3) Annie Leibovitz
+konb-0178 [Gatufoto] Vilket yrke hade gatufotografen Vivian Maier under omkring 40 år i Chicago? | 0) Sjuksköterska / 1) Lärare / 2) Bibliotekarie / 3) Barnflicka
+konb-0179 [Kända fotografer] Från vilket land kom fotografen Sebastião Salgado? | 0) Brasilien / 1) Portugal / 2) Argentina / 3) Chile
+konb-0180 [Kända fotografer] Vilken målare var gift med fotografen Alfred Stieglitz? | 0) Frida Kahlo / 1) Mary Cassatt / 2) Georgia O'Keeffe / 3) Tamara de Lempicka
+konb-0181 [Krigsfotografer] Vilket krig dokumenterade fotografen Mathew Brady med sin grupp av fotografer? | 0) Krimkriget / 1) Första världskriget / 2) Amerikanska inbördeskriget / 3) Boerkriget
+konb-0182 [Krigsfotografer] Vilket krig fotograferade britten Roger Fenton 1855? | 0) Amerikanska inbördeskriget / 1) Krimkriget / 2) Boerkriget / 3) Fransk-tyska kriget
+konb-0183 [Pressfoto] I vilken stad har organisationen World Press Photo sitt säte? | 0) Amsterdam / 1) Genève / 2) London / 3) New York
+konb-0184 [Pressfoto] Vilken svensk fotograf vann World Press Photo of the Year 2013? | 0) Anders Petersen / 1) Lars Tunbjörk / 2) Paul Hansen / 3) JH Engström
+konb-0185 [Fotokonst] Vilken ungersk-fransk fotograf slog igenom 1932 med boken Paris de nuit om Paris nattliv? | 0) André Kertész / 1) Robert Doisneau / 2) Brassaï / 3) Henri Cartier-Bresson
+konb-0186 [Fotokonst] Vilken pseudonym använde fotografen Arthur Fellig, känd för sina nattliga brottsplatsbilder i New York? | 0) Brassaï / 1) Nadar / 2) Man Ray / 3) Weegee
+konb-0187 [Romarriket] Vad kallas den runda öppningen mitt i Pantheons kupol i Rom? | 0) Lanternin / 1) Apsis / 2) Oculus / 3) Tympanon
+konb-0188 [Operahus] Vilket år invigdes operahuset i Sydney? | 0) 1959 / 1) 1973 / 2) 1966 / 3) 1988
+konb-0189 [Moriskt] Vilken byggnad i Córdoba är i dag katedral men var tidigare moské? | 0) Giralda / 1) Alcázar / 2) Alhambra / 3) Mezquita
+konb-0190 [Moderna museer] Vad är speciellt med Centre Pompidous fasader i Paris? | 0) Rören sitter på byggnadens utsida / 1) Byggnaden saknar fönster / 2) Fasaden är helt täckt av växter / 3) Byggnaden ligger under jord
+konb-0191 [Broar] Vilken sorts butiker är bron Ponte Vecchio i Florens känd för? | 0) Bokhandlare / 1) Guldsmeder / 2) Fiskhandlare / 3) Apotek
+konb-0192 [Japansk arkitektur] Vad är Guldpaviljongen Kinkaku-ji i Kyoto klädd med? | 0) Kopparplåt / 1) Gult kakel / 2) Bladguld / 3) Mässing
+konb-0193 [Moské och tempel] Vad heter Blå moskén i Istanbul officiellt? | 0) Süleymaniye-moskén / 1) Fatih-moskén / 2) Sultan Ahmed-moskén / 3) Nya moskén
+konb-0194 [Moské och tempel] I vilken stad står den muslimska helgedomen Klippdomen? | 0) Mecka / 1) Jerusalem / 2) Damaskus / 3) Kairo
+konb-0195 [New York] Vad hette Flatiron Building i New York tidigare? | 0) Woolworth Building / 1) Fuller Building / 2) Singer Building / 3) Times Building
+konb-0196 [Bryssel] Vad föreställer Atomium i Bryssel? | 0) En järnkristall / 1) En kolmolekyl / 2) En vattenmolekyl / 3) En uranatom
+konb-0197 [New York] Hur många våningar har Empire State Building? | 0) 86 / 1) 102 / 2) 110 / 3) 124
+konb-0198 [Moskva] Vid vilket torg i Moskva står Vasilijkatedralen? | 0) Röda torget / 1) Manegetorget / 2) Pusjkintorget / 3) Lubjankatorget
+konb-0199 [Chicago] Vad hette Willis Tower i Chicago fram till 2009? | 0) John Hancock Center / 1) Aon Center / 2) Sears Tower / 3) Trump Tower
+konb-0200 [New York] Vilket namn hade One World Trade Center under planeringen? | 0) Freedom Tower / 1) Liberty Tower / 2) Memorial Tower / 3) Unity Tower
+konb-0201 [Londons silhuett] Vilken arkitekt ritade Lloyd's building i London, känd för sin high tech-design? | 0) Richard Rogers / 1) Norman Foster / 2) Renzo Piano / 3) James Stirling
+konb-0202 [Ingenjörskonst] Vem utformade den inre stommen till Frihetsgudinnan i New York? | 0) Auguste Bartholdi / 1) John Roebling / 2) Richard Morris Hunt / 3) Gustave Eiffel
+konb-0203 [Italiensk design] Vilket höghus i Milano är ett av arkitekten Giò Pontis mest kända verk? | 0) Torre Velasca / 1) Bosco Verticale / 2) Pirellihöghuset / 3) Torre Unicredit
+konb-0204 [Möbelklassiker] Från vilket land kom arkitekten och formgivaren Eileen Gray? | 0) Skottland / 1) Irland / 2) Kanada / 3) Australien
+konb-0205 [Bauhaus] Vilket material arbetade Bauhausformgivaren Marianne Brandt främst med? | 0) Metall / 1) Textil / 2) Keramik / 3) Glas
+konb-0206 [Norsk design] Vilken norsk formgivare skapade barnstolen Tripp Trapp 1972? | 0) Hans Brattrud / 1) Ingmar Relling / 2) Sven Ivar Dysthe / 3) Peter Opsvik
+konb-0207 [Modehus] Vilket italienskt modehus var Karl Lagerfeld chefsdesigner för fram till sin död 2019, vid sidan av Chanel? | 0) Gucci / 1) Fendi / 2) Prada / 3) Versace
+konb-0208 [Modehus] Vad sålde Louis Vuitton främst i mitten av 1800-talet? | 0) Hattar och handskar / 1) Kofferter och väskor / 2) Skor och bälten / 3) Parfymer och tvål
+konb-0209 [Brittiskt mode] Vilket vattentåligt tyg uppfann Thomas Burberry 1880? | 0) Tweed / 1) Poplin / 2) Denim / 3) Gabardin
+konb-0210 [Ytterplagg] Vad har fått sitt namn efter den skotske kemisten Charles Macintosh? | 0) En typ av regnrock / 1) En typ av stövel / 2) En typ av paraply / 3) En typ av hatt
+konb-0211 [Folkdräkter] Vilken traditionell klädsel bärs av kvinnor i Sydtyskland och Österrike? | 0) Dirndl / 1) Lederhosen / 2) Kilt / 3) Sarafan
+konb-0212 [Folkdräkter] Ungefär hur långt är tygstycket i en traditionell sari? | 0) 1–2 meter / 1) 10–12 meter / 2) Omkring 20 meter / 3) 4–7 meter
+konb-0213 [Japanskt mode] Till vilken stad flyttade Kenzo Takada 1964 efter sin modeutbildning i Tokyo? | 0) London / 1) Paris / 2) New York / 3) Milano
+konb-0214 [Modeskapare] I vilket land föddes modeskaparen Pierre Cardin? | 0) Italien / 1) Frankrike / 2) Belgien / 3) Schweiz
+konb-0215 [Modeskapare] Vad heter Gianni Versaces syster, som ärvde en del av modehuset 1997? | 0) Donatella Versace / 1) Allegra Versace / 2) Santo Versace / 3) Francesca Versace
+konb-0216 [Fotografer] I vilket land föddes fotografen Edward Steichen? | 0) Tyskland / 1) Luxemburg / 2) Belgien / 3) Nederländerna
+konb-0217 [Fotografer] Vad arbetade fotografen Lee Miller som innan hon själv började fotografera? | 0) Sjuksköterska / 1) Fotomodell / 2) Journalist / 3) Skådespelare
+konb-0218 [Stockholms city] Vilket smeknamn fick de fem Hötorgsskraporna i Stockholm? | 0) De fem systrarna / 1) De fem fingrarna / 2) De fem trumpetstötarna / 3) De fem tornen
+konb-0219 [Stockholms city] Vilken arkitekt ritade Kulturhuset vid Sergels torg i Stockholm? | 0) Sven Markelius / 1) Ralph Erskine / 2) Peter Celsing / 3) Gunnar Asplund
+konb-0220 [Designmuseer] I vilken stad ligger designmuseet Röhsska museet? | 0) Malmö / 1) Göteborg / 2) Stockholm / 3) Uppsala
+konb-0221 [Kunglig design] Vilken svensk prins blev internationellt erkänd som industridesigner? | 0) Prins Eugen / 1) Carl Johan Bernadotte / 2) Lennart Bernadotte / 3) Sigvard Bernadotte
+konb-0222 [Keramik] Vilken svensk keramiker är känd för figurserierna Adventsbarn och Lilla zoo? | 0) Signe Persson-Melin / 1) Marianne Westman / 2) Lisa Larson / 3) Hertha Bengtson
+konb-0223 [Möbler] Vilken möbelarkitekt grundade en verkstadsskola som år 2000 blev en del av Linköpings universitet? | 0) Carl Malmsten / 1) Bruno Mathsson / 2) Josef Frank / 3) Axel Einar Hjorth
+konb-0224 [Glasriket] Vad var Orrefors från början, innan glasbruket grundades 1898? | 0) Ett pappersbruk / 1) En kvarn / 2) Ett sågverk / 3) Ett järnbruk
+konb-0225 [Mode] Vilket plagg räknas Levi Strauss som skapare av? | 0) Trenchcoaten / 1) Pikétröjan / 2) Jeans / 3) Kavajen
+konb-0226 [Paris] Vilket material är Eiffeltornet byggt av? | 0) Betong / 1) Järn / 2) Trä / 3) Aluminium
+konb-0227 [Fotografi] Vad kallas ett fotografiskt självporträtt, ofta taget med mobiltelefon? | 0) Snapshot / 1) Polaroid / 2) Selfie / 3) Porträttläge
+konb-0228 [Kyrkor och katedraler] Vilken stil var Notre-Dame i Paris ett av de första exemplen på? | 0) Barocken / 1) Gotiken / 2) Renässansen / 3) Romansk stil
+konb-0229 [Kameror] Vilket varumärke har blivit synonymt med direktbildskameror? | 0) Polaroid / 1) Kodak / 2) Leica / 3) Nikon
+konb-0230 [Modehus] Från vilket land kom modeskaparen Coco Chanel? | 0) Frankrike / 1) Italien / 2) Belgien / 3) Schweiz
+konb-0231 [Finsk design] Från vilket land kommer textil- och designföretaget Marimekko? | 0) Sverige / 1) Danmark / 2) Norge / 3) Finland
+konb-0232 [Glas och järn] Av vilka material var Kristallpalatset i London byggt? | 0) Gjutjärn och glas / 1) Sten och trä / 2) Tegel och marmor / 3) Betong och stål
+konb-0233 [Tempel] Vilken religion förknippas pagoder främst med? | 0) Hinduism / 1) Buddhism / 2) Islam / 3) Judendom
+konb-0234 [Bostäder] Vad är en igloo byggd av? | 0) Lera / 1) Djurhudar / 2) Snö / 3) Drivved
+konb-0235 [Bostäder] Vad kallas den traditionella samiska bostaden? | 0) Jurta / 1) Kåta / 2) Tipi / 3) Igloo
+konb-0236 [Bostäder] Vad kallas det slags tält som nomadfolk i bland annat Mongoliet använder som bostad? | 0) Kåta / 1) Tipi / 2) Wigwam / 3) Jurta
+konb-0237 [Fotografi] Vad kallas en bild som visar en obruten vy över ett stort område i vid vinkel? | 0) Makrobild / 1) Silhuett / 2) Porträtt / 3) Panorama
+konb-0238 [Skor] Vad kallas en lång, smal skoklack på damskor? | 0) Kilklack / 1) Stilettklack / 2) Blockklack / 3) Kubanklack
+konb-0239 [Modetermer] Vad kallas det smala podium som modellerna går på vid modevisningar? | 0) Catwalk / 1) Paddock / 2) Backstage / 3) Foajé
+konb-0240 [Jeans] Av vilket tyg tillverkas jeans traditionellt? | 0) Denim / 1) Tweed / 2) Manchester / 3) Gabardin
+konb-0241 [Folkdräkter] Från vilket land kommer det traditionella plagget kimono? | 0) Kina / 1) Korea / 2) Japan / 3) Vietnam
+konb-0242 [Kameran] Vad kallas ställningen med ben som håller kameran stilla vid fotografering? | 0) Sökare / 1) Blixtsko / 2) Motljusskydd / 3) Stativ
+konb-0243 [Objektiv] Vad kallas ett objektiv med längre brännvidd än normalobjektivet, för motiv på långt håll? | 0) Vidvinkelobjektiv / 1) Makroobjektiv / 2) Teleobjektiv / 3) Fiskögeobjektiv
+konb-0244 [Objektiv] Vad kallas fotografering av små motiv på mycket nära håll? | 0) Makrofotografi / 1) Mikrofilm / 2) Teleskopi / 3) Panoramafoto
+konb-0245 [Objektiv] Vad kallas vidvinkelobjektivet som ger en cirkulär, kraftigt förvrängd bild? | 0) Teleobjektiv / 1) Tilt-shift-objektiv / 2) Zoomobjektiv / 3) Fiskögeobjektiv
+konb-0246 [Kameran] Vad kallas tekniken där en filmruta exponeras två gånger så att bilderna hamnar ovanpå varandra? | 0) Dubbelexponering / 1) Bracketing / 2) Panorering / 3) Solarisering
+konb-0247 [Klädesplagg] Vad kallas en rak, långärmad stickad kofta med knäppning fram? | 0) Pullover / 1) Polotröja / 2) Cardigan / 3) Collegetröja
+konb-0248 [Hattar] Från vilket land kommer den bredbrättade hatten sombrero? | 0) Argentina / 1) Peru / 2) Kuba / 3) Mexiko
+konb-0249 [Bauhaus] I vilket land grundades designskolan Bauhaus? | 0) Österrike / 1) Nederländerna / 2) Schweiz / 3) Tyskland
+konb-0250 [Italiensk design] Från vilket land kommer skotern Vespa? | 0) Italien / 1) Frankrike / 2) Spanien / 3) Japan
+konb-0251 [Antiken] Vad kallas den översta, ofta utsmyckade delen av en kolonn? | 0) Kapitäl / 1) Bas / 2) Arkitrav / 3) Fris
+konb-0252 [Antiken] Vad kallas en rad av kolonner som bär upp ett entablement eller bågar? | 0) Balustrad / 1) Kolonnad / 2) Fris / 3) Kornisch
+konb-0253 [Tyger] Från vilket djur kommer ullfibern mohair? | 0) Angorageten / 1) Angorakaninen / 2) Alpackan / 3) Merinofåret
+konb-0254 [Japansk arkitektur] Vad är en shoji i japansk arkitektur? | 0) Ett böjt tempeltak / 1) En stenlagd trädgårdsgång / 2) En träram med papper som dörr eller vägg / 3) En golvmatta av halm
+konb-0255 [Kameran] Vad underlättar speglarna i en spegelreflexkamera? | 0) Att ladda batteriet / 1) Att spola fram filmen / 2) Att dämpa ljudet / 3) Att se motivet och komponera bilden
+konb-0256 [Ikoniska bilder] Vilken kubansk fotograf tog den världsberömda bilden av Che Guevara 1960? | 0) Alberto Korda / 1) Robert Capa / 2) Henri Cartier-Bresson / 3) Sebastião Salgado
+konb-0257 [Tidskrifter] Vilken tidskrift känns lätt igen på sin gula ram på omslaget? | 0) Time / 1) Life / 2) Vogue / 3) National Geographic
+konb-0258 [Krigsfotografer] Vid vilken händelse 1944 tog Robert Capa några av sina mest kända bilder? | 0) Dagen D i Normandie / 1) Warszawaupproret / 2) Slaget vid Leytebukten / 3) Slaget om Arnhem
+konb-0259 [Kända hus] Vilken amerikansk arkitekt ritade de så kallade präriehusen åren 1900–1917? | 0) Louis Sullivan / 1) Henry Hobson Richardson / 2) Philip Johnson / 3) Frank Lloyd Wright
+konb-0260 [Stadsplanering] Vilken arkitekt planerade den indiska staden Chandigarh på 1950-talet? | 0) Edwin Lutyens / 1) Le Corbusier / 2) Louis Kahn / 3) Oscar Niemeyer
+konb-0261 [Tidskrifter] För vilken amerikansk tidskrift är fotografen Alfred Eisenstaedt mest känd för att ha arbetat? | 0) Time / 1) Look / 2) Life / 3) National Geographic

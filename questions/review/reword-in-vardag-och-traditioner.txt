@@ -1,0 +1,72 @@
+REWORD varb-0250: Vilket år grundades FN:s barnfond Unicef? | options: 1959 / 1965 / 1945 / 1946 | correct: 1946
+   GIVES AWAY sam-0019: Vad heter FN-organet Unicef på svenska? → FN:s barnfond
+   note: Wording says 'FN:s barnfond Unicef', giving away that Unicef's Swedish name is FN:s barnfond.
+REWORD varb-0091: I vilken stad har Unesco sitt säte? | options: Wien / Rom / Genève / Paris | correct: Paris
+   GIVES AWAY sam-0129: Vilken FN-organisation för listan över världsarv? → Unesco
+   note: Names Unesco, giving away the answer to which UN body keeps the World Heritage list.
+REWORD sam-0011: I vilken stad har Världshälsoorganisationen WHO sitt huvudkontor? | options: New York / Wien / Genève / Haag | correct: Genève
+   GIVES AWAY varb-0214: Vilken FN-organisation har som syfte att alla människor ska uppnå så god hälsa som möjligt? → WHO
+   note: Names WHO, giving away the answer to the UN health organisation question.
+REWORD varb-0246: I vilken stad har FN:s flyktingkommissariat UNHCR sitt säte? | options: Wien / Bryssel / New York / Genève | correct: Genève
+   GIVES AWAY varb-0095: Vilken FN-organisation har fått Nobels fredspris två gånger, 1954 och 1981? → FN:s flyktingkommissariat
+   note: Names UNHCR / FN:s flyktingkommissariat, giving away the answer to the Nobel question.
+REWORD sam-0024: Vilket emblem antogs 2006 som ett neutralt alternativ till röda korset och röda halvmånen? | options: Röda stjärnan / Röda kristallen / Röda lejonet och solen / Röda cirkeln | correct: Röda kristallen
+   GIVES AWAY sam-0125: Vilket emblem används av många hjälporganisationer i länder där de flesta är muslimer? → Röda halvmånen
+   note: Mentions 'röda halvmånen', giving away that answer.
+REWORD vara-0078: Vilket djur red Jesus på vid intåget i Jerusalem, som minns på palmsöndagen? | options: En häst / En kamel / En åsna / En mula | correct: En åsna
+   GIVES AWAY vara-0252: Vilken söndag inleder stilla veckan före påsk? → Palmsöndagen
+   note: Mentions palmsöndagen, giving away the answer.
+REWORD vara-0081: Vad tecknar prästen på deltagarnas pannor under askonsdagens mässa? | options: Ett hjärta av olja / En fisk av salt / Ett kors av aska / En cirkel av vatten | correct: Ett kors av aska
+   GIVES AWAY vara-0250: Vilken dag är den första dagen i fastetiden före påsk? → Askonsdagen
+   note: Mentions askonsdagen, giving away the answer.
+REWORD vara-0003: Vilket varuhus lät 1939 skapa sagan om renen Rudolf med röda mulen? | options: Macy's / Montgomery Ward / Sears / Woolworth | correct: Montgomery Ward
+   GIVES AWAY vara-0205: Vad heter jultomtens ren med röd mule? → Rudolf
+   note: Mentions 'renen Rudolf', giving away the answer.
+REWORD vara-0008: Från vilket land anländer Sinterklaas med ångbåt till Nederländerna varje november? | options: Turkiet / Italien / Spanien / Belgien | correct: Spanien
+   GIVES AWAY vara-0032: Vilket nederländskt namn är det amerikanska Santa Claus baserat på? → Sinterklaas
+   note: Mentions Sinterklaas, giving away the answer.
+REWORD vara-0211: Vilken kappsegling startar i Australien på boxing day? | options: Sydney–Hobart / America's Cup / Volvo Ocean Race / Fastnet Race | correct: Sydney–Hobart
+   GIVES AWAY vara-0014: Vad kallas annandag jul i Storbritannien? → Boxing Day
+   note: Mentions Boxing Day, giving away the answer.
+REWORD vara-0055: Vilken siffra bör helst ingå i nyårspengen som kinesiska barn får i ett rött kuvert? | options: 4 / 7 / 8 / 9 | correct: 8
+   GIVES AWAY vara-0056: Vilken färg har kuvertet som kinesiska barn får sina nyårspengar i? → Rött
+   note: Mentions the red envelope, giving away the answer 'Rött'.
+REWORD vara-0051: Vilken sång förknippas starkt med det skotska nyårsfirandet Hogmanay? | options: Auld Lang Syne / Scotland the Brave / Loch Lomond / Flower of Scotland | correct: Auld Lang Syne
+   GIVES AWAY vara-0050: Vad heter Skottlands firande av nyårsafton? → Hogmanay
+   note: Mentions Hogmanay, giving away the answer.
+REWORD vara-0154: Vilken leksak hör traditionellt till chanukka? | options: En jojo / En snurra / En drake / En skallra | correct: En snurra
+   GIVES AWAY vrl-0098: Vilken judisk högtid varar i åtta dagar, med ett nytt ljus tänt varje kväll? → Chanukka
+   note: Mentions chanukka, giving away the answer.
+REWORD vara-0152: Vad doppar man äpple i under judiska nyåret, rosh ha-shana? | options: Salt / Vin / Honung / Olivolja | correct: Honung
+   GIVES AWAY vrl-0099: Vad heter den högtid då judar firar nyår? → Rosh ha-Shanah
+   note: Mentions rosh ha-shana, giving away the answer.
+REWORD vara-0138: Vilken högtid avslutar den muslimska fastemånaden ramadan? | options: Id al-adha / Mawlid / Id al-fitr / Ashura | correct: Id al-fitr
+   GIVES AWAY vrl-0085: Under vilken månad i det islamiska året fastar muslimer? → Ramadan
+   note: Mentions ramadan, giving away the answer.
+REWORD vrl-0084: Vad kallas pilgrimsfärden till Mecka, som varje frisk vuxen muslim som har råd bör göra? | options: Zakat / Hajj / Salat / Sawm | correct: Hajj
+   GIVES AWAY vrl-0081: Mot vilken stad vänder sig muslimer när de ber? → Mecka
+   note: Mentions Mecka, giving away the answer.
+REWORD vara-0173: I vilken stad sägs namnet Black Friday ha uppstått, om trafiken dagen efter thanksgiving? | options: New York / Philadelphia / Chicago / Boston | correct: Philadelphia
+   GIVES AWAY vara-0253: Vad kallas dagen efter thanksgiving i USA, känd för sina reor? → Black Friday
+   note: Mentions Black Friday, giving away the answer.
+REWORD vara-0085: Vilket år återuppstod karnevalen i Venedig efter nästan två sekler? | options: 1979 / 1848 / 1922 / 1956 | correct: 1979
+   GIVES AWAY vara-0196: Vilken italiensk stads karneval är berömd för sina masker? → Venedig
+   note: Mentions Venedig's carnival, giving away the answer.
+REWORD vara-0125: Vad dricker många finländare traditionellt till valborg, vappen? | options: Glögg / Punsch / Kvass / Mjöd | correct: Mjöd
+   GIVES AWAY var-0141: Vad kallas valborgsmässoafton på finlandssvenska? → Vappen
+   note: Mentions 'vappen', giving away the answer.
+REWORD vara-0045: Vilket år flyttades alla helgons dag i Sverige till en lördag? | options: 1772 / 1901 / 1953 / 1972 | correct: 1953
+   GIVES AWAY var-0168: Vilken veckodag infaller alla helgons dag i Sverige? → Lördag
+   note: Says it was moved to a Saturday, giving away the answer 'Lördag'.
+REWORD varb-0070: I vilket europeiskt land är varningsmärkena inte triangelformade med röd ram? | options: Irland / Portugal / Island / Malta | correct: Irland
+   GIVES AWAY varb-0171: Vilken form har varningsmärken i nästan hela Europa? → Triangel
+   note: Says warning signs are not triangular, giving away 'Triangel'.
+REWORD varb-0129: Vilket nödnummer hade Sverige innan 112 infördes 1996? | options: 110 / 90 000 / 99 999 / 000 | correct: 90 000
+   GIVES AWAY var-0157: Vilket nödnummer används i hela EU? → 112
+   note: Mentions 112, giving away the answer.
+REWORD varb-0147: Hur många ledamöter har Schweiz regering, förbundsrådet? | options: Fem / Tolv / Sju / Nio | correct: Sju
+   GIVES AWAY varb-0243: I vilket land består förbundsförsamlingen av Nationalrådet och Ständerrådet? → Schweiz
+   note: Mentions Schweiz, giving away the answer.
+REWORD varb-0178: Vilken byggnad i Genève, tidigare Nationernas förbunds högkvarter, tog FN över 1946? | options: Palais de l'Europe / Fredspalatset / Wilsonpalatset / Nationernas palats | correct: Nationernas palats
+   GIVES AWAY varb-0086: Vilken organisation var FN:s föregångare mellan 1920 och 1946? → Nationernas förbund
+   note: Mentions Nationernas förbund, giving away the answer.

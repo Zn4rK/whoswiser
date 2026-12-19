@@ -1,0 +1,250 @@
+spoa-0001 [VM-historia] Vilket land vann fotbolls-VM 1934 på hemmaplan? | 0) Ungern / 1) Italien / 2) Tyskland / 3) Tjeckoslovakien
+spoa-0002 [VM-historia] Vilket land drog sig ur fotbolls-VM 1938 efter att ha annekterats av Tyskland? | 0) Schweiz / 1) Österrike / 2) Tjeckoslovakien / 3) Polen
+spoa-0003 [VM-historia] Vilket land vann fotbolls-VM 1950 efter att ha slagit värdlandet Brasilien i sista matchen? | 0) Spanien / 1) Argentina / 2) Uruguay / 3) Sverige
+spoa-0004 [VM-finaler] Vilket lag förlorade VM-finalen 1954 mot Västtyskland? | 0) Ungern / 1) Österrike / 2) Uruguay / 3) Brasilien
+spoa-0005 [VM-finaler] Vem gjorde Västtysklands segermål i VM-finalen 1974 mot Nederländerna? | 0) Franz Beckenbauer / 1) Uli Hoeneß / 2) Gerd Müller / 3) Paul Breitner
+spoa-0006 [VM-historia] Vilket land vann fotbolls-VM 1978 på hemmaplan? | 0) Italien / 1) Nederländerna / 2) Brasilien / 3) Argentina
+spoa-0007 [VM-historia] Vilket land vann fotbolls-VM 1982 i Spanien? | 0) Brasilien / 1) Italien / 2) Frankrike / 3) Västtyskland
+spoa-0008 [VM-minnen] Mot vilket land gjorde Diego Maradona sitt omtalade handsmål vid VM 1986? | 0) Belgien / 1) England / 2) Italien / 3) Västtyskland
+spoa-0009 [VM-finaler] Vem avgjorde VM-finalen 1990 med en straffspark för Västtyskland? | 0) Jürgen Klinsmann / 1) Rudi Völler / 2) Andreas Brehme / 3) Lothar Matthäus
+spoa-0010 [VM-finaler] Vem gjorde två mål för Frankrike i VM-finalen 1998 mot Brasilien? | 0) Thierry Henry / 1) Didier Deschamps / 2) Youri Djorkaeff / 3) Zinedine Zidane
+spoa-0011 [VM-minnen] Vilket land tog brons vid fotbolls-VM 1998 i sitt allra första VM? | 0) Nigeria / 1) Nederländerna / 2) Danmark / 3) Kroatien
+spoa-0012 [VM-minnen] Vilken italiensk försvarare skallades av Zinedine Zidane i VM-finalen 2006? | 0) Paolo Maldini / 1) Alessandro Nesta / 2) Fabio Cannavaro / 3) Marco Materazzi
+spoa-0013 [VM-finaler] Vem gjorde Spaniens segermål i VM-finalen 2010? | 0) Fernando Torres / 1) Andrés Iniesta / 2) David Villa / 3) Xavi
+spoa-0014 [VM-finaler] Vem avgjorde VM-finalen 2014 mellan Tyskland och Argentina? | 0) Thomas Müller / 1) Miroslav Klose / 2) Mesut Özil / 3) Mario Götze
+spoa-0015 [Moderna VM] Vilket land förlorade VM-finalen 2018 mot Frankrike? | 0) Argentina / 1) England / 2) Kroatien / 3) Belgien
+spoa-0016 [Moderna VM] Vilket land vann VM-finalen 2022 i Qatar efter straffläggning? | 0) Marocko / 1) Frankrike / 2) Argentina / 3) Kroatien
+spoa-0017 [Moderna VM] Vilket värdland blev 2022 det första att förlora sin öppningsmatch i ett fotbolls-VM? | 0) Brasilien / 1) Ryssland / 2) Qatar / 3) Sydafrika
+spoa-0018 [Moderna VM] Vilka tre länder arrangerade tillsammans fotbolls-VM 2026? | 0) Kanada, USA och Jamaica / 1) USA, Mexiko och Costa Rica / 2) Kanada, USA och Mexiko / 3) Spanien, Portugal och Marocko
+spoa-0019 [VM-statistik] Vilket land är det enda som har deltagit i samtliga fotbolls-VM för herrar fram till 2022? | 0) Brasilien / 1) Italien / 2) Argentina / 3) Tyskland
+spoa-0020 [Pokaler] Vad hände med Jules Rimet-pokalen några år efter att Brasilien fått behålla den? | 0) Den gavs tillbaka till Fifa / 1) Den stals och har aldrig hittats / 2) Den smältes ner av Fifa / 3) Den förstördes i en brand
+spoa-0021 [VM-statistik] Vid vilket fotbolls-VM utökades slutspelet för första gången till 24 lag? | 0) 1974 / 1) 1982 / 2) 1986 / 3) 1994
+spoa-0022 [Skyttekungar] Vilken fransman gjorde 13 mål vid fotbolls-VM 1958 i Sverige? | 0) Michel Platini / 1) Just Fontaine / 2) Raymond Kopa / 3) Jean Vincent
+spoa-0023 [Skyttekungar] Vilken tysk gjorde totalt 16 mål i VM-slutspel mellan 2002 och 2014? | 0) Thomas Müller / 1) Gerd Müller / 2) Miroslav Klose / 3) Jürgen Klinsmann
+spoa-0024 [Damfotboll] I vilket land spelades det första officiella VM:et i fotboll för damer, 1991? | 0) Sverige / 1) Norge / 2) USA / 3) Kina
+spoa-0025 [Damfotboll] Vilket land vann damernas fotbolls-VM i Sverige 1995? | 0) Tyskland / 1) Sverige / 2) USA / 3) Norge
+spoa-0026 [Fotbolls-EM] Vilket land vann det första Europamästerskapet i fotboll 1960? | 0) Spanien / 1) Jugoslavien / 2) Sovjetunionen / 3) Ungern
+spoa-0027 [Pokaler] Efter vilken fransman är pokalen i fotbolls-EM uppkallad? | 0) Pierre de Coubertin / 1) Jules Rimet / 2) Michel Platini / 3) Henri Delaunay
+spoa-0028 [Fotbolls-EM] Hur avgjordes EM-finalen 1996 mellan Tyskland och Tjeckien? | 0) Med omspel / 1) Med lottdragning / 2) Med straffsparkar / 3) Med golden goal
+spoa-0029 [Fotbolls-EM] Vilket land vann fotbolls-EM 2004 sensationellt i Portugal? | 0) Grekland / 1) Tjeckien / 2) Turkiet / 3) Danmark
+spoa-0030 [Fotbolls-EM] Vilket land blev 2012 det första att försvara sin titel i fotbolls-EM? | 0) Frankrike / 1) Spanien / 2) Tyskland / 3) Italien
+spoa-0031 [Fotbolls-EM] Vilket land vann fotbolls-EM 2016 efter förlängning mot värdlandet Frankrike? | 0) Island / 1) Portugal / 2) Tyskland / 3) Wales
+spoa-0032 [Fotbolls-EM] Vilket land vann EM-slutspelet som spelades 2021 efter straffar mot England? | 0) Belgien / 1) Italien / 2) Danmark / 3) Spanien
+spoa-0033 [Skyttekungar] Vilken fransman gjorde nio mål vid fotbolls-EM 1984? | 0) Alain Giresse / 1) Michel Platini / 2) Jean-Pierre Papin / 3) Jean Tigana
+spoa-0034 [Fotbollshistoria] Vad heter det kinesiska bollspel som räknas som den äldsta dokumenterade formen av fotboll? | 0) Pok-ta-pok / 1) Kemari / 2) Sepak takraw / 3) Cuju
+spoa-0035 [Fotbollshistoria] Vilket lag vann den allra första FA-cupfinalen 1872? | 0) Queen's Park / 1) Old Etonians / 2) Royal Engineers / 3) Wanderers
+spoa-0036 [Fotbollshistoria] Vilket år bildades världsfotbollsförbundet Fifa? | 0) 1894 / 1) 1904 / 2) 1930 / 3) 1921
+spoa-0037 [Fotbollshistoria] Vilka två länder utkämpade det så kallade fotbollskriget 1969? | 0) Guatemala och Belize / 1) Argentina och Chile / 2) Peru och Ecuador / 3) Honduras och El Salvador
+spoa-0038 [Taktiktavlan] Vilket spelsätt med korta passningar förknippas med Spanien och FC Barcelona på 2000-talet? | 0) Catenaccio / 1) Kick and rush / 2) Tiki-taka / 3) Joga bonito
+spoa-0039 [Taktiktavlan] Vad heter det defensiva italienska spelsystem som slog igenom på 1960-talet? | 0) Gegenpressing / 1) Totalfotboll / 2) Tiki-taka / 3) Catenaccio
+spoa-0040 [Taktiktavlan] Vilken förbundskapten införde totalfotbollen i Nederländernas landslag inför VM 1974? | 0) Rinus Michels / 1) Johan Cruijff / 2) Louis van Gaal / 3) Ernst Happel
+spoa-0041 [Fotbollsvarianter] Vad heter Fifas inomhusvariant av fotboll där tacklingar är förbjudna och bollen är lite mindre? | 0) Strandfotboll / 1) Femmanna / 2) Futsal / 3) Fotbollstennis
+spoa-0042 [Domarens regler] Hur lång är en förlängning i en utslagsmatch i fotboll? | 0) 2 × 15 minuter / 1) 2 × 20 minuter / 2) 2 × 10 minuter / 3) 1 × 20 minuter
+spoa-0043 [Domarens regler] Vad inspirerade domaren Ken Aston till idén med gula och röda kort? | 0) Spelkort / 1) Signalflaggor till sjöss / 2) Trafikljus / 3) Järnvägssignaler
+spoa-0044 [Straffpunkten] Vilken tjeckoslovak har gett namn åt en löst chippad straff mitt i målet? | 0) Pavel Nedvěd / 1) Ivo Viktor / 2) Antonín Panenka / 3) Josef Masopust
+spoa-0045 [Planens mått] Hur bred är en fotbollsmålbur mellan stolparna? | 0) 7,00 meter / 1) 8,00 meter / 2) 7,32 meter / 3) 6,40 meter
+spoa-0046 [Planens mått] Vilken radie har mittcirkeln på en fotbollsplan? | 0) 11 meter / 1) 7,32 meter / 2) 9,15 meter / 3) 5,50 meter
+spoa-0047 [Planens mått] Hur långt ut från mållinjen sträcker sig straffområdet på en fotbollsplan? | 0) 11 meter / 1) 16,5 meter / 2) 13,5 meter / 3) 20 meter
+spoa-0048 [Europacupen] Vilken klubb vann Europacupen fem år i rad 1956–1960? | 0) AC Milan / 1) Benfica / 2) FC Barcelona / 3) Real Madrid
+spoa-0049 [Europacupen] Vilken klubb vann Europacupen för mästarlag tre år i rad 1971–1973? | 0) Liverpool / 1) Feyenoord / 2) Bayern München / 3) Ajax
+spoa-0050 [Europacupen] Vilket lag blev 1967 det första brittiska att vinna Europacupen? | 0) Rangers / 1) Celtic / 2) Liverpool / 3) Manchester United
+spoa-0051 [Europacupen] Vilket lag besegrade Malmö FF i Europacupfinalen 1979? | 0) Hamburger SV / 1) Nottingham Forest / 2) Liverpool / 3) Bayern München
+spoa-0052 [Europacupen] Vilken klubb vann den första finalen under namnet Uefa Champions League 1993? | 0) Manchester United / 1) Olympique Marseille / 2) FC Barcelona / 3) AC Milan
+spoa-0053 [Europacupen] På vilken kompositörs kröningshymn bygger Champions League-hymnen? | 0) Joseph Haydn / 1) Georg Friedrich Händel / 2) Johann Sebastian Bach / 3) Ludwig van Beethoven
+spoa-0054 [Hemmaplan] Vem var Santiago Bernabéu, som gett namn åt Real Madrids hemmaarena? | 0) Klubbens ordförande / 1) Arenans arkitekt / 2) En spansk general / 3) Stadens borgmästare
+spoa-0055 [Arenor] Vilken klubb har Camp Nou, byggd 1957, som hemmaarena? | 0) Espanyol / 1) Valencia / 2) Real Madrid / 3) FC Barcelona
+spoa-0056 [Arenor] Efter vilken italiensk storspelare är San Siro i Milano officiellt uppkallad? | 0) Giacinto Facchetti / 1) Paolo Maldini / 2) Gianni Rivera / 3) Giuseppe Meazza
+spoa-0057 [Arenor] Vilken fotbollsarena i Rio de Janeiro var världens största mellan 1950 och 1992? | 0) Morumbi / 1) Maracanã / 2) Estadio Azteca / 3) La Bombonera
+spoa-0058 [Derbyn] Vilka två klubbar möts i Old Firm-derbyt? | 0) Dundee och Dundee United / 1) Hearts och Hibernian / 2) Liverpool och Everton / 3) Celtic och Rangers
+spoa-0059 [Derbyn] Mellan vilka två klubbar spelas El Clásico? | 0) Sevilla och Real Betis / 1) FC Barcelona och Real Madrid / 2) Real Madrid och Atlético Madrid / 3) Valencia och FC Barcelona
+spoa-0060 [Derbyn] Vilka två argentinska klubbar möts i Superclásico? | 0) Boca Juniors och River Plate / 1) San Lorenzo och Huracán / 2) Rosario Central och Newell's / 3) Racing och Independiente
+spoa-0061 [Klubbnamn] Under vilket namn grundades Manchester United år 1878? | 0) Salford Athletic / 1) Manchester Central / 2) Newton Heath / 3) Ardwick
+spoa-0062 [Klubbnamn] Vad betyder klubbnamnet Juventus på latin? | 0) Ungdom / 1) Styrka / 2) Seger / 3) Glädje
+spoa-0063 [På läktaren] Vilken sång har Liverpool FC:s supportrar sjungit sedan 1960-talet och står på klubbmärket? | 0) Blue Moon / 1) Glory Glory Man United / 2) I'm Forever Blowing Bubbles / 3) You'll Never Walk Alone
+spoa-0064 [Smeknamn] Vilket landslag kallas Bafana Bafana? | 0) Kamerun / 1) Sydafrika / 2) Ghana / 3) Nigeria
+spoa-0065 [Smeknamn] Vilket fotbollslandslag kallas de otämjbara lejonen? | 0) Elfenbenskusten / 1) Senegal / 2) Kamerun / 3) Marocko
+spoa-0066 [Smeknamn] Vilket fotbollslandslag kallas The Socceroos? | 0) Australien / 1) Sydafrika / 2) USA / 3) Nya Zeeland
+spoa-0067 [Smeknamn] Vilket fotbollslandslag kallas Gli azzurri, de blå? | 0) Frankrike / 1) Argentina / 2) Italien / 3) Grekland
+spoa-0068 [Smeknamn] Vilket landslag kallades Clockwork Orange under storhetstiden 1974–1978? | 0) Belgien / 1) Danmark / 2) Skottland / 3) Nederländerna
+spoa-0069 [Fotbollsstjärnor] Vilken fotbollsspelare hette egentligen Edson Arantes do Nascimento? | 0) Garrincha / 1) Pelé / 2) Zico / 3) Romário
+spoa-0070 [Fotbollsstjärnor] Hur många VM-guld vann Pelé som spelare? | 0) Tre / 1) Fyra / 2) Ett / 3) Två
+spoa-0071 [Fotbollsstjärnor] Vilken tysk fotbollslegend kallades der Kaiser? | 0) Gerd Müller / 1) Karl-Heinz Rummenigge / 2) Franz Beckenbauer / 3) Lothar Matthäus
+spoa-0072 [Fotbollsstjärnor] Med vilken klubb blev Diego Maradona italiensk mästare 1987 och 1990? | 0) AS Roma / 1) Napoli / 2) Inter / 3) Juventus
+spoa-0073 [Guldbollar] Vilken fransk fotbollstidning delar ut priset Ballon d'Or? | 0) France Football / 1) Onze Mondial / 2) L'Équipe / 3) Le Monde
+spoa-0074 [Guldbollar] Vilken sovjetisk målvakt fick Ballon d'Or 1963? | 0) Lev Jasjin / 1) Oleg Blochin / 2) Anatolij Bysjovets / 3) Rinat Dasajev
+spoa-0075 [Guldbollar] Efter vilken ungersk legend är Fifas pris för årets vackraste mål uppkallat? | 0) Flórián Albert / 1) Sándor Kocsis / 2) Ferenc Puskás / 3) Nándor Hidegkuti
+spoa-0076 [Svensk fotboll] Vilket år startade allsvenskan i fotboll? | 0) 1896 / 1) 1924 / 2) 1910 / 3) 1935
+spoa-0077 [Svensk fotboll] Efter vem är pokalen som vinnaren av allsvenskan lyfter uppkallad? | 0) Lennart Johansson / 1) Clarence von Rosen / 2) Gunnar Gren / 3) Nils Liedholm
+spoa-0078 [Svensk fotboll] Vem fick den allra första Guldbollen som årets bästa svenska fotbollsspelare, 1946? | 0) Gunnar Nordahl / 1) Bertil Nordahl / 2) Gunnar Gren / 3) Nils Liedholm
+spoa-0079 [Svensk fotboll] Vad heter priset till årets bästa svenska kvinnliga fotbollsspelare? | 0) Guldbollen / 1) Silverbollen / 2) Kristallkulan / 3) Diamantbollen
+spoa-0080 [Damfotboll] Vilket land vann det första Europamästerskapet i fotboll för damer 1984? | 0) England / 1) Norge / 2) Sverige / 3) Italien
+spoa-0081 [Damfotboll] Mot vilket land förlorade Sverige damernas VM-final i fotboll 2003? | 0) Kina / 1) USA / 2) Norge / 3) Tyskland
+spoa-0082 [Svensk fotboll] Vilket landslag ledde Sven-Göran Eriksson i VM 2002 och 2006? | 0) England / 1) Sverige / 2) Elfenbenskusten / 3) Mexiko
+spoa-0083 [Ishockeyhistoria] I vilken stad spelades den första organiserade ishockeymatchen 1875? | 0) Ottawa / 1) Montréal / 2) Boston / 3) Toronto
+spoa-0084 [Ishockeyhistoria] Vilket år grundades den nordamerikanska ishockeyligan NHL? | 0) 1924 / 1) 1893 / 2) 1917 / 3) 1942
+spoa-0085 [Ishockeyhistoria] Vad kallas de sex lag som utgjorde NHL mellan 1942 och 1967? | 0) Big Six / 1) Original Six / 2) Classic Six / 3) Founding Six
+spoa-0086 [Hockeyminnen] Vilket land besegrades av USA:s collegespelare i Miracle on Ice vid OS 1980? | 0) Sovjetunionen / 1) Tjeckoslovakien / 2) Kanada / 3) Sverige
+spoa-0087 [Hockeyminnen] Vilka två länder möttes i ishockeyns Summit Series 1972? | 0) Kanada och Tjeckoslovakien / 1) Kanada och Sverige / 2) USA och Sovjetunionen / 3) Kanada och Sovjetunionen
+spoa-0088 [Hockeyminnen] Vilket land bojkottade ishockey-VM 1970–1976 i protest mot amatörreglerna? | 0) Sverige / 1) USA / 2) Sovjetunionen / 3) Kanada
+spoa-0089 [Hockeyminnen] Vilket land vann den första olympiska damturneringen i ishockey 1998? | 0) USA / 1) Kanada / 2) Finland / 3) Sverige
+spoa-0090 [Rinken] Hur bred är en ishockeymålbur? | 0) 244 centimeter / 1) 183 centimeter / 2) 122 centimeter / 3) 150 centimeter
+spoa-0091 [Rinken] Hur stor diameter har en ishockeypuck? | 0) 7,62 centimeter / 1) 12 centimeter / 2) 10,16 centimeter / 3) 5 centimeter
+spoa-0092 [Hockeyspråk] Vad heter regeln som blåser av spelet när pucken slås från egen planhalva förbi motståndarnas förlängda mållinje? | 0) Offside / 1) Cross-checking / 2) Boarding / 3) Icing
+spoa-0093 [Hockeyspråk] Vad kallas det i ishockey när ett lag spelar med färre spelare på isen än motståndarna? | 0) Tekning / 1) Forechecking / 2) Powerplay / 3) Boxplay
+spoa-0094 [Hockeyspråk] Vad kallas det när domaren släpper pucken mellan två spelare för att starta spelet? | 0) Tekning / 1) Icing / 2) Slagskott / 3) Boxplay
+spoa-0095 [Hockeyspråk] Vem har gett namn åt ismaskinen Zamboni? | 0) En kanadensisk stad / 1) Dess uppfinnare / 2) En NHL-arena / 3) Ett italienskt glassmärke
+spoa-0096 [NHL-priser] Vilken spelare i NHL belönas med Vézina Trophy? | 0) Ligans bästa målvakt / 1) Årets nykomling / 2) Slutspelets bästa spelare / 3) Den bästa backen
+spoa-0097 [NHL-priser] Vad belönas med Conn Smythe Trophy i NHL? | 0) Bästa nykomling / 1) Bästa målvakt / 2) Flest poäng i grundserien / 3) Mest värdefulla spelare i slutspelet
+spoa-0098 [NHL-priser] Vilken NHL-utmärkelse ges till årets bäste nykomling? | 0) Calder Memorial Trophy / 1) Lady Byng Trophy / 2) Art Ross Trophy / 3) Hart Memorial Trophy
+spoa-0099 [NHL-priser] Vilket pris får den spelare som gör flest poäng under NHL:s grundserie? | 0) Calder Memorial Trophy / 1) Vézina Trophy / 2) Art Ross Trophy / 3) Conn Smythe Trophy
+spoa-0100 [Hockeylegender] Vilken kanadensisk ishockeyspelare kallades Rocket? | 0) Gordie Howe / 1) Bobby Hull / 2) Maurice Richard / 3) Jean Béliveau
+spoa-0101 [Hockeylegender] Efter vad fick Mario Lemieux sitt smeknamn Super Mario? | 0) En seriefigur i Marvel / 1) En italiensk racerförare / 2) En tv-spelsfigur / 3) En kanadensisk wrestlare
+spoa-0102 [Hockeylegender] Vilket tröjnummer har pensionerats av alla lag i NHL för att hedra Wayne Gretzky? | 0) 99 / 1) 19 / 2) 66 / 3) 9
+spoa-0103 [Pokaler] Efter vem är KHL:s segertrofé Gagarin Cup uppkallad? | 0) Vladislav Tretiak / 1) Jurij Gagarin / 2) Valerij Charlamov / 3) Anatolij Tarasov
+spoa-0104 [Tre Kronor] Vid vilket VM användes namnet Tre Kronor för första gången för Sveriges ishockeylandslag? | 0) 1957 i Moskva / 1) 1953 i Zürich / 2) 1920 i Antwerpen / 3) 1938 i Prag
+spoa-0105 [Tre Kronor] Vilket land blev 2006 först med att vinna både OS-guld och VM-guld i herrishockey samma säsong? | 0) Finland / 1) Tjeckien / 2) Kanada / 3) Sverige
+spoa-0106 [Pokaler] Vad heter segertrofén för svenska mästerskapet i ishockey? | 0) Le Mat-pokalen / 1) Stanley-bucklan / 2) Guldpucken / 3) Kanadapokalen
+spoa-0107 [Svenskar i NHL] I vilket NHL-lag spelade Börje Salming efter flytten till Kanada 1973? | 0) Detroit Red Wings / 1) Vancouver Canucks / 2) Toronto Maple Leafs / 3) Montréal Canadiens
+spoa-0108 [Svenskar i NHL] Vilken svensk blev 1989 den förste europé att väljas som nummer ett i NHL-draften? | 0) Nicklas Lidström / 1) Markus Näslund / 2) Mats Sundin / 3) Peter Forsberg
+spoa-0109 [Svenskar i NHL] Vilken svensk back utsågs 2007 av The Hockey News till Tidernas europé i NHL? | 0) Nicklas Lidström / 1) Erik Karlsson / 2) Börje Salming / 3) Victor Hedman
+spoa-0110 [Svenskar i NHL] För vilket NHL-lag stod målvakten Henrik Lundqvist, som fansen kallade King Henrik? | 0) New York Islanders / 1) Boston Bruins / 2) New York Rangers / 3) Detroit Red Wings
+spoa-0111 [Svenskar i NHL] För vilket NHL-lag spelade centern Henrik Sedin från Örnsköldsvik? | 0) Colorado Avalanche / 1) Vancouver Canucks / 2) Edmonton Oilers / 3) Calgary Flames
+spoa-0112 [Bandy] Hur lång får en bandyklubba högst vara? | 0) 100 centimeter / 1) 150 centimeter / 2) 127 centimeter / 3) 160 centimeter
+spoa-0113 [Bandy] Vad skiljer bandymålvakten från lagets utespelare? | 0) Målvakten har ingen klubba / 1) Målvakten spelar utan skridskor / 2) Målvakten får inte lämna målområdet / 3) Målvakten har ingen hjälm
+spoa-0114 [Bandy] Vilken färg har en bandyboll i regel? | 0) Svart / 1) Cerise / 2) Gul / 3) Vit
+spoa-0115 [Bandy] Från vilket språk sägs ordet bandy komma? | 0) Fornnordiska / 1) Ryska / 2) Holländska / 3) Walesiska
+spoa-0116 [Bandyhistoria] Vem introducerade bandyn i Sverige 1895? | 0) Clarence von Rosen / 1) Sven Låftman / 2) Viktor Balck / 3) Raoul Le Mat
+spoa-0117 [Bandyhistoria] I vilken stad spelades det första världsmästerskapet i bandy 1957? | 0) Helsingfors / 1) Oslo / 2) Stockholm / 3) Moskva
+spoa-0118 [Bandy] Hur lång utvisning ger ett vitt kort i bandy? | 0) Resten av matchen / 1) 2 minuter / 2) 10 minuter / 3) 5 minuter
+spoa-0119 [Bandyhistoria] På vilken arena i Uppsala spelades SM-finalen i bandy 1991–2012? | 0) Gränby ishall / 1) Fyrishov / 2) Ekebydalen / 3) Studenternas IP
+spoa-0120 [Handboll] Hur många steg får en handbollsspelare ta med bollen utan att studsa den? | 0) Fem / 1) Två / 2) Tre / 3) Fyra
+spoa-0121 [Handboll] Hur långt från målet går målgårdslinjen i handboll? | 0) 4 meter / 1) 9 meter / 2) 6 meter / 3) 7 meter
+spoa-0122 [Handboll] Bakom vilken linje läggs ett straffkast i handboll? | 0) Mittlinjen / 1) Sexmeterslinjen / 2) Niometerslinjen / 3) Sjumeterslinjen
+spoa-0123 [Handbollshistoria] Vilket år blev inomhushandboll för herrar officiell olympisk gren? | 0) 1952 / 1) 1964 / 2) 1936 / 3) 1972
+spoa-0124 [Handbollshistoria] Vilket lands språk har gett handbollen dess internationella namn handball? | 0) Danmark / 1) Sverige / 2) England / 3) Tyskland
+spoa-0125 [Smeknamn] Efter vilken tv-serie har Frankrikes handbollslandslag fått smeknamnet Les Experts? | 0) NCIS / 1) CSI / 2) Cold Case / 3) Bones
+spoa-0126 [Bengan Boys] Vem tog över som förbundskapten för herrlandslaget i handboll 1988 och gav namn åt Bengan Boys? | 0) Roger Carlsson / 1) Magnus Wislander / 2) Staffan Olsson / 3) Bengt Johansson
+spoa-0127 [Bengan Boys] Vilket år blev Sverige världsmästare i handboll i Tjeckoslovakien? | 0) 1986 / 1) 1990 / 2) 1993 / 3) 1999
+spoa-0128 [Bengan Boys] Vilken tysk klubb har pensionerat Magnus Wislanders tröjnummer 2? | 0) TBV Lemgo / 1) THW Kiel / 2) VfL Gummersbach / 3) SG Flensburg-Handewitt
+spoa-0129 [Baskethistoria] I vilken stad i Massachusetts uppfanns basketen 1891? | 0) Worcester / 1) Springfield / 2) Boston / 3) Cambridge
+spoa-0130 [Baskethistoria] Hur många regler skrev James Naismith ursprungligen för basket? | 0) 13 / 1) 10 / 2) 7 / 3) 21
+spoa-0131 [Basketregler] Hur långt från korgen går trepoängslinjen enligt FIBA:s regler? | 0) 6,25 meter / 1) 5,80 meter / 2) 7,24 meter / 3) 6,75 meter
+spoa-0132 [Basketregler] Vad kallas det i basket att dribbla, ta upp bollen och sedan börja dribbla igen? | 0) Bakåtspel / 1) Offensiv foul / 2) Dubbelstuds / 3) Stegfel
+spoa-0133 [Basketregler] Hur långa är perioderna i en basketmatch enligt FIBA:s regler? | 0) 20 minuter / 1) 15 minuter / 2) 10 minuter / 3) 12 minuter
+spoa-0134 [Basketregler] Vad kallas det i basket när en spelare når tvåsiffrigt i tre statistikkategorier i samma match? | 0) Triple-double / 1) Three-peat / 2) Grand slam / 3) Hat-trick
+spoa-0135 [NBA] Vad hette NBA när ligan grundades 1946? | 0) Basketball Association of America / 1) Continental Basketball Association / 2) National Basketball League / 3) American Basketball League
+spoa-0136 [NBA] Vilket NBA-lag vann åtta raka mästerskap 1959–1966? | 0) Boston Celtics / 1) Philadelphia Warriors / 2) Minneapolis Lakers / 3) New York Knicks
+spoa-0137 [NBA] Hur många NBA-titlar vann Bill Russell med Boston Celtics? | 0) Sex / 1) Elva / 2) Tio / 3) Åtta
+spoa-0138 [Basketstjärnor] Hur många poäng gjorde Wilt Chamberlain i en och samma NBA-match? | 0) 81 / 1) 92 / 2) 100 / 3) 73
+spoa-0139 [Basketstjärnor] Vilken basketstjärna hette ursprungligen Lew Alcindor? | 0) Hakeem Olajuwon / 1) Kareem Abdul-Jabbar / 2) Wilt Chamberlain / 3) Magic Johnson
+spoa-0140 [NBA] Vad kallas det i NBA att vinna mästerskapet tre år i rad? | 0) Hat-trick / 1) Triple crown / 2) Grand slam / 3) Three-peat
+spoa-0141 [Basketstjärnor] För vilket NBA-lag spelade Magic Johnson? | 0) Boston Celtics / 1) Detroit Pistons / 2) Chicago Bulls / 3) Los Angeles Lakers
+spoa-0142 [Basket] I vilken stad bildades uppvisningslaget Harlem Globetrotters 1927? | 0) Detroit / 1) Chicago / 2) Philadelphia / 3) New York
+spoa-0143 [Basket] Vad kallas det nationella collegemästerskapet i basket i USA i folkmun? | 0) Super Bowl / 1) Rose Bowl / 2) March Madness / 3) World Series
+spoa-0144 [Baskethistoria] Vilket år grundades det internationella basketförbundet Fiba? | 0) 1960 / 1) 1932 / 2) 1891 / 3) 1946
+spoa-0145 [Basket] Vilket år spelades damligan WNBA för första gången? | 0) 2002 / 1) 1997 / 2) 1987 / 3) 1992
+spoa-0146 [Volleyboll] Vem uppfann volleybollen 1895? | 0) William G. Morgan / 1) Walter Camp / 2) Abner Doubleday / 3) James Naismith
+spoa-0147 [Volleyboll] Hur många gånger får ett volleybollag röra bollen innan den ska över nätet? | 0) Tre / 1) Två / 2) Fem / 3) Fyra
+spoa-0148 [Volleyboll] Till hur många poäng spelas ett vanligt set i volleyboll? | 0) 21 / 1) 25 / 2) 15 / 3) 30
+spoa-0149 [Volleyboll] Hur högt sitter volleybollnätet för herrar? | 0) 2,10 meter / 1) 2,60 meter / 2) 2,43 meter / 3) 2,24 meter
+spoa-0150 [Vid nätet] Vad kallas volleybollens slag med sammansatta händer och bollkontakt mot underarmarna? | 0) Smash / 1) Bagger / 2) Fingerslag / 3) Block
+spoa-0151 [Vid nätet] Vad kallas den specialspelare i volleyboll som bara får spela i baklinjen? | 0) Diagonal / 1) Passare / 2) Libero / 3) Center
+spoa-0152 [Beachvolley] Vilket år kom beachvolleyboll med på det olympiska programmet? | 0) 1988 / 1) 2000 / 2) 1996 / 3) 1964
+spoa-0153 [Rugby] Vilken elev ska enligt legenden ha uppfunnit rugbyn 1823 genom att springa med bollen? | 0) William Webb Ellis / 1) Ebenezer Morley / 2) Thomas Arnold / 3) Walter Camp
+spoa-0154 [Rugby] Hur många spelare har ett lag i rugby league? | 0) 12 / 1) 13 / 2) 11 / 3) 15
+spoa-0155 [Rugby] I vilken engelsk stad bildades 1895 den utbrytarliga som blev rugby league? | 0) Liverpool / 1) Leeds / 2) Manchester / 3) Huddersfield
+spoa-0156 [Rugbyregler] Hur många poäng ger ett försök, en try, i rugby union? | 0) 3 / 1) 4 / 2) 5 / 3) 6
+spoa-0157 [Rugbyregler] Vad kallas rugbyns fasta situation där lagens forwards trycker mot varandra och bollen rullas in i mitten? | 0) Line-out / 1) Maul / 2) Klunga / 3) Ruck
+spoa-0158 [Rugby-VM] Vilka två länder arrangerade det första världsmästerskapet i rugby 1987? | 0) England och Frankrike / 1) Nya Zeeland och Australien / 2) Wales och Skottland / 3) Sydafrika och Namibia
+spoa-0159 [Rugby-VM] Vilket land både arrangerade och vann världsmästerskapet i rugby 1995? | 0) Nya Zeeland / 1) Australien / 2) England / 3) Sydafrika
+spoa-0160 [Rugby-VM] Vem avgjorde rugby-VM-finalen 2003 mot Australien med en droppspark? | 0) Jason Robinson / 1) Martin Johnson / 2) Lawrence Dallaglio / 3) Jonny Wilkinson
+spoa-0161 [Rugbyturneringar] Vilket land blev år 2000 det sjätte landet i rugbyturneringen Six Nations? | 0) Georgien / 1) Frankrike / 2) Italien / 3) Spanien
+spoa-0162 [Rugbyturneringar] Vilken variant av rugby kom med i de olympiska spelen 2016? | 0) Strandrugby / 1) Sjumannarugby / 2) Rugby league / 3) Tag rugby
+spoa-0163 [Rugbylandslag] Vilket rugbylandslag kallas All Blacks? | 0) Wales / 1) Australien / 2) Nya Zeeland / 3) Sydafrika
+spoa-0164 [Rugbylandslag] Vilket rugbylandslag kallas Springboks? | 0) Australien / 1) Argentina / 2) Sydafrika / 3) Fiji
+spoa-0165 [Rugbylandslag] Vad heter den maoriska dans som Nya Zeelands rugbylag framför inför landskamper? | 0) Hula / 1) Poi / 2) Haka / 3) Siva
+spoa-0166 [Cricket] Hur många lodräta pinnar, stumps, består en cricketgrind av? | 0) Fyra / 1) Fem / 2) Tre / 3) Två
+spoa-0167 [Cricket] Hur många godkända kast ingår i en over i cricket? | 0) Åtta / 1) Tio / 2) Sex / 3) Fyra
+spoa-0168 [Cricket] Hur många dagar kan en testmatch i cricket som längst pågå? | 0) Tre / 1) Fem / 2) En / 3) Sju
+spoa-0169 [Cricketspråk] Vad står förkortningen lbw för i cricket? | 0) Left behind wicket / 1) Lost ball wicket / 2) Low bowled wide / 3) Leg before wicket
+spoa-0170 [Cricketspråk] Vad kallas en cricketslagman som blir utslagen utan att ha gjort en enda run? | 0) Dot / 1) Duck / 2) Century / 3) Maiden
+spoa-0171 [Cricketspråk] Vad kallas det när en slagman gör 100 runs i cricket? | 0) Century / 1) Maiden / 2) Jackpot / 3) Hat-trick
+spoa-0172 [Cricket] Av vilket träslag tillverkas cricketslagträn vanligen? | 0) Lönn / 1) Ask / 2) Hickory / 3) Vitpil
+spoa-0173 [Cricketvärlden] Vilka två länder möts i cricketserien The Ashes? | 0) Indien och Pakistan / 1) England och Indien / 2) Australien och Nya Zeeland / 3) England och Australien
+spoa-0174 [Cricketvärlden] Vad gav upphov till namnet på cricketserien The Ashes 1882? | 0) En brand på arenan / 1) En gammal engelsk folkvisa / 2) En urna med en kaptens aska / 3) En ironisk tidningsartikel
+spoa-0175 [Cricketvärlden] Vilket land representerade slagmannen Sachin Tendulkar, kallad The Little Master? | 0) Indien / 1) Pakistan / 2) Sri Lanka / 3) Västindien
+spoa-0176 [Cricketvärlden] Vilket år spelades det första världsmästerskapet i cricket för herrar? | 0) 1975 / 1) 1983 / 2) 1992 / 3) 1952
+spoa-0177 [Cricketvärlden] I vilken stad ligger den klassiska cricketarenan Lord's? | 0) Birmingham / 1) London / 2) Manchester / 3) Leeds
+spoa-0178 [Baseboll] Hur många strikes behöver pitchern kasta för att bränna slagmannen? | 0) Fem / 1) Tre / 2) Fyra / 3) Två
+spoa-0179 [Baseboll] Vad kallas det i baseboll när slagmannen får gå till första bas efter fyra felaktiga kast? | 0) Walk / 1) Home run / 2) Strikeout / 3) Bunt
+spoa-0180 [Baseboll] Vilken geometrisk form bildar basebollens fyra baser? | 0) En cirkel / 1) En triangel / 2) En kvadrat / 3) En femhörning
+spoa-0181 [MLB] Vilka två ligors mästare möts i basebollens World Series? | 0) Pacific League och Central League / 1) MLB och NPB / 2) NL East och NL West / 3) National League och American League
+spoa-0182 [Basebollhistoria] Vilket år spelades den första World Series i baseboll? | 0) 1876 / 1) 1891 / 2) 1920 / 3) 1903
+spoa-0183 [Basebollhistoria] Från vilken klubb såldes Babe Ruth till New York Yankees inför säsongen 1920? | 0) Baltimore Orioles / 1) Chicago Cubs / 2) Detroit Tigers / 3) Boston Red Sox
+spoa-0184 [Basebollhistoria] Hur många homeruns slog Babe Ruth under sin MLB-karriär? | 0) 714 / 1) 660 / 2) 512 / 3) 755
+spoa-0185 [Basebollhistoria] Vem blev 1947 den förste afroamerikanske spelaren i MLB i modern tid? | 0) Willie Mays / 1) Hank Aaron / 2) Satchel Paige / 3) Jackie Robinson
+spoa-0186 [MLB] I vilken ort i delstaten New York ligger basebollens Hall of Fame? | 0) Buffalo / 1) Albany / 2) Cooperstown / 3) Syracuse
+spoa-0187 [Amerikansk fotboll] Hur många poäng ger en touchdown i amerikansk fotboll? | 0) 3 / 1) 6 / 2) 7 / 3) 5
+spoa-0188 [Amerikansk fotboll] Hur många poäng ger en safety i amerikansk fotboll? | 0) 6 / 1) 1 / 2) 3 / 3) 2
+spoa-0189 [NFL-historia] Vilket år blev det tillåtet att passa bollen framåt i amerikansk fotboll? | 0) 1906 / 1) 1920 / 2) 1876 / 3) 1869
+spoa-0190 [NFL-historia] Vad hette NFL när ligan bildades 1920? | 0) United States Football League / 1) National Gridiron League / 2) American Football League / 3) American Professional Football Association
+spoa-0191 [NFL-historia] Vilken av dessa NFL-klubbar var med redan när ligan bildades 1920? | 0) Dallas Cowboys / 1) New York Giants / 2) Chicago Bears / 3) Pittsburgh Steelers
+spoa-0192 [NFL-historia] Vilken konkurrerande liga slogs ihop med NFL 1970? | 0) USFL / 1) XFL / 2) AFL / 3) WFL
+spoa-0193 [Super Bowl] Med vilka siffror numreras Super Bowl-matcherna? | 0) Romerska siffror / 1) Arabiska siffror / 2) Årtal / 3) Bokstäver
+spoa-0194 [Pokaler] Vad heter trofén som vinnaren av Super Bowl får? | 0) Walter Camp Trophy / 1) Vince Lombardi Trophy / 2) Commissioner's Trophy / 3) Larry O'Brien Trophy
+spoa-0195 [NFL-historia] Vilken NFL-klubb vann samtliga matcher under säsongen 1972, slutspelet inräknat? | 0) Dallas Cowboys / 1) Pittsburgh Steelers / 2) Green Bay Packers / 3) Miami Dolphins
+spoa-0196 [Gridiron] Vad kallas den långa höga spark ett lag ofta gör på fjärde försöket i amerikansk fotboll? | 0) Kickoff / 1) Punt / 2) Field goal / 3) Onside kick
+spoa-0197 [Gridiron] Hur många spelare har ett lag på planen i kanadensisk fotboll? | 0) Tretton / 1) Elva / 2) Tio / 3) Tolv
+spoa-0198 [Mästerskap] Vilket är världens äldsta kontinentala mästerskap i fotboll, spelat första gången 1916? | 0) Copa América / 1) Asiatiska mästerskapet / 2) Fotbolls-EM / 3) Afrikanska mästerskapet
+spoa-0199 [Ligor] Vilket år grundades engelska Premier League? | 0) 1888 / 1) 1992 / 2) 2000 / 3) 1975
+spoa-0200 [Ligor] Vilken säsong startade den tyska proffsligan Bundesliga? | 0) 1963/64 / 1) 1974/75 / 2) 1949/50 / 3) 1954/55
+spoa-0201 [Ligor] Vilken säsong startade den engelska fotbollsligan? | 0) 1888/1889 / 1) 1863/1864 / 2) 1871/1872 / 3) 1900/1901
+spoa-0202 [Fotbollshistoria] Vilka två länder spelade den första fotbollslandskampen utanför Brittiska öarna, 1885? | 0) Uruguay och Argentina / 1) USA och Kanada / 2) Nederländerna och Belgien / 3) Österrike och Ungern
+spoa-0203 [Fotbollsjuridik] Vad gav Bosmandomen 1995 fotbollsspelare inom EU rätt till? | 0) Att spela i flera landslag / 1) Fritt klubbyte när kontraktet gått ut / 2) Fri sjukvård i hela EU / 3) Högre minimilön
+spoa-0204 [Klubbnamn] I vilken stadsdel i London grundades Arsenal 1886? | 0) Islington / 1) Woolwich / 2) Greenwich / 3) Highbury
+spoa-0205 [Straffpunkten] Vilken före detta domare brukar anses ha kommit på idén med straffsparksläggning? | 0) Pierluigi Collina / 1) Howard Webb / 2) Ken Aston / 3) Karl Wald
+spoa-0206 [Guldbollar] Vad belönas med Guldskon i europeisk fotboll? | 0) Årets vackraste mål / 1) Bästa målvakt i Europa / 2) Bästa målgörare i Europa / 3) Bästa unga spelare
+spoa-0207 [Svensk fotboll] Vilken nederländsk klubb värvade Zlatan Ibrahimović från Malmö FF 2001? | 0) AZ Alkmaar / 1) PSV Eindhoven / 2) Feyenoord / 3) Ajax
+spoa-0208 [Ordet soccer] Från vilken sport ville man ursprungligen skilja vanlig fotboll med ordet soccer? | 0) Rugby / 1) Gaelisk fotboll / 2) Amerikansk fotboll / 3) Cricket
+spoa-0209 [Ishockeyhistoria] Vilken annan sport hanterade det internationella ishockeyförbundet från början, när det bildades 1908? | 0) Bandy / 1) Landhockey / 2) Curling / 3) Konståkning
+spoa-0210 [Pokaler] Till vilka lag skulle Stanley Cup ursprungligen delas ut när pokalen skänktes 1892? | 0) Nordamerikas bästa proffslag / 1) Kanadas bästa amatörlag / 2) Världsmästarna i ishockey / 3) Vinnaren av Montréals stadsliga
+spoa-0211 [Hockeyspråk] Vad kallas förlängning i ishockey där första målet avgör matchen? | 0) Golden puck / 1) Shoot-out / 2) Power break / 3) Sudden death
+spoa-0212 [Hockeyturneringar] I vilken schweizisk ort spelas ishockeyturneringen Spengler Cup kring jul och nyår? | 0) Zürich / 1) Lugano / 2) Sankt Moritz / 3) Davos
+spoa-0213 [Baskethistoria] Vilket datum firas World Basketball Day, till minne av den första basketmatchen? | 0) 9 februari / 1) 6 juni / 2) 1 april / 3) 21 december
+spoa-0214 [Basket] Vad kallas basket ofta fortfarande på finlandssvenska? | 0) Nätboll / 1) Ringboll / 2) Korgboll / 3) Kastboll
+spoa-0215 [Volleyboll] Vilket år hölls det första världsmästerskapet i volleyboll för herrar? | 0) 1930 / 1) 1949 / 2) 1957 / 3) 1964
+spoa-0216 [Handbollshistoria] Vilket år spelades det sista världsmästerskapet i handboll för elvamannalag? | 0) 1954 / 1) 1938 / 2) 1972 / 3) 1966
+spoa-0217 [Handbollshistoria] Vilket år bildades det internationella handbollsförbundet IHF? | 0) 1936 / 1) 1928 / 2) 1957 / 3) 1946
+spoa-0218 [Rugbyturneringar] Vilka fyra lag spelade rugbyturneringen som senare blev Six Nations när den startade 1883? | 0) England, Frankrike, Skottland och Wales / 1) Skottland, Wales, Irland och Frankrike / 2) England, Irland, Frankrike och Italien / 3) England, Irland, Skottland och Wales
+spoa-0219 [Cricketvärlden] Vilken klubb administrerar cricketens regelverk tillsammans med ICC? | 0) Marylebone Cricket Club / 1) Surrey Cricket Club / 2) Melbourne Cricket Club / 3) Yorkshire County Cricket Club
+spoa-0220 [Crickethistoria] Vilket år spelade England och Australien sina första testmatcher i cricket? | 0) 1928 / 1) 1851 / 2) 1877 / 3) 1900
+spoa-0221 [Basebollhistoria] Mellan vilka år var baseboll officiell OS-gren innan den togs bort efter 2008? | 0) 1936–1988 / 1) 1992–2008 / 2) 1984–2004 / 3) 1964–1996
+spoa-0222 [Gridiron] Vad kallas det när quarterbacken samlar anfallsspelarna för att förmedla nästa spel? | 0) Snap / 1) Blitz / 2) Huddle / 3) Scrimmage
+spoa-0223 [Amerikansk fotboll] Hur lång är en amerikansk fotbollsplan inklusive målområdena? | 0) 150 yards / 1) 120 yards / 2) 110 yards / 3) 100 yards
+spoa-0224 [Domarens regler] Vad händer med en fotbollsspelare som får sitt andra gula kort i samma match? | 0) Spelaren får böta / 1) Spelaren blir utvisad / 2) Ingenting särskilt / 3) Laget får en straff emot sig
+spoa-0225 [Domarens regler] Vad döms när bollen går ut över sidlinjen i fotboll? | 0) Inkast / 1) Inspark / 2) Hörna / 3) Frispark
+spoa-0226 [Domarens regler] Vad döms i fotboll när det försvarande laget slår bollen ut över sin egen kortlinje? | 0) Inkast / 1) Inspark / 2) Straffspark / 3) Hörna
+spoa-0227 [Fotbollsspråk] Hur många mål har en fotbollsspelare gjort när det kallas hattrick? | 0) Tre / 1) Fem / 2) Fyra / 3) Två
+spoa-0228 [Arenor] Vilken engelsk klubb har spelat på Old Trafford sedan 1910? | 0) Liverpool / 1) Arsenal / 2) Manchester United / 3) Manchester City
+spoa-0229 [Arenor] I vilken stad ligger Englands nationalarena Wembley? | 0) Manchester / 1) Birmingham / 2) London / 3) Liverpool
+spoa-0230 [Hemmaplan] Vilken engelsk klubb har Anfield som hemmaarena? | 0) Liverpool / 1) Manchester City / 2) Leeds United / 3) Everton
+spoa-0231 [Damfotboll] Hur ofta spelas världsmästerskapet i fotboll för damer? | 0) Vart femte år / 1) Vart fjärde år / 2) Vartannat år / 3) Varje år
+spoa-0232 [Hockeyspråk] Hur lång är den vanligaste utvisningen i ishockey? | 0) En minut / 1) Fem minuter / 2) Tio minuter / 3) Två minuter
+spoa-0233 [Rinken] Vad kallas den vägg som omger en ishockeyrink? | 0) Barriär / 1) Sarg / 2) Vall / 3) Plank
+spoa-0234 [Rinken] Vilken färg har de två linjer som delar ishockeyrinken i tre zoner? | 0) Svart / 1) Blå / 2) Gul / 3) Röd
+spoa-0235 [Basketregler] Hur många poäng ger ett lyckat straffkast i basket? | 0) Två / 1) Ett / 2) Tre / 3) Inget
+spoa-0236 [NBA] Vad står förkortningen NBA för? | 0) North American Basketball Alliance / 1) National Basketball Association / 2) National Ball Association / 3) New Basketball America
+spoa-0237 [Vid nätet] Hur många spelare har ett volleybollag på planen samtidigt? | 0) Fem / 1) Fyra / 2) Sju / 3) Sex
+spoa-0238 [Vid nätet] Vad kallas volleybollens hårda anfallsslag med en hand? | 0) Serve / 1) Smash / 2) Fingerslag / 3) Bagger
+spoa-0239 [Vid nätet] Får en volleybollspelare röra nätet under spel? | 0) Ja, men bara vid block / 1) Ja, med händerna / 2) Nej, aldrig / 3) Ja, med fötterna
+spoa-0240 [Beachvolley] Hur många spelare har varje lag i beachvolleyboll? | 0) Två / 1) Sex / 2) Tre / 3) Fyra
+spoa-0241 [Cricket] Hur många spelare har ett cricketlag? | 0) Tolv / 1) Femton / 2) Elva / 3) Nio
+spoa-0242 [Crickethistoria] I vilket land kan cricket dateras tillbaka till åtminstone 1500-talet? | 0) England / 1) Skottland / 2) Indien / 3) Australien
+spoa-0243 [Cricketspråk] Vad kallas kastaren i cricket på engelska? | 0) Batsman / 1) Keeper / 2) Pitcher / 3) Bowler
+spoa-0244 [Baseboll] Vad kallas spelaren som tar emot pitcherns kast i baseboll? | 0) Outfielder / 1) Batter / 2) Shortstop / 3) Catcher
+spoa-0245 [MLB] Vad heter Nordamerikas stora proffsliga i baseboll? | 0) National Baseball League / 1) Major League Baseball / 2) American Baseball Association / 3) Pro Baseball America
+spoa-0246 [Gridiron] Vilken position kastar oftast passningarna i amerikansk fotboll? | 0) Tight end / 1) Linebacker / 2) Running back / 3) Quarterback
+spoa-0247 [Amerikansk fotboll] Hur många spelare har varje lag på planen i amerikansk fotboll? | 0) Tolv / 1) Femton / 2) Elva / 3) Tio
+spoa-0248 [Amerikansk fotboll] Vilken form har bollen i amerikansk fotboll? | 0) Oval / 1) Platt / 2) Rund / 3) Fyrkantig
+spoa-0249 [Bandy] Vilken sport kallas poetiskt för vinterns fotboll? | 0) Ishockey / 1) Bandy / 2) Innebandy / 3) Curling
+spoa-0250 [Innebandy] Hur många utespelare har ett innebandylag på planen samtidigt? | 0) Tre / 1) Fem / 2) Fyra / 3) Sex

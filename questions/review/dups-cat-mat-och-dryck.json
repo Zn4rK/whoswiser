@@ -1,0 +1,32 @@
+[
+ {
+  "reword": "mata-0023",
+  "because_of": "mata-0022",
+  "note": "Names Auguste Escoffier, which is the answer to mata-0022."
+ },
+ {
+  "reword": "mata-0024",
+  "because_of": "mata-0022",
+  "note": "Names Auguste Escoffier, which is the answer to mata-0022."
+ },
+ {
+  "reword": "mat-0080",
+  "because_of": "matb-0128",
+  "note": "Says 'mjölksockret laktos', giving away the answer (Laktos) to matb-0128."
+ },
+ {
+  "reword": "matb-0214",
+  "because_of": "mata-0117",
+  "note": "Calls kaiserschmarrn 'den österrikiska pannkaksrätten', giving away the answer (Österrike) to mata-0117."
+ },
+ {
+  "reword": "matb-0052",
+  "because_of": "mat-0008",
+  "note": "Says 'emmentalerosten', giving away the answer (Emmentaler) to mat-0008."
+ },
+ {
+  "reword": "mata-0161",
+  "because_of": "matb-0149",
+  "note": "Names rakfisk, which is the answer to matb-0149."
+ }
+]

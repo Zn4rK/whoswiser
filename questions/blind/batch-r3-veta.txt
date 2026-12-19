@@ -1,0 +1,251 @@
+veta-0001 [Mått och enheter] Vilken storhet mäts i SI-enheten pascal? | 0) Laddning / 1) Tryck / 2) Energi / 3) Effekt
+veta-0002 [Mått och enheter] Vilken fysikalisk storhet mäts i watt? | 0) Kraft / 1) Spänning / 2) Energi / 3) Effekt
+veta-0003 [Mått och enheter] Vilken storhet mäts i SI-enheten joule? | 0) Tryck / 1) Effekt / 2) Energi / 3) Temperatur
+veta-0004 [Mått och enheter] Vilken kraft sägs ungefär motsvara tyngden av ett mindre äpple? | 0) En joule / 1) En newton / 2) En pascal / 3) En watt
+veta-0005 [Hästkrafter] Ungefär hur många watt motsvarar en hästkraft? | 0) Cirka 350 / 1) Cirka 735 / 2) Cirka 100 / 3) Cirka 1 500
+veta-0006 [Fritt fall] Ungefär hur stor är tyngdaccelerationen vid jordytan? | 0) Cirka 6,7 m/s² / 1) Cirka 9,8 m/s² / 2) Cirka 98 m/s² / 3) Cirka 12,4 m/s²
+veta-0007 [Enkla maskiner] Vilken enkel maskin syftade Arkimedes på med orden ”Ge mig en fast punkt och jag skall rubba jorden”? | 0) Lutande planet / 1) Skruven / 2) Kilen / 3) Hävstången
+veta-0008 [Enkla maskiner] Hävstången räknas som en av hur många klassiska enkla maskiner? | 0) Sju / 1) Fem / 2) Tio / 3) Tre
+veta-0009 [Tryck och flytkraft] Enligt Arkimedes princip är lyftkraften på ett föremål i en vätska lika stor som vad? | 0) Tyngden av den undanträngda vätskan / 1) Vätskans totala tyngd / 2) Vätskans tryck vid ytan / 3) Föremålets egen tyngd
+veta-0010 [Fysikens lagar] Vilken lag säger att en fjäders förlängning är proportionell mot kraften som drar i den? | 0) Hookes lag / 1) Boyles lag / 2) Snells lag / 3) Ohms lag
+veta-0011 [Fritt fall] Från vilket torn ska Galileo Galilei enligt en obevisad uppgift ha släppt föremål i sina fallförsök? | 0) Lutande tornet i Pisa / 1) Torre del Mangia i Siena / 2) Giottos klocktorn i Florens / 3) Markustornet i Venedig
+veta-0012 [Krafter i rörelse] Vilken av Newtons rörelselagar syns tydligt i rekylen när ett gevär avfyras? | 0) Tredje lagen / 1) Gravitationslagen / 2) Första lagen / 3) Andra lagen
+veta-0013 [Krafter i rörelse] Vad kallas Newtons första rörelselag också? | 0) Tröghetslagen / 1) Energilagen / 2) Kraftlagen / 3) Reaktionslagen
+veta-0014 [Gravitation] Enligt Newtons gravitationslag är kraften mellan två kroppar omvänt proportionell mot vad? | 0) Kuben på avståndet / 1) Roten ur avståndet / 2) Kvadraten på avståndet / 3) Avståndet
+veta-0015 [Krafter i rörelse] Vilken storhet är produkten av ett föremåls massa och hastighet? | 0) Kraft / 1) Rörelseenergi / 2) Effekt / 3) Rörelsemängd
+veta-0016 [Vardagsfysik] Vad kallas kraften som motverkar rörelsen mellan två ytor som ligger mot varandra? | 0) Lyftkraft / 1) Centripetalkraft / 2) Normalkraft / 3) Friktion
+veta-0017 [Berömda experiment] Vilka djur klarade inte att dra isär de magdeburgska halvkloten 1654? | 0) Mulåsnor / 1) Oxar / 2) Hästar / 3) Elefanter
+veta-0018 [Strömmande fluider] Vilken schweizisk forskare gav 1738 ut boken Hydrodynamica? | 0) Blaise Pascal / 1) Leonhard Euler / 2) Christiaan Huygens / 3) Daniel Bernoulli
+veta-0019 [Svängningar] Vad beror en enkel pendels svängningstid på vid små utslag, förutom tyngdaccelerationen? | 0) Trådens längd / 1) Viktens material / 2) Viktens massa / 3) Utslagets storlek
+veta-0020 [Jorden snurrar] Vilken effekt, uppkallad efter en fransman, får stora luftmassor och stormar att rotera? | 0) Dopplereffekten / 1) Peltiereffekten / 2) Comptoneffekten / 3) Corioliseffekten
+veta-0021 [Vardagsfysik] Ungefär hur mycket väger en kubikmeter vatten? | 0) 10 000 kg / 1) 1 000 kg / 2) 100 kg / 3) 500 kg
+veta-0022 [Grekiska tecken] Vilken grekisk bokstav används ofta som beteckning för densitet? | 0) Omega (Ω) / 1) My (μ) / 2) Rå (ρ) / 3) Lambda (λ)
+veta-0023 [Mått och enheter] Vilken SI-enhet används för vridmoment? | 0) Joule per sekund / 1) Kilowatt / 2) Pascal / 3) Newtonmeter
+veta-0024 [Tryck och flytkraft] Vilken princip om tryck i vätskor har viktiga tillämpningar inom hydrauliken? | 0) Bernoullis princip / 1) Arkimedes princip / 2) Pascals princip / 3) Huygens princip
+veta-0025 [Varmt och kallt] Utifrån vilken naturkonstant definieras temperaturenheten kelvin? | 0) Avogadros konstant / 1) Boltzmanns konstant / 2) Gravitationskonstanten / 3) Plancks konstant
+veta-0026 [Termodynamik] Hur många huvudsatser brukar termodynamiken sägas ha? | 0) Sex / 1) Två / 2) Fyra / 3) Tre
+veta-0027 [Termodynamik] Vilken av termodynamikens huvudsatser säger att energi varken kan skapas eller förstöras? | 0) Andra huvudsatsen / 1) Första huvudsatsen / 2) Tredje huvudsatsen / 3) Nollte huvudsatsen
+veta-0028 [Drömmaskinen] Vad kallas en tänkt maskin som skulle gå för evigt utan att tillföras energi? | 0) Deus ex machina / 1) Carnotmaskin / 2) Perpetuum mobile / 3) Stirlingmotor
+veta-0029 [Varmt och kallt] Vad kallas värmeöverföring som sker genom att en vätska eller gas strömmar? | 0) Konvektion / 1) Strålning / 2) Diffusion / 3) Konduktion
+veta-0030 [Vardagsfysik] Vad kallas den kalla luftström som sjunker från ett kallt fönster ner mot golvet? | 0) Köldbrygga / 1) Fallvind / 2) Kallfront / 3) Kallras
+veta-0031 [Vardagsfysik] Vad händer med vattnets kokpunkt högt upp på ett berg? | 0) Den stiger / 1) Den beror på vattenmängden / 2) Den är oförändrad / 3) Den sjunker
+veta-0032 [Aggregationstillstånd] Vad kallas den kombination av tryck och temperatur där ett ämne kan vara fast, flytande och gas samtidigt? | 0) Kritisk punkt / 1) Fryspunkt / 2) Trippelpunkt / 3) Daggpunkt
+veta-0033 [Termodynamik] Vilken storhet, betecknad S, mäter hur mycket värmeenergi som inte kan omvandlas till arbete? | 0) Effekt / 1) Exergi / 2) Entropi / 3) Entalpi
+veta-0034 [Termodynamik] Vilken fransk fysiker anses ha lagt grunden till termodynamiken med sin teori om värmemaskiner? | 0) André-Marie Ampère / 1) Blaise Pascal / 2) Sadi Carnot / 3) Joseph Fourier
+veta-0035 [Ljusets gåtor] Vilken holländsk forskare har gett namn åt lagen för ljusets brytning? | 0) Willebrord Snell / 1) Hendrik Lorentz / 2) Antonie van Leeuwenhoek / 3) Christiaan Huygens
+veta-0036 [Optik] Vad kallas det när ljus ändrar riktning vid övergången mellan två material, som luft och vatten? | 0) Interferens / 1) Diffraktion / 2) Refraktion / 3) Reflektion
+veta-0037 [Optik] Vilken måttenhet anger styrkan hos glasögon och kontaktlinser? | 0) Candela / 1) Dioptri / 2) Lux / 3) Lumen
+veta-0038 [Ljusets gåtor] Vilken typ av strålning upptäckte William Herschel med en termometer strax bortom spektrumets röda ände? | 0) Ultraviolett strålning / 1) Infraröd strålning / 2) Mikrovågsstrålning / 3) Röntgenstrålning
+veta-0039 [Laserljus] Vilken kristall användes i den allra första lasern? | 0) Diamant / 1) Kvarts / 2) Rubin / 3) Safir
+veta-0040 [Blå himmel] Vad kallas spridningen av solljus i atmosfären som gör att himlen ser blå ut? | 0) Mie-spridning / 1) Rayleigh-spridning / 2) Thomsonspridning / 3) Comptonspridning
+veta-0041 [Optik] Vilket fenomen gör att ljus kan ledas långa sträckor inuti en optisk fiber? | 0) Dispersion / 1) Diffraktion / 2) Totalreflektion / 3) Polarisation
+veta-0042 [Optikens pionjärer] Vilken forskare, född i Basra år 965, räknas som en av optikens pionjärer? | 0) Ibn al-Haytham / 1) Averroës / 2) Avicenna / 3) al-Khwarizmi
+veta-0043 [Regnbågens färger] Vilken färg i det synliga spektrumet har kortast våglängd? | 0) Grön / 1) Röd / 2) Violett / 3) Gul
+veta-0044 [Osynligt ljus] Vad kallas strålning med något kortare våglängd än det synliga ljuset? | 0) Infraröd strålning / 1) Radiovågor / 2) Mikrovågor / 3) Ultraviolett strålning
+veta-0045 [Ljusets gåtor] Inom vilket våglängdsområde ligger det synliga ljuset ungefär? | 0) 380–800 mikrometer / 1) 380–800 nanometer / 2) 380–800 millimeter / 3) 380–800 pikometer
+veta-0046 [Newtons prisma] Vad kom Isaac Newton fram till om det vita ljuset genom sina optiska försök? | 0) Det färgas av prismats glas / 1) Det består av alla färger i regnbågsspektret / 2) Det består bara av rött och blått / 3) Det kan inte delas upp i färger
+veta-0047 [Vågor] Vem formulerade principen att varje punkt på en vågfront är källan till en ny våg? | 0) Johannes Kepler / 1) Willebrord Snell / 2) Isaac Newton / 3) Christiaan Huygens
+veta-0048 [Berömda experiment] Vilket experiment visar ljusets våg-partikel-dualitet genom ett interferensmönster? | 0) Stern–Gerlachs experiment / 1) Dubbelspaltexperimentet / 2) Michelson–Morleys experiment / 3) Millikans oljedroppsexperiment
+veta-0049 [Ljud och toner] Under vilken frekvens räknas ljud som infraljud? | 0) 20 hertz / 1) 200 hertz / 2) 2 000 hertz / 3) 20 000 hertz
+veta-0050 [Snabbare än ljudet] Vilket mått anger kvoten mellan ett föremåls hastighet och ljudets hastighet? | 0) Reynoldstal / 1) Knop / 2) Beaufort / 3) Machtal
+veta-0051 [Rymdens tystnad] Genom vilket av följande kan ljud inte färdas? | 0) Vatten / 1) Luft / 2) Vakuum / 3) Stål
+veta-0052 [Ljud och toner] Hur förändras frekvensen när en ton höjs en oktav? | 0) Den fördubblas / 1) Den halveras / 2) Den tredubblas / 3) Den ökar med en tiondel
+veta-0053 [Svängningar] Vad kallas det när ett system svänger med kraftigt ökande amplitud nära sin egenfrekvens? | 0) Dämpning / 1) Interferens / 2) Diffraktion / 3) Resonans
+veta-0054 [Elläran] Vilken storhet mäts i enheten ampere? | 0) Elektrisk spänning / 1) Elektrisk laddning / 2) Elektrisk resistans / 3) Elektrisk ström
+veta-0055 [Elläran] Vilken storhet mäts i volt? | 0) Elektrisk effekt / 1) Elektrisk laddning / 2) Elektrisk spänning / 3) Elektrisk ström
+veta-0056 [Elläran] Hur skrivs Ohms lag, med U för spänning, R för resistans och I för ström? | 0) U = R / I / 1) U = I / R / 2) U = R + I / 3) U = R · I
+veta-0057 [Elläran] Vilken storhet mäts i enheten coulomb? | 0) Elektrisk ström / 1) Magnetisk flödestäthet / 2) Kapacitans / 3) Elektrisk laddning
+veta-0058 [Magnetiskt] Vilken storhet mäts i SI-enheten tesla? | 0) Elektrisk kapacitans / 1) Magnetisk flödestäthet / 2) Elektrisk effekt / 3) Ljusstyrka
+veta-0059 [Elläran] Vilken elektrisk storhet mäts i farad? | 0) Konduktans / 1) Induktans / 2) Kapacitans / 3) Resistans
+veta-0060 [Elektriska pionjärer] Vilket fenomen började Michael Faraday upptäcka i en serie experiment från 1831? | 0) Elektromagnetisk induktion / 1) Radioaktivitet / 2) Supraledning / 3) Fotoelektrisk effekt
+veta-0061 [Elektriska pionjärer] Vad kallas ett ledande hölje som skärmar av sitt inre från elektriska fält? | 0) Teslaspole / 1) Leidenflaska / 2) Maxwells demon / 3) Faradays bur
+veta-0062 [Åskväder] Vad lät Benjamin Franklin enligt berättelsen flyga under ett åskväder 1752? | 0) En glidflygare / 1) En drake / 2) En ballong / 3) En duva
+veta-0063 [Elektriska pionjärer] Vilka djur studerade Luigi Galvani när han upptäckte galvanismen år 1780? | 0) Råttor / 1) Ålar / 2) Grodor / 3) Duvor
+veta-0064 [Elläran] Vilken elektrisk komponent är en leidenflaska? | 0) Ett batteri / 1) En transistor / 2) Ett motstånd / 3) En kondensator
+veta-0065 [Kallt och strömförande] Vad upptäckte Heike Kamerlingh Onnes år 1911? | 0) Supraledning / 1) Elektronen / 2) Radioaktivitet / 3) Röntgenstrålning
+veta-0066 [Atomens värld] Vilken partikel visade J.J. Thomson år 1897 var en subatomär partikel, när han studerade katodstrålar? | 0) Protonen / 1) Positronen / 2) Elektronen / 3) Neutronen
+veta-0067 [Ordets ursprung] Ordet elektricitet kommer av det grekiska ordet för vilket material? | 0) Koppar / 1) Bärnsten / 2) Glas / 3) Järn
+veta-0068 [Elektromagnetism] Vem sammanförde 1864 de ekvationer som beskriver elektromagnetiska fenomen? | 0) Michael Faraday / 1) Oliver Heaviside / 2) James Clerk Maxwell / 3) Lord Kelvin
+veta-0069 [Magnetiskt] Vilken sorts magnetisk pol finns rent fysikaliskt nära jordens geografiska nordpol? | 0) Både en nord- och en sydpol / 1) En magnetisk nordpol / 2) En magnetisk sydpol / 3) Ingen magnetisk pol
+veta-0070 [Atomens värld] Vilken partikel upptäckte Ernest Rutherford 1918 genom att skjuta alfapartiklar in i kvävgas? | 0) Positronen / 1) Neutronen / 2) Elektronen / 3) Protonen
+veta-0071 [Atomens värld] Vilken partikel påvisade James Chadwick experimentellt år 1932? | 0) Neutrinon / 1) Neutronen / 2) Protonen / 3) Positronen
+veta-0072 [Ord och partiklar] Ur vilken roman hämtade Murray Gell-Mann namnet kvark? | 0) Finnegans Wake / 1) Alice i Underlandet / 2) Moby Dick / 3) Ulysses
+veta-0073 [Kvantvärlden] Vilken partikel förutsade Wolfgang Pauli teoretiskt år 1931? | 0) Myonen / 1) Positronen / 2) Higgsbosonen / 3) Neutrinon
+veta-0074 [Antimateria] Vilken partikel är elektronens antipartikel? | 0) Positronen / 1) Neutrinon / 2) Fotonen / 3) Protonen
+veta-0075 [Antimateria] Vilken fysiker förutsade positronens existens år 1928? | 0) Paul Dirac / 1) Ernest Rutherford / 2) James Chadwick / 3) Carl Anderson
+veta-0076 [Kvantvärlden] Vilken princip säger att två fermioner inte kan vara i samma kvanttillstånd samtidigt? | 0) Ekvivalensprincipen / 1) Osäkerhetsprincipen / 2) Pauliprincipen / 3) Komplementaritetsprincipen
+veta-0077 [Strålning] Vilken typ av strålning stoppas redan av ett papper? | 0) Alfastrålning / 1) Gammastrålning / 2) Röntgenstrålning / 3) Betastrålning
+veta-0078 [Strålning] Alfapartiklar är atomkärnor av vilket grundämne? | 0) Uran / 1) Helium / 2) Litium / 3) Väte
+veta-0079 [Strålning] Vem upptäckte gammastrålningen år 1900 när han studerade uran? | 0) Wilhelm Röntgen / 1) Pierre Curie / 2) Henri Becquerel / 3) Paul Villard
+veta-0080 [Radioaktivitet] Vad kallas tiden det tar för hälften av ett radioaktivt ämne att sönderfalla? | 0) Relaxationstid / 1) Halveringstid / 2) Sönderfallskonstant / 3) Medellivslängd
+veta-0081 [Relativitet] Vilket år publicerade Albert Einstein sin allmänna relativitetsteori? | 0) 1905 / 1) 1921 / 2) 1927 / 3) 1915
+veta-0082 [Relativitet] Vid vilket naturfenomen mätte Arthur Eddington 1919 hur ljus böjs i solens gravitationsfält? | 0) En total solförmörkelse / 1) En Venuspassage / 2) En total månförmörkelse / 3) Ett kraftigt norrsken
+veta-0083 [Berömda experiment] Vad meddelade forskarna vid Advanced LIGO i februari 2016 att de hade upptäckt? | 0) Magnetiska monopoler / 1) Higgsbosonen / 2) Mörk materia / 3) Gravitationsvågor
+veta-0084 [Berömda experiment] Vilken teori fick sitt första starka motbevis i Michelson–Morleys experiment 1887? | 0) Läran om en ljusbärande eter / 1) Relativitetsteorin / 2) Atomteorin / 3) Kvantteorin
+veta-0085 [Berömda experiment] Vad bestämde Robert Millikan med sitt oljedroppsförsök från 1909? | 0) Elementarladdningens storlek / 1) Atomkärnans diameter / 2) Ljusets hastighet / 3) Gravitationskonstanten
+veta-0086 [Kärnfysik] I vilken sorts lokal byggdes reaktorn Chicago Pile-1? | 0) En nedlagd gruva / 1) En gammal kyrka / 2) En före detta squashbana / 3) En flyghangar
+veta-0087 [Atombomben] Vem har kallats ”atombombens fader” som ledare för Manhattanprojektet? | 0) Enrico Fermi / 1) Robert Oppenheimer / 2) Edward Teller / 3) Leo Szilard
+veta-0088 [Strålning] Vilken enhet för stråldos är uppkallad efter en svensk fysiker? | 0) Gray / 1) Röntgen / 2) Sievert / 3) Becquerel
+veta-0089 [Strålning] Vad mäter en geigermätare? | 0) Luftfuktighet / 1) Radioaktivitet / 2) Lufttryck / 3) Magnetfält
+veta-0090 [Kärnfysik] Vad kallas sammanslagning av atomkärnor? | 0) Jonisering / 1) Fission / 2) Fusion / 3) Sublimering
+veta-0091 [Kärnfysik] Vilka grundämnen har isotoper med mest bindningsenergi per nukleon, vilket gör dem till fusionens sista steg? | 0) Järn och nickel / 1) Kol och syre / 2) Uran och plutonium / 3) Väte och helium
+veta-0092 [Nobelpriset] Vilka korta ljuspulser belönades Anne L'Huillier för med Nobelpriset i fysik 2023? | 0) Attosekundpulser / 1) Nanosekundpulser / 2) Mikrosekundpulser / 3) Millisekundpulser
+veta-0093 [Svenska fysiker] Vid vilket universitet leder nobelpristagaren Anne L'Huillier en attofysikgrupp? | 0) Uppsala universitet / 1) Chalmers / 2) Lunds universitet / 3) KTH
+veta-0094 [Svenska fysiker] Inom vilket område fick Manne Siegbahn Nobelpriset i fysik 1924? | 0) Supraledning / 1) Röntgenspektroskopi / 2) Plasmafysik / 3) Kärnfysik
+veta-0095 [Svenska fysiker] Vilken svensk nobelpristagare i fysik var far till en annan nobelpristagare i fysik? | 0) Janne Rydberg / 1) Manne Siegbahn / 2) Hannes Alfvén / 3) Gustaf Dalén
+veta-0096 [Svenska fysiker] Vad hände Gustaf Dalén samma år som han fick Nobelpriset i fysik 1912? | 0) Han flyttade till USA / 1) Han blev adlad / 2) Han miste synen / 3) Han grundade Volvo
+veta-0097 [Svenska fysiker] Vilken svensk fysiker i Lund har gett namn åt en formel för atomers spektrallinjer? | 0) Anders Celsius / 1) Anders Ångström / 2) Manne Siegbahn / 3) Janne Rydberg
+veta-0098 [Kända fysiker] Vilken amerikansk fysiker satt med i kommittén som 1986 utredde Challengerkatastrofen? | 0) Richard Feynman / 1) Carl Sagan / 2) Edward Teller / 3) Murray Gell-Mann
+veta-0099 [Svarta hål] Vilken fysiker förutsade teoretiskt att svarta hål avger strålning? | 0) Carl Sagan / 1) Kip Thorne / 2) Roger Penrose / 3) Stephen Hawking
+veta-0100 [Strömkriget] Vilken strömtyp förespråkade Nikola Tesla i konkurrensen med Thomas Edison? | 0) Statisk elektricitet / 1) Växelström / 2) Svagström / 3) Likström
+veta-0101 [Kända fysiker] Vilket yrke hade James Prescott Joule, som gett namn åt energienheten? | 0) Ölbryggare / 1) Apotekare / 2) Urmakare / 3) Bokhandlare
+veta-0102 [Gaslagar] Vad säger Boyles lag om en gas vid konstant temperatur? | 0) Trycket är proportionellt mot temperaturen / 1) Volymen påverkas inte av trycket / 2) Volymen är proportionell mot trycket / 3) Volymen är omvänt proportionell mot trycket
+veta-0103 [Nobelpriset] Vilken fysiker fick 1915 Nobelpriset i fysik tillsammans med sin far, bara 25 år gammal? | 0) Paul Dirac / 1) Lawrence Bragg / 2) Carl Anderson / 3) Werner Heisenberg
+veta-0104 [Kvantvärlden] Vilken partikeltyp döpte Paul Dirac efter den indiske fysikern Satyendra Nath Bose? | 0) Boson / 1) Hadron / 2) Lepton / 3) Fermion
+veta-0105 [Ljud och toner] Vilken ton har frekvensen 440 hertz? | 0) Ettstrukna c / 1) Tvåstrukna e / 2) Ettstrukna a / 3) Lilla g
+veta-0106 [Vardagsfysik] Vilken frekvens har växelströmmen i det svenska elnätet? | 0) 50 Hz / 1) 100 Hz / 2) 230 Hz / 3) 60 Hz
+veta-0107 [Aggregationstillstånd] Vilket aggregationstillstånd är det vanligaste hos den synliga materien i universum? | 0) Plasma / 1) Gas / 2) Fast form / 3) Vätska
+veta-0108 [Aggregationstillstånd] I vilket naturfenomen förekommer plasma naturligt på jorden? | 0) Regnbågar / 1) Dimma / 2) Blixtar / 3) Hagel
+veta-0109 [Kalla tillstånd] Vilket aggregationstillstånd kan en förtunnad gas av bosoner övergå till vid extremt låga temperaturer? | 0) Fast kristall / 1) Plasma / 2) Bose–Einstein-kondensat / 3) Kvark–gluonplasma
+veta-0110 [Svenska fysiker] I vilken svensk stad utsågs Uddmanska huset till historisk plats för Lise Meitners roll i upptäckten av kärnklyvningen? | 0) Sigtuna / 1) Kungälv / 2) Uppsala / 3) Lund
+veta-0111 [Kvantvärlden] Vilken tysk fysiker räknas som kvantmekanikens främste upphovsman och fick Nobelpriset i fysik 1918? | 0) Max Born / 1) Werner Heisenberg / 2) Max Planck / 3) Erwin Schrödinger
+veta-0112 [Einsteins mirakelår] Var arbetade Albert Einstein under sitt mirakelår 1905? | 0) Universitetet i Berlin / 1) Universitetet i Zürich / 2) Princeton / 3) Patentverket i Bern
+veta-0113 [Naturkonstanter] Vilken naturkonstant används sedan 2019 för att definiera kilogrammet? | 0) Avogadros konstant / 1) Gravitationskonstanten / 2) Boltzmanns konstant / 3) Plancks konstant
+veta-0114 [Kilogrammet] Av vilka metaller tillverkades kilogramprototyperna från 1889? | 0) Platina och iridium / 1) Guld och silver / 2) Järn och nickel / 3) Koppar och zink
+veta-0115 [Kilogrammet] I vilken stad förvaras Sveriges nationella kilogramprototyp sedan 1976? | 0) Uppsala / 1) Borås / 2) Stockholm / 3) Göteborg
+veta-0116 [SI-systemet] Vad färdas enligt definitionen exakt en meter på 1/299 792 458 sekund? | 0) Ljuset i vakuum / 1) Ljudet i luft / 2) Jorden i sin bana / 3) En elektron i koppar
+veta-0117 [På latin] Vad betyder ordet candela, namnet på SI-enheten för ljusstyrka, på latin? | 0) Vaxljus / 1) Lykta / 2) Solstråle / 3) Eldsflamma
+veta-0118 [Ljusmått] Vilken SI-enhet används för ljusflöde? | 0) Candela / 1) Lux / 2) Watt / 3) Lumen
+veta-0119 [Ljusmått] Vad mäter enheten lux? | 0) Belysningsstyrka / 1) Färgtemperatur / 2) Ljusstyrka / 3) Ljusflöde
+veta-0120 [Berömda experiment] Vem räknas som den förste som lyckades ”väga jorden”, i ett experiment 1797–1798? | 0) Henry Cavendish / 1) Robert Boyle / 2) Isaac Newton / 3) Edmond Halley
+veta-0121 [Is och vatten] Ungefär vilken densitet har ren is? | 0) Cirka 720 kg/m³ / 1) Cirka 1 080 kg/m³ / 2) Cirka 1 000 kg/m³ / 3) Cirka 917 kg/m³
+veta-0122 [Vattenytan] Vad kallas krafterna mellan molekyler vid gränsytan mellan en vätska och luft? | 0) Adhesion / 1) Osmos / 2) Ytspänning / 3) Viskositet
+veta-0123 [Vardagsfysik] Vilken kraft kan driva vätskor genom mycket smala rör? | 0) Centrifugalkraft / 1) Normalkraft / 2) Kapillärkraft / 3) Corioliskraft
+veta-0124 [I köket] Vilken effekt gör att vattendroppar på en mycket het kokplatta skyddas av ett ångskikt och avdunstar långsamt? | 0) Peltiereffekten / 1) Leidenfrosteffekten / 2) Mpembaeffekten / 3) Tyndalleffekten
+veta-0125 [Krafter i rörelse] Vad kallas den skenbara kraft som strävar att dra en roterande kropp bort från rotationscentrum? | 0) Corioliskraft / 1) Lyftkraft / 2) Centrifugalkraft / 3) Centripetalkraft
+veta-0126 [Skrivbordsfysik] Vad visar skrivbordsleksaken Newtons vagga? | 0) Att metall leder värme bra / 1) Att rörelsemängd och energi bevaras / 2) Att jorden roterar / 3) Att tunga föremål faller snabbare
+veta-0127 [Hemmafysik] Vad kallas ett rör eller en slang som för vätska till en lägre behållare utan pump? | 0) Tratt / 1) Hävert / 2) Byrett / 3) Pipett
+veta-0128 [Snurrigt] Vilken bevarandeprincip demonstrerar ett gyroskop? | 0) Energins omvandling till värme / 1) Rörelsemängdsmomentets bevarande / 2) Massans bevarande / 3) Laddningens bevarande
+veta-0129 [Optik] Vad kallas en lins som är tjockare på mitten än vid kanten? | 0) Spridningslins / 1) Fresnellins / 2) Samlingslins / 3) Menisklins
+veta-0130 [Färglära] Vilken färg uppstår när rött och grönt ljus blandas? | 0) Gult / 1) Lila / 2) Cyan / 3) Brunt
+veta-0131 [Rörelseenergi] Vilken formel ger rörelseenergin hos en kropp med massan m och farten v? | 0) m·g·h / 1) ½·m·v² / 2) m·c² / 3) m·v
+veta-0132 [Energi] Vad kallas energi som är lagrad i ett föremål beroende på dess position i ett kraftfält? | 0) Kemisk energi / 1) Kinetisk energi / 2) Termisk energi / 3) Potentiell energi
+veta-0133 [Energi] Hur många joule motsvarar en wattimme? | 0) 3 600 / 1) 60 / 2) 360 / 3) 1 000
+veta-0134 [Energi] Vad står förkortningen eV för inom fysiken? | 0) Energivolt / 1) Elektronvolt / 2) Exavolt / 3) Effektvärde
+veta-0135 [Energi] Ungefär hur många joule motsvarar en kalori? | 0) 4,184 / 1) 41,84 / 2) 0,4184 / 3) 1
+veta-0136 [Varmt och kallt] Vad kallas det när en kropp ökar i storlek för att dess temperatur stiger? | 0) Konvektion / 1) Värmeutvidgning / 2) Kondensation / 3) Sublimering
+veta-0137 [Termostaten] Varför böjer sig en bimetall när den värms upp? | 0) Ena metallen utvidgar sig mer än den andra / 1) Den blir magnetisk / 2) Den leder ström sämre / 3) Metallerna smälter ihop
+veta-0138 [Udda enheter] Vilken enhet för tvärsnitt inom kärnfysiken har fått namn efter det engelska ordet för ladugård? | 0) Barrel / 1) Barn / 2) Stable / 3) Farm
+veta-0139 [Under tryck] Vilken tryckenhet används främst för att ange blodtryck? | 0) Pascal / 1) Atmosfär / 2) mmHg / 3) Bar
+veta-0140 [Under tryck] Vad motsvarar trycket en bar ungefär? | 0) Trycket på Mount Everests topp / 1) Lufttrycket vid havsytan / 2) Trycket i jordens kärna / 3) Trycket i rymden
+veta-0141 [Magnetiskt] Vad kallas temperaturen över vilken ett ferromagnetiskt ämne förlorar sin ferromagnetism? | 0) Néeltemperaturen / 1) Kelvintemperaturen / 2) Curietemperaturen / 3) Debyetemperaturen
+veta-0142 [Svävande djur] Vilket djur fick fysikern Andre Geim att sväva med magnetisk levitation? | 0) En guldfisk / 1) En mus / 2) En kanin / 3) En groda
+veta-0143 [Kristallström] Vilka upptäckte piezoelektriciteten år 1880? | 0) Auguste och Louis Lumière / 1) William och Lawrence Bragg / 2) Wilbur och Orville Wright / 3) Pierre och Jacques Curie
+veta-0144 [Blått sken] Vilket fenomen uppstår när en laddad partikel rör sig fortare än ljuset i det material den passerar? | 0) Hawkingstrålning / 1) Bromsstrålning / 2) Tjerenkovstrålning / 3) Synkrotronstrålning
+veta-0145 [Newtons liv] Vid vilken institution började Isaac Newton arbeta 1696? | 0) Det engelska myntverket / 1) Greenwichobservatoriet / 2) British Museum / 3) Bank of England
+veta-0146 [Kända fysiker] I vilken tysk stad föddes Albert Einstein 1879? | 0) München / 1) Hamburg / 2) Ulm / 3) Berlin
+veta-0147 [Kända fysiker] I vilket nuvarande land föddes Nikola Tesla? | 0) Serbien / 1) Kroatien / 2) Ungern / 3) Österrike
+veta-0148 [Gravstenar] Vilken formel finns inristad på Ludwig Boltzmanns gravsten i Wien? | 0) PV = nRT / 1) S = k log W / 2) F = ma / 3) E = mc²
+veta-0149 [Symmetrier] Vad motsvarar varje kontinuerlig symmetri enligt Noethers sats? | 0) En bevarad storhet / 1) En ny elementarpartikel / 2) En extra rumsdimension / 3) Ett svart hål
+veta-0150 [Kvinnor i fysiken] Vilken symmetri visade Chien-Shiung Wu experimentellt att den svaga växelverkan bryter? | 0) Spegelsymmetri / 1) Tidssymmetri / 2) Rotationssymmetri / 3) Translationssymmetri
+veta-0151 [Sovjetisk fysiker] Vilket Nobelpris fick den sovjetiske fysikern Andrej Sacharov 1975? | 0) Kemipriset / 1) Litteraturpriset / 2) Fysikpriset / 3) Fredspriset
+veta-0152 [Kvinnor i fysiken] Vem blev 1963 den andra kvinnan att få Nobelpriset i fysik, efter Marie Curie? | 0) Chien-Shiung Wu / 1) Lise Meitner / 2) Maria Goeppert-Mayer / 3) Irène Joliot-Curie
+veta-0153 [Kvinnor i fysiken] Inom vilket område fick kanadensiskan Donna Strickland Nobelpriset i fysik 2018? | 0) Partikelfysik / 1) Astrofysik / 2) Laserfysik / 3) Kärnfysik
+veta-0154 [Värmens gåta] Vem introducerade begreppet entropi år 1865? | 0) Ludwig Boltzmann / 1) Sadi Carnot / 2) Rudolf Clausius / 3) Lord Kelvin
+veta-0155 [Värmens gåta] Vad iakttog greve Rumford när han drog slutsatsen att värme är en form av arbete? | 0) Smideshärdar / 1) Vulkanutbrott / 2) Ångmaskiner / 3) Kanonborrning
+veta-0156 [Kvantvärlden] Vad föreslog Louis de Broglie i sin doktorsavhandling 1924? | 0) Att partiklar kan uppföra sig som vågor / 1) Att ljuset har en ändlig hastighet / 2) Att atomkärnor kan klyvas / 3) Att universum expanderar
+veta-0157 [Nobelpriset] Vilken indisk fysiker fick Nobelpriset i fysik 1930 för upptäckten av ljusets oelastiska spridning? | 0) Homi Bhabha / 1) Satyendra Nath Bose / 2) C.V. Raman / 3) Subrahmanyan Chandrasekhar
+veta-0158 [Strömkretsar] Vad beskriver de två lagar som Gustav Kirchhoff formulerade 1847? | 0) Gasers tryck / 1) Planetbanor / 2) Elektriska nät / 3) Ljusets brytning
+veta-0159 [Kända fysiker] I vilken stad föddes Marie Curie? | 0) Warszawa / 1) Kraków / 2) Wien / 3) Paris
+veta-0160 [Naturens krafter] Vilken av naturens grundläggande krafter orsakar betasönderfall? | 0) Gravitation / 1) Elektromagnetisk växelverkan / 2) Svag växelverkan / 3) Stark växelverkan
+veta-0161 [Partikelzoo] Hur många olika typer, så kallade aromer, av kvarkar finns det? | 0) Tre / 1) Sex / 2) Fyra / 3) Åtta
+veta-0162 [Partikelzoo] Vilken kvark var den sista att observeras, vid Fermilab 1995? | 0) Särkvarken / 1) Bottenkvarken / 2) Charmkvarken / 3) Toppkvarken
+veta-0163 [Partikelzoo] Vilken kraftbärande partikel, vars namn kommer av engelskans ord för lim, binder ihop kvarkar? | 0) W-boson / 1) Graviton / 2) Gluon / 3) Foton
+veta-0164 [Minsta möjliga] Vad kallas det elektromagnetiska fältets minsta energikvantum? | 0) Fonon / 1) Foton / 2) Gluon / 3) Elektron
+veta-0165 [Atomens värld] Ungefär hur många gånger tyngre än elektronen är protonen? | 0) Cirka 1 836 / 1) Cirka 18 360 / 2) Cirka 18 / 3) Cirka 184
+veta-0166 [Relativitet] Inom vilken teori uppträder den så kallade tvillingparadoxen? | 0) Kvantmekaniken / 1) Speciella relativitetsteorin / 2) Kaosteorin / 3) Termodynamiken
+veta-0167 [Tankeexperiment] Vilken av termodynamikens huvudsatser ville Maxwell visa hur man hypotetiskt kunde kringgå med sin ”demon”? | 0) Andra huvudsatsen / 1) Tredje huvudsatsen / 2) Första huvudsatsen / 3) Nollte huvudsatsen
+veta-0168 [Stora experiment] Nära vilken stad ligger partikelacceleratorn LHC? | 0) München / 1) Lyon / 2) Genève / 3) Zürich
+veta-0169 [Stora experiment] Vilket år grundades den europeiska kärnforskningsorganisationen CERN? | 0) 1945 / 1) 1954 / 2) 1962 / 3) 1971
+veta-0170 [Stora experiment] Var ligger neutrinoteleskopet IceCube? | 0) På Grönland / 1) I Sibirien / 2) I Antarktis / 3) I Alaska
+veta-0171 [Svensk storforskning] I vilken stad byggs neutronforskningsanläggningen European Spallation Source? | 0) Göteborg / 1) Luleå / 2) Uppsala / 3) Lund
+veta-0172 [Kvantvärlden] Vad kallas det när partiklar är så kopplade att en ändring hos en påverkar de andra oavsett avstånd? | 0) Dekoherens / 1) Superledning / 2) Kvantsammanflätning / 3) Kvanttunnling
+veta-0173 [Nobelpriset] Vem delade Nobelpriset i fysik 2013 med Peter Higgs? | 0) Abdus Salam / 1) François Englert / 2) Steven Weinberg / 3) Gerard 't Hooft
+veta-0174 [Nordiska nobelpristagare] Vilket fenomen belönades norrmannen Ivar Giæver för med Nobelpriset i fysik 1973? | 0) Tunnelfenomenet / 1) Laserkylning / 2) Supraflytande helium / 3) Kvant-Halleffekten
+veta-0175 [Fysiker som skrev] Under vilken pseudonym skrev nobelpristagaren Hannes Alfvén romanen Sagan om den stora datamaskinen? | 0) Olof Johannesson / 1) Peter Nilsson / 2) Karl Bergman / 3) Erik Lindgren
+veta-0176 [Nordiska nobelpristagare] Vad hette Niels Bohrs son som fick Nobelpriset i fysik 1975? | 0) Aage / 1) Harald / 2) Christian / 3) Erik
+veta-0177 [Åskväder] Ungefär hur varm blir luften längs en blixts urladdningsbana? | 0) Cirka 3 000 000 °C / 1) Cirka 300 °C / 2) Cirka 3 000 °C / 3) Cirka 30 000 °C
+veta-0178 [Speglar] Vilken sorts spegel förstorar bilden och används till exempel som sminkspegel? | 0) Plan spegel / 1) Envägsspegel / 2) Konkav spegel / 3) Konvex spegel
+veta-0179 [Fritt fall] Vad kallas den konstanta fart ett fallande föremål når när luftens bromskraft balanserar tyngdkraften? | 0) Gränshastighet / 1) Ljudhastighet / 2) Omloppshastighet / 3) Flykthastighet
+veta-0180 [Fritt fall] Luftmotståndet är proportionellt mot kvadraten på vad? | 0) Luftens fuktighet / 1) Föremålets temperatur / 2) Föremålets hastighet / 3) Föremålets massa
+veta-0181 [Balans] Vad kallas den punkt där tyngdkraften på en kropp kan anses angripa? | 0) Brännpunkt / 1) Nollpunkt / 2) Tyngdpunkt / 3) Vändpunkt
+veta-0182 [Optik] Vad kallas det när ljus böjs runt kanterna av en smal öppning? | 0) Reflexion / 1) Refraktion / 2) Diffraktion / 3) Polarisation
+veta-0183 [Vågor] Vad kallas en våg där mediet svänger i vågens utbredningsriktning, som en ljudvåg? | 0) Longitudinell våg / 1) Stötvåg / 2) Ytvåg / 3) Transversell våg
+veta-0184 [Osynligt ljus] Vilken typ av elektromagnetisk strålning har längst våglängd? | 0) Röntgenstrålning / 1) Mikrovågor / 2) Radiovågor / 3) Gammastrålning
+veta-0185 [Regnbågens färger] Med vilket glasföremål kan man dela upp vitt ljus i olika färger? | 0) Ett polarisationsfilter / 1) En plan spegel / 2) Ett prisma / 3) En fönsterruta
+veta-0186 [Strömmen går] Vad kallas ett material som lätt låter elektrisk ström flyta igenom? | 0) Ledare / 1) Isolator / 2) Dielektrikum / 3) Magnet
+veta-0187 [Julbelysning] Vad kallas det när lamporna i en klassisk julgransbelysning är kopplade efter varandra längs ledningen? | 0) Jordning / 1) Kortslutning / 2) Seriekoppling / 3) Parallellkoppling
+veta-0188 [Fart och fläkt] Vilken storhet anger förändring av hastighet per tidsenhet? | 0) Impuls / 1) Acceleration / 2) Effekt / 3) Rörelsemängd
+veta-0189 [Ljud och toner] Vad kallas det när ett ljud reflekteras och hörs som ett separat ljud efter en stund? | 0) Interferens / 1) Brus / 2) Resonans / 3) Eko
+veta-0190 [Atomens värld] Vilka partiklar består en atomkärna av? | 0) Elektroner och neutroner / 1) Protoner och elektroner / 2) Neutroner och protoner / 3) Bara elektroner
+veta-0191 [Laddat] Vilken elektrisk laddning har en neutron? | 0) Negativ / 1) Positiv / 2) Växlande / 3) Ingen
+veta-0192 [Ljudläran] Vad kallas läran om ljud? | 0) Akustik / 1) Statik / 2) Optik / 3) Mekanik
+veta-0193 [Kraftverket] Vilken maskin omvandlar rörelseenergi till elektrisk energi? | 0) Transformator / 1) Elmotor / 2) Kondensator / 3) Generator
+veta-0194 [Magnetiskt] Efter vad orienterar sig nålen i en magnetisk kompass? | 0) Jordens magnetfält / 1) Polstjärnan / 2) Solens läge / 3) Jordens rotation
+veta-0195 [Laddat] Vilken elektrisk laddning har en elektron? | 0) Växlande / 1) Ingen / 2) Positiv / 3) Negativ
+veta-0196 [Elräkningen] Vilken enhet används ofta när man mäter hur mycket elektrisk energi som förbrukas? | 0) Kilowattimme / 1) Ampere / 2) Kilowatt / 3) Volt
+veta-0197 [SI-prefix] Vad betyder SI-prefixet mega? | 0) Miljon / 1) Tusen / 2) Miljard / 3) Biljon
+veta-0198 [SI-prefix] Vad betyder SI-prefixet nano? | 0) Miljondel / 1) Tusendel / 2) Biljondel / 3) Miljarddel
+veta-0199 [Mätinstrument] Vilken storhet mäter en dynamometer? | 0) Effekt / 1) Tryck / 2) Hastighet / 3) Kraft
+veta-0200 [Under tryck] Vad händer med lufttrycket ju högre upp över jordytan man kommer? | 0) Det ökar först och minskar sedan / 1) Det ökar / 2) Det minskar / 3) Det är oförändrat
+veta-0201 [Radioaktivitet] Vilken SI-enhet används för radioaktivt sönderfall? | 0) Gray / 1) Becquerel / 2) Curie / 3) Sievert
+veta-0202 [Krafter i rörelse] Vad kallas inom fysiken ett föremåls motstånd mot rörelseförändring? | 0) Viskositet / 1) Tröghet / 2) Elasticitet / 3) Friktion
+veta-0203 [Snabbare än ljudet] Vad sägs ett flygplan passera när det accelererar till över ljudets hastighet? | 0) Ljusvallen / 1) Tidsgränsen / 2) Tryckgränsen / 3) Ljudvallen
+veta-0204 [Gravitation] Vad hörde Isaac Newton enligt egen berättelse dunsa i marken, vilket satte igång hans tankar om tyngdkraften? | 0) En kastanj / 1) Ett päron / 2) En sten / 3) Ett äpple
+veta-0205 [Speglar] Vad kallas det när en våg, till exempel ljus, studsar tillbaka från en yta? | 0) Absorption / 1) Refraktion / 2) Reflexion / 3) Diffraktion
+veta-0206 [Kända fysiker] Vilken italiensk vetenskapsman har kallats ”den moderna fysikens fader”? | 0) Enrico Fermi / 1) Alessandro Volta / 2) Leonardo da Vinci / 3) Galileo Galilei
+veta-0207 [Antikens fysik] Vad bad kung Hieron II av Syrakusa Arkimedes att ta reda på om en krona? | 0) Ursprunget / 1) Åldern / 2) Smältpunkten / 3) Guldhalten
+veta-0208 [Värmestrålning] Vad kallas ett idealt objekt som absorberar all elektromagnetisk strålning som träffar det? | 0) Prisma / 1) Halvledare / 2) Svartkropp / 3) Gråkropp
+veta-0209 [Strömmen går] Vilken metall används ofta i elektriska ledningar tack vare sin goda ledningsförmåga? | 0) Koppar / 1) Tenn / 2) Järn / 3) Bly
+veta-0210 [Hemmafysik] Vad kallas det när vatten övergår till gas utan att koka, som när en pöl torkar upp? | 0) Smältning / 1) Stelning / 2) Kondensation / 3) Avdunstning
+veta-0211 [Krafter i rörelse] Vad kallas kontaktkraften som verkar vinkelrätt mot en yta och hindrar föremål från att tränga igenom den? | 0) Tyngdkraft / 1) Friktionskraft / 2) Normalkraft / 3) Lyftkraft
+veta-0212 [Magnetiskt] Vad kallas en magnet vars magnetfält skapas av en elektrisk ström? | 0) Magnetit / 1) Kompassnål / 2) Permanentmagnet / 3) Elektromagnet
+veta-0213 [Energi] Vad kallas förhållandet mellan nyttiggjord och tillförd energi i ett system? | 0) Verkningsgrad / 1) Entropi / 2) Effekt / 3) Utväxling
+veta-0214 [Energi] Vad kallas energimängden som omvandlas när en kraft förflyttar något en viss sträcka? | 0) Tryck / 1) Arbete / 2) Effekt / 3) Impuls
+veta-0215 [Vågor] Vad kallas avståndet mellan ett ytterläge och nolläget i en svängningsrörelse? | 0) Frekvens / 1) Amplitud / 2) Våglängd / 3) Period
+veta-0216 [Grekiska tecken] Vilken grekisk bokstav används som symbol för enheten ohm? | 0) Sigma (Σ) / 1) Omega (Ω) / 2) Delta (Δ) / 3) My (μ)
+veta-0217 [Vågor] Vad kallas en våg som bildas av två vågor i motsatta riktningar och som ser ut att stå still? | 0) Stötvåg / 1) Ytvåg / 2) Stående våg / 3) Longitudinell våg
+veta-0218 [Tryck och flytkraft] Vad kallas läran om vätskor i vila? | 0) Hydrologi / 1) Hydraulik / 2) Hydrodynamik / 3) Hydrostatik
+veta-0219 [I vägguttaget] Vilken fasspänning, den man har i vanliga vägguttag, anger elstandarden i Sverige och större delen av Europa? | 0) 110 volt / 1) 230 volt / 2) 12 volt / 3) 1 000 volt
+veta-0220 [Dragningskraft] Vad kallas den attraherande kraft som alla massor utsätter varandra för? | 0) Friktion / 1) Elektrostatik / 2) Gravitation / 3) Magnetism
+veta-0221 [På latin] Vad betyder latinets gravis, som gett namn åt gravitationen? | 0) Stark / 1) Tung / 2) Fallande / 3) Djup
+veta-0222 [Gnistor] Vad kallas en obalans mellan positiva och negativa laddningar på ytan av ett material? | 0) Växelström / 1) Supraledning / 2) Induktion / 3) Statisk elektricitet
+veta-0223 [I farten] Vad kallas den energi en kropp har på grund av att den rör sig? | 0) Lägesenergi / 1) Kärnenergi / 2) Värmeenergi / 3) Rörelseenergi
+veta-0224 [I trafiken] Ungefär hur många gånger längre är bromssträckan vid 100 km/h än vid 50 km/h? | 0) Fyra gånger / 1) Tre gånger / 2) Två gånger / 3) Åtta gånger
+veta-0225 [Ljudläran] I vilken enhet uttrycks ett ljuds ljudnivå? | 0) Hertz / 1) Pascal / 2) Watt / 3) Decibel
+veta-0226 [Strömmen går] Vilken sorts ström ger ett batteri? | 0) Högfrekvensström / 1) Växelström / 2) Likström / 3) Trefasström
+veta-0227 [Strömkretsar] Vilken koppling gör att de andra lamporna fortsätter lysa när en av dem går sönder? | 0) Kortslutning / 1) Parallellkoppling / 2) Seriekoppling / 3) Jordning
+veta-0228 [Hemmafysik] Vad kallas det när vattenånga kyls ner och övergår till vätska, som imma på en spegel? | 0) Avdunstning / 1) Kondensation / 2) Sublimering / 3) Smältning
+veta-0229 [Aggregationstillstånd] Vad händer med temperaturen hos ett rent ämne medan det smälter? | 0) Den svänger upp och ner / 1) Den stiger snabbt / 2) Den sjunker / 3) Den hålls konstant
+veta-0230 [SI-systemet] Vilken storhet har SI-enheten kilogram? | 0) Kraft / 1) Tyngd / 2) Massa / 3) Densitet
+veta-0231 [Laddat] Vilken partikel i atomkärnan är positivt laddad? | 0) Elektronen / 1) Protonen / 2) Fotonen / 3) Neutronen
+veta-0232 [På grekiska] Från vilket grekiskt ord, som betyder arbete, kommer ordet energi? | 0) Dynamis / 1) Kinesis / 2) Thermos / 3) Energeia
+veta-0233 [Strömkretsar] Hur måste en elektrisk krets vara för att en ström ska kunna gå genom den? | 0) Magnetisk / 1) Jordad / 2) Sluten / 3) Öppen
+veta-0234 [Ljudläran] Vad består ljud av enligt fysiken? | 0) Elektriska laddningar / 1) Magnetiska fält / 2) Små vibrationer / 3) Ljuspartiklar
+veta-0235 [Gnid och gnugga] Vad omvandlas rörelseenergi främst till när två ytor gnids mot varandra? | 0) Kärnenergi / 1) Värme / 2) Magnetism / 3) Ljus
+veta-0236 [Mätinstrument] Vilket instrument används för att mäta elektrisk spänning? | 0) Hygrometer / 1) Barometer / 2) Seismograf / 3) Voltmeter
+veta-0237 [Tungt och lätt] Vad kallas storheten massa delad med volym? | 0) Densitet / 1) Koncentration / 2) Viskositet / 3) Tryck
+veta-0238 [Brasan] Vilken sorts energi finns lagrad i bränslen och frigörs när de förbränns? | 0) Kärnenergi / 1) Elektrisk energi / 2) Rörelseenergi / 3) Kemisk energi
+veta-0239 [Radioaktivitet] Vilka är de vanligaste typerna av radioaktiv strålning? | 0) Alfa, omega och delta / 1) Mikro, radio och ljus / 2) Röntgen, UV och IR / 3) Alfa, beta och gamma
+veta-0240 [Strömmen går] Vad kallas det när strömmen tar en oavsiktlig genväg förbi en del av kretsen? | 0) Seriekoppling / 1) Resonans / 2) Induktion / 3) Kortslutning
+veta-0241 [I glaset] Varför ser ett sugrör i ett glas vatten knäckt ut vid vattenytan? | 0) Vattnet förstorar bara ena halvan / 1) Vatten har annat brytningsindex än luft / 2) Glaset fungerar som en spegel / 3) Vattentrycket böjer sugröret
+veta-0242 [Fysikens grenar] Vad kallas den del av fysiken som beskriver sambandet mellan kroppars rörelse och krafterna som påverkar dem? | 0) Mekanik / 1) Optik / 2) Elektronik / 3) Akustik
+veta-0243 [Fysikens grenar] Vad kallas läran om energi och dess omvandlingar, särskilt mellan värme och arbete? | 0) Elektrodynamik / 1) Termodynamik / 2) Kinematik / 3) Hydrostatik
+veta-0244 [Relativitet] Vad kallas det att en klocka i rörelse, sett av en annan observatör, går långsammare? | 0) Tidsparadox / 1) Tidsdilatation / 2) Rödförskjutning / 3) Längdkontraktion
+veta-0245 [Relativitet] Vad kallas minskningen i längd som uppstår när ett föremål rör sig med mycket hög hastighet? | 0) Längdkontraktion / 1) Kompression / 2) Tidsdilatation / 3) Värmekrympning
+veta-0246 [Elektronik] Vad kallas material som leder ström sämre än en ledare men bättre än en isolator? | 0) Supraledare / 1) Dielektrikum / 2) Elektrolyt / 3) Halvledare
+veta-0247 [Ljusets gåtor] Hur förändras ljusets hastighet när det går från vakuum in i ett material som glas? | 0) Den blir oändlig / 1) Den ökar / 2) Den är oförändrad / 3) Den minskar
+veta-0248 [Naturens krafter] Vilken av naturens grundläggande krafter binder ihop kvarkar till protoner och neutroner? | 0) Elektromagnetism / 1) Stark växelverkan / 2) Svag växelverkan / 3) Gravitation
+veta-0249 [Naturens krafter] Vilka partiklar förmedlar de elektromagnetiska krafterna? | 0) Gluoner / 1) Fotoner / 2) Neutriner / 3) Gravitoner
+veta-0250 [Ljudläran] Minst hur långt bort måste en reflekterande yta vara för att man ska uppfatta ett eko? | 0) 2–3 meter / 1) 100–110 meter / 2) 340–350 meter / 3) 17–18 meter
+veta-0251 [Åskväder] Man räknar sekunderna mellan blixt och dunder. Med vilket tal delar man för att få avståndet i kilometer? | 0) 2 / 1) 5 / 2) 3 / 3) 10

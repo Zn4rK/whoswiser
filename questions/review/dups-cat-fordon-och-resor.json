@@ -1,0 +1,42 @@
+[
+ {
+  "reword": "fdnb-0178",
+  "because_of": "fdnb-0243",
+  "note": "names 'fullriggare', the answer to the sailing-ship-type question"
+ },
+ {
+  "reword": "fdna-0127",
+  "because_of": "fdna-0153",
+  "note": "says 'maglevlinje', giving away 'Maglevtåg'"
+ },
+ {
+  "reword": "fdna-0202",
+  "because_of": "fdna-0153",
+  "note": "says 'maglevtåg', giving away the answer"
+ },
+ {
+  "reword": "fdna-0143",
+  "because_of": "fdna-0144",
+  "note": "says 'dubbeldäckarbussarna', giving away 'Dubbeldäckare'"
+ },
+ {
+  "reword": "fdna-0020",
+  "because_of": "fdna-0172",
+  "note": "says 'hybridbilen', giving away 'Hybridbil'"
+ },
+ {
+  "reword": "fdna-0124",
+  "because_of": "fdna-0125",
+  "note": "says 'spårvidden', giving away 'Spårvidd'"
+ },
+ {
+  "reword": "fdna-0187",
+  "because_of": "fdna-0125",
+  "note": "says 'spårvidd', giving away the answer"
+ },
+ {
+  "reword": "fdna-0195",
+  "because_of": "fdna-0125",
+  "note": "says 'spårvidd', giving away the answer"
+ }
+]

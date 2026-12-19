@@ -1,0 +1,250 @@
+djua-0001 [Hundraser] Vilken hundras skäller inte utan gör i stället ett joddlande läte? | 0) Dalmatiner / 1) Shiba / 2) Basenji / 3) Beagle
+djua-0002 [Hundraser] Från vilket land kommer hundrasen grand danois, trots namnet? | 0) Danmark / 1) Tyskland / 2) Frankrike / 3) Nederländerna
+djua-0003 [Hundraser] Vilket land är dalmatinerns officiella hemland? | 0) Ungern / 1) Italien / 2) Storbritannien / 3) Kroatien
+djua-0004 [Hundraser] I vilket land har hundrasen chow chow sitt ursprung? | 0) Korea / 1) Japan / 2) Kina / 3) Tibet
+djua-0005 [Hundraser] Vilket land kommer hundrasen sankt bernhardshund från? | 0) Schweiz / 1) Frankrike / 2) Italien / 3) Österrike
+djua-0006 [Hundraser] Vilken hundras tillhörde den trogna hunden Hachikō, som väntade vid en station i Tokyo? | 0) Shiba / 1) Akita / 2) Shikoku / 3) Tosa
+djua-0007 [Korsningar] Vad kallas korsningen mellan en åsnehingst och ett häststo? | 0) Mulåsna / 1) Ponny / 2) Zorse / 3) Mula
+djua-0008 [På bondgården] Från vilket utdött vilddjur härstammar våra tamkor? | 0) Uroxe / 1) Jak / 2) Visent / 3) Vattenbuffel
+djua-0009 [Utdöda djur] Vilket år dog den sista kända uroxen, en ko i en skog i Polen? | 0) 1827 / 1) 1727 / 2) 1527 / 3) 1627
+djua-0010 [På bondgården] Från vilken vild fågel härstammar tamhönsen i första hand? | 0) Röd djungelhöna / 1) Hjälmpärlhöna / 2) Fasan / 3) Påfågel
+djua-0011 [På bondgården] Vilket vilt djur är tamgrisen en domesticerad form av? | 0) Babirussa / 1) Vårtsvin / 2) Vildsvin / 3) Navelsvin
+djua-0012 [På bondgården] Vilket vilt får räknas i dag som tamfårets ursprung? | 0) Tjockhornsfår / 1) Snöfår / 2) Argali / 3) Mufflon
+djua-0013 [Husdjur] I vilken bergskedja härstammar marsvinet från? | 0) Atlasbergen / 1) Anderna / 2) Klippiga bergen / 3) Himalaya
+djua-0014 [Husdjur] I vilket land fann man den kull som nästan alla tama guldhamstrar härstammar från? | 0) Mongoliet / 1) Iran / 2) Egypten / 3) Syrien
+djua-0015 [Husdjur] Var hör undulaten ursprungligen hemma? | 0) Indien / 1) Sydamerika / 2) Afrika / 3) Australien
+djua-0016 [Husdjur] Vilken burfågel användes länge i brittiska kolgruvor för att varna för farlig gas? | 0) Zebrafink / 1) Kanariefågel / 2) Domherre / 3) Undulat
+djua-0017 [Kattraser] Vilket land har kattrasen siames fått sitt namn efter? | 0) Myanmar / 1) Thailand / 2) Kambodja / 3) Vietnam
+djua-0018 [Kattraser] Vilken kattras är Nordamerikas enda inhemska långhåriga tamkattsras? | 0) Perser / 1) Norsk skogkatt / 2) Maine coon / 3) Sibirisk katt
+djua-0019 [Kattraser] I vilket land började den nästan hårlösa kattrasen sphynx födas upp på 1960-talet? | 0) Ryssland / 1) Egypten / 2) Mexiko / 3) Kanada
+djua-0020 [Katter] Från vilken vildkatt härstammar tamkatten? | 0) Djungelkatt / 1) Falbkatt / 2) Serval / 3) Sandkatt
+djua-0021 [Katter] Ungefär hur länge är en katt dräktig i genomsnitt? | 0) 120 dygn / 1) 65 dygn / 2) 35 dygn / 3) 180 dygn
+djua-0022 [På bondgården] Ungefär hur länge är en kviga dräktig innan hon får sin kalv? | 0) Sex månader / 1) Fyra månader / 2) Nio månader / 3) Elva månader
+djua-0023 [Hästar] Ungefär hur länge varar en hästs dräktighet? | 0) 11 månader / 1) 9 månader / 2) 14 månader / 3) 6 månader
+djua-0024 [Hundar] Vilket djur är tamhunden en domesticerad underart av? | 0) Rödräv / 1) Varg / 2) Schakal / 3) Prärievarg
+djua-0025 [På bondgården] Från vilket land härstammar tamkalkonen? | 0) Indien / 1) Peru / 2) Turkiet / 3) Mexiko
+djua-0026 [Djurnamn] Efter vilken stad i Indien har kalkonen enligt en sägen fått sitt svenska namn? | 0) Bombay / 1) Calicut / 2) Goa / 3) Madras
+djua-0027 [Husdjur] Från vilket land anses den europeiska kaninen härstamma? | 0) England / 1) Egypten / 2) Turkiet / 3) Spanien
+djua-0028 [Renskötsel] Vad kallas en kastrerad renhane? | 0) Vaja / 1) Härk / 2) Simla / 3) Sarv
+djua-0029 [Djurens bon] Vad kallas grävlingens underjordiska bo? | 0) Ide / 1) Gryt / 2) Hydda / 3) Lya
+djua-0030 [Fåglar] Vilket kännetecken har alla fåglar men inga andra nu levande djur? | 0) Äggläggning / 1) Vingar / 2) Fjädrar / 3) Näbb
+djua-0031 [Däggdjur] Vad kallas den ordning av däggdjur som lägger ägg? | 0) Kloakdjur / 1) Pungdjur / 2) Insektsätare / 3) Gördeldjur
+djua-0032 [Däggdjur] Vilket taggigt däggdjur lägger ägg, precis som näbbdjuret? | 0) Igelkott / 1) Myrpiggsvin / 2) Piggsvin / 3) Tanrek
+djua-0033 [Däggdjur] Vilket däggdjur har hanar med en giftsporre på vardera bakbenet? | 0) Bältdjur / 1) Myrslok / 2) Igelkott / 3) Näbbdjur
+djua-0034 [Ordets ursprung] Vad betyder det gamla svenska ordet dägga, som gett däggdjuren deras namn? | 0) Ge di / 1) Andas luft / 2) Föda levande / 3) Ha päls
+djua-0035 [Pungdjur] Vilket är det enda pungdjuret i Nordamerika? | 0) Niobandad bälta / 1) Tvättbjörn / 2) Kanadensiskt piggsvin / 3) Nordamerikansk opossum
+djua-0036 [Primater] Vilken apa har lärt sig att värma sig i varma källor under vintern? | 0) Gelada / 1) Japansk makak / 2) Mandrill / 3) Mantelbabian
+djua-0037 [Primater] På vilken ö lever näsapan, vars hanar har en stor hängande näsa? | 0) Nya Guinea / 1) Borneo / 2) Sri Lanka / 3) Madagaskar
+djua-0038 [Kattdjur] Vilket kattdjur kan inte dra in sina klor fullständigt? | 0) Lodjur / 1) Leopard / 2) Gepard / 3) Puma
+djua-0039 [Kattdjur] Vilket kattdjur lever i Himalaya och Centralasien på upp till 6 000 meters höjd? | 0) Jaguar / 1) Molnleopard / 2) Karakal / 3) Snöleopard
+djua-0040 [Kattdjur] Från vilket språk kommer namnet puma? | 0) Spanska / 1) Quechua / 2) Guaraní / 3) Nahuatl
+djua-0041 [Kattdjur] I vilket land bedömdes den asiatiska geparden 1996 bara finnas kvar? | 0) Turkiet / 1) Indien / 2) Iran / 3) Afghanistan
+djua-0042 [Kattdjur] Vilken underart har beskrivits som världens mest hotade kattdjur? | 0) Sumatratiger / 1) Bengalisk tiger / 2) Snöleopard / 3) Amurleopard
+djua-0043 [Kattdjur] Vilket stort kattdjur dödar ofta sitt byte genom att bita det i skallen? | 0) Leopard / 1) Lejon / 2) Jaguar / 3) Tiger
+djua-0044 [Kattfamiljen] Vilket kattdjur är en svart panter i själva verket? | 0) Lejon / 1) Leopard / 2) Gepard / 3) Lodjur
+djua-0045 [Kattkunskap] Vilket kattdjur i Afrika och Asien har långa pälstofsar på öronen som sitt främsta kännetecken? | 0) Manul / 1) Sandkatt / 2) Ökenlo / 3) Serval
+djua-0046 [Hunddjur] Vilken liten räv med mycket stora öron lever i Sahara? | 0) Fjällräv / 1) Korsak / 2) Fennek / 3) Rödräv
+djua-0047 [Kattfamiljen] Vilket hotat kattdjur är endemiskt för Iberiska halvön? | 0) Ozelot / 1) Panterlo / 2) Vildkatt / 3) Ökenlo
+djua-0048 [Björnar] Vilken är den enda björnart som lever i Sydamerika? | 0) Glasögonbjörn / 1) Malajbjörn / 2) Läppbjörn / 3) Kragbjörn
+djua-0049 [Björnar] Hur många nu levande björnarter brukar man räkna med? | 0) Fyra / 1) Åtta / 2) Tolv / 3) Sexton
+djua-0050 [Björnar] Vilken djurfamilj tillhör jättepandan? | 0) Halvbjörnar / 1) Hunddjur / 2) Mårddjur / 3) Björnar
+djua-0051 [Björnar] Vilket förstorat ben fungerar som en extra tumme när jättepandan greppar bambu? | 0) Lillfingret / 1) Armbågen / 2) Stortån / 3) Handlovsbenet
+djua-0052 [Hunddjur] Vilket är det enda hunddjuret som går i ide? | 0) Fjällräv / 1) Mårdhund / 2) Varg / 3) Rödräv
+djua-0053 [Savannens djur] Vilken färg har giraffens upp till 45 centimeter långa tunga? | 0) Gulvit / 1) Ljusröd / 2) Rosa / 3) Blåsvart
+djua-0054 [Savannens djur] Vilket djur sades förr "svettas blod" på grund av ett rödaktigt sekret från huden? | 0) Tapir / 1) Vårtsvin / 2) Flodhäst / 3) Noshörning
+djua-0055 [Noshörningar] Vad syftade det boerord som gett den vita noshörningen dess namn egentligen på? | 0) Vitt horn / 1) Ljus hud / 2) Bred mule / 3) Ljus päls
+djua-0056 [Noshörningar] I vilken nationalpark på Java lever javanoshörningen främst? | 0) Komodo / 1) Ujung Kulon / 2) Serengeti / 3) Kaziranga
+djua-0057 [Savannens djur] I vilket land lever okapin vilt? | 0) Kenya / 1) Tanzania / 2) Kongo-Kinshasa / 3) Etiopien
+djua-0058 [Ökendjur] Vad lagrar kameler i sina pucklar? | 0) Vatten / 1) Luft / 2) Blod / 3) Fett
+djua-0059 [Savannens djur] Hur många arter av zebror finns det? | 0) Tre / 1) Två / 2) Sju / 3) Fem
+djua-0060 [Djurrekord] Vilket är det snabbaste landdjuret i Nordamerika? | 0) Vitsvanshjort / 1) Prärievarg / 2) Puma / 3) Gaffelantilop
+djua-0061 [Strutsfåglar] Vilken flygoförmögen fågel är Australiens nationalfågel? | 0) Nandu / 1) Kasuar / 2) Emu / 3) Struts
+djua-0062 [Strutsfåglar] Vilken fågel är den näst tyngsta i världen efter strutsen? | 0) Emu / 1) Hjälmkasuar / 2) Kejsarpingvin / 3) Större nandu
+djua-0063 [Strutsfåglar] Vilka strutsliknande fåglar är endemiska för Sydamerika? | 0) Kivier / 1) Emuer / 2) Nanduer / 3) Kasuarer
+djua-0064 [Pingviner] Vilken är den näst största pingvinarten? | 0) Kejsarpingvin / 1) Åsnepingvin / 2) Kungspingvin / 3) Adeliepingvin
+djua-0065 [Pingviner] Vilken pingvin är den snabbaste simmaren och kan nå 35 kilometer i timmen? | 0) Kejsarpingvin / 1) Klipphopparpingvin / 2) Åsnepingvin / 3) Kungspingvin
+djua-0066 [Flyttfåglar] Vilken fågel kan vara i luften i två till tre år, från att den lämnar boet tills den häckar första gången? | 0) Ladusvala / 1) Tornseglare / 2) Hussvala / 3) Backsvala
+djua-0067 [Flyttfåglar] Vilken vadarfågel kan flyga över 11 000 kilometer nonstop från Alaska till Nya Zeeland? | 0) Kustpipare / 1) Silvertärna / 2) Myrspov / 3) Storspov
+djua-0068 [Rovfåglar] Vilken kondor har störst vingspann? | 0) Kungsgam / 1) Lammgam / 2) Kalifornienkondor / 3) Andinsk kondor
+djua-0069 [Djurrekord] Vilken fågel räknas tillsammans med afrikanska koritrappen som den tyngsta fågel som kan flyga? | 0) Kungsörn / 1) Tjäder / 2) Gråhäger / 3) Stortrapp
+djua-0070 [Fåglar] På vilka öar förekommer darwinfinkarna nästan enbart? | 0) Kanarieöarna / 1) Hawaiiöarna / 2) Falklandsöarna / 3) Galápagosöarna
+djua-0071 [Fåglar] Vilken afrikansk fågel leder människor till vilda bins bon? | 0) Vävare / 1) Biätare / 2) Oxhackare / 3) Honungsvisare
+djua-0072 [Utdöda djur] Vilken fågelart tros ha dött ut när individen Martha dog på Cincinnati Zoo 1914? | 0) Karolinaparakit / 1) Vandringsduva / 2) Garfågel / 3) Dront
+djua-0073 [Utdöda djur] Utanför vilket land dödades de två sista säkra garfåglarna år 1844? | 0) Island / 1) Kanada / 2) Norge / 3) Skottland
+djua-0074 [Utdöda djur] Vilket köttätande pungdjur dog ut när den sista kända individen dog på Hobart Zoo 1936? | 0) Pungdjävul / 1) Pungmård / 2) Pungvarg / 3) Numbat
+djua-0075 [Utdöda djur] Vilket havsdäggdjur utrotades 1768, bara 27 år efter att européer upptäckt det? | 0) Karibisk munksäl / 1) Stellers sjöko / 2) Japanskt sjölejon / 3) Dugong
+djua-0076 [Utdöda djur] Vilket djur var den utdöda kvaggan en underart till? | 0) Vildåsna / 1) Stäppzebra / 2) Okapi / 3) Przewalskis häst
+djua-0077 [Borta för alltid] I vilket land levde de utdöda moafåglarna? | 0) Madagaskar / 1) Australien / 2) Mauritius / 3) Nya Zeeland
+djua-0078 [Försvunna arter] På vilken ö levde de jättelika elefantfåglarna? | 0) Sri Lanka / 1) Madagaskar / 2) Mauritius / 3) Nya Zeeland
+djua-0079 [Borta för alltid] Vilket var det första kända däggdjurstaxon som dog ut under 2000-talet? | 0) Kaspisk tiger / 1) Pyreneisk stenbock / 2) Kinesisk floddelfin / 3) Pungvarg
+djua-0080 [Hotade djur] Vilken antilop utrotades i det vilda 1972 men har sedan återinförts? | 0) Arabisk oryx / 1) Impala / 2) Addax / 3) Dorkasgasell
+djua-0081 [Hotade djur] Hur många vilda kalifornienkondorer fanns kvar när alla fångades in 1987? | 0) 75 / 1) 220 / 2) 22 / 3) 5
+djua-0082 [Hotade djur] Vilken papegojart handlar den animerade filmen Rio från 2011 om? | 0) Azurara / 1) Lears ara / 2) Hyacintara / 3) Blåvingad ara
+djua-0083 [Försvunna arter] På vilken ö i Norra ishavet levde ullhåriga mammutar kvar till omkring 1700 f.Kr.? | 0) Wrangels ö / 1) Novaja Zemlja / 2) Svalbard / 3) Grönland
+djua-0084 [Borta för alltid] Ungefär hur breda kunde hornen på den utdöda jättehjorten bli? | 0) 6 meter / 1) 3,65 meter / 2) 2 meter / 3) 1,5 meter
+djua-0085 [Fladdermöss] Vilken är den enda däggdjursgrupp som kan flyga aktivt? | 0) Flygekorrar / 1) Flygpungekorrar / 2) Fladdermöss / 3) Pälsfladdrare
+djua-0086 [Pingviner] På vilket halvklot lever nästan alla pingviner? | 0) Norra halvklotet / 1) Södra halvklotet / 2) Västra halvklotet / 3) Östra halvklotet
+djua-0087 [Australiens djur] Ungefär hur många timmar per dygn sover en koala? | 0) 4 timmar / 1) 20 timmar / 2) 8 timmar / 3) 12 timmar
+djua-0088 [Australiens djur] Vilket av dessa djur är ett pungdjur? | 0) Lemur / 1) Sengångare / 2) Koala / 3) Jättepanda
+djua-0089 [Polardjur] Var på jorden lever isbjörnar vilt? | 0) Antarktis / 1) Arktis / 2) Alperna / 3) Sibiriska tajgan
+djua-0090 [Fåglar] Vilken ugglart är Harry Potters uggla Hedwig? | 0) Tornuggla / 1) Berguv / 2) Kattuggla / 3) Fjälluggla
+djua-0091 [Igelkottar] Ungefär hur många taggar har en fullvuxen igelkott? | 0) 500 / 1) 5 000 / 2) 50 000 / 3) 1 000
+djua-0092 [Björnar] I vilket land lever jättepandan vilt i dag? | 0) Kina / 1) Japan / 2) Nepal / 3) Indien
+djua-0093 [Nationalfåglar] Vilket land har påfågeln som nationalfågel sedan 1963? | 0) Thailand / 1) Sri Lanka / 2) Indien / 3) Iran
+djua-0094 [Gnagare] Vilket ämne finns i bäverns tandemalj och förstärker framtänderna? | 0) Kalcium / 1) Järn / 2) Fluor / 3) Koppar
+djua-0095 [Djurnamn] Vad kallas hästens ungar? | 0) Kalvar / 1) Föl / 2) Kid / 3) Killingar
+djua-0096 [Djurnamn] Vad kallas en fårhona? | 0) Kviga / 1) Sugga / 2) Hind / 3) Tacka
+djua-0097 [Djurnamn] Vad kallas en kastrerad bagge? | 0) Kapun / 1) Hammel / 2) Valack / 3) Härk
+djua-0098 [Djurnamn] Vad kallas getens unge? | 0) Killing / 1) Lamm / 2) Föl / 3) Kulting
+djua-0099 [Bondgårdsord] Vad kallas hanen hos svin? | 0) Tjur / 1) Bock / 2) Galt / 3) Bagge
+djua-0100 [Bondgårdsord] Vad kallas en nötkreaturshona som ännu inte har kalvat? | 0) Hind / 1) Tacka / 2) Kviga / 3) Sugga
+djua-0101 [Bondgårdsord] Vad kallas ett kastrerat nötkreatur av hankön som är över två år? | 0) Oxe / 1) Tjur / 2) Bagge / 3) Bock
+djua-0102 [Bondgårdsord] Vad kallas en kastrerad tupp? | 0) Kapun / 1) Hammel / 2) Valack / 3) Poulard
+djua-0103 [Hjortdjur] Vad kallas kronhjortens hona? | 0) Hind / 1) Kviga / 2) Tacka / 3) Vaja
+djua-0104 [Hästar] Vad kallas en kastrerad hingst? | 0) Hammel / 1) Kapun / 2) Sto / 3) Valack
+djua-0105 [Bondgårdsdjur] Vad kallas hanen hos tamhöns? | 0) Tupp / 1) Gumse / 2) Galt / 3) Bagge
+djua-0106 [Hästar] Hur många tår har hästdjur på varje fot? | 0) Tre / 1) Två / 2) Fyra / 3) En
+djua-0107 [Gnagare] Kaniner räknas inte som gnagare. Vilken ordning hör de i stället till? | 0) Insektsätare / 1) Partåiga hovdjur / 2) Pungdjur / 3) Hardjur
+djua-0108 [Gnagare] Vad är speciellt med de flesta gnagares framtänder? | 0) De är ihåliga / 1) De byts ut varje år / 2) De växer hela livet / 3) De saknar emalj
+djua-0109 [Hundvärlden] Vilken hundras är den snabbaste? | 0) Dalmatiner / 1) Greyhound / 2) Siberian husky / 3) Border collie
+djua-0110 [Fåglar] Vad plockar oxhackarna från pälsen på Afrikas stora däggdjur? | 0) Fästingar / 1) Fjärilar / 2) Frön / 3) Hårstrån
+djua-0111 [Nationalfåglar] Vilken fågel är Guatemalas nationalfågel och avbildas på landets mynt? | 0) Tukan / 1) Kondor / 2) Praktquetzal / 3) Hyacintara
+djua-0112 [Papegojor] Vilken papegojart anses vara bäst på att lära sig härma ljud? | 0) Undulat / 1) Hyacintara / 2) Kakadua / 3) Gråjako
+djua-0113 [Papegojor] Vilken papegoja är världens längsta, med en längd på omkring en meter? | 0) Gråjako / 1) Hyacintara / 2) Kea / 3) Gul kakadua
+djua-0114 [Papegojor] Vilken papegoja är den enda som kan leva i alpina områden? | 0) Kakapo / 1) Kea / 2) Gråjako / 3) Undulat
+djua-0115 [Fåglar] Vilka australiska fåglar är mest kända för att härma både naturliga och konstgjorda läten? | 0) Lyrfåglar / 1) Lövsalsfåglar / 2) Paradisfåglar / 3) Kokaburror
+djua-0116 [Fågelkunskap] Hos vilka fåglar murar hanen in honan i boet med äggen under ruvningen? | 0) Tukaner / 1) Vävare / 2) Näshornsfåglar / 3) Hackspettar
+djua-0117 [Rovfåglar] Vilken afrikansk rovfågel med långa ben stampar ofta på sina byten för att döda dem? | 0) Gåsgam / 1) Sekreterarfågel / 2) Marabustork / 3) Kronörn
+djua-0118 [Bevingat] Vilken australisk fågel är känd för ett läte som låter som ett skratt? | 0) Lyrfågel / 1) Kakadua / 2) Kokaburra / 3) Emu
+djua-0119 [Kolibrier] Vilken sydamerikansk kolibri har längst näbb av alla fåglar i förhållande till kroppen? | 0) Bikolibri / 1) Jättekolibri / 2) Rubinstrupig kolibri / 3) Svärdnäbb
+djua-0120 [Kolibrier] I vilken världsdel finns kolibrier vilt? | 0) Asien / 1) Amerika / 2) Afrika / 3) Australien
+djua-0121 [I fågelboken] Var i världen lever tukanerna? | 0) Sydostasien / 1) Afrika / 2) Australien / 3) Syd- och Centralamerika
+djua-0122 [Fågelvärlden] Vilka fåglar på Nya Guinea är mest kända för hanarnas spektakulära och färggranna fjäderdräkter? | 0) Tukaner / 1) Paradisfåglar / 2) Påfåglar / 3) Fasaner
+djua-0123 [Djurrekord] Vilken fågel betraktas som världens talrikaste vilda fågel? | 0) Stare / 1) Klippduva / 2) Blodnäbbsvävare / 3) Gråsparv
+djua-0124 [Kråkfåglar] Vilken fågel är troligen den tyngsta av alla tättingar? | 0) Skata / 1) Kråka / 2) Korp / 3) Råka
+djua-0125 [Fågelkunskap] Ungefär hur stor andel av världens fågelarter är tättingar? | 0) Tre fjärdedelar / 1) En fjärdedel / 2) Hälften / 3) En tiondel
+djua-0126 [Invandrade arter] Vilken fågel släpptes 1890 ut i Central Park i New York av en Shakespearebeundrare? | 0) Koltrast / 1) Gråsparv / 2) Stare / 3) Ringduva
+djua-0127 [Invandrade arter] Vilken liten fågel har människan spridit till Amerika, Afrika och Australien, så att den blivit en av världens mest spridda? | 0) Bofink / 1) Gråsparv / 2) Rödhake / 3) Blåmes
+djua-0128 [Bevingat] Vilken fågel har fått sitt tyska namn Wendehals av förmågan att vrida huvudet bakåt? | 0) Göktyta / 1) Gråspett / 2) Trädkrypare / 3) Gök
+djua-0129 [Sälar] Vilka tänder har förlängts till valrossens långa betar? | 0) Visdomständerna / 1) Framtänderna / 2) Kindtänderna / 3) Hörntänderna
+djua-0130 [Elefanter] Vilka tänder är det som bildar elefantens betar? | 0) Kindtänder / 1) Framtänder / 2) Visdomständer / 3) Hörntänder
+djua-0131 [Släktskap] Vilka djur står sjökorna (sirendjuren) närmast? | 0) Sälar / 1) Flodhästar / 2) Valar / 3) Elefantdjur
+djua-0132 [Valar och delfiner] Vilken färg får amazondelfinen som vuxen? | 0) Gul / 1) Svart / 2) Grön / 3) Rosa
+djua-0133 [Myrätare] Hur långt kan jättemyrslokens tunga sträckas ut? | 0) 30 cm / 1) 1,5 meter / 2) 60 cm / 3) 15 cm
+djua-0134 [Udda däggdjur] Vilket afrikanskt däggdjur är den enda nu levande arten i ordningen rörtandade? | 0) Hyrax / 1) Vårtsvin / 2) Myrkott / 3) Jordsvin
+djua-0135 [Släktskap] Vilka djur är tapirernas närmaste släktingar? | 0) Elefanter / 1) Myrslokar / 2) Svin / 3) Noshörningar
+djua-0136 [Udda däggdjur] Vilket däggdjur föder regelmässigt enäggsfyrlingar? | 0) Niobandad bälta / 1) Tanrek / 2) Kanin / 3) Vildsvin
+djua-0137 [Pungdjur] Vilket är det största nu levande pungdjuret? | 0) Vombat / 1) Koala / 2) Pungdjävul / 3) Röd jättekänguru
+djua-0138 [Gnagare] Vilket ord används ibland om präriehundarnas stora kolonier? | 0) Riken / 1) Byar / 2) Slott / 3) Städer
+djua-0139 [Vintersömn] Hur många gånger per minut andas ett murmeldjur under vinterdvalan? | 0) Tjugo / 1) Femtio / 2) Två / 3) Tio
+djua-0140 [Nordens djur] I vilka två EU-länder förekommer flygekorren? | 0) Sverige och Finland / 1) Finland och Estland / 2) Lettland och Litauen / 3) Polen och Tyskland
+djua-0141 [Madagaskar] Vilket kattliknande rovdjur är det största på Madagaskar? | 0) Karakal / 1) Serval / 2) Ozelot / 3) Fossa
+djua-0142 [Savannens djur] I vilken öken lever bland annat surikaten? | 0) Sahara / 1) Gobiöknen / 2) Kalahariöknen / 3) Atacamaöknen
+djua-0143 [Australiens djur] Vilken vildhund är endemisk för Australien? | 0) Prärievarg / 1) Manvarg / 2) Dingo / 3) Schakal
+djua-0144 [Hunddjur] I vilken världsdel lever den långbenta manvargen? | 0) Asien / 1) Afrika / 2) Sydamerika / 3) Nordamerika
+djua-0145 [Bergsdjur] I vilket område lever jaken? | 0) Klippiga bergen / 1) Anderna / 2) Tibetanska högplatån / 3) Alperna
+djua-0146 [Hotade djur] Ungefär hur många bisonoxar fanns kvar i Nordamerika 1894 efter massjakten? | 0) 8 000 / 1) 80 / 2) 800 / 3) 80 000
+djua-0147 [Savannens djur] Vilka djur bildar i Serengeti den största ansamlingen av stora vilda däggdjur på jorden? | 0) Stäppzebror / 1) Afrikanska bufflar / 2) Thomsongaseller / 3) Strimmiga gnuer
+djua-0148 [Antiloper] Vilken antilop med snabelliknande nos lever i dag på stäpperna i Kazakstan och sydöstra Ryssland? | 0) Impala / 1) Gaffelantilop / 2) Saigaantilop / 3) Jätteeland
+djua-0149 [Hjortdjur] Vad gör kronhjortarna under brunsten när de kämpar om hindarna? | 0) Trummar / 1) Gnäggar / 2) Brölar / 3) Visslar
+djua-0150 [Älgen] I vilken del av Sverige är älgtjurar med skovelhorn vanligast? | 0) Norra Sverige / 1) Gotland / 2) Södra Sverige / 3) Västkusten
+djua-0151 [Älgen] Hur ofta fäller älgtjuren sina horn? | 0) Vartannat år / 1) Vart femte år / 2) Aldrig / 3) Varje år
+djua-0152 [Hjortdjur] Vad kallas en vuxen rådjurshane? | 0) Bock / 1) Tjur / 2) Hjort / 3) Galt
+djua-0153 [Björnar] Vilken är den största underarten av brunbjörn? | 0) Syrisk brunbjörn / 1) Kodiakbjörn / 2) Grizzlybjörn / 3) Europeisk brunbjörn
+djua-0154 [Kattkunskap] Var finns tigerns randmönster förutom i pälsen? | 0) I tänderna / 1) I ögonen / 2) I klorna / 3) I huden
+djua-0155 [Korsningar] Vad kallas korsningen mellan en lejonhane och en tigerhona? | 0) Liger / 1) Leopon / 2) Tigon / 3) Jaguon
+djua-0156 [Hjortdjur] Vilka är världens minsta hjortar? | 0) Dovhjortar / 1) Muntjaker / 2) Rådjur / 3) Puduhjortar
+djua-0157 [Ugglor] Vad kallas de klumpar av ben, fjädrar och hår som ugglor stöter upp? | 0) Hårbollar / 1) Gastroliter / 2) Gallstenar / 3) Spybollar
+djua-0158 [I fågelboken] Vad kallas utvidgningen av matstrupen där fåglar kan lagra föda? | 0) Krås / 1) Gälle / 2) Kräva / 3) Kloak
+djua-0159 [Nordens fåglar] Vilken fågel är tillsammans med lövsångaren Sveriges vanligaste fågelart? | 0) Talgoxe / 1) Bofink / 2) Gråsparv / 3) Koltrast
+djua-0160 [Nordens fåglar] Vilka miljögifter i Östersjön minskade havsörnens fortplantningsförmåga? | 0) Freoner och ozon / 1) Bly och kadmium / 2) Dioxin och arsenik / 3) PCB och DDT
+djua-0161 [Polardjur] Vad kallas fjällrävens ljusgrå eller stålblå färgvariant? | 0) Korsräv / 1) Gråräv / 2) Blåräv / 3) Silverräv
+djua-0162 [Nordens djur] Från vilket land kommer de vargar som spontant invandrar till Sverige och Norge? | 0) Estland / 1) Finland / 2) Tyskland / 3) Danmark
+djua-0163 [Nordiska hästar] Vilka två extra gångarter är islandshästen känd för? | 0) Tölt och passgång / 1) Trav och galopp / 2) Piaff och passage / 3) Skritt och trav
+djua-0164 [Nordiska hästar] Från vilket land kommer fjordhästen? | 0) Danmark / 1) Island / 2) Skottland / 3) Norge
+djua-0165 [Nordiska hundar] Vilken fågel användes den norska lundehunden förr till att fånga? | 0) Tjäder / 1) Ripa / 2) Ejder / 3) Lunnefågel
+djua-0166 [Nordiska hundar] Hundrasen hamiltonstövare är uppkallad efter grundaren av vilken organisation? | 0) Naturskyddsföreningen / 1) Svenska Kennelklubben / 2) Svenska Jägareförbundet / 3) Svenska Hästavelsförbundet
+djua-0167 [Nordiska hästar] Vilken norsk hästras är den nordsvenska brukshästen nära släkt med? | 0) Islandshäst / 1) Fjordhäst / 2) Shetlandsponny / 3) Dölehäst
+djua-0168 [Ringmärkning] Vilka fåglar började dansken Hans Christian Mortensen ringmärka 1899? | 0) Storkar / 1) Tranor / 2) Svalor / 3) Starar
+djua-0169 [Nationalfåglar] Vilken fågel är Färöarnas nationalfågel? | 0) Storspov / 1) Lunnefågel / 2) Havsörn / 3) Strandskata
+djua-0170 [Rovfåglar] Vilken är världens största falk? | 0) Lärkfalk / 1) Jaktfalk / 2) Pilgrimsfalk / 3) Tornfalk
+djua-0171 [Nordens djur] Ungefär hur många gråsälar fanns i Östersjön i början av 1980-talet, när beståndet var som minst? | 0) 2 000–3 000 / 1) 100 000 / 2) 20 000–30 000 / 3) 200
+djua-0172 [Kända djur] Vad hette Alexander den stores häst? | 0) Incitatus / 1) Bukefalos / 2) Pegasos / 3) Marengo
+djua-0173 [Hästar] Vilken hästras är mest känd från Spanska ridskolan i Wien? | 0) Lipizzaner / 1) Andalusier / 2) Frieser / 3) Arabiskt fullblod
+djua-0174 [Hästar] Utanför vilket land ligger öarna som shetlandsponnyn kommer från? | 0) Irland / 1) Skottland / 2) Norge / 3) Wales
+djua-0175 [Får och ull] I vilket land har merinofåret sitt ursprung? | 0) Spanien / 1) Skottland / 2) Australien / 3) Nya Zeeland
+djua-0176 [Kameldjur] Från vilket vilt kameldjur härstammar laman? | 0) Baktrisk kamel / 1) Dromedar / 2) Vikunja / 3) Guanaco
+djua-0177 [Kameldjur] Vad är laman mest känd för att göra när den känner sig hotad? | 0) Biter / 1) Sparkar / 2) Spottar / 3) Skriker
+djua-0178 [Kända djur] Vilket djur var Koko, som enligt sin tränare förstod över 1 000 tecken i amerikanskt teckenspråk? | 0) Schimpans / 1) Bonobo / 2) Gorilla / 3) Orangutang
+djua-0179 [Kända djur] På vilken djurpark föddes den världsberömda isbjörnsungen Knut 2006? | 0) Tiergarten Schönbrunn / 1) Kolmårdens djurpark / 2) London Zoo / 3) Berlins zoo
+djua-0180 [Kända djur] Från vilket språk kommer namnet på den berömda elefanten Jumbo? | 0) Swahili / 1) Arabiska / 2) Hindi / 3) Zulu
+djua-0181 [Fågelvärlden] Vad kallas det vetenskapliga studiet av fåglar? | 0) Herpetologi / 1) Ornitologi / 2) Iktyologi / 3) Entomologi
+djua-0182 [Fågelkunskap] Vad har pelikanen i sin undernäbb för att fånga byten? | 0) Sugkoppar / 1) Säck / 2) Hullingar / 3) Tänder
+djua-0183 [Strutsfåglar] Hur många tår har strutsen på varje fot? | 0) Fyra / 1) Tre / 2) Två / 3) Fem
+djua-0184 [Flyttfåglar] Vilket är den vuxna vita storkens enda "läte"? | 0) Kraxar / 1) Visslar / 2) Hoar / 3) Klapprar med näbben
+djua-0185 [Flyttfåglar] Vilken svala känns igen på sin långa, djupt kluvna stjärt? | 0) Ladusvala / 1) Tornseglare / 2) Hussvala / 3) Backsvala
+djua-0186 [Nordens fåglar] Vilken vadarfågel kommer som en av de tidigaste flyttfåglarna till Sverige på vårvintern? | 0) Storspov / 1) Tofsvipa / 2) Rödbena / 3) Strandskata
+djua-0187 [Kattfamiljen] Vilket djur har i många kulturer ställningen som "djurens kung"? | 0) Tiger / 1) Lejon / 2) Elefant / 3) Örn
+djua-0188 [Hundkunskap] Vilken hundras räknas som en av världens minsta? | 0) Mops / 1) Chihuahua / 2) Beagle / 3) Corgi
+djua-0189 [Kattraser] Vilken brittisk kattras saknar oftast svans? | 0) Siames / 1) Manx / 2) Maine coon / 3) Perser
+djua-0190 [Elefanter] Hur många nu levande arter av elefanter finns det? | 0) Fem / 1) En / 2) Sju / 3) Tre
+djua-0191 [Vinterpäls] Vilken färg får skogsharen på vintern? | 0) Vit / 1) Mörkbrun / 2) Röd / 3) Svart
+djua-0192 [Vinterpäls] Vilket djurs vita vinterpäls användes länge för att kanta mantlar? | 0) Fjällräv / 1) Mink / 2) Hermelin / 3) Skogshare
+djua-0193 [Vinterpäls] Vilken hönsfågel är helvit på vintern förutom den svarta stjärten? | 0) Järpe / 1) Orre / 2) Tjäder / 3) Fjällripa
+djua-0194 [Symboler] Vad symboliserar duvan ofta? | 0) Sorg / 1) Fred / 2) Rikedom / 3) Krig
+djua-0195 [Bevingat] Vad livnär sig gamar främst på? | 0) As / 1) Fisk / 2) Frukt / 3) Insekter
+djua-0196 [Lantbruksdjur] Från vilken vild gås härstammar de europeiska tamgässen? | 0) Vitkindad gås / 1) Grågås / 2) Kanadagås / 3) Sädgås
+djua-0197 [Husdjur] Vilket vilt djur är fretten den domesticerade formen av? | 0) Mård / 1) Vessla / 2) Iller / 3) Mink
+djua-0198 [Däggdjur] Vilket av dessa havsdjur är ett däggdjur? | 0) Delfin / 1) Rocka / 2) Haj / 3) Tonfisk
+djua-0199 [I fågelboken] Vilket av dessa djur är en fågel? | 0) Pingvin / 1) Flygekorre / 2) Fladdermus / 3) Flygfisk
+djua-0200 [Pungdjur] Var utvecklas pungdjurens ungar efter födseln? | 0) I en pung på moderns mage / 1) I en jordhåla / 2) På moderns rygg / 3) I ett bo av gräs
+djua-0201 [Elefanter] Vad kallas elefantens långa tänder av elfenben? | 0) Horn / 1) Betar / 2) Taggar / 3) Klor
+djua-0202 [Nordens djur] Vilket kattdjur har karaktäristiska svarta tofsar högst upp på öronen? | 0) Snöleopard / 1) Lodjur / 2) Puma / 3) Vildkatt
+djua-0203 [Mårddjur] Vad lever uttern främst av? | 0) Fisk / 1) Insekter / 2) Gräs / 3) Bär
+djua-0204 [Mårddjur] Vilket är världens minsta rovdäggdjur? | 0) Hermelin / 1) Dvärgvessla / 2) Mink / 3) Iller
+djua-0205 [Människoapor] Vilken djurordning tillhör människan? | 0) Primater / 1) Gnagare / 2) Rovdjur / 3) Insektsätare
+djua-0206 [Människoapor] Vilket av dessa djur är en människoapa? | 0) Orangutang / 1) Makak / 2) Lemur / 3) Babian
+djua-0207 [Pungdjur] Förutom i Australien, på vilken stor ö lever några arter av kängurudjur? | 0) Borneo / 1) Nya Zeeland / 2) Nya Guinea / 3) Madagaskar
+djua-0208 [Djurkunskap] Vad kallas ett djur som äter både växter och djur? | 0) Asätare / 1) Allätare / 2) Växtätare / 3) Insektsätare
+djua-0209 [Djurkunskap] Vad kallas tillståndet när ett djur sänker sin ämnesomsättning och går i ide över vintern? | 0) Brunst / 1) Prägling / 2) Ruggning / 3) Dvala
+djua-0210 [Hundvärlden] Vilken hundras kommer från gränsområdet mellan England och Skottland och används till fårvallning? | 0) Australian shepherd / 1) Shetland sheepdog / 2) Old english sheepdog / 3) Border collie
+djua-0211 [Kända djur] Vilken hundras blev känd som drottning Elizabeth II:s favorithund? | 0) Jack russell terrier / 1) Mops / 2) Cavalier king charles spaniel / 3) Welsh corgi
+djua-0212 [Fjäderprakt] Vilken fågelhane har de längsta stjärttäckarna av alla fåglar? | 0) Påfågel / 1) Fasan / 2) Lyrfågel / 3) Paradisfågel
+djua-0213 [Katter] Vad gör katten när den avger ett kurrande läte, ofta för att den trivs? | 0) Fräser / 1) Spinner / 2) Morrar / 3) Jamar
+djua-0214 [Fågelbon] Vad bygger hussvalan sitt bo av? | 0) Lera / 1) Tång / 2) Mossa / 3) Kvistar
+djua-0215 [Hästar] Vilken hästras räknas som världens snabbaste? | 0) Engelskt fullblod / 1) Frieser / 2) Arabiskt fullblod / 3) Lipizzaner
+djua-0216 [Får och ull] Från vilket djur kommer kashmirull? | 0) Get / 1) Jak / 2) Får / 3) Lama
+djua-0217 [Gnagare] Vad är ekorrens huvudföda? | 0) Insekter / 1) Barrträdsfrön / 2) Gräs / 3) Fågelägg
+djua-0218 [Djurungar] Vad kallas giraffens unge? | 0) Kid / 1) Föl / 2) Valp / 3) Kalv
+djua-0219 [Djurungar] Vad kallas hundens ungar? | 0) Föl / 1) Killingar / 2) Kultingar / 3) Valpar
+djua-0220 [Afrikas djur] Vilket rovdjur har fått sitt engelska smeknamn "laughing" efter ett läte som låter som skratt? | 0) Dingo / 1) Schakal / 2) Hyena / 3) Babian
+djua-0221 [Fågelord] Vad kallas en fågelart som inte flyttar utan stannar kvar året om? | 0) Sträckfågel / 1) Flyttfågel / 2) Strykfågel / 3) Stannfågel
+djua-0222 [Bondgårdsord] Vad kallas mjölkkörteln hos till exempel kor och getter? | 0) Kräva / 1) Juver / 2) Våm / 3) Bringa
+djua-0223 [Bondgårdsord] Vad kallas det när kor och andra idisslare tuggar sin föda två gånger? | 0) Att gnaga / 1) Att idissla / 2) Att böka / 3) Att beta
+djua-0224 [I ladugården] Vad kallas grisens nos? | 0) Mule / 1) Näbb / 2) Snabel / 3) Tryne
+djua-0225 [Hönsgården] Vad kallas utväxten ovanpå huvudet som kännetecknar de flesta tuppar? | 0) Slör / 1) Krona / 2) Tofs / 3) Kam
+djua-0226 [Hästkunskap] Vilket husdjur sover ofta stående för att snabbt kunna fly undan rovdjur? | 0) Gris / 1) Får / 2) Hund / 3) Häst
+djua-0227 [Fågelord] Vad kallas det när fåglar byter ut sina gamla fjädrar mot nya? | 0) Häckning / 1) Brunst / 2) Ruggning / 3) Prägling
+djua-0228 [Djurkunskap] Vad kallas den tid då däggdjurshonor är parningsvilliga? | 0) Dvala / 1) Ruggning / 2) Häckning / 3) Brunst
+djua-0229 [I trädgården] Vilket djur lever i underjordiska gångar och lämnar jordhögar efter sig? | 0) Näbbmus / 1) Mullvad / 2) Igelkott / 3) Ekorre
+djua-0230 [Polardjur] Vad är isbjörnens huvudföda? | 0) Fisk / 1) Ren / 2) Säl / 3) Bär
+djua-0231 [Myrätare] Vad äter jättemyrsloken? | 0) Frukt / 1) Bambu / 2) Fisk / 3) Termiter och myror
+djua-0232 [Fladdermöss] Vad lever vampyrfladdermössen av? | 0) Frukt / 1) Blod / 2) Fisk / 3) Nektar
+djua-0233 [Primater] Vad äter gorillor huvudsakligen? | 0) Fisk / 1) Kött / 2) Insekter / 3) Växter
+djua-0234 [Udda däggdjur] Vilket amerikanskt däggdjur skyddas av ett pansar av ben- och hornplattor? | 0) Bältdjur / 1) Piggsvin / 2) Tapir / 3) Myrslok
+djua-0235 [I trädgården] Vad livnär sig igelkotten huvudsakligen på? | 0) Frukt / 1) Insekter / 2) Fisk / 3) Gräs
+djua-0236 [I stallet] Vid vilken mankhöjd går gränsen mellan ponny och stor häst i tävlingssammanhang? | 0) 120 cm / 1) 160 cm / 2) 148 cm / 3) 175 cm
+djua-0237 [Fågelord] Vad kallas hanen hos ankor? | 0) Kapun / 1) Gåskarl / 2) Andrake / 3) Tupp
+djua-0238 [Primater] Vilka apor i Sydostasien har så långa armar att fingrarna når marken när de står upprätt? | 0) Languraper / 1) Makaker / 2) Gibboner / 3) Babianer
+djua-0239 [Pungdjur] Ungefär hur lång är en nyfödd unge hos röd jättekänguru? | 0) 2,5 cm / 1) 10 cm / 2) 25 cm / 3) 50 cm
+djua-0240 [Fågelvärlden] Vad sväljer många fåglar för att muskelmagen ska kunna mala födan? | 0) Små stenar / 1) Bark / 2) Sand och vatten / 3) Fjädrar
+djua-0241 [Kattkunskap] I vilken världsdel lever tigern vilt? | 0) Australien / 1) Asien / 2) Sydamerika / 3) Afrika
+djua-0242 [Noshörningar] Hur många horn har den indiska pansarnoshörningen? | 0) Tre / 1) Inget / 2) Ett / 3) Två
+djua-0243 [Fågelkunskap] Vad har de flesta änder mellan tårna som hjälper dem att simma? | 0) Simhud / 1) Fjäll / 2) Fjädrar / 3) Klor
+djua-0244 [Halvbjörnar] Vilket djur känns igen på sin mörka ansiktsmask och sin svans med kontrastrika ringar? | 0) Tvättbjörn / 1) Grävling / 2) Skunk / 3) Bäver
+djua-0245 [På safari] Vilken färg har zebrornas hud under pälsen? | 0) Mörk / 1) Randig / 2) Vit / 3) Rosa
+djua-0246 [Nya Zeelands fåglar] Vad har kivin kring näbben som hjälper den att hitta mat i mörker? | 0) Morrhår / 1) Taggar / 2) Fjäll / 3) Tentakler
+djua-0247 [Hästkunskap] Vilken är hästens snabbaste gångart? | 0) Galopp / 1) Tölt / 2) Trav / 3) Skritt
+djua-0248 [Safari] Vilket av dessa djur räknas till Afrikas "big five"? | 0) Giraff / 1) Gepard / 2) Flodhäst / 3) Afrikansk buffel
+djua-0249 [Nordens rovdjur] Vilket av dessa djur räknas till de fyra stora rovdjuren i Skandinavien? | 0) Fjällräv / 1) Järv / 2) Grävling / 3) Rödräv
+djua-0250 [Landskapsdjur] Vilket djur röstades fram som landskapsdjur i både Dalarna och Härjedalen? | 0) Älg / 1) Varg / 2) Björn / 3) Järv

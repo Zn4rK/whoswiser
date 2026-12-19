@@ -1,0 +1,309 @@
+lita-0001 [Antika epos] Vem dödar den trojanske prinsen Hektor i Iliaden? | 0) Akilles / 1) Agamemnon / 2) Patroklos / 3) Odysseus
+lita-0002 [Hjältedikter] Med vilken händelse slutar Homeros Iliaden? | 0) Akilles död / 1) Hektors begravning / 2) Trojanska hästen / 3) Trojas fall
+lita-0003 [Antika epos] Vilken känsla hos Akilles är huvudtemat i Iliaden? | 0) Vrede / 1) Kärlek / 2) Avund / 3) Sorg
+lita-0004 [Hjältedikter] Vem skrev Aeneiden, det romerska nationaleposet? | 0) Horatius / 1) Cicero / 2) Ovidius / 3) Vergilius
+lita-0005 [Antika epos] Via vilken nordafrikansk stad når Aeneas Latium i Aeneiden? | 0) Alexandria / 1) Leptis Magna / 2) Karthago / 3) Kyrene
+lita-0006 [Världens äldsta] Vilken händelse från Första Moseboken känns igen i Gilgamesheposets elfte lertavla? | 0) Sodoms undergång / 1) Kains brodermord / 2) Babels torn / 3) En stor översvämning
+lita-0007 [Antikens teater] Vilken grekisk dramatiker skrev tragedi-trilogin Orestien? | 0) Aischylos / 1) Euripides / 2) Sofokles / 3) Aristofanes
+lita-0008 [Antikens teater] Vem skrev komedin Lysistrate från 411 f.Kr.? | 0) Menandros / 1) Aristofanes / 2) Plautus / 3) Euripides
+lita-0009 [Antikens teater] Vilken grekisk tragediförfattare skrev dramat Medea? | 0) Aristofanes / 1) Aischylos / 2) Sofokles / 3) Euripides
+lita-0010 [Antikens teater] Vilken av sina bröder vill Antigone begrava, trots kung Kreons förbud? | 0) Haimon / 1) Eteokles / 2) Oidipus / 3) Polyneikes
+lita-0011 [Romerska skalder] Vilken romersk skald skrev Metamorfoser, om förvandlingar i femton böcker? | 0) Ovidius / 1) Vergilius / 2) Catullus / 3) Horatius
+lita-0012 [Indiska epos] På vilket språk skrevs det indiska eposet Mahabharata? | 0) Sanskrit / 1) Pali / 2) Tamil / 3) Hindi
+lita-0013 [Indiska epos] Vem tros ha nedtecknat det indiska eposet Ramayana? | 0) Tulsidas / 1) Vyasa / 2) Valmiki / 3) Kalidasa
+lita-0014 [Sagornas värld] För vilken kung berättar Scheherazade sagorna i Tusen och en natt? | 0) Saladin / 1) Harun al-Rashid / 2) Shahriâr / 3) Dareios
+lita-0015 [Medeltida hjältar] Vilken kejsares arriärgarde leder Roland i Rolandssången? | 0) Otto den store / 1) Ludvig den fromme / 2) Karl den store / 3) Karl Martell
+lita-0016 [Medeltida hjältar] Vem dödar hjälten Siegfried i Nibelungenlied? | 0) Etzel / 1) Dietrich av Bern / 2) Hagen av Tronje / 3) Gunter
+lita-0017 [I bokhyllan] Vem skrev novellsamlingen Decamerone? | 0) Niccolò Machiavelli / 1) Dante Alighieri / 2) Francesco Petrarca / 3) Giovanni Boccaccio
+lita-0018 [Läslistan] Hur många berättelser innehåller Boccaccios Decamerone? | 0) 1001 / 1) 50 / 2) 100 / 3) 101
+lita-0019 [Världslitteratur] Vem skrev Canterburysägner, berättelser på vers från 1300-talet? | 0) John Milton / 1) Edmund Spenser / 2) Geoffrey Chaucer / 3) Thomas Malory
+lita-0020 [Japansk klassiker] Vem skrev den japanska romanen Berättelsen om Genji, omkring år 1000? | 0) Sei Shōnagon / 1) Matsuo Bashō / 2) Ihara Saikaku / 3) Murasaki Shikibu
+lita-0021 [Kinesiska klassiker] Vilken kinesisk klassiker skildrar munken Xuanzangs pilgrimsfärd mot väster? | 0) Berättelsen om de tre rikena / 1) Vattenmarginalen / 2) Färden till Västern / 3) Drömmar om röda gemak
+lita-0022 [Kinesiska klassiker] Vem anses ha skrivit de första 80 kapitlen av Drömmar om röda gemak? | 0) Lu Xun / 1) Luo Guanzhong / 2) Cao Xueqin / 3) Wu Cheng'en
+lita-0023 [Persisk diktning] Vem skrev Shahname, Kungaboken, Irans nationalepos? | 0) Ferdousi / 1) Omar Khayyam / 2) Hafez / 3) Rumi
+lita-0024 [Den gudomliga komedin] Vem visar Dante runt i Paradiset i Den gudomliga komedin? | 0) Fiammetta / 1) Beatrice / 2) Laura / 3) Francesca
+lita-0025 [Riddarsagor] Vem skrev Le Morte d'Arthur om kung Artur och hans riddare? | 0) Geoffrey Chaucer / 1) Geoffrey av Monmouth / 2) Chrétien de Troyes / 3) Thomas Malory
+lita-0026 [Hjältedikter] Vad heter Odysseus son som letar efter sin far i Odysséen? | 0) Astyanax / 1) Telemachos / 2) Laertes / 3) Eumaios
+lita-0027 [Antika epos] Hos vilken nymf hålls Odysseus kvar i sju år i Odysséen? | 0) Nausikaa / 1) Kirke / 2) Kalypso / 3) Skylla
+lita-0028 [Shakespeare] Vem är den intrigante sergeanten som gör Othello svartsjuk? | 0) Cassio / 1) Brabantio / 2) Rodrigo / 3) Jago
+lita-0029 [Bardens värld] Till vilken ö beordras generalen Othello i Shakespeares pjäs? | 0) Kreta / 1) Cypern / 2) Rhodos / 3) Sicilien
+lita-0030 [Ridå upp!] Vad blir Macbeth först enligt häxornas spådom, innan han blir kung? | 0) Tegn av Fife / 1) Tegn av Ross / 2) Tegn av Cawdor / 3) Hertig av Albany
+lita-0031 [Hamlet & co] Vilket smeknamn ges Macbeth ofta på brittiska teatrar av vidskepelse? | 0) Den blodiga pjäsen / 1) Den svarta pjäsen / 2) Den förbjudna pjäsen / 3) Den skotska pjäsen
+lita-0032 [Shakespeares värld] Vad heter kung Lears yngsta och trofasta dotter? | 0) Cordelia / 1) Regan / 2) Goneril / 3) Desdemona
+lita-0033 [Shakespeare] Vad heter den avsatte hertigen och trollkarlen i Shakespeares Stormen? | 0) Orsino / 1) Leontes / 2) Prospero / 3) Oberon
+lita-0034 [Bardens värld] Vad heter älvkungen i En midsommarnattsdröm? | 0) Oberon / 1) Prospero / 2) Puck / 3) Lysander
+lita-0035 [Ridå upp!] Utanför vilken stad ligger skogen där En midsommarnattsdröm utspelar sig? | 0) Verona / 1) Florens / 2) Aten / 3) Rom
+lita-0036 [Hamlet & co] Vad vill Shylock få skära ut om Antonio inte betalar i tid i Köpmannen i Venedig? | 0) En hand / 1) Ett skålpund kött / 2) Ett öga / 3) Ett finger
+lita-0037 [Shakespeares värld] Vem övertalar Brutus att gå med i sammansvärjningen mot Caesar i Shakespeares pjäs? | 0) Cassius / 1) Marcus Antonius / 2) Octavianus / 3) Cicero
+lita-0038 [Shakespeare] I vilken italiensk stad bor Katarina i Så tuktas en argbigga? | 0) Padua / 1) Venedig / 2) Verona / 3) Mantua
+lita-0039 [Bardens värld] I vilken stad föddes William Shakespeare 1564? | 0) Oxford / 1) Stratford-upon-Avon / 2) Canterbury / 3) London
+lita-0040 [Ridå upp!] Vilket år dog William Shakespeare? | 0) 1623 / 1) 1601 / 2) 1564 / 3) 1616
+lita-0041 [Hamlet & co] Vad hette kvinnan som William Shakespeare gifte sig med 1582? | 0) Anne Hathaway / 1) Judith Quiney / 2) Mary Arden / 3) Elizabeth Hall
+lita-0042 [Shakespeares värld] Vad heter Hamlets farbror som har blivit kung av Danmark? | 0) Claudius / 1) Fortinbras / 2) Laertes / 3) Polonius
+lita-0043 [Shakespeare] Vems skalle håller Hamlet i under dödgrävarscenen? | 0) Horatio / 1) Polonius / 2) Osric / 3) Yorick
+lita-0044 [Bardens värld] Vem dödas av Tybalt i Romeo och Julia? | 0) Paris / 1) Mercutio / 2) Benvolio / 3) Balthasar
+lita-0045 [Elisabetansk teater] Vilken samtida till Shakespeare skrev The Tragical History of Doctor Faustus? | 0) John Webster / 1) Ben Jonson / 2) Thomas Kyd / 3) Christopher Marlowe
+lita-0046 [Renässansen] Vem skrev de burleska böckerna om jättarna Gargantua och Pantagruel? | 0) François Rabelais / 1) Pierre de Ronsard / 2) Michel de Montaigne / 3) Voltaire
+lita-0047 [Renässansen] Vilken litterär genre populariserades av Michel de Montaigne? | 0) Essän / 1) Novellen / 2) Sonetten / 3) Romanen
+lita-0048 [Renässansen] Vem skrev den samhällskritiska boken Utopia omkring 1516? | 0) Tommaso Campanella / 1) Thomas More / 2) Erasmus av Rotterdam / 3) Francis Bacon
+lita-0049 [Renässansen] Vad kan ordet Utopia, från Thomas Mores bok, översättas till? | 0) Den bästa staten / 1) Lyckolandet / 2) Ingenstans / 3) Fridsön
+lita-0050 [Renässansen] Vem skrev den satiriska essän Dårskapens lov från 1511? | 0) Thomas More / 1) Martin Luther / 2) Erasmus av Rotterdam / 3) Niccolò Machiavelli
+lita-0051 [Renässansen] Vem skrev det italienska renässanseposet Den rasande Roland (Orlando furioso)? | 0) Ludovico Ariosto / 1) Matteo Maria Boiardo / 2) Torquato Tasso / 3) Francesco Petrarca
+lita-0052 [Nationalskalder] Vilket lands nationalskald räknas Luís de Camões som? | 0) Portugal / 1) Brasilien / 2) Spanien / 3) Italien
+lita-0053 [I bokhyllan] Vem skrev eposet Det förlorade paradiset (Paradise Lost)? | 0) John Bunyan / 1) John Milton / 2) Edmund Spenser / 3) John Donne
+lita-0054 [Läslistan] Vem är huvudpersonen i Miltons epos Det förlorade paradiset? | 0) Eva / 1) Adam / 2) Ärkeängeln Mikael / 3) Satan
+lita-0055 [Världslitteratur] Vem skrev den allegoriska romanen Kristens resa från 1678? | 0) Daniel Defoe / 1) John Milton / 2) John Bunyan / 3) Jonathan Swift
+lita-0056 [Fransk teater] Vem skrev komedin Tartuffe från 1664? | 0) Pierre Corneille / 1) Molière / 2) Jean Racine / 3) Pierre de Marivaux
+lita-0057 [Fransk teater] Vad betecknar ordet tartuffe på franska och engelska efter Molières pjäs? | 0) En smickrare / 1) En snåljåp / 2) En latmask / 3) En hycklare
+lita-0058 [Fransk teater] Under en föreställning av vilken pjäs kollapsade Molière 1673, i titelrollen? | 0) Den inbillade sjuke / 1) Misantropen / 2) Don Juan / 3) Tartuffe
+lita-0059 [Fransk teater] Vilken fransk dramatiker skrev tragedin Faidra (Phèdre)? | 0) Pierre Corneille / 1) Voltaire / 2) Jean Racine / 3) Molière
+lita-0060 [Spansk guldålder] Vem skrev pjäsen Livet en dröm från 1635? | 0) Miguel de Cervantes / 1) Tirso de Molina / 2) Lope de Vega / 3) Pedro Calderón de la Barca
+lita-0061 [Don Quijote] Vad heter Don Quijotes gamla häst? | 0) Rucio / 1) Rosinante / 2) Babieca / 3) Bucefalos
+lita-0062 [Don Quijote] Vad tror Don Quijote att väderkvarnarna han slåss mot är? | 0) Trollkarlar / 1) Jättar / 2) Riddare / 3) Drakar
+lita-0063 [Författarliv] I vilket sjöslag 1571 skadades Miguel de Cervantes i vänstra armen? | 0) Slaget vid Trafalgar / 1) Slaget vid Prevesa / 2) Slaget vid Gravelines / 3) Slaget vid Lepanto
+lita-0064 [Klassiska romaner] Vem skrev romanen Robinson Crusoe från 1719? | 0) Daniel Defoe / 1) Henry Fielding / 2) Jonathan Swift / 3) Samuel Richardson
+lita-0065 [Klassiska romaner] Hur många år vistas Robinson Crusoe på sin nästan öde ö? | 0) 12 / 1) 40 / 2) 7 / 3) 28
+lita-0066 [Klassiska romaner] Vem skrev satiren Gullivers resor från 1726? | 0) Alexander Pope / 1) Daniel Defoe / 2) Laurence Sterne / 3) Jonathan Swift
+lita-0067 [Klassiska romaner] Vad heter jättelandet som Gulliver besöker på sin andra resa? | 0) Glubbdubdrib / 1) Laputa / 2) Brobdingnag / 3) Blefuscu
+lita-0068 [Klassiska romaner] Vilka djur liknar houyhnhnmerna, härskarna i Gullivers sista resa? | 0) Hundar / 1) Elefanter / 2) Apor / 3) Hästar
+lita-0069 [Upplysningen] Vem skrev den satiriska romanen Candide eller Optimismen från 1759? | 0) Jean-Jacques Rousseau / 1) Denis Diderot / 2) Voltaire / 3) Montesquieu
+lita-0070 [Upplysningen] Vad heter Candides optimistiske lärare i Voltaires roman? | 0) Martin / 1) Pangloss / 2) Cacambo / 3) Zadig
+lita-0071 [Tyska klassiker] Vem skrev brevromanen Den unge Werthers lidanden från 1774? | 0) Novalis / 1) Gotthold Ephraim Lessing / 2) Friedrich Schiller / 3) Johann Wolfgang von Goethe
+lita-0072 [På tyska] Vem är Werther olyckligt förälskad i, i Goethes roman? | 0) Gretchen / 1) Klara / 2) Luise / 3) Lotte
+lita-0073 [Tyskspråkigt] Vad heter djävulen i Goethes drama Faust? | 0) Asmodeus / 1) Lucifer / 2) Belsebub / 3) Mefistofeles
+lita-0074 [Tyska klassiker] Vem skrev pjäsen Rövarbandet (Die Räuber) från 1781? | 0) Johann Wolfgang von Goethe / 1) Heinrich von Kleist / 2) Gotthold Ephraim Lessing / 3) Friedrich Schiller
+lita-0075 [På tyska] Vad handlar Lessings idédrama Nathan den vise om? | 0) Kärlek mot plikt / 1) Krigets meningslöshet / 2) Ståndssamhällets orättvisor / 3) Religiös tolerans
+lita-0076 [Franska klassiker] Vem skrev brevromanen Farliga förbindelser från 1782? | 0) Jean-Jacques Rousseau / 1) Abbé Prévost / 2) Pierre de Marivaux / 3) Choderlos de Laclos
+lita-0077 [På franska] Vem skrev skådespelet Figaros bröllop, som Mozart sedan gjorde opera av? | 0) Carlo Goldoni / 1) Pierre de Marivaux / 2) Pierre de Beaumarchais / 3) Molière
+lita-0078 [Engelska klassiker] Vem skrev romanen Tom Jones från 1749? | 0) Henry Fielding / 1) Samuel Richardson / 2) Laurence Sterne / 3) Tobias Smollett
+lita-0079 [Jane Austen] Vad heter systrarna Elinor och Marianne i efternamn i Förnuft och känsla? | 0) Bertram / 1) Dashwood / 2) Woodhouse / 3) Bennet
+lita-0080 [Jane Austen] Vad heter Jane Austens Emma i efternamn? | 0) Elliot / 1) Woodhouse / 2) Dashwood / 3) Bennet
+lita-0081 [Historiska romaner] Vem skrev den historiska äventyrsromanen Ivanhoe från 1819? | 0) William Thackeray / 1) Walter Scott / 2) Robert Louis Stevenson / 3) Charles Dickens
+lita-0082 [Historiska romaner] Vem skrev Den siste mohikanen från 1826? | 0) Herman Melville / 1) Washington Irving / 2) Mark Twain / 3) James Fenimore Cooper
+lita-0083 [Systrarna Brontë] Vad heter mannen som Jane Eyre förälskar sig i på Thornfield? | 0) Heathcliff / 1) Darcy / 2) St John Rivers / 3) Rochester
+lita-0084 [Systrarna Brontë] Under vilken pseudonym gavs Charlotte Brontës Jane Eyre ut 1847? | 0) Currer Bell / 1) George Eliot / 2) Acton Bell / 3) Ellis Bell
+lita-0085 [Systrarna Brontë] Vem har ett tragiskt kärleksförhållande med Catherine Earnshaw i Svindlande höjder? | 0) Heathcliff / 1) Edgar Linton / 2) Rochester / 3) Lockwood
+lita-0086 [Systrarna Brontë] Vilken av systrarna Brontë skrev romanen Agnes Grey? | 0) Emily Brontë / 1) Maria Brontë / 2) Anne Brontë / 3) Charlotte Brontë
+lita-0087 [Ryska klassiker] Vem skrev versromanen Eugen Onegin? | 0) Ivan Turgenjev / 1) Michail Lermontov / 2) Nikolaj Gogol / 3) Aleksandr Pusjkin
+lita-0088 [Ryska romaner] Hur dog den ryske skalden Aleksandr Pusjkin 1837? | 0) Avrättad / 1) Efter en duell / 2) I ett skeppsbrott / 3) I tyfus
+lita-0089 [Den ryska själen] Vad köper skojaren Tjitjikov upp i Gogols roman Döda själar? | 0) Avlidna livegna / 1) Stulna hästar / 2) Gamla ikoner / 3) Kyrkogårdsmark
+lita-0090 [Rysk litteratur] Vem skrev komedipjäsen Revisorn från 1836? | 0) Ivan Turgenjev / 1) Aleksandr Ostrovskij / 2) Nikolaj Gogol / 3) Anton Tjechov
+lita-0091 [Ryska klassiker] Vem skrev romanen Vår tids hjälte från 1840? | 0) Nikolaj Gogol / 1) Ivan Gontjarov / 2) Aleksandr Pusjkin / 3) Michail Lermontov
+lita-0092 [Victor Hugo] Vad heter den puckelryggige klockaren i Victor Hugos Ringaren i Notre Dame? | 0) Quasimodo / 1) Frollo / 2) Gringoire / 3) Febus
+lita-0093 [Hugos Frankrike] Vilket brott döms Jean Valjean till straffarbete för i Samhällets olycksbarn? | 0) Mord / 1) Desertering / 2) Stöld av bröd / 3) Stöld av silverljusstakar
+lita-0094 [Victor Hugo] Vad heter polisen som envist jagar Jean Valjean i Samhällets olycksbarn? | 0) Marius / 1) Fauchelevent / 2) Thénardier / 3) Javert
+lita-0095 [Äventyrsromaner] Vad heter huvudpersonen i Alexandre Dumas Greven av Monte Cristo? | 0) Albert de Morcerf / 1) Edmond Dantès / 2) Gérard de Villefort / 3) Fernand Mondego
+lita-0096 [Äventyrsromaner] Hur många år sitter Edmond Dantès oskyldigt fängslad i Greven av Monte Cristo? | 0) 10 / 1) 5 / 2) 20 / 3) 14
+lita-0097 [Äventyrsromaner] Vilken av dessa är en av de tre musketörerna hos Alexandre Dumas? | 0) Porthos / 1) Rochefort / 2) Tréville / 3) Planchet
+lita-0098 [Franska klassiker] Vad kallade Honoré de Balzac sin stora romanserie om det franska samhället? | 0) Samhällets spegel / 1) Rougon-Macquart / 2) Paris mysterier / 3) Den mänskliga komedin
+lita-0099 [På franska] Vem är egentlig huvudperson i Balzacs roman Pappa Goriot, trots titeln? | 0) Julien Sorel / 1) Eugène de Rastignac / 2) Lucien de Rubempré / 3) Vautrin
+lita-0100 [Franska klassiker] Vilken författare, egentligen Henri Beyle, skrev Rött och svart från 1830? | 0) Stendhal / 1) Prosper Mérimée / 2) Gustave Flaubert / 3) Alfred de Musset
+lita-0101 [Charles Dickens] Vad heter ledaren för ficktjuvsligan i Dickens Oliver Twist? | 0) Fagin / 1) Monks / 2) Bill Sikes / 3) Mr Bumble
+lita-0102 [Dickens England] Vem lämnades som ung brud vid altaret i Dickens Lysande utsikter? | 0) Estella / 1) Mrs Joe Gargery / 2) Biddy / 3) Miss Havisham
+lita-0103 [Charles Dickens] Vilken av Charles Dickens romaner är mest självbiografisk? | 0) Bleak House / 1) Lysande utsikter / 2) David Copperfield / 3) Oliver Twist
+lita-0104 [Dickens England] I vilka två städer utspelar sig Dickens roman Två städer? | 0) Edinburgh och London / 1) Paris och Rom / 2) London och Dublin / 3) London och Paris
+lita-0105 [Charles Dickens] Vilket var Charles Dickens första verk, publicerat som följetong 1836–1837? | 0) Lysande utsikter / 1) Pickwickklubben / 2) Nicholas Nickleby / 3) Oliver Twist
+lita-0106 [Viktorianska romaner] Vem skrev den satiriska romanen Fåfängans marknad (Vanity Fair)? | 0) Charles Dickens / 1) William Thackeray / 2) Thomas Hardy / 3) Anthony Trollope
+lita-0107 [Pseudonymer] Vad hette den brittiska författaren George Eliot egentligen? | 0) Mary Shelley / 1) Anne Brontë / 2) Mary Anne Evans / 3) Elizabeth Gaskell
+lita-0108 [Viktorianska romaner] Vad kallade Thomas Hardy det sydvästengelska landskap där hans romaner utspelar sig? | 0) Mercia / 1) Albion / 2) Northumbria / 3) Wessex
+lita-0109 [Oscar Wilde] Vad åldras i stället för Dorian Gray i Oscar Wildes roman? | 0) Hans spegelbild / 1) Hans porträtt / 2) En marmorstaty / 3) Hans tvillingbror
+lita-0110 [I bokhyllan] Vem söker Marlow uppför floden i Joseph Conrads Mörkrets hjärta? | 0) Kurtz / 1) Nostromo / 2) Almayer / 3) Lord Jim
+lita-0111 [Författarliv] Från vilket land härstammade författaren Joseph Conrads adelsfamilj? | 0) Tjeckien / 1) Ungern / 2) Polen / 3) Litauen
+lita-0112 [Amerikanska klassiker] Vem skrev Den eldröda bokstaven (The Scarlet Letter) från 1850? | 0) Herman Melville / 1) Henry James / 2) Nathaniel Hawthorne / 3) Edgar Allan Poe
+lita-0113 [Amerikansk prosa] I vilken stad lever Hester Prynne i Den eldröda bokstaven? | 0) Plymouth / 1) Philadelphia / 2) Salem / 3) Boston
+lita-0114 [Mark Twain] Vad heter den förrymde slaven som Huckleberry Finn flyr tillsammans med? | 0) Jim / 1) Joe / 2) Sam / 3) Ben
+lita-0115 [Pseudonymer] Vad hette författaren Mark Twain egentligen? | 0) Samuel Taylor Coleridge / 1) William Sydney Porter / 2) Henry David Thoreau / 3) Samuel Langhorne Clemens
+lita-0116 [Över Atlanten] Vem skrev romanen Onkel Toms stuga från 1852? | 0) Edith Wharton / 1) Emily Dickinson / 2) Louisa May Alcott / 3) Harriet Beecher Stowe
+lita-0117 [Amerikanska klassiker] Vad heter valfångstfartyget som kapten Ahab för befäl över i Moby Dick? | 0) Essex / 1) Hispaniola / 2) Nautilus / 3) Pequod
+lita-0118 [På franska] Vem skrev romanen Madame Bovary från 1856? | 0) Gustave Flaubert / 1) Émile Zola / 2) Guy de Maupassant / 3) Honoré de Balzac
+lita-0119 [Franska klassiker] Hur slutade rättegången mot Gustave Flaubert 1857 för Madame Bovary? | 0) Han dömdes till fängelse / 1) Han frikändes / 2) Han dömdes till böter / 3) Boken förbjöds
+lita-0120 [På franska] Vilken släkt följer Émile Zola i sin stora romanserie? | 0) Thibault / 1) Rougon-Macquart / 2) Buddenbrook / 3) Forsyte
+lita-0121 [Ryska romaner] Vem förälskar sig Anna Karenina i, i Tolstojs roman? | 0) Karenin / 1) Vronskij / 2) Oblonskij / 3) Levin
+lita-0122 [Den ryska själen] Under vilken historisk händelse utspelar sig stora delar av Tolstojs Krig och fred? | 0) Rysk-turkiska kriget / 1) Napoleons invasion av Ryssland / 2) Decemberupproret / 3) Krimkriget
+lita-0123 [Rysk litteratur] Vad heter den gode, epilepsisjuke fursten i Dostojevskijs roman Idioten? | 0) Stavrogin / 1) Rogozjin / 2) Oblomov / 3) Mysjkin
+lita-0124 [Ryska klassiker] Vad heter huvudpersonen i Dostojevskijs Brott och straff? | 0) Mysjkin / 1) Raskolnikov / 2) Bazarov / 3) Oblomov
+lita-0125 [Författarliv] Vart skickades Fjodor Dostojevskij på straffarbete sedan han benådats på avrättningsplatsen? | 0) Sachalin / 1) Kaukasus / 2) Krim / 3) Sibirien
+lita-0126 [Ryska romaner] Vilken livshållning förknippas med Bazarov i Turgenjevs Fäder och söner? | 0) Stoicism / 1) Pessimism / 2) Romantik / 3) Nihilism
+lita-0127 [Anton Tjechov] Vilken stad drömmer systrarna om att återvända till i Tjechovs Tre systrar? | 0) Moskva / 1) Paris / 2) Kiev / 3) Sankt Petersburg
+lita-0128 [Anton Tjechov] Vilket yrke hade dramatikern Anton Tjechov under större delen av sin karriär? | 0) Präst / 1) Läkare / 2) Officer / 3) Advokat
+lita-0129 [Henrik Ibsen] På vilken italiensk ö skrev Ibsen större delen av Peer Gynt? | 0) Sicilien / 1) Sardinien / 2) Ischia / 3) Capri
+lita-0130 [Henrik Ibsen] Vad avslöjar badläkaren doktor Stockmann i Ibsens En folkefiende? | 0) Ett bedrägeri i banken / 1) Ett brandattentat / 2) Ett parasitangrepp i kurbadet / 3) Ett mord i stadshuset
+lita-0131 [August Strindberg] Vad heter fastlänningen som kommer till ön i Strindbergs Hemsöborna? | 0) Carlsson / 1) Gusten / 2) Norman / 3) Rundqvist
+lita-0132 [August Strindberg] Vilken guds dotter stiger ner till jorden i Strindbergs Ett drömspel? | 0) Odens / 1) Zeus / 2) Brahmas / 3) Indras
+lita-0133 [Selma Lagerlöf] I vilket landskap utspelar sig Selma Lagerlöfs Gösta Berlings saga? | 0) Västergötland / 1) Dalarna / 2) Småland / 3) Värmland
+lita-0134 [Historiska romaner] Under vilken romersk kejsares styre utspelar sig Sienkiewicz roman Quo vadis? | 0) Nero / 1) Domitianus / 2) Caligula / 3) Tiberius
+lita-0135 [Pseudonymer] Under vilken pseudonym skrev Eduard Douwes Dekker romanen Max Havelaar 1860? | 0) Saki / 1) Multatuli / 2) Novalis / 3) Stendhal
+lita-0136 [Modernismen] I hur många delar är Marcel Prousts romansvit På spaning efter den tid som flytt? | 0) Sju / 1) Tolv / 2) Tre / 3) Fem
+lita-0137 [1900-talets prosa] Vilket datum utspelar sig James Joyces roman Ulysses? | 0) 1 maj 1916 / 1) 24 december 1899 / 2) 16 juni 1904 / 3) 11 november 1918
+lita-0138 [Modernismen] Vad heter huvudpersonen som vandrar genom Dublin i James Joyces Ulysses? | 0) Gabriel Conroy / 1) Buck Mulligan / 2) Stephen Dedalus / 3) Leopold Bloom
+lita-0139 [1900-talets prosa] Vem skrev romanen Mrs Dalloway från 1925? | 0) Virginia Woolf / 1) Katherine Mansfield / 2) E.M. Forster / 3) D.H. Lawrence
+lita-0140 [Modernismen] Hur lång tid utspelar sig handlingen i Virginia Woolfs Mrs Dalloway? | 0) En dag / 1) Ett år / 2) En vecka / 3) Tio år
+lita-0141 [1900-talets prosa] Vad händer med huvudpersonen en morgon i Virginia Woolfs roman Orlando? | 0) Han har blivit en gammal man / 1) Han har blivit blind / 2) Han har förvandlats till en kvinna / 3) Han har förlorat minnet
+lita-0142 [Franz Kafka] Vad heter banktjänstemannen som häktas utan att få veta varför i Kafkas Processen? | 0) Josef K. / 1) Gregor Samsa / 2) Georg Bendemann / 3) Karl Rossmann
+lita-0143 [Tyskspråkigt] I vilken stad bor köpmannafamiljen i Thomas Manns Huset Buddenbrook? | 0) Bremen / 1) Lübeck / 2) München / 3) Hamburg
+lita-0144 [Tyska klassiker] Vem skrev kortromanen Döden i Venedig från 1912? | 0) Arthur Schnitzler / 1) Thomas Mann / 2) Hermann Hesse / 3) Stefan Zweig
+lita-0145 [På tyska] Vem skrev romanen Stäppvargen från 1927? | 0) Robert Musil / 1) Thomas Mann / 2) Hermann Hesse / 3) Alfred Döblin
+lita-0146 [Ernest Hemingway] I vilket krig deltar Robert Jordan i Hemingways Klockan klämtar för dig? | 0) Koreakriget / 1) Andra världskriget / 2) Spanska inbördeskriget / 3) Första världskriget
+lita-0147 [Ernest Hemingway] Vid vilken front under första världskriget utspelar sig Hemingways Farväl till vapnen? | 0) Östfronten / 1) Gallipoli / 2) Västfronten / 3) Den italienska fronten
+lita-0148 [Den store Gatsby] Vem är berättaren i F. Scott Fitzgeralds Den store Gatsby? | 0) Tom Buchanan / 1) Jay Gatsby / 2) George Wilson / 3) Nick Carraway
+lita-0149 [Den store Gatsby] Vem försöker Jay Gatsby imponera på med sina överdådiga fester? | 0) Daisy Buchanan / 1) Myrtle Wilson / 2) Jordan Baker / 3) Catherine McKee
+lita-0150 [John Steinbeck] Vad heter familjen som drivs från sitt hem i Steinbecks Vredens druvor? | 0) Wilson / 1) Joad / 2) Hamilton / 3) Trask
+lita-0151 [John Steinbeck] Mot vilken delstat söker sig den fattiga familjen i Steinbecks Vredens druvor? | 0) Oregon / 1) Kalifornien / 2) Florida / 3) Texas
+lita-0152 [John Steinbeck] Vad heter Georges förståndshandikappade vän i Steinbecks Möss och människor? | 0) Lennie / 1) Slim / 2) Candy / 3) Curley
+lita-0153 [Amerikansk prosa] Vad heter huvudpersonen i J.D. Salingers Räddaren i nöden? | 0) Billy Pilgrim / 1) Holden Caulfield / 2) Dean Moriarty / 3) Sal Paradise
+lita-0154 [Över Atlanten] Vad heter advokaten och fadern i Harper Lees Dödssynden? | 0) Tom Robinson / 1) Boo Radley / 2) Atticus Finch / 3) Bob Ewell
+lita-0155 [Amerikanska klassiker] I vilken delstat ligger den fiktiva staden Maycomb i Harper Lees Dödssynden? | 0) Georgia / 1) Mississippi / 2) Louisiana / 3) Alabama
+lita-0156 [George Orwell] Vilken historisk person motsvarar grisen Napoleon i Orwells Djurfarmen? | 0) Chrusjtjov / 1) Stalin / 2) Trotskij / 3) Lenin
+lita-0157 [George Orwell] Vad heter grisen som jagas bort av Napoleon i Orwells Djurfarmen? | 0) Boxer / 1) Benjamin / 2) Snöboll / 3) Major
+lita-0158 [Läslistan] Vem skrev romanen Flugornas herre från 1954? | 0) William Golding / 1) Graham Greene / 2) Evelyn Waugh / 3) Aldous Huxley
+lita-0159 [Världslitteratur] Vad använder pojkarna Piggys glasögon till i Flugornas herre? | 0) Att fånga fisk / 1) Att läsa kartor / 2) Att göra upp eld / 3) Att signalera till fartyg
+lita-0160 [Beatgenerationen] Vem skrev romanen På väg (On the Road) från 1957? | 0) Jack Kerouac / 1) William S. Burroughs / 2) Ken Kesey / 3) Allen Ginsberg
+lita-0161 [Albert Camus] Vad heter huvudpersonen i Albert Camus roman Främlingen? | 0) Clamence / 1) Rieux / 2) Tarrou / 3) Meursault
+lita-0162 [Albert Camus] I vilken stad utspelar sig Albert Camus roman Pesten? | 0) Tunis / 1) Marseille / 2) Alger / 3) Oran
+lita-0163 [Den ryska själen] Vad för slags varelse är Behemot i Bulgakovs Mästaren och Margarita? | 0) En talande katt / 1) En demonisk häst / 2) En varg / 3) En talande korp
+lita-0164 [Rysk litteratur] Vem skrev Mästaren och Margarita, publicerad långt efter författarens död? | 0) Maksim Gorkij / 1) Michail Bulgakov / 2) Isaak Babel / 3) Boris Pasternak
+lita-0165 [Ryska klassiker] I vilket land publicerades Pasternaks Doktor Zjivago första gången 1957? | 0) USA / 1) Sverige / 2) Italien / 3) Frankrike
+lita-0166 [Ryska romaner] Vem skrev lägerromanen En dag i Ivan Denisovitjs liv från 1962? | 0) Michail Bulgakov / 1) Boris Pasternak / 2) Varlam Sjalamov / 3) Aleksandr Solzjenitsyn
+lita-0167 [Krigsromaner] Vad heter huvudpersonen, en amerikansk bombfällare, i Joseph Hellers Moment 22? | 0) Billy Pilgrim / 1) Frederic Henry / 2) Milo Minderbinder / 3) Yossarian
+lita-0168 [Borta med vinden] Under vilket krig utspelar sig Margaret Mitchells Borta med vinden? | 0) Första världskriget / 1) Amerikanska frihetskriget / 2) Amerikanska inbördeskriget / 3) Mexikansk-amerikanska kriget
+lita-0169 [Borta med vinden] Vilket förnamn gav Margaret Mitchell först Scarlett O'Hara? | 0) Rose / 1) Daisy / 2) Pansy / 3) Melanie
+lita-0170 [I bokhyllan] Vad heter godset i Cornwall där Daphne du Mauriers Rebecca utspelar sig? | 0) Netherfield / 1) Pemberley / 2) Thornfield / 3) Manderley
+lita-0171 [Hundar i litteraturen] Vad heter hunden som blir bortrövad i Jack Londons Skriet från vildmarken? | 0) Vit huggtand / 1) Lassie / 2) Buck / 3) Spitz
+lita-0172 [Amerikansk dramatik] Vad heter handelsresanden i Arthur Millers En handelsresandes död? | 0) James Tyrone / 1) Stanley Kowalski / 2) John Proctor / 3) Willy Loman
+lita-0173 [Amerikansk dramatik] Vad heter Stellas syster som dyker upp i Tennessee Williams Linje Lusta? | 0) Amanda Wingfield / 1) Blanche DuBois / 2) Laura Wingfield / 3) Maggie Pollitt
+lita-0174 [Teaterklassiker] Vad heter blomsterflickan som professor Higgins lär att tala fint i Shaws Pygmalion? | 0) Clara Eynsford-Hill / 1) Eliza Doolittle / 2) Candida Morell / 3) Vivie Warren
+lita-0175 [Teaterklassiker] Vem skrev pjäsen Sex roller söker en författare från 1921? | 0) Luigi Pirandello / 1) Carlo Goldoni / 2) Gabriele D'Annunzio / 3) Dario Fo
+lita-0176 [Teaterklassiker] Vem skrev texten till Tolvskillingsoperan från 1928? | 0) Bertolt Brecht / 1) Kurt Weill / 2) Carl Zuckmayer / 3) Frank Wedekind
+lita-0177 [Teaterklassiker] Under vilket krig utspelar sig Brechts Mor Courage och hennes barn? | 0) Napoleonkrigen / 1) Första världskriget / 2) Trettioåriga kriget / 3) Sjuårskriget
+lita-0178 [Mark Twain] På vilken flod hamnar Huckleberry Finn och Jim under sin flykt? | 0) Missourifloden / 1) Mississippifloden / 2) Hudsonfloden / 3) Ohiofloden
+lita-0179 [Romerska skalder] Vart förvisades skalden Ovidius av kejsar Augustus år 8 e.Kr.? | 0) Capri / 1) Korsika / 2) Tomis / 3) Rhodos
+lita-0180 [Medeltiden] Vilken fransk författare räknas ofta som den första kvinna som försörjde sig på sitt skrivande? | 0) Marie de France / 1) Marguerite de Navarre / 2) Christine de Pizan / 3) Héloïse
+lita-0181 [Bokens dag] Vilket datum infaller Världsbokdagen, som bland annat hedrar Cervantes och Shakespeare? | 0) 23 april / 1) 21 mars / 2) 1 maj / 3) 14 februari
+lita-0182 [Hugos Frankrike] På vilken kanalö bodde Victor Hugo i slutet av sin landsflykt, efter Jersey? | 0) Sark / 1) Alderney / 2) Guernsey / 3) Isle of Wight
+lita-0183 [Författarliv] I vilken affär tog Émile Zola ställning med sitt öppna brev J'accuse 1898? | 0) Halsbandsaffären / 1) Dreyfusaffären / 2) Panamaskandalen / 3) Pariskommunen
+lita-0184 [Författarliv] På vilket familjegods föddes Lev Tolstoj? | 0) Michajlovskoje / 1) Jasnaja Poljana / 2) Melichovo / 3) Spasskoje-Lutovinovo
+lita-0185 [Jane Austen] Hur många döttrar har familjen Bennet i Jane Austens Stolthet och fördom? | 0) Fyra / 1) Fem / 2) Sex / 3) Tre
+lita-0186 [Jane Austen] Vad heter Mr Darcys gods i Stolthet och fördom? | 0) Netherfield / 1) Rosings / 2) Longbourn / 3) Pemberley
+lita-0187 [Afrikansk litteratur] Vilket folks samhälle skildras i Chinua Achebes roman Things Fall Apart från 1958? | 0) Yoruba / 1) Hausa / 2) Zulu / 3) Igbo
+lita-0188 [Arabisk litteratur] I vilken stad utspelar sig de flesta av Naguib Mahfouz böcker? | 0) Alexandria / 1) Kairo / 2) Beirut / 3) Damaskus
+lita-0189 [Japansk litteratur] Vilket djur är berättare i Natsume Sōsekis satiriska genombrottsroman? | 0) En hund / 1) En kråka / 2) En räv / 3) En katt
+lita-0190 [Nationalhjältar] I vilket land är författaren José Rizal, som skrev Noli Me Tangere, nationalhjälte? | 0) Mexiko / 1) Kuba / 2) Indonesien / 3) Filippinerna
+lita-0191 [Latinamerika] Vilken verklig by inspirerade García Márquez fiktiva Macondo? | 0) Aracataca / 1) Barranquilla / 2) Santa Marta / 3) Cartagena
+lita-0192 [Latinamerika] I vilken stad föddes författaren Jorge Luis Borges? | 0) Montevideo / 1) Madrid / 2) Buenos Aires / 3) Santiago de Chile
+lita-0193 [Latinamerika] Vad heter Isabel Allendes debutroman från 1982? | 0) Andarnas hus / 1) Paula / 2) Ödets dotter / 3) Eva Luna
+lita-0194 [Latinamerika] Vad heter den mexikanske författaren Juan Rulfos enda roman? | 0) Hundra år av ensamhet / 1) Artemio Cruz död / 2) Labyrinten / 3) Pedro Páramo
+lita-0195 [Amerikansk prosa] Vilken roman från 1987 anses vara höjdpunkten i Toni Morrisons författarskap? | 0) Sula / 1) De blåaste ögonen / 2) Jazz / 3) Älskade
+lita-0196 [Engelska klassiker] Vilket land skildras i E.M. Forsters mest framgångsrika roman om öst och väst? | 0) Kina / 1) Indien / 2) Egypten / 3) Burma
+lita-0197 [Centraleuropa] I vilken stad utspelar sig Milan Kunderas Varats olidliga lätthet? | 0) Budapest / 1) Prag / 2) Bratislava / 3) Wien
+lita-0198 [Centraleuropa] Vem skrev den satiriska romanen om den tappre soldaten Švejk? | 0) Franz Kafka / 1) Karel Čapek / 2) Jaroslav Hašek / 3) Bohumil Hrabal
+lita-0199 [Centraleuropa] I vilken stad står bron i Ivo Andrićs roman Bron över Drina? | 0) Mostar / 1) Belgrad / 2) Višegrad / 3) Sarajevo
+lita-0200 [Italienska klassiker] Var utspelar sig Giuseppe Tomasi di Lampedusas roman Leoparden? | 0) I Venedig / 1) På Sardinien / 2) I Toscana / 3) På Sicilien
+lita-0201 [Vittnen] Till vilket läger deporterades Primo Levi 1944, vilket han skildrar i Är detta en människa? | 0) Auschwitz / 1) Bergen-Belsen / 2) Buchenwald / 3) Dachau
+lita-0202 [Vittnen] På vilket språk skrev Anne Frank sin dagbok? | 0) Tyska / 1) Jiddisch / 2) Nederländska / 3) Engelska
+lita-0203 [Krigsromaner] Vem skrev På västfronten intet nytt från 1929? | 0) Erich Maria Remarque / 1) Ernst Jünger / 2) Hans Fallada / 3) Heinrich Böll
+lita-0204 [Tyskspråkigt] Vem skrev romanen Blecktrumman från 1959? | 0) Max Frisch / 1) Siegfried Lenz / 2) Günter Grass / 3) Heinrich Böll
+lita-0205 [Över Atlanten] Vem skrev romanen Gökboet (One Flew Over the Cuckoo's Nest)? | 0) Jack Kerouac / 1) Ken Kesey / 2) Joseph Heller / 3) Kurt Vonnegut
+lita-0206 [Amerikansk dramatik] I vilken stad hade Eugene O'Neills Lång dags färd mot natt världspremiär 1956? | 0) Stockholm / 1) London / 2) New York / 3) Dublin
+lita-0207 [Spansk dramatik] Vem skrev pjäsen Blodsbröllop (Bodas de sangre)? | 0) Miguel de Unamuno / 1) Antonio Machado / 2) Federico García Lorca / 3) Ramón del Valle-Inclán
+lita-0208 [Amerikanska klassiker] Vad heter det fiktiva county där många av William Faulkners romaner utspelar sig? | 0) Maycomb / 1) Grover's Corners / 2) Winesburg / 3) Yoknapatawpha
+lita-0209 [Pseudonymer] Under vilken pseudonym gav Sylvia Plath ut sin roman Glaskupan 1963? | 0) Ellis Bell / 1) Victoria Lucas / 2) Mary Westmacott / 3) Ann Cooper
+lita-0210 [Nutida klassiker] Vilket yrke har berättaren Stevens i Kazuo Ishiguros Återstoden av dagen? | 0) Trädgårdsmästare / 1) Präst / 2) Butler / 3) Lärare
+lita-0211 [Moderna klassiker] Vilket djur delar Pi en båt med i 227 dagar i Yann Martels Berättelsen om Pi? | 0) En bengalisk tiger / 1) En isbjörn / 2) En hyena / 3) En orangutang
+lita-0212 [Nutida klassiker] I vilken stad växer Amir upp i Khaled Hosseinis Flyga drake? | 0) Teheran / 1) Herat / 2) Kandahar / 3) Kabul
+lita-0213 [Moderna klassiker] I vilken stad utspelar sig Carlos Ruiz Zafóns Vindens skugga? | 0) Barcelona / 1) Madrid / 2) Valencia / 3) Sevilla
+lita-0214 [Nutida klassiker] Vad arbetar Santiago med i Paulo Coelhos Alkemisten? | 0) Herde / 1) Fiskare / 2) Smed / 3) Kameldrivare
+lita-0215 [Moderna klassiker] I vilken stad föddes den turkiske författaren Orhan Pamuk? | 0) Izmir / 1) Bursa / 2) Istanbul / 3) Ankara
+lita-0216 [Japansk litteratur] Vem skrev romanen Snöns rike som gavs ut 1948? | 0) Yasunari Kawabata / 1) Jun'ichirō Tanizaki / 2) Yukio Mishima / 3) Kenzaburō Ōe
+lita-0217 [Japansk litteratur] Vilken japansk författare skrev romanen Norwegian Wood? | 0) Kazuo Ishiguro / 1) Kenzaburō Ōe / 2) Haruki Murakami / 3) Banana Yoshimoto
+lita-0218 [Indisk litteratur] Vem skrev De små tingens gud, som kom ut 1997? | 0) Kiran Desai / 1) Arundhati Roy / 2) Anita Desai / 3) Jhumpa Lahiri
+lita-0219 [Ernest Hemingway] Vilket evenemang i Pamplona besöker vännerna i Hemingways Och solen har sin gång? | 0) Tour de France / 1) Karnevalen / 2) Vinskörden / 3) Tjurrusningen
+lita-0220 [Absurd teater] Vad heter de två som väntar i Samuel Becketts I väntan på Godot? | 0) Hamm och Clov / 1) Pozzo och Lucky / 2) Rosencrantz och Guildenstern / 3) Vladimir och Estragon
+lita-0221 [Oscar Wilde] Vem skrev komedin Mister Ernest (The Importance of Being Earnest) från 1895? | 0) Oscar Wilde / 1) George Bernard Shaw / 2) J.M. Barrie / 3) Noël Coward
+lita-0222 [Tyska klassiker] Vilken tysk diktare byggde ett av sina främsta skådespel på historien om Wilhelm Tell? | 0) Lessing / 1) Kleist / 2) Schiller / 3) Goethe
+lita-0223 [Franz Kafka] Vilket yrke utger sig K. för att ha i Kafkas roman Slottet? | 0) Lantmätare / 1) Advokat / 2) Läkare / 3) Präst
+lita-0224 [Franz Kafka] I vilken stad föddes Franz Kafka 1883? | 0) Prag / 1) Berlin / 2) Wien / 3) Budapest
+lita-0225 [Modernismen] Vad heter James Joyces novellsamling från 1914? | 0) Ulysses / 1) Dublinbor / 2) Ett porträtt av konstnären som ung / 3) Finnegans Wake
+lita-0226 [Jorden runt] Vad heter Phileas Foggs franske betjänt i Jorden runt på 80 dagar? | 0) Aouda / 1) Fix / 2) Passepartout / 3) Rigolo
+lita-0227 [Jorden runt] Hur många dagar tar Phileas Foggs resa egentligen, tack vare tidszonerna? | 0) 81 / 1) 80 / 2) 79 / 3) 78
+lita-0228 [Ernest Hemingway] Vad heter den gamle fiskaren i Hemingways Den gamle och havet? | 0) Diego / 1) Manolin / 2) Pedro / 3) Santiago
+lita-0229 [Pseudonymer] Vad hette författaren George Orwell egentligen? | 0) Charles Lutwidge Dodgson / 1) David John Moore Cornwell / 2) Eric Arthur Blair / 3) Hector Hugh Munro
+lita-0230 [Amerikansk dramatik] Vem skrev skådespelet Glasmenageriet, uppsatt första gången 1944? | 0) Tennessee Williams / 1) Eugene O'Neill / 2) Arthur Miller / 3) Thornton Wilder
+lita-0231 [Amerikansk dramatik] Vem skrev pjäsen Vem är rädd för Virginia Woolf? från 1962? | 0) Arthur Miller / 1) Tennessee Williams / 2) Sam Shepard / 3) Edward Albee
+lita-0232 [Antikens teater] Hur många av Sofokles minst 120 dramer finns bevarade i sin helhet? | 0) Tre / 1) Tolv / 2) Sju / 3) Tjugo
+lita-0233 [Den ryska själen] Vem skrev romanen Oblomov från 1859? | 0) Ivan Gontjarov / 1) Lev Tolstoj / 2) Nikolaj Gogol / 3) Ivan Turgenjev
+lita-0234 [Italienska klassiker] Vem skrev den italienska klassikern De trolovade från 1827? | 0) Giovanni Verga / 1) Alessandro Manzoni / 2) Ugo Foscolo / 3) Giacomo Leopardi
+lita-0235 [Nutida klassiker] Vem skrev romanen Blindheten från 1995? | 0) Fernando Pessoa / 1) Eça de Queirós / 2) José Saramago / 3) António Lobo Antunes
+lita-0236 [Den gudomliga komedin] Hur många sånger omfattar Dantes Den gudomliga komedin? | 0) 100 / 1) 33 / 2) 66 / 3) 150
+lita-0237 [På tyska] I vilken stad gjorde Goethe karriär vid hovet och dog 1832? | 0) Jena / 1) Frankfurt am Main / 2) Leipzig / 3) Weimar
+lita-0238 [Indiska epos] Vilken klassisk indisk diktare skrev ett drama om Shakuntala? | 0) Kalidasa / 1) Vyasa / 2) Valmiki / 3) Tulsidas
+lita-0239 [Victor Hugo] Vad heter flickan som Jean Valjean tar hand om i Samhällets olycksbarn? | 0) Cosette / 1) Éponine / 2) Azelma / 3) Fantine
+lita-0240 [Hugos Frankrike] Vem blir ärkediakonen Claude Frollo förälskad i, i Ringaren i Notre Dame? | 0) Esmeralda / 1) Carmen / 2) Cosette / 3) Fleur-de-Lys
+lita-0241 [Hjältedikter] Vilken stad belägras i Homeros Iliaden? | 0) Sparta / 1) Thebe / 2) Mykene / 3) Troja
+lita-0242 [Nordiska klassiker] Vem skrev den danska komedin Jeppe på berget från 1722? | 0) Adam Oehlenschläger / 1) Johan Herman Wessel / 2) Søren Kierkegaard / 3) Ludvig Holberg
+lita-0243 [Nordiska klassiker] Vem skrev Sju bröder, Finlands nationalroman från 1870? | 0) Väinö Linna / 1) Zacharias Topelius / 2) Juhani Aho / 3) Aleksis Kivi
+lita-0244 [Nordiska klassiker] Vilket krig skildras i Väinö Linnas roman Okänd soldat? | 0) Finska inbördeskriget / 1) Fortsättningskriget / 2) Vinterkriget / 3) Lapplandskriget
+lita-0245 [Nordiska klassiker] I vilket land låg farmen som Karen Blixen skildrar i Den afrikanska farmen? | 0) Sydafrika / 1) Uganda / 2) Kenya / 3) Tanzania
+lita-0246 [Svenska klassiker] Vem skrev romanen Barabbas från 1950? | 0) Pär Lagerkvist / 1) Harry Martinson / 2) Vilhelm Moberg / 3) Eyvind Johnson
+lita-0247 [Selma Lagerlöf] Från vilken socken i Dalarna bröt de verkliga Jerusalemsfararna upp 1896? | 0) Mora / 1) Leksand / 2) Rättvik / 3) Nås
+lita-0248 [Svenska klassiker] Vad heter glasmästardottern i Carl Jonas Love Almqvists Det går an? | 0) Hedvig Ekdal / 1) Sara Videbeck / 2) Sara Larsson / 3) Ida Holmberg
+lita-0249 [Svenska klassiker] Vem skrev romanen Den allvarsamma leken från 1912? | 0) Hjalmar Söderberg / 1) Sigfrid Siwertz / 2) Gustaf Hellström / 3) Hjalmar Bergman
+lita-0250 [August Strindberg] På vilket språk skrev August Strindberg sin självbiografiska bok Inferno 1897? | 0) Danska / 1) Franska / 2) Engelska / 3) Tyska
+lita-0251 [Vilhelm Moberg] Vad heter paret som utvandrar till Amerika i Vilhelm Mobergs Utvandrarserie? | 0) Danjel och Inga-Lena / 1) Karl Oskar och Kristina / 2) Jonas Petter och Ulrika / 3) Robert och Elin
+lita-0252 [Selma Lagerlöf] Vad heter torparen i Skrolycka i Selma Lagerlöfs Kejsarn av Portugallien? | 0) Erik / 1) Lars / 2) Ingmar / 3) Jan
+lita-0253 [Isländska sagor] Var utspelar sig Njáls saga? | 0) På Island / 1) I Norge / 2) På Färöarna / 3) På Orkneyöarna
+lita-0254 [Ridå upp!] Vem skrev tragedin Romeo och Julia? | 0) William Shakespeare / 1) Ben Jonson / 2) John Milton / 3) Christopher Marlowe
+lita-0255 [Läslistan] Vem skrev romanen Anna Karenina? | 0) Fjodor Dostojevskij / 1) Anton Tjechov / 2) Ivan Turgenjev / 3) Lev Tolstoj
+lita-0256 [Världslitteratur] Vem skrev romanen Oliver Twist? | 0) Thomas Hardy / 1) Wilkie Collins / 2) Charles Dickens / 3) William Thackeray
+lita-0257 [Dickens England] Till vilken stad tar sig Oliver Twist till fots efter att ha rymt? | 0) Manchester / 1) Bristol / 2) London / 3) Liverpool
+lita-0258 [I bokhyllan] Vem skrev äventyrsromanen De tre musketörerna? | 0) Alexandre Dumas d.ä. / 1) Jules Verne / 2) Honoré de Balzac / 3) Victor Hugo
+lita-0259 [George Orwell] Vem skrev den satiriska fabeln Djurfarmen från 1945? | 0) H.G. Wells / 1) Aldous Huxley / 2) Evelyn Waugh / 3) George Orwell
+lita-0260 [Latinamerika] Vem skrev romanen Hundra år av ensamhet från 1967? | 0) Jorge Luis Borges / 1) Mario Vargas Llosa / 2) Gabriel García Márquez / 3) Julio Cortázar
+lita-0261 [Systrarna Brontë] Vem skrev romanen Jane Eyre från 1847? | 0) Anne Brontë / 1) Emily Brontë / 2) Charlotte Brontë / 3) Jane Austen
+lita-0262 [Victor Hugo] Vem skrev den gotiska romanen Ringaren i Notre Dame från 1831? | 0) Alexandre Dumas d.ä. / 1) Victor Hugo / 2) Stendhal / 3) Gustave Flaubert
+lita-0263 [Henrik Ibsen] Vem skrev versdramat Peer Gynt från 1867? | 0) August Strindberg / 1) Bjørnstjerne Bjørnson / 2) Henrik Ibsen / 3) Knut Hamsun
+lita-0264 [Selma Lagerlöf] Vilken roman från 1891 var Selma Lagerlöfs debut? | 0) Jerusalem / 1) Gösta Berlings saga / 2) Herr Arnes penningar / 3) Kejsarn av Portugallien
+lita-0265 [August Strindberg] Vem skrev skärgårdsromanen Hemsöborna från 1887? | 0) August Strindberg / 1) Verner von Heidenstam / 2) Selma Lagerlöf / 3) Hjalmar Söderberg
+lita-0266 [1900-talets prosa] I vilken stad utspelar sig James Joyces roman Ulysses? | 0) Belfast / 1) Dublin / 2) London / 3) Paris
+lita-0267 [Franz Kafka] Vem skrev romanen Processen, utgiven postumt 1925? | 0) Franz Kafka / 1) Thomas Mann / 2) Robert Musil / 3) Hermann Hesse
+lita-0268 [Hamlet & co] Vad heter Polonius dotter, som Hamlet har känslor för? | 0) Desdemona / 1) Ofelia / 2) Cordelia / 3) Gertrud
+lita-0269 [Shakespeares värld] Vad heter Othellos hustru i Shakespeares tragedi? | 0) Emilia / 1) Bianca / 2) Desdemona / 3) Ofelia
+lita-0270 [Den store Gatsby] I vilken fiktiv by på Long Island bor Jay Gatsby? | 0) East Egg / 1) Hampton Bay / 2) Fair Haven / 3) West Egg
+lita-0271 [Amerikansk prosa] Vem skrev romanen Moby Dick från 1851? | 0) Jack London / 1) Herman Melville / 2) Nathaniel Hawthorne / 3) Edgar Allan Poe
+lita-0272 [Över Atlanten] Vem är det man först får följa som berättare i Melvilles Moby Dick? | 0) Ismael / 1) Starbuck / 2) Queequeg / 3) Stubb
+lita-0273 [Krigsromaner] Vilket krig skildras i Remarques På västfronten intet nytt? | 0) Första världskriget / 1) Andra världskriget / 2) Fransk-tyska kriget / 3) Spanska inbördeskriget
+lita-0274 [Litterära termer] Vad kallas en dramatisk genre som i regel har ett olyckligt slut? | 0) Tragedi / 1) Komedi / 2) Burlesk / 3) Fars
+lita-0275 [Genrer och former] Vad kallas en roman som består av en samling fiktiva brev? | 0) Ramroman / 1) Kollektivroman / 2) Dagboksroman / 3) Brevroman
+lita-0276 [Ordet är fritt] Vad kallas berättelsen som ramar in andra berättelser, som i Tusen och en natt? | 0) Ramberättelse / 1) Prolog / 2) Epilog / 3) Novellcykel
+lita-0277 [Skrivarskolan] Vad kallas en berättelse där verkliga personer uppträder i lätt maskerad form? | 0) Dokumentärroman / 1) Nyckelroman / 2) Pastisch / 3) Faktaroman
+lita-0278 [Litterära termer] Vilken stilart, där det vardagliga blandas med det övernaturliga, förknippas med García Márquez? | 0) Expressionism / 1) Magisk realism / 2) Naturalism / 3) Surrealism
+lita-0279 [Genrer och former] Vad kallas berättargreppet att börja en historia mitt i handlingen? | 0) Carpe diem / 1) Deus ex machina / 2) Ab ovo / 3) In medias res
+lita-0280 [Ordet är fritt] Vad kallas en episodisk roman om en kringresande skälm, som uppstod i 1500-talets Spanien? | 0) Riddarroman / 1) Herderoman / 2) Pikaresk / 3) Bildningsroman
+lita-0281 [Skrivarskolan] Vad kallas ett litterärt format mellan novell och roman? | 0) Essä / 1) Prosadikt / 2) Kåseri / 3) Kortroman
+lita-0282 [Elisabetansk teater] Under vilken drottnings regeringstid verkade dramatiker som Marlowe och Shakespeare? | 0) Elizabeth I / 1) Maria I / 2) Viktoria / 3) Anna
+lita-0283 [Moderna klassiker] Från vilket land kommer Paulo Coelho, författaren till Alkemisten? | 0) Brasilien / 1) Spanien / 2) Portugal / 3) Argentina
+lita-0284 [Ernest Hemingway] På vilken ö finns huset där Hemingway skrev Den gamle och havet? | 0) Puerto Rico / 1) Jamaica / 2) Kuba / 3) Bahamas
+lita-0285 [Albert Camus] Vem skrev romanen Främlingen från 1942? | 0) Jean-Paul Sartre / 1) André Gide / 2) André Malraux / 3) Albert Camus
+lita-0286 [Rysk litteratur] Vem skrev den historiska romanen Doktor Zjivago? | 0) Michail Bulgakov / 1) Michail Sjolochov / 2) Boris Pasternak / 3) Aleksandr Solzjenitsyn
+lita-0287 [John Steinbeck] Vem skrev kortromanen Möss och människor från 1937? | 0) John Steinbeck / 1) William Faulkner / 2) Ernest Hemingway / 3) Sinclair Lewis
+lita-0288 [Don Quijote] Från vilket landskap i Spanien kommer riddaren Don Quijote? | 0) Galicien / 1) Asturien / 2) La Mancha / 3) Andalusien
+lita-0289 [Sagornas värld] I vilket land har sagosamlingen Tusen och en natt sitt ursprung? | 0) Indien / 1) Turkiet / 2) Egypten / 3) Iran
+lita-0290 [Ernest Hemingway] Vem skrev romanen Klockan klämtar för dig från 1940? | 0) Ernest Hemingway / 1) John Steinbeck / 2) John Dos Passos / 3) F. Scott Fitzgerald
+lita-0291 [Shakespeare] Vilken av Shakespeares gestalter kallas moren från Venedig? | 0) Prospero / 1) Othello / 2) Shylock / 3) Macbeth
+lita-0292 [Klassiska romaner] Vad råkar Robinson Crusoe ut för innan han hamnar på sin ö? | 0) Ett skeppsbrott / 1) Ett myteri / 2) En piratattack / 3) Ett vulkanutbrott
+lita-0293 [Franz Kafka] Vad har Gregor Samsa förvandlats till när han vaknar i Kafkas Förvandlingen? | 0) En hund / 1) En sten / 2) En fågel / 3) En jättelik insekt
+lita-0294 [Charles Dickens] Vem skrev spökberättelsen En julsaga (A Christmas Carol)? | 0) Lewis Carroll / 1) Thomas Hardy / 2) Oscar Wilde / 3) Charles Dickens
+lita-0295 [Jorden runt] Vem skrev romanen Jorden runt på 80 dagar? | 0) Alexandre Dumas d.ä. / 1) H.G. Wells / 2) Victor Hugo / 3) Jules Verne
+lita-0296 [Den gudomliga komedin] På vilket språk skrevs Den gudomliga komedin, i stället för dåtidens latin? | 0) Provensalska / 1) Franska / 2) Italienska / 3) Grekiska
+lita-0297 [Franz Kafka] På vilket språk skrev den Pragfödde författaren Franz Kafka? | 0) Ungerska / 1) Jiddisch / 2) Tjeckiska / 3) Tyska
+lita-0298 [Jane Austen] Vem skrev romanen Emma från 1816? | 0) Charlotte Brontë / 1) Jane Austen / 2) Elizabeth Gaskell / 3) George Eliot
+lita-0299 [Litterära termer] Vad kallas en längre berättelse på vers om hjältar, som Iliaden? | 0) Ode / 1) Sonett / 2) Ballad / 3) Epos
+lita-0300 [Genrer och former] Vad kallas en kort berättelse med förmänskligade djur och en sensmoral? | 0) Myt / 1) Legend / 2) Krönika / 3) Fabel
+lita-0301 [Ordet är fritt] Vad kallas en biografi där författaren skildrar sitt eget liv? | 0) Monografi / 1) Hagiografi / 2) Självbiografi / 3) Krönika
+lita-0302 [Skrivarskolan] Vad kallas ett verk som efterliknar ett annat välkänt verk för att nå komisk effekt? | 0) Recension / 1) Parodi / 2) Plagiat / 3) Antologi
+lita-0303 [Litterära termer] Vad kallas en uttrycksform som med humor och överdrifter kritiserar missförhållanden? | 0) Hymn / 1) Elegi / 2) Idyll / 3) Satir
+lita-0304 [Genrer och former] Vad kallas en berättelse vars detaljer har en dold, symbolisk innebörd? | 0) Fars / 1) Anekdot / 2) Allegori / 3) Krönika
+lita-0305 [Ordet är fritt] Vad kallas en berättelses huvudperson, med ett ord från grekiskan? | 0) Narrator / 1) Protagonist / 2) Antagonist / 3) Epigon
+lita-0306 [Teaterklassiker] Vad kallas de större delar som en teaterpjäs oftast delas in i? | 0) Kapitel / 1) Satser / 2) Akter / 3) Strofer
+lita-0307 [Teaterklassiker] Vad kallas ett tal där en person ensam talar, till exempel en roll på scen? | 0) Dialog / 1) Prolog / 2) Monolog / 3) Replik
+lita-0308 [Skrivarskolan] Vad kallas en roman med handlingen förlagd till en förfluten tid och verklig historisk miljö? | 0) Dystopi / 1) Historisk roman / 2) Utvecklingsroman / 3) Kollektivroman
+lita-0309 [Litterära termer] Vad kallas en kort prosaberättelse? | 0) Novell / 1) Epos / 2) Essä / 3) Roman

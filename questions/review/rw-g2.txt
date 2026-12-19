@@ -1,0 +1,165 @@
+REWORD flab-0118: Vad betyder namnet Khartoum på arabiska? | options: Flodens port / Ökenstjärna / Två floder / Elefantsnabel | correct: Elefantsnabel
+   GIVES AWAY flab-0117: Vad heter Sudans huvudstad? → Khartoum
+   note: names Khartoum, the answer to Sudan's capital
+REWORD flab-0250: Vad betyder stadsnamnet Addis Abeba? | options: Höga berget / Kejsarens stad / Källans plats / Ny blomma | correct: Ny blomma
+   GIVES AWAY geo-0115: Vad heter Etiopiens huvudstad? → Addis Abeba
+   note: names Addis Abeba, the answer to Ethiopia's capital
+REWORD flab-0083: Vad betyder namnet Kuala Lumpur? | options: Den gyllene staden / Det grumliga sammanflödet / Lejonens hamn / Den nya huvudstaden | correct: Det grumliga sammanflödet
+   GIVES AWAY flab-0082: Vad heter Malaysias huvudstad? → Kuala Lumpur
+   note: names Kuala Lumpur, the answer to Malaysia's capital
+REWORD flab-0251: Vad betyder stadsnamnet Ulan Bator? | options: Röde hjälten / Den vita staden / Stäppens hjärta / Khanens läger | correct: Röde hjälten
+   GIVES AWAY vrl-0003: Vad heter Mongoliets huvudstad? → Ulan Bator
+   note: names Ulan Bator, the answer to Mongolia's capital
+REWORD flab-0257: Efter vem har staden Wellington på Nya Zeeland fått sitt namn? | options: Kapten James Cook / Drottning Victoria / Amiral Nelson / Hertigen av Wellington | correct: Hertigen av Wellington
+   GIVES AWAY geo-0110: Vad heter Nya Zeelands huvudstad? → Wellington
+   note: names Wellington, the answer to NZ's capital
+REWORD flab-0127: Vad hette Kinshasa före 1966? | options: Stanleyville / Élisabethville / Brazzaville / Léopoldville | correct: Léopoldville
+   GIVES AWAY flab-0126: Vad heter Demokratiska republiken Kongos huvudstad? → Kinshasa
+   note: names Kinshasa, the answer to DR Congo's capital
+REWORD flab-0128: Vilken huvudstad ligger mitt emot Kinshasa på andra sidan Kongofloden? | options: Bangui / Brazzaville / Luanda / Libreville | correct: Brazzaville
+   GIVES AWAY flab-0126: Vad heter Demokratiska republiken Kongos huvudstad? → Kinshasa
+   note: names Kinshasa, the answer to DR Congo's capital
+REWORD flab-0129: Efter vem fick Brazzaville sitt namn? | options: Henry Morton Stanley / Pierre Savorgnan de Brazza / David Livingstone / Leopold II | correct: Pierre Savorgnan de Brazza
+   GIVES AWAY flab-0128: Vilken huvudstad ligger mitt emot Kinshasa på andra sidan Kongofloden? → Brazzaville
+   note: names Brazzaville, the answer to flab-0128
+REWORD flab-0179: Vilket nordafrikanskt land har, liksom Förenade arabemiraten, valutan dirham? | options: Marocko / Algeriet / Tunisien / Egypten | correct: Marocko
+   GIVES AWAY flab-0175: Vilken valuta används i Förenade arabemiraten? → Dirham
+   note: says UAE uses dirham, the answer to flab-0175
+REWORD flaa-0216: Vem skrev texten till USA:s nationalsång The Star-Spangled Banner? | options: Thomas Jefferson / Benjamin Franklin / Walt Whitman / Francis Scott Key | correct: Francis Scott Key
+   GIVES AWAY flaa-0131: Vilket smeknamn på USA:s flagga gav även namn åt landets nationalsång? → The Star-Spangled Banner
+   note: names The Star-Spangled Banner, the answer to flaa-0131
+REWORD flaa-0109: Vilken stat har, liksom Schweiz, en kvadratisk nationsflagga? | options: San Marino / Liechtenstein / Monaco / Vatikanstaten | correct: Vatikanstaten
+   GIVES AWAY flaa-0254: Vilket land har en kvadratisk röd flagga med ett vitt, likarmat kors? → Schweiz
+   note: says Switzerland's flag is square, the answer to flaa-0254
+REWORD flab-0162: Vad betyder namnet på Kinas valuta renminbi ordagrant? | options: Himmelens mynt / Kejsarens silver / Folkets valuta / Den röda pengen | correct: Folkets valuta
+   GIVES AWAY flab-0161: Vad heter Folkrepubliken Kinas valuta? → Renminbi
+   note: names renminbi, the answer to China's currency
+REWORD flab-0190: Efter vilket område har Sydafrikas valuta rand fått sitt namn? | options: Kapprovinsen / Drakensberg / Witwatersrand / Kalahari | correct: Witwatersrand
+   GIVES AWAY geo-0240: Vad heter Sydafrikas valuta? → Rand
+   note: names rand, the answer to South Africa's currency
+REWORD flab-0170: Vilken valuta har en fast växelkurs på ett till ett mot den indiska rupien? | options: Taka / Rufiyah / Ngultrum / Afghani | correct: Ngultrum
+   GIVES AWAY geo-0239: Vad heter Indiens valuta? → Rupie
+   note: mentions the Indian rupee, the answer to India's currency
+REWORD flab-0252: Vilket land har en blå flagga med unionsflaggan, en stor sjuuddig stjärna och fem mindre vita stjärnor? | options: Nya Zeeland / Fiji / Tuvalu / Australien | correct: Australien
+   GIVES AWAY flab-0068: Hur många uddar har den stora ensamma stjärnan under unionsflaggan på Australiens flagga? → Sju
+   note: says the star is seven-pointed, the answer to flab-0068
+REWORD flab-0202: Vilket land har en blå flagga med unionsflaggan och fyra röda stjärnor med vita kanter? | options: Nya Zeeland / Australien / Fiji / Tuvalu | correct: Nya Zeeland
+   GIVES AWAY flab-0069: Vilken färg har stjärnorna på Nya Zeelands flagga? → Röda med vita kanter
+   note: says the stars are red with white edges, the answer to flab-0069
+REWORD flaa-0134: Vad håller örnen i Mexikos flaggvapen i näbben? | options: En orm / En majskolv / En olivkvist / En fisk | correct: En orm
+   GIVES AWAY geo-0235: Vilken fågel finns på Mexikos flagga? → Örn
+   note: says the eagle, the answer to the Mexican flag bird
+REWORD flaa-0121: I vilket nuvarande land föll Dannebrog enligt legenden från himlen under ett slag 1219? | options: Sverige / Tyskland / Polen / Estland | correct: Estland
+   GIVES AWAY geo-0097: Vad kallas Danmarks flagga? → Dannebrog
+   note: names Dannebrog, the answer to geo-0097
+REWORD flab-0189: Vad heter Botswanas valuta, vars namn betyder regn? | options: Loti / Rand / Pula / Kwacha | correct: Pula
+   GIVES AWAY flab-0055: Vad symboliserar den ljusblå färgen i Botswanas flagga? → Regn
+   note: says the name means rain, the answer to flab-0055
+REWORD fora-0082: Vad hette sportmärket Puma först, när Rudolf Dassler grundade det? | options: Dassla / Jaguar / Ruda / Rudas | correct: Ruda
+   GIVES AWAY sam-0029: Vilket sportmärke grundade Rudolf Dassler, bror till Adidas grundare Adi Dassler? → Puma
+   note: names Puma and Rudolf Dassler as founder, giving away sam-0029's answer (Puma)
+REWORD fora-0206: Vilken spansk koncern äger klädkedjan Zara? | options: Desigual / Inditex / Mango / El Corte Inglés | correct: Inditex
+   GIVES AWAY fora-0075: I vilket land startade klädkedjan Zara? → Spanien
+   note: 'Vilken spansk koncern' reveals Zara is Spanish, the answer to fora-0075
+REWORD fora-0126: Vad kallades Googles söktjänst i ett tidigt skede vid Stanford? | options: Backrub / Searchlight / Googol / Pagerank | correct: Backrub
+   GIVES AWAY sam-0060: Vid vilket universitet var Googles grundare doktorander när de startade företaget 1998? → Stanford
+   note: 'vid Stanford' gives away sam-0060's answer (Stanford)
+REWORD forb-0175: Vilka spisar sålde David Ogilvy innan han blev en av 1900-talets största reklammakare? | options: Gasspisar från Bosch / Elektroluxspisar / Agaspisar / Vedspisar från Husqvarna | correct: Agaspisar
+   GIVES AWAY forb-0174: Vilken reklamman kallas ibland reklamens fader? → David Ogilvy
+   note: names David Ogilvy, the answer to forb-0174
+REWORD mat-0038: I vilken stad grundades knäckebrödsföretaget Wasabröd år 1919? | options: Filipstad / Umeå / Skellefteå / Karlstad | correct: Skellefteå
+   GIVES AWAY fora-0024: Vilket svenskt knäckebrödsföretag ingår i den italienska pastakoncernen Barilla? → Wasabröd
+   note: names Wasabröd, the answer to fora-0024
+REWORD geob-0112: Vilken afrikansk sjö är världens näst djupaste, efter Bajkalsjön? | options: Victoriasjön / Malawisjön / Tanganyikasjön / Turkanasjön | correct: Tanganyikasjön
+   GIVES AWAY geo-0136: Vilken är världens djupaste sjö? → Bajkalsjön
+   note: 'efter Bajkalsjön' states that Bajkal is the deepest lake, the answer to geo-0136.
+REWORD geo-0054: Vilken ö nordost om Gotland är känd för sina raukar? | options: Fårö / Gotska Sandön / Visingsö / Ven | correct: Fårö
+   GIVES AWAY geo-0055: Vad kallas de pelarlika kalkstensformationerna längs Gotlands kuster? → Raukar
+   note: 'känd för sina raukar' gives away the answer 'Raukar' (Gotland limestone stacks).
+REWORD geob-0238: Vid vilken flod ligger Agra, staden med Taj Mahal? | options: Yamuna / Godavari / Indus / Ganges | correct: Yamuna
+   GIVES AWAY geo-0213: I vilken indisk stad ligger Taj Mahal? → Agra
+   note: 'Agra, staden med Taj Mahal' gives away that Taj Mahal is in Agra.
+REWORD geob-0178: Vilken delstat blev USA:s 50:e och senaste år 1959? | options: Hawaii / Alaska / Puerto Rico / Arizona | correct: Hawaii
+   GIVES AWAY geo-0207: Hur många delstater har USA? → 50
+   note: 'USA:s 50:e' gives away that the US has 50 states.
+REWORD geoa-0152: Vilket sund förbinder Egeiska havet med Marmarasjön? | options: Kertjsundet / Dardanellerna / Bosporen / Otrantosundet | correct: Dardanellerna
+   GIVES AWAY geoa-0153: Vilket innanhav ligger mellan Bosporen och Dardanellerna? → Marmarasjön
+   note: Names Marmarasjön, the answer to geoa-0153, and states the Dardanelles link Aegean and Marmara.
+REWORD var-0194: Vilka två länder gick med i EU samtidigt som Sverige 1995? | options: Finland och Österrike / Polen och Ungern / Norge och Finland / Danmark och Österrike | correct: Finland och Österrike
+   GIVES AWAY his-0068: Vilket år blev Sverige medlem i EU? → 1995
+   note: states 1995, the answer to the Sweden-joins-EU year question
+REWORD hisb-0216: Vilket avtal avslutade kriget mellan Sverige och Norge år 1814? | options: Konventionen i Moss / Freden i Kiel / Karlstadskonventionen / Eidsvollsavtalet | correct: Konventionen i Moss
+   GIVES AWAY his-0074: Mot vilket land utkämpade Sverige sitt senaste krig, 1814? → Norge
+   note: says war between Sweden and Norway 1814, giving away the answer Norge
+REWORD hisa-0120: Mellan vilka två länder utkämpades hundraårskriget 1337–1453? | options: Frankrike och Burgund / Frankrike och Spanien / England och Frankrike / England och Skottland | correct: England och Frankrike
+   GIVES AWAY his-0066: Under vilket krig ledde Jeanne d'Arc franska trupper? → Hundraåriga kriget
+   note: names the hundred years' war, the answer to the Jeanne d'Arc question
+REWORD hisa-0068: Vilken romersk fältherre besegrade Hannibal i slaget vid Zama 202 f.Kr.? | options: Marcus Claudius Marcellus / Scipio Africanus / Gaius Marius / Fabius Maximus | correct: Scipio Africanus
+   GIVES AWAY his-0037: Vilken kartagisk fältherre gick över Alperna med krigselefanter? → Hannibal
+   note: names Hannibal, the answer to the Alps/elephants question
+REWORD vrl-0052: Vilken aztekisk härskare sände gåvor till Hernán Cortés när denne kom till Mexiko? | options: Tízoc / Nezahualcóyotl / Moctezuma II / Itzcóatl | correct: Moctezuma II
+   GIVES AWAY his-0053: Vilken spansk conquistador erövrade aztekernas rike? → Hernán Cortés
+   note: names Hernan Cortes, the answer to who conquered the Aztecs
+REWORD vrl-0043: Vilken journalist fann den saknade upptäcktsresanden David Livingstone 1871? | options: Richard Burton / John Hanning Speke / Henry Morton Stanley / Cecil Rhodes | correct: Henry Morton Stanley
+   GIVES AWAY his-0088: Vilken skotsk missionär utforskade södra Afrika och beskrev Victoriafallen? → David Livingstone
+   note: names David Livingstone, the answer to the Victoria Falls question
+REWORD vet-0145: I vilken stad föddes Alfred Nobel år 1833? | options: Göteborg / San Remo / Karlskoga / Stockholm | correct: Stockholm
+   GIVES AWAY his-0018: Vilken svensk uppfann dynamiten? → Alfred Nobel
+   note: names Alfred Nobel, the answer to who invented dynamite
+REWORD hisb-0242: Från vilken engelsk hamnstad seglade Mayflower år 1620? | options: Dover / Plymouth / Bristol / Southampton | correct: Plymouth
+   GIVES AWAY his-0086: Vad hette skeppet som förde pilgrimsfäderna till Amerika 1620? → Mayflower
+   note: names Mayflower, the answer to the pilgrims' ship question
+REWORD hisb-0231: I vilket nuvarande land ligger Waterloo, där Napoleon besegrades 1815? | options: Tyskland / Nederländerna / Frankrike / Belgien | correct: Belgien
+   GIVES AWAY his-0091: Vilket år besegrades Napoleon slutgiltigt vid Waterloo? → 1815
+   note: states 1815, the answer to the Waterloo year question
+REWORD hisa-0151: Vem namngav Grönland och var far till Leif Eriksson? | options: Bjarne Herjulfsson / Erik Röde / Ingolf Arnarson / Gardar Svavarsson | correct: Erik Röde
+   GIVES AWAY his-0085: Vilken islänning anses ha nått det amerikanska fastlandet omkring år 1000? → Leif Eriksson
+   note: names Leif Eriksson, the answer to who reached America around 1000
+REWORD hisa-0185: Vilket slag år 1066 markerar enligt brittisk tradition slutet på vikingatiden? | options: Slaget vid Clontarf / Slaget vid Svolder / Slaget vid Hastings / Slaget vid Stamford Bridge | correct: Slaget vid Stamford Bridge
+   GIVES AWAY his-0062: Vilket år besegrade Vilhelm Erövraren engelsmännen vid Hastings? → 1066
+   note: states 1066, the answer to the Hastings year question
+REWORD hisb-0214: Vad hette fartyget som byggdes för Fridtjof Nansens polarfärd 1893? | options: Maud / Gjøa / Vega / Fram | correct: Fram
+   GIVES AWAY his-0140: Vem ledde den första expeditionen över Grönlands inlandsis 1888? → Fridtjof Nansen
+   note: names Fridtjof Nansen, the answer to the Greenland crossing question
+REWORD hisa-0092: Vilken av Caesars förtrogna fanns bland de sammansvurna som mördade honom? | options: Marcus Junius Brutus / Octavianus / Marcus Antonius / Lepidus | correct: Marcus Junius Brutus
+   GIVES AWAY his-0011: Vem mördades i den romerska senaten år 44 f.Kr.? → Julius Caesar
+   note: names Caesar's murder, the answer to who was killed in the senate 44 BC
+REWORD hisb-0145: Vilket år friköptes de sista slavarna på svenska Saint-Barthélemy? | options: 1813 / 1847 / 1878 / 1792 | correct: 1847
+   GIVES AWAY hisb-0144: Vilken karibisk ö var svensk koloni 1784–1878? → Saint-Barthélemy
+   note: names Saint-Barthelemy, the answer to which island was a Swedish colony
+REWORD hisa-0018: Från vilken tidsålder kommer hällristningarna i Tanum i Bohuslän? | options: Bronsåldern / Järnåldern / Vikingatiden / Stenåldern | correct: Bronsåldern
+   GIVES AWAY hisa-0206: Vad kallas figurer som under forntiden höggs in på berghällar? → Hällristningar
+   note: uses the word hallristningar, the answer to what carved rock figures are called
+REWORD hisa-0154: Vad kallas den stora runstenen i Jelling ofta, eftersom den förkunnar kungens dop? | options: Nordens bibel / Danmarks dopattest / Kungens testamente / Danmarks grundlag | correct: Danmarks dopattest
+   GIVES AWAY hisa-0216: Vad kallas en sten som försetts med inhuggna runor? → Runsten
+   note: uses the word runstenen, the answer to what an inscribed stone is called
+REWORD hisb-0032: Vilken kejserlig fältherre stod mot Gustav II Adolf i slaget vid Lützen 1632? | options: Albrecht von Wallenstein / Johann Tserclaes Tilly / Ottavio Piccolomini / Gottfried zu Pappenheim | correct: Albrecht von Wallenstein
+   GIVES AWAY hisb-0031: Vilket krig fick sin upptakt i defenestrationen i Prag 1618? → Trettioåriga kriget
+   note: names trettioariga kriget, the answer to the Prague defenestration question
+REWORD his-0025: Vilken fred avslutade trettioåriga kriget 1648? | options: Westfaliska freden / Freden i Utrecht / Freden i Prag / Freden i Roskilde | correct: Westfaliska freden
+   GIVES AWAY hisb-0031: Vilket krig fick sin upptakt i defenestrationen i Prag 1618? → Trettioåriga kriget
+   note: names trettioariga kriget, the answer to the Prague defenestration question
+REWORD vrl-0078: Vilken ny stat bildades när Brittiska Indien delades 1947? | options: Burma / Bangladesh / Pakistan / Sri Lanka | correct: Pakistan
+   GIVES AWAY his-0095: Vilket år blev Indien självständigt från Storbritannien? → 1947
+   note: states 1947, the answer to the India independence year question
+REWORD hisa-0142: Vilken sjukdom var det som härjade under digerdöden? | options: Spetälska / Kolera / Smittkoppor / Pest | correct: Pest
+   GIVES AWAY his-0012: Vilken pandemi drabbade Europa hårt i mitten av 1300-talet? → Digerdöden
+   note: names digerdoden, the answer to which pandemic hit Europe in the 1300s
+REWORD mata-0023: Vilken hotellägare samarbetade kocken Auguste Escoffier med på bland annat Savoy i London? | options: Conrad Hilton / César Ritz / Franz Sacher / Oscar Tschirky | correct: César Ritz
+   GIVES AWAY mata-0022: Vilken kock har kallats ”kockarnas kung och kungarnas kock”? → Auguste Escoffier
+   note: Names Auguste Escoffier, which is the answer to mata-0022.
+REWORD mata-0024: Vilket år kom Auguste Escoffiers kokbok Le Guide culinaire, med cirka 5 000 recept? | options: 1853 / 1903 / 1878 / 1931 | correct: 1903
+   GIVES AWAY mata-0022: Vilken kock har kallats ”kockarnas kung och kungarnas kock”? → Auguste Escoffier
+   note: Names Auguste Escoffier, which is the answer to mata-0022.
+REWORD mat-0080: Vilka två sockerarter består mjölksockret laktos av? | options: Glukos och fruktos / Glukos och maltos / Glukos och galaktos / Fruktos och galaktos | correct: Glukos och galaktos
+   GIVES AWAY matb-0128: Vilken sockerart kallas även mjölksocker? → Laktos
+   note: Says 'mjölksockret laktos', giving away the answer (Laktos) to matb-0128.
+REWORD matb-0214: Vad betyder den österrikiska pannkaksrätten kaiserschmarrn ungefär? | options: Kungens tårta / Alpbröd / Herdens gröt / Kejserlig spis | correct: Kejserlig spis
+   GIVES AWAY mata-0117: Från vilket land kommer den strimlade pannkakan kaiserschmarrn? → Österrike
+   note: Calls kaiserschmarrn 'den österrikiska pannkaksrätten', giving away the answer (Österrike) to mata-0117.
+REWORD matb-0052: I vilken schweizisk kanton ligger dalen Emmental, som gett namn åt emmentalerosten? | options: Fribourg / Zürich / Luzern / Bern | correct: Bern
+   GIVES AWAY mat-0008: Vilken ost brukar kallas den klassiska schweizerosten och har valnötsstora hål? → Emmentaler
+   note: Says 'emmentalerosten', giving away the answer (Emmentaler) to mat-0008.
+REWORD mata-0161: Vilken svensk rätt bereds på samma sätt som den norska rakfisken? | options: Gravlax / Surströmming / Lutfisk / Inlagd sill | correct: Surströmming
+   GIVES AWAY matb-0149: Vad kallas fisk som konserverats genom fermentering i Norge? → Rakfisk
+   note: Names rakfisk, which is the answer to matb-0149.

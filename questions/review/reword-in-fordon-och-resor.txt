@@ -1,0 +1,24 @@
+REWORD fdnb-0178: Vilken fullriggare vid Skeppsholmen i Stockholm har sedan 1949 fungerat som vandrarhem? | options: Viking / Jarramas / Najaden / af Chapman | correct: af Chapman
+   GIVES AWAY fdnb-0243: Vad kallas ett segelfartyg med minst tre master som bär råsegel på alla? → Fullriggare
+   note: names 'fullriggare', the answer to the sailing-ship-type question
+REWORD fdna-0127: I vilken stad öppnade 2004 en kommersiell maglevlinje med tyska Transrapid? | options: Tokyo / München / Peking / Shanghai | correct: Shanghai
+   GIVES AWAY fdna-0153: Vad kallas en cykel byggd för att flera personer ska cykla på den samtidigt? → Tandemcykel
+   note: says 'maglevlinje', giving away 'Maglevtåg'
+REWORD fdna-0202: Vilket land satte 2015 hastighetsrekord för tåg med ett maglevtåg i 603 km/h? | options: Tyskland / Kina / Frankrike / Japan | correct: Japan
+   GIVES AWAY fdna-0153: Vad kallas en cykel byggd för att flera personer ska cykla på den samtidigt? → Tandemcykel
+   note: says 'maglevtåg', giving away the answer
+REWORD fdna-0143: I vilken stad är de röda dubbeldäckarbussarna av typen Routemaster en symbol? | options: London / Dublin / Hongkong / Edinburgh | correct: London
+   GIVES AWAY fdna-0144: Vad kallas en buss med två våningar? → Dubbeldäckare
+   note: says 'dubbeldäckarbussarna', giving away 'Dubbeldäckare'
+REWORD fdna-0020: Vilken bil blev 1997 den första serietillverkade hybridbilen? | options: Toyota Prius / Chevrolet Volt / Honda Insight / Lexus RX 400h | correct: Toyota Prius
+   GIVES AWAY fdna-0172: Vad kallas en bil som drivs av både en förbränningsmotor och en elmotor? → Hybridbil
+   note: says 'hybridbilen', giving away 'Hybridbil'
+REWORD fdna-0124: Hur bred är normalspår, den vanligaste spårvidden? | options: 1 668 millimeter / 1 524 millimeter / 1 435 millimeter / 1 067 millimeter | correct: 1 435 millimeter
+   GIVES AWAY fdna-0125: Vad kallas avståndet mellan rälerna på ett järnvägsspår? → Spårvidd
+   note: says 'spårvidden', giving away 'Spårvidd'
+REWORD fdna-0187: Vilken spårvidd, unik för Sverige, har Roslagsbanan? | options: 891 mm / 600 mm / 1 067 mm / 1 000 mm | correct: 891 mm
+   GIVES AWAY fdna-0125: Vad kallas avståndet mellan rälerna på ett järnvägsspår? → Spårvidd
+   note: says 'spårvidd', giving away the answer
+REWORD fdna-0195: Vilken spårvidd har Finlands järnvägar, nästan samma som Rysslands? | options: 1 435 mm / 1 668 mm / 1 067 mm / 1 524 mm | correct: 1 524 mm
+   GIVES AWAY fdna-0125: Vad kallas avståndet mellan rälerna på ett järnvägsspår? → Spårvidd
+   note: says 'spårvidd', giving away the answer

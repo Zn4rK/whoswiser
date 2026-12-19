@@ -1,0 +1,257 @@
+fdnb-0001 [Flygets barndom] Vilka djur blev de första passagerarna i en av bröderna Montgolfiers ballonger 1783? | 0) En get, en gås och en höna / 1) Ett får, en anka och en tupp / 2) En apa, en duva och en kanin / 3) En hund, en katt och en gris
+fdnb-0002 [Över kanalen] Vilken fransk flygare blev 1909 först med att flyga över Engelska kanalen? | 0) Alberto Santos-Dumont / 1) Louis Blériot / 2) Roland Garros / 3) Henri Farman
+fdnb-0003 [Över Atlanten] Vad hette flygplanet som Charles Lindbergh flög ensam över Atlanten 1927? | 0) Enola Gay / 1) Southern Cross / 2) Spirit of St. Louis / 3) Winnie Mae
+fdnb-0004 [Landning i Paris] På vilken flygplats i Paris landade Charles Lindbergh efter sin Atlantflygning 1927? | 0) Le Bourget / 1) Orly / 2) Beauvais / 3) Charles de Gaulle
+fdnb-0005 [Försvunnen pilot] Över vilket hav försvann flygaren Amelia Earhart 1937? | 0) Atlanten / 1) Karibiska havet / 2) Stilla havet / 3) Indiska oceanen
+fdnb-0006 [Över Atlanten] I vilket land landade Alcock och Brown efter den första nonstopflygningen över Atlanten 1919? | 0) Wales / 1) Skottland / 2) Frankrike / 3) Irland
+fdnb-0007 [Ljudvallen] Vem blev 1947 den första piloten att flyga snabbare än ljudet? | 0) Howard Hughes / 1) Chuck Yeager / 2) Neil Armstrong / 3) John Glenn
+fdnb-0008 [Luftskepp] I vilken amerikansk ort fattade luftskeppet Hindenburg eld 1937? | 0) Roswell / 1) Lakehurst / 2) Cape Canaveral / 3) Kitty Hawk
+fdnb-0009 [Luftskepp] Över vilken sjö gjorde greve Zeppelins första luftskepp LZ 1 sin första färd år 1900? | 0) Chiemsee / 1) Gardasjön / 2) Bodensjön / 3) Genèvesjön
+fdnb-0010 [Luftskepp] Efter vem är luftskeppet LZ 127 Graf Zeppelin uppkallat? | 0) Hugo Eckener / 1) Otto von Bismarck / 2) Paul von Hindenburg / 3) Ferdinand von Zeppelin
+fdnb-0011 [Flygpionjärer] Vilken tysk flygpionjär byggde glidflygplan och flög enligt principen tyngre än luften på 1890-talet? | 0) Hugo Junkers / 1) Ferdinand von Zeppelin / 2) Anthony Fokker / 3) Otto Lilienthal
+fdnb-0012 [Flygpionjärer] Vilket hav blev den franske flygaren Roland Garros först med att flyga över, år 1913? | 0) Nordsjön / 1) Atlanten / 2) Engelska kanalen / 3) Medelhavet
+fdnb-0013 [Jumbojet] Vilket trafikflygplan kallas även Jumbojet och Queen of the skies? | 0) Airbus A380 / 1) Boeing 747 / 2) Boeing 777 / 3) Douglas DC-10
+fdnb-0014 [Superjumbo] Vilket flygbolag fick den allra första leveransen av Airbus A380 år 2007? | 0) Emirates / 1) Lufthansa / 2) Qantas / 3) Singapore Airlines
+fdnb-0015 [Överljudsplan] Vilka två flygbolag flög överljudsplanet Concorde i reguljär trafik? | 0) Pan Am och British Airways / 1) British Airways och KLM / 2) British Airways och Air France / 3) Air France och Lufthansa
+fdnb-0016 [Överljudsplan] Vilket sovjetiskt överljudsplan flög första gången 1968, två månader före Concorde? | 0) Jakovlev Jak-42 / 1) Iljusjin Il-62 / 2) Tupolev Tu-144 / 3) Antonov An-124
+fdnb-0017 [Flygande jätte] Vad fick det jättelika trä-sjöflygplanet Hughes H-4 Hercules för öknamn? | 0) Jumbo Jet / 1) Flying Fortress / 2) Spruce Goose / 3) Blackbird
+fdnb-0018 [Flygande jätte] Vad betyder Mrija, namnet på det ukrainska jätteflygplanet Antonov An-225? | 0) Jätte / 1) Örn / 2) Dröm / 3) Frihet
+fdnb-0019 [Snabbast i luften] Vilket amerikanskt spaningsflygplan, i tjänst 1964–1998, flög i över tre gånger ljudets hastighet? | 0) SR-71 Blackbird / 1) F-117 Nighthawk / 2) B-2 Spirit / 3) U-2
+fdnb-0020 [Jetåldern] Vilket var världens första jetdrivna passagerarflygplan? | 0) Sud Aviation Caravelle / 1) de Havilland Comet / 2) Boeing 707 / 3) Douglas DC-8
+fdnb-0021 [Propellerklassiker] Vilket propellerplan, som flög första gången 1935, tillverkades i drygt 16 000 exemplar? | 0) Junkers Ju 52 / 1) Douglas DC-3 / 2) Fokker F.VII / 3) Lockheed Constellation
+fdnb-0022 [Första flygningen] Vid vilken ort i North Carolina gjorde bröderna Wright sin första motorflygning 1903? | 0) Cape Hatteras / 1) Kitty Hawk / 2) Wilmington / 3) Raleigh
+fdnb-0023 [Helikoptern] Vem byggde helikoptern VS 300, som lyfte 1939 och räknas som den första praktiskt användbara? | 0) Wernher von Braun / 1) Juan de la Cierva / 2) Igor Sikorsky / 3) Hugo Junkers
+fdnb-0025 [Superjumbo] I vilken fransk stad gjorde Airbus A380 sin jungfruflygning 2005? | 0) Bordeaux / 1) Marseille / 2) Paris / 3) Toulouse
+fdnb-0026 [Flygplatskoder] Vilken stad har flygplatsen med IATA-koden ORD? | 0) Orlando / 1) Oakland / 2) Oslo / 3) Chicago
+fdnb-0027 [Flygplatskoder] Vilken stad har flygplatsen med IATA-koden LAX? | 0) Lagos / 1) Las Vegas / 2) Los Angeles / 3) Lahore
+fdnb-0028 [Flygplatskoder] Vilket land har valt att låta nästan alla sina flygplatskoder börja på bokstaven Y? | 0) Nya Zeeland / 1) Jemen / 2) Australien / 3) Kanada
+fdnb-0029 [Flygplatskoder] Hur många bokstäver har en flygplats IATA-kod, som ARN eller LHR? | 0) Fyra / 1) Fem / 2) Två / 3) Tre
+fdnb-0030 [Pilotkoder] Vilken bokstav brukar inleda ICAO-koderna för USA:s större flygplatser? | 0) K / 1) U / 2) N / 3) A
+fdnb-0031 [New York-flyg] Vilken New York-flygplats kallades länge inofficiellt Idlewild? | 0) Newark Liberty / 1) John F. Kennedy / 2) LaGuardia / 3) Teterboro
+fdnb-0032 [Bodde på flygplats] På vilken flygplats bodde flyktingen Mehran Karimi Nasseri i nästan 18 år, en förebild till filmen The Terminal? | 0) Frankfurt / 1) Charles de Gaulle / 2) Schiphol / 3) Heathrow
+fdnb-0033 [Flygplatsnamn] Efter vilken konstnär är Roms största flygplats Fiumicino uppkallad? | 0) Galileo Galilei / 1) Leonardo da Vinci / 2) Rafael / 3) Michelangelo
+fdnb-0034 [Flygplatsnamn] Vilken italiensk stads flygplats är uppkallad efter Marco Polo? | 0) Neapel / 1) Venedig / 2) Genua / 3) Florens
+fdnb-0035 [Flygplatsnamn] Vilken stads flygplats döptes 2001 om efter John Lennon? | 0) Birmingham / 1) London / 2) Manchester / 3) Liverpool
+fdnb-0036 [Flygplatsnamn] Vilken huvudstads flygplats är sedan 2001 uppkallad efter kompositören Frédéric Chopin? | 0) Wien / 1) Budapest / 2) Prag / 3) Warszawa
+fdnb-0037 [Flygplatsnamn] Vilken ö har en flygplats uppkallad efter fotbollsspelaren Cristiano Ronaldo? | 0) Teneriffa / 1) Madeira / 2) Sardinien / 3) Mallorca
+fdnb-0038 [Flygplatsnamn] Vilken stads internationella flygplats är uppkallad efter Jomo Kenyatta? | 0) Kampala / 1) Dar es-Salaam / 2) Mombasa / 3) Nairobi
+fdnb-0039 [Berlins flygplatser] Vilken nedlagd Berlinflygplats är sedan 2010 ett stort park- och rekreationsområde? | 0) Tegel / 1) Schönefeld / 2) Tempelhof / 3) Gatow
+fdnb-0040 [Berlins flygplatser] Efter vilken förbundskansler är Berlins flygplats BER uppkallad? | 0) Helmut Kohl / 1) Helmut Schmidt / 2) Konrad Adenauer / 3) Willy Brandt
+fdnb-0041 [Kuriösa flygplatser] Vilken flygplats hade fram till 2023 den enda landningsbanan i världen som korsades av en bilväg i samma plan? | 0) Gibraltar / 1) Malta / 2) Monaco / 3) Sint Maarten
+fdnb-0042 [Svenska flygplatser] Vilket härad har gett namn åt Stockholm-Arlanda flygplats? | 0) Attundaland / 1) Långhundra / 2) Ärlinghundra / 3) Seminghundra
+fdnb-0043 [Nordiska flygplatser] Vilken flygplats var Oslos huvudflygplats innan Gardermoen tog över 1998? | 0) Fornebu / 1) Kjevik / 2) Torp / 3) Rygge
+fdnb-0044 [Australiska vingar] Vad står Q:et i det australiska flygbolaget Qantas för? | 0) Quick / 1) Queen / 2) Queensland / 3) Quality
+fdnb-0045 [Tyska vingar] I vilken stad grundades Lufthansa 1926? | 0) Köln / 1) München / 2) Berlin / 3) Frankfurt am Main
+fdnb-0046 [Sovjetiskt flyg] Under vilket namn grundades det ryska flygbolaget Aeroflot 1923? | 0) Aerosojuz / 1) Sovavia / 2) Dobrolet / 3) Deruluft
+fdnb-0047 [Amerikanska vingar] Vilket amerikanskt flygbolag, verksamt 1927–1991, var länge USA:s största internationella flygbolag? | 0) Eastern Air Lines / 1) TWA / 2) Pan Am / 3) Braniff
+fdnb-0048 [Belgiska vingar] Vilket lands statliga flygbolag var Sabena, som gick i konkurs 2001? | 0) Nederländernas / 1) Belgiens / 2) Luxemburgs / 3) Schweiz
+fdnb-0049 [Flygbolag] I vilket emirat har flygbolaget Emirates sin hemmabas? | 0) Sharjah / 1) Abu Dhabi / 2) Ajman / 3) Dubai
+fdnb-0050 [Flygbolag] Vilken stad är hemmabas för flygbolaget Cathay Pacific? | 0) Taipei / 1) Shanghai / 2) Singapore / 3) Hongkong
+fdnb-0051 [Namnets betydelse] Vad betyder namnet på det israeliska flygbolaget El Al? | 0) Nytt land / 1) Himmelhögt / 2) Örnens vingar / 3) Fri flykt
+fdnb-0052 [Lågpris] Från vilket land kommer lågprisflygbolaget Ryanair? | 0) Nederländerna / 1) Irland / 2) Storbritannien / 3) Ungern
+fdnb-0053 [Flygbolag] Vilket land kommer Avianca från, ett av världens äldsta flygbolag? | 0) Mexiko / 1) Colombia / 2) Peru / 3) Venezuela
+fdnb-0054 [Flygallianser] Vilken flygbolagsallians startades 1997 av bland andra SAS, Lufthansa och United Airlines? | 0) SkyTeam / 1) Star Alliance / 2) Qualiflyer / 3) Oneworld
+fdnb-0055 [Flygallianser] Vilken flygbolagsallians grundades år 2000 av bland andra Air France, Delta och Korean Air? | 0) SkyTeam / 1) Oneworld / 2) Wings / 3) Star Alliance
+fdnb-0056 [Flygbolagsgrundare] Vem grundade det brittiska flygbolaget Virgin Atlantic 1984? | 0) Michael O'Leary / 1) Stelios Haji-Ioannou / 2) Freddie Laker / 3) Richard Branson
+fdnb-0057 [Titanic] I vilken stad byggdes Titanic? | 0) Southampton / 1) Glasgow / 2) Liverpool / 3) Belfast
+fdnb-0058 [Titanic] Vilket rederi ägde Titanic? | 0) Cunard Line / 1) White Star Line / 2) Holland America Line / 3) Hamburg-Amerika Linie
+fdnb-0059 [Titanic] Vilket år hittades vraket efter Titanic? | 0) 1998 / 1) 1977 / 2) 1962 / 3) 1985
+fdnb-0060 [Titanic] Hur många livbåtar fanns ombord på Titanic? | 0) 32 / 1) 20 / 2) 12 / 3) 48
+fdnb-0061 [Torpederad] Vilket brittiskt passagerarfartyg torpederades av en tysk ubåt utanför Irland 1915? | 0) Lusitania / 1) Britannic / 2) Carpathia / 3) Mauretania
+fdnb-0062 [Kungens skepp] Under vilken engelsk kung tjänade krigsskeppet Mary Rose, som sjönk 1545? | 0) Elisabet I / 1) Edvard VI / 2) Henrik VIII / 3) Henrik VII
+fdnb-0063 [Segelfartyg] Vilken last fraktade klipperskeppet Cutty Sark från Kina på 1870-talet? | 0) Te / 1) Porslin / 2) Siden / 3) Kryddor
+fdnb-0064 [Spökskepp] Vilket fartyg hittades övergivet utanför Portugals kust 1872 och blev ett klassiskt spökskepp? | 0) Octavius / 1) Baychimo / 2) Carroll A. Deering / 3) Mary Celeste
+fdnb-0065 [Ångans tid] Vilken ingenjör konstruerade oceanångaren Great Eastern, sin tids överlägset största fartyg? | 0) John Ericsson / 1) Isambard Kingdom Brunel / 2) Robert Fulton / 3) George Stephenson
+fdnb-0066 [Flytande hotell] I vilken kalifornisk stad ligger oceanångaren Queen Mary som hotell och museum? | 0) Santa Monica / 1) San Diego / 2) Long Beach / 3) San Francisco
+fdnb-0067 [Blå bandet] Vilken oceanångare erövrade Atlantens blå band i båda riktningarna på sin jungfruresa 1952? | 0) United States / 1) Normandie / 2) Queen Elizabeth / 3) Queen Mary
+fdnb-0068 [Kollision] Med vilket svenskt fartyg kolliderade den italienska oceanångaren Andrea Doria 1956? | 0) Kungsholm / 1) Drottningholm / 2) Stockholm / 3) Gripsholm
+fdnb-0069 [Östersjön] Vilket år förliste passagerarfärjan M/S Estonia i Östersjön? | 0) 1990 / 1) 1997 / 2) 2001 / 3) 1994
+fdnb-0070 [Slagskepp] Ombord på vilket amerikanskt slagskepp undertecknades Japans kapitulation 1945? | 0) USS Arizona / 1) USS Missouri / 2) USS Iowa / 3) USS Enterprise
+fdnb-0071 [Oljeutsläpp] Utanför vilken amerikansk delstat grundstötte oljetankern Exxon Valdez 1989? | 0) Alaska / 1) Texas / 2) Louisiana / 3) Kalifornien
+fdnb-0072 [Kryssning] Vid vilken italiensk ö gick kryssningsfartyget Costa Concordia på grund och välte 2012? | 0) Elba / 1) Capri / 2) Giglio / 3) Ischia
+fdnb-0073 [Miljöfartyg] Vilken organisations fartyg Rainbow Warrior sänktes i Aucklands hamn 1985? | 0) Sea Shepherd / 1) Greenpeace / 2) Läkare utan gränser / 3) WWF
+fdnb-0074 [Under ytan] Vilken amerikansk ubåt var världens första atomubåt? | 0) Nautilus / 1) Triton / 2) Thresher / 3) Skate
+fdnb-0075 [Djuphavet] Vilken farkost nådde 1960 som första bemannade farkost botten av Marianergraven? | 0) Trieste / 1) Nautilus / 2) Deepsea Challenger / 3) Alvin
+fdnb-0076 [Sjömått] Hur många meter är en sjömil enligt den internationella definitionen? | 0) 1 500 meter / 1) 1 609 meter / 2) 1 852 meter / 3) 2 000 meter
+fdnb-0077 [Till sjöss] Varför kallas högersidan på ett fartyg styrbord? | 0) Där stod kaptenen / 1) Där satt styråran / 2) Där låg ankaret / 3) Där fanns lastluckan
+fdnb-0078 [Båtord] Från vilket språk kommer ordet katamaran? | 0) Tamil / 1) Malajiska / 2) Hindi / 3) Hawaiiska
+fdnb-0079 [Venedig] Vilken färg ska en venetiansk gondol ha enligt en gammal lag? | 0) Röd / 1) Blå / 2) Svart / 3) Vit
+fdnb-0080 [Båtar] Vilka folk utvecklade ursprungligen kajaken? | 0) Polynesier / 1) Vikingar / 2) Folk i Amazonas / 3) Arktiska folk som inuiterna
+fdnb-0081 [Polarforskare] På vilken ö dog polarforskaren Ernest Shackleton 1922? | 0) Falklandsöarna / 1) Spetsbergen / 2) Sydgeorgien / 3) Tasmanien
+fdnb-0082 [Fast i isen] Vad hette Ernest Shackletons fartyg som frös fast och sjönk i Weddellhavet? | 0) Fram / 1) Discovery / 2) Terra Nova / 3) Endurance
+fdnb-0083 [Mot sydpolen] Med vilket fartyg utgick Robert Scotts sydpolsexpedition 1910? | 0) Terra Nova / 1) Belgica / 2) Fram / 3) Endurance
+fdnb-0084 [Nordvästpassagen] Vilket fartyg blev det första att segla genom Nordvästpassagen? | 0) Maud / 1) Gjøa / 2) Vega / 3) Fram
+fdnb-0085 [Över Nordpolen] Vilket luftskepp flög 1926 över Nordpolen med Amundsen, Nobile och Ellsworth? | 0) Graf Zeppelin / 1) Italia / 2) Norge / 3) Hindenburg
+fdnb-0086 [Polarforskare] Vilken svensk meteorolog omkom under luftskeppet Italias expedition 1928? | 0) Salomon August Andrée / 1) Finn Malmgren / 2) Otto Nordenskjöld / 3) Nils Strindberg
+fdnb-0087 [Ensam till sjöss] Vem blev först med att ensam segla jorden runt, åren 1895–1898? | 0) Joshua Slocum / 1) Francis Chichester / 2) Robin Knox-Johnston / 3) Bernard Moitessier
+fdnb-0088 [Ensam till sjöss] Vem blev 1969 den förste att segla ensam jorden runt utan att stanna? | 0) Francis Chichester / 1) Eric Tabarly / 2) Joshua Slocum / 3) Robin Knox-Johnston
+fdnb-0089 [Jorden runt] Vilken amerikansk journalist reste 1889–1890 jorden runt på 72 dagar och slog Phileas Foggs fiktiva rekord? | 0) Martha Gellhorn / 1) Ida Tarbell / 2) Annie Londonderry / 3) Nellie Bly
+fdnb-0090 [Papyrusbåt] Till vilken ö kom Thor Heyerdahls papyrusbåt Ra II fram 1970? | 0) Barbados / 1) Kuba / 2) Jamaica / 3) Trinidad
+fdnb-0092 [Upptäcktsresande] Vilken svensk upptäcktsresande kartlade stora delar av Tibet och löste gåtan med Lop Nor-sjön? | 0) Salomon August Andrée / 1) Sven Hedin / 2) Adolf Erik Nordenskiöld / 3) Eric von Rosen
+fdnb-0093 [Upp i luften] Vilken schweizisk fysiker steg 1931 i gasballong till rekordhöjden 15 785 meter? | 0) Auguste Piccard / 1) Steve Fossett / 2) Joseph Kittinger / 3) Jacques Piccard
+fdnb-0094 [Ballongfärd] Vilken svensk var först med att flyga över Atlanten i varmluftsballong 1987? | 0) Sven Hedin / 1) Göran Kropp / 2) Ola Skinnarmo / 3) Per Lindstrand
+fdnb-0096 [Kanalbyggare] Vilken fransk diplomat bildade 1858 bolaget som byggde Suezkanalen? | 0) Georges-Eugène Haussmann / 1) Pierre-Paul Riquet / 2) Gustave Eiffel / 3) Ferdinand de Lesseps
+fdnb-0097 [Suezkanalen] Hur många slussar har Suezkanalen? | 0) Inga / 1) Två / 2) Sex / 3) Tolv
+fdnb-0098 [Proppen i kanalen] Vilket containerfartyg fastnade och blockerade Suezkanalen i mars 2021? | 0) Emma Maersk / 1) Ever Given / 2) CMA CGM Marco Polo / 3) MSC Gülsün
+fdnb-0099 [Panamakanalen] Vilket år övergick Panamakanalen helt från USA:s kontroll till Panama? | 0) 1999 / 1) 1989 / 2) 2004 / 3) 1977
+fdnb-0100 [Panamakanalen] Vilken sjö fungerar både som farled och som vattenmagasin för Panamakanalens slussar? | 0) Maracaibosjön / 1) Managuasjön / 2) Nicaraguasjön / 3) Gatúnsjön
+fdnb-0101 [Fartygsstorlekar] Vad kallas de största fartyg som kunde passera Panamakanalen före utbyggnaden 2016? | 0) Panamax / 1) Seawaymax / 2) Malaccamax / 3) Suezmax
+fdnb-0102 [Kinas kanal] Mellan vilka städer löper Stora kanalen i Kina, världens längsta kanal? | 0) Peking och Shanghai / 1) Shanghai och Kanton / 2) Peking och Hangzhou / 3) Xi'an och Nanjing
+fdnb-0103 [Kanaler i USA] Vilken flod förbinder Eriekanalen med Eriesjön, och därmed Stora sjöarna med Atlanten? | 0) Mississippi / 1) Saint Lawrencefloden / 2) Hudsonfloden / 3) Ohiofloden
+fdnb-0104 [Franska kanaler] Vilken fransk kanal från 1681 förbinder Garonne med Medelhavet mellan Toulouse och Sète? | 0) Canal de Bourgogne / 1) Canal Saint-Martin / 2) Canal du Midi / 3) Canal de l'Ourcq
+fdnb-0105 [Båtlyft] I vilket land finns den roterande båtlyften Falkirkhjulet? | 0) Skottland / 1) Nederländerna / 2) Wales / 3) Irland
+fdnb-0106 [Göta kanal] Vem räknas som grundläggaren av Göta kanal? | 0) Carl von Linné / 1) Baltzar von Platen / 2) Christopher Polhem / 3) Nils Ericson
+fdnb-0107 [Venedig] Hur ringlar sig Canal Grande genom centrala Venedig? | 0) I en rak linje / 1) Som ett Z / 2) Som ett C / 3) Som ett bakvänt S
+fdnb-0108 [Hamnar] Vilken hamn var världens största mellan 1962 och 2004? | 0) Antwerpen / 1) New York / 2) Hamburg / 3) Rotterdam
+fdnb-0109 [Bekvämlighetsflagg] Vilka två länder är kända för att många fartyg registreras där under så kallad bekvämlighetsflagg? | 0) Liberia och Panama / 1) Danmark och Nederländerna / 2) Japan och Sydkorea / 3) Norge och Grekland
+fdnb-0111 [Kända vägar] Mellan vilka städer gick den legendariska landsvägen Route 66 ursprungligen? | 0) Chicago och Seattle / 1) Boston och San Diego / 2) Chicago och Santa Monica / 3) New York och San Francisco
+fdnb-0112 [Kända vägar] Vad heter det 106 kilometer långa avbrottet i Panamerikanska landsvägen? | 0) Gran Chaco / 1) Atacamaöknen / 2) Darién-gapet / 3) Mosquitokusten
+fdnb-0113 [Pilgrimsleder] Till vilken stad leder pilgrimsleden Jakobsleden? | 0) Santiago de Compostela / 1) Lourdes / 2) Rom / 3) Fátima
+fdnb-0114 [Pilgrimsleder] Vilken symbol används för att markera sträckningen av Jakobsleden? | 0) En duva / 1) Ett lamm / 2) En mussla / 3) En nyckel
+fdnb-0115 [Vandring i Anderna] Vilken stad förenar den berömda inkaleden med Machu Picchu? | 0) Quito / 1) Cusco / 2) La Paz / 3) Lima
+fdnb-0117 [Sidenvägen] Vem myntade namnet Sidenvägen år 1877? | 0) Marco Polo / 1) Sven Hedin / 2) Ferdinand von Richthofen / 3) Alexander von Humboldt
+fdnb-0118 [Resebyrån] Vem grundade världens första resebyrå? | 0) Thomas Cook / 1) Conrad Hilton / 2) César Ritz / 3) Karl Baedeker
+fdnb-0119 [Resebyrån] Till vilken sorts möte ordnade Thomas Cook sin första sällskapsresa med tåg 1841? | 0) En världsutställning / 1) Ett nykterhetsmöte / 2) En boxningsmatch / 3) En kyrkoriksdag
+fdnb-0120 [Reseguider] Vilken tysk förläggare blev världskänd för sina resehandböcker på 1800-talet? | 0) Arthur Frommer / 1) Eugene Fodor / 2) John Murray / 3) Karl Baedeker
+fdnb-0121 [Reseguider] Vilken sorts företag ger ut den röda Michelinguiden med sina restaurangstjärnor? | 0) En däcktillverkare / 1) Ett oljebolag / 2) En biltillverkare / 3) Ett bokförlag
+fdnb-0122 [Bildningsresan] Vad kallades den bildningsresa genom Europa som förr avslutade utbildningen för adelns ungdomar? | 0) Grand tour / 1) Sällskapsresa / 2) Pilgrimsfärd / 3) Gesällvandring
+fdnb-0123 [Gränslöst] På vilken flod undertecknades Schengenavtalet 1985, ombord på ett fartyg? | 0) Maas / 1) Rhen / 2) Saar / 3) Mosel
+fdnb-0124 [Pass] Vilken norsk polarforskare gav namn åt ett resedokument för statslösa flyktingar från 1922? | 0) Otto Sverdrup / 1) Roald Amundsen / 2) Thor Heyerdahl / 3) Fridtjof Nansen
+fdnb-0125 [Isländsk rundtur] Vad kallas turistrutten på Island som tar in Geysir, Þingvellir och Gullfoss? | 0) Västfjordsvägen / 1) Diamantcirkeln / 2) Gyllene cirkeln / 3) Ringvägen
+fdnb-0126 [Hårnålskurvor] Hur många hårnålskurvor har den norska turistvägen Trollstigen? | 0) Tjugoen / 1) Sju / 2) Elva / 3) Femton
+fdnb-0127 [Romarvägar] Efter vem är den romerska vägen Via Appia uppkallad? | 0) Marcus Agrippa / 1) Augustus / 2) Julius Caesar / 3) Appius Claudius Caecus
+fdnb-0128 [Fjällvandring] Mellan vilka orter går vandringsleden Kungsleden? | 0) Abisko och Idre / 1) Riksgränsen och Sälen / 2) Kiruna och Åre / 3) Abisko och Hemavan
+fdnb-0129 [Kända vägar] Från vilken stad i norr går den tyska turistvägen Romantiska vägen ner till Füssen? | 0) Nürnberg / 1) Würzburg / 2) Heidelberg / 3) Frankfurt am Main
+fdnb-0130 [Lyxhotell] Vad betyder namnet på Dubais lyxhotell Burj Al Arab? | 0) Solens port / 1) Arabernas torn / 2) Ökenseglet / 3) Havets pärla
+fdnb-0132 [Hotellbaren] På vilket hotell uppfanns drinken Singapore sling? | 0) Marina Bay Sands / 1) The Savoy / 2) Ritz / 3) Raffles Hotel
+fdnb-0133 [Hotell i Wien] Mittemot vilken byggnad ligger Hotel Sacher i Wien? | 0) Hofburg / 1) Statsoperan / 2) Stefansdomen / 3) Musikverein
+fdnb-0024 [Uppvisningsflyg] Vilket lands flygvapen har uppvisningsteamet Red Arrows? | 0) Kanadas / 1) Storbritanniens / 2) Australiens / 3) USA:s
+fdnb-0134 [Kvinnor i luften] Vem blev 1930 den första kvinnan att flyga ensam från England till Australien? | 0) Beryl Markham / 1) Amy Johnson / 2) Amelia Earhart / 3) Jean Batten
+fdnb-0135 [Hedersnamn] Vilken australisk flygare har gett namn åt Sydneys största flygplats? | 0) Charles Kingsford Smith / 1) Bert Hinkler / 2) Nancy Bird Walton / 3) Ross Smith
+fdnb-0136 [Flygpionjärer] Från vilket land kom flygpionjären Alberto Santos-Dumont? | 0) Argentina / 1) Frankrike / 2) Portugal / 3) Brasilien
+fdnb-0137 [Jetåldern] Vilket var det första jetdrivna stridsflygplanet som sattes in i strid? | 0) Focke-Wulf Fw 190 / 1) Junkers Ju 87 / 2) Messerschmitt Me 262 / 3) Heinkel He 162
+fdnb-0138 [Jaktflygplan] Vem konstruerade det brittiska jaktflygplanet Spitfire? | 0) Geoffrey de Havilland / 1) Frank Whittle / 2) Reginald Mitchell / 3) Sydney Camm
+fdnb-0139 [Röde baronen] Hur många vingpar hade Fokker Dr.I, planet som Röde baronen flög? | 0) Tre / 1) Två / 2) Fyra / 3) Ett
+fdnb-0140 [Kompositflyg] Vilket Boeingplan var först i världen med att till hälften byggas av kompositmaterial? | 0) Boeing 787 Dreamliner / 1) Boeing 747-8 / 2) Boeing 767 / 3) Boeing 777
+fdnb-0141 [Svenska flygplan] Vilket svenskt jetflygplan kallades Flygande tunnan? | 0) Saab 29 / 1) Saab 35 Draken / 2) Saab 32 Lansen / 3) Saab 37 Viggen
+fdnb-0142 [Svenska flygplan] Vilket svenskt jaktflygplan hade en dubbel deltavinge? | 0) Saab 32 Lansen / 1) Saab 35 Draken / 2) Saab 105 / 3) Saab 29 Tunnan
+fdnb-0143 [Svenska flygplan] Vad står bokstäverna JAS för i JAS 39 Gripen? | 0) Jet, attack och skydd / 1) Jaktflygplan av Saab / 2) Jakt, attack och spaning / 3) Jakt, artilleri och sjö
+fdnb-0144 [Svävaren] Vem utvecklade på 1950-talet den första svävaren som fick praktisk användning? | 0) Isambard Kingdom Brunel / 1) Christopher Cockerell / 2) Frank Whittle / 3) Barnes Wallis
+fdnb-0145 [Ballongfärd] Vilken gas fyllde fysikern Jacques Charles sin ballong med 1783? | 0) Varmluft / 1) Helium / 2) Metan / 3) Vätgas
+fdnb-0146 [Svenska flygplatser] Varför fick Göteborgs flygplats namnet Landvetter, trots att den ligger i Härryda? | 0) Härryda var redan namnet på ett flygfält / 1) Landvetter var kommunens gamla namn / 2) Namnet vann en tävling i en tidning / 3) Det var lättare att uttala för utlänningar
+fdnb-0147 [Asiens flygplatser] Vad hette Hongkongs gamla flygplats mitt i staden, som ersattes 1998? | 0) Kowloon Bay / 1) Kai Tak / 2) Sha Tin / 3) Chek Lap Kok
+fdnb-0148 [Redaren i luften] Vilken grekisk skeppsredare tog 1956 över flygbolaget som blev Olympic Airways? | 0) Stelios Haji-Ioannou / 1) Stavros Niarchos / 2) Aristoteles Onassis / 3) Konstantinos Karamanlis
+fdnb-0149 [Flygbolagsveteraner] Vilket år grundades det nederländska flygbolaget KLM? | 0) 1946 / 1) 1919 / 2) 1909 / 3) 1929
+fdnb-0150 [Strandlandning] Över vilken strand flyger planen mycket lågt vid landning på Sint Maartens flygplats? | 0) Waikiki / 1) Maho Beach / 2) Bondi Beach / 3) Copacabana
+fdnb-0151 [Asiens flygplatser] I vilken prefektur ligger Tokyos flygplats Narita? | 0) Chiba / 1) Saitama / 2) Ibaraki / 3) Kanagawa
+fdnb-0152 [Flygplatskoder] Varför har Newarks flygplats koden EWR i stället för en kod som börjar på N? | 0) USA:s försvar hade reserverat N-koderna / 1) N är reserverat för Nordpolen / 2) N används aldrig i IATA-koder / 3) NEW var redan taget av New York
+fdnb-0153 [Förkortningar] Vad står förkortningen RMS för i fartygsnamnet RMS Titanic? | 0) Royal Marine Ship / 1) Royal Mail Steamer / 2) Registered Merchant Ship / 3) Royal Majesty's Ship
+fdnb-0154 [Flytande hotell] I vilken stad är oceanångaren Queen Elizabeth 2 ett flytande hotell sedan 2018? | 0) Singapore / 1) Southampton / 2) Dubai / 3) Long Beach
+fdnb-0155 [Isbrytare] Vilken svensk isbrytare nådde 1991 Nordpolen som ett av de första icke atomdrivna fartygen? | 0) Ymer / 1) Oden / 2) Atle / 3) Frej
+fdnb-0156 [Lastmärket] Vem har gett namn åt plimsollmärket som visar hur djupt ett fartyg får lastas? | 0) En amiral i Royal Navy / 1) En skeppsbyggare i Belfast / 2) En brittisk parlamentsledamot / 3) En försäkringsman på Lloyd's
+fdnb-0157 [Segelfartyg] Från vilket land kommer det flatbottnade segelfartyget djonk? | 0) Japan / 1) Indonesien / 2) Kina / 3) Indien
+fdnb-0158 [Antika skepp] Hur många rader åror hade ett trirem på varje sida? | 0) Tre / 1) Fem / 2) Två / 3) Fyra
+fdnb-0159 [Ångans tid] Vem byggde ångbåten som senare kallades Clermont och gick ut på Hudsonfloden 1807? | 0) Isambard Kingdom Brunel / 1) Robert Fulton / 2) John Fitch / 3) James Watt
+fdnb-0160 [Ångans tid] Vilket fartyg korsade Atlanten till Liverpool 1819, delvis med ångkraft och delvis under segel? | 0) Clermont / 1) Sirius / 2) Great Western / 3) Savannah
+fdnb-0161 [Vikingaskepp] Nära vilken norsk stad hittades Gokstadsskeppet 1880? | 0) Stavanger / 1) Bergen / 2) Sandefjord / 3) Trondheim
+fdnb-0162 [Nya Sverige] Vilket skepp förde 1638, tillsammans med Fågel Grip, svenska kolonister till Nya Sverige? | 0) Vasa / 1) Kronan / 2) Kalmar Nyckel / 3) Götheborg
+fdnb-0163 [Ostindiefarare] Till vilket land seglade repliken av ostindiefararen Götheborg 2005–2007? | 0) Indien / 1) Kina / 2) Indonesien / 3) Japan
+fdnb-0164 [Under ytan] Vad hette Jacques-Yves Cousteaus berömda forskningsfartyg? | 0) Nautilus / 1) Belem / 2) Alvin / 3) Calypso
+fdnb-0165 [Bergsbestigning] Vilket berg blev 1950 det första över 8 000 meter att bestigas? | 0) K2 / 1) Mount Everest / 2) Nanga Parbat / 3) Annapurna
+fdnb-0166 [Bergsbestigning] Vem gjorde den första bestigningen av Matterhorn 1865? | 0) Edmund Hillary / 1) George Mallory / 2) Edward Whymper / 3) Horace-Bénédict de Saussure
+fdnb-0167 [Bergsbestigning] Vilket berg besteg Jacques Balmat och Michel Paccard som de första 1786? | 0) Jungfrau / 1) Mont Blanc / 2) Matterhorn / 3) Eiger
+fdnb-0168 [Bergsbestigning] Vem blev 1975 den första kvinnan att bestiga Mount Everest? | 0) Stacy Allison / 1) Wanda Rutkiewicz / 2) Junko Tabei / 3) Alison Hargreaves
+fdnb-0169 [Bergsbestigning] Från vilket land kom expeditionen som först besteg K2 år 1954? | 0) Frankrike / 1) Schweiz / 2) Italien / 3) Storbritannien
+fdnb-0170 [Livbåten] Vad hette livbåten som Shackleton seglade över mer än 1 000 km öppet hav till Sydgeorgien? | 0) Quest / 1) Stancomb Wills / 2) James Caird / 3) Nimrod
+fdnb-0171 [Nordvästpassagen] Vilka två fartyg ingick i John Franklins försvunna Arktisexpedition 1845? | 0) HMS Hecla och HMS Fury / 1) HMS Beagle och HMS Adventure / 2) HMS Erebus och HMS Terror / 3) HMS Discovery och HMS Resolution
+fdnb-0172 [Grönland] Vilken grönländsk-dansk polarfarare ledde de så kallade Thuleexpeditionerna? | 0) Fridtjof Nansen / 1) Vitus Bering / 2) Knud Rasmussen / 3) Ejnar Mikkelsen
+fdnb-0173 [Ensam på isen] Vilken norrman blev 1997 den förste att korsa Antarktis ensam och utan understöd? | 0) Erling Kagge / 1) Børge Ousland / 2) Liv Arnesen / 3) Roald Amundsen
+fdnb-0174 [Vassbåten] Vad gjorde Thor Heyerdahl och besättningen med vassbåten Tigris 1978? | 0) De seglade hem den till Norge / 1) De sänkte den i Röda havet / 2) De skänkte den till ett museum / 3) De brände den
+fdnb-0175 [Kap Horn] Efter vilken nederländsk stad är Kap Horn uppkallat? | 0) Utrecht / 1) Hoorn / 2) Haarlem / 3) Delft
+fdnb-0176 [Sjöslag] Vilket brittiskt slagskepp sänktes av Bismarck i Danmarkssundet 1941? | 0) HMS Hood / 1) HMS King George V / 2) HMS Prince of Wales / 3) HMS Rodney
+fdnb-0177 [Fyrar] I vilken spansk stad står det antika romerska fyrtornet Herkulestornet? | 0) Tarragona / 1) Cádiz / 2) Gijón / 3) A Coruña
+fdnb-0178 [Bo på båt] Vilken fullriggare vid Skeppsholmen i Stockholm har sedan 1949 fungerat som vandrarhem? | 0) Viking / 1) Jarramas / 2) Najaden / 3) af Chapman
+fdnb-0179 [Bilfritt] Vilken schweizisk turistort vid foten av Matterhorn är bilfri? | 0) Sankt Moritz / 1) Grindelwald / 2) Davos / 3) Zermatt
+fdnb-0180 [Rivieran] Efter vilka turister är strandpromenaden Promenade des Anglais i Nice uppkallad? | 0) Engelsmän / 1) Ryssar / 2) Tyskar / 3) Amerikaner
+fdnb-0181 [Kurorter] Vad hette den engelska kurorten Bath på romartiden? | 0) Aquae Sulis / 1) Eboracum / 2) Deva / 3) Londinium
+fdnb-0182 [Kurorter] Vad heter kurorten Karlsbad på tjeckiska? | 0) Teplice / 1) Karlovy Vary / 2) Mariánské Lázně / 3) České Budějovice
+fdnb-0183 [Badorter] Vilken mexikansk turistort grundades så sent som 1970? | 0) Tulum / 1) Cancún / 2) Puerto Vallarta / 3) Acapulco
+fdnb-0184 [Badorter] I vilken stad ligger den fyra kilometer långa stranden Copacabana? | 0) Rio de Janeiro / 1) Salvador / 2) São Paulo / 3) Buenos Aires
+fdnb-0185 [Badorter] I vilken stad ligger stranden och turistområdet Waikiki? | 0) Miami / 1) Los Angeles / 2) Honolulu / 3) San Diego
+fdnb-0186 [Badorter] Vilken spansk turistort var ett litet fiskeläge fram till 1960-talet och domineras nu av hotellskyskrapor? | 0) Lloret de Mar / 1) Torremolinos / 2) Marbella / 3) Benidorm
+fdnb-0187 [Presidentplan] Vilken anropssignal har det amerikanska flygvapnets plan när USA:s vicepresident är ombord? | 0) Air Force One / 1) Eagle Two / 2) Executive Two / 3) Air Force Two
+fdnb-0188 [Luftskepp] Varför fylldes luftskeppet Hindenburg med vätgas i stället för helium? | 0) Helium var ännu inte upptäckt / 1) Vätgas gav bättre bränsle / 2) Helium var förbjudet i Tyskland / 3) Ett amerikanskt embargo mot helium
+fdnb-0189 [Svensk flyghistoria] Vilken flygplats var 1936 den första i Europa som byggdes med asfalterade landningsbanor? | 0) Bromma / 1) Tempelhof / 2) Croydon / 3) Kastrup
+fdnb-0190 [Rotorflyg] Vilken spansk konstruktör utvecklade autogiron? | 0) Henri Coandă / 1) Anthony Fokker / 2) Igor Sikorsky / 3) Juan de la Cierva
+fdnb-0191 [Flygpionjärer] Vem blev den första svenska kvinnan med aviatördiplom? | 0) Gidsken Jakobsen / 1) Elsa Björkman-Goldschmidt / 2) Elsa Andersson / 3) Signe Kihlberg
+fdnb-0192 [Flygpionjärer] Vilken svensk flygpionjär blev känd som flygbaronen? | 0) Carl Florman / 1) Carl Cederström / 2) Enoch Thulin / 3) Albin Ahrenberg
+fdnb-0193 [I kabinen] Vilket yrke hade Ellen Church, världens första flygvärdinna, från början? | 0) Servitris / 1) Lärare / 2) Telefonist / 3) Sjuksköterska
+fdnb-0194 [Hedersnamn] Efter vilken amerikansk utrikesminister är Washingtons flygplats Dulles uppkallad? | 0) John Foster Dulles / 1) George Marshall / 2) Dean Acheson / 3) Henry Kissinger
+fdnb-0196 [Hedersnamn] Vilket lands enda internationella flygplats är uppkallad efter Moder Teresa? | 0) Nordmakedonien / 1) Kosovo / 2) Indien / 3) Albanien
+fdnb-0197 [Ökenflyg] I vilken stad har Förenade arabemiratens nationella flygbolag Etihad sin hubb? | 0) Dubai / 1) Muskat / 2) Abu Dhabi / 3) Doha
+fdnb-0198 [Från bana till bolag] Vad startade racerföraren Niki Lauda när han lämnade Formel 1 år 1979? | 0) En bilfabrik / 1) Ett racingstall / 2) Ett flygbolag / 3) En flygskola
+fdnb-0199 [Flodbåtar] Vad driver fram en hjulångare? | 0) Skovelhjul / 1) Propeller / 2) Vattenjet / 3) Segel
+fdnb-0200 [Segelbåtar] Längs vilken flod är träsegelbåten felucka särskilt vanlig? | 0) Tigris / 1) Nilen / 2) Ganges / 3) Donau
+fdnb-0201 [Lyxhotell] Vid vilket torg i Paris ligger Hôtel Ritz? | 0) Place des Vosges / 1) Place de la Concorde / 2) Place de la Bastille / 3) Place Vendôme
+fdnb-0202 [Venedig] Vad kallas vattenbussarna som trafikerar Canal Grande i Venedig? | 0) Traghetti / 1) Vaporetti / 2) Gondoler / 3) Burchielli
+fdnb-0203 [Höjdrekord] Vilket berg i Ecuador besteg Alexander von Humboldt 1802 till den dittills största höjd människor nått? | 0) Aconcagua / 1) Cotopaxi / 2) Popocatépetl / 3) Chimborazo
+fdnb-0204 [Antika resor] Vad kallade grekiske Pytheas ön som låg sex dagars segling norr om Britannien? | 0) Thule / 1) Avalon / 2) Atlantis / 3) Hyperborea
+fdnb-0205 [Flygplats på ö] Vilken japansk flygplats ligger på en konstgjord ö i Osakabukten och invigdes 1994? | 0) Narita / 1) Kansai / 2) Itami / 3) Haneda
+fdnb-0206 [Asiens flygplatser] Vilket lands största internationella flygplats är Incheon? | 0) Sydkoreas / 1) Taiwans / 2) Japans / 3) Kinas
+fdnb-0207 [Mystiska haven] Vilka platser brukar sägas begränsa Bermudatriangeln? | 0) Miami, Bermuda och Puerto Rico / 1) Bermuda, Bahamas och Kuba / 2) Miami, Havanna och Bermuda / 3) Bermuda, Jamaica och Haiti
+fdnb-0208 [Kanaler] Vilken är Sveriges äldsta byggda vattenväg? | 0) Trollhätte kanal / 1) Hjälmare kanal / 2) Södertälje kanal / 3) Göta kanal
+fdnb-0209 [Flotten] Från vilket land seglade Thor Heyerdahls flotte Kon-Tiki år 1947? | 0) Ecuador / 1) Peru / 2) Colombia / 3) Chile
+fdnb-0210 [Kasinogatan] I vilken ort ligger tekniskt sett stora delar av Las Vegas Strip, utanför själva Las Vegas? | 0) Henderson / 1) Paradise / 2) Boulder City / 3) Reno
+fdnb-0211 [Trädrum] Utanför vilken by i Norrbotten ligger hotellet Treehotel med rum uppe i träden? | 0) Abisko / 1) Övertorneå / 2) Jukkasjärvi / 3) Harads
+fdnb-0212 [Oceanlinern] Vilket rederi har oceanlinern Queen Mary 2 som flaggskepp? | 0) Holland America Line / 1) White Star Line / 2) Cunard Line / 3) P&O
+fdnb-0213 [Pilgrimsleder] Var slutar pilgrimsleden S:t Olavsleden, som börjar i Selånger utanför Sundsvall? | 0) I Östersund / 1) I Bergen / 2) I Oslo / 3) I Trondheim
+fdnb-0214 [Flygplanstillverkare] Från vilket land kommer flygplanstillverkaren Embraer? | 0) Brasilien / 1) Spanien / 2) Kanada / 3) Argentina
+fdnb-0215 [Jätteplanet] Efter vilket djur fick Airbus transportplan för flygplansdelar sitt populära namn Beluga? | 0) Vitvalen / 1) Blåvalen / 2) Kaskeloten / 3) Späckhuggaren
+fdnb-0216 [Plåtplanet] Vilket material var flygplanet Junkers Ju 52 tillverkat av? | 0) Trä och duk / 1) Korrugerad duraluminium / 2) Gjutjärn / 3) Kolfiberkomposit
+fdnb-0217 [Airbus] Vilket var det första flygplanet som Airbus tillverkade? | 0) Airbus A340 / 1) Airbus A310 / 2) Airbus A320 / 3) Airbus A300
+fdnb-0218 [Flygplatser] Vilken stads huvudflygplats ligger i distriktet Barajas? | 0) Sevilla / 1) Lissabon / 2) Barcelona / 3) Madrid
+fdnb-0219 [Flygplatser] Vilken stad betjänas av flygplatsen El Prat? | 0) Madrid / 1) Bilbao / 2) Valencia / 3) Barcelona
+fdnb-0220 [Flygplatser] Vilken italiensk stad betjänas av flygplatsen Malpensa? | 0) Venedig / 1) Turin / 2) Milano / 3) Bologna
+fdnb-0221 [Flygplatskoder] Vilken amerikansk stad har flygplatsen Logan med koden BOS? | 0) Buffalo / 1) Boston / 2) Birmingham / 3) Baltimore
+fdnb-0222 [Svenska flygplatser] Vilken svensk flygplats har IATA-koden ARN? | 0) Landvetter / 1) Bromma / 2) Skavsta / 3) Arlanda
+fdnb-0223 [Svenska flygplatser] Vad hette Malmö Airport före 2007? | 0) Svedala flygplats / 1) Bulltofta flygplats / 2) Lunds flygplats / 3) Sturups flygplats
+fdnb-0224 [Nordiska flygplatser] På vilken ö ligger Köpenhamns flygplats Kastrup? | 0) Själland / 1) Saltholm / 2) Fyn / 3) Amager
+fdnb-0225 [Förkortningar] Vad stod förkortningen SAS ursprungligen för? | 0) Scandinavian Airlines System / 1) Svensk Aero Service / 2) Scandinavian Air Shuttle / 3) Swedish Air Service
+fdnb-0226 [Flygbolag] Från vilket land kommer flygbolaget Iberia? | 0) Argentina / 1) Portugal / 2) Spanien / 3) Italien
+fdnb-0227 [Flygbolag] Vilket lands största flygbolag är LOT, grundat 1928? | 0) Ungerns / 1) Polens / 2) Litauens / 3) Tjeckiens
+fdnb-0228 [Flygbolag] Vilket är Portugals största flygbolag? | 0) Iberia / 1) SATA / 2) TAP / 3) Vueling
+fdnb-0229 [Australiska vingar] Vad kallas Qantas klassiska flyglinjer mellan Storbritannien och Australien? | 0) Södra korset-linjen / 1) Kängururutterna / 2) Emurutten / 3) Koalalinjerna
+fdnb-0230 [Fartygsljus] Vilken färg har lanternan på ett fartygs babordssida? | 0) Vit / 1) Röd / 2) Gul / 3) Grön
+fdnb-0231 [Till sjöss] Vad kallas den bakre delen av ett fartyg? | 0) Akter / 1) Köl / 2) För / 3) Reling
+fdnb-0232 [Ombord] Vad kallas köket på ett fartyg? | 0) Kajuta / 1) Ruff / 2) Lastrum / 3) Kabyss
+fdnb-0233 [Resans ABC] Vad kallas en resa där bland annat transport och boende säljs tillsammans till ett totalpris? | 0) Paketresa / 1) Rundresa / 2) Affärsresa / 3) Studieresa
+fdnb-0234 [Inresa] Vad betyder ordet visum ordagrant på latin? | 0) Är välkommen / 1) Har betalat / 2) Har sett / 3) Får passera
+fdnb-0235 [Inresa] Vilket internetbaserat system används för att få resa in i USA utan visum, till exempel från Sverige? | 0) ETIAS / 1) eTA / 2) ESTA / 3) Green Card
+fdnb-0236 [I luften] Vad kallas flygplan som kan starta och landa både på vatten och på land? | 0) Amfibieflygplan / 1) Glidflygplan / 2) Tiltrotorplan / 3) Pontonflygplan
+fdnb-0237 [Jumbojet] Hur många motorer har en Boeing 747? | 0) Sex / 1) Fyra / 2) Två / 3) Tre
+fdnb-0238 [Venedig] Vad kallas den som framför en venetiansk gondol? | 0) Barkarol / 1) Lots / 2) Matros / 3) Gondoljär
+fdnb-0239 [Nöjesparker] Vilken nöjespark i Europa var en stor förebild när Disneyland byggdes? | 0) Efteling i Nederländerna / 1) Tivoli i Köpenhamn / 2) Prater i Wien / 3) Liseberg i Göteborg
+fdnb-0240 [Mot sydpolen] Vilka djur förlitade sig Robert Scott på i stället för slädhundar på sin sydpolsexpedition? | 0) Jakar / 1) Hästar / 2) Mulåsnor / 3) Renar
+fdnb-0241 [Charter] Vart gick den första svenska charterresan med flyg, i april 1955? | 0) Kanarieöarna / 1) Mallorca / 2) Rhodos / 3) Costa del Sol
+fdnb-0242 [Sjörövare] Vad hette piraten Svartskäggs skepp? | 0) Black Pearl / 1) Queen Anne's Revenge / 2) Adventure Galley / 3) Whydah
+fdnb-0243 [Segelfartyg] Vad kallas ett segelfartyg med minst tre master som bär råsegel på alla? | 0) Skonare / 1) Slup / 2) Brigg / 3) Fullriggare
+fdnb-0244 [Flygplatser] Vilken stad har flygplatsen Heathrow? | 0) Dublin / 1) London / 2) Edinburgh / 3) Manchester
+fdnb-0245 [Flygplatser] I vilket land ligger flygplatsen Schiphol? | 0) Danmark / 1) Belgien / 2) Nederländerna / 3) Tyskland
+fdnb-0246 [Grannstaden] I vilken stad, granne med Helsingfors, ligger Finlands största flygplats? | 0) Vanda / 1) Kervo / 2) Esbo / 3) Grankulla
+fdnb-0247 [Nordiska flygplatser] Vilket lands största flygplats är Keflavík? | 0) Färöarnas / 1) Grönlands / 2) Islands / 3) Norges
+fdnb-0248 [Flygplatser] Vilket land har huvudflygplatsen Changi? | 0) Singapore / 1) Indonesien / 2) Malaysia / 3) Thailand
+fdnb-0249 [Till sjöss] Vad kallas den sjökunnige vägvisare som hjälper större fartyg in i hamn? | 0) Båtsman / 1) Skeppare / 2) Styrman / 3) Lots
+fdnb-0250 [Till sjöss] Vad kallas ett starkt arbetsfartyg som drar eller skjuter andra fartyg? | 0) Lotsbåt / 1) Isbrytare / 2) Pråm / 3) Bogserbåt
+fdnb-0251 [Båttyper] Vad kallas en båt med ett huvudskrov och två mindre skrov på sidorna? | 0) Katamaran / 1) Trimaran / 2) Kanot / 3) Jolle
+fdnb-0252 [Svarta lådan] Vilken färg har ett flygplans så kallade svarta låda? | 0) Gul / 1) Svart / 2) Röd / 3) Orange
+fdnb-0253 [Till sjöss] Vad kallas den vänstra sidan av ett fartyg, sett från aktern? | 0) Styrbord / 1) Lovart / 2) Babord / 3) Lä
+fdnb-0254 [Lågpris] Vilken Londonflygplats är Ryanairs viktigaste flygnav? | 0) Stansted / 1) Heathrow / 2) Gatwick / 3) Luton
+fdnb-0255 [Tyska vingar] Vilken flygplats är Lufthansas operativa bas? | 0) München / 1) Frankfurt am Main / 2) Hamburg / 3) Berlin
+fdnb-0256 [Övernattning] Vilka två ord har slagits ihop till ordet motell? | 0) Motion och hotell / 1) Motor och hotell / 2) Motorväg och logi / 3) Mobil och hotell
+fdnb-0257 [Övernattning] I vilket land öppnade världens första vandrarhem 1909? | 0) Tyskland / 1) Storbritannien / 2) Sverige / 3) Schweiz
+fdnb-0258 [Övernattning] I vilken stad öppnade Sveriges första vandrarhem 1933? | 0) Åre / 1) Visby / 2) Gränna / 3) Vadstena
+fdnb-0259 [Kabelläggaren] Vad lade oceanångaren Great Eastern ut över Atlanten på 1860-talet? | 0) Telefonkabel / 1) Oljeledning / 2) Telegrafkabel / 3) Elkabel
+fdnb-0260 [Kända vägar] Vilken amerikansk landsväg är också känd som Will Rogers Highway? | 0) Pacific Coast Highway / 1) Route 66 / 2) Interstate 95 / 3) Lincoln Highway
+fdnb-0261 [Lyxhotell] Hur många stjärnor har Burj Al Arab officiellt, trots att det marknadsförts som sjustjärnigt? | 0) Fem / 1) Åtta / 2) Sju / 3) Sex
+fdnb-0110 [I tornet] Varifrån leder flygledare vanligen trafiken vid en flygplats? | 0) Ett kontrolltorn / 1) En hangar / 2) Cockpit / 3) Terminalen
+fdnb-0195 [På bryggan] Vad kallas platsen varifrån ett fartyg manövreras? | 0) Kommandobrygga / 1) Lastrum / 2) Maskinrum / 3) Förpik

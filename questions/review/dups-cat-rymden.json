@@ -1,0 +1,142 @@
+[
+ {
+  "reword": "ryma-0060",
+  "because_of": "vet-0152",
+  "note": "names Mars's moons Phobos and Deimos, the answer to vet-0152"
+ },
+ {
+  "reword": "ryma-0135",
+  "because_of": "ryma-0134",
+  "note": "wording names the Perseids, the answer to ryma-0134"
+ },
+ {
+  "reword": "ryma-0218",
+  "because_of": "ryma-0134",
+  "note": "wording names the Perseids, the answer to ryma-0134"
+ },
+ {
+  "reword": "ryma-0121",
+  "because_of": "ryma-0120",
+  "note": "names Edmond Halley, the answer to ryma-0120"
+ },
+ {
+  "reword": "ryma-0242",
+  "because_of": "ryma-0127",
+  "note": "names Hale-Bopp, the answer to ryma-0127"
+ },
+ {
+  "reword": "ryma-0119",
+  "because_of": "ryma-0118",
+  "note": "names the Kuiper belt, the answer to ryma-0118"
+ },
+ {
+  "reword": "rymb-0109",
+  "because_of": "vet-0151",
+  "note": "names the Hubble telescope, the answer to vet-0151"
+ },
+ {
+  "reword": "rymb-0200",
+  "because_of": "vet-0120",
+  "note": "says Michael Collins stayed in orbit, the answer to vet-0120"
+ },
+ {
+  "reword": "vet-0142",
+  "because_of": "sam-0068",
+  "note": "names Sputnik 1, the answer to sam-0068"
+ },
+ {
+  "reword": "rymb-0184",
+  "because_of": "vrl-0149",
+  "note": "names Gagarin's 1961 flight, the answer to vrl-0149"
+ },
+ {
+  "reword": "rymb-0230",
+  "because_of": "vet-0087",
+  "note": "names Christer Fuglesang 2006, the answer to vet-0087"
+ },
+ {
+  "reword": "rymb-0189",
+  "because_of": "rymb-0188",
+  "note": "names John Glenn, the answer to rymb-0188"
+ },
+ {
+  "reword": "rymb-0141",
+  "because_of": "rymb-0224",
+  "note": "names Falcon 9 as SpaceX's rocket, the answer to rymb-0224"
+ },
+ {
+  "reword": "ryma-0114",
+  "because_of": "ryma-0113",
+  "note": "names Ceres discovered 1801, the answer to ryma-0113"
+ },
+ {
+  "reword": "rymb-0126",
+  "because_of": "vet-0048",
+  "note": "says Tycho's observatory is on Ven, the answer to vet-0048"
+ },
+ {
+  "reword": "ryma-0231",
+  "because_of": "vet-0162",
+  "note": "names Copernicus and heliocentric work, the answer to vet-0162"
+ },
+ {
+  "reword": "rymb-0247",
+  "because_of": "vrl-0156",
+  "note": "names Proxima Centauri as nearest star, the answer to vrl-0156"
+ },
+ {
+  "reword": "vrl-0157",
+  "because_of": "vrl-0156",
+  "note": "names Proxima Centauri, the answer to vrl-0156"
+ },
+ {
+  "reword": "rymb-0046",
+  "because_of": "vrl-0120",
+  "note": "states Sirius is the brightest star, the answer to vrl-0120"
+ },
+ {
+  "reword": "vrl-0134",
+  "because_of": "vet-0161",
+  "note": "names Polaris, the answer to vet-0161"
+ },
+ {
+  "reword": "rymb-0080",
+  "because_of": "rymb-0078",
+  "note": "names big bang, the answer to rymb-0078"
+ },
+ {
+  "reword": "ryma-0226",
+  "because_of": "vrl-0136",
+  "note": "says Ceres is a dwarf planet, the answer to vrl-0136"
+ },
+ {
+  "reword": "ryma-0063",
+  "because_of": "ryma-0062",
+  "note": "names Jupiter and its day length, the answer to ryma-0062"
+ },
+ {
+  "reword": "ryma-0016",
+  "because_of": "ryma-0015",
+  "note": "names the astronomical unit, the answer to ryma-0015"
+ },
+ {
+  "reword": "rymb-0197",
+  "because_of": "rymb-0196",
+  "note": "names Apollo 8, the answer to rymb-0196"
+ },
+ {
+  "reword": "rymb-0030",
+  "because_of": "rymb-0029",
+  "note": "names Crab Nebula and 1054, the answer to rymb-0029"
+ },
+ {
+  "reword": "ryma-0067",
+  "because_of": "ryma-0066",
+  "note": "names Shoemaker-Levy 9, the answer to ryma-0066"
+ },
+ {
+  "reword": "rymb-0039",
+  "because_of": "rymb-0040",
+  "note": "states 88 constellations, the answer to rymb-0040"
+ }
+]

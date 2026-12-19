@@ -1,0 +1,62 @@
+[
+ {
+  "reword": "tvsa-0065",
+  "because_of": "fil-0095",
+  "note": "Says 'kemiläraren' (chemistry teacher), giving away the answer Kemi."
+ },
+ {
+  "reword": "tvsa-0250",
+  "because_of": "fil-0095",
+  "note": "Says 'kemiläraren Walter White', giving away the answer Kemi."
+ },
+ {
+  "reword": "tvsa-0011",
+  "because_of": "fil-0022",
+  "note": "Names the café Central Perk, which is the answer to fil-0022."
+ },
+ {
+  "reword": "tvsa-0157",
+  "because_of": "fil-0100",
+  "note": "Mentions 'tidsherrarna', giving away that the Doctor is a Time Lord."
+ },
+ {
+  "reword": "fil-0143",
+  "because_of": "noj-0017",
+  "note": "Says 'sedan starten 1960', giving away the answer 1960."
+ },
+ {
+  "reword": "tvsb-0060",
+  "because_of": "tvsb-0061",
+  "note": "Names CNN and the 1980 start, giving away the answer CNN."
+ },
+ {
+  "reword": "tvsb-0199",
+  "because_of": "tvsb-0032",
+  "note": "Names 'Sveriges mästerkock', the answer to tvsb-0032."
+ },
+ {
+  "reword": "tvsa-0049",
+  "because_of": "tvsa-0249",
+  "note": "Says 'familjen Addams', the answer to tvsa-0249."
+ },
+ {
+  "reword": "tvsa-0201",
+  "because_of": "tvsa-0230",
+  "note": "Calls Logan Roy 'mediemogulen', giving away the media empire answer."
+ },
+ {
+  "reword": "tvsb-0176",
+  "because_of": "tvsb-0177",
+  "note": "Names Rederiet, the answer to tvsb-0177."
+ },
+ {
+  "reword": "tvsb-0084",
+  "because_of": "tvsb-0082",
+  "note": "Names Benjamin Syrsa, the answer to tvsb-0082."
+ },
+ {
+  "reword": "tvsb-0074",
+  "because_of": "tvsb-0073",
+  "note": "Names Hylands hörna, the answer to tvsb-0073."
+ }
+]

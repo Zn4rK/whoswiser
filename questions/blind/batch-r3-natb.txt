@@ -1,0 +1,257 @@
+natb-0001 [Vulkaner] Vilken är Europas högsta aktiva vulkan? | 0) Hekla / 1) Vesuvius / 2) Etna / 3) Stromboli
+natb-0002 [Eld ur jorden] Vilken italiensk vulkanö har gett namn åt en typ av utbrott med små, regelbundna explosioner? | 0) Stromboli / 1) Lipari / 2) Ischia / 3) Vulcano
+natb-0003 [Eld ur jorden] Vilken vulkan på Hawaii är jordens största vulkan till volymen? | 0) Mauna Kea / 1) Mauna Loa / 2) Kilauea / 3) Haleakalā
+natb-0004 [Supervulkaner] Vilken indonesisk vulkan hade för drygt 70 000 år sedan det kraftigaste utbrottet på jorden på 25 miljoner år? | 0) Toba / 1) Tambora / 2) Krakatau / 3) Merapi
+natb-0005 [Utbrott!] I vilket land fick vulkanen Pinatubo ett av 1900-talets största utbrott 1991? | 0) Papua Nya Guinea / 1) Indonesien / 2) Japan / 3) Filippinerna
+natb-0006 [Utbrott!] I vilket land ligger vulkanen Nevado del Ruiz, vars utbrott 1985 ödelade staden Armero? | 0) Chile / 1) Colombia / 2) Ecuador / 3) Peru
+natb-0007 [Utbrott!] Vilken stad på Martinique förstördes när vulkanen Montagne Pelée fick utbrott 1902? | 0) Le Lamentin / 1) Fort-de-France / 2) Saint-Pierre / 3) Le François
+natb-0008 [Kraterkunskap] Vad heter det vulkaniska glas som oftast är svart och glänsande? | 0) Obsidian / 1) Onyx / 2) Kvarts / 3) Basalt
+natb-0009 [Kraterkunskap] Vad kallas den stora kittelformade sänka som bildas när en vulkan kollapsar? | 0) Maar / 1) Dolin / 2) Kaldera / 3) Fumarol
+natb-0010 [Het lava] Vad kallas de glödheta, blixtsnabba laviner av gas, aska och sten som kan rusa nedför en vulkan? | 0) Jökellopp / 1) Lahar / 2) Lavaström / 3) Pyroklastiskt flöde
+natb-0011 [Vulkaner] Vilken vulkan räknas som världens högsta stratovulkan? | 0) Aconcagua / 1) Ojos del Salado / 2) Chimborazo / 3) Cotopaxi
+natb-0012 [Ord från vulkanen] Från vilket språk kommer ordet lahar, som betecknar en slamström från en vulkan? | 0) Japanska / 1) Hawaiiska / 2) Indonesiska / 3) Isländska
+natb-0013 [Vulkaner] Vilken vulkan i Antarktis är jordens sydligaste aktiva vulkan? | 0) Mount Markham / 1) Mount Erebus / 2) Mount Kirkpatrick / 3) Mount Vinson
+natb-0014 [Japanska berg] Vilket år hade vulkanen Fuji i Japan sitt senaste kända utbrott? | 0) 1783 / 1) 1707 / 2) 1888 / 3) 1923
+natb-0015 [Under vulkanen] Vilken romersk stad begravdes av Vesuvius år 79 tillsammans med Pompeji? | 0) Herculaneum / 1) Paestum / 2) Capua / 3) Ostia
+natb-0016 [Isländska vulkaner] Vilken isländsk vulkanspricka orsakade 1783 en katastrof som dödade en femtedel av Islands befolkning? | 0) Katla / 1) Laki / 2) Askja / 3) Hekla
+natb-0017 [Isländska vulkaner] På vilken isländsk ö fick vulkanen Eldfell ett stort utbrott 1973? | 0) Hemön / 1) Flatey / 2) Surtsey / 3) Grímsey
+natb-0018 [Het lava] Vad finns ibland i huvudkratern på vulkanen Nyiragongo i Kongo-Kinshasa? | 0) En saltsjö / 1) En glaciär / 2) En lavasjö / 3) En gejser
+natb-0019 [Vulkanöar] Vad betyder namnet Anak Krakatau, på ön som steg upp ur havet 1930? | 0) Krakataus öga / 1) Krakataus hjärta / 2) Krakataus eld / 3) Krakataus barn
+natb-0020 [Eld ur jorden] Vilket land har flest aktiva vulkaner? | 0) Indonesien / 1) Japan / 2) Chile / 3) Island
+natb-0021 [Vulkaner] Vilken mexikansk vulkan uppstod på 1940-talet och var sedan aktiv i åtta år? | 0) Popocatépetl / 1) Pico de Orizaba / 2) Paricutín / 3) Colima
+natb-0022 [Vulkanöar] Vilken grekisk ö fick sin ringform av ett väldigt vulkanutbrott på 1600-talet f.Kr.? | 0) Santorini / 1) Milos / 2) Kreta / 3) Rhodos
+natb-0023 [Supervulkaner] I vilken amerikansk nationalpark finns en av jordens supervulkaner? | 0) Yosemite / 1) Glacier / 2) Grand Canyon / 3) Yellowstone
+natb-0024 [Heta källor] Vilken gejser blev 1870 den första i en nationalpark att få ett officiellt namn? | 0) Old Faithful / 1) Strokkur / 2) Steamboat / 3) Grand Geyser
+natb-0025 [Ord från vulkanen] Efter vilken romersk gud har vulkanerna fått sitt namn? | 0) Saturnus / 1) Vulcanus / 2) Neptunus / 3) Mars
+natb-0026 [Kraterkunskap] Vad kallas en grund, ofta vattenfylld krater som bildats när grundvatten kommit i kontakt med magma? | 0) Dolin / 1) Maar / 2) Kaldera / 3) Atoll
+natb-0027 [Skalv!] I vilket land inträffade jättejordbävningen 1960, som mätte 9,5 i magnitud? | 0) Indonesien / 1) Peru / 2) Chile / 3) Japan
+natb-0028 [Jordbävningar] Vilket år förstördes stora delar av San Francisco av en jordbävning? | 0) 1889 / 1) 1906 / 2) 1934 / 3) 1923
+natb-0029 [Skalv!] Utanför vilken indonesisk ö inträffade jordbävningen i Indiska oceanen annandag jul 2004? | 0) Borneo / 1) Sulawesi / 2) Sumatra / 3) Java
+natb-0030 [Jorden skakar] Vilken förkastning i Kalifornien utgör gränsen mellan Stillahavsplattan och Nordamerikanska plattan? | 0) Wasatchförkastningen / 1) San Andreasförkastningen / 2) Nordanatoliska förkastningen / 3) Alpinförkastningen
+natb-0031 [Skalv!] Vilket år inträffade jordbävningen vid Tōhoku i Japan, som följdes av en förödande tsunami? | 0) 2015 / 1) 2011 / 2) 2004 / 3) 2008
+natb-0032 [Mätt och vägt] Vilken jordbävningsskala från I till XII beskriver skalvets effekter på människor och byggnader? | 0) Mercalliskalan / 1) Richterskalan / 2) Momentmagnitudskalan / 3) Beaufortskalan
+natb-0033 [Mätt och vägt] Vilken skala för jordbävningar introducerades 1979 som efterföljare till Richterskalan? | 0) Mercalliskalan / 1) Shindoskalan / 2) VEI-skalan / 3) Momentmagnitudskalan
+natb-0034 [Mätt och vägt] Vad heter instrumentet som registrerar rörelser i jordskorpan vid jordbävningar? | 0) Seismograf / 1) Teodolit / 2) Hygrograf / 3) Barograf
+natb-0035 [Mätt och vägt] Vem tog 1935 fram Richterskalan tillsammans med Charles Richter? | 0) Hiroo Kanamori / 1) Giuseppe Mercalli / 2) Beno Gutenberg / 3) Inge Lehmann
+natb-0036 [Mätt och vägt] Hur många gånger större blir skakningens amplitud för varje steg på Richterskalan? | 0) 10 gånger / 1) 5 gånger / 2) 2 gånger / 3) 100 gånger
+natb-0037 [Jorden skakar] Vad kallas en jättevåg som uppstår när stora vattenmassor förskjuts, oftast vid ett skalv under havet? | 0) Springflod / 1) Dyning / 2) Stormflod / 3) Tsunami
+natb-0038 [Darrande jord] Vilken japansk stad drabbades av en svår jordbävning den 17 januari 1995? | 0) Kobe / 1) Hiroshima / 2) Sendai / 3) Osaka
+natb-0039 [Skalv!] Nära vilken huvudstad låg epicentrum för den stora jordbävningen i Haiti 2010? | 0) Kingston / 1) Havanna / 2) Santo Domingo / 3) Port-au-Prince
+natb-0040 [Darrande jord] Vilken stad på Sicilien ödelades av en jordbävning och tsunami i december 1908? | 0) Syrakusa / 1) Messina / 2) Catania / 3) Palermo
+natb-0041 [Jordens inre] Var är jordskorpan som tjockast? | 0) Under kontinenterna / 1) Under oceanerna / 2) Under djuphavsgravarna / 3) Under mittoceaniska ryggar
+natb-0042 [Jordens inre] Vad kallas gränsen mellan jordskorpan och manteln? | 0) Conrad-diskontinuiteten / 1) Gutenberg-diskontinuiteten / 2) Lehmann-diskontinuiteten / 3) Mohorovičić-diskontinuiteten
+natb-0043 [Plattektonik] Vilken ögrupp i Atlanten utgörs av toppar på Mittatlantiska ryggen? | 0) Azorerna / 1) Kanarieöarna / 2) Kap Verde / 3) Madeira
+natb-0044 [Plattektonik] Vad kallas det när en litosfärsplatta tvingas ned under en annan och sjunker ned i manteln? | 0) Subduktion / 1) Konvektion / 2) Isostasi / 3) Obduktion
+natb-0045 [Jordens inre] Vad kallas det mjuka skiktet i jordens inre som ligger närmast under litosfären? | 0) Mesosfären / 1) Astenosfären / 2) Barysfären / 3) Stratosfären
+natb-0046 [Plattektonik] Vilken kontinentalplatta kolliderade med den eurasiska och veckade upp Himalaya? | 0) Filippinska plattan / 1) Afrikanska plattan / 2) Indiska plattan / 3) Arabiska plattan
+natb-0047 [Havens djup] Vad heter den djupaste punkten i Marianergraven? | 0) Javadjupet / 1) Challengerdjupet / 2) Puerto Ricodjupet / 3) Tongadjupet
+natb-0048 [Superkontinenter] Vad heter den södra superkontinent som bland annat omfattade Afrika, Sydamerika, Antarktis och Australien? | 0) Laurasien / 1) Gondwana / 2) Baltika / 3) Rodinia
+natb-0049 [Superkontinenter] Vad hette världshavet som omgav superkontinenten Pangea? | 0) Rheiska havet / 1) Tethys / 2) Iapetus / 3) Panthalassa
+natb-0050 [Jordens ålder] Ungefär hur gammal är jorden enligt naturvetenskapliga beräkningar? | 0) Cirka 1 miljard år / 1) Cirka 13,8 miljarder år / 2) Cirka 4,5 miljarder år / 3) Cirka 450 miljoner år
+natb-0051 [Geologisk tid] Efter vilket lands latinska namn har den geologiska perioden kambrium fått sitt namn? | 0) Irland / 1) Wales / 2) Skottland / 3) Cornwall
+natb-0052 [Geologisk tid] Efter vilken bergskedja har den geologiska perioden jura fått sitt namn? | 0) Jurabergen / 1) Alperna / 2) Pyrenéerna / 3) Karpaterna
+natb-0053 [Jordens historia] Vilken geologisk period kallas kolets tidsålder, då mycket av världens fossila bränslen bildades? | 0) Perm / 1) Karbon / 2) Kambrium / 3) Devon
+natb-0054 [Geologisk tid] Vad heter den nu pågående geologiska epoken, som inleddes för omkring 11 700 år sedan? | 0) Pliocen / 1) Holocen / 2) Miocen / 3) Pleistocen
+natb-0055 [Jordens historia] Under vilken geologisk era kom däggdjuren att dominera bland de stora djuren? | 0) Paleozoikum / 1) Proterozoikum / 2) Mesozoikum / 3) Kenozoikum
+natb-0056 [Jordens historia] Vad kallas den föreslagna geologiska epok som präglas av människans påverkan på jorden? | 0) Antropocen / 1) Eocen / 2) Oligocen / 3) Pleistocen
+natb-0057 [Geologisk tid] Vad syftar namnet på den geologiska perioden trias på? | 0) En grekisk gud / 1) En stad i Tyskland / 2) Ett utdött djur / 3) Siffran tre
+natb-0058 [Geologins pionjärer] Vilken dansk 1600-talsforskare visade att sedimentlager avsatts horisontellt, med de yngsta överst? | 0) Ole Rømer / 1) Nicolaus Steno / 2) Tycho Brahe / 3) Thomas Bartholin
+natb-0059 [Geologins pionjärer] Vilken skotsk geolog räknas allmänt som den moderna geologins fader? | 0) Charles Lyell / 1) Charles Darwin / 2) Alfred Wegener / 3) Louis Agassiz
+natb-0060 [Fossiljakt] Vem var den förste att i skrift föreslå att fossil var förstenade levande varelser? | 0) Aristoteles / 1) Leonardo da Vinci / 2) Carl von Linné / 3) Charles Darwin
+natb-0061 [Fossiljakt] Vad betyder det latinska ordet fossus, som har gett oss ordet fossil? | 0) Förstenad / 1) Uråldrig / 2) Uppgrävd / 3) Bortglömd
+natb-0062 [Stenkoll] Vilka två mineral dominerar i granit? | 0) Gips och halit / 1) Olivin och pyroxen / 2) Fältspat och kvarts / 3) Kalcit och dolomit
+natb-0063 [Stenkoll] Vilken typ av bergart är gnejs? | 0) Sedimentär / 1) Vulkanisk / 2) Metamorf / 3) Magmatisk
+natb-0064 [Mineralriket] Vilket mineral består av kiseldioxid, SiO2? | 0) Fältspat / 1) Kalcit / 2) Glimmer / 3) Kvarts
+natb-0065 [Mineralriket] Vilken mineralgrupp utgör ungefär 40 procent av jordskorpan? | 0) Kalcit / 1) Glimmer / 2) Kvarts / 3) Fältspat
+natb-0066 [Mineralriket] Vilket mineral har hårdheten 9 på Mohs skala, näst efter diamant? | 0) Topas / 1) Fluorit / 2) Kvarts / 3) Korund
+natb-0067 [Ädelstenar] Rubin är en röd variant av vilket mineral? | 0) Granat / 1) Kvarts / 2) Beryll / 3) Korund
+natb-0068 [Ädelstenar] Vilket mineral är smaragden en grön variant av? | 0) Kvarts / 1) Beryll / 2) Turmalin / 3) Korund
+natb-0069 [Ädelstenar] Vilken färg har ädelstenen smaragd? | 0) Röd / 1) Grön / 2) Blå / 3) Gul
+natb-0070 [Ädelstenar] Vilken färg har korund som kallas safir? | 0) Grön / 1) Svart / 2) Blå / 3) Röd
+natb-0071 [Glittrande stenar] Vilket mineral är ametist en lila variant av? | 0) Beryll / 1) Fluorit / 2) Korund / 3) Kvarts
+natb-0072 [Falskt guld] Vilket mässingsgult mineral av järn och svavel har i folkmun kallats kattguld? | 0) Magnetit / 1) Blyglans / 2) Kalcit / 3) Pyrit
+natb-0073 [Mineralriket] Vad kallas mineralformen av natriumklorid, alltså vanligt salt? | 0) Fluorit / 1) Gips / 2) Kalcit / 3) Halit
+natb-0074 [Malm och metall] Efter en ort i vilket land har aluminiummalmen bauxit fått sitt namn? | 0) Spanien / 1) Italien / 2) Frankrike / 3) Belgien
+natb-0075 [Malm och metall] Vilket järnmineral kallas också blodsten? | 0) Pyrit / 1) Magnetit / 2) Limonit / 3) Hematit
+natb-0076 [Malm och metall] Vilken metall utvinns ur det rödorange mineralet cinnober? | 0) Kvicksilver / 1) Tenn / 2) Bly / 3) Koppar
+natb-0077 [Färg ur sten] Vilket blått färgpigment tillverkades ursprungligen av lapis lazuli? | 0) Preussiskt blått / 1) Ultramarin / 2) Koboltblått / 3) Indigo
+natb-0078 [Ädelstenar] Kring vilket hav finns de förnämsta förekomsterna av bärnsten? | 0) Medelhavet / 1) Kaspiska havet / 2) Östersjön / 3) Svarta havet
+natb-0079 [Ädelstenar] Vilka två mineral går under det gemensamma namnet jade? | 0) Kvarts och fältspat / 1) Malakit och azurit / 2) Beryll och korund / 3) Nefrit och jadeit
+natb-0080 [Diamantjakt] Vilken bergart, som kan tyda på diamantfyndigheter, är uppkallad efter en gruvort i Sydafrika? | 0) Kimberlit / 1) Peridotit / 2) Dunit / 3) Eklogit
+natb-0081 [Diamantjakt] I vilket land hittades Cullinandiamanten år 1905? | 0) Botswana / 1) Brasilien / 2) Indien / 3) Sydafrika
+natb-0082 [Stenkoll] Vilken metamorf bergart bildas av sandsten? | 0) Kvartsit / 1) Marmor / 2) Gnejs / 3) Skiffer
+natb-0083 [Stenkoll] Från stenbrotten runt vilken italiensk stad kommer en av världens mest kända marmorsorter? | 0) Siena / 1) Carrara / 2) Lucca / 3) Bergamo
+natb-0084 [Stenkoll] Vad består bergarten krita av? | 0) Krossad kvarts / 1) Skal från mikroskopiska alger / 2) Hoppressad vulkanaska / 3) Torkad lera
+natb-0085 [Naturens under] Av vilken bergart består de sexkantiga pelarna vid Giant's Causeway i Nordirland? | 0) Basalt / 1) Sandsten / 2) Granit / 3) Kalksten
+natb-0086 [Stenkoll] Vad kallas processen när bergarter mekaniskt och kemiskt bryts ned till mindre partiklar på plats? | 0) Metamorfos / 1) Sedimentation / 2) Subduktion / 3) Vittring
+natb-0087 [Hårda fakta] Från vilket land kom Friedrich Mohs, som skapade hårdhetsskalan för mineral? | 0) Sverige / 1) Schweiz / 2) Tyskland / 3) Frankrike
+natb-0088 [Glittrande stenar] Vilken ädelsten består av amorf, vattenhaltig kiseldioxid och skimrar i regnbågens färger? | 0) Safir / 1) Diamant / 2) Topas / 3) Opal
+natb-0089 [Mineralriket] Vilket grönt mineral innehåller koppar? | 0) Jade / 1) Malakit / 2) Olivin / 3) Smaragd
+natb-0090 [Mineralriket] Vilket mineral kan lätt spaltas i tunna, glänsande skivor? | 0) Kalcit / 1) Kvarts / 2) Fältspat / 3) Glimmer
+natb-0091 [Blixtnedslag] Vad kallas det glasrör som bildas när en blixt slår ned i sandig mark? | 0) Geod / 1) Tektit / 2) Fulgurit / 3) Obsidian
+natb-0092 [Istider] Efter vilken flod har Weichselistiden, den senaste istiden i Nordeuropa, fått sitt namn? | 0) Wisła / 1) Oder / 2) Rhen / 3) Elbe
+natb-0093 [Istider] Vad kallas landområdet som under istiden förband Brittiska öarna med kontinenten, där Nordsjön nu ligger? | 0) Lemurien / 1) Doggerland / 2) Sundaland / 3) Beringia
+natb-0094 [Is och snö] Ungefär hur stor del av Grönlands yta täcks av inlandsis? | 0) 80 procent / 1) 95 procent / 2) 65 procent / 3) 50 procent
+natb-0095 [Is och snö] Ungefär hur stor del av världens is finns i den antarktiska inlandsisen? | 0) 90 procent / 1) 50 procent / 2) 99 procent / 3) 70 procent
+natb-0096 [Glaciärer] Vad säger man att en glaciär gör när isberg bryts loss från den i havet? | 0) Grisar / 1) Kalvar / 2) Fölar / 3) Lammar
+natb-0097 [Istider] Vad kallas perioden av kallare klimat som följde efter den medeltida värmeperioden? | 0) Lilla istiden / 1) Yngre dryas / 2) Weichselistiden / 3) Atlantisk tid
+natb-0098 [Glaciärer] Vad kallas en bergstopp som sticker upp ur en omgivande glaciär eller inlandsis? | 0) Esker / 1) Drumlin / 2) Nunatak / 3) Morän
+natb-0099 [Istidens spår] Vad kallas en avlång, valryggsformad moränbacke som formats under en glaciär? | 0) Drumlin / 1) Nunatak / 2) Kame / 3) Pingo
+natb-0100 [Istidens spår] Vilken form får en dal som har formats av en glaciär? | 0) U-form / 1) V-form / 2) S-form / 3) L-form
+natb-0101 [Is och snö] Vad kallas mark som inte tinar upp över noll grader under minst två år i rad? | 0) Rimfrost / 1) Tundra / 2) Permafrost / 3) Tjäle
+natb-0102 [Is och snö] Vad kallas en kulle av jordtäckt is som växer fram i permafrostområden? | 0) Drumlin / 1) Tombolo / 2) Nunatak / 3) Pingo
+natb-0103 [Istider] Vad heter den kalla perioden för omkring 12 800–11 700 år sedan, i slutet av den senaste istiden? | 0) Lilla istiden / 1) Yngre dryas / 2) Bølling-Allerød / 3) Holocen
+natb-0104 [Istidens spår] I vilket land finns ändmoränryggarna Salpausselkä? | 0) Norge / 1) Estland / 2) Finland / 3) Sverige
+natb-0105 [Istider] Vilken naturforskare blev känd för att visa att Alpernas glaciärer en gång varit mycket större? | 0) Charles Lyell / 1) Alexander von Humboldt / 2) Georges Cuvier / 3) Louis Agassiz
+natb-0106 [Istider] Vilken serbisk forskare har gett namn åt cyklerna i jordens bana som kopplas till istiderna? | 0) Milutin Milanković / 1) Ruđer Bošković / 2) Nikola Tesla / 3) Mihajlo Pupin
+natb-0107 [Is och snö] Vad kallas glaciäris som pressats ut över havet och flyter ovanpå havsvattnet? | 0) Kärnis / 1) Shelfis / 2) Packis / 3) Drivis
+natb-0108 [Kalla tider] Vad kallas de varmare perioderna mellan två istider? | 0) Mellanistider / 1) Stadialer / 2) Dryasperioder / 3) Glacialer
+natb-0109 [Väderstationen] Vad mäter en hygrometer? | 0) Luftfuktighet / 1) Lufttryck / 2) Nederbörd / 3) Vindhastighet
+natb-0110 [Väderstationen] Vad heter instrumentet som mäter vindens hastighet? | 0) Pluviometer / 1) Barometer / 2) Anemometer / 3) Hygrometer
+natb-0111 [Väderstationen] Vad visar en vindflöjel? | 0) Temperaturen / 1) Vindriktningen / 2) Vindhastigheten / 3) Lufttrycket
+natb-0112 [Regnmätaren] Hur många liter regn per kvadratmeter motsvarar en millimeter nederbörd? | 0) En deciliter / 1) En liter / 2) Tio liter / 3) En centiliter
+natb-0113 [Väderord] Vilken grekisk filosof myntade begreppet meteorologi? | 0) Pythagoras / 1) Platon / 2) Thales / 3) Aristoteles
+natb-0114 [Väderord] I vilken stad har Meteorologiska världsorganisationen, WMO, sitt huvudkontor? | 0) Wien / 1) Genève / 2) New York / 3) Bryssel
+natb-0115 [Högt och lågt] Åt vilket håll blåser vinden runt ett lågtryck på norra halvklotet? | 0) Moturs / 1) Rakt in mot centrum / 2) Medurs / 3) Rakt ut från centrum
+natb-0116 [Högt och lågt] Vad kallas ett högtrycksområde med ett annat ord? | 0) Anticyklon / 1) Front / 2) Tråg / 3) Cyklon
+natb-0117 [Högt och lågt] Vilket väder ger ett högtryck oftast på sommaren? | 0) Ihållande regn / 1) Storm / 2) Klart väder / 3) Åska och hagel
+natb-0118 [Blåsigt] Mellan vilka slags områden rör sig luften när det blåser? | 0) Från polerna till ekvatorn / 1) Från land till hav / 2) Från högtryck till lågtryck / 3) Från lågtryck till högtryck
+natb-0119 [Blåsigt] Vad anger namnet på en vind, till exempel nordan eller västan? | 0) Hur stark vinden är / 1) Vilken årstid den blåser / 2) Vart vinden blåser / 3) Varifrån vinden kommer
+natb-0120 [Blåsigt] Vilken siffra på Beaufortskalan motsvarar orkan? | 0) 12 / 1) 10 / 2) 20 / 3) 15
+natb-0121 [Blåsigt] Från vilket väderstreck blåser passadvinden på norra halvklotet? | 0) Sydost / 1) Nordost / 2) Sydväst / 3) Nordväst
+natb-0122 [Höga vindar] På ungefär vilken höjd blåser jetströmmarna? | 0) Omkring 1 kilometer / 1) Omkring 4 kilometer / 2) Omkring 11 kilometer / 3) Omkring 30 kilometer
+natb-0123 [Vindar med namn] Vilken het och dammig vind kommer från Nordafrikas och Arabiens öknar och kan dra in över Medelhavet? | 0) Mistral / 1) Bora / 2) Sirocco / 3) Föhn
+natb-0124 [Vindar med namn] Vilken hård, nordlig fallvind blåser längs Rhônedalen i Frankrike? | 0) Sirocco / 1) Mistral / 2) Föhn / 3) Bora
+natb-0125 [Vindar med namn] Vid vilket hav blåser den kända vinden bora? | 0) Egeiska havet / 1) Svarta havet / 2) Tyrrenska havet / 3) Adriatiska havet
+natb-0126 [Vindar med namn] Från vilka berg kommer den varma västanvinden chinook? | 0) Anderna / 1) Appalacherna / 2) Klippiga bergen / 3) Alperna
+natb-0127 [Vindar med namn] I vilken del av Afrika blåser den torra, dammiga vinden harmattan? | 0) Södra Afrika / 1) Östafrika / 2) Västafrika / 3) Centralafrika
+natb-0128 [Sandstorm] Vad kallas en intensiv sandstorm, med ett arabiskt ord som betyder stark vind? | 0) Haboob / 1) Khamsin / 2) Simum / 3) Harmattan
+natb-0129 [Fronter] Vad kallas gränsen där kall luft rör sig mot varm luft och tränger in under den? | 0) Kallfront / 1) Tråg / 2) Varmfront / 3) Ocklusion
+natb-0130 [Fronter] Vad kallas den väderfront som uppstår när en kallfront möter en varmfront? | 0) Stationär front / 1) Polarfront / 2) Torrfront / 3) Ocklusionsfront
+natb-0131 [Åskväder] Vad är det som orsakar åskmullret? | 0) Blixtens hetta sätter luften i rörelse / 1) Moln som krockar / 2) Isbitar som slår ihop / 3) Regndroppar som fryser
+natb-0132 [Åskväder] Vad kallas den sällsynta, svävande ljusföreteelse vid åskväder vars existens ännu är omstridd? | 0) Pärlblixt / 1) Sankt Elmseld / 2) Klotblixt / 3) Irrbloss
+natb-0133 [Vinterväder] Hur många armar har en klassisk snöstjärna? | 0) Åtta / 1) Fyra / 2) Sex / 3) Fem
+natb-0134 [Vinterväder] Vad kallas frusen dagg? | 0) Hagel / 1) Snöblandat regn / 2) Frost / 3) Isbark
+natb-0135 [Vinterväder] Vad kallas den svåra halkan som uppstår när underkylt regn fryser på marken? | 0) Blixthalka / 1) Snömodd / 2) Slask / 3) Tjäle
+natb-0136 [Dimmigt] Vad kallas det när sikten genom fuktig luft är mellan en och tio kilometer? | 0) Dis / 1) Imma / 2) Smog / 3) Dimma
+natb-0137 [Dimmigt] Vad är den enda principiella skillnaden mellan dimma och moln? | 0) Dimma består av rök / 1) Moln når inte marken / 2) Dimma är varmare / 3) Moln består av is
+natb-0138 [Torka och hetta] Vad kallas en period med ovanligt lite nederbörd och brist på vatten? | 0) Köldknäpp / 1) Inversion / 2) Monsun / 3) Torka
+natb-0139 [Torka och hetta] Vad kallas inom meteorologin en period med för årstiden ovanligt varmt väder? | 0) Köldknäpp / 1) Monsun / 2) Värmebölja / 3) Inversion
+natb-0140 [Väderfenomen] Vad kallas det när varm luft inte kan stiga och avgaser blir kvar nära marken? | 0) Inversion / 1) Konvektion / 2) Advektion / 3) Ocklusion
+natb-0141 [Kust och hav] Vad kallas ett högt vattenstånd vid kusten som orsakas av starka, ihållande vindar? | 0) Dyning / 1) Tsunami / 2) Springflod / 3) Stormflod
+natb-0142 [Bergsväder] Vad kallas området i lä om ett berg som får mindre nederbörd än omgivningen? | 0) Regnskugga / 1) Lovartssida / 2) Regnbälte / 3) Monsunzon
+natb-0143 [Stormvarning] Vilken skala, utvecklad 1971, används för att klassa orkaner i västra Atlanten? | 0) Saffir–Simpsons skala / 1) Fujitaskalan / 2) Mercalliskalan / 3) Beaufortskalan
+natb-0144 [Stormvarning] I vilket land ligger Tornado Alley, där tromber är som vanligast? | 0) Argentina / 1) Kanada / 2) USA / 3) Australien
+natb-0145 [Stormvarning] Hur varmt måste havsvattnet minst vara för att en tropisk cyklon ska kunna bildas? | 0) 31,5 °C / 1) 21,5 °C / 2) 16,5 °C / 3) 26,5 °C
+natb-0146 [Stormvarning] Varför bildas inga tropiska cykloner precis vid ekvatorn? | 0) Passadvindarna hindrar dem / 1) Corioliskraften är för svag där / 2) Luften är för torr där / 3) Havet är för kallt där
+natb-0147 [Stormvarning] Vilken stad dränktes till cirka 80 procent när skyddsvallarna brast under orkanen Katrina 2005? | 0) New Orleans / 1) Miami / 2) Mobile / 3) Houston
+natb-0148 [Torka och hetta] Under vilket årtionde drabbades Great Plains i USA av torkan och sandstormarna kallade Dust Bowl? | 0) 1910-talet / 1) 1970-talet / 2) 1950-talet / 3) 1930-talet
+natb-0149 [Väderrekord] I vilket land ligger Mawsynram, som räknas som den plats i världen som har störst nederbörd? | 0) Colombia / 1) Indien / 2) Bangladesh / 3) Indonesien
+natb-0150 [Väderrekord] I vilket land ligger orten Marble Bar, där det 1923–1924 var minst 38 °C i 162 dagar i sträck? | 0) Sydafrika / 1) USA / 2) Australien / 3) Indien
+natb-0151 [Svenskt väder] Vilken temperatur uppmättes på Ultuna utanför Uppsala 1933, ett svenskt värmerekord? | 0) 40 °C / 1) 34 °C / 2) 36 °C / 3) 38 °C
+natb-0152 [Molnkunskap] Vilka höga, trådlika moln består nästan helt av iskristaller? | 0) Nimbostratus / 1) Stratus / 2) Cumulus / 3) Cirrus
+natb-0153 [Molnkunskap] Vilka blomkålsliknande moln, på svenska stackmoln, bildas genom konvektion? | 0) Altostratus / 1) Cirrus / 2) Stratus / 3) Cumulus
+natb-0154 [Molnkunskap] Vilket molnslag ger långvarigt regn eller snöfall, till skillnad från bymolnens skurar? | 0) Cirrostratus / 1) Altocumulus / 2) Cumulus / 3) Nimbostratus
+natb-0155 [Molnkunskap] Vilken engelsman gav på 1800-talet molnen namnen cirrus, cumulus och stratus? | 0) Edmond Halley / 1) Luke Howard / 2) Francis Beaufort / 3) Robert FitzRoy
+natb-0156 [Uppe bland molnen] Vilka moln ligger högst upp i atmosfären, på omkring 85 kilometers höjd? | 0) Cirrusmoln / 1) Nattlysande moln / 2) Bymoln / 3) Pärlemormoln
+natb-0157 [Uppe bland molnen] Vilka linsformade moln har ibland misstagits för ufon? | 0) Stratus / 1) Lenticularis / 2) Mammatus / 3) Cirrus
+natb-0158 [Molnkunskap] Vad kallas strimmor av nederbörd under ett moln som aldrig når ned till marken? | 0) Lenticularis / 1) Virga / 2) Mammatus / 3) Arcus
+natb-0159 [Klimatkoll] Vilken klimatolog har gett namn åt ett av de mest använda systemen för att klassificera klimat? | 0) Carl-Gustaf Rossby / 1) Wladimir Köppen / 2) Vilhelm Bjerknes / 3) Alexander von Humboldt
+natb-0160 [Växthuset] Vilken fransk fysiker beskrev år 1824 atmosfärens förmåga att värma jordytan? | 0) Pierre-Simon Laplace / 1) André-Marie Ampère / 2) Sadi Carnot / 3) Joseph Fourier
+natb-0161 [Växthuset] Vilka två gaser brukar nämnas som de viktigaste växthusgaserna? | 0) Vätgas och neon / 1) Argon och helium / 2) Vattenånga och koldioxid / 3) Kväve och syre
+natb-0162 [Växthuset] Vilken växthusgas står, efter koldioxid, för det näst största bidraget till den globala uppvärmningen? | 0) Metan / 1) Ozon / 2) Freoner / 3) Lustgas
+natb-0163 [Klimatkoll] På vilket berg inledde Charles David Keeling 1958 sina mätningar av koldioxidhalten i luften? | 0) Mount Washington / 1) Kilimanjaro / 2) Mauna Loa / 3) Zugspitze
+natb-0164 [Klimatkoll] Vilket år fick FN:s klimatpanel IPCC Nobels fredspris? | 0) 2007 / 1) 2001 / 2) 1997 / 3) 2015
+natb-0165 [Klimatavtal] Vilket år slöts klimatavtalet Kyotoprotokollet? | 0) 1987 / 1) 1997 / 2) 2005 / 3) 1992
+natb-0166 [Klimatavtal] Vilket avtal från 1987 fasar ut ämnen som bryter ned ozonskiktet? | 0) Parisavtalet / 1) Montrealprotokollet / 2) Kyotoprotokollet / 3) Ramsarkonventionen
+natb-0167 [Klimatavtal] Långt under hur många graders uppvärmning ska jorden hållas enligt Parisavtalet 2015? | 0) 2 °C / 1) 3 °C / 2) 4 °C / 3) 1 °C
+natb-0168 [Klimatkoll] I vilket hav uppstår klimatfenomenet El Niño främst? | 0) Medelhavet / 1) Norra ishavet / 2) Atlanten / 3) Stilla havet
+natb-0169 [Klimatkoll] Vilket klimat har oavbrutet torra, varma somrar och nederbördsrika vintrar? | 0) Monsunklimat / 1) Tundraklimat / 2) Savannklimat / 3) Medelhavsklimat
+natb-0170 [Atmosfären] I vilket av atmosfärens lager finns ozonlagret? | 0) Troposfären / 1) Termosfären / 2) Stratosfären / 3) Mesosfären
+natb-0171 [Regnbågen] Var befinner sig solen när man ser en regnbåge? | 0) Bakom betraktaren / 1) Rakt ovanför betraktaren / 2) Framför betraktaren / 3) Under horisonten
+natb-0172 [Regnbågen] Ungefär hur många grader ut från linjen mellan huvudet och dess skugga syns regnbågen? | 0) Cirka 90 grader / 1) Cirka 22 grader / 2) Cirka 60 grader / 3) Cirka 41 grader
+natb-0173 [Himmelsljus] Vid vilken synvinkel runt solen eller månen syns den vanligaste halon? | 0) 90 grader / 1) 22 grader / 2) 41 grader / 3) 46 grader
+natb-0174 [Himmelsljus] Varför uppfattas en månregnbåge ofta som färglös? | 0) Månen står alltid för högt / 1) Regndropparna fryser på natten / 2) Månljus saknar färger / 3) Ljuset är för svagt för ögats färgseende
+natb-0175 [Synvillor] Vad kallas det när en torr väg ser blank och regnvåt ut en varm sommardag? | 0) Brockenspöke / 1) Vädersol / 2) Halo / 3) Hägring
+natb-0176 [Synvillor] I vilka delar av världen är hägringar särskilt vanliga? | 0) Storstäderna / 1) Höga bergstoppar / 2) Regnskogarna / 3) Arktis och Antarktis
+natb-0177 [Synvillor] Efter vilken sagogestalt har hägringen fata morgana fått sitt namn? | 0) Fen Morgana / 1) Nymfen Echo / 2) Sirenen Lorelei / 3) Häxan Circe
+natb-0178 [Himmelsljus] Vilket ljusfenomen, uppkallat efter sjömännens skyddshelgon, kan lysa i masttoppar vid åskväder? | 0) Klotblixt / 1) Irrbloss / 2) Mareld / 3) Sankt Elmseld
+natb-0179 [Norrsken] Vem myntade enligt traditionen begreppet aurora borealis år 1619? | 0) Galileo Galilei / 1) Tycho Brahe / 2) Johannes Kepler / 3) Anders Celsius
+natb-0180 [Norrsken] Vilket grundämne ger norrskenet dess vanligaste, gulgröna färg? | 0) Kväve / 1) Väte / 2) Syre / 3) Helium
+natb-0181 [Bergens spöken] Efter vilket tyskt berg har fenomenet där ens skugga syns förstorad på dimma fått sitt namn? | 0) Zugspitze / 1) Watzmann / 2) Feldberg / 3) Brocken
+natb-0182 [Ebb och flod] Ungefär hur många gånger per dygn har en kustort högvatten? | 0) Fyra / 1) Två / 2) Tre / 3) En
+natb-0183 [Ebb och flod] Vad kallas perioden då havsvattnet drar sig tillbaka från kusten och nivån sjunker? | 0) Svall / 1) Ebb / 2) Dyning / 3) Flod
+natb-0184 [Ebb och flod] Vad kallas det extra höga tidvattnet vid nymåne och fullmåne? | 0) Springflod / 1) Nipflod / 2) Dyning / 3) Stormflod
+natb-0185 [Ebb och flod] I vilket land ligger Fundybukten, känd för sitt mycket höga tidvatten? | 0) USA / 1) Kanada / 2) Frankrike / 3) Storbritannien
+natb-0186 [Naturens under] I vilket land ligger Pamukkale med sina vita terrasser av kalksten? | 0) Turkiet / 1) Grekland / 2) Iran / 3) Tunisien
+natb-0187 [Naturens under] I vilket land finns det cirkelrunda havshålet Great Blue Hole? | 0) Mexiko / 1) Honduras / 2) Bahamas / 3) Belize
+natb-0188 [Naturens under] Var förekommer kvicksand vanligtvis? | 0) Vid havsstränder och flodmynningar / 1) I öknens sanddyner / 2) I torra grottor / 3) På höga bergstoppar
+natb-0189 [Grottor] I vilken amerikansk delstat finns Mammoth Cave, världens längsta kända grottsystem? | 0) Tennessee / 1) Kentucky / 2) Arizona / 3) New Mexico
+natb-0190 [Grottor] I vilken typ av berg bildas karstgrottor? | 0) Granit / 1) Kalksten / 2) Gnejs / 3) Basalt
+natb-0191 [Ord från naturen] I vilket land ligger bergsplatån som har gett namn åt karstlandskap? | 0) Österrike / 1) Slovenien / 2) Kroatien / 3) Ungern
+natb-0192 [Ord från naturen] Efter vilken flod i västra Turkiet har meandern, en slingrande flodbåge, fått sitt namn? | 0) Halys / 1) Eufrat / 2) Maiandros / 3) Tigris
+natb-0193 [Ord från vulkanen] Vad betyder grekiskans krater, som har gett namn åt vulkankratrar? | 0) Mun / 1) Hål / 2) Eld / 3) Skål
+natb-0194 [Svensk geologi] Vilken typ av berg är Kinnekulle i Västergötland? | 0) Platåberg / 1) Horst / 2) Vulkan / 3) Drumlin
+natb-0195 [Svenska gruvor] Vilken ädelmetall bröts i gruvan i Sala från 1400-talet till 1908? | 0) Guld / 1) Silver / 2) Koppar / 3) Platina
+natb-0196 [Svenska gruvor] Vad bryts ur berget Kiirunavaara i Kiruna? | 0) Uran / 1) Kopparmalm / 2) Järnmalm / 3) Guld
+natb-0197 [Svensk berggrund] Vilken färg har den kända marmorn från Kolmården? | 0) Röd / 1) Vit / 2) Grön / 3) Svart
+natb-0198 [Svensk berggrund] Vilken bergart går ofta i dagen på Stora alvaret på Öland? | 0) Granit / 1) Gnejs / 2) Sandsten / 3) Kalksten
+natb-0199 [Svensk berggrund] Vad är Vättern geologiskt sett? | 0) En gravsänka / 1) En dödisgrop / 2) En fjord / 3) En kratersjö
+natb-0200 [Svensk berggrund] Vilken bergart är Älvdalen i Dalarna känd för? | 0) Marmor / 1) Granit / 2) Porfyr / 3) Kalksten
+natb-0201 [Istidens spår] Vad är Lapporten vid Abisko för slags dal? | 0) V-dal / 1) Kanjon / 2) U-dal / 3) Gravsänka
+natb-0202 [Svensk berggrund] Vad kallas en upphöjd bergsrygg mellan förkastningar, som Hallandsåsen och Omberg? | 0) Gravsänka / 1) Rullstensås / 2) Drumlin / 3) Horst
+natb-0203 [Svensk berggrund] Vilken miljö var Gotland under silur, för omkring 400 miljoner år sedan? | 0) En vulkanö / 1) En inlandsis / 2) En sandöken / 3) Ett tropiskt korallrev
+natb-0204 [Svenska forskare] Vilken svensk geolog upptäckte lervarven och skapade lervarvskronologin? | 0) Alfred Nathorst / 1) Otto Nordenskjöld / 2) Lennart von Post / 3) Gerard De Geer
+natb-0205 [Svenska forskare] Vilken svensk-amerikansk meteorolog har gett namn åt storskaliga vågrörelser i atmosfären? | 0) Tor Bergeron / 1) Anders Ångström / 2) Carl-Gustaf Rossby / 3) Svante Arrhenius
+natb-0206 [Nordisk sten] Vilken bergart utsågs 2008 till Norges nationalbergart? | 0) Gnejs / 1) Täljsten / 2) Marmor / 3) Larvikit
+natb-0207 [Nordisk sten] Från vilket språk kommer namnet på granittypen rapakivi? | 0) Samiska / 1) Finska / 2) Estniska / 3) Isländska
+natb-0208 [Is och hav] Vad betyder ortnamnet Ilulissat på Grönland, känt för sin isfjord? | 0) Isfjorden / 1) Isbergen / 2) Norrskenet / 3) Valarna
+natb-0209 [Nordisk sten] Vilken optisk effekt är den klara kalciten islandsspat känd för? | 0) Fluorescens / 1) Totalreflektion / 2) Dubbelbrytning / 3) Fosforescens
+natb-0210 [Nordiska strömmar] Vilken havsström vid Lofoten har gett upphov till ordet malström? | 0) Kattegattströmmen / 1) Saltstraumen / 2) Moskstraumen / 3) Golfströmmen
+natb-0211 [Isländska vulkaner] Vad kallas på isländska de väldiga vattenflöden som uppstår vid vulkanutbrott under glaciärer? | 0) Lahar / 1) Sandur / 2) Jökulhlaup / 3) Hraun
+natb-0212 [Nordiska forskare] Vilken norsk meteorolog ledde den så kallade Bergenskolan inom meteorologin? | 0) Vilhelm Bjerknes / 1) Kristian Birkeland / 2) Fridtjof Nansen / 3) Roald Amundsen
+natb-0213 [Vulkaner] Vilket av dessa berg är en vulkan? | 0) Mount Everest / 1) Fuji / 2) Mont Blanc / 3) Matterhorn
+natb-0214 [Heta källor] Vad kallas en het källa som regelbundet kastar upp en fontän av kokande vatten och ånga? | 0) Fumarol / 1) Artesisk brunn / 2) Gejser / 3) Lervulkan
+natb-0215 [Öken och sand] Vad kallas en kulle eller ås som har byggts upp av flygsand? | 0) Morän / 1) Sanddyn / 2) Drumlin / 3) Rullstensås
+natb-0216 [Vetenskapens namn] Vad kallas vetenskapen om vulkaner, lava och magma? | 0) Vulkanologi / 1) Hydrologi / 2) Glaciologi / 3) Seismologi
+natb-0217 [Vetenskapens namn] Vilken vetenskap studerar jordbävningar? | 0) Seismologi / 1) Vulkanologi / 2) Speleologi / 3) Meteorologi
+natb-0218 [Vetenskapens namn] Vad heter vetenskapen om atmosfärens fysik och kemi, alltså bland annat vädret? | 0) Geologi / 1) Klimatologi / 2) Meteorologi / 3) Astronomi
+natb-0219 [Luften vi andas] Vad kallas blandningen av dimma och luftföroreningar som främst förekommer i storstäder? | 0) Sot / 1) Ozon / 2) Smog / 3) Dis
+natb-0220 [Vår och smältvatten] Vad kallas det när snön smälter på våren och vattnet i sjöar och vattendrag stiger? | 0) Vårflod / 1) Tidvatten / 2) Stormflod / 3) Springflod
+natb-0221 [Väderord] Vad kallas regn, snö och hagel med ett gemensamt namn? | 0) Luftfuktighet / 1) Nederbörd / 2) Avdunstning / 3) Kondens
+natb-0222 [Glaciärer] Vad kallas en stor massa av snö och is som långsamt rör sig av sin egen tyngd? | 0) Glaciär / 1) Packis / 2) Lavin / 3) Isberg
+natb-0223 [Fjällvett] Vad kallas en stor mängd snö som rasar i snabb rörelse nedför en sluttning? | 0) Glaciär / 1) Drivbank / 2) Jökellopp / 3) Lavin
+natb-0224 [Het lava] Vad kallas smält bergartsmassa blandad med gaser och kristaller nere i jorden? | 0) Tefra / 1) Obsidian / 2) Magma / 3) Basalt
+natb-0225 [Jorden skakar] Vad kallas de mindre skalv som följer efter en stor jordbävning? | 0) Efterskalv / 1) Förskalv / 2) Svallvågor / 3) Mikroskalv
+natb-0226 [Regnbågen] Hur många färger brukar man säga att regnbågen har? | 0) Sex / 1) Sju / 2) Åtta / 3) Fem
+natb-0227 [Is och snö] Vad kallas de väldiga istäcken som täcker stora delar av Grönland och Antarktis? | 0) Packis / 1) Inlandsis / 2) Drivis / 3) Tundra
+natb-0228 [Fossiljakt] Vad kallas djur- eller växtdelar som bevarats i sediment eller sedimentära bergarter? | 0) Meteoriter / 1) Mineral / 2) Kristaller / 3) Fossil
+natb-0229 [Morgonväder] Vad kallas de små vattendroppar som bildas på gräs och föremål på morgonen och kvällen? | 0) Dagg / 1) Imma / 2) Duggregn / 3) Rimfrost
+natb-0230 [Regnväder] Vad kallas den kortvariga nederbörden som faller från bymoln? | 0) Underkylt regn / 1) Skurar / 2) Ihållande regn / 3) Duggregn
+natb-0231 [Jordens inre] Vad kallas jordens yttersta, fasta skal? | 0) Yttre kärnan / 1) Jordskorpan / 2) Manteln / 3) Astenosfären
+natb-0232 [Is och hav] Vad består ett isberg av? | 0) Saltvatten / 1) Hälften av varje / 2) Bräckt vatten / 3) Sötvatten
+natb-0233 [Ord från naturen] Vilken flods trekantiga mynning har gett namn åt begreppet delta? | 0) Mississippi / 1) Donau / 2) Nilen / 3) Ganges
+natb-0234 [Blåsigt] Vad kallas vind med en medelhastighet på minst 32,7 meter per sekund? | 0) Frisk vind / 1) Orkan / 2) Storm / 3) Kuling
+natb-0235 [Luften vi andas] Vilka utsläpp orsakar främst surt regn? | 0) Ozon och freoner / 1) Svaveldioxid och kväveoxider / 2) Koldioxid och metan / 3) Vattenånga och syre
+natb-0236 [Plattektonik] Vad kallas ställen där magma strömmar upp mot jordskorpan, till exempel under Hawaiiöarna? | 0) Subduktionszoner / 1) Riftdalar / 2) Hetfläckar / 3) Kalderor
+natb-0237 [Vulkaner] I vilket land ligger Cotopaxi, en av världens högsta aktiva vulkaner? | 0) Ecuador / 1) Bolivia / 2) Colombia / 3) Peru
+natb-0238 [Atmosfären] Vad kallas gränsen mellan troposfären och stratosfären? | 0) Jonosfären / 1) Mesopausen / 2) Stratopausen / 3) Tropopausen
+natb-0239 [Atmosfären] Med ungefär hur många grader sjunker temperaturen per kilometer uppåt i troposfären? | 0) 30 °C / 1) 1 °C / 2) 6 °C / 3) 15 °C
+natb-0240 [Svenska glaciärer] På vilket fjälls sluttning ligger Storglaciären i Tarfaladalen? | 0) Sarektjåkkå / 1) Áhkká / 2) Helagsfjället / 3) Kebnekaise
+natb-0241 [Molnkunskap] Vilket lågt molnslag kallas på svenska dimmoln? | 0) Stratus / 1) Cumulus / 2) Altocumulus / 3) Cirrus
+natb-0242 [Vulkantyper] Vilken vulkantyp har sluttningar av varvade lager av aska och stelnad lava? | 0) Sköldvulkan / 1) Stratovulkan / 2) Sprickvulkan / 3) Lervulkan
+natb-0243 [Vulkantyper] Vilken vulkantyp har fått sitt namn efter den isländska vulkanen Skjaldbreiður? | 0) Sprickvulkan / 1) Sköldvulkan / 2) Kägelvulkan / 3) Stratovulkan
+natb-0244 [Under vulkanen] Vilket år hade Vesuvius sitt senaste utbrott? | 0) 1944 / 1) 1906 / 2) 1980 / 3) 1872
+natb-0245 [Utbrott!] Vilken vulkan i Alaska hade 1900-talets största utbrott, år 1912? | 0) Mount Redoubt / 1) Augustine / 2) Mount Spurr / 3) Novarupta
+natb-0246 [Ord från naturen] Från vilket språk kommer ordet glaciär? | 0) Italienska / 1) Franska / 2) Isländska / 3) Tyska
+natb-0247 [Himmelsljus] Vad kallas ringar och bågar som ibland syns runt solen eller månen? | 0) Halo / 1) Hägring / 2) Brockenspöke / 3) Norrsken
+natb-0248 [Klimatkoll] Vad kallas måttet på hur stor del av infallande ljus som en yta reflekterar? | 0) Absorptans / 1) Emissivitet / 2) Luminans / 3) Albedo
+natb-0249 [Isländska vulkaner] Vilken isländsk vulkan, med flera insjöar, ligger under glaciären Vatnajökull? | 0) Hekla / 1) Askja / 2) Grímsvötn / 3) Krafla
+natb-0250 [Kust och hav] Vad kallas vinden som soliga sommardagar blåser in från havet mot land? | 0) Passadvind / 1) Sjöbris / 2) Föhn / 3) Landbris
+natb-0251 [Regnväder] Vad kallas stora mängder nederbörd, ofta regn, som faller på kort tid? | 0) Duggregn / 1) Skyfall / 2) Snöblandat regn / 3) Monsun
+natb-0252 [Regnväder] Hur uppstår snöblandat regn? | 0) Hagel smälter i molnen / 1) Regndroppar fryser i luften / 2) Snö blåser upp från marken / 3) Snön hinner delvis smälta på vägen ned
+natb-0253 [Is och hav] Vad kallas havsis som vind och vågor har brutit sönder och packat ihop? | 0) Kärnis / 1) Shelfis / 2) Packis / 3) Inlandsis
+natb-0254 [Plattektonik] Vilken är den största av jordens tektoniska plattor? | 0) Nordamerikanska plattan / 1) Stillahavsplattan / 2) Afrikanska plattan / 3) Eurasiska plattan
+natb-0255 [Varmare värld] Vad kallas den ökade temperaturen i jordens lägre atmosfär och hav som observerats sedan 1950-talet? | 0) Global uppvärmning / 1) Lilla istiden / 2) El Niño / 3) Ozonhålet
+natb-0256 [Jorden skakar] Vad kallas en brottzon i berggrunden där bergmassorna har förskjutits mot varandra? | 0) Erosion / 1) Morän / 2) Veckning / 3) Förkastning
+natb-0257 [Vattnets väg] Vad kallas vattnets ständiga flöde mellan hav, atmosfär, land och levande organismer? | 0) Vattnets kretslopp / 1) Växthuseffekten / 2) Golfströmmen / 3) Tidvattnet

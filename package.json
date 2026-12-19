@@ -8,7 +8,8 @@
     "dev:worker": "npm run dev -w @klokduell/worker",
     "build": "npm run typecheck --workspaces --if-present && npm run build --workspaces --if-present",
     "test": "npm run test --workspaces --if-present",
-    "questions": "node scripts/sync-questions.mjs"
+    "questions": "node scripts/sync-questions.mjs",
+    "categories": "node scripts/sync-categories.mjs"
   },
   "devDependencies": {
     "typescript": "^5.7.0",

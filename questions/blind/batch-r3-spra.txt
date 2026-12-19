@@ -1,0 +1,262 @@
+spra-0001 [Bildligt talat] Vad gör den som ”anar ugglor i mossen”? | 0) Förutspår dåligt väder / 1) Misstänker en dold fälla / 2) Är rädd för mörkret / 3) Längtar ut i naturen
+spra-0002 [Svenska uttryck] Vad betyder det att få ”avsked på grått papper”? | 0) Att få avgångsvederlag / 1) Att få sparken på ett snöpligt sätt / 2) Att gå i pension med ära / 3) Att säga upp sig själv
+spra-0003 [Fasta uttryck] Vad betyder det att ”bära hundhuvudet”? | 0) Att vara trogen sin chef / 1) Att vara den som bestämmer / 2) Att få bära skulden för något / 3) Att arbeta utan lön
+spra-0004 [I överförd mening] Vad är en ”black om foten”? | 0) Ett svårt hinder / 1) En trogen följeslagare / 2) En oväntad tillgång / 3) En gammal skuld
+spra-0005 [Med andra ord] Vad gör den som plötsligt ”byter fot”? | 0) Byter arbetsplats / 1) Flyttar hemifrån / 2) Ändrar åsikt / 3) Tar ett nytt tag
+spra-0006 [Som man säger] Vad betyder det att ”bära syn för sägen”? | 0) Att lova mer än man kan hålla / 1) Att sprida ett rykte vidare / 2) Att förutspå framtiden / 3) Att bevisa något som påståtts
+spra-0007 [Uttryckets ursprung] Vilket djur dansade till pipan i det troliga ursprunget till uttrycket ”dansa efter någons pipa”? | 0) Ormen / 1) Björnen / 2) Hästen / 3) Apan
+spra-0008 [Talesätt] Vad är ”det fina i kråksången”? | 0) En sång utan mening / 1) Poängen med något / 2) Ett falskt smicker / 3) Det vackraste i naturen
+spra-0009 [Juletid] Vad betyder det att ”det lackar mot jul”? | 0) Snön har kommit / 1) Julbordet är dukat / 2) Julafton närmar sig / 3) Julstressen har börjat
+spra-0010 [Lånade uttryck] Uttrycket ”dra alla över en kam” bygger på en felöversättning – ur vilket språk? | 0) Franskan / 1) Engelskan / 2) Danskan / 3) Tyskan
+spra-0011 [På ren svenska] Vad vill man när man säger åt någon att dra ”dit pepparn växer”? | 0) Att personen ska bli rik / 1) Att personen ska skynda sig / 2) Att personen ska resa och lära sig / 3) Att personen ska försvinna
+spra-0012 [Kärnfullt] Vad betyder det att ”dra något i långbänk”? | 0) Att sitta och vänta i kö / 1) Att göra något i all hast / 2) Att ta upp något till omröstning / 3) Att förhala något
+spra-0013 [Svenska uttryck] Vad gör den som ”drar öronen åt sig”? | 0) Lyssnar extra noga / 1) Anar oråd / 2) Låtsas inte höra / 3) Skäms över något
+spra-0014 [Ur Shakespeare] Ur vilket av Shakespeares dramer kommer uttrycket ”eftertankens kranka blekhet”? | 0) Macbeth / 1) Kung Lear / 2) Othello / 3) Hamlet
+spra-0015 [Inte bokstavligt] Vad gör den som ”eldar för kråkorna”? | 0) Lagar mat utomhus / 1) Bränner upp sina brev / 2) Slösar med värme / 3) Tänder vårdkasar
+spra-0016 [Gamla ord] Vem syftar ”Hin” på i uttrycket ”ett hår av Hin”? | 0) En trollkarl / 1) En jätte / 2) Satan / 3) En bödel
+spra-0017 [Fasta uttryck] Vad händer med ett ärende som ”faller mellan stolarna”? | 0) Det får högsta prioritet / 1) Det avgörs i hemlighet / 2) Ingen tar tag i det / 3) Det slängs i papperskorgen
+spra-0018 [Bildligt talat] Hur känner man sig om man är ”femte hjulet under vagnen”? | 0) Förälskad / 1) Oumbärlig / 2) Överflödig / 3) Utvilad
+spra-0019 [Som man säger] Vad är det man inte får när man inte får ”en syl i vädret”? | 0) Tillfälle att yttra sig / 1) Betalt för sitt arbete / 2) Sova ut / 3) Frisk luft
+spra-0020 [Varifrån kommer det?] Från vilket rikes sedvänjor kommer uttrycket ”få silkessnöret”? | 0) Det persiska riket / 1) Det osmanska riket / 2) Det kinesiska kejsardömet / 3) Det romerska riket
+spra-0021 [I överförd mening] Vad får den som ”får sina fiskar varma”? | 0) En oväntad belöning / 1) Stark kritik / 2) Ett gott mål mat / 3) Dåligt betalt
+spra-0022 [Talesätt] Vad betyder det att ”få ändan ur vagnen”? | 0) Att bli omkörd / 1) Att komma igång efter en lat period / 2) Att bli utkastad / 3) Att ta sig ur en knipa
+spra-0023 [Gammal grammatik] Vilken gammal kasusform är ”huse” i uttrycket ”gå man ur huse”? | 0) Ackusativ / 1) Genitiv / 2) Dativ / 3) Vokativ
+spra-0024 [På ren svenska] Vad gör den som ”går över ån efter vatten”? | 0) Ger upp i förtid / 1) Hjälper en granne / 2) Tar en genväg / 3) Krånglar till något i onödan
+spra-0025 [Med andra ord] Vad gör den som ”gör en höna av en fjäder”? | 0) Tar vara på det lilla / 1) Lagar mat av rester / 2) Gör det bästa av läget / 3) Blåser upp något obetydligt
+spra-0026 [Inte bokstavligt] Vad har man med någon när man har ”en gås oplockad”? | 0) En hemlig överenskommelse / 1) En gemensam middag / 2) Något otalt / 3) Ett gammalt lån
+spra-0027 [Kärnfullt] Vad gör den som har ”tummen i ögat” på någon? | 0) Hjälper personen / 1) Retar personen / 2) Beundrar personen / 3) Övervakar personen noga
+spra-0028 [Svenska uttryck] Vad menades med att ”hamna på överblivna kartan”? | 0) Att bli bortglömd i ett testamente / 1) Att bli utan jobb / 2) Att gå vilse / 3) Att inte bli gift
+spra-0029 [Bildligt talat] Hur är den som är ”het på gröten”? | 0) Ivrig att sätta igång / 1) Arg och upprörd / 2) Sjuk i feber / 3) Hungrig och otålig
+spra-0030 [I överförd mening] Vad gör den som ”hoppar i galen tunna”? | 0) Blir berusad / 1) Gör ett felaktigt val / 2) Tar en stor risk / 3) Hamnar i bråk
+spra-0031 [Fasta uttryck] Vad menar man när man säger att något är ”hugget som stucket”? | 0) Att det är slarvigt gjort / 1) Att det inte är någon skillnad / 2) Att det är bestämt / 3) Att det är farligt
+spra-0032 [Uttryckets ursprung] Vilken matta syftade ”hålla sig på mattan” ursprungligen på? | 0) Dansgolvets matta / 1) Hallmattan / 2) Bönemattan / 3) Brottarmattan
+spra-0033 [Ordets ursprung] Vad är ”häcken” i uttrycket ”ha häcken full”? | 0) En ryggsäck / 1) En foderbehållare / 2) En buske / 3) En fiskeryssja
+spra-0034 [Varifrån kommer det?] Vad användes lera blandad med halm till, enligt bakgrunden till ”hänga ihop som ler och långhalm”? | 0) Gödsel / 1) Djurfoder / 2) Bränsle / 3) Byggmaterial
+spra-0035 [Som man säger] Vad betyder det att något händer ”i grevens tid”? | 0) Mitt i natten / 1) För länge sedan / 2) Under stormaktstiden / 3) I sista stund
+spra-0036 [Lånade uttryck] Hur mår den som är ”i sitt esse”? | 0) Nedstämd / 1) I högform / 2) Sömnig / 3) Sjuk
+spra-0037 [Talesätt] Vad menar man med att något ”inte går av för hackor”? | 0) Att det är för dyrt / 1) Att det är tråkigt / 2) Att det är trasigt / 3) Att det är ovanligt bra
+spra-0038 [Med andra ord] Vad är man inte om man ”inte är född i farstun”? | 0) Fattig / 1) Ensam / 2) Bortkommen / 3) Förnäm
+spra-0039 [På ren svenska] I vilken tidning var ”Jag mötte Lassie” länge ett stående inslag? | 0) Svenska Dagbladet / 1) Dagens Nyheter / 2) Aftonbladet / 3) Expressen
+spra-0040 [Kalla kårar] Vad är ”kalla kårar”? | 0) Rysningar / 1) Kalla fötter / 2) Ovänliga blickar / 3) Dåliga nyheter
+spra-0041 [Noll och intet] Vad får den som ”kammar noll”? | 0) Högsta vinsten / 1) En varning / 2) Ingenting / 3) En frisyr
+spra-0042 [Getöga] Vad gör den som ”kastar ett getöga” på något? | 0) Håller lite uppsikt / 1) Blundar för det / 2) Blänger ilsket / 3) Granskar noggrant
+spra-0043 [Sista suckar] Vad betyder det att ”kasta veven”? | 0) Att byta jobb / 1) Att ge upp ett projekt / 2) Att dö / 3) Att sluta röka
+spra-0044 [Inte bokstavligt] Vad får den som får ”klä skott”? | 0) Byta kläder / 1) Bli prisad / 2) Stå till svars för något / 3) Gå i krig
+spra-0045 [Mytiskt uttryck] Vad gör den som ”knyter Hymens band”? | 0) Svär en ed / 1) Sluter fred / 2) Gifter sig / 3) Skriver en dikt
+spra-0046 [Ur tysk dramatik] Vilken tysk diktares drama har gett uttrycket ”känna sina pappenheimare”? | 0) Heinrich Heine / 1) Johann Wolfgang von Goethe / 2) Friedrich Schiller / 3) Gotthold Ephraim Lessing
+spra-0047 [På teatern] Vad betyder ”lapp på luckan”? | 0) Stängt för semester / 1) Utsålt / 2) Fri entré / 3) Inställd föreställning
+spra-0048 [Spådomskonst] Vad smälte man i en stöpslev vid gamla tiders spådomar? | 0) Silver / 1) Vax / 2) Smör / 3) Bly
+spra-0049 [Ordens rötter] Vad är en ”förlåt” i uttrycket ”lyfta på förlåten”? | 0) Ett lock / 1) En hatt / 2) En ursäkt / 3) Ett förhänge
+spra-0050 [Sagofigurer] Vilken sagofigur förknippas med att ”lyfta sig själv i håret”? | 0) Robinson Crusoe / 1) Baron von Münchhausen / 2) Gulliver / 3) Nils Holgersson
+spra-0051 [Romerska rötter] Vilken romersk historieskrivare ligger bakom uttrycket ”lysa med sin frånvaro”? | 0) Suetonius / 1) Tacitus / 2) Livius / 3) Plinius den äldre
+spra-0052 [Djurkroppen] Var på ett fyrfota djur sitter manken, som i uttrycket ”lägga manken till”? | 0) Ovanför hovarna / 1) Främre delen av ryggen / 2) Under hakan / 3) Längst ut på svansen
+spra-0053 [Lånade uttryck] Från vilket spanskt ord ska ”lägga rabarber på” vara en felöversättning? | 0) Barbacoa / 1) Embargo / 2) Reparto / 3) Ruibarbo
+spra-0054 [Ordets ursprung] Vad avser ”stick” i uttrycket ”lämna någon i sticket”? | 0) Stickvapen / 1) Ett stickspår / 2) Ett stickat plagg / 3) Ett getingstick
+spra-0055 [Utskällning] Vad gör den som ”läser lusen av” någon? | 0) Spionerar på personen / 1) Läser högt för personen / 2) Avlusar personen / 3) Skäller ut personen
+spra-0056 [I förtroende] Hur pratar man om man pratar ”mellan skål och vägg”? | 0) Inför publik / 1) I fyllan och villan / 2) I affekt / 3) I förtroende
+spra-0057 [Djuriska uttryck] Vilket djur står namnet Olle för i uttrycket ”mota Olle i grind”? | 0) Bocken / 1) Tjuren / 2) Hingsten / 3) Galten
+spra-0058 [Bildligt talat] Vad gör den som ”målar fan på väggen”? | 0) Hotar någon / 1) Svär högt / 2) Klottrar / 3) Överdriver riskerna i förväg
+spra-0059 [Kärnfullt] Vad har den som har ”många strängar på sin lyra”? | 0) Många fiender / 1) Många talanger / 2) Många skulder / 3) Många barn
+spra-0060 [Granskning] Vad gör den som ”nagelfar” något? | 0) Granskar det in i minsta detalj / 1) Spikar fast det / 2) Putsar upp det / 3) Kastar bort det
+spra-0061 [Uttryckets ursprung] Vad syftade ”kritan” på i uttrycket ”när det kommer till kritan”? | 0) Lärarens tavla vid prov / 1) Biljardköns krita / 2) Det som köpts på kredit / 3) Startlinjen i en tävling
+spra-0062 [I överförd mening] Vad har man gjort om man har fått något ”om bakfoten”? | 0) Missuppfattat det / 1) Tappat det / 2) Stulit det / 3) Ärvt det
+spra-0063 [Det osar] Vad menar man när man säger att ”det osar katt”? | 0) Att det ska bli oväder / 1) Att det luktar illa / 2) Att någon är kär / 3) Att något misstänkt är på gång
+spra-0064 [Rakt på sak] Vad betyder ”pang på rödbetan”? | 0) Mitt i prick av en slump / 1) Rakt på sak / 2) Fullt kaos / 3) Ett misslyckande
+spra-0065 [Ålderdomligt] Vad är efterkälken i ”på efterkälken” ursprungligen en del av? | 0) En vävstol / 1) Ett fartyg / 2) En släde / 3) En plog
+spra-0066 [Bara på skoj] Varför gör man något ”på pin kiv”? | 0) Bara för att retas / 1) För att vara artig / 2) Av ren nyfikenhet / 3) För att tjäna pengar
+spra-0067 [Vid gavel] Hur står en dörr som står ”på vid gavel”? | 0) På glänt / 1) Snett / 2) Vidöppen / 3) Låst
+spra-0068 [Rubbet] Vad betyder ”rubb och stubb”? | 0) Ingenting / 1) Hälften / 2) Bara skräp / 3) Allt
+spra-0069 [Moraliskt] Vad har den som har ”råg i ryggen”? | 0) Ont i ryggen / 1) Moralisk styrka / 2) Gott om pengar / 3) Bondebakgrund
+spra-0070 [Matsäcken] Vad gör den som ”rättar munnen efter matsäcken”? | 0) Anpassar sig efter sina resurser / 1) Pratar med mat i munnen / 2) Ljuger om sina pengar / 3) Äter upp allt
+spra-0071 [Pengar på fickan] Varför sägs det minsta beloppet vara ”ett rött öre”? | 0) Mynten var målade röda / 1) Mynten låg i röda pungar / 2) De minsta mynten var av koppar / 3) Mynten präglades i Röda havet
+spra-0072 [Saken är klar] Vad menar man med att ”saken är biff”? | 0) Att saken är misslyckad / 1) Att saken är avgjord / 2) Att någon är arg / 3) Att det blir middag
+spra-0073 [Psalmdiktare] Vilken psalmdiktare skrev raden som gett uttrycket ”sent ska syndarna vakna”? | 0) Frans Michael Franzén / 1) Jesper Swedberg / 2) Johan Olof Wallin / 3) Haquin Spegel
+spra-0074 [Juridiska ord] Vad gör den som ”sitter i orubbat bo”? | 0) Behåller boet utan arvskifte / 1) Vägrar flytta vid vräkning / 2) Ärver hela gården ensam / 3) Bor kvar i sitt barndomshem
+spra-0075 [Lätt som en plätt] Vad gör den som ”skakar något ur ärmen”? | 0) Trollar / 1) Fuskar / 2) Gör det med lätthet / 3) Gömmer undan det
+spra-0076 [Sminkat] Vad gör den som ”sminkar grisen”? | 0) Klär ut sig på maskerad / 1) Försöker få något dåligt att se bättre ut / 2) Smickrar sin chef / 3) Fuskar i en tävling
+spra-0077 [Små grytor] Vilka syftar ”små grytor” på i uttrycket ”små grytor har också öron”? | 0) Barn / 1) Grannar / 2) Tjänstefolk / 3) Husdjur
+spra-0078 [Fågelvärlden] Hur känner sig den som är en ”sparv i tranedansen”? | 0) Fri och lycklig / 1) Snabb och smidig / 2) Liten i ett finare sällskap / 3) Ensam och övergiven
+spra-0079 [Pengar på fickan] Vad har den som är ”stadd vid kassa”? | 0) Ett jobb i butik / 1) Stora skulder / 2) En sparbössa / 3) Gott om kontanter
+spra-0080 [Till sjöss] Från vilket område kommer uttrycket ”stick i stäv”? | 0) Fäktning / 1) Jakt / 2) Segling / 3) Ridning
+spra-0081 [Notan] Vad gör den som ”står för fiolerna”? | 0) Spelar i orkester / 1) Leder dansen / 2) Tar på sig skulden / 3) Betalar kostnaderna
+spra-0082 [Knapra tider] Vad gör den som ”suger på ramarna”? | 0) Har det knappt / 1) Bygger om huset / 2) Väntar otåligt / 3) Slickar sig om munnen
+spra-0083 [Oenighet] Vad gör den som ”sår split”? | 0) Planterar fröer / 1) Skapar oenighet / 2) Delar upp ett arv / 3) Sår gräs
+spra-0084 [Bibliskt] Vad är den som ”sätter sitt ljus under skäppan”? | 0) Lat / 1) Snål / 2) Alltför blygsam / 3) Högfärdig
+spra-0085 [Ta i] Vad gör den som ”sätter till alla klutar”? | 0) Klär sig i sin finaste dräkt / 1) Uppbjuder alla krafter / 2) Ger upp / 3) Hissar flaggan
+spra-0086 [Lova och svära] Vad gör den som ”tar gift på” något? | 0) Försäkrar att det är sant / 1) Får matförgiftning / 2) Tar livet av sig / 3) Hämnas
+spra-0087 [Varifrån kommer det?] Vilken typ av spel tros uttrycket ”ta sin Mats ur skolan” komma från? | 0) Ett schackspel / 1) Ett bollspel / 2) Ett tärningsspel / 3) Ett tyskt kortspel
+spra-0088 [Skägget] Vad gör den som ”talar ur skägget”? | 0) Skryter / 1) Mumlar / 2) Ljuger / 3) Säger tydligt vad den tycker
+spra-0089 [Bakom vagnen] Hur är den som är ”tappad bakom en vagn”? | 0) Trögtänkt / 1) Övergiven / 2) Gammaldags / 3) Fattig
+spra-0090 [Öronen] Hur är den som är ”torr bakom öronen”? | 0) Snål / 1) Erfaren och mogen / 2) Nyfödd / 3) Torr i humorn
+spra-0091 [Klaveret] Vad gör den som ”trampar i klaveret”? | 0) Begår ett klumpigt misstag / 1) Väcker grannarna / 2) Dansar dåligt / 3) Spelar falskt
+spra-0092 [Bevingat] Ur vilket verk kommer uttrycket ”tänka på refrängen”? | 0) Fredmans epistlar / 1) Frithiofs saga / 2) Fänrik Ståls sägner / 3) Gluntarna
+spra-0093 [Ogjort väder] Vad gör den som är ”ute i ogjort väder”? | 0) Har glömt paraplyet / 1) Är ute för sent / 2) Går ut i storm / 3) Gör något utan anledning
+spra-0094 [Lagerkransen] Vilken grekisk gud var lagerträdet heligt för, enligt ursprunget till ”vila på sina lagrar”? | 0) Apollon / 1) Zeus / 2) Hermes / 3) Dionysos
+spra-0095 [Skåpet] Vad gör den som ”visar var skåpet ska stå”? | 0) Möblerar om / 1) Bestämmer / 2) Städar / 3) Flyttar hemifrån
+spra-0096 [Kappan] Vad gör den som ”vänder kappan efter vinden”? | 0) Rättar sina åsikter efter andra / 1) Seglar hem / 2) Flyr fältet / 3) Klär sig efter vädret
+spra-0097 [Fredsslut] Vad gör den som ”gräver ned stridsyxan”? | 0) Gömmer en skatt / 1) Ger upp hoppet / 2) Förbereder ett anfall / 3) Sluter fred
+spra-0098 [Bibliskt] Ur vilket evangelium kommer uttrycket ”kasta pärlor för svin”? | 0) Matteusevangeliet / 1) Johannesevangeliet / 2) Lukasevangeliet / 3) Markusevangeliet
+spra-0099 [Bibliskt] Vems huvud begärde Salome på ett fat, enligt bakgrunden till uttrycket? | 0) Goliats / 1) Mose / 2) Johannes Döparens / 3) Petrus
+spra-0100 [Bönder och latin] Vilken skald skrev dikten som gett uttrycket ”tala med bönder på bönders vis”? | 0) Gustaf Fröding / 1) Verner von Heidenstam / 2) Erik Axel Karlfeldt / 3) Dan Andersson
+spra-0101 [Smör i Småland] Hur slutar uttrycket ”Inte för allt smör i …”, alltså inte till något pris? | 0) Halland / 1) Skåne / 2) Småland / 3) Värmland
+spra-0102 [Ax och limpa] Vad betyder ”från ax till limpa”? | 0) Från första idé till färdig produkt / 1) Från början av en måltid till slutet / 2) Från vår till höst / 3) Från fattig till rik
+spra-0103 [Bullar] Vad väntar när det blir ”andra bullar”? | 0) En fest / 1) En strängare ordning / 2) Ett bättre fika / 3) En löneförhöjning
+spra-0104 [Blandspråk] Vilka två språk kombineras i uttrycket ”anno dazumal”? | 0) Grekiska och latin / 1) Italienska och tyska / 2) Latin och franska / 3) Latin och tyska
+spra-0105 [Skogen] Vad menar man om ”det barkar åt skogen”? | 0) Att det är dags att hugga ved / 1) Att våren är på väg / 2) Att någon ska ut och jaga / 3) Att det kommer att gå illa
+spra-0106 [Bonden ber] Vad gör den som ”ber för sin sjuka mor”? | 0) Ber om något åt någon annan men vill ha det själv / 1) Ljuger om en sjukdom för att få ledigt / 2) Ber om ursäkt å en annans vägnar / 3) Ber till Gud i nöd
+spra-0107 [Armbågen] Hur menat är ett erbjudande om man ”bjuder med armbågen”? | 0) Hotfullt / 1) Hemligt / 2) Inte uppriktigt / 3) Mycket generöst
+spra-0108 [Bråttom] Hur är läget när det ”brinner i knutarna”? | 0) Det är väldigt varmt / 1) Det är fest / 2) Det är mycket bråttom / 3) Det har börjat brinna
+spra-0109 [Flötet] Hur är den som är ”bakom flötet”? | 0) Oförstående / 1) Fiskelycklig / 2) Vaksam / 3) Väl förberedd
+spra-0110 [Skrot och korn] Vad menas med att några är ”av samma skrot och korn”? | 0) De kommer från samma by / 1) De har samma yrke / 2) De är av samma dåliga sort / 3) De är släkt
+spra-0111 [Konkurs] Vad har ett företag gjort om det har ”slagit vantarna i bordet”? | 0) Gått samman med ett annat / 1) Gått i konkurs / 2) Strejkat / 3) Gått med vinst
+spra-0112 [Klubban] Vad händer med något som ”går under klubban”? | 0) Det döms i rätten / 1) Det röstas ner / 2) Det säljs på auktion / 3) Det slås sönder
+spra-0113 [Bananskal] Hur har den som ”halkat in på ett bananskal” hamnat där? | 0) Av ren slump / 1) Genom arv / 2) Efter hårt arbete / 3) Genom fusk
+spra-0114 [Låda] Vad gör den som ”håller låda”? | 0) Tiger som muren / 1) Pratar länge och oavbrutet / 2) Sparar pengar / 3) Packar inför en flytt
+spra-0115 [Grön kvist] Hur har den det som har kommit ”på grön kvist”? | 0) Svårt och oroligt / 1) Grönt och lummigt / 2) Nyförälskat / 3) Gott ställt ekonomiskt
+spra-0116 [Rova] Vad gör den som ”sätter en rova”? | 0) Ramlar plötsligt och tungt / 1) Förlorar ett vad / 2) Planterar rotfrukter / 3) Somnar tvärt
+spra-0117 [Sju för tu] Vad gör den som ”ger sju för tu”? | 0) Ger rejält igen / 1) Ger upp / 2) Ger dricks / 3) Delar lika
+spra-0118 [Påsarna] Vad föreslår den som vill ”slå sina påsar ihop”? | 0) Att sluta bråka / 1) Att packa och åka / 2) Att dela på notan / 3) Att börja samarbeta
+spra-0119 [Skägget] Var har man skägget när man har försatt sig själv i en svår situation? | 0) I soppan / 1) I brasan / 2) I dörren / 3) I brevlådan
+spra-0120 [Ullstrumpor] Vad gör den som ”går på i ullstrumporna”? | 0) Fryser om fötterna / 1) Smyger tyst / 2) Fortsätter utan att låta sig hejdas / 3) Tar det lugnt hemma
+spra-0121 [Bordsskick] Var åt man när någon uppmanades att ”hålla sig på sin kant”, enligt uttryckets troliga bakgrund? | 0) Stående i köket / 1) Vid ett runt bord / 2) Från samma fat / 3) Ur egna träskålar
+spra-0122 [Geniknölar] Vad gör den som ”gnuggar geniknölarna”? | 0) Somnar / 1) Skryter / 2) Masserar pannan / 3) Anstränger sig mentalt
+spra-0123 [Fjärilar] Hur känner man sig om man har ”fjärilar i magen”? | 0) Illamående / 1) Uttråkad / 2) Mätt / 3) Nervös
+spra-0124 [Ordspråksvis] Hur fortsätter ordspråket ”Arga katter får …”? | 0) kalla tassar / 1) rivet skinn / 2) inga möss / 3) sova ute
+spra-0125 [Ur Bibeln] Ur vilken bibelbok kommer ordspråket ”Högmod går före fall”? | 0) Jobs bok / 1) Ordspråksboken / 2) Predikaren / 3) Psaltaren
+spra-0126 [Ur Bibeln] Ur vilken bibelbok kommer ”Ingenting är nytt under solen”? | 0) Höga visan / 1) Första Moseboken / 2) Uppenbarelseboken / 3) Predikaren
+spra-0127 [Ur Bibeln] Var i Bibeln står det att det är saligare att giva än att taga? | 0) Ordspråksboken / 1) Apostlagärningarna / 2) Johannesevangeliet / 3) Romarbrevet
+spra-0128 [Folkvisdom] Vilka syftar ”nya kvastar” på i ordspråket ”Nya kvastar sopar bäst”? | 0) Nyförälskade / 1) Nyanställda / 2) Nyvalda kungar / 3) Ungdomar
+spra-0129 [Gamla visdomsord] Var står trollen när man talar om dem, enligt ordspråket? | 0) Bakom knuten / 1) I farstun / 2) Under bron / 3) I skogsbrynet
+spra-0130 [Som det heter] Vad får man göra om man har tagit fan i båten, enligt ordspråket? | 0) Ro honom i land / 1) Kasta honom överbord / 2) Låta honom styra / 3) Bjuda honom på mat
+spra-0131 [Ordspråksvis] Hur fortsätter ordspråket ”Den sig i leken ger …”? | 0) han bör leken lära / 1) han ska leken vinna / 2) han får leken förlora / 3) han måste leken tåla
+spra-0132 [Folkvisdom] Vad är egen härd värd, enligt ordspråket? | 0) Allt / 1) Mödan / 2) Guld / 3) Silver
+spra-0133 [Gamla visdomsord] Hur fortsätter ordspråket ”Guldprov i glöd, …”? | 0) mannaprov i möda / 1) kärleksprov i död / 2) vänprov i nöd / 3) silverprov i snö
+spra-0134 [Som det heter] Vad är svårt att lära en gammal hund, enligt ordspråket? | 0) Att sitta / 1) Att skälla / 2) Att ge tass / 3) Att apportera
+spra-0135 [Ordspråksvis] Vad finns det, enligt ordspråket, om det finns hjärterum? | 0) Stjärterum / 1) Mat för alla / 2) Tålamod / 3) Husrum
+spra-0136 [Folkvisdom] Hur slutar ordspråket ”Alla goda ting är …”? | 0) tre / 1) sju / 2) två / 3) tolv
+spra-0137 [Bevingat] Vilken skald skrev versen som ordspråket ”Bättre lyss till den sträng som brast …” är en förvanskning av? | 0) Gustaf Fröding / 1) Verner von Heidenstam / 2) Erik Axel Karlfeldt / 3) Esaias Tegnér
+spra-0138 [Gamla visdomsord] Vilket ursprung har ordspråket ”Att skiljas är att dö en smula”? | 0) Italienskt / 1) Latinskt / 2) Franskt / 3) Tyskt
+spra-0139 [Bevingat] Vilken kung förkunnade att i hans land fick var och en bli salig på sin fason? | 0) Karl XII / 1) Fredrik II av Preussen / 2) Ludvig XIV / 3) Gustav III
+spra-0140 [Som det heter] Vilken yrkesman är var och en, enligt ordspråket om den egna lyckan? | 0) Skräddare / 1) Snickare / 2) Bagare / 3) Smed
+spra-0141 [Ordspråksvis] Från vilket språk härstammar ordspråket ”Alla katter är grå i mörkret”? | 0) Latin / 1) Arabiska / 2) Franska / 3) Grekiska
+spra-0142 [Bevingat] I vems tal finns den latinska förlagan till ”Det är mänskligt att fela”? | 0) Ovidius / 1) Cicero / 2) Caesar / 3) Seneca
+spra-0143 [Folkvisdom] Vad saknar den fattige när det regnar manna, enligt ordspråket? | 0) En skål / 1) Ett tak / 2) En sked / 3) Tid
+spra-0144 [Gamla visdomsord] Vem är jorden alltid frusen för, enligt ordspråket? | 0) Ensamma vandrare / 1) Lata svin / 2) Fattiga bönder / 3) Gamla hundar
+spra-0145 [Sa han] Vad kallas ett ordstäv också, efter en romanfigur hos Charles Dickens? | 0) Twistism / 1) Wellerism / 2) Pickwickism / 3) Dickensism
+spra-0146 [Sa han] Vilket djur klipps i ordstävet ”Mycket skrik för lite ull”? | 0) Grisen / 1) Geten / 2) Katten / 3) Fåret
+spra-0147 [Liknelser] Vad är man fattig som, enligt liknelsen? | 0) En kyrkråtta / 1) En kyrkvaktare / 2) En vallpojke / 3) En sockenskomakare
+spra-0148 [Som en …] Vilken katt är förälskad i liknelsen ”kär som en …”? | 0) Prästkatt / 1) Klockarkatt / 2) Bondkatt / 3) Gårdskatt
+spra-0149 [Lika som bär] Vad är man lugn som, enligt den vardagliga liknelsen? | 0) En ostkaka / 1) Ett grötfat / 2) En filbunke / 3) En smörklick
+spra-0150 [Jämförelsevis] Vilken fisk är man pigg som, enligt liknelsen? | 0) Gädda / 1) Mört / 2) Abborre / 3) Sik
+spra-0151 [På dialekt] Vilken fågel är en alika, som i ”full som en alika”? | 0) Råka / 1) Skata / 2) Kaja / 3) Kråka
+spra-0152 [Förr i världen] Vad betyder ”stryk” i liknelsen ”ful som stryk”? | 0) Prygel / 1) Ett strykjärn / 2) Kringstrykande människor / 3) Strykande katter
+spra-0153 [Snabbt och flinkt] Till vilket redskap hör den skottspole som nämns i ”snabb som en skottspole”? | 0) Vävstolen / 1) Symaskinen / 2) Spinnrocken / 3) Skeppskanonen
+spra-0154 [Ur gamla tider] Vad är en smäck, som i ”det sitter som en smäck”? | 0) En sko / 1) En mössa / 2) En smällare / 3) En kyss
+spra-0155 [Liknelser] Vilken yrkesgrupp nämns när man svär eller ljuger väldigt mycket i den gamla liknelsen? | 0) Rallare / 1) Skomakare / 2) Sotare / 3) Borstbindare
+spra-0156 [Som en …] Vad är klart som, enligt den svenska liknelsen? | 0) Kaffesump / 1) Lingonsaft / 2) Korvspad / 3) Fisksoppa
+spra-0157 [Lika som bär] Vilket väsen är man rik som, enligt liknelsen? | 0) En tomte / 1) En drake / 2) Ett troll / 3) En näck
+spra-0158 [Väderlek] Vad står ”som spön i backen”? | 0) Gräset / 1) Regnet / 2) Staketet / 3) Skogen
+spra-0159 [Jämförelsevis] Hur fortsätter liknelsen ”Säkert som …”, om något som ofelbart kommer att ske? | 0) Snö på fjället / 1) Klockan i tornet / 2) Korv på kiosken / 3) Amen i kyrkan
+spra-0160 [Liknelser] Vilket djur står mellan två hötappar i liknelsen om den som inte kan välja? | 0) Häst / 1) Ko / 2) Get / 3) Åsna
+spra-0161 [Som en …] Hur fortsätter liknelsen ”Upp som en sol, ner som en …”? | 0) Fallen stjärna / 1) Sten / 2) Pannkaka / 3) Regnskur
+spra-0162 [Lika som bär] Var betar kalven i liknelsen ”yster som en kalv på …”? | 0) Sommarbete / 1) Grönbete / 2) Fäbodvallen / 3) Hagmarken
+spra-0163 [Jämförelsevis] Vad är man tjock som, enligt liknelsen? | 0) En valross / 1) En smörbytta / 2) En julegris / 3) En brödlimpa
+spra-0164 [Liknelser] Vad är man frisk som, enligt liknelsen? | 0) En björk / 1) En vårdag / 2) En nötkärna / 3) Ett äpple
+spra-0165 [Som en …] Vad darrar man som, enligt liknelsen? | 0) Ett vasstrå / 1) Ett björklöv / 2) Ett asplöv / 3) Ett grässtrå
+spra-0166 [Het gröt] Vad gör den som ”går som katten kring het gröt”? | 0) Smyger runt i köket / 1) Tvekar inför ett köp / 2) Undviker att säga vad den menar / 3) Väntar på att maten ska svalna
+spra-0167 [Tabuord] Vilket djur kallades ulv innan noaordet tog över och blev det vanliga namnet? | 0) Lodjuret / 1) Järven / 2) Vargen / 3) Björnen
+spra-0168 [Noaord] Vad betyder ordet björn ursprungligen? | 0) Den starka / 1) Den bruna / 2) Den lurviga / 3) Honungsätaren
+spra-0169 [Tabuord] Vilket djur har i folktron kallats Mickel, för att det inte skulle komma och ta hönorna? | 0) Höken / 1) Vargen / 2) Mården / 3) Räven
+spra-0170 [Noaord] Vad är Jorum ett folkligt noaord för? | 0) Vargen / 1) Döden / 2) Djävulen / 3) Åskan
+spra-0171 [Tabuord] Vad kallade säljägare sälarna för att inte förstöra jaktlyckan? | 0) Fisk / 1) Gubbe / 2) Hund / 3) Gris
+spra-0172 [Ordens rötter] Vilken gud syftar ordet åska ursprungligen på? | 0) Frej / 1) Oden / 2) Balder / 3) Tor
+spra-0173 [Noaord] Vad betyder namnet Hin håle, ett noaord för Satan, ungefär? | 0) Den gamle / 1) Den svarte / 2) Den onde i hålet / 3) Den där hårde
+spra-0174 [Fredlös] Vad var en person som kallades ”varg i veum”? | 0) Präst / 1) Hövding / 2) Jägare / 3) Fredlös
+spra-0175 [Gamla yrken] Var kom knallarna, de kringvandrande gårdfarihandlarna, ursprungligen ifrån? | 0) Sjuhäradsbygden / 1) Bergslagen / 2) Tornedalen / 3) Roslagen
+spra-0176 [Yrken förr] Vad var en hökare? | 0) En detaljhandlare i livsmedel / 1) En skogvaktare / 2) En hovslagare / 3) En falkenerare
+spra-0177 [I köket] Vad var en smörgåsnisses huvuduppgift i restaurangköket? | 0) Att baka bröd / 1) Att komplettera smörgåsbordet / 2) Att diska / 3) Att servera öl
+spra-0178 [Gamla yrken] Vad kallades den del av lönen som en statare fick in natura, till exempel mjölk och spannmål? | 0) Undantag / 1) Stat / 2) Dagsverke / 3) Tionde
+spra-0179 [Gamla ord] Vad saknade en backstugusittare, till skillnad från en torpare? | 0) Jord att bruka / 1) Arbete / 2) Familj / 3) Kyrkogång
+spra-0180 [Yrken förr] Vad var en rättare på ett större jordbruk? | 0) En bokhållare / 1) En smed / 2) En förman / 3) En slaktare
+spra-0181 [Gamla yrken] Vid vilka byggen arbetade rallarna framför allt? | 0) Slottsbyggen / 1) Fartygsbyggen / 2) Kyrkbyggen / 3) Järnvägsbyggen
+spra-0182 [Ålderdomligt] Vad betydde ordet piga ursprungligen? | 0) Tjänare / 1) Hustru / 2) Mjölkerska / 3) Flicka
+spra-0183 [Yrken förr] Vad har fjärdingsmannen fått sitt namn efter? | 0) Att han fick en fjärdedels lön / 1) En fjärding brännvin / 2) Att han vaktade fyra socknar / 3) Häradets indelning i fjärdingar
+spra-0184 [Ordets ursprung] Efter vilken biblisk gestalt är ordet lasarett bildat? | 0) Lasaros / 1) Lot / 2) Levi / 3) Lukas
+spra-0185 [Förr i världen] Vad var en rotehjon i det gamla bondesamhället? | 0) En soldat som rotarna höll / 1) En präst på resa / 2) En dräng som skötte rotfrukterna / 3) En fattig som flyttades mellan gårdarna
+spra-0186 [Ur gamla tider] Vad förvarade man i en fatabur? | 0) Säd och mjöl / 1) Fat och tunnor med öl / 2) Kläder och dyrbar egendom / 3) Vapen och krut
+spra-0187 [Ordens rötter] Vad syftade brudloppet, som gett ordet bröllop, ursprungligen på? | 0) Bröllopsdansen / 1) Följet som ledsagade bruden / 2) En kapplöpning mellan friare / 3) Brudens flykt från fadern
+spra-0188 [Gamla ord] Vad var en frilla? | 0) En barnflicka / 1) En friare / 2) En brudtärna / 3) En bihustru
+spra-0189 [Ordets ursprung] Vilket latinskt ord, med betydelsen vetemjöl, har gett namn åt semlan? | 0) Simila / 1) Similis / 2) Semola / 3) Semen
+spra-0190 [Ålderdomligt] Vad är en åldfru vid ett slott? | 0) En kokerska / 1) En barnsköterska / 2) En hovdam / 3) En husföreståndare
+spra-0191 [Förr i världen] Vad var kramvaror? | 0) Leksaker / 1) Läkemedel / 2) Varor av ringa värde / 3) Smycken
+spra-0192 [Ur gamla tider] Vad betydde ordet gubbe från början? | 0) Gammal man / 1) Bonde / 2) Liten klump / 3) Farfar
+spra-0193 [Gamla ord] Vad syftade ordet kåk ursprungligen på? | 0) En mindre befästning / 1) En bastu / 2) Ett fattighus / 3) Ett stall
+spra-0194 [Bodar och plattor] Efter vilken bostadsminister har friggeboden fått sitt namn? | 0) Birgitta Dahl / 1) Birgit Friggebo / 2) Ulla Lindström / 3) Anna-Greta Leijon
+spra-0195 [Bodar och plattor] Vilken minister fick ge namn åt de husgrunder som göts i hast i slutet av 2006? | 0) Göran Persson / 1) Anders Borg / 2) Maud Olofsson / 3) Mats Odell
+spra-0196 [Lappen] Vilken biskop har gett namn åt brasklappen? | 0) Olaus Petri / 1) Hans Brask / 2) Gustav Trolle / 3) Laurentius Petri
+spra-0197 [Byxmode] Vad är ”gällivarehäng”? | 0) En fjällstuga / 1) En gungbräda / 2) Ett sätt att torka fisk / 3) Löst hängande byxor
+spra-0198 [Retorik] Vad är ett västgötaklimax? | 0) En stegring som slutar i ett antiklimax / 1) En dans från Västergötland / 2) En lokal fotbollsseger / 3) En berömd västgötsk utsiktspunkt
+spra-0199 [Grodor] Vad kallas ett dumt eller grovt felaktigt yttrande? | 0) En padda / 1) En groda / 2) En tuva / 3) En flugsvamp
+spra-0200 [Statistik] Vad kallas de fall, till exempel brott, som inträffar men aldrig syns i statistiken? | 0) Mörkertal / 1) Nolltal / 2) Skuggsiffror / 3) Blindtal
+spra-0201 [Möbelord] Vad är en pigtittare? | 0) En liten lådspegel / 1) Ett titthål i dörren / 2) En nyfiken granne / 3) En fönsterlucka
+spra-0202 [Nya ord] I vilket radioprogram myntades ordet hemester? | 0) Ring så spelar vi / 1) Spanarna / 2) Melodikrysset / 3) Sommar i P1
+spra-0203 [Nya ord] Vilket ord ströks ur Språkrådets nyordslista 2013 efter påtryckningar från Google? | 0) Sökmotorstyrd / 1) Ogooglebar / 2) Nätsökare / 3) Googla
+spra-0204 [Nya ord] Vad hette Karl XII:s hund, som gett namn åt nyordet pompekunskap? | 0) Snobben / 1) Pompe / 2) Tiras / 3) Caro
+spra-0205 [Dubbelt bär] Vilka två bär har slagits ihop i namnet blingon? | 0) Blåbär och tranbär / 1) Blåhallon och lingon / 2) Björnbär och lingon / 3) Blåbär och lingon
+spra-0206 [Sista kostymen] Vad är en träfrack i slangen? | 0) En dirigentpinne / 1) En gammal kostym / 2) En likkista / 3) En träsko
+spra-0207 [Ortnamn] Vad betyder ortnamnsleden -köping, som i Linköping och Norrköping? | 0) Fiskeläge / 1) Kyrkby / 2) Vadställe / 3) Handelsplats
+spra-0208 [Namn på kartan] Vad betydde -löv i skånska ortnamn som Eslöv och Arlöv ursprungligen? | 0) Arvedel / 1) Kyrkplats / 2) Lövskog / 3) Betesmark
+spra-0209 [Ortnamn] Vad betyder ortnamnsleden -lösa, som i Harlösa och Kastlösa? | 0) Glänta eller äng / 1) Vägskäl / 2) Sankmark / 3) Lösöre
+spra-0210 [Namn på kartan] Vilket gammalt verb ligger bakom ortnamnslederna -ryd och -röd? | 0) Rida / 1) Röja / 2) Rodna / 3) Ryta
+spra-0211 [Ortnamn] Vad betyder ortnamnsleden -torp i de flesta fall? | 0) Marknadsplats / 1) Fästning / 2) Kyrkogård / 3) Nybygge
+spra-0212 [Grannspråk] Vad betyder ordet by på danska? | 0) Socken / 1) Hamn / 2) Gård / 3) Stad
+spra-0213 [Samiska namn] Vad betyder förledet i Arvidsjaur, från umesamiskans Arviesjávvrrie? | 0) Arvids sjö / 1) Renarnas väg / 2) Den kalla / 3) Rikt givande
+spra-0214 [Namn på kartan] Vad betyder namnet Alvastra sannolikt? | 0) Alarnas stad / 1) Älvens strand / 2) Ål-fiskeplats / 3) Alvarets slut
+spra-0215 [På finlandssvenska] Vad kallas en kanelbulle på finlandssvenska? | 0) Kringel / 1) Örfil / 2) Pulla / 3) Bulla
+spra-0216 [Finlandssvenskt] Vad kallar finlandssvenskar den svenska semlan? | 0) Mandelbulle / 1) Gräddbulle / 2) Hetvägg / 3) Fastlagsbulle
+spra-0217 [Österut] Vad heter tomtebloss på finlandssvenska? | 0) Glödsticka / 1) Gnistpinne / 2) Julstjärna / 3) Sprakasticka
+spra-0218 [På finlandssvenska] Vad säger man på finlandssvenska i stället för syssling? | 0) Halvkusin / 1) Barnkusin / 2) Andrakusin / 3) Småkusin
+spra-0219 [Finlandssvenskt] Vilket instrument kallas hajdare på finlandssvenska? | 0) Dragspel / 1) Trumma / 2) Munspel / 3) Fiol
+spra-0220 [Österut] Vilket språk har gett finlandssvenskan ordet tjinuski för kola? | 0) Tyskan / 1) Finskan / 2) Ryskan / 3) Estniskan
+spra-0221 [På finlandssvenska] Vad kallar finlandssvenskar de svenskar som bor i Sverige? | 0) Storsvenskar / 1) Rikssvenskar / 2) Sverigefinnar / 3) Västsvenskar
+spra-0222 [Finlandssvenskt] Vad heter frivilligt gemensamt arbete, på norska dugnad, på finlandssvenska? | 0) Ating / 1) Gille / 2) Talko / 3) Byalag
+spra-0223 [Österut] Vad kallas en carport på finlandssvenska? | 0) Parkeringsbås / 1) Biltak / 2) Garageskärm / 3) Bilskjul
+spra-0224 [På göteborgska] Vad gör man med någon som man ”mular” eller ”gôrar” i Göteborg? | 0) Bjuder på fika / 1) Gnider snö i ansiktet / 2) Puttar i vattnet / 3) Retas med
+spra-0225 [Tionde vokalen] Vilket tecken används ofta för att återge ”svenskans tionde vokal”, som i gôtt? | 0) O med cirkumflex / 1) Å med accent / 2) O med trema / 3) U med ring
+spra-0226 [På göteborgska] Vilket genus har ordet apelsin i äldre göteborgska, som i stora delar av södra Sverige? | 0) Utrum / 1) Maskulinum / 2) Femininum / 3) Neutrum
+spra-0227 [På gotländska] Vad betyder det gotländska ordet rabbis? | 0) Vildkanin / 1) Lamm / 2) Råtta / 3) Igelkott
+spra-0228 [På dialekt] Vad är en homeja på en sydsvensk ladugård? | 0) En gödselstack / 1) En vattenho / 2) En takkupa för inkastning av hö / 3) En hönsstege
+spra-0229 [På dialekt] Vad kallas lokala traditionella dialekter i vardagligt tal i de norrländska kustlandskapen? | 0) Bygdska / 1) Lantmål / 2) Bondska / 3) Kustmål
+spra-0230 [På skånska] Vad är en fälad? | 0) En betesmark / 1) En fiskebod / 2) En väderkvarn / 3) En åkerren
+spra-0231 [På dialekt] Vad är en kont? | 0) En fiskeredskap / 1) En korg som bärs som ryggsäck / 2) En liten båt / 3) En sorts kaka
+spra-0232 [Hemliga språk] Vilka kringresande handlare använde förr det hemliga språket månsing? | 0) Skärslipare / 1) Rallarna / 2) Lumpsamlarna / 3) Knallarna
+spra-0233 [Lekspråk och slang] Vad betydde viting på månsing? | 0) En krona / 1) En tioöring / 2) En tjugofemöring / 3) En femtioöring
+spra-0234 [Hemliga språk] Vad betyder slangordet tjacka, som kommer från månsing? | 0) Låna / 1) Köpa / 2) Sälja / 3) Stjäla
+spra-0235 [Lekspråk och slang] Hur blir ordet kaffe på fikonspråket? | 0) Kaffikon fe / 1) Fiffe kakon / 2) Fikaffe kon / 3) Kokaffe fifon
+spra-0236 [Hemliga språk] Vilket ord har enligt NE:s ordbok via fikonspråket gett svenskan ordet fimp? | 0) Fyr / 1) Stump / 2) Pipa / 3) Tobak
+spra-0237 [Främmande ord] Vilket land har fått sitt namn från samma gamla germanska ord för det främmande som -välska i rotvälska? | 0) Venezuela / 1) Wien / 2) Valencia / 3) Wales
+spra-0238 [Slang] Vad betyder slangordet deg? | 0) Lögn / 1) Pengar / 2) Fylla / 3) Mat
+spra-0239 [Gamla månader] Vad kallades juli förr i Sverige? | 0) Skördemånad / 1) Sommarmånad / 2) Hömånad / 3) Höstmånad
+spra-0240 [Almanackan förr] Vad kallades oktober förr i Sverige? | 0) Slaktmånad / 1) Julmånad / 2) Höstmånad / 3) Vintermånad
+spra-0241 [Gamla månader] Vad kallades januari förr i Sverige? | 0) Hömånad / 1) Slaktmånad / 2) Torsmånad / 3) Gräsmånad
+spra-0242 [Almanackan förr] Vad kallades maj förr i Sverige? | 0) Blomstermånad / 1) Julmånad / 2) Hömånad / 3) Skördemånad
+spra-0243 [Gamla månader] Vad kallades november förr i Sverige? | 0) Torsmånad / 1) Hömånad / 2) Julmånad / 3) Vintermånad
+spra-0244 [Gammal stavning] Hur stavades ordet kväll ofta före 1889? | 0) Quell / 1) Cväll / 2) Kwäll / 3) Qväll
+spra-0245 [Gammal stavning] Vilken ecklesiastikminister drev igenom stavningsreformen 1906? | 0) Karl Staaff / 1) Fridtjuv Berg / 2) Hjalmar Branting / 3) Arvid Lindman
+spra-0246 [Gammal stavning] Vilken skånsk ort har gett namn åt företaget Ifö, med gammal stavning? | 0) Ivetofta / 1) Ystad / 2) Ingelstad / 3) Ivö
+spra-0247 [Språkhistoria] Vilket år räknas nysvenskan börja, då Nya testamentet för första gången översattes till svenska? | 0) 1397 / 1) 1541 / 2) 1526 / 3) 1611
+spra-0248 [Ordens rötter] Vilken hamnstad har gett namn åt verbet sjanghaja? | 0) Shanghai / 1) Singapore / 2) Hongkong / 3) Kanton
+spra-0249 [Lånord] Från vilket språk har svenskan fått ordet räls? | 0) Tyska / 1) Engelska / 2) Nederländska / 3) Franska
+spra-0250 [Inlånat] Vad gjorde man med öltunnorna vid taptot, enligt förklaringen till ordet tapto? | 0) Räknade dem / 1) Slog i tappen / 2) Rullade bort dem / 3) Fyllde på dem
+spra-0251 [Lånord] Vad betyder franskans réveiller, som har gett oss ordet revelj? | 0) Väcka / 1) Samlas / 2) Marschera / 3) Blåsa
+spra-0252 [Inlånat] Vad betyder grekiskans kathedra, som har gett oss ordet kateder? | 0) Lärare / 1) Tavla / 2) Stol / 3) Bok
+spra-0253 [Lånord] Vad betyder latinets vitrum, som har gett ordet vitrin? | 0) Ljus / 1) Skåp / 2) Glas / 3) Hylla
+spra-0254 [Inlånat] Från vilket språk lånade svenskan titeln fröken? | 0) Danska / 1) Medellågtyska / 2) Latin / 3) Franska
+spra-0255 [Ord om ord] Vad kallas ord som har funnits i språket sedan urminnes tider, till skillnad från lånord? | 0) Arvord / 1) Stamord / 2) Grundord / 3) Urord
+spra-0256 [Högsommar] Vad kallas rötmånaden också? | 0) Hunddagarna / 1) Kattveckorna / 2) Fruntimmersveckan / 3) Rövarveckan
+spra-0257 [På vägen] Vad är en färist? | 0) Ett galler i vägen som stoppar betesdjur / 1) En rastplats / 2) En vägbom vid tullen / 3) Ett farthinder
+spra-0258 [Verktygslådan] Vad kallas en syl med kantigt tvärsnitt? | 0) Stift / 1) Pinne / 2) Dorn / 3) Pryl
+spra-0259 [Småbarn] Varför kallas småbarnsåren för koltåldern? | 0) Barnen fick inte gå nära kolmilan / 1) Barnen åt kolgröt / 2) Barnen sov i kolbodar / 3) Barnen bar förr kolt, ett klänningsliknande plagg
+spra-0260 [Jaktord] Vilka djur gav namn åt harskramlan, som drevkarlar förr använde vid jakt? | 0) Rävar / 1) Fåglar / 2) Rådjur / 3) Harar
+spra-0261 [Trivselord] Vad är ett smultronställe i överförd betydelse? | 0) En liten trädgård / 1) En hemlig gömma / 2) En plats där man trivs särskilt / 3) En plats där det växer bär
+spra-0262 [Relationsord] Vad kallas en partner i ett parförhållande som man inte bor ihop med? | 0) Sambo / 1) Mambo / 2) Delbo / 3) Särbo

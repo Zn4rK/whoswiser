@@ -1,0 +1,250 @@
+kopa-0001 [Benknäckare] Vilket är människokroppens minsta ben? | 0) Stigbygeln / 1) Hammaren / 2) Städet / 3) Tungbenet
+kopa-0002 [Skallen] Vilket av skallens ben sitter rörligt med en led, så att vi kan tugga? | 0) Tinningbenet / 1) Överkäken / 2) Okbenet / 3) Underkäken
+kopa-0003 [Ryggraden] Hur många bröstkotor har människans ryggrad normalt? | 0) Tio / 1) Tolv / 2) Sju / 3) Fem
+kopa-0004 [Ryggraden] Hur många sammanvuxna kotor bildar korsbenet hos en vuxen människa? | 0) Två / 1) Sju / 2) Tre / 3) Fem
+kopa-0005 [Ord från myterna] Efter vilken gestalt i grekisk mytologi har den översta halskotan fått sitt namn? | 0) Prometheus / 1) Hermes / 2) Atlas / 3) Herakles
+kopa-0006 [Bröstkorgen] Vad kallas de två nedersta revbensparen, som inte fäster i bröstkorgens framsida? | 0) Sanna revben / 1) Halsrevben / 2) Korta revben / 3) Flytande revben
+kopa-0007 [Bröstkorgen] Hur många par revben fäster direkt i bröstbenet och kallas sanna revben? | 0) Tio / 1) Sju / 2) Fem / 3) Tolv
+kopa-0008 [Knät] Vilket ben är kroppens största sesamben, alltså ett ben som sitter inbäddat i en sena? | 0) Nyckelbenet / 1) Knäskålen / 2) Hälbenet / 3) Ärtbenet
+kopa-0009 [Nyfödd] Vad kallas de mjuka, bindvävstäckta luckorna i ett nyfött barns kranium? | 0) Bihålor / 1) Alveoler / 2) Suturer / 3) Fontaneller
+kopa-0010 [Benmärgen] Vilken sorts benmärg ersätter med åldern den röda benmärgen i armarnas och benens rörben? | 0) Brun benmärg / 1) Grå benmärg / 2) Gul benmärg / 3) Vit benmärg
+kopa-0011 [Benbyggarna] Vilka celler bryter ned benvävnad i skelettet? | 0) Fibroblaster / 1) Osteoklaster / 2) Kondrocyter / 3) Osteoblaster
+kopa-0012 [Handen] Hur många ben finns det i en människohand? | 0) 35 / 1) 19 / 2) 14 / 3) 27
+kopa-0013 [Handen] Av hur många små ben är handloven uppbyggd? | 0) Tolv / 1) Åtta / 2) Fyra / 3) Sex
+kopa-0014 [Foten] Vilket är det största av fotrotens ben? | 0) Språngbenet / 1) Båtbenet / 2) Tärningsbenet / 3) Hälbenet
+kopa-0015 [Leder] Vilken är människokroppens rörligaste led? | 0) Höftleden / 1) Axelleden / 2) Handleden / 3) Knäleden
+kopa-0016 [Leder] Vilken sorts led ger bara rörelse kring en axel, ungefär som en dörr? | 0) Sadelled / 1) Kulled / 2) Gångjärnsled / 3) Vridled
+kopa-0017 [Leder] Vad kallas de band av bindväv som håller ihop ben med andra ben i en led? | 0) Ledband / 1) Fascior / 2) Menisker / 3) Senor
+kopa-0018 [Knät] Vad heter de C-formade broskskivorna som dämpar stötar i knäleden? | 0) Menisker / 1) Korsband / 2) Diskar / 3) Bursor
+kopa-0019 [Brosk] Varför har brosk mycket dålig förmåga att läka? | 0) Det består av fett / 1) Det saknar blodkärl / 2) Det saknar kollagen / 3) Det saknar celler
+kopa-0020 [På latin] Vilket ben heter tibia på latin? | 0) Lårbenet / 1) Vadbenet / 2) Skenbenet / 3) Armbågsbenet
+kopa-0021 [På latin] Vilket ben heter humerus på latin? | 0) Strålbenet / 1) Nyckelbenet / 2) Överarmsbenet / 3) Skulderbladet
+kopa-0022 [På latin] Vad heter bröstbenet på latin? | 0) Pelvis / 1) Femur / 2) Scapula / 3) Sternum
+kopa-0023 [Underarmen] Vilket av underarmens två ben sitter på tummens sida? | 0) Vadbenet / 1) Nyckelbenet / 2) Strålbenet / 3) Armbågsbenet
+kopa-0024 [Bäckenet] Vilket ben utgör den breda, övre delen av höftbenet? | 0) Sittbenet / 1) Blygdbenet / 2) Korsbenet / 3) Tarmbenet
+kopa-0025 [Skelettet] Ungefär hur stor del av kroppsvikten utgör skelettet? | 0) Cirka 18 procent / 1) Cirka 50 procent / 2) Cirka 35 procent / 3) Cirka 5 procent
+kopa-0026 [Skelettet] Vilket kalciumhaltigt mineral ger skelettets benvävnad dess hårdhet? | 0) Dolomit / 1) Fluorit / 2) Kalcit / 3) Hydroxylapatit
+kopa-0027 [Underbenet] Vilket är det smalare och yttre av underbenets två långa ben? | 0) Lårbenet / 1) Vadbenet / 2) Skenbenet / 3) Språngbenet
+kopa-0028 [Ordets ursprung] Vad betyder det latinska ordet musculus, som gett oss ordet muskel? | 0) Litet hjärta / 1) Liten mus / 2) Starkt band / 3) Liten orm
+kopa-0029 [Musklerna] Vilken typ av muskelvävnad styrs inte av viljan och finns i väggarna på till exempel matstrupen och tarmarna? | 0) Hjärtmuskulatur / 1) Glatt muskulatur / 2) Tvärstrimmig muskulatur / 3) Skelettmuskulatur
+kopa-0030 [Armmusklerna] Vilken muskel på överarmens baksida rätar ut armen och är bicepsens motspelare? | 0) Latissimus dorsi / 1) Deltamuskeln / 2) Brachialis / 3) Triceps
+kopa-0031 [Benmusklerna] Vad heter den fyrhövdade muskeln på lårets framsida? | 0) Hamstrings / 1) Gastrocnemius / 2) Quadriceps / 3) Sartorius
+kopa-0032 [Benmusklerna] Var på kroppen sitter hamstringsmusklerna? | 0) På lårets baksida / 1) I nedre delen av ryggen / 2) På lårets framsida / 3) I vaden
+kopa-0033 [Axeln] Vilken muskel omger axeln och är skuldrans starkaste muskel? | 0) Trapezius / 1) Stora bröstmuskeln / 2) Biceps / 3) Deltamuskeln
+kopa-0034 [Axeln] Vad kallas gruppen av fyra muskler som håller överarmsbenets huvud på plats i axelleden? | 0) Hamstrings / 1) Bukpressen / 2) Skuldergördeln / 3) Rotatorkuffen
+kopa-0035 [Svenska kroppsord] Vilken muskel i övre delen av ryggen kallas även kappmuskeln? | 0) Trapezius / 1) Rhomboideus / 2) Deltamuskeln / 3) Latissimus dorsi
+kopa-0036 [Ansiktet] Vad heter den kraftiga tuggmuskel som går från kindknotan till underkäken och används för att bita ihop? | 0) Masseter / 1) Temporalis / 2) Buccinator / 3) Platysma
+kopa-0037 [Röda muskler] Vilket syrebindande protein i muskelvävnaden ger kött mycket av dess röda färg? | 0) Hemoglobin / 1) Kollagen / 2) Keratin / 3) Myoglobin
+kopa-0038 [Andningen] Vilken muskel är den viktigaste för att vi ska kunna andas? | 0) Trapezius / 1) Stora bröstmuskeln / 2) Mellangärdet / 3) Raka bukmuskeln
+kopa-0039 [Muskelkraft] Vilket protein svarar tillsammans med aktin för att musklerna kan dra ihop sig? | 0) Myosin / 1) Insulin / 2) Elastin / 3) Keratin
+kopa-0040 [Bröstet] Vilken är den största muskeln på överkroppens framsida? | 0) Stora bröstmuskeln / 1) Raka bukmuskeln / 2) Deltamuskeln / 3) Främre sågmuskeln
+kopa-0041 [Benmusklerna] Var sitter muskeln gastrocnemius? | 0) På underbenets baksida / 1) I nedre delen av ryggen / 2) På lårets framsida / 3) På överarmens baksida
+kopa-0042 [Blodet] Vilken metall sitter i hemoglobinets hemgrupp och binder syret? | 0) Koppar / 1) Magnesium / 2) Zink / 3) Järn
+kopa-0043 [I blodådrorna] Till ungefär hur stor del består blodplasma av vatten? | 0) 70 procent / 1) 90 procent / 2) 99 procent / 3) 50 procent
+kopa-0044 [I blodådrorna] Ungefär hur stor del av blodets volym utgörs av röda blodkroppar? | 0) Cirka 25 procent / 1) Cirka 75 procent / 2) Cirka 45 procent / 3) Cirka 10 procent
+kopa-0045 [Blodkroppar] Ungefär hur många röda blodkroppar finns i en kubikmillimeter blod? | 0) Omkring femhundra miljoner / 1) Omkring fem miljoner / 2) Omkring femhundratusen / 3) Omkring femtusen
+kopa-0046 [Blodkroppar] Hur många syremolekyler kan en enda hemoglobinmolekyl i blodet binda? | 0) Fyra / 1) Åtta / 2) Två / 3) En
+kopa-0047 [Blodgrupper] Personer med vilken blodgrupp saknar antikroppar inom AB0-systemet? | 0) B / 1) A / 2) 0 / 3) AB
+kopa-0048 [Blodgrupper] På vilket språk står O:et i blodgruppssystemet AB0 för 'utan antigen'? | 0) Franska / 1) Engelska / 2) Latin / 3) Tyska
+kopa-0049 [Blodtrycket] I vilken enhet mäts blodtryck traditionellt? | 0) Atmosfärer / 1) Bar / 2) Millimeter kvicksilver / 3) Pascal
+kopa-0050 [Blodtrycket] Vad kallas det övre värdet vid en blodtrycksmätning, trycket när hjärtat drar ihop sig? | 0) Venöst tryck / 1) Osmotiskt tryck / 2) Systoliskt tryck / 3) Diastoliskt tryck
+kopa-0051 [Blodkärlen] Vilken artär är den enda som normalt för syrefattigt blod? | 0) Lungartären / 1) Halsartären / 2) Aortan / 3) Lårartären
+kopa-0052 [Blodkärlen] Vilka vener är de enda som för syrerikt blod? | 0) Hålvenerna / 1) Njurvenerna / 2) Halsvenerna / 3) Lungvenerna
+kopa-0053 [Blodomloppet] Vilka stora vener för syrefattigt blod från kroppen in i hjärtats högra förmak? | 0) Portådrorna / 1) Kranskärlen / 2) Hålvenerna / 3) Lungvenerna
+kopa-0054 [Hjärtat] Vilken hjärtklaff passerar blodet på väg från vänster förmak till vänster kammare? | 0) Pulmonalisklaffen / 1) Trikuspidalklaffen / 2) Mitralisklaffen / 3) Aortaklaffen
+kopa-0055 [Hjärtat] Ungefär hur mycket väger en vuxen människas hjärta? | 0) 600–800 gram / 1) 50–100 gram / 2) 250–350 gram / 3) 1–1,5 kilo
+kopa-0056 [Hjärtat] Vad kallas de blodkärl som försörjer själva hjärtmuskeln med syrerikt blod? | 0) Kapillärer / 1) Kranskärl / 2) Halsartärer / 3) Lungvener
+kopa-0057 [Hjärtat] Vad kallas den hinna som omsluter hjärtat? | 0) Hjärtsäcken / 1) Bukhinnan / 2) Lungsäcken / 3) Hjärnhinnan
+kopa-0058 [Levern] Vilken stor ven för blod från matsmältningsorganen till levern? | 0) Hålvenen / 1) Portådern / 2) Njurvenen / 3) Lungvenen
+kopa-0059 [Halsen] Vilka artärer, en på var sida av halsen, försörjer hjärnan och ansiktet med syresatt blod? | 0) Kranskärlen / 1) Lungartärerna / 2) Nyckelbensvenerna / 3) Halsartärerna
+kopa-0060 [Hjärtat] I vilken av hjärtats kamrar är muskelväggen tjockast? | 0) Höger kammare / 1) Höger förmak / 2) Vänster kammare / 3) Vänster förmak
+kopa-0061 [Hjärtats el] Vilken del av hjärtats retledningssystem tar emot impulsen direkt efter sinusknutan? | 0) Hiska bunten / 1) Kranskärlen / 2) AV-knutan / 3) Purkinjefibrerna
+kopa-0062 [Immunförsvaret] Vad kallas det när en cell i immunförsvaret omsluter och äter upp en bakterie? | 0) Osmos / 1) Apoptos / 2) Mitos / 3) Fagocytos
+kopa-0063 [Ordets ursprung] Vad betyder makrofag, namnet på en cell i immunförsvaret? | 0) Storväktare / 1) Storvandrare / 2) Stordödare / 3) Storätare
+kopa-0064 [Vita blodkroppar] Vilken sorts vita blodkroppar är vanligast och utgör omkring 60 procent av alla vita blodkroppar? | 0) Lymfocyter / 1) Neutrofiler / 2) Eosinofiler / 3) Monocyter
+kopa-0065 [Vita blodkroppar] Var finns de allra flesta av kroppens vita blodkroppar? | 0) I vävnaderna utanför blodkärlen / 1) I magsäcken / 2) I blodkärlen / 3) I hjärtat
+kopa-0066 [Immunförsvaret] Vad kallas ett kroppsfrämmande ämne som framkallar en reaktion hos immunförsvaret och får kroppen att bilda antikroppar? | 0) Hormon / 1) Antibiotikum / 2) Antigen / 3) Enzym
+kopa-0067 [Allergi] Vilket ämne frisätts från mastcellerna vid en allergisk reaktion? | 0) Melatonin / 1) Insulin / 2) Histamin / 3) Kollagen
+kopa-0068 [Allergi] Vilken klass av antikroppar binder till mastceller och kan framkalla allergiska reaktioner? | 0) IgG / 1) IgA / 2) IgE / 3) IgM
+kopa-0069 [Inflammation] Vad betyder dolor, ett av inflammationens klassiska latinska kännetecken? | 0) Värme / 1) Svullnad / 2) Smärta / 3) Rodnad
+kopa-0070 [Mot virus] Vilket protein bildar kroppens celler som svar på angrepp av virus? | 0) Fibrin / 1) Interferon / 2) Insulin / 3) Keratin
+kopa-0071 [Kroppstemperatur] Över vilken kroppstemperatur brukar man räkna att en person har feber? | 0) 38 °C / 1) 39 °C / 2) 37 °C / 3) 40 °C
+kopa-0072 [Infektioner] Vad består var, alltså pus, huvudsakligen av? | 0) Fettceller / 1) Blodplättar / 2) Vita blodkroppar / 3) Röda blodkroppar
+kopa-0073 [Halsen] Vad heter halsmandlarna på fackspråk? | 0) Papiller / 1) Tonsiller / 2) Adenoider / 3) Alveoler
+kopa-0074 [Svensk forskning] Vid vilket lärosäte upptäcktes immunförsvarets NK-celler i mitten av 1970-talet? | 0) Uppsala universitet / 1) Karolinska institutet / 2) Lunds universitet / 3) Göteborgs universitet
+kopa-0075 [Hormoner] Vilket hormon från bukspottkörteln höjer blodsockret och verkar på motsatt sätt mot insulin? | 0) Adrenalin / 1) Tyroxin / 2) Melatonin / 3) Glukagon
+kopa-0076 [Körtlarna] Hur många bisköldkörtlar sitter vanligen vid en människas sköldkörtel? | 0) Tre / 1) Två / 2) En / 3) Fyra
+kopa-0077 [Körtlarna] Vilken körtel på hjärnans undersida styr många av kroppens andra hormonkörtlar? | 0) Sköldkörteln / 1) Tallkottkörteln / 2) Hypofysen / 3) Brässen
+kopa-0078 [Ordets ursprung] Vad betyder det grekiska ord som gett namn åt hormonerna? | 0) Som läker / 1) Som sätter i rörelse / 2) Som skyddar / 3) Som växer
+kopa-0079 [Hormoner] Vilket av sköldkörtelns viktigaste hormoner förkortas T4? | 0) Tymosin / 1) Tyroxin / 2) Testosteron / 3) Trijodtyronin
+kopa-0080 [Hormoner] I vilket organ bildas hormonet erytropoetin, EPO, som styr bildningen av röda blodkroppar? | 0) Mjälten / 1) Njurarna / 2) Levern / 3) Sköldkörteln
+kopa-0081 [Bukspottkörteln] Vad kallas cellklustren i bukspottkörteln som bildar insulin och glukagon? | 0) Peyerska plack / 1) Haverska kanaler / 2) Langerhanska öarna / 3) Purkinjefibrerna
+kopa-0082 [Hungerhormon] Vilket hormon, som bildas i magsäcken, stimulerar aptiten och ökar före måltider? | 0) Glukagon / 1) Gastrin / 2) Melatonin / 3) Ghrelin
+kopa-0083 [Svensk forskning] Vilken svensk läkarstudent beskrev bisköldkörtlarna hos människan på 1870-talet? | 0) Carl von Linné / 1) Olof Rudbeck / 2) Anders Retzius / 3) Ivar Sandström
+kopa-0084 [Stresshormoner] Vilken japansk kemist var först med att isolera hormonet adrenalin, år 1901? | 0) Kitasato Shibasaburo / 1) Umetaro Suzuki / 2) Jokichi Takamine / 3) Hideyo Noguchi
+kopa-0085 [Binjurarna] Vilket hormon från binjurebarken höjer blodtrycket genom att njurarna tar upp mer natrium? | 0) Aldosteron / 1) Melatonin / 2) Insulin / 3) Glukagon
+kopa-0086 [Matsmältningen] Ungefär hur lång är en vuxen människas matstrupe? | 0) 5 centimeter / 1) 25 centimeter / 2) 2 meter / 3) 1 meter
+kopa-0087 [I tarmen] Vad heter den första delen av tunntarmen, direkt efter magsäcken? | 0) Krumtarmen / 1) Tolvfingertarmen / 2) Tomtarmen / 3) Blindtarmen
+kopa-0088 [I tarmen] Tunntarmen består av tolvfingertarmen, tomtarmen och vilken tredje del? | 0) Blindtarmen / 1) Ändtarmen / 2) Krumtarmen / 3) Grovtarmen
+kopa-0089 [Magsäcken] Vad kallas magsäckens utgång, som leder vidare till tolvfingertarmen? | 0) Struplocket / 1) Nedre magmunnen / 2) Övre magmunnen / 3) Gallgången
+kopa-0090 [Magsäcken] Vilket enzym i magsäcken bryter ned proteiner från födan? | 0) Pepsin / 1) Laktas / 2) Amylas / 3) Lipas
+kopa-0091 [Gallan] Vilket organ tömmer ut galla i tolvfingertarmen när vi äter? | 0) Gallblåsan / 1) Urinblåsan / 2) Mjälten / 3) Bukspottkörteln
+kopa-0092 [Gallan] Vad gör gallsalterna med fettet i maten? | 0) Omvandlar det till socker / 1) Emulgerar det / 2) Bryter ned det till aminosyror / 3) Färgar det gult
+kopa-0093 [Blindtarmen] Var i buken sitter blindtarmen vanligen? | 0) Övre vänstra delen / 1) Nedre vänstra delen / 2) Nedre högra delen / 3) Övre högra delen
+kopa-0094 [I tarmen] Ungefär hur lång är tjocktarmen hos en människa? | 0) 8 meter / 1) 1,5 meter / 2) 30 centimeter / 3) 4 meter
+kopa-0095 [På fackspråk] Vad heter svalget på fackspråk? | 0) Esofagus / 1) Farynx / 2) Larynx / 3) Trakea
+kopa-0096 [I munnen] Människans saliv kommer främst från hur många par stora spottkörtlar? | 0) Tre / 1) Fem / 2) Fyra / 3) Två
+kopa-0097 [I munnen] Till ungefär hur stor del består saliv av vatten? | 0) 90 procent / 1) 99,5 procent / 2) 75 procent / 3) 50 procent
+kopa-0098 [Tarmfloran] Ungefär hur mycket väger tarmbakterierna hos en vuxen människa? | 0) Omkring fem kilo / 1) Omkring 100 gram / 2) Drygt ett kilo / 3) Några gram
+kopa-0099 [Tarmfloran] Vilket vitamin bidrar kolibakterierna i tarmen till att bilda? | 0) A-vitamin / 1) C-vitamin / 2) D-vitamin / 3) K-vitamin
+kopa-0100 [Kroppens latin] Vad heter ändtarmen på latin? | 0) Rectum / 1) Caecum / 2) Ileum / 3) Colon
+kopa-0101 [Bukspottkörteln] Bukspottkörteln skickar sina matsmältningsenzymer till vilken del av tarmen? | 0) Ändtarmen / 1) Tolvfingertarmen / 2) Tjocktarmen / 3) Blindtarmen
+kopa-0102 [Blåmärken] Vilket ämne ger blåmärken som håller på att försvinna deras gula färg? | 0) Bilirubin / 1) Melanin / 2) Karoten / 3) Keratin
+kopa-0103 [Luftvägarna] Vilken form har broskringarna som håller luftstrupen öppen? | 0) Helt slutna ringar / 1) Spiralformade / 2) Hästskoformade / 3) Stjärnformade
+kopa-0104 [Lungorna] Vad kallas den hinna som omsluter lungorna? | 0) Lungsäcken / 1) Hjärtsäcken / 2) Mellangärdet / 3) Bukhinnan
+kopa-0105 [Huvudet] Vad kallas hålrummen i skallbenet runt näsan, som kan bli inflammerade vid förkylning? | 0) Bihålor / 1) Fontaneller / 2) Alveoler / 3) Ventriklar
+kopa-0106 [Lungorna] Vad kallas den luftmängd man kan blåsa ut efter en maximal inandning? | 0) Residualvolym / 1) Tidalvolym / 2) Vitalkapacitet / 3) Syreskuld
+kopa-0107 [Njurarna] Vad kallas de rör som för urinen från njurarna till urinblåsan? | 0) Gallgångarna / 1) Urinledarna / 2) Urinrören / 3) Lymfkärlen
+kopa-0108 [Njurarna] Ungefär hur mycket urin kan en normal urinblåsa rymma utan problem? | 0) En deciliter / 1) En halv liter / 2) Tre liter / 3) Två liter
+kopa-0109 [Njurarna] Vilken form brukar njurarna beskrivas ha? | 0) Bönformade / 1) Stjärnformade / 2) Hästskoformade / 3) Päronformade
+kopa-0110 [Njurarna] Ungefär hur mycket urin producerar en vuxen människa per dygn? | 0) Tre deciliter / 1) Fem liter / 2) En och en halv liter / 3) Tio liter
+kopa-0111 [Läkarlatin] Vilket organ heter ren på latin, som i ordet renal? | 0) Lungan / 1) Mjälten / 2) Levern / 3) Njuren
+kopa-0112 [Cellen] Vilka små delar av cellen tillverkar proteiner av aminosyror? | 0) Centriolerna / 1) Lysosomerna / 2) Ribosomerna / 3) Mitokondrierna
+kopa-0113 [Cellen] Vilken organell bryter ned bakterier och uttjänta cellbitar inne i cellen? | 0) Kloroplasten / 1) Cellkärnan / 2) Lysosomen / 3) Ribosomen
+kopa-0114 [Cellen] Vilken organell fungerar som cellens sorterings- och transportcentral för proteiner? | 0) Golgiapparaten / 1) Cellkärnan / 2) Ribosomen / 3) Lysosomen
+kopa-0115 [Cellen] I vilken del av cellen finns huvuddelen av arvsmassan? | 0) Ribosomerna / 1) Cellkärnan / 2) Cytoplasman / 3) Cellmembranet
+kopa-0116 [Under mikroskopet] Vem myntade ordet cell år 1665, efter att ha studerat kork i mikroskop? | 0) Isaac Newton / 1) Robert Boyle / 2) Antonie van Leeuwenhoek / 3) Robert Hooke
+kopa-0117 [Under mikroskopet] Vilka två forskare formulerade cellteorin 1838–1839? | 0) Robert Bunsen och Gustav Kirchhoff / 1) Matthias Schleiden och Theodor Schwann / 2) Rudolf Virchow och Robert Koch / 3) Louis Pasteur och Claude Bernard
+kopa-0118 [Celldelning] Vad heter vanlig celldelning, där en cell blir två likadana dotterceller? | 0) Mutation / 1) Mitos / 2) Meios / 3) Osmos
+kopa-0119 [Celldelning] Vad kallas den typ av celldelning som skapar könsceller? | 0) Meios / 1) Mitos / 2) Osmos / 3) Fagocytos
+kopa-0120 [Genetiska koden] Av hur många kvävebaser består ett kodon i den genetiska koden? | 0) Tre / 1) Sex / 2) Två / 3) Fyra
+kopa-0121 [Genetiska koden] Vad står bokstaven U för bland kvävebaserna i RNA? | 0) Urokinas / 1) Ubikinon / 2) Urea / 3) Uracil
+kopa-0122 [Arvsmassan] Vilket år avslutades Human Genome Project, som kartlade människans arvsmassa? | 0) 1995 / 1) 2010 / 2) 2003 / 3) 2000
+kopa-0123 [Arvsmassan] Vad kallas kromosomernas ändar, som förkortas vid celldelningar? | 0) Telomerer / 1) Kromatider / 2) Centromerer / 3) Ribosomer
+kopa-0124 [Arvsmassan] Vad kallas en av flera alternativa varianter av samma gen? | 0) Allel / 1) Kodon / 2) Kromatid / 3) Genom
+kopa-0125 [Kromosomer] Vilken kromosom finns i tre exemplar vid Downs syndrom? | 0) Kromosom 21 / 1) X-kromosomen / 2) Kromosom 1 / 3) Kromosom 7
+kopa-0126 [Huden] Vad kallas hudens mellersta skikt, under överhuden? | 0) Underhuden / 1) Slemhinnan / 2) Hornlagret / 3) Läderhuden
+kopa-0127 [Huden] Vilka körtlar i huden avsöndrar fett som håller huden mjuk och vattenavvisande? | 0) Lymfkörtlarna / 1) Spottkörtlarna / 2) Svettkörtlarna / 3) Talgkörtlarna
+kopa-0128 [Svettigt] Var på kroppen finns det inga svettkörtlar alls? | 0) I pannan / 1) I handflatorna / 2) På läpparna / 3) På fotsulorna
+kopa-0129 [Huden] Vilka celler i huden bildar pigmentet melanin? | 0) Fibroblaster / 1) Osteoblaster / 2) Melanocyter / 3) Keratinocyter
+kopa-0130 [Håret] Ungefär hur många hårstrån tappar man normalt per dag? | 0) Upp till 10 000 / 1) Upp till 1 000 / 2) Upp till 100 / 3) Upp till 10
+kopa-0131 [Huden] Ungefär hur stor yta har huden hos en vuxen människa? | 0) Mellan 5 och 6 kvadratmeter / 1) Mellan 0,5 och 1 kvadratmeter / 2) Mellan 10 och 12 kvadratmeter / 3) Mellan 1,5 och 2 kvadratmeter
+kopa-0132 [Tänderna] I vilken ålder brukar visdomständerna komma fram? | 0) Mellan 18 och 26 år / 1) Mellan 35 och 45 år / 2) Mellan 6 och 8 år / 3) Mellan 10 och 12 år
+kopa-0133 [Tänderna] Vilket nummer har visdomstanden, räknat från mitten av käken? | 0) Tio / 1) Fem / 2) Sex / 3) Åtta
+kopa-0134 [Hos tandläkaren] Vad kallas läran om tänder? | 0) Osteologi / 1) Odontologi / 2) Otologi / 3) Ortodonti
+kopa-0135 [Hos tandläkaren] Vilken bakterie är en av de främsta orsakerna till karies? | 0) Escherichia coli / 1) Streptococcus mutans / 2) Helicobacter pylori / 3) Staphylococcus aureus
+kopa-0136 [Läkarlatin] Vilket organ heter pulmo på latin? | 0) Njuren / 1) Levern / 2) Lungan / 3) Mjälten
+kopa-0137 [Grekiska rötter] Det grekiska ordet hepar syftar på vilket organ? | 0) Levern / 1) Mjälten / 2) Njuren / 3) Hjärtat
+kopa-0138 [Grekiska rötter] Vilket organ heter gaster på grekiska? | 0) Gallblåsan / 1) Magsäcken / 2) Strupen / 3) Tunntarmen
+kopa-0139 [Grekiska rötter] Vilket organ heter splen på grekiska? | 0) Mjälten / 1) Bukspottkörteln / 2) Levern / 3) Lungan
+kopa-0140 [Läkarlatin] Vilken del av kroppen heter thorax på latin? | 0) Buken / 1) Bröstkorgen / 2) Bäckenet / 3) Skallen
+kopa-0141 [Före födseln] Ungefär hur många veckor varar en genomsnittlig graviditet? | 0) 48 veckor / 1) 40 veckor / 2) 36 veckor / 3) 30 veckor
+kopa-0142 [Före födseln] Vad är naveln ett ärr efter? | 0) Bukhinnan / 1) Navelsträngen / 2) Mellangärdet / 3) Fosterhinnan
+kopa-0143 [Före födseln] Vad heter moderkakan på latin? | 0) Placenta / 1) Amnion / 2) Embryo / 3) Uterus
+kopa-0144 [Kroppens rekord] Vilken cell brukar räknas som människans största? | 0) Hudcellen / 1) Levercellen / 2) Äggcellen / 3) Den vita blodkroppen
+kopa-0145 [Håret] Ungefär hur mycket växer håret på huvudet på en månad? | 0) Ungefär 1 centimeter / 1) Ungefär 5 centimeter / 2) Ungefär 10 centimeter / 3) Ungefär 1 millimeter
+kopa-0146 [Blodet] Vad kallas blodbrist med ett fackord? | 0) Leukemi / 1) Hemofili / 2) Trombos / 3) Anemi
+kopa-0147 [Kroppstemperatur] Vad kallas det när kroppstemperaturen blir för låg? | 0) Hypoxi / 1) Hypertermi / 2) Hypotermi / 3) Hypotoni
+kopa-0148 [Kroppstemperatur] Vad gör kroppen för att öka sin värmeproduktion när den börjar bli nedkyld? | 0) Huttrar / 1) Gäspar / 2) Nyser / 3) Svettas
+kopa-0149 [Före födseln] Vad kallas vätskan som omger fostret i livmodern? | 0) Lymfa / 1) Fostervatten / 2) Ledvätska / 3) Blodplasma
+kopa-0150 [Före födseln] Vad består fostervattnet till största delen av senare under graviditeten? | 0) Fostrets urin / 1) Lymfa / 2) Moderns blodplasma / 3) Saltvatten från moderkakan
+kopa-0151 [Kroppens balans] Vad kallas kroppens förmåga att hålla ett stabilt inre tillstånd, till exempel jämn temperatur? | 0) Metabolism / 1) Homeostas / 2) Osmos / 3) Diffusion
+kopa-0152 [Cellen] Vad kallas cellens yttre avgränsning mot omvärlden? | 0) Kromosomen / 1) Cytoplasman / 2) Cellkärnan / 3) Cellmembranet
+kopa-0153 [Blodkärlen] Vad kallas de blodkärl som leder blodet bort från hjärtat? | 0) Artärer / 1) Lymfkärl / 2) Vener / 3) Kapillärer
+kopa-0154 [I tarmen] Vilken är matsmältningskanalens längsta del? | 0) Tunntarmen / 1) Tjocktarmen / 2) Matstrupen / 3) Magsäcken
+kopa-0155 [Kroppens kemi] Vad kallas de proteiner som påskyndar kemiska reaktioner i kroppen? | 0) Antikroppar / 1) Vitaminer / 2) Enzymer / 3) Hormoner
+kopa-0156 [Hormoner] Vilket av kroppens organsystem insöndrar hormoner? | 0) Lymfsystemet / 1) Perifera nervsystemet / 2) Endokrina systemet / 3) Immunsystemet
+kopa-0157 [Handen] Hur många falanger, alltså små rörben, har vart och ett av fingrarna utom tummen? | 0) Fem / 1) Fyra / 2) Två / 3) Tre
+kopa-0158 [Före födseln] Ungefär hur många veckor efter befruktningen börjar ett människoembryo kallas foster? | 0) 30 veckor / 1) 20 veckor / 2) 8–9 veckor / 3) 2–3 veckor
+kopa-0159 [Ryggraden] Vad skyddas av ryggraden, inne i dess benkanal? | 0) Ryggmärgen / 1) Lillhjärnan / 2) Ischiasnerven / 3) Stora kroppspulsådern
+kopa-0160 [Svenska kroppsord] Vad kallas skenbenet även i vardagligt svenskt tal? | 0) Språngbenet / 1) Smalbenet / 2) Fotbenet / 3) Vadbenet
+kopa-0161 [Nordisk forskning] Vilken dansk läkare publicerade upptäckten av människans lymfsystem före svensken Olof Rudbeck? | 0) Nicolaus Steno / 1) Ole Rømer / 2) Thomas Bartholin / 3) Niels Finsen
+kopa-0162 [Luftvägarna] Vad kallas de stora luftrör som förgrenar sig från luftstrupens nedre ände? | 0) Alveoler / 1) Bihålor / 2) Kapillärer / 3) Bronker
+kopa-0163 [Blodkroppar] Vilka blodceller har som uppgift att frakta syre till kroppens celler? | 0) Röda blodkroppar / 1) Lymfocyter / 2) Blodplättar / 3) Vita blodkroppar
+kopa-0164 [På latin] Vad heter lårbenet på latin? | 0) Tibia / 1) Femur / 2) Humerus / 3) Fibula
+kopa-0165 [Armmusklerna] Vad kallas muskler som verkar åt motsatt håll, som biceps och triceps? | 0) Synergister / 1) Sfinktrar / 2) Antagonister / 3) Fascior
+kopa-0166 [Sårläkning] Vilket protein bildar ett nätverk av trådar när blodet levrar sig i ett sår? | 0) Keratin / 1) Kollagen / 2) Myosin / 3) Fibrin
+kopa-0167 [Blåmärken] Vilka blodkärl brister när man får ett blåmärke? | 0) Kranskärl / 1) Lymfkärl / 2) Stora artärer / 3) Kapillärer
+kopa-0168 [Ärftlighet] Via vilken kromosom ärvs blödarsjuka, hemofili? | 0) X-kromosomen / 1) Kromosom 1 / 2) Y-kromosomen / 3) Kromosom 21
+kopa-0169 [Svettigt] Vad är det som egentligen ger svett dess dåliga lukt? | 0) Fettet i svetten / 1) Salterna i svetten / 2) Mikrober som bryter ned svetten / 3) Stresshormoner i svetten
+kopa-0170 [Benmärgen] Var bildas de röda blodkropparna hos en vuxen människa? | 0) I njurarna / 1) I mjälten / 2) I levern / 3) I benmärgen
+kopa-0171 [Svensk vardag] Hur mycket blod rymmer varje påse vid en vanlig blodgivning i Sverige? | 0) 1 liter / 1) 2 liter / 2) 4,5 deciliter / 3) 1 deciliter
+kopa-0172 [Skelettet] Vad heter benskörhet med ett fackord? | 0) Artros / 1) Osteoporos / 2) Skolios / 3) Reumatism
+kopa-0173 [Hos tandläkaren] Vad bildas när plack på tänderna förkalkas? | 0) Dentin / 1) Emalj / 2) Karies / 3) Tandsten
+kopa-0174 [Luftvägarna] Vad kallas de hårliknande utskotten i luftstrupen som för bort slem och partiklar? | 0) Mikrovilli / 1) Papiller / 2) Flimmerhår / 3) Tarmludd
+kopa-0175 [Befruktningen] Vad kallas den första cell som bildas när ett ägg och en spermie förenas? | 0) Zygot / 1) Blastocyst / 2) Gamet / 3) Morula
+kopa-0176 [Kromosomer] Hur många kromosomer finns det i en mänsklig äggcell? | 0) 12 / 1) 92 / 2) 23 / 3) 46
+kopa-0177 [Halsen] Var i kroppen sitter sköldkörteln? | 0) Ovanpå njurarna / 1) I halsen / 2) Bakom magsäcken / 3) I bröstet
+kopa-0178 [Ryggen] Vad kallas det platta, triangulära benet på bröstkorgens baksida, vid axeln? | 0) Korsbenet / 1) Skulderbladet / 2) Nyckelbenet / 3) Bröstbenet
+kopa-0179 [Ryggraden] Vad kallas de stötdämpande skivorna mellan ryggkotorna? | 0) Senskivor / 1) Menisker / 2) Fontaneller / 3) Mellankotskivor
+kopa-0180 [Blodet] Vad kallas vätskan som blir kvar när blodet har fått levra sig och koaglet tagits bort? | 0) Lymfa / 1) Galla / 2) Serum / 3) Plasma
+kopa-0181 [Vitaminer] Brist på vilket vitamin orsakar rakit, även kallad engelska sjukan? | 0) D-vitamin / 1) B12-vitamin / 2) C-vitamin / 3) A-vitamin
+kopa-0182 [Blodsocker] Vilket hormon kan bukspottkörteln inte bilda tillräckligt av vid typ 1-diabetes? | 0) Glukagon / 1) Adrenalin / 2) Tyroxin / 3) Insulin
+kopa-0183 [Ordets ursprung] Vad betyder det grekiska ord som gett namn åt anatomin? | 0) Skära upp / 1) Se inuti / 2) Bygga ihop / 3) Räkna ben
+kopa-0184 [Vetenskapen] Vad studerar man inom fysiologin? | 0) Hur levande organismer fungerar / 1) Hur sjukdomar sprids / 2) Hur läkemedel tillverkas / 3) Hur organismer är uppbyggda
+kopa-0185 [Vetenskapen] Vad kallas läran om celler? | 0) Serologi / 1) Osteologi / 2) Histologi / 3) Cytologi
+kopa-0186 [Ryggen] Vad kallas det när ryggraden är krökt åt sidan? | 0) Skolios / 1) Ischias / 2) Osteoporos / 3) Artros
+kopa-0187 [Blodkärlen] Vad kallas en blodpropp med ett fackord? | 0) Anemi / 1) Trombos / 2) Ödem / 3) Aneurysm
+kopa-0188 [Hjärtat] Vad kallas hjärtats två övre hjärtrum? | 0) Klaffar / 1) Förmak / 2) Kammare / 3) Bihålor
+kopa-0189 [Levern] Var i kroppen sitter levern? | 0) Högst upp i buken på höger sida / 1) Bakom hjärtat i bröstkorgen / 2) Längst ned i buken på vänster sida / 3) Högst upp i buken på vänster sida
+kopa-0190 [Allergi] Vad kallas ett ämne som ger en allergisk reaktion? | 0) Antikropp / 1) Antibiotikum / 2) Allergen / 3) Antihistamin
+kopa-0191 [Lymfsystemet] Var i kroppen finns stora ansamlingar av lymfknutor? | 0) I hjärtat och lungorna / 1) I armhålorna och ljumskarna / 2) I knäna och armbågarna / 3) I fingrarna och tårna
+kopa-0192 [Arvsmassan] Vad kallas förändringar i cellernas arvsmassa, till exempel efter kopieringsfel? | 0) Mitoser / 1) Allergier / 2) Mutationer / 3) Meioser
+kopa-0193 [Cellbiologi] Vad kallas de ospecialiserade celler som kan mogna till flera olika celltyper? | 0) Gliaceller / 1) Könsceller / 2) Stamceller / 3) Fettceller
+kopa-0194 [Cellens liv] Vad kallas programmerad celldöd? | 0) Mitos / 1) Apoptos / 2) Osmos / 3) Nekros
+kopa-0195 [Hjärtats el] Vad registrerar man med ett EKG? | 0) Hjärnans elektriska aktivitet / 1) Blodets sockerhalt / 2) Hjärtats elektriska aktivitet / 3) Lungornas syreupptag
+kopa-0196 [Arvsmassan] Vad kallas en organisms samtliga gener med ett fackord? | 0) Kromosom / 1) Genom / 2) Allel / 3) Kodon
+kopa-0197 [Ryggen] Vilken muskel kallas breda ryggmuskeln? | 0) Erector spinae / 1) Rhomboideus / 2) Latissimus dorsi / 3) Trapezius
+kopa-0198 [Njurarna] Till vilket ämne omvandlar kroppen giftig ammoniak, innan den lämnar oss med urinen? | 0) Urea / 1) Kreatinin / 2) Bilirubin / 3) Urinsyra
+kopa-0199 [Skelettet] Vad kallas den tunna, nervrika hinna som omger benen? | 0) Ledkapseln / 1) Lungsäcken / 2) Benhinnan / 3) Hjärnhinnan
+kopa-0200 [Cellbiologi] Vad kallas cellens innehåll av cytosol och organeller innanför cellmembranet? | 0) Kromatinet / 1) Kärnmembranet / 2) Cellväggen / 3) Cytoplasman
+kopa-0201 [Tänderna] Vad kallas de bakre kindtänderna med ett fackord? | 0) Kaniner / 1) Premolarer / 2) Molarer / 3) Incisiver
+kopa-0202 [Lungorna] Varför är vänster lunga något mindre än den högra? | 0) Magsäcken tar plats / 1) Levern tar plats / 2) Hjärtat tar plats / 3) Mjälten tar plats
+kopa-0203 [Immunförsvaret] Vad kallas sjukdomar där kroppen bildar antikroppar mot sina egna friska vävnader? | 0) Ärftliga sjukdomar / 1) Bristsjukdomar / 2) Autoimmuna sjukdomar / 3) Allergiska sjukdomar
+kopa-0204 [Leder] Vad kallas den vanliga ledsjukdom där brosket i lederna bryts ned? | 0) Artros / 1) Skolios / 2) Ischias / 3) Osteoporos
+kopa-0205 [Knät] I vilken led sitter korsbanden? | 0) Fotleden / 1) Höftleden / 2) Axelleden / 3) Knäleden
+kopa-0206 [Svenska kroppsord] Vad är sendrag ett folkligt ord för? | 0) Stukning / 1) Kramp / 2) Träningsvärk / 3) Senskada
+kopa-0207 [På fackspråk] Vad heter struphuvudet på fackspråk? | 0) Farynx / 1) Epiglottis / 2) Trakea / 3) Larynx
+kopa-0208 [Huden] Vilket av hudens tre huvudskikt består mestadels av fett? | 0) Underhuden / 1) Slemhinnan / 2) Läderhuden / 3) Överhuden
+kopa-0209 [Körtlarna] Vad kallas det när sköldkörteln är förstorad? | 0) Struma / 1) Anemi / 2) Ödem / 3) Skolios
+kopa-0210 [Kloner] Vilka människor är naturliga kloner av varandra? | 0) Kusiner / 1) Tvåäggstvillingar / 2) Enäggstvillingar / 3) Helsyskon
+kopa-0211 [Dubbelspiralen] Vilket socker ingår i DNA-molekylens byggstenar? | 0) Fruktos / 1) Deoxiribos / 2) Glukos / 3) Ribos
+kopa-0212 [Kromosomer] Vad kallas de strukturer i cellen som innehåller långa trådar av DNA? | 0) Kromosomer / 1) Mitokondrier / 2) Lysosomer / 3) Ribosomer
+kopa-0213 [Stresshormoner] Vilket hormon gör kroppen redo att fly eller kämpa när den hotas av fara? | 0) Insulin / 1) Oxytocin / 2) Adrenalin / 3) Melatonin
+kopa-0214 [Kroppens balans] Vad kallas kroppens reglering av sin egen temperatur? | 0) Metabolism / 1) Osmoreglering / 2) Termoreglering / 3) Fotosyntes
+kopa-0215 [Ansiktet] Vilket ben bildar kindknotan? | 0) Tinningbenet / 1) Näsbenet / 2) Kilbenet / 3) Okbenet
+kopa-0216 [Lymfsystemet] Vad kallas den färglösa vätska som läcker ut ur blodet och förs tillbaka i lymfkärlen? | 0) Galla / 1) Plasma / 2) Lymfa / 3) Serum
+kopa-0217 [Handen] Vad skiljer tummen från de andra fingrarna? | 0) Den saknar leder / 1) Den är motsättlig / 2) Den har tre falanger / 3) Den saknar nagel
+kopa-0218 [Skallen] Vad kallas de styva, sicksackformade lederna som håller ihop skallens ben? | 0) Fontaneller / 1) Suturer / 2) Synapser / 3) Menisker
+kopa-0219 [Blodomloppet] Vilket av hjärtats fyra rum pumpar ut blodet till lungorna? | 0) Höger kammare / 1) Höger förmak / 2) Vänster förmak / 3) Vänster kammare
+kopa-0220 [Stresshormoner] Vilket stresshormon har i lätt förhöjda nivåer en inflammationshämmande effekt? | 0) Adrenalin / 1) Insulin / 2) Kortisol / 3) Melatonin
+kopa-0221 [I tarmen] Vad är en av tjocktarmens viktigaste uppgifter? | 0) Att ta upp vatten och natrium / 1) Att bilda galla / 2) Att bryta ned protein med pepsin / 3) Att bilda insulin
+kopa-0222 [Ärftlighet] Vad kallas ett anlag som bara visar sig om man har ärvt det från båda föräldrarna? | 0) Somatiskt / 1) Dominant / 2) Recessivt / 3) Kodominant
+kopa-0223 [Ärftlighet] Vad kallas en individ som har två likadana alleler av en gen? | 0) Haploid / 1) Homozygot / 2) Hybrid / 3) Heterozygot
+kopa-0224 [Blodet] Vad kallas blodets vätska när blodkropparna har tagits bort? | 0) Blodplasma / 1) Lymfa / 2) Vävnadsvätska / 3) Galla
+kopa-0225 [Armmusklerna] Vilken muskel på överarmens framsida har som främsta uppgift att böja armbågen? | 0) Trapezius / 1) Triceps / 2) Biceps / 3) Deltamuskeln
+kopa-0226 [Andningen] Ungefär hur mycket luft andas en människa under ett dygn? | 0) 10–20 kubikmeter / 1) 1–2 kubikmeter / 2) 100–200 liter / 3) 100–200 kubikmeter
+kopa-0227 [Hård träning] Vilken syra bildas i musklerna vid syrebrist och ansågs förr orsaka muskelsmärta vid hård ansträngning? | 0) Saltsyra / 1) Citronsyra / 2) Mjölksyra / 3) Urinsyra
+kopa-0228 [Organens plats] Var i bukhålan sitter mjälten? | 0) Till vänster, under revbenen / 1) Mitt i bäckenet / 2) Bakom urinblåsan / 3) Till höger, under revbenen
+kopa-0229 [Organens plats] Bukspottkörteln ligger i buken bakom vilket organ? | 0) Hjärtat / 1) Magsäcken / 2) Levern / 3) Urinblåsan
+kopa-0230 [Gallan] Vilken form brukar gallblåsan beskrivas ha? | 0) Hästskoformad / 1) Päronformad / 2) Bönformad / 3) Stjärnformad
+kopa-0231 [Andningen] Vad händer med koldioxidhalten i blodet när man hyperventilerar? | 0) Den är oförändrad / 1) Den stiger / 2) Den fördubblas / 3) Den sjunker
+kopa-0232 [Vävnader] Hur många grundläggande typer av vävnad brukar man klassiskt dela in människokroppen i? | 0) Tio / 1) Fyra / 2) Två / 3) Sex
+kopa-0233 [Vävnader] Vad kallas den typ av vävnad som täcker kroppens ytor? | 0) Epitel / 1) Brosk / 2) Bindväv / 3) Muskelvävnad
+kopa-0234 [Njurarna] Ungefär hur stor är en njure? | 0) Som en vattenmelon / 1) Som en ärta / 2) Som en fotboll / 3) Som en knytnäve
+kopa-0235 [Organens plats] Var i kroppen sitter brässen? | 0) Bredvid njurarna / 1) Under levern / 2) Bakom tungan / 3) Bakom bröstbenet
+kopa-0236 [Gallan] Vilken färg har galla? | 0) Gul- eller grönaktig / 1) Röd / 2) Blå / 3) Vit
+kopa-0237 [Blodsocker] Vad kallas låg blodsockerhalt med ett fackord? | 0) Hyperglykemi / 1) Hypotoni / 2) Hypoglykemi / 3) Hypotermi
+kopa-0238 [Befruktningen] Vad kallas könsceller, som ägg och spermier, med ett fackord? | 0) Stamceller / 1) Gameter / 2) Somatiska celler / 3) Zygoter
+kopa-0239 [Luftvägarna] Vad kallas luftvägarnas minsta förgreningar, som slutar i lungblåsorna? | 0) Bihålor / 1) Bronker / 2) Bronkioler / 3) Kapillärer
+kopa-0240 [Ryggraden] Ungefär hur många kotor består människans ryggrad av? | 0) 50–52 / 1) 32–34 / 2) 12–14 / 3) 20–22
+kopa-0241 [Musklerna] Vad kallas de ringformade slutarmuskler som reglerar till exempel urinens utflöde? | 0) Sfinktrar / 1) Fascior / 2) Senor / 3) Menisker
+kopa-0242 [Ord från myterna] Efter vilken grekisk hjälte har hälsenan fått sitt andra namn? | 0) Akilles / 1) Odysseus / 2) Herakles / 3) Perseus
+kopa-0243 [Skelettet] Vad kallas ett benbrott med ett fackord? | 0) Luxation / 1) Distorsion / 2) Kontusion / 3) Fraktur
+kopa-0244 [Blodprov] Vad mäter man när man tar ett blodvärde, Hb? | 0) Blodets pH / 1) Blodsockerhalten / 2) Halten hemoglobin i blodet / 3) Antalet vita blodkroppar
+kopa-0245 [Blodomloppet] Vad kallas blodets väg från hjärtats vänstra kammare ut till kroppens celler och tillbaka? | 0) Portakretsloppet / 1) Lymfkretsloppet / 2) Stora kretsloppet / 3) Lilla kretsloppet
+kopa-0246 [Hjärtslaget] Vad kallas hjärtats fyllnadsfas, när blodet strömmar in i kamrarna? | 0) Systole / 1) Fibrillering / 2) Diastole / 3) Arytmi
+kopa-0247 [Skador] Vad kallas en stukning med ett fackord? | 0) Kontusion / 1) Distorsion / 2) Fraktur / 3) Luxation
+kopa-0248 [Kroppens latin] Vad heter skallen på latin? | 0) Cranium / 1) Cortex / 2) Costa / 3) Caput
+kopa-0249 [Huden] I hur många huvudskikt brukar huden delas in? | 0) Sju / 1) Tre / 2) Två / 3) Fem
+kopa-0250 [Organens plats] Var i bröstkorgen sitter hjärtat? | 0) Längst ut till vänster, under armen / 1) Till höger, ovanför levern / 2) Bakom ryggraden / 3) Mellan lungorna, något åt vänster

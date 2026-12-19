@@ -1,0 +1,250 @@
+tvsb-0001 [Tv-premiär] Vilken amerikansk komediserie visades redan när svensk tv startade officiellt 1956? | 0) Lassie / 1) I Love Lucy / 2) Bonanza / 3) Perry Mason
+tvsb-0002 [Kanal två] Vilket år fick Sverige sin andra tv-kanal, TV2? | 0) 1979 / 1) 1975 / 2) 1962 / 3) 1969
+tvsb-0003 [I färg] Vilket datum 1970 inleddes officiellt färg-tv-sändningar i Sverige? | 0) 1 januari / 1) 1 april / 2) 1 maj / 3) 6 juni
+tvsb-0004 [Kommersiell start] Från vilken stad sändes TV3 via satellit när kanalen startade 1987? | 0) Amsterdam / 1) London / 2) Köpenhamn / 3) Luxemburg
+tvsb-0005 [Tv-pionjärer] Vilket evenemang direktsändes 1950 i det som räknas som tv:ns första praktiska framträdande i Sverige? | 0) Kungens jultal / 1) Luciafirandet på Skansen / 2) Nobelprisutdelningen / 3) Riksdagens högtidliga öppnande
+tvsb-0006 [Första sändningen] Vem ledde En skål för televisionen, den första svenska tv-provsändningen 1954? | 0) Lennart Hyland / 1) Lasse Holmqvist / 2) Nils Erik Bæhrendtz / 3) Arne Weise
+tvsb-0007 [Tv-fri dag] Vilken veckodag var svensk tv i stort sett sändningsfri under ett försök 1960–1961? | 0) Söndag / 1) Måndag / 2) Torsdag / 3) Onsdag
+tvsb-0008 [Över sundet] Från vilket grannland kunde man i delar av Sverige ta emot tv-sändningar redan 1951? | 0) Finland / 1) Norge / 2) Danmark / 3) Tyskland
+tvsb-0009 [Bioduken] På vilken biograf i Stockholm visades television för allmänheten första gången 1930? | 0) Röda Kvarn / 1) Skandia / 2) Rigoletto / 3) China
+tvsb-0010 [Tittarettan] Vilken kanal gick 1994 om TV2 och blev Sveriges mest sedda tv-kanal? | 0) TV3 / 1) TV1 / 2) TV4 / 3) Kanal 5
+tvsb-0011 [Tv-galan] Vad heter den svenska tv-branschens gemensamma pris, som delats ut sedan 2005? | 0) Guldbaggen / 1) Guldmasken / 2) Guldtuben / 3) Kristallen
+tvsb-0012 [Dokusåpor] Vilken brittisk tv-producent skapade formatet som blev Expedition Robinson och Survivor? | 0) Simon Fuller / 1) Simon Cowell / 2) John de Mol / 3) Charlie Parsons
+tvsb-0013 [Öde ö] I vilket land producerades dokusåpan Survivor först, 1997? | 0) Storbritannien / 1) Nederländerna / 2) USA / 3) Sverige
+tvsb-0014 [Storebror] I vilken kanal sändes den första svenska säsongen av Big Brother år 2000? | 0) TV3 / 1) Kanal 5 / 2) TV4 / 3) SVT2
+tvsb-0015 [Storebror] Med vilket grannland gjorde svenska Big Brother samproduktioner 2005 och 2006? | 0) Finland / 1) Danmark / 2) Island / 3) Norge
+tvsb-0016 [Fortet] Vilket år sändes den första säsongen av Fångarna på fortet i TV4? | 0) 1990 / 1) 1994 / 2) 1986 / 3) 1998
+tvsb-0017 [Fortet] Utanför vilket lands kust ligger sjöfortet där tävlingsprogrammet Fort Boyard spelas in? | 0) Frankrike / 1) Italien / 2) Spanien / 3) Belgien
+tvsb-0018 [Miljonfrågan] I vilket land startade frågeprogrammet Who Wants to Be a Millionaire? 1998? | 0) Australien / 1) Nederländerna / 2) Storbritannien / 3) USA
+tvsb-0019 [Livlinor] Vilken livlina i Vem vill bli miljonär? tar bort två av de fyra svarsalternativen? | 0) Fråga publiken / 1) Byt fråga / 2) Ring en vän / 3) 50/50
+tvsb-0020 [Miljonfrågan] Vilken myndighet försökte stoppa Vem vill bli miljonär? när programmet startade i Sverige? | 0) Radio- och TV-verket / 1) Konsumentverket / 2) Granskningsnämnden / 3) Lotteriinspektionen
+tvsb-0021 [Frågesport] Vem skapade frågesporten Jeopardy!? | 0) Chuck Barris / 1) Merv Griffin / 2) Mark Goodson / 3) Dick Clark
+tvsb-0022 [Bakvänt] I vilken frågesport presenterar programledaren svaren medan de tävlande formulerar frågorna? | 0) Family Feud / 1) The Weakest Link / 2) Jeopardy! / 3) Mastermind
+tvsb-0023 [Programledare] Vem ledde svenska Jeopardy! i TV4 från starten 1991 till 2005? | 0) Ingvar Oldsberg / 1) Magnus Härenstam / 2) Bengt Magnusson / 3) Lasse Kronér
+tvsb-0024 [Rätt pris] Vem var programledare för The Price Is Right i 35 år, från 1972? | 0) Bob Barker / 1) Pat Sajak / 2) Bill Cullen / 3) Drew Carey
+tvsb-0025 [Rätt pris] Vad ska deltagarna gissa i det amerikanska tävlingsprogrammet The Price Is Right? | 0) Vad folk har svarat i enkäter / 1) Hur gammal en kändis är / 2) Vilken låt som spelas / 3) Vad olika varor och produkter kostar
+tvsb-0026 [Familjefejd] Vad tävlar två familjer om att gissa i det amerikanska lekprogrammet Family Feud? | 0) Vad olika varor kostar / 1) Kändisars ålder / 2) Vad folk har svarat i olika enkäter / 3) Ord utifrån ledtrådar
+tvsb-0027 [Talangjakt] Vilken brittisk producent och artistmanager skapade talangformatet Idol? | 0) Simon Fuller / 1) Charlie Parsons / 2) Simon Cowell / 3) Andrew Lloyd Webber
+tvsb-0028 [Talangjakt] Vem vann den allra första Idol-tävlingen, brittiska Pop Idol, 2002? | 0) Leona Lewis / 1) Will Young / 2) Gareth Gates / 3) Kelly Clarkson
+tvsb-0029 [Talangjakt] Vilket program ersatte The X Factor när det började sändas på ITV 2004? | 0) Britain's Got Talent / 1) Popstars / 2) Fame Academy / 3) Pop Idol
+tvsb-0030 [Dansgolvet] Under vilket namn sänds BBC:s dansformat Strictly Come Dancing i USA? | 0) Dancing on Ice / 1) Dancing with the Stars / 2) Dance Moms / 3) So You Think You Can Dance
+tvsb-0031 [I tv-köket] Vilket år började BBC sända matlagningstävlingen Masterchef? | 0) 1997 / 1) 2005 / 2) 1990 / 3) 1978
+tvsb-0032 [I tv-köket] Vad heter den svenska versionen av matlagningstävlingen Masterchef? | 0) Hela Sverige bakar / 1) Köket / 2) Halv åtta hos mig / 3) Sveriges mästerkock
+tvsb-0033 [Bakverk] Vilken bagare satt i juryn i The Great British Bake Off tillsammans med Mary Berry? | 0) Jamie Oliver / 1) Gregg Wallace / 2) Gordon Ramsay / 3) Paul Hollywood
+tvsb-0034 [Frågesport] Vilken programledare blev känd för sin hånfulla stil i frågesporten The Weakest Link? | 0) Anne Robinson / 1) Judy Finnigan / 2) Esther Rantzen / 3) Cilla Black
+tvsb-0035 [Drakarna] Från vilket land kommer tv-formatet Dragons' Den, i Sverige kallat Draknästet? | 0) Kanada / 1) USA / 2) Storbritannien / 3) Japan
+tvsb-0036 [Lurad!] Vem skapade programformatet Candid Camera, i Sverige känt som Dolda kameran? | 0) Bob Barker / 1) Art Linkletter / 2) Allan Funt / 3) Ed Sullivan
+tvsb-0037 [Lurad!] I vilket medium började formatet bakom Candid Camera, innan det kom till tv 1948? | 0) Teater / 1) Dagstidning / 2) Radio / 3) Biograf
+tvsb-0038 [Barnuppfostran] Vad heter barnflickan som hjälper familjer med bråkiga barn i tv-serien Supernanny? | 0) Anne Robinson / 1) Kirstie Allsopp / 2) Jo Frost / 3) Nigella Lawson
+tvsb-0039 [Middagsbjudning] Vilket brittiskt tv-format bygger TV4:s Halv åtta hos mig på? | 0) Come Dine with Me / 1) Ready Steady Cook / 2) Hell's Kitchen / 3) MasterChef
+tvsb-0040 [Middagsbjudning] Vilken skådespelare var berättarröst i Halv åtta hos mig när programmet startade? | 0) Pia Johansson / 1) Morgan Alling / 2) Helge Skoog / 3) Petra Mede
+tvsb-0041 [Dokusåpor] I vilket land hade dokusåpan Paradise Hotel premiär 2003? | 0) Australien / 1) Storbritannien / 2) Sverige / 3) USA
+tvsb-0042 [Kärlek på landet] Vem var programledare när Bonde söker fru startade i TV4 år 2006? | 0) Tilde de Paula / 1) Filippa Lagerbäck / 2) Gry Forssell / 3) Linda Lindorff
+tvsb-0043 [Bondeliv] Vilket svenskt produktionsbolag skapade dokusåpaformatet Farmen? | 0) Baluba / 1) Jarowskij / 2) Meter / 3) Strix
+tvsb-0044 [Bondeliv] Vad kallades bonden Gustav Andersson, som länge var deltagarnas mentor i Farmen? | 0) Gösta / 1) Gurra / 2) Gusse / 3) Gutta
+tvsb-0045 [Hinderbanan] Vilket program var Wipeout till 90 procent inspirerat av, enligt skaparen Matt Kunitz? | 0) Jackass / 1) American Gladiators / 2) Survivor / 3) Fear Factor
+tvsb-0046 [Tv-pionjärer] Vilken tysk uppfinnare fick 1884 patent på en roterande hålskiva som blev grunden för tidig tv? | 0) Karl Ferdinand Braun / 1) Paul Nipkow / 2) Walter Bruch / 3) Heinrich Hertz
+tvsb-0047 [Tv-pionjärer] Vad kallades John Logie Bairds tidiga tv-mottagare? | 0) Bildradio / 1) Ikonoskop / 2) Telescop / 3) Televisor
+tvsb-0048 [Tv-pionjärer] Vilket amerikanskt företag anställde 1929 Vladimir Zworykin för att leda utvecklingen av televisionen? | 0) General Electric / 1) Bell Telephone / 2) RCA / 3) Zenith
+tvsb-0049 [Färgsystem] I vilket land utvecklades färg-tv-systemet PAL? | 0) Nederländerna / 1) Frankrike / 2) Tyskland / 3) Storbritannien
+tvsb-0050 [Färgsystem] Vilket färg-tv-system fick det skämtsamma öknamnet Never The Same Color? | 0) SECAM / 1) MAC / 2) NTSC / 3) PAL
+tvsb-0051 [Färgsystem] Vilket färg-tv-system valde Frankrike och Östeuropa, i stället för PAL? | 0) MAC / 1) SECAM / 2) NTSC / 3) DVB
+tvsb-0052 [Text-tv] Vilket tv-bolag införde text-tv, enligt uppgift i oktober 1972? | 0) ITV / 1) ARD / 2) BBC / 3) NHK
+tvsb-0053 [Text-tv] Vilket år lanserades SVT:s text-tv, SVT Text? | 0) 1991 / 1) 1985 / 2) 1979 / 3) 1969
+tvsb-0054 [Text-tv] Vilken sida i SVT Text är känd för sportens resultatservice? | 0) 377 / 1) 100 / 2) 555 / 3) 200
+tvsb-0055 [Zappa] Vilket företag lanserade 1955 den första trådlösa tv-fjärrkontrollen, FlashMatic? | 0) RCA / 1) Zenith / 2) Sony / 3) Philips
+tvsb-0056 [Zappa] Vad använde Robert Adlers tv-fjärrkontroll Space Control från 1956 för att styra tv:n? | 0) Radiovågor / 1) Infrarött ljus / 2) Synligt ljus / 3) Ultraljud
+tvsb-0057 [Public service] Vilket år grundades brittiska BBC, då som British Broadcasting Company? | 0) 1908 / 1) 1922 / 2) 1936 / 3) 1946
+tvsb-0058 [Public service] Vilken händelse gjorde att BBC:s tv-sändningar avbröts 1939–1946? | 0) En generalstrejk / 1) Den stora depressionen / 2) Kungens död / 3) Andra världskriget
+tvsb-0059 [Play-tjänster] Vilken brittisk tjänst var förlaga när SVT lanserade SVT Play 2008? | 0) Hulu / 1) BBC iPlayer / 2) Netflix / 3) YouTube
+tvsb-0060 [Nyhetskanaler] Vilken affärsman grundade 1980 nyhetskanalen CNN tillsammans med Reese Schonfeld? | 0) Rupert Murdoch / 1) Roger Ailes / 2) Michael Bloomberg / 3) Ted Turner
+tvsb-0061 [Nyhetskanaler] Vilken kanal introducerade konceptet med nyhetssändningar dygnet runt, med start 1980? | 0) BBC World / 1) CNN / 2) Fox News / 3) Sky News
+tvsb-0062 [Via satellit] Vad föreställde de första tv-bilderna som överfördes via satelliten Telstar 1962? | 0) Ett nyhetsankare / 1) Frihetsgudinnan / 2) En klocka / 3) En flagga
+tvsb-0063 [Tv-tornet] Vilket torn på Gärdet i Stockholm är centrum för Teracoms radio- och tv-nät? | 0) Kaknästornet / 1) Victoria Tower / 2) Söder torn / 3) Stadshustornet
+tvsb-0064 [Testbilden] Från vilket land kom Finn Hendil, som 1966 skapade den klassiska testbilden Philips PM5544? | 0) Sverige / 1) Danmark / 2) Nederländerna / 3) Tyskland
+tvsb-0065 [Licensen] Vilket bolag tog in den svenska tv-avgiften från 1988? | 0) Radiotjänst i Kiruna / 1) Televerket / 2) Teracom / 3) Skatteverket
+tvsb-0066 [Licensen] Vad kallades metoden som avgiftskontrollanter förr använde för att utifrån upptäcka tv-apparater i bostäder? | 0) Tv-pejling / 1) Tv-radar / 2) Antennspaning / 3) Bildsökning
+tvsb-0067 [Licensen] Hur mycket kostade den svenska tv-licensen per kvartal när den infördes 1956? | 0) 5 kronor / 1) 100 kronor / 2) 25 kronor / 3) 50 kronor
+tvsb-0068 [Licensen] Vilket år ersattes den svenska tv-avgiften av en public service-avgift via skattsedeln? | 0) 2010 / 1) 2019 / 2) 2022 / 3) 2014
+tvsb-0069 [Musikkanalen] Vad stod förkortningen MTV ursprungligen för? | 0) Media Television / 1) Modern Television / 2) Music Television / 3) Movie Television
+tvsb-0070 [Nyårsafton] Hur många år fyller Miss Sophie i sketchen Dinner for One, på svenska Grevinnan och betjänten? | 0) 90 / 1) 100 / 2) 80 / 3) 85
+tvsb-0071 [Nyårsafton] Vilken dag brukar sketchen Dinner for One visas i flera europeiska tv-kanaler? | 0) Julafton / 1) Nyårsafton / 2) Trettondagsafton / 3) Midsommarafton
+tvsb-0072 [Nyårsafton] Vad snubblar betjänten James gång på gång över i Dinner for One? | 0) En björnfäll / 1) En tigerfäll / 2) En pall / 3) En hundkorg
+tvsb-0073 [Hörnan] I vilket tv-program gjorde Per Oscarsson en striptease som utlöste en kraftig tittarstorm? | 0) Nygammalt / 1) Hylands hörna / 2) Kvitt eller dubbelt / 3) Gäster med gester
+tvsb-0074 [Hörnan] Vilken statsminister berättade värmlandshistorier i Hylands hörna? | 0) Olof Palme / 1) Thorbjörn Fälldin / 2) Tage Erlander / 3) Per Albin Hansson
+tvsb-0075 [Hörnan] Vilken amerikansk tv-show var förlaga till Hylands hörna? | 0) The Dick Cavett Show / 1) The Ed Sullivan Show / 2) Tonight Starring Jack Paar / 3) What's My Line?
+tvsb-0076 [Tiotusenkronorsfrågan] Vilket amerikanskt program låg bakom formatet till Kvitt eller dubbelt – Tiotusenkronorsfrågan? | 0) The 64,000 Dollar Question / 1) What's My Line? / 2) Jeopardy! / 3) Twenty-One
+tvsb-0077 [Tiotusenkronorsfrågan] Vem var programledare när Kvitt eller dubbelt – Tiotusenkronorsfrågan startade 1957? | 0) Lennart Hyland / 1) Pekka Langer / 2) Nils Erik Bæhrendtz / 3) Lasse Holmqvist
+tvsb-0078 [Tiotusenkronorsfrågan] Vilket ord för tvetydigt formulerade frågor myntades i Kvitt eller dubbelt 1957? | 0) Fällfråga / 1) Snubbeltråd / 2) Lurendrejare / 3) Slamkrypare
+tvsb-0079 [Här är ditt liv] Vem ledde Här är ditt liv i SVT under åren 1980–1991? | 0) Lennart Hyland / 1) Lasse Holmqvist / 2) Arne Weise / 3) Ingvar Oldsberg
+tvsb-0080 [Här är ditt liv] Vilken idrottsstjärna var huvudperson i det allra första Här är ditt liv 1980? | 0) Sven Tumba / 1) Björn Borg / 2) Ingemar Johansson / 3) Ingemar Stenmark
+tvsb-0081 [Julvärden] Vilken tv-man var första gången julvärd i SVT 1964 och blev starkt förknippad med rollen? | 0) Arne Weise / 1) Lennart Hyland / 2) Bengt Feldreich / 3) Bosse Larsson
+tvsb-0082 [Kalle Anka på julafton] Vilken Disneyfigur leder programmet Kalle Anka och hans vänner önskar God Jul? | 0) Kalle Anka / 1) Musse Pigg / 2) Benjamin Syrsa / 3) Långben
+tvsb-0083 [Kalle Anka på julafton] Vilken tid sändes Kalle Anka på julafton i SVT mellan 1976 och 2020? | 0) 17.00 / 1) 15.00 / 2) 14.00 / 3) 16.00
+tvsb-0084 [Kalle Anka på julafton] Vilken sång sjunger Benjamin Syrsa i slutscenen av Kalle Anka och hans vänner önskar God Jul? | 0) Nu tändas tusen juleljus / 1) Hej tomtegubbar / 2) Ser du stjärnan i det blå? / 3) Bjällerklang
+tvsb-0085 [Julklappar] Vem regisserade den tecknade kortfilmen Karl-Bertil Jonssons julafton från 1975? | 0) Hasse Alfredson / 1) Stig Lasseby / 2) Lasse Åberg / 3) Per Åhlin
+tvsb-0086 [Julklappar] Vilken legendarisk hjälte beundrar Karl-Bertil Jonsson, som delar ut de rikas julklappar till fattiga? | 0) Zorro / 1) Tarzan / 2) Fantomen / 3) Robin Hood
+tvsb-0087 [Tolvslaget] Vilken skådespelare har läst Nyårsklockan på Skansen flest gånger, minst 36 gånger? | 0) Georg Rydeberg / 1) Jan Malmsjö / 2) Jarl Kulle / 3) Anders de Wahl
+tvsb-0088 [Julkalendern] Vad hette den allra första julkalendern i svensk tv? | 0) Trolltider / 1) Broster Broster / 2) Titteliture / 3) Julbåten Juliana
+tvsb-0089 [Julkalendern] Vilken julkalender blev 1969 den första som visades i färg? | 0) Herkules Jonssons storverk / 1) Julbåten Juliana / 2) Trolltider / 3) Broster Broster
+tvsb-0090 [Julkalendern] Vad kallades SVT:s julkalender fram till 1971? | 0) Julluckan / 1) Lucialuckan / 2) Adventskalendern / 3) Tomtekalendern
+tvsb-0091 [Julkalendern] Vilka bokfigurer bygger julkalendern Tomtemaskinen från 1993 på? | 0) Pettson och Findus / 1) Bamse och Skalman / 2) Alfons Åberg och Viktor / 3) Sune och Sophie
+tvsb-0092 [Luckan i rutan] På vilken ort har papperskalendrarna till SVT:s julkalender tryckts sedan starten? | 0) Falun / 1) Gävle / 2) Laholm / 3) Sågmyra
+tvsb-0093 [Luckan i rutan] Vem spelade huvudrollen i julkalendern Gumman som blev liten som en tesked från 1967? | 0) Birgitta Andersson / 1) Lena Granhagen / 2) Gunilla Åkesson / 3) Meg Westergren
+tvsb-0094 [Allsång] Vem inledde allsångstraditionen på Skansen 1935? | 0) Bosse Larsson / 1) Lasse Berghagen / 2) Sven Lilja / 3) Egon Kjerrman
+tvsb-0095 [Allsång] Sedan vilket år har SVT sänt Allsång på Skansen nästan varje sommar? | 0) 1990 / 1) 1969 / 2) 1979 / 3) 1956
+tvsb-0096 [Musikfrågan] Vilken excentrisk programledare ledde den samnordiska musikfrågesporten Kontrapunkt fram till 1980? | 0) Lennart Swahn / 1) Bosse Larsson / 2) Sten Broman / 3) Sixten Nordström
+tvsb-0097 [Musikfrågan] Vilket land anslöt sig sist till den samnordiska frågesporten Kontrapunkt, år 1990? | 0) Danmark / 1) Färöarna / 2) Island / 3) Finland
+tvsb-0098 [Fråga Lund] I vilken stad sändes det allra första programmet av Fråga Lund 1962? | 0) Lund / 1) Stockholm / 2) Malmö / 3) Göteborg
+tvsb-0099 [Gammeldans] Vem ledde SVT:s folkkära underhållningsprogram Nygammalt 1971–1989? | 0) Bosse Larsson / 1) Lasse Berghagen / 2) Kjell Lönnå / 3) Lennart Swahn
+tvsb-0100 [Charader] Vilken lek spelade kändislagen i SVT:s Gäster med gester? | 0) Rita och gissa / 1) Charader / 2) Ordkedja / 3) Tjugo frågor
+tvsb-0101 [Charader] Vem var programledare för Gäster med gester i SVT 1982–1999? | 0) Magnus Härenstam / 1) Lennart Swahn / 2) Ulf Elfving / 3) Bosse Larsson
+tvsb-0102 [Storebror ser dig] Från vilken roman har dokusåpan Big Brother fått sitt namn? | 0) Djurfarmen / 1) 1984 / 2) Du sköna nya värld / 3) Fahrenheit 451
+tvsb-0103 [Storebror ser dig] I vilket land skapades dokusåpaformatet Big Brother 1999? | 0) Tyskland / 1) Nederländerna / 2) Storbritannien / 3) Sverige
+tvsb-0104 [Rösten] Under vilket namn hade sångtävlingen The Voice premiär i sitt ursprungsland? | 0) The Voice of America / 1) The Voice of Holland / 2) The Voice of Germany / 3) The Voice UK
+tvsb-0105 [Rösten] Hur många sångcoacher väljer ut deltagare i talangtävlingen The Voice? | 0) Tre / 1) Fem / 2) Fyra / 3) Två
+tvsb-0106 [Talangjakt] Vem vann den första säsongen av Britain's Got Talent år 2007? | 0) Jai McDowall / 1) George Sampson / 2) Paul Potts / 3) Susan Boyle
+tvsb-0107 [Talangjakt] Vilken sång framförde Susan Boyle i sin berömda audition i Britain's Got Talent 2009? | 0) Memory / 1) Don't Cry for Me Argentina / 2) I Dreamed a Dream / 3) On My Own
+tvsb-0108 [Idolen] Vem vann den första säsongen av American Idol 2002? | 0) Fantasia Barrino / 1) Carrie Underwood / 2) Jordin Sparks / 3) Kelly Clarkson
+tvsb-0109 [Motorprogrammet] Vad kallas den anonyme testföraren i motorprogrammet Top Gear? | 0) The Stig / 1) The Pilot / 2) The Ghost / 3) The Driver
+tvsb-0110 [Motorprogrammet] Vilket motorprogram startade Jeremy Clarkson, Richard Hammond och James May på Amazon 2016? | 0) Fifth Gear / 1) Top Gear America / 2) The Grand Tour / 3) Wheeler Dealers
+tvsb-0111 [Pratshow] Vem var programledare för The Tonight Show i 30 år, 1962–1992? | 0) David Letterman / 1) Steve Allen / 2) Jay Leno / 3) Johnny Carson
+tvsb-0112 [Pratshow] Vem tog över som värd för The Tonight Show efter Johnny Carson 1992? | 0) Jay Leno / 1) Conan O'Brien / 2) Jimmy Fallon / 3) David Letterman
+tvsb-0113 [Pratshow] Vilket amerikanskt tv-nätverk har sänt The Tonight Show sedan starten 1954? | 0) ABC / 1) NBC / 2) Fox / 3) CBS
+tvsb-0114 [Sent på kvällen] Vad arbetade David Letterman som i sitt första tv-jobb? | 0) Meteorolog / 1) Nyhetsuppläsare / 2) Kameraman / 3) Sportreporter
+tvsb-0115 [Sent på kvällen] Vem efterträdde David Letterman som programledare för Late Show 2015? | 0) Jon Stewart / 1) Stephen Colbert / 2) Jimmy Kimmel / 3) Conan O'Brien
+tvsb-0116 [Studiosoffan] Vilket bilmärke fick hela studiopubliken av Oprah Winfrey vid en säsongspremiär? | 0) Chevrolet / 1) Pontiac / 2) Ford / 3) Toyota
+tvsb-0117 [Pratshow] Vilket år startade The Oprah Winfrey Show i amerikansk tv? | 0) 1986 / 1) 1993 / 2) 1999 / 3) 1979
+tvsb-0118 [Intervjuaren] Vem ledde intervjuprogrammet som sändes i CNN 1985–2010 och gjorde över 50 000 intervjuer? | 0) Larry King / 1) Barbara Walters / 2) Phil Donahue / 3) David Frost
+tvsb-0119 [Nyhetsankaret] Vilken nyhetsuppläsare avslutade sina sändningar med orden And that's the way it is? | 0) Dan Rather / 1) Peter Jennings / 2) Edward R. Murrow / 3) Walter Cronkite
+tvsb-0120 [Nyhetsankaret] Vilken nyhet läste Walter Cronkite upp i en extrainsatt sändning den 22 november 1963? | 0) Kubakrisens slut / 1) Mordet på president Kennedy / 2) Månlandningen / 3) Martin Luther Kings död
+tvsb-0121 [Myter] Vilka två specialeffektexperter var de ursprungliga programledarna för MythBusters? | 0) Jeremy Clarkson och James May / 1) Adam Savage och Jamie Hyneman / 2) Penn Jillette och Teller / 3) Bill Nye och Neil deGrasse Tyson
+tvsb-0122 [Naturprofiler] Vilken australisk naturprofil var känd som Krokodiljägaren? | 0) Les Hiddins / 1) Bear Grylls / 2) Steve Backshall / 3) Steve Irwin
+tvsb-0123 [Naturprofiler] Vilken naturfilmare har även producerat flera av drottning Elizabeth II:s jultal? | 0) Desmond Morris / 1) Gerald Durrell / 2) David Attenborough / 3) Jacques Cousteau
+tvsb-0124 [Naturprofiler] Vad hette David Attenboroughs banbrytande naturserie från 1979? | 0) Life on Earth / 1) Blue Planet / 2) Our Planet / 3) Planet Earth
+tvsb-0125 [Penseldrag] Vilken konstnär lärde tv-tittarna oljemålning i The Joy of Painting 1983–1994? | 0) Bill Alexander / 1) Jack Vettriano / 2) Bob Ross / 3) Thomas Kinkade
+tvsb-0126 [Tv-kockar] Vilken brittisk kock slog igenom med tv-serien Den nakna kocken (The Naked Chef)? | 0) Jamie Oliver / 1) Gordon Ramsay / 2) Nigella Lawson / 3) Heston Blumenthal
+tvsb-0127 [Tv-kockar] Vilken tv-kock spelade fotboll i Glasgow Rangers innan en knäskada satte stopp för karriären? | 0) Gordon Ramsay / 1) Gino D'Acampo / 2) Jamie Oliver / 3) Marco Pierre White
+tvsb-0128 [Stunt-tv] Vilken tv-kanal sände stuntprogrammet Jackass? | 0) MTV / 1) Nickelodeon / 2) Comedy Central / 3) Fox
+tvsb-0129 [Reality] Vilket år hade realityserien Keeping Up with the Kardashians premiär? | 0) 2002 / 1) 2014 / 2) 2011 / 3) 2007
+tvsb-0130 [Reality] Vem var programledare för amerikanska Fear Factor 2001–2006? | 0) Joe Rogan / 1) Ryan Seacrest / 2) Jeff Probst / 3) Howie Mandel
+tvsb-0131 [Reality] Vad tävlar lagen om i realityserien The Amazing Race? | 0) Att bo kvar längst i ett hus / 1) Att driva en bondgård / 2) Att snabbast resa jorden runt / 3) Att överleva på en öde ö
+tvsb-0132 [Reality] Ur vilket MTV-program från 1992 utvecklades dokusåpan som genre? | 0) The Osbournes / 1) Laguna Beach / 2) The Real World / 3) Jackass
+tvsb-0133 [Lyckohjulet] Vilket amerikanskt format byggde TV3:s Lyckohjulet från 1990 på? | 0) Jeopardy! / 1) The Price Is Right / 2) Wheel of Fortune / 3) Family Feud
+tvsb-0134 [Långsam-tv] Vad visade det sju timmar långa norska slow-tv-programmet från 2009? | 0) En båtresa längs kusten / 1) En älgvandring / 2) En brasa / 3) En tågresa
+tvsb-0135 [Långsam-tv] Vad visade det norska slow-tv-program som lockade en miljon tittare? | 0) En stickad tröja / 1) Ett fiskeläge / 2) En brasa / 3) En tågresa
+tvsb-0136 [Långsam-tv] I vilket landskap sänds SVT:s slow-tv-program Den stora älgvandringen? | 0) Lappland / 1) Jämtland / 2) Hälsingland / 3) Ångermanland
+tvsb-0137 [Isländsk tv] Vilken veckodag var isländsk tv sändningsfri ända fram till 1987? | 0) Onsdag / 1) Måndag / 2) Torsdag / 3) Söndag
+tvsb-0138 [Barn-tv] Från vilket land kommer barnprogrammet LazyTown med hjälten Sportacus? | 0) Norge / 1) Kanada / 2) Island / 3) Irland
+tvsb-0139 [Maffia i snön] Varför väljer maffiamannen Frank Tagliano att flytta till Lillehammer i serien Lilyhammer? | 0) Han vann en resa dit / 1) FBI valde orten åt honom / 2) Hans mor var norska / 3) Han såg vinter-OS 1994 på tv
+tvsb-0140 [Maffia i snön] Vilken amerikansk musiker och skådespelare spelar huvudrollen i norska Lilyhammer? | 0) James Gandolfini / 1) Joe Pantoliano / 2) Michael Imperioli / 3) Steven Van Zandt
+tvsb-0141 [Dansk drama] Vem skapade den danska tv-klassikern Matador tillsammans med Erik Balling? | 0) Lise Nørgaard / 1) Susanne Bier / 2) Søren Sveistrup / 3) Karen Blixen
+tvsb-0142 [Dansk drama] I vilken fiktiv dansk småstad utspelar sig tv-serien Matador? | 0) Kronborg / 1) Korsbæk / 2) Korsør / 3) Egeskov
+tvsb-0143 [Dansk drama] Vilken regissör skapade den danska spöksjukhusserien Riket från 1994? | 0) Nicolas Winding Refn / 1) Thomas Vinterberg / 2) Susanne Bier / 3) Lars von Trier
+tvsb-0144 [Nordic noir] Vad hette den amerikanska nyinspelningen av danska Brottet (Forbrydelsen)? | 0) True Detective / 1) The Killing / 2) The Bridge / 3) The Fall
+tvsb-0145 [Nordic noir] Vad heter kommissarien som utreder mordet på Nanna Birk Larsen i danska Brottet? | 0) Birgitte Nyborg / 1) Saga Norén / 2) Katrine Fønsmark / 3) Sarah Lund
+tvsb-0146 [Dansk jul] I vilket land är julkalendern Nissebanden från 1984 en klassiker? | 0) Norge / 1) Danmark / 2) Finland / 3) Island
+tvsb-0147 [Grannkanaler] Vilket år startade NRK reguljära tv-sändningar i Norge? | 0) 1960 / 1) 1956 / 2) 1954 / 3) 1966
+tvsb-0148 [Grannkanaler] I vilken stad har danska TV 2 haft sitt huvudkontor sedan starten 1988? | 0) Köpenhamn / 1) Århus / 2) Aalborg / 3) Odense
+tvsb-0149 [Grannkanaler] I vilken stad har den norska kommersiella kanalen TV 2 sitt huvudkontor? | 0) Trondheim / 1) Oslo / 2) Bergen / 3) Stavanger
+tvsb-0150 [Grannkanaler] Vad hette danska DR när det grundades 1925? | 0) Kongelig Radio / 1) Radiotjenesten / 2) Danmarks Rundfunk / 3) Statsradiofonien
+tvsb-0151 [Norsk såpa] Vilken norsk såpopera blev med över 3 000 avsnitt Skandinaviens mest långlivade tv-serie? | 0) Hotel Cæsar / 1) Skam / 2) Hem till byn / 3) Fleksnes fataliteter
+tvsb-0152 [Norsk humor] Vilken brittisk komediserie bygger norska Fleksnes fataliteter på? | 0) Dad's Army / 1) Fawlty Towers / 2) Steptoe and Son / 3) Hancock's Half Hour
+tvsb-0153 [Norsk humor] Vilken skådespelare spelade Marve Fleksnes i Fleksnes fataliteter? | 0) Arve Opsahl / 1) Rolv Wesenlund / 2) Harald Heide-Steen Jr. / 3) Trond Kirkvaag
+tvsb-0154 [Pratshow] Från vilket land kommer programledaren Fredrik Skavlan? | 0) Norge / 1) Sverige / 2) Island / 3) Danmark
+tvsb-0155 [Norsk jul] Vilket lands tv sände julkalendern Jul i Blåfjell 1999? | 0) Danmark / 1) Norge / 2) Sverige / 3) Finland
+tvsb-0156 [På spåret] Vilket färdmedel är frågesporten På spåret uppbyggd kring? | 0) Båt / 1) Tåg / 2) Flyg / 3) Buss
+tvsb-0157 [På spåret] Vem var programledare för På spåret 1987–2009? | 0) Björn Hellberg / 1) Ingvar Oldsberg / 2) Kristian Luuk / 3) Lasse Kronér
+tvsb-0158 [På spåret] Mellan vilka städer gick tågresan i det BBC-klipp som gav idén till På spåret? | 0) London och Brighton / 1) London och Dover / 2) London och Oxford / 3) London och Edinburgh
+tvsb-0159 [Frågesport] Vilket brittiskt program är förlaga till SVT:s frågesport Vem vet mest? | 0) University Challenge / 1) Fifteen to One / 2) The Weakest Link / 3) Mastermind
+tvsb-0160 [Frågesport] Vem ledde SVT:s Vem vet mest? åren 2008–2018? | 0) Johan Wester / 1) Rickard Olsson / 2) Rickard Sjöberg / 3) Kristian Luuk
+tvsb-0161 [Miljonfrågan] Vem var programledare när TV4:s Postkodmiljonären startade 2005? | 0) Bengt Magnusson / 1) Rickard Olsson / 2) Rickard Sjöberg / 3) Lasse Kronér
+tvsb-0162 [Bingo!] Vem var programledare för Bingolotto när det fick premiär i TV4 1991? | 0) Lasse Kronér / 1) Leif "Loket" Olsson / 2) Bosse Larsson / 3) Hasse Aro
+tvsb-0163 [Bingo!] I vilken stads lokal-tv började Bingolotto sändas 1989? | 0) Göteborg / 1) Malmö / 2) Stockholm / 3) Uppsala
+tvsb-0164 [Rötterna] Vilka tävlar i SVT:s realityserie Allt för Sverige? | 0) Nyanlända som lär sig svenska / 1) Utlandssvenskar som flyttar hem / 2) Amerikaner med svenska rötter / 3) Kändisar från olika landskap
+tvsb-0165 [Rötterna] Vilket lands tv-serie är förlaga till SVT:s Allt för Sverige? | 0) Irland / 1) Danmark / 2) Norge / 3) USA
+tvsb-0166 [Mästare] Vilka tävlar mot varandra i SVT:s Mästarnas mästare? | 0) Före detta artister / 1) Tidigare dokusåpavinnare / 2) Kockar / 3) Före detta sportstjärnor
+tvsb-0167 [Mästare] Från vilket land kommer formatet bakom SVT:s Mästarnas mästare? | 0) Nederländerna / 1) Belgien / 2) Storbritannien / 3) Norge
+tvsb-0168 [Artistveckan] På vilken ö bodde artisterna i TV4:s Så mycket bättre? | 0) Orust / 1) Gotland / 2) Öland / 3) Tjörn
+tvsb-0169 [Artistveckan] Vems låt har gett namn åt TV4:s Så mycket bättre? | 0) Per Gessle / 1) Lasse Berghagen / 2) Tomas Ledin / 3) Ted Gärdestad
+tvsb-0170 [Idolen] Vem vann den första svenska Idol-tävlingen i TV4 år 2004? | 0) Darin / 1) Daniel Lindström / 2) Agnes Carlsson / 3) Måns Zelmerlöw
+tvsb-0171 [Bakverk] Vilket brittiskt program är förlaga till Hela Sverige bakar? | 0) MasterChef / 1) The Great British Bake Off / 2) Ready Steady Cook / 3) Come Dine with Me
+tvsb-0172 [Nyheterna] Vilket av SVT:s nyhetsprogram är känt för sin sändning klockan 19.30? | 0) Agenda / 1) Rapport / 2) Kulturnyheterna / 3) Aktuellt
+tvsb-0173 [Nyheterna] Vilket av SVT:s nyhetsprogram sänds klockan 21.00 och går mer på djupet i utvalda nyheter? | 0) Rapport / 1) Aktuellt / 2) Agenda / 3) Morgonstudion
+tvsb-0174 [Tv-historia] Vilket idrottsevenemang på hemmaplan fick tv-licenserna att öka kraftigt i Sverige 1958? | 0) Vasaloppet / 1) Friidrotts-EM / 2) Fotbolls-VM / 3) Ishockey-VM
+tvsb-0175 [Strömning] Vilket år lanserades Netflix i Sverige, som den första större internationella strömningstjänsten? | 0) 2009 / 1) 2015 / 2) 2007 / 3) 2012
+tvsb-0176 [Rederiet] Vad hette fartyget i SVT:s såpopera Rederiet? | 0) M/S Viking / 1) M/S Saga / 2) M/S Birka / 3) M/S Freja
+tvsb-0177 [Svenska såpor] Vilken svensk såpopera utspelade sig delvis ombord på en Östersjöfärja 1992–2002? | 0) Vänner och fiender / 1) Skilda världar / 2) Rederiet / 3) Tre Kronor
+tvsb-0178 [Saltis] I vilken ort utspelar sig TV4:s komediserie Solsidan? | 0) Lidingö / 1) Täby / 2) Djursholm / 3) Saltsjöbaden
+tvsb-0179 [Saltis] Vem spelar Alex gamle ungdomsvän Fredde i Solsidan? | 0) Felix Herngren / 1) David Hellenius / 2) Henrik Dorsin / 3) Johan Rheborg
+tvsb-0180 [Svenska sitcoms] Vem spelar Gustav Svensson i komediserien Svensson, Svensson? | 0) Allan Svensson / 1) Johan Ulveson / 2) Claes Månsson / 3) Gösta Ekman
+tvsb-0181 [Landsbygden] Under vilka år sändes SVT:s långkörare Hem till byn? | 0) 1975–2000 / 1) 1980–2010 / 2) 1965–1995 / 3) 1971–2006
+tvsb-0182 [Dokusåpor] Vilket varuhus skildras i dokusåpan Ullared? | 0) NK / 1) IKEA / 2) Åhléns / 3) Gekås
+tvsb-0183 [Hemmafix] Vad gjorde inredaren Ernst Kirchsteiger i tv-serien Sommar med Ernst? | 0) Lagade mat i skärgården / 1) Renoverade gamla byggnader / 2) Seglade längs kusten / 3) Odlade grönsaker
+tvsb-0184 [Tallinnresan] Vilken komikergrupp gjorde tv-filmen Torsk på Tallinn från 1999? | 0) Killinggänget / 1) Galenskaparna / 2) Grotesco / 3) Hasse & Tage
+tvsb-0185 [Glamour] Vilken amerikansk realityserie är förlaga till TV3:s Svenska Hollywoodfruar? | 0) Desperate Housewives / 1) The Simple Life / 2) The Hills / 3) The Real Housewives
+tvsb-0186 [Melodier] Vem var programledare när SVT:s musikprogram Doobidoo startade 2005? | 0) Kalle Moraeus / 1) Lasse Kronér / 2) Lasse Holm / 3) Peter Harryson
+tvsb-0187 [Melodier] Vem var programledare för Så ska det låta från starten 1997 till 2005? | 0) Kalle Moraeus / 1) Peter Harryson / 2) Peter Settman / 3) Lasse Kronér
+tvsb-0188 [Melodier] Vilket lands tv-program är förlaga till SVT:s Så ska det låta? | 0) Irland / 1) Storbritannien / 2) Nederländerna / 3) Danmark
+tvsb-0189 [Sommar-tv] Från vilket nöjesfält sändes TV4:s Sommarkrysset? | 0) Gröna Lund / 1) Liseberg / 2) Furuvik / 3) Tivoli Gröna Lund i Köpenhamn
+tvsb-0190 [Sommar-tv] Vilken sångerska ledde allsången Lotta på Liseberg? | 0) Carola Häggkvist / 1) Lotta Bromé / 2) Lotta Lundgren / 3) Lotta Engberg
+tvsb-0191 [Gamla saker] Vilket BBC-program är förlaga till SVT:s Antikrundan? | 0) Bargain Hunt / 1) Flog It! / 2) Antiques Roadshow / 3) Cash in the Attic
+tvsb-0192 [Gamla saker] Vad gör experterna i SVT:s Antikrundan? | 0) Renoverar hus / 1) Värderar antikviteter / 2) Restaurerar möbler / 3) Auktionerar ut konst
+tvsb-0193 [Granskarna] Vilken reporter är mest känd från SVT:s Uppdrag granskning? | 0) Janne Josefsson / 1) Jan Guillou / 2) Peter Wolodarski / 3) Lasse Granqvist
+tvsb-0194 [Nyhetssatir] Vilket brittiskt program bygger SVT:s Snacka om nyheter på? | 0) QI / 1) Have I Got News for You / 2) Mock the Week / 3) Would I Lie to You?
+tvsb-0195 [Nyhetssatir] Vilka färger har de två blocken i TV4:s humorprogram Parlamentet? | 0) Blått och gult / 1) Rött och grönt / 2) Rött och blått / 3) Svart och vitt
+tvsb-0196 [Slottsliv] På vilken helgdag hade SVT:s Stjärnorna på slottet premiär 2006? | 0) Juldagen / 1) Nyårsdagen / 2) Trettondedag jul / 3) Påskdagen
+tvsb-0197 [Morgon-tv] Vilket amerikanskt program från 1952 var världens första morgonprogram i tv? | 0) Good Morning America / 1) The Tonight Show / 2) CBS This Morning / 3) The Today Show
+tvsb-0198 [Morgon-tv] Vilket blev 1992 det första dagliga morgonprogrammet i svensk tv? | 0) Kanal 5:s Frukost-tv / 1) SVT:s Morgonstudion / 2) TV3:s Gomorron Sverige / 3) TV4:s Nyhetsmorgon
+tvsb-0199 [Mästerkocken] Vem av dessa var domare i första säsongen av Sveriges mästerkock 2011? | 0) Tina Nordström / 1) Ernst Kirchsteiger / 2) Carl Jan Granqvist / 3) Leif Mannerström
+tvsb-0200 [Månlandningen] Ungefär hur stor del av världens befolkning följde Neil Armstrongs landstigning på månen i tv 1969? | 0) En tiondel / 1) En tredjedel / 2) En femtedel / 3) Hälften
+tvsb-0201 [Galakonserten] I vilken amerikansk stad hölls den andra stora Live Aid-konserten, parallellt med London? | 0) Los Angeles / 1) Chicago / 2) New York / 3) Philadelphia
+tvsb-0202 [Kröningen] Vilken brittisk monark blev den första vars kröning tv-sändes av BBC, år 1953? | 0) Elizabeth II / 1) Georg V / 2) Edvard VIII / 3) Georg VI
+tvsb-0203 [Förkortningar] Vad står förkortningen CNN för? | 0) Cable Network News / 1) Continental News Network / 2) Central News Network / 3) Cable News Network
+tvsb-0204 [Förkortningar] Vad står HD för i HDTV? | 0) High Density / 1) Hyper Display / 2) Home Digital / 3) High Definition
+tvsb-0205 [Testbilden] Vad kallas den bild som tv-kanaler traditionellt sänder när inga program går? | 0) Vinjett / 1) Stillbild / 2) Testbild / 3) Pausbild
+tvsb-0206 [Bildformat] Vilket bildformat ersatte det äldre 4:3 i och med övergången till digital-tv? | 0) 3:2 / 1) 21:9 / 2) 5:4 / 3) 16:9
+tvsb-0207 [Zappa] Vilken sorts strålning använder de flesta trådlösa fjärrkontroller? | 0) Röntgenstrålning / 1) Mikrovågor / 2) Infraröd strålning / 3) Ultraviolett strålning
+tvsb-0208 [Satellit-tv] Vilken sorts antenn behövs för att ta emot satellit-tv? | 0) Dipolantenn / 1) Ramantenn / 2) Parabolantenn / 3) Spröantenn
+tvsb-0209 [Ordets ursprung] Från vilket språk kommer förledet tele i ordet television? | 0) Franska / 1) Latin / 2) Grekiska / 3) Tyska
+tvsb-0210 [Rekordhållaren] Hur många raka vinster tog Ken Jennings i amerikanska Jeopardy! år 2004? | 0) 52 / 1) 74 / 2) 101 / 3) 24
+tvsb-0211 [Robinson] Vad kallas sammankomsten där deltagare röstas ut i svenska Robinson? | 0) Stamråd / 1) Ödomstol / 2) Lägerting / 3) Öråd
+tvsb-0212 [Robinson] Vad kallas den klassiska finalgrenen i Robinson där deltagarna ska hålla balansen ute i vattnet? | 0) Plankan / 1) Flotten / 2) Pålen / 3) Stocken
+tvsb-0213 [Bröllopet] När träffas paren för första gången i dokusåpan Gift vid första ögonkastet? | 0) På smekmånaden / 1) På en blinddejt / 2) Vid förlovningen / 3) Vid bröllopet
+tvsb-0214 [Bröllopet] Från vilket land kommer formatet Gift vid första ögonkastet, internationellt Married at First Sight? | 0) Danmark / 1) Storbritannien / 2) Nederländerna / 3) Australien
+tvsb-0215 [Frestelser] Vad sätts på prov i dokusåpan Temptation Island? | 0) Parens förhållanden / 1) Deltagarnas sångröster / 2) Deltagarnas överlevnadsförmåga / 3) Parens matlagning
+tvsb-0216 [Makeover] Vad kallas de fem programledarna i realityserien Queer Eye? | 0) Big Five / 1) Famous Five / 2) Fab Five / 3) Style Squad
+tvsb-0217 [Dragshow] Vilken titel tävlar deltagarna om i RuPaul's Drag Race? | 0) America's Drag Idol / 1) America's Next Drag Superstar / 2) Miss Drag USA / 3) Queen of the Runway
+tvsb-0218 [MTV-klassiker] Vilken rappare ledde MTV:s bilprogram Pimp My Ride? | 0) Xzibit / 1) Snoop Dogg / 2) Ludacris / 3) Ice-T
+tvsb-0219 [MTV-klassiker] Vilken skådespelare ledde MTV:s Punk'd, där kändisar blev lurade med dold kamera? | 0) Jimmy Kimmel / 1) Seth Rogen / 2) Ashton Kutcher / 3) Johnny Knoxville
+tvsb-0220 [Hemvideor] Vem var den förste programledaren för America's Funniest Home Videos 1989? | 0) Tom Bergeron / 1) Bob Saget / 2) Bob Barker / 3) Jay Leno
+tvsb-0221 [Familjebyte] Vad byter två kvinnor med varandra under två veckor i realityformatet Wife Swap? | 0) Familjer / 1) Länder / 2) Bilar / 3) Jobb
+tvsb-0222 [Svarta stolen] Vem ledde den brittiska frågesporten Mastermind 1972–1997? | 0) Magnus Magnusson / 1) Bamber Gascoigne / 2) John Humphrys / 3) Jeremy Paxman
+tvsb-0223 [Svarta stolen] Vad sitter de tävlande i under utfrågningen i brittiska Mastermind? | 0) En vit snurrstol / 1) En hög barstol / 2) En svart läderstol / 3) En röd plyschfåtölj
+tvsb-0224 [Svarta stolen] Vad inspirerade Bill Wright till Mastermind-studions hotfulla stämning? | 0) Polisförhör i tv-deckare / 1) Muntliga examina i Oxford / 2) Rättegångar i London / 3) Förhör hos Gestapo i kriget
+tvsb-0225 [Bokstäver och siffror] Vilket program blev det allra första som sändes när brittiska Channel 4 startade 1982? | 0) Big Brother / 1) Countdown / 2) The Big Breakfast / 3) Come Dine with Me
+tvsb-0226 [Bokstäver och siffror] Från vilket land kommer frågesporten som brittiska Countdown bygger på? | 0) Nederländerna / 1) Kanada / 2) Belgien / 3) Frankrike
+tvsb-0227 [Slottsstormning] I vilket land sändes det kultförklarade lekprogrammet Takeshi's Castle 1986–1990? | 0) Japan / 1) Kina / 2) Sydkorea / 3) Taiwan
+tvsb-0228 [Miljonfrågan] Vem var programledare för brittiska Who Wants to Be a Millionaire? 1998–2014? | 0) Anne Robinson / 1) Chris Tarrant / 2) Bradley Walsh / 3) Jeremy Clarkson
+tvsb-0229 [Väskorna] Vem ger deltagaren erbjudanden att sälja sin väska i tävlingsprogrammet Deal or No Deal? | 0) Juryn / 1) Studiopubliken / 2) Programledaren / 3) Bankchefen
+tvsb-0230 [Överlevarna] Vem var programledare när amerikanska Survivor hade premiär i CBS år 2000? | 0) Mark Burnett / 1) Jeff Probst / 2) Phil Keoghan / 3) Ryan Seacrest
+tvsb-0231 [Aprilskämt] I vilket land skördade en familj spagetti från träd i BBC-programmet Panoramas aprilskämt 1957? | 0) Italien / 1) Schweiz / 2) Österrike / 3) Frankrike
+tvsb-0232 [Debatten] Vilka två kandidater möttes 1960 i USA:s första presidentvalsdebatter, sända från en tv-studio i Chicago? | 0) Kennedy och Nixon / 1) Nixon och Humphrey / 2) Johnson och Goldwater / 3) Eisenhower och Stevenson
+tvsb-0233 [Testbilden] Vilket spel spelar flickan med en clowndocka på BBC:s klassiska testbild Test Card F? | 0) Fia / 1) Kortspel / 2) Schack / 3) Luffarschack
+tvsb-0234 [Juryn] Vilken jurymedlem från brittiska Pop Idol fick en självklar plats i juryn när American Idol startade? | 0) Simon Cowell / 1) Louis Walsh / 2) Simon Fuller / 3) Pete Waterman
+tvsb-0235 [Mediemogulen] Vilken tecknad miljöhjälte kom CNN-grundaren Ted Turner på idén till? | 0) Inspector Gadget / 1) Captain Caveman / 2) Captain Planet / 3) He-Man
+tvsb-0236 [Lyckohjulet] Vem ledde amerikanska Wheel of Fortune tillsammans med Pat Sajak från 1983 till 2024? | 0) Jenny Jones / 1) Vanna White / 2) Kathie Lee Gifford / 3) Kelly Ripa
+tvsb-0237 [Studenterna] Vem var frågesportledare för University Challenge när det sändes i ITV 1962–1987? | 0) Jeremy Paxman / 1) Magnus Magnusson / 2) David Dimbleby / 3) Bamber Gascoigne
+tvsb-0238 [Hinderbanan] Under vilket namn är det japanska hinderbaneprogrammet Sasuke känt internationellt? | 0) Takeshi's Castle / 1) Ninja Warrior / 2) Gladiators / 3) Total Wipeout
+tvsb-0239 [Dejten] Vilken sångerska ledde det brittiska dejtingprogrammet Blind Date 1985–2003? | 0) Lulu / 1) Sandie Shaw / 2) Cilla Black / 3) Dusty Springfield
+tvsb-0240 [Labyrinten] Vem ledde de fyra första säsongerna av den brittiska tävlingen The Crystal Maze? | 0) Richard Ayoade / 1) Richard O'Brien / 2) Edward Tudor-Pole / 3) Richard Whiteley
+tvsb-0241 [Rutans röster] Vad kallas en programpresentatör i svensk tv, som julvärden på julafton? | 0) Speaker / 1) Tablåvärd / 2) Utropare / 3) Hallåa
+tvsb-0242 [Makeover] På vilken strömningstjänst hade nyversionen av Queer Eye premiär 2018? | 0) Amazon Prime Video / 1) Hulu / 2) HBO Max / 3) Netflix
+tvsb-0243 [Myter] Vilken tv-kanal sände vetenskapsprogrammet MythBusters? | 0) Animal Planet / 1) National Geographic / 2) Discovery Channel / 3) History Channel
+tvsb-0244 [Naturprofiler] Vilken djurpark i Queensland ägde och ledde tv-profilen Steve Irwin? | 0) Australia Zoo / 1) Melbourne Zoo / 2) Taronga Zoo / 3) Sea World
+tvsb-0245 [Talangjakt] Vilket tv-nätverk sände American Idol när programmet hade premiär 2002? | 0) Fox / 1) ABC / 2) CBS / 3) NBC
+tvsb-0246 [Ordgåtor] Vilket papper-och-penna-spel liknar ordgåtorna i Wheel of Fortune? | 0) Hänga gubbe / 1) Ordflätan / 2) Luffarschack / 3) Sänka skepp
+tvsb-0247 [Labyrinten] Vad samlar lagen in under spelen i den brittiska tävlingen The Crystal Maze? | 0) Kristaller / 1) Ledtrådar / 2) Guldmynt / 3) Nycklar
+tvsb-0248 [Skärpa] Hur många linjer har en tv-bild med så kallad full HD-upplösning? | 0) 720 / 1) 2160 / 2) 576 / 3) 1080
+tvsb-0249 [Grannkanaler] Vad heter den svenskspråkiga tv-kanalen hos finländska Yle? | 0) MTV3 / 1) Yle Fem / 2) Yle Vega / 3) Yle Teema
+tvsb-0250 [Slottsstormning] Vilken komiker spelade greven som deltagarna skulle nå i Takeshi's Castle? | 0) Hideo Kojima / 1) Ken Watanabe / 2) Takeshi Kitano / 3) Hayao Miyazaki

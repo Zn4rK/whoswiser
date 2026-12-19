@@ -1,0 +1,250 @@
+spea-0001 [Vid schackbrädet] Hur många pjäser har varje spelare när ett schackparti börjar? | 0) 12 / 1) 16 / 2) 14 / 3) 18
+spea-0002 [Schackregler] Vad kallas rockad med det torn som står närmast kungen? | 0) Lång rockad / 1) Halv rockad / 2) Snabb rockad / 3) Kort rockad
+spea-0003 [Schackregler] Hur många drag i följd utan bondedrag eller slag ger rätt att begära remi i schack? | 0) 50 / 1) 25 / 2) 40 / 3) 100
+spea-0004 [Schackregler] Hur många gånger måste samma ställning ha uppstått för att ett schackparti ska kunna bli remi? | 0) Två / 1) Fyra / 2) Tre / 3) Fem
+spea-0005 [Snabbschack] Hur lång betänketid har varje spelare som mest i ett blixtparti? | 0) 3 minuter / 1) 5 minuter / 2) 10 minuter / 3) 15 minuter
+spea-0006 [Schacköppningar] Vad kallas en schacköppning som innebär att man offrar en bonde? | 0) Gambit / 1) Fianchetto / 2) Gaffel / 3) Rockad
+spea-0007 [Schacktaktik] Vad kallas det när en pjäs inte kan flytta utan att en mer värdefull pjäs bakom den kan slås? | 0) Gaffel / 1) Avdragare / 2) Bindning / 3) Överlastning
+spea-0008 [Schacktaktik] Vad kallas läget när en schackspelare måste dra fast alla drag försämrar ställningen? | 0) Dragtvång / 1) Patt / 2) Bindning / 3) Remi
+spea-0009 [Schacktermer] Vad kallas det att placera löparen på b2 eller g2 efter att springarbonden flyttats fram? | 0) Gambit / 1) En passant / 2) Promovering / 3) Fianchetto
+spea-0010 [Schackets ursprung] Vad betyder det persiska ordet shah, som gett schackspelet dess namn? | 0) Krig / 1) Spel / 2) Kung / 3) Häst
+spea-0011 [Schackets ursprung] I vilket land kom schackets nuvarande regler till på 1400-talet? | 0) Italien / 1) Frankrike / 2) Spanien / 3) Persien
+spea-0012 [Indiskt ursprung] Vilken schackpjäs hette elefanten i det indiska chaturanga? | 0) Tornet / 1) Springaren / 2) Löparen / 3) Damen
+spea-0013 [Indiskt ursprung] Vad betyder ordet chaturanga på sanskrit? | 0) Kungens spel / 1) Delad i fyra / 2) Krigets konst / 3) Sextiofyra rutor
+spea-0014 [Medeltida fynd] På vilken ö i Yttre Hebriderna hittades en berömd samling schackpjäser från 1100-talet? | 0) Skye / 1) Lewis / 2) Mull / 3) Islay
+spea-0015 [Medeltida fynd] I vilket land tros de berömda Lewispjäserna från 1100-talet ha tillverkats? | 0) Norge / 1) Skottland / 2) Irland / 3) Danmark
+spea-0016 [Schack genom tiderna] I vilken stad hölls den första internationella schackturneringen 1851? | 0) Paris / 1) Wien / 2) London / 3) Berlin
+spea-0017 [Schackförbundet FIDE] Vilket år grundades världsschackförbundet FIDE? | 0) 1886 / 1) 1924 / 2) 1904 / 3) 1948
+spea-0018 [Schackförbundet FIDE] Vilket motto har världsschackförbundet FIDE? | 0) Citius, altius, fortius / 1) Mens sana in corpore sano / 2) Per aspera ad astra / 3) Gens una sumus
+spea-0019 [Schack-OS] Vilket år spelades den första schackolympiaden? | 0) 1927 / 1) 1912 / 2) 1930 / 3) 1936
+spea-0020 [Schack-OS] Hur ofta spelas schackolympiaden för landslag? | 0) Varje år / 1) Vartannat år / 2) Vart tredje år / 3) Vart fjärde år
+spea-0021 [Svenskt schack] Vilken placering nådde Sverige vid schackolympiaden 1935, landets största framgång där? | 0) Första / 1) Tredje / 2) Andra / 3) Fjärde
+spea-0022 [Schacktitlar] Vilken är den högsta titeln som FIDE delar ut till schackspelare? | 0) Stormästare / 1) Internationell mästare / 2) FIDE-mästare / 3) Kandidatmästare
+spea-0023 [Schacktitlar] Vilket ratingtal krävs minst för att bli stormästare i schack? | 0) 2200 / 1) 2500 / 2) 2400 / 3) 2700
+spea-0024 [Schacktitlar] Vilken härskare sägs ha delat ut titeln stormästare för första gången, år 1914? | 0) Vilhelm II / 1) Nikolaj II / 2) Frans Josef I / 3) Georg V
+spea-0025 [Schackrating] Vad är Arpad Elo mest känd för att ha skapat? | 0) Ett ratingsystem för spelstyrka / 1) Den första schackklockan / 2) Den algebraiska notationen / 3) Schackvarianten Schack960
+spea-0026 [Schackrating] Vilken schackspelare nådde i maj 2014 FIDE-ratingtalet 2882? | 0) Magnus Carlsen / 1) Garri Kasparov / 2) Fabiano Caruana / 3) Hikaru Nakamura
+spea-0027 [Schacknotation] Vilken bokstav står för springaren i svensk schacknotation? | 0) S / 1) H / 2) K / 3) N
+spea-0028 [Pjäsvärden] Vilket relativt värde, räknat i bönder, brukar ett torn ges i schack? | 0) 3 / 1) 5 / 2) 4 / 3) 7
+spea-0029 [Pjäsvärden] Vad kallas det i schack att byta en lätt pjäs mot motståndarens torn? | 0) Att vinna kvalitet / 1) Att vinna tempo / 2) Att vinna initiativet / 3) Att förvandla
+spea-0030 [Pjäsvärden] Vad brukar anses vara något starkare än en dam i schack? | 0) Två löpare / 1) Två torn / 2) Torn och bonde / 3) Löpare och springare
+spea-0031 [Vid schackbrädet] På vilken ruta står den vita damen när ett schackparti börjar? | 0) e1 / 1) c1 / 2) d8 / 3) d1
+spea-0032 [Schackpjäser] Vilken schackpjäs kan hota damen utan att damen kan slå den? | 0) Springaren / 1) Löparen / 2) Tornet / 3) Bonden
+spea-0033 [Pjäsernas gång] Vilken bokstav brukar springarens drag liknas vid? | 0) T / 1) V / 2) L / 3) Z
+spea-0034 [Schackpjäser] Vad kallas löpare och springare med ett gemensamt namn i schack? | 0) Tunga pjäser / 1) Officerare / 2) Flygelpjäser / 3) Lätta pjäser
+spea-0035 [Vid schackbrädet] Vad kallas de åtta lodräta rutraderna på ett schackbräde? | 0) Rader / 1) Diagonaler / 2) Kolumner / 3) Linjer
+spea-0036 [Vid schackbrädet] Vilken hörnruta ska vara ljus när schackbrädet placeras rätt? | 0) Hörnrutan närmast till vänster / 1) Hörnrutan närmast till höger / 2) Bortre högra hörnrutan / 3) Det spelar ingen roll
+spea-0037 [Schackmatt] Hur många drag tar det snabbaste möjliga schackmattet, tokmatt? | 0) Två / 1) Tre / 2) Fyra / 3) Fem
+spea-0038 [Schackmatt] Vilket fält i svarts ställning utnyttjas i den klassiska skolmatten? | 0) e5 / 1) f7 / 2) d7 / 3) h7
+spea-0039 [Schackformer] Vad kallas det när en schackspelare möter många motståndare samtidigt? | 0) Simultanschack / 1) Blindschack / 2) Korrespondensschack / 3) Blixtschack
+spea-0040 [Schackformer] Vad kallas schack som spelas utan att man använder bräde eller pjäser? | 0) Simultanschack / 1) Blindschack / 2) Snabbschack / 3) Problemschack
+spea-0041 [Schackformer] Hur skickades dragen traditionellt i korrespondensschack? | 0) Per telefon / 1) Per post / 2) Per telegraf / 3) Med budbärare
+spea-0042 [Schackvarianter] Vilken världsmästare uppfann schackvarianten Schack960? | 0) Garri Kasparov / 1) Bobby Fischer / 2) Emanuel Lasker / 3) José Raúl Capablanca
+spea-0043 [Schackvarianter] Hur många rutor har brädet i japanskt schack, shogi? | 0) 8 × 8 / 1) 10 × 10 / 2) 9 × 9 / 3) 9 × 10
+spea-0044 [Schackvarianter] Från vilket land kommer schackvarianten shogi? | 0) Japan / 1) Kina / 2) Korea / 3) Vietnam
+spea-0045 [Schackvarianter] Vad delar brädet på mitten i kinesiskt schack, xiangqi? | 0) En mur / 1) En bergskedja / 2) En flod / 3) En väg
+spea-0046 [Schackautomater] Vad dolde sig inuti den berömda schackautomaten Turken? | 0) Ett urverk / 1) En tränad apa / 2) En mänsklig spelare / 3) En magnet styrd utifrån
+spea-0047 [Schackautomater] Vilken fransk härskare besegrades enligt uppgift av schackautomaten Turken? | 0) Ludvig XVI / 1) Napoleon Bonaparte / 2) Ludvig XV / 3) Karl X
+spea-0048 [Schackdatorer] Vem publicerade 1950 en artikel om hur datorprogram skulle kunna spela schack? | 0) John von Neumann / 1) Norbert Wiener / 2) Claude Shannon / 3) Konrad Zuse
+spea-0049 [Schackdatorer] Vilket år vann Deep Blue för första gången ett parti mot en regerande världsmästare? | 0) 1989 / 1) 1994 / 2) 1996 / 3) 1997
+spea-0050 [Schackdatorer] Vilket företags dotterbolag presenterade schackprogrammet AlphaZero 2017? | 0) IBM / 1) Google / 2) Microsoft / 3) Facebook
+spea-0051 [Schacköppningar] Vilken schacköppning inleds med dragen 1.e4 c5? | 0) Franskt parti / 1) Caro-Kann / 2) Sicilianskt parti / 3) Skandinaviskt parti
+spea-0052 [Schacköppningar] Vilken schacköppning inleds med dragen 1.e4 e6? | 0) Sicilianskt parti / 1) Franskt parti / 2) Holländskt parti / 3) Caro-Kann
+spea-0053 [Första dragen] Vilken schacköppning inleds med dragen 1.e4 c6? | 0) Sicilianskt parti / 1) Franskt parti / 2) Caro-Kann / 3) Pirc
+spea-0054 [Första dragen] Vilken schacköppning inleds med dragen 1.e4 d5? | 0) Franskt parti / 1) Holländskt parti / 2) Skandinaviskt parti / 3) Aljechins försvar
+spea-0055 [Schacköppningar] Vilken schacköppning inleds med dragen 1.d4 d5 2.c4? | 0) Kungsgambit / 1) Slaviskt parti / 2) Damgambit / 3) Holländskt parti
+spea-0056 [Första dragen] Vilket drag gör vit som sitt andra drag i kungsgambit, efter 1.e4 e5? | 0) 2.Sf3 / 1) 2.d4 / 2) 2.Lc4 / 3) 2.f4
+spea-0057 [Första dragen] Med vilket drag inleder vit engelskt parti? | 0) 1.c4 / 1) 1.d4 / 2) 1.e4 / 3) 1.f4
+spea-0058 [Schacköppningar] Efter vilken spansk präst har öppningen spanskt parti fått sitt namn? | 0) Luis de Lucena / 1) Pedro Damiano / 2) Gioachino Greco / 3) Ruy Lopez
+spea-0059 [Schackpjäser] Efter vilken spelare har den klassiska standardformen på schackpjäser fått sitt namn? | 0) Paul Morphy / 1) Howard Staunton / 2) Adolf Anderssen / 3) Wilhelm Steinitz
+spea-0060 [Schackets kungar] Mot vem spelade Wilhelm Steinitz den första officiella VM-matchen i schack 1886? | 0) Emanuel Lasker / 1) Paul Morphy / 2) Adolf Anderssen / 3) Johannes Zukertort
+spea-0061 [Schackets kungar] I vilken stad föddes den förste officielle schackvärldsmästaren Wilhelm Steinitz? | 0) Wien / 1) Budapest / 2) Prag / 3) Berlin
+spea-0062 [Schackets kungar] Vilken schackspelare var världsmästare åren 1894–1921? | 0) Emanuel Lasker / 1) Wilhelm Steinitz / 2) José Raúl Capablanca / 3) Siegbert Tarrasch
+spea-0063 [Schackets kungar] Vilket yrke hade schackvärldsmästaren Emanuel Lasker? | 0) Läkare / 1) Advokat / 2) Präst / 3) Matematiker
+spea-0064 [Schackets kungar] Hur många turnerings- och matchpartier spelade Capablanca i rad utan förlust 1916–1923? | 0) 63 / 1) 33 / 2) 45 / 3) 100
+spea-0065 [Schackets kungar] I vilket land dog Aleksandr Aljechin 1946 som regerande världsmästare i schack? | 0) Frankrike / 1) Spanien / 2) Portugal / 3) Schweiz
+spea-0066 [Mästare på brädet] Vilken nederländare var världsmästare i schack 1935–1937? | 0) Max Euwe / 1) Jan Timman / 2) Anish Giri / 3) Hein Donner
+spea-0067 [Mästare på brädet] I vilket dåvarande storfurstendöme föddes schackvärldsmästaren Michail Botvinnik 1911? | 0) Litauen / 1) Polen / 2) Finland / 3) Estland
+spea-0068 [Mästare på brädet] Vem vann FIDE:s första turnering om världsmästartiteln 1948? | 0) Michail Botvinnik / 1) Vasilij Smyslov / 2) Paul Keres / 3) Max Euwe
+spea-0069 [Mästare på brädet] Vilken schackvärldsmästare var även operasångare? | 0) Vasilij Smyslov / 1) Michail Tal / 2) Boris Spasskij / 3) Tigran Petrosian
+spea-0070 [Sovjetisk skola] I vilken stad föddes schackvärldsmästaren Michail Tal? | 0) Tallinn / 1) Riga / 2) Vilnius / 3) Minsk
+spea-0071 [Sovjetisk skola] Vilken schackvärldsmästare föddes 1929 i Tbilisi av armeniska föräldrar? | 0) Garri Kasparov / 1) Levon Aronian / 2) Michail Tal / 3) Tigran Petrosian
+spea-0072 [Kalla krigets schack] I vilken stad spelades VM-matchen i schack mellan Bobby Fischer och Boris Spasskij 1972? | 0) Helsingfors / 1) Reykjavík / 2) Oslo / 3) Köpenhamn
+spea-0073 [Kalla krigets schack] Vilket lands medborgarskap fick Bobby Fischer år 2004? | 0) Japan / 1) Schweiz / 2) Island / 3) Ungern
+spea-0074 [VM i schack] Vilken världsmästare räknas som den mest framgångsrike turneringsspelaren i schack, med minst 150 segrar? | 0) Anatolij Karpov / 1) Garri Kasparov / 2) Magnus Carlsen / 3) Michail Botvinnik
+spea-0075 [Kalla krigets schack] Vilka två spelare möttes i den VM-match i schack som FIDE avbröt 1984? | 0) Karpov och Kortjnoj / 1) Spasskij och Fischer / 2) Karpov och Kasparov / 3) Kasparov och Short
+spea-0076 [Kalla krigets schack] Vilken schackstormästare hoppade av från Sovjetunionen och sökte asyl i Nederländerna 1976? | 0) Viktor Kortjnoj / 1) Anatolij Karpov / 2) Garri Kasparov / 3) Lev Polugajevskij
+spea-0077 [Schackstjärnor] I vilken stad föddes schackvärldsmästaren Garri Kasparov? | 0) Jerevan / 1) Tbilisi / 2) Baku / 3) Moskva
+spea-0078 [VM i schack] Vem bröt sig 1993 loss från FIDE tillsammans med Garri Kasparov och spelade en egen VM-match? | 0) Nigel Short / 1) Anatolij Karpov / 2) Vladimir Kramnik / 3) Jan Timman
+spea-0079 [VM i schack] Vem besegrade Garri Kasparov i en VM-match i London år 2000? | 0) Viswanathan Anand / 1) Veselin Topalov / 2) Vladimir Kramnik / 3) Anatolij Karpov
+spea-0080 [VM i schack] Vem förlorade mot Vladimir Kramnik 2006 i matchen som återförenade VM-titeln i schack? | 0) Viswanathan Anand / 1) Ruslan Ponomarjov / 2) Veselin Topalov / 3) Nigel Short
+spea-0081 [Schackstjärnor] Vad blev Magnus Carlsen först i historien med år 2014? | 0) Att slå en schackdator i en match / 1) Att nå över 2900 i rating / 2) Att bli stormästare som 12-åring / 3) Att ha alla tre VM-titlarna samtidigt
+spea-0082 [Schackstjärnor] Vilken spelare gick 2017–2018 obesegrad i 100 klassiska partier på toppnivå? | 0) Magnus Carlsen / 1) Fabiano Caruana / 2) Hikaru Nakamura / 3) Ding Liren
+spea-0083 [Schackstjärnor] Från vilken indisk stad kommer både Viswanathan Anand och Gukesh Dommaraju? | 0) Mumbai / 1) Chennai / 2) Delhi / 3) Kolkata
+spea-0084 [Schackstjärnor] Vilket år blev Gukesh Dommaraju den yngste världsmästaren i schack genom tiderna? | 0) 2021 / 1) 2024 / 2) 2022 / 3) 2023
+spea-0085 [Damschack] Vilken ungersk schackspelare blev stormästare 1991, 15 år och 4 månader gammal? | 0) Judit Polgár / 1) Peter Lékó / 2) Hou Yifan / 3) Maia Tjiburdanidze
+spea-0086 [Damschack] Från vilket land kommer Hou Yifan, den yngsta kvinna som blivit världsmästare i schack? | 0) Vietnam / 1) Kina / 2) Sydkorea / 3) Japan
+spea-0087 [Schackgenier] Från vilken amerikansk stad kom 1850-talets schackgeni Paul Morphy? | 0) Boston / 1) New Orleans / 2) Philadelphia / 3) Chicago
+spea-0088 [Schackgenier] Vilken fransk kompositör var också sin tids starkaste schackspelare på 1700-talet? | 0) Rameau / 1) Grétry / 2) Lully / 3) Philidor
+spea-0089 [Berömda partier] Vem förde de vita pjäserna i det berömda "odödliga partiet" i London 1851? | 0) Lionel Kieseritzky / 1) Howard Staunton / 2) Paul Morphy / 3) Adolf Anderssen
+spea-0090 [Schack-VM] Vad heter FIDE-turneringen som utser utmanaren till världsmästaren i schack? | 0) Interzonturneringen / 1) Kandidatturneringen / 2) Schackolympiaden / 3) Grand Prix-turneringen
+spea-0091 [Schack i kulturen] Vilken österrikisk författare gav 1943 ut novellen Schack? | 0) Stefan Zweig / 1) Franz Kafka / 2) Thomas Mann / 3) Arthur Schnitzler
+spea-0092 [Schack i kulturen] Vad heter schackets gudinna, som dyker upp i en dikt av Marcus Hieronymus Vida från 1527? | 0) Kalliope / 1) Nike / 2) Tyche / 3) Caissa
+spea-0093 [Schack i kulturen] Vilken konstnär slutade helt att måla för att i stället spela schack? | 0) Marcel Duchamp / 1) Pablo Picasso / 2) Henri Matisse / 3) Paul Klee
+spea-0094 [Schack på film] Vilken skådespelare tog själv initiativ till schackscenerna i filmen Casablanca? | 0) Cary Grant / 1) Clark Gable / 2) James Stewart / 3) Humphrey Bogart
+spea-0095 [Schack på film] I vilken filmserie förekommer så kallat trollkarlsschack? | 0) Sagan om ringen / 1) Star Wars / 2) Narnia / 3) Harry Potter
+spea-0096 [Schack på film] Vad heter den fiktiva schackspelaren i tv-serien The Queen's Gambit från 2020? | 0) Beth March / 1) Anna Gray / 2) Beth Harmon / 3) Judith Harmon
+spea-0097 [Schack i kulturen] I vilket av Shakespeares skådespel spelar två av personerna schack? | 0) Stormen / 1) Hamlet / 2) Macbeth / 3) Othello
+spea-0098 [Svenskt schack] I vilken kyrka finns Albertus Pictors målning där Döden spelar schack? | 0) Täby kyrka / 1) Uppsala domkyrka / 2) Härkeberga kyrka / 3) Storkyrkan
+spea-0099 [Svenskt schack] Vem blev 1992 den femte kvinnan i världen att få titeln stormästare i schack? | 0) Judit Polgár / 1) Hou Yifan / 2) Maia Tjiburdanidze / 3) Pia Cramling
+spea-0100 [Svenskt schack] Vilken svensk stormästare stannade i Argentina 1939–1948 sedan kriget brutit ut under schack-OS? | 0) Gösta Stoltz / 1) Erik Lundin / 2) Ulf Andersson / 3) Gideon Ståhlberg
+spea-0101 [Brädspel] Hur många tärningar slår man med i backgammon? | 0) En / 1) Tre / 2) Fyra / 3) Två
+spea-0102 [Brädspel] Hur många spetsar, eller rutor, har spelplanen i backgammon? | 0) 20 / 1) 24 / 2) 28 / 3) 30
+spea-0103 [Dam och kvarn] På vilka rutor flyttar man brickorna i damspel? | 0) Bara de ljusa / 1) Bara de mörka / 2) På alla rutor / 3) Bara längs kanterna
+spea-0104 [Dam och kvarn] Hur många pjäser har varje spelare i kvarnspel? | 0) Nio / 1) Sju / 2) Åtta / 3) Tolv
+spea-0105 [Dam och kvarn] Från vilken tid kommer de äldsta säkra beläggen för kvarnspel? | 0) Bronsåldern / 1) Vikingatiden / 2) Romarriket / 3) Renässansen
+spea-0106 [Fia och släktingar] Från vilket latinskt ord tros spelet fia ha fått sitt svenska namn? | 0) Fides / 1) Finis / 2) Ficus / 3) Fiat
+spea-0107 [Fia och släktingar] Vad betyder namnet på det indiska brädspelet pachisi? | 0) Fyra vägar / 1) Korset / 2) Tjugofem / 3) Kungens väg
+spea-0108 [Fia och släktingar] Vad kastar man traditionellt i stället för tärningar i det indiska spelet pachisi? | 0) Pinnar / 1) Mynt / 2) Kaurisnäckor / 3) Ben
+spea-0109 [Uråldriga spel] Från vilket forntida land kommer brädspelet senet? | 0) Mesopotamien / 1) Grekland / 2) Egypten / 3) Persien
+spea-0110 [Uråldriga spel] Vad kallas spelfamiljen där man flyttar kulor eller frön mellan gropar i ett bräde? | 0) Mancala / 1) Go / 2) Senet / 3) Halma
+spea-0111 [Uråldriga spel] Från vilket språk kommer ordet mancala? | 0) Arabiska / 1) Swahili / 2) Persiska / 3) Turkiska
+spea-0112 [Svart och vitt] Efter vad har brädspelet Othello fått sitt namn? | 0) En opera av Verdi / 1) En roman av Dumas / 2) En tragedi av Shakespeare / 3) En grekisk myt
+spea-0113 [Svart och vitt] Vad hette det äldre spelet som Othello bygger på? | 0) Gomoku / 1) Halma / 2) Reversi / 3) Go
+spea-0114 [På rad] Vem kan alltid vinna i Fyra i rad om den spelar rätt? | 0) Den som lägger andra brickan / 1) Ingen – det blir alltid oavgjort / 2) Den med röda brickor / 3) Den som börjar
+spea-0115 [På rad] Hur slutar tre i rad om båda spelarna spelar helt rätt? | 0) Den som börjar vinner / 1) Den andra spelaren vinner / 2) Oavgjort / 3) Det avgörs av slumpen
+spea-0116 [På rad] Hur många i rad behöver man för att vinna i luffarschack? | 0) Fem / 1) Tre / 2) Fyra / 3) Sex
+spea-0117 [Klurigt] Från vilket land kom Mordecai Meirowitz, som uppfann spelet Mastermind 1970? | 0) Storbritannien / 1) Ungern / 2) Kanada / 3) Israel
+spea-0118 [Strategispel] I vilket land gavs strategispelet Risk ut första gången 1957? | 0) USA / 1) Frankrike / 2) Storbritannien / 3) Tyskland
+spea-0119 [Strategispel] Vad föreställer spelbrädet i Risk? | 0) En världskarta / 1) En karta över Europa / 2) Ett rutnät med 10 × 10 rutor / 3) En stjärna
+spea-0120 [Strategispel] Vilken flyttbar pjäs är den enda som kan slå fältmarskalken i Stratego? | 0) Minören / 1) Spejaren / 2) Generalen / 3) Spionen
+spea-0121 [Strategispel] Vad ska man hitta hos motståndaren för att vinna i Stratego? | 0) Kungen / 1) Flaggan / 2) Bomben / 3) Spionen
+spea-0122 [Monopol] Vilket år lanserade Parker Brothers sällskapsspelet Monopol? | 0) 1904 / 1) 1935 / 2) 1924 / 3) 1949
+spea-0123 [Monopol] Hur många stationer finns det på spelplanen i Monopol? | 0) Fyra / 1) Två / 2) Tre / 3) Sex
+spea-0124 [Monopol] Vilket år kom Monopol ut på svenska för första gången? | 0) 1946 / 1) 1956 / 2) 1966 / 3) 1936
+spea-0125 [Mordgåtan] Vad heter mordoffret i sällskapsspelet Cluedo? | 0) Doktor Svart / 1) Överste Senap / 2) Professor Plommon / 3) Pastor Grön
+spea-0126 [Mordgåtan] Vilken färg hör till den misstänkte Överste Senap i Cluedo? | 0) Röd / 1) Brun / 2) Gul / 3) Grön
+spea-0127 [Ordspel] Hur många bokstavsbrickor finns i ett Scrabblespel? | 0) 98 / 1) 104 / 2) 100 / 3) 120
+spea-0128 [Ordspel] Hur stor är spelplanen i Scrabble? | 0) 15 gånger 15 rutor / 1) 13 gånger 13 rutor / 2) 17 gånger 17 rutor / 3) 19 gånger 19 rutor
+spea-0129 [Frågesport] Vilket yrke hade Chris Haney och Scott Abbott, som uppfann Trivial Pursuit 1979? | 0) Journalister / 1) Lärare / 2) Ishockeyspelare / 3) Bibliotekarier
+spea-0130 [Frågesport] Vilket spel spelade uppfinnarna av Trivial Pursuit när de fick idén? | 0) Scrabble / 1) Monopol / 2) Cluedo / 3) Bridge
+spea-0131 [Frågesport] I hur många breda kategorier delades frågorna in i det ursprungliga Trivial Pursuit? | 0) Fyra / 1) Fem / 2) Åtta / 3) Sex
+spea-0132 [Moderna klassiker] Hur många poäng behöver man för att vinna i Settlers of Catan? | 0) 10 / 1) 7 / 2) 12 / 3) 15
+spea-0133 [Moderna klassiker] Vilken historisk händelse inspirerade Klaus Teuber till spelet Catan? | 0) Kolonisationen av Amerika / 1) Vikingarnas färd till Vinland / 2) Guldrushen i Kalifornien / 3) Upptäckten av Island
+spea-0134 [Moderna klassiker] Vad bygger spelarna längs kartan i brädspelet Ticket to Ride? | 0) Vägar / 1) Järnvägslinjer / 2) Kanaler / 3) Flyglinjer
+spea-0135 [Moderna klassiker] Vem konstruerade brädspelet Ticket to Ride? | 0) Klaus Teuber / 1) Alan R. Moon / 2) Reiner Knizia / 3) Matt Leacock
+spea-0136 [Moderna klassiker] Vad skiljer brädspelet Pandemic från de flesta andra brädspel? | 0) Spelarna samarbetar mot spelet / 1) Det saknar tärningar och kort / 2) Det spelas helt utan bräde / 3) Det har ingen vinnare
+spea-0137 [Hoppa och flytta] Vad betyder ordet halma på grekiska? | 0) Stjärna / 1) Väg / 2) Spel / 3) Hopp
+spea-0138 [Hoppa och flytta] Vilket äldre brädspel bygger kinaschack på? | 0) Go / 1) Xiangqi / 2) Halma / 3) Mahjong
+spea-0139 [Hoppa och flytta] Vilken form har brädet i kinaschack? | 0) En kvadrat / 1) En sexuddig stjärna / 2) En cirkel / 3) En triangel
+spea-0140 [Sällskapsspel] Vad hette den första kommersiella versionen av Sänka skepp, utgiven i USA 1931? | 0) Battleship / 1) Salvo / 2) Broadside / 3) Torpedo
+spea-0141 [Sällskapsspel] Vilka fyra färger har cirklarna på spelmattan i Twister? | 0) Röd, blå, gul och grön / 1) Röd, blå, gul och vit / 2) Svart, vit, röd och grön / 3) Orange, lila, blå och grön
+spea-0142 [Nordiska brädspel] Vad är vanligen kungens mål i det gamla nordiska brädspelet hnefatafl? | 0) Att slå alla motståndarens pjäser / 1) Att nå en hörnruta / 2) Att nå mittrutan / 3) Att sätta motståndarens kung matt
+spea-0143 [Nordiska brädspel] Vem nedtecknade 1732 reglerna för det samiska brädspelet tablut? | 0) Olof Rudbeck / 1) Anders Celsius / 2) Johan Turi / 3) Carl von Linné
+spea-0144 [Nordiska brädspel] Vad kallas den större pjäsen i mitten som ska fällas sist i kubb? | 0) Drottningen / 1) Kungen / 2) Tornet / 3) Hövdingen
+spea-0145 [Svenska rollspel] Vilket år kom det svenska rollspelet Drakar och Demoner ut första gången? | 0) 1974 / 1) 1982 / 2) 1986 / 3) 1990
+spea-0146 [Svarta och vita stenar] Hur många linjer har ett vanligt go-bräde i varje riktning? | 0) 15 / 1) 17 / 2) 21 / 3) 19
+spea-0147 [Asiatiska spel] Vad heter brädspelet go på koreanska? | 0) Weiqi / 1) Igo / 2) Janggi / 3) Baduk
+spea-0148 [Asiatiska spel] I vilket land uppfanns brädspelet go? | 0) Kina / 1) Japan / 2) Korea / 3) Indien
+spea-0149 [Svarta och vita stenar] Var på brädet placerar man stenarna i go? | 0) I rutorna / 1) Bara längs kanterna / 2) På linjernas skärningspunkter / 3) På diagonalerna
+spea-0150 [Brickspel] Vad betydde det ursprungliga kinesiska namnet på brickspelet mahjong? | 0) Drake / 1) Bambu / 2) Sparv / 3) Vind
+spea-0151 [Brickspel] Hur många deltagare spelar vanligtvis ett parti mahjong? | 0) Fyra / 1) Två / 2) Tre / 3) Sex
+spea-0152 [Brickor och klossar] Hur många brickor har en vanlig dominouppsättning? | 0) 24 / 1) 32 / 2) 36 / 3) 28
+spea-0153 [Brickor och klossar] Vad har dominospelet troligen fått sitt namn efter? | 0) En italiensk stad / 1) Ett latinskt räkneord / 2) Sin uppfinnare / 3) Ett klädesplagg
+spea-0154 [Brickor och klossar] Från vilket språk kommer namnet på klosspelet Jenga? | 0) Zulu / 1) Swahili / 2) Hindi / 3) Maori
+spea-0155 [Logiska spel] Vilket talsystem används i den vinnande strategin för tändsticksspelet nim? | 0) Binära tal / 1) Romerska siffror / 2) Hexadecimala tal / 3) Primtal
+spea-0156 [Kortleken] Var tros spelkorten ha sitt ursprung? | 0) Indien / 1) Egypten / 2) Persien / 3) Kina
+spea-0157 [Kortleken] I vilket land förenklades kortsymbolerna till spader, klöver, ruter och hjärter på 1480-talet? | 0) Italien / 1) Spanien / 2) Tyskland / 3) Frankrike
+spea-0158 [Kortleken] Vad var esset ursprungligen i kortleken? | 0) En kung / 1) En joker / 2) En tia / 3) En etta
+spea-0159 [Kortleken] Vad betyder det grekiska ord som kortfärgen spader har fått sitt namn från? | 0) Spade / 1) Löv / 2) Spjut / 3) Svärd
+spea-0160 [Tarot] Hur många kort har en tarotkortlek? | 0) 52 / 1) 78 / 2) 64 / 3) 72
+spea-0161 [Tarot] I vilket land uppstod tarotleken på 1400-talet? | 0) Frankrike / 1) Italien / 2) Egypten / 3) Spanien
+spea-0162 [Tarot] Vad heter det onumrerade trumfkortet i en tarotlek? | 0) Magikern / 1) Världen / 2) Narren / 3) Eremiten
+spea-0163 [Ensamspel] Vad betyder ordet patiens på franska? | 0) Ensamhet / 1) Ordning / 2) Tålamod / 3) Tur
+spea-0164 [Kortspel i världen] Vilket land räknar kortspelet skat som sitt nationalkortspel? | 0) Österrike / 1) Tyskland / 2) Schweiz / 3) Nederländerna
+spea-0165 [Kortspel i världen] Vad symboliserar de tolv sviterna i en japansk hanafuda-kortlek? | 0) Årets månader / 1) Djuren i zodiaken / 2) Tolv gudar / 3) Dygnets timmar
+spea-0166 [Sticktagning] I vilket land uppstod kortspelet whist på 1600-talet? | 0) Frankrike / 1) Nederländerna / 2) England / 3) Skottland
+spea-0167 [Sticktagning] Vad syftar namnet whist troligen på? | 0) Att man blandar korten / 1) Att man vinner stick / 2) Ett engelskt ortnamn / 3) Att man ska vara tyst
+spea-0168 [Sticktagning] Hur många kort får varje spelare i en giv i whist? | 0) 10 / 1) 12 / 2) 15 / 3) 13
+spea-0169 [Bridge] Vad kallas spelförarens partner, vars kort läggs synliga på bordet i bridge? | 0) Motspelare / 1) Sangspelare / 2) Träkarl / 3) Förhand
+spea-0170 [Bridge] Vem uppfann den moderna kontraktsbridgen 1925? | 0) Harold Stirling Vanderbilt / 1) Ely Culbertson / 2) Charles Goren / 3) Edmond Hoyle
+spea-0171 [Bridge] Vilken färg rankas lägst i budgivningen i bridge? | 0) Ruter / 1) Klöver / 2) Hjärter / 3) Spader
+spea-0172 [Bridge] Ur vilket äldre kortspel har bridge utvecklats? | 0) Poker / 1) Canasta / 2) Piquet / 3) Whist
+spea-0173 [Kombinationer] Från vilket land kommer kortspelet canasta? | 0) Mexiko / 1) Spanien / 2) Uruguay / 3) Chile
+spea-0174 [Kombinationer] Vad betyder ordet canasta på spanska? | 0) Kort / 1) Hand / 2) Korg / 3) Fest
+spea-0175 [Kombinationer] Vilket brickspel bygger på samma grundprincip som kortspelet rummy? | 0) Mahjong / 1) Domino / 2) Scrabble / 3) Go
+spea-0176 [Kortspel för alla] Vad ska man samla på i kortspelet finns i sjön? | 0) Par / 1) Stegar / 2) Fyrtal / 3) Ess
+spea-0177 [Kortspel för alla] Vilket kort ska man undvika förutom hjärterkorten i spelet Svarta Maria? | 0) Spader kung / 1) Spader dam / 2) Klöver knekt / 3) Hjärter ess
+spea-0178 [Kortspel för alla] Vem uppfann kortspelet UNO 1971? | 0) Milton Bradley / 1) Charles Darrow / 2) Merle Robbins / 3) Klaus Teuber
+spea-0179 [Svenska kortspel] Från vilket franskt hasardspel härstammar det svenska kortspelet kille? | 0) Piquet / 1) Coucou / 2) Baccarat / 3) Belote
+spea-0180 [Svenska kortspel] Från vilket lands kortspel myllymatti härstammar troligen skitgubbe? | 0) Norge / 1) Danmark / 2) Estland / 3) Finland
+spea-0181 [Tjugoett] Vilken poängsumma ska man komma så nära som möjligt i Black Jack? | 0) 17 / 1) 24 / 2) 21 / 3) 31
+spea-0182 [Tjugoett] Vid vilken poäng måste dealern stanna i Black Jack? | 0) 15 / 1) 16 / 2) 17 / 3) 18
+spea-0183 [Tjugoett] Hur mycket ger en black jack, ess plus tiovärt kort, normalt i vinst? | 0) 1,5 gånger insatsen / 1) 2 gånger insatsen / 2) 3 gånger insatsen / 3) Lika mycket som insatsen
+spea-0184 [Poker] Hur många olika pokerhänder med fem kort finns det i en vanlig kortlek? | 0) 2 598 960 / 1) 1 302 540 / 2) 311 875 200 / 3) 52 000
+spea-0185 [Poker] Vad kallas den högsta pokerhanden, ess till tia i samma färg? | 0) Royal straight flush / 1) Fyrtal / 2) Kåk / 3) Färg
+spea-0186 [Poker] Vad kallas en pokerhand med tretal och ett par? | 0) Färg / 1) Kåk / 2) Stege / 3) Två par
+spea-0187 [Poker] Hur många egna kort, så kallade hålkort, får varje spelare i Texas hold'em? | 0) Två / 1) Ett / 2) Tre / 3) Fem
+spea-0188 [World Series] I vilken stad avgörs World Series of Poker? | 0) Atlantic City / 1) Reno / 2) Monte Carlo / 3) Las Vegas
+spea-0189 [World Series] Vad får varje turneringsvinnare i World Series of Poker förutom prispengar? | 0) En ring / 1) Ett armband / 2) Ett bälte / 3) En pokal
+spea-0190 [Roulette] Hur många fack har ett europeiskt roulettehjul? | 0) 36 / 1) 37 / 2) 38 / 3) 40
+spea-0191 [Roulette] Vad skiljer det amerikanska roulettehjulet från det europeiska? | 0) Det saknar nolla / 1) Det har 40 fack / 2) Kulan snurrar åt samma håll som hjulet / 3) Det har en dubbelnolla
+spea-0192 [Roulette] Vad betyder ordet roulette på franska? | 0) Snurrande kula / 1) Lycka / 2) Litet hjul / 3) Rött och svart
+spea-0193 [Spelbanken] Vilken arkitekt byggde det nya kasinot i Monte Carlo, invigt 1878? | 0) Georges-Eugène Haussmann / 1) Gustave Eiffel / 2) Eugène Viollet-le-Duc / 3) Charles Garnier
+spea-0194 [Spelbanken] Vilka har länge varit förbjudna att gå in på kasinot i Monte Carlo? | 0) Monacos egna medborgare / 1) Personer under 25 år / 2) Turister utan pass / 3) Militärer i uniform
+spea-0195 [Spelbanken] Vem uppfann den enarmade banditen? | 0) Charles Fey / 1) Charles Goodyear / 2) Milton Bradley / 3) Thomas Edison
+spea-0196 [Spel om pengar] Vilket år förbjöds enarmade banditer i Sverige? | 0) 1959 / 1) 1979 / 2) 1969 / 3) 1989
+spea-0197 [Spel om pengar] I vilket lands lottospel från 1500-talet har bingo sitt ursprung? | 0) England / 1) Frankrike / 2) USA / 3) Italien
+spea-0198 [Spel om pengar] Hur många nummer av 35 skulle man pricka in när Lotto startade i Sverige 1980? | 0) Fem / 1) Sju / 2) Sex / 3) Åtta
+spea-0199 [Spel om pengar] Hur många fotbollsmatcher har man tippat på Stryktipset sedan 1969? | 0) 10 / 1) 12 / 2) 13 / 3) 15
+spea-0200 [Spel om pengar] Vilket år hade Stryktipset premiär? | 0) 1924 / 1) 1944 / 2) 1934 / 3) 1954
+spea-0201 [Tärningen är kastad] Vilken summa har två motstående sidor på en vanlig sexsidig tärning? | 0) 6 / 1) 8 / 2) 7 / 3) 12
+spea-0202 [Geometri och tärningar] Vilken geometrisk kropp har formen av en vanlig sexsidig tärning? | 0) Tetraeder / 1) Kub / 2) Oktaeder / 3) Prisma
+spea-0203 [Geometri och tärningar] Vilken geometrisk kropp har formen av en tjugosidig tärning? | 0) Dodekaeder / 1) Oktaeder / 2) Ikosaeder / 3) Tetraeder
+spea-0204 [Tärningen är kastad] I vilka nutida länder har man hittat tärningar av djurben från omkring 3000 f.Kr.? | 0) Egypten och Sudan / 1) Grekland och Turkiet / 2) Pakistan och Iran / 3) Kina och Mongoliet
+spea-0205 [Tärningen är kastad] Vilka valörer finns på en pokertärning? | 0) Ess, kung, dam, knekt, joker och 10 / 1) Ess, 2, 3, 4, 5 och 6 / 2) Kung, dam, knekt, 10, 9 och 8 / 3) Ess, kung, dam, knekt, 10 och 9
+spea-0206 [Tärningen är kastad] Vad betyder tärningsslaget 2T6 i rollspel? | 0) Sex tvåsidiga tärningar / 1) Två sexsidiga tärningar / 2) En tärning slagen två gånger / 3) Två tiosidiga tärningar
+spea-0207 [Yatzy] Hur många kast får man högst per tur i Yatzy? | 0) Två / 1) Fyra / 2) Fem / 3) Tre
+spea-0208 [Yatzy] Hur många poäng måste man minst ha på övre delen av Yatzyprotokollet för att få bonus? | 0) 50 / 1) 70 / 2) 84 / 3) 63
+spea-0209 [Yatzy] Vilken amerikansk spelmakare köpte 1956 rättigheterna till tärningsspelet som blev Yahtzee? | 0) Edwin S. Lowe / 1) Milton Bradley / 2) Charles Darrow / 3) Merle Robbins
+spea-0210 [Yatzy] Vilken är den högsta möjliga poängsumman i Yatzy? | 0) 300 / 1) 350 / 2) 400 / 3) 374
+spea-0211 [Tärningsspel] Vilka ögonsummor ger direkt vinst på öppningskastet i craps? | 0) 2 eller 12 / 1) 6 eller 8 / 2) 10 eller 12 / 3) 7 eller 11
+spea-0212 [Kuben] Vilket yrke hade Ernő Rubik, som uppfann Rubiks kub? | 0) Matematiker / 1) Ingenjör / 2) Arkitekt / 3) Leksakstillverkare
+spea-0213 [Kuben] Hur många färgade rutor finns det sammanlagt på en vanlig Rubiks kub? | 0) 48 / 1) 54 / 2) 64 / 3) 72
+spea-0214 [Kuben] Med hur många vridningar kan en Rubiks kub alltid lösas, enligt ett bevis från 2010? | 0) 14 / 1) 20 / 2) 26 / 3) 32
+spea-0215 [Kuben] Under vilket årtionde var Rubiks kub som mest populär? | 0) 1980-talet / 1) 1960-talet / 2) 1970-talet / 3) 1990-talet
+spea-0216 [Kuben] Vem gjorde lösningsmetoden CFOP känd, så att den ofta bär hennes namn? | 0) Feliks Zemdegs / 1) Jessica Fridrich / 2) Tomas Rokicki / 3) Lars Petrus
+spea-0217 [Sifferpussel] Hur många siffror måste minst vara ifyllda från början i ett sudoku med en enda lösning? | 0) 17 / 1) 9 / 2) 21 / 3) 27
+spea-0218 [Sifferpussel] Vilket japanskt förlag gav sudoku dess namn 1984? | 0) Nintendo / 1) Gakken / 2) Nikoli / 3) Kodansha
+spea-0219 [Sifferpussel] Vilken matematisk struktur utgör lösningen till ett sudoku? | 0) En magisk kvadrat / 1) En latinsk kvadrat / 2) Pascals triangel / 3) En Fibonaccispiral
+spea-0220 [Sifferpussel] Vilket var det ursprungliga engelska namnet på logikspelet kakuro? | 0) Cross Sums / 1) Number Place / 2) Word Search / 3) Number Cross
+spea-0221 [Magiska kvadrater] Vilken är den magiska summan i en normal magisk kvadrat med 3 × 3 rutor? | 0) 15 / 1) 12 / 2) 18 / 3) 45
+spea-0222 [Magiska kvadrater] Av vilken storlek finns det ingen magisk kvadrat? | 0) 3x3 / 1) 4x4 / 2) 2x2 / 3) 5x5
+spea-0223 [Ordgåtor] Vem konstruerade det första moderna korsordet, publicerat 1913? | 0) Joseph Pulitzer / 1) Arthur Wynne / 2) Sam Loyd / 3) Lewis Carroll
+spea-0224 [Ordgåtor] Vilken tidning lanserade ordet korsord på svenska 1925? | 0) Dagens Nyheter / 1) Göteborgs-Tidningen / 2) Aftonbladet / 3) Svenska Dagbladet
+spea-0225 [Ordgåtor] Vad kallas korsord ofta i vardagligt tal på svenska? | 0) Rutor / 1) Kryss / 2) Ordfläta / 3) Gåta
+spea-0226 [Läggspel] Hur många bitar består ett tangram av? | 0) Fem / 1) Sju / 2) Sex / 3) Nio
+spea-0227 [Läggspel] Vilka pusselbitar brukar man börja med när man lägger ett vanligt pussel? | 0) Mittbitarna / 1) De mörkaste bitarna / 2) Bitarna med himmel / 3) Kantbitarna
+spea-0228 [Läggspel] Vad händer om man byter plats på två brickor i ett femtonspel när man sätter ihop det? | 0) Det löses snabbare / 1) Det blir olösbart / 2) Det får två lösningar / 3) Ingenting särskilt
+spea-0229 [Läggspel] Vilken regel gäller när man flyttar skivor i Tornen i Hanoi? | 0) Man får bara flytta två skivor åt gången / 1) Skivorna måste flyttas medsols / 2) Mellanpinnen får aldrig användas / 3) En större skiva får inte ligga på en mindre
+spea-0230 [Läggspel] Hur många olika pentominoer finns det om rotationer och speglingar inte räknas? | 0) 8 / 1) 10 / 2) 12 / 3) 18
+spea-0231 [Pusselkungar] I vilken tidskrift skrev Martin Gardner sina berömda spalter om matematiska spel och pussel? | 0) Scientific American / 1) The New Yorker / 2) National Geographic / 3) Nature
+spea-0232 [Pusselkungar] Vilken amerikansk pusselmakare var också en av de främsta konstruktörerna av schackproblem? | 0) Henry Dudeney / 1) Martin Gardner / 2) Lewis Carroll / 3) Sam Loyd
+spea-0233 [Rollspel] Vilka två personer skapade rollspelet Dungeons & Dragons? | 0) Richard Garfield och Peter Adkison / 1) Chris Haney och Scott Abbott / 2) Steve Jackson och Ian Livingstone / 3) Gary Gygax och Dave Arneson
+spea-0234 [Rollspel] Vad kallas spelledaren i Dungeons & Dragons på engelska? | 0) Game keeper / 1) Grand wizard / 2) Lore master / 3) Dungeon master
+spea-0235 [Kortsamlare] Vem skapade samlarkortspelet Magic: The Gathering? | 0) Richard Garfield / 1) Gary Gygax / 2) Alan R. Moon / 3) Matt Leacock
+spea-0236 [Kortspel för alla] I vilket kortspel ska man säga spelets namn när man bara har ett kort kvar? | 0) Vändåtta / 1) Skitgubbe / 2) UNO / 3) Finns i sjön
+spea-0237 [Kort på hand] Hur många kort finns det i varje färg i en vanlig kortlek? | 0) 12 / 1) 13 / 2) 14 / 3) 15
+spea-0238 [Kort på hand] Vilket kort är högst inom varje färg enligt den traditionella rangordningen? | 0) Esset / 1) Kungen / 2) Damen / 3) Tian
+spea-0239 [Kortspel för alla] Vilket enkelt kortspel tränar minnet och kallas också komihåg? | 0) Finns i sjön / 1) Löjliga familjerna / 2) Memory / 3) Svarte Petter
+spea-0240 [Ensamspel] För hur många personer är en patiens avsedd? | 0) Två / 1) Tre / 2) Fyra / 3) En
+spea-0241 [Sällskapsspel] Vilket sällskapsspel går ut på att lagkamraterna ska gissa vad en i laget ritar? | 0) Tabu / 1) Alias / 2) Pictionary / 3) Trivial Pursuit
+spea-0242 [Spelbanken] Vilket hasardspel spelas med en roterande skiva och en liten kula? | 0) Baccarat / 1) Craps / 2) Keno / 3) Roulette
+spea-0243 [Roulette] Vilken färg har nollan på ett roulettehjul? | 0) Röd / 1) Svart / 2) Grön / 3) Vit
+spea-0244 [Brickor och klossar] Vilket uttryck kommer av att man ställer dominobrickor på rad och låter dem välta varandra? | 0) Dominoeffekt / 1) Kedjereaktion / 2) Snöbollseffekt / 3) Fjärilseffekt
+spea-0245 [Svarta och vita stenar] Vilka färger har stenarna i brädspelet go? | 0) Röda och vita / 1) Svarta och vita / 2) Svarta och röda / 3) Blå och vita
+spea-0246 [Mordgåtan] Hur många misstänkta personer finns det i Cluedo? | 0) Fyra / 1) Fem / 2) Åtta / 3) Sex
+spea-0247 [Vid schackbrädet] Vilka schackpjäser står i brädets hörn när ett parti börjar? | 0) Tornen / 1) Löparna / 2) Springarna / 3) Bönderna
+spea-0248 [Pjäsernas gång] Hur många rutor kan kungen normalt flytta i ett drag i schack? | 0) Två / 1) En / 2) Tre / 3) Obegränsat
+spea-0249 [Pjäsernas gång] Hur många steg får en bonde som mest gå i sitt allra första drag i schack? | 0) Två / 1) Ett / 2) Tre / 3) Fyra
+spea-0250 [Hoppa och flytta] Hur många spelare kan som mest delta i ett parti kinaschack? | 0) Fyra / 1) Åtta / 2) Tio / 3) Sex

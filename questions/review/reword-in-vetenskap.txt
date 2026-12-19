@@ -1,0 +1,42 @@
+REWORD veta-0075: Vilken fysiker förutsade positronens existens år 1928? | options: Paul Dirac / Ernest Rutherford / James Chadwick / Carl Anderson | correct: Paul Dirac
+   GIVES AWAY veta-0074: Vilken partikel är elektronens antipartikel? → Positronen
+   note: Names the positron, which is the answer to the antiparticle question
+REWORD veta-0108: I vilket naturfenomen förekommer plasma naturligt på jorden? | options: Regnbågar / Dimma / Blixtar / Hagel | correct: Blixtar
+   GIVES AWAY veta-0107: Vilket aggregationstillstånd är det vanligaste hos den synliga materien i universum? → Plasma
+   note: Names plasma, which is the answer to the most-common-state question
+REWORD veta-0008: Hävstången räknas som en av hur många klassiska enkla maskiner? | options: Sju / Fem / Tio / Tre | correct: Fem
+   GIVES AWAY veta-0007: Vilken enkel maskin syftade Arkimedes på med orden ”Ge mig en fast punkt och jag skall rubba jorden”? → Hävstången
+   note: Names the lever (Hävstången), the answer to the Archimedes quote question
+REWORD veta-0250: Minst hur långt bort måste en reflekterande yta vara för att man ska uppfatta ett eko? | options: 2–3 meter / 100–110 meter / 340–350 meter / 17–18 meter | correct: 17–18 meter
+   GIVES AWAY veta-0189: Vad kallas det när ett ljud reflekteras och hörs som ett separat ljud efter en stund? → Eko
+   note: Uses the word eko, the answer to the echo-definition question
+REWORD vetb-0154: Vad kallas olika former av samma grundämne, som diamant och grafit av kol? | options: Polymerer / Isotoper / Allotroper / Isomerer | correct: Allotroper
+   GIVES AWAY vet-0095: Av vilket grundämne består en diamant? → Kol
+   note: Says diamond and graphite are of carbon, giving away that diamond is Kol
+REWORD vetb-0119: Vem räknas tillsammans med Oskar Morgenstern som en ledande teoretiker bakom spelteorin? | options: Kurt Gödel / John von Neumann / Alan Turing / John Nash | correct: John von Neumann
+   GIVES AWAY vetb-0208: Inom vilken gren av matematiken är fångarnas dilemma ett känt exempel? → Spelteori
+   note: Mentions spelteorin, the answer to the prisoner's dilemma question
+REWORD vetb-0252: Vad kallas en vätska som löser upp andra ämnen så att en lösning bildas? | options: Lösningsmedel / Indikator / Katalysator / Emulgeringsmedel | correct: Lösningsmedel
+   GIVES AWAY vetb-0261: Vad kallas en homogen blandning av två eller flera ämnen, som saltvatten? → Lösning
+   note: Says 'en lösning bildas', giving away the answer Lösning
+REWORD veta-0154: Vem introducerade begreppet entropi år 1865? | options: Ludwig Boltzmann / Sadi Carnot / Rudolf Clausius / Lord Kelvin | correct: Rudolf Clausius
+   GIVES AWAY veta-0033: Vilken storhet, betecknad S, mäter hur mycket värmeenergi som inte kan omvandlas till arbete? → Entropi
+   note: Names entropi, the answer to the quantity-S question
+REWORD vetb-0183: Vad betyder ordet geometri ursprungligen på grekiska? | options: Formlära / Lantmätarkonst / Vinkelräkning / Stjärnkunskap | correct: Lantmätarkonst
+   GIVES AWAY vetb-0255: Vilken gren av matematiken studerar figurers egenskaper och rumsliga samband? → Geometri
+   note: Contains the word geometri, the answer to the branch-of-mathematics question
+REWORD veta-0022: Vilken grekisk bokstav används ofta som beteckning för densitet? | options: Omega (Ω) / My (μ) / Rå (ρ) / Lambda (λ) | correct: Rå (ρ)
+   GIVES AWAY veta-0237: Vad kallas storheten massa delad med volym? → Densitet
+   note: Asks for the density symbol, naming densitet which is the answer to mass/volume
+REWORD veta-0216: Vilken grekisk bokstav används som symbol för enheten ohm? | options: Sigma (Σ) / Omega (Ω) / Delta (Δ) / My (μ) | correct: Omega (Ω)
+   GIVES AWAY vet-0033: Vilken enhet används för elektrisk resistans? → Ohm
+   note: Names the unit ohm, the answer to the resistance-unit question
+REWORD vetb-0199: Vilken svensk kemist upptäckte grundämnena holmium och tulium? | options: Carl Gustaf Mosander / Per Teodor Cleve / Lars Fredrik Nilson / Jöns Jacob Berzelius | correct: Per Teodor Cleve
+   GIVES AWAY vet-0046: Vilket grundämne har fått sitt namn efter Stockholm? → Holmium
+   note: Names holmium, the answer to the element-named-after-Stockholm question
+REWORD vetb-0141: Vem fick det allra första Nobelpriset i kemi år 1901? | options: Jacobus van ’t Hoff / Svante Arrhenius / Marie Curie / Emil Fischer | correct: Jacobus van ’t Hoff
+   GIVES AWAY vet-0057: Vilket år delades Nobelpriset ut för första gången? → 1901
+   note: States year 1901, the answer to the first-Nobel-year question
+REWORD vet-0102: Vem fick det allra första Nobelpriset i fysik, år 1901? | options: Albert Einstein / Max Planck / Wilhelm Röntgen / Marie Curie | correct: Wilhelm Röntgen
+   GIVES AWAY vet-0057: Vilket år delades Nobelpriset ut för första gången? → 1901
+   note: States year 1901, the answer to the first-Nobel-year question
