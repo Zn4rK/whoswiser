@@ -37,13 +37,12 @@ struct SofaScreen: View {
             }
             .padding(.horizontal, 15 * scale)
             .padding(.vertical, 8 * scale)
-            .foregroundStyle(.white)
+            .foregroundStyle(Color.ink)
             .buttonStyle(Press())
             .frame(width: geo.size.width, height: geo.size.height)
         }
         .background {
-            LinearGradient(colors: [.violet, Color(rgb: 0x4125BC)], startPoint: .topLeading, endPoint: .bottomTrailing)
-                .ignoresSafeArea()
+            Sky(veil: room.phase == .lobby ? 0.06 : 0.4).ignoresSafeArea()
         }
         .onChange(of: scenePhase, initial: true) { _, phase in
             if phase == .active {
@@ -67,7 +66,7 @@ struct SofaScreen: View {
             Button(action: close) {
                 Image(systemName: "arrow.down.right.and.arrow.up.left")
                     .font(.rounded(18 * scale)).frame(width: 44 * scale, height: 44 * scale)
-                    .background(.white.opacity(0.16), in: Circle())
+                    .panel(radius: 40, edge: 2)
             }.accessibilityLabel("Stäng helskärm").accessibilityIdentifier("close-presentation")
             if room.phase == .question || room.phase == .reveal {
                 Text("Fråga \(room.index + 1) av \(room.total)").font(.rounded(19 * scale))
@@ -85,9 +84,9 @@ struct SofaScreen: View {
             } else if room.phase == .question {
                 Label("\(room.answered) av \(room.players.count) svar", systemImage: "person.2.fill").pop(on: room.answered)
             } else if room.phase == .reveal {
-                Text("\(room.numberCorrect) av \(room.players.count) rätt").foregroundStyle(Color.sea)
+                Text("\(room.numberCorrect) av \(room.players.count) rätt").foregroundStyle(Color.violet)
             } else {
-                Text("Rum \(room.code)").foregroundStyle(Color.sun)
+                Text("Rum \(room.code)").foregroundStyle(Color.violet)
             }
             if room.phase == .question || room.phase == .reveal {
                 Button(action: cancel) {
@@ -96,7 +95,7 @@ struct SofaScreen: View {
                         Image(systemName: "xmark.circle.fill").font(.rounded(21 * scale))
                     }
                     .padding(.horizontal, 10 * scale).frame(height: 42 * scale)
-                    .background(.white.opacity(0.16), in: RoundedRectangle(cornerRadius: 16))
+                    .panel(radius: 16, edge: 2)
                 }
                 .accessibilityLabel("Avbryt quiz").accessibilityIdentifier("room-cancel")
             }
@@ -109,19 +108,16 @@ struct SofaScreen: View {
         let layout = wide ? AnyLayout(HStackLayout(spacing: 22)) : AnyLayout(VStackLayout(spacing: 16))
         return layout {
             VStack(spacing: max(4, span * 0.025)) {
-                ZStack {
-                    Circle().fill(Color.sun).padding(5)
-                    Owl()
-                }.frame(height: span * (wide ? 0.42 : 0.32))
+                Owl().frame(height: span * (wide ? 0.42 : 0.36))
                     .overlay(alignment: .topTrailing) {
                         Glint(color: .sun, width: span * 0.1)
                             .offset(x: span * 0.04, y: -3)
                     }
-                Text("Häng med!").font(.rounded(min(69, span * 0.155), .black)).foregroundStyle(Color.sun)
+                Text("Häng med!").font(.rounded(min(69, span * 0.155), .black)).foregroundStyle(Color.violet)
                 Text("Skanna för att gå med och rösta.").font(.rounded(min(32, max(17, span * 0.074)), .bold))
                     .multilineTextAlignment(.center).lineLimit(2).minimumScaleFactor(0.78)
                 if let voting = room.voting {
-                    Text("\(room.questionCount) • \(voting.summaryWithIcons)").foregroundStyle(Color.sun)
+                    Text("\(room.questionCount) • \(voting.summaryWithIcons)").foregroundStyle(Color.violet)
                         .font(.rounded(min(25, span * 0.068), .bold)).multilineTextAlignment(.center)
                         .lineLimit(2).minimumScaleFactor(0.75)
                 } else if !room.players.isEmpty {
@@ -134,7 +130,7 @@ struct SofaScreen: View {
                                  size.height * (wide ? 0.95 : 0.49))
                 Image(uiImage: qr).interpolation(.none).resizable()
                     .padding(length * 0.075).frame(width: length, height: length)
-                    .background(.white, in: RoundedRectangle(cornerRadius: length * 0.09))
+                    .panel(radius: length * 0.09, edge: 6)
                     .accessibilityLabel("QR-kod för rum \(room.code)")
             }
         }.frame(width: size.width, height: size.height)
@@ -169,18 +165,10 @@ struct SofaScreen: View {
     private func option(_ title: String, index: Int, wide: Bool, size: CGSize) -> some View {
         let correct = room.correctChoice == index
         let names = room.names(for: index)
-        let tone = Color.option(index)
         let font = min(37, max(17, wide ? size.height * 0.093 : size.width * 0.057))
         let layout = wide ? AnyLayout(HStackLayout(spacing: 10)) : AnyLayout(VStackLayout(spacing: 8))
         return layout {
-            ZStack {
-                Circle().fill(correct ? Color.ink : tone)
-                if correct {
-                    Image(systemName: "checkmark").foregroundStyle(Color.sea)
-                } else {
-                    Text(["A","B","C","D"][index])
-                }
-            }.font(.rounded(font * 0.86, .black)).frame(width: font * 1.52, height: font * 1.52)
+            AnswerKey(index: index, mark: correct ? "checkmark" : nil, size: font * 1.52)
             VStack(alignment: wide ? .leading : .center, spacing: 3) {
                 Text(title).font(.rounded(font)).multilineTextAlignment(wide ? .leading : .center)
                     .lineLimit(wide ? 2 : 5).minimumScaleFactor(0.52)
@@ -221,7 +209,7 @@ struct SofaScreen: View {
                             .font(.rounded(16 * scale)).fixedSize().accessibilityIdentifier("shared-answer-status")
                     }
                     ProgressView(value: min(1, left * 1000 / q.timeLimitMs))
-                        .tint(left <= 5 ? .sun : .sea).scaleEffect(x: 1, y: 2)
+                        .tint(left <= 5 ? .red : .violet).scaleEffect(x: 1, y: 2)
                     Text("\(Int(ceil(left))) s").font(.rounded(23 * scale, .black)).monospacedDigit()
                 }
             }.frame(height: 44 * scale)
@@ -233,7 +221,7 @@ struct SofaScreen: View {
                     Button { showAnswers.toggle() } label: {
                         Label(showAnswers ? "Visa frågan" : "Alla svar", systemImage: showAnswers ? "rectangle.grid.2x2" : "list.bullet")
                             .padding(.horizontal, 12).frame(height: 43 * scale)
-                            .background(.white.opacity(0.16), in: RoundedRectangle(cornerRadius: 16))
+                            .panel(radius: 16, edge: 2)
                     }.accessibilityIdentifier("room-review")
                     if let first = room.players.first {
                         ViewThatFits(in: .horizontal) {
@@ -280,8 +268,10 @@ struct SofaScreen: View {
 
     private func podium(_ scale: CGFloat) -> some View {
         VStack(spacing: 10) {
-            Label("Slutresultat", systemImage: "trophy.fill").font(.rounded(31 * scale, .black))
-                .foregroundStyle(Color.sun)
+            HStack(spacing: 9) {
+                GameIcon.trophy.art(45 * scale)
+                Text("Slutresultat").font(.rounded(31 * scale, .black)).foregroundStyle(Color.violet)
+            }
             ScrollView {
                 VStack(spacing: 10) {
                     ForEach(room.players.indices, id: \.self) { i in

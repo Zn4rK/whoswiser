@@ -140,14 +140,17 @@ struct HostView: View {
 
     private var host: some View {
         ScrollViewReader { reader in
-            Page(title: "Soffquiz", category: presenting ? nil : room?.question?.category) {
+            Page(title: "Soffquiz", category: presenting ? nil : room?.question?.category, icon: .sofa) {
                 if let room {
                     controls(room).id("room-top")
                     if room.phase == .lobby {
                         lobby(room)
                         if let voting = room.voting { ballotSummary(room, voting) }
                     } else if room.phase == .finished {
-                        Text("Slutresultat").font(.rounded(31, .black))
+                        HStack(spacing: 8) {
+                            GameIcon.trophy.art(54)
+                            Text("Slutresultat").font(.rounded(31, .black))
+                        }
                         Button { returnToLobby(room, action: .rematch) } label: { ActionLabel("Spela igen", "arrow.clockwise", .sun) }
                             .accessibilityIdentifier("room-rematch")
                         Text("Alla spelare stannar kvar i samma rum.").font(.rounded(15, .medium))
@@ -174,7 +177,7 @@ struct HostView: View {
     private func controls(_ room: Room) -> some View {
         VStack(spacing: 12) {
             HStack {
-                Text("Rum \(room.code)").font(.rounded(18)).lineLimit(1).minimumScaleFactor(0.75).textSelection(.enabled)
+                Text("Rum \(room.code)").font(.rounded(19, .black)).lineLimit(1).minimumScaleFactor(0.75).textSelection(.enabled)
                     .accessibilityValue(socket == nil ? "Frånkopplad" : "Ansluten")
                     .accessibilityIdentifier("room-code")
                 Spacer(minLength: 0)
@@ -283,17 +286,20 @@ struct HostView: View {
                 Text("Samla gänget!").font(.rounded(22, .black)).lineLimit(2).minimumScaleFactor(0.9)
                 Text("Skanna koden för att gå med och rösta.").font(.rounded(15, .medium))
                 ShareLink(item: Settings.guest(room.code)) {
-                    Label("Dela länk", systemImage: "square.and.arrow.up").font(.rounded(16))
-                        .foregroundStyle(Color.sun).padding(.vertical, 4)
+                    Label("Dela länk", systemImage: "square.and.arrow.up").font(.rounded(15))
+                        .foregroundStyle(Color.ink).padding(.horizontal, 12).padding(.vertical, 8)
+                        .background(.white, in: Capsule())
+                        .frame(minHeight: 44)
                 }
             }
             Spacer(minLength: 0)
             if let qr {
                 Image(uiImage: qr).interpolation(.none).resizable().frame(width: 124, height: 124)
                     .padding(12).background(.white, in: RoundedRectangle(cornerRadius: 16))
+                    .shadow(color: Color.violet.opacity(0.16), radius: 5, y: 3)
                     .accessibilityLabel("QR-kod för att gå med i \(room.code)")
             }
-        }.foregroundStyle(.white).padding(14).spotlight()
+        }.foregroundStyle(Color.ink).padding(14).skyPanel()
     }
 
     private func ballotSummary(_ room: Room, _ voting: Room.Voting) -> some View {
@@ -308,7 +314,7 @@ struct HostView: View {
             if room.you != nil {
                 Button { showVote = true } label: {
                     Text(voting.mine == nil ? "Rösta" : "Ändra").font(.rounded(16))
-                        .padding(.horizontal, 15).frame(height: 44).panel(.sea, radius: 16, edge: 3)
+                        .padding(.horizontal, 15).frame(height: 44).panel(.lagoon, radius: 16, edge: 3)
                 }.fixedSize().accessibilityIdentifier("room-vote")
             }
         }.padding(14).panel()
@@ -421,13 +427,7 @@ struct HostView: View {
         let names = room.names(for: index)
         return Button { answer(room, choice: index) } label: {
             HStack(alignment: names.isEmpty ? .center : .top, spacing: 12) {
-                ZStack {
-                    if correct || wrong {
-                        Image(systemName: correct ? "checkmark" : "xmark")
-                    } else { Text(["A","B","C","D"][index]) }
-                }.font(.rounded(16)).frame(width: 32, height: 32)
-                    .background(correct || wrong || mine ? Color.ink.opacity(0.08) : Color.option(index), in: Circle())
-                    .pop(on: correct || wrong)
+                AnswerKey(index: index, mark: correct ? "checkmark" : wrong ? "xmark" : nil, size: 32)
                 VStack(alignment: .leading, spacing: 4) {
                     Text(title).font(.rounded(18, .bold))
                     if !names.isEmpty {
@@ -824,6 +824,7 @@ struct RoomFact: View {
         if room.details != nil || room.phase == .reveal {
             VStack(alignment: .leading, spacing: 7) {
                 HStack {
+                    Image(systemName: "lightbulb.fill").foregroundStyle(Color.sun).accessibilityHidden(true)
                     if let level = room.details?.level {
                         Text(level).font(.rounded(14)).foregroundStyle(Color.violet)
                             .padding(.horizontal, 10).padding(.vertical, 4).background(Color.mist, in: Capsule())

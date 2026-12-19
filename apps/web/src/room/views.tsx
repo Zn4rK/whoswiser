@@ -4,10 +4,15 @@ import qrcode from "qrcode-generator";
 import { mascot, wordmark } from "../ui/brand";
 import { subjectIcon } from "../ui/subjects";
 import { VoteSummary } from "./ballot";
+import couch from "../../../../brand/sofa.webp";
+import trophy from "../../../../brand/trophy.webp";
 
 const Title = () => <h1 className="sofa-title">{wordmark()}<small>Soffquiz</small></h1>;
 export const Intro = ({ children, lobby }: { children: ReactNode; lobby?: boolean }) =>
-  <section className={lobby ? "sofa-intro sofa-welcome" : "sofa-intro"}>{mascot()}<Title />{children}</section>;
+  <section className={lobby ? "sofa-intro sofa-welcome" : "sofa-intro"}>
+    {mascot()}<Title />
+    <div className="sofa-card">{children}</div>
+  </section>;
 
 export function Entry({ label, submit, send, code = false }: {
   label: string; submit: string; send: (text: string) => void; code?: boolean;
@@ -37,12 +42,14 @@ export function Lobby({ room }: { room: RoomView }) {
   const { players, voting } = room;
   return <section className="sofa-lobby">
     <div className="sofa-party">{mascot()}<Title />
-      <p>{players.length ? players.length + " i soffan" : "Vem tar första platsen?"}</p>
-      <div className="sofa-guests">
-        {players.slice(0, 8).map(player => <span className="arriving" key={player.name}>{player.name}</span>)}
-        {players.length > 8 && <span>+{players.length - 8}</span>}
+      <div className="sofa-roster">
+        <p><img src={couch} alt="" />{players.length ? players.length + " i soffan" : "Vem tar första platsen?"}</p>
+        <div className="sofa-guests">
+          {players.slice(0, 8).map(player => <span className="arriving" key={player.name}>{player.name}</span>)}
+          {players.length > 8 && <span>+{players.length - 8}</span>}
+        </div>
+        {voting && <VoteSummary voting={voting} total={room.total} />}
       </div>
-      {voting && <VoteSummary voting={voting} total={room.total} />}
     </div>
     <div className="sofa-invite">
       <h2>Skanna för att spela och rösta</h2>
@@ -59,9 +66,9 @@ export function Board({ room }: { room: RoomView }) {
   if (own && !top.includes(own)) top.push(own);
   const [first, second] = top;
   return <section className="sofa-board">
-    <span className="sofa-tag">{subjectIcon("Kungligheter och makthavare")}Slutresultat</span>
+    <div className="sofa-finale"><img src={trophy} alt="" />Slutresultat</div>
     <h1>{!first ? "Quizet är slut!" : first.score === second?.score ? "Delad seger!" : first.name + " vinner!"}</h1>
-    <ol>{top.map(player => <li key={player.name} className={player === own ? "mine" : ""}>
+    <ol>{top.map(player => <li key={player.name} className={player === own ? "mine" : ""} data-winner={player.score === first?.score}>
       <b>{room.players.findIndex(p => p.score === player.score) + 1}</b>
       <span>{player.name}</span><strong>{player.score} / {room.total}</strong>
     </li>)}</ol>
@@ -151,7 +158,7 @@ export function Stage({ room, tv, deadline, answer, onTick }: {
     <header>
       <span className="sofa-tag">Fråga {q.index + 1} / {q.total}</span>
       <strong className="sofa-category" aria-label={"Kategori " + q.category}>{subjectIcon(q.category)}{q.category}</strong>
-      {!revealed && <Clock deadline={deadline} duration={q.timeLimitMs} onTick={onTick} />}
+      {revealed ? wordmark() : <Clock deadline={deadline} duration={q.timeLimitMs} onTick={onTick} />}
     </header>
     <h1>{q.question}</h1>
     <div className="sofa-options">
@@ -168,7 +175,12 @@ export function Stage({ room, tv, deadline, answer, onTick }: {
           : <div className={style} key={i}>{content}</div>;
       })}
     </div>
-    {(!revealed || room.you) && <p className="sofa-status" role="status">{sending ? "Skickar svaret …" : statusText(room)}</p>}
+    {(!revealed || room.you) && <p className="sofa-status" role="status">
+      {tv && room.players.length <= 12 && <span className="sofa-lamps" aria-hidden="true">
+        {room.players.map((_, i) => <i key={i} data-lit={i < room.answered} />)}
+      </span>}
+      {sending ? "Skickar svaret …" : statusText(room)}
+    </p>}
     {revealed && <Names room={room} tv={tv} choice={null} />}
     <Facts room={room} tv={tv} />
     {revealed && <div className="sofa-guests">{room.players.slice(0, 3).map(p =>

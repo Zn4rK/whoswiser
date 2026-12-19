@@ -1,6 +1,6 @@
 {
   "name": "@whoswiser/web",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -15,7 +15,6 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@fontsource-variable/bricolage-grotesque": "^5.1.0",
     "@fontsource-variable/familjen-grotesk": "^5.1.0",
     "@whoswiser/shared": "*",
     "qrcode-generator": "^2.0.4",

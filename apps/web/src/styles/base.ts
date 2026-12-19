@@ -2,7 +2,7 @@ import { defineGlobalStyles } from "@pandacss/dev";
 
 export const base = defineGlobalStyles({
   ":root": {
-    "--display": "\"Bricolage Grotesque Variable\", \"Arial Narrow\", system-ui, sans-serif",
+    "--display": "\"Nunito\", \"Arial Narrow\", system-ui, sans-serif",
     "--body": "\"Familjen Grotesk Variable\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
     "--spring": "cubic-bezier(0.2, 1.4, 0.4, 1)",
     "--glide": "cubic-bezier(0.22, 1, 0.36, 1)",
@@ -15,14 +15,14 @@ export const base = defineGlobalStyles({
   "html, body": {
     height: "100%",
     margin: "0",
-    background: "var(--colors-ink)",
+    background: "#eaf2ff",
     overscrollBehavior: "none"
   },
   body: {
     fontFamily: "var(--body)",
     fontSize: "17px",
     lineHeight: "1.4",
-    color: "var(--colors-cream)",
+    color: "var(--colors-plum)",
     WebkitFontSmoothing: "antialiased",
     WebkitTapHighlightColor: "transparent",
     touchAction: "manipulation"

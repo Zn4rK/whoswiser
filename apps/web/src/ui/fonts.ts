@@ -1,8 +1,8 @@
-import bricolage from "@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-wdth-normal.woff2?url";
+import nunito from "../../../../brand/nunito.woff?url";
 import familjen from "@fontsource-variable/familjen-grotesk/files/familjen-grotesk-latin-wght-normal.woff2?url";
 
 const FACES = [
-  new FontFace("Bricolage Grotesque Variable", `url(${bricolage}) format("woff2")`, { weight: "200 800", stretch: "75% 100%" }),
+  new FontFace("Nunito", `url(${nunito}) format("woff")`, { weight: "200 1000" }),
   new FontFace("Familjen Grotesk Variable", `url(${familjen}) format("woff2")`, { weight: "400 700" }),
 ];
 

@@ -83,19 +83,23 @@ function GameInfo() {
     </section>
     <section id="guide" className="guide bound">
       <div>
-        <h2>Från soffan till första frågan</h2>
+        <h2>Så startar du ett soffquiz</h2>
         <a className="open-app" href="whoswiser://home">{phoneIcon} Öppna appen {arrow}</a>
-        <p>Bara värden behöver appen för iPhone eller Android.</p>
+        <p>Öppna appen på din iPhone eller Android. Resten av gänget kan spela i webbläsaren.</p>
       </div>
       <ol>
-        <li><h3>Värden öppnar Soffquiz</h3><p>Ett rum skapas direkt. Värden kan spela med eller bara leda quizet.</p></li>
+        <li><h3>Välj Soffquiz i appen</h3><p>Ett rum skapas direkt. Du kan vara med och spela eller bara leda quizet.</p></li>
         <li><h3>Visa frågorna på tv:n</h3><p>Välj tv i appen med Google Cast eller öppna <a href="/tv">tv-vyn</a> på en större skärm.</p></li>
-        <li><h3>Skanna, rösta och kör!</h3><p>Skanna QR-koden eller skriv in rumskoden här. Välj namn och rösta innan värden startar.</p></li>
+        <li><h3>Bjud in och kör!</h3><p>Låt alla skanna QR-koden och rösta på ämnen och antal frågor. Starta när alla är med.</p></li>
       </ol>
     </section>
     <section className="topics bound">
+      <div className="topic-samples" aria-hidden="true">
+        {(["geografi", "musik", "rymden", "sport", "vetenskap"] as const).map(id =>
+          <div key={id}>{subjectIcon(id)}</div>)}
+      </div>
       <h2>{format(questionCount)} frågor i {CATEGORIES.length} kategorier</h2>
-      <p>Välj ett favoritämne eller blanda frågor från alla kategorier.</p>
+      <p>Vilket är ditt bästa ämne?</p>
       <details>
         <summary>Utforska kategorierna</summary>
         <ul>{CATEGORIES.map(({ id, sv }) => <li key={id}>
@@ -142,8 +146,8 @@ export function Landing({ invite, invalid, offline, formerHost }: LandingProps) 
       </header>
       <section className="hero bound" aria-label={APP_NAME}>
         <div className="pitch">
-          <h1>Soffquiz för<br/><em>hela gänget!</em></h1>
-          <p>Svara i mobilen när frågorna visas på tv:n. Gå med via rumskoden eller skanna QR-koden.</p>
+          <h1>Soffquiz för<br/><em>hela gänget!<svg aria-hidden="true" viewBox="0 0 400 28" preserveAspectRatio="none"><path fill="#ffc222" d="M5 18Q185-10 387 9Q413 17 386 20Q197 9 10 27Q-3 27 5 18"/></svg></em></h1>
+          <p>Skriv in rumskoden eller skanna QR‑koden på tv:n. Du svarar direkt i mobilen.</p>
           <JoinRoom/>
           <a className="how" href="#guide">{phoneIcon}{formerHost ? "Du startar rum i appen. Så gör du" : "Vill du vara värd? Starta i appen"} {arrow}</a>
         </div>

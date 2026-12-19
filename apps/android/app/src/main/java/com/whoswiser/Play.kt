@@ -5,7 +5,6 @@ import android.os.SystemClock
 import androidx.compose.animation.core.*
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -74,8 +73,7 @@ fun Play(game: Game, page: Screen.Play) {
     // Keep topic, progress and all four rows in place from selection through verdict.
     if (answer == null) Bar(1f - elapsed / q.timeLimitMs.toFloat(), if (q.timeLimitMs - elapsed < 4000) Coral else Grape)
     else Bar(1f, if (answer.correct) Mint else Coral)
-    TopicLabel(q.category, if (q.category == q.topic) q.category else "${q.category} · ${q.topic}", 15)
-    Title(q.question, if (q.question.length > 78) 22 else 26, centered = true)
+    QuestionHeading(q, includeTopic = true)
     Column(verticalArrangement = Arrangement.spacedBy(7.dp)) {
         q.options.forEachIndexed { index, text ->
             val selected = page.choice == index
@@ -136,14 +134,22 @@ fun Play(game: Game, page: Screen.Play) {
 }
 
 @Composable
+internal fun QuestionHeading(q: Question, includeTopic: Boolean = false) {
+    val label = if (includeTopic && q.category != q.topic) "${q.category} · ${q.topic}" else q.category
+    Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        TopicLabel(q.category, label, 15)
+        Title(q.question, if (q.question.length > 78) 22 else 26, centered = true)
+    }
+}
+
+@Composable
 fun Option(label: String, text: String, color: Color, names: List<String> = emptyList(), celebrate: Boolean = false, action: (() -> Unit)? = null) {
-    Tile(color = color, action = action, radius = 19, padding = 13) {
+    Tile(color = color, action = action, radius = 21, padding = 12) {
         Row(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = Alignment.CenterVertically) {
-            Box(Modifier.size(35.dp).background(if (color == Color.White) Lilac else Color.White, CircleShape),
-                contentAlignment = Alignment.Center) {
-                if (celebrate) Celebration { Title(label, 21, Good) }
-                else Title(label, 18, Grape)
-            }
+            val badge = if (color == Color.White) palette.getOrNull(label.first() - 'A') ?: Lilac else Color.White
+            if (celebrate) Celebration { LetterBadge(label, badge) }
+            else LetterBadge(label, badge)
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
                 Title(text, 18)
                 if (names.isNotEmpty()) Copy(names.joinToString(" · "), Ink, size = 15)

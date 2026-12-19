@@ -24,7 +24,16 @@ provides guest controls and a display. Use native build 0.3.0 or later when host
 The custom vector lettering in `brand/wordmark.svg` is the source for every client. To refresh
 the shared iOS and Android resource, run
 `rsvg-convert -w 1850 brand/wordmark.svg -o brand/wordmark.png` from the repository root.
-The owl, Nunito and its license also live in `brand/`.
+The original owl, illustrated sky and three game mode icons live in `brand/`.
+The native projects include PNG icons directly. For the web, export each icon with
+`cwebp -q 91 brand/sofa.png -o brand/sofa.webp` and repeat for `duel` and `trophy`.
+Android uses the bundled Nunito font, iOS uses the system rounded font and the web
+uses a Latin subset of Nunito for headings. The license is in [brand/OFL.txt](brand/OFL.txt).
+Regenerate the subset with FontTools after replacing the source font.
+
+```sh
+pyftsubset brand/nunito.ttf --unicodes="U+0000-024F,U+1E00-1EFF,U+2000-206F,U+20AC,U+2122,U+2190-2199,U+2212" --flavor=woff --output-file=brand/nunito.woff
+```
 
 | On whoswiser.com | Use |
 | --- | --- |

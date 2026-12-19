@@ -1,6 +1,5 @@
 package com.whoswiser
 
-import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -55,7 +54,7 @@ internal fun Participation(game: Game, room: Room) {
 @Composable
 internal fun VoteSummary(game: Game, room: Room, voting: Voting) {
     var editing by rememberSaveable { mutableStateOf(false) }
-    Tile(color = Lilac, padding = 13, radius = 18) {
+    Tile(padding = 13, radius = 21) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
                 Title("${room.questionCount} · ${voting.voters} har röstat", 17)
@@ -83,7 +82,7 @@ private fun Ballot(game: Game, room: Room, voting: Voting, close: () -> Unit) {
     Dialog(onDismissRequest = { if (!game.busy) close() }, properties = DialogProperties(usePlatformDefaultWidth = false)) {
         val focus = LocalFocusManager.current
         Column(Modifier.widthIn(max = 540.dp).fillMaxWidth().safeDrawingPadding().imePadding().padding(12.dp)
-            .background(Cream, RoundedCornerShape(26.dp)).padding(16.dp),
+            .polishedFace(SkyFloor, RoundedCornerShape(26.dp)).padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(8.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Title("Din röst", 25, modifier = Modifier.weight(1f))

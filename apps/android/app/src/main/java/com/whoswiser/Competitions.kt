@@ -26,15 +26,18 @@ fun Match(game: Game, duel: Duel) {
     Header("Duell", game::home) {
         Tag("Rond ${duel.round + 1} / ${duel.totalRounds}")
     }
-    Tile(color = Grape) {
+    Tile(color = Grape, padding = 12) {
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
             Title("Du", 19, Color.White, centered = true, modifier = Modifier.weight(1f))
-            Title(duel.score, 32, Sun, centered = true, modifier = Modifier.padding(horizontal = 10.dp))
+            Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(horizontal = 10.dp)) {
+                GameArt(R.drawable.duel, 58, Modifier.arrive())
+                Title(duel.score, 32, Sun, centered = true)
+            }
             Title(duel.other ?: "?", 19, Color.White, centered = true, modifier = Modifier.weight(1f))
         }
     }
     if (duel.status == "open") {
-        Tile(color = Lilac, padding = 15) {
+        Tile(padding = 15) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
                     Copy("Duellkod", Ink, size = 14)
@@ -68,12 +71,12 @@ fun Match(game: Game, duel: Duel) {
             CTA("Spela fråga $index av ${current.questions.size}") { game.reveal("duels/${duel.id}", duel.other) }
         }
         "wait" -> {
-            Owl(104)
+            SkyOwl(110.dp)
             Title(duel.other?.let { "Nu är det $it som spelar!" } ?: "Väntar på en vän", 23, centered = true)
             Copy("Duellen uppdateras automatiskt.", centered = true)
         }
         "done" -> {
-            Prize(62, Sun)
+            Prize(94)
             Title(duel.verdict, centered = true)
             if (duel.forfeited) Copy("Tiden för den sista turen gick ut.")
             if (duel.other != null) CTA(if (duel.rematchId != null) "Öppna revansch" else "Revansch!") {
@@ -118,9 +121,9 @@ private fun Marks(values: List<String?>) {
 @Composable
 fun Browse(game: Game, pool: Pool) {
     Header("Mot alla", game::home)
-    Tile(color = Mint, action = { game.plan(null) }) {
+    Tile(Modifier.arrive(), color = Apricot, action = { game.plan(null) }) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
-            TopicIcon(MIXED, 48, Cream)
+            GameArt(R.drawable.trophy, 73)
             Column(Modifier.weight(1f)) {
                 Title("Blandat", 25)
                 Copy("10 frågor från olika kategorier", Ink)
@@ -143,7 +146,7 @@ fun Browse(game: Game, pool: Pool) {
 @Composable
 fun Ready(game: Game, ticket: Ticket) {
     Header("Mot alla", game::back)
-    Owl(160)
+    GameArt(R.drawable.trophy, 148, Modifier.arrive())
     Tag("Omgång ${ticket.number}")
     TopicLabel(ticket.category ?: MIXED, size = 21)
     Copy("${ticket.questionCount} frågor. Flest rätt vinner och vid lika resultat avgör tiden.", centered = true)
@@ -157,8 +160,8 @@ fun Ready(game: Game, ticket: Ticket) {
 @Composable
 fun Results(game: Game, result: PoolResult) {
     Header("Resultat", game::back)
-    Tile(color = Sun) {
-        Prize(44, Ink, Modifier.align(Alignment.CenterHorizontally))
+    Tile(color = Apricot) {
+        Prize(85, Modifier.align(Alignment.CenterHorizontally))
         Title("${result.score} av ${result.questions.size} rätt", 32, centered = true, modifier = Modifier.fillMaxWidth())
         Copy("Plats ${result.rank} av ${result.players}  ·  ${seconds(result.timeMs)}", Ink, true, modifier = Modifier.fillMaxWidth())
         result.percentile?.let { Copy("Du slog ${it.roundToInt()} % av motståndarna.", Ink, true, modifier = Modifier.fillMaxWidth()) }
@@ -175,7 +178,7 @@ fun Results(game: Game, result: PoolResult) {
             }
         }
     }
-    Title("Facit", 23, modifier = Modifier.fillMaxWidth())
+    Title("Dina svar", 23, modifier = Modifier.fillMaxWidth())
     result.questions.forEachIndexed { i, row ->
         Tile(padding = 16) {
             val correct = row.you == "right"
@@ -190,10 +193,15 @@ fun Results(game: Game, result: PoolResult) {
 @Composable
 fun Profile(game: Game, profile: Profile) {
     Header("Din profil", game::home)
-    Tile(color = Lilac) {
-        Avatar(profile.name)
-        Title(profile.name, 28)
-        Copy("${profile.correct} rätt på ${profile.answered} frågor", Ink)
+    Tile(Modifier.arrive()) {
+        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp),
+            verticalAlignment = Alignment.CenterVertically) {
+            Avatar(profile.name)
+            Column(Modifier.weight(1f)) {
+                Title(profile.name, 26)
+                Copy("${profile.correct} rätt på ${profile.answered} frågor", Ink)
+            }
+        }
         profile.strongest?.let { Copy("Starkast i $it", Grape) }
         profile.weakest?.let { Copy("Öva gärna på $it", Ink) }
     }

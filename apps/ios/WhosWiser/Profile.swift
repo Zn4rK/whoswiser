@@ -13,11 +13,14 @@ struct ProfileView: View {
                     VStack(alignment: .leading, spacing: 6) {
                         Text(profile.name).font(.rounded(27, .black))
                         Text("\(profile.correct) rätt av \(profile.answered) svar").font(.rounded(17, .semibold))
-                    }.foregroundStyle(.white)
+                    }.foregroundStyle(Color.ink)
                     Spacer()
-                }.padding(20).spotlight()
+                }.padding(20).skyPanel()
                 if let strongest = profile.strongest {
-                    Label("Starkast i \(strongest)", systemImage: "trophy.fill").font(.rounded(19))
+                    HStack {
+                        GameIcon.trophy.art(38)
+                        Text("Starkast i \(strongest)").font(.rounded(19))
+                    }
                 }
                 if let weakest = profile.weakest, weakest != profile.strongest {
                     Button { game.startSet(weakest) } label: { ActionLabel("Öva på \(weakest)", "arrow.right", .sun) }

@@ -3,6 +3,7 @@ import { APP_NAME, SITE_ORIGIN } from "@whoswiser/shared";
 import { duelInvite, roomPath } from "./site";
 import { installFonts } from "./ui/fonts";
 import { Landing } from "./landing";
+import sky from "../../../brand/sky.jpg";
 import "../styled-system/styles.css";
 
 async function boot() {
@@ -12,6 +13,7 @@ async function boot() {
   }
   installFonts();
   const root = document.getElementById("app")!;
+  root.style.setProperty("--sky", `url("${sky}")`);
   const renderer = createRoot(root);
   const path = location.pathname;
   const room = roomPath(path);

@@ -160,6 +160,8 @@ final class SmokeTests: XCTestCase {
         defer { XCUIDevice.shared.orientation = .portrait }
         XCUIDevice.shared.orientation = .landscapeLeft
         _ = button("room-next")
+        // The button is already hittable while UIKit is still rotating the whole window.
+        try await Task.sleep(for: .milliseconds(500))
         capture("Helskärm med QR-kod")
         button("room-next").tap()
         let progress = app.staticTexts["room-progress"]

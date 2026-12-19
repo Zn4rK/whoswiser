@@ -17,7 +17,7 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.text.TextStyle
@@ -51,8 +51,7 @@ fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
         }
     }
 
-    val backdrop = Brush.linearGradient(listOf(Color(0xFF3B2093), Grape, Color(0xFF4323AC)))
-    BoxWithConstraints(Modifier.fillMaxSize().background(backdrop).safeDrawingPadding()
+    BoxWithConstraints(Modifier.fillMaxSize().safeDrawingPadding()
         .padding(horizontal = 18.dp, vertical = 6.dp)) {
         val wide = maxWidth > maxHeight
         val big = maxWidth > 900.dp && maxHeight > 500.dp
@@ -60,8 +59,8 @@ fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
             horizontalAlignment = Alignment.CenterHorizontally) {
             Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                IconButton(onClick = close, modifier = Modifier.background(Color.White.copy(alpha = .14f), CircleShape)) {
-                    Icon(Icons.Rounded.Close, "Tillbaka till värdvyn", tint = Color.White)
+                IconButton(onClick = close, modifier = Modifier.polishedFace(Color.White, CircleShape)) {
+                    Icon(Icons.Rounded.Close, "Tillbaka till värdvyn", tint = Ink)
                 }
                 if (room.question == null) Wordmark(Modifier.weight(1f))
                 else FitText("Fråga ${room.index + 1} / ${room.total}", Modifier.weight(1f),
@@ -74,7 +73,7 @@ fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
                 if (page.deadline != null && room.question != null) {
                     TimerTag(page.deadline, room.question.timeLimitMs)
                 } else if (room.phase == "reveal") {
-                    if (wide) FitText(room.tally.orEmpty(), Modifier.weight(1f), 18, Mint, TextAlign.End)
+                    if (wide) FitText(room.tally.orEmpty(), Modifier.weight(1f), 18, Good, TextAlign.End)
                 } else Tag(room.code, Ink, Mint)
                 CancelQuiz(game, room, mirrored = true)
             }
@@ -90,13 +89,13 @@ fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
                 else -> room.question?.let { question ->
                     if (!wide) {
                         TopicLabel(question.category, size = if (big) 24 else 18)
-                        if (room.phase == "reveal") FitText(room.tally.orEmpty(), Modifier.fillMaxWidth(), 18, Mint)
+                        if (room.phase == "reveal") FitText(room.tally.orEmpty(), Modifier.fillMaxWidth(), 18, Good)
                     }
                     if (showAnswers && room.phase == "reveal") {
                         Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()),
                             verticalArrangement = Arrangement.spacedBy(10.dp)) {
                             room.correctChoice?.let { index ->
-                                FitText("✓  ${question.options[index]}", Modifier.fillMaxWidth(), 24, Mint)
+                                FitText("✓  ${question.options[index]}", Modifier.fillMaxWidth(), 24, Good)
                             }
                             if (wide) {
                                 Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -114,7 +113,7 @@ fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
                         if (room.phase == "reveal") {
                             if (wide) {
                                 val leaders = room.players.take(2).joinToString("    ") { "${it.name}  ${it.score} p" }
-                                FitText(leaders, Modifier.weight(1f), 19, Color.White, TextAlign.Start)
+                                FitText(leaders, Modifier.weight(1f), 19, Ink, TextAlign.Start)
                             }
                             FilledTonalButton(onClick = { showAnswers = !showAnswers },
                                 modifier = if (wide) Modifier else Modifier.weight(1f),
@@ -157,7 +156,7 @@ private fun StageButton(text: String, enabled: Boolean, action: () -> Unit) {
 @Composable
 private fun FitText(
     text: String, modifier: Modifier = Modifier, maxSize: Int = 32,
-    color: Color = Color.White, align: TextAlign = TextAlign.Center,
+    color: Color = Ink, align: TextAlign = TextAlign.Center,
 ) {
     Box(modifier, contentAlignment = Alignment.Center) {
         BasicText(text, Modifier.fillMaxWidth(), style = TextStyle(fontFamily = Nunito, fontWeight = FontWeight.Black,
@@ -175,21 +174,19 @@ private fun Party(room: Room, guest: String, wide: Boolean) {
             verticalArrangement = Arrangement.spacedBy(4.dp)) {
             BoxWithConstraints(Modifier.weight(1f).fillMaxWidth(), contentAlignment = Alignment.Center) {
                 val side = minOf(maxWidth, maxHeight, 248.dp)
-                Box(Modifier.size(side * .85f).background(Sun, CircleShape))
-                Owl(side.value.toInt())
-                Twinkle(28, Mint, Modifier.offset(x = side * -.56f, y = side * -.27f))
-                Twinkle(20, Sun, Modifier.offset(x = side * .56f, y = side * .21f))
+                SkyOwl(side)
             }
             FitText(if (guests.isEmpty()) "Samla gänget!" else "${room.players.size} i soffan",
                 Modifier.fillMaxWidth().heightIn(max = 70.dp), if (wide) 40 else 32)
             FitText(guests.ifEmpty { "Svara i mobilen" },
-                Modifier.heightIn(max = 62.dp), 21, Sun)
+                Modifier.heightIn(max = 62.dp), 21, Grape)
             FitText(room.voting?.let { "${room.questionCount} · ${it.badges}" } ?: room.questionCount,
-                Modifier.heightIn(max = 55.dp), 18, Mint)
+                Modifier.heightIn(max = 55.dp), 18, Good)
         }
     }
     val invite: @Composable (Modifier) -> Unit = { modifier ->
-        Column(modifier.background(Cream, RoundedCornerShape(26.dp)).padding(8.dp),
+        Column(modifier.shadow(5.dp, RoundedCornerShape(26.dp), ambientColor = Ink, spotColor = Grape)
+            .polishedFace(Color.White, RoundedCornerShape(26.dp)).padding(9.dp),
             horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(3.dp)) {
             FitText("Skanna för att spela", Modifier.fillMaxWidth().heightIn(max = 42.dp), 28, Ink)
             BoxWithConstraints(Modifier.weight(1f).fillMaxWidth(), contentAlignment = Alignment.Center) {
@@ -226,21 +223,19 @@ private fun ColumnScope.StageQuestion(game: Game, page: Screen.Host, q: Question
                 val fill = when {
                     correct -> Mint
                     room.phase == "reveal" -> Lilac
-                    else -> Cream
+                    else -> Color.White
                 }
                 // Do not leak the host's pick or verdict to a mirrored TV, even via touch ripples.
                 val source = remember { MutableInteractionSource() }
                 val tap = if (room.canAnswer && left > 0L && !game.busy)
                     Modifier.clickable(source, indication = null, role = Role.Button) { game.answerRoom(room, index) }
                 else Modifier
-                Row(Modifier.weight(1f).fillMaxHeight().background(fill, RoundedCornerShape(18.dp)).then(tap)
+                Row(Modifier.weight(1f).fillMaxHeight().shadow(4.dp, RoundedCornerShape(18.dp),
+                    ambientColor = Ink, spotColor = Grape).polishedFace(fill, RoundedCornerShape(18.dp)).then(tap)
                     .padding(horizontal = 10.dp, vertical = 4.dp),
                     verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Box(Modifier.size(if (big) 50.dp else 31.dp)
-                        .background(if (correct) Ink else palette[index], CircleShape), contentAlignment = Alignment.Center) {
-                        Title(if (correct) "✓" else ('A' + index).toString(), if (big) 27 else 18,
-                            if (correct) Mint else Ink)
-                    }
+                    LetterBadge(if (correct) "✓" else ('A' + index).toString(),
+                        if (correct) Color.White else palette[index], if (big) 52 else 34)
                     val names = room.namesFor(index)
                     val size = if (big) 40 else 26
                     if (names.isEmpty()) {
@@ -298,18 +293,18 @@ internal fun namePages(names: List<String>, fits: (String) -> Boolean): List<Str
 private fun ColumnScope.Board(room: Room) {
     val winner = room.players.firstOrNull()
     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-        Symbol(Emblem.Crown, 40, Sun)
+        GameArt(R.drawable.trophy, 55)
         FitText(when {
             winner == null -> "Inga spelare kvar"
             room.players.getOrNull(1)?.score == winner.score -> "Delad seger!"
             else -> "${winner.name} vann!"
         },
-            Modifier.weight(1f).heightIn(max = 76.dp), 46, Sun)
-        Symbol(Emblem.Crown, 40, Sun)
+            Modifier.weight(1f).heightIn(max = 76.dp), 46, Ink)
+        GameArt(R.drawable.trophy, 55)
     }
     LazyColumn(Modifier.weight(1f).widthIn(max = 680.dp).fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(7.dp)) {
         itemsIndexed(room.players) { _, player ->
-            Row(Modifier.fillMaxWidth().background(if (player.score == winner?.score) Sun else Cream, RoundedCornerShape(18.dp))
+            Row(Modifier.fillMaxWidth().polishedFace(if (player.score == winner?.score) Sun else Color.White, RoundedCornerShape(18.dp))
                 .padding(horizontal = 16.dp, vertical = 10.dp), verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(14.dp)) {
                 Title((room.players.indexOfFirst { it.score == player.score } + 1).toString(), 20, Grape)

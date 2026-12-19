@@ -36,17 +36,46 @@ internal val Nunito = FontFamily(listOf(500, 700, 800, 900).map { weight ->
         variationSettings = FontVariation.Settings(FontVariation.weight(weight)))
 })
 
-val Cream = Color(0xFFFFF9EF)
-val Ink = Color(0xFF211941)
-val Grape = Color(0xFF6842ED)
+val Cream = Color(0xFFFFFBF4)
+val Ink = Color(0xFF251948)
+val Grape = Color(0xFF6340DF)
 val Sun = Color(0xFFFFCF4A)
-val Mint = Color(0xFF52E2B4)
-val Coral = Color(0xFFFF756B)
+val Mint = Color(0xFF56E7BC)
+val Coral = Color(0xFFFF9783)
 val Lilac = Color(0xFFEDE7FF)
-val Muted = Color(0xFF6D6582)
-val Edge = Color(0xFFE6DFD7)
-val Good = Color(0xFF007758)
-val palette = listOf(Sun, Mint, Coral, Lilac)
+val Muted = Color(0xFF5E527D)
+val Edge = Color(0xFFE3DBF7)
+val Good = Color(0xFF096045)
+val SkyFloor = Color(0xFFF4F0FF)
+val Apricot = Color(0xFFFFE498)
+val Lagoon = Color(0xFF83EBD8)
+val palette = listOf(Sun, Mint, Coral, Color(0xFFC3A2FF))
+
+// A short rolled lip catches the light on the face. The foot stays still during a press.
+private fun foot(color: Color) = when (color) {
+    Color.White -> Color(0xFFD8CFED)
+    Grape -> Color(0xFF4425A8)
+    Sun -> Color(0xFFDA8F1D)
+    Apricot -> Color(0xFFE2AB45)
+    Mint, Lagoon -> Color(0xFF35BDA1)
+    Coral -> Color(0xFFE26E63)
+    else -> lerp(color, Ink, .17f)
+}
+
+internal fun Modifier.polishedFace(color: Color, shape: Shape): Modifier = clip(shape).drawWithCache {
+    val top = lerp(color, Color.White, if (color == Grape) .08f else .38f)
+    val base = if (color == Color.White) Color(0xFFFCFBFF) else color
+    val face = Brush.verticalGradient(0f to top, .83f to base, 1f to lerp(base, foot(color), .05f))
+    onDrawBehind { drawRect(face) }
+}.border(1.5.dp, Brush.verticalGradient(listOf(
+    Color.White.copy(alpha = .94f), Color.White.copy(alpha = .25f),
+    if (color == Color.White) Edge else foot(color).copy(alpha = .35f)
+)), shape)
+
+@Composable
+internal fun GameArt(art: Int, size: Int, modifier: Modifier = Modifier) {
+    Image(painterResource(art), null, modifier.size(size.dp))
+}
 
 @Composable
 internal fun Wordmark(modifier: Modifier = Modifier, large: Boolean = false) {
@@ -89,13 +118,13 @@ fun Tile(
     val source = remember { MutableInteractionSource() }
     val pressed by source.collectIsPressedAsState()
     val depth by animateFloatAsState(if (pressed) 3.5f else 0f, tween(80), label = "tryck")
-    val shade = if (color == Color.White) Edge else lerp(color, Ink, .32f)
     val haptic = LocalHapticFeedback.current
-    Box(modifier.fillMaxWidth().alpha(if (enabled) 1f else .56f)) {
-        Spacer(Modifier.matchParentSize().padding(top = 5.dp).background(shade, shape))
-        Column(Modifier.fillMaxWidth().padding(bottom = 5.dp).offset(y = depth.dp)
-            .clip(shape).background(color)
-            .then(if (color == Color.White) Modifier.border(1.dp, Edge, shape) else Modifier)
+    val rise = 5.dp
+    Box(modifier.fillMaxWidth().then(if (enabled) Modifier else Modifier.alpha(.66f))) {
+        Spacer(Modifier.matchParentSize().padding(top = rise)
+            .shadow(3.dp, shape, ambientColor = Ink, spotColor = Grape).background(foot(color), shape))
+        Column(Modifier.fillMaxWidth().padding(bottom = rise).offset(y = depth.dp)
+            .polishedFace(color, shape)
             .then(if (action != null) Modifier.clickable(source, null, enabled, role = Role.Button) {
                 haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
                 action()
@@ -107,11 +136,12 @@ fun Tile(
 @Composable
 fun CTA(label: String, color: Color = Grape, enabled: Boolean = true, action: () -> Unit) {
     val textColor = if (color == Grape || color == Ink) Color.White else Ink
-    Tile(color = color, action = action, enabled = enabled, radius = 19, padding = 15) {
+    Tile(color = color, action = action, enabled = enabled, radius = 21, padding = 14) {
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.Center) {
             Title(label, 19, textColor, centered = true, modifier = Modifier.weight(1f, fill = false))
             Spacer(Modifier.width(10.dp))
-            Icon(Icons.AutoMirrored.Rounded.ArrowForward, null, tint = textColor)
+            Icon(Icons.AutoMirrored.Rounded.ArrowForward, null, tint = textColor,
+                modifier = Modifier.size(28.dp).background(Color.White.copy(alpha = .23f), CircleShape).padding(3.dp))
         }
     }
 }
@@ -119,7 +149,7 @@ fun CTA(label: String, color: Color = Grape, enabled: Boolean = true, action: ()
 @Composable
 fun Header(label: String, back: () -> Unit, end: @Composable RowScope.() -> Unit = {}) {
     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = Alignment.CenterVertically) {
-        IconButton(onClick = back, modifier = Modifier.background(Lilac, CircleShape)) {
+        IconButton(onClick = back, modifier = Modifier.shadow(3.dp, CircleShape).polishedFace(Color.White, CircleShape)) {
             Icon(Icons.AutoMirrored.Rounded.ArrowBack, "Tillbaka", tint = Ink)
         }
         Title(label, 24, modifier = Modifier.weight(1f))
@@ -129,15 +159,25 @@ fun Header(label: String, back: () -> Unit, end: @Composable RowScope.() -> Unit
 
 @Composable
 fun Avatar(name: String, color: Color = Sun) {
-    Box(Modifier.size(48.dp).background(color, CircleShape), contentAlignment = Alignment.Center) {
-        Title(name.take(1).uppercase(), 22)
+    Box(Modifier.size(43.dp).polishedFace(color, CircleShape), contentAlignment = Alignment.Center) {
+        Title(name.take(1).uppercase(), 21)
+    }
+}
+
+@Composable
+internal fun LetterBadge(label: String, color: Color, size: Int = 36) {
+    Box(Modifier.size(size.dp).background(foot(color), CircleShape).padding(bottom = 2.dp)
+        .polishedFace(color, CircleShape), contentAlignment = Alignment.Center) {
+        Title(label, size / 2, Ink)
     }
 }
 
 @Composable
 fun Bar(value: Float, color: Color = Grape) {
-    Box(Modifier.fillMaxWidth().height(9.dp).clip(CircleShape).background(Lilac)) {
-        Box(Modifier.fillMaxHeight().fillMaxWidth(value.coerceIn(0f, 1f)).background(color, CircleShape))
+    Box(Modifier.fillMaxWidth().height(12.dp).clip(CircleShape)
+        .background(Lilac).border(1.dp, Color.White, CircleShape).padding(2.dp)) {
+        Box(Modifier.fillMaxHeight().fillMaxWidth(value.coerceIn(0f, 1f))
+            .background(Brush.horizontalGradient(listOf(lerp(color, Color.White, .27f), color)), CircleShape))
     }
 }
 
@@ -154,7 +194,7 @@ fun Owl(size: Int, modifier: Modifier = Modifier) {
         .graphicsLayer { translationY = bob.dp.toPx(); rotationZ = bob * .65f })
 }
 
-enum class Emblem { Spark, Bolt, Crown, TV }
+enum class Emblem { Spark, Bolt, TV }
 
 @Composable
 fun Symbol(kind: Emblem, size: Int, color: Color, modifier: Modifier = Modifier) {
@@ -173,11 +213,6 @@ fun Symbol(kind: Emblem, size: Int, color: Color, modifier: Modifier = Modifier)
                 Emblem.Bolt -> {
                     p.moveTo(22f, 2f); p.lineTo(6f, 23f); p.lineTo(18f, 23f)
                     p.lineTo(15f, 38f); p.lineTo(34f, 15f); p.lineTo(21f, 15f)
-                }
-                Emblem.Crown -> {
-                    p.moveTo(3f, 11f); p.lineTo(12f, 19f); p.lineTo(20f, 6f)
-                    p.lineTo(28f, 19f); p.lineTo(37f, 11f); p.lineTo(33f, 29f); p.lineTo(7f, 29f)
-                    drawLine(color, Offset(9f, 34f), Offset(31f, 34f), 3f, StrokeCap.Round)
                 }
                 Emblem.TV -> {
                     drawRoundRect(color, Offset(3f, 10f), Size(34f, 23f), CornerRadius(5f), Stroke(3.2f))

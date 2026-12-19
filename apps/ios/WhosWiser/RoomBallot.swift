@@ -72,7 +72,7 @@ struct RoomBallot: View {
                 }.padding(20)
             }
             .scrollDismissesKeyboard(.immediately)
-            .background(Color.paper.ignoresSafeArea())
+            .background { Sky(height: 360, veil: 0.54).ignoresSafeArea() }
             .safeAreaInset(edge: .bottom) {
                 VStack(spacing: 8) {
                     if let error { Text(error).font(.footnote).foregroundStyle(.red) }
@@ -82,7 +82,7 @@ struct RoomBallot: View {
                         saving = true
                         Task { await save() }
                     } label: {
-                        ActionLabel(count == nil && selected.isEmpty ? "Ta bort min röst" : "Spara min röst", "checkmark")
+                        ActionLabel(count == nil && selected.isEmpty ? "Ta bort min röst" : "Spara min röst", "checkmark", .sun)
                     }
                     .disabled(!valid || saving || (count == nil && selected.isEmpty && voting.mine == nil))
                     .accessibilityIdentifier("vote-save")

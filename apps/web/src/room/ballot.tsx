@@ -60,7 +60,7 @@ export function Ballot({ voting, submit, close }: {
       <h3>Vilka ämnen?</h3>
       <p>Välj Blandat eller upp till tre favoriter.</p>
       <div className="sofa-categories">{names.map(name =>
-        <button type="button" key={name} onClick={() => toggle(name)}
+        <button type="button" key={name} onClick={() => toggle(name)} aria-label={name}
           aria-pressed={selected.has(name)} disabled={!selected.has(name) && selected.size === 3 && name !== MIXED_CATEGORY}>
           {subjectIcon(name)}{name}
         </button>)}</div>

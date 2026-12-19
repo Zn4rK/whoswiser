@@ -10,7 +10,7 @@ struct DuelView: View {
     @State private var copied = false
 
     var body: some View {
-        Page(title: "Duell") {
+        Page(title: "Duell", icon: .duel) {
             if let duel {
                 scoreboard(duel)
                 if duel.status == "open" { invitation(duel) }
@@ -44,7 +44,7 @@ struct DuelView: View {
 
     private func scoreboard(_ duel: Duel) -> some View {
         VStack(spacing: 13) {
-            Text(duel.statusLine).font(.rounded(23)).foregroundStyle(Color.sun)
+            Text(duel.statusLine).font(.rounded(23)).foregroundStyle(Color.violet)
             HStack {
                 seat(game.player?.name, "Du", .sea)
                 Text(duel.score).font(.rounded(43, .black)).monospacedDigit().pop(on: duel.score)
@@ -58,7 +58,7 @@ struct DuelView: View {
                 Text("Spela senast \(Date(timeIntervalSince1970: ms / 1000).formatted(.dateTime.locale(Locale(identifier: "sv_SE")).day().month().hour().minute()))")
                     .font(.rounded(14, .semibold))
             }
-        }.multilineTextAlignment(.center).foregroundStyle(.white).padding(18).spotlight(radius: 28)
+        }.multilineTextAlignment(.center).foregroundStyle(Color.ink).padding(18).skyPanel(radius: 28)
     }
 
     private func seat(_ name: String?, _ caption: String, _ color: Color) -> some View {
@@ -76,7 +76,7 @@ struct DuelView: View {
                 copied = true
             } label: {
                 HStack {
-                    Text(duel.code).tracking(5).font(.rounded(31, .black))
+                    Text(duel.code).tracking(5).font(.rounded(31, .black)).foregroundStyle(Color.violet)
                     Image(systemName: copied ? "checkmark" : "doc.on.doc")
                 }
             }.accessibilityLabel("Kopiera kod \(duel.code)")

@@ -1,69 +1,54 @@
 import { mascot } from "./brand";
 import { svg } from "./dom";
-import { subjectIcon } from "./subjects";
+import sofa from "../../../../brand/sofa.webp";
+import duel from "../../../../brand/duel.webp";
+import trophy from "../../../../brand/trophy.webp";
 
 export const tvIcon = svg(<path d="M5 4h14q3 0 3 3v8q0 3-3 3H5q-3 0-3-3V7q0-3 3-3ZM9 21h6"/>, 2);
 export const arrow = svg(<path d="M4 12h16m-7-7 7 7-7 7"/>);
 export const phoneIcon = svg(<path d="M8 2h8q3 0 3 3v14q0 3-3 3H8q-3 0-3-3V5q0-3 3-3ZM11 18h2"/>, 2);
 
-// Use the same subject glyphs as the ballot, with independent motion around the mascot.
+const art = { sofa, duel, all: trophy };
+
+export function ModeArt({ mode }: { mode: keyof typeof art }) {
+  return <img className="mode-art" src={art[mode]} alt="" draggable={false}/>;
+}
+
+// The owl and punctuation drift independently of the painted sky.
 export function Playroom() {
   return <div className="playroom" aria-hidden="true">
-    <div className="glow"/>
-    <svg viewBox="0 0 560 480" fill="none" className="orbit">
-      <ellipse cx="273" cy="247" rx="270" ry="126" transform="rotate(-23 273 247)"
-        stroke="#eee3ff" strokeOpacity=".42" strokeWidth="2.6" strokeDasharray="3 11" strokeLinecap="round"/>
-      <g fill="#ffe36c">
-        <path d="M127 72 Q130 94 147 96 Q130 100 127 120 Q124 100 107 96 Q124 94 127 72"/>
-        <path d="M485 234 Q488 255 504 257 Q488 259 485 280 Q481 259 466 257 Q481 255 485 234"/>
-        <circle cx="92" cy="240" r="5"/><circle cx="387" cy="407" r="6"/>
+    <svg viewBox="0 0 560 480" fill="none" className="flight">
+      <path d="M22 358c-47-59 31-123 68-86 26 26-41 56-46 6C37 211 221 112 352 115c177 3 227 126 186 182-33 45-59-4-38-11 38-14 40 95-71 101" stroke="white" opacity=".8" strokeWidth="4" strokeDasharray="3 13" strokeLinecap="round"/>
+      <g fill="#fff">
+        <path d="M171 19q5 24 24 26-19 4-24 26-4-22-24-26 20-2 24-26M524 197q3 19 18 21-15 3-18 20-4-17-19-20 15-2 19-21M119 403q4 21 21 23-17 3-21 22-4-19-21-22 17-2 21-23"/>
+        <circle cx="266" cy="12" r="5"/><circle cx="523" cy="338" r="5"/><circle cx="50" cy="205" r="6"/>
       </g>
-      <g fill="#a2ffe1">
-        <path d="M350 21 Q352 39 367 41 Q352 44 350 62 Q348 44 333 41 Q348 39 350 21"/>
-        <circle cx="44" cy="282" r="6"/><circle cx="433" cy="78" r="4"/>
-      </g>
-      <g strokeWidth="9" strokeLinecap="round">
-        <path d="m93 170 -21 -13m20 37 -30 2M516 290l16 9" stroke="#ff957f"/>
-        <path d="m451 369 21 24m-44-11 5 20" stroke="#fddc69"/>
-        <path d="M225 426q-7 29-34 25M32 343l9 15" stroke="#84e8cf"/>
+      <g strokeWidth="8" strokeLinecap="round" stroke="#fff">
+        <path d="m43 361 -25 6m39 12-15 23M449 52l16-18m2 38 25-6"/>
       </g>
     </svg>
-    <div className="float-tile music">{subjectIcon("musik")}</div>
-    <div className="float-tile planet">{subjectIcon("geografi")}</div>
+    <svg viewBox="0 0 104 142" className="question-puff">
+      <defs>
+        <linearGradient id="lemon" x1="0" x2=".28" y1="0" y2="1">
+          <stop stopColor="#fffbb3"/><stop offset=".27" stopColor="#ffe659"/><stop offset=".9" stopColor="#ffae06"/>
+        </linearGradient>
+        <g id="mark">
+          <path d="M19 38C24 5 88 4 85 43 83 65 51 60 51 84" strokeWidth="30" fill="none" strokeLinecap="round"/>
+          <circle cx="51" cy="119" r="16" stroke="none"/>
+        </g>
+      </defs>
+      <use href="#mark" fill="#ed7811" stroke="#ed7811" y="6"/>
+      <use href="#mark" fill="url(#lemon)" stroke="url(#lemon)"/>
+      <path d="M12 33Q17 15 43 11M44 114l2-2" stroke="#fff8d1" strokeWidth="5" strokeLinecap="round" fill="none"/>
+    </svg>
     {mascot()}
-    <div className="float-tile crown">{subjectIcon("kungligheter-och-makthavare")}</div>
+    <img className="floating-cup" src={trophy} alt="" draggable={false}/>
   </div>;
 }
 
 export function ScreenWave() {
-  return <svg className="wave" viewBox="0 0 1440 66" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M0 25 C340 93 680 -44 1110 23 Q1300 57 1440 21 V66 H0Z" fill="var(--colors-cream)" />
-  </svg>;
-}
-
-export function ModeArt({ mode }: { mode: "sofa" | "duel" | "all" }) {
-  return <svg className="mode-art" aria-hidden="true" viewBox="0 0 144 116" stroke="#2b1956" strokeLinecap="round" strokeLinejoin="round" strokeWidth="4.5">
-    {mode === "sofa" ? <g transform="rotate(6,72,58)">
-      <path d="M32 91v10h12V91m58 0v10h12V91" fill="#362554"/>
-      <rect x="22" y="24" width="100" height="62" rx="18" fill="#7945ee"/>
-      <path d="M31 43q0-11 14-11h51" stroke="#bca1ff" fill="none" strokeWidth="6"/>
-      <path d="M72 41v23" strokeWidth="3.5"/>
-      <path d="M35 69h72V58a12 12 0 0 1 24 0v22q0 13-13 13H24Q11 93 11 80V58a12 12 0 0 1 24 0Z" fill="#b994ff"/>
-      <path d="M34 79h74" stroke="#7d53df" />
-      <path d="M45 37q-4 10-13 13 9 2 13 13 3-11 13-13-10-3-13-13Z" stroke="none" fill="#ffec74"/>
-    </g> : mode === "duel" ? <g transform="rotate(-10,72,58)">
-      <rect x="18" y="17" width="64" height="79" rx="12" fill="#ff8b89"/>
-      <path d="M29 40v-9q0-4 5-4h13" stroke="#ffd4cc" fill="none"/>
-      <g transform="rotate(24 97 60)"><rect x="61" y="21" width="62" height="78" rx="12" fill="#fff9ef"/>
-        <path d="M95 34 75 62l13-1-2 23 23-32-14 1Z" fill="#ffcd47" strokeWidth="3.4"/>
-      </g>
-    </g> : <g transform="rotate(9,72,58)">
-      <path d="M50 25H22q3 35 33 33m40-33h27q-3 35-33 33" strokeWidth="9" fill="none"/>
-      <path d="M50 25H22q3 35 33 33m40-33h27q-3 35-33 33" strokeWidth="3" stroke="#fff4b1" fill="none"/>
-      <path d="M40 17h64q-1 48-24 53v12l16 6v9H48v-9l16-6V70Q41 65 40 17Z" fill="#ffab31"/>
-      <path d="M51 25q0 31 16 34" fill="none" stroke="#ffe896" strokeWidth="7"/>
-      <path d="m72 29 5 10 11 1-8 8 2 11-10-5-10 5 2-11-8-8 11-1Z" stroke="none" fill="#fff9ef"/>
-      <path d="M39 17h66m-56 81h46"/>
-    </g>}
+  return <svg className="wave" viewBox="0 0 1440 96" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 56Q38 16 108 30Q160-2 226 39Q317 20 376 64Q434 42 478 60Q553 21 624 52Q684 6 773 46Q849 12 925 59Q1000 26 1064 47Q1136-14 1234 36Q1302 3 1351 39Q1394 26 1440 52V96H0Z" fill="#ffffff85"/>
+    <path d="M0 46Q45 21 120 58Q216 0 312 51Q393 38 435 70Q523 49 586 76Q641 45 697 64Q778 22 852 61Q914 45 987 69Q1070 18 1156 53Q1245 20 1303 60Q1373 24 1440 44V96H0Z" fill="#fcfbff"/>
   </svg>;
 }

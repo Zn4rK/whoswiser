@@ -3,7 +3,7 @@ Från version 0.3.0 skapar och styr du soffquiz i appen. Webben används av gäs
 att visa quizet på en skärm. Länken `whoswiser://home` öppnar appen. Välj **Soffquiz**
 för att skapa eller återuppta ett rum. Uppdatera äldre testbyggen innan du startar ett rum.
 
-Native Kotlin och Jetpack Compose, Android 8 (API 26) eller senare. Appen använder samma Worker och frågor som iOS och webbklienten. Appnamnet finns i `app/src/main/res/values/styles.xml`. Gradle hämtar ugglan och Nunito med licens från `../../brand` vid bygget.
+Native Kotlin och Jetpack Compose, Android 8 (API 26) eller senare. Appen använder samma Worker och frågor som iOS och webbklienten. Appnamnet finns i `app/src/main/res/values/styles.xml`. Gradle hämtar himlen, ugglan, logotypen, spellägesikonerna och Nunito med licens från `../../brand` vid bygget.
 
 Applikations-id och Kotlin-paket är `com.whoswiser`. Gradle-projektet heter `WhosWiser`. Varje kategori har en egen symbol i ämnesval, frågor, röstning och profil. Symbolerna i `Topics.kt` följer ämnena i `questions/taxonomy.json`. När systemets animationer är avstängda ligger ugglan och stjärnorna stilla och konfettin uteblir. Ett svar är alltid spelbart så snart serverns klocka tillåter det.
 

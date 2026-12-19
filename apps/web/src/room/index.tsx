@@ -27,12 +27,13 @@ function fitTV(root: HTMLElement) {
   if (!(section instanceof HTMLElement)) return;
   section.style.removeProperty("font-size");
   const height = root.clientHeight * .915;
-  if (section.offsetHeight <= height) return;
+  const width = root.clientWidth * .95;
+  if (section.offsetHeight <= height && section.scrollWidth <= width) return;
   let low = .4, high = 1;
   for (let step = 0; step < 7; step++) {
     const mid = (low + high) / 2;
     section.style.fontSize = mid + "em";
-    if (section.offsetHeight > height || section.scrollWidth > root.clientWidth * .95) high = mid;
+    if (section.offsetHeight > height || section.scrollWidth > width) high = mid;
     else low = mid;
   }
   section.style.fontSize = low + "em";
@@ -122,7 +123,7 @@ export function Room({ root, mode, code: initial }: RoomProps) {
   useLayoutEffect(() => {
     root.className = "sofa " + (tv ? "tv" : "phone");
     document.title = "Soffquiz · " + APP_NAME;
-    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", "#4120a4");
+    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", "#b8e4ff");
     if (tv) {
       awake.current = tvWakeLock(root);
       const resize = () => fitTV(root);

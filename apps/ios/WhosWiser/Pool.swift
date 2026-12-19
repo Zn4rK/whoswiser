@@ -7,7 +7,7 @@ struct PoolView: View {
     @State private var failed = false
 
     var body: some View {
-        Page(title: "Mot alla") {
+        Page(title: "Mot alla", icon: .trophy) {
             Text("Vad kan du bäst?").font(.rounded(30, .black))
             Text("Svara på tio frågor och jämför dig med alla som spelat samma set.").font(.rounded(17, .medium))
                 .foregroundStyle(Color.muted)
@@ -49,8 +49,8 @@ struct PoolView: View {
                 Spacer()
                 Image(systemName: complete ? "checkmark" : "chevron.right").font(.rounded(15))
             }.multilineTextAlignment(.leading)
-                .foregroundStyle(mixed ? .white : Color.ink)
-                .padding(mixed ? 20 : 14).panel(mixed ? .violet : .white)
+                .foregroundStyle(Color.ink)
+                .padding(mixed ? 20 : 14).panel(mixed ? .sun : .white)
         }.disabled(complete)
     }
 }
@@ -62,19 +62,19 @@ struct ResultsView: View {
     @State private var failed = false
     @State private var hasNext = false
     var body: some View {
-        Page(title: "Resultat") {
+        Page(title: "Resultat", icon: .trophy) {
             if let result {
                 VStack(spacing: 14) {
                     QuestionCategory(category: result.category ?? "Blandat")
                     Text("Set \(result.number)").font(.rounded(16))
-                    Text("\(result.score) av \(result.questions.count) rätt").font(.rounded(38, .black)).foregroundStyle(Color.sun)
+                    Text("\(result.score) av \(result.questions.count) rätt").font(.rounded(38, .black)).foregroundStyle(Color.violet)
                     Text("Plats \(result.rank) av \(result.players) • \(seconds(result.timeMs))").font(.rounded(19))
                     if let p = result.percentile {
                         Text("Du slog \(Int(p.rounded())) % av de andra spelarna.")
                     } else {
                         Text("Du är först med att klara det här setet!")
                     }
-                }.frame(maxWidth: .infinity).foregroundStyle(.white).multilineTextAlignment(.center).padding(20).spotlight()
+                }.frame(maxWidth: .infinity).foregroundStyle(Color.ink).multilineTextAlignment(.center).padding(20).skyPanel()
                 if hasNext {
                     Button { game.startSet(result.category) } label: { ActionLabel("Nästa set", "arrow.right", .sun) }
                 }

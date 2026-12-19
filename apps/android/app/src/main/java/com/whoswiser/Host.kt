@@ -42,7 +42,8 @@ fun Host(game: Game, page: Screen.Host, cast: HostCast?, present: () -> Unit) {
                 contentPadding = PaddingValues(horizontal = 14.dp)) {
                 Title(if (cast.target.stopping) "Stoppar …" else "Stoppa cast", 16, Color(0xFF942134))
             }
-        } else if (room.playing && room.phase != "lobby") Tag("Du · ${room.ownScore} p")
+        } else if (room.phase == "lobby") GameArt(R.drawable.sofa, 50)
+        else if (room.playing) Tag("Du · ${room.ownScore} p")
     }
     if (instructions) MirrorInstructions({ instructions = false }) {
         instructions = false
@@ -55,20 +56,14 @@ fun Host(game: Game, page: Screen.Host, cast: HostCast?, present: () -> Unit) {
         if (game.origin.startsWith("http://10.0.2.2")) Copy(
             "Emulatorns adress fungerar bara här. Välj en server på ert wifi via Profil för att bjuda in andra.",
             centered = true, size = 14)
-        Tile(color = Grape, padding = 12) {
-            Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally,
-                verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                Title("Skanna för att spela", 19, Color.White)
-                Qr(guest, 152.dp)
-                Title(room.code, 24, Color.White)
-            }
+        Invitation(room, guest) {
+            context.share("${context.getString(R.string.app_name)} Hoppa in i vårt soffquiz!\n$guest")
         }
         Copy("${room.players.size} spelare  ·  ${room.questionCount}", centered = true)
-        CTA("Starta quizet", enabled = room.players.isNotEmpty() && !game.busy) { game.advance(room) }
-        TextButton(onClick = { context.share("${context.getString(R.string.app_name)} Hoppa in i vårt soffquiz!\n$guest") }) { Text("Dela spelarlänk") }
+        CTA("Starta quizet", Sun, enabled = room.players.isNotEmpty() && !game.busy) { game.advance(room) }
     } else {
         if (room.phase == "finished") {
-            Prize(68, Sun)
+            Prize(105)
             val topScore = room.players.firstOrNull()?.score
             val winners = room.players.takeWhile { it.score == topScore }
             Title(when {
@@ -86,6 +81,33 @@ fun Host(game: Game, page: Screen.Host, cast: HostCast?, present: () -> Unit) {
     }
     RoomStandings(room, host = game)
     if (room.phase == "reveal") ScreenControls(cast) { instructions = true }
+}
+
+@Composable
+private fun Invitation(room: Room, guest: String, share: () -> Unit) {
+    Tile(Modifier.arrive(), radius = 25, padding = 11) {
+        val label: @Composable () -> Unit = {
+            Title("Skanna för att spela", 18, centered = true)
+            Title(room.code, 26, Grape, centered = true)
+            TextButton(onClick = share, contentPadding = PaddingValues(horizontal = 4.dp)) {
+                Text("Dela spelarlänk")
+            }
+        }
+        BoxWithConstraints(Modifier.fillMaxWidth()) {
+            if (maxWidth < 290.dp || androidx.compose.ui.platform.LocalDensity.current.fontScale > 1.2f) {
+                Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
+                    Qr(guest, 152.dp)
+                    label()
+                }
+            } else {
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(7.dp)) {
+                    Qr(guest, 152.dp)
+                    Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally,
+                        verticalArrangement = Arrangement.spacedBy(6.dp)) { label() }
+                }
+            }
+        }
+    }
 }
 
 @Composable
@@ -167,7 +189,7 @@ internal fun CancelQuiz(game: Game, room: Room, mirrored: Boolean = false) {
     var confirming by rememberSaveable { mutableStateOf<String?>(null) }
     TextButton(onClick = { confirming = turn }, enabled = !game.busy,
         contentPadding = PaddingValues(horizontal = 8.dp)) {
-        Title("Avbryt quiz", 15, if (mirrored) Color.White else Color(0xFF942134))
+        Title("Avbryt quiz", 15, if (mirrored) Ink else Color(0xFF942134))
     }
     if (confirming == turn) AlertDialog(
         onDismissRequest = { confirming = null },
@@ -211,10 +233,7 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question) {
     }
     if (room.phase == "question") Bar(left.toFloat() / q.timeLimitMs, if (left < 5000) Coral else Grape)
     else Bar(1f, Mint)
-    Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(7.dp)) {
-        TopicLabel(q.category)
-        Title(q.question, if (q.question.length > 78) 21 else 24, centered = true)
-    }
+    QuestionHeading(q)
     Column(verticalArrangement = Arrangement.spacedBy(7.dp)) {
         q.options.forEachIndexed { index, text ->
             val mark = room.mark(index)
@@ -256,8 +275,10 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question) {
 @Composable
 private fun ScreenControls(cast: HostCast?, mirror: () -> Unit) {
     if (cast != null) {
-        CastControl(cast)
-        TextButton(onClick = mirror) { Text("Helskärm för skärmspegling") }
+        Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
+            CastControl(cast)
+            TextButton(onClick = mirror) { Text("Helskärm för skärmspegling") }
+        }
     } else {
         Tile(color = Sun, action = mirror, padding = 13, radius = 20) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
@@ -470,7 +491,7 @@ fun hostCast(code: String): HostCast {
 @Composable
 private fun CastControl(cast: HostCast) {
     var route by remember { mutableStateOf<MediaRouteButton?>(null) }
-    Tile(color = Sun, padding = 10, radius = 19, action = {
+    Tile(color = Lagoon, padding = 10, radius = 21, action = {
         val button = route
         if (button == null || !button.isEnabled || !button.performClick()) cast.failed = true
     }) {

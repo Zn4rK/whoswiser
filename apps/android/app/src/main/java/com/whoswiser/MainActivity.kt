@@ -35,7 +35,9 @@ class MainActivity : AppCompatActivity() {
         enableEdgeToEdge()
         setContent {
             MaterialTheme(colorScheme = lightColorScheme(primary = Grape, onPrimary = Color.White,
-                background = Cream, surface = Cream, onSurface = Ink, onBackground = Ink)) {
+                background = SkyFloor, surface = Color.White, onSurface = Ink, onBackground = Ink,
+                secondary = Grape, secondaryContainer = Lilac, onSecondaryContainer = Ink,
+                outline = Color(0xFF8579A7), surfaceContainerHigh = Color.White)) {
                 Quiz(game)
             }
         }
@@ -88,39 +90,49 @@ private fun Quiz(game: Game) {
         if (presenting) presenting = false else game.back()
     }
     val chrome = if (presenting) Modifier else Modifier.safeDrawingPadding().imePadding()
-    Box(Modifier.fillMaxSize().background(Cream).then(chrome), Alignment.TopCenter) {
-        if (presenting && page is Screen.Host) {
-            Presentation(game, page) { presenting = false }
-        } else key(route) {
-            Column(
-                Modifier.widthIn(max = 540.dp).fillMaxHeight().verticalScroll(rememberScrollState())
-                    .padding(horizontal = 21.dp, vertical = 18.dp),
-                horizontalAlignment = Alignment.CenterHorizontally,
-                verticalArrangement = Arrangement.spacedBy(14.dp),
-            ) {
-                when (page) {
-                    Screen.Welcome -> Welcome(game)
-                    Screen.Home -> Home(game)
-                    Screen.Join -> Join(game)
-                    is Screen.Challenge -> Challenge(game, page.invite)
-                    is Screen.Match -> Match(game, page.duel)
-                    is Screen.Browse -> Browse(game, page.pool)
-                    is Screen.Ready -> Ready(game, page.ticket)
-                    is Screen.Play -> Play(game, page)
-                    is Screen.Result -> Results(game, page.result)
-                    is Screen.PlayerProfile -> Profile(game, page.profile)
-                    is Screen.Host -> Host(game, page, cast) { presenting = true }
+    val scroll = key(route) { rememberScrollState() }
+    Box(Modifier.fillMaxSize().background(SkyFloor), Alignment.TopCenter) {
+        val skyHeight = when {
+            presenting -> null
+            page == Screen.Welcome -> 456.dp
+            page == Screen.Home -> 349.dp
+            else -> 280.dp
+        }
+        Sky(skyHeight, Modifier.offset { androidx.compose.ui.unit.IntOffset(0, if (presenting) 0 else -scroll.value) })
+        Box(Modifier.fillMaxSize().then(chrome), Alignment.TopCenter) {
+            if (presenting && page is Screen.Host) {
+                Presentation(game, page) { presenting = false }
+            } else key(route) {
+                Column(
+                    Modifier.widthIn(max = 540.dp).fillMaxSize().verticalScroll(scroll)
+                        .padding(horizontal = 19.dp, vertical = 14.dp),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(14.dp),
+                ) {
+                    when (page) {
+                        Screen.Welcome -> Welcome(game)
+                        Screen.Home -> Home(game)
+                        Screen.Join -> Join(game)
+                        is Screen.Challenge -> Challenge(game, page.invite)
+                        is Screen.Match -> Match(game, page.duel)
+                        is Screen.Browse -> Browse(game, page.pool)
+                        is Screen.Ready -> Ready(game, page.ticket)
+                        is Screen.Play -> Play(game, page)
+                        is Screen.Result -> Results(game, page.result)
+                        is Screen.PlayerProfile -> Profile(game, page.profile)
+                        is Screen.Host -> Host(game, page, cast) { presenting = true }
+                    }
+                    Spacer(Modifier.height(8.dp))
                 }
-                Spacer(Modifier.height(8.dp))
             }
-        }
-        if (game.busy) LinearProgressIndicator(Modifier.fillMaxWidth(), color = Grape)
-        if (game.disconnected) {
-            Snackbar(Modifier.align(Alignment.BottomCenter).padding(10.dp)) { Text("Försöker återansluta …") }
-        }
-        game.error?.let { message ->
-            AlertDialog(onDismissRequest = game::clearError, title = { Title("Hoppsan!", 24) },
-                text = { Copy(message) }, confirmButton = { TextButton(onClick = game::clearError) { Text("Okej") } })
+            if (game.busy) LinearProgressIndicator(Modifier.fillMaxWidth(), color = Grape)
+            if (game.disconnected) {
+                Snackbar(Modifier.align(Alignment.BottomCenter).padding(10.dp)) { Text("Försöker återansluta …") }
+            }
+            game.error?.let { message ->
+                AlertDialog(onDismissRequest = game::clearError, title = { Title("Hoppsan!", 24) },
+                    text = { Copy(message) }, confirmButton = { TextButton(onClick = game::clearError) { Text("Okej") } })
+            }
         }
     }
 }

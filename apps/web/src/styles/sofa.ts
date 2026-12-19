@@ -1,9 +1,25 @@
 import { defineGlobalStyles } from "@pandacss/dev";
 
+const tile = {
+  color: "var(--sofa-ink)",
+  background: "linear-gradient(#fff, #f8f6ff)",
+  border: "2px solid #fff",
+  boxShadow: "0 .18em #c3b4e8, 0 .45em .82em #6540a030"
+};
+
+const golden = {
+  color: "var(--sofa-ink)",
+  background: "linear-gradient(#ffe785, #ffcb3e 74%, #ffbd2c)",
+  boxShadow: "inset 0 .12em #fff7b0, 0 .2em #dd821b, 0 .35em .6em #d6751833",
+};
+
 export const sofa = defineGlobalStyles({
   "#app.sofa": {
-    color: "var(--colors-cream)",
-    background: "radial-gradient(ellipse at 28% 30%, #784afa 0, transparent 53%), linear-gradient(130deg, #5c36dc, #351489 88%)",
+    "--sofa-ink": "#251948",
+    "--sofa-accent": "#6340df",
+    "--sofa-muted": "#554878",
+    color: "var(--sofa-ink)",
+    background: "#c5e7ff",
     height: "100dvh",
     overflow: "auto",
     display: "flex",
@@ -12,18 +28,18 @@ export const sofa = defineGlobalStyles({
     fontSize: "clamp(18px, 3.2vmin, 50px)"
   },
   ".sofa::before": {
-    content: "\"\"",
+    content: '""',
     position: "fixed",
     inset: "0",
-    background: "radial-gradient(circle, #eee8ff29 0.075em, transparent 0.085em) 0 0 / 1.5em 1.5em",
-    maskImage: "linear-gradient(100deg, #000, transparent 35% 65%, #000)",
-    zIndex: "-1"
+    background: "var(--sky) center / cover no-repeat",
+    zIndex: "-3"
   },
   ".sofa.tv .sofa-aurora, .sofa.tv.sofa-lit::after": {
     position: "fixed",
     inset: "0",
     width: "100%",
     height: "100%",
+    opacity: ".14",
     objectFit: "cover",
     pointerEvents: "none",
     zIndex: "-2"
@@ -31,7 +47,7 @@ export const sofa = defineGlobalStyles({
   "@media (prefers-reduced-motion: no-preference)": {
     ".sofa.tv.sofa-lit:not(.sofa-playing)::after": {
       content: "\"\"",
-      background: "radial-gradient(ellipse closest-side, #8665ff72, transparent)",
+      background: "radial-gradient(ellipse closest-side, #7941e3, transparent)",
       animation: "sofa-drift 14s ease-in-out infinite alternate"
     },
     ".sofa-stage.dealt .sofa-category, .sofa-vote-body [aria-pressed=true] .subject-icon": {
@@ -52,7 +68,7 @@ export const sofa = defineGlobalStyles({
     ".sofa-stage.dealt .sofa-option:nth-child(4), .sofa-board li:nth-child(n+4)": {
       animationDelay: "90ms"
     },
-    ".sofa-stage.just-picked .chosen b, .sofa-stage.show-picks .right:not(.chosen) b, .sofa-board .subject-icon": {
+    ".sofa-stage.just-picked .chosen b, .sofa-stage.show-picks .right:not(.chosen) b, .sofa-finale img": {
       animation: "sofa-turn .34s var(--spring)"
     },
     ".sofa-stage.show-picks .sofa-fact, .sofa-stage.just-picked .sofa-fact": {
@@ -65,11 +81,13 @@ export const sofa = defineGlobalStyles({
   ".sofa main": {
     display: "grid",
     placeItems: "center",
+    gridTemplateColumns: "minmax(0, 1fr)",
     width: "100%",
     flex: "1 0 auto",
     padding: "max(4vh, var(--safe-top)) 5vw max(4vh, var(--safe-bottom))"
   },
   ".sofa section": {
+    minWidth: "0",
     textAlign: "center"
   },
   ".sofa :is(h1, h2, strong, button, b)": {
@@ -78,132 +96,131 @@ export const sofa = defineGlobalStyles({
     lineHeight: "1.05"
   },
   ".sofa :is(h1, h2)": {
-    letterSpacing: "-.04em",
+    letterSpacing: "-.035em",
     textWrap: "balance",
     overflowWrap: "anywhere"
   },
-  ".sofa :is(h2, p)": {
-    maxWidth: "32ch",
+  ".sofa p": {
+    lineHeight: "1.25",
     textWrap: "balance"
   },
-  ".sofa p": {
-    lineHeight: "1.25"
+  ".sofa :focus-visible": { outlineColor: "#4b27c1" },
+  ".sofa .owl": {
+    width: "min(10em, 28vh, 60vw)",
+    filter: "drop-shadow(0 .24em .04em #704bac28)"
+  },
+  ".sofa .owl i": {
+    backgroundColor: "#ffbf19",
+    filter: "drop-shadow(0 .08em #db8217)"
   },
   ".sofa .sofa-title": {
-    color: "var(--colors-cream)",
+    width: "100%",
+    position: "relative",
     fontSize: "2.92em",
-    margin: "-.15em 0 .17em",
+    margin: "-.52em 0 .11em",
     overflowWrap: "normal"
   },
   ".sofa-title .wordmark": {
     display: "block",
-    width: "min(5.3em, 81vw)",
+    width: "min(5.85em, 100%)",
     height: "auto",
-    margin: "0 auto"
+    margin: "0 auto",
+    filter: "drop-shadow(0 .055em #fff) drop-shadow(0 .05em .09em #7342b43b)"
   },
-  ".sofa-title small": {
-    display: "block",
-    width: "max-content",
-    margin: ".45em auto 0",
-    color: "var(--colors-mint)",
-    fontSize: ".31em",
+  ".sofa-title small, .sofa-finale": {
+    display: "flex",
+    alignItems: "center",
+    justifyContent: "center",
+    gap: ".55em",
+    marginTop: ".65em",
+    color: "#5530bf",
+    fontSize: ".3em",
     fontWeight: "800",
-    letterSpacing: ".16em",
-    textShadow: "none",
+    letterSpacing: ".14em",
+    textShadow: "0 .08em #ffffffa6",
     textTransform: "uppercase"
   },
-  ".sofa-intro, .sofa-party, .sofa-invite, .sofa-board, .sofa-stage, .sofa-form": {
+  ".sofa-title small::before, .sofa-title small::after": {
+    content: '""',
+    height: ".18em",
+    width: "1.6em",
+    background: "#7352d2",
+    borderRadius: "1em",
+    boxShadow: "0 .07em #ffffffad"
+  },
+  ".sofa-intro, .sofa-party, .sofa-invite, .sofa-board, .sofa-stage, .sofa-form, .sofa-card, .sofa-roster": {
     display: "flex",
     flexDirection: "column",
     alignItems: "center",
     gap: ".75em"
   },
-  ".sofa-intro": {
-    width: "min(100%, 22em)"
+  ".sofa-intro": { width: "min(100%, 21em)" },
+  ".sofa-card, .sofa-roster, .sofa-invite": {
+    ...tile,
+    width: "100%",
+    borderRadius: "1.42em",
+    padding: "1.25em",
+    boxShadow: "0 .26em #c6b7ed, 0 .43em .1em #7749b41c, 0 .9em 1.7em #53408e2e"
   },
-  ".sofa-welcome h2": {
-    fontSize: "1.65em"
-  },
-  ".sofa-welcome .sofa-hint": {
-    color: "#e5dcff",
-    fontSize: ".92em"
-  },
-  ".sofa .sofa-welcome .owl": {
-    width: "min(7em, 17vh)"
-  },
+  ".sofa-welcome h2": { fontSize: "1.65em" },
+  ".sofa-hint": { color: "var(--sofa-muted)", fontSize: ".92em" },
+  ".sofa .sofa-welcome .owl": { width: "min(8.5em, 20vh)" },
   ".sofa.phone main": {
     flex: "0 0 auto",
     marginTop: "auto",
     paddingBottom: "1.3em"
   },
-  ".sofa.phone main:has(+ .sofa-notice)": {
-    marginBottom: "auto"
-  },
-  ".sofa .owl": {
-    position: "relative",
-    width: "min(10em, 29vh, 60vw)",
-    marginTop: ".5em"
-  },
-  ".sofa-tag, .sofa-guests span, .sofa-seconds": {
-    font: "800 .85em/1.1 var(--display)",
+  ".sofa.phone main:has(+ .sofa-notice)": { marginBottom: "auto" },
+  ".sofa-tag, .sofa-seconds": {
+    font: "800 .9em/1.1 var(--display)",
     borderRadius: "2em",
-    background: "#2a126aab",
+    color: "white",
+    background: "linear-gradient(#7856f6, #5c38d5)",
     padding: ".48em .92em",
+    boxShadow: "inset 0 .09em #b8aaff, 0 .14em #4821bc, 0 .3em .55em #5633932e",
     whiteSpace: "nowrap"
   },
-  ".sofa-tag": {
-    color: "var(--colors-plum)",
-    background: "var(--colors-gold)"
-  },
-  ".sofa-seconds": {
-    minWidth: "4em",
-    fontVariantNumeric: "tabular-nums"
-  },
+  ".sofa-tag": { fontVariantNumeric: "tabular-nums" },
   ".sofa-guests": {
     display: "flex",
     flexWrap: "wrap",
     justifyContent: "center",
-    gap: ".35em"
+    gap: ".4em"
   },
+  ".sofa-guests:empty": { display: "none" },
   ".sofa-guests span": {
+    font: "800 .9em/1.15 var(--display)",
+    borderRadius: "2em",
+    padding: ".4em .78em",
+    whiteSpace: "nowrap",
+    boxShadow: "inset 0 -.13em #5326701c, 0 .1em .3em #533e8321",
     overflow: "hidden",
     maxWidth: "14em",
-    textOverflow: "ellipsis"
+    textOverflow: "ellipsis",
+    background: "#d8c6ff"
   },
-  ".sofa-guests span:nth-child(3n+1)": {
-    background: "var(--colors-mint)",
-    color: "var(--colors-plum)"
-  },
-  ".sofa-guests span:nth-child(3n+2)": {
-    background: "var(--colors-gold)",
-    color: "var(--colors-plum)"
-  },
-  ".sofa-form": {
-    gap: ".72em",
-    width: "min(100%, 18em)"
-  },
-  ".sofa-form label": {
-    fontWeight: "700"
-  },
+  ".sofa-guests span:nth-child(3n+1)": { background: "#7df1ce" },
+  ".sofa-guests span:nth-child(3n+2)": { background: "#ffda65" },
+  ".sofa-form": { gap: ".78em", width: "100%" },
+  ".sofa-form label": { font: "800 1.25em/1.1 var(--display)" },
   ".sofa-form input": {
     textAlign: "center",
-    background: "var(--colors-cream)",
+    background: "#f1edff",
     fontSize: "1.2em",
     width: "100%",
-    padding: ".65em",
-    boxShadow: "inset 0 .12em 0 #21194126",
-    borderRadius: ".82em",
-    border: "none",
-    color: "var(--colors-plum)",
+    padding: ".62em",
+    boxShadow: "inset 0 .1em #2519480a",
+    borderRadius: ".86em",
+    border: "2px solid #d6cbfb",
     fontWeight: "700"
   },
-  ".sofa-form input[maxlength=\"6\"]": {
+  ".sofa-form input[maxlength='6']": {
     textTransform: "uppercase",
     letterSpacing: ".15em"
   },
   ".sofa-form input::placeholder": {
     font: "600 .85em var(--body)",
-    color: "#75698e",
+    color: "#635986",
     textTransform: "none",
     letterSpacing: "0"
   },
@@ -212,24 +229,19 @@ export const sofa = defineGlobalStyles({
     fontSize: "1.1em"
   },
   ".sofa-cta": {
-    borderRadius: ".85em",
-    background: "var(--colors-gold)",
-    color: "var(--colors-plum)",
-    boxShadow: "0 .22em #cf8414",
-    padding: ".8em 1.5em",
+    ...golden,
+    borderRadius: "1em",
+    padding: ".83em 1.25em",
     minHeight: "48px",
     marginBottom: ".22em"
   },
-  ".sofa-cta:disabled": {
-    opacity: ".6",
-    cursor: "default"
-  },
+  ".sofa-cta:disabled": { filter: "saturate(.38)", cursor: "default" },
   ".sofa :is(.sofa-cta, .sofa-option):enabled:active": {
-    transform: "translateY(.2em)",
+    transform: "translateY(.17em)",
     boxShadow: "none"
   },
   ".sofa-link": {
-    color: "var(--colors-cream)",
+    color: "#4923ba",
     fontSize: ".9em",
     fontWeight: "700",
     textUnderlineOffset: ".25em"
@@ -245,139 +257,150 @@ export const sofa = defineGlobalStyles({
     alignItems: "center",
     gap: ".65em"
   },
-  ".sofa footer > .sofa-link": {
-    color: "#ede7ff",
+  ".sofa footer > .sofa-link, .sofa footer p": {
+    color: "var(--sofa-ink)",
+    background: "#ffffffc9",
+    borderRadius: "2em",
+    padding: ".54em 1.2em",
     minHeight: "44px",
     fontFamily: "var(--body)",
-    fontWeight: "600"
+    fontWeight: "700"
   },
   ".sofa-notice:not(:empty)": {
     position: "fixed",
     top: "var(--safe-top)",
-    background: "var(--colors-plum)",
-    color: "var(--colors-cream)",
+    background: "var(--sofa-ink)",
+    color: "white",
     borderRadius: "1em",
     maxWidth: "90%",
     padding: ".6em 1em",
     textAlign: "center",
-    fontSize: "18px"
+    fontSize: "18px",
+    zIndex: "2"
   },
+
+  // Keep the roster separate from the invitation. Keep the QR image still and its white margin intact.
   ".sofa-lobby": {
-    width: "min(100%, 145vh)",
+    width: "min(100%, 150vh)",
     display: "grid",
-    gridTemplateColumns: "1fr 44%",
-    gap: "5%",
+    gridTemplateColumns: "minmax(0, 1fr) 42%",
+    gap: "6%",
     alignItems: "center"
   },
-  ".sofa-lobby .owl": {
-    width: "min(12em, 32vh)"
+  ".sofa-lobby .owl": { width: "min(8em, 31vh)" },
+  ".sofa-party": { minWidth: "0" },
+  ".sofa-roster": { padding: ".48em .8em .75em", gap: ".5em" },
+  ".sofa-roster > p": {
+    display: "flex",
+    gap: ".3em",
+    alignItems: "center",
+    font: "800 1.15em/1.12 var(--display)",
+    letterSpacing: "-.03em"
   },
-  ".sofa-party": {
-    minWidth: "0"
-  },
-  ".sofa-party > p": {
-    fontSize: "1.25em",
-    fontWeight: "700"
+  ".sofa-roster img": {
+    width: "2.15em",
+    height: "1.8em",
+    objectFit: "contain"
   },
   ".sofa-invite": {
-    background: "var(--colors-cream)",
-    color: "var(--colors-plum)",
-    padding: "1.35em 1em",
-    borderRadius: "1.5em",
-    gap: ".6em",
-    boxShadow: "0 .32em #331f79"
+    padding: ".94em .85em",
+    gap: ".45em",
+    background: "linear-gradient(165deg, #8659fc, #5635d5 70%, #4e32c2)",
+    color: "#fff",
+    border: ".13em solid white",
+    boxShadow: "inset 0 .1em #b794ff, 0 .22em #a690df, 0 .64em 1.3em #54329f52"
   },
   ".sofa-invite h2": {
-    fontSize: "1.4em"
+    fontSize: "1.23em",
+    maxWidth: "16ch",
+    textShadow: "0 .07em #3d259d"
   },
   ".sofa-invite a": {
     display: "block",
-    width: "min(100%, 42vh)"
+    width: "min(100%, 42vh, 10.6em)",
+    borderRadius: ".65em",
+    boxShadow: "0 .14em #351b99, 0 .26em .4em #1c12542b"
   },
   ".sofa-invite img": {
     display: "block",
     width: "100%",
-    borderRadius: ".5em",
+    borderRadius: ".65em",
     imageRendering: "pixelated"
   },
-  ".sofa-invite p": {
-    maxWidth: "100%",
-    fontSize: ".85em",
-    overflowWrap: "anywhere"
-  },
-  ".sofa-invite p b": {
-    display: "block",
-    letterSpacing: "-.02em"
-  },
+  ".sofa-invite p": { maxWidth: "100%", fontSize: ".83em", overflowWrap: "anywhere" },
+  ".sofa-invite p b": { display: "block", letterSpacing: "-.02em", lineHeight: "1.25" },
   ".sofa-invite strong": {
-    fontSize: "1.65em",
-    color: "#5a32db",
-    letterSpacing: ".16em"
+    fontSize: "1.6em",
+    color: "#ffe375",
+    textShadow: "0 .075em #381888",
+    letterSpacing: ".15em",
+    paddingLeft: ".15em"
   },
-  ".sofa-stage": {
-    width: "min(100%, 150vh)",
-    minWidth: "0",
-    gap: "1em"
-  },
+
+  // Keep the text on opaque surfaces so the scenery can change without altering contrast.
+  ".sofa-stage": { width: "min(100%, 150vh)", gap: "1em" },
   ".sofa-stage header": {
     display: "grid",
     gridTemplateColumns: "minmax(max-content, 1fr) auto minmax(max-content, 1fr)",
     width: "100%",
     alignItems: "center",
-    gap: ".58em"
+    gap: ".65em"
   },
-  ".sofa-stage .sofa-tag": {
-    justifySelf: "start",
-    color: "var(--colors-cream)",
-    background: "#2a126aab"
-  },
+  ".sofa-stage .sofa-tag": { justifySelf: "start" },
+  ".sofa-stage header .wordmark": { width: "6em", justifySelf: "end" },
   ".sofa-stage .sofa-seconds": {
-    justifySelf: "end"
+    ...tile,
+    justifySelf: "end",
+    color: "#5429bd",
+    fontVariantNumeric: "tabular-nums",
+    minWidth: "4em",
+    fontSize: "1em",
+    padding: ".35em .72em"
   },
-  ".sofa-seconds.urgent": {
-    background: "#ff998d",
-    color: "var(--colors-plum)"
-  },
-  ".sofa-seconds.urgent + .sofa-track i": {
-    background: "var(--colors-coral)"
-  },
-  ".sofa-poll .subject-icon, .sofa-tag .subject-icon": {
-    margin: "-.17em .3em .07em 0"
-  },
+  ".sofa-stage .sofa-seconds.urgent": { color: "#8d1d23", background: "#ffd1c2" },
+  ".sofa-seconds.urgent + .sofa-track i": { background: "linear-gradient(#ff9756,#ff5c5a)" },
+  ".sofa-poll .subject-icon": { margin: "-.17em .3em .07em 0" },
   ".sofa-category": {
+    ...golden,
     gridColumn: "2",
     justifySelf: "center",
     display: "flex",
     alignItems: "center",
     gap: ".35em",
-    padding: ".25em .68em",
-    borderRadius: ".65em",
-    background: "var(--colors-gold)",
-    color: "var(--colors-plum)",
-    fontSize: "1.2em",
+    padding: ".3em .85em",
+    borderRadius: "2em",
+    fontSize: "1.1em",
     letterSpacing: "-.025em",
     textWrap: "balance",
     overflowWrap: "anywhere"
   },
   ".sofa-track": {
     gridColumn: "1 / -1",
-    height: ".4em",
+    height: ".48em",
     width: "100%",
-    background: "#26146488",
+    background: "#ebebff",
+    boxShadow: "0 0 0 .11em #fff, inset 0 .09em #5e30ad30",
     borderRadius: ".4em",
     overflow: "hidden"
   },
   ".sofa-track i": {
     display: "block",
-    background: "var(--colors-mint)",
+    background: "linear-gradient(#9773ff, #6841df)",
     height: "100%",
     transformOrigin: "left",
+    borderRadius: "inherit",
     transition: "transform .12s linear"
   },
   ".sofa-stage h1": {
+    width: "100%",
+    color: "var(--sofa-ink)",
+    background: "linear-gradient(170deg, #fff, #f8f6fffa)",
+    borderRadius: ".85em",
+    border: ".06em solid #ffffff",
+    padding: ".5em .7em",
+    boxShadow: "0 .13em #c4b8ee, 0 .25em .6em #45329122",
     fontSize: "clamp(1.35em, 5.4vmin, 2em)",
-    maxWidth: "38ch",
-    margin: ".2em 0 .4em"
+    lineHeight: "1.09"
   },
   ".sofa-options": {
     display: "grid",
@@ -386,111 +409,136 @@ export const sofa = defineGlobalStyles({
     gridTemplateColumns: "repeat(2, minmax(0, 1fr))"
   },
   ".sofa .sofa-option": {
-    background: "var(--colors-cream)",
-    color: "var(--colors-plum)",
-    borderRadius: ".8em",
+    ...tile,
+    "--choice": "#ffcf4a",
+    "--edge": "#dc8b22",
+    borderRadius: ".94em",
     display: "flex",
     alignItems: "center",
-    padding: ".65em .8em",
-    gap: ".75em",
+    padding: ".56em .7em",
+    gap: ".7em",
     minHeight: "3.5em",
-    boxShadow: "0 .22em #2b126a",
     font: "800 1.15em/1.12 var(--display)",
     textAlign: "left",
     overflowWrap: "anywhere"
   },
+  ".sofa .sofa-option:nth-child(2)": { "--choice": "#56e7bc", "--edge": "#28b997" },
+  ".sofa .sofa-option:nth-child(3)": { "--choice": "#ff9783", "--edge": "#dc6151" },
+  ".sofa .sofa-option:nth-child(4)": { "--choice": "#c3a2ff", "--edge": "#9267e7" },
   ".sofa-option b": {
-    background: "var(--colors-gold)",
-    borderRadius: ".5em",
-    width: "1.9em",
-    height: "1.9em",
+    background: "linear-gradient(#ffffff54, transparent 70%), var(--choice)",
+    boxShadow: "inset 0 .09em #ffffff69, 0 .115em var(--edge), 0 .16em .18em #44257221",
+    borderRadius: "50%",
+    width: "1.92em",
+    height: "1.92em",
     display: "grid",
     placeItems: "center",
     flex: "none"
   },
-  ".sofa-option:nth-child(2) b": {
-    background: "var(--colors-mint)"
-  },
-  ".sofa-option:nth-child(3) b": {
-    background: "var(--colors-coral)"
-  },
-  ".sofa-option:nth-child(4) b": {
-    background: "#b6a2ff"
-  },
-  ".sofa-option:disabled": {
-    cursor: "default"
-  },
-  ".sofa .sofa-option:is(.pending, .chosen)": {
-    background: "var(--colors-gold)"
-  },
+  ".sofa-option:disabled": { cursor: "default", opacity: "1" },
+  ".sofa .sofa-option:is(.pending, .chosen)": { ...golden },
   ".sofa .sofa-option.right": {
-    background: "var(--colors-mint)"
+    background: "linear-gradient(#93f6cd, #56e7bc)",
+    boxShadow: "0 .18em #29b296, 0 .36em .74em #23726429"
   },
   ".sofa .sofa-option.wrong": {
-    background: "var(--colors-coral)"
+    background: "linear-gradient(#ffc4ad, #ff9783)",
+    boxShadow: "0 .18em #df625b, 0 .36em .74em #be403129"
   },
   ".sofa-option:is(.right, .chosen, .wrong) b": {
-    background: "var(--colors-plum)",
-    color: "var(--colors-cream)"
+    background: "var(--sofa-ink)",
+    color: "white",
+    boxShadow: "0 .1em #ffffff55"
   },
   ".sofa-status": {
+    display: "flex",
+    alignItems: "center",
+    justifyContent: "center",
+    gap: ".65em",
+    borderRadius: "2em",
+    padding: ".32em .86em",
+    background: "#ffffffeb",
     fontWeight: "700",
-    color: "var(--colors-cream)",
-    marginTop: ".25em"
+    marginTop: ".12em"
   },
+  ".sofa-lamps": { display: "flex", gap: ".23em" },
+  ".sofa-lamps i": {
+    width: ".45em",
+    height: ".45em",
+    borderRadius: "50%",
+    background: "#d7cbfc",
+    boxShadow: "inset 0 .06em #35167230",
+    transition: "background-color .2s, transform .2s var(--spring)"
+  },
+  ".sofa-lamps i[data-lit=true]": { background: "var(--sofa-accent)", transform: "scale(1.14)" },
   ".sofa-board": {
-    width: "min(100%, 24em)"
+    ...tile,
+    width: "min(100%, 24em)",
+    padding: "1em",
+    borderRadius: "1.4em",
+    marginTop: "1em"
   },
-  ".sofa-board h1": {
-    fontSize: "2.45em"
+  ".sofa-finale": {
+    marginTop: "-2.4em",
+    flexDirection: "column",
+    fontSize: ".8em",
+    fontFamily: "var(--display)"
   },
+  ".sofa-finale img": {
+    height: "4.6em",
+    width: "4.6em",
+    objectFit: "contain",
+    filter: "drop-shadow(0 .15em .24em #aa6d382b)"
+  },
+  ".sofa-board h1": { fontSize: "2.1em" },
   ".sofa-board ol": {
     width: "100%",
     margin: "0",
     padding: "0",
     display: "grid",
-    gap: ".48em"
+    gap: ".55em"
   },
   ".sofa-board li": {
     listStyle: "none",
     display: "flex",
     alignItems: "center",
-    gap: "1em",
-    background: "var(--colors-cream)",
-    color: "var(--colors-plum)",
-    padding: ".56em 1em",
-    borderRadius: ".8em",
-    fontWeight: "700"
+    gap: ".65em",
+    background: "#ede7ff",
+    padding: ".43em .8em",
+    borderRadius: ".85em",
+    fontWeight: "700",
+    boxShadow: "0 .12em #d9cdfa"
   },
-  ".sofa-board li span": {
-    flex: "1",
-    textAlign: "left",
-    overflowWrap: "anywhere"
+  ".sofa-board li b": {
+    width: "1.45em",
+    height: "1.45em",
+    display: "grid",
+    placeItems: "center",
+    borderRadius: "50%",
+    color: "white",
+    background: "var(--sofa-accent)"
   },
-  ".sofa-board li:first-child": {
-    background: "var(--colors-gold)"
-  },
-  ".sofa-board li.mine": {
-    outline: ".18em solid var(--colors-mint)"
-  },
+  ".sofa-board li span": { flex: "1", textAlign: "left", overflowWrap: "anywhere" },
+  ".sofa-board li[data-winner=true]": { ...golden },
+  ".sofa-board li.mine": { outline: ".15em solid #6949ec" },
   ".sofa-poll, .sofa-fact": {
     display: "grid",
-    gap: ".35em",
-    background: "#25115e99",
-    color: "var(--colors-cream)",
-    borderRadius: "1em",
-    padding: ".8em 1.1em",
+    gap: ".25em",
+    color: "var(--sofa-ink)",
+    background: "#ece7ff",
+    width: "100%",
+    borderRadius: ".85em",
+    padding: ".5em .8em",
     fontSize: ".94em",
     overflowWrap: "anywhere"
   },
   ".sofa-voted": {
     display: "grid",
     gap: ".7em",
-    width: "min(100%, 18em)",
-    padding: ".95em .85em",
+    width: "100%",
+    padding: ".87em .5em",
     borderRadius: "1.1em",
-    background: "#2b126a99",
-    border: "1px solid #ffffff22"
+    background: "#ddfaed"
   },
   ".sofa-voted div": {
     display: "flex",
@@ -506,28 +554,21 @@ export const sofa = defineGlobalStyles({
     borderRadius: ".8em",
     fontWeight: "700",
     fontSize: ".86em",
-    background: "#ede7ff22"
+    background: "#ffffffd9"
   },
-  ".sofa-voted .subject-icon": {
-    color: "var(--colors-gold)"
-  },
-  ".sofa-poll strong, .sofa-voted strong": {
-    color: "var(--colors-mint)"
-  },
-  ".sofa-poll > span": {
-    fontSize: ".9em"
-  },
-  ".sofa-poll strong": {
-    lineHeight: "1.28"
-  },
+  ".sofa-voted strong": { color: "#136952" },
+  ".sofa-poll strong, .sofa-voted .subject-icon": { color: "#5730cc" },
+  ".sofa-poll > span": { fontSize: ".91em", fontWeight: "600" },
+  ".sofa-poll strong": { lineHeight: "1.24" },
   ".sofa-fact": {
-    width: "100%",
-    textAlign: "left"
+    textAlign: "left",
+    padding: ".74em .95em",
+    background: "#fffaec",
+    boxShadow: "0 .15em #ecd7ad, 0 .34em .5em #8459b31a",
+    gap: ".5em",
+    fontWeight: "550"
   },
-  ".sofa .sofa-fact p": {
-    maxWidth: "none",
-    textWrap: "pretty"
-  },
+  ".sofa .sofa-fact p": { maxWidth: "none", textWrap: "pretty" },
   ".sofa-fact div": {
     display: "flex",
     flexWrap: "wrap",
@@ -535,34 +576,36 @@ export const sofa = defineGlobalStyles({
     gap: ".5em 1em",
     fontSize: ".9em"
   },
-  ".sofa-fact strong": {
-    color: "var(--colors-mint)"
-  },
+  ".sofa-fact strong": { color: "#5730cb" },
   ".sofa-fact a": {
-    color: "var(--colors-gold)",
+    color: "#4b27bc",
     textDecoration: "underline",
     textUnderlineOffset: ".15em"
   },
   ".sofa-picks": {
     font: "650 .82em/1.2 var(--body)",
     display: "block",
-    marginTop: ".25em",
+    marginTop: ".24em",
     overflowWrap: "anywhere"
   },
-  ".sofa-option > span": {
-    minWidth: "0"
+  ".sofa-stage > .sofa-picks": {
+    background: "#ffffffeb",
+    borderRadius: "1em",
+    padding: ".32em .7em",
+    maxWidth: "100%"
   },
+  ".sofa-option > span": { minWidth: "0" },
   ".sofa dialog": {
-    color: "var(--colors-plum)",
-    background: "var(--colors-cream)",
+    color: "var(--sofa-ink)",
+    background: "#f5f2ff",
     border: "none",
     padding: "0",
     borderRadius: "1.55em",
     fontSize: "clamp(16px, 4vw, 19px)",
-    boxShadow: "0 .35em 0 #d9c9b8, 0 1.2em 3em #10072966"
+    boxShadow: "0 .35em 0 #c5b7f4, 0 1.2em 3em #2f196155"
   },
   ".sofa dialog::backdrop": {
-    background: "#160940bf"
+    background: "#28105d75"
   },
   ".sofa dialog :focus-visible": {
     outlineColor: "#6139ed"
@@ -611,7 +654,8 @@ export const sofa = defineGlobalStyles({
     justifyContent: "space-between"
   },
   ".sofa-ballot header": {
-    borderBottom: "1px solid #e8dfd8"
+    background: "linear-gradient(130deg, #7757f1, #5d34cd)",
+    color: "#fff"
   },
   ".sofa-ballot header button": {
     fontSize: "1.6em",
@@ -647,13 +691,13 @@ export const sofa = defineGlobalStyles({
   ".sofa-vote-body :is(button,input)": {
     borderRadius: ".86em",
     padding: ".56em .7em",
-    color: "var(--colors-plum)",
+    color: "var(--sofa-ink)",
     background: "#fff",
-    boxShadow: "0 .14em #e8ded6",
+    boxShadow: "0 .14em #d9cff4",
     minHeight: "46px",
     fontSize: ".96em",
     flex: "auto",
-    border: "1px solid #e8ded6"
+    border: "1px solid #d9cff4"
   },
   ".sofa-vote-body input": {
     minWidth: "0",
@@ -662,11 +706,11 @@ export const sofa = defineGlobalStyles({
     fontWeight: "700"
   },
   ".sofa-vote-body input::placeholder": {
-    color: "#75698e"
+    color: "#695882"
   },
   ".sofa-vote-body button[aria-pressed=true], .sofa-counts input:not(:placeholder-shown)": {
     borderColor: "#2ab191",
-    background: "var(--colors-mint)",
+    background: "linear-gradient(#97f8d7, #5ee8c1)",
     boxShadow: "0 .14em #2ab191"
   },
   ".sofa-vote-body .sofa-counts button": {
@@ -680,13 +724,15 @@ export const sofa = defineGlobalStyles({
     gap: ".5em"
   },
   ".sofa-categories .subject-icon": {
-    color: "#653be0"
+    color: "#653be0",
+    fontSize: "1.14em"
   },
   ".sofa-categories [aria-pressed=true] .subject-icon": {
-    color: "var(--colors-plum)"
+    color: "var(--sofa-ink)"
   },
   ".sofa-vote-body button:disabled": {
-    opacity: ".55"
+    opacity: ".55",
+    boxShadow: "none"
   },
   ".sofa :is(.sofa-cta, .sofa-option, .sofa-categories button)": {
     transition: "transform .18s var(--spring), box-shadow .18s, background-color .18s"
@@ -695,26 +741,45 @@ export const sofa = defineGlobalStyles({
     transform: "scale(.96)"
   },
   ".sofa-save": {
-    borderTop: "1px solid #e8dfd8"
+    borderTop: "1px solid #dfd4ff",
+    gap: "1em",
+    background: "white"
   },
   ".sofa-save .sofa-link": {
     textDecoration: "underline",
     minHeight: "44px"
   },
-  ".sofa-save .sofa-cta": {
-    paddingInline: "1em",
+  ".sofa-save .sofa-cta": { paddingInline: "1em", flex: "1" },
+  ".sofa-categories [aria-pressed=true]::after": {
+    content: '"✓"',
+    fontSize: ".8em",
+    position: "absolute",
+    top: "-.42em",
+    right: "-.32em",
+    background: "#0c684e",
     color: "white",
-    background: "#6239ed",
-    boxShadow: "0 .22em #43229e"
+    borderRadius: "50%",
+    width: "1.34em",
+    height: "1.34em",
+    display: "grid",
+    placeItems: "center",
+    boxShadow: "0 0 0 2px #f5f2ff"
   },
-  ".sofa.tv .sofa-lobby .owl": {
-    width: "min(8em, 21vh)"
+  ".sofa-categories [aria-pressed=true]": { position: "relative" },
+  "@media (hover: hover) and (pointer: fine)": {
+    ".sofa :is(.sofa-cta, .sofa-option, .sofa-categories button):enabled:hover:not(:active)": {
+      transform: "translateY(-.1em)",
+      filter: "brightness(1.02)"
+    }
   },
+
+  // TV sizes are em-based so fitTV can scale unusually long question and answer sets together.
   ".sofa.tv .sofa-stage[data-phase=\"reveal\"]": {
     gap: ".58em"
   },
   ".sofa.tv .sofa-stage[data-phase=\"reveal\"] h1": {
     fontSize: "1.5em",
+    padding: ".35em .6em",
     margin: "0"
   },
   ".sofa.tv .sofa-fact": {
@@ -741,7 +806,6 @@ export const sofa = defineGlobalStyles({
       fontSize: "4.12vmin"
     },
     ".sofa.tv main": {
-      gridTemplateColumns: "minmax(0, 1fr)",
       padding: "4vh 5vw"
     },
     ".sofa.tv .sofa-stage": {
@@ -750,7 +814,7 @@ export const sofa = defineGlobalStyles({
     },
     ".sofa.tv .sofa-stage[data-phase=\"question\"] h1": {
       fontSize: "1.78em",
-      maxWidth: "100%",
+      padding: ".44em .55em",
       margin: ".08em 0"
     },
     ".sofa.tv .sofa-stage[data-phase=\"reveal\"]": {
@@ -772,12 +836,9 @@ export const sofa = defineGlobalStyles({
     ".sofa.tv .sofa-lobby": {
       width: "100%"
     },
+    ".sofa.tv .sofa-lobby .owl": { width: "6em" },
     ".sofa.tv .sofa-party": {
       gap: ".5em"
-    },
-    ".sofa.tv .sofa-invite": {
-      padding: ".9em",
-      gap: ".45em"
     },
     ".sofa.tv .sofa-invite p b": {
       fontSize: "min(1em, 1.72vw)"
@@ -810,7 +871,7 @@ export const sofa = defineGlobalStyles({
       width: "min(100%, 20em)"
     },
     ".sofa-invite a": {
-      width: "min(100%, 30vh)"
+      width: "min(100%, 30vh, 12em)"
     },
     ".sofa-stage": {
       gap: ".8em"
@@ -823,16 +884,14 @@ export const sofa = defineGlobalStyles({
     ".sofa-stage .sofa-seconds": {
       gridArea: "1 / 2"
     },
-    ".sofa-stage[data-phase=\"reveal\"] .sofa-tag": {
-      gridColumn: "1 / -1",
-      justifySelf: "center"
-    },
+    ".sofa-stage header .wordmark": { gridArea: "1 / 2", width: "7em" },
     ".sofa-category": {
       gridColumn: "1 / -1",
       order: "1"
     },
     ".sofa-stage h1": {
-      fontSize: "1.45em"
+      fontSize: "1.38em",
+      padding: ".61em .54em"
     },
     ".sofa-options": {
       gridTemplateColumns: "minmax(0, 1fr)",
@@ -841,11 +900,12 @@ export const sofa = defineGlobalStyles({
     ".sofa .sofa-option": {
       minHeight: "3.2em",
       fontSize: "1em",
-      padding: ".63em"
+      padding: ".52em .62em"
     },
     ".sofa.phone .sofa-intro:has(.sofa-cta) .owl": {
-      width: "min(8em, 18vh)"
+      width: "min(9.5em, 23vh)"
     },
+    ".sofa-card": { padding: "1.12em .96em" },
     ".sofa .sofa-title": {
       fontSize: "min(2.92em, 13.2vw)"
     }

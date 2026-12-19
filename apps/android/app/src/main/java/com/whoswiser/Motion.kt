@@ -3,6 +3,11 @@ package com.whoswiser
 import android.animation.ValueAnimator
 import androidx.compose.animation.core.*
 import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.unit.Dp
 import androidx.compose.foundation.layout.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -30,6 +35,7 @@ internal fun Modifier.arrive(stagger: Int = 0): Modifier {
         }
     }
     return graphicsLayer {
+        compositingStrategy = CompositingStrategy.ModulateAlpha
         translationY = 13.dp.toPx() * (1f - entrance.value)
         alpha = .6f + .4f * entrance.value
     }
@@ -92,16 +98,58 @@ internal fun Celebration(modifier: Modifier = Modifier, content: @Composable () 
 }
 
 @Composable
-internal fun Prize(size: Int, color: Color, modifier: Modifier = Modifier) {
-    Celebration(modifier) { Symbol(Emblem.Crown, size, color) }
+internal fun Prize(size: Int, modifier: Modifier = Modifier) {
+    Celebration(modifier) { GameArt(R.drawable.trophy, size) }
 }
 
-/** Concentric arcs behind the owl leave the text and action area high-contrast. */
-internal fun Modifier.violetStage() = drawWithCache {
-    val wash = Brush.linearGradient(listOf(Color(0xFF5124CB), Grape, Color(0xFF925CFE)))
-    val halo = Offset(size.width * .87f, size.height * .18f)
-    onDrawBehind {
-        drawRect(wash)
-        repeat(3) { drawCircle(Color.White.copy(alpha = .065f), (65 + 25 * it).dp.toPx(), halo) }
+/** Keep the horizon behind the mascot and let the sky soften into the reading surface. */
+@Composable
+internal fun Sky(height: Dp?, modifier: Modifier = Modifier) {
+    BoxWithConstraints(modifier.fillMaxWidth()) {
+        val fullBleed = height == null && maxWidth > maxHeight
+        val scene = painterResource(R.drawable.sky)
+        val skyHeight = height ?: minOf(maxHeight, maxWidth * 1.16f)
+        val portrait = maxWidth < skyHeight * 1.45f
+        Box(Modifier.fillMaxWidth().height(skyHeight)) {
+            // Compress the empty middle on phones. Both floating islands retain their proportions.
+            Image(scene, null, Modifier.matchParentSize(), contentScale = ContentScale.Crop,
+                alignment = if (portrait) Alignment.CenterStart else Alignment.Center)
+            if (portrait) {
+                Image(scene, null, Modifier.matchParentSize()
+                    .graphicsLayer { compositingStrategy = CompositingStrategy.Offscreen }
+                    .drawWithCache {
+                        val mask = Brush.horizontalGradient(listOf(Color.Transparent, Color.Black),
+                            startX = size.width * .42f, endX = size.width * .58f)
+                        onDrawWithContent {
+                            drawContent()
+                            drawRect(mask, blendMode = BlendMode.DstIn)
+                        }
+                    }, contentScale = ContentScale.Crop, alignment = Alignment.CenterEnd)
+            }
+            val wash = if (height != null && height <= 280.dp) Brush.verticalGradient(
+                0f to Color.White.copy(alpha = .33f),
+                .62f to SkyFloor.copy(alpha = .58f), 1f to SkyFloor
+            ) else if (fullBleed) Brush.verticalGradient(
+                listOf(Color.White.copy(alpha = .23f), SkyFloor.copy(alpha = .52f))
+            ) else Brush.verticalGradient(
+                0f to Color.White.copy(alpha = .20f),
+                .62f to Color.White.copy(alpha = .08f), .76f to SkyFloor.copy(alpha = .12f), 1f to SkyFloor
+            )
+            Spacer(Modifier.matchParentSize().background(wash))
+        }
+    }
+}
+
+/** A soft ground shadow stays in place while the owl bobs above it. */
+@Composable
+internal fun SkyOwl(side: Dp, modifier: Modifier = Modifier) {
+    Box(modifier.size(side), contentAlignment = Alignment.Center) {
+        Spacer(Modifier.align(Alignment.BottomCenter).fillMaxWidth(.65f).height(side * .07f)
+            .graphicsLayer { scaleY = .6f }
+            .background(Ink.copy(alpha = .09f), androidx.compose.foundation.shape.CircleShape))
+        Owl((side * .93f).value.toInt())
+        Twinkle(26, Color(0xFFFFB715), Modifier.align(Alignment.TopStart).offset(side * .04f, side * .14f))
+        Twinkle(14, Color.White, Modifier.align(Alignment.TopStart).offset(side * .02f, side * .31f))
+        Twinkle(20, Sun, Modifier.align(Alignment.BottomEnd).offset(y = -(side * .21f)))
     }
 }

@@ -4,14 +4,28 @@ extension Color {
     init(rgb: Int) {
         self.init(red: Double(rgb >> 16) / 255, green: Double((rgb >> 8) & 255) / 255, blue: Double(rgb & 255) / 255)
     }
-    static let ink = Color(rgb: 0x211941)
-    static let paper = Color(rgb: 0xFFF9EF)
-    static let violet = Color(rgb: 0x6842ED)
+    static let ink = Color(rgb: 0x251948)
+    static let paper = Color(rgb: 0xF3EFFF)
+    static let violet = Color(rgb: 0x6340DF)
     static let sun = Color(rgb: 0xFFCF4A)
-    static let sea = Color(rgb: 0x52E2B4)
-    static let coral = Color(rgb: 0xFF756B)
-    static let mist = Color(rgb: 0xEEE8FF)
-    static let muted = Color(rgb: 0x67617B)
+    static let sea = Color(rgb: 0x56E7BC)
+    static let coral = Color(rgb: 0xFF9783)
+    static let mist = Color(rgb: 0xE9E0FF)
+    static let muted = Color(rgb: 0x625980)
+    static let lagoon = Color(rgb: 0x89F2E0)
+    static let butter = Color(rgb: 0xFFE599)
+
+    var edgeColor: Color {
+        switch self {
+        case .white: Color(rgb: 0xDAD3F1)
+        case .violet: Color(rgb: 0x4124A2)
+        case .sun: Color(rgb: 0xE58A10)
+        case .butter: Color(rgb: 0xEBB345)
+        case .lagoon, .sea: Color(rgb: 0x30BAAB)
+        case .coral: Color(rgb: 0xED575C)
+        default: Color(rgb: 0xBCAFEE)
+        }
+    }
 }
 
 extension Font {
@@ -23,16 +37,126 @@ extension Font {
 extension View {
     func panel(_ color: Color = .white, radius: CGFloat = 23, edge: CGFloat = 4) -> some View {
         let shape = RoundedRectangle(cornerRadius: radius, style: .continuous)
+        let fill = LinearGradient(
+            colors: [.white.opacity(color == .violet ? 0.18 : 0.38), .clear],
+            startPoint: .top, endPoint: .bottom)
         return background {
-            shape.fill(color).overlay(shape.fill(Color.ink.opacity(color == .white ? 0.1 : 0.24))).offset(y: edge)
-                .overlay(shape.fill(color))
-                .overlay(shape.strokeBorder(Color.ink.opacity(0.08), lineWidth: 1.3))
+            shape.fill(color.edgeColor).offset(y: edge)
+                .shadow(color: Color.ink.opacity(0.10), radius: 7, y: 4)
+            shape.fill(color).overlay(shape.fill(fill))
+                .overlay(shape.strokeBorder(.white.opacity(0.6), lineWidth: 3))
+                .overlay(shape.strokeBorder(color.edgeColor.opacity(0.68), lineWidth: 1.15))
         }
     }
 
     func field() -> some View {
-        font(.rounded(22, .bold)).padding(18).panel(.white, radius: 20)
-            .overlay(RoundedRectangle(cornerRadius: 20).strokeBorder(Color.ink.opacity(0.16), lineWidth: 2))
+        font(.rounded(22, .bold)).padding(18)
+            .background(Color.paper, in: RoundedRectangle(cornerRadius: 18))
+            .overlay(RoundedRectangle(cornerRadius: 18).strokeBorder(Color.violet.opacity(0.24), lineWidth: 1.5))
+    }
+}
+
+// These files are shared with the Android and web clients, outside the asset catalog.
+private enum Artwork {
+    static func image(_ name: String, ext: String = "png") -> UIImage? {
+        Bundle.main.url(forResource: name, withExtension: ext).flatMap { UIImage(contentsOfFile: $0.path) }
+    }
+    static let sky = image("sky", ext: "jpg")
+    static let owl = image("owl")
+    static let logo = image("wordmark")
+    static let duel = image("duel")
+    static let sofa = image("sofa")
+    static let trophy = image("trophy")
+}
+
+struct Sky: View {
+    /// Omit the height for an edge-to-edge sky on the shared display.
+    var height: CGFloat? = nil
+    var veil: Double = 0
+
+    var body: some View {
+        Color.paper.overlay(alignment: .top) {
+            GeometryReader { geo in
+                let h = height ?? geo.size.height
+                ZStack {
+                    if let image = Artwork.sky {
+                        landscape(image, width: geo.size.width, height: h)
+                    }
+                    Color.paper.opacity(veil)
+                    if height != nil {
+                        LinearGradient(stops: [
+                            .init(color: .clear, location: 0.75),
+                            .init(color: Color.paper, location: 1)
+                        ], startPoint: .top, endPoint: .bottom)
+                    }
+                }
+                .frame(width: geo.size.width, height: h)
+            }.clipped()
+        }
+        .allowsHitTesting(false).accessibilityHidden(true)
+    }
+
+    /// Keep both islands visible in portrait by blending the empty center of the sky.
+    @ViewBuilder private func landscape(_ image: UIImage, width: CGFloat, height: CGFloat) -> some View {
+        let sky = Image(uiImage: image).resizable().scaledToFill()
+        if width < height * 1.45 {
+            sky.frame(width: width, height: height, alignment: .leading).clipped()
+                .overlay {
+                    sky.frame(width: width, height: height, alignment: .trailing).clipped()
+                        .mask {
+                            LinearGradient(colors: [.clear, .white],
+                                           startPoint: UnitPoint(x: 0.43, y: 0.5),
+                                           endPoint: UnitPoint(x: 0.57, y: 0.5))
+                        }
+                }
+        } else {
+            sky.frame(width: width, height: height).clipped()
+        }
+    }
+}
+
+enum GameIcon {
+    case duel, sofa, trophy
+
+    private var image: UIImage? {
+        switch self {
+        case .duel: Artwork.duel
+        case .sofa: Artwork.sofa
+        case .trophy: Artwork.trophy
+        }
+    }
+
+    @ViewBuilder func art(_ size: CGFloat) -> some View {
+        if let image {
+            Image(uiImage: image).resizable().scaledToFit()
+                .frame(width: size, height: size)
+                .shadow(color: Color.ink.opacity(0.14), radius: size / 17, y: size / 16)
+                .accessibilityHidden(true)
+        }
+    }
+}
+
+/// The order of the four colors matches the guests' phones and the TV.
+struct AnswerKey: View {
+    let index: Int
+    var mark: String? = nil
+    var size: CGFloat = 34
+
+    var body: some View {
+        let color = Color.option(index)
+        ZStack {
+            if let mark {
+                Circle().fill(Color.ink)
+                Image(systemName: mark).foregroundStyle(.white)
+            } else {
+                Circle().fill(color.edgeColor).offset(y: 2)
+                Circle().fill(color.gradient)
+                Text(["A", "B", "C", "D"][index]).foregroundStyle(Color.ink)
+            }
+        }
+        .font(.rounded(size * 0.5, .black)).frame(width: size, height: size)
+        .overlay(Circle().strokeBorder(.white.opacity(0.58), lineWidth: 1.5))
+        .pop(on: mark)
     }
 }
 
@@ -72,7 +196,7 @@ struct ActionLabel: View {
 struct Page<Content: View>: View {
     let title: String
     var category: String? = nil
-    var background: Color = .paper
+    var icon: GameIcon? = nil
     @ViewBuilder var content: () -> Content
     @Environment(\.dismiss) private var dismiss
 
@@ -81,13 +205,16 @@ struct Page<Content: View>: View {
             HStack {
                 Button { dismiss() } label: {
                     Image(systemName: "chevron.left").font(.rounded(18))
-                        .frame(width: 44, height: 44).panel(.white, radius: 16, edge: 3)
+                        .frame(width: 44, height: 44).panel(.white, radius: 22, edge: 3)
                 }.accessibilityLabel("Tillbaka")
                 Spacer()
                 if let category {
                     QuestionCategory(category: category)
                 } else {
-                    Text(title).font(.rounded(20))
+                    HStack(spacing: 7) {
+                        icon?.art(36)
+                        Text(title).font(.rounded(21, .black))
+                    }
                 }
                 Spacer()
                 Color.clear.frame(width: 44, height: 44)
@@ -101,7 +228,7 @@ struct Page<Content: View>: View {
         }
         .foregroundStyle(Color.ink)
         .buttonStyle(Press())
-        .background(background.ignoresSafeArea())
+        .background { Sky(height: 425, veil: 0.48).ignoresSafeArea() }
         .toolbar(.hidden, for: .navigationBar)
     }
 }
@@ -118,7 +245,7 @@ struct QuestionCategory: View {
         }
         .font(.rounded(18 * scale)).foregroundStyle(Color.ink)
         .padding(.horizontal, 12 * scale).padding(.vertical, 6 * scale)
-        .background(CategoryTheme(category).color, in: Capsule())
+        .panel(CategoryTheme(category).color, radius: 38, edge: 2)
         .pop(on: category)
     }
 }
@@ -134,13 +261,12 @@ struct RetryView: View {
 }
 
 struct Owl: View {
-    // The shared brand image is a standalone resource outside the asset catalog.
-    private static let artwork = Bundle.main.url(forResource: "owl", withExtension: "png")
-        .flatMap { UIImage(contentsOfFile: $0.path) } ?? UIImage(systemName: "bird.fill")!
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var floating = false
     var body: some View {
-        Image(uiImage: Self.artwork).resizable().scaledToFit().accessibilityHidden(true)
+        Image(uiImage: Artwork.owl ?? UIImage(systemName: "bird.fill")!)
+            .resizable().scaledToFit().accessibilityHidden(true)
+            .shadow(color: Color.violet.opacity(0.22), radius: 7, y: 8)
             .rotationEffect(.degrees(reduceMotion ? 0 : floating ? 3 : -3))
             .offset(y: reduceMotion ? 0 : floating ? -4 : 2)
             .onChange(of: reduceMotion, initial: true) {
@@ -172,8 +298,9 @@ struct Avatar: View {
         Text(name.map { String($0.prefix(1)).uppercased() } ?? "?")
             .font(.rounded(size * 0.53, .black)).foregroundStyle(Color.ink)
             .frame(width: size, height: size)
-            .background(color, in: Circle())
-            .overlay(Circle().strokeBorder(Color.ink.opacity(0.1), lineWidth: 2))
+            .background(color.gradient, in: Circle())
+            .overlay(Circle().strokeBorder(.white.opacity(0.64), lineWidth: 1.5))
+            .shadow(color: Color.ink.opacity(0.12), radius: 3, y: 2)
             .accessibilityHidden(true)
     }
 }
@@ -255,35 +382,18 @@ struct CategoryBadge: View {
 
 struct BrandTitle: View {
     let size: CGFloat
-    private static let artwork = Bundle.main.url(forResource: "wordmark", withExtension: "png")
-        .flatMap { UIImage(contentsOfFile: $0.path) }
 
     var body: some View {
-        if let artwork = Self.artwork {
+        if let artwork = Artwork.logo {
             Image(uiImage: artwork)
                 .resizable().scaledToFit()
                 .frame(maxWidth: size * 6.7, maxHeight: size * 1.21)
+                .shadow(color: Color.violet.opacity(0.23), radius: 5, y: 4)
                 .accessibilityLabel(Settings.title)
                 .accessibilityIdentifier("brand-title")
         } else {
             Text(Settings.title).font(.rounded(size, .black)).minimumScaleFactor(0.6)
         }
-    }
-}
-
-/// Concentric glows behind the mascot leave the left edge clear for text.
-struct Spotlight: View {
-    var body: some View {
-        LinearGradient(colors: [Color(rgb: 0x4823C7), .violet, Color(rgb: 0x8756FF)],
-                       startPoint: .bottomLeading, endPoint: .topTrailing)
-            .overlay(alignment: .trailing) {
-                ZStack {
-                    ForEach(0..<3) { i in
-                        Circle().fill(.white.opacity(0.09)).scaleEffect(0.7 + Double(i) * 0.4)
-                    }
-                }.aspectRatio(1, contentMode: .fit)
-            }
-            .clipped().allowsHitTesting(false).accessibilityHidden(true)
     }
 }
 
@@ -330,15 +440,18 @@ extension View {
     /// Apply to small details only so controls stay under the player's finger.
     func pop<Value: Equatable>(on value: Value) -> some View { modifier(Pop(trigger: value)) }
 
-    func spotlight(radius: CGFloat = 24) -> some View {
-        background { Spotlight().clipShape(RoundedRectangle(cornerRadius: radius, style: .continuous)) }
-            .panel(.violet, radius: radius, edge: 5)
+    func skyPanel(radius: CGFloat = 24) -> some View {
+        let shape = RoundedRectangle(cornerRadius: radius, style: .continuous)
+        return background {
+            Sky(veil: 0.26).clipShape(shape)
+                .overlay(shape.strokeBorder(.white.opacity(0.8), lineWidth: 3))
+        }.panel(.white, radius: radius, edge: 5)
     }
 }
 
 extension Color {
     static func option(_ index: Int) -> Color {
-        [Color.sun, .sea, .coral, .mist][index]
+        [Color.sun, .sea, .coral, Color(rgb: 0xC3A2FF)][index]
     }
 }
 

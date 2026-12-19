@@ -30,7 +30,7 @@ struct PlayView: View {
                 Button {
                     if result != nil || failed { dismiss() } else { showExit = true }
                 } label: {
-                    Image(systemName: "xmark").font(.rounded(18)).frame(width: 44, height: 44).panel(.white, radius: 16)
+                    Image(systemName: "xmark").font(.rounded(18)).frame(width: 44, height: 44).panel(.white, radius: 22)
                 }.accessibilityLabel("Avsluta")
                 Spacer()
                 if let question {
@@ -64,7 +64,7 @@ struct PlayView: View {
                         CategoryBadge(category: question.category, size: 78)
                             .overlay { Glint(color: .sun, width: 20).offset(x: -64, y: -15) }
                             .overlay { Glint(color: .white, width: 14).offset(x: 62, y: 18) }
-                        Text(question.topic).font(.rounded(43, .black)).foregroundStyle(.white)
+                        Text(question.topic).font(.rounded(43, .black)).foregroundStyle(Color.ink)
                             .lineLimit(3).minimumScaleFactor(0.65)
                     }.multilineTextAlignment(.center).padding(.horizontal).transition(.opacity)
                     Spacer()
@@ -73,14 +73,13 @@ struct PlayView: View {
                 RetryView { revealNumber += 1 }.panel().padding()
             } else {
                 Spacer()
-                ProgressView().tint(.white)
+                ProgressView().tint(.violet)
                 Spacer()
             }
         }
         .frame(maxWidth: 620).frame(maxWidth: .infinity, maxHeight: .infinity)
         .background {
-            LinearGradient(colors: [.violet, Color(rgb: 0x4423BA)],
-                           startPoint: .top, endPoint: .bottom).ignoresSafeArea()
+            Sky(height: 535, veil: 0.32).ignoresSafeArea()
         }
         .toolbar(.hidden, for: .navigationBar)
         .buttonStyle(Press())
@@ -100,10 +99,10 @@ struct PlayView: View {
 
     private func progress(_ q: Question) -> some View {
         HStack(spacing: 12) {
-            Text("Fråga \(q.index + 1) av \(q.total)").font(.rounded(16)).foregroundStyle(.white)
+            Text("Fråga \(q.index + 1) av \(q.total)").font(.rounded(16)).foregroundStyle(Color.ink)
             HStack(spacing: 4) {
                 ForEach(0..<q.total, id: \.self) { index in
-                    Capsule().fill(index < q.index ? Color.sea : index == q.index ? .sun : .white.opacity(0.23))
+                    Capsule().fill(index < q.index ? Color.sea : index == q.index ? .violet : .ink.opacity(0.12))
                         .frame(height: 7)
                 }
             }.accessibilityHidden(true)
@@ -112,8 +111,8 @@ struct PlayView: View {
 
     private func prompt(_ q: Question) -> some View {
         VStack(spacing: 12) {
-            Text(q.topic).font(.rounded(18)).foregroundStyle(Color.sun)
-            Text(q.question).font(.rounded(q.question.count > 85 ? 23 : 27)).multilineTextAlignment(.center).foregroundStyle(.white)
+            Text(q.topic).font(.rounded(18)).foregroundStyle(Color.violet)
+            Text(q.question).font(.rounded(q.question.count > 85 ? 23 : 27)).multilineTextAlignment(.center).foregroundStyle(Color.ink)
             // Reserve the same row for the timer, selection and verdict.
             Group {
                 if let result {
@@ -126,17 +125,17 @@ struct PlayView: View {
                         .accessibilityIdentifier("verdict")
                 } else if locked {
                     HStack(spacing: 9) {
-                        if !failedAnswer { ProgressView().tint(.white) }
+                        if !failedAnswer { ProgressView().tint(.violet) }
                         Text(failedAnswer ? "Svaret kunde inte skickas" : choice == nil ? "Tiden är ute" : "Svar valt")
-                    }.font(.rounded(16, .bold)).foregroundStyle(.white)
+                    }.font(.rounded(16, .bold)).foregroundStyle(Color.ink)
                 } else {
                     TimelineView(.periodic(from: .now, by: 0.1)) { _ in
                         let time = ContinuousClock.now.duration(to: deadline).components
                         let left = max(0, Double(time.seconds) + Double(time.attoseconds) / 1e18)
                         HStack {
                             ProgressView(value: min(1, left * 1000 / q.timeLimitMs))
-                                .tint(left < 5 ? .sun : .white).scaleEffect(x: 1, y: 1.8)
-                            Text("\(Int(ceil(left))) s").font(.rounded(18)).monospacedDigit().foregroundStyle(.white)
+                                .tint(left < 5 ? .red : .violet).scaleEffect(x: 1, y: 1.8)
+                            Text("\(Int(ceil(left))) s").font(.rounded(18)).monospacedDigit().foregroundStyle(Color.ink)
                         }
                     }
                 }
@@ -157,14 +156,7 @@ struct PlayView: View {
             feedback.prepare()
         } label: {
             HStack(spacing: 11) {
-                ZStack {
-                    if right || picked {
-                        Image(systemName: mark).font(.rounded(19, .black))
-                    } else {
-                        Text(["A","B","C","D"][i]).font(.rounded(16))
-                    }
-                }.frame(width: 34, height: 34).background(right || picked ? Color.ink.opacity(0.08) : Color.option(i), in: Circle())
-                    .pop(on: right || picked)
+                AnswerKey(index: i, mark: right || picked ? mark : nil)
                 Text(q.options[i]).font(.rounded(18, .bold)).multilineTextAlignment(.leading)
                 Spacer(minLength: 0)
                 if opponent != nil {
@@ -211,8 +203,8 @@ struct PlayView: View {
             }
             Button { reportSheet = true } label: { Label(reported ? "Rapporterad" : "Rapportera frågan", systemImage: "flag") }
                 .disabled(reported).padding(.vertical, 6)
-        }.font(.rounded(15, .medium)).foregroundStyle(.white).tint(.white)
-            .frame(maxWidth: .infinity, alignment: .leading).padding(.top, 8)
+        }.font(.rounded(15, .medium)).foregroundStyle(Color.ink).tint(.violet)
+            .frame(maxWidth: .infinity, alignment: .leading).padding(15).panel()
     }
 
     // Only the Worker decides when an answer is late. Compensate for device clock skew,
