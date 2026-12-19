@@ -1,0 +1,123 @@
+import SwiftUI
+
+struct PoolView: View {
+    @Environment(Game.self) private var game
+    @State private var pool: Pool?
+    @State private var ticket: PoolNext.Ticket?
+    @State private var failed = false
+
+    var body: some View {
+        Page(title: "Mot alla") {
+            Text("Vad kan du bäst?").font(.rounded(30, .black))
+            Text("Svara på tio frågor och jämför dig med alla som spelat samma set.").font(.rounded(17, .medium))
+                .foregroundStyle(Color.muted)
+            if let pool {
+                shelf(pool.mixed).accessibilityIdentifier("mixed")
+                Text("Välj ett ämne").font(.rounded(22)).padding(.top, 6)
+                ForEach(pool.categories, id: \.category) { shelf($0) }
+            } else if failed {
+                RetryView { await load() }
+            } else { ProgressView() }
+        }.task { await load() }
+    }
+
+    private func load() async {
+        do {
+            pool = try await game.api.get("pool")
+            let next: PoolNext = try await game.api.post("pool/next")
+            ticket = next.ticket
+        } catch {
+            failed = true
+            if (error as? Failure)?.code == "unauthorized" { game.handle(error) }
+        }
+    }
+
+    private func shelf(_ item: Pool.Shelf) -> some View {
+        let mixed = item.category == nil
+        let complete = item.setsPlayed >= item.setsTotal
+        return Button { game.startSet(item.category) } label: {
+            HStack(spacing: 14) {
+                CategoryBadge(category: item.category ?? "")
+                VStack(alignment: .leading, spacing: 3) {
+                    Text(item.category ?? "Blandat").font(.rounded(mixed ? 22 : 18))
+                    if mixed, let ticket, ticket.answered > 0 {
+                        Text("Fortsätt set \(ticket.number) • \(ticket.answered) av \(ticket.questionCount) svar")
+                    } else {
+                        Text("\(item.setsPlayed) av \(item.setsTotal) set klara")
+                    }
+                }.font(.rounded(14, .semibold))
+                Spacer()
+                Image(systemName: complete ? "checkmark" : "chevron.right").font(.rounded(15))
+            }.multilineTextAlignment(.leading)
+                .foregroundStyle(mixed ? .white : Color.ink)
+                .padding(mixed ? 20 : 14).panel(mixed ? .violet : .white)
+        }.disabled(complete)
+    }
+}
+
+struct ResultsView: View {
+    let id: String
+    @Environment(Game.self) private var game
+    @State private var result: Standing?
+    @State private var failed = false
+    @State private var hasNext = false
+    var body: some View {
+        Page(title: "Resultat") {
+            if let result {
+                VStack(spacing: 14) {
+                    QuestionCategory(category: result.category ?? "Blandat")
+                    Text("Set \(result.number)").font(.rounded(16))
+                    Text("\(result.score) av \(result.questions.count) rätt").font(.rounded(38, .black)).foregroundStyle(Color.sun)
+                    Text("Plats \(result.rank) av \(result.players) • \(seconds(result.timeMs))").font(.rounded(19))
+                    if let p = result.percentile {
+                        Text("Du slog \(Int(p.rounded())) % av de andra spelarna.")
+                    } else {
+                        Text("Du är först med att klara det här setet!")
+                    }
+                }.frame(maxWidth: .infinity).foregroundStyle(.white).multilineTextAlignment(.center).padding(20).spotlight()
+                if hasNext {
+                    Button { game.startSet(result.category) } label: { ActionLabel("Nästa set", "arrow.right", .sun) }
+                }
+                Button { game.path = [.pool] } label: { ActionLabel("Byt ämne", "square.grid.2x2", .white) }
+                Text("Antal rätt i setet").font(.rounded(22)).padding(.top, 8)
+                HStack(alignment: .bottom, spacing: 5) {
+                    ForEach(result.distribution.indices, id: \.self) { i in
+                        VStack {
+                            let n = result.distribution[i]
+                            Capsule().fill(i == result.score ? Color.violet : .sea)
+                                .frame(height: max(4, 90 * CGFloat(n) / CGFloat(max(result.distribution.max() ?? 1, 1))))
+                            Text("\(i)").font(.rounded(12))
+                        }.accessibilityElement(children: .ignore).accessibilityLabel("\(i) rätt, \(result.distribution[i]) spelare")
+                    }
+                }.padding(16).panel()
+                Text("Andel som svarade rätt").font(.rounded(22))
+                ForEach(result.questions.indices, id: \.self) { i in
+                    let q = result.questions[i]
+                    HStack(alignment: .top) {
+                        MarkView(value: q.you)
+                        VStack(alignment: .leading, spacing: 6) {
+                            Text(q.question).font(.rounded(16, .bold))
+                            Text(q.correctAnswer).font(.rounded(16)).foregroundStyle(Color.violet)
+                        }
+                        Spacer()
+                        Text(percent(q.correctShare)).font(.rounded(15)).fixedSize()
+                    }.padding(14).panel()
+                }
+                Button { game.path = [] } label: { ActionLabel("Till startsidan", "house.fill") }
+            } else if failed { RetryView { await load() } }
+            else { ProgressView() }
+        }.task { await load() }
+    }
+
+    private func load() async {
+        do {
+            let result: Standing = try await game.api.get("pool/sets/\(id)/result")
+            self.result = result
+            let plan: PoolNext = try await game.api.post("pool/next", result.category.map { ["category": $0] } ?? [:])
+            hasNext = plan.ticket != nil
+        } catch {
+            failed = true
+            if (error as? Failure)?.code == "unauthorized" { game.handle(error) }
+        }
+    }
+}

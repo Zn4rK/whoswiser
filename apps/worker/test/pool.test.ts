@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { findCategory, PoolOverviewSchema, PoolResultSchema, type AnswerResult, type PoolNext, type PoolOverview, type QuestionView } from "@klokduell/shared";
-import { bankSv } from "@klokduell/shared/bank";
+import { findCategory, PoolOverviewSchema, PoolResultSchema, type AnswerResult, type PoolNext, type PoolOverview, type QuestionView } from "@whoswiser/shared";
+import { bankSv } from "@whoswiser/shared/bank";
 import { Player } from "./client";
 
 /** Plays a whole set. `aim` decides per question whether to pick the right option (learned from a scout run). */

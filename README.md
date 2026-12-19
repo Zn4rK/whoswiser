@@ -1,4 +1,4 @@
-# Klokduell (working name)
+# Who’s Wiser?
 
 A Swedish quiz with native clients for [Android](apps/android/README.md) (Kotlin and
 Jetpack Compose, Android 8+) and [iOS](apps/ios/README.md) (SwiftUI, iOS 17+).
@@ -30,7 +30,7 @@ npm run dev:worker  # API and built web client on http://127.0.0.1:8787
 ```
 
 Open [the web app](http://127.0.0.1:8787/) and choose a name. Both native apps default to
-[the hosted game](https://klokduell.eagerpatch.workers.dev/). To run a private server,
+[the hosted game](https://whoswiser.com/). To run a private server,
 use `http://10.0.2.2:8787` in the Android emulator or `http://127.0.0.1:8787` in the iOS simulator.
 See the native guides above for builds, device configuration and tests.
 
@@ -80,7 +80,7 @@ or the room is idle for five minutes. Run `node scripts/make-tv-background.mjs`
 with FFmpeg and libx264 to regenerate the checked-in backdrop.
 
 The hosted game uses the [published Google Cast receiver](https://developers.google.com/cast/docs/registration)
-`DF92C4B2` at `https://klokduell.eagerpatch.workers.dev/tv?cast=1`. It is unlisted
+`DF92C4B2` at `https://whoswiser.com/cast`. It is unlisted
 in Google's catalog and works on compatible Cast devices without registering each TV.
 
 For screen mirroring, share the

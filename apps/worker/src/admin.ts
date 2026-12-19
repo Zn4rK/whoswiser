@@ -1,4 +1,4 @@
-import { MIN_ATTEMPTS_FOR_SHARE, seedDifficulty, suspicions, type AdminQuestion, type Question, type QuestionStats, type ReportReason } from "@klokduell/shared";
+import { MIN_ATTEMPTS_FOR_SHARE, seedDifficulty, suspicions, type AdminQuestion, type Question, type QuestionStats, type ReportReason } from "@whoswiser/shared";
 
 export interface ReportNote {
   reason: ReportReason;

@@ -1,0 +1,464 @@
+package com.whoswiser
+
+import android.app.Application
+import android.net.Uri
+import android.os.SystemClock
+import androidx.compose.runtime.*
+import androidx.lifecycle.AndroidViewModel
+import androidx.lifecycle.viewModelScope
+import kotlinx.coroutines.*
+import kotlinx.serialization.SerializationException
+import kotlinx.serialization.json.*
+import java.io.IOException
+
+sealed interface Screen {
+    data object Welcome : Screen
+    data object Home : Screen
+    data object Join : Screen
+    data class Challenge(val invite: Invite) : Screen
+    data class Match(val duel: Duel) : Screen
+    data class Browse(val pool: Pool) : Screen
+    data class Ready(val ticket: Ticket) : Screen
+    data class Result(val result: PoolResult) : Screen
+    data class PlayerProfile(val profile: Profile) : Screen
+    data class Host(val room: Room, val deadline: Long?, val pendingChoice: Int? = null) : Screen {
+        fun accepts(index: Int, now: Long) = room.canAnswer && deadline != null && now < deadline &&
+            index in 0..3 && (pendingChoice == null || pendingChoice == index)
+
+        fun canCancel(request: Room) = request.canCancel && room.canCancel && room.sameTurn(request)
+        fun canKick(request: Room, name: String) =
+            room.sameTurn(request) && request.canRemove(name) && room.canRemove(name)
+
+        fun updated(next: Room, now: Long): Host {
+            if (!room.acceptsUpdate(next)) return this
+            // Neither a pending answer nor its timer belongs to a later question or game.
+            val same = room.sameTurn(next)
+            val clock = next.deadline(now)?.let { time ->
+                if (same && deadline != null) minOf(time, deadline) else time
+            }
+            return Host(next, clock, pendingChoice.takeIf { same && next.canAnswer })
+        }
+    }
+    data class Play(
+        val route: String, val question: Question, val start: Long, val opponent: String?,
+        val choice: Int? = null, val answer: Answer? = null, val reported: Boolean = false,
+        val locked: Boolean = false,
+    ) : Screen
+}
+
+class Game(app: Application) : AndroidViewModel(app) {
+    private val api = Api(app)
+    val origin get() = api.origin
+    var screen by mutableStateOf<Screen>(Screen.Welcome)
+        private set
+    var name by mutableStateOf("")
+        private set
+    var duels by mutableStateOf<List<Duel>>(emptyList())
+        private set
+    var busy by mutableStateOf(false)
+        private set
+    var error by mutableStateOf<String?>(null)
+        private set
+    var disconnected by mutableStateOf(false)
+        private set
+
+    var inviteCode by mutableStateOf("")
+        private set
+    val hasSession get() = api.token != null
+
+    init { resumeSession() }
+
+    fun receiveInvite(input: String) {
+        val code = input.uppercase()
+        if (!code.matches(Regex("[A-HJKMNP-Z2-9]{5}"))) return
+        inviteCode = code
+        if (!busy && name.isNotEmpty()) join()
+    }
+
+    fun resumeSession() {
+        if (api.token != null) perform {
+            enter(api.call("me"))
+        }
+    }
+
+    private suspend fun enter(user: User) {
+        name = user.name
+        show(if (inviteCode.isEmpty()) Screen.Home else Screen.Join)
+        duels = api.call("duels")
+    }
+
+    private fun show(next: Screen) {
+        disconnected = false
+        screen = next
+    }
+
+    fun clearError() { error = null }
+
+    private fun perform(action: suspend () -> Unit) {
+        if (busy) return
+        busy = true
+        clearError()
+        viewModelScope.launch {
+            try {
+                action()
+            } catch (e: ApiError) {
+                if (e.code == "unauthorized") {
+                    api.token = null
+                    api.room = null
+                    name = ""
+                    duels = emptyList()
+                    show(Screen.Welcome)
+                }
+                error = e.message
+            } catch (_: IOException) {
+                error = "Ingen kontakt med servern. Kontrollera anslutningen och försök igen."
+            } catch (_: SerializationException) {
+                error = "Servern skickade ett okänt svar."
+            } finally {
+                busy = false
+            }
+        }
+    }
+
+    fun switchServer(url: String) {
+        if (busy) return
+        api.configure(url)
+        name = ""
+        duels = emptyList()
+        show(Screen.Welcome)
+        clearError()
+        resumeSession()
+    }
+
+    fun register(nick: String) = perform {
+        val session = api.call<Session>("users", buildJsonObject { put("name", nick.trim()) })
+        api.token = session.token
+        enter(session.user)
+    }
+
+    fun home() {
+        if (busy) return
+        inviteCode = ""
+        show(Screen.Home)
+        perform { duels = api.call("duels") }
+    }
+
+    fun back() {
+        if (busy) return
+        when (val page = screen) {
+            is Screen.Play -> if (page.route.startsWith("duels/")) match(page.route.substringAfter('/')) else browse()
+            is Screen.Ready, is Screen.Result -> browse()
+            is Screen.Challenge -> show(Screen.Join)
+            else -> home()
+        }
+    }
+
+    fun profile() = perform { show(Screen.PlayerProfile(api.call("profile"))) }
+    fun join() { if (!busy) show(Screen.Join) }
+    fun lookup(code: String) = perform {
+        val invite = api.call<Invite>("invites/${Uri.encode(code)}")
+        if (invite.yours) show(Screen.Match(api.call("duels/${invite.duelId}")))
+        else show(Screen.Challenge(invite))
+    }
+    fun accept(code: String) = perform { show(Screen.Match(api.call("invites/$code/join", emptyBody))) }
+    fun create() = perform { show(Screen.Match(api.call("duels", emptyBody))) }
+    fun match(id: String) = perform { show(Screen.Match(api.call("duels/$id"))) }
+    fun rematch(d: Duel) = perform {
+        show(Screen.Match(if (d.rematchId != null) api.call("duels/${d.rematchId}")
+            else api.call("duels/${d.id}/rematch", emptyBody)))
+    }
+    fun pick(id: String, category: String) = perform {
+        val duel = api.call<Duel>("duels/$id/category", buildJsonObject { put("category", category) })
+        if (duel.action != "play") return@perform show(Screen.Match(duel))
+        // Only a successful explicit pick starts a round. Passive refresh never opens a timed question.
+        try {
+            openQuestion("duels/$id", duel.other)
+        } catch (e: Exception) {
+            if (e is CancellationException) throw e
+            show(Screen.Match(duel)) // Resume at the existing "Spela fråga" button on a dropped reveal.
+            throw e
+        }
+    }
+
+    fun browse() = perform { show(Screen.Browse(api.call("pool"))) }
+    fun plan(category: String?) = perform {
+        val plan = api.call<Plan>("pool/next", buildJsonObject { if (category != null) put("category", category) })
+        val ticket = plan.ticket
+        if (ticket == null) {
+            error = "Du har spelat alla omgångar här!"
+            return@perform
+        }
+        try {
+            openQuestion("pool/sets/${Uri.encode(ticket.setId)}", null)
+        } catch (e: Exception) {
+            if (e is CancellationException) throw e
+            show(Screen.Ready(ticket)) // Allow a retry against this exact set if the reveal failed.
+            throw e
+        }
+    }
+
+    fun reveal(route: String, opponent: String? = null) = perform { openQuestion(route, opponent) }
+
+    private suspend fun openQuestion(route: String, opponent: String?) {
+        try {
+            val q = api.call<Question>("$route/reveal", emptyBody)
+            show(Screen.Play(route, q, q.startTime(SystemClock.elapsedRealtime()), opponent))
+        } catch (e: ApiError) {
+            when (e.code) {
+                "set_finished" -> show(Screen.Result(api.call("$route/result")))
+                "duel_finished", "not_your_turn" -> show(Screen.Match(api.call(route)))
+                else -> throw e
+            }
+        }
+    }
+
+    fun answer(page: Screen.Play, choice: Int?) {
+        if (screen !== page || page.answer != null || busy) return
+        // Keep the first choice while retrying. The server answers retries idempotently.
+        val locked = if (page.locked) page else page.copy(locked = true, choice = choice)
+        screen = locked
+        perform {
+            val body = buildJsonObject {
+                put("round", page.question.round)
+                put("index", page.question.index)
+                put("choice", locked.choice)
+            }
+            // Only the verdict blocks input. A late stats frame never owns navigation or busy state.
+            val committed = CompletableDeferred<Unit>()
+            viewModelScope.launch {
+                try {
+                    val stats = api.submit(page.route, body) { answer ->
+                        if (screen === locked) screen = locked.copy(answer = answer)
+                        committed.complete(Unit)
+                    }
+                    val current = screen as? Screen.Play
+                    if (stats != null && current != null && current.question === page.question && current.answer != null) {
+                        screen = current.copy(answer = current.answer.copy(stats = stats))
+                    }
+                } catch (e: Exception) {
+                    if (e is CancellationException) throw e
+                    committed.completeExceptionally(e) // no effect after the first frame
+                }
+            }
+            committed.await()
+        }
+    }
+
+    fun report(page: Screen.Play, reason: String, note: String) = perform {
+        api.call<Report>("reports", buildJsonObject {
+            put("questionId", page.answer!!.questionId)
+            put("reason", reason)
+            if (note.isNotBlank()) put("note", note.trim())
+        })
+        val current = screen as? Screen.Play
+        if (current != null && current.question === page.question) screen = current.copy(reported = true)
+    }
+
+    fun next(page: Screen.Play) {
+        if (page.answer?.done != true) reveal(page.route, page.opponent)
+        else if (page.route.startsWith("duels/")) match(page.route.substringAfter('/'))
+        else perform { show(Screen.Result(api.call("${page.route}/result"))) }
+    }
+
+    private var live: RoomSocket? = null
+
+    private fun host(room: Room) {
+        // A slower fallback request can finish after a newer server push.
+        val current = (screen as? Screen.Host)?.takeIf { it.room.code == room.code }
+        val now = SystemClock.elapsedRealtime()
+        val next = current?.updated(room, now) ?: Screen.Host(room, room.deadline(now))
+        if (next === current) return
+        // Keep the podium resumable so leaving the app never forces a new QR code.
+        if (api.room != room.code) api.room = room.code
+        show(next)
+    }
+
+    private fun hosting(code: String) = (screen as? Screen.Host)?.room?.code == code
+
+    suspend fun watchRoom(code: String) {
+        var failures = 0
+        while (hosting(code)) {
+            val stream = RoomSocket(api.origin, code, api.token ?: return)
+            val started = SystemClock.elapsedRealtime()
+            try {
+                stream.watch { room ->
+                    if (hosting(code)) {
+                        live = stream
+                        host(room)
+                    }
+                }
+                return
+            } catch (e: Exception) {
+                if (e !is IOException && e !is SerializationException) throw e
+            } finally {
+                if (live === stream) live = null
+            }
+            if (!hosting(code)) return
+            // One fallback snapshot per failed connection. Repeated short-lived
+            // connections keep backing off even if they managed one good frame.
+            if (SystemClock.elapsedRealtime() - started > 30_000L) failures = 0
+            try {
+                val snapshot = api.call<Room>("rooms/$code")
+                if (hosting(code)) host(snapshot)
+            } catch (e: Exception) {
+                if (e !is IOException && e !is SerializationException) throw e
+                if (!hosting(code)) return
+                if (e is ApiError && e.code == "not_found") {
+                    api.room = null
+                    show(Screen.Home)
+                    error = "Rummet har stängts."
+                    return
+                }
+                disconnected = true
+            }
+            delay(retryDelay(failures++))
+        }
+    }
+
+    fun sofa(fresh: Boolean = false) = perform {
+        val last = api.room
+        if (!fresh && last != null) {
+            try {
+                host(api.call("rooms/$last"))
+                return@perform
+            } catch (e: ApiError) {
+                if (e.code != "not_found") throw e
+            }
+        }
+        host(api.call("rooms", buildJsonObject { put("play", true) }))
+    }
+
+    private fun onTurn(room: Room) = (screen as? Screen.Host)?.room?.sameTurn(room) == true
+
+    private suspend fun roomPost(room: Room, action: String, body: JsonObject): Boolean {
+        val path = "rooms/${room.code}"
+        val updated = try {
+            api.call<Room>("$path/$action", body)
+        } catch (e: IOException) {
+            // A reset may already have arrived over the socket while HTTP was in flight.
+            if (!onTurn(room)) return false
+            if (e is ApiError && e.code == "wrong_question") {
+                val latest = api.call<Room>(path)
+                if (onTurn(room)) host(latest)
+                return false
+            }
+            throw e
+        }
+        if (!onTurn(room) || updated.code != room.code) return false
+        host(updated)
+        return true
+    }
+
+    fun participate(room: Room, play: Boolean, nickname: String? = null, saved: () -> Unit = {}) = perform {
+        val current = (screen as? Screen.Host)?.room ?: return@perform
+        if (!current.sameTurn(room) || current.phase != "lobby" || (current.playing == play && nickname == null)) return@perform
+        try {
+            if (roomPost(room, "participation", buildJsonObject {
+                put("game", room.game)
+                put("play", play)
+                if (nickname != null) put("name", nickname.trim())
+            })) saved()
+        } catch (e: ApiError) {
+            if (e.code != "bad_request" || nickname == null) throw e
+            error = "Namnet gick inte att använda. Prova ett annat namn."
+        }
+    }
+
+    fun vote(room: Room, ballot: RoomVote, saved: () -> Unit) = perform {
+        if (!onTurn(room) || room.phase != "lobby" || !room.playing) return@perform
+        if (roomPost(room, "vote", ballot.payload(room.game))) saved()
+    }
+
+    fun replay(room: Room) = perform {
+        if (!onTurn(room) || room.phase != "finished") return@perform
+        roomPost(room, "rematch", buildJsonObject { put("game", room.game) })
+    }
+
+    fun cancelQuiz(room: Room) = perform {
+        val current = screen as? Screen.Host ?: return@perform
+        if (!current.canCancel(room)) return@perform
+        roomPost(room, "cancel", buildJsonObject { put("game", room.game) })
+    }
+
+    fun kick(room: Room, player: String) = perform {
+        val current = screen as? Screen.Host ?: return@perform
+        if (!current.canKick(room, player)) return@perform
+        try {
+            roomPost(room, "kick", buildJsonObject {
+                put("game", room.game)
+                put("name", player)
+            })
+        } catch (e: ApiError) {
+            if (e.code != "not_found") throw e
+            // The guest may have left independently while this command was in flight.
+            if ((screen as? Screen.Host)?.canKick(room, player) == true) {
+                val latest = api.call<Room>("rooms/${room.code}")
+                if (onTurn(room)) host(latest)
+            }
+        }
+    }
+
+    fun answerRoom(room: Room, choice: Int) {
+        val current = screen as? Screen.Host ?: return
+        if (busy || !current.room.sameTurn(room) ||
+            !current.accepts(choice, SystemClock.elapsedRealtime())) return
+        screen = current.copy(pendingChoice = choice)
+        perform {
+            // A guest count is not an acknowledgement. On disconnect only the same pick may be retried.
+            try {
+                if (live?.answer(room.index, choice, room.game) == true) return@perform
+            } catch (e: ApiError) {
+                if (e.code != "no_open_question" && e.code != "wrong_question") throw e
+                if (onTurn(room)) host(api.call("rooms/${room.code}"))
+                return@perform
+            } catch (_: IOException) {
+                // A failed socket is ambiguous. A repeated identical answer is idempotent.
+            }
+            val latest = screen as? Screen.Host ?: return@perform
+            if (!latest.room.sameTurn(room) ||
+                !latest.accepts(choice, SystemClock.elapsedRealtime())) return@perform
+            roomPost(room, "answer", buildJsonObject {
+                put("game", room.game)
+                put("index", room.index)
+                put("choice", choice)
+            })
+        }
+    }
+
+    fun advance(room: Room) = perform {
+        if (!onTurn(room) || room.phase !in listOf("lobby", "reveal")) return@perform
+        try {
+            if (live?.advance(room.index, room.game) != true) {
+                roomPost(room, "next", buildJsonObject { put("index", room.index); put("game", room.game) })
+            }
+        } catch (e: IOException) {
+            if (!onTurn(room)) return@perform
+            if (e !is ApiError || e.code != "wrong_question") throw e
+            host(api.call("rooms/${room.code}"))
+        }
+    }
+
+    // Only the foreground screen polls. Never install an old snapshot over a newer user action.
+    suspend fun refresh() {
+        val page = screen
+        if (busy) return
+        try {
+            when (page) {
+                Screen.Home -> {
+                    val updated = api.call<List<Duel>>("duels")
+                    if (!busy && screen === page) duels = updated
+                }
+                is Screen.Match -> {
+                    val updated = api.call<Duel>("duels/${page.duel.id}")
+                    if (!busy && screen === page) show(Screen.Match(updated))
+                }
+                else -> return
+            }
+            disconnected = false
+        } catch (e: Exception) {
+            if (e is CancellationException) throw e
+            if (screen !== page || busy) return
+            disconnected = true
+        }
+    }
+}

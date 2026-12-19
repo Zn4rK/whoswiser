@@ -1,8 +1,19 @@
 import { describe, expect, it } from "vitest";
-import { CATEGORIES, LEGACY_CATEGORIES } from "@klokduell/shared";
-import { bankSv } from "@klokduell/shared/bank";
+import { CATEGORIES, LEGACY_CATEGORIES } from "@whoswiser/shared";
+import { bankSv } from "@whoswiser/shared/bank";
 import { MIXED_COLOR } from "../src/screens/pool";
 import { CATEGORY_COLORS, categoryColor } from "../src/ui/theme";
+import { subjectGlyph } from "../src/ui/subjects";
+
+describe("category icons", () => {
+  it("uses a unique glyph per category, with separate mixed and unknown symbols", () => {
+    const glyphs = CATEGORIES.map(({ id }) => subjectGlyph(id));
+    expect(new Set([...glyphs, subjectGlyph("Blandat"), subjectGlyph("Nytt")]).size).toBe(CATEGORIES.length + 2);
+    for (const { id, sv } of CATEGORIES) expect(subjectGlyph(sv)).toEqual(subjectGlyph(id));
+    for (const [name, id] of Object.entries(LEGACY_CATEGORIES)) expect(subjectGlyph(name)).toEqual(subjectGlyph(id));
+    expect(subjectGlyph("<img>")).toBe(subjectGlyph("Nytt"));
+  });
+});
 
 const channels = (hex: string) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255).map((c) => (c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4));
 /** WCAG 2 contrast ratio of white text on the colour. */

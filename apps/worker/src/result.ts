@@ -1,4 +1,4 @@
-import { GameError, type ErrorCode } from "@klokduell/shared";
+import { GameError, type ErrorCode } from "@whoswiser/shared";
 
 /**
  * Custom error classes don't survive Durable Object RPC, so objects return

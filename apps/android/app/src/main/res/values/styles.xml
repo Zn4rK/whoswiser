@@ -1,6 +1,6 @@
 <resources>
     <color name="ivory">#FFF9EF</color>
-    <string name="app_name">Klokduell</string>
+    <string name="app_name">Who’s Wiser?</string>
     <style name="QuizTheme" parent="Theme.AppCompat.Light.NoActionBar">
         <item name="android:windowBackground">#FFF9EF</item>
         <item name="android:windowLightStatusBar">true</item>

@@ -46,12 +46,11 @@ import {
   type SkillRow,
   type Slot,
   type User,
-} from "@klokduell/shared";
+} from "@whoswiser/shared";
 import { playSimTurn, simName, simulatePercentile, simulatePoolField, simulateQuestionStats } from "./sim";
-import type { KeyValue } from "./storage";
+import { STORE_KEY, type KeyValue } from "./storage";
 import type { Backend } from "./types";
 
-const STORE_KEY = "klokduell:local:v1";
 
 interface Store {
   user: User | null;

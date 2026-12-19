@@ -1,4 +1,4 @@
-# @klokduell/web
+# @whoswiser/web
 
 The playable prototype: Vite + TypeScript, portrait phone first (390 × 844).
 
@@ -16,14 +16,14 @@ Web Animations API (`ui/motion.ts`). The reasons:
 ## Soffquiz
 
 The online build loads `src/room/` on demand. The host at `/host` needs a player
-session. The guest controller at `/play?room=CODE` and TV at `/tv?room=CODE`
+session. The guest controller at `/play/CODE` and TV at `/tv/CODE`
 connect directly to the same origin. Guests store a ticket per room so they can reload
 without losing an answer. The QR image is generated locally. A hibernating WebSocket
 carries commands and updates. The host can play on that same socket. Guests and TV
 stay connected on the podium for the next game. Votes are sent only when saved.
 
-The Custom Web Receiver at `/tv?cast=1` listens for a room code on
-`urn:x-cast:se.klokduell.room`. The hosted game uses Cast ID `DF92C4B2`.
+The Custom Web Receiver at `/cast` listens for a room code on
+`urn:x-cast:com.whoswiser.room`. The hosted game uses Cast ID `DF92C4B2`.
 The optional `sound` flag controls short Web Audio effects generated on the receiver.
 The TV requests a screen wake lock during activity, releases it at the podium or after
 five idle minutes, and reacquires it on return or new activity when supported.
@@ -51,9 +51,9 @@ response. The offline backend returns the verdict and statistics together.
 ## Builds
 
 ```sh
-npm run dev -w @klokduell/web     # Vite dev server; /api is proxied to localhost:8787
-npm run build -w @klokduell/web   # dist/ (served by the Worker) and dist-demo/index.html
-npm test -w @klokduell/web        # local games, simulation and streamed answer handling
+npm run dev -w @whoswiser/web     # Vite dev server; /api is proxied to localhost:8787
+npm run build -w @whoswiser/web   # dist/ (served by the Worker) and dist-demo/index.html
+npm test -w @whoswiser/web        # local games, simulation and streamed answer handling
 ```
 
 `dist-demo/index.html` is a single file with scripts, styles and fonts inlined. It makes

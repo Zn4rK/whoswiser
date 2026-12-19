@@ -1,5 +1,5 @@
-import { poolCatalog } from "@klokduell/shared";
-import { bankSv } from "@klokduell/shared/bank";
+import { poolCatalog } from "@whoswiser/shared";
+import { bankSv } from "@whoswiser/shared/bank";
 
 /**
  * Every pool set, built once per isolate and shared by the router and SetDO.

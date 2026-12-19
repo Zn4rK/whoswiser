@@ -19,15 +19,15 @@ import {
   type Seat,
   type ServerMessage,
   type User,
-} from "@klokduell/shared";
-import { bankSv } from "@klokduell/shared/bank";
+} from "@whoswiser/shared";
+import { bankSv } from "@whoswiser/shared/bank";
 import { directoryStub, duelStub, userStub, type Env } from "./env";
 import { answerResponse, peekStats, recordAnswer } from "./record";
 import { attempt, type Result } from "./result";
 
 /**
  * One per duel and the only writer of its state, so turns can't race.
- * The rules live in @klokduell/shared; this class adds persistence, the turn
+ * The rules live in @whoswiser/shared; this class adds persistence, the turn
  * alarm, the per-player index in UserDO and WebSocket fan-out.
  */
 export class DuelDO extends SqliteDurableObject<Env> {

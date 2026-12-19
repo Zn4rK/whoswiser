@@ -12,10 +12,16 @@
                 <action android:name="android.intent.action.VIEW" />
                 <category android:name="android.intent.category.DEFAULT" />
                 <category android:name="android.intent.category.BROWSABLE" />
-                <data android:scheme="klokduell" android:host="join" android:pathPrefix="/" />
+                <data android:scheme="whoswiser" android:host="join" android:pathPrefix="/" />
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https" android:host="whoswiser.com" android:pathPrefix="/join/" />
             </intent-filter>
         </activity>
         <meta-data android:name="com.google.android.gms.cast.framework.OPTIONS_PROVIDER_CLASS_NAME"
-            android:value="se.klokduell.QuizCastOptions" />
+            android:value="com.whoswiser.QuizCastOptions" />
     </application>
 </manifest>

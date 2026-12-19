@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Two browsers play the first two rounds of a duel against a running Worker.
 
-    npm run build -w @klokduell/web && npm run dev:worker   # in another shell
+    npm run build -w @whoswiser/web && npm run dev:worker   # in another shell
     python3 scripts/e2e-remote.py [http://127.0.0.1:8787]
 
 Checks the invite link, the guest sign-up, live updates over the WebSocket, the
@@ -65,7 +65,7 @@ async def main():
         await anna.click(".duel-action .btn")
         await anna.wait_for_selector("text=Väntar på att din vän går med")
 
-        await bo.goto(f"{BASE}/#/j/{code}")
+        await bo.goto(f"{BASE}/join/{code}")
         await bo.wait_for_selector("text=Anna utmanar dig.")
         await bo.wait_for_timeout(1200)
         await bo.screenshot(path=str(OUT / "remote-1-invited-friend.png"))
@@ -93,7 +93,7 @@ async def main():
         # Bo reports the question he just answered; the reviewer list shows it.
         await bo.wait_for_selector(".duel")
         report = await bo.evaluate("""async () => {
-          const headers = { Authorization: 'Bearer ' + localStorage.getItem('klokduell:token'), 'Content-Type': 'application/json' };
+          const headers = { Authorization: 'Bearer ' + localStorage.getItem('whoswiser:token'), 'Content-Type': 'application/json' };
           const profile = await (await fetch('/api/profile', { headers })).json();
           return { answered: profile.answered, categories: profile.categories.filter((c) => c.answered).length };
         }""")
@@ -125,7 +125,7 @@ async def main():
         assert noted and review["closedStatus"] == 401
 
         # Category sets: Bo plays one question of a Geografi set through the UI; the picker shows real progress.
-        await bo.goto(f"{BASE}/#/pool")
+        await bo.goto(f"{BASE}/pool")
         await bo.wait_for_selector(".pool-tile")
         await bo.wait_for_timeout(1500)
         await bo.screenshot(path=str(OUT / "remote-5-pool-picker.png"))
@@ -134,7 +134,7 @@ async def main():
         await bo.locator(".answer").first.click()
         await bo.wait_for_selector(".after .btn", timeout=20000)
         pool = await bo.evaluate("""async () => {
-          const headers = { Authorization: 'Bearer ' + localStorage.getItem('klokduell:token'), 'Content-Type': 'application/json' };
+          const headers = { Authorization: 'Bearer ' + localStorage.getItem('whoswiser:token'), 'Content-Type': 'application/json' };
           const post = async (body) => (await fetch('/api/pool/next', { method: 'POST', headers, body: JSON.stringify(body) })).json();
           return { category: await post({ category: 'Geografi' }), mixed: await post({}) };
         }""")

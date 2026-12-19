@@ -1,7 +1,7 @@
 import { env, exports } from "cloudflare:workers";
 import { runDurableObjectAlarm, runInDurableObject } from "cloudflare:test";
 import { describe, expect, it } from "vitest";
-import { DuelViewSchema, QuestionViewSchema, TURN_TIME_MS, type AnswerResult, type DuelView, type InviteInfo, type QuestionView } from "@klokduell/shared";
+import { DuelViewSchema, QuestionViewSchema, TURN_TIME_MS, type AnswerResult, type DuelView, type InviteInfo, type QuestionView } from "@whoswiser/shared";
 import type { DuelDO } from "../src/duel-do";
 import { Player } from "./client";
 

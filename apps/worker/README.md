@@ -1,4 +1,4 @@
-# @klokduell/worker
+# @whoswiser/worker
 
 Cloudflare Worker with Hono for routing and [durable-db](https://github.com/eagerpatch/durable-db)
 for SQLite storage in Durable Objects.
@@ -13,7 +13,7 @@ for SQLite storage in Durable Objects.
 | `LadderDO` | (single) | every player's skill per category | answers "better than X % of players" on the profile |
 | `RoomDO` | TV room code | host ID, guest tickets, questions, answers and scores | the display sees public results, each participant sees their own choice, and an alarm removes room data after four hours |
 
-The rules live in `@klokduell/shared`. The objects handle persistence, alarms and fan-out.
+The rules live in `@whoswiser/shared`. The objects handle persistence, alarms and fan-out.
 `DuelDO` stores the game in a one-row table. `RoomDO` stores the mutable game state
 and the frozen list of questions separately, so a vote or answer only updates one small row.
 
@@ -120,7 +120,7 @@ abandoned times out as wrong for the game but is not counted in the statistics.
 
 `POST /api/reports` stores the report in `UserDO` (one per player and question, answered
 questions only) and counts it in the question's `StatsDO` shard, which quarantines the
-question when the rule in `@klokduell/shared` says so and tells `DirectoryDO`.
+question when the rule in `@whoswiser/shared` says so and tells `DirectoryDO`.
 
 Reviewer endpoints take `Authorization: Bearer <ADMIN_TOKEN>` and are closed when the
 secret is not set:
@@ -146,8 +146,8 @@ See `routes` in `packages/shared/src/contract.ts`. Errors are
 ## Run, test, deploy
 
 ```sh
-npm run dev -w @klokduell/worker      # wrangler dev on :8787 (build apps/web first to get the client too)
-npm test -w @klokduell/worker         # runs inside workerd via @cloudflare/vitest-plugin
+npm run dev -w @whoswiser/worker      # wrangler dev on :8787 (build apps/web first to get the client too)
+npm test -w @whoswiser/worker         # runs inside workerd via @cloudflare/vitest-plugin
 cd apps/worker
 npx wrangler secret put AUTH_SECRET   # production secrets
 npx wrangler secret put ADMIN_TOKEN   # optional

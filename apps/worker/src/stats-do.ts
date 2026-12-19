@@ -12,15 +12,15 @@ import {
   type QuestionStats,
   type QuestionStatsView,
   type ReportReason,
-} from "@klokduell/shared";
-import { bankSv } from "@klokduell/shared/bank";
+} from "@whoswiser/shared";
+import { bankSv } from "@whoswiser/shared/bank";
 import { needsReview, toAdminQuestion, type ReportNote } from "./admin";
 import { directoryStub, type Env } from "./env";
 import { attempt, type Result } from "./result";
 
 /**
  * One shard of the global question statistics (see STATS_SHARDS in env.ts).
- * Each question is one JSON document; the math is in @klokduell/shared.
+ * Each question is one JSON document; the math is in @whoswiser/shared.
  */
 export class StatsDO extends SqliteDurableObject<Env> {
   migrations = {

@@ -1,6 +1,6 @@
 import { exports } from "cloudflare:workers";
 import { expect, it } from "vitest";
-import { AnswerResultSchema, type AnswerResult, type DuelView, type PoolNext, type QuestionStatsView, type QuestionView } from "@klokduell/shared";
+import { AnswerResultSchema, type AnswerResult, type DuelView, type PoolNext, type QuestionStatsView, type QuestionView } from "@whoswiser/shared";
 import { ANSWER_STREAM, answerResponse } from "../src/record";
 import { Player } from "./client";
 

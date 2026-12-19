@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { defineConfig } from "vite";
 import { viteSingleFile } from "vite-plugin-singlefile";
 
@@ -9,9 +10,14 @@ import { viteSingleFile } from "vite-plugin-singlefile";
 export default defineConfig(({ mode }) => {
   const demo = mode === "demo";
   return {
-    base: "./",
+    base: demo ? "./" : "/",
     define: { __DEMO__: JSON.stringify(demo) },
-    plugins: demo ? [viteSingleFile()] : [],
+    plugins: demo ? [viteSingleFile()] : [{
+      name: "share-image",
+      generateBundle() {
+        this.emitFile({ type: "asset", fileName: "owl.png", source: readFileSync(new URL("../../brand/owl.png", import.meta.url)) });
+      },
+    }],
     build: { outDir: demo ? "dist-demo" : "dist", emptyOutDir: true, target: "es2022" },
     server: { proxy: { "/api": { target: "http://localhost:8787", ws: true } } },
   };

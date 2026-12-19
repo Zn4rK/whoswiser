@@ -5,7 +5,7 @@ plugins {
     id("org.jetbrains.kotlin.plugin.serialization")
 }
 
-val hostedQuiz = "https://klokduell.eagerpatch.workers.dev"
+val hostedQuiz = "https://whoswiser.com"
 val origin = providers.gradleProperty("quizOrigin").orElse(hostedQuiz).get().trimEnd('/')
 val castId = providers.gradleProperty("castAppId").orElse(if (origin == hostedQuiz) "DF92C4B2" else "").get()
 require(origin.matches(Regex("https?://[a-zA-Z0-9._-]+(:[0-9]+)?")))
@@ -19,15 +19,15 @@ val prepareBrand = tasks.register<Sync>("prepareBrand") {
 }
 
 android {
-    namespace = "se.klokduell"
+    namespace = "com.whoswiser"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "se.klokduell"
+        applicationId = "com.whoswiser"
         minSdk = 26
         targetSdk = 35
-        versionCode = 6
-        versionName = "0.1.5"
+        versionCode = 7
+        versionName = "0.2.0"
         buildConfigField("String", "ORIGIN", "\"$origin\"")
         buildConfigField("String", "CAST_ID", "\"$castId\"")
     }

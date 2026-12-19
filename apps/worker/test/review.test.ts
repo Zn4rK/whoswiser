@@ -9,8 +9,8 @@ import {
   type AnswerResult,
   type ProfileView,
   type QuestionView,
-} from "@klokduell/shared";
-import { bankSv } from "@klokduell/shared/bank";
+} from "@whoswiser/shared";
+import { bankSv } from "@whoswiser/shared/bank";
 import { Player } from "./client";
 
 // The last set: nothing else in the test suite plays it, so its statistics are ours alone.

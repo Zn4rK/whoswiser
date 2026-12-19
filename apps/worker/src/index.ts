@@ -28,7 +28,7 @@ import {
   type PoolNext,
   type Session,
   type User,
-} from "@klokduell/shared";
+} from "@whoswiser/shared";
 import { signToken, verifyToken } from "./auth";
 import { catalog } from "./catalog";
 import { directoryStub, duelStub, roomStub, setStub, STATS_SHARDS, statsShard, statsStub, userStub, type Env } from "./env";

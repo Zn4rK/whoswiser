@@ -23,7 +23,7 @@ import {
   type QuestionStats,
   type Rng,
   type Seat,
-} from "@klokduell/shared";
+} from "@whoswiser/shared";
 
 export const SIM_NAMES = ["Maja", "Elias", "Saga", "Nils", "Alva", "Hugo", "Tyra", "Love"];
 export const simName = (seed: string) => pick(SIM_NAMES, createRng(`name:${seed}`));

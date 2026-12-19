@@ -1,4 +1,4 @@
-# @klokduell/shared
+# @whoswiser/shared
 
 Everything the server and every client must agree on. Plain TypeScript, consumed as source.
 
@@ -122,7 +122,7 @@ way from the category's own questions, so the mix holds wherever the category al
 ## Tests
 
 ```sh
-npm test -w @klokduell/shared
+npm test -w @whoswiser/shared
 ```
 
 ## Known gaps

@@ -1,4 +1,4 @@
-import type { RoomCommand, RoomView } from "@klokduell/shared";
+import type { RoomCommand, RoomView } from "@whoswiser/shared";
 
 interface ConnectionOptions {
   code: string;

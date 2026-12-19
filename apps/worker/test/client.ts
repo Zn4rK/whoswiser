@@ -1,5 +1,5 @@
 import { exports } from "cloudflare:workers";
-import type { AnswerResult, DuelView, QuestionView, Session } from "@klokduell/shared";
+import type { AnswerResult, DuelView, QuestionView, Session } from "@whoswiser/shared";
 
 /** A tiny typed client for one player, talking to the Worker under test. */
 export class Player {

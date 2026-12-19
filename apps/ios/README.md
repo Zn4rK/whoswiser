@@ -1,10 +1,10 @@
-# Klokduell för iOS
+# Who’s Wiser? för iOS
 
-SwiftUI för iPhone och iPad från iOS 17. Öppna `Klokduell.xcodeproj` i Xcode 16.2 eller senare och välj schemat `Klokduell`. Projektet hämtar [Google Cast för iOS](https://developers.google.com/cast/docs/ios_sender) via Swift Package Manager. Arbetsnamnet i gränssnittet följer `CFBundleDisplayName`.
+SwiftUI för iPhone och iPad från iOS 17. Öppna `WhosWiser.xcodeproj` i Xcode 16.2 eller senare och välj schemat `WhosWiser`. Projektet hämtar [Google Cast för iOS](https://developers.google.com/cast/docs/ios_sender) via Swift Package Manager. Appens identifierare är `com.whoswiser.app`. Namnet i gränssnittet följer `CFBundleDisplayName`.
 
 ## Starta lokalt
 
-Appen använder [den publika Workern](https://klokduell.eagerpatch.workers.dev/) och Cast-ID `DF92C4B2`. Välj Run i Xcode. Gästtoken lagras i nyckelringen per serveradress.
+Appen använder [den publika Workern](https://whoswiser.com/) och Cast-ID `DF92C4B2`. Välj Run i Xcode. Gästtoken lagras i nyckelringen per serveradress.
 
 För en lokal testserver, kör `npm ci`, `npm run build` och `npm run dev:worker` i repots rot. Ange följande i `apps/ios/Local.xcconfig` för simulatorn.
 
@@ -13,10 +13,16 @@ API_ORIGIN = http:/$()/127.0.0.1:8787
 CAST_APP_ID =
 ```
 
-- Utmana en vän, dela webblänken eller ange en femteckenskod. Formuläret tar också emot en inklistrad länk. En installerad app kan öppnas direkt med `klokduell://join/ABCDE`.
+- Utmana en vän, dela webblänken `https://whoswiser.com/join/ABCDE` eller ange en femteckenskod. Formuläret tar också emot en inklistrad länk. En installerad app kan öppnas direkt med `whoswiser://join/ABCDE`.
 - I **Mot alla** kan du spela blandade frågor eller välja ämne. Välj samma ämne igen för att fortsätta ett påbörjat set.
 - Tryck på din avatar för att se statistiken och öva på ett ämne.
-- I **Soffquiz** leder du spelet. Gästerna använder sina kameror och svarar i webbläsaren.
+- I **Soffquiz** leder du spelet. Gästerna använder sina kameror och svarar i webbläsaren. QR-koden och delningsknappen går båda till `https://whoswiser.com/play/ABCDEF`. Mottagaren finns på `https://whoswiser.com/cast` och tv-vyn på `https://whoswiser.com/tv/ABCDEF`.
+
+## Utseende och rörelse
+
+Appen använder samma uggla och ämnessymboler som webben. Alla 24 ämnen har egen symbol. Tärningen står för Blandat. I **Soffquiz** visar röstkort, röstresultat och frågor samma symboler som i duell och Mot alla.
+
+Det gula strecket bredvid frågenumret i en duell eller Mot alla visar var du är i omgången. När du svarar får du en kort visuell bekräftelse direkt på knappen. Rörliga detaljer som ugglan, stjärnorna och poängmarkeringarna följer iOS-inställningen **Minska rörelse**.
 
 ## Svar i duell och Mot alla
 
@@ -65,7 +71,7 @@ API_ORIGIN = https:/$()/quiz.example.org
 CAST_APP_ID = ABCD1234
 ```
 
-Registrera en Custom Web Receiver med adressen `https://quiz.example.org/tv?cast=1` i [Cast Developer Console](https://cast.google.com/publish/). Bygg om efter ändringen. Med ett Cast-ID visas Cast-knappen i rummet. Den använder [en egen kanal](https://developers.google.com/cast/docs/ios_sender/advanced) med namnrymden `urn:x-cast:se.klokduell.room`. Bara den publika rumskoden och ljudvalet skickas till tv:n, även vid återanslutning. Helskärmsläget i appen fungerar även utan Cast-ID. Välj ditt utvecklarteam och en egen appidentifierare i Xcode innan du installerar på en fysisk iPhone.
+Registrera en Custom Web Receiver med adressen `https://quiz.example.org/cast` i [Cast Developer Console](https://cast.google.com/publish/). Bygg om efter ändringen. Med ett Cast-ID visas Cast-knappen i rummet. Den använder [en egen kanal](https://developers.google.com/cast/docs/ios_sender/advanced) med namnrymden `urn:x-cast:com.whoswiser.room`. Bara den publika rumskoden och ljudvalet skickas till tv:n, även vid återanslutning. Helskärmsläget i appen fungerar även utan Cast-ID. Välj ditt utvecklarteam och en egen appidentifierare i Xcode innan du installerar på en fysisk iPhone.
 
 **Stoppa cast** anropar [`endSessionAndStopCasting(true)`](https://developers.google.com/cast/docs/reference/ios/interface_g_c_k_session_manager) för att begära stopp även med flera anslutna avsändare. För Googles egen Cast-dialog aktiverar appen [`stopReceiverApplicationWhenEndingSession`](https://developers.google.com/cast/docs/reference/ios/interface_g_c_k_cast_options). Appen slutar skicka rumskoden så snart stoppet påbörjas. Stoppet gör inga anrop till Workern.
 
@@ -74,12 +80,12 @@ Registrera en Custom Web Receiver med adressen `https://quiz.example.org/tv?cast
 Starta en separat lokal Worker med testdata på port 8787. Kör Product → Test i Xcode eller följande kommando härifrån med en installerad simulator.
 
 ```sh
-xcodebuild -project Klokduell.xcodeproj -scheme Klokduell \
+xcodebuild -project WhosWiser.xcodeproj -scheme WhosWiser \
   -configuration Debug -destination 'platform=iOS Simulator,name=iPhone 16 Pro' \
   -parallel-testing-enabled NO test
 ```
 
-Testet skapar en ny lokal spelare, kontrollerar att svaret ligger kvar på samma plats i Mot alla och går vidare till fråga två. Det öppnar profilen och kontrollerar att en duell startar direkt efter kategorivalet.
+Testet verifierar namnet på både välkomstvyn och startsidan, skapar en ny lokal spelare, kontrollerar att ämnet syns på frågan och att svaret ligger kvar på samma plats i Mot alla. Sedan går testet vidare till fråga två. Det öppnar profilen och kontrollerar att en duell startar direkt efter kategorivalet.
 
 I Soffquiz provar testet att slå av och på värdens deltagande, rösta på eget antal och Blandat, ta bort rösten och välja ett ämne med två frågor. Det ansluter två gäster, provar ett upptaget namn och byter sedan värdens namn. Det besvarar frågor i både liggande helskärm och stående värdvy. Testet kontrollerar att namnen grupperas vid rätt svarsalternativ först när frågan stängts och att värdens privata återkoppling hålls borta från helskärmen.
 

@@ -1,4 +1,4 @@
-import type { AnswerResult, Question, QuestionStatsView, Slot } from "@klokduell/shared";
+import type { AnswerResult, Question, QuestionStatsView, Slot } from "@whoswiser/shared";
 import { statsStub, userStub, type Env } from "./env";
 
 /**

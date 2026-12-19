@@ -1,4 +1,4 @@
-import { bankSv } from "@klokduell/shared/bank";
+import { bankSv } from "@whoswiser/shared/bank";
 import { LocalBackend } from "./local";
 import type { KeyValue } from "./storage";
 

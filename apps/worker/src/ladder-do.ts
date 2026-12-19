@@ -1,5 +1,5 @@
 import { SqliteDurableObject } from "durable-db/db";
-import { MIN_ANSWERS_TO_RANK, percentileAmong } from "@klokduell/shared";
+import { MIN_ANSWERS_TO_RANK, percentileAmong } from "@whoswiser/shared";
 import type { Env } from "./env";
 
 export interface LadderEntry {

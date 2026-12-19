@@ -1,5 +1,5 @@
 // Override locally via Local.xcconfig or on the xcodebuild command line.
-API_ORIGIN = https:/$()/klokduell.eagerpatch.workers.dev
+API_ORIGIN = https:/$()/whoswiser.com
 CAST_APP_ID = DF92C4B2
 #include? "Local.xcconfig"
 SDKROOT = iphoneos

@@ -1,0 +1,154 @@
+import Foundation
+import Security
+
+enum Settings {
+    static var testing: Bool {
+        #if DEBUG && targetEnvironment(simulator)
+        ProcessInfo.processInfo.arguments.contains("--local-smoke-test")
+        #else
+        false
+        #endif
+    }
+    static let title = Bundle.main.object(forInfoDictionaryKey: "CFBundleDisplayName") as? String ?? "Who’s Wiser?"
+    static var castID: String {
+        guard !testing, let id = Bundle.main.object(forInfoDictionaryKey: "CastAppID") as? String else { return "" }
+        if id == "DF92C4B2" && origin.absoluteString != "https://whoswiser.com" { return "" }
+        return id
+    }
+    static let origin = testing ? URL(string: "http://127.0.0.1:8787")! :
+        URL(string: Bundle.main.object(forInfoDictionaryKey: "APIOrigin") as! String)!
+    static var isLoopback: Bool { ["127.0.0.1", "localhost", "::1"].contains(origin.host) }
+    static func invite(_ code: String) -> URL { origin.appending(path: "join").appending(component: code) }
+    static func guest(_ code: String) -> URL { origin.appending(path: "play").appending(component: code) }
+}
+
+struct Failure: LocalizedError {
+    let code: String
+    init(_ code: String) { self.code = code }
+    var errorDescription: String? {
+        switch code {
+        case "unauthorized": "Din spelare finns inte längre. Välj ett namn igen."
+        case "not_found": "Spelet hittades inte. Kontrollera koden."
+        case "duel_full": "Duellen är redan full."
+        case "duel_finished": "Den här duellen är avslutad."
+        case "not_your_turn": "Det är inte din tur just nu."
+        case "set_finished": "Alla frågor är spelade."
+        case "no_open_question", "wrong_question": "Frågan är redan stängd."
+        case "bad_request": "Kontrollera uppgifterna och försök igen."
+        case "keychain": "Kunde inte spara spelaren på din enhet."
+        default: "Kunde inte nå spelet. Kontrollera anslutningen och försök igen."
+        }
+    }
+}
+
+// One credential per Worker origin. A local development build never reuses a production token.
+enum Credential {
+    static private let query: [String: Any] = [
+        kSecClass as String: kSecClassGenericPassword,
+        kSecAttrService as String: Bundle.main.bundleIdentifier!,
+        kSecAttrAccount as String: Settings.origin.absoluteString
+    ]
+    static func load() -> String? {
+        guard !Settings.testing else { return nil }
+        var parameters = query
+        parameters[kSecReturnData as String] = true
+        var item: CFTypeRef?
+        guard SecItemCopyMatching(parameters as CFDictionary, &item) == errSecSuccess,
+              let data = item as? Data else { return nil }
+        return String(data: data, encoding: .utf8)
+    }
+    static func save(_ value: String) throws {
+        guard !Settings.testing else { return }
+        let data = [kSecValueData as String: Data(value.utf8)] as [String: Any]
+        let status = SecItemUpdate(query as CFDictionary, data as CFDictionary)
+        if status == errSecSuccess { return }
+        var values = query.merging(data) { _, rhs in rhs }
+        values[kSecAttrAccessible as String] = kSecAttrAccessibleWhenUnlockedThisDeviceOnly
+        guard status == errSecItemNotFound, SecItemAdd(values as CFDictionary, nil) == errSecSuccess
+        else { throw Failure("keychain") }
+    }
+    static func clear() {
+        if !Settings.testing { SecItemDelete(query as CFDictionary) }
+    }
+}
+
+struct API {
+    let token: String?
+
+    func get<T: Decodable>(_ path: String) async throws -> T {
+        try await request(path, body: nil)
+    }
+
+    func post<T: Decodable>(_ path: String, _ json: [String: Any] = [:]) async throws -> T {
+        try await request(path, body: JSONSerialization.data(withJSONObject: json))
+    }
+
+    /// Only duel and pool answers negotiate NDJSON. Older Workers return a single JSON verdict.
+    func answer(_ path: String, round: Int, index: Int, choice: Int?,
+                receive: @MainActor (Verdict) -> Void) async throws {
+        let shown: Any = choice.map { $0 as Any } ?? NSNull()
+        let body = try JSONSerialization.data(withJSONObject: ["round": round, "index": index, "choice": shown])
+        var request = makeRequest("\(path)/answer", body: body)
+        request.setValue("application/x-ndjson", forHTTPHeaderField: "Accept")
+        let (bytes, response) = try await URLSession.shared.bytes(for: request)
+        guard let http = response as? HTTPURLResponse, http.statusCode == 200,
+              http.mimeType?.lowercased() == "application/x-ndjson" else {
+            var data = Data()
+            for try await byte in bytes { data.append(byte) }
+            let verdict: Verdict = try decode(data, response)
+            await receive(verdict)
+            return
+        }
+
+        var lines = bytes.lines.makeAsyncIterator()
+        let decoder = JSONDecoder()
+        guard let first = try await lines.next() else { throw Failure("network") }
+        let verdict = try decoder.decode(Verdict.self, from: Data(first.utf8))
+        await receive(verdict)
+
+        // The answer is final. A missing, malformed or interrupted statistics frame
+        // must never prompt the player to submit the answer again.
+        guard !Task.isCancelled, let second = try? await lines.next(),
+              let enriched = try? decoder.decode(Verdict.self, from: Data(second.utf8)),
+              enriched.questionId == verdict.questionId, enriched.stats != nil else { return }
+        await receive(enriched)
+    }
+
+    func roomSocket(_ code: String) throws -> URLSessionWebSocketTask {
+        let endpoint = Settings.origin.appendingPathComponent("api/rooms/\(code)/ws")
+        var components = URLComponents(url: endpoint, resolvingAgainstBaseURL: false)
+        components?.scheme = endpoint.scheme == "https" ? "wss" : "ws"
+        guard let url = components?.url, let token else { throw Failure("unauthorized") }
+        var request = URLRequest(url: url, timeoutInterval: 12)
+        request.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization")
+        return URLSession.shared.webSocketTask(with: request)
+    }
+
+    private func makeRequest(_ path: String, body: Data?) -> URLRequest {
+        let endpoint = Settings.origin.appendingPathComponent("api").appendingPathComponent(path)
+        var request = URLRequest(url: endpoint, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 12)
+        request.httpMethod = body == nil ? "GET" : "POST"
+        request.httpBody = body
+        if body != nil { request.setValue("application/json", forHTTPHeaderField: "Content-Type") }
+        if let token { request.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization") }
+        return request
+    }
+
+    private func request<T: Decodable>(_ path: String, body: Data?) async throws -> T {
+        let (data, response) = try await URLSession.shared.data(for: makeRequest(path, body: body))
+        return try decode(data, response)
+    }
+
+    private func decode<T: Decodable>(_ data: Data, _ response: URLResponse) throws -> T {
+        guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
+            let error = try? JSONDecoder().decode(ErrorBody.self, from: data)
+            throw Failure(error?.error.code ?? "network")
+        }
+        return try JSONDecoder().decode(T.self, from: data)
+    }
+
+    struct ErrorBody: Decodable {
+        struct Detail: Decodable { let code: String }
+        let error: Detail
+    }
+}

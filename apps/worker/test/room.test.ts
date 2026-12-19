@@ -1,7 +1,7 @@
 import { env, exports } from "cloudflare:workers";
 import { evictDurableObject, runDurableObjectAlarm, runInDurableObject } from "cloudflare:test";
 import { expect, it } from "vitest";
-import { MIXED_CATEGORY, RoomViewSchema, type RoomView } from "@klokduell/shared";
+import { MIXED_CATEGORY, RoomViewSchema, type RoomView } from "@whoswiser/shared";
 import { Player } from "./client";
 
 const guests = (path: string) => (ticket: string, action = "", body?: unknown) => exports.default.fetch("http://test/api" + path + action, {

@@ -1,4 +1,4 @@
-import { findCategory, hashSeed, type CategoryId } from "@klokduell/shared";
+import { findCategory, hashSeed, type CategoryId } from "@whoswiser/shared";
 
 /**
  * Stage colours, one per category in the taxonomy. Each category lights the question

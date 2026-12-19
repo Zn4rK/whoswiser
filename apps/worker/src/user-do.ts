@@ -11,8 +11,8 @@ import {
   type ScopeTally,
   type SkillRow,
   type User,
-} from "@klokduell/shared";
-import { bankSv } from "@klokduell/shared/bank";
+} from "@whoswiser/shared";
+import { bankSv } from "@whoswiser/shared/bank";
 import { ladderStub, type Env } from "./env";
 import { attempt, type Result } from "./result";
 

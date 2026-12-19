@@ -1,6 +1,6 @@
-import { RoomCodeSchema } from "@klokduell/shared";
+import { RoomCodeSchema } from "@whoswiser/shared";
 
-const CHANNEL = "urn:x-cast:se.klokduell.room";
+const CHANNEL = "urn:x-cast:com.whoswiser.room";
 
 interface Receiver {
   addCustomMessageListener(namespace: string, handler: (event: { data: unknown }) => void): void;

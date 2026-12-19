@@ -130,13 +130,13 @@ async function cast(receiver, code, sender) {
       start: () => { window.ready = true; }
     }) } } };`,
   }));
-  await receiver.goto("/tv?cast=1");
+  await receiver.goto("/cast");
   await receiver.waitForFunction(() => window.ready && window.onRoom);
-  assert.equal(await receiver.evaluate(() => window.onRoom.channel), "urn:x-cast:se.klokduell.room");
+  assert.equal(await receiver.evaluate(() => window.onRoom.channel), "urn:x-cast:com.whoswiser.room");
   if (sender) {
     await sender.getByRole("button", { name: "Casta till tv" }).click();
     const sent = await sender.evaluate(() => window.sentRoom);
-    assert.deepEqual(sent, { channel: "urn:x-cast:se.klokduell.room", data: { code }, appId: "DF92C4B2" });
+    assert.deepEqual(sent, { channel: "urn:x-cast:com.whoswiser.room", data: { code }, appId: "DF92C4B2" });
     await receiver.evaluate((message) => window.onRoom.handler(message), { data: sent.data });
   } else {
     await receiver.evaluate((code) => window.onRoom.handler({ data: { code } }), code);
@@ -242,7 +242,7 @@ async function play(browser) {
     screen("Mira", 390, 844), screen("Otto", 360, 740),
   ]);
   const [host, tv, receiver, mira, otto] = all;
-  const hosted = base === "https://klokduell.eagerpatch.workers.dev";
+  const hosted = base === "https://whoswiser.com";
   if (hosted) {
     // Let the real web sender select the application and send a room to a fake Cast device.
     await host.route("https://www.gstatic.com/cv/js/sender/**", (route) => route.fulfill({
@@ -286,20 +286,20 @@ async function play(browser) {
       method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ name: "Värd" }),
     });
     if (!response.ok) throw new Error("Signup failed " + response.status);
-    localStorage.setItem("klokduell:token", (await response.json()).token);
+    localStorage.setItem("whoswiser:token", (await response.json()).token);
   });
   await host.reload();
   await host.getByText("Skapa rum").click();
   const code = await host.locator(".sofa-invite strong").innerText();
   assert.match(code, /^[A-HJKMNP-Z2-9]{6}$/);
-  await tv.goto("/tv?room=" + code);
+  await tv.goto("/tv/" + code);
   await tv.locator(".sofa-invite img").waitFor();
   const png = PNG.sync.read(await tv.screenshot());
   const link = decode(new Uint8ClampedArray(png.data), png.width, png.height)?.data;
-  assert.equal(link, base + "/play?room=" + code, "TV QR must point to the guest URL");
+  assert.equal(link, base + "/play/" + code, "TV QR must point to the guest URL");
   await cast(receiver, code, hosted ? host : null);
   await host.getByText("Byt namn").click();
-  await host.getByLabel("Ditt namn i rummet").fill("Alex");
+  await host.getByRole("textbox", { name: "Ditt namn i rummet" }).fill("Alex");
   await host.getByText("Spara namn").click();
   await tv.locator(".sofa-guests").getByText("Alex").waitFor();
 

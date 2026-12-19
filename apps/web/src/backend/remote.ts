@@ -1,8 +1,7 @@
-import { AnswerResultSchema, GameError, type AnswerRequest, type ErrorCode, type ReportRequest, type Session, type User } from "@klokduell/shared";
-import type { KeyValue } from "./storage";
+import { AnswerResultSchema, GameError, type AnswerRequest, type ErrorCode, type ReportRequest, type Session, type User } from "@whoswiser/shared";
+import { TOKEN_KEY, type KeyValue } from "./storage";
 import type { Backend, PlayResult } from "./types";
 
-const TOKEN_KEY = "klokduell:token";
 const HOME_POLL_MS = 6_000;
 const PING_MS = 30_000;
 const NDJSON = "application/x-ndjson";

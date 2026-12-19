@@ -16,8 +16,8 @@ import {
   type PoolRun,
   type PoolSet,
   type QuestionView,
-} from "@klokduell/shared";
-import { bankSv } from "@klokduell/shared/bank";
+} from "@whoswiser/shared";
+import { bankSv } from "@whoswiser/shared/bank";
 import { catalog } from "./catalog";
 import { userStub, type Env } from "./env";
 import { answerResponse, peekStats, recordAnswer } from "./record";

@@ -1,0 +1,192 @@
+import SwiftUI
+
+/// A local draft survives live lobby snapshots. Only Save writes to the Worker.
+struct RoomBallot: View {
+    let code: String
+    let gameNumber: Int
+    let voting: Room.Voting
+    let didSave: (Room) -> Void
+    @Environment(Game.self) private var game
+    @Environment(\.dismiss) private var dismiss
+    @State private var selected: [String]
+    @State private var countText: String
+    @State private var custom: Bool
+    @State private var saving = false
+    @State private var error: String?
+    @FocusState private var typing: Bool
+    private let mixed = "Blandat"
+
+    init(code: String, gameNumber: Int, voting: Room.Voting, didSave: @escaping (Room) -> Void) {
+        self.code = code
+        self.gameNumber = gameNumber
+        self.voting = voting
+        self.didSave = didSave
+        _selected = State(initialValue: voting.mine?.categories ?? [])
+        let saved = voting.mine?.count
+        _countText = State(initialValue: saved.map(String.init) ?? "")
+        _custom = State(initialValue: saved.map { !voting.counts.contains($0) } ?? false)
+    }
+
+    private var count: Int? { Int(countText) }
+    private var valid: Bool {
+        guard let count else { return countText.isEmpty && !custom }
+        return count >= 1 && count <= voting.maxCount
+    }
+
+    var body: some View {
+        NavigationStack {
+            ScrollView {
+                VStack(alignment: .leading, spacing: 16) {
+                    Text("Rösta på antal frågor, ämnen eller båda. Flest röster vinner.")
+                        .font(.rounded(16, .medium)).foregroundStyle(Color.muted)
+                    Text("Antal frågor").font(.rounded(20))
+                    HStack(spacing: 10) {
+                        ForEach(voting.counts, id: \.self) { value in
+                            let active = !custom && value == count
+                            Button {
+                                typing = false
+                                custom = false
+                                countText = active ? "" : String(value)
+                            } label: {
+                                Text("\(value)").font(.rounded(19)).frame(maxWidth: .infinity, minHeight: 44)
+                                    .panel(active ? .sun : .white, radius: 15)
+                            }
+                            .accessibilityValue(active ? "Valt" : "")
+                            .accessibilityIdentifier("vote-count-\(value)")
+                        }
+                    }
+                    customAmount
+                    HStack {
+                        Text("Välj upp till tre ämnen").font(.rounded(19))
+                        Spacer()
+                        Text("\(selected.count)/3").font(.rounded(15)).foregroundStyle(Color.violet)
+                            .pop(on: selected.count)
+                    }
+                    Text("Välj Blandat för frågor från alla ämnen.")
+                        .font(.rounded(15, .medium)).foregroundStyle(Color.muted)
+                    LazyVGrid(columns: [GridItem(.adaptive(minimum: 142), spacing: 10)], spacing: 12) {
+                        ForEach(voting.categories, id: \.self) { category in
+                            topic(category)
+                        }
+                    }
+                }.padding(20)
+            }
+            .scrollDismissesKeyboard(.immediately)
+            .background(Color.paper.ignoresSafeArea())
+            .safeAreaInset(edge: .bottom) {
+                VStack(spacing: 8) {
+                    if let error { Text(error).font(.footnote).foregroundStyle(.red) }
+                    Button {
+                        guard valid, !saving else { return }
+                        typing = false
+                        saving = true
+                        Task { await save() }
+                    } label: {
+                        ActionLabel(count == nil && selected.isEmpty ? "Ta bort min röst" : "Spara min röst", "checkmark")
+                    }
+                    .disabled(!valid || saving || (count == nil && selected.isEmpty && voting.mine == nil))
+                    .accessibilityIdentifier("vote-save")
+                }.padding(18).background(.regularMaterial)
+            }
+            .foregroundStyle(Color.ink)
+            .buttonStyle(Press())
+            .navigationTitle("Din röst")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) { Button("Avbryt") { dismiss() } }
+                ToolbarItem(placement: .confirmationAction) {
+                    Button("Rensa") {
+                        selected = []
+                        countText = ""
+                        custom = false
+                        typing = false
+                    }.accessibilityIdentifier("vote-clear")
+                }
+                ToolbarItemGroup(placement: .keyboard) {
+                    Spacer()
+                    Button("Klar") { typing = false }
+                }
+            }
+            .disabled(saving)
+        }
+        .interactiveDismissDisabled(saving)
+        .sensoryFeedback(.selection, trigger: selected)
+        .presentationDragIndicator(.visible)
+    }
+
+    private var customAmount: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            HStack {
+                Button {
+                    countText = ""
+                    custom.toggle()
+                    typing = custom
+                } label: {
+                    Label("Eget antal", systemImage: custom ? "checkmark.circle.fill" : "plus.circle")
+                        .foregroundStyle(Color.violet).font(.rounded(16))
+                }.accessibilityIdentifier("vote-custom")
+                Spacer()
+                if custom {
+                    TextField("1–\(voting.maxCount)", text: $countText)
+                        .keyboardType(.numberPad).focused($typing).multilineTextAlignment(.center)
+                        .font(.rounded(18)).frame(width: 92, height: 44).panel(.white, radius: 14)
+                        .accessibilityIdentifier("vote-number")
+                } else {
+                    Text("1–\(voting.maxCount)").font(.rounded(14, .bold)).foregroundStyle(Color.muted)
+                }
+            }.frame(minHeight: 44)
+            if !valid && !countText.isEmpty {
+                Text("Ange ett heltal mellan 1 och \(voting.maxCount).")
+                    .font(.footnote).foregroundStyle(.red)
+            }
+        }
+    }
+
+    private func topic(_ category: String) -> some View {
+        let active = selected.contains(category)
+        let disabled = !active && category != mixed && selected.count >= 3
+        return Button {
+            typing = false
+            if active { selected.removeAll { $0 == category } }
+            else if category == mixed { selected = [mixed] }
+            else {
+                selected.removeAll { $0 == mixed }
+                if selected.count < 3 { selected.append(category) }
+            }
+        } label: {
+            HStack(spacing: 9) {
+                CategoryBadge(category: category, size: 35)
+                    .overlay(alignment: .bottomTrailing) {
+                        if active {
+                            Image(systemName: "checkmark.circle.fill").font(.rounded(16))
+                                .foregroundStyle(Color.ink, Color.white)
+                                .background(.white, in: Circle()).offset(x: 4, y: 3)
+                                .accessibilityHidden(true)
+                        }
+                    }
+                    .pop(on: active)
+                Text(category).font(.rounded(15)).lineLimit(3).minimumScaleFactor(0.78)
+                    .multilineTextAlignment(.leading)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+            }
+            .padding(.horizontal, 10).frame(minHeight: 65).panel(active ? .sea : .white, radius: 17)
+        }
+        .accessibilityLabel(category)
+        .disabled(disabled).opacity(disabled ? 0.48 : 1)
+        .accessibilityValue(active ? "Valt" : "")
+        .accessibilityIdentifier("vote-category-\(category)")
+    }
+
+    private func save() async {
+        defer { saving = false }
+        let number: Any = count.map { $0 as Any } ?? NSNull()
+        do {
+            let update: Room = try await game.api.post("rooms/\(code)/vote",
+                                                       ["game": gameNumber, "categories": selected, "count": number])
+            didSave(update)
+            dismiss()
+        } catch {
+            self.error = "Din röst kunde inte sparas. Försök igen."
+        }
+    }
+}

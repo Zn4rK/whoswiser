@@ -1,4 +1,4 @@
-import type { RoomView } from "@klokduell/shared";
+import type { RoomView } from "@whoswiser/shared";
 
 // Short, locally synthesized mallet tones. Only the Cast receiver creates a context.
 export function castSounds() {

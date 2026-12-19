@@ -1,5 +1,5 @@
 import { afterEach, expect, it, vi } from "vitest";
-import type { AnswerResult } from "@klokduell/shared";
+import type { AnswerResult } from "@whoswiser/shared";
 import { RemoteBackend } from "../src/backend/remote";
 import { memoryStorage } from "../src/backend/storage";
 

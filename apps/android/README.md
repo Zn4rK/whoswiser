@@ -1,6 +1,8 @@
-# Android
+# Who’s Wiser? för Android
 
-Native Kotlin och Jetpack Compose, Android 8 (API 26) eller senare. Appen använder samma Worker och frågor som iOS och webbklienten. Arbetsnamnet finns i `app/src/main/res/values/styles.xml`. Gradle hämtar ugglan och Nunito med licens från `../../brand` vid bygget.
+Native Kotlin och Jetpack Compose, Android 8 (API 26) eller senare. Appen använder samma Worker och frågor som iOS och webbklienten. Appnamnet finns i `app/src/main/res/values/styles.xml`. Gradle hämtar ugglan och Nunito med licens från `../../brand` vid bygget.
+
+Applikations-id och Kotlin-paket är `com.whoswiser`. Gradle-projektet heter `WhosWiser`. Varje kategori har en egen symbol i ämnesval, frågor, röstning och profil. Symbolerna i `Topics.kt` följer ämnena i `questions/taxonomy.json`. När systemets animationer är avstängda ligger ugglan och stjärnorna stilla och konfettin uteblir. Ett svar är alltid spelbart så snart serverns klocka tillåter det.
 
 ## Bygg och kör lokalt
 
@@ -12,13 +14,13 @@ cd apps/android
 ./gradlew :app:installDebug
 ```
 
-Appen använder [den publika Workern](https://klokduell.eagerpatch.workers.dev/) och Cast-ID `DF92C4B2`. Välj `http://10.0.2.2:8787` i Android-emulatorn för att testa mot utvecklingsdatorn. Vid byte av server döljs Cast-knappen eftersom mottagaren söker rum på den publika adressen. För en fysisk mobil eller spel över flera enheter måste alla nå samma adress. Välj **Byt server** på namnsidan eller under **Profil**. Varje adress får ett separat gästkonto. Lokal HTTP är tillåten i debugversionen. Använd HTTPS vid distribution.
+Appen använder [den publika Workern](https://whoswiser.com/) och Cast-ID `DF92C4B2`. Välj `http://10.0.2.2:8787` i Android-emulatorn för att testa mot utvecklingsdatorn. Vid byte av server döljs Cast-knappen eftersom mottagaren söker rum på den publika adressen. För en fysisk mobil eller spel över flera enheter måste alla nå samma adress. Välj **Byt server** på namnsidan eller under **Profil**. Varje adress får ett separat gästkonto. Lokal HTTP är tillåten i debugversionen. Använd HTTPS vid distribution.
 
 ## Spela
 
-* **Ny duell** skapar en duell. Dela länken eller ange koden under **Ange duellkod**. Djuplänken `klokduell://join/ABCDE` fyller i koden automatiskt. Spelarna väljer kategori varannan rond. Efter sex ronder kan de begära revansch.
+* **Ny duell** skapar en duell. Dela länken eller ange koden under **Ange duellkod**. Appen delar exempelvis `https://whoswiser.com/join/ABCDE`. Både den adressen och djuplänken `whoswiser://join/ABCDE` fyller i koden när de öppnas i appen. Android verifierar webbdomänens koppling till den signerade appen med `/.well-known/assetlinks.json`. Utan verifiering öppnas delade webblänkar normalt i webbläsaren. Spelarna väljer kategori varannan rond. Efter sex ronder kan de begära revansch.
 * **Mot alla** ger en omgång med tio frågor. Välj samma kategori igen för att fortsätta en pausad omgång. Efter varje svar går det att läsa källan och rapportera frågan.
-* **Soffquiz** låter dig leda och spela samtidigt. Nya rum har **Jag spelar också** aktiverat med ditt profilnamn. Slå av reglaget i lobbyn om du bara vill leda spelet. Du kan även slå på det när du återvänder till ett äldre rum som ännu inte startat. Tryck på **Visa på tv** för helskärm med skärmspegling eller **Välj tv** om Google Cast är konfigurerat. Gästerna skannar QR-koden med mobilkameran och svarar i webbläsaren. Tryck på start när alla är med. Öppna Soffquiz igen för att återvända till det senaste rummet.
+* **Soffquiz** låter dig leda och spela samtidigt. Nya rum har **Jag spelar också** aktiverat med ditt profilnamn. Slå av reglaget i lobbyn om du bara vill leda spelet. Du kan även slå på det när du återvänder till ett äldre rum som ännu inte startat. Tryck på **Visa på tv** för helskärm med skärmspegling eller **Välj tv** om Google Cast är konfigurerat. Gästerna skannar QR-koden med mobilkameran och svarar i webbläsaren på en adress som `https://whoswiser.com/play/ABC234`. På en separat skärm går det också att visa `https://whoswiser.com/tv/ABC234`. Tryck på start när alla är med. Öppna Soffquiz igen för att återvända till det senaste rummet.
 
 I lobbyn kan du välja **Byt namn** för att spela under ett annat namn i rummet. Profilnamnet är oförändrat. Välj **Rösta** för att föreslå antal frågor, ämnen eller båda. Välj ett förslag eller skriv ett eget antal inom intervallet som visas. Du kan välja upp till tre ämnen eller **Blandat**. Tryck på **Spara röst** för att skicka ditt val. Ändra en sparad röst med **Ändra** eller välj **Rensa** och sedan **Ta bort röst**. Lobbyn och helskärmsvyn visar löpande vilket antal och vilka ämnen som leder. Utan röster blir det tio blandade frågor.
 
@@ -44,19 +46,19 @@ Vid spegling ser alla din skärm. Du kan svara direkt i helskärm. Vyn döljer d
 
 ## Google Cast och distribution
 
-Mottagaren `DF92C4B2` är publicerad utan kataloglistning. Anslut mobilen och en tv med Google Cast till samma wifi. Välj **Soffquiz → Välj tv**. Du behöver inte registrera tv:ns serienummer.
+Mottagaren `DF92C4B2` är publicerad utan kataloglistning. Appens mottagarsida finns på `https://whoswiser.com/cast`. Anslut mobilen och en tv med Google Cast till samma wifi. Välj **Soffquiz → Välj tv**. Du behöver inte registrera tv:ns serienummer.
 
 När du är ansluten visas **Stoppa cast** högst upp i värdvyn. Tryck där för att stänga quizet på tv:n. Spelet fortsätter på mobilen och alla deltagare är kvar. Du kan också avsluta via Androids Cast-dialog. För skärmspegling som startades i Google Home använder du fortfarande Google Home.
 
 Från version 0.1.3 använder appen [`endCurrentSession(true)`](https://developers.google.com/android/reference/com/google/android/gms/cast/framework/SessionManager) för sin egen knapp och [`setStopReceiverApplicationWhenEndingSession(true)`](https://developers.google.com/android/reference/com/google/android/gms/cast/framework/CastOptions.Builder) för systemdialogen. Båda begär att mottagarappen avslutas. Att stoppa Cast gör inga nya anrop till spelservern.
 
-För en annan server, registrera en [Custom Web Receiver](https://developers.google.com/cast/docs/registration) med adressen `https://<server>/tv?cast=1` för den Worker som appen ska använda. Bygg med den publika adressen och Googles åttasiffriga hexadecimala app-id. Följande värden är exempel.
+För en annan server, registrera en [Custom Web Receiver](https://developers.google.com/cast/docs/registration) med adressen `https://<server>/cast` för den Worker som appen ska använda. Bygg med den publika adressen och Googles åttasiffriga hexadecimala app-id. Följande värden är exempel.
 
 ```sh
 ./gradlew :app:assembleRelease -PquizOrigin=https://quiz.example.org -PcastAppId=ABC12345
 ```
 
-För en egen mottagare går det också att ange dessa två parametrar med `:app:installDebug`. Knappen **Välj tv** öppnar Cast-väljaren. När en tv är ansluten kan du slå av eller på **Tv-ljud**. Ljudet är på från början. Vid anslutning, återanslutning, byte av rum och ändrat ljud skickar appen bara den publika rumskoden och ljudinställningen på kanalen `urn:x-cast:se.klokduell.room`, exempelvis `{"code":"ABC234","sound":true}`. Utan app-id finns lokal helskärm med skärmspegling kvar. Releasebygget behöver signeras för distribution.
+För en egen mottagare går det också att ange dessa två parametrar med `:app:installDebug`. Knappen **Välj tv** öppnar Cast-väljaren. När en tv är ansluten kan du slå av eller på **Tv-ljud**. Ljudet är på från början. Vid anslutning, återanslutning, byte av rum och ändrat ljud skickar appen bara den publika rumskoden och ljudinställningen på kanalen `urn:x-cast:com.whoswiser.room`, exempelvis `{"code":"ABC234","sound":true}`. Utan app-id finns lokal helskärm med skärmspegling kvar. Releasebygget behöver signeras för distribution.
 
 ## Anslutning i Soffquiz
 

@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Klokduell"
+rootProject.name = "WhosWiser"
 include(":app")

@@ -1,0 +1,226 @@
+package com.whoswiser
+
+import android.net.Uri
+import androidx.compose.foundation.*
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.dp
+import java.text.DateFormat
+import java.util.Date
+import java.util.Locale
+import kotlin.math.roundToInt
+
+val swedish = Locale.forLanguageTag("sv-SE")
+fun seconds(ms: Number) = String.format(swedish, "%.1f s", ms.toDouble() / 1000)
+fun shareOf(n: Double) = "${(n * 100).roundToInt()} %"
+
+@Composable
+fun Match(game: Game, duel: Duel) {
+    val context = LocalContext.current
+    Header("Duell", game::home) {
+        Tag("Rond ${duel.round + 1} / ${duel.totalRounds}")
+    }
+    Tile(color = Grape) {
+        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+            Title("Du", 19, Color.White, centered = true, modifier = Modifier.weight(1f))
+            Title(duel.score, 32, Sun, centered = true, modifier = Modifier.padding(horizontal = 10.dp))
+            Title(duel.other ?: "?", 19, Color.White, centered = true, modifier = Modifier.weight(1f))
+        }
+    }
+    if (duel.status == "open") {
+        Tile(color = Lilac, padding = 15) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Column(Modifier.weight(1f)) {
+                    Copy("Duellkod", Ink, size = 14)
+                    Title(duel.code, 26, Grape)
+                }
+                Button(onClick = { context.share("${context.getString(R.string.app_name)} Spela mot mig med koden ${duel.code}\n${duelLink(game.origin, duel.code)}") }) {
+                    Text("Bjud in en vän")
+                }
+            }
+        }
+        if (game.origin.startsWith("http://10.0.2.2")) Copy("Länken fungerar i emulatorn. Byt server i Profil för att spela över wifi.", size = 13)
+    }
+    when (duel.action) {
+        "pick" -> {
+            Title("Välj kategori", 25, modifier = Modifier.fillMaxWidth())
+            duel.categoryChoices.forEachIndexed { index, category ->
+                Tile(Modifier.arrive(index * 35), palette[index % palette.size],
+                    action = { game.pick(duel.id, category) }, radius = 20, padding = 13) {
+                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                        TopicIcon(category, 42, Cream)
+                        Title(category, 19, modifier = Modifier.weight(1f))
+                        Title("→", 22)
+                    }
+                }
+            }
+        }
+        "play" -> {
+            val current = duel.rounds[duel.round]
+            TopicLabel(current.category, size = 21)
+            val index = current.questions.count { it.you != null } + 1
+            CTA("Spela fråga $index av ${current.questions.size}") { game.reveal("duels/${duel.id}", duel.other) }
+        }
+        "wait" -> {
+            Owl(104)
+            Title(duel.other?.let { "Nu är det $it som spelar!" } ?: "Väntar på en vän", 23, centered = true)
+            Copy("Duellen uppdateras automatiskt.", centered = true)
+        }
+        "done" -> {
+            Prize(62, Sun)
+            Title(duel.verdict, centered = true)
+            if (duel.forfeited) Copy("Tiden för den sista turen gick ut.")
+            if (duel.other != null) CTA(if (duel.rematchId != null) "Öppna revansch" else "Revansch!") {
+                game.rematch(duel)
+            }
+        }
+    }
+    duel.deadline?.let {
+        val time = DateFormat.getDateTimeInstance(DateFormat.SHORT, DateFormat.SHORT, swedish).format(Date(it))
+        Copy("Turen går ut $time", size = 14)
+    }
+    if (duel.rounds.isNotEmpty()) {
+        Tile {
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                Title("Du", 16)
+                Title(duel.other ?: "Motståndare", 16)
+            }
+            duel.rounds.forEach { round ->
+                HorizontalDivider(color = Edge)
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Marks(round.questions.map { it.you })
+                    Copy("${topicIcon(round.category)} ${round.category}", Ink, centered = true, size = 14, modifier = Modifier.weight(1f))
+                    Marks(round.questions.map { it.them })
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun Marks(values: List<String?>) {
+    Row(horizontalArrangement = Arrangement.spacedBy(3.dp)) {
+        values.forEach { mark ->
+            val fill = when (mark) { "right" -> Mint; "wrong" -> Coral; else -> Lilac }
+            Box(Modifier.size(18.dp).background(fill, CircleShape), contentAlignment = Alignment.Center) {
+                Title(when (mark) { "right" -> "✓"; "wrong" -> "×"; else -> "·" }, 13)
+            }
+        }
+    }
+}
+
+@Composable
+fun Browse(game: Game, pool: Pool) {
+    Header("Mot alla", game::home)
+    Tile(color = Mint, action = { game.plan(null) }) {
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+            TopicIcon(MIXED, 48, Cream)
+            Column(Modifier.weight(1f)) {
+                Title("Blandat", 25)
+                Copy("10 frågor från olika kategorier", Ink)
+                Copy("${pool.mixed.setsPlayed} av ${pool.mixed.setsTotal} omgångar klara", Ink, size = 14)
+            }
+        }
+    }
+    Title("Eller välj ett ämne", 22, modifier = Modifier.fillMaxWidth().padding(top = 5.dp))
+    pool.categories.forEachIndexed { i, shelf ->
+        Tile(action = { game.plan(shelf.category) }, enabled = shelf.setsTotal > shelf.setsPlayed, padding = 14, radius = 18) {
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
+                TopicIcon(shelf.category ?: MIXED, 40, palette[i % palette.size].copy(alpha = .46f))
+                Title(shelf.category.orEmpty(), 17, modifier = Modifier.weight(1f))
+                Copy("${shelf.setsPlayed} / ${shelf.setsTotal}", size = 14)
+            }
+        }
+    }
+}
+
+@Composable
+fun Ready(game: Game, ticket: Ticket) {
+    Header("Mot alla", game::back)
+    Owl(160)
+    Tag("Omgång ${ticket.number}")
+    TopicLabel(ticket.category ?: MIXED, size = 21)
+    Copy("${ticket.questionCount} frågor. Flest rätt vinner och vid lika resultat avgör tiden.", centered = true)
+    if (ticket.answered > 0) {
+        Bar(ticket.answered.toFloat() / ticket.questionCount)
+        Copy("${ticket.answered} av ${ticket.questionCount} besvarade")
+    }
+    CTA(if (ticket.answered > 0) "Fortsätt" else "Starta") { game.reveal("pool/sets/${Uri.encode(ticket.setId)}") }
+}
+
+@Composable
+fun Results(game: Game, result: PoolResult) {
+    Header("Resultat", game::back)
+    Tile(color = Sun) {
+        Prize(44, Ink, Modifier.align(Alignment.CenterHorizontally))
+        Title("${result.score} av ${result.questions.size} rätt", 32, centered = true, modifier = Modifier.fillMaxWidth())
+        Copy("Plats ${result.rank} av ${result.players}  ·  ${seconds(result.timeMs)}", Ink, true, modifier = Modifier.fillMaxWidth())
+        result.percentile?.let { Copy("Du slog ${it.roundToInt()} % av motståndarna.", Ink, true, modifier = Modifier.fillMaxWidth()) }
+    }
+    CTA("Spela igen") { game.plan(result.category) }
+    if (result.players > 1) Tile {
+        Title("Så gick det för alla", 20)
+        val max = result.distribution.maxOrNull()?.coerceAtLeast(1) ?: 1
+        result.distribution.forEachIndexed { score, count ->
+            if (count > 0) Row(verticalAlignment = Alignment.CenterVertically) {
+                Copy("$score rätt", size = 14, modifier = Modifier.width(64.dp))
+                Box(Modifier.weight(1f)) { Bar(count.toFloat() / max, if (result.score == score) Grape else Mint) }
+                Copy("  $count", size = 14)
+            }
+        }
+    }
+    Title("Facit", 23, modifier = Modifier.fillMaxWidth())
+    result.questions.forEachIndexed { i, row ->
+        Tile(padding = 16) {
+            val correct = row.you == "right"
+            Tag("${i + 1} · ${if (correct) "Rätt" else "Fel"}", Ink, if (correct) Mint else Coral)
+            Copy(row.question, Ink)
+            Title(row.correctAnswer, 19, Good)
+            Copy("${shareOf(row.correctShare)} svarade rätt", size = 13)
+        }
+    }
+}
+
+@Composable
+fun Profile(game: Game, profile: Profile) {
+    Header("Din profil", game::home)
+    Tile(color = Lilac) {
+        Avatar(profile.name)
+        Title(profile.name, 28)
+        Copy("${profile.correct} rätt på ${profile.answered} frågor", Ink)
+        profile.strongest?.let { Copy("Starkast i $it", Grape) }
+        profile.weakest?.let { Copy("Öva gärna på $it", Ink) }
+    }
+    ServerSettings(game)
+    if (profile.answered > 0) Tile {
+        listOf("Sverige och Norden" to profile.scopes.local, "Övriga världen" to profile.scopes.global).forEach { (name, tally) ->
+            Title(name, 18)
+            Copy("${tally.correct} rätt av ${tally.answered}", size = 14)
+            Bar(tally.correct.toFloat() / tally.answered.coerceAtLeast(1), Mint)
+        }
+    }
+    Title("Dina kategorier", 22, modifier = Modifier.fillMaxWidth())
+    if (profile.answered == 0) Copy("Spela din första omgång för att se din nivå i varje ämne.")
+    profile.categories.forEach { row ->
+        Tile(padding = 15) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                TopicIcon(row.category, 36, Lilac)
+                Spacer(Modifier.width(10.dp))
+                Title(row.category, 18, modifier = Modifier.weight(1f))
+                if (row.answered > 0) Tag("Nivå ${row.level}")
+            }
+            if (row.answered == 0) Copy("Inte spelad ännu", size = 14)
+            else {
+                Bar(row.skill)
+                Copy("${row.correct} av ${row.answered} rätt · ${seconds(row.avgMs)} i snitt", size = 14)
+                row.percentile?.let { Copy("Bättre än ${it.roundToInt()} % av spelarna", Good, size = 14) }
+            }
+        }
+    }
+}

@@ -1,2 +1,6 @@
+/cast
+  Cache-Control: no-store
 /tv
+  Cache-Control: no-store
+/tv/*
   Cache-Control: no-store

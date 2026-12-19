@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { ANSWER_TIME_MS, DuelViewSchema, loadBank, poolSets, PoolResultSchema, TOPIC_INTRO_MS, type DuelView, type Question } from "@klokduell/shared";
+import { ANSWER_TIME_MS, DuelViewSchema, loadBank, poolSets, PoolResultSchema, TOPIC_INTRO_MS, type DuelView, type Question } from "@whoswiser/shared";
 import { LocalBackend } from "../src/backend/local";
 import { simulatePoolField, simulateQuestionStats } from "../src/backend/sim";
 import { memoryStorage } from "../src/backend/storage";

@@ -1,4 +1,4 @@
-import { hashSeed } from "@klokduell/shared";
+import { hashSeed } from "@whoswiser/shared";
 import type { DirectoryDO } from "./directory-do";
 import type { DuelDO } from "./duel-do";
 import type { LadderDO } from "./ladder-do";

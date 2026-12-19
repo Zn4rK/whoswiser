@@ -11,7 +11,7 @@ import type {
   ReportRequest,
   ReportResult,
   User,
-} from "@klokduell/shared";
+} from "@whoswiser/shared";
 
 /** An optional second line can supply statistics after the verdict is already on screen. */
 export type PlayResult = AnswerResult & { statsUpdate?: Promise<AnswerResult["stats"]> };

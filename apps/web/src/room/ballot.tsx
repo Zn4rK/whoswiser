@@ -1,0 +1,63 @@
+import { Fragment, useState } from "react";
+import { MIXED_CATEGORY, type RoomView, type RoomVote } from "@whoswiser/shared";
+import { subjectIcon } from "../ui/subjects";
+
+type Voting = NonNullable<RoomView["voting"]>;
+
+export function VoteSummary({ voting, total }: { voting: Voting; total: number }) {
+  const leaders = voting.leaders.length ? voting.leaders.map(({ category }) => category) : [MIXED_CATEGORY];
+  return <div className="sofa-poll">
+    <strong>{leaders.map((category, i) => <Fragment key={category}>{i > 0 && " · "}{subjectIcon(category)}{category}</Fragment>)}</strong>
+    <span>{total}{total === 1 ? " fråga" : " frågor"} · {voting.voters} har röstat</span>
+  </div>;
+}
+
+/** Keep the draft private until the player saves, even while votes come in. */
+export function Ballot({ voting, submit, close }: {
+  voting: Voting; submit: (vote: RoomVote) => void; close: () => void;
+}) {
+  const [selected, setSelected] = useState(() => new Set<string>(voting.mine?.categories));
+  const [count, setCount] = useState(voting.mine?.count?.toString() ?? "");
+  const empty = !selected.size && !count;
+  const names = [...voting.categories].sort((a, b) =>
+    a === MIXED_CATEGORY ? -1 : b === MIXED_CATEGORY ? 1 : a.localeCompare(b, "sv"));
+  function toggle(name: string) {
+    const next = new Set(selected);
+    if (!next.delete(name)) {
+      if (name === MIXED_CATEGORY) next.clear();
+      else next.delete(MIXED_CATEGORY);
+      next.add(name);
+    }
+    setSelected(next);
+  }
+  return <form onSubmit={event => {
+    event.preventDefault();
+    submit({ categories: [...selected], count: count ? Number(count) : null });
+    close();
+  }}>
+    <header>
+      <h2 id="vote-heading">Rösta på quizet</h2>
+      <button type="button" onClick={close} aria-label="Stäng">×</button>
+    </header>
+    <div className="sofa-vote-body">
+      <h3>Hur många frågor?</h3>
+      <div className="sofa-counts">
+        {voting.counts.map(n => <button key={n} type="button" aria-pressed={Number(count) === n}
+          onClick={() => setCount(Number(count) === n ? "" : String(n))}>{n}</button>)}
+        <input type="number" min={1} max={voting.maxCount} inputMode="numeric"
+          placeholder="Eget antal" aria-label="Eget antal frågor" value={count} onChange={event => setCount(event.target.value)} />
+      </div>
+      <h3>Vilka ämnen?</h3>
+      <p>Välj Blandat eller upp till tre favoriter. Flest röster vinner.</p>
+      <div className="sofa-categories">{names.map(name =>
+        <button type="button" key={name} onClick={() => toggle(name)}
+          aria-pressed={selected.has(name)} disabled={!selected.has(name) && selected.size === 3 && name !== MIXED_CATEGORY}>
+          {subjectIcon(name)}{name}
+        </button>)}</div>
+    </div>
+    <div className="sofa-save">
+      <button className="sofa-link" type="button" onClick={() => { setSelected(new Set()); setCount(""); }}>Rensa</button>
+      <button className="sofa-cta" disabled={empty && !voting.mine}>{empty && voting.mine ? "Ta bort min röst" : "Spara min röst"}</button>
+    </div>
+  </form>;
+}

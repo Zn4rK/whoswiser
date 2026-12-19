@@ -1,7 +1,8 @@
-import { APP_NAME } from "@klokduell/shared";
+import { APP_NAME } from "@whoswiser/shared";
 import { toast } from "./components";
 
-export const inviteLink = (code: string) => `${location.origin}${location.pathname}#/j/${code}`;
+
+export const inviteLink = (code: string) => `${location.origin}/join/${code}`;
 
 async function copy(text: string): Promise<boolean> {
   try {
@@ -26,7 +27,7 @@ export async function copyInvite(code: string): Promise<void> {
 
 /** Native share sheet when there is one, otherwise the link goes to the clipboard. */
 export async function shareInvite(code: string, hostName: string): Promise<void> {
-  const data = { title: APP_NAME, text: `${hostName} utmanar dig i ${APP_NAME}. Kod: ${code}`, url: inviteLink(code) };
+  const data = { title: APP_NAME, text: `${hostName} utmanar dig i ${APP_NAME} Spelkod ${code}`, url: inviteLink(code) };
   if (navigator.share && (!navigator.canShare || navigator.canShare(data))) {
     try {
       await navigator.share(data);

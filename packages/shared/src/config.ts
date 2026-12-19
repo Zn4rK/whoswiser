@@ -1,5 +1,5 @@
-/** Working name for web. See README for the two native display names. */
-export const APP_NAME = "Klokduell";
+export const APP_NAME = "Who’s Wiser?";
+export const SITE_ORIGIN = "https://whoswiser.com";
 
 export const DUEL_ROUNDS = 6;
 export const QUESTIONS_PER_ROUND = 3;

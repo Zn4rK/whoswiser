@@ -1,5 +1,5 @@
 import { SqliteDurableObject, type Kysely } from "durable-db/db";
-import { CODE_ALPHABET, CODE_LENGTH, randomCode } from "@klokduell/shared";
+import { CODE_ALPHABET, CODE_LENGTH, randomCode } from "@whoswiser/shared";
 import type { Env } from "./env";
 
 interface Directory {

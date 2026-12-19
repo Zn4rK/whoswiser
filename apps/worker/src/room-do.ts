@@ -3,8 +3,8 @@ import {
   ANSWER_TIME_MS, advanceRoom, cancelRoom, createRoom, GameError, joinRoom, rematchRoom, removeRoomGuest, roomAnswer,
   RoomCommandSchema, roomPersonalView, roomView, setHostParticipation, voteRoom,
   type Room, type RoomDeparture, type RoomView, type User, type RoomVote,
-} from "@klokduell/shared";
-import { bankSv } from "@klokduell/shared/bank";
+} from "@whoswiser/shared";
+import { bankSv } from "@whoswiser/shared/bank";
 import { verifyToken } from "./auth";
 import { directoryStub, type Env } from "./env";
 import { attempt, type Result } from "./result";
