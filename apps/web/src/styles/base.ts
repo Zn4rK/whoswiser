@@ -6,8 +6,8 @@ export const base = defineGlobalStyles({
     "--body": "\"Familjen Grotesk Variable\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
     "--spring": "cubic-bezier(0.2, 1.4, 0.4, 1)",
     "--glide": "cubic-bezier(0.22, 1, 0.36, 1)",
-    "--safe-top": "max(14px, env(safe-area-inset-top))",
-    "--safe-bottom": "max(18px, env(safe-area-inset-bottom))"
+    "--safe-top": "max(var(--spacing-card), env(safe-area-inset-top))",
+    "--safe-bottom": "max(var(--spacing-card), env(safe-area-inset-bottom))"
   },
   "*, *::before, *::after": {
     boxSizing: "border-box"
@@ -22,7 +22,7 @@ export const base = defineGlobalStyles({
     fontFamily: "var(--body)",
     fontSize: "17px",
     lineHeight: "1.4",
-    color: "var(--colors-plum)",
+    color: "var(--colors-ink)",
     WebkitFontSmoothing: "antialiased",
     WebkitTapHighlightColor: "transparent",
     touchAction: "manipulation"

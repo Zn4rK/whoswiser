@@ -3,12 +3,67 @@ import { defineKeyframes, defineTokens } from "@pandacss/dev";
 export const colors = defineTokens.colors({
   gold: { value: "#ffcf4a" },
   cream: { value: "#fff9ef" },
-  plum: { value: "#211941" },
-  mint: { value: "#52e2b4" },
-  violet: { value: "#6842ed" },
-  coral: { value: "#ff756b" },
-  ink: { value: "#17123a" }
+  mint: { value: "#56e7bc" },
+  violet: { value: "#6340df" },
+  coral: { value: "#ff9783" },
+  lilac: { value: "#c3a2ff" },
+  ink: { value: "#251948" },
+  muted: { value: "#554878" }
 });
+
+// Shared four-point rhythm. Keep the roles in sync with the native layouts.
+export const spacing = defineTokens.spacing({
+  detail: { value: "4px" },
+  tight: { value: "8px" },
+  item: { value: "12px" },
+  inset: { value: "16px" },
+  card: { value: "20px" },
+  roomy: { value: "24px" },
+  block: { value: "32px" },
+  wide: { value: "40px" },
+});
+
+export const space = {
+  detail: "var(--spacing-detail)",
+  tight: "var(--spacing-tight)",
+  item: "var(--spacing-item)",
+  inset: "var(--spacing-inset)",
+  card: "var(--spacing-card)",
+  section: "var(--spacing-card)",
+  roomy: "var(--spacing-roomy)",
+  block: "var(--spacing-block)",
+  wide: "var(--spacing-wide)",
+  gutter: "max(var(--spacing-card), env(safe-area-inset-left), env(safe-area-inset-right))",
+} as const;
+
+// Use the same steps on a large display, scaling with fitTV and its local type.
+export const tvSpacing = {
+  "--spacing-detail": ".25em",
+  "--spacing-tight": ".5em",
+  "--spacing-item": ".75em",
+  "--spacing-inset": "1em",
+  "--spacing-card": "1.25em",
+  "--spacing-roomy": "1.5em",
+  "--spacing-block": "2em",
+  "--spacing-wide": "2.5em",
+} as const;
+
+export const golden = {
+  color: "var(--colors-ink)",
+  background: "linear-gradient(#ffe785, #ffcb3e 74%, #ffbd2c)",
+  boxShadow: "inset 0 .12em #fff7b0, 0 .2em #dd821b, 0 .35em .6em #d6751833",
+} as const;
+
+export const primaryAction = {
+  ...golden,
+  fontFamily: "var(--display)",
+  fontWeight: "1000",
+  lineHeight: "1.1",
+  letterSpacing: "-.025em",
+  borderRadius: "1em",
+  minHeight: "48px",
+  marginBottom: space.detail,
+} as const;
 
 export const keyframes = defineKeyframes({
   "tile-jump": { to: { transform: "translateY(-11%) rotate(calc(var(--tilt) + 7deg))" } },

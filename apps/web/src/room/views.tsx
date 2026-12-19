@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import type { RoomView } from "@whoswiser/shared";
-import qrcode from "qrcode-generator";
+import { invitationQR } from "./qr";
 import { mascot, wordmark } from "../ui/brand";
 import { subjectIcon } from "../ui/subjects";
 import { VoteSummary } from "./ballot";
@@ -33,12 +33,7 @@ export function Entry({ label, submit, send, code = false }: {
 
 export function Lobby({ room }: { room: RoomView }) {
   const url = location.origin + "/play/" + room.code;
-  const image = useMemo(() => {
-    const qr = qrcode(0, "M");
-    qr.addData(url);
-    qr.make();
-    return qr.createDataURL(8);
-  }, [url]);
+  const image = useMemo(() => invitationQR(url), [url]);
   const { players, voting } = room;
   return <section className="sofa-lobby">
     <div className="sofa-party">{mascot()}<Title />
@@ -54,8 +49,10 @@ export function Lobby({ room }: { room: RoomView }) {
     <div className="sofa-invite">
       <h2>Skanna för att spela och rösta</h2>
       <a href={url} target="_blank" rel="noopener"><img src={image} alt="Gå med i spelet via QR-kod" /></a>
-      <p>Eller öppna <b>{location.host}/play</b></p>
-      <strong>{room.code}</strong>
+      <div className="sofa-manual">
+        <p>Eller öppna <b>{location.host}/play</b></p>
+        <strong>{room.code}</strong>
+      </div>
     </div>
   </section>;
 }

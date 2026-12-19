@@ -27,7 +27,17 @@ function fitTV(root: HTMLElement) {
   if (!(section instanceof HTMLElement)) return;
   section.style.removeProperty("font-size");
   const height = root.clientHeight * .915;
-  const width = root.clientWidth * .95;
+  // A new name or vote can add a row. Scale only the left column in the
+  // two-column lobby so the code stays in the same place while someone scans.
+  const party = section.querySelector<HTMLElement>(".sofa-party");
+  if (party) {
+    party.style.removeProperty("font-size");
+    if (getComputedStyle(section).display === "grid") fitContent(party, height, party.clientWidth);
+  }
+  fitContent(section, height, root.clientWidth * .95);
+}
+
+function fitContent(section: HTMLElement, height: number, width: number) {
   if (section.offsetHeight <= height && section.scrollWidth <= width) return;
   let low = .4, high = 1;
   for (let step = 0; step < 7; step++) {

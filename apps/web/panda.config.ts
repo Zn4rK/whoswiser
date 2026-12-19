@@ -1,5 +1,5 @@
 import { defineConfig } from "@pandacss/dev";
-import { colors, keyframes } from "./src/styles/theme";
+import { colors, keyframes, spacing } from "./src/styles/theme";
 import { landing } from "./src/styles/landing";
 import { base } from "./src/styles/base";
 import { sofa } from "./src/styles/sofa";
@@ -8,6 +8,6 @@ export default defineConfig({
   preflight: false,
   include: ["./src/**/*.{ts,tsx}"],
   outdir: "styled-system",
-  theme: { extend: { tokens: { colors }, keyframes } },
+  theme: { extend: { tokens: { colors, spacing }, keyframes } },
   globalCss: { ...base, ...sofa, ...landing },
 });
