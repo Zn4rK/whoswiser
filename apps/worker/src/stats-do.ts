@@ -1,4 +1,4 @@
-import { DurableObject } from "cloudflare:workers";
+import { SqliteDurableObject } from "durable-db/db";
 import {
   clearQuarantine,
   GameError,
@@ -22,15 +22,18 @@ import { attempt, type Result } from "./result";
  * One shard of the global question statistics (see STATS_SHARDS in env.ts).
  * Each question is one JSON document; the math is in @klokduell/shared.
  */
-export class StatsDO extends DurableObject<Env> {
-  private sql = this.ctx.storage.sql;
+export class StatsDO extends SqliteDurableObject<Env> {
+  migrations = {
+    "0001_stats": { chunks: [[
+      "CREATE TABLE IF NOT EXISTS question_stats (question_id TEXT PRIMARY KEY, stats TEXT NOT NULL)",
+      "CREATE TABLE IF NOT EXISTS report_notes (question_id TEXT NOT NULL, reason TEXT NOT NULL, note TEXT NOT NULL, at INTEGER NOT NULL)",
+    ]] },
+    "0002_notes_by_question": { chunks: [["CREATE INDEX IF NOT EXISTS notes_by_question ON report_notes (question_id, at DESC)"]] },
+  };
 
   constructor(ctx: DurableObjectState, env: Env) {
     super(ctx, env);
-    this.sql.exec(`
-      CREATE TABLE IF NOT EXISTS question_stats (question_id TEXT PRIMARY KEY, stats TEXT NOT NULL);
-      CREATE TABLE IF NOT EXISTS report_notes (question_id TEXT NOT NULL, reason TEXT NOT NULL, note TEXT NOT NULL, at INTEGER NOT NULL);
-    `);
+    ctx.blockConcurrencyWhile(() => this.ensureMigrations());
   }
 
   /** Records an answer and returns the difficulty the player was measured against. */

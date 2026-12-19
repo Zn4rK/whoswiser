@@ -17,6 +17,11 @@ async function boot(): Promise<void> {
   const fonts = installFonts();
   document.title = APP_NAME;
   const root = document.getElementById("app")!;
+  if (!__DEMO__ && ["/play", "/tv", "/host"].includes(location.pathname)) {
+    const { startRoom } = await import("./room");
+    startRoom(root);
+    return;
+  }
   const backend = await createBackend();
   let user: User | null = await backend.currentUser();
   await fonts;

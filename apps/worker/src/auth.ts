@@ -11,7 +11,8 @@ export const signToken = async (userId: string, secret: string) => `${userId}.${
 
 /** Returns the user id, or null when the token is missing or forged. */
 export async function verifyToken(token: string | undefined | null, secret: string): Promise<string | null> {
-  const [userId, given] = token?.split(".") ?? [];
+  if (!token || !/^[a-f0-9-]{36}\.[a-zA-Z0-9_-]{43}$/.test(token)) return null;
+  const [userId, given] = token.split(".");
   if (!userId || !given) return null;
   const expected = await signature(userId, secret);
   if (given.length !== expected.length) return null;

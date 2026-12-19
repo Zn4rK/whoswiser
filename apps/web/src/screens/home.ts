@@ -86,6 +86,9 @@ export async function homeScreen(app: App): Promise<Screen> {
         poolLine,
         h("span.tile-bars", { "aria-hidden": "true" }, [34, 58, 86, 100, 72, 44, 22].map((height) => h("i", { style: { height: `${height}%` } }))),
       ),
+      !app.backend.simulated && h("button.tile.tile--room",
+        { type: "button", onclick: () => location.assign("/host") },
+        h("b.display", "Soffquiz"), h("span", "Visa frågor på tv:n. Alla svarar i mobilen.")),
     ),
     h(
       "button.profile-strip",

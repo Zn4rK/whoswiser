@@ -1,7 +1,18 @@
 import { Hono } from "hono";
+import { bodyLimit } from "hono/body-limit";
 import { ZodError } from "zod";
 import {
   AnswerRequestSchema,
+  CODE_ALPHABET,
+  randomCode,
+  RoomAnswerSchema,
+  RoomCodeSchema,
+  RoomCreateSchema,
+  RoomNextSchema,
+  RoomParticipationSchema,
+  RoomRematchSchema,
+  RoomTicketSchema,
+  RoomVoteRequestSchema,
   GameError,
   HTTP_STATUS,
   PickCategoryRequestSchema,
@@ -17,9 +28,11 @@ import {
 } from "@klokduell/shared";
 import { signToken, verifyToken } from "./auth";
 import { catalog } from "./catalog";
-import { directoryStub, duelStub, setStub, STATS_SHARDS, statsShard, statsStub, userStub, type Env } from "./env";
+import { directoryStub, duelStub, roomStub, setStub, STATS_SHARDS, statsShard, statsStub, userStub, type Env } from "./env";
 import { unwrap } from "./result";
+import { ANSWER_STREAM } from "./record";
 
+export { RoomDO } from "./room-do";
 export { DirectoryDO } from "./directory-do";
 export { LadderDO } from "./ladder-do";
 export { StatsDO } from "./stats-do";
@@ -39,6 +52,16 @@ app.onError((error) => {
   return Response.json({ error: { code: "bad_request", message: "Internal error" } }, { status: 500 });
 });
 app.notFound(() => fail("not_found"));
+
+// All commands are small JSON payloads. Stop oversized requests before parsing them.
+app.use("*", bodyLimit({
+  maxSize: 16 * 1024,
+  onError: () => fail("bad_request", "Request too large"),
+}));
+app.use("*", async (c, next) => {
+  if (!c.env.AUTH_SECRET) return c.json({ error: { code: "bad_request", message: "Missing server configuration" } }, 503);
+  await next();
+});
 
 app.post("/users", async (c) => {
   const { name } = SignUpRequestSchema.parse(await c.req.json());
@@ -80,9 +103,58 @@ app.post("/admin/questions/:id/clear", async (c) => {
   return c.json(await unwrap(statsStub(c.env, id).clear(id)));
 });
 
+// A QR guest needs no permanent user. Tickets never travel in links or Cast messages.
+app.use("/rooms/*", async (c, next) => {
+  c.header("Cache-Control", "private, no-store");
+  await next();
+});
+
+app.get("/rooms/:code/ws", async (c) => {
+  if (c.req.header("Upgrade") !== "websocket") return fail("bad_request", "Expected a WebSocket upgrade");
+  return roomStub(c.env, RoomCodeSchema.parse(c.req.param("code"))).fetch(c.req.raw);
+});
+
+// A host plays under their authenticated account UUID, never a client-supplied ID.
+// The guest ticket schema excludes UUIDs, including in WebSocket commands.
+async function roomSeat(headers: Headers, secret: string): Promise<string | undefined> {
+  const ticket = headers.get("X-Room-Ticket");
+  if (ticket !== null) return RoomTicketSchema.parse(ticket);
+  const bearer = headers.get("Authorization");
+  if (!bearer) return undefined;
+  const id = await verifyToken(bearer.replace(/^Bearer /, ""), secret);
+  if (!id) throw new GameError("unauthorized");
+  return id;
+}
+
+app.get("/rooms/:code", async (c) => {
+  const ticket = await roomSeat(c.req.raw.headers, c.env.AUTH_SECRET);
+  return c.json(await unwrap(roomStub(c.env, RoomCodeSchema.parse(c.req.param("code"))).view(ticket)));
+});
+
+app.post("/rooms/:code/join", async (c) => {
+  const ticket = RoomTicketSchema.parse(c.req.header("X-Room-Ticket"));
+  const { name } = SignUpRequestSchema.parse(await c.req.json());
+  return c.json(await unwrap(roomStub(c.env, RoomCodeSchema.parse(c.req.param("code"))).join(ticket, name)));
+});
+
+app.post("/rooms/:code/vote", async (c) => {
+  const ticket = await roomSeat(c.req.raw.headers, c.env.AUTH_SECRET);
+  if (!ticket) throw new GameError("unauthorized");
+  const { game, ...vote } = RoomVoteRequestSchema.parse(await c.req.json());
+  return c.json(await unwrap(roomStub(c.env, RoomCodeSchema.parse(c.req.param("code"))).vote(ticket, vote, game)));
+});
+
+app.post("/rooms/:code/answer", async (c) => {
+  const ticket = await roomSeat(c.req.raw.headers, c.env.AUTH_SECRET);
+  if (!ticket) throw new GameError("unauthorized");
+  const { index, choice, game } = RoomAnswerSchema.parse(await c.req.json());
+  return c.json(await unwrap(roomStub(c.env, RoomCodeSchema.parse(c.req.param("code"))).answer(ticket, index, choice, game)));
+});
+
 /** Everything below needs a token. WebSockets can't set headers, so `?token=` is accepted too. */
 app.use("*", async (c, next) => {
-  const token = c.req.header("Authorization")?.replace(/^Bearer /, "") ?? c.req.query("token");
+  const socket = c.req.header("Upgrade") === "websocket" && c.req.path.endsWith("/ws");
+  const token = c.req.header("Authorization")?.replace(/^Bearer /, "") ?? (socket ? c.req.query("token") : undefined);
   const userId = await verifyToken(token, c.env.AUTH_SECRET);
   if (!userId) throw new GameError("unauthorized");
   c.set("userId", userId);
@@ -94,6 +166,36 @@ const me = async (c: { env: Env; var: { userId: string } }): Promise<User> => {
   if (!user) throw new GameError("unauthorized", "Unknown user");
   return user;
 };
+
+app.post("/rooms", async (c) => {
+  // Legacy hosts send an empty POST and have no controls for answering.
+  const body = await c.req.text();
+  const { play } = RoomCreateSchema.parse(body ? JSON.parse(body) : {});
+  const [host, blocked] = await Promise.all([me(c), directoryStub(c.env).quarantined()]);
+  for (let attempt = 0; attempt < 5; attempt++) {
+    const code = randomCode(CODE_ALPHABET, 6, () => crypto.getRandomValues(new Uint32Array(1))[0]! / 2 ** 32);
+    const room = await roomStub(c.env, code).create(code, host.id, blocked, play ? host.name : undefined);
+    if (room) return c.json(room);
+  }
+  throw new Error("Unable to allocate a room");
+});
+
+app.post("/rooms/:code/participation", async (c) => {
+  const { play, game, name } = RoomParticipationSchema.parse(await c.req.json());
+  const stub = roomStub(c.env, RoomCodeSchema.parse(c.req.param("code")));
+  return c.json(await unwrap(stub.participation(await me(c), play, game, name)));
+});
+
+app.post("/rooms/:code/rematch", async (c) => {
+  const { game } = RoomRematchSchema.parse(await c.req.json());
+  const stub = roomStub(c.env, RoomCodeSchema.parse(c.req.param("code")));
+  return c.json(await unwrap(stub.rematch(c.var.userId, game, await directoryStub(c.env).quarantined())));
+});
+
+app.post("/rooms/:code/next", async (c) => {
+  const { index, game } = RoomNextSchema.parse(await c.req.json());
+  return c.json(await unwrap(roomStub(c.env, RoomCodeSchema.parse(c.req.param("code"))).next(c.var.userId, index, game)));
+});
 
 app.get("/me", async (c) => c.json(await me(c)));
 app.get("/duels", async (c) => c.json(await userStub(c.env, c.var.userId).listDuels()));
@@ -115,13 +217,11 @@ app.post("/duels/:id/reveal", async (c) => c.json(await unwrap(duelStub(c.env, c
 
 app.post("/duels/:id/answer", async (c) => {
   const request = AnswerRequestSchema.parse(await c.req.json());
-  return c.json(await unwrap(duelStub(c.env, c.req.param("id")).answer(c.var.userId, request)));
+  return unwrap(duelStub(c.env, c.req.param("id")).answer(c.var.userId, request, c.req.header("Accept") === ANSWER_STREAM));
 });
 
 app.post("/duels/:id/rematch", async (c) => {
-  const id = crypto.randomUUID();
-  const code = await directoryStub(c.env).claim(id);
-  return c.json(await unwrap(duelStub(c.env, c.req.param("id")).rematch(c.var.userId, id, code)));
+  return c.json(await unwrap(duelStub(c.env, c.req.param("id")).rematch(c.var.userId)));
 });
 
 app.get("/duels/:id/ws", async (c) => {
@@ -168,7 +268,7 @@ app.post("/pool/sets/:id/reveal", async (c) => {
 app.post("/pool/sets/:id/answer", async (c) => {
   const id = c.req.param("id");
   const request = AnswerRequestSchema.parse(await c.req.json());
-  return c.json(await unwrap(setStub(c.env, id).answer(id, c.var.userId, request)));
+  return unwrap(setStub(c.env, id).answer(id, c.var.userId, request, c.req.header("Accept") === ANSWER_STREAM));
 });
 
 app.get("/pool/sets/:id/result", async (c) => {

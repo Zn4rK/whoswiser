@@ -1,4 +1,4 @@
-import { DurableObject } from "cloudflare:workers";
+import { SqliteDurableObject } from "durable-db/db";
 import {
   answerQuestion,
   GameError,
@@ -12,7 +12,6 @@ import {
   settle,
   viewFor,
   type AnswerRequest,
-  type AnswerResult,
   type DuelState,
   type DuelView,
   type InviteInfo,
@@ -23,7 +22,7 @@ import {
 } from "@klokduell/shared";
 import { bankSv } from "@klokduell/shared/bank";
 import { directoryStub, duelStub, userStub, type Env } from "./env";
-import { peekStats, recordAnswer } from "./record";
+import { answerResponse, peekStats, recordAnswer } from "./record";
 import { attempt, type Result } from "./result";
 
 /**
@@ -31,15 +30,21 @@ import { attempt, type Result } from "./result";
  * The rules live in @klokduell/shared; this class adds persistence, the turn
  * alarm, the per-player index in UserDO and WebSocket fan-out.
  */
-export class DuelDO extends DurableObject<Env> {
-  private sql = this.ctx.storage.sql;
+export class DuelDO extends SqliteDurableObject<Env> {
+  migrations = {
+    "0001_duel": { chunks: [[
+      "CREATE TABLE IF NOT EXISTS duel (id INTEGER PRIMARY KEY CHECK (id = 1), state TEXT NOT NULL)",
+    ]] },
+  };
   private state: DuelState | null = null;
 
   constructor(ctx: DurableObjectState, env: Env) {
     super(ctx, env);
-    this.sql.exec("CREATE TABLE IF NOT EXISTS duel (id INTEGER PRIMARY KEY CHECK (id = 1), state TEXT NOT NULL)");
-    const row = this.sql.exec<{ state: string }>("SELECT state FROM duel").toArray()[0];
-    if (row) this.state = JSON.parse(row.state) as DuelState;
+    ctx.blockConcurrencyWhile(async () => {
+      await this.ensureMigrations();
+      const row = this.sql.exec<{ state: string }>("SELECT state FROM duel WHERE id = 1").toArray()[0];
+      if (row) this.state = JSON.parse(row.state) as DuelState;
+    });
     this.ctx.setWebSocketAutoResponse(new WebSocketRequestResponsePair('{"type":"ping"}', '{"type":"pong"}'));
   }
 
@@ -97,7 +102,7 @@ export class DuelDO extends DurableObject<Env> {
     return this.mutate((state) => revealQuestion(state, this.seat(userId), bankSv, Date.now()), false);
   }
 
-  async answer(userId: string, request: AnswerRequest): Promise<Result<AnswerResult>> {
+  async answer(userId: string, request: AnswerRequest, stream = false): Promise<Result<Response>> {
     const slotOf = () => {
       const seat = seatOf(this.loaded(), userId);
       return seat === null ? undefined : this.loaded().rounds[request.round]?.slots[seat][request.index];
@@ -108,26 +113,30 @@ export class DuelDO extends DurableObject<Env> {
     const round = this.loaded().rounds[request.round]!;
     const question = mustGet(bankSv, result.value.questionId);
     // A retried answer returns the stored result and is not counted twice.
-    result.value.stats = fresh ? await recordAnswer(this.env, userId, question, slotOf()!, "duel") : await peekStats(this.env, question.id);
+    const stats = fresh ? recordAnswer(this.env, userId, question, slotOf()!, "duel") : peekStats(this.env, question.id);
     if (result.value.done) this.ctx.waitUntil(userStub(this.env, userId).addSeen(round.questionIds));
-    return result;
+    return { ok: true, value: await answerResponse(this.ctx, result.value, stats, stream) };
   }
 
   /** Both players asking for a rematch end up in the same new duel. */
-  async rematch(userId: string, newId: string, newCode: string): Promise<Result<DuelView>> {
-    const state = this.loaded();
+  async rematch(userId: string): Promise<Result<DuelView>> {
     const seat = attempt(() => this.seat(userId));
     if (!seat.ok) return seat;
-    if (!state.rematchId) {
-      if (state.players.length < 2) return { ok: false, code: "bad_request", message: "No opponent to rematch" };
+    const state = this.loaded();
+    if (state.players.length < 2) return { ok: false, code: "bad_request", message: "No opponent to rematch" };
+    // Keep a second request from allocating another code while the first awaits the new duel.
+    const rematchId = state.rematchId ?? await this.ctx.blockConcurrencyWhile(async () => {
+      const newId = crypto.randomUUID();
+      const newCode = await directoryStub(this.env).claim(newId);
       const challenger = state.players[seat.value]!;
       const opponent = state.players[seat.value === 0 ? 1 : 0]!;
       await duelStub(this.env, newId).create(newId, newCode, [challenger, opponent]);
       state.rematchId = newId;
       state.updatedAt = Date.now();
       await this.commit();
-    }
-    return (await duelStub(this.env, state.rematchId).view(userId)) as Result<DuelView>;
+      return newId;
+    });
+    return (await duelStub(this.env, rematchId).view(userId)) as Result<DuelView>;
   }
 
   /** WebSocket upgrade (already authenticated by the router). Hibernates between messages. */
@@ -139,11 +148,11 @@ export class DuelDO extends DurableObject<Env> {
     return new Response(null, { status: 101, webSocket: pair[0] });
   }
 
-  webSocketMessage(): void {
+  async webSocketMessage(): Promise<void> {
     // Pings are answered by the auto-response without waking the object.
   }
 
-  webSocketClose(ws: WebSocket, code: number): void {
+  async webSocketClose(ws: WebSocket, code: number): Promise<void> {
     ws.close(code === 1005 || code === 1006 ? 1000 : code);
   }
 

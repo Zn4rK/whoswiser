@@ -1,0 +1,65 @@
+# Android
+
+Native Kotlin och Jetpack Compose, Android 8 (API 26) eller senare. Appen använder samma Worker och frågor som iOS och webbklienten. Arbetsnamnet finns i `app/src/main/res/values/styles.xml`. Gradle hämtar ugglan och Nunito med licens från `../../brand` vid bygget.
+
+## Bygg och kör lokalt
+
+Öppna `apps/android` i Android Studio med JDK 17 eller 21 och Android SDK 35. Ange sökvägen till SDK med `ANDROID_HOME` eller i `local.properties`. Från repots rot, kör `npm ci`, `npm run build` och `npm run dev:worker`. Kör följande i en annan terminal.
+
+```sh
+cd apps/android
+./gradlew :app:assembleDebug :app:testDebugUnitTest
+./gradlew :app:installDebug
+```
+
+Appen använder [den publika Workern](https://klokduell.eagerpatch.workers.dev/) och Cast-ID `DF92C4B2`. Välj `http://10.0.2.2:8787` i Android-emulatorn för att testa mot utvecklingsdatorn. Vid byte av server döljs Cast-knappen eftersom mottagaren söker rum på den publika adressen. För en fysisk mobil eller spel över flera enheter måste alla nå samma adress. Välj **Byt server** på namnsidan eller under **Profil**. Varje adress får ett separat gästkonto. Lokal HTTP är tillåten i debugversionen. Använd HTTPS vid distribution.
+
+## Spela
+
+* **Ny duell** skapar en duell. Dela länken eller ange koden under **Ange duellkod**. Djuplänken `klokduell://join/ABCDE` fyller i koden automatiskt. Spelarna väljer kategori varannan rond. Efter sex ronder kan de begära revansch.
+* **Mot alla** ger en omgång med tio frågor. Välj samma kategori igen för att fortsätta en pausad omgång. Efter varje svar går det att läsa källan och rapportera frågan.
+* **Soffquiz** låter dig leda och spela samtidigt. Nya rum har **Jag spelar också** aktiverat med ditt profilnamn. Slå av reglaget i lobbyn om du bara vill leda spelet. Du kan även slå på det när du återvänder till ett äldre rum som ännu inte startat. Tryck på **Visa på tv** för helskärm med skärmspegling eller **Välj tv** om Google Cast är konfigurerat. Gästerna skannar QR-koden med mobilkameran och svarar i webbläsaren. Tryck på start när alla är med. Öppna Soffquiz igen för att återvända till det senaste rummet.
+
+I lobbyn kan du välja **Byt namn** för att spela under ett annat namn i rummet. Profilnamnet är oförändrat. Välj **Rösta** för att föreslå antal frågor, ämnen eller båda. Välj ett förslag eller skriv ett eget antal inom intervallet som visas. Du kan välja upp till tre ämnen eller **Blandat**. Tryck på **Spara röst** för att skicka ditt val. Ändra en sparad röst med **Ändra** eller välj **Rensa** och sedan **Ta bort röst**. Lobbyn och helskärmsvyn visar löpande vilket antal och vilka ämnen som leder. Utan röster blir det tio blandade frågor.
+
+När du spelar som värd trycker du på ett av de fyra svaren i appen. Du ser genast om du svarade rätt. Cast-tv:n visar bara antal svar tills alla svarat eller tiden gått ut. Efter ditt svar kan du läsa en förklaring, se svårighetsgrad och öppna källan om den finns. När frågan är klar visas hur många som hade rätt, varje deltagares svar och den aktuella ställningen. I helskärm väljer du **Allas svar** för att visa detaljerna. Du styr när nästa fråga börjar.
+
+Efter resultatet öppnar **Spela igen** en ny omgång i samma rum. Alla spelare stannar kvar med sina namn. Poäng och röster nollställs och ni kan rösta igen utan att skanna QR-koden på nytt. Detta fungerar även i helskärm. Välj **Skapa nytt rum** i värdvyn för en ny kod och en tom deltagarlista.
+
+## Helskärm och skärmspegling
+
+Välj **Visa på tv** i Soffquiz. Har du en version med direktstöd för Cast finns samma vy under **Helskärm för skärmspegling**. Du kan köra quizet i helskärm på telefonen eller visa det på en större skärm.
+
+1. Anslut telefonen och tv:n till samma wifi. I [Google Home](https://support.google.com/chromecast/answer/6059461?hl=sv) håller du inne tv:ns ruta och väljer **Casta** och **Casta skärmen**. Välj gärna bara quizappen så att andra appar förblir privata.
+2. Gå tillbaka till quizet och välj **Öppna helskärm**. Vrid gärna telefonen till liggande läge. Appen visar QR-kod, frågor, nedräkning och resultat i en lokal Android-vy. Du startar spelet och går vidare mellan frågorna direkt i vyn.
+3. Använd bakåtknappen eller krysset för att återgå till värdvyn. Avsluta själva speglingen i Google Home.
+
+Vid spegling ser alla din skärm. Du kan svara direkt i helskärm. Vyn döljer ditt val och visar rätt svar först vid facit. Om du går tillbaka till den vanliga värdvyn kan andra se din återkoppling. Helskärmsläget håller telefonens skärm vaken och återanvänder rummets anslutning. Det startar ingen spegling automatiskt.
+
+## Google Cast och distribution
+
+Mottagaren `DF92C4B2` är publicerad utan kataloglistning. Anslut mobilen och en tv med Google Cast till samma wifi. Välj **Soffquiz → Välj tv**. Du behöver inte registrera tv:ns serienummer.
+
+För en annan server, registrera en [Custom Web Receiver](https://developers.google.com/cast/docs/registration) med adressen `https://<server>/tv?cast=1` för den Worker som appen ska använda. Bygg med den publika adressen och Googles åttasiffriga hexadecimala app-id. Följande värden är exempel.
+
+```sh
+./gradlew :app:assembleRelease -PquizOrigin=https://quiz.example.org -PcastAppId=ABC12345
+```
+
+För en egen mottagare går det också att ange dessa två parametrar med `:app:installDebug`. Knappen **Välj tv** öppnar Cast-väljaren. När en tv är ansluten kan du slå av eller på **Tv-ljud**. Ljudet är på från början. Vid anslutning, återanslutning, byte av rum och ändrat ljud skickar appen bara den publika rumskoden och ljudinställningen på kanalen `urn:x-cast:se.klokduell.room`, exempelvis `{"code":"ABC234","sound":true}`. Utan app-id finns lokal helskärm med skärmspegling kvar. Releasebygget behöver signeras för distribution.
+
+## Anslutning i Soffquiz
+
+Appen skapar och återupptar rum via HTTP. När spelledaren visar rummet använder `RoomSocket.kt` en WebSocket till `/api/rooms/:code/ws` med värdens token i Authorization-huvudet. Servern skickar aktuellt läge och ändringar. Värdens egna svar och kommandot för nästa fråga använder samma anslutning. Deltagande, namnbyte, sparade röster och omspel skickas via HTTP. Vid avbrott kan appen skicka samma svar över HTTP med värdens token. Nedräkningen sker på telefonen. I en inaktiv lobby skickas inga återkommande anrop. Anslutningen stängs när appen går till bakgrunden, värden lämnar vyn eller spelet avslutas. Vid omspel återansluter appen till samma kod med ett nytt omgångsnummer. Sena uppdateringar från en tidigare omgång ignoreras.
+
+Vid anslutningsfel hämtar appen en ögonblicksbild via HTTP per misslyckat försök och väntar 2, 4, 8, 16 och därefter 32 sekunder före återanslutning. Det går att styra quizet via HTTP under avbrottet. Om ett skickat kommando saknar bekräftelse hämtas rumsläget på nytt innan värden kan kontrollera vilken fråga som är aktiv.
+
+## Snabba svar i dueller och Mot alla
+
+När du väljer kategori i en duell öppnas första frågan direkt om servern bekräftar att du ska spela. I Mot alla startar eller återupptar du en omgång direkt när du väljer ett ämne eller Blandat. En uppdatering i bakgrunden startar aldrig din tur. Ämneskortet visas fram till serverns starttid, normalt efter 650 ms. När du trycker på ett svar låses valet och markeras i gult. Rätt och fel visas med färg, symbol och olika vibrationer på enheter som stöder det. Alternativen ligger kvar i samma ordning.
+
+Bara svarsanropen för dessa två lägen begär `application/x-ndjson`. Första raden visar facit och låser upp nästa fråga. Statistik kan komma på en andra rad, som bara uppdaterar den aktuella frågan. Vid avbrott före facit kan du skicka samma val igen. Om statistik saknas efter facit skickar appen inget nytt svar. Servern kan även skicka ett vanligt JSON-svar. `AnswerStreamTest` täcker fördröjd och utebliven statistik samt JSON-svar och fel.
+
+## Implementation
+
+`Models.kt` avkodar spelkontraktet med Kotlin serialization. `Api.kt` skickar förfrågningar på en I/O-tråd. `Game.kt` hanterar navigering, sessioner och låser första svaret vid omförsök. Duellvyerna hämtar ändringar när appen är i förgrunden. Klockan använder serverns tidsskillnad och Androids monotona klocka, även när en pågående fråga öppnas igen. Gästtoken lagras i appens privata inställningar. En rensning av appdata tar bort tillgången till profilen.

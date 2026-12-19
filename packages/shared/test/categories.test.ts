@@ -106,7 +106,7 @@ describe("loading a big bank", () => {
     const viaSchema = rows.map((row) => QuestionSchema.parse(row));
     expect(bankSv.all).toStrictEqual(viaSchema);
     // Every shipped row takes the quick path: none needs the schema to be let in.
-    const strict = vi.spyOn(QuestionSchema, "_parse");
+    const strict = vi.spyOn(QuestionSchema, "safeParse");
     loadBank(rows);
     expect(strict).not.toHaveBeenCalled();
     loadBank([{ ...(rows[0] as object), evidence: "E" }]); // editorial data is the schema's business

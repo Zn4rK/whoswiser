@@ -1,5 +1,5 @@
-import type { App, Screen } from "../app";
-import { avatar, button, iconButton, mark } from "../ui/components";
+import type { App, Nav, Screen } from "../app";
+import { avatar, button, iconButton, mark, toast } from "../ui/components";
 import { h, icons } from "../ui/dom";
 import { haptic } from "../ui/haptics";
 import { animate, countUp, ease } from "../ui/motion";
@@ -9,10 +9,9 @@ import { playScreen } from "./play";
 
 /** The picker chooses one of three categories; the tapped colour floods into the first question. */
 export async function pickScreen(app: App, [id = ""]: string[]): Promise<Screen> {
-  const duel = await app.backend.getDuel(id);
+  const [duel, profile] = await Promise.all([app.backend.getDuel(id), app.backend.profile()]);
   if (duel.action !== "pick") return (app.go(`duel/${id}`, { kind: "none" }), { el: h("section.screen") });
   // Your own record per category makes the pick tactical.
-  const profile = await app.backend.profile();
   const record = (category: string) => {
     const mine = profile.categories.find((c) => c.category === category);
     if (!mine || mine.answered === 0) return "Nytt för dig";
@@ -29,8 +28,13 @@ export async function pickScreen(app: App, [id = ""]: string[]): Promise<Screen>
           if (busy) return;
           busy = true;
           haptic("tap");
-          await app.backend.pickCategory(id, category);
-          app.go(`play/${id}`, { flood: categoryColor(category) });
+          try {
+            const picked = await app.backend.pickCategory(id, category);
+            if (el.isConnected) app.go(`play/${id}`, { flood: categoryColor(category), duel: picked });
+          } catch {
+            busy = false;
+            if (el.isConnected) toast("Det gick inte att välja kategori. Försök igen.");
+          }
         },
       },
       h("b.display", category),
@@ -49,15 +53,15 @@ export async function pickScreen(app: App, [id = ""]: string[]): Promise<Screen>
     el,
     entered() {
       cards.forEach((card, i) =>
-        void animate(card, [{ opacity: 0, transform: `translateX(${i % 2 ? 60 : -60}px) rotate(${i % 2 ? 5 : -5}deg)` }, { opacity: 1, transform: "none" }], { duration: 720, delay: 120 + i * 100, easing: ease.spring }),
+        void animate(card, [{ opacity: 0, transform: `translateX(${i % 2 ? 24 : -24}px)` }, { opacity: 1, transform: "none" }], { duration: 230, delay: i * 35, easing: ease.spring }),
       );
     },
   };
 }
 
 /** A duel round: three questions on the category's stage. */
-export async function duelPlayScreen(app: App, [id = ""]: string[]): Promise<Screen> {
-  const duel = await app.backend.getDuel(id);
+export async function duelPlayScreen(app: App, [id = ""]: string[], _: URLSearchParams, nav: Nav): Promise<Screen> {
+  const duel = nav.duel?.id === id ? nav.duel : await app.backend.getDuel(id);
   if (duel.action !== "play") return (app.go(duel.action === "pick" ? `pick/${id}` : `duel/${id}`, { kind: "none" }), { el: h("section.screen") });
   const round = duel.rounds[duel.round]!;
   return playScreen(app, {

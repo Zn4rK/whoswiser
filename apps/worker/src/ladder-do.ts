@@ -1,4 +1,4 @@
-import { DurableObject } from "cloudflare:workers";
+import { SqliteDurableObject } from "durable-db/db";
 import { MIN_ANSWERS_TO_RANK, percentileAmong } from "@klokduell/shared";
 import type { Env } from "./env";
 
@@ -12,15 +12,17 @@ export interface LadderEntry {
  * A single instance with every player's skill per category, so a profile can say
  * how the player compares with everyone else. Only real players are in it.
  */
-export class LadderDO extends DurableObject<Env> {
-  private sql = this.ctx.storage.sql;
+export class LadderDO extends SqliteDurableObject<Env> {
+  migrations = {
+    "0001_ladder": { chunks: [[
+      "CREATE TABLE IF NOT EXISTS skills (user_id TEXT NOT NULL, category TEXT NOT NULL, theta REAL NOT NULL, answers INTEGER NOT NULL, PRIMARY KEY (user_id, category))",
+      "CREATE INDEX IF NOT EXISTS skills_by_category ON skills (category, answers)",
+    ]] },
+  };
 
   constructor(ctx: DurableObjectState, env: Env) {
     super(ctx, env);
-    this.sql.exec(`
-      CREATE TABLE IF NOT EXISTS skills (user_id TEXT NOT NULL, category TEXT NOT NULL, theta REAL NOT NULL, answers INTEGER NOT NULL, PRIMARY KEY (user_id, category));
-      CREATE INDEX IF NOT EXISTS skills_by_category ON skills (category, answers);
-    `);
+    ctx.blockConcurrencyWhile(() => this.ensureMigrations());
   }
 
   put(userId: string, entry: LadderEntry): void {

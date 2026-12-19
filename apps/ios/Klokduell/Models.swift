@@ -1,0 +1,178 @@
+import Foundation
+
+// Wire types follow packages/shared/src/contract.ts. Scores and winners use the player's seat.
+struct Player: Decodable { let id: String; let name: String }
+struct Session: Decodable { let user: Player; let token: String }
+struct Invite: Decodable {
+    let code, duelId, hostName: String
+    let joinable, yours: Bool
+}
+
+enum Winner: Decodable, Equatable {
+    case draw, seat(Int)
+    init(from decoder: Decoder) throws {
+        let c = try decoder.singleValueContainer()
+        if let n = try? c.decode(Int.self) { self = .seat(n) }
+        else if try c.decode(String.self) == "draw" { self = .draw }
+        else { throw DecodingError.dataCorruptedError(in: c, debugDescription: "Invalid winner") }
+    }
+}
+
+enum Mark: String, Decodable { case right, wrong }
+
+struct Duel: Decodable, Identifiable {
+    struct Slot: Decodable {
+        let topic: String?
+        let you, them: Mark?
+    }
+    struct Round: Decodable {
+        let category: String
+        let questions: [Slot]
+    }
+    enum Action: String, Decodable { case pick, play, wait, done }
+    let id, code, status: String
+    let action: Action
+    let players: [Player]
+    let you, round, totalRounds: Int
+    let rounds: [Round]
+    let scores: [Int]
+    let winner: Winner?
+    let forfeited: Bool
+    let categoryChoices: [String]
+    let deadline: Double?
+    let rematchId: String?
+    var opponent: String? { players.count == 2 ? players[1 - you].name : nil }
+    var score: String { "\(scores[you])–\(scores[1 - you])" }
+    var mine: Bool { action == .play || action == .pick }
+    var statusLine: String {
+        switch action {
+        case .pick, .play: "Din tur"
+        case .wait: opponent == nil ? "Väntar på en vän" : "Väntar på svar"
+        case .done:
+            switch winner {
+            case .draw: "Oavgjort"
+            case .seat(let n): n == you ? "Du vann!" : "\(opponent ?? "Din vän") vann"
+            case nil: "Ingen gick med"
+            }
+        }
+    }
+}
+
+struct Question: Decodable {
+    let round, index, total: Int
+    let category, topic, question: String
+    let options: [String]
+    let startsAt, timeLimitMs, serverNow: Double
+}
+
+struct Verdict: Decodable {
+    struct Source: Decodable { let title, url: String }
+    struct Opponent: Decodable { let choice: Int? }
+    struct Stats: Decodable { let correctShare: Double?; let difficulty: String }
+    let questionId: String
+    let correct, timedOut, done: Bool
+    let correctChoice: Int
+    let elapsedMs: Double
+    let explanation: String?
+    let source: Source?
+    let opponent: Opponent?
+    let stats: Stats?
+}
+
+struct ReportResult: Decodable { let accepted: Bool }
+struct Pool: Decodable {
+    struct Shelf: Decodable {
+        let category: String?
+        let setsPlayed, setsTotal: Int
+    }
+    let mixed: Shelf
+    let categories: [Shelf]
+}
+struct PoolNext: Decodable {
+    struct Ticket: Decodable { let setId: String; let number, answered, questionCount: Int }
+    let ticket: Ticket?
+}
+struct Standing: Decodable {
+    struct Entry: Decodable {
+        let question, correctAnswer: String
+        let you: Mark
+        let correctShare: Double
+    }
+    let number, score, players, rank: Int
+    let timeMs: Double
+    let category: String?
+    let percentile: Double?
+    let distribution: [Int]
+    let questions: [Entry]
+}
+struct Profile: Decodable {
+    struct Category: Decodable {
+        let category: String
+        let answered, correct, level: Int
+        let skill, avgMs: Double
+        let percentile: Double?
+        var record: String {
+            answered == 0 ? "Nytt för dig" : "\(percent(Double(correct) / Double(answered))) rätt • \(answered) svar"
+        }
+    }
+    struct Tally: Decodable { let answered, correct: Int }
+    struct Scopes: Decodable { let local, global: Tally }
+    let name: String
+    let answered, correct: Int
+    let strongest, weakest: String?
+    let categories: [Category]
+    let scopes: Scopes
+}
+struct Room: Decodable {
+    enum Phase: String, Decodable { case lobby, question, reveal, finished }
+    struct Guest: Decodable { let name: String; let score: Int; let choice: Int? }
+    struct Voting: Decodable {
+        struct Leader: Decodable { let category: String; let votes: Int }
+        struct Ballot: Decodable { let categories: [String]; let count: Int? }
+        let categories: [String]
+        let counts: [Int]
+        let leaders: [Leader]
+        let voters, maxCount: Int
+        let mine: Ballot?
+        var summary: String {
+            leaders.isEmpty ? "Blandat" : leaders.prefix(3).map { "\($0.category) (\($0.votes))" }.joined(separator: " · ")
+        }
+    }
+    struct Details: Decodable {
+        let explanation: String?
+        let source: Verdict.Source?
+        let difficulty: String?
+        var level: String? {
+            guard let difficulty else { return nil }
+            return ["easy": "Lätt", "medium": "Medel", "hard": "Svår"][difficulty]
+        }
+    }
+    let code: String
+    let phase: Phase
+    let game: Int?
+    var gameNumber: Int { game ?? 1 }
+    let index, total, answered: Int
+    let players: [Guest]
+    let question: Question?
+    let correctChoice: Int?
+    let you: String?
+    let choice: Int?
+    let yourAnswerCorrect: Bool?
+    let details: Details?
+    let voting: Voting?
+    let serverNow: Double
+    var myScore: Int { players.first { $0.name == you }?.score ?? 0 }
+    var questionCount: String { total == 1 ? "1 fråga" : "\(total) frågor" }
+    var numberCorrect: Int { players.filter { $0.choice != nil && $0.choice == correctChoice }.count }
+    func answerText(for guest: Guest) -> String {
+        guard let choice = guest.choice, let question, question.options.indices.contains(choice) else {
+            return "Inget svar"
+        }
+        return "\(["A","B","C","D"][choice]) · \(question.options[choice])"
+    }
+}
+
+func percent(_ share: Double) -> String { "\(Int((share * 100).rounded())) %" }
+func seconds(_ ms: Double) -> String {
+    (ms / 1000).formatted(.number.locale(Locale(identifier: "sv_SE")).precision(.fractionLength(1))) + " s"
+}

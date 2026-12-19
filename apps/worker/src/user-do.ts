@@ -1,4 +1,4 @@
-import { DurableObject } from "cloudflare:workers";
+import { SqliteDurableObject } from "durable-db/db";
 import {
   applyAnswer,
   buildProfile,
@@ -27,24 +27,25 @@ export interface AnswerLog {
 }
 
 /** One per player: profile, an index of their duels, seen questions, finished pool sets, every answer and the skill per category. */
-export class UserDO extends DurableObject<Env> {
-  private sql = this.ctx.storage.sql;
+export class UserDO extends SqliteDurableObject<Env> {
+  migrations = {
+    "0001_user": { chunks: [[
+      "CREATE TABLE IF NOT EXISTS profile (id TEXT PRIMARY KEY, name TEXT NOT NULL, created_at INTEGER NOT NULL)",
+      "CREATE TABLE IF NOT EXISTS duels (duel_id TEXT PRIMARY KEY, view TEXT NOT NULL, updated_at INTEGER NOT NULL)",
+      "CREATE TABLE IF NOT EXISTS seen (question_id TEXT PRIMARY KEY)",
+      "CREATE TABLE IF NOT EXISTS pool_played (set_id TEXT PRIMARY KEY, finished_at INTEGER NOT NULL)",
+      "CREATE TABLE IF NOT EXISTS pool_started (set_id TEXT PRIMARY KEY, started_at INTEGER NOT NULL)",
+      "CREATE TABLE IF NOT EXISTS answers (id INTEGER PRIMARY KEY AUTOINCREMENT, question_id TEXT NOT NULL, category TEXT NOT NULL, scope TEXT NOT NULL, correct INTEGER NOT NULL, ms INTEGER NOT NULL, mode TEXT NOT NULL, at INTEGER NOT NULL)",
+      "CREATE INDEX IF NOT EXISTS answers_by_question ON answers (question_id)",
+      "CREATE TABLE IF NOT EXISTS skills (category TEXT PRIMARY KEY, theta REAL NOT NULL, answers INTEGER NOT NULL, correct INTEGER NOT NULL, total_ms INTEGER NOT NULL)",
+      "CREATE TABLE IF NOT EXISTS reports (question_id TEXT PRIMARY KEY, reason TEXT NOT NULL, note TEXT NOT NULL, at INTEGER NOT NULL)",
+    ]] },
+    "0002_duels_by_update": { chunks: [["CREATE INDEX IF NOT EXISTS duels_by_update ON duels (updated_at DESC)"]] },
+  };
 
   constructor(ctx: DurableObjectState, env: Env) {
     super(ctx, env);
-    this.sql.exec(`
-      CREATE TABLE IF NOT EXISTS profile (id TEXT PRIMARY KEY, name TEXT NOT NULL, created_at INTEGER NOT NULL);
-      CREATE TABLE IF NOT EXISTS duels (duel_id TEXT PRIMARY KEY, view TEXT NOT NULL, updated_at INTEGER NOT NULL);
-      CREATE TABLE IF NOT EXISTS seen (question_id TEXT PRIMARY KEY);
-      CREATE TABLE IF NOT EXISTS pool_played (set_id TEXT PRIMARY KEY, finished_at INTEGER NOT NULL);
-      CREATE TABLE IF NOT EXISTS pool_started (set_id TEXT PRIMARY KEY, started_at INTEGER NOT NULL);
-      CREATE TABLE IF NOT EXISTS answers (
-        id INTEGER PRIMARY KEY AUTOINCREMENT, question_id TEXT NOT NULL, category TEXT NOT NULL, scope TEXT NOT NULL,
-        correct INTEGER NOT NULL, ms INTEGER NOT NULL, mode TEXT NOT NULL, at INTEGER NOT NULL);
-      CREATE INDEX IF NOT EXISTS answers_by_question ON answers (question_id);
-      CREATE TABLE IF NOT EXISTS skills (category TEXT PRIMARY KEY, theta REAL NOT NULL, answers INTEGER NOT NULL, correct INTEGER NOT NULL, total_ms INTEGER NOT NULL);
-      CREATE TABLE IF NOT EXISTS reports (question_id TEXT PRIMARY KEY, reason TEXT NOT NULL, note TEXT NOT NULL, at INTEGER NOT NULL);
-    `);
+    ctx.blockConcurrencyWhile(() => this.ensureMigrations());
   }
 
   create(user: User): User {

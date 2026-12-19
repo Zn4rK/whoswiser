@@ -3,6 +3,7 @@
   "name": "klokduell",
   "main": "src/index.ts",
   "compatibility_date": "2025-09-01",
+  "compatibility_flags": ["nodejs_compat"],
   // The web client is served from the same origin; /api/* always reaches the Worker first.
   "assets": {
     "directory": "../web/dist",
@@ -11,6 +12,7 @@
   },
   "durable_objects": {
     "bindings": [
+      { "name": "ROOM", "class_name": "RoomDO" },
       { "name": "USER", "class_name": "UserDO" },
       { "name": "DUEL", "class_name": "DuelDO" },
       { "name": "SET", "class_name": "SetDO" },
@@ -22,8 +24,7 @@
   // SQLite-backed Durable Objects: the only database in the prototype.
   "migrations": [
     { "tag": "v1", "new_sqlite_classes": ["UserDO", "DuelDO", "SetDO", "DirectoryDO"] },
-    { "tag": "v2", "new_sqlite_classes": ["StatsDO", "LadderDO"] }
-  ],
-  // Dev defaults only. Production: `wrangler secret put AUTH_SECRET` and `wrangler secret put ADMIN_TOKEN`.
-  "vars": { "AUTH_SECRET": "dev-only-secret-change-me", "ADMIN_TOKEN": "dev-only-admin-token" }
+    { "tag": "v2", "new_sqlite_classes": ["StatsDO", "LadderDO"] },
+    { "tag": "v3", "new_sqlite_classes": ["RoomDO"] }
+  ]
 }

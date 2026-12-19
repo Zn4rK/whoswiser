@@ -13,6 +13,9 @@ import type {
   User,
 } from "@klokduell/shared";
 
+/** An optional second line can supply statistics after the verdict is already on screen. */
+export type PlayResult = AnswerResult & { statsUpdate?: Promise<AnswerResult["stats"]> };
+
 /**
  * Everything the UI needs from a game server. RemoteBackend maps each method
  * to one endpoint of the contract; LocalBackend runs the same rules in the browser.
@@ -30,7 +33,7 @@ export interface Backend {
   joinDuel(code: string): Promise<DuelView>;
   pickCategory(duelId: string, category: string): Promise<DuelView>;
   revealQuestion(duelId: string): Promise<QuestionView>;
-  answerQuestion(duelId: string, answer: AnswerRequest): Promise<AnswerResult>;
+  answerQuestion(duelId: string, answer: AnswerRequest): Promise<PlayResult>;
   rematch(duelId: string): Promise<DuelView>;
   /** Calls back when a duel (or, with null, any of the player's duels) may have changed. */
   watch(duelId: string | null, onChange: () => void): () => void;
@@ -40,7 +43,7 @@ export interface Backend {
   /** The next set in a category; without one, the next mixed set. */
   poolNext(category?: string): Promise<PoolNext>;
   poolReveal(setId: string): Promise<QuestionView>;
-  poolAnswer(setId: string, answer: AnswerRequest): Promise<AnswerResult>;
+  poolAnswer(setId: string, answer: AnswerRequest): Promise<PlayResult>;
   poolResult(setId: string): Promise<PoolResult>;
 
   /** Flags a question the player has answered. One report per question. */

@@ -1,10 +1,11 @@
-import type { AnswerRequest, AnswerResult, Mark, QuestionView, ReportRequest, ReportResult } from "@klokduell/shared";
+import { TOPIC_INTRO_MS, type AnswerRequest, type AnswerResult, type Mark, type QuestionView, type ReportRequest, type ReportResult } from "@klokduell/shared";
 import type { App, Screen } from "../app";
 import { touchPoint } from "../app";
+import type { PlayResult } from "../backend/types";
 import { avatar, button, iconButton } from "../ui/components";
 import { h, icons, svg } from "../ui/dom";
 import { haptic } from "../ui/haptics";
-import { animate, burst, ease, sleep } from "../ui/motion";
+import { animate, burst, ease, reducedMotion } from "../ui/motion";
 import { categoryColor } from "../ui/theme";
 import { openReportSheet } from "./report";
 
@@ -17,7 +18,7 @@ export interface PlaySource {
   color: string;
   opponentName?: string;
   reveal(): Promise<QuestionView>;
-  answer(request: AnswerRequest): Promise<AnswerResult>;
+  answer(request: AnswerRequest): Promise<PlayResult>;
   report(request: ReportRequest): Promise<ReportResult>;
   /** Label on the button after the last question. */
   finishLabel: string;
@@ -69,15 +70,21 @@ export function playScreen(app: App, source: PlaySource): Screen {
   );
 
   /** Lights the stage in a new colour, spreading from where the thumb last was. */
-  async function relight(color: string): Promise<void> {
+  function relight(color: string, intro: boolean) {
     if (color === stageColor) return;
+    if (!intro) {
+      stageColor = color;
+      el.style.setProperty("--stage", color);
+      return;
+    }
     const { x, y } = touchPoint();
     const flood = h("div.play-flood", { style: { background: color } });
     el.prepend(flood);
-    await animate(flood, [{ clipPath: `circle(0px at ${x}px ${y}px)` }, { clipPath: `circle(140% at ${x}px ${y}px)` }], { duration: 520 });
-    stageColor = color;
-    el.style.setProperty("--stage", color);
-    flood.remove();
+    void animate(flood, [{ clipPath: `circle(0px at ${x}px ${y}px)` }, { clipPath: `circle(140% at ${x}px ${y}px)` }], { duration: 180 }).then(() => {
+      stageColor = color;
+      el.style.setProperty("--stage", color);
+      flood.remove();
+    });
   }
 
   function buildTopic(text: string, meta: string) {
@@ -112,18 +119,20 @@ export function playScreen(app: App, source: PlaySource): Screen {
   }
 
   async function ask(view: QuestionView): Promise<AnswerResult> {
-    const received = performance.now();
-    const clockStart = received + Math.max(0, view.startsAt - view.serverNow);
-    const until = (beforeStart: number) => sleep(Math.max(0, clockStart - beforeStart - performance.now()));
-
-    await relight(categoryColor(view.category));
+    if (!alive) throw new Error("left");
+    // A resumed question has already spent some of its time on the server.
+    const lead = view.startsAt - view.serverNow;
+    const clockStart = performance.now() + lead;
+    const intro = lead >= TOPIC_INTRO_MS && !reducedMotion();
+    relight(categoryColor(view.category), intro);
+    el.scrollTop = 0;
     body.replaceChildren();
     [...pips.children].forEach((pip, i) => pip.classList.toggle("is-current", i === view.index));
 
     const topic = buildTopic(view.topic, `Fråga ${view.index + 1} av ${view.total}`);
     const timerFill = h("i");
     const timer = h("div.timer", { role: "timer", "aria-label": "Tid kvar" }, timerFill);
-    const status = h("div.play-status", timer);
+    const status = h("div.play-status", { role: "status" }, timer);
     const length = view.question.length;
     const question = h(`p.question.question--${length <= 42 ? "short" : length <= 80 ? "medium" : "long"}`, view.question);
     const answers = view.options.map((text) => h("button.btn.answer", { type: "button", disabled: true }, h("span", text), h("span.answer-tail")));
@@ -131,43 +140,48 @@ export function playScreen(app: App, source: PlaySource): Screen {
     const after = h("div.after");
     body.append(topic.small, status, question, h("div.answers", slots), after);
 
-    // 1. The topic lands word by word.
-    void animate(topic.meta, [{ opacity: 0, transform: "translateY(8px)" }, { opacity: 0.86, transform: "none" }], { duration: 400, delay: 80 });
-    topic.words.forEach((word, i) =>
-      void animate(word, [{ transform: "translateY(115%) rotate(7deg)" }, { transform: "none" }], { duration: 760, delay: 140 + i * 110, easing: ease.spring }),
-    );
-    void animate(topic.rule, [{ transform: "scaleX(0)" }, { transform: "scaleX(1)" }], { duration: 520, delay: 420 + topic.words.length * 110, easing: ease.soft });
-
-    // 2. It settles into the header and the question takes the stage.
-    await until(1000);
-    if (!alive) throw new Error("left");
-    const from = topic.big.getBoundingClientRect();
-    const to = topic.small.getBoundingClientRect();
-    void animate(topic.meta, [{ opacity: 0.86 }, { opacity: 0 }], { duration: 160 });
-    void animate(
-      topic.big,
-      [{ transform: "none" }, { transform: `translate(${to.left - from.left}px, ${to.top - from.top}px) scale(${topic.scale})` }],
-      { duration: 620, easing: ease.soft },
-    ).then(() => {
-      topic.small.style.visibility = "visible";
+    // Schedule everything against one clock. Entrance effects must release the
+    // answer buttons before the first possible tap, including on slow frames.
+    const budget = clockStart - performance.now() - 35;
+    const entrances: Animation[] = [];
+    if (intro && budget > 100) {
+      const from = topic.big.getBoundingClientRect();
+      const to = topic.small.getBoundingClientRect();
+      const land = `translate(${to.left - from.left}px, ${to.top - from.top}px) scale(${topic.scale})`;
+      void animate(topic.meta, [{ opacity: 0.86 }, { opacity: 0 }], { duration: budget * 0.12, delay: budget * 0.30 });
+      topic.words.forEach((word, i) => {
+        void animate(word, [{ transform: "translateY(105%) rotate(5deg)" }, { transform: "none" }], {
+          duration: budget * 0.23, delay: budget * 0.12 * i / topic.words.length, easing: ease.spring,
+        });
+      });
+      void animate(topic.rule, [{ transform: "scaleX(0)" }, { transform: "scaleX(1)" }], { duration: budget * 0.2, delay: budget * 0.14 });
+      void animate(topic.big, [{ transform: "none" }, { transform: land }], { duration: budget * 0.39, delay: budget * 0.36, easing: ease.soft });
+      const enter = (node: HTMLElement, delay: number) => {
+        entrances.push(node.animate(
+          [{ opacity: 0, transform: "translateY(12px)" }, { opacity: 1, transform: "none" }],
+          { duration: budget * 0.24, delay: budget * delay, easing: ease.glide, fill: "backwards" },
+        ));
+      };
+      enter(question, 0.56);
+      enter(timer, 0.62);
+      answers.forEach((answer, i) => enter(answer, 0.64 + i * 0.04));
+    } else {
       topic.big.remove();
-    });
-    void animate(question, [{ opacity: 0, transform: "translateY(18px)" }, { opacity: 1, transform: "none" }], { duration: 460, delay: 300 });
-    answers.forEach((answer, i) =>
-      void animate(answer, [{ opacity: 0, transform: "translateY(44px) scale(0.92)" }, { opacity: 1, transform: "none" }], { duration: 640, delay: 430 + i * 75, easing: ease.spring }),
-    );
-    void animate(timer, [{ opacity: 0 }, { opacity: 1 }], { duration: 300, delay: 500 });
+      topic.small.style.visibility = "visible";
+    }
 
-    // 3. The clock starts exactly when the server says so.
-    await until(0);
+    const wait = clockStart - performance.now();
+    if (wait > 0) await new Promise<void>((resolve) => later(resolve, wait));
     if (!alive) throw new Error("left");
-    const elapsed = Math.max(0, performance.now() - clockStart);
-    const remaining = Math.max(0, view.timeLimitMs - elapsed);
+    entrances.forEach((animation) => animation.cancel());
+    topic.big.remove();
+    topic.small.style.visibility = "visible";
+    const remaining = Math.max(0, view.timeLimitMs - Math.max(0, performance.now() - clockStart));
     const drain = timerFill.animate([{ transform: `scaleX(${remaining / view.timeLimitMs})` }, { transform: "scaleX(0)" }], { duration: remaining, fill: "both" });
     const hurry = timerFill.animate([{ background: "#fff" }, { background: "#fff", offset: 0.72 }, { background: "var(--sun)" }], { duration: remaining, fill: "both" });
-    [3000, 2000, 1000].forEach((left) => later(() => haptic("tick"), remaining - left));
+    for (const left of [3000, 2000, 1000]) if (remaining > left) later(() => haptic("tick"), remaining - left);
 
-    const choice = await new Promise<number | null>((resolve) => {
+    const choice = remaining === 0 ? null : await new Promise<number | null>((resolve) => {
       later(() => resolve(null), remaining);
       answers.forEach((answer, i) => {
         answer.disabled = false;
@@ -185,7 +199,8 @@ export function playScreen(app: App, source: PlaySource): Screen {
 
     const result = await source.answer({ round: view.round, index: view.index, choice });
     if (!alive) throw new Error("left");
-    await showOutcome(result, choice, { answers, slots, status, timer, after }, view);
+    if (result.timedOut && choice !== null) answers[choice]!.classList.remove("is-picked");
+    await showOutcome(result, result.timedOut ? null : choice, { answers, slots, status, after }, view);
     return result;
   }
 
@@ -193,12 +208,11 @@ export function playScreen(app: App, source: PlaySource): Screen {
     answers: HTMLButtonElement[];
     slots: HTMLElement[];
     status: HTMLElement;
-    timer: HTMLElement;
     after: HTMLElement;
   }
 
-  async function showOutcome(result: AnswerResult, choice: number | null, parts: Parts, view: QuestionView): Promise<void> {
-    const { answers, slots, status, timer, after } = parts;
+  async function showOutcome(result: PlayResult, choice: number | null, parts: Parts, view: QuestionView): Promise<void> {
+    const { answers, slots, status, after } = parts;
     const correct = answers[result.correctChoice]!;
     const tail = (answer: HTMLElement) => answer.querySelector(".answer-tail")!;
     haptic(result.correct ? "right" : "wrong");
@@ -208,14 +222,14 @@ export function playScreen(app: App, source: PlaySource): Screen {
     correct.classList.add("is-right");
     const check = h("span.answer-icon", svg(icons.check, 3.2));
     tail(correct).append(check);
-    void animate(check, [{ transform: "scale(0) rotate(-40deg)" }, { transform: "none" }], { duration: 560, easing: ease.spring });
-    void animate(correct, [{ transform: "scale(1)" }, { transform: "scale(1.045)" }, { transform: "scale(1)" }], { duration: 520, easing: ease.glide });
+    void animate(check, [{ transform: "scale(0.8) rotate(-12deg)" }, { transform: "none" }], { duration: 170, easing: ease.spring });
+    void animate(correct, [{ transform: "scale(1)" }, { transform: "scale(1.045)" }, { transform: "scale(1)" }], { duration: 200, easing: ease.glide });
 
     if (choice !== null && !result.correct) {
       const picked = answers[choice]!;
       picked.classList.replace("is-picked", "is-wrong");
       tail(picked).append(h("span.answer-icon", svg(icons.cross, 3.2)));
-      void animate(picked, { transform: ["translateX(0)", "translateX(-9px)", "translateX(8px)", "translateX(-5px)", "translateX(3px)", "translateX(0)"] }, { duration: 420 });
+      void animate(picked, { transform: ["translateX(0)", "translateX(-9px)", "translateX(8px)", "translateX(-5px)", "translateX(3px)", "translateX(0)"] }, { duration: 200 });
     }
     if (result.correct) {
       const box = correct.getBoundingClientRect();
@@ -230,16 +244,15 @@ export function playScreen(app: App, source: PlaySource): Screen {
       h("b", result.correct ? "Rätt!" : result.timedOut ? "Tiden är ute" : "Fel"),
       result.timedOut ? null : h("span", `${seconds} s`),
     );
-    void animate(timer, [{ opacity: 1 }, { opacity: 0 }], { duration: 160 });
-    status.append(stamp);
-    void animate(stamp, [{ opacity: 0, transform: "scale(1.7) rotate(8deg)" }, { opacity: 1, transform: "none" }], { duration: 520, easing: ease.spring });
+    status.replaceChildren(stamp);
+    void animate(stamp, [{ transform: "scale(1.12) rotate(4deg)" }, { transform: "none" }], { duration: 175, easing: ease.spring });
 
     const pip = pips.children[view.index];
     pip?.classList.remove("is-current");
     pip?.classList.add(result.correct ? "is-right" : "is-wrong");
     if (result.correct) {
       scoreEl.textContent = String(Number(scoreEl.textContent) + 1);
-      void animate(scoreEl, [{ transform: "translateY(70%) scale(0.6)", opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 520, easing: ease.spring });
+      void animate(scoreEl, [{ transform: "scale(1.3)" }, { transform: "none" }], { duration: 185, easing: ease.spring });
     }
 
     // The opponent's pick, when they have already played this question.
@@ -248,21 +261,21 @@ export function playScreen(app: App, source: PlaySource): Screen {
       const chip = avatar(source.opponentName, 30);
       chip.setAttribute("aria-label", `${source.opponentName} svarade detta`);
       tail(answers[theirs]!).prepend(chip);
-      void animate(chip, [{ transform: "scale(0)" }, { transform: "none" }], { duration: 520, delay: 380, easing: ease.spring });
+      void animate(chip, [{ transform: "scale(0.8)" }, { transform: "none" }], { duration: 170, easing: ease.spring });
     }
 
     // Clear away the options nobody chose, making room for the fact and its source.
-    await sleep(700);
     const keep = new Set([result.correctChoice, choice, theirs]);
     await Promise.all(
       slots.map((slot, i) => {
         if (keep.has(i)) return null;
         const height = slot.offsetHeight;
         slot.style.overflow = "hidden";
-        return animate(slot, [{ height: `${height}px`, paddingBottom: "16px", opacity: 1 }, { height: "0px", paddingBottom: "0px", opacity: 0 }], { duration: 420, easing: ease.glide });
+        return animate(slot, [{ height: `${height}px`, paddingBottom: "16px", opacity: 1 }, { height: "0px", paddingBottom: "0px", opacity: 0 }], { duration: 140, easing: ease.glide });
       }),
     );
 
+    if (!alive) throw new Error("left");
     const next = button(result.done ? source.finishLabel : "Nästa fråga", () => {});
     // Every fact can be checked and every question can be flagged, but neither shouts.
     const fact = result.explanation ? h("p.fact", result.explanation) : null;
@@ -275,22 +288,27 @@ export function playScreen(app: App, source: PlaySource): Screen {
       flag.disabled = true;
       flag.lastElementChild!.textContent = "Rapporterad";
     });
-    after.append(...[fact, statRow(result), h("div.after-links", origin, flag), next].filter((node) => node !== null));
-    [...after.children].forEach((child, i) =>
-      void animate(child, [{ opacity: 0, transform: "translateY(22px)" }, { opacity: 1, transform: "none" }], { duration: 520, delay: i * 70, easing: ease.soft }),
-    );
-    await new Promise<void>((resolve) => next.addEventListener("click", () => resolve(), { once: true }));
+    const links = h("div.after-links", origin, flag);
+    after.append(...[fact, statRow(result), links, next].filter((node) => node !== null));
+    void animate(after, [{ transform: "translateY(6px)" }, { transform: "none" }], { duration: 120 });
+    void result.statsUpdate?.then((stats) => {
+      if (!stats || !alive || next.disabled || !after.isConnected) return;
+      const row = statRow({ ...result, stats });
+      if (row) {
+        after.querySelector(".stat")?.remove();
+        links.before(row);
+      }
+    });
+    await new Promise<void>((resolve) => next.addEventListener("click", () => {
+      next.disabled = true;
+      resolve();
+    }, { once: true }));
     haptic("tap");
-    if (result.done) return;
-    const leaving = body.animate([{ opacity: 1, transform: "none" }, { opacity: 0, transform: "translateY(-18px)" }], { duration: 220, easing: ease.in });
-    await leaving.finished;
-    body.replaceChildren();
-    leaving.cancel();
   }
 
   async function run(): Promise<void> {
     try {
-      for (;;) {
+      while (alive) {
         const result = await ask(await source.reveal());
         if (result.done) break;
       }

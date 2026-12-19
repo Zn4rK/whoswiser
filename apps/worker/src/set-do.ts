@@ -1,4 +1,4 @@
-import { DurableObject } from "cloudflare:workers";
+import { SqliteDurableObject } from "durable-db/db";
 import {
   answeredCount,
   answerPoolQuestion,
@@ -11,7 +11,6 @@ import {
   newPoolRun,
   revealPoolQuestion,
   type AnswerRequest,
-  type AnswerResult,
   type PoolEntry,
   type PoolResult,
   type PoolRun,
@@ -21,7 +20,7 @@ import {
 import { bankSv } from "@klokduell/shared/bank";
 import { catalog } from "./catalog";
 import { userStub, type Env } from "./env";
-import { peekStats, recordAnswer } from "./record";
+import { answerResponse, peekStats, recordAnswer } from "./record";
 import { attempt, type Result } from "./result";
 
 /**
@@ -29,17 +28,19 @@ import { attempt, type Result } from "./result";
  * computed from. The object is addressed by the set id, and a category set's id
  * starts with the category, so mixed and category sets can never share an object.
  */
-export class SetDO extends DurableObject<Env> {
-  private sql = this.ctx.storage.sql;
+export class SetDO extends SqliteDurableObject<Env> {
+  migrations = {
+    "0001_set": { chunks: [[
+      "CREATE TABLE IF NOT EXISTS runs (user_id TEXT PRIMARY KEY, run TEXT NOT NULL)",
+      "CREATE TABLE IF NOT EXISTS results (user_id TEXT PRIMARY KEY, score INTEGER NOT NULL, time_ms INTEGER NOT NULL, marks TEXT NOT NULL)",
+      "CREATE INDEX IF NOT EXISTS results_rank ON results (score DESC, time_ms ASC)",
+      "CREATE TABLE IF NOT EXISTS question_right (idx INTEGER PRIMARY KEY, players INTEGER NOT NULL)",
+    ]] },
+  };
 
   constructor(ctx: DurableObjectState, env: Env) {
     super(ctx, env);
-    this.sql.exec(`
-      CREATE TABLE IF NOT EXISTS runs (user_id TEXT PRIMARY KEY, run TEXT NOT NULL);
-      CREATE TABLE IF NOT EXISTS results (user_id TEXT PRIMARY KEY, score INTEGER NOT NULL, time_ms INTEGER NOT NULL, marks TEXT NOT NULL);
-      CREATE INDEX IF NOT EXISTS results_rank ON results (score DESC, time_ms ASC);
-      CREATE TABLE IF NOT EXISTS question_right (idx INTEGER PRIMARY KEY, players INTEGER NOT NULL);
-    `);
+    ctx.blockConcurrencyWhile(() => this.ensureMigrations());
   }
 
   progress(setId: string, userId: string): number {
@@ -63,7 +64,7 @@ export class SetDO extends DurableObject<Env> {
     });
   }
 
-  async answer(setId: string, userId: string, request: AnswerRequest): Promise<Result<AnswerResult>> {
+  async answer(setId: string, userId: string, request: AnswerRequest, stream = false): Promise<Result<Response>> {
     let fresh = false;
     const result = attempt(() => {
       const set = this.set(setId);
@@ -77,8 +78,8 @@ export class SetDO extends DurableObject<Env> {
     if (!result.ok) return result;
     const { answered, slot } = result.value;
     const question = mustGet(bankSv, answered.questionId);
-    answered.stats = fresh ? await recordAnswer(this.env, userId, question, slot, "pool") : await peekStats(this.env, question.id);
-    return { ok: true, value: answered };
+    const stats = fresh ? recordAnswer(this.env, userId, question, slot, "pool") : peekStats(this.env, question.id);
+    return { ok: true, value: await answerResponse(this.ctx, answered, stats, stream) };
   }
 
   /** Only real, finished runs count. A player who is first is simply alone until others play. */

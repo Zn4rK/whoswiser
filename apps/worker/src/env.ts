@@ -2,11 +2,13 @@ import { hashSeed } from "@klokduell/shared";
 import type { DirectoryDO } from "./directory-do";
 import type { DuelDO } from "./duel-do";
 import type { LadderDO } from "./ladder-do";
+import type { RoomDO } from "./room-do";
 import type { SetDO } from "./set-do";
 import type { StatsDO } from "./stats-do";
 import type { UserDO } from "./user-do";
 
 export interface Env {
+  ROOM: DurableObjectNamespace<RoomDO>;
   USER: DurableObjectNamespace<UserDO>;
   DUEL: DurableObjectNamespace<DuelDO>;
   SET: DurableObjectNamespace<SetDO>;
@@ -33,3 +35,4 @@ export const directoryStub = (env: Env) => env.DIRECTORY.get(env.DIRECTORY.idFro
 export const statsShard = (env: Env, shard: number) => env.STATS.get(env.STATS.idFromName(`shard-${shard}`));
 export const statsStub = (env: Env, questionId: string) => statsShard(env, hashSeed(questionId) % STATS_SHARDS);
 export const ladderStub = (env: Env) => env.LADDER.get(env.LADDER.idFromName("ladder"));
+export const roomStub = (env: Env, code: string) => env.ROOM.get(env.ROOM.idFromName(code));

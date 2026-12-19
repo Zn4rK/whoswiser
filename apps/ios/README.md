@@ -1,0 +1,78 @@
+# Klokduell för iOS
+
+SwiftUI för iPhone och iPad från iOS 17. Öppna `Klokduell.xcodeproj` i Xcode 16.2 eller senare och välj schemat `Klokduell`. Projektet hämtar [Google Cast för iOS](https://developers.google.com/cast/docs/ios_sender) via Swift Package Manager. Arbetsnamnet i gränssnittet följer `CFBundleDisplayName`.
+
+## Starta lokalt
+
+Appen använder [den publika Workern](https://klokduell.eagerpatch.workers.dev/) och Cast-ID `DF92C4B2`. Välj Run i Xcode. Gästtoken lagras i nyckelringen per serveradress.
+
+För en lokal testserver, kör `npm ci`, `npm run build` och `npm run dev:worker` i repots rot. Ange följande i `apps/ios/Local.xcconfig` för simulatorn.
+
+```xcconfig
+API_ORIGIN = http:/$()/127.0.0.1:8787
+CAST_APP_ID =
+```
+
+- Utmana en vän, dela webblänken eller ange en femteckenskod. Formuläret tar också emot en inklistrad länk. En installerad app kan öppnas direkt med `klokduell://join/ABCDE`.
+- I **Mot alla** kan du spela blandade frågor eller välja ämne. Välj samma ämne igen för att fortsätta ett påbörjat set.
+- Tryck på din avatar för att se statistiken och öva på ett ämne.
+- I **Soffquiz** leder du spelet. Gästerna använder sina kameror och svarar i webbläsaren.
+
+## Svar i duell och Mot alla
+
+Efter kategorivalet går spelaren direkt till första frågan om servern ger klartecken och duellen fortfarande är öppen på skärmen. Motspelaren öppnar sin egen rond när det är dags. Introduktionen följer serverns starttid, normalt efter 650 ms.
+
+Ett tryck låser valet, markerar knappen och ger en lätt vibration på enheter med haptik. När facit kommer byter knapparna färg och symbol på plats. Rätt, fel och timeout har olika haptik.
+
+Appen begär `application/x-ndjson` för svaren i dessa två spellägen. Första raden innehåller facit och aktiverar nästa fråga direkt. Andra raden kan fylla på med statistik. Om den saknas, kommer sent eller hör till en annan fråga behåller appen facit. Vid avbrott före facit kan spelaren skicka samma val igen. Äldre servrar som returnerar ett enda JSON-svar fungerar också.
+
+## Visa Soffquiz på tv
+
+Du leder quizet och spelar med ditt profilnamn i samma app. Välj **Byt namn** i lobbyn för att använda ett annat namn på 1–16 tecken i just det här rummet. Namnet följer med vid omspel och din profil behåller sitt vanliga namn. Vill du enbart vara spelledare kan du slå av **Jag spelar också** i lobbyn. Valet går att ändra tills du startar. Låt de andra spelarna skanna QR-koden med sina mobilkameror.
+
+I lobbyn kan alla spelare rösta på antal frågor, ämnen eller båda. Välj ett förslag eller ange **Eget antal** inom intervallet som visas. Välj upp till tre ämnen eller **Blandat** för hela frågebanken. Tryck på **Spara min röst** för att skicka valen. Du kan ändra rösten eller välja **Rensa** och **Ta bort min röst** fram till start. Lobbyn visar löpande vilket antal och vilka ämnen som leder. Utan röster får ni tio blandade frågor.
+
+Tryck på ett svar på din egen skärm. Du får direkt veta om du svarade rätt och ser en kort förklaring med svårighetsgrad och källänk när uppgifterna finns. När alla svarat eller tiden gått ut ser ni hur många som svarade rätt och varje spelares svar, poäng eller uteblivna svar. Tryck på **Nästa fråga** när alla är redo.
+
+Välj **Spela igen** från slutresultatet för att återgå till lobbyn med samma spelare, rumskod och tv. Ni börjar om på noll poäng och kan rösta på nytt. Vill du byta grupp kan du välja **Skapa nytt rum** i värdvyn.
+
+- **Google Cast** – anslut mobilen och tv:n till samma wifi och tryck på **Välj tv med Google Cast**. Mottagaren `DF92C4B2` är publicerad utan kataloglistning. Du behöver inte registrera tv:ns serienummer. Knappen visas när ett Cast-ID är konfigurerat. Om en Cast-session redan finns visar den det aktuella rummet. Ljudeffekterna på tv:n är på från början. Tryck på högtalaren bredvid Cast-knappen för att stänga av eller slå på dem.
+- **AirPlay** – anslut telefon och Apple TV eller AirPlay-kompatibel tv till samma wifi. Öppna Kontrollcenter och välj **Skärmdubblering**. Välj tv:n och återgå till appen.
+- **HDMI** – anslut telefonen eller surfplattan till tv:n med rätt adapter och välj motsvarande HDMI-ingång.
+
+För AirPlay och HDMI, tryck på **Visa i helskärm** och vrid telefonen på sidan. Slå av stående riktningslås om bilden inte följer med. Helskärmen har QR-kod, nedräkning, fyra svar i ett rutnät, poäng och knappar för att starta och gå vidare. Du kan svara även här. Helskärmen visar att svaret är låst och väntar med facit och förklaring tills frågan stängs. Välj **Alla svar** för att visa sammanställningen. Knappen uppe till vänster återgår till värdvyn i samma rum. Appen håller skärmen vaken i helskärm tills du lämnar vyn eller går till en annan app. Tänk på att skärmdubblering visar hela mobilskärmen, även tryck och aviseringar.
+
+## Uppdateringar i Soffquiz
+
+Värden skapar eller återupptar ett rum via HTTP. När vyn är aktiv öppnar appen en WebSocket mot `/api/rooms/:code/ws` med gästtoken i Authorization-huvudet. Över samma anslutning kommer rumsuppdateringar och värden skickar både svar och kommandot för nästa fråga. Om ett svar saknar bekräftelse efter två sekunder försöker appen via HTTP med exakt samma frågenummer och val. Klockan räknar ned lokalt från serverns tidsstämpel. Appen skickar inga periodiska frågor till servern under en fungerande anslutning.
+
+Anslutningen stängs när appen lämnar förgrunden, värden lämnar vyn eller spelet tar slut. Vid avbrott försöker appen på nytt efter 1, 2, 4, 8, 16 och därefter 30 sekunder. Medan anslutningen ligger nere hämtas rummet via HTTP vid varje nytt försök. Värden kan då även gå vidare via HTTP.
+
+Appen sparar rumskoden även på slutskärmen. Vid omspel anropar den `POST /api/rooms/:code/rematch` och öppnar åter WebSocket-anslutningen till samma rum. Spelets nummer följer med vid omspel, deltagande, röstning, svar och byte av fråga. Fördröjda uppdateringar från föregående spel ignoreras.
+
+## Delad server och Chromecast
+
+Vid byte av server, sätt en adress som både mobilerna och tv:n kan nå. Skapa `apps/ios/Local.xcconfig` för lokala inställningar. Exempelvärdena nedan behöver ersättas med er HTTPS-adress och ert registrerade Cast-ID. Xcode tolkar `//` som kommentar i en xcconfig, därav den tomma variabeln mellan snedstrecken.
+
+```xcconfig
+API_ORIGIN = https:/$()/quiz.example.org
+CAST_APP_ID = ABCD1234
+```
+
+Registrera en Custom Web Receiver med adressen `https://quiz.example.org/tv?cast=1` i [Cast Developer Console](https://cast.google.com/publish/). Bygg om efter ändringen. Med ett Cast-ID visas Cast-knappen i rummet. Den använder [en egen kanal](https://developers.google.com/cast/docs/ios_sender/advanced) med namnrymden `urn:x-cast:se.klokduell.room`. Bara den publika rumskoden och ljudvalet skickas till tv:n, även vid återanslutning. Helskärmsläget i appen fungerar även utan Cast-ID. Välj ditt utvecklarteam och en egen appidentifierare i Xcode innan du installerar på en fysisk iPhone.
+
+## Testa
+
+Starta en separat lokal Worker med testdata på port 8787. Kör Product → Test i Xcode eller följande kommando härifrån med en installerad simulator.
+
+```sh
+xcodebuild -project Klokduell.xcodeproj -scheme Klokduell \
+  -configuration Debug -destination 'platform=iOS Simulator,name=iPhone 16 Pro' \
+  -parallel-testing-enabled NO test
+```
+
+Testet skapar en ny lokal spelare, kontrollerar att svaret ligger kvar på samma plats i Mot alla och går vidare till fråga två. Det öppnar profilen och kontrollerar att en duell startar direkt efter kategorivalet.
+
+I Soffquiz provar testet att slå av och på värdens deltagande, rösta på eget antal och Blandat, ta bort rösten och välja ett ämne med två frågor. Det ansluter en gäst, provar ett upptaget namn och byter sedan värdens namn. Det besvarar frågor i både liggande helskärm och stående värdvy, kontrollerar att värdens privata återkoppling hålls borta från helskärmen och att sammanställningen visas efteråt. Slutligen startar värden ett omspel med fem frågor, samma namn och samma gäst i samma rum.
+
+Se skärmbilder i testresultatets bilagor. Testläget är begränsat till Debug i simulatorn, använder loopback och lämnar din vanliga spelare i nyckelringen orörd. Testa själva Cast-anslutningen och ljudvalet med den publika servern och en fysisk Cast-enhet på samma wifi som telefonen.

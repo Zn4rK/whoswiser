@@ -1,0 +1,261 @@
+import { ANSWER_TIME_MS } from "./config";
+import type { RoomView, RoomVote, User } from "./contract";
+import { GameError } from "./errors";
+import { mustGet, type Bank, type Question } from "./questions";
+import { difficultyLabel, seedDifficulty } from "./rating";
+import { shuffled, type Rng } from "./rng";
+import { MIXED_CATEGORY, selectRound } from "./select";
+
+export const ROOM_QUESTIONS = 10;
+export const ROOM_LIFETIME_MS = 4 * 60 * 60 * 1000;
+
+interface Participant {
+  /** Guests use 64 hex digits. Only a verified bearer can supply a host UUID. */
+  ticket: string;
+  name: string;
+  score: number;
+  choice: number | null;
+  vote?: RoomVote;
+}
+
+export interface Room {
+  code: string;
+  host: string;
+  hostName?: string;
+  /** Rooms saved before rematches are still playing their first game. */
+  game?: number;
+  expiresAt: number;
+  players: Participant[];
+  /** Lobby only. Older rooms retain their original question list without voting. */
+  voting?: { categories: string[]; counts: number[]; maxCount: number; blocked: string[] };
+  /** A snapshot keeps ongoing games stable across deployments. */
+  questions: (Pick<Question, "category" | "question" | "topic" | "options" | "answer">
+    & Pick<RoomView, "details">)[];
+  index: number;
+  startsAt: number;
+}
+
+function pickQuestions(bank: Bank, blocked: Set<string>, rng: Rng, count: number, categories: string[]) {
+  // Deal one question per winning category per pass. Exhaust the other winners
+  // before drawing from the rest of the bank if a small category runs out.
+  const pools = categories.map((name) =>
+    shuffled((bank.byCategory.get(name) ?? []).filter((q) => !blocked.has(q.id)), rng),
+  );
+  const ids: string[] = [];
+  while (ids.length < count && pools.some((pool) => pool.length)) {
+    for (const pool of pools) {
+      const q = pool.pop();
+      if (q) ids.push(q.id);
+      if (ids.length === count) break;
+    }
+  }
+  if (ids.length < count) {
+    const filter = { used: new Set(ids), seen: new Set<string>(), blocked };
+    ids.push(...selectRound(bank, MIXED_CATEGORY, filter, rng, count - ids.length));
+  }
+  return ids.map((id) => {
+    const q = mustGet(bank, id);
+    const order = shuffled([0, 1, 2, 3], rng);
+    return {
+      category: q.category, topic: q.topic, question: q.question,
+      options: order.map((i) => q.options[i]!), answer: order.indexOf(q.answer),
+      details: {
+        explanation: q.explanation ?? null, source: q.source ?? null,
+        difficulty: difficultyLabel(seedDifficulty(q.difficulty)),
+      },
+    };
+  });
+}
+
+export function createRoom(code: string, host: string, bank: Bank, blocked: Set<string>, rng: Rng, now: number): Room {
+  const questions = pickQuestions(bank, blocked, rng, ROOM_QUESTIONS, []);
+  const eligible = bank.categories.filter((name) => name !== MIXED_CATEGORY &&
+    bank.byCategory.get(name)?.some((q) => !blocked.has(q.id)));
+  const quarantined = [...blocked].filter((id) => bank.byId.has(id));
+  const maxCount = Math.min(bank.all.length - quarantined.length, Math.floor(ROOM_LIFETIME_MS / ANSWER_TIME_MS));
+  const voting = {
+    categories: [MIXED_CATEGORY, ...shuffled(eligible, rng)],
+    counts: [5, 10, 15, 20].filter((count) => count <= maxCount),
+    maxCount, blocked: quarantined,
+  };
+  return { code, host, game: 1, expiresAt: now + ROOM_LIFETIME_MS, players: [], voting, questions, index: -1, startsAt: 0 };
+}
+
+function phase(room: Room, now: number): RoomView["phase"] {
+  if (room.index < 0) return "lobby";
+  if (room.index >= room.questions.length) return "finished";
+  if (now >= room.startsAt + ANSWER_TIME_MS || room.players.every((p) => p.choice !== null)) return "reveal";
+  return "question";
+}
+
+/** Reset the game in place so every connected screen and guest ticket stays in the room. */
+export function rematchRoom(
+  room: Room, host: string, previousGame: number, bank: Bank, blocked: Set<string>, rng: Rng, now: number,
+): boolean {
+  if (host !== room.host) throw new GameError("unauthorized");
+  const game = room.game ?? 1;
+  const current = phase(room, now);
+  if (game > 1 && previousGame === game - 1 && current === "lobby") return false;
+  if (previousGame !== game) throw new GameError("wrong_question");
+  if (current !== "finished") throw new GameError("not_your_turn");
+  const fresh = createRoom(room.code, host, bank, blocked, rng, now);
+  fresh.game = game + 1;
+  fresh.players = room.players.map(({ name, ticket }) => ({ name, ticket, score: 0, choice: null }));
+  Object.assign(room, fresh);
+  return true;
+}
+
+function checkName(room: Room, ticket: string, name: string) {
+  const key = (s: string) => s.normalize("NFC").toLowerCase();
+  if (room.players.some((p) => p.ticket !== ticket && key(p.name) === key(name))) {
+    throw new GameError("bad_request", "Namnet är upptaget. Välj ett annat.");
+  }
+}
+
+export function joinRoom(room: Room, ticket: string, name: string): boolean {
+  if (room.players.some((p) => p.ticket === ticket)) return false;
+  if (room.index !== -1) throw new GameError("not_your_turn", "Spelet har redan börjat.");
+  if (room.players.length >= 100) throw new GameError("duel_full", "Rummet är fullt.");
+  checkName(room, ticket, name);
+  room.players.push({ ticket, name, score: 0, choice: null });
+  return true;
+}
+
+export function setHostParticipation(room: Room, host: User, play: boolean, name?: string): boolean {
+  if (host.id !== room.host) throw new GameError("unauthorized");
+  if (room.index !== -1) throw new GameError("not_your_turn", "Spelet har redan börjat.");
+  const index = room.players.findIndex((player) => player.ticket === host.id);
+  if (play) {
+    const alias = name ?? room.hostName ?? host.name;
+    const current = room.players[index];
+    if (current) {
+      if (current.name === alias) return false;
+      checkName(room, host.id, alias);
+      current.name = alias;
+    } else joinRoom(room, host.id, alias);
+    room.hostName = alias;
+    return true;
+  }
+  if (index === -1) return false;
+  room.players.splice(index, 1);
+  return true;
+}
+
+export function voteRoom(room: Room, ticket: string, { categories, count }: RoomVote): boolean {
+  const player = room.players.find((p) => p.ticket === ticket);
+  if (!player) throw new GameError("unauthorized");
+  const ballot = room.voting;
+  if (room.index !== -1 || !ballot) throw new GameError("not_your_turn");
+  if (categories.length > 3 || new Set(categories).size !== categories.length ||
+    (categories.length > 1 && categories.includes(MIXED_CATEGORY)) ||
+    categories.some((name) => !ballot.categories.includes(name)) ||
+    (count !== null && (!Number.isInteger(count) || count < 1 || count > ballot.maxCount))) throw new GameError("bad_request");
+  const previous = player.vote;
+  if (!categories.length && count === null) {
+    if (!previous) return false;
+    delete player.vote;
+  } else {
+    if (previous?.count === count && previous.categories.length === categories.length &&
+      categories.every((name) => previous.categories.includes(name))) return false;
+    player.vote = { categories: [...categories], count };
+  }
+  return true;
+}
+
+/** Use the same result for the live preview and the final draw. */
+function tally(room: Room): Pick<RoomView, "total" | "voting"> {
+  if (room.index !== -1 || !room.voting) return { total: room.questions.length };
+  const { categories, counts, maxCount } = room.voting;
+  const byCategory = new Map<string, number>();
+  const byCount = new Map<number, number>();
+  let voters = 0;
+  for (const { vote } of room.players) {
+    if (!vote) continue;
+    voters++;
+    for (const name of vote.categories) byCategory.set(name, (byCategory.get(name) ?? 0) + 1);
+    if (vote.count !== null) byCount.set(vote.count, (byCount.get(vote.count) ?? 0) + 1);
+  }
+  // Stable sort breaks category ties in the room's persisted random order.
+  const ranked = categories.map((category) => ({ category, votes: byCategory.get(category) ?? 0 }))
+    .filter((entry) => entry.votes > 0).sort((a, b) => b.votes - a.votes);
+  const leaders = ranked[0]?.category === MIXED_CATEGORY ? ranked.slice(0, 1)
+    : ranked.filter((entry) => entry.category !== MIXED_CATEGORY).slice(0, 3);
+  const total = [...byCount.keys()].sort((a, b) =>
+    byCount.get(b)! - byCount.get(a)! ||
+    Math.abs(a - ROOM_QUESTIONS) - Math.abs(b - ROOM_QUESTIONS) || a - b,
+  )[0] ?? ROOM_QUESTIONS;
+  return { total, voting: { categories, counts, maxCount, leaders, voters, mine: null } };
+}
+
+export function roomAnswer(room: Room, ticket: string, index: number, choice: number, now: number): boolean {
+  const player = room.players.find((p) => p.ticket === ticket);
+  if (!player) throw new GameError("unauthorized");
+  if (room.index !== index) throw new GameError("wrong_question");
+  if (player.choice === choice) return false;
+  if (phase(room, now) !== "question" || player.choice !== null) throw new GameError("no_open_question");
+  player.choice = choice;
+  return true;
+}
+
+/** Post points only after a reveal so the public standings don't give away the answer. */
+function point(room: Room, player: Participant): number {
+  return Number(player.choice === room.questions[room.index]?.answer);
+}
+
+export function advanceRoom(room: Room, host: string, index: number, now: number, draw?: { bank: Bank; rng: Rng }): void {
+  if (host !== room.host) throw new GameError("unauthorized");
+  if (room.index !== index) throw new GameError("wrong_question");
+  if (!room.players.length) throw new GameError("bad_request", "Vänta på en spelare.");
+  const current = phase(room, now);
+  if (current === "finished" || current === "question") throw new GameError("not_your_turn");
+  if (current === "lobby" && room.voting) {
+    const { total, voting } = tally(room);
+    const categories = voting!.leaders.map((entry) => entry.category).filter((name) => name !== MIXED_CATEGORY);
+    if (categories.length || total !== room.questions.length) {
+      if (!draw) throw new Error("Starting a voted room requires a question bank");
+      room.questions = pickQuestions(draw.bank, new Set(room.voting.blocked), draw.rng, total, categories);
+    }
+    delete room.voting;
+    for (const player of room.players) delete player.vote;
+  }
+  for (const player of room.players) {
+    player.score += point(room, player);
+    player.choice = null;
+  }
+  room.index++;
+  room.startsAt = now;
+}
+
+/** Reuse the same sorted board for all screens without copying another player's answer. */
+export function roomPersonalView(room: Room, view: RoomView, me?: Participant): RoomView {
+  const q = room.questions[room.index];
+  const { details: _private, voting, ...common } = view;
+  return {
+    ...common, you: me?.name ?? null, choice: me?.choice ?? null,
+    yourAnswerCorrect: me?.choice == null ? null : me.choice === q?.answer,
+    ...(voting ? { voting: { ...voting, mine: me?.vote ?? null } } : {}),
+    ...(q?.details && (view.phase === "reveal" || me?.choice != null) ? { details: q.details } : {}),
+  };
+}
+
+export function roomView(room: Room, now: number, ticket?: string): RoomView {
+  const current = phase(room, now);
+  const q = room.questions[room.index];
+  const me = room.players.find((p) => p.ticket === ticket);
+  const players = room.players.map((p) => ({
+    name: p.name,
+    score: p.score + (current === "reveal" ? point(room, p) : 0),
+    ...(current === "reveal" ? { choice: p.choice } : {}),
+  })).sort((a, b) => b.score - a.score);
+  return roomPersonalView(room, {
+    code: room.code, game: room.game ?? 1, phase: current, index: room.index, ...tally(room),
+    serverNow: now, players, answered: room.players.filter((p) => p.choice !== null).length,
+    you: null, choice: null, yourAnswerCorrect: null,
+    question: q ? {
+      round: 0, index: room.index, total: room.questions.length, category: q.category,
+      topic: q.topic, question: q.question, options: [...q.options], startsAt: room.startsAt,
+      timeLimitMs: ANSWER_TIME_MS, serverNow: now,
+    } : null,
+    correctChoice: current === "reveal" ? q!.answer : null,
+  }, me);
+}

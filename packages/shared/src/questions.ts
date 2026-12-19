@@ -74,7 +74,13 @@ function quickQuestion(row: unknown): Question | null {
 /** Validates raw JSON and indexes it. Throws on schema errors, duplicate ids or duplicate options. */
 export function loadBank(raw: unknown): Bank {
   if (!Array.isArray(raw) || raw.length === 0) z.array(QuestionSchema).min(1).parse(raw);
-  const all = (raw as unknown[]).map((row, i) => quickQuestion(row) ?? z.array(QuestionSchema).parse([row], { path: [i] })[0]!);
+  const all = (raw as unknown[]).map((row, i) => {
+    const quick = quickQuestion(row);
+    if (quick) return quick;
+    const result = QuestionSchema.safeParse(row);
+    if (result.success) return result.data;
+    throw new z.ZodError(result.error.issues.map((issue) => ({ ...issue, path: [i, ...issue.path] })));
+  });
   const byId = new Map<string, Question>();
   const byCategory = new Map<string, Question[]>();
   for (const q of all) {

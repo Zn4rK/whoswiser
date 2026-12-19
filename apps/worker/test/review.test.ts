@@ -1,4 +1,4 @@
-import { env, SELF } from "cloudflare:test";
+import { env, exports } from "cloudflare:workers";
 import { describe, expect, it } from "vitest";
 import {
   AdminQuestionSchema,
@@ -23,7 +23,7 @@ async function answerNext(player: Player, choice: number): Promise<AnswerResult>
   return AnswerResultSchema.parse(await player.call("POST", `/pool/sets/${set.id}/answer`, { round: 0, index: q.index, choice }));
 }
 
-const review = async () => (await (await SELF.fetch("http://test/api/admin/questions", { headers: ADMIN })).json()) as AdminQuestion[];
+const review = async () => (await (await exports.default.fetch("http://test/api/admin/questions", { headers: ADMIN })).json()) as AdminQuestion[];
 
 describe("answer statistics", () => {
   it("counts every answer once and reveals the share only after 20 attempts", async () => {
@@ -90,8 +90,8 @@ describe("reports and quarantine", () => {
   });
 
   it("quarantines after enough reports, lists it for review and lets a reviewer clear it", async () => {
-    expect((await SELF.fetch("http://test/api/admin/questions")).status).toBe(401);
-    expect((await SELF.fetch("http://test/api/admin/questions", { headers: { Authorization: "Bearer nope" } })).status).toBe(401);
+    expect((await exports.default.fetch("http://test/api/admin/questions")).status).toBe(401);
+    expect((await exports.default.fetch("http://test/api/admin/questions", { headers: { Authorization: "Bearer nope" } })).status).toBe(401);
 
     // The second question of the set: answered and reported by three fresh players.
     const target = set.questionIds[1]!;
@@ -113,9 +113,9 @@ describe("reports and quarantine", () => {
     expect(row.options.filter((o) => o.correct)).toHaveLength(1);
     expect(row.options.reduce((sum, o) => sum + o.picks, 0)).toBe(row.attempts);
 
-    const cleared = await SELF.fetch(`http://test/api/admin/questions/${target}/clear`, { method: "POST", headers: ADMIN });
+    const cleared = await exports.default.fetch(`http://test/api/admin/questions/${target}/clear`, { method: "POST", headers: ADMIN });
     expect(await cleared.json()).toMatchObject({ questionId: target, quarantined: false });
     expect(await directory.quarantined()).not.toContain(target);
-    expect((await SELF.fetch("http://test/api/admin/questions/nope/clear", { method: "POST", headers: ADMIN })).status).toBe(404);
+    expect((await exports.default.fetch("http://test/api/admin/questions/nope/clear", { method: "POST", headers: ADMIN })).status).toBe(404);
   });
 });

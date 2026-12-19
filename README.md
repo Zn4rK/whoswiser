@@ -1,48 +1,82 @@
 # Klokduell (working name)
 
-First playable prototype of a quiz duel game. Two players get the same questions in
-six short rounds; a second mode, "Mot alla", ranks everyone who has played the same
-fixed set of ten questions, either mixed ("Blandat") or within one category. Questions follow the Swedish TV-quiz form: a short topic
-heading is revealed first, then a one-sentence question with four plausible options.
+A Swedish quiz with native clients for [Android](apps/android/README.md) (Kotlin and
+Jetpack Compose, Android 8+) and [iOS](apps/ios/README.md) (SwiftUI, iOS 17+).
+The apps, web client and TV share one [Worker](apps/worker/README.md).
 
-The product name is not decided. It lives in one constant, `APP_NAME` in
-`packages/shared/src/config.ts`.
+- **Duell** pairs two players for six rounds of three questions. Share a link or a five-character invitation code.
+- **Mot alla** ranks players on a fixed set of ten questions. Choose a category or play a mixed set.
+- **Soffquiz** puts the questions on the TV. Guests scan a QR code and answer in their phone browser without an account or app.
 
-The final clients will be native Swift and Kotlin. This repo is the web prototype and
-the reference implementation of the API contract those clients will follow.
+<p>
+  <img src="screens/native/ios.png" width="28%" alt="SwiftUI home on iOS">
+  <img src="screens/native/android.png" width="28%" alt="Compose home on Android">
+  <img src="screens/native/guest.png" width="28%" alt="A guest answering a Soffquiz question in the browser">
+</p>
 
-```
-packages/shared   rules, zod contract, question bank, scoring, seeded RNG   (no build step)
-apps/worker       Cloudflare Worker: Hono + six SQLite-backed Durable Objects
-apps/web          Vite + TypeScript client, mobile-first, no framework
-questions/        the sourced question bank and its fact-check pipeline (see questions/README.md)
-questions/        the question-writing pipeline and its output, questions/sv.json (see questions/README.md)
-scripts/          question sync, screenshot playthrough, two-browser e2e
-screens/          screenshots from the last playthrough
-```
+To change the working title, edit `APP_NAME` in `packages/shared/src/config.ts`,
+`app_name` in `apps/android/app/src/main/res/values/styles.xml` and the iOS
+`CFBundleDisplayName`. The owl, Nunito and its license live in `brand/`.
 
 ## Run it
 
-```sh
-npm install
-npm test            # shared rules, Worker in workerd, local backend
-npm run build       # typecheck everything, build web (dist + dist-demo), dry-run the Worker bundle
-```
-
-Play without a server (rules run in the browser, opponents are simulated):
+From the repository root with a recent Node.js LTS and npm, run
 
 ```sh
-npm run dev         # http://localhost:5173/?backend=local
+npm ci
+npm test
+npm run build       # TypeScript, web, offline demo, Worker dry run
+npm run dev:worker  # API and built web client on http://127.0.0.1:8787
 ```
 
-Play for real against a local Worker (two browser windows, one invite link):
+Open [the web app](http://127.0.0.1:8787/) and choose a name. Both native apps default to
+[the hosted game](https://klokduell.eagerpatch.workers.dev/). To run a private server,
+use `http://10.0.2.2:8787` in the Android emulator or `http://127.0.0.1:8787` in the iOS simulator.
+See the native guides above for builds, device configuration and tests.
 
-```sh
-npm run dev:worker  # http://localhost:8787  — serves the API and apps/web/dist
-npm run dev         # optional: Vite on :5173 with hot reload, proxying /api to :8787
-```
+For Vite hot reload, run `npm run dev` in another terminal. To play two modes against
+simulated opponents, use `http://localhost:5173/?backend=local` or open the single-file
+demo at `apps/web/dist-demo/index.html`. Soffquiz requires the Worker.
 
-The offline demo is one self-contained file: `apps/web/dist-demo/index.html`.
+## Play Soffquiz
+
+1. Choose **Soffquiz**. With a configured Cast ID, pick a TV in the native app. The TV receives the room code automatically and the phone controls the game. With no Cast ID, use **Visa på tv** on Android or **Visa i helskärm** on iOS and mirror the screen as described below. A web host can also open the TV link.
+2. Guests scan the live QR code or enter the code on [the player page](http://127.0.0.1:8787/play). To test locally, open a separate browser profile for each guest.
+3. The host plays too by default. Use **Byt namn** to set a room nickname, or turn off **Jag spelar också** to moderate. Up to 100 players can take part.
+4. In the lobby each player can vote for **Blandat** or up to three topics, a question count, or both. The most popular count wins. Use a preset or enter a custom number. Without votes the quiz has ten mixed questions. The TV shows the current leaders.
+5. The host starts the game. Each question closes after 20 seconds or when everyone has answered. Players see their own verdict, source and any available explanation as soon as they lock an answer. At reveal, the TV and phones show who picked each option, who timed out and how many got it right. Each correct answer earns one point.
+6. Advance through the questions, then choose **Spela igen** for a fresh vote and another quiz with the same players and TV. **Skapa nytt rum** starts a separate room with a new code. A room expires four hours after creation or the last rematch.
+
+[![Example TV question](screens/native/tv-question.png)](screens/native/tv.png)
+
+[Lobby vote](screens/native/vote.png) · [Player answers on TV](screens/native/tv-answers.png)
+
+### Show the quiz directly from a phone
+
+The host can stay in the app. Connect the phone and a Google Cast device to the same
+Wi-Fi, open **Soffquiz** and select the TV. The app sends the six-character room code
+and sound setting to the receiver. Guests scan the QR code on the TV.
+
+The hosted game uses the [published Google Cast receiver](https://developers.google.com/cast/docs/registration)
+`DF92C4B2` at `https://klokduell.eagerpatch.workers.dev/tv?cast=1`. It is unlisted
+in Google's catalog and works on compatible Cast devices without registering each TV.
+
+For screen mirroring, share the
+native presentation with [Google Home on Android](https://support.google.com/chromecast/answer/6059461?hl=sv)
+or [AirPlay on compatible TVs](https://support.apple.com/sv-se/102661) from iOS.
+A wired display works too. Rotate the phone to landscape. The presentation reuses the
+host connection, with no second TV connection. When sharing the whole screen, consider
+silencing notifications. [Android preview](screens/native/android-tv.png) ·
+[iOS preview](screens/native/ios-tv.png).
+
+For browser testing, enter the six-character room code on [the TV page](http://127.0.0.1:8787/tv).
+Physical devices need the same reachable HTTPS origin. A QR code containing a loopback
+or emulator address only works inside that environment. Keep the local Worker private
+because it uses fixed development secrets.
+
+For another origin, [register its receiver](https://developers.google.com/cast/docs/registration)
+and set the ID in the native builds and `VITE_CAST_APP_ID` in the web build.
+See [room traffic and cost](apps/worker/README.md#soffquiz-traffic-and-cost).
 
 ## Deploy
 
@@ -50,7 +84,7 @@ The offline demo is one self-contained file: `apps/web/dist-demo/index.html`.
 npm run build
 cd apps/worker
 npx wrangler secret put AUTH_SECRET   # once; signs the guest tokens
-npx wrangler secret put ADMIN_TOKEN   # once; opens the review endpoints
+npx wrangler secret put ADMIN_TOKEN   # optional, enables review endpoints
 npx wrangler deploy                    # API + web client on one origin
 ```
 
@@ -79,7 +113,7 @@ the app never reads `questions/` at runtime. A new category needs a stage colour
 Names from older banks ("Djur och natur", "Film & TV", …) are mapped to their successors in
 `packages/shared/src/categories.ts`.
 
-## How the pieces fit
+## Duels and Mot alla
 
 - **One rule engine.** `packages/shared/src/duel.ts` and `pool.ts` are pure functions over
   JSON state. The Worker's Durable Objects and the browser's `LocalBackend` both run them,
@@ -117,12 +151,25 @@ option pick counts, calibrated difficulty and the reporters' notes. Locally the 
 
 ## Verification scripts
 
+With the built app running on port 8787 and Chrome installed, run
+
+```sh
+node scripts/e2e-feedback.mjs           # measure question and verdict timing in both modes
+SOFFQUIZ_IDLE_MS=15000 node scripts/e2e-soffquiz.mjs
+```
+
+The Soffquiz test decodes the rendered QR code, votes for seven questions, plays on five screens,
+reloads one guest and starts another game on the same connections. It checks scores, facts, traffic,
+text fit and mute controls. The Cast SDK and wake lock are simulated. Set `CHROME` to
+choose a browser executable and `SOFFQUIZ_SCREENSHOTS` to capture a playthrough.
+
+The original demo and duel checks use Python Playwright and Chrome.
+
+
 ```sh
 python3 scripts/screens.py                      # full playthrough of the demo → screens/
 python3 scripts/e2e-remote.py http://127.0.0.1:8787   # two browsers against `npm run dev:worker`
 ```
-
-Both need Python Playwright and Chrome (`CHROME=/path/to/chrome`).
 
 ## Known gaps
 

@@ -11,8 +11,24 @@ Web Animations API (`ui/motion.ts`). The reasons:
   question and answers follow, the clock starts on the server's cue. That is imperative,
   awaited animation code in any framework; a reactive layer would only sit in the way.
 - Screens are small and rebuilt on navigation, so there is no state to reconcile.
-- The production bundle is about 26 kB gzipped plus two font files.
-- The native apps will not share UI code anyway. What they share is the contract.
+- Android, iOS and the browser implement the same API contract with their own UI.
+
+## Soffquiz
+
+The online build loads `src/room/` on demand. The host at `/host` needs a player
+session. The guest controller at `/play?room=CODE` and TV at `/tv?room=CODE`
+connect directly to the same origin. Guests store a ticket per room so they can reload
+without losing an answer. The QR image is generated locally. A hibernating WebSocket
+carries commands and updates. The host can play on that same socket. Guests and TV
+stay connected on the podium for the next game. Votes are sent only when saved.
+
+The Custom Web Receiver at `/tv?cast=1` listens for a room code on
+`urn:x-cast:se.klokduell.room`. The hosted game uses Cast ID `DF92C4B2`.
+The optional `sound` flag controls short Web Audio effects generated on the receiver.
+The TV requests a screen wake lock during activity, releases it at the podium or after
+five idle minutes, and reacquires it on return or new activity when supported.
+Receiver permissions, autoplay and TV power settings vary by device.
+Set `VITE_CAST_APP_ID` at build time for another registered origin. See the [setup guide](../../README.md#play-soffquiz).
 
 ## Backends
 
@@ -27,12 +43,17 @@ Web Animations API (`ui/motion.ts`). The reasons:
 question bank with its answers, so it is imported dynamically behind a build-time
 condition: the production bundle never contains the bank.
 
+For duel and pool answers, `RemoteBackend` requests `application/x-ndjson`.
+The first line supplies the verdict. The optional second line adds statistics to
+that question while it remains visible. The client also accepts a single JSON
+response. The offline backend returns the verdict and statistics together.
+
 ## Builds
 
 ```sh
 npm run dev -w @klokduell/web     # Vite dev server; /api is proxied to localhost:8787
 npm run build -w @klokduell/web   # dist/ (served by the Worker) and dist-demo/index.html
-npm test -w @klokduell/web        # LocalBackend and simulation
+npm test -w @klokduell/web        # local games, simulation and streamed answer handling
 ```
 
 `dist-demo/index.html` is a single file with scripts, styles and fonts inlined. It makes
@@ -44,7 +65,8 @@ no network requests and works from `file://`.
   category, or moving to the next question in "Mot alla", floods the new colour from under the thumb.
 - **Topic reveal.** The topic is set word by word in large condensed type, alone on the
   stage, then shrinks into the header while the question arrives. Line breaks are frozen
-  so the large and the small rendering wrap identically.
+  so the large and the small rendering wrap identically. The reveal fits inside
+  the server's intro, and a resumed question goes straight to its remaining time.
 - **Type.** Bricolage Grotesque (condensed, heavy) for display, Familjen Grotesk for text.
   Both are bundled from Fontsource.
 - **Touch.** Buttons have a solid lower edge that compresses when pressed. Light haptics
@@ -67,6 +89,7 @@ no network requests and works from `file://`.
 app.ts            hash router, screen transitions, colour flood
 main.ts           boot, route table, onboarding gate
 backend/          Backend interface, remote, local, simulation, storage
+room/             Soffquiz host, guest controller, TV, WebSocket and Cast
 screens/          onboarding, home, duel, rounds (pick, play, summary), play (question stage), report, pool, profile, join
 ui/               dom helper, motion, haptics, components, theme colours, share, fonts
 styles/           base (tokens, primitives), play (question stage), screens

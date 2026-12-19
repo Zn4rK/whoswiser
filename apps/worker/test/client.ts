@@ -1,4 +1,4 @@
-import { SELF } from "cloudflare:test";
+import { exports } from "cloudflare:workers";
 import type { AnswerResult, DuelView, QuestionView, Session } from "@klokduell/shared";
 
 /** A tiny typed client for one player, talking to the Worker under test. */
@@ -6,7 +6,7 @@ export class Player {
   private constructor(readonly session: Session) {}
 
   static async signUp(name: string): Promise<Player> {
-    const response = await SELF.fetch("http://test/api/users", { method: "POST", body: JSON.stringify({ name }) });
+    const response = await exports.default.fetch("http://test/api/users", { method: "POST", body: JSON.stringify({ name }) });
     return new Player(await response.json());
   }
 
@@ -15,7 +15,7 @@ export class Player {
   }
 
   async raw(method: string, path: string, body?: unknown): Promise<Response> {
-    return SELF.fetch(`http://test/api${path}`, {
+    return exports.default.fetch(`http://test/api${path}`, {
       method,
       headers: { Authorization: `Bearer ${this.session.token}` },
       body: body === undefined ? undefined : JSON.stringify(body),

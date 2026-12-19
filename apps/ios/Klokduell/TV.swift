@@ -1,0 +1,731 @@
+import SwiftUI
+import CoreImage.CIFilterBuiltins
+
+// The first tap owns this slot, even during a reconnect or an HTTP retry.
+private struct HostPick: Equatable {
+    let code: String
+    let game, index, choice: Int
+    let attempt = UUID()
+}
+
+struct HostView: View {
+    @Environment(Game.self) private var game
+    @Environment(\.scenePhase) private var phase
+    @Environment(\.isSceneCaptured) private var captured
+    @State private var room: Room?
+    @State private var pick: HostPick?
+    @State private var needsRetry = false
+    @State private var personalFeedback = UINotificationFeedbackGenerator()
+    @State private var failed = false
+    @State private var castError = false
+    @State private var castConnected = false
+    @State private var castSound = true
+    @State private var qr: UIImage?
+    @State private var socket: URLSessionWebSocketTask?
+    @State private var pendingIndex: Int?
+    @State private var reconnecting = false
+    @State private var deadline = ContinuousClock.now
+    @State private var mayAdvance = false
+    @State private var presenting = false
+    @State private var showInstructions = false
+    @State private var showVote = false
+    @State private var showName = false
+    @State private var preferredName: String?
+
+    private var activeCode: String? {
+        guard phase == .active, !failed, room?.phase != .finished else { return nil }
+        return room?.code
+    }
+
+    var body: some View {
+        // Keep the host, Cast sender and WebSocket mounted when changing layouts.
+        ZStack {
+            host
+                .opacity(presenting ? 0 : 1)
+                .accessibilityHidden(presenting)
+                .allowsHitTesting(!presenting)
+            if presenting, let room {
+                SofaScreen(room: room, qr: qr, deadline: deadline, reconnecting: reconnecting,
+                           canAdvance: canAdvance(room), sending: pick != nil,
+                           needsRetry: needsRetry, choose: { answer(room, choice: $0) }, retry: retry,
+                           close: { presenting = false },
+                           advance: { advance(room) }, restart: { rematch(room) })
+            }
+        }
+        .statusBarHidden(presenting)
+        .persistentSystemOverlays(presenting ? .hidden : .automatic)
+        .toolbar(.hidden, for: .navigationBar)
+        .sheet(isPresented: $showVote) {
+            if let room, let voting = room.voting {
+                RoomBallot(code: room.code, gameNumber: room.gameNumber, voting: voting) { updated in
+                    if updated.code == self.room?.code { apply(updated) }
+                }
+            }
+        }
+        .sheet(isPresented: $showName) {
+            if let room {
+                RoomNameForm(room: room, name: room.you ?? preferredName ?? game.player?.name ?? "") { updated in
+                    if updated.code == self.room?.code { apply(updated) }
+                }
+            }
+        }
+        .onChange(of: room?.you) { if room?.you == nil { showVote = false } }
+        .task(id: phase) {
+            if phase == .active && room == nil && !failed { await load() }
+        }
+        .task(id: activeCode) {
+            guard let code = activeCode else { return }
+            await watch(code)
+        }
+        .task(id: pick) {
+            guard let pick else { return }
+            await submit(pick)
+        }
+        .task(id: pendingIndex) {
+            // Recover from a half-open connection without periodic pings.
+            guard let pendingIndex else { return }
+            try? await Task.sleep(for: .seconds(8))
+            guard !Task.isCancelled, self.pendingIndex == pendingIndex else { return }
+            socket?.cancel(with: .goingAway, reason: nil)
+        }
+        .task(id: room?.phase) {
+            if room?.phase != .lobby {
+                showVote = false
+                showName = false
+            }
+            mayAdvance = false
+            guard room?.phase == .reveal else { return }
+            try? await Task.sleep(for: .milliseconds(1500))
+            if !Task.isCancelled { mayAdvance = true }
+        }
+    }
+
+    private func canAdvance(_ room: Room) -> Bool {
+        !game.busy && !room.players.isEmpty && pendingIndex == nil &&
+            (room.phase == .lobby || (room.phase == .reveal && mayAdvance))
+    }
+
+    private var host: some View {
+        ScrollViewReader { reader in
+            Page(title: "Soffquiz") {
+                if let room {
+                    controls(room).id("room-top")
+                    if room.phase == .lobby {
+                        lobby(room)
+                        if let voting = room.voting { ballotSummary(room, voting) }
+                    } else if room.phase == .finished {
+                        Text("Slutresultat").font(.rounded(31, .black))
+                        Button { rematch(room) } label: { ActionLabel("Spela igen", "arrow.clockwise", .sun) }
+                            .accessibilityIdentifier("room-rematch")
+                        Text("Alla spelare stannar kvar i samma rum.").font(.rounded(15, .medium))
+                    } else if let question = room.question {
+                        prompt(room, question)
+                    }
+                    if room.phase != .question { ranking(room) }
+                    if room.phase == .finished {
+                        Button { create() } label: {
+                            Label("Skapa nytt rum", systemImage: "plus.circle").font(.rounded(17)).padding(12)
+                        }.accessibilityIdentifier("room-new")
+                    }
+                } else if !failed {
+                    ProgressView().frame(maxWidth: .infinity)
+                }
+                if failed {
+                    RetryView { await load() }
+                }
+            }
+            .onChange(of: room?.index) { reader.scrollTo("room-top", anchor: .top) }
+        }
+    }
+
+    private func controls(_ room: Room) -> some View {
+        VStack(spacing: 12) {
+            HStack {
+                Text("Rum \(room.code)").font(.rounded(18)).textSelection(.enabled)
+                    .accessibilityValue(socket == nil ? "Frånkopplad" : "Ansluten")
+                    .accessibilityIdentifier("room-code")
+                Spacer()
+                if !Settings.castID.isEmpty {
+                    if castConnected {
+                        Button {
+                            castError = false
+                            castSound.toggle()
+                        } label: {
+                            Image(systemName: castSound ? "speaker.wave.2.fill" : "speaker.slash.fill")
+                                .font(.rounded(18)).frame(width: 44, height: 44)
+                                .panel(.mist, radius: 16, edge: 2)
+                        }
+                        .accessibilityLabel(castSound ? "Stäng av tv-ljud" : "Slå på tv-ljud")
+                        .accessibilityIdentifier("cast-sound")
+                    }
+                    CastButton(code: room.code, sound: castSound, connected: $castConnected) { castError = true }
+                        .frame(width: 44, height: 44)
+                }
+                if room.phase != .lobby {
+                    Button { presenting = true } label: {
+                        Image(systemName: "arrow.up.left.and.arrow.down.right").font(.rounded(17))
+                            .frame(width: 44, height: 44).panel(.white, radius: 16, edge: 2)
+                    }.accessibilityLabel("Visa i helskärm").accessibilityIdentifier("present-room")
+                }
+            }
+            if room.phase == .lobby {
+                VStack(spacing: 12) {
+                    HStack {
+                        VStack(alignment: .leading, spacing: 5) {
+                            Text("Jag spelar också").font(.rounded(18))
+                            if let name = room.you {
+                                Button { showName = true } label: {
+                                    HStack(spacing: 6) {
+                                        Text(name).lineLimit(1).minimumScaleFactor(0.82)
+                                        Label("Byt namn", systemImage: "pencil").foregroundStyle(Color.violet)
+                                    }.font(.rounded(15, .bold)).padding(.vertical, 3)
+                                }.accessibilityIdentifier("room-edit-name")
+                            } else {
+                                Text("Du leder bara quizet").font(.rounded(14, .medium)).foregroundStyle(Color.muted)
+                            }
+                        }
+                        Spacer()
+                        Toggle("Jag spelar också", isOn: Binding(get: { room.you != nil }, set: { participate($0, in: room) }))
+                            .labelsHidden().tint(.violet).accessibilityIdentifier("room-participate")
+                    }.disabled(game.busy || pendingIndex != nil)
+                    if !Settings.castID.isEmpty {
+                        Button {
+                            castError = false
+                            Cast.chooseTV()
+                        } label: { ActionLabel("Välj tv med Google Cast", "tv", .violet) }
+                    }
+                    Button { presenting = true } label: {
+                        Label("Visa i helskärm", systemImage: "arrow.up.left.and.arrow.down.right")
+                            .font(.rounded(17)).frame(maxWidth: .infinity).padding(.vertical, 11)
+                            .foregroundStyle(Color.violet).panel(.mist, radius: 16, edge: 3)
+                    }.accessibilityIdentifier("present-room")
+                    DisclosureGroup(isExpanded: $showInstructions) {
+                        VStack(alignment: .leading, spacing: 9) {
+                            Text("1. Anslut telefonen och en tv med AirPlay till samma wifi.")
+                            Text("2. Öppna Kontrollcenter. Tryck på Skärmdubblering och välj din tv.")
+                            Text("3. Välj Visa i helskärm här och vrid telefonen på sidan.")
+                            Text("Du kan också ansluta med en HDMI-adapter. AirPlay kräver en kompatibel tv eller Apple TV.")
+                        }.font(.rounded(15, .medium)).padding(.top, 8)
+                    } label: {
+                        Label("Spegla med AirPlay eller HDMI", systemImage: "rectangle.on.rectangle")
+                            .font(.rounded(15, .bold))
+                    }
+                    if room.you != nil {
+                        Text("När du speglar ser alla din skärm och dina tryck.")
+                            .font(.rounded(13, .medium)).foregroundStyle(Color.muted)
+                    }
+                    if Settings.isLoopback {
+                        Text("Lokal testserver. Andra enheter behöver en delad serveradress.").font(.footnote)
+                    }
+                }.padding(14).panel()
+            }
+            if reconnecting {
+                Label("Återansluter till rummet …", systemImage: "wifi.exclamationmark").font(.footnote)
+            }
+            if castError { Text("Kunde inte visa rummet. Anslut igen eller prova skärmdubblering.") }
+        }
+    }
+
+    private func lobby(_ room: Room) -> some View {
+        HStack(spacing: 12) {
+            VStack(alignment: .leading, spacing: 10) {
+                Text("Samla gänget!").font(.rounded(22, .black)).lineLimit(2).minimumScaleFactor(0.9)
+                Text("Skanna koden för att gå med och rösta.").font(.rounded(15, .medium))
+                ShareLink(item: Settings.url("/play?room=\(room.code)")) {
+                    Label("Dela länk", systemImage: "square.and.arrow.up").font(.rounded(16))
+                        .foregroundStyle(Color.sun).padding(.vertical, 4)
+                }
+            }
+            Spacer(minLength: 0)
+            if let qr {
+                Image(uiImage: qr).interpolation(.none).resizable().frame(width: 124, height: 124)
+                    .padding(12).background(.white, in: RoundedRectangle(cornerRadius: 16))
+                    .accessibilityLabel("QR-kod för att gå med i \(room.code)")
+            }
+        }.foregroundStyle(.white).padding(14).panel(.violet)
+    }
+
+    private func ballotSummary(_ room: Room, _ voting: Room.Voting) -> some View {
+        HStack(spacing: 10) {
+            VStack(alignment: .leading, spacing: 5) {
+                Text("\(room.questionCount) • \(voting.voters) har röstat")
+                    .font(.rounded(17)).accessibilityIdentifier("room-voting-result")
+                Text(voting.summary).font(.rounded(14, .semibold)).foregroundStyle(Color.muted)
+            }
+            Spacer(minLength: 0)
+            if room.you != nil {
+                Button { showVote = true } label: {
+                    Text(voting.mine == nil ? "Rösta" : "Ändra").font(.rounded(16))
+                        .padding(.horizontal, 15).frame(height: 44).panel(.sea, radius: 16, edge: 3)
+                }.fixedSize().accessibilityIdentifier("room-vote")
+            }
+        }.padding(14).panel()
+    }
+
+    @ViewBuilder private func ranking(_ room: Room) -> some View {
+        if room.phase != .finished {
+            Button { advance(room) } label: {
+                ActionLabel(room.phase == .lobby ? "Starta quizet" : room.index + 1 == room.total ? "Visa resultat" : "Nästa fråga", "play.fill", .sun)
+            }.disabled(!canAdvance(room))
+                .accessibilityIdentifier("room-next")
+            if room.phase == .reveal { RoomFact(room: room) }
+            Text("Spelare • \(room.players.count)").font(.rounded(22))
+        }
+        ForEach(room.players.indices, id: \.self) { i in
+            let guest = room.players[i]
+            HStack {
+                Avatar(name: guest.name, color: i.isMultiple(of: 2) ? .sun : .sea)
+                VStack(alignment: .leading, spacing: 5) {
+                    HStack {
+                        Text(guest.name).lineLimit(1)
+                        if guest.name == room.you {
+                            Text("Du").font(.rounded(13)).padding(.vertical, 4).padding(.horizontal, 9)
+                                .background(Color.mist, in: Capsule())
+                        }
+                    }
+                    if room.phase == .reveal {
+                        HStack(spacing: 7) {
+                            if let choice = guest.choice {
+                                MarkView(value: choice == room.correctChoice ? .right : .wrong)
+                            } else { Image(systemName: "timer").foregroundStyle(Color.muted) }
+                            Text(room.answerText(for: guest)).font(.rounded(15, .medium))
+                        }
+                    }
+                }
+                Spacer()
+                if room.phase != .lobby { Text("\(guest.score) p") }
+            }.font(.rounded(18)).padding(12).panel()
+        }
+        if room.players.isEmpty { Text("Väntar på första spelaren …").foregroundStyle(Color.muted) }
+    }
+
+    private func prompt(_ room: Room, _ question: Question) -> some View {
+        VStack(alignment: .leading, spacing: 13) {
+            HStack {
+                Text("Fråga \(room.index + 1) av \(room.total)").accessibilityIdentifier("room-progress")
+                Spacer()
+                Label("\(room.answered) av \(room.players.count) svar", systemImage: "person.2.fill")
+            }.font(.rounded(16)).foregroundStyle(Color.violet)
+            Text(question.question).font(.rounded(question.question.count > 85 ? 21 : 24))
+            if room.phase == .question {
+                TimelineView(.periodic(from: .now, by: 0.1)) { _ in
+                    let duration = ContinuousClock.now.duration(to: deadline).components
+                    let left = max(0, Double(duration.seconds) + Double(duration.attoseconds) / 1e18)
+                    HStack(spacing: 12) {
+                        ProgressView(value: min(1, left * 1000 / question.timeLimitMs))
+                            .tint(left < 5 ? .red : .violet).scaleEffect(x: 1, y: 1.6)
+                        Text("\(Int(ceil(left))) s").font(.rounded(16)).monospacedDigit()
+                    }
+                }
+            }
+            ForEach(question.options.indices, id: \.self) { i in
+                answerCard(room, question.options[i], i)
+            }
+            if let name = room.you {
+                HStack(spacing: 9) {
+                    Avatar(name: name, color: .sun, size: 32)
+                    VStack(alignment: .leading, spacing: 1) {
+                        Text(name).font(.rounded(16)).lineLimit(1)
+                        Text("\(room.myScore) poäng").font(.rounded(14, .bold)).foregroundStyle(Color.muted)
+                    }
+                    Spacer()
+                    feedback(room)
+                }.padding(.top, 5)
+            }
+            if room.phase == .question && room.choice != nil && !captured && !presenting {
+                RoomFact(room: room)
+            }
+        }
+    }
+
+    private func answerCard(_ room: Room, _ title: String, _ index: Int) -> some View {
+        let shared = captured || presenting
+        let mine = (room.choice ?? pick?.choice) == index && (!shared || room.phase == .reveal)
+        let correct = room.correctChoice == index || (mine && room.yourAnswerCorrect == true)
+        let wrong = mine && (room.yourAnswerCorrect == false || (room.phase == .reveal && !correct))
+        let color: Color = correct ? .sea : wrong ? .coral : mine ? .sun : .white
+        return Button { answer(room, choice: index) } label: {
+            HStack(spacing: 12) {
+                ZStack {
+                    if correct || wrong {
+                        Image(systemName: correct ? "checkmark" : "xmark")
+                    } else { Text(["A","B","C","D"][index]) }
+                }.font(.rounded(16)).frame(width: 32, height: 32)
+                    .background(Color.ink.opacity(0.08), in: Circle())
+                Text(title).font(.rounded(18, .bold)).multilineTextAlignment(.leading)
+                Spacer(minLength: 0)
+                if mine { Image(systemName: "person.fill").accessibilityLabel("Ditt svar") }
+            }.padding(12).panel(color, radius: 19)
+        }
+        .disabled(room.you == nil || room.phase != .question || room.choice != nil || pick != nil)
+        .accessibilityIdentifier("room-answer-\(index)")
+        .accessibilityValue(correct ? "Rätt svar" : wrong ? "Fel svar" : mine ? "Valt" : "")
+    }
+
+    @ViewBuilder private func feedback(_ room: Room) -> some View {
+        if needsRetry {
+            Button(action: retry) {
+                Label("Skicka igen", systemImage: "arrow.clockwise").padding(9).panel(.sun, radius: 14)
+            }
+        } else if let correct = room.yourAnswerCorrect,
+                  room.phase == .reveal || (!captured && !presenting) {
+            Text(correct ? "Rätt!" : "Fel svar").font(.rounded(17))
+                .padding(.horizontal, 15).padding(.vertical, 9)
+                .background(correct ? Color.sea : .coral, in: Capsule())
+                .accessibilityIdentifier("room-verdict")
+        } else {
+            Text(room.phase == .reveal ? "Tiden är ute" : room.choice != nil ? "Svar låst" :
+                    pick != nil ? "Skickar …" : "Välj ett svar")
+                .font(.rounded(16)).foregroundStyle(Color.violet)
+        }
+    }
+
+    private func apply(_ value: Room) {
+        // A rematch resets the question index, but old HTTP replies may still be in flight.
+        if let room, room.code == value.code {
+            guard value.gameNumber >= room.gameNumber else { return }
+            if value.gameNumber == room.gameNumber {
+                if value.index < room.index || (value.index == room.index && value.serverNow < room.serverNow) { return }
+            } else {
+                pendingIndex = nil
+                showVote = false
+            }
+        }
+        if let pick, value.code != pick.code || value.gameNumber != pick.game || value.index != pick.index || value.phase != .question ||
+                      value.choice != nil || value.you == nil {
+            if value.gameNumber == pick.game, value.index == pick.index,
+               let correct = value.yourAnswerCorrect, !captured && !presenting {
+                personalFeedback.notificationOccurred(correct ? .success : .error)
+            }
+            self.pick = nil
+            needsRetry = false
+        }
+        if value.code != room?.code {
+            castError = false
+            preferredName = nil
+            let filter = CIFilter.qrCodeGenerator()
+            filter.message = Data(Settings.url("/play?room=\(value.code)").absoluteString.utf8)
+            filter.correctionLevel = "M"
+            if let output = filter.outputImage, let image = CIContext().createCGImage(output, from: output.extent) {
+                qr = UIImage(cgImage: image)
+            }
+        }
+        if let name = value.you { preferredName = name }
+        if let question = value.question, value.phase == .question {
+            let remaining = question.startsAt + question.timeLimitMs - value.serverNow
+            let candidate = ContinuousClock.now.advanced(by: .milliseconds(remaining))
+            // A burst of guest answers must never add time to a running question.
+            let current = room?.phase == .question && room?.gameNumber == value.gameNumber && room?.index == value.index
+            deadline = current ? min(deadline, candidate) : candidate
+        }
+        if pendingIndex != value.index || value.phase == .finished { pendingIndex = nil }
+        if value.code != room?.code || value.gameNumber != room?.gameNumber {
+            UserDefaults.standard.set(value.code, forKey: game.roomKey)
+        }
+        room = value
+        failed = false
+    }
+
+    private func expire() {
+        UserDefaults.standard.removeObject(forKey: game.roomKey)
+        room = nil
+        pick = nil
+        needsRetry = false
+        presenting = false
+        failed = true
+        reconnecting = false
+    }
+
+    private func load() async {
+        guard let code = UserDefaults.standard.string(forKey: game.roomKey) else {
+            failed = false
+            create()
+            return
+        }
+        do {
+            let update: Room = try await game.api.get("rooms/\(code)")
+            if !Task.isCancelled { apply(update) }
+        } catch {
+            if Task.isCancelled { return }
+            if (error as? Failure)?.code == "not_found" { expire() }
+            else { failed = true }
+        }
+    }
+
+    private func create() {
+        game.perform {
+            do {
+                let created: Room = try await game.api.post("rooms", ["play": true])
+                apply(created)
+            } catch { failed = room == nil; throw error }
+        }
+    }
+
+    private func rematch(_ previous: Room) {
+        guard previous.phase == .finished, previous.code == room?.code,
+              previous.gameNumber == room?.gameNumber else { return }
+        game.perform {
+            let path = "rooms/\(previous.code)"
+            do {
+                let updated: Room = try await game.api.post("\(path)/rematch", ["game": previous.gameNumber])
+                if updated.code == room?.code { apply(updated) }
+            } catch {
+                // A lost response must not create another game or strand the host on the podium.
+                if let latest: Room = try? await game.api.get(path),
+                   latest.code == room?.code, latest.gameNumber > previous.gameNumber {
+                    apply(latest)
+                } else {
+                    if (error as? Failure)?.code == "not_found" { expire() }
+                    throw error
+                }
+            }
+        }
+    }
+
+    // One foreground connection. Its first frame is a fresh snapshot after a resume.
+    // HTTP snapshots are only needed while recovering from a failed socket.
+    private func watch(_ code: String) async {
+        var backoff = 1
+        while !Task.isCancelled && activeCode == code {
+            do {
+                let task = try game.api.roomSocket(code)
+                let began = ContinuousClock.now
+                defer {
+                    task.cancel(with: .normalClosure, reason: nil)
+                    if socket === task {
+                        socket = nil
+                        pendingIndex = nil
+                    }
+                    if began.duration(to: .now) > .seconds(30) { backoff = 1 }
+                }
+                task.resume()
+                try await withTaskCancellationHandler {
+                    while !Task.isCancelled {
+                        let message = try await task.receive()
+                        guard !Task.isCancelled, activeCode == code else { return }
+                        let data: Data
+                        switch message {
+                        case .string(let text): data = Data(text.utf8)
+                        case .data(let bytes): data = bytes
+                        @unknown default: continue
+                        }
+                        if let failure = try? JSONDecoder().decode(API.ErrorBody.self, from: data) {
+                            pendingIndex = nil
+                            if failure.error.code == "not_found" { expire(); return }
+                            if pick != nil {
+                                // Reconcile an answer rejected because the question just ended.
+                                // The pending answer task can still fall back to HTTP.
+                                if let latest: Room = try? await game.api.get("rooms/\(code)"),
+                                   !Task.isCancelled { apply(latest) }
+                            } else { game.handle(Failure(failure.error.code)) }
+                            continue
+                        }
+                        let update = try JSONDecoder().decode(Room.self, from: data)
+                        guard update.code == code else { throw Failure("bad_request") }
+                        reconnecting = false
+                        socket = task
+                        apply(update)
+                        if update.phase == .finished { return }
+                    }
+                } onCancel: {
+                    task.cancel(with: .goingAway, reason: nil)
+                }
+            } catch {
+                guard !Task.isCancelled, activeCode == code else { return }
+                reconnecting = true
+                try? await Task.sleep(for: .seconds(backoff))
+                guard !Task.isCancelled, activeCode == code else { return }
+                backoff = min(backoff * 2, 30)
+                do {
+                    let update: Room = try await game.api.get("rooms/\(code)")
+                    if !Task.isCancelled && activeCode == code && !game.busy { apply(update) }
+                } catch {
+                    if !Task.isCancelled && (error as? Failure)?.code == "not_found" { expire() }
+                }
+            }
+        }
+    }
+
+    private func participate(_ play: Bool, in room: Room) {
+        guard room.phase == .lobby, play != (room.you != nil), pendingIndex == nil else { return }
+        game.perform {
+            var body: [String: Any] = ["game": room.gameNumber, "play": play]
+            if play, let preferredName { body["name"] = preferredName }
+            do {
+                let update: Room = try await game.api.post("rooms/\(room.code)/participation", body)
+                if update.code == self.room?.code { apply(update) }
+            } catch {
+                if play && (error as? Failure)?.code == "bad_request" { showName = true }
+                else { throw error }
+            }
+        }
+    }
+
+    private func answer(_ room: Room, choice: Int) {
+        guard room.phase == .question, room.you != nil, room.choice == nil, pick == nil,
+              room.gameNumber == self.room?.gameNumber, room.index == self.room?.index,
+              ContinuousClock.now < deadline else { return }
+        UIImpactFeedbackGenerator(style: .light).impactOccurred()
+        personalFeedback.prepare()
+        pick = HostPick(code: room.code, game: room.gameNumber, index: room.index, choice: choice)
+    }
+
+    private func retry() {
+        guard needsRetry, let pick, ContinuousClock.now < deadline else { return }
+        needsRetry = false
+        self.pick = HostPick(code: pick.code, game: pick.game, index: pick.index, choice: pick.choice)
+    }
+
+    private func submit(_ attempt: HostPick) async {
+        // Wait for the personalized snapshot. A lost acknowledgement permits only
+        // the identical answer to be retried, with the original question index.
+        if let socket {
+            do {
+                try await socket.send(.string(#"{"type":"answer","game":\#(attempt.game),"index":\#(attempt.index),"choice":\#(attempt.choice)}"#))
+                try await Task.sleep(for: .seconds(2))
+            } catch {
+                if Task.isCancelled { return }
+                socket.cancel(with: .goingAway, reason: nil)
+            }
+        }
+        guard !Task.isCancelled, pick == attempt, room?.code == attempt.code else { return }
+        do {
+            let update: Room = try await game.api.post("rooms/\(attempt.code)/answer",
+                                                       ["game": attempt.game, "index": attempt.index, "choice": attempt.choice])
+            if !Task.isCancelled && pick == attempt { apply(update) }
+        } catch {
+            guard !Task.isCancelled, pick == attempt else { return }
+            if (error as? Failure)?.code == "not_found" { expire(); return }
+            if let latest: Room = try? await game.api.get("rooms/\(attempt.code)"),
+               !Task.isCancelled, pick == attempt { apply(latest) }
+            if !Task.isCancelled && pick == attempt { needsRetry = true }
+        }
+    }
+
+    private func advance(_ room: Room) {
+        guard canAdvance(room), room.gameNumber == self.room?.gameNumber, room.index == self.room?.index else { return }
+        game.perform {
+            if let socket {
+                pendingIndex = room.index
+                do {
+                    try await socket.send(.string(#"{"type":"next","game":\#(room.gameNumber),"index":\#(room.index)}"#))
+                    return
+                } catch {
+                    socket.cancel(with: .goingAway, reason: nil)
+                    pendingIndex = nil
+                }
+            }
+            // The Worker checks the expected index, including on an ambiguous send failure.
+            let updated: Room = try await game.api.post("rooms/\(room.code)/next",
+                                                        ["game": room.gameNumber, "index": room.index])
+            if updated.code == self.room?.code { apply(updated) }
+        }
+    }
+}
+
+/// Changes only the host's public name in this room. The bearer and profile stay the same.
+private struct RoomNameForm: View {
+    let room: Room
+    let didSave: (Room) -> Void
+    @Environment(Game.self) private var game
+    @Environment(\.dismiss) private var dismiss
+    @State private var name: String
+    @FocusState private var typing: Bool
+    @State private var saving = false
+    @State private var error: String?
+
+    init(room: Room, name: String, didSave: @escaping (Room) -> Void) {
+        self.room = room
+        self.didSave = didSave
+        _name = State(initialValue: name)
+    }
+
+    private var trimmed: String { name.trimmingCharacters(in: .whitespacesAndNewlines) }
+    private var validation: String? {
+        if trimmed.isEmpty || trimmed.utf16.count > 16 { return "Skriv ett namn med 1–16 tecken." }
+        if room.players.contains(where: { $0.name != room.you && $0.name.lowercased() == trimmed.lowercased() }) {
+            return "Namnet är upptaget. Välj ett annat."
+        }
+        return nil
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            HStack {
+                Text("Ditt namn i rummet").font(.rounded(22))
+                Spacer()
+                Button("Avbryt") { dismiss() }.font(.rounded(16, .bold)).foregroundStyle(Color.violet)
+            }
+            HStack {
+                TextField("Ditt namn", text: $name)
+                    .textContentType(.nickname).autocorrectionDisabled().focused($typing)
+                    .submitLabel(.done).onSubmit(save).accessibilityIdentifier("room-name-field")
+                if !name.isEmpty {
+                    Button { name = ""; typing = true } label: {
+                        Image(systemName: "xmark.circle.fill").foregroundStyle(Color.muted)
+                    }.accessibilityLabel("Rensa namn").accessibilityIdentifier("room-name-clear")
+                }
+            }.field()
+            Text(validation ?? error ?? "Ditt profilnamn ändras inte.")
+                .font(.rounded(15, .medium)).foregroundStyle(validation == nil && error == nil ? Color.muted : .red)
+            Button(action: save) { ActionLabel("Spara namn", "checkmark") }
+                .disabled(validation != nil).accessibilityIdentifier("room-name-save")
+        }
+        .padding(22).foregroundStyle(Color.ink).buttonStyle(Press())
+        .presentationBackground(Color.paper).presentationDetents([.height(280), .large])
+        .presentationDragIndicator(.visible)
+        .disabled(saving).interactiveDismissDisabled(saving)
+        .onChange(of: name) { error = nil }
+        .onAppear { typing = true }
+    }
+
+    private func save() {
+        guard !saving, validation == nil else { return }
+        saving = true
+        Task {
+            defer { saving = false }
+            do {
+                let update: Room = try await game.api.post("rooms/\(room.code)/participation",
+                                                           ["game": room.gameNumber, "play": true, "name": trimmed])
+                didSave(update)
+                dismiss()
+            } catch {
+                self.error = (error as? Failure)?.code == "bad_request"
+                    ? "Namnet är upptaget. Välj ett annat." : "Namnet kunde inte sparas. Försök igen."
+            }
+        }
+    }
+}
+
+/// Shared by the host and the post-reveal presentation. Its caller gates private facts.
+struct RoomFact: View {
+    let room: Room
+    var body: some View {
+        if room.details != nil || room.phase == .reveal {
+            VStack(alignment: .leading, spacing: 7) {
+                HStack {
+                    if let level = room.details?.level {
+                        Text(level).font(.rounded(14)).foregroundStyle(Color.violet)
+                            .padding(.horizontal, 10).padding(.vertical, 4).background(Color.mist, in: Capsule())
+                    }
+                    if room.phase == .reveal {
+                        Text("\(room.numberCorrect) av \(room.players.count) svarade rätt")
+                            .font(.rounded(16)).accessibilityIdentifier("room-correct-count")
+                    }
+                }
+                if let text = room.details?.explanation, !text.isEmpty {
+                    Text(text).font(.rounded(16, .medium))
+                        .fixedSize(horizontal: false, vertical: true)
+                        .accessibilityIdentifier("room-explanation")
+                }
+                if let source = room.details?.source, let url = URL(string: source.url), url.scheme == "https" {
+                    Link(destination: url) {
+                        Label(source.title, systemImage: "link").font(.rounded(15, .bold)).underline()
+                            .foregroundStyle(Color.violet).padding(.vertical, 4)
+                    }.accessibilityIdentifier("room-source")
+                }
+            }.foregroundStyle(Color.ink).frame(maxWidth: .infinity, alignment: .leading)
+                .padding(14).panel(.white, radius: 19)
+        }
+    }
+}

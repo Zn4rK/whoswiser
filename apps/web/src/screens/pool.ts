@@ -57,9 +57,9 @@ export async function poolPickerScreen(app: App): Promise<Screen> {
     el,
     entered() {
       [mixed, ...tiles].forEach((tile, i) =>
-        void animate(tile, [{ opacity: 0, transform: `translateY(28px) scale(0.92) rotate(${i % 2 ? 2 : -2}deg)` }, { opacity: 1, transform: "none" }], { duration: 640, delay: 80 + stagger(i) * 42, easing: ease.spring }),
+        void animate(tile, [{ opacity: 0, transform: `translateY(12px) scale(0.97) rotate(${i % 2 ? 2 : -2}deg)` }, { opacity: 1, transform: "none" }], { duration: 225, delay: stagger(i) * 18, easing: ease.spring }),
       );
-      el.querySelectorAll(".pool-tile-skill i").forEach((bar, i) => void animate(bar, [{ transform: "scaleX(0)" }, { transform: "scaleX(1)" }], { duration: 800, delay: 420 + stagger(i) * 42, easing: ease.spring }));
+      el.querySelectorAll(".pool-tile-skill i").forEach((bar, i) => void animate(bar, [{ transform: "scaleX(0)" }, { transform: "scaleX(1)" }], { duration: 280, delay: 80 + stagger(i) * 18, easing: ease.spring }));
     },
   };
 }

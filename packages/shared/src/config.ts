@@ -1,4 +1,4 @@
-/** Working name. The English product name is undecided — change it here only. */
+/** Working name for web. See README for the two native display names. */
 export const APP_NAME = "Klokduell";
 
 export const DUEL_ROUNDS = 6;
@@ -7,7 +7,7 @@ export const POOL_SET_SIZE = 10;
 export const CATEGORY_CHOICES = 3;
 
 /** Time the client spends on the topic card before the clock starts. */
-export const TOPIC_INTRO_MS = 2600;
+export const TOPIC_INTRO_MS = 650;
 export const ANSWER_TIME_MS = 20_000;
 /** Network grace added on the server before an answer counts as late. */
 export const ANSWER_GRACE_MS = 1_000;

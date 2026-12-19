@@ -1,4 +1,5 @@
-import { env, runDurableObjectAlarm, runInDurableObject, SELF } from "cloudflare:test";
+import { env, exports } from "cloudflare:workers";
+import { runDurableObjectAlarm, runInDurableObject } from "cloudflare:test";
 import { describe, expect, it } from "vitest";
 import { DuelViewSchema, QuestionViewSchema, TURN_TIME_MS, type AnswerResult, type DuelView, type InviteInfo, type QuestionView } from "@klokduell/shared";
 import type { DuelDO } from "../src/duel-do";
@@ -8,10 +9,15 @@ describe("accounts", () => {
   it("signs up a guest and rejects missing or forged tokens", async () => {
     const anna = await Player.signUp("Anna");
     expect(await anna.call("GET", "/me")).toEqual({ id: anna.id, name: "Anna" });
-    expect((await SELF.fetch("http://test/api/me")).status).toBe(401);
-    const forged = await SELF.fetch("http://test/api/me", { headers: { Authorization: `Bearer ${anna.id}.AAAA` } });
+    expect((await exports.default.fetch("http://test/api/me")).status).toBe(401);
+    const forged = await exports.default.fetch("http://test/api/me", { headers: { Authorization: `Bearer ${anna.id}.AAAA` } });
     expect(forged.status).toBe(401);
-    const bad = await SELF.fetch("http://test/api/users", { method: "POST", body: JSON.stringify({ name: " " }) });
+    const extra = await exports.default.fetch("http://test/api/me", { headers: { Authorization: `Bearer ${anna.session.token}.extra` } });
+    expect(extra.status).toBe(401);
+    expect((await exports.default.fetch(`http://test/api/me?token=${anna.session.token}`)).status).toBe(401);
+    const large = await exports.default.fetch("http://test/api/users", { method: "POST", body: JSON.stringify({ name: "Anna", extra: "x".repeat(17000) }) });
+    expect(large.status).toBe(400);
+    const bad = await exports.default.fetch("http://test/api/users", { method: "POST", body: JSON.stringify({ name: " " }) });
     expect(bad.status).toBe(400);
   });
 });
@@ -35,7 +41,7 @@ describe("duel over HTTP", () => {
     expect(JSON.stringify(joined)).not.toMatch(/"(right|wrong)"/);
 
     // The invite itself is readable without an account.
-    const anonymous = await SELF.fetch(`http://test/api/invites/${created.code}`);
+    const anonymous = await exports.default.fetch(`http://test/api/invites/${created.code}`);
     expect(await anonymous.json()).toMatchObject({ hostName: "Anna", joinable: false, yours: false });
 
     const cy = await Player.signUp("Cy");
@@ -90,6 +96,18 @@ describe("duel over HTTP", () => {
     expect(await anna.call("POST", `/duels/${duel.id}/answer`, { round: 0, index: 0, choice: 2 })).toEqual(result);
   });
 
+  it("uses a single rematch when both players ask at the same time", async () => {
+    const anna = await Player.signUp("Anna");
+    const bo = await Player.signUp("Bo");
+    const duel = await anna.call<DuelView>("POST", "/duels");
+    await bo.call("POST", `/invites/${duel.code}/join`);
+    const path = `/duels/${duel.id}/rematch`;
+    const [a, b] = await Promise.all([anna.call<DuelView>("POST", path), bo.call<DuelView>("POST", path)]);
+    expect(a.id).toBe(b.id);
+    expect(a.you).not.toBe(b.you);
+    expect(await anna.call<DuelView[]>("GET", "/duels")).toHaveLength(2);
+  });
+
   it("forfeits a turn when the alarm fires after the deadline", async () => {
     const anna = await Player.signUp("Anna");
     const bo = await Player.signUp("Bo");
@@ -113,10 +131,10 @@ describe("duel over HTTP", () => {
     const bo = await Player.signUp("Bo");
     const duel = await anna.call<DuelView>("POST", "/duels");
 
-    const denied = await SELF.fetch(`http://test/api/duels/${duel.id}/ws?token=${bo.session.token}`, { headers: { Upgrade: "websocket" } });
+    const denied = await exports.default.fetch(`http://test/api/duels/${duel.id}/ws?token=${bo.session.token}`, { headers: { Upgrade: "websocket" } });
     expect(denied.status).toBe(403);
 
-    const response = await SELF.fetch(`http://test/api/duels/${duel.id}/ws?token=${anna.session.token}`, { headers: { Upgrade: "websocket" } });
+    const response = await exports.default.fetch(`http://test/api/duels/${duel.id}/ws?token=${anna.session.token}`, { headers: { Upgrade: "websocket" } });
     expect(response.status).toBe(101);
     const ws = response.webSocket!;
     ws.accept();

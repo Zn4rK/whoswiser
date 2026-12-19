@@ -257,7 +257,7 @@ export const AdminQuestionSchema = z.object({
   /** Calibrated difficulty b and the writer's seed for it. */
   difficulty: z.number(),
   seedDifficulty: z.number(),
-  reports: z.record(ReportReasonSchema, z.number().int()),
+  reports: z.partialRecord(ReportReasonSchema, z.number().int()),
   notes: z.array(z.object({ reason: ReportReasonSchema, note: z.string(), at: z.number() })),
   quarantined: z.boolean(),
   suspicious: z.array(z.enum(["inverted_skill", "popular_distractor"])),
@@ -289,8 +289,83 @@ export const ServerMessageSchema = z.discriminatedUnion("type", [
 export type ServerMessage = z.infer<typeof ServerMessageSchema>;
 export const ClientMessageSchema = z.object({ type: z.literal("ping") });
 
-/** Endpoint table: the single source for a future OpenAPI export. All but signUp and peekInvite need `Authorization: Bearer <token>`. */
+export const RoomCodeSchema = z.string().toUpperCase().regex(/^[A-HJKMNP-Z2-9]{6}$/);
+export const RoomTicketSchema = z.string().regex(/^[0-9a-f]{64}$/);
+const RoomGame = z.number().int().positive();
+export const RoomRematchSchema = z.object({ game: RoomGame });
+// Commands without an edition number are safe only in a room's first game.
+const InRoom = z.object({ game: RoomGame.default(1) });
+export const RoomCreateSchema = z.object({ play: z.boolean().optional() });
+export const RoomParticipationSchema = InRoom.extend({ play: z.boolean(), name: NameSchema.optional() });
+export const RoomVoteSchema = z.object({
+  categories: z.array(z.string().min(1).max(64)).max(3)
+    .refine((names) => names.length === new Set(names).size),
+  count: z.number().int().positive().nullable().default(null),
+});
+export type RoomVote = z.infer<typeof RoomVoteSchema>;
+export const RoomVoteRequestSchema = InRoom.extend(RoomVoteSchema.shape);
+export const RoomNextSchema = InRoom.extend({ index: z.number().int().min(-1) });
+export const RoomAnswerSchema = InRoom.extend({ index: z.number().int().min(0), choice: z.number().int().min(0).max(3) });
+/** Mobile hosts use a bearer header on upgrade. Browser credentials travel only inside the socket. */
+export const RoomCommandSchema = z.discriminatedUnion("type", [
+  z.object({ type: z.literal("guest"), ticket: RoomTicketSchema }),
+  z.object({ type: z.literal("host"), token: z.string().max(128) }),
+  SignUpRequestSchema.extend({ type: z.literal("join") }),
+  RoomVoteRequestSchema.extend({ type: z.literal("vote") }),
+  RoomNextSchema.extend({ type: z.literal("next") }),
+  RoomAnswerSchema.extend({ type: z.literal("answer") }),
+]);
+export type RoomCommand = z.infer<typeof RoomCommandSchema>;
+
+export const RoomViewSchema = z.object({
+  code: RoomCodeSchema,
+  game: RoomGame.default(1),
+  phase: z.enum(["lobby", "question", "reveal", "finished"]),
+  index: z.number().int(),
+  total: z.number().int(),
+  /** Lobby only. The caller's ballot is private, standings are shared. */
+  voting: z.object({
+    categories: z.array(z.string()),
+    counts: z.array(z.number().int()),
+    maxCount: z.number().int().positive(),
+    leaders: z.array(z.object({ category: z.string(), votes: z.number().int() })),
+    voters: z.number().int(),
+    mine: RoomVoteSchema.nullable(),
+  }).optional(),
+  players: z.array(z.object({
+    name: NameSchema, score: z.number().int(),
+    /** Present only at reveal. Null means the player timed out. */
+    choice: RoomAnswerSchema.shape.choice.nullable().optional(),
+  })),
+  answered: z.number().int(),
+  question: QuestionViewSchema.nullable(),
+  correctChoice: z.number().int().nullable(),
+  serverNow: z.number(),
+  /** Available after locking a personal answer, or publicly when the timer closes. */
+  details: z.object({
+    explanation: AnswerResultSchema.shape.explanation,
+    source: AnswerResultSchema.shape.source,
+    difficulty: DifficultyLabelSchema.nullable(),
+  }).optional(),
+  /** Private to the authenticated playing host or the guest with the matching ticket. */
+  you: NameSchema.nullable(),
+  choice: z.number().int().nullable(),
+  yourAnswerCorrect: z.boolean().nullable(),
+});
+export type RoomView = z.infer<typeof RoomViewSchema>;
+
+/** Host commands use normal bearer auth. Reading the TV screen is public.
+ * QR guests join and answer with a client-generated X-Room-Ticket (32 random bytes, hex). */
 export const routes = {
+  watchRoom: { method: "GET", path: "/api/rooms/:code/ws", response: z.union([RoomViewSchema, ErrorBodySchema]) },
+  createRoom: { method: "POST", path: "/api/rooms", body: RoomCreateSchema.optional(), response: RoomViewSchema },
+  roomParticipation: { method: "POST", path: "/api/rooms/:code/participation", body: RoomParticipationSchema, response: RoomViewSchema },
+  roomVote: { method: "POST", path: "/api/rooms/:code/vote", body: RoomVoteRequestSchema, response: RoomViewSchema },
+  roomRematch: { method: "POST", path: "/api/rooms/:code/rematch", body: RoomRematchSchema, response: RoomViewSchema },
+  getRoom: { method: "GET", path: "/api/rooms/:code", response: RoomViewSchema },
+  joinRoom: { method: "POST", path: "/api/rooms/:code/join", body: SignUpRequestSchema, response: RoomViewSchema },
+  roomAnswer: { method: "POST", path: "/api/rooms/:code/answer", body: RoomAnswerSchema, response: RoomViewSchema },
+  advanceRoom: { method: "POST", path: "/api/rooms/:code/next", body: RoomNextSchema, response: RoomViewSchema },
   signUp: { method: "POST", path: "/api/users", body: SignUpRequestSchema, response: SessionSchema },
   me: { method: "GET", path: "/api/me", response: UserSchema },
   listDuels: { method: "GET", path: "/api/duels", response: z.array(DuelViewSchema) },

@@ -1,4 +1,4 @@
-import type { User } from "@klokduell/shared";
+import type { DuelView, User } from "@klokduell/shared";
 import type { Backend } from "./backend";
 import { animate, ease, reducedMotion } from "./ui/motion";
 
@@ -11,6 +11,8 @@ export interface Screen {
 
 export interface Nav {
   kind?: "forward" | "back" | "none";
+  /** A just-picked round is ready to play without fetching the same view again. */
+  duel?: DuelView;
   /** Flood the stage with this colour from the last touch point, then cut to the new screen. */
   flood?: string;
 }
@@ -22,7 +24,7 @@ export interface App {
   go(path: string, nav?: Nav): void;
 }
 
-export type Route = (app: App, args: string[], query: URLSearchParams) => Screen | Promise<Screen>;
+export type Route = (app: App, args: string[], query: URLSearchParams, nav: Nav) => Screen | Promise<Screen>;
 type Routes = [pattern: RegExp, route: Route][];
 
 const lastTouch = { x: 195, y: 600 };
@@ -67,7 +69,7 @@ export function startRouter(app: Omit<App, "go">, routes: Routes, gate: (app: Ap
     const overlay = document.createElement("div");
     Object.assign(overlay.style, { position: "absolute", inset: "0", zIndex: "30", background: color });
     app.root.append(overlay);
-    await animate(overlay, [{ clipPath: `circle(0px at ${x}px ${y}px)` }, { clipPath: `circle(140% at ${x}px ${y}px)` }], { duration: 520, easing: ease.glide });
+    await animate(overlay, [{ clipPath: `circle(0px at ${x}px ${y}px)` }, { clipPath: `circle(140% at ${x}px ${y}px)` }], { duration: 150, easing: ease.glide });
     return () => overlay.remove();
   }
 
@@ -83,7 +85,7 @@ export function startRouter(app: Omit<App, "go">, routes: Routes, gate: (app: Ap
       const match = routes.map(([pattern, route]) => [pattern.exec(path), route] as const).find(([m]) => m);
       const [found, route] = match ?? [[""], routes[0]![1]];
       try {
-        next = await route(full, found!.slice(1).map(decodeURIComponent), new URLSearchParams(search));
+        next = await route(full, found!.slice(1).map(decodeURIComponent), new URLSearchParams(search), nav);
       } catch (error) {
         console.error(error);
         void clear?.then((remove) => remove());
@@ -96,7 +98,7 @@ export function startRouter(app: Omit<App, "go">, routes: Routes, gate: (app: Ap
     const screen = next;
     if (clear) {
       const remove = await clear;
-      swap(screen);
+      if (mine === token) swap(screen);
       remove();
     } else if (nav.kind === "none" || !current || reducedMotion() || !document.startViewTransition) {
       swap(screen);

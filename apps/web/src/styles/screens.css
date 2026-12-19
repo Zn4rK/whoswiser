@@ -1094,3 +1094,9 @@
 .category-sheet p {
   margin: -4px 0 6px;
 }
+
+.tile--room {
+  background: #52e2b4;
+  color: #211941;
+  box-shadow: 0 5px #198664;
+}

@@ -12,3 +12,4 @@ export * from "./pool";
 export * from "./rating";
 export * from "./stats";
 export * from "./profile";
+export * from "./room";

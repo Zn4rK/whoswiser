@@ -1,10 +1,32 @@
-import { GameError, type AnswerRequest, type ErrorCode, type ReportRequest, type Session, type User } from "@klokduell/shared";
+import { AnswerResultSchema, GameError, type AnswerRequest, type ErrorCode, type ReportRequest, type Session, type User } from "@klokduell/shared";
 import type { KeyValue } from "./storage";
-import type { Backend } from "./types";
+import type { Backend, PlayResult } from "./types";
 
 const TOKEN_KEY = "klokduell:token";
 const HOME_POLL_MS = 6_000;
 const PING_MS = 30_000;
+const NDJSON = "application/x-ndjson";
+
+/** Network chunks can contain partial UTF-8 characters, several lines or no final newline. */
+async function* answerLines(body: ReadableStream<Uint8Array>) {
+  const reader = body.getReader();
+  const decoder = new TextDecoder();
+  let pending = "";
+  try {
+    for (;;) {
+      const { done, value } = await reader.read();
+      pending += decoder.decode(value, { stream: !done });
+      const lines = pending.split("\n");
+      pending = done ? "" : lines.pop()!;
+      for (const line of lines) {
+        if (line.trim()) yield AnswerResultSchema.parse(JSON.parse(line));
+      }
+      if (done) return;
+    }
+  } finally {
+    reader.releaseLock();
+  }
+}
 
 /** Talks to the Worker. One method per endpoint in `routes` (packages/shared/src/contract.ts). */
 export class RemoteBackend implements Backend {
@@ -15,16 +37,38 @@ export class RemoteBackend implements Backend {
     private baseUrl = "",
   ) {}
 
-  private async call<T>(method: string, path: string, body?: unknown): Promise<T> {
+  private async request(method: string, path: string, body?: unknown, accept = "application/json"): Promise<Response> {
     const token = this.storage.get(TOKEN_KEY);
     const response = await fetch(`${this.baseUrl}/api${path}`, {
       method,
-      headers: { ...(token && { Authorization: `Bearer ${token}` }), ...(body !== undefined && { "Content-Type": "application/json" }) },
+      headers: { Accept: accept, ...(token && { Authorization: `Bearer ${token}` }), ...(body !== undefined && { "Content-Type": "application/json" }) },
       body: body === undefined ? undefined : JSON.stringify(body),
     });
-    const data = (await response.json().catch(() => null)) as { error?: { code: ErrorCode; message: string } } | null;
-    if (!response.ok) throw new GameError(data?.error?.code ?? "bad_request", data?.error?.message ?? `HTTP ${response.status}`);
-    return data as T;
+    if (!response.ok) {
+      const data = (await response.json().catch(() => null)) as { error?: { code: ErrorCode; message: string } } | null;
+      throw new GameError(data?.error?.code ?? "bad_request", data?.error?.message ?? `HTTP ${response.status}`);
+    }
+    return response;
+  }
+
+  private async call<T>(method: string, path: string, body?: unknown): Promise<T> {
+    return (await this.request(method, path, body)).json();
+  }
+
+  private async answer(path: string, request: AnswerRequest): Promise<PlayResult> {
+    const response = await this.request("POST", path, request, NDJSON);
+    if (!response.body || !response.headers.get("content-type")?.startsWith(NDJSON)) {
+      return AnswerResultSchema.parse(await response.json());
+    }
+    const lines = answerLines(response.body);
+    const first = await lines.next();
+    if (first.done) throw new GameError("bad_request", "Tomt svar från servern");
+    const result = first.value;
+    // A lost connection after the first line must never invalidate a scored answer.
+    const statsUpdate = lines.next().then((next) =>
+      !next.done && next.value.questionId === result.questionId ? next.value.stats : null,
+    ).catch(() => null).finally(() => lines.return(undefined));
+    return { ...result, statsUpdate };
   }
 
   async currentUser(): Promise<User | null> {
@@ -50,12 +94,12 @@ export class RemoteBackend implements Backend {
   joinDuel = (code: string) => this.call<never>("POST", `/invites/${encodeURIComponent(code)}/join`);
   pickCategory = (id: string, category: string) => this.call<never>("POST", `/duels/${id}/category`, { category });
   revealQuestion = (id: string) => this.call<never>("POST", `/duels/${id}/reveal`);
-  answerQuestion = (id: string, answer: AnswerRequest) => this.call<never>("POST", `/duels/${id}/answer`, answer);
+  answerQuestion = (id: string, answer: AnswerRequest) => this.answer(`/duels/${id}/answer`, answer);
   rematch = (id: string) => this.call<never>("POST", `/duels/${id}/rematch`);
   poolOverview = () => this.call<never>("GET", "/pool");
   poolNext = (category?: string) => this.call<never>("POST", "/pool/next", { category });
   poolReveal = (setId: string) => this.call<never>("POST", `/pool/sets/${setId}/reveal`);
-  poolAnswer = (setId: string, answer: AnswerRequest) => this.call<never>("POST", `/pool/sets/${setId}/answer`, answer);
+  poolAnswer = (setId: string, answer: AnswerRequest) => this.answer(`/pool/sets/${setId}/answer`, answer);
   poolResult = (setId: string) => this.call<never>("GET", `/pool/sets/${setId}/result`);
   reportQuestion = (report: ReportRequest) => this.call<never>("POST", "/reports", report);
   profile = () => this.call<never>("GET", "/profile");

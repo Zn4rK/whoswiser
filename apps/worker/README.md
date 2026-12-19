@@ -1,6 +1,7 @@
 # @klokduell/worker
 
-Cloudflare Worker with Hono for routing and SQLite-backed Durable Objects as the only database.
+Cloudflare Worker with Hono for routing and [durable-db](https://github.com/eagerpatch/durable-db)
+for SQLite storage in Durable Objects.
 
 | Object | One per | Stores | Notes |
 | --- | --- | --- | --- |
@@ -10,12 +11,84 @@ Cloudflare Worker with Hono for routing and SQLite-backed Durable Objects as the
 | `DirectoryDO` | (single) | invite code → duel id; the set of quarantined question ids | selecting a round reads the quarantine list in one call |
 | `StatsDO` | shard (16) | per-question statistics and report notes | sharded by a hash of the question id (`STATS_SHARDS` in `env.ts`) |
 | `LadderDO` | (single) | every player's skill per category | answers "better than X % of players" on the profile |
+| `RoomDO` | TV room code | host ID, guest tickets, questions, answers and scores | the display sees public results, each participant sees their own choice, and an alarm removes room data after four hours |
 
-The rules themselves are in `@klokduell/shared`; the objects add persistence, alarms and fan-out.
-`DuelDO` keeps its state as one JSON document in a one-row table, because the shared engine
-works on that document. The other objects use relational tables.
+The rules live in `@klokduell/shared`. The objects handle persistence, alarms and fan-out.
+`DuelDO` stores the game in a one-row table. `RoomDO` stores the mutable game state
+and the frozen list of questions separately, so a vote or answer only updates one small row.
 
-## What happens on an answer
+## Schema changes
+
+Each class extends `SqliteDurableObject` from `durable-db/db`. Schema changes run via
+`ensureMigrations()` in `blockConcurrencyWhile`. RoomDO defers the first migration
+until room creation so mistyped codes leave no tables. The existing six classes retain their binding names,
+object keys and table layouts. Their `0001_*` migrations use `IF NOT EXISTS` so a populated
+database can adopt the migration journal in place. Subsequent migrations add indexes for
+duel history and report notes. `test/migrations.test.ts` exercises the upgrade on an evicted
+object with existing player data.
+
+Add a new, lexically ordered key to the object's `migrations` for each schema change.
+Keep published entries intact. The durable-db journal records completed chunks per object.
+Wrangler's `migrations` separately track changes to the set of object classes.
+
+The directory uses the typed Kysely client exposed by durable-db. A single insert
+reserves each invite code. The game objects use the base class's synchronous `sql` for
+read-modify-write operations without yielding between checking and storing a move.
+These handwritten classes keep the project's Wrangler workflow, alarms, RPC signatures
+and hibernating WebSockets. The runtime dependency needs `nodejs_compat` in both configs.
+
+## Soffquiz traffic and cost
+
+Each room has one writer. Creating a room selects a default set of ten questions, excluding
+quarantined IDs. A vote can change the draw at start. Guests use room tickets and have no global player record. Their
+answers affect only the room scoreboard, keeping the statistics and profile objects
+out of the answer path.
+
+- Use `POST /api/rooms` with a signed user token to create a room. Open
+  `/api/rooms/:code/ws` once per screen. TV screens are public and read-only.
+  A native host provides its bearer token on upgrade. Browser hosts and guests use
+  `?role=host` or `?role=guest` and identify themselves in the first message.
+  The QR contains a public link. The Cast channel carries the code and an optional sound setting.
+- Creating with `{ "play": true }` seats the host using their authenticated UUID. Legacy empty POSTs
+  retain moderator mode. Hosts can change participation and their room nickname in the lobby.
+  Their existing socket also delivers their own answers. No second guest session is needed.
+- Players can send one editable ballot with up to three categories or Blandat and an optional
+  integer question count. The current maximum is 720, limited by bank size and room lifetime.
+  The top three categories share the draw. Blandat wins a tie for first. The most popular
+  count wins, with ties settled by distance to ten, then the smaller count.
+- Guests send `join`, `vote` and `answer`. Only the host may send `next`. Every answer
+  or advance refers to the current game and question index. Retries cannot advance twice
+  or change a locked choice. A reconnect restores the guest's choice from SQLite.
+  A locked choice unlocks a private verdict, explanation, source and difficulty from the question bank.
+  At reveal each player's public entry carries their choice or null for a timeout.
+  Only the host and displays need a new count for each answer or vote.
+- After the results, `POST /api/rooms/:code/rematch` with the finished game number keeps
+  the room, guest tickets and display connections, resets scores and votes, increments
+  the game number and renews the four-hour expiry. Missing game numbers default to game one.
+- The server owns the deadline and releases the correct option when everyone has
+  answered or time is up. Clients render the clock locally. The room uses hibernating
+  WebSockets and one alarm for the next deadline or expiry. No timer runs every second.
+  An accepted move writes one state row. At expiry the object closes sockets and
+  deletes its storage.
+
+The [Cloudflare pricing model](https://developers.cloudflare.com/durable-objects/platform/pricing/)
+counts 20 incoming WebSocket messages as one Durable Object request. Outgoing messages
+are free and an object can stop accruing duration charges while it hibernates.
+With a playing native host, one TV, eight guests, ten answers per player and no votes or reconnects,
+expect 10 upgrades and 117 inbound messages (8 × 12 guest messages + 21 host commands).
+This estimates transport only. Account separately for setup, Worker requests, alarms,
+time active, storage operations and retries. [WebRTC](https://webrtc.org/getting-started/peer-connections)
+would still need signaling and may need a [TURN relay](https://webrtc.org/getting-started/turn-server).
+
+Run `SOFFQUIZ_IDLE_MS=15000 node scripts/e2e-soffquiz.mjs` from the repository root
+against the local Worker. A reference run with one web host, a TV, a simulated Cast
+receiver, two guests and one guest reload measured four HTTP POSTs (signup, creation,
+nickname edit and rematch), six WebSocket connections and 44 messages sent to the server
+across a seven-question game and a one-question rematch, including four votes.
+The idle lobby sent no messages or API requests. This test measures client traffic.
+Use production metrics to determine actual charges.
+
+## What happens on a duel or pool answer
 
 `DuelDO` or `SetDO` checks the answer with the shared rules, then `record.ts` books it:
 
@@ -23,8 +96,14 @@ works on that document. The other objects use relational tables.
 2. `StatsDO` (the question's shard) adds the attempt and recalibrates the difficulty `b`;
 3. `UserDO` logs the answer and moves `θ` against `b`, then pushes the new skill to `LadderDO`.
 
-The response carries the question's public statistics (`AnswerResult.stats`). A retried
-answer is served from storage and is not counted twice. A question that was opened and
+The 650 ms intro precedes the 20 second clock. Clients sending
+`Accept: application/x-ndjson` on either answer endpoint receive the locked
+`AnswerResult` with `stats: null` first. The same response carries a second line
+with the statistics. The object uses `waitUntil` so leaving after the verdict
+does not cancel the history update. Legacy clients get one JSON object with stats.
+Errors before a verdict are regular JSON errors.
+
+A retried answer is served from storage and is not counted twice. A question that was opened and
 abandoned times out as wrong for the game but is not counted in the statistics.
 
 ## Reports and review
@@ -42,9 +121,12 @@ secret is not set:
 ## Auth
 
 Guests only. `POST /api/users` returns a token `<userId>.<HMAC-SHA256>` signed with
-`AUTH_SECRET`; nothing is stored per session. Send it as `Authorization: Bearer …`
-(`?token=` for the WebSocket). `GET /api/invites/:code` is public so that an invited
+`AUTH_SECRET`. Nothing is stored per session. Send it as `Authorization: Bearer …`.
+Only the duel WebSocket accepts `?token=`. `GET /api/invites/:code` is public so that an invited
 newcomer can see who is challenging them.
+
+The local dev script supplies fixed development secrets. Keep it on loopback.
+Use independent secrets for deployment. The API requires `AUTH_SECRET`.
 
 ## Endpoints
 
@@ -55,16 +137,18 @@ See `routes` in `packages/shared/src/contract.ts`. Errors are
 
 ```sh
 npm run dev -w @klokduell/worker      # wrangler dev on :8787 (build apps/web first to get the client too)
-npm test -w @klokduell/worker         # runs inside workerd via @cloudflare/vitest-pool-workers
+npm test -w @klokduell/worker         # runs inside workerd via @cloudflare/vitest-plugin
+cd apps/worker
 npx wrangler secret put AUTH_SECRET   # production secrets
-npx wrangler secret put ADMIN_TOKEN
-npm run deploy -w @klokduell/worker
+npx wrangler secret put ADMIN_TOKEN   # optional
+npm run deploy
 ```
 
 `wrangler.jsonc` serves `apps/web/dist` as static assets, with `/api/*` always reaching the
 Worker first. `wrangler.test.jsonc` is the same without assets, so tests need no web build.
-Tests run with `isolatedStorage: false`: per-test isolation cannot snapshot SQLite objects
-that hold WebSockets, so each test signs up its own players.
+The Vitest 4 integration tests call the Worker through `exports.default.fetch`.
+Each test creates its own players. The migration test uses `evictDurableObject` to
+exercise a fresh constructor against populated storage.
 
 ## Known gaps
 
@@ -78,5 +162,3 @@ that hold WebSockets, so each test signs up its own players.
 - Changing `STATS_SHARDS` orphans existing statistics.
 - The admin token is compared as a plain string and there is no review UI.
 - A duel that nobody joins is forfeited after 48 h but never deleted.
-- `@cloudflare/vitest-pool-workers` has been renamed `@cloudflare/vitest-plugin`; the
-  pinned version works with vitest 3.2 and should be migrated when vitest is upgraded.
