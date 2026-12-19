@@ -10,7 +10,7 @@ struct SofaScreen: View {
     let sending, needsRetry: Bool
     let choose: (Int) -> Void
     let retry: () -> Void
-    let close, advance, restart: () -> Void
+    let close, advance, restart, cancel: () -> Void
     @State private var showAnswers = false
     @Environment(\.scenePhase) private var scenePhase
     @State private var previousIdleSetting: Bool?
@@ -19,7 +19,11 @@ struct SofaScreen: View {
         GeometryReader { geo in
             let scale = min(1.7, max(0.9, min(geo.size.width, geo.size.height) / 370))
             VStack(spacing: 10 * scale) {
-                header(scale)
+                let compact = geo.size.width < 600 * scale
+                header(scale, compact: compact)
+                if compact, let question = room.question {
+                    QuestionCategory(category: question.category, scale: scale)
+                }
                 GeometryReader { content in
                     switch room.phase {
                     case .lobby: welcome(content.size)
@@ -58,7 +62,7 @@ struct SofaScreen: View {
         }
     }
 
-    private func header(_ scale: CGFloat) -> some View {
+    private func header(_ scale: CGFloat, compact: Bool) -> some View {
         HStack(spacing: 10) {
             Button(action: close) {
                 Image(systemName: "arrow.down.right.and.arrow.up.left")
@@ -72,6 +76,10 @@ struct SofaScreen: View {
                 Text("Soffquiz").font(.rounded(22 * scale, .black))
             }
             Spacer(minLength: 0)
+            if !compact, let question = room.question {
+                QuestionCategory(category: question.category, scale: scale)
+                Spacer(minLength: 0)
+            }
             if reconnecting {
                 Label("Återansluter", systemImage: "wifi.exclamationmark")
             } else if room.phase == .question {
@@ -80,6 +88,17 @@ struct SofaScreen: View {
                 Text("\(room.numberCorrect) av \(room.players.count) rätt").foregroundStyle(Color.sea)
             } else {
                 Text("Rum \(room.code)").foregroundStyle(Color.sun)
+            }
+            if room.phase == .question || room.phase == .reveal {
+                Button(action: cancel) {
+                    ViewThatFits(in: .horizontal) {
+                        Text("Avbryt quiz").font(.rounded(15 * scale)).fixedSize()
+                        Image(systemName: "xmark.circle.fill").font(.rounded(21 * scale))
+                    }
+                    .padding(.horizontal, 10 * scale).frame(height: 42 * scale)
+                    .background(.white.opacity(0.16), in: RoundedRectangle(cornerRadius: 16))
+                }
+                .accessibilityLabel("Avbryt quiz").accessibilityIdentifier("room-cancel")
             }
         }.font(.rounded(17 * scale)).lineLimit(1).minimumScaleFactor(0.72)
     }

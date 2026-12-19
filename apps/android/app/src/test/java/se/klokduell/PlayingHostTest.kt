@@ -32,6 +32,67 @@ class PlayingHostTest {
         assertFalse(room.copy(phase = "reveal").canAnswer)
     }
 
+    @Test fun aPresenterCanCancelButAnOldDialogCannotCancelTheNextQuestionOrGame() {
+        val presenting = room.copy(you = null)
+        val page = Screen.Host(presenting, deadline = 100L)
+        assertTrue(page.canCancel(presenting))
+        assertTrue(page.copy(room = presenting.copy(phase = "reveal")).canCancel(presenting))
+        assertTrue(Screen.Host(room.copy(choice = 2), 100L).canCancel(room))
+        assertFalse(page.canCancel(presenting.copy(phase = "lobby")))
+        assertFalse(page.copy(room = presenting.copy(phase = "finished")).canCancel(presenting))
+        assertFalse(page.copy(room = presenting.copy(index = 2)).canCancel(presenting))
+        assertFalse(page.copy(room = presenting.copy(game = 2)).canCancel(presenting))
+        assertFalse(page.copy(room = presenting.copy(code = "DEF567")).canCancel(presenting))
+    }
+
+    @Test fun cancellationDiscardsTheOldTimerPendingChoiceAndLateReveal() {
+        val page = Screen.Host(room, deadline = 100L, pendingChoice = 2)
+        val counts = page.updated(room.copy(answered = 1), 90L)
+        assertEquals(2, counts.pendingChoice)
+        assertEquals(100L, counts.deadline)
+        val reset = room.copy(game = 2, phase = "lobby", index = -1, question = null,
+            players = room.players.map { it.copy(score = 0) })
+        val lobby = counts.updated(reset, 120L)
+        assertNull(lobby.pendingChoice)
+        assertNull(lobby.deadline)
+        assertFalse(lobby.accepts(2, 120L))
+        assertFalse(lobby.canCancel(room))
+        assertSame(lobby, lobby.updated(room.copy(choice = 2, serverNow = 10_000), 130L))
+        assertSame(lobby, lobby.updated(room.copy(phase = "reveal", serverNow = 30_000), 140L))
+        val repeatedIndex = counts.updated(room.copy(game = 2), 150L)
+        assertNull(repeatedIndex.pendingChoice)
+        assertEquals(room.deadline(150L), repeatedIndex.deadline)
+    }
+
+    @Test fun onlyAnExistingGuestCanBeRemovedFromTheCurrentHostView() {
+        for (phase in listOf("lobby", "question", "reveal", "finished")) {
+            val active = room.copy(phase = phase)
+            val host = Screen.Host(active, deadline = null)
+            assertTrue(host.canKick(active, "Agnes"))
+            assertFalse(host.canKick(active, "Mia"))
+            assertFalse(host.canKick(active, "agnes"))
+            assertFalse(host.canKick(active.copy(game = 2), "Agnes"))
+            assertFalse(host.canKick(active.copy(index = 2), "Agnes"))
+            assertFalse(host.canKick(active.copy(code = "DEF567"), "Agnes"))
+            assertFalse(host.copy(room = active.copy(players = active.players.drop(1))).canKick(active, "Agnes"))
+            val presenter = active.copy(you = null)
+            assertTrue(Screen.Host(presenter, null).canKick(presenter, "Agnes"))
+        }
+    }
+
+    @Test fun removingAGuestMayDecreaseTheAnswerCountWithoutResettingTheClock() {
+        val active = room.copy(answered = 1)
+        val page = Screen.Host(active, deadline = 100L)
+        val impossible = active.copy(answered = 0, serverNow = 4150)
+        assertSame(page, page.updated(impossible, 70L))
+        val smaller = impossible.copy(players = active.players.drop(1))
+        val next = page.updated(smaller, 70L)
+        assertEquals(0, next.room.answered)
+        assertEquals(100L, next.deadline)
+        assertFalse(next.canKick(active, "Agnes"))
+        assertSame(next, next.updated(active.copy(serverNow = 4150), 71L))
+    }
+
     @Test fun feedbackIsPrivateUntilRevealAndSummaryIncludesTimeouts() {
         val locked = room.copy(choice = 1, yourAnswerCorrect = true,
             details = RoomDetails("Berlin ligger i Tyskland.", Source("Berlin", "https://sv.wikipedia.org/wiki/Berlin"), "easy"))

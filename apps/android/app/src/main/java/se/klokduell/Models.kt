@@ -104,9 +104,15 @@ internal fun List<String>.toggleCategory(name: String): List<String> = when {
         if (code != other.code || game != other.game) return code == other.code && other.game > game
         if (index != other.index) return other.index > index
         if (serverNow > other.serverNow || (phase == "reveal" && other.phase == "question")) return false
-        return phase != "question" || (other.answered >= answered && (choice == null || choice == other.choice))
+        // The lobby is the only place new players may join. Removing an answered
+        // player during a question legitimately lowers both counters.
+        val removed = players.size - other.players.size
+        if (phase != "lobby" && removed < 0) return false
+        return phase != "question" || (other.answered + removed >= answered && (choice == null || choice == other.choice))
     }
     val playing get() = you != null
+    val canCancel get() = phase == "question" || phase == "reveal"
+    fun canRemove(name: String) = name != you && players.any { it.name == name }
     val canAnswer get() = playing && phase == "question" && choice == null
     val ownScore get() = players.firstOrNull { it.name == you }?.score ?: 0
 

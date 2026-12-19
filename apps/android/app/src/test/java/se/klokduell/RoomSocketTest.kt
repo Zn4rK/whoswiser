@@ -2,6 +2,7 @@ package se.klokduell
 
 import kotlinx.coroutines.*
 import kotlinx.coroutines.channels.Channel
+import kotlinx.serialization.encodeToString
 import okhttp3.*
 import okhttp3.mockwebserver.MockResponse
 import okhttp3.mockwebserver.MockWebServer
@@ -13,15 +14,17 @@ class RoomSocketTest {
         assertEquals(listOf(2000L, 4000L, 8000L, 16000L, 32000L, 32000L), (0..5).map(::retryDelay))
     }
 
-    @Test fun pushAndAdvanceUseOneAuthenticatedConnection() = runBlocking {
+    @Test fun oneAuthenticatedConnectionCoversPlayingResultsDeparturesAndRematch() = runBlocking {
         val lobby = """{"code":"ABC234","phase":"lobby","index":-1,"total":1,"players":[{"name":"Agnes","score":0}],"answered":0,"serverNow":4100,"question":null,"correctChoice":null}"""
         val commands = Channel<String>(Channel.UNLIMITED)
         val snapshots = Channel<Room>(Channel.UNLIMITED)
+        val connection = CompletableDeferred<WebSocket>()
         val server = MockWebServer()
         server.enqueue(MockResponse().withWebSocketUpgrade(object : WebSocketListener() {
             var attempts = 0
 
             override fun onOpen(webSocket: WebSocket, response: Response) {
+                connection.complete(webSocket)
                 webSocket.send(lobby)
             }
 
@@ -48,8 +51,23 @@ class RoomSocketTest {
                 assertEquals("wrong_question", (error as ApiError).code)
                 assertEquals("""{"type":"next","index":-1}""", commands.receive())
                 assertTrue(stream.advance(-1))
-                assertEquals("finished", snapshots.receive().phase)
-                job.join()
+                val podium = snapshots.receive()
+                assertEquals("finished", podium.phase)
+                assertEquals(1, podium.players.size)
+                assertTrue(job.isActive)
+                val socket = connection.await()
+                socket.send(wire.encodeToString(podium.copy(players = emptyList(), serverNow = 5000)))
+                val empty = snapshots.receive()
+                assertTrue(podium.acceptsUpdate(empty))
+                assertFalse(empty.canRemove("Agnes"))
+                assertTrue(empty.players.isEmpty())
+                socket.send(wire.encodeToString(empty.copy(phase = "lobby", index = -1, game = 2, serverNow = 6000)))
+                val rematch = snapshots.receive()
+                assertTrue(empty.acceptsUpdate(rematch))
+                assertEquals(2, rematch.game)
+                assertEquals("lobby", rematch.phase)
+                assertTrue(job.isActive)
+                job.cancelAndJoin()
                 assertFalse(stream.advance(1))
                 assertEquals(1, server.requestCount)
             }

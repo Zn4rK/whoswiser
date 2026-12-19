@@ -24,6 +24,8 @@ export interface Room {
   hostName?: string;
   /** Rooms saved before rematches are still playing their first game. */
   game?: number;
+  /** Distinguish a retried reset from a stale command for a different action. */
+  lastReset?: "rematch" | "cancel" | "empty";
   expiresAt: number;
   players: Participant[];
   /** Lobby only. Older rooms retain their original question list without voting. */
@@ -88,18 +90,34 @@ function phase(room: Room, now: number): RoomView["phase"] {
   return "question";
 }
 
-/** Reset the game in place so every connected screen and guest ticket stays in the room. */
 export function rematchRoom(
+  room: Room, host: string, previousGame: number, bank: Bank, blocked: Set<string>, rng: Rng, now: number,
+): boolean {
+  return resetRoom("rematch", room, host, previousGame, bank, blocked, rng, now);
+}
+
+export function cancelRoom(
+  room: Room, host: string, previousGame: number, bank: Bank, blocked: Set<string>, rng: Rng, now: number,
+): boolean {
+  return resetRoom("cancel", room, host, previousGame, bank, blocked, rng, now);
+}
+
+/** Reset the game in place so every connected screen and guest ticket stays in the room. */
+function resetRoom(
+  action: "cancel" | "rematch" | "empty",
   room: Room, host: string, previousGame: number, bank: Bank, blocked: Set<string>, rng: Rng, now: number,
 ): boolean {
   if (host !== room.host) throw new GameError("unauthorized");
   const game = room.game ?? 1;
   const current = phase(room, now);
-  if (game > 1 && previousGame === game - 1 && current === "lobby") return false;
+  if (game > 1 && previousGame === game - 1 && current === "lobby" && (room.lastReset ?? "rematch") === action) return false;
   if (previousGame !== game) throw new GameError("wrong_question");
-  if (current !== "finished") throw new GameError("not_your_turn");
+  const allowed = action === "empty" ? current !== "lobby"
+    : action === "rematch" ? current === "finished" : current === "question" || current === "reveal";
+  if (!allowed) throw new GameError("not_your_turn");
   const fresh = createRoom(room.code, host, bank, blocked, rng, now);
   fresh.game = game + 1;
+  fresh.lastReset = action;
   fresh.players = room.players.map(({ name, ticket }) => ({ name, ticket, score: 0, choice: null }));
   Object.assign(room, fresh);
   return true;
@@ -119,6 +137,26 @@ export function joinRoom(room: Room, ticket: string, name: string): boolean {
   checkName(room, ticket, name);
   room.players.push({ ticket, name, score: 0, choice: null });
   return true;
+}
+
+export type RoomDeparture = { type: "kick"; name: string } | { type: "leave" };
+
+/** Return the removed ticket privately to the transport so it can retire all its connections. */
+export function removeRoomGuest(
+  room: Room, actor: string, action: RoomDeparture, bank: Bank, blocked: Set<string>, rng: Rng, now: number,
+): string {
+  const kicking = action.type === "kick";
+  if (kicking !== (actor === room.host)) throw new GameError("unauthorized");
+  const index = room.players.findIndex((player) => kicking ? player.name === action.name : player.ticket === actor);
+  const player = room.players[index];
+  if (!player) throw new GameError(kicking ? "not_found" : "unauthorized");
+  if (player.ticket === room.host) throw new GameError("bad_request", "Du kan inte ta bort dig själv.");
+  if (room.players.length === 1 && room.index >= 0) {
+    // Reset before removal so a failed draw never strands the host in an empty quiz.
+    resetRoom("empty", room, room.host, room.game ?? 1, bank, blocked, rng, now);
+  }
+  room.players.splice(index, 1);
+  return player.ticket;
 }
 
 export function setHostParticipation(room: Room, host: User, play: boolean, name?: string): boolean {

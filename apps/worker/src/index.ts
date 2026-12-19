@@ -6,8 +6,11 @@ import {
   CODE_ALPHABET,
   randomCode,
   RoomAnswerSchema,
+  RoomCancelSchema,
   RoomCodeSchema,
   RoomCreateSchema,
+  RoomKickSchema,
+  RoomLeaveSchema,
   RoomNextSchema,
   RoomParticipationSchema,
   RoomRematchSchema,
@@ -137,6 +140,15 @@ app.post("/rooms/:code/join", async (c) => {
   return c.json(await unwrap(roomStub(c.env, RoomCodeSchema.parse(c.req.param("code"))).join(ticket, name)));
 });
 
+app.post("/rooms/:code/leave", async (c) => {
+  const header = c.req.header("X-Room-Ticket");
+  if (!header) throw new GameError("unauthorized");
+  const ticket = RoomTicketSchema.parse(header);
+  const { game } = RoomLeaveSchema.parse(await c.req.json());
+  const stub = roomStub(c.env, RoomCodeSchema.parse(c.req.param("code")));
+  return c.json(await unwrap(stub.removeGuest(ticket, { type: "leave" }, game)));
+});
+
 app.post("/rooms/:code/vote", async (c) => {
   const ticket = await roomSeat(c.req.raw.headers, c.env.AUTH_SECRET);
   if (!ticket) throw new GameError("unauthorized");
@@ -190,6 +202,18 @@ app.post("/rooms/:code/rematch", async (c) => {
   const { game } = RoomRematchSchema.parse(await c.req.json());
   const stub = roomStub(c.env, RoomCodeSchema.parse(c.req.param("code")));
   return c.json(await unwrap(stub.rematch(c.var.userId, game, await directoryStub(c.env).quarantined())));
+});
+
+app.post("/rooms/:code/cancel", async (c) => {
+  const { game } = RoomCancelSchema.parse(await c.req.json());
+  const stub = roomStub(c.env, RoomCodeSchema.parse(c.req.param("code")));
+  return c.json(await unwrap(stub.cancel(c.var.userId, game, await directoryStub(c.env).quarantined())));
+});
+
+app.post("/rooms/:code/kick", async (c) => {
+  const { game, name } = RoomKickSchema.parse(await c.req.json());
+  const stub = roomStub(c.env, RoomCodeSchema.parse(c.req.param("code")));
+  return c.json(await unwrap(stub.removeGuest(c.var.userId, { type: "kick", name }, game)));
 });
 
 app.post("/rooms/:code/next", async (c) => {

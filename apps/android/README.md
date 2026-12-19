@@ -24,6 +24,10 @@ I lobbyn kan du välja **Byt namn** för att spela under ett annat namn i rummet
 
 När du spelar som värd trycker du på ett av de fyra svaren i appen. Du ser genast om du svarade rätt. Cast-tv:n visar bara antal svar tills alla svarat eller tiden gått ut. Efter ditt svar kan du läsa en förklaring, se svårighetsgrad och öppna källan om den finns. När frågan är klar visas hur många som hade rätt, varje deltagares svar och den aktuella ställningen. I helskärm väljer du **Allas svar** för att visa detaljerna. Du styr när nästa fråga börjar.
 
+Under en fråga och när facit visas kan värden välja **Avbryt quiz**, även i helskärm och när värden bara leder spelet. Bekräfta för att återgå till lobbyn med samma spelare, namn, tv-anslutning och rumskod. Alla poäng och röster nollställs. Välj **Fortsätt spela** för att behålla omgången. Vill du bara sluta visa quizet på tv:n väljer du **Stoppa cast**.
+
+I värdvyn kan du välja **Ta bort** bredvid en gästs namn. Kontrollera namnet och bekräfta för att koppla bort spelaren från rummet. Det går att göra i lobbyn, under spelet och efter resultatet. När du speglar skärmen behöver du gå tillbaka från helskärm till värdvyn för att hantera deltagarna.
+
 Efter resultatet öppnar **Spela igen** en ny omgång i samma rum. Alla spelare stannar kvar med sina namn. Poäng och röster nollställs och ni kan rösta igen utan att skanna QR-koden på nytt. Detta fungerar även i helskärm. Välj **Skapa nytt rum** i värdvyn för en ny kod och en tom deltagarlista.
 
 ## Helskärm och skärmspegling
@@ -54,7 +58,9 @@ För en egen mottagare går det också att ange dessa två parametrar med `:app:
 
 ## Anslutning i Soffquiz
 
-Appen skapar och återupptar rum via HTTP. När spelledaren visar rummet använder `RoomSocket.kt` en WebSocket till `/api/rooms/:code/ws` med värdens token i Authorization-huvudet. Servern skickar aktuellt läge och ändringar. Värdens egna svar och kommandot för nästa fråga använder samma anslutning. Deltagande, namnbyte, sparade röster och omspel skickas via HTTP. Vid avbrott kan appen skicka samma svar över HTTP med värdens token. Nedräkningen sker på telefonen. I en inaktiv lobby skickas inga återkommande anrop. Anslutningen stängs när appen går till bakgrunden, värden lämnar vyn eller spelet avslutas. Vid omspel återansluter appen till samma kod med ett nytt omgångsnummer. Sena uppdateringar från en tidigare omgång ignoreras.
+Appen skapar och återupptar rum via HTTP. När spelledaren visar rummet använder `RoomSocket.kt` en WebSocket till `/api/rooms/:code/ws` med värdens token i Authorization-huvudet. Servern skickar aktuellt läge och ändringar. Värdens egna svar och kommandot för nästa fråga använder samma anslutning. Deltagande, namnbyte, sparade röster, borttagning av spelare, avbrott och omspel skickas via HTTP. Vid anslutningsfel kan appen skicka samma svar över HTTP med värdens token. Nedräkningen sker på telefonen.
+
+Anslutningen hålls öppen genom resultatvisning och omspel. När en gäst lämnar försvinner namnet från listan även efter sista frågan. I en stilla lobby och på resultatskärmen skickas inga återkommande anrop. Sena uppdateringar från tidigare omgångar ignoreras. Anslutningen stängs när appen går till bakgrunden eller värden lämnar rummet.
 
 Vid anslutningsfel hämtar appen en ögonblicksbild via HTTP per misslyckat försök och väntar 2, 4, 8, 16 och därefter 32 sekunder före återanslutning. Det går att styra quizet via HTTP under avbrottet. Om ett skickat kommando saknar bekräftelse hämtas rumsläget på nytt innan värden kan kontrollera vilken fråga som är aktiv.
 

@@ -7,6 +7,7 @@ interface ConnectionOptions {
   show: (view: RoomView) => void;
   notice: (message: string) => void;
   expired: () => void;
+  removed: (kicked: boolean) => void;
 }
 
 type Move = Extract<RoomCommand, { type: "answer" | "join" | "next" | "vote" }>;
@@ -23,7 +24,7 @@ function awaitingVote(view: RoomView, move: Extract<Move, { type: "vote" }>) {
  * Never poll a healthy socket. After a disconnect, reconcile pending moves
  * against the next snapshot. An indexed move can never affect another question.
  */
-export function connectRoom({ code, token, ticket, show, notice, expired }: ConnectionOptions) {
+export function connectRoom({ code, token, ticket, show, notice, expired, removed }: ConnectionOptions) {
   const role = ticket ? "guest" : token ? "host" : "display";
   const path = "/api/rooms/" + code;
   const url = location.origin.replace(/^http/, "ws") + path + "/ws?role=" + role;
@@ -125,6 +126,11 @@ export function connectRoom({ code, token, ticket, show, notice, expired }: Conn
       clearTimeout(pongTimeout);
       ready = false;
       reconnecting = true;
+      if (ticket && (event.code === 4002 || event.code === 4003)) {
+        stop();
+        removed(event.code === 4003);
+        return;
+      }
       if (event.code === 4004) { stop(); expired(); return; }
       // A browser doesn't expose an HTTP status on a failed upgrade.
       // Check just the first failure so stale QR codes don't retry forever.

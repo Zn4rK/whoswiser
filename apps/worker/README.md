@@ -64,7 +64,16 @@ out of the answer path.
   Only the host and displays need a new count for each answer or vote.
 - After the results, `POST /api/rooms/:code/rematch` with the finished game number keeps
   the room, guest tickets and display connections, resets scores and votes, increments
-  the game number and renews the four-hour expiry. Missing game numbers default to game one.
+  the game number and renews the four-hour expiry. The host can also use
+  `POST /api/rooms/:code/cancel` during a question or reveal to return everyone to
+  the same lobby. Both endpoints require the current game number.
+- A host can remove a guest via `POST /api/rooms/:code/kick` with `game` and `name`.
+  A guest can leave via `POST /api/rooms/:code/leave` with `game` and the
+  `X-Room-Ticket` header. The object retires the ticket in a separate SQLite table
+  and closes all its sockets with code 4003 for removal or 4002 for a voluntary departure.
+  The browser clears its stored ticket only on voluntary departure. No ticket is
+  included in a public snapshot. The remaining players receive a fresh snapshot,
+  including an immediate reveal if everyone left has answered.
 - The server owns the deadline and releases the correct option when everyone has
   answered or time is up. Clients render the clock locally. The room uses hibernating
   WebSockets and one alarm for the next deadline or expiry. No timer runs every second.
@@ -82,9 +91,10 @@ would still need signaling and may need a [TURN relay](https://webrtc.org/gettin
 
 Run `SOFFQUIZ_IDLE_MS=15000 node scripts/e2e-soffquiz.mjs` from the repository root
 against the local Worker. A reference run with one web host, a TV, a simulated Cast
-receiver, two guests and one guest reload measured four HTTP POSTs (signup, creation,
-nickname edit and rematch), six WebSocket connections and 44 messages sent to the server
-across a seven-question game and a one-question rematch, including four votes.
+receiver and two guests measured nine HTTP POSTs, eight WebSocket connections and
+54 messages sent to the server. It includes a seven-question game, rematches, two
+cancellations, a guest reload, a voluntary departure and rejoin, a removal and an
+attempt to rejoin with the retired ticket.
 The idle lobby sent no messages or API requests. This test measures client traffic.
 Use production metrics to determine actual charges.
 

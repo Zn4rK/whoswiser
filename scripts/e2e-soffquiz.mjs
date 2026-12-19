@@ -57,6 +57,7 @@ async function stressTV(page) {
   // Force a large layout without mutating any game state. The next phase re-renders it.
   await page.evaluate(() => {
     const root = document.querySelector(".sofa-stage");
+    root.querySelector(".sofa-category").textContent = "Kungligheter och makthavare";
     root.querySelector("h1").textContent = "Vilken av följande svenska kompositörer skrev musiken till den omtalade föreställningen på Kungliga Operan i Stockholm år 1901?";
     for (const option of root.querySelectorAll(".sofa-option > span")) {
       option.firstChild.textContent = "Ett ovanligt långt svarsalternativ i två eller tre rader";
@@ -218,6 +219,12 @@ async function play(browser) {
   const guests = [[mira, "Mira"], [otto, "Otto"]];
   const scores = { Alex: 0, Mira: 0, Otto: 0 };
   const waitForAll = (selector) => Promise.all(all.map((page) => page.locator(selector).waitFor()));
+  const checkCategory = async (expected) => {
+    const categories = await Promise.all(all.map((page) => page.locator(".sofa-category").innerText()));
+    assert.ok(categories[0] && categories[0] !== "Blandat", "Use the actual question category for a mixed quiz");
+    assert.ok(categories.every((name) => name === (expected ?? categories[0])), "Category must match on every screen");
+    return categories[0];
+  };
 
   // Use browser fetch so the host signup is included in the HTTP counters.
   await host.goto("/host");
@@ -290,7 +297,7 @@ async function play(browser) {
     await waitForAll('.sofa-stage[data-phase="question"]');
     const questions = await Promise.all(all.map((page) => page.locator(".sofa-stage h1").innerText()));
     assert.equal(new Set(questions).size, 1, "All five screens must show the same question");
-    assert.equal(await tv.locator(".sofa-stage header strong").innerText(), "Musik");
+    await checkCategory("Musik");
     if (index === 0) {
       await shot(mira, "phone");
       await shot(tv, "tv-question");
@@ -299,6 +306,7 @@ async function play(browser) {
     const pick = index % 4;
     await mira.locator(".sofa-option").nth(pick).tap();
     await mira.locator(".sofa-option.chosen").waitFor();
+    assert.equal(await mira.locator(".sofa-category").innerText(), "Musik");
     const privateOutcome = await mira.locator(".sofa-status").innerText();
     assert.ok(["Rätt! +1 poäng", "Fel svar"].includes(privateOutcome));
     await mira.locator(".sofa-fact").waitFor();
@@ -321,6 +329,7 @@ async function play(browser) {
     assert.equal(await tv.locator(".sofa-fact, .sofa-picks").count(), 0);
     await otto.locator(".sofa-option").nth((pick + 1) % 4).tap();
     await waitForAll('.sofa-stage[data-phase="reveal"]');
+    await checkCategory("Musik");
     const correct = await Promise.all(all.map((page) => page.locator(".sofa-option").evaluateAll(
       (options) => options.findIndex((option) => option.classList.contains("right")),
     )));
@@ -368,15 +377,45 @@ async function play(browser) {
     await page.getByText("10 frågor · 0 har röstat").waitFor();
   }
   assert.equal(await receiver.evaluate(() => window.locks), 1);
+  const click = (page, name) => page.getByRole("button", { name, exact: true }).click();
+  const confirm = (page, name) => click(page.getByRole("dialog"), name);
+  await vote(otto, "Kungligheter och makthavare", 2);
+  await tv.getByText("2 frågor · 1 har röstat").waitFor();
+  await click(host, "Starta quizet");
+  await waitForAll('.sofa-stage[data-phase="question"]');
+  await checkCategory("Kungligheter och makthavare");
+  await checkTV(receiver);
+  await shot(otto, "long-category");
+  await shot(receiver, "long-category-tv");
+  await click(host, "Avbryt quiz");
+  await confirm(host, "Fortsätt spela");
+  assert.equal(await mira.getByRole("button", { name: "Avbryt quiz" }).count(), 0);
+  await mira.locator(".sofa-option").first().tap();
+  await mira.locator(".sofa-option.chosen").waitFor();
+  await click(host, "Avbryt quiz");
+  await shot(host, "cancel");
+  await confirm(host, "Avbryt quiz");
+  for (const [page, name] of guests) {
+    await page.getByText("Välkommen, " + name + "!").waitFor();
+    await page.getByText("Värden avbröt quizet. Du är kvar i rummet.").waitFor();
+  }
+  for (const page of [host, tv, receiver]) {
+    await page.getByText("10 frågor · 0 har röstat").waitFor();
+    assert.equal(await page.locator(".sofa-invite strong").innerText(), code);
+    assert.equal(await page.locator(".sofa-guests span").count(), 3);
+  }
+  assert.equal(await receiver.evaluate(() => window.locks), 1);
   await vote(otto, "Blandat", 1);
   await tv.getByText("1 fråga · 1 har röstat").waitFor();
   await host.getByText("Starta quizet").click();
   await waitForAll('.sofa-stage[data-phase="question"]');
+  const mixed = await checkCategory();
   assert.equal(await receiver.evaluate(() => window.effects), beforeMute, "Muted Cast should stay quiet");
   await stopCast(receiver, code, hosted ? host : null);
   all.splice(all.indexOf(receiver), 1);
   for (const page of [host, mira, otto]) await page.locator(".sofa-option").first().tap();
   await waitForAll('.sofa-stage[data-phase="reveal"]');
+  await checkCategory(mixed);
   await host.getByText("Visa resultat").click();
   await waitForAll(".sofa-board");
   assert.equal(await receiver.evaluate(() => window.locks), 0);
@@ -385,13 +424,59 @@ async function play(browser) {
   await checkDisconnectTimeout(receiver);
   assert.deepEqual(failures, []);
   assert.deepEqual(http, ["Host POST /api/users", "Host POST /api/rooms",
-    "Host POST /api/rooms/" + code + "/participation", "Host POST /api/rooms/" + code + "/rematch"],
+    "Host POST /api/rooms/" + code + "/participation", "Host POST /api/rooms/" + code + "/rematch",
+    "Host POST /api/rooms/" + code + "/cancel"],
     "Unexpected room polling or HTTP move");
   assert.ok(sockets.every((path) => path === "/api/rooms/" + code + "/ws"));
   for (const [role, meter] of Object.entries(traffic)) {
     assert.equal(meter.WS, role === "Mira" ? 2 : 1, role + " unexpected room connection count");
     assert.ok(meter.received >= total * 2 + 2, role + " missing live updates");
   }
+
+  const previous = http.length;
+  await click(host, "Spela igen");
+  await vote(mira, "Djur", 3);
+  await tv.getByText("3 frågor · 1 har röstat").waitFor();
+  await click(mira, "Lämna quizet");
+  await confirm(mira, "Stanna kvar");
+  await click(mira, "Lämna quizet");
+  await shot(mira, "leave");
+  await confirm(mira, "Lämna quizet");
+  await mira.getByText("Du har lämnat quizet.").waitFor();
+  await tv.getByText("2 i soffan").waitFor();
+  await tv.getByText("10 frågor · 0 har röstat").waitFor();
+  await mira.goto(link);
+  await mira.getByLabel("Vad heter du?").fill("Mira");
+  await click(mira, "Hoppa in");
+  await tv.getByText("3 i soffan").waitFor();
+  await click(host, "Starta quizet");
+  await waitForAll('.sofa-stage[data-phase="question"]');
+  for (const page of [host, mira]) await page.locator(".sofa-option").first().tap();
+  await tv.getByText("2 av 3 har svarat").waitFor();
+  await click(host, "Spelare (3)");
+  assert.equal(await host.getByRole("button", { name: "Ta bort Alex" }).count(), 0);
+  await shot(host, "players");
+  await click(host, "Ta bort Otto");
+  await confirm(host, "Avbryt");
+  await click(host, "Spelare (3)");
+  await click(host, "Ta bort Otto");
+  await shot(host, "kick");
+  await confirm(host, "Ta bort");
+  await otto.getByText("Värden tog bort dig från quizet.").waitFor();
+  for (const page of [host, mira, tv]) {
+    await page.locator('.sofa-stage[data-phase="reveal"]').waitFor();
+    assert.ok(!(await page.locator(".sofa-guests").innerText()).includes("Otto"));
+  }
+  await click(host, "Avbryt quiz");
+  await confirm(host, "Avbryt quiz");
+  await tv.getByText("2 i soffan").waitFor();
+  await otto.goto(link);
+  await otto.getByText("Värden tog bort dig från quizet.").waitFor();
+  assert.deepEqual(http.slice(previous), ["Host POST /api/rooms/" + code + "/rematch",
+    "Mira POST /api/rooms/" + code + "/leave", "Host POST /api/rooms/" + code + "/kick",
+    "Host POST /api/rooms/" + code + "/cancel"]);
+  assert.deepEqual(failures, []);
+  console.log("Category, cancel, leave, rejoin and host removal checks passed.");
 }
 
 if (output) await mkdir(output, { recursive: true });

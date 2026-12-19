@@ -63,12 +63,17 @@ fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
                 }
                 val header = room.question?.let { "Fråga ${it.index + 1} / ${it.total}" } ?: "Soffquiz"
                 FitText(header, Modifier.weight(1f), maxSize = if (big) 29 else 21, align = TextAlign.Start)
-                if (wide) room.question?.let { FitText(it.category, Modifier.weight(1.3f), 22, Sun) }
+                if (wide) room.question?.let { question ->
+                    Box(Modifier.weight(1.8f), contentAlignment = Alignment.Center) {
+                        RoomCategory(question.category, if (big) 24 else 18)
+                    }
+                }
                 if (page.deadline != null && room.question != null) {
                     TimerTag(page.deadline, room.question.timeLimitMs)
                 } else if (room.phase == "reveal") {
-                    FitText(room.tally.orEmpty(), Modifier.weight(1f), 18, Mint, TextAlign.End)
+                    if (wide) FitText(room.tally.orEmpty(), Modifier.weight(1f), 18, Mint, TextAlign.End)
                 } else Tag(room.code, Ink, Mint)
+                CancelQuiz(game, room, mirrored = true)
             }
             when (room.phase) {
                 "lobby" -> {
@@ -80,6 +85,10 @@ fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
                     StageButton("Spela igen", !game.busy) { game.replay(room) }
                 }
                 else -> room.question?.let { question ->
+                    if (!wide) {
+                        RoomCategory(question.category, if (big) 24 else 18)
+                        if (room.phase == "reveal") FitText(room.tally.orEmpty(), Modifier.fillMaxWidth(), 18, Mint)
+                    }
                     if (showAnswers && room.phase == "reveal") {
                         Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()),
                             verticalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -241,7 +250,11 @@ private fun ColumnScope.Board(room: Room) {
     val winner = room.players.firstOrNull()
     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
         Symbol(Emblem.Crown, 40, Sun)
-        FitText(if (winner == null || room.players.getOrNull(1)?.score == winner.score) "Delad seger!" else "${winner.name} vann!",
+        FitText(when {
+            winner == null -> "Inga spelare kvar"
+            room.players.getOrNull(1)?.score == winner.score -> "Delad seger!"
+            else -> "${winner.name} vann!"
+        },
             Modifier.weight(1f).heightIn(max = 76.dp), 46, Sun)
         Symbol(Emblem.Crown, 40, Sun)
     }

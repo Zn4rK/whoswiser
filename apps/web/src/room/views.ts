@@ -119,9 +119,10 @@ export function stage(room: RoomView, tv: boolean, answer?: (choice: number) => 
   });
   const status = h("p.sofa-status", { role: "status" }, statusText(room, !!answer));
   return h("section.sofa-stage", { "data-phase": room.phase },
-    h("header", tag("Fråga " + (q.index + 1) + " / " + q.total), h("strong", q.category),
-      !revealed && h("span.sofa-seconds")),
-    h("div.sofa-track", h("i")),
+    h("header", tag("Fråga " + (q.index + 1) + " / " + q.total),
+      h("strong.sofa-category", { "aria-label": "Kategori " + q.category }, q.category),
+      !revealed && h("span.sofa-seconds"),
+      !revealed && h("div.sofa-track", h("i"))),
     h("h1", q.question),
     h("div.sofa-options", choices),
     (!revealed || !!answer) && status,

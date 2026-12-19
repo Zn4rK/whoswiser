@@ -69,8 +69,10 @@ fun Host(game: Game, page: Screen.Host, cast: HostCast?, present: () -> Unit) {
     } else {
         if (room.phase == "finished") {
             Symbol(Emblem.Crown, 68, Sun)
-            val winners = room.players.takeWhile { it.score == room.players.first().score }
+            val topScore = room.players.firstOrNull()?.score
+            val winners = room.players.takeWhile { it.score == topScore }
             Title(when {
+                winners.isEmpty() -> "Inga spelare kvar"
                 winners.size != 1 -> "Delad seger!"
                 winners.first().name == room.you -> "Du vann!"
                 else -> "${winners.first().name} vann!"
@@ -82,7 +84,7 @@ fun Host(game: Game, page: Screen.Host, cast: HostCast?, present: () -> Unit) {
         if (room.choice != null || room.phase == "reveal") RoomInfo(room)
         if (room.phase != "reveal") ScreenControls(cast) { instructions = true }
     }
-    RoomStandings(room)
+    RoomStandings(room, host = game)
     if (room.phase == "reveal") ScreenControls(cast) { instructions = true }
 }
 
@@ -103,7 +105,7 @@ internal fun RoomInfo(room: Room) {
 }
 
 @Composable
-internal fun RoomStandings(room: Room) {
+internal fun RoomStandings(room: Room, host: Game? = null) {
     if (room.players.isEmpty()) return
     Tile(padding = 16) {
         Title(when (room.phase) {
@@ -126,8 +128,72 @@ internal fun RoomStandings(room: Room) {
                     }
                 }
                 if (room.phase != "lobby") Title("${player.score} p", 17, Grape)
+                if (host != null && !me) key(room.code, room.game, room.index, player.name) {
+                    RemoveGuest(host, room, player.name)
+                }
             }
         }
+    }
+}
+
+@Composable
+private fun RemoveGuest(game: Game, room: Room, name: String) {
+    var confirming by rememberSaveable { mutableStateOf(false) }
+    TextButton(onClick = { confirming = true }, enabled = !game.busy,
+        contentPadding = PaddingValues(horizontal = 6.dp),
+        modifier = Modifier.semantics { contentDescription = "Ta bort $name" }) {
+        Text("Ta bort", color = Color(0xFF942134))
+    }
+    if (confirming) AlertDialog(
+        onDismissRequest = { confirming = false },
+        title = { Title("Ta bort $name?", 23) },
+        text = { Copy("Spelaren kopplas bort från rummet och försvinner från poängställningen.", Ink) },
+        dismissButton = { TextButton(onClick = { confirming = false }) { Text("Avbryt") } },
+        confirmButton = {
+            Button(enabled = !game.busy, colors = ButtonDefaults.buttonColors(containerColor = Color(0xFFA02332)),
+                onClick = {
+                    confirming = false
+                    game.kick(room, name)
+                }) { Text("Ta bort") }
+        },
+    )
+}
+
+@Composable
+internal fun CancelQuiz(game: Game, room: Room, mirrored: Boolean = false) {
+    if (!room.canCancel) return
+    // Keep the dialog across answer-count updates and a reveal, never across turns.
+    val turn = "${room.code}/${room.game}/${room.index}"
+    var confirming by rememberSaveable { mutableStateOf<String?>(null) }
+    TextButton(onClick = { confirming = turn }, enabled = !game.busy,
+        contentPadding = PaddingValues(horizontal = 8.dp)) {
+        Title("Avbryt quiz", 15, if (mirrored) Color.White else Color(0xFF942134))
+    }
+    if (confirming == turn) AlertDialog(
+        onDismissRequest = { confirming = null },
+        title = { Title("Avbryt quizet?", 24) },
+        text = {
+            Copy("Alla kommer tillbaka till lobbyn och poängen nollställs. Spelarna behåller sina namn, rumskoden är densamma och tv:n förblir ansluten.", Ink)
+        },
+        dismissButton = { TextButton(onClick = { confirming = null }) { Text("Fortsätt spela") } },
+        confirmButton = {
+            Button(enabled = !game.busy, colors = ButtonDefaults.buttonColors(containerColor = Color(0xFFA02332)),
+                onClick = {
+                    if (confirming == turn) {
+                        confirming = null
+                        game.cancelQuiz(room)
+                    }
+                }) { Text("Avbryt quiz") }
+        },
+    )
+}
+
+@Composable
+internal fun RoomCategory(category: String, size: Int = 17) {
+    Row(Modifier.background(Sun, RoundedCornerShape(16.dp)).padding(horizontal = 13.dp, vertical = 6.dp),
+        verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(7.dp)) {
+        Symbol(Emblem.Spark, size, Ink)
+        Title(category, size, Ink, centered = true, modifier = Modifier.weight(1f, fill = false))
     }
 }
 
@@ -144,14 +210,20 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question) {
         felt = true
         haptic.performHapticFeedback(if (verdict) HapticFeedbackType.Confirm else HapticFeedbackType.Reject)
     }
-    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-        Tag("Fråga ${q.index + 1} / ${q.total}")
-        Spacer(Modifier.weight(1f))
-        Copy(room.tally ?: "${room.answered} av ${room.players.size} svar · ${(left + 999) / 1000} s", size = 14)
+    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
+            Tag("Fråga ${q.index + 1} / ${q.total}")
+            Copy(room.tally ?: "${room.answered} av ${room.players.size} svar · ${(left + 999) / 1000} s", size = 14)
+        }
+        CancelQuiz(game, room)
     }
     if (room.phase == "question") Bar(left.toFloat() / q.timeLimitMs, if (left < 5000) Coral else Grape)
     else Bar(1f, Mint)
-    Title(q.question, if (q.question.length > 78) 21 else 24, centered = true)
+    Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(7.dp)) {
+        RoomCategory(q.category)
+        Title(q.question, if (q.question.length > 78) 21 else 24, centered = true)
+    }
     Column(verticalArrangement = Arrangement.spacedBy(7.dp)) {
         q.options.forEachIndexed { index, text ->
             val mark = room.mark(index)

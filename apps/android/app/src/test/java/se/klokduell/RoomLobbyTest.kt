@@ -61,6 +61,34 @@ class RoomLobbyTest {
         assertEquals("""{"code":"ABC234","sound":false}""", castMessage(lobby.code, false))
     }
 
+    @Test fun resetPushReleasesAnOutstandingAnswerWithoutWaitingForATimeout() = runBlocking {
+        val frames = Channel<Room>(Channel.UNLIMITED)
+        val question = lobby.copy(phase = "question", index = 0, voting = null)
+        MockWebServer().use { server ->
+            server.enqueue(MockResponse().withWebSocketUpgrade(object : WebSocketListener() {
+                override fun onOpen(webSocket: WebSocket, response: Response) {
+                    webSocket.send(wire.encodeToString(question))
+                }
+                override fun onMessage(webSocket: WebSocket, text: String) {
+                    webSocket.send(wire.encodeToString(lobby.copy(game = 2)))
+                }
+                override fun onClosing(webSocket: WebSocket, code: Int, reason: String) {
+                    webSocket.close(1000, null)
+                }
+            }))
+            withTimeout(5_000) {
+                val stream = RoomSocket(server.url("/").toString().trimEnd('/'), lobby.code, "guest-token")
+                val watch = launch { stream.watch { frames.trySend(it) } }
+                assertEquals(1, frames.receive().game)
+                val failure = runCatching { stream.answer(0, 3) }.exceptionOrNull()
+                assertEquals("wrong_question", (failure as ApiError).code)
+                assertEquals(2, frames.receive().game)
+                assertEquals(1, server.requestCount)
+                watch.cancelAndJoin()
+            }
+        }
+    }
+
     @Test fun replaySocketIncludesGameAndIgnoresAStaleAcknowledgement() = runBlocking {
         val next = lobby.copy(game = 2)
         val question = next.copy(phase = "question", index = 0, voting = null)

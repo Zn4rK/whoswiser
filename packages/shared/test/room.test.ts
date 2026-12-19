@@ -1,7 +1,7 @@
 import { expect, it } from "vitest";
 import {
   ANSWER_TIME_MS, MIXED_CATEGORY, ROOM_LIFETIME_MS, RoomViewSchema,
-  advanceRoom, createRoom, createRng, joinRoom, rematchRoom, roomAnswer, roomPersonalView, roomView, setHostParticipation, voteRoom,
+  advanceRoom, cancelRoom, createRoom, createRng, joinRoom, rematchRoom, removeRoomGuest, roomAnswer, roomPersonalView, roomView, setHostParticipation, voteRoom,
   type Room,
 } from "../src";
 import { makeBank } from "./helpers";
@@ -283,4 +283,100 @@ it("replays a legacy finished room without adding a host who was only presenting
     game: 2, phase: "lobby", you: null, players: [{ name: "Maj", score: 0 }], voting: { voters: 0 },
   });
   expect(roomView(room, 3, "guest").you).toBe("Maj");
+});
+
+it.each(["question", "reveal"])("cancels a %s back to a clean lobby, preserving the host alias and guest tickets", (phase) => {
+  const bank = makeBank(3, 10);
+  const rng = createRng(7);
+  const host = { id: "host", name: "Liv" };
+  const room = createRoom("ABC234", host.id, bank, new Set(), rng, 0);
+  const cancel = (game: number, user = host.id) => cancelRoom(room, user, game, bank, new Set(), rng, 500);
+  setHostParticipation(room, host, true, "Mira");
+  setHostParticipation(room, host, false);
+  joinRoom(room, "guest", "Sam");
+  voteRoom(room, "guest", { categories: ["Cat 0"], count: 2 });
+  expect(() => cancel(1)).toThrow("not_your_turn");
+  advanceRoom(room, host.id, -1, 10, { bank, rng });
+  roomAnswer(room, "guest", 0, room.questions[0]!.answer, 20);
+  advanceRoom(room, host.id, 0, 30);
+  if (phase === "reveal") roomAnswer(room, "guest", 1, 0, 40);
+  expect(roomView(room, 50).phase).toBe(phase);
+  expect(() => cancel(1, "guest")).toThrow("unauthorized");
+  expect(() => cancel(2)).toThrow("wrong_question");
+  expect(cancel(1)).toBe(true);
+  expect(room).toMatchObject({
+    game: 2, code: "ABC234", index: -1, startsAt: 0, hostName: "Mira", expiresAt: 500 + ROOM_LIFETIME_MS,
+    players: [{ name: "Sam", ticket: "guest", score: 0, choice: null }],
+  });
+  expect(roomView(room, 501, "guest")).toMatchObject({
+    phase: "lobby", total: 10, you: "Sam", answered: 0, choice: null, yourAnswerCorrect: null,
+    question: null, correctChoice: null, voting: { voters: 0, leaders: [], mine: null },
+  });
+  expect(roomView(room, 501, host.id).you).toBeNull();
+  voteRoom(room, "guest", { categories: [], count: 1 });
+  expect(() => cancel(1, "guest")).toThrow("unauthorized");
+  expect(() => rematchRoom(room, host.id, 1, bank, new Set(), rng, 502)).toThrow("wrong_question");
+  expect(cancel(1)).toBe(false);
+  expect(roomView(room, 503).voting?.voters).toBe(1);
+  setHostParticipation(room, host, true);
+  expect(roomView(room, 503, host.id).you).toBe("Mira");
+  advanceRoom(room, host.id, -1, 510, { bank, rng });
+  expect(() => cancel(1)).toThrow("wrong_question");
+  advanceRoom(room, host.id, 0, 510 + ANSWER_TIME_MS);
+  expect(() => cancel(2)).toThrow("not_your_turn");
+});
+
+it("removes precisely one guest and their ballot, answer and points without exposing the other choices", () => {
+  const bank = makeBank(3, 10);
+  const rng = createRng(7);
+  const room = createRoom("ABC234", "host", bank, new Set(), rng, 0);
+  const kick = (name: string, actor = room.host) => removeRoomGuest(room, actor, { type: "kick", name }, bank, new Set(), rng, 100);
+  const leave = (ticket: string) => removeRoomGuest(room, ticket, { type: "leave" }, bank, new Set(), rng, 100);
+  joinRoom(room, "host", "Liv");
+  joinRoom(room, "a", "Maj");
+  joinRoom(room, "b", "Sam");
+  joinRoom(room, "c", "Kim");
+  voteRoom(room, "c", { categories: ["Cat 0"], count: 3 });
+  expect(() => kick("Liv")).toThrow("Du kan inte ta bort dig själv.");
+  expect(() => kick("sam")).toThrow("not_found");
+  expect(() => kick("Sam", "a")).toThrow("unauthorized");
+  expect(() => leave("host")).toThrow("unauthorized");
+  expect(() => leave("unknown")).toThrow("unauthorized");
+  expect(leave("c")).toBe("c");
+  expect(roomView(room, 101)).toMatchObject({ game: 1, total: 10, voting: { voters: 0, leaders: [] } });
+  joinRoom(room, "d", "Kim");
+  advanceRoom(room, room.host, -1, 110);
+  const right = room.questions[0]!.answer;
+  roomAnswer(room, room.host, 0, right, 115);
+  roomAnswer(room, "a", 0, right, 115);
+  expect(kick("Maj")).toBe("a");
+  expect(roomView(room, 116)).toMatchObject({ phase: "question", answered: 1, correctChoice: null });
+  expect(roomView(room, 116, "b")).not.toHaveProperty("details");
+  expect(roomView(room, 116, "a").you).toBeNull();
+  expect(() => roomAnswer(room, "a", 0, right, 116)).toThrow("unauthorized");
+  roomAnswer(room, "b", 0, right, 117);
+  expect(leave("d")).toBe("d");
+  expect(roomView(room, 118)).toMatchObject({
+    phase: "reveal", answered: 2, correctChoice: right,
+    players: [{ name: "Liv", score: 1 }, { name: "Sam", score: 1 }],
+  });
+  expect(kick("Sam")).toBe("b");
+  expect(roomView(room, 119)).toMatchObject({ phase: "reveal", players: [{ name: "Liv", score: 1 }] });
+});
+
+it.each(["question", "reveal"])("resets an empty %s to a fresh playable lobby", (phase) => {
+  const bank = makeBank(3, 10);
+  const rng = createRng(7);
+  const room = createRoom("ABC234", "host", bank, new Set(), rng, 0);
+  joinRoom(room, "a", "Maj");
+  advanceRoom(room, room.host, -1, 10);
+  if (phase === "reveal") roomAnswer(room, "a", 0, 0, 20);
+  expect(removeRoomGuest(room, "a", { type: "leave" }, bank, new Set(), rng, 30)).toBe("a");
+  expect(roomView(room, 31)).toMatchObject({
+    game: 2, phase: "lobby", players: [], voting: { voters: 0 }, question: null, correctChoice: null,
+  });
+  expect(() => cancelRoom(room, room.host, 1, bank, new Set(), rng, 32)).toThrow("wrong_question");
+  joinRoom(room, "b", "Sam");
+  advanceRoom(room, room.host, -1, 40);
+  expect(roomView(room, 41)).toMatchObject({ phase: "question", players: [{ name: "Sam" }] });
 });

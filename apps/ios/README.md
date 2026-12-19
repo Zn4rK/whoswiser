@@ -32,7 +32,9 @@ Du leder quizet och spelar med ditt profilnamn i samma app. Välj **Byt namn** i
 
 I lobbyn kan alla spelare rösta på antal frågor, ämnen eller båda. Välj ett förslag eller ange **Eget antal** inom intervallet som visas. Välj upp till tre ämnen eller **Blandat** för hela frågebanken. Tryck på **Spara min röst** för att skicka valen. Du kan ändra rösten eller välja **Rensa** och **Ta bort min röst** fram till start. Lobbyn visar löpande vilket antal och vilka ämnen som leder. Utan röster får ni tio blandade frågor.
 
-Tryck på ett svar på din egen skärm. Du får direkt veta om du svarade rätt och ser en kort förklaring med svårighetsgrad och källänk när uppgifterna finns. När alla svarat eller tiden gått ut ser ni hur många som svarade rätt och varje spelares svar, poäng eller uteblivna svar. Tryck på **Nästa fråga** när alla är redo.
+Frågans kategori visas högst upp i värdvyn och i helskärm, även när ni spelar blandat. Tryck på ett svar på din egen skärm. Du får direkt veta om du svarade rätt och ser en kort förklaring med svårighetsgrad och källänk när uppgifterna finns. När alla svarat eller tiden gått ut ser ni hur många som svarade rätt och varje spelares svar, poäng eller uteblivna svar. Tryck på **Nästa fråga** när alla är redo.
+
+Värden kan välja **Ta bort** bredvid en gäst i spelarlistan och bekräfta borttagningen. Listan finns i den vanliga värdvyn under hela spelet. Tryck på **Avbryt quiz** i värdvyn eller i helskärm för att återgå till lobbyn. När du bekräftar nollställs poängen. Deltagarna behåller sina namn, rumskoden och tv-anslutningen.
 
 Välj **Spela igen** från slutresultatet för att återgå till lobbyn med samma spelare, rumskod och tv. Ni börjar om på noll poäng och kan rösta på nytt. Vill du byta grupp kan du välja **Skapa nytt rum** i värdvyn.
 
@@ -46,9 +48,9 @@ För AirPlay och HDMI, tryck på **Visa i helskärm** och vrid telefonen på sid
 
 Värden skapar eller återupptar ett rum via HTTP. När vyn är aktiv öppnar appen en WebSocket mot `/api/rooms/:code/ws` med gästtoken i Authorization-huvudet. Över samma anslutning kommer rumsuppdateringar och värden skickar både svar och kommandot för nästa fråga. Om ett svar saknar bekräftelse efter två sekunder försöker appen via HTTP med exakt samma frågenummer och val. Klockan räknar ned lokalt från serverns tidsstämpel. Appen skickar inga periodiska frågor till servern under en fungerande anslutning.
 
-Anslutningen stängs när appen lämnar förgrunden, värden lämnar vyn eller spelet tar slut. Vid avbrott försöker appen på nytt efter 1, 2, 4, 8, 16 och därefter 30 sekunder. Medan anslutningen ligger nere hämtas rummet via HTTP vid varje nytt försök. Värden kan då även gå vidare via HTTP.
+Anslutningen förblir öppen på slutskärmen så att listan uppdateras när spelare lämnar rummet. Den stängs när appen lämnar förgrunden eller värden lämnar vyn. Vid avbrott försöker appen på nytt efter 1, 2, 4, 8, 16 och därefter 30 sekunder. Medan anslutningen ligger nere hämtas rummet via HTTP vid varje nytt försök. Värden kan då även gå vidare via HTTP.
 
-Appen sparar rumskoden även på slutskärmen. Vid omspel anropar den `POST /api/rooms/:code/rematch` och öppnar åter WebSocket-anslutningen till samma rum. Spelets nummer följer med vid omspel, deltagande, röstning, svar och byte av fråga. Fördröjda uppdateringar från föregående spel ignoreras.
+Appen sparar rumskoden även på slutskärmen. Vid omspel anropar den `POST /api/rooms/:code/rematch` och behåller den befintliga WebSocket-anslutningen. Värden avbryter via `POST /api/rooms/:code/cancel` eller tar bort en spelare via `POST /api/rooms/:code/kick`. Spelets nummer följer med vid alla dessa åtgärder och vid deltagande, röstning, svar och byte av fråga. Fördröjda uppdateringar från föregående spel ignoreras.
 
 ## Delad server och Chromecast
 
@@ -75,7 +77,9 @@ xcodebuild -project Klokduell.xcodeproj -scheme Klokduell \
 
 Testet skapar en ny lokal spelare, kontrollerar att svaret ligger kvar på samma plats i Mot alla och går vidare till fråga två. Det öppnar profilen och kontrollerar att en duell startar direkt efter kategorivalet.
 
-I Soffquiz provar testet att slå av och på värdens deltagande, rösta på eget antal och Blandat, ta bort rösten och välja ett ämne med två frågor. Det ansluter en gäst, provar ett upptaget namn och byter sedan värdens namn. Det besvarar frågor i både liggande helskärm och stående värdvy, kontrollerar att värdens privata återkoppling hålls borta från helskärmen och att sammanställningen visas efteråt. Slutligen startar värden ett omspel med fem frågor, samma namn och samma gäst i samma rum.
+I Soffquiz provar testet att slå av och på värdens deltagande, rösta på eget antal och Blandat, ta bort rösten och välja ett ämne med två frågor. Det ansluter två gäster, provar ett upptaget namn och byter sedan värdens namn. Det besvarar frågor i både liggande helskärm och stående värdvy, kontrollerar att värdens privata återkoppling hålls borta från helskärmen och att sammanställningen visas efteråt.
+
+När en gäst lämnar rummet kontrollerar testet att slutresultatet uppdateras direkt. Värden startar ett omspel med fem blandade frågor och den kvarvarande gästen. Testet jämför kategorin med serverns svar, avbryter quizet som både deltagande och icke deltagande värd och tar bort gästen.
 
 Se skärmbilder i testresultatets bilagor. Testläget är begränsat till Debug i simulatorn, använder loopback och lämnar din vanliga spelare i nyckelringen orörd.
 

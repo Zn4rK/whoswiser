@@ -155,8 +155,39 @@
 .sofa-invite p b { display: block; letter-spacing: -.02em; }
 .sofa-invite strong { font-size: 1.65em; color: #5a32db; letter-spacing: .16em; }
 .sofa-stage { width: min(100%, 150vh); min-width: 0; gap: 1em; }
-.sofa-stage header { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: .45em; }
-.sofa-track { height: .4em; width: 100%; background: #26146488; border-radius: .4em; overflow: hidden; }
+.sofa-stage header {
+  display: grid;
+  grid-template-columns: minmax(max-content, 1fr) auto minmax(max-content, 1fr);
+  width: 100%;
+  align-items: center;
+  gap: .58em;
+}
+.sofa-stage .sofa-tag { justify-self: start; color: var(--cream); background: #2a126aab; }
+.sofa-stage .sofa-seconds { justify-self: end; }
+.sofa-category {
+  grid-column: 2;
+  justify-self: center;
+  display: flex;
+  align-items: center;
+  gap: .35em;
+  padding: .25em .68em;
+  border-radius: .65em;
+  background: var(--lemon);
+  color: var(--plum);
+  font-size: 1.2em;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.sofa-category::before {
+  content: "";
+  width: .72em;
+  height: .84em;
+  flex: none;
+  background: currentColor;
+  clip-path: polygon(50% 0, 64% 35%, 100% 50%, 64% 65%, 50% 100%, 36% 65%, 0 50%, 36% 35%);
+}
+.sofa-track { grid-column: 1 / -1; height: .4em; width: 100%; background: #26146488; border-radius: .4em; overflow: hidden; }
 .sofa-track i {
   display: block;
   background: var(--mint);
@@ -164,7 +195,6 @@
   transform-origin: left;
   transition: transform .12s linear;
 }
-.sofa-stage[data-phase="reveal"] .sofa-track { display: none; }
 .sofa-stage h1 { font-size: clamp(1.35em, 5.4vmin, 2em); max-width: 38ch; margin: .2em 0 .4em; }
 .sofa-options { display: grid; width: 100%; gap: .8em; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .sofa .sofa-option {
@@ -247,7 +277,7 @@
   font-size: clamp(16px, 4vw, 19px);
   box-shadow: 0 .35em 0 #200e53;
 }
-.sofa-name {
+.sofa-name, .sofa-manage {
   border: none;
   border-radius: 1.4em;
   padding: 1.3em;
@@ -256,8 +286,20 @@
   color: var(--cream);
   font-size: clamp(16px, 4vw, 21px);
 }
-.sofa-name p { margin: .75em auto; }
-.sofa-name .sofa-link { min-height: 44px; }
+.sofa-name p, .sofa-manage p { margin: .75em auto; }
+.sofa-name .sofa-link, .sofa-manage .sofa-link, .sofa footer button.sofa-link { min-height: 44px; }
+.sofa-manage { width: min(94vw, 23em); overflow-wrap: anywhere; max-height: 85vh; }
+.sofa-manage header, .sofa-manage li, .sofa-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: .75em;
+}
+.sofa-manage ul { padding: 0; margin: .5em 0 0; }
+.sofa-manage li { text-align: left; padding: .3em 0; border-top: 1px solid #ffffff30; }
+.sofa-manage li .sofa-link { color: #ffcdcb; flex: none; }
+.sofa-actions { justify-content: center; flex-wrap: wrap; margin-top: 1.2em; }
+.sofa-actions .sofa-cta { padding-inline: 1em; background: #ff9a94; box-shadow: 0 .22em #c65065; }
 .sofa dialog::backdrop { background: #100729be; }
 .sofa-ballot form { display: flex; flex-direction: column; max-height: 88vh; max-height: 88dvh; }
 .sofa-ballot header, .sofa-save {
@@ -317,7 +359,10 @@
   .sofa-invite { padding: 1em; width: min(100%, 20em); }
   .sofa-invite a { width: min(100%, 30vh); }
   .sofa-stage { gap: .8em; }
-  .sofa-stage header { font-size: .83em; }
+  .sofa-stage header { grid-template-columns: 1fr auto; font-size: .88em; gap: .68em; }
+  .sofa-stage .sofa-seconds { grid-area: 1 / 2; }
+  .sofa-stage[data-phase="reveal"] .sofa-tag { grid-column: 1 / -1; justify-self: center; }
+  .sofa-category { grid-column: 1 / -1; order: 1; }
   .sofa-stage h1 { font-size: 1.45em; }
   .sofa-options { grid-template-columns: minmax(0, 1fr); gap: .68em; }
   .sofa .sofa-option { min-height: 3.2em; font-size: 1em; padding: .63em; }

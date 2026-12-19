@@ -44,12 +44,18 @@ demo at `apps/web/dist-demo/index.html`. Soffquiz requires the Worker.
 2. Guests scan the live QR code or enter the code on [the player page](http://127.0.0.1:8787/play). To test locally, open a separate browser profile for each guest.
 3. The host plays too by default. Use **Byt namn** to set a room nickname, or turn off **Jag spelar också** to moderate. Up to 100 players can take part.
 4. After **Hoppa in**, guests tap **Rösta på quizet**. A playing host taps **Rösta** in the app. Each player gets one ballot for **Blandat** or up to three topics, a question count, or both. The host's vote has the same weight as a guest's. The most popular count wins. Use a preset or enter a custom number. Without votes the quiz has ten mixed questions. The TV shows the current leaders.
-5. The host starts the game. Each question closes after 20 seconds or when everyone has answered. Players see their own verdict, source and any available explanation as soon as they lock an answer. At reveal, the TV and phones show who picked each option, who timed out and how many got it right. Each correct answer earns one point.
+5. The host starts the game. A yellow label shows the category of each question, including in **Blandat**. Each question closes after 20 seconds or when everyone has answered. Players see their own verdict, source and any available explanation as soon as they lock an answer. At reveal, the TV and phones show who picked each option, who timed out and how many got it right. Each correct answer earns one point.
 6. Advance through the questions, then choose **Spela igen** for a fresh vote and another quiz with the same players and TV. **Skapa nytt rum** starts a separate room with a new code. A room expires four hours after creation or the last rematch.
 
 [![Example TV question](screens/native/tv-question.png)](screens/native/tv.png)
 
 [Lobby vote](screens/native/vote.png) · [Player answers on TV](screens/native/tv-answers.png)
+
+### Manage the room
+
+- **Avbryt quiz** returns everyone to the lobby, resets scores and votes, and keeps the TV connected. Confirm the choice or use **Fortsätt spela** to keep playing.
+- **Ta bort** beside a guest's name removes them from the room and scoreboard. On the web, open **Spelare** first. Removal blocks that guest ticket for the lifetime of the room, including rematches. Anonymous guests have no permanent account, so a different browser can still join.
+- **Lämna quizet** lets a guest leave from their phone. They can scan the QR code again when the lobby is open. Refreshing a page alone preserves a guest's seat and any locked answer.
 
 ### Show the quiz directly from a phone
 
@@ -165,8 +171,9 @@ SOFFQUIZ_IDLE_MS=15000 node scripts/e2e-soffquiz.mjs
 
 The Soffquiz test decodes the rendered QR code, votes for seven questions, plays on five screens,
 reloads one guest and starts another game on the same connections. It checks scores, facts, traffic,
-text fit and mute controls. It stops Cast mid-question, checks the TV releases its
-socket and wake lock, and completes the quiz on the phones. The Cast SDK and wake
+text fit and mute controls. It cancels a round, checks the category in a mixed game,
+stops Cast mid-question, checks the TV releases its socket and wake lock, and completes
+the quiz on the phones. It also checks departures, rejoining and removal. The Cast SDK and wake
 lock are simulated. Set `CHROME` to
 choose a browser executable and `SOFFQUIZ_SCREENSHOTS` to capture a playthrough.
 

@@ -292,7 +292,11 @@ export const ClientMessageSchema = z.object({ type: z.literal("ping") });
 export const RoomCodeSchema = z.string().toUpperCase().regex(/^[A-HJKMNP-Z2-9]{6}$/);
 export const RoomTicketSchema = z.string().regex(/^[0-9a-f]{64}$/);
 const RoomGame = z.number().int().positive();
-export const RoomRematchSchema = z.object({ game: RoomGame });
+const CurrentGame = z.object({ game: RoomGame });
+export const RoomRematchSchema = CurrentGame;
+export const RoomCancelSchema = CurrentGame;
+export const RoomKickSchema = CurrentGame.extend({ name: NameSchema });
+export const RoomLeaveSchema = CurrentGame;
 // Commands without an edition number are safe only in a room's first game.
 const InRoom = z.object({ game: RoomGame.default(1) });
 export const RoomCreateSchema = z.object({ play: z.boolean().optional() });
@@ -362,6 +366,9 @@ export const routes = {
   roomParticipation: { method: "POST", path: "/api/rooms/:code/participation", body: RoomParticipationSchema, response: RoomViewSchema },
   roomVote: { method: "POST", path: "/api/rooms/:code/vote", body: RoomVoteRequestSchema, response: RoomViewSchema },
   roomRematch: { method: "POST", path: "/api/rooms/:code/rematch", body: RoomRematchSchema, response: RoomViewSchema },
+  roomCancel: { method: "POST", path: "/api/rooms/:code/cancel", body: RoomCancelSchema, response: RoomViewSchema },
+  roomKick: { method: "POST", path: "/api/rooms/:code/kick", body: RoomKickSchema, response: RoomViewSchema },
+  roomLeave: { method: "POST", path: "/api/rooms/:code/leave", body: RoomLeaveSchema, response: RoomViewSchema },
   getRoom: { method: "GET", path: "/api/rooms/:code", response: RoomViewSchema },
   joinRoom: { method: "POST", path: "/api/rooms/:code/join", body: SignUpRequestSchema, response: RoomViewSchema },
   roomAnswer: { method: "POST", path: "/api/rooms/:code/answer", body: RoomAnswerSchema, response: RoomViewSchema },

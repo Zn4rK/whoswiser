@@ -97,8 +97,10 @@ internal class RoomSocket(origin: String, private val code: String, token: Strin
                 if (next.code != code) throw IOException("Wrong room")
                 socket = active
                 onRoom(next)
-                pending?.let { if (it.confirmedBy(next)) it.ack.complete(Unit) }
-                if (next.phase == "finished") return
+                pending?.let {
+                    if (next.game > it.game) it.ack.completeExceptionally(ApiError("wrong_question"))
+                    else if (it.confirmedBy(next)) it.ack.complete(Unit)
+                }
                 // Only an active question has a deadline for the next push (the reveal).
                 wait = next.question?.takeIf { next.phase == "question" }?.let {
                     (it.startsAt + it.timeLimitMs - next.serverNow).coerceAtLeast(0) + 5_000L

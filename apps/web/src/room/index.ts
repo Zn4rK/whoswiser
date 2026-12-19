@@ -5,6 +5,7 @@ import { connectRoom } from "./connection";
 import { tvWakeLock } from "./awake";
 import { castSounds } from "./sound";
 import { ballot } from "./ballot";
+import { roomManagement, type RoomAction } from "./management";
 import { listenForRoom, prepareSender, type CastControls } from "./cast";
 import { back, board, button, form, intro, lobby, stage, statusText, tag } from "./views";
 import "./room.css";
@@ -59,7 +60,9 @@ export function startRoom(root: HTMLElement) {
   root.replaceChildren(content, controls, notice);
 
   let room: RoomView | undefined;
+  let cancelled = false;
   let code = "";
+  let ticket: string | undefined;
   let fingerprint = "";
   let connection: ReturnType<typeof connectRoom> | undefined;
   let remainingAt = 0;
@@ -68,6 +71,7 @@ export function startRoom(root: HTMLElement) {
   let cast: CastControls | undefined;
 
   const say = (text: string) => { notice.textContent = text; };
+  const management = roomManagement(root, updateRoom);
 
   function showCastButtons() {
     castButtons.replaceChildren();
@@ -121,29 +125,58 @@ export function startRoom(root: HTMLElement) {
     input.select();
   }
 
-  async function rematch(view: RoomView) {
-    if (sending) return;
+  function leave(kicked: boolean) {
+    if (!ticket) return;
+    connection?.stop();
+    window.clearInterval(ticker);
+    root.querySelector<HTMLDialogElement>("dialog[open]")?.close();
+    // Keep an expelled ticket so reloading the same link cannot undo moderation.
+    const key = "soffquiz:" + code;
+    if (!kicked && storage.get(key) === ticket) storage.set(key, "");
+    ticket = undefined;
+    room = undefined;
+    history.replaceState(null, "", "/play");
+    controls.replaceChildren();
+    content.replaceChildren(intro(h("h2", kicked ? "Värden tog bort dig från quizet." : "Du har lämnat quizet."),
+      h("a.sofa-link", { href: "/play" }, "Gå till ett annat rum")));
+    say("");
+  }
+
+  async function updateRoom(view: RoomView, action: RoomAction | { type: "rematch" }) {
+    if (sending || view.code !== code || view.game !== room?.game) return;
+    const headers: Record<string, string> = { "Content-Type": "application/json" };
+    if (action.type === "leave" && ticket) headers["X-Room-Ticket"] = ticket;
+    else if (host && token) headers.Authorization = "Bearer " + token;
+    else return;
     sending = true;
     say("");
     try {
-      const response = await fetch("/api/rooms/" + view.code + "/rematch", {
-        method: "POST", headers: { Authorization: "Bearer " + token, "Content-Type": "application/json" },
-        body: JSON.stringify({ game: view.game }), signal: AbortSignal.timeout(10000),
+      const response = await fetch("/api/rooms/" + view.code + "/" + action.type, {
+        method: "POST", headers, signal: AbortSignal.timeout(10_000),
+        body: JSON.stringify({ game: view.game, name: action.type === "kick" ? action.name : undefined }),
       });
       if (!response.ok) throw new Error();
-      const lobby: RoomView = await response.json();
-      if (code === view.code && room?.game === view.game) show(lobby);
+      if (action.type === "leave") return leave(false);
+      const updated: RoomView = await response.json();
+      if (code === view.code && room?.game === view.game && updated.serverNow >= room.serverNow) show(updated);
     } catch {
-      if (room?.game === view.game) say("Kunde inte starta en ny omgång. Försök igen.");
+      if (code !== view.code || room?.game !== view.game) return;
+      if (action.type === "kick" && !room.players.some((p) => p.name === action.name)) return;
+      const messages = { rematch: "starta en ny omgång", kick: "ta bort spelaren", cancel: "avbryta quizet", leave: "lämna quizet" };
+      say("Kunde inte " + messages[action.type] + ". Försök igen.");
     } finally { sending = false; }
   }
 
   function showControls(view: RoomView) {
     controls.replaceChildren();
-    if (!host) return;
+    if (tv) return;
+    if (guest) {
+      controls.append(...management.controls(view, false));
+      return;
+    }
     showCastButtons();
     if (view.phase === "finished") {
-      controls.append(button("Spela igen", () => rematch(view)),
+      controls.append(button("Spela igen", () => updateRoom(view, { type: "rematch" })), ...management.controls(view, true),
         h("button.sofa-link", { type: "button", onclick: create }, "Skapa nytt rum"), castButtons, back());
       return;
     }
@@ -160,7 +193,7 @@ export function startRoom(root: HTMLElement) {
       if (vote) controls.append(vote);
     }
     const display = h("a.sofa-link", { href: "/tv?room=" + code, target: "_blank", rel: "noopener" }, "Öppna tv-vyn ↗");
-    controls.append(display, castButtons);
+    controls.append(display, castButtons, ...management.controls(view, true));
     if (view.phase !== "question") {
       const text = view.phase === "lobby" ? "Starta quizet" : view.index === view.total - 1 ? "Visa resultat" : "Nästa fråga";
       const next = button(text, () => connection?.send({ type: "next", game: view.game, index: view.index }), !view.players.length);
@@ -196,11 +229,16 @@ export function startRoom(root: HTMLElement) {
 
   function show(view: RoomView) {
     const previous = room;
+    if (previous && view.game < previous.game) return;
+    if (previous?.game !== view.game) {
+      cancelled = view.phase === "lobby" && (previous?.phase === "question" || previous?.phase === "reveal");
+    }
     room = view;
     sounds?.update(view, previous);
     if (view.phase === "finished") awake?.stop();
     else awake?.activity();
-    if (view.phase !== "lobby" || !view.you) root.querySelector<HTMLDialogElement>("dialog[open]")?.close();
+    management.update(view, previous);
+    if (view.phase !== "lobby" || !view.you) root.querySelector<HTMLDialogElement>("dialog[open]:not(.sofa-manage)")?.close();
     if (previous?.index !== view.index || previous.game !== view.game) root.scrollTop = 0;
     const q = view.question;
     if (q && view.phase === "question") {
@@ -231,7 +269,7 @@ export function startRoom(root: HTMLElement) {
         const mine = view.voting?.mine;
         const description = mine ? [mine.categories.join(" · "), mine.count ? mine.count + (mine.count === 1 ? " fråga" : " frågor") : ""].filter(Boolean).join(" · ") : "";
         const welcome = intro(tag("Rum " + code), h("h2", "Välkommen, " + view.you + "!"),
-          h("p", "Du är med. Frågorna kommer hit när värden startar."));
+          h("p", cancelled ? "Värden avbröt quizet. Du är kvar i rummet." : "Du är med. Frågorna kommer hit när värden startar."));
         if (vote) welcome.append(mine ? h("p.sofa-voted", "✓ Din röst · " + description)
           : h("p", "Välj ämnen och antal frågor medan du väntar."), vote);
         content.replaceChildren(welcome);
@@ -256,7 +294,7 @@ export function startRoom(root: HTMLElement) {
     awake?.stop();
     window.clearInterval(ticker);
     code = parsed.data;
-    const ticket = guest ? ticketFor(code) : undefined;
+    ticket = guest ? ticketFor(code) : undefined;
     sending = false;
     fingerprint = "";
     room = undefined;
@@ -264,7 +302,7 @@ export function startRoom(root: HTMLElement) {
     if (!receiver) history.replaceState(null, "", location.pathname + "?room=" + code);
     content.replaceChildren(intro(h("p", "Ansluter …")));
     connection = connectRoom({
-      code, ticket, token: host && token ? token : undefined, show, notice: say,
+      code, ticket, token: host && token ? token : undefined, show, notice: say, removed: leave,
       expired() {
         awake?.stop();
         root.querySelector<HTMLDialogElement>("dialog[open]")?.close();

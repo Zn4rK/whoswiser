@@ -24,6 +24,20 @@ sealed interface Screen {
     data class Host(val room: Room, val deadline: Long?, val pendingChoice: Int? = null) : Screen {
         fun accepts(index: Int, now: Long) = room.canAnswer && deadline != null && now < deadline &&
             index in 0..3 && (pendingChoice == null || pendingChoice == index)
+
+        fun canCancel(request: Room) = request.canCancel && room.canCancel && room.sameTurn(request)
+        fun canKick(request: Room, name: String) =
+            room.sameTurn(request) && request.canRemove(name) && room.canRemove(name)
+
+        fun updated(next: Room, now: Long): Host {
+            if (!room.acceptsUpdate(next)) return this
+            // Neither a pending answer nor its timer belongs to a later question or game.
+            val same = room.sameTurn(next)
+            val clock = next.deadline(now)?.let { time ->
+                if (same && deadline != null) minOf(time, deadline) else time
+            }
+            return Host(next, clock, pendingChoice.takeIf { same && next.canAnswer })
+        }
     }
     data class Play(
         val route: String, val question: Question, val start: Long, val opponent: String?,
@@ -251,21 +265,15 @@ class Game(app: Application) : AndroidViewModel(app) {
     private fun host(room: Room) {
         // A slower fallback request can finish after a newer server push.
         val current = (screen as? Screen.Host)?.takeIf { it.room.code == room.code }
-        if (current != null && !current.room.acceptsUpdate(room)) return
+        val now = SystemClock.elapsedRealtime()
+        val next = current?.updated(room, now) ?: Screen.Host(room, room.deadline(now))
+        if (next === current) return
         // Keep the podium resumable so leaving the app never forces a new QR code.
         if (api.room != room.code) api.room = room.code
-        val deadline = room.deadline(SystemClock.elapsedRealtime())?.let { time ->
-            // Later player updates cannot extend a running clock.
-            minOf(time, current?.takeIf { it.room.sameTurn(room) }?.deadline ?: time)
-        }
-        val pending = current?.takeIf { it.room.sameTurn(room) && room.canAnswer }?.pendingChoice
-        show(Screen.Host(room, deadline, pending))
+        show(next)
     }
 
-    private fun hosting(code: String): Boolean {
-        val page = screen as? Screen.Host ?: return false
-        return page.room.code == code && page.room.phase != "finished"
-    }
+    private fun hosting(code: String) = (screen as? Screen.Host)?.room?.code == code
 
     suspend fun watchRoom(code: String) {
         var failures = 0
@@ -326,8 +334,10 @@ class Game(app: Application) : AndroidViewModel(app) {
         val path = "rooms/${room.code}"
         val updated = try {
             api.call<Room>("$path/$action", body)
-        } catch (e: ApiError) {
-            if (e.code == "wrong_question") {
+        } catch (e: IOException) {
+            // A reset may already have arrived over the socket while HTTP was in flight.
+            if (!onTurn(room)) return false
+            if (e is ApiError && e.code == "wrong_question") {
                 val latest = api.call<Room>(path)
                 if (onTurn(room)) host(latest)
                 return false
@@ -364,6 +374,30 @@ class Game(app: Application) : AndroidViewModel(app) {
         roomPost(room, "rematch", buildJsonObject { put("game", room.game) })
     }
 
+    fun cancelQuiz(room: Room) = perform {
+        val current = screen as? Screen.Host ?: return@perform
+        if (!current.canCancel(room)) return@perform
+        roomPost(room, "cancel", buildJsonObject { put("game", room.game) })
+    }
+
+    fun kick(room: Room, player: String) = perform {
+        val current = screen as? Screen.Host ?: return@perform
+        if (!current.canKick(room, player)) return@perform
+        try {
+            roomPost(room, "kick", buildJsonObject {
+                put("game", room.game)
+                put("name", player)
+            })
+        } catch (e: ApiError) {
+            if (e.code != "not_found") throw e
+            // The guest may have left independently while this command was in flight.
+            if ((screen as? Screen.Host)?.canKick(room, player) == true) {
+                val latest = api.call<Room>("rooms/${room.code}")
+                if (onTurn(room)) host(latest)
+            }
+        }
+    }
+
     fun answerRoom(room: Room, choice: Int) {
         val current = screen as? Screen.Host ?: return
         if (busy || !current.room.sameTurn(room) ||
@@ -375,7 +409,7 @@ class Game(app: Application) : AndroidViewModel(app) {
                 if (live?.answer(room.index, choice, room.game) == true) return@perform
             } catch (e: ApiError) {
                 if (e.code != "no_open_question" && e.code != "wrong_question") throw e
-                if (hosting(room.code)) host(api.call("rooms/${room.code}"))
+                if (onTurn(room)) host(api.call("rooms/${room.code}"))
                 return@perform
             } catch (_: IOException) {
                 // A failed socket is ambiguous. A repeated identical answer is idempotent.
@@ -397,9 +431,10 @@ class Game(app: Application) : AndroidViewModel(app) {
             if (live?.advance(room.index, room.game) != true) {
                 roomPost(room, "next", buildJsonObject { put("index", room.index); put("game", room.game) })
             }
-        } catch (e: ApiError) {
-            if (e.code != "wrong_question") throw e
-            if (onTurn(room)) host(api.call("rooms/${room.code}"))
+        } catch (e: IOException) {
+            if (!onTurn(room)) return@perform
+            if (e !is ApiError || e.code != "wrong_question") throw e
+            host(api.call("rooms/${room.code}"))
         }
     }
 

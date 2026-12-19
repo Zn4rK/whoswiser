@@ -69,6 +69,7 @@ struct ActionLabel: View {
 
 struct Page<Content: View>: View {
     let title: String
+    var category: String? = nil
     var background: Color = .paper
     @ViewBuilder var content: () -> Content
     @Environment(\.dismiss) private var dismiss
@@ -81,7 +82,11 @@ struct Page<Content: View>: View {
                         .frame(width: 44, height: 44).panel(.white, radius: 16, edge: 3)
                 }.accessibilityLabel("Tillbaka")
                 Spacer()
-                Text(title).font(.rounded(20))
+                if let category {
+                    QuestionCategory(category: category)
+                } else {
+                    Text(title).font(.rounded(20))
+                }
                 Spacer()
                 Color.clear.frame(width: 44, height: 44)
             }.padding(.horizontal, 22).padding(.vertical, 8)
@@ -96,6 +101,22 @@ struct Page<Content: View>: View {
         .buttonStyle(Press())
         .background(background.ignoresSafeArea())
         .toolbar(.hidden, for: .navigationBar)
+    }
+}
+
+struct QuestionCategory: View {
+    let category: String
+    var scale: CGFloat = 1
+
+    var body: some View {
+        HStack(spacing: 6 * scale) {
+            Image(systemName: "sparkles").accessibilityHidden(true)
+            Text(category).lineLimit(2).minimumScaleFactor(0.82)
+                .multilineTextAlignment(.center).accessibilityIdentifier("room-category")
+        }
+        .font(.rounded(18 * scale)).foregroundStyle(Color.ink)
+        .padding(.horizontal, 12 * scale).padding(.vertical, 6 * scale)
+        .background(Color.sun, in: RoundedRectangle(cornerRadius: 16 * scale))
     }
 }
 

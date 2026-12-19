@@ -57,6 +57,8 @@ function sockets(code: string) {
     const ws = res.webSocket!;
     const frames: unknown[] = [];
     ws.addEventListener("message", (event) => { frames.push(JSON.parse(String(event.data))); });
+    let closed: number | undefined;
+    ws.addEventListener("close", (event) => { closed = event.code; });
     ws.accept();
     return {
       send: (data: unknown) => ws.send(JSON.stringify(data)),
@@ -65,6 +67,10 @@ function sockets(code: string) {
         const frame = frames.shift();
         if (frame && typeof frame === "object" && !("error" in frame)) checkVisibility(frame);
         return frame;
+      },
+      closedWith: async (code: number) => {
+        await expect.poll(() => closed, { interval: 5 }).toBe(code);
+        expect(frames).toEqual([]);
       },
       close: () => ws.close(1000),
     };
@@ -513,7 +519,7 @@ it("migrates a legacy room's inline questions on its next move without reshuffli
     // Reconstruct the 0001 layout in this isolated test room and restart its real constructor.
     const { items } = state.storage.sql.exec<{ items: string }>("SELECT items FROM room_questions").one();
     state.storage.sql.exec("UPDATE room SET state = json_set(json_remove(state, '$.voting', '$.game'), '$.questions', json(?))", items);
-    state.storage.sql.exec("DROP TABLE room_questions; DELETE FROM __migrations WHERE name='0002_questions'");
+    state.storage.sql.exec("DROP TABLE room_questions; DROP TABLE room_departures; DELETE FROM __migrations WHERE name!='0001_room'");
     await state.storage.sync();
     return items;
   });
@@ -522,7 +528,7 @@ it("migrates a legacy room's inline questions on its next move without reshuffli
   expect(lobby).toMatchObject({ phase: "lobby", total: 10, you: "Pia" });
   expect(lobby.game).toBe(1);
   expect(lobby).not.toHaveProperty("voting");
-  expect(await stub.getMigrationStatus()).toMatchObject({ applied: ["0001_room", "0002_questions"], pending: [] });
+  expect(await stub.getMigrationStatus()).toMatchObject({ applied: ["0001_room", "0002_questions", "0003_departures"], pending: [] });
   await failed(await host.raw("POST", path + "/vote", { categories: [], count: 3 }), 409);
   const start = await read(await host.raw("POST", path + "/next", { index: -1 }));
   const [first] = JSON.parse(original);
@@ -634,4 +640,188 @@ it("rejects stale first-game commands after eviction, even when the new question
   expect(await read(await post("/next", { game: 2, index: 0 }))).toMatchObject({ game: 2, phase: "finished" });
   await stale(await post("/rematch", { game: 1 }));
   expect(await read(await post("/rematch", { game: 2 }))).toMatchObject({ game: 3, phase: "lobby" });
+});
+
+it("cancels an active quiz for every screen and replaces the question alarm with lobby expiry", async () => {
+  const host = await Player.signUp("Alva");
+  const other = await Player.signUp("Max");
+  const room = await read(await host.raw("POST", "/rooms"));
+  const path = "/rooms/" + room.code;
+  const post = (action: string, body: unknown) => host.raw("POST", path + action, body);
+  const guest = guests(path);
+  const stub = env.ROOM.get(env.ROOM.idFromName(room.code));
+  const alarm = () => runInDurableObject(stub, (_, state) => state.storage.getAlarm());
+  await read(await guest("a", "/join", { name: "Maj" }));
+  await failed(await post("/cancel", { game: 1 }), 409);
+  await read(await post("/next", { index: -1 }));
+  const deadline = await alarm();
+  await failed(await post("/cancel", {}), 400);
+  await failed(await other.raw("POST", path + "/cancel", { game: 1 }), 401);
+  await failed(await guest("a", "/cancel", { game: 1 }), 401);
+  const { open } = sockets(room.code);
+  const screen = await open("display");
+  const phone = await open("host", host.session.token);
+  const maj = await open("guest");
+  const clients = [screen, phone, maj];
+  try {
+    maj.send({ type: "guest", ticket: "a".repeat(64) });
+    for (const client of clients) expect(await client.read()).toMatchObject({ game: 1, phase: "question" });
+    const lobby = {
+      game: 2, phase: "lobby", code: room.code, question: null, answered: 0,
+      voting: { voters: 0, mine: null }, players: [{ name: "Maj", score: 0 }],
+    };
+    expect(await read(await post("/cancel", { game: 1 }))).toMatchObject({ ...lobby, you: null });
+    expect(await screen.read()).toMatchObject({ ...lobby, you: null });
+    expect(await phone.read()).toMatchObject({ ...lobby, you: null });
+    expect(await maj.read()).toMatchObject({ ...lobby, you: "Maj" });
+    expect(await alarm()).toBeGreaterThan(deadline!);
+    expect(await read(await post("/cancel", { game: 1 }))).toMatchObject(lobby);
+    phone.send({ type: "next", game: 2, index: -1 });
+    for (const client of clients) expect(await client.read()).toMatchObject({ game: 2, phase: "question" });
+    await failed(await post("/cancel", { game: 1 }), 409);
+    maj.send({ type: "answer", game: 1, index: 0, choice: 1 });
+    expect(await maj.read()).toMatchObject({ error: { code: "wrong_question" } });
+    maj.send({ type: "answer", game: 2, index: 0, choice: 1 });
+    for (const client of clients) expect(await client.read()).toMatchObject({ phase: "reveal", answered: 1 });
+    expect(await read(await post("/cancel", { game: 2 }))).toMatchObject({ ...lobby, game: 3 });
+    for (const client of clients) expect(await client.read()).toMatchObject({ ...lobby, game: 3 });
+  } finally {
+    for (const client of clients) client.close();
+  }
+});
+
+it("retires every guest connection before broadcasting a kick, persists the ban and drops the private ballot", async () => {
+  const host = await Player.signUp("Alva");
+  const other = await Player.signUp("Max");
+  const room = await read(await host.raw("POST", "/rooms", { play: true }));
+  const path = "/rooms/" + room.code;
+  const guest = guests(path);
+  const kick = (name: string, game = 1) => host.raw("POST", path + "/kick", { game, name });
+  const action = { name: "Maj", game: 1 };
+  await read(await guest("a", "/join", { name: "Maj" }));
+  await read(await guest("b", "/join", { name: "Kim" }));
+  await read(await guest("a", "/vote", { categories: [], count: 1 }));
+  await failed(await guest("b", "/kick", action), 401);
+  await failed(await other.raw("POST", path + "/kick", action), 401);
+  await failed(await host.raw("POST", path + "/kick", { name: "Maj" }), 400);
+  await failed(await host.raw("POST", path + "/leave", { game: 1 }), 401);
+  await failed(await kick("Alva"), 400);
+  await failed(await kick("maj"), 404);
+  await failed(await kick("Maj", 2), 409);
+  const { open } = sockets(room.code);
+  const tv = await open("display");
+  const kim = await open("guest");
+  const tabs = [await open("guest"), await open("guest")];
+  try {
+    kim.send({ type: "guest", ticket: "b".repeat(64) });
+    for (const tab of tabs) tab.send({ type: "guest", ticket: "a".repeat(64) });
+    for (const client of [kim, tv, ...tabs]) expect(await client.read()).toMatchObject({ total: 1, voting: { voters: 1 } });
+    const lobby = {
+      game: 1, phase: "lobby", total: 10, players: [{ name: "Alva" }, { name: "Kim" }],
+      voting: { voters: 0, leaders: [], mine: null },
+    };
+    expect(await read(await kick("Maj"))).toMatchObject({ ...lobby, you: "Alva" });
+    for (const tab of tabs) await tab.closedWith(4003);
+    expect(await tv.read()).toMatchObject({ ...lobby, you: null });
+    expect(await kim.read()).toMatchObject({ ...lobby, you: "Kim" });
+  } finally {
+    for (const client of [tv, kim, ...tabs]) client.close();
+  }
+  await evictDurableObject(env.ROOM.get(env.ROOM.idFromName(room.code)));
+  await failed(await guest("a"), 401);
+  await failed(await guest("a", "/join", { name: "Annan" }), 401);
+  await failed(await guest("a", "/vote", { categories: [], count: 5 }), 401);
+  const retry = await open("guest");
+  try {
+    retry.send({ type: "guest", ticket: "a".repeat(64) });
+    await retry.closedWith(4003);
+  } finally { retry.close(); }
+  expect(await read(await guest("b"))).toMatchObject({ you: "Kim", players: [{ name: "Alva" }, { name: "Kim" }] });
+});
+
+it("refreshes all remaining devices privately after departure, reveals when ready, and unlocks an empty room", async () => {
+  const host = await Player.signUp("Alva");
+  const room = await read(await host.raw("POST", "/rooms"));
+  const path = "/rooms/" + room.code;
+  const guest = guests(path);
+  const post = (action: string, body: unknown) => host.raw("POST", path + action, body);
+  const leave = (ticket: string, game = 1) => guest(ticket, "/leave", { game });
+  for (const [ticket, name] of [["a", "Maj"], ["b", "Kim"], ["c", "Liv"]] as const) {
+    await read(await guest(ticket, "/join", { name }));
+  }
+  await read(await post("/next", { index: -1 }));
+  await read(await guest("a", "/answer", { index: 0, choice: 1 }));
+  await failed(await leave(""), 401);
+  await failed(await leave("d"), 401);
+  await failed(await guest("b", "/leave", {}), 400);
+  await failed(await leave("b", 2), 409);
+  const { open } = sockets(room.code);
+  const tv = await open("display");
+  const maj = await open("guest");
+  const kim = await open("guest");
+  const liv = await open("guest");
+  try {
+    for (const [client, ticket] of [[maj, "a"], [kim, "b"], [liv, "c"]] as const) {
+      client.send({ type: "guest", ticket: ticket.repeat(64) });
+    }
+    for (const client of [tv, maj, kim, liv]) expect(await client.read()).toMatchObject({ phase: "question", answered: 1 });
+    const waiting = { phase: "question", answered: 1, correctChoice: null, players: [{ name: "Maj" }, { name: "Liv" }] };
+    expect(await read(await leave("b"))).toMatchObject({ ...waiting, you: null, choice: null });
+    await kim.closedWith(4002);
+    expect(await tv.read()).toMatchObject({ ...waiting, you: null, choice: null });
+    expect(await maj.read()).toMatchObject({ ...waiting, you: "Maj", choice: 1 });
+    expect(await liv.read()).toMatchObject({ ...waiting, you: "Liv", choice: null });
+    await failed(await guest("b", "/answer", { index: 0, choice: 2 }), 401);
+    const reveal = { phase: "reveal", answered: 1, players: [{ name: "Maj", choice: 1 }] };
+    expect(await read(await post("/kick", { game: 1, name: "Liv" }))).toMatchObject(reveal);
+    await liv.closedWith(4003);
+    expect(await tv.read()).toMatchObject(reveal);
+    expect(await maj.read()).toMatchObject(reveal);
+    const lobby = { game: 2, phase: "lobby", players: [], question: null, correctChoice: null, voting: { voters: 0 } };
+    expect(await read(await leave("a"))).toMatchObject(lobby);
+    await maj.closedWith(4002);
+    expect(await tv.read()).toMatchObject(lobby);
+    await failed(await guest("b", "/join", { name: "Kim" }), 401);
+    const retry = await open("guest");
+    try {
+      retry.send({ type: "guest", ticket: "b".repeat(64) });
+      await retry.closedWith(4002);
+    } finally { retry.close(); }
+    expect(await read(await guest("d", "/join", { name: "Kim" }))).toMatchObject({ game: 2, you: "Kim" });
+    await failed(await post("/kick", { game: 1, name: "Kim" }), 409);
+    expect(await read(await post("/next", { game: 2, index: -1 }))).toMatchObject({ phase: "question", players: [{ name: "Kim" }] });
+  } finally {
+    for (const client of [tv, maj, kim, liv]) client.close();
+  }
+});
+
+it("accepts departures from a finished game without carrying removed seats into the rematch", async () => {
+  const { guest, post } = await finishedParty();
+  await failed(await post("/cancel", { game: 1 }), 409);
+  expect(await read(await guest("a", "/leave", { game: 1 }))).toMatchObject({
+    phase: "finished", players: [{ name: "Mira", score: 1 }, { name: "Ted", score: 1 }],
+  });
+  expect(await read(await post("/kick", { game: 1, name: "Ted" }))).toMatchObject({
+    phase: "finished", players: [{ name: "Mira", score: 1 }],
+  });
+  expect(await read(await post("/rematch", { game: 1 }))).toMatchObject({ game: 2, players: [{ name: "Mira", score: 0 }] });
+  await failed(await guest("a", "/join", { name: "Maj" }), 401);
+  await failed(await guest("b", "/join", { name: "Ted" }), 401);
+});
+
+it("reopens the lobby when the final guest leaves a podium with a non-playing host", async () => {
+  const host = await Player.signUp("Alva");
+  const room = await read(await host.raw("POST", "/rooms"));
+  const path = "/rooms/" + room.code;
+  const guest = guests(path);
+  const post = (action: string, body: unknown) => host.raw("POST", path + action, body);
+  await read(await guest("a", "/join", { name: "Maj" }));
+  await read(await guest("a", "/vote", { categories: [], count: 1 }));
+  await read(await post("/next", { index: -1 }));
+  await read(await guest("a", "/answer", { index: 0, choice: 1 }));
+  expect(await read(await post("/next", { index: 0 }))).toMatchObject({ phase: "finished" });
+  const lobby = { phase: "lobby", game: 2, total: 10, players: [], voting: { voters: 0 } };
+  expect(await read(await post("/kick", { game: 1, name: "Maj" }))).toMatchObject(lobby);
+  expect(await read(await host.raw("GET", path))).toMatchObject(lobby);
+  await failed(await post("/rematch", { game: 1 }), 409);
 });

@@ -62,11 +62,11 @@ private fun Quiz(game: Game) {
         Screen.Home -> 6000L
         else -> null
     }
-    // Keep the connection alive across questions, even though their UI resets.
-    val room = (page as? Screen.Host)?.room?.takeUnless { it.phase == "finished" }
-    LaunchedEffect(room?.code, room?.game, owner) {
-        if (room != null) owner.lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED) {
-            game.watchRoom(room.code)
+    // The same room stays live on the podium and through a reset or rematch.
+    val roomCode = (page as? Screen.Host)?.room?.code
+    LaunchedEffect(roomCode, owner) {
+        if (roomCode != null) owner.lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED) {
+            game.watchRoom(roomCode)
         }
     }
     LaunchedEffect(route, poll, owner) {
