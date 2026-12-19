@@ -151,7 +151,8 @@
 .sofa-invite h2 { font-size: 1.4em; }
 .sofa-invite a { display: block; width: min(100%, 42vh); }
 .sofa-invite img { display: block; width: 100%; border-radius: .5em; image-rendering: pixelated; }
-.sofa-invite p { font-size: .85em; overflow-wrap: anywhere; }
+.sofa-invite p { max-width: 100%; font-size: .85em; overflow-wrap: anywhere; }
+.sofa-invite p b { display: block; letter-spacing: -.02em; }
 .sofa-invite strong { font-size: 1.65em; color: #5a32db; letter-spacing: .16em; }
 .sofa-stage { width: min(100%, 150vh); min-width: 0; gap: 1em; }
 .sofa-stage header { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: .45em; }
@@ -304,6 +305,7 @@
   .sofa.tv .sofa-lobby { width: 100%; }
   .sofa.tv .sofa-party { gap: .5em; }
   .sofa.tv .sofa-invite { padding: .9em; gap: .45em; }
+  .sofa.tv .sofa-invite p b { font-size: min(1em, 1.72vw); }
   .sofa.tv .sofa-board { width: min(100%, 30em); }
   .sofa.tv .sofa-board h1 { font-size: 2em; }
 }

@@ -5,7 +5,7 @@ import { connectRoom } from "./connection";
 import { tvWakeLock } from "./awake";
 import { castSounds } from "./sound";
 import { ballot } from "./ballot";
-import { listenForRoom, prepareSender } from "./cast";
+import { listenForRoom, prepareSender, type CastControls } from "./cast";
 import { back, board, button, form, intro, lobby, stage, statusText, tag } from "./views";
 import "./room.css";
 
@@ -64,9 +64,20 @@ export function startRoom(root: HTMLElement) {
   let connection: ReturnType<typeof connectRoom> | undefined;
   let remainingAt = 0;
   let sending = false;
-  let cast: ((code: string) => Promise<void>) | undefined;
+  const castButtons = h("span", { style: { display: "contents" } });
+  let cast: CastControls | undefined;
 
   const say = (text: string) => { notice.textContent = text; };
+
+  function showCastButtons() {
+    castButtons.replaceChildren();
+    if (!cast) return;
+    const { start, stop, shown } = cast;
+    if (shown !== code) castButtons.append(h("button.sofa-link", {
+      type: "button", onclick: () => start(code).catch(() => say("Kunde inte casta. Öppna tv-vyn i stället.")),
+    }, stop ? "Visa rummet på tv" : "Casta till tv"));
+    if (stop) castButtons.append(h("button.sofa-link", { type: "button", onclick: stop }, "Stoppa cast"));
+  }
 
   function voteButton(view: RoomView) {
     const voting = view.voting;
@@ -130,9 +141,10 @@ export function startRoom(root: HTMLElement) {
   function showControls(view: RoomView) {
     controls.replaceChildren();
     if (!host) return;
+    showCastButtons();
     if (view.phase === "finished") {
       controls.append(button("Spela igen", () => rematch(view)),
-        h("button.sofa-link", { type: "button", onclick: create }, "Skapa nytt rum"), back());
+        h("button.sofa-link", { type: "button", onclick: create }, "Skapa nytt rum"), castButtons, back());
       return;
     }
     if (view.phase === "lobby") {
@@ -148,10 +160,7 @@ export function startRoom(root: HTMLElement) {
       if (vote) controls.append(vote);
     }
     const display = h("a.sofa-link", { href: "/tv?room=" + code, target: "_blank", rel: "noopener" }, "Öppna tv-vyn ↗");
-    controls.append(display);
-    if (cast) controls.append(h("button.sofa-link", {
-      type: "button", onclick: () => cast!(code).catch(() => say("Kunde inte casta. Öppna tv-vyn i stället.")),
-    }, "Casta till tv"));
+    controls.append(display, castButtons);
     if (view.phase !== "question") {
       const text = view.phase === "lobby" ? "Starta quizet" : view.index === view.total - 1 ? "Visa resultat" : "Nästa fråga";
       const next = button(text, () => connection?.send({ type: "next", game: view.game, index: view.index }), !view.players.length);
@@ -289,6 +298,13 @@ export function startRoom(root: HTMLElement) {
     listenForRoom((roomCode, sound) => {
       sounds?.setEnabled(sound);
       open(roomCode);
+    }, () => {
+      connection?.stop();
+      window.clearInterval(ticker);
+      sounds?.setEnabled(false);
+      awake?.stop();
+      room = undefined;
+      root.replaceChildren();
     }, () => say("Det gick inte att starta Google Cast."));
   } else if (host && !token) {
     content.replaceChildren(intro(h("p", "Välj ditt namn i " + APP_NAME + " för att bli värd."), back()));
@@ -302,9 +318,9 @@ export function startRoom(root: HTMLElement) {
   const castID = import.meta.env.VITE_CAST_APP_ID ??
     (location.origin === "https://klokduell.eagerpatch.workers.dev" ? "DF92C4B2" : "");
   if (host && castID) {
-    prepareSender(castID, (start) => {
-      cast = start;
-      if (room) showControls(room);
+    prepareSender(castID, (sender) => {
+      cast = sender;
+      showCastButtons();
     });
   }
 }

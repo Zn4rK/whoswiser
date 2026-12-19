@@ -40,6 +40,10 @@ Vid spegling ser alla din skärm. Du kan svara direkt i helskärm. Vyn döljer d
 
 Mottagaren `DF92C4B2` är publicerad utan kataloglistning. Anslut mobilen och en tv med Google Cast till samma wifi. Välj **Soffquiz → Välj tv**. Du behöver inte registrera tv:ns serienummer.
 
+När du är ansluten visas **Stoppa cast** högst upp i värdvyn. Tryck där för att stänga quizet på tv:n. Spelet fortsätter på mobilen och alla deltagare är kvar. Du kan också avsluta via Androids Cast-dialog. För skärmspegling som startades i Google Home använder du fortfarande Google Home.
+
+Från version 0.1.3 använder appen [`endCurrentSession(true)`](https://developers.google.com/android/reference/com/google/android/gms/cast/framework/SessionManager) för sin egen knapp och [`setStopReceiverApplicationWhenEndingSession(true)`](https://developers.google.com/android/reference/com/google/android/gms/cast/framework/CastOptions.Builder) för systemdialogen. Båda begär att mottagarappen avslutas. Att stoppa Cast gör inga nya anrop till spelservern.
+
 För en annan server, registrera en [Custom Web Receiver](https://developers.google.com/cast/docs/registration) med adressen `https://<server>/tv?cast=1` för den Worker som appen ska använda. Bygg med den publika adressen och Googles åttasiffriga hexadecimala app-id. Följande värden är exempel.
 
 ```sh

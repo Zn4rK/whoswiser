@@ -76,6 +76,13 @@ async function cast(receiver, code, sender) {
   await receiver.addInitScript(() => {
     window.effects = 0;
     window.locks = 0;
+    window.socketClosed = false;
+    window.WebSocket = class extends WebSocket {
+      constructor(...args) {
+        super(...args);
+        this.addEventListener("close", () => { window.socketClosed = true; });
+      }
+    };
     Object.defineProperty(navigator, "wakeLock", { value: { request: async (kind) => {
       if (kind !== "screen") throw new Error("Unexpected lock type");
       window.locks++;
@@ -86,7 +93,18 @@ async function cast(receiver, code, sender) {
   });
   await receiver.route("https://www.gstatic.com/**", (route) => route.fulfill({
     contentType: "application/javascript",
-    body: `window.cast = { framework: { CastReceiverContext: { getInstance: () => ({
+    body: `window.events = {};
+    window.senders = [{ id: "phone" }];
+    window.stops = 0;
+    window.cast = { framework: {
+      system: {
+        EventType: { SENDER_CONNECTED: "join", SENDER_DISCONNECTED: "leave", SHUTDOWN: "shutdown" },
+        DisconnectReason: { REQUESTED_BY_SENDER: "user" }
+      },
+      CastReceiverContext: { getInstance: () => ({
+      addEventListener: (type, handler) => { window.events[type] = handler; },
+      getSenders: () => window.senders,
+      stop: () => { window.stops++; window.events.shutdown(); },
       addCustomMessageListener: (channel, handler) => { window.onRoom = { channel, handler }; },
       start: () => { window.ready = true; }
     }) } } };`,
@@ -103,7 +121,57 @@ async function cast(receiver, code, sender) {
     await receiver.evaluate((code) => window.onRoom.handler({ data: { code } }), code);
   }
   assert.equal(await receiver.locator(".sofa-invite strong").innerText(), code);
+  await receiver.getByText("Skanna för att spela och rösta").waitFor();
   assert.equal(await receiver.evaluate(() => window.locks), 1);
+  await receiver.evaluate(() => {
+    window.events.leave({ senderId: "other", reason: "user" });
+    window.senders = [];
+    window.events.leave({ senderId: "phone", reason: "transport_closed" });
+    window.senders = [{ id: "phone" }];
+    window.events.join({ senderId: "phone" });
+  });
+  assert.equal(await receiver.evaluate(() => window.stops), 0, "Allow other senders and brief network drops");
+}
+
+async function stopCast(receiver, code, sender) {
+  if (sender) {
+    await sender.getByRole("button", { name: "Stoppa cast" }).click();
+    assert.equal(await sender.evaluate(() => window.stopReceiver), true);
+    await sender.getByRole("button", { name: "Casta till tv" }).waitFor();
+  }
+  await receiver.evaluate((code) => {
+    window.senders = [];
+    window.events.leave({ senderId: "phone", reason: "user" });
+    window.events.shutdown();
+    window.onRoom.handler({ data: { code } });
+  }, code);
+  await receiver.waitForFunction(() => window.socketClosed);
+  assert.equal(await receiver.evaluate(() => window.stops), 1, "Request receiver stop exactly once");
+  assert.equal(await receiver.evaluate(() => window.locks), 0, "Release the TV wake lock immediately");
+  assert.equal(await receiver.locator("#app").innerText(), "", "Late messages must not restart the receiver");
+}
+
+// Exercise the timeout without waiting 30 real seconds or opening another room.
+async function checkDisconnectTimeout(receiver) {
+  await receiver.clock.install();
+  await receiver.reload();
+  await receiver.waitForFunction(() => window.ready);
+  const drop = () => receiver.evaluate(() => {
+    window.senders = [];
+    window.events.leave({ senderId: "phone", reason: "transport_closed" });
+  });
+  await drop();
+  await receiver.clock.fastForward(20_000);
+  assert.equal(await receiver.evaluate(() => window.stops), 0);
+  await receiver.evaluate(() => {
+    window.senders = [{ id: "phone" }];
+    window.events.join({ senderId: "phone" });
+  });
+  await receiver.clock.fastForward(15_000);
+  assert.equal(await receiver.evaluate(() => window.stops), 0, "A reconnected sender keeps the TV active");
+  await drop();
+  await receiver.clock.fastForward(31_000);
+  assert.equal(await receiver.evaluate(() => window.stops), 1, "An abandoned receiver must shut down");
 }
 
 async function play(browser) {
@@ -125,15 +193,24 @@ async function play(browser) {
     // Let the real web sender select the application and send a room to a fake Cast device.
     await host.route("https://www.gstatic.com/cv/js/sender/**", (route) => route.fulfill({
       contentType: "application/javascript",
-      body: `let session, appId;
+      body: `let session, appId, changed;
         const sender = {
           setOptions(options) { appId = options.receiverApplicationId; },
+          addEventListener(type, handler) { if (type === "session") changed = handler; },
+          endCurrentSession(stop) {
+            window.stopReceiver = stop;
+            session = null;
+            changed();
+          },
           getCurrentSession() { return session; },
           async requestSession() {
             session = { async sendMessage(channel, data) { window.sentRoom = { appId, channel, data }; } };
+            changed();
           }
         };
-        window.cast = { framework: { CastContext: { getInstance: () => sender } } };
+        window.cast = { framework: {
+          CastContextEventType: { SESSION_STATE_CHANGED: "session" }, CastContext: { getInstance: () => sender }
+        } };
         window.__onGCastApiAvailable(true);`,
     }));
   }
@@ -192,6 +269,12 @@ async function play(browser) {
   await shot(host, "host");
   await shot(tv, "tv");
   await checkTV(tv);
+  if (hosted) {
+    for (const display of displays) {
+      assert.ok(await display.locator(".sofa-invite p b").evaluate((el) =>
+        el.clientHeight <= parseFloat(getComputedStyle(el).lineHeight) + 1), "Guest URL should fit on one TV line");
+    }
+  }
   const setupRequests = http.length;
   if (idle) {
     const sent = () => Object.values(traffic).reduce((sum, role) => sum + role.sent, 0);
@@ -266,7 +349,7 @@ async function play(browser) {
     const result = await page.locator(".sofa-board li").evaluateAll((rows) =>
       Object.fromEntries(rows.map((row) => [row.querySelector("span").innerText, parseInt(row.querySelector("strong").innerText, 10)])),
     );
-    assert.deepEqual(result, scores, "Final scores must reflect the ten reveals");
+    assert.deepEqual(result, scores, "Final scores must reflect all reveals");
   }
   await shot(tv, "results");
   await shot(otto, "result-phone");
@@ -289,13 +372,17 @@ async function play(browser) {
   await tv.getByText("1 fråga · 1 har röstat").waitFor();
   await host.getByText("Starta quizet").click();
   await waitForAll('.sofa-stage[data-phase="question"]');
+  assert.equal(await receiver.evaluate(() => window.effects), beforeMute, "Muted Cast should stay quiet");
+  await stopCast(receiver, code, hosted ? host : null);
+  all.splice(all.indexOf(receiver), 1);
   for (const page of [host, mira, otto]) await page.locator(".sofa-option").first().tap();
   await waitForAll('.sofa-stage[data-phase="reveal"]');
-  assert.equal(await receiver.evaluate(() => window.effects), beforeMute, "Muted Cast should stay quiet");
   await host.getByText("Visa resultat").click();
   await waitForAll(".sofa-board");
   assert.equal(await receiver.evaluate(() => window.locks), 0);
+  console.log("Cast stopped during the rematch. The host and guests finished the same game.");
   assert.ok((await tv.locator(".sofa-board").innerText()).includes("Alex"));
+  await checkDisconnectTimeout(receiver);
   assert.deepEqual(failures, []);
   assert.deepEqual(http, ["Host POST /api/users", "Host POST /api/rooms",
     "Host POST /api/rooms/" + code + "/participation", "Host POST /api/rooms/" + code + "/rematch"],

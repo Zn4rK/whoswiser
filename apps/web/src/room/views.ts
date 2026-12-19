@@ -35,7 +35,7 @@ export function lobby(room: RoomView) {
       h("p", room.players.length ? room.players.length + " i soffan" : "Vem tar första platsen?"),
       h("div.sofa-guests", ...names),
       room.voting && voteSummary(room.voting, room.total)),
-    h("div.sofa-invite", h("h2", "Skanna för att spela"),
+    h("div.sofa-invite", h("h2", "Skanna för att spela och rösta"),
       h("a", { href: url, target: "_blank", rel: "noopener" },
         h("img", { src: qr.createDataURL(8), alt: "Gå med i spelet via QR-kod" })),
       h("p", "Eller öppna ", h("b", location.host + "/play")),

@@ -17,8 +17,7 @@ struct HostView: View {
     @State private var needsRetry = false
     @State private var personalFeedback = UINotificationFeedbackGenerator()
     @State private var failed = false
-    @State private var castError = false
-    @State private var castConnected = false
+    @StateObject private var cast = RoomCast()
     @State private var castSound = true
     @State private var qr: UIImage?
     @State private var socket: URLSessionWebSocketTask?
@@ -146,20 +145,9 @@ struct HostView: View {
                     .accessibilityIdentifier("room-code")
                 Spacer()
                 if !Settings.castID.isEmpty {
-                    if castConnected {
-                        Button {
-                            castError = false
-                            castSound.toggle()
-                        } label: {
-                            Image(systemName: castSound ? "speaker.wave.2.fill" : "speaker.slash.fill")
-                                .font(.rounded(18)).frame(width: 44, height: 44)
-                                .panel(.mist, radius: 16, edge: 2)
-                        }
-                        .accessibilityLabel(castSound ? "Stäng av tv-ljud" : "Slå på tv-ljud")
-                        .accessibilityIdentifier("cast-sound")
-                    }
-                    CastButton(code: room.code, sound: castSound, connected: $castConnected) { castError = true }
+                    CastButton(code: room.code, sound: castSound, cast: cast)
                         .frame(width: 44, height: 44)
+                        .disabled(cast.state == .stopping)
                 }
                 if room.phase != .lobby {
                     Button { presenting = true } label: {
@@ -168,6 +156,7 @@ struct HostView: View {
                     }.accessibilityLabel("Visa i helskärm").accessibilityIdentifier("present-room")
                 }
             }
+            if cast.state != .idle { connectedTV }
             if room.phase == .lobby {
                 VStack(spacing: 12) {
                     HStack {
@@ -188,9 +177,9 @@ struct HostView: View {
                         Toggle("Jag spelar också", isOn: Binding(get: { room.you != nil }, set: { participate($0, in: room) }))
                             .labelsHidden().tint(.violet).accessibilityIdentifier("room-participate")
                     }.disabled(game.busy || pendingIndex != nil)
-                    if !Settings.castID.isEmpty {
+                    if !Settings.castID.isEmpty && cast.state == .idle {
                         Button {
-                            castError = false
+                            cast.error = nil
                             Cast.chooseTV()
                         } label: { ActionLabel("Välj tv med Google Cast", "tv", .violet) }
                     }
@@ -222,8 +211,28 @@ struct HostView: View {
             if reconnecting {
                 Label("Återansluter till rummet …", systemImage: "wifi.exclamationmark").font(.footnote)
             }
-            if castError { Text("Kunde inte visa rummet. Anslut igen eller prova skärmdubblering.") }
+            if let error = cast.error { Text(error) }
         }
+    }
+
+    private var connectedTV: some View {
+        HStack(spacing: 10) {
+            Button(action: cast.stop) {
+                Label(cast.state == .stopping ? "Stoppar cast …" : "Stoppa cast", systemImage: "stop.circle.fill")
+                    .font(.rounded(17)).frame(maxWidth: .infinity, minHeight: 44)
+                    .panel(.coral, radius: 16, edge: 3)
+            }.accessibilityIdentifier("cast-stop")
+            Button {
+                cast.error = nil
+                castSound.toggle()
+            } label: {
+                Image(systemName: castSound ? "speaker.wave.2.fill" : "speaker.slash.fill")
+                    .font(.rounded(18)).frame(width: 48, height: 44)
+                    .panel(.mist, radius: 16, edge: 3)
+            }
+            .accessibilityLabel(castSound ? "Stäng av tv-ljud" : "Slå på tv-ljud")
+            .accessibilityIdentifier("cast-sound")
+        }.disabled(cast.state == .stopping)
     }
 
     private func lobby(_ room: Room) -> some View {
@@ -401,7 +410,7 @@ struct HostView: View {
             needsRetry = false
         }
         if value.code != room?.code {
-            castError = false
+            cast.error = nil
             preferredName = nil
             let filter = CIFilter.qrCodeGenerator()
             filter.message = Data(Settings.url("/play?room=\(value.code)").absoluteString.utf8)

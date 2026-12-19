@@ -36,7 +36,7 @@ Tryck på ett svar på din egen skärm. Du får direkt veta om du svarade rätt 
 
 Välj **Spela igen** från slutresultatet för att återgå till lobbyn med samma spelare, rumskod och tv. Ni börjar om på noll poäng och kan rösta på nytt. Vill du byta grupp kan du välja **Skapa nytt rum** i värdvyn.
 
-- **Google Cast** – anslut mobilen och tv:n till samma wifi och tryck på **Välj tv med Google Cast**. Mottagaren `DF92C4B2` är publicerad utan kataloglistning. Du behöver inte registrera tv:ns serienummer. Knappen visas när ett Cast-ID är konfigurerat. Om en Cast-session redan finns visar den det aktuella rummet. Ljudeffekterna på tv:n är på från början. Tryck på högtalaren bredvid Cast-knappen för att stänga av eller slå på dem.
+- **Google Cast** – anslut mobilen och tv:n till samma wifi och tryck på **Välj tv med Google Cast**. Mottagaren `DF92C4B2` är publicerad utan kataloglistning. Du behöver inte registrera tv:ns serienummer. Knappen visas när ett Cast-ID är konfigurerat. Om en Cast-session redan finns visar den det aktuella rummet. Ljudeffekterna på tv:n är på från början. Tryck på högtalaren för att stänga av eller slå på dem. Välj **Stoppa cast** för att avsluta visningen på tv:n. Spelet fortsätter på telefonerna med samma rumskod.
 - **AirPlay** – anslut telefon och Apple TV eller AirPlay-kompatibel tv till samma wifi. Öppna Kontrollcenter och välj **Skärmdubblering**. Välj tv:n och återgå till appen.
 - **HDMI** – anslut telefonen eller surfplattan till tv:n med rätt adapter och välj motsvarande HDMI-ingång.
 
@@ -61,6 +61,8 @@ CAST_APP_ID = ABCD1234
 
 Registrera en Custom Web Receiver med adressen `https://quiz.example.org/tv?cast=1` i [Cast Developer Console](https://cast.google.com/publish/). Bygg om efter ändringen. Med ett Cast-ID visas Cast-knappen i rummet. Den använder [en egen kanal](https://developers.google.com/cast/docs/ios_sender/advanced) med namnrymden `urn:x-cast:se.klokduell.room`. Bara den publika rumskoden och ljudvalet skickas till tv:n, även vid återanslutning. Helskärmsläget i appen fungerar även utan Cast-ID. Välj ditt utvecklarteam och en egen appidentifierare i Xcode innan du installerar på en fysisk iPhone.
 
+**Stoppa cast** anropar [`endSessionAndStopCasting(true)`](https://developers.google.com/cast/docs/reference/ios/interface_g_c_k_session_manager) för att begära stopp även med flera anslutna avsändare. För Googles egen Cast-dialog aktiverar appen [`stopReceiverApplicationWhenEndingSession`](https://developers.google.com/cast/docs/reference/ios/interface_g_c_k_cast_options). Appen slutar skicka rumskoden så snart stoppet påbörjas. Stoppet gör inga anrop till Workern.
+
 ## Testa
 
 Starta en separat lokal Worker med testdata på port 8787. Kör Product → Test i Xcode eller följande kommando härifrån med en installerad simulator.
@@ -75,4 +77,6 @@ Testet skapar en ny lokal spelare, kontrollerar att svaret ligger kvar på samma
 
 I Soffquiz provar testet att slå av och på värdens deltagande, rösta på eget antal och Blandat, ta bort rösten och välja ett ämne med två frågor. Det ansluter en gäst, provar ett upptaget namn och byter sedan värdens namn. Det besvarar frågor i både liggande helskärm och stående värdvy, kontrollerar att värdens privata återkoppling hålls borta från helskärmen och att sammanställningen visas efteråt. Slutligen startar värden ett omspel med fem frågor, samma namn och samma gäst i samma rum.
 
-Se skärmbilder i testresultatets bilagor. Testläget är begränsat till Debug i simulatorn, använder loopback och lämnar din vanliga spelare i nyckelringen orörd. Testa själva Cast-anslutningen och ljudvalet med den publika servern och en fysisk Cast-enhet på samma wifi som telefonen.
+Se skärmbilder i testresultatets bilagor. Testläget är begränsat till Debug i simulatorn, använder loopback och lämnar din vanliga spelare i nyckelringen orörd.
+
+Testa Cast med den publika servern och en fysisk Cast-enhet på samma wifi som telefonen. Anslut tv:n, ändra ljudvalet och välj **Stoppa cast** under en fråga. Kontrollera att tv:n lämnar quizet och att spelarna kan fortsätta svara i samma rum. Växla till en annan app och tillbaka för att kontrollera att tv:n förblir frånkopplad. Anslut tv:n på nytt och upprepa stoppet via Googles egen Cast-dialog.

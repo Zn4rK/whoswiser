@@ -43,7 +43,7 @@ demo at `apps/web/dist-demo/index.html`. Soffquiz requires the Worker.
 1. Choose **Soffquiz**. With a configured Cast ID, pick a TV in the native app. The TV receives the room code automatically and the phone controls the game. With no Cast ID, use **Visa på tv** on Android or **Visa i helskärm** on iOS and mirror the screen as described below. A web host can also open the TV link.
 2. Guests scan the live QR code or enter the code on [the player page](http://127.0.0.1:8787/play). To test locally, open a separate browser profile for each guest.
 3. The host plays too by default. Use **Byt namn** to set a room nickname, or turn off **Jag spelar också** to moderate. Up to 100 players can take part.
-4. In the lobby each player can vote for **Blandat** or up to three topics, a question count, or both. The most popular count wins. Use a preset or enter a custom number. Without votes the quiz has ten mixed questions. The TV shows the current leaders.
+4. After **Hoppa in**, guests tap **Rösta på quizet**. A playing host taps **Rösta** in the app. Each player gets one ballot for **Blandat** or up to three topics, a question count, or both. The host's vote has the same weight as a guest's. The most popular count wins. Use a preset or enter a custom number. Without votes the quiz has ten mixed questions. The TV shows the current leaders.
 5. The host starts the game. Each question closes after 20 seconds or when everyone has answered. Players see their own verdict, source and any available explanation as soon as they lock an answer. At reveal, the TV and phones show who picked each option, who timed out and how many got it right. Each correct answer earns one point.
 6. Advance through the questions, then choose **Spela igen** for a fresh vote and another quiz with the same players and TV. **Skapa nytt rum** starts a separate room with a new code. A room expires four hours after creation or the last rematch.
 
@@ -56,6 +56,11 @@ demo at `apps/web/dist-demo/index.html`. Soffquiz requires the Worker.
 The host can stay in the app. Connect the phone and a Google Cast device to the same
 Wi-Fi, open **Soffquiz** and select the TV. The app sends the six-character room code
 and sound setting to the receiver. Guests scan the QR code on the TV.
+
+Use **Stoppa cast** to close the TV app while everyone continues playing on their
+phones. If the last sender loses its network connection, the TV allows 30 seconds
+to reconnect. To pick up a new receiver deployment, end the Cast session and
+select the TV again. **Spela igen** intentionally reuses the active session.
 
 The hosted game uses the [published Google Cast receiver](https://developers.google.com/cast/docs/registration)
 `DF92C4B2` at `https://klokduell.eagerpatch.workers.dev/tv?cast=1`. It is unlisted
@@ -160,7 +165,9 @@ SOFFQUIZ_IDLE_MS=15000 node scripts/e2e-soffquiz.mjs
 
 The Soffquiz test decodes the rendered QR code, votes for seven questions, plays on five screens,
 reloads one guest and starts another game on the same connections. It checks scores, facts, traffic,
-text fit and mute controls. The Cast SDK and wake lock are simulated. Set `CHROME` to
+text fit and mute controls. It stops Cast mid-question, checks the TV releases its
+socket and wake lock, and completes the quiz on the phones. The Cast SDK and wake
+lock are simulated. Set `CHROME` to
 choose a browser executable and `SOFFQUIZ_SCREENSHOTS` to capture a playthrough.
 
 The original demo and duel checks use Python Playwright and Chrome.

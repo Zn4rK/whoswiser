@@ -36,7 +36,13 @@ fun Host(game: Game, page: Screen.Host, cast: HostCast?, present: () -> Unit) {
     val guest = "${game.origin}/play?room=${room.code}"
     var instructions by rememberSaveable { mutableStateOf(false) }
     Header("Soffquiz", game::home) {
-        if (room.playing && room.phase != "lobby") Tag("Du · ${room.ownScore} p")
+        if (cast != null && cast.device != null) {
+            FilledTonalButton(onClick = cast::stop, enabled = !cast.target.stopping,
+                colors = ButtonDefaults.filledTonalButtonColors(containerColor = Color(0xFFFFDFDA)),
+                contentPadding = PaddingValues(horizontal = 14.dp)) {
+                Title(if (cast.target.stopping) "Stoppar …" else "Stoppa cast", 16, Color(0xFF942134))
+            }
+        } else if (room.playing && room.phase != "lobby") Tag("Du · ${room.ownScore} p")
     }
     if (instructions) MirrorInstructions({ instructions = false }) {
         instructions = false
@@ -257,6 +263,7 @@ internal fun Qr(link: String, side: Dp = 200.dp) {
 class QuizCastOptions : OptionsProvider {
     override fun getCastOptions(context: Context): CastOptions = CastOptions.Builder()
         .setReceiverApplicationId(BuildConfig.CAST_ID)
+        .setStopReceiverApplicationWhenEndingSession(true)
         .build()
     override fun getAdditionalSessionProviders(context: Context): List<SessionProvider>? = null
 }
@@ -268,31 +275,93 @@ internal fun castMessage(code: String, sound: Boolean) = buildJsonObject {
     put("sound", sound)
 }.toString()
 
-private class RoomListener(val code: String, val sound: Boolean, val update: (Boolean, String?) -> Unit) : SessionManagerListener<CastSession> {
+/** Ignore callbacks for a stopped receiver, including a late resume or message acknowledgement. */
+internal class CastTarget<S : Any> {
+    var session by mutableStateOf<S?>(null)
+        private set
+    private var ending by mutableStateOf<S?>(null)
+    val stopping get() = session != null && session === ending
+
+    fun attach(candidate: S, current: S?): Boolean {
+        if (candidate !== current || candidate === ending) return false
+        session = candidate
+        return true
+    }
+
+    fun ending(candidate: S) {
+        if (candidate === session) ending = candidate
+    }
+
+    fun disconnected(candidate: S) {
+        if (candidate === session) session = null
+    }
+
+    fun stop(current: S?, end: () -> Unit): Boolean {
+        val active = session ?: return true
+        if (active !== current) {
+            disconnected(active)
+            return true
+        }
+        if (stopping) return true
+        ending(active)
+        return try {
+            end()
+            true
+        } catch (_: IllegalStateException) {
+            ending = null
+            false
+        }
+    }
+
+    fun retry() { ending = null }
+}
+
+private class RoomListener(val code: String, val sound: Boolean, val cast: HostCast) : SessionManagerListener<CastSession> {
+    var active = true
+    private val current get() = cast.manager?.currentCastSession
     fun send(session: CastSession) {
+        if (!active || !session.isConnected || session.isDisconnecting || !cast.target.attach(session, current)) return
         val payload = castMessage(code, sound)
         runCatching {
             session.sendMessage(ROOM_NAMESPACE, payload).setResultCallback {
-                if (session.isConnected) update(it.isSuccess, session.castDevice?.friendlyName ?: "tv:n")
+                if (active && session === current && session === cast.target.session &&
+                    !cast.target.stopping && session.isConnected && !session.isDisconnecting) cast.failed = !it.isSuccess
             }
-        }.onFailure { update(false, null) }
+        }.onFailure { cast.failed = true }
     }
     override fun onSessionStarted(session: CastSession, id: String) = send(session)
     override fun onSessionResumed(session: CastSession, suspended: Boolean) = send(session)
-    override fun onSessionStartFailed(session: CastSession, error: Int) = update(false, null)
-    override fun onSessionResumeFailed(session: CastSession, error: Int) = update(false, null)
+    override fun onSessionStartFailed(session: CastSession, error: Int) {
+        if (active && (current == null || current === session)) {
+            cast.target.disconnected(session)
+            cast.failed = true
+        }
+    }
+    override fun onSessionResumeFailed(session: CastSession, error: Int) = onSessionStartFailed(session, error)
     override fun onSessionStarting(session: CastSession) = Unit
     override fun onSessionResuming(session: CastSession, id: String) = Unit
-    override fun onSessionEnded(session: CastSession, error: Int) = update(true, null)
-    override fun onSessionEnding(session: CastSession) = Unit
-    override fun onSessionSuspended(session: CastSession, reason: Int) = update(true, null)
+    override fun onSessionEnded(session: CastSession, error: Int) {
+        if (active) {
+            cast.target.ending(session)
+            cast.target.disconnected(session)
+        }
+    }
+    override fun onSessionEnding(session: CastSession) { if (active) cast.target.ending(session) }
+    override fun onSessionSuspended(session: CastSession, reason: Int) { if (active) cast.target.disconnected(session) }
 }
 
 class HostCast {
     var manager by mutableStateOf<SessionManager?>(null)
-    var device by mutableStateOf<String?>(null)
+    internal val target = CastTarget<CastSession>()
+    val device get() = target.session?.let { it.castDevice?.friendlyName ?: "tv:n" }
     var failed by mutableStateOf(false)
+    var stopFailed by mutableStateOf(false)
     var sound by mutableStateOf(true)
+
+    fun stop() {
+        val sessions = manager ?: return
+        stopFailed = !target.stop(sessions.currentCastSession) { sessions.endCurrentSession(true) }
+    }
 }
 
 @Composable
@@ -309,18 +378,23 @@ fun hostCast(code: String): HostCast {
         }.onFailure { cast.failed = true }
     }
     cast.manager?.let { sessions ->
-        DisposableEffect(sessions, code, cast.sound) {
-            var active = true
-            val listener = RoomListener(code, cast.sound) { success, device ->
-                if (active) {
-                    cast.failed = !success
-                    cast.device = device
-                }
+        LaunchedEffect(cast.target.session, cast.target.stopping) {
+            val session = cast.target.session ?: return@LaunchedEffect
+            if (!cast.target.stopping) return@LaunchedEffect
+            kotlinx.coroutines.delay(6_000)
+            if (session !== sessions.currentCastSession || !session.isConnected) {
+                cast.target.disconnected(session)
+            } else {
+                cast.target.retry()
+                cast.stopFailed = true
             }
+        }
+        DisposableEffect(sessions, code, cast.sound) {
+            val listener = RoomListener(code, cast.sound, cast)
             sessions.addSessionManagerListener(listener, CastSession::class.java)
             sessions.currentCastSession?.takeIf { it.isConnected }?.let(listener::send)
             onDispose {
-                active = false
+                listener.active = false
                 sessions.removeSessionManagerListener(listener, CastSession::class.java)
             }
         }
@@ -352,7 +426,7 @@ private fun CastControl(cast: HostCast) {
             if (cast.device != null) {
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
                     Title("Tv-ljud", 14)
-                    Switch(checked = cast.sound, onCheckedChange = { cast.sound = it },
+                    Switch(checked = cast.sound, enabled = !cast.target.stopping, onCheckedChange = { cast.sound = it },
                         modifier = Modifier.semantics { contentDescription = "Tv-ljud" })
                 }
             }
@@ -362,4 +436,8 @@ private fun CastControl(cast: HostCast) {
         title = { Title("Kunde inte casta", 22) },
         text = { Copy("Kontrollera att mobilen och tv:n har samma wifi eller välj helskärm för skärmspegling.") },
         confirmButton = { TextButton({ cast.failed = false }) { Text("Okej") } })
+    if (cast.stopFailed) AlertDialog(onDismissRequest = { cast.stopFailed = false },
+        title = { Title("Kunde inte stoppa cast", 22) },
+        text = { Copy("Försök igen eller avsluta anslutningen i Google Home. Quizet fortsätter här.") },
+        confirmButton = { TextButton({ cast.stopFailed = false }) { Text("Okej") } })
 }
