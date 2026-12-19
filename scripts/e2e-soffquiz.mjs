@@ -20,6 +20,7 @@ const failures = [];
 const traffic = {};
 const http = [];
 const sockets = [];
+const backdropRequests = [];
 
 function observe(page, role) {
   const meter = traffic[role] = { GET: 0, POST: 0, WS: 0, sent: 0, received: 0 };
@@ -27,6 +28,7 @@ function observe(page, role) {
   page.on("pageerror", (e) => failures.push(role + ": " + e.message));
   page.on("request", (req) => {
     const { pathname } = new URL(req.url());
+    if (pathname.endsWith(".mp4")) backdropRequests.push(role);
     if (!pathname.startsWith("/api/") || req.resourceType() === "websocket") return;
     meter[req.method()] = (meter[req.method()] ?? 0) + 1;
     http.push(role + " " + req.method() + " " + pathname);
@@ -77,6 +79,11 @@ async function cast(receiver, code, sender) {
   await receiver.addInitScript(() => {
     window.effects = 0;
     window.locks = 0;
+    window.saver = [];
+    window.webapis = { appcommon: {
+      AppCommonScreenSaverState: { SCREEN_SAVER_ON: 1, SCREEN_SAVER_OFF: 0 },
+      setScreenSaver: (state) => window.saver.push(state),
+    } };
     window.socketClosed = false;
     window.WebSocket = class extends WebSocket {
       constructor(...args) {
@@ -87,7 +94,16 @@ async function cast(receiver, code, sender) {
     Object.defineProperty(navigator, "wakeLock", { value: { request: async (kind) => {
       if (kind !== "screen") throw new Error("Unexpected lock type");
       window.locks++;
-      return { release: async () => { window.locks--; } };
+      const sentinel = new EventTarget();
+      sentinel.released = false;
+      sentinel.release = async () => {
+        if (sentinel.released) throw new Error("Already released");
+        sentinel.released = true;
+        window.locks--;
+        sentinel.dispatchEvent(new Event("release"));
+      };
+      window.lock = sentinel;
+      return sentinel;
     } } });
     const start = OscillatorNode.prototype.start;
     OscillatorNode.prototype.start = function (...args) { window.effects++; return start.apply(this, args); };
@@ -99,12 +115,16 @@ async function cast(receiver, code, sender) {
     window.stops = 0;
     window.cast = { framework: {
       system: {
-        EventType: { SENDER_CONNECTED: "join", SENDER_DISCONNECTED: "leave", SHUTDOWN: "shutdown" },
+        EventType: { SENDER_CONNECTED: "join", SENDER_DISCONNECTED: "leave", SHUTDOWN: "shutdown",
+          VISIBILITY_CHANGED: "visibility", STANDBY_CHANGED: "standby" },
+        VisibilityState: { NOT_VISIBLE: "hidden" }, StandbyState: { STANDBY: "asleep" },
         DisconnectReason: { REQUESTED_BY_SENDER: "user" }
       },
       CastReceiverContext: { getInstance: () => ({
       addEventListener: (type, handler) => { window.events[type] = handler; },
       getSenders: () => window.senders,
+      getVisibilityState: () => window.castVisibility,
+      getStandbyState: () => window.standby,
       stop: () => { window.stops++; window.events.shutdown(); },
       addCustomMessageListener: (channel, handler) => { window.onRoom = { channel, handler }; },
       start: () => { window.ready = true; }
@@ -124,6 +144,7 @@ async function cast(receiver, code, sender) {
   assert.equal(await receiver.locator(".sofa-invite strong").innerText(), code);
   await receiver.getByText("Skanna för att spela och rösta").waitFor();
   assert.equal(await receiver.evaluate(() => window.locks), 1);
+  await checkAwake(receiver);
   await receiver.evaluate(() => {
     window.events.leave({ senderId: "other", reason: "user" });
     window.senders = [];
@@ -132,6 +153,36 @@ async function cast(receiver, code, sender) {
     window.events.join({ senderId: "phone" });
   });
   assert.equal(await receiver.evaluate(() => window.stops), 0, "Allow other senders and brief network drops");
+}
+
+async function checkAwake(receiver) {
+  const active = () => receiver.waitForFunction(() => {
+    const video = document.querySelector(".sofa-aurora");
+    return window.locks === 1 && video && video.muted && video.loop && !video.paused &&
+      video.currentTime > .1 && video.getBoundingClientRect().width === window.innerWidth;
+  });
+  await active();
+  await receiver.evaluate(() => window.lock.release());
+  await active();
+  await receiver.evaluate(() => {
+    window.standby = "asleep";
+    window.events.standby();
+  });
+  assert.equal(await receiver.evaluate(() => window.locks), 0);
+  assert.equal(await receiver.locator(".sofa-aurora").evaluate((video) => video.paused), true);
+  await receiver.evaluate(() => {
+    window.standby = "awake";
+    window.castVisibility = "hidden";
+    window.events.standby();
+  });
+  assert.equal(await receiver.evaluate(() => window.locks), 0);
+  await receiver.evaluate(() => {
+    window.castVisibility = "visible";
+    window.events.visibility();
+  });
+  await active();
+  assert.deepEqual(await receiver.evaluate(() => window.saver), [0, 1, 0]);
+  await shot(receiver, "cast-awake");
 }
 
 async function stopCast(receiver, code, sender) {
@@ -149,6 +200,8 @@ async function stopCast(receiver, code, sender) {
   await receiver.waitForFunction(() => window.socketClosed);
   assert.equal(await receiver.evaluate(() => window.stops), 1, "Request receiver stop exactly once");
   assert.equal(await receiver.evaluate(() => window.locks), 0, "Release the TV wake lock immediately");
+  assert.equal(await receiver.evaluate(() => window.saver.at(-1)), 1);
+  assert.equal(await receiver.locator("video.sofa-aurora").count(), 0);
   assert.equal(await receiver.locator("#app").innerText(), "", "Late messages must not restart the receiver");
 }
 
@@ -178,7 +231,7 @@ async function checkDisconnectTimeout(receiver) {
 async function play(browser) {
   const screen = async (role, width, height) => {
     const context = await browser.newContext({
-      baseURL: base, viewport: { width, height }, reducedMotion: "reduce", hasTouch: width < 500,
+      baseURL: base, viewport: { width, height }, reducedMotion: role === "Cast" ? "no-preference" : "reduce", hasTouch: width < 500,
     });
     const page = await context.newPage();
     observe(page, role);
@@ -286,10 +339,16 @@ async function play(browser) {
   if (idle) {
     const sent = () => Object.values(traffic).reduce((sum, role) => sum + role.sent, 0);
     const before = sent();
+    const beforeFrames = await receiver.locator(".sofa-aurora").evaluate(v => v.getVideoPlaybackQuality().totalVideoFrames);
     await sleep(idle);
     console.log(`Lobby idle for ${idle}ms. API requests: ${http.length - setupRequests}, WS sent: ${sent() - before}.`);
     assert.equal(http.length, setupRequests, "An idle lobby should make no HTTP requests");
     assert.equal(sent(), before, "An idle lobby should send no WebSocket messages");
+    if (idle >= 1000 && idle < 290_000) {
+      const frames = await receiver.locator(".sofa-aurora").evaluate(v => v.getVideoPlaybackQuality().totalVideoFrames);
+      assert.ok(frames > beforeFrames, "The TV background should keep playing with no room traffic");
+      assert.equal(await receiver.evaluate(() => window.locks), 1);
+    }
   }
   const started = Date.now();
   await host.getByText("Starta quizet").click();
@@ -301,6 +360,7 @@ async function play(browser) {
     if (index === 0) {
       await shot(mira, "phone");
       await shot(tv, "tv-question");
+      await shot(receiver, "cast-question");
       await checkTV(tv);
     }
     const pick = index % 4;
@@ -310,6 +370,7 @@ async function play(browser) {
     const privateOutcome = await mira.locator(".sofa-status").innerText();
     assert.ok(["Rätt! +1 poäng", "Fel svar"].includes(privateOutcome));
     await mira.locator(".sofa-fact").waitFor();
+    assert.equal(await mira.locator(".sofa-picks").count(), 0, "A private verdict cannot reveal other players' choices");
     await Promise.all(displays.map((page) => page.getByText("1 av 3 har svarat").waitFor()));
     for (const page of [...displays, host, otto]) {
       assert.equal(await page.locator(".sofa-option.right, .sofa-option.wrong").count(), 0, "Other screens cannot see Mira's verdict");
@@ -341,6 +402,7 @@ async function play(browser) {
     for (const page of all) {
       assert.match(await page.locator(".sofa-option").nth(hostPick).locator(".sofa-picks").innerText(), /Alex/);
       assert.match(await page.locator(".sofa-option").nth(pick).locator(".sofa-picks").innerText(), /Mira/);
+      assert.match(await page.locator(".sofa-option").nth((pick + 1) % 4).locator(".sofa-picks").innerText(), /Otto/);
       assert.equal(await page.getByText("Facit", { exact: true }).count(), 0);
     }
     if (index === 0) {
@@ -354,6 +416,8 @@ async function play(browser) {
   }
   await waitForAll(".sofa-board");
   assert.equal(await receiver.evaluate(() => window.locks), 0);
+  assert.equal(await receiver.locator(".sofa-aurora").evaluate((video) => video.paused), true);
+  assert.equal(await receiver.evaluate(() => window.saver.at(-1)), 1);
   for (const page of all) {
     const result = await page.locator(".sofa-board li").evaluateAll((rows) =>
       Object.fromEntries(rows.map((row) => [row.querySelector("span").innerText, parseInt(row.querySelector("strong").innerText, 10)])),
@@ -412,10 +476,14 @@ async function play(browser) {
   const mixed = await checkCategory();
   assert.equal(await receiver.evaluate(() => window.effects), beforeMute, "Muted Cast should stay quiet");
   await stopCast(receiver, code, hosted ? host : null);
+  assert.deepEqual(backdropRequests, ["Cast"], "Only one download, none on phones or reduced-motion TVs");
   all.splice(all.indexOf(receiver), 1);
   for (const page of [host, mira, otto]) await page.locator(".sofa-option").first().tap();
   await waitForAll('.sofa-stage[data-phase="reveal"]');
   await checkCategory(mixed);
+  const grouped = await host.locator(".sofa-option").first().locator(".sofa-picks").textContent();
+  assert.deepEqual(grouped.split(" · ").sort(), ["Alex (du)", "Mira", "Otto"]);
+  assert.equal(await host.locator(".sofa-option .sofa-picks").count(), 1);
   await host.getByText("Visa resultat").click();
   await waitForAll(".sofa-board");
   assert.equal(await receiver.evaluate(() => window.locks), 0);

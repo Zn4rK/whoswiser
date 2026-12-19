@@ -33,7 +33,7 @@ export function startRoom(root: HTMLElement) {
   const content = h("main");
   const notice = h("div.sofa-notice", { role: "alert" });
   const controls = h("footer");
-  const awake = tv ? tvWakeLock() : undefined;
+  const awake = tv ? tvWakeLock(root) : undefined;
   const receiver = tv && (query.has("cast") || /CrKey/i.test(navigator.userAgent));
   const sounds = receiver ? castSounds() : undefined;
   // TVs cannot scroll. Start with large type and shrink only the specific
@@ -340,10 +340,10 @@ export function startRoom(root: HTMLElement) {
       connection?.stop();
       window.clearInterval(ticker);
       sounds?.setEnabled(false);
-      awake?.stop();
+      awake?.dispose();
       room = undefined;
       root.replaceChildren();
-    }, () => say("Det gick inte att starta Google Cast."));
+    }, () => say("Det gick inte att starta Google Cast."), (visible) => awake?.castVisibility(visible));
   } else if (host && !token) {
     content.replaceChildren(intro(h("p", "Välj ditt namn i " + APP_NAME + " för att bli värd."), back()));
   } else if (host && !query.has("room")) {

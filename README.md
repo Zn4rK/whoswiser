@@ -68,6 +68,17 @@ phones. If the last sender loses its network connection, the TV allows 30 second
 to reconnect. To pick up a new receiver deployment, end the Cast session and
 select the TV again. **Spela igen** intentionally reuses the active session.
 
+The TV view requests a screen wake lock and retries if it is revoked. Receivers
+that expose [Samsung AppCommon](https://developer.samsung.com/smarttv/develop/guides/fundamentals/setting-screensaver.html)
+can also pause their in-app screensaver. A [Cast session's idle timeout](https://developers.google.com/cast/docs/reference/web_receiver/cast.framework.CastReceiverOptions)
+is separate from TV panel protection, which the TV firmware ultimately controls.
+
+During play the TV downloads one silent, 99 KiB moving gradient and loops it
+locally. The questions and QR code stay still. Reduced motion skips the download.
+The backdrop and screen lock pause when the display is hidden, the game finishes
+or the room is idle for five minutes. Run `node scripts/make-tv-background.mjs`
+with FFmpeg and libx264 to regenerate the checked-in backdrop.
+
 The hosted game uses the [published Google Cast receiver](https://developers.google.com/cast/docs/registration)
 `DF92C4B2` at `https://klokduell.eagerpatch.workers.dev/tv?cast=1`. It is unlisted
 in Google's catalog and works on compatible Cast devices without registering each TV.
