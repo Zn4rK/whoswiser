@@ -1,0 +1,223 @@
+kul-0001 [I bokhyllan] Vem skrev Utvandrarna? | 0) Ivar Lo-Johansson / 1) Selma Lagerlöf / 2) Vilhelm Moberg / 3) Harry Martinson
+kul-0002 [I bokhyllan] Vem skrev romanen 1984? | 0) Aldous Huxley / 1) H.G. Wells / 2) Ray Bradbury / 3) George Orwell
+kul-0003 [Astrid Lindgren] Vad heter Emils lillasyster i Astrid Lindgrens böcker? | 0) Lotta / 1) Ida / 2) Anna / 3) Lina
+kul-0004 [Astrid Lindgren] Vad heter Pippi Långstrumps häst? | 0) Pålle / 1) Lilla Gubben / 2) Svarten / 3) Herr Nilsson
+kul-0005 [Klassiker] Vem skrev Hamlet? | 0) John Milton / 1) Christopher Marlowe / 2) Charles Dickens / 3) William Shakespeare
+kul-0006 [Nobelpriset] Vem blev 1909 den första kvinnan att få Nobelpriset i litteratur? | 0) Grazia Deledda / 1) Nelly Sachs / 2) Selma Lagerlöf / 3) Pearl S. Buck
+kul-0007 [Mästerdetektiver] I vilken stad bor Sherlock Holmes? | 0) London / 1) Edinburgh / 2) Bath / 3) Oxford
+kul-0008 [I bokhyllan] Vem skrev Hundraåringen som klev ut genom fönstret och försvann? | 0) Henning Mankell / 1) Jan Guillou / 2) Fredrik Backman / 3) Jonas Jonasson
+kul-0009 [Deckare] I vilken stad arbetar kommissarie Kurt Wallander? | 0) Ystad / 1) Malmö / 2) Trelleborg / 3) Simrishamn
+kul-0010 [Sagor] Vem skrev sagan Den fula ankungen? | 0) Charles Perrault / 1) Elsa Beskow / 2) H.C. Andersen / 3) Bröderna Grimm
+kul-0011 [Antiken] Vem anses ha skrivit Iliaden och Odysséen? | 0) Vergilius / 1) Homeros / 2) Sofokles / 3) Ovidius
+kul-0012 [Fantasy] Vilken trollkarl leder Ringens brödraskap i Sagan om ringen? | 0) Merlin / 1) Gandalf / 2) Radagast / 3) Saruman
+kul-0013 [Ryska klassiker] Vem skrev Brott och straff? | 0) Fjodor Dostojevskij / 1) Nikolaj Gogol / 2) Lev Tolstoj / 3) Anton Tjechov
+kul-0014 [Visor] Vem skrev Fredmans epistlar? | 0) Gustaf Fröding / 1) Evert Taube / 2) Carl Michael Bellman / 3) Esaias Tegnér
+kul-0015 [På teatern] Vem skrev pjäsen Ett dockhem? | 0) August Strindberg / 1) Anton Tjechov / 2) George Bernard Shaw / 3) Henrik Ibsen
+kul-0016 [Strindberg] Vilken Strindbergroman från 1879 handlar om den unge Arvid Falk i Stockholm? | 0) Röda rummet / 1) Ensam / 2) Hemsöborna / 3) Inferno
+kul-0017 [Barnböcker] Vad heter björnen i A.A. Milnes böcker? | 0) Paddington / 1) Bamse / 2) Baloo / 3) Nalle Puh
+kul-0018 [Serier] Vad heter Tintins hund? | 0) Idefix / 1) Milou / 2) Snobben / 3) Pluto
+kul-0019 [Konstnärer] Vem målade Mona Lisa? | 0) Rafael / 1) Michelangelo / 2) Leonardo da Vinci / 3) Botticelli
+kul-0020 [Konstnärer] Vem målade Skriet? | 0) Gustav Klimt / 1) Egon Schiele / 2) Vincent van Gogh / 3) Edvard Munch
+kul-0021 [Svensk konst] Vilken svensk konstnär målade Midvinterblot? | 0) Carl Larsson / 1) Anders Zorn / 2) Ernst Josephson / 3) Bruno Liljefors
+kul-0022 [Konstriktningar] Vilken konstriktning förknippas främst med Salvador Dalí? | 0) Expressionism / 1) Surrealism / 2) Impressionism / 3) Kubism
+kul-0024 [Kända byggnader] Vilket år invigdes Eiffeltornet? | 0) 1889 / 1) 1869 / 2) 1900 / 3) 1912
+kul-0025 [Museer] I vilken stad ligger konstmuseet Prado? | 0) Barcelona / 1) Madrid / 2) Sevilla / 3) Lissabon
+kul-0026 [Skulpturer] Vem skapade skulpturen Tänkaren? | 0) Michelangelo / 1) Henry Moore / 2) Auguste Rodin / 3) Carl Milles
+kul-0027 [Asagudar] Vem är åskans gud i nordisk mytologi? | 0) Loke / 1) Oden / 2) Frej / 3) Tor
+kul-0028 [Asagudar] Vad heter Odens åttafotade häst? | 0) Grane / 1) Fenrir / 2) Sleipner / 3) Skinfaxe
+kul-0029 [Grekisk mytologi] Vem var havets gud i grekisk mytologi? | 0) Apollon / 1) Hades / 2) Zeus / 3) Poseidon
+kul-0030 [I kalendern] Vilken månad är uppkallad efter Julius Caesar? | 0) Juni / 1) Juli / 2) Januari / 3) Augusti
+kul-0031 [Svenska klassiker] Vad heter tamgåsen som Nils Holgersson färdas på? | 0) Mårten / 1) Akka / 2) Dunfin / 3) Gorgo
+kul-0033 [Astrid Lindgren] Vad heter landet dit Skorpan kommer efter döden i Bröderna Lejonhjärta? | 0) Saltkråkan / 1) Nangijala / 2) Karmanjaka / 3) Nangilima
+kul-0034 [Astrid Lindgren] Vad heter Ronja Rövardotters pappa? | 0) Borka / 1) Skalle-Per / 2) Mattis / 3) Birk
+kul-0035 [Mumindalen] Vem skapade Mumintrollen? | 0) Maria Gripe / 1) Astrid Lindgren / 2) Elsa Beskow / 3) Tove Jansson
+kul-0036 [Mumindalen] Vilken figur i Mumindalen vandrar söderut när vintern kommer? | 0) Muminpappan / 1) Sniff / 2) Lilla My / 3) Snusmumriken
+kul-0038 [Svenska klassiker] Vem skrev romanen Doktor Glas? | 0) Hjalmar Söderberg / 1) Hjalmar Bergman / 2) Bo Bergman / 3) August Strindberg
+kul-0039 [Deckare] Vad heter den kvinnliga hackern i Stieg Larssons Millennium-serie? | 0) Rebecka Martinsson / 1) Lisbeth Salander / 2) Annika Bengtzon / 3) Erika Berger
+kul-0040 [Poesi] Vilken svensk Nobelpristagare skrev rymdeposet Aniara? | 0) Pär Lagerkvist / 1) Eyvind Johnson / 2) Harry Martinson / 3) Erik Axel Karlfeldt
+kul-0041 [Nobelpriset] Vilken svensk poet fick Nobelpriset i litteratur 2011? | 0) Göran Sonnevi / 1) Gunnar Ekelöf / 2) Lars Gustafsson / 3) Tomas Tranströmer
+kul-0042 [Nordiska klassiker] Vilken norsk författare skrev romanen Svält? | 0) Bjørnstjerne Bjørnson / 1) Knut Hamsun / 2) Jonas Lie / 3) Henrik Ibsen
+kul-0043 [Nordiska klassiker] Vem skrev romantrilogin Kristin Lavransdotter? | 0) Sigrid Undset / 1) Karen Blixen / 2) Selma Lagerlöf / 3) Cora Sandel
+kul-0044 [Svenska klassiker] Vem skrev den dystopiska romanen Kallocain? | 0) Moa Martinson / 1) Karin Boye / 2) Edith Södergran / 3) Agnes von Krusenstjerna
+kul-0045 [Barnböcker] Vem skrev böckerna om Alfons Åberg? | 0) Barbro Lindgren / 1) Inger Sandberg / 2) Lennart Hellsing / 3) Gunilla Bergström
+kul-0046 [Barnböcker] Vem skapade Pettson och Findus? | 0) Rune Andréasson / 1) Lennart Hellsing / 2) Sven Nordqvist / 3) Ulf Stark
+kul-0047 [Seriefigurer] Vad äter Bamse för att bli stark? | 0) Dunderhonung / 1) Spenat / 2) Trollgröt / 3) Stjärnhonung
+kul-0049 [Barnböcker] Vem skrev och illustrerade Tant Grön, Tant Brun och Tant Gredelin? | 0) Ottilia Adelborg / 1) Maj Lindman / 2) Elsa Beskow / 3) Astrid Lindgren
+kul-0050 [Deckare] Vilket författarpar skrev romanerna om kommissarie Martin Beck? | 0) Cilla och Rolf Börjlind / 1) Michael Hjorth och Hans Rosenfeldt / 2) Alexandra och Alexander Ahndoril / 3) Maj Sjöwall och Per Wahlöö
+kul-0051 [Deckare] I vilket bohuslänskt fiskeläge utspelar sig Camilla Läckbergs deckare? | 0) Lysekil / 1) Fjällbacka / 2) Smögen / 3) Grebbestad
+kul-0052 [Mästerdetektiver] Vilken privatdetektiv i svensk barnlitteratur säger temlor i stället för semlor? | 0) Patrik Hedström / 1) Agaton Sax / 2) Ture Sventon / 3) Kalle Blomkvist
+kul-0053 [I Astrids värld] I vilken stadsdel i Stockholm bor Lillebror, som får besök av Karlsson på taket? | 0) Kungsholmen / 1) Vasastan / 2) Östermalm / 3) Södermalm
+kul-0054 [Sagatid] Vem skrev den isländska kungasagan Heimskringla? | 0) Snorre Sturlasson / 1) Adam av Bremen / 2) Saxo Grammaticus / 3) Ari Torgilsson
+kul-0056 [Nobelpristagare] Vilken isländsk författare fick Nobelpriset i litteratur 1955? | 0) Gunnar Gunnarsson / 1) Einar Már Guðmundsson / 2) Arnaldur Indriðason / 3) Halldór Laxness
+kul-0057 [Sagatid] Vilket lands nationalepos är Kalevala? | 0) Ungern / 1) Finland / 2) Island / 3) Estland
+kul-0058 [Nordiska klassiker] Vem skrev filosofiromanen Sofies värld? | 0) Jo Nesbø / 1) Karl Ove Knausgård / 2) Jostein Gaarder / 3) Erlend Loe
+kul-0059 [Akademien] Vilken kung grundade Svenska Akademien? | 0) Gustav III / 1) Karl XII / 2) Karl XI / 3) Gustav II Adolf
+kul-0060 [Akademien] Hur många ledamöter har Svenska Akademien? | 0) 24 / 1) 20 / 2) 12 / 3) 18
+kul-0061 [Litterära priser] Efter vilken författare har Augustpriset fått sitt namn? | 0) August Bondeson / 1) Augusta Lundin / 2) August Strindberg / 3) August Blanche
+kul-0062 [Astrid Lindgren] Var i Småland föddes Astrid Lindgren? | 0) Vimmerby / 1) Eksjö / 2) Växjö / 3) Västervik
+kul-0063 [Astrid Lindgren] Vad heter Mio egentligen i Mio, min Mio? | 0) Karl Lejon / 1) Bo Vilhelm Olsson / 2) Nils Karlsson / 3) Jonatan Lejon
+kul-0066 [Poesi] Vem skrev versverket Frithiofs saga? | 0) Viktor Rydberg / 1) Johan Ludvig Runeberg / 2) Esaias Tegnér / 3) Erik Gustaf Geijer
+kul-0067 [Poesi] Vem skrev diktsamlingen Fänrik Ståls sägner? | 0) Johan Ludvig Runeberg / 1) Elias Lönnrot / 2) Zacharias Topelius / 3) Esaias Tegnér
+kul-0069 [Nobelpriset] Vilket år delade Eyvind Johnson och Harry Martinson Nobelpriset i litteratur? | 0) 1981 / 1) 1966 / 2) 1958 / 3) 1974
+kul-0070 [Nobelpriset] Vilken svensk poet fick Nobelpriset i litteratur postumt 1931? | 0) Gustaf Fröding / 1) Erik Axel Karlfeldt / 2) Dan Andersson / 3) Verner von Heidenstam
+kul-0071 [Nobelpristagare] Vem fick det allra första Nobelpriset i litteratur 1901? | 0) Sully Prudhomme / 1) Émile Zola / 2) Henrik Ibsen / 3) Lev Tolstoj
+kul-0073 [Nobelpristagare] Vilken norsk författare fick Nobelpriset i litteratur 2023? | 0) Jo Nesbø / 1) Dag Solstad / 2) Karl Ove Knausgård / 3) Jon Fosse
+kul-0075 [Nobelpristagare] Vilken brittisk premiärminister fick Nobelpriset i litteratur 1953? | 0) Winston Churchill / 1) Harold Macmillan / 2) Anthony Eden / 3) Clement Attlee
+kul-0076 [Nobelpristagare] Vilken fransk författare tackade nej till Nobelpriset i litteratur 1964? | 0) André Gide / 1) Jean-Paul Sartre / 2) Albert Camus / 3) Simone de Beauvoir
+kul-0077 [Kända romaner] Vem skrev Den gamle och havet? | 0) Ernest Hemingway / 1) William Faulkner / 2) Jack London / 3) John Steinbeck
+kul-0078 [På teatern] Vem skrev Fröken Julie? | 0) Anton Tjechov / 1) Hjalmar Bergman / 2) August Strindberg / 3) Henrik Ibsen
+kul-0080 [Klassiker] Vem skrev Don Quijote? | 0) Gabriel García Márquez / 1) Miguel de Cervantes / 2) Lope de Vega / 3) Federico García Lorca
+kul-0081 [Klassiker] Vad heter Don Quijotes väpnare? | 0) Dulcinea / 1) Lazarillo / 2) Rocinante / 3) Sancho Panza
+kul-0082 [Till sjöss] Vad heter kaptenen som jagar valen i Moby Dick? | 0) Ahab / 1) Haddock / 2) Nemo / 3) Krok
+kul-0083 [Ryska klassiker] Vem skrev Krig och fred? | 0) Fjodor Dostojevskij / 1) Ivan Turgenjev / 2) Lev Tolstoj / 3) Anton Tjechov
+kul-0085 [Brittiska klassiker] Vem skrev Stolthet och fördom? | 0) Emily Brontë / 1) Charlotte Brontë / 2) Jane Austen / 3) George Eliot
+kul-0086 [Brittiska klassiker] Vad heter Mr Darcy i förnamn i Stolthet och fördom? | 0) Charles / 1) Fitzwilliam / 2) Edward / 3) George
+kul-0087 [Brittiska klassiker] Vem skrev Svindlande höjder? | 0) Jane Austen / 1) Anne Brontë / 2) Charlotte Brontë / 3) Emily Brontë
+kul-0089 [Skräckklassiker] Vem skrev romanen Frankenstein? | 0) Bram Stoker / 1) Edgar Allan Poe / 2) Mary Shelley / 3) Robert Louis Stevenson
+kul-0091 [Fantasy] Vad heter Harry Potters uggla? | 0) Krumben / 1) Fawkes / 2) Errol / 3) Hedwig
+kul-0093 [Fantasy] Vad heter Frodos trogne följeslagare i Sagan om ringen? | 0) Merry Vinbock / 1) Pippin Took / 2) Sam Gamgi / 3) Bilbo Bagger
+kul-0094 [Fantasy] Vad heter lejonet i C.S. Lewis böcker om Narnia? | 0) Simba / 1) Aslan / 2) Leo / 3) Mufasa
+kul-0095 [Barnklassiker] Vem skrev Alice i Underlandet? | 0) Lewis Carroll / 1) J.M. Barrie / 2) Kenneth Grahame / 3) Roald Dahl
+kul-0096 [Barnklassiker] Vad heter fen som följer Peter Pan? | 0) Fiona / 1) Wendy / 2) Tigerlilja / 3) Tingeling
+kul-0097 [Barnklassiker] Vem skrev boken om träpojken Pinocchio? | 0) Gianni Rodari / 1) Umberto Eco / 2) Carlo Collodi / 3) Italo Calvino
+kul-0098 [Franska klassiker] Vem skrev Lille prinsen? | 0) Antoine de Saint-Exupéry / 1) Victor Hugo / 2) Jules Verne / 3) Albert Camus
+kul-0099 [Kända romaner] Vem skrev Den store Gatsby? | 0) John Steinbeck / 1) F. Scott Fitzgerald / 2) Truman Capote / 3) Ernest Hemingway
+kul-0100 [Kända romaner] Vad heter den fiktiva byn i Hundra år av ensamhet? | 0) Comala / 1) Maycomb / 2) Aracataca / 3) Macondo
+kul-0101 [Antiken] Från vilken ö kom Odysseus? | 0) Rhodos / 1) Lesbos / 2) Ithaka / 3) Kreta
+kul-0102 [Klassiker] Vem skrev Den gudomliga komedin? | 0) Francesco Petrarca / 1) Dante Alighieri / 2) Giovanni Boccaccio / 3) Niccolò Machiavelli
+kul-0103 [Klassiker] Vem guidar Dante genom helvetet i Den gudomliga komedin? | 0) Vergilius / 1) Homeros / 2) Beatrice / 3) Ovidius
+kul-0104 [Klassiker] Vilken tysk diktare skrev dramat Faust? | 0) Bertolt Brecht / 1) Heinrich Heine / 2) Johann Wolfgang von Goethe / 3) Friedrich Schiller
+kul-0105 [Franska klassiker] Vem skrev romanen Les Misérables (Samhällets olycksbarn)? | 0) Honoré de Balzac / 1) Émile Zola / 2) Alexandre Dumas / 3) Victor Hugo
+kul-0107 [Franska klassiker] Vem är huvudpersonen i Alexandre Dumas roman De tre musketörerna? | 0) Athos / 1) d'Artagnan / 2) Porthos / 3) Aramis
+kul-0108 [Världslitteratur] Vad kallar Robinson Crusoe sin följeslagare på ön? | 0) Söndag / 1) Lördag / 2) Fredag / 3) Måndag
+kul-0109 [Världslitteratur] Vad heter landet med små människor som Gulliver besöker? | 0) Lilliput / 1) Narnia / 2) Brobdingnag / 3) Laputa
+kul-0110 [Till sjöss] Vem leder myteriet i Robert Louis Stevensons Skattkammarön? | 0) Ben Gunn / 1) Long John Silver / 2) Kapten Flint / 3) Jim Hawkins
+kul-0112 [Brittiska klassiker] Vad heter huvudpersonen i Charles Dickens En julsaga? | 0) Jacob Marley / 1) Oliver Twist / 2) Ebenezer Scrooge / 3) Uriah Heep
+kul-0113 [Shakespeare] I vilken stad utspelar sig Romeo och Julia? | 0) Florens / 1) Verona / 2) Padua / 3) Venedig
+kul-0114 [Shakespeare] I vilken dansk stad ligger slottet där Shakespeares Hamlet utspelar sig? | 0) Helsingör / 1) Köpenhamn / 2) Roskilde / 3) Odense
+kul-0116 [Kända romaner] Vem skrev novellen Förvandlingen om Gregor Samsa? | 0) Hermann Hesse / 1) Thomas Mann / 2) Franz Kafka / 3) Stefan Zweig
+kul-0117 [Mästerdetektiver] Vilket land kommer Agatha Christies detektiv Hercule Poirot från? | 0) Schweiz / 1) Belgien / 2) Luxemburg / 3) Frankrike
+kul-0119 [Spänning] Vem skapade James Bond? | 0) Ian Fleming / 1) Graham Greene / 2) Frederick Forsyth / 3) John le Carré
+kul-0122 [Världslitteratur] Vem skrev Fahrenheit 451? | 0) Aldous Huxley / 1) Ray Bradbury / 2) Philip K. Dick / 3) Isaac Asimov
+kul-0125 [Världslitteratur] Vem skrev Tom Sawyers äventyr? | 0) Charles Dickens / 1) Mark Twain / 2) Herman Melville / 3) Jack London
+kul-0126 [Äventyr] Vem slår vad om att han kan resa jorden runt på 80 dagar i Jules Vernes roman? | 0) Robur / 1) Kapten Nemo / 2) Passepartout / 3) Phileas Fogg
+kul-0128 [Poesi] Vem skrev dikten Korpen (The Raven)? | 0) Walt Whitman / 1) H.P. Lovecraft / 2) Edgar Allan Poe / 3) Emily Dickinson
+kul-0130 [Hjältesagor] På vilket språk skrevs hjältedikten Beowulf? | 0) Latin / 1) Fornhögtyska / 2) Fornnordiska / 3) Fornengelska
+kul-0131 [Sagor] Vad heter kvinnan som berättar sagorna i Tusen och en natt? | 0) Salome / 1) Scheherazade / 2) Nefertiti / 3) Jasmine
+kul-0132 [Sagor] Vilka tecknade ned sagan om Snövit? | 0) Asbjørnsen och Moe / 1) Charles Perrault / 2) H.C. Andersen / 3) Bröderna Grimm
+kul-0134 [Barnklassiker] Från vilket land kommer björnen Paddington? | 0) Peru / 1) Chile / 2) Brasilien / 3) Bolivia
+kul-0135 [Barnklassiker] Vad heter chokladfabrikören i Roald Dahls Kalle och chokladfabriken? | 0) Augustus Gloop / 1) Fickelgruber / 2) Willy Wonka / 3) Arthur Slugworth
+kul-0136 [Barnklassiker] Från vilket land kom Roald Dahls föräldrar? | 0) Norge / 1) Danmark / 2) Sverige / 3) Island
+kul-0137 [Serier] Vad heter Obelix lilla hund? | 0) Pluto / 1) Snobben / 2) Idefix / 3) Milou
+kul-0139 [Serier] Från vilket land kom Tintins skapare Hergé? | 0) Nederländerna / 1) Schweiz / 2) Frankrike / 3) Belgien
+kul-0140 [Serier] Vilken seriecowboy drar snabbare än sin egen skugga? | 0) Buffalo Bill / 1) Billy the Kid / 2) Lucky Luke / 3) Tex Willer
+kul-0141 [Serier] Vem skapade Smurfarna? | 0) André Franquin / 1) Morris / 2) Hergé / 3) Peyo
+kul-0142 [Superhjältar] Vad heter Spider-Man i vanliga livet? | 0) Peter Parker / 1) Tony Stark / 2) Clark Kent / 3) Bruce Wayne
+kul-0143 [Superhjältar] Från vilken planet kommer Stålmannen? | 0) Tatooine / 1) Krypton / 2) Vulcan / 3) Gallifrey
+kul-0145 [Ankeborg] Vad heter Kalle Ankas rike farbror på svenska? | 0) Joakim von Anka / 1) Oppfinnar-Jocke / 2) Guld-Ivar Flinthjärta / 3) Alexander Lukas
+kul-0146 [Seriefigurer] Vad heter Fantomens hem i djungeln? | 0) Dimmornas berg / 1) Fladdermusgrottan / 2) Dödskallegrottan / 3) Ensamhetens fästning
+kul-0147 [Seriefigurer] Vad heter katten Garfield på svenska? | 0) Måns / 1) Pelle / 2) Findus / 3) Gustaf
+kul-0148 [Seriefigurer] Vad heter beaglen Snoopy på svenska? | 0) Snobben / 1) Lufsen / 2) Ludde / 3) Pluto
+kul-0149 [Svenska serier] Vem skapade serien 91:an Karlsson? | 0) Elov Persson / 1) Oskar Andersson / 2) Rune Andréasson / 3) Rudolf Petersson
+kul-0160 [Kända målningar] På vilket museum hänger Mona Lisa? | 0) Prado / 1) Louvren / 2) Musée d'Orsay / 3) Uffizierna
+kul-0161 [Kända målningar] Vem målade Guernica? | 0) Pablo Picasso / 1) Joan Miró / 2) Francisco Goya / 3) Salvador Dalí
+kul-0162 [Kända målningar] Vem målade Stjärnenatt? | 0) Edvard Munch / 1) Claude Monet / 2) Vincent van Gogh / 3) Paul Gauguin
+kul-0163 [Kända målningar] Vem målade Flicka med pärlörhänge? | 0) Jan Steen / 1) Frans Hals / 2) Rembrandt / 3) Johannes Vermeer
+kul-0164 [Museer] På vilket museum hänger Rembrandts Nattvakten? | 0) Louvren / 1) Rijksmuseum / 2) Mauritshuis / 3) National Gallery
+kul-0165 [Renässansen] Vem målade Venus födelse? | 0) Sandro Botticelli / 1) Rafael / 2) Tizian / 3) Leonardo da Vinci
+kul-0166 [Renässansen] Vem målade taket i Sixtinska kapellet? | 0) Caravaggio / 1) Leonardo da Vinci / 2) Rafael / 3) Michelangelo
+kul-0167 [Renässansen] I vilken stad finns Leonardo da Vincis väggmålning Nattvarden? | 0) Florens / 1) Rom / 2) Milano / 3) Venedig
+kul-0168 [Konstnärer] Vilken österrikisk konstnär målade Kyssen med bladguld? | 0) Oskar Kokoschka / 1) Gustav Klimt / 2) Egon Schiele / 3) Koloman Moser
+kul-0169 [Konstriktningar] Vilken konstnärs målning gav impressionismen dess namn? | 0) Edgar Degas / 1) Pierre-Auguste Renoir / 2) Édouard Manet / 3) Claude Monet
+kul-0170 [Konstnärer] I vilken fransk by anlade Claude Monet sin trädgård med näckrosdamm? | 0) Barbizon / 1) Arles / 2) Giverny / 3) Auvers-sur-Oise
+kul-0171 [Popkonst] Vilken konstnär är känd för sina bilder av Campbells soppburkar? | 0) Andy Warhol / 1) Jasper Johns / 2) Keith Haring / 3) Roy Lichtenstein
+kul-0172 [Konstnärer] Vilken amerikansk konstnär droppade och stänkte färg på dukar som låg på golvet? | 0) Andy Warhol / 1) Jackson Pollock / 2) Willem de Kooning / 3) Mark Rothko
+kul-0173 [Konstnärer] Från vilket land kom konstnären Frida Kahlo? | 0) Argentina / 1) Spanien / 2) Colombia / 3) Mexiko
+kul-0174 [Konstriktningar] Vem grundade kubismen tillsammans med Pablo Picasso? | 0) Georges Braque / 1) Paul Cézanne / 2) Marc Chagall / 3) Henri Matisse
+kul-0176 [Konstnärshem] I vilken dalaort hade Anders Zorn sitt hem och har i dag ett museum? | 0) Falun / 1) Mora / 2) Leksand / 3) Rättvik
+kul-0177 [Konstnärshem] I vilken by ligger Carl Larssons hem Lilla Hyttnäs? | 0) Tällberg / 1) Grycksbo / 2) Nusnäs / 3) Sundborn
+kul-0178 [Svensk konst] Vilken svensk konstnär skildrade de vilda djurens vardag i sina målningar? | 0) Bruno Liljefors / 1) Prins Eugen / 2) Ernst Josephson / 3) Carl Larsson
+kul-0179 [Svensk konst] Vilken svensk konstnär är känd för sina illustrationer till Bland tomtar och troll? | 0) Ivar Arosenius / 1) Elsa Beskow / 2) John Bauer / 3) Carl Larsson
+kul-0180 [Svensk konst] Vilken svensk konstnär räknas som en pionjär inom det abstrakta måleriet? | 0) Siri Derkert / 1) Hilma af Klint / 2) Vera Nilsson / 3) Sigrid Hjertén
+kul-0181 [Svensk konst] Vem målade Strömkarlen? | 0) Carl Larsson / 1) Nils Blommér / 2) Ernst Josephson / 3) August Malmström
+kul-0182 [Konstnärshem] På vilken ö ligger skulptören Carl Milles hem Millesgården? | 0) Lidingö / 1) Djurgården / 2) Värmdö / 3) Ekerö
+kul-0183 [Konstnärshem] Vilken målande prins bodde på Waldemarsudde i Stockholm? | 0) Prins Bertil / 1) Prins Wilhelm / 2) Prins Carl / 3) Prins Eugen
+kul-0184 [Nordisk konst] Vid vilken dansk ort samlades en känd konstnärskoloni kring bland andra P.S. Krøyer? | 0) Skagen / 1) Odense / 2) Ribe / 3) Helsingør
+kul-0185 [Nordisk konst] Vilken finländsk konstnär är känd för sina målningar med motiv ur Kalevala? | 0) Albert Edelfelt / 1) Helene Schjerfbeck / 2) Akseli Gallen-Kallela / 3) Hugo Simberg
+kul-0186 [Skulpturer] I vilken stad ligger Vigelandsparken med hundratals skulpturer? | 0) Köpenhamn / 1) Oslo / 2) Bergen / 3) Göteborg
+kul-0189 [Skulpturer] I vilken stad står Michelangelos marmorstaty David? | 0) Venedig / 1) Milano / 2) Rom / 3) Florens
+kul-0190 [Skulpturer] På vilket museum står skulpturen Venus från Milo? | 0) Louvren / 1) Vatikanmuseerna / 2) Akropolismuseet / 3) British Museum
+kul-0191 [Kända monument] Vilket land gav Frihetsgudinnan i gåva till USA? | 0) Spanien / 1) Storbritannien / 2) Frankrike / 3) Italien
+kul-0192 [Kända monument] Vilken fransk skulptör ritade Frihetsgudinnan? | 0) Auguste Bartholdi / 1) Gustave Eiffel / 2) Camille Claudel / 3) Auguste Rodin
+kul-0193 [Gatukonst] Vad heter den anonyme engelske graffitikonstnären som bara är känd under sin pseudonym? | 0) Keith Haring / 1) Invader / 2) Jean-Michel Basquiat / 3) Banksy
+kul-0194 [Arkitektur] Vilken arkitekt ritade Sagrada Família i Barcelona? | 0) Rafael Moneo / 1) Antoni Gaudí / 2) Le Corbusier / 3) Santiago Calatrava
+kul-0195 [Arkitektur] Vem ritade skyskrapan Turning Torso i Malmö? | 0) Norman Foster / 1) Zaha Hadid / 2) Santiago Calatrava / 3) Frank Gehry
+kul-0196 [Byggnadskonst] I vilken byggnad hålls Nobelfesten i Stockholm? | 0) Kungliga slottet / 1) Stadshuset / 2) Grand Hôtel / 3) Konserthuset
+kul-0197 [Byggnadskonst] Vilken arkitekt ritade Stockholms stadshus? | 0) Ferdinand Boberg / 1) Isak Gustaf Clason / 2) Ragnar Östberg / 3) Gunnar Asplund
+kul-0198 [Byggnadskonst] Vilken världsarvslistad begravningsplats ritades av Gunnar Asplund och Sigurd Lewerentz? | 0) Galärvarvskyrkogården / 1) Sandsborgskyrkogården / 2) Norra begravningsplatsen / 3) Skogskyrkogården
+kul-0201 [Antiken] Åt vilken gudinna var Parthenon på Akropolis tillägnat? | 0) Demeter / 1) Artemis / 2) Hera / 3) Athena
+kul-0202 [Arkitektur] Vem ritade Guggenheimmuseet i Bilbao? | 0) Rem Koolhaas / 1) Frank Gehry / 2) Renzo Piano / 3) Zaha Hadid
+kul-0203 [Arkitektur] Vem ritade glaspyramiden framför Louvren i Paris? | 0) Renzo Piano / 1) Le Corbusier / 2) I.M. Pei / 3) Jean Nouvel
+kul-0204 [Kända byggnader] Vad är det lutande tornet i Pisa för slags torn? | 0) Klocktorn / 1) Vattentorn / 2) Fyrtorn / 3) Vakttorn
+kul-0205 [Kända byggnader] Vad syftar namnet Big Ben egentligen på? | 0) Hela klocktornet / 1) Parlamentshuset / 2) Tornets urtavlor / 3) Slagklockan i tornet
+kul-0208 [Formgivning] Vem grundade designskolan Bauhaus 1919? | 0) Le Corbusier / 1) Walter Gropius / 2) Ludwig Mies van der Rohe / 3) Alvar Aalto
+kul-0209 [Design] Från vilket land kom arkitekten och formgivaren Alvar Aalto? | 0) Finland / 1) Danmark / 2) Norge / 3) Sverige
+kul-0210 [Design] Vilken dansk formgivare skapade fåtöljen Ägget? | 0) Verner Panton / 1) Hans Wegner / 2) Arne Jacobsen / 3) Poul Henningsen
+kul-0211 [Design] I vilken by i Dalarna tillverkas de klassiska dalahästarna? | 0) Sälen / 1) Sundborn / 2) Tällberg / 3) Nusnäs
+kul-0213 [Design] Vilken blomma föreställer Marimekkos klassiska mönster Unikko? | 0) Vallmo / 1) Tulpan / 2) Ros / 3) Prästkrage
+kul-0214 [Formgivning] Vilken formgivare förknippas främst med inredningsfirman Svenskt Tenn? | 0) Stig Lindberg / 1) Bruno Mathsson / 2) Carl Malmsten / 3) Josef Frank
+kul-0218 [Konstriktningar] Vilken stilriktning har fått sitt namn efter en tidskrift som gavs ut i München? | 0) Bauhaus / 1) Biedermeier / 2) Jugend / 3) Expressionism
+kul-0219 [Byggnadskonst] Vilken arkitekturstil slog igenom i Sverige med Stockholmsutställningen 1930? | 0) Brutalism / 1) Funktionalism / 2) Jugend / 3) Nationalromantik
+kul-0221 [På museum] Vem grundade friluftsmuseet Skansen i Stockholm? | 0) Artur Hazelius / 1) Isak Gustaf Clason / 2) Prins Eugen / 3) Ferdinand Boberg
+kul-0222 [Museer] I vilken stad ligger konstmuseet Uffizierna? | 0) Venedig / 1) Florens / 2) Rom / 3) Milano
+kul-0223 [Museer] I vilken stad ligger konstmuseet Eremitaget? | 0) Wien / 1) Moskva / 2) Kiev / 3) Sankt Petersburg
+kul-0225 [På museum] Vad var Tate Modern i London innan det blev konstmuseum? | 0) Ett kraftverk / 1) En järnvägsstation / 2) Ett bryggeri / 3) Ett fängelse
+kul-0226 [På museum] Vad var Musée d'Orsay i Paris från början? | 0) En saluhall / 1) Ett kraftverk / 2) En järnvägsstation / 3) Ett kungligt slott
+kul-0227 [Byggnadskonst] Vem ritade Guggenheimmuseet i New York med sin spiralramp? | 0) Le Corbusier / 1) Frank Lloyd Wright / 2) Ludwig Mies van der Rohe / 3) Frank Gehry
+kul-0228 [På museum] På vilken ö i Stockholm ligger Moderna museet? | 0) Skeppsholmen / 1) Djurgården / 2) Riddarholmen / 3) Kastellholmen
+kul-0231 [Museer] På vilket museum finns Rosettestenen? | 0) Pergamonmuseet / 1) British Museum / 2) Egyptiska museet i Kairo / 3) Louvren
+kul-0232 [Scenkonst] Vilken dramatikers pjäser uruppfördes på Globe Theatre i London? | 0) Oscar Wilde / 1) Christopher Marlowe / 2) George Bernard Shaw / 3) William Shakespeare
+kul-0233 [På teatern] Vilken teater är känd för sitt bevarade scenmaskineri från 1700-talet? | 0) Dramaten / 1) Södra Teatern / 2) Drottningholms slottsteater / 3) Kungliga Operan
+kul-0235 [Scenkonst] Vem skrev tragedin Kung Oidipus? | 0) Sofokles / 1) Aischylos / 2) Aristofanes / 3) Euripides
+kul-0236 [På teatern] Vem skrev pjäsen I väntan på Godot? | 0) Jean Genet / 1) Eugène Ionesco / 2) Harold Pinter / 3) Samuel Beckett
+kul-0237 [På teatern] Vem skrev pjäsen Körsbärsträdgården? | 0) Anton Tjechov / 1) Lev Tolstoj / 2) Henrik Ibsen / 3) Maksim Gorkij
+kul-0239 [Scenkonst] I vilket land uppstod teaterformen commedia dell'arte? | 0) Spanien / 1) Grekland / 2) Italien / 3) Frankrike
+kul-0240 [Scenkonst] Från vilket land kommer den klassiska teaterformen kabuki? | 0) Japan / 1) Indonesien / 2) Korea / 3) Kina
+kul-0250 [Asagudar] Vad heter Tors hammare? | 0) Draupner / 1) Gungner / 2) Mjölner / 3) Gram
+kul-0251 [Nordisk mytologi] Vad heter Odens två korpar? | 0) Hugin och Munin / 1) Tanngnjost och Tanngrisner / 2) Sköll och Hate / 3) Gere och Freke
+kul-0252 [Asagudar] Vilka djur drar Tors vagn? | 0) Vargar / 1) Bockar / 2) Katter / 3) Hästar
+kul-0253 [Asatro] Vilka djur drar gudinnan Frejas vagn? | 0) Hästar / 1) Galtar / 2) Bockar / 3) Katter
+kul-0254 [Nordisk mytologi] Vilket slags träd är världsträdet Yggdrasil? | 0) Ek / 1) Lind / 2) Ask / 3) Björk
+kul-0255 [Nordisk mytologi] Vad heter Odens hall dit stupade krigare kommer? | 0) Valhall / 1) Bilskirner / 2) Folkvang / 3) Asgård
+kul-0256 [Nordisk mytologi] Vad kallas världens undergång i nordisk mytologi? | 0) Ragnarök / 1) Utgård / 2) Nifelheim / 3) Ginnungagap
+kul-0257 [Asatro] Vilken växt används för att döda guden Balder? | 0) Murgröna / 1) Järnek / 2) Rönn / 3) Mistel
+kul-0258 [I kalendern] Vilken veckodag har fått sitt namn efter guden Oden? | 0) Tisdag / 1) Torsdag / 2) Onsdag / 3) Fredag
+kul-0259 [Nordisk mytologi] Vad heter regnbågsbron mellan Midgård och Asgård? | 0) Valgrind / 1) Bifrost / 2) Yggdrasil / 3) Gjallarbron
+kul-0260 [Asagudar] Vilken gud förlorade sin hand när Fenrisulven bands? | 0) Oden / 1) Balder / 2) Tyr / 3) Tor
+kul-0270 [Romersk mytologi] Vad hette kärleksgudinnan Afrodite hos romarna? | 0) Diana / 1) Juno / 2) Venus / 3) Minerva
+kul-0271 [Romersk mytologi] Vilken romersk gud avbildas med två ansikten? | 0) Jupiter / 1) Juno / 2) Saturnus / 3) Janus
+kul-0272 [Hjältar och monster] Hur många stordåd fick Herakles utföra? | 0) 10 / 1) 9 / 2) 12 / 3) 7
+kul-0273 [Hjältar och monster] Var på kroppen var hjälten Akilles sårbar? | 0) Nacken / 1) Hälen / 2) Ryggen / 3) Knät
+kul-0274 [Grekisk mytologi] Vilken hjälte högg huvudet av Medusa? | 0) Perseus / 1) Jason / 2) Herakles / 3) Theseus
+kul-0275 [Hjältar och monster] Vem flög för nära solen med vingar av fjädrar och vax? | 0) Faethon / 1) Daidalos / 2) Pegasos / 3) Ikaros
+kul-0276 [Hjältar och monster] På vilken ö levde Minotauros i sin labyrint? | 0) Kreta / 1) Cypern / 2) Sicilien / 3) Rhodos
+kul-0277 [Grekisk mytologi] Vilken titan stal elden från gudarna och gav den till människorna? | 0) Kronos / 1) Atlas / 2) Hyperion / 3) Prometheus
+kul-0278 [Grekisk mytologi] Vem var dömd att i evighet rulla en sten uppför ett berg? | 0) Prometheus / 1) Sisyfos / 2) Tantalos / 3) Ixion
+kul-0279 [Antiken] Vilken grekisk hjälte ledde krigarna som gömde sig i den trojanska hästen? | 0) Akilles / 1) Menelaos / 2) Odysseus / 3) Agamemnon
+kul-0280 [Hjältar och monster] Vad heter cyklopen som Odysseus bländar? | 0) Polyfemos / 1) Tyfon / 2) Talos / 3) Argos
+kul-0281 [Grekisk mytologi] Vad heter den trehövdade hunden som vaktar underjorden? | 0) Argos / 1) Orthos / 2) Garm / 3) Kerberos
+kul-0282 [Romersk mytologi] Vilket djur ammade enligt sagan Roms grundare Romulus och Remus? | 0) En lejoninna / 1) En varginna / 2) En get / 3) En björnhona
+kul-0283 [Grekisk mytologi] Vad sökte Jason och argonauterna? | 0) Hesperidernas äpplen / 1) Den heliga graal / 2) Det gyllene skinnet / 3) Medusas huvud
+kul-0301 [Sagatid] Vem sammanställde nationaleposet Kalevala? | 0) Zacharias Topelius / 1) Aleksis Kivi / 2) Johan Ludvig Runeberg / 3) Elias Lönnrot
+kul-0302 [Poesi] Vilket lands nationalsång kommer från diktverket Fänrik Ståls sägner? | 0) Norge / 1) Estland / 2) Finland / 3) Sverige
+kul-0303 [Poesi] Hur många sånger består rymdeposet Aniara av? | 0) 103 / 1) 77 / 2) 99 / 3) 150
+kul-0304 [Barnböcker] Vad heter Alfons Åbergs låtsaskompis? | 0) Milla / 1) Mållgan / 2) Totte / 3) Viktor
+kul-0305 [Barnböcker] I vilken skog bor Nalle Puh och hans vänner? | 0) Sjumilaskogen / 1) Fangornskogen / 2) Sherwoodskogen / 3) Mattisskogen
+kul-0306 [Serier] Vad hette serieskaparen Hergé egentligen? | 0) Henri Gérard / 1) Georges Simenon / 2) Georges Remi / 3) Pierre Culliford
+kul-0307 [Till sjöss] Vad heter värdshuset som Jim Hawkins föräldrar äger i Skattkammarön? | 0) Spionglaset / 1) Svarta svanen / 2) Röda lejonet / 3) Amiral Benbow
+kul-0308 [Till sjöss] Vilket slags val är Moby Dick i Herman Melvilles roman? | 0) Späckhuggare / 1) Knölval / 2) Kaskelot / 3) Blåval
+kul-0309 [Shakespeare] Vilken familj tillhör Julia i Shakespeares Romeo och Julia? | 0) Capulet / 1) Borgia / 2) Orsini / 3) Montague
+kul-0310 [I Astrids värld] Vad heter Pippi Långstrumps pappa i förnamn? | 0) Mattis / 1) Anton / 2) Sixten / 3) Efraim
+kul-0311 [I bokhyllan] Vad heter huvudpersonen i Hundraåringen som klev ut genom fönstret och försvann? | 0) Harry Karlsson / 1) Allan Karlsson / 2) Ove Lindahl / 3) Bertil Andersson
+kul-0312 [Antiken] Vad hette Odysseus hustru? | 0) Andromache / 1) Helena / 2) Kirke / 3) Penelope
+kul-0316 [Skräckklassiker] Vilken undertitel har romanen Frankenstein från 1818? | 0) den moderne Prometheus / 1) doktorns hemlighet / 2) ett monsters dagbok / 3) en vampyrs bekännelser

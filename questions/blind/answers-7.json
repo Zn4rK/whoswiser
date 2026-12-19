@@ -1,0 +1,1634 @@
+[
+ {
+  "id": "vrl-0117",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0118",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0119",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0120",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0121",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0122",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0123",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0124",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0125",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0126",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0127",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0128",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0129",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0130",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0131",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0132",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0133",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0134",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0135",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0136",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0137",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0138",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0139",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0140",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0141",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0142",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0143",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0144",
+  "answer": 0,
+  "confidence": "high",
+  "flag": "Liver produces bile; gallbladder only stores it - laypeople may pick gallblåsan"
+ },
+ {
+  "id": "vrl-0145",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0146",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0147",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": "Newborn bone count is approximate (270-300+); 'cirka 300' is best fit"
+ },
+ {
+  "id": "vrl-0148",
+  "answer": 1,
+  "confidence": "low",
+  "flag": "Ambiguous: enamel covers the crown but dentin makes up most of the crown volume; both defensible"
+ },
+ {
+  "id": "vrl-0149",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0150",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0151",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0152",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0153",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0154",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0155",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0156",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0157",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0158",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0159",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0160",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0161",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0162",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0163",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0164",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0165",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0166",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "vrl-0167",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0001",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0002",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0003",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0004",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0005",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0006",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0007",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0008",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0009",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0010",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0011",
+  "answer": 2,
+  "confidence": "low",
+  "flag": "Unsure if Uddevalla vs Göteborg; Uddevalla recalled but not verified"
+ },
+ {
+  "id": "spo-0012",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0013",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0014",
+  "answer": 0,
+  "confidence": "medium",
+  "flag": "Origin of hat-throwing tradition disputed (Toronto hatter vs Chicago 1946)"
+ },
+ {
+  "id": "spo-0015",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0016",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0017",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0018",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0019",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0020",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0021",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0022",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0023",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0024",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0025",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0026",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0027",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0028",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0029",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0030",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": "Russian Empire competed earlier; USSR first 1952 - wording ok but could confuse"
+ },
+ {
+  "id": "spo-0031",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0032",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0033",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0034",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0035",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0036",
+  "answer": 3,
+  "confidence": "medium",
+  "flag": "Sweden skipped only 1904 (answer St. Louis); question wording 'Vilka sommarspel är de enda' is plural/clumsy"
+ },
+ {
+  "id": "spo-0037",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0038",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0039",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0040",
+  "answer": 3,
+  "confidence": "high",
+  "flag": "Rook also moves in castling, minor nuance"
+ },
+ {
+  "id": "spo-0041",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0042",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0043",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0044",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0045",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0046",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0047",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0048",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0049",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0050",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0051",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0052",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0053",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0054",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0055",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0056",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0057",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0058",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0059",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0060",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0061",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0062",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0063",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0064",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0065",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0066",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0067",
+  "answer": 0,
+  "confidence": "low",
+  "flag": "Ambiguous: modern sudoku invented in USA (Howard Garns 1979) but popularised in Japan; both defensible"
+ },
+ {
+  "id": "spo-0068",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0069",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0070",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0071",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0072",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0073",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0074",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0075",
+  "answer": 3,
+  "confidence": "medium",
+  "flag": "Claim about 1955 hard to verify; 'gick om' wording vague"
+ },
+ {
+  "id": "spo-0076",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0077",
+  "answer": 1,
+  "confidence": "medium",
+  "flag": "Name 'Russian hockey' is the Russian-language term; wording 'I vilket land' somewhat ambiguous"
+ },
+ {
+  "id": "spo-0078",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0079",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0080",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0081",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0082",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0083",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0084",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0085",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0086",
+  "answer": 1,
+  "confidence": "low",
+  "flag": "Could not verify pseudonym; guess"
+ },
+ {
+  "id": "spo-0087",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0088",
+  "answer": 3,
+  "confidence": "medium",
+  "flag": "Nintendo name meaning is an interpretation, not an official translation; 'enligt företagets egen' unverifiable"
+ },
+ {
+  "id": "spo-0089",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0090",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0091",
+  "answer": 3,
+  "confidence": "medium",
+  "flag": "Nickname 'Solskensolympiaden' recalled; unverified, other nicknames exist"
+ },
+ {
+  "id": "spo-0092",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0093",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0094",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0095",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0096",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0097",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0098",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0099",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0100",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0101",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0102",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0103",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0104",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0105",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0106",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0107",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0108",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0109",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0110",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0111",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0112",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0113",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0114",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0115",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0116",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0117",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0118",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0119",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0120",
+  "answer": 1,
+  "confidence": "medium",
+  "flag": "Colours officially have no continent assignment (IOC); popular belief yellow=Asia - answer 'Ingen särskild'"
+ },
+ {
+  "id": "spo-0121",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0122",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0123",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0124",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0125",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0126",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0127",
+  "answer": 0,
+  "confidence": "low",
+  "flag": "Handball term from German 'Handball' (1917) or Danish 'håndbold' (Nielsen 1898/1906); ambiguous"
+ },
+ {
+  "id": "spo-0128",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0129",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0130",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0131",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0132",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0133",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0134",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0135",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0136",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0137",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0138",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0139",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0140",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0141",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0142",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0143",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0144",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0145",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0146",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0147",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0148",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0149",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0150",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0151",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0152",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0153",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0154",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0155",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0156",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0157",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0158",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0159",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0160",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0161",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0162",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0163",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0164",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0165",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0166",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0167",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0168",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0169",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0170",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0171",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0172",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0173",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0174",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0175",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0176",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0177",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0178",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0179",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0180",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0181",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0182",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0183",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0184",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0185",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0186",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0187",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0188",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0189",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0190",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0191",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0192",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0193",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0194",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0195",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0196",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0197",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0198",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0199",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0200",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0201",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0202",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0203",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0204",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0205",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0206",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0207",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0208",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0209",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0210",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0211",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0212",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0213",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0214",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0215",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0216",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0217",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0218",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0219",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0220",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spo-0221",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ }
+]

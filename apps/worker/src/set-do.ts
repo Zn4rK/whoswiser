@@ -1,0 +1,126 @@
+import { DurableObject } from "cloudflare:workers";
+import {
+  answeredCount,
+  answerPoolQuestion,
+  buildPoolResult,
+  entryOf,
+  GameError,
+  isPending,
+  isRunFinished,
+  mustGet,
+  newPoolRun,
+  poolCatalog,
+  revealPoolQuestion,
+  type AnswerRequest,
+  type AnswerResult,
+  type PoolEntry,
+  type PoolResult,
+  type PoolRun,
+  type PoolSet,
+  type QuestionView,
+} from "@klokduell/shared";
+import { bankSv } from "@klokduell/shared/bank";
+import { userStub, type Env } from "./env";
+import { peekStats, recordAnswer } from "./record";
+import { attempt, type Result } from "./result";
+
+const catalog = poolCatalog(bankSv);
+
+/**
+ * One per pool set: every player's run plus the finished results the ranking is
+ * computed from. The object is addressed by the set id, and a category set's id
+ * starts with the category, so mixed and category sets can never share an object.
+ */
+export class SetDO extends DurableObject<Env> {
+  private sql = this.ctx.storage.sql;
+
+  constructor(ctx: DurableObjectState, env: Env) {
+    super(ctx, env);
+    this.sql.exec(`
+      CREATE TABLE IF NOT EXISTS runs (user_id TEXT PRIMARY KEY, run TEXT NOT NULL);
+      CREATE TABLE IF NOT EXISTS results (user_id TEXT PRIMARY KEY, score INTEGER NOT NULL, time_ms INTEGER NOT NULL, marks TEXT NOT NULL);
+      CREATE INDEX IF NOT EXISTS results_rank ON results (score DESC, time_ms ASC);
+      CREATE TABLE IF NOT EXISTS question_right (idx INTEGER PRIMARY KEY, players INTEGER NOT NULL);
+    `);
+  }
+
+  progress(setId: string, userId: string): number {
+    const run = this.run(userId);
+    return run ? answeredCount(run) : 0;
+  }
+
+  reveal(setId: string, userId: string): Result<QuestionView> {
+    return attempt(() => {
+      const set = this.set(setId);
+      let run = this.run(userId);
+      if (!run) {
+        run = newPoolRun(set, userId);
+        this.ctx.waitUntil(userStub(this.env, userId).startPoolSet(set.id));
+      }
+      try {
+        return revealPoolQuestion(run, set, bankSv, Date.now());
+      } finally {
+        this.save(set, run);
+      }
+    });
+  }
+
+  async answer(setId: string, userId: string, request: AnswerRequest): Promise<Result<AnswerResult>> {
+    let fresh = false;
+    const result = attempt(() => {
+      const set = this.set(setId);
+      const run = this.run(userId);
+      if (!run) throw new GameError("no_open_question");
+      fresh = isPending(run.slots[request.index]);
+      const answered = answerPoolQuestion(run, set, request, bankSv, Date.now());
+      this.save(set, run);
+      return { answered, slot: run.slots[request.index]! };
+    });
+    if (!result.ok) return result;
+    const { answered, slot } = result.value;
+    const question = mustGet(bankSv, answered.questionId);
+    answered.stats = fresh ? await recordAnswer(this.env, userId, question, slot, "pool") : await peekStats(this.env, question.id);
+    return { ok: true, value: answered };
+  }
+
+  /** Only real, finished runs count. A player who is first is simply alone until others play. */
+  result(setId: string, userId: string): Result<PoolResult> {
+    return attempt(() => {
+      const set = this.set(setId);
+      const row = this.sql.exec<{ score: number; time_ms: number; marks: string }>("SELECT score, time_ms, marks FROM results WHERE user_id = ?", userId).toArray()[0];
+      if (!row) throw new GameError("set_not_finished");
+      const mine: PoolEntry = { score: row.score, timeMs: row.time_ms, marks: [...row.marks].map((c) => c === "1") };
+      const distribution = Array<number>(set.questionIds.length + 1).fill(0);
+      for (const r of this.sql.exec<{ score: number; n: number }>("SELECT score, COUNT(*) AS n FROM results GROUP BY score")) distribution[r.score] = r.n;
+      const rightCounts = Array<number>(set.questionIds.length).fill(0);
+      for (const r of this.sql.exec<{ idx: number; players: number }>("SELECT idx, players FROM question_right")) rightCounts[r.idx] = r.players;
+      const ahead = this.sql.exec<{ n: number }>("SELECT COUNT(*) AS n FROM results WHERE score > ? OR (score = ? AND time_ms < ?)", mine.score, mine.score, mine.timeMs).one().n;
+      const players = distribution.reduce((sum, n) => sum + n, 0);
+      return buildPoolResult(set, mine, { players, distribution, rightCounts, ahead }, bankSv, false);
+    });
+  }
+
+  private set(setId: string): PoolSet {
+    const set = catalog.byId.get(setId);
+    if (!set) throw new GameError("not_found", "Unknown set");
+    return set;
+  }
+
+  private run(userId: string): PoolRun | null {
+    const row = this.sql.exec<{ run: string }>("SELECT run FROM runs WHERE user_id = ?", userId).toArray()[0];
+    return row ? (JSON.parse(row.run) as PoolRun) : null;
+  }
+
+  private save(set: PoolSet, run: PoolRun): void {
+    this.sql.exec("INSERT OR REPLACE INTO runs (user_id, run) VALUES (?, ?)", run.userId, JSON.stringify(run));
+    if (!isRunFinished(run)) return;
+    const recorded = this.sql.exec("SELECT 1 FROM results WHERE user_id = ?", run.userId).toArray().length > 0;
+    if (recorded) return;
+    const entry = entryOf(run);
+    this.sql.exec("INSERT INTO results (user_id, score, time_ms, marks) VALUES (?, ?, ?, ?)", run.userId, entry.score, entry.timeMs, entry.marks.map((m) => (m ? "1" : "0")).join(""));
+    entry.marks.forEach((right, idx) => {
+      if (right) this.sql.exec("INSERT INTO question_right (idx, players) VALUES (?, 1) ON CONFLICT (idx) DO UPDATE SET players = players + 1", idx);
+    });
+    this.ctx.waitUntil(userStub(this.env, run.userId).finishPoolSet(set.id, set.questionIds));
+  }
+}

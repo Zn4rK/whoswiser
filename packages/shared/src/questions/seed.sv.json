@@ -1,0 +1,602 @@
+[
+ {
+  "id": "seed001",
+  "topic": "I bokhyllan",
+  "question": "Vem skrev romanen ”Utvandrarna”?",
+  "options": [
+   "Selma Lagerlöf",
+   "August Strindberg",
+   "Per Anders Fogelström",
+   "Vilhelm Moberg"
+  ],
+  "answer": 3,
+  "category": "Litteratur",
+  "explanation": "Utvandrarna kom 1949 och är första delen av fyra om Karl Oskar och Kristina.",
+  "difficulty": 1
+ },
+ {
+  "id": "seed002",
+  "topic": "I barnkammaren",
+  "question": "Vad heter Emil i Lönnebergas lillasyster?",
+  "options": [
+   "Lina",
+   "Anna",
+   "Ida",
+   "Lisa"
+  ],
+  "answer": 2,
+  "category": "Litteratur",
+  "explanation": "Lina är pigan på Katthult.",
+  "difficulty": 1
+ },
+ {
+  "id": "seed003",
+  "topic": "Nobelpristagare",
+  "question": "Vilken svensk poet fick Nobelpriset i litteratur 2011?",
+  "options": [
+   "Harry Martinson",
+   "Tomas Tranströmer",
+   "Gunnar Ekelöf",
+   "Lars Gustafsson"
+  ],
+  "answer": 1,
+  "category": "Litteratur",
+  "explanation": "Tranströmer debuterade 1954 med ”17 dikter”.",
+  "difficulty": 2
+ },
+ {
+  "id": "seed004",
+  "topic": "Deckargåtan",
+  "question": "Vilken författare skapade detektiven Hercule Poirot?",
+  "options": [
+   "Agatha Christie",
+   "Dorothy L. Sayers",
+   "P.D. James",
+   "Ruth Rendell"
+  ],
+  "answer": 0,
+  "category": "Litteratur",
+  "explanation": "Poirot dök upp första gången 1920.",
+  "difficulty": 1
+ },
+ {
+  "id": "seed005",
+  "topic": "Första meningen",
+  "question": "Vilken bok av Strindberg börjar ”Det var en afton i början av maj”?",
+  "options": [
+   "Hemsöborna",
+   "Inferno",
+   "Giftas",
+   "Röda rummet"
+  ],
+  "answer": 3,
+  "category": "Litteratur",
+  "explanation": "Röda rummet från 1879 brukar kallas den första moderna svenska romanen.",
+  "difficulty": 3
+ },
+ {
+  "id": "seed006",
+  "topic": "Kända öar",
+  "question": "Vilken är Sveriges största ö?",
+  "options": [
+   "Öland",
+   "Orust",
+   "Gotland",
+   "Hisingen"
+  ],
+  "answer": 2,
+  "category": "Geografi",
+  "explanation": "Gotland är ungefär dubbelt så stort som Öland.",
+  "difficulty": 1
+ },
+ {
+  "id": "seed007",
+  "topic": "Huvudstäder",
+  "question": "Vad heter Australiens huvudstad?",
+  "options": [
+   "Sydney",
+   "Canberra",
+   "Melbourne",
+   "Perth"
+  ],
+  "answer": 1,
+  "category": "Geografi",
+  "explanation": "Canberra byggdes som en kompromiss mellan Sydney och Melbourne.",
+  "difficulty": 1
+ },
+ {
+  "id": "seed008",
+  "topic": "På toppen",
+  "question": "Vad heter Sveriges högsta berg?",
+  "options": [
+   "Kebnekaise",
+   "Sarektjåkkå",
+   "Helags",
+   "Åreskutan"
+  ],
+  "answer": 0,
+  "category": "Geografi",
+  "explanation": "Sedan sydtoppens glaciär smält är nordtoppen högst.",
+  "difficulty": 1
+ },
+ {
+  "id": "seed009",
+  "topic": "Minst i världen",
+  "question": "Vilket är världens till ytan minsta land?",
+  "options": [
+   "Monaco",
+   "San Marino",
+   "Liechtenstein",
+   "Vatikanstaten"
+  ],
+  "answer": 3,
+  "category": "Geografi",
+  "explanation": "Vatikanstaten är mindre än en halv kvadratkilometer.",
+  "difficulty": 2
+ },
+ {
+  "id": "seed010",
+  "topic": "Grannländer",
+  "question": "Hur många länder gränsar Tyskland till?",
+  "options": [
+   "Sju",
+   "Åtta",
+   "Nio",
+   "Tio"
+  ],
+  "answer": 2,
+  "category": "Geografi",
+  "explanation": "Danmark, Polen, Tjeckien, Österrike, Schweiz, Frankrike, Luxemburg, Belgien och Nederländerna.",
+  "difficulty": 3
+ },
+ {
+  "id": "seed011",
+  "topic": "Kungar och drottningar",
+  "question": "Vilken svensk kung stupade vid Lützen 1632?",
+  "options": [
+   "Karl XII",
+   "Gustav II Adolf",
+   "Gustav Vasa",
+   "Karl X Gustav"
+  ],
+  "answer": 1,
+  "category": "Historia",
+  "explanation": "Slaget stod den 6 november under trettioåriga kriget.",
+  "difficulty": 1
+ },
+ {
+  "id": "seed012",
+  "topic": "Årtal att minnas",
+  "question": "Vilket år föll Berlinmuren?",
+  "options": [
+   "1989",
+   "1987",
+   "1991",
+   "1985"
+  ],
+  "answer": 0,
+  "category": "Historia",
+  "explanation": "Muren öppnades natten till den 10 november.",
+  "difficulty": 1
+ },
+ {
+  "id": "seed013",
+  "topic": "Till sjöss",
+  "question": "Vilket år sjönk regalskeppet Vasa?",
+  "options": [
+   "1648",
+   "1676",
+   "1612",
+   "1628"
+  ],
+  "answer": 3,
+  "category": "Historia",
+  "explanation": "Hon kom drygt en kilometer på sin jungfrufärd.",
+  "difficulty": 2
+ },
+ {
+  "id": "seed014",
+  "topic": "Antiken",
+  "question": "I vilken stad låg antikens mest berömda bibliotek?",
+  "options": [
+   "Aten",
+   "Rom",
+   "Alexandria",
+   "Kartago"
+  ],
+  "answer": 2,
+  "category": "Historia",
+  "explanation": "Biblioteket grundades under ptoleméerna på 200-talet f.Kr.",
+  "difficulty": 2
+ },
+ {
+  "id": "seed015",
+  "topic": "Rösträtt",
+  "question": "Vilket år röstade kvinnor för första gången i ett svenskt riksdagsval?",
+  "options": [
+   "1909",
+   "1921",
+   "1919",
+   "1932"
+  ],
+  "answer": 1,
+  "category": "Historia",
+  "explanation": "Beslutet togs 1919, men första valet hölls 1921.",
+  "difficulty": 3
+ },
+ {
+  "id": "seed016",
+  "topic": "Ur matteboken",
+  "question": "Vad kallas en vinkel som är större än 90 men mindre än 180 grader?",
+  "options": [
+   "Trubbig",
+   "Spetsig",
+   "Rät",
+   "Rak"
+  ],
+  "answer": 0,
+  "category": "Vetenskap",
+  "explanation": "En rät vinkel är exakt 90 grader.",
+  "difficulty": 1
+ },
+ {
+  "id": "seed017",
+  "topic": "Periodiska systemet",
+  "question": "Vilket grundämne har beteckningen Au?",
+  "options": [
+   "Silver",
+   "Aluminium",
+   "Argon",
+   "Guld"
+  ],
+  "answer": 3,
+  "category": "Vetenskap",
+  "explanation": "Au kommer från latinets aurum.",
+  "difficulty": 1
+ },
+ {
+  "id": "seed018",
+  "topic": "I rymden",
+  "question": "Vilken planet ligger närmast solen?",
+  "options": [
+   "Venus",
+   "Mars",
+   "Merkurius",
+   "Jorden"
+  ],
+  "answer": 2,
+  "category": "Vetenskap",
+  "explanation": "Ett år på Merkurius varar 88 jorddygn.",
+  "difficulty": 1
+ },
+ {
+  "id": "seed019",
+  "topic": "Kroppen",
+  "question": "Vilket är kroppens största inre organ?",
+  "options": [
+   "Lungorna",
+   "Levern",
+   "Hjärnan",
+   "Njurarna"
+  ],
+  "answer": 1,
+  "category": "Vetenskap",
+  "explanation": "Levern väger omkring ett och ett halvt kilo hos en vuxen.",
+  "difficulty": 2
+ },
+ {
+  "id": "seed020",
+  "topic": "Mått och mätt",
+  "question": "Vilken storhet mäts i enheten ohm?",
+  "options": [
+   "Resistans",
+   "Spänning",
+   "Strömstyrka",
+   "Effekt"
+  ],
+  "answer": 0,
+  "category": "Vetenskap",
+  "explanation": "Enheten är uppkallad efter fysikern Georg Simon Ohm.",
+  "difficulty": 2
+ },
+ {
+  "id": "seed021",
+  "topic": "På franska",
+  "question": "Vad betyder det franska ordet ”fromage”?",
+  "options": [
+   "Bröd",
+   "Smör",
+   "Grädde",
+   "Ost"
+  ],
+  "answer": 3,
+  "category": "Språk",
+  "explanation": "Bröd heter pain och smör heter beurre.",
+  "difficulty": 1
+ },
+ {
+  "id": "seed022",
+  "topic": "Med andra ord",
+  "question": "Vad betyder ordet ”dito”?",
+  "options": [
+   "Motsatsen",
+   "Omedelbart",
+   "Detsamma",
+   "Ungefär"
+  ],
+  "answer": 2,
+  "category": "Språk",
+  "explanation": "Ordet kommer från italienskans detto, ”sagt”.",
+  "difficulty": 2
+ },
+ {
+  "id": "seed023",
+  "topic": "Ordspråk",
+  "question": "Vad ska man enligt ordspråket inte kasta i glashus?",
+  "options": [
+   "Boll",
+   "Sten",
+   "Skor",
+   "Yxa"
+  ],
+  "answer": 1,
+  "category": "Språk",
+  "explanation": "Den som själv har brister bör inte kritisera andra.",
+  "difficulty": 1
+ },
+ {
+  "id": "seed024",
+  "topic": "Från A till Ö",
+  "question": "Hur många bokstäver har det svenska alfabetet?",
+  "options": [
+   "29",
+   "26",
+   "28",
+   "30"
+  ],
+  "answer": 0,
+  "category": "Språk",
+  "explanation": "W räknas som egen bokstav i ordböckerna sedan 2006.",
+  "difficulty": 1
+ },
+ {
+  "id": "seed025",
+  "topic": "På latin",
+  "question": "Vad betyder ”carpe diem”?",
+  "options": [
+   "Tärningen är kastad",
+   "Kom ihåg att du ska dö",
+   "Jag kom, jag såg, jag segrade",
+   "Fånga dagen"
+  ],
+  "answer": 3,
+  "category": "Språk",
+  "explanation": "Uttrycket kommer från den romerske poeten Horatius.",
+  "difficulty": 2
+ },
+ {
+  "id": "seed026",
+  "topic": "Eurovision",
+  "question": "Med vilken låt vann ABBA Eurovision Song Contest 1974?",
+  "options": [
+   "Ring ring",
+   "Mamma Mia",
+   "Waterloo",
+   "SOS"
+  ],
+  "answer": 2,
+  "category": "Musik",
+  "explanation": "Tävlingen hölls i Brighton.",
+  "difficulty": 1
+ },
+ {
+  "id": "seed027",
+  "topic": "Klassiska mästare",
+  "question": "Vem komponerade ”Månskenssonaten”?",
+  "options": [
+   "Wolfgang Amadeus Mozart",
+   "Ludwig van Beethoven",
+   "Frédéric Chopin",
+   "Franz Schubert"
+  ],
+  "answer": 1,
+  "category": "Musik",
+  "explanation": "Namnet fick sonaten först efter Beethovens död.",
+  "difficulty": 2
+ },
+ {
+  "id": "seed028",
+  "topic": "Instrument",
+  "question": "Hur många strängar har en fiol?",
+  "options": [
+   "Fyra",
+   "Fem",
+   "Sex",
+   "Tre"
+  ],
+  "answer": 0,
+  "category": "Musik",
+  "explanation": "De stäms i G, D, A och E.",
+  "difficulty": 1
+ },
+ {
+  "id": "seed029",
+  "topic": "Svenska visor",
+  "question": "Vem skrev ”Fredmans epistlar”?",
+  "options": [
+   "Evert Taube",
+   "Cornelis Vreeswijk",
+   "Birger Sjöberg",
+   "Carl Michael Bellman"
+  ],
+  "answer": 3,
+  "category": "Musik",
+  "explanation": "Samlingen gavs ut 1790.",
+  "difficulty": 2
+ },
+ {
+  "id": "seed030",
+  "topic": "Popens hemstäder",
+  "question": "Från vilken stad kom The Beatles?",
+  "options": [
+   "Manchester",
+   "London",
+   "Liverpool",
+   "Birmingham"
+  ],
+  "answer": 2,
+  "category": "Musik",
+  "explanation": "Bandet slog igenom på klubben The Cavern.",
+  "difficulty": 1
+ },
+ {
+  "id": "seed031",
+  "topic": "På vita duken",
+  "question": "Vem regisserade ”Det sjunde inseglet”?",
+  "options": [
+   "Victor Sjöström",
+   "Ingmar Bergman",
+   "Bo Widerberg",
+   "Roy Andersson"
+  ],
+  "answer": 1,
+  "category": "Film & TV",
+  "explanation": "Filmen från 1957 är känd för schackpartiet mot Döden.",
+  "difficulty": 1
+ },
+ {
+  "id": "seed032",
+  "topic": "Oscarsgalan",
+  "question": "Vilken sydkoreansk film vann en Oscar för bästa film 2020?",
+  "options": [
+   "Parasit",
+   "Oldboy",
+   "Burning",
+   "The Handmaiden"
+  ],
+  "answer": 0,
+  "category": "Film & TV",
+  "explanation": "Den var den första icke engelskspråkiga vinnaren i kategorin.",
+  "difficulty": 2
+ },
+ {
+  "id": "seed033",
+  "topic": "Agent 007",
+  "question": "Vem spelade James Bond i ”Casino Royale” från 2006?",
+  "options": [
+   "Pierce Brosnan",
+   "Timothy Dalton",
+   "Roger Moore",
+   "Daniel Craig"
+  ],
+  "answer": 3,
+  "category": "Film & TV",
+  "explanation": "Det var Craigs första av fem Bondfilmer.",
+  "difficulty": 1
+ },
+ {
+  "id": "seed034",
+  "topic": "Tecknat",
+  "question": "Vad heter Simbas pappa i ”Lejonkungen”?",
+  "options": [
+   "Scar",
+   "Rafiki",
+   "Mufasa",
+   "Zazu"
+  ],
+  "answer": 2,
+  "category": "Film & TV",
+  "explanation": "Scar är Mufasas bror.",
+  "difficulty": 1
+ },
+ {
+  "id": "seed035",
+  "topic": "Nordic noir",
+  "question": "Tv-serien ”Bron” utspelar sig i Köpenhamn och vilken svensk stad?",
+  "options": [
+   "Helsingborg",
+   "Malmö",
+   "Göteborg",
+   "Lund"
+  ],
+  "answer": 1,
+  "category": "Film & TV",
+  "explanation": "Bron i titeln är Öresundsbron.",
+  "difficulty": 1
+ },
+ {
+  "id": "seed036",
+  "topic": "På isen",
+  "question": "Hur många spelare per lag är på isen samtidigt i ishockey, målvakten inräknad?",
+  "options": [
+   "Sex",
+   "Fem",
+   "Sju",
+   "Åtta"
+  ],
+  "answer": 0,
+  "category": "Sport",
+  "explanation": "Fem utespelare och en målvakt.",
+  "difficulty": 1
+ },
+ {
+  "id": "seed037",
+  "topic": "I skidspåret",
+  "question": "Mellan vilka orter går Vasaloppet?",
+  "options": [
+   "Mora och Orsa",
+   "Sälen och Idre",
+   "Falun och Mora",
+   "Sälen och Mora"
+  ],
+  "answer": 3,
+  "category": "Sport",
+  "explanation": "Loppet är nio mil långt.",
+  "difficulty": 1
+ },
+ {
+  "id": "seed038",
+  "topic": "OS-år",
+  "question": "I vilken stad hölls sommar-OS 1912?",
+  "options": [
+   "London",
+   "Antwerpen",
+   "Stockholm",
+   "Paris"
+  ],
+  "answer": 2,
+  "category": "Sport",
+  "explanation": "Stockholms stadion byggdes till spelen.",
+  "difficulty": 2
+ },
+ {
+  "id": "seed039",
+  "topic": "Grand Slam",
+  "question": "På vilket underlag spelas Wimbledon?",
+  "options": [
+   "Grus",
+   "Gräs",
+   "Hardcourt",
+   "Matta"
+  ],
+  "answer": 1,
+  "category": "Sport",
+  "explanation": "Det är den enda Grand Slam-turneringen på gräs.",
+  "difficulty": 1
+ },
+ {
+  "id": "seed040",
+  "topic": "Fotbolls-VM",
+  "question": "Vilket land vann herrarnas fotbolls-VM 2018?",
+  "options": [
+   "Frankrike",
+   "Kroatien",
+   "Tyskland",
+   "Brasilien"
+  ],
+  "answer": 0,
+  "category": "Sport",
+  "explanation": "Frankrike slog Kroatien med 4–2 i finalen i Moskva.",
+  "difficulty": 2
+ }
+]

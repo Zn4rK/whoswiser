@@ -1,0 +1,131 @@
+sam-0001 [Hjälp i nöd] Vem räknas som Röda korsets grundare? | 0) Florence Nightingale / 1) Henri Dunant / 2) Clara Barton / 3) Frédéric Passy
+sam-0002 [Före FN] Vilken amerikansk president tog initiativ till Nationernas förbund? | 0) Franklin D. Roosevelt / 1) Theodore Roosevelt / 2) Herbert Hoover / 3) Woodrow Wilson
+sam-0003 [Förenta nationerna] I vilken stad skrevs FN-stadgan under i juni 1945? | 0) San Francisco / 1) New York / 2) Genève / 3) London
+sam-0004 [Förenta nationerna] Hur många permanenta medlemmar har FN:s säkerhetsråd? | 0) Tre / 1) Sju / 2) Fem / 3) Tio
+sam-0005 [Förenta nationerna] Vilket av FN:s officiella språk lades till först 1973? | 0) Spanska / 1) Kinesiska / 2) Arabiska / 3) Ryska
+sam-0006 [Europas union] Vilket fördrag från 1957 skapade Europeiska ekonomiska gemenskapen, EEG? | 0) Romfördraget / 1) Parisfördraget / 2) Maastrichtfördraget / 3) Lissabonfördraget
+sam-0007 [Europas union] I vilken stad undertecknades 1992 fördraget som skapade Europeiska unionen? | 0) Haag / 1) Amsterdam / 2) Maastricht / 3) Bryssel
+sam-0008 [Flaggkunskap] Hur många stjärnor finns på EU-flaggan? | 0) Tolv / 1) Tio / 2) Femton / 3) Tjugosju
+sam-0009 [Europas hus] I vilken stad har Europarådet sitt säte? | 0) Bryssel / 1) Luxemburg / 2) Genève / 3) Strasbourg
+sam-0010 [Pengarnas väktare] I vilken stad har Europeiska centralbanken sitt säte? | 0) Bryssel / 1) Luxemburg / 2) Frankfurt am Main / 3) Paris
+sam-0011 [Världens hälsa] I vilken stad har Världshälsoorganisationen WHO sitt huvudkontor? | 0) New York / 1) Wien / 2) Genève / 3) Haag
+sam-0012 [Svart guld] I vilken stad bildades oljeexportörernas organisation Opec 1960? | 0) Riyadh / 1) Teheran / 2) Bagdad / 3) Kuwait
+sam-0013 [Mänskliga rättigheter] Vad föreställer Amnesty Internationals symbol? | 0) En vit duva med en olivkvist / 1) Ett tänt ljus omlindat av taggtråd / 2) En knuten hand bakom galler / 3) En jordglob omgiven av en krans
+sam-0014 [Grön kamp] I vilket land grundades miljöorganisationen Greenpeace 1971? | 0) USA / 1) Kanada / 2) Storbritannien / 3) Nederländerna
+sam-0015 [Hjälp i nöd] Efter inbördeskriget i vilket land grundades Läkare utan gränser 1971? | 0) Nigeria / 1) Kongo-Kinshasa / 2) Sudan / 3) Angola
+sam-0016 [Polis utan gränser] I vilken stad har den internationella polisorganisationen Interpol sitt huvudkontor? | 0) Paris / 1) Haag / 2) Lyon / 3) Wien
+sam-0017 [Öppna gränser] I vilket land ligger orten Schengen, som gett namn åt Schengenavtalet? | 0) Belgien / 1) Luxemburg / 2) Tyskland / 3) Frankrike
+sam-0018 [Norden tillsammans] Vilket år bildades Nordiska rådet? | 0) 1945 / 1) 1962 / 2) 1972 / 3) 1952
+sam-0019 [Förenta nationerna] Vad heter FN-organet Unicef på svenska? | 0) FN:s barnfond / 1) FN:s flyktingkommissariat / 2) FN:s livsmedelsprogram / 3) FN:s befolkningsfond
+sam-0020 [Pengarnas väktare] I vilken amerikansk ort hölls konferensen 1944 där Världsbanken skapades? | 0) Camp David / 1) Bretton Woods / 2) Dumbarton Oaks / 3) Lake Placid
+sam-0021 [Europas union] Vilket år hölls det första direkta valet till Europaparlamentet? | 0) 1957 / 1) 1973 / 2) 1979 / 3) 1995
+sam-0022 [Europas union] Vilka två råvaror gällde det samarbete som blev EU:s föregångare 1951? | 0) Kol och stål / 1) Olja och gas / 2) Järn och koppar / 3) Spannmål och mjölk
+sam-0023 [Märkesdagar] Vilket datum firas Europadagen? | 0) 1 maj / 1) 9 maj / 2) 25 mars / 3) 1 november
+sam-0024 [Hjälp i nöd] Vilket emblem antogs 2006 som ett neutralt alternativ till röda korset och röda halvmånen? | 0) Röda stjärnan / 1) Röda kristallen / 2) Röda lejonet och solen / 3) Röda cirkeln
+sam-0025 [Krigets regler] Vilket år kom den första Genèvekonventionen, om sårade soldater i krig? | 0) 1864 / 1) 1815 / 2) 1899 / 3) 1919
+sam-0026 [Nätshopping] Vilken sorts varor sålde Amazon enbart under sina första år? | 0) Böcker / 1) Skivor / 2) Hemelektronik / 3) Leksaker
+sam-0027 [Sociala medier] Vid vilket universitet studerade Mark Zuckerberg när han startade Facebook 2004? | 0) Harvard / 1) Stanford / 2) MIT / 3) Yale
+sam-0028 [Bilmärken] Vad tillverkade familjeföretaget som blev Toyota från början? | 0) Cyklar / 1) Vävstolar / 2) Symaskiner / 3) Gevär
+sam-0029 [Bröder i strid] Vilket sportmärke grundade Rudolf Dassler, bror till Adidas grundare Adi Dassler? | 0) Puma / 1) Reebok / 2) Asics / 3) Fila
+sam-0030 [Märkesnamn] Vad för slags gudinna var Nike, som gett sportmärket dess namn? | 0) Jaktgudinna / 1) Segergudinna / 2) Visdomsgudinna / 3) Kärleksgudinna
+sam-0031 [Bilmärken] Efter vem fick bilmärket Mercedes sitt namn? | 0) Dottern till Karl Benz / 1) Hustrun till Gottlieb Daimler / 2) Dottern till Wilhelm Maybach / 3) Dottern till Emil Jellinek
+sam-0032 [Bilmärken] Vilket år började T-Forden tillverkas? | 0) 1908 / 1) 1896 / 2) 1913 / 3) 1921
+sam-0033 [Snabbmat] Vem byggde från 1955 upp McDonald's till en franchisekedja? | 0) Harland Sanders / 1) Dave Thomas / 2) Ray Kroc / 3) Glen Bell
+sam-0034 [Kaffekoppen] I vilken stad öppnade den första Starbucksbutiken 1971? | 0) Portland / 1) San Francisco / 2) Chicago / 3) Seattle
+sam-0035 [Sociala medier] Hur många tecken fick ett inlägg på Twitter innehålla fram till 2017? | 0) 100 / 1) 160 / 2) 200 / 3) 140
+sam-0036 [Nätets historia] Vad hette den allra första videon som laddades upp på Youtube 2005? | 0) Charlie Bit My Finger / 1) Me at the zoo / 2) Evolution of Dance / 3) Hello World
+sam-0037 [Nätets historia] Vilket år lanserades uppslagsverket Wikipedia? | 0) 2001 / 1) 1998 / 2) 2004 / 3) 2006
+sam-0038 [Svenska företag] Vilken produkt sålde Electrolux redan från starten 1919? | 0) Kylskåp / 1) Dammsugare / 2) Tvättmaskiner / 3) Symaskiner
+sam-0039 [Svenska företag] Vilken ingenjör grundade SKF 1907 på sin uppfinning av ett nytt kullager? | 0) Sven Wingquist / 1) Gustaf de Laval / 2) Jonas Wenström / 3) Gustaf Dalén
+sam-0040 [Svenska företag] Från vilket land kom moderbolaget när chokladfabriken Marabou grundades 1916? | 0) Danmark / 1) Norge / 2) Schweiz / 3) Tyskland
+sam-0041 [Danska bryggare] Efter vem fick det danska bryggeriet Carlsberg sitt namn? | 0) Grundarens far / 1) Grundarens son / 2) En dansk kung / 3) Bryggeriets förste bryggmästare
+sam-0042 [Uppfinnare] Vilken engelsman fick 1878 brittiskt patent på en glödlampa, året innan Edison visade sin? | 0) Michael Faraday / 1) Joseph Swan / 2) Humphry Davy / 3) William Siemens
+sam-0043 [Full ånga] Vem byggde 1712 den första robusta ångmaskinen för att pumpa vatten ur gruvor? | 0) James Watt / 1) George Stephenson / 2) Thomas Newcomen / 3) Richard Trevithick
+sam-0044 [Prickar och streck] Mellan vilka städer sände Samuel Morse sitt första telegram 1844? | 0) Washington och Baltimore / 1) New York och Boston / 2) Philadelphia och New York / 3) Boston och Washington
+sam-0045 [Radiovågor] Vilken italiensk radiopionjär fick Nobelpriset i fysik 1909? | 0) Alessandro Volta / 1) Enrico Fermi / 2) Guglielmo Marconi / 3) Galileo Ferraris
+sam-0046 [Rutan] Vilken skotsk uppfinnare får ofta äran för att ha uppfunnit televisionen? | 0) Alexander Graham Bell / 1) James Watt / 2) John Logie Baird / 3) Robert Watson-Watt
+sam-0047 [Svenska uppfinningar] Vilken svensk stad blev världskänd för sina säkerhetständstickor? | 0) Norrköping / 1) Jönköping / 2) Eskilstuna / 3) Gävle
+sam-0048 [Svenska uppfinningar] Vilket amerikanskt pansarfartyg i inbördeskriget konstruerades av svensken John Ericsson? | 0) USS Constitution / 1) USS Merrimack / 2) USS Monitor / 3) USS Maine
+sam-0049 [Datorns historia] Vem uppfann datormusen på 1960-talet? | 0) Steve Jobs / 1) Alan Kay / 2) Douglas Engelbart / 3) Tim Berners-Lee
+sam-0050 [Rutor och prickar] I vilket land utvecklades QR-koden 1994? | 0) Sydkorea / 1) Japan / 2) USA / 3) Tyskland
+sam-0051 [Nätets historia] Vilket år stod datornätet Arpanet, internets föregångare, klart? | 0) 1957 / 1) 1975 / 2) 1969 / 3) 1983
+sam-0052 [Datorns historia] Vad är det som enligt Moores lag växer exponentiellt? | 0) Datorernas klockfrekvens / 1) Antalet transistorer på ett chip / 2) Mängden data på internet / 3) Antalet datoranvändare
+sam-0053 [Datorns historia] I vilken webbläsare dök programspråket Javascript upp för första gången 1995? | 0) Internet Explorer / 1) Mosaic / 2) Netscape Navigator / 3) Opera
+sam-0054 [Buggjakt] Vilken amerikansk datorpionjär hittade 1947 den första dokumenterade buggen i en dator? | 0) Ada Lovelace / 1) Hedy Lamarr / 2) Grace Hopper / 3) Margaret Hamilton
+sam-0055 [I mobilen] Hur många tecken kan ett vanligt sms högst innehålla? | 0) 120 / 1) 140 / 2) 160 / 3) 200
+sam-0056 [I mobilen] På vilket företag arbetade Martin Cooper när han ringde det första mobilsamtalet 1973? | 0) Nokia / 1) Ericsson / 2) AT&T / 3) Motorola
+sam-0057 [På skrivbordet] Vem skapade 1938 den första användbara kulspetspennan? | 0) László Bíró / 1) Marcel Bich / 2) George Parker / 3) Lewis Waterman
+sam-0058 [Svenska uppfinningar] Vilket Lundaföretag byggde på läkaren Nils Alwalls konstgjorda njure för dialys? | 0) Getinge / 1) Elekta / 2) Mölnlycke / 3) Gambro
+sam-0059 [Svenska uppfinningar] I vilken stad gjordes världens första medicinska ultraljudsundersökning 1953? | 0) Uppsala / 1) Lund / 2) Göteborg / 3) Stockholm
+sam-0060 [Nätets historia] Vid vilket universitet var Googles grundare doktorander när de startade företaget 1998? | 0) Harvard / 1) MIT / 2) Berkeley / 3) Stanford
+sam-0061 [Digitala pengar] Under vilket namn, troligen en pseudonym, skapades kryptovalutan Bitcoin 2009? | 0) Vitalik Buterin / 1) Hal Finney / 2) Satoshi Nakamoto / 3) Nick Szabo
+sam-0062 [Musik på skiva] Vilka två företag lanserade cd-skivan 1982? | 0) Sony och Philips / 1) Panasonic och Toshiba / 2) Hitachi och JVC / 3) Samsung och Grundig
+sam-0063 [Kinesiska uppfinningar] Vilken av dessa räknas till Kinas fyra stora uppfinningar? | 0) Glasögonen / 1) Teleskopet / 2) Väderkvarnen / 3) Kompassen
+sam-0064 [Romerska siffror] Vilket tal står den romerska siffran D för? | 0) 500 / 1) 50 / 2) 100 / 3) 1000
+sam-0065 [Klockan] Vilket är det största landet som bara använder en enda tidszon? | 0) Indien / 1) Brasilien / 2) Kina / 3) Australien
+sam-0066 [Klockan] Hur många längdgrader brett är en tidszon i princip? | 0) 15 / 1) 10 / 2) 12 / 3) 24
+sam-0067 [Klockan] Hur många timmar före UTC ligger svensk normaltid på vintern? | 0) Noll / 1) Två / 2) En / 3) Tre
+sam-0068 [Rymden] Vilken händelse ledde direkt till att NASA grundades 1958? | 0) Sovjetunionens uppskjutning av Sputnik 1 / 1) Gagarins rymdfärd / 2) Kubakrisen / 3) Koreakrigets slut
+sam-0069 [Rymden] Vilket år fick Internationella rymdstationen ISS sin första fasta besättning? | 0) 2000 / 1) 1986 / 2) 1998 / 3) 2011
+sam-0070 [Överljud] Vilket år gjorde överljudsplanet Concorde sina sista reguljära flygningar? | 0) 1989 / 1) 2003 / 2) 1996 / 3) 2011
+sam-0071 [Under vattnet] Vilket år invigdes Kanaltunneln mellan Storbritannien och Frankrike? | 0) 1979 / 1) 1988 / 2) 2001 / 3) 1994
+sam-0072 [Broar] Vilket år öppnade Öresundsbron mellan Malmö och Köpenhamn? | 0) 1995 / 1) 2000 / 2) 1998 / 3) 2004
+sam-0073 [På räls] Inför vilket evenemang öppnades Japans första Shinkansen-linje 1964? | 0) Världsutställningen i Osaka / 1) Fotbolls-VM i Japan / 2) Olympiska spelen i Tokyo / 3) Kejsar Hirohitos jubileum
+sam-0074 [Under jord] Vilken stad fick världens första tunnelbana 1863? | 0) London / 1) Paris / 2) New York / 3) Budapest
+sam-0075 [Under jord] Vad kallas Stockholms tunnelbana ofta på grund av all konst på stationerna? | 0) Världens djupaste galleri / 1) Nordens största museum / 2) Världens längsta konstutställning / 3) Stadens underjordiska katedral
+sam-0076 [Under jord] Vilket år invigdes Stockholms första tunnelbanelinje, mellan Slussen och Hökarängen? | 0) 1950 / 1) 1933 / 2) 1945 / 3) 1964
+sam-0077 [I luften] Vilka tre länders flygbolag gick samman och bildade SAS 1946? | 0) Sveriges, Finlands och Norges / 1) Danmarks, Finlands och Sveriges / 2) Norges, Danmarks och Sveriges / 3) Sveriges, Norges och Islands
+sam-0078 [Rymden] Vilken rymdsond, uppskjuten 1977, lämnade solsystemet för den interstellära rymden 2012? | 0) Voyager 1 / 1) Pioneer 10 / 2) Voyager 2 / 3) New Horizons
+sam-0079 [På räls] Vilken stad är slutstation i öster för Transsibiriska järnvägen från Moskva? | 0) Chabarovsk / 1) Irkutsk / 2) Vladivostok / 3) Magadan
+sam-0080 [Längs kusten] Mellan vilka städer går den norska båtlinjen Hurtigruten? | 0) Oslo och Tromsø / 1) Stavanger och Hammerfest / 2) Bergen och Kirkenes / 3) Bergen och Trondheim
+sam-0081 [I luften] Från vilken flygplats flyttade Stockholms utrikestrafik när Arlanda invigdes 1962? | 0) Skavsta / 1) Västerås / 2) Tullinge / 3) Bromma
+sam-0082 [Ekonomiskt] Vad kallas en allmän minskning av prisnivån i en ekonomi? | 0) Recession / 1) Stagflation / 2) Devalvering / 3) Deflation
+sam-0083 [Ekonomiskt] Hur hög årlig inflation har Riksbanken haft som mål sedan 1993? | 0) 1 procent / 1) 2 procent / 2) 3 procent / 3) 5 procent
+sam-0084 [Förkortningar] Vad står förkortningen KPI för i ekonomiska sammanhang? | 0) Kostnadsprisindex / 1) Konsumentprisindex / 2) Konjunkturprisindikator / 3) Kapitalprisindex
+sam-0085 [Ekonomiskt] Vilket begrepp för marknadens självreglering förknippas med Adam Smith? | 0) Den osynliga handen / 1) Den kreativa förstörelsen / 2) Det gyllene snittet / 3) Den fria tanken
+sam-0086 [Pengar] Vad var Stockholms Banco först i Europa med att ge ut på 1660-talet? | 0) Aktier / 1) Sedlar / 2) Frimärken / 3) Checkar
+sam-0087 [Pengar] Vem instiftade 1968 det så kallade ekonomipriset till Alfred Nobels minne? | 0) Svenska Akademien / 1) Sveriges riksbank / 2) Handelshögskolan i Stockholm / 3) Stockholms universitet
+sam-0088 [Ekonomiskt] Vilken tumregel brukar användas för att en ekonomi ska anses vara i recession? | 0) Ett år med stigande arbetslöshet / 1) Tre månader i rad med deflation / 2) Två år i rad med budgetunderskott / 3) Två kvartal i rad med negativ tillväxt
+sam-0089 [Betala med mobilen] Vilket år lanserades betaltjänsten Swish i Sverige? | 0) 2005 / 1) 2009 / 2) 2016 / 3) 2012
+sam-0090 [Grundlagar] I vilken stad antogs USA:s konstitution 1787? | 0) Boston / 1) Philadelphia / 2) New York / 3) Washington
+sam-0091 [Mänskliga rättigheter] Vilket land antog 1789 Deklarationen om människans och medborgarens rättigheter? | 0) Frankrike / 1) USA / 2) Storbritannien / 3) Nederländerna
+sam-0092 [Parlamentshus] Vad heter byggnaden i London där Storbritanniens parlament har sitt säte? | 0) Buckinghampalatset / 1) St James's Palace / 2) Kensingtonpalatset / 3) Westminsterpalatset
+sam-0093 [Parlamentshus] Vilket tyskt parlament sammanträder sedan 1999 i Riksdagshuset, Reichstag, i Berlin? | 0) Förbundsdagen / 1) Förbundsrådet / 2) Folkkammaren / 3) Delstatsrådet
+sam-0094 [Parlament] Vilket lands parlament heter Knesset? | 0) Libanon / 1) Jordanien / 2) Cypern / 3) Israel
+sam-0095 [Parlament] I vilket land kallas parlamentets underhus för statsduman? | 0) Ukraina / 1) Polen / 2) Bulgarien / 3) Ryssland
+sam-0096 [Parlamentshus] Vad heter byggnaden i Washington där USA:s kongress sammanträder? | 0) Vita huset / 1) Pentagon / 2) Kapitolium / 3) Watergate
+sam-0097 [Grannländer] Vilket datum 1814 undertecknades Norges grundlag, i dag landets nationaldag? | 0) 17 maj / 1) 6 juni / 2) 8 maj / 3) 7 juni
+sam-0098 [Grannländer] Hur många ledamöter har Finlands riksdag? | 0) 200 / 1) 169 / 2) 179 / 3) 349
+sam-0099 [Grundlagar] Vilket år antogs den regeringsform som gäller i Sverige i dag? | 0) 1809 / 1) 1866 / 2) 1921 / 3) 1974
+sam-0100 [Klockan] I vilket hav går datumgränsen? | 0) Atlanten / 1) Indiska oceanen / 2) Norra ishavet / 3) Stilla havet
+sam-0101 [Termometern] Vid hur många grader Fahrenheit fryser vatten? | 0) 0 / 1) 10 / 2) 100 / 3) 32
+sam-0102 [Mått och enheter] Vem införde begreppet hästkraft omkring år 1783? | 0) George Stephenson / 1) James Watt / 2) Isaac Newton / 3) Robert Boyle
+sam-0103 [Högtider] Påskdagen brukar sägas infalla första söndagen efter vad? | 0) Vårdagjämningen / 1) Första fullmånen efter vårdagjämningen / 2) Första nymånen efter vårdagjämningen / 3) Första fullmånen i april
+sam-0104 [Ädla metaller] Hur många karat är smyckesguld i Sverige oftast? | 0) 18 / 1) 9 / 2) 14 / 3) 24
+sam-0105 [Mått och enheter] Vilka mått har ett A4-papper? | 0) 200 mm × 300 mm / 1) 216 mm × 279 mm / 2) 210 mm × 297 mm / 3) 220 mm × 310 mm
+sam-0106 [Räknemått] Hur många stycken är ett gross? | 0) 100 / 1) 120 / 2) 240 / 3) 144
+sam-0107 [Räknemått] Hur många stycken är ett tjog? | 0) 12 / 1) 15 / 2) 20 / 3) 30
+sam-0108 [Till sjöss] Hur många meter är en internationell sjömil? | 0) 1 000 / 1) 1 609 / 2) 1 852 / 3) 2 000
+sam-0109 [Tecken och symboler] Vad kallas tecknet @ vanligen på svenska? | 0) Kringel-a / 1) Grisknorr / 2) Snabel-a / 3) Apsvans
+sam-0110 [Nätets historia] Vem började 1971 använda tecknet @ i e-postadresser? | 0) Ray Tomlinson / 1) Vint Cerf / 2) Tim Berners-Lee / 3) Bob Kahn
+sam-0111 [Brevlådan] Hur många siffror har ett svenskt postnummer? | 0) Fem / 1) Fyra / 2) Sex / 3) Sju
+sam-0112 [Grannländer] Vilken tidszon använder Finland? | 0) Centraleuropeisk tid / 1) Västeuropeisk tid / 2) Östeuropeisk tid / 3) Moskvatid
+sam-0113 [Grannländer] Vilket nordiskt land har ingen sommartid? | 0) Norge / 1) Finland / 2) Island / 3) Danmark
+sam-0114 [Ekonomiskt] Vad kallas värdet av alla varor och tjänster som produceras i ett land under ett år? | 0) Handelsbalans / 1) Konsumentprisindex / 2) Statsbudget / 3) Bruttonationalprodukt
+sam-0115 [Statistik] Vilken myndighet ansvarar för att beräkna Sveriges BNP? | 0) Riksbanken / 1) Konjunkturinstitutet / 2) Statistiska centralbyrån / 3) Skatteverket
+sam-0116 [Sociala medier] Vilket namn fick Twitter 2023? | 0) X / 1) Threads / 2) Bluesky / 3) Meta
+sam-0117 [På börsen] Vad kallas en utbetalning från ett aktiebolag till dess aktieägare? | 0) Emission / 1) Amortering / 2) Ränta / 3) Utdelning
+sam-0118 [Svenska företag] I vilken småländsk ort öppnade Ingvar Kamprad sin första Ikea-affär 1953? | 0) Agunnaryd / 1) Älmhult / 2) Ljungby / 3) Värnamo
+sam-0119 [Leksaker] I vilken dansk ort öppnade det första Legoland 1968? | 0) Billund / 1) Odense / 2) Aarhus / 3) Vejle
+sam-0120 [Danska märken] I vilket land har hemelektronikföretaget Bang & Olufsen sitt huvudkontor och sin fabrik? | 0) Norge / 1) Nederländerna / 2) Tyskland / 3) Danmark
+sam-0121 [Klädmärken] I vilken stad grundades jeansföretaget Levi Strauss & Co. 1853? | 0) New York / 1) San Francisco / 2) Chicago / 3) Denver
+sam-0122 [Strömning] Vad gjorde Netflix när företaget startade 1997? | 0) Sålde biobiljetter på nätet / 1) Hyrde ut filmer via post / 2) Drev en kabel-tv-kanal / 3) Tillverkade dvd-spelare
+sam-0123 [I mobilen] Vilket år presenterades den första Iphonen? | 0) 2007 / 1) 2005 / 2) 2009 / 3) 2011
+sam-0124 [Datorns historia] Ovanpå vilket operativsystem kördes den första Windowsversionen från 1985? | 0) Unix / 1) CP/M / 2) OS/2 / 3) MS-DOS
+sam-0125 [Hjälp i nöd] Vilket emblem används av många hjälporganisationer i länder där de flesta är muslimer? | 0) Röda halvmånen / 1) Röda stjärnan / 2) Röda triangeln / 3) Röda cirkeln
+sam-0126 [Nätshopping] Vem grundade Amazon 1994? | 0) Elon Musk / 1) Larry Page / 2) Jeff Bezos / 3) Bill Gates
+sam-0127 [Europas hus] I vilken stad har Europeiska kommissionen sitt säte? | 0) Strasbourg / 1) Luxemburg / 2) Bryssel / 3) Frankfurt am Main
+sam-0128 [Flaggkunskap] Vad omger världskartan i FN:s emblem? | 0) Olivkvistar / 1) Lagerkransar / 2) Eklöv / 3) Stjärnor
+sam-0129 [Kulturarv] Vilken FN-organisation för listan över världsarv? | 0) Unesco / 1) Unicef / 2) WHO / 3) UNHCR
+sam-0130 [Världspolitik] Hur många röster har varje medlemsland i FN:s generalförsamling? | 0) En / 1) Två / 2) Tre / 3) Det beror på folkmängden
+sam-0131 [Danska bryggare] Vilket svenskt bryggeri köpte Carlsberg 2001 och blev då Sveriges största bryggerikoncern? | 0) Spendrups / 1) Åbro / 2) Krönleins / 3) Pripps

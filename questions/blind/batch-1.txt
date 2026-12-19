@@ -1,0 +1,310 @@
+geo-0001 [Kända öar] Till vilket land hör ön Madeira? | 0) Italien / 1) Grekland / 2) Spanien / 3) Portugal
+geo-0002 [Huvudstäder] Vad heter Kanadas huvudstad? | 0) Vancouver / 1) Toronto / 2) Montréal / 3) Ottawa
+geo-0003 [I kartboken] Vilken flod rinner genom Kairo? | 0) Eufrat / 1) Niger / 2) Nilen / 3) Kongofloden
+geo-0004 [Höga berg] I vilken bergskedja ligger Mount Everest? | 0) Himalaya / 1) Anderna / 2) Alperna / 3) Hindukush
+geo-0005 [Svenska landskap] I vilket landskap ligger Kiruna? | 0) Jämtland / 1) Lappland / 2) Härjedalen / 3) Västerbotten
+geo-0006 [Svenska sjöar] Vilken är Sveriges största sjö? | 0) Vänern / 1) Vättern / 2) Hjälmaren / 3) Mälaren
+geo-0007 [Ute i världen] I vilket land ligger staden Marrakech? | 0) Egypten / 1) Marocko / 2) Algeriet / 3) Tunisien
+geo-0008 [Öknar] I vilket land ligger Atacamaöknen, ett av jordens torraste områden? | 0) Chile / 1) Venezuela / 2) Ecuador / 3) Colombia
+geo-0009 [Huvudstäder] Vilken stad är huvudstad i Australien? | 0) Sydney / 1) Canberra / 2) Melbourne / 3) Perth
+geo-0010 [Europas floder] Vid vilken flod ligger Budapest? | 0) Wisła / 1) Rhen / 2) Donau / 3) Elbe
+geo-0011 [I kartboken] Vilket är världens till ytan största land? | 0) Kanada / 1) USA / 2) Ryssland / 3) Kina
+geo-0012 [Sund] Vilket sund skiljer Helsingborg från Helsingör? | 0) Stora Bält / 1) Lilla Bält / 2) Öresund / 3) Kattegatt
+geo-0013 [Afrikanska städer] Vad heter Kenyas huvudstad? | 0) Mombasa / 1) Kampala / 2) Dar es-Salaam / 3) Nairobi
+geo-0014 [Vulkaner] På vilken ö ligger vulkanen Etna? | 0) Korsika / 1) Sicilien / 2) Kreta / 3) Sardinien
+geo-0015 [Svenska städer] Vilken stad kallas rosornas och ruinernas stad? | 0) Kalmar / 1) Lund / 2) Visby / 3) Ystad
+geo-0016 [Kanaler] Vilka två hav förbinder Panamakanalen? | 0) Stilla havet och Indiska oceanen / 1) Atlanten och Indiska oceanen / 2) Medelhavet och Röda havet / 3) Atlanten och Stilla havet
+geo-0017 [Asien runt] I vilket land ligger tempelstaden Angkor Wat? | 0) Thailand / 1) Kambodja / 2) Laos / 3) Vietnam
+geo-0018 [Stora öar] Vilken är jordens största ö? | 0) Madagaskar / 1) Borneo / 2) Grönland / 3) Nya Guinea
+geo-0019 [Bergstoppar] Vad heter Sveriges högsta berg? | 0) Åreskutan / 1) Sarektjåkkå / 2) Helagsfjället / 3) Kebnekaise
+geo-0020 [Svenska landskap] Vilket är Sveriges till ytan minsta landskap? | 0) Halland / 1) Blekinge / 2) Gotland / 3) Öland
+geo-0021 [Kända byggnader] I vilken stad står Sagrada Família? | 0) Madrid / 1) Barcelona / 2) Valencia / 3) Sevilla
+geo-0022 [Kända broar] Vilken svensk stad förbinds med Köpenhamn av Öresundsbron? | 0) Landskrona / 1) Helsingborg / 2) Lund / 3) Malmö
+geo-0023 [Ute i världen] I vilket land ligger den gamla handelsstaden Timbuktu? | 0) Niger / 1) Mali / 2) Mauretanien / 3) Senegal
+geo-0024 [Kända öar] Till vilket land hör Kanarieöarna? | 0) Portugal / 1) Spanien / 2) Frankrike / 3) Marocko
+geo-0025 [Europas huvudstäder] Vad heter Polens huvudstad? | 0) Warszawa / 1) Wrocław / 2) Gdańsk / 3) Kraków
+geo-0026 [Huvudstäder] Vad heter Turkiets huvudstad? | 0) Izmir / 1) Ankara / 2) Antalya / 3) Istanbul
+geo-0027 [Asiatiska städer] Vad heter Vietnams huvudstad? | 0) Hanoi / 1) Da Nang / 2) Hue / 3) Ho Chi Minh-staden
+geo-0028 [Regeringsstäder] Vilken stad är Schweiz förbundsstad och säte för regeringen? | 0) Basel / 1) Genève / 2) Zürich / 3) Bern
+geo-0029 [Vattenfall] Vid gränsen mellan vilka länder ligger Niagarafallen? | 0) USA och Mexiko / 1) Zambia och Zimbabwe / 2) USA och Kanada / 3) Brasilien och Argentina
+geo-0030 [Sydamerika] Hur många självständiga stater finns det i Sydamerika? | 0) 10 / 1) 16 / 2) 14 / 3) 12
+geo-0031 [Valutor] Vad heter valutan i Japan? | 0) Yuan / 1) Won / 2) Yen / 3) Ringgit
+geo-0032 [Valutor] Vilken valuta använder man i Schweiz? | 0) Krona / 1) Schilling / 2) Euro / 3) Franc
+geo-0033 [Flaggor] Vad finns mitt på Kanadas flagga? | 0) En stjärna / 1) En älg / 2) En björn / 3) Ett lönnlöv
+geo-0034 [Flaggor] Vilket land har en flagga med en röd cirkel på vit botten? | 0) Kina / 1) Bangladesh / 2) Sydkorea / 3) Japan
+geo-0035 [Svenska vatten] Vilken älv mynnar i havet vid Göteborg? | 0) Klarälven / 1) Nissan / 2) Ätran / 3) Göta älv
+geo-0036 [Svenska städer] Vid vilken sjö ligger Jönköping? | 0) Vättern / 1) Bolmen / 2) Vänern / 3) Sommen
+geo-0037 [Svenska städer] Vid vilken sjö ligger Västerås? | 0) Mälaren / 1) Vänern / 2) Runn / 3) Hjälmaren
+geo-0038 [Svenska öar] Vilken är Sveriges största ö? | 0) Gotland / 1) Öland / 2) Orust / 3) Hisingen
+geo-0039 [Ytterlighetspunkter] Vad heter Sveriges sydligaste udde? | 0) Kåseberga / 1) Smygehuk / 2) Kullen / 3) Falsterbo
+geo-0040 [Gränsland] Vid Treriksröset möts Sverige, Norge och vilket tredje land? | 0) Estland / 1) Ryssland / 2) Finland / 3) Danmark
+geo-0041 [Gränsland] Gränsen mellan Sverige och Norge går från Treriksröset i norr till vilket sund i söder? | 0) Kalmarsund / 1) Fårösund / 2) Svinesund / 3) Öresund
+geo-0042 [Världsarv] I vilket landskap ligger världsarvet Höga kusten? | 0) Hälsingland / 1) Medelpad / 2) Västerbotten / 3) Ångermanland
+geo-0043 [Kanaler] Vid vilken sjö börjar Göta kanal i väster? | 0) Roxen / 1) Vättern / 2) Vänern / 3) Boren
+geo-0044 [Svenska vatten] Vilka två älvar förenas och bildar Dalälven? | 0) Ljusnan och Voxnan / 1) Indalsälven och Ljungan / 2) Öster- och Västerdalälven / 3) Klarälven och Ljusnan
+geo-0045 [Svenska städer] Vilken stad ligger vid Storsjön i Jämtland? | 0) Härnösand / 1) Östersund / 2) Mora / 3) Sundsvall
+geo-0046 [Svenska sjöar] I vilket landskap ligger sjön Siljan? | 0) Härjedalen / 1) Dalarna / 2) Hälsingland / 3) Värmland
+geo-0047 [Svenska sjöar] Vilken är Sveriges djupaste sjö? | 0) Hornavan / 1) Siljan / 2) Torneträsk / 3) Vättern
+geo-0048 [Svenska landskap] Hur många landskap är Sverige indelat i? | 0) 21 / 1) 25 / 2) 24 / 3) 29
+geo-0049 [Svenska landskap] I vilket landskap ligger Norrköping? | 0) Småland / 1) Östergötland / 2) Södermanland / 3) Närke
+geo-0050 [Svenska öar] Vad heter den stora ö som utgör en del av Göteborg? | 0) Orust / 1) Hisingen / 2) Tjörn / 3) Marstrandsön
+geo-0051 [Gränsland] Vilken älv utgör en stor del av gränsen mellan Sverige och Finland? | 0) Pite älv / 1) Lule älv / 2) Kalix älv / 3) Torne älv
+geo-0052 [Fornminnen] I vilket landskap finns skeppssättningen Ales stenar? | 0) Skåne / 1) Halland / 2) Gotland / 3) Blekinge
+geo-0053 [Fjällvärlden] Vilket fjäll reser sig över turistorten Åre? | 0) Kebnekaise / 1) Helagsfjället / 2) Åreskutan / 3) Sylarna
+geo-0054 [Svenska öar] Vilken ö nordost om Gotland är känd för sina raukar? | 0) Fårö / 1) Gotska Sandön / 2) Visingsö / 3) Ven
+geo-0055 [Svensk natur] Vad kallas de pelarlika kalkstensformationerna längs Gotlands kuster? | 0) Kummel / 1) Jättegrytor / 2) Klintar / 3) Raukar
+geo-0056 [Världsarv] På vilken ö ligger det världsarvslistade Stora alvaret? | 0) Ven / 1) Öland / 2) Gotska Sandön / 3) Gotland
+geo-0057 [Kända broar] Vilken stad förbinds med Öland av Ölandsbron? | 0) Kalmar / 1) Oskarshamn / 2) Västervik / 3) Karlskrona
+geo-0058 [Smeknamn] Vilken norrländsk stad kallas björkarnas stad? | 0) Skellefteå / 1) Sundsvall / 2) Luleå / 3) Umeå
+geo-0059 [Svenska sjöar] Vilken är Sveriges fjärde största sjö? | 0) Storsjön / 1) Hjälmaren / 2) Siljan / 3) Mälaren
+geo-0060 [Världsarv] Vilken svensk stads gamla koppargruva blev världsarv 2001? | 0) Avesta / 1) Falun / 2) Sala / 3) Kiruna
+geo-0061 [Vattenfall] Vilket av Sveriges högsta vattenfall ligger i nordvästra Dalarna? | 0) Hällingsåfallet / 1) Tännforsen / 2) Njupeskär / 3) Storforsen
+geo-0062 [Svenska bygder] I vilket landskap ligger det så kallade Glasriket? | 0) Östergötland / 1) Blekinge / 2) Småland / 3) Skåne
+geo-0063 [Svenska städer] Vilken stad ligger där Klarälven mynnar i Vänern? | 0) Kristinehamn / 1) Karlstad / 2) Säffle / 3) Åmål
+geo-0064 [Smeknamn] Vilken svensk stad har kallats Lilla London? | 0) Norrköping / 1) Gävle / 2) Göteborg / 3) Malmö
+geo-0065 [Världsarv] I vilket landskap ligger världsarvet med de dekormålade bondgårdarna? | 0) Medelpad / 1) Jämtland / 2) Dalarna / 3) Hälsingland
+geo-0066 [Fornminnen] I vilket landskap finns de världsarvslistade hällristningarna i Tanum? | 0) Halland / 1) Dalsland / 2) Västergötland / 3) Bohuslän
+geo-0067 [Svenska landskap] I vilket landskap ligger Örebro? | 0) Värmland / 1) Södermanland / 2) Närke / 3) Västmanland
+geo-0068 [Smeknamn] Vilket landskap brukar kallas Sveriges trädgård? | 0) Halland / 1) Blekinge / 2) Skåne / 3) Öland
+geo-0069 [Svenska landskap] I vilket landskap ligger Borås? | 0) Småland / 1) Västergötland / 2) Dalsland / 3) Halland
+geo-0070 [Svenska öar] Vilken svensk ö ligger mitt i Öresund? | 0) Ven / 1) Saltholm / 2) Peberholm / 3) Amager
+geo-0071 [Sevärdheter] I vilken by utanför Kiruna byggs Icehotel upp varje vinter? | 0) Jukkasjärvi / 1) Abisko / 2) Karesuando / 3) Vittangi
+geo-0072 [Landmärken] I vilken stad står skyskrapan Turning Torso? | 0) Göteborg / 1) Malmö / 2) Stockholm / 3) Helsingborg
+geo-0073 [Nöjesparker] I vilken stad ligger nöjesparken Liseberg? | 0) Göteborg / 1) Malmö / 2) Stockholm / 3) Uppsala
+geo-0074 [Nöjesparker] På vilken ö i Stockholm ligger Gröna Lund? | 0) Skeppsholmen / 1) Södermalm / 2) Kungsholmen / 3) Djurgården
+geo-0075 [Nöjesparker] I vilken stad i Småland ligger Astrid Lindgrens Värld? | 0) Hultsfred / 1) Vimmerby / 2) Västervik / 3) Eksjö
+geo-0076 [Fjällvärlden] Vilket är Norges högsta berg? | 0) Glittertind / 1) Store Skagastølstind / 2) Galdhøpiggen / 3) Snøhetta
+geo-0077 [Nordiska grannar] Vilket land kallas ofta de tusen sjöarnas land? | 0) Sverige / 1) Finland / 2) Kanada / 3) Estland
+geo-0078 [Nordiska grannar] Till vilket land hör ögruppen Åland? | 0) Estland / 1) Sverige / 2) Danmark / 3) Finland
+geo-0079 [Nordiska grannar] Vad heter Ålands enda stad? | 0) Eckerö / 1) Mariehamn / 2) Kökar / 3) Jomala
+geo-0080 [Nordatlanten] Till vilket rike hör Färöarna? | 0) Danmark / 1) Norge / 2) Island / 3) Storbritannien
+geo-0081 [Nordatlanten] Vad heter Färöarnas huvudstad? | 0) Runavík / 1) Nuuk / 2) Klaksvík / 3) Tórshavn
+geo-0082 [Nordatlanten] Vad heter Grönlands huvudstad? | 0) Nuuk / 1) Ilulissat / 2) Sisimiut / 3) Qaqortoq
+geo-0083 [Glaciärer] Vilken glaciär på Island är Europas största? | 0) Hofsjökull / 1) Mýrdalsjökull / 2) Vatnajökull / 3) Langjökull
+geo-0084 [Ordens ursprung] I vilket land ligger den heta källa som gett namn åt ordet gejser? | 0) USA / 1) Norge / 2) Nya Zeeland / 3) Island
+geo-0085 [Nordiska grannar] Vilket land har överhöghet över ögruppen Svalbard? | 0) Danmark / 1) Island / 2) Norge / 3) Ryssland
+geo-0086 [Ytterlighetspunkter] På vilken ö ligger Nordkap? | 0) Hinnøya / 1) Sørøya / 2) Senja / 3) Magerøya
+geo-0087 [Danmark] På vilka två öar ligger Köpenhamn? | 0) Amager och Saltholm / 1) Själland och Amager / 2) Själland och Fyn / 3) Fyn och Lolland
+geo-0088 [Danska öar] Vilken dansk ö ligger i Östersjön sydost om Skåne? | 0) Fyn / 1) Møn / 2) Bornholm / 3) Lolland
+geo-0089 [Fjordar] Vilken är Norges längsta fjord? | 0) Geirangerfjorden / 1) Oslofjorden / 2) Hardangerfjorden / 3) Sognefjorden
+geo-0090 [Finland] Vad heter den finska staden Turku på svenska? | 0) Björneborg / 1) Uleåborg / 2) Åbo / 3) Tammerfors
+geo-0091 [Insjöar] Vilken är Finlands största sjö? | 0) Enare träsk / 1) Ladoga / 2) Päijänne / 3) Saimen
+geo-0092 [Världsarv] I vilken norsk stad finns den gamla hamnbebyggelsen Bryggen? | 0) Stavanger / 1) Trondheim / 2) Bergen / 3) Ålesund
+geo-0093 [Vulkaner] Vilken isländsk vulkan störde flygtrafiken i Europa vid utbrottet 2010? | 0) Katla / 1) Eyjafjallajökull / 2) Grímsvötn / 3) Hekla
+geo-0094 [Danmark] Vid vilken dansk stad ligger udden Grenen, där Kattegatt möter Skagerrak? | 0) Frederikshavn / 1) Skagen / 2) Aalborg / 3) Hirtshals
+geo-0095 [Valutor] Vilket nordiskt land har euro som valuta? | 0) Finland / 1) Norge / 2) Danmark / 3) Island
+geo-0096 [Nordiska flaggor] Vilket nordiskt land har en blå flagga med ett rött kors med vit kant? | 0) Danmark / 1) Norge / 2) Finland / 3) Island
+geo-0097 [Nordiska flaggor] Vad kallas Danmarks flagga? | 0) Dannebrog / 1) Dansborg / 2) Danevirke / 3) Danebod
+geo-0098 [Nordiska flaggor] Vilket land har ett blått kors på vit botten i sin flagga? | 0) Island / 1) Skottland / 2) Grekland / 3) Finland
+geo-0099 [Östersjön] Vad heter den innersta, nordligaste delen av Bottniska viken? | 0) Bottenhavet / 1) Finska viken / 2) Bottenviken / 3) Ålands hav
+geo-0100 [Finland] Vilken finsk stad ligger mitt emot Umeå på andra sidan Kvarken? | 0) Vasa / 1) Karleby / 2) Uleåborg / 3) Björneborg
+geo-0101 [Fjällvärlden] På vilket fjäll ligger Finlands högsta punkt? | 0) Halti / 1) Ylläs / 2) Pallastunturi / 3) Saana
+geo-0102 [Fjordar] Vid vilken fjord ligger klippan Preikestolen? | 0) Hardangerfjorden / 1) Lysefjorden / 2) Sognefjorden / 3) Geirangerfjorden
+geo-0103 [Landmärken] I vilken stad sitter statyn Den lilla sjöjungfrun? | 0) Odense / 1) Köpenhamn / 2) Helsingfors / 3) Oslo
+geo-0104 [Nordiska grannar] I vilken stad ligger backen Holmenkollen? | 0) Oslo / 1) Lillehammer / 2) Trondheim / 3) Bergen
+geo-0105 [Världsarv] Utanför vilken stad ligger sjöfästningen Sveaborg? | 0) Sankt Petersburg / 1) Helsingfors / 2) Tallinn / 3) Åbo
+geo-0106 [Resmål] I vilket land ligger badet Blå lagunen? | 0) Färöarna / 1) Norge / 2) Grönland / 3) Island
+geo-0107 [Huvudstäder] Vilken av dessa huvudstäder ligger längst norrut? | 0) Oslo / 1) Helsingfors / 2) Reykjavik / 3) Tallinn
+geo-0108 [Danmark] Vilken halvö utgör Danmarks fastland? | 0) Jylland / 1) Fyn / 2) Skåne / 3) Själland
+geo-0109 [Huvudstäder] Vad heter Brasiliens huvudstad? | 0) Salvador / 1) São Paulo / 2) Rio de Janeiro / 3) Brasília
+geo-0110 [Huvudstäder] Vad heter Nya Zeelands huvudstad? | 0) Wellington / 1) Dunedin / 2) Christchurch / 3) Auckland
+geo-0111 [Afrikanska städer] Vad heter Marockos huvudstad? | 0) Tanger / 1) Casablanca / 2) Fès / 3) Rabat
+geo-0112 [Afrikanska städer] Vad heter Nigerias huvudstad? | 0) Ibadan / 1) Kano / 2) Lagos / 3) Abuja
+geo-0113 [Asiatiska städer] Vad heter Pakistans huvudstad? | 0) Karachi / 1) Peshawar / 2) Islamabad / 3) Lahore
+geo-0114 [Asiatiska städer] Vad heter Myanmars huvudstad? | 0) Bago / 1) Naypyidaw / 2) Rangoon / 3) Mandalay
+geo-0115 [Afrikanska städer] Vad heter Etiopiens huvudstad? | 0) Asmara / 1) Addis Abeba / 2) Mogadishu / 3) Khartoum
+geo-0116 [Europas huvudstäder] Vad heter Sloveniens huvudstad? | 0) Bratislava / 1) Maribor / 2) Zagreb / 3) Ljubljana
+geo-0117 [Regeringsstäder] I vilken nederländsk stad har parlamentet sitt säte? | 0) Utrecht / 1) Amsterdam / 2) Rotterdam / 3) Haag
+geo-0118 [Europas huvudstäder] Vad heter Georgiens huvudstad? | 0) Baku / 1) Jerevan / 2) Tbilisi / 3) Batumi
+geo-0119 [Sydamerika] Vad heter Paraguays huvudstad? | 0) Montevideo / 1) Asunción / 2) Ciudad del Este / 3) Sucre
+geo-0120 [Europas huvudstäder] Vad heter Wales huvudstad? | 0) Swansea / 1) Bristol / 2) Wrexham / 3) Cardiff
+geo-0121 [Europas floder] Vilken är Europas längsta flod? | 0) Volga / 1) Rhen / 2) Donau / 3) Dnepr
+geo-0122 [Stora floder] Vilken är världens mest vattenrika flod? | 0) Nilen / 1) Amazonfloden / 2) Mississippifloden / 3) Kongofloden
+geo-0123 [Europas floder] Vilken flod rinner genom London? | 0) Severn / 1) Themsen / 2) Trent / 3) Avon
+geo-0124 [Europas floder] Vilken flod mynnar i Tyrrenska havet utanför Rom? | 0) Arno / 1) Adige / 2) Tibern / 3) Po
+geo-0125 [Europas floder] Vid vilken flod ligger Köln? | 0) Rhen / 1) Elbe / 2) Main / 3) Mosel
+geo-0126 [Stora floder] Vid vilken flod ligger den heliga staden Varanasi? | 0) Yamuna / 1) Brahmaputra / 2) Ganges / 3) Indus
+geo-0127 [Stora floder] Vilken är Asiens längsta flod? | 0) Mekong / 1) Indus / 2) Gula floden / 3) Yangtze
+geo-0128 [Vattenfall] I vilken flod ligger Victoriafallen? | 0) Limpopo / 1) Oranjefloden / 2) Zambezi / 3) Kongofloden
+geo-0129 [Floder] I vilket hav mynnar Donau? | 0) Adriatiska havet / 1) Svarta havet / 2) Egeiska havet / 3) Kaspiska havet
+geo-0130 [Europas floder] Vid vilken flod ligger Prag? | 0) Moldau (Vltava) / 1) Donau / 2) Oder / 3) Elbe
+geo-0131 [Floder] Vid vilken flod ligger Hamburg? | 0) Elbe / 1) Rhen / 2) Oder / 3) Weser
+geo-0132 [Floder] Vilken flod har format Grand Canyon? | 0) Rio Grande / 1) Mississippifloden / 2) Snake River / 3) Coloradofloden
+geo-0133 [Stora floder] Vilken flod räknas som världens djupaste? | 0) Nilen / 1) Mekong / 2) Kongofloden / 3) Amazonfloden
+geo-0134 [Stora floder] Vid vilken flod ligger Bagdad? | 0) Jordan / 1) Shatt al-Arab / 2) Eufrat / 3) Tigris
+geo-0135 [Insjöar] Vilken är världens till ytan största sjö? | 0) Kaspiska havet / 1) Bajkalsjön / 2) Victoriasjön / 3) Övre sjön
+geo-0136 [Sjöar i världen] Vilken är världens djupaste sjö? | 0) Tanganyikasjön / 1) Titicacasjön / 2) Kaspiska havet / 3) Bajkalsjön
+geo-0137 [Insjöar] Vilken är Afrikas största sjö? | 0) Victoriasjön / 1) Tanganyikasjön / 2) Tchadsjön / 3) Malawisjön
+geo-0138 [Sjöar i världen] Vilka två länder delar på Titicacasjön? | 0) Chile och Bolivia / 1) Peru och Bolivia / 2) Peru och Ecuador / 3) Bolivia och Paraguay
+geo-0139 [Jorden runt] Vilken sjö ligger vid den lägsta punkten på jordens landyta? | 0) Döda havet / 1) Genesarets sjö / 2) Kaspiska havet / 3) Assalsjön
+geo-0140 [Sjöar i världen] Vilken sjö är Storbritanniens näst djupaste, efter Loch Morar? | 0) Loch Lomond / 1) Loch Ness / 2) Windermere / 3) Lough Neagh
+geo-0141 [Insjöar] Vilken är den största av de stora sjöarna i Nordamerika? | 0) Michigansjön / 1) Eriesjön / 2) Övre sjön / 3) Huronsjön
+geo-0142 [Insjöar] Vilken är Europas största sjö? | 0) Ladoga / 1) Saimen / 2) Vänern / 3) Onega
+geo-0143 [Sjöar i världen] I vilket land ligger sjön Balaton? | 0) Österrike / 1) Ungern / 2) Slovakien / 3) Kroatien
+geo-0144 [Sjöar i världen] Vilken är Italiens största sjö? | 0) Trasimenosjön / 1) Lago Maggiore / 2) Comosjön / 3) Gardasjön
+geo-0145 [Sjöar i världen] Vilken sjö i Centralasien har krympt kraftigt sedan 1960-talet? | 0) Aralsjön / 1) Issyk-Kul / 2) Balchasjsjön / 3) Kaspiska havet
+geo-0146 [Höga berg] I vilket land ligger Kilimanjaro? | 0) Uganda / 1) Tanzania / 2) Kenya / 3) Etiopien
+geo-0147 [Höga berg] Vilket är Alpernas högsta berg? | 0) Großglockner / 1) Matterhorn / 2) Eiger / 3) Mont Blanc
+geo-0148 [Höga berg] Vilket är det högsta berget på den amerikanska dubbelkontinenten? | 0) Chimborazo / 1) Denali / 2) Huascarán / 3) Aconcagua
+geo-0149 [Höga berg] Vilket är jordens näst högsta berg? | 0) Lhotse / 1) K2 / 2) Kangchenjunga / 3) Makalu
+geo-0150 [Bergstoppar] Vilket är Japans högsta berg? | 0) Asahi / 1) Ontake / 2) Aso / 3) Fuji
+geo-0151 [Bergstoppar] Vilket är Greklands högsta berg? | 0) Ida / 1) Athos / 2) Parnassos / 3) Olympos
+geo-0152 [Bergskedjor] Vilken bergskedja i Ryssland, som löper från norr till söder, brukar räknas som gräns mellan Europa och Asien? | 0) Uralbergen / 1) Karpaterna / 2) Altaj / 3) Tianshan
+geo-0153 [Bergskedjor] I vilken världsdel ligger Atlasbergen? | 0) Asien / 1) Europa / 2) Sydamerika / 3) Afrika
+geo-0154 [Bergskedjor] Vilken är världens längsta bergskedja på land? | 0) Uralbergen / 1) Himalaya / 2) Anderna / 3) Klippiga bergen
+geo-0155 [Vulkaner] Vilken vulkan begravde Pompeji år 79? | 0) Etna / 1) Vesuvius / 2) Vulcano / 3) Stromboli
+geo-0156 [Kända öar] Till vilket land hör Korsika? | 0) Italien / 1) Grekland / 2) Frankrike / 3) Spanien
+geo-0157 [Semesteröar] Till vilken ögrupp hör Mallorca? | 0) Balearerna / 1) Kanarieöarna / 2) Azorerna / 3) Kykladerna
+geo-0158 [Semesteröar] Vilken är Greklands största ö? | 0) Korfu / 1) Rhodos / 2) Kreta / 3) Euboia
+geo-0159 [Stora öar] Vilken stor ö ligger i Indiska oceanen öster om södra Afrika? | 0) Madagaskar / 1) Zanzibar / 2) Sri Lanka / 3) Mauritius
+geo-0160 [Stora öar] Vilket land ligger helt och hållet på ön Borneo? | 0) Brunei / 1) Filippinerna / 2) Östtimor / 3) Singapore
+geo-0161 [Kända öar] Till vilket land hör Galápagosöarna? | 0) Ecuador / 1) Colombia / 2) Chile / 3) Peru
+geo-0162 [Kända öar] Till vilket land hör Påskön? | 0) Chile / 1) Peru / 2) Frankrike / 3) Ecuador
+geo-0163 [Semesteröar] I vilket land ligger ön Bali? | 0) Filippinerna / 1) Indonesien / 2) Malaysia / 3) Thailand
+geo-0164 [Stora öar] Vilken är Karibiens största ö? | 0) Hispaniola / 1) Jamaica / 2) Puerto Rico / 3) Kuba
+geo-0165 [Stora öar] Vilken är Japans största ö? | 0) Shikoku / 1) Hokkaidō / 2) Honshū / 3) Kyūshū
+geo-0166 [Stora öar] Vilken är världens näst största ö? | 0) Sumatra / 1) Nya Guinea / 2) Borneo / 3) Madagaskar
+geo-0167 [Grannländer] Vilket land delar ön Hispaniola med Dominikanska republiken? | 0) Jamaica / 1) Puerto Rico / 2) Haiti / 3) Kuba
+geo-0168 [Kanaler] Vilka två hav förbinds av Suezkanalen? | 0) Medelhavet och Svarta havet / 1) Röda havet och Arabiska havet / 2) Medelhavet och Röda havet / 3) Atlanten och Medelhavet
+geo-0169 [Världshaven] Vilket är jordens största världshav? | 0) Indiska oceanen / 1) Atlanten / 2) Stilla havet / 3) Södra ishavet
+geo-0170 [Världshaven] Vad heter världshavens djupaste kända ställe? | 0) Javagraven / 1) Marianergraven / 2) Tongagraven / 3) Puerto Rico-graven
+geo-0171 [Sund] Vilket sund förbinder Atlanten med Medelhavet? | 0) Gibraltar sund / 1) Messinasundet / 2) Dardanellerna / 3) Bosporen
+geo-0172 [Sund] Vilket sund delar Istanbul i en europeisk och en asiatisk del? | 0) Dardanellerna / 1) Bosporen / 2) Hormuzsundet / 3) Gibraltar sund
+geo-0173 [Sund] Vilket sund skiljer Asien från Nordamerika? | 0) Davis sund / 1) Berings sund / 2) Hudsonsundet / 3) Magellans sund
+geo-0174 [Världshaven] Vilket hav i norra Atlanten avgränsas av fyra havsströmmar i stället för av kuster? | 0) Labradorhavet / 1) Karibiska havet / 2) Sargassohavet / 3) Norska havet
+geo-0175 [Världshaven] Vilket hav ligger mellan Italien och Kroatien? | 0) Liguriska havet / 1) Adriatiska havet / 2) Egeiska havet / 3) Tyrrenska havet
+geo-0176 [Världshaven] Vilken havsström har stor betydelse för det milda klimatet i Västeuropa? | 0) Humboldtströmmen / 1) Golfströmmen / 2) Labradorströmmen / 3) Kuroshio
+geo-0177 [Uddar] I vilket land ligger Godahoppsudden? | 0) Chile / 1) Namibia / 2) Sydafrika / 3) Australien
+geo-0178 [Uddar] Vilken udde söder om Eldslandet är en av Sydamerikas sydligaste punkter? | 0) Kap Finisterre / 1) Kap Verde / 2) Kap Horn / 3) Godahoppsudden
+geo-0179 [Sund] Vilket sund skiljer Sydamerikas fastland från Eldslandet? | 0) Beaglekanalen / 1) Drakesundet / 2) Berings sund / 3) Magellans sund
+geo-0180 [Öknar] Vilken är jordens största öken utanför polarområdena? | 0) Gobiöknen / 1) Arabiska öknen / 2) Sahara / 3) Kalahariöknen
+geo-0181 [Öknar] Gobiöknen ligger i Kina och vilket annat land? | 0) Nepal / 1) Kazakstan / 2) Ryssland / 3) Mongoliet
+geo-0182 [Sand och sten] Vilket land har fått sitt namn efter öknen längs sin kust? | 0) Angola / 1) Botswana / 2) Namibia / 3) Mauretanien
+geo-0183 [Sand och sten] På vilken halvö ligger öknen Rub al-Khali? | 0) Arabiska halvön / 1) Anatolien / 2) Iberiska halvön / 3) Sinaihalvön
+geo-0184 [Öknar] Över de centrala och västra delarna av vilket land breder Kalahariöknen ut sig? | 0) Nigeria / 1) Botswana / 2) Kenya / 3) Tanzania
+geo-0185 [Inneslutna länder] Vilket land är helt omgivet av Sydafrika? | 0) Eswatini / 1) Botswana / 2) Lesotho / 3) Malawi
+geo-0186 [Inneslutna länder] Vilket land omger San Marino helt? | 0) Italien / 1) Schweiz / 2) Österrike / 3) Frankrike
+geo-0187 [Småstater] Vilket är världens till ytan minsta självständiga stat? | 0) San Marino / 1) Vatikanstaten / 2) Liechtenstein / 3) Monaco
+geo-0188 [Småstater] Mellan vilka två länder ligger Liechtenstein? | 0) Schweiz och Italien / 1) Tyskland och Schweiz / 2) Österrike och Tyskland / 3) Schweiz och Österrike
+geo-0189 [Småstater] Vilket litet land ligger i Pyrenéerna mellan Spanien och Frankrike? | 0) San Marino / 1) Andorra / 2) Monaco / 3) Liechtenstein
+geo-0190 [Utan kust] Vilket av dessa sydamerikanska länder saknar kust? | 0) Uruguay / 1) Peru / 2) Paraguay / 3) Ecuador
+geo-0191 [Utan kust] Vilket är världens största land utan kust? | 0) Tchad / 1) Mongoliet / 2) Bolivia / 3) Kazakstan
+geo-0192 [Landsnamn] Efter vad har Brasilien fått sitt namn? | 0) Ett helgon / 1) En bergskedja / 2) Ett träslag / 3) En flod
+geo-0193 [Inneslutna länder] Vilket land omsluter Gambia nästan helt? | 0) Mauretanien / 1) Guinea / 2) Senegal / 3) Mali
+geo-0194 [Grannländer] Vilket är Portugals enda grannland? | 0) Andorra / 1) Frankrike / 2) Spanien / 3) Marocko
+geo-0195 [Landsnamn] Vilket land har fått sitt namn efter ekvatorn? | 0) Colombia / 1) Kenya / 2) Gabon / 3) Ecuador
+geo-0196 [Landsnamn] Vilket land har fått sitt namn efter det latinska ordet för silver? | 0) Bolivia / 1) Argentina / 2) Uruguay / 3) Chile
+geo-0197 [Jorden runt] Genom vilken stadsdel i London går nollmeridianen? | 0) Westminster / 1) Camden / 2) Greenwich / 3) Chelsea
+geo-0198 [Östersjön] Till vilket land hör exklaven Kaliningrad vid Östersjön? | 0) Litauen / 1) Polen / 2) Belarus / 3) Ryssland
+geo-0199 [Delstater] Vilken är USA:s till ytan största delstat? | 0) Texas / 1) Kalifornien / 2) Alaska / 3) Montana
+geo-0200 [Delstater] Vilken är USA:s till ytan minsta delstat? | 0) Delaware / 1) Vermont / 2) Connecticut / 3) Rhode Island
+geo-0201 [Delstat och provins] I vilken australisk delstat ligger Sydney? | 0) Victoria / 1) Queensland / 2) Western Australia / 3) New South Wales
+geo-0202 [Australien] Vilket annat namn har den stora sandstensklippan Uluru i Australien? | 0) Wave Rock / 1) Hanging Rock / 2) Ayers Rock / 3) Castle Rock
+geo-0203 [Australien] Utanför vilket lands kust ligger Stora barriärrevet? | 0) Australien / 1) Filippinerna / 2) Indonesien / 3) Nya Zeeland
+geo-0204 [Delstat och provins] I vilken kanadensisk provins är franska det enda officiella språket? | 0) New Brunswick / 1) Québec / 2) Ontario / 3) Manitoba
+geo-0205 [Delstat och provins] I vilken tysk delstat ligger München? | 0) Hessen / 1) Sachsen / 2) Baden-Württemberg / 3) Bayern
+geo-0206 [Ute i världen] I vilken italiensk region ligger Florens? | 0) Toscana / 1) Emilia-Romagna / 2) Umbrien / 3) Lombardiet
+geo-0207 [Delstater] Hur många delstater har USA? | 0) 52 / 1) 50 / 2) 51 / 3) 48
+geo-0208 [Delstat och provins] Hur många förbundsländer består Tyskland av? | 0) 16 / 1) 18 / 2) 14 / 3) 12
+geo-0209 [Afrika] Vilket är Afrikas till ytan största land? | 0) Libyen / 1) Sudan / 2) Algeriet / 3) Kongo-Kinshasa
+geo-0210 [Jorden runt] Vilken är jordens minsta kontinent? | 0) Antarktis / 1) Sydamerika / 2) Europa / 3) Australien
+geo-0211 [Forntida platser] I vilket land ligger inkastaden Machu Picchu? | 0) Bolivia / 1) Chile / 2) Ecuador / 3) Peru
+geo-0212 [Forntida platser] I vilket land ligger klippstaden Petra? | 0) Egypten / 1) Libanon / 2) Syrien / 3) Jordanien
+geo-0213 [Sevärdheter] I vilken indisk stad ligger Taj Mahal? | 0) Mumbai / 1) Delhi / 2) Agra / 3) Jaipur
+geo-0214 [Forntida platser] I vilket land ligger mayastaden Chichén Itzá? | 0) Mexiko / 1) Honduras / 2) Peru / 3) Guatemala
+geo-0215 [Sevärdheter] I vilken spansk stad ligger palatset Alhambra? | 0) Granada / 1) Sevilla / 2) Toledo / 3) Córdoba
+geo-0216 [Kända byggnader] I vilket land ligger sagoslottet Neuschwanstein? | 0) Schweiz / 1) Tyskland / 2) Österrike / 3) Frankrike
+geo-0217 [Kända broar] I vilken amerikansk delstat ligger Golden Gate-bron? | 0) New York / 1) Washington / 2) Oregon / 3) Kalifornien
+geo-0218 [Landmärken] I vilken stad står Kristusstatyn på berget Corcovado? | 0) Buenos Aires / 1) Rio de Janeiro / 2) São Paulo / 3) Lissabon
+geo-0219 [Kända byggnader] I vilken stad står skyskrapan Burj Khalifa? | 0) Riyadh / 1) Dubai / 2) Doha / 3) Abu Dhabi
+geo-0220 [Sevärdheter] I vilken fransk region ligger klosterön Mont-Saint-Michel? | 0) Provence / 1) Normandie / 2) Aquitaine / 3) Bretagne
+geo-0221 [Kända byggnader] I vilken stad ligger Hagia Sofia? | 0) Istanbul / 1) Aten / 2) Rom / 3) Ankara
+geo-0222 [Forntida platser] I vilket land ligger tempelanläggningen Abu Simbel? | 0) Jordanien / 1) Sudan / 2) Egypten / 3) Libyen
+geo-0223 [Landmärken] I vilken delstat finns presidentmonumentet Mount Rushmore? | 0) Montana / 1) South Dakota / 2) Colorado / 3) Wyoming
+geo-0224 [Nationalparker] I vilket land ligger nationalparken Serengeti? | 0) Namibia / 1) Tanzania / 2) Botswana / 3) Zambia
+geo-0225 [Semesteröar] Till vilket land hör ön Bora Bora? | 0) Frankrike / 1) Nya Zeeland / 2) USA / 3) Australien
+geo-0226 [Kända byggnader] I vilken stad står Atomium? | 0) Bryssel / 1) Luxemburg / 2) Antwerpen / 3) Amsterdam
+geo-0227 [Kända byggnader] I vilken stad står operahuset som ritades av dansken Jørn Utzon? | 0) Sydney / 1) Melbourne / 2) Köpenhamn / 3) Auckland
+geo-0228 [Asien runt] I vilket land ligger Ha Long-bukten? | 0) Vietnam / 1) Filippinerna / 2) Thailand / 3) Kambodja
+geo-0229 [Vattenfall] I vilket land ligger Angelfallen, världens högsta vattenfall? | 0) Brasilien / 1) Venezuela / 2) Guyana / 3) Colombia
+geo-0230 [Ute i världen] Vilken italiensk stad är byggd på över hundra små öar i en lagun? | 0) Venedig / 1) Genua / 2) Trieste / 3) Neapel
+geo-0231 [Udda flaggor] Vilket land har världens enda nationsflagga som inte är en fyrhörning? | 0) Schweiz / 1) Bhutan / 2) Nepal / 3) Sri Lanka
+geo-0232 [Udda flaggor] Vilket träd finns på Libanons flagga? | 0) Ceder / 1) Ek / 2) Olivträd / 3) Palm
+geo-0233 [Flaggor] Vilket land har orden Ordem e Progresso på flaggan? | 0) Brasilien / 1) Angola / 2) Portugal / 3) Moçambique
+geo-0234 [Flaggor] Hur många ränder har USA:s flagga? | 0) 15 / 1) 11 / 2) 50 / 3) 13
+geo-0235 [Flaggor] Vilken fågel finns på Mexikos flagga? | 0) Kolibri / 1) Kondor / 2) Örn / 3) Papegoja
+geo-0236 [Flaggor] Vilket djur finns på Wales flagga? | 0) En örn / 1) Ett lejon / 2) En drake / 3) En enhörning
+geo-0237 [Udda flaggor] Vilket land har en karta över sin ö på flaggan? | 0) Malta / 1) Island / 2) Cypern / 3) Jamaica
+geo-0238 [Udda flaggor] Vilken stjärnbild finns på både Australiens och Nya Zeelands flaggor? | 0) Kassiopeja / 1) Orion / 2) Södra korset / 3) Karlavagnen
+geo-0239 [Pengar i världen] Vad heter Indiens valuta? | 0) Taka / 1) Rupie / 2) Rial / 3) Dinar
+geo-0240 [Pengar i världen] Vad heter Sydafrikas valuta? | 0) Shilling / 1) Kwacha / 2) Rand / 3) Naira
+geo-0241 [Valutor] Vad heter Brasiliens valuta? | 0) Peso / 1) Real / 2) Escudo / 3) Sucre
+geo-0242 [Pengar i världen] Vad heter Thailands valuta? | 0) Ringgit / 1) Kip / 2) Dong / 3) Baht
+geo-0243 [Smeknamn] Vilken stad kallas den eviga staden? | 0) Rom / 1) Aten / 2) Jerusalem / 3) Paris
+geo-0244 [Smeknamn] Vilken stad har smeknamnet The Big Apple? | 0) Chicago / 1) Boston / 2) Los Angeles / 3) New York
+geo-0245 [Nordamerika] Vid vilken av de stora sjöarna i Nordamerika ligger Chicago? | 0) Ontariosjön / 1) Övre sjön / 2) Eriesjön / 3) Michigansjön
+geo-0246 [Nationalparker] I vilken kommun ligger Sareks nationalpark? | 0) Jokkmokk / 1) Gällivare / 2) Kiruna / 3) Arjeplog
+geo-0247 [Jorden runt] Norr om vilken linje kan man se midnattssol på norra halvklotet? | 0) Ekvatorn / 1) Norra polcirkeln / 2) Nollmeridianen / 3) Kräftans vändkrets
+geo-0248 [Kanaler] Hur många slussar har Göta kanal? | 0) 58 / 1) 78 / 2) 108 / 3) 38
+geo-0249 [Svenska vatten] Vid vilken ort mynnar Dalälven ut i Bottenhavet? | 0) Hudiksvall / 1) Söderhamn / 2) Gävle / 3) Skutskär
+geo-0250 [Ytterlighetspunkter] Vad heter Grönlands nordligaste punkt? | 0) Kap Brewster / 1) Kap Farvel / 2) Kap York / 3) Kap Morris Jesup
+geo-0251 [Finland] Vilket havsområde ligger mellan Finland och Estland? | 0) Finska viken / 1) Bottenhavet / 2) Ålands hav / 3) Rigabukten
+geo-0252 [Huvudorter] Vad heter Madeiras huvudstad? | 0) Câmara de Lobos / 1) Ponta Delgada / 2) Porto Santo / 3) Funchal
+geo-0253 [Delstater] Vad heter Alaskas huvudstad? | 0) Sitka / 1) Anchorage / 2) Juneau / 3) Fairbanks
+geo-0254 [Delstater] I vilken delstat ligger Grand Canyon? | 0) Utah / 1) Nevada / 2) New Mexico / 3) Arizona
+geo-0255 [Vattenfall] Vilket är det största av de tre Niagarafallen? | 0) Hästskofallen / 1) Brudslöjefallen / 2) Regnbågsfallen / 3) Amerikanska fallen
+geo-0256 [Italien runt] I vilken italiensk region låg den romerska staden Pompeji? | 0) Toscana / 1) Lazio / 2) Kampanien / 3) Apulien
+geo-0257 [Sydamerika] Vilket näs förbinder Nordamerika med Sydamerika? | 0) Korintiska näset / 1) Karelska näset / 2) Panamanäset / 3) Tehuantepecnäset
+geo-0258 [Floder] Vilken flod rinner genom Florens? | 0) Tibern / 1) Arno / 2) Po / 3) Adige
+geo-0259 [Danska öar] Vad heter Bornholms centralort? | 0) Rønne / 1) Svaneke / 2) Nexø / 3) Gudhjem
+geo-0260 [Nordatlanten] Av hur många större öar består Färöarna? | 0) 12 / 1) 24 / 2) 18 / 3) 7
+geo-0261 [Jorden runt] I vilken dalsänka finns Nordamerikas lägsta punkt? | 0) Yosemite Valley / 1) Monument Valley / 2) Death Valley / 3) Grand Canyon
+geo-0262 [Floder] Vilken flod rinner genom Warszawa? | 0) Wisła / 1) Bug / 2) Warta / 3) Oder
+geo-0263 [Asiatiska städer] Vid vilken flod ligger Hanoi? | 0) Mekong / 1) Saigonfloden / 2) Röda floden / 3) Parfymfloden
+geo-0264 [Karibien] Till vilken ögrupp hör Hispaniola? | 0) Bahamas / 1) Små Antillerna / 2) Stora Antillerna / 3) Jungfruöarna
+his-0001 [Antiken] Vilken romersk stad begravdes vid Vesuvius utbrott år 79? | 0) Paestum / 1) Pompeji / 2) Neapel / 3) Ostia
+his-0002 [Vikingatiden] Vilken vikingatida handelsplats låg på Björkö i Mälaren? | 0) Sigtuna / 1) Uppsala / 2) Hedeby / 3) Birka
+his-0003 [Andra världskriget] Vilket år tog andra världskriget slut? | 0) 1944 / 1) 1946 / 2) 1939 / 3) 1945
+his-0004 [Svenska kungar] Vilket år valdes Gustav Vasa till kung? | 0) 1523 / 1) 1611 / 2) 1560 / 3) 1520
+his-0005 [Kalla kriget] Vilket år föll Berlinmuren? | 0) 1991 / 1) 1989 / 2) 1987 / 3) 1990
+his-0006 [Upptäcktsresor] Vilket år nådde Columbus Amerika? | 0) 1498 / 1) 1492 / 2) 1488 / 3) 1519
+his-0007 [Stormaktstiden] Vilket regalskepp sjönk på sin jungfrufärd i Stockholm 1628? | 0) Vasa / 1) Kronan / 2) Svärdet / 3) Äpplet
+his-0008 [Franska revolutionen] Vilket fängelse i Paris stormades den 14 juli 1789? | 0) Temple / 1) Bastiljen / 2) Conciergeriet / 3) Louvren
+his-0009 [Faraoner] Vilken faraos grav upptäcktes av Howard Carter 1922? | 0) Akhenaton / 1) Tutankhamon / 2) Cheops / 3) Ramses II
+his-0010 [Svensk 1900-talshistoria] Vilket år gick Sverige över till högertrafik? | 0) 1959 / 1) 1971 / 2) 1967 / 3) 1963
+his-0011 [Romarriket] Vem mördades i den romerska senaten år 44 f.Kr.? | 0) Caligula / 1) Augustus / 2) Nero / 3) Julius Caesar
+his-0012 [Medeltiden] Vilken pandemi drabbade Europa hårt i mitten av 1300-talet? | 0) Spanska sjukan / 1) Digerdöden / 2) Koleran / 3) Smittkoppor
+his-0013 [Trettioåriga kriget] Vilken svensk kung stupade vid Lützen 1632? | 0) Karl X Gustav / 1) Gustav II Adolf / 2) Karl XII / 3) Gustav Vasa
+his-0014 [Industrialisering] I vilket land började den industriella revolutionen? | 0) Storbritannien / 1) USA / 2) Tyskland / 3) Frankrike
+his-0015 [Karl XII] Vid vilken norsk fästning dödades Karl XII 1718? | 0) Kongsvinger / 1) Akershus / 2) Bergenhus / 3) Fredriksten
+his-0016 [Fartyg] Vilket år sjönk Titanic? | 0) 1914 / 1) 1921 / 2) 1905 / 3) 1912
+his-0017 [Första världskriget] Mellan vilka år pågick första världskriget? | 0) 1914–1918 / 1) 1912–1916 / 2) 1915–1918 / 3) 1914–1919
+his-0018 [Uppfinnare] Vilken svensk uppfann dynamiten? | 0) John Ericsson / 1) Gustaf de Laval / 2) Anders Celsius / 3) Alfred Nobel
+his-0019 [Pyramider] Vid vilken stad ligger de stora pyramiderna? | 0) Aswan / 1) Luxor / 2) Alexandria / 3) Giza
+his-0020 [Antiken] Vilken filosof var Alexander den stores lärare? | 0) Sokrates / 1) Platon / 2) Aristoteles / 3) Pythagoras
+his-0021 [Drottningar] Vilken svensk drottning abdikerade 1654 och flyttade till Rom? | 0) Kristina / 1) Hedvig Eleonora / 2) Lovisa Ulrika / 3) Ulrika Eleonora
+his-0022 [Hansan] Vilken stad räknas som Hansans viktigaste? | 0) Danzig / 1) Hamburg / 2) Bremen / 3) Lübeck
+his-0023 [Revolutioner] Vilket år ägde den ryska oktoberrevolutionen rum? | 0) 1917 / 1) 1905 / 2) 1922 / 3) 1918
+his-0024 [Kungahuset] Vilket år blev Carl XVI Gustaf kung? | 0) 1973 / 1) 1976 / 2) 1968 / 3) 1980
+his-0025 [Trettioåriga kriget] Vilken fred avslutade trettioåriga kriget 1648? | 0) Westfaliska freden / 1) Freden i Utrecht / 2) Freden i Prag / 3) Freden i Roskilde
+his-0026 [Unionstiden] Vilken dansk kung kröntes till svensk kung strax före Stockholms blodbad 1520? | 0) Kristian II / 1) Fredrik I / 2) Kristian IV / 3) Hans
+his-0027 [Stenåldern] I vilken bergskedja hittades den nedfrusna ismannen Ötzi 1991? | 0) Apenninerna / 1) Alperna / 2) Karpaterna / 3) Pyrenéerna
+his-0028 [Grottkonst] I vilket land finns de berömda grottmålningarna i Lascaux? | 0) Italien / 1) Spanien / 2) Portugal / 3) Frankrike
+his-0029 [Unionstiden] Vilken drottning var samregent när Kalmarunionen grundades 1397? | 0) Margareta / 1) Kristina / 2) Filippa / 3) Blanka
+his-0030 [Forntiden] Vilken babylonisk kung är känd för en av världens äldsta lagsamlingar? | 0) Assurbanipal / 1) Sargon / 2) Hammurabi / 3) Nebukadnessar II
+his-0031 [Kina] Nära vilken kinesisk stad finns terrakottaarmén? | 0) Luoyang / 1) Peking / 2) Nanjing / 3) Xi'an
+his-0032 [Fredsslut] Genom vilken fred blev Skåne svenskt 1658? | 0) Freden i Brömsebro / 1) Freden i Roskilde / 2) Westfaliska freden / 3) Freden i Nystad
+his-0033 [Romarriket] Vilket sjöslag 31 f.Kr. förlorade Marcus Antonius och Kleopatra? | 0) Slaget vid Actium / 1) Slaget vid Salamis / 2) Slaget vid Mylae / 3) Slaget vid Lepanto
+his-0034 [Forntida skrift] Vem dechiffrerade hieroglyferna med hjälp av Rosettestenen? | 0) Flinders Petrie / 1) Howard Carter / 2) Heinrich Schliemann / 3) Jean-François Champollion
+his-0035 [Fältslag] Var besegrades Karl XII:s armé av ryssarna 1709? | 0) Narva / 1) Holowczyn / 2) Fraustadt / 3) Poltava
+his-0036 [Romarriket] Vilket år grundades Rom enligt traditionen? | 0) 509 f.Kr. / 1) 44 f.Kr. / 2) 776 f.Kr. / 3) 753 f.Kr.
+his-0037 [Antiken] Vilken kartagisk fältherre gick över Alperna med krigselefanter? | 0) Hamilkar Barkas / 1) Massinissa / 2) Hannibal / 3) Hasdrubal
+his-0038 [Fredsslut] Vilket landområde förlorade Sverige till Ryssland 1809? | 0) Finland / 1) Estland / 2) Ingermanland / 3) Pommern
+his-0039 [Romarriket] Vem ledde det stora slavupproret mot Rom 73–71 f.Kr.? | 0) Arminius / 1) Spartacus / 2) Vercingetorix / 3) Jugurtha
+his-0040 [Grannländer] Vilket år upplöstes unionen mellan Sverige och Norge? | 0) 1814 / 1) 1920 / 2) 1905 / 3) 1917
+his-0041 [Romarriket] Vem var romarrikets förste kejsare? | 0) Nero / 1) Augustus / 2) Julius Caesar / 3) Tiberius
+his-0042 [Romarriket] Vilket år brukar räknas som Västromerska rikets fall? | 0) 395 / 1) 476 / 2) 410 / 3) 527
+his-0043 [Kungahuset] Vilken svensk kung hade tidigare varit fransk marskalk under Napoleon? | 0) Oscar I / 1) Gustav IV Adolf / 2) Karl XIV Johan / 3) Karl XIII
+his-0044 [Imperier] Vilket år erövrades Konstantinopel av osmanerna? | 0) 1389 / 1) 1453 / 2) 1517 / 3) 1204
+his-0045 [Antikens Grekland] Mot vilket folk stred atenarna i slaget vid Marathon 490 f.Kr.? | 0) Spartanerna / 1) Makedonierna / 2) Fenicierna / 3) Perserna
+his-0046 [Rösträtt] Vilket år fick kvinnor för första gången rösta i ett svenskt riksdagsval? | 0) 1921 / 1) 1945 / 2) 1909 / 3) 1919

@@ -1,0 +1,17 @@
+{
+  "name": "klokduell",
+  "private": true,
+  "type": "module",
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "dev": "npm run dev -w @klokduell/web",
+    "dev:worker": "npm run dev -w @klokduell/worker",
+    "build": "npm run typecheck --workspaces --if-present && npm run build --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "questions": "node scripts/sync-questions.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vitest": "~3.2.0"
+  }
+}

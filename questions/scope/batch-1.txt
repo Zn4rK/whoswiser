@@ -1,0 +1,480 @@
+geo-0001 [Geografi] Till vilket land hör ön Madeira? → Portugal
+geo-0002 [Geografi] Vad heter Kanadas huvudstad? → Ottawa
+geo-0003 [Geografi] Vilken flod rinner genom Kairo? → Nilen
+geo-0004 [Geografi] I vilken bergskedja ligger Mount Everest? → Himalaya
+geo-0005 [Geografi] I vilket landskap ligger Kiruna? → Lappland
+geo-0006 [Geografi] Vilken är Sveriges största sjö? → Vänern
+geo-0007 [Geografi] I vilket land ligger staden Marrakech? → Marocko
+geo-0008 [Geografi] I vilket land ligger Atacamaöknen, ett av jordens torraste områden? → Chile
+geo-0009 [Geografi] Vilken stad är huvudstad i Australien? → Canberra
+geo-0010 [Geografi] Vid vilken flod ligger Budapest? → Donau
+geo-0011 [Geografi] Vilket är världens till ytan största land? → Ryssland
+geo-0012 [Geografi] Vilket sund skiljer Helsingborg från Helsingör? → Öresund
+geo-0013 [Geografi] Vad heter Kenyas huvudstad? → Nairobi
+geo-0014 [Geografi] På vilken ö ligger vulkanen Etna? → Sicilien
+geo-0015 [Geografi] Vilken stad kallas rosornas och ruinernas stad? → Visby
+geo-0016 [Geografi] Vilka två hav förbinder Panamakanalen? → Atlanten och Stilla havet
+geo-0017 [Geografi] I vilket land ligger tempelstaden Angkor Wat? → Kambodja
+geo-0018 [Geografi] Vilken är jordens största ö? → Grönland
+geo-0019 [Geografi] Vad heter Sveriges högsta berg? → Kebnekaise
+geo-0020 [Geografi] Vilket är Sveriges till ytan minsta landskap? → Öland
+geo-0021 [Geografi] I vilken stad står Sagrada Família? → Barcelona
+geo-0022 [Geografi] Vilken svensk stad förbinds med Köpenhamn av Öresundsbron? → Malmö
+geo-0023 [Geografi] I vilket land ligger den gamla handelsstaden Timbuktu? → Mali
+geo-0024 [Geografi] Till vilket land hör Kanarieöarna? → Spanien
+geo-0025 [Geografi] Vad heter Polens huvudstad? → Warszawa
+geo-0026 [Geografi] Vad heter Turkiets huvudstad? → Ankara
+geo-0027 [Geografi] Vad heter Vietnams huvudstad? → Hanoi
+geo-0028 [Geografi] Vilken stad är Schweiz förbundsstad och säte för regeringen? → Bern
+geo-0029 [Geografi] Vid gränsen mellan vilka länder ligger Niagarafallen? → USA och Kanada
+geo-0030 [Geografi] Hur många självständiga stater finns det i Sydamerika? → 12
+geo-0031 [Geografi] Vad heter valutan i Japan? → Yen
+geo-0032 [Geografi] Vilken valuta använder man i Schweiz? → Franc
+geo-0033 [Geografi] Vad finns mitt på Kanadas flagga? → Ett lönnlöv
+geo-0034 [Geografi] Vilket land har en flagga med en röd cirkel på vit botten? → Japan
+geo-0035 [Geografi] Vilken älv mynnar i havet vid Göteborg? → Göta älv
+geo-0036 [Geografi] Vid vilken sjö ligger Jönköping? → Vättern
+geo-0037 [Geografi] Vid vilken sjö ligger Västerås? → Mälaren
+geo-0038 [Geografi] Vilken är Sveriges största ö? → Gotland
+geo-0039 [Geografi] Vad heter Sveriges sydligaste udde? → Smygehuk
+geo-0040 [Geografi] Vid Treriksröset möts Sverige, Norge och vilket tredje land? → Finland
+geo-0041 [Geografi] Gränsen mellan Sverige och Norge går från Treriksröset i norr till vilket sund i söder? → Svinesund
+geo-0042 [Geografi] I vilket landskap ligger världsarvet Höga kusten? → Ångermanland
+geo-0043 [Geografi] Vid vilken sjö börjar Göta kanal i väster? → Vänern
+geo-0044 [Geografi] Vilka två älvar förenas och bildar Dalälven? → Öster- och Västerdalälven
+geo-0045 [Geografi] Vilken stad ligger vid Storsjön i Jämtland? → Östersund
+geo-0046 [Geografi] I vilket landskap ligger sjön Siljan? → Dalarna
+geo-0047 [Geografi] Vilken är Sveriges djupaste sjö? → Hornavan
+geo-0048 [Geografi] Hur många landskap är Sverige indelat i? → 25
+geo-0049 [Geografi] I vilket landskap ligger Norrköping? → Östergötland
+geo-0050 [Geografi] Vad heter den stora ö som utgör en del av Göteborg? → Hisingen
+geo-0051 [Geografi] Vilken älv utgör en stor del av gränsen mellan Sverige och Finland? → Torne älv
+geo-0052 [Geografi] I vilket landskap finns skeppssättningen Ales stenar? → Skåne
+geo-0053 [Geografi] Vilket fjäll reser sig över turistorten Åre? → Åreskutan
+geo-0054 [Geografi] Vilken ö nordost om Gotland är känd för sina raukar? → Fårö
+geo-0055 [Geografi] Vad kallas de pelarlika kalkstensformationerna längs Gotlands kuster? → Raukar
+geo-0056 [Geografi] På vilken ö ligger det världsarvslistade Stora alvaret? → Öland
+geo-0057 [Geografi] Vilken stad förbinds med Öland av Ölandsbron? → Kalmar
+geo-0058 [Geografi] Vilken norrländsk stad kallas björkarnas stad? → Umeå
+geo-0059 [Geografi] Vilken är Sveriges fjärde största sjö? → Hjälmaren
+geo-0060 [Geografi] Vilken svensk stads gamla koppargruva blev världsarv 2001? → Falun
+geo-0061 [Geografi] Vilket av Sveriges högsta vattenfall ligger i nordvästra Dalarna? → Njupeskär
+geo-0062 [Geografi] I vilket landskap ligger det så kallade Glasriket? → Småland
+geo-0063 [Geografi] Vilken stad ligger där Klarälven mynnar i Vänern? → Karlstad
+geo-0064 [Geografi] Vilken svensk stad har kallats Lilla London? → Göteborg
+geo-0065 [Geografi] I vilket landskap ligger världsarvet med de dekormålade bondgårdarna? → Hälsingland
+geo-0066 [Geografi] I vilket landskap finns de världsarvslistade hällristningarna i Tanum? → Bohuslän
+geo-0067 [Geografi] I vilket landskap ligger Örebro? → Närke
+geo-0068 [Geografi] Vilket landskap brukar kallas Sveriges trädgård? → Blekinge
+geo-0069 [Geografi] I vilket landskap ligger Borås? → Västergötland
+geo-0070 [Geografi] Vilken svensk ö ligger mitt i Öresund? → Ven
+geo-0071 [Geografi] I vilken by utanför Kiruna byggs Icehotel upp varje vinter? → Jukkasjärvi
+geo-0072 [Geografi] I vilken stad står skyskrapan Turning Torso? → Malmö
+geo-0073 [Geografi] I vilken stad ligger nöjesparken Liseberg? → Göteborg
+geo-0074 [Geografi] På vilken ö i Stockholm ligger Gröna Lund? → Djurgården
+geo-0075 [Geografi] I vilken stad i Småland ligger Astrid Lindgrens Värld? → Vimmerby
+geo-0076 [Geografi] Vilket är Norges högsta berg? → Galdhøpiggen
+geo-0077 [Geografi] Vilket land kallas ofta de tusen sjöarnas land? → Finland
+geo-0078 [Geografi] Till vilket land hör ögruppen Åland? → Finland
+geo-0079 [Geografi] Vad heter Ålands enda stad? → Mariehamn
+geo-0080 [Geografi] Till vilket rike hör Färöarna? → Danmark
+geo-0081 [Geografi] Vad heter Färöarnas huvudstad? → Tórshavn
+geo-0082 [Geografi] Vad heter Grönlands huvudstad? → Nuuk
+geo-0083 [Geografi] Vilken glaciär på Island är Europas största? → Vatnajökull
+geo-0084 [Geografi] I vilket land ligger den heta källa som gett namn åt ordet gejser? → Island
+geo-0085 [Geografi] Vilket land har överhöghet över ögruppen Svalbard? → Norge
+geo-0086 [Geografi] På vilken ö ligger Nordkap? → Magerøya
+geo-0087 [Geografi] På vilka två öar ligger Köpenhamn? → Själland och Amager
+geo-0088 [Geografi] Vilken dansk ö ligger i Östersjön sydost om Skåne? → Bornholm
+geo-0089 [Geografi] Vilken är Norges längsta fjord? → Sognefjorden
+geo-0090 [Geografi] Vad heter den finska staden Turku på svenska? → Åbo
+geo-0091 [Geografi] Vilken är Finlands största sjö? → Saimen
+geo-0092 [Geografi] I vilken norsk stad finns den gamla hamnbebyggelsen Bryggen? → Bergen
+geo-0093 [Geografi] Vilken isländsk vulkan störde flygtrafiken i Europa vid utbrottet 2010? → Eyjafjallajökull
+geo-0094 [Geografi] Vid vilken dansk stad ligger udden Grenen, där Kattegatt möter Skagerrak? → Skagen
+geo-0095 [Geografi] Vilket nordiskt land har euro som valuta? → Finland
+geo-0096 [Geografi] Vilket nordiskt land har en blå flagga med ett rött kors med vit kant? → Island
+geo-0097 [Geografi] Vad kallas Danmarks flagga? → Dannebrog
+geo-0098 [Geografi] Vilket land har ett blått kors på vit botten i sin flagga? → Finland
+geo-0099 [Geografi] Vad heter den innersta, nordligaste delen av Bottniska viken? → Bottenviken
+geo-0100 [Geografi] Vilken finsk stad ligger mitt emot Umeå på andra sidan Kvarken? → Vasa
+geo-0101 [Geografi] På vilket fjäll ligger Finlands högsta punkt? → Halti
+geo-0102 [Geografi] Vid vilken fjord ligger klippan Preikestolen? → Lysefjorden
+geo-0103 [Geografi] I vilken stad sitter statyn Den lilla sjöjungfrun? → Köpenhamn
+geo-0104 [Geografi] I vilken stad ligger backen Holmenkollen? → Oslo
+geo-0105 [Geografi] Utanför vilken stad ligger sjöfästningen Sveaborg? → Helsingfors
+geo-0106 [Geografi] I vilket land ligger badet Blå lagunen? → Island
+geo-0107 [Geografi] Vilken av dessa huvudstäder ligger längst norrut? → Reykjavik
+geo-0108 [Geografi] Vilken halvö utgör Danmarks fastland? → Jylland
+geo-0109 [Geografi] Vad heter Brasiliens huvudstad? → Brasília
+geo-0110 [Geografi] Vad heter Nya Zeelands huvudstad? → Wellington
+geo-0111 [Geografi] Vad heter Marockos huvudstad? → Rabat
+geo-0112 [Geografi] Vad heter Nigerias huvudstad? → Abuja
+geo-0113 [Geografi] Vad heter Pakistans huvudstad? → Islamabad
+geo-0114 [Geografi] Vad heter Myanmars huvudstad? → Naypyidaw
+geo-0115 [Geografi] Vad heter Etiopiens huvudstad? → Addis Abeba
+geo-0116 [Geografi] Vad heter Sloveniens huvudstad? → Ljubljana
+geo-0117 [Geografi] I vilken nederländsk stad har parlamentet sitt säte? → Haag
+geo-0118 [Geografi] Vad heter Georgiens huvudstad? → Tbilisi
+geo-0119 [Geografi] Vad heter Paraguays huvudstad? → Asunción
+geo-0120 [Geografi] Vad heter Wales huvudstad? → Cardiff
+geo-0121 [Geografi] Vilken är Europas längsta flod? → Volga
+geo-0122 [Geografi] Vilken är världens mest vattenrika flod? → Amazonfloden
+geo-0123 [Geografi] Vilken flod rinner genom London? → Themsen
+geo-0124 [Geografi] Vilken flod mynnar i Tyrrenska havet utanför Rom? → Tibern
+geo-0125 [Geografi] Vid vilken flod ligger Köln? → Rhen
+geo-0126 [Geografi] Vid vilken flod ligger den heliga staden Varanasi? → Ganges
+geo-0127 [Geografi] Vilken är Asiens längsta flod? → Yangtze
+geo-0128 [Geografi] I vilken flod ligger Victoriafallen? → Zambezi
+geo-0129 [Geografi] I vilket hav mynnar Donau? → Svarta havet
+geo-0130 [Geografi] Vid vilken flod ligger Prag? → Moldau (Vltava)
+geo-0131 [Geografi] Vid vilken flod ligger Hamburg? → Elbe
+geo-0132 [Geografi] Vilken flod har format Grand Canyon? → Coloradofloden
+geo-0133 [Geografi] Vilken flod räknas som världens djupaste? → Kongofloden
+geo-0134 [Geografi] Vid vilken flod ligger Bagdad? → Tigris
+geo-0135 [Geografi] Vilken är världens till ytan största sjö? → Kaspiska havet
+geo-0136 [Geografi] Vilken är världens djupaste sjö? → Bajkalsjön
+geo-0137 [Geografi] Vilken är Afrikas största sjö? → Victoriasjön
+geo-0138 [Geografi] Vilka två länder delar på Titicacasjön? → Peru och Bolivia
+geo-0139 [Geografi] Vilken sjö ligger vid den lägsta punkten på jordens landyta? → Döda havet
+geo-0140 [Geografi] Vilken sjö är Storbritanniens näst djupaste, efter Loch Morar? → Loch Ness
+geo-0141 [Geografi] Vilken är den största av de stora sjöarna i Nordamerika? → Övre sjön
+geo-0142 [Geografi] Vilken är Europas största sjö? → Ladoga
+geo-0143 [Geografi] I vilket land ligger sjön Balaton? → Ungern
+geo-0144 [Geografi] Vilken är Italiens största sjö? → Gardasjön
+geo-0145 [Geografi] Vilken sjö i Centralasien har krympt kraftigt sedan 1960-talet? → Aralsjön
+geo-0146 [Geografi] I vilket land ligger Kilimanjaro? → Tanzania
+geo-0147 [Geografi] Vilket är Alpernas högsta berg? → Mont Blanc
+geo-0148 [Geografi] Vilket är det högsta berget på den amerikanska dubbelkontinenten? → Aconcagua
+geo-0149 [Geografi] Vilket är jordens näst högsta berg? → K2
+geo-0150 [Geografi] Vilket är Japans högsta berg? → Fuji
+geo-0151 [Geografi] Vilket är Greklands högsta berg? → Olympos
+geo-0152 [Geografi] Vilken bergskedja i Ryssland, som löper från norr till söder, brukar räknas som gräns mellan Europa och Asien? → Uralbergen
+geo-0153 [Geografi] I vilken världsdel ligger Atlasbergen? → Afrika
+geo-0154 [Geografi] Vilken är världens längsta bergskedja på land? → Anderna
+geo-0155 [Geografi] Vilken vulkan begravde Pompeji år 79? → Vesuvius
+geo-0156 [Geografi] Till vilket land hör Korsika? → Frankrike
+geo-0157 [Geografi] Till vilken ögrupp hör Mallorca? → Balearerna
+geo-0158 [Geografi] Vilken är Greklands största ö? → Kreta
+geo-0159 [Geografi] Vilken stor ö ligger i Indiska oceanen öster om södra Afrika? → Madagaskar
+geo-0160 [Geografi] Vilket land ligger helt och hållet på ön Borneo? → Brunei
+geo-0161 [Geografi] Till vilket land hör Galápagosöarna? → Ecuador
+geo-0162 [Geografi] Till vilket land hör Påskön? → Chile
+geo-0163 [Geografi] I vilket land ligger ön Bali? → Indonesien
+geo-0164 [Geografi] Vilken är Karibiens största ö? → Kuba
+geo-0165 [Geografi] Vilken är Japans största ö? → Honshū
+geo-0166 [Geografi] Vilken är världens näst största ö? → Nya Guinea
+geo-0167 [Geografi] Vilket land delar ön Hispaniola med Dominikanska republiken? → Haiti
+geo-0168 [Geografi] Vilka två hav förbinds av Suezkanalen? → Medelhavet och Röda havet
+geo-0169 [Geografi] Vilket är jordens största världshav? → Stilla havet
+geo-0170 [Geografi] Vad heter världshavens djupaste kända ställe? → Marianergraven
+geo-0171 [Geografi] Vilket sund förbinder Atlanten med Medelhavet? → Gibraltar sund
+geo-0172 [Geografi] Vilket sund delar Istanbul i en europeisk och en asiatisk del? → Bosporen
+geo-0173 [Geografi] Vilket sund skiljer Asien från Nordamerika? → Berings sund
+geo-0174 [Geografi] Vilket hav i norra Atlanten avgränsas av fyra havsströmmar i stället för av kuster? → Sargassohavet
+geo-0175 [Geografi] Vilket hav ligger mellan Italien och Kroatien? → Adriatiska havet
+geo-0176 [Geografi] Vilken havsström har stor betydelse för det milda klimatet i Västeuropa? → Golfströmmen
+geo-0177 [Geografi] I vilket land ligger Godahoppsudden? → Sydafrika
+geo-0178 [Geografi] Vilken udde söder om Eldslandet är en av Sydamerikas sydligaste punkter? → Kap Horn
+geo-0179 [Geografi] Vilket sund skiljer Sydamerikas fastland från Eldslandet? → Magellans sund
+geo-0180 [Geografi] Vilken är jordens största öken utanför polarområdena? → Sahara
+geo-0181 [Geografi] Gobiöknen ligger i Kina och vilket annat land? → Mongoliet
+geo-0182 [Geografi] Vilket land har fått sitt namn efter öknen längs sin kust? → Namibia
+geo-0183 [Geografi] På vilken halvö ligger öknen Rub al-Khali? → Arabiska halvön
+geo-0184 [Geografi] Över de centrala och västra delarna av vilket land breder Kalahariöknen ut sig? → Botswana
+geo-0185 [Geografi] Vilket land är helt omgivet av Sydafrika? → Lesotho
+geo-0186 [Geografi] Vilket land omger San Marino helt? → Italien
+geo-0187 [Geografi] Vilket är världens till ytan minsta självständiga stat? → Vatikanstaten
+geo-0188 [Geografi] Mellan vilka två länder ligger Liechtenstein? → Schweiz och Österrike
+geo-0189 [Geografi] Vilket litet land ligger i Pyrenéerna mellan Spanien och Frankrike? → Andorra
+geo-0190 [Geografi] Vilket av dessa sydamerikanska länder saknar kust? → Paraguay
+geo-0191 [Geografi] Vilket är världens största land utan kust? → Kazakstan
+geo-0192 [Geografi] Efter vad har Brasilien fått sitt namn? → Ett träslag
+geo-0193 [Geografi] Vilket land omsluter Gambia nästan helt? → Senegal
+geo-0194 [Geografi] Vilket är Portugals enda grannland? → Spanien
+geo-0195 [Geografi] Vilket land har fått sitt namn efter ekvatorn? → Ecuador
+geo-0196 [Geografi] Vilket land har fått sitt namn efter det latinska ordet för silver? → Argentina
+geo-0197 [Geografi] Genom vilken stadsdel i London går nollmeridianen? → Greenwich
+geo-0198 [Geografi] Till vilket land hör exklaven Kaliningrad vid Östersjön? → Ryssland
+geo-0199 [Geografi] Vilken är USA:s till ytan största delstat? → Alaska
+geo-0200 [Geografi] Vilken är USA:s till ytan minsta delstat? → Rhode Island
+geo-0201 [Geografi] I vilken australisk delstat ligger Sydney? → New South Wales
+geo-0202 [Geografi] Vilket annat namn har den stora sandstensklippan Uluru i Australien? → Ayers Rock
+geo-0203 [Geografi] Utanför vilket lands kust ligger Stora barriärrevet? → Australien
+geo-0204 [Geografi] I vilken kanadensisk provins är franska det enda officiella språket? → Québec
+geo-0205 [Geografi] I vilken tysk delstat ligger München? → Bayern
+geo-0206 [Geografi] I vilken italiensk region ligger Florens? → Toscana
+geo-0207 [Geografi] Hur många delstater har USA? → 50
+geo-0208 [Geografi] Hur många förbundsländer består Tyskland av? → 16
+geo-0209 [Geografi] Vilket är Afrikas till ytan största land? → Algeriet
+geo-0210 [Geografi] Vilken är jordens minsta kontinent? → Australien
+geo-0211 [Geografi] I vilket land ligger inkastaden Machu Picchu? → Peru
+geo-0212 [Geografi] I vilket land ligger klippstaden Petra? → Jordanien
+geo-0213 [Geografi] I vilken indisk stad ligger Taj Mahal? → Agra
+geo-0214 [Geografi] I vilket land ligger mayastaden Chichén Itzá? → Mexiko
+geo-0215 [Geografi] I vilken spansk stad ligger palatset Alhambra? → Granada
+geo-0216 [Geografi] I vilket land ligger sagoslottet Neuschwanstein? → Tyskland
+geo-0217 [Geografi] I vilken amerikansk delstat ligger Golden Gate-bron? → Kalifornien
+geo-0218 [Geografi] I vilken stad står Kristusstatyn på berget Corcovado? → Rio de Janeiro
+geo-0219 [Geografi] I vilken stad står skyskrapan Burj Khalifa? → Dubai
+geo-0220 [Geografi] I vilken fransk region ligger klosterön Mont-Saint-Michel? → Normandie
+geo-0221 [Geografi] I vilken stad ligger Hagia Sofia? → Istanbul
+geo-0222 [Geografi] I vilket land ligger tempelanläggningen Abu Simbel? → Egypten
+geo-0223 [Geografi] I vilken delstat finns presidentmonumentet Mount Rushmore? → South Dakota
+geo-0224 [Geografi] I vilket land ligger nationalparken Serengeti? → Tanzania
+geo-0225 [Geografi] Till vilket land hör ön Bora Bora? → Frankrike
+geo-0226 [Geografi] I vilken stad står Atomium? → Bryssel
+geo-0227 [Geografi] I vilken stad står operahuset som ritades av dansken Jørn Utzon? → Sydney
+geo-0228 [Geografi] I vilket land ligger Ha Long-bukten? → Vietnam
+geo-0229 [Geografi] I vilket land ligger Angelfallen, världens högsta vattenfall? → Venezuela
+geo-0230 [Geografi] Vilken italiensk stad är byggd på över hundra små öar i en lagun? → Venedig
+geo-0231 [Geografi] Vilket land har världens enda nationsflagga som inte är en fyrhörning? → Nepal
+geo-0232 [Geografi] Vilket träd finns på Libanons flagga? → Ceder
+geo-0233 [Geografi] Vilket land har orden Ordem e Progresso på flaggan? → Brasilien
+geo-0234 [Geografi] Hur många ränder har USA:s flagga? → 13
+geo-0235 [Geografi] Vilken fågel finns på Mexikos flagga? → Örn
+geo-0236 [Geografi] Vilket djur finns på Wales flagga? → En drake
+geo-0237 [Geografi] Vilket land har en karta över sin ö på flaggan? → Cypern
+geo-0238 [Geografi] Vilken stjärnbild finns på både Australiens och Nya Zeelands flaggor? → Södra korset
+geo-0239 [Geografi] Vad heter Indiens valuta? → Rupie
+geo-0240 [Geografi] Vad heter Sydafrikas valuta? → Rand
+geo-0241 [Geografi] Vad heter Brasiliens valuta? → Real
+geo-0242 [Geografi] Vad heter Thailands valuta? → Baht
+geo-0243 [Geografi] Vilken stad kallas den eviga staden? → Rom
+geo-0244 [Geografi] Vilken stad har smeknamnet The Big Apple? → New York
+geo-0245 [Geografi] Vid vilken av de stora sjöarna i Nordamerika ligger Chicago? → Michigansjön
+geo-0246 [Geografi] I vilken kommun ligger Sareks nationalpark? → Jokkmokk
+geo-0247 [Geografi] Norr om vilken linje kan man se midnattssol på norra halvklotet? → Norra polcirkeln
+geo-0248 [Geografi] Hur många slussar har Göta kanal? → 58
+geo-0249 [Geografi] Vid vilken ort mynnar Dalälven ut i Bottenhavet? → Skutskär
+geo-0250 [Geografi] Vad heter Grönlands nordligaste punkt? → Kap Morris Jesup
+geo-0251 [Geografi] Vilket havsområde ligger mellan Finland och Estland? → Finska viken
+geo-0252 [Geografi] Vad heter Madeiras huvudstad? → Funchal
+geo-0253 [Geografi] Vad heter Alaskas huvudstad? → Juneau
+geo-0254 [Geografi] I vilken delstat ligger Grand Canyon? → Arizona
+geo-0255 [Geografi] Vilket är det största av de tre Niagarafallen? → Hästskofallen
+geo-0256 [Geografi] I vilken italiensk region låg den romerska staden Pompeji? → Kampanien
+geo-0257 [Geografi] Vilket näs förbinder Nordamerika med Sydamerika? → Panamanäset
+geo-0258 [Geografi] Vilken flod rinner genom Florens? → Arno
+geo-0259 [Geografi] Vad heter Bornholms centralort? → Rønne
+geo-0260 [Geografi] Av hur många större öar består Färöarna? → 18
+geo-0261 [Geografi] I vilken dalsänka finns Nordamerikas lägsta punkt? → Death Valley
+geo-0262 [Geografi] Vilken flod rinner genom Warszawa? → Wisła
+geo-0263 [Geografi] Vid vilken flod ligger Hanoi? → Röda floden
+geo-0264 [Geografi] Till vilken ögrupp hör Hispaniola? → Stora Antillerna
+his-0001 [Historia] Vilken romersk stad begravdes vid Vesuvius utbrott år 79? → Pompeji
+his-0002 [Historia] Vilken vikingatida handelsplats låg på Björkö i Mälaren? → Birka
+his-0003 [Historia] Vilket år tog andra världskriget slut? → 1945
+his-0004 [Historia] Vilket år valdes Gustav Vasa till kung? → 1523
+his-0005 [Historia] Vilket år föll Berlinmuren? → 1989
+his-0006 [Historia] Vilket år nådde Columbus Amerika? → 1492
+his-0007 [Historia] Vilket regalskepp sjönk på sin jungfrufärd i Stockholm 1628? → Vasa
+his-0008 [Historia] Vilket fängelse i Paris stormades den 14 juli 1789? → Bastiljen
+his-0009 [Historia] Vilken faraos grav upptäcktes av Howard Carter 1922? → Tutankhamon
+his-0010 [Historia] Vilket år gick Sverige över till högertrafik? → 1967
+his-0011 [Historia] Vem mördades i den romerska senaten år 44 f.Kr.? → Julius Caesar
+his-0012 [Historia] Vilken pandemi drabbade Europa hårt i mitten av 1300-talet? → Digerdöden
+his-0013 [Historia] Vilken svensk kung stupade vid Lützen 1632? → Gustav II Adolf
+his-0014 [Historia] I vilket land började den industriella revolutionen? → Storbritannien
+his-0015 [Historia] Vid vilken norsk fästning dödades Karl XII 1718? → Fredriksten
+his-0016 [Historia] Vilket år sjönk Titanic? → 1912
+his-0017 [Historia] Mellan vilka år pågick första världskriget? → 1914–1918
+his-0018 [Historia] Vilken svensk uppfann dynamiten? → Alfred Nobel
+his-0019 [Historia] Vid vilken stad ligger de stora pyramiderna? → Giza
+his-0020 [Historia] Vilken filosof var Alexander den stores lärare? → Aristoteles
+his-0021 [Historia] Vilken svensk drottning abdikerade 1654 och flyttade till Rom? → Kristina
+his-0022 [Historia] Vilken stad räknas som Hansans viktigaste? → Lübeck
+his-0023 [Historia] Vilket år ägde den ryska oktoberrevolutionen rum? → 1917
+his-0024 [Historia] Vilket år blev Carl XVI Gustaf kung? → 1973
+his-0025 [Historia] Vilken fred avslutade trettioåriga kriget 1648? → Westfaliska freden
+his-0026 [Historia] Vilken dansk kung kröntes till svensk kung strax före Stockholms blodbad 1520? → Kristian II
+his-0027 [Historia] I vilken bergskedja hittades den nedfrusna ismannen Ötzi 1991? → Alperna
+his-0028 [Historia] I vilket land finns de berömda grottmålningarna i Lascaux? → Frankrike
+his-0029 [Historia] Vilken drottning var samregent när Kalmarunionen grundades 1397? → Margareta
+his-0030 [Historia] Vilken babylonisk kung är känd för en av världens äldsta lagsamlingar? → Hammurabi
+his-0031 [Historia] Nära vilken kinesisk stad finns terrakottaarmén? → Xi'an
+his-0032 [Historia] Genom vilken fred blev Skåne svenskt 1658? → Freden i Roskilde
+his-0033 [Historia] Vilket sjöslag 31 f.Kr. förlorade Marcus Antonius och Kleopatra? → Slaget vid Actium
+his-0034 [Historia] Vem dechiffrerade hieroglyferna med hjälp av Rosettestenen? → Jean-François Champollion
+his-0035 [Historia] Var besegrades Karl XII:s armé av ryssarna 1709? → Poltava
+his-0036 [Historia] Vilket år grundades Rom enligt traditionen? → 753 f.Kr.
+his-0037 [Historia] Vilken kartagisk fältherre gick över Alperna med krigselefanter? → Hannibal
+his-0038 [Historia] Vilket landområde förlorade Sverige till Ryssland 1809? → Finland
+his-0039 [Historia] Vem ledde det stora slavupproret mot Rom 73–71 f.Kr.? → Spartacus
+his-0040 [Historia] Vilket år upplöstes unionen mellan Sverige och Norge? → 1905
+his-0041 [Historia] Vem var romarrikets förste kejsare? → Augustus
+his-0042 [Historia] Vilket år brukar räknas som Västromerska rikets fall? → 476
+his-0043 [Historia] Vilken svensk kung hade tidigare varit fransk marskalk under Napoleon? → Karl XIV Johan
+his-0044 [Historia] Vilket år erövrades Konstantinopel av osmanerna? → 1453
+his-0045 [Historia] Mot vilket folk stred atenarna i slaget vid Marathon 490 f.Kr.? → Perserna
+his-0046 [Historia] Vilket år fick kvinnor för första gången rösta i ett svenskt riksdagsval? → 1921
+his-0047 [Historia] Vilken spartansk kung ledde grekerna vid Thermopyle 480 f.Kr.? → Leonidas
+his-0048 [Historia] I vilken stad dog Alexander den store 323 f.Kr.? → Babylon
+his-0049 [Historia] Vilken svensk kung sköts på en maskeradbal på Operan 1792? → Gustav III
+his-0050 [Historia] Vilken romersk kejsare lät bygga en mur tvärs över norra England? → Hadrianus
+his-0051 [Historia] Vilket år mördades statsminister Olof Palme? → 1986
+his-0052 [Historia] Vilken kejsare regerade när Rom drabbades av den stora branden år 64? → Nero
+his-0053 [Historia] Vilken spansk conquistador erövrade aztekernas rike? → Hernán Cortés
+his-0054 [Historia] Vilken bergsman ledde ett uppror mot unionskungen Erik av Pommern 1434? → Engelbrekt Engelbrektsson
+his-0055 [Historia] Vad hette aztekernas huvudstad? → Tenochtitlán
+his-0056 [Historia] Vilket rike erövrades av Francisco Pizarro på 1530-talet? → Inkariket
+his-0057 [Historia] Vem brukar räknas som Stockholms grundare? → Birger jarl
+his-0058 [Historia] Vilket rike grundade Djingis khan? → Mongolväldet
+his-0059 [Historia] Vilken venetiansk upptäcktsresande tillbringade 24 år i Asien på 1200-talet? → Marco Polo
+his-0060 [Historia] I vilken stad räddade Raoul Wallenberg tusentals judar 1944? → Budapest
+his-0061 [Historia] Vilket år kröntes Karl den store till kejsare i Rom? → 800
+his-0062 [Historia] Vilket år besegrade Vilhelm Erövraren engelsmännen vid Hastings? → 1066
+his-0063 [Historia] Vem ledde räddningsaktionen med de vita bussarna 1945? → Folke Bernadotte
+his-0064 [Historia] Vilken engelsk kung tvingades godkänna Magna Carta 1215? → Johan utan land
+his-0065 [Historia] Vilken svensk var FN:s generalsekreterare 1953–1961? → Dag Hammarskjöld
+his-0066 [Historia] Under vilket krig ledde Jeanne d'Arc franska trupper? → Hundraåriga kriget
+his-0067 [Historia] I vilken tysk stad tryckte Gutenberg sin berömda bibel? → Mainz
+his-0068 [Historia] Vilket år blev Sverige medlem i EU? → 1995
+his-0069 [Historia] Vilket år publicerade Martin Luther sina 95 teser? → 1517
+his-0070 [Historia] Vilka två ätter stred om den engelska tronen i rosornas krig? → Lancaster och York
+his-0071 [Historia] Vem ledde ett bondeuppror mot Gustav Vasa i Småland 1542? → Nils Dacke
+his-0072 [Historia] Hur många gånger var den engelske kungen Henrik VIII gift? → Sex
+his-0073 [Historia] Vilket år seglade den spanska armadan mot England? → 1588
+his-0074 [Historia] Mot vilket land utkämpade Sverige sitt senaste krig, 1814? → Norge
+his-0075 [Historia] I vilken stad hade släkten Medici sin maktbas? → Florens
+his-0076 [Historia] Vilken fred avslutade stora nordiska kriget 1721? → Freden i Nystad
+his-0077 [Historia] Vem var den förste europé som seglade till Indien? → Vasco da Gama
+his-0078 [Historia] Vems expedition genomförde den första världsomseglingen 1519–1522? → Ferdinand Magellans
+his-0079 [Historia] Vilket avtal slöt LO och SAF år 1938? → Saltsjöbadsavtalet
+his-0080 [Historia] Vilken brittisk kapten nådde som förste europé Australiens östkust 1770? → James Cook
+his-0081 [Historia] Vilken upptäcktsresande har gett namn åt Amerika? → Amerigo Vespucci
+his-0082 [Historia] Vilken riksföreståndare segrade i slaget vid Brunkeberg 1471? → Sten Sture den äldre
+his-0083 [Historia] Vem seglade som förste europé runt Godahoppsudden 1488? → Bartolomeu Dias
+his-0084 [Historia] Vad hette Columbus flaggskepp på resan 1492? → Santa María
+his-0085 [Historia] Vilken islänning anses ha nått det amerikanska fastlandet omkring år 1000? → Leif Eriksson
+his-0086 [Historia] Vad hette skeppet som förde pilgrimsfäderna till Amerika 1620? → Mayflower
+his-0087 [Historia] Vilket engelskt kloster plundrades av vikingar år 793? → Lindisfarne
+his-0088 [Historia] Vilken skotsk missionär utforskade södra Afrika och beskrev Victoriafallen? → David Livingstone
+his-0089 [Historia] Vilket år antogs USA:s självständighetsförklaring? → 1776
+his-0090 [Historia] I vilken stad bjöds varjagen Rurik enligt traditionen in att härska år 862? → Novgorod
+his-0091 [Historia] Vilket år besegrades Napoleon slutgiltigt vid Waterloo? → 1815
+his-0092 [Historia] Vilken fransk drottning avrättades i oktober 1793? → Marie-Antoinette
+his-0093 [Historia] Vilken dansk kung lät resa den stora Jellingestenen? → Harald Blåtand
+his-0094 [Historia] Vilken fransk kung kallades Solkungen? → Ludvig XIV
+his-0095 [Historia] Vilket år blev Indien självständigt från Storbritannien? → 1947
+his-0096 [Historia] Vilken norsk kung stupade vid Stamford Bridge 1066? → Harald Hårdråde
+his-0097 [Historia] Vem ledde den berömda saltmarschen i Indien 1930? → Mahatma Gandhi
+his-0098 [Historia] Vem blev den turkiska republikens förste president 1923? → Mustafa Kemal Atatürk
+his-0099 [Historia] Vilket år förklarade sig Finland självständigt? → 1917
+his-0100 [Historia] Vilken brittisk monark regerade 1837–1901? → Viktoria
+his-0101 [Historia] Vilken finsk marskalk ledde Finlands försvar i vinterkriget? → Gustaf Mannerheim
+his-0102 [Historia] I vilken stad mördades ärkehertig Franz Ferdinand 1914? → Sarajevo
+his-0103 [Historia] I vilket slott undertecknades fredsfördraget med Tyskland 1919? → Versailles
+his-0104 [Historia] Vilket år blev Island en självständig republik? → 1944
+his-0105 [Historia] Vilken amerikansk flottbas anföll Japan den 7 december 1941? → Pearl Harbor
+his-0106 [Historia] I vilken fransk region landsteg de allierade på Dagen D 1944? → Normandie
+his-0107 [Historia] Vilket år grundades Riksbanken, världens äldsta centralbank? → 1668
+his-0108 [Historia] Vid vilken stad led Tyskland ett avgörande nederlag vintern 1942–1943? → Stalingrad
+his-0109 [Historia] Vilket år inträffade Kubakrisen? → 1962
+his-0110 [Historia] Vilket år fick Sverige sin första tryckfrihetsförordning? → 1766
+his-0111 [Historia] På vilken fängelseö satt Nelson Mandela som politisk fånge? → Robben Island
+his-0112 [Historia] Vilken kung utfärdade Alsnö stadga, som lade grunden för frälset? → Magnus Ladulås
+his-0113 [Historia] I vilken stad höll Martin Luther King talet I Have a Dream 1963? → Washington D.C.
+his-0114 [Historia] Vilket år bröt Koreakriget ut? → 1950
+his-0115 [Historia] Vem blev 1947 Sveriges första kvinnliga statsråd? → Karin Kock
+his-0116 [Historia] Vilket år föll Saigon, vilket avslutade Vietnamkriget? → 1975
+his-0117 [Historia] Vilket land blev 1893 först i världen med kvinnlig rösträtt i nationella val? → Nya Zeeland
+his-0118 [Historia] Vid vilken flod låg den svenska kolonin Nya Sverige? → Delawarefloden
+his-0119 [Historia] Vilket år kraschade Wall Street och inledde den stora depressionen? → 1929
+his-0120 [Historia] Vilken general segrade i spanska inbördeskriget? → Francisco Franco
+his-0121 [Historia] Vad hette vätgasballongen i Andrées polarexpedition 1897? → Örnen
+his-0122 [Historia] Under vilket krig blev sjuksköterskan Florence Nightingale berömd? → Krimkriget
+his-0123 [Historia] Vilket år invigdes Suezkanalen? → 1869
+his-0124 [Historia] Vem ledde den första expeditionen som nådde Sydpolen 1911? → Roald Amundsen
+his-0125 [Historia] Vilket forntida folk förknippas med kilskriftens uppkomst? → Sumererna
+his-0126 [Historia] Med vilket fartyg seglade Nordenskiöld genom Nordostpassagen 1878–1880? → Vega
+his-0127 [Historia] Vilken bysantinsk kejsare lät uppföra Hagia Sofia på 500-talet? → Justinianus I
+his-0128 [Historia] Vilken stad belägrade osmanerna utan framgång 1683? → Wien
+his-0129 [Historia] Vilken svensk runsten har världens längsta kända runinskrift? → Rökstenen
+his-0130 [Historia] Vilken ätt styrde Ryssland från 1613 till 1917? → Romanov
+his-0131 [Historia] Vilken mogulkejsare lät bygga Taj Mahal? → Shah Jahan
+his-0132 [Historia] Vilken kung höll det omtalade borggårdstalet 1914? → Gustaf V
+his-0133 [Historia] Vilken stad förstördes av romarna i slutet av det tredje puniska kriget? → Karthago
+his-0134 [Historia] Vilket av antikens sju underverk står fortfarande kvar? → Cheopspyramiden
+his-0135 [Historia] Vilken dansk kung brandskattade Visby 1361? → Valdemar Atterdag
+his-0136 [Historia] Vilken kongress ritade om Europas karta efter Napoleonkrigen 1814–1815? → Wienkongressen
+his-0137 [Historia] Vilket år blev Sverige medlem i Nato? → 2024
+his-0138 [Historia] Vilket land blev 1804 självständigt efter ett slavuppror mot Frankrike? → Haiti
+his-0139 [Historia] Efter vilken frihetskämpe är Bolivia uppkallat? → Simón Bolívar
+his-0140 [Historia] Vem ledde den första expeditionen över Grönlands inlandsis 1888? → Fridtjof Nansen
+his-0141 [Historia] Vilken flod korsade Julius Caesar 49 f.Kr. när han tågade mot Rom? → Rubicon
+his-0142 [Historia] Vilken engelsk drottning kallades jungfrudrottningen? → Elizabeth I
+his-0143 [Historia] Vad hette Thor Heyerdahls flotte som seglade över Stilla havet 1947? → Kon-Tiki
+his-0144 [Historia] Vilken amerikansk president avgick 1974 efter Watergateaffären? → Richard Nixon
+his-0145 [Historia] Vilken antik stad grävde Heinrich Schliemann ut i nuvarande Turkiet? → Troja
+his-0146 [Historia] Till vilket land sålde Danmark sina öar i Västindien? → USA
+his-0147 [Historia] Från vilket land köpte USA Alaska 1867? → Ryssland
+vet-0001 [Vetenskap] Vilket grundämne har den kemiska beteckningen Fe? → Järn
+vet-0002 [Vetenskap] Vilken kemisk beteckning har guld? → Au
+vet-0003 [Vetenskap] Vilken metall är flytande vid normal rumstemperatur? → Kvicksilver
+vet-0004 [Vetenskap] Vilken gas utgör största delen av jordens atmosfär? → Kväve
+vet-0005 [Vetenskap] Vilket är universums vanligaste grundämne? → Väte
+vet-0006 [Vetenskap] Vilken planet ligger närmast solen? → Merkurius
+vet-0007 [Vetenskap] Vilken är solsystemets största planet? → Jupiter
+vet-0008 [Vetenskap] Hur många planeter finns det i vårt solsystem? → Åtta
+vet-0009 [Vetenskap] Ungefär hur snabbt färdas ljud i luft vid 20 °C? → 343 meter per sekund
+vet-0010 [Vetenskap] Vilket är människokroppens största organ? → Huden
+vet-0011 [Vetenskap] Ungefär hur många ben har en vuxen människas skelett? → 206
+vet-0012 [Vetenskap] Var i kroppen sitter stigbygeln? → I örat
+vet-0013 [Vetenskap] Hur många hjärtrum har människans hjärta? → Fyra
+vet-0014 [Vetenskap] Vilken är människokroppens största muskel? → Stora sätesmuskeln
+vet-0015 [Vetenskap] Vilken svensk har gett namn åt temperaturskalan där vatten fryser vid 0 grader? → Anders Celsius
+vet-0016 [Vetenskap] I Anders Celsius ursprungliga skala från 1742, vid hur många grader kokade vatten? → 0 grader
+vet-0017 [Vetenskap] Anders Celsius var först med att koppla norrskenet till förändringar i vad? → Jordens magnetfält
+vet-0018 [Vetenskap] Vilken form på jorden bekräftade den franska expeditionen till Lappland 1736–37, där Anders Celsius deltog? → Tillplattad vid polerna
+vet-0019 [Vetenskap] Vem lade grunden till systemet där varje art får ett tvådelat latinskt namn? → Carl von Linné
+vet-0020 [Vetenskap] I vilket landskap föddes Carl von Linné? → Småland
+vet-0021 [Vetenskap] Vad kallas smält bergmassa som har nått jordytan vid ett vulkanutbrott? → Lava
+vet-0022 [Vetenskap] Vad kallas processen där växter omvandlar ljusenergi till kemisk energi? → Fotosyntes
+vet-0023 [Vetenskap] Hur många grader är vinkelsumman i en triangel? → 180
+vet-0024 [Vetenskap] Vad kallas en månghörning med åtta sidor? → Oktagon
+vet-0025 [Vetenskap] Vilket är det minsta primtalet? → 2
+vet-0026 [Vetenskap] Hur ofta inträffar normalt ett skottår? → Vart fjärde år
+vet-0027 [Vetenskap] Vilken blodgrupp brukar kallas universell givare? → 0 negativ
+vet-0028 [Vetenskap] Vilken österrikisk läkare upptäckte människans blodgrupper? → Karl Landsteiner
+vet-0029 [Vetenskap] Hur många permanenta tänder har en vuxen människa normalt, visdomständerna inräknade? → 32
+vet-0030 [Vetenskap] Hur många mjölktänder har ett barn normalt? → 20
+vet-0031 [Vetenskap] Vad mäts i enheten hertz? → Frekvens
+vet-0032 [Vetenskap] Vilket av dessa år var inte ett skottår? → 1900
+vet-0033 [Vetenskap] Vilken enhet används för elektrisk resistans? → Ohm
+vet-0034 [Vetenskap] Vem formulerade relativitetsteorin? → Albert Einstein
+vet-0035 [Vetenskap] Vid hur många grader Celsius kokar vatten vid normalt lufttryck? → 100
+vet-0036 [Vetenskap] Ungefär hur lång tid tar det för solljuset att nå jorden? → Drygt åtta minuter
+vet-0037 [Vetenskap] Vad mäter en barometer? → Lufttryck
+vet-0038 [Vetenskap] Vem brukar räknas som barometerns uppfinnare? → Evangelista Torricelli
+vet-0039 [Vetenskap] Vilken svensk kemist skapade det system av kemiska beteckningar, som O för syre, som fortfarande används? → Jöns Jacob Berzelius
+vet-0040 [Vetenskap] Vilken gas upptäckte apotekaren Carl Wilhelm Scheele och kallade för ”eldluft”? → Syre
+vet-0041 [Vetenskap] Vilken institution utser enligt Alfred Nobels testamente pristagarna i fysik och kemi? → Kungliga Vetenskapsakademien
+vet-0042 [Vetenskap] Vem blev 1903 Sveriges första Nobelpristagare? → Svante Arrhenius
+vet-0043 [Vetenskap] Svante Arrhenius var först med att beräkna hur jordens temperatur påverkas av halten av vilken gas i luften? → Koldioxid
+vet-0044 [Vetenskap] Hur lång är längdenheten ångström, som är uppkallad efter en svensk fysiker? → 0,1 nanometer
+vet-0045 [Vetenskap] Vilken by i Stockholms skärgård har gett namn åt fyra grundämnen? → Ytterby
+vet-0046 [Vetenskap] Vilket grundämne har fått sitt namn efter Stockholm? → Holmium
+vet-0047 [Vetenskap] Grundämnet hafnium har fått sitt namn efter det latinska namnet på vilken stad? → Köpenhamn
+vet-0048 [Vetenskap] På vilken ö byggde Tycho Brahe sitt observatorium Uraniborg? → Ven
+vet-0049 [Vetenskap] Vad visade den danske astronomen Ole Rømer år 1676? → Att ljuset har en ändlig hastighet
+vet-0050 [Vetenskap] Vad upptäckte den danske fysikern Hans Christian Ørsted? → Att elektrisk ström skapar magnetfält
+vet-0051 [Vetenskap] Vilken dansk fysiker fick Nobelpriset i fysik 1922 för sin forskning om atomens uppbyggnad? → Niels Bohr
+vet-0052 [Vetenskap] Matematikpriset Abelpriset delas ut av kungen i vilket land? → Norge
+vet-0053 [Vetenskap] Den norske fysikern Kristian Birkeland är mest känd för sina teorier om vilket fenomen? → Norrsken
+vet-0054 [Vetenskap] Vilket operativsystems kärna skapade finländaren Linus Torvalds 1991? → Linux
+vet-0055 [Vetenskap] I vilken svensk stad började utvecklingen av det som blev Bluetooth år 1989? → Lund
+vet-0056 [Vetenskap] Vilken utdöd människoarts arvsmassa är nobelpristagaren Svante Pääbo mest känd för att ha kartlagt? → Neandertalmänniskans
+vet-0057 [Vetenskap] Vilket år delades Nobelpriset ut för första gången? → 1901
+vet-0058 [Vetenskap] Allvar Gullstrand fick Nobelpriset 1911 för forskning om hur ljuset bryts i vilket organ? → Ögat
+vet-0059 [Vetenskap] Mellan vilka planeters banor ligger asteroidbältet? → Mars och Jupiter
+vet-0060 [Vetenskap] Ungefär hur stor del av solsystemets totala massa finns i solen? → Drygt 99 procent
+vet-0061 [Vetenskap] Vilken av Jupiters månar är känd för sina aktiva vulkaner? → Io
+vet-0062 [Vetenskap] Vad är Jupiters stora röda fläck? → Ett jättelikt stormsystem
+vet-0063 [Vetenskap] Vad heter Saturnus största måne? → Titan
+vet-0064 [Vetenskap] Inom vilket område forskade nobelpristagaren Hannes Alfvén? → Plasmafysik
+vet-0065 [Vetenskap] Talet pi är förhållandet mellan en cirkels omkrets och vad? → Diameter
+vet-0066 [Vetenskap] Vad kallas den längsta sidan i en rätvinklig triangel? → Hypotenusa
+vet-0067 [Vetenskap] Vilken signalsubstans i hjärnan är nobelpristagaren Arvid Carlsson mest känd för att ha forskat om? → Dopamin
+vet-0068 [Vetenskap] Hur många kilometer är en svensk mil i dag? → 10
+vet-0069 [Vetenskap] Vilka två siffror används i det binära talsystemet? → 0 och 1

@@ -1,0 +1,272 @@
+vrl-0117 [Kallt, kallare, kallast] Vid vilken temperatur ligger absoluta nollpunkten? | 0) −100 °C / 1) −459,67 °C / 2) −273,15 °C / 3) −200 °C
+vrl-0118 [Fysikens giganter] Vad hette fysikern Lord Kelvin egentligen? | 0) William Thomson / 1) James Joule / 2) James Watt / 3) John Dalton
+vrl-0119 [Planeterna] Vilken planet roterar med en axellutning på nästan 98 grader? | 0) Mars / 1) Neptunus / 2) Saturnus / 3) Uranus
+vrl-0120 [Stjärnhimlen] Vilken är den starkast lysande stjärnan på natthimlen? | 0) Sirius / 1) Polstjärnan / 2) Canopus / 3) Vega
+vrl-0121 [Ett år i rymden] Ungefär hur lång tid tar det för Neptunus att gå ett varv runt solen? | 0) 165 år / 1) 84 år / 2) 29 år / 3) 248 år
+vrl-0122 [Månar] Vad heter Neptunus största måne? | 0) Oberon / 1) Triton / 2) Titan / 3) Charon
+vrl-0123 [Ett år i rymden] Hur lång är Merkurius omloppstid runt solen? | 0) Cirka 225 dygn / 1) Cirka 365 dygn / 2) Cirka 687 dygn / 3) Cirka 88 dygn
+vrl-0124 [Planeterna] Vilka två planeter roterar baklänges, alltså motsatt sin rörelse runt solen? | 0) Saturnus och Neptunus / 1) Venus och Uranus / 2) Merkurius och Venus / 3) Mars och Jupiter
+vrl-0125 [Planeterna] Vilken planet har varmare yta än Merkurius, trots att den ligger längre från solen? | 0) Jupiter / 1) Jorden / 2) Venus / 3) Mars
+vrl-0126 [Röda planeten] Vilken planet kallas den röda planeten? | 0) Mars / 1) Venus / 2) Merkurius / 3) Jupiter
+vrl-0127 [Röda planeten] Vad ger planeten Mars dess röda färg? | 0) Järnoxid / 1) Svavel / 2) Koppar / 3) Metan
+vrl-0128 [Stjärnskådare] Vem upptäckte dvärgplaneten Pluto 1930? | 0) Edwin Hubble / 1) Percival Lowell / 2) Clyde Tombaugh / 3) William Herschel
+vrl-0129 [Rymdsonder] Vilken rymdsond blev 2015 den första att passera nära Pluto? | 0) Juno / 1) New Horizons / 2) Voyager 2 / 3) Cassini
+vrl-0130 [Månar] Vad heter Plutos största måne? | 0) Nix / 1) Hydra / 2) Charon / 3) Triton
+vrl-0131 [Månlandningen] Vilket år landade de första människorna på månen? | 0) 1971 / 1) 1969 / 2) 1967 / 3) 1965
+vrl-0132 [Månlandningen] Vem blev den första människan att gå på månen? | 0) Buzz Aldrin / 1) John Glenn / 2) Neil Armstrong / 3) Pete Conrad
+vrl-0133 [Månlandningen] Vad hette månlandaren som Armstrong och Aldrin landade med 1969? | 0) Columbia / 1) Falcon / 2) Eagle / 3) Intrepid
+vrl-0134 [Stjärnbilder] I vilken stjärnbild ingår Polstjärnan? | 0) Lilla björnen / 1) Stora björnen / 2) Kassiopeja / 3) Draken
+vrl-0135 [Solen] Vilken typ av stjärna klassas solen som? | 0) Blå jätte / 1) Röd jätte / 2) Vit dvärg / 3) Gul dvärg
+vrl-0136 [Dvärgplaneter] Vilken av dessa himlakroppar räknas som dvärgplanet? | 0) Halleys komet / 1) Ceres / 2) Titan / 3) Vesta
+vrl-0137 [Planetbanor] Vad kallas den punkt i en omloppsbana där en himlakropp är närmast solen? | 0) Nadir / 1) Aphelium / 2) Perihelium / 3) Zenit
+vrl-0138 [Solsystemets utkant] Vad kallas det hypotetiska molnet av isiga objekt längst ut i solsystemet? | 0) Van Allen-bältet / 1) Kuiperbältet / 2) Oorts moln / 3) Asteroidbältet
+vrl-0139 [Rymdsonder] Vilken europeisk rymdsond flög nära Halleys komet i mars 1986? | 0) Huygens / 1) Rosetta / 2) Ulysses / 3) Giotto
+vrl-0140 [Månar] Vilken är solsystemets största måne? | 0) Ganymedes / 1) Callisto / 2) Io / 3) Titan
+vrl-0141 [Månar] Vem upptäckte Mars två månar år 1877? | 0) Asaph Hall / 1) Giovanni Schiaparelli / 2) William Herschel / 3) Percival Lowell
+vrl-0142 [Blodomloppet] Vad kallas de blodkärl som leder blodet till hjärtat? | 0) Kapillärer / 1) Artärer / 2) Vener / 3) Lymfkärl
+vrl-0143 [Blodomloppet] Vad heter huvudpulsådern, som för ut syrerikt blod från hjärtat till kroppen? | 0) Halsartären / 1) Övre hålvenen / 2) Lungartären / 3) Aortan
+vrl-0144 [Matsmältningen] Vilket organ bildar gallan? | 0) Levern / 1) Mjälten / 2) Gallblåsan / 3) Bukspottkörteln
+vrl-0145 [Huden] Vad kallas hudens yttersta lager? | 0) Underhuden / 1) Läderhuden / 2) Överhuden / 3) Slemhinnan
+vrl-0146 [Arvsmassan] Vilka könskromosomer har en man normalt? | 0) XXY / 1) XX / 2) XY / 3) YY
+vrl-0147 [Skelettet] Ungefär hur många ben har ett nyfött barn? | 0) Cirka 400 / 1) Cirka 206 / 2) Cirka 300 / 3) Cirka 150
+vrl-0148 [Tänderna] Vilken vävnad utgör största delen av tandkronan? | 0) Emalj / 1) Dentin / 2) Cement / 3) Pulpa
+vrl-0149 [Rymdfart] Vem blev 1961 den första människan i rymden? | 0) German Titov / 1) Alan Shepard / 2) Jurij Gagarin / 3) Aleksej Leonov
+vrl-0150 [Vetenskapens giganter] Vilken naturforskare kom 1838 fram till teorin om det naturliga urvalet? | 0) Jean-Baptiste Lamarck / 1) Charles Darwin / 2) Gregor Mendel / 3) Thomas Huxley
+vrl-0151 [Forskningsresor] Vad hette fartyget som tog Charles Darwin jorden runt? | 0) Beagle / 1) Victory / 2) Bounty / 3) Endeavour
+vrl-0152 [Österländsk visdom] Vem betraktas enligt kinesisk tradition som taoismens grundare? | 0) Sun Zi / 1) Konfucius / 2) Lao Zi / 3) Mencius
+vrl-0153 [Österländsk visdom] Vilken text räknas tillsammans med Zhuang Zi som taoismens viktigaste tidiga skrift? | 0) Daodejing / 1) Analekterna / 2) Krigskonsten / 3) Lotussutran
+vrl-0154 [Japansk tro] Vad kallas de gudomligheter som vördas vid shintoismens helgedomar? | 0) Ronin / 1) Kami / 2) Daimyo / 3) Oni
+vrl-0155 [Galaxer] Vilken är Vintergatans närmaste granngalax, om man bortser från de små satellitgalaxerna? | 0) Triangelgalaxen / 1) Andromedagalaxen / 2) Virvelgalaxen / 3) Sombrerogalaxen
+vrl-0156 [Stjärnhimlen] Vilken stjärna ligger närmast solen? | 0) Proxima Centauri / 1) Sirius / 2) Barnards stjärna / 3) Betelgeuse
+vrl-0157 [Stjärnhimlen] Ungefär hur långt från jorden ligger Proxima Centauri? | 0) 424 ljusår / 1) 4,24 ljusår / 2) 42 ljusår / 3) 0,42 ljusår
+vrl-0158 [Indiens historia] Vem blev Pakistans förste generalguvernör 1947? | 0) Jawaharlal Nehru / 1) Muhammad Ali Jinnah / 2) Zulfikar Ali Bhutto / 3) Liaquat Ali Khan
+vrl-0159 [Judiska traditioner] Vad kallas den lilla runda huvudbonad som judiska män bär i synagogan? | 0) Kippa / 1) Tallit / 2) Turban / 3) Fez
+vrl-0160 [Islam] Hur många pelare, eller grundläggande plikter, har islam? | 0) Fem / 1) Sju / 2) Tre / 3) Tio
+vrl-0161 [Religion i Indien] Vilken är den dominerande religionen i Indien? | 0) Sikhism / 1) Hinduism / 2) Buddhism / 3) Islam
+vrl-0162 [Flaggor] Vad symboliserar den röda skivan på Japans flagga? | 0) Kejsarens sigill / 1) Den uppgående solen / 2) En körsbärsblomma / 3) Fullmånen
+vrl-0163 [Sydamerika] Vilket är Sydamerikas till ytan största land? | 0) Brasilien / 1) Peru / 2) Colombia / 3) Argentina
+vrl-0164 [Stjärnornas liv] Vad kallas en exploderande stjärna? | 0) Supernova / 1) Kvasar / 2) Pulsar / 3) Röd jätte
+vrl-0165 [Stjärnornas liv] I vilken av Vintergatans granngalaxer sågs supernovan SN 1987A med blotta ögat? | 0) Andromedagalaxen / 1) Triangelgalaxen / 2) Lilla magellanska molnet / 3) Stora magellanska molnet
+vrl-0166 [Ärftlighet] Vem räknas som genetikens fader, efter sina korsningsförsök med ärtor? | 0) Louis Pasteur / 1) Gregor Mendel / 2) Charles Darwin / 3) Thomas Hunt Morgan
+vrl-0167 [Medicinens historia] Mot vilken sjukdom utvecklade Louis Pasteur ett vaccin? | 0) Rabies / 1) Tuberkulos / 2) Polio / 3) Smittkoppor
+spo-0001 [På golfbanan] Vad kallas det i golf att gå ett hål på tre slag under par? | 0) Eagle / 1) Albatross / 2) Condor / 3) Birdie
+spo-0002 [På golfbanan] I vilken skotsk ort finns golfklubben som tillsammans med USGA fastställer golfreglerna? | 0) Aberdeen / 1) Edinburgh / 2) St Andrews / 3) Glasgow
+spo-0003 [Friidrott] Hur långt är ett varv på en vanlig utomhusbana i friidrott? | 0) 300 meter / 1) 500 meter / 2) 200 meter / 3) 400 meter
+spo-0004 [I bowlinghallen] Vad kallas det i bowling när alla käglor fälls med första klotet? | 0) Spärr / 1) Strike / 2) Gutter / 3) Split
+spo-0005 [På puben] Vilken är den högsta möjliga poängen med tre pilar i dart? | 0) 180 / 1) 120 / 2) 171 / 3) 150
+spo-0006 [Vid biljardbordet] Hur många poäng ger ett maximumbreak i snooker i normalfallet? | 0) 120 / 1) 147 / 2) 167 / 3) 180
+spo-0007 [Vid biljardbordet] I vilket land uppfanns snooker år 1875? | 0) England / 1) Irland / 2) Australien / 3) Indien
+spo-0008 [Slagträ och boll] Hur många inningar spelas normalt i en basebollmatch? | 0) Nio / 1) Sju / 2) Sex / 3) Tolv
+spo-0009 [Under korgen] På vilken höjd sitter korgen i basket? | 0) 305 cm / 1) 275 cm / 2) 320 cm / 3) 290 cm
+spo-0010 [Under korgen] Vad hängde James Naismith upp som mål när han skapade basketen? | 0) Trälådor / 1) Fiskenät / 2) Fruktkorgar / 3) Hinkar
+spo-0011 [Svensk curling] Till vilken svensk stad kom curlingen först, på 1840-talet? | 0) Åre / 1) Stockholm / 2) Uddevalla / 3) Göteborg
+spo-0012 [Uthållighet] Vilken gren avslutar oftast ett triathlon? | 0) Simning / 1) Löpning / 2) Rodd / 3) Cykling
+spo-0013 [Fotbollsregler] Hur långt från mållinjen ligger straffpunkten på en fotbollsplan? | 0) 12 meter / 1) 9 meter / 2) 11 meter / 3) 16,5 meter
+spo-0014 [Hockeytraditioner] I vilken stad började man enligt traditionen kasta hattar på isen efter hattrick? | 0) Toronto / 1) Boston / 2) Montréal / 3) Chicago
+spo-0015 [Kampsport] Vad kallas den högsta poängen i judo, som direkt avgör matchen? | 0) Waza-ari / 1) Ippon / 2) Dan / 3) Yuko
+spo-0016 [Kampsport] Vem skapade kampsporten judo i Japan i slutet av 1800-talet? | 0) Morihei Ueshiba / 1) Jigoro Kano / 2) Gichin Funakoshi / 3) Masutatsu Oyama
+spo-0017 [Kampsport] Vad betyder namnet på kampsporten taekwondo? | 0) Den mjuka vägen / 1) Svärdets väg / 2) Fotens och handens väg / 3) Den tomma handens väg
+spo-0018 [Amerikansk fotboll] Hur många poäng ger ett field goal i amerikansk fotboll? | 0) Tre / 1) Sju / 2) Sex / 3) Två
+spo-0019 [Antikens OS] Vilken romersk kejsare förbjöd de antika olympiska spelen år 394? | 0) Justinianus I / 1) Nero / 2) Theodosius I / 3) Konstantin den store
+spo-0020 [Antikens OS] Vilken var den enda grenen vid de tidigaste antika olympiska spelen? | 0) Löpning / 1) Kapplöpning med vagn / 2) Diskus / 3) Brottning
+spo-0021 [Olympisk kalender] Vilket år började sommar- och vinter-OS hållas olika år? | 0) 1994 / 1) 1992 / 2) 1988 / 3) 1998
+spo-0022 [Svensk OS-historia] Var i Sverige hölls så kallade olympiska spel redan 1834? | 0) Ramlösa / 1) Visby / 2) Falun / 3) Uppsala
+spo-0023 [Fem ringar] I vilken stad har Internationella olympiska kommittén sitt säte? | 0) Aten / 1) Lausanne / 2) Genève / 3) Paris
+spo-0024 [Olympiska veteraner] Vilken av dessa idrotter har funnits med vid samtliga moderna sommar-OS? | 0) Fotboll / 1) Boxning / 2) Fäktning / 3) Tennis
+spo-0025 [Konst och idrott] Vilken sorts tävlingar ingick i sommar-OS från 1912 till 1948? | 0) Konsttävlingar / 1) Bilrally / 2) Dragkamp för damer / 3) Schacktävlingar
+spo-0026 [Skandaler] Vem diskvalificerades i efterhand som femkampssegrare 1912 för att ha spelat baseboll som halvproffs? | 0) Paavo Nurmi / 1) Jim Thorpe / 2) Duke Kahanamoku / 3) Jesse Owens
+spo-0027 [Drömlaget] Vid vilket OS fick USA för första gången ställa upp med NBA-proffs i basket? | 0) 1984 / 1) 1988 / 2) 1996 / 3) 1992
+spo-0028 [Invigningen] Vilket land går alltid först i inmarschen vid OS-invigningen? | 0) Värdlandet / 1) Schweiz / 2) Frankrike / 3) Grekland
+spo-0029 [Inställda spel] Vilken stad skulle ha arrangerat de inställda sommarspelen 1916? | 0) Stockholm / 1) Paris / 2) Berlin / 3) London
+spo-0030 [Kalla kriget] Vilket år deltog Sovjetunionen för första gången i olympiska spelen? | 0) 1928 / 1) 1936 / 2) 1952 / 3) 1948
+spo-0031 [Protest på pallen] Vid vilket OS protesterade Tommie Smith och John Carlos på prispallen? | 0) Mexico City 1968 / 1) Rom 1960 / 2) München 1972 / 3) Tokyo 1964
+spo-0032 [Bojkotter] Vilket östblocksland deltog trots bojkotten i OS i Los Angeles 1984? | 0) Polen / 1) Bulgarien / 2) Rumänien / 3) Ungern
+spo-0033 [Svensk OS-historia] Vad fälldes femkamparen Hans-Gunnar Liljenwall för, som förste dopade i OS, 1968? | 0) Anabola steroider / 1) Amfetamin / 2) Alkohol / 3) Koffein
+spo-0034 [Dopning] Vilken sprinter avslöjades som dopad efter att ha vunnit 100 meter vid OS 1988? | 0) Donovan Bailey / 1) Ben Johnson / 2) Linford Christie / 3) Carl Lewis
+spo-0035 [Kvinnor i OS] Vid vilka spel fick kvinnor för första gången delta i OS? | 0) Paris 1900 / 1) Aten 1896 / 2) Stockholm 1912 / 3) London 1908
+spo-0036 [Svensk OS-historia] Vilka sommarspel är de enda som Sverige inte deltog i? | 0) Los Angeles 1932 / 1) Paris 1900 / 2) Aten 1896 / 3) St. Louis 1904
+spo-0037 [Olympiska städer] Vilken stad stod värd för det första OS i Sydamerika? | 0) São Paulo / 1) Buenos Aires / 2) Santiago / 3) Rio de Janeiro
+spo-0038 [Olympiska elden] Vid vilka spel brann en olympisk eld för första gången? | 0) Berlin 1936 / 1) Amsterdam 1928 / 2) Paris 1924 / 3) Los Angeles 1932
+spo-0039 [Olympiska elden] Vid vilket OS bars den olympiska facklan för första gången från Olympia? | 0) London 1948 / 1) Helsingfors 1952 / 2) Berlin 1936 / 3) Amsterdam 1928
+spo-0040 [Schackpjäser] Vilken schackpjäs är den enda som får hoppa över andra pjäser? | 0) Löparen / 1) Damen / 2) Tornet / 3) Springaren
+spo-0041 [Drag för drag] Vad kallas det när en bonde når sista raden och byts mot en annan pjäs? | 0) Gambit / 1) En passant / 2) Promovering / 3) Rockad
+spo-0042 [Schackregler] Vad kallas det när en bonde slår en motståndarbonde som just gått två steg förbi den? | 0) Gaffel / 1) En passant / 2) Patt / 3) Rockad
+spo-0043 [Svart och vitt] Vad kallas det när spelaren vid draget saknar lagliga drag men inte står i schack? | 0) Gaffel / 1) Patt / 2) Zugzwang / 3) Matt
+spo-0044 [Schackhistoria] I vilket land har schackspelet troligen sitt ursprung? | 0) Egypten / 1) Persien / 2) Indien / 3) Kina
+spo-0045 [På franska] Vad säger en schackspelare som vill rätta till en pjäs utan att behöva flytta den? | 0) Garde / 1) En prise / 2) Remis / 3) J'adoube
+spo-0046 [Schackhistoria] Vem räknas som schackets förste officielle världsmästare, från 1886? | 0) Wilhelm Steinitz / 1) Emanuel Lasker / 2) Johannes Zukertort / 3) Paul Morphy
+spo-0047 [Schackhistoria] Från vilket land kom schackvärldsmästaren José Raúl Capablanca? | 0) Kuba / 1) Spanien / 2) Mexiko / 3) Argentina
+spo-0048 [Schackhistoria] Mot vem vägrade Bobby Fischer att försvara sin VM-titel i schack 1975? | 0) Viktor Kortjnoj / 1) Anatolij Karpov / 2) Garri Kasparov / 3) Boris Spasskij
+spo-0049 [Schackpjäser] Vilken schackpjäs går som ett torn och en löpare tillsammans? | 0) Springaren / 1) Kungen / 2) Damen / 3) Bonden
+spo-0050 [Nordiskt schack] Vilket år blev norrmannen Magnus Carlsen världsmästare i schack för första gången? | 0) 2013 / 1) 2010 / 2) 2008 / 3) 2016
+spo-0051 [64 rutor] Hur många bönder har varje spelare när ett schackparti börjar? | 0) Sex / 1) Åtta / 2) Tio / 3) Sexton
+spo-0052 [Tennisens ursprung] Vad kallade Walter Wingfield ursprungligen sitt nya spel, som blev tennis? | 0) Sphairistikè / 1) Real tennis / 2) Jeu de paume / 3) Pelota
+spo-0053 [Wimbledon] Vem vann den allra första Wimbledonturneringen 1877? | 0) William Renshaw / 1) Fred Perry / 2) Laurie Doherty / 3) Spencer Gore
+spo-0054 [Racket och nät] Vilket år spelades tennisens Davis Cup för första gången? | 0) 1877 / 1) 1913 / 2) 1923 / 3) 1900
+spo-0055 [Racket och nät] Vilket år inleddes den öppna eran, då även proffs fick spela tennisens Grand Slam-turneringar? | 0) 1974 / 1) 1958 / 2) 1980 / 3) 1968
+spo-0056 [Tennisstjärnor] Vem blev 1926 den första tennisspelaren att skriva på ett proffskontrakt? | 0) Bill Tilden / 1) René Lacoste / 2) Suzanne Lenglen / 3) Helen Wills
+spo-0057 [Kungligt] Vilken svensk kung var en ivrig tennisspelare och grundade som kronprins en tennisklubb 1896? | 0) Karl XV / 1) Gustaf V / 2) Gustaf VI Adolf / 3) Oscar II
+spo-0058 [Tennistermer] Vad kallas noll poäng i tennis på engelska? | 0) Nil / 1) Deuce / 2) Zero / 3) Love
+spo-0059 [VM-värdar] Vilka två länder arrangerade fotbolls-VM 2002? | 0) Sydkorea och Japan / 1) Japan och Thailand / 2) Sydkorea och Kina / 3) Kina och Japan
+spo-0060 [VM-värdar] Vilket land blev 2010 det första afrikanska värdlandet för fotbolls-VM? | 0) Nigeria / 1) Egypten / 2) Sydafrika / 3) Marocko
+spo-0061 [Pokalen] Vilket land fick behålla Jules Rimet-pokalen för gott efter sin tredje VM-titel 1970? | 0) Brasilien / 1) Italien / 2) Uruguay / 3) Västtyskland
+spo-0062 [Bojkotter] Vilket land bojkottade VM-slutspelet 1934 trots att det var regerande världsmästare? | 0) Italien / 1) England / 2) Argentina / 3) Uruguay
+spo-0063 [VM i siffror] Hur många lag deltog i VM-slutspelet i fotboll mellan 1998 och 2022? | 0) 48 / 1) 32 / 2) 24 / 3) 40
+spo-0064 [I ringen] Vilka regler från 1867 ligger till grund för den moderna boxningen? | 0) Broughtonreglerna / 1) Queensberryreglerna / 2) Londonreglerna / 3) Cambridgereglerna
+spo-0065 [I ringen] Hur lång är en rond i professionell herrboxning? | 0) Två minuter / 1) Tre minuter / 2) Fyra minuter / 3) Fem minuter
+spo-0066 [Svensk idrottshistoria] Vilket år totalförbjöds professionell boxning i Sverige? | 0) 1970 / 1) 1982 / 2) 1956 / 3) 1965
+spo-0067 [Sifferpussel] I vilket land uppfanns sudoku i sin moderna form? | 0) USA / 1) Schweiz / 2) Japan / 3) Frankrike
+spo-0068 [Tärning och bräde] Hur många pjäser har varje spelare i backgammon? | 0) 20 / 1) 16 / 2) 12 / 3) 15
+spo-0069 [Spelhistoria] Vem patenterade 1904 The Landlord's Game, som Monopol bygger på? | 0) Milton Bradley / 1) Elizabeth Magie / 2) Charles Darrow / 3) George Parker
+spo-0070 [Monopol] I vilken stad utspelar sig den amerikanska originalversionen av Monopol? | 0) New York / 1) Las Vegas / 2) Atlantic City / 3) Chicago
+spo-0071 [Monopol] Hur många rutor har spelplanen i Monopol? | 0) 48 / 1) 44 / 2) 40 / 3) 36
+spo-0072 [Ordspel] Under vilket namn såldes Scrabble länge i Sverige? | 0) Bokstavera / 1) Alfapet / 2) Ordjakt / 3) Wordfeud
+spo-0073 [Mordgåtan] Namnet Cluedo kommer av engelskans clue och vilket latinskt ord? | 0) Lusus / 1) Ludo / 2) Duo / 3) Credo
+spo-0074 [Ishockey] Hur många spelare per lag får som mest vara på isen samtidigt i ishockey? | 0) Sju / 1) Sex / 2) Fem / 3) Elva
+spo-0075 [Svensk idrottshistoria] Vilken sport gick ishockeyn om som svensk publiksport 1955? | 0) Fotboll / 1) Friidrott / 2) Brottning / 3) Bandy
+spo-0076 [Ishockey] Vilket år var ishockey med i olympiska spelen för första gången? | 0) 1908 / 1) 1924 / 2) 1912 / 3) 1920
+spo-0077 [Bandy] I vilket land kallas bandy också för rysk hockey? | 0) Finland / 1) Ryssland / 2) Norge / 3) Kazakstan
+spo-0078 [Amerikansk fotboll] Vilka två universitet möttes i den första matchen i amerikansk fotboll 1869? | 0) Princeton och Rutgers / 1) Yale och Princeton / 2) Harvard och Rutgers / 3) Harvard och Yale
+spo-0079 [Amerikansk fotboll] Vilket lag vann den allra första Super Bowl? | 0) Dallas Cowboys / 1) New York Jets / 2) Kansas City Chiefs / 3) Green Bay Packers
+spo-0080 [Curling] Från vilken liten skotsk ö kommer graniten i de flesta curlingstenar? | 0) Ailsa Craig / 1) Islay / 2) Isle of Skye / 3) Arran
+spo-0081 [På puben] Hur många poäng ger en träff i den inre röda mittcirkeln, bullseye, i dart? | 0) 100 / 1) 25 / 2) 50 / 3) 60
+spo-0082 [Volleyboll] Vilket år blev volleyboll en officiell gren vid olympiska spelen? | 0) 1964 / 1) 1924 / 2) 1980 / 3) 1948
+spo-0083 [Längdskidor] Hur lång är Vasaloppets sträcka? | 0) 90 kilometer / 1) 60 kilometer / 2) 75 kilometer / 3) 120 kilometer
+spo-0084 [Vasaloppet] Vilket smeknamn hade Nils Karlsson, som dominerade Vasaloppet på 1940-talet? | 0) Vasa-Nisse / 1) Dala-Nisse / 2) Mora-Nisse / 3) Sälen-Nisse
+spo-0085 [Vasaloppet] Från vilket land kom den förste utländske segraren i Vasaloppet, 1954? | 0) Norge / 1) Finland / 2) Sovjetunionen / 3) Italien
+spo-0086 [Vasaloppet] Under vilket namn åkte kung Carl XVI Gustaf Vasaloppet 1977? | 0) Carl Bernadotte / 1) Carl Gustafsson / 2) Gustaf Vasa / 3) Carl Folke
+spo-0087 [Vasaloppet] Vilket år upphörde förbudet mot kvinnor i Vasaloppet? | 0) 1981 / 1) 1965 / 2) 1997 / 3) 1972
+spo-0088 [Nintendo] Vad betyder namnet Nintendo enligt företagets egen översättning? | 0) Det heliga kortet / 1) Lek för alla åldrar / 2) Spela med glädje / 3) Lägg lyckan i himlens händer
+spo-0089 [Tv-spelshistoria] Under vilket namn lanserades NES i Japan 1983? | 0) Super Famicom / 1) Color TV-Game / 2) Famicom / 3) Game & Watch
+spo-0090 [Tv-spelshistoria] Vilken serie handhållna spel blev Nintendos första internationella succé 1980? | 0) Virtual Boy / 1) Game & Watch / 2) Game Boy / 3) Color TV-Game
+spo-0091 [OS i Stockholm] Vad kallades OS i Stockholm 1912 på grund av vädret? | 0) Sommarspelen i värmen / 1) Regnolympiaden / 2) Den blå olympiaden / 3) Solskensolympiaden
+spo-0092 [OS i Stockholm] Vilken svensk hjortskytt vann OS-guld 1912 vid 64 års ålder? | 0) Vilhelm Carlberg / 1) Oscar Swahn / 2) Alfred Swahn / 3) Åke Lundeberg
+spo-0093 [OS i Stockholm] Vem blev 1912 Sveriges första kvinnliga olympiska mästare? | 0) Greta Johansson / 1) Lillie Bergh / 2) Toini Gustafsson / 3) Sigrid Fick
+spo-0094 [Maratonhistoria] Vilken japansk löpare försvann mitt i OS-maran 1912 och fullbordade loppet 54 år senare? | 0) Kenji Kimihara / 1) Toshihiko Seko / 2) Shiso Kanaguri / 3) Kokichi Tsuburaya
+spo-0095 [Finsk löparkonst] Vilken finländare satte olympiska rekord på både 5 000 och 10 000 meter vid OS 1912? | 0) Paavo Nurmi / 1) Lasse Virén / 2) Hannes Kolehmainen / 3) Ville Ritola
+spo-0096 [I simhallen] Vilken hawaiiansk simmare vann 100 meter frisim vid OS i Stockholm 1912? | 0) Arne Borg / 1) Mark Spitz / 2) Johnny Weissmuller / 3) Duke Kahanamoku
+spo-0097 [Första OS] I vilken gren blev James Connolly den förste segraren i moderna OS 1896? | 0) Höjdhopp / 1) Längdhopp / 2) Tresteg / 3) 100 meter
+spo-0098 [Första OS] Vilken medalj fick segrarna vid OS i Aten 1896? | 0) Silver / 1) Brons / 2) Guld / 3) Ingen medalj
+spo-0099 [Första OS] I vilken gren blev Viggo Jensen 1896 Danmarks förste olympiske segrare? | 0) Brottning / 1) Tyngdlyftning / 2) Skytte / 3) Fäktning
+spo-0100 [Första OS] Vilken grek vann det första olympiska maratonloppet 1896? | 0) Leon Pyrgos / 1) Ioannis Persakis / 2) Spyridon Louis / 3) Charilaos Vasilakos
+spo-0101 [Nästan OS] Vilken svensk stad förlorade omröstningen om vinter-OS 1994 med 39 röster mot 45? | 0) Östersund / 1) Sundsvall / 2) Falun / 3) Luleå
+spo-0102 [Vinter-OS] I vilken stad hölls olympiska vinterspelen 1984? | 0) Lake Placid / 1) Innsbruck / 2) Calgary / 3) Sarajevo
+spo-0103 [Olympiska elden] Var tändes den olympiska elden inför vinterspelen i Oslo 1952? | 0) Morgedal / 1) Lillehammer / 2) Holmenkollen / 3) Olympia
+spo-0104 [På skridskor] Vilken norsk skridskoåkare vann de tre längre distanserna vid OS i Oslo 1952? | 0) Knut Johannesen / 1) Hjalmar Andersen / 2) Sten Stensen / 3) Oscar Mathisen
+spo-0105 [Uppvisningsgren] Vilken sport var uppvisningsgren vid vinter-OS i Oslo 1952? | 0) Hundspann / 1) Bandy / 2) Skidskytte / 3) Curling
+spo-0106 [Konståkning] Vilken norsk konståkerska tävlade i vinter-OS 1924 som elvaåring? | 0) Grete Waitz / 1) Kari Traa / 2) Ingrid Kristiansen / 3) Sonja Henie
+spo-0107 [Konståkning] Vilken svensk blev 1924 den förste att försvara ett sommar-OS-guld vid ett vinter-OS? | 0) Gillis Grafström / 1) Ulrich Salchow / 2) Sven Utterström / 3) Bror Meyer
+spo-0108 [Vinter-OS] Under vilket namn hölls vinterspelen i Chamonix 1924? | 0) Nordiska spelen / 1) Alpina spelen / 2) Internationella vintersportveckan / 3) Vinterolympiaden
+spo-0109 [I ringen] Vilken ungersk boxare blev 1956 den förste att vinna tre OS-guld i boxning? | 0) László Papp / 1) Félix Savón / 2) Teófilo Stevenson / 3) Floyd Patterson
+spo-0110 [Första VM] Vilket land förlorade den första VM-finalen i fotboll 1930? | 0) USA / 1) Argentina / 2) Italien / 3) Brasilien
+spo-0111 [Första VM] Vem gjorde det allra första målet i fotbolls-VM:s historia 1930? | 0) Just Fontaine / 1) Lucien Laurent / 2) Guillermo Stábile / 3) Bert Patenaude
+spo-0112 [Bollbråk] Hur löste man tvisten om vilken boll som skulle användas i VM-finalen 1930? | 0) Man singlade slant / 1) Varsin boll i var halvlek / 2) Fifa skickade en ny boll / 3) Domaren valde boll
+spo-0113 [Kända arenor] På vilken arena spelades den första VM-finalen 1930? | 0) La Bombonera / 1) Maracanã / 2) Estadio Monumental / 3) Estadio Centenario
+spo-0114 [VM i Sverige] Vilket land tog brons vid fotbolls-VM i Sverige 1958? | 0) Västtyskland / 1) Frankrike / 2) Sovjetunionen / 3) Wales
+spo-0115 [Wembley 1966] Vem gjorde tre mål i VM-finalen 1966? | 0) Bobby Moore / 1) Geoff Hurst / 2) Wolfgang Weber / 3) Bobby Charlton
+spo-0116 [Skrällar] Vilket land besegrade Italien med 1–0 vid fotbolls-VM 1966? | 0) Chile / 1) Ungern / 2) Nordkorea / 3) Sydkorea
+spo-0117 [Straffdrama] Vilket år avgjordes en VM-final i fotboll för första gången på straffsparkar? | 0) 1994 / 1) 1986 / 2) 1982 / 3) 1990
+spo-0118 [Idrottsögonblick] Vems straffräddning mot Rumänien 1994 har utsetts till tidernas svenska idrottsögonblick? | 0) Magnus Hedman / 1) Thomas Ravelli / 2) Ronnie Hellström / 3) Andreas Isaksson
+spo-0119 [Hockeypokaler] Efter vem har ishockeypokalen Stanley Cup fått sitt namn? | 0) Kanadas generalguvernör / 1) En brittisk kung / 2) NHL:s förste ordförande / 3) En amerikansk industriman
+spo-0120 [OS-symboler] Vilken världsdel representerar den gula olympiska ringen? | 0) Afrika / 1) Ingen särskild / 2) Oceanien / 3) Asien
+spo-0121 [OS-symboler] Vid vilka spel hissades den olympiska flaggan för första gången vid ett OS? | 0) Paris 1924 / 1) Stockholm 1912 / 2) Amsterdam 1928 / 3) Antwerpen 1920
+spo-0122 [Kortspel] Vad kallas knektar, damer och kungar med ett gemensamt namn? | 0) Trumfkort / 1) Klädda kort / 2) Jokrar / 3) Nummerkort
+spo-0123 [På tyska] Vad heter den tyska varianten av Fia med knuff? | 0) Mensch ärgere Dich nicht / 1) Mühle / 2) Kniffel / 3) Halma
+spo-0124 [Fotbollshistoria] Vilka två lag spelade den första fotbollslandskampen 1872? | 0) England och Wales / 1) Skottland och England / 2) Skottland och Wales / 3) England och Irland
+spo-0125 [Fotbollshistoria] Vilket år bildades det engelska fotbollsförbundet The Football Association? | 0) 1904 / 1) 1863 / 2) 1888 / 3) 1848
+spo-0126 [Handboll] I vilket land skrevs de första reglerna för handboll, 1906? | 0) Tyskland / 1) Norge / 2) Sverige / 3) Danmark
+spo-0127 [Handboll] Från vilket språk kommer det internationella namnet handball? | 0) Danska / 1) Engelska / 2) Tyska / 3) Svenska
+spo-0128 [Handboll] Hur många spelare per lag hade handbollen vid OS i Berlin 1936? | 0) 9 / 1) 7 / 2) 13 / 3) 11
+spo-0129 [Under korgen] Hur många poäng ger ett korgskott innanför trepoängslinjen i basket? | 0) Ett / 1) Fyra / 2) Två / 3) Tre
+spo-0130 [Wimbledon] I vilken stad spelas tennisturneringen Wimbledon? | 0) Edinburgh / 1) Birmingham / 2) Manchester / 3) London
+spo-0131 [Svart och vitt] Vad kallas ett oavgjort parti i schack? | 0) Remi / 1) Matt / 2) Gambit / 3) Rockad
+spo-0132 [Kungligt spel] Vilken pjäs ska sättas matt för att man ska vinna ett schackparti? | 0) Tornet / 1) Kungen / 2) Damen / 3) Springaren
+spo-0133 [Drag för drag] Vilken spelare gör det första draget i ett schackparti? | 0) Den som vann lottningen / 1) Den med vita pjäser / 2) Den yngste spelaren / 3) Den med svarta pjäser
+spo-0134 [Fotbollsregler] Hur långa är halvlekarna i en vanlig fotbollsmatch? | 0) 30 minuter / 1) 45 minuter / 2) 50 minuter / 3) 40 minuter
+spo-0135 [Handboll] Hur lång är en handbollsmatch för seniorer? | 0) 2 x 45 minuter / 1) 2 x 20 minuter / 2) 2 x 30 minuter / 3) 2 x 25 minuter
+spo-0136 [Tennistermer] Vad kallas tennisens fyra största turneringar gemensamt? | 0) Davis Cup / 1) Masters / 2) Grand Prix / 3) Grand Slam
+spo-0137 [Tennistermer] Vad kallas ett tennisslag där bollen träffas innan den studsat? | 0) Lobb / 1) Stoppboll / 2) Volley / 3) Grundslag
+spo-0138 [Tennistermer] Vad kallas en serve i tennis som mottagaren inte ens når? | 0) Let / 1) Fotfel / 2) Dubbelfel / 3) Ess
+spo-0139 [Amerikansk fotboll] Vad kallas det i amerikansk fotboll när bollen förs in i motståndarnas målområde? | 0) Field goal / 1) Try / 2) Home run / 3) Touchdown
+spo-0140 [Ordets ursprung] Från vilken sport kommer uttrycket hattrick ursprungligen? | 0) Ishockey / 1) Cricket / 2) Fotboll / 3) Baseboll
+spo-0141 [På golfbanan] Vad kallas den kortklippta ytan kring hålet på en golfbana? | 0) Green / 1) Fairway / 2) Tee / 3) Ruff
+spo-0142 [Fem ringar] Hur ofta hålls olympiska sommarspel? | 0) Vart fjärde år / 1) Varje år / 2) Vart sjätte år / 3) Vartannat år
+spo-0143 [Antikens OS] I vilket land låg Olympia, platsen för antikens olympiska spel? | 0) Italien / 1) Turkiet / 2) Grekland / 3) Egypten
+spo-0144 [Antikens OS] Till vilken guds ära hölls antikens olympiska spel? | 0) Ares / 1) Zeus / 2) Poseidon / 3) Apollon
+spo-0145 [I ringen] Vad kallas det i boxning när en boxare inte kan fortsätta efter att domaren räknat till tio? | 0) Knockout / 1) Jabb / 2) Uppercut / 3) Clinch
+spo-0146 [Sifferpussel] Vilka siffror ska placeras ut i ett vanligt sudoku? | 0) 0 till 9 / 1) 1 till 9 / 2) 1 till 12 / 3) 1 till 10
+spo-0147 [Kortspel] Hur många färger består en vanlig kortlek av? | 0) Två / 1) Fyra / 2) Tre / 3) Sex
+spo-0148 [Fia med knuff] Hur många pjäser har varje spelare i Fia med knuff? | 0) Fem / 1) Fyra / 2) Sex / 3) Tre
+spo-0149 [Dalarna] Vilken svensk kungs flykt är Vasaloppet baserat på? | 0) Gustav II Adolf / 1) Karl XII / 2) Gustav Vasa / 3) Erik XIV
+spo-0150 [Ishockey] Vad kallas den gummitrissa man spelar med i ishockey? | 0) Bricka / 1) Disk / 2) Kula / 3) Puck
+spo-0151 [Spelkonsoler] Vilket företag lanserade spelkonsolen Xbox 2001? | 0) Microsoft / 1) Nintendo / 2) Sega / 3) Sony
+spo-0152 [Vinter-OS] I vilken norsk stad hölls olympiska vinterspelen 1994? | 0) Lillehammer / 1) Trondheim / 2) Oslo / 3) Bergen
+spo-0153 [Straffdrama] Vilket land förlorade VM-finalen i fotboll 1994 på straffsparkar? | 0) Bulgarien / 1) Nederländerna / 2) Italien / 3) Sverige
+spo-0154 [Svensk tennis] Vilken svensk tennisspelare blev världsetta i singel i september 1988? | 0) Björn Borg / 1) Mats Wilander / 2) Stefan Edberg / 3) Thomas Enqvist
+spo-0155 [Svensk tennis] Vilken svensk vann 1983 som förste spelare alla fyra Grand Slam-turneringarna för juniorer samma år? | 0) Stefan Edberg / 1) Anders Järryd / 2) Mats Wilander / 3) Joakim Nyström
+spo-0156 [Svensk fotboll] I vilken italiensk klubb spelade den svenska trion Gre-No-Li? | 0) Inter / 1) Juventus / 2) Fiorentina / 3) AC Milan
+spo-0157 [Svensk fotboll] I vilken stad tog Sveriges herrlandslag i fotboll OS-guld 1948? | 0) Helsingfors / 1) London / 2) Amsterdam / 3) Paris
+spo-0158 [Svensk boxning] Vem besegrade Ingemar Johansson när han blev världsmästare i tungvikt 1959? | 0) Muhammad Ali / 1) Floyd Patterson / 2) Rocky Marciano / 3) Sonny Liston
+spo-0159 [Svensk boxning] Vilket smeknamn hade tungviktsboxaren Ingemar Johansson? | 0) Jojje / 1) Ingo / 2) Ingis / 3) Bamse
+spo-0160 [Svensk golf] Vilken svensk golfspelare ställde 2003 upp i en tävling på herrarnas PGA-tour? | 0) Annika Sörenstam / 1) Liselotte Neumann / 2) Sophie Gustafson / 3) Helen Alfredsson
+spo-0161 [Svensk bordtennis] Vad kallas Jan-Ove Waldner bland annat i Kina? | 0) Den röda draken / 1) Det evigt gröna trädet / 2) Den svenska tigern / 3) Bordets kejsare
+spo-0162 [Svensk bordtennis] Vilken svensk var först från ett icke-asiatiskt land att ta OS-guld i bordtennis? | 0) Stellan Bengtsson / 1) Jörgen Persson / 2) Jan-Ove Waldner / 3) Mikael Appelgren
+spo-0163 [Svensk friidrott] I vilken mångkamp nådde Carolina Klüft sina största framgångar? | 0) Femkamp / 1) Sjukamp / 2) Modern femkamp / 3) Tiokamp
+spo-0164 [Svensk fotboll] Vilken svensk fotbollsklubb kallas Blåvitt och Änglarna? | 0) Malmö FF / 1) IFK Göteborg / 2) IFK Norrköping / 3) AIK
+spo-0165 [Svensk fotboll] Vilken europeisk cup vann IFK Göteborg 1982 och 1987? | 0) Cupvinnarcupen / 1) Europacupen / 2) Intertotocupen / 3) Uefacupen
+spo-0166 [Svensk skidåkning] I vilken gren tog Anja Pärson OS-guld i Turin 2006? | 0) Slalom / 1) Storslalom / 2) Störtlopp / 3) Super-G
+spo-0167 [Svensk skidåkning] Vilket tv-program är längdskidåkaren Gunde Svan mest känd som programledare för? | 0) På spåret / 1) Fångarna på fortet / 2) Vem vet mest / 3) Mästarnas mästare
+spo-0168 [Svensk skidåkning] Hur många världscupsegrar tog Ingemar Stenmark under sin karriär? | 0) 72 / 1) 54 / 2) 101 / 3) 86
+spo-0169 [Slagträ och boll] Hur många spelare har vardera laget i baseboll? | 0) Sju / 1) Elva / 2) Tolv / 3) Nio
+spo-0170 [Racketsport] I vilken racketsport slår man en fjäderboll fram och tillbaka över ett nät? | 0) Tennis / 1) Bordtennis / 2) Badminton / 3) Squash
+spo-0171 [Schackpjäser] Vilken schackpjäs brukar anses ha lägst värde? | 0) Springaren / 1) Bonden / 2) Löparen / 3) Tornet
+spo-0172 [Sällskapsspel] Vilket sällskapsspel går ut på att köpa och hyra ut tomter och fastigheter? | 0) Trivial Pursuit / 1) Cluedo / 2) Risk / 3) Monopol
+spo-0173 [Mordgåtan] I vilket sällskapsspel ska man lista ut mördare, mordvapen och mordplats? | 0) Alfapet / 1) Monopol / 2) Risk / 3) Cluedo
+spo-0174 [Ishockey] Hur lång är en period i en ishockeymatch? | 0) 25 minuter / 1) 30 minuter / 2) 20 minuter / 3) 15 minuter
+spo-0175 [Volleyboll] I vilket land uppfanns volleyboll? | 0) USA / 1) Brasilien / 2) Italien / 3) Japan
+spo-0176 [På golfbanan] Vad kallas det i golf när bollen går i hål på första slaget från tee? | 0) Birdie / 1) Eagle / 2) Hole-in-one / 3) Albatross
+spo-0177 [I ringen] Hur många ronder kan en proffsboxningsmatch som mest vara sedan slutet av 1980-talet? | 0) 20 / 1) 12 / 2) 10 / 3) 15
+spo-0178 [Tv-spelshistoria] Vem kidnappar prinsessan i Nintendos Super Mario Bros.? | 0) Ganon / 1) Wario / 2) Donkey Kong / 3) Bowser
+spo-0179 [Tv-spelshistoria] Vilket år lanserades Nintendos Super Mario Bros.? | 0) 1989 / 1) 1983 / 2) 1985 / 3) 1981
+spo-0180 [Spelkonsoler] Vilket år lanserades den första Playstation i Japan? | 0) 1994 / 1) 1992 / 2) 1990 / 3) 1996
+spo-0181 [Spelhjältar] Vad heter huvudpersonen i datorspelet Tomb Raider? | 0) Samus Aran / 1) Joanna Dark / 2) Jill Valentine / 3) Lara Croft
+spo-0182 [Pokémon] Vilken sorts pokémon är Pikachu? | 0) Eldpokémon / 1) Vattenpokémon / 2) Gräspokémon / 3) Elpokémon
+spo-0183 [Pokémon] Till vilken spelkonsol kom de första Pokémon-spelen 1996? | 0) Game Boy / 1) Game Gear / 2) Nintendo 64 / 3) Super Nintendo
+spo-0184 [I simhallen] Hur många guldmedaljer tog Michael Phelps vid OS i Peking 2008? | 0) Sex / 1) Åtta / 2) Sju / 3) Tio
+spo-0185 [I simhallen] Vems rekord på sju guld vid ett och samma OS slog Michael Phelps 2008? | 0) Carl Lewis / 1) Matt Biondi / 2) Mark Spitz / 3) Ian Thorpe
+spo-0186 [Gymnastik] Vilken gymnast fick som första någonsin 10,0 i poäng vid ett OS, 1976? | 0) Mary Lou Retton / 1) Nadia Comăneci / 2) Olga Korbut / 3) Ludmila Turisjtjeva
+spo-0187 [Friidrott] Vilken höjdhoppsstil, med ryggen mot ribban, har fått sitt namn efter en amerikansk OS-vinnare? | 0) Fosbury-flopp / 1) Saxhopp / 2) Straddle / 3) Western roll
+spo-0188 [Ishockeystjärnor] Vilken ishockeyspelare kallas The Great One? | 0) Wayne Gretzky / 1) Bobby Orr / 2) Gordie Howe / 3) Mario Lemieux
+spo-0189 [Ishockeystjärnor] Med vilket NHL-lag vann Wayne Gretzky fyra Stanley Cup? | 0) New York Rangers / 1) Los Angeles Kings / 2) Edmonton Oilers / 3) St. Louis Blues
+spo-0190 [Tennis] På vilket underlag spelas Franska öppna i tennis? | 0) Gräs / 1) Grus / 2) Matta / 3) Hardcourt
+spo-0191 [Tennisstjärnor] Hur gammal var Boris Becker när han vann Wimbledon 1985? | 0) 18 år / 1) 16 år / 2) 19 år / 3) 17 år
+spo-0192 [Drömmilen] Vem sprang 1954 som förste person en engelsk mil under fyra minuter? | 0) Roger Bannister / 1) Arne Andersson / 2) Paavo Nurmi / 3) Gunder Hägg
+spo-0193 [Drömmilen] Vilken svensk hade världsrekordet på en engelsk mil före Bannisters drömmil 1954? | 0) Dan Waern / 1) Arne Andersson / 2) Gunder Hägg / 3) Henry Kälarne
+spo-0194 [I ringen] I vilket land gick boxningsmatchen The Rumble in the Jungle 1974? | 0) Kenya / 1) Sydafrika / 2) Zaire / 3) Nigeria
+spo-0195 [På golfbanan] Var vann Tiger Woods sin första majortävling i april 1997? | 0) Augusta / 1) St Andrews / 2) Pebble Beach / 3) Muirfield
+spo-0196 [Spelkonsoler] Vilket år introducerades den första Game Boy? | 0) 1985 / 1) 1996 / 2) 1989 / 3) 1993
+spo-0197 [Pokémon] Vilka två engelska ord har namnet Pokémon dragits samman av? | 0) Puzzle Monsters / 1) Power Monsters / 2) Pocket Monsters / 3) Portable Monsters
+spo-0198 [Amerikansk fotboll] Hur många försök har laget med bollen på sig att avancera tio yards i amerikansk fotboll? | 0) Tre / 1) Fem / 2) Fyra / 3) Sex
+spo-0199 [Ishockey] Vad markerar bokstaven C på en ishockeyspelares tröja? | 0) Coach / 1) Center / 2) Målvakt / 3) Lagkapten
+spo-0200 [Slagträ och boll] Vad kallas spelaren som kastar bollen mot slagmannen i baseboll? | 0) Shortstop / 1) Batter / 2) Pitcher / 3) Catcher
+spo-0201 [Kampsport] Vad betyder namnet judo? | 0) Den mjuka vägen / 1) Den tomma handen / 2) Den stilla kraften / 3) Svärdets väg
+spo-0202 [Schackhistoria] Vad heter världsschackförbundet, som fastställer schackets regler? | 0) FIFA / 1) FINA / 2) FIDE / 3) FIS
+spo-0203 [Taktik på brädet] Vad kallas ett schackdrag som hotar flera av motståndarens pjäser samtidigt? | 0) Rockad / 1) Bindning / 2) Gaffel / 3) Gambit
+spo-0204 [Tv-spelshistoria] Vilken spelutvecklare fick sin första chans hos Nintendo och skapade Donkey Kong? | 0) Shigeru Miyamoto / 1) Gunpei Yokoi / 2) Hideo Kojima / 3) Satoru Iwata
+spo-0205 [Vid biljardbordet] Hur många röda bollar finns i snooker från början? | 0) 15 / 1) 10 / 2) 21 / 3) 12
+spo-0206 [Fotbollstermer] Vad kallas i vissa spelsystem den sista backen i ett fotbollslag? | 0) Libero / 1) Ytterback / 2) Playmaker / 3) Target
+spo-0207 [Spelkonsoler] Vilket arbetsnamn hade Nintendos Wii innan den fick sitt namn 2006? | 0) Nintendo NX / 1) Nintendo Revolution / 2) Project Reality / 3) Dolphin
+spo-0208 [Arkadklassiker] Vilket japanskt företag gav ut arkadspelet Space Invaders 1978? | 0) Namco / 1) Sega / 2) Taito / 3) Konami
+spo-0209 [Byggklossar] Från vilket land kommer leksaksföretaget Lego? | 0) Tyskland / 1) Sverige / 2) Danmark / 3) Norge
+spo-0210 [Byggklossar] Vad betyder namnet Lego, som kommer från danska? | 0) Lek gott / 1) Leken lever / 2) Lägg ihop / 3) Bygg fritt
+spo-0211 [Nordiska OS] I vilken nordisk stad hölls sommar-OS 1952? | 0) Köpenhamn / 1) Helsingfors / 2) Stockholm / 3) Oslo
+spo-0212 [Långdistans] Vilken tjeckoslovak vann tre guld i långdistanslöpning vid sommar-OS 1952? | 0) Emil Zátopek / 1) Abebe Bikila / 2) Paavo Nurmi / 3) Lasse Virén
+spo-0213 [Nordisk fotboll] Vilket land vann fotbolls-EM i Sverige 1992 efter att ha fått Jugoslaviens plats? | 0) Tyskland / 1) Sverige / 2) Danmark / 3) Nederländerna
+spo-0214 [EM i Sverige] Vad stod för första gången på spelarnas tröjor vid fotbolls-EM 1992? | 0) Tröjnummer / 1) Landets flagga / 2) Sponsornamn / 3) Spelarnas namn
+spo-0215 [Sprintkungar] Vilket land representerade sprintern Usain Bolt? | 0) USA / 1) Jamaica / 2) Trinidad och Tobago / 3) Kanada
+spo-0216 [Formel 1] Hur många VM-titlar i Formel 1 vann Michael Schumacher? | 0) Sex / 1) Sju / 2) Åtta / 3) Fem
+spo-0217 [Formel 1] Vilket år blev Michael Schumacher världsmästare i Formel 1 för första gången? | 0) 1994 / 1) 2000 / 2) 1991 / 3) 1997
+spo-0218 [Tennistermer] Vad kallas det i tennis när en spelare samma år vinner alla fyra Grand Slam-turneringarna och OS-guld? | 0) Diamond Slam / 1) Golden Grand Slam / 2) Olympic Slam / 3) Royal Slam
+spo-0219 [Maratonhistoria] Vilken etiopier vann OS-maraton i Rom 1960 barfota? | 0) Abebe Bikila / 1) Mamo Wolde / 2) Haile Gebrselassie / 3) Kenenisa Bekele
+spo-0220 [Längdhopp] Hur långt hoppade Bob Beamon när han satte världsrekord vid OS i Mexico City 1968? | 0) 8,95 meter / 1) 8,45 meter / 2) 9,10 meter / 3) 8,90 meter
+spo-0221 [Friidrott] Vem vann 100 meter, 200 meter, längdhopp och stafett 4×100 meter vid OS 1984? | 0) Edwin Moses / 1) Ben Johnson / 2) Michael Johnson / 3) Carl Lewis

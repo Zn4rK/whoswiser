@@ -1,0 +1,32 @@
+{
+ "built": "2026-12-19",
+ "active": 2573,
+ "dropped": 34,
+ "blind_pending": 159,
+ "duplicates_pending": 228,
+ "by_category": {
+  "Geografi": 308,
+  "Sport och spel": 294,
+  "Djur och natur": 258,
+  "Musik": 232,
+  "Film och tv": 227,
+  "Mat och dryck": 218,
+  "Historia": 214,
+  "Samhälle": 194,
+  "Språk": 184,
+  "Vetenskap": 181,
+  "Litteratur": 123,
+  "Konst och kultur": 100,
+  "Kropp och knopp": 40
+ },
+ "by_scope": {
+  "global": 1832,
+  "se": 539,
+  "nordic": 202
+ },
+ "by_difficulty": {
+  "1": 833,
+  "2": 1249,
+  "3": 491
+ }
+}

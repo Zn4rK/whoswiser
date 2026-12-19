@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "note": "Categories are data. Questions carry a category id; names and colours live here so they can change without touching questions. Swedish/Nordic/global is a separate axis (scope), not a category.",
+  "categories": [
+    {"id": "geografi", "sv": "Geografi", "en": "Geography", "about": "Countries, cities, rivers, lakes, mountains, islands, seas, regions and where famous places are. Not flags, capitals or currencies as the main point."},
+    {"id": "flaggor-och-huvudstader", "sv": "Flaggor och huvudstäder", "en": "Flags and capitals", "about": "Flags, capitals, currencies, national symbols, anthems as facts, country codes."},
+    {"id": "historia", "sv": "Historia", "en": "History", "about": "Prehistory to the 2000s: events, wars, empires, revolutions, explorers, historical figures (not mainly royals), archaeology."},
+    {"id": "kungligheter-och-makthavare", "sv": "Kungligheter och makthavare", "en": "Royals and rulers", "about": "Kings, queens, emperors, dynasties, pharaohs, presidents and prime ministers of the past (no current office holders), palaces and coronations."},
+    {"id": "vetenskap", "sv": "Vetenskap", "en": "Science", "about": "Physics, chemistry, mathematics, elements, units, laws, experiments and scientists."},
+    {"id": "rymden", "sv": "Rymden", "en": "Space", "about": "Planets, moons, stars, galaxies, astronomy, telescopes, space probes and crewed spaceflight."},
+    {"id": "teknik-och-uppfinningar", "sv": "Teknik och uppfinningar", "en": "Technology and inventions", "about": "Inventions and inventors, engineering, computers, the internet, electronics, everyday technology and how things work."},
+    {"id": "kropp-och-knopp", "sv": "Kropp och knopp", "en": "Body and mind", "about": "Anatomy, physiology, the senses, the brain, psychology, sleep, medicine history and discoveries. No medical advice."},
+    {"id": "djur", "sv": "Djur", "en": "Animals", "about": "Mammals, birds, fish, insects, reptiles, amphibians, sea life, dinosaurs, animal records and behaviour, pets and farm animals."},
+    {"id": "natur-och-vader", "sv": "Natur och väder", "en": "Nature and weather", "about": "Plants, trees, flowers, fungi, ecosystems, national parks, geology, volcanoes, earthquakes, weather, climate and natural phenomena."},
+    {"id": "sprak-och-ord", "sv": "Språk och ord", "en": "Language and words", "about": "Words, idioms, proverbs, etymology, foreign languages, abbreviations, alphabets and writing systems, grammar, names."},
+    {"id": "litteratur", "sv": "Litteratur", "en": "Literature", "about": "Novels, authors, poets (facts about, never quotes), drama, literary characters and prizes, genre fiction."},
+    {"id": "barn-och-unga", "sv": "Barn och unga", "en": "Kids and childhood", "about": "Children's and young adult books, picture books, comics for kids, toys, children's TV and films, fairy tales, nursery classics."},
+    {"id": "konst-och-design", "sv": "Konst och design", "en": "Art and design", "about": "Painting, sculpture, art movements, famous artworks, museums, architecture and famous buildings, design, fashion, photography."},
+    {"id": "mytologi-och-legender", "sv": "Mytologi och legender", "en": "Myths and legends", "about": "Norse, Greek, Roman, Egyptian and other mythologies, legends, folklore, sagas, mythical creatures; religions only as neutral, settled facts."},
+    {"id": "musik", "sv": "Musik", "en": "Music", "about": "Classical, opera, jazz, pop, rock, hip-hop, electronic, folk and world music; artists, albums, songs with years (never lyrics), instruments, theory."},
+    {"id": "film", "sv": "Film", "en": "Film", "about": "Films, directors, actors and roles, film history, animation for the big screen, film music, awards with years."},
+    {"id": "tv-serier", "sv": "Tv-serier", "en": "TV", "about": "TV series, sitcoms, game shows, documentaries, animated series, TV history and presenters (past, with years)."},
+    {"id": "sport", "sv": "Sport", "en": "Sport", "about": "Sports rules, equipment and terms, Olympics, championships and athletes with years, records only with years."},
+    {"id": "spel", "sv": "Spel", "en": "Games", "about": "Chess, board games, card games, puzzles, dice games, video games and consoles and their history."},
+    {"id": "mat-och-dryck", "sv": "Mat och dryck", "en": "Food and drink", "about": "Dishes and cuisines, ingredients, spices, fruit and vegetables, baking, coffee and tea, drinks, food science and food history."},
+    {"id": "foretag-och-varumarken", "sv": "Företag och varumärken", "en": "Business and brands", "about": "Companies, brands, logos as descriptions, founders, products and their origins with years, economy basics, money."},
+    {"id": "vardag-och-traditioner", "sv": "Vardag och traditioner", "en": "Everyday life and traditions", "about": "Holidays and traditions, calendar and time, measures, symbols and signs, etiquette, organisations and society basics."},
+    {"id": "fordon-och-resor", "sv": "Fordon och resor", "en": "Vehicles and travel", "about": "Cars, aircraft, trains, ships, bicycles, transport history, airports, famous journeys, tourism and travel facts."}
+  ]
+}

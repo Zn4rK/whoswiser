@@ -1,0 +1,38 @@
+# duplicates (kept the first of each pair)
+nat-0049
+nat-0051
+var-0172
+spr-0084
+var-0158
+var-0193
+var-0135
+var-0132
+spr-0085
+spr-0109
+var-0125
+nat-0091
+spr-0041
+var-0054
+var-0118
+var-0120
+# after blind check
+nat-0084  # spots per wing cover reads as misleading
+spr-0008  # attribution of "Bollen är rund" is disputed
+nat-0087  # too obscure (Finland-Swedish dialect)
+nat-0071  # duplicate of spr-0159 (orangutang)
+# duplicates after the culture part
+kul-0187
+kul-0199
+kul-0206
+kul-0023
+kul-0300
+spr-0123
+noj-0035
+noj-0091
+var-0174
+kul-0074
+kul-0212
+kul-0220
+# after round-two blind check
+spo-0127  # origin of the international name "handball" is disputed (German/Danish/Swedish)
+sam-0104  # 14 carat is also common, so the answer is arguable

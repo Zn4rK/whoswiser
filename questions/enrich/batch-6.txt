@@ -1,0 +1,323 @@
+vet-0010 | Kropp och knopp | Människokroppen | Vilket är människokroppens största organ? → Huden
+vet-0011 | Kropp och knopp | Människokroppen | Ungefär hur många ben har en vuxen människas skelett? → 206
+vet-0012 | Kropp och knopp | Människokroppen | Var i kroppen sitter stigbygeln? → I örat
+vet-0013 | Kropp och knopp | Människokroppen | Hur många hjärtrum har människans hjärta? → Fyra
+vet-0014 | Kropp och knopp | Människokroppen | Vilken är människokroppens största muskel? → Stora sätesmuskeln
+vet-0015 | Vetenskap | Svenska forskare | Vilken svensk har gett namn åt temperaturskalan där vatten fryser vid 0 grader? → Anders Celsius
+vet-0016 | Vetenskap | Varmt och kallt | I Anders Celsius ursprungliga skala från 1742, vid hur många grader kokade vatten? → 0 grader
+vet-0017 | Vetenskap | Nordiskt ljus | Anders Celsius var först med att koppla norrskenet till förändringar i vad? → Jordens magnetfält
+vet-0018 | Vetenskap | Jordens form | Vilken form på jorden bekräftade den franska expeditionen till Lappland 1736–37, där Anders Celsius deltog? → Tillplattad vid polerna
+vet-0019 | Vetenskap | Svenska forskare | Vem lade grunden till systemet där varje art får ett tvådelat latinskt namn? → Carl von Linné
+vet-0020 | Vetenskap | Svenska forskare | I vilket landskap föddes Carl von Linné? → Småland
+vet-0021 | Vetenskap | Vulkaner | Vad kallas smält bergmassa som har nått jordytan vid ett vulkanutbrott? → Lava
+vet-0022 | Vetenskap | Gröna kemin | Vad kallas processen där växter omvandlar ljusenergi till kemisk energi? → Fotosyntes
+vet-0023 | Vetenskap | Ur matteboken | Hur många grader är vinkelsumman i en triangel? → 180
+vet-0024 | Vetenskap | Ur matteboken | Vad kallas en månghörning med åtta sidor? → Oktagon
+vet-0025 | Vetenskap | Talens värld | Vilket är det minsta primtalet? → 2
+vet-0026 | Vetenskap | I kalendern | Hur ofta inträffar normalt ett skottår? → Vart fjärde år
+vet-0027 | Kropp och knopp | Blodet | Vilken blodgrupp brukar kallas universell givare? → 0 negativ
+vet-0028 | Kropp och knopp | Blodet | Vilken österrikisk läkare upptäckte människans blodgrupper? → Karl Landsteiner
+vet-0029 | Kropp och knopp | Tänder | Hur många permanenta tänder har en vuxen människa normalt, visdomständerna inräknade? → 32
+vet-0030 | Kropp och knopp | Tänder | Hur många mjölktänder har ett barn normalt? → 20
+vet-0031 | Vetenskap | Måttenheter | Vad mäts i enheten hertz? → Frekvens
+vet-0032 | Vetenskap | I kalendern | Vilket av dessa år var inte ett skottår? → 1900
+vet-0033 | Vetenskap | Elektricitet | Vilken enhet används för elektrisk resistans? → Ohm
+vet-0034 | Vetenskap | Fysikens giganter | Vem formulerade relativitetsteorin? → Albert Einstein
+vet-0035 | Vetenskap | Varmt och kallt | Vid hur många grader Celsius kokar vatten vid normalt lufttryck? → 100
+vet-0036 | Vetenskap | Solen | Ungefär hur lång tid tar det för solljuset att nå jorden? → Drygt åtta minuter
+vet-0037 | Vetenskap | Vädret | Vad mäter en barometer? → Lufttryck
+vet-0038 | Vetenskap | Uppfinnare | Vem brukar räknas som barometerns uppfinnare? → Evangelista Torricelli
+vet-0039 | Vetenskap | Kemins historia | Vilken svensk kemist skapade det system av kemiska beteckningar, som O för syre, som fortfarande används? → Jöns Jacob Berzelius
+vet-0040 | Vetenskap | Kemins historia | Vilken gas upptäckte apotekaren Carl Wilhelm Scheele och kallade för ”eldluft”? → Syre
+vet-0041 | Vetenskap | Nobelpriset | Vilken institution utser enligt Alfred Nobels testamente pristagarna i fysik och kemi? → Kungliga Vetenskapsakademien
+vet-0042 | Vetenskap | Nobelpriset | Vem blev 1903 Sveriges första Nobelpristagare? → Svante Arrhenius
+vet-0043 | Vetenskap | Klimatet | Svante Arrhenius var först med att beräkna hur jordens temperatur påverkas av halten av vilken gas i luften? → Koldioxid
+vet-0044 | Vetenskap | Små mått | Hur lång är längdenheten ångström, som är uppkallad efter en svensk fysiker? → 0,1 nanometer
+vet-0045 | Vetenskap | Grundämnen | Vilken by i Stockholms skärgård har gett namn åt fyra grundämnen? → Ytterby
+vet-0046 | Vetenskap | Grundämnen | Vilket grundämne har fått sitt namn efter Stockholm? → Holmium
+vet-0047 | Vetenskap | Grundämnen | Grundämnet hafnium har fått sitt namn efter det latinska namnet på vilken stad? → Köpenhamn
+vet-0048 | Vetenskap | Stjärnskådare | På vilken ö byggde Tycho Brahe sitt observatorium Uraniborg? → Ven
+vet-0049 | Vetenskap | Stjärnskådare | Vad visade den danske astronomen Ole Rømer år 1676? → Att ljuset har en ändlig hastighet
+vet-0050 | Vetenskap | Elektricitet | Vad upptäckte den danske fysikern Hans Christian Ørsted? → Att elektrisk ström skapar magnetfält
+vet-0051 | Vetenskap | Nobelpriset | Vilken dansk fysiker fick Nobelpriset i fysik 1922 för sin forskning om atomens uppbyggnad? → Niels Bohr
+vet-0052 | Vetenskap | Siffror och tal | Matematikpriset Abelpriset delas ut av kungen i vilket land? → Norge
+vet-0053 | Vetenskap | Nordiskt ljus | Den norske fysikern Kristian Birkeland är mest känd för sina teorier om vilket fenomen? → Norrsken
+vet-0054 | Vetenskap | Datorer | Vilket operativsystems kärna skapade finländaren Linus Torvalds 1991? → Linux
+vet-0055 | Vetenskap | Trådlöst | I vilken svensk stad började utvecklingen av det som blev Bluetooth år 1989? → Lund
+vet-0056 | Vetenskap | Våra förfäder | Vilken utdöd människoarts arvsmassa är nobelpristagaren Svante Pääbo mest känd för att ha kartlagt? → Neandertalmänniskans
+vet-0057 | Vetenskap | Nobelpriset | Vilket år delades Nobelpriset ut för första gången? → 1901
+vet-0058 | Kropp och knopp | Ögat | Allvar Gullstrand fick Nobelpriset 1911 för forskning om hur ljuset bryts i vilket organ? → Ögat
+vet-0059 | Vetenskap | Solsystemet | Mellan vilka planeters banor ligger asteroidbältet? → Mars och Jupiter
+vet-0060 | Vetenskap | Solsystemet | Ungefär hur stor del av solsystemets totala massa finns i solen? → Drygt 99 procent
+vet-0061 | Vetenskap | Planeterna | Vilken av Jupiters månar är känd för sina aktiva vulkaner? → Io
+vet-0062 | Vetenskap | Planeterna | Vad är Jupiters stora röda fläck? → Ett jättelikt stormsystem
+vet-0063 | Vetenskap | Planeterna | Vad heter Saturnus största måne? → Titan
+vet-0064 | Vetenskap | Nordiskt ljus | Inom vilket område forskade nobelpristagaren Hannes Alfvén? → Plasmafysik
+vet-0065 | Vetenskap | Ur matteboken | Talet pi är förhållandet mellan en cirkels omkrets och vad? → Diameter
+vet-0066 | Vetenskap | Ur matteboken | Vad kallas den längsta sidan i en rätvinklig triangel? → Hypotenusa
+vet-0067 | Kropp och knopp | Hjärnans kemi | Vilken signalsubstans i hjärnan är nobelpristagaren Arvid Carlsson mest känd för att ha forskat om? → Dopamin
+vet-0068 | Vetenskap | Måttenheter | Hur många kilometer är en svensk mil i dag? → 10
+vet-0069 | Vetenskap | Datorns språk | Vilka två siffror används i det binära talsystemet? → 0 och 1
+vet-0070 | Vetenskap | Talföljder | Vilket tal kommer härnäst i Fibonaccis talföljd: 1, 1, 2, 3, 5, 8 …? → 13
+vet-0071 | Vetenskap | Ur matteboken | Hur många sidor har ett möbiusband? → En
+vet-0072 | Vetenskap | Datorer | Vad hette Sveriges första elektroniska dator, som blev klar 1953? → BESK
+vet-0073 | Vetenskap | Siffror och tal | Vilken matematiker blev 1889 professor i Stockholm som första kvinna i Europa i modern tid med en sådan tjänst? → Sofia Kovalevskaja
+vet-0074 | Vetenskap | Grundämnen | Vilket grundämne döpte Jöns Jacob Berzelius efter åskguden Tor? → Torium
+vet-0075 | Vetenskap | Ljudvågor | Vad kallas fenomenet att en ambulanssiren låter lägre i tonhöjd när den har passerat? → Dopplereffekten
+vet-0076 | Vetenskap | Kvantvärlden | Vilket djur ingår i Erwin Schrödingers berömda tankeexperiment från 1935? → En katt
+vet-0077 | Vetenskap | Partikeljakt | Vilken partikel meddelade forskare vid CERN den 4 juli 2012 att de sannolikt hade hittat? → Higgsbosonen
+vet-0078 | Vetenskap | Jordklotet | Vilket grundämne är, räknat i massa, det vanligaste på jorden som helhet? → Järn
+vet-0079 | Kropp och knopp | Tänder | Vilket är det hårdaste ämnet i människokroppen? → Tandemalj
+vet-0080 | Vetenskap | Stjärnskådare | Vilken astronom var Tycho Brahes assistent och byggde sina planetlagar på hans mätdata? → Johannes Kepler
+vet-0081 | Vetenskap | Stjärnskådare | Vad förlorade den danske astronomen Tycho Brahe i en duell 1566? → En del av näsan
+vet-0082 | Vetenskap | Vädret | I vilket av atmosfärens lager äger i stort sett allt väder rum? → Troposfären
+vet-0083 | Vetenskap | Luften vi andas | Vilken sorts strålning från solen absorberas av ozonlagret? → UV-strålning
+vet-0084 | Kropp och knopp | Svensk medicin | Vilken apparat opererades 1958 för första gången in helt i en människa, vid Karolinska institutet i Solna? → Pacemaker
+vet-0085 | Kropp och knopp | Svensk medicin | Olof Rudbeck den äldre var en av pionjärerna i studiet av vilka kärl i kroppen? → Lymfkärlen
+vet-0086 | Vetenskap | Jordklotet | Vad upptäckte den danska seismologen Inge Lehmann år 1936? → Jordens fasta inre kärna
+vet-0087 | Vetenskap | Rymdfart | Vem blev 2006 den förste svensken i rymden? → Christer Fuglesang
+vet-0088 | Vetenskap | Rymdfart | Nära vilken stad ligger den svenska rymdbasen Esrange? → Kiruna
+vet-0089 | Vetenskap | I kemisalen | Vilken av följande gaser är en ädelgas? → Argon
+vet-0090 | Vetenskap | Syror och baser | Vilket pH-värde har en neutral lösning vid 25 °C? → 7
+vet-0091 | Vetenskap | Metaller | Vilka två metaller består brons vanligen av? → Koppar och tenn
+vet-0092 | Vetenskap | I köksskåpet | Vad kallas natriumklorid, NaCl, i vardagligt tal? → Koksalt
+vet-0093 | Vetenskap | Svenska uppfinningar | Vad uppfann KTH-studenterna Baltzar von Platen och Carl Munters 1922? → Absorptionskylskåpet
+vet-0094 | Vetenskap | Svenska pionjärer | Vilken gröda visade Eva Ekeblad på 1700-talet att man kunde göra mjöl och brännvin av? → Potatis
+vet-0095 | Vetenskap | I kemisalen | Av vilket grundämne består en diamant? → Kol
+vet-0096 | Vetenskap | Hårda fakta | Vilket värde har diamant på Mohs hårdhetsskala? → 10
+vet-0097 | Kropp och knopp | Hormoner | I vilket organ bildas hormonet insulin? → Bukspottkörteln
+vet-0098 | Vetenskap | Kärnfysik | Vilken fysiker, med både österrikiskt och svenskt medborgarskap, hade en nyckelroll när kärnklyvningen upptäcktes? → Lise Meitner
+vet-0099 | Vetenskap | Ljusets fart | Ungefär hur långt färdas ljuset i vakuum på en sekund? → 300 000 km
+vet-0100 | Vetenskap | Fysikens giganter | I vilket verk från 1687 lade Isaac Newton fram sina rörelselagar och gravitationslagen? → Principia
+vet-0101 | Vetenskap | Stjärnskådare | Vilken planets fyra största månar upptäckte Galileo Galilei med sitt teleskop? → Jupiters
+vet-0102 | Vetenskap | Strålande fynd | Vem fick det allra första Nobelpriset i fysik, år 1901? → Wilhelm Röntgen
+vet-0103 | Vetenskap | Fysikens giganter | Vad står bokstaven c för i Einsteins formel E = mc²? → Ljusets hastighet
+vet-0104 | Kropp och knopp | Blodet | Vilket protein i de röda blodkropparna transporterar syre? → Hemoglobin
+vet-0105 | Vetenskap | Fysikens giganter | För vilken upptäckt fick Albert Einstein Nobelpriset i fysik? → Fotoelektriska effekten
+vet-0106 | Vetenskap | I kemisalen | Vilken kemist är mest känd för att ha ställt upp det periodiska systemet på 1860-talet? → Dmitrij Mendelejev
+vet-0107 | Vetenskap | Solen | Vilket grundämne upptäcktes 1868 som en okänd gul linje i solljusets spektrum? → Helium
+vet-0108 | Kropp och knopp | Arvet | Hur många kromosomer har en människa normalt i sina kroppsceller? → 46
+vet-0109 | Kropp och knopp | Medicinens historia | Vem upptäckte penicillinet år 1928? → Alexander Fleming
+vet-0110 | Kropp och knopp | Hjärnan | Vilken del av hjärnan har framför allt hand om balans och koordination av rörelser? → Lillhjärnan
+vet-0111 | Kropp och knopp | Vitaminer | Brist på vilket vitamin orsakar skörbjugg? → C-vitamin
+vet-0112 | Kropp och knopp | Vitaminer | Vilket vitamin bildas i huden när den utsätts för solens UV-strålning? → D-vitamin
+vet-0113 | Kropp och knopp | Andningen | Hur många lober har människans högra lunga? → Tre
+vet-0114 | Kropp och knopp | Andningen | Vad kallas de små lungblåsor där syre tas upp i blodet? → Alveoler
+vet-0115 | Vetenskap | Vattnets gåtor | Vid ungefär vilken temperatur har vatten sin högsta densitet? → 4 °C
+vet-0116 | Vetenskap | Kvantvärlden | Vem formulerade osäkerhetsprincipen inom kvantmekaniken år 1927? → Werner Heisenberg
+vet-0117 | Kropp och knopp | Kroppens delar | Vilken sena förbinder vadmuskeln med hälen? → Hälsenan
+vet-0118 | Vetenskap | Elektricitet | Vem räknas som uppfinnaren av det elektriska batteriet? → Alessandro Volta
+vet-0119 | Vetenskap | Måttenheter | Vad mäts i enheten newton? → Kraft
+vet-0120 | Vetenskap | Månresan | Vem stannade kvar i omloppsbana runt månen när Armstrong och Aldrin landade med Apollo 11? → Michael Collins
+vet-0121 | Kropp och knopp | Skelettet | Vilket är människokroppens längsta ben? → Lårbenet
+vet-0122 | Kropp och knopp | Arvet | Vilka två forskare föreslog att DNA-molekylen har formen av en dubbelspiral? → Watson och Crick
+vet-0123 | Vetenskap | Nobelpriset | Vem är den enda som har fått Nobelpris inom två olika naturvetenskapliga områden? → Marie Curie
+vet-0124 | Vetenskap | Kemins historia | Vilket grundämne döpte Marie Curie efter sitt hemland? → Polonium
+vet-0125 | Kropp och knopp | Medicinens historia | Vilken engelsk läkare var först med en modern beskrivning av blodomloppet? → William Harvey
+vet-0126 | Kropp och knopp | Medicinens historia | Mot vilken sjukdom utvecklade Edward Jenner sitt vaccin på 1790-talet? → Smittkoppor
+vet-0127 | Vetenskap | Datorns språk | Hur många bitar består en byte normalt av? → 8
+vet-0128 | Vetenskap | Kodknäckare | Vilken tysk chiffermaskin var Alan Turing med och knäckte under andra världskriget? → Enigma
+vet-0129 | Vetenskap | Ytor och mått | Hur många kvadratmeter är en hektar? → 10 000
+vet-0130 | Vetenskap | Ytor och mått | Hur många millimeter är en engelsk tum, inch? → 25,4
+vet-0131 | Vetenskap | Uppfinnare | Vilken apparat, en föregångare till grammofonen, uppfann Thomas Edison? → Fonografen
+vet-0132 | Vetenskap | Kodknäckare | Vilken brittisk matematiker på 1800-talet är känd för sitt arbete med Charles Babbages analytiska maskin? → Ada Lovelace
+vet-0133 | Vetenskap | Uppfinnare | Vem konstruerade den första åskledaren år 1752? → Benjamin Franklin
+vet-0134 | Vetenskap | Jordskalv | Vad har Richterskalan använts för att ange styrkan hos? → Jordbävningar
+vet-0135 | Vetenskap | På webben | Vad står förkortningen HTML för? → HyperText Markup Language
+vet-0136 | Vetenskap | Datorer | Vem lanserade programspråket Python år 1991? → Guido van Rossum
+vet-0137 | Vetenskap | Jordklotet | Vilken teori lade Alfred Wegener fram 1912? → Kontinentaldriften
+vet-0138 | Vetenskap | Atomen | Vem drog efter försök med guldfolie slutsatsen att atomen har en liten, positivt laddad kärna? → Ernest Rutherford
+vet-0139 | Vetenskap | Vädret | Vad anger Beaufortskalan? → Vindstyrka
+vet-0140 | Vetenskap | Måttenheter | Vilken av dessa är en av SI-systemets sju grundenheter? → Kelvin
+vet-0141 | Vetenskap | Rymden | Vad mäter enheten ljusår? → Avstånd
+vet-0142 | Vetenskap | Rymdfart | Vilket år sköt Sovjetunionen upp Sputnik 1, den första konstgjorda satelliten? → 1957
+vet-0143 | Vetenskap | Rymdfart | Vad hette hunden som 1957 blev den första levande varelsen i omloppsbana runt jorden? → Lajka
+vet-0144 | Vetenskap | Rymdfart | Vem blev 1963 den första kvinnan i rymden? → Valentina Teresjkova
+vet-0145 | Vetenskap | Uppfinnare | I vilken stad föddes Alfred Nobel år 1833? → Stockholm
+vet-0146 | Kropp och knopp | Kroppens delar | Vilket organ pumpar runt blodet i kroppens kretslopp? → Hjärtat
+vet-0147 | Vetenskap | Planeterna | Vilken av dessa planeter är en gasjätte? → Saturnus
+vet-0148 | Vetenskap | Ljudvågor | I vilket av dessa ämnen färdas ljud snabbast? → Järn
+vet-0149 | Vetenskap | Talens värld | Vilket värde avrundas talet pi ofta till i vardagen? → 3,14
+vet-0150 | Vetenskap | Rymden | Vilken himlakropp omklassificerades 2006 från planet till dvärgplanet? → Pluto
+vet-0151 | Vetenskap | Rymdteleskop | Vilket rymdteleskop sköt NASA och ESA upp år 1990? → Hubbleteleskopet
+vet-0152 | Vetenskap | Planeterna | Vad heter planeten Mars två månar? → Fobos och Deimos
+vet-0153 | Vetenskap | Datorer | Vilket versionshanteringssystem började Linus Torvalds utveckla år 2005? → Git
+vet-0154 | Vetenskap | Fysikens giganter | Till vilket land flydde den danske fysikern Niels Bohr i september 1943? → Sverige
+vet-0155 | Vetenskap | Nobelpriset | Vilken svensk nobelpristagare i fysiologi eller medicin var far till Svante Pääbo? → Sune Bergström
+vet-0156 | Vetenskap | Planeterna | Vilken planet var fram till 1977 den enda med kända ringar? → Saturnus
+vet-0157 | Kropp och knopp | Skelettet | Hur många halskotor har människan, liksom de flesta andra däggdjur? → Sju
+vet-0158 | Vetenskap | Metaller | Vilken metall var dansken H.C. Ørsted först med att framställa i metallisk form, år 1824? → Aluminium
+vet-0159 | Vetenskap | Varmt och kallt | Vilken temperaturskala utvecklades ur en skala av den danske astronomen Ole Rømer? → Fahrenheit
+vet-0160 | Vetenskap | Svenska pionjärer | Vad kallade Carl von Linné sina främsta elever, av vilka många reste ut i världen? → Apostlar
+vet-0161 | Vetenskap | Natthimlen | Vilken stjärna syns alltid norrut på norra halvklotet och har länge använts för att hitta norr? → Polstjärnan
+vet-0162 | Vetenskap | Natthimlen | Vilken astronom lade på 1500-talet fram vetenskapliga stöd för att jorden och planeterna kretsar kring solen? → Nikolaus Kopernikus
+vet-0163 | Vetenskap | Himlens upptäckter | Vilken planet hittades 1846 med hjälp av matematiska beräkningar av dess position? → Neptunus
+vet-0164 | Vetenskap | Kometer | Ungefär hur lång är omloppstiden för Halleys komet? → 76 år
+vet-0165 | Vetenskap | Rymden | På vilken planet ligger vulkanen Olympus Mons? → Mars
+vrl-0001 | Geografi | Asiens huvudstäder | Vad heter Sydkoreas huvudstad? → Seoul
+vrl-0002 | Geografi | Asiens huvudstäder | Vad heter Filippinernas huvudstad? → Manila
+vrl-0003 | Geografi | Asiens huvudstäder | Vad heter Mongoliets huvudstad? → Ulan Bator
+vrl-0004 | Geografi | Asiens huvudstäder | Vad heter Laos huvudstad? → Vientiane
+vrl-0005 | Geografi | Bergsriken | Vad heter Nepals huvudstad? → Katmandu
+vrl-0006 | Geografi | Asiens huvudstäder | Vad heter Indiens huvudstad? → New Delhi
+vrl-0007 | Geografi | Asiens floder | Vilken flod rinner genom Bangkok? → Chao Phraya
+vrl-0008 | Geografi | Sund och farleder | Vilket sund skiljer Malackahalvön från Sumatra? → Malackasundet
+vrl-0009 | Geografi | Asiens floder | Vilken flod brukar kallas den kinesiska civilisationens vagga? → Gula floden
+vrl-0010 | Geografi | Stadsstater | Vilken stadsstat ligger vid Malackahalvöns sydspets? → Singapore
+vrl-0011 | Geografi | Namnens ursprung | Vilket djur syftar namnet Singapore på? → Lejon
+vrl-0012 | Historia | Gamla huvudstäder | Vilken stad var Japans huvudstad från 794 till 1868? → Kyoto
+vrl-0013 | Geografi | Bergsriken | Vilket kungadöme i Himalaya heter Druk Yul på det egna språket? → Bhutan
+vrl-0014 | Geografi | Sidenvägens städer | I vilket land ligger den gamla sidenvägsstaden Samarkand? → Uzbekistan
+vrl-0015 | Geografi | Asiens floder | Vilken flod mynnar i ett enormt delta i södra Vietnam? → Mekong
+vrl-0016 | Geografi | Världens tak | Vilket bergsområde i Centralasien kallas världens tak? → Pamir
+vrl-0017 | Geografi | Gamla namn | Vad hette Thailand tidigare? → Siam
+vrl-0018 | Historia | Kolonialtiden | Vilket land i Sydostasien koloniserades aldrig av någon europeisk makt? → Thailand
+vrl-0019 | Geografi | Gamla namn | Vad hette Sri Lanka fram till 1972? → Ceylon
+vrl-0020 | Geografi | Gamla namn | Vad heter den vietnamesiska stad som tidigare hette Saigon? → Ho Chi Minh-staden
+vrl-0021 | Geografi | Asiens storstäder | Vilken är Pakistans största stad? → Karachi
+vrl-0022 | Geografi | Höga berg | I vilken bergskedja ligger K2? → Karakoram
+vrl-0023 | Geografi | Öar i Asien | Vilken religion har majoriteten av invånarna på Bali, till skillnad från Indonesien i övrigt? → Hinduism
+vrl-0024 | Historia | Bergsbestigare | Vem nådde toppen av Mount Everest tillsammans med Edmund Hillary 1953? → Tenzing Norgay
+vrl-0025 | Geografi | Stora öar | Vilka två länder delar på ön Nya Guinea? → Indonesien och Papua Nya Guinea
+vrl-0026 | Historia | Kärlekens monument | Till minne av vem lät Shah Jahan uppföra Taj Mahal? → Mumtaz Mahal
+vrl-0027 | Historia | Tempelstäder | Åt vilken hinduisk gud helgades templet Angkor Wat? → Vishnu
+vrl-0028 | Geografi | Afrikas huvudstäder | Vad heter Ghanas huvudstad? → Accra
+vrl-0029 | Geografi | Afrikas huvudstäder | Vad heter Senegals huvudstad? → Dakar
+vrl-0030 | Geografi | Afrikas huvudstäder | Vad heter Ugandas huvudstad? → Kampala
+vrl-0031 | Geografi | Nordafrika | Vad heter Tunisiens huvudstad? → Tunis
+vrl-0032 | Geografi | Afrikas huvudstäder | Vad heter Zimbabwes huvudstad? → Harare
+vrl-0033 | Geografi | Afrikas huvudstäder | Vilket land har Ouagadougou som huvudstad? → Burkina Faso
+vrl-0034 | Geografi | Nilen | I vilken stad flyter Vita och Blå Nilen samman? → Khartoum
+vrl-0035 | Geografi | Nilen | Vid vilken sjö i Etiopien bildas Blå Nilen? → Tanasjön
+vrl-0036 | Geografi | Nilen | Vilken flod har Victoriasjön som källa? → Vita Nilen
+vrl-0037 | Geografi | Vattenfall | Vilket vattenfall kallas på lozi Mosi-oa-Tunya, den dundrande röken? → Victoriafallen
+vrl-0038 | Geografi | Afrikas städer | I vilken stad har Afrikanska unionen sitt säte? → Addis Abeba
+vrl-0039 | Geografi | Afrikas städer | Vilken är Nigerias största stad? → Lagos
+vrl-0040 | Historia | Afrikas historia | Vilket år blev Nelson Mandela Sydafrikas president? → 1994
+vrl-0041 | Historia | Afrikas historia | Vilken sydafrikansk president beordrade Nelson Mandelas frigivning 1990? → F.W. de Klerk
+vrl-0042 | Historia | Kolonialtiden | Vilket år blev Algeriet självständigt från Frankrike? → 1962
+vrl-0043 | Historia | Upptäcktsresor | Vilken journalist fann den saknade upptäcktsresanden David Livingstone 1871? → Henry Morton Stanley
+vrl-0044 | Historia | Faraonernas land | Vilken farao lät uppföra templen i Abu Simbel? → Ramses II
+vrl-0045 | Historia | Faraonernas land | Vem var drottning och hustru till farao Akhenaton? → Nefertiti
+vrl-0046 | Historia | Faraonernas land | Vilken dynasti tillhörde Egyptens drottning Kleopatra VII? → Ptolemeerna
+vrl-0047 | Historia | Antikens underverk | Utanför vilken stad låg antikens fyrtorn på Faros? → Alexandria
+vrl-0048 | Historia | Antikens underverk | I vilken stad sägs de hängande trädgårdarna, ett av världens sju underverk, ha legat? → Babylon
+vrl-0049 | Historia | Mesopotamien | Mellan vilka två floder låg Mesopotamien? → Eufrat och Tigris
+vrl-0050 | Historia | Forntida skrift | Vilket språk står, vid sidan av egyptiska, på Rosettestenen? → Grekiska
+vrl-0051 | Historia | Inkariket | Vilken stad var inkarikets huvudstad? → Cusco
+vrl-0052 | Historia | Aztekerna | Vilken aztekisk härskare sände gåvor till Hernán Cortés när denne kom till Mexiko? → Moctezuma II
+vrl-0053 | Historia | Inkariket | Vilken inkahärskare tog Francisco Pizarro som gisslan 1532? → Atahualpa
+vrl-0054 | Historia | Conquistadorer | Vilken stad grundades av conquistadoren Francisco Pizarro? → Lima
+vrl-0055 | Historia | Latinamerikas historia | Vem ledde den regering som tog makten på Kuba efter revolutionen 1959? → Fidel Castro
+vrl-0056 | Geografi | Karibien | Vad heter Kubas huvudstad? → Havanna
+vrl-0057 | Historia | Latinamerikas historia | Från vilket land blev Brasilien självständigt 1822? → Portugal
+vrl-0058 | Historia | Gamla huvudstäder | Vilken stad var Brasiliens huvudstad fram till 1960, då Brasília tog över? → Rio de Janeiro
+vrl-0059 | Geografi | Officiella språk | Vilket land i Sydamerika har nederländska som officiellt språk? → Surinam
+vrl-0060 | Historia | Kanaler | Vilket år öppnades Panamakanalen? → 1914
+vrl-0061 | Historia | Mayafolket | Vad kallade aztekerna den befjädrade ormguden, som mayafolket kallade Kukulkan? → Quetzalcóatl
+vrl-0062 | Historia | Inkariket | Vilken historiker från Yale gjorde inkastaden Machu Picchu känd för omvärlden? → Hiram Bingham
+vrl-0063 | Historia | Mystiska statyer | Vad kallas de stora stenstatyerna på Påskön? → Moai
+vrl-0064 | Historia | Upptäcktsresor | I vilket nuvarande land dog Ferdinand Magellan 1521? → Filippinerna
+vrl-0065 | Historia | Söderhavets historia | På vilken ö dog upptäcktsresanden James Cook 1779? → Hawaii
+vrl-0066 | Geografi | Down Under | Vilken är Nya Zeelands största stad? → Auckland
+vrl-0067 | Historia | Australiens historia | Vilka två städer rivaliserade om att bli Australiens huvudstad innan Canberra valdes? → Sydney och Melbourne
+vrl-0068 | Historia | Kolonialtiden | Vilket år lämnade Storbritannien över Hongkong till Kina? → 1997
+vrl-0069 | Historia | Kolonialtiden | I samband med vilket krig blev Hongkong brittiskt? → Första opiumkriget
+vrl-0070 | Historia | Asiens historia | Vem utropade Folkrepubliken Kina 1949? → Mao Zedong
+vrl-0071 | Historia | Kinas dynastier | Vilken kinesisk dynasti grundades av Khubilai khan? → Yuandynastin
+vrl-0072 | Historia | Kinas dynastier | Vem var Kinas förste kejsare? → Qin Shi Huangdi
+vrl-0073 | Historia | Kinas dynastier | Under vilka två dynastier användes Förbjudna staden av det kejserliga hovet? → Ming och Qing
+vrl-0074 | Historia | Samurajernas Japan | Vilken titel bar de härskare som i praktiken styrde Japan under Tokugawatiden? → Shogun
+vrl-0075 | Historia | Gamla namn | Vad hette Tokyo innan staden fick sitt nuvarande namn 1868? → Edo
+vrl-0076 | Historia | Koreas historia | Vilken breddgrad bestämdes 1945 som gräns mellan ockupationszonerna i Korea? → 38:e breddgraden
+vrl-0077 | Historia | Koreas historia | Vilket år ingicks vapenstilleståndet i Koreakriget? → 1953
+vrl-0078 | Historia | Indiens historia | Vilken ny stat bildades när Brittiska Indien delades 1947? → Pakistan
+vrl-0079 | Historia | Handelsvägar | Vad kallas det nätverk av handelsvägar som förband Kina och Europa genom Centralasien? → Sidenvägen
+vrl-0080 | Historia | Korstågen | Vilken stad ville man vinna kontroll över med det första korståget 1095–1099? → Jerusalem
+vrl-0081 | Historia | Islam | Mot vilken stad vänder sig muslimer när de ber? → Mecka
+vrl-0082 | Historia | Islam | Till vilken stad flydde Muhammed från Mecka med sina anhängare? → Medina
+vrl-0083 | Historia | Tideräkningar | Vilket år räknas den islamiska tideräkningen från? → 622
+vrl-0084 | Historia | Pilgrimsfärder | Vad kallas pilgrimsfärden till Mecka, som varje frisk vuxen muslim som har råd bör göra? → Hajj
+vrl-0085 | Historia | Högtider | Under vilken månad i det islamiska året fastar muslimer? → Ramadan
+vrl-0086 | Geografi | Heliga platser | Vad heter den stora helgedomen i Mecka? → Kaba
+vrl-0087 | Geografi | Heliga platser | Vilken stad räknas som islams tredje heligaste, efter Mecka och Medina? → Jerusalem
+vrl-0088 | Historia | Buddhismen | Vad hette den man som blev känd som Buddha? → Siddharta Gautama
+vrl-0089 | Geografi | Heliga platser | I vilket nuvarande land ligger Lumbini, där buddhismen har sitt ursprung? → Nepal
+vrl-0090 | Historia | Buddhismen | Under vilket slags träd mediterade Buddha när han nådde upplysning enligt traditionen? → Bodhiträd
+vrl-0091 | Historia | Buddhismen | I vad brukar buddhismens grundläggande lära sammanfattas? → De fyra ädla sanningarna
+vrl-0092 | Historia | Forntida Indien | Vilken kung i Mauryariket antog buddhismen och spred den i sitt rike? → Ashoka
+vrl-0093 | Historia | Gudar och gudinnor | Vilken hinduisk gud framställs som Skaparen, vid sidan av Vishnu och Shiva? → Brahma
+vrl-0094 | Historia | Gudar och gudinnor | Vilka är guden Vishnus två viktigaste avatarer? → Rama och Krishna
+vrl-0095 | Historia | Heliga skrifter | Vad kallas hinduismens viktigaste och äldsta heliga texter? → Vedaskrifterna
+vrl-0096 | Historia | Heliga skrifter | Vad kallas de fem Moseböckerna inom judendomen? → Tora
+vrl-0097 | Geografi | Heliga platser | På vilket berg tog Mose emot de tio budorden enligt Bibeln? → Sinai
+vrl-0098 | Historia | Högtider | Vilken judisk högtid varar i åtta dagar, med ett nytt ljus tänt varje kväll? → Chanukka
+vrl-0099 | Historia | Högtider | Vad heter den högtid då judar firar nyår? → Rosh ha-Shanah
+vrl-0100 | Historia | Världsreligioner | Vem grundade sikhismen? → Guru Nanak
+vrl-0101 | Geografi | Heliga platser | I vilken indisk stad ligger sikhernas Gyllene templet? → Amritsar
+vrl-0102 | Historia | Heliga skrifter | Vad heter sikhernas heliga skrift? → Adi Granth
+vrl-0103 | Vetenskap | Stjärnskådare | Vem upptäckte planeten Uranus år 1781? → William Herschel
+vrl-0104 | Kropp och knopp | Medicinens historia | Vilken grek kallas läkekonstens fader? → Hippokrates
+vrl-0105 | Vetenskap | Ur matteboken | Vem presenterade 1994 det första giltiga beviset för Fermats stora sats? → Andrew Wiles
+vrl-0106 | Vetenskap | Ur matteboken | Vilken tysk matematiker delar äran med Isaac Newton för infinitesimalkalkylen? → Gottfried Wilhelm Leibniz
+vrl-0107 | Vetenskap | Fysikens giganter | I vilken italiensk stad föddes Galileo Galilei? → Pisa
+vrl-0108 | Vetenskap | Fysikens giganter | I vilket land föddes fysikern Ernest Rutherford? → Nya Zeeland
+vrl-0109 | Vetenskap | Strålning | Vilken fransk fysiker upptäckte radioaktiviteten, som makarna Curie sedan forskade om? → Henri Becquerel
+vrl-0110 | Vetenskap | Datorhistoria | Vilken poet var far till matematikern Ada Lovelace? → Lord Byron
+vrl-0111 | Vetenskap | Ur matteboken | Vilken grekisk matematiker visade att det finns oändligt många primtal? → Euklides
+vrl-0112 | Vetenskap | Ur matteboken | I vilket land uppfanns det siffersystem som vi kallar arabiska siffror? → Indien
+vrl-0113 | Vetenskap | Uppfinnare | Vilken uppfinnare kallades Trollkarlen från Menlo Park? → Thomas Edison
+vrl-0114 | Vetenskap | Fysikens experiment | Vad var Foucaults pendel tänkt att visa? → Att jorden roterar
+vrl-0115 | Vetenskap | Nobelpriset | Vem fick Nobelpriset 1923 tillsammans med John Macleod för upptäckten av insulin? → Frederick Banting
+vrl-0116 | Vetenskap | Stjärnskådare | Vilken form har planetbanorna enligt Keplers första lag? → Ellipser
+vrl-0117 | Vetenskap | Kallt, kallare, kallast | Vid vilken temperatur ligger absoluta nollpunkten? → −273,15 °C
+vrl-0118 | Vetenskap | Fysikens giganter | Vad hette fysikern Lord Kelvin egentligen? → William Thomson
+vrl-0119 | Vetenskap | Planeterna | Vilken planet roterar med en axellutning på nästan 98 grader? → Uranus
+vrl-0120 | Vetenskap | Stjärnhimlen | Vilken är den starkast lysande stjärnan på natthimlen? → Sirius
+vrl-0121 | Vetenskap | Ett år i rymden | Ungefär hur lång tid tar det för Neptunus att gå ett varv runt solen? → 165 år
+vrl-0122 | Vetenskap | Månar | Vad heter Neptunus största måne? → Triton
+vrl-0123 | Vetenskap | Ett år i rymden | Hur lång är Merkurius omloppstid runt solen? → Cirka 88 dygn
+vrl-0124 | Vetenskap | Planeterna | Vilka två planeter roterar baklänges, alltså motsatt sin rörelse runt solen? → Venus och Uranus
+vrl-0125 | Vetenskap | Planeterna | Vilken planet har varmare yta än Merkurius, trots att den ligger längre från solen? → Venus
+vrl-0126 | Vetenskap | Röda planeten | Vilken planet kallas den röda planeten? → Mars
+vrl-0127 | Vetenskap | Röda planeten | Vad ger planeten Mars dess röda färg? → Järnoxid
+vrl-0128 | Vetenskap | Stjärnskådare | Vem upptäckte dvärgplaneten Pluto 1930? → Clyde Tombaugh
+vrl-0129 | Vetenskap | Rymdsonder | Vilken rymdsond blev 2015 den första att passera nära Pluto? → New Horizons
+vrl-0130 | Vetenskap | Månar | Vad heter Plutos största måne? → Charon
+vrl-0131 | Vetenskap | Månlandningen | Vilket år landade de första människorna på månen? → 1969
+vrl-0132 | Vetenskap | Månlandningen | Vem blev den första människan att gå på månen? → Neil Armstrong
+vrl-0133 | Vetenskap | Månlandningen | Vad hette månlandaren som Armstrong och Aldrin landade med 1969? → Eagle
+vrl-0134 | Vetenskap | Stjärnbilder | I vilken stjärnbild ingår Polstjärnan? → Lilla björnen
+vrl-0135 | Vetenskap | Solen | Vilken typ av stjärna klassas solen som? → Gul dvärg
+vrl-0136 | Vetenskap | Dvärgplaneter | Vilken av dessa himlakroppar räknas som dvärgplanet? → Ceres
+vrl-0137 | Vetenskap | Planetbanor | Vad kallas den punkt i en omloppsbana där en himlakropp är närmast solen? → Perihelium
+vrl-0138 | Vetenskap | Solsystemets utkant | Vad kallas det hypotetiska molnet av isiga objekt längst ut i solsystemet? → Oorts moln
+vrl-0139 | Vetenskap | Rymdsonder | Vilken europeisk rymdsond flög nära Halleys komet i mars 1986? → Giotto
+vrl-0140 | Vetenskap | Månar | Vilken är solsystemets största måne? → Ganymedes
+vrl-0141 | Vetenskap | Månar | Vem upptäckte Mars två månar år 1877? → Asaph Hall
+vrl-0142 | Kropp och knopp | Blodomloppet | Vad kallas de blodkärl som leder blodet till hjärtat? → Vener
+vrl-0143 | Kropp och knopp | Blodomloppet | Vad heter huvudpulsådern, som för ut syrerikt blod från hjärtat till kroppen? → Aortan
+vrl-0144 | Kropp och knopp | Matsmältningen | Vilket organ bildar gallan? → Levern
+vrl-0145 | Kropp och knopp | Huden | Vad kallas hudens yttersta lager? → Överhuden
+vrl-0146 | Kropp och knopp | Arvsmassan | Vilka könskromosomer har en man normalt? → XY
+vrl-0147 | Kropp och knopp | Skelettet | Ungefär hur många ben har ett nyfött barn? → Cirka 300
+vrl-0148 | Kropp och knopp | Tänderna | Vilken vävnad utgör största delen av tandkronan? → Dentin
+vrl-0149 | Vetenskap | Rymdfart | Vem blev 1961 den första människan i rymden? → Jurij Gagarin
+vrl-0150 | Vetenskap | Vetenskapens giganter | Vilken naturforskare kom 1838 fram till teorin om det naturliga urvalet? → Charles Darwin
+vrl-0151 | Vetenskap | Forskningsresor | Vad hette fartyget som tog Charles Darwin jorden runt? → Beagle
+vrl-0152 | Historia | Österländsk visdom | Vem betraktas enligt kinesisk tradition som taoismens grundare? → Lao Zi
+vrl-0153 | Historia | Österländsk visdom | Vilken text räknas tillsammans med Zhuang Zi som taoismens viktigaste tidiga skrift? → Daodejing
+vrl-0154 | Historia | Japansk tro | Vad kallas de gudomligheter som vördas vid shintoismens helgedomar? → Kami
+vrl-0155 | Vetenskap | Galaxer | Vilken är Vintergatans närmaste granngalax, om man bortser från de små satellitgalaxerna? → Andromedagalaxen
+vrl-0156 | Vetenskap | Stjärnhimlen | Vilken stjärna ligger närmast solen? → Proxima Centauri
+vrl-0157 | Vetenskap | Stjärnhimlen | Ungefär hur långt från jorden ligger Proxima Centauri? → 4,24 ljusår
+vrl-0158 | Historia | Indiens historia | Vem blev Pakistans förste generalguvernör 1947? → Muhammad Ali Jinnah
+vrl-0159 | Historia | Judiska traditioner | Vad kallas den lilla runda huvudbonad som judiska män bär i synagogan? → Kippa
+vrl-0160 | Historia | Islam | Hur många pelare, eller grundläggande plikter, har islam? → Fem
+vrl-0161 | Historia | Religion i Indien | Vilken är den dominerande religionen i Indien? → Hinduism
+vrl-0162 | Geografi | Flaggor | Vad symboliserar den röda skivan på Japans flagga? → Den uppgående solen
+vrl-0163 | Geografi | Sydamerika | Vilket är Sydamerikas till ytan största land? → Brasilien
+vrl-0164 | Vetenskap | Stjärnornas liv | Vad kallas en exploderande stjärna? → Supernova
+vrl-0165 | Vetenskap | Stjärnornas liv | I vilken av Vintergatans granngalaxer sågs supernovan SN 1987A med blotta ögat? → Stora magellanska molnet
+vrl-0166 | Kropp och knopp | Ärftlighet | Vem räknas som genetikens fader, efter sina korsningsförsök med ärtor? → Gregor Mendel
+vrl-0167 | Kropp och knopp | Medicinens historia | Mot vilken sjukdom utvecklade Louis Pasteur ett vaccin? → Rabies

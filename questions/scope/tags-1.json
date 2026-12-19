@@ -1,0 +1,2402 @@
+[
+{
+"id": "geo-0001",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0002",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0003",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0004",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0005",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0006",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0007",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0008",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0009",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0010",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0011",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0012",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0013",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0014",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0015",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0016",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0017",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0018",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0019",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0020",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0021",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0022",
+"scope": "se",
+"english_ok": true
+},
+{
+"id": "geo-0023",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0024",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0025",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0026",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0027",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0028",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0029",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0030",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0031",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0032",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0033",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0034",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0035",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0036",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0037",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0038",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0039",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0040",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0041",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0042",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0043",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0044",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0045",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0046",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0047",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0048",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0049",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0050",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0051",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0052",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0053",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0054",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0055",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0056",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0057",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0058",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0059",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0060",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0061",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0062",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0063",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0064",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0065",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0066",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0067",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0068",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0069",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0070",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0071",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0072",
+"scope": "se",
+"english_ok": true
+},
+{
+"id": "geo-0073",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0074",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0075",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0076",
+"scope": "nordic",
+"english_ok": false
+},
+{
+"id": "geo-0077",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0078",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0079",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0080",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0081",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0082",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0083",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0084",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0085",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0086",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0087",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0088",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0089",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0090",
+"scope": "nordic",
+"english_ok": false
+},
+{
+"id": "geo-0091",
+"scope": "nordic",
+"english_ok": false
+},
+{
+"id": "geo-0092",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0093",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0094",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0095",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0096",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0097",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0098",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0099",
+"scope": "nordic",
+"english_ok": false
+},
+{
+"id": "geo-0100",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0101",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0102",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0103",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0104",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0105",
+"scope": "nordic",
+"english_ok": false
+},
+{
+"id": "geo-0106",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0107",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0108",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0109",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0110",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0111",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0112",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0113",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0114",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0115",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0116",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0117",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0118",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0119",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0120",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0121",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0122",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0123",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0124",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0125",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0126",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0127",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0128",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0129",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0130",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0131",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0132",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0133",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0134",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0135",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0136",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0137",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0138",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0139",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0140",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0141",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0142",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0143",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0144",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0145",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0146",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0147",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0148",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0149",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0150",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0151",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0152",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0153",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0154",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0155",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0156",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0157",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0158",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0159",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0160",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0161",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0162",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0163",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0164",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0165",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0166",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0167",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0168",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0169",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0170",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0171",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0172",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0173",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0174",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0175",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0176",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0177",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0178",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0179",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0180",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0181",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0182",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0183",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0184",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0185",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0186",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0187",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0188",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0189",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0190",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0191",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0192",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0193",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0194",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0195",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0196",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0197",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0198",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0199",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0200",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0201",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0202",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0203",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0204",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0205",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0206",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0207",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0208",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0209",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0210",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0211",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0212",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0213",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0214",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0215",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0216",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0217",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0218",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0219",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0220",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0221",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0222",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0223",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0224",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0225",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0226",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0227",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0228",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0229",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0230",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0231",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0232",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0233",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0234",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0235",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0236",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0237",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0238",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0239",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0240",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0241",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0242",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0243",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0244",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0245",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0246",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0247",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0248",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0249",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "geo-0250",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0251",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0252",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0253",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0254",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0255",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0256",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0257",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0258",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0259",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0260",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "geo-0261",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0262",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0263",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "geo-0264",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0001",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0002",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "his-0003",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0004",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "his-0005",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0006",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0007",
+"scope": "se",
+"english_ok": true
+},
+{
+"id": "his-0008",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0009",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0010",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "his-0011",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0012",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0013",
+"scope": "se",
+"english_ok": true
+},
+{
+"id": "his-0014",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0015",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "his-0016",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0017",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0018",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0019",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0020",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0021",
+"scope": "se",
+"english_ok": true
+},
+{
+"id": "his-0022",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0023",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0024",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "his-0025",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0026",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "his-0027",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0028",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0029",
+"scope": "nordic",
+"english_ok": false
+},
+{
+"id": "his-0030",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0031",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0032",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "his-0033",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0034",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0035",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "his-0036",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0037",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0038",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "his-0039",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0040",
+"scope": "nordic",
+"english_ok": false
+},
+{
+"id": "his-0041",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0042",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0043",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "his-0044",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0045",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0046",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "his-0047",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0048",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0049",
+"scope": "se",
+"english_ok": true
+},
+{
+"id": "his-0050",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0051",
+"scope": "se",
+"english_ok": true
+},
+{
+"id": "his-0052",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0053",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0054",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "his-0055",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0056",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0057",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "his-0058",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0059",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0060",
+"scope": "se",
+"english_ok": true
+},
+{
+"id": "his-0061",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0062",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0063",
+"scope": "se",
+"english_ok": true
+},
+{
+"id": "his-0064",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0065",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0066",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0067",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0068",
+"scope": "se",
+"english_ok": true
+},
+{
+"id": "his-0069",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0070",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0071",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "his-0072",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0073",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0074",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "his-0075",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0076",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "his-0077",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0078",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0079",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "his-0080",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0081",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0082",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "his-0083",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0084",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0085",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "his-0086",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0087",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0088",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0089",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0090",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0091",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0092",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0093",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "his-0094",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0095",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0096",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "his-0097",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0098",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0099",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "his-0100",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0101",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "his-0102",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0103",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0104",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "his-0105",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0106",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0107",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "his-0108",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0109",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0110",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "his-0111",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0112",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "his-0113",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0114",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0115",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "his-0116",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0117",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0118",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "his-0119",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0120",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0121",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "his-0122",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0123",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0124",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0125",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0126",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "his-0127",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0128",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0129",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "his-0130",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0131",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0132",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "his-0133",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0134",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0135",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "his-0136",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0137",
+"scope": "se",
+"english_ok": true
+},
+{
+"id": "his-0138",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0139",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0140",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "his-0141",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0142",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0143",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0144",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0145",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "his-0146",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "his-0147",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0001",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0002",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0003",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0004",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0005",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0006",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0007",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0008",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0009",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0010",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0011",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0012",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0013",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0014",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0015",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0016",
+"scope": "se",
+"english_ok": true
+},
+{
+"id": "vet-0017",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "vet-0018",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "vet-0019",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0020",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "vet-0021",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0022",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0023",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0024",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0025",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0026",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0027",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0028",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0029",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0030",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0031",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0032",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0033",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0034",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0035",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0036",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0037",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0038",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0039",
+"scope": "se",
+"english_ok": true
+},
+{
+"id": "vet-0040",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "vet-0041",
+"scope": "se",
+"english_ok": true
+},
+{
+"id": "vet-0042",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "vet-0043",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0044",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0045",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "vet-0046",
+"scope": "se",
+"english_ok": true
+},
+{
+"id": "vet-0047",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "vet-0048",
+"scope": "nordic",
+"english_ok": false
+},
+{
+"id": "vet-0049",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "vet-0050",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "vet-0051",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0052",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "vet-0053",
+"scope": "nordic",
+"english_ok": true
+},
+{
+"id": "vet-0054",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0055",
+"scope": "se",
+"english_ok": true
+},
+{
+"id": "vet-0056",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0057",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0058",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "vet-0059",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0060",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0061",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0062",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0063",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0064",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "vet-0065",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0066",
+"scope": "global",
+"english_ok": true
+},
+{
+"id": "vet-0067",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "vet-0068",
+"scope": "se",
+"english_ok": false
+},
+{
+"id": "vet-0069",
+"scope": "global",
+"english_ok": true
+}
+]

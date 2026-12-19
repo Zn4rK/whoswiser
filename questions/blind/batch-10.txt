@@ -1,0 +1,152 @@
+mat-0001 [Världens kök] Vilket land räknar fiskrätten ceviche som sin nationalrätt? | 0) Chile / 1) Peru / 2) Colombia / 3) Mexiko
+mat-0002 [Spannmål] Vad tillverkas couscousgryn normalt av? | 0) Hirs / 1) Durumvete / 2) Majs / 3) Ris
+mat-0003 [Snabbmat] Från vilket land kommer snabbmatsrätten poutine, pommes frites med ostmassa och sky? | 0) USA / 1) Belgien / 2) Kanada / 3) Frankrike
+mat-0004 [Världens kök] I vilket land är bönrätten feijoada en nationalrätt? | 0) Brasilien / 1) Mexiko / 2) Kuba / 3) Argentina
+mat-0005 [Ostbrickan] I vilken italiensk region har mozzarellan sitt ursprung? | 0) Toscana / 1) Lombardiet / 2) Kampanien / 3) Sicilien
+mat-0006 [Pastafat] Vilket charkuteri används traditionellt i pasta carbonara? | 0) Salami / 1) Mortadella / 2) Bresaola / 3) Guanciale
+mat-0007 [Italienskt] Vilken krydda smaksätter den klassiska risotto alla milanese? | 0) Muskot / 1) Saffran / 2) Paprika / 3) Gurkmeja
+mat-0008 [Ostbrickan] Vilken ost brukar kallas den klassiska schweizerosten och har valnötsstora hål? | 0) Appenzeller / 1) Emmentaler / 2) Tilsiter / 3) Gruyère
+mat-0009 [Ostbrickan] På vilken ö tillverkas grillosten halloumi traditionellt? | 0) Malta / 1) Sicilien / 2) Cypern / 3) Kreta
+mat-0010 [Husmanskost] Vilken variant av pyttipanna görs på råstekt potatis och kött av hög kvalitet? | 0) Biff Greta / 1) Pytt Bellman / 2) Biff Lindström / 3) Biff Rydberg
+mat-0011 [Ostbrickan] I vilket engelskt grevskap ligger byn som gett namn åt cheddarosten? | 0) Kent / 1) Yorkshire / 2) Cornwall / 3) Somerset
+mat-0012 [Ostbrickan] Vilken sorts mjölk görs den spanska hårdosten manchego av? | 0) Buffelmjölk / 1) Komjölk / 2) Getmjölk / 3) Fårmjölk
+mat-0013 [Bageriet] Vad görs med bageldegen innan den gräddas i ugnen? | 0) Den friteras / 1) Den kokas / 2) Den ångas / 3) Den grillas
+mat-0014 [Bageriet] I vilket land bakade judar de första baglarna på 1600-talet? | 0) Tyskland / 1) Ryssland / 2) Ungern / 3) Polen
+mat-0015 [Svensk husmanskost] Vilken är Sveriges enda namnskyddade charkuteriprodukt? | 0) Fläskkorv / 1) Prinskorv / 2) Falukorv / 3) Isterband
+mat-0016 [Svensk husmanskost] Vilken tysk korv var förebild när svenskarna lärde sig göra falukorv? | 0) Weisswurst / 1) Bratwurst / 2) Lyoner / 3) Bockwurst
+mat-0017 [Bageriet] I vilken sorts ugn bakas naanbröd traditionellt? | 0) Römertopf / 1) Kamado / 2) Tandoor / 3) Horno
+mat-0018 [Bageriet] Vad bakas traditionella tortillas i Mexiko och Centralamerika av? | 0) Råg / 1) Vete / 2) Majs / 3) Ris
+mat-0019 [Bageriet] Vad betyder namnet på det italienska brödet ciabatta? | 0) Toffel / 1) Tegelsten / 2) Hatt / 3) Kudde
+mat-0020 [Bageriet] Vilket år uppfanns det italienska brödet ciabatta? | 0) 1932 / 1) 1982 / 2) 1882 / 3) 1782
+mat-0021 [Svenska delikatesser] Från vilken fisk kommer Kalix löjrom? | 0) Sik / 1) Siklöja / 2) Lodda / 3) Stenbit
+mat-0022 [Konditoriet] Vilken sorts deg används i baklava? | 0) Mördeg / 1) Filodeg / 2) Smördeg / 3) Petit chou-deg
+mat-0023 [På italienska] Vad betyder namnet på desserten panna cotta? | 0) Kall mjölk / 1) Söt kräm / 2) Kokt grädde / 3) Vispad grädde
+mat-0024 [Julbordet] Vilken italiensk stad är julkakan panettone en specialitet i? | 0) Venedig / 1) Turin / 2) Neapel / 3) Milano
+mat-0025 [Svenska desserter] Vilka två landskap har var sin klassisk variant av ostkaka? | 0) Skåne och Dalarna / 1) Värmland och Jämtland / 2) Gotland och Öland / 3) Hälsingland och Småland
+mat-0026 [Kaffepaus] Vilka djur ska enligt legenden ha visat herden Kaldi att kaffebären var uppiggande? | 0) Kameler / 1) Får / 2) Getter / 3) Åsnor
+mat-0027 [Kaffepaus] Vilken sorts kaffebönor innehåller mest koffein? | 0) Mocka / 1) Arabica / 2) Liberica / 3) Robusta
+mat-0028 [Kaffepaus] I vilket land ligger hamnstaden som gett namn åt mockakaffet? | 0) Oman / 1) Egypten / 2) Etiopien / 3) Jemen
+mat-0029 [Svensk mathistoria] Vilket stånd i riksdagen drev igenom Sveriges kaffeförbud 1756? | 0) Bondeståndet / 1) Prästeståndet / 2) Adeln / 3) Borgarståndet
+mat-0030 [Kaffepaus] Vilket djur äter kaffebären som blir det dyra sibetkaffet, kopi luwak? | 0) Myrkott / 1) Palmmård / 2) Mangust / 3) Lori
+mat-0031 [Kaffepaus] Vem skapade den åttkantiga mokabryggaren år 1933? | 0) Angelo Moriondo / 1) Alfonso Bialetti / 2) Luigi Bezzera / 3) Achille Gaggia
+mat-0032 [Svenska klassiker] Vad är huvudingrediensen i Kalles kaviar? | 0) Rökt stenbitsrom / 1) Rökt torskrom / 2) Saltad sillrom / 3) Rökt laxrom
+mat-0033 [Tekoppen] Vad gör man med tebladen till svart te, men inte med bladen till grönt te? | 0) Skördar dem på hösten / 1) Låter dem oxidera / 2) Saltar dem före torkning / 3) Torkar dem i solen
+mat-0034 [Tekoppen] Vad kallas det te som vi kallar svart te i Kina, efter dryckens färg? | 0) Mörkt te / 1) Gult te / 2) Brunt te / 3) Rött te
+mat-0035 [Tekoppen] Vilket svart te torkas över eld av tall, vilket ger det en tjäraktig doft? | 0) Assam / 1) Oolong / 2) Darjeeling / 3) Lapsang souchong
+mat-0036 [Tekoppen] I vilket land växer rooibosbusken, som ger ett koffeinfritt rött örtte? | 0) Kenya / 1) Sydafrika / 2) Sri Lanka / 3) Marocko
+mat-0037 [Tekoppen] Vilket te har fått smeknamnet 'teernas champagne'? | 0) Oolong / 1) Ceylon / 2) Assam / 3) Darjeeling
+mat-0038 [Svenska klassiker] I vilken stad grundades knäckebrödsföretaget Wasabröd år 1919? | 0) Filipstad / 1) Umeå / 2) Skellefteå / 3) Karlstad
+mat-0039 [Tekoppen] I vilken världsdel växer yerba mate vilt? | 0) Oceanien / 1) Asien / 2) Afrika / 3) Sydamerika
+mat-0040 [Läsk och bubbel] Vad hette Pepsi när drycken lanserades år 1893? | 0) Brad's Drink / 1) Caleb's Cola / 2) Carolina Cola / 3) Pep Tonic
+mat-0041 [Läsk och bubbel] I vilket land utvecklades läskedrycken Fanta år 1940? | 0) Italien / 1) Schweiz / 2) Tyskland / 3) USA
+mat-0042 [Amerikanskt] I vilken amerikansk delstat såldes Dr Pepper för första gången, år 1885? | 0) Texas / 1) Tennessee / 2) Georgia / 3) North Carolina
+mat-0043 [Dryckeshistoria] I vilken stad grundade Jacob Schweppe sitt företag för kolsyrat mineralvatten 1783? | 0) Wien / 1) London / 2) Genève / 3) Hamburg
+mat-0044 [Läsk och bubbel] Vilket ämne gör att tonic water lyser under UV-ljus? | 0) Fosfor / 1) Kolsyra / 2) Kinin / 3) Koffein
+mat-0045 [Svenska klassiker] Vilken kock skapade förrätten toast Skagen? | 0) Carl Jan Granqvist / 1) Leif Mannerström / 2) Tore Wretman / 3) Werner Vögeli
+mat-0046 [Läsk och bubbel] Från vilket land kommer energidrycken som Red Bull bygger på? | 0) Österrike / 1) Japan / 2) Thailand / 3) Sydkorea
+mat-0047 [Läsk och bubbel] I vilket land är läskedrycken Irn-Bru en nationell klassiker? | 0) Irland / 1) Skottland / 2) Kanada / 3) Wales
+mat-0048 [Svenska klassiker] I vilken stad introducerades biff à la Lindström år 1862? | 0) Visby / 1) Karlskrona / 2) Göteborg / 3) Kalmar
+mat-0049 [Såser] Vem började tillverka tomatketchup i stor industriell skala år 1876? | 0) Oscar Mayer / 1) Henri Nestlé / 2) Joseph Campbell / 3) Henry Heinz
+mat-0050 [Såser] Vilken sorts sås tros ordet ketchup ursprungligen komma från? | 0) En engelsk svampsås / 1) En kinesisk fisksås / 2) En mexikansk salsa / 3) En indisk chutney
+mat-0051 [Chokladask] Vilket folk började odla kakao och lärde sedan aztekerna? | 0) Taínofolket / 1) Mayafolket / 2) Inkafolket / 3) Mapuchefolket
+mat-0052 [Svensk husmanskost] Vilken krydda ger många kroppkakor deras karaktäristiska smak? | 0) Kummin / 1) Kryddpeppar / 2) Muskot / 3) Kardemumma
+mat-0053 [Bakboken] Vilket år gavs receptboken Sju sorters kakor ut för första gången? | 0) 1965 / 1) 1945 / 2) 1910 / 3) 1925
+mat-0054 [Chokladask] Vad betyder enligt en förklaring xocolatl, ordet som gett oss choklad? | 0) Bittert vatten / 1) Brun skatt / 2) Varm böna / 3) Gudarnas dryck
+mat-0055 [Chokladask] Vilken del av kakaobönan används i vit choklad? | 0) Groddarna / 1) Skalet / 2) Kakaomassan / 3) Kakaosmöret
+mat-0056 [Mathistoria] Vilken härskare beordrade i början av 1800-talet att Frankrike skulle bygga upp en sockerbetsindustri? | 0) Ludvig Filip / 1) Ludvig XVI / 2) Karl X / 3) Napoleon
+mat-0057 [Svenskt jordbruk] I vilket landskap odlas den absoluta majoriteten av Sveriges sockerbetor? | 0) Östergötland / 1) Skåne / 2) Halland / 3) Västergötland
+mat-0058 [Spannmål] I vilken bergskedja har quinoa odlats i omkring 6 000 år? | 0) Klippiga bergen / 1) Atlasbergen / 2) Himalaya / 3) Anderna
+mat-0059 [Pastafat] Vilken pastaform har fått sitt namn efter italienskans ord för fjäril? | 0) Penne / 1) Farfalle / 2) Fusilli / 3) Rigatoni
+mat-0060 [I köket] Vad betyder den franska matlagningstermen sous vide ordagrant? | 0) Under vakuum / 1) Långsamt kokt / 2) I eget spad / 3) Utan vatten
+mat-0061 [I köket] Vad gör man med grönsaker när man blancherar dem? | 0) Ångar dem länge under lock / 1) Marinerar dem i ättika / 2) Kokar dem kort och kyler dem snabbt / 3) Steker dem hastigt på hög värme
+mat-0062 [I köket] Vad innebär det att flambera en maträtt? | 0) Man häller på sprit och sätter eld på den / 1) Man gräddar den snabbt i mycket varm ugn / 2) Man bränner socker på ytan med gasbrännare / 3) Man röker den över öppen eld
+mat-0063 [I köket] Vad kallas det att skära råvaror i långa, tunna strimlor eller stavar? | 0) Mirepoix / 1) Brunoise / 2) Concassé / 3) Julienne
+mat-0064 [Såser] Vad består en klassisk roux av? | 0) Grädde och ost / 1) Vetemjöl och smör / 2) Äggula och olja / 3) Potatismjöl och vatten
+mat-0065 [Svenska klassiker] Vilken olja blandas med smöret i Bregott? | 0) Palmolja / 1) Solrosolja / 2) Rapsolja / 3) Olivolja
+mat-0066 [Mejeriet] Vad tillverkas norsk brunost av? | 0) Vassla / 1) Råmjölk / 2) Filmjölk / 3) Kärnmjölk
+mat-0067 [På franska] Vad betyder det franska kökuttrycket mise en place? | 0) Maten är serverad / 1) Till bords / 2) Allt i ordning / 3) Smaklig måltid
+mat-0068 [Såser] Vilken grundsås består av mjölk som reds med smör och mjöl? | 0) Hollandaisesås / 1) Bearnaisesås / 2) Remouladsås / 3) Béchamelsås
+mat-0069 [Såser] Var härstammar hollandaisesåsen troligen ifrån, trots sitt namn? | 0) Nederländerna / 1) Frankrike / 2) Belgien / 3) Schweiz
+mat-0070 [Ostbrickan] Varför fick den svenska prästosten sitt namn? | 0) Den betalades som tionde till prästen / 1) Den åts vid kyrkliga högtider / 2) Den uppfanns av en präst / 3) Den ystades först i ett kloster
+mat-0071 [Matkemi] Vad är majonnäs, kemiskt sett? | 0) En suspension / 1) En lösning / 2) En emulsion / 3) En legering
+mat-0072 [Matkemi] Vad kallas reaktionen mellan kolhydrater och aminosyror som ger stekt mat brun färg? | 0) Oxidation / 1) Maillardreaktion / 2) Fermentering / 3) Karamellisering
+mat-0073 [Matkemi] Vilket ämne används framför allt för att förhöja smaken umami? | 0) Natriumglutamat / 1) Natriumnitrit / 2) Natriumbensoat / 3) Natriumbikarbonat
+mat-0074 [Starka saker] Vilket ämne ger chilipeppar dess hetta? | 0) Kapsaicin / 1) Allicin / 2) Kinin / 3) Piperin
+mat-0075 [Starka saker] Vilka djur påverkas inte av hettan i chili, vilket utnyttjas i viss djurmat? | 0) Råttor / 1) Ekorrar / 2) Fåglar / 3) Hundar
+mat-0076 [Vetenskap i köket] Efter vem har pastörisering fått sitt namn? | 0) Robert Koch / 1) Louis Pasteur / 2) Joseph Lister / 3) Antoine Lavoisier
+mat-0077 [Mathistoria] Vem uppfann på 1790-talet att konservera mat genom upphettning i tillslutna glasflaskor? | 0) Nicolas Appert / 1) Louis Pasteur / 2) Denis Papin / 3) Antoine Parmentier
+mat-0078 [Danskt] Vad kallas wienerbröd på engelska? | 0) Viennese roll / 1) Austrian twist / 2) Danish pastry / 3) Swedish bun
+mat-0079 [Spannmål] Vad heter det protein i havre som motsvarar vetets gluten? | 0) Zein / 1) Hordein / 2) Sekalin / 3) Avenin
+mat-0080 [Mejeriet] Vilka två sockerarter består mjölksockret laktos av? | 0) Glukos och fruktos / 1) Glukos och maltos / 2) Glukos och galaktos / 3) Fruktos och galaktos
+mat-0081 [Grönsakslandet] Vilket vitamin är betakaroten, som finns i morötter, ett förstadium till? | 0) K-vitamin / 1) C-vitamin / 2) D-vitamin / 3) A-vitamin
+mat-0082 [Nordiska smaker] Vilket land har utsett får i kål till sin nationalrätt? | 0) Norge / 1) Skottland / 2) Färöarna / 3) Island
+mat-0083 [Fruktdisken] Från vilket land härstammar kiwifrukten? | 0) Chile / 1) Kina / 2) Australien / 3) Nya Zeeland
+mat-0084 [Fruktdisken] Vad är en banan, botaniskt sett? | 0) En stenfrukt / 1) En nöt / 2) Ett bär / 3) En skenfrukt
+mat-0085 [Fruktdisken] Vilken frukt är både Indiens och Pakistans nationalfrukt? | 0) Banan / 1) Mango / 2) Papaya / 3) Granatäpple
+mat-0086 [Fruktdisken] Vilken taggig frukt kallas 'frukternas konung' i Sydostasien? | 0) Durian / 1) Rambutan / 2) Jackfrukt / 3) Mangostan
+mat-0087 [Fruktdisken] Grapefrukten är en korsning mellan apelsin och vilken annan citrusfrukt? | 0) Lime / 1) Mandarin / 2) Citron / 3) Pomelo
+mat-0088 [Nötter och frön] Vilken växtfamilj tillhör jordnöten? | 0) Gräs / 1) Valnötsväxter / 2) Rosväxter / 3) Ärtväxter
+mat-0089 [Finskt] Vid vilken högtid äter man den finska rågdesserten memma, mämmi? | 0) Påsk / 1) Jul / 2) Midsommar / 3) Valborg
+mat-0090 [Kryddhyllan] Vilken del av ingefäran används som krydda? | 0) Blommorna / 1) Jordstammen / 2) Fröna / 3) Bladen
+mat-0091 [Kryddhyllan] Vad gör man med pepparbären när man framställer vitpeppar? | 0) Skalar dem / 1) Torkar dem i skugga / 2) Blekar dem med kalk / 3) Röker dem
+mat-0092 [Kryddhyllan] Vilken krydda görs av det orangea fröhylle som omger muskotnöten? | 0) Kryddnejlika / 1) Kardemumma / 2) Stjärnanis / 3) Muskotblomma
+mat-0093 [Kryddhandel] Vilken ögrupp är muskotträdets hemland? | 0) Seychellerna / 1) Komorerna / 2) Andamanerna / 3) Bandaöarna
+mat-0094 [Godispåsen] Vilket salt ger salmiakgodis sin smak? | 0) Ammoniumklorid / 1) Natriumklorid / 2) Kaliumklorid / 3) Kalciumkarbonat
+mat-0095 [Kryddhyllan] Vad är kryddnejlikor? | 0) Torkade frön / 1) Torkade blomknoppar / 2) Torkade rötter / 3) Torkad bark
+mat-0096 [Kryddhyllan] Vilken krydda ger många currysorter deras skarpt gula färg? | 0) Gurkmeja / 1) Spiskummin / 2) Bockhornsklöver / 3) Saffran
+mat-0097 [Japanskt] Vilken rot används ofta i ersättningspasta för äkta wasabi? | 0) Rättika / 1) Grön chili / 2) Ingefära / 3) Pepparrot
+mat-0098 [Isländskt] Från vilket land kommer den filliknande mejeriprodukten skyr? | 0) Island / 1) Finland / 2) Färöarna / 3) Norge
+mat-0099 [Japanskt] Vad heter mögelsvampen som används för att jäsa japansk miso? | 0) Nattō / 1) Wakame / 2) Kōji / 3) Dashi
+mat-0100 [Starka saker] Vilket lands kök är den starka chilisåsen harissa särskilt förknippad med? | 0) Libanon / 1) Turkiet / 2) Tunisien / 3) Etiopien
+mat-0101 [Nordiska smaker] Vad är den samiska delikatessen suovas? | 0) Renost / 1) Torkad röding / 2) Rökt renkött / 3) Hjortronsylt
+mat-0102 [Italienskt] Kring vilken italiensk stad har balsamvinägern sitt historiska ursprung? | 0) Modena / 1) Verona / 2) Parma / 3) Bologna
+mat-0103 [Världens kök] Från vilket kinesiskt kök kommer begreppet dim sum? | 0) Shanghaiköket / 1) Kantonesiska köket / 2) Sichuanköket / 3) Hunanköket
+mat-0104 [Japanskt] Från vilket språk kommer ordet tempura? | 0) Kinesiska / 1) Nederländska / 2) Spanska / 3) Portugisiska
+mat-0105 [Amerikanskt] Vilken amerikansk delstat har sedan 1977 chili con carne som sin officiella maträtt? | 0) New Mexico / 1) Kalifornien / 2) Arizona / 3) Texas
+mat-0106 [Ryskt] Efter vad är biff Stroganoff uppkallad? | 0) En rysk adelsfamilj / 1) Ett ryskt slagfält / 2) En stad vid Volga / 3) En fransk kock
+mat-0107 [Schweiziskt] Vilket lands nationalrätt är ostfondue med vitt vin och smält ost? | 0) Österrike / 1) Italien / 2) Schweiz / 3) Frankrike
+mat-0108 [Franskt] Vad heter den franska grönsaksröran med bland annat aubergine, squash och paprika? | 0) Pisto / 1) Lecsó / 2) Ratatouille / 3) Caponata
+mat-0109 [Nordiska smaker] Vilka kryddor måste ett brännvin smaksättas med för att få kallas akvavit inom EU? | 0) Kummin eller dill / 1) Enbär eller koriander / 2) Anis eller fänkål / 3) Malört eller pomerans
+mat-0110 [Isländskt] Vad är den isländska delikatessen hákarl? | 0) Rökt lunnefågel / 1) Saltad val / 2) Fermenterad haj / 3) Torkad torsk
+mat-0111 [Godispåsen] Vilken bil tyckte en fabriksarbetare att de första Ahlgrens bilar liknade? | 0) Ford T / 1) Bugatti / 2) Saab 92 / 3) Volvo PV
+mat-0112 [Mathistoria] Vilka ingredienser fick öl bryggas av enligt den bayerska renhetslagen Reinheitsgebot? | 0) Jäst, malt och vatten / 1) Humle, jäst och vatten / 2) Humle, malt och vatten / 3) Korn, socker och vatten
+mat-0113 [Konditoriet] Vad är det speciella med hur en tarte Tatin bakas? | 0) Degen läggs ovanpå äpplena / 1) Den bakas utan socker / 2) Äpplena läggs i efter gräddningen / 3) Den gräddas i vattenbad
+mat-0114 [Chokladask] Vilken fågel har gett chokladföretaget Marabou dess namn? | 0) En flamingo / 1) En stork / 2) En pelikan / 3) En papegoja
+mat-0115 [Dryckeshistoria] I vilket land började människan dricka te? | 0) England / 1) Indien / 2) Japan / 3) Kina
+mat-0116 [Salladsbaren] Vilken ost hör till den italienska salladen insalata caprese? | 0) Mozzarella / 1) Ricotta / 2) Parmesan / 3) Gorgonzola
+mat-0117 [Chokladask] Vilket företag lanserade chokladbiten Daim, först stavad Dajm, på 1950-talet? | 0) Marabou / 1) Nestlé / 2) Fazer / 3) Cloetta
+mat-0118 [Brittiskt] Vad tillverkas det brittiska pålägget Marmite av? | 0) Melass / 1) Sojabönor / 2) Ansjovis / 3) Jästextrakt
+mat-0119 [Godispåsen] Vilket företag tillverkar originalet Kexchoklad? | 0) Fazer / 1) Marabou / 2) Göteborgs Kex / 3) Cloetta
+mat-0120 [Mathistoria] Vilka amerikanska bröder uppfann av en slump frukostflingor år 1894? | 0) Bröderna Hershey / 1) Bröderna Heinz / 2) Bröderna Kellogg / 3) Bröderna Campbell
+mat-0121 [Uppfinningar] Vem uppfann mikrovågsugnen? | 0) Guglielmo Marconi / 1) Thomas Edison / 2) Percy Spencer / 3) Nikola Tesla
+mat-0122 [Uppfinningar] Vilken svensk ingenjör tog 1878 patent på mjölkseparatorn, gräddskummaren? | 0) Jonas Wenström / 1) Lars Magnus Ericsson / 2) Gustaf Dalén / 3) Gustaf de Laval
+mat-0123 [Italienskt] Efter vem fick den tunt skivade kötträtten carpaccio sitt namn? | 0) En bartender i Venedig / 1) En romersk kejsare / 2) En italiensk greve / 3) En venetiansk målare
+mat-0124 [Svensk husmanskost] Vilket sädesslag ingår i form av gryn i den norrländska klassikern pölsa? | 0) Havre / 1) Korn / 2) Bovete / 3) Ris
+mat-0125 [Desserter] Till vems ära skapades desserten peach Melba? | 0) En skådespelerska / 1) En operasopran / 2) En ballerina / 3) En drottning
+mat-0126 [Snabbmat] I vilken stad började Herta Heuwer sälja currywurst år 1949? | 0) Hamburg / 1) München / 2) Köln / 3) Berlin
+mat-0127 [Svensk husmanskost] Vilken stad förknippas särskilt med palt på potatis och kornmjöl? | 0) Luleå / 1) Piteå / 2) Umeå / 3) Skellefteå
+mat-0128 [Snabbmat] Vilket land anser många vara pommes fritesens ursprungsland? | 0) Schweiz / 1) Belgien / 2) Tyskland / 3) Nederländerna
+mat-0129 [Konditoriet] Från vilket land kommer bakverket pastel de nata? | 0) Brasilien / 1) Portugal / 2) Spanien / 3) Italien
+mat-0130 [Svenska klassiker] Vilken frukt ingår i den svenska kycklingrätten flygande Jacob? | 0) Banan / 1) Ananas / 2) Persika / 3) Äpple
+mat-0131 [Världens kök] Vilken ört dominerar i den libanesiska salladen tabbouleh? | 0) Dill / 1) Koriander / 2) Basilika / 3) Persilja
+mat-0132 [Världens kök] Vad är ghee, som används mycket i det indiska köket? | 0) Sesampasta / 1) Silad yoghurt / 2) Klarifierat smör / 3) Kokosolja
+mat-0133 [Konditoriet] Vilka nötter finns i marängen i en budapestbakelse? | 0) Pistaschnötter / 1) Valnötter / 2) Hasselnötter / 3) Mandlar
+mat-0134 [Japanskt] Vilken japansk rätt består av bitar av rå fisk som serveras med bland annat wasabi och sojasås? | 0) Sashimi / 1) Yakitori / 2) Ramen / 3) Tempura
+mat-0135 [Konditoriet] Vad kallas punschrullen i vardagligt tal? | 0) Dammsugare / 1) Biskvi / 2) Mumsmums / 3) Grodan
+mat-0136 [Mathistoria] I vilket land uppfanns lyckokakan, fortune cookie? | 0) USA / 1) Japan / 2) Kina / 3) Taiwan
+mat-0137 [Konditoriet] I vilken stad började traditionen med Gustav Adolfsbakelser? | 0) Uppsala / 1) Göteborg / 2) Kalmar / 3) Stockholm
+mat-0138 [Afrikanskt] Av vilket sädesslag bakas det etiopiska tunnbrödet injera? | 0) Hirs / 1) Bovete / 2) Teff / 3) Durra
+mat-0139 [Världens kök] Vad är utmärkande för den nordafrikanska lergrytan tagine? | 0) En dubbel botten / 1) Ett konformat lock / 2) Ett handtag av trä / 3) Tre höga ben
+mat-0140 [Ystning] Ur vilket organ hos kalvar utvinns traditionellt löpe till ostframställning? | 0) Bukspottkörteln / 1) Levern / 2) Tarmarna / 3) Magen
+mat-0141 [Matkemi] Vilket ämne i frukt och bär gör att sylt stelnar? | 0) Gelatin / 1) Agar / 2) Kasein / 3) Pektin
+mat-0142 [Vetenskap i köket] Vilken gas avger mognande äpplen, så att annan frukt i närheten mognar snabbare? | 0) Kvävgas / 1) Eten / 2) Metan / 3) Koldioxid
+mat-0143 [Matkemi] Vilket naturligt ämne gör att lingonsylt håller länge även med lite socker? | 0) Askorbinsyra / 1) Citronsyra / 2) Bensoesyra / 3) Ättiksyra
+mat-0144 [Matkemi] Vad får ett popcorn att poppa? | 0) Sockret i kornet karamelliseras / 1) Vatten i kornet blir till ånga / 2) Fettet i kornet smälter / 3) Kolsyra i kornet expanderar
+mat-0145 [Danskt] Vilket slags bröd är vanligast som bas i dansk smørrebrød? | 0) Pitabröd / 1) Grovt fullkornsbröd / 2) Franskbröd / 3) Tunnbröd
+mat-0146 [Kryddhyllan] Vilken krydda var tidigare en viktig råvara för influensamedicinen Tamiflu? | 0) Stjärnanis / 1) Kryddnejlika / 2) Ingefära / 3) Kanel
+mat-0147 [Franskt] Var lagras den franska blåmögelosten roquefort? | 0) I grottor / 1) I ekfat / 2) I halm / 3) I saltlake
+mat-0148 [Uppfinningar] Vem uppfann kolsyrat vatten 1767, genom att hänga en skål vatten över ett ölkar i Leeds? | 0) Henry Cavendish / 1) Joseph Priestley / 2) Humphry Davy / 3) Michael Faraday
+mat-0149 [Snabbmat] Av vilket sädesslag görs popcorn? | 0) Korn / 1) Ris / 2) Majs / 3) Vete
+mat-0150 [Läsk och bubbel] I vilket land började energidrycken Red Bull säljas år 1987? | 0) Tyskland / 1) Österrike / 2) Schweiz / 3) Nederländerna
+mat-0151 [Krogliv] Vad är namnet på Köpenhamnsrestaurangen Noma en sammandragning av? | 0) Norra marken / 1) Ny mat / 2) Nordisk mad / 3) Nordens magi
+mat-0152 [Starka saker] I vilken amerikansk delstat tillverkas Tabascosås? | 0) Mississippi / 1) Florida / 2) Louisiana / 3) Alabama

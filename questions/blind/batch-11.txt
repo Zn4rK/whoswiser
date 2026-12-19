@@ -1,0 +1,159 @@
+dju-0001 [Djurrekord] Vilket är världens största landdjur? | 0) Asiatisk elefant / 1) Flodhäst / 2) Savannelefant / 3) Vit noshörning
+dju-0002 [Djurrekord] Vilket är världens högsta nu levande landdjur? | 0) Savannelefant / 1) Struts / 2) Giraff / 3) Dromedar
+dju-0003 [Ormar] Vilken orm är världens tyngsta? | 0) Nätpyton / 1) Grön anakonda / 2) Kungskobra / 3) Tigerpyton
+dju-0004 [Kattdjur] Vilket kattdjur är det enda som lever i flock? | 0) Gepard / 1) Leopard / 2) Jaguar / 3) Lejon
+dju-0005 [Kattdjur] Vilket är världens största nu levande kattdjur? | 0) Lejon / 1) Tiger / 2) Jaguar / 3) Puma
+dju-0006 [Down under] Vilket köttätande pungdjur förekommer i dag bara på Tasmanien? | 0) Pungvarg / 1) Pungmård / 2) Pungdjävul / 3) Vombat
+dju-0007 [Släkt och skild] Vilket djur är den randiga okapins närmaste nu levande släkting? | 0) Zebra / 1) Häst / 2) Giraff / 3) Tapir
+dju-0008 [Släkt och skild] Vilka djur är enligt genetiska studier flodhästens närmaste nu levande släktingar? | 0) Grisar / 1) Valar / 2) Elefanter / 3) Noshörningar
+dju-0009 [Fågelkunskap] I vilket land lever världens minsta fågel, bikolibrin? | 0) Costa Rica / 1) Brasilien / 2) Mexiko / 3) Kuba
+dju-0010 [Fågelkunskap] Vilken flygoförmögen fågel är en symbol för Nya Zeeland? | 0) Emu / 1) Kasuar / 2) Struts / 3) Kivi
+dju-0011 [Groddjur] I vilket land lever salamandern axolotl vilt? | 0) Peru / 1) Mexiko / 2) Colombia / 3) Guatemala
+dju-0012 [Fiskar] Vilken sydamerikansk fisk kan ge elektriska stötar på flera hundra volt? | 0) Piraya / 1) Arapaima / 2) Pansarmal / 3) Darrål
+dju-0013 [Fiskar] I vilken världsdel lever pirayor vilt? | 0) Afrika / 1) Asien / 2) Australien / 3) Sydamerika
+dju-0014 [Groddjur] Vilken är världens största grodart? | 0) Goliatgroda / 1) Agapadda / 2) Amerikansk oxgroda / 3) Afrikansk oxgroda
+dju-0015 [Djurkunskap] Vad äter jättepandan främst? | 0) Bambu / 1) Eukalyptusblad / 2) Fisk / 3) Bär
+dju-0016 [Störst i världen] Vilket är världens största nu levande hjortdjur? | 0) Kronhjort / 1) Wapitihjort / 2) Älg / 3) Ren
+dju-0017 [Störst i världen] Vilket är världens största gnagare? | 0) Bäver / 1) Piggsvin / 2) Nutria / 3) Kapybara
+dju-0018 [Störst i världen] Vilken är världens största sköldpadda? | 0) Galápagosjättesköldpadda / 1) Havslädersköldpadda / 2) Grön havssköldpadda / 3) Aldabrasköldpadda
+dju-0019 [Fågelkunskap] Vilken flygoförmögen papegoja lever bara på Nya Zeeland? | 0) Kea / 1) Kakapo / 2) Ara / 3) Kakadua
+dju-0020 [Störst i världen] Vilket havsdjur räknas med sitt enorma benspann som världens största nu levande leddjur? | 0) Japansk spindelkrabba / 1) Kokoskrabba / 2) Amerikansk hummer / 3) Kungskrabba
+dju-0021 [Flyttfåglar] Vilken fågel flyttar längst av alla djur, mellan Arktis och Antarktis? | 0) Fisktärna / 1) Vandringsalbatross / 2) Silvertärna / 3) Ladusvala
+dju-0022 [Fågelkunskap] Vilken fågel är USA:s nationalfågel? | 0) Kungsörn / 1) Vithövdad havsörn / 2) Kalkon / 3) Rödstjärtad vråk
+dju-0023 [Djurkunskap] Vilket fjällklätt däggdjur i Afrika och Asien lever främst på myror och termiter? | 0) Myrslok / 1) Bälta / 2) Myrkott / 3) Jordsvin
+dju-0024 [Kräldjur] Vilka ödlor kan tack vare sina speciella fötter klättra på lodräta glasrutor? | 0) Leguaner / 1) Skinkar / 2) Geckoödlor / 3) Varaner
+dju-0025 [Kräldjur] I vilket land lever de ödlelika bryggödlorna vilt? | 0) Australien / 1) Madagaskar / 2) Nya Zeeland / 3) Indonesien
+dju-0026 [Människoapor] Vilken människoapa är schimpansens närmaste släkting? | 0) Gorilla / 1) Orangutang / 2) Bonobo / 3) Gibbon
+dju-0027 [Människoapor] På vilka två öar lever orangutanger vilt? | 0) Java och Sumatra / 1) Borneo och Java / 2) Sulawesi och Borneo / 3) Borneo och Sumatra
+dju-0028 [Forskare i fält] Vilka djur är primatologen Jane Goodall mest känd för att ha studerat? | 0) Schimpanser / 1) Gorillor / 2) Orangutanger / 3) Bonoboer
+dju-0029 [Pingviner] Vilken pingvinart är den enda som lever norr om ekvatorn? | 0) Humboldtpingvin / 1) Galápagospingvin / 2) Magellanpingvin / 3) Kungspingvin
+dju-0030 [Havets gåtor] Vilken sorts djur är Turritopsis dohrnii, som kan återgå till ett tidigare utvecklingsstadium? | 0) Svamp / 1) Manet / 2) Snäcka / 3) Sjöstjärna
+dju-0031 [Djurens verktyg] Vilket havsdjur knäcker skal genom att slå på bytet med en sten som det har på bröstet? | 0) Valross / 1) Knubbsäl / 2) Havsutter / 3) Sjölejon
+dju-0032 [Valar] Vilken val är välkänd för sina språng över vattenytan och för sin sång? | 0) Knölval / 1) Blåval / 2) Kaskelot / 3) Grönlandsval
+dju-0033 [Valar] Vad lever blåvalen främst av? | 0) Sill / 1) Bläckfisk / 2) Krill / 3) Maneter
+dju-0034 [Under ytan] Med vilka djur lever clownfiskar i symbios? | 0) Koraller / 1) Havsanemoner / 2) Sjöborrar / 3) Maneter
+dju-0035 [Djurrekord] Vilket är Europas största och tyngsta landlevande däggdjur? | 0) Älg / 1) Kronhjort / 2) Visent / 3) Brunbjörn
+dju-0036 [Under ytan] Vilken giftig fisk serveras i Japan som delikatessen fugu? | 0) Blåsfisk / 1) Marulk / 2) Fjärsing / 3) Drakfisk
+dju-0037 [Djurens sinnen] Vad kallas fladdermössens förmåga att orientera sig med hjälp av ekon från sina egna läten? | 0) Magnetoreception / 1) Ekolokalisering / 2) Bioluminiscens / 3) Fotoperiodism
+dju-0038 [Djurens språk] Vilken forskare visade att honungsbin med en dans berättar för varandra var födan finns? | 0) Konrad Lorenz / 1) Nikolaas Tinbergen / 2) Jean-Henri Fabre / 3) Karl von Frisch
+dju-0039 [Djurkunskap] Vilket djur vänder baken mot angriparen och sprutar en illaluktande vätska? | 0) Tvättbjörn / 1) Skunk / 2) Grävling / 3) Mård
+dju-0040 [Fiskens anatomi] Vad heter det luftfyllda organ som hjälper fiskar att hålla sig flytande på rätt djup? | 0) Simblåsa / 1) Sidolinje / 2) Gällock / 3) Fettfena
+dju-0041 [Djurens anatomi] Vilket ämne består noshörningens horn av? | 0) Elfenben / 1) Keratin / 2) Benvävnad / 3) Kalk
+dju-0042 [Småkryp] Vad kallas skalbaggarnas styva främre vingpar? | 0) Flygvingar / 1) Svängkolvar / 2) Täckvingar / 3) Vingfjäll
+dju-0043 [Forskare i fält] Vilka djur studerade Dian Fossey i bergsskogarna i Rwanda? | 0) Gorillor / 1) Schimpanser / 2) Bonoboer / 3) Babianer
+dju-0044 [Ormar] Vilken australisk orm anses ha det dödligaste giftet av alla ormar? | 0) Kustaipan / 1) Inlandstaipan / 2) Tigerorm / 3) Östlig brunorm
+dju-0045 [Evolution] Vilket år kom Charles Darwins bok Om arternas uppkomst ut? | 0) 1859 / 1) 1838 / 2) 1871 / 3) 1882
+dju-0046 [Dinosaurier] Vilken djurgrupp är den enda utvecklingslinje av dinosaurier som har överlevt till i dag? | 0) Fåglar / 1) Krokodiler / 2) Ödlor / 3) Sköldpaddor
+dju-0047 [Dinosaurier] Vad betyder ordet dinosaurie ungefär? | 0) Åskande ödla / 1) Uråldrig drake / 2) Jättelik reptil / 3) Fruktansvärd ödla
+dju-0048 [Urtiden] Vem myntade namnet Dinosauria år 1842? | 0) Charles Darwin / 1) Gideon Mantell / 2) Richard Owen / 3) William Buckland
+dju-0049 [Dinosaurier] Vid slutet av vilken geologisk period dog de flesta dinosaurierna ut? | 0) Jura / 1) Trias / 2) Perm / 3) Krita
+dju-0050 [Dinosaurier] Vilken dinosaurie har ett namn som betyder trehornat ansikte? | 0) Stegosaurus / 1) Ankylosaurus / 2) Velociraptor / 3) Triceratops
+dju-0051 [Dinosaurier] Vilken växtätande dinosaurie hade höga plattor längs ryggen? | 0) Stegosaurus / 1) Triceratops / 2) Ankylosaurus / 3) Brachiosaurus
+dju-0052 [Urtiden] I vilket nuvarande land levde urfågeln Archaeopteryx för omkring 150 miljoner år sedan? | 0) Frankrike / 1) England / 2) Tyskland / 3) Kina
+dju-0053 [Dinosaurier] Vad betyder ordet rex i Tyrannosaurus rex? | 0) Jätte / 1) Kung / 2) Drake / 3) Jägare
+dju-0054 [Urtiden] Vilket nu levande djur är den ullhåriga mammutens närmaste släkting? | 0) Savannelefant / 1) Asiatisk elefant / 2) Skogselefant / 3) Sjöko
+dju-0055 [Urtiden] Under vilken halvö ligger Chicxulubkratern, ett nedslag från slutet av kritaperioden? | 0) Floridahalvön / 1) Baja California / 2) Yucatánhalvön / 3) Labradorhalvön
+dju-0056 [Levande fossil] Vilken fisk, ofta kallad levande fossil, hittades vid Sydafrikas kust 1938? | 0) Lungfisk / 1) Stör / 2) Fengädda / 3) Tofsstjärtfisk
+dju-0057 [Levande fossil] I vilket land finns ginkgoträdets enda ursprungliga vilda bestånd? | 0) Japan / 1) Sydkorea / 2) Indien / 3) Kina
+dju-0058 [Växtriket] Vilken växt på Sumatra och Borneo har världens största blomma? | 0) Jättenäckros / 1) Lotus / 2) Hibiskus / 3) Rafflesia
+dju-0059 [Träd i världen] Vilket afrikanskt savannträd kallas också apbrödsträd? | 0) Akacia / 1) Kapokträd / 2) Baobab / 3) Marulaträd
+dju-0060 [Träd i världen] Vilket slags träd ger oss korken till vinflaskor? | 0) Ek / 1) Tall / 2) Lind / 3) Björk
+dju-0061 [Träd i världen] Från vilket lands regnskogar kommer gummiträdet ursprungligen? | 0) Indonesien / 1) Brasilien / 2) Malaysia / 3) Kongo-Kinshasa
+dju-0062 [Träd i världen] Vad heter mammutträdet i Sequoia nationalpark som är världens största träd till volymen? | 0) Hyperion / 1) General Sherman / 2) Methuselah / 3) Old Tjikko
+dju-0063 [Växtriket] I vilken världsdel utvecklades kaktusväxterna? | 0) Amerika / 1) Afrika / 2) Asien / 3) Australien
+dju-0064 [Nationalblommor] Vilken blomma är Indiens nationalblomma? | 0) Ros / 1) Jasmin / 2) Ringblomma / 3) Lotus
+dju-0065 [Svampriket] Vilken svamp har ett mycel i en skog i USA som räknas som världens största kända organism? | 0) Karljohanssvamp / 1) Honungsskivling / 2) Röd flugsvamp / 3) Kantarell
+dju-0066 [Träd i världen] Vad kallas metoden att datera trä med hjälp av årsringar? | 0) Varvkronologi / 1) Palynologi / 2) Kol-14-metoden / 3) Dendrokronologi
+dju-0067 [Växtriket] På vilken ögrupp växer dubbelkokosnöten, världens största trädfrukt? | 0) Maldiverna / 1) Mauritius / 2) Komorerna / 3) Seychellerna
+dju-0068 [Landskapsblommor] Vilken blomma är Upplands landskapsblomma? | 0) Linnea / 1) Kungsängslilja / 2) Blåsippa / 3) Prästkrage
+dju-0069 [Nationalparker] Vilken nationalpark grundades 1872 och är världens äldsta? | 0) Yosemite / 1) Grand Canyon / 2) Banff / 3) Yellowstone
+dju-0070 [Kattdjur] Vilket är Amerikas största kattdjur? | 0) Puma / 1) Jaguar / 2) Ozelot / 3) Kanadensiskt lodjur
+dju-0071 [Djurkunskap] På vilken ö lever lemurer vilt? | 0) Borneo / 1) Madagaskar / 2) Sri Lanka / 3) Nya Guinea
+dju-0072 [Jordens biomer] Vad kallas det skoglösa landskapet med permafrost mellan barrskogsbältet och Norra ishavet? | 0) Stäpp / 1) Savann / 2) Prärie / 3) Tundra
+dju-0073 [Jordens biomer] Vad kallas det stora barrskogsbältet på norra halvklotet, från Skandinavien till Sibirien? | 0) Tajga / 1) Tundra / 2) Stäpp / 3) Savann
+dju-0074 [Jordens biomer] Vad kallas träd och buskar som växer i salt eller bräckt vatten längs tropiska tidvattenkuster? | 0) Papyrus / 1) Mangrove / 2) Kelp / 3) Sumpcypress
+dju-0075 [Världsarv] Vilket grunt kusthav, som delas av Danmark, Tyskland och Nederländerna, blev världsarv 2009? | 0) Kattegatt / 1) Vadehavet / 2) Jadebusen / 3) IJsselmeer
+dju-0076 [Svenska nationalparker] Vilken är Sveriges största nationalpark? | 0) Padjelanta / 1) Sarek / 2) Abisko / 3) Stora Sjöfallet
+dju-0077 [Svenska nationalparker] Vilken nationalpark blev 2009 Sveriges första marina nationalpark? | 0) Haparanda skärgård / 1) Ängsö / 2) Gotska Sandön / 3) Kosterhavet
+dju-0078 [Svenska nationalparker] I vilken nationalpark i Höga kusten finns den smala klyftan Slåttdalsskrevan? | 0) Tyresta / 1) Skuleskogen / 2) Fulufjället / 3) Björnlandet
+dju-0079 [Arktis] Vad förvaras i det globala valvet som har sprängts in i ett berg på Svalbard? | 0) Fröprover / 1) Guldreserver / 2) Iskärnor / 3) Konstskatter
+dju-0080 [Ortnamn i Norden] Vilket djur har enligt Färingasagan gett Färöarna deras namn? | 0) Fisk / 1) Fågel / 2) Säl / 3) Får
+dju-0081 [Havets djur] Hur många armar har en sjöstjärna vanligtvis? | 0) Fyra / 1) Sex / 2) Fem / 3) Åtta
+dju-0082 [Havets djur] Var sitter sjöstjärnans ögon? | 0) Mitt på ovansidan / 1) Runt munnen / 2) Ytterst på armarna / 3) Där armarna möts
+dju-0083 [Molnkunskap] Vilket moln kallas också åskmoln eller bymoln? | 0) Cirrus / 1) Stratus / 2) Altocumulus / 3) Cumulonimbus
+dju-0084 [Väderrekord] På vilken kontinent har den lägsta lufttemperaturen på jorden uppmätts? | 0) Asien / 1) Nordamerika / 2) Europa / 3) Antarktis
+dju-0085 [Väderrekord] Var har den högsta temperatur som någonsin har uppmätts på jorden, 56,7 °C i skuggan, noterats? | 0) Dallol / 1) Timbuktu / 2) Atacamaöknen / 3) Death Valley
+dju-0086 [Vädret] Vad kallas en vind som återkommer periodiskt på grund av temperaturskillnader mellan hav och land och ofta ger regnrika somrar? | 0) Passadvind / 1) Föhn / 2) Mistral / 3) Monsun
+dju-0087 [Ljus på himlen] Vilken färg ligger ytterst i en vanlig regnbåge? | 0) Röd / 1) Violett / 2) Blå / 3) Gul
+dju-0088 [Ljus på himlen] Vilket optiskt solfenomen har gett namn åt den gamla tavlan i Storkyrkan som visar Stockholm? | 0) Norrsken / 1) Regnbågar / 2) Solförmörkelse / 3) Vädersolar
+dju-0089 [Vädret] Vad kallas den varma, torra fallvind vid bergryggar som har fått sitt namn i Alperna? | 0) Mistral / 1) Sirocco / 2) Bora / 3) Föhn
+dju-0090 [Vulkaner] Vilken indonesisk vulkanö slets sönder vid ett jätteutbrott i augusti 1883? | 0) Tambora / 1) Krakatau / 2) Pinatubo / 3) Merapi
+dju-0091 [Vulkaner] Vilket år kallas året utan sommar, efter vulkanen Tamboras utbrott? | 0) 1816 / 1) 1783 / 2) 1815 / 3) 1883
+dju-0092 [Vulkaner] Vilken vulkan i den amerikanska delstaten Washington vaknade och fick ett stort utbrott 1980? | 0) Mount St. Helens / 1) Mount Rainier / 2) Mount Hood / 3) Mount Shasta
+dju-0093 [Jordbävningar] Vad kallas punkten på jordytan rakt ovanför en jordbävnings härd? | 0) Hypocentrum / 1) Epicentrum / 2) Magnitud / 3) Förkastning
+dju-0094 [Havet] Vad orsakar framför allt tidvattnet? | 0) Jordens magnetfält / 1) Vindar över havet / 2) Månens gravitation / 3) Havsströmmar
+dju-0095 [Berg och sten] Vilken är jordens vanligaste lavabergart, som dominerar i oceanbottnarna? | 0) Granit / 1) Obsidian / 2) Basalt / 3) Pimpsten
+dju-0096 [Jorden förr] Vad hette superkontinenten som fanns innan kontinentaldriften delade upp den i dagens kontinenter? | 0) Rodinia / 1) Pannotia / 2) Kenorland / 3) Pangea
+dju-0097 [Under jorden] Vad kallas de istappsliknande droppstenarna som hänger ner från taket i grottor? | 0) Stalagmiter / 1) Geoder / 2) Raukar / 3) Stalaktiter
+dju-0098 [Havet] Vad kallas en ringformig ö av korall som omger en lagun? | 0) Barriärrev / 1) Atoll / 2) Holme / 3) Skär
+dju-0099 [Höga berg] Vilket berg är världens högsta om man mäter från foten på havsbotten? | 0) Mauna Loa / 1) Mount Everest / 2) Mauna Kea / 3) Kilimanjaro
+dju-0100 [Vulkaner] Vad kallas ringen av vulkaner och jordbävningsområden runt Stilla havet? | 0) Mittatlantiska ryggen / 1) Alpbältet / 2) Eldringen / 3) Östafrikanska gravsänkan
+dju-0101 [Berg och sten] Vilken bergart bildas när kalksten utsätts för högt tryck och hög temperatur? | 0) Granit / 1) Skiffer / 2) Marmor / 3) Kvartsit
+dju-0102 [Berg och sten] Vilken vulkanisk bergart är så full av hålrum att den ofta kan flyta på vatten? | 0) Granit / 1) Basalt / 2) Diabas / 3) Pimpsten
+dju-0103 [Jordens inre] Vilken metall består jordens kärna huvudsakligen av? | 0) Järn / 1) Koppar / 2) Aluminium / 3) Bly
+dju-0104 [Isländsk natur] Vilket land korsas på tvären av den mittatlantiska ryggen? | 0) Irland / 1) Island / 2) Norge / 3) Storbritannien
+dju-0105 [Fågelkunskap] Vilken är Europas minsta fågel? | 0) Gärdsmyg / 1) Kungsfågel / 2) Blåmes / 3) Lövsångare
+dju-0106 [Nationalfåglar] Vilken fågel är Finlands nationalfågel och finns på det finska 1-euromyntet? | 0) Knölsvan / 1) Sångsvan / 2) Trana / 3) Storlom
+dju-0107 [Nationalfåglar] Vilken fågel är Danmarks nationalfågel? | 0) Sångsvan / 1) Stork / 2) Sånglärka / 3) Knölsvan
+dju-0108 [Kust och hav] Vad kallas en lång, smal havsvik med branta klippsidor som har skapats av glaciärer? | 0) Lagun / 1) Delta / 2) Fjord / 3) Estuarium
+dju-0109 [Berg och sten] Vilken av dessa bergarter är en sedimentär bergart? | 0) Granit / 1) Marmor / 2) Basalt / 3) Kalksten
+dju-0110 [Nationalfåglar] Vilken fågel är Norges nationalfågel? | 0) Havsörn / 1) Lunnefågel / 2) Strömstare / 3) Fjällripa
+dju-0111 [Sjöfåglar] Vilken alkfågel med färgglad näbb har sin kärnförekomst på Island och i Norge? | 0) Tordmule / 1) Sillgrissla / 2) Tobisgrissla / 3) Lunnefågel
+dju-0112 [Svenska djur] Vilken ponnyras, som också kallas skogsbagge, har funnits på sin hemö sedan järnåldern? | 0) Gotlandsruss / 1) Shetlandsponny / 2) Islandshäst / 3) Fjordhäst
+dju-0113 [Efter istiden] Vad kallas det när jordskorpan, som i Skandinavien efter inlandsisen, höjer sig i förhållande till havet? | 0) Erosion / 1) Landhöjning / 2) Kontinentaldrift / 3) Transgression
+dju-0114 [Efter istiden] Vad kallas långa ryggar av rundade stenar, grus och sand, som Uppsalaåsen och Badelundaåsen? | 0) Rullstensåsar / 1) Ändmoräner / 2) Drumliner / 3) Sanddyner
+dju-0115 [Efter istiden] Vad kallas en urholkad fördjupning i berget, skapad av stenar som virvlat runt i strömmande vatten? | 0) Jättegryta / 1) Dödisgrop / 2) Doline / 3) Kar
+dju-0116 [Efter istiden] Vad kallas stora stenblock som har transporterats långa sträckor av isen? | 0) Raukar / 1) Flyttblock / 2) Drumliner / 3) Moränryggar
+dju-0117 [Svenskt väder] På vilken plats i Lappland uppmättes −52,6 °C den 2 februari 1966? | 0) Karesuando / 1) Kvikkjokk / 2) Vuoggatjålme / 3) Naimakka
+dju-0118 [Svenskt väder] Vilken myndighet utfärdar vädervarningar i Sverige? | 0) MSB / 1) Naturvårdsverket / 2) Sjöfartsverket / 3) SMHI
+dju-0119 [Svenskt väder] Hur många dygn i sträck måste dygnsmedeltemperaturen ligga över 10 °C för att SMHI ska räkna det som sommar? | 0) Tre / 1) Sju / 2) Tio / 3) Fem
+dju-0120 [Svenska vatten] Vilken stor sötvattensfisk, som kan bli nära fem meter lång, finns i Sverige bara i tre vattensystem? | 0) Gädda / 1) Gös / 2) Lake / 3) Mal
+dju-0121 [Fiskar] Vilken giftig fisk ligger ofta nergrävd i sandiga bottnar och lurar på småfisk och räkor? | 0) Fjärsing / 1) Rödspotta / 2) Simpa / 3) Tånglake
+dju-0122 [Finsk natur] Vilket slags djur är saimenvikaren, som bara finns i sjön Saimen i Finland? | 0) Säl / 1) Fisk / 2) Utter / 3) Sötvattensdelfin
+dju-0123 [Havets djur] Vilken manet kan bli över två meter i diameter och ha bränntrådar som är 40 meter långa? | 0) Öronmanet / 1) Blå brännmanet / 2) Röd brännmanet / 3) Kompassmanet
+dju-0124 [Svensk natur] Vad kallas björkens vita, yttre barklager? | 0) Bast / 1) Näver / 2) Kork / 3) Kambium
+dju-0125 [Linnés värld] Vilket år gav Carl von Linné ut Species plantarum, startpunkten för växternas vetenskapliga namn? | 0) 1735 / 1) 1741 / 2) 1753 / 3) 1778
+dju-0126 [Svenska träd] I vilket landskap finns den tusenåriga Kvilleken, även kallad Rumskullaeken? | 0) Östergötland / 1) Skåne / 2) Uppland / 3) Småland
+dju-0127 [Svenska djur] Vilket hjortdjur fördes sannolikt in till Sverige på 1500-talet och hölls först i hägn? | 0) Kronhjort / 1) Dovhjort / 2) Rådjur / 3) Vitsvanshjort
+dju-0128 [Småkryp] Vilken är Europas största skalbaggeart? | 0) Noshörningsbagge / 1) Ekoxe / 2) Läderbagge / 3) Ollonborre
+dju-0129 [Isländsk natur] Vilket var det enda inhemska landdäggdjuret på Island när människorna kom dit? | 0) Fjällräv / 1) Ren / 2) Mink / 3) Fjällhare
+dju-0130 [Isländsk natur] Vilket hjortdjur planterades in på Island i slutet av 1700-talet? | 0) Ren / 1) Älg / 2) Rådjur / 3) Kronhjort
+dju-0131 [Människans ursprung] I vilket land hittades det berömda fossilet Lucy år 1974? | 0) Kenya / 1) Tanzania / 2) Etiopien / 3) Sydafrika
+dju-0132 [Djurrekord] Vilket djur har den största hjärnan av alla djur på jorden? | 0) Blåval / 1) Savannelefant / 2) Kaskelot / 3) Späckhuggare
+dju-0133 [Djurrekord] Vilken val anses vara det mest långlivade däggdjuret och kan bli över 200 år? | 0) Blåval / 1) Knölval / 2) Vitval / 3) Grönlandsval
+dju-0134 [Småkryp] Vilken spindel är världens största räknat i vikt och kroppslängd? | 0) Jättekrabbspindel / 1) Svarta änkan / 2) Brasiliansk vandrande spindel / 3) Goliatfågelspindel
+dju-0135 [Nationalparker] I vilket land ligger Kruger nationalpark? | 0) Kenya / 1) Botswana / 2) Sydafrika / 3) Tanzania
+dju-0136 [Berg och sten] Vilket mineral har hårdheten 1 på Mohs skala? | 0) Gips / 1) Talk / 2) Kalkspat / 3) Kvarts
+dju-0137 [Havets djur] Hur många ben har en krabba? | 0) Åtta / 1) Tio / 2) Sex / 3) Tolv
+dju-0138 [Is och snö] Ungefär hur stor del av ett isberg ligger under vattenytan? | 0) Omkring nio tiondelar / 1) Ungefär hälften / 2) Omkring två tredjedelar / 3) Omkring tre fjärdedelar
+dju-0139 [Is och snö] Vad kallas nederbörd som består av runda ispartiklar? | 0) Hagel / 1) Snöblandat regn / 2) Rimfrost / 3) Dagg
+dju-0140 [Pingviner] Vilken pingvin är den enda som häckar under vintern i Antarktis? | 0) Kejsarpingvin / 1) Kungspingvin / 2) Adeliepingvin / 3) Åsnepingvin
+dju-0141 [Norrland] Vad kallas det när solen långt i norr inte går upp alls under dygnet? | 0) Midnattssol / 1) Polarnatt / 2) Blå timmen / 3) Vintersolstånd
+dju-0142 [Svenska djur] Vilket djur har i Sverige kallats för gråben? | 0) Varg / 1) Björn / 2) Järv / 3) Lodjur
+dju-0143 [Dansk natur] Vad heter den högsta punkten på kritklipporna Møns Klint i Danmark? | 0) Himmelbjerget / 1) Dronningestolen / 2) Ejer Bavnehøj / 3) Stevns Klint
+dju-0144 [Isländsk natur] Vilken isländsk gejser får utbrott ungefär var tredje till femte minut? | 0) Geysir / 1) Blesi / 2) Grýla / 3) Strokkur
+dju-0145 [Svenskt väder] Vad hette stormen som i januari 2005 fällde väldiga mängder skog i södra Sverige? | 0) Per / 1) Gudrun / 2) Ivar / 3) Dagmar
+dju-0146 [Efter istiden] Vilket berg på Höga kusten har världens högsta marina kustlinje, 286 meter över havet? | 0) Skuleberget / 1) Omberg / 2) Kinnekulle / 3) Åreskutan
+dju-0147 [Svensk natur] Vilket år bröt den stora skogsbranden i Västmanland ut? | 0) 2008 / 1) 2014 / 2) 2011 / 3) 2016
+dju-0148 [Svenska nationalparker] Vilken svensk nationalpark omfattar en ö norr om Gotland? | 0) Ängsö / 1) Gotska Sandön / 2) Stora Karlsö / 3) Blå Jungfrun
+dju-0149 [Svenska träd] Vilket träd kallas också fura? | 0) Gran / 1) En / 2) Lärk / 3) Tall
+dju-0150 [Fjällvärlden] Vilket är Sveriges näst högsta berg? | 0) Sarektjåhkkå / 1) Kebnekaise / 2) Áhkká / 3) Helagsfjället
+dju-0151 [Svenska nationalparker] Vid vilken stor fjällsjö ligger Abisko nationalpark? | 0) Hornavan / 1) Akkajaure / 2) Torneträsk / 3) Storsjön
+dju-0152 [Fjällvärlden] Vad heter Europas största fastlandsglaciär, som ligger i Norge? | 0) Folgefonna / 1) Svartisen / 2) Jostedalsbreen / 3) Vatnajökull
+dju-0153 [Nationalblommor] Vilken blomma är sedan 1982 Finlands nationalblomma? | 0) Liljekonvalj / 1) Vitsippa / 2) Ljung / 3) Kabbleka
+dju-0154 [Isländsk natur] Vilket år nådde utbrottet som skapade ön Surtsey söder om Island havsytan? | 0) 1918 / 1) 1947 / 2) 1963 / 3) 1973
+dju-0155 [Djurkunskap] Vilket djur bygger dammar för att hålla ett jämnt vattenstånd vid sitt bo? | 0) Utter / 1) Bisamråtta / 2) Vattensork / 3) Bäver
+dju-0156 [Vädret] Vad kallas det lugna området i mitten av en tropisk cyklon? | 0) Kärnan / 1) Ögat / 2) Navet / 3) Virveln
+dju-0157 [Valar] Hur andas valar? | 0) Genom gälar / 1) Genom huden / 2) Genom blåshål ovanpå huvudet / 3) Genom munnen
+dju-0158 [Småkryp] I vilket land har silkesfjärilen odlats i cirka 5 000 år? | 0) Indien / 1) Japan / 2) Persien / 3) Kina
+dju-0159 [Arktis] Var ligger världens största nationalpark? | 0) Kanada / 1) Ryssland / 2) Grönland / 3) Brasilien

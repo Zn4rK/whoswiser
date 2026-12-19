@@ -1,0 +1,319 @@
+/**
+ * The HTTP + WebSocket contract. Every payload that crosses the wire is defined
+ * here as a zod schema, so it can be exported to JSON Schema/OpenAPI for the
+ * native Swift and Kotlin clients. See `routes` at the bottom for the endpoints.
+ */
+import { z } from "zod";
+
+export const UserSchema = z.object({ id: z.string(), name: z.string() });
+export type User = z.infer<typeof UserSchema>;
+
+export const NameSchema = z.string().trim().min(1).max(16);
+export const SignUpRequestSchema = z.object({ name: NameSchema });
+export const SessionSchema = z.object({ user: UserSchema, token: z.string() });
+export type Session = z.infer<typeof SessionSchema>;
+
+export const MarkSchema = z.enum(["right", "wrong"]);
+export type Mark = z.infer<typeof MarkSchema>;
+
+const Seat = z.union([z.literal(0), z.literal(1)]);
+export type Seat = z.infer<typeof Seat>;
+
+export const DuelQuestionViewSchema = z.object({
+  /** Hidden until the viewer has opened the question. */
+  topic: z.string().nullable(),
+  you: MarkSchema.nullable(),
+  /** Hidden until the viewer has finished the round. */
+  them: MarkSchema.nullable(),
+});
+
+export const DuelRoundViewSchema = z.object({
+  category: z.string(),
+  pickedBy: Seat,
+  questions: z.array(DuelQuestionViewSchema),
+});
+export type DuelRoundView = z.infer<typeof DuelRoundViewSchema>;
+
+export const DuelStatusSchema = z.enum(["open", "active", "finished"]);
+export const DuelActionSchema = z.enum(["pick", "play", "wait", "done"]);
+export type DuelAction = z.infer<typeof DuelActionSchema>;
+
+/** A duel as seen by one player. Never contains unanswered questions or answers. */
+export const DuelViewSchema = z.object({
+  id: z.string(),
+  code: z.string(),
+  /** open = no opponent has joined yet. */
+  status: DuelStatusSchema,
+  players: z.array(UserSchema).min(1).max(2),
+  you: Seat,
+  /** What the viewer should do next. */
+  action: DuelActionSchema,
+  /** Zero-based round the duel is currently in. */
+  round: z.number().int(),
+  totalRounds: z.number().int(),
+  rounds: z.array(DuelRoundViewSchema),
+  /** Indexed by seat. The opponent's score only counts rounds the viewer has finished. */
+  scores: z.tuple([z.number().int(), z.number().int()]),
+  winner: z.union([Seat, z.literal("draw")]).nullable(),
+  forfeited: z.boolean(),
+  /** Only set when `action` is "pick". */
+  categoryChoices: z.array(z.string()),
+  deadline: z.number().nullable(),
+  rematchId: z.string().nullable(),
+  updatedAt: z.number(),
+});
+export type DuelView = z.infer<typeof DuelViewSchema>;
+
+export const PickCategoryRequestSchema = z.object({ category: z.string().min(1) });
+
+/** A revealed question. `options` are shuffled per player; the answer is not included. */
+export const QuestionViewSchema = z.object({
+  round: z.number().int(),
+  index: z.number().int(),
+  total: z.number().int(),
+  category: z.string(),
+  topic: z.string(),
+  question: z.string(),
+  options: z.array(z.string()).length(4),
+  /** Server time when the clock starts (after the topic intro). */
+  startsAt: z.number(),
+  timeLimitMs: z.number(),
+  /** Server time when this response was produced; use it to cancel clock skew. */
+  serverNow: z.number(),
+});
+export type QuestionView = z.infer<typeof QuestionViewSchema>;
+
+export const AnswerRequestSchema = z.object({
+  round: z.number().int().min(0),
+  index: z.number().int().min(0),
+  /** Index into the shuffled `options`, or null when the time ran out. */
+  choice: z.number().int().min(0).max(3).nullable(),
+});
+export type AnswerRequest = z.infer<typeof AnswerRequestSchema>;
+
+export const DifficultyLabelSchema = z.enum(["easy", "medium", "hard"]);
+export type DifficultyLabel = z.infer<typeof DifficultyLabelSchema>;
+
+/** What a player may know about how everyone else did on a question. */
+export const QuestionStatsViewSchema = z.object({
+  attempts: z.number().int(),
+  /** Share (0–1) who answered right; null until there are enough attempts to mean something. */
+  correctShare: z.number().nullable(),
+  /** Calibrated from real answers, seeded from the writer's estimate. */
+  difficulty: DifficultyLabelSchema,
+  /** True only in the local demo backend. */
+  simulated: z.boolean(),
+});
+export type QuestionStatsView = z.infer<typeof QuestionStatsViewSchema>;
+
+export const AnswerResultSchema = z.object({
+  /** Identifies the question for a report. Only ever sent after the answer. */
+  questionId: z.string(),
+  correct: z.boolean(),
+  timedOut: z.boolean(),
+  /** Index into the viewer's shuffled options. */
+  correctChoice: z.number().int(),
+  elapsedMs: z.number(),
+  explanation: z.string().nullable(),
+  /** Where the fact can be checked, when the bank has a source for it. */
+  source: z.object({ title: z.string(), url: z.string() }).nullable(),
+  /** Duels only: what the opponent did, if they have already answered. */
+  opponent: z.object({ choice: z.number().int().nullable(), correct: z.boolean() }).nullable(),
+  /** True when this was the last question of the round or set. */
+  done: z.boolean(),
+  stats: QuestionStatsViewSchema.nullable(),
+});
+export type AnswerResult = z.infer<typeof AnswerResultSchema>;
+
+export const InviteInfoSchema = z.object({
+  code: z.string(),
+  duelId: z.string(),
+  hostName: z.string(),
+  joinable: z.boolean(),
+  /** True when the viewer is already a player in this duel. */
+  yours: z.boolean(),
+});
+export type InviteInfo = z.infer<typeof InviteInfoSchema>;
+
+/** Starts or resumes a set. Without a category the player gets the mixed sets ("Blandat"). */
+export const PoolStartRequestSchema = z.object({ category: z.string().min(1).optional() });
+export type PoolStartRequest = z.infer<typeof PoolStartRequestSchema>;
+
+export const PoolTicketSchema = z.object({
+  setId: z.string(),
+  /** One-based ordinal of the set within its category (or within the mixed sets). */
+  number: z.number().int(),
+  /** null for a mixed set. */
+  category: z.string().nullable(),
+  questionCount: z.number().int(),
+  /** Questions already answered (resuming). */
+  answered: z.number().int(),
+});
+export type PoolTicket = z.infer<typeof PoolTicketSchema>;
+
+export const PoolNextSchema = z.object({
+  /** null when the player has finished every set in the category (or every mixed set). */
+  ticket: PoolTicketSchema.nullable(),
+  category: z.string().nullable(),
+  setsPlayed: z.number().int(),
+  setsTotal: z.number().int(),
+});
+export type PoolNext = z.infer<typeof PoolNextSchema>;
+
+const PoolShelf = z.object({ setsTotal: z.number().int(), setsPlayed: z.number().int() });
+
+/** What the "Mot alla" picker needs: how many sets there are and how many the player has finished. */
+export const PoolOverviewSchema = z.object({
+  mixed: PoolShelf,
+  categories: z.array(PoolShelf.extend({ category: z.string() })),
+});
+export type PoolOverview = z.infer<typeof PoolOverviewSchema>;
+
+export const PoolQuestionResultSchema = z.object({
+  topic: z.string(),
+  question: z.string(),
+  correctAnswer: z.string(),
+  you: MarkSchema,
+  /** Share (0–1) of all players, the viewer included, who answered right. */
+  correctShare: z.number(),
+});
+
+export const PoolResultSchema = z.object({
+  setId: z.string(),
+  number: z.number().int(),
+  /** null for a mixed set. */
+  category: z.string().nullable(),
+  score: z.number().int(),
+  timeMs: z.number(),
+  /** Everyone who has finished the set, the viewer included. */
+  players: z.number().int(),
+  rank: z.number().int(),
+  /** Percent of the other players the viewer beat; null when alone. */
+  percentile: z.number().nullable(),
+  /** distribution[n] = players with exactly n right. */
+  distribution: z.array(z.number().int()),
+  questions: z.array(PoolQuestionResultSchema),
+  /** True only in the local demo backend, where the other players are generated. */
+  simulated: z.boolean(),
+});
+export type PoolResult = z.infer<typeof PoolResultSchema>;
+
+export const ReportReasonSchema = z.enum(["wrong_answer", "multiple_correct", "outdated", "unclear", "typo"]);
+export type ReportReason = z.infer<typeof ReportReasonSchema>;
+
+export const ReportRequestSchema = z.object({
+  questionId: z.string().min(1),
+  reason: ReportReasonSchema,
+  /** Optional, for the reviewers only. Never shown to other players. */
+  note: z.string().trim().max(280).optional(),
+});
+export type ReportRequest = z.infer<typeof ReportRequestSchema>;
+
+export const ReportResultSchema = z.object({
+  /** False when this player had already reported the question; the first report stands. */
+  accepted: z.boolean(),
+});
+export type ReportResult = z.infer<typeof ReportResultSchema>;
+
+export const CategoryProfileSchema = z.object({
+  category: z.string(),
+  answered: z.number().int(),
+  correct: z.number().int(),
+  /** 1–10, derived from the skill rating. */
+  level: z.number().int(),
+  /** The skill rating mapped to 0–1, for a bar. */
+  skill: z.number(),
+  avgMs: z.number(),
+  /** Percent of other rated players with a lower skill in this category; null without enough data. */
+  percentile: z.number().nullable(),
+});
+export type CategoryProfile = z.infer<typeof CategoryProfileSchema>;
+
+const Tally = z.object({ answered: z.number().int(), correct: z.number().int() });
+
+export const ProfileViewSchema = z.object({
+  name: z.string(),
+  answered: z.number().int(),
+  correct: z.number().int(),
+  /** Every category in the bank, played or not, strongest first. */
+  categories: z.array(CategoryProfileSchema),
+  strongest: z.string().nullable(),
+  weakest: z.string().nullable(),
+  /** Swedish/Nordic questions against the rest. */
+  scopes: z.object({ local: Tally, global: Tally }),
+  /** True only in the local demo backend, where the comparison is generated. */
+  simulated: z.boolean(),
+});
+export type ProfileView = z.infer<typeof ProfileViewSchema>;
+
+/** One row of the admin review list. */
+export const AdminQuestionSchema = z.object({
+  questionId: z.string(),
+  category: z.string(),
+  question: z.string(),
+  options: z.array(z.object({ text: z.string(), correct: z.boolean(), picks: z.number().int() })),
+  attempts: z.number().int(),
+  correctShare: z.number().nullable(),
+  /** Calibrated difficulty b and the writer's seed for it. */
+  difficulty: z.number(),
+  seedDifficulty: z.number(),
+  reports: z.record(ReportReasonSchema, z.number().int()),
+  notes: z.array(z.object({ reason: ReportReasonSchema, note: z.string(), at: z.number() })),
+  quarantined: z.boolean(),
+  suspicious: z.array(z.enum(["inverted_skill", "popular_distractor"])),
+});
+export type AdminQuestion = z.infer<typeof AdminQuestionSchema>;
+
+export const ErrorCodeSchema = z.enum([
+  "unauthorized",
+  "not_found",
+  "bad_request",
+  "not_your_turn",
+  "duel_full",
+  "duel_finished",
+  "invalid_category",
+  "no_open_question",
+  "wrong_question",
+  "set_finished",
+  "set_not_finished",
+  "not_answered",
+]);
+export type ErrorCode = z.infer<typeof ErrorCodeSchema>;
+export const ErrorBodySchema = z.object({ error: z.object({ code: ErrorCodeSchema, message: z.string() }) });
+
+/** Server → client messages on `GET /api/duels/:id/ws`. The client refetches the duel on "changed". */
+export const ServerMessageSchema = z.discriminatedUnion("type", [
+  z.object({ type: z.literal("changed"), duelId: z.string() }),
+  z.object({ type: z.literal("pong") }),
+]);
+export type ServerMessage = z.infer<typeof ServerMessageSchema>;
+export const ClientMessageSchema = z.object({ type: z.literal("ping") });
+
+/** Endpoint table: the single source for a future OpenAPI export. All but signUp and peekInvite need `Authorization: Bearer <token>`. */
+export const routes = {
+  signUp: { method: "POST", path: "/api/users", body: SignUpRequestSchema, response: SessionSchema },
+  me: { method: "GET", path: "/api/me", response: UserSchema },
+  listDuels: { method: "GET", path: "/api/duels", response: z.array(DuelViewSchema) },
+  createDuel: { method: "POST", path: "/api/duels", response: DuelViewSchema },
+  getDuel: { method: "GET", path: "/api/duels/:id", response: DuelViewSchema },
+  pickCategory: { method: "POST", path: "/api/duels/:id/category", body: PickCategoryRequestSchema, response: DuelViewSchema },
+  revealQuestion: { method: "POST", path: "/api/duels/:id/reveal", response: QuestionViewSchema },
+  answerQuestion: { method: "POST", path: "/api/duels/:id/answer", body: AnswerRequestSchema, response: AnswerResultSchema },
+  rematch: { method: "POST", path: "/api/duels/:id/rematch", response: DuelViewSchema },
+  watchDuel: { method: "GET", path: "/api/duels/:id/ws", response: ServerMessageSchema },
+  peekInvite: { method: "GET", path: "/api/invites/:code", response: InviteInfoSchema },
+  joinInvite: { method: "POST", path: "/api/invites/:code/join", response: DuelViewSchema },
+  poolOverview: { method: "GET", path: "/api/pool", response: PoolOverviewSchema },
+  poolNext: { method: "POST", path: "/api/pool/next", body: PoolStartRequestSchema, response: PoolNextSchema },
+  poolReveal: { method: "POST", path: "/api/pool/sets/:id/reveal", response: QuestionViewSchema },
+  poolAnswer: { method: "POST", path: "/api/pool/sets/:id/answer", body: AnswerRequestSchema, response: AnswerResultSchema },
+  poolResult: { method: "GET", path: "/api/pool/sets/:id/result", response: PoolResultSchema },
+  reportQuestion: { method: "POST", path: "/api/reports", body: ReportRequestSchema, response: ReportResultSchema },
+  profile: { method: "GET", path: "/api/profile", response: ProfileViewSchema },
+} as const;
+
+/** Reviewer endpoints. They take `Authorization: Bearer <ADMIN_TOKEN>` instead of a player token. */
+export const adminRoutes = {
+  reviewList: { method: "GET", path: "/api/admin/questions", response: z.array(AdminQuestionSchema) },
+  clearQuarantine: { method: "POST", path: "/api/admin/questions/:id/clear", response: AdminQuestionSchema },
+} as const;

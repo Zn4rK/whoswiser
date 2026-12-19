@@ -1,0 +1,310 @@
+nat-0045 [I svampskogen] Vilken svamp står för majoriteten av de dödliga svampförgiftningarna i Sverige? | 0) Stenmurkla / 1) Röd flugsvamp / 2) Vit flugsvamp / 3) Toppig giftspindling
+nat-0046 [I svampskogen] Vilken färg har prickarna på en röd flugsvamp? | 0) Vita / 1) Gula / 2) Svarta / 3) Bruna
+nat-0047 [Träd] Vilket barrträd fäller sina barr på hösten? | 0) Gran / 1) Lärk / 2) En / 3) Tall
+nat-0048 [I skogen] Vilket träds vingade frukter kallas av barn för näsor? | 0) Ask / 1) Lönn / 2) Björk / 3) Alm
+nat-0050 [Svensk natur] Vilket år bildades Sveriges första nationalparker, bland dem Sarek och Abisko? | 0) 1932 / 1) 1951 / 2) 1909 / 3) 1867
+nat-0052 [Hundraser] Vilken svensk hundras används främst vid älgjakt? | 0) Drever / 1) Hamiltonstövare / 2) Västgötaspets / 3) Jämthund
+nat-0053 [Blommor] Vilken växt ville Skåne hellre ha som landskapsblomma än den föreslagna boken? | 0) Prästkrage / 1) Gullviva / 2) Vallmo / 3) Raps
+nat-0054 [Himlafenomen] Vad kallas polarsken på södra halvklotet? | 0) Aurora borealis / 1) Sydsken / 2) Irrbloss / 3) Zodiakalljus
+nat-0055 [Himlafenomen] Vad orsakar norrsken? | 0) Månljus som speglas i snö och is / 1) Laddade partiklar som krockar med atmosfären / 2) Solljus som bryts i iskristaller / 3) Blixtar högt upp i atmosfären
+nat-0056 [Himlafenomen] Vad kallas det när solen i norra Sverige inte går ner under horisonten på hela dygnet? | 0) Polarnatt / 1) Solstånd / 2) Midnattssol / 3) Dagjämning
+nat-0057 [Naturfenomen] Från vilket språk kommer ordet gejser? | 0) Norska / 1) Isländska / 2) Japanska / 3) Maori
+nat-0058 [Rovfåglar] Vilken fågel kan komma upp i över 300 km/h när den störtdyker? | 0) Kungsörn / 1) Havsörn / 2) Tornseglare / 3) Pilgrimsfalk
+nat-0059 [Djurrekord] Vilken fågel har störst vingspann av alla nu levande fåglar? | 0) Havsörn / 1) Vandringsalbatross / 2) Kungsörn / 3) Andinsk kondor
+nat-0060 [Fågelliv] Vilka fåglar är de enda som kan flyga baklänges? | 0) Svalor / 1) Kolibrier / 2) Tornseglare / 3) Mesar
+nat-0061 [Antarktis] Vilken är den största nu levande pingvinarten? | 0) Adéliepingvin / 1) Magellanpingvin / 2) Kejsarpingvin / 3) Kungspingvin
+nat-0062 [Fåglar] Vad ger flamingor deras rosa färg? | 0) Solens UV-strålning / 1) Karotenoider i födan / 2) Saltet i vattnet / 3) Blodkärl under fjädrarna
+nat-0063 [Utdöda djur] På vilken ö levde den utdöda dronten? | 0) Galápagos / 1) Nya Zeeland / 2) Mauritius / 3) Madagaskar
+nat-0064 [Däggdjur] Vilken däggdjursgrupp är den artrikaste efter gnagarna? | 0) Primater / 1) Rovdjur / 2) Hjortdjur / 3) Fladdermöss
+nat-0065 [Djur i Australien] Vilket australiskt däggdjur lägger ägg? | 0) Näbbdjur / 1) Känguru / 2) Vombat / 3) Koala
+nat-0066 [Djur i Australien] Bladen från vilket slags träd äter koalan nästan enbart? | 0) Akacia / 1) Eukalyptus / 2) Bambu / 3) Palm
+nat-0067 [Djurkunskap] Vilket djur är symbol för Världsnaturfonden WWF? | 0) Isbjörn / 1) Kungsörn / 2) Jättepanda / 3) Tiger
+nat-0068 [På savannen] Hur många halskotor har en giraff? | 0) Sju / 1) Tjugoen / 2) Fjorton / 3) Tolv
+nat-0069 [I öknen] Hur många pucklar har en dromedar? | 0) Två / 1) Ingen / 2) En / 3) Tre
+nat-0070 [Arktis] Vilken färg har isbjörnens hud under pälsen? | 0) Svart / 1) Gul / 2) Rosa / 3) Vit
+nat-0071 [Apor] Vad betyder namnet orangutang? | 0) Gammal man / 1) Skogsmänniska / 2) Röd apa / 3) Trädklättrare
+nat-0072 [Apor] Vilka är de största primaterna? | 0) Gorillor / 1) Schimpanser / 2) Orangutanger / 3) Bonoboer
+nat-0073 [I regnskogen] Vilket trädlevande däggdjur är känt för att röra sig mycket långsamt? | 0) Kapucinapa / 1) Lemur / 2) Sengångare / 3) Myrslok
+nat-0074 [Under ytan] Vilken fisk vandrar från havet tillbaka till sitt födelsevatten för att leka? | 0) Sill / 1) Makrill / 2) Lax / 3) Torsk
+nat-0075 [Fiskeord] Vad kallas en lax som har lekt klart och är utmärglad? | 0) Blänka / 1) Grilse / 2) Smolt / 3) Besa
+nat-0076 [I havet] Hos vilket havsdjur är det hanen som bär äggen i en ficka på magen? | 0) Bläckfisk / 1) Rocka / 2) Sjöhäst / 3) Sjöstjärna
+nat-0077 [I havet] Hur många hjärtan har en bläckfisk? | 0) Fyra / 1) Två / 2) Ett / 3) Tre
+nat-0078 [Hajar] Till vilken grupp av fiskar hör hajar och rockor? | 0) Broskfiskar / 1) Benfiskar / 2) Rundmunnar / 3) Lungfiskar
+nat-0079 [I havet] Vilken är den största arten i delfinfamiljen? | 0) Flasknosdelfin / 1) Späckhuggare / 2) Vitval / 3) Grindval
+nat-0080 [Arktis] Vilken tandval har en lång, spiralvriden huggtand? | 0) Grönlandsval / 1) Kaskelot / 2) Vitval / 3) Narval
+nat-0081 [Djurungar] Vad kallas grodornas larvstadium? | 0) Nymf / 1) Grodyngel / 2) Kokong / 3) Puppa
+nat-0082 [Småkryp] Vad kallas stadiet mellan larv och fullbildad insekt hos till exempel fjärilar? | 0) Rom / 1) Nymf / 2) Yngel / 3) Puppa
+nat-0083 [I bikupan] Vad kallas hanarna hos bin? | 0) Larver / 1) Soldater / 2) Arbetare / 3) Drönare
+nat-0084 [Småkryp] Hur många svarta prickar har en sjuprickig nyckelpiga normalt på varje täckvinge? | 0) Två / 1) Tre / 2) Sju / 3) Fyra
+nat-0085 [Sommarplågor] Vilka stickmyggor suger blod? | 0) Både honor och hanar / 1) Bara hanarna / 2) Bara honorna / 3) Bara de unga myggorna
+nat-0086 [Småkryp] Vilken djurgrupp hör fästingar till? | 0) Mångfotingar / 1) Spindeldjur / 2) Insekter / 3) Kräftdjur
+nat-0087 [På finlandssvenska] Vad kallas fästingar ibland på finlandssvenska? | 0) Skogsloppor / 1) Grässpindlar / 2) Mossbaggar / 3) Skogsbässar
+nat-0088 [Kräldjur] Vilken är världens största nu levande ödla? | 0) Gilaödla / 1) Grön leguan / 2) Nilvaran / 3) Komodovaran
+nat-0089 [Växtriket] I vilket land utspelade sig den så kallade tulpanmanin på 1630-talet? | 0) Turkiet / 1) Frankrike / 2) Nederländerna / 3) England
+nat-0090 [Växtriket] Vilka två slags organismer bildar tillsammans en lav? | 0) Svamp och alg / 1) Svamp och mossa / 2) Mossa och alg / 3) Ormbunke och svamp
+nat-0092 [Naturkrafter] Vad betyder det japanska ordet tsunami? | 0) Stormvåg / 1) Havets vrede / 2) Jättevåg / 3) Hamnvåg
+nat-0093 [På bondgården] Vilken magavdelning hos idisslare kommer efter våm, nätmage och bladmage? | 0) Gälmage / 1) Krås / 2) Löpmage / 3) Kräva
+nat-0094 [Hästar] Vilken häst kallas också mongolisk vildhäst? | 0) Tarpan / 1) Brumby / 2) Przewalskis häst / 3) Mustang
+nat-0095 [Bär och frukt] Vad är de små gula prickarna på utsidan av en jordgubbe botaniskt sett? | 0) Körtlar / 1) Blomknoppar / 2) Pollenkorn / 3) Nötter
+nat-0096 [Fågelskådning] Vid vilken fyr på Skånes sydvästspets finns en välkänd fågellokal med fågelstation? | 0) Kullens fyr / 1) Smygehuks fyr / 2) Sandhammarens fyr / 3) Falsterbo fyr
+nat-0097 [Svenska djur] Vilka djur sattes 1922 ut i Bjurälven i Jämtland med djur från Norge? | 0) Bävrar / 1) Uttrar / 2) Vildrenar / 3) Myskoxar
+nat-0098 [Blommor] Vilken liten skogsblomma hade Carl von Linné i sitt sigill och sitt adliga vapen? | 0) Blåsippa / 1) Linnea / 2) Vitsippa / 3) Gullviva
+nat-0099 [Blommor] Vilken blomma utsågs 2021 till Sveriges nationalblomma i en publik omröstning? | 0) Liten blåklocka / 1) Vitsippa / 2) Prästkrage / 3) Linnea
+nat-0100 [Kräldjur] Vilket är världens tyngsta kräldjur? | 0) Grön anakonda / 1) Saltvattenskrokodil / 2) Nilkrokodil / 3) Komodovaran
+nat-0101 [Fjärilar] Vilken fjäril kan om hösten flyga från Kanada till Mexiko för att övervintra? | 0) Citronfjäril / 1) Amiral / 2) Påfågelöga / 3) Monark
+nat-0102 [Växtriket] Vilket ämne ger växter deras gröna färg? | 0) Antocyan / 1) Karoten / 2) Klorofyll / 3) Melanin
+nat-0103 [Väder och vind] Vad kallas de kraftiga stormarna i nordvästra Stilla havet och Östasien? | 0) Tyfoner / 1) Monsuner / 2) Tornador / 3) Mistraler
+nat-0104 [Träd] Vilken är världens högsta trädart? | 0) Amerikansk sekvoja / 1) Sitkagran / 2) Douglasgran / 3) Mammutträd
+nat-0105 [Växtriket] Var växer den köttätande växten venusflugfälla vilt? | 0) Madagaskar / 1) Borneo / 2) Amazonas / 3) North och South Carolina
+spr-0001 [Svenska idiom] Vad betyder det att ”göra en pudel”? | 0) Be om ursäkt offentligt / 1) Visa upp sig / 2) Smita från notan / 3) Fjäska för chefen
+spr-0002 [Bildligt talat] Vad betyder det att ”lägga lök på laxen”? | 0) Fira en stor framgång / 1) Göra något extra lyxigt / 2) Slösa med pengar / 3) Göra ont värre
+spr-0003 [Svenska idiom] Vilken tid på året syftar uttrycket ”mellan hägg och syren” på? | 0) Högsommaren / 1) Senhösten / 2) Vårvintern / 3) Försommaren
+spr-0004 [Talesätt] Vad gör den som ”drar timmerstockar”? | 0) Kör för fort / 1) Snarkar / 2) Sliter hårt / 3) Ljuger
+spr-0005 [Så säger man] Från vilken sport kommer uttrycket ”kasta in handduken”? | 0) Simning / 1) Tennis / 2) Boxning / 3) Brottning
+spr-0006 [Talesätt] Från vilken sport är uttrycket ”ända in i kaklet” hämtat? | 0) Curling / 1) Ishockey / 2) Simning / 3) Bowling
+spr-0007 [Bildligt talat] Ur vilken av Astrid Lindgrens böcker kommer uttrycket ”åt pipsvängen”? | 0) Emil i Lönneberga / 1) Bröderna Lejonhjärta / 2) Ronja Rövardotter / 3) Mio, min Mio
+spr-0008 [Bevingade ord] Vilken fotbollsspelare yttrade de bevingade orden ”Bollen är rund”? | 0) Gunnar Nordahl / 1) Kurt Hamrin / 2) Nils Liedholm / 3) Gunnar Gren
+spr-0009 [Svenska idiom] Vilken filmstjärna syftar uttrycket ”spela Allan” på? | 0) Alain Delon / 1) Alan Ladd / 2) Alan Alda / 3) Woody Allen
+spr-0010 [Bildligt talat] Vad betyder det att ”glida in på en räkmacka”? | 0) Att fjäska sig till en fördel / 1) Att komma för sent / 2) Att bjuda sig själv på fest / 3) Att inte möta något motstånd
+spr-0011 [Hemliga språk] Från vilket hemligt språk kommer uttrycket ”lacka ur”? | 0) Månsing / 1) Fikonspråket / 2) Rövarspråket / 3) Rotvälska
+spr-0012 [Så säger man] Vilket djurs påstådda beteende ligger bakom uttrycket ”sticka huvudet i sanden”? | 0) Sköldpaddans / 1) Strutsens / 2) Flamingons / 3) Kamelens
+spr-0013 [Svenska idiom] Vad är en kålsupare, som i uttrycket ”lika goda kålsupare”? | 0) Någon som äter kålsoppa / 1) En snål handlare / 2) En kålodlare / 3) Någon som dricker brännvin
+spr-0014 [Talesätt] Hur är man klädd om man är ”i bara mässingen”? | 0) I arbetskläder / 1) I uniform / 2) Inte alls – man är naken / 3) I finkläder
+spr-0015 [Bildligt talat] Vilken romersk kejsare ligger bakom uttrycket ”odla sin kål”? | 0) Diocletianus / 1) Hadrianus / 2) Nero / 3) Augustus
+spr-0016 [Så säger man] Vad kallas det när någon ger ett svar som inte alls hänger ihop med frågan? | 0) Rubb och stubb / 1) Hugget som stucket / 2) Ditt och datt / 3) Goddag yxskaft
+spr-0017 [Svenska idiom] Vad syftade uttrycket ”gå av stapeln” ursprungligen på? | 0) Ett tåg som lämnar stationen / 1) Sjösättning av fartyg / 2) Start i hästkapplöpning / 3) Avfyrning av kanoner
+spr-0018 [Ordspråk] Hur fortsätter ordspråket ”Den som gräver en grop åt andra …”? | 0) hittar sällan guld / 1) blir sällan klok / 2) faller ofta själv däri / 3) får ofta gräva själv
+spr-0019 [Gamla visdomsord] Vad sa räven var surt, enligt ordspråket? | 0) Krusbären / 1) Lingonen / 2) Hjortronen / 3) Rönnbären
+spr-0020 [Ordspråk] Var dansar råttorna när katten är borta, enligt ordspråket? | 0) I ladan / 1) På bordet / 2) I köket / 3) På taket
+spr-0021 [Gamla visdomsord] Vilken antik filosof ligger bakom ordspråket ”En svala gör ingen sommar”? | 0) Seneca / 1) Platon / 2) Aristoteles / 3) Sokrates
+spr-0022 [Bevingade ord] Vilken skald skrev ”det dunkelt sagda är det dunkelt tänkta”? | 0) Erik Gustaf Geijer / 1) Johan Ludvig Runeberg / 2) Carl Michael Bellman / 3) Esaias Tegnér
+spr-0023 [Ordspråk] Hur slutar ordspråket ”Tala är silver …”? | 0) lyssna är guld / 1) skriva är brons / 2) tiga är guld / 3) le är guld
+spr-0024 [Gamla visdomsord] Vad menar man när man säger att det är ”ingen ko på isen”? | 0) Att någon har gjort bort sig / 1) Att det är för sent att ångra sig / 2) Att det inte är någon brådska / 3) Att det är halt ute
+spr-0025 [Ordspråk] Vad ska man enligt ordspråket inte svälja medan man silar mygg? | 0) Grodor / 1) Flugor / 2) Elefanter / 3) Kameler
+spr-0026 [Ord på resa] Från vilket språk har engelskan lånat ordet smörgåsbord? | 0) Danska / 1) Norska / 2) Svenska / 3) Nederländska
+spr-0027 [Lånord] Vilket grundämne kallas på engelska tungsten, efter svenskans ”tung sten”? | 0) Nickel / 1) Volfram / 2) Molybden / 3) Kobolt
+spr-0028 [Ord på resa] I vilket land myntades ordet moped? | 0) Sverige / 1) Tyskland / 2) Italien / 3) Frankrike
+spr-0029 [Lånord] Vilken svensk ämbetstitel har blivit ett internationellt ord, även på engelska? | 0) Häradshövding / 1) Fjärdingsman / 2) Länsman / 3) Ombudsman
+spr-0030 [Ord på resa] Från vilket språk kommer det amerikanska ordet rutabaga för kålrot? | 0) Nederländska / 1) Spanska / 2) Tyska / 3) Svenska
+spr-0031 [Varumärken] Vad betyder de danska orden ”leg godt”, som gett Lego dess namn? | 0) Bygg högt / 1) Lägg rätt / 2) Lek bra / 3) Lek länge
+spr-0032 [Namn på märken] Vilken kung har gett namn åt den trådlösa tekniken Bluetooth? | 0) Knut den store / 1) Sven Tveskägg / 2) Gorm den gamle / 3) Harald Blåtand
+spr-0033 [Varumärken] Vad betyder bilmärket Volvo på latin? | 0) Jag kör / 1) Jag rullar / 2) Jag vänder / 3) Jag flyger
+spr-0034 [Namn på märken] Vilket efternamn översattes till latin och blev bilmärket Audi? | 0) Benz / 1) Horch / 2) Daimler / 3) Opel
+spr-0035 [Varumärken] Vilken latinsk fras har gett namn åt sportmärket Asics? | 0) Ars longa, vita brevis / 1) Per aspera ad astra / 2) Citius, altius, fortius / 3) Anima sana in corpore sano
+spr-0036 [Namn på märken] Vad står godisnamnet Haribo för? | 0) Hamburger Riegel Bonbons / 1) Hans Riegel Bonn / 2) Harald Ritter Bochum / 3) Hans Richter Bonn
+spr-0037 [Varumärken] Vilket ord för en etta följd av hundra nollor gav Google dess namn? | 0) Zillion / 1) Myriad / 2) Gigabit / 3) Googol
+spr-0038 [På hawaiiska] Vad betyder det hawaiiska ordet wiki? | 0) Tillsammans / 1) Kunskap / 2) Fri / 3) Snabb
+spr-0039 [På hawaiiska] Vad betyder instrumentnamnet ukulele ungefär på hawaiiska? | 0) Hoppande loppa / 1) Dansande fingrar / 2) Sjungande trä / 3) Liten gitarr
+spr-0040 [På japanska] Vad betyder det japanska ordet karaoke? | 0) Kvällssång / 1) Tom orkester / 2) Sjung högt / 3) Glad röst
+spr-0042 [På japanska] Vad betyder namnet på kampsporten karate? | 0) Tom hand / 1) Stark själ / 2) Mjuk väg / 3) Snabb fot
+spr-0043 [Japanska ord] Vad betyder ”e” i det japanska ordet emoji? | 0) Känsla / 1) Leende / 2) Ansikte / 3) Bild
+spr-0044 [På japanska] Vad betyder stadsnamnet Tokyo? | 0) Soluppgångens stad / 1) Norra huvudstaden / 2) Den stora staden / 3) Östra huvudstaden
+spr-0045 [På franska] Från vilket språk kommer nödropet mayday? | 0) Franska / 1) Tyska / 2) Spanska / 3) Engelska
+spr-0046 [Franska ord] Vad betyder förkortningen RSVP på en inbjudan? | 0) Ta med en present / 1) Klädkod: kavaj / 2) Var vänlig svara / 3) Kom i god tid
+spr-0047 [På franska] Vad kallas den franska mardi gras på svenska? | 0) Fastlagssöndagen / 1) Skärtorsdagen / 2) Fettisdagen / 3) Askonsdagen
+spr-0048 [Franska ord] Efter vilken form har croissanten fått sitt namn? | 0) Krona / 1) Snäcka / 2) Horn / 3) Halvmåne
+spr-0049 [I köket] Vad betyder crème brûlée ordagrant? | 0) Kall kräm / 1) Söt kräm / 2) Gyllene kräm / 3) Bränd kräm
+spr-0050 [Ordens ursprung] Vilka plagg har gett namn åt ordet sabotage? | 0) Förkläden / 1) Handskar / 2) Mössor / 3) Träskor
+spr-0051 [På franska] Vad betyder franskans déjà vu? | 0) Sett i en dröm / 1) Snart sett / 2) Aldrig sett / 3) Redan sett
+spr-0052 [På italienska] Vad betyder al dente ordagrant? | 0) Till tanden / 1) Fast i mitten / 2) Lagom kokt / 3) Med salt
+spr-0053 [På italienska] Vad betyder a cappella ordagrant? | 0) För full kör / 1) Med öppen röst / 2) I kapellets stil / 3) Utan noter
+spr-0054 [På italienska] Vad betyder den venetianska fras som hälsningen ciao kommer från? | 0) Vi ses i morgon / 1) God dag, min vän / 2) (Jag är) din slav / 3) Gud välsigne dig
+spr-0055 [Etymologi] I vilken film finns fotografen Paparazzo, som gett namn åt paparazzi? | 0) Amarcord / 1) Cykeltjuven / 2) Romersk semester / 3) La Dolce Vita
+spr-0056 [På italienska] Vad betyder sjukdomsnamnet malaria ordagrant? | 0) Sumpfeber / 1) Ond mygga / 2) Dålig luft / 3) Het sjuka
+spr-0057 [Ordets rötter] Hur många dagar syftade ordet karantän ursprungligen på? | 0) 14 / 1) 40 / 2) 100 / 3) 30
+spr-0058 [I köket] Vad betyder efterrättsnamnet tiramisu ungefär? | 0) Kaffe och kräm / 1) Lyft upp mig / 2) Söt dröm / 3) Lager på lager
+spr-0059 [Ordens ursprung] Vilket ord bildades fika av, genom att stavelserna kastades om? | 0) Kaffi / 1) Fikon / 2) Kiosk / 3) Kaka
+spr-0060 [Etymologi] Vad betyder fornsvenskans laghum, som gett oss ordet lagom? | 0) Enligt lagen / 1) Lagom stor / 2) Låg och mjuk / 3) Med laget
+spr-0061 [Svenska traditioner] På vilken helgdag har man i synnerhet firat gökotta? | 0) Midsommarafton / 1) Valborgsmässoafton / 2) Kristi himmelsfärdsdag / 3) Första maj
+spr-0062 [Nya ord] Vilket år togs pronomenet hen med i Svenska Akademiens ordlista? | 0) 2009 / 1) 2015 / 2) 2019 / 3) 2012
+spr-0063 [Rätt och fel] Vad kallas det när ett sammansatt ord felaktigt skrivs som två ord? | 0) Tautologi / 1) Felsyftning / 2) Anglicism / 3) Särskrivning
+spr-0064 [Ordets rötter] Vad betyder det lågtyska ord som gett oss ordet apelsin? | 0) Kinaäpple / 1) Solfrukt / 2) Söt citron / 3) Guldäpple
+spr-0065 [Ordens ursprung] Från vilket engelskt ord kommer det svenska ordet kex? | 0) Biscuits / 1) Cakes / 2) Cookies / 3) Crackers
+spr-0066 [Etymologi] Vad betyder det franska ord som gett glassen dess namn? | 0) Grädde / 1) Kyla / 2) Söt / 3) Is
+spr-0067 [Ordets rötter] Vad betyder ordet paraply ordagrant på franska? | 0) Mot sol / 1) Mot regn / 2) Över huvudet / 3) Hopfällbar skärm
+spr-0068 [Veckans dagar] Vad gjorde man traditionellt på lördagen, enligt dagens namn? | 0) Gick i kyrkan / 1) Bryggde öl / 2) Bakade / 3) Badade
+spr-0069 [Veckans dagar] Efter vilken fornnordisk gud är onsdagen uppkallad? | 0) Tor / 1) Frej / 2) Oden / 3) Balder
+spr-0070 [Veckans dagar] Efter vilken fornnordisk gud är tisdagen uppkallad? | 0) Oden / 1) Tyr / 2) Tor / 3) Höder
+spr-0071 [Årets månader] Vilken månad i ordningen var oktober i den äldre romerska kalendern? | 0) Den åttonde / 1) Den tionde / 2) Den nionde / 3) Den sjunde
+spr-0072 [Dialekter] I vilket landskap talas älvdalska? | 0) Värmland / 1) Dalarna / 2) Härjedalen / 3) Jämtland
+spr-0073 [Hemliga språk] I vilka böcker blev rövarspråket populärt? | 0) Pippi Långstrump / 1) Kalle Blomkvist / 2) Madicken / 3) Emil i Lönneberga
+spr-0074 [Svenska Akademien] Vilket är Svenska Akademiens valspråk? | 0) Ord och bild / 1) Tro och vetande / 2) Ära och sanning / 3) Snille och smak
+spr-0075 [Svenska Akademien] Sedan vilket år ger Svenska Akademien ut sin ordlista SAOL? | 0) 1950 / 1) 1786 / 2) 1906 / 3) 1874
+spr-0076 [Alfabetet] Hur många bokstäver har det svenska alfabetet? | 0) 28 / 1) 29 / 2) 26 / 3) 30
+spr-0077 [Alfabetet] Vilken bokstav räknas sedan SAOL:s upplaga 2006 som en egen bokstav i svenskan? | 0) Z / 1) Q / 2) X / 3) W
+spr-0078 [Konstgjorda språk] Vem skapade planspråket esperanto? | 0) J.R.R. Tolkien / 1) Johann Martin Schleyer / 2) Otto Jespersen / 3) L.L. Zamenhof
+spr-0079 [Europas språk] Vilket europeiskt språk saknar känt släktskap med något annat språk? | 0) Finska / 1) Baskiska / 2) Ungerska / 3) Albanska
+spr-0080 [Europas språk] Vilket av EU:s officiella språk är ett semitiskt språk? | 0) Iriska / 1) Ungerska / 2) Estniska / 3) Maltesiska
+spr-0081 [Europas språk] I vilket land är rätoromanska ett av de officiella språken? | 0) Schweiz / 1) Liechtenstein / 2) Österrike / 3) Frankrike
+spr-0082 [Skriftsystem] Vilken kung kungjorde det koreanska alfabetet hangul på 1400-talet? | 0) Gwanggaeto den store / 1) Sejong den store / 2) Gojong / 3) Taejo
+spr-0083 [Skriftsystem] Efter vilken bysantinsk missionär har det kyrilliska alfabetet fått sitt namn? | 0) Patrick / 1) Kyrillos / 2) Ansgar / 3) Bonifatius
+spr-0086 [Minoritetsspråk] Vad betyder namnet på minoritetsspråket meänkieli? | 0) Vårt språk / 1) Älvens språk / 2) Gränsens språk / 3) Nordens språk
+spr-0087 [På finska] Vad heter Åbo på finska? | 0) Turku / 1) Oulu / 2) Tampere / 3) Vaasa
+spr-0088 [Skiljetecken] Vad kallas tecknet # ofta på svenska? | 0) Snabel-a / 1) Brädgård / 2) Et-tecken / 3) Paragraf
+spr-0089 [Skiljetecken] Från vilket latinskt ord kommer tecknet &? | 0) ad – till / 1) et – och / 2) per – genom / 3) cum – med
+spr-0090 [Skiljetecken] Vad betyder ordet asterisk, som används om tecknet *? | 0) Litet öga / 1) Liten blomma / 2) Liten stjärna / 3) Litet kors
+spr-0091 [Alfabetet] Hur många bokstäver har det ryska alfabetet? | 0) 33 / 1) 28 / 2) 30 / 3) 36
+spr-0092 [Bokstavera mera] Vilket kodord står för bokstaven Q i Natos bokstaveringsalfabet? | 0) Queen / 1) Quebec / 2) Quiz / 3) Quarter
+spr-0093 [Punktskrift] Av hur många punkter består en cell i punktskrift? | 0) Åtta / 1) Fyra / 2) Nio / 3) Sex
+spr-0094 [Morse] Hur låter nödsignalen SOS i morse? | 0) En lång, tre korta, en lång / 1) Tre korta, tre långa, tre korta / 2) Två korta, två långa, två korta / 3) Tre långa, tre korta, tre långa
+spr-0095 [På tyska] I vilket språk används bokstaven ß? | 0) Tyska / 1) Polska / 2) Danska / 3) Nederländska
+spr-0096 [Grammatik] Vilken ordklass är fort i meningen ”Han springer fort”? | 0) Preposition / 1) Adjektiv / 2) Verb / 3) Adverb
+spr-0097 [Grammatik] Vad kallas verbformen ropat i ”jag har ropat”? | 0) Infinitiv / 1) Presens particip / 2) Imperativ / 3) Supinum
+spr-0098 [Grammatik] Vad kallas verb som böjs med vokalväxling, som springa – sprang? | 0) Starka verb / 1) Deponensverb / 2) Svaga verb / 3) Modala verb
+spr-0099 [Grammatik] Vilken ordklass tillhör utrop som aj, usch och oj? | 0) Adverb / 1) Pronomen / 2) Interjektioner / 3) Konjunktioner
+spr-0100 [Ordlekar] Vad kallas ett ord som bildats genom att man kastat om bokstäverna i ett annat ord? | 0) Palindrom / 1) Anagram / 2) Akronym / 3) Pangram
+spr-0101 [Ordlekar] Vad kallas ett ord som är likadant när man läser det baklänges, som kajak? | 0) Homonym / 1) Palindrom / 2) Anagram / 3) Synonym
+spr-0102 [Grammatik] Vad kallas ord som låter som det de betecknar, till exempel pang och mjau? | 0) Ljudhärmande ord / 1) Lånord / 2) Kortord / 3) Smeknamn
+spr-0103 [Tyska ord] Hur många kasus har tyskan? | 0) Sex / 1) Fyra / 2) Fem / 3) Tre
+spr-0104 [På finska] Hur många kasus har finskan? | 0) 4 / 1) 24 / 2) 15 / 3) 8
+spr-0105 [Grammatik] Vilken komparationsgrad uttrycks med ordet mest, som i ”mest intressant”? | 0) Superlativ / 1) Positiv / 2) Imperativ / 3) Komparativ
+spr-0106 [På latin] Vad betyder carpe diem? | 0) Fånga dagen / 1) Ära vare dagen / 2) Vila om dagen / 3) Dagen är kort
+spr-0107 [Latinska citat] Hur föds barnet enligt läran om tabula rasa? | 0) Med medfödd kunskap / 1) Som ett oskrivet blad / 2) Som en färdig personlighet / 3) Med sina föräldrars minnen
+spr-0108 [På latin] Vad betyder de olympiska spelens paroll Citius, altius, fortius? | 0) Snabbare, längre, bättre / 1) Starkare, modigare, snabbare / 2) Snabbare, högre, starkare / 3) Längre, högre, starkare
+spr-0110 [På latin] Vad betyder Q.E.D. i slutet av ett matematiskt bevis? | 0) Svaret är korrekt / 1) Fråga, exempel, definition / 2) Vilket skulle bevisas / 3) Beviset är slut
+spr-0111 [Förkortningar] Vad betyder post scriptum, P.S., i ett brev? | 0) Personlig skrift / 1) Efterskrift / 2) Postens stämpel / 3) Svar sökes
+spr-0112 [Vad står det för?] Vad betyder nota bene, förkortat N.B.? | 0) Inte bra / 1) Märk väl / 2) Ny början / 3) Notera bilagan
+spr-0113 [Latinska citat] Vilken romersk författares text ligger till grund för blindtexten Lorem ipsum? | 0) Cicero / 1) Vergilius / 2) Ovidius / 3) Seneca
+spr-0114 [På latin] Vilket år kallade drottning Elizabeth II för sitt annus horribilis? | 0) 1992 / 1) 1997 / 2) 1981 / 3) 2002
+spr-0115 [Latinska citat] Vad betyder USA:s traditionella motto E pluribus unum? | 0) Frihet åt alla / 1) Gud välsigne landet / 2) Enighet ger styrka / 3) Av många, en
+spr-0116 [Bevingade ord] Vem formulerade satsen ”Cogito, ergo sum” – jag tänker, alltså finns jag? | 0) Immanuel Kant / 1) Blaise Pascal / 2) René Descartes / 3) Baruch Spinoza
+spr-0117 [På latin] Vilket latinskt talesätt betyder ”skynda långsamt”? | 0) Tempus fugit / 1) Carpe diem / 2) Festina lente / 3) Ad hoc
+spr-0118 [Latinska citat] Vilken munkorden har valspråket ”Ora et labora” – be och arbeta? | 0) Benediktinerna / 1) Franciskanerna / 2) Jesuiterna / 3) Dominikanerna
+spr-0119 [Bevingade ord] Vilken dramatiker satte orden ”Et tu, Brute?” i Caesars mun? | 0) Ben Jonson / 1) Christopher Marlowe / 2) William Shakespeare / 3) Molière
+spr-0120 [På latin] Vad meddelar man med orden ”Habemus papam”? | 0) Att påven ska resa / 1) Att mässan börjar / 2) Att en ny påve har valts / 3) Att ett helgon har utsetts
+spr-0121 [På grekiska] Vem ska enligt Vitruvius ha utropat ”Heureka!” – jag har funnit det? | 0) Pythagoras / 1) Arkimedes / 2) Euklides / 3) Aristoteles
+spr-0122 [På grekiska] Vilken amerikansk delstat har ”Eureka!” som motto? | 0) Nevada / 1) Kalifornien / 2) Alaska / 3) Colorado
+spr-0123 [Grekiska myter] Vem dömdes i myten att i evighet rulla ett stenblock uppför en kulle? | 0) Sisyfos / 1) Tantalos / 2) Prometheus / 3) Ikaros
+spr-0124 [På grekiska] Vad betyder de grekiska leden i ordet oxymoron? | 0) Ljus och mörk / 1) Stor och liten / 2) Snabb och långsam / 3) Skarp och dum
+spr-0125 [Grekiska myter] Vad menas med någons akilleshäl? | 0) Snabbaste reflex / 1) Starkaste sida / 2) Svaga punkt / 3) Hemliga dröm
+spr-0126 [Förkortningar] Vad står FAQ för? | 0) Fast answer queue / 1) Frequent account query / 2) Follow and quote / 3) Frequently asked questions
+spr-0127 [Vad står det för?] Vad står Nato för på engelska? | 0) National Alliance of Treaty Organizations / 1) North Atlantic Treaty Organization / 2) North American Trade Organization / 3) Northern Allied Territories Organization
+spr-0128 [Förkortningar] Vad står GPS för? | 0) Global Positioning System / 1) General Position Signal / 2) Geographic Pointing Service / 3) Global Path Satellite
+spr-0129 [I datorn] Vad står www för? | 0) World Wide Web / 1) World Web Wire / 2) Wide World Web / 3) Web Wide World
+spr-0130 [Akronymer] Vad står L:et för i akronymen laser? | 0) Low / 1) Line / 2) Long / 3) Light
+spr-0131 [Akronymer] Vad står S:et för i dykarordet scuba? | 0) Self-contained / 1) Safety / 2) Sea / 3) Submarine
+spr-0132 [Vad står det för?] Vilket ord saknas: United Nations Educational, Scientific and … Organization (Unesco)? | 0) Children's / 1) Commercial / 2) Cultural / 3) Conservation
+spr-0133 [Förkortningar] Vad står det första F:et för i Fifa? | 0) Fédération / 1) Federal / 2) Fair play / 3) Football
+spr-0134 [Namn på märken] Vad står E och A för i Ikea? | 0) Europa och Amerika / 1) Elmtaryd och Agunnaryd / 2) Eslöv och Alvesta / 3) Ekonomi och arbete
+spr-0135 [Vad står det för?] Vilket längre ord är moms en förkortning av? | 0) Mervärdesomsättningsskatt / 1) Mervärdes- och miljöskatt / 2) Moderat omsättningsskatt / 3) Momentanskatt
+spr-0136 [Förkortningar] Vad står gruvbolaget LKAB:s namn för? | 0) Lappländska Kopparbolaget / 1) Lapplands Kraft Aktiebolag / 2) Luossavaara-Kiirunavaara Aktiebolag / 3) Luleå-Kiruna Aktiebolag
+spr-0137 [Vad står det för?] Vad hette industriföretaget SKF ursprungligen? | 0) Skandinaviska Kugghjulsfabriken / 1) Svenska Kraftfabriken / 2) Svenska Kabelfabriken / 3) Svenska Kullagerfabriken
+spr-0138 [Förkortningar] Vad står IFK för i klubbnamn som IFK Göteborg? | 0) Idrottsförbundet Kraft / 1) Internationella fotbollsklubben / 2) Idrottsföreningen Kamraterna / 3) Idrottsföreningen Klubben
+spr-0139 [Uppkallat efter] Efter vilken amerikansk president är teddybjörnen uppkallad? | 0) Franklin D. Roosevelt / 1) William McKinley / 2) Theodore Roosevelt / 3) Woodrow Wilson
+spr-0140 [Uppkallat efter] Vem har gett namn åt smörgåsen sandwich? | 0) En lord av Cardigan / 1) En hertig av Wellington / 2) En earl av Sandwich / 3) En greve av Devon
+spr-0141 [Uppkallat efter] Efter vilken svensk botaniker är dahlian uppkallad? | 0) Peter Artedi / 1) Olof Rudbeck / 2) Anders Dahl / 3) Carl von Linné
+spr-0142 [Uppkallat efter] Från vilket land kom arrendatorerna som bojkottade Charles Boycott på 1880-talet? | 0) Wales / 1) Skottland / 2) Irland / 3) England
+spr-0143 [Uppkallat efter] Efter vilken fransk diplomat är tobaksplantan och nikotinet uppkallade? | 0) Nicolas Fouquet / 1) Jacques Cartier / 2) Jean Nicot / 3) Jean Colbert
+spr-0144 [På spanska] Vilken timme syftar ordet siesta ursprungligen på? | 0) Den sjätte / 1) Den tredje / 2) Den nionde / 3) Den tolfte
+spr-0145 [På spanska] Vad betyder stadsnamnet Buenos Aires? | 0) Goda vindar / 1) Breda floder / 2) Ljusa dagar / 3) Vackra berg
+spr-0146 [På portugisiska] Vad betyder stadsnamnet Rio de Janeiro? | 0) Södra floden / 1) Silverfloden / 2) Kungens flod / 3) Januarifloden
+spr-0147 [På spanska] Vad betyder väderfenomenet El Niño på spanska? | 0) Vinden / 1) Pojken / 2) Floden / 3) Värmen
+spr-0148 [På spanska] Vad betyder Los Ángeles på spanska? | 0) Vindarna / 1) Bergen / 2) Helgonen / 3) Änglarna
+spr-0149 [På tyska] Vem myntade det tyska ordet Kindergarten? | 0) Rudolf Steiner / 1) Friedrich Fröbel / 2) Maria Montessori / 3) Johann Pestalozzi
+spr-0150 [Tyska ord] Vad betyder det tyska ordet Zeitgeist? | 0) Tidsandan / 1) Tidens gång / 2) Tidsresa / 3) Tidsfördriv
+spr-0151 [På tyska] Vad menas med det tyska ordet Schadenfreude? | 0) Glädje över andras motgångar / 1) Sorg över förlorad lycka / 2) Rädsla för att skada sig / 3) Lust att laga saker
+spr-0152 [Tyska ord] Vad betyder det tyska ordet poltergeist ungefär? | 0) Husets ande / 1) Ond ande / 2) Bullrande ande / 3) Skyddande ande
+spr-0153 [På italienska] Vad betyder piano och forte i instrumentnamnet pianoforte? | 0) Svagt och starkt / 1) Mjukt och hårt / 2) Lågt och högt / 3) Långsamt och snabbt
+spr-0154 [Franska ord] Vad betyder ordet renässans? | 0) Uppvaknande / 1) Pånyttfödelse / 2) Upplysning / 3) Nyordning
+spr-0155 [Lånord] Från vilket språk kommer skidtermen slalom? | 0) Italienska / 1) Tyska / 2) Franska / 3) Norska
+spr-0156 [Ordens ursprung] I vilken tjeckisk författares pjäs användes ordet robot första gången i nutida betydelse? | 0) Jaroslav Hašek / 1) Karel Čapek / 2) Franz Kafka / 3) Milan Kundera
+spr-0157 [Ord på resa] Vad betyder den persiska fras som gett oss schack matt? | 0) Kungen är hjälplös / 1) Drottningen har vunnit / 2) Spelet är slut / 3) Fältet är fritt
+spr-0158 [På engelska] Vilken skämtsam felstavning anses ordet OK enligt de flesta uppslagsverk komma från? | 0) Open key / 1) Orders kept / 2) Oll korrect / 3) Only kidding
+spr-0159 [Djurnamn] Vad betyder de malajiska orden som gett orangutangen dess namn? | 0) Klok gubbe / 1) Skogens människa / 2) Röd apa / 3) Trädens kung
+spr-0160 [Etymologi] Vilken persisk matematiker har gett sitt namn åt ordet algoritm? | 0) al-Biruni / 1) al-Khwarizmi / 2) Omar Khayyam / 3) Avicenna
+spr-0161 [På engelska] Vad heter nyckelpiga på amerikansk engelska? | 0) Ladybug / 1) Dragonfly / 2) Grasshopper / 3) Bumblebee
+spr-0162 [Gamla visdomsord] Hur fortsätter ordspråket ”Borta bra men …”? | 0) aldrig hemma / 1) borta bäst / 2) hemma är hemma / 3) hemma bäst
+spr-0163 [På tyska] Vad heter fjäril på tyska? | 0) Schmetterling / 1) Käfer / 2) Fliege / 3) Vogel
+spr-0164 [På ryska] Vad betyder det ryska ordet sputnik ordagrant? | 0) Upptäckare / 1) Medresenär / 2) Stjärna / 3) Raket
+spr-0165 [På ryska] Vad betyder det ryska ordet glasnost? | 0) Ombyggnad / 1) Frihet / 2) Öppenhet / 3) Enighet
+spr-0166 [Uttal] Vad kallas ljudet i början av ordet sju? | 0) Sj-ljudet / 1) Tj-ljudet / 2) Läspljudet / 3) Ng-ljudet
+spr-0167 [På finska] Vad heter Sverige på finska? | 0) Norja / 1) Ruotsi / 2) Suomi / 3) Tanska
+spr-0168 [Teleskopord] Vilka två engelska ord har slagits ihop till smog? | 0) Smell och fog / 1) Smoke och gas / 2) Smoke och fog / 3) Smoke och frost
+spr-0169 [Teleskopord] Vilka två måltider har gett namn åt brunch? | 0) Lunch och middag / 1) Middag och kvällsmat / 2) Frukost och lunch / 3) Frukost och mellanmål
+spr-0170 [Nordisk litteratur] Vilken författare formulerade Jantelagen? | 0) Aksel Sandemose / 1) Karen Blixen / 2) Knut Hamsun / 3) Henrik Ibsen
+spr-0171 [Felsägningar] Vad kallas det när man byter plats på ljud mellan två ord, efter en präst i Oxford? | 0) Tautologi / 1) Malapropism / 2) Spoonerism / 3) Palindrom
+spr-0172 [Svensk pop] Hur fick gruppen ABBA sitt namn? | 0) Efter en låttitel / 1) Efter en ort i Småland / 2) Av medlemmarnas förnamnsinitialer / 3) Efter en bibelfigur
+spr-0173 [Ortnamn] Vad betyder det isländska stadsnamnet Reykjavík? | 0) Rökviken / 1) Varma källan / 2) Kungsviken / 3) Isviken
+spr-0174 [Ortnamn] Vad betyder namnet Singapore ursprungligen? | 0) Lejonstaden / 1) Havets port / 2) Den heliga ön / 3) Tigerstaden
+spr-0175 [Ortnamn] Vad betyder det grekiska namnet Mesopotamien? | 0) Landet mellan floderna / 1) Det låga landet / 2) Solens land / 3) Det bördiga landet
+spr-0176 [Japanska ord] Vilken japansk fras är sifferpusslet sudoku en förkortning av? | 0) Tänk efter noga / 1) Siffror i ordning / 2) Siffrorna måste vara ensamma / 3) Nio rutor i varje rad
+spr-0177 [Ordets rötter] Från vilket indianspråk kommer ordet tomat ytterst? | 0) Quechua / 1) Guaraní / 2) Nahuatl / 3) Maya
+spr-0178 [På swahili] Vad betyder swahiliordet safari? | 0) Resa / 1) Savann / 2) Vilda djur / 3) Jakt
+spr-0179 [Alfabetet] Hur många bokstäver har det engelska alfabetet? | 0) 29 / 1) 28 / 2) 24 / 3) 26
+spr-0180 [Ordkunskap] Vad kallas ett ord som har samma eller snarlik betydelse som ett annat ord? | 0) Homonym / 1) Pseudonym / 2) Synonym / 3) Antonym
+spr-0181 [Skiljetecken] Vad betyder förleden semi i skiljetecknet semikolon? | 0) Dubbel / 1) Halv / 2) Mellan / 3) Liten
+spr-0182 [Ortnamn] Vad syftar namnet Köpenhamn ursprungligen på? | 0) En fästning / 1) En plats för handel / 2) Ett fiskeläge / 3) En kunglig borg
+spr-0183 [Språkfamiljer] Till vilken språkgrupp hör samiskan? | 0) Baltiska / 1) Slaviska / 2) Germanska / 3) Finsk-ugriska
+spr-0184 [Ordens ursprung] Från vilket språk kommer ordet kiosk ytterst? | 0) Kinesiska / 1) Turkiska / 2) Arabiska / 3) Persiska
+spr-0185 [Runor] Hur många tecken har den yngre futharken, vikingatidens runrad? | 0) 29 / 1) 26 / 2) 16 / 3) 24
+spr-0186 [På finska] Vad betecknar det finländska begreppet sisu? | 0) Gästfrihet och värme / 1) Vemod och längtan / 2) Seg uthållighet och kampvilja / 3) Hemtrevnad och mys
+spr-0187 [Världens språk] Vad betyder namnet jiddisch bokstavligen? | 0) Judiskt / 1) Folkligt / 2) Tyskt / 3) Östligt
+spr-0188 [Ordkunskap] Vad kallas ord som uttalas likadant men betyder helt olika saker? | 0) Synonymer / 1) Homonymer / 2) Antonymer / 3) Akronymer
+spr-0189 [Akronymer] Vilken klubbs namn är en akronym för Göteborgs Atlet- & Idrottssällskap? | 0) Örgryte / 1) Gais / 2) Qviding / 3) Häcken
+spr-0190 [Skiljetecken] I vilket språk inleds frågor med ett upp-och-nedvänt frågetecken, ¿? | 0) Italienska / 1) Franska / 2) Portugisiska / 3) Spanska
+noj-0001 [Musiktermer] Vad betyder dynamikbeteckningen forte i noter? | 0) Starkt / 1) Svagt / 2) Snabbt / 3) Långsamt
+noj-0002 [Strängar] Hur många strängar har en gitarr oftast? | 0) Åtta / 1) Sex / 2) Sju / 3) Fem
+noj-0003 [Svart och vitt] Vilket instrument har normalt 88 tangenter? | 0) Piano / 1) Orgel / 2) Dragspel / 3) Cembalo
+noj-0004 [Stråkar och strängar] Vilket av dessa instrument är ett stråkinstrument? | 0) Cello / 1) Klarinett / 2) Xylofon / 3) Harpa
+noj-0005 [Eurovision] Med vilken låt vann ABBA Eurovision Song Contest 1974? | 0) Mamma Mia / 1) SOS / 2) Ring Ring / 3) Waterloo
+noj-0006 [Schlagerfeber] I vilken stad avgjordes Eurovision Song Contest 1974, när ABBA vann? | 0) Dublin / 1) Brighton / 2) London / 3) Luxemburg
+noj-0007 [Stora tonsättare] Vilken tonsättare fortsatte att komponera trots att han blev helt döv? | 0) Ludwig van Beethoven / 1) Wolfgang Amadeus Mozart / 2) Frédéric Chopin / 3) Johann Sebastian Bach
+noj-0008 [Symfoniskt] I vilken av Beethovens symfonier sjunger en kör Schillers ode An die Freude? | 0) Den femte / 1) Den nionde / 2) Den tredje / 3) Den sjunde
+noj-0009 [Barock] Vem komponerade De fyra årstiderna? | 0) Johann Sebastian Bach / 1) Antonio Vivaldi / 2) Joseph Haydn / 3) Georg Friedrich Händel
+noj-0010 [På operan] Vem komponerade operan Carmen? | 0) Giacomo Puccini / 1) Giuseppe Verdi / 2) Georges Bizet / 3) Jules Massenet
+noj-0011 [Brittisk pop] I vilken stad bildades The Beatles? | 0) Manchester / 1) Birmingham / 2) London / 3) Liverpool
+noj-0012 [Rockalbum] Vilket band gav 1973 ut albumet The Dark Side of the Moon? | 0) Pink Floyd / 1) The Who / 2) Led Zeppelin / 3) Genesis
+noj-0013 [Svenska sånger] Vilken sång används som Sveriges nationalsång? | 0) Kungssången / 1) Du gamla, du fria / 2) Vårt land / 3) Sverige
+noj-0014 [Filmklassiker] Vem regisserade skräckfilmen Psycho från 1960? | 0) Stanley Kubrick / 1) Orson Welles / 2) Alfred Hitchcock / 3) Billy Wilder
+noj-0015 [Svensk film] Vem skrev och regisserade Det sjunde inseglet från 1957? | 0) Ingmar Bergman / 1) Bo Widerberg / 2) Jan Troell / 3) Victor Sjöström
+noj-0016 [Filmfestivaler] Vid vilken filmfestival delas Guldpalmen ut? | 0) Venedig / 1) Berlin / 2) Cannes / 3) Toronto
+noj-0017 [På julafton] Sedan vilket år visar SVT Kalle Anka och hans vänner önskar God Jul varje julafton? | 0) 1958 / 1) 1966 / 2) 1975 / 3) 1960
+noj-0018 [Svenska röster] Vilken amerikansk showman engagerade Jenny Lind för en stor konsertturné? | 0) Florenz Ziegfeld / 1) Oscar Hammerstein / 2) Buffalo Bill Cody / 3) P.T. Barnum
+noj-0019 [Svensk pop] Vem bildade popduon Roxette tillsammans med Per Gessle 1986? | 0) Pernilla Wahlgren / 1) Lisa Nilsson / 2) Carola Häggkvist / 3) Marie Fredriksson
+noj-0020 [Artistnamn] Vad hette den svenske dj:n och producenten Avicii egentligen? | 0) Tobias Karlsson / 1) Tim Sandberg / 2) Axel Hedfors / 3) Tim Bergling
+noj-0021 [Schlagerfeber] Med vilken låt vann Carola Eurovision Song Contest 1991? | 0) Evighet / 1) Främling / 2) Fångad av en stormvind / 3) Det gör ont
+noj-0022 [Schlagerfeber] Vilket land fick lika många poäng som Sverige i Eurovision 1991 men förlorade på färre tiopoängare? | 0) Frankrike / 1) Schweiz / 2) Spanien / 3) Israel
+noj-0023 [Melodifestivalen] Vilka vann Eurovision Song Contest 1984 med Diggi-Loo Diggi-Ley? | 0) Lasse Holm och Monica Törnell / 1) Gemini / 2) Herreys / 3) Secret Service
+noj-0024 [Eurovision] Vem vann Eurovision Song Contest 2012 med låten Euphoria? | 0) Loreen / 1) Danny Saucedo / 2) Molly Sandén / 3) Sanna Nielsen
+noj-0025 [Filmklassiker] Vem skrev och regisserade Titanic från 1997? | 0) Steven Spielberg / 1) Ron Howard / 2) Ridley Scott / 3) James Cameron
+noj-0026 [Oscarsgalan] Hur många Oscar vann filmen Titanic vid Oscarsgalan 1998? | 0) 12 / 1) 9 / 2) 14 / 3) 11
+noj-0027 [Astrid på tv] Vem spelade Pippi i tv-serien Pippi Långstrump från 1969? | 0) Inger Nilsson / 1) Maria Persson / 2) Hanna Alström / 3) Maria Johansson
+noj-0028 [Inspelningsplatser] I vilken stad spelades större delen av tv-serien Pippi Långstrump från 1969 in? | 0) Visby / 1) Ystad / 2) Kalmar / 3) Vimmerby
+noj-0029 [Ligan] Vilken dansk filmserie låg bakom idén till Jönssonligan? | 0) Riget / 1) Huset på Christianshavn / 2) Olsen-banden / 3) Matador
+noj-0030 [Ligan] Vilket smeknamn har Jönssonligans ledare Charles-Ingvar Jönsson? | 0) Sickan / 1) Vanheden / 2) Rocky / 3) Dynamit-Harry
+noj-0031 [Astrid på tv] Vad heter Tjorvens sankt bernhardshund i Vi på Saltkråkan? | 0) Karo / 1) Båtsman / 2) Lufsen / 3) Bamse
+noj-0032 [Sedlar och stjärnor] Vilken filmregissör pryder den svenska tvåhundrakronorssedel som blev giltig 2015? | 0) Ingmar Bergman / 1) Bo Widerberg / 2) Mauritz Stiller / 3) Victor Sjöström
+noj-0033 [Folkmusik] Vilket svenskt folkinstrument är ett stråkinstrument med tangenter? | 0) Mungiga / 1) Låtpipa / 2) Hummel / 3) Nyckelharpa
+noj-0034 [Blås i luren] Till vilken instrumentgrupp räknas saxofonen, trots att den är gjord av metall? | 0) Klaverinstrument / 1) Slagverk / 2) Bleckblåsinstrument / 3) Träblåsinstrument
+noj-0035 [Deckare på tv] I vilken stad arbetar Henning Mankells kommissarie Kurt Wallander? | 0) Malmö / 1) Ystad / 2) Simrishamn / 3) Trelleborg
+noj-0036 [Deckare på tv] Vad heter polisen som utreder morden tillsammans med Martin Rohde i tv-serien Bron? | 0) Lisbeth Salander / 1) Maria Wern / 2) Saga Norén / 3) Annika Bengtzon
+noj-0037 [Svenska komedier] På vilken ö ligger charterorten Nueva Estocolmo i filmen Sällskapsresan från 1980? | 0) Teneriffa / 1) Gran Canaria / 2) Rhodos / 3) Mallorca
+noj-0038 [Svensk film] I vilken stad utspelar sig Ingmar Bergmans Fanny och Alexander? | 0) Göteborg / 1) Stockholm / 2) Uppsala / 3) Lund
+noj-0039 [Nordisk pop] Från vilket land kommer popgruppen a-ha, känd för Take on Me? | 0) Sverige / 1) Danmark / 2) Norge / 3) Nederländerna
+noj-0040 [Festivaler] Vilket år hölls Woodstockfestivalen? | 0) 1969 / 1) 1973 / 2) 1967 / 3) 1971
+noj-0041 [Popalbum] Vem gav 1982 ut albumet Thriller? | 0) Stevie Wonder / 1) Lionel Richie / 2) Michael Jackson / 3) Prince
+noj-0042 [Nobelpris] Vilken musiker tilldelades Nobelpriset i litteratur 2016? | 0) Bob Dylan / 1) Bruce Springsteen / 2) Paul Simon / 3) Leonard Cohen
+noj-0043 [Animerat] Vilken var filmhistoriens första helt 3D-animerade långfilm? | 0) Monsters, Inc. / 1) Shrek / 2) Myrornas krig / 3) Toy Story
+noj-0044 [Disneyklassiker] Vad heter Simbas pappa i Disneyfilmen Lejonkungen? | 0) Zazu / 1) Mufasa / 2) Rafiki / 3) Scar
+noj-0045 [Disneyklassiker] Vilken Shakespearepjäs har filmarna bekräftat att Lejonkungen influerats av? | 0) Hamlet / 1) Kung Lear / 2) Othello / 3) Macbeth
+noj-0046 [Sitcom] I vilken stad utspelar sig tv-serien Vänner? | 0) Los Angeles / 1) Chicago / 2) Boston / 3) New York
+noj-0047 [Gult på tv] Vad heter staden där familjen Simpson bor? | 0) Shelbyville / 1) Quahog / 2) South Park / 3) Springfield
+noj-0048 [Operaröster] Vilken röstkategori hade operasångaren Jussi Björling? | 0) Kontratenor / 1) Tenor / 2) Bas / 3) Baryton
+noj-0049 [Svensk pop] Från vilken stad kommer popgruppen Ace of Base? | 0) Stockholm / 1) Göteborg / 2) Malmö / 3) Uppsala
+noj-0050 [Trubadurer] I vilket land föddes trubaduren Cornelis Vreeswijk? | 0) Tyskland / 1) Belgien / 2) Nederländerna / 3) Danmark
+noj-0051 [Hitfabriken] Vilken svensk producent låg bakom Britney Spears genombrottshit ...Baby One More Time? | 0) Max Martin / 1) Denniz Pop / 2) Shellback / 3) Benny Andersson
+noj-0052 [Finsk triumf] Vilket land vann Eurovision Song Contest 2006 med Hard Rock Hallelujah? | 0) Tyskland / 1) Island / 2) Finland / 3) Norge
+noj-0053 [Eurovision] Vilket land vann Eurovision Song Contest 2009 med Alexander Rybaks Fairytale? | 0) Norge / 1) Ukraina / 2) Ryssland / 3) Vitryssland
+noj-0054 [Melodifestivalen] I vilken stad vann Charlotte Nilsson Eurovision Song Contest 1999? | 0) Jerusalem / 1) Birmingham / 2) Oslo / 3) Dublin
+noj-0055 [Grannländer] Vilket land vann Eurovision Song Contest 2000 med Fly on the Wings of Love? | 0) Island / 1) Danmark / 2) Irland / 3) Norge
+noj-0056 [Eurovision] I vilket land hölls den allra första Eurovision Song Contest 1956? | 0) Schweiz / 1) Nederländerna / 2) Frankrike / 3) Italien
+noj-0057 [Melodifestivalen] Sedan vilket år har Sverige, med få undantag, årligen haft en uttagning till Eurovision? | 0) 1974 / 1) 1956 / 2) 1965 / 3) 1958
+noj-0058 [Svensk film] Vem spelar Karl Oskar i Jan Troells film Utvandrarna från 1971? | 0) Max von Sydow / 1) Sven Wollter / 2) Erland Josephson / 3) Gunnar Björnstrand
+noj-0059 [Regissörer] Vem regisserade filmen Mitt liv som hund från 1985? | 0) Bo Widerberg / 1) Kay Pollak / 2) Jan Troell / 3) Lasse Hallström
+noj-0060 [Filmfestivaler] Vilken svensk regissör vann Guldpalmen 2022 med Triangle of Sadness? | 0) Lukas Moodysson / 1) Ruben Östlund / 2) Tomas Alfredson / 3) Roy Andersson
+noj-0061 [Stjärnor] Vad hette filmstjärnan Greta Garbo ursprungligen i efternamn? | 0) Svensson / 1) Gustafsson / 2) Andersson / 3) Karlsson
+noj-0062 [Stumfilm] I vilken film av Mauritz Stiller fick Greta Garbo en roll 1924? | 0) Gösta Berlings saga / 1) Körkarlen / 2) Erotikon / 3) Herr Arnes pengar
+noj-0063 [Barn-tv] Vem medverkade i Fem myror är fler än fyra elefanter tillsammans med Brasse Brännström och Eva Remaeus? | 0) Allan Edwall / 1) Staffan Westerberg / 2) Magnus Härenstam / 3) Lasse Åberg
+noj-0064 [Grannlandet] Vad heter ledaren för ligan i den danska filmserien Olsen-banden? | 0) Egon Olsen / 1) Benny Frandsen / 2) Kjeld Jensen / 3) Børge Jensen
+noj-0065 [Oscarsgalan] För vilken film vann Alicia Vikander en Oscar för bästa kvinnliga biroll 2016? | 0) The Danish Girl / 1) Ex Machina / 2) A Royal Affair / 3) Testament of Youth
+noj-0066 [Tecknat] I vilken stad hamnar katten i den animerade filmen Pelle Svanslös från 1981? | 0) Västerås / 1) Örebro / 2) Uppsala / 3) Lund

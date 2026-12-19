@@ -1,0 +1,100 @@
+import { DurableObject } from "cloudflare:workers";
+import {
+  clearQuarantine,
+  GameError,
+  newQuestionStats,
+  recordAnswer,
+  recordReport,
+  toStatsView,
+  type AdminQuestion,
+  type AnswerSample,
+  type Question,
+  type QuestionStats,
+  type QuestionStatsView,
+  type ReportReason,
+} from "@klokduell/shared";
+import { bankSv } from "@klokduell/shared/bank";
+import { needsReview, toAdminQuestion, type ReportNote } from "./admin";
+import { directoryStub, type Env } from "./env";
+import { attempt, type Result } from "./result";
+
+/**
+ * One shard of the global question statistics (see STATS_SHARDS in env.ts).
+ * Each question is one JSON document; the math is in @klokduell/shared.
+ */
+export class StatsDO extends DurableObject<Env> {
+  private sql = this.ctx.storage.sql;
+
+  constructor(ctx: DurableObjectState, env: Env) {
+    super(ctx, env);
+    this.sql.exec(`
+      CREATE TABLE IF NOT EXISTS question_stats (question_id TEXT PRIMARY KEY, stats TEXT NOT NULL);
+      CREATE TABLE IF NOT EXISTS report_notes (question_id TEXT NOT NULL, reason TEXT NOT NULL, note TEXT NOT NULL, at INTEGER NOT NULL);
+    `);
+  }
+
+  /** Records an answer and returns the difficulty the player was measured against. */
+  record(questionId: string, sample: AnswerSample): { b: number; view: QuestionStatsView } {
+    const stats = this.load(questionId);
+    const b = recordAnswer(stats, sample);
+    this.save(questionId, stats);
+    return { b, view: toStatsView(stats, false) };
+  }
+
+  peek(questionId: string): QuestionStatsView {
+    return toStatsView(this.load(questionId), false);
+  }
+
+  async report(questionId: string, reason: ReportReason, note: string): Promise<void> {
+    const stats = this.load(questionId);
+    const was = stats.quarantined;
+    recordReport(stats, reason);
+    this.save(questionId, stats);
+    if (note) this.sql.exec("INSERT INTO report_notes (question_id, reason, note, at) VALUES (?, ?, ?, ?)", questionId, reason, note, Date.now());
+    if (stats.quarantined && !was) await directoryStub(this.env).setQuarantined(questionId, true);
+  }
+
+  /** Everything in this shard a reviewer should look at. */
+  review(): AdminQuestion[] {
+    return this.sql
+      .exec<{ question_id: string; stats: string }>("SELECT question_id, stats FROM question_stats")
+      .toArray()
+      .flatMap((row) => {
+        const question = bankSv.byId.get(row.question_id);
+        return question ? [toAdminQuestion(question, JSON.parse(row.stats) as QuestionStats, this.notes(row.question_id))] : [];
+      })
+      .filter(needsReview);
+  }
+
+  async clear(questionId: string): Promise<Result<AdminQuestion>> {
+    const loaded = attempt(() => [this.question(questionId), this.load(questionId)] as const);
+    if (!loaded.ok) return loaded;
+    const [question, stats] = loaded.value;
+    clearQuarantine(stats);
+    this.save(questionId, stats);
+    await directoryStub(this.env).setQuarantined(questionId, false);
+    return { ok: true, value: toAdminQuestion(question, stats, this.notes(questionId)) };
+  }
+
+  private question(questionId: string): Question {
+    const question = bankSv.byId.get(questionId);
+    if (!question) throw new GameError("not_found", "Unknown question");
+    return question;
+  }
+
+  private load(questionId: string): QuestionStats {
+    const row = this.sql.exec<{ stats: string }>("SELECT stats FROM question_stats WHERE question_id = ?", questionId).toArray()[0];
+    return row ? (JSON.parse(row.stats) as QuestionStats) : newQuestionStats(this.question(questionId));
+  }
+
+  private save(questionId: string, stats: QuestionStats): void {
+    this.sql.exec("INSERT OR REPLACE INTO question_stats (question_id, stats) VALUES (?, ?)", questionId, JSON.stringify(stats));
+  }
+
+  private notes(questionId: string): ReportNote[] {
+    return this.sql
+      .exec<{ reason: ReportReason; note: string; at: number }>("SELECT reason, note, at FROM report_notes WHERE question_id = ? ORDER BY at DESC LIMIT 50", questionId)
+      .toArray()
+      .map((row) => ({ reason: row.reason, note: row.note, at: row.at }));
+  }
+}

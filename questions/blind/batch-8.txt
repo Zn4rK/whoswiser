@@ -1,0 +1,151 @@
+mus-0001 [Barock] Vem komponerade Brandenburgkonserterna? | 0) Antonio Vivaldi / 1) Johann Sebastian Bach / 2) Georg Philipp Telemann / 3) Georg Friedrich Händel
+mus-0002 [Barock] I vilken stad blev Johann Sebastian Bach kantor vid Thomasskolan 1723? | 0) Dresden / 1) Leipzig / 2) Köthen / 3) Weimar
+mus-0003 [På operan] I vilken stad utspelar sig Puccinis opera La Bohème? | 0) Milano / 1) Paris / 2) Rom / 3) Wien
+mus-0004 [Bröllopsmusik] Från vilken Wagneropera kommer Brudkören, som ofta spelas på bröllop? | 0) Tristan och Isolde / 1) Tannhäuser / 2) Parsifal / 3) Lohengrin
+mus-0005 [Pianoverk] Vad betyder titeln på Debussys pianostycke Clair de lune? | 0) Klart vatten / 1) Ljus morgon / 2) Månsken / 3) Stjärnhimmel
+mus-0006 [Wienklassiker] Vilket smeknamn har Beethovens tredje symfoni? | 0) Eroica / 1) Jupiter / 2) Pastorale / 3) Titan
+mus-0007 [Stora tonsättare] I vilken stad föddes Ludwig van Beethoven? | 0) Bonn / 1) Leipzig / 2) Salzburg / 3) Wien
+mus-0008 [Nationalsånger] Vilket lands nationalsång har sedan 1922 en melodi av Joseph Haydn? | 0) Tyskland / 1) Schweiz / 2) Ungern / 3) Italien
+mus-0009 [Wienklassiker] Vilken sorts verk blev Wolfgang Amadeus Mozarts sista? | 0) En stråkkvartett / 1) En symfoni / 2) Ett requiem / 3) En opera
+mus-0010 [Romantiker] Vilken författare, känd under pseudonym, hade ett långt förhållande med Frédéric Chopin? | 0) George Sand / 1) George Eliot / 2) Madame de Staël / 3) Colette
+mus-0011 [Operakväll] Hur många operor ingår i Wagners Nibelungens ring? | 0) Fem / 1) Fyra / 2) Sju / 3) Tre
+mus-0012 [På operan] Vilket yrke har Papageno i Mozarts Trollflöjten? | 0) Trädgårdsmästare / 1) Fiskare / 2) Präst / 3) Fågelfångare
+mus-0013 [Operakväll] I vilken spansk stad utspelar sig Bizets opera Carmen? | 0) Sevilla / 1) Barcelona / 2) Granada / 3) Madrid
+mus-0014 [Italiensk opera] I vilket land utspelar sig Verdis opera Aida? | 0) Grekland / 1) Persien / 2) Egypten / 3) Etiopien
+mus-0015 [Balett] På vilken teater i Moskva hade Svansjön urpremiär 1877? | 0) Mariinskijteatern / 1) Malyjteatern / 2) Bolsjojteatern / 3) Stanislavskijteatern
+mus-0016 [Balett] I vilken stad uruppfördes Tjajkovskijs balett Nötknäpparen 1892? | 0) Wien / 1) Paris / 2) Moskva / 3) Sankt Petersburg
+mus-0017 [Nyårsmusik] Vid vilken årlig tv-konsert spelas An der schönen blauen Donau alltid som extranummer? | 0) Nyårskonserten i Wien / 1) Nobelkonserten / 2) Julkonserten i Vatikanen / 3) Last Night of the Proms
+mus-0018 [Körsång] Vad kallas den högsta damstämman i en blandad kör? | 0) Sopran / 1) Mezzosopran / 2) Alt / 3) Tenor
+mus-0019 [Festspel] I vilken tysk stad lät Richard Wagner bygga ett eget festspelshus för Nibelungens ring? | 0) Bayreuth / 1) Weimar / 2) Dresden / 3) München
+mus-0020 [Oratorier] Vilken berömd kör ingår i Händels oratorium Messias? | 0) Brudkören / 1) Fångarnas kör / 2) Zigenarkören / 3) Hallelujakören
+mus-0021 [Klassiska hits] Med vilket slaginstrument börjar Ravels Boléro? | 0) Virveltrumma / 1) Xylofon / 2) Pukor / 3) Bastrumma
+mus-0022 [På operan] På vilket operahus hade Puccinis Madama Butterfly premiär 1904? | 0) Wiener Staatsoper / 1) Covent Garden / 2) La Scala / 3) Metropolitan
+mus-0023 [Eurovision] Vem vann den allra första Eurovision Song Contest 1956? | 0) Teddy Scholten / 1) Corry Brokken / 2) Lys Assia / 3) André Claveau
+mus-0024 [Uppfinningar] Vilken cembalobyggare i Florens konstruerade 1709 den hammarmekanik som blev pianots grund? | 0) Bartolomeo Cristofori / 1) Andrea Amati / 2) Antonio Stradivari / 3) Giuseppe Guarneri
+mus-0025 [Hur funkar det?] Hur åstadkoms tonen i ett piano? | 0) Strängen knäpps / 1) Luft blåses genom pipor / 2) Strängen stryks / 3) En hammare slår an strängen
+mus-0026 [Hur funkar det?] Hur sätts strängarna i ett cembalo i svängning? | 0) Ett hjul stryker mot dem / 1) De knäpps / 2) Hammare slår an dem / 3) De slås med små klubbor
+mus-0027 [Gitarrtillbehör] Vad kallas klämman som sätts på gitarrhalsen för att korta av strängarnas klingande längd? | 0) Kapodaster / 1) Sordin / 2) Plektrum / 3) Slide
+mus-0028 [Stråkar och strängar] I vilket intervall stäms kontrabasens strängar, till skillnad från violinens? | 0) Kvarter / 1) Terser / 2) Kvinter / 3) Oktaver
+mus-0029 [Stråkar] Vilket material är spänt på en stråke till exempelvis en violin? | 0) Tagel / 1) Silke / 2) Nylontråd / 3) Tarmsträng
+mus-0030 [Världens instrument] Vilken indisk sitarspelare var vän med Beatlesmedlemmen George Harrison? | 0) A.R. Rahman / 1) Ali Akbar Khan / 2) Ravi Shankar / 3) Zakir Hussain
+mus-0031 [Dansgolvet] I vilken taktart går en vals? | 0) 5/4 / 1) 4/4 / 2) 3/4 / 3) 2/4
+mus-0032 [Notskrift] Vad kallas G-klaven också? | 0) Basklav / 1) Tenorklav / 2) Diskantklav / 3) Altklav
+mus-0033 [Musiktermer] Vad betyder crescendo i noter? | 0) Tilltagande styrka / 1) Ökande tempo / 2) Avtagande styrka / 3) Minskande tempo
+mus-0034 [Musiktermer] Vad betyder pianissimo, förkortat pp, i noter? | 0) Mycket starkt / 1) Mycket snabbt / 2) Mycket svagt / 3) Mycket långsamt
+mus-0035 [Festivaler] Var hölls Woodstockfestivalen 1969? | 0) På en travbana / 1) På en flygplats / 2) På en golfbana / 3) På en mjölkgård
+mus-0036 [Gitarrhjältar] Vad spelade Jimi Hendrix i en berömd tolkning på Woodstockfestivalen 1969? | 0) God Save the Queen / 1) Yankee Doodle / 2) USA:s nationalsång / 3) Amazing Grace
+mus-0037 [Gitarrhjältar] Vilken gitarrmodell använde Jimi Hendrix främst? | 0) Gretsch White Falcon / 1) Rickenbacker 360 / 2) Gibson Les Paul / 3) Fender Stratocaster
+mus-0038 [Jazz] Vilken av dessa sånger hör till Louis Armstrongs mest kända? | 0) Fly Me to the Moon / 1) What a Wonderful World / 2) Strangers in the Night / 3) Feeling Good
+mus-0039 [Country] I vilket fängelse spelade Johnny Cash in ett livealbum 1968? | 0) Folsom / 1) Alcatraz / 2) Rikers Island / 3) Sing Sing
+mus-0040 [Discofeber] Till vilken film spelade Bee Gees in discohiten Stayin' Alive? | 0) Footloose / 1) Saturday Night Fever / 2) Fame / 3) Grease
+mus-0041 [Syskonband] Vilket efternamn hade bröderna i Bee Gees? | 0) Davies / 1) Young / 2) Gibb / 3) Wilson
+mus-0042 [Artistnamn] Vad hette Queens sångare Freddie Mercury när han föddes? | 0) Ferdinand Mercer / 1) Farrokh Bulsara / 2) Frederick Bailey / 3) Farid Mansour
+mus-0043 [Reggae] Vad hette sånggruppen där Bob Marley var förstesångare? | 0) UB40 / 1) The Skatalites / 2) Toots and the Maytals / 3) The Wailers
+mus-0044 [Artistnamn] Vad hette Bob Dylan när han föddes? | 0) Bobby Ziegler / 1) Robert Zimmerman / 2) Roger Zimmer / 3) Robert Dillman
+mus-0045 [Artistnamn] Vad heter U2:s sångare Bono egentligen? | 0) Paul Hewson / 1) Adam Clayton / 2) David Evans / 3) Larry Mullen
+mus-0046 [Hårdrock] Vilket AC/DC-album var en hyllning till sångaren Bon Scott, som dog 1980? | 0) Let There Be Rock / 1) Back in Black / 2) Highway to Hell / 3) Powerage
+mus-0047 [Elektroniskt] Vilken av dessa Kraftwerklåtar kom ut 1974? | 0) Trans Europa Express / 1) Tour de France / 2) Das Modell / 3) Autobahn
+mus-0048 [Punk] Vem var manager för Sex Pistols? | 0) Malcolm McLaren / 1) Brian Epstein / 2) Andrew Loog Oldham / 3) Peter Grant
+mus-0049 [Välgörenhet] Vem organiserade Live Aid 1985 tillsammans med Midge Ure? | 0) Phil Collins / 1) Bono / 2) Bob Geldof / 3) Sting
+mus-0050 [Fab Four] Vem var The Beatles manager mellan 1962 och 1967? | 0) Andrew Loog Oldham / 1) Allen Klein / 2) George Martin / 3) Brian Epstein
+mus-0051 [Fab Four] Vad hette John Lennons skiffleband, som blev början till The Beatles? | 0) The Shadows / 1) The Hurricanes / 2) The Quarrymen / 3) The Searchers
+mus-0052 [Fab Four] I vilken tysk stad byggde The Beatles upp sitt rykte genom klubbspelningar? | 0) Berlin / 1) Hamburg / 2) Köln / 3) München
+mus-0053 [Fab Four] Vilken var The Beatles debutsingel? | 0) Twist and Shout / 1) Please Please Me / 2) She Loves You / 3) Love Me Do
+mus-0054 [Svensk pop] Vilken Roxettelåt fanns med i filmen Pretty Woman? | 0) Joyride / 1) The Look / 2) It Must Have Been Love / 3) Listen to Your Heart
+mus-0055 [Svensk pop] Med vilken låt toppade Roxette Billboardlistan för första gången 1989? | 0) The Look / 1) Fading Like a Flower / 2) Joyride / 3) Dangerous
+mus-0056 [Elektroniskt] Med vilken låt fick Avicii sitt stora genombrott 2011? | 0) Wake Me Up / 1) Levels / 2) Hey Brother / 3) The Nights
+mus-0057 [Svensk pop] Med vilken titel toppade Ace of Base både Billboards singellista och albumlista? | 0) Cruel Summer / 1) Beautiful Life / 2) Happy Nation / 3) The Sign
+mus-0058 [ABBA] Vilken musikal skrev Benny Andersson och Björn Ulvaeus tillsammans med Tim Rice? | 0) Chess / 1) Jesus Christ Superstar / 2) Mamma Mia! / 3) Evita
+mus-0059 [ABBA] Vilken musikal bygger på ABBA:s låtar? | 0) Kristina från Duvemåla / 1) Chess / 2) Evita / 3) Mamma Mia!
+mus-0060 [Hiphop] I vilken stadsdel i New York föddes hiphopkulturen? | 0) Bronx / 1) Queens / 2) Brooklyn / 3) Harlem
+mus-0061 [Elektroniskt] I vilken stad har musikstilen house sitt ursprung? | 0) Detroit / 1) Manchester / 2) New York / 3) Chicago
+mus-0062 [Jazz] Kring vilken stad växte jazzen fram? | 0) New Orleans / 1) Memphis / 2) Kansas City / 3) Chicago
+mus-0063 [Country] Vilken stad förknippas främst med countrymusiken? | 0) Memphis / 1) New Orleans / 2) Nashville / 3) Austin
+mus-0064 [Dansgolvet] I vilken stads fattigkvarter uppkom tangon på 1800-talet? | 0) Buenos Aires / 1) Lima / 2) Santiago de Chile / 3) Asunción
+mus-0065 [Världens musik] Vilken musik och dans är Riokarnevalens stora skolor berömda för? | 0) Merengue / 1) Samba / 2) Salsa / 3) Tango
+mus-0066 [Bossa nova] Vilken stadsdel i Rio de Janeiro har gett namn åt en bossa nova-klassiker av Antônio Carlos Jobim? | 0) Botafogo / 1) Leblon / 2) Ipanema / 3) Copacabana
+mus-0067 [Världens musik] I vilken stad växte den känslosamma sångstilen fado fram på 1800-talet? | 0) Porto / 1) Lissabon / 2) Sevilla / 3) Rio de Janeiro
+mus-0068 [Dansgolvet] Från vilket land kommer dansen cha-cha-cha? | 0) Brasilien / 1) Mexiko / 2) Kuba / 3) Argentina
+mus-0069 [Världens instrument] Från vilket land kommer de instrument som ukulelen utvecklades ur? | 0) Japan / 1) Mexiko / 2) Spanien / 3) Portugal
+mus-0070 [Karaoke] Vilken japansk musiker har hävdat att han byggde den första karaokemaskinen 1971? | 0) Joe Hisaishi / 1) Daisuke Inoue / 2) Koji Kondo / 3) Ryuichi Sakamoto
+mus-0071 [Spelmusik] Från vilket land kommer folkmelodier som Korobejniki, kända från datorspelet Tetris? | 0) Polen / 1) Ryssland / 2) Ungern / 3) Ukraina
+mus-0072 [Filmmusik] Vem sjöng ledmotivet My Heart Will Go On till filmen Titanic? | 0) Shania Twain / 1) Whitney Houston / 2) Mariah Carey / 3) Céline Dion
+mus-0073 [Disneyfavoriter] Vilken popstjärna skrev sångerna till Disneyfilmen Lejonkungen tillsammans med Tim Rice? | 0) Sting / 1) Elton John / 2) Billy Joel / 3) Phil Collins
+mus-0074 [Disneyfavoriter] Vilken sång ur Disneyfilmen Frost vann Oscar för bästa sång? | 0) Let It Go / 1) For the First Time in Forever / 2) Do You Want to Build a Snowman? / 3) Love Is an Open Door
+mus-0075 [Tv-musik] Vem skrev signaturmelodin till Simpsons? | 0) Danny Elfman / 1) Randy Newman / 2) Hans Zimmer / 3) John Williams
+mus-0076 [Filmmusik] För vilken sorts orkester skrev Bernard Herrmann musiken till Hitchcocks Psycho? | 0) Stråkorkester / 1) Blåsorkester / 2) Jazzorkester / 3) Full symfoniorkester
+mus-0077 [Filmmusik] Vilken sång ber Ilsa pianisten Sam att spela i filmen Casablanca? | 0) Stardust / 1) Night and Day / 2) As Time Goes By / 3) Moonlight Serenade
+mus-0078 [ABBA] Vilken ABBA-låt framförde gruppen på en tv-gala kvällen före kungabröllopet 1976? | 0) Money, Money, Money / 1) Fernando / 2) Knowing Me, Knowing You / 3) Dancing Queen
+mus-0079 [Hitfabriken] På vilket skivbolag anställdes Max Martin som producent 1993? | 0) Sonet / 1) Stockholm Records / 2) Polar Music / 3) Cheiron
+mus-0080 [Svensk rock] Vilket år var Kents sista år som band? | 0) 2019 / 1) 2009 / 2) 2012 / 3) 2016
+mus-0081 [Nordisk pop] Till vilken James Bond-film framförde a-ha ledmotivet 1987? | 0) Licence to Kill / 1) A View to a Kill / 2) The Living Daylights / 3) GoldenEye
+mus-0082 [Trubadurer] Vilken figur sjunger Cornelis Vreeswijk om tillsammans med den söta fröken Cecilia Lind? | 0) Rönnerdahl / 1) Calle Schewen / 2) Fredrik Åkare / 3) Polaren Per
+mus-0083 [Svensk jazz] I vilken värmländsk ort föddes Monica Zetterlund? | 0) Karlstad / 1) Arvika / 2) Hagfors / 3) Sunne
+mus-0084 [Svenska röster] I vilken stad föddes tenoren Jussi Björling? | 0) Falun / 1) Borlänge / 2) Västerås / 3) Gävle
+mus-0085 [Musikaler] Vem spelade Kristina när musikalen Kristina från Duvemåla hade urpremiär? | 0) Sanna Nielsen / 1) Carola Häggkvist / 2) Helen Sjöholm / 3) Pernilla Wahlgren
+mus-0086 [Nationalsången] Vem skrev texten till Du gamla, du fria 1844? | 0) Carl Jonas Love Almqvist / 1) Esaias Tegnér / 2) Johan Ludvig Runeberg / 3) Richard Dybeck
+mus-0087 [Svenska röster] Vilket smeknamn fick sångerskan Jenny Lind? | 0) Nordens stjärna / 1) Den svenska lärkan / 2) Den svenska näktergalen / 3) Stockholmsrosen
+mus-0088 [Svenska festivaler] I vilken stad arrangeras musikfestivalen Way Out West? | 0) Stockholm / 1) Uppsala / 2) Göteborg / 3) Malmö
+mus-0089 [Finsk folkmusik] Vilket instrument skapas av en jättelik gäddas käke i Kalevala? | 0) Jouhikko / 1) Hardingfela / 2) Kantele / 3) Nyckelharpa
+mus-0090 [Allsång] Vilket tv-program sänds från Sollidenscenen på Skansen om somrarna? | 0) Musikhjälpen / 1) Allsång på Skansen / 2) Sommarkrysset / 3) Lotta på Liseberg
+mus-0091 [Barnvisor] Vem komponerade Här kommer Pippi Långstrump till tv-serien? | 0) Gunnar Svensson / 1) Lasse Dahlquist / 2) Georg Riedel / 3) Jan Johansson
+mus-0092 [Melodifestivalen] Vilket år infördes deltävlingar på olika orter i Melodifestivalen? | 0) 2002 / 1) 1995 / 2) 1999 / 3) 2008
+mus-0093 [Melodifestivalen] Vad hette Melodifestivalens uppsamlingsheat mellan 2004 och 2021? | 0) Finalkval / 1) Andra chansen / 2) Vinnarnas val / 3) Tittarnas val
+mus-0094 [Svensk metal] Vilket svenskt hårdrocksband har gjort två album om första världskriget? | 0) Sabaton / 1) Hammerfall / 2) Europe / 3) In Flames
+mus-0095 [Jazz] Vilken jazzstil uppstod ur swingen på 1940-talet? | 0) Ragtime / 1) Dixieland / 2) Bebop / 3) Acid jazz
+mus-0096 [Jazz] Vad kom Miles Davis utveckling av bebopen att kallas? | 0) Swing / 1) Free jazz / 2) Hard bop / 3) Cool jazz
+mus-0097 [Smeknamn] Vilket smeknamn hade jazzsaxofonisten Charlie Parker? | 0) Satchmo / 1) Duke / 2) Bird / 3) Dizzy
+mus-0098 [Jazz] Vilket inslag, att skapa musiken fritt i stunden, kännetecknar jazzen? | 0) Atonalitet / 1) Pizzicato / 2) Recitativ / 3) Improvisation
+mus-0099 [Blues] Hur många takter har den konventionella bluesform som blev standard på 1930-talet? | 0) Sexton / 1) Tio / 2) Åtta / 3) Tolv
+mus-0100 [Blues] Kring vilken flods delta uppstod bluesmusiken? | 0) Mississippi / 1) Missouri / 2) Ohio / 3) Rio Grande
+mus-0101 [Kungen av rock] Vilket smeknamn har Elvis Presley ofta fått? | 0) The King / 1) The Duke / 2) The Voice / 3) The Boss
+mus-0102 [Kungen av rock] I vilken stad i Mississippi föddes Elvis Presley? | 0) Biloxi / 1) Natchez / 2) Jackson / 3) Tupelo
+mus-0103 [Popkungen] I vilken familjegrupp inledde Michael Jackson sin karriär? | 0) The Temptations / 1) The Four Tops / 2) The Jackson 5 / 3) The Osmonds
+mus-0104 [Popkungen] Vilket epitet fick Michael Jackson? | 0) The Godfather of Funk / 1) The Prince of Soul / 2) The Man in Black / 3) The King of Pop
+mus-0105 [Danssteg] Vilket danssteg populariserade Michael Jackson över hela världen? | 0) Macarena / 1) Twist / 2) Robot / 3) Moonwalk
+mus-0106 [Gitarrtillbehör] Vad kallas den lilla plastbiten man slår an gitarrsträngarna med? | 0) Stall / 1) Plektrum / 2) Kapodaster / 3) Sadel
+mus-0107 [Melodifestivalen] Vad heter den svenska tävling som utser Sveriges bidrag till Eurovision Song Contest? | 0) Allsång på Skansen / 1) Melodifestivalen / 2) Sommarkrysset / 3) Musikhjälpen
+mus-0108 [Visor] Vad heter Evert Taubes alter ego, familjefadern på Sjösala? | 0) Polaren Per / 1) Fredrik Åkare / 2) Fredman / 3) Rönnerdahl
+mus-0109 [Nordiska tonsättare] Vilken stad var Edvard Griegs hemstad? | 0) Oslo / 1) Stavanger / 2) Bergen / 3) Trondheim
+mus-0110 [Sedlar och sång] Vilken operasångerska pryder den svenska 500-kronorssedeln från 2016? | 0) Kristina Nilsson / 1) Birgit Nilsson / 2) Jenny Lind / 3) Elisabeth Söderström
+mus-0111 [Eurovision] Med vilken låt vann Loreen Eurovision Song Contest 2023? | 0) Undo / 1) Euphoria / 2) Tattoo / 3) Heroes
+mus-0112 [Eurovision] Med vilken låt vann Måns Zelmerlöw Eurovision Song Contest 2015? | 0) Undo / 1) Popular / 2) Euphoria / 3) Heroes
+mus-0113 [Samisk kultur] Vad kallas det urgamla samiska sångsättet? | 0) Jojk / 1) Trall / 2) Kulning / 3) Polska
+mus-0114 [Rockklassiker] Vilket band spelade in Stairway to Heaven? | 0) The Who / 1) Black Sabbath / 2) Deep Purple / 3) Led Zeppelin
+mus-0115 [Rockstjärnor] Vem var sångare i Led Zeppelin? | 0) Ian Gillan / 1) Jimmy Page / 2) Roger Daltrey / 3) Robert Plant
+mus-0116 [Musikaler] Vem skrev musiken till musikalen Sound of Music? | 0) Cole Porter / 1) Richard Rodgers / 2) Leonard Bernstein / 3) Andrew Lloyd Webber
+mus-0117 [Filmmusik] Vem komponerade musiken till filmen Rocky från 1976? | 0) Hans Zimmer / 1) Jerry Goldsmith / 2) Bill Conti / 3) John Williams
+mus-0118 [Grunge] Vem var sångare och gitarrist i Nirvana? | 0) Dave Grohl / 1) Kurt Cobain / 2) Chris Cornell / 3) Eddie Vedder
+mus-0119 [Grunge] Från vilket album kom Nirvanas genombrottslåt Smells Like Teen Spirit? | 0) In Utero / 1) Bleach / 2) Ten / 3) Nevermind
+mus-0120 [Dansk pop] Med vilken låt fick popgruppen Aqua sitt stora genombrott 1997? | 0) Blue (Da Ba Dee) / 1) Barbie Girl / 2) Mr. Vain / 3) Coco Jamboo
+mus-0121 [Bandnamn] Vems blueslåt gav The Rolling Stones deras namn? | 0) Howlin' Wolf / 1) Muddy Waters / 2) Bo Diddley / 3) Chuck Berry
+mus-0122 [Rolling Stones] Vem var sångare i The Rolling Stones när gruppen bildades? | 0) Mick Jagger / 1) Keith Richards / 2) Brian Jones / 3) Rod Stewart
+mus-0123 [Göteborgsrock] Vem slog igenom år 2000 med låten Känn ingen sorg för mig Göteborg? | 0) Lars Winnerbäck / 1) Håkan Hellström / 2) Petter / 3) Joakim Berg
+mus-0124 [Popdrottningar] Vilken artist har fått epitetet Queen of Pop? | 0) Britney Spears / 1) Kylie Minogue / 2) Cher / 3) Madonna
+mus-0125 [Popdrottningar] Med vilken låt fick Madonna sin första Billboard-etta 1984? | 0) Like a Prayer / 1) Like a Virgin / 2) Vogue / 3) Material Girl
+mus-0126 [Strängar] Hur många strängar har en fiol vanligen? | 0) Fyra / 1) Sex / 2) Fem / 3) Tre
+mus-0127 [Svensk rock] Vem slog igenom stort med låten Öppna landskap, som föreslagits som ny nationalsång? | 0) Ulf Lundell / 1) Tomas Ledin / 2) Per Gessle / 3) Lars Winnerbäck
+mus-0128 [Smeknamn] Vilken rockartist kallas The Boss? | 0) Bruce Springsteen / 1) Jon Bon Jovi / 2) Bob Seger / 3) Tom Petty
+mus-0129 [Pipor och pedaler] Vilket klaverinstrument räknas egentligen som ett blåsinstrument? | 0) Flygel / 1) Orgel / 2) Cembalo / 3) Celesta
+mus-0130 [Elektroniskt] Från vilket land kom duon Daft Punk? | 0) Frankrike / 1) Belgien / 2) Storbritannien / 3) Tyskland
+mus-0131 [Världens instrument] Vilket instrument förknippas särskilt med Skottland och marschmusik? | 0) Alphorn / 1) Säckpipa / 2) Panflöjt / 3) Didgeridoo
+mus-0132 [Covers] Vem skrev I Will Always Love You, som Whitney Houston gjorde till en världshit? | 0) Carole King / 1) Diane Warren / 2) Tina Turner / 3) Dolly Parton
+mus-0133 [Världens musik] I vilket land har musikbanden mariachi sitt ursprung? | 0) Kuba / 1) Peru / 2) Spanien / 3) Mexiko
+mus-0134 [Fäbodliv] Vad kallas vallmusikens höga lockrop, med en term som härrör från Dalarna? | 0) Kulning / 1) Jojk / 2) Trall / 3) Jodel
+mus-0135 [Popstjärnor] Vem hyllades i Elton Johns Candle in the Wind när den spelades in 1973? | 0) Elvis Presley / 1) James Dean / 2) John Lennon / 3) Marilyn Monroe
+mus-0136 [Nordiska tonsättare] Vilket av dessa orkesterstycken skrev Edvard Grieg? | 0) Finlandia / 1) I Bergakungens sal / 2) Moldau / 3) Valkyrieritten
+mus-0137 [Visor] Vem skrev visan Calle Schewens vals? | 0) Lasse Dahlquist / 1) Evert Taube / 2) Nils Ferlin / 3) Cornelis Vreeswijk
+mus-0138 [Världens musik] I vilken spansk region utvecklades flamencosången särskilt? | 0) Galicien / 1) Katalonien / 2) Baskien / 3) Andalusien
+mus-0139 [Svensk pop] Från vilken stad kommer popgruppen Gyllene Tider? | 0) Varberg / 1) Kalmar / 2) Helsingborg / 3) Halmstad
+mus-0140 [Sommarhits] Vilken Gyllene Tider-singel från 1982 blev bandets allra mest kända låt? | 0) Flickorna på TV2 / 1) När vi två blir en / 2) Sommartider / 3) Juni, juli, augusti
+mus-0141 [Svensk punk] Vilket punkband bildades 1977 i Rågsved av bland andra Joakim Thåström? | 0) Dag Vag / 1) Ebba Grön / 2) KSMB / 3) Imperiet
+mus-0142 [Röstlägen] Vad kallas den högsta herrstämman, om man bortser från kontratenor? | 0) Baryton / 1) Bas / 2) Tenor / 3) Alt
+mus-0143 [Finsk metal] Från vilket land kommer det symfoniska metalbandet Nightwish? | 0) Norge / 1) Finland / 2) Sverige / 3) Nederländerna
+mus-0144 [Tempo] Vad kallas apparaten som avger en fast takt för att ange ett musikstyckes tempo? | 0) Taktpinne / 1) Stämgaffel / 2) Metronom / 3) Kapodaster
+mus-0145 [Norsk folkmusik] Vad kallas den rikt dekorerade norska varianten av violinen med resonanssträngar? | 0) Nyckelharpa / 1) Hardingfela / 2) Kantele / 3) Langeleik
+mus-0146 [Dur och moll] Vad kallas tonarter som ofta tolkas som uttryck för sorg och längtan? | 0) Moll / 1) Dur / 2) Kromatik / 3) Pentatonik
+mus-0147 [Housefeber] Vem av dessa ingår i dj-gruppen Swedish House Mafia? | 0) Alesso / 1) Axwell / 2) Avicii / 3) Otto Knows
+mus-0148 [Festivaler] Från vilket band köpte Roskildefestivalen sin berömda orange scen? | 0) U2 / 1) Queen / 2) The Rolling Stones / 3) Pink Floyd
+mus-0149 [Svenska band] I vilken stad bildades popgruppen The Cardigans 1992? | 0) Jönköping / 1) Linköping / 2) Norrköping / 3) Örebro
+mus-0150 [I orkestern] Vad kallas stämledaren för förstafiolerna i en symfoniorkester? | 0) Repetitör / 1) Konsertmästare / 2) Dirigent / 3) Kapellmästare
+mus-0151 [Danska toner] Vilken dansk tonsättare föddes 1865 på Fyn? | 0) Rued Langgaard / 1) Niels W. Gade / 2) Carl Nielsen / 3) Hans Christian Lumbye

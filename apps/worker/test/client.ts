@@ -1,0 +1,42 @@
+import { SELF } from "cloudflare:test";
+import type { AnswerResult, DuelView, QuestionView, Session } from "@klokduell/shared";
+
+/** A tiny typed client for one player, talking to the Worker under test. */
+export class Player {
+  private constructor(readonly session: Session) {}
+
+  static async signUp(name: string): Promise<Player> {
+    const response = await SELF.fetch("http://test/api/users", { method: "POST", body: JSON.stringify({ name }) });
+    return new Player(await response.json());
+  }
+
+  get id() {
+    return this.session.user.id;
+  }
+
+  async raw(method: string, path: string, body?: unknown): Promise<Response> {
+    return SELF.fetch(`http://test/api${path}`, {
+      method,
+      headers: { Authorization: `Bearer ${this.session.token}` },
+      body: body === undefined ? undefined : JSON.stringify(body),
+    });
+  }
+
+  async call<T>(method: string, path: string, body?: unknown): Promise<T> {
+    const response = await this.raw(method, path, body);
+    if (!response.ok) throw new Error(`${method} ${path} → ${response.status} ${await response.text()}`);
+    return response.json();
+  }
+
+  /** Picks (when needed) and answers until the turn passes. Always chooses option 0. */
+  async playTurn(duelId: string): Promise<DuelView> {
+    for (;;) {
+      const duel = await this.call<DuelView>("GET", `/duels/${duelId}`);
+      if (duel.action === "pick") await this.call("POST", `/duels/${duelId}/category`, { category: duel.categoryChoices[0] });
+      else if (duel.action === "play") {
+        const q = await this.call<QuestionView>("POST", `/duels/${duelId}/reveal`);
+        await this.call<AnswerResult>("POST", `/duels/${duelId}/answer`, { round: q.round, index: q.index, choice: 0 });
+      } else return duel;
+    }
+  }
+}

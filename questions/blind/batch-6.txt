@@ -1,0 +1,272 @@
+fil-0001 [Ljudfilmens födelse] Vilken artist sjunger sex sånger i Jazzsångaren från 1927, filmen som bidrog till ljudfilmens genomslag? | 0) Fred Astaire / 1) Bing Crosby / 2) Frank Sinatra / 3) Al Jolson
+fil-0002 [Stumfilmsklassiker] Vem regisserade den sovjetiska stumfilmen Pansarkryssaren Potemkin från 1925? | 0) Fritz Lang / 1) Dziga Vertov / 2) Sergej Eisenstein / 3) Andrej Tarkovskij
+fil-0003 [Filmens pionjärer] Vem regisserade den franska stumfilmen Resan till månen från 1902? | 0) Louis Lumière / 1) Jean Renoir / 2) Thomas Edison / 3) Georges Méliès
+fil-0004 [Oscarshistoria] Vilken krigsfilm vann den allra första Oscarn för bästa film? | 0) Jazzsångaren / 1) Broadway Melody / 2) Wings / 3) Metropolis
+fil-0005 [Italiensk film] Vem regisserade den neorealistiska filmen Cykeltjuven från 1948? | 0) Roberto Rossellini / 1) Federico Fellini / 2) Luchino Visconti / 3) Vittorio De Sica
+fil-0006 [Italiensk film] Vem regisserade filmen 8½ från 1963? | 0) Michelangelo Antonioni / 1) Bernardo Bertolucci / 2) Pier Paolo Pasolini / 3) Federico Fellini
+fil-0007 [Film noir] I vilken stad utspelar sig filmen Den tredje mannen från 1949? | 0) Prag / 1) Berlin / 2) Wien / 3) Budapest
+fil-0008 [Filmmusik] Vilket instrument spelade Anton Karas i den berömda temamusiken till Den tredje mannen? | 0) Dragspel / 1) Balalajka / 2) Cittra / 3) Mandolin
+fil-0009 [Oscarsgalan] Vilket år delades Oscarspriserna ut för första gången? | 0) 1929 / 1) 1932 / 2) 1927 / 3) 1936
+fil-0010 [Oscarsgalan] Vad föreställer Oscarsstatyetten? | 0) En kung / 1) En filmregissör / 2) En riddare / 3) En gud
+fil-0011 [På festival] Vilket år instiftades Guldpalmen vid filmfestivalen i Cannes? | 0) 1939 / 1) 1946 / 2) 1968 / 3) 1955
+fil-0012 [Franska priser] Vem har gett namn åt det franska filmpriset César? | 0) Skådespelaren Cesar Romero / 1) Tonsättaren César Franck / 2) Fältherren Julius Caesar / 3) Skulptören César Baldaccini
+fil-0013 [Animationsstudior] Vilken it-entreprenör finansierade Pixar när bolaget blev självständigt 1986? | 0) Larry Ellison / 1) Bill Gates / 2) Steve Jobs / 3) Paul Allen
+fil-0014 [Animationsstudior] Vad för slags föremål är Pixars maskot Luxo Jr.? | 0) En leksaksrobot / 1) En kaffekopp / 2) En boll / 3) En skrivbordslampa
+fil-0015 [Japansk animation] Vilken figur är Studio Ghiblis maskot? | 0) Totoro / 1) Pikachu / 2) Doraemon / 3) Astro Boy
+fil-0016 [Tecknat] I vilken kortfilm från 1928 gjorde Musse Pigg sin publika debut? | 0) Skeleton Dance / 1) Steamboat Willie / 2) Fantasia / 3) Flowers and Trees
+fil-0017 [Tecknat] Vem skapade Musse Pigg tillsammans med Walt Disney 1928? | 0) Chuck Jones / 1) Walter Lantz / 2) Max Fleischer / 3) Ub Iwerks
+fil-0018 [Agent 007] Hur vill James Bond ha sin vodka martini? | 0) Rörd, inte skakad / 1) Utan is / 2) Skakad, inte rörd / 3) Med is och citron
+fil-0019 [Agent 007] På vilken ö utspelar sig större delen av den första Bondfilmen, Agent 007 med rätt att döda från 1962? | 0) Bahamas / 1) Barbados / 2) Kuba / 3) Jamaica
+fil-0020 [Agent 007] Vilken roll spelade Lois Maxwell i 14 Bondfilmer, med början 1962? | 0) Miss Moneypenny / 1) M / 2) Q / 3) Pussy Galore
+fil-0021 [Pixarfigurer] Vad heter cowboydockan som är Andys favoritleksak i Toy Story? | 0) Woody / 1) Jessie / 2) Slinky / 3) Buzz
+fil-0022 [Tv-klassiker] Vad heter kaféet där vännerna ofta träffas i tv-serien Vänner? | 0) Central Perk / 1) Cheers / 2) Luke's Diner / 3) Monk's Café
+fil-0023 [Tecknat på tv] Vem skapade familjen Simpson? | 0) Seth MacFarlane / 1) Trey Parker / 2) Mike Judge / 3) Matt Groening
+fil-0024 [Disneymagi] Vad heter den levande snögubben i Disneyfilmen Frost i den svenska versionen? | 0) Sven / 1) Hans / 2) Olof / 3) Kristoffer
+fil-0025 [Under havet] Vilken sorts fisk är Nemo och hans pappa i Pixarfilmen Hitta Nemo? | 0) Blåsfisk / 1) Clownfisk / 2) Kirurgfisk / 3) Ängelfisk
+fil-0026 [Oscarshistoria] Vilken film vann den första Oscarn för bästa animerade film, vid galan 2002? | 0) Monsters, Inc. / 1) Ice Age / 2) Shrek / 3) Spirited Away
+fil-0027 [Detektiver] Vem spelar Sherlock Holmes i BBC-serien Sherlock, som började 2010? | 0) Jeremy Brett / 1) Jonny Lee Miller / 2) Martin Freeman / 3) Benedict Cumberbatch
+fil-0028 [Biografier på film] Vem spelar Nelson Mandela i Clint Eastwoods film Invictus från 2009? | 0) Denzel Washington / 1) Forest Whitaker / 2) Morgan Freeman / 3) Samuel L. Jackson
+fil-0029 [Hollywoodklassiker] Vilket instrument spelar Marilyn Monroe som Sugar Kane i I hetaste laget från 1959? | 0) Banjo / 1) Saxofon / 2) Ukulele / 3) Kontrabas
+fil-0030 [Antiken på film] Vem spelar titelrollen i Stanley Kubricks film Spartacus från 1960? | 0) Kirk Douglas / 1) Charlton Heston / 2) Burt Lancaster / 3) Russell Crowe
+fil-0031 [Choklad på film] Vem spelade chokladfabrikören i filmatiseringen av Kalle och chokladfabriken från 1971? | 0) Dick Van Dyke / 1) Gene Wilder / 2) Danny Kaye / 3) Johnny Depp
+fil-0032 [Romaner på film] Vem spelade Mr Darcy både i BBC:s Stolthet och fördom från 1995 och i filmerna om Bridget Jones? | 0) Colin Firth / 1) Daniel Craig / 2) Matthew Macfadyen / 3) Hugh Grant
+fil-0033 [Politik på film] Vilken film från 1976 med Dustin Hoffman och Robert Redford skildrar Watergateaffären? | 0) Alla presidentens män / 1) Tre dagar för Condor / 2) Network / 3) Taxi Driver
+fil-0034 [Musikerliv] Vem spelar Johnny Cash i filmen Walk the Line från 2005? | 0) Jamie Foxx / 1) Ryan Gosling / 2) Joaquin Phoenix / 3) Christian Bale
+fil-0035 [Filmmusik] För vilken sång fick Bob Dylan en Oscar 2001? | 0) Knockin' on Heaven's Door / 1) Blowin' in the Wind / 2) Things Have Changed / 3) Like a Rolling Stone
+fil-0036 [Musikaler] Vem regisserade filmmusikalen Sound of Music från 1965? | 0) Vincente Minnelli / 1) Stanley Donen / 2) George Cukor / 3) Robert Wise
+fil-0037 [Barnfilmsklassiker] Vad använder barnflickan Mary Poppins för att flyga? | 0) En kvast / 1) Ett paraply / 2) En drake / 3) En luftballong
+fil-0038 [Midgård på film] Vem spelar trollkarlen Gandalf i Peter Jacksons filmer om Härskarringen? | 0) Ian McKellen / 1) Patrick Stewart / 2) Christopher Lee / 3) Michael Gambon
+fil-0039 [Sagoslott] Vilket tyskt slott ses som förebild för Disneys Törnrosaslott? | 0) Hohenzollern / 1) Neuschwanstein / 2) Sanssouci / 3) Heidelberg
+fil-0040 [Disneymagi] Vilken berättelse blev 1940 Walt Disneys andra tecknade långfilm? | 0) Askungen / 1) Bambi / 2) Dumbo / 3) Pinocchio
+fil-0041 [Tecknade djur] Vilket djur har stått modell för Looney Tunes-figuren Taz? | 0) Dingo / 1) Vombat / 2) Tasmansk djävul / 3) Wallaby
+fil-0042 [Tecknat på tv] Vilken amerikansk studio gjorde den tecknade tv-serien Smurfarna 1981–1990? | 0) Warner Bros. / 1) Walt Disney / 2) Hanna-Barbera / 3) Filmation
+fil-0043 [Leranimation] Vem skapade de animerade filmerna om Wallace och Gromit? | 0) Henry Selick / 1) Peter Lord / 2) Tim Burton / 3) Nick Park
+fil-0044 [Disneymagi] Vad heter syrsan som är Pinocchios samvete i Disneys film från 1940? | 0) Kalle Syrsa / 1) Benjamin Syrsa / 2) Klas Klättermus / 3) Jiminy Gräshoppa
+fil-0045 [Djungelfilm] Vilket djur är kung Louie i Disneys Djungelboken från 1967? | 0) Gorilla / 1) Orangutang / 2) Babian / 3) Schimpans
+fil-0046 [Bakom kameran] Vem regisserade filmen Social Network från 2010 om Facebooks tillkomst? | 0) Steven Soderbergh / 1) David Fincher / 2) Christopher Nolan / 3) Aaron Sorkin
+fil-0047 [Nyinspelningar] Vilken westernfilm från 1960 är en nyinspelning av Akira Kurosawas De sju samurajerna? | 0) Den vilda jakten / 1) Rio Bravo / 2) Sheriffen / 3) 7 vågade livet
+fil-0048 [Science fiction] Vilka regisserade science fiction-filmen Matrix från 1999? | 0) Bröderna Coen / 1) Bröderna Russo / 2) Syskonen Wachowski / 3) Bröderna Nolan
+fil-0049 [Romaner på film] Vem spelade Jay Gatsby i filmatiseringen av Den store Gatsby från 1974? | 0) Jack Nicholson / 1) Robert Redford / 2) Paul Newman / 3) Warren Beatty
+fil-0050 [Superhjältar] Vem spelar Tony Stark i Marvels filmer om Iron Man? | 0) Chris Evans / 1) Chris Hemsworth / 2) Mark Ruffalo / 3) Robert Downey Jr.
+fil-0051 [Rymdäventyr] Vad heter den första uppföljaren till Stjärnornas krig, från 1980? | 0) Klonerna anfaller / 1) Jedins återkomst / 2) Det mörka hotet / 3) Rymdimperiet slår tillbaka
+fil-0052 [Rymdäventyr] Vilket företag köpte rättigheterna till Star Wars av George Lucas 2012? | 0) Warner Bros. / 1) Universal Pictures / 2) Sony Pictures / 3) Walt Disney Company
+fil-0053 [Disneymagi] Hur många Oscar vann Walt Disney själv under sin karriär som filmproducent? | 0) 22 / 1) 31 / 2) 7 / 3) 12
+fil-0054 [Regissörer] För vilken film fick Steven Spielberg sin första Oscar för bästa regi? | 0) Schindler's List / 1) E.T. / 2) Rädda menige Ryan / 3) Hajen
+fil-0055 [Romaner på film] Vems bästsäljande roman bygger Steven Spielbergs Hajen från 1975 på? | 0) Ernest Hemingway / 1) Peter Benchley / 2) Michael Crichton / 3) Stephen King
+fil-0056 [Bakom kameran] Vilken regissör var med och grundade filmbolaget DreamWorks? | 0) Steven Spielberg / 1) James Cameron / 2) George Lucas / 3) Francis Ford Coppola
+fil-0057 [Filmmusik] Vilken sång från Trollkarlen från Oz (1939) vann en Oscar för bästa originalsång? | 0) Over the Rainbow / 1) We're Off to See the Wizard / 2) Ding-Dong! The Witch Is Dead / 3) If I Only Had a Brain
+fil-0058 [Klassiska rekvisita] Vilken sorts skor bär Dorothy i filmen Trollkarlen från Oz från 1939? | 0) Silverfärgade / 1) Glasskor / 2) Guldfärgade / 3) Rubinröda
+fil-0059 [Bergmans värld] På vilken ö spelade Ingmar Bergman in flera av sina filmer? | 0) Ven / 1) Ornö / 2) Gotska Sandön / 3) Fårö
+fil-0060 [Bergmans värld] Vilket spel spelar riddaren mot Döden i Ingmar Bergmans Det sjunde inseglet? | 0) Dam / 1) Schack / 2) Tärning / 3) Kort
+fil-0061 [Bergmans värld] Hur många Oscar vann Ingmar Bergmans Fanny och Alexander? | 0) En / 1) Två / 2) Sex / 3) Fyra
+fil-0062 [Bergmans värld] I vilken film från 1978 regisserade Ingmar Bergman Ingrid Bergman? | 0) Scener ur ett äktenskap / 1) Ansikte mot ansikte / 2) Höstsonaten / 3) Viskningar och rop
+fil-0063 [Svenska klassiker] Vem spelar Kristina i Jan Troells film Utvandrarna från 1971? | 0) Bibi Andersson / 1) Ingrid Thulin / 2) Liv Ullmann / 3) Harriet Andersson
+fil-0064 [Svenskar i Hollywood] Vilken svensk drottning spelade Greta Garbo i en Hollywoodfilm från 1933? | 0) Kristina / 1) Ulrika Eleonora / 2) Hedvig Eleonora / 3) Lovisa Ulrika
+fil-0065 [Svenska klassiker] Vilken kassaskåpsfirma i Berlin är Sickan specialist på i Jönssonligan? | 0) Karl Kessler / 1) Franz Jäger / 2) Otto Lindemann / 3) Hans Gruber
+fil-0066 [Astrid på film] Vem spelade Emil i de svenska filmerna om Emil i Lönneberga på 1970-talet? | 0) Staffan Götestam / 1) Lars Söderdahl / 2) Jan Ohlsson / 3) Johan Ulveson
+fil-0067 [Astrid på film] Vem skrev musiken till sången Hujedamej, sånt barn han var i filmen Emil i Lönneberga från 1971? | 0) Jan Johansson / 1) Lasse Dahlquist / 2) Georg Riedel / 3) Bengt Hallberg
+fil-0068 [Drakar på film] Var byggdes modellen av draken Katla till filmen Bröderna Lejonhjärta från 1977? | 0) Babelsberg utanför Berlin / 1) Filmstaden i Råsunda / 2) Cinecittà i Rom / 3) Pinewood Studios utanför London
+fil-0069 [Astrid på film] Vem regisserade filmen Ronja Rövardotter från 1984? | 0) Tage Danielsson / 1) Lasse Hallström / 2) Olle Hellbom / 3) Hans Alfredson
+fil-0070 [Astrid på film] Vilken Astrid Lindgren-bok gjorde Goro Miyazaki till en japansk animerad tv-serie för NHK? | 0) Bröderna Lejonhjärta / 1) Ronja Rövardotter / 2) Mio, min Mio / 3) Pippi Långstrump
+fil-0071 [Barnskådisar] Vilken senare Batman-skådespelare medverkade i filmatiseringen av Mio, min Mio? | 0) George Clooney / 1) Michael Keaton / 2) Val Kilmer / 3) Christian Bale
+fil-0072 [Svensk tv-historia] Vilken rollfigur, som inte finns i böckerna, skrevs in i tv-serien Pippi Långstrump från 1969? | 0) Kling och Klang / 1) Fru Settergren / 2) Fröken Prysselius / 3) Herr Nilsson
+fil-0073 [Svensk komedi] Vad heter rollfiguren som Lasse Åberg spelar i Sällskapsresan från 1980? | 0) Gösta Angerud / 1) Sickan Jönsson / 2) Stig-Helmer Olsson / 3) Ole Bramserud
+fil-0074 [Svensk tv-historia] På vilken ö i Stockholms skärgård spelades större delen av Vi på Saltkråkan in? | 0) Utö / 1) Norröra / 2) Sandön / 3) Möja
+fil-0075 [Svenska deckare] Vem spelar Martin Beck i den svenska filmserien om Beck som började 1997? | 0) Mikael Persbrandt / 1) Peter Haber / 2) Rolf Lassgård / 3) Krister Henriksson
+fil-0076 [Svenska deckare] Vem spelar Lisbeth Salander i den svenska filmatiseringen av Millennium från 2009? | 0) Alicia Vikander / 1) Malin Åkerman / 2) Rooney Mara / 3) Noomi Rapace
+fil-0077 [Svenska deckare] Vilken brittisk skådespelare har spelat kommissarie Kurt Wallander? | 0) Hugh Laurie / 1) Daniel Craig / 2) Ralph Fiennes / 3) Kenneth Branagh
+fil-0078 [Svensk skräck] Vem skrev romanen bakom filmen Låt den rätte komma in från 2008? | 0) Stieg Larsson / 1) Jens Lapidus / 2) Henning Mankell / 3) John Ajvide Lindqvist
+fil-0079 [Svenska regissörer] Vem regisserade filmen Hundraåringen som klev ut genom fönstret och försvann? | 0) Felix Herngren / 1) Josef Fares / 2) Måns Herngren / 3) Lasse Åberg
+fil-0080 [Svenska regissörer] Vem regisserade den Oscarsnominerade filmen Ingenjör Andrées luftfärd från 1982? | 0) Ingmar Bergman / 1) Jan Troell / 2) Kjell Grede / 3) Bo Widerberg
+fil-0081 [Sport på film] Vem spelar Björn Borg i filmen Borg från 2017? | 0) Gustaf Skarsgård / 1) Sverrir Gudnason / 2) Edvin Endre / 3) Bill Skarsgård
+fil-0082 [Filmhistoria] I samband med vilket evenemang tillkom de första svenska filmerna 1897? | 0) Stockholmsutställningen / 1) Olympiska spelen i Stockholm / 2) Världsutställningen i Paris / 3) Göteborgs jubileumsutställning
+fil-0083 [På festival] I vilken svensk stad hålls sedan 1979 en stor filmfestival varje januari? | 0) Göteborg / 1) Uppsala / 2) Stockholm / 3) Malmö
+fil-0084 [Filmpriser] Vilken konstnär formgav statyetten till det svenska filmpriset Guldbaggen? | 0) Bror Hjorth / 1) Stig Lindberg / 2) Karl Axel Pehrson / 3) Carl Milles
+fil-0085 [Dansk film] Vilken filmrörelse var Lars von Trier med och grundade? | 0) Neorealismen / 1) Free Cinema / 2) Dogma 95 / 3) Nouvelle vague
+fil-0086 [Dansk film] För vilken film vann Lars von Trier Guldpalmen i Cannes år 2000? | 0) Breaking the Waves / 1) Melancholia / 2) Dancer in the Dark / 3) Dogville
+fil-0087 [Dansk film] Vilken dansk regissör vann Guldpalmen 1992 med Den goda viljan, efter manus av Ingmar Bergman? | 0) Lars von Trier / 1) Bille August / 2) Thomas Vinterberg / 3) Susanne Bier
+fil-0088 [Finsk film] Vilken finländsk regissör vann juryns stora pris i Cannes 2002 med Mannen utan minne? | 0) Renny Harlin / 1) Aku Louhimies / 2) Klaus Härö / 3) Aki Kaurismäki
+fil-0089 [Mumindalen] I vilket land producerades den animerade tv-serien I Mumindalen från 1990? | 0) Tyskland / 1) Sverige / 2) Japan / 3) USA
+fil-0090 [Inspelningsplatser] Vid vilken norsk klippa spelades scener till Mission: Impossible – Fallout in? | 0) Nordkap / 1) Preikestolen / 2) Kjeragbolten / 3) Trolltunga
+fil-0091 [Tecknat på tv] Vad heter familjen Simpsons spädbarn? | 0) Selma / 1) Maggie / 2) Patty / 3) Lisa
+fil-0092 [Tv-klassiker] Vilken av vännerna i tv-serien Vänner arbetar mest som massör? | 0) Joey / 1) Monica / 2) Rachel / 3) Phoebe
+fil-0093 [Dockor på tv] Vilket djur är Kermit, konferencier i Mupparna? | 0) En sköldpadda / 1) En padda / 2) En groda / 3) En ödla
+fil-0094 [Brittisk humor] Vad heter Mr. Beans nallebjörn? | 0) Teddy / 1) Bamse / 2) Winnie / 3) Paddington
+fil-0095 [Tv-dramatik] Vilket ämne undervisar Walter White i, i tv-serien Breaking Bad? | 0) Kemi / 1) Matematik / 2) Biologi / 3) Fysik
+fil-0096 [Tv-dramatik] På vilken fiktiv kontinent står Järntronen i Game of Thrones? | 0) Midgård / 1) Westeros / 2) Essos / 3) Narnia
+fil-0097 [Tv-mysterier] Vems mord utreder FBI-agenten Dale Cooper i Twin Peaks? | 0) Donna Hayward / 1) Shelly Johnson / 2) Audrey Horne / 3) Laura Palmer
+fil-0098 [Disneymagi] Vad heter Simbas farbror som tar makten i Lejonkungen? | 0) Rafiki / 1) Pumbaa / 2) Zazu / 3) Scar
+fil-0099 [Sagofigurer] Vad för slags varelse är Shrek? | 0) En drake / 1) En jätte / 2) Ett träsktroll / 3) En dvärg
+fil-0100 [Science fiction] Vad för slags varelse är Doktorn i Doctor Who? | 0) En vulcan / 1) En jediriddare / 2) En kryptonier / 3) En tidsherre
+fil-0101 [Mästaren] Vilken Hitchcockfilm vann Oscar för bästa film? | 0) Studie i brott / 1) Psycho / 2) Rebecca / 3) Fåglarna
+fil-0102 [Mästaren] Vilken Hitchcockfilm toppade 2012 British Film Institutes kritikeromröstning om världens bästa film? | 0) Psycho / 1) Vertigo / 2) Fåglarna / 3) Fönstret åt gården
+fil-0103 [Filmteknik] Vilken kamerateknik var Stanley Kubrick en av de första att använda, i The Shining från 1980? | 0) Cinemascope / 1) Steadicam / 2) Motion capture / 3) IMAX
+fil-0104 [Romaner på film] Vem skrev romanen som Stanley Kubricks A Clockwork Orange bygger på? | 0) Aldous Huxley / 1) Anthony Burgess / 2) Kingsley Amis / 3) George Orwell
+fil-0105 [Westernklassiker] Vilken filmgenre räknas Sergio Leone som pionjär för? | 0) Film noir / 1) Neorealism / 2) Giallo / 3) Spaghettiwestern
+fil-0106 [Westernklassiker] Vilken skådespelare blev stjärna genom Sergio Leones För en handfull dollar från 1964? | 0) Charles Bronson / 1) Clint Eastwood / 2) John Wayne / 3) Lee Van Cleef
+fil-0107 [Filmmusik] Vilken kompositör var klasskamrat med Sergio Leone i tredje klass? | 0) Luis Bacalov / 1) Nino Rota / 2) Ennio Morricone / 3) Riz Ortolani
+fil-0108 [Filmmusik] Vilken kompositör skrev det berömda tvåtonstemat till Steven Spielbergs Hajen från 1975? | 0) Jerry Goldsmith / 1) John Williams / 2) Hans Zimmer / 3) Bernard Herrmann
+fil-0109 [Maffiafilm] Vem spelar maffiabossen Vito Corleone i Gudfadern från 1972? | 0) Robert Duvall / 1) Al Pacino / 2) James Caan / 3) Marlon Brando
+fil-0110 [Tidsresor] Vilken bilmodell bygger Doc Brown om till en tidsmaskin i Tillbaka till framtiden? | 0) Ford Mustang / 1) Porsche 911 / 2) DeLorean / 3) Chevrolet Corvette
+fil-0111 [Tidsresor] Till vilket år hamnar Marty McFly i Tillbaka till framtiden från 1985? | 0) 1885 / 1) 1945 / 2) 1955 / 3) 1965
+fil-0112 [Mästaren] Vad heter motellet där Marion Crane tar in i Hitchcocks Psycho från 1960? | 0) Bates Motel / 1) Fairvale Inn / 2) Crane Motel / 3) Overlook Motel
+fil-0113 [Hollywoodklassiker] Vilken tidningsmagnat anses ha varit förebild för Charles Foster Kane i Citizen Kane? | 0) Joseph Pulitzer / 1) William Randolph Hearst / 2) Rupert Murdoch / 3) Henry Luce
+fil-0114 [Kultfilmer] Vem spelar Mia Wallace i Quentin Tarantinos Pulp Fiction? | 0) Rosanna Arquette / 1) Bridget Fonda / 2) Pam Grier / 3) Uma Thurman
+fil-0115 [Regissörer] Vem regisserade Forrest Gump från 1994? | 0) Rob Reiner / 1) Barry Levinson / 2) Ron Howard / 3) Robert Zemeckis
+fil-0116 [Tv-klassiker] Vad heter familjen Ewings ranch i tv-serien Dallas? | 0) Ponderosa / 1) High Chaparral / 2) Southfork / 3) Twin Pines
+fil-0117 [Tv-klassiker] Vem spelar kaptenen Hawkeye Pierce i tv-serien M*A*S*H? | 0) Mike Farrell / 1) Alan Alda / 2) Ted Danson / 3) Jamie Farr
+fil-0118 [Brittisk humor] Från vilket land kommer den hunsade kyparen Manuel i Pang i bygget? | 0) Italien / 1) Mexiko / 2) Spanien / 3) Portugal
+fil-0119 [Antiken på film] Vilken drottning spelar Elizabeth Taylor i den påkostade filmen från 1963? | 0) Boudicca / 1) Saba / 2) Nefertiti / 3) Kleopatra
+fil-0120 [Biografier på film] Vem spelar Muhammad Ali i filmen Ali från 2001? | 0) Cuba Gooding Jr. / 1) Jamie Foxx / 2) Will Smith / 3) Denzel Washington
+fil-0121 [Musikerliv] Vem spelar Freddie Mercury i filmen Bohemian Rhapsody från 2018? | 0) Taron Egerton / 1) Rami Malek / 2) Austin Butler / 3) Sacha Baron Cohen
+fil-0122 [Biografier på film] Vem spelar konstnären Frida Kahlo i filmen Frida från 2002? | 0) Salma Hayek / 1) Jennifer Lopez / 2) Eva Mendes / 3) Penélope Cruz
+fil-0123 [Midgård på film] Vem spelar Sam Gamgi i Peter Jacksons filmtrilogi om Härskarringen? | 0) Elijah Wood / 1) Sean Astin / 2) Dominic Monaghan / 3) Billy Boyd
+fil-0124 [Biografier på film] Vilken film från 2014 skildrar Alan Turings arbete med att knäcka Enigmakoden? | 0) A Beautiful Mind / 1) Hidden Figures / 2) The Imitation Game / 3) The Theory of Everything
+fil-0125 [Romaner på film] Vilken fransk regissör filmatiserade Ray Bradburys Fahrenheit 451 år 1966? | 0) Louis Malle / 1) Jean-Luc Godard / 2) François Truffaut / 3) Claude Chabrol
+fil-0126 [Antiken på film] Vem regisserade monumentalfilmen Ben-Hur från 1959? | 0) David Lean / 1) Stanley Kubrick / 2) William Wyler / 3) Cecil B. DeMille
+fil-0127 [Musikerliv] Vad heter Beatles första film, som hade premiär 1964? | 0) Let It Be / 1) A Hard Day's Night / 2) Help! / 3) Yellow Submarine
+fil-0128 [Djur på film] Vilken pingvinart har huvudrollerna i den animerade filmen Happy Feet från 2006? | 0) Humboldtpingvin / 1) Galápagospingvin / 2) Kejsarpingvin / 3) Kungspingvin
+fil-0129 [Pixarfigurer] Vilken leksak i Toy Story är övertygad om att han är en riktig rymdjägare? | 0) Buzz Lightyear / 1) Rex / 2) Mr. Potatishuvud / 3) Hamm
+fil-0130 [Inspelningsplatser] Vilken antik klippstad syns i Indiana Jones och det sista korståget från 1989? | 0) Persepolis / 1) Jerash / 2) Palmyra / 3) Petra
+fil-0131 [Svensk tv-historia] Var gjorde Bamse sin debut som titelfigur 1966? | 0) I tecknade filmer i tv / 1) I tidningen Allers / 2) I en bilderbok / 3) I en egen serietidning
+fil-0132 [Anime] I vilket land producerades den tecknade tv-serien om Nils Holgersson från 1980? | 0) Sverige / 1) Tyskland / 2) Frankrike / 3) Japan
+fil-0133 [Trollkarlar] Vem spelar Harry Potter i filmserien om trollkarlspojken? | 0) Daniel Radcliffe / 1) Eddie Redmayne / 2) Tom Felton / 3) Rupert Grint
+fil-0134 [Svenskar i Hollywood] Vilken svensk skådespelare spelar den sovjetiske boxaren Ivan Drago i Rocky IV från 1985? | 0) Peter Stormare / 1) Stellan Skarsgård / 2) Mikael Persbrandt / 3) Dolph Lundgren
+fil-0135 [Dansk film] Vilken dansk regissör gjorde den Oscarsbelönade filmen Druk från 2020? | 0) Thomas Vinterberg / 1) Lars von Trier / 2) Susanne Bier / 3) Bille August
+fil-0136 [Science fiction] Vilken färg har huden på Na'vi-folket i James Camerons Avatar? | 0) Grön / 1) Blå / 2) Grå / 3) Lila
+fil-0137 [Klassiska scener] Vilket monument ser Charlton Hestons rollfigur i slutet av Apornas planet från 1968? | 0) Eiffeltornet / 1) Frihetsgudinnan / 2) Big Ben / 3) Empire State Building
+fil-0138 [Superhjältar] Vilken av dessa skådespelare har spelat Stålmannen? | 0) Chris Evans / 1) Christian Bale / 2) Henry Cavill / 3) Andrew Garfield
+fil-0139 [Drömfabriken] I vilken stad ligger stadsdelen Hollywood? | 0) San Francisco / 1) Las Vegas / 2) San Diego / 3) Los Angeles
+fil-0140 [Oscarshistoria] Vilken sydkoreansk film blev 2020 den första icke-engelskspråkiga filmen att vinna Oscar för bästa film? | 0) Minari / 1) Parasite / 2) Oldboy / 3) Roma
+fil-0141 [Boxning på film] Vem skrev manus till och spelade huvudrollen i Rocky från 1976? | 0) Sylvester Stallone / 1) Robert De Niro / 2) Burt Reynolds / 3) Arnold Schwarzenegger
+fil-0142 [Filmstjärnor] Vilken filmstjärna föddes 1926 som Norma Jeane Mortenson? | 0) Grace Kelly / 1) Jayne Mansfield / 2) Rita Hayworth / 3) Marilyn Monroe
+fil-0143 [Julafton på tv] Vem är svensk berättarröst i Kalle Anka och hans vänner önskar god jul sedan starten 1960? | 0) Bengt Feldreich / 1) Arne Weise / 2) Bengt Grafström / 3) Lennart Hyland
+fil-0144 [Julafton på tv] Vilket inslag togs bort ur Kalle Anka och hans vänner önskar god jul 1982, vilket väckte stora protester? | 0) Tjuren Ferdinand / 1) Tomtens verkstad / 2) Askungen / 3) Lady och Lufsen
+fil-0145 [Rymdäventyr] Vad heter rymdskeppet i den ursprungliga tv-serien Star Trek från 1966? | 0) Galactica / 1) Nostromo / 2) USS Enterprise / 3) Millennium Falcon
+fil-0146 [Berömda repliker] Vilken skådespelare gjorde repliken "I'll be back" berömd i The Terminator från 1984? | 0) Sylvester Stallone / 1) Arnold Schwarzenegger / 2) Bruce Willis / 3) Jean-Claude Van Damme
+fil-0147 [Streamingsuccéer] Från vilket land kommer Netflix-serien Squid Game? | 0) Thailand / 1) Sydkorea / 2) Japan / 3) Kina
+fil-0148 [Barn-tv] Hur många Teletubbies finns det? | 0) Sex / 1) Fyra / 2) Tre / 3) Fem
+fil-0149 [Monster på film] Vilken skyskrapa klättrar King Kong upp på i filmen från 1933? | 0) Empire State Building / 1) Chrysler Building / 2) Woolworth Building / 3) Flatiron Building
+fil-0150 [Djur på film] Vilken hundras är filmhunden Lassie? | 0) Collie / 1) Golden retriever / 2) Schäfer / 3) Sankt bernhardshund
+fil-0151 [Äventyrsfilm] Vem spelar arkeologen Indiana Jones i Jakten på den försvunna skatten från 1981? | 0) Harrison Ford / 1) Michael Douglas / 2) Tom Selleck / 3) Kevin Costner
+fil-0152 [Julfilmer] Vem spelar Kevin, som lämnas ensam hemma över julen, i Ensam hemma från 1990? | 0) Jonathan Taylor Thomas / 1) Macaulay Culkin / 2) Haley Joel Osment / 3) Elijah Wood
+fil-0153 [Nordisk tv] Vilken post får Birgitte Nyborg i den danska tv-serien Borgen? | 0) Statsminister / 1) Utrikesminister / 2) Folketingets talman / 3) Justitieminister
+fil-0154 [Nordisk tv] I vilken stad utspelar sig den norska ungdomsserien Skam? | 0) Trondheim / 1) Bergen / 2) Stavanger / 3) Oslo
+fil-0155 [Regissörer] Vem regisserade Oppenheimer, som fick Oscar för bästa film 2024? | 0) Steven Spielberg / 1) Ridley Scott / 2) Christopher Nolan / 3) Denis Villeneuve
+fil-0156 [Musikaler] Vem spelar Sandy i filmmusikalen Grease från 1978? | 0) Stockard Channing / 1) Jamie Lee Curtis / 2) Debbie Harry / 3) Olivia Newton-John
+vrl-0001 [Asiens huvudstäder] Vad heter Sydkoreas huvudstad? | 0) Pyongyang / 1) Incheon / 2) Seoul / 3) Busan
+vrl-0002 [Asiens huvudstäder] Vad heter Filippinernas huvudstad? | 0) Davao / 1) Manila / 2) Jakarta / 3) Cebu
+vrl-0003 [Asiens huvudstäder] Vad heter Mongoliets huvudstad? | 0) Tasjkent / 1) Ulan Bator / 2) Almaty / 3) Bisjkek
+vrl-0004 [Asiens huvudstäder] Vad heter Laos huvudstad? | 0) Vientiane / 1) Luang Prabang / 2) Yangon / 3) Phnom Penh
+vrl-0005 [Bergsriken] Vad heter Nepals huvudstad? | 0) Pokhara / 1) Katmandu / 2) Thimphu / 3) Lhasa
+vrl-0006 [Asiens huvudstäder] Vad heter Indiens huvudstad? | 0) New Delhi / 1) Kolkata / 2) Mumbai / 3) Bangalore
+vrl-0007 [Asiens floder] Vilken flod rinner genom Bangkok? | 0) Salween / 1) Chao Phraya / 2) Irrawaddy / 3) Mekong
+vrl-0008 [Sund och farleder] Vilket sund skiljer Malackahalvön från Sumatra? | 0) Sundasundet / 1) Lomboksundet / 2) Taiwansundet / 3) Malackasundet
+vrl-0009 [Asiens floder] Vilken flod brukar kallas den kinesiska civilisationens vagga? | 0) Yangtze / 1) Pärlfloden / 2) Gula floden / 3) Mekong
+vrl-0010 [Stadsstater] Vilken stadsstat ligger vid Malackahalvöns sydspets? | 0) Brunei / 1) Hongkong / 2) Macao / 3) Singapore
+vrl-0011 [Namnens ursprung] Vilket djur syftar namnet Singapore på? | 0) Tiger / 1) Lejon / 2) Elefant / 3) Drake
+vrl-0012 [Gamla huvudstäder] Vilken stad var Japans huvudstad från 794 till 1868? | 0) Kamakura / 1) Kyoto / 2) Osaka / 3) Nara
+vrl-0013 [Bergsriken] Vilket kungadöme i Himalaya heter Druk Yul på det egna språket? | 0) Sikkim / 1) Nepal / 2) Bhutan / 3) Ladakh
+vrl-0014 [Sidenvägens städer] I vilket land ligger den gamla sidenvägsstaden Samarkand? | 0) Turkmenistan / 1) Uzbekistan / 2) Kirgizistan / 3) Tadzjikistan
+vrl-0015 [Asiens floder] Vilken flod mynnar i ett enormt delta i södra Vietnam? | 0) Irrawaddy / 1) Chao Phraya / 2) Röda floden / 3) Mekong
+vrl-0016 [Världens tak] Vilket bergsområde i Centralasien kallas världens tak? | 0) Altaj / 1) Hindukush / 2) Pamir / 3) Tian Shan
+vrl-0017 [Gamla namn] Vad hette Thailand tidigare? | 0) Siam / 1) Burma / 2) Annam / 3) Champa
+vrl-0018 [Kolonialtiden] Vilket land i Sydostasien koloniserades aldrig av någon europeisk makt? | 0) Myanmar / 1) Vietnam / 2) Kambodja / 3) Thailand
+vrl-0019 [Gamla namn] Vad hette Sri Lanka fram till 1972? | 0) Annam / 1) Ceylon / 2) Malabar / 3) Formosa
+vrl-0020 [Gamla namn] Vad heter den vietnamesiska stad som tidigare hette Saigon? | 0) Da Nang / 1) Ho Chi Minh-staden / 2) Hue / 3) Hanoi
+vrl-0021 [Asiens storstäder] Vilken är Pakistans största stad? | 0) Karachi / 1) Lahore / 2) Peshawar / 3) Islamabad
+vrl-0022 [Höga berg] I vilken bergskedja ligger K2? | 0) Pamir / 1) Himalaya / 2) Karakoram / 3) Hindukush
+vrl-0023 [Öar i Asien] Vilken religion har majoriteten av invånarna på Bali, till skillnad från Indonesien i övrigt? | 0) Buddhism / 1) Islam / 2) Hinduism / 3) Kristendom
+vrl-0024 [Bergsbestigare] Vem nådde toppen av Mount Everest tillsammans med Edmund Hillary 1953? | 0) Reinhold Messner / 1) Ang Rita / 2) Tenzing Norgay / 3) George Mallory
+vrl-0025 [Stora öar] Vilka två länder delar på ön Nya Guinea? | 0) Malaysia och Brunei / 1) Indonesien och Malaysia / 2) Indonesien och Papua Nya Guinea / 3) Australien och Papua Nya Guinea
+vrl-0026 [Kärlekens monument] Till minne av vem lät Shah Jahan uppföra Taj Mahal? | 0) Razia Sultana / 1) Nur Jahan / 2) Mumtaz Mahal / 3) Jodha Bai
+vrl-0027 [Tempelstäder] Åt vilken hinduisk gud helgades templet Angkor Wat? | 0) Shiva / 1) Vishnu / 2) Ganesha / 3) Brahma
+vrl-0028 [Afrikas huvudstäder] Vad heter Ghanas huvudstad? | 0) Kumasi / 1) Abidjan / 2) Lomé / 3) Accra
+vrl-0029 [Afrikas huvudstäder] Vad heter Senegals huvudstad? | 0) Banjul / 1) Dakar / 2) Bamako / 3) Conakry
+vrl-0030 [Afrikas huvudstäder] Vad heter Ugandas huvudstad? | 0) Entebbe / 1) Kigali / 2) Jinja / 3) Kampala
+vrl-0031 [Nordafrika] Vad heter Tunisiens huvudstad? | 0) Alger / 1) Tunis / 2) Tripoli / 3) Sfax
+vrl-0032 [Afrikas huvudstäder] Vad heter Zimbabwes huvudstad? | 0) Lusaka / 1) Harare / 2) Gaborone / 3) Bulawayo
+vrl-0033 [Afrikas huvudstäder] Vilket land har Ouagadougou som huvudstad? | 0) Mali / 1) Benin / 2) Niger / 3) Burkina Faso
+vrl-0034 [Nilen] I vilken stad flyter Vita och Blå Nilen samman? | 0) Kairo / 1) Juba / 2) Khartoum / 3) Assuan
+vrl-0035 [Nilen] Vid vilken sjö i Etiopien bildas Blå Nilen? | 0) Malawisjön / 1) Tanasjön / 2) Turkanasjön / 3) Victoriasjön
+vrl-0036 [Nilen] Vilken flod har Victoriasjön som källa? | 0) Blå Nilen / 1) Vita Nilen / 2) Zambezi / 3) Kongofloden
+vrl-0037 [Vattenfall] Vilket vattenfall kallas på lozi Mosi-oa-Tunya, den dundrande röken? | 0) Murchisonfallen / 1) Tugelafallen / 2) Kalambofallen / 3) Victoriafallen
+vrl-0038 [Afrikas städer] I vilken stad har Afrikanska unionen sitt säte? | 0) Kairo / 1) Nairobi / 2) Addis Abeba / 3) Johannesburg
+vrl-0039 [Afrikas städer] Vilken är Nigerias största stad? | 0) Abuja / 1) Kano / 2) Lagos / 3) Ibadan
+vrl-0040 [Afrikas historia] Vilket år blev Nelson Mandela Sydafrikas president? | 0) 1990 / 1) 1989 / 2) 1999 / 3) 1994
+vrl-0041 [Afrikas historia] Vilken sydafrikansk president beordrade Nelson Mandelas frigivning 1990? | 0) P.W. Botha / 1) Thabo Mbeki / 2) F.W. de Klerk / 3) Jacob Zuma
+vrl-0042 [Kolonialtiden] Vilket år blev Algeriet självständigt från Frankrike? | 0) 1954 / 1) 1962 / 2) 1968 / 3) 1956
+vrl-0043 [Upptäcktsresor] Vilken journalist fann den saknade upptäcktsresanden David Livingstone 1871? | 0) Richard Burton / 1) John Hanning Speke / 2) Henry Morton Stanley / 3) Cecil Rhodes
+vrl-0044 [Faraonernas land] Vilken farao lät uppföra templen i Abu Simbel? | 0) Tutankhamon / 1) Cheops / 2) Akhenaton / 3) Ramses II
+vrl-0045 [Faraonernas land] Vem var drottning och hustru till farao Akhenaton? | 0) Nefertari / 1) Hatshepsut / 2) Nefertiti / 3) Kleopatra
+vrl-0046 [Faraonernas land] Vilken dynasti tillhörde Egyptens drottning Kleopatra VII? | 0) Ramessiderna / 1) Seleukiderna / 2) Akemeniderna / 3) Ptolemeerna
+vrl-0047 [Antikens underverk] Utanför vilken stad låg antikens fyrtorn på Faros? | 0) Alexandria / 1) Rhodos / 2) Kairo / 3) Karthago
+vrl-0048 [Antikens underverk] I vilken stad sägs de hängande trädgårdarna, ett av världens sju underverk, ha legat? | 0) Ur / 1) Nineve / 2) Babylon / 3) Persepolis
+vrl-0049 [Mesopotamien] Mellan vilka två floder låg Mesopotamien? | 0) Eufrat och Tigris / 1) Nilen och Jordan / 2) Indus och Ganges / 3) Oxus och Jaxartes
+vrl-0050 [Forntida skrift] Vilket språk står, vid sidan av egyptiska, på Rosettestenen? | 0) Grekiska / 1) Arameiska / 2) Latin / 3) Hebreiska
+vrl-0051 [Inkariket] Vilken stad var inkarikets huvudstad? | 0) Cusco / 1) Cajamarca / 2) Lima / 3) Quito
+vrl-0052 [Aztekerna] Vilken aztekisk härskare sände gåvor till Hernán Cortés när denne kom till Mexiko? | 0) Tízoc / 1) Nezahualcóyotl / 2) Moctezuma II / 3) Itzcóatl
+vrl-0053 [Inkariket] Vilken inkahärskare tog Francisco Pizarro som gisslan 1532? | 0) Huáscar / 1) Atahualpa / 2) Manco Cápac / 3) Pachacútec
+vrl-0054 [Conquistadorer] Vilken stad grundades av conquistadoren Francisco Pizarro? | 0) Cusco / 1) Quito / 2) Bogotá / 3) Lima
+vrl-0055 [Latinamerikas historia] Vem ledde den regering som tog makten på Kuba efter revolutionen 1959? | 0) Augusto Pinochet / 1) Fulgencio Batista / 2) Fidel Castro / 3) Hugo Chávez
+vrl-0056 [Karibien] Vad heter Kubas huvudstad? | 0) San Juan / 1) Santo Domingo / 2) Santiago de Cuba / 3) Havanna
+vrl-0057 [Latinamerikas historia] Från vilket land blev Brasilien självständigt 1822? | 0) Spanien / 1) Nederländerna / 2) Portugal / 3) Frankrike
+vrl-0058 [Gamla huvudstäder] Vilken stad var Brasiliens huvudstad fram till 1960, då Brasília tog över? | 0) Rio de Janeiro / 1) Salvador / 2) São Paulo / 3) Belo Horizonte
+vrl-0059 [Officiella språk] Vilket land i Sydamerika har nederländska som officiellt språk? | 0) Uruguay / 1) Guyana / 2) Paraguay / 3) Surinam
+vrl-0060 [Kanaler] Vilket år öppnades Panamakanalen? | 0) 1914 / 1) 1903 / 2) 1920 / 3) 1898
+vrl-0061 [Mayafolket] Vad kallade aztekerna den befjädrade ormguden, som mayafolket kallade Kukulkan? | 0) Huitzilopochtli / 1) Tezcatlipoca / 2) Tlaloc / 3) Quetzalcóatl
+vrl-0062 [Inkariket] Vilken historiker från Yale gjorde inkastaden Machu Picchu känd för omvärlden? | 0) Heinrich Schliemann / 1) Arthur Evans / 2) Howard Carter / 3) Hiram Bingham
+vrl-0063 [Mystiska statyer] Vad kallas de stora stenstatyerna på Påskön? | 0) Totem / 1) Marae / 2) Moai / 3) Tiki
+vrl-0064 [Upptäcktsresor] I vilket nuvarande land dog Ferdinand Magellan 1521? | 0) Chile / 1) Filippinerna / 2) Brasilien / 3) Indonesien
+vrl-0065 [Söderhavets historia] På vilken ö dog upptäcktsresanden James Cook 1779? | 0) Tahiti / 1) Tonga / 2) Hawaii / 3) Tasmanien
+vrl-0066 [Down Under] Vilken är Nya Zeelands största stad? | 0) Christchurch / 1) Dunedin / 2) Wellington / 3) Auckland
+vrl-0067 [Australiens historia] Vilka två städer rivaliserade om att bli Australiens huvudstad innan Canberra valdes? | 0) Perth och Adelaide / 1) Sydney och Brisbane / 2) Melbourne och Adelaide / 3) Sydney och Melbourne
+vrl-0068 [Kolonialtiden] Vilket år lämnade Storbritannien över Hongkong till Kina? | 0) 1949 / 1) 1984 / 2) 1999 / 3) 1997
+vrl-0069 [Kolonialtiden] I samband med vilket krig blev Hongkong brittiskt? | 0) Boxarupproret / 1) Krimkriget / 2) Första opiumkriget / 3) Sjuårskriget
+vrl-0070 [Asiens historia] Vem utropade Folkrepubliken Kina 1949? | 0) Chiang Kai-shek / 1) Sun Yat-sen / 2) Mao Zedong / 3) Deng Xiaoping
+vrl-0071 [Kinas dynastier] Vilken kinesisk dynasti grundades av Khubilai khan? | 0) Mingdynastin / 1) Qingdynastin / 2) Songdynastin / 3) Yuandynastin
+vrl-0072 [Kinas dynastier] Vem var Kinas förste kejsare? | 0) Han Wudi / 1) Qin Shi Huangdi / 2) Puyi / 3) Kangxi
+vrl-0073 [Kinas dynastier] Under vilka två dynastier användes Förbjudna staden av det kejserliga hovet? | 0) Song och Yuan / 1) Ming och Qing / 2) Han och Tang / 3) Qin och Han
+vrl-0074 [Samurajernas Japan] Vilken titel bar de härskare som i praktiken styrde Japan under Tokugawatiden? | 0) Mikado / 1) Samuraj / 2) Shogun / 3) Daimyo
+vrl-0075 [Gamla namn] Vad hette Tokyo innan staden fick sitt nuvarande namn 1868? | 0) Nara / 1) Kamakura / 2) Edo / 3) Heian
+vrl-0076 [Koreas historia] Vilken breddgrad bestämdes 1945 som gräns mellan ockupationszonerna i Korea? | 0) 45:e breddgraden / 1) 17:e breddgraden / 2) 38:e breddgraden / 3) 49:e breddgraden
+vrl-0077 [Koreas historia] Vilket år ingicks vapenstilleståndet i Koreakriget? | 0) 1951 / 1) 1957 / 2) 1955 / 3) 1953
+vrl-0078 [Indiens historia] Vilken ny stat bildades när Brittiska Indien delades 1947? | 0) Burma / 1) Bangladesh / 2) Pakistan / 3) Sri Lanka
+vrl-0079 [Handelsvägar] Vad kallas det nätverk av handelsvägar som förband Kina och Europa genom Centralasien? | 0) Kryddvägen / 1) Sidenvägen / 2) Rökelsevägen / 3) Bärnstensvägen
+vrl-0080 [Korstågen] Vilken stad ville man vinna kontroll över med det första korståget 1095–1099? | 0) Antiochia / 1) Jerusalem / 2) Damaskus / 3) Konstantinopel
+vrl-0081 [Islam] Mot vilken stad vänder sig muslimer när de ber? | 0) Jerusalem / 1) Mecka / 2) Kairo / 3) Medina
+vrl-0082 [Islam] Till vilken stad flydde Muhammed från Mecka med sina anhängare? | 0) Jerusalem / 1) Medina / 2) Damaskus / 3) Bagdad
+vrl-0083 [Tideräkningar] Vilket år räknas den islamiska tideräkningen från? | 0) 632 / 1) 610 / 2) 570 / 3) 622
+vrl-0084 [Pilgrimsfärder] Vad kallas pilgrimsfärden till Mecka, som varje frisk vuxen muslim som har råd bör göra? | 0) Zakat / 1) Hajj / 2) Salat / 3) Sawm
+vrl-0085 [Högtider] Under vilken månad i det islamiska året fastar muslimer? | 0) Shawwal / 1) Rajab / 2) Ramadan / 3) Muharram
+vrl-0086 [Heliga platser] Vad heter den stora helgedomen i Mecka? | 0) Kaba / 1) Klippdomen / 2) Al-Aqsa / 3) Blå moskén
+vrl-0087 [Heliga platser] Vilken stad räknas som islams tredje heligaste, efter Mecka och Medina? | 0) Istanbul / 1) Kairo / 2) Jerusalem / 3) Damaskus
+vrl-0088 [Buddhismen] Vad hette den man som blev känd som Buddha? | 0) Mahavira / 1) Nagarjuna / 2) Bodhidharma / 3) Siddharta Gautama
+vrl-0089 [Heliga platser] I vilket nuvarande land ligger Lumbini, där buddhismen har sitt ursprung? | 0) Nepal / 1) Sri Lanka / 2) Indien / 3) Bhutan
+vrl-0090 [Buddhismen] Under vilket slags träd mediterade Buddha när han nådde upplysning enligt traditionen? | 0) Salträd / 1) Kokospalm / 2) Bodhiträd / 3) Mangoträd
+vrl-0091 [Buddhismen] I vad brukar buddhismens grundläggande lära sammanfattas? | 0) De fem pelarna / 1) De sju dygderna / 2) De tio budorden / 3) De fyra ädla sanningarna
+vrl-0092 [Forntida Indien] Vilken kung i Mauryariket antog buddhismen och spred den i sitt rike? | 0) Akbar / 1) Ashoka / 2) Chandragupta Maurya / 3) Harsha
+vrl-0093 [Gudar och gudinnor] Vilken hinduisk gud framställs som Skaparen, vid sidan av Vishnu och Shiva? | 0) Brahma / 1) Ganesha / 2) Krishna / 3) Indra
+vrl-0094 [Gudar och gudinnor] Vilka är guden Vishnus två viktigaste avatarer? | 0) Ganesha och Hanuman / 1) Indra och Agni / 2) Shiva och Brahma / 3) Rama och Krishna
+vrl-0095 [Heliga skrifter] Vad kallas hinduismens viktigaste och äldsta heliga texter? | 0) Tripitaka / 1) Talmud / 2) Avesta / 3) Vedaskrifterna
+vrl-0096 [Heliga skrifter] Vad kallas de fem Moseböckerna inom judendomen? | 0) Kabbala / 1) Talmud / 2) Mishna / 3) Tora
+vrl-0097 [Heliga platser] På vilket berg tog Mose emot de tio budorden enligt Bibeln? | 0) Karmel / 1) Golgata / 2) Ararat / 3) Sinai
+vrl-0098 [Högtider] Vilken judisk högtid varar i åtta dagar, med ett nytt ljus tänt varje kväll? | 0) Purim / 1) Sukkot / 2) Chanukka / 3) Pesach
+vrl-0099 [Högtider] Vad heter den högtid då judar firar nyår? | 0) Sukkot / 1) Rosh ha-Shanah / 2) Jom kippur / 3) Purim
+vrl-0100 [Världsreligioner] Vem grundade sikhismen? | 0) Kabir / 1) Guru Gobind Singh / 2) Mahavira / 3) Guru Nanak
+vrl-0101 [Heliga platser] I vilken indisk stad ligger sikhernas Gyllene templet? | 0) Varanasi / 1) Agra / 2) Amritsar / 3) Jaipur
+vrl-0102 [Heliga skrifter] Vad heter sikhernas heliga skrift? | 0) Adi Granth / 1) Avesta / 2) Bhagavad Gita / 3) Tripitaka
+vrl-0103 [Stjärnskådare] Vem upptäckte planeten Uranus år 1781? | 0) Galileo Galilei / 1) Johann Galle / 2) William Herschel / 3) Edmond Halley
+vrl-0104 [Medicinens historia] Vilken grek kallas läkekonstens fader? | 0) Galenos / 1) Herofilos / 2) Aristoteles / 3) Hippokrates
+vrl-0105 [Ur matteboken] Vem presenterade 1994 det första giltiga beviset för Fermats stora sats? | 0) Terence Tao / 1) Andrew Wiles / 2) John Nash / 3) Grigorij Perelman
+vrl-0106 [Ur matteboken] Vilken tysk matematiker delar äran med Isaac Newton för infinitesimalkalkylen? | 0) Leonhard Euler / 1) Carl Friedrich Gauss / 2) Johannes Kepler / 3) Gottfried Wilhelm Leibniz
+vrl-0107 [Fysikens giganter] I vilken italiensk stad föddes Galileo Galilei? | 0) Pisa / 1) Venedig / 2) Florens / 3) Padua
+vrl-0108 [Fysikens giganter] I vilket land föddes fysikern Ernest Rutherford? | 0) Kanada / 1) Australien / 2) Storbritannien / 3) Nya Zeeland
+vrl-0109 [Strålning] Vilken fransk fysiker upptäckte radioaktiviteten, som makarna Curie sedan forskade om? | 0) Henri Becquerel / 1) Paul Langevin / 2) André-Marie Ampère / 3) Antoine Lavoisier
+vrl-0110 [Datorhistoria] Vilken poet var far till matematikern Ada Lovelace? | 0) William Wordsworth / 1) Percy Bysshe Shelley / 2) Lord Byron / 3) John Keats
+vrl-0111 [Ur matteboken] Vilken grekisk matematiker visade att det finns oändligt många primtal? | 0) Pythagoras / 1) Euklides / 2) Arkimedes / 3) Eratosthenes
+vrl-0112 [Ur matteboken] I vilket land uppfanns det siffersystem som vi kallar arabiska siffror? | 0) Egypten / 1) Indien / 2) Grekland / 3) Irak
+vrl-0113 [Uppfinnare] Vilken uppfinnare kallades Trollkarlen från Menlo Park? | 0) Alexander Graham Bell / 1) Thomas Edison / 2) George Westinghouse / 3) Nikola Tesla
+vrl-0114 [Fysikens experiment] Vad var Foucaults pendel tänkt att visa? | 0) Att tyngdkraften är konstant / 1) Att jorden är rund / 2) Att ljuset har en hastighet / 3) Att jorden roterar
+vrl-0115 [Nobelpriset] Vem fick Nobelpriset 1923 tillsammans med John Macleod för upptäckten av insulin? | 0) Frederick Banting / 1) Joseph von Mering / 2) Charles Best / 3) Paul Langerhans
+vrl-0116 [Stjärnskådare] Vilken form har planetbanorna enligt Keplers första lag? | 0) Paraboler / 1) Ellipser / 2) Spiraler / 3) Cirklar
