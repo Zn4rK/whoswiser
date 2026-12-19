@@ -1,4 +1,4 @@
-# Brief: writing sourced quiz questions (Swedish, "Vem vet mest" style)
+# Writing sourced Swedish questions for Who’s Wiser?
 
 You write questions for a Swedish general-knowledge quiz duel game. Every question must be backed by a reliable source that a script can verify. Work in /home/claude/quiz/proto/questions. Work autonomously; do not ask questions; do not touch files other than your own output file.
 
@@ -36,7 +36,8 @@ python3 tools/wiki.py check parts/<slug>.jsonl            # validate your whole 
 Your file must pass `check` with 0 failing before you finish. Fix or delete failing items; never weaken the evidence rule.
 
 ## What makes a good question here
-- Style of the Swedish TV quiz "Vem vet mest": short, crisp, general knowledge, a broad mix of everyday and bookish facts, satisfying "aha" when you see the answer. Write every question yourself from encyclopedic facts. Never copy or paraphrase questions from TV shows, quiz books, quiz websites or other apps.
+- Keep each question short and easy to read aloud. Mix everyday knowledge with surprising facts from across the categories. Aim for a satisfying moment of recognition when the answer appears. Write every question yourself from encyclopedic facts. Never copy or paraphrase questions from TV shows, quiz books, quiz websites or other apps.
+- Use Who’s Wiser? as the game’s name. Mention other quiz titles only when identifying the actual show in a trivia question, answer or source.
 - Four plausible options: same type and similar length (four cities, four years, four composers), all realistic for the question, none silly. A good distractor is something people actually confuse with the answer (Sydney for Canberra, Vättern for Vänern).
 - Exactly one option may be defensible. Before writing a question, make sure every distractor is clearly wrong, also for "which of these…" questions. Avoid questions whose answer depends on a definition dispute (e.g. "Bern is not de jure a capital") unless the wording handles it.
 - Timeless: no "current" office holders, reigning champions, latest records, ages, populations, prices, or anything likely to change. If a fact is tied to a moment, state the year in the question ("Vem vann … 1994?").
