@@ -1,48 +1,13 @@
 import { defineKeyframes, defineTokens } from "@pandacss/dev";
 
 export const colors = defineTokens.colors({
-  gold: {
-    value: "#ffcf4a"
-  },
-  cream: {
-    value: "#fff9ef"
-  },
-  plum: {
-    value: "#211941"
-  },
-  mint: {
-    value: "#52e2b4"
-  },
-  violet: {
-    value: "#6842ed"
-  },
-  coral: {
-    value: "#ff756b"
-  },
-  ink: {
-    value: "#17123a"
-  },
-  dusk: {
-    value: "#231b55"
-  },
-  haze: {
-    value: "#342a78"
-  },
-  mist: {
-    value: "#b9b2e8"
-  },
-  paper: {
-    value: "#fbf9ff"
-  },
-  sun: {
-    value: "#ffc531"
-  },
-  right: {
-    value: "#12b886"
-  },
-  wrong: {
-    value: "#f2456b"
-  }
+  gold: { value: "#ffcf4a" },
+  cream: { value: "#fff9ef" },
+  plum: { value: "#211941" },
+  mint: { value: "#52e2b4" },
+  violet: { value: "#6842ed" },
+  coral: { value: "#ff756b" },
+  ink: { value: "#17123a" }
 });
 
 export const keyframes = defineKeyframes({
@@ -58,46 +23,6 @@ export const keyframes = defineKeyframes({
     },
     "60%": {
       scale: "1.07"
-    }
-  },
-  "screen-out": {
-    to: {
-      opacity: "0",
-      transform: "translateX(-9%) scale(0.97)"
-    }
-  },
-  "screen-in": {
-    from: {
-      opacity: "0",
-      transform: "translateX(14%)"
-    }
-  },
-  "screen-out-back": {
-    to: {
-      opacity: "0",
-      transform: "translateX(14%)"
-    }
-  },
-  "screen-in-back": {
-    from: {
-      opacity: "0",
-      transform: "translateX(-9%) scale(0.97)"
-    }
-  },
-  "fly-in": {
-    from: {
-      transform: "translateY(28px) rotate(14deg) scale(.6)",
-      opacity: "0"
-    }
-  },
-  dot: {
-    "0%, 60%, 100%": {
-      transform: "none",
-      opacity: "0.4"
-    },
-    "30%": {
-      transform: "translateY(-5px)",
-      opacity: "1"
     }
   },
   "sofa-drift": {

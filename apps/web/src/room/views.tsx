@@ -10,8 +10,8 @@ export const Back = () => <a className="sofa-link" href="/">Till {APP_NAME}</a>;
 export const Intro = ({ children }: { children: ReactNode }) =>
   <section className="sofa-intro">{mascot()}<Title />{children}</section>;
 
-export function Entry({ label, submit, send, initial, code = false }: {
-  label: string; submit: string; send: (text: string) => void; initial?: string; code?: boolean;
+export function Entry({ label, submit, send, initial, code = false, pending = false }: {
+  label: string; submit: string; send: (text: string) => void; initial?: string; code?: boolean; pending?: boolean;
 }) {
   const [value, setValue] = useState(initial ?? "");
   return <form className="sofa-form" onSubmit={event => {
@@ -19,9 +19,9 @@ export function Entry({ label, submit, send, initial, code = false }: {
     if (value.trim()) send(value.trim());
   }}>
     <label htmlFor="entry" id="name-heading">{label}</label>
-    <input id="entry" type="text" required maxLength={code ? 6 : 16} autoComplete="off" autoCapitalize={code ? "characters" : "words"}
+    <input id="entry" type="text" required disabled={pending} maxLength={code ? 6 : 16} autoComplete="off" autoCapitalize={code ? "characters" : "words"}
       value={value} onChange={event => setValue(code ? event.target.value.toUpperCase() : event.target.value)} />
-    <button className="sofa-cta" disabled={!value.trim()}>{submit}</button>
+    <button className="sofa-cta" disabled={pending || !value.trim()}>{submit}</button>
   </form>;
 }
 

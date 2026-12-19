@@ -7,6 +7,7 @@ interface ConnectionOptions {
   show: (view: RoomView) => void;
   notice: (message: string) => void;
   expired: () => void;
+  unauthorized?: () => void;
   removed: (kicked: boolean) => void;
 }
 
@@ -24,7 +25,7 @@ function awaitingVote(view: RoomView, move: Extract<Move, { type: "vote" }>) {
  * Never poll a healthy socket. After a disconnect, reconcile pending moves
  * against the next snapshot. An indexed move can never affect another question.
  */
-export function connectRoom({ code, token, ticket, show, notice, expired, removed }: ConnectionOptions) {
+export function connectRoom({ code, token, ticket, show, notice, expired, unauthorized, removed }: ConnectionOptions) {
   const role = ticket ? "guest" : token ? "host" : "display";
   const path = "/api/rooms/" + code;
   const url = location.origin.replace(/^http/, "ws") + path + "/ws?role=" + role;
@@ -115,7 +116,11 @@ export function connectRoom({ code, token, ticket, show, notice, expired, remove
       pending = undefined;
       clearTimeout(watchdog);
       if (error.code === "not_found") { stop(); expired(); }
-      else if (error.code === "unauthorized") { stop(); notice("Du behöver behörighet för att styra rummet."); }
+      else if (error.code === "unauthorized") {
+        stop();
+        if (unauthorized) unauthorized();
+        else notice("Du behöver behörighet för att styra rummet.");
+      }
       else if (move?.type === "join") notice(error.message);
       else if (move?.type === "vote" && error.code === "bad_request") notice("Välj upp till tre ämnen eller Blandat och kontrollera antalet frågor.");
       else reconnect();

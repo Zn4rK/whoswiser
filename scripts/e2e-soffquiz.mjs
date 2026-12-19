@@ -77,6 +77,15 @@ async function stressTV(page) {
 async function cast(receiver, code, sender) {
   // Exercise the real receiver page and message listener without a physical Chromecast.
   await receiver.addInitScript(() => {
+    // A sender may repeat the room code before the display gets its first frame.
+    const NativeSocket = window.WebSocket;
+    window.WebSocket = class extends NativeSocket {
+      constructor(url, protocols) {
+        super(url, protocols);
+        const code = new URL(url).pathname.split("/")[3];
+        queueMicrotask(() => window.onRoom.handler({ data: { code } }));
+      }
+    };
     window.effects = 0;
     window.locks = 0;
     window.saver = [];
@@ -279,16 +288,21 @@ async function play(browser) {
     return categories[0];
   };
 
-  // Use browser fetch so the host signup is included in the HTTP counters.
-  await host.goto("/host");
-  await host.evaluate(async () => {
-    const response = await fetch("/api/users", {
-      method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ name: "Värd" }),
-    });
-    if (!response.ok) throw new Error("Signup failed " + response.status);
-    localStorage.setItem("whoswiser:token", (await response.json()).token);
-  });
-  await host.reload();
+  await host.goto("/join/abc45");
+  const invitation = host.getByRole("link", { name: "Öppna i appen" });
+  assert.equal(await invitation.getAttribute("href"), "whoswiser://join/ABC45");
+  await shot(host, "invite");
+  await host.goto("/pool");
+  await host.getByRole("textbox", { name: "Rumskod" }).waitFor();
+  assert.equal(host.url(), base + "/", "retired browser games return to the room entrance");
+  assert.deepEqual(http, [], "no API calls for invitations or the landing page");
+  await shot(host, "landing");
+  await tv.goto("/");
+  await tv.getByRole("textbox", { name: "Rumskod" }).waitFor();
+  await tv.evaluate(() => document.fonts.ready);
+  await shot(tv, "desktop");
+  await host.getByRole("link", { name: "Starta quiz" }).click();
+  await host.getByRole("textbox", { name: "Vad heter du?" }).fill("Värd");
   await host.getByText("Skapa rum").click();
   const code = await host.locator(".sofa-invite strong").innerText();
   assert.match(code, /^[A-HJKMNP-Z2-9]{6}$/);
@@ -304,7 +318,17 @@ async function play(browser) {
   await tv.locator(".sofa-guests").getByText("Alex").waitFor();
 
   for (const [page, name] of guests) {
-    await page.goto(link);
+    if (page === otto) {
+      await page.goto("/");
+      await page.evaluate(code => localStorage.setItem("whoswiser:guest:" + code, "corrupt"), code);
+      const input = page.getByRole("textbox", { name: "Rumskod" });
+      await input.fill("AB");
+      await page.getByText("Gå med i quizet").click();
+      await page.getByRole("alert").waitFor();
+      await input.fill(code.toLowerCase());
+      await page.getByText("Gå med i quizet").click();
+      await page.waitForURL(link);
+    } else await page.goto(link);
     await page.getByLabel("Vad heter du?").fill(name);
     if (page === mira) await shot(page, "join");
     await page.getByText("Hoppa in").click();

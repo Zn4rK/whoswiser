@@ -1,7 +1,6 @@
 /**
- * The duel rules as pure functions over a JSON-serialisable state. The Worker's
- * DuelDO and the browser's LocalBackend both run this file, so the demo and the
- * server can't drift apart. Functions mutate `state`; callers persist it.
+ * The duel rules operate on JSON-serialisable state. The functions update it
+ * in place and the Worker's DuelDO persists it between turns.
  */
 import { canonicalCategory } from "./categories";
 import { DUEL_ROUNDS, QUESTIONS_PER_ROUND, TURN_TIME_MS } from "./config";

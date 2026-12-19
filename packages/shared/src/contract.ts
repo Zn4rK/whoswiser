@@ -101,7 +101,7 @@ export const QuestionStatsViewSchema = z.object({
   correctShare: z.number().nullable(),
   /** Calibrated from real answers, seeded from the writer's estimate. */
   difficulty: DifficultyLabelSchema,
-  /** True only in the local demo backend. */
+  /** The Worker returns false for live player data. */
   simulated: z.boolean(),
 });
 export type QuestionStatsView = z.infer<typeof QuestionStatsViewSchema>;
@@ -193,7 +193,7 @@ export const PoolResultSchema = z.object({
   /** distribution[n] = players with exactly n right. */
   distribution: z.array(z.number().int()),
   questions: z.array(PoolQuestionResultSchema),
-  /** True only in the local demo backend, where the other players are generated. */
+  /** The Worker returns false for live player data. */
   simulated: z.boolean(),
 });
 export type PoolResult = z.infer<typeof PoolResultSchema>;
@@ -241,7 +241,7 @@ export const ProfileViewSchema = z.object({
   weakest: z.string().nullable(),
   /** Swedish/Nordic questions against the rest. */
   scopes: z.object({ local: Tally, global: Tally }),
-  /** True only in the local demo backend, where the comparison is generated. */
+  /** The Worker returns false for live player data. */
   simulated: z.boolean(),
 });
 export type ProfileView = z.infer<typeof ProfileViewSchema>;

@@ -1,105 +1,43 @@
-# @whoswiser/web
+# Who’s Wiser? on the web
 
-The playable prototype: Vite + TypeScript, portrait phone first (390 × 844).
+[whoswiser.com](https://whoswiser.com) is the room entrance for Soffquiz. A guest can
+join with a code or a QR link and play without an account. Duels, Mot alla and profiles
+live in the [Android](../android/README.md) and [iOS](../ios/README.md) apps.
 
-## No framework
+![Soffquiz room entrance](../../screens/soffquiz.png)
 
-The interface is vanilla TypeScript with a 40-line element helper (`ui/dom.ts`) and the
-Web Animations API (`ui/motion.ts`). The reasons:
+## Routes
 
-- The signature of the game is choreography: topic lands, settles into the header, the
-  question and answers follow, the clock starts on the server's cue. That is imperative,
-  awaited animation code in any framework; a reactive layer would only sit in the way.
-- Screens are small and rebuilt on navigation, so there is no state to reconcile.
-- Android, iOS and the browser implement the same API contract with their own UI.
+| Path | Behavior |
+| --- | --- |
+| `/` | Enter a room code, start a quiz or open the TV display |
+| `/play`, `/play/:code` | Guest entry and voting, questions, answers and results |
+| `/host`, `/host/:code` | Create or resume a room on the same browser and control the TV |
+| `/tv`, `/tv/:code` | Large-screen display with a QR code and live updates |
+| `/cast` | Web Receiver for Google Cast application `DF92C4B2` |
+| `/join/:code` | Validate a duel code locally and offer `whoswiser://join/:code` plus a copy button |
 
-## Soffquiz
+The landing and invitation screens make no game API requests. A first-time host gets
+a session when submitting a name. Returning hosts reuse it. Each guest gets a random
+ticket stored per room. Neither the host token nor that ticket appears in the URL or
+QR code. The receiver only gets a room code and a sound preference.
 
-The online build loads `src/room/` on demand. The host at `/host` needs a player
-session. The guest controller at `/play/CODE` and TV at `/tv/CODE`
-connect directly to the same origin. Guests store a ticket per room so they can reload
-without losing an answer. The QR image is generated locally. A hibernating WebSocket
-carries commands and updates. The host can play on that same socket. Guests and TV
-stay connected on the podium for the next game. Votes are sent only when saved.
+## Development
 
-The Custom Web Receiver at `/cast` listens for a room code on
-`urn:x-cast:com.whoswiser.room`. The hosted game uses Cast ID `DF92C4B2`.
-The optional `sound` flag controls short Web Audio effects generated on the receiver.
-The TV requests a screen wake lock during activity, releases it at the podium or after
-five idle minutes, and reacquires it on return or new activity when supported.
-Receiver permissions, autoplay and TV power settings vary by device.
-Set `VITE_CAST_APP_ID` at build time for another registered origin. See the [setup guide](../../README.md#play-soffquiz).
+From the repository root, run `npm ci`, `npm run build` and `npm run dev:worker`.
+Open [the local entrance](http://127.0.0.1:8787/) or run `npm run dev` in a second
+terminal for Vite with HTTP and WebSocket proxying. Use separate browser profiles for
+test guests. See [the full guide](../../README.md) for native hosting and deployment.
 
-## Backends
-
-`backend/types.ts` defines `Backend`, the client's whole view of the server.
-
-| Implementation | Used when | What it does |
-| --- | --- | --- |
-| `RemoteBackend` | default | one method per endpoint; WebSocket (with reconnect) for an open duel, polling for the home list |
-| `LocalBackend` | demo build, `VITE_BACKEND=local`, or `?backend=local` in dev | runs the shared rules in the browser, saves to localStorage (memory fallback), simulates a friend, the pool field, the per-question statistics and the profile comparison |
-
-`VITE_API_URL` points `RemoteBackend` at another origin. The local backend needs the
-question bank with its answers, so it is imported dynamically behind a build-time
-condition: the production bundle never contains the bank.
-
-For duel and pool answers, `RemoteBackend` requests `application/x-ndjson`.
-The first line supplies the verdict. The optional second line adds statistics to
-that question while it remains visible. The client also accepts a single JSON
-response. The offline backend returns the verdict and statistics together.
-
-## Builds
-
-```sh
-npm run dev -w @whoswiser/web     # Vite dev server; /api is proxied to localhost:8787
-npm run build -w @whoswiser/web   # dist/ (served by the Worker) and dist-demo/index.html
-npm test -w @whoswiser/web        # local games, simulation and streamed answer handling
-```
-
-`dist-demo/index.html` is a single file with scripts, styles and fonts inlined. It makes
-no network requests and works from `file://`.
-
-## Design notes
-
-- **Stage colours.** Each category lights the question screen in its own colour. Picking a
-  category, or moving to the next question in "Mot alla", floods the new colour from under the thumb.
-- **Topic reveal.** The topic is set word by word in large condensed type, alone on the
-  stage, then shrinks into the header while the question arrives. Line breaks are frozen
-  so the large and the small rendering wrap identically. The reveal fits inside
-  the server's intro, and a resumed question goes straight to its remaining time.
-- **Type.** Bricolage Grotesque (condensed, heavy) for display, Familjen Grotesk for text.
-  Both are bundled from Fontsource.
-- **Touch.** Buttons have a solid lower edge that compresses when pressed. Light haptics
-  through `navigator.vibrate` where the browser supports it.
-- **Trust.** After every answer: the explanation, how many answered right with a difficulty
-  label, a quiet "Källa" link to the source and an equally quiet "Rapportera" flag that
-  opens a sheet with five reasons and an optional note.
-- **Mot alla.** A picker with "Blandat" and one tile per category in its colour, each showing
-  your level, accuracy and sets left. After a category set, "Nästa set i Geografi" continues
-  there and "Byt ämne" returns to the picker.
-- **Profile.** "Din profil" shows accuracy, a level and skill bar per category in the
-  category's colour, strongest and weakest subject and, where there is data, how the player
-  compares with everyone else. Tapping a category offers to play it. The category picker shows the player's own hit rate on each card.
-- **Accessibility.** Right and wrong are icon plus colour. `prefers-reduced-motion` turns
-  the choreography into cuts. Screen changes use the View Transitions API with a fade fallback.
-
-## Layout of `src`
-
-```
-app.ts            hash router, screen transitions, colour flood
-main.ts           boot, route table, onboarding gate
-backend/          Backend interface, remote, local, simulation, storage
-room/             Soffquiz host, guest controller, TV, WebSocket and Cast
-screens/          onboarding, home, duel, rounds (pick, play, summary), play (question stage), report, pool, profile, join
-ui/               dom helper, motion, haptics, components, theme colours, share, fonts
-styles/           base (tokens, primitives), play (question stage), screens
-```
-
-## Known gaps
-
-- Leaving a question with the close button lets it run out on the server; there is no warning.
-- The design document's rule "app in the background for 3 s counts as wrong" is not implemented.
-- In the demo, reports are only stored in the browser and nothing is ever quarantined.
-- No sound, no dark/light switch, no share card for results, no emoji reactions.
-- In the demo an invite link opens the demo itself; two devices cannot meet without the Worker.
-- Tested in headless Chrome only. Safari needs a pass for View Transitions and `linear()` easing.
+- React and TypeScript render all screens. `src/main.tsx` loads the room module on demand.
+- Panda CSS 2.0.1 generates utilities and styles into the ignored `styled-system/` folder.
+  Fonts, tokens and keyframes are configured in `panda.config.ts` and `src/styles/`.
+  Run `npm run styles -w @whoswiser/web` to regenerate after editing styles during development.
+  Development startup, tests, type checking and production builds run it automatically.
+- `src/room/connection.ts` maintains one WebSocket per screen and reconciles unconfirmed
+  actions against the next snapshot. Healthy idle connections have no periodic polling.
+- `src/room/cast.ts` loads Google's SDK only on the sender or receiver. Configure
+  `VITE_CAST_APP_ID` for a separately registered test receiver on another origin.
+- `node scripts/e2e-soffquiz.mjs` uses installed Chrome to test the five screens together
+  against the local Worker. It simulates Cast and the screen wake lock. Always test panel
+  power saving and speaker volume on real hardware as well.

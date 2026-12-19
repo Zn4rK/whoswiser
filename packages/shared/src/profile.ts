@@ -1,4 +1,4 @@
-/** A player's record per category: the numbers behind "Din profil". Pure, shared by UserDO and LocalBackend. */
+/** A player's record per category: the numbers behind "Din profil". Computed by UserDO. */
 import { canonicalCategory } from "./categories";
 import type { ProfileView } from "./contract";
 import { skillBar, skillLevel, updateRatings } from "./rating";

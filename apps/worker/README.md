@@ -154,8 +154,9 @@ npx wrangler secret put ADMIN_TOKEN   # optional
 npm run deploy
 ```
 
-`wrangler.jsonc` serves `apps/web/dist` as static assets, with `/api/*` always reaching the
-Worker first. `wrangler.test.jsonc` is the same without assets, so tests need no web build.
+The `whoswiser` Worker serves `apps/web/dist` as static assets on `whoswiser.com`
+and `www.whoswiser.com`. Browser navigation falls back to the React app for room
+and invitation links. Requests to `/api/*` always reach the Worker first. `wrangler.test.jsonc` is the same without assets, so tests need no web build.
 The Vitest 4 integration tests call the Worker through `exports.default.fetch`.
 Each test creates its own players. The migration test uses `evictDurableObject` to
 exercise a fresh constructor against populated storage.

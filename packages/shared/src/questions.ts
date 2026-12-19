@@ -43,7 +43,7 @@ const PLAIN_URL = /^https?:\/\/(?:[a-z0-9-]+\.)+[a-z]{2,}\/\S*$/i;
 /**
  * The quick way through a well-formed shipped question: the same rules and the same result as
  * QuestionSchema, at a fraction of the cost, which matters when thirteen thousand questions are
- * checked every time a Worker or the demo starts. Anything it is not sure about returns null and
+ * checked every time a Worker starts. Anything it is not sure about returns null and
  * goes to QuestionSchema, which stays the authority and writes the error messages.
  */
 function quickQuestion(row: unknown): Question | null {

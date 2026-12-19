@@ -2,7 +2,7 @@
 
 A Swedish quiz with native clients for [Android](apps/android/README.md) (Kotlin and
 Jetpack Compose, Android 8+) and [iOS](apps/ios/README.md) (SwiftUI, iOS 17+).
-The apps, web client and TV share one [Worker](apps/worker/README.md).
+The apps, [Soffquiz website](https://whoswiser.com/) and TV share one [Cloudflare Worker](apps/worker/README.md).
 
 - **Duell** pairs two players for six rounds of three questions. Share a link or a five-character invitation code.
 - **Mot alla** ranks players on a fixed set of ten questions. Choose a category or play a mixed set.
@@ -14,9 +14,18 @@ The apps, web client and TV share one [Worker](apps/worker/README.md).
   <img src="screens/native/guest.png" width="28%" alt="A guest answering a Soffquiz question in the browser">
 </p>
 
-To change the working title, edit `APP_NAME` in `packages/shared/src/config.ts`,
-`app_name` in `apps/android/app/src/main/res/values/styles.xml` and the iOS
-`CFBundleDisplayName`. The owl, Nunito and its license live in `brand/`.
+Duell, Mot alla and player profiles are native app features. The [web project](apps/web/README.md)
+uses React, TypeScript and Panda CSS 2.0 for Soffquiz, the TV receiver and a small invitation
+page that opens the native app. The owl, Nunito and its license live in `brand/`.
+
+| On whoswiser.com | Use |
+| --- | --- |
+| [Home](https://whoswiser.com/) | Enter a six-character room code |
+| [Host](https://whoswiser.com/host) | Choose a name and create a room |
+| `/play/ABC456` | Join from a QR code |
+| [TV](https://whoswiser.com/tv) or `/tv/ABC456` | Show questions and votes on a screen |
+| `/cast` | Google Cast Web Receiver |
+| `/join/ABC45` | Open or copy a five-character duel invitation |
 
 ## Run it
 
@@ -25,18 +34,17 @@ From the repository root with a recent Node.js LTS and npm, run
 ```sh
 npm ci
 npm test
-npm run build       # TypeScript, web, offline demo, Worker dry run
+npm run build       # TypeScript, Panda CSS, Vite and Worker dry run
 npm run dev:worker  # API and built web client on http://127.0.0.1:8787
 ```
 
-Open [the web app](http://127.0.0.1:8787/) and choose a name. Both native apps default to
-[the hosted game](https://whoswiser.com/). To run a private server,
-use `http://10.0.2.2:8787` in the Android emulator or `http://127.0.0.1:8787` in the iOS simulator.
-See the native guides above for builds, device configuration and tests.
+Open [the local host page](http://127.0.0.1:8787/host) and choose a name.
+Both native apps default to [whoswiser.com](https://whoswiser.com/).
+Use `http://10.0.2.2:8787` in the Android emulator or `http://127.0.0.1:8787`
+in the iOS simulator to connect to a local Worker. See the native guides above for builds,
+device configuration and tests.
 
-For Vite hot reload, run `npm run dev` in another terminal. To play two modes against
-simulated opponents, use `http://localhost:5173/?backend=local` or open the single-file
-demo at `apps/web/dist-demo/index.html`. Soffquiz requires the Worker.
+For Vite hot reload, run `npm run dev` in another terminal. Soffquiz requires the Worker.
 
 ## Play Soffquiz
 
@@ -107,10 +115,12 @@ npm run build
 cd apps/worker
 npx wrangler secret put AUTH_SECRET   # once; signs the guest tokens
 npx wrangler secret put ADMIN_TOKEN   # optional, enables review endpoints
-npx wrangler deploy                    # API + web client on one origin
+npx wrangler deploy --keep-vars        # API and Soffquiz on the same origin
 ```
 
-No D1, KV or R2 is needed: all state is in Durable Object SQLite storage.
+Cloudflare serves the static site at `whoswiser.com` and `www.whoswiser.com`.
+Durable Objects store game state in SQLite. Set the custom domains in
+`apps/worker/wrangler.jsonc` to your own domains for a separate installation.
 
 ## Questions
 
@@ -130,16 +140,15 @@ The script ships only what the app reads: `id`, `category`, `topic`, `question`,
 answered). `evidence`, `answer_aliases`, tags and the rest of the editorial data never reach a bundle.
 
 The categories live in `packages/shared/src/taxonomy.ts`, a generated copy of `questions/taxonomy.json`;
-the app never reads `questions/` at runtime. A new category needs a stage colour in
-`apps/web/src/ui/theme.ts` (the typecheck says so, and a test holds every colour to 4.5:1 against white text).
+the app never reads `questions/` at runtime. Add an icon to `apps/web/src/ui/subjects.tsx` and to both native
+clients for each new category. The web tests check icon coverage.
 Names from older banks ("Djur och natur", "Film & TV", …) are mapped to their successors in
 `packages/shared/src/categories.ts`.
 
 ## Duels and Mot alla
 
 - **One rule engine.** `packages/shared/src/duel.ts` and `pool.ts` are pure functions over
-  JSON state. The Worker's Durable Objects and the browser's `LocalBackend` both run them,
-  so the demo cannot drift from the server.
+  JSON state. The Worker's Durable Objects run them for both native apps.
 - **Anti-cheat basics.** A question is sent only when the player asks for it, with a server
   timestamp that is stored once. The answer is checked on the server, the clock is the
   server's, and the correct option, explanation and source are sent only after the answer.
@@ -155,9 +164,7 @@ Names from older banks ("Djur och natur", "Film & TV", …) are mapped to their 
   Swapping `questions/sv.json` and rebuilding is all a bigger bank needs, but the set
   layout is derived from the bank, so it changes when the bank does (see Known gaps).
 - **Mixed scope.** Rounds and pool sets aim for about a third Swedish or Nordic questions.
-- **Honest numbers.** On the Worker, pool rankings count only real, finished runs. The
-  simulated friend and the simulated pool field exist only in `LocalBackend` and are
-  labelled in the UI.
+- **Rankings.** Pool rankings count only real, finished runs.
 
 ## Reviewing reported questions
 
@@ -176,11 +183,10 @@ option pick counts, calibrated difficulty and the reporters' notes. Locally the 
 With the built app running on port 8787 and Chrome installed, run
 
 ```sh
-node scripts/e2e-feedback.mjs           # measure question and verdict timing in both modes
 SOFFQUIZ_IDLE_MS=15000 node scripts/e2e-soffquiz.mjs
 ```
 
-The Soffquiz test decodes the rendered QR code, votes for seven questions, plays on five screens,
+The Soffquiz test checks the app handoff and room entry, decodes the rendered QR code, votes for seven questions, plays on five screens,
 reloads one guest and starts another game on the same connections. It checks scores, facts, traffic,
 text fit and mute controls. It cancels a round, checks the category in a mixed game,
 stops Cast mid-question, checks the TV releases its socket and wake lock, and completes
@@ -188,19 +194,9 @@ the quiz on the phones. It also checks departures, rejoining and removal. The Ca
 lock are simulated. Set `CHROME` to
 choose a browser executable and `SOFFQUIZ_SCREENSHOTS` to capture a playthrough.
 
-The original demo and duel checks use Python Playwright and Chrome.
-
-
-```sh
-python3 scripts/screens.py                      # full playthrough of the demo → screens/
-python3 scripts/e2e-remote.py http://127.0.0.1:8787   # two browsers against `npm run dev:worker`
-```
-
 ## Known gaps
 
-See the end of each package README. The short list: no accounts beyond guest tokens, no
-push notifications, no ads or purchases, no "app in background counts as wrong" rule, no
-sound, no review UI (the admin endpoints return JSON), and pool sets are derived from the
-bank instead of being curated and stored: when the bank grows, set ids keep their names
-but get different questions, so rankings and "played" marks from before no longer refer
-to the same sets. Fine for a prototype; production must persist the sets.
+Identities are tied to the device or browser. There are no push notifications, ads,
+purchases or review UI. Review endpoints return JSON. Pool sets are derived from the
+bank. If the bank grows, a set ID can point to different questions while retaining old
+rankings and play history. Persist these sets before changing a live ranked season.

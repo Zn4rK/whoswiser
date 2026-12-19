@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
-import { APP_NAME, RoomCodeSchema, type RoomView } from "@whoswiser/shared";
+import { APP_NAME, RoomCodeSchema, RoomTicketSchema, SessionSchema, type RoomView } from "@whoswiser/shared";
 import { safeStorage, TOKEN_KEY } from "../backend/storage";
 import { defaultCastID } from "../site";
 import { connectRoom } from "./connection";
@@ -12,11 +12,10 @@ import { Back, Board, Entry, Intro, Lobby, Stage } from "./views";
 import { css } from "../../styled-system/css";
 
 const storage = safeStorage();
-const token = storage.get(TOKEN_KEY);
 const ticketKey = (code: string) => "whoswiser:guest:" + code;
 function ticketFor(code: string) {
-  const previous = storage.get(ticketKey(code));
-  if (previous) return previous;
+  const previous = RoomTicketSchema.safeParse(storage.get(ticketKey(code)));
+  if (previous.success) return previous.data;
   const bytes = crypto.getRandomValues(new Uint8Array(32));
   const ticket = Array.from(bytes, n => n.toString(16).padStart(2, "0")).join("");
   storage.set(ticketKey(code), ticket);
@@ -55,10 +54,18 @@ function Welcome({ room, cancelled }: { room: RoomView; cancelled: boolean }) {
 type RoomProps = { root: HTMLElement; mode: "tv" | "play" | "cast" | "host"; code?: string };
 type Session = { room: RoomView; cancelled: boolean; deadline: number };
 const noTick = () => {};
+const wrongHost = "Öppna länken i webbläsaren där du skapade rummet.";
 
 export function Room({ root, mode, code: initial }: RoomProps) {
   const receiver = mode === "cast";
   const tv = receiver || mode === "tv", host = mode === "host", guest = mode === "play";
+  const [token, setToken] = useState(() => {
+    const saved = host ? storage.get(TOKEN_KEY) : null;
+    // Discard corrupt storage before attempting a Bearer header or a host socket frame.
+    return saved && /^[\w.-]{1,128}$/.test(saved) ? saved : null;
+  });
+  const [creating, setCreating] = useState(false);
+  const requestedCode = useRef("");
   const [code, setCode] = useState("");
   const [cast, setCast] = useState<CastControls>();
   const [session, render] = useState<Session>();
@@ -93,6 +100,7 @@ export function Room({ root, mode, code: initial }: RoomProps) {
   }
 
   function disconnect() {
+    requestedCode.current = "";
     connection.current?.stop();
     connection.current = undefined;
     active.current = undefined;
@@ -104,8 +112,10 @@ export function Room({ root, mode, code: initial }: RoomProps) {
   function open(raw: string) {
     const parsed = RoomCodeSchema.safeParse(raw);
     if (!parsed.success) return say("Ange de sex tecknen som visas på tv:n.");
-    if (parsed.data === active.current?.room.code) return;
+    // Cast can resend the same code with a sound update before the first snapshot.
+    if (parsed.data === requestedCode.current) return;
     disconnect();
+    requestedCode.current = parsed.data;
     setEnded("");
     setCode(parsed.data);
     if (!receiver) history.replaceState(null, "", "/" + mode + "/" + parsed.data);
@@ -151,7 +161,8 @@ export function Room({ root, mode, code: initial }: RoomProps) {
         setClosed(true);
       }, () => say("Det gick inte att starta Google Cast."), visible => awake.current?.castVisibility(visible));
     } else {
-      if (initial && (!host || token)) open(initial);
+      if (initial && host && !token) end(wrongHost);
+      else if (initial) open(initial);
       const castID = import.meta.env.VITE_CAST_APP_ID ?? defaultCastID(location.origin);
       if (host && castID) prepareSender(castID, setCast);
     }
@@ -162,15 +173,55 @@ export function Room({ root, mode, code: initial }: RoomProps) {
     const socket = connectRoom({
       code, ticket: guest ? ticketFor(code) : undefined, token: host && token ? token : undefined, show, notice: say,
       expired: () => end("Rummet finns inte längre."),
+      unauthorized: host ? () => end(wrongHost) : undefined,
       removed: kicked => end(kicked ? "Värden tog bort dig från quizet." : "Du har lämnat quizet.", !kicked),
     });
     connection.current = socket;
     return socket.stop;
-  }, [code, closed]);
+  }, [code, closed, token]);
 
-  async function request(action: Action | { type: "create" }) {
+  async function createRoom(name?: string) {
+    if (!host || busy.current || (!token && !name)) return;
+    busy.current = true;
+    setCreating(true);
+    say("");
+    let bearer = token;
+    try {
+      if (!bearer) {
+        const signup = await fetch("/api/users", {
+          method: "POST", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ name }), signal: AbortSignal.timeout(10_000),
+        });
+        if (!signup.ok) throw new Error();
+        bearer = SessionSchema.parse(await signup.json()).token;
+        // A failed room creation can now be retried without creating a second host.
+        storage.set(TOKEN_KEY, bearer);
+        setToken(bearer);
+      }
+      const response = await fetch("/api/rooms", {
+        method: "POST", headers: { "Content-Type": "application/json", Authorization: "Bearer " + bearer },
+        body: JSON.stringify({ play: true }), signal: AbortSignal.timeout(10_000),
+      });
+      if (response.status === 401) {
+        if (storage.get(TOKEN_KEY) === bearer) storage.set(TOKEN_KEY, "");
+        setToken(null);
+        end("");
+        say("Din session har gått ut. Ange ditt namn igen.");
+        return;
+      }
+      if (!response.ok) throw new Error();
+      open((await response.json()).code);
+    } catch {
+      say(bearer ? "Kunde inte skapa rummet. Försök igen." : "Kunde inte spara ditt namn. Försök igen.");
+    } finally {
+      busy.current = false;
+      setCreating(false);
+    }
+  }
+
+  async function request(action: Action) {
     const view = active.current?.room;
-    if (busy.current || (action.type !== "create" && !view)) return false;
+    if (busy.current || !view) return false;
     const headers: Record<string, string> = { "Content-Type": "application/json" };
     if (action.type === "leave") headers["X-Room-Ticket"] = ticketFor(code);
     else if (host && token) headers.Authorization = "Bearer " + token;
@@ -178,18 +229,16 @@ export function Room({ root, mode, code: initial }: RoomProps) {
     busy.current = true;
     say("");
     try {
-      const create = action.type === "create";
-      const response = await fetch(create ? "/api/rooms" : "/api/rooms/" + code + "/" + action.type, {
+      const response = await fetch("/api/rooms/" + code + "/" + action.type, {
         method: "POST", headers, signal: AbortSignal.timeout(10_000),
-        body: JSON.stringify(create ? { play: true } : {
-          game: view!.game, name: "name" in action ? action.name : undefined,
+        body: JSON.stringify({
+          game: view.game, name: "name" in action ? action.name : undefined,
           play: action.type === "participation" ? action.play : undefined,
         }),
       });
       if (!response.ok) throw new Error();
       const current = active.current?.room;
-      if (create) open((await response.json()).code);
-      else if (current && current.code === code && current.game === view?.game) {
+      if (current && current.code === code && current.game === view.game) {
         if (action.type === "leave") end("Du har lämnat quizet.", true);
         else {
           const updated: RoomView = await response.json();
@@ -198,14 +247,14 @@ export function Room({ root, mode, code: initial }: RoomProps) {
       }
       return true;
     } catch {
-      const messages = { create: "skapa rummet", rematch: "starta en ny omgång", participation: "ändra ditt deltagande",
+      const messages = { rematch: "starta en ny omgång", participation: "ändra ditt deltagande",
         kick: "ta bort spelaren", cancel: "avbryta quizet", leave: "lämna quizet" };
       if (action.type !== "participation" || !action.name) say("Kunde inte " + messages[action.type] + ". Försök igen.");
       return false;
     } finally { busy.current = false; }
   }
 
-  const create = () => void request({ type: "create" });
+  const create = () => void createRoom();
   if (closed) return null;
   const room = session?.room;
   let content: ReactNode;
@@ -215,10 +264,12 @@ export function Room({ root, mode, code: initial }: RoomProps) {
   else if (!room) {
     if (code) content = <Intro><p>Ansluter …</p></Intro>;
     else if (receiver) content = <Intro><p>Välj ett rum på mobilen.</p></Intro>;
-    else if (host && !token) content = <Intro><p>Välj ett spelarnamn på startsidan för att bli värd.</p><Back /></Intro>;
     else if (host) content = <Intro>
       <p>Rösta på ämnen, välj antal frågor och spela tillsammans på tv:n.</p>
-      <button className="sofa-cta" onClick={create}>Skapa rum</button><Back />
+      {token
+        ? <button className="sofa-cta" disabled={creating} onClick={create}>{creating ? "Skapar rum …" : "Skapa rum"}</button>
+        : <Entry label="Vad heter du?" submit={creating ? "Skapar rum …" : "Skapa rum"} pending={creating} send={createRoom} />}
+      <Back />
     </Intro>;
     else content = <Intro><Entry code label="Rumskod" submit={tv ? "Visa på skärmen" : "Gå vidare"} send={open} /></Intro>;
   } else if (guest && !room.you && room.phase === "lobby") {
