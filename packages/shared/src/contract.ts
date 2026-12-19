@@ -10,8 +10,21 @@ export type User = z.infer<typeof UserSchema>;
 
 export const NameSchema = z.string().trim().min(1).max(16);
 export const SignUpRequestSchema = z.object({ name: NameSchema });
-export const SessionSchema = z.object({ user: UserSchema, token: z.string() });
+export const ProviderSchema = z.enum(["apple", "google"]);
+export type Provider = z.infer<typeof ProviderSchema>;
+// Keep the sign-in provider private. Opponents and TV screens only receive User.
+export const PrivateUserSchema = UserSchema.extend({ provider: ProviderSchema.optional() });
+export const SessionSchema = z.object({ user: PrivateUserSchema, token: z.string() });
 export type Session = z.infer<typeof SessionSchema>;
+export const FlowKey = z.string().regex(/^[A-Za-z0-9_-]{43}$/);
+export const AuthStartSchema = z.object({
+  provider: ProviderSchema, challenge: FlowKey, intent: z.enum(["signIn", "link", "delete"]),
+}).strict();
+export const AuthFinishSchema = z.object({ state: FlowKey, code: FlowKey, verifier: FlowKey, name: NameSchema.optional() }).strict();
+export const ProvidersSchema = z.object({ apple: z.boolean(), google: z.boolean() });
+export const AuthStartResultSchema = z.object({ url: z.string().url(), state: FlowKey });
+export const AuthDoneSchema = z.object({ ok: z.literal(true) });
+export const AuthFinishResultSchema = z.union([SessionSchema, z.object({ nameRequired: z.literal(true) }), AuthDoneSchema]);
 
 export const MarkSchema = z.enum(["right", "wrong"]);
 export type Mark = z.infer<typeof MarkSchema>;
@@ -266,6 +279,10 @@ export type AdminQuestion = z.infer<typeof AdminQuestionSchema>;
 
 export const ErrorCodeSchema = z.enum([
   "unauthorized",
+  "account_required",
+  "account_exists",
+  "auth_unavailable",
+  "auth_failed",
   "app_required",
   "not_found",
   "bad_request",
@@ -374,7 +391,12 @@ export const routes = {
   roomAnswer: { method: "POST", path: "/api/rooms/:code/answer", body: RoomAnswerSchema, response: RoomViewSchema },
   advanceRoom: { method: "POST", path: "/api/rooms/:code/next", body: RoomNextSchema, response: RoomViewSchema },
   signUp: { method: "POST", path: "/api/users", body: SignUpRequestSchema, response: SessionSchema },
-  me: { method: "GET", path: "/api/me", response: UserSchema },
+  me: { method: "GET", path: "/api/me", response: PrivateUserSchema },
+  authProviders: { method: "GET", path: "/api/auth/providers", response: ProvidersSchema },
+  authStart: { method: "POST", path: "/api/auth/start", body: AuthStartSchema, response: AuthStartResultSchema },
+  authFinish: { method: "POST", path: "/api/auth/finish", body: AuthFinishSchema, response: AuthFinishResultSchema },
+  authLogout: { method: "POST", path: "/api/auth/logout", response: AuthDoneSchema },
+  authDelete: { method: "POST", path: "/api/auth/delete", response: AuthDoneSchema },
   listDuels: { method: "GET", path: "/api/duels", response: z.array(DuelViewSchema) },
   createDuel: { method: "POST", path: "/api/duels", response: DuelViewSchema },
   getDuel: { method: "GET", path: "/api/duels/:id", response: DuelViewSchema },
