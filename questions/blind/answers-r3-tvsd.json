@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "tvsd-0001",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0002",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0003",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0004",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0005",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0006",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0007",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0008",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0009",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0010",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0011",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0012",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0013",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0014",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0015",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0016",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0017",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0018",
+  "answer": 0,
+  "confidence": "medium",
+  "flag": "Name recalled as Giovanni (Johnny) Henriksen; unsure of exact wording"
+ },
+ {
+  "id": "tvsd-0019",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0020",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0021",
+  "answer": 3,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0022",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0023",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0024",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0025",
+  "answer": 1,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0026",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": "Alfhildr is a Viking-age woman; exact century fuzzy"
+ },
+ {
+  "id": "tvsd-0027",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0028",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0029",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0030",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0031",
+  "answer": 3,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0032",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0033",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0034",
+  "answer": 1,
+  "confidence": "low",
+  "flag": "Unsure of filming location"
+ },
+ {
+  "id": "tvsd-0035",
+  "answer": 0,
+  "confidence": "low",
+  "flag": "Unsure of restaurant name"
+ },
+ {
+  "id": "tvsd-0036",
+  "answer": 0,
+  "confidence": "low",
+  "flag": "Unsure of start year"
+ },
+ {
+  "id": "tvsd-0037",
+  "answer": 1,
+  "confidence": "low",
+  "flag": "Unsure of real-life model"
+ },
+ {
+  "id": "tvsd-0038",
+  "answer": 1,
+  "confidence": "low",
+  "flag": "Unsure"
+ },
+ {
+  "id": "tvsd-0039",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0040",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0041",
+  "answer": 0,
+  "confidence": "low",
+  "flag": "Unsure of setting"
+ },
+ {
+  "id": "tvsd-0042",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0043",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0044",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0045",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0046",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0047",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0048",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0049",
+  "answer": 1,
+  "confidence": "low",
+  "flag": "Hair/lugg vs eyebrows both plausible"
+ },
+ {
+  "id": "tvsd-0050",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0051",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0052",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0053",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0054",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0055",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0056",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0057",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": "Series title vs first book title Den fördömde"
+ },
+ {
+  "id": "tvsd-0058",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0059",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0060",
+  "answer": 1,
+  "confidence": "low",
+  "flag": "Unsure of fictional island name"
+ },
+ {
+  "id": "tvsd-0061",
+  "answer": 1,
+  "confidence": "low",
+  "flag": "Unsure of filming location"
+ },
+ {
+  "id": "tvsd-0062",
+  "answer": 3,
+  "confidence": "low",
+  "flag": "Unsure of pianist"
+ },
+ {
+  "id": "tvsd-0063",
+  "answer": 0,
+  "confidence": "low",
+  "flag": "Unsure"
+ },
+ {
+  "id": "tvsd-0064",
+  "answer": 0,
+  "confidence": "low",
+  "flag": "Unsure of suburb name"
+ },
+ {
+  "id": "tvsd-0065",
+  "answer": 3,
+  "confidence": "low",
+  "flag": "Unsure of singer"
+ },
+ {
+  "id": "tvsd-0066",
+  "answer": 3,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0067",
+  "answer": 3,
+  "confidence": "low",
+  "flag": "Unsure which Cure song"
+ },
+ {
+  "id": "tvsd-0068",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0069",
+  "answer": 1,
+  "confidence": "low",
+  "flag": "Unsure of nickname"
+ },
+ {
+  "id": "tvsd-0070",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0071",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0072",
+  "answer": 3,
+  "confidence": "low",
+  "flag": "Unsure of Alex's profession"
+ },
+ {
+  "id": "tvsd-0073",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0074",
+  "answer": 1,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0075",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0076",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0077",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0078",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0079",
+  "answer": 2,
+  "confidence": "low",
+  "flag": "Unsure of performer"
+ },
+ {
+  "id": "tvsd-0080",
+  "answer": 1,
+  "confidence": "low",
+  "flag": "Unsure of performer"
+ },
+ {
+  "id": "tvsd-0081",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0082",
+  "answer": 3,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0083",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0084",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0085",
+  "answer": 3,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0086",
+  "answer": 1,
+  "confidence": "low",
+  "flag": "Unsure of signature song"
+ },
+ {
+  "id": "tvsd-0087",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0088",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0089",
+  "answer": 0,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0090",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0091",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0092",
+  "answer": 1,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0093",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0094",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0095",
+  "answer": 2,
+  "confidence": "low",
+  "flag": "Unsure of cottage name"
+ },
+ {
+  "id": "tvsd-0096",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0097",
+  "answer": 3,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0098",
+  "answer": 1,
+  "confidence": "low",
+  "flag": "Unsure of hosts"
+ },
+ {
+  "id": "tvsd-0099",
+  "answer": 2,
+  "confidence": "low",
+  "flag": "Unsure of duo"
+ },
+ {
+  "id": "tvsd-0100",
+  "answer": 0,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0101",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0102",
+  "answer": 0,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0103",
+  "answer": 1,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0104",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0105",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0106",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0107",
+  "answer": 0,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0108",
+  "answer": 0,
+  "confidence": "low",
+  "flag": "Unsure of game name"
+ },
+ {
+  "id": "tvsd-0109",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0110",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0111",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0112",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0113",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0114",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0115",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0116",
+  "answer": 1,
+  "confidence": "low",
+  "flag": "Unsure which country premiered first"
+ },
+ {
+  "id": "tvsd-0117",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0118",
+  "answer": 1,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0119",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0120",
+  "answer": 1,
+  "confidence": "low",
+  "flag": "Unsure of host"
+ },
+ {
+  "id": "tvsd-0121",
+  "answer": 0,
+  "confidence": "low",
+  "flag": "Unsure of host"
+ },
+ {
+  "id": "tvsd-0122",
+  "answer": 1,
+  "confidence": "low",
+  "flag": "Unsure; Bert Karlsson vs Ola Håkansson"
+ },
+ {
+  "id": "tvsd-0123",
+  "answer": 2,
+  "confidence": "low",
+  "flag": "Unsure which group came from Popstars 2001"
+ },
+ {
+  "id": "tvsd-0124",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0125",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": "Reverse of Sommarlov is Volrammos"
+ },
+ {
+  "id": "tvsd-0126",
+  "answer": 0,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0127",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0128",
+  "answer": 3,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0129",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0130",
+  "answer": 3,
+  "confidence": "low",
+  "flag": "No option clearly correct; Rejseholdet (Unit One) is the Danish series that won the 2002 International Emmy"
+ },
+ {
+  "id": "tvsd-0131",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0132",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0133",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0134",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0135",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0136",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0137",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0138",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0139",
+  "answer": 0,
+  "confidence": "low",
+  "flag": "Unsure of lead actor"
+ },
+ {
+  "id": "tvsd-0140",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0141",
+  "answer": 3,
+  "confidence": "low",
+  "flag": "Unsure of city"
+ },
+ {
+  "id": "tvsd-0142",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0143",
+  "answer": 2,
+  "confidence": "low",
+  "flag": "Unsure of hosts"
+ },
+ {
+  "id": "tvsd-0144",
+  "answer": 1,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0145",
+  "answer": 1,
+  "confidence": "low",
+  "flag": "Unsure of district"
+ },
+ {
+  "id": "tvsd-0146",
+  "answer": 1,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0147",
+  "answer": 3,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0148",
+  "answer": 1,
+  "confidence": "low",
+  "flag": "Unsure of garment"
+ },
+ {
+  "id": "tvsd-0149",
+  "answer": 1,
+  "confidence": "low",
+  "flag": "Unsure of location"
+ },
+ {
+  "id": "tvsd-0150",
+  "answer": 1,
+  "confidence": "low",
+  "flag": "Unsure of mythology"
+ },
+ {
+  "id": "tvsd-0151",
+  "answer": 0,
+  "confidence": "low",
+  "flag": "Unsure"
+ },
+ {
+  "id": "tvsd-0152",
+  "answer": 3,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0153",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0154",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0155",
+  "answer": 1,
+  "confidence": "low",
+  "flag": "Unsure of original name"
+ },
+ {
+  "id": "tvsd-0156",
+  "answer": 1,
+  "confidence": "medium",
+  "flag": "TV4 started 1990 via satellite; terrestrial 1992"
+ },
+ {
+  "id": "tvsd-0157",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0158",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0159",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0160",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0161",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0162",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0163",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0164",
+  "answer": 0,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0165",
+  "answer": 2,
+  "confidence": "low",
+  "flag": "Unsure of morse letters"
+ },
+ {
+  "id": "tvsd-0166",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0167",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0168",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0169",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0170",
+  "answer": 1,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0171",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0172",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0173",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0174",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0175",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0176",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0177",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0178",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0179",
+  "answer": 0,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0180",
+  "answer": 1,
+  "confidence": "low",
+  "flag": "Unsure of host"
+ },
+ {
+  "id": "tvsd-0181",
+  "answer": 1,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0182",
+  "answer": 1,
+  "confidence": "low",
+  "flag": "Unsure of country"
+ },
+ {
+  "id": "tvsd-0183",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0184",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0185",
+  "answer": 0,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0186",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0187",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0188",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0189",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0190",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0191",
+  "answer": 1,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0192",
+  "answer": 1,
+  "confidence": "low",
+  "flag": "Unsure of person"
+ },
+ {
+  "id": "tvsd-0193",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0194",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0195",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0196",
+  "answer": 1,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0197",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0198",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0199",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0200",
+  "answer": 3,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0201",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0202",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0203",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0204",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0205",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0206",
+  "answer": 0,
+  "confidence": "low",
+  "flag": "Unsure; Sandell vs Wingårdh"
+ },
+ {
+  "id": "tvsd-0207",
+  "answer": 1,
+  "confidence": "low",
+  "flag": "Unsure of first host"
+ },
+ {
+  "id": "tvsd-0208",
+  "answer": 0,
+  "confidence": "low",
+  "flag": "More than one daughter plausible"
+ },
+ {
+  "id": "tvsd-0209",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0210",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0211",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0212",
+  "answer": 0,
+  "confidence": "low",
+  "flag": "Unsure of years"
+ },
+ {
+  "id": "tvsd-0213",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0214",
+  "answer": 3,
+  "confidence": "low",
+  "flag": "Unsure of figure type"
+ },
+ {
+  "id": "tvsd-0215",
+  "answer": 1,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0216",
+  "answer": 0,
+  "confidence": "low",
+  "flag": "Unsure of wife's name"
+ },
+ {
+  "id": "tvsd-0217",
+  "answer": 0,
+  "confidence": "low",
+  "flag": "Unsure of singer"
+ },
+ {
+  "id": "tvsd-0218",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0219",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0220",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0221",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0222",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0223",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0224",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0225",
+  "answer": 1,
+  "confidence": "low",
+  "flag": "Unsure of narrator"
+ },
+ {
+  "id": "tvsd-0226",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0227",
+  "answer": 1,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0228",
+  "answer": 3,
+  "confidence": "low",
+  "flag": "Unsure of original country"
+ },
+ {
+  "id": "tvsd-0229",
+  "answer": 0,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0230",
+  "answer": 0,
+  "confidence": "low",
+  "flag": "Unsure of experiment"
+ },
+ {
+  "id": "tvsd-0231",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0232",
+  "answer": 0,
+  "confidence": "low",
+  "flag": "Unsure of prize"
+ },
+ {
+  "id": "tvsd-0233",
+  "answer": 0,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0234",
+  "answer": 0,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0235",
+  "answer": 1,
+  "confidence": "low",
+  "flag": "Unsure"
+ },
+ {
+  "id": "tvsd-0236",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0237",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0238",
+  "answer": 1,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0239",
+  "answer": 1,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0240",
+  "answer": 2,
+  "confidence": "low",
+  "flag": "Unsure of filming location"
+ },
+ {
+  "id": "tvsd-0241",
+  "answer": 3,
+  "confidence": "low",
+  "flag": "Unsure of actress"
+ },
+ {
+  "id": "tvsd-0242",
+  "answer": 3,
+  "confidence": "low",
+  "flag": "Unsure of name"
+ },
+ {
+  "id": "tvsd-0243",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0244",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0245",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0246",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0247",
+  "answer": 0,
+  "confidence": "low",
+  "flag": "Unsure of host"
+ },
+ {
+  "id": "tvsd-0248",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0249",
+  "answer": 1,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "tvsd-0250",
+  "answer": 1,
+  "confidence": "low",
+  "flag": "Unsure of object"
+ }
+]

@@ -1,0 +1,250 @@
+barc-0001 [Trollkarlsvärlden] Vad kallas icke-magiska människor i böckerna om Harry Potter? | 0) Dödsätare / 1) Mugglare / 2) Dementorer / 3) Aurorer
+barc-0002 [Bakom pseudonymen] Vilket förnamn står K:et för i författarnamnet J.K. Rowling? | 0) Kate / 1) Kathleen / 2) Kristine / 3) Katherine
+barc-0003 [Förlagshistoria] Vilket litet förlag antog till slut manuset till den första Harry Potter-boken? | 0) Faber & Faber / 1) Bloomsbury / 2) HarperCollins / 3) Penguin
+barc-0004 [Trollkarlsvärlden] I vilken stad skrev J.K. Rowling stora delar av den första Harry Potter-boken på kaféer? | 0) Oxford / 1) Edinburgh / 2) Manchester / 3) London
+barc-0005 [Bakom pseudonymen] Under vilken pseudonym gav J.K. Rowling 2001 ut Fantastiska vidunder och var man hittar dem? | 0) Kennilworthy Whisp / 1) Bathilda Bagshot / 2) Newt Scamander / 3) Gilderoy Lockhart
+barc-0006 [Quidditch] Hur många spelare har ett lag i quidditch? | 0) Elva / 1) Sju / 2) Nio / 3) Fem
+barc-0007 [Quidditch] Hur många poäng får laget vars sökare fångar den gyllene kvicken i quidditch? | 0) 200 / 1) 150 / 2) 100 / 3) 50
+barc-0008 [Hogwarts] Hur gamla är barnen när de börjar på trollkarlsskolan Hogwarts? | 0) Elva år / 1) Tolv år / 2) Nio år / 3) Tio år
+barc-0009 [Hogwarts] Vad avgör vilket elevhem en ny elev hamnar i på Hogwarts? | 0) Sorteringshatten / 1) Rektorns lottning / 2) Ett inträdesprov / 3) Föräldrarnas val
+barc-0010 [Hogwarts] Vilket djur finns på elevhemmet Gryffindors emblem? | 0) En orm / 1) En hjort / 2) En örn / 3) Ett lejon
+barc-0011 [Hogwarts] På vilket språk är Hogwarts skolmotto skrivet? | 0) Gaeliska / 1) Franska / 2) Latin / 3) Grekiska
+barc-0012 [Panem] Vem skrev romanen Hungerspelen från 2008? | 0) Stephenie Meyer / 1) Suzanne Collins / 2) Lois Lowry / 3) Veronica Roth
+barc-0013 [Panem] Mellan vilka åldrar lottas deltagarna ut till Hungerspelen i Suzanne Collins roman? | 0) 14 och 20 år / 1) 10 och 16 år / 2) 12 och 18 år / 3) 13 och 19 år
+barc-0014 [Panem] Vilket av Panems distrikt blev utplånat efter upproret i Hungerspelen? | 0) Distrikt 1 / 1) Distrikt 13 / 2) Distrikt 10 / 3) Distrikt 7
+barc-0015 [Vampyrromantik] Vem skrev ungdomsromanen Twilight om Bella och Edward? | 0) Veronica Roth / 1) Stephenie Meyer / 2) Cassandra Clare / 3) Suzanne Collins
+barc-0016 [Vampyrromantik] Vad visar sig Edward Cullen och hans familj vara i Twilight? | 0) Änglar / 1) Vampyrer / 2) Häxmästare / 3) Varulvar
+barc-0017 [Vampyrromantik] Från vilken solig stad flyttar Bella Swan i början av Twilight? | 0) Miami / 1) Las Vegas / 2) Los Angeles / 3) Phoenix
+barc-0018 [Dystopier] I vilken stad utspelar sig Veronica Roths ungdomsroman Divergent? | 0) Chicago / 1) Detroit / 2) New York / 3) Boston
+barc-0019 [Dystopier] I hur många falanger är samhället uppdelat i Veronica Roths Divergent? | 0) Fem / 1) Tolv / 2) Sju / 3) Tre
+barc-0020 [Dystopier] Vem skrev ungdomsromanen I dödens labyrint (The Maze Runner) från 2009? | 0) Scott Westerfeld / 1) Patrick Ness / 2) James Dashner / 3) Rick Riordan
+barc-0021 [Framtidsromaner] Vem skrev framtidsromanen Den utvalde (The Giver) från 1993? | 0) Madeleine L'Engle / 1) Katherine Paterson / 2) Lois Lowry / 3) Ursula K. Le Guin
+barc-0022 [Ungdomsklassiker] I vilken stad utspelar sig S.E. Hintons ungdomsroman Outsiders från 1967? | 0) Denver / 1) Memphis / 2) Tulsa / 3) Dallas
+barc-0023 [Ungdomsklassiker] Vilket år kom J.D. Salingers roman Räddaren i nöden (The Catcher in the Rye)? | 0) 1971 / 1) 1963 / 2) 1951 / 3) 1939
+barc-0024 [Ungdomsklassiker] Vem röstas fram som ledare för pojkarna på ön i Flugornas herre? | 0) Ralph / 1) Simon / 2) Nasse / 3) Jack
+barc-0025 [Gänget] Hur många barn ingår i gänget i Enid Blytons Fem-böcker? | 0) Fem / 1) Fyra / 2) Sex / 3) Tre
+barc-0026 [Bakom pseudonymen] Under vilken kollektiv pseudonym gavs böckerna om Bröderna Hardy ut? | 0) Laura Lee Hope / 1) Victor Appleton / 2) Carolyn Keene / 3) Franklin W. Dixon
+barc-0027 [Tonårsdeckare] Vad heter bröderna i den amerikanska ungdomsbokserien Bröderna Hardy? | 0) Fred och George / 1) Tom och Huck / 2) Frank och Joe / 3) Jim och Bob
+barc-0028 [Ungdomsromaner] Vilken var John Greens debutroman från 2005? | 0) Förr eller senare exploderar jag / 1) Var är Alaska? / 2) Pappersstäder / 3) Turtles All the Way Down
+barc-0029 [Parallella världar] Vad heter flickan som är huvudperson i Philip Pullmans trilogi Den mörka materian? | 0) Coraline / 1) Meggie / 2) Lyra / 3) Hermione
+barc-0030 [Flickböcker] Vem skrev bokserien om Kulla-Gulla? | 0) Gunnel Linde / 1) Maria Gripe / 2) Edith Unnerstad / 3) Martha Sandwall-Bergström
+barc-0031 [Internatskolan] Vad heter internatskolan där Erik Ponti hamnar i Jan Guillous roman Ondskan? | 0) Grennaskolan / 1) Sigtunaskolan / 2) Lundsberg / 3) Stjärnsberg
+barc-0032 [Filosofiskt] Vad heter filosofen som skickar mystiska brev till Sofie i Jostein Gaarders Sofies värld? | 0) Jorunn / 1) Hermes / 2) Alberto Knox / 3) Hilde Møller Knag
+barc-0033 [Tonårsspion] För vilken brittisk underrättelsetjänst arbetar tonårsspionen Alex Rider? | 0) MI5 / 1) GCHQ / 2) MI6 / 3) Scotland Yard
+barc-0034 [Ungdomsfantasy] Från vilket land kommer Eoin Colfer, författare till böckerna om Artemis Fowl? | 0) Wales / 1) Kanada / 2) Skottland / 3) Irland
+barc-0035 [Halvgudar] Vad heter sommarlägret för halvgudar i Rick Riordans böcker om Percy Jackson? | 0) Titanlägret / 1) Halvblodslägret / 2) Hjältelägret / 3) Olymposlägret
+barc-0036 [Ungdomsklassiker] Vem skrev Bron till Terabitia från 1977? | 0) Beverly Cleary / 1) Lois Lowry / 2) Judy Blume / 3) Katherine Paterson
+barc-0037 [Ungdomsklassiker] Vem skrev ungdomsklassikern A Wrinkle in Time från 1962? | 0) Ursula K. Le Guin / 1) Natalie Babbitt / 2) Lois Lowry / 3) Madeleine L'Engle
+barc-0038 [Ungdomsromaner] Vilken bokserie är den amerikanska författaren Meg Cabot mest känd för? | 0) Dagbok för alla mina fans / 1) Sweet Valley High / 2) En prinsessas dagbok / 3) Gossip Girl
+barc-0039 [Skolböcker förr] Vilken italiensk författare skrev pojkboken Cuore från 1886? | 0) Italo Calvino / 1) Carlo Collodi / 2) Edmondo De Amicis / 3) Emilio Salgari
+barc-0040 [Skolböcker förr] Vilken engelsk skola skildras i Thomas Hughes klassiker Tom Brown's School Days från 1857? | 0) Eton College / 1) Winchester College / 2) Harrow School / 3) Rugby School
+barc-0041 [Prisade böcker] Vilken bok av Neil Gaiman fick både Newberymedaljen och Carnegie Medal? | 0) Neverwhere / 1) Stardust / 2) Coraline / 3) The Graveyard Book
+barc-0042 [Ungdomsromaner] Vilken engelsk författare skrev böckerna om Tracy Beaker? | 0) Jacqueline Wilson / 1) Cathy Cassidy / 2) Anne Fine / 3) Judy Blume
+barc-0043 [Ungdomsromaner] Från vilket land kommer Markus Zusak, som skrev Boktjuven? | 0) Australien / 1) Österrike / 2) Nya Zeeland / 3) Tyskland
+barc-0044 [Dagboksromaner] Hur gammal är Adrian Mole i titeln på Sue Townsends första dagboksroman om honom? | 0) 14 1/4 år / 1) 12 1/2 år / 2) 13 3/4 år / 3) 15 1/2 år
+barc-0045 [Klassrumsexperiment] Vad hette det klassrumsexperiment från 1960-talets Kalifornien som filmen Die Welle bygger på? | 0) The Third Wave / 1) Robbers Cave / 2) Stanfordexperimentet / 3) Milgramexperimentet
+barc-0046 [Ungdomsromaner] Vad heter den tyske pojken som är huvudperson i John Boynes Pojken i randig pyjamas? | 0) Hans / 1) Shmuel / 2) Bruno / 3) Kurt
+barc-0047 [Skolhistoria] Vilket år blev folkskolan lagstadgad i Sverige? | 0) 1866 / 1) 1882 / 2) 1842 / 3) 1809
+barc-0048 [Skolhistoria] Sedan vilket år är grundskolan obligatorisk för alla barn i Sverige? | 0) 1945 / 1) 1971 / 2) 1950 / 3) 1962
+barc-0049 [Ta studenten] Vilket år avskaffades den gamla studentexamen i Sverige? | 0) 1968 / 1) 1945 / 2) 1957 / 3) 1977
+barc-0050 [Ta studenten] Vad kallades den svenska studentexamen mellan 1878 och 1905? | 0) Läroverksexamen / 1) Realexamen / 2) Mogenhetsexamen / 3) Avgångsexamen
+barc-0051 [Skollov] Vad skulle man spara på när föregångaren till det svenska sportlovet infördes 1940? | 0) Skolmaten / 1) Elektriciteten till belysning / 2) Uppvärmningen av skolorna / 3) Lärarlönerna
+barc-0052 [Skollov] Vad kallades höstlovet förr i bland annat Sverige, Danmark och Norge? | 0) Bärlov / 1) Svamplov / 2) Slaktlov / 3) Potatislov
+barc-0053 [I matsalen] Vad kallas skolmatsalen i folkmun runt Göteborg och Kiruna? | 0) Bamba / 1) Kantin / 2) Bespis / 3) Matta
+barc-0054 [Skolavslutning] Vilken sommarpsalm sjungs traditionellt på svenska skolavslutningar? | 0) Den blomstertid nu kommer / 1) Härlig är jorden / 2) Bred dina vida vingar / 3) Var hälsad, sköna morgonstund
+barc-0055 [Läseboken] Vem gjorde störst insats i redigeringsarbetet med Läsebok för folkskolan från 1868? | 0) Viktor Rydberg / 1) Artur Hazelius / 2) Esaias Tegnér / 3) Zacharias Topelius
+barc-0056 [Ta studenten] Vilken dag har studenter i Sverige tradition att samlas till gemensam mösspåtagning? | 0) Valborgsmässoafton / 1) Midsommarafton / 2) Nationaldagen / 3) Första maj
+barc-0057 [Skolhistoria] Vad kallades kyrkans årliga kontroll av församlingsbornas läskunnighet och katekeskunskaper? | 0) Konfirmation / 1) Husförhör / 2) Mantalsskrivning / 3) Sockenstämma
+barc-0058 [Läsa och skriva] Vem skrev den första svenska ABC-boken år 1611? | 0) Georg Stiernhielm / 1) Johannes Bureus / 2) Olaus Petri / 3) Laurentius Petri
+barc-0059 [Folkbildning] Vem brukar betraktas som folkhögskolans fader? | 0) Søren Kierkegaard / 1) H.C. Ørsted / 2) Ellen Key / 3) N.F.S. Grundtvig
+barc-0060 [Slöjd] Vilket slott i Lerums kommun var känt för sin slöjdlärarutbildning mellan 1872 och 1960? | 0) Tjolöholm / 1) Gunnebo / 2) Nääs / 3) Läckö
+barc-0061 [Barnens rätt] Vilket år infördes det uttryckliga förbudet mot barnaga i den svenska föräldrabalken? | 0) 1958 / 1) 1966 / 2) 1979 / 3) 1985
+barc-0062 [Skolhistoria] Vilken examen ledde den svenska realskolan fram till? | 0) Mogenhetsexamen / 1) Realexamen / 2) Studentexamen / 3) Folkskoleexamen
+barc-0063 [Skolhistoria] Vilken skola i Stockholm blev 1876 först i Sverige med samundervisning för båda könen på alla stadier? | 0) Norra Real / 1) Beskowska skolan / 2) Palmgrenska samskolan / 3) Whitlockska samskolan
+barc-0064 [Skolhistoria] Vad kallades klasserna 1–2 i den svenska folkskolan mellan 1858 och 1972? | 0) Småskola / 1) Lekskola / 2) Förskola / 3) Barnskola
+barc-0065 [Lärarutbildning] I vilken stad grundades Sveriges första folkskoleseminarium år 1839? | 0) Stockholm / 1) Linköping / 2) Uppsala / 3) Lund
+barc-0066 [Gamla skolor] Föregångaren till vilken skola grundades år 1085 efter en donation från Knut den helige? | 0) Visby gymnasium / 1) Katedralskolan i Lund / 2) Strängnäs gymnasium / 3) Katedralskolan i Uppsala
+barc-0067 [Myndigheter] Vilken myndighet ersattes av Skolverket när det bildades 1991? | 0) Skolinspektionen / 1) Ecklesiastikdepartementet / 2) Skolöverstyrelsen / 3) Utbildningsdepartementet
+barc-0068 [Betygen] Vilket betyg är underkänt i den betygsskala som infördes med läroplanen Lgr 11? | 0) E / 1) F / 2) U / 3) IG
+barc-0069 [Ta studenten] Vad kallas det när studenterna rusar ut ur skolan på studentdagen? | 0) Utrop / 1) Utmarsch / 2) Utspring / 3) Utsläpp
+barc-0070 [Klimatstrejken] Utanför vilken byggnad började Greta Thunberg skolstrejka för klimatet i augusti 2018? | 0) Riksdagshuset / 1) Stockholms stadshus / 2) Kungliga slottet / 3) Rosenbad
+barc-0071 [Klimatstrejken] Under vilket engelskt namn spreds skolstrejkerna för klimatet över världen? | 0) Extinction Rebellion / 1) Fridays for Future / 2) Greenpeace Youth / 3) Earth Hour
+barc-0072 [Barnens rätt] Vilket år antog FN:s generalförsamling barnkonventionen? | 0) 1989 / 1) 1948 / 2) 1979 / 3) 1959
+barc-0073 [Barnens rätt] Upp till vilken ålder räknas en människa som barn enligt FN:s barnkonvention? | 0) Under 16 år / 1) Under 18 år / 2) Under 21 år / 3) Under 15 år
+barc-0074 [Kunskapsmätning] Vilken organisation driver den internationella kunskapsmätningen Pisa? | 0) Världsbanken / 1) Unesco / 2) Unicef / 3) OECD
+barc-0075 [Kunskapsmätning] Hur gamla är eleverna som testas i den internationella Pisa-undersökningen? | 0) 18 år / 1) 13 år / 2) 12 år / 3) 15 år
+barc-0076 [Gymnasiet] I vilken stad har stiftelsen bakom International Baccalaureate sitt säte? | 0) Genève / 1) Paris / 2) Haag / 3) Bryssel
+barc-0077 [Första skoldagen] Vad får tyska barn traditionellt när de börjar skolan? | 0) En egen griffeltavla / 1) En krans av blommor / 2) Ett äpple att ge läraren / 3) En stor strut med godis
+barc-0078 [Rätt till skola] Från vilket land kommer utbildningsaktivisten Malala Yousafzai? | 0) Pakistan / 1) Afghanistan / 2) Indien / 3) Bangladesh
+barc-0079 [Rätt till skola] Med vem delade Malala Yousafzai Nobels fredspris år 2014? | 0) Leymah Gbowee / 1) Kailash Satyarthi / 2) Denis Mukwege / 3) Muhammad Yunus
+barc-0080 [Skolsegregation] I vilken amerikansk delstat blev sexåriga Ruby Bridges 1960 första svarta barn i en vit grundskola? | 0) Mississippi / 1) Louisiana / 2) Georgia / 3) Alabama
+barc-0081 [Skolsegregation] Vilket år förbjöd USA:s högsta domstol separata skolor för svarta och vita i målet Brown mot skolstyrelsen? | 0) 1948 / 1) 1968 / 2) 1963 / 3) 1954
+barc-0082 [Internatskolor] Vilken kung grundade den engelska internatskolan Eton College år 1440? | 0) Henrik VI / 1) Henrik VIII / 2) Edvard III / 3) Rikard II
+barc-0083 [Internatskolor] Vid vilken engelsk internatskola gick både Lord Byron och Winston Churchill? | 0) Rugby School / 1) Harrow School / 2) Eton College / 3) Charterhouse
+barc-0084 [Pedagogiker] Vem grundade den pedagogik som tillämpas vid waldorfskolor? | 0) Rudolf Steiner / 1) Friedrich Fröbel / 2) Maria Montessori / 3) A.S. Neill
+barc-0085 [Alternativa skolor] I vilken stad grundades den första waldorfskolan år 1919? | 0) Stuttgart / 1) München / 2) Wien / 3) Basel
+barc-0086 [Förskolans historia] Vilket år öppnades den första kindergarten, i Bad Blankenburg i Thüringen? | 0) 1901 / 1) 1872 / 2) 1789 / 3) 1837
+barc-0087 [Läroböcker förr] Vilken tjeckisk pedagog skrev Orbis Pictus, som ibland räknas som världens första bilderbok? | 0) Comenius / 1) Jan Hus / 2) Pestalozzi / 3) Erasmus av Rotterdam
+barc-0088 [Pedagogiker] Från vilket land kom pedagogen Johann Heinrich Pestalozzi? | 0) Schweiz / 1) Nederländerna / 2) Österrike / 3) Tyskland
+barc-0089 [Learning by doing] Vilken amerikansk filosof och pedagog förknippas med devisen learning by doing? | 0) John Dewey / 1) William James / 2) Horace Mann / 3) B.F. Skinner
+barc-0090 [Pedagogiker] I vilken stad öppnade Maria Montessori sitt daghem Casa dei Bambini år 1907? | 0) Florens / 1) Neapel / 2) Milano / 3) Rom
+barc-0091 [Scouting] Vad lyder scoutrörelsens motto på svenska? | 0) Var redo / 1) Framåt / 2) Tillsammans / 3) Håll ut
+barc-0092 [Lägerliv] Vad kallas ett stort internationellt scoutläger? | 0) Moot / 1) Powwow / 2) Jamboree / 3) Rally
+barc-0093 [Jamboree] I vilken stad hölls den första världsscoutjamboreen år 1920? | 0) Stockholm / 1) Bryssel / 2) London / 3) Paris
+barc-0094 [Jamboree] Hur ofta anordnas världsscoutjamboreen normalt? | 0) Varje år / 1) Vart tionde år / 2) Vartannat år / 3) Vart fjärde år
+barc-0095 [Jamboree] Nära vilken stad hölls världsscoutjamboreen när Sverige var värd år 2011? | 0) Halmstad / 1) Växjö / 2) Kristianstad / 3) Karlstad
+barc-0096 [Scoutgrundaren] I vilket afrikanskt land ligger scoutrörelsens grundare Robert Baden-Powell begravd? | 0) Sydafrika / 1) Tanzania / 2) Uganda / 3) Kenya
+barc-0097 [Scoutgrundaren] Vilket spårtecken finns graverat på Robert Baden-Powells gravsten? | 0) Ett kryss i en kvadrat / 1) En cirkel med en prick i mitten / 2) En pil som pekar uppåt / 3) Tre parallella streck
+barc-0098 [Scoutgrundaren] Vad hade Robert Baden-Powell och hans hustru Olave gemensamt, trots 32 års åldersskillnad? | 0) Samma förnamn i dop / 1) Samma födelsedag / 2) Samma högskola / 3) Samma födelsestad
+barc-0099 [Scoutgrundaren] Vilken bok av Robert Baden-Powell kom ut 1908 och blev scoutrörelsens grund? | 0) Aids to Scouting / 1) The Jungle Book / 2) Rovering to Success / 3) Scouting for Boys
+barc-0100 [Scoutgrundaren] Vilken belägrad stad under andra boerkriget gjorde Robert Baden-Powell till nationalhjälte? | 0) Mafeking / 1) Kimberley / 2) Ladysmith / 3) Pretoria
+barc-0101 [Scouting] Vilken heraldisk blomma är scoutrörelsens internationella symbol? | 0) Lotusblomman / 1) Rosen / 2) Liljan / 3) Tisteln
+barc-0102 [Scouting] Vilket plagg bärs traditionellt runt halsen till scoutdräkten? | 0) En halsduk / 1) En slips / 2) En fluga / 3) En medaljong
+barc-0103 [Scouting] Hur många fingrar hålls rakt upp i den svenska scouthälsningen? | 0) Fyra / 1) Fem / 2) Två / 3) Tre
+barc-0104 [Djungelboken] Vilken ledarvarg i Djungelboken har gett namn åt ledarna för vargungarna inom brittisk scouting? | 0) Tabaqui / 1) Shere Khan / 2) Mowgli / 3) Akela
+barc-0105 [Scouter i USA] Vad kallas den mest prestigefyllda rangen inom Boy Scouts of America? | 0) Golden Wolf / 1) First Class Scout / 2) Eagle Scout / 3) Silver Arrow
+barc-0106 [Scoutledare] Vad kallas den internationella scoutledarutbildning där deltagarna får två träpärlor i ett lädersnöre? | 0) Queen's Scout / 1) Silver Wolf / 2) Jamboree Award / 3) Wood Badge
+barc-0107 [Flickscouting] Vem grundade 1910 en scoutrörelse för flickor efter sin brors modell? | 0) Juliette Gordon Low / 1) Agnes Baden-Powell / 2) Olave Baden-Powell / 3) Emmeline Pankhurst
+barc-0108 [Scoutpionjärer] Vilken författare av berömda djurberättelser var med och grundade Boy Scouts of America? | 0) Jack London / 1) Ernest Thompson Seton / 2) Rudyard Kipling / 3) Mark Twain
+barc-0109 [Scouting i Sverige] I vilken stad grundade gymnastikläraren Ebbe Lieberath scoutkåren Riddarpojkarna år 1910? | 0) Stockholm / 1) Uppsala / 2) Göteborg / 3) Malmö
+barc-0110 [Minnesträning] Från vilken författares roman har scouternas minnesövning Kims lek fått sitt namn? | 0) Rudyard Kipling / 1) Robert Louis Stevenson / 2) Jules Verne / 3) Mark Twain
+barc-0111 [Ungdomsrörelser] I vilken stad grundades YMCA, på svenska KFUM, år 1844? | 0) Edinburgh / 1) Genève / 2) New York / 3) London
+barc-0112 [Ungdomsrörelser] Vad står den röda triangeln i KFUK-KFUM:s symbol för? | 0) Hem, skola och kyrka / 1) Kropp, själ och ande / 2) Frihet, jämlikhet och broderskap / 3) Tro, hopp och kärlek
+barc-0113 [Ungdomsrörelser] Vilka fyra ord står de fyra H:na för i ungdomsorganisationen 4H? | 0) Hem, hopp, hjälp, heder / 1) Huvud, hjärta, hand, hälsa / 2) Hav, himmel, hage, hus / 3) Hjältemod, heder, hälsa, hopp
+barc-0114 [Ungdomsrörelser] Vad hette Sovjetunionens kommunistiska ungdomsförbund för 14–28-åringar? | 0) Komsomol / 1) Pionjärerna / 2) Spartak / 3) Oktoberbarnen
+barc-0115 [Ungdomsrörelser] Vad betyder namnet på den tyska ungdomsrörelsen Wandervogel från kring 1900? | 0) Morgonstjärna / 1) Flyttfågel / 2) Vandrarhem / 3) Skogsfolk
+barc-0116 [Friluftsliv] Vilken organisation skapade sagofiguren Skogsmulle för barns friluftsverksamhet? | 0) Friluftsfrämjandet / 1) Scouterna / 2) Fältbiologerna / 3) Naturskyddsföreningen
+barc-0117 [Ungdomsrörelser] Vilken brittisk kristen pojkrörelse från 1880-talet var en av förebilderna för scoutrörelsen? | 0) Church Lads' Brigade / 1) Woodcraft Folk / 2) Young Farmers / 3) Boys' Brigade
+barc-0118 [Flickscouting] Vad heter scoutrörelsens världsorganisation för flickor, bildad 1928? | 0) YWCA / 1) WAGGGS / 2) WOSM / 3) IFYE
+barc-0119 [Barnvisor] Vad heter Imse vimse spindel på engelska? | 0) Itsy Bitsy Spider / 1) Little Miss Muffet / 2) Hickory Dickory Dock / 3) Baa, Baa, Black Sheep
+barc-0120 [Barnvisor] Vilken barnvisa sjungs till samma melodi som Blinka lilla stjärna? | 0) Björnen sover / 1) Imse vimse spindel / 2) Bä, bä, vita lamm / 3) Lilla snigel
+barc-0121 [Mozart i barnkammaren] Vilken kompositör skrev tolv pianovariationer på melodin till Blinka lilla stjärna? | 0) Beethoven / 1) Mozart / 2) Haydn / 3) Chopin
+barc-0122 [Ramsor och rim] Vilka publicerade 1806 dikten The Star, som blev texten till Twinkle, Twinkle, Little Star? | 0) Christina och Dante Rossetti / 1) Systrarna Ann och Jane Taylor / 2) Charlotte och Emily Brontë / 3) Bröderna Grimm
+barc-0123 [Vaggvisor] Vilken tonsättare skrev 1868 den kända vaggvisan Wiegenlied? | 0) Robert Schumann / 1) Felix Mendelssohn / 2) Franz Schubert / 3) Johannes Brahms
+barc-0124 [Viral barnsång] Från vilket land kommer företaget Pinkfong, som gjorde Baby Shark till ett Youtube-fenomen 2018? | 0) Sydkorea / 1) USA / 2) Kina / 3) Japan
+barc-0125 [På franska] Vad heter barnvisan Broder Jakob på franska? | 0) Frère Michel / 1) Frère Jacques / 2) Père Jacques / 3) Frère Joseph
+barc-0126 [Klassiskt citat] Vilken tonsättare lät Broder Jakob återkomma som tema i sin första symfoni? | 0) Gustav Mahler / 1) Claude Debussy / 2) Richard Strauss / 3) Anton Bruckner
+barc-0127 [Första inspelningen] Vilken barnramsa spelade Thomas Edison in år 1877? | 0) Mary Had a Little Lamb / 1) London Bridge Is Falling Down / 2) Twinkle, Twinkle, Little Star / 3) Humpty Dumpty
+barc-0128 [Visor i världen] Var dansade man egentligen enligt historien bakom den franska visan Sur le pont d'Avignon? | 0) Under bron / 1) Ovanpå bron / 2) I påvepalatset / 3) På stadsmuren
+barc-0129 [Barnvisor] Vad heter bonden i den svenska versionen av Old MacDonald Had a Farm? | 0) Olle Jansson / 1) Lars Persson / 2) Per Olsson / 3) Pelle Svensson
+barc-0130 [Midsommardans] Vid vilken högtid dansar man i Sverige främst Små grodorna kring en stång? | 0) Påsk / 1) Nationaldagen / 2) Valborg / 3) Midsommar
+barc-0131 [Danslekar] Från vilken fransk revolutionsmarsch tros melodin till Små grodorna komma? | 0) Ça ira / 1) Marseljäsen / 2) Karmanjolen / 3) Löksången
+barc-0132 [Födelsedagen] Vilken sång sjungs vid födelsedagsuppvaktningar i Sverige? | 0) Hej tomtegubbar / 1) Helan går / 2) Du gamla, du fria / 3) Ja, må han leva
+barc-0133 [Vaggvisor] Vem skrev vaggvisan Byssan lull? | 0) Lennart Hellsing / 1) Alice Tegnér / 2) Evert Taube / 3) Nils Ferlin
+barc-0134 [Barnvisor] Vem skrev barnvisan Mors lilla Olle från 1895? | 0) Astrid Lindgren / 1) Elsa Beskow / 2) Lennart Hellsing / 3) Alice Tegnér
+barc-0135 [Ramsor och rim] Vilken svensk författare översatte 1872 barnramsan Baa, Baa, Black Sheep till svenska? | 0) August Strindberg / 1) Selma Lagerlöf / 2) Viktor Rydberg / 3) Verner von Heidenstam
+barc-0136 [Sånglekar] Vilken svensk sånglek påminner om leken till London Bridge Is Falling Down? | 0) Skära, skära havre / 1) Björnen sover / 2) Bro bro breja / 3) Prästens lilla kråka
+barc-0137 [Handlekar] I vilket land har handleken sten, sax, påse sitt ursprung? | 0) Korea / 1) Kina / 2) Indien / 3) Japan
+barc-0138 [Handlekar] Vad kallas påsen i sten, sax, påse på de flesta andra europeiska språk? | 0) Hand / 1) Säck / 2) Papper / 3) Duk
+barc-0139 [Viskleken] Vad heter viskleken på brittisk engelska? | 0) Simon says / 1) Chinese whispers / 2) Hot potato / 3) Blind man's buff
+barc-0140 [Gårdslekar] Vad heter leken där man hoppar grensle över en kamrats framåtböjda rygg? | 0) Bockhornsleken / 1) Grodhoppet / 2) Hoppa bock / 3) Hoppa hage
+barc-0141 [Dragkamp] Vad kallas den person som står längst bak i ett dragkampslag? | 0) Sist-ut / 1) Vikt / 2) Ankare / 3) Kapten
+barc-0142 [Bollekar] Vilken sorts boll slår man vanligen iväg i brännboll? | 0) En volleyboll / 1) En fotboll / 2) En basebollboll / 3) En tennisboll
+barc-0143 [Bollekar] Vilken spelare saknas i brännboll till skillnad från baseboll? | 0) Utespelaren / 1) Kastaren / 2) Slagmannen / 3) Lyraren
+barc-0144 [Bollekar] Vad heter den amerikanska varianten av spökboll? | 0) Stickball / 1) Kickball / 2) Dodgeball / 3) Tetherball
+barc-0145 [Vinterlekar] Vad heter snöbollskrig som organiserad sport, med ett japanskt namn? | 0) Sumikko / 1) Yukimochi / 2) Yukigassen / 3) Kamakura
+barc-0146 [Kalaslekar] Hur försöker deltagarna komma åt godiset i en piñata? | 0) De drar i ett snöre i botten / 1) De klipper upp den med sax / 2) De slår sönder den med en käpp / 3) De kastar bollar på den
+barc-0147 [Kalaslekar] Hur många spetsar har den traditionella stjärnformade piñatan i Mexiko? | 0) Fem / 1) Tolv / 2) Sju / 3) Sex
+barc-0148 [Skolgården] Under vilken årstid spelas det traditionellt kula på svenska skolgårdar? | 0) Hösten / 1) Vintern / 2) Sensommaren / 3) Våren
+barc-0149 [Skolgården] Vad kallas kulor av rostfritt stål i svenskt kulspel? | 0) Pärlor / 1) Bölingar / 2) Stålisar / 3) Dankar
+barc-0150 [Tafatt] Vad kallas den fristad i tafatt där de jagade inte får tas? | 0) Fred / 1) Halt / 2) Stopp / 3) Pax
+barc-0151 [Tipspromenaden] Med vilka tecken märks svarsalternativen i en vanlig tipspromenad? | 0) I, II och III / 1) Ja, Nej och Kanske / 2) A, B och C / 3) 1, X och 2
+barc-0152 [Lekplatsen] I vilken stad patenterades den första klätterställningen år 1920? | 0) London / 1) Berlin / 2) New York / 3) Chicago
+barc-0153 [Papper och penna] Vad ritar spelledaren bit för bit i hänga gubbe när någon gissar på en bokstav som inte finns? | 0) Ett hus / 1) En hängd streckgubbe / 2) En galge med en fågel / 3) En stege
+barc-0154 [Sällskapslekar] Vad går spelet plockepinn ut på? | 0) Att bygga ett torn av pinnar / 1) Att lägga pinnar i mönster / 2) Att ta en pinne i taget utan att rubba de andra / 3) Att kasta pinnar närmast en linje
+barc-0155 [Subkulturer] Vilket ord är namnet på 1960-talets brittiska mods en förkortning av? | 0) Moderat / 1) Modist / 2) Modernist / 3) Modell
+barc-0156 [Subkulturer] Vilka fordon förknippas med den brittiska modkulturen på 1960-talet? | 0) Brittiska sportbilar / 1) Italienska skotrar / 2) Franska mopeder / 3) Amerikanska motorcyklar
+barc-0157 [Subkulturer] Vilken sorts bilar förknippas framför allt med de svenska raggarna? | 0) Brittiska minibilar / 1) Tyska folkvagnar / 2) Amerikanska bilar / 3) Italienska sportbilar
+barc-0158 [Subkulturer] Vad kallades unga män i 1940-talets Sverige som bar överstora kavajer och lyssnade på swing? | 0) Raggare / 1) Dandyer / 2) Swingpjattar / 3) Jazzkatter
+barc-0159 [Generationer] Vilken författares bok gav namn åt Generation X? | 0) Chuck Palahniuk / 1) Douglas Coupland / 2) Bret Easton Ellis / 3) Jack Kerouac
+barc-0160 [Generationer] Ungefär vilka år varade babyboomen i USA efter andra världskriget? | 0) 1939–1945 / 1) 1946–1964 / 2) 1950–1970 / 3) 1965–1980
+barc-0161 [Tonåren] Vilka åldrar omfattar tonåren? | 0) 12–18 år / 1) 14–20 år / 2) 13–19 år / 3) 10–16 år
+barc-0162 [Födelsedagar] Vilken födelsedag firas med en quinceañera i Latinamerika? | 0) 16-årsdagen / 1) 18-årsdagen / 2) 13-årsdagen / 3) 15-årsdagen
+barc-0163 [Samlarmani] Vad var POG ursprungligen innan ordet blev namn på 1990-talets samlarbrickor? | 0) Ett kanadensiskt flingmärke / 1) En brittisk serietidning / 2) Ett japanskt tv-program / 3) Ett juicemärke från Hawaii
+barc-0164 [Leksaksfluga] Vad sitter i mitten av en fidget spinner och får den att snurra länge? | 0) En fjäder / 1) En magnet / 2) Ett batteri / 3) Ett kullager
+barc-0165 [Utbyte] Vad heter EU:s program för utbyte inom utbildning, ungdom och idrott? | 0) Comenius / 1) Leonardo / 2) Erasmus / 3) Socrates
+barc-0166 [Skolformer] Vad kallas en skola där eleverna bor vid skolan under terminerna? | 0) Internatskola / 1) Realskola / 2) Kvällsskola / 3) Friskola
+barc-0167 [Skolformer] Vad kallas utbildningsformen där föräldrarna själva tar ansvar för barnens undervisning? | 0) Distansundervisning / 1) Privatskola / 2) Hemundervisning / 3) Fjärrskola
+barc-0168 [Trollkarlsvärlden] Vem är den vise rektorn på Hogwarts i böckerna om Harry Potter? | 0) Severus Snape / 1) Albus Dumbledore / 2) Minerva McGonagall / 3) Rubeus Hagrid
+barc-0169 [Trollkarlsvärlden] Hur många böcker ingår i huvudserien om Harry Potter? | 0) Fem / 1) Sju / 2) Åtta / 3) Sex
+barc-0170 [Harry Potter] Vem är Harry Potters gudfar? | 0) Arthur Weasley / 1) Sirius Black / 2) Remus Lupin / 3) Albus Dumbledore
+barc-0171 [Harry Potter] Vad heter Hermione i efternamn i böckerna om Harry Potter? | 0) Weasley / 1) Granger / 2) Lovegood / 3) Longbottom
+barc-0172 [Harry Potter] Vem kommer och berättar för Harry Potter att han är trollkarl? | 0) Rubeus Hagrid / 1) Albus Dumbledore / 2) Sirius Black / 3) Minerva McGonagall
+barc-0173 [Skolresan] Vad heter skoltåget som tar Harry Potter och de andra eleverna till Hogwarts? | 0) Diagonalexpressen / 1) Nattbussen / 2) Trollkarlståget / 3) Hogwartsexpressen
+barc-0174 [Dagböcker] Vad kallade Anne Frank sin dagbok? | 0) Lotta / 1) Kitty / 2) Margot / 3) Liesel
+barc-0175 [Var redo] Vad kallas de yngre scouterna i sektionen Cub Scouts traditionellt på svenska? | 0) Vargungar / 1) Rävungar / 2) Örnungar / 3) Björnungar
+barc-0176 [Ordets ursprung] Vad betyder det engelska ordet scout, som gett scoutrörelsen dess namn? | 0) Lägerbo / 1) Vägvisare / 2) Vandrare / 3) Spejare
+barc-0177 [Scouting i Sverige] Vad kallas en lokal scoutförening i Sverige? | 0) Scoutklubb / 1) Scoutgille / 2) Scoutlag / 3) Scoutkår
+barc-0178 [Kalaslekar] I vilken tävlingslöpning ska den tävlande inte tappa ägget? | 0) Kyparlöpning / 1) Kärringkånk / 2) Trebenslöpning / 3) Ägg på sked
+barc-0179 [Kalaslekar] Vad har deltagarna runt benen när de tävlar i säcklöpning? | 0) Ett gummiband / 1) Ett rep / 2) En handduk / 3) En säck
+barc-0180 [Vinterlekar] Varför har många svenska skolor förbjudit snöbollskrig? | 0) Snön tar slut för snögubbar / 1) Det stör grannarna / 2) Skaderisken för ögonen / 3) Det sliter på skolans fönster
+barc-0181 [Ramsor] Vad kallas en ramsa som barn använder för att räkna ut vem som ska vara den i en lek? | 0) Räkneramsa / 1) Tungvrickare / 2) Ordspråk / 3) Vaggvisa
+barc-0182 [Leksaksfluga] Runt vilken kroppsdel snurrar man vanligen en rockring? | 0) Fotleden / 1) Midjan / 2) Halsen / 3) Armen
+barc-0183 [Sånglekar] Vad gör björnen när sången tar slut i sångleken Björnen sover? | 0) Sjunger nästa vers / 1) Somnar om / 2) Byter plats med någon / 3) Vaknar och jagar de andra
+barc-0184 [Sånglekar] Vilken Bellmanvisa har gett melodin till sångleken Björnen sover? | 0) Gubben Noak / 1) Fjäriln vingad syns på Haga / 2) Ulla, min Ulla / 3) Märk hur vår skugga
+barc-0185 [I klassrummet] Vilken färg har tavlan i uttrycket svarta tavlan ofta haft i verkligheten? | 0) Grå / 1) Mörkbrun / 2) Mörkblå / 3) Mörkgrön
+barc-0186 [Skolämnen] Vilket år infördes slöjd som skolämne i Sverige? | 0) 1905 / 1) 1878 / 2) 1842 / 3) 1946
+barc-0187 [Skolstadier] Vilka årskurser omfattar högstadiet i den svenska grundskolan? | 0) 6–9 / 1) 7–9 / 2) 4–6 / 3) 8–10
+barc-0188 [Hela havet stormar] Till vilken stad reser man i det tyska namnet på leken hela havet stormar? | 0) Jerusalem / 1) Wien / 2) Rom / 3) Berlin
+barc-0189 [Resa i Europa] För vilka infördes Interrailkortet när det lanserades 1972? | 0) Pensionärer över 65 år / 1) Universitetsstudenter / 2) Familjer med barn / 3) Ungdomar under 21 år
+barc-0190 [Hippieåren] Vilka använde slagordet flower power på 1960-talet? | 0) Mods / 1) Hippies / 2) Raggare / 3) Punkare
+barc-0191 [Ungdomskultur] Ur vilken musikkultur sprang gothkulturen fram i 1970-talets England? | 0) Progrocken / 1) Punken / 2) Discon / 3) Hårdrocken
+barc-0192 [Hiphop] Under vilket årtionde uppstod breakdance som ett av hiphopkulturens element? | 0) 1960-talet / 1) 1990-talet / 2) 1950-talet / 3) 1970-talet
+barc-0193 [Fans] Vad kallas berättelser som fans skriver i redan existerande fiktiva världar? | 0) Fanfiction / 1) Spinoff / 2) Fanzine / 3) Parodi
+barc-0194 [Vaggvisor] Vad kallas en visa som sjungs för att små barn lättare ska somna? | 0) Vaggvisa / 1) Ballad / 2) Ramsa / 3) Psalm
+barc-0195 [Sånglekar] Vad kallas en lek som leks till en sång, till exempel en ringlek eller fingerlek? | 0) Charad / 1) Räkneramsa / 2) Sånglek / 3) Kanon
+barc-0196 [Elevinflytande] Vad kallas elevernas egen förening på en grundskola, som driver elevernas frågor? | 0) Föräldraråd / 1) Lärarkollegium / 2) Skolstyrelse / 3) Elevråd
+barc-0197 [På hjul] Vad kallas rullskridskor där alla hjul sitter på rad? | 0) Heelys / 1) Quads / 2) Inlines / 3) Trehjulingar
+barc-0198 [Musik i fickan] Vilket japanskt företag lanserade den bärbara kassettspelaren Walkman år 1979? | 0) Sharp / 1) Toshiba / 2) Sony / 3) Panasonic
+barc-0199 [Barnens dag] Vilket land firar barnens dag Kodomo no hi den 5 maj? | 0) Thailand / 1) Kina / 2) Japan / 3) Sydkorea
+barc-0200 [Skolkläder] Vilket land har en lång tradition av skoluniformer som tagits över av många samväldesländer? | 0) Nederländerna / 1) Frankrike / 2) Tyskland / 3) Storbritannien
+barc-0201 [Bokstavera] Vad tävlar barn i vid en amerikansk spelling bee? | 0) Stavning / 1) Utantillinlärning av dikter / 2) Huvudräkning / 3) Geografi
+barc-0202 [Flickscouter] Vad säljer amerikanska flickscouter varje år för att samla in pengar, en tradition sedan 1917? | 0) Kakor / 1) Lotter / 2) Majblommor / 3) Jultidningar
+barc-0203 [Samlarmani] Vad är Silly Bandz, som blev en trend bland barn på 2000-talet? | 0) Formade gummiband att bära som armband / 1) Doftande suddgummin / 2) Klistermärken med glitter / 3) Samlarkort med husdjur
+barc-0204 [Ungdomsböcker] Vilket yrke har W.E. Johns bokhjälte Biggles? | 0) Pilot / 1) Sjökapten / 2) Journalist / 3) Detektiv
+barc-0205 [Tonårsspion] Vem skrev ungdomsböckerna om spionen Alex Rider? | 0) Eoin Colfer / 1) Charlie Higson / 2) Anthony Horowitz / 3) Robert Muchamore
+barc-0206 [Skolryggsäcken] I vilket land bär lågstadiebarn traditionellt den fasta skolryggsäcken randoseru? | 0) Sydkorea / 1) Kina / 2) Japan / 3) Vietnam
+barc-0207 [Dragkamp] Vad drar de två lagen i vid dragkamp? | 0) En stång / 1) Ett lakan / 2) En kedja / 3) Ett rep
+barc-0208 [Skolavslutning] I vilken sorts byggnad hålls svenska skolavslutningar ofta? | 0) En idrottshall / 1) En kyrka / 2) Ett stadshus / 3) En teater
+barc-0209 [Förr i tiden] Vad kallades en kvinnlig privatlärare som undervisade barn i hemmet förr? | 0) Guvernant / 1) Barnsköterska / 2) Husfru / 3) Klockare
+barc-0210 [Räddade barn] Till vilket land kom de flesta av de judiska barn som räddades med Kindertransport 1938–1940? | 0) Storbritannien / 1) USA / 2) Sverige / 3) Schweiz
+barc-0211 [Dagboksromaner] Vad heter Jeff Kinneys bokserie Dagbok för alla mina fans på engelska? | 0) The Secret Diary of a Teen / 1) Dear Dumb Diary / 2) Diary of a Wimpy Kid / 3) Diary of a Nobody
+barc-0212 [Brädspel för barn] Från vilket land kommer brädspelet ormar och stegar ursprungligen? | 0) Persien / 1) Kina / 2) Egypten / 3) Indien
+barc-0213 [Lekplatsen] Vilka tränade ursprungligen i de första mekaniska karusellerna? | 0) Sjömän / 1) Akrobater / 2) Bågskyttar / 3) Kavallerister
+barc-0214 [Skolvägen] Vilken färg infördes 1939 som standard för skolbussar i Nordamerika? | 0) Blå / 1) Vit / 2) Gul / 3) Röd
+barc-0215 [Halvgudar] Vilka två diagnoser har Percy Jackson i Rick Riordans böcker? | 0) Epilepsi och ADHD / 1) Autism och astma / 2) Dyslexi och diabetes / 3) ADHD och dyslexi
+barc-0216 [Ungdomsklassiker] I vilket hav ligger den öde ö där skolpojkarna strandar i Flugornas herre? | 0) Karibiska havet / 1) Medelhavet / 2) Indiska oceanen / 3) Stilla havet
+barc-0217 [Harry Potter] Vem mördade Harry Potters föräldrar? | 0) Severus Snape / 1) Lord Voldemort / 2) Draco Malfoy / 3) Sirius Black
+barc-0218 [Brädspel för barn] På vilken ruta måste man hamna för att vinna i ormar och stegar? | 0) Ruta 100 / 1) Ruta 50 / 2) Ruta 99 / 3) Ruta 64
+barc-0219 [Generationer] Vilken generation kallas på engelska millennials? | 0) Generation Z / 1) Generation X / 2) Babyboomers / 3) Generation Y
+barc-0220 [Gymnasiet] Hur många år är den svenska gymnasieskolan oftast? | 0) Fem år / 1) Tre år / 2) Två år / 3) Fyra år
+barc-0221 [Skollov] Vilket är det längsta lovet under ett svenskt skolår? | 0) Jullovet / 1) Påsklovet / 2) Sommarlovet / 3) Sportlovet
+barc-0222 [Skolstart] Sedan 2018 har alla svenska sexåringar obligatorisk skolgång i vilken skolform? | 0) Förskoleklass / 1) Förskola / 2) Fritidshem / 3) Lågstadiet
+barc-0223 [Ringlekar] Vilket ord ropar den som går runt i ringen för att välja jagare i leken Duck, duck, goose? | 0) Goose / 1) Duck / 2) Chicken / 3) Swan
+barc-0224 [Visor i världen] Från vilken världsdel kommer folkvisan Old MacDonald Had a Farm? | 0) Afrika / 1) Europa / 2) Australien / 3) Nordamerika
+barc-0225 [Pedagogiker] Vilken filosofs idéer brukar Pestalozzis pedagogik beskrivas som en praktisk tillämpning av? | 0) John Locke / 1) Voltaire / 2) Jean-Jacques Rousseau / 3) Immanuel Kant
+barc-0226 [Pedagogiker] Vid vilken pedagogs skola i Yverdon arbetade Friedrich Fröbel som informator? | 0) Comenius / 1) Basedow / 2) Montessori / 3) Pestalozzi
+barc-0227 [Alternativa skolor] Vilken livsåskådning bygger waldorfpedagogiken på? | 0) Antroposofin / 1) Pietismen / 2) Teosofin / 3) Stoicismen
+barc-0228 [Skolsegregation] Vilken amerikansk president skickade soldater till skolan i Little Rock 1957 för att skydda de svarta eleverna? | 0) Dwight D. Eisenhower / 1) Harry S. Truman / 2) John F. Kennedy / 3) Lyndon B. Johnson
+barc-0229 [Swinging London] Vilka drabbade samman med mods i kravaller i engelska badorter 1964? | 0) Punkare / 1) Rockers / 2) Skinheads / 3) Teddy boys
+barc-0230 [Swinging London] Vilken gata i London var ett av modkulturens modecentra på 1960-talet? | 0) Oxford Street / 1) Baker Street / 2) Carnaby Street / 3) Abbey Road
+barc-0231 [Hippieåren] I vilken stad samlades över 100 000 människor i kvarteret Haight-Ashbury under Summer of Love 1967? | 0) San Francisco / 1) Seattle / 2) New York / 3) Los Angeles
+barc-0232 [Studentexamen] I vilket land skriver gymnasieelever den stora antagningsexamen gaokao? | 0) Sydkorea / 1) Vietnam / 2) Kina / 3) Japan
+barc-0233 [Internatskolor] Vilka åldrar har pojkarna som går på Eton College? | 0) 7–13 år / 1) 13–18 år / 2) 16–21 år / 3) 11–16 år
+barc-0234 [Gymnasiet] På vilka språk sker undervisningen i International Baccalaureate Diploma Programme? | 0) Engelska, kinesiska eller arabiska / 1) Engelska, spanska eller franska / 2) Endast engelska / 3) Engelska, tyska eller franska
+barc-0235 [Scouting] I vilket land ligger världsscoutcentret Kandersteg International Scout Centre? | 0) Kanada / 1) Österrike / 2) Schweiz / 3) Norge
+barc-0236 [Ungdomskultur] Vad står emo för, namnet på musik- och livsstilen från 1980-talets Washington? | 0) Electronic movement / 1) Emotional modern / 2) Emergency mode / 3) Emotional hardcore
+barc-0237 [Hiphop] Vad kallas en kvinnlig breakdansare? | 0) Fly girl / 1) B-girl / 2) Spin girl / 3) Breakette
+barc-0238 [Dagböcker] Vad är originaltiteln på Anne Franks dagbok? | 0) De Schuilplaats / 1) Het Dagboek / 2) Het Achterhuis / 3) Het Huis aan de Gracht
+barc-0239 [Generationer] Vad har Generation X också kallats i Sverige? | 0) Ironiska generationen / 1) Krigsbarnen / 2) Fyrtiotalisterna / 3) Curlinggenerationen
+barc-0240 [Barnvisor] Vilken äldre brittisk sång bygger The Wheels on the Bus på? | 0) Pop Goes the Weasel / 1) The Grand Old Duke of York / 2) Here We Go Round the Mulberry Bush / 3) London Bridge Is Falling Down
+barc-0241 [Flickscouter] I vilken stad i Georgia höll Juliette Gordon Low det första mötet med amerikanska flickscouter 1912? | 0) Atlanta / 1) Savannah / 2) Augusta / 3) Macon
+barc-0242 [Skolsegregation] Vilken NAACP-advokat följde målet Brown mot skolstyrelsen genom hela överklagandeprocessen? | 0) Malcolm X / 1) Thurgood Marshall / 2) W.E.B. Du Bois / 3) Martin Luther King
+barc-0243 [Alternativa skolor] Vad får eleverna på den engelska demokratiska skolan Summerhill själva välja? | 0) Vilka lektioner de vill gå på / 1) Vilka betyg de får / 2) Vilka lärare som anställs / 3) Vilken skoluniform de bär
+barc-0244 [Lekplatsen] Vilken sorts rörelse gör man när man gungar fram och tillbaka på en gunga? | 0) En vågrörelse / 1) En pendelrörelse / 2) En spiralrörelse / 3) En rotationsrörelse
+barc-0245 [Fritiden] Vad kallas en lokal för organiserad fritidsverksamhet för ungdomar, före 1970-talet även ungdomsgård? | 0) Fritidsgård / 1) Folkets hus / 2) Medborgarhus / 3) Bygdegård
+barc-0246 [Läsa och skriva] Vad skyddade texten på en hornbook, medeltidens alfabetstavla för barn? | 0) En tunn träskiva / 1) Ett lager vax / 2) En glasskiva / 3) Ett genomskinligt skikt av horn
+barc-0247 [Skolsystem] I vilket land finns skolformen Realschule fortfarande kvar? | 0) Tyskland / 1) Danmark / 2) Polen / 3) Nederländerna
+barc-0248 [Generationer] Vilken generation följde efter Generation Y, millenniegenerationen? | 0) Generation Z / 1) Babyboomers / 2) Generation Alfa / 3) Generation X
+barc-0249 [Pappersvikning] Hur många dolda flikar med meddelanden finns på insidan av den vikta pappersleken fortune teller? | 0) Tolv / 1) Åtta / 2) Fyra / 3) Sex
+barc-0250 [Minnesträning] Hur länge får huvudpersonen studera föremålen i den roman som gett namn åt minnesleken Kims lek? | 0) Tio sekunder / 1) Fem minuter / 2) En minut / 3) En timme

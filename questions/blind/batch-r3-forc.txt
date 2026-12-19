@@ -1,0 +1,250 @@
+forc-0001 [Garagestarten] Hur avgjorde Bill Hewlett och David Packard vems efternamn som skulle stå först i företagsnamnet? | 0) Efter alfabetisk ordning / 1) Den äldste fick stå först / 2) Den som satsat mest pengar / 3) De singlade slant
+forc-0002 [Tidiga kunder] Till vilken film behövde Walt Disney Productions utrustning från det unga företaget Hewlett-Packard? | 0) Snövit och de sju dvärgarna / 1) Pinocchio / 2) Bambi / 3) Fantasia
+forc-0003 [Datorjättar] I vilken stad grundade Michael Dell sitt datorföretag 1984? | 0) Houston / 1) Dallas / 2) Austin / 3) San Antonio
+forc-0004 [Speldatorer] Vilket märke för speldatorer är ett dotterbolag till Dell? | 0) Razer / 1) Republic of Gamers / 2) Predator / 3) Alienware
+forc-0005 [Namnets ursprung] Vilka två engelska ord har bildat namnet på datorföretaget Compaq? | 0) Computer and Package / 1) Compact and Quick / 2) Compatibility and Quality / 3) Computer and Quality
+forc-0006 [Hemdatorer] Vad sysslade Commodore med från början, långt innan företaget gjorde hemdatorer? | 0) Reparerade skrivmaskiner / 1) Tillverkade radioapparater / 2) Sålde kassaregister / 3) Gjorde flipperspel
+forc-0007 [Hemdatorer] I vilket land grundade Jack Tramiel företaget Commodore 1954? | 0) USA / 1) Polen / 2) Kanada / 3) Storbritannien
+forc-0008 [Hemdatorer] Vad hette Commodores första persondator, som lanserades 1977? | 0) VIC-20 / 1) Amiga 1000 / 2) Plus/4 / 3) PET
+forc-0009 [Hemdatorer] Vilket datorföretag köpte rättigheterna till Amiga år 1984? | 0) Atari / 1) Apple / 2) Commodore / 3) Sinclair
+forc-0010 [Brittiska datorer] Vilket företag utvecklade hemdatorn BBC Micro åt BBC? | 0) Sinclair Research / 1) Amstrad / 2) Acorn Computers / 3) Psion
+forc-0011 [Förkortningar] Vad stod ARM ursprungligen för, namnet på en processorarkitektur som är vanlig i mobiltelefoner? | 0) Advanced Reduced Memory / 1) Automatic Register Module / 2) Apple RISC Machine / 3) Acorn RISC Machine
+forc-0012 [Processorer] Vilket amerikanskt datorföretag var 1990 med och grundade processorutvecklaren ARM? | 0) IBM / 1) Apple / 2) Intel / 3) Microsoft
+forc-0013 [Halvledare] Vad skulle Texas Instruments första instrument användas till när företaget grundades 1930? | 0) Väderprognoser / 1) Flygnavigering / 2) Radiosändningar / 3) Oljeprospektering
+forc-0014 [Halvledare] I vilken stad har halvledar- och miniräknartillverkaren Texas Instruments sitt huvudkontor? | 0) Houston / 1) Austin / 2) Dallas / 3) San Antonio
+forc-0015 [Grafikkort] Vem grundade grafikkortsföretaget Nvidia 1993 tillsammans med Chris Malachowsky och Curtis Priem? | 0) Jensen Huang / 1) Lisa Su / 2) Morris Chang / 3) Gordon Moore
+forc-0016 [Grafikkort] Vad heter Nvidias serie av grafikkort, som lanserades första gången 1999? | 0) GeForce / 1) Radeon / 2) Voodoo / 3) Matrox
+forc-0017 [Grafikkort] Vilken grafikkortstillverkare köpte processortillverkaren AMD år 2006? | 0) 3dfx / 1) Matrox / 2) S3 Graphics / 3) ATI Technologies
+forc-0018 [Forskningslabb] Vilket företag öppnade det berömda forskningscentret PARC i Palo Alto 1970? | 0) Xerox / 1) IBM / 2) Hewlett-Packard / 3) AT&T
+forc-0019 [Äppelföretaget] Vilket datum grundades Apple år 1976? | 0) 4 juli / 1) 1 januari / 2) 1 april / 3) 11 november
+forc-0020 [Äppelföretaget] Vilken Pepsicochef lockade Steve Jobs 1983 att bli vd för Apple? | 0) John Sculley / 1) Gil Amelio / 2) Michael Spindler / 3) Mike Markkula
+forc-0021 [Äppelföretaget] Vilket företag startade Steve Jobs efter att ha lämnat Apple 1985? | 0) Next / 1) General Magic / 2) Palm / 3) Be Inc.
+forc-0022 [Äppelföretaget] Vilken handdator lanserade Apple 1993? | 0) Newton / 1) Lisa / 2) Pippin / 3) Palm Pilot
+forc-0023 [Äppelföretaget] Vilket japanskt företag tillverkade Apples bärbara dator Powerbook 100 från 1991? | 0) Toshiba / 1) Panasonic / 2) Sharp / 3) Sony
+forc-0024 [Äppelföretaget] Vilken Apple-dator från 1998 saknade diskettstation och använde i stället USB-portar? | 0) iMac / 1) iBook / 2) Power Mac G4 / 3) Macintosh Classic
+forc-0025 [Det bitna äpplet] Vem efterträdde Steve Jobs som vd för Apple i augusti 2011? | 0) Tim Cook / 1) Jony Ive / 2) Phil Schiller / 3) Scott Forstall
+forc-0026 [Bärbart] Vilket år lanserades Apples smarta armbandsur Apple Watch? | 0) 2011 / 1) 2013 / 2) 2017 / 3) 2015
+forc-0027 [Det bitna äpplet] Vilket år blev Apple det första börsnoterade amerikanska företaget att värderas till en biljon dollar? | 0) 2012 / 1) 2015 / 2) 2018 / 3) 2021
+forc-0028 [Big Blue] Vilken enordsslogan införde IBM:s chef Thomas J. Watson år 1915? | 0) Think / 1) Believe / 2) Imagine / 3) Create
+forc-0029 [Skrivmaskiner] Vad kallades den utbytbara typkulan i IBM:s skrivmaskin Selectric från 1961? | 0) Tennisbollen / 1) Golfbollen / 2) Pärlan / 3) Snäckan
+forc-0030 [Big Blue] Åt vilket flygbolag utvecklade IBM bokningssystemet SABRE på 1950-talet? | 0) Pan Am / 1) United Airlines / 2) American Airlines / 3) TWA
+forc-0031 [Big Blue] Vilket frågespråk för databaser är en av IBM:s uppfinningar? | 0) SQL / 1) HTML / 2) Java / 3) Python
+forc-0032 [Microsoft] Till vilken stad i delstaten Washington flyttade Microsoft i februari 1986? | 0) Seattle / 1) Tacoma / 2) Redmond / 3) Spokane
+forc-0033 [Microsoft] Vilket programspråk byggde Microsofts allra första produkt på, när företaget grundades 1975? | 0) Fortran / 1) Cobol / 2) Basic / 3) Pascal
+forc-0034 [Microsoft] Vad hette uppslagsverket för datorer som Microsoft lanserade 1994? | 0) Nupedia / 1) Grolier / 2) Encarta / 3) Infopedia
+forc-0035 [Microsoft] Vilken nyhet i användargränssnittet kännetecknade Windows 95? | 0) En dockningsrad / 1) Röststyrning / 2) En startknapp / 3) Pekskärmsstöd
+forc-0036 [Microsoft] Vilket år lanserades operativsystemet Windows XP? | 0) 1998 / 1) 2001 / 2) 2004 / 3) 2006
+forc-0037 [Snabbmeddelanden] Vilken tjänst för direktmeddelanden lanserade Microsoft 1999? | 0) ICQ / 1) AIM / 2) MSN Messenger / 3) Yahoo! Messenger
+forc-0038 [Microsoft] Med vilket tv-bolag skapade Microsoft nyhetskanalen MSNBC? | 0) CBS / 1) ABC / 2) NBC / 3) Fox
+forc-0039 [Chipjätten] Från vilket halvledarföretag kom Intels grundare Gordon Moore och Robert Noyce? | 0) Texas Instruments / 1) Bell Labs / 2) Fairchild Semiconductor / 3) Motorola
+forc-0040 [Mobilpionjärer] Vad tillverkade Motorola främst under sina första år efter grundandet 1928? | 0) Bilradioapparater / 1) Kylskåp / 2) Telegrafapparater / 3) Skrivmaskiner
+forc-0041 [Satellittelefoner] Hur många satelliter var Motorolas system Iridium ursprungligen tänkt att ha, lika många som grundämnets atomnummer? | 0) 66 / 1) 48 / 2) 92 / 3) 77
+forc-0042 [Smarta telefoner] Vad hette företaget bakom Blackberry-telefonerna innan det bytte namn 2013? | 0) Northern Telecom / 1) Waterloo Wireless / 2) Mobile Data Systems / 3) Research In Motion
+forc-0043 [Smarta telefoner] I vilket land har Blackberry, tidigare Research In Motion, sitt säte? | 0) USA / 1) Kanada / 2) Storbritannien / 3) Finland
+forc-0044 [Kinesisk teknik] Vad betyder ordet xiaomi, som gett mobiltillverkaren Xiaomi dess namn? | 0) Bambu / 1) Lotusblomma / 2) Hirs / 3) Teblad
+forc-0045 [Förkortningar] Vad stod HTC ursprungligen för, namnet på den taiwanesiska mobiltillverkaren? | 0) High Tech Computer / 1) Hong Kong Telecom Company / 2) Handheld Technology Corporation / 3) Hsinchu Tech Center
+forc-0046 [Namnets ursprung] Vilken uppfinning har gett det japanska elektronikföretaget Sharp dess namn? | 0) En stiftpenna / 1) En rakhyvel / 2) En fickkniv / 3) En sax
+forc-0047 [Kontraktstillverkare] Vilket taiwanesiskt företag, känt för att montera elektronik åt andra, köpte japanska Sharp 2016? | 0) Acer / 1) Asus / 2) Foxconn / 3) HTC
+forc-0048 [Halvledare] Vad tillverkar taiwanesiska TSMC på kontrakt åt företag som Apple, AMD och Nvidia? | 0) Pekskärmar / 1) Litiumbatterier / 2) Integrerade kretsar / 3) Kameralinser
+forc-0049 [Halvledare] I vilket land har ASML, som bygger maskiner för att tillverka avancerade datorchip, sitt ursprung? | 0) Tyskland / 1) Nederländerna / 2) Japan / 3) Sydkorea
+forc-0050 [Namnets ursprung] Vad har programvaruföretaget Adobe fått sitt namn efter? | 0) En grekisk gudinna / 1) En indianstam / 2) En ökenstad / 3) En bäck
+forc-0051 [Programvara] Vilket konkurrerande programvaruföretag, känt för Flash, köpte Adobe 2005? | 0) Corel / 1) Macromedia / 2) Quark / 3) Aldus
+forc-0052 [Namnets ursprung] Vad syftar namnet Sun i datorföretaget Sun Microsystems på? | 0) Solen över Kalifornien / 1) Grundarens efternamn / 2) Söndagen då det grundades / 3) Stanford University
+forc-0053 [Uppköp] Vilket programvaruföretag köpte Sun Microsystems år 2010? | 0) IBM / 1) Oracle / 2) Microsoft / 3) Hewlett-Packard
+forc-0054 [Svensk databas] I vilken svensk stad låg företaget MySQL AB, som utvecklade databashanteraren MySQL? | 0) Uppsala / 1) Lund / 2) Linköping / 3) Göteborg
+forc-0055 [Finsk mobiljätte] Vilken slogan, myntad av Ove Strandberg, har Nokia använt tillsammans med sin logotyp? | 0) Life's Good / 1) Connecting People / 2) Think Different / 3) Make Believe
+forc-0056 [Mobilhistoria] I vilken stad ringde Nokia 1991 det första samtalet någonsin i ett nytt digitalt mobilnät? | 0) Helsingfors / 1) Stockholm / 2) London / 3) Köpenhamn
+forc-0057 [Finsk mobiljätte] Vilken entreprenör grundade Nokia år 1865? | 0) Gustav Paulig / 1) Antti Ahlström / 2) Karl Fazer / 3) Fredrik Idestam
+forc-0058 [Finsk mobiljätte] Vilken svensk tv-tillverkare köpte Nokia 1984? | 0) Luxor / 1) Facit / 2) Hasselblad / 3) Electrolux
+forc-0059 [Klassiska mobiler] I vilken stad utvecklades den klassiska mobiltelefonen Nokia 3310? | 0) Helsingfors / 1) Uleåborg / 2) Köpenhamn / 3) Tammerfors
+forc-0060 [Klassiska mobiler] Vilket år började mobiltelefonen Nokia 3310 tillverkas? | 0) 1996 / 1) 2000 / 2) 2003 / 3) 2006
+forc-0061 [Svensk telekom] Vilken tunnelbanestation i Stockholm fick sitt namn efter Ericssons fabrik i Midsommarkransen? | 0) Telefonplan / 1) Midsommarkransen / 2) Liljeholmen / 3) Västertorp
+forc-0062 [Svensk telekom] Vad hette Ericssons datorstyrda telefonväxelsystem som blev en enorm framgång från 1970-talet? | 0) MD110 / 1) DX200 / 2) AXE / 3) Mobitex
+forc-0063 [Japansk elektronik] Från vilket företag köpte Sony filmbolaget Columbia Pictures år 1989? | 0) Coca-Cola / 1) General Electric / 2) Gulf+Western / 3) Time Warner
+forc-0064 [Smarta telefoner] Vad heter Samsungs serie av mobiltelefoner, med modeller som S och Note? | 0) Xperia / 1) Lumia / 2) Pixel / 3) Galaxy
+forc-0065 [Patentstrider] Till vilket företag dömdes Samsung 2012 att betala omkring en miljard dollar för patentintrång? | 0) Apple / 1) Nokia / 2) Microsoft / 3) Motorola
+forc-0066 [Webbens pionjärer] Vilka två Stanfordstudenter grundade webbportalen Yahoo? | 0) Larry Page och Sergey Brin / 1) Jerry Yang och David Filo / 2) Marc Andreessen och Jim Clark / 3) Chad Hurley och Steve Chen
+forc-0067 [Uppköpsförsök] Vilket företag lade 2008 ett bud på 44,6 miljarder dollar på Yahoo, som styrelsen avvisade? | 0) Google / 1) AOL / 2) Microsoft / 3) News Corporation
+forc-0068 [Uppköp] Vilket telekomföretag meddelade 2016 att det skulle köpa Yahoos kärnverksamhet? | 0) AT&T / 1) Verizon / 2) Comcast / 3) T-Mobile
+forc-0069 [Webbläsarkriget] Vem grundade Netscape 1994 tillsammans med Jim Clark? | 0) Tim Berners-Lee / 1) Marc Andreessen / 2) Brendan Eich / 3) Jerry Yang
+forc-0070 [It-bubblan] Vilket företags börsintroduktion i augusti 1995 brukar ses som starten på it-bubblan? | 0) Amazon / 1) Yahoo / 2) Ebay / 3) Netscape
+forc-0071 [Webbläsarkriget] Vilket företag köpte Netscape i mars 1999? | 0) Microsoft / 1) Sun Microsystems / 2) America Online / 3) Yahoo
+forc-0072 [Sökmotorn] Efter vem har Googles rankningsalgoritm Pagerank fått sitt namn? | 0) Sergey Brin / 1) Eric Schmidt / 2) Larry Page / 3) Sundar Pichai
+forc-0073 [Sökmotorn] Vilken informell slogan har Google länge haft i sin uppförandekod? | 0) Think different / 1) Don't be evil / 2) Move fast and break things / 3) Just do it
+forc-0074 [Sökmotorn] Vad kallas Googles huvudkontor, som har utsmyckats med bland annat lavalampor? | 0) Google Campus / 1) Infinite Loop / 2) Googleplex / 3) Googol Tower
+forc-0075 [E-post] Vilket datum lanserade Google e-posttjänsten Gmail år 2004? | 0) 1 april / 1) 1 januari / 2) 4 juli / 3) 24 december
+forc-0076 [Kartor] Vad heter funktionen i Google Maps som sedan 2007 visar fotografier tagna från gatunivå? | 0) Earth View / 1) Street View / 2) Live View / 3) City View
+forc-0077 [Kartor] Vilket år offentliggjordes karttjänsten Google Maps? | 0) 2001 / 1) 2008 / 2) 2010 / 3) 2005
+forc-0078 [Sociala medier] Vilket år stängdes Googles sociala nätverk Google+ ned? | 0) 2013 / 1) 2015 / 2) 2017 / 3) 2019
+forc-0079 [Näthandel] Vilken filmdatabas på nätet köpte Amazon redan 1998? | 0) Rotten Tomatoes / 1) IMDb / 2) Allmovie / 3) Letterboxd
+forc-0080 [Näthandel] Vilken amerikansk livsmedelskedja köpte Amazon 2017? | 0) Trader Joe's / 1) Safeway / 2) Kroger / 3) Whole Foods Market
+forc-0081 [Näthandel] Vilket anrikt Hollywoodbolag köpte Amazon år 2022? | 0) Paramount Pictures / 1) Universal Pictures / 2) Columbia Pictures / 3) Metro-Goldwyn-Mayer
+forc-0082 [Näthandel] Vad heter Amazons fysiska butiker där kunden handlar med en app utan att passera någon kassa? | 0) Amazon Fresh Box / 1) Amazon Go / 2) Amazon Prime Now / 3) Amazon Instant
+forc-0083 [Näthandel] Vilket år öppnade Amazon sin svenska webbutik? | 0) 2012 / 1) 2016 / 2) 2020 / 3) 2023
+forc-0084 [Ljudböcker] Vilken ljudbokstjänst köpte Amazon år 2008? | 0) Storytel / 1) BookBeat / 2) Spotify Audiobooks / 3) Audible
+forc-0085 [Auktioner] Vilken svensk auktionssajt köpte Ebay 2006 för 365 miljoner kronor? | 0) Blocket / 1) Auktionet / 2) Tradera / 3) Bukowskis
+forc-0086 [Ip-telefoni] Vilket företag köpte Skype år 2005, innan Microsoft tog över 2011? | 0) Ebay / 1) Google / 2) Yahoo / 3) AOL
+forc-0087 [Ip-telefoni] I vilket land var programmerarna baserade som skrev den ursprungliga versionen av Skype? | 0) Lettland / 1) Finland / 2) Litauen / 3) Estland
+forc-0088 [Namnets ursprung] Vad var Skypes ursprungliga namn, bildat av orden Sky peer-to-peer? | 0) Skypeer / 1) Skyphone / 2) Peer2Sky / 3) Skyper
+forc-0089 [Ip-telefoni] Vilken tjänst ersatte Skype när Microsoft lade ned det i maj 2025? | 0) Outlook / 1) Microsoft Lync / 2) Microsoft Teams / 3) Windows Live Messenger
+forc-0090 [Molnlagring] Vilket vardagsbekymmer fick studenterna Drew Houston och Arash Ferdowsi att starta Dropbox 2007? | 0) Att deras hårddiskar kraschade / 1) Att de mejlade filer till sig själva / 2) Att disketter var för små / 3) Att usb-minnen försvann
+forc-0091 [Förkortningar] Vilken förkortning har gett samarbetstjänsten Slack dess namn? | 0) Shared Link And Chat Kit / 1) Simple Live Archive of Chat and Keys / 2) Searchable Log of All Conversation and Knowledge / 3) Secure Line for All Colleagues and Knowhow
+forc-0092 [Bildtjänster] Vilket företag tog 2005 över fototjänsten Flickr från kanadensiska Ludicorp? | 0) Google / 1) Facebook / 2) Yahoo / 3) Microsoft
+forc-0093 [Radannonser] Vad var annonssajten Craigslist när Craig Newmark startade den 1995? | 0) En tidningsbilaga / 1) Ett chattrum / 2) En anslagstavla i ett kafé / 3) En e-postlista
+forc-0094 [Sökmotorer] Vad heter den kinesiska sökmotorn som grundades i Peking år 2000? | 0) Sohu / 1) Baidu / 2) Weibo / 3) Youku
+forc-0095 [Kinesisk teknik] Vilket kinesiskt företag står bakom meddelandeapparna QQ och WeChat? | 0) Alibaba / 1) Baidu / 2) Xiaomi / 3) Tencent
+forc-0096 [Sökmotorer] I vilket land är Yandex den största sökmotorn? | 0) Ukraina / 1) Ryssland / 2) Kazakstan / 3) Polen
+forc-0097 [Strömning] Vilket år började Netflix erbjuda strömning av film över internet? | 0) 1999 / 1) 2003 / 2) 2007 / 3) 2011
+forc-0098 [Videosajten] Vem av Youtubes tre grundare laddade upp sajtens allra första video 2005? | 0) Chad Hurley / 1) Steve Chen / 2) Jawed Karim / 3) Reid Hoffman
+forc-0099 [Videosajten] Vilken slogan hade Youtube mellan 2005 och 2012? | 0) Watch the World / 1) Share Your Story / 2) Broadcast Yourself / 3) You Are the Show
+forc-0100 [Livestreaming] Från vilken webbplats bröts spelströmningstjänsten Twitch ut 2011? | 0) Justin.tv / 1) Ustream / 2) Own3d.tv / 3) Dailymotion
+forc-0101 [Strömning] Vilket år lanserades strömningstjänsten Disney+ i USA? | 0) 2015 / 1) 2019 / 2) 2017 / 3) 2021
+forc-0102 [Förkortningar] Vad står tv-bolagsnamnet HBO för? | 0) Hollywood Broadcasting Office / 1) Home Broadcast Organization / 2) Hudson Bay Office / 3) Home Box Office
+forc-0103 [Musiktjänster] I vilket land lanserades musiktjänsten Deezer 2007? | 0) Tyskland / 1) Nederländerna / 2) Frankrike / 3) Belgien
+forc-0104 [Musiktjänster] Vilken rappare stod bakom köpet av musiktjänsten Tidal år 2015? | 0) Jay-Z / 1) Dr. Dre / 2) Kanye West / 3) Drake
+forc-0105 [Musiktjänster] Vad hette musiktjänsten Tidal innan den nylanserades 2015? | 0) Rdio / 1) Beats Music / 2) Grooveshark / 3) WiMP
+forc-0106 [Musiktjänster] Till vilken stad flyttade de svenska grundarna Soundclouds huvudkontor från Stockholm? | 0) London / 1) Berlin / 2) Amsterdam / 3) Köpenhamn
+forc-0107 [Fildelning] Vem skapade fildelningsprogrammet Napster 1999 som 18-åring? | 0) Bram Cohen / 1) Justin Frankel / 2) Shawn Fanning / 3) Tom Anderson
+forc-0108 [Fildelning] Vilket fildelningsprogram från år 2000 skapades av samma grundare som senare startade Skype? | 0) Kazaa / 1) Limewire / 2) Morpheus / 3) Grokster
+forc-0109 [Fildelning] Vad har ersatt dödskallen i sjörövarflaggan i The Pirate Bays logotyp? | 0) Ett kassettband / 1) En cd-skiva / 2) En diskett / 3) En hörlur
+forc-0110 [Sociala medier] Vad har Facebook fått sitt namn efter? | 0) En roman om studentlivet / 1) En dejtingsajt på Harvard / 2) Ett tecknat seriealbum / 3) Fotokataloger över universitetsstudenter
+forc-0111 [Sociala medier] Under vilket namn lanserade Mark Zuckerberg Facebook i februari 2004? | 0) Facemash / 1) Thefacebook / 2) HarvardConnection / 3) Facebook Campus
+forc-0112 [Sociala medier] Vilken av Paypals grundare gjorde den första investeringen i Facebook 2004? | 0) Elon Musk / 1) Max Levchin / 2) Peter Thiel / 3) Reid Hoffman
+forc-0113 [Sociala medier] Vilka tvillingar anklagade Mark Zuckerberg för att ha tagit deras idé till ett socialt nätverk? | 0) Mark och Scott Kelly / 1) Ross och Norris McWhirter / 2) Cameron och Tyler Winklevoss / 3) Bill och Tom Kaulitz
+forc-0114 [Sociala medier] I vilken stad placerade Facebook sitt internationella huvudkontor 2008? | 0) London / 1) Amsterdam / 2) Luxemburg / 3) Dublin
+forc-0115 [I flödet] Vilket år öppnades Facebook för alla som var över 13 år och hade en e-postadress? | 0) 2004 / 1) 2008 / 2) 2006 / 3) 2010
+forc-0116 [Appnamn] Vilket engelskt uttryck anspelar namnet på meddelandeappen Whatsapp på? | 0) What's that? / 1) Watch out! / 2) What's up? / 3) Wait and see
+forc-0117 [I flödet] Vem av dessa var med och skapade Snapchat som student vid Stanford? | 0) Kevin Systrom / 1) Evan Spiegel / 2) Jack Dorsey / 3) Ben Silbermann
+forc-0118 [I flödet] Vad heter Tiktoks motsvarighet i Kina? | 0) Douyin / 1) Weibo / 2) Kuaishou / 3) Bilibili
+forc-0119 [I flödet] Vilken app köpte Tiktoks kinesiska ägare 2017 för omkring en miljard dollar? | 0) Musical.ly / 1) Vine / 2) Dubsmash / 3) Periscope
+forc-0120 [Diskussionsforum] Vad kallas de egna ämnesforum som användarna kan skapa på Reddit? | 0) Threads / 1) Boards / 2) Channels / 3) Subreddits
+forc-0121 [I flödet] Vilket mediebolag köpte Myspace år 2005? | 0) Time Warner / 1) News Corporation / 2) Viacom / 3) Yahoo
+forc-0122 [Röstchatt] Vilket år lanserades röst- och chattprogrammet Discord, populärt bland datorspelare? | 0) 2009 / 1) 2015 / 2) 2012 / 3) 2018
+forc-0123 [Strömning] Vem grundade Netflix 1997 tillsammans med Reed Hastings? | 0) Ted Sarandos / 1) Marc Benioff / 2) Marc Randolph / 3) Reid Hoffman
+forc-0124 [Strömning] Vilket namn planerade Netflix 2011 för den del av verksamheten som skulle bli ett eget dotterbolag? | 0) Flixmail / 1) Qwikster / 2) Redbox / 3) DVDirect
+forc-0125 [Ljudloggor] Vilket ljud ingår i Netflix ljudlogga ta-dum, enligt ljuddesignern Lon Bender? | 0) Hans vigselring mot ett träskåp / 1) En filmklappa i en studio / 2) En popcornmaskin som startar / 3) En dörr som slås igen
+forc-0126 [Telejättar] Vilket år tvingades AT&T dela upp sina lokala telefonbolag i sju regionala bolag? | 0) 1984 / 1) 1974 / 2) 1991 / 3) 1996
+forc-0127 [Mobiloperatörer] Vilken svensk mobiloperatör tog Vodafone över och bytte namn på 2002? | 0) Europolitan / 1) Comviq / 2) Glocalnet / 3) Halebop
+forc-0128 [Telejättar] Vilken färg är Deutsche Telekoms kännetecken, bland annat i logotypens T? | 0) Turkos / 1) Orange / 2) Magenta / 3) Limegrön
+forc-0129 [Telejättar] Från vilket land kommer telekomföretaget Telefónica, med varumärken som Movistar? | 0) Spanien / 1) Portugal / 2) Mexiko / 3) Argentina
+forc-0130 [Svenskar i toppen] Vilken tidigare Ericssonchef blev vd för amerikanska Verizon 2018? | 0) Carl-Henrik Svanberg / 1) Börje Ekholm / 2) Kurt Hellström / 3) Hans Vestberg
+forc-0131 [Forskningslabb] Vilket företag äger sedan 2016 det berömda forskningslabbet Bell Labs? | 0) Ericsson / 1) Nokia / 2) Cisco / 3) Alphabet
+forc-0132 [Nordisk telekom] Vilket statligt verk ombildades 1993 till bolaget Telia? | 0) Televerket / 1) Postverket / 2) Statens Järnvägar / 3) Vattenfallsverket
+forc-0133 [Nordisk telekom] Vilket James Bond-doftande nummerprefix slog man för att ringa via Tele2 i början? | 0) 007 / 1) 009 / 2) 002 / 3) 077
+forc-0134 [Nordisk telekom] Under vilket namn startade Tele2 som internetleverantör 1991? | 0) Glocalnet / 1) Swipnet / 2) Bahnhof / 3) Telenordia
+forc-0135 [Kontorshjälp] Vad föreställde Clippit, den mest kända av Microsoft Offices animerade assistenter? | 0) En penna / 1) Ett gem / 2) Ett suddgummi / 3) En häftapparat
+forc-0136 [Ringsignaler] Vilken spansk tonsättare skrev Gran Vals, som Nokias klassiska ringsignal är hämtad ur? | 0) Isaac Albéniz / 1) Francisco Tárrega / 2) Joaquín Rodrigo / 3) Manuel de Falla
+forc-0137 [Japanska spelbolag] Vilka två ord har slagits ihop till namnet på spelföretaget Capcom? | 0) Capital Company / 1) Captain Commando / 2) Capsule Computers / 3) Card Computer
+forc-0138 [Japanska spelbolag] Vad bygger namnet på det japanska spelföretaget Konami på? | 0) Ett japanskt ord för lycka / 1) Grundarnas efternamn / 2) En stadsdel i Osaka / 3) Ett gammalt kortspel
+forc-0139 [Samlarkort] Vilket japanskt spelföretag tillverkar samlarkorten Yu-Gi-Oh!? | 0) Bandai / 1) Nintendo / 2) Sega / 3) Konami
+forc-0140 [Pokémonskaparna] Vad var Game Freak, företaget bakom Pokémon, när det startade 1982? | 0) En spelhall / 1) En leksaksaffär / 2) En animationsstudio / 3) En tv-spelstidning
+forc-0141 [Japanska spelbolag] Vilket japanskt spelföretag, känt för Kirby och Super Smash Bros., hade Satoru Iwata som vd 1993–2000? | 0) Game Freak / 1) Hudson Soft / 2) HAL Laboratory / 3) Intelligent Systems
+forc-0142 [Leksaker och spel] Med vilket spelföretag gick Bandai samman 2005? | 0) Sega / 1) Capcom / 2) Konami / 3) Namco
+forc-0143 [Spelbolag] Vad hette spelföretaget Blizzard Entertainment ursprungligen? | 0) Westwood Studios / 1) Origin Systems / 2) Silicon & Synapse / 3) Interplay Productions
+forc-0144 [Spelbolag] Vilka bröder grundade spelföretaget Ubisoft 1986? | 0) Bröderna Houser / 1) Bröderna Darling / 2) Bröderna Oliver / 3) Bröderna Guillemot
+forc-0145 [Spelbolag] Vad hette Electronic Arts när företaget grundades 1982? | 0) Hawkins Games / 1) Imagic / 2) Amazin' Software / 3) Brøderbund
+forc-0146 [Sportspel] Vad heter EA:s spelserie som tidigare hette FIFA? | 0) EA Sports Football / 1) Pro Evolution Soccer / 2) EA Sports FC / 3) Ultimate Team
+forc-0147 [Spelbolag] Vilket företag äger Rockstar Games, skaparna av Grand Theft Auto? | 0) Activision / 1) Electronic Arts / 2) Microsoft / 3) Take-Two Interactive
+forc-0148 [Spelbolag] Vad hette spelföretaget Epic Games fram till 1999? | 0) Epic Arcade / 1) Unreal Software / 2) Epic Interactive / 3) Epic MegaGames
+forc-0149 [Namnets ursprung] Vad är spelföretaget Zynga, känt för Facebookspel som Farmville, uppkallat efter? | 0) Grundarens bulldogg / 1) En afrikansk flod / 2) Ett zulukungarike / 3) Grundarens första dator
+forc-0150 [Svenska spelbolag] Vilket svenskt ord kommer spelföretaget Mojangs namn från? | 0) Mojna / 1) Mojs / 2) Mojäng / 3) Mosa
+forc-0151 [Svenska spelbolag] Vilket amerikanskt spelföretag köpte King år 2016? | 0) Electronic Arts / 1) Zynga / 2) Microsoft / 3) Activision Blizzard
+forc-0152 [Svenska spelbolag] På vilket svenskt internetföretag hade Kings grundare arbetat innan de startade King 2003? | 0) Lunarstorm / 1) Spray / 2) Passagen / 3) Bredbandsbolaget
+forc-0153 [Svenska spelbolag] Vilket företag äger den svenska spelstudion DICE sedan 2006? | 0) Activision / 1) Ubisoft / 2) Electronic Arts / 3) Microsoft
+forc-0154 [Svenska spelbolag] Vilken spelstudio i Uppsala utvecklade Indiana Jones and the Great Circle? | 0) Starbreeze / 1) Avalanche Studios / 2) MachineGames / 3) Embark Studios
+forc-0155 [Nätcommunityn] Från vilket land kommer det virtuella ungdomshotellet Habbo? | 0) Finland / 1) Sverige / 2) Danmark / 3) Estland
+forc-0156 [E-post] Vilket märkspråks bokstäver ville grundarna få med i namnet Hotmail? | 0) HTML / 1) XML / 2) SQL / 3) PHP
+forc-0157 [Finansnyheter] Från vilken investmentbank hade Michael Bloomberg fått sparken innan han grundade Bloomberg 1981? | 0) Goldman Sachs / 1) Lehman Brothers / 2) Salomon Brothers / 3) Morgan Stanley
+forc-0158 [Finansnyheter] Vad kallas Bloombergs viktigaste produkt, som ger finansfolk marknadsdata och nyheter i realtid? | 0) Bloombergbrevet / 1) Bloombergindexet / 2) Bloombergkalkylatorn / 3) Bloombergterminalen
+forc-0159 [Mediemoguler] Vilken mediemogul har kontrollerat mediekoncernen News Corporation? | 0) Silvio Berlusconi / 1) Ted Turner / 2) Rupert Murdoch / 3) Conrad Black
+forc-0160 [Tidningar] Vilken teknikmiljardär köpte tidningen The Washington Post 2013? | 0) Bill Gates / 1) Jeff Bezos / 2) Michael Bloomberg / 3) Elon Musk
+forc-0161 [Mediejättar] I vilken stad i Kalifornien har Walt Disney Company haft sitt huvudkontor sedan 1940? | 0) Anaheim / 1) Burbank / 2) Santa Monica / 3) Pasadena
+forc-0162 [Svenska förlag] Vad hette den första boken som Albert Bonniers förlag gav ut 1837? | 0) Fänrik Ståls sägner / 1) Bevis att Napoleon aldrig har existerat / 2) En handbok för hemmet / 3) Svensk psalmbok
+forc-0163 [Smarta högtalare] Vad heter den röststyrda assistenten i Amazons smarta högtalare Echo? | 0) Siri / 1) Alexa / 2) Cortana / 3) Bixby
+forc-0164 [Bärbar musik] Vad hette Apples bärbara musikspelare, som tillverkades från 2001 till 2022? | 0) Zune / 1) Walkman / 2) iTrack / 3) iPod
+forc-0165 [Musikbutiker] Vilket år öppnade Apples musikbutik Itunes Music Store i USA? | 0) 1999 / 1) 2003 / 2) 2006 / 3) 2009
+forc-0166 [Mobilmjukvara] Vad heter operativsystemet i Apples Iphone? | 0) Android / 1) macOS / 2) Symbian / 3) iOS
+forc-0167 [Appar] Vilken tjänst lanserade Apple 2008 tillsammans med Iphone 3G? | 0) Itunes Store / 1) App Store / 2) Apple Pay / 3) Icloud
+forc-0168 [Smarta telefoner] Vad saknade den första Iphonen, till skillnad från de flesta mobiler på den tiden? | 0) Kamera / 1) Högtalare / 2) Batteri / 3) Knappsats
+forc-0169 [Hörlurar] Vad heter Apples trådlösa hörlurar som presenterades 2016? | 0) Airpods / 1) Earpods / 2) Beats Solo / 3) Galaxy Buds
+forc-0170 [Strömning] Vilket företag äger strömningstjänsten Prime Video? | 0) Apple / 1) Google / 2) Disney / 3) Amazon
+forc-0171 [Videomöten] Vilket program för videomöten, grundat 2011 av Eric Yuan, blev mycket populärt under coronapandemin 2020? | 0) Skype / 1) Webex / 2) Zoom / 3) Google Hangouts
+forc-0172 [Vardagsord] Vilket socialt medium kallas ibland Fejjan i vardagligt tal? | 0) Instagram / 1) Facebook / 2) Snapchat / 3) Twitter
+forc-0173 [Twitterspråk] Vad kallas det att sprida någon annans inlägg vidare på Twitter? | 0) Pin / 1) Reblog / 2) Forward / 3) Retweet
+forc-0174 [I flödet] Vad kallas bilderna och videoklippen som man skickar till vänner i Snapchat? | 0) Pins / 1) Snaps / 2) Reels / 3) Tweets
+forc-0175 [Nätverkande] Hur länge ligger ett inlägg i Instagrams stories kvar innan det försvinner automatiskt? | 0) En timme / 1) En vecka / 2) 24 timmar / 3) 30 dagar
+forc-0176 [Nätverkande] Hur ser Facebooks gilla-knapp ut? | 0) En hand med tummen upp / 1) Ett rött hjärta / 2) En gul stjärna / 3) Ett leende ansikte
+forc-0177 [Nätverkande] Vad kallades Facebooks gilla-knapp när den föreslogs 2007? | 0) Cool button / 1) Awesome button / 2) Love button / 3) Thumbs button
+forc-0178 [AI-företag] Vilken vd avsattes av Open AI:s styrelse i november 2023 men var tillbaka några dagar senare? | 0) Sam Altman / 1) Greg Brockman / 2) Ilya Sutskever / 3) Elon Musk
+forc-0179 [Uppslagsverk] Vad hette det expertgranskade uppslagsverk på nätet som Wikipedias grundare startade år 2000? | 0) Encarta / 1) Britannica Online / 2) Everipedia / 3) Nupedia
+forc-0180 [Uppslagsverk] Vad handlade den miljonte artikeln på svenskspråkiga Wikipedia om, skapad av en bot 2013? | 0) En fjärilsart / 1) En småort i Norrland / 2) En asteroid / 3) En skalbaggsart
+forc-0181 [Meddelandeappar] Vilka bröder lanserade meddelandeappen Telegram 2013? | 0) Nikolaj och Pavel Durov / 1) Cameron och Tyler Winklevoss / 2) Sam och Dan Houser / 3) Matt och Ross Duffer
+forc-0182 [Videoappar] Hur långa fick videoklippen i appen Vine högst vara? | 0) Tre sekunder / 1) 15 sekunder / 2) Sex sekunder / 3) 60 sekunder
+forc-0183 [Nätverkande] Hur lång tid får användarna på sig att dela dagens bild när appen BeReal skickar sin dagliga avisering? | 0) Två minuter / 1) Tio sekunder / 2) En timme / 3) Ett dygn
+forc-0184 [Mobiler för alla] Vilken grupp riktar sig den svenska telefontillverkaren Doro främst till? | 0) Småbarn / 1) Gamers / 2) Äldre användare / 3) Hantverkare
+forc-0185 [Emojier] Vilken emoji utsåg Oxford Dictionaries till årets ord 2015? | 0) Tummen upp / 1) Det röda hjärtat / 2) Gråtskrattemojin / 3) Den blinkande smileyn
+forc-0186 [Röstassistenter] Vad heter Apples digitala röstassistent, som lanserades 2011? | 0) Alexa / 1) Cortana / 2) Bixby / 3) Siri
+forc-0187 [Bildbehandling] Vilket företag står bakom bildbehandlingsprogrammet Photoshop? | 0) Adobe / 1) Corel / 2) Microsoft / 3) Autodesk
+forc-0188 [Webbläsare] Vilken organisation står bakom webbläsaren Firefox? | 0) Opera / 1) Apache / 2) Netscape / 3) Mozilla
+forc-0189 [Kontorsprogram] Vad heter kalkylprogrammet i Microsofts programsvit Office? | 0) Access / 1) Visio / 2) Excel / 3) Lotus 1-2-3
+forc-0190 [Nätverkande] Vilket socialt nätverk används främst för att sköta sitt professionella nätverk och sina yrkeskontakter? | 0) Linkedin / 1) Pinterest / 2) Tumblr / 3) Snapchat
+forc-0191 [Nätverkande] På vilken webbtjänst samlar användarna bilder på digitala anslagstavlor? | 0) Flickr / 1) Tumblr / 2) Instagram / 3) Pinterest
+forc-0192 [Meddelandeappar] Vad heter Facebooks fristående meddelandeapp, som lanserades 2011? | 0) Hangouts / 1) iMessage / 2) Telegram / 3) Messenger
+forc-0193 [Mobilspel] Vilket företag utvecklade mobilspelet Angry Birds? | 0) Supercell / 1) Remedy Entertainment / 2) Housemarque / 3) Rovio Entertainment
+forc-0194 [Spelbolag] Vilket företag utvecklade onlinerollspelet World of Warcraft? | 0) Bioware / 1) Blizzard Entertainment / 2) Bethesda / 3) Valve
+forc-0195 [Loggor i ord] Vad föreställer Apples logotyp? | 0) Ett äpple som faller från ett träd / 1) Två äpplen bredvid varandra / 2) Ett halvätet äpple / 3) Ett äpple med en mask
+forc-0196 [Datortillverkare] Från vilket land kommer datortillverkaren Lenovo? | 0) Taiwan / 1) Sydkorea / 2) Japan / 3) Kina
+forc-0197 [Japansk elektronik] Från vilket land kommer elektronikkoncernen Toshiba? | 0) Sydkorea / 1) Kina / 2) Taiwan / 3) Japan
+forc-0198 [Fotoappar] Vad kan man lägga på sina bilder i Instagram innan man delar dem, en funktion appen blev känd för? | 0) Ramar i guld / 1) Filter / 2) Vattenstämplar / 3) Ljudspår
+forc-0199 [Musiktjänster] I vilken stad har Spotify sitt huvudkontor? | 0) Göteborg / 1) Stockholm / 2) London / 3) Malmö
+forc-0200 [Mobilbetalning] Vad heter Apples mobila betaltjänst som lanserades 2014? | 0) Apple Cash / 1) iPay / 2) Apple Wallet Card / 3) Apple Pay
+forc-0201 [Appar] Vad heter Googles butik för appar till Android? | 0) App Store / 1) Google Market / 2) Google Play / 3) Android Shop
+forc-0202 [Webbcommunityn] Vilken var Sveriges största webbcommunity under 2000-talet, tills den lades ned 2010? | 0) Playahead / 1) Bilddagboken / 2) Hamsterpaj / 3) Lunarstorm
+forc-0203 [Ljudböcker] Vilken svensk tjänst, grundad 2005, låter användarna strömma ljudböcker mot en månadsavgift? | 0) Storytel / 1) Bokus / 2) Viaplay / 3) Adlibris
+forc-0204 [Svenska medier] Vilken svensk mediekoncern står bakom bland annat Dagens Nyheter och Expressen? | 0) Schibsted / 1) Stampen / 2) MTG / 3) Bonnierkoncernen
+forc-0205 [Spelindustrin] Vilket företag ger ut spelserien Assassin's Creed? | 0) Ubisoft / 1) Electronic Arts / 2) Activision / 3) Square Enix
+forc-0206 [Datorer] Vilket företag står bakom datorserien Surface, som kan användas både som surfplatta och dator? | 0) Dell / 1) Samsung / 2) Microsoft / 3) Lenovo
+forc-0207 [Smarta telefoner] Vad heter Googles egna smarta mobiltelefoner, som presenterades första gången 2016? | 0) Pixel / 1) Gphone / 2) Galaxy / 3) Lumia
+forc-0208 [Uppslagsverk] Vilken stiftelse driver Wikipedia? | 0) Wikimedia Foundation / 1) Mozilla Foundation / 2) Free Software Foundation / 3) Internet Archive
+forc-0209 [Spelindustrin] Vilket företag har distribuerat krigsspelen i serien Call of Duty? | 0) Electronic Arts / 1) Ubisoft / 2) Activision / 3) Take-Two Interactive
+forc-0210 [Japanska spelbolag] Vilket japanskt spelföretag står bakom rollspelsserien Final Fantasy? | 0) Capcom / 1) Konami / 2) Bandai Namco / 3) Square Enix
+forc-0211 [Musiktjänster] Vilket år blev musiktjänsten Spotify tillgänglig för allmänheten? | 0) 2004 / 1) 2006 / 2) 2008 / 3) 2011
+forc-0212 [Mobilmärken] Vilket företag skapade mobilvarumärket Xperia 2008? | 0) Nokia / 1) Sony Ericsson / 2) HTC / 3) Motorola
+forc-0213 [Svensk telekom] Vilket teleföretag äger mobilvarumärket Halebop? | 0) Telia / 1) Tele2 / 2) Telenor / 3) Tre
+forc-0214 [Svensk telekom] Vilken tv- och bredbandsoperatör slogs samman med Tele2 i november 2018? | 0) Com Hem / 1) Boxer / 2) Bredbandsbolaget / 3) Bahnhof
+forc-0215 [Affärsmodeller] Vad kallas affärsmodellen med gratis grundtjänst och betald premiumversion, som Spotify använder? | 0) Crowdfunding / 1) Franchising / 2) Leasing / 3) Freemium
+forc-0216 [Molntjänster] Vilken Apple-tjänst ersatte molntjänsten Mobileme 2011? | 0) iTunes Match / 1) Apple One / 2) iCloud / 3) iDrive
+forc-0217 [Mixad verklighet] Vad heter Apples headset för mixad verklighet, som annonserades 2023? | 0) Apple Glass Pro / 1) Apple Reality One / 2) Apple Vision Pro / 3) Apple View Max
+forc-0218 [Bärbara datorer] Vad kallas de bärbara datorer som kör Googles operativsystem Chrome OS? | 0) Googlebook / 1) Netbook / 2) Pixelbook Air / 3) Chromebook
+forc-0219 [Processorer] Vilket företag tillverkar processorfamiljen Ryzen, lanserad 2017? | 0) Intel / 1) AMD / 2) Qualcomm / 3) Nvidia
+forc-0220 [Köp och sälj] Vilken svensk köp- och säljsajt köpte norska Schibsted 2003? | 0) Tradera / 1) Hemnet / 2) Bokus / 3) Blocket
+forc-0221 [Webbcommunityn] Vad hette den svenska bildcommunityn Dayviews tidigare? | 0) Fotologgen / 1) Bildkollen / 2) Bilddagboken / 3) Snapdagboken
+forc-0222 [E-post] Vilket namn fick webbmejltjänsten Hotmail när den ersattes 2013? | 0) Outlook / 1) Windows Mail / 2) Live Mail / 3) MSN Post
+forc-0223 [Det bitna äpplet] Vem presenterade den första Iphonen på mässan Macworld i San Francisco? | 0) Steve Wozniak / 1) Steve Jobs / 2) Tim Cook / 3) Jony Ive
+forc-0224 [Twitterspråk] Vad kallas den som prenumererar på ett konto på Twitter? | 0) Följare / 1) Vän / 2) Medlem / 3) Kontakt
+forc-0225 [Delningskultur] Vilket socialt nätverk var världens största mellan 2005 och 2008, innan Facebook tog över? | 0) Myspace / 1) Friendster / 2) Orkut / 3) Bebo
+forc-0226 [Dejtingappar] Åt vilket håll sveper man en bild i dejtingappen Tinder för att visa att man är intresserad? | 0) Åt vänster / 1) Åt höger / 2) Uppåt / 3) Nedåt
+forc-0227 [Appar] Vad lär man sig med hjälp av appen Duolingo? | 0) Matematik / 1) Programmering / 2) Pianospel / 3) Språk
+forc-0228 [Delningskultur] Vad kallas funktionen i Snapchat där man kan se var ens vänner befinner sig? | 0) Snap Radar / 1) Snap Map / 2) Friend Finder / 3) Snap Compass
+forc-0229 [Prisjämförelse] Vilken svensk webbtjänst används för att jämföra priser på produkter? | 0) Blocket / 1) Prisjakt / 2) Tradera / 3) Hemnet
+forc-0230 [Svensk telekom] Inför fördelningen av vilka licenser bildades mobiloperatören 3 (Tre) i Sverige 1999? | 0) 4G-licenser / 1) GSM-licenser / 2) 3G-licenser / 3) NMT-licenser
+forc-0231 [Börsen] I vilken stad börsintroducerades Spotify i april 2018? | 0) Stockholm / 1) London / 2) New York / 3) Frankfurt
+forc-0232 [Förkortningar] Vad står processortillverkaren AMD för? | 0) American Micro Design / 1) Advanced Memory Devices / 2) Advanced Micro Devices / 3) Applied Microchip Development
+forc-0233 [Bärbara datorer] Vilken Apple-dator ersatte Ibook när den lanserades i maj 2006? | 0) Powerbook / 1) Mac Mini / 2) Imac / 3) Macbook
+forc-0234 [Ordspel] Vilken tidning köpte det populära ordspelet Wordle i januari 2022? | 0) The New York Times / 1) The Guardian / 2) The Washington Post / 3) The Wall Street Journal
+forc-0235 [Leksaker och spel] Vilket leksaksföretag utvecklade det elektroniska husdjuret Tamagotchi? | 0) Bandai / 1) Mattel / 2) Hasbro / 3) Tomy
+forc-0236 [Spelindustrin] Vilket spelföretag köpte upp teamet bakom Counter-Strike? | 0) Blizzard Entertainment / 1) Valve / 2) Electronic Arts / 3) Epic Games
+forc-0237 [Telefonklassiker] Vad kallades Ericssons telefon Ericofon från 1956 i folkmun? | 0) Snigeltelefonen / 1) Svanhalsen / 2) Kobratelefonen / 3) Bananluren
+forc-0238 [Svensk telekom] Vilket lågprismärke för mobiltelefoni hör till operatören 3 (Tre) i Sverige? | 0) Halebop / 1) Comviq / 2) Hallon / 3) Vimla
+forc-0239 [Tidningar] Vilken brittisk kvällstidning ingår i mediekoncernen News Corporation? | 0) Daily Mirror / 1) The Sun / 2) Daily Mail / 3) The Guardian
+forc-0240 [Delningskultur] Inom vilket företag startade Bluesky som ett projekt 2019? | 0) Meta / 1) Google / 2) Twitter / 3) Reddit
+forc-0241 [Fotoappar] Vilket år lanserades fotoappen Instagram? | 0) 2010 / 1) 2006 / 2) 2008 / 3) 2012
+forc-0242 [Delningskultur] Vilket år lanserades Snapchat? | 0) 2007 / 1) 2009 / 2) 2011 / 3) 2014
+forc-0243 [Loggor i ord] Vilken figurs huvud bildar de tre runda cirklarna i Disneys företagsmärke? | 0) Kalle Ankas / 1) Långbens / 2) Musse Piggs / 3) Plutos
+forc-0244 [Musikappar] Vad gör mobilappen Shazam, som lanserades 2008? | 0) Översätter tal / 1) Mäter puls / 2) Hittar parkering / 3) Känner igen musik
+forc-0245 [Datorspel i Windows] Vilket kortspel har följt med Microsoft Windows sedan Windows 3.0? | 0) Solitaire / 1) Poker / 2) Bridge / 3) Canasta
+forc-0246 [Näthandel] I vilken stad har Amazon sitt säte? | 0) San Francisco / 1) Portland / 2) Seattle / 3) Chicago
+forc-0247 [Delningskultur] I vilken stad har Twitter haft sitt högkvarter? | 0) San Francisco / 1) Seattle / 2) Austin / 3) New York
+forc-0248 [Röstassistenter] Vad heter Googles digitala assistent? | 0) Google Assistant / 1) Bixby / 2) Cortana / 3) Alexa
+forc-0249 [Uppslagsverk] Vilken svensk fysiker utvecklade boten Lsjbot, som skapat miljontals Wikipediaartiklar? | 0) Lars Aronsson / 1) Sverker Johansson / 2) Hans Rosling / 3) Max Tegmark
+forc-0250 [Musik på nätet] Vilket år lanserade Apple strömningstjänsten Apple Music? | 0) 2008 / 1) 2012 / 2) 2015 / 3) 2018

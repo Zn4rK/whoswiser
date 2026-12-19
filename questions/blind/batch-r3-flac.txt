@@ -1,0 +1,250 @@
+flac-0001 [Amerikanska delstater] Vilken stad är huvudstad i delstaten Illinois? | 0) Rockford / 1) Springfield / 2) Chicago / 3) Peoria
+flac-0002 [Huvudstad sökes] Vilken stad är huvudstad i Pennsylvania? | 0) Allentown / 1) Philadelphia / 2) Harrisburg / 3) Pittsburgh
+flac-0003 [USA runt] Vilken stad är huvudstad i delstaten Washington? | 0) Olympia / 1) Spokane / 2) Seattle / 3) Tacoma
+flac-0004 [Delstatshuvudstäder] Vilken stad är huvudstad i Michigan? | 0) Lansing / 1) Ann Arbor / 2) Grand Rapids / 3) Detroit
+flac-0005 [Gamla huvudstäder] Från vilken stad flyttades Michigans huvudstad år 1847? | 0) Detroit / 1) Flint / 2) Grand Rapids / 3) Ann Arbor
+flac-0006 [Femtio stjärnor] Vilken stad är huvudstad i Ohio? | 0) Cincinnati / 1) Cleveland / 2) Toledo / 3) Columbus
+flac-0007 [Från kust till kust] Vilken stad är huvudstad i delstaten Georgia? | 0) Macon / 1) Augusta / 2) Atlanta / 3) Savannah
+flac-0008 [Statens säte] Vilken stad är huvudstad i Massachusetts? | 0) Cambridge / 1) Springfield / 2) Worcester / 3) Boston
+flac-0009 [Andra sidan Atlanten] Vilken stad är huvudstad i Arizona? | 0) Phoenix / 1) Flagstaff / 2) Mesa / 3) Tucson
+flac-0010 [Amerikanska städer] Vilken stad är huvudstad i Colorado? | 0) Colorado Springs / 1) Denver / 2) Boulder / 3) Aspen
+flac-0011 [Forna huvudstäder] Vilken stad på Maui var tidigare Hawaiis huvudstad? | 0) Lihue / 1) Hilo / 2) Kahului / 3) Lahaina
+flac-0012 [Amerikanska delstater] Vilken stad är huvudstad i Louisiana? | 0) New Orleans / 1) Lafayette / 2) Shreveport / 3) Baton Rouge
+flac-0013 [Det var en gång] Vilken stad var Louisianas huvudstad fram till 1849? | 0) Monroe / 1) New Orleans / 2) Lafayette / 3) Shreveport
+flac-0014 [Huvudstad sökes] Vilken stad är huvudstad i Tennessee? | 0) Nashville / 1) Memphis / 2) Chattanooga / 3) Knoxville
+flac-0015 [USA runt] Vilken stad är huvudstad i Oregon? | 0) Bend / 1) Eugene / 2) Portland / 3) Salem
+flac-0016 [Femtio stjärnor] Vilken stad är huvudstad i Missouri? | 0) Springfield / 1) St. Louis / 2) Kansas City / 3) Jefferson City
+flac-0017 [Från kust till kust] Vilken stad är huvudstad i Kentucky? | 0) Louisville / 1) Bowling Green / 2) Lexington / 3) Frankfort
+flac-0018 [Statens säte] Vilken stad är huvudstad i Vermont? | 0) Bennington / 1) Burlington / 2) Rutland / 3) Montpelier
+flac-0019 [Andra sidan Atlanten] Vilken stad är huvudstad i South Dakota? | 0) Aberdeen / 1) Rapid City / 2) Sioux Falls / 3) Pierre
+flac-0020 [Namn på huvudstäder] Efter vem har North Dakotas huvudstad fått sitt namn? | 0) Helmuth von Moltke / 1) Friedrich Ebert / 2) Otto von Bismarck / 3) Klemens von Metternich
+flac-0021 [Amerikanska städer] Vilken stad är huvudstad i Montana? | 0) Helena / 1) Billings / 2) Missoula / 3) Great Falls
+flac-0022 [Amerikanska delstater] Vilken stad är huvudstad i Maine? | 0) Lewiston / 1) Bangor / 2) Portland / 3) Augusta
+flac-0023 [Huvudstad sökes] Vilken stad är huvudstad i New Jersey? | 0) Jersey City / 1) Atlantic City / 2) Trenton / 3) Newark
+flac-0024 [USA runt] Vilken stad är huvudstad i Maryland? | 0) Annapolis / 1) Rockville / 2) Frederick / 3) Baltimore
+flac-0025 [Femtio stjärnor] Vilken stad är huvudstad i Utah? | 0) Provo / 1) St. George / 2) Ogden / 3) Salt Lake City
+flac-0026 [Från kust till kust] Vilken stad är huvudstad i Minnesota? | 0) Saint Paul / 1) Rochester / 2) Minneapolis / 3) Duluth
+flac-0027 [Tvillingstäder] Vad kallas området som Minneapolis och Saint Paul bildar tillsammans? | 0) Double Town / 1) Quad Cities / 2) Twin Cities / 3) Tri-State Area
+flac-0028 [Statens säte] Vilken stad är huvudstad i Wisconsin? | 0) Milwaukee / 1) Madison / 2) Kenosha / 3) Green Bay
+flac-0029 [Andra sidan Atlanten] Vilken stad är huvudstad i Delaware? | 0) Lewes / 1) Newark / 2) Dover / 3) Wilmington
+flac-0030 [Amerikanska städer] Vilken stad är huvudstad i Connecticut? | 0) Stamford / 1) New Haven / 2) Bridgeport / 3) Hartford
+flac-0031 [Amerikanska delstater] Vilken stad är huvudstad i Rhode Island? | 0) Newport / 1) Cranston / 2) Warwick / 3) Providence
+flac-0032 [Huvudstad sökes] Vilken stad är huvudstad i New Hampshire? | 0) Manchester / 1) Portsmouth / 2) Concord / 3) Nashua
+flac-0033 [Vems huvudstad?] Vilken amerikansk delstat har Boise som huvudstad? | 0) Wyoming / 1) Oregon / 2) Montana / 3) Idaho
+flac-0034 [USA runt] Vilken stad är huvudstad i Wyoming? | 0) Casper / 1) Cheyenne / 2) Laramie / 3) Jackson
+flac-0035 [Femtio stjärnor] Vilken stad är huvudstad i New Mexico? | 0) Las Cruces / 1) Albuquerque / 2) Roswell / 3) Santa Fe
+flac-0036 [Från kust till kust] Vilken stad är huvudstad i Oklahoma? | 0) Norman / 1) Tulsa / 2) Oklahoma City / 3) Lawton
+flac-0037 [Statens säte] Vilken stad är huvudstad i Arkansas? | 0) Fayetteville / 1) Little Rock / 2) Hot Springs / 3) Fort Smith
+flac-0038 [Andra sidan Atlanten] Vilken stad är huvudstad i delstaten Mississippi? | 0) Biloxi / 1) Jackson / 2) Tupelo / 3) Gulfport
+flac-0039 [Amerikanska städer] Vilken stad är huvudstad i Alabama? | 0) Mobile / 1) Montgomery / 2) Huntsville / 3) Birmingham
+flac-0040 [Namn på huvudstäder] Efter vilken engelsman är North Carolinas huvudstad uppkallad? | 0) Francis Drake / 1) Henry Hudson / 2) Walter Raleigh / 3) John Smith
+flac-0041 [Amerikanska delstater] Vilken stad är huvudstad i South Carolina? | 0) Myrtle Beach / 1) Charleston / 2) Greenville / 3) Columbia
+flac-0042 [Huvudstad sökes] Vilken stad är huvudstad i Iowa? | 0) Iowa City / 1) Cedar Rapids / 2) Davenport / 3) Des Moines
+flac-0043 [USA runt] Vilken stad är huvudstad i Nebraska? | 0) Kearney / 1) Grand Island / 2) Lincoln / 3) Omaha
+flac-0044 [Före detta huvudstad] Vilken stad var den ursprungliga huvudstaden i territoriet Nebraska? | 0) Kearney / 1) North Platte / 2) Lincoln / 3) Omaha
+flac-0045 [Femtio stjärnor] Vilken stad är huvudstad i Kansas? | 0) Wichita / 1) Topeka / 2) Kansas City / 3) Lawrence
+flac-0046 [Från kust till kust] Vilken stad är huvudstad i Indiana? | 0) Fort Wayne / 1) Evansville / 2) South Bend / 3) Indianapolis
+flac-0047 [Statens säte] Vilken stad är huvudstad i West Virginia? | 0) Charleston / 1) Wheeling / 2) Huntington / 3) Morgantown
+flac-0048 [Flyttade huvudstäder] Vilken stad var Alaskas huvudstad före 1906? | 0) Fairbanks / 1) Sitka / 2) Nome / 3) Anchorage
+flac-0049 [Delstatsflaggor] Vilken stjärnbild bildar sju av de åtta stjärnorna på Alaskas flagga? | 0) Karlavagnen / 1) Södra korset / 2) Orion / 3) Kassiopeja
+flac-0050 [På flaggstången] Vilken metall symboliserar stjärnan på Arizonas flagga? | 0) Järn / 1) Koppar / 2) Silver / 3) Guld
+flac-0051 [Stjärnor och ränder] Vilken bokstav dominerar Colorados flagga? | 0) D / 1) C / 2) S / 3) O
+flac-0052 [Flaggkunskap] Vilket lands flagga sitter i övre hörnet av Hawaiis delstatsflagga? | 0) Frankrikes / 1) Spaniens / 2) Rysslands / 3) Storbritanniens
+flac-0053 [Vexillologi] I vilket lands flaggfärger är New Mexicos flagga med den indianska solsymbolen utformad? | 0) Spaniens / 1) Mexikos / 2) Portugals / 3) Frankrikes
+flac-0054 [Delstatsflaggor] Vilken form har Ohios flagga, som enda delstatsflagga i USA? | 0) Vimpelform / 1) Oval / 2) Rund / 3) Kvadratisk
+flac-0055 [På flaggstången] Vilket djur syns som en vit siluett på Wyomings flagga? | 0) Bison / 1) Vapiti / 2) Grizzlybjörn / 3) Mustang
+flac-0056 [Stjärnor och ränder] Vilket djur pryder baksidan av Oregons flagga? | 0) En örn / 1) En björn / 2) En älg / 3) En bäver
+flac-0057 [Flaggkunskap] Vilken fågel finns på Louisianas flagga? | 0) Häger / 1) Pelikan / 2) Örn / 3) Flamingo
+flac-0058 [Vexillologi] Vad står de tre stjärnorna på Tennessees flagga för? | 0) Delstatens tre distrikt / 1) Delstatens tre stora floder / 2) Tre grundande kolonier / 3) Tre presidenter från delstaten
+flac-0059 [Delstatsflaggor] Efter vilken blomma kallas Mississippis flagga från 2020? | 0) Bomullsblomma / 1) Kamelia / 2) Magnolia / 3) Ros
+flac-0060 [På flaggstången] Vad symboliserar den åttauddiga stjärnan på Minnesotas flagga? | 0) Betlehemsstjärnan / 1) Venus / 2) Polstjärnan / 3) Sirius
+flac-0061 [Stjärnor och ränder] Vad kallas Utahs flagga från 2024? | 0) The Beehive Flag / 1) The Bear Flag / 2) The Magnolia Flag / 3) The Lone Star Flag
+flac-0062 [Flaggkunskap] Vad symboliserar den vita romben mitt på Arkansas flagga? | 0) Bomull / 1) Diamanter / 2) Ris / 3) Bauxit
+flac-0063 [Vexillologi] Vilket föremål finns i mitten av Indianas flagga, omgivet av stjärnor? | 0) En fackla / 1) En klocka / 2) Ett ankare / 3) En plog
+flac-0064 [Delstatsflaggor] Vilken blomma finns på Kansas flagga? | 0) Ros / 1) Solros / 2) Vallmo / 3) Tulpan
+flac-0065 [På flaggstången] Vilket djur vilar under en gran i Maines vapen på delstatsflaggan? | 0) Bäver / 1) Varg / 2) Älg / 3) Björn
+flac-0066 [Delstatsmotton] Vad betyder Maines motto Dirigo, som står på delstatsflaggan? | 0) Jag minns / 1) Jag segrar / 2) Jag tjänar / 3) Jag leder
+flac-0067 [Stjärnor och ränder] Vilket ord står under ankaret på Rhode Islands flagga? | 0) Hope / 1) Union / 2) Faith / 3) Liberty
+flac-0068 [Flaggkunskap] Vilka två ord står på bandet i Nevadas flagga? | 0) Home Means / 1) Battle Born / 2) Silver State / 3) All for Our Country
+flac-0069 [Delstatsmotton] Vilket latinskt motto står på Virginias flagga? | 0) Semper fidelis / 1) E pluribus unum / 2) Sic semper tyrannis / 3) Carpe diem
+flac-0070 [Stadsflaggor] Vad finns mellan de två blå ränderna på Chicagos vita stadsflagga? | 0) En röd lilja / 1) Fyra röda stjärnor / 2) Tre gula kronor / 3) Ett blått ankare
+flac-0071 [Stadsflaggor] Vilka odlingar står de gröna, gyllene och röda fälten för på Los Angeles flagga? | 0) Oliver, apelsiner och vin / 1) Majs, bomull och tomater / 2) Vete, solrosor och körsbär / 3) Avokado, citroner och jordgubbar
+flac-0072 [Delstaternas smeknamn] Vilken amerikansk delstat har smeknamnet solskensstaten, Sunshine State? | 0) Arizona / 1) Florida / 2) Hawaii / 3) Kalifornien
+flac-0073 [Smeknamn i USA] Vilken delstat har smeknamnet Garden State? | 0) Vermont / 1) Oregon / 2) New Jersey / 3) Iowa
+flac-0074 [Andra namn] Vilken delstat kallas Centennial State, eftersom den blev delstat hundra år efter självständigheten? | 0) Colorado / 1) Utah / 2) Montana / 3) Nebraska
+flac-0075 [Med andra ord] Vilken delstat kallas The First State, som den första att ratificera USA:s konstitution? | 0) Pennsylvania / 1) Massachusetts / 2) Delaware / 3) Virginia
+flac-0076 [Delstaternas smeknamn] Vilken delstat kallas Bluegrass State? | 0) Tennessee / 1) Virginia / 2) Ohio / 3) Kentucky
+flac-0077 [Smeknamn i USA] Vilken delstat kallas ofta Big Sky Country? | 0) Texas / 1) Montana / 2) Wyoming / 3) Alaska
+flac-0078 [Andra namn] Vilket smeknamn har Idaho, eftersom nästan alla kända ädelstenar har hittats där? | 0) Treasure State / 1) Gem State / 2) Silver State / 3) Granite State
+flac-0079 [Med andra ord] Vilket djur har gett Michigan smeknamnet Wolverine State? | 0) Grävling / 1) Varg / 2) Mink / 3) Järv
+flac-0080 [Delstaternas smeknamn] Vilken delstat kallas Volunteer State sedan kriget 1812? | 0) Georgia / 1) Virginia / 2) Kentucky / 3) Tennessee
+flac-0081 [Smeknamn i USA] Vilken delstat kallas Quaker State efter de kväkare som slog sig ned där? | 0) Pennsylvania / 1) Maryland / 2) Massachusetts / 3) Rhode Island
+flac-0082 [Andra namn] Vilken delstat kallar sig Equality State, efter tidig kvinnlig rösträtt? | 0) Wyoming / 1) Idaho / 2) Utah / 3) Colorado
+flac-0083 [Med andra ord] Vilken delstat har smeknamnet Yellowhammer State, efter sin delstatsfågel? | 0) Georgia / 1) Mississippi / 2) Alabama / 3) Louisiana
+flac-0084 [Delstaternas smeknamn] Vilken delstat är känd för smeknamnet The Sooner State? | 0) Arkansas / 1) Nebraska / 2) Kansas / 3) Oklahoma
+flac-0085 [Smeknamn i USA] Vilken delstat har smeknamnet Granite State? | 0) Maine / 1) Vermont / 2) Connecticut / 3) New Hampshire
+flac-0086 [Andra namn] Vilket smeknamn har Rhode Island, där havet aldrig är långt borta? | 0) The Ocean State / 1) The Bay State / 2) The Harbor State / 3) The Coastal State
+flac-0087 [Med andra ord] Vilket smeknamn har Ohio, enligt den röda rundeln på delstatsflaggan? | 0) The Buckeye State / 1) The Hoosier State / 2) The Prairie State / 3) The Mountain State
+flac-0088 [Delstatshuvudstäder] Vilken delstatshuvudstad i USA går inte att nå med bil från resten av delstaten? | 0) Pierre / 1) Juneau / 2) Bismarck / 3) Montpelier
+flac-0089 [Kanadas provinser] Vilken stad är huvudstad i provinsen Manitoba? | 0) Regina / 1) Brandon / 2) Saskatoon / 3) Winnipeg
+flac-0090 [Kanadas provinser] Vilken stad är huvudstad i provinsen Saskatchewan? | 0) Saskatoon / 1) Moose Jaw / 2) Prince Albert / 3) Regina
+flac-0091 [Kanadas provinser] Vilken stad är huvudstad i Nova Scotia? | 0) Halifax / 1) Truro / 2) Dartmouth / 3) Sydney
+flac-0092 [Kanadas provinser] Vilken stad är huvudstad i New Brunswick? | 0) Bathurst / 1) Saint John / 2) Moncton / 3) Fredericton
+flac-0093 [Vems huvudstad?] Vilken kanadensisk provins har Charlottetown som huvudstad? | 0) New Brunswick / 1) Prince Edward Island / 2) Nova Scotia / 3) Newfoundland och Labrador
+flac-0094 [Kanadas provinser] Vilken stad är huvudstad i Newfoundland och Labrador? | 0) Gander / 1) Corner Brook / 2) Goose Bay / 3) St. John's
+flac-0095 [Kanadas territorier] Vilken stad är huvudstad i det kanadensiska territoriet Yukon? | 0) Watson Lake / 1) Yellowknife / 2) Haines Junction / 3) Whitehorse
+flac-0096 [Historiska säten] Vilken guldrushort var Yukons huvudstad fram till 1952? | 0) Dawson City / 1) Skagway / 2) Fort Selkirk / 3) Carcross
+flac-0097 [Kanadas territorier] Vilken stad är huvudstad i Northwest Territories? | 0) Hay River / 1) Inuvik / 2) Whitehorse / 3) Yellowknife
+flac-0098 [Kanadas territorier] Vilken ort är huvudstad i Nunavut? | 0) Rankin Inlet / 1) Iqaluit / 2) Yellowknife / 3) Cambridge Bay
+flac-0099 [Huvudstadens historia] Vad hette Kanadas huvudstad Ottawa ursprungligen? | 0) Port Royal / 1) Bytown / 2) Fort York / 3) Ville-Marie
+flac-0100 [Huvudstadens historia] Vilken monark bestämde 1857 att Ottawa skulle bli Kanadas huvudstad? | 0) Vilhelm IV / 1) Edvard VII / 2) Drottning Viktoria / 3) Georg III
+flac-0101 [Provinsflaggor] Vilket inuitiskt stenmonument finns i rött mitt på Nunavuts flagga? | 0) En inuksuk / 1) En kajak / 2) En igloo / 3) En totempåle
+flac-0102 [Australiens delstater] Vilken stad är huvudstad i Queensland? | 0) Gold Coast / 1) Brisbane / 2) Townsville / 3) Cairns
+flac-0103 [Australiens delstater] Vilken stad är huvudstad i Western Australia? | 0) Perth / 1) Kalgoorlie / 2) Fremantle / 3) Broome
+flac-0104 [Vems huvudstad?] Vilken australisk delstat har Adelaide som huvudstad? | 0) Victoria / 1) Western Australia / 2) New South Wales / 3) South Australia
+flac-0105 [Australiens territorier] Vilken stad är huvudstad i Northern Territory? | 0) Alice Springs / 1) Darwin / 2) Tennant Creek / 3) Katherine
+flac-0106 [Huvudstad förr] Vilken stad var Australiens huvudstad från federationen 1901 till 1927? | 0) Sydney / 1) Brisbane / 2) Adelaide / 3) Melbourne
+flac-0107 [Planerade huvudstäder] Vilken arkitekt vann tillsammans med sin fru tävlingen om stadsplanen för Canberra? | 0) Walter Burley Griffin / 1) Le Corbusier / 2) Frank Lloyd Wright / 3) Oscar Niemeyer
+flac-0108 [Huvudstäders smeknamn] Vilken huvudstad har smeknamnet bush capital för sin naturliga växtlighet? | 0) Wellington / 1) Canberra / 2) Pretoria / 3) Ottawa
+flac-0109 [Delstaternas smeknamn] Vilken australisk delstat kallas the Sunshine State? | 0) New South Wales / 1) Western Australia / 2) Queensland / 3) South Australia
+flac-0110 [Tyska förbundsländer] Vilken stad är huvudstad i Baden-Württemberg? | 0) Karlsruhe / 1) Freiburg / 2) Stuttgart / 3) Mannheim
+flac-0111 [I Tyskland] Vilken stad är huvudstad i förbundslandet Hessen? | 0) Wiesbaden / 1) Frankfurt am Main / 2) Darmstadt / 3) Kassel
+flac-0112 [Bundesland] Vilken stad är huvudstad i Nordrhein-Westfalen? | 0) Köln / 1) Düsseldorf / 2) Essen / 3) Dortmund
+flac-0113 [Tyska förbundsländer] Vilken stad är huvudstad i Niedersachsen? | 0) Braunschweig / 1) Osnabrück / 2) Hannover / 3) Oldenburg
+flac-0114 [I Tyskland] Vilken stad är huvudstad i Rheinland-Pfalz? | 0) Trier / 1) Mainz / 2) Ludwigshafen / 3) Koblenz
+flac-0115 [Bundesland] Vilken stad är huvudstad i Schleswig-Holstein? | 0) Kiel / 1) Flensburg / 2) Neumünster / 3) Lübeck
+flac-0116 [Tyska förbundsländer] Vilken stad är huvudstad i Mecklenburg-Vorpommern? | 0) Rostock / 1) Schwerin / 2) Stralsund / 3) Greifswald
+flac-0117 [I Tyskland] Vilken stad är huvudstad i Brandenburg? | 0) Potsdam / 1) Cottbus / 2) Frankfurt an der Oder / 3) Brandenburg an der Havel
+flac-0118 [Bundesland] Vilken stad är huvudstad i Sachsen-Anhalt? | 0) Wittenberg / 1) Dessau / 2) Magdeburg / 3) Halle
+flac-0119 [Tyska förbundsländer] Vilken stad är huvudstad i Thüringen? | 0) Jena / 1) Weimar / 2) Gera / 3) Erfurt
+flac-0120 [I Tyskland] Vilken hamnstad bildar tillsammans med Bremen förbundslandet Bremen? | 0) Bremerhaven / 1) Cuxhaven / 2) Emden / 3) Wilhelmshaven
+flac-0121 [Vexillologi] Vilket matnamn har Bremens rödvitrandiga flagga skämtsamt fått? | 0) Brezelflagge / 1) Speckflagge / 2) Wurstflagge / 3) Schinkenflagge
+flac-0122 [Stadsvapen] Vilket djur finns i Berlins stadsvapen? | 0) Lejon / 1) Björn / 2) Örn / 3) Varg
+flac-0123 [Delstatsvapen] Vilket djur pryder Niedersachsens vapen och flagga? | 0) Ett rött lejon / 1) En brun björn / 2) En vit häst / 3) En svart örn
+flac-0124 [Delstatsvapen] Vilken växt har inspirerat den taggiga skölden från Holstein i Schleswig-Holsteins vapen? | 0) Brännässla / 1) Järnek / 2) Tistel / 3) Ek
+flac-0125 [Delstatsflaggor] Med vilket annat förbundslands flagga och vapen har Thüringens stora likheter? | 0) Brandenburgs / 1) Sachsens / 2) Hessens / 3) Bayerns
+flac-0126 [Schweiziska kantoner] Vilken stad är huvudstad i kantonen Ticino? | 0) Lugano / 1) Bellinzona / 2) Mendrisio / 3) Locarno
+flac-0127 [Schweiziska kantoner] Vilken stad är huvudort i kantonen Vaud? | 0) Lausanne / 1) Yverdon-les-Bains / 2) Montreux / 3) Vevey
+flac-0128 [Schweiziska kantoner] Vilken kanton var enligt legenden Wilhelm Tells hembygd? | 0) Uri / 1) Zürich / 2) Genève / 3) Bern
+flac-0129 [Schweiziska kantoner] Vilken kanton har gett hela Schweiz dess namn? | 0) Bern / 1) Zürich / 2) Schwyz / 3) Uri
+flac-0130 [Kantonsflaggor] Vilket helgon finns på kantonen Glarus flagga och vapen? | 0) Sankt Beatus / 1) Sankt Gallus / 2) Sankt Mauritius / 3) Sankt Fridolin
+flac-0131 [Schweiziska kantoner] Från vilken kanton bröts Jura ut för att bli en egen kanton 1979? | 0) Solothurn / 1) Basel / 2) Bern / 3) Neuchâtel
+flac-0132 [Schweiziska kantoner] Vilken kanton blev 1990 den sista i Schweiz att införa kvinnlig rösträtt? | 0) Appenzell Innerrhoden / 1) Obwalden / 2) Uri / 3) Glarus
+flac-0133 [Gamla huvudstäder] Vilken schweizisk stad utropades 1798 till landets huvudstad, men bara i fem månader? | 0) Aarau / 1) Solothurn / 2) Luzern / 3) Zürich
+flac-0134 [Österrikes förbundsländer] Vilken stad är huvudstad i Steiermark? | 0) Bruck an der Mur / 1) Graz / 2) Leoben / 3) Kapfenberg
+flac-0135 [Österrikes förbundsländer] Vilken stad är huvudstad i Oberösterreich? | 0) Wels / 1) Steyr / 2) Salzburg / 3) Linz
+flac-0136 [Österrikes förbundsländer] Vilken stad är huvudstad i Kärnten? | 0) Spittal an der Drau / 1) Wolfsberg / 2) Klagenfurt / 3) Villach
+flac-0137 [Österrikes förbundsländer] Vilken stad blev 1986 huvudstad i Niederösterreich? | 0) Wiener Neustadt / 1) Sankt Pölten / 2) Krems / 3) Baden
+flac-0138 [Forna huvudstäder] Vilken hamnstad var Belizes huvudstad innan Belmopan byggdes? | 0) Belize City / 1) Dangriga / 2) Punta Gorda / 3) Orange Walk
+flac-0139 [Det var en gång] Vilken stad var huvudstad i kolonin Nya Zeeland från 1841 till 1865? | 0) Auckland / 1) Dunedin / 2) Christchurch / 3) Nelson
+flac-0140 [Före detta huvudstad] Vilken stad fungerade som Pakistans huvudstad medan Islamabad byggdes på 1960-talet? | 0) Peshawar / 1) Lahore / 2) Rawalpindi / 3) Multan
+flac-0141 [Flyttade huvudstäder] Vilken stad, grundad av Olav Tryggvason, var Norges huvudstad fram till 1217? | 0) Trondheim / 1) Tønsberg / 2) Bergen / 3) Stavanger
+flac-0142 [Historiska säten] Vilken norsk stad var residensstad för Norges kungar fram till och med 1200-talet? | 0) Bergen / 1) Hamar / 2) Tromsø / 3) Stavanger
+flac-0143 [Huvudstad förr] Vilken stad var Portugals huvudstad under medeltiden, innan Lissabon? | 0) Évora / 1) Braga / 2) Coimbra / 3) Porto
+flac-0144 [Gamla huvudstäder] Vilken stad var Spaniens huvudstad under en kort period 1601–1606? | 0) Valladolid / 1) Sevilla / 2) Salamanca / 3) Burgos
+flac-0145 [Forna huvudstäder] Vilken stad blev Italiens huvudstad 1865? | 0) Turin / 1) Milano / 2) Neapel / 3) Florens
+flac-0146 [Det var en gång] I vilken stad, Montenegros tidigare huvudstad, ligger presidentens residens? | 0) Budva / 1) Cetinje / 2) Kotor / 3) Nikšić
+flac-0147 [Före detta huvudstad] Vilken stad var huvudstad i det andra bulgariska riket, då under namnet Tărnovgrad? | 0) Veliko Tarnovo / 1) Plovdiv / 2) Varna / 3) Pliska
+flac-0148 [Flyttade huvudstäder] Vilken stad var huvudstad i Ukrainska SSR under 1920-talet? | 0) Odessa / 1) Lviv / 2) Charkiv / 3) Dnipro
+flac-0149 [Historiska säten] Vilken stad var Etiopiens huvudstad från omkring 1635 till 1855? | 0) Harar / 1) Aksum / 2) Gonder / 3) Lalibela
+flac-0150 [Huvudstad förr] Vilken stad gjordes av kung Pandukabhaya till huvudstad i det första kungariket på Sri Lanka? | 0) Galle / 1) Jaffna / 2) Anuradhapura / 3) Kandy
+flac-0151 [Gamla huvudstäder] Vilken sydkoreansk stad var huvudstad i det forntida kungariket Silla? | 0) Gwangju / 1) Gyeongju / 2) Daegu / 3) Busan
+flac-0152 [Forna huvudstäder] Vilken stad var Filippinernas huvudstad mellan 1948 och 1976? | 0) Baguio / 1) Davao / 2) Quezon City / 3) Cebu
+flac-0153 [Det var en gång] Vilken stad var huvudstad i Sydjemen från självständigheten 1967? | 0) Sanaa / 1) Aden / 2) Taizz / 3) Mukalla
+flac-0154 [Före detta huvudstad] Vilken stad var Kinas huvudstad åren 1928–1949? | 0) Shenyang / 1) Nanjing / 2) Tianjin / 3) Shanghai
+flac-0155 [Flyttade huvudstäder] Vilken stad var huvudstad i protektoratet Betjuanaland, trots att den låg utanför dess gränser? | 0) Francistown / 1) Mafeking / 2) Kimberley / 3) Gaborone
+flac-0156 [Historiska säten] Vilken stad vid Victoriasjön var administrativ huvudstad i Ugandaprotektoratet? | 0) Jinja / 1) Gulu / 2) Entebbe / 3) Kampala
+flac-0157 [Huvudstad förr] Mellan vilka två rivaliserande städer blev Managua Nicaraguas huvudstad som en kompromiss? | 0) Granada och Masaya / 1) León och Granada / 2) Masaya och Rivas / 3) León och Chinandega
+flac-0158 [Gamla huvudstäder] Från vilken stad flyttade Elfenbenskustens president landets huvudstad 1983? | 0) Abidjan / 1) Grand-Bassam / 2) San-Pédro / 3) Bouaké
+flac-0159 [Forna huvudstäder] Vilken nuvarande kinesisk stad hette Chang'an när den var Handynastins huvudstad? | 0) Xi'an / 1) Nanjing / 2) Kaifeng / 3) Luoyang
+flac-0160 [Det var en gång] Vilken stad var Egyptens huvudstad under nästan tusen år? | 0) Luxor / 1) Giza / 2) Alexandria / 3) Port Said
+flac-0161 [Före detta huvudstad] Vilken dansk stad var konunga- och biskopsresidens sedan 900-talet? | 0) Viborg / 1) Roskilde / 2) Ribe / 3) Odense
+flac-0162 [Flyttade huvudstäder] Vilken marockansk stad var på medeltiden landets huvudstad och känd för sina skolor? | 0) Agadir / 1) Casablanca / 2) Fès / 3) Tanger
+flac-0163 [Smeknamn] Vilken huvudstad kallas bland annat Eken och Mälardrottningen? | 0) Oslo / 1) Stockholm / 2) Helsingfors / 3) Köpenhamn
+flac-0164 [Kärt barn har många namn] Vilken huvudstad har smeknamnet Tigerstaden, belagt redan i en dikt av Bjørnson 1870? | 0) Köpenhamn / 1) Helsingfors / 2) Reykjavik / 3) Oslo
+flac-0165 [Huvudstäders smeknamn] Vilken huvudstad kallas Stadi på slang, efter det svenska ordet stad? | 0) Tallinn / 1) Helsingfors / 2) Köpenhamn / 3) Stockholm
+flac-0166 [Smeknamn] Vilken huvudstad fick mellan världskrigen epitetet Lilla Paris? | 0) Bukarest / 1) Zagreb / 2) Beograd / 3) Sofia
+flac-0167 [Kärt barn har många namn] Vilken huvudstad med över 500 moskéer kallas ibland minareternas stad? | 0) Istanbul / 1) Damaskus / 2) Kairo / 3) Teheran
+flac-0168 [Huvudstäders smeknamn] Vilken huvudstad kallas Krung Thep på det egna språket? | 0) Phnom Penh / 1) Hanoi / 2) Bangkok / 3) Vientiane
+flac-0169 [Smeknamn] Vilken huvudstad kallas ibland The Smoke, troligen efter sin berömda dimma? | 0) Cardiff / 1) Dublin / 2) London / 3) Edinburgh
+flac-0170 [Kärt barn har många namn] Vilken huvudstad har fått namnet Ciudad de los palacios, palatsens stad? | 0) Madrid / 1) Lima / 2) Buenos Aires / 3) Mexico City
+flac-0171 [Huvudstäders smeknamn] Vilken huvudstad har kallats Litauens Jerusalem? | 0) Vilnius / 1) Klaipėda / 2) Riga / 3) Kaunas
+flac-0172 [Smeknamn] Vilken huvudstad fick smeknamnet Centralasiens Paris och lockade turister före 1978? | 0) Bisjkek / 1) Teheran / 2) Tasjkent / 3) Kabul
+flac-0173 [Kärt barn har många namn] Vilken sydamerikansk huvudstad kallas Städernas moder? | 0) Bogotá / 1) Quito / 2) Lima / 3) Asunción
+flac-0174 [Rosa staden] I vilken färg lät maharadjan Ram Singh II måla Jaipurs gamla stadskärna år 1876? | 0) Gul / 1) Vit / 2) Rosa / 3) Blå
+flac-0175 [Regionhuvudstäder] Vilken stad är huvudstad för både Punjab och Haryana i Indien? | 0) Amritsar / 1) Shimla / 2) Chandigarh / 3) Ludhiana
+flac-0176 [Provinsernas städer] Vilken stad är huvudstad i den indiska delstaten Tamil Nadu? | 0) Bangalore / 1) Coimbatore / 2) Chennai / 3) Madurai
+flac-0177 [Runt jorden] Vilken stad är huvudstad i den ryska delrepubliken Tatarstan? | 0) Ufa / 1) Kazan / 2) Samara / 3) Nizjnij Novgorod
+flac-0178 [Regionernas säten] Vilken stad är huvudstad i den kinesiska regionen Xinjiang? | 0) Hotan / 1) Turpan / 2) Kashgar / 3) Ürümqi
+flac-0179 [Regionhuvudstäder] Vilken stad är huvudstad i den kinesiska provinsen Sichuan? | 0) Leshan / 1) Chongqing / 2) Chengdu / 3) Mianyang
+flac-0180 [Provinsernas städer] Vilken stad är huvudstad i den kinesiska provinsen Guangdong? | 0) Foshan / 1) Shenzhen / 2) Dongguan / 3) Guangzhou
+flac-0181 [Runt jorden] Vilken stad är huvudort på den japanska ön Hokkaido? | 0) Sendai / 1) Hakodate / 2) Sapporo / 3) Asahikawa
+flac-0182 [Regionernas säten] Vilken stad är huvudstad i den brasilianska delstaten Amazonas? | 0) Belém / 1) Porto Velho / 2) Santarém / 3) Manaus
+flac-0183 [Regionhuvudstäder] Vilken stad är huvudstad i den brasilianska delstaten Minas Gerais? | 0) Juiz de Fora / 1) Ouro Preto / 2) Belo Horizonte / 3) Uberlândia
+flac-0184 [Provinsernas städer] Vilken stad är huvudstad i Brasiliens sydligaste delstat Rio Grande do Sul? | 0) Pelotas / 1) Florianópolis / 2) Curitiba / 3) Porto Alegre
+flac-0185 [Runt jorden] Vilken stad är i dag huvudort i den franska regionen Bretagne? | 0) Quimper / 1) Rennes / 2) Brest / 3) Nantes
+flac-0186 [Regionernas säten] Vilken stad är huvudstad i Normandie? | 0) Le Havre / 1) Caen / 2) Rouen / 3) Cherbourg
+flac-0187 [Regionhuvudstäder] Vilken stad är huvudstad i den italienska regionen Lombardiet? | 0) Como / 1) Brescia / 2) Milano / 3) Bergamo
+flac-0188 [Provinsernas städer] Vilken stad är huvudort i den italienska regionen Kampanien? | 0) Caserta / 1) Salerno / 2) Bari / 3) Neapel
+flac-0189 [Runt jorden] Vilken stad är huvudort på Azorerna? | 0) Ponta Delgada / 1) Funchal / 2) Horta / 3) Angra do Heroísmo
+flac-0190 [Regionernas säten] Vilken stad är huvudstad i den självstyrande regionen Kurdistan i norra Irak? | 0) Mosul / 1) Erbil / 2) Duhok / 3) Kirkuk
+flac-0191 [Regionhuvudstäder] Vad heter huvudorten på Svalbard? | 0) Hammerfest / 1) Barentsburg / 2) Longyearbyen / 3) Ny-Ålesund
+flac-0192 [Landskapsflaggor] Hur ser Skånska flaggan ut? | 0) Gult kors på röd botten / 1) Vitt kors på röd botten / 2) Rött kors på gul botten / 3) Gult kors på blå botten
+flac-0193 [Landskapsvapen] Vilket djur finns i Gotlands landskapsvapen? | 0) Ett lejon / 1) En hjort / 2) En örn / 3) En vädur
+flac-0194 [Landskapsvapen] Vilka föremål korsas i Dalarnas landskapsvapen? | 0) Två yxor / 1) Två svärd / 2) Två hackor / 3) Två dalpilar
+flac-0195 [Landskapsvapen] Vilket föremål finns i Upplands landskapsvapen? | 0) En nyckel / 1) En krona / 2) Ett riksäpple / 3) En spira
+flac-0196 [Landskapsvapen] Vilket djur finns i Ölands landskapsvapen? | 0) En häst / 1) En hjort / 2) En räv / 3) En vädur
+flac-0197 [Landskapsvapen] Vilket djur springer i Västerbottens landskapsvapen? | 0) En björn / 1) En älg / 2) En ren / 3) En varg
+flac-0198 [Stadsvapen] Vilket djur finns i Göteborgs stadsvapen? | 0) Örn / 1) Grip / 2) Lejon / 3) Häst
+flac-0199 [Stadsvapen] Vad finns i Malmös stadsvapen? | 0) Ett blått ankare / 1) Ett rött griphuvud / 2) En svart örn / 3) Ett gyllene lejon
+flac-0200 [Regionflaggor] Vilken färg har korset i Bornholms röda regionflagga? | 0) Gult / 1) Vitt / 2) Grönt / 3) Blått
+flac-0201 [Regionala flaggor] Vilka små heraldiska figurer finns i kantonen på Bretagnes svartvita flagga? | 0) Liljor / 1) Stjärnor / 2) Hermeliner / 3) Kronor
+flac-0202 [Regionflaggor] Hur ser Kataloniens flagga Senyera ut? | 0) Ett rött kors på gul botten / 1) Röda och gula rutor / 2) Fyra röda ränder på gul botten / 3) Tre gula ränder på röd botten
+flac-0203 [Regionala flaggor] Vad heter Baskiens flagga? | 0) Rojigualda / 1) Ikurriña / 2) Trinacria / 3) Gwenn-ha-du
+flac-0204 [Regionflaggor] Vems huvud sitter i mitten av triskelen på Siciliens flagga? | 0) Zeus / 1) Poseidons / 2) Medusas / 3) Athenas
+flac-0205 [Regionala flaggor] Vilken blomma finns på Hongkongs röda flagga? | 0) Orkidé / 1) Körsbärsblomma / 2) Lotus / 3) Bauhinia
+flac-0206 [Regionflaggor] Vilken blomma finns på Macaos flagga under fem stjärnor? | 0) En lotusblomma / 1) En orkidé / 2) En pion / 3) En krysantemum
+flac-0207 [Regionala flaggor] Vad finns mitt på den kurdiska trikoloren i rött, vitt och grönt? | 0) En grön halvmåne / 1) En gul sol / 2) Ett rött kors / 3) En vit stjärna
+flac-0208 [Stadsflaggor] Vad korsas mitt på Sankt Petersburgs röda stadsflagga, tillsammans med en spira? | 0) Två nycklar / 1) Två åror / 2) Två ankare / 3) Två svärd
+flac-0209 [Stadsflaggor] Vad föreställer den åttaliknande figuren mellan NO och DO i Sevillas stadssymbol? | 0) En nyckel / 1) En kedjelänk / 2) En garndocka / 3) Ett timglas
+flac-0210 [Australiska flaggor] Vilken konstnär skapade den australiska aboriginska flaggan 1971? | 0) Albert Namatjira / 1) Harold Thomas / 2) Emily Kame Kngwarreye / 3) David Gulpilil
+flac-0211 [Australiska flaggor] Vad representerar den gula cirkeln på den australiska aboriginska flaggan? | 0) Solen / 1) Uluru / 2) Elden / 3) Månen
+flac-0212 [På flaggstången] Vilken fågel finns på Western Australias delstatsflagga? | 0) En emu / 1) En svart svan / 2) En kookaburra / 3) En kakadua
+flac-0213 [Stjärnor och ränder] Vilket djur finns på Tasmaniens delstatsflagga? | 0) En pungdjävul / 1) En svart svan / 2) Ett rött lejon / 3) En känguru
+flac-0214 [Flaggkunskap] Vilka två färger har Bayerns rutiga och randiga flaggor? | 0) Grönt och vitt / 1) Svart och gult / 2) Vitt och blått / 3) Rött och vitt
+flac-0215 [Stadsflaggor] Vilka symboler finns på Amsterdams stadsflagga? | 0) Tre kronor / 1) Tre lejon / 2) Tre liljor / 3) Tre andreaskors
+flac-0216 [Stadsflaggor] Vems släktvapen ligger till grund för flaggan med tre stjärnor och två ränder i Washington, D.C.? | 0) Familjen Lincolns / 1) Familjen Washingtons / 2) Familjen Adams / 3) Familjen Jeffersons
+flac-0217 [Regionflaggor] Hur ser Cornwalls flagga, Sankt Pirans flagga, ut? | 0) Gult kors på svart botten / 1) Vitt kors på svart botten / 2) Vitt kors på röd botten / 3) Svart kors på vit botten
+flac-0218 [Regionala flaggor] Vad kallas Sardiniens flagga med ett rött kors och ett huvud i varje fält? | 0) De fyra vindarna / 1) De fyra kungarna / 2) De fyra morerna / 3) De fyra lejonen
+flac-0219 [Regionflaggor] Vad bär morhuvudet på Korsikas flagga ovanför ögonen? | 0) En röd fez / 1) En gyllene krona / 2) En lagerkrans / 3) En vit bandana
+flac-0220 [Regionala flaggor] Vilket djur har gett Flanderns flagga namnet Vlaamse Leeuw? | 0) Lejonet / 1) Tuppen / 2) Örnen / 3) Björnen
+flac-0221 [Huvudstäders smeknamn] Vilken huvudstad kallas Ljusets stad, främst för sin roll under upplysningstiden? | 0) Wien / 1) Prag / 2) Rom / 3) Paris
+flac-0222 [Andra sidan Atlanten] Vilken stad är huvudstad i Hawaii? | 0) Honolulu / 1) Lahaina / 2) Hilo / 3) Kailua
+flac-0223 [Historiska säten] Vilken stad var huvudstad i Östtyskland 1949–1990? | 0) Dresden / 1) Potsdam / 2) Östberlin / 3) Leipzig
+flac-0224 [Huvudstad förr] Vad hette huvudstaden i Rhodesia, anlagd 1890? | 0) Lusaka / 1) Bulawayo / 2) Salisbury / 3) Livingstone
+flac-0225 [Italienska regioner] Vilken stad är huvudort i den italienska regionen Ligurien? | 0) La Spezia / 1) Genua / 2) Sanremo / 3) Savona
+flac-0226 [Italienska regioner] Vilken stad är huvudort i den italienska regionen Emilia-Romagna? | 0) Rimini / 1) Modena / 2) Bologna / 3) Parma
+flac-0227 [Italienska regioner] Vilken stad är huvudort i den italienska regionen Apulien? | 0) Brindisi / 1) Bari / 2) Lecce / 3) Taranto
+flac-0228 [Italienska regioner] Vilken stad är huvudort i den italienska regionen Piemonte? | 0) Turin / 1) Asti / 2) Novara / 3) Alba
+flac-0229 [Franska regioner] Vilken stad är huvudort i regionen Provence-Alpes-Côte d'Azur? | 0) Toulon / 1) Marseille / 2) Nice / 3) Avignon
+flac-0230 [Franska regioner] Vilken stad är huvudstad i den franska regionen Auvergne-Rhône-Alpes? | 0) Clermont-Ferrand / 1) Lyon / 2) Grenoble / 3) Saint-Étienne
+flac-0231 [Franska regioner] Vilken stad är huvudstad i Nouvelle-Aquitaine, Frankrikes till ytan största region? | 0) Poitiers / 1) Limoges / 2) Bordeaux / 3) La Rochelle
+flac-0232 [Franska regioner] Vilken stad är huvudstad i den nordfranska regionen Hauts-de-France? | 0) Amiens / 1) Dunkerque / 2) Calais / 3) Lille
+flac-0233 [Bundesland] Vilken stad är huvudstad i Saarland? | 0) Saarlouis / 1) Saarbrücken / 2) Neunkirchen / 3) Homburg
+flac-0234 [Mexikanska delstater] Vilken stad är huvudort i den mexikanska delstaten Jalisco? | 0) Guadalajara / 1) Puerto Vallarta / 2) León / 3) Monterrey
+flac-0235 [Mexikanska delstater] Vilken stad är huvudort i den mexikanska delstaten Yucatán? | 0) Cancún / 1) Campeche / 2) Mérida / 3) Valladolid
+flac-0236 [Brasilianska delstater] Vilken stad är huvudstad i den brasilianska delstaten Pernambuco? | 0) Olinda / 1) Fortaleza / 2) Natal / 3) Recife
+flac-0237 [Kinesiska provinser] Vilken stad är huvudstad i den kinesiska provinsen Hubei? | 0) Wuhan / 1) Zhengzhou / 2) Changsha / 3) Yichang
+flac-0238 [Kinesiska provinser] Vilken stad är huvudstad i den nordkinesiska provinsen Heilongjiang? | 0) Harbin / 1) Dalian / 2) Changchun / 3) Shenyang
+flac-0239 [Indiska delstater] Vilken storstad är huvudstad i den indiska delstaten Maharashtra? | 0) Nashik / 1) Nagpur / 2) Mumbai / 3) Pune
+flac-0240 [Stadsvapen] Vilket djur har funnits på den schweiziska förbundsstaden Berns sigill sedan 1224? | 0) Björnen / 1) Tjuren / 2) Örnen / 3) Lejonet
+flac-0241 [Delstater och län] Vad kallas de 26 delstater som Schweiz är indelat i? | 0) Förbundsländer / 1) Departement / 2) Kantoner / 3) Provinser
+flac-0242 [Indelningar] Hur många provinser är Kanada indelat i? | 0) 10 provinser / 1) 8 provinser / 2) 13 provinser / 3) 12 provinser
+flac-0243 [Delstater och län] Hur många delstater består Australien av? | 0) Åtta delstater / 1) Sju delstater / 2) Sex delstater / 3) Fem delstater
+flac-0244 [Indelningar] Vad kallas Japans 47 administrativa områden? | 0) Kantoner / 1) Provinser / 2) Prefekturer / 3) Emirat
+flac-0245 [Delstater och län] Vad kallas Frankrikes administrativa enheter, ungefär motsvarande svenska län? | 0) Prefekturer / 1) Distrikt / 2) Departement / 3) Grevskap
+flac-0246 [Indelningar] Vad kallas de 17 självstyrande regioner som Spanien är indelat i? | 0) Departement / 1) Kantoner / 2) Autonoma regioner / 3) Förbundsländer
+flac-0247 [Delstater och län] Hur många förbundsländer har Österrike? | 0) Sju förbundsländer / 1) Nio förbundsländer / 2) Sexton förbundsländer / 3) Elva förbundsländer
+flac-0248 [Österrikes förbundsländer] Vilket österrikiskt förbundsland omsluter helt huvudstaden Wien? | 0) Burgenland / 1) Steiermark / 2) Oberösterreich / 3) Niederösterreich
+flac-0249 [Tyska förbundsländer] Vilket förbundsland omger helt Tysklands huvudstad Berlin? | 0) Mecklenburg-Vorpommern / 1) Brandenburg / 2) Sachsen / 3) Sachsen-Anhalt
+flac-0250 [Stadsstater] Vilka tre tyska städer är också egna förbundsländer? | 0) Berlin, München och Köln / 1) Berlin, Hamburg och Frankfurt / 2) Berlin, Hamburg och Bremen / 3) Hamburg, Bremen och Lübeck

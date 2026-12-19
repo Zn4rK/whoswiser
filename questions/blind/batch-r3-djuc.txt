@@ -1,0 +1,250 @@
+djuc-0001 [Hundraser] I vilket land ligger halvön som har gett labradorretrievern dess namn? | 0) Storbritannien / 1) Kanada / 2) USA / 3) Grönland
+djuc-0002 [Hundar] Efter vilket område vid Östersjön har hundrasen pomeranian fått sitt namn? | 0) Pommern / 1) Preussen / 2) Holstein / 3) Mecklenburg
+djuc-0003 [Hundnamn] Vilken hundras är uppkallad efter en skatteindrivare och hundfångare i Thüringen? | 0) Rottweiler / 1) Weimaraner / 2) Leonberger / 3) Dobermann
+djuc-0004 [Hundnamn] Vilken hundras avlades fram för att likna lejonet i en tysk stads stadsvapen? | 0) Rottweiler / 1) Leonberger / 2) Grand danois / 3) Boxer
+djuc-0005 [Hundkunskap] Vilken färg ska pälsen ha på en weimaraner? | 0) Svart / 1) Rödbrun / 2) Vit / 3) Grå
+djuc-0006 [Hundord] Vad betyder ordet apso i hundrasnamnet lhasa apso? | 0) Den hårige / 1) Den lille / 2) Lejonhund / 3) Tempelvakt
+djuc-0007 [Vovvar] Vilken hundras fick förr enligt traditionen bara ägas av den kinesiska kejsarfamiljen? | 0) Pekingese / 1) Shar pei / 2) Akita / 3) Chow chow
+djuc-0008 [Rashundar] Vilken typ av hund är afghanhunden? | 0) Spets / 1) Terrier / 2) Vinthund / 3) Molosser
+djuc-0009 [På tyska] Vad betyder det tyska ordet Schäfer, som gett schäferhunden dess namn? | 0) Vakthund / 1) Jägare / 2) Polis / 3) Fåraherde
+djuc-0010 [Om hundar] Vilken tysk ryttmästare räknas tillsammans med Arthur Meyer som schäferrasens grundare? | 0) Ludwig Dobermann / 1) Heinrich Essig / 2) Ferdinand von Zeppelin / 3) Max von Stephanitz
+djuc-0011 [Trots namnet] I vilket land avlades hundrasen siberian husky fram? | 0) USA / 1) Ryssland / 2) Kanada / 3) Finland
+djuc-0012 [Hundraser] Vilken vit slädhundsras kallas ibland den leende hunden? | 0) Siberian husky / 1) Alaskan malamute / 2) Grönlandshund / 3) Samojedhund
+djuc-0013 [Hundnamn] Efter vad har hundrasen alaskan malamute fått sitt namn? | 0) En flod i Alaska / 1) En inuitisk folkgrupp / 2) En guldgrävare / 3) Ett berg i Alaska
+djuc-0014 [Hundar] Vilket stort djur användes hundrasen rhodesian ridgeback ursprungligen till att jaga? | 0) Vildsvin / 1) Lejon / 2) Björn / 3) Varg
+djuc-0015 [Hundkunskap] Vilken hundras är till storleken den största av vinthundarna? | 0) Greyhound / 1) Irländsk varghund / 2) Borzoi / 3) Afghanhund
+djuc-0016 [Vovvar] Efter vilket helgon har blodhunden fått sitt franska namn? | 0) Sankt Hubertus / 1) Sankt Bernhard / 2) Sankt Göran / 3) Sankt Franciskus
+djuc-0017 [Rashundar] Vilket land är jack russell terrierns officiella hemland? | 0) England / 1) Australien / 2) Irland / 3) Nya Zeeland
+djuc-0018 [Om hundar] Vilken hundras från Mexiko kan helt sakna päls? | 0) Chihuahua / 1) Basenji / 2) Shar pei / 3) Xoloitzcuintle
+djuc-0019 [Hundraser] Vilken är den minsta av de traditionella japanska spetshundraserna? | 0) Akita / 1) Kishu / 2) Shiba / 3) Hokkaido
+djuc-0020 [Hundord] Vad betyder namnet på den kinesiska hundrasen shar pei? | 0) Sandskinn / 1) Rynkigt ansikte / 2) Lejonhund / 3) Tempelvakt
+djuc-0021 [Hundar] Vilken hundras har traditionellt varit maskot för brandkårer, bland annat i New York? | 0) Sankt bernhardshund / 1) Engelsk bulldogg / 2) Beagle / 3) Dalmatiner
+djuc-0022 [Hundhistoria] Till vilka kamper användes bulldoggens förfäder innan de förbjöds 1835? | 0) Hundkapplöpningar / 1) Tuppfäktningar / 2) Tjurkamper / 3) Hästkapplöpningar
+djuc-0023 [Kända hundar] Vad hette den berömda räddningshunden av rasen sankt bernhardshund som levde 1800–1814? | 0) Balto / 1) Barry / 2) Bruno / 3) Bello
+djuc-0024 [Kända hundar] Till vilken stad i Alaska kördes livsviktigt serum med hundspann i januari 1925? | 0) Anchorage / 1) Nome / 2) Fairbanks / 3) Juneau
+djuc-0025 [Kända hundar] I vilket land hittades valpen Rin Tin Tin i en sönderbombad kennel 1918? | 0) Belgien / 1) Tyskland / 2) Frankrike / 3) USA
+djuc-0026 [Hundkorsningar] I vilken stad avlades den första labradoodlen fram 1989, tänkt som ledarhund för allergiker? | 0) London / 1) Melbourne / 2) Toronto / 3) Los Angeles
+djuc-0027 [Hundvärlden] I vilket land har den internationella kennelfederationen FCI sitt säte? | 0) Schweiz / 1) Frankrike / 2) Belgien / 3) Storbritannien
+djuc-0028 [Hundvärlden] I vilket land arrangeras den stora hundutställningen Crufts? | 0) USA / 1) Frankrike / 2) England / 3) Tyskland
+djuc-0029 [Hundvärlden] Vilket år grundades Svenska Kennelklubben? | 0) 1912 / 1) 1889 / 2) 1867 / 3) 1936
+djuc-0030 [Hundliv] Ungefär hur länge är en tik dräktig? | 0) 30 dagar / 1) 114 dagar / 2) 150 dagar / 3) 63 dagar
+djuc-0031 [Djurord] Vad kallas en hund av honkön? | 0) Sugga / 1) Tacka / 2) Kviga / 3) Tik
+djuc-0032 [Svenska hundraser] Vilken svensk hundras har traditionellt varit samernas renvallare? | 0) Svensk lapphund / 1) Jämthund / 2) Drever / 3) Västgötaspets
+djuc-0033 [Svenska hundraser] Vilken svensk hundras registrerades första gången 1913 under namnet dachsbracke? | 0) Tax / 1) Drever / 2) Smålandsstövare / 3) Hamiltonstövare
+djuc-0034 [Svenska hundraser] Vilken brittisk hundras liknar den svenska västgötaspetsen i typ? | 0) Welsh corgi / 1) Beagle / 2) Jack russell terrier / 3) Shetland sheepdog
+djuc-0035 [Svenska hundraser] Vilken hundras härstammar från en ljus valp som föddes i en jämthundskull 1942? | 0) Norrbottenspets / 1) Svensk lapphund / 2) Hälleforshund / 3) Svensk vit älghund
+djuc-0036 [Nordiska hundraser] Med vilka kom de första hundarna av rasen isländsk fårhund till Island? | 0) Norska vikingar / 1) Irländska munkar / 2) Danska köpmän / 3) Skotska fiskare
+djuc-0037 [Nordiska hundraser] Vilken dansk hundras sägs härstamma från mastiffer som kungarna Fredrik II och Kristian IV fick i gåva? | 0) Grand danois / 1) Broholmer / 2) Dansk-svensk gårdshund / 3) Gammel dansk hönsehund
+djuc-0038 [Kattraser] Vilket vilt kattdjur korsades med tamkatt för att skapa kattrasen savannah? | 0) Ozelot / 1) Serval / 2) Karakal / 3) Gepard
+djuc-0039 [Katter] Vilken kattras är känd för sina framåtvikta öron? | 0) Cornish rex / 1) Scottish fold / 2) Sphynx / 3) Manx
+djuc-0040 [Kattkunskap] Vilken kattras från östra Turkiet sägs vara orädd för vatten och gärna simma? | 0) Turkisk angora / 1) Turkisk van / 2) Perser / 3) Sibirisk katt
+djuc-0041 [Raskatter] Vilken kattras räknas som den enda naturligt prickiga? | 0) Bengal / 1) Abessinier / 2) Egyptisk mau / 3) Ocicat
+djuc-0042 [Kattraser] Vilken silvergrå kattras härstammar från Thailand sedan 1300-talet? | 0) Rysk blå / 1) Chartreux / 2) Brittiskt korthår / 3) Korat
+djuc-0043 [Katter] Vilken kattras är känd för sina mycket korta ben? | 0) Manx / 1) Devon rex / 2) Munchkin / 3) Singapura
+djuc-0044 [Kattkunskap] Vilken kattras har utvecklats ur långhåriga ungar som föddes i abessinieraveln? | 0) Balines / 1) Perser / 2) Somali / 3) Ragdoll
+djuc-0045 [Raskatter] Vilken svart kattras avlades fram för att likna en miniatyrpanter? | 0) Burma / 1) Bombay / 2) Havana / 3) Chartreux
+djuc-0046 [Kattraser] Vilka munkar sägs ha fött upp den blågrå kattrasen chartreux i sina franska kloster? | 0) Benediktinska munkar / 1) Kartusianska munkar / 2) Franciskanska munkar / 3) Dominikanska munkar
+djuc-0047 [Katter] Vilken långhårig kattras är känd för sin korta, trubbiga nos? | 0) Siames / 1) Maine coon / 2) Perser / 3) Abessinier
+djuc-0048 [Kattkunskap] Vilken kattras är känd för att bli alldeles slapp i kroppen när man lyfter upp den? | 0) Maine coon / 1) Ragdoll / 2) Bengal / 3) Sphynx
+djuc-0049 [Raskatter] Vad kallas abessinierkattens päls, där varje hårstrå har flera färgband? | 0) Tigrerad / 1) Strimmig / 2) Skäck / 3) Tickad
+djuc-0050 [Kattraser] Vad kännetecknar pälsen hos kattrasen cornish rex? | 0) Den är lockig / 1) Den är extra lång / 2) Den saknas helt / 3) Den är prickig
+djuc-0051 [Katter] Vilken färg har tassarna hos kattrasen helig birma? | 0) Svarta / 1) Bruna / 2) Vita / 3) Röda
+djuc-0052 [Katthistoria] På vilken ö hittades 2004 en cirka 9 500 år gammal kattgrav, den äldsta kända? | 0) Cypern / 1) Kreta / 2) Sicilien / 3) Malta
+djuc-0053 [Kattliv] Ungefär hur många gånger bättre än en människa ser en katt i mörker? | 0) Sex gånger / 1) Två gånger / 2) Tjugo gånger / 3) Hundra gånger
+djuc-0054 [Kattens vardag] Ungefär hur lång är en tamkatts genomsnittliga livslängd? | 0) 5 år / 1) 30 år / 2) 40 år / 3) 15 år
+djuc-0055 [Kattliv] Ungefär hur stor andel av tamkatterna reagerar inte alls på kattmynta? | 0) Nästan ingen / 1) Tre fjärdedelar / 2) Alla utom kattungar / 3) En tredjedel
+djuc-0056 [Kattgenetik] Varför är sköldpaddsfärgade katter nästan alltid honor? | 0) Färgen sitter på Y-kromosomen / 1) Färgen kräver två X-kromosomer / 2) Hanarna bleks med åldern / 3) Färgen styrs av moderns kost
+djuc-0057 [Hästraser] Vilken färg har en renrasig frieserhäst alltid? | 0) Vit / 1) Svart / 2) Fux / 3) Skimmel
+djuc-0058 [Hästkunskap] Vilken engelsk kallblodsras räknas som världens största hästras? | 0) Shirehäst / 1) Clydesdale / 2) Percheron / 3) Ardenner
+djuc-0059 [I stallet] Från vilket land kommer den tunga hästrasen percheron? | 0) Belgien / 1) England / 2) Frankrike / 3) Nederländerna
+djuc-0060 [Hästraser] Vilken hästras från Sydtyrolen är alltid fux med ljus man och svans? | 0) Fjordhäst / 1) Lipizzaner / 2) Noriker / 3) Haflinger
+djuc-0061 [Hästkunskap] Vilket land har gett namn åt hästrasen lusitano genom sitt gamla namn? | 0) Spanien / 1) Italien / 2) Portugal / 3) Frankrike
+djuc-0062 [I stallet] Från vilket land kommer hästrasen achaltekeer, känd för pälsens metalliska glans? | 0) Turkmenistan / 1) Mongoliet / 2) Iran / 3) Kazakstan
+djuc-0063 [Hästraser] Vilket urfolk avlade fram den prickiga hästrasen appaloosa? | 0) Nez Perce / 1) Apache / 2) Cherokee / 3) Sioux
+djuc-0064 [Hästord] Från vilket språk kommer ordet mustang? | 0) Spanska / 1) Engelska / 2) Franska / 3) Navajo
+djuc-0065 [Förvildade hästar] Vad kallas Australiens förvildade hästar? | 0) Brumby / 1) Mustang / 2) Criollo / 3) Waler
+djuc-0066 [Hästar] Från vilket land kommer världens minsta hästras, falabella? | 0) Chile / 1) Spanien / 2) Mexiko / 3) Argentina
+djuc-0067 [Nordiska hästar] Vilken hästras från Danmark är känd för sin prickiga, tigrerade färg? | 0) Frederiksborgare / 1) Knabstrupper / 2) Jutländer / 3) Appaloosa
+djuc-0068 [Hästkunskap] Vilken färg får camarguehästarna i Rhônedeltat när de blir äldre? | 0) Svarta / 1) Bruna / 2) Prickiga / 3) Vita
+djuc-0069 [Hästutrustning] Vad är det hästskor främst ska skydda? | 0) Klövarna / 1) Hovarna / 2) Senorna / 3) Knäna
+djuc-0070 [Utdöda hästar] Vilken vild hästtyp i Östeuropa dog ut när det sista kända stoet dog 1880? | 0) Przewalskis häst / 1) Kulan / 2) Onager / 3) Tarpan
+djuc-0071 [I stallet] Vilket folk avlade fram det arabiska fullblodet? | 0) Beduinerna / 1) Perserna / 2) Turkarna / 3) Berberna
+djuc-0072 [Hästfärger] Vad kallas en rödbrun häst med man och svans i samma eller ljusare nyans? | 0) Skimmel / 1) Black / 2) Skäck / 3) Fux
+djuc-0073 [Hästfärger] Vad kallas hästteckningen med stora vita och färgade fält över hela kroppen? | 0) Skäck / 1) Tigrerad / 2) Skimmel / 3) Fux
+djuc-0074 [Hästfolk] Vad kallas den som har till yrke att sko hästar? | 0) Sadelmakare / 1) Stalldräng / 2) Hovslagare / 3) Kusk
+djuc-0075 [Hästkorsningar] Vad kallas korsningen mellan en hästhingst och ett åsnesto? | 0) Mula / 1) Zebroid / 2) Kulan / 3) Mulåsna
+djuc-0076 [Domesticering] Från vilket vilt djur härstammar tamåsnan? | 0) Asiatisk vildåsna / 1) Stäppzebra / 2) Afrikansk vildåsna / 3) Przewalskis häst
+djuc-0077 [Hästkorsningar] Vad kallas en korsning mellan zebra och häst eller åsna? | 0) Mula / 1) Zebroid / 2) Okapi / 3) Liger
+djuc-0078 [Hästar] Vilka är hästens tre grundgångarter? | 0) Skritt, tölt och galopp / 1) Trav, pass och galopp / 2) Skritt, trav och galopp / 3) Skritt, trav och tölt
+djuc-0079 [Hästar] Vad kallas hästar som är framavlade för tunga och långsamma arbetsuppgifter? | 0) Varmblod / 1) Kallblod / 2) Fullblod / 3) Halvblod
+djuc-0080 [Hästutrustning] Vad kallas remtyget och bettet som används för att styra en häst? | 0) Betsel / 1) Grimma / 2) Sele / 3) Sadelgjord
+djuc-0081 [Hästraser] Från hur många orientaliska stamhingstar räknas det engelska fullblodet främst härstamma? | 0) Tre / 1) En / 2) Sju / 3) Tolv
+djuc-0082 [Kända hästar] Vilken fältherre red hästen Copenhagen under Napoleonkrigen? | 0) Hertigen av Wellington / 1) Napoleon Bonaparte / 2) Gebhard von Blücher / 3) Horatio Nelson
+djuc-0083 [Svenska hästar] För vilket ändamål utvecklades rasen svenskt varmblod främst? | 0) Militärt bruk / 1) Skogsarbete / 2) Gruvarbete / 3) Travtävlingar
+djuc-0084 [Kor och tjurar] Från vilket land kommer den långhåriga nötkreatursrasen highland cattle? | 0) Irland / 1) Skottland / 2) Wales / 3) Norge
+djuc-0085 [På betet] Vilken färg har den skotska köttrasen aberdeen angus oftast? | 0) Svart / 1) Vit / 2) Rödbrokig / 3) Gulbrun
+djuc-0086 [Kor och tjurar] Vilken färg har pälsen hos den franska köttrasen charolais? | 0) Vit eller crèmefärgad / 1) Svart / 2) Rödbrun / 3) Svartvit
+djuc-0087 [På betet] Vilken boskapsras är känd för horn som kan spänna nästan två meter? | 0) Texas longhorn / 1) Hereford / 2) Jerseyko / 3) Charolais
+djuc-0088 [Kor och tjurar] Vilken sydasiatisk nötboskap är känd för att vara mycket värmetålig? | 0) Jak / 1) Zebu / 2) Highland cattle / 3) Jerseyko
+djuc-0089 [På betet] Vilken nötkreatursras är framavlad för högsta möjliga köttproduktion och har en extremt kraftig muskulatur? | 0) Jerseyko / 1) Belgisk blå / 2) Highland cattle / 3) Fjällko
+djuc-0090 [Kor och tjurar] Vilken liten, ljusbrun mjölkkoras från en kanalö ger mjölk med mycket hög fetthalt? | 0) Holstein / 1) Highland cattle / 2) Ayrshire / 3) Jerseyko
+djuc-0091 [Lantbruksord] Vad betyder det att en ko är kullig? | 0) Den saknar horn / 1) Den är rödbrun / 2) Den ger mycket mjölk / 3) Den är kastrerad
+djuc-0092 [Svenska lantraser] Vilken hornlös svensk nötkreatursras var fram till mitten av 1900-talet vanlig i Norrland? | 0) Rödkulla / 1) Väneko / 2) Svensk låglandsboskap / 3) Fjällko
+djuc-0093 [Oxdjur] Vilket långhårigt oxdjur kallas också grymtoxe? | 0) Jak / 1) Myskoxe / 2) Bison / 3) Gaur
+djuc-0094 [På betet] Vad kallas en kalv av hankön? | 0) Oxkalv / 1) Bockkalv / 2) Tjurkalv / 3) Stutkalv
+djuc-0095 [Kor och tjurar] Vad kallas det när en ko föder en kalv? | 0) Lamning / 1) Grisning / 2) Fölning / 3) Kalvning
+djuc-0096 [Får och ull] Vilken fårras ger de lockiga lammskinn som kallas persianer? | 0) Karakulfår / 1) Merinofår / 2) Gotlandsfår / 3) Texelfår
+djuc-0097 [Gamla svenska raser] Vilken svensk fårras kallades tidigare pälsfår? | 0) Gotlandsfår / 1) Gutefår / 2) Ryafår / 3) Värmlandsfår
+djuc-0098 [Får och ull] Från vilken ögrupp väster om Yttre Hebriderna kommer den primitiva fårrasen soay? | 0) Orkneyöarna / 1) Shetlandsöarna / 2) Scillyöarna / 3) St Kilda
+djuc-0099 [Kameldjur] Vilket vilt kameldjur är anfader till den tama alpackan? | 0) Guanaco / 1) Vikunja / 2) Dromedar / 3) Baktrisk kamel
+djuc-0100 [Får och ull] Vilket fett finns naturligt i fårull och kan utvinnas när ullen tvättas? | 0) Glycerin / 1) Paraffin / 2) Kollagen / 3) Lanolin
+djuc-0101 [Får och ull] Från vilket djur kommer den allra mesta ullen? | 0) Get / 1) Alpacka / 2) Kanin / 3) Får
+djuc-0102 [Får och ull] Vad kallas fårets unge? | 0) Killing / 1) Kid / 2) Lamm / 3) Föl
+djuc-0103 [Svenska lantraser] Vilken är Sveriges enda oförädlade lantras av tamsvin? | 0) Yorkshire / 1) Hampshire / 2) Linderödssvin / 3) Svensk lantras
+djuc-0104 [I grisstian] Vad kallas en hona hos svin? | 0) Sugga / 1) Galt / 2) Tacka / 3) Kviga
+djuc-0105 [I grisstian] Vad kallas grisens ungar? | 0) Killingar / 1) Kid / 2) Valpar / 3) Kultingar
+djuc-0106 [Grisraser] Vilken färg har det iberiska svinet, som ger den spanska skinkan jamón ibérico? | 0) Rosa / 1) Svart / 2) Vit / 3) Ljusgrå
+djuc-0107 [Hönsraser] Efter vilken italiensk stad har hönsrasen leghorn fått sitt namn? | 0) Genua / 1) Neapel / 2) Livorno / 3) Venedig
+djuc-0108 [Hönsraser] Vilken tung hönsras är uppkallad efter en amerikansk delstat och sin mörkröda färg? | 0) Leghorn / 1) Rhode Island red / 2) Orpington / 3) Australorp
+djuc-0109 [Hönsraser] Från vilken hönsras framavlades australorp i Australien? | 0) Leghorn / 1) Orpington / 2) Brahma / 3) Wyandotte
+djuc-0110 [Gamla svenska raser] Vilken är den största svenska hönslantrasen? | 0) Hedemorahöna / 1) Gotlandshöna / 2) Skånsk blommehöna / 3) Orusthöna
+djuc-0111 [Svenska lantraser] Vad är speciellt med köttet hos Bohuslän-Dals svarthöna? | 0) Det är mörkfärgat / 1) Det är helt fettfritt / 2) Det smakar fisk / 3) Det är ljusrosa
+djuc-0112 [Tamänder] Vilken vild and är stamform till de flesta tamankor? | 0) Kricka / 1) Bläsand / 2) Ejder / 3) Gräsand
+djuc-0113 [Tamänder] Vilken tamand härstammar från en vild and i Mexiko, Central- och Sydamerika? | 0) Pekinanka / 1) Indisk löpare / 2) Rouenanka / 3) Myskand
+djuc-0114 [Fjäderfä] Från vilken världsdel kommer pärlhönan ursprungligen? | 0) Afrika / 1) Asien / 2) Sydamerika / 3) Australien
+djuc-0115 [Hönsfåglar] Vilken liten hönsfågel är, till skillnad från de flesta hönsfåglar, en flyttfågel? | 0) Rapphöna / 1) Fasan / 2) Järpe / 3) Vaktel
+djuc-0116 [Duvor] Från vilken vild fågelart härstammar tamduvan och stadsduvan? | 0) Klippduva / 1) Ringduva / 2) Turturduva / 3) Skogsduva
+djuc-0117 [I hönsgården] Vad kallas rangordningen i en flock, som först beskrevs hos höns? | 0) Flockstege / 1) Tuppordning / 2) Hackordning / 3) Ränkskala
+djuc-0118 [I hönsgården] Ungefär hur länge ruvar en höna innan äggen kläcks? | 0) Tre veckor / 1) En vecka / 2) Sex veckor / 3) Tio veckor
+djuc-0119 [I hönsgården] Vad kallas hönans unge? | 0) Ankunge / 1) Gässling / 2) Kyckling / 3) Killing
+djuc-0120 [I hönsgården] Vad kallas de hängande hudflikarna under tuppens haka? | 0) Kam / 1) Kräva / 2) Slör / 3) Sporrar
+djuc-0121 [Burfåglar] Vilken ögrupp är, förutom Kanarieöarna och Madeira, hem för kanariefågelns vilda förfader? | 0) Kap Verde / 1) Bermuda / 2) Färöarna / 3) Azorerna
+djuc-0122 [Burfåglar] Till vilken papegojfamilj hör nymfparakiten? | 0) Araor / 1) Kakaduor / 2) Lorier / 3) Amazonpapegojor
+djuc-0123 [Burfåglar] Från vilken världsdel kommer dvärgpapegojorna, som ofta hålls som burfåglar? | 0) Afrika / 1) Sydamerika / 2) Australien / 3) Asien
+djuc-0124 [Burfåglar] Vad kan man avgöra hos en vuxen undulat genom färgen på vaxhuden ovanför näbben? | 0) Könet / 1) Åldern / 2) Hälsan / 3) Rasen
+djuc-0125 [Smådjur] Vad har hamstrar som de samlar och bär föda i? | 0) Strupsäckar / 1) Bukfickor / 2) Kindpåsar / 3) Kråvor
+djuc-0126 [Små husdjur] Vad äter kaniner för att få i sig näring som bildats i blindtarmen? | 0) Små stenar / 1) Jord och lera / 2) Sin egen avföring / 3) Sin egen päls
+djuc-0127 [Smådjur] Från vilken vild art härstammar tamråttan? | 0) Svartråtta / 1) Husmus / 2) Vattensork / 3) Brunråtta
+djuc-0128 [Små husdjur] Vilken sorts jakt har fretten traditionellt använts till? | 0) Fågeljakt / 1) Rävjakt / 2) Fiske / 3) Kaninjakt
+djuc-0129 [Smådjur] Ungefär hur många hårstrån växer ur varje hårsäck hos en chinchilla? | 0) Ett / 1) Cirka 3 / 2) Cirka 60 / 3) Cirka 500
+djuc-0130 [Svenska rovdjur] Vilket år fridlystes vargen i Sverige? | 0) 1913 / 1) 1966 / 2) 1928 / 3) 1986
+djuc-0131 [Svenska rovdjur] I vilket landskap fick ett vargpar sina första valpar 1983, sedan vargen återvänt till Mellansverige? | 0) Dalarna / 1) Jämtland / 2) Värmland / 3) Härjedalen
+djuc-0132 [Återkomster] Vilket djur rymde 1976 från ett hägn vid Åda gods i Sörmland och har sedan spridits i Sverige? | 0) Vildsvin / 1) Dovhjort / 2) Kronhjort / 3) Mufflonfår
+djuc-0133 [Nya arter i Norden] Vilket nordamerikanskt hjortdjur planterades in i Finland på 1930-talet? | 0) Wapitihjort / 1) Vitsvanshjort / 2) Svartsvanshjort / 3) Älg
+djuc-0134 [Nya arter i Norden] Vilken gås planterades in i Norge första gången 1936, som jaktvilt? | 0) Grågås / 1) Spetsbergsgås / 2) Vitkindad gås / 3) Kanadagås
+djuc-0135 [Nya arter i Norden] Vilket nordamerikanskt mårddjur fördes till Skandinavien för pälsdjursuppfödning? | 0) Skunk / 1) Fiskarmård / 2) Tvättbjörn / 3) Mink
+djuc-0136 [Svensk natur] Vilken hare är inte ursprunglig i Sverige men har fått stor spridning där? | 0) Fälthare / 1) Skogshare / 2) Polarhare / 3) Snöskohare
+djuc-0137 [Svenska vatten] Vilken sälart drabbades hårt av virusepidemier längs den svenska kusten 1988 och 2002? | 0) Knubbsäl / 1) Gråsäl / 2) Vikare / 3) Grönlandssäl
+djuc-0138 [Svenska vatten] Vilken val är den enda som regelbundet förekommer i svenska vatten? | 0) Späckhuggare / 1) Vikval / 2) Kaskelot / 3) Tumlare
+djuc-0139 [Fågelöar] Vilken alkfågel häckar i tusentals par på Stora och Lilla Karlsö? | 0) Lunnefågel / 1) Alkekung / 2) Spetsbergsgrissla / 3) Sillgrissla
+djuc-0140 [Svenska fåglar] I vilket svenskt landskap häckar den vita storken? | 0) Gotland / 1) Skåne / 2) Öland / 3) Halland
+djuc-0141 [Svenska fåglar] Vilken rovfågel är jämte sparvhöken en av Sveriges vanligaste? | 0) Kungsörn / 1) Ormvråk / 2) Pilgrimsfalk / 3) Duvhök
+djuc-0142 [Svenska fåglar] Vilken uggla är tillsammans med pärlugglan den vanligaste i Sverige? | 0) Berguv / 1) Slaguggla / 2) Lappuggla / 3) Kattuggla
+djuc-0143 [Naturskydd] Vilken ornitologs bok De sista örnarna bidrog till att örnarna fridlystes i Sverige? | 0) Sten Bergman / 1) Bengt Berg / 2) Kai Curry-Lindahl / 3) Carl Fries
+djuc-0144 [Samiska ord] Vilket lånord från samiskan används på svenska om en renhona? | 0) Sarv / 1) Hind / 2) Vaja / 3) Kviga
+djuc-0145 [Landskapsdjur] Vilken fisk röstades fram som landskapsdjur i både Ångermanland och Halland? | 0) Gädda / 1) Abborre / 2) Lax / 3) Röding
+djuc-0146 [Skogens fåglar] Vilken hönsfågel samlas tidigt på våren på särskilda spelplatser och har en hane med lyrformad stjärt? | 0) Järpe / 1) Fjällripa / 2) Orre / 3) Fasan
+djuc-0147 [Rovfåglar] Vilken falk ses ofta ryttla, alltså hänga stilla i luften, över fält och hyggen? | 0) Pilgrimsfalk / 1) Jaktfalk / 2) Tornfalk / 3) Stenfalk
+djuc-0148 [Rovfåglar] Vilken rovfågel lever uteslutande av fisk som den tar i vattenytan? | 0) Ormvråk / 1) Duvhök / 2) Fiskgjuse / 3) Brun glada
+djuc-0149 [Fågelsång] Vilken fågel är känd för att hanen ofta sjunger sin karakteristiska sång nattetid? | 0) Näktergal / 1) Koltrast / 2) Bofink / 3) Gulsparv
+djuc-0150 [Fågelsång] Vilken fågel framför sin drillande sång högt uppe i luften under spelflykten? | 0) Gärdsmyg / 1) Grönfink / 2) Sädesärla / 3) Sånglärka
+djuc-0151 [Sjöfåglar] Vilken fågel är känd för sitt klagande och ödsligt klingande läte över nordliga sjöar om våren? | 0) Sångsvan / 1) Storlom / 2) Trana / 3) Gråhäger
+djuc-0152 [Fågelkunskap] Vilken kråkfågel har svartvit fjäderdräkt och påfallande lång stjärt? | 0) Skata / 1) Kaja / 2) Råka / 3) Nötskrika
+djuc-0153 [Fåglar] Vilken liten tätting har orangerött bröst och ansikte? | 0) Rödhake / 1) Talgoxe / 2) Blåmes / 3) Gråsparv
+djuc-0154 [Fågelnamn] Vilken fink har fått sitt svenska namn för att dess svarta huvud och röda färg liknar katolska kanikers dräkter? | 0) Steglits / 1) Domherre / 2) Bofink / 3) Rosenfink
+djuc-0155 [Fågelskådning] Vad använder hackspettar för att fiska ut bytet ur hålen de hackat? | 0) Sina klor / 1) Små pinnar / 2) Sina stjärtfjädrar / 3) Sin långa, taggiga tunga
+djuc-0156 [Skogens djur] Hur många ungar får en rådjurshona oftast? | 0) Tre till fyra / 1) Fem till sex / 2) Alltid bara en / 3) Ett till två
+djuc-0157 [Ormar] I vilket av dessa länder saknas huggormen? | 0) Storbritannien / 1) Sverige / 2) Irland / 3) Finland
+djuc-0158 [Domesticering] Vilket djur blev det första som människan domesticerade? | 0) Katt / 1) Får / 2) Hund / 3) Häst
+djuc-0159 [Hundliv] Vilket djur brukar kallas människans bästa vän? | 0) Hund / 1) Katt / 2) Häst / 3) Delfin
+djuc-0160 [Arbetande hundar] Vad kallas en hund som är tränad att leda människor med synnedsättning? | 0) Vallhund / 1) Ledarhund / 2) Spårhund / 3) Vakthund
+djuc-0161 [Arbetande hundar] Vad kallas en hund som hjälper till att hålla ihop och styra får och kor på bete? | 0) Stövare / 1) Vallhund / 2) Apportör / 3) Ledarhund
+djuc-0162 [Hundsport] Vad kallas hundsporten där hunden ska ta sig genom en hinderbana på tid? | 0) Agility / 1) Flyball / 2) Canicross / 3) Rallylydnad
+djuc-0163 [Hundkunskap] Vilken hundras finns i fyra storlekar, från toy till stor? | 0) Tax / 1) Schnauzer / 2) Pudel / 3) Chihuahua
+djuc-0164 [På tyska] Vilket djur betyder tyskans Dachs, som gett hundrasen tax dess namn? | 0) Räv / 1) Hare / 2) Grävling / 3) Kanin
+djuc-0165 [Vovvar] Från vilket land kommer hundrasen golden retriever? | 0) Storbritannien / 1) USA / 2) Kanada / 3) Australien
+djuc-0166 [Kattens vardag] Vad kallas en katt som inte är registrerad i någon kattorganisation? | 0) Raskatt / 1) Vildkatt / 2) Siames / 3) Huskatt
+djuc-0167 [Kattliv] Hur många ungar brukar det oftast vara i en kattkull? | 0) 1 / 1) 2–5 / 2) 8–10 / 3) 12–15
+djuc-0168 [I grisstian] Varför vältrar sig grisar gärna i lera när det är varmt? | 0) För att svalka sig / 1) För att hitta mat / 2) För att vässa betarna / 3) För att locka till sig ungarna
+djuc-0169 [Kameldjur] Hur många pucklar har den baktriska kamelen? | 0) En / 1) Tre / 2) Två / 3) Ingen
+djuc-0170 [Domesticering] Vilket är det enda hjortdjur som i större utsträckning har domesticerats? | 0) Ren / 1) Älg / 2) Kronhjort / 3) Dovhjort
+djuc-0171 [Kungliga hästar] Vad hette Karl XII:s häst? | 0) Streiff / 1) Bukefalos / 2) Brandklipparen / 3) Svarte Kung
+djuc-0172 [Jakt] Vad kallas jakt med tämjda och tränade rovfåglar? | 0) Drevjakt / 1) Falkenering / 2) Vakjakt / 3) Lockjakt
+djuc-0173 [Fågelbordet] Vilken liten mes känns lätt igen på sin blågula fjäderdräkt? | 0) Blåmes / 1) Talgoxe / 2) Svartmes / 3) Stjärtmes
+djuc-0174 [Fågelbordet] Vilken mes känns igen på svart huvud, vita kinder och gul undersida? | 0) Talgoxe / 1) Blåmes / 2) Entita / 3) Tofsmes
+djuc-0175 [Fågelkunskap] Vilken liten, slank svartvit fågel vickar ofta på sin långa stjärt? | 0) Ladusvala / 1) Gärdsmyg / 2) Grönfink / 3) Sädesärla
+djuc-0176 [Domesticering] Vilka djur domesticerade den sovjetiske zoologen Dmitrij Beljajev i ett 40-årigt avelsförsök? | 0) Vargar / 1) Björnar / 2) Rödrävar / 3) Vildsvin
+djuc-0177 [Små husdjur] Vilket av dessa husdjur är en gnagare? | 0) Kanin / 1) Iller / 2) Igelkott / 3) Marsvin
+djuc-0178 [Smådjur] Vilken kaninras har mycket lång och snabbväxande päls? | 0) Rexkanin / 1) Angorakanin / 2) Vädurskanin / 3) Dvärgkanin
+djuc-0179 [Akvariet] Vilken populär akvariefisk förväxlas ofta med den större kardinaltetran? | 0) Guppy / 1) Neontetra / 2) Zebrafisk / 3) Svärdbärare
+djuc-0180 [Rashundar] Från vilket land kommer hundrasen boxer? | 0) Tyskland / 1) England / 2) USA / 3) Belgien
+djuc-0181 [Om hundar] Vilken liten drivande hundras från Storbritannien står nära foxhound och harrier? | 0) Dalmatiner / 1) Whippet / 2) Jack russell terrier / 3) Beagle
+djuc-0182 [Hundvärlden] Vilket sötningsmedel, även kallat björksocker, är starkt giftigt för hundar? | 0) Xylitol / 1) Sackarin / 2) Aspartam / 3) Stevia
+djuc-0183 [Hundvärlden] Vad kallas en hund som korsats med fler än en känd ras? | 0) Rashund / 1) Blandrashund / 2) Valp / 3) Stamhund
+djuc-0184 [Hundvärlden] Vad kallas dokumentet som visar en registrerad rashunds ursprung? | 0) Stamtavla / 1) Hundpass / 2) Rasbevis / 3) Kennelkort
+djuc-0185 [Avel] Vad kallas fortplantning där föräldrarna är nära besläktade med varandra? | 0) Inavel / 1) Korsning / 2) Hybridisering / 3) Kloning
+djuc-0186 [Hästvärlden] Vad kallas en anläggning för hästavel? | 0) Manege / 1) Kennel / 2) Fålla / 3) Stuteri
+djuc-0187 [I grisstian] Vad kallas en ung sugga som fött ungar högst en gång? | 0) Galt / 1) Gylta / 2) Kulting / 3) Kviga
+djuc-0188 [Små husdjur] Vilken vild art är tammusen, eller dansmusen, en domesticerad variant av? | 0) Skogsmus / 1) Åkersork / 2) Brunråtta / 3) Husmus
+djuc-0189 [Lantbruk] Vad kallas tillfället på våren då mjölkkorna släpps ut på bete efter vintern? | 0) Kalvning / 1) Fäbodvandring / 2) Kosläpp / 3) Mjölkning
+djuc-0190 [Husdjur genom tiderna] Vad kallas hållandet av honungsbin för att få honung och vax? | 0) Fiskodling / 1) Sericikultur / 2) Pälsdjursuppfödning / 3) Biodling
+djuc-0191 [Husdjur genom tiderna] Vilka blad lever silkesfjärilens larv, silkesmasken, enbart på? | 0) Ekblad / 1) Teblad / 2) Mullbärsblad / 3) Vinblad
+djuc-0192 [Rovfåglar] Vilken örn har en guldbrun hjässa och nacke? | 0) Kungsörn / 1) Havsörn / 2) Fjällvråk / 3) Ormörn
+djuc-0193 [Fåglar] Vilken kråkfågel har svart fjäderdräkt, grå nacke och blekgrå ögon? | 0) Råka / 1) Korp / 2) Nötskrika / 3) Kaja
+djuc-0194 [Fågelskådning] Vilken mås har mörkt huvud och röd näbb i sommardräkt? | 0) Fiskmås / 1) Skrattmås / 2) Gråtrut / 3) Havstrut
+djuc-0195 [Fågelkunskap] Vilken fågel jagar fisk genom att stå blickstilla i vattnet? | 0) Trana / 1) Gråhäger / 2) Storspov / 3) Strandskata
+djuc-0196 [Fåglar] Vilken svan hör med en vikt på omkring tolv kilo för hanarna till de tyngsta fåglar som kan flyga? | 0) Sångsvan / 1) Mindre sångsvan / 2) Knölsvan / 3) Svart svan
+djuc-0197 [Skogens fåglar] Vilken är den minsta arten av skogshöna i Sverige? | 0) Järpe / 1) Orre / 2) Tjäder / 3) Dalripa
+djuc-0198 [Nordiska hästar] Vad gäller för en islandshäst som en gång har lämnat Island? | 0) Den måste byta namn / 1) Den får inte tävla / 2) Den får aldrig återvända dit / 3) Den måste kastreras
+djuc-0199 [Kameldjur] Vilket var det enda djur i Sydamerika som domesticerades som lastdjur? | 0) Alpacka / 1) Vikunja / 2) Lama / 3) Tapir
+djuc-0200 [Hjortdjur] Vad kallas den blodkärlsrika hud som skyddar älgens horn medan de växer? | 0) Basthud / 1) Hornhinna / 2) Läderhud / 3) Sammetshinna
+djuc-0201 [Avelns historia] Vilken engelsk 1700-talsbonde insåg att det lönade sig att avla fram snabbvuxna köttdjur? | 0) Jethro Tull / 1) Charles Townshend / 2) Robert Bakewell / 3) Arthur Young
+djuc-0202 [Hundraser] Vilken stor hundras är känd för sin instinkt att rädda människor och djur ur vattnet? | 0) Newfoundlandshund / 1) Sankt bernhardshund / 2) Grand danois / 3) Rottweiler
+djuc-0203 [Duvor] Vilken tam fågel har avlats och tränats för att flyga hem med meddelanden? | 0) Brevduva / 1) Kanariefågel / 2) Undulat / 3) Korp
+djuc-0204 [Gamla svenska raser] Hos vilken gotländsk fårras bär både honor och hanar horn? | 0) Gotlandsfår / 1) Gutefår / 2) Ryafår / 3) Klövsjöfår
+djuc-0205 [Svenska lantraser] Vilken svensk lantrashöna från Dalarna är mycket härdig tack vare sin täta, dunrika fjäderdräkt? | 0) Hedemorahöna / 1) Skånsk blommehöna / 2) Gotlandshöna / 3) Orusthöna
+djuc-0206 [Gamla svenska raser] Vilken svensk kaninras har, liksom gotlandskaninen, utvecklats ur den svenska lantraskaninen? | 0) Angorakanin / 1) Vädurskanin / 2) Mellerudskanin / 3) Rexkanin
+djuc-0207 [Mat och djur] Under vilket namn äts marsvin som mat i Anderna, till exempel i Peru? | 0) Charqui / 1) Anticucho / 2) Chicha / 3) Cuy
+djuc-0208 [Hästliv] Ungefär hur långa är hästens sömnperioder när inget stör den? | 0) Runt 2 minuter / 1) Runt 15 minuter / 2) Runt 2 timmar / 3) Runt 6 timmar
+djuc-0209 [Hjortdjur] Vad kallas den nordamerikanska vildrenen? | 0) Wapiti / 1) Caribou / 2) Vitsvanshjort / 3) Mulhjort
+djuc-0210 [Fågelskådning] Vilken fågel kan röra sig med huvudet före nedför trädstammar? | 0) Trädkrypare / 1) Nötväcka / 2) Större hackspett / 3) Gärdsmyg
+djuc-0211 [Fågelkunskap] Vilken tofsförsedd fågel lever på vintern mest av bär, till exempel rönnbär? | 0) Domherre / 1) Tofsmes / 2) Sidensvans / 3) Stare
+djuc-0212 [Fåglar] Vilken fink har röd panna och strupe och ett brett gult band på svarta vingar? | 0) Domherre / 1) Steglits / 2) Grönfink / 3) Bofink
+djuc-0213 [Fågelskådning] Vilken stor vadarfågel har långa ben och en lång, nedåtböjd näbb? | 0) Storspov / 1) Rödbena / 2) Tofsvipa / 3) Strandskata
+djuc-0214 [Rovdjur] Vad kallas en grupp vargar som lever tillsammans? | 0) Hjord / 1) Stim / 2) Koloni / 3) Flock
+djuc-0215 [Nordiska hundraser] Vilken finsk hundras hör till de skällande fågelhundarna? | 0) Karelsk björnhund / 1) Finsk spets / 2) Finsk lapphund / 3) Finsk stövare
+djuc-0216 [Hundar] I hur många hårlag finns taxen? | 0) Två / 1) Fyra / 2) Ett / 3) Tre
+djuc-0217 [Jakthundar] Vad kännetecknar en stående fågelhund? | 0) Den skäller på fågeln i träd / 1) Den driver fågeln mot jägaren / 2) Den gräver fram fågeln / 3) Den står stilla för fågeln
+djuc-0218 [Jakthundar] Vad har apporterande hundar avlats fram för att göra? | 0) Driva hare och räv / 1) Hämta dödat och skadskjutet vilt / 2) Valla får / 3) Gräva ut grävlingar
+djuc-0219 [Hästar] Vilken indisk hästras känns igen på sina inåtböjda så kallade tulpanöron? | 0) Achaltekeer / 1) Arabiskt fullblod / 2) Marwarihäst / 3) Haflinger
+djuc-0220 [Hästkunskap] Från vilket land kommer den stora kallblodsrasen clydesdale? | 0) Irland / 1) Skottland / 2) Belgien / 3) Wales
+djuc-0221 [Domesticering] Vilken art är tamhästen en domesticerad underart av? | 0) Vildhäst / 1) Afrikansk vildåsna / 2) Stäppzebra / 3) Kulan
+djuc-0222 [Domesticering] Vilken vild art räknas tamgeten i dag oftast som en underart till? | 0) Vildget / 1) Stenbock / 2) Mufflon / 3) Tur
+djuc-0223 [Kattkunskap] Vilken färg förknippas oftast med kattrasen turkisk angora? | 0) Svart / 1) Röd / 2) Vit / 3) Blågrå
+djuc-0224 [Får och ull] Ungefär hur länge är ett får dräktigt? | 0) Knappt fem månader / 1) Två månader / 2) Nio månader / 3) Elva månader
+djuc-0225 [Nya arter i Norden] Vilken asiatisk hönsfågel har introducerats i Sverige och på många håll förvildats? | 0) Rapphöna / 1) Orre / 2) Fasan / 3) Järpe
+djuc-0226 [Arktis] Vilket rovdjur gör att den som vandrar utanför Longyearbyen rekommenderas att vara beväpnad? | 0) Varg / 1) Järv / 2) Isbjörn / 3) Brunbjörn
+djuc-0227 [Kända hundar] I vilken stad sägs hunden Greyfriars Bobby ha vakat vid sin husses grav i 14 år? | 0) Glasgow / 1) Edinburgh / 2) London / 3) Dublin
+djuc-0228 [I stallet] Från vilket land kommer hästrasen andalusier? | 0) Spanien / 1) Portugal / 2) Italien / 3) Marocko
+djuc-0229 [Hundkunskap] Varifrån kommer hundrasen shih tzu? | 0) Japan / 1) Korea / 2) Thailand / 3) Tibet
+djuc-0230 [Raskatter] Vilken storvuxen rysk kattras påminner om maine coon och norsk skogkatt? | 0) Rysk blå / 1) Turkisk angora / 2) Sibirisk katt / 3) Perser
+djuc-0231 [Kattens vardag] Vad brukar kattungar göra med tassarna medan de diar? | 0) Klösa / 1) Slicka dem / 2) Gömma dem / 3) Trampa
+djuc-0232 [Kattliv] Vad betyder det oftast när en katts svans piskar häftigt fram och tillbaka? | 0) Den är arg eller spänd / 1) Den är glad / 2) Den är hungrig / 3) Den är sömnig
+djuc-0233 [Kattens vardag] Hur ställer en nyfiken katt oftast sina morrhår? | 0) Bakåt / 1) Nedåt / 2) Framåt / 3) Rakt upp
+djuc-0234 [Hundliv] Hur många gånger om året löper de flesta tikar? | 0) En / 1) Fyra / 2) Två / 3) Sex
+djuc-0235 [Hundliv] Vid ungefär vilken ålder kan hundvalpar klara sig utan tikens mjölk? | 0) Två veckor / 1) Tre månader / 2) Sex veckor / 3) Sex månader
+djuc-0236 [Kända katter] I vilket land blev katten Tama stationsföreståndare på en järnvägsstation? | 0) Sydkorea / 1) Kina / 2) Taiwan / 3) Japan
+djuc-0237 [Kända hundar] I vilket krig tjänstgjorde hunden Sergeant Stubby med ett amerikanskt regemente? | 0) Andra världskriget / 1) Koreakriget / 2) Första världskriget / 3) Amerikanska inbördeskriget
+djuc-0238 [Vovvar] Vilken av dessa hundraser är en vinthund? | 0) Whippet / 1) Beagle / 2) Boxer / 3) Pudel
+djuc-0239 [Rashundar] Vilken av dessa hundraser är en spetshund? | 0) Mops / 1) Beagle / 2) Dobermann / 3) Pomeranian
+djuc-0240 [Hundnamn] Vilken hundras har fått sitt namn efter en stad i Württemberg med en gammal boskapsmarknad? | 0) Dobermann / 1) Weimaraner / 2) Rottweiler / 3) Boxer
+djuc-0241 [I hönsgården] Vad kallas kycklingar som föds upp för köttets skull? | 0) Slaktkycklingar / 1) Värphöns / 2) Dvärghöns / 3) Kluckhöns
+djuc-0242 [Smådjur] Vilket foder bör utgöra omkring 80 procent av ett marsvins kost? | 0) Hö / 1) Morötter / 2) Pellets / 3) Frukt
+djuc-0243 [Skogens djur] Vad bygger ekorren oftast sitt bo av? | 0) Lera / 1) Mossa och sten / 2) Ris och kvistar / 3) Vass
+djuc-0244 [Hästraser] Från vilket land kommer orlovtravaren? | 0) Polen / 1) Ungern / 2) Frankrike / 3) Ryssland
+djuc-0245 [Hästar] I vilket nuvarande land ligger Lipica, som har gett lipizzanern dess namn? | 0) Slovenien / 1) Österrike / 2) Ungern / 3) Kroatien
+djuc-0246 [Djurord] Vad betydde ordet gris ursprungligen? | 0) Vildsvinets hona / 1) Svinets ungar / 2) Ett kastrerat svin / 3) Ett svin i stia
+djuc-0247 [Burfåglar] Vilken färg hade den första framavlade färgvarianten av undulat? | 0) Blå / 1) Vit / 2) Svart / 3) Gul
+djuc-0248 [Tamdjurens ursprung] Under vilken epok förekom domesticering av kanin redan? | 0) Vikingatiden / 1) Romartiden / 2) Renässansen / 3) 1800-talet
+djuc-0249 [Hästliv] Vid ungefär vilken ålder bör de flesta hästar ridas in? | 0) 2–3 år / 1) 6 månader / 2) 5–6 år / 3) 8–10 år
+djuc-0250 [Kattliv] Hur många kattår motsvarar ett människoår enligt en gammal tumregel? | 0) 7 / 1) 3 / 2) 5 / 3) 12

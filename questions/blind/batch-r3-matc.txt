@@ -1,0 +1,250 @@
+matc-0001 [Husmanskost] Vad kallades köttbullar i Sverige innan de blev vanliga i mitten av 1800-talet? | 0) Frikadeller / 1) Färsbollar / 2) Kalvbullar / 3) Kåldolmar
+matc-0002 [Husmanskost] Vilken inlagd grönsak serveras traditionellt till pyttipanna, tillsammans med stekt ägg? | 0) Rödbetor / 1) Gurka / 2) Rödkål / 3) Silverlök
+matc-0003 [På danska] Vad kallas pyttipanna i Danmark? | 0) Biksemad / 1) Æggekage / 2) Stegt flæsk / 3) Labskovs
+matc-0004 [Smeknamn] Vilket smeknamn efter en veckotidning har pyttipanna fått, eftersom den ofta görs på rester? | 0) Allers / 1) Året runt / 2) Hänt i veckan / 3) Hemmets journal
+matc-0005 [Husmanskost] Vad serveras raggmunk vanligen med? | 0) Skirat smör och rödbetor / 1) Gräddsås och potatis / 2) Senap och surkål / 3) Stekt fläsk och lingonsylt
+matc-0006 [Husmanskost] I vilken dryck kokas sjömansbiff traditionellt? | 0) Rödvin / 1) Mjölk / 2) Cider / 3) Porter
+matc-0007 [Grytor] Vilka två kryddor är typiska i den svensk-finska grytan kalops? | 0) Kanel och kardemumma / 1) Kryddpeppar och lagerblad / 2) Dill och persilja / 3) Kummin och anis
+matc-0008 [Korvar] Vilken lättrökt svensk korv har en syrlig smak och innehåller ofta korngryn och potatis? | 0) Isterband / 1) Falukorv / 2) Prinskorv / 3) Grillkorv
+matc-0009 [Korvar] Vad kallades prinskorv från början, med ett ord från franskan? | 0) Petitkorv / 1) Bijoukorv / 2) Siskonkorv / 3) Dauphinkorv
+matc-0010 [Husmanskost] Vad serveras skivad och stekt blodpudding traditionellt med? | 0) Äppelmos / 1) Lingonsylt / 2) Rödbetor / 3) Senap
+matc-0011 [Kroppkakor] Vilka kroppkakor kallas gråa och görs nästan bara på råriven potatis? | 0) Blekingekroppkakor / 1) Gotländska kroppkakor / 2) Smålandskroppkakor / 3) Norrländska kroppkakor
+matc-0012 [Norrländskt] Vad kallas det när man skär upp en palt, tar ut fläsket och fyller hålet med smör? | 0) Smörgrop / 1) Smörbrunn / 2) Smörkälla / 3) Smördöpa
+matc-0013 [Norrländskt] Hur är köttet när man sätter in en tjälknöl i ugnen? | 0) Djupfryst / 1) Rökt / 2) Rimmat / 3) Lufttorkat
+matc-0014 [Landskapsmat] Vilket landskap har två gånger utsett tjälknölen till sin landskapsrätt? | 0) Medelpad / 1) Jämtland / 2) Lappland / 3) Hälsingland
+matc-0015 [Pannbiffar] Vad heter varianten av wallenbergare som görs på fläskfärs och kaffegrädde? | 0) Bonnierbiff / 1) Bernadottare / 2) Kreugerbiff / 3) Broströmmare
+matc-0016 [Svenska klassiker] Vad arbetade Ove Jacobsson med, mannen bakom kycklingrätten flygande Jacob? | 0) Flygfrakt / 1) Pilot på SAS / 2) Kock på flygplats / 3) Flygledare
+matc-0017 [Brödkunskap] Vad kallas limpbröd som dubbelgräddats för att hålla längre? | 0) Tunnbröd / 1) Hålkaka / 2) Kavring / 3) Skorpa
+matc-0018 [Brödkunskap] Hur många brödskivor om dagen uppmanade Brödinstitutets omtalade reklamkampanj från 1976 svenskarna att äta? | 0) 2–3 / 1) 4–5 / 2) 6–8 / 3) 10–12
+matc-0019 [Torsdagssoppa] Vilken dryck serveras sedan 1800-talet ibland till svensk ärtsoppa? | 0) Punsch / 1) Glögg / 2) Mjöd / 3) Sherry
+matc-0020 [Kaffekoppen] Under vilket århundrade kom kaffet till Sverige enligt tullhandlingar i Göteborg? | 0) 1600-talet / 1) 1500-talet / 2) 1700-talet / 3) 1800-talet
+matc-0021 [Nödår] Vad blandades i nödbröd i stora delar av Sverige under 1700- och 1800-talen när säden inte räckte? | 0) Sågspån / 1) Bark / 2) Ekollon / 3) Torkad tång
+matc-0022 [Matord] Vem var en husman, som gett namn åt den svenska husmanskosten? | 0) Ägare till ett litet hus utan egen jord / 1) En kock på ett herrgårdskök / 2) En soldat i indelningsverket / 3) Husfrun på en bondgård
+matc-0023 [Smörrebröd] Hur äter man traditionellt danskt smörrebröd? | 0) Med händerna / 1) Med pinnar / 2) Med sked / 3) Med kniv och gaffel
+matc-0024 [Smörrebröd] Vilken fisk ligger på det danska smörrebrödet Sol over Gudhjem, tillsammans med en rå äggula? | 0) Rökt sill / 1) Gravad lax / 2) Rökt ål / 3) Stekt rödspätta
+matc-0025 [Smörrebröd] Vem har gett namn åt det kända danska smörrebrödet dyrlægens natmad? | 0) En präst / 1) En veterinär / 2) En sjökapten / 3) En apotekare
+matc-0026 [Smörrebröd] Vad betyder namnet på det danska smörrebrödet stjerneskud? | 0) Stjärnbröd / 1) Stjärnfall / 2) Stjärnkock / 3) Stjärnstekt
+matc-0027 [Danska rätter] Vilken stek med spröd svål äter många danskar på julafton? | 0) Lammstek / 1) Kalvstek / 2) Fläskstek / 3) Älgstek
+matc-0028 [Danska rätter] Av vad kokas den danska frukostsoppan øllebrød? | 0) Mjölk och havregryn / 1) Öl och rågbröd / 2) Kärnmjölk och citron / 3) Vin och korinter
+matc-0029 [På danska] Vad kallas den danska jul- och påskbuffén som motsvarar det svenska smörgåsbordet? | 0) Den lange frokost / 1) Det søde bord / 2) Den gode mad / 3) Det store kolde bord
+matc-0030 [På danska] Vilken måltid kallas frokost på danska? | 0) Frukost / 1) Middag / 2) Kvällsmat / 3) Lunch
+matc-0031 [Danska rätter] Vilken dansk bärkräm med grädde används skämtsamt som uttalstest för utlänningar? | 0) Æblekage med flødeskum / 1) Koldskål med kammerjunker / 2) Rødgrød med fløde / 3) Risalamande med kirsebær
+matc-0032 [Norska rätter] Vad består den västnorska rätten smalahove av? | 0) Torkat fårlår / 1) Saltade fårrevben / 2) Huvudet av ett får / 3) Fårkött i kål
+matc-0033 [Norsk jul] På vad ångkokas de saltade fårrevbenen i norsk pinnekjøtt traditionellt? | 0) Björkpinnar / 1) Granris / 2) Enris / 3) Halm
+matc-0034 [Norska bakverk] Vid vilken högtid är det vanligt att äta tornkakan kransekake i Norge? | 0) Nationaldagen 17 maj / 1) Midsommar / 2) Påsk / 3) Luciadagen
+matc-0035 [Norska rätter] Vilka bär blandas med vispgrädde i den norska juldesserten moltekrem? | 0) Lingon / 1) Blåbär / 2) Hjortron / 3) Hallon
+matc-0036 [Norska rätter] Vilken frukt används i den norska desserten tilslørte bondepiker, som liknar svensk änglamat? | 0) Jordgubbe / 1) Plommon / 2) Rabarber / 3) Äpple
+matc-0037 [Norska ostar] Vad kallas den mjuka, bredbara varianten av norsk brunost? | 0) Nøkkelost / 1) Prim / 2) Gomme / 3) Pultost
+matc-0038 [Norska ostar] Vad heter den övermogna, fräna bruna ost som är vanlig i Norge? | 0) Gräddost / 1) Jarlsberg / 2) Snøfrisk / 3) Gammelost
+matc-0039 [Norska rätter] Vad kokas den norska gröten rømmegrøt på? | 0) Kärnmjölk / 1) Vassle / 2) Gräddfil / 3) Råmjölk
+matc-0040 [Isländskt] Hur kunde det isländska rågbrödet rúgbrauð bakas utan ugn? | 0) Över en torveld i taket / 1) Inbakat i en tunna med fisk / 2) Nedgrävt i marken nära en het källa / 3) På stenar i havsstranden
+matc-0041 [Isländskt] Vilket kött slutade islänningarna i regel att äta efter kristnandet på 1000-talet? | 0) Fårkött / 1) Hästkött / 2) Sälkött / 3) Fläskkött
+matc-0042 [Finska smaker] Vilket datum äter man runebergstårta i Finland? | 0) 5 februari / 1) 6 december / 2) 1 maj / 3) 24 juni
+matc-0043 [Finska smaker] Inför vilket evenemang lanserades den finska färdigdrinken long drink, lonkero, år 1952? | 0) VM i ishockey / 1) Expo i Helsingfors / 2) Finlands 50-årsjubileum / 3) Sommar-OS i Helsingfors
+matc-0044 [Finska smaker] Vilket flottyrkokt bakverk är ett fast inslag i första maj-firandet i Finland? | 0) Semlor / 1) Struvor / 2) Våfflor / 3) Klenäter
+matc-0045 [Tornedalen] Vad händer när man tuggar kaffeost som den är, utan att lägga den i kaffet? | 0) Den smälter / 1) Den smular sig / 2) Den gnisslar / 3) Den blir seg som tuggummi
+matc-0046 [Finska smaker] Vilken finländsk stad är känd för blodkorven mustamakkara? | 0) Åbo / 1) Uleåborg / 2) Vasa / 3) Tammerfors
+matc-0047 [Finsk jul] Vilken sylt fylls de stjärnformade finska julkakorna joulutorttu med? | 0) Hallonsylt / 1) Lingonsylt / 2) Plommonsylt / 3) Aprikossylt
+matc-0048 [Finsk jul] Hur spreds den karelska steken över hela Finland? | 0) Genom Fazers kokböcker / 1) Via skolmaten på 1970-talet / 2) Med ryska soldater på 1800-talet / 3) Med de evakuerade karelarna under andra världskriget
+matc-0049 [Gravlax] I vilken blandning får laxen ligga när man gör gravlax? | 0) Salt och socker / 1) Ättika och lök / 2) Sojasås och ingefära / 3) Öl och honung
+matc-0050 [Gravlax] Vilken sås är ett vanligt tillbehör till gravad lax? | 0) Bearnaisesås / 1) Remouladsås / 2) Hovmästarsås / 3) Hollandaisesås
+matc-0051 [Julens fisk] I vilka länder lever traditionen med lutfisk till jul kvar i dag? | 0) Danmark, Island och Norge / 1) Sverige, Danmark och Tyskland / 2) Norge, Sverige och Finland / 3) Finland, Estland och Sverige
+matc-0052 [Surströmming] Vilken brist gjorde att surströmmingen blev vanlig i Sverige på 1500-talet? | 0) Vedbrist / 1) Brist på tunnor / 2) Saltbrist / 3) Brist på strömming
+matc-0053 [Smörgåsbordet] Vid vilket evenemang fick smörgåsbordet sitt internationella genombrott 1939? | 0) Olympiska spelen i Berlin / 1) Nobelfesten i Stockholm / 2) Världsutställningen i New York / 3) Kröningen i London
+matc-0054 [Smörgåsbordet] Ur vilken äldre svensk förrätt utvecklades smörgåsbordet på 1800-talet? | 0) Ostbrickan / 1) Brännvinsbordet / 2) Kallskänken / 3) Gästabudet
+matc-0055 [Smörgåsbordet] I hur många bestämda turer skulle smörgåsbordet ätas enligt Tore Wretman? | 0) Tre / 1) Fyra / 2) Sju / 3) Fem
+matc-0056 [Snaps] Vad betyder latinets aqua vitae, som gett akvavit dess namn? | 0) Livets vatten / 1) Klart vatten / 2) Brinnande vatten / 3) Kungens vatten
+matc-0057 [Snaps] Vart skickades den last brännvin 1805 som kom i retur och lade grunden till norsk fatlagrad akvavit? | 0) Västindien / 1) Kina / 2) Sydafrika / 3) Australien
+matc-0058 [Fettisdagen] Vad har den norska och danska fastelavnsbollen vanligen i stället för mandelmassa? | 0) Kanel / 1) Russin / 2) Sylt / 3) Choklad
+matc-0059 [Fikadags] Vad strös vanligen över en svensk kanelbulle innan den gräddas? | 0) Florsocker / 1) Kokos / 2) Strösslade nötter / 3) Pärlsocker
+matc-0060 [Konditoriet] Vad kallas en prinsesstårta med sylt i det undre lagret? | 0) Operatårta / 1) Prinstårta / 2) Regenttårta / 3) Kronprinsesstårta
+matc-0061 [Konditoriet] Vilket djur liknar bakelsen som är en liten prinsesstårta med ett snitt i marsipanen som mun? | 0) En gris / 1) En igelkott / 2) En groda / 3) En mus
+matc-0062 [Kräftor] Vilken svensk kung krävde 1562 att få fram så många kräftor som möjligt till sin systers bröllop? | 0) Gustav Vasa / 1) Johan III / 2) Karl IX / 3) Erik XIV
+matc-0063 [Jul förr] Vad var en julhös, som förr ofta stod på julbordet i stället för skinkan? | 0) En stor julkaka / 1) En hög med bröd / 2) En helstekt gås / 3) Ett pyntat grishuvud
+matc-0064 [Julbordet] Vad penslar man på julskinkan innan den griljeras? | 0) Honung / 1) Sirap / 2) Lingonsylt / 3) Senap
+matc-0065 [Julgröten] Vad får den som hittar mandeln i julgröten i Danmark ofta som mandelgåva? | 0) En marsipangris / 1) En tomte / 2) En lottsedel / 3) Ett äpple
+matc-0066 [Torsdagsmat] Vad brukar serveras som efterrätt till ärtsoppa i Sverige? | 0) Pannkaka med sylt / 1) Ris à la Malta / 2) Äppelkaka / 3) Ostkaka
+matc-0067 [Köttbullar] Vilka bär serveras traditionellt till svenska köttbullar? | 0) Lingon / 1) Blåbär / 2) Hjortron / 3) Tranbär
+matc-0068 [Gravlax] Från vilket land kommer gravlaxen ursprungligen? | 0) Skottland / 1) Island / 2) Sverige / 3) Kanada
+matc-0069 [Kändiskockar] Vilken kock grundade Köpenhamnsrestaurangen Noma tillsammans med Claus Meyer? | 0) Rasmus Kofoed / 1) René Redzepi / 2) Magnus Nilsson / 3) Mathias Dahlgren
+matc-0070 [Kändiskockar] I vilket land föddes den svensk-amerikanske kocken Marcus Samuelsson? | 0) Eritrea / 1) Kenya / 2) Somalia / 3) Etiopien
+matc-0071 [Kändiskockar] Vid vilken skandinavisk restaurang i New York blev Marcus Samuelsson känd som kökschef? | 0) Smörgås / 1) Aquavit / 2) Fika / 3) Noma
+matc-0072 [Kändiskockar] I vilket landskap låg Magnus Nilssons hyllade restaurang Fäviken Magasinet? | 0) Lappland / 1) Dalarna / 2) Jämtland / 3) Härjedalen
+matc-0073 [Kock-VM] Vilket land vann Bocuse d'Or genom bland andra Bent Stiansen 1993 och Geir Skeie 2009? | 0) Danmark / 1) Frankrike / 2) Norge / 3) Sverige
+matc-0074 [Frysdisken] I vilket land började den frysta pizzan Grandiosa tillverkas 1980? | 0) Danmark / 1) Norge / 2) Finland / 3) Italien
+matc-0075 [Läsk] Vilket socker är den danska läskedrycken Faxe Kondi känd för att innehålla? | 0) Mjölksocker / 1) Druvsocker / 2) Rörsocker / 3) Fruktsocker
+matc-0076 [Danska godsaker] Vilken produkt är den danska chokladtillverkaren Anthon Berg särskilt känd för? | 0) Lakritspipor / 1) Smörkakor / 2) Marsipanbröd / 3) Chokladmjölk
+matc-0077 [Danska godsaker] Vad för slags dryck är danska Cocio, som tillverkas i Esbjerg? | 0) Kaffelikör / 1) Chokladmjölk / 2) Läsk med kola / 3) Fruktsoda
+matc-0078 [Godispåsen] Vad består godiset Dumle från Fazer av? | 0) Kola med chokladöverdrag / 1) Lakrits med sockerskal / 2) Mint med chokladfyllning / 3) Marsipan med nougat
+matc-0079 [Isländskt] Vilken varningssymbol hade flaskorna med isländskt brennivín när drycken började säljas 1935? | 0) En röd triangel / 1) En svart katt / 2) En liggande nolla / 3) En dödskalle
+matc-0080 [Ölets historia] Vilken dansk forskare beskrev 1883 ölsjästen Saccharomyces carlsbergensis? | 0) Søren Sørensen / 1) Emil Christian Hansen / 2) Johan Kjeldahl / 3) J.C. Jacobsen
+matc-0081 [Brödkorgen] Av vilket sädesslag bakas knäckebröd vanligtvis? | 0) Vete / 1) Korn / 2) Havre / 3) Råg
+matc-0082 [Viltkött] Vilket djur har sedan 1900-talet stått för det viktigaste viltköttet i Sverige? | 0) Rådjur / 1) Älg / 2) Vildsvin / 3) Hare
+matc-0083 [Motsvarigheter] Vad heter blodpuddingens brittiska motsvarighet? | 0) Bread pudding / 1) Yorkshire pudding / 2) Black pudding / 3) Haggis
+matc-0084 [Surströmming] Vilken gas, som luktar ruttna ägg, bildas när surströmming jäser? | 0) Svavelväte / 1) Metan / 2) Ammoniak / 3) Koldioxid
+matc-0085 [Julens fisk] Vilket ämne, även kallat släckt kalk, ingår i luten som lutfisk läggs i? | 0) Natriumklorid / 1) Kalciumhydroxid / 2) Kaliumnitrat / 3) Ättiksyra
+matc-0086 [Torrfisk] Hur torkas osaltad torrfisk, även kallad stockfisk, traditionellt? | 0) I rökhus över enbärsris / 1) I ugnar med låg värme / 2) Av sol och vind på ställningar / 3) Nedgrävd i sand
+matc-0087 [Medeltida mat] Vilken fisk handlades på den stora medeltida Skånemarknaden vid Skanör och Falsterbo? | 0) Torsk / 1) Sill / 2) Lax / 3) Ål
+matc-0088 [Skånska kakor] På vad ringlas smeten när man bakar en skånsk spettekaka? | 0) En kopparkon / 1) En varm stenplatta / 2) Ett roterande träspett / 3) Järnstänger i en ugn
+matc-0089 [Mejeriet] Vad kännetecknar konsistensen hos långfil? | 0) Den är kornig som keso / 1) Den är fast som pudding / 2) Den är skummande och kolsyrad / 3) Den är seg och sammanhängande
+matc-0090 [Nationalrätt?] Vilken maträtt föreslogs 2004 i en riksdagsmotion som Sveriges officiella nationalrätt? | 0) Köttbullar / 1) Pyttipanna / 2) Ostkaka / 3) Ärtsoppa
+matc-0091 [Kalasmat] Vad är en smörgåstårta? | 0) En tårtliknande rätt av bröd med fyllning / 1) En sockerkaka med smörkräm / 2) En paj med skinka och ost / 3) En glasstårta på kexbotten
+matc-0092 [Sjömat] Vad är huvudingrediensen i västkustsallad? | 0) Rökt lax / 1) Inlagd sill / 2) Kyckling / 3) Skaldjur
+matc-0093 [Norskt gatukök] Vad rullar man ofta in grillad korv i på norska gatukök och bensinstationer? | 0) Ett tunnbröd / 1) En lompe / 2) En våffla / 3) Ett pitabröd
+matc-0094 [Fårikål] När firas fårikålens egen dag i Norge? | 0) Första fredagen i oktober / 1) Den 17 maj / 2) Sista torsdagen i september / 3) Andra söndagen i november
+matc-0095 [Konditoriet] Vilket franskt smördegsbakverk är napoleonbakelsen vanligen en variant av? | 0) Éclair / 1) Mille-feuille / 2) Croquembouche / 3) Paris-Brest
+matc-0096 [Konditoriet] I vilken stad öppnade Johan Broqvist, som skapade den svenska napoleonbakelsen, sitt konditori 1876? | 0) Växjö / 1) Jönköping / 2) Kalmar / 3) Örebro
+matc-0097 [Fikadags] Vilken amerikansk kaka är den svenska kladdkakan nära besläktad med? | 0) Brownie / 1) Cheesecake / 2) Muffin / 3) Pound cake
+matc-0098 [Fikadags] Vilken ingrediens hoppar man över i kladdkaka, så att den blir kladdig? | 0) Ägg / 1) Socker / 2) Bakpulver / 3) Smör
+matc-0099 [Julbak] Vilket havsdjur har gett namn åt de små mandelkakor som fylls med sylt och grädde? | 0) Mussla / 1) Snäcka / 2) Krabba / 3) Sjöstjärna
+matc-0100 [Småkakor] Var har småkakorna finska pinnar sitt ursprung, trots namnet? | 0) I Sverige / 1) I Finland / 2) I Danmark / 3) I Ryssland
+matc-0101 [På engelska] Vad kallas rulltårta på engelska? | 0) Danish roll / 1) Swedish log / 2) Swiss roll / 3) French roulade
+matc-0102 [Fikadags] Vad skiljer chokladbollar från de flesta andra kakor? | 0) De friteras / 1) De innehåller jäst / 2) De gräddas inte / 3) De kokas i vatten
+matc-0103 [Kaffekoppen] Vad kallas traditionellt den fjärde koppen kaffe, efter kaffetår, påtår och tretår? | 0) Fyrtår / 1) Slutetår / 2) Krusetår / 3) Bottentår
+matc-0104 [Kaffekoppen] Vad blandar man kaffet med i en kaffekask, även kallad kaffegök? | 0) Grädde och socker / 1) Mjölk och honung / 2) Kakao och vispgrädde / 3) Brännvin eller konjak
+matc-0105 [Kafferepet] Vad ansågs enligt vissa om en värdinna som bakat fler än sju sorters kakor till kaffet? | 0) Att hon var slösaktig / 1) Att hon skulle gifta sig / 2) Att hon var högfärdig / 3) Att hon var nyinflyttad
+matc-0106 [Långlopp] Vilken soppa serveras traditionellt till åkarna i Vasaloppet? | 0) Nyponsoppa / 1) Ärtsoppa / 2) Köttsoppa / 3) Blåbärssoppa
+matc-0107 [Konditoriet] Vilken färg har marsipanen på en klassisk prinsesstårta? | 0) Rosa / 1) Grön / 2) Gul / 3) Vit
+matc-0108 [Smörmärken] Vilket forntida blåsinstrument har gett namn och logotyp åt det danska smörmärket Lurpak? | 0) Krumhornet / 1) Kohornet / 2) Luren / 3) Säckpipan
+matc-0109 [På engelska] Vad kallas raggmunk på engelska? | 0) Hash brown / 1) Potato scone / 2) Potato pancake / 3) Bubble and squeak
+matc-0110 [Husmanskost] Vilken brittisk sås serveras traditionellt till pyttipanna? | 0) Worcestersås / 1) HP-sås / 2) Myntsås / 3) Brödsås
+matc-0111 [Bakverk] Vad heter den salta kringlan på tyska? | 0) Strudel / 1) Brezel / 2) Krapfen / 3) Stollen
+matc-0112 [Bakverk] Vad har kringlan blivit en symbol för i många länder? | 0) Apotek / 1) Värdshus / 2) Frisörer / 3) Bagerier
+matc-0113 [Kryddhyllan] Varifrån kommer kardemumman, så vanlig i nordiska bullar, ursprungligen? | 0) Sri Lanka och Sydindien / 1) Madagaskar / 2) Molackerna / 3) Västindien
+matc-0114 [Nobelfesten] I vilken sal hålls Nobelbanketten? | 0) Riddarsalen / 1) Rikssalen / 2) Spegelsalen / 3) Blå hallen
+matc-0115 [Julmust] Vilka två ölråvaror ingår i den svenska läskedrycken julmust? | 0) Jäst och korn / 1) Humle och malt / 2) Malt och vete / 3) Humle och enbär
+matc-0116 [Kräftskivan] Vilket skaldjur äts vanligtvis på kräftskivor längs västkusten? | 0) Havskräfta / 1) Hummer / 2) Krabba / 3) Räka
+matc-0117 [Mejeriet] Vad görs den gamla svenska efterrätten kalvdans av? | 0) Kalvbräss / 1) Vassle / 2) Kärnmjölk / 3) Råmjölk
+matc-0118 [Gatuköket] Vad består en halv special av i ett svenskt gatukök? | 0) En korv i bröd med potatismos / 1) Två korvar med pommes frites / 2) En hamburgare med räksallad / 3) En korv med senap och rostad lök
+matc-0119 [Gatuköket] Vilken dryck har traditionellt serverats till hel och halv special sedan 1950-talet? | 0) Julmust / 1) Pucko / 2) Sockerdricka / 3) Pommac
+matc-0120 [Sill] Vilket landskap är särskilt känt för de historiska sillperioderna? | 0) Blekinge / 1) Gästrikland / 2) Halland / 3) Bohuslän
+matc-0121 [Förbud] Vilket nordiskt land hade totalförbud mot alkohol mellan 1919 och 1932? | 0) Sverige / 1) Norge / 2) Island / 3) Finland
+matc-0122 [Midsommar] Vilka bär äts traditionellt till efterrätt på midsommar i Sverige? | 0) Lingon / 1) Jordgubbar / 2) Blåbär / 3) Krusbär
+matc-0123 [Midsommar] Vad firades midsommar förr ofta med, innan sill och nypotatis blev tradition? | 0) Gröt och skinka / 1) Fil och lutfisk / 2) Kräftor och öl / 3) Pannkakor och sylt
+matc-0124 [Godispåsen] Vilken veckodag får många svenska barn traditionellt äta godis? | 0) Fredag / 1) Lördag / 2) Söndag / 3) Onsdag
+matc-0125 [Godispåsen] Vilka svenska försök låg bakom rådet att barn bara ska äta godis en dag i veckan? | 0) Uppsalastudien / 1) Karolinskaprojektet / 2) Malmöförsöken / 3) Vipeholmsexperimenten
+matc-0126 [Fredagskväll] Under vilket årtionde etablerades begreppet fredagsmys i Sverige? | 0) 1990-talet / 1) 1960-talet / 2) 1970-talet / 3) 2010-talet
+matc-0127 [Gatuköket] Vad brukar fyllningen i en varm tunnbrödsrulle från gatuköket främst bestå av? | 0) Korv och potatismos / 1) Kyckling och ris / 2) Falafel och sallad / 3) Räkor och ägg
+matc-0128 [Samisk mat] Hur görs de tunna skivorna till renskav? | 0) De torkas i vinden / 1) De rimmas i saltlake / 2) De röks över björkved / 3) De skärs från fruset renkött
+matc-0129 [Godispåsen] I vilket land utvecklades saltlakritskaramellen Tyrkisk Peber 1977? | 0) Finland / 1) Turkiet / 2) Danmark / 3) Sverige
+matc-0130 [Nobelfesten] Var hölls Nobelbanketten före 1930? | 0) På Stockholms slott / 1) I Konserthuset / 2) På Operakällaren / 3) På Grand Hôtel i Stockholm
+matc-0131 [Nobelfesten] När får gästerna på Nobelbanketten veta vad som står på menyn? | 0) Först under middagen / 1) En vecka i förväg / 2) När inbjudan skickas / 3) Dagen efter i pressen
+matc-0132 [Nya nordiska köket] Vilket år skrevs manifestet som lade grunden till det nya nordiska köket? | 0) 1994 / 1) 2004 / 2) 2010 / 3) 1987
+matc-0133 [Stjärnkrogar] Vilken restaurang blev 2018 den första i Sverige med tre stjärnor i Michelinguiden? | 0) Operakällaren / 1) Fäviken Magasinet / 2) Ekstedt / 3) Frantzén
+matc-0134 [Fikabordet] I vilken stad skapades mariekexet 1874? | 0) London / 1) Paris / 2) Sankt Petersburg / 3) Köpenhamn
+matc-0135 [Fikabordet] I vilket land blev mariekexet en symbol för den ekonomiska återhämtningen efter inbördeskriget? | 0) Finland / 1) Grekland / 2) Irland / 3) Spanien
+matc-0136 [Mejeriet] Vilken östeuropeisk mejeriprodukt anges som förebild för svensk gräddfil? | 0) Smetana / 1) Kefir / 2) Ayran / 3) Tvarog
+matc-0137 [Julbak] Vad blir man av att äta pepparkakor, enligt en svensk myt? | 0) Stark / 1) Klok / 2) Snäll / 3) Vacker
+matc-0138 [Isländskt] Vilken amerikansk ex-president åt 2004 korv i Reykjavíks kända korvstånd Bæjarins Beztu Pylsur? | 0) George H.W. Bush / 1) Jimmy Carter / 2) Barack Obama / 3) Bill Clinton
+matc-0139 [Isländskt] Vad betyder det man säger på Island när man vill ha korven med alla tillbehör, ”eina með öllu”? | 0) En med allt / 1) En till / 2) Den största / 3) Utan lök
+matc-0140 [Vinterkost] Vilket vitamin fick svenskarna förr från lingonsylt och surkål under vintern? | 0) C-vitamin / 1) D-vitamin / 2) A-vitamin / 3) B12-vitamin
+matc-0141 [Bondebröd] Hur ofta bakade man bröd om man ville visa hög status i det gamla bondesamhället? | 0) Varje lördag / 1) Två gånger per år / 2) En gång i månaden / 3) Varje dag
+matc-0142 [Köttbullar] I kokböcker från vilken stad har kryddade köttbullsrecept från omkring år 1000 hittats? | 0) Rom / 1) Konstantinopel / 2) Bagdad / 3) Córdoba
+matc-0143 [Köttbullar] Vad heter köttbullar i det spanska köket? | 0) Croquetas / 1) Empanadas / 2) Albóndigas / 3) Chorizos
+matc-0144 [Franska bakverk] Vilken fransk kock beskrev en variant av mille-feuille i boken Le Cuisinier françois år 1651? | 0) Marie-Antoine Carême / 1) Auguste Escoffier / 2) François Vatel / 3) François Pierre La Varenne
+matc-0145 [Kanelbullar] Efter vilken provins har de nederländska kanelbullarna zeeuwse bolussen fått sitt namn? | 0) Holland / 1) Friesland / 2) Utrecht / 3) Zeeland
+matc-0146 [Kanelbullar] Vid vilken måltid är kanelbullar vanliga i USA? | 0) Lunch / 1) Middag / 2) Kvällsmat / 3) Frukost
+matc-0147 [Julbak] Vilken tysk stad blev redan under medeltiden ett centrum för pepparkakor? | 0) Lübeck / 1) Dresden / 2) Nürnberg / 3) Aachen
+matc-0148 [Julbak] Som vad såldes pepparkakor förr året om i klosterapotek? | 0) Medicin / 1) Djurfoder / 2) Rökelse / 3) Brevpapper
+matc-0149 [Bageriet] Vad skiljer wienerdeg från smördeg? | 0) Wienerdegen saknar fett / 1) Wienerdegen innehåller jäst / 2) Smördegen innehåller ägg / 3) Smördegen gräddas två gånger
+matc-0150 [Bageriet] Hur många fettlager ger den vanliga vikningen i ”tre treslag” när man gör wienerdeg? | 0) 9 / 1) 12 / 2) 81 / 3) 27
+matc-0151 [Smörgåsbordet] Vad kallas en buffé på japanska, med ett lånord som syftar på Skandinavien? | 0) Kaiseki / 1) Omakase / 2) Viking / 3) Bento
+matc-0152 [Smörgåsbordet] Vad betyder ordet för buffé ordagrant på bland annat estniska, litauiska och ryska? | 0) Kallt bord / 1) Kungens bord / 2) Svenskt bord / 3) Danskt bord
+matc-0153 [Danska kringlor] Vilken amerikansk delstat utsåg 2013 den danska kringlan, kringle, till sin officiella bakelse? | 0) Wisconsin / 1) Minnesota / 2) Iowa / 3) Michigan
+matc-0154 [Lutfisk] Vilken småstad i Minnesota kallar sig världens lutfiskhuvudstad? | 0) Duluth / 1) Bemidji / 2) Madison / 3) Fargo
+matc-0155 [Levertran] Vem uppfann 1850 en metod att utvinna levertran som fått hans namn? | 0) Peter Möller / 1) Fridtjof Nansen / 2) Johan Kjeldahl / 3) Gustaf de Laval
+matc-0156 [Godispåsen] Vilken smak har en klassisk polkagris? | 0) Jordgubb / 1) Lakrits / 2) Pepparmint / 3) Kanel
+matc-0157 [Godispåsen] Vilken kvinna började tillverka polkagrisar i Småland på 1800-talet? | 0) Cajsa Warg / 1) Jenny Åkerström / 2) Kristina Nilsson / 3) Amalia Eriksson
+matc-0158 [Julbordet] Vilken rotfrukt är basen i gratängen Janssons frestelse? | 0) Kålrot / 1) Palsternacka / 2) Potatis / 3) Rotselleri
+matc-0159 [Julbak] Vad bygger många familjer av pepparkaksdeg till jul? | 0) Små hus / 1) Kransar / 2) Ljusstakar / 3) Julgranar
+matc-0160 [Påskbordet] Vad åt man traditionellt på långfredagen i Sverige fram till 1900-talet? | 0) Lammstek / 1) Fläsk och bönor / 2) Saltad fisk / 3) Ägg och skinka
+matc-0161 [Surströmming] Vilken potatissort används klassiskt i en surströmmingsklämma? | 0) King Edward / 1) Bintje / 2) Asterix / 3) Mandelpotatis
+matc-0162 [Must] Vad kallas julmusten när den säljs runt påsk? | 0) Vårmust / 1) Ägglikör / 2) Påskdricka / 3) Påskmust
+matc-0163 [Must] Vilken sorts läsk förlorade enligt Aftonbladet 2001 halva sin försäljningsandel i Sverige i december? | 0) Apelsinläsk / 1) Sockerdricka / 2) Citronläsk / 3) Cola
+matc-0164 [Kroppkakor] Vad är den klassiska fyllningen i kroppkakor? | 0) Köttfärs och ris / 1) Fläsk och lök / 2) Svamp och ost / 3) Lax och dill
+matc-0165 [Potatisrätter] Vad består en råraka främst av? | 0) Råriven potatis / 1) Kokt kålrot / 2) Havregryn / 3) Mosade ärtor
+matc-0166 [Skånskt] Vad serveras traditionellt till den dansk-skånska äggakakan? | 0) Kokt lax / 1) Stekt fläsk / 2) Köttbullar / 3) Rökt ål
+matc-0167 [Förrätter] Vilka skaldjur är huvudingrediensen i skagenröra? | 0) Musslor / 1) Räkor / 2) Kräftor / 3) Hummer
+matc-0168 [Skål!] Vad sjunger man traditionellt i Sverige precis innan man dricker en snaps? | 0) En psalm / 1) En snapsvisa / 2) En nationalsång / 3) En vaggvisa
+matc-0169 [Advent] Vad lägger man traditionellt i glöggen i Sverige? | 0) Apelsinskivor / 1) Russin och mandel / 2) Isbitar / 3) Pepparkakssmulor
+matc-0170 [Lucia] Vilken bokstav liknar den vanligaste formen av lussekatt? | 0) O / 1) X / 2) S / 3) C
+matc-0171 [Julbordet] Vad ger den skånska julrätten brunkål dess bruna färg? | 0) Rödvin i såsen / 1) Den långa tillredningstiden / 2) Rostad lök / 3) Brynt smör och kakao
+matc-0172 [Danska rätter] I vilket land är rød pølse, en fläskkorv med knallrött skinn, typisk? | 0) Danmark / 1) Norge / 2) Finland / 3) Island
+matc-0173 [Isländskt] I vilket land är rätterna hangikjöt, kleinur och laufabrauð vanliga? | 0) Island / 1) Färöarna / 2) Grönland / 3) Norge
+matc-0174 [Pannkakor] Vad kallas de små, runda pannkakor som kan gräddas i en särskild lagg? | 0) Munkar / 1) Crêpes / 2) Våfflor / 3) Plättar
+matc-0175 [Brödkunskap] Vilket mineral är rågbröd rikare på än vetebröd? | 0) Järn / 1) Natrium / 2) Jod / 3) Fluor
+matc-0176 [Bär i skogen] Vad heter det europeiska blåbäret på amerikansk engelska, till skillnad från blueberry? | 0) Bilberry / 1) Cranberry / 2) Gooseberry / 3) Lingonberry
+matc-0177 [Bär i skogen] Vilken färg har fruktköttet i ett fullmoget europeiskt blåbär? | 0) Vitt / 1) Mörkt vinrött / 2) Ljusgrönt / 3) Gult
+matc-0178 [Medeltida mat] Vad sötades pepparkakorna med under medeltiden? | 0) Sirap / 1) Strösocker / 2) Honung / 3) Russin
+matc-0179 [Fettisdagen] Vad är en Semmel i Österrike, ett ord besläktat med svenskans semla? | 0) En gräddbakelse / 1) En söt mandelkaka / 2) En flottyrkokt munk / 3) Ett vanligt småbröd, som en fralla
+matc-0180 [Fettisdagen] Vilken semmelvariant sägs VM-konditorn Mattias Ljungberg ha skapat i mitten av 2010-talet? | 0) Semmeltårta / 1) Prinsessemla / 2) Kremla / 3) Semmelwrap
+matc-0181 [Kräftskivan] Vad brukar man bära på huvudet på en svensk kräftskiva? | 0) En lussekrona / 1) En studentmössa / 2) En blomsterkrans / 3) En kräfthatt
+matc-0182 [Midsommar] Vilken fisk står traditionellt på midsommarbordet i Sverige, tillsammans med potatis? | 0) Lax / 1) Torsk / 2) Sill / 3) Abborre
+matc-0183 [Torsdagsmat] Vilket tillbehör serveras klassiskt vid sidan om svensk ärtsoppa? | 0) Ketchup / 1) Lingonsylt / 2) Majonnäs / 3) Senap
+matc-0184 [Pannbiffar] Vilka två ingredienser, förutom lök och potatis, gör biff à la Lindström speciell? | 0) Ansjovis och dill / 1) Senap och pepparrot / 2) Svamp och ost / 3) Rödbetor och kapris
+matc-0185 [Godis] Vad är O'boy, som säljs i de nordiska länderna? | 0) Frukostflingor / 1) Lakritskola / 2) Glasspinne / 3) Chokladpulver
+matc-0186 [Godis] Vilken fyllning har chokladbiten Plopp? | 0) Mint / 1) Nougat / 2) Kokos / 3) Toffee
+matc-0187 [Godis] Vad består en kexchoklad av under chokladöverdraget? | 0) Mjuk kola / 1) Rån med fyllning / 2) Rostade nötter / 3) Marsipan
+matc-0188 [Godis] Vad är godiset Non stop? | 0) Fruktiga vingummin / 1) Saltlakritsbitar / 2) Sega skumbilar / 3) Sockerdragerade chokladlinser
+matc-0189 [Konserver] Efter vem är Bullens pilsnerkorv uppkallad? | 0) Fotbollsspelaren Bullen Nilsson / 1) En slaktare i Göteborg / 2) Bryggaren Carl Bulle / 3) Skådespelaren Erik ”Bullen” Berglund
+matc-0190 [Vardagsmat] Vilken korv används i den svenska rätten korv stroganoff? | 0) Falukorv / 1) Prinskorv / 2) Isterband / 3) Chorizo
+matc-0191 [Vardagsmat] Vad serveras klassiskt till svensk pannbiff, förutom potatis och sås? | 0) Stekt banan / 1) Rostade mandlar / 2) Stekt lök / 3) Smält ost
+matc-0192 [Dryck förr] Vad är svagdricka? | 0) En utspädd fruktsaft / 1) Ett svagt örtte / 2) En jäst maltdryck med låg alkoholhalt / 3) En blandning av mjölk och vatten
+matc-0193 [Grönland] Vad fermenteras i ett sälskinn när man gör den grönländska vinterrätten kiviaq? | 0) Hajkött / 1) Valspäck / 2) Renblod / 3) Små sjöfåglar
+matc-0194 [Gotland] Vilken sylt serveras traditionellt till gotländsk saffranspannkaka? | 0) Lingonsylt / 1) Rabarbersylt / 2) Salmbärssylt / 3) Krusbärssylt
+matc-0195 [Snaps] Vilken linje passerar fatlagrad norsk Linie Aquavit två gånger innan den tappas på flaska? | 0) Ekvatorn / 1) Nollmeridianen / 2) Datumgränsen / 3) Norra polcirkeln
+matc-0196 [Långpannan] Vad strör man traditionellt över glasyren på kärleksmums? | 0) Kokosflingor / 1) Pärlsocker / 2) Hackade hasselnötter / 3) Florsocker
+matc-0197 [Kanelbullar] Vilken amerikansk stad har gett namn åt en typ av söta, kladdiga kanelbullar med honung och russin från 1700-talet? | 0) Boston / 1) New Orleans / 2) Chicago / 3) Philadelphia
+matc-0198 [Norsk chark] Vilken sorts skinka är norsk spekeskinke? | 0) Lufttorkad skinka / 1) Kokt julskinka / 2) Rökt kassler / 3) Griljerad skinka
+matc-0199 [Dansk jul] Vad kallas de karamelliserade småpotatisar som hör till den danska julmiddagen? | 0) Hasselbackspotatis / 1) Stegte æbler / 2) Brunede kartofler / 3) Flæskesvær
+matc-0200 [Bageriet] Vilka tre huvudingredienser görs en sockerkaka på? | 0) Smör, mjölk och jäst / 1) Mandel, socker och äggvita / 2) Mjöl, smör och bakpulver / 3) Ägg, socker och vetemjöl
+matc-0201 [Bageriet] Vad rullar man ihop med fyllning när man gör en rulltårta? | 0) Ett smördegsark / 1) En tunn sockerkaka / 2) En pannkaka / 3) Ett mördegsark
+matc-0202 [Godissmaker] Vilket ämne i lakritsroten ger lakritsen dess söta smak? | 0) Vanillin / 1) Salmiak / 2) Kapsaicin / 3) Glycyrrhizin
+matc-0203 [Ord på bordet] Vad betyder smörgåsbord i bildlig mening, både på svenska och engelska? | 0) Ett stort och varierat utbud / 1) En rörig situation / 2) En dyr middag / 3) Ett hemligt möte
+matc-0204 [Smörmärken] Vilken färg är det danska smörmärket Lurpaks förpackning känd för? | 0) Guld / 1) Röd / 2) Silver / 3) Blå
+matc-0205 [Levertran] Vilket smeknamn fick levertranen i reklamen under 1900-talet? | 0) Bottled sunshine / 1) Liquid gold / 2) Ocean milk / 3) Northern light
+matc-0206 [Bär i skogen] Vilket av dessa stämmer om lingonriset? | 0) Det fäller bladen på hösten / 1) Det är ettårigt / 2) Det är vintergrönt / 3) Det blommar på vintern
+matc-0207 [Wienerbröd] Efter vilken stad kallas wienerbröd i Österrike och Bayern? | 0) Wien / 1) Berlin / 2) Stockholm / 3) Köpenhamn
+matc-0208 [Wienerbröd] Vilken stad syftar det nordiska namnet wienerbröd på? | 0) Köpenhamn / 1) Paris / 2) Berlin / 3) Wien
+matc-0209 [Gravlax] Vilken process drar ut vätska ur laxen när den gravas i salt och socker? | 0) Oxidation / 1) Osmos / 2) Fermentering / 3) Destillation
+matc-0210 [Sommarbär] Vad trär man enligt en gammal sed upp smultron på när man hittar ett smultronställe? | 0) En tråd / 1) Ett grässtrå / 2) En tandpetare / 3) En granbarr
+matc-0211 [Efterrätter] Vilken sås serveras ofta till äppelkaka i Sverige? | 0) Vaniljsås / 1) Chokladsås / 2) Hjortronsås / 3) Kolasås
+matc-0212 [Efterrätter] Vad serveras vanligen till svenska våfflor? | 0) Lönnsirap och bacon / 1) Smält choklad och nötter / 2) Ost och skinka / 3) Sylt och vispad grädde
+matc-0213 [Advent] Vilket slags vin är glögg vanligtvis baserad på? | 0) Rött vin / 1) Vitt vin / 2) Rosévin / 3) Mousserande vin
+matc-0214 [Surströmming] Varför förbjöd flera stora flygbolag surströmming ombord år 2006? | 0) Burkarna ansågs kunna explodera / 1) Lukten störde piloterna / 2) Fisken klassades som farligt avfall / 3) Burkarna var för tunga
+matc-0215 [Surströmming] I vilken tysk stads domstol öppnades 1984 en burk surströmming för att bevisa lukten i en hyrestvist? | 0) Hamburg / 1) München / 2) Köln / 3) Lübeck
+matc-0216 [Ordens ursprung] Från vilket engelskt ord, som betyder köttskivor, kommer namnet på grytan kalops? | 0) Collops / 1) Scallops / 2) Chops / 3) Cutlets
+matc-0217 [Snaps] Vilket fossilt material destilleras en av danska Aalborgs akvaviter med? | 0) Bärnsten / 1) Torv / 2) Kalksten / 3) Flinta
+matc-0218 [Pålägg] Vad görs den leverpastej som säljs i Norden normalt på? | 0) Kycklinglever och grädde / 1) Anklever och smör / 2) Kalvlever och vin / 3) Grislever och fett fläsk
+matc-0219 [Grönland] Vad för slags rätt är Grönlands nationalrätt suaasat? | 0) En torkad fisk / 1) En soppa / 2) En rökt korv / 3) Ett tunnbröd
+matc-0220 [Färöarna] Vad är den färöiska delikatessen skerpikjøt? | 0) Vindtorkat fårkött / 1) Rökt lax / 2) Fermenterad haj / 3) Kokt valspäck
+matc-0221 [Brunost] Vad ger norsk brunost dess bruna färg och söta smak? | 0) Den röks över enris / 1) Mjölksockret karamelliseras vid kokningen / 2) Den färgas med kakao / 3) Den lagras i ekfat
+matc-0222 [Brunost] Till vilket asiatiskt land har norsk brunost spridit sig och blivit populär? | 0) Japan / 1) Sydkorea / 2) Kina / 3) Thailand
+matc-0223 [Brunost] I vilket land finns requeijão moreno, en mjölkprodukt som påminner påfallande om norsk brunost? | 0) Portugal / 1) Mexiko / 2) Brasilien / 3) Argentina
+matc-0224 [Sill] Vad läggs inlagd sill in i? | 0) En lag av salt, ättika och kryddor / 1) Olivolja och vitlök / 2) Mjölk och dill / 3) Vatten och socker
+matc-0225 [Efterrätter] Vilka små kakor serveras ofta i nyponsoppa? | 0) Drömmar / 1) Pepparkakor / 2) Mandelbiskvier / 3) Hallongrottor
+matc-0226 [Restmat] Vad görs fattiga riddare av? | 0) Potatis riven med lök / 1) Bröd doppat i ägg och mjölk som steks / 2) Ris kokat i grädde / 3) Äpplen bakade i smördeg
+matc-0227 [Småländskt] Var börjar man enligt småländsk tradition att äta en ostkaka? | 0) Vid kanten / 1) I mitten / 2) I det brända hörnet / 3) Uppifrån
+matc-0228 [Småländskt] Vilken sylt äts traditionellt till småländsk ostkaka? | 0) Apelsinmarmelad / 1) Lingonsylt / 2) Klarbärssylt / 3) Blåbärssylt
+matc-0229 [Matkemi] Vilken svensk kemist isolerade citronsyra för första gången 1784, ur citronsaft? | 0) Jöns Jacob Berzelius / 1) Torbern Bergman / 2) Svante Arrhenius / 3) Carl Wilhelm Scheele
+matc-0230 [Nya nordiska köket] Vilken sorts råvaror lyfter det nya nordiska köket fram? | 0) Lokala råvaror efter säsong / 1) Importerade exotiska kryddor / 2) Färdiglagade halvfabrikat / 3) Frysta råvaror från hela världen
+matc-0231 [Ordens ursprung] Vad betydde det fornnordiska ordet kringla, som gett bakverket dess namn? | 0) Knut / 1) Bröd / 2) Fläta / 3) Ring eller cirkel
+matc-0232 [Levertran] Från vilken fisk utvinns levertran? | 0) Lax / 1) Sill / 2) Makrill / 3) Torsk
+matc-0233 [Saltlakrits] Vad har salmiak, ammoniumklorid, historiskt använts som? | 0) Hostmedicin / 1) Konserveringsmedel för fisk / 2) Bakpulver / 3) Tandkräm
+matc-0234 [Saltlakrits] Vilken form har traditionella saltlakritspastiller? | 0) Stjärna / 1) Hjärta / 2) Romb / 3) Halvmåne
+matc-0235 [Saltlakrits] Vilket område utanför Norden är, liksom norra Tyskland, känt för saltlakrits? | 0) Iberiska halvön / 1) Balkan / 2) Benelux / 3) Brittiska öarna
+matc-0236 [Norska bakverk] Vilket italienskt bakverk liknar de norska krumkakorna, som gräddas i ett mönstrat järn? | 0) Panettone / 1) Biscotti / 2) Sfogliatella / 3) Pizzelle
+matc-0237 [Wienerbröd] Vilket danskt begrepp för mys och trivsel har wienerbrödet kommit att symbolisera? | 0) Lagom / 1) Hygge / 2) Sisu / 3) Koselig
+matc-0238 [Gravlax] Vad garneras gravlax ibland med, förutom färsk dill? | 0) Enbärskvistar / 1) Grankvistar / 2) Björklöv / 3) Ljungris
+matc-0239 [Reklam] Vilket instrument spelade smörfiguren Douglas i Lurpaks brittiska reklamfilmer från 1985? | 0) Trombon / 1) Trumpet / 2) Tuba / 3) Saxofon
+matc-0240 [Konditoriet] Vad pryds en klassisk prinsesstårta ofta med ovanpå? | 0) Färska jordgubbar / 1) En chokladkrona / 2) Rostade mandelspån / 3) En rosa marsipanros
+matc-0241 [Norska bakverk] Vad betyder namnet på den norska julkakan krumkake? | 0) Smulig kaka / 1) Krämkaka / 2) Böjd kaka / 3) Kronkaka
+matc-0242 [Snaps] Till vilket ”bälte” av länder räknas Sverige, med sin tradition av brännvin och snaps till maten? | 0) Vodkabältet / 1) Vinbältet / 2) Ölbältet / 3) Romkusten
+matc-0243 [Matkultur] Vad kallades den virala nätdebatten om att svenska familjer inte bjuder gästande barn på middag? | 0) Meatballgate / 1) Fikagate / 2) Ikeagate / 3) Swedengate
+matc-0244 [Brödkorgen] Vilket judiskt bröd är det svenska barkiset, eller bergiset, en variant av? | 0) Matzo / 1) Challah / 2) Bagel / 3) Pita
+matc-0245 [Saft] Av vilken buskes blommor görs den saft som många svenskar gör på försommaren? | 0) Rönn / 1) Fläder / 2) Nypon / 3) Hagtorn
+matc-0246 [Surströmming] Var äts surströmming ofta på grund av den starka lukten? | 0) Utomhus / 1) I köket / 2) I källaren / 3) I matsalen
+matc-0247 [Saltlakrits] Vad kallas saltlakrits i Nederländerna? | 0) Stroopwafel / 1) Hagelslag / 2) Pepernoten / 3) Zoute drop
+matc-0248 [Grönland] Vilka införde fårskötsel och boskapsskötsel på Grönland? | 0) Danska missionärer / 1) Engelska valfångare / 2) Inuiterna / 3) Nordborna
+matc-0249 [Norska bakverk] I vilka delar av USA är norska krumkakor vanliga tack vare norska invandrare? | 0) Texas och Kalifornien / 1) Florida och Georgia / 2) Alaska och Hawaii / 3) New England och Mellanvästern
+matc-0250 [Grönland] Vad är den grönländska inuitdelikatessen mattak? | 0) Torkat sälkött / 1) Rå valhud / 2) Rökt myskoxe / 3) Fermenterad renmage

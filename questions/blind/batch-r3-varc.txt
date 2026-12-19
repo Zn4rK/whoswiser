@@ -1,0 +1,250 @@
+varc-0001 [Frimärken] Vem betalade vanligtvis portot för ett brev i Storbritannien innan frimärket infördes? | 0) Avsändaren / 1) Mottagaren / 2) Kronan / 3) Postmästaren
+varc-0002 [Frimärken] Vilken färg hade världens första frimärke, med drottning Victoria? | 0) Röd / 1) Blå / 2) Grön / 3) Svart
+varc-0003 [Frimärken] Efter vems förslag kom världens första frimärke ut i Storbritannien? | 0) Rowland Hill / 1) Henry Cole / 2) Robert Peel / 3) Charles Babbage
+varc-0004 [Frimärken] Vad föreställde de första svenska frimärkena från 1855? | 0) Kungens porträtt / 1) Ett posthorn / 2) Sveriges riksvapen / 3) Stockholms slott
+varc-0005 [Frimärken] Vilket lim satt på baksidan av svenska frimärken fram till 2017, då de blev självhäftande? | 0) Kasein / 1) Benlim / 2) Gummi arabicum / 3) Tapetklister
+varc-0006 [Dyra frimärken] Den gula treskillingen är ett feltryck. Vilken färg hade de vanliga frimärkena på 3 skilling banco? | 0) Grön / 1) Blå / 2) Röd / 3) Brun
+varc-0007 [Postnummer] Vilket år infördes postnummer i Sverige? | 0) 1951 / 1) 1977 / 2) 1968 / 3) 1939
+varc-0008 [Postnummer] Var ligger orten i regel, ju lägre det svenska postnumret är? | 0) Längre söderut / 1) Längre norrut / 2) Längre västerut / 3) Längre österut
+varc-0009 [Postnummer] Vad står ZIP för i det amerikanska postnumret ZIP Code? | 0) Zonal Index Program / 1) Zip Into Post / 2) Zone Identification Prefix / 3) Zone Improvement Plan
+varc-0010 [Posten] På vems initiativ grundades det svenska postverket 1636? | 0) Gustav II Adolf / 1) Per Brahe den yngre / 2) Axel Oxenstierna / 3) Johan Skytte
+varc-0011 [Brevlådan] Vilken arkitekt ritade den svenska brevlåda som infördes 1912? | 0) Gunnar Asplund / 1) Ferdinand Boberg / 2) Ragnar Östberg / 3) Isak Gustaf Clason
+varc-0012 [Brevlådan] Vilken färg fick de svenska brevlådor som från 2001 var avsedda för lokal post? | 0) Röd / 1) Grön / 2) Blå / 3) Vit
+varc-0013 [Brev och kort] Vilket lands postförvaltning började 1869 ge ut färdiga brevkort, så kallade Correspondenz-Karte? | 0) Tyskland / 1) Österrike / 2) Schweiz / 3) Storbritannien
+varc-0014 [Världens post] Vilket är Världspostföreningens officiella språk? | 0) Engelska / 1) Franska / 2) Tyska / 3) Latin
+varc-0015 [Världens post] Vilket år grundades Världspostföreningen, UPU? | 0) 1874 / 1) 1840 / 2) 1919 / 3) 1945
+varc-0016 [Välgörenhet] Från vilket land kom idén till de välgörenhetsmärken mot tuberkulos som började säljas i Sverige 1904? | 0) Norge / 1) Tyskland / 2) Danmark / 3) Finland
+varc-0017 [Rörpost] I vilken stad togs världens första rörpostanläggning i bruk 1853? | 0) Paris / 1) London / 2) Berlin / 3) New York
+varc-0018 [Posttermer] Vad innebär det att ett brev är adresserat poste restante? | 0) Att mottagaren betalar portot / 1) Att det ska skickas med flyg / 2) Att det ska delas ut samma dag / 3) Att det ska hämtas på postkontoret
+varc-0019 [Samlarglädje] Vad samlar en filatelist? | 0) Frimärken / 1) Mynt / 2) Tändsticksaskar / 3) Ölunderlägg
+varc-0020 [Klädnamn] Vilket yrke hade fransmannen som gett namn åt den tajta trikån leotard? | 0) Balettdansör / 1) Trapetsakrobat / 2) Simlärare / 3) Skräddare
+varc-0021 [Klädnamn] Vad var enligt uppgift förbjudet på Bermuda och ledde till bermudashortsen på 1930-talet? | 0) Att bära långbyxor / 1) Att gå barfota / 2) Att visa låren offentligt / 3) Att bära svarta kläder
+varc-0022 [Klädnamn] Vilket land har gett ridbyxorna jodhpurs deras namn? | 0) Indien / 1) Pakistan / 2) Egypten / 3) Iran
+varc-0023 [Huvudbonader] Vilken marockansk stad har gett namn åt den röda huvudbonaden fez? | 0) Marrakech / 1) Fès / 2) Rabat / 3) Tanger
+varc-0024 [Huvudbonader] Vilka skulle det allra första plommonstopet skydda, när det beställdes i London på 1800-talet? | 0) Jockeyer / 1) Skogvaktare / 2) Börsmäklare / 3) Hästkuskar
+varc-0025 [Huvudbonader] Vad heter hatten plommonstop på brittisk engelska? | 0) Bowler hat / 1) Top hat / 2) Trilby / 3) Boater
+varc-0026 [I garderoben] Varför kallas t-shirten just så? | 0) Formen liknar bokstaven T / 1) Den uppfanns av Thomas Taylor / 2) Den var tennisspelares plagg / 3) T står för tunn
+varc-0027 [Klädnamn] Vilket folk har gett namn åt kravatten, slipsens och flugans föregångare? | 0) Kroaterna / 1) Kosackerna / 2) Ungrarna / 3) Skottarna
+varc-0028 [Klädnamn] Vilken italiensk hamnstad har gett namn åt jeansen, via sitt franska namn? | 0) Neapel / 1) Genua / 2) Venedig / 3) Livorno
+varc-0029 [Sängdags] Från vilket språk härstammar ordet pyjamas ytterst? | 0) Persiska / 1) Arabiska / 2) Turkiska / 3) Portugisiska
+varc-0030 [Skotskt] Vad kallas den lilla väska som bärs framtill på en skotsk kilt? | 0) Tartan / 1) Sporran / 2) Sgian-dubh / 3) Plaid
+varc-0031 [Finlandssvenska] Vad kallas en overall på finlandssvenska? | 0) Kalsong / 1) Rocka / 2) Pjäxa / 3) Halare
+varc-0032 [På fötterna] Vilket träslag används vanligtvis till träskor? | 0) Al / 1) Ek / 2) Gran / 3) Ask
+varc-0033 [På fötterna] Vad görs sulan på en traditionell espadrill av? | 0) Kork / 1) Trä / 2) Jute / 3) Läder
+varc-0034 [Stickat] Vad påminner de enstaka maskorna i den norska lusekoftans mönster om? | 0) Snöflingor / 1) Myror / 2) Regndroppar / 3) Små löss
+varc-0035 [Folkdräkter] Vem grundade 1902 den förening som tog fram Sverigedräkten? | 0) Ellen Key / 1) Selma Lagerlöf / 2) Elsa Beskow / 3) Märta Jörgensen
+varc-0036 [Studentmössan] Vilken färg har fodret i den traditionella Lundamodellen av studentmössan? | 0) Blågult / 1) Vinrött / 2) Vitt / 3) Mörkgrönt
+varc-0037 [I badrummet] Vilket ämne tillsätts ofta i tandkräm för att motverka karies? | 0) Fluor / 1) Klor / 2) Jod / 3) Kalcium
+varc-0038 [I badrummet] Hur såldes Colgates första massproducerade tandkräm 1873? | 0) På tub / 1) På burk / 2) I pappersstrut / 3) I glasflaska
+varc-0039 [På toaletten] I vilket land användes papper för hygieniska ändamål redan mellan 500-talet och 900-talet? | 0) Kina / 1) Egypten / 2) Indien / 3) Persien
+varc-0040 [På toaletten] Vilken text stod förr tryckt på kanten av toalettpapper som köptes in till svenska statliga institutioner? | 0) Kronans egendom / 1) Tillhör Statsverket / 2) Statens papper / 3) Ej för försäljning
+varc-0041 [Hårtvätt] Vad betyder det hindiska verb som gett schampo dess namn? | 0) Att skölja / 1) Att massera / 2) Att löddra / 3) Att blöta
+varc-0042 [I badrummet] Vad hette den första kommersiella deodoranten, patenterad i Philadelphia i slutet av 1800-talet? | 0) Ban / 1) Mum / 2) Rexona / 3) Odorono
+varc-0043 [I bastun] Vilket ord är bastu en sammandragning av? | 0) Badstol / 1) Badstuva / 2) Badstuga / 3) Badtunna
+varc-0044 [Badkultur] Varifrån kommer badtraditionen bakom det turkiska badet hamam ursprungligen? | 0) Antikens Rom / 1) Antikens Grekland / 2) Persiska riket / 3) Forntida Egypten
+varc-0045 [I badrummet] Vad betydde det äldre franska ord som gett bidén dess namn? | 0) Skål / 1) Pall / 2) Ponny / 3) Fontän
+varc-0046 [Varumärken i vardagen] Vilket varumärke har gett bomullspinnar det svenska vardagsnamnet tops? | 0) Q-tips / 1) Johnson's / 2) Topz / 3) Libero
+varc-0047 [Dofter] Vilken stad syftar parfymnamnet eau de cologne på? | 0) Paris / 1) Köln / 2) Genève / 3) Milano
+varc-0048 [Systembolaget] Under vilka år höll Systembolaget stängt även på lördagar? | 0) 1955–1969 / 1) 1970–1985 / 2) 1982–2000 / 3) 1991–2009
+varc-0049 [Motboken] Vad kallades det svenska system där varje köpare av sprit hade en egen motbok? | 0) Göteborgssystemet / 1) Kontrollboksystemet / 2) Brattsystemet / 3) Ransonssystemet
+varc-0050 [Motboken] I vilket nordiskt land fanns motboken kvar ända till 1969? | 0) Norge / 1) Finland / 2) Island / 3) Danmark
+varc-0051 [Nordiska monopol] Vad heter Finlands statliga bolag med monopol på försäljning av starkare alkohol? | 0) Vinmonopolet / 1) Spirit Oy / 2) Alko / 3) Valtionviini
+varc-0052 [Hesa Fredrik] Vilket klockslag testas det svenska utomhuslarmet Hesa Fredrik fyra gånger om året? | 0) 12.00 / 1) 15.00 / 2) 10.00 / 3) 18.00
+varc-0053 [Föräldraledig] Vad kallas tillfällig föräldrapenning för vård av sjukt barn i vardagligt tal? | 0) FÖP / 1) SGI / 2) VAB / 3) PAB
+varc-0054 [Föräldraledig] Vilket år infördes föräldraförsäkringen för både mammor och pappor i Sverige? | 0) 1955 / 1) 1968 / 2) 1974 / 3) 1986
+varc-0055 [Välfärd] Vilket par drev på för barnbidrag i boken Kris i befolkningsfrågan från 1934? | 0) Anna och Hjalmar Branting / 1) Else Kleen och Gustav Möller / 2) Alva och Gunnar Myrdal / 3) Lisbet och Olof Palme
+varc-0056 [På kuvertet] Vad står förkortningen c/o för i en adress på ett brev? | 0) Copy of / 1) Center office / 2) Count on / 3) Care of
+varc-0057 [Duvpost] Vilka resultat spreds med hjälp av brevduvor i antikens Grekland? | 0) Från de olympiska spelen / 1) Från valen i Aten / 2) Från krigen mot Persien / 3) Från teatertävlingarna
+varc-0058 [Duvpost] Vart flyger en brevduva när den släpps? | 0) Till närmaste postkontor / 1) Mot närmaste kust / 2) Dit den först fångades / 3) Hem till sitt duvslag
+varc-0059 [Kolonilotten] I vilket landskap anlades de första svenska kolonilotterna 1895? | 0) Uppland / 1) Skåne / 2) Västergötland / 3) Östergötland
+varc-0060 [Kolonilotten] Vilket yrke hade Moritz Schreber, som gett namn åt de tyska koloniträdgårdarna? | 0) Präst / 1) Trädgårdsmästare / 2) Borgmästare / 3) Läkare
+varc-0061 [Semester] Hur många semesterdagar om året ger den svenska semesterlagen i grunden? | 0) 20 / 1) 30 / 2) 25 / 3) 28
+varc-0062 [På kuvertet] Vilket kuvertformat är lagom stort för ett ovikt A4-ark? | 0) C4 / 1) C5 / 2) C6 / 3) DL
+varc-0063 [På kuvertet] I vilket forntida land har man hittat det äldsta kända kuvertet, från omkring 2000 f.Kr.? | 0) Egypten / 1) Kina / 2) Grekland / 3) Babylonien
+varc-0064 [Tvättdags] Vad tvättar man kläderna i vid kemtvätt, i stället för vatten? | 0) Organiskt lösningsmedel / 1) Ånga / 2) Saltlösning / 3) Mjölksyra
+varc-0065 [Tvättdags] Vilket ämne används bland annat i kemtvätterier för att tvätta kläder? | 0) Aceton / 1) Etanol / 2) Perkloretylen / 3) Ammoniak
+varc-0066 [Tvättbrädan] Inom vilka musikstilar har tvättbrädan använts som slagverk? | 0) Jazz, blues och skiffle / 1) Opera och operett / 2) Barock och rokoko / 3) Techno och house
+varc-0067 [Rent och fint] Vilket ämne kokas fettet med när man tillverkar såpa, till skillnad från vanlig hård tvål? | 0) Natriumhydroxid / 1) Kalciumkarbonat / 2) Kaliumhydroxid / 3) Ättiksyra
+varc-0068 [Tvättmedel] Vilket tvättmedel marknadsförde tyska Henkel för första gången 1907? | 0) Persil / 1) Omo / 2) Ariel / 3) Via
+varc-0069 [Vid bordet] I vilket land görs ätpinnar av tradition av metall? | 0) Korea / 1) Kina / 2) Japan / 3) Vietnam
+varc-0070 [Vila i trädgården] Var har hängmattan sitt ursprung? | 0) I Sydostasien / 1) I Centralamerika / 2) I Västafrika / 3) I Polynesien
+varc-0071 [I sovrummet] Från vilket land kommer madrassen futon, som traditionellt bäddas direkt på golvet? | 0) Kina / 1) Thailand / 2) Indien / 3) Japan
+varc-0072 [Möbelhistoria] I vilket land började gungstolen tillverkas i mitten av 1700-talet? | 0) England / 1) USA / 2) Sverige / 3) Frankrike
+varc-0073 [Möbelhistoria] Från vilket språk kommer ordet soffa? | 0) Persiska / 1) Italienska / 2) Arabiska / 3) Turkiska
+varc-0074 [Möbelhistoria] Vem har gett namn åt den låga soffan ottoman? | 0) Osman I / 1) Süleyman den store / 2) Mehmet II / 3) Kemal Atatürk
+varc-0075 [I köket] Vilka två engelska ord har gett namn åt den svenska svampduken Wettex? | 0) Wet texture / 1) Water tex / 2) Wet textile / 3) Wet extra
+varc-0076 [Väckarklockan] Vilka använde den äldsta bevarade mekaniska väckarklockan, från 1400-talet? | 0) Munkar / 1) Nattväktare / 2) Sjömän / 3) Bagare
+varc-0077 [Bayerskt] I vilken tysk region har läderbyxorna lederhosen sitt ursprung? | 0) Sachsen / 1) Hessen / 2) Bayern / 3) Westfalen
+varc-0078 [Japanska hem] Vad anger man i Japan ofta en bostads yta i, i stället för kvadratmeter? | 0) Antal tatamimattor / 1) Antal futoner / 2) Antal skjutdörrar / 3) Antal fönster
+varc-0079 [Bostäder] Vilka använde främst tipin, det konformiga tältet, som permanent bostad? | 0) Inuiterna / 1) Mayafolket / 2) Prärieindianerna / 3) Aztekerna
+varc-0080 [Svensk vardag] Vilken veckodag kallas lillördag? | 0) Tisdag / 1) Torsdag / 2) Onsdag / 3) Måndag
+varc-0081 [Svensk vardag] Vilken klämdag återkommer i Sverige varje år? | 0) Dagen före midsommarafton / 1) Måndagen efter påsk / 2) Dagen efter nationaldagen / 3) Fredagen efter Kristi himmelsfärdsdag
+varc-0082 [Boende] Vad stod förkortningen HSB ursprungligen för? | 0) Hem, sparande och bostad / 1) Husägarnas samfällda bostadsbolag / 2) Hyresgästernas sociala bostadsfond / 3) Hyresgästernas sparkasse- och byggnadsförening
+varc-0083 [Personnumret] Vad kallas det danska personnumret ofta, efter myndigheten som utfärdar det? | 0) DPR-nummer / 1) CPR-nummer / 2) Folketal / 3) Borgernummer
+varc-0084 [Personnumret] Vad kallas personnumret i Norge? | 0) Personkode / 1) Fødselsnummer / 2) Borgernummer / 3) Identnummer
+varc-0085 [Personnumret] Vilket tecken ersätter bindestrecket i ett svenskt personnummer det år man fyller 100? | 0) Plustecken / 1) Asterisk / 2) Snedstreck / 3) Kolon
+varc-0086 [Personnumret] Vad visar den näst sista siffran i ett svenskt personnummer? | 0) Födelselän / 1) Juridiskt kön / 2) Födelsetimme / 3) Medborgarskap
+varc-0087 [Bröllopsdagen] Vilken brittisk drottning gifte sig i vit klänning 1840? | 0) Anna / 1) Viktoria / 2) Maria II / 3) Elizabeth I
+varc-0088 [Romerska bad] Vad hette kallbadet i de romerska termerna? | 0) Caldarium / 1) Tepidarium / 2) Apodyterium / 3) Frigidarium
+varc-0089 [Japanska bad] Vad måste man göra innan man går ner i en japansk onsen? | 0) Dricka ett glas vatten / 1) Ta på sig badmössa / 2) Buga för badvakten / 3) Tvätta sig noggrant
+varc-0090 [I trädgården] I vilket land började trädgårdstomtar tillverkas i större skala i mitten av 1800-talet? | 0) England / 1) Tyskland / 2) Nederländerna / 3) Danmark
+varc-0091 [Folkbildning] I vilket land grundades den första folkhögskolan 1844? | 0) Danmark / 1) Sverige / 2) Norge / 3) Tyskland
+varc-0092 [Myndigheter] Vad står förkortningen CSN för? | 0) Centrala skolnämnden / 1) Civila studentnämnden / 2) Centrala stipendienämnden / 3) Centrala studiestödsnämnden
+varc-0093 [Myndigheter] Vilken myndighet sköter folkbokföringen i Sverige sedan mantalsskrivningen avskaffades 1991? | 0) Skatteverket / 1) Polisen / 2) Lantmäteriet / 3) Försäkringskassan
+varc-0094 [Myndigheter] Vilken myndighet betalar ut barnbidrag och föräldrapenning i Sverige? | 0) Skatteverket / 1) Kommunen / 2) Socialstyrelsen / 3) Försäkringskassan
+varc-0095 [Pension] Vilket land beslutade 1913, som först i världen, om en pensionsförsäkring för i stort sett hela befolkningen? | 0) Tyskland / 1) Nya Zeeland / 2) Danmark / 3) Sverige
+varc-0096 [Matlådan] Vad är en japansk bento? | 0) En risskål / 1) En tekanna / 2) En lunchlåda / 3) En ätpinnehållare
+varc-0097 [Matlådan] I vilken indisk storstad samlar dabbawalas in och levererar lunchlådor till kontorsanställda? | 0) Mumbai / 1) Delhi / 2) Kolkata / 3) Chennai
+varc-0098 [Förvaring] Åt vilket väderstreck byggdes en jordkällare ofta in i sluttningen? | 0) Mot norr / 1) Mot söder / 2) Mot öster / 3) Mot väster
+varc-0099 [Posten på landet] Vilken posttjänst har ibland kallats rullande postkontor? | 0) Postdiligens / 1) Postorder / 2) Poste restante / 3) Lantbrevbäring
+varc-0100 [I garderoben] Vilket plagg liknar en fyrkantig filt med ett hål i mitten för huvudet? | 0) Kaftan / 1) Sarong / 2) Kimono / 3) Poncho
+varc-0101 [Kläder i världen] I vilket land är omlottplagget sarong särskilt vanligt, för både män och kvinnor? | 0) Indien / 1) Japan / 2) Marocko / 3) Indonesien
+varc-0102 [Romerska kläder] Vilka fick inte bära toga i romarriket? | 0) Senatorer / 1) Icke-medborgare / 2) Soldater på permission / 3) Präster
+varc-0103 [Kragar] Vilka bär än i dag pipkrage i den dansk-norska traditionen? | 0) Domare / 1) Präster / 2) Kungliga livgardet / 3) Studenter
+varc-0104 [Löshår] Vilka bär i vissa länder peruk som en del av ämbetsdräkten? | 0) Domare och jurister / 1) Läkare / 2) Poliser / 3) Diplomater
+varc-0105 [Huvudbonader] Vad kallas en hopfällbar cylinderhatt? | 0) Tricorne / 1) Canotier / 2) Chapeau-claque / 3) Bicorne
+varc-0106 [Ytterkläder] I vilket land ligger orten som gett namn åt ytterrocken duffel? | 0) Nederländerna / 1) Skottland / 2) Danmark / 3) Belgien
+varc-0107 [Huvudbonader] För vilken religiös grupp är turbanen en särskilt viktig religiös artefakt? | 0) Buddhistmunkar / 1) Mormoner / 2) Sikher / 3) Kväkare
+varc-0108 [Huvudbonader] Från vilken region kommer namnet på den rundkulliga mössan basker? | 0) Bretagne / 1) Katalonien / 2) Baskien / 3) Provence
+varc-0109 [Hattar] Vilket land anses vara kepsens ursprungsland, där den lanserades på 1880-talet? | 0) USA / 1) Frankrike / 2) Storbritannien / 3) Tyskland
+varc-0110 [Mössor och hattar] Vad har fedorahatten fått sitt namn efter? | 0) En fransk teaterpjäs / 1) En italiensk stad / 2) En amerikansk hattmakare / 3) Ett filmbolag
+varc-0111 [Klädkoder] Vad ska herrarna bära när inbjudan anger klädkoden kavaj? | 0) Hel kostym / 1) Udda kavaj och chinos / 2) Smoking / 3) Frack
+varc-0112 [Strumpor] I vilken enhet anges hur tunna nylonstrumpbyxor är? | 0) Tex / 1) Gauge / 2) Denier / 3) Micron
+varc-0113 [Knappar] Vilket material var förr vanligt för att göra pärlemorskimrande knappar? | 0) Elfenben / 1) Bärnsten / 2) Musselskal / 3) Glas
+varc-0114 [Vantar] Vad kallas vantar med fem fingrar men öppna fingertoppar? | 0) Tumvantar / 1) Lovikkavantar / 2) Grepvantar / 3) Torgvantar
+varc-0115 [Sybehör] Vad kallas ett vikt pappersark som synålar förvaras i? | 0) Nålkudde / 1) Nålhus / 2) Nålbrev / 3) Nålkort
+varc-0116 [Badvanor] På vilken veckodag var det i många länder vanligt att bada fram till mitten av 1900-talet? | 0) Lördag / 1) Söndag / 2) Fredag / 3) Onsdag
+varc-0117 [Bygga och bo] Vilket år infördes reglerna om bygglovsfria attefallshus i Sverige? | 0) 2008 / 1) 1979 / 2) 1996 / 3) 2014
+varc-0118 [Avdrag] Vad står RUT för i RUT-avdraget för hushållsnära tjänster? | 0) Reparation, underhåll och trädgård / 1) Rengöring, underhåll och tvätt / 2) Renovering, utemiljö och tak / 3) Rengöring, utbildning och tillsyn
+varc-0119 [Avdrag] Vad står ROT för i ROT-avdraget? | 0) Reparation, ombyggnad, tillbyggnad / 1) Renovering, om- och tilläggsisolering / 2) Rivning, ombyggnad, takläggning / 3) Reparation, ommålning, trädgård
+varc-0120 [Dofter] Vilken stad i sydöstra Frankrike är mest känd för sin parfymindustri? | 0) Nice / 1) Avignon / 2) Arles / 3) Grasse
+varc-0121 [Tvättmaskinen] Vilken symbol brukar märka facket för sköljmedel i en tvättmaskin? | 0) En droppe / 1) En blomma / 2) En stjärna / 3) En sol
+varc-0122 [Vilda västerns post] Vad gjorde ponnyposten Pony Express överflödig efter bara 18 månader, 1861? | 0) Järnvägen / 1) Telegrafen / 2) Telefonen / 3) Ångbåtarna
+varc-0123 [Vilda västerns post] Mellan vilka två delstater red ryttarna i Pony Express? | 0) Missouri och Kalifornien / 1) Texas och Oregon / 2) Illinois och Nevada / 3) Kansas och Washington
+varc-0124 [Hemslöjd] Vad är inslaget i en traditionell trasmatta gjort av? | 0) Halm / 1) Näver / 2) Hästtagel / 3) Tygtrasor
+varc-0125 [Landsbygden] Vad var syftet med ett mjölkbord, eller mjölkpall, vid landsvägen? | 0) Att underlätta mjölkhämtningen / 1) Att sälja mjölk till förbipasserande / 2) Att kyla mjölken på natten / 3) Att ställa ut posten
+varc-0126 [Kläder i världen] Från vilket land kommer den traditionella dräkten áo dài? | 0) Thailand / 1) Kambodja / 2) Vietnam / 3) Laos
+varc-0127 [Kläder i världen] Från vilket land kommer det traditionella plagget cheongsam, även kallat qipao? | 0) Japan / 1) Korea / 2) Kina / 3) Vietnam
+varc-0128 [Samisk tradition] Varför har en näbbsko en uppåtvikt näbb vid tån? | 0) För att hålla fast skidan / 1) För att inte snubbla i snön / 2) För att visa vilken by man kom från / 3) För att tån ska hållas varm
+varc-0129 [I bastun] Av vilket träds ris binder man en traditionell finsk bastukvast? | 0) Björk / 1) Gran / 2) Ek / 3) En
+varc-0130 [Kyrka och stat] Vilket år skildes Svenska kyrkan från staten? | 0) 2000 / 1) 1951 / 2) 1990 / 3) 2010
+varc-0131 [Små barn] Vad står förkortningen BVC för? | 0) Barnvaccinationscentral / 1) Barnens vårdcenter / 2) Barn- och vuxencentral / 3) Barnavårdscentral
+varc-0132 [Sommarstugan] Vad är en rysk datja? | 0) En sommarbostad / 1) En samovar / 2) En pälsmössa / 3) En vedspis
+varc-0133 [Tvättdags] Vad kallas en allmän tvättinrättning med självbetjäning, ofta med myntinkast? | 0) Tvättstuga / 1) Mangelbod / 2) Kemtvätt / 3) Tvättomat
+varc-0134 [Kurorter] Varifrån kommer ordet spa? | 0) En latinsk förkortning / 1) En belgisk kurort / 2) Ett grekiskt ord för vatten / 3) En engelsk badort
+varc-0135 [Kurorter] Vilken räknas som Sveriges äldsta brunnsort, grundad 1678? | 0) Ramlösa brunn / 1) Medevi brunn / 2) Loka brunn / 3) Porla brunn
+varc-0136 [Skatter] Vilket stort industriland har ingen mervärdesskatt, moms, på nationell nivå? | 0) USA / 1) Japan / 2) Kanada / 3) Australien
+varc-0137 [Betala räkningar] Vad hette betalningstjänsten Plusgirot fram till 2005? | 0) Bankgirot / 1) Riksgirot / 2) Statsgirot / 3) Postgirot
+varc-0138 [Hår] Vad bestod papiljotter av förr, innan plasten tog över? | 0) Metalltråd och tyg / 1) Ben och horn / 2) Sammanrullat papper eller skinn / 3) Halm och lera
+varc-0139 [I sovrummet] Varför fick Charles Hall inte patent på sin vattensäng från 1968? | 0) Den ansågs farlig att sova i / 1) Den fanns redan beskriven i sf-romaner / 2) Ett annat företag hann före / 3) Han var bara student
+varc-0140 [I badrummet] Vilken del av luffaväxten används som badsvamp? | 0) Roten / 1) Fruktens inre / 2) Bladen / 3) Stjälken
+varc-0141 [Arbetsliv] Vad står a-kassa för? | 0) Arbetslöshetskassa / 1) Arbetsgivarkassa / 2) Allmän kassa / 3) Arbetsmarknadskassa
+varc-0142 [Frivilliga] Vilken del av svenska Försvarsmakten består helt av frivilliga? | 0) Amfibiekåren / 1) Hemvärnet / 2) Livgardet / 3) Kustartilleriet
+varc-0143 [Nordiska monopol] I vilket nordiskt land finns inget statligt alkoholmonopol, så att vanliga matbutiker säljer sprit? | 0) Norge / 1) Island / 2) Finland / 3) Danmark
+varc-0144 [Med posten] Vad kallas ett brev som mottagaren måste kvittera och vars innehåll posten ansvarar för? | 0) Expressbrev / 1) Rekommenderat brev / 2) A-post / 3) Poste restante
+varc-0145 [På fötterna] Vad är en galosch? | 0) En träsko / 1) Ett skoöverdrag / 2) En högklackad stövel / 3) En sorts sandal
+varc-0146 [På fötterna] Vilka använde ursprungligen mockasiner? | 0) Samerna / 1) Mongoliets nomader / 2) Maorierna / 3) Nordamerikas ursprungsbefolkning
+varc-0147 [På fötterna] Vad gjordes skohorn av från början? | 0) Trä / 1) Elfenben / 2) Järn / 3) Djurhorn
+varc-0148 [Systembolaget] Vilket år började Systembolaget införa självbetjäningsbutiker? | 0) 1991 / 1) 1955 / 2) 1974 / 3) 2005
+varc-0149 [I badrummet] Vem började masstillverka tandborstar i England 1780? | 0) Thomas Crapper / 1) Josiah Wedgwood / 2) William Addis / 3) John Harington
+varc-0150 [Strykjärnet] Vad kallas den äldsta sortens strykjärn, en järnklump med handtag som värmdes i elden? | 0) Mangeljärn / 1) Glödjärn / 2) Pressjärn / 3) Kaminjärn
+varc-0151 [På toaletten] I vilket land fanns organisationen som tog initiativ till FN:s världstoalettdag? | 0) Singapore / 1) Indien / 2) Japan / 3) Sydafrika
+varc-0152 [På toaletten] Vilket varumärke har gett namn åt de japanska bidétoaletterna i allmänt tal? | 0) Shower Toilet / 1) Neorest / 2) Kirei / 3) Washlet
+varc-0153 [Plånboken] Vad var plånboken ursprungligen, enligt ordets bakgrund? | 0) En myntpung av skinn / 1) Ett kuvert för sedlar / 2) En kortlek i fodral / 3) En liten anteckningsbok
+varc-0154 [I köket] Vilken möbel i köket kunde man förr fälla ut till en säng? | 0) Skänken / 1) Kökssoffan / 2) Pinnstolen / 3) Diskbänken
+varc-0155 [På fötterna] Från vilket land är den traditionella träskon helt i trä mest känd? | 0) Nederländerna / 1) Belgien / 2) Schweiz / 3) Danmark
+varc-0156 [Japanska kläder] Vad heter det traditionella bältet till en kimono? | 0) Hakama / 1) Tabi / 2) Geta / 3) Obi
+varc-0157 [Kläder i världen] Vad kallas den färgade pricken i pannan som traditionellt bärs av hinduiska kvinnor? | 0) Mehndi / 1) Sari / 2) Tilak / 3) Bindi
+varc-0158 [Kläder i världen] Vilka filmfigurers dräkter sägs ha den marockanska djellabahen som förebild? | 0) Hobbitarnas i Sagan om ringen / 1) Trollkarlarnas i Harry Potter / 2) Fremen i Dune / 3) Jediriddarnas i Star Wars
+varc-0159 [Prästkläder] Vad kallas i Sverige den prästrock som bärs av präster i Svenska kyrkan? | 0) Kåpa / 1) Mässhake / 2) Stola / 3) Kaftan
+varc-0160 [Panta mera] Vilken känd sång är Returpacks reklamlåt Pantamera baserad på? | 0) La Bamba / 1) Guantanamera / 2) La Cucaracha / 3) Bésame mucho
+varc-0161 [Samisk tradition] Vad bestod duken på en samisk klykstångskåta av förr? | 0) Björknäver / 1) Sammansydda renskinn / 2) Vävd fårull / 3) Sälskinn
+varc-0162 [Brittisk post] Vilken färg fick alla brittiska fristående brevlådor, pillar boxes, från 1874? | 0) Grön / 1) Blå / 2) Röd / 3) Svart
+varc-0163 [Arv] Vart går kvarlåtenskapen i Sverige om den avlidne saknar både arvingar och testamente? | 0) Svenska kyrkan / 1) Kommunen där personen bodde / 2) Allmänna arvsfonden / 3) Riksbanken
+varc-0164 [Konsument] Vilken svensk myndighet prövar tvister mellan konsumenter och företag? | 0) Konsumentverket / 1) Allmänna reklamationsnämnden / 2) Kronofogden / 3) Marknadsdomstolen
+varc-0165 [I rätten] Vad kallas en lekman som dömer tillsammans med lagfarna domare i en svensk tingsrätt? | 0) Nämndeman / 1) Rådman / 2) Notarie / 3) Häradshövding
+varc-0166 [Arv] Vad kallas handlingen som redovisar en avlidens tillgångar och skulder? | 0) Bodelning / 1) Arvskifte / 2) Bouppteckning / 3) Testamente
+varc-0167 [Vantar] Vem stickade den första lovikkavanten 1892? | 0) Märta Måås-Fjetterström / 1) Anna Wahlund / 2) Kristina Nilsson / 3) Erika Aittamaa
+varc-0168 [Stickat] Vad blandades ullen ursprungligen med i raggsockor, vilket gett dem deras namn? | 0) Hästtagel / 1) Kohår / 2) Hundhår / 3) Gethår
+varc-0169 [Skor] Från vilket språk kommer ordet pjäxa? | 0) Samiska / 1) Ryska / 2) Finska / 3) Tyska
+varc-0170 [Japanska kläder] Vad är speciellt med de japanska strumporna tabi? | 0) Stortån har en egen del / 1) De saknar häl / 2) De stickas av ris-halm / 3) De bärs bara på vänsterfoten
+varc-0171 [Frimärkskonst] Vad var polsk-svenske Czesław Słania främst känd för att gravera? | 0) Mynt / 1) Frimärken / 2) Glas / 3) Smycken
+varc-0172 [Romerska kläder] Vilket plagg bar romerska kvinnor efter hand i stället för toga? | 0) Tunika / 1) Palla / 2) Chiton / 3) Stola
+varc-0173 [Bostäder] Från vilket språk kommer ordet tipi, för det konformiga tältet? | 0) Cherokee / 1) Navajo / 2) Dakota / 3) Quechua
+varc-0174 [Sommarstugan] I vilket land blev det ryska ordet datja ett vanligt lånord, medan det var okänt i grannlandet? | 0) Västtyskland / 1) Österrike / 2) Östtyskland / 3) Nederländerna
+varc-0175 [Kragar] Vad kallas de allra största pipkragarna? | 0) Kvarnstenskrage / 1) Hjulkrage / 2) Tallrikskrage / 3) Solfjäderskrage
+varc-0176 [Löshår] I vilket forntida land bar aristokrater peruk som skydd mot solen och som statussymbol? | 0) Mesopotamien / 1) Indien / 2) Egypten / 3) Kina
+varc-0177 [Ytterkläder] Vad är de koniska knapparna på en klassisk duffel gjorda av? | 0) Trä / 1) Horn / 2) Mässing / 3) Läder
+varc-0178 [Kläder i världen] Vilken sorts ull är en traditionell poncho vanligen vävd av? | 0) Fårull / 1) Kashmir / 2) Lamaull / 3) Mohair
+varc-0179 [Slipsens historia] Under vilket krig föddes kravatten, enligt traditionen? | 0) Hundraårskriget / 1) Trettioåriga kriget / 2) Napoleonkrigen / 3) Krimkriget
+varc-0180 [På huvudet] Vilket land förbjöd huvudbonaden fez år 1925? | 0) Iran / 1) Egypten / 2) Grekland / 3) Turkiet
+varc-0181 [Hattmode] Vilken italiensk tillverkare är känd för sina fedorahattar? | 0) Barbour / 1) Brioni / 2) Borsalino / 3) Benetton
+varc-0182 [Ridkläder] Vilken sport spelade britterna först i ridbyxorna jodhpurs? | 0) Cricket / 1) Rugby / 2) Hästpolo / 3) Golf
+varc-0183 [Skohistoria] Från vilken bergskedja härstammar espadrillerna ursprungligen? | 0) Pyrenéerna / 1) Alperna / 2) Apenninerna / 3) Atlasbergen
+varc-0184 [I garderoben] Vilket lands militär gjorde t-shirten till standardklädsel under andra världskriget? | 0) USA:s / 1) Storbritanniens / 2) Frankrikes / 3) Kanadas
+varc-0185 [Rörpost] Var är rörpost fortfarande vanligt för att snabbt skicka till exempel prover? | 0) På sjukhus / 1) På flygplatser / 2) På bibliotek / 3) I fängelser
+varc-0186 [Hygien] Vad betyder ordet antiperspirant? | 0) Mot lukt / 1) Mot svettning / 2) Mot bakterier / 3) Mot klåda
+varc-0187 [Kjolar] Vilket plagg, som spände ut kjolen i klockform, var på modet åren 1855–1870? | 0) Krinolin / 1) Korsett / 2) Turnyr / 3) Underkjol av tyll
+varc-0188 [Postnummer] Vilket lands postnummer består av fyra siffror och två bokstäver, som i 8011 AG Zwolle? | 0) Belgien / 1) Storbritannien / 2) Danmark / 3) Nederländerna
+varc-0189 [Postnummer] Vilket land använder samma postnummersystem som Frankrike? | 0) Andorra / 1) Monaco / 2) Luxemburg / 3) Belgien
+varc-0190 [På toaletten] Vad står WC för, som på skyltar till toaletter? | 0) Washing chamber / 1) Water closet / 2) Waste container / 3) Wet cabin
+varc-0191 [Med flyg] Vad kallas post som skickas med båt, tåg eller bil, till skillnad från flygpost? | 0) Markpost / 1) Landpost / 2) Sjöpost / 3) Ytpost
+varc-0192 [Med flyg] Vilka färger hade kanten på klassiska flygpostkuvert ofta? | 0) Gul och svart / 1) Grön och vit / 2) Blå och röd / 3) Blå och gul
+varc-0193 [I sovrummet] Vad kallas en säng med en baldakin av tyg ovanför? | 0) Loftsäng / 1) Dagbädd / 2) Bäddsoffa / 3) Himmelssäng
+varc-0194 [Belysning] Var förekommer de äldsta ljuskronorna? | 0) I kyrkor / 1) I slott / 2) På teatrar / 3) På värdshus
+varc-0195 [I sovrummet] Vad kallas en högt belägen säng med stege, utan någon säng under? | 0) Loftsäng / 1) Våningssäng / 2) Himmelssäng / 3) Utdragssäng
+varc-0196 [Boende] Vad står förkortningen brf för? | 0) Byggnadsrådsförbund / 1) Bostadsrättsförening / 2) Bostadsförmedling / 3) Boendes riksförbund
+varc-0197 [Med posten] Vad kallas notisen som meddelar att ett paket finns att hämta? | 0) Kvittens / 1) Följesedel / 2) Fraktsedel / 3) Avi
+varc-0198 [Nordiska myndigheter] Vad heter Finlands socialförsäkringsmyndighet FPA på finska? | 0) Vero / 1) Kela / 2) Posti / 3) Alko
+varc-0199 [Hos tandläkaren] Vad heter den tandvård som drivs i offentlig regi av de svenska regionerna? | 0) Allmäntandvården / 1) Statstandvården / 2) Folktandvården / 3) Riksdental
+varc-0200 [Skatter] Vilket år deklarerade svenskarna sin inkomst för första gången? | 0) 1862 / 1) 1921 / 2) 1903 / 3) 1938
+varc-0201 [Badkläder] Vad är en badrock vanligtvis gjord av? | 0) Linne / 1) Sammet / 2) Frotté / 3) Siden
+varc-0202 [Handdukar] Vad kallas en stor badhandduk av frotté? | 0) Badfilt / 1) Badlakan / 2) Badduk / 3) Strandskynke
+varc-0203 [Nordiska kyrkor] Vad heter Danmarks evangelisk-lutherska statskyrka? | 0) Statskirken / 1) Rigskirken / 2) Folkekirken / 3) Kongekirken
+varc-0204 [Tvätt förr] Vad användes ett klappträ till förr? | 0) Att kavla deg / 1) Att slå mattor / 2) Att banka tvätten / 3) Att stryka tyg
+varc-0205 [Finlandssvenska] Vad kallas en napp ofta på finlandssvenska? | 0) Sutt / 1) Napsu / 2) Tuss / 3) Tutt
+varc-0206 [Frimärken] Vilken kung blev 1885 den första som porträtterades på ett svenskt frimärke? | 0) Karl XV / 1) Oscar II / 2) Oscar I / 3) Gustaf V
+varc-0207 [Tvätt förr] Vilket ålderdomligt ord för tvätt syftar särskilt på tvätt av sängkläder i uppvärmt vatten? | 0) Lut / 1) Mangel / 2) Skur / 3) Byk
+varc-0208 [Nappar] Vad kallas den napp som sitter på en nappflaska? | 0) Sugnapp / 1) Flasktutt / 2) Matnapp / 3) Dinapp
+varc-0209 [Flyttdags] Vilket datum var traditionellt fardag, då hyresavtal upphörde att gälla? | 0) 1 oktober / 1) 1 april / 2) 1 maj / 3) 1 juli
+varc-0210 [Dofter] Vilken av dessa doftprodukter innehåller lägst andel parfymolja? | 0) Eau de Toilette / 1) Eau de Parfum / 2) Parfymextrakt / 3) Eau de Cologne
+varc-0211 [Dofter] Vad kallades de klotformade metallbehållare för doftämnen som kunde hängas runt halsen? | 0) Potpurri / 1) Flakong / 2) Rökelsekar / 3) Pommander
+varc-0212 [Omsorg] Vem organiserar i första hand hemtjänsten för äldre i Sverige? | 0) Regionerna / 1) Försäkringskassan / 2) Kommunerna / 3) Svenska kyrkan
+varc-0213 [På toaletten] Vad använde många förr i stället för toalettpapper? | 0) Sågspån / 1) Sidor ur tidningar och kataloger / 2) Bomullsvadd / 3) Tvättlappar av ull
+varc-0214 [På kuvertet] Vad kallas ett kuvert med en genomskinlig ruta där adressen syns? | 0) Glaskuvert / 1) Fönsterkuvert / 2) Rutkuvert / 3) Adresskuvert
+varc-0215 [Skomode] Vad är enligt en vanlig definition ett säkert tecken på att ett skodon är en sandal? | 0) Man ser tårna / 1) Den saknar klack / 2) Den är av läder / 3) Den har spänne
+varc-0216 [Sängdags] Vad kallas en pyjamas i ett enda stycke? | 0) Nattskjorta / 1) Onepiece / 2) Negligé / 3) Morgonrock
+varc-0217 [Speglar] I vilken stad började man 1507 tillverka glasspeglar belagda med tenn och kvicksilver? | 0) Venedig / 1) Nürnberg / 2) Paris / 3) Antwerpen
+varc-0218 [Jeansens historia] Vems idé var egentligen nitarna på de första jeansen? | 0) Levi Strauss / 1) Henry David Lee / 2) Jacob Davis / 3) Calvin Klein
+varc-0219 [Utsmyckning] Vad symboliserar bindin, den färgade pricken i pannan, bland annat? | 0) Solen / 1) Det tredje ögat / 2) Månen / 3) Lotusblomman
+varc-0220 [Plaggets ursprung] Från vilket språk kommer ordet sarong? | 0) Malajiska / 1) Hindi / 2) Thailändska / 3) Tagalog
+varc-0221 [Skotskt] Ungefär hur mycket tyg går det åt till en kilt? | 0) Cirka 7 meter / 1) Cirka 2 meter / 2) Cirka 4 meter / 3) Cirka 12 meter
+varc-0222 [Bröllopsdagen] Vilken drottning bar år 1600 ett av de tidigaste exemplen på en vit brudklänning? | 0) Katarina av Medici / 1) Elisabet I / 2) Maria de Medici / 3) Anna av Österrike
+varc-0223 [Japanska bad] Hur varmt måste vattnet minst vara för att en källa ska få kallas onsen enligt japansk lag? | 0) 15 °C / 1) 25 °C / 2) 35 °C / 3) 42 °C
+varc-0224 [Skor] Vilket djurs skinn är ett typiskt material i traditionella mockasiner? | 0) Krokodil / 1) Säl / 2) Orm / 3) Hjort
+varc-0225 [Ytterkläder] Vilket folk bar ursprungligen den kapuschongförsedda manteln burnus? | 0) Beduinerna / 1) Berberna / 2) Perserna / 3) Kurderna
+varc-0226 [Tandvård] Vad var huvudingrediensen i det tandpulver som togs fram i Europa och Amerika omkring år 1700? | 0) Krita / 1) Natriumbikarbonat / 2) Salt / 3) Kol
+varc-0227 [I bastun] Vad kallas det att hälla en skvätt vatten på bastuaggregatets stenar? | 0) Att slå löv / 1) Att släcka ångan / 2) Att väcka bastun / 3) Att kasta bad
+varc-0228 [Hattar] Inom vilken sport var kepsen den självklara huvudbonaden under sportens storhetstid? | 0) Fotboll / 1) Bandy / 2) Cykling / 3) Ishockey
+varc-0229 [Badkultur] Vad kallades herravdelningen på ett turkiskt bad tidigare på svenska? | 0) Herrbad / 1) Sultanbad / 2) Pashasal / 3) Herrturk
+varc-0230 [Svenska frimärken] Vilken byggnad var motivet på det första svenska frimärket med en vy, 1903? | 0) Stockholms slott / 1) Uppsala domkyrka / 2) Posthuset / 3) Riksdagshuset
+varc-0231 [Begagnat] Vad kallas en loppmarknad i dagligt tal i Sverige? | 0) Loppis / 1) Lopptorg / 2) Bytis / 3) Prylis
+varc-0232 [Möbler] Vad kallas en förvaringsmöbel som huvudsakligen består av utdragbara lådor? | 0) Skänk / 1) Garderob / 2) Bokhylla / 3) Byrå
+varc-0233 [Vuxenstudier] Vad står förkortningen SFI för? | 0) Svensk folkhögskoleinstitution / 1) Studieförbundet för integration / 2) Statens fortbildningsinstitut / 3) Svenska för invandrare
+varc-0234 [Vuxenstudier] Vad kallas den kommunala vuxenutbildningen i Sverige i dagligt tal? | 0) Vuxgym / 1) Kombi / 2) Folkvux / 3) Komvux
+varc-0235 [Väntar barn] Vad står förkortningen MVC för? | 0) Mödravårdscentral / 1) Medicinsk vårdcentral / 2) Mödra- och vaccinationscentral / 3) Mottagning för vuxenhälsa
+varc-0236 [Folkbildning] Vad står förkortningen ABF för? | 0) Allmänna bildningsföreningen / 1) Arbetarnas bokförening / 2) Arbetarnas bildningsförbund / 3) Akademiska bildningsfonden
+varc-0237 [Pensionärer] Vad står förkortningen PRO för? | 0) Pensionsrådets organisation / 1) Pensionärernas riksorganisation / 2) Pensionärsrörelsens ombud / 3) Pensionärernas rättsombud
+varc-0238 [I garderoben] Vad kallas kanten som avslutar ärmen på en skjorta? | 0) Manschett / 1) Krage / 2) Ok / 3) Revär
+varc-0239 [Brev och kort] Vad kallas ett brevkort med en bild på ena sidan och plats för adress på den andra? | 0) Visitkort / 1) Kalenderblad / 2) Vykort / 3) Bokmärke
+varc-0240 [Mössor och hattar] Vad betyder namnet på den ryska pälsmössan usjanka ordagrant? | 0) Björnmössa / 1) Vintermössa / 2) Kosackmössa / 3) Öronlappsmössa
+varc-0241 [Telegram] Hur betalade man för ett telegram? | 0) Per minut / 1) Per gram / 2) Per ord / 3) Per mil
+varc-0242 [Telegram] Vad betyder ordet telegram, från grekiskan? | 0) Snabbt bud / 1) Elektriskt brev / 2) Kort meddelande / 3) Fjärran skrift
+varc-0243 [Badvanor] Var badade man förr ofta om hemmet saknade badkar? | 0) I diskhon / 1) I en regntunna / 2) I en badbalja / 3) I tvättstugans ho
+varc-0244 [Brev och kort] Vad kallas ett meddelande som läggs i en flaska och följer havsströmmarna? | 0) Flaskpost / 1) Sjöpost / 2) Vågbrev / 3) Havsbud
+varc-0245 [Brev och kort] Vad kallas ett brev som mottagaren uppmanas skicka kopior av vidare till flera personer? | 0) Cirkulär / 1) Kedjebrev / 2) Rundskrivelse / 3) Massbrev
+varc-0246 [Brev och kort] Vad kallas en person som man håller regelbunden brevkontakt med? | 0) Korrespondent / 1) Brevbärare / 2) Postombud / 3) Brevvän
+varc-0247 [Vid bordet] Vad heter ätpinnar på japanska? | 0) Hashi / 1) Kuaizi / 2) Jeokkarak / 3) Bento
+varc-0248 [Speglar] Vad speglade man sig i innan glasspeglarna kom? | 0) Polerat elfenben / 1) En bit svart vulkaniskt glas / 2) En skiva is / 3) Lackerat trä
+varc-0249 [Stickat] Vad blev polotröjan på 1920-talet, för den som ville vara formell utan slips? | 0) En antislipströja / 1) En smokingtröja / 2) En kontorströja / 3) En kavajtröja
+varc-0250 [Skor i vardagen] Vad kallas gymnastikskor ofta i dagligt tal? | 0) Springtofflor / 1) Gymnastikkängor / 2) Sporrskor / 3) Gympadojor

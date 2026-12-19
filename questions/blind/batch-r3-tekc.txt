@@ -1,0 +1,250 @@
+tekc-0001 [Lås och nycklar] Vad kallas verktyget som man kan använda för att öppna ett lås utan nyckel? | 0) Kolv / 1) Hasp / 2) Regel / 3) Dyrk
+tekc-0002 [Lås och nycklar] I vilket land fanns fallregellåset, en föregångare till cylinderlåset, redan omkring 2000 f.Kr.? | 0) Kina / 1) Egypten / 2) Grekland / 3) Persien
+tekc-0003 [Lås och nycklar] Vilken amerikansk uppfinnare förknippas med cylinderlåset från 1800-talet? | 0) Joseph Bramah / 1) Jeremiah Chubb / 2) Linus Yale / 3) Elisha Otis
+tekc-0004 [Lås och nycklar] Vad kallas tillhållarlåset, som ofta sitter som extra lås på ytterdörrar, även i vardagligt tal? | 0) Väktarlås / 1) Fängelselås / 2) Kassalås / 3) Polislås
+tekc-0005 [Lås och nycklar] Vad sägs ha gett Emil Henriksson idén till det finska Abloylåset 1907? | 0) Ett kassaskåps vred / 1) Ett fickurs urverk / 2) En cykels frihjulsnav / 3) Räknemaskinernas roterande hjul
+tekc-0006 [Lås och nycklar] Vad kallas de utskjutande delarna på en nyckel, som gör att den kan vrida om låset? | 0) Kammar / 1) Ax / 2) Tänder / 3) Taggar
+tekc-0007 [Blixtlåset] Vilken amerikansk symaskinskonstruktör tog redan 1851 patent på ett tidigt blixtlås? | 0) Isaac Singer / 1) Whitcomb Judson / 2) Elias Howe / 3) Walter Hunt
+tekc-0008 [Blixtlåset] Vad kallas den del av ett blixtlås som dras mellan de två raderna av häktor? | 0) Spärr / 1) Släde / 2) Kugge / 3) Löpare
+tekc-0009 [Blixtlåset] Vid vilket svenskt bruk började man tillverka blixtlås år 1931? | 0) Gysinge bruk / 1) Huskvarna bruk / 2) Gusums bruk / 3) Bruzaholms bruk
+tekc-0010 [Blixtlåset] Vad kom Gideon Sundbäck på som gjorde blixtlåsen mycket enklare att tillverka? | 0) Att gjuta häktorna i plast / 1) Att ge löparen två dragflikar / 2) Att ersätta häktorna med spiralfjädrar / 3) Att stansa ut häktorna och klämma fast dem på tygband
+tekc-0011 [Batterier] Vad kallas ett batteri som är avsett att laddas upp igen? | 0) Kondensator / 1) Ackumulator / 2) Transformator / 3) Generator
+tekc-0012 [Batterier] Vilken metall, i form av pulver, utgör minuspolen i ett vanligt alkaliskt batteri? | 0) Zink / 1) Litium / 2) Nickel / 3) Kadmium
+tekc-0013 [Batterier] Vilken svensk uppfann nickel-kadmiumackumulatorn år 1899? | 0) Waldemar Jungner / 1) Gustaf Dalén / 2) Jonas Wenström / 3) Baltzar von Platen
+tekc-0014 [Batterier] Vad kallas det när ett NiCd-batteri tappar kapacitet för att det upprepade gånger laddas innan det är urladdat? | 0) Självurladdning / 1) Termisk rusning / 2) Minneseffekten / 3) Polvändning
+tekc-0015 [Batterier] Hur många seriekopplade celler finns i ett vanligt 12-voltsbilbatteri av blytyp? | 0) Tre / 1) Sex / 2) Fyra / 3) Åtta
+tekc-0016 [Batterier] Vilken fransman uppfann blyackumulatorn år 1859? | 0) Georges Leclanché / 1) Gaston Planté / 2) André-Marie Ampère / 3) Henri Becquerel
+tekc-0017 [Ström i fickan] Vad anger de två första siffrorna i knappcellsbeteckningen CR2025? | 0) Höjden / 1) Spänningen / 2) Diametern / 3) Kapaciteten
+tekc-0018 [Ström i fickan] Hur aktiveras en zink-luft-knappcell till en hörapparat? | 0) Man skakar den / 1) Man drar bort en plastfilm / 2) Man värmer den i handen / 3) Man trycker på polen
+tekc-0019 [Ström i fickan] Vilken spänning har ett vanligt torrbatteri med en enda cell, som ett AA-batteri? | 0) Cirka 3 volt / 1) Cirka 1,5 volt / 2) Cirka 4,5 volt / 3) Cirka 9 volt
+tekc-0020 [Lampor och ljus] Vilken sorts strålning skapas först inne i ett lysrör, innan lyspulvret gör om den till synligt ljus? | 0) Ultraviolett strålning / 1) Infraröd strålning / 2) Röntgenstrålning / 3) Mikrovågor
+tekc-0021 [Lampor och ljus] I vilken enhet anges en lampas färgtemperatur, där 2 700 motsvarar varmt glödljus? | 0) Lumen / 1) Kelvin / 2) Lux / 3) Candela
+tekc-0022 [Lampor och ljus] Varför håller glödtråden i en halogenlampa längre än i en vanlig glödlampa? | 0) Glödtråden är gjord av kol / 1) Lampan är fylld med vakuum / 2) Förångade atomer återgår till glödtråden / 3) Glödtråden blir mindre varm
+tekc-0023 [Lampor och ljus] Vad kallades det lilla böjda lysröret med skruvsockel när det marknadsfördes brett? | 0) Halogenlampa / 1) Glimlampa / 2) Lågenergilampa / 3) Ljusrör
+tekc-0024 [Lampor och ljus] Vad ändrade man på för att justera ljusstyrkan i en fotogenlampa? | 0) Glasets tjocklek / 1) Skärmens vinkel / 2) Oljehusets storlek / 3) Vekens höjd
+tekc-0025 [Lampor och ljus] Vilken österrikare fick 1885 patent på glödstrumpan, som gjorde gasljuset mycket starkare? | 0) Robert Bunsen / 1) Carl Auer von Welsbach / 2) Werner von Siemens / 3) Carl Bosch
+tekc-0026 [Ljuskällor] Vilken gas brinner med kraftig vit låga i en karbidlampa? | 0) Metan / 1) Propan / 2) Vätgas / 3) Acetylen
+tekc-0027 [Verktygslådan] Efter vem har den vanliga krysspårsskruven phillipsskruv fått sitt namn? | 0) Henry Phillips / 1) Gerard Philips / 2) Arthur Phillip / 3) Philip Morris
+tekc-0028 [Verktygslådan] Vilken är den äldsta typen av skruvhuvud bland dessa? | 0) Krysspårsskruv / 1) Torxskruv / 2) Insexskruv / 3) Spårskruv
+tekc-0029 [Verktygslådan] Vad kallas de utbytbara spetsarna till en skruvmejsel eller skruvdragare? | 0) Bits / 1) Hylsor / 2) Nibbar / 3) Klingor
+tekc-0030 [Skruvar och spik] Vilken form har försänkningen i huvudet på en torxskruv? | 0) Ett kryss med fyra armar / 1) En sexkant / 2) En kvadrat / 3) Stjärnformig med sex uddar
+tekc-0031 [Skruvar och spik] Vilket engelskt ord anspelar skruvsystemet Torx namn på? | 0) Torch / 1) Torque / 2) Tornado / 3) Torso
+tekc-0032 [Verktygslådan] Vad kallas en riktigt tung hammare? | 0) Slägga / 1) Klubba / 2) Hejare / 3) Mejsel
+tekc-0033 [Verktygslådan] Vad kallas den kluvna delen av en snickarhammare som används för att dra ut spik? | 0) Ban / 1) Klo / 2) Pen / 3) Kil
+tekc-0034 [Verktygslådan] Vilket utländskt träslag anses vara det bästa till hammarskaft? | 0) Teak / 1) Mahogny / 2) Hickory / 3) Balsa
+tekc-0035 [Skruvar och spik] Vad kallas den träplugg som förr användes i stället för spik vid timring och båtbygge? | 0) Dymling / 1) Tapp / 2) Kil / 3) Sprint
+tekc-0036 [Snickarboden] Vad kallas en kofot också? | 0) Stämjärn / 1) Huggjärn / 2) Bräckjärn / 3) Spett
+tekc-0037 [Elverktyg] I vilken tysk stad tillverkade Wilhelm Fein en av de första elektriska borrmaskinerna 1895? | 0) München / 1) Essen / 2) Stuttgart / 3) Solingen
+tekc-0038 [Tvättstugan] Vad kallas det när tvättmaskinens trumma snurrar mycket fort för att pressa ut vattnet ur kläderna? | 0) Sköljning / 1) Tumling / 2) Mangling / 3) Centrifugering
+tekc-0039 [Vitvaror] Ungefär hur lång tid tar det för en storköksdiskmaskin att diska en back med disk? | 0) Cirka 5 minuter / 1) Cirka 20 minuter / 2) Cirka en timme / 3) Cirka 30 sekunder
+tekc-0040 [Vitvaror] Vad gjorde användaren av den diskmaskin som Joel Houghton patenterade 1850? | 0) Trampade på en pedal / 1) Drog i en kedja / 2) Vevade för att spruta vatten på disken / 3) Pumpade med en hävstång
+tekc-0041 [Strykning] Vad var de strykjärn som nämns i Kina redan på 300-talet fyllda med? | 0) Varmt vatten / 1) Heta stenar / 2) Glödande träkol / 3) Het sand
+tekc-0042 [Strykning] Vilket år kom ångstrykjärnet, två år efter termostatstrykjärnet? | 0) 1896 / 1) 1946 / 2) 1966 / 3) 1926
+tekc-0043 [Strykning] I vilken sörmländsk ort finns ett museum helt ägnat åt strykjärn? | 0) Malmköping / 1) Mariefred / 2) Gnesta / 3) Trosa
+tekc-0044 [I köket] Vad heter komponenten som alstrar mikrovågorna i en mikrovågsugn? | 0) Magnetron / 1) Transistor / 2) Kompressor / 3) Termostat
+tekc-0045 [I köket] I vilken svensk stad tillverkade Philips mikrovågsugnar fram till 2014? | 0) Jönköping / 1) Västerås / 2) Motala / 3) Norrköping
+tekc-0046 [Kyl och frys] Vilket köldmedium, med kokpunkten -11,7 grader, används i de flesta moderna kylskåp? | 0) Ammoniak / 1) Isobutan / 2) Freon / 3) Koldioxid
+tekc-0047 [Kyl och frys] Vilken temperatur rekommenderas i ett vanligt kylskåp? | 0) 4–5 °C / 1) 0–1 °C / 2) 8–10 °C / 3) 12–14 °C
+tekc-0048 [Kyl och frys] Vilken temperatur rekommenderas i frysen för långtidsförvaring av mat? | 0) -4 °C eller kallare / 1) -18 °C eller kallare / 2) -8 °C eller kallare / 3) -40 °C eller kallare
+tekc-0049 [Tvättstugan] I vilket land finns en tradition med torkskåp även för disk? | 0) Norge / 1) Danmark / 2) Island / 3) Finland
+tekc-0050 [I köket] Vilken färg har lågan på en gasspis där gasen blandas med luft innan den antänds? | 0) Gul / 1) Orange / 2) Vit / 3) Blå
+tekc-0051 [I köket] Vilken sorts spis infördes i hemmen vid 1800-talets mitt och revolutionerade matlagningen? | 0) Vedspisen / 1) Gasspisen / 2) Elspisen / 3) Fotogenköket
+tekc-0052 [Kaffe och te] Ungefär vilket tryck arbetar en espressomaskin med, jämfört med mokabryggarens 1,5–2 bar? | 0) 3 bar / 1) 30 bar / 2) 90 bar / 3) 9 bar
+tekc-0053 [Kaffe och te] Vilken italienare utvecklade 1945 den kolvdrivna espressomaskinen med hävstång? | 0) Alfonso Bialetti / 1) Luigi Bezzera / 2) Enrico Piaggio / 3) Achille Gaggia
+tekc-0054 [I badrummet] Efter vad har hårfönen fått sitt namn? | 0) En tysk uppfinnare / 1) En grekisk vindgud / 2) En varm fallvind / 3) Fläktens ljud
+tekc-0055 [Elcentralen] Vad händer med den tunna tråden i en traditionell säkring när strömmen blir för stor? | 0) Den blir magnetisk / 1) Den börjar glöda varaktigt / 2) Den smälter av / 3) Den drar ihop sig
+tekc-0056 [Elcentralen] Vad brukar falla ner i änden av en propp när säkringen har löst ut? | 0) En liten färgad bricka / 1) En liten fjäder / 2) En glaskula / 3) Ett metallstift
+tekc-0057 [Elcentralen] Vad jämför en jordfelsbrytare för att avgöra om den ska bryta strömmen? | 0) Spänningen före och efter elmätaren / 1) Temperaturen i ledningarna / 2) Strömmen i fasen och i neutralledaren / 3) Effekten i olika rum
+tekc-0058 [Elcentralen] Vilken färg har skyddsjordsledare enligt internationell standard? | 0) Blå / 1) Grön och gul / 2) Brun / 3) Svart och vit
+tekc-0059 [Stickkontakter] Vad fick Philip Labre idén till 1928, när en katt hade dragit ur kontakten till en fläkt? | 0) Jordfelsbrytaren / 1) Den automatiska säkringen / 2) Strömbrytaren med vippa / 3) Ett jordstift i stickkontakten
+tekc-0060 [Stickkontakter] Vad kallas ett kontaktdon med hål, hylsor, som ett vägguttag? | 0) Hankontaktdon / 1) Honkontaktdon / 2) Skarvdon / 3) Grenuttag
+tekc-0061 [Ljuskällor] Vad var den första ficklampan från 1898 egentligen tänkt att användas till? | 0) Att lysa upp gruvgångar / 1) Att fungera som cykellampa / 2) Att signalera mellan båtar / 3) Att belysa krukväxter
+tekc-0062 [Ljuskällor] Vad är det som stiger och sjunker i en lavalampa när den värms upp? | 0) Olja / 1) Sand / 2) Gelatin / 3) Vax
+tekc-0063 [Ljuskällor] Vilken engelsman uppfann lavalampan, som lanserades 1963? | 0) James Dyson / 1) Clive Sinclair / 2) Edward Craven-Walker / 3) Trevor Baylis
+tekc-0064 [Ljuskällor] Ungefär hur mycket energi drar en lysdiodlampa jämfört med en vanlig glödlampa? | 0) En tiondel / 1) Hälften / 2) En fjärdedel / 3) En hundradel
+tekc-0065 [Ljuskällor] Vad skulle hända med glödtråden om glödlampans kolv innehöll syrgas? | 0) Den skulle lysa starkare / 1) Den skulle byta färg / 2) Den skulle smälta glaset / 3) Den skulle brinna upp direkt
+tekc-0066 [Belysning] Av vilket material var glödtråden i den lampa som Edison fick patent på 1880 och som höll över 1 200 timmar? | 0) Förkolnad bambu / 1) Platina / 2) Volfram / 3) Koppar
+tekc-0067 [Belysning] Från vilket land kom företaget Tungsram, som först marknadsförde lampor med volframtråd 1905? | 0) Sverige / 1) Nederländerna / 2) Österrike / 3) Ungern
+tekc-0068 [Mätinstrument] Ungefär vid vilken temperatur slutar en kvicksilvertermometer att fungera, eftersom kvicksilvret fryser? | 0) −38 °C / 1) −8 °C / 2) −18 °C / 3) −78 °C
+tekc-0069 [Brandskydd] Vilken bokstav betecknar brandklassen för bränder i matfett och matolja? | 0) A / 1) C / 2) E / 3) F
+tekc-0070 [Brandskydd] Av vilket material är en brandfilt oftast gjord? | 0) Glasfiber / 1) Ull / 2) Bomull / 3) Linne
+tekc-0071 [Brandskydd] Vad sitter ofta i ett sprinklerhuvud och spricker när det blir tillräckligt varmt? | 0) En gummipropp / 1) En vaxkula / 2) En säkring / 3) En glasampull med vätska
+tekc-0072 [Brandskydd] Vid ungefär vilken temperatur löser ett vanligt sprinklerhuvud ut? | 0) 38 °C / 1) 108 °C / 2) 148 °C / 3) 68 °C
+tekc-0073 [I badrummet] Vad kan termostaten i en duschblandare bestå av, som öppnar och stänger när den utvidgar sig? | 0) En kvicksilverdroppe / 1) En gummiboll / 2) En glasfjäder / 3) En vaxpropp
+tekc-0074 [Byggmaterial] Vilken bergart är portlandcement vanligtvis gjort av? | 0) Granit / 1) Kalksten / 2) Sandsten / 3) Skiffer
+tekc-0075 [Byggmaterial] Vilken metall tillsätts som pulver när man tillverkar gasbetong, så att materialet blir poröst? | 0) Zink / 1) Aluminium / 2) Järn / 3) Magnesium
+tekc-0076 [Byggmaterial] Vad kallade tillverkaren Yxhult sin lättbetong? | 0) Siporex / 1) Leca / 2) Ytong / 3) Gyproc
+tekc-0077 [Byggmaterial] Vad är en gipsskiva klädd med på båda sidorna? | 0) Plast / 1) Papp / 2) Aluminiumfolie / 3) Glasfiberväv
+tekc-0078 [Isolering] Vilka är de två huvudtyperna av mineralull? | 0) Stenull och träull / 1) Glasull och fårull / 2) Cellulosaull och stenull / 3) Glasull och stenull
+tekc-0079 [Isolering] Varför isolerar mineralull så bra mot värme? | 0) Den reflekterar värmestrålning / 1) Den suger upp fukt / 2) Den håller luften stilla / 3) Den innehåller en vakuumkammare
+tekc-0080 [Murning] Vilken blandning är vanlig i murbruk? | 0) Tre delar cement och en del sand / 1) En del cement och en del sand / 2) En del cement och tio delar sand / 3) En del cement och tre delar sand
+tekc-0081 [Fönster] Vilka gaser fyller man i regel moderna isolerglasrutor med? | 0) Helium eller väte / 1) Argon eller krypton / 2) Kväve eller syre / 3) Koldioxid eller metan
+tekc-0082 [Fönster] Hur märker man att en förseglad isolerruta har blivit otät? | 0) Glaset blir matt på utsidan / 1) Det bildas kondens mellan glasen / 2) Rutan börjar vibrera / 3) Glaset spricker i ett nät
+tekc-0083 [Fönster] På vad får glasmassan flyta när planglas tillverkas med floatglasmetoden? | 0) Smält bly / 1) Kallt vatten / 2) Flytande kvicksilver / 3) Smält tenn
+tekc-0084 [Skivmaterial] Vad är en spånskiva gjord av? | 0) Tunna fanér lagda korsvis / 1) Pappersmassa och gips / 2) Kutterspån och lim / 3) Sågspån och cement
+tekc-0085 [Skivmaterial] Vad står förkortningen MDF för, som i MDF-skiva? | 0) Multi Dimensional Frame / 1) Modular Dry Fibre / 2) Medium Density Fibreboard / 3) Mineral Dust Filler
+tekc-0086 [Byggmaterial] I vilket land började korslimmat trä, KL-trä, massproduceras på 1980-talet? | 0) Österrike / 1) Sverige / 2) Kanada / 3) Japan
+tekc-0087 [Husfärger] Varifrån måste pigmentet komma för att en färg ska få kallas Falu rödfärg? | 0) Dalälven / 1) Falu koppargruva / 2) Bergslagens järnbruk / 3) Siljans kalkbrott
+tekc-0088 [Legeringar] Vilka två metaller består mässing av? | 0) Koppar och zink / 1) Koppar och tenn / 2) Järn och nickel / 3) Tenn och bly
+tekc-0089 [Legeringar] Vad kallades mässing förr ibland, eftersom den kunde förväxlas med guld? | 0) Fattigmansguld / 1) Kattguld / 2) Narrguld / 3) Bondesilver
+tekc-0090 [Legeringar] Vilken metall blandas vanligen med koppar för att få brons? | 0) Zink / 1) Järn / 2) Tenn / 3) Silver
+tekc-0091 [Skruvar och spik] Hur många sidor har en vanlig mutter utvändigt? | 0) Sex / 1) Fyra / 2) Fem / 3) Åtta
+tekc-0092 [Skruvar och spik] Vad kallas en mutter som är gjord för att dras åt med fingrarna? | 0) Kupolmutter / 1) Vingmutter / 2) Hylsmutter / 3) Låsmutter
+tekc-0093 [Snickarboden] Vilket verktyg sitter ofta på arbetsbänken och håller fast ett arbetsstycke medan man bearbetar det? | 0) Städ / 1) Skruvstycke / 2) Tving / 3) Hyvelbänk
+tekc-0094 [Elverktyg] Vilket elverktyg med en snabbt roterande skiva används för att slipa och kapa metall och sten? | 0) Vinkelslip / 1) Sticksåg / 2) Bandslip / 3) Fräs
+tekc-0095 [Hemma hos] Vad kallas beslaget som gör att en dörr kan svänga i förhållande till karmen? | 0) Låskista / 1) Dörrstopp / 2) Gångjärn / 3) Slutbleck
+tekc-0096 [Textilier] Vilket varumärke för elastan har blivit ett vardagsord för töjbart tyg? | 0) Gore-Tex / 1) Nylon / 2) Lycra / 3) Kevlar
+tekc-0097 [Naturmaterial] Vad är naturkork tillverkat av? | 0) Pressat sågspån / 1) Korkekens bark / 2) Torkad svamp / 3) Balsaträ
+tekc-0098 [Plast] Vad kallas plaster som inte kan smältas om utan att strukturen förstörs? | 0) Härdplaster / 1) Termoplaster / 2) Bioplaster / 3) Elastomerer
+tekc-0099 [Tvättstugan] Vilken sorts torktumlare samlar vattnet i en tank i stället för att kopplas till ventilationen? | 0) Frånluftstumlare / 1) Centrifugtumlare / 2) Ångtumlare / 3) Kondenstumlare
+tekc-0100 [Maskinelement] Vad händer med varvtalet när ett litet kugghjul driver ett större? | 0) Det blir lägre / 1) Det blir högre / 2) Det förblir detsamma / 3) Det fördubblas alltid
+tekc-0101 [Mätinstrument] Vilken mätning kräver att en analog multimeter har ett batteri? | 0) Mätning av spänning / 1) Mätning av ström / 2) Mätning av växelspänning / 3) Mätning av resistans
+tekc-0102 [Taket] Vilka byggnader fick först taktegel i Norden, före 1100-talets slut? | 0) Borgar / 1) Bondgårdar / 2) Hamnmagasin / 3) Klosterbyggnader
+tekc-0103 [Uppvärmning] Ungefär hur djupa är borrhålen för bergvärme till ett vanligt enfamiljshus? | 0) 5–10 meter / 1) 20–40 meter / 2) 500–1 000 meter / 3) 90–200 meter
+tekc-0104 [Uppvärmning] Vad gör en solfångare, till skillnad från en solcell? | 0) Gör el av solljuset / 1) Lagrar ljus i batterier / 2) Tar tillvara solens värme / 3) Speglar in ljus i huset
+tekc-0105 [Uppvärmning] Ungefär hur hög kan värmefaktorn, den skenbara verkningsgraden, bli i en värmepump? | 0) 50 procent / 1) 100 procent / 2) 5 000 procent / 3) 500 procent
+tekc-0106 [Tejp och lim] Vilket yrke hade Horace Day, som tog fram den första tejpen 1845? | 0) Bokbindare / 1) Tapetserare / 2) Kirurg / 3) Boktryckare
+tekc-0107 [Tejp och lim] Vilket material används ofta för att täta fogar, eftersom det är mjukt innan det härdar och stöter bort vatten? | 0) Bakelit / 1) Silikon / 2) Kitt av krita / 3) Bivax
+tekc-0108 [Plast] Vilket är det vanligaste materialet i skrov till fritidsbåtar? | 0) Aluminium / 1) Kolfiber / 2) Mahogny / 3) Glasfiberarmerad plast
+tekc-0109 [Plast] Vad står förkortningen PVC för? | 0) Polyvätekarbonat / 1) Polyvinylklorid / 2) Polyetenkopolymer / 3) Plastvinylcellulosa
+tekc-0110 [Gummi] Vad fästs ofta under skåran i barken för att samla upp gummivätskan från gummiträd? | 0) Ett bananblad / 1) Ett halvt kokosnötskal / 2) Ett bamburör / 3) En lerkruka
+tekc-0111 [Gummi] Vilket företag äger varumärket Neoprene för syntetiskt gummi, först sålt som Duprene? | 0) Goodyear / 1) DuPont / 2) Michelin / 3) Bayer
+tekc-0112 [I köket] Varför har aluminiumfolie en blank och en matt sida? | 0) Den valsas ut två lager i taget / 1) Den blanka sidan är lackerad / 2) Den matta sidan har en plastfilm / 3) Den matta sidan har oxiderats för att tåla värme
+tekc-0113 [I köket] Vilken tunn metallfolie har aluminiumfolien nästan helt ersatt? | 0) Stanniol / 1) Bladguld / 2) Bleck / 3) Zinkfolie
+tekc-0114 [Köksmaskiner] Vilken syra kan pappersmassan köras igenom när bakplåtspapper tillverkas? | 0) Svavelsyra / 1) Ättiksyra / 2) Citronsyra / 3) Myrsyra
+tekc-0115 [Hemma hos] Vilken hushållsapparat bygger på samma princip som en kondensationsavfuktare? | 0) Dammsugaren / 1) Mikrovågsugnen / 2) Kylskåpet / 3) Strykjärnet
+tekc-0116 [Belysning] Vilken amerikan konstruerade 1959 en dimmer för att variera ljusstyrkan i belysning? | 0) Les Paul / 1) Joe Spira / 2) Joseph Engelberger / 3) Robert Moog
+tekc-0117 [Snickarboden] Vad kallas medlet som används vid lödning för att förhindra oxidering och få lodet att flyta? | 0) Fluss / 1) Slagg / 2) Patina / 3) Glödskal
+tekc-0118 [Köksmaskiner] Vad användes elvispen till när den var ny i USA i början av 1900-talet? | 0) Att blanda milkshake i glassbarer / 1) Att vispa grädde på bagerier / 2) Att röra om färg i målarfabriker / 3) Att blanda smet i pannkaksrestauranger
+tekc-0119 [Köksmaskiner] Hur roterar de två visparna på en vanlig elvisp i förhållande till varandra? | 0) Åt motsatta håll / 1) Åt samma håll / 2) Turvis, en i taget / 3) Bara den ena roterar
+tekc-0120 [Köksmaskiner] Vilken form har våfflorna från ett traditionellt svenskt våffeljärn? | 0) Hjärtformade / 1) Fyrkantiga / 2) Stjärnformade / 3) Sexkantiga
+tekc-0121 [Köksmaskiner] Vad gör en elektrisk riskokare automatiskt när riset är färdigt? | 0) Stänger av och piper i en minut / 1) Häller av vattnet / 2) Börjar ångkoka i stället / 3) Slår över till varmhållning
+tekc-0122 [Brandskydd] Varför sätts brandvarnare i allmänhet upp i taket? | 0) Röken stiger uppåt / 1) Där når inte barn dem / 2) Ljudet hörs bäst därifrån / 3) Elen dras i taket
+tekc-0123 [Gasol och gas] Vilka gaser består gasol främst av? | 0) Propan och butan / 1) Metan och etan / 2) Väte och kväve / 3) Acetylen och syre
+tekc-0124 [I badrummet] Vilka bakterier vill man förhindra genom att hålla varmvattenberedaren på omkring 60 grader? | 0) Salmonellabakterier / 1) Legionellabakterier / 2) Kolibakterier / 3) Stafylokocker
+tekc-0125 [Hemma hos] Vad fungerar en karuselldörr också som, vilket är praktiskt vid entréer till varuhus? | 0) Ett brandlarm / 1) En luftsluss / 2) En metalldetektor / 3) En räknare av besökare
+tekc-0126 [Tvättstugan] Vilken religiös grupp i USA anses ha uppfunnit den första klädnypan på 1800-talet? | 0) Amish / 1) Mormoner / 2) Mennoniter / 3) Shakers
+tekc-0127 [Sågar] Vilken typ av såg har en rund, roterande sågklinga? | 0) Sticksåg / 1) Bandsåg / 2) Fogsvans / 3) Cirkelsåg
+tekc-0128 [Sågar] Vad består sågbladet i en bandsåg av? | 0) En rund klinga med tänder / 1) Ett ändlöst stålband med tänder / 2) En kedja med skär / 3) En tunn ståltråd med diamanter
+tekc-0129 [Snickarboden] Vad gäller för kornen på ett slippapper? | 0) Större korn ger finare slipning / 1) Kornstorleken påverkar bara färgen / 2) Större korn ger grövre slipning / 3) Mindre korn ger grövre slipning
+tekc-0130 [Snickarboden] Vilka mineral är det som kallas sand i riktigt sandpapper? | 0) Kvarts eller flinta / 1) Granit eller gnejs / 2) Kalk eller krita / 3) Glimmer eller fältspat
+tekc-0131 [Snickarboden] Vilket verktyg använder man för att dra åt till exempel bultarna i bilens topplock exakt lagom hårt? | 0) Skiftnyckel / 1) Momentnyckel / 2) Polygrip / 3) Rörtång
+tekc-0132 [Verkstaden] Vilken form har tappen som hylsorna fästs på i en hylsnyckelsats? | 0) Sexkantig / 1) Fyrkantig / 2) Rund / 3) Trekantig
+tekc-0133 [Verkstaden] Vad gör man med en gängtapp? | 0) Drar ut trasiga skruvar / 1) Mäter gängans stigning / 2) Försänker skruvhål / 3) Skär gängor inne i ett hål
+tekc-0134 [Metaller] Ungefär hur mycket kol innehåller gjutjärn? | 0) 0,1–0,5 procent / 1) 10–15 procent / 2) 2–4 procent / 3) 25–30 procent
+tekc-0135 [Metaller] I vilket land framställde man gjutjärn redan omkring 500 f.Kr.? | 0) Egypten / 1) Grekland / 2) Kina / 3) Indien
+tekc-0136 [Eldstaden] Vad kallas det när sotlagret på insidan av en skorsten tar eld? | 0) Flamslag / 1) Soteld / 2) Övertändning / 3) Glödbrand
+tekc-0137 [Eldstaden] Vad kallas luckan i rökkanalen som stängs när kaminen inte används, så att varmluften inte försvinner? | 0) Ventil / 1) Rist / 2) Spjäll / 3) Lucka
+tekc-0138 [Eldstaden] Hur skiljer sig en kamin av metall från en kakelugn när det gäller värmen? | 0) Den värmer snabbt men håller inte värmen länge / 1) Den värmer långsamt men håller värmen i ett dygn / 2) Den ger bara strålningsvärme / 3) Den kräver ingen skorsten
+tekc-0139 [Eldstaden] Vad kallas det när skorstenen drar förbränningsluft till eldstaden utan fläkt? | 0) Bakdrag / 1) Tvångsdrag / 2) Självdrag / 3) Korsdrag
+tekc-0140 [Köksmaskiner] Vad gör att en varmluftsugn ger jämnare värme än en vanlig ugn? | 0) Ett extra värmeelement i dörren / 1) Väggar av gjutjärn / 2) En ånggenerator / 3) En fläkt som cirkulerar luften
+tekc-0141 [Grillen] Vad styr man med spjället nedtill på en kolgrill? | 0) Hur mycket syre som kommer in / 1) Hur högt gallret sitter / 2) Hur mycket rök som bildas av fettet / 3) Hur mycket kol som faller ned
+tekc-0142 [Uppvärmning] Vilka tre typer av golvvärme finns? | 0) Ångburen, gasburen och elektrisk / 1) Vattenburen, oljeburen och solburen / 2) Elektrisk, magnetisk och kemisk / 3) Luftburen, vattenburen och elektrisk
+tekc-0143 [I badrummet] Hur laddas de flesta eltandborstar utan att några metallkontakter behöver mötas? | 0) Med elektromagnetisk induktion / 1) Med solceller i handtaget / 2) Med en vev i laddaren / 3) Med statisk elektricitet
+tekc-0144 [I badrummet] Vilket företag stod bakom rakapparaten Philishave med roterande rakblad? | 0) Philips / 1) Braun / 2) Remington / 3) Gillette
+tekc-0145 [Hjälpmedel] Vem uppfann rullatorn år 1978? | 0) Eva Ekeblad / 1) Märta Måås-Fjetterström / 2) Elsa Brändström / 3) Aina Wifalk
+tekc-0146 [I badrummet] Vad kallas torrtoaletten där avfallet bryts ned av mikroorganismer till kompost? | 0) Utedass / 1) Vakuumtoalett / 2) Mulltoalett / 3) Förbränningstoalett
+tekc-0147 [Plast] Vad betyder grekiskans plastikos, som gett plasten dess namn? | 0) Konstgjord / 1) Formbar / 2) Genomskinlig / 3) Hållbar
+tekc-0148 [Plast] Vad kallas de små molekyler som binds ihop till plastens långa polymerkedjor? | 0) Isotoper / 1) Enzymer / 2) Monomerer / 3) Kristaller
+tekc-0149 [Papper] Från vilka träd får man de längsta pappersfibrerna? | 0) Lövträd / 1) Bambu / 2) Halm / 3) Barrträd
+tekc-0150 [Papper] Hur länge ska svenskt godkänt arkivpapper minst hålla? | 0) 25 år / 1) 100 år / 2) 50 år / 3) 1 000 år
+tekc-0151 [Verkstaden] Vad kallas veterinärernas måttband som räknar om magens omkrets till djurets vikt? | 0) Vågband / 1) Bukband / 2) Viktband / 3) Hullmått
+tekc-0152 [Verkstaden] Vilket verktyg med rakt eller skålformat metallskär används för att hugga loss bitar ur trä? | 0) Hyvel / 1) Rasp / 2) Syl / 3) Stämjärn
+tekc-0153 [Tejp och lim] Vilket slags lim är fast i rumstemperatur och smälts i en limpistol? | 0) Kontaktlim / 1) Trälim / 2) Smältlim / 3) Superlim
+tekc-0154 [Vatten i huset] Vad gör en hydrofor i ett hus med egen brunn? | 0) Värmer upp tappvattnet / 1) Renar vattnet från järn / 2) Mäter vattenförbrukningen / 3) Håller ett förråd av vatten under tryck
+tekc-0155 [Textilier] Vilket material är fleece nästan alltid tillverkat av? | 0) Polyester / 1) Nylon / 2) Akryl / 3) Polypropen
+tekc-0156 [Textilier] Vilka förbrukade förpackningar kan malas ned, smältas och spinnas till fleece? | 0) Mjölkkartonger / 1) Aluminiumburkar / 2) PET-flaskor / 3) Glasburkar
+tekc-0157 [Förpackningar] Vad betyder tyskans Welle, som har gett wellpappen dess namn? | 0) Våg / 1) Vägg / 2) Lager / 3) Låda
+tekc-0158 [Färg och lack] Vilken är den enda absolut nödvändiga beståndsdelen i målarfärg? | 0) Bindemedlet / 1) Pigmentet / 2) Lösningsmedlet / 3) Torkmedlet
+tekc-0159 [Kakel och klinker] Vilka plattor tål frost bäst? | 0) Kakel / 1) Gipsplattor / 2) Mosaik av glas / 3) Klinker
+tekc-0160 [Golv] Vad är det mönsterskikt som får ett laminatgolv att likna trä? | 0) Ett tunt träfanér / 1) Ett lager tryckt kork / 2) Ett fotografiskt papper / 3) Ett ingjutet tygstycke
+tekc-0161 [Golv] Vad kallas ett trägolv som ursprungligen lades av massiva stavar, ofta i mönster? | 0) Parkettgolv / 1) Laminatgolv / 2) Plankgolv / 3) Linoleumgolv
+tekc-0162 [Byggmaterial] Vad kallas de vågräta delarna av en I-balk? | 0) Liv / 1) Flänsar / 2) Sparrar / 3) Reglar
+tekc-0163 [Vägbygge] Vilket bindemedel håller ihop stenmaterialet i asfalt? | 0) Cement / 1) Kalk / 2) Bitumen / 3) Lera
+tekc-0164 [Låst och reglat] Vilken sorts cykellås liknar ett stort hänglås och hör till de säkraste? | 0) Vajerlås / 1) Bygellås / 2) Slanglås / 3) Ramlås
+tekc-0165 [Städning] Var hamnar dammet i en vanlig dammsugare? | 0) I slangen / 1) I motorn / 2) I en dammsugarpåse / 3) I munstycket
+tekc-0166 [Kyl och frys] Vad kallas det när isen som bildats inne i ett kylskåp smälts bort? | 0) Avfrostning / 1) Avfuktning / 2) Avkalkning / 3) Avluftning
+tekc-0167 [Vitvaror] Ungefär hur lång tid tar ett vanligt diskprogram i en diskmaskin för hemmet? | 0) 10–15 minuter / 1) 2–3 timmar / 2) 30–40 minuter / 3) 5–6 timmar
+tekc-0168 [Spis och ugn] Vad heter apparaten över spisen som suger ut matos? | 0) Köksfläkt / 1) Spjäll / 2) Luftrenare / 3) Avfuktare
+tekc-0169 [Vinter] Vad kallas det motordrivna redskap som samlar upp snö och kastar ut den genom luften? | 0) Snöplog / 1) Snöslunga / 2) Pistmaskin / 3) Snöskoter
+tekc-0170 [Städning] I vilket land utvecklades högtryckstvättarna under 1930-talet? | 0) Tyskland / 1) USA / 2) Sverige / 3) Japan
+tekc-0171 [Elcentralen] Vad kallas en smältsäkring av porslin i bostadens elcentral i dagligt tal? | 0) Kolv / 1) Plugg / 2) Propp / 3) Tapp
+tekc-0172 [Brandskydd] Vilken storlek på pulversläckare rekommenderas för hemmet? | 0) 1 kilo / 1) 6 kilo / 2) 2 kilo / 3) 12 kilo
+tekc-0173 [Elden släcks] Var bör man inte sätta upp en brandvarnare, eftersom den lätt ger falsklarm? | 0) I sovrum / 1) I kök och badrum / 2) I hallen / 3) I trapphuset
+tekc-0174 [Badrumsteknik] Vad stänger av vattnet när tanken till en toalettstol är fylld? | 0) En termostat / 1) En backventil / 2) En flottör / 3) En tidsbrytare
+tekc-0175 [Vatten i huset] Vad gör en backventil? | 0) Blandar varmt och kallt vatten / 1) Sänker trycket i ledningen / 2) Stänger vattnet vid läcka / 3) Släpper bara igenom flödet i en riktning
+tekc-0176 [Skruvar och spik] Åt vilket håll vrider man en vanlig skruv för att dra åt den? | 0) Moturs / 1) Medurs / 2) Växelvis åt båda hållen / 3) Det beror på längden
+tekc-0177 [Fästelement] Varför har vissa roterande maskindelar vänstergänga? | 0) Så att de inte skruvas ur av sig själva / 1) Så att de blir billigare / 2) Så att de kan dras åt hårdare / 3) Så att de passar tumverktyg
+tekc-0178 [Maskinelement] Vad kallas den vanliga runda tätningsringen av gummi? | 0) Kolvring / 1) Bricka / 2) O-ring / 3) Hylsa
+tekc-0179 [Knappar och knäppen] Var har man funnit den tidigaste kända användningen av tryckknappsprincipen? | 0) I terrakottaarmén / 1) I Tutankhamons grav / 2) I Pompeji / 3) I Osebergsskeppet
+tekc-0180 [Sågar] Vilken såg med tunt blad i en spännbåge används för att såga ut snäva kurvor, till exempel snickarglädje? | 0) Lövsåg / 1) Fogsvans / 2) Bågfil / 3) Bandsåg
+tekc-0181 [Sågar] Vilket folk introducerade de första sågarna, gjorda av brons? | 0) Sumererna / 1) Grekerna / 2) Egyptierna / 3) Kineserna
+tekc-0182 [Taket] Vad lade man under torven som undertak på traditionella torvtak? | 0) Halm / 1) Tjärpapp / 2) Björknäver / 3) Mossa
+tekc-0183 [Timmerhus] Vad kallas de uthuggna haken i hörnen där stockarna i ett timmerhus fogas samman? | 0) Laxar / 1) Knutar / 2) Spont / 3) Tappar
+tekc-0184 [Elcentralen] Vilken amerikan patenterade 1904 en tidig stickkontakt med uttag och två stift? | 0) Thomas Edison / 1) George Westinghouse / 2) Harvey Hubbell / 3) Nikola Tesla
+tekc-0185 [Belysning] Vilka bränslen görs levande ljus vanligtvis av? | 0) Talg, tran eller tjära / 1) Stearin, paraffin eller vax / 2) Sälspäck, harts eller kåda / 3) Olivolja, rapsolja eller ister
+tekc-0186 [Belysning] Vad kallas de smala, oftast vita stearinljusen som är gjorda för ljuskronor? | 0) Kronljus / 1) Antikljus / 2) Blockljus / 3) Värmeljus
+tekc-0187 [Förpackningar] Vilka verktyg behövde man för att öppna de allra första, mycket tjocka konservburkarna? | 0) Hammare och stämjärn / 1) Kniv och gaffel / 2) Tång och fil / 3) Såg och borr
+tekc-0188 [Förpackningar] Vad kallas en konserv i hermetiskt tillsluten burk som inte har steriliserats? | 0) Halvkonserv / 1) Helkonserv / 2) Kallkonserv / 3) Råkonserv
+tekc-0189 [Eld och lågor] Vad gnids metallen mot i en vanlig tändare för att det ska bildas gnistor? | 0) En glödtråd / 1) En magnet / 2) En tändsten / 3) En bit kol
+tekc-0190 [Eld och lågor] Vad kom först, tändaren eller tändstickan? | 0) Tändstickan / 1) De kom samma år / 2) Båda kom på 1900-talet / 3) Tändaren
+tekc-0191 [Mätinstrument] Vad är ett besman? | 0) Ett gammalt längdmått / 1) En handhållen hävstångsvåg / 2) En sorts hyvel / 3) Ett lod för murare
+tekc-0192 [El i hemmet] Vad är fördelen med en dvärgbrytare, automatsäkring, jämfört med en vanlig smältsäkring? | 0) Den tål högre spänning / 1) Den drar ingen ström alls / 2) Den mäter elförbrukningen / 3) Den kan återställas i stället för att bytas
+tekc-0193 [Låst och reglat] Vad ska innehållet i ett kassaskåp klara, förutom inbrottsförsök? | 0) Starka magnetfält / 1) Kraftiga jordskalv / 2) Långvarig väta / 3) Hög värme vid brand
+tekc-0194 [Låst och reglat] Hur många siffror har portkoden till de enklaste kodlåsen i portar? | 0) Två / 1) Fyra / 2) Sex / 3) Åtta
+tekc-0195 [Verkstaden] Vad kallas en skruvmejsel med extremt kort klinga? | 0) Knappmejsel / 1) Fickmejsel / 2) Stubbmejsel / 3) Dvärgmejsel
+tekc-0196 [Tvättstugan] Vilken typ av tvättmaskin, med en rund lucka framtill, är vanligast? | 0) Frontmatad / 1) Toppmatad / 2) Sidomatad / 3) Bottenmatad
+tekc-0197 [Städning] Vad gör en modern robotdammsugare när den behöver laddas? | 0) Stannar och piper tills någon kommer / 1) Åker själv till laddningsstationen / 2) Laddar sig med solceller / 3) Kopplar in sig i närmaste vägguttag
+tekc-0198 [Kyl och frys] Vad kallas ett kylskåp för 8–12 grader, som numera ersatts av grönsakslådor? | 0) Svalskåp / 1) Skafferi / 2) Isskåp / 3) Vinkyl
+tekc-0199 [Spis och ugn] Vad kallas en enkel eldstad för matlagning gjord av ett oljefat eller en stubbe? | 0) Stormkök / 1) Luffarspis / 2) Murrikka / 3) Primuskök
+tekc-0200 [Kaffe och te] Var placeras en mokabryggare när kaffet ska bryggas? | 0) I ugnen / 1) Direkt på spisplattan / 2) I mikrovågsugnen / 3) Över en värmeljuslåga
+tekc-0201 [Kaffe och te] Vad brukar det kallas att göra kaffe med en espressomaskin med hävstång? | 0) Att pumpa en kopp / 1) Att dra en kopp / 2) Att lyfta en kopp / 3) Att vrida en kopp
+tekc-0202 [El i hemmet] Vad drivs ner i marken för att ge en byggnads elsystem skyddsjordning? | 0) En järnvägsräls / 1) Ett aluminiumrör / 2) Ett kopparspett / 3) En betongpåle
+tekc-0203 [Material] Vilket material hör till de lättaste fasta materialen och ser ut som svagt genomskinlig rök? | 0) Aerogel / 1) Glasull / 2) Pimpsten / 3) Kork
+tekc-0204 [Naturmaterial] Vad kallas processen där djurhud omvandlas till läder? | 0) Garvning / 1) Valkning / 2) Kardning / 3) Rötning
+tekc-0205 [Murning] Vad kallas det tunna skiktet av bruk på en husfasad? | 0) Puts / 1) Fog / 2) Glasyr / 3) Spackel
+tekc-0206 [Fönster] Vilket brittiskt företag utvecklade floatglasmetoden på 1950-talet? | 0) Pilkington / 1) Corning / 2) Saint-Gobain / 3) Wedgwood
+tekc-0207 [Skivmaterial] Vilket slags trä tillverkas MDF-skivor av? | 0) Ek / 1) Bambu / 2) Barrträ / 3) Björk
+tekc-0208 [Legeringar] Vilka slagverksinstrument tillverkas ofta av brons? | 0) Cymbaler / 1) Pukor / 2) Kastanjetter / 3) Bongotrummor
+tekc-0209 [Plast] Vilken sportutrustning görs av glasfiber på grund av materialets styvhet? | 0) Tennisbollar / 1) Innebandyklubbor / 2) Fotbollsskor / 3) Simglasögon
+tekc-0210 [Spis och ugn] Varför bör tallrikar med guld- eller silverkant inte värmas i mikrovågsugnen? | 0) Porslinet blir radioaktivt / 1) Maten får metallsmak / 2) Tallriken blir magnetisk / 3) Dekoren kan missfärgas eller försvinna
+tekc-0211 [Förpackningar] Vilka mått har en hel europapall? | 0) 600 × 800 mm / 1) 1 000 × 1 000 mm / 2) 1 200 × 1 600 mm / 3) 800 × 1 200 mm
+tekc-0212 [Förpackningar] Vad kallades europapallen först, när den togs fram i Sverige i slutet av 1940-talet? | 0) Volvopallen / 1) SJ-pallen / 2) Postpallen / 3) IKEA-pallen
+tekc-0213 [Glasögon] Varför bar kinesiska domare på 1100-talet glasögon med mörk kvarts? | 0) För att skydda ögonen mot solen / 1) För att se bättre på avstånd / 2) Så att vittnen inte skulle se deras känslor / 3) Som ett tecken på sin rang
+tekc-0214 [Glasögon] Vilka gjorde solglasögon moderna i början av 1900-talet? | 0) Stridspiloter / 1) Polarforskare / 2) Stumfilmsstjärnor / 3) Tennisspelare
+tekc-0215 [Optik] Vad anger den första siffran i en kikarbeteckning som 8 × 42? | 0) Förstoringen / 1) Objektivets diameter / 2) Synfältet i grader / 3) Vikten i hekto
+tekc-0216 [Maskinelement] Vad får man ge upp när en talja gör att man behöver dra med mindre kraft? | 0) Man måste dra snabbare / 1) Man måste dra in längre lina / 2) Lasten blir tyngre / 3) Repet blir svagare
+tekc-0217 [Låst och reglat] Vad kallas flera nycklar som sitter ihop på en nyckelring? | 0) Nyckelknippa / 1) Nyckelbricka / 2) Nyckelband / 3) Nyckelsats
+tekc-0218 [Papper] Vad tillverkas papper av? | 0) Plastfibrer / 1) Mineralull / 2) Djurhår / 3) Växtfibrer
+tekc-0219 [Metallarbete] Vad kallas det när metallstycken hettas upp och smälts samman till ett förband? | 0) Lödning / 1) Svetsning / 2) Nitning / 3) Valsning
+tekc-0220 [Taket] Vad kallas rännan vid takfoten som samlar upp regnvattnet? | 0) Stuprör / 1) Hängränna / 2) Vindskiva / 3) Takfotsbräda
+tekc-0221 [Taket] Vad kan regnvattnet från en hängränna ledas ned längs, i stället för ett stuprör? | 0) En lodrätt upphängd kätting / 1) Ett rep av hampa / 2) En trälist / 3) En plastfolie
+tekc-0222 [Hemma hos] Vilken relativ luftfuktighet rekommenderas inomhus? | 0) 5–15 procent / 1) 30–60 procent / 2) 70–90 procent / 3) 100 procent
+tekc-0223 [Ström i fickan] Vad är en powerbank? | 0) En reservhårddisk / 1) En trådlös router / 2) Ett bärbart batteripack för att ladda till exempel mobiler / 3) En digital plånbok
+tekc-0224 [Tvättstugan] Vad kallas det när torktumlaren står ovanpå tvättmaskinen? | 0) Tvättorn / 1) Tvättstapel / 2) Tvättpelare / 3) Tvättskåp
+tekc-0225 [Belysning] Vad kallas en lampa med lysdioder i en vanlig sockel, gjord för att ersätta glödlampor? | 0) Halogenlampa / 1) Lysrörslampa / 2) Glimlampa / 3) LED-lampa
+tekc-0226 [Ström i fickan] Vilken är den vanligaste storleken på alkaliska batterier, som sitter i bland annat ficklampor? | 0) AA / 1) AAA / 2) C / 3) D
+tekc-0227 [Ström i fickan] Vilken sorts batteri är vanligast som startbatteri i bilar med förbränningsmotor? | 0) Litiumjonbatteri / 1) Nickel-kadmiumbatteri / 2) Alkaliskt batteri / 3) Blybatteri
+tekc-0228 [Verkstaden] Vilket verktyg används framför allt för att pressa ihop arbetsstycken när de limmas? | 0) Hyvel / 1) Stämjärn / 2) Syl / 3) Tving
+tekc-0229 [Murning] Vilket verktyg använder en murare för att lägga på murbruk? | 0) Spackelspade / 1) Fogsvans / 2) Murslev / 3) Sickel
+tekc-0230 [Kakel och klinker] I vilka rum i hemmet används kakel främst? | 0) Sovrum och vardagsrum / 1) Vind och källare / 2) Badrum och kök / 3) Hall och garderob
+tekc-0231 [Förpackningar] Vilket fordon används ofta för att lyfta och flytta lastpallar? | 0) Gaffeltruck / 1) Grävmaskin / 2) Hjullastare / 3) Bandvagn
+tekc-0232 [Spis och ugn] Vilken fördel har en gasspis jämfört med en elspis? | 0) Den drar ingen energi alls / 1) Värmen ändras direkt när man vrider på reglaget / 2) Den behöver aldrig rengöras / 3) Den kan inte bränna vid maten
+tekc-0233 [Kyl och frys] Vad kallas en större frys med lucka på ovansidan, som ofta står i förrådet? | 0) Frysbox / 1) Frysskåp / 2) Svalskåp / 3) Kylkista
+tekc-0234 [Badrumsteknik] Vad har en vanlig elektrisk rakapparat ovanför klingorna? | 0) En roterande borste / 1) Ett vanligt rakblad / 2) En tunn plåt med massor av hål / 3) En kam av plast
+tekc-0235 [Elden släcks] Vilken sorts brand är en brandfilt särskilt bra på att släcka? | 0) Brand i en elcentral / 1) Brand i kläder / 2) Skogsbrand / 3) Brand i en bensintank
+tekc-0236 [Trädgården] Vilket redskap har en vikt kant upptill på bladet att trampa på? | 0) Kratta / 1) Skyffel / 2) Grep / 3) Spade
+tekc-0237 [Vitvaror] Vilka två huvudtyper av diskmaskiner finns för hushåll? | 0) Gasdiskmaskiner och eldiskmaskiner / 1) Ångdiskmaskiner och kalldiskmaskiner / 2) Bandmaskiner och backmaskiner / 3) Bänkdiskmaskiner och golvdiskmaskiner
+tekc-0238 [Fönster] Vilket beslag kan stänga och låsa ett öppningsbart fönster? | 0) Tröskel / 1) Spröjs / 2) Karm / 3) Spanjolett
+tekc-0239 [Ljus i mörkret] Vilket år utvecklades den första lysdioden med synligt ljus? | 0) 1932 / 1) 1962 / 2) 1982 / 3) 1992
+tekc-0240 [Ljus i mörkret] Vilken fransk fysiker experimenterade med fluorescerande ljus, lysrörslampans princip, redan 1857? | 0) Léon Foucault / 1) Louis Pasteur / 2) André-Marie Ampère / 3) Edmond Becquerel
+tekc-0241 [Burkar och lådor] Vilket yrke hade John Landis Mason, som gett namn åt den klassiska glasburken med skruvlock för konservering? | 0) Glasblåsare / 1) Plåtslagare / 2) Apotekare / 3) Snickare
+tekc-0242 [Tejp och lim] Av vilket material var den första genomskinliga tejpen, som Richard Drew på 3M tog fram 1930? | 0) Cellofan / 1) Nylon / 2) Gummi / 3) Pergamentpapper
+tekc-0243 [Tejp och lim] Vad betydde det i USA på 1920-talet att kalla någon ”Scotch”, vilket gav tejpen sitt namn? | 0) Att personen var snål / 1) Att personen var envis / 2) Att personen var klumpig / 3) Att personen var full
+tekc-0244 [Eldstaden] Vad heter yrket som rengör skorstenar från sot? | 0) Murare / 1) Plåtslagare / 2) Sotare / 3) Kolare
+tekc-0245 [Badrumsteknik] Vad kallas apparaten som värmer vattnet till dusch och bad i ett hus, ibland förkortad VVB? | 0) Värmeväxlare / 1) Värmepump / 2) Varmvattenberedare / 3) Vattenkokare
+tekc-0246 [Textilier] Ungefär hur många gånger sin ursprungliga längd kan elastan tänjas? | 0) Två gånger / 1) Sex gånger / 2) Tjugo gånger / 3) Hundra gånger
+tekc-0247 [Gasol och gas] Vad kallas gasol internationellt, efter de engelska orden för kondenserad petroleumgas? | 0) CNG / 1) LNG / 2) LPG / 3) HVO
+tekc-0248 [Uppvärmning] Vad kallas vätskan som cirkulerar genom borrhålet i en bergvärmeanläggning? | 0) Köldbärare / 1) Köldmedium / 2) Glykolvatten / 3) Värmebärare
+tekc-0249 [Kakel och klinker] Vad kallas de dekorerade kakelplattor som ofta pryder byggnader i Spanien och Portugal? | 0) Terrazzo / 1) Mosaico / 2) Azulejos / 3) Cotto
+tekc-0250 [Tvätt och tork] Var används torkskåp ofta för att torka barnens ytterkläder efter utevistelsen? | 0) I bibliotek / 1) I bagerier / 2) I sporthallarnas kafeterior / 3) I skolor och förskolor

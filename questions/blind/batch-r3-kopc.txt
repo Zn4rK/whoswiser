@@ -1,0 +1,250 @@
+kopc-0001 [Vitaminjakten] Brist på vilket vitamin orsakar sjukdomen pellagra? | 0) Folsyra (B9) / 1) Niacin (B3) / 2) Kobalamin (B12) / 3) Tiamin (B1)
+kopc-0002 [Bristsjukdomar] Pellagra är vanlig i länder där man lever på ensidig kost av vilken gröda? | 0) Kassava / 1) Majs / 2) Ris / 3) Potatis
+kopc-0003 [Kroppens egen fabrik] Från vilken aminosyra kan kroppen själv bilda vitaminet niacin? | 0) Lysin / 1) Glycin / 2) Tryptofan / 3) Leucin
+kopc-0004 [Kemiska namn] Vilket vitamin har det kemiska namnet askorbinsyra? | 0) C-vitamin / 1) A-vitamin / 2) B6-vitamin / 3) E-vitamin
+kopc-0005 [Djur och vitaminer] Vilket vanligt husdjur kan, liksom människan, inte tillverka sitt eget C-vitamin? | 0) Kaninen / 1) Katten / 2) Marsvinet / 3) Hamstern
+kopc-0006 [Ordets ursprung] Vilken del av ögat har gett namn åt vitaminet retinol? | 0) Regnbågshinnan / 1) Hornhinnan / 2) Linsen / 3) Näthinnan
+kopc-0007 [Kemiska namn] Vilket vitamin kallas alfa-tokoferol? | 0) D-vitamin / 1) E-vitamin / 2) B2-vitamin / 3) K-vitamin
+kopc-0008 [Vitaminjakten] Vilka fyra vitaminer räknas som fettlösliga? | 0) B, C, E och K / 1) A, D, E och K / 2) A, C, D och E / 3) A, B, C och D
+kopc-0009 [Vitaminjakten] Hur många olika B-vitaminer räknar man med? | 0) Tre / 1) Tolv / 2) Åtta / 3) Fem
+kopc-0010 [Lager i levern] Vilket vattenlösligt vitamin kan lagras i levern i upp till flera år? | 0) C-vitamin / 1) B1-vitamin / 2) Folsyra / 3) B12-vitamin
+kopc-0011 [Vitaminjakten] Vilket B-vitamin visade sig på 1990-talet kunna förebygga ryggmärgsbråck hos foster? | 0) Niacin / 1) Biotin / 2) Riboflavin / 3) Folsyra
+kopc-0012 [Ur grönsakslådan] Ur vilken grönsak isolerades folsyra för första gången år 1941? | 0) Sparris / 1) Grönkål / 2) Broccoli / 3) Spenat
+kopc-0013 [Blodbrist] Brist på vilket vitamin ligger bakom perniciös anemi? | 0) C-vitamin / 1) B12-vitamin / 2) K-vitamin / 3) B6-vitamin
+kopc-0014 [Kemiska namn] Vilket vitamin kallades tidigare för vitamin H? | 0) Folsyra / 1) Niacin / 2) Pantotensyra / 3) Biotin
+kopc-0015 [Färgat vitamin] Vilket vitamin används som gult livsmedelsfärgämne med E-nummer 101? | 0) Biotin / 1) Niacin / 2) Riboflavin / 3) Tiamin
+kopc-0016 [Antikens läkekonst] Vilket livsmedel rekommenderade Hippokrates mot nattblindhet? | 0) Honung / 1) Morötter / 2) Lever / 3) Fisk
+kopc-0017 [Gammal huskur] Vilket livsmedel blev på 1800-talet vanligt för att behandla engelska sjukan? | 0) Havregryn / 1) Citronsaft / 2) Fiskleverolja / 3) Surkål
+kopc-0018 [Försöksdjuren] Vilka djur blev förlamade när läkaren Christiaan Eijkman fodrade dem med polerat ris på 1890-talet? | 0) Duvor / 1) Råttor / 2) Höns / 3) Marsvin
+kopc-0019 [Upptäcktsresande] Vad gav indianerna Jacques Cartiers skörbjuggssjuka män under vintern i Kanada 1540? | 0) Avkok av blad från vintergröna träd / 1) Rått valspäck och sälkött / 2) Sirap från sockerlönnar / 3) Torkade tranbär och nötter
+kopc-0020 [Benen mjuknar] Vad kallas benvävsuppmjukning hos vuxna med ett medicinskt ord? | 0) Skolios / 1) Osteomalaci / 2) Osteoporos / 3) Artros
+kopc-0021 [Solvitaminet] Vilket ämne bildar levern och njurarna av D-vitamin, som den biologiskt aktiva slutprodukten? | 0) Kalcitonin / 1) Kalcitriol / 2) Kortisol / 3) Kreatinin
+kopc-0022 [Svensk sjukdom] Vilken ärftlig sjukdom, där kroppen lagrar för mycket järn, kallas även jämtlandssjuka? | 0) Porfyri / 1) Hemokromatos / 2) Hemofili / 3) Talassemi
+kopc-0023 [Metaller i kroppen] Vilken metall samlas i levern och hjärnan vid den ärftliga Wilsons sjukdom? | 0) Bly / 1) Järn / 2) Koppar / 3) Zink
+kopc-0024 [Salter i blodet] Vilket ämne har man för låga halter av i blodet vid hypokalemi? | 0) Natrium / 1) Magnesium / 2) Kalcium / 3) Kalium
+kopc-0025 [Vatten i överflöd] Vad kallas tillståndet när halten av natrium i blodet är för låg, till exempel efter att man druckit väldigt mycket vatten? | 0) Hypoglykemi / 1) Hypokalcemi / 2) Hypotermi / 3) Hyponatremi
+kopc-0026 [Världens brister] Vilket är enligt WHO världens vanligaste bristtillstånd efter proteinbrist? | 0) D-vitaminbrist / 1) Jodbrist / 2) Järnbrist / 3) Zinkbrist
+kopc-0027 [Salt med tillsats] Vilket grundämne tillsätts i bordssalt i Sverige för att minska risken för brist? | 0) Selen / 1) Fluor / 2) Järn / 3) Jod
+kopc-0028 [Sockerkemi] Vilka byggstenar består en molekyl maltsocker (maltos) av? | 0) Glukos och galaktos / 1) Två fruktosmolekyler / 2) Glukos och fruktos / 3) Två glukosmolekyler
+kopc-0029 [Ordets ursprung] Vilken kroppsdel syftar det grekiska ord som gett namn åt sjukdomen celiaki på? | 0) Buken / 1) Huden / 2) Halsen / 3) Levern
+kopc-0030 [Glutenfritt] Vilken del av matsmältningskanalen får skadad slemhinna vid celiaki? | 0) Magsäcken / 1) Tunntarmen / 2) Tjocktarmen / 3) Matstrupen
+kopc-0031 [Fett i blodet] I vad hittade man först kolesterol, vilket också syns i ämnets namn? | 0) Blodkärl / 1) Gallstenar / 2) Äggulor / 3) Njurstenar
+kopc-0032 [Fett i blodet] Varifrån kommer den största delen av kroppens kolesterol? | 0) Från mejeriprodukter / 1) Den tillverkas i kroppen / 2) Från kött och chark / 3) Från ägg
+kopc-0033 [Fettets hemligheter] Vid vilken industriell behandling av fetter och oljor bildas transfett? | 0) Raffinering / 1) Delvis härdning / 2) Kallpressning / 3) Pastörisering
+kopc-0034 [Fettets hemligheter] Vad syftar ordet omega på i namnet omega-3-fettsyra? | 0) Fettsyrans smältpunkt / 1) Den första kolatomen i kedjan / 2) Antalet dubbelbindningar / 3) Den sista kolatomen i kedjan
+kopc-0035 [Kalorikoll] Ungefär hur många kilokalorier ger ett gram alkohol? | 0) Cirka 12 kcal / 1) Cirka 4 kcal / 2) Cirka 2 kcal / 3) Cirka 7 kcal
+kopc-0036 [Kalorikoll] Ungefär hur många kilokalorier ger ett gram protein? | 0) Cirka 1 kcal / 1) Cirka 4 kcal / 2) Cirka 15 kcal / 3) Cirka 9 kcal
+kopc-0037 [Kalorikoll] Vad menar man oftast i vardagligt tal när man säger att maten innehåller en viss mängd kalorier? | 0) Megajoule / 1) Kilowattimmar / 2) Kilojoule / 3) Kilokalorier
+kopc-0038 [Proteinpusslet] Hur många aminosyror räknas som essentiella för vuxna, alltså sådana som måste komma från maten? | 0) Tre / 1) Fjorton / 2) Nio / 3) Tjugo
+kopc-0039 [Snabba kolhydrater] Vad är glykemiskt index (GI) ett mått på? | 0) Livsmedels fiberhalt / 1) Livsmedels energitäthet / 2) Livsmedels fetthalt / 3) Livsmedels effekt på blodsockret
+kopc-0040 [Dieter] Vad står förkortningen LCHF för? | 0) Low Carb High Fat / 1) Low Calorie High Fiber / 2) Low Cholesterol High Fruit / 3) Lean Chicken Healthy Fish
+kopc-0041 [Svensk export] I vilket land introducerades matpyramiden år 1974? | 0) USA / 1) Storbritannien / 2) Sverige / 3) Tyskland
+kopc-0042 [På tallriken] Hur många delar består den svenska tallriksmodellen av? | 0) Tre / 1) Sju / 2) Två / 3) Fyra
+kopc-0043 [Nordisk märkning] Vilka länder har sedan 2009 gemensamma regler med Sverige för nyckelhålsmärkning av mat? | 0) Storbritannien och Irland / 1) Finland och Estland / 2) Norge och Danmark / 3) Tyskland och Nederländerna
+kopc-0044 [Kostmodeller] Vad döptes den svenska kostcirkeln om till år 1991? | 0) Näringshjulet / 1) Tallriksmodellen / 2) Matcirkeln / 3) Hälsocirkeln
+kopc-0045 [Löpträning] Vad kallas den löpträning där man springer i fritt varierande fart, från jogg till nära max? | 0) Backträning / 1) Distanslöpning / 2) Fartlek / 3) Tempolöpning
+kopc-0046 [Svenska tränare] Vilken svensk utvecklade på 1930-talet en löpträning där löparen själv varierar farten efter känsla och terräng? | 0) Per-Olof Åstrand / 1) Gunder Hägg / 2) Gösta Holmér / 3) Arne Borg
+kopc-0047 [Hur jobbigt?] Mellan vilka tal går den klassiska skalan för upplevd ansträngning, RPE-skalan? | 0) 1 och 10 / 1) 6 och 20 / 2) 1 och 5 / 3) 0 och 100
+kopc-0048 [Gympasset] Vad kallade Joseph Pilates själv den träningsform som i dag bär hans namn? | 0) Bodyflow / 1) Corefusion / 2) Powerstretch / 3) Contrology
+kopc-0049 [Gympasset] Från vilket land kom Joseph Pilates, som skapade träningsformen pilates? | 0) Storbritannien / 1) Schweiz / 2) USA / 3) Tyskland
+kopc-0050 [Intervaller] Vilken del av passet är det egentligen som har gett intervallträningen dess namn? | 0) Nedvarvningen / 1) Viloperioderna / 2) Uppvärmningen / 3) De snabba ruscherna
+kopc-0051 [Högintensivt] Från vilket land kom forskaren som gett namn åt den korta högintensiva intervallträningen tabata? | 0) Kina / 1) Japan / 2) Sydkorea / 3) Finland
+kopc-0052 [Högintensivt] Hur lång vila har man mellan de 20 sekunder långa arbetsintervallerna i ett typiskt tabatapass? | 0) 1 minut / 1) 10 sekunder / 2) 30 sekunder / 3) 5 sekunder
+kopc-0053 [Tunn luft] Vad bildar kroppen fler av när en idrottare bor och tränar på hög höjd? | 0) Blodplättar / 1) Röda blodkroppar / 2) Muskelfibrer / 3) Vita blodkroppar
+kopc-0054 [Starkt hjärta] Vad kallas det förstorade hjärta som regelbunden hård träning kan ge? | 0) Idrottshjärta / 1) Hjärtklappning / 2) Hjärtsvikt / 3) Hjärtflimmer
+kopc-0055 [Muskelbygge] Vad kallas det med en medicinsk term när en vävnad, till exempel en muskel, växer genom att cellerna blir större? | 0) Dystrofi / 1) Hyperplasi / 2) Atrofi / 3) Hypertrofi
+kopc-0056 [Vikt och längd] Hur räknar man ut BMI? | 0) Midjemåttet delat med längden / 1) Längden delad med vikten / 2) Vikten gånger längden / 3) Vikten delad med längden i kvadrat
+kopc-0057 [Vikt och längd] Vem skapade måttet BMI på 1800-talet? | 0) Francis Galton / 1) Adolphe Quetelet / 2) Rudolf Virchow / 3) Louis Pasteur
+kopc-0058 [Energi i vila] Vad kallas den energi som kroppen gör av med i vila, bara för att organen ska fungera? | 0) Fettförbränning / 1) Termogenes / 2) Glykolys / 3) Basalomsättning
+kopc-0059 [Skidkungar] Vilken svensk längdskidåkare sägs ha mätt en maximal syreupptagning på hela 91 ml/kg/min? | 0) Per Elofsson / 1) Gunde Svan / 2) Thomas Wassberg / 3) Sixten Jernberg
+kopc-0060 [Syreslukare] Vilka idrottare har ofta de högsta absoluta värdena av syreupptagning, tack vare sin stora muskelmassa? | 0) Roddare / 1) Gymnaster / 2) Bågskyttar / 3) Maratonlöpare
+kopc-0061 [Mitt i loppet] Vad kallas jämviktsläget under till exempel löpning när syreförbrukningen blir lika stor som syreintaget? | 0) Syreskulden / 1) Mjölksyratröskeln / 2) Andra andningen / 3) Löparens eufori
+kopc-0062 [Dagen efter] Hur lång tid efter en ovan ansträngning brukar träningsvärken framträda? | 0) 24–72 timmar / 1) Redan under passet / 2) 1–2 timmar / 3) 1–2 veckor
+kopc-0063 [Smittsamt] Vilket beteende tenderar, precis som skratt och gäspningar, att vara socialt smittsamt? | 0) Nysning / 1) Hicka / 2) Hosta / 3) Gråt
+kopc-0064 [Ta pulsen] Mellan vilka värden brukar en vuxen persons vilopuls ligga? | 0) 150 och 200 slag per minut / 1) 55 och 80 slag per minut / 2) 30 och 45 slag per minut / 3) 100 och 140 slag per minut
+kopc-0065 [Trött bakom ratten] Vad kallas sekundkort, omedveten sömn som ofta orsakas av sömnbrist? | 0) Kataplexi / 1) Tupplur / 2) Mikrosömn / 3) Sömnparalys
+kopc-0066 [Sömnens kraft] Vad kallas den kraft som byggs upp medan vi är vakna och som till slut får oss att somna? | 0) Sömntryck / 1) Sömnspindel / 2) Sömnfas / 3) Sömnparalys
+kopc-0067 [Vila en stund] Vad kallas en kort vila som avbryts innan djupsömnen hinner börja? | 0) Mikrosömn / 1) Dvala / 2) Tupplur / 3) Insomni
+kopc-0068 [Nattliga ljud] Vad är bruxism? | 0) Sömnprat / 1) Snarkning / 2) Sängvätning / 3) Tandgnissling
+kopc-0069 [Svenska läkare] Vilken svensk neurolog införde begreppet restless legs i sin doktorsavhandling 1945? | 0) Lars Leksell / 1) Karl-Axel Ekbom / 2) Arvid Carlsson / 3) Torsten Wiesel
+kopc-0070 [Kroppens klocka] I vilken del av hjärnan ligger den suprachiasmatiska kärnan, som styr dygnsrytmen? | 0) Hypotalamus / 1) Hippocampus / 2) Pannloben / 3) Lillhjärnan
+kopc-0071 [Vaken och hungrig] Vilka ämnen i hjärnan, även kallade hypokretin, stimulerar både aptiten och vakenheten? | 0) Endorfin / 1) Melatonin / 2) Orexin / 3) Histamin
+kopc-0072 [Sömnlabbet] Vad undersöker man med metoden polysomnografi? | 0) Lungfunktionen / 1) Sömnen / 2) Synen / 3) Hörseln
+kopc-0073 [Ont i sidan] Vad kallas håll, värken under revbenen vid ansträngning, med ett annat svenskt ord? | 0) Mjälthugg / 1) Gallsten / 2) Ryggskott / 3) Sendrag
+kopc-0074 [I örat] I vilka två sorter finns människans öronvax? | 0) Vått och torrt / 1) Hårt och mjukt / 2) Surt och basiskt / 3) Ljust och mörkt
+kopc-0075 [Åksjuka] Vilka två sinnen ger hjärnan motstridig information vid åksjuka, enligt den vanliga förklaringen? | 0) Känseln och smaken / 1) Hörseln och lukten / 2) Synen och balanssinnet / 3) Hörseln och synen
+kopc-0076 [Högt upp] Från ungefär vilken höjd över havet kan höjdsjuka börja uppstå? | 0) 500 meter / 1) 2 500 meter / 2) 1 000 meter / 3) 5 000 meter
+kopc-0077 [Under ytan] Vad händer med hjärtat när dykreflexen sätts igång under vattnet? | 0) Det slår långsammare / 1) Det slår snabbare / 2) Det stannar helt / 3) Det slår oregelbundet
+kopc-0078 [Luft i magen] Vilka två gaser utgör huvuddelen av tarmgaserna som kommer ut vid en fis? | 0) Metan och svavelväte / 1) Ammoniak och metan / 2) Kvävgas och koldioxid / 3) Syrgas och vätgas
+kopc-0079 [Hick!] Vad är det som ger upphov till själva ljudet när man hickar? | 0) Luft pressas upp ur magsäcken / 1) Tungan slår mot gommen / 2) Struplocket fladdrar / 3) Stämbanden slår ihop
+kopc-0080 [Prosit!] Var lämnar huvuddelen av luften kroppen vid en nysning? | 0) Genom näsan / 1) Genom öronen / 2) Genom munnen / 3) Genom tårkanalerna
+kopc-0081 [Det sover!] Vad är den medicinska termen för domningar och nedsatt känsel? | 0) Synestesi / 1) Hyperestesi / 2) Amnesi / 3) Hypoestesi
+kopc-0082 [Kroppens termostat] I vilken del av hjärnan finns det temperaturcentrum som framför allt reglerar kroppstemperaturen? | 0) Mellanhjärnan / 1) Hjärnbalken / 2) Pannloben / 3) Lillhjärnan
+kopc-0083 [Tårar] Vad kallas de tårar som kommer av något irriterande, som lök eller tårgas? | 0) Krokodiltårar / 1) Reflextårar / 2) Känslotårar / 3) Bastårar
+kopc-0084 [Muskelkoll] Ungefär hur många skelettmuskler finns det i människokroppen? | 0) Cirka 6 400 / 1) Cirka 60 / 2) Cirka 640 / 3) Cirka 64 000
+kopc-0085 [På menyn] Vad kallas den som avstår från alla djurprodukter, även mjölk, ägg och läder? | 0) Vegetarian / 1) Vegan / 2) Pescetarian / 3) Flexitarian
+kopc-0086 [Ordets ursprung] I vilket land myntades ordet vegan, när en förening för veganer bildades 1944? | 0) Storbritannien / 1) Tyskland / 2) USA / 3) Indien
+kopc-0087 [På menyn] Vad kallas den som oftast äter vegetariskt men ibland även äter kött eller fisk? | 0) Vegan / 1) Fruktarian / 2) Pescetarian / 3) Flexitarian
+kopc-0088 [På menyn] Vad kallas en vegetarisk kost som inte innehåller kött men gärna både mjölk och ägg? | 0) Råkost / 1) Vegansk / 2) Pescetarisk / 3) Lakto-ovo-vegetarisk
+kopc-0089 [Yogamattan] Vad kallas de kroppsställningar som man utför inom yoga? | 0) Asana / 1) Mantra / 2) Mudra / 3) Chakra
+kopc-0090 [Jogga och plocka] Vad gör man under ploggning, förutom att jogga? | 0) Drar en släde / 1) Plockar upp skräp / 2) Bär tunga vikter / 3) Lyssnar på ljudböcker
+kopc-0091 [Gamla ord] Vilken sjukdom kallades förr i dagligt tal för sockersjuka? | 0) Diabetes / 1) Struma / 2) Skörbjugg / 3) Gikt
+kopc-0092 [Blodsocker] Ungefär hur stor andel av alla diabetesfall är typ 2-diabetes? | 0) Cirka 10 procent / 1) Cirka 50 procent / 2) Cirka 30 procent / 3) Cirka 90 procent
+kopc-0093 [Gympasset] Vad kallas helkroppsövningen där man från stående hukar sig, hoppar bakåt till armhävningsläge och sedan hoppar upp igen? | 0) Knäböj / 1) Planka / 2) Utfall / 3) Burpee
+kopc-0094 [Dansträning] Vilken av dessa rytmer är en av de fyra grundrytmerna i zumba? | 0) Merengue / 1) Tango / 2) Vals / 3) Polka
+kopc-0095 [I motionsspåret] Vad kallas ett belyst motionsspår i skogen, där det ofta dras skidspår på vintern? | 0) Friskvårdsslinga / 1) Elljusspår / 2) Vandringsled / 3) Löparbana
+kopc-0096 [Natt och dag] Vad skiljer nattskräck från en mardröm? | 0) Man minns ingen obehaglig dröm efteråt / 1) Den inträffar bara under REM-sömn / 2) Den gör att man går i sömnen / 3) Den drabbar bara vuxna
+kopc-0097 [Aj i ryggen] Vad heter ryggskott med ett medicinskt ord? | 0) Diskbråck / 1) Skolios / 2) Ischias / 3) Lumbago
+kopc-0098 [Idrottsskador] På vilken sida av armbågen sitter smärtan vid tennisarmbåge? | 0) Utsidan / 1) Framsidan, i armvecket / 2) Baksidan, vid armbågsspetsen / 3) Insidan
+kopc-0099 [Idrottsskador] Var i kroppen gör det ont vid benhinneinflammation, en vanlig löparskada? | 0) I höfterna / 1) I knäna / 2) I underbenen / 3) I fotsulorna
+kopc-0100 [Kittlig?] Vad kallas den kraftigare sortens kittling, den som framkallar skratt? | 0) Knismesis / 1) Paresis / 2) Gargalesis / 3) Katharsis
+kopc-0101 [Små men viktiga] Vad kallas de livsnödvändiga ämnen som kroppen behöver i små mängder men inte kan tillverka tillräckligt av själv? | 0) Enzymer / 1) Hormoner / 2) Vitaminer / 3) Antikroppar
+kopc-0102 [På tallriken] Vilket näringsämne är kött, fisk, ägg och baljväxter särskilt rika på? | 0) Protein / 1) C-vitamin / 2) Kolhydrater / 3) Kostfiber
+kopc-0103 [Mjölk i magen] Hur vanligt är det att vuxna människor i världen är laktosintoleranta? | 0) Det gäller ungefär var tionde / 1) Det gäller majoriteten / 2) Det gäller ungefär en av hundra / 3) Det förekommer nästan bara i Norden
+kopc-0104 [Flåset] Vad kallas kroppens förmåga att orka arbeta länge, på slang även kondis eller flåset? | 0) Rörlighet / 1) Explosivitet / 2) Koordination / 3) Kondition
+kopc-0105 [Med eller utan?] Vad betyder det att träning är aerob? | 0) Den sker utan tillgång till syre / 1) Den sker med extra vikter / 2) Den sker i vatten / 3) Den sker med tillgång till syre
+kopc-0106 [Utan syre] Vad kallas den förbränning i musklerna som sker när de arbetar utan tillräcklig syretillförsel? | 0) Anaerob / 1) Excentrisk / 2) Isometrisk / 3) Aerob
+kopc-0107 [Ta pulsen] Var på kroppen brukar man oftast känna efter pulsen med fingrarna? | 0) Vid tinningen eller örat / 1) Vid fotleden eller hälen / 2) Vid handleden eller halsen / 3) Vid knävecket eller ljumsken
+kopc-0108 [Törstig kropp] Vad kallas det med ett fackord när kroppen har ett underskott av vatten? | 0) Osmos / 1) Ödem / 2) Dehydrering / 3) Hydrolys
+kopc-0109 [Atjo!] Vad kallas säsongsbunden allergisk snuva som orsakas av pollen i vardagligt tal? | 0) Hösnuva / 1) Ängsfeber / 2) Vårsnuva / 3) Blomhosta
+kopc-0110 [Snuva] Vilken sorts virus är den vanligaste orsaken till förkylning? | 0) Influensavirus / 1) Norovirus / 2) Rhinovirus / 3) Herpesvirus
+kopc-0111 [Tunga vikter] Från vilket land kommer den traditionella träningsvikten kettlebell? | 0) Japan / 1) Ryssland / 2) Tyskland / 3) USA
+kopc-0112 [Gympasset] Vilken del av kroppen tränar man främst med övningen knäböj? | 0) Armarna och axlarna / 1) Bröstet och magen / 2) Nedre delen av kroppen / 3) Övre delen av ryggen
+kopc-0113 [Långsamt hjärta] Vad kallas det med ett fackord när hjärtat slår ovanligt långsamt? | 0) Bradykardi / 1) Kardiomegali / 2) Arytmi / 3) Takykardi
+kopc-0114 [Huvudvärk] Vad betyder det grekiska ord som ordet migrän kommer från? | 0) Tryck i pannan / 1) Halva huvudet / 2) Mörka rummet / 3) Bultande smärta
+kopc-0115 [Hela kornet] Vilka tre delar av sädeskornet ska finnas med för att något ska räknas som fullkorn? | 0) Kli, agn och stärkelse / 1) Skal, agn och strå / 2) Grodd, rot och blad / 3) Kli, frövita och grodd
+kopc-0116 [Fett i köket] Vilket av dessa fetter består till omkring 93 procent av mättat fett? | 0) Kokosfett / 1) Solrosolja / 2) Olivolja / 3) Rapsolja
+kopc-0117 [Mättnad] I vilken vävnad bildas hormonet leptin, som påverkar hunger och mättnad? | 0) Fettvävnaden / 1) Sköldkörteln / 2) Levern / 3) Magsäcken
+kopc-0118 [Upp och ner] Vad kallas det när man upprepade gånger går ner i vikt genom bantning och sedan upp igen? | 0) Gungbrädebantning / 1) Pendelbantning / 2) Bergochdalbantning / 3) Jojobantning
+kopc-0119 [Dieter] Vad kallas kosten som ska efterlikna vad människan åt som jägare och samlare? | 0) Råkost / 1) Medelhavskost / 2) Vikingakost / 3) Stenålderskost
+kopc-0120 [Dieter] Vilket näringsämne begränsas framför allt i Atkinsdieten? | 0) Salt / 1) Fett / 2) Kolhydrater / 3) Protein
+kopc-0121 [Trampa på] Vad kallas gruppträning på motionscykel till musik, oftast ledd av en instruktör? | 0) Crossfit / 1) Zumba / 2) Spinning / 3) Pilates
+kopc-0122 [Svettigt] Var på kroppen sitter de flesta av våra svettkörtlar? | 0) I pannan / 1) På ryggen / 2) I armhålorna / 3) I handflatorna och fotsulorna
+kopc-0123 [Svettigt] Ungefär hur mycket vätska kan svettkörtlarna avge per timme vid hård aktivitet i värme? | 0) Cirka tio liter / 1) Cirka en matsked / 2) Cirka en deciliter / 3) Cirka två liter
+kopc-0124 [Vikt och längd] Över vilket BMI-värde räknas en vuxen ha fetma? | 0) 20 / 1) 30 / 2) 40 / 3) 25
+kopc-0125 [Fasta] Vad bestämmer periodisk fasta, till skillnad från de flesta dieter? | 0) Hur mycket man ska träna / 1) När man ska äta / 2) Vad man ska äta / 3) Hur mycket man ska dricka
+kopc-0126 [C-vitaminkoll] Vilket av dessa livsmedel innehåller höga halter av C-vitamin? | 0) Smör / 1) Vetemjöl / 2) Strösocker / 3) Svarta vinbär
+kopc-0127 [Energikällor] Vilka två näringsämnen ger kroppen energi förutom kolhydrater? | 0) Vitaminer och mineraler / 1) Fett och protein / 2) Vatten och fibrer / 3) Salt och socker
+kopc-0128 [Skydd mot oxidation] Vad kallas föreningar som motverkar oxidering, till exempel C-vitamin? | 0) Enzymhämmare / 1) Antioxidanter / 2) Elektrolyter / 3) Antikroppar
+kopc-0129 [I kastrullen] Vilken sorts vitaminer lakas lätt ur med kokvattnet när man kokar grönsaker? | 0) Bara A-vitamin / 1) De vattenlösliga / 2) De fettlösliga / 3) Bara D-vitamin
+kopc-0130 [Hos läkaren] Vad händer med benet när läkaren ger ett lätt slag strax under knäskålen? | 0) Det sträcks ut / 1) Det böjs mer / 2) Ingenting händer / 3) Det domnar
+kopc-0131 [Kall vinter] Vilka kroppsdelar drabbas oftast av förfrysning? | 0) Lår och vader / 1) Knän och armbågar / 2) Rygg och mage / 3) Fingrar och tår
+kopc-0132 [Het sommar] Vad kallas det livsfarliga tillstånd då kroppstemperaturen på kort tid blir onormalt hög, till exempel i stark hetta? | 0) Frossa / 1) Feberkramp / 2) Värmeslag / 3) Hypotermi
+kopc-0133 [Svart för ögonen] Ungefär hur stor del av befolkningen beräknas svimma någon gång i livet? | 0) 90 procent / 1) 10 procent / 2) 40–50 procent / 3) 1–2 procent
+kopc-0134 [Magsjuka] Vilken grupp av virus orsakar vinterkräksjuka? | 0) Calicivirus / 1) Rhinovirus / 2) Influensavirus / 3) Herpesvirus
+kopc-0135 [Det bränner] Vad orsakar halsbränna? | 0) Magsaft som når matstrupen / 1) Inflammerade mandlar / 2) För mycket saliv / 3) Galla som når levern
+kopc-0136 [Med stavar] I vilket land uppfanns stavgång, som en del av skidlöparnas sommarträning? | 0) Finland / 1) Sverige / 2) Norge / 3) Österrike
+kopc-0137 [Drömsömn] Hur många gånger per natt brukar man ha en period av REM-sömn? | 0) Två / 1) Fyra eller fem / 2) Tio eller fler / 3) En
+kopc-0138 [Morgonpigg?] Vad kallas en morgonpigg och kvällstrött person i indelningen av människors dygnsrytm? | 0) B-människa / 1) Sjusovare / 2) A-människa / 3) Nattuggla
+kopc-0139 [Muskelkoll] Vad kallas det när en muskel eller annan vävnad förtvinar, till exempel för att den inte används? | 0) Nekros / 1) Atrofi / 2) Fibros / 3) Hypertrofi
+kopc-0140 [Syrebrist] Vad kallas det med en medicinsk term när kroppens vävnader lider brist på syre? | 0) Hyperventilation / 1) Hypotoni / 2) Hypokondri / 3) Hypoxi
+kopc-0141 [Kroppens vatten] Ungefär hur stor del av ett nyfött barns kropp består av vatten? | 0) 30 procent / 1) 50 procent / 2) 90 procent / 3) 70 procent
+kopc-0142 [Kaffepaus] Vilket är världens mest konsumerade psykoaktiva ämne? | 0) Teobromin / 1) Koffein / 2) Alkohol / 3) Nikotin
+kopc-0143 [Luft i magen] Varifrån kommer luften som pyser ut när man rapar? | 0) Från tjocktarmen / 1) Från lungorna / 2) Från magsäcken / 3) Från bihålorna
+kopc-0144 [Hostattack] Vad kallas det när mat eller dryck hamnar fel i luftvägarna så att man börjar hosta? | 0) Sväljreflex / 1) Felsväljning / 2) Halsbränna / 3) Uppstötning
+kopc-0145 [I näsan] Vilken nytta gör snoret för luften vi andas in? | 0) Det tar bort koldioxid ur luften / 1) Det fungerar som ett luftfilter / 2) Det värmer luften till 37 grader / 3) Det tillför luften syre
+kopc-0146 [Muskelfibrer] Vilka muskelfibrer får sin energi främst via syre från blodet? | 0) De långsamma (typ I) / 1) De glatta / 2) Hjärtmuskelns / 3) De snabba (typ II)
+kopc-0147 [Fet fisk] Vilka livsmedel är särskilt rika på D-vitamin? | 0) Fet fisk som lax och sill / 1) Citrusfrukter / 2) Bladgrönsaker / 3) Fullkornsbröd
+kopc-0148 [Små mängder] Vad kallas näringsämnen som vitaminer och mineraler, som kroppen bara behöver i väldigt små mängder? | 0) Makronutrienter / 1) Mikronutrienter / 2) Antioxidanter / 3) Elektrolyter
+kopc-0149 [Goda bakterier] Vad kallas kost eller kosttillskott med levande bakterier som sägs vara bra för hälsan? | 0) Antioxidanter / 1) Prebiotika / 2) Probiotika / 3) Antibiotika
+kopc-0150 [Stilla men tungt] Vad kallas styrketräning där musklerna hålls stilla under belastning, som i övningen plankan? | 0) Plyometrisk träning / 1) Statisk träning / 2) Excentrisk träning / 3) Intervallträning
+kopc-0151 [Alltid trött] Vad kallas sömnstörningen med överdriven dagtrötthet eller behov av onormalt lång nattsömn? | 0) Sömnparalys / 1) Insomni / 2) Hypersomni / 3) Somnambulism
+kopc-0152 [Kalla händer] Vilken färg får fingrarna vid Raynauds fenomen? | 0) Gula / 1) Gröna / 2) Vita / 3) Svarta
+kopc-0153 [Klämd nerv] I vilken del av kroppen sitter karpaltunneln? | 0) Handleden / 1) Knät / 2) Foten / 3) Nacken
+kopc-0154 [Ont i hälen] Vad är en hälsporre? | 0) En bruten tå / 1) En liten kalkutväxt på hälbenet / 2) En blåsa under foten / 3) En inflammerad hälsena
+kopc-0155 [Vid skrivbordet] Vilken typ av arbete förknippas främst med besvären som kallas musarm? | 0) Arbete i kyla / 1) Arbete med djur / 2) Tunga lyft / 3) Datorarbete
+kopc-0156 [Aj i ryggen] Ungefär hur stor andel av alla människor drabbas av ryggsmärta någon gång i livet? | 0) 50 procent / 1) 10 procent / 2) 80 procent / 3) 30 procent
+kopc-0157 [Långsamma rörelser] Vilken kinesisk stridskonst, som ofta utövas som motion, kännetecknas av långsamma rörelser? | 0) Karate / 1) Taekwondo / 2) Tai chi / 3) Judo
+kopc-0158 [Blodtrycket] Vad betyder det medicinska ordet hypertoni? | 0) Lågt blodtryck / 1) Högt blodtryck / 2) Högt blodsocker / 3) Hög feber
+kopc-0159 [Svullet] Vad kallas svullnad som beror på att vätska samlats i vävnaderna? | 0) Hematom / 1) Abscess / 2) Cysta / 3) Ödem
+kopc-0160 [Kärlen] Vad kallas åderförkalkning med ett medicinskt ord? | 0) Aneurysm / 1) Trombos / 2) Embolism / 3) Ateroskleros
+kopc-0161 [God morgon] När på dygnet är halten av hormonet kortisol normalt som högst? | 0) Sent på kvällen / 1) Mitt på dagen / 2) Vid uppvaknandet / 3) Mitt i natten
+kopc-0162 [Sportdryck] Vad kallas de salter som en sportdryck ska ersätta när man har svettats mycket? | 0) Aminosyror / 1) Elektrolyter / 2) Enzymer / 3) Antioxidanter
+kopc-0163 [Vid magsjuka] Vad innehåller vätskeersättning, förutom vatten? | 0) Protein och fibrer / 1) Koffein och socker / 2) Salt och socker / 3) Vitaminer och fett
+kopc-0164 [Nattvandrare] Under vilken del av natten inträffar sömngång vanligen? | 0) Precis före uppvaknandet / 1) Exakt vid midnatt / 2) Under första tredjedelen / 3) Under nattens sista timme
+kopc-0165 [Myt eller fakta?] Är det farligt att väcka någon som går i sömnen? | 0) Ja, personen kan förlora minnet / 1) Ja, personen kan få en hjärtattack / 2) Nej, det finns inga belägg för det / 3) Ja, personen kan bli förlamad
+kopc-0166 [Nattliga ljud] I vilket sovläge förvärras snarkning ofta? | 0) Magläge / 1) Halvsittande / 2) Ryggläge / 3) Sidoläge
+kopc-0167 [Spring!] Vad skiljer löpning från gång, rent rörelsemässigt? | 0) Armarna rör sig inte / 1) Ena foten är alltid i marken / 2) Båda fötterna är ibland i luften samtidigt / 3) Man sätter alltid ned hälen först
+kopc-0168 [Andas in, andas ut] Ungefär hur många andetag per minut tar en frisk vuxen i vila? | 0) 3–5 / 1) 12–20 / 2) 80–100 / 3) 40–50
+kopc-0169 [Pumpen] Ungefär hur mycket blod pumpar hjärtat per minut vid hårt fysiskt arbete? | 0) Cirka 80 liter / 1) Cirka 2 liter / 2) Cirka 5 liter / 3) Cirka 20 liter
+kopc-0170 [Frukt och medicin] Vilken frukts juice visade sig i början av 1990-talet öka koncentrationen av flera läkemedel i blodet? | 0) Ananas / 1) Grapefrukt / 2) Apelsin / 3) Äpple
+kopc-0171 [Nyttigt fett] Vilken sorts fettsyror är fet fisk, valnötter och rapsolja kända källor till? | 0) Omega-3 / 1) Kolesterol / 2) Transfetter / 3) Mättade fettsyror
+kopc-0172 [Vitaminhistoria] Vilket vitamin fann amerikanerna McCollum och Davis i vissa fetter genom försök på råttor? | 0) B1-vitamin / 1) C-vitamin / 2) K-vitamin / 3) A-vitamin
+kopc-0173 [Motion på recept] I vilket land utvecklades metoden fysisk aktivitet på recept, FaR, år 2001? | 0) Kanada / 1) Danmark / 2) Nederländerna / 3) Sverige
+kopc-0174 [Hick!] Hos vilka kan man med ultraljud se att hicka förekommer? | 0) Bara hos vuxna män / 1) Hos ingen, den syns inte / 2) Bara hos idrottare / 3) Hos foster
+kopc-0175 [Proteinpusslet] Vad kallas en kedja av färre än 50 aminosyror, i stället för protein? | 0) Peptid / 1) Nukleotid / 2) Lipid / 3) Polysackarid
+kopc-0176 [Kosttillskott] Vilket ämne, som finns naturligt i kött och fisk, säljs också som kosttillskott för att hjälpa musklerna med energi? | 0) Kreatin / 1) Kollagen / 2) Keratin / 3) Kreatinin
+kopc-0177 [Otillåtet] Vilket manligt könshormon är anabola steroider syntetiska varianter av? | 0) Insulin / 1) Testosteron / 2) Östrogen / 3) Adrenalin
+kopc-0178 [Proteinpulver] Vilket mjölkprotein, som blir kvar i vasslen vid ostframställning, säljs ofta som pulver till kroppsbyggare? | 0) Gluten / 1) Vassleprotein / 2) Kollagen / 3) Kasein
+kopc-0179 [Idrottsskador] Vad kallas de små sprickor i ett ben som uppstår av upprepad överbelastning, till exempel hos löpare? | 0) Stressfraktur / 1) Distorsion / 2) Benhinneinflammation / 3) Luxation
+kopc-0180 [Nyfödd] Ungefär hur mycket gråter ett friskt nyfött barn per dag? | 0) 6–8 timmar / 1) Några minuter / 2) 1–3 timmar / 3) Över 12 timmar
+kopc-0181 [Träningsvideor] Vilken amerikansk skådespelerska gjorde aerobics populärt med träningsvideor på 1980-talet? | 0) Diane Keaton / 1) Goldie Hawn / 2) Meryl Streep / 3) Jane Fonda
+kopc-0182 [Tunga lyft] Vilka tre lyft ingår i idrotten styrkelyft? | 0) Ryck, stöt och press / 1) Bänkpress, chins och dips / 2) Knäböj, ryck och stöt / 3) Knäböj, bänkpress och marklyft
+kopc-0183 [Sötsaker] Vad kallas energi från till exempel rent socker, som saknar vitaminer och mineraler, i dagligt tal? | 0) Snabba proteiner / 1) Lätta kalorier / 2) Döda kolhydrater / 3) Tomma kalorier
+kopc-0184 [Kroppens klocka] Vad kallas yttre signaler, som dagsljus, som ställer om kroppens inre klocka? | 0) Zeitgebers / 1) Pacemakers / 2) Circadiner / 3) Chronons
+kopc-0185 [Nyfödd] Vilket vitamin ges till nyfödda barn för att förebygga en blödningssjukdom? | 0) C-vitamin / 1) B12-vitamin / 2) D-vitamin / 3) K-vitamin
+kopc-0186 [Hälsokost] Vilken gröt förknippas med den finlandssvenske hälsoförespråkaren Are Waerland? | 0) Vällingsgröt / 1) Klappgröt / 2) Kruska / 3) Mannagrynsgröt
+kopc-0187 [Hälsokost] Vilken amerikansk förespråkare för vegetarisk kost har gett namn åt grahamsmjöl? | 0) Horace Fletcher / 1) Sylvester Graham / 2) John Harvey Kellogg / 3) Will Keith Kellogg
+kopc-0188 [Högt upp] Över vilken höjd anges ofta att den så kallade dödszonen börjar, där syret inte räcker för att upprätthålla liv? | 0) 11 000 meter / 1) 3 000 meter / 2) 5 000 meter / 3) 8 000 meter
+kopc-0189 [Under ytan] Vad bildas inuti kroppen vid dykarsjuka, när trycket sjunker för snabbt? | 0) Gasbubblor / 1) Iskristaller / 2) Blodproppar / 3) Saltkristaller
+kopc-0190 [Under ytan] Inandning av vilken gas under högt tryck orsakar djupberusning hos dykare? | 0) Helium / 1) Koldioxid / 2) Syre / 3) Kväve
+kopc-0191 [Lugnt tempo] Vad kallas lätt löpning i lugnt tempo, för motion eller som uppvärmning? | 0) Sprintning / 1) Intervaller / 2) Joggning / 3) Stavgång
+kopc-0192 [På gymmet] Vad kallas det korta träningsredskapet med tyngder i båda ändarna, som man håller i en hand? | 0) Skivstång / 1) Kettlebell / 2) Hantel / 3) Medicinboll
+kopc-0193 [På golvet] Vad kallas övningen där man med bara handflator och tår mot golvet häver kroppen upp tills armarna är raka? | 0) Armhävning / 1) Situps / 2) Plankan / 3) Utfall
+kopc-0194 [På golvet] Vad kallas den gymnastiska övningen där man fäller upp kroppen från liggande till sittande? | 0) Knäböj / 1) Situps / 2) Marklyft / 3) Utfall
+kopc-0195 [I räcket] Vilka muskler aktiveras främst när man drar sig upp i ett räcke (pull-up)? | 0) Bröstmuskeln och triceps / 1) Quadriceps och vaderna / 2) Magmusklerna och sätet / 3) Breda ryggmuskeln och biceps
+kopc-0196 [Idrottsskador] Vad kallas skadan när flera muskelfibrer i en muskel går sönder? | 0) Seninflammation / 1) Muskelbristning / 2) Sendrag / 3) Ledbandsskada
+kopc-0197 [Reflexer] Vad kallas reflexen som utlöses när något rör vid den bakre svalgväggen eller tungans bas? | 0) Hostreflex / 1) Sväljreflex / 2) Nysreflex / 3) Kräkreflex
+kopc-0198 [Barnsömn] Vilken sorts sömn har barn framför allt mer av än äldre? | 0) REM-sömn / 1) Insomningssömn / 2) Djupsömn / 3) Mikrosömn
+kopc-0199 [Sov gott] Vilken del av sömnen beskrivs som särskilt viktig för immunförsvaret och kroppens fysiska återhämtning? | 0) Insomningsfasen / 1) Djupsömnen / 2) Uppvaknandet / 3) Drömsömnen
+kopc-0200 [Nattens arbete] Vilket organ har under REM-sömnen högre ämnesomsättning än i vaket tillstånd? | 0) Hjärnan / 1) Musklerna / 2) Hjärtat / 3) Levern
+kopc-0201 [Myt eller fakta?] Kan man avgöra om en förkylning beror på bakterier eller virus på snorets färg? | 0) Nej, färgen avslöjar inte det / 1) Ja, grönt snor betyder bakterier / 2) Ja, gult snor betyder virus / 3) Ja, vitt snor betyder bakterier
+kopc-0202 [Snuva] Inom hur lång tid brukar symtomen vid en vanlig förkylning försvinna? | 0) Fyra till sex veckor / 1) Sju till tio dagar / 2) Tre månader / 3) Ett till två dygn
+kopc-0203 [I köttdisken] Vilket sorts kött är särskilt rikt på B1-vitaminet tiamin? | 0) Kycklingkött / 1) Fläskkött / 2) Lammkött / 3) Nötkött
+kopc-0204 [Yogamattan] Från vilket land härstammar yoga? | 0) Kina / 1) Indien / 2) Thailand / 3) Japan
+kopc-0205 [Kostexperten] Vad kallas den yrkesskyddade titeln för den som ger nutritionsbehandling och kostrådgivning? | 0) Logoped / 1) Ergoterapeut / 2) Kiropraktor / 3) Dietist
+kopc-0206 [Svensk märkning] Vilken svensk myndighet står bakom symbolen nyckelhålet på mat? | 0) Jordbruksverket / 1) Folkhälsomyndigheten / 2) Livsmedelsverket / 3) Konsumentverket
+kopc-0207 [Töj ut] Vad kallas träning som görs för att förlänga musklerna och öka smidigheten? | 0) Styrkelyft / 1) Plyometri / 2) Intervallträning / 3) Stretching
+kopc-0208 [Myt eller fakta?] Förbättrar morötter synen hos den som redan ser bra? | 0) Nej / 1) Ja, om man äter dem råa / 2) Ja, mörkerseendet blir bättre / 3) Ja, men bara hos barn
+kopc-0209 [Svettigt] Vad kallas det när kroppen fortsätter att svettas en stund efter att man har slutat anstränga sig? | 0) Eftersvettning / 1) Värmeslag / 2) Nattsvettning / 3) Kallsvettning
+kopc-0210 [Dieter] Vilken kost kännetecknas av mycket grönsaker, bönor, olivolja och fisk men lite rött kött? | 0) Stenålderskost / 1) Medelhavskost / 2) Råkost / 3) Atkinsdieten
+kopc-0211 [På menyn] Vad kallas den som äter vegetarisk kost men även fisk? | 0) Lakto-vegetarian / 1) Fruktarian / 2) Vegan / 3) Pescetarian
+kopc-0212 [Sött utan socker] Vad kallas samlingsnamnet för ämnen som ger sötma utan att vara socker? | 0) Emulgeringsmedel / 1) Konserveringsmedel / 2) Smakförstärkare / 3) Sötningsmedel
+kopc-0213 [Steg för steg] Vad kallas mätinstrumentet som räknar hur många steg man tar, även kallat pedometer? | 0) Accelerometer / 1) Pulsklocka / 2) Hastighetsmätare / 3) Stegräknare
+kopc-0214 [Fasta] Vad innebär 5:2-dieten? | 0) Man äter bara mellan klockan 5 och 2 / 1) Man äter fem måltider varannan dag / 2) Man äter mycket lite två dagar i veckan / 3) Man äter fem frukter och två grönsaker
+kopc-0215 [I magen] Vad kallas samlingsnamnet för de bakterier och andra mikroorganismer som lever naturligt i tarmen? | 0) Tarmvilli / 1) Tarmflora / 2) Tarmslem / 3) Tarmludd
+kopc-0216 [Inbyggt element] Vilken typ av fettvävnad har som främsta uppgift att producera värme och finns främst hos nyfödda? | 0) Gult fett / 1) Vitt fett / 2) Underhudsfett / 3) Brunt fett
+kopc-0217 [Fettets hemligheter] Vad kallas fett vars fettsyror har minst två dubbelbindningar? | 0) Mättat / 1) Enkelomättat / 2) Härdat / 3) Fleromättat
+kopc-0218 [Små mängder] Vad står förkortningen I.E. för när man anger mängden av ett vitamin? | 0) Intagen energi / 1) Isolerat element / 2) Individuell exponering / 3) Internationell enhet
+kopc-0219 [Kroppens konserveringsmedel] Vilket vitamin skyddar kroppens fleromättade fettsyror mot härskning? | 0) E-vitamin / 1) D-vitamin / 2) B6-vitamin / 3) C-vitamin
+kopc-0220 [Fettets hemligheter] Vilket fett har högst smältpunkt, mättat eller omättat? | 0) Det beror bara på färgen / 1) Omättat fett / 2) Mättat fett / 3) De har samma smältpunkt
+kopc-0221 [Förstadier] Vad kallas ett förstadium som kroppen kan omvandla till ett verksamt vitamin? | 0) Antivitamin / 1) Provitamin / 2) Prohormon / 3) Koenzym
+kopc-0222 [Förkortningar] Vad står förkortningen RDI för i samband med vitaminer och mineraler? | 0) Registrerad dietistinformation / 1) Relativt daglig insulinnivå / 2) Rekommenderat dagligt intag / 3) Reglerat dosintervall
+kopc-0223 [I näsan] Ungefär hur mycket snor kan näsans slemhinnor bilda under en dag? | 0) Ett par liter / 1) Upp emot ett par deciliter / 2) Ett par matskedar / 3) Några droppar
+kopc-0224 [Åksjuka] Vilka är generellt känsligast för rörelsesjuka, barn eller vuxna? | 0) Lika känsliga / 1) Barn / 2) Bara äldre / 3) Vuxna
+kopc-0225 [Under ytan] Vad händer med dykreflexen när vi blir äldre? | 0) Den mattas av / 1) Den uppstår först i vuxen ålder / 2) Den blir starkare / 3) Den förändras inte alls
+kopc-0226 [På gymmet] Hur mycket väger en tävlingsstång för herrar inom styrkelyft och tyngdlyftning, utan vikter? | 0) 10 kg / 1) 15 kg / 2) 30 kg / 3) 20 kg
+kopc-0227 [Ur led] Vad kallas det med ett medicinskt ord när en led har hoppat ur led? | 0) Luxation / 1) Kontusion / 2) Fraktur / 3) Distorsion
+kopc-0228 [Ont i leden] Vilket ämne bildar kristaller i lederna vid gikt? | 0) Kolesterol / 1) Mjölksyra / 2) Urinsyra / 3) Kalcium
+kopc-0229 [Proteinpusslet] Vilken aminosyra kan kroppen inte omvandla som den ska vid den ärftliga sjukdomen fenylketonuri, PKU? | 0) Tryptofan / 1) Glutamin / 2) Fenylalanin / 3) Leucin
+kopc-0230 [Löparens historia] Vilket motionsredskap uppfanns 1818 av den engelske ingenjören William Cubitt? | 0) Löpbandet / 1) Roddmaskinen / 2) Hanteln / 3) Motionscykeln
+kopc-0231 [Första mjölken] Vad kallas den mjölk som bildas de första dagarna efter en förlossning? | 0) Kärnmjölk / 1) Råmjölk / 2) Skummjölk / 3) Mellanmjölk
+kopc-0232 [Hormoner] Under inverkan av vilket hormon produceras bröstmjölk? | 0) Progesteron / 1) Insulin / 2) Tyroxin / 3) Prolaktin
+kopc-0233 [Fett på djupet] Vad kallas det fett som samlas runt organen i bukhålan och runt tarmarna? | 0) Subkutant fett / 1) Visceralt fett / 2) Underhudsfett / 3) Brunt fett
+kopc-0234 [Fötterna] Vad kallas det när fotvalvet är sänkt? | 0) Hälsporre / 1) Plattfot / 2) Klumpfot / 3) Hålfot
+kopc-0235 [Fötterna] Vilken kroppsdel står snett vid hallux valgus? | 0) Lillfingret / 1) Stortån / 2) Knät / 3) Tummen
+kopc-0236 [Blås ut!] Vad betyder ordet spirometri, en vanlig lungfunktionsundersökning, ordagrant? | 0) Att mäta pulsen / 1) Att mäta andningen / 2) Att mäta blodtrycket / 3) Att mäta syret i blodet
+kopc-0237 [På fingret] Vad mäter en pulsoximeter, som oftast sätts på ett finger? | 0) Blodsockret / 1) Kroppstemperaturen / 2) Blodtrycket / 3) Syremättnaden i blodet
+kopc-0238 [Ämnesomsättning] Vad är ett annat ord för metabolism? | 0) Blodcirkulation / 1) Ämnesomsättning / 2) Celldelning / 3) Matsmältning
+kopc-0239 [Högt upp] Skyddar god kondition mot höjdsjuka? | 0) Ja, men bara under 4 000 meter / 1) Ja, vältränade drabbas aldrig / 2) Nej, det hänger inte direkt ihop / 3) Nej, vältränade drabbas oftare
+kopc-0240 [Sockerkemi] Vilket socker tas upp snabbast av kroppen, glukos eller vanligt strösocker (sackaros)? | 0) Glukos / 1) Inget av dem tas upp / 2) Sackaros / 3) De tas upp exakt lika snabbt
+kopc-0241 [Kallt dopp] Vad kallas den farliga reaktion med hjärtrytmrubbning som personer med hjärtproblem riskerar vid vinterbad? | 0) Dykarsjuka / 1) Djupberusning / 2) Köldchock / 3) Värmeslag
+kopc-0242 [Andas lugnt] Från vilket land kommer qigong, en metod med andning, koncentration och enkla rörelser? | 0) Kina / 1) Korea / 2) Japan / 3) Indien
+kopc-0243 [Svettigt] Vilken är svettningens främsta uppgift? | 0) Att göra huden mjuk / 1) Att avge doftämnen / 2) Att rena blodet från gifter / 3) Att hålla nere kroppstemperaturen
+kopc-0244 [På svenska] Vad heter BMI på svenska? | 0) Balansmåttsindex / 1) Bukmasseindex / 2) Kroppsmåttindex / 3) Kroppsmasseindex
+kopc-0245 [Vaken för länge] Vilken är en akut effekt av sömnbrist? | 0) Skarpare syn / 1) Försämrad koncentration / 2) Bättre minne / 3) Lägre puls
+kopc-0246 [Trött?] Vad är en gäspning? | 0) En ofrivillig sväljning / 1) En snabb utandning genom näsan / 2) En kramp i käkmusklerna / 3) En djup reflexmässig inandning med öppen mun
+kopc-0247 [På gymmet] Vad kallas den cirka två meter långa stålstången där man sätter viktskivor i båda ändarna? | 0) Hantel / 1) Kettlebell / 2) Skivstång / 3) Viktväst
+kopc-0248 [Vintervila] Vad tränar roddare ofta på när klimatet inte tillåter rodd på vattnet? | 0) Roddmaskin / 1) Motionscykel / 2) Löpband / 3) Trappmaskin
+kopc-0249 [Små men viktiga] Vad skiljer vitaminer från mineraler som järn och kalium? | 0) Vitaminer finns bara i växter / 1) Vitaminer är organiska ämnen / 2) Vitaminer är alltid metaller / 3) Vitaminer ger mycket energi
+kopc-0250 [Sockerkemi] Vad kallas sockerarter som laktos och sackaros, som består av två sockerenheter? | 0) Oligopeptider / 1) Disackarider / 2) Monosackarider / 3) Polysackarider

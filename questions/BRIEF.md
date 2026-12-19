@@ -65,3 +65,17 @@ When `check` passes and dupcheck shows no real duplicates, reply with: number of
 
 
 Working at scale: there is no need to keep your whole question list in context. Write your questions in a small Python data file in a scratch folder (e.g. /tmp/<slug>/), generate the JSONL from it with a script that shuffles the answer position, and check in batches of 30–50.
+
+## Lessons from earlier rounds (read this)
+- **Copy evidence from what the checker reads.** `tools/wiki.py text <url>` prints the same text `check` uses
+  (cache first, then the local dump). `corpus.py` can differ for some articles, so never copy evidence from it.
+- **Search for duplicates, don't read the whole list.** `existing_questions.txt` has 15 000 lines. Before writing
+  on a subject, `grep -i` it (and `parts/*.jsonl`) for the subject's key words. Look for the same fact asked
+  in other words, the same fact asked the other way round ("Vem skrev X?" vs "Vad skrev Y?"), and wording that
+  gives away another question's answer ("Vem ritade Turning Torso i Malmö?" when the bank asks where Turning
+  Torso stands). Questions in other categories count too.
+- **Skip shaky facts.** The blind check removed questions built on disputed "first", "oldest", "only" or
+  "largest" claims, disputed origins and etymologies, figures where sources disagree, and options that overlap
+  in meaning ("Himlen" and "Regn" for the blue in a flag). If you hesitate, leave the fact out.
+- **Freeze your file when you finish.** Once `check` passes for the last time, don't regenerate the file: the
+  answer positions must not change after that.

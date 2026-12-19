@@ -1,0 +1,250 @@
+ford-0001 [Förpackat] Vem grundade förpackningsföretaget Tetra Pak 1951 tillsammans med Holger Crafoord? | 0) Axel Wenner-Gren / 1) Ruben Rausing / 2) Sven Wingquist / 3) Ivar Kreuger
+ford-0002 [Förpackat] Vad heter Tetra Paks tegelstensformade, stapelbara förpackning som lanserades 1963? | 0) Tetra Classic / 1) Tetra Prisma / 2) Tetra Brik / 3) Tetra Top
+ford-0003 [Svenska uppköp] Vilket företag köpte separatortillverkaren Alfa-Laval år 1991? | 0) ABB / 1) Electrolux / 2) Atlas Copco / 3) Tetra Pak
+ford-0004 [Företagshistoria] Vilken affärsman genomförde sammanslagningen som skapade Electrolux 1919? | 0) Axel Wenner-Gren / 1) Ivar Kreuger / 2) Marcus Wallenberg / 3) Gustaf Dalén
+ford-0005 [Företagshistoria] Vilket italienskt företag, grundat 1916, köpte Electrolux år 1984? | 0) Smeg / 1) Zanussi / 2) Candy / 3) Indesit
+ford-0006 [I trädgården] Vilket företag ägde Husqvarna mellan 1978 och 2006? | 0) Volvo / 1) Asea / 2) Saab / 3) Electrolux
+ford-0007 [I trädgården] Vilket trädgårdsmärke säljer Husqvarna-koncernen sina produkter under, vid sidan av Husqvarna? | 0) Gardena / 1) Stiga / 2) Kärcher / 3) Black & Decker
+ford-0008 [I verktygslådan] Vilket företagsnamn är verktygsmärket Bahco en förkortning av? | 0) Bahr & Co / 1) Baltiska Handels-Co / 2) BH Ahlqvist & Co / 3) BA Hjort & Co
+ford-0009 [Bokstavsbolag] Vad stod industrigasbolaget Agas namn ursprungligen för? | 0) Allmänna Gasaktiebolaget / 1) Aktiebolaget Gasaccumulator / 2) AB Gasol och Acetylen / 3) Aktiebolaget Gasbelysning
+ford-0010 [Logotyper] Vad finns förutom själva namnet i säkerhetsföretaget Securitas logotyp från 1972? | 0) En röd sköld / 1) Tre röda prickar / 2) Ett hänglås / 3) Ett nyckelhål
+ford-0011 [Svenska rötter] I vilken stad grundades säkerhetsföretaget Securitas 1934? | 0) Helsingborg / 1) Malmö / 2) Norrköping / 3) Göteborg
+ford-0012 [Lås och nycklar] Från vilket land kom låsföretaget Abloy, som 1994 gick ihop med svenska Assa? | 0) Finland / 1) Norge / 2) Danmark / 3) Tyskland
+ford-0013 [Medicinteknik] Vilket företag grundade neurokirurgen Lars Leksell 1972 tillsammans med sin son? | 0) Getinge / 1) Elekta / 2) Gambro / 3) Mölnlycke
+ford-0014 [Bokstavsbolag] Vad stod förkortningen Asea för? | 0) Aktiebolaget Svenska Elektricitetsverk / 1) Allmänna Svenska Energiaktiebolaget / 2) AB Svenska Elektriska Apparater / 3) Allmänna Svenska Elektriska Aktiebolaget
+ford-0015 [Fusioner] I vilken stad fick Asea Brown Boveri sitt säte vid fusionen 1988? | 0) Västerås / 1) Basel / 2) Stockholm / 3) Zürich
+ford-0016 [Skog och papper] Vilken finansman bildade skogsbolaget Svenska Cellulosa AB, SCA, år 1929? | 0) Marcus Wallenberg / 1) Axel Wenner-Gren / 2) Ivar Kreuger / 3) Ernst Wehtje
+ford-0017 [Klädkedjor] Vilket plagg sålde Per-Olof Ahl så mycket av att han fick smeknamnet som blev Kappahl? | 0) Kjolar / 1) Kappor / 2) Klänningar / 3) Koftor
+ford-0018 [Friluftsliv] I vilken stad grundade Åke Nordin friluftsföretaget Fjällräven 1960? | 0) Örnsköldsvik / 1) Östersund / 2) Umeå / 3) Sundsvall
+ford-0019 [Friluftsliv] Vilken ryggsäck, populär över hela världen, lanserade Fjällräven 1978? | 0) Shosho / 1) Tjocken / 2) Kånken / 3) Lappen
+ford-0020 [Friluftsliv] Vilket japanskt företag köpte det svenska outdoormärket Haglöfs år 2010? | 0) Mizuno / 1) Asics / 2) Uniqlo / 3) Yonex
+ford-0021 [Skjortor] I vilket land grundades klädmärket Gant 1949? | 0) Sverige / 1) USA / 2) Storbritannien / 3) Kanada
+ford-0022 [Kostymer] I vilken stad startade 1903 företaget som blev herrmodemärket Tiger of Sweden? | 0) Borås / 1) Norrköping / 2) Uddevalla / 3) Alingsås
+ford-0023 [Barnkläder] Vad är barnklädeskedjan Polarn O. Pyret särskilt känd för? | 0) Rutig flanell / 1) Prickig poplin / 2) Blommig sammet / 3) Randig bomullstrikå
+ford-0024 [Jeans] Vad lovar det svenska jeansmärket Nudie Jeans alla som köper deras jeans? | 0) Pengarna tillbaka efter ett år / 1) Gratis reparationer livet ut / 2) Ett nytt par efter fem år / 3) Gratis tvätt i butik
+ford-0025 [Bilprylar] I vilken stad grundades varuhuskedjan Biltema 1963? | 0) Norrköping / 1) Jönköping / 2) Linköping / 3) Örebro
+ford-0026 [Varuhuskedjor] Vad tillverkade Jula i början, innan det blev en varuhuskedja? | 0) Gräsklippare / 1) Mjölkmaskiner / 2) Snöslungor / 3) Vedkapar
+ford-0027 [Bolaget] Över vilken alkoholhalt får drycker i svensk detaljhandel bara säljas av Systembolaget? | 0) 2,25 volymprocent / 1) 4,5 volymprocent / 2) 5,0 volymprocent / 3) 3,5 volymprocent
+ford-0028 [Svenska märken] Vad är modemärket Björn Borg mest känt för? | 0) Underkläder / 1) Tennisracketar / 2) Solglasögon / 3) Armbandsur
+ford-0029 [Klädkedjor] I vilken stad öppnade Lindex grundare underklädesbutiken Fynd 1954? | 0) Borås / 1) Alingsås / 2) Mölndal / 3) Trollhättan
+ford-0030 [Kaffepaus] Vilken stads namn på latin har gett kaffemärket Gevalia dess namn? | 0) Göteborg / 1) Gävle / 2) Gällivare / 3) Västerås
+ford-0031 [Kaffepaus] Vilken färg har kafferosteriet Löfbergs lyckats varumärkesskydda? | 0) Röd / 1) Grön / 2) Orange / 3) Lila
+ford-0032 [Kaffepaus] I vilken stad grundade bröderna Löfberg sin kaffe- och kolonialvarufirma 1906? | 0) Örebro / 1) Gävle / 2) Karlstad / 3) Västerås
+ford-0033 [Choklad] Från vilket land kom bröderna Cloëtta, som startade sin chokladfabrik 1862? | 0) Italien / 1) Frankrike / 2) Österrike / 3) Schweiz
+ford-0034 [Choklad] Med vilket finländskt företags konfektyrdel gick Cloetta samman år 2000? | 0) Valio / 1) Paulig / 2) Fazer / 3) Panda
+ford-0035 [Formgivning] Vilken formgivare skapade den Maraboulogotyp som infördes i slutet av 1960-talet? | 0) Carl Malmsten / 1) Sigvard Bernadotte / 2) Bruno Mathsson / 3) Sixten Sason
+ford-0036 [Från havet] Vilket företagsnamn förkortades 1906 till Abba? | 0) AB Bohusläns Ansjovis / 1) AB Bröderne Ameln / 2) Anders Bergs Bröders AB / 3) AB Bergens Ansjovis
+ford-0037 [Från havet] I vilken norsk stad grundades 1838 den fiskhandel som blev Abba Seafood? | 0) Bergen / 1) Stavanger / 2) Ålesund / 3) Trondheim
+ford-0038 [I frysdisken] Vilket ord har gett livsmedelsmärket Findus dess namn? | 0) Fiskindustri / 1) Fröindustri / 2) Fältindustri / 3) Fruktindustri
+ford-0039 [I frysdisken] I vilken skånsk ort grundades 1903 det företag som blev Findus? | 0) Eslöv / 1) Kävlinge / 2) Bjuv / 3) Höganäs
+ford-0040 [Tilltugg] Vad står förkortningen OLW för i snacksmärkets namn? | 0) Old London Wasa / 1) Original Light Wafers / 2) Oskar Larssons Wasa / 3) Oscar Lindbergs Wafers
+ford-0041 [Maskotar] Vilket djur är snacksmärket OLW:s maskot Olwen, skapad på 1980-talet? | 0) En räv / 1) En varg / 2) En björn / 3) En uggla
+ford-0042 [Bageriet] I vilken stad startade Anders och Matilda Påhlsson bageriet som blev Pågen, år 1878? | 0) Lund / 1) Malmö / 2) Helsingborg / 3) Kristianstad
+ford-0043 [Bryggerier] Under vilket namn grundades bryggeriet Spendrups 1897? | 0) Grängesbergs Bryggeri / 1) Falu Bryggeri / 2) Bergslagens Bryggeri / 3) Ludvika Bryggeri
+ford-0044 [Bryggerier] I vilken småländsk stad har Åbro Bryggeri sitt säte? | 0) Västervik / 1) Eksjö / 2) Vimmerby / 3) Hultsfred
+ford-0045 [Godispåsen] Vad står godismärket Malaco ursprungligen för? | 0) Malmö Choklad Compani / 1) Mariestads Lakrits Compani / 2) Malmö Karamell Compani / 3) Malmö Lakrits Compani
+ford-0046 [Godispåsen] Vilket svenskt godisföretag skapade vingummit Swedish Fish för den amerikanska marknaden? | 0) Malaco / 1) Ahlgrens / 2) Bubs / 3) Mazetti
+ford-0047 [Glassdisken] Vad står namnet på glassföretaget Sia Glass för? | 0) Svensk Isglass Aktiebolag / 1) Skånes Industri Aktiebolag / 2) Slöinge Industri Aktiebolag / 3) Sveriges Isfabrik Aktiebolag
+ford-0048 [Glassdisken] Vad hette företaget bakom GB Glace från början? | 0) Göteborgs Glace / 1) Gustaf Bergs Glace / 2) Glace-Bolaget / 3) Glassbolaget i Borås
+ford-0049 [Glassbilen] Vilket komikerpars signaturmelodi påminner Hemglassbilens välkända melodi om? | 0) Helan och Halvan / 1) Hasse och Tage / 2) Abbott och Costello / 3) Martin och Lewis
+ford-0050 [Tilltugg] Vad sålde Estrella från vagnar i Västsverige innan företaget började göra chips? | 0) Glass / 1) Varmkorv / 2) Sockervadd / 3) Popcorn
+ford-0051 [Bageriet] I vilken norrbottnisk ort har bageriföretaget Polarbröd sina rötter? | 0) Kalix / 1) Haparanda / 2) Älvsbyn / 3) Boden
+ford-0052 [Svenska uppköp] Vilken fransk dryckeskoncern köpte Vin & Sprit, med Absolut Vodka, år 2008? | 0) Pernod Ricard / 1) LVMH / 2) Rémy Cointreau / 3) Diageo
+ford-0053 [Brännvin] Vems Absolut Rent Brännvin från 1800-talet räknas som ursprunget till Absolut Vodka? | 0) Johan Albrecht Pripp / 1) Lars Olsson Smith / 2) Carl Abraham Arfwedson / 3) Pehr Lagerhjelm
+ford-0054 [Skånska märken] Vilket antiseptiskt medel utvecklade Per Håkansson, vars ättiksfabrik i Eslöv blev grunden till Felix? | 0) Salubrin / 1) Alsolsprit / 2) Jodopax / 3) Kamferdroppar
+ford-0055 [Smycken] Från vilket land kommer smyckesföretaget Pandora, grundat 1982? | 0) Italien / 1) Norge / 2) Danmark / 3) Nederländerna
+ford-0056 [Silver och design] Vilken dansk silversmed grundade det designföretag som fortfarande bär hans namn? | 0) Georg Jensen / 1) Arne Jacobsen / 2) Poul Henningsen / 3) Hans J. Wegner
+ford-0057 [Sportmärken] I vilket land grundades sportmärket Hummel 1923? | 0) Danmark / 1) Nederländerna / 2) Sverige / 3) Tyskland
+ford-0058 [Klädjättar] Vilket danskt familjeföretag står bakom klädmärkena Jack & Jones och Vero Moda? | 0) Bestseller / 1) Jysk / 2) Ecco / 3) Søstrene Grene
+ford-0059 [Godis från Danmark] Vilket yrke hade Hans Trojel och V. H. Meyer, som grundade godisföretaget Toms 1924? | 0) Bagare / 1) Sjökaptener / 2) Tandläkare / 3) Apotekare
+ford-0060 [Dansk läkemedel] Vilken forntida egyptisk gud finns avbildad i läkemedelsföretaget Novo Nordisks logotyp? | 0) Horus / 1) Anubis / 2) Apis / 3) Ra
+ford-0061 [Fönster mot himlen] Vilka två begrepp har gett takfönstermärket Velux dess namn? | 0) Ventilation och ljus / 1) Värme och ljus / 2) Utsikt och luft / 3) Vädring och värme
+ford-0062 [Dammsugare] Vad tillverkade danska dammsugarföretaget Nilfisk under namnet Nimbus? | 0) Cyklar / 1) Utombordsmotorer / 2) Motorcyklar / 3) Radioapparater
+ford-0063 [Hemelektronik] Vad tillverkade Bang & Olufsen till en början, efter starten 1925? | 0) Grammofoner / 1) Telefonapparater / 2) Batterieliminatorer och laddare / 3) Elektriska kylskåp
+ford-0064 [Ölets historia] Vem grundade bryggeriet Carlsberg i Köpenhamn 1847? | 0) Philip Heyman / 1) Gerard Heineken / 2) Johan Throne Holst / 3) J. C. Jacobsen
+ford-0065 [Ölets historia] Vilket svenskt bryggeri köpte danska Carlsberg år 1996? | 0) Spendrups / 1) Falcon / 2) Åbro / 3) Krönleins
+ford-0066 [Klossarnas historia] Av vilket material tillverkade Lego sina leksaker innan plasten tog över? | 0) Plåt / 1) Gjutjärn / 2) Kartong / 3) Trä
+ford-0067 [Klossarnas historia] Vilket år fick legoklossen de ihåliga rören på undersidan, så att bitarna håller ihop bättre? | 0) 1949 / 1) 1963 / 2) 1958 / 3) 1971
+ford-0068 [Klossarnas historia] Vem räknas som uppfinnaren av Legos byggsystem, son till företagets grundare? | 0) Kjeld Kirk Kristiansen / 1) Godtfred Kirk Christiansen / 2) Thomas Kirk Kristiansen / 3) Jørgen Vig Knudstorp
+ford-0069 [Till sjöss] Vilket år grundades det danska sjöfartsföretaget Mærsk? | 0) 1904 / 1) 1871 / 2) 1928 / 3) 1946
+ford-0070 [Norsk choklad] Vilket norskt chokladföretag köpte Johan Throne Holst 1892 och gjorde dominerande i Norge? | 0) Nidar / 1) Brynild / 2) Kavli / 3) Freia
+ford-0071 [Norska bolag] Under vilket namn grundades norska Telenor 1855? | 0) Norsk Telefonverk / 1) Det Norske Telegrafselskab / 2) Norges telegrafverk / 3) Kristiania Telefonkompani
+ford-0072 [Norska bolag] Med vilken verksamhet vid Løkken Verk började norska Orklas historia på 1600-talet? | 0) Gruvbrytning / 1) Sågverk / 2) Laxfiske / 3) Glastillverkning
+ford-0073 [Mediehus] Vad var den norska mediekoncernen Schibsted när Christian Schibsted grundade den 1839? | 0) En bokhandel / 1) Ett pappersbruk / 2) En nyhetsbyrå / 3) Ett boktryckeri
+ford-0074 [På smörgåsen] Under vilket varumärke såldes den bredbara mjukost som norrmannen Olav Kavli uppfann 1924? | 0) Jarlsberg / 1) Snøfrisk / 2) Philadelphia / 3) Primula
+ford-0075 [I skidspåret] I samarbete med vilket svenskt företag utvecklades på 1940-talet skidvallan Swix? | 0) Pharmacia / 1) Astra / 2) Perstorp / 3) Nobel Industrier
+ford-0076 [Kaffepaus] Från vilken tysk stad kom Gustav Paulig, som grundade det finländska kaffeföretaget Paulig 1876? | 0) Hamburg / 1) Bremen / 2) Rostock / 3) Lübeck
+ford-0077 [I luften] Under vilket namn grundades flygbolaget Finnair? | 0) Aeronaut / 1) Suomen Lentoyhtiö / 2) Helsinki Air / 3) Aero O/Y
+ford-0078 [Porslin] Vilket svenskt porslinsföretag grundade finländska Arabia som filial 1873? | 0) Gustavsberg / 1) Rörstrand / 2) Gefle Porslinsfabrik / 3) Upsala-Ekeby
+ford-0079 [Finska företag] Vad tillverkar det finländska företaget Rapala, grundat av Lauri Rapala 1936? | 0) Skidbindningar / 1) Wobblers och andra fiskedrag / 2) Kompasser / 3) Pulsklockor
+ford-0080 [Energibolag] Vilket energibolag bildades 1998 när finländska Neste gick ihop med Imatran Voima? | 0) Vattenfall / 1) Fingrid / 2) Fortum / 3) Gasum
+ford-0081 [Sportutrustning] Inom vilken bransch startade finländska Amer Sports när företaget grundades 1950? | 0) Tobak / 1) Textil / 2) Skogsindustri / 3) Livsmedel
+ford-0082 [I luften] I vilken stad grundades det flygbolag som senare blev Icelandair? | 0) Reykjavik / 1) Keflavík / 2) Ísafjörður / 3) Akureyri
+ford-0083 [Möbeljätten] Utanför vilken huvudstad öppnade Ikea sitt första varuhus utanför Sverige, år 1963? | 0) Köpenhamn / 1) Helsingfors / 2) Zürich / 3) Oslo
+ford-0084 [Möbeljätten] Vilket år kom den sista utgåvan av Ikeas årliga katalog, som getts ut sedan 1951? | 0) 2016 / 1) 2019 / 2) 2021 / 3) 2023
+ford-0085 [Modekedjan] Vilken modeskapare gjorde en uppmärksammad kollektion för H&M år 2004? | 0) Karl Lagerfeld / 1) Giorgio Armani / 2) Jean Paul Gaultier / 3) Valentino Garavani
+ford-0086 [I butiken] I vilken stad grundade Hakon Swenson 1917 det inköpsbolag som blev en del av Ica? | 0) Örebro / 1) Uppsala / 2) Västerås / 3) Eskilstuna
+ford-0087 [Varuhus] Vems initialer bildar namnet på det tidigare Stockholmsvaruhuset PUB? | 0) Paul Urbanus Bergström / 1) Per Ulrik Berg / 2) Pehr Urban Brahe / 3) Petrus Ulf Bonde
+ford-0088 [Varuhus] Vilken blivande filmstjärna anställdes som expedit på varuhuset PUB i Stockholm 1920? | 0) Greta Garbo / 1) Ingrid Bergman / 2) Zarah Leander / 3) Anita Ekberg
+ford-0089 [Butikskedjor] Vad var Mathilda Hamilton, som 1901 öppnade den butik i Stockholm som blev Indiska? | 0) Missionär / 1) Sjuksköterska / 2) Konstnär / 3) Diplomat
+ford-0090 [Postorder] Hur fick postorderföretaget Ellos sitt namn? | 0) Av grundarnas initialer L och O / 1) Efter orten Ellös på Orust / 2) Efter grundarens dotter Ellen / 3) Av spanskans ord för de
+ford-0091 [Med posten] Med vilket lands postverk gick svenska Posten samman 2009, i det som blev Postnord? | 0) Norge / 1) Finland / 2) Tyskland / 3) Danmark
+ford-0092 [Hotellkedjor] Vilket oljebolag öppnade 1963 det motell i Laxå som blev starten på hotellkedjan Scandic? | 0) Shell / 1) Esso / 2) Gulf / 3) BP
+ford-0093 [Spel och dobbel] Vilka två statliga bolag slogs ihop till Svenska Spel 1997? | 0) Tipstjänst och ATG / 1) Penninglotteriet och ATG / 2) Penninglotteriet och Tipstjänst / 3) Tipstjänst och Systembolaget
+ford-0094 [Lek och spel] Vilket spel började Stiga tillverka 1957, med stor framgång? | 0) Fia med knuff / 1) Bordtennisbord / 2) Biljardbord / 3) Bordshockey
+ford-0095 [Lek och spel] I vilken småländsk stad startade Stig Hjelmquist företaget Stiga 1934? | 0) Nässjö / 1) Tranås / 2) Eksjö / 3) Värnamo
+ford-0096 [På isen] Vad är ishockeymärket Jofa en förkortning av? | 0) Jonssons fabriker / 1) Johanssons fabriker / 2) Josefssons fabriker / 3) Jämtlands fabriker
+ford-0097 [I slidan] I vilket landskap tillverkas den klassiska Morakniven? | 0) Hälsingland / 1) Värmland / 2) Jämtland / 3) Dalarna
+ford-0098 [Porslin] Till vilken stad flyttades Rörstrands porslinstillverkning stegvis mellan 1936 och 1941? | 0) Lidköping / 1) Höganäs / 2) Karlskrona / 3) Gävle
+ford-0099 [Glasriket] Hur fick glasbruket Kosta, anlagt 1741, sitt namn? | 0) Av ägarnas efternamn Koskull och Staël / 1) Efter latinets costa, revben / 2) Efter en glasbruksort i Thüringen / 3) Efter kustvägen mot Kalmar
+ford-0100 [Lågpris] Vem grundade lågprisvaruhuset Gekås i Ullared 1963? | 0) Sten Åke Lindholm / 1) Erling Persson / 2) Per-Olof Ahl / 3) Göran Karlsson
+ford-0101 [Varuhus] Vem tog initiativ till sammanslagningen som bildade Nordiska Kompaniet 1902? | 0) Paul U. Bergström / 1) Josef Sachs / 2) Johan Petter Åhlén / 3) Hakon Swenson
+ford-0102 [Varuhus] Vilken arkitekt ritade NK:s varuhus vid Hamngatan i Stockholm, invigt 1915? | 0) Ferdinand Boberg / 1) Ragnar Östberg / 2) Isak Gustaf Clason / 3) Gunnar Asplund
+ford-0103 [Svenska jättar] Vilken sorts produkter är Electrolux en av världens största tillverkare av? | 0) Lastbilar / 1) Mobiltelefoner / 2) Läkemedel / 3) Vitvaror
+ford-0104 [Förpackat] I vilket land grundades förpackningsföretaget Tetra Pak 1951? | 0) Schweiz / 1) Sverige / 2) Danmark / 3) Nederländerna
+ford-0105 [Reklamens värld] Vilket bryggeri lanserade 1973 sloganen The best beer in the world? | 0) Heineken / 1) Carlsberg / 2) Tuborg / 3) Stella Artois
+ford-0106 [Märkessymboler] Vad påminner Husqvarnas logotyp om, med rötter i företagets vapentillverkning? | 0) En kunglig krona / 1) En musköts pipsikte / 2) Ett kugghjul / 3) En sågklinga
+ford-0107 [Svenska märken] Vilka produkter är det svenska varumärket Thule kanske mest känt för? | 0) Vinterdäck / 1) Bilbarnstolar / 2) Takboxar och takräcken / 3) Motorvärmare
+ford-0108 [Möbeljätten] Efter vad får Ikeas stolar oftast sina produktnamn? | 0) Svenska sjöar / 1) Skandinaviska flicknamn / 2) Skandinaviska pojknamn / 3) Växter
+ford-0109 [Brännvin] I vilket land lanserades den moderna Absolut Vodka år 1979? | 0) Sverige / 1) Storbritannien / 2) Frankrike / 3) USA
+ford-0110 [Kanoner och krut] Vilken berömd uppfinnare var huvudägare i vapenföretaget Bofors 1894–1896? | 0) John Ericsson / 1) Gustaf de Laval / 2) Lars Magnus Ericsson / 3) Alfred Nobel
+ford-0111 [Skönhet] I vilket land grundades kosmetikaföretaget Oriflame 1967? | 0) Schweiz / 1) Frankrike / 2) Sverige / 3) Finland
+ford-0112 [Framtidsindustri] Vad skulle svenska Northvolt tillverka i sin fabrik vid Skellefteå? | 0) Vindkraftverk / 1) Litiumjonbatterier / 2) Solceller / 3) Elbilar
+ford-0113 [Svenska jättar] Inom vilket område verkar koncernen Assa Abloy? | 0) Kullager / 1) Vitvaror / 2) Förpackningar / 3) Lås och dörrlösningar
+ford-0114 [Industrin] Inom vilket av dessa teknikområden är Atlas Copco verksamt? | 0) Mobiltelefoni / 1) Läkemedel / 2) Kompressorer / 3) Livsmedel
+ford-0115 [Modekedjan] Vad står namnet på H&M:s butikskedja COS för, lanserad 2007? | 0) Collection of Style / 1) Clothes of Sweden / 2) Colours of Scandinavia / 3) City Outfit Store
+ford-0116 [Klockor] I vilket land grundades klockmärket Daniel Wellington 2011? | 0) Storbritannien / 1) Schweiz / 2) USA / 3) Sverige
+ford-0117 [Kakburken] Vilket företag tillverkar nougatkakan Ballerina? | 0) Göteborgs Kex / 1) Cloetta / 2) Pågen / 3) Marabou
+ford-0118 [Godispåsen] Vilken chokladbit med toffeefyllning lanserades 1941, då som praliner i en rulle? | 0) Center / 1) Kexchoklad / 2) Daim / 3) Japp
+ford-0119 [Julgodis] Vilken form har det klassiska skumgodiset Cloetta Juleskum? | 0) Granar / 1) Stjärnor / 2) Pepparkaksgubbar / 3) Jultomtar
+ford-0120 [Halstabletter] Från vilket land importerades Läkerolpastillen när den lanserades i Sverige 1909? | 0) Tyskland / 1) Schweiz / 2) England / 3) Danmark
+ford-0121 [Bubbelvatten] I vilken region hämtas vattnet till bordsvattnet Loka? | 0) Roslagen / 1) Österlen / 2) Bergslagen / 3) Höga kusten
+ford-0122 [Läsk och saft] I vilken sorts förpackning såldes fruktdrycken Festis när den lanserades 1961? | 0) Glasflaska / 1) Plåtburk / 2) Pyramidförpackning / 3) Plastpåse
+ford-0123 [Reklamens värld] Vilken rollfigur spelade Hans Mosesson i Icas reklamfilmer från 2001? | 0) Stig / 1) Ulf / 2) Roger / 3) Kajsa
+ford-0124 [Bolaget] Till vilken ålder sänktes åldersgränsen på Systembolaget år 1969? | 0) 18 år / 1) 19 år / 2) 20 år / 3) 21 år
+ford-0125 [På smörgåsen] Vilket mejeriföretag äger och marknadsför matfettet Bregott? | 0) Skånemejerier / 1) Norrmejerier / 2) Valio / 3) Arla
+ford-0126 [Bryggerier] Vilket bryggeri äger ölmärket Norrlands Guld? | 0) Carlsberg Sverige / 1) Åbro / 2) Krönleins / 3) Spendrups
+ford-0127 [Tändstickor] Vilka går intäkterna från Solstickans tändsticksaskar till? | 0) Sjöräddningen / 1) Barn och gamla / 2) Cancerforskning / 3) Djurskydd
+ford-0128 [I kiosken] Var började Pressbyråns föregångare sälja lösnummer av tidningar på uppdrag av SJ år 1899? | 0) På posten / 1) På järnvägsstationer / 2) På ångbåtar / 3) På torgen
+ford-0129 [På travet] Vad står förkortningen ATG för? | 0) Aktiebolaget Trav och Galopp / 1) Allmänna Tips- och Gissningsbolaget / 2) AB Totalisator och Galopp / 3) Aktiebolaget Travsport Göteborg
+ford-0130 [I backen] I vilken fjällort grundades klädmärket Peak Performance 1986? | 0) Åre / 1) Sälen / 2) Vemdalen / 3) Riksgränsen
+ford-0131 [Göteborgsföretag] Vad tillverkar det göteborgska företaget Ballograf? | 0) Kulspetspennor / 1) Linjaler / 2) Häftapparater / 3) Gem
+ford-0132 [Glassdisken] Vad har glasspinnen Nogger fått sitt namn efter, enligt tillverkaren? | 0) Nötter / 1) Norge / 2) Nougat / 3) Engelskans nugget
+ford-0133 [Tändstickor] Vilka bröder startade tändstickstillverkningen i Jönköping på 1840-talet? | 0) Bröderna Lundström / 1) Bröderna Nobel / 2) Bröderna Kreuger / 3) Bröderna Ameln
+ford-0134 [På smörgåsen] Vilket företag lanserade smörgåskaviaren Kalles under 1950-talet? | 0) Abba / 1) Findus / 2) Felix / 3) Scan
+ford-0135 [Snabbmat] I vilken norrbottnisk ort grundades hamburgerkedjan Max 1968? | 0) Kiruna / 1) Luleå / 2) Piteå / 3) Gällivare
+ford-0136 [Korv med bröd] Efter vem fick korven Sibylla sitt namn på 1930-talet? | 0) Grundarens dotter Sibylla / 1) Arvprinsen Gustaf Adolfs hustru Sibylla / 2) En spåkvinna i en populär film / 3) Sierskan Sibylla i romersk sägen
+ford-0137 [Läsk och saft] Under vilket namn såldes läskedrycken Champis när den togs fram 1910? | 0) Champagnesoda / 1) Champagneläskedryck / 2) Pärlande äppelmust / 3) Roberts Champagne
+ford-0138 [Chokladasken] Under vilket varumärke säljs chokladasken Aladdin, introducerad 1939? | 0) Cloetta / 1) Marabou / 2) Fazer / 3) Anthon Berg
+ford-0139 [Chokladdryck] I vilket land tillverkas den svenska chokladdrycken Pucko sedan 2005? | 0) Sverige / 1) Norge / 2) Danmark / 3) Tyskland
+ford-0140 [Trafiksäkerhet] Vilken produkt började bilsäkerhetsföretaget Autoliv tillverka 1956? | 0) Krockkuddar / 1) Säkerhetsbälten / 2) Bilbarnstolar / 3) Vinterdäck
+ford-0141 [Fikapaus] I vilken stad öppnade det första Espresso House 1996? | 0) Malmö / 1) Lund / 2) Göteborg / 3) Uppsala
+ford-0142 [I skafferiet] Vilken storsäljare lanserade Kungsörnen 1961? | 0) Kärnvetemjöl / 1) Pannkaksmix / 2) Snabbmakaroner / 3) Havregryn
+ford-0143 [Märkessymboler] Vilken form har köttföretaget Scans röda logotyp med namnet i vitt? | 0) Triangel / 1) Oval / 2) Sexhörning / 3) Hjärta
+ford-0144 [I frysdisken] Vilket företag började tillverka piroggerna Gorby's 1989? | 0) Findus / 1) Felix / 2) Scan / 3) Dafgårds
+ford-0145 [Modekedjan] I vilket land öppnade H&M sin första butik utanför Sverige, år 1964? | 0) Danmark / 1) Norge / 2) Finland / 3) Storbritannien
+ford-0146 [I luften] Vilket företag tillverkar stridsflygplanet JAS 39 Gripen? | 0) Volvo / 1) Scania / 2) Bofors / 3) Saab
+ford-0147 [I butiken] Vilket namn användes för Kooperativa förbundets dagligvarubutiker? | 0) Hemköp / 1) Vivo / 2) Tempo / 3) Konsum
+ford-0148 [Lågpris] Vems överskottsmateriel började föregångaren till lågpriskedjan ÖoB sälja 1960? | 0) Försvarets / 1) Postens / 2) SJ:s / 3) Televerkets
+ford-0149 [Hemelektronik] I vilken norsk koncern ingår elektronikkedjan Elgiganten? | 0) Reitangruppen / 1) Elkjøp / 2) Orkla / 3) Schibsted
+ford-0150 [Svensk industri] Vad tillverkade företaget Primus i Stockholm, som blev en storsäljare över hela världen? | 0) Fotogenkök / 1) Symaskiner / 2) Cyklar / 3) Strykjärn
+ford-0151 [Svenska märken] Vilka produkter är Helsingborgsföretaget Tretorn känt för? | 0) Cyklar och mopeder / 1) Kaffe och te / 2) Gummistövlar och tennisbollar / 3) Porslin och glas
+ford-0152 [Ölets historia] I vilken stad drev Johan Albrecht Pripp sitt bryggeri från 1828? | 0) Stockholm / 1) Göteborg / 2) Malmö / 3) Norrköping
+ford-0153 [Mejeriet] Varifrån kommer mejeriföretaget Arlas namn? | 0) Grundaren Arvid Larsson / 1) Gården Stora Arla i Västmanland / 2) Orten Arlöv i Skåne / 3) Förkortning för Andelsmejerier i Lantbruket
+ford-0154 [Norska kedjor] Vad står Rema för i namnet på den norska matvarukedjan Rema 1000? | 0) Rabatt Marked / 1) Riktig Enkel Mat / 2) Reitans Matvarer / 3) Reitan Mat
+ford-0155 [Logotyper] Vad föreställer det danska rederiet Mærsks logotyp? | 0) Ett vitt ankare / 1) En vit krona / 2) En vit sjuuddig stjärna / 3) Ett vitt fyrtorn
+ford-0156 [Energibolag] Vad hette det danska energibolaget Ørsted innan namnbytet 2017? | 0) Dansk Energi / 1) Elsam / 2) DONG Energy / 3) Vattenfall Danmark
+ford-0157 [Dansk design] Vilken sorts kaffebryggare är det danska företaget Bodum särskilt känt för? | 0) Mokabryggare / 1) Espressomaskin / 2) Presskanna / 3) Perkolator
+ford-0158 [Spel och dobbel] Vilken är den officiella taglinen för Svenska Spels trisslott, lanserad 1986? | 0) Alla kan vinna / 1) Skrapa fram lyckan / 2) Plötsligt händer det / 3) Det kan bli du
+ford-0159 [Porslin] På vilken ö utanför Stockholm låg Gustavsbergs porslinsfabrik? | 0) Värmdö / 1) Lidingö / 2) Ingarö / 3) Ekerö
+ford-0160 [I verktygslådan] Vilket mätverktyg har tillverkats i Hultafors sedan 1883? | 0) Vattenpass / 1) Måttband / 2) Tumstockar / 3) Skjutmått
+ford-0161 [I verktygslådan] Vad tillverkar Gränsfors Bruk i Hälsingland, mest för export? | 0) Yxor / 1) Knivar / 2) Sågar / 3) Hammare
+ford-0162 [Bageriet] Ur vad kom idén till Pågens Gifflar på 1970-talet? | 0) Överblivna wienerbröd / 1) Ett recept från Wien / 2) Feltillverkade kanelsnäckor / 3) En tävling bland kunderna
+ford-0163 [Porslin] Vilka muggar är det finländska porslinsmärket Arabia särskilt känt för? | 0) Pippimuggar / 1) Bamsemuggar / 2) Muminmuggar / 3) Alfonsmuggar
+ford-0164 [Godispåsen] Vilket godisföretag lanserade godispåsarna Gott & blandat 1979? | 0) Ahlgrens / 1) Bubs / 2) Malaco / 3) Haribo
+ford-0165 [Chokladhyllan] Vilken av dessa Cloettaprodukter lanserades redan 1913? | 0) Guldnougat / 1) Kexchoklad / 2) Center / 3) Mums-mums
+ford-0166 [Läkemedel] Vilket danskt läkemedelsföretag står bakom Ozempic och Wegovy? | 0) Lundbeck / 1) Leo Pharma / 2) AstraZeneca / 3) Novo Nordisk
+ford-0167 [Byggjättar] Under vilket namn grundades byggkoncernen Skanska i Malmö 1887? | 0) Skånes Byggnadsaktiebolag / 1) Malmö Cementfabrik / 2) Skånska Cementgjuteriet / 3) Skånska Stenhuggeriet
+ford-0168 [Byggjättar] Vad står byggföretaget Peabs namn ursprungligen för? | 0) Persson Entreprenad Aktiebolag / 1) Petterssons Byggnads AB / 2) Paulsson Entreprenad Aktiebolag / 3) Plattsättning och Entreprenad AB
+ford-0169 [På macken] Från vilket land kommer oljebolaget som äger halva bensinkedjan OKQ8? | 0) Qatar / 1) Kuwait / 2) Saudiarabien / 3) Förenade Arabemiraten
+ford-0170 [På macken] Vilket oljebolags svenska bensinstationer bytte namn till Circle K 2016? | 0) Shell / 1) Statoil / 2) Preem / 3) Q8
+ford-0171 [Skånsk industri] Vilka produkter är Ifö i Bromölla särskilt känt för att tillverka? | 0) Kylskåp och frysar / 1) Golv och parkett / 2) Toalettstolar och tvättställ / 3) Fönster och dörrar
+ford-0172 [Ölets historia] Vad har gett det danska ölmärket Tuborg dess namn? | 0) Ett hamnområde norr om Köpenhamn / 1) Grundarens gård på Fyn / 2) En medeltida borg på Själland / 3) Ett kungligt jaktslott
+ford-0173 [Skånsk industri] Vad tillverkade Trelleborg AB när företaget grundades 1905? | 0) Gummiprodukter / 1) Glasflaskor / 2) Cement / 3) Tegel
+ford-0174 [Svenska klassiker] Vilken produkt är Barnängen, grundat på Södermalm 1868, främst känt för? | 0) Tvål / 1) Tandkräm / 2) Stearinljus / 3) Tändstickor
+ford-0175 [Svenska klassiker] Vilken sorts produkt har sålts under det svenska märket Stomatol sedan tidigt 1900-tal? | 0) Hudkräm / 1) Tandkräm / 2) Hostmedicin / 3) Schampo
+ford-0176 [Finskt öl] Vad betyder namnet på det finländska ölet Lapin Kulta? | 0) Lapplands öl / 1) Norrskenets guld / 2) Lapplands guld / 3) Fjällets källa
+ford-0177 [I skafferiet] Vad framställde det skånska företaget Önos när det grundades 1903? | 0) Senap / 1) Vin / 2) Knäckebröd / 3) Ost
+ford-0178 [I skafferiet] Vilken soppa i pulverform är varumärket Ekströms bland annat känt för? | 0) Ärtsoppa / 1) Tomatsoppa / 2) Löksoppa / 3) Blåbärssoppa
+ford-0179 [Smycken] Vilken sorts smycken är danska Pandora särskilt känt för? | 0) Berlockarmband / 1) Pärlhalsband / 2) Signetringar / 3) Fickur
+ford-0180 [Klädkedjor] I vilken stad har modekedjan Gina Tricot sitt huvudkontor? | 0) Göteborg / 1) Jönköping / 2) Borås / 3) Stockholm
+ford-0181 [Svenska märken] Vilka produkter tillverkar det svenska företaget Duni? | 0) Skruv och spik / 1) Servetter och annat för dukning / 2) Cykeldelar / 3) Sportskor
+ford-0182 [Betala sen] Vad har svenska Klarna blivit känt för att erbjuda e-handelns kunder? | 0) Att betala i efterhand / 1) Gratis frakt / 2) Betalning med kryptovaluta / 3) Kontantbetalning vid dörren
+ford-0183 [Stockholmsföretag] Vad tillverkar Liljeholmens, grundat i Stockholm 1839? | 0) Tändstickor / 1) Tvål / 2) Stearinljus / 3) Fotogenlampor
+ford-0184 [Logotyper] Vad föreställer färgmärket Beckers logotyp från 1967? | 0) En pensel / 1) En regnbåge / 2) En färgburk / 3) En solnedgång
+ford-0185 [Hemma] Vad tillverkar företaget Kährs i Nybro? | 0) Kristallglas / 1) Tändstickor / 2) Trägolv / 3) Porslin
+ford-0186 [Värme] Hur fick värmepumpstillverkaren Nibe sitt namn? | 0) Av grundaren Nils Bernerups initialer / 1) Efter orten Nibe i Danmark / 2) Av orden ny energi / 3) Efter en ö i sjön Bolmen
+ford-0187 [Första hjälpen] Vilken övningsdocka för hjärt-lungräddning introducerade norska Laerdal 1960? | 0) Medi Mary / 1) Rescue Rita / 2) Resusci Anne / 3) Life Lisa
+ford-0188 [Första hjälpen] Vad tillverkade norska Laerdal innan företaget satsade på medicinsk utrustning? | 0) Skidor / 1) Fiskeredskap / 2) Möbler / 3) Leksaker
+ford-0189 [Läsk och saft] Vilken smak hade läskedrycken Zingo när den lanserades 1962? | 0) Citron / 1) Hallon / 2) Apelsin / 3) Päron
+ford-0190 [Frukostbordet] Av vilket sädesslag består frukostflingorna Kalaspuffar? | 0) Havre / 1) Majs / 2) Vete / 3) Ris
+ford-0191 [Pumpar] I vilket land har pumptillverkaren Grundfos sitt säte? | 0) Tyskland / 1) Sverige / 2) Nederländerna / 3) Danmark
+ford-0192 [Industrin] Från vilket land kommer industrikoncernen Wärtsilä, känd för fartygsmotorer? | 0) Sverige / 1) Norge / 2) Tyskland / 3) Finland
+ford-0193 [Norska märken] Vad tillverkar det norska företaget Jøtul? | 0) Kaminer av gjutjärn / 1) Skidor / 2) Båtmotorer / 3) Ylletröjor
+ford-0194 [Danska kedjor] I vilket land finns varuhuskedjan Magasin du Nord? | 0) Norge / 1) Frankrike / 2) Danmark / 3) Belgien
+ford-0195 [Nordatlanten] I vilket land finns livsmedelskedjan Bónus, grundad 1989? | 0) Norge / 1) Danmark / 2) Island / 3) Irland
+ford-0196 [Märkessymboler] Vilken metall symboliseras av Marstecknet i Volvos varumärkessymbol? | 0) Koppar / 1) Järn / 2) Silver / 3) Guld
+ford-0197 [Norsk choklad] Under vilken högtid äter norrmän extra mycket av chokladkakan Kvikk Lunsj, ofta på skidturer? | 0) Jul / 1) Påsk / 2) Midsommar / 3) Nyår
+ford-0198 [Klossarnas historia] Till vilka två filmserier har Lego köpt rättigheter, för både byggsatser och tv-spel? | 0) James Bond och Rocky / 1) Sagan om ringen och Matrix / 2) Star Wars och Harry Potter / 3) Jurassic Park och Shrek
+ford-0199 [Kunglig design] Vad symboliserar de tre vågorna i Royal Copenhagens logotyp? | 0) Grundarens tre söner / 1) Tre danska kungar / 2) Köpenhamns tre hamnar / 3) Danmarks tre inre farvatten
+ford-0200 [Lampor] Vilket danskt företag tillverkar PH-lampan, formgiven 1926? | 0) Fritz Hansen / 1) Georg Jensen / 2) Louis Poulsen / 3) Bang & Olufsen
+ford-0201 [Friluftsliv] Från vilket land kommer friluftsmärket Norrøna, grundat 1929? | 0) Sverige / 1) Norge / 2) Island / 3) Danmark
+ford-0202 [Silver och design] Vad formgav den danske silversmeden Kay Bojesen för första gången 1922? | 0) Bestick / 1) Glasvaser / 2) Träleksaker / 3) Stolar
+ford-0203 [Finska företag] Vad tillverkar det finländska företaget Suunto, grundat 1936? | 0) Skidor och stavar / 1) Cyklar / 2) Tennisracketar / 3) Sportklockor och kompasser
+ford-0204 [Finsk design] Vem byggde upp textilföretaget Marimekko efter starten 1951? | 0) Maija Isola / 1) Armi Ratia / 2) Tove Jansson / 3) Aino Aalto
+ford-0205 [Finsk design] Vilket finländskt företag har ägt glas- och porslinsmärket Iittala sedan 2007? | 0) Marimekko / 1) Fiskars / 2) Stockmann / 3) Arabia
+ford-0206 [Textil] I vilken finländsk stad grundade James Finlayson sitt textilföretag 1820? | 0) Åbo / 1) Helsingfors / 2) Uleåborg / 3) Tammerfors
+ford-0207 [Volvokoncernen] Vad tillverkar Volvo Penta, en del av Volvokoncernen? | 0) Båtmotorer och marina drivsystem / 1) Anläggningsmaskiner / 2) Flygmotorer / 3) Bussar
+ford-0208 [På travet] Vad heter ATG:s färdiga spelsystem, där systemet självt väljer hästarna? | 0) Lucky Boy / 1) Harry Boy / 2) Happy Horse / 3) Speedy Joe
+ford-0209 [Norrländsk industri] Vad är industriföretaget Hiab, grundat i Hudiksvall 1944, främst inriktat på? | 0) Kranar för lastbilar / 1) Motorsågar / 2) Skogsmaskiner / 3) Båtmotorer
+ford-0210 [Medicinteknik] Vilken sorts behandling gör Gambro, grundat i Lund 1964, produkter för? | 0) Strålbehandling / 1) Hörselvård / 2) Dialys / 3) Tandvård
+ford-0211 [Fikabordet] Vilket fikabröd kallas ofta Delicatobollar efter företaget Delicato? | 0) Kokosbollar / 1) Chokladbollar / 2) Romkulor / 3) Kanelbullar
+ford-0212 [Skumgodis] Vilka tre färger har originalet av skumgodiset Ahlgrens bilar? | 0) Röd, gul och grön / 1) Vit, rosa och gul / 2) Grön, rosa och orange / 3) Vit, grön och rosa
+ford-0213 [Västgötska företag] Vad tillverkar Kinnarps, med säte utanför Falköping? | 0) Kylskåp / 1) Sängar / 2) Kontorsmöbler / 3) Golv
+ford-0214 [Danska kedjor] I vilken dansk stad grundades inredningskedjan Søstrene Grene 1973? | 0) Köpenhamn / 1) Odense / 2) Aalborg / 3) Århus
+ford-0215 [Godis från Finland] Vad är finländska Panda särskilt känt för, förutom choklad? | 0) Tuggummi / 1) Marsipan / 2) Polkagrisar / 3) Lakrits
+ford-0216 [Tändstickor] Vilket bolag grundade Ivar Kreuger 1917, ursprunget till dagens Swedish Match? | 0) Svenska Tändsticks AB / 1) Kreuger & Toll / 2) Svenska Cellulosa AB / 3) Solstickan AB
+ford-0217 [Bolaget] Vad kallas Systembolaget ofta i vardagligt tal, vid sidan av Systemet? | 0) Butiken / 1) Statsboden / 2) Bolaget / 3) Monopolet
+ford-0218 [Svenska uppköp] Till vilket livsmedelsföretag sålde Marabou frysmatsföretaget Findus 1962? | 0) Unilever / 1) Nestlé / 2) Kraft / 3) Procordia
+ford-0219 [Glassdisken] Vilken koncern gjorde GB Glace till ett helägt dotterbolag 1996? | 0) Unilever / 1) Nestlé / 2) Arla / 3) Mondelez
+ford-0220 [Lastbilar] Vilken tysk fordonskoncern äger lastbilstillverkaren Scania genom dotterbolaget Traton? | 0) Volkswagen / 1) Daimler / 2) BMW / 3) Opel
+ford-0221 [Svenska uppköp] Vilket internationellt tobaksbolag köpte Swedish Match 2022? | 0) British American Tobacco / 1) Japan Tobacco / 2) Imperial Brands / 3) Philip Morris International
+ford-0222 [Tilltugg] Vilket norskt företag äger snacksmärket OLW sedan 2005? | 0) Kavli / 1) Orkla / 2) Freia / 3) Tine
+ford-0223 [Lösgodis] Vilket företag tillverkar chokladbiten Plopp? | 0) Marabou / 1) Cloetta / 2) Fazer / 3) Malaco
+ford-0224 [Danska kedjor] Vad anspelar namnet Tiger på i butikskedjan Flying Tiger Copenhagen? | 0) Grundarens smeknamn / 1) Danskans ord för en tiokrona / 2) En tiger på Köpenhamns zoo / 3) Ett danskt ölmärke
+ford-0225 [Snabbmat] Vem grundade hamburgerkedjan Max 1968 tillsammans med Britta Fredriksson? | 0) Göran Karlsson / 1) Curt Bergfors / 2) Sten Åke Lindholm / 3) Per-Olof Ahl
+ford-0226 [Kameror] Vilket kinesiskt företag äger sedan 2017 en majoritetsandel i kameratillverkaren Hasselblad? | 0) Huawei / 1) Xiaomi / 2) Lenovo / 3) DJI
+ford-0227 [Sportmärken] Inom vilka sporter har sportmärket Hummel framför allt profilerat sig? | 0) Tennis och golf / 1) Ishockey och bandy / 2) Handboll och fotboll / 3) Basket och volleyboll
+ford-0228 [Kakburken] Till vilken stad flyttades tillverkningen av Göteborgs Kex efter 2022? | 0) Tallinn / 1) Gdańsk / 2) Vilnius / 3) Riga
+ford-0229 [Varuhuskedjor] Efter vilken gård har butikskedjan Jula fått sitt namn? | 0) Julita / 1) Julsta / 2) Julhaga / 3) Jultorp
+ford-0230 [Fusioner] Vilken finansfamilj låg bakom sammanslagningen av Saab och Scania-Vabis 1968? | 0) Wallenberg / 1) Bonnier / 2) Kamprad / 3) Stenbeck
+ford-0231 [Bubbelvatten] Vilken sorts dryck säljs under varumärket Ramlösa? | 0) Öl / 1) Saft / 2) Mineralvatten / 3) Juice
+ford-0232 [Lösgodis] Vilken sorts godis är Malacos Djungelvrål, lanserat 1982? | 0) Gelégodis / 1) Saltlakrits / 2) Mjölkchoklad / 3) Skumgodis
+ford-0233 [Choklad] Till vilken ort utanför Linköping flyttade Cloetta sin chokladfabrik 1901? | 0) Ljungsbro / 1) Mjölby / 2) Motala / 3) Åtvidaberg
+ford-0234 [Knäckebröd] Till vilken värmländsk stad flyttade Wasabröd sin tillverkning 1931? | 0) Karlstad / 1) Arvika / 2) Filipstad / 3) Kristinehamn
+ford-0235 [Nordatlanten] Vad syftar namnet på det isländska klädmärket 66°North på? | 0) Reykjaviks breddgrad / 1) Islands nordligaste udde / 2) Polcirkelns breddgrad / 3) Ett gammalt fiskefält
+ford-0236 [Choklad] Var har Marabou haft sin chokladfabrik sedan 1970-talet? | 0) Sundbyberg / 1) Upplands Väsby / 2) Södertälje / 3) Norrtälje
+ford-0237 [Finska företag] I vilken stad ligger Stockmanns stora varuhus, med över 13 miljoner besökare om året? | 0) Åbo / 1) Helsingfors / 2) Tammerfors / 3) Tallinn
+ford-0238 [Danska kedjor] Vem grundade den danska butikskedjan Jysk, med första butiken i Århus 1979? | 0) Anders Holch Povlsen / 1) Lars Larsen / 2) Per Enevoldsen / 3) Ole Kirk Christiansen
+ford-0239 [Mejeriet] Vilka äger det europeiska mejerikooperativet Arla Foods? | 0) Mjölkbönder / 1) Danska staten / 2) Svenska staten / 3) Familjen Wallenberg
+ford-0240 [Spel och dobbel] I vilken stad har det statliga spelbolaget Svenska Spel sitt huvudkontor? | 0) Stockholm / 1) Göteborg / 2) Östersund / 3) Visby
+ford-0241 [Danska kedjor] I vilken stad grundades juicebarkedjan Joe & The Juice 2002? | 0) Stockholm / 1) London / 2) Köpenhamn / 3) Oslo
+ford-0242 [Svenska märken] Hur stor del av modeföretaget Björn Borg AB äger tennisstjärnan Björn Borg? | 0) Hälften / 1) En tredjedel / 2) Ingenting / 3) Allt
+ford-0243 [Jeans] Hur länge ska man enligt Nudie Jeans princip använda nya jeans innan första tvätten? | 0) En månad / 1) Ett år / 2) Sex månader / 3) Två veckor
+ford-0244 [Nordatlanten] Vad tillverkar och säljer det isländska företaget Össur, grundat 1971? | 0) Utrustning för fiskförädling / 1) Geotermiska kraftverk / 2) Ylleplagg / 3) Proteser och ortopediska hjälpmedel
+ford-0245 [Reklamens värld] Vilket företag gjorde på 1960-talet reklam för dammsugare i Storbritannien med en slogan som började Nothing sucks like...? | 0) Hoover / 1) Dyson / 2) Electrolux / 3) Nilfisk
+ford-0246 [Klädkedjor] I vilken stad öppnade den första Kappahl-butiken 1953? | 0) Göteborg / 1) Uddevalla / 2) Borås / 3) Malmö
+ford-0247 [Godis från Finland] Vilket företag tillverkar de salta lakritskulorna Tyrkisk Peber? | 0) Panda / 1) Fazer / 2) Malaco / 3) Cloetta
+ford-0248 [Modehus] Från vilket land kommer modemärket Acne Studios, grundat 1996? | 0) Danmark / 1) Sverige / 2) Nederländerna / 3) Belgien
+ford-0249 [I luften] Vad pryder stjärtfenorna på flygbolaget Norwegians plan? | 0) Norska flaggan / 1) Porträtt av kända personer / 2) Fjordlandskap / 3) Vikingaskepp
+ford-0250 [Finska företag] Vilken sorts produkter är det finländska företaget Polar Electro känt för? | 0) Skidbindningar / 1) Solglasögon / 2) Pulsmätare för träning / 3) Cykelhjälmar

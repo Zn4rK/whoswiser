@@ -1,0 +1,854 @@
+tekc-0002 flag medium | I vilket land fanns fallregellåset, en föregångare till cylinderlåset, redan omkring 2000 f.Kr.? | ['Kina', 'Egypten', 'Grekland', 'Persien'] key=1 | flag: Pin tumbler lock: Egypt vs Mesopotamia
+   ev: Fallregellåset, en föregångare till cylinderlåset förekom i Egypten redan 2.000 f. Kr.
+tekc-0004 DIS low | Vad kallas tillhållarlåset, som ofta sitter som extra lås på ytterdörrar, även i vardagligt tal? | ['Väktarlås', 'Fängelselås', 'Kassalås', 'Polislås'] key=3 | flag: Common name for tillhållarlås uncertain; "fängelselås" guessed
+   ev: Ett tillhållarlås, även kallat polislås, är ett lås med spärrar (tillhållare) i form av skivor i låshuset.
+tekc-0005 flag low | Vad sägs ha gett Emil Henriksson idén till det finska Abloylåset 1907? | ['Ett kassaskåps vred', 'Ett fickurs urverk', 'En cykels frihjulsnav', 'Räknemaskinernas roterande hjul'] key=3 | flag: Origin story of Abloy idea hard to verify
+   ev: Han sägs ha fått idén därtill från räknemaskinernas roterande hjul när han reparerade en kassamaskin.
+tekc-0006 DIS low | Vad kallas de utskjutande delarna på en nyckel, som gör att den kan vrida om låset? | ['Kammar', 'Ax', 'Tänder', 'Taggar'] key=1 | flag: Key part term: "tänder"/"kammar" ambiguous
+   ev: Nyckeln som passar in i det avsedda låset med sina ax, de utskjutande delarna, som gör det möjligt att vrida om och låsa upp, stänga och öppna.
+tekc-0008 flag medium | Vad kallas den del av ett blixtlås som dras mellan de två raderna av häktor? | ['Spärr', 'Släde', 'Kugge', 'Löpare'] key=3 | flag: Both "Släde" and "Löpare" defensible (slider); wording overlaps with 0010
+   ev: Ett blixtlås består av en löpare som dras mellan två rader av häktor: när den dras åt ena hållet låses de två radernas häktor i varandra
+tekc-0009 flag low | Vid vilket svenskt bruk började man tillverka blixtlås år 1931? | ['Gysinge bruk', 'Huskvarna bruk', 'Gusums bruk', 'Bruzaholms bruk'] key=2 | flag: Swedish zipper maker 1931 unsure
+   ev: I Sverige började blixtlås tillverkas 1931 vid Gusums bruk.
+tekc-0039 DIS low | Ungefär hur lång tid tar det för en storköksdiskmaskin att diska en back med disk? | ['Cirka 5 minuter', 'Cirka 20 minuter', 'Cirka en timme', 'Cirka 30 sekunder'] key=3 | flag: Time depends on machine type (hood/rack ~1-2 min); no option precise
+   ev: Diskningen i maskinen går däremot snabbt, det tar cirka 30 sekunder för maskinen att diska.
+tekc-0043 flag low | I vilken sörmländsk ort finns ett museum helt ägnat åt strykjärn? | ['Malmköping', 'Mariefred', 'Gnesta', 'Trosa'] key=0 | flag: Location of strykjärnsmuseum unsure
+   ev: Strykjärn från 1600-talet på Strykjärnsmuseum i Malmköping, med hett lod som uppvärmningsmetod
+tekc-0059 flag low | Vad fick Philip Labre idén till 1928, när en katt hade dragit ur kontakten till en fläkt? | ['Jordfelsbrytaren', 'Den automatiska säkringen', 'Strömbrytaren med vippa', 'Ett jordstift i stickkontakten'] key=3 | flag: Labre cat anecdote unverified
+   ev: Philip kom då på att man kunde sätta dit ett stift som ledde strömmen till jorden, istället för genom den person som handhar apparaten.
+tekc-0089 DIS low | Vad kallades mässing förr ibland, eftersom den kunde förväxlas med guld? | ['Fattigmansguld', 'Kattguld', 'Narrguld', 'Bondesilver'] key=0 | flag: Brass nickname unclear; "narrguld"/fool's gold usually pyrite
+   ev: Mässing kallades förr ibland för fattigmansguld.
+tekc-0151 flag low | Vad kallas veterinärernas måttband som räknar om magens omkrets till djurets vikt? | ['Vågband', 'Bukband', 'Viktband', 'Hullmått'] key=2 | flag: Name of weight tape unsure
+   ev: Även veterinärer har speciella måttband, så kallade viktband, för att omvandla omkretsen över buken på ett större djur för att beräkna dess vikt.
+tekc-0170 flag medium | I vilket land utvecklades högtryckstvättarna under 1930-talet? | ['Tyskland', 'USA', 'Sverige', 'Japan'] key=1 | flag: High-pressure washer origin: USA (Ofeldt) vs Germany (Kärcher); ambiguous
+   ev: Högtryckstvättarna utvecklades i USA under 1930-talet och framåt.
+tekc-0179 DIS low | Var har man funnit den tidigaste kända användningen av tryckknappsprincipen? | ['I terrakottaarmén', 'I Tutankhamons grav', 'I Pompeji', 'I Osebergsskeppet'] key=0 | flag: Earliest snap-fastener find unverified
+   ev: Den tidigaste kända användningen av tryckknappsprincipen påträffades på terrakottaarmén och är således daterad till 200-talet f.Kr.
+tekc-0181 flag low | Vilket folk introducerade de första sågarna, gjorda av brons? | ['Sumererna', 'Grekerna', 'Egyptierna', 'Kineserna'] key=2 | flag: Origin of bronze saws unsure (Egypt vs Sumer)
+   ev: Egyptierna introducerade de första sågarna i brons.
+tekc-0183 DIS low | Vad kallas de uthuggna haken i hörnen där stockarna i ett timmerhus fogas samman? | ['Laxar', 'Knutar', 'Spont', 'Tappar'] key=1 | flag: Term for notch uncertain ("lax" vs "knut")
+   ev: Tekniken har fått sitt namn av att man sammanfogar de stockar som bildar väggen i hörnen genom uthuggna hak, knutar.
+tekc-0186 DIS high | Vad kallas de smala, oftast vita stearinljusen som är gjorda för ljuskronor? | ['Kronljus', 'Antikljus', 'Blockljus', 'Värmeljus'] key=0 | flag: 
+   ev: Kronljus är ett vanligtvis vitt, smalt stearinljus, avsett för användning i ljuskronor.
+tekc-0207 flag medium | Vilket slags trä tillverkas MDF-skivor av? | ['Ek', 'Bambu', 'Barrträ', 'Björk'] key=2 | flag: MDF made from softwood and hardwood fibres
+   ev: MDF-skivan tillverkas av 100% barrträ, vilket ger en mycket ljus skiva.
+tekc-0224 flag medium | Vad kallas det när torktumlaren står ovanpå tvättmaskinen? | ['Tvättbänk', 'Tvättstapel', 'Tvättpelare', 'Tvättskåp'] key=2 | flag: Tvättpelare is the more usual term; "Tvättorn" also used
+   ev: Denna typ av anordning med tvättmaskin och torktumlare ovanpå varandra kallas tvättpelare.
+tvsc-0041 DIS low | Vad hette TV3:s svenska version av I Love Lucy på 1990-talet? | ['Lotten och Kjell', 'Lucy på svenska', 'Älskade Lotten', 'Kära Lucy'] key=2 | flag: Swedish TV3 title of I Love Lucy unknown to me; could be non-existent
+   ev: Under 1990-talet spelades serien in i en svensk variant av I Love Lucy - Älskade Lotten som visades på TV3, med Charlott Strandberg och Kjell Bergqvist som det äkta paret
+tvsc-0096 flag low | Vid vilken pir spelades många avsnitt av Baywatch in? | ['Huntington Beach Pier', 'Santa Monica Pier', 'Venice Pier', 'Malibu Pier'] key=1 | flag: Baywatch pier unsure (Santa Monica/Huntington Beach/Malibu)
+   ev: Många avsnitt utspelar sig, liksom var inspelade, vid Santa Monica Pier i Santa Monica i söder och angränsande Malibu i norr.
+tvsc-0113 flag medium | Vilken av dessa popstjärnor har medverkat i den australiska såpan Grannar (Neighbours)? | ['Kylie Minogue', 'Tina Arena', 'Sia', 'Olivia Newton-John'] key=0 | flag: Several pop stars appeared in Neighbours; Kylie best known
+   ev: Skådespelare som gjort karriär utanför serien och Australiens gränser är bland andra Kylie Minogue, Jason Donovan, Natalie Imbruglia, Guy Pearce
+tvsc-0151 flag medium | Förort till vilken stad är Coronation Street en fiktiv gata i? | ['Leeds', 'Liverpool', 'Manchester', 'Birmingham'] key=2 | flag: Coronation Street is in Weatherfield, Salford (Greater Manchester); "förort" loose
+   ev: Handlingen kretsar kring familjerna som bor på Coronation Street, en gata i en fiktiv förort till Manchester.
+tvsc-0162 flag low | För vilken sorts reklamfilm skapades Kakmonstret ursprungligen 1966? | ['Tandkräm', 'Frukostflingor', 'Mjölk', 'Potatischips'] key=3 | flag: Cookie Monster 1966 ad product unsure (snack/Frito-Lay?)
+   ev: Kakmonstret skapades 1966 för en reklamfilm för potatischips.
+tvsc-0233 DIS low | Vad hette den amerikanska deckarserien Ironside på svenska? | ['Gatorna i San Francisco', 'Mordkommissionen', 'Polischefen', 'Brottsplats: San Francisco'] key=3 | flag: Swedish title of Ironside unsure
+   ev: Ironside – en amerikansk deckar-TV-serie med Raymond Burr, se Brottsplats: San Francisco
+barc-0002 flag medium | Vilket förnamn står K:et för i författarnamnet J.K. Rowling? | ['Kate', 'Kathleen', 'Kristine', 'Katherine'] key=1 | flag: Rowling has no middle name; K. taken from grandmother Kathleen (publisher-requested initials)
+   ev: eftersom hon inte har något andra förnamn, lade hon till sin farmors namn, Kathleen, och fick J.K. Rowling
+barc-0005 flag medium | Under vilken pseudonym gav J.K. Rowling 2001 ut Fantastiska vidunder och var man hittar dem? | ['Kennilworthy Whisp', 'Bathilda Bagshot', 'Newt Scamander', 'Gilderoy Lockhart'] key=2 | flag: Newt Scamander is the fictional in-book author, not a true pseudonym
+   ev: Fantastiska vidunder och var man hittar dem (Fantastic Beasts and Where to Find Them), under pseudonymen Newt Scamander
+barc-0014 flag medium | Vilket av Panems distrikt blev utplånat efter upproret i Hungerspelen? | ['Distrikt 1', 'Distrikt 13', 'Distrikt 10', 'Distrikt 7'] key=1 | flag: District 13 was believed destroyed, but District 12 was actually destroyed in Mockingjay (not an option)
+   ev: Distrikten gjorde uppror mot centralmakten men besegrades, med undantag för distrikt 13 som blev utplånat för att statuera exempel.
+barc-0025 flag medium | Hur många barn ingår i gänget i Enid Blytons Fem-böcker? | ['Fem', 'Fyra', 'Sex', 'Tre'] key=1 | flag: Famous Five = four children plus dog Timmy; 'Fem' defensible
+   ev: Böckerna handlar om fyra barn och en hund och räknas därför inklusive hunden som ett gäng med fem medlemmar.
+barc-0048 flag medium | Sedan vilket år är grundskolan obligatorisk för alla barn i Sverige? | ['1945', '1971', '1950', '1962'] key=3 | flag: Grundskola decided 1962, fully implemented 1972; year ambiguous
+   ev: Skolgång i grundskolan är sedan 1962 obligatorisk för alla barn i åldern sju till sexton år (för de allra flesta).
+barc-0052 flag medium | Vad kallades höstlovet förr i bland annat Sverige, Danmark och Norge? | ['Bärlov', 'Svamplov', 'Slaktlov', 'Potatislov'] key=3 | flag: Possibly also 'slaktlov'/'potatisferie'; wording uncertain
+   ev: Förr förekom potatislov vid denna tidpunkt i många länder, däribland Sverige, så att skolbarnen kunde vara hemma och hjälpa till med att ta upp potatis.
+barc-0063 DIS high | Vilken skola i Stockholm blev 1876 först i Sverige med samundervisning för båda könen på alla stadier? | ['Norra Real', 'Beskowska skolan', 'Palmgrenska samskolan', 'Whitlockska samskolan'] key=2 | flag: 
+   ev: År 1876 blev Palmgrenska samskolan i Stockholm den första i Sverige med samundervisning för båda könen på alla skolstadier.
+barc-0065 DIS medium | I vilken stad grundades Sveriges första folkskoleseminarium år 1839? | ['Stockholm', 'Linköping', 'Uppsala', 'Lund'] key=3 | flag: 
+   ev: År 1839 grundades Folkskoleseminariet i Lund och 1842 grundades ytterligare tolv folkskoleseminarier i stiftsstäderna i Sverige.
+barc-0086 flag medium | Vilket år öppnades den första kindergarten, i Bad Blankenburg i Thüringen? | ['1901', '1872', '1789', '1837'] key=3 | flag: Kindergarten named 1840; 1837 is founding of Fröbel's institute - no exact option
+   ev: 1837 upprättade Fröbel sin första kindergarten i Bad Blankenburg.
+barc-0109 DIS high | I vilken stad grundade gymnastikläraren Ebbe Lieberath scoutkåren Riddarpojkarna år 1910? | ['Stockholm', 'Uppsala', 'Göteborg', 'Malmö'] key=2 | flag: 
+   ev: I Sverige infördes scouting för pojkar främst av gymnastikläraren Ebbe Lieberath, som efter att ha översatt Scouting for Boys grundade scoutkåren Riddarpojkarna i Göteborg 1910.
+barc-0129 flag low | Vad heter bonden i den svenska versionen av Old MacDonald Had a Farm? | ['Olle Jansson', 'Lars Persson', 'Per Olsson', 'Pelle Svensson'] key=2 | flag: Name in Swedish version uncertain
+   ev: På svenska brukar den kallas "Per Olsson och hans bonnagård" eller bara "Per Olsson".
+barc-0131 DIS low | Från vilken fransk revolutionsmarsch tros melodin till Små grodorna komma? | ['Ça ira', 'Marseljäsen', 'Karmanjolen', 'Löksången'] key=3 | flag: Melody source uncertain
+   ev: Melodin har spårats till en militärmarsch från den franska revolutionen, "La Chanson de l’Oignon" ("Löksången")
+barc-0133 DIS medium | Vem skrev vaggvisan Byssan lull? | ['Lennart Hellsing', 'Alice Tegnér', 'Evert Taube', 'Nils Ferlin'] key=2 | flag: 
+   ev: Byssan lull, även kallad Vyssan lull, är en vaggvisa som Evert Taube har skrivit, möjligen inspirerad av äldre förebilder.
+barc-0135 DIS low | Vilken svensk författare översatte 1872 barnramsan Baa, Baa, Black Sheep till svenska? | ['August Strindberg', 'Selma Lagerlöf', 'Viktor Rydberg', 'Verner von Heidenstam'] key=0 | flag: Translator uncertain
+   ev: År 1872 översatte August Strindberg ramsan till svenska, med titeln Bä, bä, svarta lam, på uppdrag av Bonniers.
+barc-0143 DIS low | Vilken spelare saknas i brännboll till skillnad från baseboll? | ['Utespelaren', 'Kastaren', 'Slagmannen', 'Lyraren'] key=1 | flag: Brännboll lacks the catcher; no option clearly correct; 'Lyraren' unclear
+   ev: Till skillnad från baseboll och liknande sporter förekommer ingen kastare (pitcher) i brännboll, utan slagmannen kastar själv upp bollen före tillslag.
+barc-0149 DIS high | Vad kallas kulor av rostfritt stål i svenskt kulspel? | ['Pärlor', 'Bölingar', 'Stålisar', 'Dankar'] key=3 | flag: 
+   ev: på senare tid finns även kulor tillverkade av glas, porslin, sten eller rostfritt stål (så kallade dankar)
+barc-0150 flag medium | Vad kallas den fristad i tafatt där de jagade inte får tas? | ['Fred', 'Halt', 'Stopp', 'Pax'] key=3 | flag: Term for safe zone varies regionally (pax/fri/burk)
+   ev: Ibland kan det också finnas en plats kallad "pax" eller "pass" där de jagade är "tu fri" och jägaren inte får ta någon.
+barc-0153 flag medium | Vad ritar spelledaren bit för bit i hänga gubbe när någon gissar på en bokstav som inte finns? | ['Ett hus', 'En hängd streckgubbe', 'En galge med en fågel', 'En stege'] key=1 | flag: Option wording unclear; 1 is the hangman figure
+   ev: Finns bokstaven inte i ordet får spelledaren istället rita ett streck till den figur som när den är färdigställd kommer föreställa en hängd streckgubbe.
+barc-0175 flag medium | Vad kallas de yngre scouterna i sektionen Cub Scouts traditionellt på svenska? | ['Vargungar', 'Rävungar', 'Örnungar', 'Björnungar'] key=0 | flag: Swedish scouting uses 'spårare'; Wolf Cubs = vargungar
+   ev: Vargunge (engelska Cub Scout) är en ålderssektion inom internationell scouting, vanligtvis inriktad på pojkar i åldrarna 8–10 år.
+barc-0184 DIS low | Vilken Bellmanvisa har gett melodin till sångleken Björnen sover? | ['Gubben Noak', 'Fjäriln vingad syns på Haga', 'Ulla, min Ulla', 'Märk hur vår skugga'] key=0 | flag: Melody source uncertain
+   ev: Melodin är en förenklad version av melodin till Gubben Noak, som publicerades av Carl Michael Bellman 1792 som sång nummer 35 i Fredmans sånger.
+barc-0213 flag medium | Vilka tränade ursprungligen i de första mekaniska karusellerna? | ['Sjömän', 'Akrobater', 'Bågskyttar', 'Kavallerister'] key=3 | flag: Carousel origin in cavalry training (tournament riders); Arab/Turkish horsemen
+   ev: De första mekaniska karusellerna var i huvudsak ett träningsredskap för kavallerister.
+barc-0218 flag medium | På vilken ruta måste man hamna för att vinna i ormar och stegar? | ['Ruta 100', 'Ruta 50', 'Ruta 99', 'Ruta 64'] key=0 | flag: Some rules require exact roll; 100 standard
+   ev: Den spelare som med ett exakt tärningsslag först kommer till ruta 100 är vinnare.
+barc-0224 DIS low | Från vilken världsdel kommer folkvisan Old MacDonald Had a Farm? | ['Afrika', 'Europa', 'Australien', 'Nordamerika'] key=3 | flag: Origin disputed: English (Europe) vs US versions
+   ev: "Old MacDonald Had a Farm", Roud 745, är en nordamerikansk folkvisa och barnramsa, först publicerad 1917.
+barc-0240 flag low | Vilken äldre brittisk sång bygger The Wheels on the Bus på? | ['Pop Goes the Weasel', 'The Grand Old Duke of York', 'Here We Go Round the Mulberry Bush', 'London Bridge Is Falling Down'] key=2 | flag: Source tune uncertain
+   ev: Sången är baserad på den brittiska sången "Here We Go Round the Mulberry Bush"
+barc-0250 flag medium | Hur länge får huvudpersonen studera föremålen i den roman som gett namn åt minnesleken Kims lek? | ['Tio sekunder', 'Fem minuter', 'En minut', 'En timme'] key=2 | flag: Kim looks one minute at jewels (some versions)
+   ev: ger Kim en minut att intensivt studera alla föremålen. Efter det får Kim beskriva allt han sett så detaljrikt som han kan.
+hisc-0027 flag medium | Från vilket fartyg signalerades anfallet mot Vinterpalatset under oktoberrevolutionen? | ['Kryssaren Aurora', 'Slagskeppet Marat', 'Slagskeppet Potemkin', 'Kryssaren Varjag'] key=0 | flag: Signal historically from Peter and Paul Fortress; Aurora fired blank shot - conventional answer Aurora
+   ev: På kvällen klockan 21:45 den 6 november inleddes anfallet mot Vinterpalatset där regeringen hade sitt säte, vilket signalerades med ett löst skott från kryssaren Aurora.
+hisc-0087 flag medium | Vad kallas dagen då börskraschen på Wall Street inleddes i oktober? | ['Svarta torsdagen', 'Blodiga söndagen', 'Svarta onsdagen', 'Svarta fredagen'] key=0 | flag: Crash peaked Black Tuesday 29 Oct; 24 Oct is Black Thursday
+   ev: Bubblan sprack till slut den 24 oktober 1929, känd som svarta torsdagen.
+hisc-0130 flag medium | Vilket datum firas segerdagen 1945 i större delen av Europa? | ['11 november', '8 maj', '1 maj', '6 juni'] key=1 | flag: Russia celebrates 9 May
+   ev: I större delen av Europa infaller dagen den 8 maj, medan man firar den 9 maj i Ryssland och andra delar av det forna Sovjetunionen.
+hisc-0151 flag medium | Ungefär hur många finska barn reste till Sverige under vinterkriget och fortsättningskriget? | ['200 000', '70 000', '7 000', '20 000'] key=1 | flag: Estimates vary 50k-70k+ to Sweden
+   ev: Under vinterkriget 1939–1940 och fortsättningskriget 1941–1944 reste cirka 70 000 barn från Finland till Sverige.
+hisc-0168 flag low | Vilket år infördes värnplikt i Sverige? | ['1925', '1914', '1873', '1901'] key=3 | flag: Värnplikt 1812 (no option); 1901 = allmän värnplikt; 1873 also defensible - no exact key
+   ev: Värnplikt i Sverige infördes 1901 och är tillsammans med civilplikt och allmän tjänsteplikt en del av totalförsvarsplikten.
+hisc-0179 flag medium | Vilket år förklarade USA krig mot centralmakterna i första världskriget? | ['1917', '1915', '1918', '1914'] key=0 | flag: US declared war on Germany 1917; on Austria-Hungary Dec 1917
+   ev: Efter att Wilson den 6 april 1917 fick igenom sin krigsförklaring mot centralmakterna (röstsiffrorna 737-50 och 86-6 i representanthuset respektive senaten)
+hisc-0190 flag medium | Vilket nordiskt land förklarade sig neutralt och höll sig utanför andra världskriget? | ['Danmark', 'Sverige', 'Norge', 'Finland'] key=1 | flag: Switzerland etc also neutral; Sweden only nordic option
+   ev: Sveriges politik under andra världskriget var att hålla landet utanför kriget. Därför förklarade regeringen att Sverige förhöll sig neutralt, i folkrättslig mening, till de krigförande staterna.
+hisc-0195 flag medium | Vilket år införde Storbritannien kvinnlig rösträtt? | ['1906', '1918', '1893', '1945'] key=1 | flag: 1918 partial (over 30); full equality 1928
+   ev: Storbritannien införde kvinnlig rösträtt 1918, men Bahamas inkluderades inte i reformen.
+hisc-0215 flag medium | I vilket lands hamnar låg de norska kvarstadsbåtarna vid Tysklands angrepp på Norge 1940? | ['Storbritanniens', 'Danmarks', 'Sveriges', 'Islands'] key=2 | flag: Wording unclear: kvarstadsbåtar were Norwegian ships in Swedish ports
+   ev: Kvarstadsbåtarna är ett samlingsbegrepp för de norska handelsfartyg som låg i svenska hamnar vid det tyska angreppet på Norge den 9 april 1940
+hisc-0228 flag medium | Vilket år avskaffades dödsstraffet i fredstid i Sverige? | ['1910', '1945', '1921', '1972'] key=2 | flag: Peacetime abolition 1921; wartime 1973 (1972)
+   ev: Dödsstraffet i fredstid avskaffades i Sverige 30 juni 1921
+hisc-0237 flag medium | Vilket år infördes rösträtt för män och proportionella val till andra kammaren i Sverige? | ['1909', '1898', '1921', '1866'] key=0 | flag: 1907/1909 men's suffrage; PR second chamber 1911 - year ambiguous
+   ev: 1909 lyckades högerregeringen Lindman driva igenom en lagändring som införde proportionella val med rösträtt för män vid val till andra kammaren.
+tvsd-0018 flag medium | Vilket nytt namn får Frank Tagliano när han flyttar till Lillehammer i serien Lilyhammer? | ['Giovanni Henriksen', 'Giovanni Haugen', 'Frank Olsen', 'Johnny Hansen'] key=0 | flag: Name recalled as Giovanni (Johnny) Henriksen; unsure of exact wording
+   ev: Tagliano blev fascinerad av Lillehammer när han såg TV-sändningar från Vinter-OS 1994, och väljer därför att börja sitt nya liv där under det nya namnet Giovanni Henriksen.
+tvsd-0026 flag medium | Från vilket århundrade kommer polisen Alfhildr i den norska serien Beforeigners? | ['1800-talet', '2200-talet', '1000-talet', '1600-talet'] key=2 | flag: Alfhildr is a Viking-age woman; exact century fuzzy
+   ev: Haaland får ansvaret för utredningen, assisterad av den helt nyutbildade polisen Alfhildr Enginnsdottir, som är en sköldmö från 1000-talet.
+tvsd-0034 DIS low | I vilken kommun är SVT-serien Bonusfamiljen till största delen inspelad? | ['Solna', 'Huddinge', 'Sundbyberg', 'Nacka'] key=2 | flag: Unsure of filming location
+   ev: Majoriteten av serien är inspelad i Sundbyberg och allra mest i den så kallade ”huvudvillan” i Duvbo där karaktärerna Lisa och Patrik och resten av deras bonusfamilj bor.
+tvsd-0035 DIS low | Vad heter familjen Löwanders restaurang i SVT-serien Vår tid är nu? | ['Riche', 'Operakällaren', 'Djurgårdskällaren', 'Berns'] key=2 | flag: Unsure of restaurant name
+   ev: Den borgerliga familjen Löwander – syskonen Gustaf, Peter och Nina samt mamma Helga – driver en av Stockholms populäraste restauranger, Djurgårdskällaren, när andra världskriget tar slut.
+tvsd-0036 flag low | Vid vilket år tar SVT:s dramaserie Vår tid är nu sin början? | ['1945', '1939', '1968', '1950'] key=0 | flag: Unsure of start year
+   ev: Produktionen är en av SVT:s största dramasatsningar genom tiderna och spänner över flera decennier, med avstamp vid krigsslutet 1945.
+tvsd-0037 DIS low | Vilken verklig kvinna är Dagmar Friman i SVT-serien Fröken Frimans krig en fiktiv version av? | ['Ellen Key', 'Elin Wägner', 'Anna Whitlock', 'Fredrika Bremer'] key=2 | flag: Unsure of real-life model
+   ev: Sissela Kyle spelar den liberala kvinnorättskämpen Dagmar Friman, en fiktiv version av Anna Whitlock som 1905 grundade konsumentföreningen Svenska hem.
+tvsd-0038 flag low | Vad startar Dagmar Friman i SVT-serien Fröken Frimans krig? | ['Ett sjukhus', 'Ett livsmedelskooperativ', 'En dagstidning', 'En flickskola'] key=1 | flag: Unsure
+   ev: Dagmar Friman bestämmer sig i protest mot manssamhället och matfusket för att starta ett livsmedelskooperativ i regi av enbart kvinnor.
+tvsd-0041 flag low | Nära vilken stad ligger Andersens Badehotell i den danska serien Badhotellet? | ['Skagen', 'Helsingør', 'Gilleleje', 'Esbjerg'] key=0 | flag: Unsure of setting
+   ev: Seriens början utspelar sig under sommaren 1928 och handlingen kretsar runt de välbärgade gästerna samt personalen på Andersens Badehotell utanför Skagen.
+tvsd-0049 DIS low | Vad döljer ögonen på Mupparnas Svenske kocken? | ['En kockmössa', 'En lugg', 'Kraftiga ögonbryn', 'Solglasögon'] key=2 | flag: Hair/lugg vs eyebrows both plausible
+   ev: Svenske kocken kännetecknas av kraftiga ögonbryn som döljer hans ögon, potatisnäsa, kraftig mustasch, vita kockkläder och rosa fluga.
+tvsd-0057 flag medium | Vilket yrke har Sebastian Bergman i SVT:s Den fördömde? | ['Kriminalreporter', 'Rättsläkare', 'Kriminalpsykolog', 'Åklagare'] key=2 | flag: Series title vs first book title Den fördömde
+   ev: Rolf Lassgård spelar huvudrollen som kriminalpsykologen Sebastian Bergman.
+tvsd-0060 DIS low | Vad heter den fiktiva ön i SVT-serien Skärgårdsdoktorn? | ['Saltö', 'Sandö', 'Kråkö', 'Hemsö'] key=0 | flag: Unsure of fictional island name
+   ev: Serien utspelas på den fiktiva ön Saltö i Stockholms skärgård, dit läkaren Johan Steen kommer för att ta över läkarkliniken efter sin svärfar Axel Holtman.
+tvsd-0061 flag low | Vilken ort filmades som ön i SVT-serien Skärgårdsdoktorn? | ['Vaxholm', 'Dalarö', 'Sandhamn', 'Möja'] key=1 | flag: Unsure of filming location
+   ev: I serien filmas Ornö som fastlandet och Dalarö som ön Saltö.
+tvsd-0062 flag low | Vem arrangerade och spelade signaturmelodin till SVT:s Hem till byn på piano? | ['Lasse Dahlquist', 'Georg Riedel', 'Bengt Hallberg', 'Jan Johansson'] key=3 | flag: Unsure of pianist
+   ev: Som signaturmelodi till Hem till byn användes "Berg-Kirstis polska", arrangerad av Jan Johansson och framförd av honom själv på piano och Georg Riedel på bas.
+tvsd-0063 DIS low | Vilket namn på byn syns på ett vykort i SVT-serien Hem till byn? | ['Elofsrud', 'Byskog', 'Lillby', 'Åsbo'] key=1 | flag: Unsure
+   ev: Något namn på byn nämns aldrig, men i ett avsnitt i andra säsongen syns på ett vykort att postadressen är Byskog.
+tvsd-0064 DIS low | Vad hette den fiktiva villaförorten i TV4-såpan Tre Kronor? | ['Sjöbacka', 'Björkhagen', 'Mälarviken', 'Saltsjövik'] key=2 | flag: Unsure of suburb name
+   ev: Serien utspelade sig i den fiktiva villaförorten Mälarviken, belägen i Stockholms närhet.
+tvsd-0065 DIS low | Vilken sångare spelade in signaturmelodin till TV4-såpan Tre Kronor? | ['Björn Skifs', 'Christer Sjögren', 'Lasse Holm', 'Tommy Körberg'] key=1 | flag: Unsure of singer
+   ev: Lasse Holm skrev seriens signaturmelodi inspelad av Christer Sjögren under titeln En söndag i april.
+tvsd-0067 DIS low | Vilken låt av The Cure användes som vinjett till SVT-såpan Andra Avenyn? | ["Friday I'm in Love", 'Just Like Heaven', 'Lovesong', "Boys Don't Cry"] key=0 | flag: Unsure which Cure song
+   ev: Den brittiska rockgruppen The Cures låt "Friday I'm in Love" användes som vinjettlåt.
+tvsd-0069 DIS low | Vilket smeknamn fick filmstudiorna i Hallstahammar där såpan Vänner och fiender spelades in? | ['Hollyhammar', 'Hallywood', 'Bergwood', 'Trollywood'] key=0 | flag: Unsure of nickname
+   ev: Serien spelades in bland annat i "Hollyhammar", filmstudios i några före detta fabrikslokaler i Hallstahammar.
+tvsd-0072 flag low | Vilket yrke har Alex i komediserien Solsidan? | ['Advokat', 'Skådespelare', 'Fastighetsmäklare', 'Tandläkare'] key=3 | flag: Unsure of Alex's profession
+   ev: Alex är en 39-årig tandläkare som flyttar tillbaka till sitt barndomshem i Saltsjöbaden med sin sambo Anna.
+tvsd-0079 flag low | Vem spelade nallebjörnen Björne i Björnes magasin 1987–2000? | ['Lasse Åberg', 'Brasse Brännström', 'Jörgen Lantz', 'Staffan Westerberg'] key=2 | flag: Unsure of performer
+   ev: Björnes magasin är ett barnprogram som handlar om nallebjörnen Björne, spelad av Jörgen Lantz 1987–2000 och senare av Pontus Gustafsson.
+tvsd-0080 DIS low | Vem spelade Trazan i barnprogrammet Trazan & Banarne? | ['Magnus Härenstam', 'Klasse Möllberg', 'Brasse Brännström', 'Lasse Åberg'] key=3 | flag: Unsure of performer
+   ev: Titelfigurerna spelades av Lasse Åberg (Trazan) och Klasse Möllberg (Banarne).
+tvsd-0085 DIS medium | Vem tog över som programledare för Allsång på Skansen 1994? | ['Bosse Larsson', 'Lasse Berghagen', 'Lasse Holm', 'Anders Lundin'] key=1 | flag: 
+   ev: Lasse Berghagen tog över programledarskapet 1994 och i samband med detta men byttes också signaturmelodin till ”Stockholm i mitt hjärta”, skriven av Berghagen själv vilken varit allsångens signatur al
+tvsd-0086 DIS low | Vilken sång har varit signaturmelodi för Allsång på Skansen sedan 1994? | ['Stockholm i mitt hjärta', 'Sommaren är kort', 'Fritiof och Carmencita', 'Flickorna i Småland'] key=0 | flag: Unsure of signature song
+   ev: Lasse Berghagen tog över programledarskapet 1994 och i samband med detta men byttes också signaturmelodin till ”Stockholm i mitt hjärta”, skriven av Berghagen själv vilken varit allsångens signatur al
+tvsd-0095 flag low | Vid vilket torp utanför Sundsvall spelades Mitt i naturen in under de första åren? | ['Stensjö', 'Kurrebo', 'Armplågan', 'Mårbacka'] key=2 | flag: Unsure of cottage name
+   ev: Under de första åren spelades exteriörerna in vid torpet Armplågan utanför Sundsvall, medan torpets interiör byggdes upp i en studio.
+tvsd-0098 DIS low | Vilka ledde SVT:s fredagsprogram Nöjesmaskinen 1982–1984? | ['Hasse Alfredson och Tage Danielsson', 'Lasse Holmqvist och Arne Weise', 'Sven Melander och Stina Lundberg', 'Magnus Härenstam och Eva Remaeus'] key=2 | flag: Unsure of hosts
+   ev: Producenten Monica Eek valde två erfarna journalister som programledare - Sven Melander från Aftonbladet och Stina Lundberg från Dagens Eko.
+tvsd-0099 flag low | Vilka två komiker står bakom SVT:s humorserie Hipp Hipp!? | ['Hasse Alfredson och Tage Danielsson', 'Mia Skäringer och Klara Zimmergren', 'Anders Jansson och Johan Wester', 'Henrik Schyffert och Johan Rheborg'] key=2 | flag: Unsure of duo
+   ev: Hipp Hipp! är en serie humorprogram i Sveriges Television av och med parhästarna Anders Jansson och Johan Wester.
+tvsd-0100 DIS medium | Vilken låt framförde humorgruppen Grotesco i Melodifestivalen 2009? | ['Pling plong', 'Tingeling', 'Kling klang', 'Dingdong'] key=1 | flag: 
+   ev: Gruppen har även medverkat som pausunderhållning i Melodifestivalen 2009 och släppt en CD med olika varianter av hitlåten Tingeling, som var huvudnumret i pausunderhållningen.
+tvsd-0101 DIS high | Vem spelar Fredrik Segemyhr i TV4:s komediserie c/o Segemyhr? | ['Robert Gustafsson', 'Johan Ulveson', 'Peter Dalle', 'Johan Rheborg'] key=1 | flag: 
+   ev: I centrum står den förnäme Fredrik Segemyhr (Johan Ulveson) som är lägenhetens ägare, ha
+tvsd-0102 DIS medium | Vilken norsk serie är TV4:s c/o Segemyhr en svensk version av? | ['Fleksnes fataliteter', 'Himmelblå', 'Mot i brøstet', 'Side om side'] key=2 | flag: 
+   ev: Serien är en svensk version av den norska serien "Mot i brøstet".
+tvsd-0107 DIS medium | Vad skulle gästen göra i inslaget Heta stolen i SVT:s Babben & Co? | ['Svara på frågor om sig själv', 'Sjunga en sång', 'Äta stark mat', 'Hålla sig för skratt'] key=3 | flag: 
+   ev: I varje program intervjuade programledaren Babben Larsson aktuella gäster och därefter kördes ett humoristiskt inslag, kallat "Heta stolen", där varje gäst under fem minuters tid skulle försöka hålla 
+tvsd-0108 flag low | Vilken lek avslutade Kristian Luuk gästintervjuerna med i Sen kväll med Luuk? | ['Arga leken', 'Glada leken', 'Ja eller nej-leken', 'Tysta leken'] key=0 | flag: Unsure of game name
+   ev: Kristian Luuk körde alltid som avslut med varje gäst ”arga leken”.
+tvsd-0116 DIS low | I vilket land hade tv-serien Emil i Lönneberga premiär 1974, innan den visades i Sverige? | ['Österrike', 'Tyskland', 'Danmark', 'Schweiz'] key=3 | flag: Unsure which country premiered first
+   ev: Serien premiärvisades i tyskspråkiga Schweiz den 16 januari 1974 och i Sverige den 22 november 1975 och har repriserats flera gånger av SVT.
+tvsd-0120 DIS low | Vem ledde SVT:s konsumentprogram Plus från starten 1987 till 2010? | ['Lasse Holmqvist', 'Lennart Ekdal', 'Sverker Olofsson', 'Anne Lundberg'] key=2 | flag: Unsure of host
+   ev: Från starten hösten 1987 till våren 2010 var Sverker Olofsson programledare, med undantag när Anne Lundberg hoppade in som vikarie under slutet av våren 2007.
+tvsd-0121 DIS low | Vem ledde SVT:s hälsoprogram Fråga doktorn från 2003 till 2021? | ['Anne Lundberg', 'Kattis Ahlström', 'Suzanne Axell', 'Malou von Sivers'] key=2 | flag: Unsure of host
+   ev: Suzanne Axell var programledare från hösten 2003 fram till början av 2021.
+tvsd-0122 DIS low | Vilken skivbolagsprofil var ett ledande inslag i TV3:s musiktävling Fame Factory? | ['Bert Karlsson', 'Ola Håkansson', 'Anders Bagge', 'Christer Björkman'] key=0 | flag: Unsure; Bert Karlsson vs Ola Håkansson
+   ev: Fame Factory var en svensk reality-TV-serie med start 2002 som gick på TV 3 i form av en musiktalangtävling med Bert Karlsson som ledande inslag.
+tvsd-0123 flag low | Vilken grupp bildades i första säsongen av Kanal 5:s Popstars 2001? | ['A*Teens', 'Friends', 'Excellence', 'Play'] key=2 | flag: Unsure which group came from Popstars 2001
+   ev: De två första säsongerna i Sverige sökte man medlemmar till nya popband och följande band bildades: 2001 - Excellence (som fick en hit med "Need to know")
+tvsd-0125 flag medium | Vad hette SVT:s sommarlovsprogram 1992, då namnet var omvänt? | ['Lovsommar', 'Rammoslov', 'Volrammos', 'Sommarvol'] key=2 | flag: Reverse of Sommarlov is Volrammos
+   ev: Programmet sändes även 1992 men då under det omvända namnet Volrammos, medan det 2005 och 2009 fick tilläggen 05 och 09.
+tvsd-0130 flag low | Vilken dansk kriminalserie blev 2002 den första danska tv-serien att vinna en Emmy? | ['Riget', 'Brottet', 'Örnen', 'Mordkommissionen'] key=3 | flag: No option clearly correct; Rejseholdet (Unit One) is the Danish series that won the 2002 International Emmy
+   ev: Mordkommissionen blev den första danska TV-serien att vinna en Emmy 2002.
+tvsd-0139 DIS low | Vem spelar kommissarien Evert Bäckström i tv-serien Bäckström från 2020? | ['Rolf Lassgård', 'Krister Henriksson', 'Mikael Persbrandt', 'Kjell Bergqvist'] key=3 | flag: Unsure of lead actor
+   ev: Kjell Bergqvist – Evert Bäckström Elvis Stegmar – Edvin Jens Hultén – Tomas Eriksson
+tvsd-0141 DIS low | I vilken stad utspelar sig SVT:s polisserie Tunna blå linjen? | ['Malmö', 'Helsingborg', 'Norrköping', 'Göteborg'] key=0 | flag: Unsure of city
+   ev: Tunna blå linjen är en svensk dramaserie om en grupp polisers arbete och vardag i Malmö.
+tvsd-0143 flag low | Vilka ledde Kanal 5:s humorprogram 100 höjdare? | ['Anders och Måns', 'Hasse och Tage', 'Filip och Fredrik', 'Mia och Klara'] key=2 | flag: Unsure of hosts
+   ev: 100 höjdare är ett svenskt humorprogram på Kanal 5 med Filip Hammar och Fredrik Wikingsson, som hade premiär 8 november 2004.
+tvsd-0144 DIS medium | Vem spelade skrothandlaren Albert i SVT:s komediserie Albert & Herbert? | ['Gösta Ekman', 'Tomas von Brömssen', 'Lasse Brandeby', 'Sten-Åke Cederhök'] key=3 | flag: 
+   ev: Albert spelas av Sten-Åke Cederhök, medan Herbert först spelades av Lennart Lundh.
+tvsd-0145 DIS low | I vilken stadsdel i Göteborg bor far och son i komediserien Albert & Herbert? | ['Masthugget', 'Majorna', 'Haga', 'Linnéstaden'] key=2 | flag: Unsure of district
+   ev: Komediserien handlar om den gamle skrothandlaren Albert och hans son Herbert som båda bor i en gammal träkåk i Haga i Göteborg.
+tvsd-0146 DIS medium | Vem spelade titelrollen i SVT:s julkalender Pelle Svanslös 1997? | ['Brasse Brännström', 'Peter Harryson', 'Christer Fant', 'Björn Kjellman'] key=3 | flag: 
+   ev: Björn Kjellman – Pelle Svanslös Cecilia Ljung – Maja Gräddnos Christer Fant – Måns
+tvsd-0148 flag low | Vilket plagg i julkalendern Selmas saga från 2016 gav stickningen ett uppsving? | ['En lovikkatröja', 'En stickad mössa', 'Ett par vantar', 'En stickad halsduk'] key=1 | flag: Unsure of garment
+   ev: Den stickade mössa som huvudkaraktären, Selma Traskvist, bar i serien ledde till en tillfällig uppgång för stickningen.
+tvsd-0149 DIS low | Var blir julgransprydnaderna instängda i SVT:s julkalender Julens hjältar från 1999? | ['I ett soprum', 'På en vind', 'I en källare', 'I en julklappssäck'] key=0 | flag: Unsure of location
+   ev: Julkalendern handlar om juldekorationer som av misstag blivit instängda i ett soprum, och deras kamp för att ta sig tillbaka till sin familj..
+tvsd-0150 flag low | Vilken mytologi berättar Mytha sagor ur i SVT:s julkalender Stjärnhuset från 1981? | ['Egyptisk', 'Grekisk', 'Nordisk', 'Indisk'] key=1 | flag: Unsure of mythology
+   ev: Julkalendern detta år hade ingen direkt anknytning till tomtar eller jul utan istället handlade den om Mytha (Sif Ruud) som berättade sagor ur den grekiska mytologin för Astro (Johannes Brost).
+tvsd-0151 flag low | I vilken författares anda gjordes SVT:s julkalender Tjuvarnas jul från 2011? | ['Charles Dickens', 'Selma Lagerlöf', 'Hans Christian Andersen', 'Astrid Lindgren'] key=0 | flag: Unsure
+   ev: Julkalendern var tänkt att vara i Charles Dickens anda och spelades in på Skansen och i lägenheter från 1800-talet.
+tvsd-0155 DIS low | Vad hette Kanal 5 när kanalen startade 1989? | ['Nordic Channel', 'Femman Nordic', 'TV Sverige', 'Scansat'] key=0 | flag: Unsure of original name
+   ev: Kanal 5 (tidigare Nordic Channel, TV5, TV5 Nordic, Femman) är en TV-kanal som sänder till Sverige, kanalen grundades 27 mars 1989 och ägs av Warner Bros. Discovery.
+tvsd-0156 flag medium | Vilket år började TV4 sända i det svenska marknätet? | ['1987', '1992', '1996', '1990'] key=1 | flag: TV4 started 1990 via satellite; terrestrial 1992
+   ev: Sändningar över marknätet började 2 mars 1992, och kommer avslutas 31 december 2025.
+tvsd-0164 DIS medium | Vem spelar rymdhjälten i SVT:s komediserie Kenny Starfighter från 1997? | ['Henrik Schyffert', 'Robert Gustafsson', 'Jonas Inde', 'Johan Rheborg'] key=3 | flag: 
+   ev: Kenny Starfighter – Galaxens Superhjälte No1 är en svensk science fiction-TV-serie med Johan Rheborg i huvudrollen som ursprungligen visades i SVT under perioden 4 oktober-8 november 1997.
+tvsd-0165 flag low | Vilka bokstäver betydde signaturen i barnnyhetsprogrammet Barnjournalen på morsealfabetet? | ['BN', 'SR', 'BJ', 'TV'] key=2 | flag: Unsure of morse letters
+   ev: Den inledande signaturen, "daadididit didaadaadaa" betyder "BJ" på morsealfabetet, en travesti på Sveriges Radios "dididit didaadit" (SR).
+tvsd-0180 DIS low | Vilken artist, känd för Hej hej Monika, ledde SVT:s sommarlovsprogram Hej hej sommar? | ['Martin Stenmarck', 'Eric Saade', 'Danny Saucedo', 'Nic Schröder'] key=3 | flag: Unsure of host
+   ev: Programledare var Nic Schröder (känd för hitlåten "Hej hej Monika") 2006–2007, och Sandra Dahlberg och Svante (egentligen Melker Henningsson) (och Nic Schröder) 2008.
+tvsd-0182 DIS low | I vilket land gjordes SVT:s Doobidoo om under namnet Dubidu? | ['Ryssland', 'Ungern', 'Tjeckien', 'Polen'] key=3 | flag: Unsure of country
+   ev: Polsk och australisk TV har köpt rättigheterna till programmet, som sänds som Dubidu med Piotr Gasowski som programledare i Polen och You May Be Right med Todd McKenney i Australien.
+tvsd-0192 DIS low | Vem var Arga snickaren i Kanal 5:s program fram till 2015? | ['Martin Timell', 'Per Starrin', 'Ernst Kirchsteiger', 'Anders Öfvergård'] key=3 | flag: Unsure of person
+   ev: I mars 2015 slutade Anders Öfvergård och Per "Pirre" Starrin tog över programmet.
+tvsd-0206 DIS low | Vilken arkitekt medverkar som expert i SVT:s Husdrömmar? | ['Thomas Sandell', 'Ralph Erskine', 'Gert Wingårdh', 'Sigurd Lewerentz'] key=2 | flag: Unsure; Sandell vs Wingårdh
+   ev: Mellan 2014 och 2018 leddes programmet av Pernilla Månsson Colt tillsammans med Gert Wingårdh.
+tvsd-0207 DIS low | Vem var den förste programledaren för SVT:s satirprogram Svenska nyheter? | ['Messiah Hallberg', 'Kristoffer Appelquist', 'Jesper Rönndahl', 'David Batra'] key=2 | flag: Unsure of first host
+   ev: Programledare har genom åren varit Jesper Rönndahl (säsong 1–3), Kristoffer Appelquist (säsong 4–10, bortsett avsnitt 1 i säsong 9), Johanna Hurtig Wagrell (avsnitt 1 i säsong 9) samt Messiah Hallberg
+tvsd-0208 flag low | Vilken dotter till Pernilla Wahlgren följs i Kanal 5:s realityserie Wahlgrens värld? | ['Bianca Ingrosso', 'Margaux Dietz', 'Molly Sandén', 'Clara Henry'] key=0 | flag: More than one daughter plausible
+   ev: I serien får man främst följa artisten Pernilla Wahlgren och dottern Bianca Ingrosso i deras vardagsliv, medan övriga familjemedlemmar och vänner är med emellanåt.
+tvsd-0212 flag low | Mellan vilka två år rör sig handlingen i SVT:s julkalender Mirakel från 2020? | ['1920 och 2020', '1820 och 2020', '1945 och 2020', '2020 och 2120'] key=0 | flag: Unsure of years
+   ev: Serien utspelar sig i det fiktiva samhället Elmersryd i Sverige och rör sig i tiden mellan år 1920 och 2020.
+tvsd-0214 flag low | Vad för slags figur var Allram Eest, som ledde SVT:s julkalender 2004? | ['En robot', 'En utklädd skådespelare', 'En tecknad figur', 'En docka'] key=3 | flag: Unsure of figure type
+   ev: Dockan Allram Eest ledde programmet tillsammans sin kamrat, DJ:n Tjet.
+tvsd-0216 DIS low | Vad heter Gustav Svenssons fru i komediserien Svensson, Svensson? | ['Annette', 'Bettan', 'Margareta', 'Lena'] key=3 | flag: Unsure of wife's name
+   ev: Denna film fokuserar mestadels på Gustav (Allan Svensson) och Lena (Susanne Reuter) som är född Green när de åker på semester.
+tvsd-0217 DIS low | Vem sjöng signaturmelodin Älskade ängel i SVT:s tv-serie Bert från 1994? | ['Carola', 'Kikki Danielsson', 'Lotta Engberg', 'Lill-Babs'] key=3 | flag: Unsure of singer
+   ev: Seriens signaturmelodi framfördes av Lill-Babs och titeln på låten var Älskade ängel.
+tvsd-0225 DIS low | Vem läste berättarrösten i den tecknade tv-serien om Alfons Åberg? | ['Gösta Ekman', 'Allan Edwall', 'Bengt Feldreich', 'Björn Gustafson'] key=3 | flag: Unsure of narrator
+   ev: Musiken komponerades av Georg Riedel och berättarrösten lästes av Björn Gustafson.
+tvsd-0228 DIS low | Vilket lands tv-serie bygger TV4:s sjukhusserie Syrror på? | ['Finlands', 'Storbritanniens', 'Norges', 'Danmarks'] key=0 | flag: Unsure of original country
+   ev: Serien bygger på finska TV-serien Syke (parallellt namn Puls).
+tvsd-0230 flag low | Vad fick omkring 300 000 barn göra i Hjärnkontorets stora riksexperiment 2003? | ['Hoppa på skolgården', 'Blåsa i visselpipor', 'Ropa samtidigt', 'Släppa ballonger'] key=0 | flag: Unsure of experiment
+   ev: År 2003 genomförde Hjärnkontoret ett stort riksomfattande experiment där omkring 300 000 barn deltog genom att under skoltid hoppa på skolgården i två minuter.
+tvsd-0232 DIS low | Vad får vinnaren av dokusåpan Robinson förutom en summa pengar? | ['En pokal', 'En båt', 'En guldmedalj', 'En statyett'] key=3 | flag: Unsure of prize
+   ev: Den slutliga vinnaren får den så kallade Robinson-statyetten och en summa pengar.
+tvsd-0233 DIS medium | Vilket år fick SVT:s barnprogramblock namnet Bolibompa? | ['1987', '1999', '1979', '2008'] key=1 | flag: 
+   ev: Namnet Bolibompa tillkom 1999, efter signaturmelodin som då använts i tolv års tid.
+tvsd-0234 DIS medium | Vad hette inslaget i Myror i brallan där tittarna fick gissa vilket djur som lämnat sin avföring? | ['Vems är bajset?', 'Bajsdetektiven', 'Gissa bajset', 'Spårjakten'] key=2 | flag: 
+   ev: Ett återkommande inslag i programmet heter "Gissa bajset".
+tvsd-0235 DIS low | Vilka Disneyfigurer hjälper programledaren i Kalle Anka och hans vänner önskar God Jul? | ['Mimmi Pigg, Klarabella och Långben', 'Kalle Anka, Kajsa Anka och Långben', 'Tingeling, Musse Pigg och Pluto', 'Piff, Puff och Kalle Anka'] key=2 | flag: Unsure
+   ev: Programmet leds av den fiktiva figuren Benjamin Syrsa med hjälp av Tingeling, Musse Pigg och Pluto.
+tvsd-0240 DIS low | Var spelades SVT:s julkalender Tjuvarnas jul från 2011 in? | ['På Gamla Uppsala', 'I Wadköping', 'I Gamla Linköping', 'På Skansen'] key=3 | flag: Unsure of filming location
+   ev: Julkalendern var tänkt att vara i Charles Dickens anda och spelades in på Skansen och i lägenheter från 1800-talet.
+tvsd-0241 DIS low | Vem spelade sagoberätterskan Mytha i SVT:s julkalender Stjärnhuset 1981? | ['Sif Ruud', 'Gunnel Lindblom', 'Margaretha Krook', 'Birgitta Andersson'] key=0 | flag: Unsure of actress
+   ev: Julkalendern detta år hade ingen direkt anknytning till tomtar eller jul utan istället handlade den om Mytha (Sif Ruud) som berättade sagor ur den grekiska mytologin för Astro (Johannes Brost).
+tvsd-0242 DIS low | Vad heter Ture Knyckertz lillasyster, som redan är en mästertjuv, i SVT:s julkalender 2021? | ['Kriminellen', 'Tjuvan', 'Snattran', 'Lilla Fingerlång'] key=0 | flag: Unsure of name
+   ev: Tures lillasyster Kriminellen är redan en mästertjuv och har lärt sig massor med tjuvtricks, medan Ture känner att han inte passar in i familjen.
+tvsd-0247 flag low | Vem ledde TV4:s tävlingsprogram Hjälp! Jag är med i en japansk tv-show 2009? | ['Carolina Gynning', 'Pernilla Wahlgren', 'Kristin Kaspersen', 'Gry Forssell'] key=0 | flag: Unsure of host
+   ev: Hjälp! Jag är med i en japansk tv-show är ett tävlingsprogram producerat av Jarowskij som sändes i TV 4 under våren 2009. Programledare är Carolina Gynning.
+tvsd-0250 flag low | Vad kritiserades SVT:s kommentator Kristian Luuk för att ha lekt med under Eurovision 2007? | ['En visselpipa', 'En tuta', 'En skallra', 'En kazoo'] key=1 | flag: Unsure of object
+   ev: Kristian Luuk, som hade varit programledare för Melodifestivalen 2007, var kommentator för festivalen, och fick i efterhand kritik av SVT för att ha varit för subjektiv i sina kommentarer och för att 
+sprc-0003 flag medium | Hur många ordklasser räknar kinesiska grammatiker traditionellt med? | ['Fyra', 'Sju', 'Två', 'Tolv'] key=2 | flag: Chinese tradition: content vs function words (two)
+   ev: Sålunda brukar de kinesiska grammatikerna bara räkna med två ordklasser, "fulla" ord och "tomma" ord.
+sprc-0007 DIS low | Vilket av dessa språk har ingen motsvarighet till svenskans att framför verb i infinitiv? | ['Engelska', 'Tyska', 'Franska', 'Spanska'] key=3 | flag: French and Spanish both lack a direct infinitive marker; ambiguous
+   ev: "Att tänka" heter på italienska di pensare eller a pensare, på franska de penser medan spanskan saknar infinitivmärke.
+sprc-0026 flag low | Hur många participformer har finskans verb? | ['Två', 'Sex', 'Tre', 'Fyra'] key=1 | flag: Finnish participle count depends on counting
+   ev: finskans verb har sex participformer
+sprc-0036 flag low | Vilket nordiskt språk saknar dubbel bestämdhet, som i svenskans ”det vackra huset”? | ['Danska', 'Norska', 'Färöiska', 'Isländska'] key=0 | flag: Icelandic also lacks double definiteness; ambiguous
+   ev: I svenska och norska uttrycks definithet genom både bestämd artikel och böjning. Exempelvis: Det vackra huset, Den lilla stolen. Detta kallas dubbel definithet och saknas i danska.
+sprc-0053 DIS low | Sedan vilket år finns ordet ”nyord” belagt i svensk skrift? | ['1786', '1874', '1965', '1914'] key=3 | flag: Unsure of year
+   ev: Ordet "nyord" har funnits i svensk skrift sedan 1914.
+sprc-0076 DIS medium | Vilken svensk humorist blev känd för ordlekar som ”Utan tvivel är man inte riktigt klok”? | ['Hasse Alfredson', 'Tage Danielsson', 'Povel Ramel', 'Lasse Åberg'] key=1 | flag: 
+   ev: I Sverige har Tage Danielsson blivit känd för sina ordlekar. Exempel: "Utan tvivel är man inte riktigt klok."
+sprc-0087 DIS low | Vilket ord frågar Google skämtsamt om man menade, när man söker på ”anagram”? | ['Ramagan', 'Mangrar', 'Magarna', 'Grannam'] key=2 | flag: Ramagan and Magarna are both valid anagrams of anagram
+   ev: Vid en Google-sökning på "anagram" frågar sökmotorn: "Menade du: magarna"
+sprc-0097 flag low | Vad säljer hon vid stranden i den engelska ramsan som börjar ”She sells …”? | ['Sjöstjärnor', 'Glass', 'Musslor', 'Snäckskal'] key=3 | flag: Musslor also defensible for seashells
+   ev: She sells seashells by the seashore
+sprc-0099 DIS high | Hur blir ordet sax på rövarspråket? | ['Sosaxox', 'Sosakosox', 'Sosakoksos', 'Saxoxax'] key=2 | flag: 
+   ev: Sax uttalas därför i rövarspråket som sosakoksos.
+sprc-0102 DIS medium | Vad blir ordet knasig på allspråket, i den vanligaste varianten? | ['Knallasig', 'Kallnasig', 'Nasigallk', 'Asigknall'] key=3 | flag: 
+   ev: I den version som verkar vanligast flyttas alla konsonanter före första vokalen till slutet av ordet: knasig blir asigknall (asig-kn-all).
+sprc-0103 DIS medium | Vilka sjöng ”Bi, bi, viti limm” på i-språket på 1970-talet? | ['Magnus och Brasse', 'Hasse och Tage', 'Trazan och Banarne', 'Ronny och Ragge'] key=2 | flag: 
+   ev: På 1970-talet sjöng Trazan och Banarne en version av sången "Bä, bä, vita lamm", men med sångtexten på i-språket, vilket blev "Bi, bi, viti limm".
+sprc-0112 flag medium | Vad kallas en förkortning av begynnelsebokstäver som uttalas som ett ord, som Ikea? | ['Kortord', 'Akronym', 'Teleskopord', 'Retronym'] key=1 | flag: Kortord also defensible
+   ev: Vissa anser att termen "akronym" endast ska användas för de initialförkortningar vilka utläses som uttalbara ord istället för att uttalas bokstav för bokstav. Exempelvis är initialförkortningen Ikea d
+sprc-0126 flag medium | Vilken bokstavskombination ersattes av t eller tt i stavningsreformen 1906, som när godt blev gott? | ['th', 'tz', 'dt', 'dh'] key=2 | flag: th to t also fits; dt to tt per example
+   ev: om successivt införande i skolorna av t (tt) istället för dt och v istället för f, fv, hv
+sprc-0128 flag low | Hur stavades ordet älg före 1889? | ['Elg', 'Älj', 'Ellg', 'Elj'] key=0 | flag: Unsure of old spelling
+   ev: ändrades stavningen av ä-ljudet från ⟨e⟩ till ⟨ä⟩ i många ord, till exempel der (nu där), dverg (nu dvärg), elg (nu älg)
+sprc-0129 DIS high | Vilka språk använder fortfarande stavningar med hv- och -dt, som svenskan slopade 1906? | ['Isländska och färöiska', 'Norska och danska', 'Finska och estniska', 'Tyska och nederländska'] key=1 | flag: 
+   ev: I både norska och danska använder man fortfarande kombinationerna hv- och -dt
+sprc-0154 flag low | Vad kallas mellanslaget också i IT-kretsar, ett ord som är belagt sedan år 2000? | ['Tomtecken', 'Luftslag', 'Blanksteg', 'Glappslag'] key=2 | flag: Unsure of term
+   ev: Funktionen har på senare tid (ordet är belagt sedan 2000) börjat kallas blanksteg i IT-kretsar
+sprc-0164 flag low | Vilket ord, som betyder tråkigt eller segt, är typiskt för gnällbältet? | ['Gräsligt', 'Larvigt', 'Träligt', 'Tjatigt'] key=2 | flag: Unsure of word
+   ev: Ett ord som är typiskt för gnällbältet är "träligt", vilket betyder tråkigt eller segt.
+sprc-0165 DIS low | Invånare i vilka två städer brukar hävda att den andra stadens dialekt är gnälligast? | ['Västerås och Örebro', 'Eskilstuna och Västerås', 'Eskilstuna och Örebro', 'Örebro och Karlstad'] key=2 | flag: Unsure of cities
+   ev: Det förekommer att eskilstunabor och örebroare hävdar att den andra staden har en betydligt gnälligare dialekt än den egna.
+sprc-0166 flag low | Vad avgör götaregeln i bland annat västgötsk dialekt? | ['Var betoningen ligger', 'Hur långa vokalerna blir', 'Vilket genus orden får', 'Hur r uttalas'] key=3 | flag: Unsure of götaregeln
+   ev: Götaregeln eller götamålsregeln (även västgötaskorrning) är en regel för hur r uttalas i vissa dialekter
+sprc-0167 flag low | Hur kan ordet räv låta i delar av Östergötland och nordöstra Småland? | ['Oäv', 'Häv', 'Gräv', 'Rääv'] key=0 | flag: Unsure of pronunciation
+   ev: I nordöstra Småland och i delar av Östergötland uttalas tungrots-r som [w] som i engelska will eller helt vokaliserat, så att räv uttalas mer som oäv.
+sprc-0170 DIS low | Hur låter ordet kaka i stora delar av Halland? | ['Kacka', 'Kåka', 'Kaga', 'Kakka'] key=2 | flag: Unsure of pronunciation
+   ev: I likhet med andra östdanska/sydsvenska dialekter har konsonanterna p, t, k efter lång vokal i nästan hela landskapet övergått till b, d, g (sv. kaka → kaga).
+sprc-0180 DIS low | Vad kallas Piteås stadsdialekt, till skillnad från det traditionella pitemålet på landsbygden? | ['Pitebosska', 'Stadspite', 'Pitefint', 'Pitesvensk'] key=2 | flag: Unsure of name
+   ev: Stadsmålet har kallats pitefint, en term som fortfarande används om dagens stadsdialekt.
+sprc-0185 flag low | Hur slutar minnesramsan ”Verb är något du kan göra, till exempel …”? | ['gå och stå', 'se och höra', 'läsa och skriva', 'springa och hoppa'] key=1 | flag: Chosen by rhyme with göra
+   ev: En vanlig minnesramsa är Verb är något du kan göra, till exempel se och höra.
+sprc-0197 flag low | Vilka två bokstäver används generellt inte i det svenska ordförrådet, utom i lånord och namn? | ['Q och W', 'X och Z', 'C och Q', 'W och Z'] key=0 | flag: C, Z also uncommon; pair ambiguous
+   ev: Generellt sett används alla bokstäver utom Q och W i svenska ordförrådet
+sprc-0200 flag medium | Hur många kasus har latinet? | ['Tre', 'Fyra', 'Åtta', 'Sex'] key=3 | flag: Six cases plus locative/vocative variants
+   ev: Sex kasus - nominativ, genitiv, dativ, ackusativ, ablativ och vokativ.
+sprc-0214 flag low | Vad betyder ”3 min.” med punkt på Stockholms tunnelbaneskyltar, till skillnad från ”3 min”? | ['Tåget är försenat', 'Tåget går direkt', 'Tåget har färre vagnar', 'Tiden gäller enligt tidtabell'] key=3 | flag: Unsure of meaning
+   ev: "3 min." avser att tiden är planerad enligt tidtabell
+sprc-0223 flag low | Vilket landskaps dialekter räknas till götamålen men intar i flera avseenden en särställning? | ['Gotlands', 'Skånes', 'Jämtlands', 'Värmlands'] key=3 | flag: Unsure of region
+   ev: Dialekterna i Värmland brukar också räknas till götamålen, men landskapet intar i flera avseenden en särställning.
+sprc-0225 DIS low | Vad betyder latinets infinitus, som gett namn åt verbformen infinitiv? | ['Obestämd', 'Oändlig', 'Ofullbordad', 'Oböjd'] key=1 | flag: Obestämd vs oändlig both defensible
+   ev: Ordet härstammar från senlatin infinitivus, en derivation av infinitus, ”oändlig”.
+sprc-0229 flag low | Vad gör bagare Bengtsson bakom berget, enligt den svenska ramsan? | ['Bakar bara brända bullar', 'Bakar bröd åt bonden', 'Blandar blåbärsbullar', 'Borstar bort bullsmulor'] key=0 | flag: Unsure of wording
+   ev: ”bagare Bengtsson bakar bara brända bullar bakom berget”
+bard-0006 flag medium | Vilken svensk sjöman antas ha varit förebild till Pippi Långstrumps pappa? | ['Abraham Rydberg', 'Evert Taube', 'Albert Engström', 'Carl Emil Pettersson'] key=3 | flag: Attribution to Pettersson is a hypothesis
+   ev: Den svenske sjömannen Carl Emil Pettersson som en period bodde på Tabaröarna antas ha varit förebild till Pippis far.
+bard-0028 DIS high | Vad kallar Lillebror och Karlsson husföreståndarinnan fröken Bock? | ['Surtanten', 'Bockbenet', 'Prussiluskan', 'Husbocken'] key=3 | flag: 
+   ev: Lillebror och Karlsson kallar fröken Bock för "Husbocken
+bard-0044 DIS low | Var hittade Astrid Lindgren många av namnen i Ronja Rövardotter? | ['I en telefonkatalog', 'I en samisk ordbok', 'I en bilatlas', 'I en gammal kyrkbok'] key=2 | flag: Source of names uncertain
+   ev: Namnen i boken fick hon från Kungliga Automobilklubbens bilatlas
+bard-0054 DIS low | Vilket klädesplagg har fått sitt namn efter Madicken? | ['Ett förkläde', 'En kappa', 'En kjol', 'En mössa'] key=0 | flag: 
+   ev: Madicken porträtteras ofta i ett särskilt sorts förkläde, ett förkläde som därefter blivit känt som madickenförkläde.
+bard-0069 DIS low | Vilken färg har den höga hatt som Pettson alltid bär? | ['Grön', 'Gul', 'Brun', 'Svart'] key=1 | flag: 
+   ev: Pettsons tydligaste kännetecken är den höga, gula hatt han alltid bär
+bard-0080 DIS high | Vad heter den allra första boken om Alfons Åberg, från 1972? | ['Aja baja, Alfons Åberg', 'Hokus pokus, Alfons Åberg', 'God natt, Alfons Åberg', 'Raska på, Alfons Åberg'] key=2 | flag: 
+   ev: Den första Alfonsboken, God natt, Alfons Åberg, utkom 1972.
+bard-0083 DIS low | Vilken bildteknik är typisk för Gunilla Bergströms illustrationer? | ['Oljemålning', 'Collage', 'Träsnitt', 'Akvarell'] key=1 | flag: Technique uncertain
+   ev: Ett typiskt element i hennes illustrationer är collageteknik
+bard-0086 DIS low | Vilken av Bamses vänner har en mat-och-sov-klocka? | ['Skalman', 'Vargen', 'Lille Skutt', 'Husmusen'] key=0 | flag: uncertain
+   ev: Skalman är en sköldpadda som är mycket beläst i vitt skilda ämnen, klok och en genialisk uppfinnare. Han har massor av användbara prylar i sitt skal, bland annat "mat-och-sov-klockan" som talar om när
+bard-0087 flag low | Vilket yrke har Lille Skutt i Bamse? | ['Polis', 'Snickare', 'Bagare', 'Brevbärare'] key=3 | flag: uncertain
+   ev: Lille Skutt är en vit kanin som odlar morötter och arbetar som brevbärare.
+bard-0088 DIS high | Vilka är trillingarna i Bamses familj? | ['Nalle-Maja, Brumma och Teddy', 'Brum, Brumma och Mini-Hopp', 'Teddy, Nalle och Bruno', 'Brum, Teddy och Nalle-Maja'] key=3 | flag: 
+   ev: Teddy är son till Bamse och Brummelisa och trilling med Brum och Nalle-Maja.
+bard-0092 flag low | Vilken av Rune Andréassons tidigare serier hade underrubriken ”världens starkaste björn”? | ['Nalle ritar och berättar', 'Lille Rikard och hans katt', 'Pellefant', 'Teddy'] key=3 | flag: Predecessor series uncertain
+   ev: Flera av dem – Brum, Nalle ritar och berättar och Teddy – handlade om björnar. Teddy hade underrubriken "världens starkaste björn
+bard-0093 DIS low | I vilken veckotidning gick Bamse som tecknad serie 1966–1970? | ['Vecko-Revyn', 'Året Runt', 'Hemmets Journal', 'Allers'] key=3 | flag: Bamse's 1966 magazine uncertain
+   ev: utkom Allers nummer 46 med inledande avsnittet av Bamse-veckoserien
+bard-0105 DIS low | Vilket uttryck brukar Muminpappan ta till, ungefär i betydelsen ”herregud”? | ['Vid min hatt', 'Jösses och jämmer', 'Milda makter', 'Vid min svans'] key=3 | flag: 
+   ev: Standardrepliken är "Vid min svans
+bard-0122 DIS high | Vilket tyskt företag köpte leksakstillverkaren Brio år 2015? | ['Märklin', 'Haba', 'Playmobil', 'Ravensburger'] key=3 | flag: 
+   ev: Proventus köpte Brio 2004 och sålde det vidare 2015 till den tyska pussel- och speltillverkaren Ravensburger.
+bard-0131 DIS high | Vem låg tillsammans med Håkan Wennberg bakom Kurt Olssons julkalender 1990? | ['Hasse Alfredson', 'Klasse Möllberg', 'Robert Gustafsson', 'Lasse Brandeby'] key=3 | flag: 
+   ev: Kurt Olssons julkalender, utgiven på DVD under titeln Kurt Olssons jul, var SVT:s julkalender 1990, gjord av Lasse Brandeby och Håkan Wennberg.
+bard-0132 DIS medium | Vem spelade huvudrollen som Julskötaren i SVT:s julkalender 1978? | ['Tomas von Brömssen', 'Magnus Härenstam', 'Björn Skifs', 'Lasse Åberg'] key=2 | flag: 
+   ev: med Björn Skifs i huvudrollen
+bard-0133 DIS low | Vilka skrev manus till julkalendern Trolltider från 1979? | ['Hasse Alfredson och Tage Danielsson', 'Barbro Lindgren och Eva Eriksson', 'Maria och Camilla Gripe', 'Inger och Lasse Sandberg'] key=2 | flag: 
+   ev: efter ett originalmanus av Maria och Camilla Gripe
+bard-0134 DIS low | Vilken familj hamnar av misstag på ett ensligt slott i SVT:s julkalender 1996? | ['Familjen Olsson', 'Familjen Storm', 'Familjen Andersson', 'Familjen Svensson'] key=0 | flag: 
+   ev: Den tokiga familjen Olsson flyttar ut på landet för att fira jul. Av misstag hamnar de i det ensliga slottet Greveholm
+bard-0135 DIS low | På vilket nöjesfält spelades julkalendern När karusellerna sover in? | ['Liseberg', 'Furuvik', 'Tivoli', 'Gröna Lund'] key=0 | flag: 
+   ev: Serien spelades in vintertid på nöjesfältet Liseberg i Göteborg.
+bard-0138 DIS low | Vilka ledde julkalendern Tusen år till julafton 2015? | ['Kristian Luuk och Hanna Hellquist', 'Peter Settman och Lotta Engberg', 'Erik Haag och Lotta Lundgren', 'Måns Möller och Sissela Kyle'] key=2 | flag: 
+   ev: 2015 års julkalender i SVT leddes av Erik Haag och Lotta Lundgren
+bard-0139 DIS low | Var bor tomtefamiljen i julkalendern Panik i tomteverkstan? | ['I Rovaniemi', 'På Nordpolen', 'På Grönland', 'I Lappland'] key=1 | flag: 
+   ev: Tomtefamiljen på Nordpolen behöver tillsammans vända trenden
+bard-0140 DIS high | Vilken julkalender från 1987 tog upp julberättelsen om Jesus efter krav på mer kristet innehåll? | ['Stjärnhuset', 'Jul i Kapernaum', 'Julens hjältar', 'Marias barn'] key=3 | flag: 
+   ev: Marias barn var SVT:s julkalender 1987 och hade den kristna julberättelsen
+bard-0141 DIS low | I vilken stad utspelar sig julkalendern Håll huvet kallt från 1994? | ['Strömstad', 'Marstrand', 'Smögen', 'Lysekil'] key=3 | flag: 
+   ev: Serien utspelas i Lysekil på Sveriges västkust
+bard-0142 DIS low | Vilka två tomtefolk grälar om Månetoppen i den norska julkalendern Jul på Månetoppen? | ['Nordtomtarna och sydtomtarna', 'Rödtomtarna och blåtomtarna', 'Gråtomtarna och vittomtarna', 'Skogstomtarna och fjälltomtarna'] key=1 | flag: 
+   ev: Rödtomtarna och blåtomtarna grälar om vem som egentligen äger Månetoppen.
+bard-0149 DIS low | Vad tycker nallebjörnen Björne i Björnes magasin mycket om att äta? | ['Kanelbullar', 'Blåbär', 'Pepparkakor', 'Honung'] key=2 | flag: 
+   ev: Björne tycker mycket om att äta pepparkakor.
+bard-0150 DIS high | Vem skrev och spelade huvudrollen i barnprogrammet Vilse i pannkakan från 1975? | ['Beppe Wolgers', 'Staffan Westerberg', 'Lasse Åberg', 'Magnus Härenstam'] key=1 | flag: 
+   ev: Programmet producerades av Christoffer Barnekow och Staffan Westerberg, där Westerberg skrev manus och själv spelade huvudrollen.
+bard-0151 DIS low | Vad vill pojken inte göra i barnprogrammet Vilse i pannkakan? | ['Gå till skolan', 'Gå och lägga sig', 'Äta upp sin pannkaka', 'Borsta tänderna'] key=2 | flag: 
+   ev: Programmet Vilse i pannkakan handlar om en pojke som inte vill äta upp sin pannkaka.
+bard-0153 DIS low | Vilken färg har Plupps hår? | ['Blått', 'Vitt', 'Rött', 'Grönt'] key=0 | flag: 
+   ev: Plupp är en liten figur som har blått hår och röd näsa
+bard-0154 DIS medium | Vem ledde barnnyhetsprogrammet Barnjournalen 1972–1988? | ['Sven Jerring', 'Bengt Fahlström', 'Lennart Hyland', 'Bengt Feldreich'] key=1 | flag: 
+   ev: Programmet leddes av Bengt Fahlström (1972–1988)
+bard-0158 DIS high | Vilken superhjälte, spelad av Anders Linder, dök upp i SVT 1976? | ['Kenny Starfighter', 'Kapten Zoom', 'Super-Kalle', 'Stålhenrik'] key=1 | flag: 
+   ev: Kapten Zoom är en superhjältefigur skapad av Anders Linder och Anna Roll som förekom för första gången 1976
+bard-0176 DIS low | Vad bjuds alla passagerare på under den gratis spårvagnsresan i Kamomilla stad? | ['Kakor', 'Saft', 'Karameller', 'Glass'] key=0 | flag: 
+   ev: Spårvagnsresan är avgiftsfri, och alla passagerare bjuds på kakor under färden.
+bard-0180 flag low | Vilken norsk författare spelade själv huvudrollen i filmer efter sina böcker om Mormor och de åtta ungarna? | ['Thorbjørn Egner', 'Alf Prøysen', 'Anne-Cath. Vestly', 'Maria Parr'] key=2 | flag: Books are by Vestly, not Prøysen; neither 'starred' - question wording suspect
+   ev: Vestly medverkade efter 1954 i barnprogram i norsk radio och senare även i TV, och hon spelade huvudrollen i två av de filmer som byggde på hennes egna böcker om Mormor og de åtta ungene.
+bard-0181 flag low | Vad heter båten som Rasmus Nalle och hans vänner bygger? | ['Pingo', 'Bamse', 'Hoppetossa', 'Mary'] key=3 | flag: Pingo is Rasmus Nalle's friend per q227; boat name uncertain
+   ev: På så sätt uppstår farkosten Mary.
+bard-0185 DIS high | Vad heter de två katter som är eftersägare till Pelle Svanslös värste plågoande? | ['Kling och Klang', 'Pim och Pom', 'Fille och Rulle', 'Bill och Bull'] key=3 | flag: 
+   ev: Elaka Måns och hans eftersägare Bill och Bull
+bard-0191 DIS high | Vem träffar Olle i Elsa Beskows Olles skidfärd från 1907? | ['Kung Bore', 'Fru Sommar', 'Kung Vinter', 'Snödrottningen'] key=2 | flag: 
+   ev: Där träffar han bland annat på Farbror Rimfrost, Gumman Tö och Kung Vinter.
+bard-0199 DIS high | Vilket släktskap har de två Karlskogaförfattarna bakom böckerna om Sune och Bert? | ['De är bröder', 'De är kusiner', 'De är gifta', 'De är far och son'] key=1 | flag: Authors Jacobsson and Olsson are not related; no option clearly correct
+   ev: Kusinerna Anders Jacobsson
+bard-0207 DIS low | Vad heter geten som följer med barnen i Barnen från Frostmofjället? | ['Snövit', 'Majros', 'Bockfot', 'Gullspira'] key=3 | flag: 
+   ev: i sällskap av geten Gullspira
+bard-0209 DIS low | Vad heter monsteragenten Nelly Rapps bassethund? | ['London', 'Rom', 'Wien', 'Paris'] key=0 | flag: 
+   ev: Nelly har en bassethund som heter London.
+bard-0212 DIS low | Vad heter roboten i berättelserna om Kalle Stropp och Grodan Boll? | ['Mekano-Max', 'Järn-Jonas', 'Robot-Ragnar', 'Plåt-Niklas'] key=3 | flag: 
+   ev: figurerar även bland annat roboten Plåt-Niklas
+bard-0213 DIS low | Under vilken högtid utspelar sig filmen Dunderklumpen! från 1974? | ['Jul', 'Valborg', 'Påsk', 'Midsommar'] key=3 | flag: 
+   ev: Det är midsommarkväll på Öhn vid Ströms Vattudal i norra Jämtland.
+bard-0217 flag low | Hur gammal är Alfons Åberg i den första boken om honom? | ['Sju år', 'Två år', 'Tio år', 'Fyra år'] key=3 | flag: Alfons is about 5-6 in books; none of options clearly right
+   ev: till exempel är han fyra och går i förskolan i första boken
+bard-0218 DIS low | På vilken gränd bor Pelle Svanslös i de första böckerna? | ['Kattgränd', 'Mårtensgränd', 'Prästgatan', 'Åsgränd'] key=3 | flag: 
+   ev: I de första böckerna är Pelle familjekatt i en lägenhet på Åsgränd
+bard-0232 DIS low | Åt vem bygger Mumintrollet och vännerna en snöhäst i boken Trollvinter? | ['Mårran', 'Frostjätten', 'Snödrottningen', 'Isfrun'] key=3 | flag: 
+   ev: De bygger en snöhäst för Isfrun
+bard-0235 DIS low | Vilken författare fick andra pris i samma tävling som Pippi Långstrump vann? | ['Edith Unnerstad', 'Hans Peterson', 'Åke Holmberg', 'Gösta Knutsson'] key=1 | flag: 
+   ev: Peterson arbetade som elektriker fram till 1945 då han debuterade med barnboken Stina och Lars på vandring som vann andra pris i Rabén & Sjögrens pristävling där Astrid Lindgren vann första pris med P
+bard-0236 DIS high | Vem har kallats den svenska barnbokens upphovskvinna? | ['Elsa Beskow', 'Ottilia Adelborg', 'Jenny Nyström', 'Selma Lagerlöf'] key=1 | flag: 
+   ev: Ottilia Adelborg har kallats den svenska barnbokens upphovskvinna.
+kopc-0026 flag medium | Vilket är enligt WHO världens vanligaste bristtillstånd efter proteinbrist? | ['D-vitaminbrist', 'Jodbrist', 'Järnbrist', 'Zinkbrist'] key=2 | flag: Iron deficiency is usually called the most common deficiency; wording 'after protein' odd
+   ev: Järnbrist är enligt WHO det vanligaste bristtillståndet i världen efter proteinbrist.
+kopc-0044 flag low | Vad döptes den svenska kostcirkeln om till år 1991? | ['Näringshjulet', 'Tallriksmodellen', 'Matcirkeln', 'Hälsocirkeln'] key=2 | flag: Name of the 1991 renaming uncertain
+   ev: 1979 ändrades placeringen av grupperna utefter cirkeln, och 1991 bytte modellen namn till matcirkeln.
+kopc-0050 flag medium | Vilken del av passet är det egentligen som har gett intervallträningen dess namn? | ['Nedvarvningen', 'Viloperioderna', 'Uppvärmningen', 'De snabba ruscherna'] key=1 | flag: Interval refers to rest period but could also be read as the fast bursts
+   ev: Observera att det är viloperioderna, oavsett om de består av stillastående, gående, eller lugnare löpning/jogg som är själva intervallerna, och som givit sitt namn åt denna typ av träning.
+kopc-0059 flag low | Vilken svensk längdskidåkare sägs ha mätt en maximal syreupptagning på hela 91 ml/kg/min? | ['Per Elofsson', 'Gunde Svan', 'Thomas Wassberg', 'Sixten Jernberg'] key=1 | flag: Maximal VO2 value attribution uncertain
+   ev: Längdskidåkaren Gunde Svan sägs ha mätt 91 ml/kg/min
+kopc-0061 flag medium | Vad kallas jämviktsläget under till exempel löpning när syreförbrukningen blir lika stor som syreintaget? | ['Syreskulden', 'Mjölksyratröskeln', 'Andra andningen', 'Löparens eufori'] key=2 | flag: Steady state; 'second wind' is not a precise term, mjölksyratröskeln is different
+   ev: Andra andningen är det jämviktsläge som upplevs vid konditionskrävande arbete, t.ex. löpning, då syreförbrukningen är lika stor som syreintaget
+kopc-0063 flag low | Vilket beteende tenderar, precis som skratt och gäspningar, att vara socialt smittsamt? | ['Nysning', 'Hicka', 'Hosta', 'Gråt'] key=3 | flag: Yawning/laughter contagious; crying also, but cough/sneeze also arguable
+   ev: Precis som skratt och gäspningar tenderar gråt vara socialt "smittsamt".
+kopc-0080 flag medium | Var lämnar huvuddelen av luften kroppen vid en nysning? | ['Genom näsan', 'Genom öronen', 'Genom munnen', 'Genom tårkanalerna'] key=2 | flag: Air exits via both nose and mouth
+   ev: Luften går huvudsakligen ut genom munnen.
+kopc-0122 flag medium | Var på kroppen sitter de flesta av våra svettkörtlar? | ['I pannan', 'På ryggen', 'I armhålorna', 'I handflatorna och fotsulorna'] key=3 | flag: Density highest on palms/soles; total count differs
+   ev: De flesta är belägna på handflator och fotsulor, men det finns inga på läpparna.
+kopc-0178 flag medium | Vilket mjölkprotein, som blir kvar i vasslen vid ostframställning, säljs ofta som pulver till kroppsbyggare? | ['Gluten', 'Vassleprotein', 'Kollagen', 'Kasein'] key=1 | flag: Casein is also a milk protein but stays in the curd
+   ev: Vassleprotein i pulverform marknadsförs som kosttillskott, framför allt som proteintillskott för kroppsbyggare.
+kopc-0196 flag low | Vad kallas skadan när flera muskelfibrer i en muskel går sönder? | ['Seninflammation', 'Muskelbristning', 'Sendrag', 'Ledbandsskada'] key=1 | flag: Muskelbristning vs sendrag both plausible
+   ev: Muskelbristning, ibland kallad muskelsträckning, är när flera muskelfibrer går sönder varvid en muskelbristning uppstår.
+kopc-0198 flag low | Vilken sorts sömn har barn framför allt mer av än äldre? | ['REM-sömn', 'Insomningssömn', 'Djupsömn', 'Mikrosömn'] key=0 | flag: Both REM and deep sleep are higher in children; ambiguous
+   ev: Under livet varierar sömnbehovet, så att barn sover betydligt mer än äldre; framför allt sover de mer REM-sömn.
+kopc-0208 flag medium | Förbättrar morötter synen hos den som redan ser bra? | ['Nej', 'Ja, om man äter dem råa', 'Ja, mörkerseendet blir bättre', 'Ja, men bara hos barn'] key=0 | flag: Carrots only help if vitamin A deficient
+   ev: Morötter förbättrar inte synen om du redan har bra syn.
+kopc-0223 flag low | Ungefär hur mycket snor kan näsans slemhinnor bilda under en dag? | ['Ett par liter', 'Upp emot ett par deciliter', 'Ett par matskedar', 'Några droppar'] key=1 | flag: Estimates vary widely (up to ~1 liter/day)
+   ev: Under en dag kan det bildas upp emot ett par deciliter slem.
+forc-0005 flag low | Vilka två engelska ord har bildat namnet på datorföretaget Compaq? | ['Computer and Package', 'Compact and Quick', 'Compatibility and Quality', 'Computer and Quality'] key=2 | flag: Compaq name origin varies by source (Compatibility and Quality vs COM+PAQ)
+   ev: Namnet Compaq är en sammanslagning mellan orden COMPatibility And Quality (sv: Kompatibilitet och kvalitet).
+forc-0035 flag medium | Vilken nyhet i användargränssnittet kännetecknade Windows 95? | ['En dockningsrad', 'Röststyrning', 'En startknapp', 'Pekskärmsstöd'] key=2 | flag: Taskbar also new in Win95; start button most distinctive
+   ev: I augusti 1995 lanserades Microsoft Windows 95. Microsoft Windows 95 kännetecknas av ett helt nytt användargränssnitt som bland annat innehöll en startknapp. Mer än en miljon kopior av Windows 95 var 
+forc-0040 flag medium | Vad tillverkade Motorola främst under sina första år efter grundandet 1928? | ['Bilradioapparater', 'Kylskåp', 'Telegrafapparater', 'Skrivmaskiner'] key=0 | flag: Early Galvin products were battery eliminators; car radios came ~1930
+   ev: var ett amerikanskt elektronikföretag, grundat 1928. Företaget tillverkade ursprungligen mest bilradioapparater och har senare inriktat sig på utrustning för tele-, radio- och datakommunikation, mobil
+forc-0059 flag medium | I vilken stad utvecklades den klassiska mobiltelefonen Nokia 3310? | ['Helsingfors', 'Uleåborg', 'Köpenhamn', 'Tammerfors'] key=2 | flag: 3310 design credited to Nokia Copenhagen; check wording
+   ev: 3310:an utvecklades på Nokias kontor i Köpenhamn. Det är en kompakt och hållbar mobil som framhäver den 84 × 48 pixel klara svartvita bildskärmen.
+forc-0090 DIS medium | Vilket vardagsbekymmer fick studenterna Drew Houston och Arash Ferdowsi att starta Dropbox 2007? | ['Att deras hårddiskar kraschade', 'Att de mejlade filer till sig själva', 'Att disketter var för små', 'Att usb-minnen försvann'] key=1 | flag: Houston forgot his USB drive; 'disappeared' only loosely fits
+   ev: Företaget grundades 2007 av Drew Houston och Arash Ferdowsi, som vid den tiden var studenter på Massachusetts Institute of Technology (MIT), och som ogillade att vara tvungna att skicka e-post till si
+forc-0134 flag medium | Under vilket namn startade Tele2 som internetleverantör 1991? | ['Glocalnet', 'Swipnet', 'Bahnhof', 'Telenordia'] key=1 | flag: Unsure Tele2/Swipnet link; Swipnet was early ISP
+   ev: Tele2 startade som internetleverantören Swipnet 1991. Från mars 1993 erbjöd Tele2 privatpersoner fast telefoni med lägre samtalspriser än Televerket (nuvarande Telia), som dittills hade haft monopol.
+forc-0180 flag low | Vad handlade den miljonte artikeln på svenskspråkiga Wikipedia om, skapad av en bot 2013? | ['En fjärilsart', 'En småort i Norrland', 'En asteroid', 'En skalbaggsart'] key=0 | flag: Unsure what the millionth sv-wiki article covered
+   ev: Den miljonte artikeln producerades av Lsjbot och handlade om fjärilsarten Erysichton elaborata. Vid den tiden hade Lsjbot skapat omkring 454 000 artiklar på svenskspråkiga Wikipedia, nästan hälften av
+musc-0002 flag low | Vem kom tvåa efter ABBA i Melodifestivalen 1974? | ['Björn Skifs', 'Lasse Berghagen', 'Ted Gärdestad', 'Tommy Körberg'] key=1 | flag: Runner-up in Mello 1974 uncertain
+   ev: Efter omröstningen stod bidraget som vinnare med 302 poäng, medan andraplacerade "Min kärlekssång till dig" med Lasse Berghagen fick 211 poäng.
+musc-0020 DIS low | Vilken sorts djur fick 2023 ett släkte uppkallat efter ABBA? | ['Spindlar', 'Skalbaggar', 'Fjärilar', 'Grodor'] key=0 | flag: Unsure which animal group the 2023 ABBA-named genus belongs to
+   ev: Året 2023 uppkallades ett släkte hjulspindlar med arten Abba transversa efter popgruppen
+musc-0049 DIS high | Med vilken låt slog 16-åriga Carola igenom i Melodifestivalen 1983? | ['Gift', 'Evighet', 'Mitt i ett äventyr', 'Främling'] key=3 | flag: 
+   ev: "Främling", skriven av Lasse Holm och Monica Forsberg, var den då 16-åriga Carola Häggkvists genombrottslåt och bidrag till den svenska Melodifestivalen 1983.
+musc-0056 DIS medium | Vilken symbol blev Melodifestivalens standardlogotyp från 2002? | ['En krona', 'En stjärna', 'Ett hjärta', 'En mikrofon'] key=0 | flag: Unsure which symbol the 2002 logo used
+   ev: medan alla år därefter har en standardlogotyp i form av en krona använts
+musc-0060 flag medium | I vilken slottsruin spelades musikvideon till Roxettes Listen to Your Heart in? | ['Glimmingehus', 'Visingsborgs slottsruin', 'Borgholms slottsruin', 'Kalmar slott'] key=2 | flag: Video location uncertain (Borgholm?)
+   ev: "Listen To Your Heart" hamnade trea på Sverigetopplistan, och musikvideon hade spelats in i Borgholm slottsruin.
+musc-0085 flag medium | Med vilken låt slog Eagle-Eye Cherry igenom 1997? | ['Big Big World', 'Falling in Love Again', '7 Seconds', 'Save Tonight'] key=3 | flag: Save Tonight (1997) vs Falling in Love Again both 1990s hits; breakthrough usually Save Tonight
+   ev: Cherry slog igenom med låten "Save Tonight" från albumet Desireless, som blev en stor hitlåt 23 november 1997.
+musc-0091 flag medium | Vilken rollfigur spelar sångaren Tobias Forge i bandet Ghost? | ['King Diamond', 'Papa Emeritus', 'Nameless Ghoul', 'Mr. Lordi'] key=1 | flag: Forge has played several Papa characters; Papa Emeritus is the original
+   ev: Sångaren Tobias Forge spelar identiteten Papa Emeritus, en sekttitel
+musc-0104 DIS high | Vilken av Tomas Ledins låtar kom 1982 och blev en av hans mest kända? | ['Leende guldbruna ögon', 'Sommartider', 'Sommaren är kort', 'Sol, vind och vatten'] key=2 | flag: 
+   ev: År 1982 kom Sommaren är kort, en av hans mest kända låtar.
+musc-0114 flag low | Vilken svensk sångerska började 2025 turnera som Roxettes sångerska? | ['Carola', 'Sarah Dawn Finer', 'Lena Philipsson', 'Helena Josefsson'] key=2 | flag: Unsure who toured as Roxette singer in 2025
+   ev: Sedan 2025 började Roxette turnera igen med Lena Philipsson som sångerska.
+musc-0116 DIS low | Vad är speciellt med texten i Evert Taubes Så skimrande var aldrig havet? | ['Den saknar helt rim och melodi', 'Den är en dialog mellan två röster', 'Den består av en enda mening', 'Den är skriven på skånska'] key=2 | flag: Unsure about the text feature claimed
+   ev: Sången består av endast en mening som beskriver minnet av en solnedgång en sommarafton.
+musc-0118 DIS low | I vilket land föddes den svensk-samiske jojkaren Jon Henrik Fjällgren? | ['Peru', 'Bolivia', 'Chile', 'Colombia'] key=3 | flag: Birthplace uncertain
+   ev: Jon Henrik Fjällgren, född Mario Montoya född 26 april 1987 i Cali i Colombia, är en svensk-samisk sångare och jojkare.
+musc-0132 DIS low | Efter vilken skalds visa har Uppsalakören Orphei Drängar fått sitt namn? | ['Carl Michael Bellman', 'Gunnar Wennerberg', 'Evert Taube', 'Esaias Tegnér'] key=0 | flag: Source of the Orphei Drängar name uncertain
+   ev: Dess namn kommer från Fredmans epistel nummer 14, Hör, i Orphei Drängar av Carl Michael Bellman.
+musc-0137 flag medium | Från vilket landskap kommer folkmelodin till Sveriges nationalsång? | ['Hälsingland', 'Dalarna', 'Västmanland', 'Uppland'] key=2 | flag: Folk melody region: Västmanland per most sources
+   ev: skrevs 1844 av folkminnesforskaren Richard Dybeck till en folkmelodi som han upptecknat i sin hembygd i Odensvi i Västmanland.
+musc-0143 DIS low | Vilket proggband spelade först in låten som Ebba Grön gjorde känd som Staten & kapitalet? | ['Hoola Bandoola Band', 'Träd, Gräs och Stenar', 'Blå Tåget', 'Nationalteatern'] key=2 | flag: Original recording of Staten och kapitalet not clearly any listed band; possibly none correct
+   ev: Den spelades ursprungligen in av det svenska proggbandet Blå Tåget på albumet Brustna hjärtans hotell från 1972.
+musc-0145 DIS high | Från vilken värmländsk stad kom dansbandet Vikingarna? | ['Kristinehamn', 'Säffle', 'Arvika', 'Karlstad'] key=2 | flag: 
+   ev: Vikingarna var ett dansband från Arvika i Sverige.
+musc-0176 DIS high | Vilket 1980-talsband gjorde sig känt för låtar som Du ska va president och Var e vargen? | ['Docenterna', 'Ebba Grön', 'Eldkvarn', 'Imperiet'] key=3 | flag: 
+   ev: Imperiet blev ett av 1980-talets stora svenska band och gjorde sig känt för låtar som "Du ska va president", "C.C. Cowboys" och "Var e vargen"
+musc-0178 DIS low | Vilken sångerska spelade 1967 in Lyckliga gatan, en svensk version av en Adriano Celentano-låt? | ['Kikki Danielsson', 'Siw Malmkvist', 'Anna-Lena Löfgren', 'Lill-Babs'] key=2 | flag: Unsure which singer recorded the Swedish version
+   ev: Sången spelades in av Anna-Lena Löfgren, som gav ut den på singel i oktober 1967. Därefter låg den på Svensktoppen i 14 veckor
+musc-0190 flag medium | Vilket dansband har bland sina mest kända låtar Gråt inga tårar och Och du tände stjärnorna? | ['Thorleifs', 'Vikingarna', 'Sven-Ingvars', 'Lasse Stefanz'] key=0 | flag: Both Thorleifs and Vikingarna plausible
+   ev: Bland Thorleifs mest kända låtar återfinns "Gråt inga tårar", "Och du tände stjärnorna"
+musc-0191 flag low | Vilken artist fick sitt stora kommersiella genombrott 1990 med albumet Tusen bitar? | ['Mikael Wiehe', 'Björn Afzelius', 'Lars Winnerbäck', 'Ulf Lundell'] key=1 | flag: Tusen bitar 1990 attribution uncertain; 'commercial breakthrough' wording odd for the listed artists
+   ev: Albumet Tusen bitar från 1990 blev Afzelius stora kommersiella genombrott och singeln "Tusen bitar" blev den stora hiten från albumet.
+fdnd-0021 flag medium | Vilken stad i Kina förbinds sedan 2018 med Hongkong och Macao av en 55 km lång bro- och tunnelled? | ['Shenzhen', 'Zhuhai', 'Guangzhou', 'Dongguan'] key=1 | flag: Zhuhai is the mainland end; Macao also linked
+   ev: kopplar samman den kinesiska staden Zhuhai med de särskilda administrativa regionerna Hongkong och Macao
+fdnd-0031 flag medium | Vilken färg hade vägmarkeringarna före högertrafikomläggningen, Dagen H? | ['Orange', 'Gul', 'Blå', 'Vit'] key=1 | flag: Road markings before 1967 were yellow
+   ev: Markeringarna på vägbanan var annorlunda efter omläggningen, den gula färgen hade ersatts av vit.
+fdnd-0033 flag medium | Till vilket land skänktes hundratals svenska bussar som inte gick att bygga om inför Dagen H? | ['Polen', 'Pakistan', 'Egypten', 'Chile'] key=1 | flag: Pakistan received buses; not 100% certain
+   ev: De som hade främre dörren framför främre hjulaxeln var mycket dyra att bygga om och hundratals av dessa skänktes till bl. a. Pakistan som ett slags U-hjälp.
+fdnd-0037 flag medium | Varför drogs stambanan genom Norrland långt inne i landet i stället för längs kusten? | ['För att marken var billigare', 'För att nå malmfälten', 'För att undvika kustens dimmor', 'Av försvarsskäl'] key=3 | flag: Defence reasons is main reason; also avoiding coast
+   ev: Trots att de flesta städer och därmed transporter rimligen bör ske längs kusten så löper banan ofta många mil inne i landet, enligt antikustprincipen. Detta var i huvudsak av försvarspolitiska skäl
+fdnd-0039 DIS low | Vad kallades tåget mellan Kiruna och Narvik inofficiellt, efter kumminbrännvinet resenärerna köpte? | ['Lappländaren', 'Spritexpressen', 'Kumminen', 'Karven'] key=3 | flag: Nickname not verifiable from memory
+   ev: Ett tåg mellan Kiruna och Narvik hade det inofficiella namnet "Karven" som lär härstamma från det latinska namnet på kummin (Carum carvi)
+fdnd-0043 DIS high | Vilken färg har Pågatågen i Skåne? | ['Grön', 'Röd', 'Lila', 'Gul'] key=2 | flag: 
+   ev: Tågen består av lilafärgade elmotorvagnar av modellen X61 och är uppkallade efter någon verklig eller fiktiv skånsk påg eller tös.
+fdnd-0048 DIS medium | Vilken bro avbildas på den danska 1000-kronorssedeln från 2011? | ['Lillebæltsbroen', 'Öresundsbron', 'Knippelsbro', 'Stora Bältbron'] key=3 | flag: 1000 kr note shows Little Belt bridge? uncertain; Öresund possible
+   ev: Östbron har inga järnvägsspår, utan tåg går istället i Stora Bälttunneln. Hängbron avbildas på senaste versionen av den danska 1000-kronorssedeln (sedan 24 maj 2011).
+fdnd-0052 flag medium | Vilken berömd bro var förebild för Högakustenbron över Ångermanälven? | ['Stora Bältbron', 'Golden Gate-bron', 'Tower Bridge', 'Brooklyn Bridge'] key=1 | flag: Reference bridge uncertain
+   ev: Högakustenbrons förebild är Golden Gate-bron vid den amerikanska storstaden San Francisco.
+fdnd-0053 flag low | Vilket världsrekord sattes på Sundsvallsbron luciadagen 2014? | ['Flest tända ljus på en gång', 'Världens längsta ljuståg', 'Världens längsta pepparkaksrad', 'Världens största luciakör'] key=1 | flag: Guess
+   ev: Världsrekord sattes när 10 500 personer gick i världens längsta ljuståg över bron luciadagen 2014.
+fdnd-0058 flag medium | Vilken norsk tunnel blev 2019 världens längsta och djupaste vägtunnel under vatten? | ['Oslofjordtunneln', 'Nordkapptunneln', 'Eiksundtunneln', 'Ryfylketunneln'] key=3 | flag: Rogfast may now be longer/deeper than Ryfylke; check date
+   ev: Med en längd på 14,4 kilometer och djup på 291 meter under havsnivån är Ryfylketunneln världens längsta och djupaste vägtunnel under vatten. Den öppnades för trafik 30 december 2019.
+fdnd-0063 flag medium | Vilken europaväg är Sveriges längsta väg? | ['E6', 'E4', 'E18', 'E45'] key=3 | flag: E45 vs E4 length depends on counting
+   ev: E4 är Sveriges näst längsta väg (efter E45), då sträckan mellan Haparanda (som är startpunkten i Sverige) och Helsingborg utgör 1 590 kilometer.
+fdnd-0068 flag medium | Vilken Volvomodell, tillverkad 1944–1957, banade väg för Volvo som personbilstillverkare? | ['Volvo Amazon', 'Volvo Duett', 'Volvo P1800', 'Volvo PV 444'] key=3 | flag: PV 444 production commonly given as 1944-1958
+   ev: Volvo PV 444, ofta bara kallad "PV", är en svensk personbil som tillverkades av Volvo 1944–1957. PV 444 banade väg för Volvo som framgångsrik personbilstillverkare.
+fdnd-0070 flag low | Vilket statligt verk körde många orangefärgade Volvo Duett? | ['Televerket', 'Vägverket', 'Domänverket', 'Postverket'] key=0 | flag: Unsure which agency used orange Duetts
+   ev: Många kommer kanske ihåg de många orange Duetter som under många år användes av Televerket.
+fdnd-0080 flag low | Hur fick det finländska snöskotermärket Lynx sitt namn? | ['Efter grundarens hund', 'Efter en ishockeyklubb', 'Genom en namntävling', 'Efter ett jaktflygplan'] key=2 | flag: Guess
+   ev: Lynx som började tillverkas i Rovaniemi i slutet av 1960-talet fick sitt namn genom en namngivningstävling där en 12-årig flicka skickat in det vinnande bidraget Lynx
+fdnd-0081 flag medium | Vilket varumärke för vinterdäck lanserade finländska Nokian 1935? | ['Kelirengas', 'Sisu', 'Lumikki', 'Hakkapeliitta'] key=3 | flag: Hakkapeliitta launched 1936, not 1935 (question says 1935)
+   ev: Varumärket Hakkapeliitta tillkom 1935 avseende vinterdäck.
+fdnd-0084 flag low | Vilket registreringsnummer fick det första fordonet när de svenska skyltarna med tre bokstäver och tre siffror infördes? | ['AAA 000', 'ABC 123', 'AAA 001', 'SVE 001'] key=2 | flag: First-issued number uncertain
+   ev: 1973 utdelades de i alfanumerisk ordning från AAA 001 och fortsatte i nummerordning.
+fdnd-0085 flag low | Vilken bokstav får inte stå sist på svenska registreringsskyltar av typen ABC 12D? | ['A', 'O', 'X', 'E'] key=1 | flag: Rule for barred last letter unclear
+   ev: "tre bokstäver - två siffror och en slutbokstav (utom O)", kan användas.
+fdnd-0094 DIS medium | I samband med vilket evenemang invigdes Götatunneln i Göteborg 2006? | ['Målgången i Volvo Ocean Race', 'Friidrotts-EM', 'Göteborgs 400-årsjubileum', 'Gothia Cup'] key=0 | flag: Götatunneln opening tied to events 2006; uncertain
+   ev: invigningen skedde den 16–18 juni 2006 i samband med målgången av Volvo Ocean Race och den öppnades för fordonstrafik den 18 juni.
+fdnd-0114 DIS medium | Till vilken dansk ort gick Sten A. Olssons första passagerarbåtar från Göteborg 1964? | ['Aalborg', 'Skagen', 'Grenaa', 'Frederikshavn'] key=1 | flag: 
+   ev: 1964 gick de första Skagenbåtarna ägda av Sten A. Olsson.
+fdnd-0118 flag medium | Vad har den norska kustlinjen Hurtigruten kallats? | ['Postbåten till polen', 'Nordens långa väg', 'Midnattssolens linje', 'Världens vackraste sjöresa'] key=3 | flag: Several slogans used by Hurtigruten
+   ev: Den har kallats "Världens vackraste sjöresa" och går bland annat förbi Norges världsarv Nærøyfjorden och Geirangerfjorden samt den smala Trollfjorden.
+fdnd-0149 flag medium | Vem var Edward O'Hare, som gett namn åt Chicagos största flygplats? | ['En baseballspelare', 'En flygplanstillverkare', 'En flygvapenpilot', 'En borgmästare'] key=2 | flag: O'Hare was a Navy pilot, not air force
+   ev: Namnet ändrades 1949 till O'Hare efter flygvapenpiloten Edward O'Hare.
+fdnd-0154 flag low | Vid vilken korsning i Stockholm togs Sveriges första trafiksignaler i drift? | ['Hamngatan/Regeringsgatan', 'Vasagatan/Kungsgatan', 'Götgatan/Folkungagatan', 'Sveavägen/Kungsgatan'] key=1 | flag: Guess
+   ev: De första trafiksignalerna i Sverige togs i drift i januari 1925 i Stockholm, när en anläggning i korsningen Vasagatan/Kungsgatan började
+fdnd-0166 flag medium | Vilken flygplats tog i slutet av 2024 över Kangerlussuaqs roll som nav för utrikesflyg på Grönland? | ['Narsarsuaq', 'Thule', 'Nuuk', 'Ilulissat'] key=2 | flag: Nuuk airport opened Nov 2024; Ilulissat also expanded
+   ev: I slutet av november 2024 ersattes denna funktion av den nu utbyggda Nuuk flygplats, vilket resulterade i att Kangerlussuaq flygplats hädanefter endast är en destination för inrikesflyg.
+fdnd-0196 flag medium | Vad kallas en väg som går runt en stad för att leda bort genomfartstrafiken? | ['Boulevard', 'Ringled', 'Esplanad', 'Matarled'] key=1 | flag: 'Förbifart' is more usual term; ringled only partly fits
+   ev: En ringled är en väg som går runt en stad. Avsikten med en ringled är att leda bort trafiken från bebyggelsen eller delar av denna.
+fdnd-0232 DIS high | Vilken färg har motorvägsskylten i Sverige? | ['Blå', 'Brun', 'Gul', 'Grön'] key=3 | flag: 
+   ev: Skillnaderna framgår på bilderna som visar en grön skylt från Sverige och en blå skylt från Storbritannien.
+fdnd-0239 flag medium | Mellan vilka vatten går farleden Trollhätte kanal? | ['Vänern och Skagerrak', 'Vättern och Vänern', 'Vänern och Kattegatt', 'Mälaren och Östersjön'] key=2 | flag: Göta älv ends in Kattegat; Skagerrak also loosely given - option 0 vs 2 both defensible
+   ev: Trollhätte kanal är en farled mellan Vänern och Kattegatt.
+fdnd-0250 flag low | Vilken svensk gruvstad hade en stadsspårväg som lades ned 1958? | ['Grängesberg', 'Kiruna', 'Gällivare', 'Falun'] key=1 | flag: Guess
+   ev: Gråkallbanen är världens nordligaste spårvagnslinje, efter nedläggningarna (1958) av Stadsspårvägen i Kiruna och (2004) av spårvägen i Archangelsk i Ryssland.
+spec-0007 DIS low | Vilken matsvamp är de bruna svampfienderna i Mario-spelen baserade på? | ['Flugsvamp', 'Shiitake', 'Kantarell', 'Champinjon'] key=1 | flag: Goomba is not officially a specific edible mushroom; best guess champignon/brown mushroom
+   ev: De är baserade på shiitake-svampar, och skapades i slutet av Super Mario Bros.s utveckling, för att få en enkel fiende som är lätt att besegra.
+spec-0021 flag medium | Vilka tre egenskaper står den heliga relikens tre delar för i Zelda-spelen? | ['Liv, död och tid', 'Ljus, mörker och skymning', 'Eld, vatten och jord', 'Visdom, styrka och mod'] key=3 | flag: Triforce = power, wisdom, courage; option order differs
+   ev: Trekraften består av tre delar, som på engelska benämns Triforce of Wisdom (vishetens trekraft), Triforce of Power (styrkans trekraft) och Triforce of Courage (modets trekraft).
+spec-0047 flag medium | Vad var tanken med Kirby när figuren skapades för Kirby's Dream Land 1992? | ['Att bli Nintendos nya maskot', 'Att ersätta Mario', 'Att göra reklam för en dammsugare', 'Att vara en tillfällig platshållare'] key=3 | flag: Kirby sprite began as placeholder; wording loose
+   ev: Kirby skapades för att ha en figur att använda under utvecklingen av det första Kirby-spelet Kirby's Dream Land (1992), och det var från början tänkt att han skulle ersättas när man hade kommit på en 
+spec-0142 DIS medium | Vad liknar figurerna som tävlar i Fall Guys? | ['Ägg', 'Kuddar', 'Gelégodis', 'Bönor'] key=3 | flag: Fall Guys are jelly-bean shaped; options 'gelégodis' and 'bönor' both arguably fit
+   ev: Spelarna spelar som små bönor som tävlar om att vinna och få kronan i slutändan.
+spec-0163 flag medium | Vilken svensk symbol påminner hästarna i spelet Magicka starkt om? | ['Gävlebocken', 'Midsommarstången', 'Dalahästen', 'Trekronor'] key=2 | flag: Unsure of Magicka horse reference
+   ev: Får är bara målade plywoodskivor som bräker med jämna mellanrum, och hästar är gjorda av trä och påminner starkt om Dalahästen.
+spec-0165 flag medium | Vilket år börjar handlingen i strategispelet Crusader Kings från 2004? | ['1016', '1096', '1215', '1066'] key=3 | flag: Crusader Kings I starts 1066
+   ev: Handlingen utspelar sig under perioden mellan åren 1066 (då Vilhelm Erövraren erövrade England) och 1453 (då Konstantinopel föll till osmanska riket.)
+spec-0173 DIS low | Vilket svenskt tv-bolag direktsände 2012 finaler i Dota 2 och Starcraft II från Dreamhack? | ['SVT', 'TV4', 'Kanal 5', 'TV3'] key=0 | flag: Broadcaster uncertain
+   ev: Den 18 juni 2012 direktsände SVT finalmatcherna i både Dota 2 och Starcraft II från Dreamhack-turneringen i marksända SVT2 ledda av programledaren Ina Bäckström.
+spec-0174 DIS low | I vilken svensk stad lockade spelmusikkonserten Joystick 17 000 åhörare 2006? | ['Göteborg', 'Stockholm', 'Malmö', 'Jönköping'] key=2 | flag: City uncertain
+   ev: Världsrekord i publik innehar dock första upplagan av den svenska konsertserien Joystick i Malmö som lockade 17 000 personer till Stortorget i Malmö 2006.
+spec-0175 DIS low | Vilket år stängde den svenska versionen av nätcommunityn Habbo? | ['2009', '2015', '2012', '2018'] key=1 | flag: Closure year uncertain
+   ev: Det svenska hotellet stängde 29 april 2015, det hade under sin bästa tid runt 80 000 besökare.
+konc-0051 flag medium | Vilket år invigdes Metropolitan Museum of Art i New York? | ['1929', '1902', '1872', '1846'] key=2 | flag: Founded 1870, opened to public 1872
+   ev: Det invigdes 20 februari 1872, och har en permanent samling med över två miljoner konstverk.
+konc-0064 flag medium | I vilken stad visades Bärnstensrummet tillfälligt efter att tyska soldater hade demonterat det? | ['Danzig', 'Dresden', 'Berlin', 'Königsberg'] key=3 | flag: Amber Room displayed in Konigsberg castle
+   ev: Under andra världskriget demonterades rummet av tyska soldater. Det visades tillfälligt i en utställning i Königsberg. Därefter är rummets öde okänt.
+konc-0071 flag medium | Hur tog sig tjuvarna in vid kuppen mot Moderna Museet i november 1993? | ['Via en båt', 'Genom taket', 'Genom en tunnel', 'Gömda i en transportlåda'] key=1 | flag: Unsure of entry method
+   ev: Den 8 november 1993 skedde ett inbrott genom taket på Moderna Museet, en så kallad rififikupp.
+konc-0117 flag medium | Från vilket land kommer skulptören El Anatsui, som fick Venedigbiennalens Gyllene lejon 2015? | ['Ghana', 'Kenya', 'Sydafrika', 'Senegal'] key=0 | flag: El Anatsui is Ghanaian-born but based in Nigeria
+   ev: El Anatsui, född 4 februari 1944 i Anyako, är en ghanansk skulptör och installationskonstnär, verksam huvudsakligen i Nigeria.
+konc-0118 flag low | Vilken konstnär ägnades Moderna Museets allra första utställning 1956? | ['Henri Matisse', 'Fernand Léger', 'Pablo Picasso', 'Marc Chagall'] key=2 | flag: Unsure what the 1956 opening exhibition was; museum often dated 1958
+   ev: Moderna Museets första utställning var om Pablo Picasso 1956 då Bo Wennberg var museets förste intendent.
+konc-0141 flag medium | Vilken svensk konstnärsgrupp introducerade surrealismen i Sverige på 1930-talet? | ['De unga', 'Göteborgskoloristerna', 'Konstnärsförbundet', 'Halmstadgruppen'] key=3 | flag: Halmstadgruppen; other options not surrealist
+   ev: Halmstadgruppens medlemmar var under 1920-talet kubister och introducerade surrealismen i Sverige under 1930-talet.
+konc-0146 flag low | Vad sålde Dan Wolgers på auktion 1992 i stället för att ställa ut något på Liljevalchs? | ['Tomma tavelramar', 'Bänkar från utställningssalarna', 'Konsthallens entréskylt', 'Sin egen ateljé'] key=1 | flag: Unsure what Wolgers sold
+   ev: utverkade Wolgers intendent Philippe Legros tillstånd att utan någon särskild orsak få låna ett par bänkar från utställningssalarna, vilka han därefter sålde på stadsauktion hos Stockholms Auktionsver
+konc-0185 flag medium | Vilken popkonstnär fick 1968 en stor utställning på Moderna Museet, den första i sitt slag i världen? | ['Claes Oldenburg', 'Andy Warhol', 'Jasper Johns', 'Roy Lichtenstein'] key=1 | flag: "First in the world" claim doubtful (Warhol retrospectives earlier in US); answer still Warhol
+   ev: museet hamnade åter i blickpunkten med utställningarna Hon – en katedral 1966 av Niki de Saint Phalle och retrospektiven med Andy Warhol 1968, som var den första i världen.
+konc-0189 flag medium | Vilket galleri med nordisk sekelskifteskonst är en del av Göteborgs konstmuseum? | ['Zornsamlingarna', 'Hallwylska museet', 'Fürstenbergska galleriet', 'Thielska galleriet'] key=2 | flag: Furstenbergska is part of Goteborgs konstmuseum; check
+   ev: Göteborgs konstmuseum har omfattande samlingar av främst nordiskt sekelskiftesmåleri. Särskilt märks Pontus och Göthilda Fürstenbergs konstsamling i det så kallade Fürstenbergska galleriet.
+konc-0198 flag medium | Vilken stor guldhalsring stals från Gotlands Fornsal 1986? | ['Tureholmsskatten', 'Havorringen', 'Ållebergskragen', 'Timboholmsskatten'] key=1 | flag: Havor ring believed; verify
+   ev: Havorringen placerades omsider i skattkammaren på Gotlands Fornsal och kunde där beskådas av museibesökare och forskare i 25 år innan den stals 1986.
+konc-0206 flag medium | På vilket londongalleri ställdes de unga konstnärer ut 1992 som gav gruppen Young British Artists dess namn? | ['White Cube', 'Serpentine Gallery', 'Saatchi Gallery', 'Whitechapel Gallery'] key=2 | flag: Saatchi Gallery 1992 show; Freeze 1988 was elsewhere
+   ev: Termen Young British Artists kommer från en utställning med samma namn på Saatchi Gallery 1992 och framåt.
+konc-0222 flag medium | I vilket land föddes målaren Paul Klee? | ['Nederländerna', 'Österrike', 'Tyskland', 'Schweiz'] key=3 | flag: Klee born in Switzerland but held German citizenship
+   ev: Paul Klee, född 18 december 1879 i Münchenbuchsee, kantonen Bern, död 29 juni 1940 i Muralto, Ticino, var en tysk-schweizisk målare
+konc-0223 flag medium | Till vilket museum flyttades Guernica efter spanska inbördeskriget? | ['Museum of Modern Art', 'Louvren', 'Tate Gallery', 'Pradomuseet'] key=0 | flag: MoMA 1939 first; later Prado annex 1981 then Reina Sofia - ambiguous wording
+   ev: Efter nationalisternas seger i spanska inbördeskriget 1939 flyttades målningen till Museum of Modern Art i New York.
+djuc-0006 flag medium | Vad betyder ordet apso i hundrasnamnet lhasa apso? | ['Den hårige', 'Den lille', 'Lejonhund', 'Tempelvakt'] key=0 | flag: apso meaning disputed (bearded/goat-like)
+   ev: Ordet apso betyder på tibetanska: den hårige.
+djuc-0011 DIS high | I vilket land avlades hundrasen siberian husky fram? | ['USA', 'Ryssland', 'Kanada', 'Finland'] key=0 | flag: 
+   ev: Siberian husky är en hundras från USA. Den är en nordlig slädhundsspets och polarhund. Den är framavlad i Alaska som tävlingshund för draghundsport av hundar importerade från i första hand tjuktjerna 
+djuc-0017 flag medium | Vilket land är jack russell terrierns officiella hemland? | ['England', 'Australien', 'Irland', 'Nya Zeeland'] key=1 | flag: FCI lists Australia; England also claimed
+   ev: Jack russell terrier är en hundras med ursprung i England men med Australien som officiellt hemland.
+djuc-0035 DIS high | Vilken hundras härstammar från en ljus valp som föddes i en jämthundskull 1942? | ['Norrbottenspets', 'Svensk lapphund', 'Hälleforshund', 'Svensk vit älghund'] key=3 | flag: 
+   ev: Svensk vit älghund är en hundras från Sverige, nära besläktad med norsk älghund, grå (gråhund) och jämthund. Som namnet anger är den en älghund, en nordisk jaktspets. Historien började med att en ljus
+djuc-0075 DIS high | Vad kallas korsningen mellan en hästhingst och ett åsnesto? | ['Mula', 'Zebroid', 'Kulan', 'Mulåsna'] key=3 | flag: 
+   ev: En hybrid mellan åsnesto och hästhingst kallas mulåsna, men de är mindre och ovanligare.
+djuc-0083 flag medium | För vilket ändamål utvecklades rasen svenskt varmblod främst? | ['Militärt bruk', 'Skogsarbete', 'Gruvarbete', 'Travtävlingar'] key=0 | flag: Originally cavalry horse; now sport/riding horse
+   ev: Svenskt varmblod (förkortat SWB) är en hästras som har utvecklats i Sverige ur den svenska lanthästen främst för militärt bruk.
+djuc-0092 flag medium | Vilken hornlös svensk nötkreatursras var fram till mitten av 1900-talet vanlig i Norrland? | ['Rödkulla', 'Väneko', 'Svensk låglandsboskap', 'Fjällko'] key=3 | flag: Fjallko vs Rodkulla
+   ev: Fjällko (fjällras, fjällboskap) är en svensk nötkreatursras, som fram till mitten av 1900-talet var en vanlig ras i Norrland.
+djuc-0097 flag medium | Vilken svensk fårras kallades tidigare pälsfår? | ['Gotlandsfår', 'Gutefår', 'Ryafår', 'Värmlandsfår'] key=0 | flag: Gotlandsfar once called palsfar; verify
+   ev: Gotlandsfår är en fårras som härstammar från det gotländska utegångsfåret med ursprung på Gotland. Rasen förekommer numera, förutom i Sverige, även i bland annat Norge, Danmark, England och Nya Zeelan
+djuc-0110 flag medium | Vilken är den största svenska hönslantrasen? | ['Hedemorahöna', 'Gotlandshöna', 'Skånsk blommehöna', 'Orusthöna'] key=2 | flag: Largest landrace hen uncertain (Skansk blommehona vs others)
+   ev: Skånsk blommehöna är den största svenska hönslantrasen.
+djuc-0123 flag medium | Från vilken världsdel kommer dvärgpapegojorna, som ofta hålls som burfåglar? | ['Afrika', 'Sydamerika', 'Australien', 'Asien'] key=0 | flag: Lovebirds Africa; "dvargpapegojor" term loose
+   ev: Dvärgpapegojor (Agapornis) är ett afrikanskt fågelsläkte inom familjen östpapegojor.
+djuc-0156 flag medium | Hur många ungar får en rådjurshona oftast? | ['Tre till fyra', 'Fem till sex', 'Alltid bara en', 'Ett till två'] key=3 | flag: Roe deer usually 1-2 (often twins)
+   ev: Ett till två kid är det vanligaste, tre kid förekommer sällan och fyra är mycket ovanligt.
+djuc-0171 DIS high | Vad hette Karl XII:s häst? | ['Streiff', 'Bukefalos', 'Brandklipparen', 'Svarte Kung'] key=2 | flag: 
+   ev: Brandklipparen var Karl XII:s häst.
+djuc-0196 flag medium | Vilken svan hör med en vikt på omkring tolv kilo för hanarna till de tyngsta fåglar som kan flyga? | ['Sångsvan', 'Mindre sångsvan', 'Knölsvan', 'Svart svan'] key=2 | flag: Mute swan vs whooper swan weights; ambiguous
+   ev: Knölsvanarna är runt 140 cm långa och har ett vingspann på drygt 2 meter. De har en stor kropp och en lång böjlig hals, litet huvud, svartgrå ben, simhud mellan tårna som också är kloförsedda. Adulta 
+djuc-0208 flag medium | Ungefär hur långa är hästens sömnperioder när inget stör den? | ['Runt 2 minuter', 'Runt 15 minuter', 'Runt 2 timmar', 'Runt 6 timmar'] key=1 | flag: Sleep period length vague
+   ev: Till skillnad från bland annat människan sover de sällan en hel natt, utan i många korta perioder, ofta på runt 15 minuter per intervall om inget stör dem.
+djuc-0216 flag medium | I hur många hårlag finns taxen? | ['Två', 'Fyra', 'Ett', 'Tre'] key=3 | flag: Dachshund has 3 coat types and also 3 size classes
+   ev: Taxen finns i tre hårlag och tre storlekar vilket ger nio varianter.
+djuc-0229 flag medium | Varifrån kommer hundrasen shih tzu? | ['Japan', 'Korea', 'Thailand', 'Tibet'] key=3 | flag: Shih tzu: Tibet/China origin; ambiguous
+   ev: Shih tzu är en hundras från Tibet.
+djuc-0235 flag medium | Vid ungefär vilken ålder kan hundvalpar klara sig utan tikens mjölk? | ['Två veckor', 'Tre månader', 'Sex veckor', 'Sex månader'] key=2 | flag: Weaning typically 6-8 weeks
+   ev: Vid sex veckors ålder kan valparna klara sig utan tikens mjölk.
+djuc-0246 flag low | Vad betydde ordet gris ursprungligen? | ['Vildsvinets hona', 'Svinets ungar', 'Ett kastrerat svin', 'Ett svin i stia'] key=1 | flag: Original meaning of gris uncertain
+   ev: Gris var ursprungligen namnet på svinets ungar, och när en sugga föder kallas det att hon grisar.
+djuc-0248 flag low | Under vilken epok förekom domesticering av kanin redan? | ['Vikingatiden', 'Romartiden', 'Renässansen', '1800-talet'] key=1 | flag: Wording unclear; rabbit domestication usually medieval monasteries
+   ev: Domesticering av kanin förekom redan under romartid och idag hålls de över stora delar av världen för kött- och pälsproduktion, som försöksdjur eller som sällskapsdjur.
+djuc-0249 flag low | Vid ungefär vilken ålder bör de flesta hästar ridas in? | ['2–3 år', '6 månader', '5–6 år', '8–10 år'] key=0 | flag: No option exactly right; usually started at 3-4 years
+   ev: De flesta hästar bör dock inte ridas in förrän vid 2–3 års ålder för att hinna mogna något, både fysiskt och psykiskt.
+djuc-0250 flag medium | Hur många kattår motsvarar ett människoår enligt en gammal tumregel? | ['7', '3', '5', '12'] key=0 | flag: Rule of thumb is a myth/outdated
+   ev: Medellivslängden för tamkatter är cirka 15 år där en gammal regel säger att ett år motsvarar 7 kattår
+flac-0125 flag low | Med vilket annat förbundslands flagga och vapen har Thüringens stora likheter? | ['Brandenburgs', 'Sachsens', 'Hessens', 'Bayerns'] key=2 | flag: Thuringia/Hesse similarity is arguable (striped lion); Brandenburg/Saxony less so
+   ev: Förbundslandets flagga och vapen antogs officiellt 1991, och företer stora likheter med Hessens flagga och vapen, vilket beror på att Thüringen fram till 1500-talet var en del av Lantgrevskapet Hessen
+flac-0142 flag low | Vilken norsk stad var residensstad för Norges kungar fram till och med 1200-talet? | ['Bergen', 'Hamar', 'Tromsø', 'Stavanger'] key=0 | flag: Ambiguous: Trondheim/Bergen/Oslo depending on century; Bergen chosen
+   ev: Staden fungerade fram till och med 1200-talet som residensstad för Norges kungar, innan beslut togs att flytta huvudstaden till kungahusets hemstad Oslo. Bergen är en betydande sjöfartsstad med flera 
+flac-0160 flag low | Vilken stad var Egyptens huvudstad under nästan tusen år? | ['Luxor', 'Giza', 'Alexandria', 'Port Said'] key=2 | flag: No Cairo option; Alexandria is the only plausible one
+   ev: Staden var Egyptens huvudstad under nästan 1000 år och platsen för Fyrtornet på Faros, ett av den gamla Världens sju underverk, och Museion med Biblioteket i Alexandria, den antika världens största bi
+flac-0161 flag low | Vilken dansk stad var konunga- och biskopsresidens sedan 900-talet? | ['Viborg', 'Roskilde', 'Ribe', 'Odense'] key=1 | flag: Roskilde vs Ribe both defensible; Roskilde chosen
+   ev: Roskilde var sedan 900-talet konunga- och biskopsresidens (till stiftet hörde Själland, Møn och ön Rügen sedan 1168) och under hela medeltiden en betydande stad med tolv sockenkyrkor och fem kloster.
+flac-0167 flag low | Vilken huvudstad med över 500 moskéer kallas ibland minareternas stad? | ['Istanbul', 'Damaskus', 'Kairo', 'Teheran'] key=2 | flag: Istanbul is not a capital; 'thousand minarets' nickname is Cairo's; 500 mosques wording odd
+   ev: Staden har över 500 moskéer och brukar ibland kallas för "minareternas stad". 1979 blev Historiska Kairo (kallades vid tidpunkten för Islamiska Kairo) uppsatt på Unescos världsarvslista.
+flac-0186 flag medium | Vilken stad är huvudstad i Normandie? | ['Le Havre', 'Caen', 'Rouen', 'Cherbourg'] key=2 | flag: Rouen is the official capital; Caen hosts the regional council
+   ev: Större städer är Caen, Le Havre och Rouen (huvudstaden).
+flac-0196 flag low | Vilket djur finns i Ölands landskapsvapen? | ['En häst', 'En hjort', 'En räv', 'En vädur'] key=1 | flag: Unsure of Oland arms figure; stag chosen
+   ev: Ölands landskapsvapen är: I blått fält en gående hjort av guld med rött halsband och röd beväring.
+flac-0197 flag low | Vilket djur springer i Västerbottens landskapsvapen? | ['En björn', 'En älg', 'En ren', 'En varg'] key=2 | flag: Unsure; reindeer chosen
+   ev: Västerbottens landskapsvapen är: I med sexuddiga stjärnor av guld bestrött blått fält en springande ren av silver med röd beväring.
+flac-0200 DIS low | Vilken färg har korset i Bornholms röda regionflagga? | ['Gult', 'Vitt', 'Grönt', 'Blått'] key=2 | flag: Unsure of Bornholm cross colour
+   ev: Den ena versionen har samma proportioner som den danska flaggan, men det vita korset är utbytt mot ett grönt.
+flac-0213 flag low | Vilket djur finns på Tasmaniens delstatsflagga? | ['En pungdjävul', 'En svart svan', 'Ett rött lejon', 'En känguru'] key=2 | flag: Tasmanian flag lion vs devil; lion chosen
+   ev: The badge is a white disk with a red lion passant in the centre of the disk.
+rymc-0023 flag medium | Hur löd egentligen det berömda anropet från Apollo 13 till markkontrollen 1970? | ['Houston, do you copy?', 'Houston, we are in trouble', 'Houston, we have a problem', "Houston, we've had a problem"] key=3 | flag: Real transcript: 'Houston, we've had a problem'; film line is 'we have a problem' (option 3 chosen as the accurate one)
+   ev: Senare har Houston, we've had a problem felaktigt citerats som Houston, we have a problem.
+rymc-0060 DIS low | Vilket annat medborgarskap har den svenske astronauten Marcus Wandt? | ['Danskt', 'Finskt', 'Tyskt', 'Norskt'] key=3 | flag: Unsure of Wandt's second citizenship; Finnish chosen
+   ev: Wandts mor kommer från Toten i Norge och han har därför även norskt medborgarskap.
+rymc-0130 flag medium | Hur många rymdfärjor användes för uppdrag i rymden i NASA:s rymdfärjeprogram? | ['Sju', 'Tre', 'Fyra', 'Fem'] key=3 | flag: Five orbiters flew in space (plus prototype Enterprise); answer 5 assumes that
+   ev: Fem kretsare (rymdfärjor) användes för de olika uppdragen: Columbia, Challenger, Discovery, Atlantis och Endeavour.
+rymc-0139 flag low | Vilket yrke hade Neil Armstrong innan han blev astronaut? | ['Testpilot', 'Läkare', 'Fysiker', 'Geolog'] key=0 | flag: Also naval aviator/test pilot; test pilot is best of the options
+   ev: Neil Alden Armstrong, född 5 augusti 1930 i Wapakoneta i Ohio, död 25 augusti 2012 i Cincinnati i Ohio, var en amerikansk testpilot och astronaut.
+rymc-0174 flag medium | Vilka två språk måste alla i besättningen på ISS tala flytande? | ['Ryska och tyska', 'Engelska och japanska', 'Engelska och ryska', 'Engelska och franska'] key=2 | flag: Language requirement is Russian + English; 'flytande' (fluent) is a slight overstatement
+   ev: Det är krav på att alla medlemmar av ISS besättning talar flytande engelska och ryska.
+rymc-0181 flag medium | Var sover astronauterna på Internationella rymdstationen? | ['I sina rymddräkter', 'I hängmattor i taket', 'I den dockade kapseln', 'I små sovkabiner'] key=3 | flag: Crew quarters/sleeping bags in cabins; wording 'små sovkabiner' is the closest
+   ev: Det finns fasta sovkabiner i Zvezda som ryska kosmonauter normalt använder och i Harmony som astronauterna använder.
+rymc-0199 flag low | Vad har Christer Fuglesang skrivit vid sidan av sin forskning? | ['Deckare', 'Barnböcker', 'Diktsamlingar', 'Kokböcker'] key=1 | flag: Unsure; children's books chosen
+   ev: Arne Christer Fuglesang, född 18 mars 1957 i Nacka församling i Stockholms län, är docent i partikelfysik och den första svenska rymdfararen. Han är också författare till några barnböcker.
+rymc-0209 flag low | Vilken rymdstation blev den första att vara permanent bemannad? | ['Saljut 1', 'Mir', 'ISS', 'Skylab'] key=1 | flag: Mir was first continuously crewed modular station but Salyut/ISS also arguable; 'permanent' ambiguous
+   ev: Mir (ryska: Мир, ’fred’, ’värld’) var en ursprungligen sovjetisk och senare rysk rymdstation. Stationen var den första att vara permanent bemannad.
+rymc-0224 flag medium | Vilket land blev det tredje i världen att skjuta upp en satellit med egen raket? | ['Japan', 'Kina', 'Frankrike', 'Storbritannien'] key=2 | flag: Order of satellite launches with own rocket: USSR, USA, France (1965), then Japan/China 1970
+   ev: With the successful launch of Dong Fang Hong 1, China became the fifth country after the Soviet Union, United States, France, and Japan to independently launch a satellite.
+varc-0005 flag low | Vilket lim satt på baksidan av svenska frimärken fram till 2017, då de blev självhäftande? | ['Kasein', 'Benlim', 'Gummi arabicum', 'Tapetklister'] key=2 | flag: gum type unsure; gummi arabicum vs dextrin
+   ev: i Sverige användes fram till 24 augusti 2017 gummi arabicum som lim där limmet behövde fuktas antingen genom att slickas på eller strykas med en blöt svamp
+varc-0006 flag medium | Den gula treskillingen är ett feltryck. Vilken färg hade de vanliga frimärkena på 3 skilling banco? | ['Grön', 'Blå', 'Röd', 'Brun'] key=0 | flag: regular 3 skilling banco was blue-green; Grön vs Blå arguable
+   ev: Frimärken i valören 3 skilling banco trycktes i grön färg.
+varc-0008 flag medium | Var ligger orten i regel, ju lägre det svenska postnumret är? | ['Längre söderut', 'Längre norrut', 'Längre västerut', 'Längre österut'] key=0 | flag: generally true, but Stockholm 1xx vs Skåne 2xx makes 'lower = further south' loose
+   ev: Principen för numreringen är att ju lägre ett postnummer är, desto längre söderut ligger orten.
+varc-0011 DIS high | Vilken arkitekt ritade den svenska brevlåda som infördes 1912? | ['Gunnar Asplund', 'Ferdinand Boberg', 'Ragnar Östberg', 'Isak Gustaf Clason'] key=2 | flag: 
+   ev: Sverige, från 1912, ritad av Ragnar Östberg
+varc-0012 flag medium | Vilken färg fick de svenska brevlådor som från 2001 var avsedda för lokal post? | ['Röd', 'Grön', 'Blå', 'Vit'] key=2 | flag: unsure of colour for local-mail boxes
+   ev: Sverige, från 2001, blå för lokal post
+varc-0021 flag low | Vad var enligt uppgift förbjudet på Bermuda och ledde till bermudashortsen på 1930-talet? | ['Att bära långbyxor', 'Att gå barfota', 'Att visa låren offentligt', 'Att bära svarta kläder'] key=2 | flag: legend wording varies (bare legs/knees banned); option 2 closest
+   ev: Det var då enligt lokala föreskrifter förbjudet att visa låren offentligt, vilket ledde till skapandet av detta byxmode
+varc-0024 flag low | Vilka skulle det allra första plommonstopet skydda, när det beställdes i London på 1800-talet? | ['Jockeyer', 'Skogvaktare', 'Börsmäklare', 'Hästkuskar'] key=1 | flag: likely conflated with bowler hat (made for gamekeepers); top hat origin differs
+   ev: Denne ville få fram en huvudbonad för sina skogvaktare, vilken inte fastnade i träd och liknande eller sveptes av vid blåst.
+varc-0025 DIS high | Vad heter hatten plommonstop på brittisk engelska? | ['Bowler hat', 'Top hat', 'Trilby', 'Boater'] key=0 | flag: 
+   ev: blev den snart känd under benämningen bowler (uttal: ['bəulə]) eller "bowler hat"; detta är alltjämt namnet på engelska
+varc-0036 DIS low | Vilken färg har fodret i den traditionella Lundamodellen av studentmössan? | ['Blågult', 'Vinrött', 'Vitt', 'Mörkgrönt'] key=1 | flag: unsure of Lunda lining colour
+   ev: Lundamodellen har lite mindre tyg i kullen, mörkblå strimmel och vinrött sidenfoder.
+varc-0040 DIS low | Vilken text stod förr tryckt på kanten av toalettpapper som köptes in till svenska statliga institutioner? | ['Kronans egendom', 'Tillhör Statsverket', 'Statens papper', 'Ej för försäljning'] key=1 | flag: exact printed text uncertain
+   ev: Toalettpapper som upphandlats för statliga institutioner försågs tidigare på rullens kant med påtrycket "Tillhör Statsverket".
+varc-0046 DIS medium | Vilket varumärke har gett bomullspinnar det svenska vardagsnamnet tops? | ['Q-tips', "Johnson's", 'Topz', 'Libero'] key=2 | flag: 
+   ev: Bomullspinne (I Sverige ofta kallade tops efter varumärket Topz) är små pappers-, plast- eller träpinnar med bomull på ändarna.
+varc-0050 flag medium | I vilket nordiskt land fanns motboken kvar ända till 1969? | ['Norge', 'Finland', 'Island', 'Danmark'] key=1 | flag: unsure which country; Finland best guess
+   ev: Motbokssystemet eller brattsystemet var ett större försök att minska alkoholkonsumtionen genom reglering av alkoholbruket i Sverige 1917–1955 och i Finland 1944–1969.
+varc-0059 flag low | I vilket landskap anlades de första svenska kolonilotterna 1895? | ['Uppland', 'Skåne', 'Västergötland', 'Östergötland'] key=1 | flag: first colonial plots location uncertain
+   ev: År 1895 anlades de första svenska kolonilotterna i Skåne, dels Citadellkolonin i Landskrona, dels kolonin vid Pildammarna i Malmö.
+varc-0072 DIS low | I vilket land började gungstolen tillverkas i mitten av 1700-talet? | ['England', 'USA', 'Sverige', 'Frankrike'] key=1 | flag: rocking chair origin disputed England vs North America
+   ev: Gungstolen började att tillverkas i mitten av 1700-talet i USA.
+varc-0075 flag low | Vilka två engelska ord har gett namn åt den svenska svampduken Wettex? | ['Wet texture', 'Water tex', 'Wet textile', 'Wet extra'] key=2 | flag: Wettex etymology uncertain
+   ev: Det är en sammandragning av engelskans wet textile.
+varc-0099 flag low | Vilken posttjänst har ibland kallats rullande postkontor? | ['Postdiligens', 'Postorder', 'Poste restante', 'Lantbrevbäring'] key=3 | flag: ambiguous; 'rullande postkontor' could mean other services
+   ev: Tjänsten utförs av lantbrevbärare, av praktiska skäl numera ofta bilburen och betrodd med utvidgade uppgifter. Har ibland kallats "rullande postkontor".
+varc-0109 DIS medium | Vilket land anses vara kepsens ursprungsland, där den lanserades på 1880-talet? | ['USA', 'Frankrike', 'Storbritannien', 'Tyskland'] key=2 | flag: 
+   ev: Ursprungslandet anses vara Storbritannien, där den lanserades under 1880-talet.
+varc-0111 DIS medium | Vad ska herrarna bära när inbjudan anger klädkoden kavaj? | ['Hel kostym', 'Udda kavaj och chinos', 'Smoking', 'Frack'] key=0 | flag: 'kavaj' dress code: odd jacket+chinos vs suit ambiguous
+   ev: Klädkoden kavaj innebär att herrarna skall bära hel kostym (inte udda kavaj)
+varc-0150 flag low | Vad kallas den äldsta sortens strykjärn, en järnklump med handtag som värmdes i elden? | ['Mangeljärn', 'Glödjärn', 'Pressjärn', 'Kaminjärn'] key=2 | flag: term uncertain: pressjärn vs glödjärn/kaminjärn
+   ev: Den äldsta förekommande varianten är pressjärnet, en massiv sulformig järnklump med handtag som värmdes direkt i elden.
+varc-0153 flag low | Vad var plånboken ursprungligen, enligt ordets bakgrund? | ['En myntpung av skinn', 'Ett kuvert för sedlar', 'En kortlek i fodral', 'En liten anteckningsbok'] key=3 | flag: origin of plånbok uncertain
+   ev: Namnet kommer av att plånboken ursprungligen var en liten bok med inhäftade plån för anteckningar.
+varc-0159 DIS low | Vad kallas i Sverige den prästrock som bärs av präster i Svenska kyrkan? | ['Kåpa', 'Mässhake', 'Stola', 'Kaftan'] key=3 | flag: prästrock term uncertain (kåpa vs kaftan)
+   ev: I Sverige är kaftan det vanliga namnet på en prästrock av den modell som bärs av präster i Svenska kyrkan.
+varc-0161 DIS low | Vad bestod duken på en samisk klykstångskåta av förr? | ['Björknäver', 'Sammansydda renskinn', 'Vävd fårull', 'Sälskinn'] key=1 | flag: kåta cloth historically vadmal (wool) or reindeer hide; two options defensible
+   ev: Duken bestod tidigare av sammansydda renskinn, men senare av tyg av olika
+varc-0168 DIS low | Vad blandades ullen ursprungligen med i raggsockor, vilket gett dem deras namn? | ['Hästtagel', 'Kohår', 'Hundhår', 'Gethår'] key=3 | flag: raggsockor hair type uncertain (ko/get)
+   ev: Ursprungligen stickades sockorna av ull blandat med getragg (gethår) för att öka slitstyrkan, därav namnet.
+varc-0169 DIS low | Från vilket språk kommer ordet pjäxa? | ['Samiska', 'Ryska', 'Finska', 'Tyska'] key=2 | flag: pjäxa etymology uncertain
+   ev: Pjäxa (från finskans pieksu), fotbeklädnad av kraftigt slag.
+varc-0177 DIS medium | Vad är de koniska knapparna på en klassisk duffel gjorda av? | ['Trä', 'Horn', 'Mässing', 'Läder'] key=1 | flag: duffel toggles: horn or wood both traditional
+   ev: Den ursprungliga modellen som kommer från Storbritannien, har ofta kapuschong och koniska knappar gjorda av horn.
+varc-0178 DIS low | Vilken sorts ull är en traditionell poncho vanligen vävd av? | ['Fårull', 'Kashmir', 'Lamaull', 'Mohair'] key=2 | flag: poncho wool: sheep/llama/alpaca all common; no single correct
+   ev: Vanligen är den handvävd i lamaull, oftast randig och i starka, klara färger.
+varc-0206 flag medium | Vilken kung blev 1885 den första som porträtterades på ett svenskt frimärke? | ['Karl XV', 'Oscar II', 'Oscar I', 'Gustaf V'] key=1 | flag: first king portrait stamp date uncertain
+   ev: Det första porträttet var en profilbild av Oscar II utgivet 1885, medan den första vyn föreställde Posthuset och utgavs 1903.
+varc-0208 DIS medium | Vad kallas den napp som sitter på en nappflaska? | ['Sugnapp', 'Flasktutt', 'Matnapp', 'Dinapp'] key=3 | flag: 
+   ev: Napp på nappflaska brukar kallas dinapp för att skilja sorterna åt.
+varc-0209 flag low | Vilket datum var traditionellt fardag, då hyresavtal upphörde att gälla? | ['1 oktober', '1 april', '1 maj', '1 juli'] key=0 | flag: fardag traditionally also 1 April/other dates; ambiguous
+   ev: Traditionellt datum för fardagen har varit 1 oktober.
+varc-0226 DIS medium | Vad var huvudingrediensen i det tandpulver som togs fram i Europa och Amerika omkring år 1700? | ['Krita', 'Natriumbikarbonat', 'Salt', 'Kol'] key=1 | flag: 
+   ev: Det innehöll natriumbikarbonat som huvudingrediens och ibland även tegel, vilket gjorde det skadligt att använda.
+varc-0228 DIS low | Inom vilken sport var kepsen den självklara huvudbonaden under sportens storhetstid? | ['Fotboll', 'Bandy', 'Cykling', 'Ishockey'] key=1 | flag: ambiguous; cycling vs football
+   ev: Under bandyns storhetstid var kepsen den självklara huvudbonaden för sportens utövare.
+varc-0229 DIS low | Vad kallades herravdelningen på ett turkiskt bad tidigare på svenska? | ['Herrbad', 'Sultanbad', 'Pashasal', 'Herrturk'] key=3 | flag: old term uncertain
+   ev: På svenska kallades det tidigare herrturk och damturk för herr- respektive damavdelningen.
+varc-0249 flag low | Vad blev polotröjan på 1920-talet, för den som ville vara formell utan slips? | ['En antislipströja', 'En smokingtröja', 'En kontorströja', 'En kavajtröja'] key=0 | flag: wording unclear
+   ev: Under 1920-talet blev polotröjan lite av en "antislipströja", dvs. en snygg tröja för folk som ville vara formella utan att bära slips.
+kunc-0003 flag medium | Vad ska Magnus Ladulås enligt traditionen ha satt lås för, vilket gav honom hans tillnamn? | ['Kronans skattkistor', 'Stadsportarna', 'Klostrens förråd', 'Böndernas lador'] key=3 | flag: tradition: locks on barns/storehouses (lador) to protect peasants; wording-dependent
+   ev: I Alsnö stadga inför Magnus Ladulås en begränsning av denna gästningsskyldighet, vilket kan ha uppfattats som att han bildligt talat satte lås på böndernas lador, så att de skyddades från stormännens 
+kunc-0005 flag low | Över vilket område var Magnus Eriksson kung 1332–1360, vid sidan av Sverige? | ['Skåne', 'Gotland', 'Estland', 'Holstein'] key=0 | flag: Magnus Eriksson also ruled Norway (to 1343/1355 nominally); Skåne acquired 1332 - Norway not an option
+   ev: Magnus Eriksson, född i april eller maj 1316, död 1 december 1374 (drunkning), var kung av Sverige 1319–1364, kung av Norge 1319–1355 som Magnus VII och kung av Skåne 1332–1360.
+kunc-0026 flag medium | Vilken drottning friade Sveriges kung Erik XIV förgäves till? | ['Maria I av England', 'Katarina av Medici', 'Maria av Ungern', 'Elisabet I av England'] key=3 | flag: Erik XIV courted Elizabeth I and Mary Stuart; Maria Stuart not an option
+   ev: Efter sina första misslyckade friarförsök hos Elisabet hade Erik vänt sina blickar till Maria Stuart, möjligen för att utöva utpressning mot Elisabet.
+kunc-0051 flag low | I vilken stad hade Karl XII sitt högkvarter från hösten 1716? | ['Malmö', 'Kristianstad', 'Göteborg', 'Lund'] key=3 | flag: HQ in Lund vs Kristianstad/Skåne 1716; low certainty
+   ev: Han återförenades med sin syster på Vadstena slott den 30 augusti innan han slog sig ner och inrättade sitt högkvarter i Lund den 6 september.
+kunc-0054 flag low | Efter vilken drottning bytte staden Bogesund namn till Ulricehamn 1741? | ['Ulrika Eleonora', 'Lovisa Ulrika', 'Hedvig Eleonora', 'Sofia Magdalena'] key=0 | flag: Ulricehamn naming after Ulrika Eleonora vs Lovisa Ulrika uncertain
+   ev: Bogesund bytte namn 1741 till Ulricehamn efter drottning Ulrika Eleonora.
+kunc-0065 flag medium | Vilken son till Knut den store var kung av Danmark och, från 1040, även av England? | ['Harald Harfot', 'Hardeknut', 'Sven Knutsson', 'Sven Estridsson'] key=1 | flag: Hardeknut king of Denmark 1035, England 1040
+   ev: Hardeknut, kung av Danmark 1035–1042 och av England 1040–1042.
+kunc-0069 flag medium | Vilken norsk kung uppges i den senare sagalitteraturen ha grundat Oslo? | ['Olav Kyrre', 'Harald Hårdråde', 'Håkon V Magnusson', 'Olav Tryggvason'] key=1 | flag: Harald Hardrada traditionally founded Oslo c.1048; Olav Kyrre often credited with Bergen
+   ev: År 1905 restes en minnessten över Harald Hårdråde på ett torg i centrala Oslo, staden som han grundade nästan tusen år tidigare.
+kunc-0081 flag medium | På vilken ö stupade Norges kung Magnus Barfot år 1103? | ['Isle of Man', 'Irland', 'Orkney', 'Island'] key=1 | flag: Magnus Barfot fell in Ulster, Ireland 1103
+   ev: Magnus dog efter att ha fått en yxa i halsen under ett slag i Ulster på norra Irland.
+kunc-0097 flag medium | Vilken svensk kung blev 1814 även kung av Norge? | ['Gustav IV Adolf', 'Karl XIV Johan', 'Karl XIII', 'Oscar I'] key=2 | flag: Karl XIII became king of Norway Nov 1814 (Karl XIV Johan only 1818); if key is Karl XIV Johan it is likely wrong
+   ev: Karl XIII, innan trontillträdet känd som Hertig Karl, född 26 september (g.s.) 7 oktober (n.s.) 1748 i Kungshuset, Riddarholmen i Stockholm, död 5 februari 1818 på Stockholms slott, var konung av Sver
+kunc-0109 DIS high | Vilken kung instiftade Serafimerorden, Sveriges högsta orden, år 1748? | ['Adolf Fredrik', 'Karl XII', 'Gustav III', 'Fredrik I'] key=3 | flag: 
+   ev: Kungliga Serafimerorden (i stiftelseurkunden kallad Serafinerorden) är en svensk kunglig riddarorden/statsorden som instiftades 23 februari 1748, på ständernas inrådan, av kung Fredrik I.
+kunc-0127 DIS medium | Vem förklarar formellt riksmötet öppnat i Sverige? | ['Statschefen', 'Talmannen', 'Statsministern', 'Ålderspresidenten'] key=0 | flag: Speaker declares riksmöte open (since 1975), not head of state
+   ev: Riksmötet har formellt öppnats när statschefen på talmannens begäran förklarar det för öppnat.
+kunc-0134 flag low | För vilken kung uppfördes Haga slott i Solna 1802–1805? | ['Gustav III', 'Karl XIII', 'Gustav IV Adolf', 'Karl XIV Johan'] key=2 | flag: Haga slott built for Gustav III's children but under Gustav IV Adolf; Gustav III dead 1792
+   ev: Haga slott – tidigare kallat Drottningens paviljong – är ett slott uppfört 1802–1805 i Hagaparken, Solna socken, Stockholms län, för Gustav IV Adolf av arkitekt Carl Christoffer Gjörwell d.y.
+kunc-0137 flag low | Efter vem har Ulriksdals slott i Solna fått sitt namn? | ['Drottning Ulrika Eleonora', 'Ulrik Fredrik Gyldenløve', 'Prins Ulrik, son till Karl XI', 'Prins Fredrik Ulrik av Hessen'] key=2 | flag: Ulriksdal namesake is Prince Ulrik (Karl XI link doubtful); no option clearly correct
+   ev: Det döptes ursprungligen till Jacobsdal (ej att förväxla med Villa Jacobsdal på slottsområdet) men fick senare sitt nuvarande namn efter Karl XI:s son Ulrik.
+kunc-0180 DIS low | Vilken drottning hyllades med namnet Drottninggatan i Stockholm på 1630-talet? | ['Maria Eleonora', 'Katarina Jagellonica', 'Kristina', 'Hedvig Eleonora'] key=2 | flag: Drottninggatan named after Maria Eleonora (per some sources) vs Kristina
+   ev: Namnet var tydligen en hyllning till den då minderåriga drottning Kristina.
+kunc-0227 flag low | Vilken av Erik XIV:s närmaste män dömdes till döden av rådet under kungens sjukdom? | ['Nils Sture', 'Per Brahe', 'Jöran Persson', 'Klas Fleming'] key=2 | flag: Jöran Persson sentenced after Erik's deposition 1568; wording imprecise
+   ev: Under Eriks svaghetstillstånd tog rådet över styrelsen av landet, befriade Johan ut fängelset och dömde Jöran Persson till döden.
+kunc-0239 DIS medium | Vilken sport spelade damklubben Kronprinsessans Hockeyklubb, som kronprinsessan Margareta drev? | ['Ishockey', 'Landhockey', 'Innebandy', 'Bandy'] key=3 | flag: 
+   ev: Hon drev dambandyklubben Kronprinsessans Hockeyklubb.
+kunc-0241 flag low | Vad meddelades 2011 efter undersökningen av skeletten i den förmodade graven efter Magnus Ladulås? | ['Att han hade förgiftats', 'Att det inte var hans familj', 'Att han var ovanligt lång', 'Att graven var tom'] key=1 | flag: result of 2011 analysis unclear to me
+   ev: Den 9 december 2011 meddelades att de undersökta skeletten inte var Magnus Ladulås med familj.
+kunc-0247 flag medium | Vilken dansk kung var också Norges kung fram till 1814? | ['Kristian VII', 'Kristian VI', 'Fredrik VI', 'Fredrik VII'] key=2 | flag: Fredrik VI king of Denmark-Norway 1808-1814; Kristian VII died 1808
+   ev: Frederik 6., född 28 januari 1768, död 3 december 1839, var kung av Danmark 1808–1839 och av Norge 1808–1814.
+fdnc-0003 flag medium | Vilken grekisk bildhuggare gjorde ritningarna till Kolossen på Rhodos? | ['Praxiteles', 'Polykleitos', 'Myron', 'Chares'] key=3 | flag: Chares of Lindos built it; designs attributed to him
+   ev: efter ritningar av den grekiske bildhuggaren Chares.
+fdnc-0007 flag medium | Vad har Colosseum i Rom fått sitt namn efter? | ['Kullen Colosseo', 'Ett grekiskt ord för arena', 'En jättestaty av kejsar Nero', 'Kejsar Vespasianus släkt'] key=2 | flag: Name usually traced to Nero colossus; Colosseo hill theory disputed
+   ev: Colosseum fick sitt namn efter Neros koloss, en enorm staty av kejsar Nero som stod vid sidan om byggnaden, i riktning mot Forum Romanum.
+fdnc-0026 flag medium | Vilka sägs enligt myten ha suckat på Suckarnas bro i Venedig? | ['Olyckligt kära par', 'Trötta gondoljärer', 'Pilgrimer på väg hem', 'Dömda fångar'] key=3 | flag: Myth: condemned prisoners sighing; option 0 is a later romantic legend
+   ev: Bron fick sitt namn i början av 1800-talet av Lord Byron som populariserade myten att de dömda fångarna skulle ha suckat djupt då de fördes över den tillbaka till sina celler då det var sista gången d
+fdnc-0040 flag medium | Vem blev först att passera över Brooklyn Bridge när bron invigdes 1883? | ['John Augustus Roebling', 'President Chester A. Arthur', 'Emily Warren Roebling', 'Thomas Edison'] key=2 | flag: Emily Warren Roebling first across; President Arthur also attended
+   ev: Washingtons fru Emily Warren Roebling lärde upp sig inom broteknik för att kunna förmedla sin mans instruktioner till byggarbetarna. När bron invigdes var hon också den första att passera över den.
+fdnc-0056 flag medium | Vad kröns Guldpaviljongen Kinkaku-ji i Kyoto av? | ['En lotusblomma i jade', 'En tiger i brons', 'En fågel Fenix i brons', 'En drake i guld'] key=2 | flag: Gilded bronze phoenix; material wording
+   ev: Trevåningsbyggnaden är klädd i bladguld och kröns av en fågel Fenix i brons.
+fdnc-0062 flag medium | I vilken stad öppnade världens första kapselhotell 1979? | ['Tokyo', 'Osaka', 'Seoul', 'Hongkong'] key=1 | flag: Capsule Inn Osaka 1979
+   ev: Det första kapselhotellet var Capsule Inn Osaka, öppnat 1979.
+fdnc-0069 flag medium | Vem grundade Gröna Lund i Stockholm 1883? | ['Artur Hazelius', 'Jacob Schultheis', 'Georg Carstensen', 'Carl Larsson'] key=1 | flag: Schultheis founded Gröna Lund; Carstensen founded Tivoli
+   ev: År 1883 arrenderade den från Berlin inflyttade snickaren Jacob Schultheis området.
+fdnc-0083 flag medium | Varför fick lyxtåget mellan Calais och Rivieran smeknamnet Train Bleu? | ['Det gick bara nattetid', 'Det gick till det blå Medelhavet', 'Sovvagnarna var blåmålade', 'Personalen hade blå uniformer'] key=2 | flag: Blue sleeping cars; option 1 also plausible
+   ev: Smeknamnet Train Bleu myntades i samband med att man 1922 introducerade nya, blåmålade sovvagnar.
+fdnc-0093 DIS medium | Vem utgav de första resecheckarna? | ['Karl Baedeker', 'American Express', 'Henry Wells', 'Thomas Cook'] key=3 | flag: Thomas Cook circular notes 1874 vs Amex traveler cheques 1891; ambiguous
+   ev: De första resecheckarna utgavs av Thomas Cook.
+fdnc-0105 flag medium | Vilken var Sveriges första havsbadort, anlagd 1774 utanför Uddevalla? | ['Marstrand', 'Gustafsberg', 'Mölle', 'Varberg'] key=1 | flag: Gustafsberg, first Swedish sea bath 1774
+   ev: Den första havsbadorten i Sverige var Gustafsberg utanför Uddevalla, som anlades 1774, vilken fick sitt stora genombrott genom kronprins Gustavs besök 1804 och Karl XIII:s besök 1813.
+fdnc-0159 flag medium | Vem grundade nöjesparken Skara Sommarland 1984? | ['Ian Wachtmeister', 'Bengt Erlandsson', 'Ingvar Kamprad', 'Bert Karlsson'] key=3 | flag: Skara Sommarland founded by Bert Karlsson
+   ev: Det grundades och invigdes den 7 maj 1984 av Bert Karlsson.
+fdnc-0163 flag medium | Vems lärling ritade den berömda hissen Elevador de Santa Justa i Lissabon? | ['Antoni Gaudí', 'Elisha Otis', 'Le Corbusier', 'Gustave Eiffel'] key=3 | flag: Designed by Mesnier du Ponsard, Eiffel's disciple; wording odd
+   ev: Elevador de Santa Justa ritades av en lärling till Gustave Eiffel, Raul Mesnier de Ponsard, en ingenjör född i Porto av franska föräldrar.
+fdnc-0181 flag medium | Varför fick glasblåsarna inte längre arbeta i Venedig efter 1291, utan flyttades till Murano? | ['För att glaset förorenade kanalerna', 'På grund av brandrisken', 'På grund av pesten', 'För att skydda yrkeshemligheter'] key=1 | flag: Fire risk is the usual explanation; cause debated
+   ev: Framför allt är Murano känt för sin glaskonst; på grund av brandrisk fick inte glasblåsarna längre verka i Venedig från år 1291, och då förlades verksamheten på Murano.
+fdnc-0187 flag medium | Vilken är Sveriges nordligaste vintersportort? | ['Riksgränsen', 'Björkliden', 'Idre', 'Hemavan'] key=0 | flag: Riksgränsen vs Björkliden nearly same latitude
+   ev: Riksgränsen är Sveriges nordligaste vintersportort med sex liftar och femton pistade nedfarter, men är kanske mest känt för offpist-åkning.
+fdnc-0188 flag medium | Vad har Frihetsgudinnan under fötterna? | ['Ett ankare', 'En orm', 'En krossad krona', 'Kedjor'] key=3 | flag: Broken chains/shackles; crown/tablet detail
+   ev: Statyn föreställer en kvinna, och anspelar på gudinnan Libertas i romersk mytologi, med en strålande krona, iklädd fotsid dräkt och slaveriets kedjor under fötterna.
+fdnc-0189 flag low | Vad kallas det i Sverige att köpa nyttjanderätt till en lägenhet i en semesteranläggning, ofta en viss vecka per år? | ['Bostadsrätt', 'Kooperativ hyresrätt', 'Ägarlägenhet', 'Andelsboende'] key=3 | flag: No option clearly matches timeshare; possibly none correct
+   ev: Andelsboende är att man köper en nyttjanderätt i en bestämd lägenhet i en viss semesteranläggning.
+fdnc-0196 flag medium | Vilka besökte Jukkasjärvi 1989 och gav idén till det som blev Icehotel? | ['Japanska iskonstnärer', 'Kanadensiska igloobyggare', 'Samiska renskötare', 'Ryska arkitekter'] key=0 | flag: Japanese ice sculptors 1989
+   ev: År 1989 besökte japanska iskonstnärer Jukkasjärvi och skapade en utställning av iskonst.
+fdnc-0199 flag medium | Vem fullbordade Fontana di Trevi i Rom 1762? | ['Nicola Salvi', 'Francesco Borromini', 'Gian Lorenzo Bernini', 'Carlo Maderno'] key=0 | flag: Salvi designed, Pannini completed 1762
+   ev: Den projekterades av Giovanni Lorenzo Bernini och fullbordades av Nicola Salvi 1762.
+fdnc-0213 flag low | Vilken badort, från början ett stillsamt fiskeläge, är Franska rivierans västligaste utpost? | ['Nice', 'Cannes', 'Menton', 'Saint-Tropez'] key=3 | flag: Saint-Tropez not truly westernmost on the Riviera; wording shaky
+   ev: Saint-Tropez är den Franska Rivierans västligaste utpost och ligger vid en havsvik som bär dess namn (Golfe de St Tropez).
+fdnc-0244 flag medium | Efter vem har hotellkedjan Radisson fått sitt namn? | ['Grundarens hustru', 'En brittisk general', 'En indianhövding', 'En fransk upptäcktsresande'] key=3 | flag: Named after explorer Pierre-Esprit Radisson
+   ev: Det första Radissonhotellet, som fick namn efter den franske upptäcktsresanden Pierre Esprit Radisson, öppnade i Minneapolis 1909.
+fdnc-0250 DIS low | Vilken försvenskning förekommer ibland för bed and breakfast? | ['Rum och frukost', 'Natt och morgon', 'Bädd och bord', 'Säng och bröd'] key=0 | flag: No standard Swedish term; guess
+   ev: Rum och frukost är en försvenskning som förekommer.
+geoc-0015 flag medium | Vilken sjö räknas som USA:s djupaste insjö? | ['Tahoesjön', 'Övre sjön', 'Crater Lake', 'Michigansjön'] key=2 | flag: Crater Lake is deepest in US; Tahoe second
+   ev: Den är centralpunkten i Crater Lake nationalpark och känd för sitt djupblå och klara vatten. Den räknas som USA:s djupaste insjö.
+geoc-0041 flag medium | Vilken är den största ön på Nordamerikas västkust? | ['Kodiak', 'Haida Gwaii', 'Baranofön', 'Vancouverön'] key=3 | flag: Vancouver Island largest on Pacific coast of the Americas
+   ev: Vancouver Island eller Vancouverön (franska: île de Vancouver) är en stor ö som tillhör den kanadensiska provinsen British Columbia. Ön ligger i den östra delen av Stilla havet, och är 460 kilometer l
+geoc-0060 flag medium | I hur många delstater är Mexiko indelat? | ['27', '34', '31', '38'] key=2 | flag: 31 states plus Mexico City
+   ev: Mexiko är indelat i 31 delstater (spanska: estados) och ett federalt distrikt (spanska: Distrito Federal), där huvudstaden Mexico City ligger.
+geoc-0076 flag medium | Vad heter Karibiska havets djupaste del? | ['Puerto Ricograven', 'Caymangraven', 'Venezuelabäckenet', 'Colombiabäckenet'] key=1 | flag: Cayman Trough (Bartlett Deep); wording 'graven'
+   ev: I Caymangraven, som ligger ungefär 7 686 meter under havsytan är Karibiska havets största djup, finns flera vulkaner.
+geoc-0106 flag medium | Vilken är den största staden på högplatån Altiplano? | ['Cusco', 'La Paz', 'Arequipa', 'Sucre'] key=1 | flag: El Alto is larger than La Paz on the Altiplano
+   ev: La Paz i Bolivia är Altiplanos största stad.
+geoc-0113 flag medium | Vilken havsvik i Venezuela kallas ibland, oegentligt, Sydamerikas största sjö? | ['Maracaibosjön', 'Titicacasjön', 'Valenciasjön', 'Lagoa dos Patos'] key=0 | flag: Maracaibo is a lagoon/lake, wording odd
+   ev: Maracaibosjön (spanska: Lago de Maracaibo) är en 13 000 kvadratkilometer stor havsvik med bräckt vatten i nordvästra Venezuela, ibland oegentligt kallad Sydamerikas största sjö.
+geoc-0114 flag medium | Vilken är Sydamerikas näst längsta flod? | ['Orinoco', 'São Franciscofloden', 'Paranáfloden', 'Magdalenafloden'] key=2 | flag: Paraná is second longest by most sources; Madeira/Purus rankings vary
+   ev: Paranáfloden (spanska: Río Paraná, portugisiska: Rio Paraná) är Sydamerikas näst längsta flod och den uppstår genom sammanflödet av floderna Rio Paranaíba och Rio Grande i östra Brasilien.
+geoc-0119 flag medium | Vilken stad i Alaska är USA:s till ytan största stad? | ['Anchorage', 'Sitka', 'Juneau', 'Fairbanks'] key=1 | flag: Sitka largest by area; Juneau close
+   ev: Den före detta huvudstaden Sitka är på grund av dess unika geografiska läge den största staden i USA till ytan.
+geoc-0134 flag medium | Söder om vilken breddgrad räknas havet som Antarktiska oceanen, Södra ishavet? | ['50° S', '66° S', '60° S', '70° S'] key=2 | flag: 60 S per Antarctic Treaty/IHO 2000; some say 50 S or 66 S
+   ev: Antarktiska oceanen, även känd som Södra oceanen, Södra ishavet eller Sydpolshavet, är ett samlingsnamn för alla de havsområden som ligger söder om sextionde breddgraden på Södra halvklotet (60° S).
+geoc-0150 flag medium | Vilket sund mellan Svalbard och Grönland är den djupaste förbindelsen mellan Nordatlanten och Norra ishavet? | ['Framsundet', 'Danmarksundet', 'Davis sund', 'Nares sund'] key=0 | flag: Fram Strait described as deepest connection
+   ev: Framsundet, är sundet mellan Svalbard och Grönland. Sundet är den djupaste förbindelsen (mer än 2500 meter) mellan Nordatlanten och Norra ishavet
+geoc-0172 flag medium | Vilket är Sydamerikas till ytan näst största land? | ['Peru', 'Colombia', 'Argentina', 'Bolivia'] key=2 | flag: Argentina second after Brazil
+   ev: Argentina, formellt Argentinska Republiken (spanska: República Argentina, uttal: reˈpuβlika arxenˈtina), är det näst största landet i Sydamerika
+geoc-0188 flag medium | Hur stor del av ön Hispaniola upptar Dominikanska republiken? | ['De östra två tredjedelarna', 'Den östra halvan', 'Den östra tredjedelen', 'De västra två tredjedelarna'] key=0 | flag: Roughly two thirds (about 64 percent)
+   ev: Haiti, formellt Republiken Haiti (franska: République d'Haïti; haitisk kreol: Repiblik Ayiti), är en stat i Karibien som upptar den västra tredjedelen av ön Hispaniola (de östra två tredjedelarna uppt
+geoc-0213 flag medium | I vilken av dagens östater låg den första ö som Columbus nådde i Västindien? | ['Kuba', 'Jamaica', 'Bahamas', 'Dominikanska republiken'] key=2 | flag: Bahamas (San Salvador)
+   ev: Den första ön som Christofer Columbus anträffade när han kom till Västindien 1492 var en av Bahamas öar.
+geoc-0215 flag medium | Vilken brittisk ögrupp i södra Atlanten ligger omkring 2 800 km väster om Kapstaden? | ['Falklandsöarna', 'Sankta Helena', 'Sydgeorgien', 'Tristan da Cunha'] key=3 | flag: Distance approximate; Tristan da Cunha ~2400-2800 km
+   ev: Tristan da Cunha är en brittisk ögrupp i södra Atlanten, belägen omkring 2 800 kilometer väster om Kapstaden och omkring 2 500 kilometer sydväst om Sankta Helena.
+geoc-0228 flag medium | Vilken ö i Alaska är USA:s näst största ö, efter ön Hawaii? | ['Prince of Wales Island', 'Unimak', 'Saint Lawrence Island', 'Kodiak Island'] key=3 | flag: Kodiak is second largest US island
+   ev: Kodiak Island är en 9 293 km² stor ö vid Alaskas södra kust med cirka 13 400 invånare (2005). Den är separerad från fastlandet av Shelikof Strait och är den näst största ön i USA, efter ön Hawaii.
+geoc-0229 flag medium | Vilken halvö i Alaska är det västligaste området på den amerikanska kontinenten? | ['Alaskahalvön', 'Kenaihalvön', 'Sewardhalvön', 'Baldwinhalvön'] key=2 | flag: Seward Peninsula; Cape Prince of Wales
+   ev: Sewardhalvön (engelska Seward Peninsula, inuktitut Kavi-iak ) är en halvö som ligger i Alaska och utgör det västligaste området på den amerikanska kontinenten.
+geoc-0237 flag medium | Vilken kanadensisk stad har landets tredje största storstadsområde? | ['Vancouver', 'Calgary', 'Ottawa', 'Edmonton'] key=0 | flag: Vancouver third largest CMA
+   ev: Staden utgör det största storstadsområdet i västra Kanada och det tredje största storstadsområdet i Kanada. Enligt 2006 års folkräkning har Vancouver strax över 578 000 invånare
+geoc-0242 flag medium | Var mynnar Coloradofloden? | ['I Californiaviken', 'I Mexikanska golfen', 'I San Franciscobukten', 'I Saltonsjön'] key=0 | flag: Colorado rarely reaches the Gulf of California now; mainly dry delta
+   ev: Floden flyter genom delstaterna Colorado, Utah, Arizona och är gränsflod mellan Arizona och Nevada samt Arizona och Kalifornien varefter den rinner in i Mexiko och mynnar ut i Californiaviken.
+geoc-0249 flag medium | Vilken är den tredje största av de västindiska öarna? | ['Puerto Rico', 'Trinidad', 'Jamaica', 'Guadeloupe'] key=2 | flag: Jamaica 3rd by area; Puerto Rico ranks by other metrics
+   ev: Det bergsrika Jamaica är den tredje största av de västindiska öarna, och ligger 145 kilometer söder om Kuba.

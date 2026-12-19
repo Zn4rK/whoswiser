@@ -1,0 +1,250 @@
+kunc-0001 [Kungliga tillnamn] Vilken medeltida svensk kung har i eftervärlden kallats läspe och halte? | 0) Erik Knutsson / 1) Erik Eriksson / 2) Erik den helige / 3) Erik Magnusson
+kunc-0002 [Svenska kungar] På vilken ö dog kung Magnus Ladulås år 1290? | 0) Adelsö / 1) Öland / 2) Visingsö / 3) Gotland
+kunc-0003 [Kungliga tillnamn] Vad ska Magnus Ladulås enligt traditionen ha satt lås för, vilket gav honom hans tillnamn? | 0) Kronans skattkistor / 1) Stadsportarna / 2) Klostrens förråd / 3) Böndernas lador
+kunc-0004 [Kungliga öknamn] Vilket öknamn fick 1300-talskungen Magnus Eriksson? | 0) Smek / 1) Ladulås / 2) Barfot / 3) Lagaböter
+kunc-0005 [Tre kronor på en gång] Över vilket område var Magnus Eriksson kung 1332–1360, vid sidan av Sverige? | 0) Skåne / 1) Gotland / 2) Estland / 3) Holstein
+kunc-0006 [Unionskungar] Vilken unionskung införde Öresundstullen 1429? | 0) Kristofer av Bayern / 1) Erik av Pommern / 2) Kristian I / 3) Valdemar Atterdag
+kunc-0007 [Avsatt kung] Till vilken ö drog sig Erik av Pommern tillbaka efter att ha avsatts som unionskung? | 0) Bornholm / 1) Gotland / 2) Öland / 3) Rügen
+kunc-0008 [Unionskungar] Vilket öknamn gav krönikan unionskungen Kristofer av Bayern? | 0) Bondekonung / 1) Kopparkonung / 2) Barkekonung / 3) Saltkonung
+kunc-0009 [Sturetiden] På vilken sjös is stod slaget vid Bogesund 1520, där Sten Sture den yngre sårades? | 0) Mälaren / 1) Vättern / 2) Tåkern / 3) Åsunden
+kunc-0010 [Stockholms försvar] Vem ledde försvaret av Stockholm mot Kristian II efter Sten Sture den yngres död 1520? | 0) Margareta Leijonhufvud / 1) Cecilia Månsdotter / 2) Ebba Brahe / 3) Kristina Gyllenstierna
+kunc-0011 [Kungaätter] Vilket namn föredrar historiker i dag framför Folkungaätten för Birger jarls släkt? | 0) Sverkerska ätten / 1) Erikska ätten / 2) Stenkilska ätten / 3) Bjälboätten
+kunc-0012 [Kungaätter] Vilken ätt kämpade om Sveriges kungamakt mot den sverkerska ätten från 1150-talet till 1220-talet? | 0) Stenkilska ätten / 1) Erikska ätten / 2) Bjälboätten / 3) Munsöätten
+kunc-0013 [Helgonkungen] I vilken nuvarande stad dödades Erik den helige 1160 enligt legenden? | 0) Sigtuna / 1) Stockholm / 2) Västerås / 3) Uppsala
+kunc-0014 [Unionsdrottningen] Vilken kung var unionsdrottningen Margareta gift med? | 0) Albrekt av Mecklenburg / 1) Magnus Eriksson / 2) Olof Håkansson / 3) Håkan Magnusson
+kunc-0015 [Unionsdrottningen] Vad hette drottning Margaretas enda barn, som valdes till kung av Danmark 1376? | 0) Erik / 1) Olof / 2) Valdemar / 3) Håkan
+kunc-0016 [Birger jarls söner] Vilken av Birger jarls söner blev kung av Sverige redan 1250? | 0) Valdemar / 1) Magnus / 2) Erik / 3) Bengt
+kunc-0017 [Fyrisvallarna] Vem besegrade Erik Segersäll i slaget vid Fyrisvallarna enligt sagorna? | 0) Styrbjörn / 1) Sven Tveskägg / 2) Olav Tryggvason / 3) Harald Blåtand
+kunc-0018 [Fredsbrud] Vilket tillnamn fick Inge den äldres dotter Margareta, som 1101 giftes bort med Norges kung Magnus Barfot? | 0) Storråda / 1) Guldkulla / 2) Fredkulla / 3) Ljushåra
+kunc-0019 [Kung Karl] Vem var den förste historiskt belagde svenske kungen med namnet Karl? | 0) Karl Knutsson / 1) Karl IX / 2) Karl Sverkersson / 3) Karl X Gustav
+kunc-0020 [Påhittade kungar] Vilken historikers fantasifulla kungalängder gav Karl IX hans höga ordningsnummer? | 0) Olaus Magnus / 1) Olaus Petri / 2) Erik Olai / 3) Johannes Magnus
+kunc-0021 [Kungliga bruk] Vilket mässingsbruk i Västmanland grundades av Karl IX år 1607? | 0) Gusum / 1) Bjurfors / 2) Skultuna / 3) Nacka
+kunc-0022 [Gustav Vasas hustrur] Hur många drottningar hade Gustav Vasa under sitt liv? | 0) Tre / 1) Två / 2) Fyra / 3) En
+kunc-0023 [Vasatiden] Vilken av Gustav Vasas drottningar födde honom tio barn? | 0) Katarina av Sachsen-Lauenburg / 1) Katarina Stenbock / 2) Margareta Leijonhufvud / 3) Katarina Jagellonica
+kunc-0024 [Kungliga gravar] I vilken kyrka ligger Gustav Vasa begravd? | 0) Riddarholmskyrkan / 1) Uppsala domkyrka / 2) Storkyrkan / 3) Strängnäs domkyrka
+kunc-0025 [Arvriket] Vad infördes i Sverige genom Västerås arvförening 1544? | 0) Allmän värnplikt / 1) En riksbank / 2) En tvåkammarriksdag / 3) Ärftlig kungamakt
+kunc-0026 [Kungligt frieri] Vilken drottning friade Sveriges kung Erik XIV förgäves till? | 0) Maria I av England / 1) Katarina av Medici / 2) Maria av Ungern / 3) Elisabet I av England
+kunc-0027 [Adelstitlar] Vilka adelstitlar införde Erik XIV i Sverige vid sin kröning 1561? | 0) Hertig och markis / 1) Jarl och riddare / 2) Greve och friherre / 3) Baronet och lord
+kunc-0028 [Rikskronan] För vilken kungs kröning 1561 tillverkades den krona som oftast använts som svensk kungakrona? | 0) Gustav Vasa / 1) Erik XIV / 2) Johan III / 3) Karl IX
+kunc-0029 [Kungliga gravar] I vilken domkyrka vilar Erik XIV? | 0) Uppsala domkyrka / 1) Strängnäs domkyrka / 2) Västerås domkyrka / 3) Linköpings domkyrka
+kunc-0030 [Hertigdömen] Vilket hertigdöme fick Johan III av sin far Gustav Vasa? | 0) Östergötland / 1) Södermanland / 2) Värmland / 3) Finland
+kunc-0031 [Johan III] Vad kallades den katolskt färgade gudstjänstordning som Johan III lät utarbeta? | 0) Svarta boken / 1) Röda boken / 2) Gyllene boken / 3) Blå boken
+kunc-0032 [Slott på Öland] Vilket slott, numera en ruin, var Johan III:s största nybygge? | 0) Kalmar slott / 1) Vadstena slott / 2) Borgholms slott / 3) Svartsjö slott
+kunc-0033 [Avgörande slag] Vilket slag 1598 avgjorde striden mellan kung Sigismund och hertig Karl? | 0) Slaget vid Brännkyrka / 1) Slaget vid Stångebro / 2) Slaget vid Kircholm / 3) Slaget vid Brunkeberg
+kunc-0034 [Kungliga stadsnamn] Vilken kung gav Karlstad stadsrättigheter och dess namn år 1584? | 0) Karl X Gustav / 1) Karl XI / 2) Karl XII / 3) Karl IX
+kunc-0035 [Gripsholm] Vems släktvapen, ett griphuvud, har gett namn åt Gripsholms slott? | 0) Birger jarl / 1) Sten Sture den äldre / 2) Karl Knutsson Bonde / 3) Bo Jonsson Grip
+kunc-0036 [Ung kung] Hur gammal var Gustav II Adolf när han blev Sveriges fullmyndige kung 1611? | 0) 14 år / 1) 21 år / 2) 25 år / 3) 17 år
+kunc-0037 [Kungens kansler] Vem utsåg Gustav II Adolf till Sveriges rikskansler? | 0) Per Brahe / 1) Johan Banér / 2) Magnus Gabriel De la Gardie / 3) Axel Oxenstierna
+kunc-0038 [Kungens kärlek] Vilken adelsdam var den unge Gustav II Adolfs stora kärlek? | 0) Ebba Sparre / 1) Ebba Brahe / 2) Kristina Gyllenstierna / 3) Margareta Slots
+kunc-0039 [Universitet] I vilken stad i nuvarande Estland grundade Gustav II Adolf ett universitet 1632? | 0) Tallinn / 1) Narva / 2) Tartu / 3) Pärnu
+kunc-0040 [Lützen] I vilket museum står Gustav II Adolfs uppstoppade häst Streiff? | 0) Armémuseum / 1) Nationalmuseum / 2) Livrustkammaren / 3) Historiska museet
+kunc-0041 [Barndrottningen] Hur gammal var Kristina när hon blev drottning efter faderns död 1632? | 0) Två år / 1) Nio år / 2) Fem år / 3) Tolv år
+kunc-0042 [Kristinas tro] I vilken stad avlade drottning Kristina offentligt sin katolska trosbekännelse 1655? | 0) Innsbruck / 1) Wien / 2) München / 3) Prag
+kunc-0043 [Karolinerna] Från vilket tyskt furstehus kom Karl X Gustavs far? | 0) Holstein-Gottorp / 1) Hessen-Kassel / 2) Pfalz-Zweibrücken / 3) Mecklenburg-Schwerin
+kunc-0044 [Kungens död] I vilken stad dog Karl X Gustav 1660? | 0) Stockholm / 1) Köpenhamn / 2) Malmö / 3) Göteborg
+kunc-0045 [Drottningholm] På vilken drottnings initiativ byggdes dagens Drottningholms slott från 1662? | 0) Kristina / 1) Hedvig Eleonora / 2) Maria Eleonora / 3) Ulrika Eleonora
+kunc-0046 [Kina slott] Vilken drottning fick det första Kina slott på Drottningholm i födelsedagsgåva 1753? | 0) Lovisa Ulrika / 1) Hedvig Eleonora / 2) Sofia Magdalena / 3) Ulrika Eleonora
+kunc-0047 [Världsarv] Vilken svensk plats blev 1991 Sveriges första objekt på Unescos världsarvslista? | 0) Birka / 1) Visby / 2) Drottningholm / 3) Engelsbergs bruk
+kunc-0048 [Stormaktstiden] Vad kallas Karl XI:s indragning av adelns gods till kronan? | 0) Indelningsverket / 1) Storskiftet / 2) Kvarnskatten / 3) Reduktionen
+kunc-0049 [Kungliga stadsnamn] Efter vilken kung har örlogsstaden Karlskrona, grundad 1680, fått sitt namn? | 0) Karl X Gustav / 1) Karl XII / 2) Karl XI / 3) Karl IX
+kunc-0050 [Dansk brud] Vilken prinsessa gifte sig Karl XI med 1680? | 0) Hedvig Sofia av Brandenburg / 1) Sofia Amalia av Braunschweig / 2) Lovisa av Mecklenburg / 3) Ulrika Eleonora av Danmark
+kunc-0051 [Karl XII:s högkvarter] I vilken stad hade Karl XII sitt högkvarter från hösten 1716? | 0) Malmö / 1) Kristianstad / 2) Göteborg / 3) Lund
+kunc-0052 [Statyer] Åt vilket väderstreck pekar Karl XII:s staty i Kungsträdgården? | 0) Väster / 1) Öster / 2) Söder / 3) Norr
+kunc-0053 [Tronföljd] Vem efterträdde den ogifte och barnlöse Karl XII på tronen? | 0) Hans systerson Karl Fredrik / 1) Hans svåger Fredrik av Hessen / 2) Hans farmor Hedvig Eleonora / 3) Hans syster Ulrika Eleonora
+kunc-0054 [Kungliga stadsnamn] Efter vilken drottning bytte staden Bogesund namn till Ulricehamn 1741? | 0) Ulrika Eleonora / 1) Lovisa Ulrika / 2) Hedvig Eleonora / 3) Sofia Magdalena
+kunc-0055 [Opera och mord] Vilken tonsättare skrev operan Maskeradbalen, som bygger på ett svenskt kungamord? | 0) Gioacchino Rossini / 1) Giacomo Puccini / 2) Gaetano Donizetti / 3) Giuseppe Verdi
+kunc-0056 [Operamaskeraden] Vem sköt kungen på maskeradbalen på Operan i Stockholm 1792? | 0) Jacob Johan Anckarström / 1) Axel von Fersen / 2) Gustaf Adolf Reuterholm / 3) Johan Christopher Toll
+kunc-0057 [Napoleons fästmö] Vilken blivande svensk drottning var en tid förlovad med Napoleon Bonaparte? | 0) Désirée Clary / 1) Josefina av Leuchtenberg / 2) Hortense de Beauharnais / 3) Sofia av Nassau
+kunc-0058 [Ett namn från Ossian] Vem valde namnet Oscar åt den blivande svenske kungen Oscar I? | 0) Napoleon Bonaparte / 1) Karl XIV Johan / 2) Joseph Bonaparte / 3) Karl XIII
+kunc-0059 [Kejserligt blod] Vilken svensk drottning var sondotter till kejsarinnan Joséphine? | 0) Désirée Clary / 1) Lovisa av Nederländerna / 2) Victoria av Baden / 3) Josefina av Leuchtenberg
+kunc-0060 [Bernadottes titel] Vilket furstendöme var Bernadotte furste av när han kom till Sverige 1810? | 0) Ponte Corvo / 1) Neuchâtel / 2) Monaco / 3) Lucca
+kunc-0061 [Europas svärfar] Vilken dansk kung kallades Europas svärfar eftersom hans barn gifte in sig i många furstehus? | 0) Kristian X / 1) Fredrik VIII / 2) Kristian IX / 3) Kristian VIII
+kunc-0062 [Dagmar i Ryssland] Vilken rysk tsar gifte sig med den danska prinsessan Dagmar? | 0) Nikolaj II / 1) Alexander II / 2) Alexander III / 3) Nikolaj I
+kunc-0063 [Väringar] I vilken stad tjänade den blivande norske kungen Harald Hårdråde den bysantinske kejsaren? | 0) Kiev / 1) Rom / 2) Konstantinopel / 3) Jerusalem
+kunc-0064 [Vikingakung i England] I vilken engelsk stad var den norske kungen Erik Blodyx kung på 900-talet? | 0) York / 1) London / 2) Winchester / 3) Lincoln
+kunc-0065 [Knuts söner] Vilken son till Knut den store var kung av Danmark och, från 1040, även av England? | 0) Harald Harfot / 1) Hardeknut / 2) Sven Knutsson / 3) Sven Estridsson
+kunc-0066 [Knuts drottning] Vem gifte sig Knut den store med år 1017? | 0) Edit av Wessex / 1) Gytha Torkelsdotter / 2) Emma av Normandie / 3) Matilda av Flandern
+kunc-0067 [Skotsk bröllop] Vilken kung av Skottland gifte sig med Anna, dotter till Fredrik II av Danmark? | 0) Jakob V / 1) Jakob VI / 2) Jakob IV / 3) Karl I
+kunc-0068 [Pantsatta öar] Vilka ögrupper fick Kristian I pantsätta till Skottland när han inte kunde betala sin dotters hemgift? | 0) Färöarna och Island / 1) Hebriderna och Isle of Man / 2) Grönland och Färöarna / 3) Orkneyöarna och Shetlandsöarna
+kunc-0069 [Oslos grundare] Vilken norsk kung uppges i den senare sagalitteraturen ha grundat Oslo? | 0) Olav Kyrre / 1) Harald Hårdråde / 2) Håkon V Magnusson / 3) Olav Tryggvason
+kunc-0070 [Prins Philip] Vilka två länders prins var prins Philip, hertig av Edinburgh, vid födseln? | 0) Grekland och Sverige / 1) Grekland och Danmark / 2) Danmark och Norge / 3) Tyskland och Grekland
+kunc-0071 [Mountbatten] Vilken svensk drottning var syster till Indiens siste vicekung Louis Mountbatten? | 0) Victoria / 1) Louise / 2) Sofia / 3) Désirée
+kunc-0072 [Kung i exil] I vilket land levde Norges kung Haakon VII i exil under andra världskriget? | 0) Sverige / 1) Storbritannien / 2) USA / 3) Kanada
+kunc-0073 [Född i England] I vilket land föddes Norges kung Olav V år 1903? | 0) Danmark / 1) Norge / 2) Sverige / 3) England
+kunc-0074 [Vänskap i krig] Vilken amerikansk president blev vän med Norges kronprinsessa Märtha under andra världskriget? | 0) Franklin D. Roosevelt / 1) Harry S. Truman / 2) Dwight D. Eisenhower / 3) Herbert Hoover
+kunc-0075 [Dansk drottning] Vilken brittisk kungs syster var Danmarks drottning Caroline Mathilde? | 0) Georg III / 1) Georg II / 2) Georg IV / 3) Vilhelm IV
+kunc-0076 [Livläkaren] Vilken tysk läkare fick makten i Danmark under den sinnessjuke Kristian VII? | 0) Johann Friedrich Struensee / 1) Ove Høegh-Guldberg / 2) Andreas Peter Bernstorff / 3) Christian Ditlev Reventlow
+kunc-0077 [FN:s medlare] I vilket område medlade Folke Bernadotte på FN:s uppdrag 1948? | 0) Kashmir / 1) Palestina / 2) Korea / 3) Kongo
+kunc-0078 [Blomsterön] Vilken ö i Bodensjön ägde och förvaltade den förre svenske prinsen Lennart Bernadotte? | 0) Mainau / 1) Reichenau / 2) Lindau / 3) Herrenchiemsee
+kunc-0079 [Engelsk prinsessa] Vilken engelsk kung var far till Filippa, drottning av Sverige, Danmark och Norge på 1400-talet? | 0) Henrik V / 1) Henrik IV / 2) Rikard II / 3) Edvard III
+kunc-0080 [Kungens fosterfar] Vid vilken engelsk kungs hov ska Norges kung Håkon den gode ha vuxit upp? | 0) Alfred den store / 1) Edvard Bekännaren / 2) Æthelstan / 3) Knut den store
+kunc-0081 [Barfota kung] På vilken ö stupade Norges kung Magnus Barfot år 1103? | 0) Isle of Man / 1) Irland / 2) Orkney / 3) Island
+kunc-0082 [Katarinas morbror] Vilken svensk kung var morbror till Rysslands kejsarinna Katarina den stora? | 0) Fredrik I / 1) Gustav III / 2) Adolf Fredrik / 3) Karl XII
+kunc-0083 [Nobelstiftelsen] Vilken svensk kung utfärdade Nobelstiftelsens stadgar år 1900? | 0) Gustaf V / 1) Karl XV / 2) Oscar II / 3) Oscar I
+kunc-0084 [Marie-Antoinettes vän] Vilken svensk greve blev internationellt känd för sin nära relation till Marie-Antoinette? | 0) Gustaf Mauritz Armfelt / 1) Axel von Fersen / 2) Johan Gabriel Oxenstierna / 3) Carl Fredrik Scheffer
+kunc-0085 [Polens huvudstad] Vilken Vasakung gjorde Warszawa till huvudstad år 1596? | 0) Johan III / 1) Vladislav IV / 2) Johan II Kasimir / 3) Sigismund
+kunc-0086 [Drottningens gemål] Vilken dansk prins var gemål till Storbritanniens drottning Anna? | 0) Ulrik av Danmark / 1) Georg av Danmark / 2) Fredrik av Danmark / 3) Kristian av Danmark
+kunc-0087 [Kronprinsessan] Vilken brittisk prinsessa blev Gustaf VI Adolfs första hustru 1905? | 0) Maud av Wales / 1) Margareta av Connaught / 2) Viktoria Eugenia av Battenberg / 3) Patricia av Connaught
+kunc-0088 [Kiev och Sverige] Vilken storfurste av Kiev var gift med Olof Skötkonungs dotter Ingegerd? | 0) Vladimir I / 1) Svjatoslav I / 2) Jaroslav I / 3) Igor I
+kunc-0089 [Norges helgon] Vilket lands nationalhelgon är Olav den helige? | 0) Norges / 1) Danmarks / 2) Islands / 3) Sveriges
+kunc-0090 [Norges enare] Vem var den förste kungen som styrde över hela Norge? | 0) Olav Tryggvason / 1) Håkon den gode / 2) Erik Blodyx / 3) Harald Hårfager
+kunc-0091 [Pilgrimskung] Till vilken stad gick det korståg som gav Norges kung Sigurd tillnamnet Jorsalafare? | 0) Konstantinopel / 1) Jerusalem / 2) Rom / 3) Santiago de Compostela
+kunc-0092 [Lagstiftare] Vad betyder tillnamnet Lagaböter, som Norges kung Magnus bar på 1200-talet? | 0) Fredsmäklaren / 1) Kyrkobyggaren / 2) Skatteindrivaren / 3) Lagförbättraren
+kunc-0093 [Norgesväldet] Vilka två öar blev Håkon Håkonsson kung över, utöver Norge? | 0) Gotland och Öland / 1) Island och Grönland / 2) Själland och Fyn / 3) Åland och Gotland
+kunc-0094 [Oslo] Vilken fästning i Oslo lät Norges kung Håkon V Magnusson uppföra? | 0) Fredrikstens fästning / 1) Akershus fästning / 2) Bergenhus fästning / 3) Kongsvingers fästning
+kunc-0095 [Paradgatan] Vilken gata i Oslo leder fram till Kungliga slottet? | 0) Storgata / 1) Kongens gate / 2) Karl Johans gate / 3) Bygdøy allé
+kunc-0096 [Kung 1814] Vilken dansk prins valdes till Norges kung den 17 maj 1814? | 0) Kristian August / 1) Fredrik Kristian / 2) Fredrik Ferdinand / 3) Kristian Fredrik
+kunc-0097 [Två kungar] Vilken svensk kung blev 1814 även kung av Norge? | 0) Gustav IV Adolf / 1) Karl XIV Johan / 2) Karl XIII / 3) Oscar I
+kunc-0098 [Kungabröder] Vilken dansk kung var bror till Norges kung Haakon VII? | 0) Fredrik VIII / 1) Kristian IX / 2) Fredrik IX / 3) Kristian X
+kunc-0099 [Svensk prinsessa] Vilken svensk kungs dotter var Danmarks drottning Lovisa, mor till Kristian X? | 0) Oscar I / 1) Karl XV / 2) Oscar II / 3) Karl XIV Johan
+kunc-0100 [Draktornet] Vad föreställer den karaktäristiska spiran på Børsen i Köpenhamn? | 0) Fyra tvinnade draksvansar / 1) Tre kronor / 2) En vriden orm / 3) Fyra lejonsvansar
+kunc-0101 [Danska slott] Efter vilken drottning har Amalienborg fått sitt namn? | 0) Anna Sofia / 1) Sofia Amalia / 2) Lovisa / 3) Charlotta Amalia
+kunc-0102 [Sommarslott] På vilket danskt slott samlade Kristian IX och hans drottning om somrarna sina barn och barnbarn från Europas kungahus? | 0) Frederiksborg / 1) Kronborg / 2) Fredensborg / 3) Rosenborg
+kunc-0103 [Kunglig grav] I vilken domkyrka begravdes unionsdrottningen Margareta 1413? | 0) Roskilde domkyrka / 1) Uppsala domkyrka / 2) Lunds domkyrka / 3) Vor Frue Kirke i Köpenhamn
+kunc-0104 [Dansk reformation] Efter vilket inbördeskrig blev Kristian III Danmarks kung 1536? | 0) Dackefejden / 1) Grevefejden / 2) Kalmarkriget / 3) Engelbrektsupproret
+kunc-0105 [Kungens resa] Vad kallades den resa genom landskapen som nyvalda medeltida svenska kungar måste göra? | 0) Kungsleden / 1) Ledung / 2) Eriksgata / 3) Konungabalk
+kunc-0106 [Vid hovet] Vad kallas hederstiteln för företag som levererar varor eller tjänster till ett kungligt hov? | 0) Hovleverantör / 1) Hovmarskalk / 2) Hovkapell / 3) Hovrätt
+kunc-0107 [Hovets chef] Vilken titel har chefen för det svenska kungliga hovet? | 0) Riksdrots / 1) Hovkansler / 2) Riksmarskalk / 3) Överståthållare
+kunc-0108 [Slottsvakten] Vad kallas den vakt som står vid Stockholms slott? | 0) Livvakten / 1) Slottsgardet / 2) Högvakten / 3) Kungsvakten
+kunc-0109 [Ordensväsen] Vilken kung instiftade Serafimerorden, Sveriges högsta orden, år 1748? | 0) Adolf Fredrik / 1) Karl XII / 2) Gustav III / 3) Fredrik I
+kunc-0110 [Ordensväsen] Vilken kung instiftade Vasaorden vid sin kröning 1772? | 0) Adolf Fredrik / 1) Gustav III / 2) Gustav IV Adolf / 3) Karl XIII
+kunc-0111 [Rikssalen] Vilken svensk regent fick i gåva den silvertron som fortfarande används vid högtidliga ceremonier? | 0) Gustav II Adolf / 1) Karl XI / 2) Drottning Kristina / 3) Drottning Hedvig Eleonora
+kunc-0112 [Kronjuvelerna] Vad heter museet under Stockholms slott där Sveriges riksregalier visas? | 0) Skattkammaren / 1) Livrustkammaren / 2) Myntkabinettet / 3) Rikssalen
+kunc-0113 [Kröningskyrkan] Vilken kyrka i Stockholm har sedan 1300-talet använts för kungliga kröningar? | 0) Riddarholmskyrkan / 1) Storkyrkan / 2) Klara kyrka / 3) Tyska kyrkan
+kunc-0114 [Slottsskolan] Vad inrättade Gustav III på Karlbergs slott 1792? | 0) En konstakademi / 1) Ett observatorium / 2) En musikhögskola / 3) En krigsakademi
+kunc-0115 [Tronföljd] Vem efterträdde drottning Kristina som Sveriges regent? | 0) Karl XI / 1) Gustav II Adolf / 2) Karl X Gustav / 3) Johan Kasimir
+kunc-0116 [Kungadotter] Vem var far till drottning Kristina? | 0) Karl IX / 1) Karl X Gustav / 2) Gustav II Adolf / 3) Johan III
+kunc-0117 [Fader och son] Vilken kung var far till Gustav II Adolf? | 0) Johan III / 1) Erik XIV / 2) Karl IX / 3) Gustav Vasa
+kunc-0118 [Tronföljd] Vem blev Sveriges kung när Gustav Vasa dog 1560? | 0) Johan III / 1) Karl IX / 2) Erik XIV / 3) Sigismund
+kunc-0119 [1809] Vilken svensk kung avsattes i en statskupp 1809? | 0) Gustav III / 1) Gustav IV Adolf / 2) Karl XIII / 3) Adolf Fredrik
+kunc-0120 [Unionsupplösningen] Vilken svensk kung regerade när unionen med Norge upplöstes? | 0) Oscar II / 1) Karl XV / 2) Gustaf V / 3) Oscar I
+kunc-0121 [Krigsårens kung] Vem var Sveriges kung under hela andra världskriget? | 0) Gustaf V / 1) Gustaf VI Adolf / 2) Oscar II / 3) Karl XV
+kunc-0122 [Tronföljd] Vem efterträdde Karl XIV Johan som kung av Sverige och Norge 1844? | 0) Karl XV / 1) Oscar II / 2) Karl XIII / 3) Oscar I
+kunc-0123 [Tronföljd] Vilken kung efterträdde Gustaf V år 1950? | 0) Carl XVI Gustaf / 1) Oscar II / 2) Gustaf Adolf / 3) Gustaf VI Adolf
+kunc-0124 [Före kungatiden] Vad hette Gustav Vasa ursprungligen? | 0) Gustav Johansson / 1) Gustav Stensson / 2) Gustav Eriksson / 3) Gustav Nilsson
+kunc-0125 [Befrielsekriget] Över vilket landskap utsågs Gustav Vasa till hövitsman i Mora år 1521? | 0) Dalarna / 1) Hälsingland / 2) Värmland / 3) Västmanland
+kunc-0126 [Stormaktens soldater] Vad kallades soldaterna i Karl XI:s och Karl XII:s armé? | 0) Gustavianer / 1) Vasasoldater / 2) Karoliner / 3) Drabanter
+kunc-0127 [Riksmötet] Vem förklarar formellt riksmötet öppnat i Sverige? | 0) Statschefen / 1) Talmannen / 2) Statsministern / 3) Ålderspresidenten
+kunc-0128 [Knuts far] Vem var far till Knut den store? | 0) Harald Blåtand / 1) Sven Tveskägg / 2) Gorm den gamle / 3) Olav Tryggvason
+kunc-0129 [Slaget vid Assandum] Vem besegrade Knut den store i slaget vid Assandum 1016? | 0) Harald Godwinsson / 1) Edvard Bekännaren / 2) Edmund Järnsida / 3) Alfred den store
+kunc-0130 [Kungabiografi] Vilken fransk författare gav 1731 ut en berömd historia om Karl XII? | 0) Jean-Jacques Rousseau / 1) Voltaire / 2) Montesquieu / 3) Denis Diderot
+kunc-0131 [Kejserlig släkt] Vilken tysk kejsare var morfar till Sveriges drottning Victoria av Baden? | 0) Vilhelm II / 1) Fredrik III / 2) Vilhelm I / 3) Frans Josef I
+kunc-0132 [Tsarens svägerska] Vilken rysk tsar var svåger till Gustav IV Adolfs drottning Fredrika av Baden? | 0) Paul I / 1) Nikolaj I / 2) Alexander I / 3) Alexander II
+kunc-0133 [Danska kungar] I vilken stad dog Danmarks kung Fredrik VIII oväntat under en promenad 1912? | 0) Berlin / 1) Paris / 2) Hamburg / 3) Nice
+kunc-0134 [Barnens palats] För vilken kung uppfördes Haga slott i Solna 1802–1805? | 0) Gustav III / 1) Karl XIII / 2) Gustav IV Adolf / 3) Karl XIV Johan
+kunc-0135 [Engelsk park] Vilken kung tog initiativ till Hagaparken i Solna? | 0) Gustav III / 1) Gustav II Adolf / 2) Adolf Fredrik / 3) Karl XIV Johan
+kunc-0136 [Karl Johans slott] Vilken kungs lustslott var Rosendal på Djurgården? | 0) Gustav III / 1) Oscar I / 2) Karl XIV Johan / 3) Karl XV
+kunc-0137 [Slottsnamn] Efter vem har Ulriksdals slott i Solna fått sitt namn? | 0) Drottning Ulrika Eleonora / 1) Ulrik Fredrik Gyldenløve / 2) Prins Ulrik, son till Karl XI / 3) Prins Fredrik Ulrik av Hessen
+kunc-0138 [Ridande kungar] På vilket slott i Västmanland lärde sig både Karl XI och Karl XII att rida? | 0) Ulriksdal / 1) Rosersberg / 2) Strömsholm / 3) Tullgarn
+kunc-0139 [Sommarslott] Vilket slott i Södermanland blev Gustaf V:s och drottning Victorias sommarslott? | 0) Tullgarn / 1) Gripsholm / 2) Sofiero / 3) Ulriksdal
+kunc-0140 [Hovets dagbok] Vilken svensk drottning är berömd för sin dagbok om livet vid hovet 1775–1817? | 0) Sofia Magdalena / 1) Lovisa Ulrika / 2) Hedvig Elisabet Charlotta / 3) Fredrika av Baden
+kunc-0141 [Drottningens sjukhus] Vilken drottning grundade sjukhuset Sophiahemmet 1889 tillsammans med Oscar II? | 0) Sofia Magdalena / 1) Sofia av Nassau / 2) Josefina av Leuchtenberg / 3) Victoria av Baden
+kunc-0142 [Svarvande kung] Vad tillverkade Adolf Fredrik helst vid sin svarvstol? | 0) Snusdosor / 1) Pipor / 2) Schackpjäser / 3) Ljusstakar
+kunc-0143 [Flygolyckan] På vilken flygplats omkom arvprins Gustaf Adolf i en flygolycka 1947? | 0) Bromma / 1) Kastrup / 2) Schiphol / 3) Fornebu
+kunc-0144 [Nordens statsskick] Vilka två nordiska länder är republiker och inte monarkier? | 0) Norge och Finland / 1) Danmark och Island / 2) Sverige och Finland / 3) Finland och Island
+kunc-0145 [Vasaätten] Vilken kungaätt satt på Sveriges tron från 1523 till 1654? | 0) Bernadotte / 1) Pfalziska ätten / 2) Vasaätten / 3) Bjälboätten
+kunc-0146 [Kungaätter] Vilken tysk furstesläkt satt på Sveriges tron 1751–1818 och på Rysslands tron från 1762? | 0) Holstein-Gottorp / 1) Hessen-Kassel / 2) Pfalz-Zweibrücken / 3) Sachsen-Coburg-Gotha
+kunc-0147 [Återföreningen] Vilken färg hade hästen som Kristian X red på över den gamla dansk-tyska gränsen 1920? | 0) Svart / 1) Fux / 2) Vit / 3) Black
+kunc-0148 [Prinsgemålen] I vilket land föddes prins Henrik, gift med Danmarks drottning Margrethe II? | 0) Frankrike / 1) Belgien / 2) Schweiz / 3) Kanada
+kunc-0149 [Svensk prinsessa] Från vilket tyskt hertighus kom Sveriges prinsessa Sibylla (1908–1972)? | 0) Hessen-Darmstadt / 1) Sachsen-Coburg-Gotha / 2) Mecklenburg-Schwerin / 3) Schaumburg-Lippe
+kunc-0150 [Drottning i Dresden] Vilket rikes drottning blev Carola av Wasa 1873? | 0) Sachsen / 1) Bayern / 2) Württemberg / 3) Hannover
+kunc-0151 [Dansk drottning] Vilket lands drottning blev Gustaf VI Adolfs dotter Ingrid? | 0) Norges / 1) Danmarks / 2) Belgiens / 3) Nederländernas
+kunc-0152 [Grevlig titel] Vilket land stod bakom titeln greve af Wisborg, som Folke Bernadotte bar? | 0) Luxemburg / 1) Sverige / 2) Belgien / 3) Liechtenstein
+kunc-0153 [Helsingfors] Vilken rysk kejsares staty står mitt på Senatstorget i Helsingfors? | 0) Alexander I / 1) Alexander II / 2) Nikolaj I / 3) Peter den store
+kunc-0154 [Folkkungen] Vilket färdmedel tog Norges kung Olav V enligt en känd anekdot till skidspåren under oljekrisens bilförbud? | 0) Bussen / 1) Cykeln / 2) Hästsläden / 3) Spårvagnen
+kunc-0155 [Kungligt valspråk] Vilket valspråk tog Haakon VII när han blev Norges kung 1905? | 0) Allt för Norge / 1) Gud och fäderneslandet / 2) Lag och rätt / 3) Med folket för fosterlandet
+kunc-0156 [Prinsens kärlek] Vilken svensk prins träffade sin blivande hustru Lilian i London 1943? | 0) Prins Sigvard / 1) Prins Bertil / 2) Prins Carl Johan / 3) Prins Wilhelm
+kunc-0157 [Trettioåriga kriget] Vilket år ledde Gustav II Adolf in Sverige i trettioåriga kriget? | 0) 1618 / 1) 1625 / 2) 1630 / 3) 1635
+kunc-0158 [Största segern] Var vann Gustav II Adolf sin största militära seger, i september 1631? | 0) Lützen / 1) Nördlingen / 2) Wittstock / 3) Breitenfeld
+kunc-0159 [Krig i öster] Mot vilket land inledde Karl X Gustav krig sommaren 1655? | 0) Polen / 1) Danmark / 2) Ryssland / 3) Brandenburg
+kunc-0160 [Kungamakare] Vem lät Karl XII kröna till Polens kung i Warszawa 1705? | 0) August den starke / 1) Jan Sobieski / 2) Stanisław Leszczyński / 3) Michał Wiśniowiecki
+kunc-0161 [Vasa i Polen] Vilken av Sigismunds söner var rysk tsar 1610–1613 och blev Polens kung 1632? | 0) Johan II Kasimir / 1) Karl Ferdinand / 2) Johan Albert / 3) Vladislav IV
+kunc-0162 [Tronkandidat] Vilken blivande rysk kejsare var 1743 en av kandidaterna till Sveriges tron? | 0) Paul I / 1) Ivan VI / 2) Alexander I / 3) Peter III
+kunc-0163 [Västindien] Vilken dansk kungs drottning har gett namn åt Charlotte Amalie, huvudstad på Amerikanska Jungfruöarna? | 0) Kristian IV / 1) Fredrik III / 2) Fredrik IV / 3) Kristian V
+kunc-0164 [Holländsk drottning] Från vilket land kom Karl XV:s drottning Lovisa? | 0) Nederländerna / 1) Preussen / 2) Danmark / 3) Belgien
+kunc-0165 [Officiellt residens] Vilket slott är den svenske monarkens officiella residens? | 0) Stockholms slott / 1) Drottningholms slott / 2) Haga slott / 3) Ulriksdals slott
+kunc-0166 [Nya slottet] Vilket kungapar flyttade 1754 som första in i det nya Stockholms slott? | 0) Fredrik I och Ulrika Eleonora / 1) Gustav III och Sofia Magdalena / 2) Karl XI och Ulrika Eleonora / 3) Adolf Fredrik och Lovisa Ulrika
+kunc-0167 [Tronens sal] I vilken sal på Stockholms slott står den silvertron som används vid trontillträden? | 0) Vita havet / 1) Karl XI:s galleri / 2) Bernadottebiblioteket / 3) Rikssalen
+kunc-0168 [Klostret i Vadstena] Vilken kung gav tillsammans med drottning Blanka en stor donation till ett nytt kloster i Vadstena? | 0) Albrekt av Mecklenburg / 1) Magnus Eriksson / 2) Håkan Magnusson / 3) Birger Magnusson
+kunc-0169 [Kejsarens syster] Vilken tysk-romersk kejsare var bror till Kristian II:s drottning Elisabet? | 0) Karl V / 1) Maximilian I / 2) Rudolf II / 3) Fredrik III
+kunc-0170 [Trettioåriga kriget] Vilken dansk kung led ett stort nederlag mot Tilly vid Lutter am Barenberge 1626? | 0) Fredrik II / 1) Kristian III / 2) Fredrik III / 3) Kristian IV
+kunc-0171 [Rysk storfurstinna] Vilken rysk storfurstinna gifte sig med Sveriges prins Wilhelm 1908? | 0) Olga Nikolajevna / 1) Tatiana Nikolajevna / 2) Maria Pavlovna / 3) Xenia Aleksandrovna
+kunc-0172 [Tronföljare] Vilken titel bär ofta en monarks barn som är tronföljare? | 0) Arvprins eller arvprinsessa / 1) Hertig eller hertiginna / 2) Infant eller infanta / 3) Kronprins eller kronprinsessa
+kunc-0173 [Pommerns son] I vilket nuvarande land föddes och dog unionskungen Erik av Pommern? | 0) Tyskland / 1) Danmark / 2) Polen / 3) Litauen
+kunc-0174 [Ockupationen] Vem var Danmarks kung under den tyska ockupationen 1940–1945? | 0) Kristian X / 1) Fredrik IX / 2) Fredrik VIII / 3) Kristian IX
+kunc-0175 [Napoleons bror] Vem var gift med Désirée Clarys syster Julie och blev senare kung av Neapel och Spanien? | 0) Joseph Bonaparte / 1) Louis Bonaparte / 2) Jérôme Bonaparte / 3) Lucien Bonaparte
+kunc-0176 [Född i Paris] I vilken stad föddes den svenske kungen Oscar I år 1799? | 0) Paris / 1) Pau / 2) Stockholm / 3) Marseille
+kunc-0177 [Oldenburgarna] Vilken dansk kung räknas som stamfader för det oldenburgska kungahuset? | 0) Kristian II / 1) Hans / 2) Kristian I / 3) Fredrik I
+kunc-0178 [Unionsdrottningen] Hur titulerades unionsdrottningen Margareta som regent? | 0) Nordens drottning och moder / 1) Unionens höga beskyddarinna / 2) Rikets förmyndare och herre / 3) Rikets fullmäktiga fru och rätta husbonde
+kunc-0179 [Reformationen] Under vilken kung inleddes reformationen i Sverige? | 0) Erik XIV / 1) Johan III / 2) Gustav II Adolf / 3) Gustav Vasa
+kunc-0180 [Gatunamn] Vilken drottning hyllades med namnet Drottninggatan i Stockholm på 1630-talet? | 0) Maria Eleonora / 1) Katarina Jagellonica / 2) Kristina / 3) Hedvig Eleonora
+kunc-0181 [Fångenskap] På vilket danskt slott dog den avsatte Kristian II år 1559? | 0) Sønderborgs slott / 1) Kronborg / 2) Kalundborgs slott / 3) Koldinghus
+kunc-0182 [Kungliga namn] Vilken kung var farfar till Gustav II Adolf? | 0) Johan III / 1) Erik XIV / 2) Gustav Vasa / 3) Karl X Gustav
+kunc-0183 [Omyndig kung] Vad kallas en regering som styr när monarken ännu är för ung för att regera själv? | 0) Interimsregering / 1) Förmyndarregering / 2) Expeditionsregering / 3) Samlingsregering
+kunc-0184 [Drottningens sista vinter] I vilken stad dog Sveriges drottning Victoria av Baden år 1930? | 0) Karlsruhe / 1) Stockholm / 2) Rom / 3) Nice
+kunc-0185 [Hessisk kung] Vilket tyskt lantgrevskap regerade Sveriges kung Fredrik I över från 1730? | 0) Hessen-Darmstadt / 1) Hessen-Kassel / 2) Holstein-Gottorp / 3) Baden-Durlach
+kunc-0186 [Furstbiskopen] Vilket furstbiskopsdöme styrde Adolf Fredrik innan han blev Sveriges kung? | 0) Lübeck / 1) Bremen / 2) Münster / 3) Osnabrück
+kunc-0187 [Plogskatten] Vad ska den danske kungen Erik Plogpenning ha fått sitt tillnamn av? | 0) En skatt på plogar / 1) Ett nytt silvermynt / 2) En jordreform / 3) Ett bondeuppror
+kunc-0188 [Stadsgrundare] Vilken norsk stad ska Olav Kyrre enligt Snorre ha grundat? | 0) Oslo / 1) Bergen / 2) Stavanger / 3) Tønsberg
+kunc-0189 [Gripsholm] Vilken kung började bygga dagens Gripsholms slott 1537? | 0) Erik XIV / 1) Johan III / 2) Gustav Vasa / 3) Karl IX
+kunc-0190 [Dansk prinsessa] Från vilket land kom Gustav III:s drottning Sofia Magdalena? | 0) Preussen / 1) Holstein / 2) Danmark / 3) Hessen
+kunc-0191 [Antika skatter] Från vilket land köpte Gustav III mycket av den antika skulptur som i dag visas i hans antikmuseum? | 0) Grekland / 1) Egypten / 2) Frankrike / 3) Italien
+kunc-0192 [Drottningens kupp] Vilken drottning planerade på 1750-talet en statskupp för att införa kungligt envälde? | 0) Ulrika Eleonora / 1) Hedvig Eleonora / 2) Sofia Magdalena / 3) Lovisa Ulrika
+kunc-0193 [Hovets musiker] Vilken orkester har sitt ursprung i hovmusikerna hos Gustav Vasa 1526? | 0) Kungliga Hovkapellet / 1) Kungliga Filharmonikerna / 2) Göteborgs Symfoniker / 3) Sveriges Radios symfoniorkester
+kunc-0194 [Grundlagen] Vilken grundlag avskaffade begreppet Kunglig Majestät som beteckning för regeringsmakten? | 0) 1809 års regeringsform / 1) 1866 års riksdagsordning / 2) 1974 års regeringsform / 3) 1772 års regeringsform
+kunc-0195 [Kungamodern] Vem var mor till Gustav II Adolf? | 0) Kristina av Holstein-Gottorp / 1) Katarina Stenbock / 2) Maria Eleonora av Brandenburg / 3) Gunilla Bielke
+kunc-0196 [Två unionskungar] Vilken drottning var gift med två unionskungar i rad, Kristofer av Bayern och Kristian I? | 0) Filippa av England / 1) Margareta Valdemarsdotter / 2) Dorotea av Brandenburg / 3) Kristina av Sachsen
+kunc-0197 [Slottsplatsen] Vilken dansk kungs ryttarstaty står på gården mellan palatsen på Amalienborg? | 0) Kristian IV / 1) Kristian IX / 2) Fredrik V / 3) Fredrik VII
+kunc-0198 [Johans drottning] Vilken adelsdam blev Johan III:s andra drottning 1585? | 0) Karin Månsdotter / 1) Gunilla Bielke / 2) Ebba Brahe / 3) Katarina Stenbock
+kunc-0199 [Kungafäder] Vilken kung var far till Gustav III? | 0) Fredrik I / 1) Karl XII / 2) Adolf Fredrik / 3) Karl XIII
+kunc-0200 [Kungabröder] Vilken av Gustav III:s bröder blev själv kung 1809? | 0) Fredrik Adolf / 1) Karl XIV Johan / 2) Adolf Fredrik / 3) Karl XIII
+kunc-0201 [Vasakröning] Vilket år kröntes Gustav Vasa i Uppsala domkyrka? | 0) 1528 / 1) 1523 / 2) 1521 / 3) 1544
+kunc-0202 [Blodbadet] Vad hette Gustav Vasas far, som avrättades i Stockholms blodbad? | 0) Erik Johansson / 1) Johan Kristiernsson / 2) Sten Kristiernsson / 3) Erik Abrahamsson
+kunc-0203 [Katolsk drottning] Vilken tro behöll Oscar I:s drottning Josefina? | 0) Den katolska / 1) Den lutherska / 2) Den ortodoxa / 3) Den reformerta
+kunc-0204 [Unionsdrottningen] Vem var far till unionsdrottningen Margareta? | 0) Magnus Eriksson / 1) Kristofer II / 2) Valdemar Atterdag / 3) Erik Menved
+kunc-0205 [Karl XII:s ritt] Till vilken stad i Svenska Pommern kom Karl XII i november 1714, förklädd till kurir? | 0) Wismar / 1) Stettin / 2) Stralsund / 3) Greifswald
+kunc-0206 [Kunglig sarkofag] Av vilken bergart är Karl XIV Johans sarkofag gjord? | 0) Porfyr / 1) Granit / 2) Marmor / 3) Diabas
+kunc-0207 [Kunglig titel] Vad betyder det latinska ord som titeln majestät kommer av? | 0) Storhet / 1) Helighet / 2) Härskare / 3) Krona
+kunc-0208 [Danskt sommarslott] Vilket danskt slott används som kungafamiljens sommarresidens och liknas vid svenska Solliden? | 0) Frederiksborg / 1) Kronborg / 2) Egeskov / 3) Marselisborg
+kunc-0209 [Norsk orden] Vilken unionskung instiftade den norska Sankt Olavs orden 1847? | 0) Karl XIV Johan / 1) Oscar I / 2) Karl XV / 3) Oscar II
+kunc-0210 [Norska kronjuveler] I vilken stad visas Norges riksregalier? | 0) Trondheim / 1) Oslo / 2) Bergen / 3) Stavanger
+kunc-0211 [Danskt envälde] Vilket år infördes enväldet i Danmark? | 0) 1660 / 1) 1536 / 2) 1714 / 3) 1849
+kunc-0212 [Kungaskeppet] Vilken brittisk flygplanstillverkare ägde lustjakten som blev Norges kungaskepp Norge? | 0) Geoffrey de Havilland / 1) Frederick Handley Page / 2) A.V. Roe / 3) Thomas Sopwith
+kunc-0213 [Vald kung] Vad kallas en monarki där monarken väljs i stället för att ärva tronen? | 0) Valmonarki / 1) Arvmonarki / 2) Konstitutionell monarki / 3) Absolut monarki
+kunc-0214 [Kunglig änka] Vad kallas en avliden kungs efterlevande drottning? | 0) Kronprinsessa / 1) Änkedrottning / 2) Prinsgemål / 3) Arvprinsessa
+kunc-0215 [Kungens tal] Vad kallas ett tal som en monark läser upp vid öppnandet av en lagstiftande församling? | 0) Kröningstal / 1) Hyllningstal / 2) Riksdagstal / 3) Trontal
+kunc-0216 [Drottningens akademi] Vilken akademi instiftade drottning Lovisa Ulrika år 1753? | 0) Svenska Akademien / 1) Vetenskapsakademien / 2) Vitterhetsakademien / 3) Musikaliska akademien
+kunc-0217 [Teaterkungen] Vilken teater grundade Gustav III år 1788? | 0) Kungliga Operan / 1) Dramaten / 2) Drottningholms slottsteater / 3) Södra Teatern
+kunc-0218 [Rikets domstol] Vilken domstol inrättades 1614 på initiativ av Axel Oxenstierna? | 0) Svea hovrätt / 1) Högsta domstolen / 2) Göta hovrätt / 3) Justitiekanslern
+kunc-0219 [Prinsens rörelse] Vilken rörelse var arvprins Gustaf Adolf (1906–1947) förste ordförande för i Sverige? | 0) Nykterhetsrörelsen / 1) Folkdansrörelsen / 2) Scoutrörelsen / 3) Friluftsfrämjandet
+kunc-0220 [Drottningens förebild] Vilken brittisk sjuksköterskepionjär inspirerade drottning Sophia när hon grundade Sophiahemmet? | 0) Edith Cavell / 1) Mary Seacole / 2) Florence Nightingale / 3) Clara Barton
+kunc-0221 [Prinsessan från Wales] I vilket land föddes prinsessan Lilian, hertiginna av Halland? | 0) Wales / 1) Skottland / 2) Irland / 3) England
+kunc-0222 [Danska kungar] Vilken dansk kung regerade från 1947 till sin död 1972? | 0) Kristian X / 1) Fredrik VIII / 2) Kristian IX / 3) Fredrik IX
+kunc-0223 [Hertigtitel] Vilket landskap var Gustaf VI Adolf hertig av? | 0) Uppland / 1) Dalarna / 2) Skåne / 3) Halland
+kunc-0224 [Pandemin 1918] Vilken epidemi drabbade drottning Victorias yngste son prins Erik, som dog 1918? | 0) Kolera / 1) Tuberkulos / 2) Spanska sjukan / 3) Smittkoppor
+kunc-0225 [Kungamoder] Vem var mor till Danmarks kung Fredrik VI? | 0) Juliane Marie / 1) Caroline Mathilde / 2) Louise av Storbritannien / 3) Sofia Magdalena
+kunc-0226 [Kungen och fängelserna] Inom vilket område gav Oscar I år 1840 ut en uppmärksammad skrift? | 0) Skolväsende / 1) Kriminalvård / 2) Järnvägsbyggande / 3) Fattigvård
+kunc-0227 [Kungens man] Vilken av Erik XIV:s närmaste män dömdes till döden av rådet under kungens sjukdom? | 0) Nils Sture / 1) Per Brahe / 2) Jöran Persson / 3) Klas Fleming
+kunc-0228 [Svenska kungar] Vilken svensk kung regerade 1859–1872? | 0) Oscar I / 1) Oscar II / 2) Karl XIV Johan / 3) Karl XV
+kunc-0229 [Mälarens kungsgård] På vilken ö i Mälaren ligger ruinen av kungsgården Alsnö hus? | 0) Selaön / 1) Adelsö / 2) Lovön / 3) Björkö
+kunc-0230 [Två kronor] Vilken norsk kung var även kung av Danmark 1042–1047? | 0) Harald Hårdråde / 1) Magnus den gode / 2) Olav Kyrre / 3) Magnus Barfot
+kunc-0231 [Halvbröder] Vilken norsk kung var halvbror till Harald Hårdråde? | 0) Olav Tryggvason / 1) Håkon den gode / 2) Olav den helige / 3) Magnus Barfot
+kunc-0232 [Förmyndarregent] Vem var regent som förmyndare för den unge Karl XI från 1660? | 0) Hedvig Eleonora / 1) Maria Eleonora / 2) Ulrika Eleonora / 3) Kristina
+kunc-0233 [Karolinsk armé] Vilket system för arméns försörjning införde Karl XI i sin yngre form 1682? | 0) Reduktionen / 1) Indelningsverket / 2) Ståndsriksdagen / 3) Mantalspengen
+kunc-0234 [Skotsk drottning] Vilken skotsk kung gifte sig 1469 med Kristian I:s dotter Margareta? | 0) Jakob III / 1) Jakob II / 2) Jakob IV / 3) Robert III
+kunc-0235 [Polsk prinsessa] Vilken polsk kung var bror till Johan III:s drottning Katarina Jagellonica? | 0) Sigismund II August / 1) Stefan Batory / 2) Sigismund I / 3) Henrik av Valois
+kunc-0236 [Gisslan] Vart fördes den unge Gustav Eriksson (Vasa) som gisslan av Kristian II? | 0) Till Norge / 1) Till England / 2) Till Polen / 3) Till Danmark
+kunc-0237 [Frihamnen] Vilken stad i Bohuslän gjorde Gustav III till frihamn? | 0) Strömstad / 1) Lysekil / 2) Uddevalla / 3) Marstrand
+kunc-0238 [Ölands slott] Vilken villa på Capri var förebild för slottet Solliden på Öland? | 0) Villa Jovis / 1) Villa Lysis / 2) Villa Malaparte / 3) San Michele
+kunc-0239 [Kronprinsessans klubb] Vilken sport spelade damklubben Kronprinsessans Hockeyklubb, som kronprinsessan Margareta drev? | 0) Ishockey / 1) Landhockey / 2) Innebandy / 3) Bandy
+kunc-0240 [Vasas födelse] Vilket år föddes Gustav Vasa troligen? | 0) 1476 / 1) 1496 / 2) 1506 / 3) 1515
+kunc-0241 [Gravgåtan] Vad meddelades 2011 efter undersökningen av skeletten i den förmodade graven efter Magnus Ladulås? | 0) Att han hade förgiftats / 1) Att det inte var hans familj / 2) Att han var ovanligt lång / 3) Att graven var tom
+kunc-0242 [Drottningens krets] Vilken berömd botaniker hörde till de lärda som drottning Lovisa Ulrika samlade i sitt bibliotek på Drottningholm? | 0) Carl von Linné / 1) Anders Celsius / 2) Emanuel Swedenborg / 3) Carl Wilhelm Scheele
+kunc-0243 [Kunglig donation] Vilket universitet fick 1624 en stor donation av gårdar från Gustav II Adolf? | 0) Lunds universitet / 1) Uppsala universitet / 2) Åbo akademi / 3) Dorpats universitet
+kunc-0244 [Bröllopssalen] Vilken norsk kung lät uppföra Håkonshallen till sin sons bröllop? | 0) Håkon V Magnusson / 1) Håkon den gode / 2) Håkan Magnusson / 3) Håkon Håkonsson
+kunc-0245 [Hertiginnan] Vilket landskap var prinsessan Lilian hertiginna av? | 0) Skåne / 1) Värmland / 2) Halland / 3) Dalarna
+kunc-0246 [Drottningens hus] Från vilket hertighus kom Karl X Gustavs drottning Hedvig Eleonora? | 0) Hessen-Kassel / 1) Holstein-Gottorp / 2) Sachsen-Lauenburg / 3) Mecklenburg
+kunc-0247 [Norge förloras] Vilken dansk kung var också Norges kung fram till 1814? | 0) Kristian VII / 1) Kristian VI / 2) Fredrik VI / 3) Fredrik VII
+kunc-0248 [Kungens födelse] På vilket slott föddes Karl X Gustav 1622? | 0) Tre Kronor / 1) Nyköpingshus / 2) Gripsholm / 3) Kalmar slott
+kunc-0249 [Ny tro] Vilken religion vann stor mark i Norge under Olav Tryggvasons regeringstid? | 0) Kristendomen / 1) Islam / 2) Judendomen / 3) Asatron
+kunc-0250 [Född i Italien] I vilken stad föddes Oscar I:s drottning Josefina år 1807? | 0) Paris / 1) München / 2) Venedig / 3) Milano

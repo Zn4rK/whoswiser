@@ -1,0 +1,250 @@
+geoc-0001 [Stora sjöarna] Vilken av Nordamerikas stora sjöar är den enda som inte gränsar till Kanada? | 0) Huronsjön / 1) Eriesjön / 2) Michigansjön / 3) Ontariosjön
+geoc-0002 [Stora sjöarna] Vilken av Nordamerikas stora sjöar är minst till ytan? | 0) Ontariosjön / 1) Eriesjön / 2) Huronsjön / 3) Michigansjön
+geoc-0003 [Floder i Nordamerika] Mellan vilka två sjöar flyter Niagarafloden? | 0) Huronsjön och Eriesjön / 1) Övre sjön och Huronsjön / 2) Eriesjön och Ontariosjön / 3) Michigansjön och Huronsjön
+geoc-0004 [Långa floder] I vilken delstat rinner Mississippifloden upp? | 0) Minnesota / 1) Wisconsin / 2) Iowa / 3) Illinois
+geoc-0005 [Långa floder] Vilken flod bildar tillsammans med Mississippi världens fjärde längsta flodsystem? | 0) Ohiofloden / 1) Missourifloden / 2) Arkansasfloden / 3) Coloradofloden
+geoc-0006 [Långa floder] Var mynnar Mississippifloden? | 0) I Karibiska havet / 1) I Sargassohavet / 2) I Floridasundet / 3) I Mexikanska golfen
+geoc-0007 [Gränsfloder] Vilken flod bildar en lång del av gränsen mellan USA och Mexiko? | 0) Rio Grande / 1) Coloradofloden / 2) Pecosfloden / 3) Red River
+geoc-0008 [Huvudstadens flod] Vid vilken flod ligger Washington, D.C.? | 0) Hudsonfloden / 1) Delawarefloden / 2) Susquehanna / 3) Potomac
+geoc-0009 [Där floder möts] Vilken flod bildas i Pittsburgh när Allegheny och Monongahela flyter samman? | 0) Delawarefloden / 1) Ohiofloden / 2) Tennesseefloden / 3) Susquehanna
+geoc-0010 [Namn på floder] Vilken flod i nordvästra USA har fått sitt namn efter ett fartyg? | 0) Yukonfloden / 1) Fraserfloden / 2) Sacramentofloden / 3) Columbiafloden
+geoc-0011 [Höga toppar] Vilket är det högsta berget i USA utanför Alaska och Hawaii? | 0) Mount Whitney / 1) Mount Rainier / 2) Mount Elbert / 3) Mount Shasta
+geoc-0012 [Vulkaner i USA] Vilken vulkan är den högsta toppen i Kaskadbergen? | 0) Mount Hood / 1) Mount Shasta / 2) Mount Baker / 3) Mount Rainier
+geoc-0013 [Salta sjöar] I vilken delstat ligger Stora Saltsjön? | 0) Nevada / 1) Idaho / 2) Wyoming / 3) Utah
+geoc-0014 [Sjöar i USA] Mellan vilka två delstater ligger Tahoesjön? | 0) Oregon och Kalifornien / 1) Kalifornien och Nevada / 2) Nevada och Utah / 3) Arizona och Nevada
+geoc-0015 [Djupa sjöar] Vilken sjö räknas som USA:s djupaste insjö? | 0) Tahoesjön / 1) Övre sjön / 2) Crater Lake / 3) Michigansjön
+geoc-0016 [Vikar i USA] Vilken vik, omgiven av Maryland och Virginia, är USA:s största estuarium? | 0) Chesapeake Bay / 1) Delaware Bay / 2) Massachusetts Bay / 3) Long Island Sound
+geoc-0017 [Halvöar] Vilken långsmal halvö i Massachusetts skiljs från fastlandet av en kanal? | 0) Cape Ann / 1) Cape May / 2) Cape Cod / 3) Cape Hatteras
+geoc-0018 [Fyra hörn] Vid Four Corners möts Arizona, Colorado, Utah och vilken fjärde delstat? | 0) Nevada / 1) Wyoming / 2) Texas / 3) New Mexico
+geoc-0019 [Delstater] Vilken delstat består av två halvöar, kallade den övre och den nedre? | 0) Wisconsin / 1) Michigan / 2) Minnesota / 3) Maine
+geoc-0020 [Städer i USA] Vilken är den största staden i delstaten Nevada? | 0) Las Vegas / 1) Reno / 2) Carson City / 3) Henderson
+geoc-0021 [Fängelseön] Vid vilken stad ligger den gamla fängelseön Alcatraz? | 0) Los Angeles / 1) Seattle / 2) San Diego / 3) San Francisco
+geoc-0022 [Längst söderut] I vilken stad på Florida Keys står monumentet Southernmost Point, vid det kontinentala USA:s sydspets? | 0) Key Largo / 1) Key West / 2) Marathon / 3) Miami Beach
+geoc-0023 [Ensam granne] Vilken är den enda delstaten i USA som gränsar till bara en annan delstat? | 0) Vermont / 1) Rhode Island / 2) Delaware / 3) Maine
+geoc-0024 [Längst norrut] Vad hette Utqiaġvik, USA:s nordligaste ort, fram till 2016? | 0) Nome / 1) Barrow / 2) Kotzebue / 3) Prudhoe Bay
+geoc-0025 [Ökedjor] Vilken ökedja med över 200 öar sträcker sig från Alaska mot Kamtjatka? | 0) Aleuterna / 1) Kurilerna / 2) Kommendörsöarna / 3) Pribilovöarna
+geoc-0026 [Huvudstadens läge] På gränsen mellan vilka två delstater beslöts 1790 att USA:s huvudstad skulle ligga? | 0) Pennsylvania och Maryland / 1) Virginia och North Carolina / 2) Maryland och Virginia / 3) Delaware och Maryland
+geoc-0027 [Konstgjorda sjöar] Vilken konstgjord sjö skapades när Hooverdammen byggdes? | 0) Lake Powell / 1) Lake Mead / 2) Tahoesjön / 3) Saltonsjön
+geoc-0028 [New Yorks öar] På vilken ö i New Yorks hamn står Frihetsgudinnan? | 0) Ellis Island / 1) Governors Island / 2) Liberty Island / 3) Staten Island
+geoc-0029 [New Yorks öar] Vilken flod begränsar Manhattan i väster? | 0) Hudsonfloden / 1) East River / 2) Harlem River / 3) Delawarefloden
+geoc-0030 [New Yorks öar] Vilka två av New Yorks stadsdelar ligger på Long Island? | 0) Bronx och Queens / 1) Brooklyn och Staten Island / 2) Queens och Brooklyn / 3) Manhattan och Bronx
+geoc-0031 [Smala vatten] Vilket sund skiljer USA från Kuba? | 0) Yucatánkanalen / 1) Windwardpassagen / 2) Monapassagen / 3) Floridasundet
+geoc-0032 [Vid vattnet] Vid vilken havsvik ligger Seattle? | 0) Georgiasundet / 1) Monterey Bay / 2) Humboldtbukten / 3) Pugetsundet
+geoc-0033 [Floder i Kanada] Vid vilken flod ligger både Montréal och staden Québec? | 0) Ottawafloden / 1) Saguenayfloden / 2) Hudsonfloden / 3) Saint Lawrencefloden
+geoc-0034 [Kanada] Hur många provinser har Kanada? | 0) Åtta / 1) Tolv / 2) Tio / 3) Tretton
+geoc-0035 [Kanada] Vilken är Kanadas till ytan och folkmängden minsta provins? | 0) Nova Scotia / 1) Prince Edward Island / 2) New Brunswick / 3) Newfoundland och Labrador
+geoc-0036 [Kanada] Vilket kanadensiskt territorium bildades 1999 genom att Nordvästterritorierna delades? | 0) Yukon / 1) Nunavut / 2) Labrador / 3) Manitoba
+geoc-0037 [Stora öar] Vilken ö i Nunavut är världens femte största? | 0) Ellesmereön / 1) Victoriaön / 2) Baffinön / 3) Newfoundland
+geoc-0038 [Långa floder] Vilken är Kanadas längsta flod? | 0) Mackenziefloden / 1) Fraserfloden / 2) Saint Lawrencefloden / 3) Nelsonfloden
+geoc-0039 [Kanadas sjöar] Vilken är Kanadas största sjö, om man räknar sjöar som ligger helt inom landet? | 0) Stora Slavsjön / 1) Stora Björnsjön / 2) Winnipegsjön / 3) Athabascasjön
+geoc-0040 [Höga toppar] Vilket är Kanadas högsta berg? | 0) Mount Robson / 1) Mount Saint Elias / 2) Mount Columbia / 3) Mount Logan
+geoc-0041 [Stora öar] Vilken är den största ön på Nordamerikas västkust? | 0) Kodiak / 1) Haida Gwaii / 2) Baranofön / 3) Vancouverön
+geoc-0042 [Två språk] Vilken är den enda officiellt tvåspråkiga provinsen i Kanada? | 0) Québec / 1) Ontario / 2) New Brunswick / 3) Nova Scotia
+geoc-0043 [Halvöar] Vilken provins delar Labradorhalvön med Newfoundland och Labrador? | 0) Ontario / 1) Québec / 2) Nova Scotia / 3) New Brunswick
+geoc-0044 [Arktiska hav] Vilket randhav i Norra ishavet ligger norr om Alaska och nordvästra Kanada? | 0) Baffinbukten / 1) Östsibiriska havet / 2) Beauforthavet / 3) Labradorhavet
+geoc-0045 [Långa gränser] Vilka två länder delar världens längsta gräns mellan två stater? | 0) Ryssland och Kazakstan / 1) Chile och Argentina / 2) Ryssland och Kina / 3) Kanada och USA
+geoc-0046 [Namn på städer] Vilken kanadensisk storstad har fått sitt namn efter en stor sjö drygt fem mil norr om staden? | 0) Winnipeg / 1) Regina / 2) Edmonton / 3) Saskatoon
+geoc-0047 [Långa floder] I vilket hav mynnar Yukonfloden? | 0) Beauforthavet / 1) Alaskaviken / 2) Berings hav / 3) Tjuktjerhavet
+geoc-0048 [Mexikos kust] Vilken havsvik skiljer halvön Baja California från Mexikos fastland? | 0) Californiaviken / 1) Campechebukten / 2) Tehuantepecviken / 3) Mexikanska golfen
+geoc-0049 [Mexikos kust] Efter vilken spansk conquistador uppkallades Californiaviken år 1539? | 0) Francisco Pizarro / 1) Hernando de Soto / 2) Hernán Cortés / 3) Vasco Núñez de Balboa
+geoc-0050 [Höga toppar] Vilket är Mexikos högsta berg? | 0) Popocatépetl / 1) Iztaccíhuatl / 2) Nevado de Toluca / 3) Pico de Orizaba
+geoc-0051 [Vulkannamn] Vad betyder namnet på vulkanen Popocatépetl på nahuatl? | 0) Det rykande berget / 1) Stjärnberget / 2) Den vita kvinnan / 3) Ormens berg
+geoc-0052 [Aztekernas sjö] I vilken sjö låg den ö där aztekerna byggde sin huvudstad? | 0) Chapalasjön / 1) Pátzcuarosjön / 2) Texcocosjön / 3) Titicacasjön
+geoc-0053 [Smala näs] Vilket näs är Mexikos smalaste del mellan Mexikanska golfen och Stilla havet? | 0) Panamanäset / 1) Rivasnäset / 2) Dariénnäset / 3) Tehuantepecnäset
+geoc-0054 [Yucatán] Vilken halvö skiljer Karibiska havet från Mexikanska golfen? | 0) Floridahalvön / 1) Baja California / 2) Yucatánhalvön / 3) Nicoyahalvön
+geoc-0055 [Yucatán] Vilken är den största staden på Yucatánhalvön? | 0) Cancún / 1) Campeche / 2) Mérida / 3) Chetumal
+geoc-0056 [Svalornas ö] Vilken mexikansk ö i Karibiska havet har ett namn som på mayaspråk betyder svalornas ö? | 0) Isla Mujeres / 1) Holbox / 2) Cozumel / 3) Isla del Carmen
+geoc-0057 [Gränsstäder] Vilken mexikansk stad ligger på andra sidan gränsen från El Paso i Texas? | 0) Nuevo Laredo / 1) Mexicali / 2) Ciudad Juárez / 3) Matamoros
+geoc-0058 [Gränsstäder] Vilken mexikansk stad bildar ett gränsöverskridande storstadsområde med San Diego? | 0) Mexicali / 1) Ensenada / 2) Hermosillo / 3) Tijuana
+geoc-0059 [Kanjoner] I vilken mexikansk delstat ligger kanjonområdet Barranca del Cobre? | 0) Chihuahua / 1) Sonora / 2) Durango / 3) Sinaloa
+geoc-0060 [Mexiko] I hur många delstater är Mexiko indelat? | 0) 27 / 1) 34 / 2) 31 / 3) 38
+geoc-0061 [Centralamerika] Vilket land i Centralamerika hette tidigare Brittiska Honduras? | 0) Honduras / 1) Guatemala / 2) Nicaragua / 3) Belize
+geoc-0062 [Centralamerika] Vilket är det enda landet i Centralamerika som saknar kust mot Karibiska havet? | 0) Guatemala / 1) El Salvador / 2) Costa Rica / 3) Honduras
+geoc-0063 [Centralamerikas sjöar] Vilken är Centralamerikas största sjö? | 0) Atitlánsjön / 1) Managuasjön / 2) Gatúnsjön / 3) Nicaraguasjön
+geoc-0064 [Vulkanöar] Vilken ö i Nicaraguasjön består av två vulkaner förenade av en landtunga? | 0) Zapatera / 1) Ometepe / 2) Solentiname / 3) Coiba
+geoc-0065 [Karibiska kuster] I vilka två länder ligger kustslätten Mosquitokusten vid Karibiska havet? | 0) Guatemala och Belize / 1) Costa Rica och Panama / 2) Honduras och Guatemala / 3) Nicaragua och Honduras
+geoc-0066 [Vulkansjöar] I vilket land ligger den vulkaniska sjön Atitlán? | 0) Guatemala / 1) Nicaragua / 2) El Salvador / 3) Costa Rica
+geoc-0067 [Panama] Vilken hamnstad vid Karibiska havet grundades 1850 som slutstation för Panamajärnvägen? | 0) Panama City / 1) Portobelo / 2) David / 3) Colón
+geoc-0068 [Karibiska öar] Till vilket land hör ön Roatán i Karibiska havet? | 0) Belize / 1) Guatemala / 2) Nicaragua / 3) Honduras
+geoc-0069 [Västindien] Vilken är den näst största ön i Västindien, efter Kuba? | 0) Jamaica / 1) Hispaniola / 2) Puerto Rico / 3) Trinidad
+geoc-0070 [Västindiens berg] Vad heter Hispaniolas högsta topp? | 0) Blue Mountain Peak / 1) Pico Duarte / 2) Pico Turquino / 3) Mont Pelée
+geoc-0071 [Karibiska öar] Utanför vilket lands kust ligger ABC-öarna Aruba, Bonaire och Curaçao? | 0) Venezuela / 1) Colombia / 2) Guyana / 3) Surinam
+geoc-0072 [Karibiska öar] Vilken ö är Västindiens sydligaste och ligger bara 11 kilometer från Venezuelas kust? | 0) Tobago / 1) Trinidad / 2) Grenada / 3) Curaçao
+geoc-0073 [Delade öar] Vilken karibisk ö har sedan 1648 varit delad mellan Frankrike och Nederländerna? | 0) Saint-Barthélemy / 1) Saint Martin / 2) Sint Eustatius / 3) Guadeloupe
+geoc-0074 [Vulkanöar] Vilken brittisk ö i Karibien fick sin huvudstad Plymouth förstörd av ett vulkanutbrott som började 1995? | 0) Saint Vincent / 1) Dominica / 2) Montserrat / 3) Anguilla
+geoc-0075 [Franska Västindien] Vilket franskt departement i Västindien har Basse-Terre som huvudort och Pointe-à-Pitre som största stad? | 0) Martinique / 1) Saint-Barthélemy / 2) Guadeloupe / 3) Saint-Martin
+geoc-0076 [Karibiska havet] Vad heter Karibiska havets djupaste del? | 0) Puerto Ricograven / 1) Caymangraven / 2) Venezuelabäckenet / 3) Colombiabäckenet
+geoc-0077 [Namn på hav] Efter vilket folk har Karibiska havet fått sitt namn? | 0) Taínofolket / 1) Arawakerna / 2) Kariberna / 3) Mayafolket
+geoc-0078 [Kubas öar] Vilken är Kubas näst största ö? | 0) Cayo Coco / 1) Isla de la Juventud / 2) Cayo Largo / 3) Cayo Romano
+geoc-0079 [Jamaica] Vilken bergskedja ligger i den östra delen av Jamaica? | 0) Sierra Maestra / 1) Blue Mountains / 2) Cordillera Central / 3) Massif de la Hotte
+geoc-0080 [Bahamas] Vilken är den till ytan största ön i Bahamas? | 0) Grand Bahama / 1) Great Abaco / 2) New Providence / 3) Andros
+geoc-0081 [Små länder] Vilket är det till ytan minsta självständiga landet i Amerika? | 0) Grenada / 1) Antigua och Barbuda / 2) Saint Kitts och Nevis / 3) Dominica
+geoc-0082 [Längst österut] Vilken karibisk östat ligger i Atlanten, öster om de övriga karibiska öarna? | 0) Grenada / 1) Barbados / 2) Saint Lucia / 3) Antigua och Barbuda
+geoc-0083 [Danska öar] Från vilket land köpte USA de öar som 1917 döptes om till Amerikanska Jungfruöarna? | 0) Nederländerna / 1) Spanien / 2) Danmark / 3) Storbritannien
+geoc-0084 [Svenska spår] Efter vilken svensk kung är staden Gustavia i Västindien uppkallad? | 0) Gustav II Adolf / 1) Gustav Vasa / 2) Gustav IV Adolf / 3) Gustav III
+geoc-0085 [Franska Västindien] Vilket land hör Martinique till? | 0) Nederländerna / 1) Storbritannien / 2) Spanien / 3) Frankrike
+geoc-0086 [Västindiska öar] Inom vilket kungarike är Aruba ett av fyra autonoma länder? | 0) Nederländerna / 1) Storbritannien / 2) Danmark / 3) Spanien
+geoc-0087 [Karibiska öar] Vilket land är Puerto Rico ett självstyrande territorium under? | 0) USA / 1) Spanien / 2) Storbritannien / 3) Mexiko
+geoc-0088 [Malvinerna] Efter vilken fransk hamnstad har Falklandsöarnas spanska namn Islas Malvinas sitt ursprung? | 0) Brest / 1) Saint-Malo / 2) La Rochelle / 3) Le Havre
+geoc-0089 [Grönland] Till vilken världsdel hör Grönland naturgeografiskt? | 0) Europa / 1) Asien / 2) Antarktis / 3) Nordamerika
+geoc-0090 [Amazonas] I vilket land har Amazonfloden sin källa? | 0) Ecuador / 1) Bolivia / 2) Peru / 3) Colombia
+geoc-0091 [Amazonas] I vilket hav mynnar Amazonfloden? | 0) Stilla havet / 1) Atlanten / 2) Karibiska havet / 3) Indiska oceanen
+geoc-0092 [Amazonas] Vilken stad grundades 1669 där Rio Negro mynnar i Amazonfloden? | 0) Belém / 1) Iquitos / 2) Santarém / 3) Manaus
+geoc-0093 [Brasiliens grannar] Vilka två sydamerikanska länder gränsar inte till Brasilien? | 0) Chile och Bolivia / 1) Ecuador och Paraguay / 2) Uruguay och Ecuador / 3) Chile och Ecuador
+geoc-0094 [Vattenfall] På gränsen mellan vilka två länder ligger Iguazúfallen? | 0) Brasilien och Uruguay / 1) Argentina och Chile / 2) Bolivia och Brasilien / 3) Brasilien och Argentina
+geoc-0095 [Saltöknar] I vilket land ligger världens största saltöken, Salar de Uyuni? | 0) Bolivia / 1) Chile / 2) Peru / 3) Argentina
+geoc-0096 [Sydamerikas spets] Vad heter Sydamerikas sydligaste område, som i norr gränsar mot Pampas? | 0) Gran Chaco / 1) Patagonien / 2) Altiplano / 3) Mato Grosso
+geoc-0097 [Ökengåtor] I vilket land finns de stora markfigurerna Nascalinjerna? | 0) Chile / 1) Peru / 2) Bolivia / 3) Mexiko
+geoc-0098 [Hamnstäder] I vilket land ligger den karibiska hamnstaden Cartagena de Indias? | 0) Venezuela / 1) Spanien / 2) Panama / 3) Colombia
+geoc-0099 [Hamnstäder] I vilket land ligger hamnstaden Valparaíso? | 0) Peru / 1) Argentina / 2) Ecuador / 3) Chile
+geoc-0100 [Rio de Janeiro] I vilken stad reser sig berget Sockertoppen, Pão de Açúcar? | 0) São Paulo / 1) Rio de Janeiro / 2) Salvador / 3) Buenos Aires
+geoc-0101 [Rio de Janeiro] Vilken stad ligger mitt emot Rio de Janeiro vid inloppet till Guanabarabukten? | 0) Petrópolis / 1) Niterói / 2) Santos / 3) Campinas
+geoc-0102 [Brasiliens städer] Vilken är Brasiliens största stad? | 0) Rio de Janeiro / 1) Brasília / 2) Salvador / 3) São Paulo
+geoc-0103 [Anderna] Genom hur många länder sträcker sig Anderna? | 0) Fem / 1) Sju / 2) Nio / 3) Elva
+geoc-0104 [Längst från jordens mitt] Vilket bergs topp är den punkt på jordytan som ligger längst från jordens kärna? | 0) Chimborazo / 1) Mount Everest / 2) Aconcagua / 3) Kilimanjaro
+geoc-0105 [Bordsberg] På gränsen mellan vilka tre länder ligger bordsberget Roraima? | 0) Venezuela, Colombia och Brasilien / 1) Venezuela, Brasilien och Guyana / 2) Guyana, Surinam och Brasilien / 3) Venezuela, Guyana och Surinam
+geoc-0106 [Högplatån] Vilken är den största staden på högplatån Altiplano? | 0) Cusco / 1) La Paz / 2) Arequipa / 3) Sucre
+geoc-0107 [Gran Chaco] Vilken flod utgör Gran Chacos gräns i öster? | 0) Paranáfloden / 1) Paraguayfloden / 2) Uruguayfloden / 3) Pilcomayofloden
+geoc-0108 [Chiles öar] Vilken ö är den nordligaste i Chiles skärgård som sträcker sig ned till Kap Horn? | 0) Isla Navarino / 1) Chiloé / 2) Isla Wellington / 3) Isla Hoste
+geoc-0109 [Robinsons ö] Vilket land tillhör Juan Fernández-öarna, där förebilden till Robinson Crusoe levde ensam? | 0) Peru / 1) Ecuador / 2) Argentina / 3) Chile
+geoc-0110 [Sund] Vilket vatten skiljer Eldslandet från Antarktiska halvön? | 0) Magellans sund / 1) Beaglekanalen / 2) Drakes sund / 3) Bransfieldsundet
+geoc-0111 [Namn på platser] Varför fick ögruppen Eldslandet sitt namn? | 0) Efter ursprungsbefolkningens brasor / 1) Efter ständiga vulkanutbrott / 2) Efter de röda klipporna / 3) Efter blixtantända skogsbränder
+geoc-0112 [Silverfloden] Vilket stort flodmynningsområde mellan Uruguay och Argentina kallas på svenska Silverfloden? | 0) Río Paraná / 1) Río de la Plata / 2) Río Uruguay / 3) Río Negro
+geoc-0113 [Sjöar i Sydamerika] Vilken havsvik i Venezuela kallas ibland, oegentligt, Sydamerikas största sjö? | 0) Maracaibosjön / 1) Titicacasjön / 2) Valenciasjön / 3) Lagoa dos Patos
+geoc-0114 [Långa floder] Vilken är Sydamerikas näst längsta flod? | 0) Orinoco / 1) São Franciscofloden / 2) Paranáfloden / 3) Magdalenafloden
+geoc-0115 [Smeknamn] Vilken amerikansk stad kallas the Windy City? | 0) Chicago / 1) Boston / 2) Detroit / 3) Cleveland
+geoc-0116 [Smeknamn] Vilken amerikansk stad kallas the Big Easy? | 0) Memphis / 1) New Orleans / 2) Nashville / 3) Atlanta
+geoc-0117 [Delstater] Vilken är USA:s till ytan näst största delstat? | 0) Kalifornien / 1) Texas / 2) Montana / 3) New Mexico
+geoc-0118 [Texas] Vilken är den största staden i Texas? | 0) Dallas / 1) Houston / 2) San Antonio / 3) Austin
+geoc-0119 [Städer i USA] Vilken stad i Alaska är USA:s till ytan största stad? | 0) Anchorage / 1) Sitka / 2) Juneau / 3) Fairbanks
+geoc-0120 [Städer i USA] Vilken är den största staden i delstaten Washington? | 0) Spokane / 1) Tacoma / 2) Olympia / 3) Seattle
+geoc-0121 [Städer i USA] Vilken är Floridas största stad räknat inom stadsgränsen? | 0) Miami / 1) Jacksonville / 2) Tampa / 3) Orlando
+geoc-0122 [Kanadas städer] I vilken kanadensisk provins ligger Vancouver? | 0) British Columbia / 1) Alberta / 2) Ontario / 3) Manitoba
+geoc-0123 [Kanadas städer] Vilken är Kanadas största stad? | 0) Montréal / 1) Toronto / 2) Vancouver / 3) Ottawa
+geoc-0124 [Kanadas städer] Vilken är den största staden i provinsen Québec? | 0) Québec / 1) Laval / 2) Montréal / 3) Gatineau
+geoc-0125 [Badorter] Vid vilket hav ligger den mexikanska turistorten Acapulco? | 0) Karibiska havet / 1) Stilla havet / 2) Mexikanska golfen / 3) Atlanten
+geoc-0126 [Två kuster] Vilket sydamerikanskt land har kust mot både Karibiska havet och Stilla havet? | 0) Colombia / 1) Venezuela / 2) Ecuador / 3) Peru
+geoc-0127 [Små länder] Vilket är Sydamerikas till ytan minsta självständiga land? | 0) Uruguay / 1) Guyana / 2) Surinam / 3) Ecuador
+geoc-0128 [Bergskedjor] Vilken stor bergskedja i västra Nordamerika sträcker sig från södra USA upp i Kanada? | 0) Appalacherna / 1) Sierra Nevada / 2) Kaskadbergen / 3) Klippiga bergen
+geoc-0129 [Bergskedjor] Vilken bergskedja i östra Nordamerika sträcker sig från Newfoundland ner till Alabama? | 0) Klippiga bergen / 1) Adirondackbergen / 2) Ozarkbergen / 3) Appalacherna
+geoc-0130 [Nationalparker] I vilken delstat ligger nästan hela Yellowstone nationalpark? | 0) Wyoming / 1) Montana / 2) Idaho / 3) Colorado
+geoc-0131 [Världshaven] Vilket är det minsta av jordens världshav? | 0) Indiska oceanen / 1) Södra ishavet / 2) Atlanten / 3) Norra ishavet
+geoc-0132 [Världshaven] Vilket är jordens näst största världshav? | 0) Atlanten / 1) Indiska oceanen / 2) Norra ishavet / 3) Södra ishavet
+geoc-0133 [Djuphavsgravar] Vid vilken djuphavsgrav finns Atlantens största djup? | 0) Puerto Ricograven / 1) Caymangraven / 2) Romanchegraven / 3) Marianergraven
+geoc-0134 [Världshaven] Söder om vilken breddgrad räknas havet som Antarktiska oceanen, Södra ishavet? | 0) 50° S / 1) 66° S / 2) 60° S / 3) 70° S
+geoc-0135 [Stilla havets kanter] Vilket är Stilla havets nordligaste randhav, mellan Sibirien och Alaska? | 0) Ochotska havet / 1) Berings hav / 2) Tjuktjerhavet / 3) Japanska havet
+geoc-0136 [Atlantens hörn] Vilket randhav till Atlanten ligger mellan Kanadas östkust och Grönlands sydvästkust? | 0) Irmingerhavet / 1) Grönlandshavet / 2) Norska havet / 3) Labradorhavet
+geoc-0137 [Grönland] Vad heter Grönlands sydspets? | 0) Kap Morris Jesup / 1) Kap Dan / 2) Kap Brewster / 3) Kap Farvel
+geoc-0138 [Asiens hav] Vilket hav ligger mellan Japan och Koreahalvön? | 0) Gula havet / 1) Östkinesiska havet / 2) Japanska havet / 3) Ochotska havet
+geoc-0139 [Asiens hav] Vilket hav kallas Östra havet i Vietnam och Södra havet i Kina? | 0) Östkinesiska havet / 1) Sydkinesiska havet / 2) Japanska havet / 3) Gula havet
+geoc-0140 [Asiens hav] Vilket hav ligger mellan Kina, Korea, Japan och Taiwan? | 0) Sydkinesiska havet / 1) Filippinska sjön / 2) Ochotska havet / 3) Östkinesiska havet
+geoc-0141 [Indiska oceanen] Vilken del av Indiska oceanen ligger mellan Indien och Arabiska halvön? | 0) Bengaliska viken / 1) Arabiska havet / 2) Persiska viken / 3) Adenviken
+geoc-0142 [Antarktis] Vilket hav vid Antarktis ligger mellan Antarktiska halvön och Dronning Maud Land? | 0) Rosshavet / 1) Amundsenhavet / 2) Bellingshausenhavet / 3) Weddellhavet
+geoc-0143 [Medelhavets delar] Vilken del av Medelhavet ligger mellan den italienska rivieran och Korsika? | 0) Tyrrenska havet / 1) Baleariska havet / 2) Liguriska havet / 3) Adriatiska havet
+geoc-0144 [Medelhavets delar] Vilket havsområde utgör Medelhavets västligaste del, innanför Gibraltar sund? | 0) Baleariska havet / 1) Liguriska havet / 2) Alboránsjön / 3) Lionbukten
+geoc-0145 [Medelhavets delar] Vad kallas Medelhavets östligaste del? | 0) Egeiska havet / 1) Levantinska sjön / 2) Joniska havet / 3) Libyska havet
+geoc-0146 [Nordenskiöld] Vilket arktiskt hav kallades Nordenskiölds hav fram till 1935? | 0) Karahavet / 1) Laptevhavet / 2) Östsibiriska havet / 3) Barents hav
+geoc-0147 [Svarta havet] Vilket sund förbinder Azovska sjön med Svarta havet? | 0) Dardanellerna / 1) Kertjsundet / 2) Messinasundet / 3) Otrantosundet
+geoc-0148 [Sund] Vilket sund skiljer Storbritannien från det europeiska fastlandet? | 0) Nordkanalen / 1) Irländska sjön / 2) Engelska kanalen / 3) Skagerrak
+geoc-0149 [Nordatlantens sund] Vilket sund ligger mellan Island och Grönland? | 0) Framsundet / 1) Davis sund / 2) Danmarksundet / 3) Nares sund
+geoc-0150 [Nordatlantens sund] Vilket sund mellan Svalbard och Grönland är den djupaste förbindelsen mellan Nordatlanten och Norra ishavet? | 0) Framsundet / 1) Danmarksundet / 2) Davis sund / 3) Nares sund
+geoc-0151 [Sund] Vilket sund mellan Baffinön och Grönland bär namnet efter en engelsk sjöfarare som seglade där 1585? | 0) Hudsonsundet / 1) Danmarksundet / 2) Framsundet / 3) Davis sund
+geoc-0152 [Asiens sund] Vilket sund ligger mellan den japanska ön Kyushu och Sydkorea? | 0) Tsugarusundet / 1) Koreasundet / 2) Taiwansundet / 3) Tatarsundet
+geoc-0153 [Asiens sund] Vilket sund förbinder Röda havet med Aqabaviken? | 0) Bab al-Mandab / 1) Tiransundet / 2) Hormuzsundet / 3) Suezkanalen
+geoc-0154 [Brittiska sund] Vilket sund skiljer Isle of Wight från det brittiska fastlandet? | 0) Menaisundet / 1) Solent / 2) Pentland Firth / 3) Doverkanalen
+geoc-0155 [Halvöar] Vilken halvö sticker ut från Svarta havets norra kust? | 0) Apsjeron / 1) Gallipoli / 2) Istrien / 3) Krim
+geoc-0156 [Halvöar] På vilken halvö ligger Murmansk? | 0) Kolahalvön / 1) Kamtjatka / 2) Tajmyrhalvön / 3) Jamalhalvön
+geoc-0157 [Världens yttersta] Vilken udde är den östligaste punkten på den eurasiska kontinenten? | 0) Kap Tjeljuskin / 1) Kap Lopatka / 2) Kap Dezjnjov / 3) Kap Farvel
+geoc-0158 [Sydafrika] På vilken halvö ligger Godahoppsudden? | 0) Kap Yorkhalvön / 1) Arabiska halvön / 2) Kaphalvön / 3) Malackahalvön
+geoc-0159 [Världens yttersta] Vilken udde är det australiska fastlandets nordligaste punkt? | 0) Kap Arnhem / 1) Kap Leeuwin / 2) Kap Byron / 3) Kap York
+geoc-0160 [Östersjökusten] I vilket land ligger den smala sandhalvön Hel? | 0) Litauen / 1) Tyskland / 2) Lettland / 3) Polen
+geoc-0161 [Kaspiska havet] Vilken huvudstad ligger på halvön Apsjeron vid Kaspiska havet? | 0) Tbilisi / 1) Baku / 2) Jerevan / 3) Asjchabad
+geoc-0162 [Asiens vikar] Vilken havsvik avgränsas av Malackahalvön i väster och av Thailand, Kambodja och Vietnam i öster? | 0) Tonkinbukten / 1) Thailandviken / 2) Bengaliska viken / 3) Andamansjön
+geoc-0163 [Asiens vikar] Vilken bukt i Sydkinesiska havet gränsar till Vietnam i väster och Kina i norr? | 0) Tonkinbukten / 1) Thailandviken / 2) Bohaibukten / 3) Manilabukten
+geoc-0164 [Medelhavets vikar] Vilken bukt vid Libyens kust utgör Medelhavets sydligaste del? | 0) Sidrabukten / 1) Gabèsbukten / 2) Lionbukten / 3) Tarantobukten
+geoc-0165 [Medelhavets vikar] Vilken bukt i Medelhavet ligger vid Frankrikes sydkust, mellan Katalonien och Toulon? | 0) Genuabukten / 1) Lionbukten / 2) Biscayabukten / 3) Valenciabukten
+geoc-0166 [Karibiska vikar] Vilka tre länder omger Hondurasbukten i Karibiska havet? | 0) Honduras, Nicaragua och El Salvador / 1) Mexiko, Belize och Guatemala / 2) Honduras, Nicaragua och Costa Rica / 3) Belize, Guatemala och Honduras
+geoc-0167 [Kanada] Vilket stort innanhav ligger i nordöstra Kanada? | 0) Baffinbukten / 1) Hudson Bay / 2) Beauforthavet / 3) Labradorhavet
+geoc-0168 [Svarta havet] Vilket av dessa länder har kust mot Svarta havet? | 0) Armenien / 1) Moldavien / 2) Serbien / 3) Georgien
+geoc-0169 [Storstäder] Vilken är USA:s folkrikaste stad? | 0) Los Angeles / 1) Chicago / 2) New York / 3) Houston
+geoc-0170 [Storstäder] Vilken är USA:s näst största stad? | 0) Chicago / 1) Houston / 2) Los Angeles / 3) San Francisco
+geoc-0171 [Stora länder] Vilket är världens till ytan näst största land? | 0) Kina / 1) USA / 2) Brasilien / 3) Kanada
+geoc-0172 [Stora länder] Vilket är Sydamerikas till ytan näst största land? | 0) Peru / 1) Colombia / 2) Argentina / 3) Bolivia
+geoc-0173 [Fornstäder] I vilket land ligger den förkoloniala ruinstaden Teotihuacán? | 0) Guatemala / 1) Mexiko / 2) Peru / 3) Honduras
+geoc-0174 [Fornstäder] I vilket land ligger den gamla mayastaden Tikal? | 0) Guatemala / 1) Mexiko / 2) Honduras / 3) Belize
+geoc-0175 [Semesterorter] I vilket land ligger turistorten Punta Cana? | 0) Dominikanska republiken / 1) Kuba / 2) Puerto Rico / 3) Mexiko
+geoc-0176 [Semesterorter] I vilket land ligger staden Montego Bay? | 0) Bahamas / 1) Barbados / 2) Trinidad och Tobago / 3) Jamaica
+geoc-0177 [Stora sjöarna] Vid vilken av Nordamerikas stora sjöar ligger Toronto? | 0) Eriesjön / 1) Huronsjön / 2) Övre sjön / 3) Ontariosjön
+geoc-0178 [Stora sjöarna] Hur många sjöar räknas till Stora sjöarna i Nordamerika? | 0) Tre / 1) Sju / 2) Fem / 3) Nio
+geoc-0179 [Grannländer] Vilket land ligger mellan Nicaragua och Panama? | 0) Honduras / 1) Costa Rica / 2) El Salvador / 3) Belize
+geoc-0180 [Grannländer] Vilka två länder gränsar Uruguay till? | 0) Argentina och Brasilien / 1) Brasilien och Paraguay / 2) Argentina och Paraguay / 3) Argentina och Chile
+geoc-0181 [Jordens vatten] Ungefär hur stor del av jordens yta täcks av hav? | 0) Cirka 70 procent / 1) Cirka 50 procent / 2) Cirka 60 procent / 3) Cirka 85 procent
+geoc-0182 [Höga toppar] I vilket land ligger berget Aconcagua? | 0) Chile / 1) Peru / 2) Bolivia / 3) Argentina
+geoc-0183 [Kanadas städer] I vilken provins ligger Calgary? | 0) Alberta / 1) British Columbia / 2) Saskatchewan / 3) Manitoba
+geoc-0184 [Delstater] I vilken delstat ligger Philadelphia? | 0) Pennsylvania / 1) New Jersey / 2) New York / 3) Maryland
+geoc-0185 [Delstater] I vilken delstat ligger Chicago? | 0) Michigan / 1) Illinois / 2) Indiana / 3) Wisconsin
+geoc-0186 [Niagara] I vilken kanadensisk provins ligger den kanadensiska sidan av Niagarafallen? | 0) Québec / 1) Ontario / 2) Manitoba / 3) New Brunswick
+geoc-0187 [Halvöar] Vilken delstat ligger till stor del på en halvö mellan Mexikanska golfen och Atlanten? | 0) Louisiana / 1) Georgia / 2) Florida / 3) Texas
+geoc-0188 [Hispaniola] Hur stor del av ön Hispaniola upptar Dominikanska republiken? | 0) De östra två tredjedelarna / 1) Den östra halvan / 2) Den östra tredjedelen / 3) De västra två tredjedelarna
+geoc-0189 [Centralamerika] Vilket är Centralamerikas till ytan största land? | 0) Honduras / 1) Guatemala / 2) Panama / 3) Nicaragua
+geoc-0190 [Sydamerikas städer] Vilken är Ecuadors största stad? | 0) Quito / 1) Cuenca / 2) Manta / 3) Guayaquil
+geoc-0191 [Sydamerikas städer] Vilken är Argentinas näst största stad? | 0) Rosario / 1) Mendoza / 2) La Plata / 3) Córdoba
+geoc-0192 [Sydamerikas städer] Vilken är Perus näst största stad? | 0) Arequipa / 1) Cusco / 2) Trujillo / 3) Iquitos
+geoc-0193 [Sydamerikas språk] Vilket är det enda landet i Sydamerika där engelska är officiellt språk? | 0) Surinam / 1) Guyana / 2) Venezuela / 3) Uruguay
+geoc-0194 [Städer i USA] Vilken är Alaskas största stad? | 0) Juneau / 1) Anchorage / 2) Fairbanks / 3) Sitka
+geoc-0195 [Karibiska havet] Vilket hav ligger mellan Stora Antillerna, Centralamerika och Sydamerika? | 0) Karibiska havet / 1) Mexikanska golfen / 2) Sargassohavet / 3) Stilla havet
+geoc-0196 [Nationalparker] I vilken delstat ligger Yosemite nationalpark? | 0) Oregon / 1) Nevada / 2) Colorado / 3) Kalifornien
+geoc-0197 [Kuba] Vilken är Kubas näst största stad? | 0) Santiago de Cuba / 1) Camagüey / 2) Holguín / 3) Santa Clara
+geoc-0198 [Vattenfall] Efter vem är Angelfallen, världens högsta vattenfall, uppkallade? | 0) En spansk missionär / 1) En venezuelansk general / 2) En amerikansk flygare / 3) Ett katolskt helgon
+geoc-0199 [Öknar] I vilken öken ligger landsänkan Death Valley? | 0) Mojaveöknen / 1) Sonoraöknen / 2) Chihuahuaöknen / 3) Atacamaöknen
+geoc-0200 [Mellan öarna] Vilket sund skiljer Hispaniola från Puerto Rico? | 0) Windwardpassagen / 1) Monapassagen / 2) Yucatánkanalen / 3) Anegadapassagen
+geoc-0201 [Öar i sjöar] Vilken är världens största ö i en insjö? | 0) Isle Royale / 1) Ometepe / 2) Olchon / 3) Manitoulin Island
+geoc-0202 [Norska öar] Vilket land har sedan 1927 den avlägsna Bouvetön i Sydatlanten? | 0) Storbritannien / 1) Frankrike / 2) Argentina / 3) Norge
+geoc-0203 [Nordiska hav] Vilket bihav till Atlanten ligger mellan Norge, Island och Färöarna? | 0) Nordsjön / 1) Grönlandshavet / 2) Norska havet / 3) Barents hav
+geoc-0204 [Svenska spår] Vilken stad i Kansas, grundad 1869 av värmländska invandrare, kallas Little Sweden? | 0) Lindström / 1) Swedesburg / 2) Stockholm / 3) Lindsborg
+geoc-0205 [Längst norrut] På vilken halvö ligger Punta Gallinas, Sydamerikas fastlands nordligaste punkt? | 0) Paraguanáhalvön / 1) Arayahalvön / 2) Pariahalvön / 3) Guajirahalvön
+geoc-0206 [Storstäder] Vilken är USA:s tredje största stad? | 0) Houston / 1) Philadelphia / 2) Phoenix / 3) Chicago
+geoc-0207 [Delstater] Vilken är USA:s folkrikaste delstat? | 0) Kalifornien / 1) Texas / 2) Florida / 3) New York
+geoc-0208 [Franska öar] Vilket europeiskt land äger ögruppen Saint-Pierre och Miquelon söder om Newfoundland? | 0) Frankrike / 1) Storbritannien / 2) Danmark / 3) Portugal
+geoc-0209 [Där floder möts] Vid vilken stad förenas Missourifloden med Mississippi? | 0) Memphis / 1) Saint Louis / 2) Kansas City / 3) Minneapolis
+geoc-0210 [Stora sjöarna] Vilken av Nordamerikas stora sjöar är den grundaste? | 0) Ontariosjön / 1) Michigansjön / 2) Övre sjön / 3) Eriesjön
+geoc-0211 [Mexikos berg] Vilken bergskedja löper genom Mexikos västra del? | 0) Sierra Madre Oriental / 1) Sierra Nevada / 2) Cordillera Central / 3) Sierra Madre Occidental
+geoc-0212 [Silverfloden] Vilken huvudstad ligger, liksom Buenos Aires, vid Río de la Plata? | 0) Asunción / 1) Montevideo / 2) Santiago / 3) La Paz
+geoc-0213 [Columbus] I vilken av dagens östater låg den första ö som Columbus nådde i Västindien? | 0) Kuba / 1) Jamaica / 2) Bahamas / 3) Dominikanska republiken
+geoc-0214 [Smala vatten] Vilket sund förbinder Karibiska havet med Mexikanska golfen? | 0) Yucatánkanalen / 1) Floridasundet / 2) Monapassagen / 3) Windwardpassagen
+geoc-0215 [Avlägsna öar] Vilken brittisk ögrupp i södra Atlanten ligger omkring 2 800 km väster om Kapstaden? | 0) Falklandsöarna / 1) Sankta Helena / 2) Sydgeorgien / 3) Tristan da Cunha
+geoc-0216 [Kuststäder] I vilket land ligger kuststaden Fortaleza? | 0) Brasilien / 1) Portugal / 2) Argentina / 3) Venezuela
+geoc-0217 [Semesterorter] I vilket land ligger badorten Punta del Este? | 0) Argentina / 1) Chile / 2) Brasilien / 3) Uruguay
+geoc-0218 [Amazonas] Vilken av dessa floder räknas som en av jordens två längsta? | 0) Mississippifloden / 1) Amazonfloden / 2) Yangtze / 3) Kongofloden
+geoc-0219 [Skidorter] I vilken delstat ligger skidorten Aspen? | 0) Colorado / 1) Utah / 2) Montana / 3) Wyoming
+geoc-0220 [Öar i USA] Till vilken delstat hör ön Nantucket? | 0) Maine / 1) Rhode Island / 2) New York / 3) Massachusetts
+geoc-0221 [Amerikanska orter] I vilken delstat ligger staden Roswell? | 0) New Mexico / 1) Nevada / 2) Arizona / 3) Texas
+geoc-0222 [Nationalparker] I vilken delstat ligger Acadia nationalpark? | 0) Maine / 1) Vermont / 2) New Hampshire / 3) Massachusetts
+geoc-0223 [Kolonialstäder] I vilket land ligger kolonialstaden Granada vid Nicaraguasjön? | 0) Nicaragua / 1) Spanien / 2) Colombia / 3) Honduras
+geoc-0224 [Venezuelas öar] Vilket land tillhör ön Isla Margarita? | 0) Colombia / 1) Venezuela / 2) Trinidad och Tobago / 3) Panama
+geoc-0225 [Sydamerikas städer] Vilken är Venezuelas näst största stad? | 0) Valencia / 1) Maracaibo / 2) Barquisimeto / 3) Ciudad Guayana
+geoc-0226 [Stora öar] Vilken arktisk ö i Nunavut är världens tionde största ö? | 0) Devonön / 1) Southamptonön / 2) Ellesmereön / 3) Banksön
+geoc-0227 [Galápagos] Vilken är den största ön i Galápagosöarna? | 0) Santa Cruz / 1) Isabela / 2) San Cristóbal / 3) Fernandina
+geoc-0228 [Öar i USA] Vilken ö i Alaska är USA:s näst största ö, efter ön Hawaii? | 0) Prince of Wales Island / 1) Unimak / 2) Saint Lawrence Island / 3) Kodiak Island
+geoc-0229 [Världens yttersta] Vilken halvö i Alaska är det västligaste området på den amerikanska kontinenten? | 0) Alaskahalvön / 1) Kenaihalvön / 2) Sewardhalvön / 3) Baldwinhalvön
+geoc-0230 [Sund] Vilket sund skiljer Prince Edward Island från New Brunswick och Nova Scotia? | 0) Cabot Strait / 1) Northumberland Strait / 2) Strait of Belle Isle / 3) Hudson Strait
+geoc-0231 [Atlantens öar] Till vilket land hör ögruppen Fernando de Noronha i södra Atlanten? | 0) Portugal / 1) Kap Verde / 2) Argentina / 3) Brasilien
+geoc-0232 [Västindiska öar] Vilket område hör ön Vieques i Karibiska havet till? | 0) Puerto Rico / 1) Amerikanska Jungfruöarna / 2) Dominikanska republiken / 3) Brittiska Jungfruöarna
+geoc-0233 [Namn på platser] Vad betyder provinsnamnet Nova Scotia? | 0) Nya England / 1) Nya Skottland / 2) Nya Irland / 3) Nya Wales
+geoc-0234 [Chile] Mellan vilket hav och vilken bergskedja ligger Chile? | 0) Stilla havet och Anderna / 1) Atlanten och Anderna / 2) Stilla havet och Sierra Madre / 3) Karibiska havet och Anderna
+geoc-0235 [Delstater] Vilken är den enda amerikanska delstaten som enbart består av öar? | 0) Alaska / 1) Hawaii / 2) Rhode Island / 3) Florida
+geoc-0236 [Världshaven] Vilket är världens djupaste världshav? | 0) Stilla havet / 1) Atlanten / 2) Indiska oceanen / 3) Södra ishavet
+geoc-0237 [Kanadas städer] Vilken kanadensisk stad har landets tredje största storstadsområde? | 0) Vancouver / 1) Calgary / 2) Ottawa / 3) Edmonton
+geoc-0238 [Grannländer] Vilka två länder gränsar Ecuador till? | 0) Colombia och Venezuela / 1) Peru och Bolivia / 2) Peru och Brasilien / 3) Colombia och Peru
+geoc-0239 [Grannländer] Vilka tre länder gränsar Venezuela till? | 0) Brasilien, Colombia och Guyana / 1) Colombia, Ecuador och Brasilien / 2) Brasilien, Guyana och Surinam / 3) Colombia, Peru och Brasilien
+geoc-0240 [Grannländer] Vilka två länder gränsar till Mexiko i sydöst? | 0) Guatemala och Honduras / 1) Belize och Honduras / 2) Guatemala och El Salvador / 3) Guatemala och Belize
+geoc-0241 [Grannländer] Vilket av dessa länder gränsar till Bolivia? | 0) Ecuador / 1) Colombia / 2) Venezuela / 3) Chile
+geoc-0242 [Floders mynningar] Var mynnar Coloradofloden? | 0) I Californiaviken / 1) I Mexikanska golfen / 2) I San Franciscobukten / 3) I Saltonsjön
+geoc-0243 [Städernas floder] Vid vilken flod ligger Philadelphia? | 0) Hudsonfloden / 1) Potomac / 2) Delawarefloden / 3) Susquehanna
+geoc-0244 [Prärien] Vilken av Kanadas tre prärieprovinser ligger i mitten, mellan Alberta och Manitoba? | 0) Ontario / 1) British Columbia / 2) Saskatchewan / 3) Yukon
+geoc-0245 [Grannar över havet] Vilken amerikansk delstat ligger närmast Ryssland? | 0) Hawaii / 1) Washington / 2) Maine / 3) Alaska
+geoc-0246 [Andernas städer] I vilket land ligger staden Cusco, högt uppe i Anderna? | 0) Bolivia / 1) Ecuador / 2) Chile / 3) Peru
+geoc-0247 [Storstäder] I vilket land ligger storstaden Monterrey? | 0) Mexiko / 1) Colombia / 2) Argentina / 3) Spanien
+geoc-0248 [Andernas städer] I vilket land ligger storstaden Medellín? | 0) Venezuela / 1) Peru / 2) Ecuador / 3) Colombia
+geoc-0249 [Västindien] Vilken är den tredje största av de västindiska öarna? | 0) Puerto Rico / 1) Trinidad / 2) Jamaica / 3) Guadeloupe
+geoc-0250 [Semesterorter] I vilket land ligger badorten Varadero? | 0) Mexiko / 1) Dominikanska republiken / 2) Kuba / 3) Jamaica
