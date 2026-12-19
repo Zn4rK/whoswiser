@@ -121,6 +121,15 @@ internal fun List<String>.toggleCategory(name: String): List<String> = when {
         return "${players.count { it.choice == correctChoice }} av ${players.size} svarade rätt"
     }
 
+    /** A locked personal answer alone is never permission to show the other players' picks. */
+    fun namesFor(option: Int?): List<String> {
+        if (phase != "reveal" || correctChoice == null) return emptyList()
+        return players.mapNotNull { player ->
+            if (player.choice != option) null
+            else if (player.name == you) "${player.name} (du)" else player.name
+        }
+    }
+
     fun playerAnswer(player: Player): String? {
         if (phase != "reveal" || correctChoice == null) return null
         val choice = player.choice ?: return "–  Inget svar"

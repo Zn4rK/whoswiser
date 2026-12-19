@@ -387,6 +387,13 @@ struct HostView: View {
             ForEach(question.options.indices, id: \.self) { i in
                 answerCard(room, question.options[i], i)
             }
+            let missed = room.names(for: nil)
+            if !missed.isEmpty {
+                Label("Inget svar · \(missed.joined(separator: " · "))", systemImage: "timer")
+                    .font(.rounded(15, .semibold)).foregroundStyle(Color.muted)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .accessibilityIdentifier("room-missed")
+            }
             if let name = room.you {
                 HStack(spacing: 9) {
                     Avatar(name: name, color: .sun, size: 32)
@@ -410,15 +417,24 @@ struct HostView: View {
         let correct = room.correctChoice == index || (mine && room.yourAnswerCorrect == true)
         let wrong = mine && (room.yourAnswerCorrect == false || (room.phase == .reveal && !correct))
         let color: Color = correct ? .sea : wrong ? .coral : mine ? .sun : .white
+        let names = room.names(for: index)
         return Button { answer(room, choice: index) } label: {
-            HStack(spacing: 12) {
+            HStack(alignment: names.isEmpty ? .center : .top, spacing: 12) {
                 ZStack {
                     if correct || wrong {
                         Image(systemName: correct ? "checkmark" : "xmark")
                     } else { Text(["A","B","C","D"][index]) }
                 }.font(.rounded(16)).frame(width: 32, height: 32)
                     .background(Color.ink.opacity(0.08), in: Circle())
-                Text(title).font(.rounded(18, .bold)).multilineTextAlignment(.leading)
+                VStack(alignment: .leading, spacing: 4) {
+                    Text(title).font(.rounded(18, .bold))
+                    if !names.isEmpty {
+                        Text(names.joined(separator: " · ")).font(.rounded(15, .semibold))
+                            .foregroundStyle(color == .white ? Color.violet : .ink)
+                    }
+                }
+                .multilineTextAlignment(.leading).lineLimit(nil)
+                .fixedSize(horizontal: false, vertical: true)
                 Spacer(minLength: 0)
                 if mine { Image(systemName: "person.fill").accessibilityLabel("Ditt svar") }
             }.padding(12).panel(color, radius: 19)

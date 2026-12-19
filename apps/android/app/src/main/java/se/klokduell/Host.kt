@@ -237,10 +237,12 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question) {
                 AnswerMark.Wrong -> "×"
                 else -> ('A' + index).toString()
             }
-            Option(label, text, fill, action = if (room.canAnswer && selected == null && left > 0 && !game.busy)
+            Option(label, text, fill, names = room.namesFor(index), action = if (room.canAnswer && selected == null && left > 0 && !game.busy)
                 ({ game.answerRoom(room, index) }) else null)
         }
     }
+    val unanswered = room.namesFor(null)
+    if (unanswered.isNotEmpty()) Copy("Inget svar · " + unanswered.joinToString(" · "), centered = true, size = 15)
     if (room.playing) {
         val status = when {
             verdict == true -> "Rätt! +1 poäng"

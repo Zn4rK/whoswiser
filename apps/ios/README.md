@@ -32,7 +32,9 @@ Du leder quizet och spelar med ditt profilnamn i samma app. Välj **Byt namn** i
 
 I lobbyn kan alla spelare rösta på antal frågor, ämnen eller båda. Välj ett förslag eller ange **Eget antal** inom intervallet som visas. Välj upp till tre ämnen eller **Blandat** för hela frågebanken. Tryck på **Spara min röst** för att skicka valen. Du kan ändra rösten eller välja **Rensa** och **Ta bort min röst** fram till start. Lobbyn visar löpande vilket antal och vilka ämnen som leder. Utan röster får ni tio blandade frågor.
 
-Frågans kategori visas högst upp i värdvyn och i helskärm, även när ni spelar blandat. Tryck på ett svar på din egen skärm. Du får direkt veta om du svarade rätt och ser en kort förklaring med svårighetsgrad och källänk när uppgifterna finns. När alla svarat eller tiden gått ut ser ni hur många som svarade rätt och varje spelares svar, poäng eller uteblivna svar. Tryck på **Nästa fråga** när alla är redo.
+Frågans kategori visas högst upp i värdvyn och i helskärm, även när ni spelar blandat. Tryck på ett svar på din egen skärm. Du får direkt veta om du svarade rätt och ser en kort förklaring med svårighetsgrad och källänk när uppgifterna finns.
+
+När alla svarat eller tiden gått ut visas namnen under varje valt svarsalternativ. Ditt namn har tillägget **(du)**. Spelare som inte hann svara står under **Inget svar**. Även om du enbart är spelledare ser du alla namn, poäng och hur många som svarade rätt. Tryck på **Nästa fråga** när alla är redo.
 
 Värden kan välja **Ta bort** bredvid en gäst i spelarlistan och bekräfta borttagningen. Listan finns i den vanliga värdvyn under hela spelet. Tryck på **Avbryt quiz** i värdvyn eller i helskärm för att återgå till lobbyn. När du bekräftar nollställs poängen. Deltagarna behåller sina namn, rumskoden och tv-anslutningen.
 
@@ -42,7 +44,9 @@ Välj **Spela igen** från slutresultatet för att återgå till lobbyn med samm
 - **AirPlay** – anslut telefon och Apple TV eller AirPlay-kompatibel tv till samma wifi. Öppna Kontrollcenter och välj **Skärmdubblering**. Välj tv:n och återgå till appen.
 - **HDMI** – anslut telefonen eller surfplattan till tv:n med rätt adapter och välj motsvarande HDMI-ingång.
 
-För AirPlay och HDMI, tryck på **Visa i helskärm** och vrid telefonen på sidan. Slå av stående riktningslås om bilden inte följer med. Helskärmen har QR-kod, nedräkning, fyra svar i ett rutnät, poäng och knappar för att starta och gå vidare. Du kan svara även här. Helskärmen visar att svaret är låst och väntar med facit och förklaring tills frågan stängs. Välj **Alla svar** för att visa sammanställningen. Knappen uppe till vänster återgår till värdvyn i samma rum. Appen håller skärmen vaken i helskärm tills du lämnar vyn eller går till en annan app. Tänk på att skärmdubblering visar hela mobilskärmen, även tryck och aviseringar.
+För AirPlay och HDMI, tryck på **Visa i helskärm** och vrid telefonen på sidan. Slå av stående riktningslås om bilden inte följer med. Helskärmen har QR-kod, nedräkning, fyra svar i ett rutnät, poäng och knappar för att starta och gå vidare. Du kan svara även här. Helskärmen visar att svaret är låst och väntar med facit, namn och förklaring tills frågan stängs. Om alla namn inte ryms under ett svar visas första namnet och antalet övriga. Välj **Alla svar** för att se hela listan.
+
+Knappen uppe till vänster återgår till värdvyn i samma rum. Appen håller skärmen vaken i helskärm tills du lämnar vyn eller går till en annan app. Tänk på att skärmdubblering visar hela mobilskärmen, även tryck och aviseringar.
 
 ## Uppdateringar i Soffquiz
 
@@ -77,7 +81,7 @@ xcodebuild -project Klokduell.xcodeproj -scheme Klokduell \
 
 Testet skapar en ny lokal spelare, kontrollerar att svaret ligger kvar på samma plats i Mot alla och går vidare till fråga två. Det öppnar profilen och kontrollerar att en duell startar direkt efter kategorivalet.
 
-I Soffquiz provar testet att slå av och på värdens deltagande, rösta på eget antal och Blandat, ta bort rösten och välja ett ämne med två frågor. Det ansluter två gäster, provar ett upptaget namn och byter sedan värdens namn. Det besvarar frågor i både liggande helskärm och stående värdvy, kontrollerar att värdens privata återkoppling hålls borta från helskärmen och att sammanställningen visas efteråt.
+I Soffquiz provar testet att slå av och på värdens deltagande, rösta på eget antal och Blandat, ta bort rösten och välja ett ämne med två frågor. Det ansluter två gäster, provar ett upptaget namn och byter sedan värdens namn. Det besvarar frågor i både liggande helskärm och stående värdvy. Testet kontrollerar att namnen grupperas vid rätt svarsalternativ först när frågan stängts och att värdens privata återkoppling hålls borta från helskärmen.
 
 När en gäst lämnar rummet kontrollerar testet att slutresultatet uppdateras direkt. Värden startar ett omspel med fem blandade frågor och den kvarvarande gästen. Testet jämför kategorin med serverns svar, avbryter quizet som både deltagande och icke deltagande värd och tar bort gästen.
 

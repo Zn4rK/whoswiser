@@ -110,6 +110,40 @@ class PlayingHostTest {
         assertEquals(2, revealed.ownScore)
     }
 
+    @Test fun answerNamesArePrivateUntilTheQuestionClosesEvenIfTheHostHasAnswered() {
+        val locked = room.copy(choice = 0, yourAnswerCorrect = false, answered = 3,
+            players = listOf(Player("Agnes", 1, 1), Player("Mia", 1, 0), Player("Lo", 0, 0), Player("Vidar", 0)))
+        for (index in listOf(0, 1, 2, 3, null)) {
+            assertTrue(locked.namesFor(index).isEmpty())
+            assertTrue(locked.copy(correctChoice = 1).namesFor(index).isEmpty())
+        }
+        val reveal = locked.copy(phase = "reveal", correctChoice = 1)
+        assertEquals("Mia (du) · Lo", reveal.namesFor(0).joinToString(" · "))
+        assertEquals(AnswerMark.Wrong, reveal.mark(0))
+        assertEquals(listOf("Agnes"), reveal.namesFor(1))
+        assertEquals(AnswerMark.Right, reveal.mark(1))
+        assertTrue(reveal.namesFor(2).isEmpty())
+        assertEquals(listOf("Vidar"), reveal.namesFor(null))
+        assertEquals(listOf("Mia", "Lo"), reveal.copy(you = null, choice = null).namesFor(0))
+        assertEquals(listOf("Vidar (du)"), reveal.copy(you = "Vidar", choice = null).namesFor(null))
+        assertTrue(reveal.copy(phase = "finished").namesFor(1).isEmpty())
+    }
+
+    @Test fun fullHostListAndMirrorPagesKeepEveryNameInOrderWithoutSplittingPlayers() {
+        val players = (1..100).map { Player("Långt namn $it", 1, 3) }
+        val reveal = room.copy(phase = "reveal", you = players.last().name, players = players, correctChoice = 3)
+        val names = reveal.namesFor(3)
+        assertEquals(100, names.size)
+        assertEquals("Långt namn 100 (du)", names.last())
+        val pages = namePages(names) { it.length <= 40 }
+        assertTrue(pages.size > 1)
+        assertTrue(pages.all { it.length <= 40 })
+        assertEquals(names.joinToString(" · "), pages.joinToString(" · "))
+        assertEquals(names, namePages(names) { false })
+        assertEquals(listOf(names.joinToString(" · ")), namePages(names) { true })
+        assertEquals(emptyList<String>(), namePages(emptyList()) { true })
+    }
+
     @Test fun aGuestCountCannotUnlockAnOutstandingHostAnswer() = runBlocking {
         val snapshots = Channel<Room>(Channel.UNLIMITED)
         val command = CompletableDeferred<String>()

@@ -164,6 +164,15 @@ struct Room: Decodable {
     var myScore: Int { players.first { $0.name == you }?.score ?? 0 }
     var questionCount: String { total == 1 ? "1 fråga" : "\(total) frågor" }
     var numberCorrect: Int { players.filter { $0.choice != nil && $0.choice == correctChoice }.count }
+    func names(for choice: Int?) -> [String] {
+        // A missing choice is only a timeout once everyone's answers are public.
+        guard phase == .reveal else { return [] }
+        return players.compactMap { player in
+            guard player.choice == choice else { return nil }
+            return player.name == you ? "\(player.name) (du)" : player.name
+        }
+    }
+
     func answerText(for guest: Guest) -> String {
         guard let choice = guest.choice, let question, question.options.indices.contains(choice) else {
             return "Inget svar"

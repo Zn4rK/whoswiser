@@ -168,6 +168,7 @@ struct SofaScreen: View {
 
     private func option(_ title: String, index: Int, wide: Bool, size: CGSize) -> some View {
         let correct = room.correctChoice == index
+        let names = room.names(for: index)
         let tone: Color = [.sun, .sea, .coral, .mist][index]
         let font = min(37, max(17, wide ? size.height * 0.093 : size.width * 0.057))
         let layout = wide ? AnyLayout(HStackLayout(spacing: 10)) : AnyLayout(VStackLayout(spacing: 8))
@@ -180,15 +181,29 @@ struct SofaScreen: View {
                     Text(["A","B","C","D"][index])
                 }
             }.font(.rounded(font * 0.86, .black)).frame(width: font * 1.52, height: font * 1.52)
-            Text(title).font(.rounded(font)).multilineTextAlignment(wide ? .leading : .center)
-                .lineLimit(wide ? 2 : 5).minimumScaleFactor(0.52)
-                .frame(maxWidth: .infinity, alignment: wide ? .leading : .center)
+            VStack(alignment: wide ? .leading : .center, spacing: 3) {
+                Text(title).font(.rounded(font)).multilineTextAlignment(wide ? .leading : .center)
+                    .lineLimit(wide ? 2 : 5).minimumScaleFactor(0.52)
+                if let first = names.first {
+                    // Keep the answer readable. The host can show the full list via Alla svar.
+                    ViewThatFits(in: .horizontal) {
+                        Text(names.joined(separator: " · ")).fixedSize()
+                        HStack(spacing: 5) {
+                            Text(first).lineLimit(1).minimumScaleFactor(0.72)
+                            if names.count > 1 { Text("+\(names.count - 1)").fixedSize() }
+                        }
+                    }
+                    .font(.rounded(max(13, font * 0.68), .bold))
+                    .fixedSize(horizontal: false, vertical: true)
+                    .layoutPriority(1)
+                }
+            }.frame(maxWidth: .infinity, alignment: wide ? .leading : .center)
         }
         .foregroundStyle(Color.ink).padding(.horizontal, font * 0.54)
         .padding(.vertical, 4)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .panel(correct ? .sea : .white, radius: font * 0.78)
-        .opacity(room.phase != .reveal || correct ? 1 : 0.62)
+        .opacity(room.phase != .reveal || correct ? 1 : names.isEmpty ? 0.62 : 0.90)
         .accessibilityElement(children: .combine)
     }
 

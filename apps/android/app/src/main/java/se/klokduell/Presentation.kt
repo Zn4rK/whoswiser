@@ -22,7 +22,9 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.*
 import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
@@ -238,11 +240,57 @@ private fun ColumnScope.StageQuestion(game: Game, page: Screen.Host, q: Question
                         Title(if (correct) "✓" else ('A' + index).toString(), if (big) 27 else 18,
                             if (correct) Mint else Ink)
                     }
-                    FitText(q.options[index], Modifier.weight(1f).fillMaxHeight(), if (big) 40 else 26, Ink, TextAlign.Start)
+                    val names = room.namesFor(index)
+                    val size = if (big) 40 else 26
+                    if (names.isEmpty()) {
+                        FitText(q.options[index], Modifier.weight(1f).fillMaxHeight(), size, Ink, TextAlign.Start)
+                    } else {
+                        Column(Modifier.weight(1f).fillMaxHeight(), verticalArrangement = Arrangement.Center) {
+                            FitText(q.options[index], Modifier.weight(1f, fill = false), size, Ink, TextAlign.Start)
+                            MirroredNames(names, big)
+                        }
+                    }
                 }
             }
         }
     }
+}
+
+/** Use the space under the option for names. The full list is always available in Allas svar. */
+@Composable
+private fun MirroredNames(names: List<String>, big: Boolean) {
+    val measure = rememberTextMeasurer()
+    val style = TextStyle(fontFamily = Nunito, fontWeight = FontWeight.Bold, color = Ink,
+        fontSize = if (big) 17.sp else 13.sp, lineHeight = 1.15.em)
+    BoxWithConstraints(Modifier.fillMaxWidth()) {
+        val width = constraints.maxWidth
+        val lines = if (maxHeight >= 94.dp) 2 else 1
+        val pages = remember(names, width, lines, measure, style) {
+            namePages(names) { label ->
+                !measure.measure(label, style, maxLines = lines, constraints = Constraints(maxWidth = width)).hasVisualOverflow
+            }
+        }
+        var page by remember(pages) { mutableIntStateOf(0) }
+        if (pages.size > 1) LaunchedEffect(pages) {
+            while (true) {
+                kotlinx.coroutines.delay(3_000)
+                page = (page + 1) % pages.size
+            }
+        }
+        Text(pages[page], style = style, minLines = lines, maxLines = lines, overflow = TextOverflow.Ellipsis)
+    }
+}
+
+internal fun namePages(names: List<String>, fits: (String) -> Boolean): List<String> = buildList {
+    var current = ""
+    for (name in names) {
+        val next = if (current.isEmpty()) name else "$current · $name"
+        if (current.isNotEmpty() && !fits(next)) {
+            add(current)
+            current = name
+        } else current = next
+    }
+    if (current.isNotEmpty()) add(current)
 }
 
 @Composable

@@ -19,8 +19,11 @@ final class SmokeTests: XCTestCase {
         }
         func button(_ id: String) -> XCUIElement {
             let element = app.buttons[id].firstMatch
-            XCTAssertTrue(element.waitForExistence(timeout: 12), id)
+            XCTAssertTrue(element.exists || element.waitForExistence(timeout: 12), id)
             return element
+        }
+        func choiceLabel(_ index: Int) -> String {
+            app.buttons["room-answer-\(index)"].firstMatch.label
         }
         let nickname = app.textFields["nickname"]
         XCTAssertTrue(nickname.waitForExistence(timeout: 12))
@@ -167,12 +170,15 @@ final class SmokeTests: XCTestCase {
         XCTAssertFalse(app.staticTexts["room-verdict"].exists)
         XCTAssertFalse(app.staticTexts["room-explanation"].exists)
         XCTAssertFalse(app.buttons["room-answer-1"].firstMatch.isEnabled)
+        XCTAssertFalse(choiceLabel(0).contains("Mira (du)"))
         try await guest("answer", ["game": 1, "index": 0, "choice": 1])
-        try await guest("answer", ["game": 1, "index": 0, "choice": 2], using: departingTicket)
+        try await guest("answer", ["game": 1, "index": 0, "choice": 1], using: departingTicket)
         let next = button("room-next")
         let enabled = XCTNSPredicateExpectation(predicate: NSPredicate(format: "enabled == true"), object: next)
         await fulfillment(of: [enabled], timeout: 6)
         XCTAssertEqual(roomCategory.label, votedSubject)
+        XCTAssertTrue(choiceLabel(0).contains("Mira (du)"))
+        XCTAssertTrue(choiceLabel(1).contains("Nils · Leo"))
         capture("Soffquizfacit")
         button("room-review").tap()
         XCTAssertTrue(app.staticTexts["room-correct-count"].waitForExistence(timeout: 4))
@@ -191,10 +197,16 @@ final class SmokeTests: XCTestCase {
         XCTAssertTrue(app.staticTexts["room-verdict"].waitForExistence(timeout: 5))
         XCTAssertFalse(app.buttons["room-answer-3"].firstMatch.isEnabled)
         XCTAssertEqual(roomCategory.label, votedSubject)
+        XCTAssertFalse(choiceLabel(2).contains("Mira (du)"))
+        XCTAssertFalse(app.staticTexts["room-missed"].exists)
         capture("Värdens svar")
         try await guest("answer", ["game": 1, "index": 1, "choice": 3])
-        try await guest("answer", ["game": 1, "index": 1, "choice": 1], using: departingTicket)
+        try await guest("answer", ["game": 1, "index": 1, "choice": 2], using: departingTicket)
         XCTAssertTrue(app.staticTexts["room-correct-count"].waitForExistence(timeout: 5))
+        let grouped = choiceLabel(2)
+        XCTAssertTrue(grouped.contains("Mira (du)") && grouped.contains(" · ") && grouped.contains("Leo"))
+        XCTAssertTrue(choiceLabel(3).contains("Nils"))
+        capture("Namn vid svaren")
         app.swipeUp()
         XCTAssertEqual(roomCategory.label, votedSubject)
         XCTAssertTrue(removeGuest.exists)
@@ -261,6 +273,15 @@ final class SmokeTests: XCTestCase {
         XCTAssertTrue(progress.waitForExistence(timeout: 5))
         XCTAssertFalse(app.buttons["room-answer-0"].firstMatch.isEnabled)
         XCTAssertTrue(removeGuest.exists)
+        try await guest("answer", ["game": 3, "index": 0, "choice": 3])
+        XCTAssertTrue(app.staticTexts["room-correct-count"].waitForExistence(timeout: 5))
+        XCTAssertTrue(choiceLabel(3).contains("Nils"))
+        capture("Spelledarens facit")
+        let advance = XCTNSPredicateExpectation(predicate: NSPredicate(format: "enabled == true"), object: next)
+        await fulfillment(of: [advance], timeout: 5)
+        next.tap()
+        let open = XCTNSPredicateExpectation(predicate: NSPredicate(format: "label BEGINSWITH 'Fråga 2 '"), object: progress)
+        await fulfillment(of: [open], timeout: 5)
         button("room-cancel").tap()
         XCTAssertTrue(warning.waitForExistence(timeout: 4))
         warning.buttons["Avbryt quiz"].tap()

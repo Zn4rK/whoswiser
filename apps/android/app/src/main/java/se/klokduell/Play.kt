@@ -132,16 +132,16 @@ fun Play(game: Game, page: Screen.Play) {
 }
 
 @Composable
-fun Option(label: String, text: String, color: Color, other: String? = null, action: (() -> Unit)? = null) {
+fun Option(label: String, text: String, color: Color, names: List<String> = emptyList(), action: (() -> Unit)? = null) {
     Tile(color = color, action = action, radius = 19, padding = 13) {
         Row(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = Alignment.CenterVertically) {
             Box(Modifier.size(35.dp).background(if (color == Color.White) Lilac else Color.White, CircleShape),
                 contentAlignment = Alignment.Center) {
                 Title(label, 18, Grape)
             }
-            Column(Modifier.weight(1f)) {
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
                 Title(text, 18)
-                other?.let { Copy("Även $it valde detta svar", Ink, size = 13) }
+                if (names.isNotEmpty()) Copy(names.joinToString(" · "), Ink, size = 15)
             }
         }
     }

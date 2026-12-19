@@ -22,7 +22,9 @@ Appen använder [den publika Workern](https://klokduell.eagerpatch.workers.dev/)
 
 I lobbyn kan du välja **Byt namn** för att spela under ett annat namn i rummet. Profilnamnet är oförändrat. Välj **Rösta** för att föreslå antal frågor, ämnen eller båda. Välj ett förslag eller skriv ett eget antal inom intervallet som visas. Du kan välja upp till tre ämnen eller **Blandat**. Tryck på **Spara röst** för att skicka ditt val. Ändra en sparad röst med **Ändra** eller välj **Rensa** och sedan **Ta bort röst**. Lobbyn och helskärmsvyn visar löpande vilket antal och vilka ämnen som leder. Utan röster blir det tio blandade frågor.
 
-När du spelar som värd trycker du på ett av de fyra svaren i appen. Du ser genast om du svarade rätt. Cast-tv:n visar bara antal svar tills alla svarat eller tiden gått ut. Efter ditt svar kan du läsa en förklaring, se svårighetsgrad och öppna källan om den finns. När frågan är klar visas hur många som hade rätt, varje deltagares svar och den aktuella ställningen. I helskärm väljer du **Allas svar** för att visa detaljerna. Du styr när nästa fråga börjar.
+När du spelar som värd trycker du på ett av de fyra svaren i appen. Du ser genast om du svarade rätt. Cast-tv:n visar bara antal svar tills alla svarat eller tiden gått ut. Efter ditt svar kan du läsa en förklaring, se svårighetsgrad och öppna källan om den finns.
+
+När frågan stängs visas spelarnas namn under det svarsalternativ de valde, även om du bara är spelledare. Ditt namn markeras med **(du)**. De som inte hann svara står under **Inget svar**. I helskärm växlar långa namnlistor mellan grupper. Välj **Allas svar** för hela listan med svar och poäng. Du styr när nästa fråga börjar.
 
 Under en fråga och när facit visas kan värden välja **Avbryt quiz**, även i helskärm och när värden bara leder spelet. Bekräfta för att återgå till lobbyn med samma spelare, namn, tv-anslutning och rumskod. Alla poäng och röster nollställs. Välj **Fortsätt spela** för att behålla omgången. Vill du bara sluta visa quizet på tv:n väljer du **Stoppa cast**.
 
