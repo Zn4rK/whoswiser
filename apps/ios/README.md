@@ -1,4 +1,7 @@
 # Who’s Wiser? för iOS
+Från version 0.3.0 skapar och styr du soffquiz i appen. Webben används av gäster och för
+att visa quizet på en skärm. Länken `whoswiser://home` öppnar appen. Välj **Soffquiz**
+för att skapa eller återuppta ett rum. Uppdatera äldre testbyggen innan du startar ett rum.
 
 SwiftUI för iPhone och iPad från iOS 17. Öppna `WhosWiser.xcodeproj` i Xcode 16.2 eller senare och välj schemat `WhosWiser`. Projektet hämtar [Google Cast för iOS](https://developers.google.com/cast/docs/ios_sender) via Swift Package Manager. Appens identifierare är `com.whoswiser.app`. Namnet i gränssnittet följer `CFBundleDisplayName`.
 

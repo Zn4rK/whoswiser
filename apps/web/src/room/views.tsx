@@ -1,27 +1,28 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
-import { APP_NAME, type RoomView } from "@whoswiser/shared";
+import type { RoomView } from "@whoswiser/shared";
 import qrcode from "qrcode-generator";
 import { mascot, wordmark } from "../ui/brand";
 import { subjectIcon } from "../ui/subjects";
 import { VoteSummary } from "./ballot";
 
 const Title = () => <h1 className="sofa-title">{wordmark()}<small>Soffquiz</small></h1>;
-export const Back = () => <a className="sofa-link" href="/">Till {APP_NAME}</a>;
-export const Intro = ({ children }: { children: ReactNode }) =>
-  <section className="sofa-intro">{mascot()}<Title />{children}</section>;
+export const Intro = ({ children, lobby }: { children: ReactNode; lobby?: boolean }) =>
+  <section className={lobby ? "sofa-intro sofa-welcome" : "sofa-intro"}>{mascot()}<Title />{children}</section>;
 
-export function Entry({ label, submit, send, initial, code = false, pending = false }: {
-  label: string; submit: string; send: (text: string) => void; initial?: string; code?: boolean; pending?: boolean;
+export function Entry({ label, submit, send, code = false }: {
+  label: string; submit: string; send: (text: string) => void; code?: boolean;
 }) {
-  const [value, setValue] = useState(initial ?? "");
+  const [value, setValue] = useState("");
   return <form className="sofa-form" onSubmit={event => {
     event.preventDefault();
     if (value.trim()) send(value.trim());
   }}>
-    <label htmlFor="entry" id="name-heading">{label}</label>
-    <input id="entry" type="text" required disabled={pending} maxLength={code ? 6 : 16} autoComplete="off" autoCapitalize={code ? "characters" : "words"}
-      value={value} onChange={event => setValue(code ? event.target.value.toUpperCase() : event.target.value)} />
-    <button className="sofa-cta" disabled={pending || !value.trim()}>{submit}</button>
+    <label htmlFor="entry">{label}</label>
+    <input id="entry" type="text" required maxLength={code ? 6 : 16} autoComplete={code ? "off" : "nickname"}
+      autoCapitalize={code ? "characters" : "words"} spellCheck={false} enterKeyHint="go"
+      placeholder={code ? "Sex tecken" : "Ditt namn"} value={value}
+      onChange={event => setValue(code ? event.target.value.toUpperCase().replace(/\s/g, "") : event.target.value)} />
+    <button className="sofa-cta" disabled={!value.trim()}>{submit}</button>
   </form>;
 }
 

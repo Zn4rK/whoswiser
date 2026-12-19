@@ -1,8 +1,8 @@
 import { expect, it } from "vitest";
-import { defaultCastID, duelInvite, roomPath } from "../src/site";
+import { duelInvite, roomPath } from "../src/site";
 
 it("keeps the web game limited to rooms and the Cast receiver", () => {
-  for (const mode of ["play", "host", "tv"]) {
+  for (const mode of ["play", "tv"]) {
     expect(roomPath("/" + mode)).toEqual({ mode, code: undefined });
     expect(roomPath("/" + mode + "/ABCD45/")).toEqual({ mode, code: "ABCD45" });
   }
@@ -19,8 +19,9 @@ it("only forwards valid app invitation codes", () => {
   }
 });
 
-it("only enables the real receiver on the production origin", () => {
-  expect(defaultCastID("https://whoswiser.com")).toBe("DF92C4B2");
-  expect(defaultCastID("https://whoswiser.com.example.org")).toBe("");
-  expect(defaultCastID("http://localhost:8787")).toBe("");
+it("keeps room creation and control in the native apps", () => {
+  for (const path of ["/host", "/host/", "/host/ABC456", "/host/ABC456/"]) {
+    expect(roomPath(path)).toBeNull();
+    expect(duelInvite(path)).toBeUndefined();
+  }
 });

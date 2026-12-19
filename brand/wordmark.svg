@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-2 0 988 178">
+  <title>Who’s Wiser?</title>
+  <defs>
+    <linearGradient id="vanilla" x2="0" y2="1">
+      <stop stop-color="#fff"/><stop offset=".68" stop-color="#fff9ef"/><stop offset="1" stop-color="#faeaff"/>
+    </linearGradient>
+    <linearGradient id="lemon" x2="0" y2="1">
+      <stop stop-color="#fff297"/><stop offset=".45" stop-color="#ffdc50"/><stop offset="1" stop-color="#ffb534"/>
+    </linearGradient>
+    <path id="W" d="M1 15 Q-2 4 9 2 L24 0 Q33-1 35 9 L42 63 55 21 Q57 14 64 14 L73 14 Q81 14 83 21 L94 63 104 8 Q105-1 115 0 L128 2 Q138 3 135 14 L111 104 Q109 112 100 112 L85 112 Q77 112 74 103 L66 70 55 104 Q53 112 44 112 L28 112 Q19 112 18 103Z"/>
+    <path id="S" d="M61 27 C53 23 43 20 34 22 C26 24 28 30 35 32 L55 38 Q78 45 76 65 C73 98 27 99 5 87 Q-2 84 1 77 L6 67 Q9 61 15 64 C27 70 47 74 47 65 C47 61 41 60 32 58 C14 54 1 49 1 31 C1 1 41-6 69 5 Q76 8 73 15 L69 24 Q67 30 61 27Z"/>
+    <g id="who" transform="translate(24 30) skewX(-5)">
+      <use xlink:href="#W" transform="rotate(-5 67 56)"/>
+      <path transform="translate(133 17) rotate(-3 40 48)" d="M0 10 Q0 2 8 2 L22 2 Q30 2 30 10 V34 H53 V8 Q53 0 61 0 H75 Q83 0 83 8 L82 86 Q82 94 74 94 H60 Q52 94 52 86 V59 H30 V87 Q30 95 22 95 H8 Q0 95 0 87Z"/>
+      <path transform="translate(219 15)" fill-rule="evenodd" d="M47 0 C75 0 94 18 94 47 C94 76 75 95 47 95 C18 95 0 77 0 48 C0 19 18 0 47 0 Z M46 25 C24 25 25 70 47 70 C69 70 70 25 46 25 Z"/>
+      <path transform="translate(315 -9) rotate(8) scale(.92)" d="M3 32 Q9 26 7 24 C-5 20 -1 0 14 0 C35 0 30 29 13 40 Q8 43 3 39 Q-1 36 3 32Z"/>
+      <use xlink:href="#S" transform="translate(344 14) rotate(3 38 47)"/>
+    </g>
+    <g id="wiser" transform="translate(477 22) skewX(-5)">
+      <use xlink:href="#W" transform="translate(0 1) rotate(-3 67 56)"/>
+      <path transform="translate(133 10) rotate(2 16 45)" d="M1 46 Q1 38 9 38 H23 Q31 38 31 46 V96 Q31 104 23 104 H9 Q1 104 1 96Z M12 2 Q16-4 20 2 L24 9 31 13 Q37 16 31 21 L24 25 20 32 Q16 37 12 32 L8 25 1 21 Q-5 16 1 13 L8 9Z"/>
+      <use xlink:href="#S" transform="translate(169 22) rotate(-3 38 47)"/>
+      <path transform="translate(249 24) rotate(3 34 47)" d="M0 9 Q0 1 9 1 H61 Q68 1 68 8 V18 Q68 25 61 25 H29 V36 H55 Q62 36 62 43 V51 Q62 58 55 58 H29 V70 H63 Q70 70 70 77 V87 Q70 94 63 94 H9 Q0 94 0 86Z"/>
+      <path transform="translate(325 27) rotate(4 40 47)" fill-rule="evenodd" d="M0 9 Q0 1 9 1 H42 C84 1 91 43 64 59 L81 85 Q86 95 76 95 H57 Q50 95 47 89 L34 66 H29 V87 Q29 95 21 95 H8 Q0 95 0 87Z M29 24 V44 H39 C54 44 54 24 39 24Z"/>
+    </g>
+    <g id="ask" transform="translate(886 21) rotate(8 38 60)">
+      <path d="M5 10 C16 1 36-2 51 3 C84 13 83 48 58 64 C47 71 42 73 41 80 Q40 85 34 85 H18 Q11 85 11 78 C11 60 19 54 34 45 C51 35 44 24 31 26 Q21 27 14 33 Q7 38 3 28 L0 19 Q-1 14 5 10Z"/>
+      <circle cx="25" cy="106" r="16"/>
+    </g>
+    <g id="letters">
+      <use xlink:href="#who"/><use xlink:href="#wiser"/><use xlink:href="#ask"/>
+    </g>
+  </defs>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M56 77 L262 67 L331 46 L379 70 L381 126 Q353 109 301 124 L54 118 Z M504 58 L615 56 L805 68 L919 45 L891 125 L789 121 L539 105 Z" fill="#28134f"/>
+    <g stroke="#28134f" stroke-width="24" fill="#28134f">
+      <use xlink:href="#letters" y="12"/><use xlink:href="#letters"/>
+    </g>
+    <use xlink:href="#who" fill="#ad8de6" y="5"/>
+    <use xlink:href="#wiser" fill="#ea6e26" y="5"/>
+    <use xlink:href="#ask" fill="#ad8de6" y="5"/>
+    <use xlink:href="#ask" fill="url(#vanilla)"/>
+    <use xlink:href="#who" fill="url(#vanilla)"/>
+    <use xlink:href="#wiser" fill="url(#lemon)"/>
+    <path d="M491 44 L489 36 Q489 31 497 31 H503 M577 46 L581 35 Q582 31 591 32 M758 60 L758 55 H780" stroke="#fffacc" stroke-width="4" fill="none" opacity=".8"/>
+  </g>
+</svg>

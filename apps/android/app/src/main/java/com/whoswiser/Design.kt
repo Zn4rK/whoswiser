@@ -3,8 +3,6 @@ package com.whoswiser
 import androidx.compose.animation.core.*
 import androidx.compose.foundation.*
 import android.animation.ValueAnimator
-import androidx.compose.foundation.text.BasicText
-import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.*
@@ -26,9 +24,6 @@ import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.SpanStyle
-import androidx.compose.ui.text.TextStyle
-import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.*
 import androidx.compose.ui.text.ExperimentalTextApi
@@ -53,18 +48,16 @@ val Edge = Color(0xFFE6DFD7)
 val Good = Color(0xFF007758)
 val palette = listOf(Sun, Mint, Coral, Lilac)
 
-@OptIn(ExperimentalFoundationApi::class)
 @Composable
 internal fun Wordmark(modifier: Modifier = Modifier, large: Boolean = false) {
-    val name = stringResource(R.string.app_name)
-    val title = buildAnnotatedString {
-        append(name)
-        if (name.endsWith('?')) addStyle(SpanStyle(color = Grape), name.lastIndex, name.length)
+    val alignment = if (large) Alignment.Center else Alignment.CenterStart
+    Box(modifier, contentAlignment = alignment) {
+        Image(
+            painterResource(R.drawable.wordmark),
+            contentDescription = stringResource(R.string.app_name),
+            modifier = Modifier.widthIn(max = if (large) 395.dp else 226.dp).fillMaxWidth().aspectRatio(988f / 178f),
+        )
     }
-    BasicText(title, modifier, style = TextStyle(fontFamily = Nunito, fontWeight = FontWeight.Black,
-        color = Ink, lineHeight = 1.16.em, letterSpacing = (-.05).em,
-        textAlign = if (large) TextAlign.Center else TextAlign.Start),
-        maxLines = 1, autoSize = TextAutoSize.StepBased(16.sp, if (large) 52.sp else 31.sp, 1.sp))
 }
 
 @Composable

@@ -1,5 +1,3 @@
-export const TOKEN_KEY = "whoswiser:token";
-
 /** localStorage that degrades to memory when storage is blocked (private mode, sandboxed iframes). */
 interface KeyValue {
   get(key: string): string | null;

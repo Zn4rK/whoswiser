@@ -51,14 +51,7 @@ export const base = defineGlobalStyles({
     minHeight: "100dvh",
     isolation: "isolate"
   },
-  ".wordmark": {
-    font: "1000 1em/1.12 Wiser, var(--display)",
-    whiteSpace: "nowrap",
-    letterSpacing: "-.055em"
-  },
-  ".wordmark span": {
-    color: "var(--accent, #ffe05b)"
-  },
+  ".wordmark": { display: "block", maxWidth: "100%", height: "auto" },
   ".owl": {
     display: "block",
     position: "relative",

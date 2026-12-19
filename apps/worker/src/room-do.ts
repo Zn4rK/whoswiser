@@ -205,8 +205,8 @@ export class RoomDO extends SqliteDurableObject<Env> {
     const ws = pair[1];
     this.ctx.acceptWebSocket(ws, [role === "guest" ? "guest" : "display"]);
     ws.serializeAttachment(user ? { host: user } : {});
-    // Browser guests and hosts identify themselves in their first frame.
-    if (user || (role !== "guest" && role !== "host")) this.send(ws, JSON.stringify(initial.value));
+    // Only guests wait for the identification frame. Host rights are fixed on upgrade.
+    if (role !== "guest") this.send(ws, JSON.stringify(initial.value));
     return new Response(null, { status: 101, webSocket: pair[0] });
   }
 
@@ -229,13 +229,6 @@ export class RoomDO extends SqliteDurableObject<Env> {
         ws.serializeAttachment({ ticket: command.ticket });
         const now = Date.now();
         result = attempt(() => roomView(this.loaded(now), now, command.ticket));
-        break;
-      }
-      case "host": {
-        const user = await verifyToken(command.token, this.env.AUTH_SECRET);
-        if (guest || !user || user !== this.room?.host) return fail("unauthorized");
-        ws.serializeAttachment({ host: user });
-        result = this.view(user);
         break;
       }
       case "next":

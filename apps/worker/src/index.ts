@@ -114,6 +114,7 @@ app.use("/rooms/*", async (c, next) => {
 
 app.get("/rooms/:code/ws", async (c) => {
   if (c.req.header("Upgrade") !== "websocket") return fail("bad_request", "Expected a WebSocket upgrade");
+  if (c.req.query("role") === "host" && !c.req.header("Authorization")) return fail("app_required");
   return roomStub(c.env, RoomCodeSchema.parse(c.req.param("code"))).fetch(c.req.raw);
 });
 
@@ -179,8 +180,21 @@ const me = async (c: { env: Env; var: { userId: string } }): Promise<User> => {
   return user;
 };
 
-app.post("/rooms", async (c) => {
-  // Legacy hosts send an empty POST and have no controls for answering.
+// The remaining room routes are host-only. Reject browsers before contacting
+// any Durable Objects. The client marker can be forged outside a browser,
+// so the signed token and room ownership checks are still required.
+app.use("/rooms/*", async (c, next) => {
+  const headers = c.req.raw.headers;
+  const client = headers.get("X-WhosWiser-Client");
+  if ((client !== "ios" && client !== "android") || headers.has("Origin") ||
+      Array.from(headers.keys()).some((name) => /^sec-fetch-/i.test(name))) {
+    return fail("app_required", "Öppna appen för att skapa och leda ett soffquiz.");
+  }
+  await next();
+});
+
+app.on("POST", ["/rooms", "/rooms/"], async (c) => {
+  // An empty request creates a moderator-only seat.
   const body = await c.req.text();
   const { play } = RoomCreateSchema.parse(body ? JSON.parse(body) : {});
   const [host, blocked] = await Promise.all([me(c), directoryStub(c.env).quarantined()]);

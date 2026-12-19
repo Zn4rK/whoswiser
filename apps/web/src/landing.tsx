@@ -1,62 +1,36 @@
-import { useState } from "react";
-import { RoomCodeSchema } from "@whoswiser/shared";
-import { css } from "../styled-system/css";
+import { useEffect, useState } from "react";
+import { APP_NAME, CATEGORIES, RoomCodeSchema } from "@whoswiser/shared";
 import { mascot, wordmark } from "./ui/brand";
 import { svg } from "./ui/dom";
 import { subjectIcon } from "./ui/subjects";
+import { arrow, ModeArt, phoneIcon, Playroom, ScreenWave, tvIcon } from "./ui/playroom";
 
-const action = css({
-  display: "flex", alignItems: "center", justifyContent: "center", gap: "12px",
-  width: "100%", minHeight: "60px", borderRadius: "19px",
-  fontSize: "22px", fontWeight: "700", color: "var(--colors-plum)", backgroundColor: "var(--colors-gold)",
-  textDecoration: "none", boxShadow: "0 5px 0 #db8e17, 0 11px 20px #23095136",
-  transition: "transform .18s var(--spring), box-shadow .18s",
-  "&:hover": { transform: "translateY(-2px)" },
-  "&:active": { transform: "translateY(4px)", boxShadow: "0 1px 0 #db8e17" },
-  "& svg": { width: "24px" },
-});
-const link = css({
-  display: "inline-flex", gap: "8px", alignItems: "center", justifyContent: "center",
-  color: "var(--colors-cream)", fontWeight: "700", minHeight: "46px", fontSize: "clamp(16px,4.7vw,18px)",
-  textDecoration: "none", "&:hover": { color: "var(--colors-gold)" }, "& svg": { width: "22px" },
-});
-const stack = css({
-  display: "grid", gap: "16px", width: "min(100%, 364px)", margin: "0 auto",
-});
-const sheet = css({
-  display: "grid", justifyItems: "center", gap: "clamp(16px,3.8vh,38px)",
-  textAlign: "center", width: "min(100%, 560px)",
-});
-const codeStyle = css({
-  backgroundColor: "var(--colors-cream)", color: "var(--colors-plum)", borderRadius: "19px", border: "none",
-  width: "100%", minWidth: "0", height: "64px", paddingInline: "12px",
-  boxShadow: "inset 0 3px 0 #2a13462b", fontWeight: "700", letterSpacing: ".18em",
-  fontSize: "28px", textAlign: "center", fontFamily: "var(--body)",
-  "&::placeholder": { color: "#72678c", letterSpacing: "0", fontSize: "22px" },
-});
+declare const __CATEGORY_TOTALS__: Record<string, number>;
+const format = (n: number) => n.toLocaleString("sv-SE");
+const questionCount = Object.values(__CATEGORY_TOTALS__).reduce((sum, n) => sum + n, 0);
+const nav = [["#spel", "Spellägen"], ["#guide", "Så spelar ni"], ["#fragor", "Vanliga frågor"]] as const;
 
 function JoinRoom() {
   const [code, setCode] = useState("");
   const [error, setError] = useState(false);
-  return <>
-    <form className={stack} onSubmit={event => {
-      event.preventDefault();
-      const parsed = RoomCodeSchema.safeParse(code);
-      if (parsed.success) location.assign("/play/" + parsed.data);
-      else setError(true);
-    }}>
-      <input className={codeStyle} aria-label="Rumskod" placeholder="Skriv rumskod" maxLength={6} autoComplete="off"
-        spellCheck={false} autoCapitalize="characters" enterKeyHint="go" value={code}
-        aria-invalid={error} aria-describedby={error ? "error" : undefined}
-        onChange={event => { setError(false); setCode(event.target.value.toUpperCase().replace(/\s/g, "")); }} />
-      {error && <p id="error" role="alert">Ange de sex tecknen som visas på tv:n.</p>}
-      <button className={action}>Gå med i quizet {svg(<path d="M4 12h16m-7-7 7 7-7 7" />)}</button>
-    </form>
-    <nav className={css({ display: "flex", gap: "clamp(22px,8vw,46px)", alignItems: "center" })}>
-      <a className={link} href="/host">{svg(<><circle cx="12" cy="12" r="9"/><path d="M8 12h8m-4-4v8"/></>, 2.2)}Starta quiz</a>
-      <a className={link} href="/tv">{svg(<path d="M5 5h14q3 0 3 3v7q0 3-3 3H5q-3 0-3-3V8q0-3 3-3ZM9 21h6"/>, 2.2)}Visa på tv</a>
-    </nav>
-  </>;
+  return <form className="join-room" onSubmit={event => {
+    event.preventDefault();
+    const parsed = RoomCodeSchema.safeParse(code);
+    if (parsed.success) location.assign("/play/" + parsed.data);
+    else setError(true);
+  }}>
+    <div className="join-bar">
+      <label>
+        {svg(<path d="M5 8h15M4 16h15M10 3 7 21M17 3l-3 18"/>, 2.8)}
+        <input aria-label="Rumskod" placeholder="Rumskod" maxLength={6} autoComplete="off"
+          spellCheck={false} autoCapitalize="characters" enterKeyHint="go" value={code}
+          aria-invalid={error} aria-describedby={error ? "error" : undefined}
+          onChange={event => { setError(false); setCode(event.target.value.toUpperCase().replace(/\s/g, "")); }} />
+      </label>
+      <button className="sun-button">Gå med i quizet {arrow}</button>
+    </div>
+    {error && <p id="error" role="alert">Ange de sex tecknen som visas på tv:n.</p>}
+  </form>;
 }
 
 function Invitation({ code }: { code: string }) {
@@ -69,55 +43,114 @@ function Invitation({ code }: { code: string }) {
       setFeedback("Ange koden i appen.");
     }
   }
-  return <section className={stack}>
-    <button className={codeStyle} onClick={copy} aria-label={"Kopiera duellkod " + code}>
-      {code} <span className={css({ display: "inline-block", width: "20px", verticalAlign: "middle" })}>
-        {svg(<path d="M7 6V3h14v14h-3M3 7h13v14H3Z"/>, 2)}
-      </span>
+  return <>
+    <h1>Du har blivit utmanad på duell!</h1>
+    <button className="invite-code" onClick={copy} aria-label={"Kopiera duellkod " + code}>
+      {code} {svg(<path d="M7 6V3h14v14h-3M3 7h13v14H3Z"/>, 2)}
     </button>
     {feedback && <span role="status">{feedback}</span>}
-    <a className={action} href={"whoswiser://join/" + code}>Öppna i appen</a>
+    <a className="sun-button" href={"whoswiser://join/" + code}>Öppna i appen {arrow}</a>
     <p>Du kan också välja <b>Ange duellkod</b> i appen och skriva in koden ovan.</p>
-    <a className={link} href="/">Till soffquiz</a>
-  </section>;
+    <a href="/">Till soffquiz</a>
+  </>;
 }
 
-// Keep the middle of the screen quiet so the room code stays legible at a distance.
-const doodles = [
-  ["rymden", "16%", "18%", "-22deg"], ["musik", "77%", "22%", "15deg"],
-  ["geografi", "7%", "51%", "-20deg"], ["film", "87%", "48%", "19deg"],
-  ["djur", "19%", "79%", "12deg"], ["vetenskap", "76%", "74%", "21deg"],
+const modes = [
+  { id: "sofa", name: "Soffquiz", label: "Upp till 100 spelare", text: "Rösta på ämnen, svara på mobilen och se vem som prickade rätt på tv:n." },
+  { id: "duel", name: "Duell", label: "1 mot 1", text: "Utmana en vän i sex ronder. Ni turas om att välja kategori och får tre frågor per rond." },
+  { id: "all", name: "Mot alla", label: "10 frågor", text: "Välj ditt bästa ämne eller kör blandat. Jämför resultat med andra som fått samma frågor." },
 ] as const;
 
-export function Landing({ invite, invalid, offline }: { invite?: string; invalid?: boolean; offline?: boolean }) {
-  const message = offline ? "Det gick inte att ladda quizet." : invalid ? "Duellkoden i länken är ogiltig."
-    : invite ? "Du har blivit utmanad på duell!" : "Frågorna på tv:n. Svaren i mobilen.";
-  return <main className={css({
-    minHeight: "100dvh", display: "grid", placeItems: "center", position: "relative",
-    overflow: "hidden", isolation: "isolate", padding: "max(32px,var(--safe-top)) 22px max(24px,var(--safe-bottom))",
-    background: "radial-gradient(ellipse at 50% 24%, #8055ff 0%, #5931d9 48%, #331187 100%)",
-    "&::before": { content: '""', position: "absolute", inset: "0", zIndex: "-1",
-      background: "radial-gradient(#fff2 1.4px,transparent 1.6px) 0 0/32px 32px",
-      maskImage: "linear-gradient(90deg,black,transparent 36% 64%,black)" },
-  })}>
-    <div aria-hidden="true" className={css({
-      display: "none", "@media (min-width: 800px)": { display: "block" }, position: "absolute", inset: "0", zIndex: "-1",
-      fontSize: "clamp(34px,4.7vw,88px)", color: "#e0d1ff38", pointerEvents: "none",
-    })}>
-      {doodles.map(([topic, left, top, rotate]) =>
-        <span key={topic} style={{ position: "absolute", left, top, rotate }}>{subjectIcon(topic)}</span>)}
-    </div>
-    <div className={sheet}>
-      <header className={css({
-        display: "grid", gap: "12px", justifyItems: "center",
-        "& .owl": { width: "clamp(100px,min(27svh,51vw),256px)", marginBottom: "4px" },
-      })}>
-        {mascot()}
-        <h1 className={css({ fontSize: "clamp(38px, 12vw, 78px)", lineHeight: "1", textShadow: "0 4px 0 #33178280" })}>{wordmark()}</h1>
-        <p className={css({ fontSize: "clamp(17px, 4.7vw, 22px)", color: "#f0ebff" })}>{message}</p>
+const faq = [
+  ["Behöver alla ladda ner appen?", "Bara den som startar och leder ett soffquiz behöver appen för iOS eller Android. Gästerna spelar direkt i webbläsaren utan konto. Duell och Mot alla spelar du i appen."],
+  ["Hur hittar jag rumskoden?", "Välj Soffquiz i appen. Koden med sex tecken syns under QR-koden på värdens mobil och på tv:n. Har du fått fem tecken är det en duellkod. Välj Ange duellkod i appen."],
+  ["Kan vi spela utan Chromecast?", "Ja. Öppna tv-vyn i en webbläsare på en större skärm och ange rumskoden. Ni kan också spela med bara mobilerna."],
+  ["Hur väljer vi ämnen och antal frågor?", "Tryck på Rösta på quizet i lobbyn. Välj upp till tre favoriter eller Blandat och önska hur många frågor ni vill spela. Utan röster får ni tio blandade frågor."],
+  ["Måste vi skanna koden igen för nästa omgång?", "Nej. När värden väljer Spela igen stannar alla kvar i rummet och ni får rösta på nytt."],
+] as const;
+
+function GameInfo() {
+  return <>
+    <section className="bound modes" id="spel">
+      <h2>Tre sätt att spela</h2>
+      <div className="mode-list">
+        {modes.map(({ id, name, label, text }) =>
+          <article key={id} className={"mode mode-" + id}>
+            <ModeArt mode={id}/><b>{label}</b>
+            <h3>{name}</h3><p>{text}</p>
+          </article>)}
+      </div>
+    </section>
+    <section id="guide" className="guide bound">
+      <div>
+        <h2>Från soffan till första frågan</h2>
+        <a className="open-app" href="whoswiser://home">{phoneIcon} Öppna appen {arrow}</a>
+        <p>Bara värden behöver appen för iPhone eller Android.</p>
+      </div>
+      <ol>
+        <li><h3>Värden öppnar Soffquiz</h3><p>Ett rum skapas direkt. Värden kan spela med eller bara leda quizet.</p></li>
+        <li><h3>Visa frågorna på tv:n</h3><p>Välj tv i appen med Google Cast eller öppna <a href="/tv">tv-vyn</a> på en större skärm.</p></li>
+        <li><h3>Skanna, rösta och kör!</h3><p>Skanna QR-koden eller skriv in rumskoden här. Välj namn och rösta innan värden startar.</p></li>
+      </ol>
+    </section>
+    <section className="topics bound">
+      <h2>{format(questionCount)} frågor i {CATEGORIES.length} kategorier</h2>
+      <p>Välj ett favoritämne eller blanda frågor från alla kategorier.</p>
+      <details>
+        <summary>Utforska kategorierna</summary>
+        <ul>{CATEGORIES.map(({ id, sv }) => <li key={id}>
+          {subjectIcon(id)}<strong>{sv}</strong><span>{format(__CATEGORY_TOTALS__[sv] ?? 0)} frågor</span>
+        </li>)}</ul>
+      </details>
+    </section>
+    <section id="fragor" className="faq bound">
+      <h2>Vanliga frågor</h2>
+      {faq.map(([title, text]) => <details key={title}><summary>{title}</summary><p>{text}</p></details>)}
+    </section>
+    <footer><div className="bound">
+      <a href="#start">{wordmark()}</a>
+      <a href="/tv">{tvIcon} Visa på tv</a>
+      <a href="#start">Till rumskoden ↑</a>
+    </div></footer>
+  </>;
+}
+
+type LandingProps = { invite?: string; invalid?: boolean; offline?: boolean; formerHost?: boolean };
+
+export function Landing({ invite, invalid, offline, formerHost }: LandingProps) {
+  useEffect(() => {
+    const target = location.hash.slice(1);
+    if (target) document.getElementById(target)?.scrollIntoView();
+  }, []);
+  if (offline || invalid || invite) return <main className="front handoff">
+    <section>
+      {mascot()}
+      <a href="/">{wordmark()}</a>
+      {invite ? <Invitation code={invite}/> : <>
+        <h1>{offline ? "Det gick inte att ladda quizet." : "Duellkoden i länken är ogiltig."}</h1>
+        <a className="sun-button" href={offline ? location.href : "/"}>{offline ? "Försök igen" : "Till soffquiz"}</a>
+      </>}
+    </section>
+  </main>;
+
+  return <main className="front" id="start">
+    <div className="showtime">
+      <header className="bound">
+        <a href="#start">{wordmark()}</a>
+        <nav aria-label="Om spelet">{nav.map(([url, label]) => <a key={url} href={url}>{label}</a>)}</nav>
+        <a className="show-tv" href="/tv">{tvIcon} Visa på tv</a>
       </header>
-      {offline || invalid ? <a href={offline ? location.href : "/"} className={link}>{offline ? "Försök igen" : "Till soffquiz"}</a>
-        : invite ? <Invitation code={invite} /> : <JoinRoom />}
+      <section className="hero bound" aria-label={APP_NAME}>
+        <div className="pitch">
+          <h1>Soffquiz för<br/><em>hela gänget!</em></h1>
+          <p>Svara i mobilen när frågorna visas på tv:n. Gå med via rumskoden eller skanna QR-koden.</p>
+          <JoinRoom/>
+          <a className="how" href="#guide">{phoneIcon}{formerHost ? "Du startar rum i appen. Så gör du" : "Vill du vara värd? Starta i appen"} {arrow}</a>
+        </div>
+        <Playroom/>
+      </section>
+      <ScreenWave/>
     </div>
+    <GameInfo/>
   </main>;
 }

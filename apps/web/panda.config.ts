@@ -1,5 +1,6 @@
 import { defineConfig } from "@pandacss/dev";
 import { colors, keyframes } from "./src/styles/theme";
+import { landing } from "./src/styles/landing";
 import { base } from "./src/styles/base";
 import { sofa } from "./src/styles/sofa";
 
@@ -8,8 +9,5 @@ export default defineConfig({
   include: ["./src/**/*.{ts,tsx}"],
   outdir: "styled-system",
   theme: { extend: { tokens: { colors }, keyframes } },
-  globalFontface: {
-    Wiser: { src: 'url("../src/ui/wordmark.woff") format("woff")', fontDisplay: "swap", fontWeight: "200 1000" },
-  },
-  globalCss: { ...base, ...sofa },
+  globalCss: { ...base, ...sofa, ...landing },
 });

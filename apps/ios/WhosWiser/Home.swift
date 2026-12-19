@@ -20,7 +20,7 @@ struct WelcomeView: View {
                         Glint(color: .sun, width: 35).offset(x: 114, y: -107)
                         Owl()
                     }.frame(height: min(292, max(160, geo.size.height * 0.36)))
-                    BrandTitle(size: 55).rotationEffect(.degrees(-2))
+                    BrandTitle(size: 55)
                         .padding(.top, 5)
                     Text(game.pendingCode.isEmpty ? "Vem är gängets klokaste uggla?" : "Du är inbjuden till en duell!")
                         .font(.rounded(18, .bold)).foregroundStyle(Color.muted).padding(.top, 14)
@@ -64,7 +64,7 @@ struct HomeView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 20) {
                 HStack {
-                    BrandTitle(size: 31).layoutPriority(1)
+                    BrandTitle(size: 31)
                     Spacer()
                     Button { game.path.append(.profile) } label: {
                         HStack(spacing: 9) {

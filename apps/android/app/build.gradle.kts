@@ -12,6 +12,7 @@ require(origin.matches(Regex("https?://[a-zA-Z0-9._-]+(:[0-9]+)?")))
 require(castId.isEmpty() || castId.matches(Regex("[0-9A-Fa-f]{8}")))
 
 val prepareBrand = tasks.register<Sync>("prepareBrand") {
+    from(rootProject.file("../../brand/wordmark.png")) { into("drawable-nodpi") }
     from(rootProject.file("../../brand/owl.png")) { into("drawable-nodpi") }
     from(rootProject.file("../../brand/nunito.ttf")) { into("font") }
     from(rootProject.file("../../brand/OFL.txt")) { into("raw"); rename { "nunito_license.txt" } }
@@ -26,8 +27,8 @@ android {
         applicationId = "com.whoswiser"
         minSdk = 26
         targetSdk = 35
-        versionCode = 7
-        versionName = "0.2.0"
+        versionCode = 8
+        versionName = "0.3.0"
         buildConfigField("String", "ORIGIN", "\"$origin\"")
         buildConfigField("String", "CAST_ID", "\"$castId\"")
     }

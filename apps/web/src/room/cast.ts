@@ -12,14 +12,6 @@ interface Receiver {
   stop(): void;
 }
 
-interface Sender {
-  setOptions(options: { receiverApplicationId: string; autoJoinPolicy: string }): void;
-  addEventListener(type: string, handler: () => void): void;
-  endCurrentSession(stopCasting: boolean): void;
-  requestSession(): Promise<void>;
-  getCurrentSession(): { sendMessage(namespace: string, payload: { code: string }): Promise<void> } | null;
-}
-
 type CastWindow = Window & {
   cast?: { framework: {
     CastReceiverContext?: { getInstance(): Receiver };
@@ -32,10 +24,7 @@ type CastWindow = Window & {
       StandbyState: { STANDBY: string };
       DisconnectReason: { REQUESTED_BY_SENDER: string };
     };
-    CastContext?: { getInstance(): Sender };
-    CastContextEventType?: { SESSION_STATE_CHANGED: string };
   } };
-  __onGCastApiAvailable?: (ready: boolean) => void;
 };
 
 const browser = window as CastWindow;
@@ -102,36 +91,4 @@ export function listenForRoom(onCode: (code: string, sound: boolean) => void, on
     });
     receiver.start({ disableIdleTimeout: true });
   }, onError);
-}
-
-export interface CastControls {
-  start(code: string): Promise<void>;
-  stop?: () => void;
-  shown?: string;
-}
-
-export function prepareSender(appId: string, onChange: (controls: CastControls) => void) {
-  browser.__onGCastApiAvailable = (ready) => {
-    const sender = browser.cast?.framework.CastContext?.getInstance();
-    const events = browser.cast?.framework.CastContextEventType;
-    if (!ready || !sender || !events) return;
-    sender.setOptions({ receiverApplicationId: appId, autoJoinPolicy: "origin_scoped" });
-    let shown: string | undefined;
-    const refresh = () => {
-      const session = sender.getCurrentSession();
-      if (!session) shown = undefined;
-      onChange({ start, shown, stop: session ? () => sender.endCurrentSession(true) : undefined });
-    };
-    const start = async (code: string) => {
-      if (!sender.getCurrentSession()) await sender.requestSession();
-      const session = sender.getCurrentSession();
-      if (!session) throw new Error("Ingen skärm vald");
-      await session.sendMessage(CHANNEL, { code });
-      if (session === sender.getCurrentSession()) shown = code;
-      refresh();
-    };
-    sender.addEventListener(events.SESSION_STATE_CHANGED, refresh);
-    refresh();
-  };
-  load("https://www.gstatic.com/cv/js/sender/v1/cast_sender.js?loadCastFramework=1", () => {}, () => {});
 }

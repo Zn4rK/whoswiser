@@ -17,7 +17,7 @@ export class Player {
   async raw(method: string, path: string, body?: unknown): Promise<Response> {
     return exports.default.fetch(`http://test/api${path}`, {
       method,
-      headers: { Authorization: `Bearer ${this.session.token}` },
+      headers: { Authorization: `Bearer ${this.session.token}`, "X-WhosWiser-Client": "android" },
       body: body === undefined ? undefined : JSON.stringify(body),
     });
   }

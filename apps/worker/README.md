@@ -44,13 +44,22 @@ quarantined IDs. A vote can change the draw at start. Guests use room tickets an
 answers affect only the room scoreboard, keeping the statistics and profile objects
 out of the answer path.
 
-- Use `POST /api/rooms` with a signed user token to create a room. Open
-  `/api/rooms/:code/ws` once per screen. TV screens are public and read-only.
-  A native host provides its bearer token on upgrade. Browser hosts and guests use
-  `?role=host` or `?role=guest` and identify themselves in the first message.
-  The QR contains a public link. The Cast channel carries the code and an optional sound setting.
-- Creating with `{ "play": true }` seats the host using their authenticated UUID. Legacy empty POSTs
-  retain moderator mode. Hosts can change participation and their room nickname in the lobby.
+- The native app creates a room with `POST /api/rooms`. Creation and host-only HTTP
+  commands (`participation`, `next`, `rematch`, `cancel`, `kick`) require a signed
+  user token and `X-WhosWiser-Client: android` or `X-WhosWiser-Client: ios`.
+  The Worker rejects missing or unknown app markers and requests containing
+  `Origin` or `Sec-Fetch-*` with HTTP 403 `app_required` after authentication.
+  This blocks ordinary browser hosting without additional network calls. Custom clients
+  can set their own headers. Verifying a genuine app installation would require a
+  separate attestation system such as Play Integrity or App Attest.
+- Open `/api/rooms/:code/ws` once per screen. The native host sends its bearer token
+  on upgrade. The room validates the token and checks ownership before granting host
+  controls. A socket cannot become a host by sending a message. Browser guests use
+  `?role=guest` and send a guest ticket in their first message. TV screens are public
+  and read-only. The QR contains a public link. The Cast channel carries the code and
+  an optional sound setting.
+- Creating with `{ "play": true }` seats the host using their authenticated UUID.
+  An empty request creates a moderator-only seat. Hosts can change participation and their room nickname in the lobby.
   Their existing socket also delivers their own answers. No second guest session is needed.
 - Players can send one editable ballot with up to three categories or Blandat and an optional
   integer question count. The current maximum is 720, limited by bank size and room lifetime.
@@ -90,13 +99,9 @@ time active, storage operations and retries. [WebRTC](https://webrtc.org/getting
 would still need signaling and may need a [TURN relay](https://webrtc.org/getting-started/turn-server).
 
 Run `SOFFQUIZ_IDLE_MS=15000 node scripts/e2e-soffquiz.mjs` from the repository root
-against the local Worker. A reference run with one web host, a TV, a simulated Cast
-receiver and two guests measured nine HTTP POSTs, eight WebSocket connections and
-54 messages sent to the server. It includes a seven-question game, rematches, two
-cancellations, a guest reload, a voluntary departure and rejoin, a removal and an
-attempt to rejoin with the retired ticket.
-The idle lobby sent no messages or API requests. This test measures client traffic.
-Use production metrics to determine actual charges.
+against the local Worker. The test simulates the native host and Cast receiver,
+drives guests and a TV in Chrome and checks that idle rooms need no requests
+or messages. Use production metrics to determine actual charges.
 
 ## What happens on a duel or pool answer
 

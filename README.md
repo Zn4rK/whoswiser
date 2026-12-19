@@ -1,5 +1,7 @@
 # Who’s Wiser?
 
+[![Who’s Wiser?](brand/wordmark.svg)](https://whoswiser.com/)
+
 A Swedish quiz with native clients for [Android](apps/android/README.md) (Kotlin and
 Jetpack Compose, Android 8+) and [iOS](apps/ios/README.md) (SwiftUI, iOS 17+).
 The apps, [Soffquiz website](https://whoswiser.com/) and TV share one [Cloudflare Worker](apps/worker/README.md).
@@ -16,12 +18,18 @@ The apps, [Soffquiz website](https://whoswiser.com/) and TV share one [Cloudflar
 
 Duell, Mot alla and player profiles are native app features. The [web project](apps/web/README.md)
 uses React, TypeScript and Panda CSS 2.0 for Soffquiz, the TV receiver and a small invitation
-page that opens the native app. The owl, Nunito and its license live in `brand/`.
+page that opens the native app. The native apps create and manage rooms, and the website
+provides guest controls and a display. Use native build 0.3.0 or later when hosting.
+
+The custom vector lettering in `brand/wordmark.svg` is the source for every client. To refresh
+the shared iOS and Android resource, run
+`rsvg-convert -w 1850 brand/wordmark.svg -o brand/wordmark.png` from the repository root.
+The owl, Nunito and its license also live in `brand/`.
 
 | On whoswiser.com | Use |
 | --- | --- |
 | [Home](https://whoswiser.com/) | Enter a six-character room code |
-| [Host](https://whoswiser.com/host) | Choose a name and create a room |
+| [Guide](https://whoswiser.com/#guide) | Learn how to host in the app and join on the web |
 | `/play/ABC456` | Join from a QR code |
 | [TV](https://whoswiser.com/tv) or `/tv/ABC456` | Show questions and votes on a screen |
 | `/cast` | Google Cast Web Receiver |
@@ -38,7 +46,7 @@ npm run build       # TypeScript, Panda CSS, Vite and Worker dry run
 npm run dev:worker  # API and built web client on http://127.0.0.1:8787
 ```
 
-Open [the local host page](http://127.0.0.1:8787/host) and choose a name.
+Open **Soffquiz** in either native app to create a room. Guests can enter the code on [the local website](http://127.0.0.1:8787/).
 Both native apps default to [whoswiser.com](https://whoswiser.com/).
 Use `http://10.0.2.2:8787` in the Android emulator or `http://127.0.0.1:8787`
 in the iOS simulator to connect to a local Worker. See the native guides above for builds,
@@ -48,7 +56,7 @@ For Vite hot reload, run `npm run dev` in another terminal. Soffquiz requires th
 
 ## Play Soffquiz
 
-1. Choose **Soffquiz**. With a configured Cast ID, pick a TV in the native app. The TV receives the room code automatically and the phone controls the game. With no Cast ID, use **Visa på tv** on Android or **Visa i helskärm** on iOS and mirror the screen as described below. A web host can also open the TV link.
+1. Choose **Soffquiz**. With a configured Cast ID, pick a TV in the native app. The TV receives the room code automatically and the phone controls the game. With no Cast ID, use **Visa på tv** on Android or **Visa i helskärm** on iOS and mirror the screen as described below. You can also open the TV page in a browser and enter the room code.
 2. Guests scan the live QR code or enter the code on [the player page](http://127.0.0.1:8787/play). To test locally, open a separate browser profile for each guest.
 3. The host plays too by default. Use **Byt namn** to set a room nickname, or turn off **Jag spelar också** to moderate. Up to 100 players can take part.
 4. After **Hoppa in**, guests tap **Rösta på quizet**. A playing host taps **Rösta** in the app. Each player gets one ballot for **Blandat** or up to three topics, a question count, or both. The host's vote has the same weight as a guest's. The most popular count wins. Use a preset or enter a custom number. Without votes the quiz has ten mixed questions. The TV shows the current leaders.
@@ -62,7 +70,7 @@ For Vite hot reload, run `npm run dev` in another terminal. Soffquiz requires th
 ### Manage the room
 
 - **Avbryt quiz** returns everyone to the lobby, resets scores and votes, and keeps the TV connected. Confirm the choice or use **Fortsätt spela** to keep playing.
-- **Ta bort** beside a guest's name removes them from the room and scoreboard. On the web, open **Spelare** first. Removal blocks that guest ticket for the lifetime of the room, including rematches. Anonymous guests have no permanent account, so a different browser can still join.
+- **Ta bort** beside a guest's name removes them from the room and scoreboard. Removal blocks that guest ticket for the lifetime of the room, including rematches. Anonymous guests have no permanent account, so a different browser can still join.
 - **Lämna quizet** lets a guest leave from their phone. They can scan the QR code again when the lobby is open. Refreshing a page alone preserves a guest's seat and any locked answer.
 
 ### Show the quiz directly from a phone
@@ -105,7 +113,7 @@ or emulator address only works inside that environment. Keep the local Worker pr
 because it uses fixed development secrets.
 
 For another origin, [register its receiver](https://developers.google.com/cast/docs/registration)
-and set the ID in the native builds and `VITE_CAST_APP_ID` in the web build.
+and set the ID in the native builds.
 See [room traffic and cost](apps/worker/README.md#soffquiz-traffic-and-cost).
 
 ## Deploy
@@ -186,12 +194,12 @@ With the built app running on port 8787 and Chrome installed, run
 SOFFQUIZ_IDLE_MS=15000 node scripts/e2e-soffquiz.mjs
 ```
 
-The Soffquiz test checks the app handoff and room entry, decodes the rendered QR code, votes for seven questions, plays on five screens,
+The Soffquiz test checks the app handoff and room entry, decodes the rendered QR code, votes for seven questions,
 reloads one guest and starts another game on the same connections. It checks scores, facts, traffic,
 text fit and mute controls. It cancels a round, checks the category in a mixed game,
 stops Cast mid-question, checks the TV releases its socket and wake lock, and completes
-the quiz on the phones. It also checks departures, rejoining and removal. The Cast SDK and wake
-lock are simulated. Set `CHROME` to
+the quiz on the phones. It also checks departures, rejoining and removal. The script runs two guests, a TV and a Cast receiver in Chrome. It simulates the native
+host via HTTP, the Cast SDK and the screen wake lock. Set `CHROME` to
 choose a browser executable and `SOFFQUIZ_SCREENSHOTS` to capture a playthrough.
 
 ## Known gaps

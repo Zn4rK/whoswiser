@@ -266,6 +266,7 @@ export type AdminQuestion = z.infer<typeof AdminQuestionSchema>;
 
 export const ErrorCodeSchema = z.enum([
   "unauthorized",
+  "app_required",
   "not_found",
   "bad_request",
   "not_your_turn",
@@ -310,10 +311,9 @@ export type RoomVote = z.infer<typeof RoomVoteSchema>;
 export const RoomVoteRequestSchema = InRoom.extend(RoomVoteSchema.shape);
 export const RoomNextSchema = InRoom.extend({ index: z.number().int().min(-1) });
 export const RoomAnswerSchema = InRoom.extend({ index: z.number().int().min(0), choice: z.number().int().min(0).max(3) });
-/** Mobile hosts use a bearer header on upgrade. Browser credentials travel only inside the socket. */
+/** Hosts authenticate on upgrade. Only guest tickets travel in a socket message. */
 export const RoomCommandSchema = z.discriminatedUnion("type", [
   z.object({ type: z.literal("guest"), ticket: RoomTicketSchema }),
-  z.object({ type: z.literal("host"), token: z.string().max(128) }),
   SignUpRequestSchema.extend({ type: z.literal("join") }),
   RoomVoteRequestSchema.extend({ type: z.literal("vote") }),
   RoomNextSchema.extend({ type: z.literal("next") }),

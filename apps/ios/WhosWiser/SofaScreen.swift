@@ -73,7 +73,7 @@ struct SofaScreen: View {
                 Text("Fråga \(room.index + 1) av \(room.total)").font(.rounded(19 * scale))
                     .accessibilityIdentifier("room-progress")
             } else {
-                BrandTitle(size: 23 * scale, light: true)
+                BrandTitle(size: 23 * scale)
             }
             Spacer(minLength: 0)
             if !compact, let question = room.question {

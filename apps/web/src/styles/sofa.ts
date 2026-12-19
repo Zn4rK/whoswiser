@@ -37,7 +37,7 @@ export const sofa = defineGlobalStyles({
     ".sofa-stage.dealt .sofa-category, .sofa-vote-body [aria-pressed=true] .subject-icon": {
       animation: "sofa-turn .32s var(--spring)"
     },
-    ".sofa-stage.dealt h1, .sofa-stage.show-picks .sofa-picks, .sofa-board li, .sofa .arriving, .sofa-ballot[open]": {
+    ".sofa-stage.dealt h1, .sofa-stage.show-picks .sofa-picks, .sofa-board li, .sofa .arriving, .sofa dialog[open]": {
       animation: "sofa-in .24s var(--glide) backwards"
     },
     ".sofa-stage.dealt .sofa-option": {
@@ -92,19 +92,23 @@ export const sofa = defineGlobalStyles({
   ".sofa .sofa-title": {
     color: "var(--colors-cream)",
     fontSize: "2.92em",
-    transform: "rotate(-3deg)",
-    textShadow: "0 .06em #29126e",
-    margin: "-.28em 0 .17em",
+    margin: "-.15em 0 .17em",
     overflowWrap: "normal"
+  },
+  ".sofa-title .wordmark": {
+    display: "block",
+    width: "min(5.3em, 81vw)",
+    height: "auto",
+    margin: "0 auto"
   },
   ".sofa-title small": {
     display: "block",
     width: "max-content",
-    margin: ".22em auto 0",
+    margin: ".45em auto 0",
     color: "var(--colors-mint)",
-    fontSize: ".37em",
+    fontSize: ".31em",
     fontWeight: "800",
-    letterSpacing: ".04em",
+    letterSpacing: ".16em",
     textShadow: "none",
     textTransform: "uppercase"
   },
@@ -116,6 +120,24 @@ export const sofa = defineGlobalStyles({
   },
   ".sofa-intro": {
     width: "min(100%, 22em)"
+  },
+  ".sofa-welcome h2": {
+    fontSize: "1.65em"
+  },
+  ".sofa-welcome .sofa-hint": {
+    color: "#e5dcff",
+    fontSize: ".92em"
+  },
+  ".sofa .sofa-welcome .owl": {
+    width: "min(7em, 17vh)"
+  },
+  ".sofa.phone main": {
+    flex: "0 0 auto",
+    marginTop: "auto",
+    paddingBottom: "1.3em"
+  },
+  ".sofa.phone main:has(+ .sofa-notice)": {
+    marginBottom: "auto"
   },
   ".sofa .owl": {
     position: "relative",
@@ -157,8 +179,8 @@ export const sofa = defineGlobalStyles({
     color: "var(--colors-plum)"
   },
   ".sofa-form": {
-    gap: ".55em",
-    width: "min(100%, 16em)"
+    gap: ".72em",
+    width: "min(100%, 18em)"
   },
   ".sofa-form label": {
     fontWeight: "700"
@@ -168,8 +190,9 @@ export const sofa = defineGlobalStyles({
     background: "var(--colors-cream)",
     fontSize: "1.2em",
     width: "100%",
-    padding: ".55em",
-    borderRadius: ".75em",
+    padding: ".65em",
+    boxShadow: "inset 0 .12em 0 #21194126",
+    borderRadius: ".82em",
     border: "none",
     color: "var(--colors-plum)",
     fontWeight: "700"
@@ -178,8 +201,15 @@ export const sofa = defineGlobalStyles({
     textTransform: "uppercase",
     letterSpacing: ".15em"
   },
-  ".sofa-form button": {
-    width: "100%"
+  ".sofa-form input::placeholder": {
+    font: "600 .85em var(--body)",
+    color: "#75698e",
+    textTransform: "none",
+    letterSpacing: "0"
+  },
+  ".sofa-form button, .sofa footer > .sofa-cta": {
+    width: "100%",
+    fontSize: "1.1em"
   },
   ".sofa-cta": {
     borderRadius: ".85em",
@@ -204,13 +234,22 @@ export const sofa = defineGlobalStyles({
     fontWeight: "700",
     textUnderlineOffset: ".25em"
   },
-  ".sofa footer:not(:empty)": {
+  ".sofa footer": {
     display: "flex",
-    padding: "0 4vw max(4vh, var(--safe-bottom))",
+    flexDirection: "column",
+    flex: "none",
+    width: "min(90%, 18em)",
+    textAlign: "center",
+    paddingBottom: "max(3vh, var(--safe-bottom))",
+    marginBottom: "auto",
     alignItems: "center",
-    justifyContent: "center",
-    gap: "1em",
-    flexWrap: "wrap"
+    gap: ".65em"
+  },
+  ".sofa footer > .sofa-link": {
+    color: "#ede7ff",
+    minHeight: "44px",
+    fontFamily: "var(--body)",
+    fontWeight: "600"
   },
   ".sofa-notice:not(:empty)": {
     position: "fixed",
@@ -444,7 +483,35 @@ export const sofa = defineGlobalStyles({
     fontSize: ".94em",
     overflowWrap: "anywhere"
   },
-  ".sofa-poll strong, .sofa-voted": {
+  ".sofa-voted": {
+    display: "grid",
+    gap: ".7em",
+    width: "min(100%, 18em)",
+    padding: ".95em .85em",
+    borderRadius: "1.1em",
+    background: "#2b126a99",
+    border: "1px solid #ffffff22"
+  },
+  ".sofa-voted div": {
+    display: "flex",
+    gap: ".35em",
+    justifyContent: "center",
+    flexWrap: "wrap"
+  },
+  ".sofa-voted span": {
+    display: "inline-flex",
+    alignItems: "center",
+    gap: ".35em",
+    padding: ".4em .72em",
+    borderRadius: ".8em",
+    fontWeight: "700",
+    fontSize: ".86em",
+    background: "#ede7ff22"
+  },
+  ".sofa-voted .subject-icon": {
+    color: "var(--colors-gold)"
+  },
+  ".sofa-poll strong, .sofa-voted strong": {
     color: "var(--colors-mint)"
   },
   ".sofa-poll > span": {
@@ -452,10 +519,6 @@ export const sofa = defineGlobalStyles({
   },
   ".sofa-poll strong": {
     lineHeight: "1.28"
-  },
-  ".sofa-intro .sofa-poll": {
-    width: "min(100%, 20em)",
-    fontSize: ".88em"
   },
   ".sofa-fact": {
     width: "100%",
@@ -489,154 +552,141 @@ export const sofa = defineGlobalStyles({
   ".sofa-option > span": {
     minWidth: "0"
   },
-  ".sofa-join": {
-    display: "flex",
-    gap: ".4em",
-    alignItems: "center",
-    fontWeight: "700",
-    cursor: "pointer"
-  },
-  ".sofa-join input": {
-    width: "1.3em",
-    height: "1.3em",
-    accentColor: "var(--colors-mint)"
-  },
-  ".sofa-ballot": {
-    width: "min(94vw, 29em)",
-    color: "var(--colors-cream)",
-    background: "#392185",
-    border: "0",
-    padding: "0",
-    borderRadius: "1.4em",
-    fontSize: "clamp(16px, 4vw, 19px)",
-    boxShadow: "0 .35em 0 #200e53"
-  },
-  ".sofa-name, .sofa-manage": {
+  ".sofa dialog": {
+    color: "var(--colors-plum)",
+    background: "var(--colors-cream)",
     border: "none",
-    borderRadius: "1.4em",
-    padding: "1.3em",
-    textAlign: "center",
-    background: "#392185",
-    color: "var(--colors-cream)",
-    fontSize: "clamp(16px, 4vw, 21px)"
+    padding: "0",
+    borderRadius: "1.55em",
+    fontSize: "clamp(16px, 4vw, 19px)",
+    boxShadow: "0 .35em 0 #d9c9b8, 0 1.2em 3em #10072966"
   },
-  ".sofa-name p, .sofa-manage p": {
-    margin: ".75em auto"
+  ".sofa dialog::backdrop": {
+    background: "#160940bf"
   },
-  ".sofa-name .sofa-link, .sofa-manage .sofa-link, .sofa footer button.sofa-link": {
+  ".sofa dialog :focus-visible": {
+    outlineColor: "#6139ed"
+  },
+  ".sofa dialog .sofa-link": {
+    color: "#592fde",
     minHeight: "44px"
   },
-  ".sofa-manage": {
-    width: "min(94vw, 23em)",
-    overflowWrap: "anywhere",
-    maxHeight: "85vh"
+  ".sofa-leave": {
+    width: "min(90vw, 23em)",
+    textAlign: "center"
   },
-  ".sofa-manage header, .sofa-manage li, .sofa-actions": {
-    display: "flex",
-    justifyContent: "space-between",
-    alignItems: "center",
-    gap: ".75em"
+  ".sofa-leave h2": {
+    margin: "1.1em .7em .5em"
   },
-  ".sofa-manage ul": {
-    padding: "0",
-    margin: ".5em 0 0"
-  },
-  ".sofa-manage li": {
-    textAlign: "left",
-    padding: ".3em 0",
-    borderTop: "1px solid #ffffff30"
-  },
-  ".sofa-manage li .sofa-link": {
-    color: "#ffcdcb",
-    flex: "none"
+  ".sofa-leave p": {
+    margin: "0 1.2em",
+    color: "#615675"
   },
   ".sofa-actions": {
+    display: "flex",
     justifyContent: "center",
+    alignItems: "center",
+    gap: "1em",
     flexWrap: "wrap",
-    marginTop: "1.2em"
+    margin: "1.3em 1em"
   },
   ".sofa-actions .sofa-cta": {
     paddingInline: "1em",
     background: "#ff9a94",
     boxShadow: "0 .22em #c65065"
   },
-  ".sofa dialog::backdrop": {
-    background: "#100729be"
+  ".sofa-ballot": {
+    width: "min(95vw, 31em)"
   },
   ".sofa-ballot form": {
     display: "flex",
     flexDirection: "column",
-    maxHeight: "88dvh"
+    maxHeight: "min(88dvh, 52em)"
   },
   ".sofa-ballot header, .sofa-save": {
-    padding: ".7em 1.1em",
-    background: "#2a156c",
+    flex: "none",
+    padding: ".9em 1.2em",
     display: "flex",
     alignItems: "center",
     justifyContent: "space-between"
   },
+  ".sofa-ballot header": {
+    borderBottom: "1px solid #e8dfd8"
+  },
   ".sofa-ballot header button": {
     fontSize: "1.6em",
     minWidth: "44px",
-    height: "44px"
+    height: "44px",
+    borderRadius: "50%",
+    background: "#eee7ff",
+    color: "#5226cb"
   },
   ".sofa-vote-body": {
-    padding: ".9em 1.1em 1.1em",
+    padding: "1em 1.2em 1.25em",
     overflow: "auto",
     overscrollBehavior: "contain"
   },
   ".sofa-vote-body h3": {
     margin: "0",
-    font: "800 1.12em var(--display)"
+    font: "800 1.12em var(--display)",
+    letterSpacing: "-.02em"
   },
   ".sofa-vote-body p": {
     fontSize: ".95em",
-    color: "#dbd3ff"
+    color: "#655879"
   },
   ".sofa-counts, .sofa-categories": {
     display: "flex",
     flexWrap: "wrap",
-    gap: ".42em",
+    gap: ".54em",
     marginTop: ".7em"
   },
   ".sofa-counts": {
-    marginBottom: "1em"
+    marginBottom: "1.35em"
   },
   ".sofa-vote-body :is(button,input)": {
-    borderRadius: ".72em",
-    padding: ".5em .68em",
-    background: "#593cb9",
-    minHeight: "44px",
-    fontSize: ".94em",
+    borderRadius: ".86em",
+    padding: ".56em .7em",
+    color: "var(--colors-plum)",
+    background: "#fff",
+    boxShadow: "0 .14em #e8ded6",
+    minHeight: "46px",
+    fontSize: ".96em",
     flex: "auto",
-    border: "1px solid #ffffff27"
+    border: "1px solid #e8ded6"
   },
-  ".sofa-counts input": {
+  ".sofa-vote-body input": {
+    minWidth: "0",
     width: "7em",
     textAlign: "center",
-    color: "var(--colors-plum)",
-    background: "var(--colors-cream)"
+    fontWeight: "700"
   },
-  ".sofa-vote-body button[aria-pressed=true]": {
+  ".sofa-vote-body input::placeholder": {
+    color: "#75698e"
+  },
+  ".sofa-vote-body button[aria-pressed=true], .sofa-counts input:not(:placeholder-shown)": {
+    borderColor: "#2ab191",
     background: "var(--colors-mint)",
-    color: "var(--colors-plum)"
+    boxShadow: "0 .14em #2ab191"
+  },
+  ".sofa-vote-body .sofa-counts button": {
+    minWidth: "42px"
   },
   ".sofa-categories button": {
     display: "flex",
     alignItems: "center",
     justifyContent: "center",
     textWrap: "balance",
-    gap: ".48em",
-    transition: "background .16s, color .16s"
+    gap: ".5em"
   },
   ".sofa-categories .subject-icon": {
-    color: "#ffdf79"
+    color: "#653be0"
   },
   ".sofa-categories [aria-pressed=true] .subject-icon": {
     color: "var(--colors-plum)"
   },
   ".sofa-vote-body button:disabled": {
-    opacity: ".48"
+    opacity: ".55"
   },
   ".sofa :is(.sofa-cta, .sofa-option, .sofa-categories button)": {
     transition: "transform .18s var(--spring), box-shadow .18s, background-color .18s"
@@ -644,12 +694,18 @@ export const sofa = defineGlobalStyles({
   ".sofa-categories button:enabled:active": {
     transform: "scale(.96)"
   },
+  ".sofa-save": {
+    borderTop: "1px solid #e8dfd8"
+  },
   ".sofa-save .sofa-link": {
     textDecoration: "underline",
     minHeight: "44px"
   },
   ".sofa-save .sofa-cta": {
-    paddingInline: "1em"
+    paddingInline: "1em",
+    color: "white",
+    background: "#6239ed",
+    boxShadow: "0 .22em #43229e"
   },
   ".sofa.tv .sofa-lobby .owl": {
     width: "min(8em, 21vh)"
@@ -792,25 +848,6 @@ export const sofa = defineGlobalStyles({
     },
     ".sofa .sofa-title": {
       fontSize: "min(2.92em, 13.2vw)"
-    },
-    ".sofa.host .sofa-lobby": {
-      gap: ".6em"
-    },
-    ".sofa.host .sofa-party": {
-      gap: ".45em"
-    },
-    ".sofa.host .sofa-invite a": {
-      width: "min(100%, 22vh)"
-    },
-    ".sofa.host .sofa-invite": {
-      padding: ".75em",
-      gap: ".3em"
-    },
-    ".sofa.host footer": {
-      gap: ".8em"
-    },
-    ".sofa.host .sofa-cta": {
-      padding: ".65em 1em"
     }
   }
 });

@@ -34,8 +34,8 @@ fun Welcome(game: Game) {
         Twinkle(30, Mint, Modifier.offset(x = 111.dp, y = 62.dp))
         Owl(231)
     }
-    Wordmark(Modifier.fillMaxWidth().arrive(30).rotate(-2.5f), large = true)
-    Copy(if (game.inviteCode.isEmpty()) "Vem i gänget är klokast?" else "Du är inbjuden till en duell!", centered = true, size = 18)
+    Wordmark(Modifier.fillMaxWidth().arrive(30), large = true)
+    Copy(if (game.inviteCode.isEmpty()) "Vem är gängets klokaste uggla?" else "Du är inbjuden till en duell!", centered = true, size = 18)
     if (game.hasSession) {
         if (!game.busy) {
             CTA("Anslut igen") { game.resumeSession() }

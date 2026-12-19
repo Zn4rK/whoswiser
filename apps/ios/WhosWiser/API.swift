@@ -27,6 +27,7 @@ struct Failure: LocalizedError {
     init(_ code: String) { self.code = code }
     var errorDescription: String? {
         switch code {
+        case "app_required": "Uppdatera appen för att leda soffquizet."
         case "unauthorized": "Din spelare finns inte längre. Välj ett namn igen."
         case "not_found": "Spelet hittades inte. Kontrollera koden."
         case "duel_full": "Duellen är redan full."
@@ -128,6 +129,7 @@ struct API {
         let endpoint = Settings.origin.appendingPathComponent("api").appendingPathComponent(path)
         var request = URLRequest(url: endpoint, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 12)
         request.httpMethod = body == nil ? "GET" : "POST"
+        request.setValue("ios", forHTTPHeaderField: "X-WhosWiser-Client")
         request.httpBody = body
         if body != nil { request.setValue("application/json", forHTTPHeaderField: "Content-Type") }
         if let token { request.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization") }

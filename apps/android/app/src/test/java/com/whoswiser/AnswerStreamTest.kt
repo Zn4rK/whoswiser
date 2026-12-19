@@ -30,6 +30,7 @@ class AnswerStreamTest {
             assertFalse(finalStats.isCompleted)
             val request = server.takeRequest()
             assertEquals("application/x-ndjson", request.getHeader("Accept"))
+            assertEquals("android", request.getHeader("X-WhosWiser-Client"))
             assertEquals("Bearer guest", request.getHeader("Authorization"))
             // The mock server has sent only the first line. Reading the whole body would fail this.
             delay(100)

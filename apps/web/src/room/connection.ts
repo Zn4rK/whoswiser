@@ -3,15 +3,14 @@ import type { RoomCommand, RoomView } from "@whoswiser/shared";
 interface ConnectionOptions {
   code: string;
   ticket?: string;
-  token?: string;
   show: (view: RoomView) => void;
   notice: (message: string) => void;
   expired: () => void;
-  unauthorized?: () => void;
+  unauthorized: () => void;
   removed: (kicked: boolean) => void;
 }
 
-type Move = Extract<RoomCommand, { type: "answer" | "join" | "next" | "vote" }>;
+type Move = Extract<RoomCommand, { type: "answer" | "join" | "vote" }>;
 
 function awaitingVote(view: RoomView, move: Extract<Move, { type: "vote" }>) {
   if (!view.voting || !view.you) return false;
@@ -25,8 +24,8 @@ function awaitingVote(view: RoomView, move: Extract<Move, { type: "vote" }>) {
  * Never poll a healthy socket. After a disconnect, reconcile pending moves
  * against the next snapshot. An indexed move can never affect another question.
  */
-export function connectRoom({ code, token, ticket, show, notice, expired, unauthorized, removed }: ConnectionOptions) {
-  const role = ticket ? "guest" : token ? "host" : "display";
+export function connectRoom({ code, ticket, show, notice, expired, unauthorized, removed }: ConnectionOptions) {
+  const role = ticket ? "guest" : "display";
   const path = "/api/rooms/" + code;
   const url = location.origin.replace(/^http/, "ws") + path + "/ws?role=" + role;
   let socket: WebSocket | undefined;
@@ -77,7 +76,6 @@ export function connectRoom({ code, token, ticket, show, notice, expired, unauth
     if (pending) {
       const outstanding = pending.type === "join" ? !view.you && view.phase === "lobby"
         : pending.type === "vote" ? awaitingVote(view, pending)
-        : pending.type === "next" ? pending.index === view.index && view.phase !== "finished"
         : pending.index === view.index && view.phase === "question" && view.choice === null;
       if (!outstanding || ("game" in pending && pending.game !== view.game)) pending = undefined;
     }
@@ -103,7 +101,6 @@ export function connectRoom({ code, token, ticket, show, notice, expired, unauth
     ws.onopen = () => {
       if (socket !== ws) return;
       if (ticket) ws.send(JSON.stringify({ type: "guest", ticket }));
-      else if (token) ws.send(JSON.stringify({ type: "host", token }));
     };
     ws.onmessage = ({ data }) => {
       if (socket !== ws) return;
@@ -116,11 +113,7 @@ export function connectRoom({ code, token, ticket, show, notice, expired, unauth
       pending = undefined;
       clearTimeout(watchdog);
       if (error.code === "not_found") { stop(); expired(); }
-      else if (error.code === "unauthorized") {
-        stop();
-        if (unauthorized) unauthorized();
-        else notice("Du behöver behörighet för att styra rummet.");
-      }
+      else if (error.code === "unauthorized") { stop(); unauthorized(); }
       else if (move?.type === "join") notice(error.message);
       else if (move?.type === "vote" && error.code === "bad_request") notice("Välj upp till tre ämnen eller Blandat och kontrollera antalet frågor.");
       else reconnect();

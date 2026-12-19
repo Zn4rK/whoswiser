@@ -12,6 +12,16 @@ export function VoteSummary({ voting, total }: { voting: Voting; total: number }
   </div>;
 }
 
+// Only the TV and native host receive every lobby update. Each guest sees their own confirmed vote.
+export function MyVote({ vote }: { vote: RoomVote }) {
+  return <div className="sofa-voted" role="status">
+    <strong>✓ Din röst är sparad</strong>
+    <div>{vote.categories.map(name => <span key={name}>{subjectIcon(name)}{name}</span>)}
+      {vote.count && <span>{vote.count}{vote.count === 1 ? " fråga" : " frågor"}</span>}
+    </div>
+  </div>;
+}
+
 /** Keep the draft private until the player saves, even while votes come in. */
 export function Ballot({ voting, submit, close }: {
   voting: Voting; submit: (vote: RoomVote) => void; close: () => void;
@@ -36,7 +46,7 @@ export function Ballot({ voting, submit, close }: {
     close();
   }}>
     <header>
-      <h2 id="vote-heading">Rösta på quizet</h2>
+      <h2 id="ballot-heading">Rösta på quizet</h2>
       <button type="button" onClick={close} aria-label="Stäng">×</button>
     </header>
     <div className="sofa-vote-body">
@@ -48,7 +58,7 @@ export function Ballot({ voting, submit, close }: {
           placeholder="Eget antal" aria-label="Eget antal frågor" value={count} onChange={event => setCount(event.target.value)} />
       </div>
       <h3>Vilka ämnen?</h3>
-      <p>Välj Blandat eller upp till tre favoriter. Flest röster vinner.</p>
+      <p>Välj Blandat eller upp till tre favoriter.</p>
       <div className="sofa-categories">{names.map(name =>
         <button type="button" key={name} onClick={() => toggle(name)}
           aria-pressed={selected.has(name)} disabled={!selected.has(name) && selected.size === 3 && name !== MIXED_CATEGORY}>

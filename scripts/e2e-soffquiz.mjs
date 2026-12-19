@@ -3,13 +3,14 @@
  * node scripts/e2e-soffquiz.mjs [http://127.0.0.1:8787]
  * CHROME selects an executable, SOFFQUIZ_SCREENSHOTS an optional PNG directory.
  * SOFFQUIZ_IDLE_MS adds quiet lobby time before play, e.g. 15000 for hibernation.
+ * Host commands use the native HTTP contract. Four Chrome contexts run the guests, TV and Cast.
  * Traffic is measured on the client. Static assets and the Cast SDK are excluded.
  */
 import assert from "node:assert/strict";
 import { mkdir } from "node:fs/promises";
 import { join } from "node:path";
 import { setTimeout as sleep } from "node:timers/promises";
-import { chromium } from "playwright-core";
+import { chromium, request } from "playwright-core";
 import { PNG } from "pngjs";
 import decode from "jsqr";
 
@@ -74,7 +75,7 @@ async function stressTV(page) {
   await shot(page, "long-reveal");
 }
 
-async function cast(receiver, code, sender) {
+async function cast(receiver, code) {
   // Exercise the real receiver page and message listener without a physical Chromecast.
   await receiver.addInitScript(() => {
     // A sender may repeat the room code before the display gets its first frame.
@@ -136,20 +137,14 @@ async function cast(receiver, code, sender) {
       getStandbyState: () => window.standby,
       stop: () => { window.stops++; window.events.shutdown(); },
       addCustomMessageListener: (channel, handler) => { window.onRoom = { channel, handler }; },
-      start: () => { window.ready = true; }
+      start: (options) => { window.ready = true; window.disableIdleTimeout = options?.disableIdleTimeout; }
     }) } } };`,
   }));
   await receiver.goto("/cast");
   await receiver.waitForFunction(() => window.ready && window.onRoom);
+  assert.equal(await receiver.evaluate(() => window.disableIdleTimeout), true, "Cast must disable its idle timer");
   assert.equal(await receiver.evaluate(() => window.onRoom.channel), "urn:x-cast:com.whoswiser.room");
-  if (sender) {
-    await sender.getByRole("button", { name: "Casta till tv" }).click();
-    const sent = await sender.evaluate(() => window.sentRoom);
-    assert.deepEqual(sent, { channel: "urn:x-cast:com.whoswiser.room", data: { code }, appId: "DF92C4B2" });
-    await receiver.evaluate((message) => window.onRoom.handler(message), { data: sent.data });
-  } else {
-    await receiver.evaluate((code) => window.onRoom.handler({ data: { code } }), code);
-  }
+  await receiver.evaluate((code) => window.onRoom.handler({ data: { code } }), code);
   assert.equal(await receiver.locator(".sofa-invite strong").innerText(), code);
   await receiver.getByText("Skanna för att spela och rösta").waitFor();
   assert.equal(await receiver.evaluate(() => window.locks), 1);
@@ -194,12 +189,7 @@ async function checkAwake(receiver) {
   await shot(receiver, "cast-awake");
 }
 
-async function stopCast(receiver, code, sender) {
-  if (sender) {
-    await sender.getByRole("button", { name: "Stoppa cast" }).click();
-    assert.equal(await sender.evaluate(() => window.stopReceiver), true);
-    await sender.getByRole("button", { name: "Casta till tv" }).waitFor();
-  }
+async function stopCast(receiver, code) {
   await receiver.evaluate((code) => {
     window.senders = [];
     window.events.leave({ senderId: "phone", reason: "user" });
@@ -237,7 +227,45 @@ async function checkDisconnectTimeout(receiver) {
   assert.equal(await receiver.evaluate(() => window.stops), 1, "An abandoned receiver must shut down");
 }
 
-async function play(browser) {
+// Use Playwright's standalone HTTP context. A browser adds Origin and Sec-Fetch
+// headers to same-site POSTs, which must be rejected even with a valid token.
+const nativeTraffic = { GET: 0, POST: 0, WS: 0, sent: 0, received: 0 };
+async function nativeHost(client) {
+  const headers = { "X-WhosWiser-Client": "android" };
+  async function post(path, data, browserHeaders) {
+    nativeTraffic.POST++;
+    const response = await client.post("/api/" + path, {
+      headers: { ...headers, ...browserHeaders }, data, maxRedirects: 0, timeout: 10_000,
+    });
+    const body = await response.json();
+    if (browserHeaders) {
+      assert.equal(response.status(), 403, "Browser must not control rooms via " + path);
+      assert.equal(body.error.code, "app_required");
+    } else {
+      assert.equal(response.status(), 200, path + " failed: " + body.error?.message);
+    }
+    return body;
+  }
+  const { token } = await post("users", { name: "Värd" });
+  assert.ok(token);
+  headers.Authorization = "Bearer " + token;
+  await post("rooms", { play: true }, { Origin: base });
+  let view = await post("rooms", { play: true });
+  const { code } = view;
+  assert.match(code, /^[A-HJKMNP-Z2-9]{6}$/);
+  assert.equal(view.phase, "lobby");
+  assert.equal(view.you, "Värd");
+  const prefix = "rooms/" + code + "/";
+  await post(prefix + "next", { game: view.game, index: view.index }, { "Sec-Fetch-Mode": "cors" });
+  async function move(action, body = {}) {
+    view = await post(prefix + action, { game: view.game, ...body });
+    assert.equal(view.code, code);
+    return view;
+  }
+  return { code, move, next: () => move("next", { index: view.index }) };
+}
+
+async function play(browser, client) {
   const screen = async (role, width, height) => {
     const context = await browser.newContext({
       baseURL: base, viewport: { width, height }, reducedMotion: role === "Cast" ? "no-preference" : "reduce", hasTouch: width < 500,
@@ -247,36 +275,11 @@ async function play(browser) {
     return page;
   };
   const all = await Promise.all([
-    screen("Host", 430, 900), screen("TV", 1280, 720), screen("Cast", 1080, 640),
+    screen("TV", 1280, 720), screen("Cast", 1080, 640),
     screen("Mira", 390, 844), screen("Otto", 360, 740),
   ]);
-  const [host, tv, receiver, mira, otto] = all;
+  const [tv, receiver, mira, otto] = all;
   const hosted = base === "https://whoswiser.com";
-  if (hosted) {
-    // Let the real web sender select the application and send a room to a fake Cast device.
-    await host.route("https://www.gstatic.com/cv/js/sender/**", (route) => route.fulfill({
-      contentType: "application/javascript",
-      body: `let session, appId, changed;
-        const sender = {
-          setOptions(options) { appId = options.receiverApplicationId; },
-          addEventListener(type, handler) { if (type === "session") changed = handler; },
-          endCurrentSession(stop) {
-            window.stopReceiver = stop;
-            session = null;
-            changed();
-          },
-          getCurrentSession() { return session; },
-          async requestSession() {
-            session = { async sendMessage(channel, data) { window.sentRoom = { appId, channel, data }; } };
-            changed();
-          }
-        };
-        window.cast = { framework: {
-          CastContextEventType: { SESSION_STATE_CHANGED: "session" }, CastContext: { getInstance: () => sender }
-        } };
-        window.__onGCastApiAvailable(true);`,
-    }));
-  }
   const displays = [tv, receiver];
   const guests = [[mira, "Mira"], [otto, "Otto"]];
   const scores = { Alex: 0, Mira: 0, Otto: 0 };
@@ -288,33 +291,44 @@ async function play(browser) {
     return categories[0];
   };
 
-  await host.goto("/join/abc45");
-  const invitation = host.getByRole("link", { name: "Öppna i appen" });
+  await mira.goto("/join/abc45");
+  const invitation = mira.getByRole("link", { name: "Öppna i appen" });
   assert.equal(await invitation.getAttribute("href"), "whoswiser://join/ABC45");
-  await shot(host, "invite");
-  await host.goto("/pool");
-  await host.getByRole("textbox", { name: "Rumskod" }).waitFor();
-  assert.equal(host.url(), base + "/", "retired browser games return to the room entrance");
+  await shot(mira, "invite");
+  const host = await nativeHost(client);
+  const { code } = host;
+  for (const path of ["/pool", "/host", "/host/" + code]) {
+    await mira.goto(path);
+    await mira.getByRole("textbox", { name: "Rumskod" }).waitFor();
+    assert.equal(mira.url(), base + "/", path + " must return to the guest entrance");
+    assert.equal(await mira.locator('a[href^="/host"]').count(), 0);
+    assert.equal(await mira.getByText(/^(Starta quiz(et)?|Skapa rum|Casta till tv)$/).count(), 0);
+  }
   assert.deepEqual(http, [], "no API calls for invitations or the landing page");
-  await shot(host, "landing");
+  assert.deepEqual(sockets, [], "retired browser games must not connect to a room");
+  await mira.goto("/");
+  await mira.getByRole("textbox", { name: "Rumskod" }).waitFor();
+  await mira.evaluate(() => document.fonts.ready);
+  await shot(mira, "landing");
   await tv.goto("/");
   await tv.getByRole("textbox", { name: "Rumskod" }).waitFor();
   await tv.evaluate(() => document.fonts.ready);
   await shot(tv, "desktop");
-  await host.getByRole("link", { name: "Starta quiz" }).click();
-  await host.getByRole("textbox", { name: "Vad heter du?" }).fill("Värd");
-  await host.getByText("Skapa rum").click();
-  const code = await host.locator(".sofa-invite strong").innerText();
-  assert.match(code, /^[A-HJKMNP-Z2-9]{6}$/);
+  await tv.getByText("Utforska kategorierna").click();
+  const counts = await tv.locator(".topics li span").allTextContents();
+  assert.equal(counts.length, 24);
+  assert.ok(counts.every(count => parseInt(count, 10) > 0));
+  await tv.getByText("Behöver alla ladda ner appen?").click();
+  await tv.locator(".faq details[open] p").waitFor();
+  assert.deepEqual(http, [], "game info and the FAQ must work without API calls");
   await tv.goto("/tv/" + code);
-  await tv.locator(".sofa-invite img").waitFor();
+  await tv.locator(".sofa-invite img").evaluate(image => image.decode());
   const png = PNG.sync.read(await tv.screenshot());
   const link = decode(new Uint8ClampedArray(png.data), png.width, png.height)?.data;
   assert.equal(link, base + "/play/" + code, "TV QR must point to the guest URL");
-  await cast(receiver, code, hosted ? host : null);
-  await host.getByText("Byt namn").click();
-  await host.getByRole("textbox", { name: "Ditt namn i rummet" }).fill("Alex");
-  await host.getByText("Spara namn").click();
+  await cast(receiver, code);
+  const renamed = await host.move("participation", { play: true, name: "Alex" });
+  assert.equal(renamed.you, "Alex");
   await tv.locator(".sofa-guests").getByText("Alex").waitFor();
 
   for (const [page, name] of guests) {
@@ -334,7 +348,7 @@ async function play(browser) {
     await page.getByText("Hoppa in").click();
     await page.getByText("Välkommen, " + name + "!").waitFor();
   }
-  await Promise.all([host, ...displays].map((page) => page.getByText("3 i soffan").waitFor()));
+  await Promise.all(displays.map((page) => page.getByText("3 i soffan").waitFor()));
   const vote = async (page, category, count) => {
     await page.getByRole("button", { name: "Rösta på quizet" }).click();
     await page.getByRole("button", { name: category, exact: true }).click();
@@ -344,13 +358,12 @@ async function play(browser) {
     await page.getByText("Ändra min röst").waitFor();
   };
   const total = 7;
-  await vote(host, "Musik", total);
+  await host.move("vote", { categories: ["Musik"], count: total });
   await vote(mira, "Blandat", 5);
   await vote(otto, "Musik", total);
   await tv.getByText("7 frågor · 3 har röstat").waitFor();
   assert.equal(await tv.locator(".sofa-poll strong").innerText(), "Musik");
   await shot(mira, "voted");
-  await shot(host, "host");
   await shot(tv, "tv");
   await checkTV(tv);
   if (hosted) {
@@ -360,6 +373,7 @@ async function play(browser) {
     }
   }
   const setupRequests = http.length;
+  const setupHostRequests = nativeTraffic.POST;
   if (idle) {
     const sent = () => Object.values(traffic).reduce((sum, role) => sum + role.sent, 0);
     const before = sent();
@@ -367,6 +381,7 @@ async function play(browser) {
     await sleep(idle);
     console.log(`Lobby idle for ${idle}ms. API requests: ${http.length - setupRequests}, WS sent: ${sent() - before}.`);
     assert.equal(http.length, setupRequests, "An idle lobby should make no HTTP requests");
+    assert.equal(nativeTraffic.POST, setupHostRequests);
     assert.equal(sent(), before, "An idle lobby should send no WebSocket messages");
     if (idle >= 1000 && idle < 290_000) {
       const frames = await receiver.locator(".sofa-aurora").evaluate(v => v.getVideoPlaybackQuality().totalVideoFrames);
@@ -375,11 +390,15 @@ async function play(browser) {
     }
   }
   const started = Date.now();
-  await host.getByText("Starta quizet").click();
+  let current = await host.next();
   for (let index = 0; index < total; index++) {
     await waitForAll('.sofa-stage[data-phase="question"]');
-    const questions = await Promise.all(all.map((page) => page.locator(".sofa-stage h1").innerText()));
-    assert.equal(new Set(questions).size, 1, "All five screens must show the same question");
+    const questions = await Promise.all(all.map((page) => page.locator(".sofa-stage h1").textContent()));
+    assert.equal(current.phase, "question");
+    assert.equal(current.index, index);
+    assert.equal(current.question.total, total);
+    assert.equal(current.question.category, "Musik");
+    assert.ok(questions.every(q => q === current.question.question), "Every screen must match the host question");
     await checkCategory("Musik");
     if (index === 0) {
       await shot(mira, "phone");
@@ -396,7 +415,7 @@ async function play(browser) {
     await mira.locator(".sofa-fact").waitFor();
     assert.equal(await mira.locator(".sofa-picks").count(), 0, "A private verdict cannot reveal other players' choices");
     await Promise.all(displays.map((page) => page.getByText("1 av 3 har svarat").waitFor()));
-    for (const page of [...displays, host, otto]) {
+    for (const page of [...displays, otto]) {
       assert.equal(await page.locator(".sofa-option.right, .sofa-option.wrong").count(), 0, "Other screens cannot see Mira's verdict");
       assert.equal(await page.locator(".sofa-fact, .sofa-picks").count(), 0);
     }
@@ -408,8 +427,11 @@ async function play(browser) {
       assert.equal(await mira.locator(".sofa-status").innerText(), privateOutcome);
     }
     const hostPick = (pick + 2) % 4;
-    await host.locator(".sofa-option").nth(hostPick).tap();
-    await host.locator(".sofa-fact").waitFor();
+    const own = await host.move("answer", { index, choice: hostPick });
+    assert.equal(own.choice, hostPick);
+    assert.ok(own.details);
+    assert.equal(own.correctChoice, null);
+    assert.ok(own.players.every(p => p.choice === undefined), "Private host verdict cannot reveal guests' answers");
     await tv.getByText("2 av 3 har svarat").waitFor();
     assert.equal(await tv.locator(".sofa-fact, .sofa-picks").count(), 0);
     await otto.locator(".sofa-option").nth((pick + 1) % 4).tap();
@@ -420,6 +442,7 @@ async function play(browser) {
     )));
     assert.ok(correct[0] >= 0 && correct.every((i) => i === correct[0]), "Inconsistent reveal");
     assert.equal(privateOutcome, pick === correct[0] ? "Rätt! +1 poäng" : "Fel svar");
+    assert.equal(own.yourAnswerCorrect, hostPick === correct[0]);
     scores.Mira += Number(pick === correct[0]);
     scores.Otto += Number((pick + 1) % 4 === correct[0]);
     scores.Alex += Number(hostPick === correct[0]);
@@ -436,8 +459,10 @@ async function play(browser) {
       await checkTV(tv);
       await stressTV(receiver);
     }
-    await host.getByText(index === total - 1 ? "Visa resultat" : "Nästa fråga").click();
+    current = await host.next();
   }
+  assert.equal(current.phase, "finished");
+  assert.deepEqual(Object.fromEntries(current.players.map(p => [p.name, p.score])), scores);
   await waitForAll(".sofa-board");
   assert.equal(await receiver.evaluate(() => window.locks), 0);
   assert.equal(await receiver.locator(".sofa-aurora").evaluate((video) => video.paused), true);
@@ -451,15 +476,16 @@ async function play(browser) {
   await shot(tv, "results");
   await shot(otto, "result-phone");
   const seconds = ((Date.now() - started) / 1000).toFixed(1);
-  console.log(`${total} questions in ${seconds}s. API requests after lobby: ${http.length - setupRequests}.`);
+  console.log(`${total} questions in ${seconds}s. Browser HTTP requests after lobby: ${http.length - setupRequests}.`);
   assert.equal(http.length, setupRequests);
+  assert.equal(nativeTraffic.POST - setupHostRequests, 2 * total + 1, "Only start, answer and advance should use host HTTP");
   const beforeMute = await receiver.evaluate((code) => {
     window.onRoom.handler({ data: { code, sound: false } });
     return window.effects;
   }, code);
-  await host.getByText("Spela igen").click();
+  await host.move("rematch");
   for (const [page, name] of guests) await page.getByText("Välkommen, " + name + "!").waitFor();
-  for (const page of [host, tv, receiver]) {
+  for (const page of displays) {
     assert.equal(await page.locator(".sofa-invite strong").innerText(), code);
     assert.equal(await page.locator(".sofa-guests span").count(), 3);
     await page.getByText("10 frågor · 0 har röstat").waitFor();
@@ -469,25 +495,21 @@ async function play(browser) {
   const confirm = (page, name) => click(page.getByRole("dialog"), name);
   await vote(otto, "Kungligheter och makthavare", 2);
   await tv.getByText("2 frågor · 1 har röstat").waitFor();
-  await click(host, "Starta quizet");
+  await host.next();
   await waitForAll('.sofa-stage[data-phase="question"]');
   await checkCategory("Kungligheter och makthavare");
   await checkTV(receiver);
   await shot(otto, "long-category");
   await shot(receiver, "long-category-tv");
-  await click(host, "Avbryt quiz");
-  await confirm(host, "Fortsätt spela");
   assert.equal(await mira.getByRole("button", { name: "Avbryt quiz" }).count(), 0);
   await mira.locator(".sofa-option").first().tap();
   await mira.locator(".sofa-option.chosen").waitFor();
-  await click(host, "Avbryt quiz");
-  await shot(host, "cancel");
-  await confirm(host, "Avbryt quiz");
+  await host.move("cancel");
   for (const [page, name] of guests) {
     await page.getByText("Välkommen, " + name + "!").waitFor();
     await page.getByText("Värden avbröt quizet. Du är kvar i rummet.").waitFor();
   }
-  for (const page of [host, tv, receiver]) {
+  for (const page of displays) {
     await page.getByText("10 frågor · 0 har röstat").waitFor();
     assert.equal(await page.locator(".sofa-invite strong").innerText(), code);
     assert.equal(await page.locator(".sofa-guests span").count(), 3);
@@ -495,38 +517,35 @@ async function play(browser) {
   assert.equal(await receiver.evaluate(() => window.locks), 1);
   await vote(otto, "Blandat", 1);
   await tv.getByText("1 fråga · 1 har röstat").waitFor();
-  await host.getByText("Starta quizet").click();
+  await host.next();
   await waitForAll('.sofa-stage[data-phase="question"]');
   const mixed = await checkCategory();
   assert.equal(await receiver.evaluate(() => window.effects), beforeMute, "Muted Cast should stay quiet");
-  await stopCast(receiver, code, hosted ? host : null);
+  await stopCast(receiver, code);
   assert.deepEqual(backdropRequests, ["Cast"], "Only one download, none on phones or reduced-motion TVs");
   all.splice(all.indexOf(receiver), 1);
-  for (const page of [host, mira, otto]) await page.locator(".sofa-option").first().tap();
+  await host.move("answer", { index: 0, choice: 0 });
+  for (const page of [mira, otto]) await page.locator(".sofa-option").first().tap();
   await waitForAll('.sofa-stage[data-phase="reveal"]');
   await checkCategory(mixed);
-  const grouped = await host.locator(".sofa-option").first().locator(".sofa-picks").textContent();
-  assert.deepEqual(grouped.split(" · ").sort(), ["Alex (du)", "Mira", "Otto"]);
-  assert.equal(await host.locator(".sofa-option .sofa-picks").count(), 1);
-  await host.getByText("Visa resultat").click();
+  const grouped = await tv.locator(".sofa-option").first().locator(".sofa-picks").textContent();
+  assert.deepEqual(grouped.split(" · ").sort(), ["Alex", "Mira", "Otto"]);
+  assert.equal(await tv.locator(".sofa-option .sofa-picks").count(), 1);
+  await host.next();
   await waitForAll(".sofa-board");
   assert.equal(await receiver.evaluate(() => window.locks), 0);
   console.log("Cast stopped during the rematch. The host and guests finished the same game.");
   assert.ok((await tv.locator(".sofa-board").innerText()).includes("Alex"));
   await checkDisconnectTimeout(receiver);
   assert.deepEqual(failures, []);
-  assert.deepEqual(http, ["Host POST /api/users", "Host POST /api/rooms",
-    "Host POST /api/rooms/" + code + "/participation", "Host POST /api/rooms/" + code + "/rematch",
-    "Host POST /api/rooms/" + code + "/cancel"],
-    "Unexpected room polling or HTTP move");
+  assert.deepEqual(http, [], "Unexpected room polling or browser HTTP move");
   assert.ok(sockets.every((path) => path === "/api/rooms/" + code + "/ws"));
   for (const [role, meter] of Object.entries(traffic)) {
     assert.equal(meter.WS, role === "Mira" ? 2 : 1, role + " unexpected room connection count");
     assert.ok(meter.received >= total * 2 + 2, role + " missing live updates");
   }
 
-  const previous = http.length;
-  await click(host, "Spela igen");
+  await host.move("rematch");
   await vote(mira, "Djur", 3);
   await tv.getByText("3 frågor · 1 har röstat").waitFor();
   await click(mira, "Lämna quizet");
@@ -541,32 +560,24 @@ async function play(browser) {
   await mira.getByLabel("Vad heter du?").fill("Mira");
   await click(mira, "Hoppa in");
   await tv.getByText("3 i soffan").waitFor();
-  await click(host, "Starta quizet");
+  await host.next();
   await waitForAll('.sofa-stage[data-phase="question"]');
-  for (const page of [host, mira]) await page.locator(".sofa-option").first().tap();
+  await host.move("answer", { index: 0, choice: 0 });
+  await mira.locator(".sofa-option").first().tap();
   await tv.getByText("2 av 3 har svarat").waitFor();
-  await click(host, "Spelare (3)");
-  assert.equal(await host.getByRole("button", { name: "Ta bort Alex" }).count(), 0);
-  await shot(host, "players");
-  await click(host, "Ta bort Otto");
-  await confirm(host, "Avbryt");
-  await click(host, "Spelare (3)");
-  await click(host, "Ta bort Otto");
-  await shot(host, "kick");
-  await confirm(host, "Ta bort");
+  const remaining = await host.move("kick", { name: "Otto" });
+  assert.equal(remaining.phase, "reveal");
+  assert.deepEqual(remaining.players.map(p => p.name).sort(), ["Alex", "Mira"]);
   await otto.getByText("Värden tog bort dig från quizet.").waitFor();
-  for (const page of [host, mira, tv]) {
+  for (const page of [mira, tv]) {
     await page.locator('.sofa-stage[data-phase="reveal"]').waitFor();
     assert.ok(!(await page.locator(".sofa-guests").innerText()).includes("Otto"));
   }
-  await click(host, "Avbryt quiz");
-  await confirm(host, "Avbryt quiz");
+  await host.move("cancel");
   await tv.getByText("2 i soffan").waitFor();
   await otto.goto(link);
   await otto.getByText("Värden tog bort dig från quizet.").waitFor();
-  assert.deepEqual(http.slice(previous), ["Host POST /api/rooms/" + code + "/rematch",
-    "Mira POST /api/rooms/" + code + "/leave", "Host POST /api/rooms/" + code + "/kick",
-    "Host POST /api/rooms/" + code + "/cancel"]);
+  assert.deepEqual(http, ["Mira POST /api/rooms/" + code + "/leave"]);
   assert.deepEqual(failures, []);
   console.log("Category, cancel, leave, rejoin and host removal checks passed.");
 }
@@ -576,13 +587,15 @@ const browser = await chromium.launch({
   ...(process.env.CHROME ? { executablePath: process.env.CHROME } : { channel: "chrome" }),
   args: ["--autoplay-policy=no-user-gesture-required"],
 });
+const client = await request.newContext({ baseURL: base });
 try {
-  await play(browser);
+  await play(browser, client);
 } finally {
+  traffic["Native HTTP + gate checks"] = nativeTraffic;
   const total = { GET: 0, POST: 0, WS: 0, sent: 0, received: 0 };
   for (const role of Object.values(traffic)) {
     for (const key of Object.keys(total)) total[key] += role[key];
   }
   console.table({ ...traffic, Total: total });
-  await browser.close();
+  await Promise.all([client.dispose(), browser.close()]);
 }

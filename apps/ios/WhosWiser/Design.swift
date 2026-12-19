@@ -255,15 +255,19 @@ struct CategoryBadge: View {
 
 struct BrandTitle: View {
     let size: CGFloat
-    var light = false
+    private static let artwork = Bundle.main.url(forResource: "wordmark", withExtension: "png")
+        .flatMap { UIImage(contentsOfFile: $0.path) }
+
     var body: some View {
-        var title = AttributedString(Settings.title)
-        if let end = title.range(of: "Wiser?") { title[end].foregroundColor = light ? .sun : .violet }
-        return Text(title)
-            .font(.rounded(size, .black)).tracking(-size * 0.045)
-            .foregroundStyle(light ? .white : Color.ink)
-            .lineLimit(1).minimumScaleFactor(0.68)
-            .accessibilityIdentifier("brand-title")
+        if let artwork = Self.artwork {
+            Image(uiImage: artwork)
+                .resizable().scaledToFit()
+                .frame(maxWidth: size * 6.7, maxHeight: size * 1.21)
+                .accessibilityLabel(Settings.title)
+                .accessibilityIdentifier("brand-title")
+        } else {
+            Text(Settings.title).font(.rounded(size, .black)).minimumScaleFactor(0.6)
+        }
     }
 }
 

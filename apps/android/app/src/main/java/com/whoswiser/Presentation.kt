@@ -63,9 +63,9 @@ fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
                 IconButton(onClick = close, modifier = Modifier.background(Color.White.copy(alpha = .14f), CircleShape)) {
                     Icon(Icons.Rounded.Close, "Tillbaka till värdvyn", tint = Color.White)
                 }
-                val header = room.question?.let { "Fråga ${it.index + 1} / ${it.total}" }
-                    ?: androidx.compose.ui.res.stringResource(R.string.app_name)
-                FitText(header, Modifier.weight(1f), maxSize = if (big) 29 else 21, align = TextAlign.Start)
+                if (room.question == null) Wordmark(Modifier.weight(1f))
+                else FitText("Fråga ${room.index + 1} / ${room.total}", Modifier.weight(1f),
+                    maxSize = if (big) 29 else 21, align = TextAlign.Start)
                 if (wide) room.question?.let { question ->
                     Box(Modifier.weight(1.8f), contentAlignment = Alignment.Center) {
                         TopicLabel(question.category, size = if (big) 24 else 18)

@@ -26,9 +26,9 @@ async function boot() {
   }
   const invite = duelInvite(path);
   const invalid = !invite && (path === "/join" || path.startsWith("/join/"));
-  if (!invite && !invalid && location.href !== location.origin + "/") history.replaceState(null, "", "/");
+  if (!invite && !invalid && (path !== "/" || location.hash.startsWith("#/") || location.search.includes("backend="))) history.replaceState(null, "", "/");
   document.title = (invite || invalid ? "Duellinbjudan" : "Soffquiz") + " · " + APP_NAME;
-  renderer.render(<Landing invite={invite} invalid={invalid} />);
+  renderer.render(<Landing invite={invite} invalid={invalid} formerHost={/^\/host(?:\/|$)/.test(path)} />);
 }
 
 void boot();

@@ -124,7 +124,13 @@ struct WhosWiserApp: App {
             }
             .task { await game.restore() }
             .onOpenURL { url in
-                guard url.scheme?.lowercased() == "whoswiser", url.host == "join",
+                guard url.scheme?.lowercased() == "whoswiser" else { return }
+                if url.host == "home" {
+                    // Opening the app is safe. Only the Soffquiz button creates a room.
+                    if game.path.isEmpty { game.pendingCode = "" }
+                    return
+                }
+                guard url.host == "join",
                       let code = inviteCode(url.lastPathComponent) else { return }
                 game.pendingCode = code
                 game.openInvite()

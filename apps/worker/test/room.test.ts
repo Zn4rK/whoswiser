@@ -48,7 +48,7 @@ const failed = async (res: Response, status: number) => {
 function sockets(code: string) {
   const url = "http://test/api/rooms/" + code + "/ws";
 
-  const upgrade = (role: string, token?: string) => exports.default.fetch(url + "?role=" + role, {
+  const upgrade = (role: string, token?: string) => exports.default.fetch(role ? url + "?role=" + role : url, {
     headers: { Upgrade: "websocket", ...(token && { Authorization: "Bearer " + token }) },
   });
   const open = async (role: string, token?: string) => {
@@ -78,6 +78,43 @@ function sockets(code: string) {
 
   return { open, upgrade };
 }
+
+it("requires a signed-in app for room creation and controls while web guests still play", async () => {
+  const host = await Player.signUp("Alma");
+  const url = "https://whoswiser.com/api/rooms";
+  const auth = { Authorization: "Bearer " + host.session.token };
+  const android = { ...auth, "X-WhosWiser-Client": "android" };
+  const ios = { ...auth, "X-WhosWiser-Client": "ios" };
+  const browser = { Origin: "https://whoswiser.com", "Sec-Fetch-Site": "same-origin" };
+  const post = (path: string, headers: Record<string, string>, body: unknown = { play: true }) =>
+    exports.default.fetch(url + path, { method: "POST", headers, body: JSON.stringify(body) });
+  const appRequired = async (res: Response) => {
+    expect(res.status).toBe(403);
+    expect(await res.json()).toMatchObject({ error: { code: "app_required" } });
+  };
+  await failed(await post("", { "X-WhosWiser-Client": "ios" }), 401);
+  await failed(await post("", { ...android, Authorization: "Bearer invalid" }), 401);
+  for (const path of ["", "/"]) {
+    for (const headers of [
+      auth, { ...auth, "X-WhosWiser-Client": "Android" }, { ...auth, "X-WhosWiser-Client": "web" },
+      { ...android, Origin: "https://whoswiser.com" }, { ...ios, Origin: "null" },
+      { ...ios, "Sec-Fetch-Mode": "cors" }, { ...android, "Sec-Fetch-Dest": "empty" },
+    ]) await appRequired(await post(path, headers));
+  }
+  const room = await read(await post("", ios));
+  expect(room).toMatchObject({ phase: "lobby", you: "Alma" });
+  expect(await read(await post("/", android))).toMatchObject({ phase: "lobby", you: "Alma" });
+  const path = "/" + room.code;
+  for (const action of ["participation", "next", "cancel", "rematch", "kick"]) {
+    await appRequired(await post(path + "/" + action, auth));
+    await appRequired(await post(path + "/" + action, { ...browser, ...android }));
+  }
+  const guest = { ...browser, "X-Room-Ticket": "a".repeat(64) };
+  expect(await read(await post(path + "/join", guest, { name: "Liv" }))).toMatchObject({ you: "Liv" });
+  await read(await post(path + "/vote", guest, { categories: ["Blandat"], count: 3 }));
+  expect(await read(await post(path + "/next", ios, { index: -1 }))).toMatchObject({ phase: "question", total: 3 });
+  expect(await read(await post(path + "/answer", guest, { index: 0, choice: 1 }))).toMatchObject({ choice: 1 });
+});
 
 it("runs a complete room for two QR guests, keeps secrets off the display and expires it", async () => {
   const host = await Player.signUp("Hedda");
@@ -299,19 +336,23 @@ it("scores a host exactly once over HTTP and keeps the early verdict private acr
   expect(await read(await guest(""))).toMatchObject({ ...spectator, players: timedOut.players, details: second.details });
 });
 
-it("personalizes native and browser host sockets without double acknowledgements or TV leaks", async () => {
+it("grants host rights only on an authenticated native upgrade and restores them on reconnect", async () => {
   const host = await Player.signUp("Alma");
-  const other = await Player.signUp("Klas");
   const room = await read(await host.raw("POST", "/rooms", { play: true }));
   const { open, upgrade } = sockets(room.code);
   expect((await upgrade("guest", host.session.token)).status).toBe(403);
-  const mobile = await open("display", host.session.token);
+  expect((await upgrade("host")).status).toBe(403);
+  const mobile = await open("", host.session.token);
   const tv = await open("display");
   const guest = await open("guest");
   const clients = [mobile, tv, guest];
   try {
     expect(await mobile.read()).toMatchObject({ phase: "lobby", you: "Alma" });
     expect(await tv.read()).toMatchObject({ ...spectator, phase: "lobby" });
+    tv.send({ type: "host", token: host.session.token });
+    expect(await tv.read()).toMatchObject({ error: { code: "bad_request" } });
+    tv.send({ type: "next", index: -1 });
+    expect(await tv.read()).toMatchObject({ error: { code: "unauthorized" } });
     guest.send({ type: "guest", ticket: host.id });
     expect(await guest.read()).toMatchObject({ error: { code: "bad_request" } });
     guest.send({ type: "guest", ticket: "c".repeat(64) });
@@ -338,18 +379,12 @@ it("personalizes native and browser host sockets without double acknowledgements
     mobile.send(command);
     expect(await mobile.read()).toMatchObject({ you: "Alma", choice: 1, answered: 1, yourAnswerCorrect: locked.yourAnswerCorrect });
 
-    // A reconnect by either client recovers the locked answer without a guest ticket.
-    const reconnected = await open("host", host.session.token);
-    const browser = await open("host");
-    clients.push(reconnected, browser);
-    browser.send({ type: "host", token: other.session.token });
-    expect(await browser.read()).toMatchObject({ error: { code: "unauthorized" } });
-    browser.send({ type: "host", token: host.session.token });
-    for (const client of [reconnected, browser]) {
-      expect(await client.read()).toMatchObject({
-        you: "Alma", choice: 1, yourAnswerCorrect: locked.yourAnswerCorrect, correctChoice: null, details: locked.details,
-      });
-    }
+    // A native reconnect recovers the locked answer without a guest ticket.
+    const reconnected = await open("", host.session.token);
+    clients.push(reconnected);
+    expect(await reconnected.read()).toMatchObject({
+      you: "Alma", choice: 1, yourAnswerCorrect: locked.yourAnswerCorrect, correctChoice: null, details: locked.details,
+    });
     guest.send({ ...command, choice: 2 });
     const reveal = RoomViewSchema.parse(await tv.read());
     expect(reveal).toMatchObject({ ...spectator, phase: "reveal", answered: 2, details: locked.details });
@@ -360,12 +395,12 @@ it("personalizes native and browser host sockets without double acknowledgements
     expect(locked.yourAnswerCorrect).toBe(reveal.correctChoice === 1);
     const publicResult = { phase: "reveal", players: reveal.players, details: locked.details };
     expect(await guest.read()).toMatchObject({ ...publicResult, you: "Liv", choice: 2, yourAnswerCorrect: reveal.correctChoice === 2 });
-    for (const client of [mobile, browser, reconnected]) {
+    for (const client of [mobile, reconnected]) {
       expect(await client.read()).toMatchObject({ ...publicResult, you: "Alma", choice: 1, yourAnswerCorrect: locked.yourAnswerCorrect });
     }
 
     // Reverse the order. The guest sees their own verdict, then the host triggers reveal.
-    browser.send({ type: "next", index: 0 });
+    reconnected.send({ type: "next", index: 0 });
     for (const client of clients) {
       expect(await client.read()).toMatchObject({ phase: "question", index: 1, choice: null, yourAnswerCorrect: null });
     }
@@ -373,11 +408,11 @@ it("personalizes native and browser host sockets without double acknowledgements
     const first = RoomViewSchema.parse(await guest.read());
     expect(first).toMatchObject({ phase: "question", you: "Liv", choice: 0, correctChoice: null });
     expect(typeof first.yourAnswerCorrect).toBe("boolean");
-    for (const client of [mobile, browser, reconnected]) {
+    for (const client of [mobile, reconnected]) {
       expect(await client.read()).toMatchObject({ you: "Alma", choice: null, yourAnswerCorrect: null, answered: 1, correctChoice: null });
     }
     expect(await tv.read()).toMatchObject({ ...spectator, answered: 1, correctChoice: null });
-    browser.send({ type: "answer", index: 1, choice: 3 });
+    reconnected.send({ type: "answer", index: 1, choice: 3 });
     const last = RoomViewSchema.parse(await tv.read());
     expect(last).toMatchObject({ ...spectator, phase: "reveal", answered: 2, details: first.details });
     expect(last.players).toEqual(expect.arrayContaining([
@@ -386,11 +421,11 @@ it("personalizes native and browser host sockets without double acknowledgements
     expect(last.correctChoice).not.toBeNull();
     expect(first.yourAnswerCorrect).toBe(last.correctChoice === 0);
     expect(await guest.read()).toMatchObject({ phase: "reveal", you: "Liv", choice: 0, yourAnswerCorrect: first.yourAnswerCorrect });
-    for (const client of [mobile, browser, reconnected]) {
+    for (const client of [mobile, reconnected]) {
       expect(await client.read()).toMatchObject({ phase: "reveal", you: "Alma", choice: 3, yourAnswerCorrect: last.correctChoice === 3 });
     }
-    browser.send({ type: "next", index: 1 });
-    expect(await browser.read()).toMatchObject({ phase: "question", index: 2, you: "Alma" });
+    reconnected.send({ type: "next", index: 1 });
+    expect(await reconnected.read()).toMatchObject({ phase: "question", index: 2, you: "Alma" });
   } finally {
     for (const client of clients) client.close();
   }

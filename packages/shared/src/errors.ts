@@ -13,6 +13,7 @@ export class GameError extends Error {
 
 export const HTTP_STATUS: Record<ErrorCode, number> = {
   unauthorized: 401,
+  app_required: 403,
   not_found: 404,
   bad_request: 400,
   not_your_turn: 409,

@@ -11,6 +11,7 @@ import java.net.HttpURLConnection
 import java.net.URL
 
 class ApiError(val code: String) : IOException(when (code) {
+    "app_required" -> "Uppdatera appen för att leda soffquizet."
     "unauthorized" -> "Din spelarsession har gått ut."
     "not_found" -> "Vi hittar ingen match med den koden."
     "not_your_turn" -> "Det är inte din tur just nu."
@@ -95,6 +96,7 @@ private suspend fun <T> exchange(
     try {
         http.instanceFollowRedirects = false
         http.useCaches = false
+        http.setRequestProperty("X-WhosWiser-Client", "android")
         http.connectTimeout = 7000
         http.readTimeout = 10000
         if (bearer != null) http.setRequestProperty("Authorization", "Bearer $bearer")

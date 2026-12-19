@@ -27,7 +27,7 @@ final class SmokeTests: XCTestCase {
         }
         let nickname = app.textFields["nickname"]
         XCTAssertTrue(nickname.waitForExistence(timeout: 12))
-        let brand = app.staticTexts["brand-title"].firstMatch
+        let brand = app.images["brand-title"].firstMatch
         XCTAssertEqual(brand.label, "Who’s Wiser?")
         capture("Välkommen")
         nickname.tap()
