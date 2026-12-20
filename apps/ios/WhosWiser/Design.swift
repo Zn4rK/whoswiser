@@ -41,34 +41,6 @@ extension Color {
     static let outline = ink.opacity(0.11)
 }
 
-extension Font {
-    static let pageHeading = Font.heading(26)
-    static let sectionHeading = Font.heading(20)
-    static let topBarTitle = Font.heading(19)
-    static let primaryAction = Font.system(size: 17, weight: .semibold)
-    static let gameBody = Font.gameText(17)
-    static let gameCaption = Font.gameText(15)
-
-    static func heading(_ size: CGFloat) -> Font { .system(size: size, weight: .semibold) }
-    static func gameLabel(_ size: CGFloat) -> Font { .system(size: size, weight: .medium) }
-    static func gameText(_ size: CGFloat) -> Font { .system(size: size, weight: .regular) }
-
-    static func questionText(_ size: CGFloat) -> Font { .system(size: size, weight: .medium) }
-    static func answerText(_ size: CGFloat) -> Font { .system(size: size, weight: .regular) }
-
-    static func welcomeHeadline(_ size: CGFloat) -> Font { .custom("Nunito-ExtraBold", fixedSize: size) }
-    static func scoreNumber(_ size: CGFloat) -> Font { .custom("Nunito-Bold", fixedSize: size) }
-}
-
-/// Use the same font instances to measure and draw the travelling heading.
-enum TopicType {
-    static func title(_ size: CGFloat) -> UIFont {
-        UIFont(name: "Nunito-Bold", size: size) ?? .systemFont(ofSize: size, weight: .semibold)
-    }
-
-    static func category(_ size: CGFloat) -> UIFont { .systemFont(ofSize: size, weight: .medium) }
-}
-
 extension View {
     func panel(_ color: Color = .white, radius: CGFloat = Layout.cardRadius) -> some View {
         let shape = RoundedRectangle(cornerRadius: radius, style: .continuous)
@@ -97,58 +69,12 @@ enum Artwork {
     static let trophy = image("trophy")
 }
 
-// The same four-point star appears on the top card of the counter and in the margin.
+// The four-point star on the top card of the question counter.
 private let paperStar = Path { star in
     star.addLines([CGPoint(x: 0, y: -41), CGPoint(x: 9, y: -10), CGPoint(x: 34, y: 0),
                    CGPoint(x: 9, y: 10), CGPoint(x: 0, y: 41), CGPoint(x: -9, y: 10),
                    CGPoint(x: -34, y: 0), CGPoint(x: -9, y: -10)])
     star.closeSubpath()
-}
-
-/// Static, cropped shapes printed at the edges, with an empty center for content.
-struct PaperBackground: View {
-    var body: some View {
-        Color.paper.overlay {
-            Canvas { ctx, size in
-                let unit = min(1.7, max(0.82, min(size.width, size.height) / 400))
-                var mark = ctx
-                mark.translateBy(x: 0, y: size.height * 0.21)
-                mark.rotate(by: .degrees(-21))
-                mark.scaleBy(x: unit, y: unit)
-                var question = Path()
-                question.move(to: CGPoint(x: -23, y: -21))
-                question.addCurve(to: CGPoint(x: 22, y: -24), control1: CGPoint(x: -20, y: -48), control2: CGPoint(x: 21, y: -46))
-                question.addCurve(to: CGPoint(x: 2, y: 7), control1: CGPoint(x: 23, y: -7), control2: CGPoint(x: 2, y: -9))
-                let style = StrokeStyle(lineWidth: 12, lineCap: .round)
-                mark.stroke(question, with: .color(Color.violet.opacity(0.21)), style: style)
-                mark.stroke(question, with: .color(Color.paper), style: StrokeStyle(lineWidth: 7, lineCap: .round))
-                mark.stroke(Path(ellipseIn: CGRect(x: -3, y: 19, width: 10, height: 10)),
-                            with: .color(Color.violet.opacity(0.21)), lineWidth: 2.5)
-
-                var sparkle = ctx
-                sparkle.translateBy(x: size.width - 4, y: size.height * 0.37)
-                sparkle.rotate(by: .degrees(12))
-                sparkle.scaleBy(x: unit, y: unit)
-                sparkle.fill(paperStar, with: .color(Color.sun.opacity(0.54)))
-
-                var paper = ctx
-                paper.translateBy(x: 0, y: size.height * 0.79)
-                paper.rotate(by: .degrees(19))
-                paper.scaleBy(x: unit, y: unit)
-                let slip = CGRect(x: -46, y: -41, width: 64, height: 82)
-                paper.fill(Path(roundedRect: slip, cornerRadius: 12), with: .color(Color.lavender))
-                paper.stroke(Path(roundedRect: slip.offsetBy(dx: 8, dy: -9), cornerRadius: 12),
-                             with: .color(Color.violet.opacity(0.15)), lineWidth: 2.5)
-
-                var mint = ctx
-                mint.translateBy(x: size.width, y: size.height * 0.88)
-                mint.scaleBy(x: unit, y: unit)
-                var bend = Path()
-                bend.addLines([CGPoint(x: 8, y: -39), CGPoint(x: -23, y: -16), CGPoint(x: 6, y: 32)])
-                mint.stroke(bend, with: .color(Color.sea.opacity(0.46)), style: StrokeStyle(lineWidth: 11, lineJoin: .round))
-            }
-        }.allowsHitTesting(false).accessibilityHidden(true)
-    }
 }
 
 /// Paint only the background, so the travelling topic is never clipped by the fold.
@@ -351,7 +277,7 @@ struct Page<Content: View>: View {
         VStack(spacing: 0) {
             HStack {
                 Button { dismiss() } label: {
-                    Image(systemName: "chevron.left").font(.gameLabel(18))
+                    Image(systemName: "chevron.left").font(.system(size: 18, weight: .medium))
                         .frame(width: Layout.target, height: Layout.target).panel(.white, radius: 22)
                 }.accessibilityLabel("Tillbaka")
                 Spacer()
@@ -375,7 +301,7 @@ struct Page<Content: View>: View {
         }
         .foregroundStyle(Color.ink)
         .buttonStyle(Press())
-        .background { PaperBackground().ignoresSafeArea() }
+        .background(Color.paper.ignoresSafeArea())
         .toolbar(.hidden, for: .navigationBar)
     }
 }
@@ -401,7 +327,7 @@ struct RetryView: View {
     let action: () async -> Void
     var body: some View {
         VStack(spacing: Space.row) {
-            Text("Kunde inte hämta spelet").font(.headline)
+            Text("Kunde inte hämta spelet").font(.heading(17))
             Button { Task { await action() } } label: { ActionLabel("Försök igen", "arrow.clockwise") }
         }.frame(maxWidth: .infinity).padding(Space.card)
     }
@@ -434,7 +360,7 @@ struct MarkView: View {
         ZStack {
             RoundedRectangle(cornerRadius: 7).fill(value == .right ? Color.sea : value == .wrong ? Color.coral : Color.mist)
             if let value {
-                Image(systemName: value == .right ? "checkmark" : "xmark").font(.gameLabel(12))
+                Image(systemName: value == .right ? "checkmark" : "xmark").font(.system(size: 12, weight: .medium))
             }
         }.frame(width: 22, height: 22)
             .accessibilityLabel(value == .right ? "Rätt" : value == .wrong ? "Fel" : "Inget svar")

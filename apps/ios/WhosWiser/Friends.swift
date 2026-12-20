@@ -158,7 +158,7 @@ struct FriendsView: View {
                         .submitLabel(.send).onSubmit(request)
                         .field().accessibilityIdentifier("friend-code-field")
                     Button { adding = false; focused = false } label: {
-                        Image(systemName: "xmark").font(.gameLabel(17))
+                        Image(systemName: "xmark").font(.system(size: 17, weight: .medium))
                             .frame(width: Layout.target, height: Layout.target)
                     }.accessibilityLabel("Stäng")
                 }

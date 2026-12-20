@@ -72,10 +72,10 @@ struct RoomBallot: View {
                 }.padding(Space.page)
             }
             .scrollDismissesKeyboard(.immediately)
-            .background { PaperBackground().ignoresSafeArea() }
+            .background(Color.paper.ignoresSafeArea())
             .safeAreaInset(edge: .bottom) {
                 VStack(spacing: Space.compact) {
-                    if let error { Text(error).font(.footnote).foregroundStyle(.red) }
+                    if let error { Text(error).font(.gameText(13)).foregroundStyle(.red) }
                     Button {
                         guard valid, !saving else { return }
                         typing = false
@@ -90,21 +90,21 @@ struct RoomBallot: View {
             }
             .foregroundStyle(Color.ink)
             .buttonStyle(Press())
-            .navigationTitle("Din röst")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
-                ToolbarItem(placement: .cancellationAction) { Button("Avbryt") { dismiss() } }
+                ToolbarItem(placement: .principal) { Text("Din röst").font(.topBarTitle).accessibilityAddTraits(.isHeader) }
+                ToolbarItem(placement: .cancellationAction) { Button("Avbryt") { dismiss() }.font(.gameLabel(17)) }
                 ToolbarItem(placement: .confirmationAction) {
                     Button("Rensa") {
                         selected = []
                         countText = ""
                         custom = false
                         typing = false
-                    }.accessibilityIdentifier("vote-clear")
+                    }.font(.gameLabel(17)).accessibilityIdentifier("vote-clear")
                 }
                 ToolbarItemGroup(placement: .keyboard) {
                     Spacer()
-                    Button("Klar") { typing = false }
+                    Button("Klar") { typing = false }.font(.gameLabel(17))
                 }
             }
             .disabled(saving)
@@ -137,7 +137,7 @@ struct RoomBallot: View {
             }.frame(minHeight: Layout.target)
             if !valid && !countText.isEmpty {
                 Text("Ange ett heltal mellan 1 och \(voting.maxCount).")
-                    .font(.footnote).foregroundStyle(.red)
+                    .font(.gameText(13)).foregroundStyle(.red)
             }
         }
     }

@@ -209,7 +209,7 @@ struct HostView: View {
         }
         .padding(.horizontal, Space.card).frame(maxWidth: Layout.pageLimit)
         .frame(maxWidth: .infinity).foregroundStyle(Color.ink).buttonStyle(Press())
-        .background { PaperBackground().ignoresSafeArea() }
+        .background(Color.paper.ignoresSafeArea())
     }
 
     private func controls(_ room: Room) -> some View {
@@ -217,7 +217,7 @@ struct HostView: View {
             HStack {
                 if room.question != nil {
                     Button { dismiss() } label: {
-                        Image(systemName: "chevron.left").font(.gameLabel(18))
+                        Image(systemName: "chevron.left").font(.system(size: 18, weight: .medium))
                             .frame(width: Layout.target, height: Layout.target).panel(.white, radius: 22)
                     }.accessibilityLabel("Tillbaka")
                 }
@@ -229,7 +229,7 @@ struct HostView: View {
                     Button { requestCancel(room) } label: {
                         ViewThatFits(in: .horizontal) {
                             Text("Avbryt quiz").font(.gameLabel(15)).fixedSize().padding(.horizontal, 10)
-                            Image(systemName: "xmark.circle.fill").font(.gameLabel(21))
+                            Image(systemName: "xmark.circle.fill").font(.system(size: 21, weight: .medium))
                         }.frame(minWidth: Layout.target, minHeight: Layout.target).panel(.white, radius: 16)
                     }
                     .accessibilityLabel("Avbryt quiz")
@@ -243,7 +243,7 @@ struct HostView: View {
                 }
                 if room.phase != .lobby {
                     Button { presenting = true } label: {
-                        Image(systemName: "arrow.up.left.and.arrow.down.right").font(.gameLabel(17))
+                        Image(systemName: "arrow.up.left.and.arrow.down.right").font(.system(size: 17, weight: .medium))
                             .frame(width: Layout.target, height: Layout.target).panel(.white, radius: 16)
                     }.accessibilityLabel("Visa i helskärm").accessibilityIdentifier("present-room")
                 }
@@ -297,12 +297,12 @@ struct HostView: View {
                             .font(.gameText(14)).foregroundStyle(Color.muted)
                     }
                     if Settings.isLoopback {
-                        Text("Lokal testserver. Andra enheter behöver en delad serveradress.").font(.footnote)
+                        Text("Lokal testserver. Andra enheter behöver en delad serveradress.").font(.gameText(13))
                     }
                 }.padding(Space.card).panel()
             }
             if reconnecting {
-                Label("Återansluter till rummet …", systemImage: "wifi.exclamationmark").font(.footnote)
+                Label("Återansluter till rummet …", systemImage: "wifi.exclamationmark").font(.gameText(13))
             }
             if let error = cast.error { Text(error) }
         }
@@ -320,7 +320,7 @@ struct HostView: View {
                 castSound.toggle()
             } label: {
                 Image(systemName: castSound ? "speaker.wave.2.fill" : "speaker.slash.fill")
-                    .font(.gameLabel(18)).frame(width: 48, height: 44)
+                    .font(.system(size: 18, weight: .medium)).frame(width: 48, height: 44)
                     .panel(.mist, radius: 16)
             }
             .accessibilityLabel(castSound ? "Stäng av tv-ljud" : "Slå på tv-ljud")

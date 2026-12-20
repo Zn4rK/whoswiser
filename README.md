@@ -30,23 +30,27 @@ the shared iOS and Android resource, run
 The original owl, wordmark and three game mode icons live in `brand/`.
 The native projects include PNG icons directly. For the web, export each icon with
 `cwebp -q 91 brand/sofa.png -o brand/sofa.webp` and repeat for `duel` and `trophy`.
+
 ### Typography
 
+The apps, web and Cast use [Familjen Grotesk](https://github.com/google/fonts/tree/main/ofl/familjengrotesk)
+for the interface and game text. Both native builds bundle the same
+[variable font](brand/familjen_grotesk.ttf) and [license](brand/familjen_ofl.txt).
+The web uses local Fontsource subsets. There is no runtime font service.
 Reserve [Nunito](brand/OFL.txt) for the welcome headline, the animated topic and
-selected game numbers. The apps use the platform system font for reading and
-controls. The guest and TV pages bundle Familjen Grotesk. A question is slightly
-heavier than its answers. Keep supporting text regular and use size and spacing
-to separate sections.
+selected game numbers. Keep the warm ivory background clear around the cards.
 
-| Role | Android | iOS | Web and Cast |
-| --- | --- | --- | --- |
-| Question | Medium, 22–24 sp | Medium, 22–24 pt | Familjen Grotesk 600 |
-| Answer | Regular, 18 sp | Regular, 17–18 pt | Familjen Grotesk 500 |
-| Topic | Nunito 700 | Nunito 700 | Nunito 700 |
-| Body | Regular | Regular | Familjen Grotesk 400 |
+| Role | Familjen Grotesk weight |
+| --- | --- |
+| Body and chat | 400 |
+| Answer | 450 |
+| Label and category | 500 |
+| Question | 550 |
+| Section heading and primary action | 600 |
 
-Mirrored screens and Cast scale text to fit. Type styles live in Android’s
-`Typography.kt`, iOS’s `Design.swift` and the web’s `src/styles/theme.ts`.
+On phones, use 22–24 sp/pt for prompts and 17–18 sp/pt for choices. Mirrored
+screens and Cast scale text to fit. Type styles live in Android’s `Typography.kt`,
+iOS’s `Typography.swift` and the web’s `src/styles/theme.ts`.
 Regenerate the web subset of Nunito with FontTools after replacing the source font.
 
 ### Friends in 0.6.0
@@ -156,10 +160,10 @@ that expose [Samsung AppCommon](https://developer.samsung.com/smarttv/develop/gu
 can also pause their in-app screensaver. A [Cast session's idle timeout](https://developers.google.com/cast/docs/reference/web_receiver/cast.framework.CastReceiverOptions)
 is separate from TV panel protection, which the TV firmware ultimately controls.
 
-In the lobby and during play, the Cast receiver and TV page animate small drawings in
-the margins independently of the QR code and question cards. These CSS animations
-work even if the receiver cannot play the silent 99 KiB lighting loop. It is fetched
-once per TV session. Reduced motion disables the animation and skips the download.
+During the lobby and game, a subtle wash of light moves behind the TV content.
+A silent 99 KiB video loops locally after a single download. A CSS gradient takes
+over if the receiver cannot play the video. The QR code and text stay still.
+Reduced motion disables the lighting effect and skips the download.
 The backdrop and screen lock pause when the display is hidden, the game finishes
 or the room is idle for five minutes. Run `node scripts/make-tv-background.mjs`
 with FFmpeg and libx264 to regenerate the checked-in backdrop.
@@ -268,7 +272,7 @@ SOFFQUIZ_IDLE_MS=15000 node scripts/e2e-soffquiz.mjs
 ```
 
 The Soffquiz test checks the app handoff and room entry, decodes the rendered QR code, votes for seven questions,
-reloads one guest and starts another game on the same connections. It measures the median time from a click to the local answer lock and the server verdict in the DOM. It checks motion in the margins, QR stability, scores, facts, traffic,
+reloads one guest and starts another game on the same connections. It measures the median time from a click to the local answer lock and the server verdict in the DOM. It checks TV lighting, QR stability, scores, facts, traffic,
 text fit and mute controls. It cancels a round, checks the category in a mixed game,
 stops Cast mid-question, checks the TV releases its socket and wake lock, and completes
 the quiz on the phones. It also checks departures, rejoining and removal. The script runs two guests, a TV and a Cast receiver in Chrome. It simulates the native

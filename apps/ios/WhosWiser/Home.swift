@@ -43,7 +43,7 @@ struct WelcomeView: View {
                 .padding(.horizontal, Space.page).frame(maxWidth: .infinity)
             }
             .scrollDismissesKeyboard(.immediately)
-            .background { PaperBackground().ignoresSafeArea() }
+            .background(Color.paper.ignoresSafeArea())
         }
     }
 
@@ -148,7 +148,7 @@ struct HomeView: View {
             .frame(maxWidth: Layout.pageLimit).padding(.horizontal, Space.page).padding(.vertical, Space.row)
             .padding(.bottom, Space.section).frame(maxWidth: .infinity)
         }
-        .background { PaperBackground().ignoresSafeArea() }
+        .background(Color.paper.ignoresSafeArea())
         .buttonStyle(Press())
         .toolbar(.hidden, for: .navigationBar)
         .refreshable { if game.signedIn { await load() } }
@@ -242,7 +242,7 @@ struct HomeView: View {
             }
             Spacer()
             Text(duel.score).font(.scoreNumber(22)).monospacedDigit()
-            Image(systemName: "chevron.right").font(.gameLabel(14))
+            Image(systemName: "chevron.right").font(.system(size: 14, weight: .medium))
         }.padding(Space.row).panel()
     }
 }

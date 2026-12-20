@@ -77,7 +77,7 @@ private struct Conversation: View {
         }
         .frame(maxWidth: Layout.pageLimit).frame(maxWidth: .infinity)
         .foregroundStyle(Color.ink).buttonStyle(Press())
-        .background { PaperBackground().ignoresSafeArea() }
+        .background(Color.paper.ignoresSafeArea())
         .toolbar(.hidden, for: .navigationBar)
         .safetyPrompts(social: social, prompt: $safety)
         .alert("Utmana \(person.name)?", isPresented: $challenge) {
@@ -102,7 +102,7 @@ private struct Conversation: View {
     private var header: some View {
         HStack(spacing: Space.compact) {
             Button { dismiss() } label: {
-                Image(systemName: "chevron.left").font(.gameLabel(18))
+                Image(systemName: "chevron.left").font(.system(size: 18, weight: .medium))
                     .frame(width: Layout.target, height: Layout.target).panel(.white, radius: 22)
             }.accessibilityLabel("Tillbaka")
             Avatar(name: person.name, color: .sea, size: 38)
@@ -118,7 +118,7 @@ private struct Conversation: View {
                 ViewThatFits(in: .horizontal) {
                     Label("Utmana", systemImage: "bolt.fill").font(.gameLabel(15))
                         .fixedSize().padding(.horizontal, Space.item)
-                    Image(systemName: "bolt.fill").font(.gameLabel(18))
+                    Image(systemName: "bolt.fill").font(.system(size: 18, weight: .medium))
                 }
                 .frame(minWidth: Layout.target, minHeight: Layout.target).panel(.sun, radius: 17)
             }.accessibilityLabel("Utmana").accessibilityIdentifier("chat-challenge")

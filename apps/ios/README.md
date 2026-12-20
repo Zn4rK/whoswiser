@@ -43,11 +43,13 @@ CAST_APP_ID =
 
 `Design.swift` innehåller gemensamma mått för vyer och komponenter. `Space` använder 24 punkter för sidmarginal och avsnitt, 20 för paneler, 16 för rader, 12 mellan element, 8 för täta grupper och 4 för detaljer. `Layout` styr rundning, spaltbredd och tryckytor. Både värdvyn och helskärmsläget använder `RoomQR` med en vit friyta på minst fyra moduler och ett helt antal skärmpixlar per modul.
 
-iOS-systemtypsnittet används för brödtext, knappar och kategorinamn. Frågor på telefon visas i 22–24 punkter med medelvikt, svarsalternativen i 17–18 punkter med normal vikt. Den speglade vyn anpassar storlekarna efter skärmytan. Nunito används för välkomstrubriken på startsidan, den animerade ämnesrubriken och utvalda siffror som poäng och tid. Korta entréer och återkoppling vid tryck följer iOS-inställningen **Minska rörelse**.
+Appen innehåller [Familjen Grotesk](../../brand/familjen_grotesk.ttf) och [licensen](../../brand/familjen_ofl.txt). `Typography.swift` använder vikt 400 för brödtext, chatt och metadata, 450 för svar, 500 för etiketter och kategorinamn, 550 för frågor och 600 för rubriker och primära knappar. `TypographyTests` kontrollerar att alla fem vikterna går att läsa ur fontfilen. På telefon visas frågor i 22–24 punkter och svar i 17–18 punkter. Den speglade vyn anpassar storlekarna efter skärmytan.
 
-Version 0.6.2 (bygge 16) hämtar ämnesbilderna från [den gemensamma bildkatalogen](../../brand/Categories.xcassets). De 24 kategorierna, **Blandat** och okända ämnen har var sin SVG. Xcode bevarar vektorerna och originalfärgerna. `CategoryArtwork.swift` kopplar svenska namn, äldre namn och kategori-id till rätt bild. Testmålet kontrollerar att alla bilder går att läsa ur den kompilerade katalogen och att namnen stämmer med [ämneslistan](../../questions/taxonomy.json).
+Nunito används för välkomstrubriken på startsidan, den animerade ämnesrubriken och utvalda siffror som poäng och tid. Apple och Google har sina egna inloggningsknappar. Korta entréer och återkoppling vid tryck följer iOS-inställningen **Minska rörelse**.
 
-Bakgrunden är varmvit med stilla teckningar i ytterkanterna. Frågekortets färg följer ämnets plats i ämneslistan. I alla spellägen visas frågenumret som **1 / 10** och VoiceOver läser ”Fråga 1 av 10”. Ringen visar hur många sekunder som återstår. I dueller och Mot alla visas beskedet om svaret på samma plats som klockan, så att frågan och svaren ligger kvar.
+Version 0.6.3 (bygge 17) hämtar ämnesbilderna från [den gemensamma bildkatalogen](../../brand/Categories.xcassets). De 24 kategorierna, **Blandat** och okända ämnen har var sin SVG. Xcode bevarar vektorerna och originalfärgerna. `CategoryArtwork.swift` kopplar svenska namn, äldre namn och kategori-id till rätt bild. Testmålet kontrollerar att alla bilder går att läsa ur den kompilerade katalogen och att namnen stämmer med [ämneslistan](../../questions/taxonomy.json).
+
+Den enfärgade varmvita bakgrunden ger ugglan och frågekorten utrymme. Frågekortets färg följer ämnets plats i ämneslistan. I alla spellägen visas frågenumret som **1 / 10** och VoiceOver läser ”Fråga 1 av 10”. Ringen visar hur många sekunder som återstår. I dueller och Mot alla visas beskedet om svaret på samma plats som klockan, så att frågan och svaren ligger kvar.
 
 ## Svar i duell och Mot alla
 

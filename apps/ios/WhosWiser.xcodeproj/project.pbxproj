@@ -24,7 +24,10 @@
 		52194543FEC52EED1BC77943 /* duel.png in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269283 /* duel.png */; };
 		52194543FEC52EED1BC77944 /* google.png in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269284 /* google.png */; };
 		52194543FEC52EED1BC77945 /* google_sans.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269285 /* google_sans.ttf */; };
+		52194543FEC52EED1BC77949 /* familjen_grotesk.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269289 /* familjen_grotesk.ttf */; };
+		52194543FEC52EED1BC7794B /* familjen_grotesk.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269289 /* familjen_grotesk.ttf */; };
 		52194543FEC52EED1BC77946 /* google_ofl.txt in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269286 /* google_ofl.txt */; };
+		52194543FEC52EED1BC7794A /* familjen_ofl.txt in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F5626928A /* familjen_ofl.txt */; };
 		52194543FEC52EED1BC77947 /* nunito.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269287 /* nunito.ttf */; };
 		52194543FEC52EED1BC77948 /* OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269288 /* OFL.txt */; };
 		078AA334396C391403BD9111 /* wordmark.png in Resources */ = {isa = PBXBuildFile; fileRef = BD311993528EF739A233CA00 /* wordmark.png */; };
@@ -47,10 +50,13 @@
 		C06AB00A1010101010101012 /* Categories.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C06AB00A1010101010101010 /* Categories.xcassets */; };
 		C06AB00A1010101010101021 /* CategoryArtwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = C06AB00A1010101010101020 /* CategoryArtwork.swift */; };
 		C06AB00A1010101010101051 /* TopicMotion.swift in Sources */ = {isa = PBXBuildFile; fileRef = C06AB00A1010101010101050 /* TopicMotion.swift */; };
+		C06AB00A1010101010101071 /* Typography.swift in Sources */ = {isa = PBXBuildFile; fileRef = C06AB00A1010101010101070 /* Typography.swift */; };
 		C06AB00A1010101010101022 /* CategoryArtwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = C06AB00A1010101010101020 /* CategoryArtwork.swift */; };
 		C06AB00A1010101010101052 /* TopicMotion.swift in Sources */ = {isa = PBXBuildFile; fileRef = C06AB00A1010101010101050 /* TopicMotion.swift */; };
+		C06AB00A1010101010101072 /* Typography.swift in Sources */ = {isa = PBXBuildFile; fileRef = C06AB00A1010101010101070 /* Typography.swift */; };
 		C06AB00A1010101010101031 /* CategoryArtworkTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C06AB00A1010101010101030 /* CategoryArtworkTests.swift */; };
 		C06AB00A1010101010101061 /* TopicMotionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C06AB00A1010101010101060 /* TopicMotionTests.swift */; };
+		C06AB00A1010101010101081 /* TypographyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C06AB00A1010101010101080 /* TypographyTests.swift */; };
 		C06AB00A1010101010101041 /* taxonomy.json in Resources */ = {isa = PBXBuildFile; fileRef = C06AB00A1010101010101040 /* taxonomy.json */; };
 /* End PBXBuildFile section */
 
@@ -84,7 +90,9 @@
 		8EDF4873850F476F56269283 /* duel.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = duel.png; path = ../../brand/duel.png; sourceTree = "<group>"; };
 		8EDF4873850F476F56269284 /* google.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = google.png; path = ../../brand/google.png; sourceTree = "<group>"; };
 		8EDF4873850F476F56269285 /* google_sans.ttf */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file; name = google_sans.ttf; path = ../../brand/google_sans.ttf; sourceTree = "<group>"; };
+		8EDF4873850F476F56269289 /* familjen_grotesk.ttf */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file; name = familjen_grotesk.ttf; path = ../../brand/familjen_grotesk.ttf; sourceTree = "<group>"; };
 		8EDF4873850F476F56269286 /* google_ofl.txt */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = google_ofl.txt; path = ../../brand/google_ofl.txt; sourceTree = "<group>"; };
+		8EDF4873850F476F5626928A /* familjen_ofl.txt */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = familjen_ofl.txt; path = ../../brand/familjen_ofl.txt; sourceTree = "<group>"; };
 		8EDF4873850F476F56269287 /* nunito.ttf */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file; name = nunito.ttf; path = ../../brand/nunito.ttf; sourceTree = "<group>"; };
 		8EDF4873850F476F56269288 /* OFL.txt */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = OFL.txt; path = ../../brand/OFL.txt; sourceTree = "<group>"; };
 		BD311993528EF739A233CA00 /* wordmark.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = wordmark.png; path = ../../brand/wordmark.png; sourceTree = "<group>"; };
@@ -105,8 +113,10 @@
 		C06AB00A1010101010101010 /* Categories.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; name = Categories.xcassets; path = ../../brand/Categories.xcassets; sourceTree = "<group>"; };
 		C06AB00A1010101010101020 /* CategoryArtwork.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CategoryArtwork.swift; sourceTree = "<group>"; };
 		C06AB00A1010101010101050 /* TopicMotion.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TopicMotion.swift; sourceTree = "<group>"; };
+		C06AB00A1010101010101070 /* Typography.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Typography.swift; sourceTree = "<group>"; };
 		C06AB00A1010101010101030 /* CategoryArtworkTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CategoryArtworkTests.swift; sourceTree = "<group>"; };
 		C06AB00A1010101010101060 /* TopicMotionTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TopicMotionTests.swift; sourceTree = "<group>"; };
+		C06AB00A1010101010101080 /* TypographyTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TypographyTests.swift; sourceTree = "<group>"; };
 		C06AB00A1010101010101040 /* taxonomy.json */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json; name = taxonomy.json; path = ../../questions/taxonomy.json; sourceTree = SOURCE_ROOT; };
 /* End PBXFileReference section */
 
@@ -150,7 +160,9 @@
 				8EDF4873850F476F56269283 /* duel.png */,
 				8EDF4873850F476F56269284 /* google.png */,
 				8EDF4873850F476F56269285 /* google_sans.ttf */,
+				8EDF4873850F476F56269289 /* familjen_grotesk.ttf */,
 				8EDF4873850F476F56269286 /* google_ofl.txt */,
+				8EDF4873850F476F5626928A /* familjen_ofl.txt */,
 				8EDF4873850F476F56269287 /* nunito.ttf */,
 				8EDF4873850F476F56269288 /* OFL.txt */,
 				BD311993528EF739A233CA00 /* wordmark.png */,
@@ -173,6 +185,7 @@
 				2863E70EC79F2AF02C1EA0E0 /* Cast.swift */,
 				C06AB00A1010101010101020 /* CategoryArtwork.swift */,
 				C06AB00A1010101010101050 /* TopicMotion.swift */,
+				C06AB00A1010101010101070 /* Typography.swift */,
 				B368283C7F682FB8524BCA07 /* Design.swift */,
 				53B4DBB5BD9ED77780AE0394 /* Duel.swift */,
 				3D3892D14D351BFAF58397FB /* Home.swift */,
@@ -206,6 +219,7 @@
 				CAA870AA711AA01111111041 /* SocialTests.swift */,
 				C06AB00A1010101010101030 /* CategoryArtworkTests.swift */,
 				C06AB00A1010101010101060 /* TopicMotionTests.swift */,
+				C06AB00A1010101010101080 /* TypographyTests.swift */,
 				C06AB00A1010101010101040 /* taxonomy.json */,
 				95445AFABDA4AF213FE1B131 /* OAuthTests.swift */,
 			);
@@ -305,7 +319,9 @@
 				52194543FEC52EED1BC77943 /* duel.png in Resources */,
 				52194543FEC52EED1BC77944 /* google.png in Resources */,
 				52194543FEC52EED1BC77945 /* google_sans.ttf in Resources */,
+				52194543FEC52EED1BC77949 /* familjen_grotesk.ttf in Resources */,
 				52194543FEC52EED1BC77946 /* google_ofl.txt in Resources */,
+				52194543FEC52EED1BC7794A /* familjen_ofl.txt in Resources */,
 				52194543FEC52EED1BC77947 /* nunito.ttf in Resources */,
 				52194543FEC52EED1BC77948 /* OFL.txt in Resources */,
 				078AA334396C391403BD9111 /* wordmark.png in Resources */,
@@ -320,6 +336,7 @@
 			files = (
 				C06AB00A1010101010101012 /* Categories.xcassets in Resources */,
 				C06AB00A1010101010101041 /* taxonomy.json in Resources */,
+				52194543FEC52EED1BC7794B /* familjen_grotesk.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -341,6 +358,7 @@
 				2A402479222DF651F341E367 /* Cast.swift in Sources */,
 				C06AB00A1010101010101021 /* CategoryArtwork.swift in Sources */,
 				C06AB00A1010101010101051 /* TopicMotion.swift in Sources */,
+				C06AB00A1010101010101071 /* Typography.swift in Sources */,
 				A1E833471ED9F19168436361 /* Design.swift in Sources */,
 				CAA852BB579E4C6FE9F575CA /* Duel.swift in Sources */,
 				70CB7F82DE1975C90BCA7DF6 /* Home.swift in Sources */,
@@ -360,8 +378,10 @@
 			files = (
 				C06AB00A1010101010101022 /* CategoryArtwork.swift in Sources */,
 				C06AB00A1010101010101052 /* TopicMotion.swift in Sources */,
+				C06AB00A1010101010101072 /* Typography.swift in Sources */,
 				C06AB00A1010101010101031 /* CategoryArtworkTests.swift in Sources */,
 				C06AB00A1010101010101061 /* TopicMotionTests.swift in Sources */,
+				C06AB00A1010101010101081 /* TypographyTests.swift in Sources */,
 				B053C65E5CB344880E91969C /* SmokeTests.swift in Sources */,
 				CAA870AA711AA01111111042 /* SocialTests.swift in Sources */,
 				CAA870AA711AA01111111003 /* SocialModels.swift in Sources */,
@@ -387,7 +407,7 @@
 			buildSettings = {
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 16;
+				CURRENT_PROJECT_VERSION = 17;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -395,7 +415,7 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.6.2;
+				MARKETING_VERSION = 0.6.3;
 				PRODUCT_BUNDLE_IDENTIFIER = com.whoswiser.app.uitests;
 				SDKROOT = iphoneos;
 				SWIFT_VERSION = 5.0;
@@ -412,7 +432,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 16;
+				CURRENT_PROJECT_VERSION = 17;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = WhosWiser/Info.plist;
@@ -421,7 +441,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.6.2;
+				MARKETING_VERSION = 0.6.3;
 				PRODUCT_BUNDLE_IDENTIFIER = com.whoswiser.app;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -436,7 +456,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 16;
+				CURRENT_PROJECT_VERSION = 17;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = WhosWiser/Info.plist;
@@ -445,7 +465,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.6.2;
+				MARKETING_VERSION = 0.6.3;
 				PRODUCT_BUNDLE_IDENTIFIER = com.whoswiser.app;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -572,7 +592,7 @@
 			buildSettings = {
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 16;
+				CURRENT_PROJECT_VERSION = 17;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -580,7 +600,7 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.6.2;
+				MARKETING_VERSION = 0.6.3;
 				PRODUCT_BUNDLE_IDENTIFIER = com.whoswiser.app.uitests;
 				SDKROOT = iphoneos;
 				SWIFT_VERSION = 5.0;

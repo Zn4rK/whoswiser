@@ -39,9 +39,7 @@ struct SofaScreen: View {
             .buttonStyle(Press())
             .frame(width: geo.size.width, height: geo.size.height)
         }
-        .background {
-            PaperBackground().ignoresSafeArea()
-        }
+        .background(Color.paper.ignoresSafeArea())
         .onChange(of: scenePhase, initial: true) { _, phase in
             if phase == .active {
                 if previousIdleSetting == nil { previousIdleSetting = UIApplication.shared.isIdleTimerDisabled }
@@ -65,13 +63,13 @@ struct SofaScreen: View {
         return HStack(spacing: compact ? 4 : 10) {
             Button(action: close) {
                 Image(systemName: "arrow.down.right.and.arrow.up.left")
-                    .font(.gameLabel(18 * scale)).frame(width: max(Layout.target, 44 * scale), height: max(Layout.target, 44 * scale))
+                    .font(.system(size: 18 * scale, weight: .medium)).frame(width: max(Layout.target, 44 * scale), height: max(Layout.target, 44 * scale))
                     .panel(radius: 40)
             }.accessibilityLabel("Stäng helskärm").accessibilityIdentifier("close-presentation")
             if let clock, room.question != nil {
                 Button(action: cancel) {
                     Group {
-                        if compact { Image(systemName: "xmark.circle.fill").font(.gameLabel(21 * scale)) }
+                        if compact { Image(systemName: "xmark.circle.fill").font(.system(size: 21 * scale, weight: .medium)) }
                         else { Text("Avbryt quiz").font(.gameLabel(15 * scale)).fixedSize().padding(.horizontal, 10 * scale) }
                     }
                     .frame(minWidth: side, minHeight: side).panel(radius: 16)

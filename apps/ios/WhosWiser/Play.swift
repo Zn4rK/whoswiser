@@ -43,7 +43,7 @@ struct PlayView: View {
                 Button {
                     if result != nil || failed { dismiss() } else { showExit = true }
                 } label: {
-                    Image(systemName: "xmark").font(.gameLabel(18)).frame(width: Layout.target, height: Layout.target).panel(.white, radius: 22)
+                    Image(systemName: "xmark").font(.system(size: 18, weight: .medium)).frame(width: Layout.target, height: Layout.target).panel(.white, radius: 22)
                 }.accessibilityLabel("Avsluta")
                 Spacer()
                 if let question { status(question) }
@@ -112,9 +112,7 @@ struct PlayView: View {
             }
         }
         .frame(maxWidth: Layout.pageLimit).frame(maxWidth: .infinity, maxHeight: .infinity)
-        .background {
-            PaperBackground().ignoresSafeArea()
-        }
+        .background(Color.paper.ignoresSafeArea())
         .toolbar(.hidden, for: .navigationBar)
         .buttonStyle(Press())
         .task(id: revealNumber) { await reveal() }
@@ -417,15 +415,23 @@ private struct ReportView: View {
                     Text("Skrivfel").tag("typo")
                 }.pickerStyle(.inline)
                 Section("Kommentar • \(note.utf16.count)/280") {
-                    TextField("Valfritt", text: $note, axis: .vertical)
+                    TextField("Valfritt", text: $note, axis: .vertical).font(.gameBody)
                 }
                 if let status { Text(status) }
                 Button(reported ? "Klar" : "Skicka") {
                     if reported { dismiss() } else { Task { await report() } }
-                }.disabled(note.utf16.count > 280 || sending)
+                }.font(.primaryAction).disabled(note.utf16.count > 280 || sending)
             }
-            .navigationTitle("Rapportera frågan").navigationBarTitleDisplayMode(.inline)
-            .toolbar { Button("Stäng") { dismiss() } }
+            .font(.gameBody)
+            .scrollContentBackground(.hidden).background(Color.paper.ignoresSafeArea())
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .principal) {
+                    Text("Rapportera frågan").font(.topBarTitle).lineLimit(1).minimumScaleFactor(0.8)
+                        .accessibilityAddTraits(.isHeader)
+                }
+                ToolbarItem(placement: .topBarTrailing) { Button("Stäng") { dismiss() }.font(.gameLabel(17)) }
+            }
         }
     }
 
