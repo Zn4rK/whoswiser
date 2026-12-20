@@ -66,11 +66,19 @@ In both native apps, **Mot alla** opens the category picker. **Soffquiz** and
 via **Duellkod** beside the player name. The bottom bar links to **Spela**,
 **Vänner** and **Profil**.
 
-Use plum ink (`#291837`) on a peach, cream and pink background
-(`#FFE9D9`, `#FFFAF5`, `#F8E3F0`). Keep the rays inside each card and center them on the illustration.
-Mot alla uses apricot (`#FFE896` to `#FFB958`), Soffquiz pink (`#FFD2DC` to
-`#FF8CAB`) and Ny duell mint (`#C1F6DF` to `#63DDB6`).
-Give each featured panel a darker lower edge in its own hue.
+Use plum ink (`#291837`) on a peach, cream and pale mauve background
+(`#FFE9D9`, `#FFFAF5`, `#F5E9F1`). Keep the rays inside each card and center them on the illustration.
+
+| Panel | Start | End | Lower edge |
+| --- | --- | --- | --- |
+| Mot alla and final scores | `#FFE896` | `#FFB958` | `#DF8B37` |
+| Soffquiz, room codes and voting | `#FFE1DE` | `#F5B0B9` | `#D58D9B` |
+| Duels and invitations | `#D3F2ED` | `#90D6CE` | `#6CB3AE` |
+| Profiles and friend codes | `#F1E3FF` | `#D5B3FB` | `#AD83D6` |
+
+Use dark plum for primary actions and outgoing messages. Mark selected votes with an
+outline or a check so that players can distinguish them without relying on color.
+
 Default phone margins and card insets are 20 units, with 16 between sections.
 Corner radii are 26 for panels, 18 for smaller cards and 16 for fields.
 Keep controls at least 44 points on iOS or 48 dp on Android.
@@ -176,7 +184,7 @@ For Vite hot reload, run `npm run dev` in another terminal. Soffquiz requires th
 
 [![Example TV question](screens/native/tv-question.png)](screens/native/tv.png)
 
-[Lobby vote](screens/native/vote.png) · [Player answers on TV](screens/native/tv-answers.png) ·
+[Guest entry](screens/native/join.png) · [Lobby vote](screens/native/vote.png) · [Player answers on TV](screens/native/tv-answers.png) · [Final scores](screens/native/tv-results.png) ·
 [Android host](screens/native/android-sofa.png) · [iOS host](screens/native/ios-sofa.png)
 
 Each revealed answer has a separate name tag per player. Personal screens
@@ -185,7 +193,7 @@ and Android screen mirroring cycle through rows of names. The iOS mirror
 shows **+N** for names that would overflow. Tap **Alla svar** for the full list.
 
 <p>
-  <img src="screens/native/android-answers.png" width="21%" alt="Android host and guest who chose the same answer">
+  <img src="screens/native/android-answers.png" width="21%" alt="Answer feedback for the Android host">
   <img src="screens/native/ios-answers.png" width="20%" alt="Answer tags on the iPhone host screen">
   <img src="screens/native/ios-wide.png" width="56%" alt="Shared answer grid on a mirrored iPhone">
 </p>

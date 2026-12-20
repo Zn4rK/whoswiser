@@ -779,6 +779,8 @@ async function play(browser, client) {
   assert.equal(await receiver.locator(".sofa-aurora").evaluate((video) => video.paused), true);
   assert.equal(await receiver.evaluate(() => window.saver.at(-1)), 1);
   for (const page of all) {
+    // The scoreboard can mount before the still trophy has decoded on reduced-motion displays.
+    await page.locator(".sofa-finale .piece img").evaluate(image => image.decode());
     const result = await page.locator(".sofa-board li").evaluateAll((rows) =>
       Object.fromEntries(rows.map((row) => [row.querySelector("span").innerText, parseInt(row.querySelector("strong").innerText, 10)])),
     );
