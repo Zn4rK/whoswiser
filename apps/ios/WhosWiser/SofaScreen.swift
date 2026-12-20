@@ -35,7 +35,7 @@ struct SofaScreen: View {
                 }
                 footer(scale)
             }
-            .padding(.horizontal, 15 * scale)
+            .padding(.horizontal, Space.page * scale)
             .padding(.vertical, 8 * scale)
             .foregroundStyle(Color.ink)
             .buttonStyle(Press())
@@ -105,7 +105,7 @@ struct SofaScreen: View {
     private func welcome(_ size: CGSize) -> some View {
         let wide = size.width > size.height
         let span = min(size.width, size.height)
-        let layout = wide ? AnyLayout(HStackLayout(spacing: 22)) : AnyLayout(VStackLayout(spacing: 16))
+        let layout = wide ? AnyLayout(HStackLayout(spacing: Space.bottom)) : AnyLayout(VStackLayout(spacing: Space.section))
         return layout {
             VStack(spacing: max(4, span * 0.025)) {
                 Owl().frame(height: span * (wide ? 0.42 : 0.36))
@@ -127,11 +127,8 @@ struct SofaScreen: View {
             }.frame(maxWidth: .infinity)
             if let qr {
                 let length = min(wide ? size.width * 0.42 : size.width * 0.84,
-                                 size.height * (wide ? 0.95 : 0.49))
-                Image(uiImage: qr).interpolation(.none).resizable()
-                    .padding(length * 0.075).frame(width: length, height: length)
-                    .panel(radius: length * 0.09, edge: 6)
-                    .accessibilityLabel("QR-kod för rum \(room.code)")
+                                 size.height * (wide ? 0.91 : 0.47))
+                RoomQR(image: qr, code: room.code, side: length)
             }
         }.frame(width: size.width, height: size.height)
     }
@@ -166,7 +163,7 @@ struct SofaScreen: View {
         let correct = room.correctChoice == index
         let names = room.names(for: index)
         let font = min(37, max(17, wide ? size.height * 0.093 : size.width * 0.057))
-        let layout = wide ? AnyLayout(HStackLayout(spacing: 10)) : AnyLayout(VStackLayout(spacing: 8))
+        let layout = wide ? AnyLayout(HStackLayout(spacing: 10)) : AnyLayout(VStackLayout(spacing: Space.compact))
         return layout {
             AnswerKey(index: index, mark: correct ? "checkmark" : nil, size: font * 1.52)
             VStack(alignment: wide ? .leading : .center, spacing: 3) {
@@ -214,13 +211,13 @@ struct SofaScreen: View {
                 }
             }.frame(height: 44 * scale)
         } else {
-            HStack(spacing: 12) {
+            HStack(spacing: Space.item) {
                 if room.phase == .lobby {
                     Label("\(room.players.count) spelare", systemImage: "person.2.fill")
                 } else if room.phase == .reveal {
                     Button { showAnswers.toggle() } label: {
                         Label(showAnswers ? "Visa frågan" : "Alla svar", systemImage: showAnswers ? "rectangle.grid.2x2" : "list.bullet")
-                            .padding(.horizontal, 12).frame(height: 43 * scale)
+                            .padding(.horizontal, Space.item).frame(height: 43 * scale)
                             .panel(radius: 16, edge: 2)
                     }.accessibilityIdentifier("room-review")
                     if let first = room.players.first {

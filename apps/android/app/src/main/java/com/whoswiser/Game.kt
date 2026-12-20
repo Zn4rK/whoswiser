@@ -13,6 +13,7 @@ import java.io.IOException
 
 sealed interface Screen {
     data object Welcome : Screen
+    data class Account(val destination: AfterLogin) : Screen
     data object Home : Screen
     data object Join : Screen
     data class Challenge(val invite: Invite) : Screen
@@ -65,8 +66,73 @@ class Game(app: Application) : AndroidViewModel(app) {
     var inviteCode by mutableStateOf("")
         private set
     val hasSession get() = api.token != null
+    val savedGuest get() = api.hasGuest
+    val guest get() = !provider.isLoginProvider()
 
-    init { resumeSession() }
+    var provider by mutableStateOf<String?>(null)
+        private set
+    internal var providers by mutableStateOf<Providers?>(null)
+        private set
+    var checkingProviders by mutableStateOf(false)
+        private set
+    var awaitingName by mutableStateOf(false)
+        private set
+    var sessionReady by mutableStateOf(false)
+        private set
+    var retryLogin by mutableStateOf(false)
+        private set
+    var browserUrl by mutableStateOf<String?>(null)
+        private set
+    var existingAccount by mutableStateOf<String?>(null)
+        private set
+    private var browserOpen = false
+    private var opened = false
+    private var profileId: String? = null
+
+    /** Custom Tabs can return to this ViewModel or launch a completely fresh process. */
+    fun open(uri: Uri?) {
+        val result = uri?.let { parseBrowserResult(it.toString()) }
+        val invite = uri?.takeIf { it.isHierarchical }?.let { inviteCodeFrom(it.scheme, it.host, it.pathSegments) }
+        if (!opened) {
+            opened = true
+            if (invite != null) receiveInvite(invite)
+            resumeSession(result)
+        } else if (result != null && api.pending?.matches(result, System.currentTimeMillis()) == true) {
+            browserOpen = false
+            perform { acceptBrowserResult(result) }
+        } else if (invite != null) {
+            receiveInvite(invite)
+        }
+    }
+
+    private fun resetPlayer() {
+        name = ""
+        provider = null
+        profileId = null
+        duels = emptyList()
+        awaitingName = false
+        retryLogin = false
+        browserOpen = false
+        browserUrl = null
+        existingAccount = null
+        show(Screen.Welcome)
+    }
+
+    suspend fun loadProviders() {
+        if (checkingProviders) return
+        val origin = api.origin
+        checkingProviders = true
+        try {
+            val result = api.providers()
+            if (origin == api.origin) providers = result
+        } catch (_: IOException) {
+            providers = null
+        } catch (_: SerializationException) {
+            providers = null
+        } finally {
+            checkingProviders = false
+        }
+    }
 
     fun receiveInvite(input: String) {
         val code = input.uppercase()
@@ -75,16 +141,37 @@ class Game(app: Application) : AndroidViewModel(app) {
         if (!busy && name.isNotEmpty()) join()
     }
 
-    fun resumeSession() {
-        if (api.token != null) perform {
-            enter(api.call("me"))
+    internal fun resumeSession(result: BrowserResult? = null) = perform {
+        sessionReady = false
+        api.restore()
+        sessionReady = true
+        val login = api.pending
+        if (login != null) {
+            val fresh = login.alive(System.currentTimeMillis()) && (!login.linking || hasSession)
+            if (fresh && (result?.state == login.state || login.code != null)) {
+                if (inviteCode.isEmpty()) inviteCode = login.invite
+                if (login.code != null) {
+                    if (login.needsName) awaitingName = true
+                    else finishLogin(login)
+                } else acceptBrowserResult(requireNotNull(result))
+                if (name.isNotEmpty() || awaitingName || retryLogin) return@perform
+            } else api.saveLogin(null)
         }
+        if (hasSession) enter(api.call("me"))
     }
 
-    private suspend fun enter(user: User) {
+    private suspend fun enter(user: User, destination: AfterLogin = AfterLogin.Home) {
+        profileId = user.id
         name = user.name
-        show(if (inviteCode.isEmpty()) Screen.Home else Screen.Join)
-        duels = api.call("duels")
+        provider = user.provider
+        show(user.nextScreen(inviteCode, destination))
+        if (guest) {
+            duels = emptyList()
+        } else if (destination == AfterLogin.CreateDuel && inviteCode.isEmpty()) {
+            show(Screen.Match(api.call("duels", emptyBody)))
+        } else {
+            duels = api.call("duels")
+        }
     }
 
     private fun show(next: Screen) {
@@ -103,11 +190,13 @@ class Game(app: Application) : AndroidViewModel(app) {
                 action()
             } catch (e: ApiError) {
                 if (e.code == "unauthorized") {
-                    api.token = null
-                    api.room = null
-                    name = ""
-                    duels = emptyList()
-                    show(Screen.Welcome)
+                    resetPlayer()
+                    try {
+                        api.replaceSession(null)
+                    } catch (_: IOException) {
+                        error = ApiError("credential_store").message
+                        return@launch
+                    }
                 }
                 error = e.message
             } catch (_: IOException) {
@@ -123,24 +212,128 @@ class Game(app: Application) : AndroidViewModel(app) {
     fun switchServer(url: String) {
         if (busy) return
         api.configure(url)
-        name = ""
-        duels = emptyList()
-        show(Screen.Welcome)
+        resetPlayer()
+        providers = null
         clearError()
         resumeSession()
     }
 
     fun register(nick: String) = perform {
         val session = api.call<Session>("users", buildJsonObject { put("name", nick.trim()) })
-        api.token = session.token
+        api.replaceSession(session.token)
         enter(session.user)
+    }
+
+    internal fun startLogin(provider: String, switch: Boolean = false) = perform {
+        // A previously verified collision can be restored before the provider list has loaded.
+        if (!provider.isLoginProvider() || (!switch && providers?.supports(provider) != true)) throw ApiError("auth_unavailable")
+        val linking = hasSession && !switch
+        if (linking && (profileId == null || this.provider != null)) throw ApiError("auth_failed")
+        val destination = (screen as? Screen.Account)?.destination ?: AfterLogin.Home
+        val verifier = newVerifier()
+        val result = api.loginRequest<BrowserStart>("start", startRequest(provider, verifier, linking), linking)
+        if (!result.validFor(api.origin)) throw ApiError("auth_failed")
+        api.saveLogin(PendingLogin(result.state, verifier, provider, linking, inviteCode, System.currentTimeMillis(),
+            destination = destination))
+        browserUrl = result.url
+    }
+
+    fun resolveCollision(switch: Boolean) {
+        val choice = existingAccount ?: return
+        existingAccount = null
+        if (switch) startLogin(choice, switch = true)
+    }
+
+    fun browserStarted() {
+        browserUrl = null
+        browserOpen = true
+    }
+
+    fun browserReturned(unavailable: Boolean = false) {
+        if (!browserOpen) return
+        browserOpen = false
+        cancelLogin()
+        if (unavailable) error = "Det går inte att öppna webbläsaren på enheten."
+    }
+
+    private suspend fun acceptBrowserResult(result: BrowserResult) {
+        val login = api.pending ?: return
+        if (!login.matches(result, System.currentTimeMillis())) return
+        if (result.code == null) {
+            api.saveLogin(null)
+            if (result.error != "cancelled") error = ApiError("auth_failed").message
+            return
+        }
+        val verified = login.copy(code = result.code)
+        api.saveLogin(verified)
+        finishLogin(verified)
+    }
+
+    fun completeLogin(name: String? = null) = perform {
+        val login = api.pending ?: throw ApiError("auth_failed")
+        finishLogin(login, name)
+    }
+
+    private suspend fun finishLogin(login: PendingLogin, nickname: String? = null) {
+        val user = try {
+            if (!login.alive(System.currentTimeMillis()) || (login.linking && !hasSession) || login.code == null) {
+                throw ApiError("auth_failed")
+            }
+            val result = api.loginRequest<AuthReply>("finish", login.finishRequest(nickname), login.linking)
+            if (result.nameRequired && !hasSession && result.token == null && result.user == null) {
+                api.saveLogin(login.copy(needsName = true))
+                awaitingName = true
+                retryLogin = false
+                return
+            }
+            val session = result.session(login.provider)
+            if (login.linking && profileId != null && session.user.id != profileId) throw ApiError("auth_failed")
+            api.replaceSession(session.token, keepRoom = login.linking, saveGuest = !login.linking && hasSession)
+            retryLogin = false
+            awaitingName = false
+            session.user
+        } catch (e: ApiError) {
+            if (e.code == "bad_request" && awaitingName) throw e
+            api.saveLogin(null)
+            retryLogin = false
+            awaitingName = false
+            if (login.linking && e.code == "account_exists") {
+                if (name.isEmpty()) enter(api.call("me"), login.destination)
+                existingAccount = login.provider
+                return
+            }
+            throw e
+        } catch (e: IOException) {
+            // Retry the same one-time exchange after a dropped connection, never replay a different login.
+            retryLogin = api.pending?.code != null && !awaitingName
+            throw e
+        }
+        // Loading or creating a duel can fail independently of an already committed sign-in.
+        enter(user, login.destination)
+    }
+
+    fun cancelLogin() = perform {
+        api.saveLogin(null)
+        retryLogin = false
+        awaitingName = false
+        if (hasSession && name.isEmpty()) enter(api.call("me"))
+    }
+
+    fun leaveAccount(delete: Boolean) = perform {
+        val result = api.call<Acknowledgement>(if (delete) "auth/delete" else "auth/logout", emptyBody)
+        if (!result.ok) throw ApiError("auth_failed")
+        api.replaceSession(null)
+        inviteCode = ""
+        resetPlayer()
+        if (hasSession) enter(api.call("me"))
     }
 
     fun home() {
         if (busy) return
+        if (retryLogin) cancelLogin()
         inviteCode = ""
         show(Screen.Home)
-        perform { duels = api.call("duels") }
+        if (!guest) perform { duels = api.call("duels") }
     }
 
     fun back() {
@@ -154,20 +347,34 @@ class Game(app: Application) : AndroidViewModel(app) {
     }
 
     fun profile() = perform { show(Screen.PlayerProfile(api.call("profile"))) }
-    fun join() { if (!busy) show(Screen.Join) }
+    private fun canDuel(destination: AfterLogin): Boolean {
+        if (guest) show(Screen.Account(destination))
+        return !guest
+    }
+
+    fun join() { if (!busy && canDuel(AfterLogin.JoinDuel)) show(Screen.Join) }
     fun lookup(code: String) = perform {
+        if (!canDuel(AfterLogin.JoinDuel)) return@perform
         val invite = api.call<Invite>("invites/${Uri.encode(code)}")
         if (invite.yours) show(Screen.Match(api.call("duels/${invite.duelId}")))
         else show(Screen.Challenge(invite))
     }
-    fun accept(code: String) = perform { show(Screen.Match(api.call("invites/$code/join", emptyBody))) }
-    fun create() = perform { show(Screen.Match(api.call("duels", emptyBody))) }
-    fun match(id: String) = perform { show(Screen.Match(api.call("duels/$id"))) }
+    fun accept(code: String) = perform {
+        if (canDuel(AfterLogin.JoinDuel)) show(Screen.Match(api.call("invites/$code/join", emptyBody)))
+    }
+    fun create() = perform {
+        if (canDuel(AfterLogin.CreateDuel)) show(Screen.Match(api.call("duels", emptyBody)))
+    }
+    fun match(id: String) = perform {
+        if (canDuel(AfterLogin.Home)) show(Screen.Match(api.call("duels/$id")))
+    }
     fun rematch(d: Duel) = perform {
+        if (!canDuel(AfterLogin.Home)) return@perform
         show(Screen.Match(if (d.rematchId != null) api.call("duels/${d.rematchId}")
             else api.call("duels/${d.id}/rematch", emptyBody)))
     }
     fun pick(id: String, category: String) = perform {
+        if (!canDuel(AfterLogin.Home)) return@perform
         val duel = api.call<Duel>("duels/$id/category", buildJsonObject { put("category", category) })
         if (duel.action != "play") return@perform show(Screen.Match(duel))
         // Only a successful explicit pick starts a round. Passive refresh never opens a timed question.
@@ -200,6 +407,7 @@ class Game(app: Application) : AndroidViewModel(app) {
     fun reveal(route: String, opponent: String? = null) = perform { openQuestion(route, opponent) }
 
     private suspend fun openQuestion(route: String, opponent: String?) {
+        if (route.startsWith("duels/") && !canDuel(AfterLogin.Home)) return
         try {
             val q = api.call<Question>("$route/reveal", emptyBody)
             show(Screen.Play(route, q, q.startTime(SystemClock.elapsedRealtime()), opponent))
@@ -214,6 +422,7 @@ class Game(app: Application) : AndroidViewModel(app) {
 
     fun answer(page: Screen.Play, choice: Int?) {
         if (screen !== page || page.answer != null || busy) return
+        if (page.route.startsWith("duels/") && !canDuel(AfterLogin.Home)) return
         // Keep the first choice while retrying. The server answers retries idempotently.
         val locked = if (page.locked) page else page.copy(locked = true, choice = choice)
         screen = locked
@@ -441,7 +650,7 @@ class Game(app: Application) : AndroidViewModel(app) {
     // Only the foreground screen polls. Never install an old snapshot over a newer user action.
     suspend fun refresh() {
         val page = screen
-        if (busy) return
+        if (busy || guest) return
         try {
             when (page) {
                 Screen.Home -> {

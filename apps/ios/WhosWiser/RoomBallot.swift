@@ -36,7 +36,7 @@ struct RoomBallot: View {
     var body: some View {
         NavigationStack {
             ScrollView {
-                VStack(alignment: .leading, spacing: 16) {
+                VStack(alignment: .leading, spacing: Space.row) {
                     Text("Rösta på antal frågor, ämnen eller båda. Flest röster vinner.")
                         .font(.rounded(16, .medium)).foregroundStyle(Color.muted)
                     Text("Antal frågor").font(.rounded(20))
@@ -48,7 +48,7 @@ struct RoomBallot: View {
                                 custom = false
                                 countText = active ? "" : String(value)
                             } label: {
-                                Text("\(value)").font(.rounded(19)).frame(maxWidth: .infinity, minHeight: 44)
+                                Text("\(value)").font(.rounded(19)).frame(maxWidth: .infinity, minHeight: Layout.target)
                                     .panel(active ? .sun : .white, radius: 15)
                             }
                             .accessibilityValue(active ? "Valt" : "")
@@ -64,17 +64,17 @@ struct RoomBallot: View {
                     }
                     Text("Välj Blandat för frågor från alla ämnen.")
                         .font(.rounded(15, .medium)).foregroundStyle(Color.muted)
-                    LazyVGrid(columns: [GridItem(.adaptive(minimum: 142), spacing: 10)], spacing: 12) {
+                    LazyVGrid(columns: [GridItem(.adaptive(minimum: 142), spacing: 10)], spacing: Space.item) {
                         ForEach(voting.categories, id: \.self) { category in
                             topic(category)
                         }
                     }
-                }.padding(20)
+                }.padding(Space.page)
             }
             .scrollDismissesKeyboard(.immediately)
             .background { Sky(height: 360, veil: 0.54).ignoresSafeArea() }
             .safeAreaInset(edge: .bottom) {
-                VStack(spacing: 8) {
+                VStack(spacing: Space.compact) {
                     if let error { Text(error).font(.footnote).foregroundStyle(.red) }
                     Button {
                         guard valid, !saving else { return }
@@ -86,7 +86,7 @@ struct RoomBallot: View {
                     }
                     .disabled(!valid || saving || (count == nil && selected.isEmpty && voting.mine == nil))
                     .accessibilityIdentifier("vote-save")
-                }.padding(18).background(.regularMaterial)
+                }.padding(Space.page).background(.regularMaterial)
             }
             .foregroundStyle(Color.ink)
             .buttonStyle(Press())
@@ -134,7 +134,7 @@ struct RoomBallot: View {
                 } else {
                     Text("1–\(voting.maxCount)").font(.rounded(14, .bold)).foregroundStyle(Color.muted)
                 }
-            }.frame(minHeight: 44)
+            }.frame(minHeight: Layout.target)
             if !valid && !countText.isEmpty {
                 Text("Ange ett heltal mellan 1 och \(voting.maxCount).")
                     .font(.footnote).foregroundStyle(.red)

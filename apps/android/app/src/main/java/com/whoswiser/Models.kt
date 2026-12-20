@@ -4,7 +4,7 @@ import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.JsonPrimitive
 
 // Wire types mirror packages/shared/src/contract.ts. Untimed fields in this UI are ignored.
-@Serializable data class User(val id: String, val name: String)
+@Serializable data class User(val id: String, val name: String, val provider: String? = null)
 @Serializable data class Session(val token: String, val user: User)
 @Serializable data class Invite(val code: String, val duelId: String, val hostName: String, val joinable: Boolean, val yours: Boolean)
 @Serializable data class Duel(

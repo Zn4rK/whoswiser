@@ -1,6 +1,11 @@
 import SwiftUI
 
+enum DuelIntent: Hashable {
+    case start, join(String), existing(String)
+}
+
 enum Screen: Hashable {
+    case account(DuelIntent)
     case duel(String), pool, profile, join(String), host, results(String)
     case play(path: String, opponent: String?)
 }
@@ -9,6 +14,8 @@ enum Screen: Hashable {
 final class Game {
     var api = API(token: Credential.load())
     var player: Player?
+    var registration: Registration?
+    var signedIn: Bool { player?.provider != nil }
     var path: [Screen] = []
     var pendingCode = ""
     var restoring = true
@@ -30,29 +37,45 @@ final class Game {
         }
     }
 
-    func signUp(_ name: String) {
+    func createGuest(_ name: String) {
         perform {
             let session: Session = try await self.api.post("users", ["name": name])
-            try Credential.save(session.token)
-            self.api = API(token: session.token)
-            self.player = session.user
-            self.openInvite()
+            try await self.accept(session)
         }
     }
 
     func openInvite() {
         guard player != nil, !pendingCode.isEmpty else { return }
-        path = [.join(pendingCode)]
-        pendingCode = ""
+        requestDuel(.join(pendingCode))
+        if signedIn { pendingCode = "" }
+    }
+
+    /// The Worker enforces this too. Retain the requested destination during sign-in.
+    func requestDuel(_ intent: DuelIntent) {
+        guard signedIn else {
+            path = [.account(intent)]
+            return
+        }
+        switch intent {
+        case .start:
+            perform { try await self.startDuel() }
+        case .join(let code):
+            path = [.join(code)]
+        case .existing(let id):
+            path = [.duel(id)]
+        }
+    }
+
+    func startDuel() async throws {
+        guard signedIn else { throw Failure("account_required") }
+        let duel: Duel = try await api.post("duels")
+        path = [.duel(duel.id)]
     }
 
     func handle(_ problem: Error) {
-        guard !Task.isCancelled, (problem as? URLError)?.code != .cancelled else { return }
+        guard !Task.isCancelled, !(problem is CancellationError), (problem as? URLError)?.code != .cancelled else { return }
         if (problem as? Failure)?.code == "unauthorized" {
-            Credential.clear()
-            api = API(token: nil)
-            player = nil
-            path = []
+            resetSession()
         }
         error = (problem as? Failure)?.errorDescription ?? Failure("network").errorDescription
     }
@@ -100,13 +123,21 @@ struct WhosWiserApp: App {
                 .background(Color.paper.ignoresSafeArea())
                 .navigationDestination(for: Screen.self) { screen in
                     switch screen {
-                    case .duel(let id): DuelView(id: id)
+                    case .account(let intent): DuelGate(intent: intent)
+                    case .duel(let id):
+                        if game.signedIn { DuelView(id: id) }
+                        else { DuelGate(intent: .existing(id)) }
                     case .pool: PoolView()
                     case .profile: ProfileView()
-                    case .join(let code): JoinView(code: code)
+                    case .join(let code):
+                        if game.signedIn { JoinView(code: code) }
+                        else { DuelGate(intent: .join(code)) }
                     case .host: HostView()
                     case .results(let id): ResultsView(id: id)
-                    case .play(let path, let opponent): PlayView(path: path, opponent: opponent)
+                    case .play(let path, let opponent):
+                        if !game.signedIn && path.hasPrefix("duels/") {
+                            DuelGate(intent: .existing(String(path.dropFirst("duels/".count))))
+                        } else { PlayView(path: path, opponent: opponent) }
                     }
                 }
             }

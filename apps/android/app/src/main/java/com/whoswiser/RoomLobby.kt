@@ -54,14 +54,14 @@ internal fun Participation(game: Game, room: Room) {
 @Composable
 internal fun VoteSummary(game: Game, room: Room, voting: Voting) {
     var editing by rememberSaveable { mutableStateOf(false) }
-    Tile(padding = 13, radius = 21) {
-        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
+    Tile(padding = Space.item, radius = ShapeSize.action) {
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
                 Title("${room.questionCount} · ${voting.voters} har röstat", 17)
                 Copy(voting.badges, Ink, size = 14)
             }
             if (room.playing) Button(enabled = !game.busy, onClick = { editing = true },
-                contentPadding = PaddingValues(horizontal = 15.dp)) {
+                contentPadding = PaddingValues(horizontal = Space.group)) {
                 Title(if (voting.mine == null) "Rösta" else "Ändra", 16, Color.White)
             }
         }
@@ -81,9 +81,9 @@ private fun Ballot(game: Game, room: Room, voting: Voting, close: () -> Unit) {
     val empty = topics.isEmpty() && count == null
     Dialog(onDismissRequest = { if (!game.busy) close() }, properties = DialogProperties(usePlatformDefaultWidth = false)) {
         val focus = LocalFocusManager.current
-        Column(Modifier.widthIn(max = 540.dp).fillMaxWidth().safeDrawingPadding().imePadding().padding(12.dp)
-            .polishedFace(SkyFloor, RoundedCornerShape(26.dp)).padding(16.dp),
-            verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        Column(Modifier.widthIn(max = 540.dp).fillMaxWidth().safeDrawingPadding().imePadding().padding(Space.item)
+            .polishedFace(SkyFloor, RoundedCornerShape(26.dp)).padding(Space.group),
+            verticalArrangement = Arrangement.spacedBy(Space.tight)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Title("Din röst", 25, modifier = Modifier.weight(1f))
                 TextButton(enabled = !game.busy, onClick = {
@@ -94,14 +94,14 @@ private fun Ballot(game: Game, room: Room, voting: Voting, close: () -> Unit) {
                 }) { Text("Rensa") }
             }
             Column(Modifier.weight(1f, fill = false).verticalScroll(rememberScrollState()),
-                verticalArrangement = Arrangement.spacedBy(9.dp)) {
+                verticalArrangement = Arrangement.spacedBy(Space.tight)) {
                 Copy("Rösta på antal frågor, ämnen eller båda. Flest röster vinner.", size = 15)
                 Title("Antal frågor", 19)
-                Row(horizontalArrangement = Arrangement.spacedBy(7.dp)) {
+                Row(horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
                     voting.counts.forEach { value ->
                         val active = preset == value
                         Tile(modifier = Modifier.weight(1f).semantics { selected = active },
-                            color = if (active) Sun else Color.White, padding = 12, radius = 14, enabled = !game.busy,
+                            color = if (active) Sun else Color.White, padding = Space.item, radius = ShapeSize.field, enabled = !game.busy,
                             action = {
                                 focus.clearFocus()
                                 custom = ""
@@ -126,18 +126,18 @@ private fun Ballot(game: Game, room: Room, voting: Voting, close: () -> Unit) {
                 val columns = if (androidx.compose.ui.platform.LocalConfiguration.current.screenWidthDp < 360 ||
                     androidx.compose.ui.platform.LocalDensity.current.fontScale > 1.15f) 1 else 2
                 ordered.chunked(columns).forEach { pair ->
-                    Row(Modifier.height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(7.dp)) {
+                    Row(Modifier.height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
                         pair.forEach { topic ->
                             val active = topic in topics
                             Tile(modifier = Modifier.weight(1f).semantics { selected = active },
-                                color = if (active) Mint else Color.White, padding = 10, radius = 15,
+                                color = if (active) Mint else Color.White, padding = Space.item, radius = ShapeSize.field,
                                 enabled = !game.busy && (active || topic == MIXED || topics.size < 3),
                                 action = {
                                     focus.clearFocus()
                                     topics = topics.toggleCategory(topic)
                                 }) {
                                 Row(Modifier.fillMaxHeight().heightIn(min = 36.dp), verticalAlignment = Alignment.CenterVertically,
-                                    horizontalArrangement = Arrangement.spacedBy(5.dp)) {
+                                    horizontalArrangement = Arrangement.spacedBy(Space.micro)) {
                                     if (active) Title("✓", 17) else TopicIcon(topic, 28, Lilac)
                                     Title(topic, 15, modifier = Modifier.weight(1f))
                                 }

@@ -30,20 +30,20 @@ struct PlayView: View {
                 Button {
                     if result != nil || failed { dismiss() } else { showExit = true }
                 } label: {
-                    Image(systemName: "xmark").font(.rounded(18)).frame(width: 44, height: 44).panel(.white, radius: 22)
+                    Image(systemName: "xmark").font(.rounded(18)).frame(width: Layout.target, height: Layout.target).panel(.white, radius: 22)
                 }.accessibilityLabel("Avsluta")
                 Spacer()
                 if let question {
                     QuestionCategory(category: question.category, scale: 0.9)
                     Spacer()
-                    Color.clear.frame(width: 44, height: 44)
+                    Color.clear.frame(width: Layout.target, height: Layout.target)
                 }
-            }.padding(.horizontal, 22).padding(.vertical, 9)
+            }.padding(.horizontal, Space.page).padding(.vertical, 9)
             if let question {
                 progress(question)
                 if started {
                     ScrollView {
-                        VStack(spacing: 15) {
+                        VStack(spacing: Space.row) {
                             prompt(question)
                             ForEach(question.options.indices, id: \.self) { i in option(question, i) }
                             if failedAnswer {
@@ -56,11 +56,11 @@ struct PlayView: View {
                                 }
                             }
                             if let result { details(result) }
-                        }.padding(.horizontal, 22).padding(.top, 12).padding(.bottom, 30)
+                        }.padding(.horizontal, Space.page).padding(.top, Space.item).padding(.bottom, Space.bottom)
                     }.id(revealNumber)
                 } else {
                     Spacer()
-                    VStack(spacing: 12) {
+                    VStack(spacing: Space.item) {
                         CategoryBadge(category: question.category, size: 78)
                             .overlay { Glint(color: .sun, width: 20).offset(x: -64, y: -15) }
                             .overlay { Glint(color: .white, width: 14).offset(x: 62, y: 18) }
@@ -77,7 +77,7 @@ struct PlayView: View {
                 Spacer()
             }
         }
-        .frame(maxWidth: 620).frame(maxWidth: .infinity, maxHeight: .infinity)
+        .frame(maxWidth: Layout.pageLimit).frame(maxWidth: .infinity, maxHeight: .infinity)
         .background {
             Sky(height: 535, veil: 0.32).ignoresSafeArea()
         }
@@ -98,7 +98,7 @@ struct PlayView: View {
     }
 
     private func progress(_ q: Question) -> some View {
-        HStack(spacing: 12) {
+        HStack(spacing: Space.item) {
             Text("Fråga \(q.index + 1) av \(q.total)").font(.rounded(16)).foregroundStyle(Color.ink)
             HStack(spacing: 4) {
                 ForEach(0..<q.total, id: \.self) { index in
@@ -106,11 +106,11 @@ struct PlayView: View {
                         .frame(height: 7)
                 }
             }.accessibilityHidden(true)
-        }.padding(.horizontal, 22)
+        }.padding(.horizontal, Space.page)
     }
 
     private func prompt(_ q: Question) -> some View {
-        VStack(spacing: 12) {
+        VStack(spacing: Space.item) {
             Text(q.topic).font(.rounded(18)).foregroundStyle(Color.violet)
             Text(q.question).font(.rounded(q.question.count > 85 ? 23 : 27)).multilineTextAlignment(.center).foregroundStyle(Color.ink)
             // Reserve the same row for the timer, selection and verdict.
@@ -140,7 +140,7 @@ struct PlayView: View {
                     }
                 }
             }.frame(height: 38).pop(on: result?.correct == true)
-        }.padding(.vertical, 8)
+        }.padding(.vertical, Space.compact)
     }
 
     private func option(_ q: Question, _ i: Int) -> some View {
@@ -162,7 +162,7 @@ struct PlayView: View {
                 if opponent != nil {
                     Avatar(name: opponent, size: 30).opacity(result?.opponent?.choice == i ? 1 : 0)
                 }
-            }.padding(14).panel(color, radius: 20)
+            }.padding(Space.row).panel(color, radius: 20)
         }
         .buttonStyle(AnswerPress())
         .disabled(locked).accessibilityIdentifier("option-\(i)")
@@ -204,7 +204,7 @@ struct PlayView: View {
             Button { reportSheet = true } label: { Label(reported ? "Rapporterad" : "Rapportera frågan", systemImage: "flag") }
                 .disabled(reported).padding(.vertical, 6)
         }.font(.rounded(15, .medium)).foregroundStyle(Color.ink).tint(.violet)
-            .frame(maxWidth: .infinity, alignment: .leading).padding(15).panel()
+            .frame(maxWidth: .infinity, alignment: .leading).padding(Space.row).panel()
     }
 
     // Only the Worker decides when an answer is late. Compensate for device clock skew,

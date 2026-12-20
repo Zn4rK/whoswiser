@@ -8,6 +8,7 @@ import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowForward
+import androidx.activity.compose.BackHandler
 import androidx.compose.material.icons.rounded.Person
 import androidx.compose.material.icons.rounded.Settings
 import androidx.compose.material3.*
@@ -25,33 +26,73 @@ import androidx.compose.ui.unit.dp
 
 @Composable
 fun Welcome(game: Game) {
-    var nick by rememberSaveable { mutableStateOf("") }
-    val ready = nick.isNotBlank() && !game.busy
-    Wordmark(Modifier.fillMaxWidth().padding(top = 14.dp).arrive(), large = true)
-    SkyOwl(226.dp, Modifier.arrive(40))
-    Tile(Modifier.arrive(65), radius = 30, padding = 19) {
-        Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(14.dp),
+    var guest by rememberSaveable(game.origin) { mutableStateOf(false) }
+    val showSignIn = game.sessionReady && !game.hasSession && !game.awaitingName && !game.retryLogin
+    LaunchedEffect(game.origin, showSignIn) {
+        if (showSignIn) game.loadProviders()
+    }
+    val enabled = game.providers?.available == true
+    val naming = game.awaitingName || guest
+    val back = {
+        guest = false
+        if (game.awaitingName) game.cancelLogin()
+    }
+    BackHandler(enabled = naming, onBack = back)
+    Wordmark(Modifier.fillMaxWidth().padding(top = Space.item).arrive(), large = true)
+    SkyOwl(184.dp, Modifier.arrive(40))
+    Tile(Modifier.arrive(65)) {
+        Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(Space.item),
             horizontalAlignment = Alignment.CenterHorizontally) {
-            Title(when {
-                game.inviteCode.isNotEmpty() -> "Du är utmanad!"
-                game.hasSession -> "Välkommen tillbaka!"
-                else -> "Vad heter du?"
-            }, 27, centered = true)
-            if (game.hasSession) {
-                if (!game.busy) CTA("Anslut igen", Sun) { game.resumeSession() }
-            } else {
-                OutlinedTextField(nick, { if (it.length <= 16) nick = it }, Modifier.fillMaxWidth(),
-                    label = { Text("Spelarnamn") }, shape = RoundedCornerShape(18.dp), singleLine = true,
-                    leadingIcon = { Icon(Icons.Rounded.Person, null, tint = Grape) },
-                    trailingIcon = { Copy("${nick.length}/16", size = 13, modifier = Modifier.padding(end = 14.dp)) },
-                    keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Words, imeAction = ImeAction.Done),
-                    keyboardActions = KeyboardActions { if (ready) game.register(nick) })
-                CTA("Börja spela", Sun, enabled = ready) { game.register(nick) }
-                Copy("Din profil sparas på den här enheten.", centered = true, size = 14)
+            when {
+                game.retryLogin -> RetryLogin(game)
+                !game.sessionReady || game.hasSession -> {
+                    if (game.busy) CircularProgressIndicator()
+                    else {
+                        Title("Välkommen tillbaka!", 25, centered = true)
+                        CTA("Anslut igen", Sun) { game.resumeSession() }
+                    }
+                }
+                naming -> {
+                    PlayerName(game, account = game.awaitingName)
+                    TextButton(onClick = back, enabled = !game.busy) { Text("Tillbaka") }
+                }
+                else -> {
+                    Title(if (game.inviteCode.isNotEmpty()) "Du är utmanad!" else "Spela tillsammans", 26, centered = true)
+                    if (game.checkingProviders && game.providers == null) {
+                        ProviderOptions(game)
+                        CTA("Spela som gäst", Sun, enabled = !game.busy) { guest = true }
+                    } else if (enabled) {
+                        Copy("Logga in för att spela dueller och spara dina resultat.", centered = true)
+                        ProviderOptions(game)
+                        CTA("Spela som gäst", Sun, enabled = !game.busy) { guest = true }
+                    } else {
+                        PlayerName(game, account = false)
+                        ProviderOptions(game)
+                    }
+                }
             }
         }
     }
-    if (!game.hasSession || !game.busy) ServerSettings(game)
+    if (!game.busy && !game.awaitingName && !game.retryLogin) ServerSettings(game)
+}
+
+@Composable
+private fun PlayerName(game: Game, account: Boolean) {
+    var nick by rememberSaveable(game.origin, account) { mutableStateOf("") }
+    val ready = nick.isNotBlank() && !game.busy
+    val submit = { if (account) game.completeLogin(nick) else game.register(nick) }
+    if (account) {
+        Title("Välj spelarnamn", 26)
+        Copy("Det är namnet som visas för andra spelare.", centered = true)
+    }
+    OutlinedTextField(nick, { if (it.length <= 16) nick = it }, Modifier.fillMaxWidth(),
+        label = { Text("Spelarnamn") }, shape = RoundedCornerShape(ShapeSize.field.dp), singleLine = true,
+        leadingIcon = { Icon(Icons.Rounded.Person, null, tint = Grape) },
+        trailingIcon = { Copy("${nick.length}/16", size = 13, modifier = Modifier.padding(end = Space.group)) },
+        keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Words, imeAction = ImeAction.Done),
+        keyboardActions = KeyboardActions { if (ready) submit() })
+    CTA(if (account) "Skapa konto" else "Spela som gäst", Sun, enabled = ready, action = submit)
+    if (!account) Copy("Som gäst kan du spela Mot alla och Soffquiz.", centered = true, size = 14)
 }
 
 @Composable
@@ -67,7 +108,7 @@ fun ServerSettings(game: Game) {
         onDismissRequest = { open = false },
         title = { Title("Spelserver", 24) },
         text = {
-            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            Column(verticalArrangement = Arrangement.spacedBy(Space.item)) {
                 Copy("Ange en adress som både tv:n och mobilerna når. Varje server har sin egen profil.")
                 OutlinedTextField(url, { url = it }, singleLine = true, label = { Text("Adress utan /api") },
                     keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Uri))
@@ -86,11 +127,11 @@ fun ServerSettings(game: Game) {
 @Composable
 fun Home(game: Game) {
     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-        Wordmark(Modifier.weight(1f).padding(end = 12.dp))
+        Wordmark(Modifier.weight(1f).padding(end = Space.item))
         Row(Modifier.shadow(4.dp, CircleShape, ambientColor = Ink, spotColor = Grape)
             .polishedFace(Color.White, CircleShape).clickable(onClick = game::profile)
-            .padding(start = 16.dp, end = 4.dp, top = 4.dp, bottom = 4.dp),
-            horizontalArrangement = Arrangement.spacedBy(9.dp), verticalAlignment = Alignment.CenterVertically) {
+            .padding(start = Space.group, end = Space.micro, top = 4.dp, bottom = 4.dp),
+            horizontalArrangement = Arrangement.spacedBy(Space.tight), verticalAlignment = Alignment.CenterVertically) {
             Title("Profil", 15)
             Avatar(game.name)
         }
@@ -99,7 +140,7 @@ fun Home(game: Game) {
         val owl = minOf(200.dp, maxWidth * .50f)
         val heading = (maxWidth.value * .116f).toInt().coerceIn(29, 43)
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-            Column(Modifier.weight(1f).padding(start = 5.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+            Column(Modifier.weight(1f).padding(start = Space.micro), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
                 Text("Hej, ${game.name}!", fontFamily = Nunito, fontWeight = FontWeight.Black,
                     color = Grape, fontSize = 18.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
                 Title("Utmana\nen vän", heading)
@@ -107,41 +148,46 @@ fun Home(game: Game) {
             SkyOwl(owl)
         }
     }
-    Tile(Modifier.arrive(25), Sun, game::create, radius = 26, padding = 6) {
-        Row(Modifier.fillMaxWidth().padding(horizontal = 10.dp), verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+    Tile(Modifier.arrive(25), Sun, game::create, radius = ShapeSize.panel, padding = Space.tight) {
+        Row(Modifier.fillMaxWidth().padding(horizontal = Space.item), verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(Space.item)) {
             GameArt(R.drawable.duel, 65, Modifier.rotate(-5f))
             Title("Ny duell", 25, centered = true, modifier = Modifier.weight(1f))
             Forward(37)
         }
     }
-    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(13.dp)) {
+    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(Space.item)) {
         ModeTile(R.drawable.trophy, "Mot alla", "10 frågor", Apricot, 55, game::browse)
         ModeTile(R.drawable.sofa, "Soffquiz", "Spela på tv", Lagoon, 85) { game.sofa() }
     }
-    Tile(Modifier.arrive(115), action = game::join, radius = 21, padding = 13) {
-        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+    Tile(Modifier.arrive(115), action = game::join, radius = ShapeSize.action, padding = Space.item) {
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
             Tag("ABC")
             Title("Ange duellkod", 18, modifier = Modifier.weight(1f))
             Icon(Icons.AutoMirrored.Rounded.ArrowForward, null, tint = Grape)
         }
     }
     val turns = game.duels.count { it.action == "pick" || it.action == "play" }
+    if (game.guest) {
+        Copy("Logga in för att spela dueller. Som gäst kan du spela Mot alla och Soffquiz.",
+            centered = true, size = 15)
+        return
+    }
     Row(Modifier.fillMaxWidth().padding(top = 8.dp), verticalAlignment = Alignment.CenterVertically) {
         Title("Dina dueller", 23, modifier = Modifier.weight(1f))
         if (turns > 0) Tag("Din tur · $turns", Ink, Mint)
     }
     if (game.duels.isEmpty()) {
-        Tile(padding = 16) {
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(13.dp)) {
+        Tile(padding = Space.group) {
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
                 Symbol(Emblem.Bolt, 27, Grape, Modifier.rotate(7f))
                 Copy("Bjud in en vän eller ange en duellkod så visas er match här.", size = 15)
             }
         }
     }
     game.duels.sortedBy { when (it.action) { "done" -> 2; "wait" -> 1; else -> 0 } }.forEach { duel ->
-        Tile(action = { game.match(duel.id) }, padding = 14) {
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+        Tile(action = { game.match(duel.id) }, padding = Space.group) {
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
                 Avatar(duel.other ?: "?", Lilac)
                 Column(Modifier.weight(1f)) {
                     Title(duel.other ?: "Kod ${duel.code}", 18)
@@ -161,17 +207,17 @@ fun Home(game: Game) {
 @Composable
 private fun Forward(size: Int) {
     Icon(Icons.AutoMirrored.Rounded.ArrowForward, null, tint = Ink,
-        modifier = Modifier.size(size.dp).background(Color.White.copy(alpha = .63f), CircleShape).padding(5.dp))
+        modifier = Modifier.size(size.dp).background(Color.White.copy(alpha = .63f), CircleShape).padding(Space.micro))
 }
 
 @Composable
 private fun RowScope.ModeTile(art: Int, label: String, detail: String, tint: Color, stagger: Int, act: () -> Unit) {
-    Tile(Modifier.weight(1f).arrive(stagger), tint, act, radius = 25, padding = 12) {
+    Tile(Modifier.weight(1f).arrive(stagger), tint, act, radius = ShapeSize.panel, padding = Space.item) {
         Box(Modifier.fillMaxWidth()) {
             GameArt(art, 80, Modifier.align(Alignment.CenterStart))
             Box(Modifier.align(Alignment.TopEnd)) { Forward(29) }
         }
-        Column(Modifier.padding(start = 4.dp, bottom = 2.dp)) {
+        Column(Modifier.padding(start = Space.micro, bottom = 2.dp)) {
             Title(label, 22)
             Copy(detail, Ink, size = 15)
         }
@@ -187,7 +233,7 @@ fun Join(game: Game) {
     Copy("Skriv de fem tecknen som din vän delade med dig.", centered = true)
     OutlinedTextField(code, {
         code = it.substringAfterLast('/').trim().uppercase().filter { c -> c.isLetterOrDigit() }.take(5)
-    }, Modifier.fillMaxWidth(), shape = RoundedCornerShape(18.dp), singleLine = true,
+    }, Modifier.fillMaxWidth(), shape = RoundedCornerShape(ShapeSize.field.dp), singleLine = true,
         label = { Text("Duellkod") },
         keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Characters, imeAction = ImeAction.Done),
         keyboardActions = KeyboardActions { if (code.length == 5) game.lookup(code) })

@@ -1,5 +1,24 @@
 import SwiftUI
 
+/// Spacing follows the same rhythm as Android. Keep page, card and section
+/// separate so one can change without altering the others.
+enum Space {
+    static let compact: CGFloat = 8
+    static let item: CGFloat = 12
+    static let row: CGFloat = 16
+    static let page: CGFloat = 20
+    static let card: CGFloat = 20
+    static let section: CGFloat = 20
+    static let bottom: CGFloat = 32
+}
+
+enum Layout {
+    static let target: CGFloat = 44
+    static let buttonRadius: CGFloat = 20
+    static let cardRadius: CGFloat = 24
+    static let pageLimit: CGFloat = 620
+}
+
 extension Color {
     init(rgb: Int) {
         self.init(red: Double(rgb >> 16) / 255, green: Double((rgb >> 8) & 255) / 255, blue: Double(rgb & 255) / 255)
@@ -35,7 +54,7 @@ extension Font {
 }
 
 extension View {
-    func panel(_ color: Color = .white, radius: CGFloat = 23, edge: CGFloat = 4) -> some View {
+    func panel(_ color: Color = .white, radius: CGFloat = Layout.cardRadius, edge: CGFloat = 4) -> some View {
         let shape = RoundedRectangle(cornerRadius: radius, style: .continuous)
         let fill = LinearGradient(
             colors: [.white.opacity(color == .violet ? 0.18 : 0.38), .clear],
@@ -50,19 +69,20 @@ extension View {
     }
 
     func field() -> some View {
-        font(.rounded(22, .bold)).padding(18)
+        font(.rounded(22, .bold)).padding(Space.row)
             .background(Color.paper, in: RoundedRectangle(cornerRadius: 18))
             .overlay(RoundedRectangle(cornerRadius: 18).strokeBorder(Color.violet.opacity(0.24), lineWidth: 1.5))
     }
 }
 
 // These files are shared with the Android and web clients, outside the asset catalog.
-private enum Artwork {
+enum Artwork {
     static func image(_ name: String, ext: String = "png") -> UIImage? {
         Bundle.main.url(forResource: name, withExtension: ext).flatMap { UIImage(contentsOfFile: $0.path) }
     }
     static let sky = image("sky", ext: "jpg")
     static let owl = image("owl")
+    static let google = image("google")
     static let logo = image("wordmark")
     static let duel = image("duel")
     static let sofa = image("sofa")
@@ -186,9 +206,9 @@ struct ActionLabel: View {
             Text(title)
             Image(systemName: icon)
         }
-        .font(.rounded(19)).frame(maxWidth: .infinity).padding(.vertical, 17)
+        .font(.rounded(19)).frame(maxWidth: .infinity).padding(.vertical, Space.row)
         .foregroundStyle(color == .violet || color == .ink ? .white : Color.ink)
-        .panel(color, radius: 20, edge: 5)
+        .panel(color, radius: Layout.buttonRadius, edge: 5)
         .opacity(enabled ? 1 : 0.5)
     }
 }
@@ -205,7 +225,7 @@ struct Page<Content: View>: View {
             HStack {
                 Button { dismiss() } label: {
                     Image(systemName: "chevron.left").font(.rounded(18))
-                        .frame(width: 44, height: 44).panel(.white, radius: 22, edge: 3)
+                        .frame(width: Layout.target, height: Layout.target).panel(.white, radius: 22, edge: 3)
                 }.accessibilityLabel("Tillbaka")
                 Spacer()
                 if let category {
@@ -217,12 +237,12 @@ struct Page<Content: View>: View {
                     }
                 }
                 Spacer()
-                Color.clear.frame(width: 44, height: 44)
-            }.padding(.horizontal, 22).padding(.vertical, 8)
+                Color.clear.frame(width: Layout.target, height: Layout.target)
+            }.padding(.horizontal, Space.page).padding(.vertical, Space.compact)
             ScrollView {
-                VStack(alignment: .leading, spacing: 18, content: content)
-                    .padding(.horizontal, 22).padding(.top, 14).padding(.bottom, 30)
-                    .frame(maxWidth: 620)
+                VStack(alignment: .leading, spacing: Space.section, content: content)
+                    .padding(.horizontal, Space.page).padding(.top, Space.row).padding(.bottom, Space.bottom)
+                    .frame(maxWidth: Layout.pageLimit)
                     .frame(maxWidth: .infinity)
             }.scrollDismissesKeyboard(.immediately)
         }
@@ -461,5 +481,31 @@ extension Room.Voting {
         return leaders.prefix(3).map {
             "\(CategoryTheme($0.category).glyph) \($0.category) (\($0.votes))"
         }.joined(separator: " · ")
+    }
+}
+
+/// Shared by the lobby and full-screen display. QR input is rendered at one
+/// pixel per module. Keep an integer number of display pixels per module
+/// and at least four white modules outside the image on every side.
+struct RoomQR: View {
+    let image: UIImage
+    let code: String
+    let side: CGFloat
+    @Environment(\.displayScale) private var scale
+
+    var body: some View {
+        let modules = image.size.width * image.scale
+        let pixels = floor(side * scale / (modules + 8))
+        let dimension = modules * pixels / scale
+        Image(uiImage: image).interpolation(.none).resizable()
+            .frame(width: dimension, height: dimension)
+            .frame(width: side, height: side)
+            .background(.white, in: RoundedRectangle(cornerRadius: side * 0.10, style: .continuous))
+            .shadow(color: Color.violet.opacity(0.14), radius: 8, y: 4)
+            .contentShape(Rectangle())
+            .accessibilityElement(children: .ignore)
+            .accessibilityAddTraits(.isImage)
+            .accessibilityLabel("QR-kod för rum \(code)")
+            .accessibilityIdentifier("room-qr")
     }
 }

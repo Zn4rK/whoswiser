@@ -13,10 +13,12 @@ require(castId.isEmpty() || castId.matches(Regex("[0-9A-Fa-f]{8}")))
 
 val prepareBrand = tasks.register<Sync>("prepareBrand") {
     from(rootProject.file("../../brand")) {
-        include("wordmark.png", "owl.png", "sky.jpg", "trophy.png", "sofa.png", "duel.png")
+        include("wordmark.png", "owl.png", "sky.jpg", "trophy.png", "sofa.png", "duel.png", "google.png", "apple.png")
         into("drawable-nodpi")
     }
     from(rootProject.file("../../brand/nunito.ttf")) { into("font") }
+    from(rootProject.file("../../brand/google_sans.ttf")) { into("font") }
+    from(rootProject.file("../../brand/google_ofl.txt")) { into("raw") }
     from(rootProject.file("../../brand/OFL.txt")) { into("raw"); rename { "nunito_license.txt" } }
     into(layout.buildDirectory.dir("generated/brand"))
 }
@@ -29,8 +31,8 @@ android {
         applicationId = "com.whoswiser"
         minSdk = 26
         targetSdk = 35
-        versionCode = 9
-        versionName = "0.4.0"
+        versionCode = 10
+        versionName = "0.5.0"
         buildConfigField("String", "ORIGIN", "\"$origin\"")
         buildConfigField("String", "CAST_ID", "\"$castId\"")
     }
@@ -56,6 +58,7 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.9.0")
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.9.0")
     implementation("androidx.appcompat:appcompat:1.7.0")
+    implementation("androidx.browser:browser:1.8.0")
     implementation("com.google.android.gms:play-services-cast-framework:22.0.0")
     implementation("com.google.zxing:core:3.5.3")
     implementation("com.squareup.okhttp3:okhttp:4.12.0")

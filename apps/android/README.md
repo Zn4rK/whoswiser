@@ -3,7 +3,7 @@ Från version 0.3.0 skapar och styr du soffquiz i appen. Webben används av gäs
 att visa quizet på en skärm. Länken `whoswiser://home` öppnar appen. Välj **Soffquiz**
 för att skapa eller återuppta ett rum. Uppdatera äldre testbyggen innan du startar ett rum.
 
-Native Kotlin och Jetpack Compose, Android 8 (API 26) eller senare. Appen använder samma Worker och frågor som iOS och webbklienten. Appnamnet finns i `app/src/main/res/values/styles.xml`. Gradle hämtar himlen, ugglan, logotypen, spellägesikonerna och Nunito med licens från `../../brand` vid bygget.
+Native Kotlin och Jetpack Compose, Android 8 (API 26) eller senare. Appen använder samma Worker och frågor som iOS och webbklienten. Appnamnet finns i `app/src/main/res/values/styles.xml`. Gradle hämtar spelgrafik, inloggningsikoner, typsnitten Nunito och Google Sans och deras licenser från `../../brand` vid bygget.
 
 Applikations-id och Kotlin-paket är `com.whoswiser`. Gradle-projektet heter `WhosWiser`. Varje kategori har en egen symbol i ämnesval, frågor, röstning och profil. Symbolerna i `Topics.kt` följer ämnena i `questions/taxonomy.json`. När systemets animationer är avstängda ligger ugglan och stjärnorna stilla och konfettin uteblir. Ett svar är alltid spelbart så snart serverns klocka tillåter det.
 
@@ -17,7 +17,22 @@ cd apps/android
 ./gradlew :app:installDebug
 ```
 
-Appen använder [den publika Workern](https://whoswiser.com/) och Cast-ID `DF92C4B2`. Välj `http://10.0.2.2:8787` i Android-emulatorn för att testa mot utvecklingsdatorn. Vid byte av server döljs Cast-knappen eftersom mottagaren söker rum på den publika adressen. För en fysisk mobil eller spel över flera enheter måste alla nå samma adress. Välj **Byt server** på namnsidan eller under **Profil**. Varje adress får ett separat gästkonto. Lokal HTTP är tillåten i debugversionen. Använd HTTPS vid distribution.
+Appen använder [den publika Workern](https://whoswiser.com/) och Cast-ID `DF92C4B2`. Välj `http://10.0.2.2:8787` i Android-emulatorn för att testa mot utvecklingsdatorn. Vid byte av server döljs Cast-knappen eftersom mottagaren söker rum på den publika adressen. För en fysisk mobil eller spel över flera enheter måste alla nå samma adress. Välj **Byt server** på namnsidan eller under **Profil**. Varje adress har en separat session. Lokal HTTP är tillåten i debugversionen. Använd HTTPS vid distribution.
+
+## Konto och inloggning
+
+**Mot alla** och **Soffquiz** är öppna för gäster. **Duell** kräver ett konto, även när du har fått en inbjudan. Välj Apple eller Google på välkomstskärmen för att skapa ett konto eller logga in. Första gången väljer du ett spelarnamn. Bara aktiverade inloggningssätt visas. Appen läser tillgängligheten från `GET /api/auth/providers`.
+
+Öppna **Profil** som gäst för att spara profilen med Apple eller Google. Om du redan har ett konto med den inloggningen får du välja om du vill byta till det kontot. I så fall sparas gästprofilen separat på telefonen. Du kommer tillbaka till gästen när du loggar ut från kontot. **Radera konto** och **Radera profil** finns under **Profil** och kräver en bekräftelse.
+
+- `AccountAuth.kt` skapar en ny kodverifierare och skickar dess S256-utmaning till Workern. Inloggningen öppnas på samma HTTPS-server via [Custom Tabs](https://developer.chrome.com/docs/android/custom-tabs/guide-get-started). Alla nycklar för Apple och Google stannar hos Workern.
+- `whoswiser://auth` tar emot ett engångsärende. Appen kontrollerar adressen och att `state` hör till den pågående inloggningen. Sedan skickas koden och verifieraren till `POST /api/auth/finish`. Inbjudningskoden följer med genom inloggningen.
+- `CredentialStore.kt` skyddar spelarens session, en eventuell gästsession och ett påbörjat inloggningsflöde med AES-GCM och en nyckel i [Android Keystore](https://developer.android.com/privacy-and-security/keystore). Vid uppdatering flyttas en äldre gästtoken till det krypterade formatet. Appdata ingår inte i Androids säkerhetskopiering.
+- Knapparna använder grafik från [Google](https://developers.google.com/identity/branding-guidelines) och [Apple](https://developer.apple.com/documentation/signinwithapple/incorporating-sign-in-with-apple-into-other-platforms).
+
+## Design
+
+`Design.kt` samlar paletten, `Space` och `ShapeSize`. Använd 20 dp för skärmkanter, paneler och avstånd mellan avsnitt. Grupper har 16 dp, närliggande element 12 dp och täta rader 8 eller 4 dp. Paneler, knappar och fält har hörnradier på 24, 20 respektive 16 dp. QR-koden har minst fyra fria moduler runt om, utöver kortets marginal. På smala skärmar visas koden ovanför texten.
 
 ## Spela
 
@@ -79,4 +94,4 @@ Bara svarsanropen för dessa två lägen begär `application/x-ndjson`. Första 
 
 ## Implementation
 
-`Models.kt` avkodar spelkontraktet med Kotlin serialization. `Api.kt` skickar förfrågningar på en I/O-tråd. `Game.kt` hanterar navigering, sessioner och låser första svaret vid omförsök. Duellvyerna hämtar ändringar när appen är i förgrunden. Klockan använder serverns tidsskillnad och Androids monotona klocka, även när en pågående fråga öppnas igen. Gästtoken lagras i appens privata inställningar. En rensning av appdata tar bort tillgången till profilen.
+`Models.kt` avkodar spelkontraktet med Kotlin serialization. `Api.kt` skickar förfrågningar på en I/O-tråd. `Game.kt` hanterar navigering, sessioner och låser första svaret vid omförsök. Duellvyerna hämtar ändringar när appen är i förgrunden. Klockan använder serverns tidsskillnad och Androids monotona klocka, även när en pågående fråga öppnas igen. Rensar du appdata tappar du åtkomsten till en osparad gästprofil. Ett konto kan du hämta igen genom att logga in med samma leverantör.

@@ -51,6 +51,23 @@ val Apricot = Color(0xFFFFE498)
 val Lagoon = Color(0xFF83EBD8)
 val palette = listOf(Sun, Mint, Coral, Color(0xFFC3A2FF))
 
+/** Screen and panel insets share a baseline. Use smaller gaps inside related groups. */
+internal object Space {
+    val screen = 20.dp
+    val section = 20.dp
+    val panel = 20.dp
+    val group = 16.dp
+    val item = 12.dp
+    val tight = 8.dp
+    val micro = 4.dp
+}
+
+internal object ShapeSize {
+    const val panel = 24
+    const val action = 20
+    const val field = 16
+}
+
 // A short rolled lip catches the light on the face. The foot stays still during a press.
 private fun foot(color: Color) = when (color) {
     Color.White -> Color(0xFFD8CFED)
@@ -104,7 +121,7 @@ fun Copy(value: String, color: Color = Muted, centered: Boolean = false, size: I
 
 @Composable
 fun Tag(value: String, color: Color = Grape, background: Color = Lilac) {
-    Text(value, Modifier.background(background, CircleShape).padding(horizontal = 12.dp, vertical = 6.dp),
+    Text(value, Modifier.background(background, CircleShape).padding(horizontal = Space.item, vertical = Space.tight),
         color = color, fontSize = 13.sp, fontFamily = Nunito, fontWeight = FontWeight.ExtraBold, lineHeight = 17.sp)
 }
 
@@ -112,7 +129,7 @@ fun Tag(value: String, color: Color = Grape, background: Color = Lilac) {
 @Composable
 fun Tile(
     modifier: Modifier = Modifier, color: Color = Color.White, action: (() -> Unit)? = null,
-    enabled: Boolean = true, radius: Int = 24, padding: Int = 18, content: @Composable ColumnScope.() -> Unit,
+    enabled: Boolean = true, radius: Int = ShapeSize.panel, padding: Dp = Space.panel, content: @Composable ColumnScope.() -> Unit,
 ) {
     val shape = RoundedCornerShape(radius.dp)
     val source = remember { MutableInteractionSource() }
@@ -129,14 +146,14 @@ fun Tile(
                 haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
                 action()
             } else Modifier)
-            .padding(padding.dp), verticalArrangement = Arrangement.spacedBy(6.dp), content = content)
+            .padding(padding), verticalArrangement = Arrangement.spacedBy(Space.tight), content = content)
     }
 }
 
 @Composable
 fun CTA(label: String, color: Color = Grape, enabled: Boolean = true, action: () -> Unit) {
     val textColor = if (color == Grape || color == Ink) Color.White else Ink
-    Tile(color = color, action = action, enabled = enabled, radius = 21, padding = 14) {
+    Tile(color = color, action = action, enabled = enabled, radius = ShapeSize.action, padding = Space.group) {
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.Center) {
             Title(label, 19, textColor, centered = true, modifier = Modifier.weight(1f, fill = false))
             Spacer(Modifier.width(10.dp))
@@ -148,7 +165,7 @@ fun CTA(label: String, color: Color = Grape, enabled: Boolean = true, action: ()
 
 @Composable
 fun Header(label: String, back: () -> Unit, end: @Composable RowScope.() -> Unit = {}) {
-    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = Alignment.CenterVertically) {
+    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(Space.item), verticalAlignment = Alignment.CenterVertically) {
         IconButton(onClick = back, modifier = Modifier.shadow(3.dp, CircleShape).polishedFace(Color.White, CircleShape)) {
             Icon(Icons.AutoMirrored.Rounded.ArrowBack, "Tillbaka", tint = Ink)
         }

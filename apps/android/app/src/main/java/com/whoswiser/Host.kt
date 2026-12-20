@@ -23,6 +23,7 @@ import androidx.compose.ui.viewinterop.AndroidView
 import androidx.mediarouter.app.MediaRouteButton
 import com.google.android.gms.cast.framework.*
 import com.google.zxing.BarcodeFormat
+import com.google.zxing.EncodeHintType
 import com.google.zxing.qrcode.QRCodeWriter
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.asExecutor
@@ -39,7 +40,7 @@ fun Host(game: Game, page: Screen.Host, cast: HostCast?, present: () -> Unit) {
         if (cast != null && cast.device != null) {
             FilledTonalButton(onClick = cast::stop, enabled = !cast.target.stopping,
                 colors = ButtonDefaults.filledTonalButtonColors(containerColor = Color(0xFFFFDFDA)),
-                contentPadding = PaddingValues(horizontal = 14.dp)) {
+                contentPadding = PaddingValues(horizontal = Space.group)) {
                 Title(if (cast.target.stopping) "Stoppar …" else "Stoppa cast", 16, Color(0xFF942134))
             }
         } else if (room.phase == "lobby") GameArt(R.drawable.sofa, 50)
@@ -85,25 +86,30 @@ fun Host(game: Game, page: Screen.Host, cast: HostCast?, present: () -> Unit) {
 
 @Composable
 private fun Invitation(room: Room, guest: String, share: () -> Unit) {
-    Tile(Modifier.arrive(), radius = 25, padding = 11) {
+    Tile(Modifier.arrive(), color = Lilac) {
         val label: @Composable () -> Unit = {
-            Title("Skanna för att spela", 18, centered = true)
+            Title("Skanna för att spela", 19, centered = true)
             Title(room.code, 26, Grape, centered = true)
-            TextButton(onClick = share, contentPadding = PaddingValues(horizontal = 4.dp)) {
-                Text("Dela spelarlänk")
+            FilledTonalButton(onClick = share,
+                colors = ButtonDefaults.filledTonalButtonColors(containerColor = Color.White),
+                contentPadding = PaddingValues(horizontal = Space.item)) {
+                Title("Dela länk", 16)
             }
         }
         BoxWithConstraints(Modifier.fillMaxWidth()) {
-            if (maxWidth < 290.dp || androidx.compose.ui.platform.LocalDensity.current.fontScale > 1.2f) {
-                Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
-                    Qr(guest, 152.dp)
+            if (maxWidth < 308.dp || androidx.compose.ui.platform.LocalDensity.current.fontScale > 1.15f) {
+                val side = minOf(maxWidth, 208.dp)
+                Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(Space.item)) {
+                    Qr(guest, side)
                     label()
                 }
             } else {
-                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(7.dp)) {
-                    Qr(guest, 152.dp)
+                val side = minOf(maxWidth * .5f, 200.dp)
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.group)) {
                     Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally,
-                        verticalArrangement = Arrangement.spacedBy(6.dp)) { label() }
+                        verticalArrangement = Arrangement.spacedBy(Space.item)) { label() }
+                    Qr(guest, side)
                 }
             }
         }
@@ -114,7 +120,7 @@ private fun Invitation(room: Room, guest: String, share: () -> Unit) {
 internal fun RoomInfo(room: Room) {
     val details = room.details ?: return
     if (details.explanation == null && details.source == null && details.level == null) return
-    Tile(color = Lilac, padding = 15, radius = 19) {
+    Tile(color = Lilac, padding = Space.group, radius = ShapeSize.action) {
         details.level?.let { Tag(it, Grape, Color.White) }
         details.explanation?.let { Copy(it, Ink) }
         val links = LocalUriHandler.current
@@ -129,7 +135,7 @@ internal fun RoomInfo(room: Room) {
 @Composable
 internal fun RoomStandings(room: Room, host: Game? = null) {
     if (room.players.isEmpty()) return
-    Tile(padding = 16) {
+    Tile(padding = Space.group) {
         Title(when (room.phase) {
             "lobby" -> "Redo att spela"
             "reveal" -> "Så svarade ni"
@@ -137,7 +143,7 @@ internal fun RoomStandings(room: Room, host: Game? = null) {
         }, 20)
         room.players.forEachIndexed { index, player ->
             if (index > 0) HorizontalDivider(color = Edge)
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
                 val me = player.name == room.you
                 Column(Modifier.weight(1f)) {
                     Title(if (me) "${player.name} (du)" else player.name, 17, if (me) Grape else Ink)
@@ -162,7 +168,7 @@ internal fun RoomStandings(room: Room, host: Game? = null) {
 private fun RemoveGuest(game: Game, room: Room, name: String) {
     var confirming by rememberSaveable { mutableStateOf(false) }
     TextButton(onClick = { confirming = true }, enabled = !game.busy,
-        contentPadding = PaddingValues(horizontal = 6.dp),
+        contentPadding = PaddingValues(horizontal = Space.tight),
         modifier = Modifier.semantics { contentDescription = "Ta bort $name" }) {
         Text("Ta bort", color = Color(0xFF942134))
     }
@@ -188,7 +194,7 @@ internal fun CancelQuiz(game: Game, room: Room, mirrored: Boolean = false) {
     val turn = "${room.code}/${room.game}/${room.index}"
     var confirming by rememberSaveable { mutableStateOf<String?>(null) }
     TextButton(onClick = { confirming = turn }, enabled = !game.busy,
-        contentPadding = PaddingValues(horizontal = 8.dp)) {
+        contentPadding = PaddingValues(horizontal = Space.tight)) {
         Title("Avbryt quiz", 15, if (mirrored) Ink else Color(0xFF942134))
     }
     if (confirming == turn) AlertDialog(
@@ -224,8 +230,8 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question) {
         haptic.performHapticFeedback(if (verdict) HapticFeedbackType.Confirm else HapticFeedbackType.Reject)
     }
     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
+        horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
+        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
             Tag("Fråga ${q.index + 1} / ${q.total}")
             Copy(room.tally ?: "${room.answered} av ${room.players.size} svar · ${(left + 999) / 1000} s", size = 14)
         }
@@ -234,7 +240,7 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question) {
     if (room.phase == "question") Bar(left.toFloat() / q.timeLimitMs, if (left < 5000) Coral else Grape)
     else Bar(1f, Mint)
     QuestionHeading(q)
-    Column(verticalArrangement = Arrangement.spacedBy(7.dp)) {
+    Column(verticalArrangement = Arrangement.spacedBy(Space.tight)) {
         q.options.forEachIndexed { index, text ->
             val mark = room.mark(index)
             val fill = when (mark) {
@@ -280,8 +286,8 @@ private fun ScreenControls(cast: HostCast?, mirror: () -> Unit) {
             TextButton(onClick = mirror) { Text("Helskärm för skärmspegling") }
         }
     } else {
-        Tile(color = Sun, action = mirror, padding = 13, radius = 20) {
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+        Tile(color = Sun, action = mirror, padding = Space.item, radius = ShapeSize.action) {
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.group)) {
                 Symbol(Emblem.TV, 36, Ink)
                 Column {
                     Title("Visa på tv", 20)
@@ -298,7 +304,7 @@ private fun MirrorInstructions(close: () -> Unit, present: () -> Unit) {
         onDismissRequest = close,
         title = { Title("Spegla på tv:n", 25) },
         text = {
-            Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(Space.item)) {
                 Copy("1. Anslut telefonen och tv:n till samma wifi.", Ink)
                 Copy("2. Öppna Google Home och håll inne tv:ns ruta. Välj Casta och sedan Casta skärmen. Välj bara quizappen om det går.", Ink)
                 Copy("3. Gå tillbaka hit, öppna helskärm och vrid telefonen på sidan.", Ink)
@@ -333,10 +339,15 @@ internal fun remainingTime(deadline: Long, limit: Long): Long {
     return left
 }
 
+// Four full white modules on all sides of the code, independent of the card inset.
+internal fun invitationMatrix(link: String) = QRCodeWriter().encode(
+    link, BarcodeFormat.QR_CODE, 1, 1, mapOf(EncodeHintType.MARGIN to 4),
+)
+
 @Composable
-internal fun Qr(link: String, side: Dp = 200.dp) {
-    val matrix = remember(link) { QRCodeWriter().encode(link, BarcodeFormat.QR_CODE, 1, 1) }
-    Canvas(Modifier.size(side).background(Color.White, RoundedCornerShape(18.dp))
+internal fun Qr(link: String, side: Dp) {
+    val matrix = remember(link) { invitationMatrix(link) }
+    Canvas(Modifier.size(side).background(Color.White, RoundedCornerShape(ShapeSize.field.dp))
         .semantics { contentDescription = "QR-kod för att gå med i soffquizet" }) {
         val cell = floor(size.width / matrix.width)
         val offset = floor((size.width - matrix.width * cell) / 2)
@@ -491,11 +502,11 @@ fun hostCast(code: String): HostCast {
 @Composable
 private fun CastControl(cast: HostCast) {
     var route by remember { mutableStateOf<MediaRouteButton?>(null) }
-    Tile(color = Lagoon, padding = 10, radius = 21, action = {
+    Tile(color = Lagoon, padding = Space.item, radius = ShapeSize.action, action = {
         val button = route
         if (button == null || !button.isEnabled || !button.performClick()) cast.failed = true
     }) {
-        Row(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalAlignment = Alignment.CenterVertically) {
+        Row(horizontalArrangement = Arrangement.spacedBy(Space.item), verticalAlignment = Alignment.CenterVertically) {
             if (cast.manager != null) {
                 AndroidView(factory = { owner ->
                     MediaRouteButton(owner).also { button ->

@@ -28,7 +28,11 @@ struct Failure: LocalizedError {
     var errorDescription: String? {
         switch code {
         case "app_required": "Uppdatera appen för att leda soffquizet."
-        case "unauthorized": "Din spelare finns inte längre. Välj ett namn igen."
+        case "unauthorized": "Din spelsession har gått ut. Logga in igen."
+        case "account_required": "Logga in med Apple eller Google för att spela dueller."
+        case "account_exists": "Kontot har redan en profil. Din gästprofil finns kvar. För att byta konto, gå till Profil och välj Lämna gästprofilen."
+        case "auth_unavailable": "Den här inloggningen är inte tillgänglig än."
+        case "auth_failed": "Inloggningen kunde inte slutföras. Försök igen."
         case "not_found": "Spelet hittades inte. Kontrollera koden."
         case "duel_full": "Duellen är redan full."
         case "duel_finished": "Den här duellen är avslutad."

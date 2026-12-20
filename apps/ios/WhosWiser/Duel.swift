@@ -58,7 +58,7 @@ struct DuelView: View {
                 Text("Spela senast \(Date(timeIntervalSince1970: ms / 1000).formatted(.dateTime.locale(Locale(identifier: "sv_SE")).day().month().hour().minute()))")
                     .font(.rounded(14, .semibold))
             }
-        }.multilineTextAlignment(.center).foregroundStyle(Color.ink).padding(18).skyPanel(radius: 28)
+        }.multilineTextAlignment(.center).foregroundStyle(Color.ink).padding(Space.card).skyPanel(radius: 28)
     }
 
     private func seat(_ name: String?, _ caption: String, _ color: Color) -> some View {
@@ -86,7 +86,7 @@ struct DuelView: View {
             if duel.mine {
                 Text("Du kan börja spela direkt.").font(.rounded(15, .semibold)).padding(.top, 5)
             }
-        }.padding(17).panel()
+        }.padding(Space.card).panel()
     }
 
     @ViewBuilder private func controls(_ duel: Duel) -> some View {
@@ -104,7 +104,7 @@ struct DuelView: View {
                         }
                     }
                 } label: {
-                    HStack(spacing: 12) {
+                    HStack(spacing: Space.item) {
                         CategoryBadge(category: category)
                         VStack(alignment: .leading, spacing: 4) {
                             Text(category).font(.rounded(18))
@@ -114,7 +114,7 @@ struct DuelView: View {
                         }
                         Spacer()
                         Image(systemName: "chevron.right").font(.rounded(15))
-                    }.multilineTextAlignment(.leading).padding(14).panel()
+                    }.multilineTextAlignment(.leading).padding(Space.row).panel()
                 }.accessibilityIdentifier("duel-category")
             }
         case .play:
@@ -145,7 +145,7 @@ struct DuelView: View {
     }
 
     private func rounds(_ duel: Duel) -> some View {
-        VStack(spacing: 16) {
+        VStack(spacing: Space.row) {
             HStack {
                 Text("Du")
                 Spacer()
@@ -156,7 +156,7 @@ struct DuelView: View {
             ForEach(0..<duel.totalRounds, id: \.self) { i in
                 if i < duel.rounds.count {
                     let round = duel.rounds[i]
-                    VStack(spacing: 8) {
+                    VStack(spacing: Space.compact) {
                         QuestionCategory(category: round.category, scale: 0.9)
                         ForEach(round.questions.indices, id: \.self) { j in
                             let slot = round.questions[j]
@@ -180,6 +180,6 @@ struct DuelView: View {
                 }
                 if i + 1 < duel.totalRounds { Divider() }
             }
-        }.padding(17).panel()
+        }.padding(Space.card).panel()
     }
 }

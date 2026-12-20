@@ -25,6 +25,9 @@ final class SmokeTests: XCTestCase {
         func choiceLabel(_ index: Int) -> String {
             app.buttons["room-answer-\(index)"].firstMatch.label
         }
+        let guestButton = button("play-guest")
+        capture("Inloggning")
+        guestButton.tap()
         let nickname = app.textFields["nickname"]
         XCTAssertTrue(nickname.waitForExistence(timeout: 12))
         let brand = app.images["brand-title"].firstMatch
@@ -60,9 +63,21 @@ final class SmokeTests: XCTestCase {
         button("profile").tap()
         XCTAssertTrue(app.staticTexts["Din nivå per ämne"].waitForExistence(timeout: 8))
         capture("Profil")
+        button("auth-delete").tap()
+        let deleteGuest = app.alerts["Radera gästprofil?"]
+        XCTAssertTrue(deleteGuest.waitForExistence(timeout: 4))
+        deleteGuest.buttons["Avbryt"].tap()
+        button("auth-logout").tap()
+        let logoutGuest = app.alerts["Lämna gästprofilen?"]
+        XCTAssertTrue(logoutGuest.waitForExistence(timeout: 4))
+        logoutGuest.buttons["Avbryt"].tap()
         button("Tillbaka").tap()
         button("host").tap()
         XCTAssertTrue(app.staticTexts["Samla gänget!"].waitForExistence(timeout: 10))
+        let qr = app.images["room-qr"].firstMatch
+        XCTAssertTrue(qr.waitForExistence(timeout: 5))
+        XCTAssertGreaterThanOrEqual(qr.frame.width, 156)
+        XCTAssertEqual(qr.frame.height, qr.frame.width, accuracy: 1)
         capture("Soffquiz")
         let room = app.descendants(matching: .any)["room-code"].firstMatch
         let connected = XCTNSPredicateExpectation(predicate: NSPredicate(format: "value == 'Ansluten'"), object: room)
@@ -312,7 +327,15 @@ final class SmokeTests: XCTestCase {
         XCTAssertFalse(app.staticTexts["Nils"].exists)
         XCTAssertFalse(next.isEnabled)
         button("Tillbaka").tap()
+        button("enter-duel-code").tap()
+        XCTAssertTrue(app.staticTexts["Dueller kräver konto"].waitForExistence(timeout: 5))
+        XCTAssertFalse(app.textFields["Duellkod"].exists)
+        button("Tillbaka").tap()
         button("challenge").tap()
+        XCTAssertTrue(app.staticTexts["Dueller kräver konto"].waitForExistence(timeout: 5))
+        XCTAssertFalse(app.buttons["duel-category"].firstMatch.exists)
+        capture("Duellinloggning")
+        button("test-account").tap()
         let category = button("duel-category")
         capture("Duell")
         category.tap()

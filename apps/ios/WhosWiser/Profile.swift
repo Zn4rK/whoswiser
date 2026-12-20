@@ -8,14 +8,15 @@ struct ProfileView: View {
     var body: some View {
         Page(title: "Din profil") {
             if let profile {
-                HStack(spacing: 16) {
+                HStack(spacing: Space.row) {
                     Avatar(name: profile.name, color: .sun, size: 66)
                     VStack(alignment: .leading, spacing: 6) {
                         Text(profile.name).font(.rounded(27, .black))
                         Text("\(profile.correct) rätt av \(profile.answered) svar").font(.rounded(17, .semibold))
                     }.foregroundStyle(Color.ink)
                     Spacer()
-                }.padding(20).skyPanel()
+                }.padding(Space.card).skyPanel()
+                AccountPanel()
                 if let strongest = profile.strongest {
                     HStack {
                         GameIcon.trophy.art(38)
@@ -36,7 +37,7 @@ struct ProfileView: View {
                 Text("Din nivå per ämne").font(.rounded(22))
                 ForEach(profile.categories, id: \.category) { item in
                     Button { game.startSet(item.category) } label: {
-                        HStack(spacing: 12) {
+                        HStack(spacing: Space.item) {
                             CategoryBadge(category: item.category)
                             VStack(alignment: .leading, spacing: 6) {
                                 Text(item.category).font(.rounded(17))
@@ -51,7 +52,7 @@ struct ProfileView: View {
                             }.multilineTextAlignment(.leading)
                             Spacer()
                             Image(systemName: "chevron.right").font(.rounded(14))
-                        }.padding(14).panel()
+                        }.padding(Space.row).panel()
                     }
                 }
             } else if failed { RetryView { await load() } }

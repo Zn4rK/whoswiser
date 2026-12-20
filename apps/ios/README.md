@@ -5,9 +5,15 @@ för att skapa eller återuppta ett rum. Uppdatera äldre testbyggen innan du st
 
 SwiftUI för iPhone och iPad från iOS 17. Öppna `WhosWiser.xcodeproj` i Xcode 16.2 eller senare och välj schemat `WhosWiser`. Projektet hämtar [Google Cast för iOS](https://developers.google.com/cast/docs/ios_sender) via Swift Package Manager. Appens identifierare är `com.whoswiser.app`. Namnet i gränssnittet följer `CFBundleDisplayName`.
 
+## Konton och gästspel
+
+Välj **Spela som gäst** för att spela Mot alla eller leda ett soffquiz. För att spela en duell krävs ett konto. Du kan fortsätta med Apple eller Google direkt från välkomstvyn eller spara en gästprofil från **Profil**. Om du öppnar en duellinbjudan före inloggningen följer koden med. När du skapar ett nytt konto väljer du ett spelarnamn. Nästa gång loggar du in med samma leverantör. I profilen kan du logga ut eller bekräfta att kontot ska raderas.
+
+Appen hämtar tillgängliga inloggningsalternativ från `GET /api/auth/providers`. [Apples systemknapp](https://developer.apple.com/documentation/authenticationservices/asauthorizationappleidbutton) och [Googles inloggningsknapp](https://developers.google.com/identity/branding-guidelines) öppnar [ASWebAuthenticationSession](https://developer.apple.com/documentation/authenticationservices/aswebauthenticationsession). Workern hanterar leverantörernas OAuth-inställningar och nycklar. Appen öppnar bara HTTPS-adresser på samma server under `/api/auth/` och kontrollerar att svaret på `whoswiser://auth` har rätt engångsvärde. Den lokala verifieraren finns bara i minnet. Avbryts inloggningen kan spelaren försöka igen.
+
 ## Starta lokalt
 
-Appen använder [den publika Workern](https://whoswiser.com/) och Cast-ID `DF92C4B2`. Välj Run i Xcode. Gästtoken lagras i nyckelringen per serveradress.
+Appen använder [den publika Workern](https://whoswiser.com/) och Cast-ID `DF92C4B2`. Välj Run i Xcode. Spelsessionen sparas i nyckelringen per serveradress.
 
 För en lokal testserver, kör `npm ci`, `npm run build` och `npm run dev:worker` i repots rot. Ange följande i `apps/ios/Local.xcconfig` för simulatorn.
 
@@ -22,6 +28,8 @@ CAST_APP_ID =
 - I **Soffquiz** leder du spelet. Gästerna använder sina kameror och svarar i webbläsaren. QR-koden och delningsknappen går båda till `https://whoswiser.com/play/ABCDEF`. Mottagaren finns på `https://whoswiser.com/cast` och tv-vyn på `https://whoswiser.com/tv/ABCDEF`.
 
 ## Utseende och rörelse
+
+`Design.swift` innehåller gemensamma mått för vyer och komponenter. `Space` använder 20 punkter för sidmarginal, paneler och avsnitt, 16 för rader, 12 mellan element och 8 för täta grupper. `Layout` styr rundning, spaltbredd och tryckytor. Både värdvyn och helskärmsläget använder `RoomQR` med en vit friyta på minst fyra moduler och ett helt antal skärmpixlar per modul.
 
 Appen använder samma uggla och ämnessymboler som webben. Alla 24 ämnen har egen symbol. Tärningen står för Blandat. I **Soffquiz** visar röstkort, röstresultat och frågor samma symboler som i duell och Mot alla.
 
@@ -59,7 +67,7 @@ Knappen uppe till vänster återgår till värdvyn i samma rum. Appen håller sk
 
 ## Uppdateringar i Soffquiz
 
-Värden skapar eller återupptar ett rum via HTTP. När vyn är aktiv öppnar appen en WebSocket mot `/api/rooms/:code/ws` med gästtoken i Authorization-huvudet. Över samma anslutning kommer rumsuppdateringar och värden skickar både svar och kommandot för nästa fråga. Om ett svar saknar bekräftelse efter två sekunder försöker appen via HTTP med exakt samma frågenummer och val. Klockan räknar ned lokalt från serverns tidsstämpel. Appen skickar inga periodiska frågor till servern under en fungerande anslutning.
+Värden skapar eller återupptar ett rum via HTTP. När vyn är aktiv öppnar appen en WebSocket mot `/api/rooms/:code/ws` med spelsessionen i Authorization-huvudet. Över samma anslutning kommer rumsuppdateringar och värden skickar både svar och kommandot för nästa fråga. Om ett svar saknar bekräftelse efter två sekunder försöker appen via HTTP med exakt samma frågenummer och val. Klockan räknar ned lokalt från serverns tidsstämpel. Appen skickar inga periodiska frågor till servern under en fungerande anslutning.
 
 Anslutningen förblir öppen på slutskärmen så att listan uppdateras när spelare lämnar rummet. Den stängs när appen lämnar förgrunden eller värden lämnar vyn. Vid avbrott försöker appen på nytt efter 1, 2, 4, 8, 16 och därefter 30 sekunder. Medan anslutningen ligger nere hämtas rummet via HTTP vid varje nytt försök. Värden kan då även gå vidare via HTTP.
 
@@ -87,6 +95,8 @@ xcodebuild -project WhosWiser.xcodeproj -scheme WhosWiser \
   -configuration Debug -destination 'platform=iOS Simulator,name=iPhone 16 Pro' \
   -parallel-testing-enabled NO test
 ```
+
+`OAuthTests` kontrollerar verifieraren, startadressen, engångskoden och avbruten inloggning. I appens lokala simulatortest verifieras att gästläget spärrar både nya dueller och anslutning med kod. Testet använder sedan `POST /api/auth/test-account` på den lokala Workern för att prova en duell. Kör också en riktig inloggning med varje konfigurerad leverantör från ett HTTPS-bygge.
 
 Testet verifierar namnet på både välkomstvyn och startsidan, skapar en ny lokal spelare, kontrollerar att ämnet syns på frågan och att svaret ligger kvar på samma plats i Mot alla. Sedan går testet vidare till fråga två. Det öppnar profilen och kontrollerar att en duell startar direkt efter kategorivalet.
 

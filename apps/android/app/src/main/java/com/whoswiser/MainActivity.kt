@@ -1,13 +1,16 @@
 package com.whoswiser
 
 import android.content.Context
+import android.content.ActivityNotFoundException
 import android.content.Intent
+import android.net.Uri
 import android.os.Bundle
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.viewModels
 import androidx.appcompat.app.AppCompatActivity
+import androidx.browser.customtabs.CustomTabsIntent
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
@@ -27,13 +30,18 @@ class MainActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        if (savedInstanceState == null) {
-            intent.data?.let { uri ->
-                inviteCodeFrom(uri.scheme, uri.host, uri.pathSegments)?.let(game::receiveInvite)
-            }
-        }
+        open(intent)
         enableEdgeToEdge()
         setContent {
+            LaunchedEffect(game.browserUrl) {
+                val url = game.browserUrl ?: return@LaunchedEffect
+                game.browserStarted()
+                try {
+                    CustomTabsIntent.Builder().setShowTitle(true).build().launchUrl(this@MainActivity, Uri.parse(url))
+                } catch (_: ActivityNotFoundException) {
+                    game.browserReturned(unavailable = true)
+                }
+            }
             MaterialTheme(colorScheme = lightColorScheme(primary = Grape, onPrimary = Color.White,
                 background = SkyFloor, surface = Color.White, onSurface = Ink, onBackground = Ink,
                 secondary = Grape, secondaryContainer = Lilac, onSecondaryContainer = Ink,
@@ -41,6 +49,23 @@ class MainActivity : AppCompatActivity() {
                 Quiz(game)
             }
         }
+    }
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        open(intent)
+    }
+
+    private fun open(input: Intent) {
+        game.open(input.data?.takeIf { input.action == Intent.ACTION_VIEW })
+        // Never re-process an invitation or an authorization response on rotation.
+        setIntent(Intent(this, MainActivity::class.java))
+    }
+
+    override fun onResume() {
+        super.onResume()
+        // If a valid callback arrived, onNewIntent already consumed it. Otherwise the tab was closed.
+        game.browserReturned()
     }
 }
 
@@ -55,6 +80,7 @@ private fun Quiz(game: Game) {
     val owner = LocalLifecycleOwner.current
     val focus = LocalFocusManager.current
     val route = when (page) {
+        Screen.Welcome -> "welcome-${game.awaitingName}-${game.retryLogin}"
         is Screen.Match -> "match-${page.duel.id}"
         is Screen.Play -> "${page.route}-${page.question.round}-${page.question.index}"
         is Screen.Host -> "host-${page.room.code}-${page.room.game}-${page.room.index}"
@@ -62,7 +88,7 @@ private fun Quiz(game: Game) {
     }
     val poll = when (page) {
         is Screen.Match -> if (page.duel.rematchId != null) null else 3500L
-        Screen.Home -> 6000L
+        Screen.Home -> if (game.guest) null else 6000L
         else -> null
     }
     // The same room stays live on the podium and through a reset or rematch.
@@ -94,7 +120,7 @@ private fun Quiz(game: Game) {
     Box(Modifier.fillMaxSize().background(SkyFloor), Alignment.TopCenter) {
         val skyHeight = when {
             presenting -> null
-            page == Screen.Welcome -> 456.dp
+            page == Screen.Welcome -> 412.dp
             page == Screen.Home -> 349.dp
             else -> 280.dp
         }
@@ -105,13 +131,16 @@ private fun Quiz(game: Game) {
             } else key(route) {
                 Column(
                     Modifier.widthIn(max = 540.dp).fillMaxSize().verticalScroll(scroll)
-                        .padding(horizontal = 19.dp, vertical = 14.dp),
+                        .padding(horizontal = Space.screen, vertical = Space.group),
                     horizontalAlignment = Alignment.CenterHorizontally,
-                    verticalArrangement = Arrangement.spacedBy(14.dp),
+                    verticalArrangement = Arrangement.spacedBy(
+                        if (page is Screen.Host || page is Screen.Play) Space.item else Space.section
+                    ),
                 ) {
                     when (page) {
                         Screen.Welcome -> Welcome(game)
                         Screen.Home -> Home(game)
+                        is Screen.Account -> DuelSignIn(game, page.destination)
                         Screen.Join -> Join(game)
                         is Screen.Challenge -> Challenge(game, page.invite)
                         is Screen.Match -> Match(game, page.duel)
@@ -127,12 +156,13 @@ private fun Quiz(game: Game) {
             }
             if (game.busy) LinearProgressIndicator(Modifier.fillMaxWidth(), color = Grape)
             if (game.disconnected) {
-                Snackbar(Modifier.align(Alignment.BottomCenter).padding(10.dp)) { Text("Försöker återansluta …") }
+                Snackbar(Modifier.align(Alignment.BottomCenter).padding(Space.item)) { Text("Försöker återansluta …") }
             }
             game.error?.let { message ->
                 AlertDialog(onDismissRequest = game::clearError, title = { Title("Hoppsan!", 24) },
                     text = { Copy(message) }, confirmButton = { TextButton(onClick = game::clearError) { Text("Okej") } })
             }
+            if (game.existingAccount != null) AccountCollision(game)
         }
     }
 }

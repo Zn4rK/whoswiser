@@ -50,7 +50,7 @@ fun Play(game: Game, page: Screen.Play) {
         Spacer(Modifier.height(46.dp))
         TopicLabel(q.category)
         Box(Modifier.graphicsLayer { scaleX = pop.value; scaleY = pop.value }) {
-            Tile(color = Grape, padding = 22) {
+            Tile(color = Grape, padding = Space.panel) {
                 Symbol(Emblem.Spark, 34, Sun, Modifier.align(Alignment.CenterHorizontally))
                 Title(q.topic, 32, Color.White, centered = true, modifier = Modifier.fillMaxWidth())
             }
@@ -74,7 +74,7 @@ fun Play(game: Game, page: Screen.Play) {
     if (answer == null) Bar(1f - elapsed / q.timeLimitMs.toFloat(), if (q.timeLimitMs - elapsed < 4000) Coral else Grape)
     else Bar(1f, if (answer.correct) Mint else Coral)
     QuestionHeading(q, includeTopic = true)
-    Column(verticalArrangement = Arrangement.spacedBy(7.dp)) {
+    Column(verticalArrangement = Arrangement.spacedBy(Space.tight)) {
         q.options.forEachIndexed { index, text ->
             val selected = page.choice == index
             val right = answer?.correctChoice == index
@@ -105,7 +105,7 @@ fun Play(game: Game, page: Screen.Play) {
             Copy(other.choice?.let { "$name valde ${'A' + it} · ${q.options[it]}" } ?: "$name hann inte svara.", size = 14)
         }
         answer.explanation?.let {
-            Tile(Modifier.arrive(), color = Lilac, radius = 19, padding = 15) {
+            Tile(Modifier.arrive(), color = Lilac, radius = ShapeSize.action, padding = Space.group) {
                 Copy(it, Ink)
             }
         }
@@ -137,7 +137,7 @@ fun Play(game: Game, page: Screen.Play) {
 internal fun QuestionHeading(q: Question, includeTopic: Boolean = false) {
     val label = if (includeTopic && q.category != q.topic) "${q.category} · ${q.topic}" else q.category
     Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        verticalArrangement = Arrangement.spacedBy(Space.item)) {
         TopicLabel(q.category, label, 15)
         Title(q.question, if (q.question.length > 78) 22 else 26, centered = true)
     }
@@ -145,12 +145,12 @@ internal fun QuestionHeading(q: Question, includeTopic: Boolean = false) {
 
 @Composable
 fun Option(label: String, text: String, color: Color, names: List<String> = emptyList(), celebrate: Boolean = false, action: (() -> Unit)? = null) {
-    Tile(color = color, action = action, radius = 21, padding = 12) {
-        Row(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = Alignment.CenterVertically) {
+    Tile(color = color, action = action, radius = ShapeSize.action, padding = Space.item) {
+        Row(horizontalArrangement = Arrangement.spacedBy(Space.item), verticalAlignment = Alignment.CenterVertically) {
             val badge = if (color == Color.White) palette.getOrNull(label.first() - 'A') ?: Lilac else Color.White
             if (celebrate) Celebration { LetterBadge(label, badge) }
             else LetterBadge(label, badge)
-            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
                 Title(text, 18)
                 if (names.isNotEmpty()) Copy(names.joinToString(" · "), Ink, size = 15)
             }

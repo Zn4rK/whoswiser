@@ -1,6 +1,9 @@
 package com.whoswiser
 
 import android.content.Context
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.currentCoroutineContext
@@ -11,6 +14,11 @@ import java.net.HttpURLConnection
 import java.net.URL
 
 class ApiError(val code: String) : IOException(when (code) {
+    "auth_unavailable" -> "Inloggningen är inte aktiverad ännu."
+    "account_required" -> "Logga in med Apple eller Google för att spela dueller."
+    "auth_failed" -> "Inloggningen kunde inte slutföras. Försök igen."
+    "account_exists" -> "Du har redan ett konto med den inloggningen. Din gästprofil är oförändrad."
+    "credential_store" -> "Det gick inte att öppna den skyddade lagringen. Lås upp telefonen och försök igen."
     "app_required" -> "Uppdatera appen för att leda soffquizet."
     "unauthorized" -> "Din spelarsession har gått ut."
     "not_found" -> "Vi hittar ingen match med den koden."
@@ -37,11 +45,12 @@ class Api(context: Context) {
     var origin: String = settings.getString("origin", null) ?: BuildConfig.ORIGIN
         private set
     // A token and room are always bound to one origin, including when switching debug servers.
-    private val authKey get() = "token@$origin"
+    private val store = CredentialStore(settings)
+    private var credentials by mutableStateOf(Credentials())
     private val roomKey get() = "room@$origin"
-    var token: String?
-        get() = settings.getString(authKey, null)
-        set(value) { settings.edit().putString(authKey, value).apply() }
+    val token get() = credentials.token
+    internal val pending get() = credentials.pending
+    internal val hasGuest get() = credentials.guest != null
     var room: String?
         get() = settings.getString(roomKey, null)
         set(value) { settings.edit().putString(roomKey, value).apply() }
@@ -49,14 +58,45 @@ class Api(context: Context) {
     fun configure(url: String) {
         require(BuildConfig.DEBUG && validOrigin(url))
         origin = url
+        credentials = Credentials()
         settings.edit().putString("origin", origin).apply()
     }
+
+    internal suspend fun restore() {
+        credentials = store.load(origin)
+    }
+
+    internal suspend fun saveLogin(login: PendingLogin?) {
+        val next = credentials.copy(pending = login)
+        store.save(origin, next)
+        credentials = next
+    }
+
+    internal suspend fun replaceSession(token: String?, keepRoom: Boolean = false, saveGuest: Boolean = false) {
+        val restored = if (token == null) credentials.guest else null
+        val next = credentials.replace(token, saveGuest, room)
+        store.save(origin, next, clearRoom = !keepRoom, restoredRoom = restored?.room)
+        credentials = next
+    }
+
+    internal suspend inline fun <reified T> loginRequest(path: String, data: JsonObject, linking: Boolean): T = try {
+        wire.decodeFromString(request("auth/$path", data, authenticated = linking))
+    } catch (e: ApiError) {
+        // A failed anonymous sign-in says nothing about a local guest session kept during switching.
+        if (!linking && e.code == "unauthorized") throw ApiError("auth_failed")
+        throw e
+    }
+
+    internal suspend fun providers(): Providers =
+        exchange(URL("$origin/api/auth/providers"), null, null) { http ->
+            wire.decodeFromString(http.inputStream.bufferedReader().use { it.readText() })
+        }
 
     internal suspend inline fun <reified T> call(path: String, body: JsonObject? = null): T =
         wire.decodeFromString(request(path, body))
 
-    suspend fun request(path: String, body: JsonObject?): String =
-        exchange(URL("$origin/api/$path"), token, body) { http ->
+    suspend fun request(path: String, body: JsonObject?, authenticated: Boolean = true): String =
+        exchange(URL("$origin/api/$path"), if (authenticated) token else null, body) { http ->
             http.inputStream.bufferedReader().use { it.readText() }
         }
 

@@ -1,7 +1,10 @@
 import Foundation
 
 // Wire types follow packages/shared/src/contract.ts. Scores and winners use the player's seat.
-struct Player: Decodable { let id: String; let name: String }
+struct Player: Decodable {
+    let id, name: String
+    let provider: Provider?
+}
 struct Session: Decodable { let user: Player; let token: String }
 struct Invite: Decodable {
     let code, duelId, hostName: String

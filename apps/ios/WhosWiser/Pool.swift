@@ -36,7 +36,7 @@ struct PoolView: View {
         let mixed = item.category == nil
         let complete = item.setsPlayed >= item.setsTotal
         return Button { game.startSet(item.category) } label: {
-            HStack(spacing: 14) {
+            HStack(spacing: Space.row) {
                 CategoryBadge(category: item.category ?? "")
                 VStack(alignment: .leading, spacing: 3) {
                     Text(item.category ?? "Blandat").font(.rounded(mixed ? 22 : 18))
@@ -50,7 +50,7 @@ struct PoolView: View {
                 Image(systemName: complete ? "checkmark" : "chevron.right").font(.rounded(15))
             }.multilineTextAlignment(.leading)
                 .foregroundStyle(Color.ink)
-                .padding(mixed ? 20 : 14).panel(mixed ? .sun : .white)
+                .padding(mixed ? Space.card : Space.row).panel(mixed ? .sun : .white)
         }.disabled(complete)
     }
 }
@@ -64,7 +64,7 @@ struct ResultsView: View {
     var body: some View {
         Page(title: "Resultat", icon: .trophy) {
             if let result {
-                VStack(spacing: 14) {
+                VStack(spacing: Space.row) {
                     QuestionCategory(category: result.category ?? "Blandat")
                     Text("Set \(result.number)").font(.rounded(16))
                     Text("\(result.score) av \(result.questions.count) rätt").font(.rounded(38, .black)).foregroundStyle(Color.violet)
@@ -74,7 +74,7 @@ struct ResultsView: View {
                     } else {
                         Text("Du är först med att klara det här setet!")
                     }
-                }.frame(maxWidth: .infinity).foregroundStyle(Color.ink).multilineTextAlignment(.center).padding(20).skyPanel()
+                }.frame(maxWidth: .infinity).foregroundStyle(Color.ink).multilineTextAlignment(.center).padding(Space.card).skyPanel()
                 if hasNext {
                     Button { game.startSet(result.category) } label: { ActionLabel("Nästa set", "arrow.right", .sun) }
                 }
@@ -101,7 +101,7 @@ struct ResultsView: View {
                         }
                         Spacer()
                         Text(percent(q.correctShare)).font(.rounded(15)).fixedSize()
-                    }.padding(14).panel()
+                    }.padding(Space.row).panel()
                 }
                 Button { game.path = [] } label: { ActionLabel("Till startsidan", "house.fill") }
             } else if failed { RetryView { await load() } }

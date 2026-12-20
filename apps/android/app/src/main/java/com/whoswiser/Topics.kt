@@ -56,8 +56,8 @@ internal fun TopicIcon(category: String, size: Int = 40, background: Color = Col
 
 @Composable
 internal fun TopicLabel(category: String, label: String = category, size: Int = 17) {
-    Row(Modifier.polishedFace(Sun, RoundedCornerShape(18.dp)).padding(start = 6.dp, end = 13.dp, top = 4.dp, bottom = 4.dp),
-        verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(7.dp)) {
+    Row(Modifier.polishedFace(Sun, RoundedCornerShape(ShapeSize.field.dp)).padding(start = Space.tight, end = Space.item, top = 4.dp, bottom = 4.dp),
+        verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
         TopicIcon(category, size + 13, Cream)
         Title(label, size, Ink, centered = true, modifier = Modifier.weight(1f, fill = false))
     }

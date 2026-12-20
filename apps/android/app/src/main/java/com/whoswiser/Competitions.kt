@@ -26,10 +26,10 @@ fun Match(game: Game, duel: Duel) {
     Header("Duell", game::home) {
         Tag("Rond ${duel.round + 1} / ${duel.totalRounds}")
     }
-    Tile(color = Grape, padding = 12) {
+    Tile(color = Grape, padding = Space.item) {
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
             Title("Du", 19, Color.White, centered = true, modifier = Modifier.weight(1f))
-            Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(horizontal = 10.dp)) {
+            Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(horizontal = Space.item)) {
                 GameArt(R.drawable.duel, 58, Modifier.arrive())
                 Title(duel.score, 32, Sun, centered = true)
             }
@@ -37,7 +37,7 @@ fun Match(game: Game, duel: Duel) {
         }
     }
     if (duel.status == "open") {
-        Tile(padding = 15) {
+        Tile(padding = Space.group) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
                     Copy("Duellkod", Ink, size = 14)
@@ -55,8 +55,8 @@ fun Match(game: Game, duel: Duel) {
             Title("Välj kategori", 25, modifier = Modifier.fillMaxWidth())
             duel.categoryChoices.forEachIndexed { index, category ->
                 Tile(Modifier.arrive(index * 35), palette[index % palette.size],
-                    action = { game.pick(duel.id, category) }, radius = 20, padding = 13) {
-                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                    action = { game.pick(duel.id, category) }, radius = ShapeSize.action, padding = Space.item) {
+                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
                         TopicIcon(category, 42, Cream)
                         Title(category, 19, modifier = Modifier.weight(1f))
                         Title("→", 22)
@@ -96,7 +96,7 @@ fun Match(game: Game, duel: Duel) {
             }
             duel.rounds.forEach { round ->
                 HorizontalDivider(color = Edge)
-                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
                     Marks(round.questions.map { it.you })
                     Copy("${topicIcon(round.category)} ${round.category}", Ink, centered = true, size = 14, modifier = Modifier.weight(1f))
                     Marks(round.questions.map { it.them })
@@ -108,7 +108,7 @@ fun Match(game: Game, duel: Duel) {
 
 @Composable
 private fun Marks(values: List<String?>) {
-    Row(horizontalArrangement = Arrangement.spacedBy(3.dp)) {
+    Row(horizontalArrangement = Arrangement.spacedBy(Space.micro)) {
         values.forEach { mark ->
             val fill = when (mark) { "right" -> Mint; "wrong" -> Coral; else -> Lilac }
             Box(Modifier.size(18.dp).background(fill, CircleShape), contentAlignment = Alignment.Center) {
@@ -122,7 +122,7 @@ private fun Marks(values: List<String?>) {
 fun Browse(game: Game, pool: Pool) {
     Header("Mot alla", game::home)
     Tile(Modifier.arrive(), color = Apricot, action = { game.plan(null) }) {
-        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.group)) {
             GameArt(R.drawable.trophy, 73)
             Column(Modifier.weight(1f)) {
                 Title("Blandat", 25)
@@ -133,8 +133,8 @@ fun Browse(game: Game, pool: Pool) {
     }
     Title("Eller välj ett ämne", 22, modifier = Modifier.fillMaxWidth().padding(top = 5.dp))
     pool.categories.forEachIndexed { i, shelf ->
-        Tile(action = { game.plan(shelf.category) }, enabled = shelf.setsTotal > shelf.setsPlayed, padding = 14, radius = 18) {
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
+        Tile(action = { game.plan(shelf.category) }, enabled = shelf.setsTotal > shelf.setsPlayed, padding = Space.group, radius = ShapeSize.action) {
+            Row(horizontalArrangement = Arrangement.spacedBy(Space.tight), verticalAlignment = Alignment.CenterVertically) {
                 TopicIcon(shelf.category ?: MIXED, 40, palette[i % palette.size].copy(alpha = .46f))
                 Title(shelf.category.orEmpty(), 17, modifier = Modifier.weight(1f))
                 Copy("${shelf.setsPlayed} / ${shelf.setsTotal}", size = 14)
@@ -180,7 +180,7 @@ fun Results(game: Game, result: PoolResult) {
     }
     Title("Dina svar", 23, modifier = Modifier.fillMaxWidth())
     result.questions.forEachIndexed { i, row ->
-        Tile(padding = 16) {
+        Tile(padding = Space.group) {
             val correct = row.you == "right"
             Tag("${i + 1} · ${if (correct) "Rätt" else "Fel"}", Ink, if (correct) Mint else Coral)
             Copy(row.question, Ink)
@@ -194,7 +194,7 @@ fun Results(game: Game, result: PoolResult) {
 fun Profile(game: Game, profile: Profile) {
     Header("Din profil", game::home)
     Tile(Modifier.arrive()) {
-        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp),
+        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(Space.item),
             verticalAlignment = Alignment.CenterVertically) {
             Avatar(profile.name)
             Column(Modifier.weight(1f)) {
@@ -205,6 +205,7 @@ fun Profile(game: Game, profile: Profile) {
         profile.strongest?.let { Copy("Starkast i $it", Grape) }
         profile.weakest?.let { Copy("Öva gärna på $it", Ink) }
     }
+    ProfileAccount(game)
     ServerSettings(game)
     if (profile.answered > 0) Tile {
         listOf("Sverige och Norden" to profile.scopes.local, "Övriga världen" to profile.scopes.global).forEach { (name, tally) ->
@@ -216,7 +217,7 @@ fun Profile(game: Game, profile: Profile) {
     Title("Dina kategorier", 22, modifier = Modifier.fillMaxWidth())
     if (profile.answered == 0) Copy("Spela din första omgång för att se din nivå i varje ämne.")
     profile.categories.forEach { row ->
-        Tile(padding = 15) {
+        Tile(padding = Space.group) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 TopicIcon(row.category, 36, Lilac)
                 Spacer(Modifier.width(10.dp))
