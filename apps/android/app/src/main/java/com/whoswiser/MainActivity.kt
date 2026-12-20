@@ -20,6 +20,7 @@ import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.*
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.unit.dp
@@ -82,6 +83,7 @@ fun Context.share(text: String) {
 @Composable
 private fun Quiz(game: Game) {
     val page = game.screen
+    val pick = game.pendingPick?.takeIf { page is Screen.Browse || page is Screen.Match || page is Screen.Result }
     val owner = LocalLifecycleOwner.current
     val focus = LocalFocusManager.current
     val route = when (page) {
@@ -145,6 +147,7 @@ private fun Quiz(game: Game) {
                 }
                 Column(
                     Modifier.widthIn(max = if (hostQuestion) 940.dp else 540.dp).fillMaxSize()
+                        .then(if (pick != null) Modifier.clearAndSetSemantics { } else Modifier)
                         .then(entrance).then(if (page is Screen.Browse) Modifier else Modifier.verticalScroll(scroll))
                         .padding(horizontal = if (compactHost) Space.group else Space.screen,
                             vertical = if (compactHost) Space.tight else Space.panel),
@@ -177,7 +180,8 @@ private fun Quiz(game: Game) {
                     Spacer(Modifier.height(Space.tight))
                 }
             }
-            if (game.disconnected) {
+            if (pick != null) CategoryOpening(pick) { game.dismissPick(pick) }
+            if (game.disconnected && pick == null) {
                 Snackbar(Modifier.align(Alignment.BottomCenter).padding(Space.item)) { Text("Försöker återansluta …") }
             }
             game.error?.let { message ->

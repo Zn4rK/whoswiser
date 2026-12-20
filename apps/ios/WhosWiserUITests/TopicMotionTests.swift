@@ -92,6 +92,35 @@ final class TopicMotionTests: XCTestCase {
         }
     }
 
+    func testChoiceHandsOffWithoutReplayingTheCategory() {
+        let picked = TopicMotion(remaining: .milliseconds(420), reduced: false, previewed: true)
+        XCTAssertEqual(picked.eyebrow, 1)
+        XCTAssertEqual(picked.travel, 1)
+        XCTAssertEqual(picked.word(0), 0)
+        let settling = TopicMotion(remaining: .milliseconds(300), reduced: false, previewed: true)
+        XCTAssertLessThan(settling.travel, 1)
+        XCTAssertEqual(settling.word(2), 1)
+        XCTAssertEqual(settling.question, 0)
+
+        for width in [238, 320, 610] {
+            func frame(_ words: [CGFloat]) -> CGRect {
+                let layout = TopicLayout(content: CGSize(width: CGFloat(width), height: 480), size: 1,
+                                         category: 128, words: words, gap: 5, lineHeight: 21, compact: false)
+                return layout.frame(travel: picked.travel, previewed: true).category
+            }
+            XCTAssertEqual(frame([]), frame([75]))
+            XCTAssertEqual(frame([]), frame([105, 28, 122]))
+        }
+        let still = TopicMotion(remaining: .milliseconds(420), reduced: true, previewed: true)
+        XCTAssertEqual(still.travel, 0)
+        XCTAssertEqual(still.answer(0), 0)
+        for left in [0, -5000] {
+            let live = TopicMotion(remaining: .milliseconds(left), reduced: false, previewed: true)
+            XCTAssertEqual(live.travel, 0)
+            XCTAssertEqual(live.answer(3), 1)
+        }
+    }
+
     func testReduceMotionKeepsHeaderStillAndAnswersInSync() {
         for ms in [650, 375, 1, 0, -250] {
             let frame = TopicMotion(remaining: .milliseconds(ms), reduced: true)

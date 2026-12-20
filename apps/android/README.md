@@ -58,7 +58,9 @@ Duell, Mot alla och Soffquiz delar frågeräknare och klocka, även vid skärmsp
 
 `TopicIntro.kt` placerar ikonen, kategorin och ämnet i en vänsterställd rad ovanför frågan. På mobilen står kategorin i 15 sp och ämnet i 17 sp. En liten pil skiljer dem åt. När raden blir för lång fortsätter ämnet under kategorin. Om båda heter samma sak visas namnet bara en gång. Frågan börjar vid samma vänsterkant som ikonen, även vid skärmspegling.
 
-Under de 650 ms som servern avsätter före frågans start krymper raden och rör sig uppåt till vänster med bibehållna radbrytningar. Frågan och svaren tonas in under de sista 175 ms. Vid återupptagning styr återstående servertid vilken del av rörelsen som visas. Om systemets animationer är avstängda ligger raden direkt på sin slutplats. I båda fallen öppnas svaren från samma starttid.
+I 0.6.6 visas kategorins ikon och namn direkt när du väljer i Mot alla eller Duell. Vid Blandat visas tärningen tills servern har valt kategori. Under tiden kan du inte råka starta en andra omgång. Vid ett långsamt svar kan du välja **Tillbaka**. Om servern redan öppnat frågan fortsätter tiden att gå. Om valet misslyckas finns kategorilistan kvar på samma plats.
+
+När ett aktivt kategorival öppnar en ny fråga i samma anrop återstår normalt 420 ms av introduktionen. Raden krymper och rör sig uppåt till vänster, där ämnet ansluter. Övriga nya frågor och Soffquiz har kvar hela introduktionen på 650 ms. Frågan och svaren tonas in under de sista 175 ms. Vid återupptagning styr återstående servertid vilken del av rörelsen som visas. Om systemets animationer är avstängda ligger raden direkt på sin slutplats. I båda fallen öppnas svaren från samma starttid.
 
 I Soffquiz behåller värdvyn och skärmspeglingen frågans starttid när poäng, svar eller anslutning uppdateras. När frågan stänger kan värden gå vidare direkt. På värdens telefon markeras det egna valet genast och servern bekräftar sedan om det var rätt. Vid spegling visas en neutral bekräftelse tills alla får se svaren. Höga skärmar har fyra breda svarsrader och i liggande eller kompakt helskärm används två kolumner.
 

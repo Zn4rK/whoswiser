@@ -11,8 +11,15 @@ enum Screen: Hashable {
     case play(path: String, opponent: String?, opening: OpeningQuestion?)
 }
 
-enum Selection: Equatable {
+enum Selection {
     case set(String?), category(String)
+
+    var title: String {
+        switch self {
+        case .set(let name): name ?? "Blandat"
+        case .category(let name): name
+        }
+    }
 }
 
 @MainActor @Observable
@@ -37,7 +44,12 @@ final class Game {
             guard path != oldValue else { return }
             selectionTask?.cancel()
             selectionTask = nil
-            selection = nil
+            // Hold the preview across the navigation handoff. PlayView releases
+            // it as soon as the real question is mounted, including old servers.
+            switch path.last {
+            case .play: break
+            default: selection = nil
+            }
             if let duelPreview, !path.contains(.duel(duelPreview.id)) { self.duelPreview = nil }
         }
     }
@@ -137,9 +149,25 @@ final class Game {
                     selectionTask = nil
                 }
             }
-            do { try await job() }
+            do {
+                try Task.checkCancellation()
+                try await job()
+            }
             catch { handle(error) }
         }
+    }
+
+    func cancelSelection() {
+        guard selection != nil else { return }
+        selectionTask?.cancel()
+        selectionTask = nil
+        selection = nil
+        if case .play = path.last { path.removeLast() }
+    }
+
+    func finishSelection(path expected: String) {
+        guard case .play(let current, _, _) = path.last, current == expected else { return }
+        selection = nil
     }
 
     func startSet(_ category: String?) {
@@ -156,7 +184,7 @@ final class Game {
     func play(path: String, opponent: String?, opening: OpeningQuestion?, from screens: [Screen]) {
         // A push animation would cover the first half of a running introduction.
         var transition = Transaction()
-        transition.disablesAnimations = opening != nil
+        transition.disablesAnimations = opening != nil || selection != nil
         withTransaction(transition) {
             self.path = screens + [.play(path: path, opponent: opponent, opening: opening)]
         }
@@ -212,6 +240,13 @@ struct WhosWiserApp: App {
                             AccountGate(intent: .existing(String(path.dropFirst("duels/".count))))
                         } else { PlayView(path: path, opponent: opponent, opening: opening) }
                     }
+                }
+            }
+            .allowsHitTesting(game.selection == nil)
+            .accessibilityHidden(game.selection != nil)
+            .overlay {
+                if let selection = game.selection {
+                    CategoryPreview(title: selection.title, cancel: game.cancelSelection)
                 }
             }
             .environment(game)

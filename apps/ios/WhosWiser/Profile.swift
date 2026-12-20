@@ -21,7 +21,7 @@ struct ProfileView: View {
                     Spacer()
                 }.padding(Space.card).panel(.lavender)
             }
-            AccountPanel().disabled(game.selection != nil)
+            AccountPanel()
             if let profile {
                 if let strongest = profile.strongest {
                     HStack {
@@ -31,8 +31,8 @@ struct ProfileView: View {
                 }
                 if let weakest = profile.weakest, weakest != profile.strongest {
                     Button { game.startSet(weakest) } label: {
-                        ActionLabel(game.selection == .set(weakest) ? "Öppnar frågan …" : "Öva på \(weakest)", "arrow.right", .sun)
-                    }.disabled(game.selection != nil)
+                        ActionLabel("Öva på \(weakest)", "arrow.right", .sun)
+                    }
                 }
                 if profile.answered == 0 {
                     Text("Spela din första omgång så ser du vilka ämnen du är bäst på.")
@@ -61,8 +61,8 @@ struct ProfileView: View {
                             }.multilineTextAlignment(.leading)
                             Spacer(minLength: 0)
                             Image(systemName: "chevron.right").font(.system(size: 15, weight: .semibold))
-                        }.padding(Space.row).panel(game.selection == .set(item.category) ? .sea : .white)
-                    }.disabled(game.selection != nil)
+                        }.padding(Space.row).panel()
+                    }
                 }
             } else if failed { RetryView { await load() } }
         }.task { await load() }

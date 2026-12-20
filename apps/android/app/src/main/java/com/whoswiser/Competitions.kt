@@ -62,7 +62,7 @@ fun Match(game: Game, duel: Duel) {
         "pick" -> {
             Title("Välj kategori", 25, modifier = Modifier.fillMaxWidth())
             duel.categoryChoices.forEachIndexed { index, category ->
-                Tile(Modifier.arrive(index * 24), if (game.pendingCategory == category) Lilac else palette[index % palette.size],
+                Tile(Modifier.arrive(index * 24), palette[index % palette.size],
                     action = { game.pick(duel.id, category) }, radius = ShapeSize.action, padding = Space.group) {
                     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
                         TopicIcon(category, 42)
@@ -146,7 +146,7 @@ fun Browse(game: Game, page: Screen.Browse) {
         LazyColumn(Modifier.weight(1f).fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(Space.item),
             contentPadding = PaddingValues(bottom = if (page.failed) Space.item else Space.section)) {
             item {
-                Tile(color = if (game.pendingCategory == MIXED) Sun else Apricot,
+                Tile(color = Apricot,
                     enabled = choices.available(null), action = { game.plan(null) }) {
                     Row(verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.spacedBy(Space.group)) {
@@ -166,7 +166,6 @@ fun Browse(game: Game, page: Screen.Browse) {
             item { Title("Eller välj ett ämne", 22, modifier = Modifier.padding(vertical = Space.item)) }
             items(choices.topics, key = { it }) { category ->
                 Tile(action = { game.plan(category) }, enabled = choices.available(category),
-                    color = if (game.pendingCategory == category) Lilac else Color.White,
                     padding = Space.group, radius = ShapeSize.action) {
                     Row(horizontalArrangement = Arrangement.spacedBy(Space.item), verticalAlignment = Alignment.CenterVertically) {
                         TopicIcon(category)

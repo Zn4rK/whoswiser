@@ -24,7 +24,7 @@ fun Play(game: Game, page: Screen.Play) {
     val q = page.question
     val answer = page.answer
     val haptic = LocalHapticFeedback.current
-    val intro = rememberIntro(page.start)
+    val intro = rememberIntro(page.start, page.pick)
     var elapsed by remember(page.start) { mutableLongStateOf(SystemClock.elapsedRealtime() - page.start) }
     LaunchedEffect(page.start, page.locked) {
         while (!page.locked) {
@@ -67,7 +67,7 @@ fun Play(game: Game, page: Screen.Play) {
     val conceal = if (waiting) Modifier.clearAndSetSemantics { } else Modifier
     Column(Modifier.fillMaxWidth().questionPaper(q.category, intro).padding(Space.panel),
         verticalArrangement = Arrangement.spacedBy(Space.item)) {
-        MovingTopic(q, intro, originTop = 100.dp)
+        MovingTopic(q, intro, originTop = 100.dp, pick = page.pick)
         Title(q.question, questionSize(q.question), modifier = Modifier.fillMaxWidth().then(conceal).reveal(intro),
             style = QuizType.question)
     }

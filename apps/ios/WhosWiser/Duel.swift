@@ -100,7 +100,6 @@ struct DuelView: View {
         case .pick:
             Text("Välj kategori för rond \(duel.round + 1)").font(.sectionHeading)
             ForEach(duel.categoryChoices, id: \.self) { category in
-                let selected = game.selection == .category(category)
                 Button {
                     game.choose(.category(category)) {
                         let picked: Duel = try await game.api.post("duels/\(id)/category", ["category": category, "open": true])
@@ -116,16 +115,14 @@ struct DuelView: View {
                         CategoryIcon(category: category)
                         VStack(alignment: .leading, spacing: Space.detail) {
                             Text(category).font(.gameLabel(18))
-                            if selected {
-                                Text("Öppnar frågan …").font(.gameCaption)
-                            } else if let record = profile?.categories.first(where: { $0.category == category }) {
+                            if let record = profile?.categories.first(where: { $0.category == category }) {
                                 Text(record.record).font(.gameCaption).foregroundStyle(Color.muted)
                             }
                         }
                         Spacer(minLength: 0)
                         Image(systemName: "chevron.right").font(.system(size: 15, weight: .semibold))
-                    }.multilineTextAlignment(.leading).padding(Space.row).panel(selected ? .sea : .white)
-                }.accessibilityIdentifier("duel-category").disabled(game.selection != nil)
+                    }.multilineTextAlignment(.leading).padding(Space.row).panel()
+                }.accessibilityIdentifier("duel-category")
             }
         case .play:
             Button { play(duel) } label: { ActionLabel("Spela rond \(duel.round + 1)", "play.fill") }

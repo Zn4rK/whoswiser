@@ -63,11 +63,13 @@ struct RoomGrid {
 struct TopicMotion {
     private let elapsed: CGFloat
     private let reduced: Bool
+    let previewed: Bool
 
-    init(remaining: Duration, reduced: Bool) {
+    init(remaining: Duration, reduced: Bool, previewed: Bool = false) {
         let time = remaining.components
         let milliseconds = Double(time.seconds) * 1_000 + Double(time.attoseconds) / 1e15
         self.reduced = reduced
+        self.previewed = previewed
         elapsed = CGFloat(650 - milliseconds)
     }
 
@@ -76,8 +78,13 @@ struct TopicMotion {
         return 1 - (1 - t) * (1 - t) * (1 - t)
     }
 
-    var eyebrow: CGFloat { reduced ? 1 : ease(0, 130) }
-    func word(_ index: Int) -> CGFloat { reduced ? 1 : ease(min(60, CGFloat(index) * 20), 180) }
+    var eyebrow: CGFloat { reduced || previewed ? 1 : ease(0, 130) }
+    func word(_ index: Int) -> CGFloat {
+        if reduced { return 1 }
+        let delay = min(60, CGFloat(index) * 20)
+        // The category is already in place. Only the newly received words enter.
+        return previewed ? ease(230 + delay * 0.6, 335) : ease(delay, 180)
+    }
     /// Start and finish at rest. The last part of the movement overlaps the prompt's entrance.
     var travel: CGFloat {
         if reduced { return 0 }
@@ -169,10 +176,10 @@ struct TopicLayout {
         let categoryScale, topicScale, chevron: CGFloat
     }
 
-    func frame(travel: CGFloat) -> Frame {
+    func frame(travel: CGFloat, previewed: Bool = false) -> Frame {
         let across = max(0, (travel - 0.3) / 0.7)
         let down = min(1, travel / 0.3)
-        let categoryZoom = min(hasTopic ? 1.2 : 1.65, width / max(1, categoryWidth))
+        let categoryZoom = min(hasTopic || previewed ? 1.2 : 1.65, width / max(1, categoryWidth))
         let catScale = 1 + (categoryZoom - 1) * across
         let cat = CGRect(x: (width - categoryWidth * catScale) * across / 2, y: distance * travel,
                          width: categoryWidth * catScale, height: icon * catScale)

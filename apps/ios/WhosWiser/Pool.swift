@@ -49,15 +49,12 @@ struct PoolView: View {
         let mixed = category == nil
         let unavailable = pool != nil && (counts?.setsTotal ?? 0) == 0
         let complete = counts.map { $0.setsTotal > 0 && $0.setsPlayed >= $0.setsTotal } ?? false
-        let selected = game.selection == .set(category)
         return Button { game.startSet(category) } label: {
             HStack(spacing: Space.row) {
                 CategoryIcon(category: category, size: mixed ? 42 : 40)
                 VStack(alignment: .leading, spacing: Space.detail) {
                     Text(category ?? "Blandat").font(mixed ? .sectionHeading : .gameLabel(18)).foregroundStyle(Color.ink)
-                    if selected {
-                        Text("Öppnar frågan …")
-                    } else if unavailable {
+                    if unavailable {
                         Text("Inte tillgängligt just nu")
                     } else if mixed, let ticket = pool?.resumeMixed, ticket.answered > 0 {
                         Text("Fortsätt omgång \(ticket.number) • \(ticket.answered) av \(ticket.questionCount) svar")
@@ -70,12 +67,12 @@ struct PoolView: View {
                     }
                 }.font(.gameCaption).foregroundStyle(mixed ? Color.ink : .muted)
                 Spacer(minLength: 0)
-                Image(systemName: selected ? "arrow.right" : complete ? "checkmark" : "chevron.right")
+                Image(systemName: complete ? "checkmark" : "chevron.right")
                     .font(.system(size: 15, weight: .semibold)).frame(width: 18).opacity(unavailable ? 0 : 1)
             }.multilineTextAlignment(.leading)
                 .foregroundStyle(Color.ink)
-                .padding(mixed ? Space.card : Space.row).panel(selected ? .sea : mixed ? .sun : .white)
-        }.disabled(unavailable || complete || game.selection != nil).opacity(unavailable ? 0.65 : 1)
+                .padding(mixed ? Space.card : Space.row).panel(mixed ? .sun : .white)
+        }.disabled(unavailable || complete).opacity(unavailable ? 0.65 : 1)
     }
 }
 
@@ -101,8 +98,8 @@ struct ResultsView: View {
                 }.frame(maxWidth: .infinity).foregroundStyle(Color.ink).multilineTextAlignment(.center).padding(Space.card).panel(.lavender)
                 if hasNext {
                     Button { game.startSet(result.category) } label: {
-                        ActionLabel(game.selection == .set(result.category) ? "Öppnar frågan …" : "Spela igen", "arrow.right", .sun)
-                    }.disabled(game.selection != nil)
+                        ActionLabel("Spela igen", "arrow.right", .sun)
+                    }
                 }
                 Button { game.path = [.pool] } label: { ActionLabel("Byt ämne", "square.grid.2x2", .white) }
                 Text("Antal rätt i omgången").font(.sectionHeading)

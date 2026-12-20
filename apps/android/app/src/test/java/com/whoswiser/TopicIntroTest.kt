@@ -6,6 +6,50 @@ import org.junit.Test
 class TopicIntroTest {
     private fun at(ms: Long) = TopicIntro(ms - 650, motion = true)
 
+    @Test fun explicitPickRespondsImmediatelyAndWaitsForTheAuthoritativeQuestion() {
+        val tap = TopicIntro(-120L, motion = true, ageOfPick = 0L, preview = true)
+        assertTrue(tap.eyebrow > .5f)
+        assertEquals(0f, tap.settle)
+        val wait = TopicIntro(2500L, motion = true, ageOfPick = 2620L, preview = true)
+        assertEquals(1f, wait.eyebrow)
+        assertEquals(0f, wait.settle)
+        assertEquals(0f, wait.reveal())
+        val opened = TopicIntro(-420L, motion = true, ageOfPick = 2620L)
+        assertEquals(wait.settle, opened.settle)
+        assertEquals(wait.eyebrow, opened.eyebrow)
+        assertEquals(0f, opened.word(0))
+        assertEquals(0f, opened.swap)
+        assertTrue(opened.copy(elapsed = -335L).settle > .2f)
+        assertEquals(1f, opened.copy(elapsed = -290L).swap)
+        assertEquals(1f, opened.copy(elapsed = 0L).word(3))
+        assertEquals(1f, opened.copy(elapsed = 0L).reveal(3))
+    }
+
+    @Test fun quickRepliesReducedMotionAndResumedPicksNeverRestartTheEntrance() {
+        val preview = TopicIntro(-75L, motion = true, ageOfPick = 45L, preview = true)
+        val reply = TopicIntro(-420L, motion = true, ageOfPick = 45L)
+        assertEquals(preview.eyebrow, reply.eyebrow)
+        assertEquals(preview.settle, reply.settle)
+        assertEquals(1f, reply.copy(elapsed = 1500L).eyebrow)
+        assertEquals(1f, reply.copy(elapsed = 1500L).settle)
+        val still = reply.copy(motion = false)
+        assertEquals(1f, still.settle)
+        assertEquals(1f, still.swap)
+        assertEquals(0f, still.reveal(0))
+        assertEquals(1f, still.copy(elapsed = 0L).reveal(0))
+    }
+
+    @Test fun replayKeepsItsCategoryAndOtherScreensCannotReopenAPoolPick() {
+        fun result(category: String?) = Screen.Result(PoolResult(category, 0, 0, 1, 1, 100.0,
+            emptyList(), emptyList()))
+        assertTrue(Screen.Browse(null).canPlan(null))
+        assertTrue(Screen.Browse(null).canPlan("Musik"))
+        assertTrue(result(null).canPlan(null))
+        assertTrue(result("Musik").canPlan("Musik"))
+        assertFalse(result("Musik").canPlan("Historia"))
+        assertFalse(Screen.Home.canPlan("Musik"))
+    }
+
     @Test fun wordsRiseThenHoldUntilTheSharedSettle() {
         assertEquals(0f, at(0).word(0))
         assertTrue(at(30).word(0) > at(30).word(1))

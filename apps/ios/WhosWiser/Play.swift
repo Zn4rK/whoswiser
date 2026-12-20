@@ -1,5 +1,67 @@
 import SwiftUI
 
+/// One anchor for the tap, the network handoff and the first question.
+private struct PlayCard {
+    let compact: Bool
+    let inset, vertical, width: CGFloat
+    let content: CGSize
+    let inline: Bool
+
+    init(_ size: CGSize) {
+        compact = size.height < 630
+        inset = compact ? Space.item : Space.card
+        vertical = compact ? Space.row : Space.section
+        width = max(1, size.width - Space.page * 2)
+        content = CGSize(width: width - 2 * inset, height: size.height)
+        inline = size.height < 400 && width > 460
+    }
+}
+
+/// This represents the user's choice only. A mixed set cannot identify the
+/// actual category, question number or clock until the Worker replies.
+struct CategoryPreview: View {
+    let title: String
+    let cancel: () -> Void
+    @Environment(\.accessibilityReduceMotion) private var reduced
+    @State private var slow = false
+
+    var body: some View {
+        VStack(spacing: 0) {
+            HStack {
+                Button(action: cancel) {
+                    Image(systemName: "xmark").font(.system(size: 18, weight: .medium))
+                        .frame(width: Layout.target, height: Layout.target).panel(.white, radius: 22)
+                }
+                .accessibilityLabel("Avbryt").accessibilityIdentifier("cancel-selection")
+                Spacer()
+            }
+            .frame(height: 52)
+            .padding(.horizontal, Space.page).padding(.vertical, Space.compact)
+            GeometryReader { geo in
+                let card = PlayCard(geo.size)
+                let heading = TopicHeading(labels: TopicLabels(category: title, topic: ""),
+                                           content: card.content, compact: card.inline)
+                heading.view(TopicMotion(remaining: .milliseconds(420), reduced: reduced, previewed: true))
+                    .padding(.horizontal, Space.page + card.inset)
+                    .padding(.top, Space.item + card.vertical)
+                if slow {
+                    Text("Väntar på frågan …").font(.gameCaption).foregroundStyle(Color.muted)
+                        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottom)
+                        .padding(.bottom, Space.bottom)
+                }
+            }
+        }
+        .frame(maxWidth: Layout.pageLimit).frame(maxWidth: .infinity, maxHeight: .infinity)
+        .background(Color.paper.ignoresSafeArea())
+        .buttonStyle(Press())
+        .task {
+            // This only reveals an explanation on slow connections. It never gates play.
+            do { try await Task.sleep(for: .seconds(2)) } catch { return }
+            slow = true
+        }
+    }
+}
+
 struct PlayView: View {
     let path: String
     let opponent: String?
@@ -20,6 +82,7 @@ struct PlayView: View {
     @State private var reported = false
     @State private var revealNumber = 0
     @State private var openingNext = false
+    @State private var previewed = false
     @State private var deadline = ContinuousClock.now
     @State private var showExit = false
     @Environment(\.accessibilityReduceMotion) private var reduced
@@ -31,6 +94,7 @@ struct PlayView: View {
         self.opponent = opponent
         self.opening = opening
         if let opening {
+            _previewed = State(initialValue: true)
             _question = State(initialValue: opening.value)
             _started = State(initialValue: opening.start <= .now)
             _deadline = State(initialValue: opening.start.advanced(by: .milliseconds(opening.value.timeLimitMs)))
@@ -55,13 +119,12 @@ struct PlayView: View {
             .padding(.horizontal, Space.page).padding(.vertical, Space.compact)
             if let question {
                 GeometryReader { geo in
-                    let compact = geo.size.height < 630
-                    let inset = compact ? Space.item : Space.card
-                    let width = max(1, geo.size.width - Space.page * 2)
-                    let title = TopicHeading(question, content: CGSize(width: width - 2 * inset, height: geo.size.height),
-                                             compact: geo.size.height < 400 && width > 460, size: compact ? 0.94 : 1)
+                    let card = PlayCard(geo.size)
+                    let compact = card.compact
+                    let width = card.width
+                    let title = TopicHeading(question, content: card.content, compact: card.inline)
                     let start = deadline.advanced(by: .milliseconds(-question.timeLimitMs))
-                    TopicTimeline(start: start, started: started) { motion in
+                    TopicTimeline(start: start, started: started, previewed: previewed) { motion in
                         ScrollView {
                             VStack(spacing: compact ? Space.item : Space.card) {
                                 VStack(alignment: .leading, spacing: compact ? Space.compact : Space.item) {
@@ -75,7 +138,7 @@ struct PlayView: View {
                                         .frame(maxWidth: .infinity, maxHeight: compact ? 130 : 224, alignment: .leading)
                                         .topicEntrance(motion.question).accessibilityHidden(!started)
                                 }
-                                .padding(inset).frame(width: width).frame(minHeight: compact ? 130 : 158)
+                                .padding(.horizontal, card.inset).padding(.vertical, card.vertical).frame(width: width)
                                 .questionPaper(question.category, motion: motion)
                                 VStack(spacing: compact ? Space.compact : Space.item) {
                                     ForEach(question.options.indices, id: \.self) { i in
@@ -228,6 +291,8 @@ struct PlayView: View {
             else { opened = try await game.api.post("\(path)/reveal") }
             try Task.checkCancellation()
             let start = opened.start
+            previewed = first != nil || game.selection != nil
+            game.finishSelection(path: path)
             // Keep the previous verdict in place until the next real question arrives.
             openingNext = false
             started = start <= .now
@@ -250,6 +315,7 @@ struct PlayView: View {
             openingNext = false
             question = nil
             failed = true
+            game.finishSelection(path: path)
             game.handle(error)
         }
     }
@@ -283,13 +349,14 @@ extension View {
 struct TopicTimeline<Content: View>: View {
     let start: ContinuousClock.Instant
     let started: Bool
+    var previewed = false
     @ViewBuilder let content: (TopicMotion) -> Content
     @Environment(\.accessibilityReduceMotion) private var reduced
 
     var body: some View {
         TimelineView(.animation(minimumInterval: 1.0 / 60, paused: started || reduced)) { _ in
             let remaining = started ? Duration.zero : ContinuousClock.now.duration(to: start)
-            content(TopicMotion(remaining: remaining, reduced: reduced))
+            content(TopicMotion(remaining: remaining, reduced: reduced, previewed: previewed))
         }
     }
 }
@@ -306,8 +373,13 @@ struct TopicHeading {
     var restingHeight: CGFloat { layout.height }
 
     init(_ question: Question, content: CGSize, compact: Bool = false, size: CGFloat = 1) {
+        self.init(labels: TopicLabels(category: question.category, topic: question.topic),
+                  content: content, compact: compact, size: size)
+    }
+
+    init(labels: TopicLabels, content: CGSize, compact: Bool, size: CGFloat = 1) {
         contentWidth = max(1, content.width)
-        labels = TopicLabels(category: question.category, topic: question.topic)
+        self.labels = labels
         let font = TopicType.title((compact ? 16 : 17) * max(1, size))
         let caption = TopicType.category((compact ? 15 : 16) * max(1, size))
         titleFont = Font(font)
@@ -321,7 +393,7 @@ struct TopicHeading {
     }
 
     func view(_ motion: TopicMotion) -> some View {
-        let frame = layout.frame(travel: motion.travel)
+        let frame = layout.frame(travel: motion.travel, previewed: motion.previewed)
         let size = layout.scale
         return ZStack(alignment: .topLeading) {
             HStack(spacing: Space.compact * size) {

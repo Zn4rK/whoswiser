@@ -47,17 +47,17 @@ Appen innehåller [Familjen Grotesk](../../brand/familjen_grotesk.ttf) och [lice
 
 Nunito används för välkomstrubriken på startsidan och utvalda siffror som poäng och tid. Apple och Google har sina egna inloggningsknappar. Korta entréer och återkoppling vid tryck följer iOS-inställningen **Minska rörelse**.
 
-Version 0.6.4 (bygge 18) hämtar ämnesbilderna från [den gemensamma bildkatalogen](../../brand/Categories.xcassets). De 24 kategorierna, **Blandat** och okända ämnen har var sin SVG. Xcode bevarar vektorerna och originalfärgerna. `CategoryArtwork.swift` kopplar svenska namn, äldre namn och kategori-id till rätt bild. Testmålet kontrollerar att alla bilder går att läsa ur den kompilerade katalogen och att namnen stämmer med [ämneslistan](../../questions/taxonomy.json).
+Version 0.6.6 (bygge 20) hämtar ämnesbilderna från [den gemensamma bildkatalogen](../../brand/Categories.xcassets). De 24 kategorierna, **Blandat** och okända ämnen har var sin SVG. Xcode bevarar vektorerna och originalfärgerna. `CategoryArtwork.swift` kopplar svenska namn, äldre namn och kategori-id till rätt bild. Testmålet kontrollerar att alla bilder går att läsa ur den kompilerade katalogen och att namnen stämmer med [ämneslistan](../../questions/taxonomy.json).
 
 Den enfärgade varmvita bakgrunden ger ugglan och frågekorten utrymme. Frågekortets färg följer ämnets plats i ämneslistan. I alla spellägen visas frågenumret som **1 / 10** och VoiceOver läser ”Fråga 1 av 10”. Ringen visar hur många sekunder som återstår. I dueller och Mot alla visas beskedet om svaret på samma plats som klockan, så att frågan och svaren ligger kvar.
 
 ## Svar i duell och Mot alla
 
-**Mot alla** visar **Blandat** och appens svenska ämnen direkt. Spelhistoriken och en eventuell påbörjad blandad omgång hämtas i ett enda anrop till `GET /pool`. Ämnena behåller sina platser. Nya ämnen läggs sist och ämnen som saknas på servern blir inaktiva. Vid anslutningsfel kan du hämta historiken igen utan att lämna ämneslistan. När du trycker på ett ämne markeras valet medan frågan hämtas. Backar du under tiden kan ett sent svar inte öppna frågan på en annan skärm.
+**Mot alla** visar **Blandat** och appens svenska ämnen direkt. Spelhistoriken och en eventuell påbörjad blandad omgång hämtas i ett enda anrop till `GET /pool`. Ämnena behåller sina platser. Nya ämnen läggs sist och ämnen som saknas på servern blir inaktiva. Vid anslutningsfel kan du hämta historiken igen utan att lämna ämneslistan. När du trycker på ett ämne visas bilden och namnet direkt på den plats där frågans introduktion börjar. För **Blandat** visas spelläget tills servern har skickat frågans kategori. Du kan avbryta med krysset medan du väntar. Ett sent svar kan då inte öppna frågan på en annan skärm.
 
 I dueller och Mot alla ligger facit kvar tills nästa fråga kommer. Knapparna visar när ett val väntar på bekräftelse. Tidsmätaren visar svarstiden och staplarna i profilen visar din nivå.
 
-Efter kategorivalet går spelaren direkt till första frågan om servern ger klartecken och duellen fortfarande är öppen på skärmen. Motspelaren öppnar sin egen rond när det är dags. Introduktionen följer serverns starttid, normalt efter 650 ms.
+Efter kategorivalet går spelaren direkt till första frågan om servern ger klartecken och duellen fortfarande är öppen på skärmen. Motspelaren öppnar sin egen rond när det är dags. En ny fråga som öppnas direkt vid kategorivalet har normalt 420 ms till serverns starttid. Kategoribilden är redan synlig när frågan kommer, så bara de nya orden tonas in innan rubriken flyttar upp. Övriga nya frågor och Soffquiz har kvar hela introduktionen på 650 ms. En pågående fråga behåller sin ursprungliga starttid.
 
 När du väljer en omgång eller en duellkategori ber appen om frågan i samma svar med `open: true`. Om frågan saknas används `/reveal` som vanligt. Att öppna ämneslistan eller resultatet startar ingen fråga.
 

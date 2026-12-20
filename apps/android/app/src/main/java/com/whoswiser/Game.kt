@@ -60,9 +60,12 @@ sealed interface Screen {
     data class Play(
         val route: String, val question: Question, val start: Long, val opponent: String?,
         val choice: Int? = null, val answer: Answer? = null, val reported: Boolean = false,
-        val locked: Boolean = false,
+        val locked: Boolean = false, val pick: CategoryPick? = null,
     ) : Screen
 }
+
+internal fun Screen.canPlan(category: String?) = this is Screen.Browse ||
+    (this is Screen.Result && result.category == category)
 
 class Game(app: Application) : AndroidViewModel(app) {
     private val api = Api(app)
@@ -78,7 +81,8 @@ class Game(app: Application) : AndroidViewModel(app) {
         private set
     var advancing by mutableStateOf(false)
         private set
-    var pendingCategory by mutableStateOf<String?>(null)
+    private var pickTask: Job? = null
+    var pendingPick by mutableStateOf<CategoryPick?>(null)
         private set
     var pendingHome by mutableStateOf<HomeAction?>(null)
         private set
@@ -225,6 +229,7 @@ class Game(app: Application) : AndroidViewModel(app) {
             try {
                 action()
             } catch (e: ApiError) {
+                ensureActive()
                 if (e.code == "unauthorized") {
                     resetPlayer()
                     try {
@@ -236,13 +241,19 @@ class Game(app: Application) : AndroidViewModel(app) {
                 }
                 error = e.message
             } catch (_: IOException) {
+                ensureActive()
                 error = "Ingen kontakt med servern. Kontrollera anslutningen och försök igen."
             } catch (_: SerializationException) {
+                ensureActive()
                 error = "Servern skickade ett okänt svar."
             } finally {
-                pendingCategory = null
-                pendingHome = null
-                busy = false
+                // A dismissed request may finish after a new pick started.
+                if (isActive) {
+                    pendingPick = null
+                    pickTask = null
+                    pendingHome = null
+                    busy = false
+                }
             }
         }
     }
@@ -385,6 +396,7 @@ class Game(app: Application) : AndroidViewModel(app) {
     }
 
     fun back() {
+        pendingPick?.let { return dismissPick(it) }
         if (busy) return
         when (val page = screen) {
             is Screen.Chat -> friends()
@@ -431,9 +443,25 @@ class Game(app: Application) : AndroidViewModel(app) {
         show(Screen.Match(if (d.rematchId != null) api.call("duels/${d.rematchId}")
             else api.call("duels/${d.id}/rematch", emptyBody)))
     }
+    private suspend fun beginPick(category: String) {
+        pickTask = currentCoroutineContext().job
+        pendingPick = CategoryPick(category, SystemClock.elapsedRealtime())
+    }
+
+    fun dismissPick(pick: CategoryPick) {
+        if (pendingPick !== pick) return
+        // Stop waiting locally. A committed server question still keeps its original start time.
+        pickTask?.cancel()
+        pickTask = null
+        pendingPick = null
+        busy = false
+    }
+
     fun pick(id: String, category: String) = perform {
+        val current = (screen as? Screen.Match)?.duel ?: return@perform
+        if (current.id != id || current.action != "pick" || category !in current.categoryChoices) return@perform
         if (!canDuel(AfterLogin.Home)) return@perform
-        pendingCategory = category
+        beginPick(category)
         val duel = api.call<Duel>("duels/$id/category", openRequest(category))
         if (duel.action != "play") return@perform show(Screen.Match(duel))
         // Only a successful explicit pick starts a round. Passive refresh never opens a timed question.
@@ -441,6 +469,7 @@ class Game(app: Application) : AndroidViewModel(app) {
             openQuestion("duels/$id", duel.other, duel.question)
         } catch (e: Exception) {
             if (e is CancellationException) throw e
+            currentCoroutineContext().ensureActive()
             show(Screen.Match(duel)) // Resume at the existing "Spela fråga" button on a dropped reveal.
             throw e
         }
@@ -473,7 +502,8 @@ class Game(app: Application) : AndroidViewModel(app) {
         page.failed = result == null
     }
     fun plan(category: String?) = perform {
-        pendingCategory = category ?: MIXED
+        if (!screen.canPlan(category)) return@perform
+        beginPick(category ?: MIXED)
         val plan = api.call<Plan>("pool/next", openRequest(category))
         val ticket = plan.ticket
         if (ticket == null) {
@@ -484,6 +514,7 @@ class Game(app: Application) : AndroidViewModel(app) {
             openQuestion("pool/sets/${Uri.encode(ticket.setId)}", null, plan.question)
         } catch (e: Exception) {
             if (e is CancellationException) throw e
+            currentCoroutineContext().ensureActive()
             show(Screen.Ready(ticket)) // Allow a retry against this exact set if the reveal failed.
             throw e
         }
@@ -495,8 +526,9 @@ class Game(app: Application) : AndroidViewModel(app) {
         if (route.startsWith("duels/") && !canDuel(AfterLogin.Home)) return
         try {
             val q = first ?: api.call<Question>("$route/reveal", emptyBody)
-            show(Screen.Play(route, q, q.startTime(SystemClock.elapsedRealtime()), opponent))
+            show(Screen.Play(route, q, q.startTime(SystemClock.elapsedRealtime()), opponent, pick = pendingPick))
         } catch (e: ApiError) {
+            currentCoroutineContext().ensureActive()
             when (e.code) {
                 "set_finished" -> show(Screen.Result(api.call("$route/result")))
                 "duel_finished", "not_your_turn" -> show(Screen.Match(api.call(route)))
