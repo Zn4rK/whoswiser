@@ -20,7 +20,7 @@ private struct PlayCard {
 /// This represents the user's choice only. A mixed set cannot identify the
 /// actual category, question number or clock until the Worker replies.
 struct CategoryPreview: View {
-    let title: String
+    let press: TopicPress
     let cancel: () -> Void
     @Environment(\.accessibilityReduceMotion) private var reduced
     @State private var slow = false
@@ -39,9 +39,10 @@ struct CategoryPreview: View {
             .padding(.horizontal, Space.page).padding(.vertical, Space.compact)
             GeometryReader { geo in
                 let card = PlayCard(geo.size)
-                let heading = TopicHeading(labels: TopicLabels(category: title, topic: ""),
+                let heading = TopicHeading(labels: TopicLabels(category: press.title, topic: ""),
                                            content: card.content, compact: card.inline)
-                heading.view(TopicMotion(remaining: .milliseconds(420), reduced: reduced, previewed: true))
+                heading.view(TopicMotion(remaining: .milliseconds(420), reduced: reduced, previewed: true),
+                             press: press, preview: true)
                     .padding(.horizontal, Space.page + card.inset)
                     .padding(.top, Space.item + card.vertical)
                 if slow {
@@ -66,6 +67,7 @@ struct PlayView: View {
     let path: String
     let opponent: String?
     let opening: OpeningQuestion?
+    let press: TopicPress?
     @Environment(Game.self) private var game
     @Environment(\.dismiss) private var dismiss
     @State private var question: Question?
@@ -85,19 +87,19 @@ struct PlayView: View {
     @State private var reported = false
     @State private var revealNumber = 0
     @State private var openingNext = false
-    @State private var previewed = false
+    private var previewed: Bool { revealNumber == 0 && (opening != nil || press != nil) }
     @State private var deadline = ContinuousClock.now
     @State private var showExit = false
     @Environment(\.accessibilityReduceMotion) private var reduced
 
     private var pool: Bool { path.hasPrefix("pool/") }
 
-    init(path: String, opponent: String?, opening: OpeningQuestion?) {
+    init(path: String, opponent: String?, opening: OpeningQuestion?, press: TopicPress?) {
+        self.press = press
         self.path = path
         self.opponent = opponent
         self.opening = opening
         if let opening {
-            _previewed = State(initialValue: true)
             _question = State(initialValue: opening.value)
             _started = State(initialValue: opening.start <= .now)
             _deadline = State(initialValue: opening.start.advanced(by: .milliseconds(opening.value.timeLimitMs)))
@@ -131,7 +133,7 @@ struct PlayView: View {
                         ScrollView {
                             VStack(spacing: compact ? Space.item : Space.section) {
                                 VStack(alignment: .leading, spacing: compact ? Space.compact : Space.item) {
-                                    title.view(motion)
+                                    title.view(motion, press: previewed ? press : nil)
                                     Text(question.question)
                                         .accessibilityIdentifier("question-text")
                                         .font(.questionText(compact || question.question.count > 85 ? 22 : 24))
@@ -286,7 +288,6 @@ struct PlayView: View {
             else { opened = try await game.api.post("\(path)/reveal") }
             try Task.checkCancellation()
             let start = opened.start
-            previewed = first != nil || game.selection != nil
             game.finishSelection(path: path)
             // Keep the previous verdict in place until the next real question arrives.
             openingNext = false
@@ -493,12 +494,13 @@ struct TopicHeading {
                              words: words.map(width), gap: gap, lineHeight: ceil(font.lineHeight), compact: compact)
     }
 
-    func view(_ motion: TopicMotion) -> some View {
+    func view(_ motion: TopicMotion, press: TopicPress? = nil, preview: Bool = false) -> some View {
         let frame = layout.frame(travel: motion.travel, previewed: motion.previewed)
         let size = layout.scale
         return ZStack(alignment: .topLeading) {
             HStack(spacing: Space.compact * size) {
-                LiveCategoryIcon(category: labels.category, size: layout.icon, progress: motion.iconProgress)
+                CategoryIcon(category: labels.category, size: layout.icon, press: press,
+                             progress: preview ? nil : motion.iconProgress)
                 Text(labels.category).font(categoryFont).foregroundStyle(Color.muted)
                     .lineLimit(1).minimumScaleFactor(0.65).accessibilityIdentifier("room-category")
             }

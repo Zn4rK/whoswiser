@@ -80,7 +80,10 @@ final class CategoryArtworkTests: XCTestCase {
             XCTAssertEqual(header[6], 36, name)
             XCTAssertEqual(header[7], 36, name)
             let matrices = (32 + 48 * header[1] + 2 * header[4] + 3) & ~3
-            XCTAssertEqual(data.count, matrices + 36 * header[5] * 64, name)
+            let poseSize = header[5] * 64
+            guard data.count == matrices + 36 * poseSize else { return XCTFail("Invalid pose data for " + name) }
+            // The offscreen list image and live animation hand off at the same pose.
+            XCTAssertEqual(data[matrices..<(matrices + poseSize)], data.suffix(poseSize), name)
         }
         try check("friends")
         try check("code")

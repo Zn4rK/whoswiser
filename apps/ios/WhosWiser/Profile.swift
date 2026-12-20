@@ -54,12 +54,11 @@ struct ProfileView: View {
                         ActionLabel("Öva på \(weakest)", "arrow.right")
                     }
                 }
-                ForEach(profile.categories, id: \.category) { item in
+                CategorySection(items: profile.categories, category: \.category) { item, side in
                     Button { game.startSet(item.category) } label: {
-                        HStack(spacing: Space.row) {
-                            CategoryIcon(category: item.category)
+                        CategoryRow(category: item.category, side: side) {
                             VStack(alignment: .leading, spacing: Space.detail) {
-                                Text(item.category).font(.heading(18))
+                                Text(item.category).font(.gameLabel(18))
                                 if item.answered > 0 {
                                     Text("\(item.correct) av \(item.answered) rätt · \(seconds(item.avgMs)) i snitt")
                                         .font(.gameCaption).foregroundStyle(Color.muted)
@@ -80,7 +79,7 @@ struct ProfileView: View {
                                 }
                             }.multilineTextAlignment(.leading).frame(maxWidth: .infinity, alignment: .leading)
                             RowIndicator()
-                        }.padding(Space.row).panel(radius: Layout.buttonRadius)
+                        }
                     }.accessibilityHint("Spela en omgång i \(item.category)")
                 }
             } else if failed { RetryView { await load() } }
@@ -135,6 +134,7 @@ struct ProfileView: View {
 
 private struct CollectionView: View {
     let correct: Int
+    @State private var press: TopicPress?
     @Environment(Game.self) private var game
     @Environment(\.dismiss) private var dismiss
 
@@ -156,11 +156,7 @@ private struct CollectionView: View {
                         ForEach(Collectibles.avatars.indices, id: \.self) { i in
                             let item = Collectibles.avatars[i]
                             collectible(item, label: item.0, hat: false) {
-                                if game.avatar == item.0 {
-                                    LiveCategoryIcon(category: item.0, size: 44)
-                                } else {
-                                    CategoryIcon(category: item.0, size: 44)
-                                }
+                                CategoryIcon(category: item.0, size: 44, press: press)
                             }
                         }
                     }
@@ -196,7 +192,10 @@ private struct CollectionView: View {
         let chosen = current == item.0
         let face = RoundedRectangle(cornerRadius: Layout.fieldRadius, style: .continuous)
         let icon = artwork()
-        return Button { game.customize(item.0, hat: hat, correct: correct) } label: {
+        return Button {
+            press = hat ? nil : TopicPress(item.0)
+            game.customize(item.0, hat: hat, correct: correct)
+        } label: {
             VStack(spacing: Space.compact) {
                 icon
                 Group {

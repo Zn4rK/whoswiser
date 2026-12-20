@@ -58,6 +58,34 @@ final class TopicMotionTests: XCTestCase {
         }
     }
 
+    func testTapContinuesAcrossPreviewAndServerHandoff() {
+        let start = ContinuousClock.now
+        let tap = TopicPress("Djur", at: start)
+        let halfway = start.advanced(by: .milliseconds(210))
+        XCTAssertEqual(tap.progress(at: start), 0)
+        XCTAssertEqual(tap.progress(at: halfway), 0.5, accuracy: 0.001)
+        XCTAssertEqual(tap.pose(for: "Djur", intro: 0.1, at: halfway), 0.5, accuracy: 0.001)
+        XCTAssertEqual(tap.pose(for: "Djur", intro: 0.9, at: halfway), 0.9)
+        XCTAssertEqual(tap.pose(for: "Djur", intro: 1, at: halfway), 1)
+        XCTAssertEqual(tap.pose(for: "Djur", intro: 0, at: start.advanced(by: .seconds(2))), 1)
+        // The mixed die must not consume any of the actual category's movement.
+        let mixed = TopicPress(nil, at: start)
+        XCTAssertEqual(mixed.title, "Blandat")
+        XCTAssertEqual(mixed.pose(for: "Djur", intro: 0.1, at: halfway), 0.1)
+    }
+
+    func testOnlyAnotherTapRestartsTheSelectedAvatarOrVote() {
+        let start = ContinuousClock.now
+        let first = TopicPress("Film", at: start)
+        let again = start.advanced(by: .milliseconds(420))
+        XCTAssertEqual(first.progress(at: again), 1)
+        XCTAssertEqual(first.progress(at: again.advanced(by: .seconds(60))), 1)
+        let second = TopicPress("Film", at: again)
+        XCTAssertNotEqual(first, second)
+        XCTAssertEqual(second.progress(at: again), 0)
+        XCTAssertEqual(second.progress(at: again.advanced(by: .milliseconds(105))), 0.25, accuracy: 0.001)
+    }
+
     func testCategoryModelUsesTheQuestionClockAndHoldsTheFinalPose() {
         for previewed in [false, true] {
             let duration = previewed ? 420 : 650

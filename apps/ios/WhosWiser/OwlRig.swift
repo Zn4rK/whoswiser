@@ -56,7 +56,7 @@ private final class RigPipeline {
 }
 
 /// Each model has one immutable buffer, shared even across the phone and AirPlay.
-/// Metal handles are created off the main thread, then only read on the main actor.
+/// The offscreen worker and live views only read the shared buffer and pipeline.
 private final class RigMesh: @unchecked Sendable {
     @MainActor private static var loads: [RigModel: Task<RigMesh?, Never>] = [:]
 
@@ -113,6 +113,111 @@ private final class RigMesh: @unchecked Sendable {
             joints[i] = values[a+i] * (1-t) + values[b+i] * t
         }
     }
+
+    func encode(_ encoder: MTLRenderCommandEncoder, joints: [Float], hat: String? = nil) {
+        encoder.setRenderPipelineState(renderer.pipeline)
+        encoder.setDepthStencilState(renderer.depth)
+        encoder.setVertexBuffer(buffer, offset: 32, index: 0)
+        joints.withUnsafeBytes { encoder.setVertexBytes($0.baseAddress!, length: $0.count, index: 1) }
+        func drawRange(_ first: Int, _ end: Int) {
+            encoder.drawIndexedPrimitives(type: .triangle, indexCount: end-first, indexType: .uint16,
+                indexBuffer: buffer, indexBufferOffset: indices + 2*first)
+        }
+        drawRange(0, hat == "crown" ? crownEnd : bodyEnd)
+        if hat == "bloom" { drawRange(crownEnd, bloomEnd) }
+        encoder.endEncoding()
+    }
+
+    /// The shader writes opaque pixels into transparent BGRA, so the resulting
+    /// image already has premultiplied alpha. Only called on the serial poster queue.
+    func restImage() -> UIImage? {
+        let side = 160, stride = side * 4
+        func target(_ format: MTLPixelFormat, _ storage: MTLStorageMode) -> MTLTexture? {
+            let desc = MTLTextureDescriptor.texture2DDescriptor(pixelFormat: format, width: side, height: side,
+                                                              mipmapped: false)
+            desc.usage = .renderTarget
+            desc.storageMode = storage
+            return renderer.device.makeTexture(descriptor: desc)
+        }
+        guard let color = target(.bgra8Unorm, .shared), let depth = target(.depth32Float, .private),
+              let commands = renderer.queue.makeCommandBuffer() else { return nil }
+        let pass = MTLRenderPassDescriptor()
+        pass.colorAttachments[0].texture = color
+        pass.colorAttachments[0].loadAction = .clear
+        pass.colorAttachments[0].clearColor = MTLClearColorMake(0, 0, 0, 0)
+        pass.colorAttachments[0].storeAction = .store
+        pass.depthAttachment.texture = depth
+        pass.depthAttachment.loadAction = .clear
+        pass.depthAttachment.clearDepth = 1
+        pass.depthAttachment.storeAction = .dontCare
+        guard let encoder = commands.makeRenderCommandEncoder(descriptor: pass) else { return nil }
+        var joints = [Float](repeating: 0, count: poseSize)
+        sample(clip: 0, progress: 1, into: &joints)
+        encode(encoder, joints: joints)
+        commands.commit()
+        commands.waitUntilCompleted()
+        guard commands.status == .completed else { return nil }
+        var pixels = Data(count: side * stride)
+        pixels.withUnsafeMutableBytes { bytes in
+            color.getBytes(bytes.baseAddress!, bytesPerRow: stride,
+                           from: MTLRegionMake2D(0, 0, side, side), mipmapLevel: 0)
+        }
+        let format = CGBitmapInfo.byteOrder32Little.union(CGBitmapInfo(rawValue: CGImageAlphaInfo.premultipliedFirst.rawValue))
+        guard let provider = CGDataProvider(data: pixels as CFData), let space = CGColorSpace(name: CGColorSpace.sRGB),
+              let image = CGImage(width: side, height: side, bitsPerComponent: 8, bitsPerPixel: 32, bytesPerRow: stride,
+                                  space: space, bitmapInfo: format, provider: provider, decode: nil,
+                                  shouldInterpolate: true, intent: .defaultIntent) else { return nil }
+        return UIImage(cgImage: image)
+    }
+}
+
+/// A fixed catalogue of 26 topics and five pieces costs about 3 MiB at 160 px.
+/// A second row asking for the same model shares the in-flight job as well.
+@MainActor
+private enum RigPosters {
+    private static let queue = DispatchQueue(label: "com.whoswiser.posters", qos: .userInitiated)
+    private static var pending: [RigModel: Task<UIImage?, Never>] = [:]
+    private(set) static var images: [RigModel: UIImage] = [:]
+
+    static func image(for model: RigModel) async -> UIImage? {
+        if let image = images[model] { return image }
+        if let existing = pending[model] { return await existing.value }
+        let task = Task<UIImage?, Never> {
+            guard let mesh = await RigMesh.load(model) else { return nil }
+            return await withCheckedContinuation { result in
+                queue.async { result.resume(returning: mesh.restImage()) }
+            }
+        }
+        pending[model] = task
+        let image = await task.value
+        images[model] = image
+        pending[model] = nil
+        return image
+    }
+}
+
+struct RigPoster: View {
+    let model: RigModel
+    var fallback: UIImage?
+    @State private var loaded: UIImage?
+
+    var body: some View {
+        if let image = loaded ?? RigPosters.images[model] {
+            Image(uiImage: image).renderingMode(.original).resizable().scaledToFit()
+        } else {
+            Group {
+                if case .topic(let id) = model {
+                    Image(id).renderingMode(.original).resizable().scaledToFit()
+                } else if let fallback {
+                    Image(uiImage: fallback).resizable().scaledToFit()
+                }
+            }
+            .task(id: model) {
+                let image = await RigPosters.image(for: model)
+                if !Task.isCancelled { loaded = image }
+            }
+        }
+    }
 }
 
 private struct Performance: Equatable {
@@ -137,7 +242,7 @@ private final class RigCanvas: MTKView {
     init(model: RigModel, still: UIImage?) {
         self.model = model
         if case .topic(let id) = model {
-            fallback = UIImageView(image: UIImage(named: id))
+            fallback = UIImageView(image: RigPosters.images[model] ?? UIImage(named: id))
         } else {
             fallback = UIImageView(image: still)
         }
@@ -199,7 +304,7 @@ private final class RigCanvas: MTKView {
                 self?.render(mesh, clip: 0, progress: pose)
                 return
             }
-            if next.reduced || (model.isTopic && self?.mesh != nil) {
+            if next.reduced || model.isTopic {
                 self?.render(mesh, clip: 0, progress: 1)
                 return
             }
@@ -242,17 +347,7 @@ private final class RigCanvas: MTKView {
         let side = min(drawableSize.width, drawableSize.height)
         encoder.setViewport(MTLViewport(originX: (drawableSize.width-side)/2,
             originY: (drawableSize.height-side)/2, width: side, height: side, znear: 0, zfar: 1))
-        encoder.setRenderPipelineState(mesh.renderer.pipeline)
-        encoder.setDepthStencilState(mesh.renderer.depth)
-        encoder.setVertexBuffer(mesh.buffer, offset: 32, index: 0)
-        joints.withUnsafeBytes { encoder.setVertexBytes($0.baseAddress!, length: $0.count, index: 1) }
-        func drawRange(_ first: Int, _ end: Int) {
-            encoder.drawIndexedPrimitives(type: .triangle, indexCount: end-first, indexType: .uint16,
-                indexBuffer: mesh.buffer, indexBufferOffset: mesh.indices + 2*first)
-        }
-        drawRange(0, performance.hat == "crown" ? mesh.crownEnd : mesh.bodyEnd)
-        if performance.hat == "bloom" { drawRange(mesh.crownEnd, mesh.bloomEnd) }
-        encoder.endEncoding()
+        mesh.encode(encoder, joints: joints, hat: performance.hat)
         commands.present(display)
         commands.commit()
         fallback.isHidden = true
@@ -277,7 +372,7 @@ struct AnimatedPiece: View {
 
     var body: some View {
         if reduced {
-            Image(uiImage: still).resizable().scaledToFit()
+            RigPoster(model: model, fallback: still).id(model)
         } else {
             RigView(model: model, still: still, performance: Performance(delay: delay, active: phase == .active))
                 .id(model)
@@ -286,27 +381,62 @@ struct AnimatedPiece: View {
     }
 }
 
-/// Questions supply a server-relative pose. A selected avatar or vote plays
-/// one short gesture on selection. All other list rows use the vector icon.
-struct LiveCategoryIcon: View {
+/// The rest pose is an ordinary SwiftUI image. Only the pressed row or an
+/// active question gets a Metal surface, for the duration of its movement.
+struct CategoryIcon: View {
     let category: String?
     var size: CGFloat = Layout.rowArt
+    var press: TopicPress?
     var progress: Double?
     @Environment(\.scenePhase) private var phase
     @Environment(\.accessibilityReduceMotion) private var reduced
 
     var body: some View {
-        if reduced {
-            CategoryIcon(category: category, size: size)
-        } else {
-            let id = CategoryArtwork.name(for: category)
-            RigView(model: .topic(id), still: nil, performance: Performance(
-                pose: progress, active: phase == .active))
-                .id(id)
-                .frame(width: size, height: size)
-                .accessibilityHidden(true)
-                .allowsHitTesting(false)
+        let model = RigModel.topic(CategoryArtwork.name(for: category))
+        let tap = press?.title == category ? press : nil
+        Group {
+            if reduced || phase != .active {
+                RigPoster(model: model)
+            } else if let progress {
+                let pose = press?.pose(for: category, intro: progress) ?? progress
+                RigView(model: model, still: nil, performance: Performance(pose: pose, active: true))
+            } else if let tap {
+                PressedTopicIcon(tap: tap, model: model).id(tap)
+            } else {
+                RigPoster(model: model)
+            }
         }
+        .id(model)
+        .frame(width: size, height: size)
+        .accessibilityHidden(true)
+        .allowsHitTesting(false)
+    }
+
+    @ViewBuilder fileprivate static func pose(_ model: RigModel, at progress: Double) -> some View {
+        if progress < 1 {
+            RigView(model: model, still: nil, performance: Performance(pose: progress, active: true))
+        } else {
+            RigPoster(model: model)
+        }
+    }
+}
+
+/// Poll only the short gesture that follows a button action. Reappearing rows
+/// sample the original press instant, so neither scrolling nor restoring replays it.
+private struct PressedTopicIcon: View {
+    let tap: TopicPress
+    let model: RigModel
+    @State private var frame = 0.0
+
+    var body: some View {
+        CategoryIcon.pose(model, at: max(frame, tap.progress()))
+            .task {
+                while !Task.isCancelled {
+                    frame = tap.progress()
+                    if frame >= 1 { return }
+                    do { try await Task.sleep(for: .milliseconds(32)) } catch { return }
+                }
+            }
     }
 }
 

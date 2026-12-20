@@ -127,9 +127,9 @@ struct DuelView: View {
         switch duel.action {
         case .pick:
             Text("Välj kategori för rond \(duel.round + 1)").font(.sectionHeading)
-            ForEach(duel.categoryChoices, id: \.self) { category in
+            CategorySection(items: duel.categoryChoices, category: \.self) { category, side in
                 Button {
-                    game.choose(.category(category)) {
+                    game.choose(category) {
                         let picked: Duel = try await game.api.post("duels/\(id)/category", ["category": category, "open": true])
                         try Task.checkCancellation()
                         self.duel = picked
@@ -139,8 +139,7 @@ struct DuelView: View {
                         }
                     }
                 } label: {
-                    HStack(spacing: Space.item) {
-                        CategoryIcon(category: category)
+                    CategoryRow(category: category, side: side) {
                         VStack(alignment: .leading, spacing: Space.detail) {
                             Text(category).font(.gameLabel(18))
                             if let record = profile?.categories.first(where: { $0.category == category }) {
@@ -149,9 +148,7 @@ struct DuelView: View {
                         }
                         Spacer(minLength: 0)
                         RowIndicator()
-                    }.multilineTextAlignment(.leading)
-                        .padding(.horizontal, Space.row).padding(.vertical, Space.item)
-                        .panel(radius: Layout.buttonRadius)
+                    }
                 }.accessibilityIdentifier("duel-category")
             }
         case .play:

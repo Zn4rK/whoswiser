@@ -9,6 +9,7 @@ struct RoomBallot: View {
     @Environment(Game.self) private var game
     @Environment(\.dismiss) private var dismiss
     @State private var selected: [String]
+    @State private var press: TopicPress?
     @State private var countText: String
     @State private var custom: Bool
     @State private var saving = false
@@ -85,6 +86,7 @@ struct RoomBallot: View {
                 ToolbarItem(placement: .confirmationAction) {
                     Button("Rensa") {
                         selected = []
+                        press = nil
                         countText = ""
                         custom = false
                         typing = false
@@ -158,6 +160,7 @@ struct RoomBallot: View {
         let disabled = !active && category != mixed && selected.count >= 3
         return Button {
             typing = false
+            press = TopicPress(category)
             if active { selected.removeAll { $0 == category } }
             else if category == mixed { selected = [mixed] }
             else {
@@ -167,11 +170,7 @@ struct RoomBallot: View {
         } label: {
             VStack(alignment: .leading, spacing: Space.compact) {
                 HStack {
-                    if active {
-                        LiveCategoryIcon(category: category)
-                    } else {
-                        CategoryIcon(category: category)
-                    }
+                    CategoryIcon(category: category, press: press)
                     Spacer()
                     if active {
                         Image(systemName: "checkmark.circle.fill").font(.system(size: 20))

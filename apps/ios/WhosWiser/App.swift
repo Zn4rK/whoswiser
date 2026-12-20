@@ -8,18 +8,7 @@ enum Screen: Hashable {
     case account(AccountIntent)
     case friends, chat(String, challenge: Bool)
     case duel(String), pool, profile, join(String), host, results(String)
-    case play(path: String, opponent: String?, opening: OpeningQuestion?)
-}
-
-enum Selection {
-    case set(String?), category(String)
-
-    var title: String {
-        switch self {
-        case .set(let name): name ?? "Blandat"
-        case .category(let name): name
-        }
-    }
+    case play(path: String, opponent: String?, opening: OpeningQuestion?, press: TopicPress?)
 }
 
 @MainActor @Observable
@@ -95,7 +84,7 @@ final class Game {
             return
         }
         let route = "pool/sets/\(id)"
-        choose(.set(ticket.category)) {
+        choose(ticket.category) {
             do {
                 let question: OpeningQuestion = try await self.api.post("\(route)/reveal")
                 try Task.checkCancellation()
@@ -125,7 +114,7 @@ final class Game {
         }
     }
     @ObservationIgnored private var selectionTask: Task<Void, Never>?
-    private(set) var selection: Selection?
+    private(set) var selection: TopicPress?
     var duelPreview: Duel?
     var pendingCode = ""
     var restoring = true
@@ -209,9 +198,9 @@ final class Game {
 
     /// Lock only the choice. Leaving this screen cancels its request and a
     /// late response can never move the player out of their new screen.
-    func choose(_ choice: Selection, _ job: @escaping @MainActor () async throws -> Void) {
+    func choose(_ choice: String?, _ job: @escaping @MainActor () async throws -> Void) {
         guard !busy, selection == nil else { return }
-        selection = choice
+        selection = TopicPress(choice)
         UIImpactFeedbackGenerator(style: .light).impactOccurred()
         selectionTask = Task {
             defer {
@@ -237,12 +226,12 @@ final class Game {
     }
 
     func finishSelection(path expected: String) {
-        guard case .play(let current, _, _) = path.last, current == expected else { return }
+        guard case .play(let current, _, _, _) = path.last, current == expected else { return }
         selection = nil
     }
 
     func startSet(_ category: String?) {
-        choose(.set(category)) {
+        choose(category) {
             var request: [String: Any] = ["open": true]
             request["category"] = category
             let plan: PoolNext = try await self.api.post("pool/next", request)
@@ -253,12 +242,13 @@ final class Game {
     }
 
     func play(path: String, opponent: String?, opening: OpeningQuestion?, from screens: [Screen]) {
-        // A push animation would cover the first half of a running introduction.
+        // NavigationStack may construct the destination after the preview has
+        // been dismissed. The route owns the original tap across that handoff.
+        let press = selection
+        let destination = Screen.play(path: path, opponent: opponent, opening: opening, press: press)
         var transition = Transaction()
-        transition.disablesAnimations = opening != nil || selection != nil
-        withTransaction(transition) {
-            self.path = screens + [.play(path: path, opponent: opponent, opening: opening)]
-        }
+        transition.disablesAnimations = opening != nil || press != nil
+        withTransaction(transition) { self.path = screens + [destination] }
     }
 }
 
@@ -307,10 +297,10 @@ struct WhosWiserApp: App {
                         else { AccountGate(intent: .join(code)) }
                     case .host: HostView()
                     case .results(let id): ResultsView(id: id)
-                    case .play(let path, let opponent, let opening):
+                    case .play(let path, let opponent, let opening, let press):
                         if !game.signedIn && path.hasPrefix("duels/") {
                             AccountGate(intent: .existing(String(path.dropFirst("duels/".count))))
-                        } else { PlayView(path: path, opponent: opponent, opening: opening) }
+                        } else { PlayView(path: path, opponent: opponent, opening: opening, press: press) }
                     }
                 }
             }
@@ -318,7 +308,7 @@ struct WhosWiserApp: App {
             .accessibilityHidden(game.selection != nil)
             .overlay {
                 if let selection = game.selection {
-                    CategoryPreview(title: selection.title, cancel: game.cancelSelection)
+                    CategoryPreview(press: selection, cancel: game.cancelSelection)
                 }
             }
             .environment(\.owlAccessory, game.accessory)

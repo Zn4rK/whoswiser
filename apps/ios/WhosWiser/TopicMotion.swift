@@ -59,6 +59,27 @@ struct RoomGrid {
     }
 }
 
+/// Created only by a successful button activation. Keeping the original instant
+/// through the preview lets the question catch up without replaying the gesture.
+struct TopicPress: Hashable {
+    let title: String
+    let start: ContinuousClock.Instant
+
+    init(_ category: String?, at instant: ContinuousClock.Instant = .now) {
+        title = category ?? "Blandat"
+        start = instant
+    }
+
+    func progress(at instant: ContinuousClock.Instant = .now) -> Double {
+        let age = start.duration(to: instant).components
+        return min(1, max(0, (Double(age.seconds) * 1_000 + Double(age.attoseconds) / 1e15) / 420))
+    }
+
+    func pose(for category: String?, intro: Double, at instant: ContinuousClock.Instant = .now) -> Double {
+        title == category ? max(intro, progress(at: instant)) : intro
+    }
+}
+
 /// One server-relative timeline. A resumed question jumps straight to its current frame.
 struct TopicMotion {
     private let elapsed: CGFloat

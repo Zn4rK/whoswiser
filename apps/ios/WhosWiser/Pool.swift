@@ -24,8 +24,8 @@ struct PoolView: View {
                         .padding(.trailing, Space.row)
                 }.padding(.vertical, Space.detail)
                 let categories = CategoryArtwork.orderedCategories(including: pool?.categories.compactMap(\.category) ?? [])
-                ForEach(categories, id: \.self) { category in
-                    shelf(category, counts: pool?.categories.first { $0.category == category })
+                CategorySection(items: categories, category: \.self) { category, side in
+                    shelf(category, counts: pool?.categories.first { $0.category == category }, side: side)
                         .accessibilityIdentifier("pool-\(CategoryArtwork.name(for: category))")
                 }
             }
@@ -45,14 +45,13 @@ struct PoolView: View {
         }
     }
 
-    private func shelf(_ category: String?, counts: Pool.Shelf?) -> some View {
+    private func shelf(_ category: String?, counts: Pool.Shelf?, side: CGFloat = 40) -> some View {
         let unavailable = pool != nil && (counts?.setsTotal ?? 0) == 0
         let complete = counts.map { $0.setsTotal > 0 && $0.setsPlayed >= $0.setsTotal } ?? false
         return Button { game.startSet(category) } label: {
             if let category {
-                HStack(spacing: Space.item) {
-                    CategoryIcon(category: category)
-                    Text(category).font(.gameLabel(18)).multilineTextAlignment(.leading)
+                CategoryRow(category: category, side: side) {
+                    Text(category).font(.gameLabel(18))
                         .frame(maxWidth: .infinity, alignment: .leading)
                     // Reserve the same trailing space before and after the network response.
                     Group {
@@ -66,11 +65,9 @@ struct PoolView: View {
                     .frame(width: 60, alignment: .trailing).lineLimit(1).minimumScaleFactor(0.8)
                     .font(.gameLabel(15)).foregroundStyle(Color.muted)
                 }
-                .padding(.horizontal, Space.row).padding(.vertical, Space.item)
-                .panel(radius: Layout.buttonRadius)
             } else {
                 HStack(spacing: Space.row) {
-                    GameIcon.trophy.art(72)
+                    CategoryIcon(category: nil, size: 72)
                     VStack(alignment: .leading, spacing: Space.detail) {
                         Text("Blandat").font(.heading(25)).tracking(-0.4)
                         Text("10 frågor från olika ämnen").font(.gameText(16))

@@ -289,7 +289,7 @@ enum GameIcon: String, Sendable {
                 if size >= 50 {
                     AnimatedPiece(model: .piece(self), still: image, delay: delay ?? (self == .trophy ? 0.15 : 0.5))
                 } else {
-                    Image(uiImage: image).resizable().scaledToFit()
+                    RigPoster(model: .piece(self), fallback: image).id(self)
                 }
             }
             .frame(width: size, height: size)
@@ -665,16 +665,44 @@ struct MarkView: View {
     }
 }
 
-/// Render the shared vector artwork in its original colors at every screen size.
-struct CategoryIcon: View {
-    let category: String?
-    var size: CGFloat = Layout.rowArt
+/// Shared by Mot alla, the profile and duel picks. Keep the etched line with
+/// the text column and make the entire row, including its padding, tappable.
+struct CategorySection<Item, Row: View>: View {
+    let items: [Item]
+    let category: KeyPath<Item, String>
+    @ViewBuilder let row: (Item, CGFloat) -> Row
+    @State private var compact = false
 
     var body: some View {
-        Image(CategoryArtwork.name(for: category))
-            .renderingMode(.original).resizable().scaledToFit()
-            .frame(width: size, height: size)
-            .accessibilityHidden(true)
+        let side: CGFloat = compact ? 36 : 40
+        VStack(spacing: 0) {
+            ForEach(items, id: category) { item in
+                if let first = items.first, first[keyPath: category] != item[keyPath: category] {
+                    Divider().padding(.leading, Space.row + side + Space.item).accessibilityHidden(true)
+                }
+                row(item, side)
+            }
+        }
+        .background(.white, in: RoundedRectangle(cornerRadius: 22, style: .continuous))
+        .onGeometryChange(for: Bool.self, of: { $0.size.width < 320 }) { compact = $0 }
+    }
+}
+
+struct CategoryRow<Content: View>: View {
+    let category: String
+    let side: CGFloat
+    @ViewBuilder let content: () -> Content
+
+    var body: some View {
+        HStack(spacing: Space.item) {
+            CategoryIcon(category: category, size: side)
+            content()
+        }
+        .multilineTextAlignment(.leading)
+        .padding(.horizontal, Space.row)
+        .padding(.vertical, side == 36 ? Space.item : 14)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .contentShape(Rectangle())
     }
 }
 
