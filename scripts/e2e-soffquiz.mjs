@@ -391,6 +391,9 @@ async function checkAwake(receiver) {
     window.standby = "asleep";
     window.events.standby();
   });
+  const sofa = receiver.locator(".sofa-roster .piece");
+  await sofa.locator("canvas").waitFor({ state: "hidden" });
+  await sofa.locator("img").waitFor({ state: "visible" });
   assert.equal(await receiver.evaluate(() => window.locks), 0);
   assert.equal(await receiver.locator(".sofa-aurora").evaluate((video) => video.paused), true);
   await checkBackdrop(receiver, false);
@@ -405,6 +408,7 @@ async function checkAwake(receiver) {
     window.events.visibility();
   });
   await active();
+  await sofa.locator("canvas").waitFor({ state: "visible" });
   assert.deepEqual(await receiver.evaluate(() => window.saver), [0, 1, 0]);
   await shot(receiver, "cast-awake");
 }
@@ -565,6 +569,12 @@ async function play(browser, client) {
   await mira.getByRole("textbox", { name: "Rumskod" }).waitFor();
   await mira.evaluate(() => document.fonts.ready);
   await shot(mira, "landing");
+  const models = [];
+  const trackModels = request => {
+    const path = new URL(request.url()).pathname;
+    if (path.endsWith(".bin")) models.push(path);
+  };
+  tv.on("request", trackModels);
   await tv.goto("/");
   await tv.getByRole("textbox", { name: "Rumskod" }).waitFor();
   await tv.evaluate(() => document.fonts.ready);
@@ -572,6 +582,7 @@ async function play(browser, client) {
   const owl = tv.locator(".owl");
   const gesture = tv.getByRole("button", { name: "Snurra på ugglan" });
   assert.equal(await gesture.count(), 0, "Reduced motion leaves a still owl");
+  assert.deepEqual(models, [], "Reduced motion skips all 3D downloads");
   const bounds = await owl.boundingBox();
   await tv.emulateMedia({ reducedMotion: "no-preference" });
   const canvas = owl.locator("canvas");
@@ -599,12 +610,38 @@ async function play(browser, client) {
   await tv.locator(".mode-list").scrollIntoViewIfNeeded();
   const moving = tv.locator(".mode-list .piece canvas");
   assert.equal(await moving.count(), 3);
-  await Promise.all((await moving.all()).map(el => el.waitFor({ state: "visible", timeout: 12500 })));
-  // An idle piece should use the crisp still, not a low-resolution canvas frame.
-  await moving.last().waitFor({ state: "hidden", timeout: 3500 });
+  await Promise.all((await moving.all()).map(async el => {
+    await el.waitFor({ state: "visible", timeout: 8000 });
+    await el.evaluate(async element => {
+      const gl = element.getContext("webgl");
+      if (!gl) throw new Error("Missing WebGL game piece");
+      // Check the pixels as well as draw calls. A permanently redrawn still
+      // and a hidden or empty buffer would both defeat the purpose.
+      const draw = gl.drawElements;
+      let drawn = 0;
+      gl.drawElements = function (...args) { drawn++; return draw.apply(this, args); };
+      const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
+      try {
+        const start = element.toDataURL();
+        const deadline = performance.now() + 12000;
+        do {
+          await pause(120);
+          if (performance.now() > deadline) throw new Error("Game piece never moved");
+        } while (!drawn || element.toDataURL() === start);
+        await pause(1800);
+        const rest = drawn;
+        await pause(240);
+        if (drawn !== rest) throw new Error("Game piece is redrawing at rest");
+      } finally { gl.drawElements = draw; }
+    });
+  }));
+  assert.equal(new Set(models).size, 4, "One mesh per character or game piece");
+  assert.equal(models.length, 4, "Repeated gestures reuse the downloaded meshes");
+  tv.off("request", trackModels);
   await tv.emulateMedia({ reducedMotion: "reduce" });
   await canvas.waitFor({ state: "hidden", timeout: 4000 });
   await tv.locator(".piece.playing").first().waitFor({ state: "detached" });
+  assert.equal(await tv.locator(".mode-list .piece img:visible").count(), 3);
   await tv.getByText("Utforska kategorierna").click();
   const counts = await tv.locator(".topics li span").allTextContents();
   assert.equal(counts.length, 24);

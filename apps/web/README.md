@@ -56,12 +56,11 @@ modules on each edge. Leave another control inset above and below it for text.
 
 ## Motion
 
-The [owl](src/ui/owl-rig.ts) renders the same joint-driven mesh as both
-native apps. The first visible owl loads the model once. Each WebGL canvas
-holds the last pose between gestures. Reduced motion and receivers without WebGL
-use a still. The [Piece component](src/ui/owl.tsx) draws the cushion, gloves
-and trophy from WebP sheets. Leaving the viewport, hiding the page or putting
-Cast on standby stops playback.
+The [WebGL renderer](src/ui/rig.ts) shares the owl, sofa, gloves and trophy
+meshes with both native apps. The first visible instance of each model loads
+its geometry once. Each canvas retains the last pose while resting. Leaving the
+viewport, hiding the page or putting Cast on standby stops playback. Reduced
+motion and receivers without WebGL use the static posters and skip model downloads.
 See [game art and animation](../../README.md#game-art-and-animation) for the
 source models, timing and render commands.
 

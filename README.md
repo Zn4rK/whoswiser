@@ -54,9 +54,17 @@ editing it, refresh the native image with `rsvg-convert -w 1850 brand/wordmark.s
 For the friends and code illustrations, edit `brand/friends.svg` and `brand/code.svg`,
 then run `sh scripts/render-game-art.sh`.
 
-The owl is a single 3D mesh with 16 joints. Android uses OpenGL ES, iOS uses
-Metal and browsers use WebGL. Each renderer interpolates the same joint
-transforms from [owl.bin](brand/owl.bin). The motions are wave, spin, peek,
+Android uses OpenGL ES, iOS uses Metal and browsers use WebGL. Each client
+interpolates joint transforms from the same four meshes on the device.
+
+| Model | Joints | Motion |
+| --- | ---: | --- |
+| [Owl](brand/owl.bin) | 16 | Head, face, wings, bow and feet |
+| [Sofa](brand/sofa.bin) | 2 | The small cushion jumps as the seat rebounds |
+| [Gloves](brand/duel.bin) | 5 | Two gloves and three impact marks |
+| [Trophy](brand/trophy.bin) | 7 | The cup rotates and the ribbons follow the handles |
+
+The owl's motions are wave, spin, peek,
 sleep, cheer, shy and worry. A tap spins the owl on the home screen. Wearable
 parts share the head joint. No animation images are needed for a new accessory.
 The renderer stops between movements. Reduced motion keeps a static pose.
@@ -67,7 +75,7 @@ The exporter [owl_rig.py](scripts/owl_rig.py) writes an OWL1 header, vertices,
 gesture. Keep the shader inputs and motion order in sync with all three clients.
 Use Python 3.11 with `bpy==4.5.3` to rebuild from [owl.py](scripts/owl.py).
 Run `node --test scripts/owl.test.mjs` to check the file layout, head attachments
-and camera bounds for all 252 poses. This check also runs during `npm test`.
+and camera bounds for all 360 poses. This check also runs during `npm test`.
 
 ```sh
 sh scripts/render-owl.sh /tmp/whoswiser-owl --rig-only
@@ -76,15 +84,19 @@ sh scripts/render-owl.sh /tmp/whoswiser-owl --rig-only
 Omit `--rig-only` to export the [Blender scene](brand/owl.blend),
 [GLB](brand/owl.glb) and fallback still as well. This requires `cwebp`.
 
-The cushion, gloves and trophy use independent WebP sheets. Each sheet holds
-36 frames at 192 × 192 pixels and plays for 1.5 seconds. To rebuild with
-FFmpeg and `cwebp` on PATH, run the commands below. Add `--only sofa`,
-`--only duel` or `--only trophy` to target a single piece.
+The other pieces play for 1.5 seconds and rest for seven seconds. Small native
+icons use static artwork. The [exporter](scripts/modes.py) builds the compact
+meshes, contact shading and 36 joint poses per model with no image rendering.
+The negative gloss values in the mesh distinguish fabric, leather and metal.
+Keep the shading in [GLSL](brand/owl.frag) and [Metal](apps/ios/WhosWiser/Owl.metal)
+in sync.
 
 ```sh
-python3 scripts/modes.py brand
-python3 scripts/modes.py brand --motion
+python3 scripts/modes.py brand --rig
 ```
+
+Add `--only sofa`, `--only duel` or `--only trophy` to target a single piece.
+Omit `--rig` to regenerate the fallback PNG and WebP posters using `cwebp`.
 
 ### Layout and type
 
