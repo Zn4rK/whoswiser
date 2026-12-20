@@ -1,4 +1,5 @@
 import { afterEach, expect, it, vi } from "vitest";
+import { playOwl } from "../src/ui/owl";
 import { makeRig, play, readMesh } from "../src/ui/rig";
 
 afterEach(() => {
@@ -55,11 +56,64 @@ it("keeps the poster without requesting geometry when WebGL is unavailable", asy
   expect(fetch).not.toHaveBeenCalled();
 });
 
-it("staggered gestures stop drawing between loops and cancel when hidden", () => {
+function mockFrames() {
   vi.useFakeTimers({ now: 0 });
   vi.stubGlobal("window", { setTimeout });
   vi.stubGlobal("requestAnimationFrame", (frame: FrameRequestCallback) => setTimeout(() => frame(Date.now()), 20));
   vi.stubGlobal("cancelAnimationFrame", clearTimeout);
+}
+
+it("ignores taps throughout one spin, then accepts a fresh tap as soon as the owl lands", () => {
+  mockFrames();
+  const draw = vi.fn();
+  const owl = playOwl(draw, true);
+  vi.advanceTimersByTime(20);
+  expect(draw).toHaveBeenLastCalledWith(0, "wave");
+  owl.spin();
+  owl.spin();
+  vi.advanceTimersByTime(600);
+  expect(draw).toHaveBeenLastCalledWith(.5, "spin");
+  owl.spin();
+  vi.advanceTimersByTime(560);
+  owl.spin();
+  vi.advanceTimersByTime(20);
+  expect(draw).toHaveBeenLastCalledWith(1, "spin");
+  expect(draw.mock.calls.filter(([t, pose]) => t === 0 && pose === "spin")).toHaveLength(1);
+  owl.spin();
+  vi.advanceTimersByTime(20);
+  expect(draw).toHaveBeenLastCalledWith(0, "spin");
+  owl.spin();
+  vi.advanceTimersByTime(1160);
+  expect(draw).toHaveBeenLastCalledWith(1, "spin");
+  const landed = draw.mock.calls.length;
+  vi.advanceTimersByTime(4400);
+  expect(draw).toHaveBeenCalledTimes(landed);
+  vi.advanceTimersByTime(20);
+  expect(draw).toHaveBeenLastCalledWith(0, "peek");
+  owl.stop();
+  expect(vi.getTimerCount()).toBe(0);
+});
+
+it("cancels the turn on hide and starts with a wave when visible again", () => {
+  mockFrames();
+  const draw = vi.fn();
+  const owl = playOwl(draw, true);
+  owl.spin();
+  vi.advanceTimersByTime(200);
+  owl.stop();
+  expect(vi.getTimerCount()).toBe(0);
+  const restored = playOwl(draw, true);
+  vi.advanceTimersByTime(20);
+  expect(draw).toHaveBeenLastCalledWith(0, "wave");
+  restored.spin();
+  vi.advanceTimersByTime(20);
+  expect(draw).toHaveBeenLastCalledWith(0, "spin");
+  restored.stop();
+  expect(vi.getTimerCount()).toBe(0);
+});
+
+it("staggered gestures stop drawing between loops and cancel when hidden", () => {
+  mockFrames();
   const draw = vi.fn();
   const stop = play(draw, [{ duration: 1500, delay: 350 }], 7000);
   vi.advanceTimersByTime(350);

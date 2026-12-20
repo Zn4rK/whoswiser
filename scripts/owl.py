@@ -348,6 +348,14 @@ if options.rig:
         ball("Petal",pin,(.2*sin(a),-.04,.2*cos(a)),(.119,.112,.175),petals,(0,360*j/7,0))
     ball("Flower centre",pin,(0,-.155,0),(.157,.083,.157),banana)
 
+def ease_in_out(t, start, end):
+    return .5 - .5*cos(pi * min(1., max(0., (t-start)/(end-start))))
+
+def beat_at(t, start, peak, end):
+    if t < peak:
+        return ease_in_out(t, start, peak)
+    return 1 - ease_in_out(t, peak, end)
+
 def pose(n):
     spin = 36 < n <= 72
     peek = 72 < n <= 108
@@ -359,12 +367,13 @@ def pose(n):
     u = sin(t*pi)**2
     sway = sin(4*pi*t)*u
     salute = sin(6*pi*t)*u
-    turn = (1 - cos(pi * min(1,max(0,(t-.15)/.70))))*.5 if spin else 0
-    body.location = (sway*.06,0,.012 + u*(.14 if spin else .105)+sway*.072)
-    body.rotation_euler = (radians(1+u*(7 if spin else -7)),radians(-8+12*u + 6*sway),
-                            radians(5 - 10*u + 8*sway) + 2*pi*turn)
+    body.scale = (1,1,1)
+    body.location = (sway*.06,0,.012 + u*.105+sway*.072)
+    body.rotation_euler = (radians(1-7*u),radians(-8+12*u + 6*sway),
+                            radians(5 - 10*u + 8*sway))
     head.rotation_euler = (radians(2+9*sway),radians(-6+u*4-12*sway),
                            radians(-3+u*10-8*sway))
+    bow.location.z = -.252
     bow.rotation_euler.y = radians(sway*16)
     if peek:
         # Glance at the play button to the left, dip, blink, and return.
@@ -380,6 +389,36 @@ def pose(n):
     duck = ease if sleep else u
     rapid = sin(8*pi*t)*u
     bill.scale=(1,1,1)
+    if spin:
+        # Wind up in the opposite direction. Turn in the air, brake with
+        # both wings, then bounce back onto one foot. A slight retreat at
+        # the apex keeps the tips of the crown inside the square camera.
+        load = beat_at(t, 0, .14, .26)
+        flight = max(0., 1-((t-.415)/.266)**2)
+        turn = ease_in_out(t, .14, .685)
+        landing = beat_at(t, .58, .69, .81)
+        bounce = beat_at(t, .695, .825, 1)
+        tuck = beat_at(t, .245, .433, .598)
+        launch = beat_at(t, .115, .265, .397)
+        brake = beat_at(t, .439, .595, .717)
+        settle = beat_at(t, .65, .76, .9)
+        squash = .123*load + .143*landing
+        body.scale = (1+.025*load-.07*flight, 1-.07*flight, 1-squash-.094*flight)
+        body.location = (-.11*load+.11*launch-.075*brake,0,
+                         .012-.237*load+.502*flight-.216*landing+.118*bounce)
+        yaw = 360*turn - 32*beat_at(t,0,.14,.42) + 23*beat_at(t,.418,.662,.83) - 6*bounce
+        body.rotation_euler = (radians(1+11*load-14*launch+7*landing),
+                               radians(-8+19*load+23*launch-15*tuck-9*brake+15*landing-5*bounce),
+                               radians(5+yaw))
+        # The gaze leads the shoulders into the turn. Bow and toes follow
+        # through a little later, even after the body touches down.
+        head.rotation_euler = (radians(2+2*load-8*launch+3*landing-3*bounce),
+                               radians(-6+10*load+6*launch+13*tuck-7*brake+11*settle),
+                               radians(-3+12*load+20*launch-14*tuck+21*brake-17*landing))
+        bow.location.z -= .082*(load+landing)
+        bow.rotation_euler.y = radians(16*load-30*launch+29*brake-18*settle+6*bounce)
+        bill.scale=(1,1,1-.6*load+.11*brake-.27*landing)
+        plant = ease_in_out(t,0,.165) - ease_in_out(t,.688,.824)
     if sleep or shy:
         body.location=(.06*duck,0,.012-.105*duck+.028*sway)
         body.rotation_euler=(radians(1-5*duck),radians(-8+8*duck),radians(5-10*duck))
@@ -406,14 +445,25 @@ def pose(n):
         fan = u if cheer else 0
         wings[i].location = (side*(.677+.151*fan),.058,-.227+.208*fan)
         wings[i].rotation_euler = (radians(2-15*sway),
-            radians(-side*(14 + (23 if i else -17) + (u*6+23*salute if spin else
-                (18*u + 19*salute if i else -u*9-11*salute)))),radians(-side*(12+sway*19)))
+            radians(-side*(14 + (23 if i else -17) +
+                (18*u + 19*salute if i else -u*9-11*salute))),radians(-side*(12+sway*19)))
         feet[i].rotation_euler = (radians((-7 if i else -152) + u*(-95 if i else 125)+16*sway),
                                   radians(-side*(17+6*sway)), radians(side*10 + (1-i)*18*(1-u)))
-        when = .75 if spin or i else .42
-        blink = max(0,1-abs(t-when)/(.067 if spin or i else .1))
-        if not spin and i==1:
-            blink*=.05
+        blink = .05*max(0,1-abs(t-.75)/.067) if i else max(0,1-abs(t-.42)/.1)
+        if spin:
+            fan = launch+brake
+            rest = 37 if i else -3
+            reach = (1-load)*(1-tuck)*(1-fan)*(1-landing)*(1-bounce)
+            lift = rest*reach - 44*load + 44*launch - 48*tuck + 34*brake - 27*landing
+            wings[i].location = (side*(.677+.122*fan),.058,-.227+.165*fan)
+            wings[i].rotation_euler = (radians(2+12*load-17*fan),
+                radians(-side*(lift+(48 if i else 18)*bounce)),
+                radians(-side*(12+26*load+40*tuck+12*landing)-13*launch))
+            feet[i].rotation_euler.x = radians(-7+11*plant-135*flight if i else -152+130*plant+28*flight)
+            feet[i].rotation_euler.z = radians(side*(10+25*flight)+(1-i)*18)
+            blink = beat_at(t,.073,.14,.196)
+            if not i:
+                blink += beat_at(t,.687,.786,.881)
         if peek:
             wings[i].rotation_euler = (radians(2-5*beat),
                 radians(-side*((37 if i else -3)+13*sway)), radians(-side*(12+4*u)))

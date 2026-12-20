@@ -58,6 +58,29 @@ for (const [model, joints] of Object.entries(models)) {
 
   if (model === "owl") {
     const stride = bones * 16;
+    test("the spin winds up, makes one airborne turn and rebounds after landing", () => {
+      const start = gestures.indexOf("spin") * length * stride;
+      const height = [], angle = [0];
+      for (let frame = 0; frame < length; frame++) {
+        const i = start + frame * stride;
+        height.push(matrices[i + 14] - matrices[start + 14]);
+        if (!frame) continue;
+        // Measure the signed turn from consecutive body X axes. The first
+        // and last transforms alone cannot distinguish a turn from standing still.
+        const x = matrices[i - stride], y = matrices[i - stride + 1];
+        const dx = matrices[i], dy = matrices[i + 1];
+        const step = Math.atan2(x * dy - y * dx, x * dx + y * dy);
+        assert.ok(Math.abs(step) < Math.PI / 4, "Too much rotation between samples");
+        angle.push(angle[frame - 1] + step);
+      }
+      const peak = height.indexOf(Math.max(...height));
+      const low = Math.min(...height.slice(peak));
+      assert.ok(Math.min(...angle.slice(0, peak)) < -.25);
+      assert.ok(Math.min(...height.slice(0, peak)) < -.1 && height[peak] > .35);
+      assert.ok(Math.abs(angle[peak] - Math.PI) < .7 && Math.abs(angle.at(-1) - 2 * Math.PI) < .01);
+      assert.ok(low < -.1 && Math.max(...height.slice(height.indexOf(low, peak))) > .05);
+    });
+
     test("owl gestures start at rest and return there unless sleeping", () => {
       const rest = matrices.subarray(0, stride);
       gestures.forEach((name, clip) => {

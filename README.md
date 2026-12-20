@@ -68,7 +68,9 @@ interpolates joint transforms from the same 32 meshes on the device.
 | [Topics](brand/topics) | 1–5 | Each of the 24 categories, mixed and unknown has its own gesture |
 
 The [owl](screens/native/owl.png) can wave, spin, peek, sleep, cheer, look shy
-or worry. Tap the owl on the home screen to spin it. When it peeks, the pupils
+or worry. Tap the owl on the home screen to make it spring up, turn and wink.
+The spin takes 1.16 seconds. Taps during the jump are ignored until the owl
+settles back into its starting pose. When it peeks, the pupils
 turn toward Play. As it blinks, the eyes slip behind the face and the lids take
 over. The exporter bakes shadows separately for each joint so the open eyes
 leave no shadows behind. The crown and flower follow the head joint.

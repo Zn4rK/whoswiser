@@ -96,24 +96,45 @@ export function Piece({ clip, src, delay = 150 }: {
   </span>;
 }
 
+// A tap can interrupt any idle gesture. Another spin must wait until the
+// landing has actually been drawn, even when the browser drops frames.
+export function playOwl(draw: Rig["draw"], interactive: boolean) {
+  const idle: Motion[] = [{ pose: "peek", duration: 1720, delay: 4400 }];
+  if (interactive) idle.push({ pose: "sleep", duration: 2450, delay: 14000 });
+  let stop = play(draw, [{ pose: "wave", duration: 1870 }, ...idle]);
+  let spinning = false;
+  return {
+    spin() {
+      if (!interactive || spinning) return;
+      spinning = true;
+      stop();
+      stop = play((progress, pose) => {
+        draw(progress, pose);
+        if (pose === "spin" && progress === 1) spinning = false;
+      }, [{ pose: "spin", duration: 1160 }, ...idle]);
+    },
+    stop: () => stop(),
+  };
+}
+
 export function Owl({ interactive = false, reaction }: { interactive?: boolean; reaction?: Pose }) {
   const { canvas, visible, rig } = useRig("owl");
-  const [turn, setTurn] = useState(0);
+  const spin = useRef<(() => void) | null>(null);
   useEffect(() => {
     if (!rig) return;
     if (reaction) return play(rig.draw, [{ pose: reaction, duration: reaction === "worry" ? 3500 : 1450 }]);
-    const motions: Motion[] = [
-      { pose: turn ? "spin" : "wave", duration: 1870 },
-      { pose: "peek", duration: 1720, delay: 4400 },
-    ];
-    if (interactive) motions.push({ pose: "sleep", duration: 2450, delay: 14000 });
-    return play(rig.draw, motions);
-  }, [rig, turn, reaction, interactive]);
+    const owl = playOwl(rig.draw, interactive);
+    spin.current = owl.spin;
+    return () => {
+      spin.current = null;
+      owl.stop();
+    };
+  }, [rig, reaction, interactive]);
   const size = reaction && reaction !== "cheer" ? 144 : 512;
   return <span className={rig ? "owl playing" : "owl"} data-visible={visible} data-reaction={reaction}>
     <img src={still} alt="" draggable={false} />
     <canvas ref={canvas} width={size} height={size} aria-hidden="true" />
-    {interactive && rig && <button type="button" aria-label="Snurra på ugglan" onClick={() => setTurn(n => n+1)} />}
+    {interactive && !reaction && rig && <button type="button" aria-label="Snurra på ugglan" onClick={() => spin.current?.()} />}
     {!reaction && <><i/><i/><i/></>}
   </span>;
 }
