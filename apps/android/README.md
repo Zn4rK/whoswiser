@@ -103,7 +103,7 @@ Appen skapar och återupptar rum via HTTP. När spelledaren visar rummet använd
 
 Anslutningen hålls öppen genom resultatvisning och omspel. När en gäst lämnar försvinner namnet från listan även efter sista frågan. I en stilla lobby och på resultatskärmen skickas inga återkommande anrop. Sena uppdateringar från tidigare omgångar ignoreras. Anslutningen stängs när appen går till bakgrunden eller värden lämnar rummet.
 
-Vid anslutningsfel hämtar appen en ögonblicksbild via HTTP per misslyckat försök och väntar 2, 4, 8, 16 och därefter 32 sekunder före återanslutning. Det går att styra quizet via HTTP under avbrottet. Om ett skickat kommando saknar bekräftelse hämtas rumsläget på nytt innan värden kan kontrollera vilken fråga som är aktiv.
+Vid anslutningsfel hämtar appen en ögonblicksbild via HTTP per misslyckat försök och väntar 250 ms före första återanslutningen. Efter upprepade fel väntar den 2, 4, 8, 16 och därefter 32 sekunder. Det går att styra quizet via HTTP under avbrottet. Om ett skickat kommando saknar bekräftelse hämtas rumsläget på nytt innan värden kan kontrollera vilken fråga som är aktiv.
 
 ## Snabba svar i dueller och Mot alla
 

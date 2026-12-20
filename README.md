@@ -96,7 +96,8 @@ For Vite hot reload, run `npm run dev` in another terminal. Soffquiz requires th
 
 [![Example TV question](screens/native/tv-question.png)](screens/native/tv.png)
 
-[Lobby vote](screens/native/vote.png) · [Player answers on TV](screens/native/tv-answers.png)
+[Lobby vote](screens/native/vote.png) · [Player answers on TV](screens/native/tv-answers.png) ·
+[Android host](screens/native/android-sofa.png) · [iOS host](screens/native/ios-sofa.png)
 
 ### Manage the room
 
@@ -230,7 +231,7 @@ SOFFQUIZ_IDLE_MS=15000 node scripts/e2e-soffquiz.mjs
 ```
 
 The Soffquiz test checks the app handoff and room entry, decodes the rendered QR code, votes for seven questions,
-reloads one guest and starts another game on the same connections. It checks scores, facts, traffic,
+reloads one guest and starts another game on the same connections. It measures the median time from a click to the local answer lock and the server verdict in the DOM. It checks scores, facts, traffic,
 text fit and mute controls. It cancels a round, checks the category in a mixed game,
 stops Cast mid-question, checks the TV releases its socket and wake lock, and completes
 the quiz on the phones. It also checks departures, rejoining and removal. The script runs two guests, a TV and a Cast receiver in Chrome. It simulates the native
