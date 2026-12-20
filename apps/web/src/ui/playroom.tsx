@@ -1,4 +1,4 @@
-import { mascot } from "./brand";
+import { Owl } from "./owl";
 import { svg } from "./dom";
 import sofa from "../../../../brand/sofa.webp";
 import duel from "../../../../brand/duel.webp";
@@ -15,9 +15,9 @@ export function ModeArt({ mode }: { mode: keyof typeof art }) {
 }
 
 // The same folded paper as a live question, with two mode cards behind it.
-export function Playroom() {
-  return <div className="playroom" aria-hidden="true">
-    <svg viewBox="0 0 560 480" fill="none" stroke="var(--colors-rim)" strokeWidth="2" strokeLinejoin="round">
+export function Playroom({ interactive = false }: { interactive?: boolean }) {
+  return <div className="playroom">
+    <svg aria-hidden="true" viewBox="0 0 560 480" fill="none" stroke="var(--colors-rim)" strokeWidth="2" strokeLinejoin="round">
       <rect x="76" y="79" width="298" height="350" rx="36" transform="rotate(-17 220 278)" fill="var(--colors-lagoon)"/>
       <rect x="193" y="82" width="298" height="346" rx="36" transform="rotate(16 342 278)" fill="var(--colors-butter)"/>
       <g transform="rotate(-4 280 245)">
@@ -30,6 +30,6 @@ export function Playroom() {
         </g>
       </g>
     </svg>
-    {mascot()}
+    <Owl interactive={interactive} />
   </div>;
 }

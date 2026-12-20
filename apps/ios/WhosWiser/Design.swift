@@ -1,4 +1,5 @@
 import SwiftUI
+import ImageIO
 
 /// Spacing follows the same rhythm as Android. Keep page, card and section
 /// separate so one can change without altering the others.
@@ -453,10 +454,63 @@ struct RetryView: View {
 }
 
 struct Owl: View {
+    var interactive = false
+    @Environment(\.scenePhase) private var phase
+    @Environment(\.accessibilityReduceMotion) private var reduced
+    @State private var clip: Clip? = .wave
+    @State private var frame: UIImage?
+
+    private enum Clip: String { case wave, spin }
+    private var playing: Clip? { phase == .active && !reduced ? clip : nil }
+
     var body: some View {
-        Image(uiImage: Artwork.owl ?? UIImage(systemName: "bird.fill")!)
-            .resizable().scaledToFit().accessibilityHidden(true)
-            .arrive()
+        Group {
+            if interactive && !reduced {
+                Button { clip = .spin } label: { artwork }
+                    .buttonStyle(.plain)
+                    .accessibilityLabel("Snurra på ugglan")
+                    .accessibilityIdentifier("owl-spin")
+            } else {
+                artwork.accessibilityHidden(true)
+            }
+        }
+        .arrive()
+        .task(id: playing) {
+            guard let playing else { return }
+            await play(playing)
+            if !Task.isCancelled { clip = nil; frame = nil }
+        }
+        .onChange(of: playing) { if playing == nil { frame = nil; clip = nil } }
+        .onDisappear { frame = nil; clip = .wave }
+    }
+
+    private var artwork: some View {
+        Image(uiImage: frame ?? Artwork.owl ?? UIImage(systemName: "bird.fill")!)
+            .renderingMode(.original).resizable().scaledToFit()
+    }
+
+    private func play(_ clip: Clip) async {
+        guard let url = Bundle.main.url(forResource: "owl_\(clip.rawValue)", withExtension: "webp"),
+              let sheet = await Self.decode(url), !Task.isCancelled else { return }
+        // Hold one sheet only during playback. Absolute deadlines keep the
+        // 36 frames on the same two-second timeline even on a busy screen.
+        let start = ContinuousClock.now
+        for index in 0..<36 {
+            let rect = CGRect(x: (index % 6) * 320, y: (index / 6) * 320, width: 320, height: 320)
+            guard !Task.isCancelled, let cell = sheet.cropping(to: rect) else { return }
+            frame = UIImage(cgImage: cell)
+            let end = start.advanced(by: .seconds(Double(index + 1) / 18))
+            do { try await Task.sleep(until: end, clock: .continuous) }
+            catch { return }
+        }
+    }
+
+    private nonisolated static func decode(_ url: URL) async -> CGImage? {
+        guard let source = CGImageSourceCreateWithURL(url as CFURL, nil),
+              let image = CGImageSourceCreateImageAtIndex(source, 0,
+                  [kCGImageSourceShouldCacheImmediately: true] as CFDictionary),
+              image.width == 1920, image.height == 1920 else { return nil }
+        return image
     }
 }
 

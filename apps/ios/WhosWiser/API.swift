@@ -124,6 +124,24 @@ struct API {
         try socket("rooms/\(code)/ws")
     }
 
+    // Keep recovery well within the timer. These operations are safe to retry.
+    func roomSnapshot(_ code: String) async throws -> Room {
+        try await roomRequest("rooms/\(code)", body: nil)
+    }
+
+    func send(_ move: RoomMove) async throws -> Room {
+        try await roomRequest("rooms/\(move.code)/\(move.action)",
+                              body: JSONSerialization.data(withJSONObject: move.fields))
+    }
+
+    private func roomRequest(_ path: String, body: Data?) async throws -> Room {
+        var request = makeRequest(path, body: body)
+        request.timeoutInterval = 4
+        let (data, response) = try await URLSession.shared.data(for: request)
+        if let status = (response as? HTTPURLResponse)?.statusCode, status >= 500 { throw Failure("network") }
+        return try decode(data, response)
+    }
+
     func friendsSocket() throws -> URLSessionWebSocketTask { try socket("friends/ws") }
 
     private func socket(_ path: String) throws -> URLSessionWebSocketTask {

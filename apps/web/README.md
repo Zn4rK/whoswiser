@@ -78,7 +78,12 @@ test guests. See [the full guide](../../README.md) for native hosting and deploy
   Run `npm run styles -w @whoswiser/web` to regenerate after editing styles during development.
   Development startup, tests, type checking and production builds run it automatically.
 - `src/room/connection.ts` maintains one WebSocket per screen and reconciles unconfirmed
-  actions against the next snapshot. Healthy idle connections have no periodic polling.
+  actions against the next snapshot. After five seconds away or a network change,
+  the browser reconnects and restores the same seat. For shorter absences it checks
+  the existing connection once. Healthy idle connections have no periodic polling.
+- `src/ui/owl.tsx` plays the greeting once, then loads the spin when a visitor
+  activates the owl on the home page. Reduced motion uses a still. Both page
+  visibility and Cast standby stop playback.
 - After a question closes, each player gets a name tag under the answer they picked.
   The phone wraps full names and highlights the current player. The TV displays one
   row per answer and cycles the rows locally every 2.6 seconds if they overflow.

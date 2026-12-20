@@ -185,7 +185,14 @@ final class SmokeTests: XCTestCase {
             let snapshot = try JSONSerialization.jsonObject(with: data) as? [String: Any]
             return (snapshot?["question"] as? [String: Any])?["category"] as? String
         }
+        // A guest arrives while the host socket is suspended. The very first
+        // foreground snapshot must contain them without reopening the room.
+        XCUIDevice.shared.press(.home)
         try await guest("join", ["name": "Nils"])
+        app.activate()
+        let resumed = XCTNSPredicateExpectation(predicate: NSPredicate(format: "value == 'Ansluten'"), object: room)
+        await fulfillment(of: [resumed], timeout: 8)
+        XCTAssertEqual(room.label, "Rum \(code)")
         XCTAssertTrue(app.staticTexts["Nils"].waitForExistence(timeout: 8))
         button("room-edit-name").tap()
         let name = app.textFields["room-name-field"].firstMatch

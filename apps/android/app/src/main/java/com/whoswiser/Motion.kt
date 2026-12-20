@@ -1,11 +1,12 @@
 package com.whoswiser
 
 import android.animation.ValueAnimator
+import android.graphics.BitmapFactory
 import androidx.compose.animation.core.*
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
-import androidx.compose.ui.res.painterResource
-import androidx.compose.ui.unit.Dp
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -16,9 +17,23 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.*
 import androidx.compose.ui.graphics.drawscope.rotate
 import androidx.compose.ui.graphics.drawscope.translate
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LocalLifecycleOwner
+import androidx.lifecycle.repeatOnLifecycle
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 import kotlin.math.PI
 import kotlin.math.cos
+import kotlin.math.roundToInt
 import kotlin.math.sin
 
 /** Local screen mirroring only. The brushes are cached, and only the background
@@ -72,30 +87,60 @@ internal fun Modifier.arrive(stagger: Int = 0): Modifier {
     }
 }
 
-/** One welcome gesture, shared by the mascot and its stars. Never loop while the player reads. */
+/** 36 renders in a 6×6 WebP. Keep only the still at rest, including while backgrounded. */
 @Composable
-internal fun Owl(side: Dp, modifier: Modifier = Modifier) {
+internal fun Owl(side: Dp, modifier: Modifier = Modifier, interactive: Boolean = false) {
+    val resources = LocalContext.current.resources
+    val owner = LocalLifecycleOwner.current
+    val enabled = ValueAnimator.areAnimatorsEnabled()
     var greeted by rememberSaveable { mutableStateOf(false) }
-    val wave = remember { Animatable(if (greeted || !ValueAnimator.areAnimatorsEnabled()) 1f else 0f) }
-    LaunchedEffect(Unit) {
-        if (wave.value == 0f) {
-            greeted = true
-            wave.animateTo(1f, tween(660, easing = LinearEasing))
+    var gesture by remember { mutableStateOf(if (greeted || !enabled) null else R.drawable.owl_wave) }
+    var frames by remember { mutableStateOf<ImageBitmap?>(null) }
+    var frame by remember { mutableIntStateOf(0) }
+    val requested = gesture
+    if (enabled && requested != null) {
+        LaunchedEffect(owner, requested) {
+            owner.lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
+                if (requested != gesture) return@repeatOnLifecycle
+                greeted = true
+                try {
+                    frames = withContext(Dispatchers.IO) {
+                        BitmapFactory.decodeResource(resources, requested)?.asImageBitmap()?.apply { prepareToDraw() }
+                    } ?: return@repeatOnLifecycle
+                    animate(0f, 36f, animationSpec = tween(2_000, easing = LinearEasing)) { value, _ ->
+                        frame = value.toInt().coerceAtMost(35)
+                    }
+                } finally {
+                    frames = null
+                    frame = 0
+                    if (gesture == requested) gesture = null
+                }
+            }
         }
     }
+    val tap = if (interactive && enabled) Modifier.clickable(
+        interactionSource = remember { MutableInteractionSource() }, indication = null,
+        role = Role.Button, onClickLabel = "Snurra",
+        onClick = { gesture = R.drawable.owl_spin },
+    ).semantics { contentDescription = "Ugglan" } else Modifier
+
     fun Modifier.glint(delay: Float) = graphicsLayer {
-        val t = ((wave.value - delay) / .55f).coerceIn(0f, 1f)
+        val t = ((frame / 35f - delay) / .55f).coerceIn(0f, 1f)
         val accent = sin(PI * t).toFloat()
         rotationZ = 18f * accent
         scaleX = 1f + .18f * accent
         scaleY = scaleX
     }
-    Box(modifier.size(side), contentAlignment = Alignment.Center) {
-        Image(painterResource(R.drawable.owl), null, Modifier.fillMaxSize(.93f).graphicsLayer {
-            val t = wave.value
-            translationY = -5.dp.toPx() * sin(PI * t).toFloat()
-            rotationZ = -3f * sin(2 * PI * t).toFloat()
-        })
+    Box(modifier.size(side).then(tap), contentAlignment = Alignment.Center) {
+        val area = Modifier.fillMaxSize(.93f)
+        val still = painterResource(R.drawable.owl)
+        val sheet = frames
+        if (sheet == null) Image(still, null, area)
+        else Canvas(area) {
+            val cell = sheet.width / 6
+            drawImage(sheet, srcOffset = IntOffset(frame % 6 * cell, frame / 6 * cell),
+                srcSize = IntSize(cell, cell), dstSize = IntSize(size.width.roundToInt(), size.height.roundToInt()))
+        }
         Symbol(Emblem.Spark, 22, Color(0xFFFFB715), Modifier.align(Alignment.TopStart)
             .offset(side * .06f, side * .14f).glint(.10f))
         Symbol(Emblem.Spark, 15, Sun, Modifier.align(Alignment.BottomEnd)

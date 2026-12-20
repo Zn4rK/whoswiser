@@ -50,7 +50,9 @@ Kör den lokala utvecklingsservern med `npm run dev:worker`. För varje emulator
 
 Appen använder Familjen Grotesk. `QuizType` i `Typography.kt` anger vikt 400 för brödtext och chatt, 450 för svarsalternativ, 500 för etiketter och kategorier, 550 för frågor och 600 för ämnen, rubriker och knappar. På mobilen är frågan 22–24 sp och svaren 18 sp. I helskärm används samma roller med storlek anpassad för tv. Nunito används för välkomstrubriken på startskärmen, frågeräknarens aktuella nummer, klockan och stora resultat. Apple och Google har kvar sina egna knappstilar.
 
-Från 0.6.7 får kort och knappar en 1,5 dp bred kontur. Vita kort har en lavendelfärgad kant och färgade kort har en halvgenomskinlig lila kant. Spellägen, Vänner och Ange duellkod använder samma illustrationsstil som kategorierna. I `Motion.kt` rör sig ugglan kort när vyn öppnas. Vanliga sidbyten flyttar innehållet högst 8 dp.
+Från 0.6.7 får kort och knappar en 1,5 dp bred kontur. Vita kort har en lavendelfärgad kant och färgade kort har en halvgenomskinlig lila kant. Spellägen, Vänner och Ange duellkod använder samma illustrationsstil som kategorierna. Vanliga sidbyten flyttar innehållet högst 8 dp.
+
+Ugglan vinkar en gång när vyn öppnas. Tryck på den på välkomstskärmen eller startsidan för att få den att snurra. `Motion.kt` läser in en WebP med 36 bilder av 3D-modellen i bakgrunden och spelar upp dem under två sekunder. När rörelsen är klar eller appen pausas släpper den bildserien och visar stillbilden.
 
 Vid skärmspegling rör sig mjuka färgfält längs kanterna i en 20-sekundersslinga. De ritas på telefonen och stängs av när systemets animationer är avstängda. Vanliga vyer har en enfärgad elfenbensvit bakgrund (`#FFF9EF`), violett accent (`#6540E8`) och mörk text (`#251941`). Statusfältet och navigeringsfältet använder mörka ikoner även när telefonen har mörkt tema. `QuestionPaper.kt` ritar frågekortets vikta hörn och kontur bakom rubriken så att ämnet kan röra sig fritt. Kategorierna växlar mellan persika, lavendel, mint och smörgult i ordningen från `questions/taxonomy.json`.
 
@@ -129,7 +131,9 @@ Appen skapar och återupptar rum via HTTP. När spelledaren visar rummet använd
 
 Anslutningen hålls öppen genom resultatvisning och omspel. När en gäst lämnar försvinner namnet från listan även efter sista frågan. I en stilla lobby och på resultatskärmen skickas inga återkommande anrop. Sena uppdateringar från tidigare omgångar ignoreras. Anslutningen stängs när appen går till bakgrunden eller värden lämnar rummet.
 
-Vid anslutningsfel hämtar appen en ögonblicksbild via HTTP per misslyckat försök och väntar 250 ms före första återanslutningen. Efter upprepade fel väntar den 2, 4, 8, 16 och därefter 32 sekunder. Det går att styra quizet via HTTP under avbrottet. Om ett skickat kommando saknar bekräftelse hämtas rumsläget på nytt innan värden kan kontrollera vilken fråga som är aktiv.
+När appen blir aktiv igen eller telefonen byter nät ansluter den direkt och hämtar aktuellt rumsläge. Vid ett avbrott försöker den igen efter 250 ms och därefter efter 2, 4, 8, 16 och som mest 32 sekunder. Om en ny WebSocket inte kan öppnas används HTTP för att hämta rumsläget. Det går att styra quizet via HTTP under avbrottet.
+
+Om bekräftelsen av ett svar eller en ny fråga uteblir väntar appen på ett färskt rumsläge i upp till fyra sekunder. Den gör högst ett nytt försök via HTTP om samma omgång och fråga fortfarande är aktiva och kommandot fortfarande behövs. Servern kontrollerar omgång och frågenummer. Andra åtgärder, som att ta bort en spelare eller avbryta spelet, upprepas aldrig automatiskt.
 
 ## Snabba svar i dueller och Mot alla
 

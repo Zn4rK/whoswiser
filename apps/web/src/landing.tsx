@@ -155,7 +155,7 @@ export function Landing({ invite, invalid, offline, formerHost }: LandingProps) 
           <JoinRoom/>
           <a className="how" href="#guide">{phoneIcon}{formerHost ? "Du startar rum i appen. Så gör du" : "Vill du vara värd? Starta i appen"} {arrow}</a>
         </div>
-        <Playroom/>
+        <Playroom interactive />
       </section>
     </div>
     <GameInfo/>

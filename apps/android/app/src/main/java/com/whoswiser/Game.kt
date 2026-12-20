@@ -587,7 +587,7 @@ class Game(app: Application) : AndroidViewModel(app) {
         else perform { show(Screen.Result(api.call("${page.route}/result"))) }
     }
 
-    private var live: RoomSocket? = null
+    private var roomConnection: RoomConnection? = null
 
     private fun host(room: Room) {
         // A slower fallback request can finish after a newer server push.
@@ -602,43 +602,30 @@ class Game(app: Application) : AndroidViewModel(app) {
 
     private fun hosting(code: String) = (screen as? Screen.Host)?.room?.code == code
 
+    fun roomNetworkChanged() { roomConnection?.reconnect() }
+
     suspend fun watchRoom(code: String) {
-        var failures = 0
-        while (hosting(code)) {
-            val stream = RoomSocket(api.origin, code, api.token ?: return)
-            val started = SystemClock.elapsedRealtime()
-            try {
-                stream.watch { room ->
-                    if (hosting(code)) {
-                        live = stream
-                        host(room)
-                    }
-                }
-                return
-            } catch (e: Exception) {
-                if (e !is IOException && e !is SerializationException) throw e
-            } finally {
-                if (live === stream) live = null
+        val token = api.token ?: return
+        val path = "rooms/$code"
+        val link = RoomConnection(
+            open = { RoomSocket(api.origin, code, token) },
+            read = { api.call(path) },
+            post = { action, body -> api.call("$path/$action", body) },
+            current = { (screen as? Screen.Host)?.takeIf { it.room.code == code } },
+            accept = { if (hosting(code) && it.code == code) host(it) },
+            interrupted = { if (hosting(code)) disconnected = true },
+        )
+        roomConnection = link
+        try {
+            link.watch()
+        } catch (e: ApiError) {
+            if (hosting(code)) {
+                api.room = null
+                show(Screen.Home)
+                error = if (e.code == "not_found") "Rummet har stängts." else e.message
             }
-            if (!hosting(code)) return
-            // One fallback snapshot per failed connection. Repeated short-lived
-            // connections keep backing off even if they managed one good frame.
-            if (SystemClock.elapsedRealtime() - started > 30_000L) failures = 0
-            try {
-                val snapshot = api.call<Room>("rooms/$code")
-                if (hosting(code)) host(snapshot)
-            } catch (e: Exception) {
-                if (e !is IOException && e !is SerializationException) throw e
-                if (!hosting(code)) return
-                if (e is ApiError && e.code == "not_found") {
-                    api.room = null
-                    show(Screen.Home)
-                    error = "Rummet har stängts."
-                    return
-                }
-                disconnected = true
-            }
-            delay(retryDelay(failures++))
+        } finally {
+            if (roomConnection === link) roomConnection = null
         }
     }
 
@@ -664,12 +651,12 @@ class Game(app: Application) : AndroidViewModel(app) {
         } catch (e: IOException) {
             // A reset may already have arrived over the socket while HTTP was in flight.
             if (!onTurn(room)) return false
-            if (e is ApiError && e.code == "wrong_question") {
-                val latest = api.call<Room>(path)
-                if (onTurn(room)) host(latest)
-                return false
-            }
-            throw e
+            if (!e.refreshRoom()) throw e
+            // The refreshed room will settle the outcome. Never replay a
+            // vote, name change, removal or reset on a transport error.
+            disconnected = true
+            roomConnection?.reconnect()
+            return false
         }
         if (!onTurn(room) || updated.code != room.code) return false
         host(updated)
@@ -730,39 +717,14 @@ class Game(app: Application) : AndroidViewModel(app) {
         if (busy || !current.room.sameTurn(room) ||
             !current.accepts(choice, SystemClock.elapsedRealtime())) return
         screen = current.copy(pendingChoice = choice)
-        perform {
-            // A guest count is not an acknowledgement. On disconnect only the same pick may be retried.
-            try {
-                if (live?.answer(room.index, choice, room.game) == true) return@perform
-            } catch (e: ApiError) {
-                if (e.code != "no_open_question" && e.code != "wrong_question") throw e
-                if (onTurn(room)) host(api.call("rooms/${room.code}"))
-                return@perform
-            } catch (_: IOException) {
-                // A failed socket is ambiguous. A repeated identical answer is idempotent.
-            }
-            val latest = screen as? Screen.Host ?: return@perform
-            if (!latest.room.sameTurn(room) ||
-                !latest.accepts(choice, SystemClock.elapsedRealtime())) return@perform
-            roomPost(room, "answer", buildJsonObject {
-                put("game", room.game)
-                put("index", room.index)
-                put("choice", choice)
-            })
-        }
+        perform { roomConnection?.move(room, choice) }
     }
 
     fun advance(room: Room) = perform {
         if (!onTurn(room) || room.phase !in listOf("lobby", "reveal")) return@perform
         advancing = true
         try {
-            if (live?.advance(room.index, room.game) != true) {
-                roomPost(room, "next", buildJsonObject { put("index", room.index); put("game", room.game) })
-            }
-        } catch (e: IOException) {
-            if (!onTurn(room)) return@perform
-            if (e !is ApiError || e.code != "wrong_question") throw e
-            host(api.call("rooms/${room.code}"))
+            roomConnection?.move(room)
         } finally {
             advancing = false
         }

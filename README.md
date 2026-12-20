@@ -31,6 +31,20 @@ The original owl, wordmark and five illustrated shortcuts live in `brand/`.
 Edit `duel.svg`, `trophy.svg`, `sofa.svg`, `friends.svg` and `code.svg` there and run
 `sh scripts/render-game-art.sh` to build the native PNGs and lossless WebP files.
 
+### Animated owl
+
+Open [the Blender scene](brand/owl.blend) to edit the pose, lighting and animation.
+[The GLB](brand/owl.glb) contains the same animated model for other 3D tools.
+Frames 1–36 show the greeting and 37–72 show the spin. Tap the owl on the
+home screen to play the spin. Reduced motion keeps the still image.
+
+The apps and website play two short WebP sprite sheets at 18 fps. Neither
+3D file ships with the clients. To rebuild the scene and renders, install
+`bpy==4.5.3` in a Python 3.11 environment and put FFmpeg and `cwebp` on PATH.
+Run `sh scripts/render-owl.sh /tmp/whoswiser-owl` from the repository root.
+Use `--pack-only` as the second argument to repack an existing render.
+Change the model in `scripts/owl.py` before regenerating it from scratch.
+
 ### Cards and icons
 
 Use the same rounded, two-tone illustration style for modes, shortcuts and categories.
@@ -159,6 +173,16 @@ shows **+N** for names that would overflow. Tap **Alla svar** for the full list.
   <img src="screens/native/ios-answers.png" width="20%" alt="Answer tags on the iPhone host screen">
   <img src="screens/native/ios-wide.png" width="56%" alt="Shared answer grid on a mirrored iPhone">
 </p>
+
+### Returning to a room
+
+The apps reconnect to the same room on foregrounding. While the host is away,
+players can join or vote and the timer keeps running. The server checks the
+game and question number before applying a move, so a delayed retry cannot
+start a second question or change another answer. A closed room stays closed.
+Idle lobbies and scoreboards need no periodic requests. To test recovery,
+background the host, join from the QR code on a second device, reopen the
+app and check the room code and player list before starting with a single tap.
 
 ### Manage the room
 

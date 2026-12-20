@@ -1,11 +1,12 @@
 import SwiftUI
 import CoreImage.CIFilterBuiltins
 
-// The first tap owns this slot, even during a reconnect or an HTTP retry.
-private struct HostPick: Equatable {
-    let code: String
-    let game, index, choice: Int
-    let attempt = UUID()
+private extension RoomMove {
+    func stillOpen(in room: Room) -> Bool {
+        stillOpen(code: room.code, game: room.gameNumber, index: room.index,
+                  canAnswer: room.phase == .question && room.choice == nil && room.you != nil,
+                  canAdvance: (room.phase == .lobby || room.phase == .reveal) && !room.players.isEmpty)
+    }
 }
 
 private enum LobbyAction: String { case cancel, rematch }
@@ -27,7 +28,8 @@ struct HostView: View {
     @Environment(\.isSceneCaptured) private var captured
     @Environment(\.dismiss) private var dismiss
     @State private var room: Room?
-    @State private var pick: HostPick?
+    @State private var pending: RoomMove?
+    @State private var recovery = RoomRecovery()
     @State private var needsRetry = false
     @State private var personalFeedback = UINotificationFeedbackGenerator()
     @State private var failed = false
@@ -35,7 +37,6 @@ struct HostView: View {
     @State private var castSound = true
     @State private var qr: UIImage?
     @State private var socket: URLSessionWebSocketTask?
-    @State private var pendingIndex: Int?
     @State private var reconnecting = false
     @State private var clock: RoomQuestionClock?
     @State private var started = false
@@ -53,6 +54,15 @@ struct HostView: View {
         return room?.code
     }
 
+    private var pick: RoomMove? { pending?.choice != nil ? pending : nil }
+    private var advancing: Bool { pending != nil && pick == nil }
+
+    private var deliverable: RoomMove? {
+        guard let pending, activeCode == pending.code, !needsRetry,
+              recovery.route(for: pending) != .wait else { return nil }
+        return pending
+    }
+
     var body: some View {
         // Keep the Cast sender and WebSocket independent of toolbar and board layout.
         ZStack {
@@ -62,7 +72,7 @@ struct HostView: View {
                 .allowsHitTesting(!presenting)
             if presenting, let room {
                 SofaScreen(room: room, qr: qr, clock: clock, started: started, expired: expired,
-                           reconnecting: reconnecting, advancing: pendingIndex != nil,
+                           reconnecting: reconnecting, advancing: advancing,
                            canAdvance: canAdvance(room), sending: pick != nil,
                            needsRetry: needsRetry, choose: { answer(room, choice: $0) }, retry: retry,
                            close: { presenting = false },
@@ -114,29 +124,38 @@ struct HostView: View {
         .onChange(of: castSound) {
             if let room { cast.update(code: room.code, sound: castSound) }
         }
-        .onDisappear { if !Settings.castID.isEmpty { cast.detach() } }
-        .task(id: phase) {
+        .onDisappear {
+            pauseConnection()
+            if !Settings.castID.isEmpty { cast.detach() }
+        }
+        .onChange(of: phase) {
+            if phase != .active { pauseConnection() }
+        }
+        .task(id: phase == .active && !failed) {
             if phase == .active && room == nil && !failed { await load() }
         }
         .task(id: activeCode) {
             guard let code = activeCode else { return }
             await watch(code)
         }
-        .task(id: pick) {
-            guard let pick else { return }
-            await submit(pick)
+        .task(id: deliverable) {
+            guard let move = deliverable else { return }
+            await send(move)
         }
-        .task(id: pendingIndex) {
-            guard let room, pendingIndex == room.index else { return }
-            await sendAdvance(room)
-        }
-        .task(id: room?.phase == .question ? clock : nil) {
-            guard let clock, room?.phase == .question else { return }
+        .task(id: activeCode != nil && room?.phase == .question ? clock : nil) {
+            guard activeCode != nil, let clock, room?.phase == .question else { return }
             if clock.start > .now { try? await Task.sleep(until: clock.start, clock: .continuous) }
             guard !Task.isCancelled, self.clock == clock else { return }
             started = true
             try? await Task.sleep(until: clock.deadline, clock: .continuous)
-            if !Task.isCancelled, self.clock == clock { expired = true }
+            guard !Task.isCancelled, self.clock == clock else { return }
+            expired = true
+            // Only an open question promises another frame. An idle lobby
+            // or scoreboard must not produce heartbeat traffic.
+            try? await Task.sleep(for: .seconds(2))
+            if !Task.isCancelled, self.clock == clock, room?.phase == .question {
+                socket?.cancel(with: .goingAway, reason: nil)
+            }
         }
         .task(id: room?.phase) {
             if room?.phase != .lobby {
@@ -147,7 +166,7 @@ struct HostView: View {
     }
 
     private func canAdvance(_ room: Room) -> Bool {
-        !game.busy && !room.players.isEmpty && pendingIndex == nil &&
+        !game.busy && !room.players.isEmpty && pending == nil &&
             (room.phase == .lobby || room.phase == .reveal)
     }
 
@@ -180,13 +199,14 @@ struct HostView: View {
                     }
                 } else if !failed {
                     VStack(alignment: .leading, spacing: Space.item) {
-                        Text("Samla gänget").font(.pageHeading)
-                        Text("När rummet är klart kan vännerna skanna koden med mobilkameran och rösta på ämnen.")
+                        Text(reconnecting ? "Återansluter …" : "Samla gänget").font(.pageHeading)
+                        Text(reconnecting ? "Rummet öppnas automatiskt när du har kontakt igen." :
+                             "När rummet är klart kan vännerna skanna koden med mobilkameran och rösta på ämnen.")
                             .font(.gameBody).foregroundStyle(Color.muted)
                     }.frame(maxWidth: .infinity, alignment: .leading).padding(Space.card).panel(.lavender)
                 }
                 if failed {
-                    RetryView { await load() }
+                    RetryView { failed = false }
                 }
             }
         }
@@ -234,7 +254,7 @@ struct HostView: View {
                     }
                     .accessibilityLabel("Avbryt quiz")
                     .accessibilityIdentifier("room-cancel")
-                    .disabled(game.busy || pendingIndex != nil)
+                    .disabled(game.busy || advancing)
                 }
                 if !Settings.castID.isEmpty {
                     CastButton()
@@ -299,7 +319,7 @@ struct HostView: View {
                         Spacer()
                         Toggle("Jag spelar också", isOn: Binding(get: { room.you != nil }, set: { participate($0, in: room) }))
                             .labelsHidden().tint(.violet).accessibilityIdentifier("room-participate")
-                    }.disabled(game.busy || pendingIndex != nil)
+                    }.disabled(game.busy || advancing)
                     if room.you != nil {
                         Text("När du speglar ser alla din skärm och dina tryck.")
                             .font(.gameText(14)).foregroundStyle(Color.muted)
@@ -390,7 +410,7 @@ struct HostView: View {
     @ViewBuilder private func ranking(_ room: Room) -> some View {
         if room.phase == .lobby || room.phase == .reveal {
             Button { advance(room) } label: {
-                ActionLabel(room.advanceTitle(pending: pendingIndex != nil), pendingIndex != nil ? "hourglass" : "play.fill", .sun)
+                ActionLabel(room.advanceTitle(pending: advancing), advancing ? "hourglass" : "play.fill", .sun)
             }.disabled(!canAdvance(room))
                 .accessibilityIdentifier("room-next")
             if room.phase == .reveal { RoomFact(room: room) }
@@ -422,7 +442,7 @@ struct HostView: View {
                             }
                             .accessibilityLabel("Ta bort \(guest.name)")
                             .accessibilityIdentifier("room-kick-\(guest.name)")
-                            .disabled(game.busy || pendingIndex != nil)
+                            .disabled(game.busy || advancing)
                         }
                     }
                     if room.phase == .reveal {
@@ -567,20 +587,20 @@ struct HostView: View {
                 if value.index < room.index || (value.index == room.index && value.serverNow < room.serverNow) { return }
                 if value.index == room.index && room.phase == .reveal && value.phase == .question { return }
             } else {
-                pendingIndex = nil
                 showVote = false
             }
         }
-        if let pick, value.code != pick.code || value.gameNumber != pick.game || value.index != pick.index || value.phase != .question ||
-                      value.choice != nil || value.you == nil {
-            if value.gameNumber == pick.game, value.index == pick.index,
+        if let move = pending, !move.stillOpen(in: value) {
+            if move.choice != nil, value.code == move.code, value.gameNumber == move.game, value.index == move.index,
                let correct = value.yourAnswerCorrect, !captured && !presenting {
                 personalFeedback.notificationOccurred(correct ? .success : .error)
             }
-            self.pick = nil
+            pending = nil
             needsRetry = false
         }
         if value.code != room?.code {
+            pauseConnection()
+            reconnecting = false
             cast.error = nil
             preferredName = nil
             let filter = CIFilter.qrCodeGenerator()
@@ -604,7 +624,6 @@ struct HostView: View {
             started = false
             expired = false
         }
-        if pendingIndex != value.index || value.phase == .finished { pendingIndex = nil }
         if value.code != room?.code || value.gameNumber != room?.gameNumber {
             UserDefaults.standard.set(value.code, forKey: game.roomKey)
         }
@@ -619,10 +638,10 @@ struct HostView: View {
         UserDefaults.standard.removeObject(forKey: game.roomKey)
         room = nil
         clock = nil
-        pendingIndex = nil
+        pauseConnection()
         cancelTarget = nil
         removal = nil
-        pick = nil
+        pending = nil
         needsRetry = false
         presenting = false
         failed = true
@@ -635,13 +654,29 @@ struct HostView: View {
             create()
             return
         }
-        do {
-            let update: Room = try await game.api.get("rooms/\(code)")
-            if !Task.isCancelled { apply(update) }
-        } catch {
-            if Task.isCancelled { return }
-            if (error as? Failure)?.code == "not_found" { expire() }
-            else { failed = true }
+        failed = false
+        var failures = 0
+        while !Task.isCancelled && room == nil {
+            do {
+                let update = try await game.api.roomSnapshot(code)
+                guard !Task.isCancelled, room == nil else { return }
+                guard update.code == code else { expire(); return }
+                apply(update)
+                recovery.received(socket: false)
+                return
+            } catch {
+                guard !Task.isCancelled, room == nil else { return }
+                if (error as? Failure)?.code == "not_found" { expire(); return }
+                guard isTransient(error) else {
+                    if (error as? Failure)?.code == "unauthorized" { game.handle(error) }
+                    failed = true
+                    reconnecting = false
+                    return
+                }
+                reconnecting = true
+                try? await Task.sleep(for: RoomRecovery.delay(after: failures))
+                failures += 1
+            }
         }
     }
 
@@ -655,7 +690,7 @@ struct HostView: View {
     }
 
     private func kick(_ target: Removal) {
-        guard let current = room, target.isValid(in: current), pendingIndex == nil else { return }
+        guard let current = room, target.isValid(in: current), !advancing else { return }
         game.perform {
             let path = "rooms/\(target.code)"
             do {
@@ -676,14 +711,14 @@ struct HostView: View {
     }
 
     private func requestCancel(_ previous: Room) {
-        guard !game.busy, pendingIndex == nil, previous.code == room?.code,
+        guard !game.busy, !advancing, previous.code == room?.code,
               previous.gameNumber == room?.gameNumber, room?.phase == .question || room?.phase == .reveal else { return }
         cancelTarget = previous
     }
 
     private func returnToLobby(_ previous: Room, action: LobbyAction) {
         guard let current = room, previous.code == current.code, previous.gameNumber == current.gameNumber,
-              pendingIndex == nil else { return }
+              !advancing else { return }
         switch action {
         case .cancel: guard current.phase == .question || current.phase == .reveal else { return }
         case .rematch: guard current.phase == .finished else { return }
@@ -706,18 +741,36 @@ struct HostView: View {
         }
     }
 
+    private func isTransient(_ error: Error) -> Bool {
+        error is URLError || (error as? Failure)?.code == "network"
+    }
+
+    private func pauseConnection() {
+        recovery.suspend()
+        socket?.cancel(with: .goingAway, reason: nil)
+        socket = nil
+        // A normal foreground transition should not shift the board.
+        reconnecting = false
+    }
+
     // One foreground connection. Its first frame is a fresh snapshot after a resume.
     // HTTP snapshots are only needed while recovering from a failed socket.
     private func watch(_ code: String) async {
-        var backoff = 1
+        var failures = 0
         while !Task.isCancelled && activeCode == code {
+            var receivedFrame = false
             do {
                 let task = try game.api.roomSocket(code)
                 let began = ContinuousClock.now
+                let handshake = Task {
+                    try await Task.sleep(for: .seconds(5))
+                    task.cancel(with: .goingAway, reason: nil)
+                }
                 defer {
+                    handshake.cancel()
                     task.cancel(with: .normalClosure, reason: nil)
                     if socket === task { socket = nil }
-                    if began.duration(to: .now) > .seconds(30) { backoff = 1 }
+                    if receivedFrame && began.duration(to: .now) > .seconds(30) { failures = 0 }
                 }
                 task.resume()
                 try await withTaskCancellationHandler {
@@ -731,22 +784,20 @@ struct HostView: View {
                         @unknown default: continue
                         }
                         if let failure = try? JSONDecoder().decode(API.ErrorBody.self, from: data) {
-                            pendingIndex = nil
                             if failure.error.code == "not_found" { expire(); return }
-                            if pick != nil {
-                                // Reconcile an answer rejected because the question just ended.
-                                // The pending answer task can still fall back to HTTP.
-                                if let latest: Room = try? await game.api.get("rooms/\(code)"),
-                                   !Task.isCancelled { apply(latest) }
-                            } else { game.handle(Failure(failure.error.code)) }
-                            continue
+                            // A rejected move may already have succeeded on
+                            // another connection. Reconcile from a fresh frame.
+                            throw Failure(failure.error.code)
                         }
                         let update = try JSONDecoder().decode(Room.self, from: data)
                         guard update.code == code else { throw Failure("bad_request") }
+                        handshake.cancel()
+                        receivedFrame = true
                         reconnecting = false
                         socket = task
                         // The standings stay live while guests leave or the host starts a rematch.
                         apply(update)
+                        recovery.received(socket: true)
                     }
                 } onCancel: {
                     task.cancel(with: .goingAway, reason: nil)
@@ -754,21 +805,29 @@ struct HostView: View {
             } catch {
                 guard !Task.isCancelled, activeCode == code else { return }
                 reconnecting = true
-                try? await Task.sleep(for: .seconds(backoff))
+                try? await Task.sleep(for: RoomRecovery.delay(after: failures))
                 guard !Task.isCancelled, activeCode == code else { return }
-                backoff = min(backoff * 2, 30)
+                failures += 1
+                // A reconnect starts with the complete view. Avoid a second
+                // round trip unless even the new handshake failed.
+                if receivedFrame { continue }
                 do {
-                    let update: Room = try await game.api.get("rooms/\(code)")
-                    if !Task.isCancelled && activeCode == code && !game.busy { apply(update) }
+                    let update = try await game.api.roomSnapshot(code)
+                    guard !Task.isCancelled, activeCode == code else { return }
+                    guard update.code == code else { continue }
+                    apply(update)
+                    recovery.received(socket: false)
                 } catch {
-                    if !Task.isCancelled && (error as? Failure)?.code == "not_found" { expire() }
+                    guard !Task.isCancelled, activeCode == code else { return }
+                    if (error as? Failure)?.code == "not_found" { expire(); return }
+                    if (error as? Failure)?.code == "unauthorized" { game.handle(error); return }
                 }
             }
         }
     }
 
     private func participate(_ play: Bool, in room: Room) {
-        guard room.phase == .lobby, play != (room.you != nil), pendingIndex == nil else { return }
+        guard room.phase == .lobby, play != (room.you != nil), !advancing else { return }
         game.perform {
             var body: [String: Any] = ["game": room.gameNumber, "play": play]
             if play, let preferredName { body["name"] = preferredName }
@@ -783,82 +842,81 @@ struct HostView: View {
     }
 
     private func answer(_ room: Room, choice: Int) {
-        guard let current = self.room, current.phase == .question, current.you != nil,
-              current.choice == nil, pick == nil, clock?.isOpen() == true,
-              room.code == current.code, room.gameNumber == current.gameNumber, room.index == current.index else { return }
+        let move = RoomMove(code: room.code, game: room.gameNumber, index: room.index, choice: choice)
+        guard pending == nil, let current = self.room, move.stillOpen(in: current), clock?.isOpen() == true else { return }
         UIImpactFeedbackGenerator(style: .light).impactOccurred()
         personalFeedback.prepare()
-        pick = HostPick(code: room.code, game: room.gameNumber, index: room.index, choice: choice)
+        pending = move
     }
 
     private func retry() {
         guard needsRetry, let pick, clock?.isOpen() == true else { return }
         needsRetry = false
-        self.pick = HostPick(code: pick.code, game: pick.game, index: pick.index, choice: pick.choice)
-    }
-
-    private func submit(_ attempt: HostPick) async {
-        // Wait for the personalized snapshot. A lost acknowledgement permits only
-        // the identical answer to be retried, with the original question index.
-        if let socket {
-            do {
-                try await socket.send(.string(#"{"type":"answer","game":\#(attempt.game),"index":\#(attempt.index),"choice":\#(attempt.choice)}"#))
-                try await Task.sleep(for: .milliseconds(1200))
-            } catch {
-                if Task.isCancelled { return }
-                socket.cancel(with: .goingAway, reason: nil)
-            }
-        }
-        guard !Task.isCancelled, pick == attempt, room?.code == attempt.code else { return }
-        do {
-            let update: Room = try await game.api.post("rooms/\(attempt.code)/answer",
-                                                       ["game": attempt.game, "index": attempt.index, "choice": attempt.choice])
-            if !Task.isCancelled && pick == attempt { apply(update) }
-        } catch {
-            guard !Task.isCancelled, pick == attempt else { return }
-            if (error as? Failure)?.code == "not_found" { expire(); return }
-            if let latest: Room = try? await game.api.get("rooms/\(attempt.code)"),
-               !Task.isCancelled, pick == attempt { apply(latest) }
-            if !Task.isCancelled && pick == attempt { needsRetry = true }
-        }
+        pending = RoomMove(code: pick.code, game: pick.game, index: pick.index, choice: pick.choice)
     }
 
     private func advance(_ room: Room) {
-        guard let current = self.room, canAdvance(current), room.code == current.code,
-              room.gameNumber == current.gameNumber, room.index == current.index else { return }
-        pendingIndex = room.index
+        let move = RoomMove(code: room.code, game: room.gameNumber, index: room.index)
+        guard let current = self.room, canAdvance(current), move.stillOpen(in: current) else { return }
+        pending = move
         UIImpactFeedbackGenerator(style: .light).impactOccurred()
     }
 
-    private func sendAdvance(_ room: Room) async {
-        let path = "rooms/\(room.code)"
+    private func awaiting(_ move: RoomMove) -> Bool {
+        guard !Task.isCancelled, deliverable == move, let room, move.stillOpen(in: room) else { return false }
+        if recovery.route(for: move) == .expired { pending = nil; return false }
+        return move.choice == nil || clock?.isOpen() == true
+    }
+
+    private func send(_ move: RoomMove) async {
+        guard awaiting(move) else { return }
         if let socket {
+            if recovery.route(for: move) == .socket, let message = try? move.message() {
+                // Start the deadline before the write. A half-open socket can
+                // stall in send() itself, without ever returning a failure.
+                let write = Task {
+                    guard !Task.isCancelled else { return }
+                    do { try await socket.send(.string(message)) }
+                    catch { if !Task.isCancelled { socket.cancel(with: .goingAway, reason: nil) } }
+                }
+                defer { write.cancel() }
+                try? await Task.sleep(for: .milliseconds(1200))
+                guard awaiting(move) else { return }
+            }
+            // No acknowledgement, or an idle socket. The watcher replaces it
+            // while HTTP delivers the identical, slot-bound command.
+            if self.socket === socket { socket.cancel(with: .goingAway, reason: nil) }
+        }
+        for attempt in 0...1 {
+            guard awaiting(move) else { return }
             do {
-                try await socket.send(.string(#"{"type":"next","game":\#(room.gameNumber),"index":\#(room.index)}"#))
-                // Acknowledgement changes the index and cancels this task immediately.
-                try await Task.sleep(for: .milliseconds(1200))
+                let update = try await game.api.send(move)
+                guard !Task.isCancelled, pending == move else { return }
+                guard update.code == move.code else { throw Failure("network") }
+                apply(update)
+                break
             } catch {
-                if Task.isCancelled { return }
-            }
-            guard !Task.isCancelled, pendingIndex == room.index else { return }
-            socket.cancel(with: .goingAway, reason: nil)
-        }
-        guard !Task.isCancelled, pendingIndex == room.index else { return }
-        // The Worker checks both game and index. Even an ambiguous send cannot skip a slot.
-        do {
-            let updated: Room = try await game.api.post("\(path)/next",
-                                                        ["game": room.gameNumber, "index": room.index])
-            if !Task.isCancelled, updated.code == self.room?.code { apply(updated) }
-        } catch {
-            guard !Task.isCancelled, pendingIndex == room.index else { return }
-            if (error as? Failure)?.code == "not_found" { expire(); return }
-            if let latest: Room = try? await game.api.get(path),
-               !Task.isCancelled, latest.code == self.room?.code { apply(latest) }
-            if !Task.isCancelled, pendingIndex == room.index {
-                pendingIndex = nil
-                game.handle(error)
+                guard !Task.isCancelled, pending == move else { return }
+                if (error as? Failure)?.code == "not_found" { expire(); return }
+                // The command might already have succeeded. Check the host's
+                // current seat, answer and game before a single automatic retry.
+                let latest = try? await game.api.roomSnapshot(move.code)
+                guard !Task.isCancelled, pending == move else { return }
+                if let latest, latest.code == move.code { apply(latest) }
+                else if socket == nil && isTransient(error) {
+                    // Both transports are offline. Let the existing watcher
+                    // wake this task with a fresh snapshot once service returns.
+                    recovery.suspend()
+                    return
+                }
+                guard awaiting(move) else { return }
+                if !isTransient(error) || attempt == 1 { break }
+                try? await Task.sleep(for: .milliseconds(250))
             }
         }
+        guard awaiting(move) else { return }
+        if move.choice != nil { needsRetry = true }
+        else { pending = nil }
     }
 }
 

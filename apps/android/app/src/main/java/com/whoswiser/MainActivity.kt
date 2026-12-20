@@ -4,8 +4,12 @@ import android.content.Context
 import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.graphics.Color.TRANSPARENT
+import android.net.ConnectivityManager
+import android.net.Network
 import android.net.Uri
 import android.os.Bundle
+import android.os.Handler
+import android.os.Looper
 import androidx.activity.SystemBarStyle
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
@@ -22,6 +26,7 @@ import androidx.compose.ui.*
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.Lifecycle
@@ -107,9 +112,27 @@ private fun Quiz(game: Game) {
     LaunchedEffect(social, owner) {
         if (social != null) owner.lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED) { social.watch() }
     }
-    LaunchedEffect(roomCode, owner) {
-        if (roomCode != null) owner.lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED) {
-            game.watchRoom(roomCode)
+    val networks = LocalContext.current.getSystemService(ConnectivityManager::class.java)
+    LaunchedEffect(roomCode, owner, networks) {
+        if (roomCode != null) owner.lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
+            // Foregrounding always creates a fresh connection. During a network
+            // handoff, bypass any ongoing backoff as soon as a new route exists.
+            val callback = object : ConnectivityManager.NetworkCallback() {
+                var previous = networks?.activeNetwork
+                override fun onLost(network: Network) {
+                    if (network == previous) previous = null
+                }
+                override fun onAvailable(network: Network) {
+                    if (previous != network) game.roomNetworkChanged()
+                    previous = network
+                }
+            }
+            networks?.registerDefaultNetworkCallback(callback, Handler(Looper.getMainLooper()))
+            try {
+                game.watchRoom(roomCode)
+            } finally {
+                networks?.unregisterNetworkCallback(callback)
+            }
         }
     }
     LaunchedEffect(route, poll, owner) {
@@ -182,7 +205,10 @@ private fun Quiz(game: Game) {
             }
             if (pick != null) CategoryOpening(pick) { game.dismissPick(pick) }
             if (game.disconnected && pick == null) {
-                Snackbar(Modifier.align(Alignment.BottomCenter).padding(Space.item)) { Text("Försöker återansluta …") }
+                // Skip the banner on quick Wi-Fi handoffs.
+                var visible by remember { mutableStateOf(false) }
+                LaunchedEffect(Unit) { delay(600L); visible = true }
+                if (visible) Snackbar(Modifier.align(Alignment.BottomCenter).padding(Space.item)) { Text("Försöker återansluta …") }
             }
             game.error?.let { message ->
                 AlertDialog(onDismissRequest = game::clearError, title = { Title("Hoppsan!", 24) },

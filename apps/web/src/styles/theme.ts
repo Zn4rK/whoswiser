@@ -95,11 +95,6 @@ export const primaryAction = {
 
 export const keyframes = defineKeyframes({
   "tile-jump": { to: { transform: "translateY(-11%) rotate(calc(var(--tilt) + 7deg))" } },
-  "hover-owl": {
-    "50%": {
-      transform: "translateY(-4%) rotate(3deg)"
-    }
-  },
   glint: {
     "35%": {
       scale: ".58",

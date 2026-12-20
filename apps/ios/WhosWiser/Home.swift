@@ -15,7 +15,7 @@ struct WelcomeView: View {
                     Spacer(minLength: 0)
                     BrandTitle(size: 46)
                     let side = min(226, max(140, geo.size.height * 0.27))
-                    Owl().frame(width: side, height: side)
+                    Owl(interactive: true).frame(width: side, height: side)
                     VStack(spacing: Space.row) {
                         if !game.pendingCode.isEmpty {
                             Text("Du är inbjuden till en duell!").font(.gameLabel(17)).foregroundStyle(Color.violet)
@@ -230,7 +230,7 @@ struct HomeView: View {
             }
             .frame(width: width, height: geo.size.height)
             .overlay(alignment: .trailing) {
-                Owl().frame(width: side, height: side)
+                Owl(interactive: true).frame(width: side, height: side)
             }
         }.frame(height: 168)
     }

@@ -8,6 +8,7 @@ import { MyVote } from "./ballot";
 import { GuestControls } from "./controls";
 import { listenForRoom } from "./cast";
 import { Board, Entry, Intro, Lobby, Stage } from "./views";
+import { DisplayVisible } from "../ui/owl";
 import { css } from "../../styled-system/css";
 
 const storage = safeStorage();
@@ -73,6 +74,7 @@ export function Room({ root, mode, code: initial }: RoomProps) {
   const [session, render] = useState<Session>();
   const [ended, setEnded] = useState("");
   const [closed, setClosed] = useState(false);
+  const [castVisible, setCastVisible] = useState(true);
   const [notice, say] = useState("");
   const [pending, setPending] = useState<Move>();
   const awake = useRef<ReturnType<typeof tvWakeLock> | undefined>(undefined);
@@ -80,17 +82,20 @@ export function Room({ root, mode, code: initial }: RoomProps) {
   const active = useRef<Session | undefined>(undefined);
   const connection = useRef<ReturnType<typeof connectRoom> | undefined>(undefined);
 
-  function show(view: RoomView) {
+  function show(view: RoomView, initial: boolean) {
     const last = active.current, previous = last?.room;
-    if (previous && (view.game < previous.game || view.serverNow < previous.serverNow)) return;
     const sameGame = previous?.game === view.game;
     const cancelled = sameGame ? last!.cancelled : view.phase === "lobby" &&
       (previous?.phase === "question" || previous?.phase === "reveal");
     const q = view.question;
-    // Anchor a question once. A count update, an ack or a reconnect must never replay the intro.
+    // Keep the intro anchored through count updates and acknowledgements.
+    // After sleep the server can shorten the remaining time but never extend it.
     const sameQuestion = q && sameGame && previous.index === view.index && previous.question?.startsAt === q.startsAt;
-    const deadline = sameQuestion ? last!.deadline : q && view.phase === "question"
+    const serverDeadline = q && view.phase === "question"
       ? performance.now() + (q.startsAt + q.timeLimitMs - view.serverNow) : 0;
+    const deadline = sameQuestion && view.phase === "question"
+      ? initial ? Math.min(last!.deadline, serverDeadline) : last!.deadline
+      : serverDeadline;
     active.current = { room: view, cancelled, deadline };
     sounds?.update(view, previous);
     if (view.phase === "finished") awake.current?.stop();
@@ -159,7 +164,11 @@ export function Room({ root, mode, code: initial }: RoomProps) {
         sounds?.setEnabled(false);
         awake.current?.dispose();
         setClosed(true);
-      }, () => say("Det gick inte att starta Google Cast."), visible => awake.current?.castVisibility(visible));
+      }, () => say("Det gick inte att starta Google Cast."), visible => {
+        setCastVisible(visible);
+        awake.current?.castVisibility(visible);
+        connection.current?.castVisibility(visible);
+      });
     } else if (initial) open(initial);
   }, []);
 
@@ -221,7 +230,7 @@ export function Room({ root, mode, code: initial }: RoomProps) {
     answer={choice => connection.current?.send({ type: "answer", game: room.game, index: room.index, choice })} />;
 
   return <>
-    <main>{content}</main>
+    <main><DisplayVisible value={castVisible}>{content}</DisplayVisible></main>
     {guest && room?.you && <GuestControls key={room.code + "-" + room.game} view={room} leave={leave} voting={pending?.type === "vote"}
       vote={vote => connection.current?.send({ type: "vote", game: room.game, ...vote })} />}
     <div className={"sofa-notice " + css({ overflowWrap: "anywhere", textAlign: "center" })} role="alert">{notice}</div>

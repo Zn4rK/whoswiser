@@ -69,9 +69,24 @@ export const base = defineGlobalStyles({
     width: "100%",
     height: "100%",
     objectFit: "contain",
-    display: "block",
-    "@media (prefers-reduced-motion: no-preference)": { animation: "hover-owl 4s ease-in-out infinite" }
+    display: "block"
   },
+  ".owl canvas, .owl button": {
+    position: "absolute",
+    inset: "0",
+    width: "100%",
+    height: "100%"
+  },
+  ".owl canvas": { visibility: "hidden" },
+  ".owl.playing canvas": { visibility: "visible" },
+  ".owl.playing img": { visibility: "hidden" },
+  ".owl button": {
+    pointerEvents: "auto",
+    color: "var(--colors-violet)",
+    borderRadius: "16%",
+    "@media (prefers-reduced-motion: reduce)": { display: "none" }
+  },
+  ".owl[data-visible=false] i": { animationPlayState: "paused" },
   ".owl i": {
     position: "absolute",
     top: "10%",

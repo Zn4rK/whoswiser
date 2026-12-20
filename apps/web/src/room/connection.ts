@@ -3,7 +3,7 @@ import type { RoomCommand, RoomView } from "@whoswiser/shared";
 interface ConnectionOptions {
   code: string;
   ticket?: string;
-  show: (view: RoomView) => void;
+  show: (view: RoomView, initial: boolean) => void;
   onPending: (move?: Move) => void;
   notice: (message: string) => void;
   expired: () => void;
@@ -21,6 +21,19 @@ function awaitingVote(view: RoomView, move: Extract<Move, { type: "vote" }>) {
     move.categories.some((category) => !saved?.categories.includes(category));
 }
 
+function canSend(view: RoomView, move: Move) {
+  if (move.type === "join") return !view.you && view.phase === "lobby";
+  if (view.game !== move.game) return false;
+  if (move.type === "vote") return view.phase === "lobby" && awaitingVote(view, move);
+  return !!view.you && view.phase === "question" && view.index === move.index && view.choice === null;
+}
+
+function olderThan(view: RoomView, previous: RoomView) {
+  if (view.game !== previous.game) return view.game < previous.game;
+  if (view.index !== previous.index) return view.index < previous.index;
+  return view.serverNow < previous.serverNow || (previous.phase === "reveal" && view.phase === "question");
+}
+
 /**
  * Never poll a healthy socket. After a disconnect, reconcile pending moves
  * against the next snapshot. An indexed move can never affect another question.
@@ -31,6 +44,7 @@ export function connectRoom({ code, ticket, show, onPending, notice, expired, un
   const url = location.origin.replace(/^http/, "ws") + path + "/ws?role=" + role;
   let socket: WebSocket | undefined;
   let pending: Move | undefined;
+  let latest: RoomView | undefined;
   let ready = false;
   let closed = false;
   let attempts = 0;
@@ -38,17 +52,29 @@ export function connectRoom({ code, ticket, show, onPending, notice, expired, un
   let watchdog = 0;
   let pongTimeout = 0;
   let reconnecting = false;
+  let offline = false;
+  let pageVisible = true;
+  let castVisible = true;
+  let hiddenAt: number | undefined;
 
-  function stop() {
-    closed = true;
+  function retire() {
     clearTimeout(retry);
     clearTimeout(pongTimeout);
     clearTimeout(watchdog);
-    window.removeEventListener("online", reconnect);
-    window.removeEventListener("pageshow", restore);
-    document.removeEventListener("visibilitychange", foreground);
-    socket?.close();
+    ready = false;
+    const old = socket;
     socket = undefined;
+    old?.close();
+  }
+
+  function stop() {
+    closed = true;
+    retire();
+    window.removeEventListener("offline", lostNetwork);
+    window.removeEventListener("online", online);
+    window.removeEventListener("pagehide", hide);
+    window.removeEventListener("pageshow", restore);
+    document.removeEventListener("visibilitychange", visibility);
   }
 
   function timeout(ms: number) {
@@ -61,35 +87,36 @@ export function connectRoom({ code, ticket, show, onPending, notice, expired, un
     onPending(move);
   }
 
-  function write(move: Move) {
-    if (closed) return;
-    if (!pending) setPending(move);
-    if (pending !== move) return;
-    if (!ready || socket?.readyState !== WebSocket.OPEN) {
-      notice("Återansluter …");
-      return;
-    }
-    socket.send(JSON.stringify(move));
+  function flush() {
+    if (!pending || !ready || socket?.readyState !== WebSocket.OPEN) return;
+    socket.send(JSON.stringify(pending));
     timeout(2500);
   }
 
+  function write(move: Move) {
+    // Keep only the first tap while recovering. A new socket must receive
+    // its seat-specific snapshot before deciding whether to resend it.
+    if (closed || pending || !latest || !canSend(latest, move)) return;
+    setPending(move);
+    if (ready && socket?.readyState === WebSocket.OPEN) return flush();
+    notice("Återansluter …");
+    if (!socket || socket.readyState >= WebSocket.CLOSING) reconnect();
+  }
+
   function handle(view: RoomView) {
+    if (view.code !== code || (latest && olderThan(view, latest))) return;
     clearTimeout(watchdog);
     if (reconnecting || pending) notice("");
     reconnecting = false;
     attempts = 0;
     const initial = !ready;
     ready = true;
-    if (pending) {
-      const outstanding = pending.type === "join" ? !view.you && view.phase === "lobby"
-        : pending.type === "vote" ? awaitingVote(view, pending)
-        : pending.index === view.index && view.phase === "question" && view.choice === null;
-      if (!outstanding || ("game" in pending && pending.game !== view.game)) setPending();
-    }
-    show(view);
+    if (pending && (latest?.game !== view.game || !canSend(view, pending))) setPending();
+    latest = view;
+    show(view, initial);
     // Keep an idle socket at the podium. A rematch starts in this same room.
     if (ticket && !view.you && view.phase !== "lobby") return stop();
-    if (pending && initial) write(pending);
+    if (pending && initial) flush();
     else if (pending) timeout(2500);
     else if (view.phase === "question" && view.question) {
       timeout(Math.max(0, view.question.startsAt + view.question.timeLimitMs - view.serverNow) + 4000);
@@ -98,10 +125,8 @@ export function connectRoom({ code, ticket, show, onPending, notice, expired, un
 
   function reconnect() {
     if (closed) return;
-    ready = false;
-    clearTimeout(retry);
-    clearTimeout(pongTimeout);
-    socket?.close();
+    retire();
+    if (offline || hiddenAt !== undefined) return;
     const ws = new WebSocket(url);
     socket = ws;
     timeout(8000);
@@ -138,16 +163,19 @@ export function connectRoom({ code, ticket, show, onPending, notice, expired, un
         return;
       }
       if (event.code === 4004) { stop(); expired(); return; }
-      // A browser doesn't expose an HTTP status on a failed upgrade.
-      // Check just the first failure so stale QR codes don't retry forever.
+      if (hiddenAt !== undefined) return;
       notice("Återansluter …");
-      // A known room can reconnect in one round trip. Probe only a failed upgrade.
       if (wasReady) {
         retry = window.setTimeout(reconnect, 180);
         return;
       }
+      // Browsers hide the HTTP status on a failed upgrade. Probe just the
+      // first failure so expired QR codes don't retry forever.
       if (attempts === 0) {
-        const response = await fetch(path, { cache: "no-store", signal: AbortSignal.timeout(5000) }).catch(() => null);
+        const probe = new AbortController();
+        const cancel = window.setTimeout(() => probe.abort(), 5000);
+        const response = await fetch(path, { cache: "no-store", signal: probe.signal }).catch(() => null);
+        clearTimeout(cancel);
         if (socket !== ws || closed) return;
         if (response?.status === 404) { stop(); expired(); return; }
       }
@@ -155,19 +183,57 @@ export function connectRoom({ code, ticket, show, onPending, notice, expired, un
     };
   }
 
-  const restore = (event: PageTransitionEvent) => { if (event.persisted) reconnect(); };
-  const foreground = () => {
-    if (document.visibilityState !== "visible") return;
-    if (socket?.readyState !== WebSocket.OPEN) reconnect();
-    else if (ready) {
-      socket.send("ping");
-      clearTimeout(pongTimeout);
-      pongTimeout = window.setTimeout(reconnect, 4000);
+  function lostNetwork() {
+    offline = true;
+    retire();
+    reconnecting = true;
+    notice("Återansluter …");
+  }
+  function online() {
+    offline = false;
+    attempts = 0;
+    reconnect();
+  }
+  function visibility() {
+    if (!pageVisible || !castVisible || document.visibilityState !== "visible") {
+      hiddenAt ??= Date.now();
+      return;
     }
-  };
-  window.addEventListener("online", reconnect);
+    if (closed || hiddenAt === undefined) return;
+    // A suspended browser can retain OPEN on a socket that no longer exists.
+    // Use wall time because performance.now() can stop while a phone sleeps.
+    const stale = Date.now() - hiddenAt >= 5000;
+    hiddenAt = undefined;
+    // The online event may have fired while this page was frozen.
+    if (offline && window.navigator.onLine) offline = false;
+    if (stale || pending || !ready || socket?.readyState !== WebSocket.OPEN) return reconnect();
+    // On a brief switch the Worker's built-in pong avoids a second handshake.
+    socket.send("ping");
+    clearTimeout(pongTimeout);
+    pongTimeout = window.setTimeout(reconnect, 1500);
+  }
+  function hide() {
+    pageVisible = false;
+    visibility();
+    retire(); // Give up the socket before entering the back/forward cache.
+  }
+  function restore(event: PageTransitionEvent) {
+    pageVisible = true;
+    if (event.persisted) {
+      retire();
+      hiddenAt ??= Date.now();
+    }
+    visibility();
+  }
+  function castVisibility(visible: boolean) {
+    castVisible = visible;
+    visibility();
+  }
+  window.addEventListener("offline", lostNetwork);
+  window.addEventListener("online", online);
+  window.addEventListener("pagehide", hide);
   window.addEventListener("pageshow", restore);
-  document.addEventListener("visibilitychange", foreground);
+  document.addEventListener("visibilitychange", visibility);
   reconnect();
-  return { send: write, stop };
+  return { send: write, stop, castVisibility };
 }

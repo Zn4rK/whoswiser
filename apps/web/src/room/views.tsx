@@ -1,7 +1,8 @@
 import { Fragment, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { CATEGORIES, findCategory, type RoomView } from "@whoswiser/shared";
 import { invitationQR } from "./qr";
-import { mascot, wordmark } from "../ui/brand";
+import { wordmark } from "../ui/brand";
+import { Owl } from "../ui/owl";
 import { arrowOutIcon, checkIcon, crossIcon } from "../ui/dom";
 import { subjectIcon } from "../ui/subjects";
 import { VoteSummary } from "./ballot";
@@ -12,7 +13,7 @@ import trophy from "../../../../brand/trophy.webp";
 const Title = () => <h1 className="sofa-title">{wordmark()}<small>Soffquiz</small></h1>;
 export const Intro = ({ children, lobby }: { children: ReactNode; lobby?: boolean }) =>
   <section className={lobby ? "sofa-intro sofa-welcome" : "sofa-intro"}>
-    {mascot()}<Title />
+    <Owl /><Title />
     <div className="sofa-card">{children}</div>
   </section>;
 
@@ -38,7 +39,7 @@ export function Lobby({ room }: { room: RoomView }) {
   const image = useMemo(() => invitationQR(url), [url]);
   const { players, voting } = room;
   return <section className="sofa-lobby">
-    <div className="sofa-party">{mascot()}<Title />
+    <div className="sofa-party"><Owl /><Title />
       <div className="sofa-roster">
         <p><img src={couch} alt="" />{players.length ? players.length + " i soffan" : "Vem tar första platsen?"}</p>
         <div className="sofa-guests">

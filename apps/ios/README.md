@@ -47,7 +47,9 @@ Appen innehåller [Familjen Grotesk](../../brand/familjen_grotesk.ttf) och [lice
 
 Nunito används för välkomstrubriken på startsidan och utvalda siffror som poäng och tid. Apple och Google har sina egna inloggningsknappar. Korta entréer och återkoppling vid tryck följer iOS-inställningen **Minska rörelse**.
 
-I version 0.6.7 (bygge 21) använder startsidans tre spellägen samma bildstorlek på 52 punkter. **Vänner** och **Ange duellkod** delar ett kort med två separata tryckytor. De fem illustrationerna hämtas från [brand](../../brand).
+Startsidans tre spellägen använder samma bildstorlek på 52 punkter. **Vänner** och **Ange duellkod** delar ett kort med två separata tryckytor. De fem illustrationerna hämtas från [brand](../../brand).
+
+Ugglan vinkar en gång när den dyker upp. På välkomstskärmen och startsidan kan du trycka på den för att få den att snurra. Båda rörelserna består av 36 bildrutor från 3D-modellen och tar två sekunder. Appen läser in en bildserie åt gången utanför huvudtråden och släpper den när rörelsen tar slut. Med **Minska rörelse** eller när appen ligger i bakgrunden visas stillbilden.
 
 Appen hämtar ämnesbilderna från [den gemensamma bildkatalogen](../../brand/Categories.xcassets). De 24 kategorierna, **Blandat** och okända ämnen har var sin SVG. Xcode bevarar vektorerna och originalfärgerna. `CategoryArtwork.swift` kopplar svenska namn, äldre namn och kategori-id till rätt bild. Testmålet kontrollerar att alla bilder går att läsa ur den kompilerade katalogen och att namnen stämmer med [ämneslistan](../../questions/taxonomy.json).
 
@@ -97,11 +99,13 @@ Knappen uppe till vänster återgår till värdvyn i samma rum. Appen håller sk
 
 ## Uppdateringar i Soffquiz
 
-Värden skapar eller återupptar ett rum via HTTP. När vyn är aktiv öppnar appen en WebSocket mot `/api/rooms/:code/ws` med spelsessionen i Authorization-huvudet. Över samma anslutning kommer rumsuppdateringar och värden skickar både svar och kommandot för nästa fråga. Om bekräftelsen saknas efter 1,2 sekunder försöker appen via HTTP med samma spelnummer, frågenummer och eventuella svarsval. Appen skickar inga periodiska frågor till servern under en fungerande anslutning.
+Värden skapar eller återupptar ett rum via HTTP. När vyn är aktiv öppnar appen en WebSocket mot `/api/rooms/:code/ws` med spelsessionen i Authorization-huvudet. Över samma anslutning kommer rumsuppdateringar och värden skickar både svar och kommandot för nästa fråga. Om bekräftelsen saknas efter 1,2 sekunder försöker appen via HTTP med samma spelnummer, frågenummer och eventuella svarsval. Efter 45 sekunder utan uppdateringar går nästa sådant tryck direkt via HTTP medan appen förnyar anslutningen. Ett rum som står still skickar inga periodiska frågor till servern.
 
 Första uppdateringen för en fråga förankrar serverns `startsAt` och `serverNow` i telefonens monotona klocka. Klockan fortsätter när andra svarar, anslutningen återupptas eller du byter visningsläge. Svaren låses upp vid start. **Nästa fråga** är tillgänglig direkt vid facit och visar att den nya frågan hämtas tills servern har bekräftat bytet.
 
-Anslutningen förblir öppen på slutskärmen så att listan uppdateras när spelare lämnar rummet. Den stängs när appen lämnar förgrunden eller värden lämnar vyn. Vid avbrott försöker appen på nytt efter 1, 2, 4, 8, 16 och därefter 30 sekunder. Medan anslutningen ligger nere hämtas rummet via HTTP vid varje nytt försök. Värden kan då även gå vidare via HTTP.
+Anslutningen förblir öppen på slutskärmen så att listan uppdateras när spelare lämnar rummet. Den stängs när appen lämnar förgrunden eller värden lämnar vyn. När appen återvänder hämtar den först rummets aktuella läge. Ett väntande svar kan bara skickas om samma fråga fortfarande är öppen och valet saknas. Ett väntande tryck på **Starta quizet** eller **Nästa fråga** gäller i högst tio sekunder.
+
+Vid avbrott försöker appen ansluta igen efter 0,25 sekunder, sedan efter 1, 2, 4, 8, 16 och därefter 30 sekunder. Om anslutningen misslyckas eller den första uppdateringen dröjer mer än fem sekunder hämtar appen rummet via HTTP. Om facit saknas två sekunder efter sista svarstid förnyar appen anslutningen.
 
 Appen sparar rumskoden även på slutskärmen. Vid omspel anropar den `POST /api/rooms/:code/rematch` och behåller den befintliga WebSocket-anslutningen. Värden avbryter via `POST /api/rooms/:code/cancel` eller tar bort en spelare via `POST /api/rooms/:code/kick`. Spelets nummer följer med vid alla dessa åtgärder och vid deltagande, röstning, svar och byte av fråga. Fördröjda uppdateringar från föregående spel ignoreras.
 

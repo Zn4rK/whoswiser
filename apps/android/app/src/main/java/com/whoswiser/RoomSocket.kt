@@ -46,11 +46,13 @@ internal class RoomSocket(origin: String, private val code: String, token: Strin
 
         override fun onClosing(webSocket: WebSocket, code: Int, reason: String) {
             webSocket.close(1000, null)
-            messages.close(IOException("Room closed"))
+            messages.close(if (code == 4004) ApiError("not_found") else IOException("Room closed"))
         }
 
         override fun onFailure(webSocket: WebSocket, t: Throwable, response: Response?) {
-            messages.close(IOException("Room disconnected", t))
+            // An expired room, or a code reassigned to another host, cannot be resumed.
+            val closed = response?.code == 404 || response?.code == 403
+            messages.close(if (closed) ApiError("not_found") else IOException("Room disconnected", t))
         }
     }
 
@@ -71,8 +73,9 @@ internal class RoomSocket(origin: String, private val code: String, token: Strin
                 if (game > 1) put("game", game)
             }
             if (!active.send(command.toString())) return false
-            // A lost response must not trigger an automatic second move. Re-sync on reconnect.
-            if (withTimeoutOrNull(2_750L) { move.ack.await() } == null) {
+            // A stale connection can accept a write locally without ever delivering it.
+            // RoomConnection reconciles the turn against a fresh snapshot before a retry.
+            if (withTimeoutOrNull(1_250L) { move.ack.await() } == null) {
                 active.cancel()
                 throw IOException("Missing room acknowledgement")
             }
