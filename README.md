@@ -88,7 +88,7 @@ Omit `--rig-only` to export the [Blender scene](brand/owl.blend),
 [GLB](brand/owl.glb) and fallback still as well. This requires `cwebp`.
 
 The home and social illustrations play for 1.5 seconds and rest for seven seconds. Small native
-icons use static artwork. The [exporter](scripts/modes.py) builds the compact
+icons share a cached image of the model at rest. The [exporter](scripts/modes.py) builds the compact
 meshes, contact shading and 36 joint poses per model with no image rendering.
 The negative gloss values in the mesh distinguish fabric, leather and metal.
 Keep the shading in [GLSL](brand/owl.frag) and [Metal](apps/ios/WhosWiser/Owl.metal)
@@ -152,7 +152,7 @@ iOS’s `Typography.swift` and the web’s `src/styles/theme.ts`.
 
 ### Player profiles
 
-[Android profile](screens/native/android-profile.png) · [iPhone profile](screens/native/ios-profile.png)
+[Android profile](screens/native/android-profile.png) · [iPhone profile](screens/native/ios-profile.png) · [iPhone collection](screens/native/ios-collection.png)
 
 Tap a category under **Din nivå per ämne** to play. Guests can sign in or remove
 their profile under **Konto och inloggning**. Signed-in players can sign out or
@@ -174,14 +174,23 @@ before enabling public access.
 
 ### Category art and motion
 
-The [category illustrations](screens/native/categories.png) share a 64-unit grid,
+The [fallback illustrations](screens/native/categories.png) share a 64-unit grid,
 rounded outlines and solid fills. Each category has a single SVG in
 [`brand/Categories.xcassets`](brand/Categories.xcassets). iOS and Vite use the originals.
 Android bundles native vector drawables generated from the same paths.
-Lists keep the lightweight illustrations. The latest ballot choice and active
-question use the animated model. On the web, Soffquiz loads one compressed
-archive during the lobby and shares one WebGL canvas across topics. A missing
-GPU, reduced motion or a pending download leaves the SVG visible.
+The list icons use the same models as the questions. OpenGL ES, Metal and
+WebGL draw each model at rest once and reuse that image on scroll. In Mot alla,
+duel selection and the profile, a shared white surface and inset dividers keep
+the rows together. Taps play a short gesture, including repeat taps on the same
+avatar. On mobile, the first question inherits the tap time for its 420 ms
+gesture. No request waits for the animation.
+
+Soffquiz loads a single compressed archive in the lobby and shares one WebGL
+canvas across votes and questions. On the public home page, the archive loads
+only after expanding **Utforska kategorierna**. Reduced motion keeps the cached
+pose on mobile and the inline SVG on the web. Both can fall back to vector
+artwork without a GPU. Run `node scripts/e2e-topics.mjs` against the local
+Worker to check all 24 categories and graphics context recovery.
 
 The [model builders](scripts/pins.py) use the category IDs from
 [the taxonomy](questions/taxonomy.json). Rebuild all 28 small models or append
