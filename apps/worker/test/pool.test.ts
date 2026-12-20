@@ -1,8 +1,10 @@
 import { env } from "cloudflare:workers";
+import { runInDurableObject } from "cloudflare:test";
 import { describe, expect, it } from "vitest";
 import { findCategory, PoolOverviewSchema, PoolResultSchema, type AnswerResult, type PoolNext, type PoolOverview, type QuestionView } from "@whoswiser/shared";
 import { bankSv } from "@whoswiser/shared/bank";
 import { catalog } from "../src/catalog";
+import { setStub } from "../src/env";
 import { Player } from "./client";
 
 /** Plays a whole set. `aim` decides per question whether to pick the right option (learned from a scout run). */
@@ -24,6 +26,7 @@ describe("pool mode over HTTP", () => {
     const setId = next.ticket!.setId;
 
     expect((await anna.raw("GET", `/pool/sets/${setId}/result`)).status).toBe(409);
+    const first = await anna.call<QuestionView>("POST", `/pool/sets/${setId}/reveal`);
     const marks = await playSet(anna, setId, () => 0);
     expect((await anna.raw("POST", `/pool/sets/${setId}/reveal`)).status).toBe(409);
 
@@ -33,6 +36,13 @@ describe("pool mode over HTTP", () => {
     expect(alone).toMatchObject({ players: 1, rank: 1, percentile: null, simulated: false, score });
     expect(alone.distribution[score]).toBe(1);
     expect(alone.questions.map((q) => q.correctShare)).toEqual(marks);
+    expect(alone.questions[0]).toMatchObject({
+      category: first.category, topic: first.topic, yourAnswer: first.options[0], timedOut: false, elapsedMs: expect.any(Number),
+    });
+    for (const [index, id] of catalog.byId.get(setId)!.questionIds.entries()) {
+      const q = bankSv.byId.get(id)!;
+      expect(alone.questions[index]).toMatchObject({ category: q.category, explanation: q.explanation ?? null, source: q.source ?? null });
+    }
 
     // Finished sets are not handed out again.
     expect(await anna.call("GET", "/pool")).not.toHaveProperty("resumeMixed");
@@ -44,14 +54,33 @@ describe("pool mode over HTTP", () => {
     const bo = await Player.signUp("Bo");
     const cy = await Player.signUp("Cy");
     expect((await bo.call<PoolNext>("POST", "/pool/next")).ticket?.setId).toBe(setId);
+    await bo.call("POST", `/pool/sets/${setId}/reveal`);
+    await bo.call("POST", `/pool/sets/${setId}/answer`, { round: 0, index: 0, choice: null });
+    expect((await bo.raw("GET", `/pool/sets/${setId}/result`)).status).toBe(409);
     await playSet(bo, setId, () => 1);
+    const bosReview = PoolResultSchema.parse(await bo.call("GET", `/pool/sets/${setId}/result`));
+    expect(bosReview.questions[0]).toMatchObject({ timedOut: true, yourAnswer: null });
+    expect(bosReview.questions[0]).not.toHaveProperty("elapsedMs");
     await playSet(cy, setId, () => 2);
     const later = await anna.call("GET", `/pool/sets/${setId}/result`).then((r) => PoolResultSchema.parse(r));
+    expect(later.questions[0]).toMatchObject({ yourAnswer: first.options[0], timedOut: false, elapsedMs: alone.questions[0]!.elapsedMs });
     expect(later.players).toBe(3);
     expect(later.distribution.reduce((a, b) => a + b, 0)).toBe(3);
     expect(later.percentile).not.toBeNull();
     expect(later.rank).toBeGreaterThanOrEqual(1);
     expect(later.rank).toBeLessThanOrEqual(3);
+  });
+
+  it("can still review a finished result without a corresponding saved run", async () => {
+    const player = await Player.guest("Liv");
+    const set = catalog.mixed.at(-1)!;
+    await runInDurableObject(setStub(env, set.id), (_, ctx) => {
+      ctx.storage.sql.exec("INSERT INTO results VALUES (?, 0, 100000, ?)", player.id, "0".repeat(set.questionIds.length));
+    });
+    const result = PoolResultSchema.parse(await player.call("GET", `/pool/sets/${set.id}/result`));
+    expect(result.questions[0]).toMatchObject({ you: "wrong", correctAnswer: expect.any(String) });
+    expect(result.questions[0]).not.toHaveProperty("timedOut");
+    expect(result.questions[0]).not.toHaveProperty("yourAnswer");
   });
 
   it("includes mixed progress in the picker without opening a question or offering quarantined sets", async () => {

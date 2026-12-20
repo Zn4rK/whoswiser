@@ -92,7 +92,16 @@ export function aggregate(entries: readonly PoolEntry[], mine: PoolEntry): PoolA
   return { players: entries.length, distribution, rightCounts, ahead };
 }
 
-export function buildPoolResult(set: PoolSet, mine: PoolEntry, stats: PoolAggregate, bank: Bank, simulated: boolean): PoolResult {
+function reviewedAnswer(slot: Slot | null | undefined, options: string[]) {
+  if (!isAnswered(slot) || slot.choice === undefined) return {};
+  if (slot.choice === null) return { yourAnswer: null, timedOut: true };
+  // closeSlot already converted the shuffled choice to its original option index.
+  return { yourAnswer: options[slot.choice]!, timedOut: false, elapsedMs: slot.elapsedMs };
+}
+
+export function buildPoolResult(
+  set: PoolSet, mine: PoolEntry, stats: PoolAggregate, bank: Bank, simulated: boolean, mySlots?: PoolRun["slots"],
+): PoolResult {
   const others = stats.players - 1;
   return {
     setId: set.id,
@@ -108,10 +117,14 @@ export function buildPoolResult(set: PoolSet, mine: PoolEntry, stats: PoolAggreg
       const question = mustGet(bank, id);
       const you: Mark = mine.marks[i] ? "right" : "wrong";
       return {
+        category: question.category,
         topic: question.topic,
         question: question.question,
         correctAnswer: question.options[question.answer]!,
         you,
+        ...reviewedAnswer(mySlots?.[i], question.options),
+        explanation: question.explanation ?? null,
+        source: question.source ?? null,
         correctShare: stats.players > 0 ? (stats.rightCounts[i] ?? 0) / stats.players : 0,
       };
     }),

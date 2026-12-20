@@ -161,6 +161,12 @@ not isolate SQLite execution time or the trip from the client to the Worker.
 A retried answer is served from storage and is not counted twice. A question that was opened and
 abandoned times out as wrong for the game but is not counted in the statistics.
 
+After finishing a set, `GET /api/pool/sets/:id/result` includes the category,
+explanation and source for each question. The same query reads the caller's saved
+run to show their chosen answer and elapsed time. A timeout has `timedOut: true`,
+a null `yourAnswer` and no `elapsedMs`. If an older result has no saved choices,
+the review omits those personal fields and retains the original marks and ranking.
+
 ## Reports and review
 
 `POST /api/reports` stores the report in `UserDO` (one per player and question, answered

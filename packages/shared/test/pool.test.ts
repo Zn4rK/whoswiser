@@ -61,6 +61,30 @@ describe("pool run", () => {
     expect(revealPoolQuestion(run, set, bank, 120_000).index).toBe(1);
     expect(run.slots[0]).toMatchObject({ correct: false, choice: null });
   });
+
+  it("reviews the original option text after shuffling and omits the timeout penalty from personal times", () => {
+    const set = sets[0]!;
+    const run = newPoolRun(set, "u1");
+    const picks = ["right", "wrong b", null];
+    let now = 0;
+    for (const index of set.questionIds.keys()) {
+      const q = revealPoolQuestion(run, set, bank, now);
+      const picked = picks[index] ?? null;
+      const choice = picked === null ? null : q.options.indexOf(picked);
+      now = q.startsAt + index * 350;
+      answerPoolQuestion(run, set, { round: 0, index, choice }, bank, now);
+    }
+    const mine = entryOf(run);
+    const review = buildPoolResult(set, mine, aggregate([mine], mine), bank, false, run.slots);
+    expect(review.timeMs).toBe(350 + 8 * 20_000);
+    expect(review.questions[0]).toMatchObject({ you: "right", yourAnswer: "right", elapsedMs: 0, timedOut: false });
+    expect(review.questions[1]).toMatchObject({
+      you: "wrong", yourAnswer: "wrong b", correctAnswer: "right", elapsedMs: 350, timedOut: false,
+      explanation: "Because.", source: null,
+    });
+    expect(review.questions[2]).toMatchObject({ you: "wrong", yourAnswer: null, timedOut: true });
+    expect(review.questions[2]).not.toHaveProperty("elapsedMs");
+  });
 });
 
 describe("pool ranking", () => {
@@ -77,6 +101,8 @@ describe("pool ranking", () => {
     expect(result).toMatchObject({ rank: 3, percentile: 50, players: 5, score: 7, simulated: false });
     expect(result.questions[0]).toMatchObject({ you: "right", correctShare: 1, correctAnswer: "right" });
     expect(result.questions[9]).toMatchObject({ you: "wrong", correctShare: 0.2 });
+    // Marks alone can't tell us which answer the player chose or whether time ran out.
+    for (const key of ["yourAnswer", "timedOut", "elapsedMs"]) expect(result.questions[9]).not.toHaveProperty(key);
   });
 
   it("has no percentile when the player is alone", () => {

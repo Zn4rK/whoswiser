@@ -110,8 +110,13 @@ export class SetDO extends SqliteDurableObject<Env> {
   result(setId: string, userId: string): Result<PoolResult> {
     return attempt(() => {
       const set = this.set(setId);
-      const row = this.sql.exec<{ score: number; time_ms: number; marks: string }>("SELECT score, time_ms, marks FROM results WHERE user_id = ?", userId).toArray()[0];
+      // Only a finished result unlocks the review. Keep standings available even without a saved run.
+      const row = this.sql.exec<{ score: number; time_ms: number; marks: string; run: string | null }>(
+        "SELECT score, time_ms, marks, run FROM results LEFT JOIN runs USING (user_id) WHERE user_id = ?", userId,
+      ).toArray()[0];
       if (!row) throw new GameError("set_not_finished");
+      const run = row.run ? JSON.parse(row.run) as PoolRun : null;
+      const mySlots = run?.userId === userId && run.setId === setId ? run.slots : undefined;
       const mine: PoolEntry = { score: row.score, timeMs: row.time_ms, marks: [...row.marks].map((c) => c === "1") };
       const distribution = Array<number>(set.questionIds.length + 1).fill(0);
       for (const r of this.sql.exec<{ score: number; n: number }>("SELECT score, COUNT(*) AS n FROM results GROUP BY score")) distribution[r.score] = r.n;
@@ -119,7 +124,7 @@ export class SetDO extends SqliteDurableObject<Env> {
       for (const r of this.sql.exec<{ idx: number; players: number }>("SELECT idx, players FROM question_right")) rightCounts[r.idx] = r.players;
       const ahead = this.sql.exec<{ n: number }>("SELECT COUNT(*) AS n FROM results WHERE score > ? OR (score = ? AND time_ms < ?)", mine.score, mine.score, mine.timeMs).one().n;
       const players = distribution.reduce((sum, n) => sum + n, 0);
-      return buildPoolResult(set, mine, { players, distribution, rightCounts, ahead }, bankSv, false);
+      return buildPoolResult(set, mine, { players, distribution, rightCounts, ahead }, bankSv, false, mySlots);
     });
   }
 

@@ -209,10 +209,18 @@ export const PoolOverviewSchema = z.object({
 export type PoolOverview = z.infer<typeof PoolOverviewSchema>;
 
 export const PoolQuestionResultSchema = z.object({
+  category: z.string(),
   topic: z.string(),
   question: z.string(),
   correctAnswer: z.string(),
   you: MarkSchema,
+  /** Private to the player. A timeout is null. Older runs can lack these details. */
+  yourAnswer: z.string().nullable().optional(),
+  timedOut: z.boolean().optional(),
+  /** An unanswered question contributes to the total time but has no personal answer time. */
+  elapsedMs: z.number().nonnegative().optional(),
+  explanation: AnswerResultSchema.shape.explanation.optional(),
+  source: AnswerResultSchema.shape.source.optional(),
   /** Share (0–1) of all players, the viewer included, who answered right. */
   correctShare: z.number(),
 });
