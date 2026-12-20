@@ -6,6 +6,7 @@ import { readFileSync } from "node:fs";
 // triangle ranges for the owl's wearables. Check the shipped models.
 const taxonomy = JSON.parse(readFileSync(new URL("../questions/taxonomy.json", import.meta.url), "utf8"));
 const models = { owl: 16, trophy: 7, duel: 5, sofa: 2, friends: 3, code: 2 };
+const gestures = ["wave", "spin", "peek", "sleep", "cheer", "shy", "worry"];
 for (const id of [...taxonomy.categories.map(c => c.id), "mixed", "unknown"]) models[`topics/${id}`] = null;
 
 for (const [model, joints] of Object.entries(models)) {
@@ -18,14 +19,27 @@ for (const [model, joints] of Object.entries(models)) {
 
   test(`${model} geometry agrees with the three renderers`, () => {
     assert.ok(bones >= 1 && bones <= 16);
-    assert.deepEqual([magic, bones, poses, length], [0x314c574f, joints ?? bones, model === "owl" ? 252 : 36, 36]);
+    assert.deepEqual([magic, bones, poses, length], [0x314c574f, joints ?? bones, model === "owl" ? gestures.length * 36 : 36, 36]);
     assert.equal(start + matrices.byteLength, data.byteOffset + data.byteLength);
     assert.ok(count > 0 && count < 65536 && body > 0 && body <= crown && crown <= end);
     for (const limit of [body, crown, end]) assert.equal(limit % 3, 0);
     assert.ok(vertices.every(Number.isFinite) && matrices.every(Number.isFinite));
     assert.ok(triangles.every(i => i < count));
-    for (let i = 3; i < vertices.length; i += 12) {
-      assert.ok(Number.isInteger(vertices[i]) && vertices[i] >= 0 && vertices[i] < bones);
+    for (let i = 0; i < vertices.length; i += 12) {
+      const joint = vertices[i + 3];
+      assert.ok(Number.isInteger(joint) && joint >= 0 && joint < bones);
+      const normal = Math.hypot(vertices[i + 4], vertices[i + 5], vertices[i + 6]);
+      assert.ok(Math.abs(normal - 1) < 1e-4, `Invalid normal at vertex ${i / 12}`);
+    }
+    // Rigid triangles must not stretch between joints or cross the material
+    // branch in the fragment shaders as gloss is interpolated.
+    for (let i = 0; i < triangles.length; i += 3) {
+      const a = triangles[i] * 12;
+      for (let j = 1; j <= 2; j++) {
+        const b = triangles[i + j] * 12;
+        assert.equal(vertices[a + 3], vertices[b + 3]);
+        assert.equal(vertices[a + 7] < 0, vertices[b + 7] < 0);
+      }
     }
     if (model === "owl") {
       assert.ok(body < crown && crown < end);
@@ -41,6 +55,48 @@ for (const [model, joints] of Object.entries(models)) {
       }
     }
   });
+
+  if (model === "owl") {
+    const stride = bones * 16;
+    test("owl gestures start at rest and return there unless sleeping", () => {
+      const rest = matrices.subarray(0, stride);
+      gestures.forEach((name, clip) => {
+        const first = clip * length;
+        for (const frame of [first, first + length - 1]) {
+          if (name === "sleep" && frame !== first) continue;
+          // Hidden lids can face up or down at 0.001 scale. Allow that
+          // difference and float roundoff from a complete turn.
+          for (let i = 0; i < stride; i++) {
+            assert.ok(Math.abs(matrices[frame * stride + i] - rest[i]) < 0.003,
+              `${name} frame ${frame + 1}, joint ${Math.floor(i / 16)} jumps at rest`);
+          }
+        }
+      });
+    });
+
+    test("owl blinks hand off from each eye to its lid without a gap", () => {
+      // Interpolate matrix columns exactly as the clients do. Their lengths
+      // give eye height (local Z) and lid width (local X) even during a spin.
+      function scale(frame, joint, axis, t) {
+        const offset = frame * stride + joint * 16 + axis * 4;
+        const next = frame % length === length - 1 ? offset : offset + stride;
+        const component = i => matrices[offset + i] * (1 - t) + matrices[next + i] * t;
+        return Math.hypot(component(0), component(1), component(2));
+      }
+      for (let side = 0; side < 2; side++) {
+        const eye = 8 + side, lid = 10 + side;
+        assert.ok(scale(0, eye, 2, 0) > 0.9 && scale(0, lid, 0, 0) < 0.01, "Awake at rest");
+        const asleep = (gestures.indexOf("sleep") + 1) * length - 1;
+        assert.ok(scale(asleep, eye, 2, 0) < 0.01 && scale(asleep, lid, 0, 0) > 0.9, "Lids closed in sleep");
+        for (let frame = 0; frame < poses; frame++) {
+          for (const t of [0, 0.25, 0.5, 0.75]) {
+            assert.ok(Math.max(scale(frame, eye, 2, t), scale(frame, lid, 0, t)) > 0.05,
+              `Eye ${side + 1} disappears at frame ${frame + 1 + t}`);
+          }
+        }
+      }
+    });
+  }
 
   test(`${model} gestures move and fit the camera, including all accessories`, () => {
     let extent = 0;

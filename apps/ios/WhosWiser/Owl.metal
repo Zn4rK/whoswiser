@@ -43,8 +43,38 @@ fragment float4 owlFragment(Surface in [[stage_in]]) {
             + rim * float3(.13f,.14f,.21f) * (1.f + .48f*n.z);
         return float4(light, 1.f);
     }
-    float3 color = in.tint.rgb * (float3(.76,.71,.83) + key*float3(.37,.37,.31)
-                        + bounce*float3(.14,.11,.08)) * in.tint.a;
-    color += pow(key,6.f)*float3(.055,.05,.058) + rim*float3(.15,.102,.16)*(.7+.4*n.z);
-    return float4(mix(color,in.tint.rgb,.72f*in.gloss),1);
+    // Owl finishes use positive values. The plum pile has a soft grazing
+    // sheen, the satin bow follows the key, and the gaze catches a window.
+    float facing = clamp(-n.y,0.f,1.f);
+    float sky = clamp(.48f + .52f*n.z,0.f,1.f);
+    float soft = clamp(.42f + .58f*dot(n,float3(-.44f,-.62f,.65f)),0.f,1.f);
+    float fill = max(0.f, dot(n,float3(.73f,-.39f,.56f)));
+    float shine = max(0.f,dot(n,float3(-.352f,-.843f,.407f)));
+    float3 base = in.tint.rgb * in.tint.a;
+    float3 light = base * (float3(.49f,.40f,.56f) + sky*float3(.26f,.26f,.23f)
+                + soft*float3(.36f,.34f,.31f) + fill*float3(.11f,.12f,.103f)
+                + bounce*float3(.229f,.178f,.14f));
+    // Back light follows the upper silhouette and a warm bounce lifts the underside.
+    float fringe = (1.0f-facing)*(1.0f-facing);
+    light += fringe * mix(float3(.091f,.027f,.064f),float3(.38f,.275f,.414f),sky*sky);
+    if (in.gloss > .94f) {
+        light = float3(1.f);
+    } else if (in.gloss > .76f) {
+        float lower = smoothstep(.16f,.88f,-n.z);
+        float3 iris = mix(base*.59f, base + float3(.23f,.076f,.135f),lower);
+        float3 glass = float3(.09f,.071f,.133f) * smoothstep(.23f,.80f,n.z) +
+            float3(.155f,.137f,.21f) * pow(shine,16.f);
+        light = iris + glass + rim*float3(.020f,.006f,.02f);
+    } else if (in.gloss > .55f) {
+        light = base * (.945f + .045f*soft) - fringe * float3(.104f,.124f,.076f);
+    } else if (in.gloss > .2f) {
+        light += float3(.17f,.17f,.1f)*pow(shine,11.f) +
+            float3(.09f,.088f,.05f)*pow(fill,8.f) + .024f*key;
+    } else if (in.gloss > .08f) {
+        light = base * (.657f + .262f*soft + .097f*sky + .043f*bounce);
+        light += float3(.047f,.016f,.06f) + .038f*rim;
+    } else {
+        light += float3(.107f,.073f,.118f)*pow(shine,6.f) + float3(.022f,.012f,.026f)*sky;
+    }
+    return float4(light, 1.f);
 }

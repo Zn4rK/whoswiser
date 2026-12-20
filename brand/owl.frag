@@ -33,8 +33,38 @@ void main() {
         gl_FragColor = vec4(light, 1.);
         return;
     }
-    vec3 light = tint.rgb * (vec3(.76,.71,.83) + key*vec3(.37,.37,.31)
-                      + bounce*vec3(.14,.11,.08)) * tint.a;
-    light += pow(key,6.) * vec3(.055,.05,.058) + rim*vec3(.15,.102,.16)*(.7+.4*n.z);
-    gl_FragColor = vec4(mix(light, tint.rgb, .72*gloss), 1.);
+    // Owl finishes use positive values. The plum pile has a soft grazing
+    // sheen, the satin bow follows the key, and the gaze catches a window.
+    float facing = clamp(-n.y,0.,1.);
+    float sky = clamp(.48 + .52*n.z,0.,1.);
+    float soft = clamp(.42 + .58*dot(n,vec3(-.44,-.62,.65)),0.,1.);
+    float fill = max(0., dot(n,vec3(.73,-.39,.56)));
+    float shine = max(0.,dot(n,vec3(-.352,-.843,.407)));
+    vec3 base = tint.rgb * tint.a;
+    vec3 light = base * (vec3(.49,.40,.56) + sky*vec3(.26,.26,.23)
+                + soft*vec3(.36,.34,.31) + fill*vec3(.11,.12,.103)
+                + bounce*vec3(.229,.178,.14));
+    // Back light follows the upper silhouette and a warm bounce lifts the underside.
+    float fringe = (1.0-facing)*(1.0-facing);
+    light += fringe * mix(vec3(.091,.027,.064),vec3(.38,.275,.414),sky*sky);
+    if (gloss > .94) {
+        light = vec3(1.);
+    } else if (gloss > .76) {
+        float lower = smoothstep(.16,.88,-n.z);
+        vec3 iris = mix(base*.59, base + vec3(.23,.076,.135),lower);
+        vec3 glass = vec3(.09,.071,.133) * smoothstep(.23,.80,n.z) +
+            vec3(.155,.137,.21) * pow(shine,16.);
+        light = iris + glass + rim*vec3(.020,.006,.02);
+    } else if (gloss > .55) {
+        light = base * (.945 + .045*soft) - fringe * vec3(.104,.124,.076);
+    } else if (gloss > .2) {
+        light += vec3(.17,.17,.1)*pow(shine,11.) +
+            vec3(.09,.088,.05)*pow(fill,8.) + .024*key;
+    } else if (gloss > .08) {
+        light = base * (.657 + .262*soft + .097*sky + .043*bounce);
+        light += vec3(.047,.016,.06) + .038*rim;
+    } else {
+        light += vec3(.107,.073,.118)*pow(shine,6.) + vec3(.022,.012,.026)*sky;
+    }
+    gl_FragColor = vec4(light, 1.);
 }

@@ -14,14 +14,35 @@ const browser = await chromium.launch({
 try {
   const page = await browser.newPage({ viewport: { width: 1440, height: 980 } });
   page.setDefaultTimeout(10_000);
-  const errors = [], models = [], api = [];
+  const errors = [], models = [], owls = [], api = [];
   page.on("pageerror", e => errors.push(e.message));
   page.on("request", r => {
     const { pathname } = new URL(r.url());
     if (/\/assets\/topics-.*\.bin$/.test(pathname)) models.push(pathname);
+    if (/\/assets\/owl-.*\.bin$/.test(pathname)) owls.push(pathname);
     if (pathname.startsWith("/api/")) api.push(pathname);
   });
   await page.goto(origin);
+  // The hero shares its shaders with the topic list. The sofa, gloves and
+  // trophy have independent buffers and must not count as owl downloads.
+  const owl = page.locator(".owl.playing").first();
+  const turn = page.getByRole("button", { name: "Snurra på ugglan" });
+  await owl.waitFor();
+  const front = await owl.locator("canvas").evaluate(canvas => canvas.toDataURL());
+  await turn.click();
+  await page.waitForFunction(previous => {
+    const canvas = document.querySelector(".owl.playing canvas");
+    return canvas && canvas.toDataURL() !== previous;
+  }, front);
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await turn.waitFor({ state: "detached" });
+  const poster = page.locator(".owl img").first();
+  await poster.waitFor();
+  await poster.evaluate(img => img.decode());
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await owl.waitFor();
+  assert.equal(owls.length, 1, "The same owl mesh survives a motion preference change");
+
   const open = page.getByText("Utforska kategorierna");
   await open.scrollIntoViewIfNeeded();
   await page.evaluate(() => document.fonts.ready);
@@ -108,7 +129,7 @@ try {
   assert.equal(await first.locator("img").isVisible(), true);
   assert.deepEqual(api, []);
   assert.deepEqual(errors, []);
-  console.log(count, "distinct topics, one download, no API calls, six widths and reduced motion passed");
+  console.log(count, "distinct topics, one topic archive, one owl, no API calls, six widths and reduced motion passed");
 } finally {
   await browser.close();
 }

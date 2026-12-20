@@ -10,7 +10,7 @@ from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 
 
-def write_rig(path, scene, bones, accessories=(), *, poses=None, material=None):
+def write_rig(path, scene, bones, accessories=(), *, poses=None, material, pigment=None):
     scene.frame_set(1)
     deps = bpy.context.evaluated_depsgraph_get()
     vertices, triangles, ends = [], [], []
@@ -35,10 +35,12 @@ def write_rig(path, scene, bones, accessories=(), *, poses=None, material=None):
             world_n = obj.matrix_world.to_3x3().inverted().transposed()
             paint = ob.data.materials[0]
             rgb = [min(1.0, max(0, c)**(1/2.2)) for c in paint.diffuse_color[:3]]
-            shine = material(paint) if material else int(paint.name in ['Catchlight', 'Iris.001', 'Eye'])
+            shine = material(paint)
             offset = len(vertices)
             for v in mesh.vertices:
-                vertices.append((bind @ v.co, joint, (normals @ v.normal).normalized(), shine, rgb,
+                point = bind @ v.co
+                tint = pigment(ob, point, rgb) if pigment else rgb
+                vertices.append((point, joint, (normals @ v.normal).normalized(), shine, tint,
                                  obj.matrix_world @ v.co, (world_n @ v.normal).normalized()))
             mesh.calc_loop_triangles()
             triangles.extend(tuple(offset+i for i in t.vertices) for t in mesh.loop_triangles)
@@ -54,13 +56,10 @@ def write_rig(path, scene, bones, accessories=(), *, poses=None, material=None):
     # Subtle contact shading at seams. Accessories must not cast permanent shadows.
     points = [v[5] for v in vertices]
     body = triangles[:ends[0]//3]
-    if material:
-        # Only bake ambient occlusion from the same rigid part. A cushion
-        # jumping into the air must not leave a dark outline on the sofa.
-        trees = [BVHTree.FromPolygons(points, [t for t in body if vertices[t[0]][1] == i],
-                                      all_triangles=True) for i in range(len(bones))]
-    else:
-        trees = [BVHTree.FromPolygons(points, body, all_triangles=True)] * len(bones)
+    # A blink must not leave the pupil's shadow on the mask, nor a jumping
+    # cushion on the sofa. Only bake contact within each rigid joint.
+    trees = [BVHTree.FromPolygons(points, [t for t in body if vertices[t[0]][1] == i],
+                                  all_triangles=True) for i in range(len(bones))]
     rays = []
     for i in range(32):
         angle, radius = i*2.399963, sqrt((i+.5)/32)
@@ -72,12 +71,12 @@ def write_rig(path, scene, bones, accessories=(), *, poses=None, material=None):
             rotation = direction.to_track_quat('Z','Y')
             start = pos+direction*.012
             hits = 0
-            if shine < 0 or (not shine and bone not in [10,11]):
+            if shine < .55:  # Keep the whites, irises and catchlights clear.
                 for ray in rays:
                     distance = trees[bone].ray_cast(start, rotation @ ray, .43)[3]
                     if distance is not None:
                         hits += (1-distance/.43)
-            out.write(struct.pack('<12f', *point,bone,*normal,shine,*rgb,1-(.29 if material else .48)*hits/len(rays)))
+            out.write(struct.pack('<12f', *point,bone,*normal,shine,*rgb,1-.29*hits/len(rays)))
         for tri in triangles:
             out.write(struct.pack('<3H',*tri))
         out.write(bytes((-out.tell())%4))
