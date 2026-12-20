@@ -57,8 +57,8 @@ internal fun Modifier.featurePanel(
     val (light, deep, relief) = when (color) {
         Lavender -> Triple(Color(0xFFF1E3FF), Color(0xFFD5B3FB), Color(0xFFAD83D6))
         Butter -> Triple(Color(0xFFFFF8E1), Color(0xFFFFEBB4), Color(0xFFEACD85))
-        Pink -> Triple(Color(0xFFFFE1DE), Color(0xFFF5B0B9), Color(0xFFD58D9B))
-        Mint -> Triple(Color(0xFFD3F2ED), Color(0xFF90D6CE), Color(0xFF6CB3AE))
+        Pink -> Triple(Color(0xFFFFE7DE), Color(0xFFF6C6C1), Color(0xFFDBA6A1))
+        Mint -> Triple(Color(0xFFDFF3EE), Color(0xFFADDBD6), Color(0xFF82BCB5))
         else -> Triple(Color(0xFFFFE896), Color(0xFFFFB958), Color(0xFFDF8B37))
     }
     val face = Brush.linearGradient(listOf(light, deep))
@@ -162,6 +162,9 @@ internal fun Countdown(limit: Long, remaining: () -> Long) {
             drawCircle(Edge, radius, style = Stroke(width))
             drawArc(if (left <= 5_000L) Color(0xFFB62D48) else Accent, -90f, fraction * 360f, false,
                 Offset(inset, inset), Size(radius * 2f, radius * 2f), style = Stroke(width, cap = StrokeCap.Round))
+        }
+        if (seconds in 1L..5L && android.animation.ValueAnimator.areAnimatorsEnabled()) {
+            Owl(35.dp, Modifier.align(Alignment.CenterStart).offset(x = (-35).dp), mood = "worry")
         }
         FitText(seconds.toString(), Modifier.size(32.dp), 19, style = QuizType.number)
     }

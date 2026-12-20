@@ -69,7 +69,7 @@ internal class PoolChoices(private val overview: Pool?) {
 @Serializable data class ResultRow(val question: String, val correctAnswer: String, val you: String, val correctShare: Double)
 @Serializable data class PoolResult(
     val category: String?, val score: Int, val players: Int, val rank: Int, val timeMs: Long,
-    val percentile: Double?, val questions: List<ResultRow>, val distribution: List<Int>,
+    val percentile: Double?, val questions: List<ResultRow>, val distribution: List<Int>, val setId: String = "",
 )
 @Serializable data class Category(
     val category: String, val answered: Int, val correct: Int, val level: Int,
@@ -82,6 +82,15 @@ internal class PoolChoices(private val overview: Pool?) {
     val scopes: Scopes, val strongest: String?, val weakest: String?,
 )
 @Serializable data class Player(val name: String, val score: Int, val choice: Int? = null)
+@Serializable data class RoomAward(val kind: String, val names: List<String>, val value: Int) {
+    val title get() = if (kind == "fastest") "Snabbast på knappen" else "Kvällens skräll"
+    val winners get() = if (names.size > 2) "${names.size} delar priset" else names.joinToString(" & ")
+    val detail get() = when {
+        kind == "fastest" -> String.format(swedish, "%.2f s", value / 1000.0)
+        value == 1 -> "Ensam rätt 1 gång"
+        else -> "Ensam rätt $value gånger"
+    }
+}
 internal data class AnswerVoter(val name: String, val mine: Boolean = false) {
     val label get() = if (mine) "$name (du)" else name
 }
@@ -122,8 +131,14 @@ internal fun difficultyLabel(difficulty: String?) = when (difficulty) {
     val answered: Int, val question: Question?, val correctChoice: Int?, val serverNow: Long,
     val you: String? = null, val choice: Int? = null, val yourAnswerCorrect: Boolean? = null,
     val details: RoomDetails? = null, val game: Int = 1, val voting: Voting? = null,
+    val awards: List<RoomAward> = emptyList(),
 ) {
     val questionCount get() = if (total == 1) "1 fråga" else "$total frågor"
+    val winnerTitle: String get() {
+        val first = players.firstOrNull() ?: return "Quizet är slut!"
+        return if (players.getOrNull(1)?.score == first.score) "Delad seger!" else "${first.name} vinner!"
+    }
+    fun rank(player: Player) = players.indexOfFirst { it.score == player.score } + 1
     fun sameTurn(other: Room) = code == other.code && game == other.game && index == other.index
     fun acceptsUpdate(other: Room): Boolean {
         if (code != other.code || game != other.game) return code == other.code && other.game > game

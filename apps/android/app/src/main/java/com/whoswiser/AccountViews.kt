@@ -165,6 +165,7 @@ internal fun ProfileAccount(game: Game) {
                     }
                 }
             }
+            GameplayAudioToggle()
             ServerSettings(game)
         }
     }

@@ -8,7 +8,13 @@ import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.activity.compose.BackHandler
+import androidx.compose.material.icons.rounded.DateRange
+import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.Person
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LocalLifecycleOwner
+import androidx.lifecycle.repeatOnLifecycle
+import kotlinx.coroutines.delay
 import androidx.compose.material.icons.rounded.Lock
 import androidx.compose.material.icons.rounded.Settings
 import androidx.compose.material3.*
@@ -135,6 +141,17 @@ enum class HomeAction { Profile, Duel, Sofa }
 @Composable
 fun Home(game: Game, scroll: ScrollState) {
     val scope = rememberCoroutineScope()
+    val owner = LocalLifecycleOwner.current
+    LaunchedEffect(owner, game) {
+        owner.lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED) {
+            while (true) {
+                game.refreshProgress()
+                delay(PlayerProgress.untilTomorrow())
+            }
+        }
+    }
+    val firstTurn = game.duels.firstOrNull { it.action == "pick" || it.action == "play" }
+    val resume = game.progress?.resume
     Column(Modifier.widthIn(max = 540.dp).fillMaxSize()) {
         BoxWithConstraints(Modifier.weight(1f).fillMaxWidth()) {
             val short = maxHeight < 600.dp
@@ -142,21 +159,72 @@ fun Home(game: Game, scroll: ScrollState) {
             val top = if (short) Space.item else Space.screen
             val brand = if (short) 190.dp else 222.dp
             val reserved = top * 2 + gap * 4 + brand * (177f / 1010f) + 48.dp
-            // Signed-in players should see the start of their turn list without waiting for it to load.
-            val duels = if (game.guest) 0.dp else 128.dp
-            val room = (maxHeight - reserved - duels).coerceIn(348.dp, 498.dp)
+            // The daily tile has a fixed slot even before its server snapshot arrives.
+            val shortcuts = (76.dp + gap) * (if (firstTurn == null && resume == null) 1 else 2)
+            val room = (maxHeight - reserved - shortcuts).coerceIn(348.dp, 498.dp)
             Column(
                 Modifier.fillMaxWidth().verticalScroll(scroll).padding(horizontal = Space.screen, vertical = top),
                 verticalArrangement = Arrangement.spacedBy(gap),
             ) {
                 Wordmark(Modifier.width(brand).align(Alignment.CenterHorizontally))
                 PlayerHeader(game)
-                MainMode(room * .46f, game::browse)
+                if (firstTurn != null) {
+                    Shortcut("Din tur · Rond ${firstTurn.round + 1}", firstTurn.other ?: "Dela kod ${firstTurn.code}",
+                        { GameArt(R.drawable.duel, 44) }, SelectedTab) { game.match(firstTurn.id) }
+                } else if (resume != null) ResumeSet(game, resume)
+                MainMode(room * .46f, game.accessory, game::browse)
                 MultiplayerModes(game, room * .54f, gap)
-                if (!game.guest) ActiveDuels(game)
+                if (firstTurn != null && resume != null) ResumeSet(game, resume)
+                val daily = game.progress?.daily
+                val retry = game.progressFailed
+                Shortcut("Dagens utmaning",
+                    if (retry) "Försök hämta dagens quiz igen" else daily?.detail ?: "Nytt quiz varje dag", {
+                        Box(Modifier.size(42.dp).background(if (daily?.completed == true) CorrectTint else Butter, CircleShape),
+                            contentAlignment = Alignment.Center) {
+                            Icon(if (daily?.completed == true) Icons.Rounded.Check else Icons.Rounded.DateRange,
+                                null, tint = Ink)
+                        }
+                    }) {
+                    if (daily != null && !retry) game.openTicket(daily.ticket)
+                    else scope.launch {
+                        game.refreshProgress()
+                        if (!game.progressFailed) game.progress?.daily?.let { game.openTicket(it.ticket) }
+                    }
+                }
+                if (!game.guest) ActiveDuels(game, firstTurn)
             }
         }
         HomeBar(game) { scope.launch { scroll.animateScrollTo(0) } }
+    }
+}
+
+@Composable
+private fun ResumeSet(game: Game, ticket: Ticket) {
+    val topic = ticket.category ?: MIXED
+    Shortcut("Fortsätt · $topic", "${ticket.answered} av ${ticket.questionCount} svar",
+        { TopicIcon(topic, 36) }, Mist) { game.openTicket(ticket) }
+}
+
+@Composable
+private fun Shortcut(title: String, detail: String, icon: @Composable () -> Unit,
+                     color: Color = Color.White, action: () -> Unit) {
+    Tile(color = color, action = action, padding = Space.item, horizontalPadding = Space.group, radius = ShapeSize.action) {
+        Row(Modifier.fillMaxWidth().heightIn(min = 48.dp), verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(Space.item)) {
+            icon()
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
+                Title(title, 18)
+                Copy(detail, size = 14)
+            }
+            HomeIcon(HomeSymbol.Arrow, 18)
+        }
+    }
+}
+
+@Composable
+internal fun ProfileAvatar(category: String, size: Int) {
+    Box(Modifier.size(size.dp).background(topicPaper(category), CircleShape), contentAlignment = Alignment.Center) {
+        TopicIcon(category, size * 7 / 10)
     }
 }
 
@@ -166,11 +234,12 @@ private fun PlayerHeader(game: Game) {
         horizontalArrangement = Arrangement.spacedBy(Space.item)) {
         Row(Modifier.weight(1f).tilePress(game::profile), verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-            Avatar(game.name, if (game.pendingHome == HomeAction.Profile) Mist else Lavender, size = 48)
+            ProfileAvatar(game.avatar, 48)
             Column {
                 Text(game.name, style = QuizType.heading, color = Ink, fontSize = 22.sp,
                     maxLines = 1, overflow = TextOverflow.Ellipsis)
-                Copy(if (game.guest) "Gäst" else "Profil", size = 15)
+                val level = game.progress?.let { "Nivå ${Collectibles.level(it.correct)}" }
+                Copy(level ?: if (game.guest) "Gäst" else "Profil", size = 15)
             }
         }
         Row(Modifier.tilePress(game::join).semantics { contentDescription = "Ange duellkod" }
@@ -184,7 +253,7 @@ private fun PlayerHeader(game: Game) {
 }
 
 @Composable
-private fun MainMode(height: Dp, play: () -> Unit) {
+private fun MainMode(height: Dp, accessory: String?, play: () -> Unit) {
     val fontScale = LocalDensity.current.fontScale
     val center = if (fontScale > 1.15f) .81f else .75f
     BoxWithConstraints(Modifier.fillMaxWidth().arrive().tilePress(play)
@@ -205,7 +274,7 @@ private fun MainMode(height: Dp, play: () -> Unit) {
                 HomeIcon(HomeSymbol.Arrow, 19, Color.White)
             }
         }
-        Owl(side, Modifier.align(Alignment.CenterEnd).offset(x = (side - area) / 2), interactive = true)
+        Owl(side, Modifier.align(Alignment.CenterEnd).offset(x = (side - area) / 2), interactive = true, accessory = accessory)
     }
 }
 
@@ -315,8 +384,10 @@ private fun RowScope.HomeItem(
 }
 
 @Composable
-private fun ActiveDuels(game: Game) {
-    val turns = game.duels.count { it.action == "pick" || it.action == "play" }
+private fun ActiveDuels(game: Game, priority: Duel?) {
+    val others = game.duels.filterNot { it.id == priority?.id }
+    if (others.isEmpty() && priority != null) return
+    val turns = others.count { it.action == "pick" || it.action == "play" }
     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
         Title("Dina dueller", 23, modifier = Modifier.weight(1f))
         if (turns > 0) Tag("Din tur · $turns", Ink, Mint)
@@ -327,7 +398,7 @@ private fun ActiveDuels(game: Game) {
             Copy("Här ser du dina matcher när du utmanat en vän.", size = 15)
         }
     }
-    game.duels.sortedBy { when (it.action) { "done" -> 2; "wait" -> 1; else -> 0 } }.forEach { duel ->
+    others.sortedBy { when (it.action) { "done" -> 2; "wait" -> 1; else -> 0 } }.forEach { duel ->
         Tile(action = { game.match(duel.id) }, padding = Space.group) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
                 Avatar(duel.other ?: "?", if (duel.other == null) Mist else Lavender)

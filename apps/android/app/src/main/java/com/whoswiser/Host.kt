@@ -11,6 +11,7 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.geometry.*
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
@@ -35,7 +36,8 @@ import kotlinx.serialization.json.*
 import kotlin.math.floor
 
 @Composable
-fun Host(game: Game, page: Screen.Host, cast: HostCast?, present: () -> Unit) {
+internal fun Host(game: Game, page: Screen.Host, cast: HostCast?, points: PointAnchors,
+                  receipt: AnswerRuns.Receipt?, present: () -> Unit) {
     val context = LocalContext.current
     val room = page.room
     val guest = guestLink(game.origin, room.code)
@@ -99,12 +101,14 @@ fun Host(game: Game, page: Screen.Host, cast: HostCast?, present: () -> Unit) {
         CTA(room.advanceLabel(game.advancing), enabled = room.players.isNotEmpty() && !game.busy) { game.advance(room) }
     } else {
         if (room.phase == "finished") {
-            FinalScore(room)
+            RoomWinner(room)
+            ScorePodium(room)
+            RoomAwards(room)
             CTA("Spela igen", enabled = !game.busy) { game.replay(room) }
             Copy(if (room.players.isEmpty()) "Bjud in nya spelare med samma rumskod." else "Samma spelare och rumskod, nya frågor.",
                 centered = true, size = 14)
             TextButton(enabled = !game.busy, onClick = { game.sofa(fresh = true) }) { Text("Skapa nytt rum") }
-        } else if (q != null && turn != null) HostQuestion(game, page, q, turn, wide)
+        } else if (q != null && turn != null) HostQuestion(game, page, q, turn, wide, points, receipt)
         RoomInfo(room, showTally = false)
         if (room.phase == "finished") ScreenControls(cast) { instructions = true }
     }
@@ -158,25 +162,6 @@ internal fun RoomInfo(room: Room, showTally: Boolean = true) {
 }
 
 @Composable
-private fun FinalScore(room: Room) {
-    val first = room.players.firstOrNull()
-    val title = when {
-        first == null -> "Inga spelare kvar"
-        room.players.getOrNull(1)?.score == first.score -> "Delad seger!"
-        else -> "${first.name} vinner!"
-    }
-    Row(Modifier.fillMaxWidth().arrive().featurePanel(leadingArt = true).padding(Space.panel),
-        verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.group)) {
-        if (first != null) Prize(72)
-        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
-            Title("Slutresultat", 15, style = QuizType.label)
-            Title(title, 26, modifier = Modifier.semantics { heading() })
-            if (first != null) Copy("${first.score} av ${room.total} rätt", Ink)
-        }
-    }
-}
-
-@Composable
 internal fun RoomStandings(room: Room, host: Game? = null) {
     if (room.players.isEmpty()) return
     val finished = room.phase == "finished"
@@ -191,7 +176,7 @@ internal fun RoomStandings(room: Room, host: Game? = null) {
             if (!finished && index > 0) HorizontalDivider(color = Edge)
             val me = host != null && player.name == room.you
             // The server sorts by descending score. Use each score's first place for ties.
-            val place = if (finished) room.players.indexOfFirst { it.score == player.score } + 1 else null
+            val place = if (finished) room.rank(player) else null
             val row = if (!finished) Modifier else {
                 val fill = when {
                     place == 1 -> Butter
@@ -285,7 +270,8 @@ internal fun CancelQuiz(game: Game, room: Room, mirrored: Boolean = false) {
 }
 
 @Composable
-private fun HostQuestion(game: Game, page: Screen.Host, q: Question, turn: RoomTurn, wide: Boolean) {
+private fun HostQuestion(game: Game, page: Screen.Host, q: Question, turn: RoomTurn, wide: Boolean,
+                         points: PointAnchors, receipt: AnswerRuns.Receipt?) {
     val room = page.room
     val compact = wide || LocalConfiguration.current.screenHeightDp < 720 || LocalDensity.current.fontScale > 1.15f
     val selected = room.choice ?: page.pendingChoice
@@ -318,6 +304,7 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question, turn: RoomT
                     Box(Modifier.weight(1f).then(turn.reveal(index))) {
                         Option(index, q.options[index], mark, voters = room.votersFor(index),
                             compact = compact, reserveNames = !compact, celebrate = verdict == true && selected == index,
+                            points = points.takeIf { verdict == true && selected == index },
                             action = if (room.canAnswer && selected == null && turn.canAnswer && !game.busy)
                                 ({ game.answerRoom(room, index) }) else null)
                     }
@@ -334,9 +321,11 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question, turn: RoomT
     }
     if (room.playing) {
         // Keep the same reaction mounted when the public reveal follows a private answer.
-        Row(turn.reveal(), verticalAlignment = Alignment.CenterVertically,
+        Row(Modifier.heightIn(min = 44.dp).then(turn.reveal()), verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-            if (verdict != null) PersonalVerdict(verdict, showPoint = true)
+            if (verdict != null) Box(Modifier.onGloballyPositioned(points::verdict)) {
+                PersonalVerdict(verdict, showPoint = true, streak = receipt?.count ?: 0)
+            }
             else {
                 val status = when {
                     room.choice != null -> "Svar låst"

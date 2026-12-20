@@ -48,7 +48,7 @@ val Mint = Color(0xFFB6E5DC)
 val Coral = Color(0xFFFFB6AD)
 val Mist = Color(0xFFF3EAF9)
 val Muted = Color(0xFF68556D)
-val Edge = Color(0xFFEDE1E2)
+val Edge = Color(0xFFF0E7E5)
 internal val TintedEdge = Color(0x22291837)
 internal val EdgeWidth = 1.dp
 // Keep verdicts distinct from mint game tiles, vote selections and player colours.
@@ -93,7 +93,7 @@ internal fun Modifier.surfaceFace(color: Color, shape: Shape, stroke: BorderStro
     drawWithCache {
         val outline = shape.createOutline(size, layoutDirection, this)
         onDrawBehind {
-            translate(top = 2.dp.toPx()) {
+            translate(top = 1.dp.toPx()) {
                 drawOutline(outline, Color(0xFFEADBE0))
             }
         }
@@ -261,7 +261,7 @@ internal fun Modifier.answerFace(mark: AnswerMark, shape: Shape): Modifier {
     return drawWithCache {
         val outline = shape.createOutline(size, layoutDirection, this)
         onDrawBehind {
-            translate(top = 2.dp.toPx()) { drawOutline(outline, style.lip) }
+            translate(top = 1.dp.toPx()) { drawOutline(outline, style.lip) }
             drawOutline(outline, style.face)
         }
     }.clip(shape).border(EdgeWidth, style.stroke, shape)

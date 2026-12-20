@@ -156,72 +156,48 @@ internal fun Piece(art: Int, clip: Int, stagger: Long, modifier: Modifier) {
     Frames(art, sheet, frame, modifier)
 }
 
-/** 36 renders in a 6×6 WebP. Keep only the still at rest, including while backgrounded. */
+/** Animate joints in the shared mesh. Costume pieces follow the skull during every gesture. */
 @Composable
 internal fun Owl(
     side: Dp, modifier: Modifier = Modifier, interactive: Boolean = false, reaction: AnswerMark? = null,
+    accessory: String? = null, mood: String? = null,
 ) {
-    val resources = LocalContext.current.resources
     val owner = LocalLifecycleOwner.current
     val enabled = ValueAnimator.areAnimatorsEnabled()
-    var greeted by rememberSaveable { mutableStateOf(false) }
-    val greeting = if (reaction == AnswerMark.Wrong) R.drawable.owl_peek else R.drawable.owl_wave
-    var gesture by remember { mutableStateOf(if (greeted || !enabled) null else greeting) }
-    var frames by remember { mutableStateOf<ImageBitmap?>(null) }
-    var frame by remember { mutableIntStateOf(0) }
-    val requested = gesture
-    if (enabled && requested == null && reaction == null) {
-        LaunchedEffect(owner) {
-            owner.lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
-                delay(4500)
-                if (gesture == null && ValueAnimator.areAnimatorsEnabled()) gesture = R.drawable.owl_peek
-            }
+    var active by remember(owner) { mutableStateOf(false) }
+    LaunchedEffect(owner) {
+        owner.lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
+            active = true
+            try { kotlinx.coroutines.awaitCancellation() } finally { active = false }
         }
     }
-    if (enabled && requested != null) {
-        LaunchedEffect(owner, requested) {
-            owner.lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
-                if (requested != gesture) return@repeatOnLifecycle
-                greeted = true
-                try {
-                    frames = withContext(Dispatchers.IO) {
-                        // Keep the 42dp sticker at a quarter of the sheet memory.
-                        val options = BitmapFactory.Options().apply { inSampleSize = if (reaction == null) 1 else 2 }
-                        BitmapFactory.decodeResource(resources, requested, options)?.asImageBitmap()?.apply { prepareToDraw() }
-                    } ?: return@repeatOnLifecycle
-                    val duration = if (reaction == null) 2_000 else 1_500
-                    animate(0f, 36f, animationSpec = tween(duration, easing = LinearEasing)) { value, _ ->
-                        frame = value.toInt().coerceAtMost(35)
-                    }
-                } finally {
-                    frames = null
-                    frame = 0
-                    if (gesture == requested) gesture = null
-                }
-            }
-        }
+    var turn by remember { mutableIntStateOf(0) }
+    var ready by remember { mutableStateOf(false) }
+    val pose = when {
+        !enabled -> 0
+        mood == "cheer" -> 4
+        mood == "worry" -> 6
+        reaction == AnswerMark.Wrong -> 5
+        turn > 0 -> 1
+        else -> 0
     }
     val tap = if (interactive && enabled) Modifier.clickable(
         interactionSource = remember { MutableInteractionSource() }, indication = null,
-        role = Role.Button, onClickLabel = "Snurra",
-        onClick = { gesture = R.drawable.owl_spin },
+        role = Role.Button, onClickLabel = "Snurra", onClick = { turn++ },
     ).semantics { contentDescription = "Ugglan" } else Modifier
-
-    fun Modifier.glint(delay: Float) = graphicsLayer {
-        val t = ((frame / 35f - delay) / .55f).coerceIn(0f, 1f)
-        val accent = sin(PI * t).toFloat()
-        rotationZ = 18f * accent
-        scaleX = 1f + .18f * accent
-        scaleY = scaleX
-    }
     Box(modifier.size(side).then(tap), contentAlignment = Alignment.Center) {
-        val area = Modifier.fillMaxSize(if (reaction == null) .93f else 1f)
-        Frames(R.drawable.owl, frames, frame, area)
-        if (reaction != null) return@Box
-        Symbol(Emblem.Spark, 22, Color(0xFFF88432), Modifier.align(Alignment.TopStart)
-            .offset(side * .06f, side * .14f).glint(.10f))
-        Symbol(Emblem.Spark, 15, Color.White, Modifier.align(Alignment.BottomEnd)
-            .offset(x = -(side * .065f), y = -(side * .21f)).glint(.38f))
+        if (!ready) Image(painterResource(R.drawable.owl), null, Modifier.fillMaxSize(.93f))
+        androidx.compose.ui.viewinterop.AndroidView(
+            factory = { OwlSurface(it) { shown -> ready = shown } },
+            modifier = Modifier.fillMaxSize(.93f),
+            update = { it.show(pose, turn, accessory, interactive, !enabled, active) },
+        )
+        if (interactive) {
+            Symbol(Emblem.Spark, 22, Color(0xFFF88432), Modifier.align(Alignment.TopStart)
+                .offset(side * .06f, side * .14f))
+            Symbol(Emblem.Spark, 15, Color.White, Modifier.align(Alignment.BottomEnd)
+                .offset(x = -(side * .065f), y = -(side * .21f)))
+        }
     }
 }
 

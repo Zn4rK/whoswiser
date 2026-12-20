@@ -89,7 +89,7 @@ fun Context.share(text: String) {
 private fun Quiz(game: Game) {
     val page = game.screen
     val pick = game.pendingPick?.takeIf {
-        page is Screen.Browse || page is Screen.PlayerProfile || page is Screen.Match || page is Screen.Result
+        page == Screen.Home || page is Screen.Browse || page is Screen.PlayerProfile || page is Screen.Match || page is Screen.Result
     }
     val owner = LocalLifecycleOwner.current
     val focus = LocalFocusManager.current
@@ -153,7 +153,7 @@ private fun Quiz(game: Game) {
     // The receiver resolves codes against its own origin. Never send local test codes to it.
     val cast = if (page is Screen.Host && BuildConfig.CAST_ID.isNotEmpty() && game.origin == BuildConfig.ORIGIN)
         hostCast(page.room.code) else null
-    BackHandler(enabled = page != Screen.Welcome && page != Screen.Home) {
+    BackHandler(enabled = pick != null || (page != Screen.Welcome && page != Screen.Home)) {
         if (presenting) presenting = false else game.back()
     }
     val chrome = when {
@@ -163,6 +163,13 @@ private fun Quiz(game: Game) {
         else -> Modifier.safeDrawingPadding().imePadding()
     }
     val scroll = key(route) { rememberScrollState() }
+    val points = remember(route) { PointAnchors() }
+    val receipt = when {
+        page is Screen.Play && page.answer?.correct == true -> game.answerRuns[page.route]
+        page is Screen.Host && !presenting && page.room.choice != null &&
+            page.room.yourAnswerCorrect == true -> game.answerRuns[page.room.runKey]
+        else -> null
+    }
     Box(Modifier.fillMaxSize().background(GameBackground), Alignment.TopCenter) {
         Box(Modifier.fillMaxSize().then(chrome), Alignment.TopCenter) {
             if (presenting && page is Screen.Host) {
@@ -203,15 +210,16 @@ private fun Quiz(game: Game) {
                         is Screen.Match -> Match(game, page.duel)
                         is Screen.Browse -> Browse(game, page)
                         is Screen.Ready -> Ready(game, page.ticket)
-                        is Screen.Play -> Play(game, page)
+                        is Screen.Play -> Play(game, page, points, receipt)
                         is Screen.Result -> Results(game, page.result)
                         is Screen.PlayerProfile -> Profile(game, page.profile)
-                        is Screen.Host -> Host(game, page, cast) { presenting = true }
+                        is Screen.Host -> Host(game, page, cast, points, receipt) { presenting = true }
                         Screen.Friends, is Screen.Chat -> Unit
                     }
                     Spacer(Modifier.height(Space.tight))
                 }
             }
+            PointFlight(points, receipt)
             if (pick != null) CategoryOpening(pick) { game.dismissPick(pick) }
             if (game.disconnected && pick == null) {
                 // Skip the banner on quick Wi-Fi handoffs.

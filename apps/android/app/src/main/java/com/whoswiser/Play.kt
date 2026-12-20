@@ -15,6 +15,7 @@ import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.graphics.*
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalHapticFeedback
@@ -30,10 +31,11 @@ import kotlin.math.PI
 import kotlin.math.sin
 
 @Composable
-fun Play(game: Game, page: Screen.Play) {
+internal fun Play(game: Game, page: Screen.Play, points: PointAnchors, receipt: AnswerRuns.Receipt?) {
     val q = page.question
     val answer = page.answer
     val haptic = LocalHapticFeedback.current
+    val soundContext = androidx.compose.ui.platform.LocalContext.current.applicationContext
     val intro = rememberIntro(page.start, page.pick)
     val compact = LocalConfiguration.current.screenHeightDp < 730 || LocalDensity.current.fontScale > 1.15f
     val gap = if (compact) Space.tight else Space.item
@@ -51,7 +53,9 @@ fun Play(game: Game, page: Screen.Play) {
     QuestionHeader(q.index + 1, q.total, game::back, "Stäng frågan") {
         when {
             answer?.timedOut == true -> Verdict("Tiden är ute", Butter)
-            answer != null -> PersonalVerdict(answer.correct)
+            answer != null -> Box(Modifier.onGloballyPositioned(points::verdict)) {
+                PersonalVerdict(answer.correct, streak = receipt?.count ?: 0)
+            }
             page.locked -> Verdict(if (game.busy) "Skickar …" else "Paus", Sun)
             else -> Box(Modifier.graphicsLayer { alpha = intro.value.reveal() }) {
                 Countdown(q.timeLimitMs) { q.timeLimitMs - elapsed.coerceAtLeast(0) }
@@ -62,13 +66,15 @@ fun Play(game: Game, page: Screen.Play) {
     // Tile gives a light tap when a choice is locked. The final effect fires only once,
     // even if statistics arrive later or the player rotates the screen.
     var felt by rememberSaveable(page.start) { mutableStateOf(false) }
-    if (answer != null && !felt) LaunchedEffect(answer.questionId) {
+    if (answer != null) LaunchedEffect(answer.questionId) {
+        if (felt) return@LaunchedEffect
         felt = true
         haptic.performHapticFeedback(when {
             Build.VERSION.SDK_INT < 30 -> if (answer.correct) HapticFeedbackType.VirtualKey else HapticFeedbackType.LongPress
             answer.correct -> HapticFeedbackType.Confirm
             else -> HapticFeedbackType.Reject
         })
+        if (!answer.timedOut) playVerdict(soundContext, answer.correct, (game.answerRuns[page.route]?.count ?: 0) >= 3)
     }
 
     // The title, question and choices keep the same layout through the verdict.
@@ -92,6 +98,7 @@ fun Play(game: Game, page: Screen.Play) {
             }
             Box(Modifier.reveal(intro, index)) {
                 Option(index, text, mark, celebrate = selected && right, slim = compact,
+                    points = points.takeIf { selected && right },
                     action = if (waiting || page.locked) null else ({ game.answer(page, index) }))
             }
         }
@@ -131,7 +138,7 @@ fun Play(game: Game, page: Screen.Play) {
 
 /** A personal reaction only. The owl shares the verdict's slot, never the answer grid. */
 @Composable
-internal fun PersonalVerdict(correct: Boolean, showPoint: Boolean = false) {
+internal fun PersonalVerdict(correct: Boolean, showPoint: Boolean = false, streak: Int = 0) {
     val label = if (!correct) "Fel svar" else if (showPoint) "Rätt! +1 poäng" else "Rätt!"
     val tint = if (correct) CorrectTint else ErrorTint
     // Keep room for the centred question counter on narrow phones and at large text sizes.
@@ -143,7 +150,8 @@ internal fun PersonalVerdict(correct: Boolean, showPoint: Boolean = false) {
         Title(label, 15, verdictText(tint), style = QuizType.action, modifier = Modifier
             .padding(start = Space.group).background(tint, CircleShape)
             .padding(start = 30.dp, end = Space.item, top = Space.tight, bottom = Space.tight))
-        Owl(42.dp, reaction = if (correct) AnswerMark.Right else AnswerMark.Wrong)
+        Owl(42.dp, reaction = if (correct) AnswerMark.Right else AnswerMark.Wrong,
+            mood = if (correct && streak >= 3) "cheer" else null)
     }
 }
 
@@ -178,7 +186,7 @@ private fun AnswerGlints(diameter: Int) {
 internal fun Option(
     index: Int, text: String, mark: AnswerMark, voters: List<AnswerVoter> = emptyList(),
     celebrate: Boolean = false, compact: Boolean = false, reserveNames: Boolean = false, slim: Boolean = false,
-    action: (() -> Unit)? = null,
+    points: PointAnchors? = null, action: (() -> Unit)? = null,
 ) {
     val inset = if (compact || reserveNames || slim) Space.tight else Space.item
     Box(Modifier.fillMaxWidth().tilePress(action)
@@ -188,7 +196,7 @@ internal fun Option(
             horizontalArrangement = Arrangement.spacedBy(if (compact) Space.tight else Space.item),
             verticalAlignment = Alignment.CenterVertically) {
             val diameter = if (compact) 30 else 36
-            Box {
+            Box(if (points != null) Modifier.onGloballyPositioned(points::answer) else Modifier) {
                 AnswerBadge(index, mark, diameter)
                 if (celebrate) AnswerGlints(diameter)
             }

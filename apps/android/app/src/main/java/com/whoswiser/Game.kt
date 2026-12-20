@@ -70,7 +70,19 @@ internal fun Screen.canPlan(category: String?) = this is Screen.Browse ||
 
 class Game(app: Application) : AndroidViewModel(app) {
     private val api = Api(app)
+    internal val answerRuns = AnswerRuns()
     private var cachedPool: Pool? = null
+    internal var progress by mutableStateOf<PlayerProgress?>(null)
+        private set
+    internal var progressFailed by mutableStateOf(false)
+        private set
+    private var progressRequest = 0
+    private val cosmetics = app.getSharedPreferences("player-style", Application.MODE_PRIVATE)
+    private val styleKey get() = "$origin/$profileId"
+    var avatar by mutableStateOf(Collectibles.avatars.keys.first())
+        private set
+    var accessory by mutableStateOf<String?>(null)
+        private set
     val origin get() = api.origin
     var screen by mutableStateOf<Screen>(Screen.Welcome)
         private set
@@ -137,12 +149,16 @@ class Game(app: Application) : AndroidViewModel(app) {
     }
 
     private fun resetPlayer() {
+        answerRuns.clear()
         social?.close()
         social = null
         cachedPool = null
         name = ""
         provider = null
         profileId = null
+        progress = null
+        progressFailed = false
+        progressRequest++
         duels = emptyList()
         awaitingName = false
         retryLogin = false
@@ -195,8 +211,18 @@ class Game(app: Application) : AndroidViewModel(app) {
     }
 
     private suspend fun enter(user: User, destination: AfterLogin = AfterLogin.Home) {
-        if (profileId != user.id) cachedPool = null
+        if (profileId != user.id) {
+            answerRuns.clear()
+            cachedPool = null
+            progress = null
+            duels = emptyList()
+            progressFailed = false
+            progressRequest++
+        }
         profileId = user.id
+        avatar = cosmetics.getString("$styleKey/avatar", null)?.takeIf { it in Collectibles.avatars }
+            ?: Collectibles.avatars.keys.first()
+        accessory = cosmetics.getString("$styleKey/hat", null)?.takeIf { it in Collectibles.accessories }
         name = user.name
         provider = user.provider
         social?.close()
@@ -383,6 +409,7 @@ class Game(app: Application) : AndroidViewModel(app) {
     fun leaveAccount(delete: Boolean) = perform {
         val result = api.call<Acknowledgement>(if (delete) "auth/delete" else "auth/logout", emptyBody)
         if (!result.ok) throw ApiError("auth_failed")
+        if (delete) cosmetics.edit().remove("$styleKey/avatar").remove("$styleKey/hat").apply()
         api.replaceSession(null)
         inviteCode = ""
         resetPlayer()
@@ -476,6 +503,52 @@ class Game(app: Application) : AndroidViewModel(app) {
         }
     }
 
+    internal fun customize(choice: String, hat: Boolean) {
+        val current = (screen as? Screen.PlayerProfile)?.profile ?: return
+        val options = if (hat) Collectibles.accessories else Collectibles.avatars
+        if (!Collectibles.available(options, choice, current.correct)) return
+        if (hat) {
+            accessory = choice.takeUnless { it == "none" }
+            cosmetics.edit().putString("$styleKey/hat", accessory).apply()
+        } else {
+            avatar = choice
+            cosmetics.edit().putString("$styleKey/avatar", choice).apply()
+        }
+    }
+
+    suspend fun refreshProgress() {
+        val id = profileId ?: return
+        val request = ++progressRequest
+        progressFailed = false
+        try {
+            val next = api.call<PlayerProgress>("progress")
+            currentCoroutineContext().ensureActive()
+            if (request == progressRequest && id == profileId) progress = next
+        } catch (e: Exception) {
+            if (e is CancellationException) throw e
+            if (request != progressRequest || profileId != id) return
+            progressFailed = true
+            if (e is ApiError && e.code == "unauthorized" && !busy) perform { throw e }
+        }
+    }
+
+    internal fun openTicket(ticket: Ticket) = perform {
+        val snapshot = progress ?: return@perform
+        if (screen != Screen.Home || ticket != snapshot.resume && ticket != snapshot.daily.ticket) return@perform
+        val route = "pool/sets/${Uri.encode(ticket.setId)}"
+        if (ticket == snapshot.daily.ticket && snapshot.daily.completed) {
+            show(Screen.Result(api.call("$route/result")))
+        } else {
+            beginPick(ticket.category ?: MIXED)
+            try {
+                openQuestion(route, null)
+            } catch (e: ApiError) {
+                if (e.code == "not_found") viewModelScope.launch { refreshProgress() }
+                throw e
+            }
+        }
+    }
+
     fun browse() {
         if (!busy) show(Screen.Browse(cachedPool))
     }
@@ -556,7 +629,10 @@ class Game(app: Application) : AndroidViewModel(app) {
             viewModelScope.launch {
                 try {
                     val stats = api.submit(page.route, body) { answer ->
-                        if (screen === locked) screen = locked.copy(answer = answer)
+                        if (screen === locked) {
+                            answerRuns.record(page.route, page.question.round, page.question.index, answer.correct, SystemClock.elapsedRealtime())
+                            screen = locked.copy(answer = answer)
+                        }
                         committed.complete(Unit)
                     }
                     val current = screen as? Screen.Play
@@ -596,6 +672,13 @@ class Game(app: Application) : AndroidViewModel(app) {
         val now = SystemClock.elapsedRealtime()
         val next = current?.updated(room, now) ?: Screen.Host(room, room.deadline(now))
         if (next === current) return
+        if (room.playing && room.question != null && room.choice != null) {
+            val correct = room.yourAnswerCorrect ?: if (room.phase == "reveal") room.choice == room.correctChoice else null
+            if (correct != null) {
+                val submitted = current != null && current.pendingChoice == room.choice && current.room.sameTurn(room)
+                answerRuns.record(room.runKey, 0, room.index, correct, now.takeIf { submitted })
+            }
+        }
         // Keep the podium resumable so leaving the app never forces a new QR code.
         if (api.room != room.code) api.room = room.code
         show(next)

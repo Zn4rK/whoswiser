@@ -99,6 +99,7 @@ internal fun SocialScreen(game: Game, social: Social, page: Screen) {
 
 @Composable
 private fun ColumnScope.FriendList(game: Game, social: Social, board: Friends) {
+    LaunchedEffect(social) { game.refreshProgress() }
     val groups = board.people.groupBy { it.relation }
     val incoming = groups["incoming"].orEmpty()
     val friends = groups["friend"].orEmpty()
@@ -119,7 +120,7 @@ private fun ColumnScope.FriendList(game: Game, social: Social, board: Friends) {
             item("empty") {
                 Column(Modifier.fillMaxWidth().padding(vertical = Space.panel),
                     horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(Space.item)) {
-                    Owl(108.dp)
+                    Owl(108.dp, accessory = game.accessory)
                     Title("Vem vill du utmana?", 22, centered = true)
                     Copy("Dela din kod med en vän eller lägg till någon med deras kod.", centered = true)
                 }
@@ -261,6 +262,9 @@ private fun PlayerCard(game: Game, social: Social, person: Person, agreed: Boole
                 }
             }
             PlayerMenu(social, person)
+        }
+        if (canChat) game.progress?.rivals?.firstOrNull { it.id == person.id }?.let {
+            Copy(it.detail, size = 14)
         }
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(Space.tight, Alignment.End)) {
             when (person.relation) {

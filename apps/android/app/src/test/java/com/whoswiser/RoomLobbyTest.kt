@@ -56,6 +56,22 @@ class RoomLobbyTest {
         assertTrue(question.acceptsUpdate(question.copy(phase = "reveal")))
     }
 
+    @Test fun sharesTheWinAndDecodesFinalAwards() {
+        val room = wire.decodeFromString<Room>("""
+            {"code":"ABC234","phase":"finished","index":5,"total":5,"serverNow":400,"answered":0,
+            "question":null,"correctChoice":null,"players":[
+              {"name":"Mira","score":4},{"name":"Vera","score":4},{"name":"Kim","score":3}],
+            "awards":[{"kind":"fastest","names":["Mira","Kim"],"value":1234},
+                      {"kind":"upset","names":["Vera"],"value":2}]}
+        """.trimIndent())
+        assertTrue(lobby.awards.isEmpty())
+        assertEquals("Delad seger!", room.winnerTitle)
+        assertEquals(listOf(1, 1, 3), room.players.map(room::rank))
+        assertEquals("Mira & Kim", room.awards.first().winners)
+        assertEquals("1,23 s", room.awards.first().detail)
+        assertEquals("Ensam rätt 2 gånger", room.awards.last().detail)
+    }
+
     @Test fun castSendsOnlyPublicCodeAndSound() {
         assertEquals("""{"code":"ABC234","sound":true}""", castMessage(lobby.code, true))
         assertEquals("""{"code":"ABC234","sound":false}""", castMessage(lobby.code, false))

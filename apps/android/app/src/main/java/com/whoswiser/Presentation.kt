@@ -88,7 +88,7 @@ fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
                     StageButton(room.advanceLabel(game.advancing), room.players.isNotEmpty() && !game.busy) { game.advance(room) }
                 }
                 "finished" -> {
-                    Board(room)
+                    Board(room, wide)
                     StageButton("Spela igen", !game.busy) { game.replay(room) }
                 }
                 else -> if (q != null && turn != null) {
@@ -277,24 +277,27 @@ private fun ColumnScope.StageQuestion(
 }
 
 @Composable
-private fun ColumnScope.Board(room: Room) {
+private fun ColumnScope.Board(room: Room, wide: Boolean) {
     val winner = room.players.firstOrNull()
-    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-        GameArt(R.drawable.trophy, 55)
-        FitText(when {
-            winner == null -> "Inga spelare kvar"
-            room.players.getOrNull(1)?.score == winner.score -> "Delad seger!"
-            else -> "${winner.name} vann!"
-        },
-            Modifier.weight(1f).heightIn(max = 76.dp), 46, Ink)
-        Spacer(Modifier.size(55.dp))
-    }
-    LazyColumn(Modifier.weight(1f).widthIn(max = 680.dp).fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(Space.tight)) {
-        itemsIndexed(room.players) { _, player ->
+    LazyColumn(Modifier.weight(1f).widthIn(max = 1024.dp).fillMaxWidth(),
+        verticalArrangement = Arrangement.spacedBy(Space.item), contentPadding = PaddingValues(vertical = Space.tight)) {
+        item {
+            if (wide) {
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.group)) {
+                    RoomWinner(room, Modifier.weight(1f))
+                    ScorePodium(room, Modifier.weight(1f))
+                }
+            } else Column(verticalArrangement = Arrangement.spacedBy(Space.item)) {
+                RoomWinner(room)
+                ScorePodium(room)
+            }
+        }
+        if (room.awards.isNotEmpty()) item { RoomAwards(room, wide) }
+        itemsIndexed(room.players.drop(3)) { _, player ->
             Row(Modifier.fillMaxWidth().surfaceFace(if (player.score == winner?.score) Sun else Color.White, RoundedCornerShape(ShapeSize.field.dp))
                 .padding(horizontal = Space.group, vertical = Space.item), verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(Space.group)) {
-                Title((room.players.indexOfFirst { it.score == player.score } + 1).toString(), 20, Accent)
+                Title(room.rank(player).toString(), 20, Accent)
                 FitText(player.name, Modifier.weight(1f), 23, Ink, TextAlign.Start)
                 Title("${player.score} / ${room.total}", 20, Ink)
             }

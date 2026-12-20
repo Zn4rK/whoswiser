@@ -117,7 +117,10 @@ internal fun CategoryOpening(pick: CategoryPick, dismiss: () -> Unit) {
 internal fun Modifier.reveal(intro: State<TopicIntro>, option: Int = -1): Modifier = graphicsLayer {
     val visible = intro.value.reveal(option)
     alpha = visible
-    translationY = 12.dp.toPx() * (1f - visible)
+    val lift = if (option < 0) 0f else kotlin.math.sin(visible * Math.PI).toFloat()
+    translationY = 12.dp.toPx() * (1f - visible) - 7.dp.toPx() * lift
+    scaleX = 1f + .012f * lift
+    scaleY = scaleX
 }
 
 /** Keep phrases on one line when possible, then balance two lines. Larger accessibility fonts may need more. */

@@ -32,10 +32,10 @@ fun seconds(ms: Number) = String.format(swedish, "%.1f s", ms.toDouble() / 1000)
 fun shareOf(n: Double) = "${(n * 100).roundToInt()} %"
 
 @Composable
-private fun RowScope.Seat(name: String?, caption: String, color: Color) {
+private fun RowScope.Seat(name: String?, caption: String, color: Color, avatar: String? = null) {
     Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.spacedBy(Space.tight)) {
-        Avatar(name ?: "?", color, size = 44)
+        if (avatar != null) ProfileAvatar(avatar, 44) else Avatar(name ?: "?", color, size = 44)
         FitText(caption, Modifier.fillMaxWidth().height(22.dp), 15)
     }
 }
@@ -54,8 +54,12 @@ fun Match(game: Game, duel: Duel) {
             else -> "Din tur"
         }, 21, Ink, centered = true, modifier = Modifier.fillMaxWidth())
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-            Seat(game.name, "Du", Color.White)
-            FitText(duel.score, Modifier.weight(1.6f).height(52.dp), 42, style = QuizType.score)
+            Seat(game.name, "Du", Color.White, game.avatar)
+            val score = if (duel.action != "done") duel.score else
+                "${countedScore(duel.scores[duel.you])} – ${countedScore(duel.scores[1 - duel.you])}"
+            FitText(score, Modifier.weight(1.6f).height(52.dp).clearAndSetSemantics {
+                contentDescription = duel.score
+            }, 42, style = QuizType.score)
             Seat(duel.other, duel.other ?: "Vän", Sun)
         }
         duel.deadline?.let {
@@ -107,15 +111,17 @@ fun Match(game: Game, duel: Duel) {
             }
         }
         "wait" -> {
-            Owl(110.dp)
+            Owl(110.dp, accessory = game.accessory)
             Title(duel.other?.let { "Nu är det $it som spelar!" } ?: "Väntar på en vän", 23, centered = true)
             Copy("Duellen uppdateras automatiskt.", centered = true)
         }
         "done" -> {
-            Prize(94)
+            val victory = duel.winner?.content == duel.you.toString()
+            if (victory) Celebration { Owl(110.dp, mood = "cheer") }
+            else Owl(98.dp, accessory = game.accessory)
             Title(duel.verdict, centered = true)
             if (duel.forfeited) Copy("Tiden för den sista turen gick ut.")
-            if (duel.other != null) CTA(if (duel.rematchId != null) "Öppna revansch" else "Revansch!") {
+            if (duel.other != null) CTA(if (duel.rematchId != null) "Öppna revansch" else "Spela revansch", enabled = !game.busy) {
                 game.rematch(duel)
             }
         }
@@ -241,13 +247,27 @@ fun Ready(game: Game, ticket: Ticket) {
 
 @Composable
 fun Results(game: Game, result: PoolResult) {
-    Header("Resultat", game::back)
-    FeatureRow(Apricot, { Prize(it) }) {
-        Title("${result.score} av ${result.questions.size} rätt", 26, style = QuizType.score)
+    val daily = result.setId.startsWith("daily-")
+    val best = game.progress?.best?.setId == result.setId
+    LaunchedEffect(result.setId) { game.refreshProgress() }
+    Header(if (daily) "Dagens utmaning" else "Resultat", game::back)
+    val score = countedScore(result.score)
+    val won = result.rank == 1 && result.players > 1 || result.score == result.questions.size
+    FeatureRow(Apricot, {
+        if (won) Celebration { Owl(it.dp, mood = "cheer") } else Prize(it)
+    }) {
+        Title(if (best) "Personbästa" else result.category ?: MIXED, 16, style = QuizType.label)
+        Title("$score av ${result.questions.size} rätt", 26, style = QuizType.score,
+            modifier = Modifier.clearAndSetSemantics { contentDescription = "${result.score} av ${result.questions.size} rätt" })
         Copy("Plats ${result.rank} av ${result.players}  ·  ${seconds(result.timeMs)}", Ink)
         result.percentile?.let { Copy("Du slog ${it.roundToInt()} % av motståndarna.", Ink, size = 15) }
     }
-    CTA(if (game.busy) "Öppnar …" else "Spela igen", enabled = !game.busy) { game.plan(result.category) }
+    if (daily) {
+        Copy("Du har klarat dagens quiz. Nästa utmaning släpps vid midnatt svensk tid.")
+        CTA("Till startsidan", action = game::home)
+    }
+    CTA(if (game.busy) "Öppnar …" else if (daily) "Spela Mot alla" else "Spela igen",
+        enabled = !game.busy) { game.plan(result.category) }
     if (result.players > 1) Tile {
         Title("Så gick det för alla", 20)
         val max = result.distribution.maxOrNull()?.coerceAtLeast(1) ?: 1
@@ -287,7 +307,9 @@ private fun RowScope.RegionScore(label: String, tally: Tally) {
 @Composable
 fun Profile(game: Game, profile: Profile) {
     Header("Din profil", game::home)
-    PlayerTicket(if (game.guest) "Gäst" else "Spelare", R.drawable.trophy, identity = {
+    LaunchedEffect(profile) { game.refreshProgress() }
+    val member = if (game.guest) "Gäst" else "Spelare"
+    PlayerTicket("$member · Nivå ${Collectibles.level(profile.correct)}", R.drawable.trophy, identity = {
         Title(profile.name, if (compactWidth()) 24 else 28)
         if (profile.answered > 0) Title("${profile.correct} av ${profile.answered} rätt", 16, style = QuizType.label)
     }) {
@@ -309,6 +331,17 @@ fun Profile(game: Game, profile: Profile) {
             Title("Starkast i $it", 18, style = QuizType.action)
         }
     }
+    game.progress?.best?.let { record ->
+        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(Space.item)) {
+            GameArt(R.drawable.trophy, 36)
+            Column(Modifier.weight(1f)) {
+                Title("Personbästa", 18)
+                Copy("${record.score} av ${record.questionCount} rätt · ${seconds(record.timeMs)}", size = 15)
+            }
+        }
+    }
+    CollectionButton(game, profile.correct)
     ProfileAccount(game)
     Title("Din nivå per ämne", 22, modifier = Modifier.fillMaxWidth())
     profile.weakest?.takeIf { it != profile.strongest }?.let {
