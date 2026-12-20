@@ -7,6 +7,11 @@
     { "pattern": "www.whoswiser.com", "custom_domain": true }
   ],
   "main": "src/index.ts",
+  // Compile the bank before both dev and deployment. The text modules stay server-side.
+  "build": {
+    "command": "node --import tsx scripts/pack-bank.ts",
+    "watch_dir": ["../../packages/shared/src", "scripts"]
+  },
   "compatibility_date": "2025-09-01",
   "compatibility_flags": ["nodejs_compat"],
   // The web client is served from the same origin; /api/* always reaches the Worker first.

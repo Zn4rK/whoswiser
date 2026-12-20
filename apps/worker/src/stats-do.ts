@@ -13,7 +13,7 @@ import {
   type QuestionStatsView,
   type ReportReason,
 } from "@whoswiser/shared";
-import { bankSv } from "@whoswiser/shared/bank";
+import { bankSv } from "./catalog";
 import { needsReview, toAdminQuestion, type ReportNote } from "./admin";
 import { directoryStub, userStub, type Env } from "./env";
 import { attempt, type Result } from "./result";

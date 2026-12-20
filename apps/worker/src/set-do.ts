@@ -18,8 +18,7 @@ import {
   type QuestionEntry,
   type QuestionView,
 } from "@whoswiser/shared";
-import { bankSv } from "@whoswiser/shared/bank";
-import { catalog } from "./catalog";
+import { bankSv, catalog } from "./catalog";
 import { userStub, type Env } from "./env";
 import { answerResponse, peekStats, recordAnswer } from "./record";
 import { attempt, type Result } from "./result";

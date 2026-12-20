@@ -21,7 +21,7 @@ import {
   type ServerMessage,
   type User,
 } from "@whoswiser/shared";
-import { bankSv } from "@whoswiser/shared/bank";
+import { bankSv } from "./catalog";
 import { directoryStub, duelStub, socialStub, userStub, type Env } from "./env";
 import { answerResponse, peekStats, recordAnswer } from "./record";
 import { attempt, type Result } from "./result";

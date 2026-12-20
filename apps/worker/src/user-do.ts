@@ -12,7 +12,7 @@ import {
   type SkillRow,
   type User,
 } from "@whoswiser/shared";
-import { bankSv } from "@whoswiser/shared/bank";
+import { bankSv } from "./catalog";
 import { duelStub, ladderStub, roomStub, setStub, statsStub, type Env } from "./env";
 import { attempt, type Result } from "./result";
 

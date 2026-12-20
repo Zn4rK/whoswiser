@@ -28,7 +28,7 @@ export const isLocal = (q: Question) => q.scope === "se" || q.scope === "nordic"
 
 export interface Bank {
   all: readonly Question[];
-  byId: ReadonlyMap<string, Question>;
+  byId: Pick<ReadonlyMap<string, Question>, "get" | "has">;
   /** Swedish names, sorted for a Swedish reader. */
   categories: readonly string[];
   /** Every category's questions, in bank order. */

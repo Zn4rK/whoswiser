@@ -18,6 +18,16 @@ The rules live in `@whoswiser/shared`. The objects handle persistence, alarms an
 `DuelDO` stores the game in a one-row table. `RoomDO` stores the mutable game state
 and the frozen list of questions separately, so a vote or answer only updates one small row.
 
+## Question data at startup
+
+Wrangler runs `scripts/pack-bank.ts` before local development and deployment.
+It validates the shared bank, generates the same fixed pool sets, and writes
+the sets, ID index and individual question rows to three private text modules
+under `.generated/`. The Worker loads them on demand without a storage request.
+A pool reveal parses just the matching question. Duels and rooms can still
+draw from the entire original list. The Worker test suite runs the same packer
+and compares every question and set against the shared implementation.
+
 ## Schema changes
 
 Each class extends `SqliteDurableObject` from `durable-db/db`. Schema changes run via

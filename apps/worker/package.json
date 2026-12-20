@@ -7,6 +7,7 @@
     "dev": "wrangler dev src/dev.ts --local-upstream 127.0.0.1 --var AUTH_SECRET:dev-only-secret-change-me --var ADMIN_TOKEN:dev-only-admin-token",
     "deploy": "wrangler deploy",
     "build": "wrangler deploy --dry-run --outdir dist",
+    "pretest": "node --import tsx scripts/pack-bank.ts",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },
@@ -20,6 +21,7 @@
   "devDependencies": {
     "@cloudflare/vitest-plugin": "^1.13.0",
     "@cloudflare/workers-types": "^4.20250620.0",
+    "tsx": "^4.23.16",
     "wrangler": "^4.20.0"
   }
 }

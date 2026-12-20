@@ -4,7 +4,7 @@ import {
   RoomCommandSchema, roomPersonalView, roomView, setHostParticipation, voteRoom,
   type Room, type RoomDeparture, type RoomView, type User, type RoomVote,
 } from "@whoswiser/shared";
-import { bankSv } from "@whoswiser/shared/bank";
+import { bankSv } from "./catalog";
 import { verifyToken } from "./auth";
 import { directoryStub, userStub, type Env } from "./env";
 import { attempt, type Result } from "./result";
