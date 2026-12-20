@@ -135,43 +135,31 @@ enum class HomeAction { Profile, Duel, Sofa }
 fun Home(game: Game, scroll: ScrollState) {
     val scope = rememberCoroutineScope()
     Column(Modifier.widthIn(max = 540.dp).fillMaxSize()) {
-        Column(
-            Modifier.weight(1f).fillMaxWidth().verticalScroll(scroll).padding(Space.screen),
-            verticalArrangement = Arrangement.spacedBy(Space.section),
-        ) {
-            Wordmark(Modifier.width(222.dp).align(Alignment.CenterHorizontally))
-            PlayerHeader(game)
-            BoxWithConstraints(Modifier.fillMaxWidth()) {
-                val scale = LocalDensity.current.fontScale
-                val compact = maxWidth < 320.dp
-                val stacked = maxWidth < 280.dp || maxWidth < 255.dp * scale
-                val owlSize = minOf(204.dp, maxWidth * .55f / scale.coerceIn(1f, 1.4f))
-                val artSize = if (stacked) 126 else (maxWidth.value * .36f).toInt().coerceIn(94, 135)
-                Column(verticalArrangement = Arrangement.spacedBy(Space.section)) {
-                    FeaturedRound(game, owlSize, compact)
-                    val sofa: @Composable (Modifier) -> Unit = {
-                        ModeTile(it, R.drawable.sofa, "Soffquiz",
-                            if (game.pendingHome == HomeAction.Sofa) "Öppnar …" else "Spela på tv",
-                            Pink, artSize) { game.sofa() }
-                    }
-                    val duel: @Composable (Modifier) -> Unit = {
-                        ModeTile(it, R.drawable.duel, "Ny duell", when {
-                            game.guest -> "Kräver konto"
-                            game.pendingHome == HomeAction.Duel -> "Skapar duell …"
-                            else -> "Utmana en vän"
-                        }, Mint, artSize, locked = game.guest, delay = 65, action = game::create)
-                    }
-                    if (stacked) {
-                        sofa(Modifier.fillMaxWidth())
-                        duel(Modifier.fillMaxWidth())
-                    } else Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min),
-                        horizontalArrangement = Arrangement.spacedBy(Space.group)) {
-                        sofa(Modifier.weight(1f).fillMaxHeight())
-                        duel(Modifier.weight(1f).fillMaxHeight())
-                    }
-                }
+        BoxWithConstraints(Modifier.weight(1f).fillMaxWidth()) {
+            // Reserve enough height for the wordmark, player and gaps. Grow with larger text
+            // and let this area scroll rather than clipping the third action on short phones.
+            val short = maxHeight < 600.dp
+            val gap = if (short) Space.item else Space.section
+            val top = if (short) Space.item else Space.screen
+            val brand = if (short) 190.dp else 222.dp
+            val reserved = top * 2 + gap * 4 + brand * (177f / 1010f) + 48.dp
+            val height = ((maxHeight - reserved) / 3).coerceIn(124.dp, 174.dp)
+            Column(
+                Modifier.fillMaxWidth().verticalScroll(scroll).padding(horizontal = Space.screen, vertical = top),
+                verticalArrangement = Arrangement.spacedBy(gap),
+            ) {
+                Wordmark(Modifier.width(brand).align(Alignment.CenterHorizontally))
+                PlayerHeader(game)
+                ModeCard("Mot alla", "10 frågor", "Spela", Apricot, height, action = game::browse)
+                ModeCard("Soffquiz", "Spela på tv", if (game.pendingHome == HomeAction.Sofa) "Öppnar …" else "Skapa rum",
+                    Pink, height, R.drawable.sofa, delay = 40) { game.sofa() }
+                ModeCard("Ny duell", "Utmana en vän", when {
+                    game.guest -> "Logga in"
+                    game.pendingHome == HomeAction.Duel -> "Skapar …"
+                    else -> "Utmana"
+                }, Mint, height, R.drawable.duel, locked = game.guest, delay = 65, action = game::create)
+                if (!game.guest) ActiveDuels(game)
             }
-            if (!game.guest) ActiveDuels(game)
         }
         HomeBar(game) { scope.launch { scroll.animateScrollTo(0) } }
     }
@@ -201,43 +189,38 @@ private fun PlayerHeader(game: Game) {
 }
 
 @Composable
-private fun FeaturedRound(game: Game, side: Dp, compact: Boolean) {
-    Box(Modifier.fillMaxWidth().padding(top = Space.tight).arrive()
-        .tilePress(game::browse).featurePanel(owlSize = side)
-        .heightIn(min = if (compact) 182.dp else 210.dp), contentAlignment = Alignment.CenterStart) {
-        Column(Modifier.padding(start = Space.panel, end = side * .84f, top = 24.dp, bottom = 24.dp)) {
-            Title("Mot alla", if (compact) 30 else 36, style = QuizType.welcome)
-            Copy("10 frågor", Ink, size = 17, modifier = Modifier.padding(top = Space.micro))
-            Spacer(Modifier.height(24.dp))
-            Row(Modifier.background(Ink, CircleShape).heightIn(min = 48.dp)
-                .padding(horizontal = Space.panel, vertical = Space.tight),
+private fun ModeCard(
+    title: String, detail: String, button: String, color: Color, height: Dp,
+    art: Int? = null, locked: Boolean = false, delay: Int = 0, action: () -> Unit,
+) {
+    val scale = LocalDensity.current.fontScale
+    val center = if (scale > 1.15f) .81f else .76f
+    BoxWithConstraints(
+        Modifier.fillMaxWidth().arrive(delay).tilePress(action).featurePanel(color, artCenter = center)
+            .heightIn(min = height),
+        contentAlignment = Alignment.CenterStart,
+    ) {
+        val compact = maxWidth < 320.dp || height < 145.dp
+        val inset = if (compact) Space.group else Space.panel
+        val area = maxWidth * (1f - center) * 2f
+        val side = if (art == null) minOf(area, height - 3.dp)
+            else minOf(area * .82f, height * .85f)
+        val position = Modifier.align(Alignment.CenterEnd).offset(x = (side - area) / 2)
+        val vertical = if (compact) Space.tight else Space.item
+        Column(Modifier.padding(start = inset, end = (area + side) / 2, top = vertical, bottom = vertical)) {
+            Title(title, if (compact) 27 else 30, style = QuizType.welcome)
+            Copy(detail, Ink, size = 16, modifier = Modifier.padding(top = Space.micro))
+            Spacer(Modifier.height(if (compact) Space.tight else Space.group))
+            Row(Modifier.background(Ink, CircleShape).heightIn(min = 42.dp)
+                .padding(horizontal = if (compact) Space.item else Space.group, vertical = Space.tight),
                 horizontalArrangement = Arrangement.spacedBy(Space.tight), verticalAlignment = Alignment.CenterVertically) {
-                Title("Spela", 17, Color.White, style = QuizType.action, modifier = Modifier.weight(1f, fill = false))
-                HomeIcon(HomeSymbol.Arrow, 20, Color.White)
+                Title(button, 16, Color.White, style = QuizType.action, modifier = Modifier.weight(1f, fill = false))
+                if (locked) Icon(Icons.Rounded.Lock, null, modifier = Modifier.size(17.dp), tint = Color.White)
+                else HomeIcon(HomeSymbol.Arrow, 18, Color.White)
             }
         }
-        Owl(side, Modifier.align(Alignment.CenterEnd), interactive = true)
-    }
-}
-
-@Composable
-private fun ModeTile(
-    modifier: Modifier, art: Int, title: String, detail: String, color: Color, artSize: Int, locked: Boolean = false,
-    delay: Int = 40, action: () -> Unit,
-) {
-    Box(modifier.arrive(delay).tilePress(action).featurePanel(color, circles = true)) {
-        Column(Modifier.padding(start = Space.group, top = Space.group, end = Space.item)) {
-            Title(title, 24)
-            Copy(detail, Ink, size = 16, modifier = Modifier.padding(top = Space.micro))
-            Spacer(Modifier.height(artSize.dp + Space.item))
-        }
-        GameArt(art, artSize, Modifier.align(Alignment.BottomEnd).offset(y = (-9).dp))
-        Box(Modifier.align(Alignment.BottomStart).padding(Space.item)
-            .size(38.dp).background(Ink, CircleShape).border(1.5.dp, Color.White, CircleShape),
-            contentAlignment = Alignment.Center) {
-            if (locked) Icon(Icons.Rounded.Lock, null, modifier = Modifier.size(17.dp), tint = Color.White)
-            else HomeIcon(HomeSymbol.Arrow, 18, Color.White)
-        }
+        if (art == null) Owl(side, position, interactive = true)
+        else GameArt(art, side.value.toInt(), position)
     }
 }
 
@@ -246,6 +229,7 @@ private fun HomeBar(game: Game, toTop: () -> Unit) {
     val badge = game.social?.board?.badge ?: 0
     Row(Modifier.fillMaxWidth().background(Edge, RoundedCornerShape(topStart = 28.dp, topEnd = 28.dp))
         .padding(top = 1.dp).background(Color.White, RoundedCornerShape(topStart = 28.dp, topEnd = 28.dp))
+        .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Bottom))
         .padding(horizontal = Space.group, vertical = Space.item),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
         HomeItem(HomeSymbol.Play, "Spela", active = true, action = toTop)

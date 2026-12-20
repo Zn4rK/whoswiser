@@ -154,7 +154,12 @@ private fun Quiz(game: Game) {
     BackHandler(enabled = page != Screen.Welcome && page != Screen.Home) {
         if (presenting) presenting = false else game.back()
     }
-    val chrome = if (presenting) Modifier else Modifier.safeDrawingPadding().imePadding()
+    val chrome = when {
+        presenting -> Modifier
+        page == Screen.Home -> Modifier.windowInsetsPadding(
+            WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal + WindowInsetsSides.Top))
+        else -> Modifier.safeDrawingPadding().imePadding()
+    }
     val scroll = key(route) { rememberScrollState() }
     Box(Modifier.fillMaxSize().background(GameBackground), Alignment.TopCenter) {
         Box(Modifier.fillMaxSize().then(chrome), Alignment.TopCenter) {

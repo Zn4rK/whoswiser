@@ -105,15 +105,21 @@ export const landing = defineGlobalStyles({
   ".front .mode-list": { display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: space.roomy },
   ".front .mode": {
     position: "relative", padding: `clamp(${space.card},2.4vw,${space.block})`,
-    borderRadius: radius.panel, boxShadow: raised,
-    backgroundImage: "radial-gradient(circle at 88% 12%, #ffffff30 0% 35%, transparent 35.3%), linear-gradient(135deg, #ffffff3d, transparent)",
+    borderRadius: radius.panel, boxShadow: raised, isolation: "isolate", overflow: "clip",
   },
-  ".front .mode-sofa": { backgroundColor: "var(--colors-pink)", "--relief": "#de7896" },
-  ".front .mode-duel": { backgroundColor: mint, "--relief": "#50b79d" },
-  ".front .mode-all": { backgroundColor: yellow },
+  ".front .mode-sofa": { backgroundImage: "linear-gradient(135deg, #ffd2dc, #ff8cab)", "--relief": "#de7896" },
+  ".front .mode-duel": { backgroundImage: "linear-gradient(135deg, #c1f6df, #63ddb6)", "--relief": "#50b79d" },
+  ".front .mode-all": { backgroundImage: sunshine },
   ".front .mode-art": {
-    position: "absolute", top: "-5%", right: "3%", width: "39%", maxWidth: "152px",
-    aspectRatio: "1", objectFit: "contain", transition: "transform .3s var(--spring)",
+    position: "absolute", top: "1%", right: "3%", width: "36%", maxWidth: "142px",
+    aspectRatio: "1", pointerEvents: "none",
+  },
+  ".front .mode-art::before": {
+    content: '""', position: "absolute", inset: "-80%", backgroundImage: rays("50% 50%"), zIndex: "-1",
+    maskImage: "radial-gradient(circle, black 12%, transparent 62%)",
+  },
+  ".front .mode-art .piece": {
+    width: "100%", transition: "transform .3s var(--spring)",
   },
   ".front .mode b": {
     ...typography.label, display: "inline-flex", fontSize: "15px", padding: `${space.detail} ${space.item}`,
@@ -194,7 +200,7 @@ export const landing = defineGlobalStyles({
   },
   ".front.handoff .invite-code svg": { width: "22px" },
   "@media (prefers-reduced-motion: no-preference) and (hover: hover)": {
-    ".front .mode:hover .mode-art": { transform: "translateY(-6px) rotate(6deg)" },
+    ".front .mode:hover .mode-art .piece": { transform: "translateY(-6px) rotate(6deg)" },
   },
   "@media (hover: hover) and (pointer: fine) and (min-width: 821px)": {
     ".front .guide .open-app": { display: "none" },
@@ -230,7 +236,7 @@ export const landing = defineGlobalStyles({
     ".front .guide": { gap: space.wide },
     ".front .modes h2": { marginBottom: space.roomy },
     ".front .mode": { padding: space.card },
-    ".front .mode-art": { width: "112px", top: "-3%" },
+    ".front .mode-art": { width: "min(32%, 98px)", top: "1%" },
     ".front .mode h3": { marginTop: space.item, fontSize: "32px" },
     ".front .topics ul": { gridTemplateColumns: "1fr" },
   },

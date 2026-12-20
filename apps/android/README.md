@@ -46,7 +46,7 @@ Kör den lokala utvecklingsservern med `npm run dev:worker`. För varje emulator
 
 ## Design
 
-På startsidan öppnar **Mot alla** listan med ämnen. Under **Fler sätt att spela** ligger det rosa kortet **Soffquiz** och det mintgröna kortet **Ny duell**. Välj **Duellkod** vid spelarnamnet för att gå med i en duell. I menyn längst ner tar **Spela** dig till sidans början. **Vänner** visar förfrågningar och chattar. Under **Profil** hittar du resultat och kontoinställningar.
+På startsidan öppnar **Mot alla** listan med ämnen. De tre korten har en gemensam form. Välj **Skapa rum** på det rosa kortet **Soffquiz** för att spela på tv. Från det mintgröna kortet **Ny duell** kan du logga in eller utmana en vän. Välj **Duellkod** vid spelarnamnet för att gå med i en duell. I menyn längst ner tar **Spela** dig till sidans början. **Vänner** visar förfrågningar och chattar. Under **Profil** hittar du resultat och kontoinställningar.
 
 `Design.kt` samlar paletten, `Space` och `ShapeSize`. Sidmarginal och panelernas inre marginal är 20 dp. Använd 16 dp mellan avsnitt, 12 dp mellan närliggande element och 8 eller 4 dp för detaljer. Paneler, mindre kort och fält har hörnradier på 26, 18 respektive 16 dp. QR-koden har minst fyra fria moduler runt om, utöver kortets marginal. På smala skärmar visas koden ovanför texten.
 
@@ -56,7 +56,7 @@ Ugglan vinkar när den dyker upp och tittar åt sidan efter en paus. Tryck på d
 
 Alla klipp består av 36 bildrutor. [Guiden till spelgrafiken](../../README.md#game-art-and-animation) beskriver hur du skapar dem från 3D-modellerna. `Motion.kt` läser in en bildserie i bakgrunden och släpper den efter uppspelning. När appen pausas eller systemets animationer är avstängda visas stillbilder.
 
-`QuestionPaper.kt` ritar den aprikosfärgade panelen bakom rubriken så att ämnet kan röra sig fritt. Svaren har samma färg tills du väljer. Vid rätt och fel rör sig symbolen på plats medan tryckytan ligger kvar.
+`QuestionPaper.kt` ritar den ljust smörgula panelen bakom rubriken så att ämnet kan röra sig fritt. Svaren har samma färg tills du väljer. Vid rätt och fel rör sig symbolen på plats medan tryckytan ligger kvar.
 
 Vid skärmspegling rör sig mjuka färgfält längs kanterna i en 16-sekundersslinga. De ritas på telefonen och stängs av när systemets animationer är avstängda. Statusfältet och navigeringsfältet använder mörka ikoner även när telefonen har mörkt tema.
 

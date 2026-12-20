@@ -23,6 +23,7 @@ export const sofa = defineGlobalStyles({
     content: '""', position: "absolute", inset: "-30%", zIndex: "-1",
     backgroundImage: "radial-gradient(circle, var(--colors-apricot), transparent 70%)",
   },
+  "#app.sofa.tv": { "--background": "linear-gradient(135deg, #eee1fa, #faf7fc 50%, #f9dfec)" },
   ".sofa.tv .sofa-aurora, .sofa.tv.sofa-lit::after": {
     position: "fixed",
     inset: "0",
@@ -39,10 +40,10 @@ export const sofa = defineGlobalStyles({
   ".sofa.tv.sofa-lit:not(.sofa-playing)::after": {
     content: "\"\"",
     background: [
-      "radial-gradient(ellipse at 20% 14%, #ffad83 0%, transparent 46%)",
-      "radial-gradient(ellipse at 80% 75%, #ff95b3 0%, transparent 46%)",
-      "radial-gradient(ellipse at 65% 10%, #fff6d3 0%, transparent 42%)",
-      "radial-gradient(ellipse at 10% 85%, #daa6ef 0%, transparent 42%)"
+      "radial-gradient(ellipse at 20% 14%, #c5a2e7 0%, transparent 46%)",
+      "radial-gradient(ellipse at 80% 75%, #ffb1cc 0%, transparent 46%)",
+      "radial-gradient(ellipse at 65% 10%, #fffdf7 0%, transparent 42%)",
+      "radial-gradient(ellipse at 10% 85%, #aec5fa 0%, transparent 42%)"
     ].join(", "),
     animation: "sofa-drift 16s linear infinite"
   },
@@ -331,10 +332,13 @@ export const sofa = defineGlobalStyles({
   ".sofa-paper": {
     gridArea: "2 / 1 / 4 / -1",
     alignSelf: "stretch",
-    backgroundColor: "var(--colors-apricot)",
-    backgroundImage: ["linear-gradient(105deg, #ffe896, transparent 75%)", rays("88% 100%"), sunshine].join(", "),
+    backgroundColor: "var(--colors-butter)",
+    backgroundImage: [
+      "linear-gradient(100deg, #fff8e1 12%, transparent 88%)", rays("88% 100%"),
+      "linear-gradient(135deg, #fff8e1, #ffebb4)",
+    ].join(", "),
     borderRadius: radius.panel,
-    boxShadow: raised,
+    boxShadow: "inset 0 0 0 max(1.5px, .055em) #ffffff73, 0 max(2px, .07em) 0 #eacd85",
     zIndex: "-1"
   },
   ".sofa-stage header": {

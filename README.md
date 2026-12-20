@@ -62,13 +62,14 @@ For a single piece, add `--only sofa`, `--only duel` or `--only trophy` to eithe
 ### Layout and type
 
 In both native apps, **Mot alla** opens the category picker. **Soffquiz** and
-**Ny duell** follow under **Fler sätt att spela**. Enter a friend's invitation
+**Ny duell** follow in the same full-width layout. Enter a friend's invitation
 via **Duellkod** beside the player name. The bottom bar links to **Spela**,
 **Vänner** and **Profil**.
 
 Use plum ink (`#291837`) on a peach, cream and pink background
-(`#FFE9D9`, `#FFFAF5`, `#F8E3F0`). Keep the rays inside the golden apricot
-panel (`#FFE896` to `#FFB958`). Soffquiz uses pink and Ny duell uses mint.
+(`#FFE9D9`, `#FFFAF5`, `#F8E3F0`). Keep the rays inside each card and center them on the illustration.
+Mot alla uses apricot (`#FFE896` to `#FFB958`), Soffquiz pink (`#FFD2DC` to
+`#FF8CAB`) and Ny duell mint (`#C1F6DF` to `#63DDB6`).
 Give each featured panel a darker lower edge in its own hue.
 Default phone margins and card insets are 20 units, with 16 between sections.
 Corner radii are 26 for panels, 18 for smaller cards and 16 for fields.
@@ -122,7 +123,7 @@ Subsequent questions and all Soffquiz screens use the full 650 ms intro.
 Every question still has 20 seconds of answer time. Reduced motion keeps the header in place. Resuming a question
 uses the remaining time without replaying the entrance.
 
-Questions use the same apricot panel across subjects. Every answer starts with the same
+Questions use a softer cream panel (`#FFF8E1` to `#FFEBB4`) across subjects. Every answer starts with the same
 background and letter color. A pending answer stays neutral until the server confirms
 it. A white check on a leaf-green badge and a cross on a berry-red badge distinguish
 the two verdicts. Only the badge moves, keeping tap targets still. A single counter shows the current

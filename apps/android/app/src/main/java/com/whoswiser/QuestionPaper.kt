@@ -40,29 +40,27 @@ private fun rays(size: Size, origin: Offset) = Path().apply {
 /** Clip just the painted background so the moving subject can begin outside the panel. */
 internal fun Modifier.featurePanel(
     color: Color = Apricot, radius: Dp = ShapeSize.panel.dp, intro: State<TopicIntro>? = null,
-    circles: Boolean = false, owlSize: Dp? = null, leadingArt: Boolean = false,
+    artCenter: Float = .5f, leadingArt: Boolean = false,
 ) = drawWithCache {
     val r = minOf(radius.toPx(), size.height / 2f, size.width / 2f)
     val panel = Path().apply { addRoundRect(RoundRect(Rect(Offset.Zero, size), CornerRadius(r))) }
     val source = when {
-        owlSize != null -> Offset(size.width - owlSize.toPx() / 2f, size.height / 2f)
         leadingArt -> Offset((Space.panel + 36.dp).toPx(), size.height / 2f)
         intro != null -> Offset(size.width * .88f, size.height)
-        else -> size.center
+        else -> Offset(size.width * artCenter, size.height / 2f)
     }
-    val beams = if (circles) null else rays(size, source)
+    val beams = rays(size, source)
+    val fade = when { leadingArt -> .55f; color == Butter -> .45f; else -> .18f }
     val gleam = Brush.linearGradient(listOf(Color.Transparent, Color.White.copy(alpha = .2f)),
-        start = Offset(size.width * (if (leadingArt) .55f else .18f), source.y), end = source)
-    val face = Brush.linearGradient(
-        if (circles) listOf(lerp(color, Color.White, .24f), color)
-        else listOf(Color(0xFFFFE896), Color(0xFFFFB958)),
-    )
-    val relief = when (color) {
-        Pink -> Color(0xFFDE7896)
-        Mint -> Color(0xFF50B79D)
-        else -> Color(0xFFDF8B37)
+        start = Offset(size.width * fade, source.y), end = source)
+    val (light, deep, relief) = when (color) {
+        Butter -> Triple(Color(0xFFFFF8E1), Color(0xFFFFEBB4), Color(0xFFEACD85))
+        Pink -> Triple(Color(0xFFFFD2DC), Color(0xFFFF8CAB), Color(0xFFDE7896))
+        Mint -> Triple(Color(0xFFC1F6DF), Color(0xFF63DDB6), Color(0xFF50B79D))
+        else -> Triple(Color(0xFFFFE896), Color(0xFFFFB958), Color(0xFFDF8B37))
     }
-    val lip = 3.dp.toPx()
+    val face = Brush.linearGradient(listOf(light, deep))
+    val lip = if (color == Butter) 2.dp.toPx() else 3.dp.toPx()
     val highlight = Stroke(3.dp.toPx())
     onDrawBehind {
         val visible = intro?.value?.reveal() ?: 1f
@@ -70,16 +68,14 @@ internal fun Modifier.featurePanel(
         translate(top = lip) { drawPath(panel, relief, alpha = visible) }
         drawPath(panel, face, alpha = visible)
         clipPath(panel) {
-            if (beams != null) drawPath(beams, gleam, alpha = visible)
-            else drawCircle(Color.White, size.width * .66f, Offset(size.width * .88f, size.height * .86f),
-                alpha = .20f * visible)
+            drawPath(beams, gleam, alpha = visible)
             drawPath(panel, Color.White, alpha = .45f * visible, style = highlight)
         }
     }
 }
 
 internal fun Modifier.questionPanel(intro: State<TopicIntro>, compact: Boolean = false) =
-    featurePanel(radius = (if (compact) ShapeSize.field else ShapeSize.panel).dp, intro = intro)
+    featurePanel(color = Butter, radius = (if (compact) ShapeSize.field else ShapeSize.panel).dp, intro = intro)
 
 @Composable
 private fun CardStack() {

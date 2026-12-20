@@ -14,15 +14,15 @@ const encoder = spawn("ffmpeg", [
 ], { stdio: ["pipe", "ignore", "inherit"] });
 const done = once(encoder, "close");
 
-// A warm travelling light keeps the edges moving while the centre stays quiet.
+// A pearly travelling light keeps the edges moving while the centre stays quiet.
 // Periodic coordinates keep the loop seamless.
 function paint(t) {
   const image = Buffer.allocUnsafe(width * height * 3);
   const lights = [
-    [255, 173, 131],
-    [255, 246, 211],
-    [255, 149, 179],
-    [218, 166, 239],
+    [197, 162, 231],
+    [255, 253, 247],
+    [255, 177, 204],
+    [174, 197, 250],
   ].map(([r, g, b], i) => {
     const angle = t + i * Math.PI / 2;
     return {
@@ -35,7 +35,7 @@ function paint(t) {
   for (let j = 0, k = 0; j < height; j++) {
     for (const light of lights) light.dy = (j / height - light.y) ** 2 * light.spread;
     for (let i = 0; i < width; i++, k += 3) {
-      let r = 255, g = 250, b = 245;
+      let r = 250, g = 247, b = 252;
       for (const light of lights) {
         const d = (i / width - light.x) ** 2 * 1.35 * light.spread + light.dy;
         const f = .98 * Math.exp(-d);

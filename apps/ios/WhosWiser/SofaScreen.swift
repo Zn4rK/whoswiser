@@ -7,7 +7,8 @@ struct MirroredBackdrop: View {
     @Environment(\.scenePhase) private var phase
 
     var body: some View {
-        LinearGradient.gameBackground.overlay {
+        LinearGradient(colors: [Color(rgb: 0xEEE1FA), Color(rgb: 0xFAF7FC), Color(rgb: 0xF9DFEC)],
+                       startPoint: .topLeading, endPoint: .bottomTrailing).overlay {
             if !reduced && phase == .active {
                 TimelineView(.animation(minimumInterval: 1.0 / 24)) { frame in
                     let seconds = frame.date.timeIntervalSinceReferenceDate.truncatingRemainder(dividingBy: 16)
@@ -22,10 +23,10 @@ struct MirroredBackdrop: View {
                                 Gradient(colors: [color.opacity(0.90), color.opacity(0)]),
                                 center: center, startRadius: 0, endRadius: radius))
                         }
-                        glow(0xFFF9E8, 0.50 - 0.42 * cos(t), 0.02)
-                        glow(0xFFD276, 0.05 + 0.08 * sin(t), 0.46 - 0.43 * cos(t))
-                        glow(0xFFB6AD, 0.95 - 0.08 * sin(t), 0.46 + 0.43 * cos(t))
-                        glow(0xDDC5FB, 0.50 + 0.45 * cos(t), 0.98 + 0.05 * sin(t))
+                        glow(0xFFFDF7, 0.50 - 0.42 * cos(t), 0.02)
+                        glow(0xC5A2E7, 0.05 + 0.08 * sin(t), 0.46 - 0.43 * cos(t))
+                        glow(0xFFB1CC, 0.95 - 0.08 * sin(t), 0.46 + 0.43 * cos(t))
+                        glow(0xAEC5FA, 0.50 + 0.45 * cos(t), 0.98 + 0.05 * sin(t))
                     }
                 }
             }

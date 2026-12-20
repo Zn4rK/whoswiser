@@ -41,7 +41,7 @@ CAST_APP_ID =
 
 ## Utseende och rörelse
 
-På startsidan öppnar **Mot alla** listan med ämnen. Under **Fler sätt att spela** ligger det rosa kortet **Soffquiz** och det mintgröna kortet **Ny duell**. Välj **Duellkod** vid spelarnamnet för att gå med i en duell. I menyn längst ner tar **Spela** dig till sidans början. **Vänner** visar förfrågningar och chattar. Under **Profil** hittar du resultat och kontoinställningar.
+På startsidan öppnar **Mot alla** listan med ämnen. De tre korten har en gemensam form. Välj **Skapa rum** på det rosa kortet **Soffquiz** för att spela på tv. Från det mintgröna kortet **Ny duell** kan du logga in eller utmana en vän. Välj **Duellkod** vid spelarnamnet för att gå med i en duell. I menyn längst ner tar **Spela** dig till sidans början. **Vänner** visar förfrågningar och chattar. Under **Profil** hittar du resultat och kontoinställningar.
 
 `Design.swift` innehåller gemensamma mått för vyer och komponenter. `Space` använder 20 punkter för sidmarginal och panelernas inre marginal, 16 för avsnitt och rader, 12 mellan element, 8 för täta grupper och 4 för detaljer. I `Layout` är hörnradierna 26 punkter för paneler, 18 för mindre kort och 16 för fält. Både värdvyn och helskärmsläget använder `RoomQR` med en vit friyta på minst fyra moduler och ett helt antal skärmpixlar per modul.
 
@@ -53,7 +53,7 @@ Alla klipp består av 36 bildrutor. [Guiden till spelgrafiken](../../README.md#g
 
 Appen hämtar ämnesbilderna från [den gemensamma bildkatalogen](../../brand/Categories.xcassets). De 24 kategorierna, **Blandat** och okända ämnen har var sin SVG. Xcode bevarar vektorerna och originalfärgerna. `CategoryArtwork.swift` kopplar svenska namn, äldre namn och kategori-id till rätt bild. Testmålet kontrollerar att alla bilder går att läsa ur den kompilerade katalogen och att namnen stämmer med [ämneslistan](../../questions/taxonomy.json).
 
-Frågan ligger på en aprikosfärgad panel. Svarsalternativen har samma färg tills du väljer. I alla spellägen visas frågenumret som **1 / 10** och VoiceOver läser ”Fråga 1 av 10”. Ringen visar hur många sekunder som återstår. I dueller och Mot alla visas beskedet om svaret på samma plats som klockan, så att frågan och svaren ligger kvar.
+Frågan ligger på en ljust smörgul panel. Svarsalternativen har samma färg tills du väljer. I alla spellägen visas frågenumret som **1 / 10** och VoiceOver läser ”Fråga 1 av 10”. Ringen visar hur många sekunder som återstår. I dueller och Mot alla visas beskedet om svaret på samma plats som klockan, så att frågan och svaren ligger kvar.
 
 ## Svar i duell och Mot alla
 

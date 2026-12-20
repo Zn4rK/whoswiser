@@ -5,6 +5,7 @@ import android.graphics.BitmapFactory
 import androidx.compose.animation.core.*
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.*
@@ -42,19 +43,22 @@ import kotlin.math.sin
  * reads the clock, so the QR code and question never move or need to recompose. */
 @Composable
 internal fun Modifier.mirrorLight(): Modifier {
-    if (!ValueAnimator.areAnimatorsEnabled()) return this
+    val screen = background(Brush.linearGradient(listOf(
+        Color(0xFFEEE1FA), Color(0xFFFAF7FC), Color(0xFFF9DFEC),
+    )))
+    if (!ValueAnimator.areAnimatorsEnabled()) return screen
     val cycle = rememberInfiniteTransition(label = "Tv-bakgrund")
     val time = cycle.animateFloat(0f, (2 * PI).toFloat(),
         infiniteRepeatable(tween(16_000, easing = LinearEasing)), label = "Ljus")
-    return drawWithCache {
+    return screen.drawWithCache {
         val radius = size.minDimension * .76f
         fun glow(color: Color) = Brush.radialGradient(
             listOf(color.copy(alpha = .85f), color.copy(alpha = 0f)), center = Offset.Zero, radius = radius,
         )
-        val peach = glow(Color(0xFFFFAD83))
-        val rose = glow(Color(0xFFFF95B3))
-        val orchid = glow(Color(0xFFDAA6EF))
-        val cream = glow(Color(0xFFFFF6D3))
+        val lilac = glow(Color(0xFFC5A2E7))
+        val rose = glow(Color(0xFFFFB1CC))
+        val periwinkle = glow(Color(0xFFAEC5FA))
+        val cream = glow(Color(0xFFFFFDF7))
         onDrawBehind {
             val x = cos(time.value)
             val y = sin(time.value)
@@ -62,13 +66,13 @@ internal fun Modifier.mirrorLight(): Modifier {
                 drawCircle(cream, radius, Offset.Zero)
             }
             translate(-radius * .04f, size.height * (.48f + .46f * y)) {
-                drawCircle(peach, radius, Offset.Zero)
+                drawCircle(lilac, radius, Offset.Zero)
             }
             translate(size.width + radius * .06f, size.height * (.49f - .43f * y)) {
                 drawCircle(rose, radius, Offset.Zero)
             }
             translate(size.width * (.5f + .40f * x), size.height + radius * .14f) {
-                drawCircle(orchid, radius, Offset.Zero)
+                drawCircle(periwinkle, radius, Offset.Zero)
             }
         }
     }

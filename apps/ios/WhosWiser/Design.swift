@@ -76,50 +76,45 @@ private struct Rays: Shape {
 /// Keep decoration behind the contents. The owl and travelling topic can extend past the edge.
 private struct FeatureBackground: View {
     let color: Color
-    let source: UnitPoint?
+    let source: UnitPoint
     let radius: CGFloat
 
     private var lip: Color {
         switch color {
+        case .butter: Color(rgb: 0xEACD85)
         case .rose: Color(rgb: 0xDE7896)
         case .sea: Color(rgb: 0x50B79D)
         default: Color(rgb: 0xDF8B37)
         }
     }
 
+    private var colors: [Color] {
+        switch color {
+        case .butter: [Color(rgb: 0xFFF8E1), Color(rgb: 0xFFEBB4)]
+        case .rose: [Color(rgb: 0xFFD2DC), Color(rgb: 0xFF8CAB)]
+        case .sea: [Color(rgb: 0xC1F6DF), Color(rgb: 0x63DDB6)]
+        default: [Color(rgb: 0xFFE896), Color(rgb: 0xFFB958)]
+        }
+    }
+
     var body: some View {
         let shape = RoundedRectangle(cornerRadius: radius, style: .continuous)
-        Group {
-            if let source {
-                LinearGradient(colors: [Color(rgb: 0xFFE896), Color(rgb: 0xFFB958)],
-                               startPoint: .topLeading, endPoint: .bottomTrailing)
-                    .overlay {
-                        Rays(source: source).fill(LinearGradient(
-                            colors: [.white.opacity(0), .white.opacity(0.20)],
-                            startPoint: UnitPoint(x: source.x < 0.5 ? 0.55 : 0.18, y: 0.5),
-                            endPoint: UnitPoint(x: source.x < 0.5 ? source.x : 0.75, y: 0.5)))
-                    }
-            } else {
-                color.overlay {
-                    LinearGradient(colors: [.white.opacity(0.24), .white.opacity(0)],
-                                   startPoint: .topLeading, endPoint: .bottomTrailing)
-                    GeometryReader { geo in
-                        Circle().fill(.white.opacity(0.19))
-                            .frame(width: geo.size.width * 1.4)
-                            .position(x: geo.size.width * 0.87, y: geo.size.height)
-                    }
-                }
-            }
+        LinearGradient(colors: colors, startPoint: .topLeading, endPoint: .bottomTrailing)
+        .overlay {
+            Rays(source: source).fill(LinearGradient(
+                colors: [.white.opacity(0), .white.opacity(0.20)],
+                startPoint: UnitPoint(x: source.x < 0.5 ? 0.55 : (color == .butter ? 0.45 : 0.18), y: 0.5),
+                endPoint: UnitPoint(x: source.x, y: 0.5)))
         }
         .clipShape(shape)
         .overlay(shape.strokeBorder(.white.opacity(0.45), lineWidth: 1.5))
-        .background(shape.fill(lip).offset(y: 3))
+        .background(shape.fill(lip).offset(y: color == .butter ? 2 : 3))
         .allowsHitTesting(false).accessibilityHidden(true)
     }
 }
 
 extension View {
-    func feature(_ color: Color = .apricot, source: UnitPoint? = UnitPoint(x: 0.78, y: 0.72),
+    func feature(_ color: Color = .apricot, source: UnitPoint = UnitPoint(x: 0.78, y: 0.72),
                  radius: CGFloat = Layout.cardRadius) -> some View {
         background { FeatureBackground(color: color, source: source, radius: radius) }
             .contentShape(RoundedRectangle(cornerRadius: radius, style: .continuous))
@@ -176,7 +171,7 @@ private let paperStar = Path { star in
 extension View {
     func questionPanel(_ motion: TopicMotion, radius: CGFloat = Layout.cardRadius) -> some View {
         background {
-            FeatureBackground(color: .apricot, source: UnitPoint(x: 0.88, y: 1), radius: radius)
+            FeatureBackground(color: .butter, source: UnitPoint(x: 0.88, y: 1), radius: radius)
                 .opacity(1 - motion.travel)
         }
         .zIndex(1)

@@ -99,32 +99,26 @@ struct HomeView: View {
     @Environment(\.accessibilityReduceMotion) private var reduced
 
     var body: some View {
-        ScrollViewReader { proxy in
-            ScrollView {
-                VStack(alignment: .leading, spacing: Space.section) {
-                    BrandTitle(size: 31).frame(maxWidth: .infinity).id("home-header")
-                    playerHeader
-                    invitation
-                    HStack(spacing: Space.item) {
-                        mode("Soffquiz", "Spela på tv", .sofa, .rose) {
-                            game.path.append(.host)
-                        }.accessibilityIdentifier("host")
-                        mode("Ny duell", game.busy && game.signedIn ? "Skapar duell …" :
-                             game.signedIn ? "Utmana en vän" : "Kräver konto",
-                             .duel, .sea, locked: !game.signedIn) {
-                            game.openFeature(.start)
-                        }.accessibilityIdentifier("challenge")
-                    }.padding(.top, Space.detail).arrive(delay: 0.04)
-                    if game.signedIn { duelList }
+        GeometryReader { geo in
+            let height = geo.size.height + geo.safeAreaInsets.top + geo.safeAreaInsets.bottom
+            let compact = height < 730 || geo.size.height < 705
+            ScrollViewReader { proxy in
+                ScrollView {
+                    VStack(alignment: .leading, spacing: compact ? Space.item : Space.section) {
+                        BrandTitle(size: 31).frame(maxWidth: .infinity).id("home-header")
+                        playerHeader
+                        modes(compact: compact)
+                        if game.signedIn { duelList }
+                    }
+                    .frame(maxWidth: Layout.pageLimit)
+                    .padding(.horizontal, Space.page).padding(.top, compact ? Space.item : Space.row)
+                    .padding(.bottom, Space.row).frame(maxWidth: .infinity)
                 }
-                .frame(maxWidth: Layout.pageLimit)
-                .padding(.horizontal, Space.page).padding(.vertical, Space.row)
-                .padding(.bottom, Space.section).frame(maxWidth: .infinity)
-            }
-            .safeAreaInset(edge: .bottom, spacing: 0) {
-                dock {
-                    withAnimation(reduced ? nil : .easeOut(duration: 0.22)) {
-                        proxy.scrollTo("home-header", anchor: .top)
+                .safeAreaInset(edge: .bottom, spacing: 0) {
+                    dock {
+                        withAnimation(reduced ? nil : .easeOut(duration: 0.22)) {
+                            proxy.scrollTo("home-header", anchor: .top)
+                        }
                     }
                 }
             }
@@ -168,7 +162,6 @@ struct HomeView: View {
             .accessibilityHint(game.signedIn ? "" : "Kräver konto")
             .accessibilityIdentifier("enter-duel-code")
         }
-        .padding(.bottom, Space.compact)
     }
 
     private func dock(scrollToTop: @escaping () -> Void) -> some View {
@@ -248,63 +241,20 @@ struct HomeView: View {
         }
     }
 
-    private var invitation: some View {
-        let owlCenter = UnitPoint(x: 0.75, y: 0.5)
-        return Button { game.path.append(.pool) } label: {
-            VStack(alignment: .leading, spacing: Space.compact) {
-                Text("Mot alla").font(.heading(36)).tracking(-1)
-                Text("10 frågor").font(.gameLabel(17))
-                HStack(spacing: Space.item) {
-                    Text("Spela").font(.primaryAction)
-                    Image(systemName: "arrow.up.right").font(.system(size: 16, weight: .medium))
-                }
-                .foregroundStyle(.white)
-                .padding(.horizontal, Space.card).frame(height: 46)
-                .background(Color.ink, in: Capsule())
-                .padding(.top, Space.card)
-            }
-            .padding(.horizontal, Space.card)
-            .frame(maxWidth: .infinity, minHeight: 210, alignment: .leading)
-            .feature(source: owlCenter)
+    @ViewBuilder private func modes(compact: Bool) -> some View {
+        ModeBanner(title: "Mot alla", detail: "10 frågor", callToAction: "Spela",
+                   color: .apricot, compact: compact, identifier: "pool") {
+            game.path.append(.pool)
         }
-        .accessibilityLabel("Mot alla, 10 frågor")
-        .accessibilityIdentifier("pool")
-        .overlay {
-            GeometryReader { geo in
-                let side = min(192, geo.size.width * 0.48)
-                Owl(interactive: true)
-                    .frame(width: side, height: side)
-                    .position(x: geo.size.width * owlCenter.x, y: geo.size.height * owlCenter.y)
-            }
-        }
-    }
-
-    private func mode(_ title: String, _ detail: String, _ icon: GameIcon, _ color: Color,
-                      locked: Bool = false, action: @escaping () -> Void) -> some View {
-        Button(action: action) {
-            VStack(alignment: .leading, spacing: 2) {
-                Text(title).font(.sectionHeading).tracking(-0.4).lineLimit(1).minimumScaleFactor(0.8)
-                Text(detail).font(.gameCaption).lineLimit(1).minimumScaleFactor(0.76)
-                Spacer(minLength: Space.item)
-                Image(systemName: locked ? "lock" : "arrow.up.right")
-                    .font(.system(size: 17, weight: .medium)).foregroundStyle(.white)
-                    .frame(width: 40, height: 40)
-                    .background(Color.ink, in: Circle())
-                    .accessibilityHidden(true)
-            }
-            .padding(Space.row)
-            .frame(maxWidth: .infinity, alignment: .leading)
-            .frame(height: 196)
-            .background {
-                GeometryReader { geo in
-                    let side = min(130, geo.size.width * 0.75)
-                    icon.art(side)
-                        .position(x: geo.size.width - side * 0.52, y: geo.size.height - 70)
-                }
-                .clipShape(RoundedRectangle(cornerRadius: Layout.cardRadius, style: .continuous))
-            }
-            .feature(color, source: nil)
-        }
+        ModeBanner(title: "Soffquiz", detail: "Spela på tv", callToAction: "Skapa rum",
+                   color: .rose, compact: compact, identifier: "host", icon: .sofa) {
+            game.path.append(.host)
+        }.arrive(delay: 0.04)
+        ModeBanner(title: "Ny duell", detail: game.busy && game.signedIn ? "Skapar duell …" : "Utmana en vän",
+                   callToAction: game.signedIn ? "Utmana" : "Logga in", color: .sea,
+                   compact: compact, identifier: "challenge", icon: .duel, locked: !game.signedIn) {
+            game.openFeature(.start)
+        }.arrive(delay: 0.08)
     }
 
     private func duelRow(_ duel: Duel) -> some View {
@@ -318,6 +268,59 @@ struct HomeView: View {
             Text(duel.score).font(.scoreNumber(22)).monospacedDigit()
             RowIndicator()
         }.padding(Space.row).panel()
+    }
+}
+
+private struct ModeBanner: View {
+    let title, detail, callToAction: String
+    let color: Color
+    let compact: Bool
+    let identifier: String
+    var icon: GameIcon? = nil
+    var locked = false
+    let action: () -> Void
+
+    private let anchor = UnitPoint(x: 0.76, y: 0.5)
+
+    var body: some View {
+        GeometryReader { geo in
+            let narrow = geo.size.width < 330
+            let side: CGFloat = min(geo.size.height * (icon == nil ? 0.98 : 0.85), geo.size.width * (icon == nil ? 0.48 : 0.39))
+            Button(action: action) {
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(title).font(.heading(compact || narrow ? 27 : 30)).tracking(-0.7)
+                    Text(detail).font(.gameLabel(16))
+                    HStack(spacing: narrow ? Space.compact : Space.item) {
+                        Text(callToAction).font(.heading(narrow ? 15 : 17))
+                        Image(systemName: locked ? "lock" : "arrow.up.right")
+                            .font(.system(size: narrow ? 14 : 16, weight: .medium))
+                    }
+                    .foregroundStyle(.white)
+                    .padding(.horizontal, narrow ? Space.item : Space.row)
+                    .frame(height: compact || narrow ? 38 : 42)
+                    .background(Color.ink, in: Capsule())
+                    .padding(.top, compact ? Space.compact : Space.item)
+                }
+                .lineLimit(1).minimumScaleFactor(0.82)
+                .padding(.leading, narrow ? Space.row : Space.card)
+                .frame(width: geo.size.width * 0.51, alignment: .leading)
+                .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
+                .feature(color, source: anchor)
+            }
+            .accessibilityLabel("\(title), \(detail)")
+            .accessibilityHint(locked ? "Logga in för att utmana en vän" : callToAction)
+            .accessibilityIdentifier(identifier)
+            // The owl has its own button. Decorative pieces pass taps through to the mode.
+            Group {
+                if let icon {
+                    icon.art(side).allowsHitTesting(false)
+                } else {
+                    Owl(interactive: true).frame(width: side, height: side)
+                }
+            }
+            .position(x: geo.size.width * anchor.x, y: geo.size.height * anchor.y)
+        }
+        .frame(height: compact ? 128 : 156)
     }
 }
 
