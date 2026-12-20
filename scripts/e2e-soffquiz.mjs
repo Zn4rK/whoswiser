@@ -56,6 +56,56 @@ async function checkTV(page) {
   assert.ok(dw <= 1 && dh <= 1, `TV must fit on screen, overflow ${dw} × ${dh}`);
 }
 
+// Exercise the real TV renderer with fixed text. Long names and facts in the live
+// game may legitimately require the layout to shrink, so measure a known round.
+async function checkTVReveal(browser) {
+  const page = await browser.newPage({ baseURL: base, viewport: { width: 1280, height: 720 }, reducedMotion: "reduce" });
+  const room = {
+    code: "ABC234", game: 1, phase: "question", index: 0, total: 7, serverNow: 1,
+    players: ["Alex", "Mira", "Otto"].map(name => ({ name, score: 0 })),
+    answered: 0, correctChoice: null, you: null, choice: null, yourAnswerCorrect: null,
+    question: {
+      round: 0, index: 0, total: 7, startsAt: 0, serverNow: 1, timeLimitMs: 20_000,
+      category: "Musik", topic: "Gitarrhjältar", question: "I vilken amerikansk stad föddes gitarristen Jimi Hendrix?",
+      options: ["Detroit", "Memphis", "Chicago", "Seattle"],
+    },
+  };
+  let socket;
+  await page.routeWebSocket("**/api/rooms/**", ws => {
+    socket = ws;
+    ws.send(JSON.stringify(room));
+  });
+  const boxes = () => page.locator(".sofa-stage h1, .sofa-option").evaluateAll(nodes =>
+    nodes.map(node => {
+      const { x, y, width, height } = node.getBoundingClientRect();
+      return { x, y, width, height };
+    }));
+  await page.goto("/tv/" + room.code);
+  await page.locator('.sofa-stage[data-phase="question"][data-started="true"]').waitFor();
+  await page.evaluate(() => document.fonts.ready);
+  await checkTV(page);
+  await shot(page, "fixed-question");
+  const before = await boxes();
+  socket.send(JSON.stringify({
+    ...room, phase: "reveal", serverNow: 5000, answered: 3, correctChoice: 3,
+    players: room.players.map(({ name }, i) => ({ name, score: Number(i === 0), choice: [3, 0, 1][i] })),
+    details: { explanation: "Hendrix föddes 1942.", difficulty: "medium", source: null },
+  }));
+  await page.locator(".sofa-fact").waitFor();
+  await checkTV(page);
+  await shot(page, "fixed-reveal");
+  const after = await boxes();
+  assert.equal(before.length, 5);
+  assert.equal(after.length, 5);
+  for (const [i, rect] of before.entries()) {
+    for (const [edge, value] of Object.entries(rect)) {
+      assert.ok(Math.abs(value - after[i][edge]) <= 1,
+        `TV ${i ? "answer " + i : "prompt"} shifted on reveal: ${edge} ${value} → ${after[i][edge]}`);
+    }
+  }
+  await page.close();
+}
+
 async function stressTV(page) {
   // Force a large layout without mutating any game state. The next phase re-renders it.
   await page.evaluate(() => {
@@ -671,6 +721,7 @@ try {
   assert.equal(await account.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
   await account.close();
   await play(browser, client);
+  if (["127.0.0.1", "localhost", "[::1]"].includes(new URL(base).hostname)) await checkTVReveal(browser);
 } finally {
   traffic["Native HTTP + gate checks"] = nativeTraffic;
   const total = { GET: 0, POST: 0, WS: 0, sent: 0, received: 0 };

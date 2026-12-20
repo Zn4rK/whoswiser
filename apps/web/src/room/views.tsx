@@ -135,10 +135,10 @@ function Clock({ deadline, duration, onTick }: { deadline: number; duration: num
     const id = window.setInterval(tick, 100);
     return () => clearInterval(id);
   }, [deadline, duration, onTick]);
-  return <>
+  return <div className="sofa-timer">
     <span className={"sofa-seconds" + (seconds <= 5 ? " urgent" : "")}>{seconds} s</span>
     <div className="sofa-track"><i ref={bar} /></div>
-  </>;
+  </div>;
 }
 
 function TopicHeading({ category, topic }: { category: string; topic: string }) {
@@ -222,15 +222,17 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer }: {
           : <div className={style} key={i}>{content}</div>;
       })}
     </div>
-    {(!revealed || room.you) && <p className="sofa-status" role="status" aria-hidden={intro}>
-      {tv && room.players.length <= 12 && <span className="sofa-lamps" aria-hidden="true">
-        {room.players.map((_, i) => <i key={i} data-lit={i < room.answered} />)}
-      </span>}
-      {sending ? "Skickar svaret …" : phase === "expired" && room.you && room.choice === null ? "Tiden är ute" : statusText(room)}
-    </p>}
-    {revealed && <Names room={room} tv={tv} choice={null} />}
-    <Facts room={room} tv={tv} />
-    {revealed && <div className="sofa-guests">{room.players.slice(0, 3).map(p =>
-      <span key={p.name}>{p.name} · {p.score}</span>)}</div>}
+    <div className="sofa-summary">
+      {(!revealed || room.you) && <p className="sofa-status" role="status" aria-hidden={intro}>
+        {tv && room.players.length <= 12 && <span className="sofa-lamps" aria-hidden="true">
+          {room.players.map((_, i) => <i key={i} data-lit={i < room.answered} />)}
+        </span>}
+        {sending ? "Skickar svaret …" : phase === "expired" && room.you && room.choice === null ? "Tiden är ute" : statusText(room)}
+      </p>}
+      {revealed && <Names room={room} tv={tv} choice={null} />}
+      <Facts room={room} tv={tv} />
+      {(revealed || tv) && <div className="sofa-guests" aria-label="Poängställning">{room.players.slice(0, 3).map(p =>
+        <span key={p.name}>{p.name} · {p.score}</span>)}</div>}
+    </div>
   </section>;
 }

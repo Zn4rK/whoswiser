@@ -353,7 +353,7 @@ export const sofa = defineGlobalStyles({
 
   // The prompt and answers occupy their final space from the first frame.
   ".sofa-stage": { width: "min(100%, 150vh)", gap: space.inset },
-  ".sofa-stage[data-started=false] :is(h1, .sofa-option, .sofa-track, .sofa-status)": { opacity: "0" },
+  ".sofa-stage[data-started=false] :is(h1, .sofa-option, .sofa-timer > *, .sofa-status, .sofa-guests)": { opacity: "0" },
   ".sofa-stage header": {
     display: "grid",
     gridTemplateColumns: "minmax(max-content, 1fr) auto minmax(max-content, 1fr)",
@@ -361,6 +361,7 @@ export const sofa = defineGlobalStyles({
     alignItems: "center",
     gap: space.item
   },
+  ".sofa-timer, .sofa-summary": { display: "contents" },
   ".sofa-stage .sofa-tag": { justifySelf: "start" },
   ".sofa-stage header .wordmark": { width: "6em", justifySelf: "end" },
   ".sofa-stage .sofa-seconds": {
@@ -659,7 +660,7 @@ export const sofa = defineGlobalStyles({
     marginTop: space.detail,
     overflowWrap: "anywhere"
   },
-  ".sofa-stage > .sofa-picks": {
+  ".sofa-summary > .sofa-picks": {
     background: "#ffffffeb",
     borderRadius: "1em",
     padding: ".32em .7em",
@@ -846,31 +847,17 @@ export const sofa = defineGlobalStyles({
   },
 
   // TV sizes are em-based so fitTV can scale unusually long question and answer sets together.
-  ".sofa.tv .sofa-stage[data-phase=\"reveal\"]": {
-    gap: space.tight
-  },
-  ".sofa.tv .sofa-stage[data-phase=\"reveal\"] h1": {
-    fontSize: "1.5em",
-    padding: ".35em .6em",
-    margin: "0"
-  },
   ".sofa.tv .sofa-fact": {
     display: "flex",
     alignItems: "center",
     justifyContent: "space-between",
     gap: space.inset
   },
-  ".sofa.tv .sofa-fact strong": {
-    whiteSpace: "nowrap"
-  },
-  ".sofa.tv .sofa-stage[data-phase=\"reveal\"] .sofa-option": {
-    fontSize: "1.14em",
-    minHeight: "3.2em"
-  },
+  ".sofa.tv .sofa-fact div": { flexShrink: "0", maxWidth: "52%" },
   ".sofa.tv .sofa-picks": {
     fontSize: ".78em"
   },
-  ".sofa.tv .sofa-stage[data-phase=\"reveal\"] .sofa-guests": {
+  ".sofa.tv .sofa-stage .sofa-guests": {
     fontSize: ".9em"
   },
   "@media (min-aspect-ratio: 11/10) and (min-width: 661px)": {
@@ -881,24 +868,65 @@ export const sofa = defineGlobalStyles({
     ".sofa.tv main": {
       padding: "4vh 5vw"
     },
-    ".sofa.tv .sofa-stage": {
-      width: "100%",
-      gap: space.item
+    // Reserve the same rows while playing and when showing everyone's answers.
+    ".sofa.tv .sofa-stage": { width: "100%", gap: ".61em" },
+    ".sofa.tv .sofa-stage header": {
+      gridTemplateColumns: "1fr minmax(0, 53%) 1fr"
     },
-    ".sofa.tv .sofa-stage[data-phase=\"question\"] h1": {
+    ".sofa.tv .sofa-timer": {
+      ...tile,
+      display: "grid",
+      justifySelf: "end",
+      justifyItems: "center",
+      minWidth: "5.5em",
+      gap: ".22em",
+      padding: ".35em .6em .42em",
+      borderRadius: ".9em"
+    },
+    ".sofa.tv .sofa-seconds": {
+      justifySelf: "center",
+      border: "0",
+      boxShadow: "none",
+      padding: "0",
+      background: "transparent",
+      fontSize: "1.1em"
+    },
+    ".sofa.tv .sofa-track": { height: ".3em" },
+    ".sofa.tv .sofa-stage h1": {
       fontSize: "1.78em",
-      padding: ".44em .55em",
-      margin: ".08em 0"
+      padding: ".35em .55em"
+    },
+    ".sofa.tv .sofa-summary": {
+      display: "flex",
+      flexWrap: "wrap",
+      alignItems: "center",
+      justifyContent: "space-between",
+      width: "100%",
+      gap: space.tight,
+      minHeight: "3.1em"
+    },
+    ".sofa.tv .sofa-stage[data-started=false] .sofa-timer": { background: "transparent", boxShadow: "none", borderColor: "transparent" },
+    ".sofa.tv .sofa-summary > .sofa-picks": { order: "1", flex: "0 1 100%", marginTop: "0" },
+    ".sofa.tv .sofa-summary .sofa-status": { marginTop: "0" },
+    ".sofa.tv .sofa-summary .sofa-guests": { flex: "none", maxWidth: "45%" },
+    ".sofa.tv .sofa-summary .sofa-fact": {
+      flex: "1",
+      gap: space.tight,
+      minWidth: "0",
+      fontSize: ".9em",
+      padding: ".45em .78em",
+      lineHeight: "1.2"
     },
     ".sofa.tv .sofa-options": {
       gap: ".625em"
     },
     ".sofa.tv .sofa-option": {
       fontSize: "1.2em",
-      padding: ".5em .68em",
-      minHeight: "3.05em",
+      padding: ".34em .68em",
+      minHeight: "3.08em",
       gap: ".6em"
     },
+    ".sofa.tv .sofa-option .sofa-picks": { marginTop: ".1em" },
     ".sofa.tv .sofa-option b": {
       width: "1.72em",
       height: "1.72em"

@@ -63,7 +63,7 @@ export function playTopicIntro(stage: HTMLElement, start: number) {
   cue(rule.firstElementChild!, 65, 200, { transform: "scaleX(0)" }, { transform: "none" });
   rise(stage.querySelector("h1")!, 475, 610);
   stage.querySelectorAll(".sofa-option").forEach((option, i) => rise(option, 505 + i * 12, TOPIC_INTRO_MS));
-  stage.querySelectorAll(".sofa-track, .sofa-status").forEach(el => cue(el, 560, TOPIC_INTRO_MS, { opacity: 0 }, { opacity: 1 }));
+  stage.querySelectorAll(".sofa-timer > *, .sofa-status, .sofa-guests").forEach(el => cue(el, 560, TOPIC_INTRO_MS, { opacity: 0 }, { opacity: 1 }));
 
   const cancel = () => animations.forEach(animation => animation.cancel());
   reduced.addEventListener?.("change", cancel);
