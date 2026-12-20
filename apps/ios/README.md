@@ -79,7 +79,7 @@ I lobbyn kan alla spelare rösta på antal frågor, ämnen eller båda. Välj et
 
 Ämnesbilden, kategorin och rubriken flyttar upp ovanför frågan och ligger kvar under facit även i Soffquiz. Det gäller både när du spelar själv och när du bara leder quizet. I liggande helskärm delar kategori och rubrik en rad på mindre skärmar. Med **Minska rörelse** visas rubriken direkt på sin slutliga plats.
 
-I den speglade helskärmsvyn rör sig mjuka färgfält längs kanterna i en 20 sekunder lång slinga. SwiftUI ritar dem lokalt och QR-koden och korten ligger stilla. Med **Minska rörelse** är bakgrunden enfärgad. Appen håller iOS-skärmen vaken medan helskärmsvyn är aktiv. Tv:ns eget bildskydd kan fortfarande aktiveras.
+I tv-vyn och i helskärm rör sig mjuka färgfält längs kanterna i en 20 sekunder lång slinga. SwiftUI ritar dem lokalt och QR-koden och korten ligger stilla. Med **Minska rörelse** är bakgrunden enfärgad. Appen håller iOS-skärmen vaken medan tv-vyn eller helskärmsvyn är aktiv. Tv:ns eget bildskydd kan fortfarande aktiveras.
 
 När du svarar på din egen skärm markeras valet genast. När servern bekräftar svaret får du veta om du svarade rätt och ser en kort förklaring med svårighetsgrad och källänk när uppgifterna finns.
 
@@ -93,7 +93,17 @@ Välj **Spela igen** från slutresultatet för att återgå till lobbyn med samm
 - **AirPlay** – anslut telefon och Apple TV eller AirPlay-kompatibel tv till samma wifi. Öppna Kontrollcenter och välj **Skärmdubblering**. Välj tv:n och återgå till appen.
 - **HDMI** – anslut telefonen eller surfplattan till tv:n med rätt adapter och välj motsvarande HDMI-ingång.
 
-För AirPlay och HDMI, tryck på **Visa i helskärm** och vrid telefonen på sidan. Infoknappen bredvid visar instruktioner för skärmdubblering. Slå av stående riktningslås om bilden inte följer med. Helskärmen har QR-kod, nedräkning, fyra svar i en eller två kolumner, poäng och knappar för att starta och gå vidare. Du kan svara även här. Helskärmen visar att svaret är låst och väntar med facit, namn och förklaring tills frågan stängs. I helskärm visas alla spelare på samma sätt. Om brickorna inte ryms på en rad visar en extra bricka hur många namn som återstår. Välj **Alla svar** för att se hela listan. VoiceOver läser hela namnen även i trånga lägen.
+### Egen vy på tv:n
+
+När iOS ansluter en separat skärm visas **Egen vy på tv:n** i lobbyn. Håll appen öppen och spela på mobilen som vanligt. Tv:n visar QR-kod, röstläget och spelarna. När en fråga är öppen ser alla hur många som svarat. Ditt val, rätt eller fel och förklaringen visas bara på mobilen tills frågan stängs. Därefter visar tv:n namnen vid varje alternativ. Långa listor byter sida automatiskt.
+
+Tryck på **Egen vy på tv:n** eller tv-symbolen under en fråga för att hantera visningen. **Tv-ljud** styr de korta signalerna för nya deltagare, frågor, nedräkning och resultat. De spelas bara när iOS skickar ljudet via AirPlay eller HDMI och mobilen har ljudet på. **Pausa tv-visningen** döljer quizet medan spelet fortsätter. Avsluta AirPlay under **Skärmdubblering** i Kontrollcenter. När du lämnar rummet visas en neutral vänteskärm på tv:n.
+
+På iOS 17–26 skapar `TelevisionSceneDelegate` ett separat fönster för den externa skärmen. Med Xcode 27 och iOS 27 används [ExternalNonInteractiveAccessory](https://developer.apple.com/documentation/swiftui/externalnoninteractiveaccessory). Båda visar `TelevisionView` med `Room.publicDisplay`, samma nedräkning som mobilen och enbart värdens befintliga rumsanslutning. Se [Apples dokumentation om externa skärmar](https://developer.apple.com/documentation/uikit/presenting-content-on-a-connected-display).
+
+### När bara vanlig spegling är tillgänglig
+
+Om tv:n visar exakt samma bild som mobilen kan du välja **Helskärm** och vrida mobilen på sidan. Helskärmen har QR-kod, nedräkning, fyra svar i en eller två kolumner, poäng och knappar för att starta och gå vidare. Du kan svara även här. Helskärmen visar att svaret är låst och väntar med facit, namn och förklaring tills frågan stängs. I helskärm visas alla spelare på samma sätt. Om brickorna inte ryms på en rad visar en extra bricka hur många namn som återstår. Välj **Alla svar** för att se hela listan. VoiceOver läser hela namnen även i trånga lägen.
 
 Knappen uppe till vänster återgår till värdvyn i samma rum. Appen håller skärmen vaken i helskärm tills du lämnar vyn eller går till en annan app. Tänk på att skärmdubblering visar hela mobilskärmen, även tryck och aviseringar.
 
@@ -131,6 +141,8 @@ xcodebuild -project WhosWiser.xcodeproj -scheme WhosWiser \
   -configuration Debug -destination 'platform=iOS Simulator,name=iPhone 16 Pro' \
   -parallel-testing-enabled NO test
 ```
+
+Kör hela sviten utan ansluten extraskärm för att testa helskärm och AirPlay-guiden. För tv-vyn, välj **I/O → External Displays → 1280×720** i Simulator och kör samma kommando med `-only-testing:WhosWiserUITests/ExternalDisplayTests`. Testet läser QR-koden från den andra skärmen, ansluter en gäst, provar röstning, paus, svar, resultat och omspel och sparar båda skärmarna i testresultatet. `RoomDisplayTests` kontrollerar att privata uppgifter hålls borta från tv:n.
 
 `SocialTests` kontrollerar vänkoder, olästa meddelanden och historik. Testet med två lokala konton öppnar Vänner från gästläget, godkänner reglerna, skickar och drar tillbaka en förfrågan, accepterar en inkommande förfrågan och provar meddelanden och duellinbjudningar i båda riktningarna. Den andra spelaren använder HTTP mot samma lokala Worker som appen.
 

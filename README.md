@@ -151,7 +151,7 @@ For Vite hot reload, run `npm run dev` in another terminal. Soffquiz requires th
 
 ## Play Soffquiz
 
-1. Choose **Soffquiz**. With a configured Cast ID, pick a TV in the native app. The TV receives the room code automatically and the phone controls the game. With no Cast ID, use **Visa på tv** on Android or **Visa i helskärm** on iOS and mirror the screen as described below. You can also open the TV page in a browser and enter the room code.
+1. Choose **Soffquiz**. Pick a Google Cast device in the app, or select an AirPlay TV in iOS Control Center under **Skärmdubblering**. When AirPlay has a separate display, the app shows **Egen vy på tv:n**. You can also open the TV page in a browser and enter the room code.
 2. Guests scan the live QR code or enter the code on [the player page](http://127.0.0.1:8787/play). To test locally, open a separate browser profile for each guest.
 3. The host plays too by default. Use **Byt namn** to set a room nickname, or turn off **Jag spelar också** to moderate. Up to 100 players can take part.
 4. After **Hoppa in**, guests tap **Rösta på quizet**. A playing host taps **Rösta** in the app. Each player gets one ballot for **Blandat** or up to three topics, a question count, or both. The host's vote has the same weight as a guest's. The most popular count wins. Use a preset or enter a custom number. Without votes the quiz has ten mixed questions. The TV shows the current leaders.
@@ -220,13 +220,27 @@ The hosted game uses the [published Google Cast receiver](https://developers.goo
 `DF92C4B2` at `https://whoswiser.com/cast`. It is unlisted
 in Google's catalog and works on compatible Cast devices without registering each TV.
 
-For screen mirroring, share the
-native presentation with [Google Home on Android](https://support.google.com/chromecast/answer/6059461?hl=sv)
-or [AirPlay on compatible TVs](https://support.apple.com/sv-se/102661) from iOS.
-A wired display works too. Rotate the phone to landscape. The presentation reuses the
-host connection, with no second TV connection. When sharing the whole screen, consider
-silencing notifications. [Android preview](screens/native/android-tv.png) ·
-[iOS preview](screens/native/ios-tv.png).
+### AirPlay and wired displays
+
+On iPhone, choose a TV using [Screen Mirroring](https://support.apple.com/sv-se/102661)
+in Control Center or connect a display by cable. Leave Soffquiz open in the app.
+On compatible displays, iOS presents a separate audience view with the QR code,
+votes, questions and results. The host can keep playing in portrait. The TV uses
+the host's connection and clock. The phone alone gets the host's early answer
+feedback. To temporarily hide the game, tap **Egen vy på tv:n** and **Pausa tv-visningen**.
+Stop AirPlay from Control Center.
+
+<p>
+  <img src="screens/native/ios-airplay-phone.png" width="21%" alt="Private answer on iPhone">
+  <img src="screens/native/ios-airplay-tv.png" width="77%" alt="The same question on the TV while other players are answering">
+</p>
+
+[TV lobby](screens/native/ios-airplay-lobby.png) · [Public results after the question closes](screens/native/ios-airplay-reveal.png)
+
+For ordinary mirroring, use **Helskärm** on iOS or
+[Google Home on Android](https://support.google.com/chromecast/answer/6059461?hl=sv).
+Rotate the phone to landscape. While mirroring, consider silencing notifications.
+[Android preview](screens/native/android-tv.png) · [iOS preview](screens/native/ios-tv.png).
 
 For browser testing, enter the six-character room code on [the TV page](http://127.0.0.1:8787/tv).
 Physical devices need the same reachable HTTPS origin. A QR code containing a loopback
