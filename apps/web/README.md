@@ -33,8 +33,11 @@ The website, guest screens and receiver share Panda tokens and component styles 
 `src/styles/theme.ts`. Use `space` for gaps and padding, `radius` for corners and
 `primaryAction` for the dark, pill-shaped buttons. Panels use a 26 px radius,
 smaller cards 18 px and fields 16 px. Give each featured panel a lower edge
-in a deeper shade of its own color. Keep the rays inside the illustrated panels
-and leave the warm background clear around them.
+in a deeper shade of its own color. Keep rays behind the owl and the trophy.
+Use the shared SVG scenes behind the three animated pieces on the home page.
+The question card and QR panel use soft gradients. A guest who answers sees a
+one-shot owl reaction beside the verdict. The TV only reveals the correct choice
+when the question closes.
 
 | Role | Phone / web | TV |
 | --- | ---: | ---: |

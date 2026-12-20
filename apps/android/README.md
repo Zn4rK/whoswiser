@@ -23,7 +23,7 @@ Appen använder [den publika Workern](https://whoswiser.com/) och Cast-ID `DF92C
 
 **Mot alla** och **Soffquiz** är öppna för gäster. **Vänner** och **Duell** kräver ett konto, även när du har fått en inbjudan. Välj Apple eller Google på välkomstskärmen för att skapa ett konto eller logga in. Första gången väljer du ett spelarnamn. Bara aktiverade inloggningssätt visas. Appen läser tillgängligheten från `GET /api/auth/providers`.
 
-Öppna **Profil** som gäst för att spara profilen med Apple eller Google. Om du redan har ett konto med den inloggningen får du välja om du vill byta till det kontot. I så fall sparas gästprofilen separat på telefonen. Du kommer tillbaka till gästen när du loggar ut från kontot. **Radera konto** och **Radera profil** finns under **Profil** och kräver en bekräftelse.
+Öppna **Profil** och välj **Konto och inloggning** som gäst för att spara profilen med Apple eller Google. Om du redan har ett konto med den inloggningen får du välja om du vill byta till det kontot. I så fall sparas gästprofilen separat på telefonen. Du kommer tillbaka till gästen när du loggar ut från kontot. Du hittar **Radera konto** under **Kontoinställningar** och **Radera profil** under **Konto och inloggning**. Båda kräver en bekräftelse.
 
 - `AccountAuth.kt` skapar en ny kodverifierare och skickar dess S256-utmaning till Workern. Inloggningen öppnas på samma HTTPS-server via [Custom Tabs](https://developer.chrome.com/docs/android/custom-tabs/guide-get-started). Alla nycklar för Apple och Google stannar hos Workern.
 - `whoswiser://auth` tar emot ett engångsärende. Appen kontrollerar adressen och att `state` hör till den pågående inloggningen. Sedan skickas koden och verifieraren till `POST /api/auth/finish`. Inbjudningskoden följer med genom inloggningen.
@@ -46,13 +46,13 @@ Kör den lokala utvecklingsservern med `npm run dev:worker`. För varje emulator
 
 ## Design
 
-På startsidan öppnar **Mot alla** listan med ämnen. De tre korten har en gemensam form. Välj **Skapa rum** på det rosa kortet **Soffquiz** för att spela på tv. Från det mintgröna kortet **Ny duell** kan du logga in eller utmana en vän. Välj **Duellkod** vid spelarnamnet för att gå med i en duell. I menyn längst ner tar **Spela** dig till sidans början. **Vänner** visar förfrågningar och chattar. Under **Profil** hittar du resultat och kontoinställningar.
+På startsidan öppnar **Mot alla** listan med ämnen. Under ugglan delar **Soffquiz** och **Ny duell** på en rad. Med stor text på smala skärmar får de varsin rad. Välj **Skapa rum** på det rosa kortet **Soffquiz** för att spela på tv. Från det mintgröna kortet **Ny duell** kan du logga in eller utmana en vän. Välj **Duellkod** vid spelarnamnet för att gå med i en duell. I menyn längst ner tar **Spela** dig till sidans början. **Vänner** visar förfrågningar och chattar. Tryck på ett ämne under **Profil** för att öva. Där kan du också öppna **Konto och inloggning** som gäst eller **Kontoinställningar** som inloggad.
 
 `Design.kt` samlar paletten, `Space` och `ShapeSize`. Sidmarginal och panelernas inre marginal är 20 dp. Använd 16 dp mellan avsnitt, 12 dp mellan närliggande element och 8 eller 4 dp för detaljer. Paneler, mindre kort och fält har hörnradier på 26, 18 respektive 16 dp. QR-koden har minst fyra fria moduler runt om, utöver kortets marginal. På smala skärmar visas koden ovanför texten.
 
 `QuizType` i `Typography.kt` använder Familjen Grotesk för hela spelet. Vikten är 400 för brödtext och chatt, 500 för svar, etiketter och kategorinamn, 600 för ämnen och knappar, 625 för frågor och 700 för rubriker och stora siffror. På mobilen är frågan 22–24 sp och svaren 18 sp. I helskärm används samma roller med storlek anpassad för tv. Apple och Google har egna knappstilar.
 
-Ugglan vinkar när den dyker upp och tittar åt sidan efter en paus. Tryck på den på välkomstskärmen eller startsidan för att få den att snurra. Varje rörelse tar två sekunder. Soffkudden studsar, boxningshandskarna möts och pokalen snurrar i korta klipp på 1,5 sekunder.
+Ugglan vinkar när den dyker upp och tittar åt sidan efter en paus. Tryck på den på välkomstskärmen eller startsidan för att få den att snurra. Vid ett rätt svar vinkar ugglan en gång vid beskedet. Vid ett fel tittar den åt sidan. Du kan gå vidare direkt. Soffkudden studsar, boxningshandskarna möts och pokalen snurrar i korta klipp på 1,5 sekunder.
 
 Alla klipp består av 36 bildrutor. [Guiden till spelgrafiken](../../README.md#game-art-and-animation) beskriver hur du skapar dem från 3D-modellerna. `Motion.kt` läser in en bildserie i bakgrunden och släpper den efter uppspelning. När appen pausas eller systemets animationer är avstängda visas stillbilder.
 

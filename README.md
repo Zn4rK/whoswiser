@@ -62,12 +62,19 @@ For a single piece, add `--only sofa`, `--only duel` or `--only trophy` to eithe
 ### Layout and type
 
 In both native apps, **Mot alla** opens the category picker. **Soffquiz** and
-**Ny duell** follow in the same full-width layout. Enter a friend's invitation
+**Ny duell** share a row underneath. On Android these two modes stack when
+larger type needs more room. Enter a friend's invitation
 via **Duellkod** beside the player name. The bottom bar links to **Spela**,
 **Vänner** and **Profil**.
 
 Use plum ink (`#291837`) on a peach, cream and pale mauve background
-(`#FFE9D9`, `#FFFAF5`, `#F5E9F1`). Keep the rays inside each card and center them on the illustration.
+(`#FFE9D9`, `#FFFAF5`, `#F5E9F1`). Reserve rays for the owl and the gold trophy.
+The question card uses a quiet cream gradient. A checked answer gets a single owl
+reaction beside the verdict. The correct choice stays legible throughout the animation.
+
+The [mode scenes](brand/Categories.xcassets/Scenes) are independent of the animated
+pieces. Edit the SVG paths there and run `node scripts/sync-category-drawables.mjs`
+to update Android. The website and SwiftUI load the same source artwork directly.
 
 | Panel | Start | End | Lower edge |
 | --- | --- | --- | --- |
@@ -100,6 +107,14 @@ The web uses local Fontsource subsets. There is no runtime font service.
 On phones, use 22–24 sp/pt for prompts and 17–18 sp/pt for choices. Mirrored
 screens and Cast scale text to fit. Type styles live in Android’s `Typography.kt`,
 iOS’s `Typography.swift` and the web’s `src/styles/theme.ts`.
+
+### Player profiles
+
+[Android profile](screens/native/android-profile.png) · [iPhone profile](screens/native/ios-profile.png)
+
+Tap a category under **Din nivå per ämne** to play. Guests can sign in or remove
+their profile under **Konto och inloggning**. Signed-in players can sign out or
+delete their account under **Kontoinställningar**.
 
 ### Friends and chat
 

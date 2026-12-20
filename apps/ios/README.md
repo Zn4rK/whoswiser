@@ -41,13 +41,13 @@ CAST_APP_ID =
 
 ## Utseende och rörelse
 
-På startsidan öppnar **Mot alla** listan med ämnen. De tre korten har en gemensam form. Välj **Skapa rum** på det rosa kortet **Soffquiz** för att spela på tv. Från det mintgröna kortet **Ny duell** kan du logga in eller utmana en vän. Välj **Duellkod** vid spelarnamnet för att gå med i en duell. I menyn längst ner tar **Spela** dig till sidans början. **Vänner** visar förfrågningar och chattar. Under **Profil** hittar du resultat och kontoinställningar.
+På startsidan öppnar **Mot alla** listan med ämnen. Under ugglan delar **Soffquiz** och **Ny duell** på en rad. Välj **Skapa rum** på det rosa kortet **Soffquiz** för att spela på tv. Från det mintgröna kortet **Ny duell** kan du logga in eller utmana en vän. Välj **Duellkod** vid spelarnamnet för att gå med i en duell. I menyn längst ner tar **Spela** dig till sidans början. **Vänner** visar förfrågningar och chattar. Tryck på ett ämne under **Profil** för att öva. Där kan du också öppna **Konto och inloggning** som gäst eller **Kontoinställningar** som inloggad.
 
 `Design.swift` innehåller gemensamma mått för vyer och komponenter. `Space` använder 20 punkter för sidmarginal och panelernas inre marginal, 16 för avsnitt och rader, 12 mellan element, 8 för täta grupper och 4 för detaljer. I `Layout` är hörnradierna 26 punkter för paneler, 18 för mindre kort och 16 för fält. Både värdvyn och helskärmsläget använder `RoomQR` med en vit friyta på minst fyra moduler och ett helt antal skärmpixlar per modul.
 
 Appen innehåller [Familjen Grotesk](../../brand/familjen_grotesk.ttf) och [licensen](../../brand/familjen_ofl.txt). `Typography.swift` använder vikt 400 för brödtext, chatt och metadata, 500 för svar, etiketter och kategorinamn, 625 för frågor och 700 för rubriker, poäng och primära knappar. `TypographyTests` kontrollerar att rollerna får rätt vikt från fontfilen. På telefon visas frågor i 22–24 punkter och svar i 17–18 punkter. Den speglade vyn anpassar storlekarna efter skärmytan. Apple och Google har egna inloggningsknappar.
 
-Ugglan vinkar när den dyker upp och tittar åt sidan efter en paus. Tryck på den på välkomstskärmen eller startsidan för att få den att snurra. Varje rörelse tar två sekunder. Soffkudden studsar, boxningshandskarna möts och pokalen snurrar i korta klipp på 1,5 sekunder.
+Ugglan vinkar när den dyker upp och tittar åt sidan efter en paus. Tryck på den på välkomstskärmen eller startsidan för att få den att snurra. Vid ett rätt svar vinkar ugglan en gång vid beskedet. Vid ett fel tittar den åt sidan. Du kan gå vidare direkt. Soffkudden studsar, boxningshandskarna möts och pokalen snurrar i korta klipp på 1,5 sekunder.
 
 Alla klipp består av 36 bildrutor. [Guiden till spelgrafiken](../../README.md#game-art-and-animation) beskriver hur du skapar dem från 3D-modellerna. `SpriteSheet` i `Design.swift` läser in bildserien utanför huvudtråden och släpper den efter uppspelning. Med **Minska rörelse** eller när appen ligger i bakgrunden visas stillbilder.
 
