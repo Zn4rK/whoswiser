@@ -65,9 +65,11 @@ final class RoomRecoveryTests: XCTestCase {
 final class RoomDisplayTests: XCTestCase {
     // Include private fields and stale data from other phases deliberately.
     // The display should trust the server phase, even on a late snapshot.
-    private func host(_ phase: Room.Phase) -> Room {
+    private func host(_ phase: Room.Phase, players: [Room.Guest] = [
+        .init(name: "Alex", score: 2, choice: 1), .init(name: "Mira", score: 1, choice: nil)
+    ]) -> Room {
         Room(code: "ABC234", phase: phase, game: 3, index: 2, total: 7, answered: 1,
-             players: [.init(name: "Alex", score: 2, choice: 1), .init(name: "Mira", score: 1, choice: nil)],
+             players: players,
              question: .init(round: 0, index: 2, total: 7, category: "Musik", topic: "Rock",
                              question: "Vilket år?", options: ["1990", "1991", "1992", "1993"],
                              startsAt: 1000, timeLimitMs: 20000, serverNow: 3000),
@@ -76,6 +78,19 @@ final class RoomDisplayTests: XCTestCase {
              voting: .init(categories: ["Musik", "Djur"], counts: [5, 10],
                            leaders: [.init(category: "Musik", votes: 2)], voters: 3, maxCount: 30,
                            mine: .init(categories: ["Djur"], count: 7)), serverNow: 3000)
+    }
+
+    func testWinnerAndTiedRanksMatchOnBothScreens() {
+        let room = host(.finished, players: [
+            .init(name: "Mira", score: 5, choice: nil), .init(name: "Alex", score: 5, choice: nil),
+            .init(name: "Noel", score: 3, choice: nil)
+        ])
+        for board in [room, room.publicDisplay] {
+            XCTAssertEqual(board.winnerTitle, "Delad seger!")
+            XCTAssertEqual(board.players.indices.map { board.rank(at: $0) }, [1, 1, 3])
+        }
+        XCTAssertEqual(host(.finished).winnerTitle, "Alex vinner!")
+        XCTAssertEqual(host(.finished, players: []).winnerTitle, "Quizet är slut!")
     }
 
     func testDisplayNeverIdentifiesTheHostOrShowsTheirBallot() throws {

@@ -107,13 +107,16 @@ internal fun List<String>.toggleCategory(name: String): List<String> = when {
 @Serializable data class RoomDetails(
     val explanation: String? = null, val source: Source? = null, val difficulty: String? = null,
 ) {
-    val level get() = when (difficulty) {
-        "easy" -> "Lätt"
-        "medium" -> "Medel"
-        "hard" -> "Svår"
-        else -> null
-    }
+    val level get() = difficultyLabel(difficulty)
 }
+
+internal fun difficultyLabel(difficulty: String?) = when (difficulty) {
+    "easy" -> "Lätt"
+    "medium" -> "Medel"
+    "hard" -> "Svår"
+    else -> null
+}
+
 @Serializable data class Room(
     val code: String, val phase: String, val index: Int, val total: Int, val players: List<Player>,
     val answered: Int, val question: Question?, val correctChoice: Int?, val serverNow: Long,

@@ -13,7 +13,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.*
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalHapticFeedback
-import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.delay
@@ -93,27 +92,19 @@ fun Play(game: Game, page: Screen.Play) {
             else -> "Visa resultat"
         }
         CTA(if (game.busy) "Hämtar …" else label, enabled = !game.busy) { game.next(page) }
-        if (!answer.timedOut) Copy("Din svarstid · ${seconds(answer.elapsedMs)}", size = 14)
-        answer.opponent?.let { other ->
+        val opponent = answer.opponent?.let { other ->
             val name = page.opponent ?: "Motståndaren"
-            Copy(other.choice?.let { "$name valde ${'A' + it} · ${q.options[it]}" } ?: "$name hann inte svara.", size = 14)
+            other.choice?.let { "$name valde ${'A' + it} · ${q.options[it]}" } ?: "$name hann inte svara."
         }
-        answer.explanation?.let {
-            Tile(Modifier.arrive(), color = Mist, radius = ShapeSize.action, padding = Space.group) {
-                Copy(it, Ink)
-            }
+        val stats = answer.stats
+        val share = stats?.let { data ->
+            data.correctShare?.let { "${shareOf(it)} svarade rätt" } ?: "För få svar för statistik"
         }
-        answer.stats?.let { stats ->
-            val level = when (stats.difficulty) { "easy" -> "Lätt"; "hard" -> "Svår"; else -> "Medel" }
-            val share = stats.correctShare?.let { "${shareOf(it)} svarade rätt" } ?: "För få svar för statistik"
-            Copy("$level  ·  $share", size = 14)
-        }
-        val links = LocalUriHandler.current
-        answer.source?.let { source ->
-            if (source.url.startsWith("https://")) TextButton(onClick = { links.openUri(source.url) }) {
-                Text("Källa · ${source.title}")
-            }
-        }
+        AnswerFacts(
+            answer.explanation, answer.source, difficultyLabel(stats?.difficulty), share,
+            time = if (answer.timedOut) null else "Din svarstid · ${seconds(answer.elapsedMs)}",
+            opponent = opponent,
+        )
         var reporting by remember { mutableStateOf(false) }
         TextButton(onClick = { reporting = true }, enabled = !page.reported) {
             Text(if (page.reported) "Rapporterad" else "Rapportera fråga")

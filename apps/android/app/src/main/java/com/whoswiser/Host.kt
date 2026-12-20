@@ -3,6 +3,7 @@ package com.whoswiser
 import android.content.Context
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -13,7 +14,6 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalDensity
-import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -91,20 +91,13 @@ fun Host(game: Game, page: Screen.Host, cast: HostCast?, present: () -> Unit) {
         CTA(room.advanceLabel(game.advancing), enabled = room.players.isNotEmpty() && !game.busy) { game.advance(room) }
     } else {
         if (room.phase == "finished") {
-            Prize(105)
-            val topScore = room.players.firstOrNull()?.score
-            val winners = room.players.takeWhile { it.score == topScore }
-            Title(when {
-                winners.isEmpty() -> "Inga spelare kvar"
-                winners.size != 1 -> "Delad seger!"
-                winners.first().name == room.you -> "Du vann!"
-                else -> "${winners.first().name} vann!"
-            }, centered = true)
+            FinalScore(room)
             CTA("Spela igen", enabled = !game.busy) { game.replay(room) }
-            Copy("Samma spelare och rumskod, nya frågor.", centered = true, size = 14)
+            Copy(if (room.players.isEmpty()) "Bjud in nya spelare med samma rumskod." else "Samma spelare och rumskod, nya frågor.",
+                centered = true, size = 14)
             TextButton(enabled = !game.busy, onClick = { game.sofa(fresh = true) }) { Text("Skapa nytt rum") }
         } else if (q != null && turn != null) HostQuestion(game, page, q, turn, wide)
-        if (room.choice != null || room.phase == "reveal") RoomInfo(room)
+        RoomInfo(room)
         if (room.phase == "finished") ScreenControls(cast) { instructions = true }
     }
     // A second tap on Start must not hit a Cast control. Keep the introduction clear,
@@ -149,16 +142,27 @@ private fun Invitation(room: Room, guest: String, share: () -> Unit) {
 
 @Composable
 internal fun RoomInfo(room: Room) {
-    val details = room.details ?: return
-    if (details.explanation == null && details.source == null && details.level == null) return
-    Tile(color = Mist, padding = Space.group, radius = ShapeSize.action) {
-        details.level?.let { Tag(it, Accent, Color.White) }
-        details.explanation?.let { Copy(it, Ink) }
-        val links = LocalUriHandler.current
-        details.source?.takeIf { it.url.startsWith("https://") }?.let { source ->
-            TextButton(onClick = { links.openUri(source.url) }, contentPadding = PaddingValues(0.dp)) {
-                Text("Källa · ${source.title}")
-            }
+    // A personal answer unlocks the explanation. The tally stays private until reveal.
+    if (room.phase != "reveal" && (room.phase != "question" || room.choice == null)) return
+    val details = room.details
+    AnswerFacts(details?.explanation, details?.source, details?.level, room.tally)
+}
+
+@Composable
+private fun FinalScore(room: Room) {
+    val first = room.players.firstOrNull()
+    val title = when {
+        first == null -> "Inga spelare kvar"
+        room.players.getOrNull(1)?.score == first.score -> "Delad seger!"
+        else -> "${first.name} vinner!"
+    }
+    Row(Modifier.fillMaxWidth().arrive().featurePanel(leadingArt = true).padding(Space.panel),
+        verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.group)) {
+        if (first != null) Prize(72)
+        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
+            Title("Slutresultat", 15, style = QuizType.label)
+            Title(title, 26, modifier = Modifier.semantics { heading() })
+            if (first != null) Copy("${first.score} av ${room.total} rätt", Ink)
         }
     }
 }
@@ -166,6 +170,8 @@ internal fun RoomInfo(room: Room) {
 @Composable
 internal fun RoomStandings(room: Room, host: Game? = null) {
     if (room.players.isEmpty()) return
+    val finished = room.phase == "finished"
+    val stacked = finished && LocalConfiguration.current.screenWidthDp < 360 * LocalDensity.current.fontScale.coerceAtLeast(1f)
     Tile(padding = Space.group) {
         Title(when (room.phase) {
             "lobby" -> "Redo att spela"
@@ -173,20 +179,40 @@ internal fun RoomStandings(room: Room, host: Game? = null) {
             else -> "Poängställning"
         }, 20)
         room.players.forEachIndexed { index, player ->
-            if (index > 0) HorizontalDivider(color = Edge)
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-                val me = host != null && player.name == room.you
+            if (!finished && index > 0) HorizontalDivider(color = Edge)
+            val me = host != null && player.name == room.you
+            // The server sorts by descending score. Use each score's first place for ties.
+            val place = if (finished) room.players.indexOfFirst { it.score == player.score } + 1 else null
+            val row = if (!finished) Modifier else {
+                val fill = when {
+                    place == 1 -> Butter
+                    me -> Mist
+                    else -> CanvasColor
+                }
+                Modifier.background(fill, RoundedCornerShape(ShapeSize.field.dp))
+                    .padding(horizontal = Space.tight, vertical = Space.micro).heightIn(min = 48.dp)
+            }
+            Row(row.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(if (finished) Space.tight else Space.item)) {
+                if (place != null) Box(
+                    Modifier.defaultMinSize(34.dp, 34.dp).background(if (place == 1) Sun else Color.White, CircleShape)
+                        .padding(Space.micro).clearAndSetSemantics { contentDescription = "Plats $place" },
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Title(place.toString(), 16, style = QuizType.number)
+                }
                 Column(Modifier.weight(1f)) {
                     Title(if (me) "${player.name} (du)" else player.name, 17, if (me) Accent else Ink)
+                    if (stacked) Copy("${player.score} p", Ink, size = 15)
                     room.playerAnswer(player)?.let { text ->
                         Copy(text, when (player.choice) {
                             null -> Muted
                             room.correctChoice -> Good
-                            else -> Color(0xFFB32C38)
+                            else -> ErrorText
                         }, size = 15)
                     }
                 }
-                if (room.phase != "lobby") Title("${player.score} p", 17, Accent)
+                if (room.phase != "lobby" && !stacked) Title("${player.score} p", 17, if (finished) Ink else Accent)
                 if (host != null && !me) key(room.code, room.game, room.index, player.name) {
                     RemoveGuest(host, room, player.name)
                 }

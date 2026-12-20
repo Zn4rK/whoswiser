@@ -258,27 +258,16 @@ struct PlayView: View {
         } label: {
             ActionLabel(openingNext ? "Hämtar frågan …" : result.done ? (pool ? "Se resultatet" : "Se ronden") : "Nästa fråga", "arrow.right")
         }.disabled(openingNext).padding(.top, Space.compact).accessibilityIdentifier("continue")
-        VStack(alignment: .leading, spacing: Space.item) {
-            if let explanation = result.explanation {
-                HStack(alignment: .top, spacing: Space.item) {
-                    Image(systemName: "lightbulb.fill").foregroundStyle(Color.sun).accessibilityHidden(true)
-                    Text(explanation).font(.gameBody)
-                }
-            }
-            if let stats = result.stats {
-                let difficulty = ["easy": "Lätt", "medium": "Medel", "hard": "Svår"][stats.difficulty] ?? ""
-                let share = stats.correctShare.map { "\(percent($0)) svarade rätt" } ?? "För få svar för statistik"
-                Text("\(difficulty) • \(share)").font(.gameText(14))
-            }
-            if let source = result.source, let url = URL(string: source.url), url.scheme == "https" {
-                Link(destination: url) { Label(source.title, systemImage: "link").underline().frame(minHeight: Layout.target) }
-            }
+        let level = result.stats.flatMap { ["easy": "Lätt", "medium": "Medel", "hard": "Svår"][$0.difficulty] }
+        let summary = result.stats.map { stats in
+            stats.correctShare.map { "\(percent($0)) svarade rätt" } ?? "För få svar för statistik"
+        }
+        FactPanel(level: level, summary: summary, explanation: result.explanation, source: result.source, prefix: "play") {
             Button { reportSheet = true } label: {
                 Label(reported ? "Rapporterad" : "Rapportera frågan", systemImage: "flag")
                     .frame(minHeight: Layout.target).contentShape(Rectangle())
-            }.disabled(reported || openingNext)
-        }.font(.gameLabel(15)).foregroundStyle(Color.ink).tint(.accentPlum)
-            .frame(maxWidth: .infinity, alignment: .leading).padding(Space.card).panel().arrive()
+            }.disabled(reported || openingNext).foregroundStyle(Color.muted)
+        }
     }
 
     // Only the Worker decides when an answer is late. Compensate for device clock skew,
@@ -432,6 +421,52 @@ struct TopicHeading {
         }
         .frame(width: contentWidth, height: restingHeight, alignment: .topLeading)
         .zIndex(1)
+    }
+}
+
+/// Both game modes expose the same reading order. The room caller controls when
+/// private information is allowed to be shown on a shared display.
+struct FactPanel<Footer: View>: View {
+    let level: String?
+    let summary: String?
+    let explanation: String?
+    let source: Verdict.Source?
+    let prefix: String
+    @ViewBuilder let footer: () -> Footer
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: Space.item) {
+            if level != nil || summary != nil || explanation?.isEmpty == false || source != nil {
+                HStack(spacing: Space.compact) {
+                    Image(systemName: "lightbulb.fill").font(.system(size: 18))
+                        .foregroundStyle(Color(rgb: 0xBF7200)).accessibilityHidden(true)
+                    if let level {
+                        Text(level).font(.gameLabel(14)).foregroundStyle(Color.accentPlum)
+                            .padding(.horizontal, 10).padding(.vertical, 4)
+                            .background(Color.mist, in: Capsule()).fixedSize()
+                    }
+                    if let summary {
+                        Text(summary).font(.gameLabel(15)).foregroundStyle(Color.muted)
+                            .fixedSize(horizontal: false, vertical: true)
+                            .accessibilityIdentifier("\(prefix)-correct-count")
+                    }
+                }
+            }
+            if let explanation, !explanation.isEmpty {
+                Text(explanation).font(.gameBody).lineSpacing(2)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .accessibilityIdentifier("\(prefix)-explanation")
+            }
+            if let source, let url = URL(string: source.url), url.scheme == "https" {
+                Link(destination: url) {
+                    Label(source.title, systemImage: "link").underline()
+                        .foregroundStyle(Color.accentPlum).frame(minHeight: Layout.target)
+                }.accessibilityIdentifier("\(prefix)-source")
+            }
+            footer()
+        }
+        .font(.gameLabel(15)).multilineTextAlignment(.leading).foregroundStyle(Color.ink)
+        .frame(maxWidth: .infinity, alignment: .leading).padding(Space.card).panel().arrive()
     }
 }
 

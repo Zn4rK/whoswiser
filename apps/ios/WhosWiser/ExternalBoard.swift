@@ -92,11 +92,6 @@ struct ExternalBoard: View {
         }
     }
 
-    private var winner: String {
-        guard let first = room.players.first else { return "Quizet är slut!" }
-        return room.players.dropFirst().first?.score == first.score ? "Delad seger!" : "\(first.name) vinner!"
-    }
-
     private var podium: some View {
         VStack(spacing: 16) {
             if reconnecting {
@@ -107,14 +102,14 @@ struct ExternalBoard: View {
                     Text("SLUTRESULTAT").tracking(3).font(.gameLabel(24)).foregroundStyle(Color.accentPlum)
                 }
             }
-            Text(verbatim: winner).font(.heading(56)).marker().lineLimit(1).minimumScaleFactor(0.62)
+            Text(verbatim: room.winnerTitle).font(.heading(56)).marker().lineLimit(1).minimumScaleFactor(0.62)
             let count = room.players.count
             if count > 0 {
                 TVPages(count: (count + 4) / 5) { page in
                     VStack(spacing: 12) {
                         ForEach(room.players.indices.dropFirst(page * 5).prefix(5), id: \.self) { i in
                             let player = room.players[i]
-                            let rank = (room.players.firstIndex { $0.score == player.score } ?? i) + 1
+                            let rank = room.rank(at: i)
                             HStack(spacing: 20) {
                                 Text("\(rank)").font(.scoreNumber(27)).foregroundStyle(.white)
                                     .frame(width: 44, height: 44).background(Color.accentPlum, in: Circle())

@@ -224,13 +224,14 @@ struct HostView: View {
                         lobby(room)
                         if let voting = room.voting { ballotSummary(room, voting) }
                     } else if room.phase == .finished {
-                        HStack(spacing: Space.compact) {
-                            GameIcon.trophy.art(Layout.modeArt)
-                            Text("Slutresultat").font(.pageHeading)
-                        }
+                        winnerPanel(room)
                         Button { returnToLobby(room, action: .rematch) } label: { ActionLabel("Spela igen", "arrow.clockwise") }
                             .accessibilityIdentifier("room-rematch")
-                        Text("Alla spelare stannar kvar i samma rum.").font(.gameCaption)
+                        if !room.players.isEmpty {
+                            Text("Alla spelare stannar kvar i samma rum.")
+                                .font(.gameCaption).foregroundStyle(Color.muted)
+                                .frame(maxWidth: .infinity)
+                        }
                     }
                     ranking(room)
                     if room.phase == .finished {
@@ -514,6 +515,26 @@ struct HostView: View {
         }.padding(Space.card).panel()
     }
 
+    private func winnerPanel(_ room: Room) -> some View {
+        HStack(spacing: Space.item) {
+            GameIcon.trophy.art(94)
+            VStack(alignment: .leading, spacing: Space.detail) {
+                Text("Slutresultat").font(.gameLabel(15))
+                Text(verbatim: room.winnerTitle)
+                    .font(.heading(28)).tracking(-0.5).lineLimit(3).minimumScaleFactor(0.75)
+                    .accessibilityAddTraits(.isHeader)
+                    .accessibilityIdentifier("room-winner")
+                if let first = room.players.first {
+                    Text("\(first.score) av \(room.total) rätt").font(.gameLabel(17))
+                }
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+        }
+        .padding(Space.card)
+        .feature(source: UnitPoint(x: 0.19, y: 0.5))
+        .arrive()
+    }
+
     @ViewBuilder private func ranking(_ room: Room) -> some View {
         if room.phase == .lobby || room.phase == .reveal {
             Button { advance(room) } label: {
@@ -527,14 +548,25 @@ struct HostView: View {
         }
         ForEach(room.players.indices, id: \.self) { i in
             let guest = room.players[i]
+            let rank = room.phase == .finished ? room.rank(at: i) : nil
+            let mine = room.phase == .finished && guest.name == room.you
             HStack(spacing: 10) {
-                Avatar(name: guest.name, color: i.isMultiple(of: 2) ? .sun : .sea)
+                if let rank {
+                    Text("\(rank)").font(.scoreNumber(18))
+                        .frame(width: 38, height: 38)
+                        .background(rank == 1 ? Color.sun : .mist, in: Circle())
+                        .accessibilityLabel("Plats \(rank)")
+                } else {
+                    Avatar(name: guest.name, color: i.isMultiple(of: 2) ? .sun : .sea)
+                }
                 VStack(alignment: .leading, spacing: 4) {
                     HStack(spacing: Space.compact) {
-                        Text(guest.name).lineLimit(2).minimumScaleFactor(0.82)
+                        Text(guest.name).font(rank == 1 || mine ? .heading(18) : .gameLabel(18))
+                            .lineLimit(2).minimumScaleFactor(0.82)
                         if guest.name == room.you {
                             Text("Du").font(.gameLabel(13)).padding(.vertical, 4).padding(.horizontal, 9)
-                                .background(Color.mist, in: Capsule())
+                                .foregroundStyle(mine ? Color.white : .ink)
+                                .background(mine ? Color.accentPlum : .mist, in: Capsule())
                         }
                         Spacer(minLength: 0)
                         if room.phase != .lobby { Text("\(guest.score) p").fixedSize().pop(on: guest.score) }
@@ -561,9 +593,15 @@ struct HostView: View {
                         }
                     }
                 }
-            }.font(.gameLabel(18)).padding(Space.row).panel()
+            }.font(.gameLabel(18))
+                .padding(.horizontal, Space.row)
+                .padding(.vertical, rank == nil ? Space.row : Space.item)
+                .panel(rank == 1 ? .butter : .white, edge: mine ? .lavender : nil)
         }
-        if room.players.isEmpty { Text("Väntar på första spelaren …").foregroundStyle(Color.muted) }
+        if room.players.isEmpty {
+            Text(room.phase == .finished ? "Inga spelare kvar i rummet." : "Väntar på första spelaren …")
+                .foregroundStyle(Color.muted)
+        }
     }
 
     private func prompt(_ room: Room, _ question: Question, _ clock: RoomQuestionClock, size: CGSize) -> some View {
@@ -1113,31 +1151,9 @@ struct RoomFact: View {
     let room: Room
     var body: some View {
         if room.details != nil || room.phase == .reveal {
-            VStack(alignment: .leading, spacing: Space.item) {
-                HStack {
-                    Image(systemName: "lightbulb.fill").foregroundStyle(Color.sun).accessibilityHidden(true)
-                    if let level = room.details?.level {
-                        Text(level).font(.gameLabel(14)).foregroundStyle(Color.accentPlum)
-                            .padding(.horizontal, 10).padding(.vertical, 4).background(Color.mist, in: Capsule())
-                    }
-                    if room.phase == .reveal {
-                        Text("\(room.numberCorrect) av \(room.players.count) svarade rätt")
-                            .font(.gameLabel(16)).accessibilityIdentifier("room-correct-count")
-                    }
-                }
-                if let text = room.details?.explanation, !text.isEmpty {
-                    Text(text).font(.gameText(16))
-                        .fixedSize(horizontal: false, vertical: true)
-                        .accessibilityIdentifier("room-explanation")
-                }
-                if let source = room.details?.source, let url = URL(string: source.url), url.scheme == "https" {
-                    Link(destination: url) {
-                        Label(source.title, systemImage: "link").font(.gameLabel(15)).underline()
-                            .foregroundStyle(Color.accentPlum).frame(minHeight: Layout.target)
-                    }.accessibilityIdentifier("room-source")
-                }
-            }.foregroundStyle(Color.ink).frame(maxWidth: .infinity, alignment: .leading)
-                .padding(Space.card).panel().arrive()
+            let summary = room.phase == .reveal ? "\(room.numberCorrect) av \(room.players.count) svarade rätt" : nil
+            FactPanel(level: room.details?.level, summary: summary, explanation: room.details?.explanation,
+                      source: room.details?.source, prefix: "room") { EmptyView() }
         }
     }
 }

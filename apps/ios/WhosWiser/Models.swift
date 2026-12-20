@@ -199,6 +199,17 @@ struct Room: Decodable {
                     voting: phase == .lobby ? ballot : nil, serverNow: serverNow)
     }
 
+    /// Scores arrive in descending order. Equal scores share a place on both displays.
+    var winnerTitle: String {
+        guard let first = players.first else { return "Quizet är slut!" }
+        return players.dropFirst().first?.score == first.score ? "Delad seger!" : "\(first.name) vinner!"
+    }
+
+    func rank(at index: Int) -> Int {
+        let score = players[index].score
+        return (players.firstIndex { $0.score == score } ?? index) + 1
+    }
+
     var myScore: Int { players.first { $0.name == you }?.score ?? 0 }
     var questionCount: String { total == 1 ? "1 fråga" : "\(total) frågor" }
     func advanceTitle(pending: Bool) -> String {
