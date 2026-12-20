@@ -169,8 +169,9 @@ fun Home(game: Game, scroll: ScrollState) {
                 Wordmark(Modifier.width(brand).align(Alignment.CenterHorizontally))
                 PlayerHeader(game)
                 if (firstTurn != null) {
+                    val press = remember(firstTurn.id) { IconPress() }
                     Shortcut("Din tur · Rond ${firstTurn.round + 1}", firstTurn.other ?: "Dela kod ${firstTurn.code}",
-                        { GameArt(R.drawable.duel, 44) }, SelectedTab) { game.match(firstTurn.id) }
+                        { GameArt(R.drawable.duel, 44, press = press) }, SelectedTab) { press.play(); game.match(firstTurn.id) }
                 } else if (resume != null) ResumeSet(game, resume)
                 MainMode(room * .46f, game.accessory, game::browse)
                 MultiplayerModes(game, room * .54f, gap)
@@ -222,19 +223,20 @@ private fun Shortcut(title: String, detail: String, icon: @Composable () -> Unit
 }
 
 @Composable
-internal fun ProfileAvatar(category: String, size: Int) {
+internal fun ProfileAvatar(category: String, size: Int, press: IconPress? = null) {
     Box(Modifier.size(size.dp).background(topicPaper(category), CircleShape), contentAlignment = Alignment.Center) {
-        TopicIcon(category, size * 7 / 10)
+        TopicIcon(category, size * 7 / 10, press?.progress())
     }
 }
 
 @Composable
 private fun PlayerHeader(game: Game) {
+    val press = remember { IconPress() }
     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-        Row(Modifier.weight(1f).tilePress(game::profile), verticalAlignment = Alignment.CenterVertically,
+        Row(Modifier.weight(1f).tilePress({ press.play(); game.profile() }, !game.busy), verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-            ProfileAvatar(game.avatar, 48)
+            ProfileAvatar(game.avatar, 48, press)
             Column {
                 Text(game.name, style = QuizType.heading, color = Ink, fontSize = 22.sp,
                     maxLines = 1, overflow = TextOverflow.Ellipsis)

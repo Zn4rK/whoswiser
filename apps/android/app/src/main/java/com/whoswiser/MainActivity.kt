@@ -181,7 +181,8 @@ private fun Quiz(game: Game) {
             } else key(route) {
                 // Timed controls stay anchored from the first frame. The Home tiles enter individually.
                 val entrance = when (page) {
-                    Screen.Welcome, is Screen.Play, is Screen.Host -> Modifier
+                    Screen.Welcome, is Screen.Play, is Screen.Host, is Screen.Browse,
+                    is Screen.PlayerProfile, is Screen.Match -> Modifier
                     else -> Modifier.arrive()
                 }
                 Column(

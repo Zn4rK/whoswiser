@@ -19,10 +19,11 @@ import androidx.compose.ui.unit.dp
 @Composable
 internal fun CollectionButton(game: Game, correct: Int) {
     var open by rememberSaveable { mutableStateOf(false) }
-    Tile(action = { open = true }, padding = Space.item, horizontalPadding = Space.group, radius = ShapeSize.action) {
+    val avatarPress = remember { IconPress() }
+    Tile(action = { avatarPress.play(); open = true }, padding = Space.item, horizontalPadding = Space.group, radius = ShapeSize.action) {
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-            ProfileAvatar(game.avatar, 48)
+            ProfileAvatar(game.avatar, 48, avatarPress)
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
                 Title("Min samling", 18)
                 Copy("${10 - correct % 10} rätt till nivå ${Collectibles.level(correct) + 1}", size = 14)
@@ -40,12 +41,13 @@ internal fun CollectionButton(game: Game, correct: Int) {
                 verticalArrangement = Arrangement.spacedBy(Space.item)) {
                 Copy("Du har $correct rätt i Mot alla och dueller. Spela vidare för att låsa upp fler val.", size = 15)
                 Title("Min avatar", 18)
+                val press = remember { IconPress() }
                 Collectibles.avatars.entries.chunked(3).forEach { choices ->
                     Row(horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
                         choices.forEach { (name, threshold) ->
                             Collectible(name, threshold, correct, selected = game.avatar == name,
-                                select = { game.customize(name, false) }) {
-                                if (game.avatar == name) SelectedTopic(name, 32) else TopicIcon(name, 32)
+                                select = { press.play(name); game.customize(name, false) }) {
+                                TopicIcon(name, 32, press.progress(name))
                             }
                         }
                     }

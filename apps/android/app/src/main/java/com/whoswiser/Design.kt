@@ -103,6 +103,7 @@ internal fun Modifier.surfaceFace(color: Color, shape: Shape, stroke: BorderStro
 internal fun GameArt(
     art: Int, size: Int, modifier: Modifier = Modifier,
     delayMs: Long = if (art == R.drawable.trophy) 150L else 500L,
+    press: IconPress? = null,
 ) {
     val model = when (art) {
         R.drawable.duel -> R.raw.duel_bin
@@ -112,10 +113,12 @@ internal fun GameArt(
         R.drawable.code -> R.raw.code_bin
         else -> null
     }
-    if (model == null || size < 50 || !ValueAnimator.areAnimatorsEnabled()) {
-        Image(painterResource(art), null, modifier.size(size.dp))
-    } else {
-        RigArt(art, model, RigAnimation(pieceDelayMs = delayMs), modifier.size(size.dp))
+    val bounds = modifier.size(size.dp)
+    when {
+        model == null -> Image(painterResource(art), null, bounds)
+        size < 50 || press != null || !ValueAnimator.areAnimatorsEnabled() ->
+            RigIcon(art, model, bounds, press?.progress())
+        else -> RigArt(art, model, RigAnimation(pieceDelayMs = delayMs), bounds)
     }
 }
 

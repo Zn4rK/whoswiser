@@ -20,13 +20,14 @@ internal fun ChallengeButton(
     game: Game, social: Social, person: Person, modifier: Modifier = Modifier, iconOnly: Boolean = false,
 ) {
     var confirming by remember(person.id) { mutableStateOf(false) }
+    val press = remember(person.id) { IconPress() }
     val enabled = !game.busy && !social.acting && social.pending(person.id) == null
-    Row(modifier.tilePress({ confirming = true }, enabled)
+    Row(modifier.tilePress({ press.play(); confirming = true }, enabled)
         .surfaceFace(Mint, androidx.compose.foundation.shape.CircleShape)
         .then(if (iconOnly) Modifier.semantics { contentDescription = "Utmana" } else Modifier)
         .padding(horizontal = if (iconOnly) 10.dp else Space.item, vertical = Space.tight),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.Center) {
-        GameArt(R.drawable.duel, 28)
+        GameArt(R.drawable.duel, 28, press = press)
         if (!iconOnly) {
             Spacer(Modifier.width(Space.tight))
             Title("Utmana", 16, style = QuizType.action)

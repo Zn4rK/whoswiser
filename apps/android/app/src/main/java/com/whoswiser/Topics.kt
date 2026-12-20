@@ -1,18 +1,13 @@
 package com.whoswiser
 
-import android.animation.ValueAnimator
-import android.os.SystemClock
 import androidx.annotation.DrawableRes
 import androidx.annotation.RawRes
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
 
 // The same bundled names drive instant category selection and the shared illustrations.
@@ -75,23 +70,9 @@ internal fun topicIcon(category: String) = artwork(category).still
 @RawRes
 internal fun topicModel(category: String) = artwork(category).model
 
-/** Dense pickers use vectors. A live title reads the existing animation from AndroidView.update. */
 @Composable
 internal fun TopicIcon(category: String, size: Int = 36, progress: (() -> Float)? = null) {
-    val modifier = Modifier.size(size.dp)
-    if (progress != null && ValueAnimator.areAnimatorsEnabled()) {
-        RigArt(topicIcon(category), topicModel(category), RigAnimation(), modifier, progress)
-    } else {
-        Image(painterResource(topicIcon(category)), contentDescription = null, modifier = modifier)
-    }
-}
-
-/** Only the newly selected row or avatar needs a 3D surface. */
-@Composable
-internal fun SelectedTopic(category: String, size: Int = 36) {
-    val end = remember(category) { SystemClock.elapsedRealtime() + 650L }
-    val intro = rememberIntro(end)
-    TopicIcon(category, size) { intro.value.pose }
+    RigIcon(topicIcon(category), topicModel(category), Modifier.size(size.dp), progress)
 }
 
 @Composable

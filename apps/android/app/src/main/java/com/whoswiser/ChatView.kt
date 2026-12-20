@@ -160,11 +160,12 @@ private fun MessageBubble(game: Game, social: Social, friend: Person, message: C
             verticalArrangement = Arrangement.spacedBy(Space.micro)) {
             // Content is always plain text. Only a separate, server-issued code can open the internal duel screen.
             if (code != null) {
+                val press = remember(code) { IconPress() }
                 Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
-                    GameArt(R.drawable.duel, 44)
+                    GameArt(R.drawable.duel, 44, press = press)
                     Title(message.text, 17, modifier = Modifier.weight(1f), style = QuizType.action)
                 }
-                Button(onClick = { game.receiveInvite(code) }, colors = inkButtonColors()) { Text("Öppna duell") }
+                Button(onClick = { press.play(); game.receiveInvite(code) }, colors = inkButtonColors()) { Text("Öppna duell") }
             } else Copy(message.text, color = if (mine) Color.White else Ink)
             val timeColor = when {
                 code != null -> Ink

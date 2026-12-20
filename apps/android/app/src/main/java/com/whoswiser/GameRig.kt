@@ -3,6 +3,8 @@ package com.whoswiser
 import android.animation.ValueAnimator
 import android.content.Context
 import android.content.res.Resources
+import android.graphics.Bitmap
+import android.graphics.Matrix
 import android.graphics.SurfaceTexture
 import android.opengl.EGL14.*
 import android.opengl.EGLConfig
@@ -13,8 +15,13 @@ import android.os.SystemClock
 import android.util.Log
 import android.util.LruCache
 import android.view.TextureView
+import kotlinx.coroutines.asCoroutineDispatcher
+import kotlinx.coroutines.withContext
 import java.nio.ByteBuffer
 import java.nio.ByteOrder
+import java.util.concurrent.ScheduledFuture
+import java.util.concurrent.ScheduledThreadPoolExecutor
+import java.util.concurrent.TimeUnit
 
 /** OWL1 contains one bind mesh and a variable number of joint matrices per pose.
  * The owl has optional index ranges for accessories. The other models use one range. */
@@ -83,7 +90,8 @@ private class RigSession(val texture: SurfaceTexture, resources: Resources, mode
         loop.post {
             val renderer = RigGL()
             try {
-                renderer.attach(texture, resources, model)
+                renderer.attach(resources, texture)
+                renderer.bind(resources, model)
                 renderer.resize(width, height)
                 graphics = renderer
             } catch (e: Exception) {
@@ -219,6 +227,61 @@ internal class RigSurface(context: Context, private val model: Int, private val 
     }
 }
 
+/** Render each model's rest pose once for all list rows, including reduced motion.
+ * The worker owns a single pbuffer and shader. After a burst of cache misses it
+ * releases the GL context and then the thread, keeping only the small bitmaps. */
+internal object RigIcons {
+    const val SIDE = 144
+    const val BUDGET = 3 * 1024 * 1024
+    private val cache = object : LruCache<Int, Bitmap>(BUDGET) {
+        override fun sizeOf(key: Int, value: Bitmap) = value.allocationByteCount
+    }
+    private val executor = ScheduledThreadPoolExecutor(1) { task -> Thread(task, "GameRigIcons") }.apply {
+        removeOnCancelPolicy = true
+        setKeepAliveTime(5, TimeUnit.SECONDS)
+        allowCoreThreadTimeOut(true)
+    }
+    private val worker = executor.asCoroutineDispatcher()
+    // Access only on worker. A request can be cancelled by scrolling past a row.
+    private var renderer: RigGL? = null
+    private var release: ScheduledFuture<*>? = null
+    private var retryAt = 0L
+
+    fun cached(model: Int): Bitmap? = cache.get(model)
+
+    private fun close() {
+        renderer?.close()
+        renderer = null
+        release = null
+    }
+
+    suspend fun load(res: Resources, model: Int): Bitmap? = withContext(worker) {
+        cached(model)?.let { return@withContext it }
+        if (SystemClock.elapsedRealtime() < retryAt) return@withContext null
+        release?.cancel(false)
+        try {
+            val gl = renderer ?: RigGL().also {
+                renderer = it
+                // If this driver cannot allocate a pbuffer, avoid trying once
+                // per visible row. A future screen may retry a transient failure.
+                retryAt = SystemClock.elapsedRealtime() + 30_000L
+                it.attach(res, null)
+                it.resize(SIDE, SIDE)
+                retryAt = 0L
+            }
+            gl.bind(res, model)
+            gl.restPose().also {
+                cache.put(model, it)
+                release = executor.schedule({ close() }, 2, TimeUnit.SECONDS)
+            }
+        } catch (e: Exception) {
+            close()
+            Log.w("GameRig", "Using bundled art for model $model", e)
+            null
+        }
+    }
+}
+
 private class RigGL {
     private var display = EGL_NO_DISPLAY
     private var context = EGL_NO_CONTEXT
@@ -227,17 +290,19 @@ private class RigGL {
     private var joints = 0
     private lateinit var pose: FloatArray
 
-    fun attach(texture: SurfaceTexture, res: Resources, model: Int) {
-        mesh = RigMesh.get(res, model)
-        pose = FloatArray(mesh.bones * 16)
+    fun attach(res: Resources, texture: SurfaceTexture?) {
         display = eglGetDisplay(EGL_DEFAULT_DISPLAY)
         check(eglInitialize(display, null, 0, null, 0))
         val config = arrayOfNulls<EGLConfig>(1)
-        val attributes = intArrayOf(EGL_SURFACE_TYPE,EGL_WINDOW_BIT,EGL_RENDERABLE_TYPE,EGL_OPENGL_ES2_BIT,
+        val target = if (texture == null) EGL_PBUFFER_BIT else EGL_WINDOW_BIT
+        val attributes = intArrayOf(EGL_SURFACE_TYPE,target,EGL_RENDERABLE_TYPE,EGL_OPENGL_ES2_BIT,
             EGL_RED_SIZE,8,EGL_GREEN_SIZE,8,EGL_BLUE_SIZE,8,EGL_ALPHA_SIZE,8,EGL_DEPTH_SIZE,16,EGL_NONE)
         check(eglChooseConfig(display, attributes, 0, config, 0, 1, IntArray(1), 0) && config[0] != null)
         context = eglCreateContext(display, config[0], EGL_NO_CONTEXT, intArrayOf(EGL_CONTEXT_CLIENT_VERSION,2,EGL_NONE), 0)
-        surface = eglCreateWindowSurface(display, config[0], texture, intArrayOf(EGL_NONE), 0)
+        surface = if (texture == null) eglCreatePbufferSurface(display, config[0],
+            intArrayOf(EGL_WIDTH, RigIcons.SIDE, EGL_HEIGHT, RigIcons.SIDE, EGL_NONE), 0)
+        else eglCreateWindowSurface(display, config[0], texture, intArrayOf(EGL_NONE), 0)
+        check(surface != EGL_NO_SURFACE && context != EGL_NO_CONTEXT)
         check(eglMakeCurrent(display, surface, surface, context))
         val program = glCreateProgram()
         fun shader(type: Int, resource: Int) {
@@ -258,11 +323,8 @@ private class RigGL {
         joints = glGetUniformLocation(program, "joints[0]")
         val buffers = IntArray(2)
         glGenBuffers(2, buffers, 0)
-        val raw = mesh.bytes.duplicate()
         glBindBuffer(GL_ARRAY_BUFFER, buffers[0])
-        glBufferData(GL_ARRAY_BUFFER, mesh.vertexSize, raw.position(32), GL_STATIC_DRAW)
         glBindBuffer(GL_ELEMENT_ARRAY_BUFFER, buffers[1])
-        glBufferData(GL_ELEMENT_ARRAY_BUFFER, mesh.flower * 2, raw.position(32 + mesh.vertexSize), GL_STATIC_DRAW)
         for ((i, name) in listOf("point", "direction", "pigment").withIndex()) {
             val location = glGetAttribLocation(program, name)
             glEnableVertexAttribArray(location)
@@ -272,18 +334,47 @@ private class RigGL {
         glClearColor(0f,0f,0f,0f)
     }
 
+    fun bind(res: Resources, model: Int) {
+        mesh = RigMesh.get(res, model)
+        pose = FloatArray(mesh.bones * 16)
+        val raw = mesh.bytes.duplicate()
+        glBufferData(GL_ARRAY_BUFFER, mesh.vertexSize, raw.position(32), GL_STATIC_DRAW)
+        glBufferData(GL_ELEMENT_ARRAY_BUFFER, mesh.flower * 2, raw.position(32 + mesh.vertexSize), GL_STATIC_DRAW)
+    }
+
     fun resize(width: Int, height: Int) {
         val side = minOf(width, height)
         glViewport((width-side)/2, (height-side)/2, side, side)
     }
 
     fun draw(clip: Int, progress: Float, hat: String?): Boolean {
+        render(clip, progress, hat)
+        return eglSwapBuffers(display, surface)
+    }
+
+    // Allocate these only for the offscreen renderer. The same scratch space
+    // handles the whole list and is released with the idle pbuffer.
+    private val rgba by lazy { ByteBuffer.allocateDirect(RigIcons.SIDE * RigIcons.SIDE * 4) }
+    private val rawImage by lazy { Bitmap.createBitmap(RigIcons.SIDE, RigIcons.SIDE, Bitmap.Config.ARGB_8888) }
+
+    // Read back only on a cache miss. Live gestures always render straight to the display.
+    fun restPose(): Bitmap {
+        val size = RigIcons.SIDE
+        render(0, 1f, null)
+        rgba.rewind()
+        glReadPixels(0, 0, size, size, GL_RGBA, GL_UNSIGNED_BYTE, rgba)
+        check(glGetError() == GL_NO_ERROR)
+        rawImage.copyPixelsFromBuffer(rgba)
+        // GL's first scanline is the bottom edge.
+        return Bitmap.createBitmap(rawImage, 0, 0, size, size, Matrix().apply { setScale(1f, -1f) }, false)
+    }
+
+    private fun render(clip: Int, progress: Float, hat: String?) {
         mesh.interpolate(clip, progress, pose)
         glUniformMatrix4fv(joints, mesh.bones, false, pose, 0)
         glClear(GL_COLOR_BUFFER_BIT or GL_DEPTH_BUFFER_BIT)
         glDrawElements(GL_TRIANGLES, if (hat == "crown") mesh.crown else mesh.body, GL_UNSIGNED_SHORT, 0)
         if (hat == "bloom") glDrawElements(GL_TRIANGLES, mesh.flower - mesh.crown, GL_UNSIGNED_SHORT, mesh.crown*2)
-        return eglSwapBuffers(display, surface)
     }
 
     fun close() {

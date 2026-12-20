@@ -54,7 +54,7 @@ På startsidan öppnar **Mot alla** listan med ämnen. Under ugglan delar **Soff
 
 `GameRig.kt` använder OpenGL ES för att animera ugglan, soffan, handskarna och pokalen med samma 3D-modeller som i iOS och på webben. På startsidan rör sig figurerna i tur och ordning. Tryck på ugglan för att få den att snurra. Efter en stund somnar den. Den reagerar på svar och påminner om tiden när fem sekunder återstår. Vänner har en egen figur på vänkortet, vid inloggning, bland spelreglerna och i nya chattar. Vid inbjudan och när man anger duellkod visas kodsymbolen.
 
-Mellan rörelserna behåller figurerna sin viloposition. Animationerna pausas när de rullas ut ur bild eller appen hamnar i bakgrunden. Vid minskad rörelse står figurerna stilla. Ikoner för spelval som är mindre än 50 dp använder en stillbild. [Guiden till spelgrafiken](../../README.md#game-art-and-animation) beskriver hur modellerna byggs.
+Mellan rörelserna behåller figurerna sin viloposition. Animationerna pausas när de rullas ut ur bild eller appen hamnar i bakgrunden. Vid minskad rörelse står figurerna stilla. Även små ikoner använder modellernas viloposition. [Guiden till spelgrafiken](../../README.md#game-art-and-animation) beskriver hur modellerna byggs.
 
 På startsidan finns **Dagens utmaning** med tio gemensamma frågor varje dag. Under **Profil → Min samling** kan du välja avatar och låsa upp en blomma efter fem rätt och en krona efter tjugo rätt i Mot alla och dueller. Dina val sparas på enheten per profil.
 
@@ -66,7 +66,9 @@ Duell, Mot alla och Soffquiz delar frågeräknare och klocka, även vid skärmsp
 
 `TopicIntro.kt` placerar ikonen, kategorin och ämnet i en vänsterställd rad ovanför frågan. På mobilen står kategorin i 15 sp och ämnet i 17 sp. En liten pil skiljer dem åt. När raden blir för lång fortsätter ämnet under kategorin. Om båda heter samma sak visas namnet bara en gång. Frågan börjar vid samma vänsterkant som ikonen, även vid skärmspegling.
 
-I 0.8.2 använder frågerubriken en 3D-modell per kategori, inklusive **Blandat** och en reservsymbol för nya ämnen. Modellen följer rubrikens befintliga rörelse och stannar när svarstiden börjar. Ett svar eller en återanslutning startar inte om den. Listor visar vektorikoner. Bara det senast valda ämnet i omröstningen och den valda avataren i samlingen får en egen animering. Modellerna läses in vid behov och den gemensamma cachen är begränsad till 5 MiB.
+I 0.8.3 använder listor, avatarer och frågerubriker samma 3D-modeller för varje kategori, inklusive **Blandat** och en reservsymbol för nya ämnen. I Mot alla, dueller och profilen startar en 420 ms lång rörelse direkt vid valet och fortsätter i frågerubriken. Om svaret dröjer väntar figuren stilla. I omröstningen och samlingen ger även ett nytt tryck på samma ämne eller avatar en ny rörelse. Att rulla i listan, återställa ett val eller återansluta startar ingen rörelse.
+
+En gemensam bakgrundstråd ritar vilopositionerna vid behov i en EGL-pbuffer. Varje modell ger en 144 × 144 px stor bild som delas mellan listor. Cachen rymmer 3 MiB bilder och modellcachen rymmer 5 MiB. Efter två sekunders inaktivitet frigörs EGL-resurserna. Vilande rader saknar egna renderingsytor och bildrutetimers. Den aktiva ikonen använder samma OpenGL ES-kod som ugglan medan rörelsen pågår. Vektorikonerna finns kvar som reserv om enheten saknar stöd.
 
 I 0.6.6 visas kategorins ikon och namn direkt när du väljer i Mot alla eller Duell. Vid Blandat visas tärningen tills servern har valt kategori. Under tiden kan du inte råka starta en andra omgång. Vid ett långsamt svar kan du välja **Tillbaka**. Om servern redan öppnat frågan fortsätter tiden att gå. Om valet misslyckas finns kategorilistan kvar på samma plats.
 

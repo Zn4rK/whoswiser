@@ -4,7 +4,7 @@ import android.net.Uri
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -20,6 +20,8 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import java.text.DateFormat
@@ -96,9 +98,10 @@ fun Match(game: Game, duel: Duel) {
     when (duel.action) {
         "pick" -> {
             Title("Välj kategori för rond ${duel.round + 1}", 21, modifier = Modifier.fillMaxWidth())
-            Column(verticalArrangement = Arrangement.spacedBy(Space.item)) {
+            Column {
                 duel.categoryChoices.forEachIndexed { index, category ->
-                    CategoryRow(category, Modifier.arrive(index * 24), action = { game.pick(duel.id, category) })
+                    CategoryRow(category, index, duel.categoryChoices.lastIndex, enabled = !game.busy,
+                        action = { game.pick(duel.id, category) })
                 }
             }
         }
@@ -164,19 +167,33 @@ private fun Marks(values: List<String?>) {
     }
 }
 
+/** Draw the ends of the group on the first and last item, keeping the rows lazy.
+ * The click starts CategoryOpening immediately, so no second rig runs behind it. */
 @Composable
 private fun CategoryRow(
-    category: String, modifier: Modifier = Modifier, enabled: Boolean = true, action: () -> Unit,
+    category: String, index: Int, last: Int, enabled: Boolean, action: () -> Unit,
+    details: (@Composable ColumnScope.() -> Unit)? = null,
     trailing: @Composable () -> Unit = {
         Icon(Icons.AutoMirrored.Rounded.ArrowForward, null, modifier = Modifier.size(20.dp), tint = Ink)
     },
 ) {
-    Tile(modifier, action = action, enabled = enabled, radius = ShapeSize.action,
-        padding = Space.item, horizontalPadding = if (compactWidth()) Space.item else Space.group) {
-        Row(horizontalArrangement = Arrangement.spacedBy(if (compactWidth()) Space.tight else Space.item),
-            verticalAlignment = Alignment.CenterVertically) {
-            TopicIcon(category, if (compactWidth()) 30 else 36)
-            Title(category, modifier = Modifier.weight(1f), style = QuizType.category)
+    val compact = compactWidth()
+    val icon = if (compact) 36 else 40
+    val inset = if (compact) Space.item else Space.group
+    val gap = if (compact) Space.tight else Space.item
+    val top = if (index == 0) 22.dp else 0.dp
+    val bottom = if (index == last) 22.dp else 0.dp
+    Column(Modifier.fillMaxWidth().background(Color.White, RoundedCornerShape(top, top, bottom, bottom))) {
+        if (index > 0) HorizontalDivider(Modifier.padding(start = inset + icon.dp + gap, end = inset), color = Edge)
+        Row(Modifier.fillMaxWidth().tilePress(action, enabled)
+            .heightIn(min = if (compact) 60.dp else 68.dp)
+            .padding(horizontal = inset, vertical = if (details == null) Space.tight else Space.group),
+            horizontalArrangement = Arrangement.spacedBy(gap), verticalAlignment = Alignment.CenterVertically) {
+            TopicIcon(category, icon)
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
+                Title(category, 18, style = QuizType.category)
+                details?.invoke(this)
+            }
             trailing()
         }
     }
@@ -189,11 +206,11 @@ fun Browse(game: Game, page: Screen.Browse) {
     val choices = remember(pool) { PoolChoices(pool) }
     Header("Mot alla", game::home)
     Column(Modifier.fillMaxSize()) {
-        LazyColumn(Modifier.weight(1f).fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(Space.item),
+        LazyColumn(Modifier.weight(1f).fillMaxWidth(),
             contentPadding = PaddingValues(bottom = if (page.failed) Space.item else Space.section)) {
             item {
-                FeatureRow(Apricot, { GameArt(R.drawable.trophy, it) },
-                    modifier = Modifier.fillMaxWidth().tilePress({ game.plan(null) }, choices.available(null))) {
+                FeatureRow(Apricot, { TopicIcon(MIXED, it) },
+                    modifier = Modifier.fillMaxWidth().tilePress({ game.plan(null) }, !game.busy && choices.available(null))) {
                     Title(MIXED, 25)
                     Copy("10 frågor från olika kategorier", Ink)
                     Box(Modifier.fillMaxWidth().height(22.dp)) {
@@ -203,9 +220,17 @@ fun Browse(game: Game, page: Screen.Browse) {
                     }
                 }
             }
-            item { Title("Eller välj ett ämne", 21, modifier = Modifier.padding(vertical = Space.tight)) }
-            items(choices.topics, key = { it }) { category ->
-                CategoryRow(category, action = { game.plan(category) }, enabled = choices.available(category)) {
+            item {
+                Row(Modifier.fillMaxWidth().padding(top = Space.panel, bottom = Space.item),
+                    verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
+                    Title("Välj ämne", 21, modifier = Modifier.weight(1f).semantics { heading() })
+                    Text("Klara omgångar", Modifier.weight(1f).padding(end = if (compactWidth()) Space.item else Space.group),
+                        textAlign = TextAlign.End, color = Muted, style = QuizType.metadata)
+                }
+            }
+            itemsIndexed(choices.topics, key = { _, category -> category }) { index, category ->
+                CategoryRow(category, index, choices.topics.lastIndex, action = { game.plan(category) },
+                    enabled = !game.busy && choices.available(category)) {
                     // A fixed slot avoids a label reflow or shifted tap targets on the first fetch.
                     Box(Modifier.size(if (compactWidth()) 48.dp else 60.dp, 32.dp), contentAlignment = Alignment.CenterEnd) {
                         val shelf = choices.shelves[category]
@@ -347,24 +372,18 @@ fun Profile(game: Game, profile: Profile) {
     profile.weakest?.takeIf { it != profile.strongest }?.let {
         CTA("Öva på $it", enabled = !game.busy) { game.plan(it) }
     }
-    profile.categories.forEach { row ->
-        Tile(action = { game.plan(row.category) }, enabled = !game.busy, radius = ShapeSize.action,
-            padding = Space.group) {
-            Row(verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(if (compactWidth()) Space.tight else Space.item)) {
-                TopicIcon(row.category, if (compactWidth()) 30 else 36)
-                Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
-                    Title(row.category, 18)
-                    if (row.answered == 0) Copy("Nytt för dig", size = 15)
-                    else {
-                        Copy("${row.correct} av ${row.answered} rätt · ${seconds(row.avgMs)} i snitt", size = 15)
-                        Title("Nivå ${row.level} av 10", 15, Accent, style = QuizType.action)
-                        Bar(row.skill)
-                        row.percentile?.let { Copy("Bättre än ${it.roundToInt()} % av spelarna", size = 14) }
-                    }
+    Column {
+        profile.categories.forEachIndexed { index, row ->
+            CategoryRow(row.category, index, profile.categories.lastIndex, enabled = !game.busy,
+                action = { game.plan(row.category) }, details = {
+                if (row.answered == 0) Copy("Nytt för dig", size = 15)
+                else {
+                    Copy("${row.correct} av ${row.answered} rätt · ${seconds(row.avgMs)} i snitt", size = 15)
+                    Title("Nivå ${row.level} av 10", 15, Accent, style = QuizType.action)
+                    Bar(row.skill)
+                    row.percentile?.let { Copy("Bättre än ${it.roundToInt()} % av spelarna", size = 14) }
                 }
-                Icon(Icons.AutoMirrored.Rounded.ArrowForward, "Spela", modifier = Modifier.size(20.dp), tint = Ink)
-            }
+            })
         }
     }
 }

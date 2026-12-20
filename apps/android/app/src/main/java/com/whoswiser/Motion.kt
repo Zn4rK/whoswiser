@@ -1,6 +1,7 @@
 package com.whoswiser
 
 import android.animation.ValueAnimator
+import android.os.SystemClock
 import androidx.compose.animation.core.*
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
@@ -19,6 +20,7 @@ import androidx.compose.ui.graphics.drawscope.rotate
 import androidx.compose.ui.graphics.drawscope.translate
 import androidx.compose.ui.layout.boundsInWindow
 import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
@@ -112,10 +114,53 @@ internal fun Modifier.answerMotion(mark: AnswerMark): Modifier {
     }
 }
 
+/** This stamp belongs to a button or group of mutually exclusive choices. A click,
+ * including a re-tap, replaces the previous stamp. Selection and restoration don't. */
+@Stable
+internal class IconPress {
+    private var last by mutableStateOf<CategoryPick?>(null)
+
+    fun play(category: String = "") {
+        last = CategoryPick(category, SystemClock.elapsedRealtime())
+    }
+
+    @Composable
+    fun progress(category: String = ""): (() -> Float)? {
+        val tap = last?.takeIf { it.category == category } ?: return null
+        if (!ValueAnimator.areAnimatorsEnabled()) return null
+        val intro = rememberIntro(tap.tappedAt + PICK_GESTURE_MS, tap, preview = true)
+        return { intro.value.pose }
+    }
+}
+
+@Composable
+private fun RigPoster(still: Int, bitmap: ImageBitmap?, modifier: Modifier) {
+    if (bitmap == null) Image(painterResource(still), null, modifier)
+    else Image(bitmap, null, modifier)
+}
+
+/** A list row is just an image. Only the pressed icon owns a surface, and only
+ * until it reaches the same resting pose that the offscreen renderer cached. */
+@Composable
+internal fun RigIcon(
+    still: Int, model: Int, modifier: Modifier, progress: (() -> Float)? = null,
+) = key(model) {
+    val resources = LocalContext.current.applicationContext.resources
+    var bitmap by remember { mutableStateOf(RigIcons.cached(model)?.asImageBitmap()) }
+    if (bitmap == null) LaunchedEffect(model) {
+        bitmap = RigIcons.load(resources, model)?.asImageBitmap()
+    }
+    val moving = progress != null && ValueAnimator.areAnimatorsEnabled() &&
+        remember(progress) { derivedStateOf { progress() < 1f } }.value
+    if (moving) RigArt(still, model, RigAnimation(), modifier, progress, bitmap)
+    else RigPoster(still, bitmap, modifier)
+}
+
 /** The poster covers startup or a failed EGL context. The surface never owns the card's tap. */
 @Composable
 internal fun RigArt(
     still: Int, model: Int, animation: RigAnimation, modifier: Modifier, progress: (() -> Float)? = null,
+    bitmap: ImageBitmap? = null,
 ) = key(model) {
     val owner = LocalLifecycleOwner.current
     var active by remember(owner) { mutableStateOf(false) }
@@ -128,7 +173,7 @@ internal fun RigArt(
         }
     }
     Box(modifier.onGloballyPositioned { visible = !it.boundsInWindow().isEmpty }) {
-        if (!ready) Image(painterResource(still), null, Modifier.fillMaxSize())
+        if (!ready) RigPoster(still, bitmap, Modifier.fillMaxSize())
         AndroidView(
             factory = { RigSurface(it, model) { shown -> ready = shown } },
             modifier = Modifier.fillMaxSize(),

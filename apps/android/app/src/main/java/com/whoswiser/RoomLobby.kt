@@ -95,7 +95,7 @@ private fun LeadingTopics(voting: Voting) {
 private fun Ballot(game: Game, room: Room, voting: Voting, close: () -> Unit) {
     val initial = voting.mine
     var topics by rememberSaveable { mutableStateOf(initial?.categories.orEmpty()) }
-    var lastPicked by remember { mutableStateOf<String?>(null) }
+    val press = remember { IconPress() }
     var preset by rememberSaveable { mutableStateOf(initial?.count?.takeIf { it in voting.counts }) }
     var custom by rememberSaveable { mutableStateOf(initial?.count?.takeUnless { it in voting.counts }?.toString().orEmpty()) }
     val count = custom.toIntOrNull() ?: preset
@@ -166,11 +166,11 @@ private fun Ballot(game: Game, room: Room, voting: Voting, close: () -> Unit) {
                                 action = {
                                     focus.clearFocus()
                                     topics = topics.toggleCategory(topic)
-                                    lastPicked = topic.takeIf { it in topics }
+                                    press.play(topic)
                                 }) {
                                 Row(Modifier.fillMaxHeight().heightIn(min = 36.dp), verticalAlignment = Alignment.CenterVertically,
                                     horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-                                    if (active && topic == lastPicked) SelectedTopic(topic) else TopicIcon(topic)
+                                    TopicIcon(topic, progress = press.progress(topic))
                                     Title(topic, 16, modifier = Modifier.weight(1f), style = QuizType.category)
                                     if (active) Icon(Icons.Rounded.Check, null, Modifier.size(20.dp), tint = Ink)
                                 }

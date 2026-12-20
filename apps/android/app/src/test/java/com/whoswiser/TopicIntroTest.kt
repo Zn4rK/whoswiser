@@ -6,17 +6,33 @@ import org.junit.Test
 class TopicIntroTest {
     private fun at(ms: Long) = TopicIntro(ms - 650, motion = true)
 
-    @Test fun topicModelsSampleOnlyTheExistingIntroAndHoldStillAfterStart() {
+    @Test fun slowPicksFinishInThePreviewAndNeverRestartOnReply() {
         val waiting = TopicIntro(2500L, motion = true, ageOfPick = 2620L, preview = true)
         val reply = TopicIntro(-420L, motion = true, ageOfPick = 2620L)
-        assertEquals(0f, waiting.pose)
+        assertEquals(1f, waiting.pose)
         assertEquals(waiting.pose, reply.pose)
-        assertEquals(.5f, reply.copy(elapsed = -210L).pose)
+        assertEquals(1f, reply.copy(elapsed = -210L).pose)
+        // A mixed pick can introduce another model, which has its own server clock.
+        assertEquals(0f, reply.questionPose)
+        assertEquals(.5f, reply.copy(elapsed = -210L).questionPose)
         assertEquals(.5f, at(325).pose)
         assertEquals(1f, at(650).pose)
         assertEquals(1f, at(14_000).pose)
         assertEquals(1f, reply.copy(elapsed = 0L).pose)
         assertEquals(1f, reply.copy(motion = false).pose)
+    }
+
+    @Test fun onlyTheExplicitTapAnimatesAndAnImmediateAnswerContinuesItsPose() {
+        fun tap(age: Long) = TopicIntro(age - PICK_GESTURE_MS, motion = true, ageOfPick = age, preview = true)
+        assertEquals(0f, tap(0).pose)
+        assertEquals(.5f, tap(210).pose)
+        assertEquals(1f, tap(420).pose)
+        assertEquals(1f, tap(80).copy(motion = false).pose)
+        val reply = TopicIntro(-420, motion = true, ageOfPick = 106)
+        assertEquals(tap(106).pose, reply.pose)
+        assertEquals(tap(140).pose, reply.copy(elapsed = -386L, ageOfPick = 140).pose)
+        assertEquals(1f, reply.copy(elapsed = 0L).pose)
+        assertEquals(0f, tap(0).pose)
     }
 
     @Test fun explicitPickRespondsImmediatelyAndWaitsForTheAuthoritativeQuestion() {

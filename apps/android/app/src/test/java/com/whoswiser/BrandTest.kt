@@ -68,7 +68,14 @@ class BrandTest {
                 !initial.contentEquals(pose)
             }
             assertTrue(name, moved.any { it })
+            assertArrayEquals(name, initial, pose, .00001f)
         }
+    }
+
+    @Test fun allListModelsFitInTheSharedRestPoseCache() {
+        // Categories plus mixed, unknown, friends, code and the three game modes.
+        val total = bundledTopics.size + 7
+        assertTrue(total * RigIcons.SIDE * RigIcons.SIDE * 4 <= RigIcons.BUDGET)
     }
 
     @Test fun paperFollowsTheTaxonomyEvenWhenThePickerIsAlphabetical() {

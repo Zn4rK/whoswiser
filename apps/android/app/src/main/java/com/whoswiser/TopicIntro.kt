@@ -29,6 +29,7 @@ import kotlinx.coroutines.delay
 
 /** Local presentation only. The category tap must never start the answer clock. */
 data class CategoryPick(val category: String, val tappedAt: Long)
+internal const val PICK_GESTURE_MS = 420L
 
 /** The server owns the start instant. A late frame or a resumed question skips straight to its position. */
 internal data class TopicIntro(
@@ -55,14 +56,15 @@ internal data class TopicIntro(
     }
     val swap = if (motion) progress(230, 335) else 1f
 
-    // Keep the first pose while waiting for a pick, then use the authoritative
-    // 420 ms or 650 ms intro. A late reply or resumed question skips ahead.
-    val pose = when {
+    // Continue the tap gesture when the question replaces its preview. A
+    // different subject after a mixed pick gets the server's own intro instead.
+    val questionPose = when {
         !motion -> 1f
         preview -> 0f
-        ageOfPick != null -> (ms - 230).coerceAtLeast(0) / 420f
+        ageOfPick != null -> (ms - 230).coerceAtLeast(0) / PICK_GESTURE_MS.toFloat()
         else -> ms / 650f
     }
+    val pose = maxOf(questionPose, (ageOfPick ?: 0L).coerceIn(0L, PICK_GESTURE_MS) / PICK_GESTURE_MS.toFloat())
 
     fun word(index: Int): Float {
         val delay = index.coerceAtMost(3) * 20
@@ -100,7 +102,7 @@ internal fun rememberIntro(start: Long, pick: CategoryPick? = null, preview: Boo
  * The top inset matches Play's outer padding, header, gap and inner card padding. */
 @Composable
 internal fun CategoryOpening(pick: CategoryPick, dismiss: () -> Unit) {
-    val intro = rememberIntro(pick.tappedAt + 120, pick, preview = true)
+    val intro = rememberIntro(pick.tappedAt + PICK_GESTURE_MS, pick, preview = true)
     var slow by remember(pick) { mutableStateOf(false) }
     LaunchedEffect(pick) {
         delay(pick.tappedAt + 1_300L - SystemClock.elapsedRealtime())
@@ -216,10 +218,9 @@ internal fun MovingTopic(
     val icon = if (large) 32 else 26
     @Composable fun CategoryLabel(name: String) {
         Row(horizontalArrangement = Arrangement.spacedBy(Space.tight), verticalAlignment = Alignment.CenterVertically) {
-            // The outgoing mixed label fades in 105 ms. Reuse its static icon
-            // during preview and crossfade so only the real question opens EGL.
-            if (q != null && name == category) TopicIcon(name, icon) { intro.value.pose }
-            else TopicIcon(name, icon)
+            TopicIcon(name, icon) {
+                if (pick?.category == name) intro.value.pose else intro.value.questionPose
+            }
             Text(name, style = QuizType.category, color = if (topic == null && pick == null) Ink else Muted,
                 fontSize = if (large) 19.sp else 15.sp, textAlign = TextAlign.Start)
         }
