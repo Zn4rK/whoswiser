@@ -101,7 +101,7 @@ On phones, use 22–24 sp/pt for prompts and 17–18 sp/pt for choices. Mirrored
 screens and Cast scale text to fit. Type styles live in Android’s `Typography.kt`,
 iOS’s `Typography.swift` and the web’s `src/styles/theme.ts`.
 
-### Friends in 0.6.0
+### Friends and chat
 
 <p>
   <img src="screens/native/android-friends.png" width="23%" alt="Friend list on Android">
@@ -184,8 +184,12 @@ For Vite hot reload, run `npm run dev` in another terminal. Soffquiz requires th
 
 [![Example TV question](screens/native/tv-question.png)](screens/native/tv.png)
 
-[Guest entry](screens/native/join.png) · [Lobby vote](screens/native/vote.png) · [Player answers on TV](screens/native/tv-answers.png) · [Final scores](screens/native/tv-results.png) ·
+[Guest entry](screens/native/join.png) · [Lobby vote](screens/native/vote.png) · [Guest answers](screens/native/guest-answers.png) · [Player answers on TV](screens/native/tv-answers.png) · [Final scores](screens/native/tv-results.png) ·
 [Android host](screens/native/android-sofa.png) · [iOS host](screens/native/ios-sofa.png)
+
+Lobby and scoreboard colours follow each player's name across score changes and reconnects.
+The name stays visible because several people can share a colour. Guests see their own
+score even when they fall outside the leading three.
 
 Each revealed answer has a separate name tag per player. Personal screens
 highlight your name and add **(du)**. Phones wrap the tags. Cast

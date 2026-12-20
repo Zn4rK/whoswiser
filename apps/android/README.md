@@ -32,7 +32,7 @@ Appen använder [den publika Workern](https://whoswiser.com/) och Cast-ID `DF92C
 
 ## Vänner och chatt
 
-Från version 0.6.0 kan två inloggade spelare välja **Vänner** på startskärmen. Båda behöver godkänna [spelreglerna](https://whoswiser.com/regler) innan de kan hittas via vänkod. Kopiera eller dela din åttateckenskod. Din vän anger den under **En väns kod** och skickar en förfrågan. Du kan acceptera eller avböja, och avsändaren kan återkalla. Siffran på startskärmen räknar både inkommande förfrågningar och olästa meddelanden.
+Från version 0.6.0 kan två inloggade spelare välja **Vänner** på startskärmen. Båda behöver godkänna [spelreglerna](https://whoswiser.com/regler) innan de kan hittas via vänkod. Kopiera eller dela din åttateckenskod. Din vän väljer **Lägg till vän**, anger koden under **En väns kod** och skickar en förfrågan. Du kan acceptera eller avböja, och avsändaren kan återkalla. Siffran på startskärmen räknar både inkommande förfrågningar och olästa meddelanden.
 
 Öppna **Chatta** för att skicka text på upp till 500 tecken och fem rader. Med **Utmana** och **Skicka utmaning** skickar du en duellinbjudan i chatten. Mottagaren väljer **Öppna duell** för att få koden ifylld i appen. Text i meddelanden öppnar aldrig externa länkar.
 
