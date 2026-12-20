@@ -9,6 +9,49 @@ class ContractTest {
         listOf("A", "B", "C", "D"), 1650, 20000, 1000)
     private val answer = Answer("subject-1", true, false, 1, 1420, "  En förklaring. ", null, null, false)
 
+    @Test fun finishedRoundKeepsQuestionNumbersAndHidesPenaltyTimes() {
+        val result = Json.decodeFromString<PoolResult>("""{
+           "setId":"s002","number":2,"category":null,"score":1,"players":1,"rank":1,
+           "timeMs":25050,"percentile":null,"distribution":[0,1,0,0],"questions":[
+             {"question":"A","topic":"Djur","correctAnswer":"A","you":"wrong","correctShare":0,
+              "category":"Djur","yourAnswer":"B","timedOut":false,"elapsedMs":3800,
+              "explanation":" Här är svaret. ","source":{"title":"Källa","url":"https://example.com/"}},
+             {"question":"B","correctAnswer":"C","you":"right","correctShare":1,
+              "yourAnswer":"C","elapsedMs":1250},
+             {"question":"C","correctAnswer":"D","you":"wrong","correctShare":0,
+              "timedOut":true,"yourAnswer":null,"elapsedMs":20000,
+              "explanation":"   ","source":{"title":"Fel","url":"file:///tmp/no"}}
+           ]
+        }""")
+        assertEquals(2, result.number)
+        assertEquals(listOf(0, 2), result.missed)
+        val (wrong, right, timeout) = result.questions
+        assertEquals("B", wrong.mistake)
+        assertEquals("3,8 s", wrong.time)
+        assertEquals("Här är svaret.", wrong.note)
+        assertEquals("Källa", wrong.link?.title)
+        assertTrue(wrong.hasDetails(result.players))
+        assertNull(right.mistake)
+        assertFalse(right.hasDetails(1))
+        assertTrue(right.hasDetails(2))
+        assertEquals("Tiden gick ut", timeout.mistake)
+        assertNull(timeout.time)
+        assertNull(timeout.note)
+        assertNull(timeout.link)
+        assertTrue(result.copy(questions = listOf(right)).missed.isEmpty())
+    }
+
+    @Test fun reviewDoesNotInventAChoiceOrTimeoutWhenHistoryIsMissing() {
+        val legacy = Json.decodeFromString<ResultRow>(
+            """{"question":"Q","topic":"Äldre","correctAnswer":"A","you":"wrong","correctShare":0.5}"""
+        )
+        assertEquals("Fel svar", legacy.mistake)
+        assertNull(legacy.time)
+        assertNull(legacy.yourAnswer)
+        assertFalse(legacy.hasDetails(1))
+        assertEquals("0,0 s", legacy.copy(elapsedMs = 0).time)
+    }
+
     @Test fun responseTimeUsesTheVerdictAndNeverTheTimeoutPenalty() {
         assertEquals("Din svarstid · 1,4 s", answer.feedback().time)
         assertEquals("En förklaring.", answer.feedback().note)

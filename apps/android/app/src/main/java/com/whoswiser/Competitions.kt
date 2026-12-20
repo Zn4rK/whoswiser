@@ -271,52 +271,6 @@ fun Ready(game: Game, ticket: Ticket) {
 }
 
 @Composable
-fun Results(game: Game, result: PoolResult) {
-    val daily = result.setId.startsWith("daily-")
-    val best = game.progress?.best?.setId == result.setId
-    LaunchedEffect(result.setId) { game.refreshProgress() }
-    Header(if (daily) "Dagens utmaning" else "Resultat", game::back)
-    val score = countedScore(result.score)
-    val won = result.rank == 1 && result.players > 1 || result.score == result.questions.size
-    FeatureRow(Apricot, {
-        if (won) Celebration { Owl(it.dp, mood = "cheer") } else Prize(it)
-    }) {
-        Title(if (best) "Personbästa" else result.category ?: MIXED, 16, style = QuizType.label)
-        Title("$score av ${result.questions.size} rätt", 26, style = QuizType.score,
-            modifier = Modifier.clearAndSetSemantics { contentDescription = "${result.score} av ${result.questions.size} rätt" })
-        Copy("Plats ${result.rank} av ${result.players}  ·  ${seconds(result.timeMs)}", Ink)
-        result.percentile?.let { Copy("Du slog ${it.roundToInt()} % av motståndarna.", Ink, size = 15) }
-    }
-    if (daily) {
-        Copy("Du har klarat dagens quiz. Nästa utmaning släpps vid midnatt svensk tid.")
-        CTA("Till startsidan", action = game::home)
-    }
-    CTA(if (game.busy) "Öppnar …" else if (daily) "Spela Mot alla" else "Spela igen",
-        enabled = !game.busy) { game.plan(result.category) }
-    if (result.players > 1) Tile {
-        Title("Så gick det för alla", 20)
-        val max = result.distribution.maxOrNull()?.coerceAtLeast(1) ?: 1
-        result.distribution.forEachIndexed { score, count ->
-            if (count > 0) Row(verticalAlignment = Alignment.CenterVertically) {
-                Copy("$score rätt", size = 14, modifier = Modifier.width(64.dp))
-                Box(Modifier.weight(1f)) { Bar(count.toFloat() / max, if (result.score == score) Accent else Mint) }
-                Copy("  $count", size = 14)
-            }
-        }
-    }
-    Title("Dina svar", 23, modifier = Modifier.fillMaxWidth())
-    result.questions.forEachIndexed { i, row ->
-        Tile(padding = Space.group) {
-            val correct = row.you == "right"
-            Tag("${i + 1} · ${if (correct) "Rätt" else "Fel"}", Ink, if (correct) CorrectTint else ErrorTint)
-            Copy(row.question, Ink)
-            Title(row.correctAnswer, 19, Good)
-            Copy("${shareOf(row.correctShare)} svarade rätt", size = 13)
-        }
-    }
-}
-
-@Composable
 private fun RowScope.RegionScore(label: String, tally: Tally) {
     Column(Modifier.weight(1f).clearAndSetSemantics {
         contentDescription = if (tally.answered == 0) "$label, inga svar än" else "$label, ${tally.correct} av ${tally.answered} rätt"

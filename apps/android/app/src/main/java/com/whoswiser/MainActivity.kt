@@ -198,6 +198,8 @@ private fun Quiz(game: Game) {
             }) {
                 if (presenting && page is Screen.Host) {
                     Presentation(game, page) { presenting = false }
+                } else if (page is Screen.Result) {
+                    key(page.result.setId) { Results(game, page.result) }
                 } else if (page == Screen.Home) {
                     Home(game, scroll)
                 } else if (social != null && (page == Screen.Friends || page is Screen.Chat)) {
@@ -236,7 +238,7 @@ private fun Quiz(game: Game) {
                                 is Screen.Browse -> Browse(game, page)
                                 is Screen.Ready -> Ready(game, page.ticket)
                                 is Screen.Play -> Play(game, page, points, receipt)
-                                is Screen.Result -> Results(game, page.result)
+                                is Screen.Result -> Unit // Owns a scrolling list and safe-area actions.
                                 is Screen.PlayerProfile -> Profile(game, page.profile)
                                 is Screen.Host -> Host(game, page, cast, points, receipt) { presenting = true }
                                 Screen.Friends, is Screen.Chat -> Unit

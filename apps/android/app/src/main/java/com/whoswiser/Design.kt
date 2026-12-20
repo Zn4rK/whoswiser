@@ -270,14 +270,14 @@ internal fun Modifier.answerFace(mark: AnswerMark, shape: Shape): Modifier {
 }
 
 @Composable
-internal fun AnswerBadge(index: Int, mark: AnswerMark, size: Int = 36) {
+internal fun AnswerBadge(index: Int, mark: AnswerMark, size: Int = 36, animate: Boolean = true) {
     val color = when (mark) {
         AnswerMark.None -> Mist
         AnswerMark.Locked -> Color.White
         AnswerMark.Right -> hit.badge
         AnswerMark.Wrong -> miss.badge
     }
-    Box(Modifier.size(size.dp).answerMotion(mark).background(color, CircleShape), contentAlignment = Alignment.Center) {
+    Box(Modifier.size(size.dp).then(if (animate) Modifier.answerMotion(mark) else Modifier).background(color, CircleShape), contentAlignment = Alignment.Center) {
         when (mark) {
             AnswerMark.Right -> Icon(Icons.Rounded.Check, "Rätt", Modifier.size((size * .65f).dp), tint = Color.White)
             AnswerMark.Wrong -> Icon(Icons.Rounded.Close, "Fel", Modifier.size((size * .65f).dp), tint = Color.White)

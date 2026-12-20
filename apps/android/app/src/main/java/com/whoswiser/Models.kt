@@ -66,11 +66,30 @@ internal class PoolChoices(private val overview: Pool?) {
 
 @Serializable data class Plan(val ticket: Ticket?, val question: Question? = null)
 @Serializable data class Ticket(val setId: String, val answered: Int, val number: Int, val questionCount: Int, val category: String?)
-@Serializable data class ResultRow(val question: String, val correctAnswer: String, val you: String, val correctShare: Double)
+@Serializable data class ResultRow(
+    val question: String, val correctAnswer: String, val you: String, val correctShare: Double,
+    val category: String? = null, val topic: String? = null, val yourAnswer: String? = null,
+    val timedOut: Boolean = false, val elapsedMs: Long? = null, val explanation: String? = null,
+    val source: Source? = null,
+) {
+    val mistake get() = when {
+        you == "right" -> null
+        timedOut -> "Tiden gick ut"
+        else -> yourAnswer?.takeIf { it.isNotBlank() } ?: "Fel svar"
+    }
+    val time get() = elapsedMs?.takeIf { !timedOut && it >= 0 }?.let(::seconds)
+    val note get() = explanation?.trim()?.takeIf(String::isNotEmpty)
+    val link get() = source?.takeIf { it.url.startsWith("https://") }
+    fun hasDetails(players: Int) = note != null || link != null || players > 1
+}
 @Serializable data class PoolResult(
     val category: String?, val score: Int, val players: Int, val rank: Int, val timeMs: Long,
     val percentile: Double?, val questions: List<ResultRow>, val distribution: List<Int>, val setId: String = "",
-)
+    val number: Int = 1,
+) {
+    val daily get() = setId.startsWith("daily-")
+    val missed get() = questions.indices.filter { questions[it].you != "right" }
+}
 @Serializable data class Category(
     val category: String, val answered: Int, val correct: Int, val level: Int,
     val skill: Float, val avgMs: Double, val percentile: Double?,
