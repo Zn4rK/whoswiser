@@ -57,7 +57,7 @@ fun Host(game: Game, page: Screen.Host, cast: HostCast?, present: () -> Unit) {
         QuestionHeader(q.index + 1, q.total, game::home, "Till startsidan", leading = {
             if (singleRow) {
                 CancelQuiz(game, room)
-                FitText(count, Modifier.weight(1f).heightIn(max = 44.dp), 15, Muted)
+                FitText(count, Modifier.weight(1f).heightIn(max = 44.dp), 15, Muted, style = QuizType.metadata)
             }
         }) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
@@ -67,7 +67,7 @@ fun Host(game: Game, page: Screen.Host, cast: HostCast?, present: () -> Unit) {
         }
         if (!singleRow) Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
-            FitText(count, Modifier.weight(1f).heightIn(max = 46.dp), 15, Muted)
+            FitText(count, Modifier.weight(1f).heightIn(max = 46.dp), 15, Muted, style = QuizType.metadata)
             accessory()
             CancelQuiz(game, room)
         }
@@ -119,7 +119,7 @@ private fun Invitation(room: Room, guest: String, share: () -> Unit) {
     Tile(Modifier.arrive(), color = Lilac) {
         val label: @Composable () -> Unit = {
             Title("Skanna för att spela", 19, centered = true)
-            Title(room.code, 26, Grape, centered = true)
+            Title(room.code, color = Grape, centered = true, style = QuizType.code)
             FilledTonalButton(onClick = share,
                 colors = ButtonDefaults.filledTonalButtonColors(containerColor = Color.White),
                 contentPadding = PaddingValues(horizontal = Space.item)) {
@@ -262,17 +262,18 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question, turn: RoomT
     }
     val paper = Modifier.fillMaxWidth().questionPaper(q.category, turn.intro, compact)
         .padding(horizontal = Space.group, vertical = if (compact) Space.tight else Space.group)
-    val prompt = if (q.question.length > 78) 22 else 26
+    val prompt = questionSize(q.question)
     if (wide) {
         Row(paper, verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.group)) {
             MovingTopic(q, turn.intro, Modifier.weight(1f).heightIn(max = 72.dp), originTop = 80.dp)
-            FitText(q.question, Modifier.weight(1.7f).heightIn(max = 84.dp).then(turn.reveal()), prompt)
+            FitText(q.question, Modifier.weight(1.7f).heightIn(max = 84.dp).then(turn.reveal()), prompt, style = QuizType.question)
         }
     } else {
         Column(paper, horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(if (compact) Space.tight else Space.item)) {
             MovingTopic(q, turn.intro, Modifier.heightIn(max = if (compact) 72.dp else 100.dp), originTop = 152.dp)
-            FitText(q.question, Modifier.fillMaxWidth().heightIn(max = if (compact) 80.dp else 116.dp).then(turn.reveal()), prompt)
+            FitText(q.question, Modifier.fillMaxWidth().heightIn(max = if (compact) 80.dp else 116.dp).then(turn.reveal()),
+                prompt, style = QuizType.question)
         }
     }
     val columns = if (wide || LocalConfiguration.current.screenHeightDp < 600) 2 else 1

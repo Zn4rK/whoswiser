@@ -69,7 +69,7 @@ fun Play(game: Game, page: Screen.Play) {
         verticalArrangement = Arrangement.spacedBy(Space.group), horizontalAlignment = Alignment.CenterHorizontally) {
         MovingTopic(q, intro, originTop = 100.dp)
         Box(Modifier.fillMaxWidth().then(conceal).reveal(intro), contentAlignment = Alignment.Center) {
-            Title(q.question, if (q.question.length > 78) 22 else 26, centered = true)
+            Title(q.question, questionSize(q.question), centered = true, style = QuizType.question)
         }
     }
     Column(conceal, verticalArrangement = Arrangement.spacedBy(Space.item)) {
@@ -152,8 +152,8 @@ internal fun Option(
             else AnswerBadge(index, badge, mark, diameter)
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
                 if (compact) FitText(text, Modifier.fillMaxWidth().heightIn(max = Space.screen * 2),
-                    maxSize = 18, align = androidx.compose.ui.text.style.TextAlign.Start)
-                else Title(text, 18)
+                    maxSize = 18, align = androidx.compose.ui.text.style.TextAlign.Start, style = QuizType.choice)
+                else Title(text, style = QuizType.choice)
                 if (names.isNotEmpty()) Copy(names.joinToString(" · "), Ink, size = 15)
             }
         }

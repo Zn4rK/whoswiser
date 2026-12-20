@@ -23,7 +23,6 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.text.TextStyle
-import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
@@ -120,7 +119,7 @@ fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
                         if (room.phase == "reveal") {
                             if (wide && cancelInHeader) {
                                 val leaders = room.players.take(2).joinToString("    ") { "${it.name}  ${it.score} p" }
-                                FitText(leaders, Modifier.weight(1f), 19, Ink, TextAlign.Start)
+                                FitText(leaders, Modifier.weight(1f), 19, Ink, TextAlign.Start, style = QuizType.metadata)
                             }
                             FilledTonalButton(onClick = { showAnswers = !showAnswers },
                                 modifier = if (wide && cancelInHeader) Modifier.width(137.dp) else Modifier.weight(1f),
@@ -137,7 +136,8 @@ fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
                                 page.pendingChoice != null -> if (game.busy) "Skickar …  ·  " else "Tryck på samma svar igen  ·  "
                                 else -> "Värden kan också svara  ·  "
                             }
-                            FitText("$prompt${room.answered} av ${room.players.size} har svarat", Modifier.fillMaxSize().then(turn.reveal()), 21)
+                            FitText("$prompt${room.answered} av ${room.players.size} har svarat",
+                                Modifier.fillMaxSize().then(turn.reveal()), 21, style = QuizType.metadata)
                         }
                     }
                 }
@@ -159,12 +159,12 @@ private fun StageButton(text: String, enabled: Boolean, modifier: Modifier = Mod
 @Composable
 internal fun FitText(
     text: String, modifier: Modifier = Modifier, maxSize: Int = 32,
-    color: Color = Ink, align: TextAlign = TextAlign.Center,
+    color: Color = Ink, align: TextAlign = TextAlign.Center, style: TextStyle = QuizType.label,
 ) {
     val minimum = with(LocalDensity.current) { minOf(12f, 11.dp.toSp().value).sp }
     Box(modifier, contentAlignment = Alignment.Center) {
-        BasicText(text, Modifier.fillMaxWidth(), style = TextStyle(fontFamily = Nunito, fontWeight = FontWeight.ExtraBold,
-            lineHeight = 1.12.em, color = color, textAlign = align, letterSpacing = (-.022).em),
+        BasicText(text, Modifier.fillMaxWidth(), style = style.copy(fontSize = TextUnit.Unspecified,
+            lineHeight = 1.16.em, color = color, textAlign = align),
             autoSize = TextAutoSize.StepBased(minimum, maxSize.sp, 1.sp))
     }
 }
@@ -183,9 +183,9 @@ private fun Party(room: Room, guest: String, wide: Boolean) {
             FitText(if (guests.isEmpty()) "Samla gänget!" else "${room.players.size} i soffan",
                 Modifier.fillMaxWidth().heightIn(max = 70.dp), if (wide) 40 else 32)
             FitText(guests.ifEmpty { "Svara i mobilen" },
-                Modifier.heightIn(max = 62.dp), 21, Grape)
+                Modifier.heightIn(max = 62.dp), 21, Grape, style = QuizType.body)
             FitText(room.voting?.let { "${room.questionCount} · ${it.summary}" } ?: room.questionCount,
-                Modifier.heightIn(max = 55.dp), 18, Good)
+                Modifier.heightIn(max = 55.dp), 18, Good, style = QuizType.metadata)
         }
     }
     val invite: @Composable (Modifier) -> Unit = { modifier ->
@@ -200,7 +200,7 @@ private fun Party(room: Room, guest: String, wide: Boolean) {
                     Qr(guest, minOf(maxWidth, maxHeight))
                 }
                 // The code is already available in the header on short displays.
-                if (showCode) FitText(room.code, Modifier.fillMaxWidth().heightIn(max = 42.dp), 28, Grape)
+                if (showCode) FitText(room.code, Modifier.fillMaxWidth().heightIn(max = 42.dp), 28, Grape, style = QuizType.code)
             }
         }
     }
@@ -234,7 +234,8 @@ private fun ColumnScope.StageQuestion(
     if (wide) {
         Row(paper, verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.group)) {
             MovingTopic(q, turn.intro, Modifier.weight(1f), originTop = 72.dp, large = big)
-            FitText(q.question, Modifier.weight(1.7f).fillMaxHeight().then(turn.reveal()), if (big) 52 else 32)
+            FitText(q.question, Modifier.weight(1.7f).fillMaxHeight().then(turn.reveal()),
+                if (big) 52 else 30, style = QuizType.question)
         }
     } else {
         BoxWithConstraints(paper) {
@@ -242,7 +243,8 @@ private fun ColumnScope.StageQuestion(
             Column(Modifier.fillMaxSize(), horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.spacedBy(gap, Alignment.CenterVertically)) {
                 MovingTopic(q, turn.intro, Modifier.heightIn(max = cap), originTop = 72.dp, large = big)
-                FitText(q.question, Modifier.weight(1f, fill = false).fillMaxWidth().then(turn.reveal()), if (big) 56 else 32)
+                FitText(q.question, Modifier.weight(1f, fill = false).fillMaxWidth().then(turn.reveal()),
+                    if (big) 56 else 30, style = QuizType.question)
             }
         }
     }
@@ -274,10 +276,10 @@ private fun ColumnScope.StageQuestion(
                     val names = room.namesFor(index)
                     val size = if (big) 40 else 26
                     if (names.isEmpty()) {
-                        FitText(q.options[index], Modifier.weight(1f).fillMaxHeight(), size, Ink, TextAlign.Start)
+                        FitText(q.options[index], Modifier.weight(1f).fillMaxHeight(), size, Ink, TextAlign.Start, style = QuizType.choice)
                     } else {
                         Column(Modifier.weight(1f).fillMaxHeight(), verticalArrangement = Arrangement.Center) {
-                            FitText(q.options[index], Modifier.weight(1f, fill = false), size, Ink, TextAlign.Start)
+                            FitText(q.options[index], Modifier.weight(1f, fill = false), size, Ink, TextAlign.Start, style = QuizType.choice)
                             MirroredNames(names, big)
                         }
                     }
@@ -291,7 +293,7 @@ private fun ColumnScope.StageQuestion(
 @Composable
 private fun MirroredNames(names: List<String>, big: Boolean) {
     val measure = rememberTextMeasurer()
-    val style = TextStyle(fontFamily = Nunito, fontWeight = FontWeight.Bold, color = Ink,
+    val style = QuizType.metadata.copy(color = Ink,
         fontSize = with(LocalDensity.current) { (if (big) 17.dp else 13.dp).toSp() }, lineHeight = 1.15.em)
     BoxWithConstraints(Modifier.fillMaxWidth()) {
         val width = constraints.maxWidth

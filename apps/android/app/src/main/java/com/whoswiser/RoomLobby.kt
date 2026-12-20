@@ -148,7 +148,7 @@ private fun Ballot(game: Game, room: Room, voting: Voting, close: () -> Unit) {
                                 Row(Modifier.fillMaxHeight().heightIn(min = 36.dp), verticalAlignment = Alignment.CenterVertically,
                                     horizontalArrangement = Arrangement.spacedBy(Space.item)) {
                                     TopicIcon(topic, 34)
-                                    Title(topic, 16, modifier = Modifier.weight(1f))
+                                    Title(topic, 16, modifier = Modifier.weight(1f), style = QuizType.category)
                                     if (active) Icon(Icons.Rounded.Check, null, Modifier.size(20.dp), tint = Ink)
                                 }
                             }

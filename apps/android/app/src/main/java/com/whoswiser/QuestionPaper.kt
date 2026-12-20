@@ -17,7 +17,6 @@ import androidx.compose.ui.graphics.drawscope.*
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
-import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.*
 
 /** Stationery printed at the very edges. The central reading column stays plain. */
@@ -148,12 +147,9 @@ private fun QuestionCount(current: Int, total: Int) {
     Row(Modifier.clearAndSetSemantics { contentDescription = questionLabel(current, total) },
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
         CardStack()
-        Text(current.toString(), Modifier.alignByBaseline(), fontSize = size(26), color = Ink, fontFamily = Nunito,
-            fontWeight = FontWeight.Black)
-        Text("/", Modifier.alignByBaseline(), fontSize = size(18), color = Muted, fontFamily = Nunito,
-            fontWeight = FontWeight.Bold)
-        Text(total.toString(), Modifier.alignByBaseline(), fontSize = size(18), color = Muted, fontFamily = Nunito,
-            fontWeight = FontWeight.Bold)
+        Text(current.toString(), Modifier.alignByBaseline(), fontSize = size(26), color = Ink, style = QuizType.number)
+        Text("/", Modifier.alignByBaseline(), fontSize = size(18), color = Muted, style = QuizType.body)
+        Text(total.toString(), Modifier.alignByBaseline(), fontSize = size(18), color = Muted, style = QuizType.total)
     }
 }
 
@@ -194,7 +190,7 @@ internal fun Countdown(limit: Long, remaining: () -> Long) {
             drawArc(if (left <= 5_000L) Color(0xFFB62D48) else Grape, -90f, fraction * 360f, false,
                 Offset(inset, inset), Size(radius * 2f, radius * 2f), style = Stroke(width, cap = StrokeCap.Round))
         }
-        FitText(seconds.toString(), Modifier.size(32.dp), 19)
+        FitText(seconds.toString(), Modifier.size(32.dp), 19, style = QuizType.number)
     }
 }
 

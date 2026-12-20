@@ -21,7 +21,6 @@ import androidx.compose.ui.draw.*
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.input.*
-import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.unit.dp
@@ -146,9 +145,9 @@ fun Home(game: Game) {
         val heading = (maxWidth.value * .106f).toInt().coerceIn(28, 40)
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.tight)) {
-                Text("Hej, ${game.name}!", fontFamily = Nunito, fontWeight = FontWeight.Bold,
+                Text("Hej, ${game.name}!", style = QuizType.label,
                     color = Grape, fontSize = 17.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
-                Title(if (game.guest) "Dags för\nquiz!" else "Utmana\nen vän", heading)
+                Title(if (game.guest) "Dags för\nquiz!" else "Utmana\nen vän", heading, style = QuizType.welcome)
             }
             if (scale <= 1.4f) Owl(if (scale > 1.15f) owl * .72f else owl)
         }
@@ -159,7 +158,7 @@ fun Home(game: Game) {
                 horizontalArrangement = Arrangement.spacedBy(Space.item)) {
                 GameArt(R.drawable.duel, 56, Modifier.rotate(-5f))
                 Column(Modifier.weight(1f)) {
-                    Title("Ny duell", 22)
+                    Title("Ny duell", 20)
                     Copy(when {
                         game.guest -> "Kräver konto"
                         game.pendingHome == HomeAction.Duel -> "Skapar duell …"
@@ -249,7 +248,7 @@ private fun RowScope.ModeTile(art: Int, label: String, detail: String, tint: Col
             Box(Modifier.align(Alignment.TopEnd)) { Forward() }
         }
         Column(verticalArrangement = Arrangement.spacedBy(Space.micro)) {
-            Title(label, 20)
+            Title(label, 19)
             Copy(detail, Ink, size = 14)
         }
     }

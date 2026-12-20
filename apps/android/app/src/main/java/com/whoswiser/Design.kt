@@ -27,34 +27,9 @@ import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
-import androidx.compose.ui.text.font.*
-import androidx.compose.ui.text.ExperimentalTextApi
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.style.*
 import androidx.compose.ui.unit.*
-
-@OptIn(ExperimentalTextApi::class)
-internal val Nunito = FontFamily(listOf(500, 600, 700, 800, 900).map { weight ->
-    Font(R.font.nunito, FontWeight(weight),
-        variationSettings = FontVariation.Settings(FontVariation.weight(weight)))
-})
-
-private fun gameStyle(size: Int, line: Int, weight: FontWeight) = TextStyle(
-    fontFamily = Nunito, fontWeight = weight, fontSize = size.sp, lineHeight = line.sp,
-)
-
-// Inputs, labels, actions and dialogs use the same family as the game.
-internal val gameTypography = Typography(
-    titleLarge = gameStyle(24, 30, FontWeight.ExtraBold),
-    titleMedium = gameStyle(18, 24, FontWeight.Bold),
-    titleSmall = gameStyle(16, 22, FontWeight.Bold),
-    bodyLarge = gameStyle(16, 24, FontWeight.Medium),
-    bodyMedium = gameStyle(15, 22, FontWeight.Medium),
-    bodySmall = gameStyle(14, 20, FontWeight.Medium),
-    labelLarge = gameStyle(15, 20, FontWeight.Bold),
-    labelMedium = gameStyle(14, 20, FontWeight.SemiBold),
-    labelSmall = gameStyle(13, 18, FontWeight.SemiBold),
-)
 
 val Ink = Color(0xFF251941)
 val Grape = Color(0xFF6540E8)
@@ -109,27 +84,24 @@ internal fun Wordmark(modifier: Modifier = Modifier, large: Boolean = false) {
 }
 
 @Composable
-fun Title(value: String, size: Int = 30, color: Color = Ink, centered: Boolean = false, modifier: Modifier = Modifier) {
-    val weight = when {
-        size >= 34 -> FontWeight.Black
-        size >= 21 -> FontWeight.ExtraBold
-        else -> FontWeight.Bold
-    }
-    Text(value, modifier, color, size.sp, fontFamily = Nunito, fontWeight = weight,
-        lineHeight = (size * if (size >= 30) 1.15 else 1.25).sp, letterSpacing = if (size >= 21) (-.02).em else 0.sp,
+fun Title(
+    value: String, size: Int? = null, color: Color = Ink, centered: Boolean = false, modifier: Modifier = Modifier,
+    style: TextStyle = QuizType.heading,
+) {
+    Text(value, modifier, color, size?.sp ?: style.fontSize, style = style,
         textAlign = if (centered) TextAlign.Center else TextAlign.Start)
 }
 
 @Composable
 fun Copy(value: String, color: Color = Muted, centered: Boolean = false, size: Int = 16, modifier: Modifier = Modifier) {
-    Text(value, modifier, color, size.sp, fontFamily = Nunito, fontWeight = FontWeight.Medium, lineHeight = (size * 1.45).sp,
+    Text(value, modifier, color, size.sp, style = QuizType.body,
         textAlign = if (centered) TextAlign.Center else TextAlign.Start)
 }
 
 @Composable
 fun Tag(value: String, color: Color = Grape, background: Color = Lilac) {
     Text(value, Modifier.background(background, CircleShape).padding(horizontal = Space.item, vertical = Space.tight),
-        color = color, fontSize = 14.sp, fontFamily = Nunito, fontWeight = FontWeight.Bold, lineHeight = 18.sp)
+        color = color, style = gameTypography.labelMedium)
 }
 
 /** Animate a press without changing layout or shrinking the touch target. */
@@ -164,7 +136,7 @@ fun CTA(label: String, color: Color = Grape, enabled: Boolean = true, action: ()
     val textColor = if (color == Grape || color == Ink) Color.White else Ink
     Tile(color = color, action = action, enabled = enabled, radius = ShapeSize.action, padding = Space.group) {
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.Center) {
-            Title(label, 18, textColor, centered = true, modifier = Modifier.weight(1f, fill = false))
+            Title(label, 17, textColor, centered = true, modifier = Modifier.weight(1f, fill = false), style = QuizType.label)
             Spacer(Modifier.width(Space.item))
             Icon(Icons.AutoMirrored.Rounded.ArrowForward, null, tint = textColor,
                 modifier = Modifier.size(22.dp))
@@ -178,7 +150,7 @@ fun Header(label: String, back: () -> Unit, end: @Composable RowScope.() -> Unit
         IconButton(onClick = back, modifier = Modifier.surfaceFace(Color.White, CircleShape)) {
             Icon(Icons.AutoMirrored.Rounded.ArrowBack, "Tillbaka", tint = Ink)
         }
-        Title(label, 24, modifier = Modifier.weight(1f))
+        Title(label, modifier = Modifier.weight(1f), style = QuizType.topBar)
         end()
     }
 }
@@ -186,7 +158,7 @@ fun Header(label: String, back: () -> Unit, end: @Composable RowScope.() -> Unit
 @Composable
 fun Avatar(name: String, color: Color = Sun) {
     Box(Modifier.size(40.dp).surfaceFace(color, CircleShape), contentAlignment = Alignment.Center) {
-        Title(name.take(1).uppercase(), 21)
+        Title(name.take(1).uppercase(), 19, style = QuizType.label)
     }
 }
 
@@ -197,7 +169,7 @@ internal fun AnswerBadge(index: Int, color: Color, mark: AnswerMark, size: Int =
             AnswerMark.Right -> Icon(Icons.Rounded.Check, "Rätt", Modifier.size((size * .65f).dp), tint = Good)
             AnswerMark.Wrong -> Icon(Icons.Rounded.Close, "Fel", Modifier.size((size * .65f).dp), tint = Color(0xFFA02332))
             AnswerMark.Locked -> Box(Modifier.size((size * .33f).dp).background(Ink, CircleShape))
-            AnswerMark.None -> Title(('A' + index).toString(), size / 2)
+            AnswerMark.None -> Title(('A' + index).toString(), size / 2, style = QuizType.label)
         }
     }
 }

@@ -17,7 +17,6 @@ import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
-import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
@@ -117,12 +116,12 @@ internal fun MovingTopic(
     }, content = {
         Row(horizontalArrangement = Arrangement.spacedBy(Space.tight), verticalAlignment = Alignment.CenterVertically) {
             TopicIcon(q.category, if (large) 32 else 26)
-            Text(if (repeated) "Kategori" else q.category, fontFamily = Nunito, fontWeight = FontWeight.Bold,
+            Text(if (repeated) "Kategori" else q.category, style = QuizType.category,
                 color = Ink, fontSize = if (large) 19.sp else 15.sp,
                 lineHeight = if (large) 23.sp else 19.sp, textAlign = TextAlign.Center)
         }
         words.forEach { word ->
-            Text(word, fontFamily = Nunito, fontWeight = FontWeight.ExtraBold,
+            Text(word, style = QuizType.topic,
                 fontSize = if (large) 30.sp else 22.sp, lineHeight = if (large) 35.sp else 26.sp,
                 color = Ink, textAlign = TextAlign.Center)
         }

@@ -46,9 +46,11 @@ Kör den lokala utvecklingsservern med `npm run dev:worker`. För varje emulator
 
 ## Design
 
-`Design.kt` samlar paletten, textstilarna, `Space` och `ShapeSize`. Använd 24 dp för skärmkanter och avstånd mellan avsnitt. Paneler har 20 dp invändig marginal, grupper 16 dp, närliggande element 12 dp och täta rader 8 eller 4 dp. Paneler, knappar och fält har hörnradier på 24, 20 respektive 16 dp. QR-koden har minst fyra fria moduler runt om, utöver kortets marginal. På smala skärmar visas koden ovanför texten.
+`Design.kt` samlar paletten, `Space` och `ShapeSize`. Använd 24 dp för skärmkanter och avstånd mellan avsnitt. Paneler har 20 dp invändig marginal, grupper 16 dp, närliggande element 12 dp och täta rader 8 eller 4 dp. Paneler, knappar och fält har hörnradier på 24, 20 respektive 16 dp. QR-koden har minst fyra fria moduler runt om, utöver kortets marginal. På smala skärmar visas koden ovanför texten.
 
-Kort får en ljus kontur. Brödtext i Nunito Medium växlar med fetare rubriker och knappar. I `Motion.kt` rör sig ugglan kort när vyn öppnas. Vanliga sidbyten flyttar innehållet högst 8 dp.
+Från 0.6.2 samlar `QuizType` i `Typography.kt` alla textroller. Androids systemtypsnitt används i normal vikt för brödtext, chatt och svarsalternativ och i medium för rubriker, frågor, kategorier och knappar. På mobilen är frågan 22–24 sp och svaren 18 sp. I helskärm används samma roller med storlek anpassad för tv. Nunito används för välkomstrubriken på startskärmen, den animerade ämnesrubriken, frågeräknarens aktuella nummer, klockan och stora resultat. Apple och Google har kvar sina egna knappstilar.
+
+Kort får en ljus kontur. I `Motion.kt` rör sig ugglan kort när vyn öppnas. Vanliga sidbyten flyttar innehållet högst 8 dp.
 
 Från 0.6.1 har alla skärmar en varm elfenbensvit grund (`#FFF9EF`), violett accent (`#6540E8`) och mörk text (`#251941`). `QuestionPaper.kt` ritar stilla dekorationer i ytterkanterna. Frågekortets vikta hörn och kontur ligger bakom rubriken så att ämnet kan röra sig fritt. Kategorierna växlar mellan persika, lavendel, mint och smörgult i ordningen från `questions/taxonomy.json`.
 

@@ -39,7 +39,7 @@ fun Match(game: Game, duel: Duel) {
             Title("Du", 19, Color.White, centered = true, modifier = Modifier.weight(1f))
             Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(horizontal = Space.item)) {
                 GameArt(R.drawable.duel, 58, Modifier.arrive())
-                Title(duel.score, 32, Sun, centered = true)
+                Title(duel.score, color = Sun, centered = true, style = QuizType.score)
             }
             Title(duel.other ?: "?", 19, Color.White, centered = true, modifier = Modifier.weight(1f))
         }
@@ -49,7 +49,7 @@ fun Match(game: Game, duel: Duel) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
                     Copy("Duellkod", Ink, size = 14)
-                    Title(duel.code, 26, Grape)
+                    Title(duel.code, color = Grape, style = QuizType.code)
                 }
                 Button(onClick = { context.share("${context.getString(R.string.app_name)} Spela mot mig med koden ${duel.code}\n${duelLink(game.origin, duel.code)}") }) {
                     Text("Bjud in en vän")
@@ -66,7 +66,7 @@ fun Match(game: Game, duel: Duel) {
                     action = { game.pick(duel.id, category) }, radius = ShapeSize.action, padding = Space.group) {
                     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
                         TopicIcon(category, 42)
-                        Title(category, 19, modifier = Modifier.weight(1f))
+                        Title(category, 18, modifier = Modifier.weight(1f), style = QuizType.category)
                         Icon(Icons.AutoMirrored.Rounded.ArrowForward, null, tint = Ink)
                     }
                 }
@@ -152,7 +152,7 @@ fun Browse(game: Game, page: Screen.Browse) {
                         horizontalArrangement = Arrangement.spacedBy(Space.group)) {
                         TopicIcon(MIXED, 48)
                         Column(Modifier.weight(1f)) {
-                            Title(MIXED, 25)
+                            Title(MIXED, 22, style = QuizType.category)
                             Copy("10 frågor från olika kategorier", Ink)
                             Box(Modifier.fillMaxWidth().height(22.dp)) {
                                 pool?.let {
@@ -170,7 +170,7 @@ fun Browse(game: Game, page: Screen.Browse) {
                     padding = Space.group, radius = ShapeSize.action) {
                     Row(horizontalArrangement = Arrangement.spacedBy(Space.item), verticalAlignment = Alignment.CenterVertically) {
                         TopicIcon(category)
-                        Title(category, 17, modifier = Modifier.weight(1f))
+                        Title(category, modifier = Modifier.weight(1f), style = QuizType.category)
                         // A fixed slot avoids a label reflow or shifted tap targets on the first fetch.
                         Box(Modifier.size(60.dp, 32.dp), contentAlignment = Alignment.CenterEnd) {
                             val shelf = choices.shelves[category]
@@ -211,7 +211,7 @@ fun Results(game: Game, result: PoolResult) {
     Header("Resultat", game::back)
     Tile(color = Apricot) {
         Prize(85, Modifier.align(Alignment.CenterHorizontally))
-        Title("${result.score} av ${result.questions.size} rätt", 32, centered = true, modifier = Modifier.fillMaxWidth())
+        Title("${result.score} av ${result.questions.size} rätt", centered = true, modifier = Modifier.fillMaxWidth(), style = QuizType.score)
         Copy("Plats ${result.rank} av ${result.players}  ·  ${seconds(result.timeMs)}", Ink, true, modifier = Modifier.fillMaxWidth())
         result.percentile?.let { Copy("Du slog ${it.roundToInt()} % av motståndarna.", Ink, true, modifier = Modifier.fillMaxWidth()) }
     }
@@ -270,7 +270,7 @@ fun Profile(game: Game, profile: Profile) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 TopicIcon(row.category)
                 Spacer(Modifier.width(Space.item))
-                Title(row.category, 18, modifier = Modifier.weight(1f))
+                Title(row.category, modifier = Modifier.weight(1f), style = QuizType.category)
                 if (row.answered > 0) Tag("Nivå ${row.level}")
             }
             if (row.answered == 0) Copy("Inte spelad ännu", size = 14)

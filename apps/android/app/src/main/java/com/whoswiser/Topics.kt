@@ -72,6 +72,6 @@ internal fun TopicLabel(category: String, size: Int = 17) {
         .padding(horizontal = Space.item, vertical = Space.tight),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
         TopicIcon(category, (size + 7).coerceIn(24, 28))
-        Title(category, size, Ink, centered = true, modifier = Modifier.weight(1f, fill = false))
+        Title(category, size, Ink, centered = true, modifier = Modifier.weight(1f, fill = false), style = QuizType.category)
     }
 }

@@ -18,7 +18,6 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.*
 import androidx.compose.ui.semantics.*
 import androidx.compose.ui.text.AnnotatedString
-import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
@@ -161,8 +160,7 @@ private fun FriendCodes(social: Social, code: String) {
             GameArt(R.drawable.ic_friends, 48)
             Column(Modifier.weight(1f)) {
                 Copy("Din vänkod", size = 14)
-                Text(code.chunked(4).joinToString(" "), color = Ink, fontFamily = Nunito, fontWeight = FontWeight.ExtraBold,
-                    fontSize = 25.sp, letterSpacing = 1.sp)
+                Text(code.chunked(4).joinToString(" "), color = Ink, style = QuizType.code)
             }
         }
         Row(horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
@@ -203,7 +201,7 @@ private fun PlayerCard(game: Game, social: Social, person: Person, agreed: Boole
                     Title(person.name, 18)
                     if (canChat) {
                         Text(person.latest ?: "Säg hej!", color = if (person.unread > 0) Ink else Muted,
-                            fontFamily = Nunito, fontWeight = if (person.unread > 0) FontWeight.Bold else FontWeight.Medium,
+                            style = if (person.unread > 0) QuizType.label else QuizType.body,
                             fontSize = 15.sp, maxLines = 2, overflow = TextOverflow.Ellipsis)
                     }
                 }
