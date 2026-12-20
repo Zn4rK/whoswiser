@@ -209,20 +209,20 @@ async function cast(receiver, code) {
   assert.equal(await receiver.evaluate(() => window.stops), 0, "Allow other senders and brief network drops");
 }
 
-// A playing video alone doesn't tell us whether the illustrated clouds move.
-async function checkSky(page, moving) {
-  const sky = await page.locator("#app").evaluate(root => {
-    const style = getComputedStyle(root, "::before");
+// Check the actual illustration, independently of the muted background video.
+async function checkMargins(page, moving) {
+  const art = await page.locator(".sofa-margins svg").first().evaluate(icon => {
+    const style = getComputedStyle(icon);
     return {
-      running: style.animationName === "sofa-sky" && style.animationPlayState === "running",
+      running: style.animationName === "sofa-sway" && style.animationPlayState === "running",
       transform: style.transform,
     };
   });
-  assert.equal(sky.running, moving, "Sky motion must follow TV activity and reduced motion");
+  assert.equal(art.running, moving, "Margin motion must follow TV activity and reduced motion");
   if (moving) {
     await page.waitForFunction(initial => {
-      return getComputedStyle(document.querySelector("#app"), "::before").transform !== initial;
-    }, sky.transform);
+      return getComputedStyle(document.querySelector(".sofa-margins svg")).transform !== initial;
+    }, art.transform);
   }
 }
 
@@ -241,7 +241,7 @@ async function checkAwake(receiver) {
   });
   assert.equal(await receiver.evaluate(() => window.locks), 0);
   assert.equal(await receiver.locator(".sofa-aurora").evaluate((video) => video.paused), true);
-  await checkSky(receiver, false);
+  await checkMargins(receiver, false);
   await receiver.evaluate(() => {
     window.standby = "awake";
     window.castVisibility = "hidden";
@@ -269,7 +269,7 @@ async function stopCast(receiver, code) {
   assert.equal(await receiver.evaluate(() => window.locks), 0, "Release the TV wake lock immediately");
   assert.equal(await receiver.evaluate(() => window.saver.at(-1)), 1);
   assert.equal(await receiver.locator("video.sofa-aurora").count(), 0);
-  await checkSky(receiver, false);
+  assert.equal(await receiver.locator(".sofa-margins").count(), 0, "Remove the moving illustrations on shutdown");
   assert.equal(await receiver.locator("#app").innerText(), "", "Late messages must not restart the receiver");
 }
 
@@ -469,8 +469,8 @@ async function play(browser, client) {
   const qr = receiver.locator(".sofa-invite img");
   const qrPosition = await qr.boundingBox();
   assert.ok(qrPosition);
-  await Promise.all([checkSky(receiver, true), checkSky(tv, false)]);
-  assert.deepEqual(await qr.boundingBox(), qrPosition, "The QR code must stay fixed while clouds drift");
+  await Promise.all([checkMargins(receiver, true), checkMargins(tv, false)]);
+  assert.deepEqual(await qr.boundingBox(), qrPosition, "The QR code must stay fixed while the decorations move");
   assert.equal(await tv.locator(".sofa-poll strong").innerText(), "Musik");
   await shot(mira, "voted");
   await shot(tv, "tv");
@@ -514,10 +514,14 @@ async function play(browser, client) {
     const headings = await Promise.all(displays.map(page => page.locator(".sofa-topic").elementHandle()));
     for (const page of all) {
       assert.equal(await page.locator(".sofa-topic").getAttribute("aria-label"), current.question.topic);
+      assert.equal(await page.locator(".sofa-count .sofa-sr-only").textContent(), `Fråga ${index + 1} av ${current.question.total}`);
+      assert.equal(await page.locator(".sofa-count span[aria-hidden]").textContent(), `${index + 1} / ${current.question.total}`);
+      assert.equal(await page.locator(".sofa-track, .sofa-lamps").count(), 0);
+      assert.equal(await page.locator(".sofa-timer circle[pathLength]").count(), 1);
       assert.ok(parseInt(await page.locator(".sofa-seconds").innerText()) <= 20, "Intro can't add a 21st second");
     }
     if (index === 0) {
-      await Promise.all([checkSky(receiver, true), checkSky(tv, false)]);
+      await Promise.all([checkMargins(receiver, true), checkMargins(tv, false)]);
       await shot(mira, "phone");
       await shot(tv, "tv-question");
       await shot(receiver, "cast-question");
@@ -588,7 +592,7 @@ async function play(browser, client) {
   assert.equal(current.phase, "finished");
   assert.deepEqual(Object.fromEntries(current.players.map(p => [p.name, p.score])), scores);
   await waitForAll(".sofa-board");
-  await checkSky(receiver, false);
+  await checkMargins(receiver, false);
   assert.equal(await receiver.evaluate(() => window.locks), 0);
   assert.equal(await receiver.locator(".sofa-aurora").evaluate((video) => video.paused), true);
   assert.equal(await receiver.evaluate(() => window.saver.at(-1)), 1);

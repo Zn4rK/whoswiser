@@ -15,7 +15,7 @@ export const base = defineGlobalStyles({
   "html, body": {
     height: "100%",
     margin: "0",
-    background: "#eaf2ff",
+    background: "var(--colors-cream)",
     overscrollBehavior: "none"
   },
   body: {

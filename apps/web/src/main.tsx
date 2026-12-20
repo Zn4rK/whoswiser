@@ -3,7 +3,6 @@ import { APP_NAME, SITE_ORIGIN } from "@whoswiser/shared";
 import { duelInvite, isRulesPage, roomPath } from "./site";
 import { installFonts } from "./ui/fonts";
 import { Landing } from "./landing";
-import sky from "../../../brand/sky.jpg";
 import "../styled-system/styles.css";
 
 async function boot() {
@@ -19,7 +18,6 @@ async function boot() {
   if (rules && (path !== "/regler" || location.search)) history.replaceState(null, "", "/regler" + location.hash);
   installFonts();
   const root = document.getElementById("app")!;
-  root.style.setProperty("--sky", `url("${sky}")`);
   const renderer = createRoot(root);
   if (deleting || rules) {
     document.title = (rules ? "Regler för vänner och chatt" : "Radera konto") + " · " + APP_NAME;

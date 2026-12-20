@@ -6,14 +6,14 @@ export const deletion = defineGlobalStyles({
     display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center",
     minHeight: "100dvh", gap: space.block, paddingInline: space.gutter,
     paddingBlock: `max(${space.block}, var(--safe-top)) max(${space.block}, var(--safe-bottom))`,
-    background: "radial-gradient(ellipse at center, #ffffffa8, transparent 70%), var(--sky) center / cover no-repeat, #bde1ff",
+    background: "#FFF9EF",
     textAlign: "center", textWrap: "pretty", color: "var(--colors-muted)", fontSize: "18px",
   },
   ".deletion .wordmark": { width: "clamp(212px, 64vw, 270px)" },
   ".deletion section": {
     display: "flex", flexDirection: "column", alignItems: "center", gap: space.section,
     width: "min(100%, 490px)", padding: `clamp(${space.card}, 6vw, ${space.wide})`, borderRadius: "32px",
-    background: "white", boxShadow: "0 12px 40px #54358a14",
+    background: "white", border: "2px solid #DCD1F8", boxShadow: "5px 6px #E9E2FF",
   },
   ".deletion :is(h1,h2)": {
     fontFamily: "var(--display)", fontWeight: "900", lineHeight: "1.1", letterSpacing: "-.035em",
@@ -41,9 +41,9 @@ export const deletion = defineGlobalStyles({
   ".deletion .deletion-confirm": { background: "#ae1d42", color: "white" },
   ".deletion .deletion-cancel": { background: "#f0ebff", color: "var(--colors-ink)" },
   ".deletion :is([role=alert], .deletion-note, aside)": {
-    padding: space.inset, borderRadius: "20px", background: "#f3f0ff", fontSize: "16px", width: "100%",
+    padding: space.inset, borderRadius: "20px", background: "#D4F5E9", fontSize: "16px", width: "100%",
   },
-  ".deletion [role=alert]": { background: "#ffeff2", color: "#871843" },
+  ".deletion [role=alert]": { background: "#FFE5D4", color: "#871843" },
   ".deletion-details": { fontSize: "16px" },
   ".deletion-details strong": { color: "var(--colors-ink)" },
 });

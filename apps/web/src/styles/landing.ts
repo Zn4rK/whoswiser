@@ -1,16 +1,21 @@
 import { defineGlobalStyles } from "@pandacss/dev";
-import { primaryAction, space } from "./theme";
+import { space } from "./theme";
 
-const ink = "var(--colors-ink)";
-const cream = "var(--colors-cream)";
+const ink = "#251941";
+const cream = "#FFF9EF";
+const violet = "#6540E8";
+const peach = "#FFE5D4";
+const lavender = "#E9E2FF";
+const mint = "#D4F5E9";
+const butter = "#FFEEBB";
 const yellow = "var(--colors-gold)";
 const wide = { display: "flex", alignItems: "center", justifyContent: "space-between" } as const;
 const center = { display: "inline-flex", alignItems: "center", justifyContent: "center", gap: space.item } as const;
 
 export const landing = defineGlobalStyles({
   ".front": {
-    background: "#fcfbff", color: ink, overflow: "clip", fontSize: "18px", lineHeight: "1.45",
-    "--splash": "#5625cb",
+    background: cream, color: ink, overflow: "clip", fontSize: "18px", lineHeight: "1.45",
+    "--splash": violet,
   },
   ".front .bound": { width: "min(1152px,88%)", marginInline: "auto" },
   ".front a": { color: "inherit", textDecoration: "none" },
@@ -21,20 +26,16 @@ export const landing = defineGlobalStyles({
   },
   ".front h2": { fontSize: "clamp(34px, 4vw, 52px)" },
   ".front :is(button,a) svg": { width: "1.22em", flex: "none" },
-  ".showtime, .handoff": {
-    isolation: "isolate", position: "relative",
-    background: "radial-gradient(ellipse at 34% 41%, #fffcff80, transparent 56%), var(--sky) center / 100% 100% no-repeat, #bde1ff",
-  },
   ".showtime header": { ...wide, gap: space.roomy, paddingBlock: `max(${space.roomy}, var(--safe-top)) ${space.inset}` },
-  ".showtime .wordmark": { width: "clamp(214px,19vw,265px)", filter: "drop-shadow(0 3px 0 #45369422)" },
+  ".showtime .wordmark": { width: "clamp(214px,19vw,265px)" },
   ".showtime nav": { display: "flex", gap: `clamp(${space.roomy}, 3vw, ${space.wide})`, fontSize: "18px", fontWeight: "700" },
   ".showtime nav a": { paddingBlock: space.item },
   ".front .show-tv": {
-    ...center, border: "2px solid white", borderRadius: "100px", padding: `${space.item} ${space.card}`, fontSize: "17px", fontWeight: "700",
-    background: "#ffffffda", boxShadow: "0 4px #745cb746, 0 6px 16px #403e9915", whiteSpace: "nowrap",
+    ...center, borderRadius: "18px", padding: `${space.item} ${space.card}`, fontSize: "17px", fontWeight: "700",
+    background: lavender, whiteSpace: "nowrap", color: "#4624B8",
     transition: "transform .2s var(--spring), background-color .15s",
   },
-  ".showtime .show-tv:hover": { backgroundColor: "white", transform: "translateY(-2px)" },
+  ".showtime .show-tv:hover": { backgroundColor: "#DCD2FF", transform: "translateY(-2px)" },
   ".showtime .show-tv:active": { transform: "translateY(2px)" },
   ".showtime nav a:hover, .front .how:hover": { color: "var(--splash)" },
   ".front footer a:hover": { color: yellow },
@@ -46,7 +47,7 @@ export const landing = defineGlobalStyles({
   ".pitch h1": {
     fontSize: "clamp(56px, 7vw, 94px)", lineHeight: ".99", letterSpacing: "-.053em",
   },
-  ".pitch em": { color: "#6127d9", fontStyle: "normal", position: "relative", whiteSpace: "nowrap" },
+  ".pitch em": { color: violet, fontStyle: "normal", position: "relative", whiteSpace: "nowrap" },
   ".pitch em svg": { position: "absolute", bottom: "-.048em", height: ".25em", left: "2%", width: "96%", zIndex: "-1" },
   ".pitch > p": {
     fontSize: "clamp(18px, 1.65vw, 23px)", maxWidth: "min(100%, 485px)", textWrap: "pretty",
@@ -54,8 +55,8 @@ export const landing = defineGlobalStyles({
   },
   ".front .join-room": { width: "min(100%,495px)" },
   ".front .join-bar": {
-    ...wide, padding: space.tight, background: "#fff", borderRadius: "26px",
-    boxShadow: "0 5px 0 #b9a2df, 0 16px 32px #6b43932a",
+    ...wide, padding: space.tight, background: "#fff", borderRadius: "24px",
+    border: "2px solid #DCD1F8", boxShadow: "0 4px #E9E2FF",
   },
   ".front .join-bar label": {
     display: "flex", alignItems: "center", gap: space.tight, paddingInline: space.item,
@@ -69,44 +70,39 @@ export const landing = defineGlobalStyles({
   ".front .join-bar input::placeholder": { fontSize: "21px", color: "#726587", letterSpacing: "0", opacity: "1" },
   ".front .join-bar:focus-within": { outline: "3px solid #6939cc", outlineOffset: "4px" },
   ".front .sun-button, .front .open-app": {
-    ...center, ...primaryAction, fontSize: "19px", paddingInline: space.card, minHeight: "54px",
-    transition: "transform .18s var(--spring), filter .18s, box-shadow .15s", whiteSpace: "nowrap",
+    ...center, background: violet, color: "white", borderRadius: "16px", paddingInline: space.card,
+    font: "900 19px/1.1 var(--display)", letterSpacing: "-.025em", minHeight: "54px",
+    transition: "transform .18s var(--spring), background-color .15s", whiteSpace: "nowrap",
   },
-  ".front .sun-button:hover": { filter: "brightness(1.05)", transform: "translateY(-2px)" },
-  ".front .sun-button:active, .front .open-app:active": { transform: "translateY(3px)", boxShadow: "0 1px #b27b32" },
+  ".front .sun-button:hover, .front .open-app:hover": { backgroundColor: "#4F2ACC", transform: "translateY(-2px)" },
+  ".front .sun-button:active, .front .open-app:active": { transform: "translateY(1px)" },
+  ".front :is(.sun-button, .open-app):focus-visible": { outlineColor: ink },
   ".front .join-room [role=alert]": { marginTop: space.inset, color: "#871843", fontWeight: "700", fontSize: "16px" },
   ".front .how": {
     ...center, marginTop: space.section, minHeight: "44px", fontSize: "17px", fontWeight: "700", gap: space.tight,
-    paddingInline: space.inset, borderRadius: "40px", backgroundColor: "#ffffff9c",
+    color: "#504076",
   },
   ".front .how svg:last-child": { width: "17px", transition: "transform .25s var(--spring)" },
   ".front .how:hover svg:last-child": { transform: "translateX(4px)" },
   ".front .playroom": { position: "relative", aspectRatio: "560 / 480", width: "100%", pointerEvents: "none" },
-  ".front .playroom .owl": { width: "76%", position: "absolute", top: "7%", left: "13%" },
-  ".front .playroom .owl img": { filter: "drop-shadow(0 21px 16px #70219f35)" },
+  ".front .playroom > svg": { display: "block", width: "100%" },
+  ".front .playroom .owl": { width: "69%", position: "absolute", top: "6%", left: "16%" },
+  ".front .playroom .owl img": { filter: "none", animation: "none" },
   ".front .playroom .owl i": { display: "none" },
-  ".front .flight": { position: "absolute", inset: "0", width: "100%" },
-  ".front .question-puff, .front .floating-cup": {
-    position: "absolute", transform: "rotate(var(--tilt))", filter: "drop-shadow(0 9px 7px #90326a32)",
-    "@media (prefers-reduced-motion: no-preference)": { animation: "tile-jump 3.7s ease-in-out infinite alternate" },
+  ".front .hero .playroom": {
+    "@media (prefers-reduced-motion: no-preference)": { animation: "sofa-deal .36s var(--glide)" },
   },
-  ".front .question-puff": { "--tilt": "-19deg", top: "12%", left: "9%", width: "14%" },
-  ".front .floating-cup": { "--tilt": "8deg", top: "64%", right: "4%", width: "21%", animationDelay: "-2s" },
-  ".front .wave": { width: "100%", height: "clamp(44px, 5vw, 80px)", display: "block", marginBottom: "-1px" },
   ".front .modes": { paddingBlock: `clamp(${space.roomy},3.5vw,52px) clamp(56px,7vw,96px)` },
   ".front .modes h2": { textAlign: "center", marginBottom: "56px" },
   ".front .mode-list": { display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: space.roomy },
   ".front .mode": {
-    position: "relative", padding: `clamp(${space.card},2.4vw,${space.block})`, borderRadius: "32px",
-    background: "linear-gradient(160deg, #ffffff50,transparent 70%), var(--fill)",
-    boxShadow: "inset 0 3px #ffffff63, 0 6px 0 var(--shade), 0 18px 26px #54358a10",
+    position: "relative", padding: `clamp(${space.card},2.4vw,${space.block})`, borderRadius: "28px",
   },
-  ".front .mode-sofa": { "--fill": "#9aedda", "--shade": "#64d3b9" },
-  ".front .mode-duel": { "--fill": "#ded2ff", "--shade": "#b6a0f1" },
-  ".front .mode-all": { "--fill": "#ffe18a", "--shade": "#ecb747" },
+  ".front .mode-sofa": { background: mint },
+  ".front .mode-duel": { background: peach },
+  ".front .mode-all": { background: butter },
   ".front .mode-art": {
     position: "absolute", width: "39%", right: "3.5%", top: "-9%", transition: "transform .3s var(--spring)",
-    filter: "drop-shadow(0 8px 7px #50316f2a)",
   },
   ".front .mode-all img": { width: "34%", right: "6%" },
   ".front .mode b": { fontSize: "15px", padding: `${space.detail} ${space.item}`, borderRadius: "22px", background: "#ffffffa6" },
@@ -116,46 +112,44 @@ export const landing = defineGlobalStyles({
     borderTop: "2px solid #eae5f5", paddingBlock: "clamp(50px,7vw,100px)", display: "grid",
     gridTemplateColumns: "1fr 1.15fr", gap: "7%", alignItems: "center",
   },
-  ".front .open-app": { color: "white", background: "linear-gradient(#814bff, #6430e5)", boxShadow: "0 5px 0 #411ba9", marginBlock: `${space.roomy} ${space.inset}` },
-  ".front .open-app:hover": { filter: "brightness(1.1)" },
+  ".front .open-app": { marginBlock: `${space.roomy} ${space.inset}` },
   ".front .guide > div > p": { fontSize: "16px", color: "var(--colors-muted)", maxWidth: "35ch" },
   ".front .guide ol": { margin: "0", listStyle: "none", padding: "0", display: "grid", gap: space.roomy, counterReset: "step" },
   ".front .guide li": { position: "relative", paddingLeft: "72px", counterIncrement: "step" },
   ".front .guide li::before": {
     content: "counter(step)", position: "absolute", left: "0", top: "1px", display: "grid", placeItems: "center",
-    color: "#5522c4", backgroundColor: "#ebe0ff", font: "1000 27px var(--display)", width: "50px", height: "50px",
+    color: "#5522c4", backgroundColor: lavender, font: "1000 27px var(--display)", width: "50px", height: "50px",
     borderRadius: "17px", transform: "rotate(-6deg)",
   },
-  ".front .guide li:nth-child(2)::before": { backgroundColor: "#ffeaac", color: "#813914", transform: "rotate(6deg)" },
-  ".front .guide li:last-child::before": { backgroundColor: "#a9f6da", color: "#075a49" },
+  ".front .guide li:nth-child(2)::before": { backgroundColor: butter, color: "#813914", transform: "rotate(6deg)" },
+  ".front .guide li:last-child::before": { backgroundColor: mint, color: "#075a49" },
   ".front .guide h3": { fontSize: "26px", letterSpacing: "-.025em", marginBottom: space.tight },
   ".front .guide li p, .front .faq p": { color: "var(--colors-muted)" },
   ".front .guide li a": { textDecoration: "underline", color: "var(--splash)", fontWeight: "700" },
   ".front .topics": {
-    background: "radial-gradient(ellipse at top, #8055ff, #5423d9)", color: cream, textAlign: "center",
+    background: lavender, textAlign: "center",
     borderRadius: "36px", padding: `clamp(${space.block},4vw,72px) clamp(${space.card},4vw,64px)`,
   },
   ".front .topic-samples": { ...center, gap: `clamp(${space.tight},1.3vw,${space.inset})`, marginBottom: space.block },
   ".front .topic-samples > div": {
     display: "grid", placeItems: "center", width: "clamp(40px,12vw,72px)", aspectRatio: "1",
     "--subject-size": "84%", gridTemplate: "minmax(0,1fr) / minmax(0,1fr)",
-    background: "linear-gradient(#fff9,transparent),var(--swatch)", borderRadius: "32%",
-    boxShadow: "inset 0 3px #ffffff57,0 4px var(--rim),0 8px 14px #23025f44", transform: "rotate(var(--tilt))",
+    background: "var(--swatch)", borderRadius: "24%", border: "3px solid white", transform: "rotate(var(--tilt))",
   },
-  ".front .topic-samples > div:nth-child(1)": { "--swatch": "#61edbd", "--rim": "#129a78", "--tilt": "-16deg" },
-  ".front .topic-samples > div:nth-child(2)": { "--swatch": "#ff9bb9", "--rim": "#c54f7b", "--tilt": "8deg" },
-  ".front .topic-samples > div:nth-child(3)": { "--swatch": yellow, "--rim": "#e78723", "--tilt": "-6deg" },
-  ".front .topic-samples > div:nth-child(4)": { "--swatch": "#b2cbff", "--rim": "#7287d4", "--tilt": "12deg" },
-  ".front .topic-samples > div:nth-child(5)": { "--swatch": "#fff9ef", "--rim": "#bcabe5", "--tilt": "-9deg" },
+  ".front .topic-samples > div:nth-child(1)": { "--swatch": mint, "--tilt": "-12deg" },
+  ".front .topic-samples > div:nth-child(2)": { "--swatch": peach, "--tilt": "8deg" },
+  ".front .topic-samples > div:nth-child(3)": { "--swatch": butter, "--tilt": "-6deg" },
+  ".front .topic-samples > div:nth-child(4)": { "--swatch": mint, "--tilt": "12deg" },
+  ".front .topic-samples > div:nth-child(5)": { "--swatch": cream, "--tilt": "-9deg" },
   ".front .topics p": { margin: `${space.inset} auto ${space.roomy}`, textWrap: "balance", maxWidth: "54ch" },
   ".front summary": { cursor: "pointer", listStyle: "none", fontWeight: "700", gap: space.section },
   ".front summary::-webkit-details-marker": { display: "none" },
   ".front summary::after": { content: '"+"', fontSize: "1.25em", lineHeight: "1", transition: "transform .2s" },
   ".front details[open] summary::after": { transform: "rotate(45deg)" },
   ".front .topics summary": {
-    ...center, border: "2px solid #eee6ff80", borderRadius: "22px", padding: `${space.item} ${space.inset}`,
+    ...center, background: "white", borderRadius: "18px", color: "#4726B8", padding: `${space.item} ${space.inset}`,
   },
-  ".front .topics summary:hover": { backgroundColor: "#ffffff15" },
+  ".front .topics summary:hover": { color: violet },
   ".front .topics ul": { display: "grid", gap: space.item, listStyle: "none", padding: "0", marginTop: space.block, gridTemplateColumns: "repeat(3,minmax(0,1fr))" },
   ".front .topics li": {
     display: "grid", gridTemplateColumns: "auto minmax(0,1fr)", textAlign: "left", alignItems: "center",
@@ -170,20 +164,20 @@ export const landing = defineGlobalStyles({
   ".front .faq summary": { ...wide, paddingBlock: space.section, fontSize: "clamp(18px,2.1vw,22px)" },
   ".front .faq summary:hover, .front .faq summary::after": { color: "var(--splash)" },
   ".front .faq p": { marginBottom: space.roomy, paddingRight: space.roomy, maxWidth: "64ch" },
-  ".front footer": { background: "#31167b", color: cream, paddingBlock: `${space.block} max(${space.block},var(--safe-bottom))` },
+  ".front footer": { background: ink, color: cream, paddingBlock: `${space.block} max(${space.block},var(--safe-bottom))` },
   ".front footer .bound": { ...wide, gap: space.block },
   ".front footer a": { ...center, fontSize: "16px", fontWeight: "700", minHeight: "44px" },
   ".front footer .wordmark": { width: "210px" },
-  ".front.handoff": { backgroundSize: "cover", minHeight: "100dvh", display: "grid", placeItems: "center", padding: `${space.block} ${space.gutter}` },
+  ".front.handoff": { minHeight: "100dvh", display: "grid", placeItems: "center", padding: `${space.block} ${space.gutter}` },
   ".front.handoff section": {
     display: "grid", justifyItems: "center", width: "min(100%, 380px)", gap: space.section, textAlign: "center",
     fontWeight: "600", textWrap: "balance",
   },
-  ".front.handoff .owl": { width: "min(60%, 26svh)" },
+  ".front.handoff .playroom": { width: "min(76%, 29svh)" },
   ".front.handoff h1": { fontSize: "24px", letterSpacing: "-.02em" },
   ".front.handoff .sun-button, .front.handoff .invite-code": { width: "100%", height: "60px" },
   ".front.handoff .invite-code": {
-    ...center, borderRadius: "18px", fontSize: "26px", background: "white", color: ink, letterSpacing: ".18em", fontWeight: "700",
+    ...center, borderRadius: "18px", fontSize: "26px", background: lavender, color: ink, letterSpacing: ".18em", fontWeight: "700",
   },
   ".front.handoff .invite-code svg": { width: "22px" },
   "@media (prefers-reduced-motion: no-preference) and (hover: hover)": {
@@ -208,17 +202,17 @@ export const landing = defineGlobalStyles({
     ".front footer a:first-child": { width: "100%" },
   },
   "@media (max-width: 820px)": {
-    ".showtime": { backgroundSize: "100% 100%, 140% 100%" },
     ".showtime header": { gap: space.item, paddingBlock: `var(--safe-top) ${space.item}` },
     ".showtime nav": { display: "none" },
     ".front .bound": { width: `min(100% - 2 * ${space.gutter}, 620px)` },
     ".front .hero": { display: "flex", flexDirection: "column", paddingBlock: `${space.detail} ${space.section}` },
-    ".front .playroom": { order: "-1", width: "min(81vw, 36svh, 345px)" },
+    ".front .hero .playroom": { order: "-1", width: "min(81vw, 36svh, 345px)" },
     ".front .pitch": { textAlign: "center", width: "100%", paddingTop: space.tight, paddingBottom: "0" },
     ".front .pitch h1": { fontSize: "clamp(42px,12.4vw,65px)" },
     ".front .pitch > p": { maxWidth: "37ch", margin: `${space.section} auto`, fontSize: "18px", textWrap: "balance" },
     ".front .join-room": { margin: "0 auto" },
     ".front .how": { marginTop: space.inset, fontSize: "16px" },
+    ".front .modes": { paddingTop: "56px" },
     ".front .mode-list, .front .guide": { gridTemplateColumns: "1fr", gap: space.wide },
     ".front .modes h2": { marginBottom: space.wide },
     ".front .mode": { padding: space.card },
@@ -228,13 +222,6 @@ export const landing = defineGlobalStyles({
   },
   "@media (max-width: 500px)": {
     ".showtime .wordmark": { width: "min(49vw,207px)" },
-    ".showtime": { backgroundSize: "100% 100%, 165% 100%" },
-    ".showtime::before, .showtime::after": {
-      content: '""', position: "absolute", inset: "0", zIndex: "-1",
-      background: "var(--sky) left center / auto 100% no-repeat", pointerEvents: "none",
-      maskImage: "linear-gradient(to right,#0007 0%, transparent 32%)",
-    },
-    ".showtime::after": { backgroundPosition: "right center", maskImage: "linear-gradient(to left,#0007 0%, transparent 32%)" },
     ".front .show-tv": { fontSize: "14px", padding: `${space.tight} ${space.item}`, gap: space.tight, minHeight: "44px" },
     ".front .join-bar": { padding: space.tight, borderRadius: "24px" },
     ".front .join-bar label": { gap: space.detail, paddingInline: space.detail },

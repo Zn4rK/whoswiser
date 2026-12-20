@@ -4,10 +4,10 @@ export const colors = defineTokens.colors({
   gold: { value: "#ffcf4a" },
   cream: { value: "#fff9ef" },
   mint: { value: "#56e7bc" },
-  violet: { value: "#6340df" },
+  violet: { value: "#6540e8" },
   coral: { value: "#ff9783" },
   lilac: { value: "#c3a2ff" },
-  ink: { value: "#251948" },
+  ink: { value: "#251941" },
   muted: { value: "#554878" }
 });
 
@@ -81,17 +81,9 @@ export const keyframes = defineKeyframes({
       scale: "1.07"
     }
   },
-  // The sky extends 4% past the viewport on each edge. Leave enough bleed at both ends.
-  "sofa-sky": {
-    from: { transform: "translate3d(-3.5%, .9%, 0) scale(1.08)" },
-    to: { transform: "translate3d(3.5%, -.9%, 0) scale(1.08)" }
-  },
-  "sofa-spark": {
-    "0%": { opacity: "0", transform: "translate3d(-35%, 4vh, 0) rotate(-18deg) scale(.5)" },
-    "28%": { opacity: ".9" },
-    "54%": { transform: "translate3d(30%, -1vh, 0) rotate(6deg) scale(1)" },
-    "70%": { opacity: ".82" },
-    "100%": { opacity: "0", transform: "translate3d(55%, -6vh, 0) rotate(24deg) scale(.48)" }
+  "sofa-sway": {
+    from: { transform: "translate3d(-9%, -11%, 0) rotate(-8deg)" },
+    to: { transform: "translate3d(9%, 11%, 0) rotate(9deg)" }
   },
   "sofa-drift": {
     from: {

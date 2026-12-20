@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react";
 import { APP_NAME, CATEGORIES, RoomCodeSchema } from "@whoswiser/shared";
-import { mascot, wordmark } from "./ui/brand";
+import { wordmark } from "./ui/brand";
 import { arrowUpIcon, svg } from "./ui/dom";
 import { subjectIcon } from "./ui/subjects";
-import { arrow, ModeArt, phoneIcon, Playroom, ScreenWave, tvIcon } from "./ui/playroom";
+import { arrow, ModeArt, phoneIcon, Playroom, tvIcon } from "./ui/playroom";
 
 declare const __CATEGORY_TOTALS__: Record<string, number>;
 const format = (n: number) => n.toLocaleString("sv-SE");
@@ -132,7 +132,7 @@ export function Landing({ invite, invalid, offline, formerHost }: LandingProps) 
   }, []);
   if (offline || invalid || invite) return <main className="front handoff">
     <section>
-      {mascot()}
+      <Playroom/>
       <a href="/">{wordmark()}</a>
       {invite ? <Invitation code={invite}/> : <>
         <h1>{offline ? "Det gick inte att ladda quizet." : "Duellkoden i länken är ogiltig."}</h1>
@@ -157,7 +157,6 @@ export function Landing({ invite, invalid, offline, formerHost }: LandingProps) 
         </div>
         <Playroom/>
       </section>
-      <ScreenWave/>
     </div>
     <GameInfo/>
   </main>;

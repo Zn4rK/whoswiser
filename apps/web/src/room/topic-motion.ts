@@ -61,6 +61,7 @@ export function playTopicIntro(stage: HTMLElement, start: number) {
   cue(label, 0, 130, { opacity: 0 }, { opacity: 1 });
   topic.querySelectorAll("span").forEach((word, i) => rise(word, Math.min(i * 20, 60), 180));
   cue(rule.firstElementChild!, 65, 200, { transform: "scaleX(0)" }, { transform: "none" });
+  cue(stage.querySelector(".sofa-paper")!, 375, 560, { opacity: 0 }, { opacity: 1 });
   rise(stage.querySelector("h1")!, 475, 610);
   stage.querySelectorAll(".sofa-option").forEach((option, i) => rise(option, 505 + i * 12, TOPIC_INTRO_MS));
   stage.querySelectorAll(".sofa-timer > *, .sofa-status, .sofa-guests").forEach(el => cue(el, 560, TOPIC_INTRO_MS, { opacity: 0 }, { opacity: 1 }));

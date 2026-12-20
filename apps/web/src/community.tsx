@@ -1,7 +1,7 @@
 import { useEffect } from "react";
-import { mascot, wordmark } from "./ui/brand";
+import { wordmark } from "./ui/brand";
 import { arrowUpIcon, svg } from "./ui/dom";
-import { arrow, phoneIcon, ScreenWave } from "./ui/playroom";
+import { arrow, phoneIcon, Playroom } from "./ui/playroom";
 
 const guidelines = [
   {
@@ -39,9 +39,8 @@ export function CommunityRules() {
           <p>Logga in i appen och välj <strong>Vänner</strong>. Med en vänkod kan du skicka en förfrågan.
             När ni båda har sagt ja kan ni chatta och utmana varandra på duell.</p>
         </div>
-        {mascot()}
+        <Playroom/>
       </div>
-      <ScreenWave/>
     </div>
     <article className="bound">
       <h2>Så spelar vi ihop</h2>

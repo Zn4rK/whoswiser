@@ -35,12 +35,29 @@ describe("Soffquiz topic intro", () => {
   it("reserves the layout while protecting hidden answers and never counts down from 21", () => {
     const intro = render(duration + TOPIC_INTRO_MS);
     expect(intro).toContain('data-started="false"');
-    expect(intro).toContain('class="sofa-seconds">20 s');
+    expect(intro).toContain('role="timer" aria-label="20 sekunder kvar"');
+    expect(intro).toContain('class="sofa-seconds" aria-hidden="true">20</span>');
     expect(intro).toContain('class="sofa-options" aria-hidden="true"');
     expect(intro.match(/<button[^>]+disabled/g)).toHaveLength(4);
     expect(render(-1).match(/<button[^>]+disabled/g)).toHaveLength(4);
     expect(render(5000, {}, 0)).toContain("Skickar svaret");
     expect(render(5000)).not.toContain("disabled");
+  });
+
+  it("pairs a single accessible counter with the same folded card on phone and TV", () => {
+    for (const you of ["Liv", null]) {
+      const open = render(4000, { you });
+      const closed = render(0, { you, phase: "reveal", correctChoice: 2 });
+      for (const html of [open, closed]) {
+        expect(html).toContain('class="sofa-sr-only">Fråga 1 av 10</span>');
+        expect(html).toContain('<span aria-hidden="true"><b>1</b> / 10</span>');
+        expect(html).toContain('data-tone="mint"');
+        expect(html).not.toMatch(/sofa-track|sofa-lamps/);
+      }
+      expect(open).toContain('sofa-timer urgent');
+      expect(closed).not.toContain('role="timer"');
+      expect(closed).toContain('aria-label="Frågan är stängd"');
+    }
   });
 
   it("keeps the topic at reconnect, during private feedback and on the public TV reveal", () => {

@@ -1,5 +1,5 @@
 import { Fragment, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
-import type { RoomView } from "@whoswiser/shared";
+import { CATEGORIES, findCategory, type RoomView } from "@whoswiser/shared";
 import { invitationQR } from "./qr";
 import { mascot, wordmark } from "../ui/brand";
 import { arrowOutIcon, checkIcon, crossIcon } from "../ui/dom";
@@ -119,15 +119,15 @@ function Facts({ room, tv }: { room: RoomView; tv: boolean }) {
 }
 
 // A deadline is updated from server time, never from a fresh 20-second timer.
-// The bar advances locally, with no network traffic and just one React update each second.
+// The ring advances locally, with no network traffic and just one React update each second.
 function Clock({ deadline, duration, onTick }: { deadline: number; duration: number; onTick: (n: number) => void }) {
   const [seconds, setSeconds] = useState(() => Math.ceil(remainingTime(performance.now(), deadline, duration) / 1000));
-  const bar = useRef<HTMLElement>(null);
+  const ring = useRef<SVGCircleElement>(null);
   useEffect(() => {
     const tick = () => {
       const ms = remainingTime(performance.now(), deadline, duration);
       const n = Math.ceil(ms / 1000);
-      if (bar.current) bar.current.style.transform = "scaleX(" + ms / duration + ")";
+      if (ring.current) ring.current.style.strokeDashoffset = String(100 * (1 - ms / duration));
       setSeconds(n);
       onTick(n);
     };
@@ -135,10 +135,33 @@ function Clock({ deadline, duration, onTick }: { deadline: number; duration: num
     const id = window.setInterval(tick, 100);
     return () => clearInterval(id);
   }, [deadline, duration, onTick]);
-  return <div className="sofa-timer">
-    <span className={"sofa-seconds" + (seconds <= 5 ? " urgent" : "")}>{seconds} s</span>
-    <div className="sofa-track"><i ref={bar} /></div>
+  return <div className={"sofa-timer" + (seconds <= 5 ? " urgent" : "")} role="timer" aria-label={seconds + " sekunder kvar"}>
+    <svg viewBox="0 0 40 40" fill="none" strokeWidth="3" aria-hidden="true">
+      <circle cx="20" cy="20" r="18" stroke="#E8E2F8" fill="white" />
+      <circle cx="20" cy="20" r="18" pathLength="100" strokeDasharray="100" stroke="currentColor"
+        strokeLinecap="round" transform="rotate(-90 20 20)" ref={ring} />
+    </svg>
+    <span className="sofa-seconds" aria-hidden="true">{seconds}</span>
   </div>;
+}
+
+function QuestionCount({ index, total }: { index: number; total: number }) {
+  return <div className="sofa-count">
+    <span className="sofa-sr-only">Fråga {index + 1} av {total}</span>
+    <svg viewBox="0 0 32 32" aria-hidden="true" fill="currentColor">
+      <rect x="3" y="4" width="19" height="23" rx="4" transform="rotate(-14 13 16)" opacity=".42" />
+      <g transform="rotate(8 19 16)">
+        <rect x="9" y="4" width="20" height="24" rx="4" />
+        <path d="m19 8 1.8 5.2L26 16l-5.2 2.8L19 24l-1.8-5.2L12 16l5.2-2.8Z" fill="white" />
+      </g>
+    </svg>
+    <span aria-hidden="true"><b>{index + 1}</b> / {total}</span>
+  </div>;
+}
+
+function paperTone(category: string) {
+  const subject = findCategory(category);
+  return subject ? ["peach", "lilac", "mint", "butter"][CATEGORIES.indexOf(subject) % 4] : "lilac";
 }
 
 function TopicHeading({ category, topic }: { category: string; topic: string }) {
@@ -199,12 +222,17 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer }: {
   }, [intro, start]);
 
   return <section ref={stage} className={classes.filter(Boolean).join(" ")} data-phase={room.phase} data-started={!intro}>
-    <header>
-      <span className="sofa-tag">Fråga {q.index + 1} / {q.total}</span>
+    <div className="sofa-question" data-tone={paperTone(q.category)}>
+      <div className="sofa-paper" aria-hidden="true" />
+      <header>
+        {wordmark()}
+        <QuestionCount index={q.index} total={q.total} />
+        {revealed ? <span className="sofa-closed" role="img" aria-label="Frågan är stängd">{checkIcon}</span>
+          : <Clock deadline={deadline} duration={q.timeLimitMs} onTick={onTick} />}
+      </header>
       <TopicHeading category={q.category} topic={q.topic} />
-      {revealed ? wordmark() : <Clock deadline={deadline} duration={q.timeLimitMs} onTick={onTick} />}
-    </header>
-    <h1 aria-hidden={intro}>{q.question}</h1>
+      <h1 aria-hidden={intro}>{q.question}</h1>
+    </div>
     <div className="sofa-options" aria-hidden={intro}>
       {q.options.map((option, i) => {
         const picked = i === room.choice;
@@ -224,9 +252,6 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer }: {
     </div>
     <div className="sofa-summary">
       {(!revealed || room.you) && <p className="sofa-status" role="status" aria-hidden={intro}>
-        {tv && room.players.length <= 12 && <span className="sofa-lamps" aria-hidden="true">
-          {room.players.map((_, i) => <i key={i} data-lit={i < room.answered} />)}
-        </span>}
         {sending ? "Skickar svaret …" : phase === "expired" && room.you && room.choice === null ? "Tiden är ute" : statusText(room)}
       </p>}
       {revealed && <Names room={room} tv={tv} choice={null} />}

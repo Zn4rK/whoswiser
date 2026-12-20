@@ -60,18 +60,27 @@ function Welcome({ room, cancelled }: { room: RoomView; cancelled: boolean }) {
   </Intro>;
 }
 
-// Glints stay near the edges, clear of the topic and countdown. Keep this layer
-// mounted across questions so a new snapshot never resets the motion.
-const sparks = <div className="sofa-sparks" aria-hidden="true">
-  {[
-    [2, 29, 3.2, 6], [3, 73, 2.4, 8], [22, 9, 2.6, 7], [16, 94, 3.4, 7],
-    [96, 42, 2.9, 7], [96, 83, 3.3, 6], [76, 11, 3.1, 8], [80, 95, 2.6, 6],
-  ].map(([x, y, size, seconds], i) =>
-    <svg key={i} viewBox="0 0 42 46" fill={i % 3 === 0 ? "#ffe282" : "#fffdf2"}
-      style={{ left: x + "%", top: y + "%", width: size + "vmin", animationDuration: seconds + "s", animationDelay: -1.7 * i + "s" }}>
-      <path d="M17 2C20 16 22 19 34 22Q36 23 34 24C22 27 20 30 17 44Q16 46 15 44C12 30 10 27 1 24Q-1 23 1 22C10 19 12 16 15 2Q16 0 17 2Z" />
-      <circle cx="37" cy="8" r="3" fill="white" />
-    </svg>)}
+// Keep the illustrations mounted between questions. Only the margins move on TV.
+const margins = <div className="sofa-margins" aria-hidden="true">
+  <svg viewBox="0 0 120 150" fill="#EEE8FF" stroke="#B9A5F8" strokeWidth="6" strokeLinejoin="round">
+    <g transform="rotate(-16 60 75)">
+      <path d="M15 49C16-5 106-8 106 47C106 76 72 77 72 96H45C45 63 77 64 77 48C77 30 43 29 43 51Z"/>
+      <circle cx="58" cy="123" r="14"/>
+    </g>
+  </svg>
+  <svg viewBox="0 0 120 120" fill="#FFDC78">
+    <path d="M43 0 72 37 120 43 82 73 76 120 47 82 0 76 37 47Z"/>
+  </svg>
+  <svg viewBox="0 0 144 116" fill="none" stroke="#88E1C5" strokeWidth="18" strokeLinecap="round" strokeLinejoin="round">
+    <path d="m9 73 45-54 15 79 66-56"/>
+  </svg>
+  <svg viewBox="0 0 170 155" fill="none">
+    <g transform="rotate(19 85 77)">
+      <rect x="39" y="23" width="116" height="129" rx="18" fill="#CFBEFF"/>
+      <rect x="25" y="10" width="116" height="129" rx="18" fill="#EEE8FF" stroke="#AC95F5" strokeWidth="4"/>
+      <path d="M49 40h65M49 62h40" stroke="#C9B6FE" strokeWidth="10" strokeLinecap="round"/>
+    </g>
+  </svg>
 </div>;
 
 type RoomProps = { root: HTMLElement; mode: "tv" | "play" | "cast"; code?: string };
@@ -236,7 +245,7 @@ export function Room({ root, mode, code: initial }: RoomProps) {
     answer={choice => connection.current?.send({ type: "answer", game: room.game, index: room.index, choice })} />;
 
   return <>
-    {tv && sparks}
+    {margins}
     <main>{content}</main>
     {guest && room?.you && <GuestControls key={room.code + "-" + room.game} view={room} leave={leave} voting={pending?.type === "vote"}
       vote={vote => connection.current?.send({ type: "vote", game: room.game, ...vote })} />}
