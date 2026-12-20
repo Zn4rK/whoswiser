@@ -57,6 +57,14 @@ then run `sh scripts/render-game-art.sh`.
 Android uses OpenGL ES, iOS uses Metal and browsers use WebGL. Each client
 interpolates joint transforms from the same 32 meshes on the device.
 
+Both apps prefer 4× MSAA for animated models and cached icons, then try 2×.
+Metal resolves to transparent BGRA. Android selects a compatible EGL format
+for each surface. Without MSAA it can double both dimensions on views up to
+640 pixels per side. The compositor downsamples live models and the icon cache
+still stores 144 px images. Both platforms can fall back to native resolution.
+WebGL requests antialiasing and sizes the owl and props in physical pixels,
+capped at 1024 px for the owl and 384 px for props. Resizing preserves the pose.
+
 | Model | Joints | Motion |
 | --- | ---: | --- |
 | [Owl](brand/owl.bin) | 16 | Head, eyes, brows, lower bill, wings, bow and feet |

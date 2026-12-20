@@ -106,9 +106,8 @@ private class RigSession(val texture: SurfaceTexture, resources: Resources, mode
         loop.post {
             val renderer = RigGL()
             try {
-                renderer.attach(resources, texture)
+                renderer.attach(resources, texture, width, height)
                 renderer.bind(resources, model)
-                renderer.resize(width, height)
                 graphics = renderer
             } catch (e: Exception) {
                 Log.w("GameRig", "Using the still image for model $model", e)
@@ -291,8 +290,7 @@ internal object RigIcons {
                 // If this driver cannot allocate a pbuffer, avoid trying once
                 // per visible row. A future screen may retry a transient failure.
                 retryAt = SystemClock.elapsedRealtime() + 30_000L
-                it.attach(res, null)
-                it.resize(SIDE, SIDE)
+                it.attach(res, null, SIDE, SIDE)
                 retryAt = 0L
             }
             gl.bind(res, model)
@@ -308,6 +306,20 @@ internal object RigIcons {
     }
 }
 
+/** Prefer coverage samples over shading every fragment four times. Limit
+ * the fallback to small surfaces, including the shared icon pbuffer. */
+internal enum class RigSampling(val samples: Int) {
+    MSAA4(4), MSAA2(2), SUPERSAMPLE(0), NATIVE(0);
+
+    fun scale(width: Int, height: Int): Int =
+        if (this == SUPERSAMPLE && maxOf(width, height) <= 640) 2 else 1
+
+    companion object {
+        fun choose(width: Int, height: Int, open: (RigSampling) -> Boolean): RigSampling =
+            entries.first { (it != SUPERSAMPLE || it.scale(width, height) > 1) && open(it) }
+    }
+}
+
 private class RigGL {
     private var display = EGL_NO_DISPLAY
     private var context = EGL_NO_CONTEXT
@@ -316,20 +328,49 @@ private class RigGL {
     private var joints = 0
     private lateinit var pose: FloatArray
 
-    fun attach(res: Resources, texture: SurfaceTexture?) {
+    private var window: SurfaceTexture? = null
+    private lateinit var sampling: RigSampling
+    private var checkSize = false
+
+    // Choose separately for window and offscreen surfaces. A driver may
+    // advertise a format that it cannot use with a translucent TextureView.
+    private fun connect(mode: RigSampling, width: Int, height: Int): Boolean {
+        val request = mode.samples
+        val config = arrayOfNulls<EGLConfig>(1)
+        val count = IntArray(1)
+        val target = if (window == null) EGL_PBUFFER_BIT else EGL_WINDOW_BIT
+        val attributes = intArrayOf(EGL_SURFACE_TYPE,target,EGL_RENDERABLE_TYPE,EGL_OPENGL_ES2_BIT,
+            EGL_RED_SIZE,8,EGL_GREEN_SIZE,8,EGL_BLUE_SIZE,8,EGL_ALPHA_SIZE,8,EGL_DEPTH_SIZE,16,
+            EGL_SAMPLE_BUFFERS,if (request > 0) 1 else 0,EGL_SAMPLES,request,EGL_NONE)
+        if (!eglChooseConfig(display, attributes, 0, config, 0, 1, count, 0) || count[0] == 0) return false
+        val format = config[0] ?: return false
+        // EGL_SAMPLES is a minimum. Don't retry a rejected 4x format at 2x.
+        if (!eglGetConfigAttrib(display, format, EGL_SAMPLES, count, 0) || count[0] != request) return false
+        val factor = mode.scale(width, height)
+        context = eglCreateContext(display, format, EGL_NO_CONTEXT, intArrayOf(EGL_CONTEXT_CLIENT_VERSION,2,EGL_NONE), 0)
+        if (context == EGL_NO_CONTEXT) return false
+        surface = window?.let {
+            it.setDefaultBufferSize(width * factor, height * factor)
+            eglCreateWindowSurface(display, format, it, intArrayOf(EGL_NONE), 0)
+        } ?: eglCreatePbufferSurface(display, format,
+            intArrayOf(EGL_WIDTH, width * factor, EGL_HEIGHT, height * factor, EGL_NONE), 0)
+        if (surface != EGL_NO_SURFACE && eglMakeCurrent(display, surface, surface, context)) {
+            glGetIntegerv(GL_SAMPLES, count, 0)
+            if (count[0] >= request) return true
+        }
+        disconnect()
+        return false
+    }
+
+    fun attach(res: Resources, texture: SurfaceTexture?, width: Int, height: Int) {
         display = eglGetDisplay(EGL_DEFAULT_DISPLAY)
         check(eglInitialize(display, null, 0, null, 0))
-        val config = arrayOfNulls<EGLConfig>(1)
-        val target = if (texture == null) EGL_PBUFFER_BIT else EGL_WINDOW_BIT
-        val attributes = intArrayOf(EGL_SURFACE_TYPE,target,EGL_RENDERABLE_TYPE,EGL_OPENGL_ES2_BIT,
-            EGL_RED_SIZE,8,EGL_GREEN_SIZE,8,EGL_BLUE_SIZE,8,EGL_ALPHA_SIZE,8,EGL_DEPTH_SIZE,16,EGL_NONE)
-        check(eglChooseConfig(display, attributes, 0, config, 0, 1, IntArray(1), 0) && config[0] != null)
-        context = eglCreateContext(display, config[0], EGL_NO_CONTEXT, intArrayOf(EGL_CONTEXT_CLIENT_VERSION,2,EGL_NONE), 0)
-        surface = if (texture == null) eglCreatePbufferSurface(display, config[0],
-            intArrayOf(EGL_WIDTH, RigIcons.SIDE, EGL_HEIGHT, RigIcons.SIDE, EGL_NONE), 0)
-        else eglCreateWindowSurface(display, config[0], texture, intArrayOf(EGL_NONE), 0)
-        check(surface != EGL_NO_SURFACE && context != EGL_NO_CONTEXT)
-        check(eglMakeCurrent(display, surface, surface, context))
+        window = texture
+        sampling = RigSampling.choose(width, height) { connect(it, width, height) }
+        if (BuildConfig.DEBUG && Log.isLoggable("GameRig", Log.DEBUG)) {
+            Log.d("GameRig", "${if (texture == null) "Icon" else "View"} ${width}x$height $sampling")
+        }
+        updateViewport()
         val program = glCreateProgram()
         fun shader(type: Int, resource: Int) {
             val code = res.openRawResource(resource).use { it.readBytes().decodeToString() }
@@ -369,30 +410,59 @@ private class RigGL {
     }
 
     fun resize(width: Int, height: Int) {
-        val side = minOf(width, height)
-        glViewport((width-side)/2, (height-side)/2, side, side)
+        val factor = sampling.scale(width, height)
+        window?.setDefaultBufferSize(width * factor, height * factor)
+        updateViewport()
+        // The new buffer may not arrive until the first swap after a resize.
+        checkSize = true
+    }
+
+    private var viewportWidth = 0
+    private var viewportHeight = 0
+    private fun updateViewport(): Boolean {
+        val size = IntArray(2)
+        if (!eglQuerySurface(display, surface, EGL_WIDTH, size, 0) ||
+            !eglQuerySurface(display, surface, EGL_HEIGHT, size, 1)) return false
+        if (viewportWidth == size[0] && viewportHeight == size[1]) return false
+        viewportWidth = size[0]
+        viewportHeight = size[1]
+        val side = minOf(viewportWidth, viewportHeight)
+        glViewport((viewportWidth - side) / 2, (viewportHeight - side) / 2, side, side)
+        return true
     }
 
     fun draw(clip: Int, progress: Float, hat: String?): Boolean {
         render(clip, progress, hat)
-        return eglSwapBuffers(display, surface)
+        if (!eglSwapBuffers(display, surface)) return false
+        if (checkSize) {
+            checkSize = false
+            // Even a still pose must fill the replacement buffer before resting.
+            if (updateViewport()) {
+                render(clip, progress, hat)
+                return eglSwapBuffers(display, surface)
+            }
+        }
+        return true
     }
 
     // Allocate these only for the offscreen renderer. The same scratch space
     // handles the whole list and is released with the idle pbuffer.
-    private val rgba by lazy { ByteBuffer.allocateDirect(RigIcons.SIDE * RigIcons.SIDE * 4) }
-    private val rawImage by lazy { Bitmap.createBitmap(RigIcons.SIDE, RigIcons.SIDE, Bitmap.Config.ARGB_8888) }
+    private val iconSide get() = RigIcons.SIDE * sampling.scale(RigIcons.SIDE, RigIcons.SIDE)
+    private val rgba by lazy { ByteBuffer.allocateDirect(iconSide * iconSide * 4) }
+    private val rawImage by lazy { Bitmap.createBitmap(iconSide, iconSide, Bitmap.Config.ARGB_8888) }
 
     // Read back only on a cache miss. Live gestures always render straight to the display.
     fun restPose(): Bitmap {
-        val size = RigIcons.SIDE
+        val size = iconSide
         render(0, 1f, null)
         rgba.rewind()
         glReadPixels(0, 0, size, size, GL_RGBA, GL_UNSIGNED_BYTE, rgba)
         check(glGetError() == GL_NO_ERROR)
         rawImage.copyPixelsFromBuffer(rgba)
-        // GL's first scanline is the bottom edge.
-        return Bitmap.createBitmap(rawImage, 0, 0, size, size, Matrix().apply { setScale(1f, -1f) }, false)
+        // Resolve the fallback and flip GL's bottom-first scanlines in one pass.
+        val ratio = RigIcons.SIDE.toFloat() / size
+        val flip = Matrix().apply { setScale(ratio, -ratio) }
+        return Bitmap.createBitmap(rawImage, 0, 0, size, size, flip, ratio < 1f)
     }
 
     private fun render(clip: Int, progress: Float, hat: String?) {
@@ -403,11 +473,17 @@ private class RigGL {
         if (hat == "bloom") glDrawElements(GL_TRIANGLES, mesh.flower - mesh.crown, GL_UNSIGNED_SHORT, mesh.crown*2)
     }
 
-    fun close() {
-        if (display == EGL_NO_DISPLAY) return
+    private fun disconnect() {
         eglMakeCurrent(display, EGL_NO_SURFACE, EGL_NO_SURFACE, EGL_NO_CONTEXT)
         if (surface != EGL_NO_SURFACE) eglDestroySurface(display, surface)
         if (context != EGL_NO_CONTEXT) eglDestroyContext(display, context)
+        surface = EGL_NO_SURFACE
+        context = EGL_NO_CONTEXT
+    }
+
+    fun close() {
+        if (display == EGL_NO_DISPLAY) return
+        disconnect()
         eglReleaseThread()
         eglTerminate(display)
     }

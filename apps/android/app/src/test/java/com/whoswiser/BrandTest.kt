@@ -7,6 +7,24 @@ import org.junit.Assert.*
 import org.junit.Test
 
 class BrandTest {
+    @Test fun antiAliasingTriesMultisamplingBeforeIncreasingTheBufferSize() {
+        val attempts = mutableListOf<Int>()
+        val mode = RigSampling.choose(360, 360) { attempts.add(it.samples); it.samples == 2 }
+        assertEquals(listOf(4, 2), attempts)
+        assertEquals(1, mode.scale(360, 360))
+        assertEquals(RigSampling.MSAA4, RigSampling.choose(144, 144) { true })
+    }
+
+    @Test fun devicesWithoutMultisamplingSupersampleSmallViewsAndKeepTheIconCacheSize() {
+        val side = RigIcons.SIDE
+        val mode = RigSampling.choose(side, side) { it.samples == 0 }
+        assertEquals(2, mode.scale(side, side))
+        assertEquals(2, mode.scale(360, 400))
+        assertEquals(1, mode.scale(1080, 400))
+        assertEquals(RigSampling.NATIVE, RigSampling.choose(400, 1080) { it.samples == 0 })
+        assertEquals(RigSampling.NATIVE, RigSampling.choose(side, side) { it == RigSampling.NATIVE })
+    }
+
     @Test fun livePiecesMoveAndReturnToRestWithTheirOwnMatrixStride() {
         for (model in listOf("duel", "sofa", "trophy")) {
             val mesh = RigMesh(File("../../../brand/$model.bin").readBytes())

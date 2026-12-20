@@ -41,6 +41,14 @@ private final class RigPipeline {
     let queue: MTLCommandQueue
     let pipeline: MTLRenderPipelineState
     let depth: MTLDepthStencilState
+    let samples: Int
+
+    // Depth and unresolved poster samples never need to leave the GPU tile.
+    #if targetEnvironment(simulator) || targetEnvironment(macCatalyst)
+    static let transientStorage = MTLStorageMode.private
+    #else
+    static let transientStorage = MTLStorageMode.memoryless
+    #endif
 
     private init?() {
         guard let device = MTLCreateSystemDefaultDevice(), let queue = device.makeCommandQueue(),
@@ -55,10 +63,18 @@ private final class RigPipeline {
         let z = MTLDepthStencilDescriptor()
         z.depthCompareFunction = .less
         z.isDepthWriteEnabled = true
-        guard let pipeline = try? device.makeRenderPipelineState(descriptor: config),
-              let depth = device.makeDepthStencilState(descriptor: z) else { return nil }
-        self.pipeline = pipeline
+        guard let depth = device.makeDepthStencilState(descriptor: z) else { return nil }
         self.depth = depth
+        // Choose once so every live view and cached icon uses matching attachments.
+        for count in [4, 2, 1] where device.supportsTextureSampleCount(count) {
+            config.rasterSampleCount = count
+            if let pipeline = try? device.makeRenderPipelineState(descriptor: config) {
+                self.samples = count
+                self.pipeline = pipeline
+                return
+            }
+        }
+        return nil
     }
 }
 
@@ -135,24 +151,37 @@ private final class RigMesh: @unchecked Sendable {
         encoder.endEncoding()
     }
 
-    /// The shader writes opaque pixels into transparent BGRA, so the resulting
-    /// image already has premultiplied alpha. Only called on the serial poster queue.
+    /// Resolving opaque samples against transparent black yields premultiplied
+    /// BGRA. Only the single-sample result is read back on the serial poster queue.
     func restImage() -> UIImage? {
         let side = 160, stride = side * 4
-        func target(_ format: MTLPixelFormat, _ storage: MTLStorageMode) -> MTLTexture? {
+        let samples = renderer.samples
+        func target(_ format: MTLPixelFormat, _ storage: MTLStorageMode, count: Int = 1) -> MTLTexture? {
             let desc = MTLTextureDescriptor.texture2DDescriptor(pixelFormat: format, width: side, height: side,
                                                               mipmapped: false)
+            if count > 1 {
+                desc.textureType = .type2DMultisample
+                desc.sampleCount = count
+            }
             desc.usage = .renderTarget
             desc.storageMode = storage
             return renderer.device.makeTexture(descriptor: desc)
         }
-        guard let color = target(.bgra8Unorm, .shared), let depth = target(.depth32Float, .private),
+        guard let color = target(.bgra8Unorm, .shared),
+              let depth = target(.depth32Float, RigPipeline.transientStorage, count: samples),
               let commands = renderer.queue.makeCommandBuffer() else { return nil }
         let pass = MTLRenderPassDescriptor()
-        pass.colorAttachments[0].texture = color
+        if samples > 1 {
+            guard let msaa = target(.bgra8Unorm, RigPipeline.transientStorage, count: samples) else { return nil }
+            pass.colorAttachments[0].texture = msaa
+            pass.colorAttachments[0].resolveTexture = color
+            pass.colorAttachments[0].storeAction = .multisampleResolve
+        } else {
+            pass.colorAttachments[0].texture = color
+            pass.colorAttachments[0].storeAction = .store
+        }
         pass.colorAttachments[0].loadAction = .clear
         pass.colorAttachments[0].clearColor = MTLClearColorMake(0, 0, 0, 0)
-        pass.colorAttachments[0].storeAction = .store
         pass.depthAttachment.texture = depth
         pass.depthAttachment.loadAction = .clear
         pass.depthAttachment.clearDepth = 1
@@ -295,6 +324,9 @@ private final class RigCanvas: MTKView {
     private func render(_ mesh: RigMesh, clip: Int, progress: Double) {
         if self.mesh == nil {
             device = mesh.renderer.device
+            // MTKView resolves the multisampled color buffer into its drawable.
+            depthStencilStorageMode = RigPipeline.transientStorage
+            sampleCount = mesh.renderer.samples
             self.mesh = mesh
             joints = [Float](repeating: 0, count: mesh.poseSize)
         }
@@ -304,7 +336,10 @@ private final class RigCanvas: MTKView {
 
     private func playIfVisible() {
         stop()
-        guard window != nil, let next = performance, next.active else { return }
+        guard window != nil, let next = performance, next.active else {
+            releaseDrawables()
+            return
+        }
         animation = Task { [weak self, model] in
             guard let mesh = await RigMesh.load(model), !Task.isCancelled else { return }
             if let pose = self?.performance?.pose {
