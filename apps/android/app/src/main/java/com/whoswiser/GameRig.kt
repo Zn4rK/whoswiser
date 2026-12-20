@@ -1,5 +1,6 @@
 package com.whoswiser
 
+import android.animation.ValueAnimator
 import android.content.Context
 import android.content.res.Resources
 import android.graphics.SurfaceTexture
@@ -13,47 +14,70 @@ import android.util.Log
 import android.view.TextureView
 import java.nio.ByteBuffer
 import java.nio.ByteOrder
+import java.util.concurrent.ConcurrentHashMap
 
-/** The same OWL1 bind mesh and world transforms as Metal and WebGL. No image sequences. */
-private class OwlMesh(private val res: Resources) {
-    fun raw(id: Int) = res.openRawResource(id).use { it.readBytes() }
-    val vert = raw(R.raw.owl_vert).decodeToString()
-    val frag = raw(R.raw.owl_frag).decodeToString()
-    val bytes = ByteBuffer.wrap(raw(R.raw.owl_bin)).order(ByteOrder.LITTLE_ENDIAN)
+/** OWL1 contains one bind mesh and a variable number of joint matrices per pose.
+ * The owl has optional index ranges for accessories. The other models use one range. */
+internal class RigMesh(data: ByteArray) {
+    val bytes = ByteBuffer.wrap(data).order(ByteOrder.LITTLE_ENDIAN)
     val vertexSize = bytes.getInt(4) * 48
     val body = bytes.getInt(8)
     val crown = bytes.getInt(12)
     val flower = bytes.getInt(16)
-    val poses = FloatArray(252 * 256)
+    val bones = bytes.getInt(20)
+    private val frames = bytes.getInt(24)
+    private val length = bytes.getInt(28)
+    private val stride = bones * 16
+    private val poses: FloatArray
     init {
-        check(bytes.getInt(0) == 0x314c574f && bytes.getInt(20) == 16 && bytes.getInt(24) == 252)
-        bytes.position(32 + vertexSize + (flower * 2 + 3 and -4))
+        require(bytes.getInt(0) == 0x314c574f && bytes.getInt(4) in 1..65535)
+        require(bones in 1..16 && length == 36 && frames in setOf(36, 252))
+        require(body > 0 && body <= crown && crown <= flower)
+        val offset = 32 + vertexSize + ((flower * 2L + 3) and -4L)
+        require(offset + frames * stride * 4 == data.size.toLong())
+        poses = FloatArray(frames * stride)
+        bytes.position(offset.toInt())
         bytes.asFloatBuffer().get(poses)
     }
+
+    fun interpolate(clip: Int, progress: Float, out: FloatArray) {
+        val frame = progress.coerceIn(0f, 1f) * (length - 1)
+        val index = frame.toInt()
+        val a = (clip * length + index) * stride
+        val b = if (index == length - 1) a else a + stride
+        val t = frame - index
+        for (i in 0 until stride) out[i] = poses[a + i] * (1f - t) + poses[b + i] * t
+    }
+
     companion object {
-        @Volatile private var shared: OwlMesh? = null
-        fun get(res: Resources) = shared ?: synchronized(this) { shared ?: OwlMesh(res).also { shared = it } }
+        private val meshes = ConcurrentHashMap<Int, RigMesh>()
+        fun get(res: Resources, model: Int) = meshes.computeIfAbsent(model) {
+            RigMesh(res.openRawResource(it).use { stream -> stream.readBytes() })
+        }
     }
 }
 
-private data class Gesture(val clip: Int, val repeat: Int, val hat: String?, val idle: Boolean, val reduced: Boolean)
+internal data class RigAnimation(
+    val clip: Int = 0, val trigger: Int = 0, val hat: String? = null,
+    val idle: Boolean = false, val reduced: Boolean = false, val pieceDelayMs: Long? = null,
+)
 
 /** An EGL context and its texture belong to one worker, even during rapid detach/reattach. */
-private class OwlSession(val texture: SurfaceTexture, resources: Resources, width: Int, height: Int) {
-    private val worker = HandlerThread("Owl").apply { start() }
+private class RigSession(val texture: SurfaceTexture, resources: Resources, model: Int, width: Int, height: Int) {
+    private val worker = HandlerThread("GameRig").apply { start() }
     private val loop = Handler(worker.looper)
-    private var graphics: OwlGL? = null // Only accessed on this worker.
+    private var graphics: RigGL? = null // Only accessed on this worker.
     @Volatile private var generation = 0L
 
     init {
         loop.post {
-            val renderer = OwlGL()
+            val renderer = RigGL()
             try {
-                renderer.attach(texture, resources)
+                renderer.attach(texture, resources, model)
                 renderer.resize(width, height)
                 graphics = renderer
-            } catch (e: RuntimeException) {
-                Log.w("Owl", "Using the still mascot", e)
+            } catch (e: Exception) {
+                Log.w("GameRig", "Using the still image for model $model", e)
                 renderer.close()
             }
         }
@@ -77,23 +101,38 @@ private class OwlSession(val texture: SurfaceTexture, resources: Resources, widt
         if (generation == ticket) loop.postAtTime(frame, this, at)
     }
 
-    fun play(spec: Gesture?) {
+    fun play(spec: RigAnimation?) {
         val ticket = stop()
         if (spec == null) return
         var clip = spec.clip
         var began = 0L
+        var waiting = spec.pieceDelayMs
         val task = object : Runnable {
             override fun run() {
                 if (ticket != generation) return
                 val device = graphics ?: return
                 val now = SystemClock.uptimeMillis()
+                // Show the actual rest pose while waiting for this piece's turn.
+                // No drawing or decoding occurs between gestures.
+                val reduced = spec.reduced || !ValueAnimator.areAnimatorsEnabled()
+                if (waiting != null || reduced) {
+                    if (!device.draw(clip, 1f, spec.hat) || reduced) return
+                    waiting?.let { schedule(this, ticket, now + it) }
+                    waiting = null
+                    return
+                }
                 if (began == 0L) began = now
-                val length = when (clip) { 3 -> 2450; 6 -> 3500; 4,5 -> 1450; else -> 1870 }
-                val t = if (spec.reduced) 1f else ((now - began) / length.toFloat()).coerceIn(0f,1f)
+                val length = if (spec.pieceDelayMs != null) 1500 else when (clip) {
+                    3 -> 2450
+                    6 -> 3500
+                    4, 5 -> 1450
+                    else -> 1870
+                }
+                val t = ((now - began) / length.toFloat()).coerceIn(0f,1f)
                 if (!device.draw(clip, t, spec.hat)) return
                 val delay = when {
-                    spec.reduced -> return
                     t < 1f -> 33L
+                    spec.pieceDelayMs != null -> { began = 0; 7000L }
                     spec.idle && clip < 2 -> { clip = 2; began = 0; 4400L }
                     spec.idle && clip == 2 -> { clip = 3; began = 0; 14000L }
                     else -> return
@@ -120,11 +159,11 @@ private class OwlSession(val texture: SurfaceTexture, resources: Resources, widt
     }
 }
 
-internal class OwlSurface(context: Context, private val ready: (Boolean) -> Unit) :
+internal class RigSurface(context: Context, private val model: Int, private val ready: (Boolean) -> Unit) :
     TextureView(context), TextureView.SurfaceTextureListener {
-    private var session: OwlSession? = null
+    private var session: RigSession? = null
     private var announced = false
-    private var current: Gesture? = null
+    private var current: RigAnimation? = null
 
     init {
         isOpaque = false
@@ -132,15 +171,14 @@ internal class OwlSurface(context: Context, private val ready: (Boolean) -> Unit
         importantForAccessibility = IMPORTANT_FOR_ACCESSIBILITY_NO
     }
 
-    fun show(clip: Int, trigger: Int, accessory: String?, idle: Boolean, reduced: Boolean, active: Boolean) {
-        val next = if (active) Gesture(clip, trigger, accessory, idle, reduced) else null
+    fun show(next: RigAnimation?) {
         if (next == current) return
         current = next
         session?.play(next)
     }
 
     override fun onSurfaceTextureAvailable(texture: SurfaceTexture, width: Int, height: Int) {
-        session = OwlSession(texture, resources, width, height).also { it.play(current) }
+        session = RigSession(texture, resources, model, width, height).also { it.play(current) }
     }
 
     override fun onSurfaceTextureSizeChanged(texture: SurfaceTexture, width: Int, height: Int) {
@@ -163,16 +201,17 @@ internal class OwlSurface(context: Context, private val ready: (Boolean) -> Unit
     }
 }
 
-private class OwlGL {
+private class RigGL {
     private var display = EGL_NO_DISPLAY
     private var context = EGL_NO_CONTEXT
     private var surface = EGL_NO_SURFACE
-    private lateinit var mesh: OwlMesh
+    private lateinit var mesh: RigMesh
     private var joints = 0
-    private val pose = FloatArray(256)
+    private lateinit var pose: FloatArray
 
-    fun attach(texture: SurfaceTexture, res: Resources) {
-        mesh = OwlMesh.get(res)
+    fun attach(texture: SurfaceTexture, res: Resources, model: Int) {
+        mesh = RigMesh.get(res, model)
+        pose = FloatArray(mesh.bones * 16)
         display = eglGetDisplay(EGL_DEFAULT_DISPLAY)
         check(eglInitialize(display, null, 0, null, 0))
         val config = arrayOfNulls<EGLConfig>(1)
@@ -183,15 +222,16 @@ private class OwlGL {
         surface = eglCreateWindowSurface(display, config[0], texture, intArrayOf(EGL_NONE), 0)
         check(eglMakeCurrent(display, surface, surface, context))
         val program = glCreateProgram()
-        fun shader(type: Int, code: String) {
+        fun shader(type: Int, resource: Int) {
+            val code = res.openRawResource(resource).use { it.readBytes().decodeToString() }
             val part = glCreateShader(type)
             glShaderSource(part, code)
             glCompileShader(part)
             glAttachShader(program, part)
             glDeleteShader(part)
         }
-        shader(GL_VERTEX_SHADER, mesh.vert)
-        shader(GL_FRAGMENT_SHADER, mesh.frag)
+        shader(GL_VERTEX_SHADER, R.raw.owl_vert)
+        shader(GL_FRAGMENT_SHADER, R.raw.owl_frag)
         glLinkProgram(program)
         val status = IntArray(1)
         glGetProgramiv(program, GL_LINK_STATUS, status, 0)
@@ -220,12 +260,8 @@ private class OwlGL {
     }
 
     fun draw(clip: Int, progress: Float, hat: String?): Boolean {
-        val frame = progress * 35
-        val a = (clip * 36 + frame.toInt()) * 256
-        val b = if (frame >= 35) a else a+256
-        val t = frame - frame.toInt()
-        for (i in pose.indices) pose[i] = mesh.poses[a+i]*(1-t) + mesh.poses[b+i]*t
-        glUniformMatrix4fv(joints, 16, false, pose, 0)
+        mesh.interpolate(clip, progress, pose)
+        glUniformMatrix4fv(joints, mesh.bones, false, pose, 0)
         glClear(GL_COLOR_BUFFER_BIT or GL_DEPTH_BUFFER_BIT)
         glDrawElements(GL_TRIANGLES, if (hat == "crown") mesh.crown else mesh.body, GL_UNSIGNED_SHORT, 0)
         if (hat == "bloom") glDrawElements(GL_TRIANGLES, mesh.flower - mesh.crown, GL_UNSIGNED_SHORT, mesh.crown*2)

@@ -1,5 +1,4 @@
 import SwiftUI
-import ImageIO
 
 /// Spacing follows the same rhythm as Android. Keep page, card and section
 /// separate so one can change without altering the others.
@@ -284,13 +283,11 @@ enum GameIcon: String {
         }
     }
 
-    @ViewBuilder func art(_ size: CGFloat) -> some View {
+    @ViewBuilder func art(_ size: CGFloat, delay: Double? = nil) -> some View {
         if let image {
             Group {
-                if (self == .sofa || self == .duel || self == .trophy) && size >= 50 {
-                    // Let the owl finish greeting before the two home tiles take turns.
-                    let delay = self == .trophy ? 0.15 : size < 90 ? 0.5 : self == .sofa ? 1.65 : 3.35
-                    AnimatedPiece(still: image, sheet: "motion_" + rawValue, delay: delay)
+                if size >= 50, let model = RigModel(rawValue: rawValue) {
+                    AnimatedPiece(model: model, still: image, delay: delay ?? (self == .trophy ? 0.15 : 0.5))
                 } else {
                     Image(uiImage: image).resizable().scaledToFit()
                 }
@@ -638,65 +635,6 @@ struct RetryView: View {
             Text("Kunde inte hämta spelet").font(.heading(17))
             Button { Task { await action() } } label: { ActionLabel("Försök igen", "arrow.clockwise") }
         }.frame(maxWidth: .infinity).padding(Space.card)
-    }
-}
-
-private struct AnimatedPiece: View {
-    let still: UIImage
-    let sheet: String
-    let delay: Double
-    @Environment(\.scenePhase) private var phase
-    @Environment(\.accessibilityReduceMotion) private var reduced
-    @State private var frame: UIImage?
-
-    var body: some View {
-        Image(uiImage: frame ?? still).resizable().scaledToFit()
-            .task(id: phase == .active && !reduced) {
-                frame = nil
-                guard phase == .active, !reduced else { return }
-                do {
-                    try await Task.sleep(for: .seconds(delay))
-                    while !Task.isCancelled {
-                        await SpriteSheet.play(sheet, size: 192, fps: 24) { frame = $0 }
-                        if Task.isCancelled { return }
-                        frame = nil
-                        try await Task.sleep(for: .seconds(7))
-                    }
-                } catch { return }
-            }
-            .onDisappear { frame = nil }
-    }
-}
-
-@MainActor private enum SpriteSheet {
-    // Drop the decoded sheet between gestures, including when leaving the app.
-    static func play(_ resource: String, size: Int, fps: Double, halfSize: Bool = false, show: (UIImage) -> Void) async {
-        guard let url = Bundle.main.url(forResource: resource, withExtension: "webp"),
-              let sheet = await decode(url, extent: 6 * size, halfSize: halfSize), !Task.isCancelled else { return }
-        let side = sheet.width / 6
-        let start = ContinuousClock.now
-        for index in 0..<36 {
-            let rect = CGRect(x: (index % 6) * side, y: (index / 6) * side, width: side, height: side)
-            guard !Task.isCancelled, let cell = sheet.cropping(to: rect) else { return }
-            show(UIImage(cgImage: cell))
-            let end = start.advanced(by: .seconds(Double(index + 1) / fps))
-            do { try await Task.sleep(until: end, clock: .continuous) }
-            catch { return }
-        }
-    }
-
-    private nonisolated static func decode(_ url: URL, extent: Int, halfSize: Bool) async -> CGImage? {
-        guard let source = CGImageSourceCreateWithURL(url as CFURL, nil) else { return nil }
-        // A 160px frame covers even a 3x verdict sticker at a quarter of the sheet memory.
-        if halfSize, let thumb = CGImageSourceCreateThumbnailAtIndex(source, 0, [
-            kCGImageSourceCreateThumbnailFromImageAlways: true,
-            kCGImageSourceThumbnailMaxPixelSize: extent / 2,
-            kCGImageSourceShouldCacheImmediately: true
-        ] as CFDictionary), thumb.width == extent / 2, thumb.height == extent / 2 { return thumb }
-        guard let image = CGImageSourceCreateImageAtIndex(source, 0,
-                  [kCGImageSourceShouldCacheImmediately: true] as CFDictionary),
-              image.width == extent, image.height == extent else { return nil }
-        return image
     }
 }
 

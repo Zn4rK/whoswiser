@@ -321,7 +321,7 @@ private fun MultiplayerMode(
             Image(painterResource(scene), null, Modifier.fillMaxSize())
             val sofa = art == R.drawable.sofa
             GameArt(art, (side * (if (sofa) .76f else .82f)).value.toInt(),
-                Modifier.offset(y = side * (if (sofa) .07f else -.02f)))
+                Modifier.offset(y = side * (if (sofa) .07f else -.02f)), delayMs = if (sofa) 1650L else 3350L)
         }
     }
     @Composable fun caption(modifier: Modifier) {

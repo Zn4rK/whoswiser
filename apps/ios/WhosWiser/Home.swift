@@ -422,7 +422,9 @@ private struct MultiplayerMode: View {
                     ZStack {
                         Image(sofa ? "scene-sofa" : "scene-duel").resizable()
                             .frame(width: side, height: side)
-                        (sofa ? GameIcon.sofa : .duel).art(side * (sofa ? 0.76 : 0.82))
+                        // Keep the tiles staggered even when both illustrations shrink on a small phone.
+                        (sofa ? GameIcon.sofa : .duel)
+                            .art(side * (sofa ? 0.76 : 0.82), delay: sofa ? 1.65 : 3.35)
                             .offset(y: side * (sofa ? 0.07 : -0.02))
                     }.frame(maxHeight: .infinity).accessibilityHidden(true)
                     VStack(alignment: .leading, spacing: Space.detail) {

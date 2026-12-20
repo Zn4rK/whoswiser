@@ -100,23 +100,20 @@ internal fun Modifier.surfaceFace(color: Color, shape: Shape, stroke: BorderStro
     }.clip(shape).background(color).border(stroke, shape)
 
 @Composable
-internal fun GameArt(art: Int, size: Int, modifier: Modifier = Modifier) {
-    val clip = when (art) {
-        R.drawable.duel -> R.drawable.motion_duel
-        R.drawable.sofa -> R.drawable.motion_sofa
-        R.drawable.trophy -> R.drawable.motion_trophy
+internal fun GameArt(
+    art: Int, size: Int, modifier: Modifier = Modifier,
+    delayMs: Long = if (art == R.drawable.trophy) 150L else 500L,
+) {
+    val model = when (art) {
+        R.drawable.duel -> R.raw.duel_bin
+        R.drawable.sofa -> R.raw.sofa_bin
+        R.drawable.trophy -> R.raw.trophy_bin
         else -> null
     }
-    if (clip == null || size < 50 || !ValueAnimator.areAnimatorsEnabled()) {
+    if (model == null || size < 50 || !ValueAnimator.areAnimatorsEnabled()) {
         Image(painterResource(art), null, modifier.size(size.dp))
     } else {
-        val delay = when {
-            art == R.drawable.trophy -> 150L
-            size < 90 -> 500L
-            art == R.drawable.sofa -> 1650L
-            else -> 3350L
-        }
-        Piece(art, clip, delay, modifier.size(size.dp))
+        RigArt(art, model, RigAnimation(pieceDelayMs = delayMs), modifier.size(size.dp))
     }
 }
 

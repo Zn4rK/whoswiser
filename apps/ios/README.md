@@ -47,7 +47,9 @@ På startsidan öppnar **Mot alla** listan med ämnen. Under ugglan delar **Soff
 
 Appen innehåller [Familjen Grotesk](../../brand/familjen_grotesk.ttf) och [licensen](../../brand/familjen_ofl.txt). `Typography.swift` använder vikt 400 för brödtext, chatt och metadata, 500 för svar, etiketter och kategorinamn, 625 för frågor och 700 för rubriker, poäng och primära knappar. `TypographyTests` kontrollerar att rollerna får rätt vikt från fontfilen. På telefon visas frågor i 22–24 punkter och svar i 17–18 punkter. Den speglade vyn anpassar storlekarna efter skärmytan. Apple och Google har egna inloggningsknappar.
 
-Ugglan animeras direkt i appen. `OwlRig.swift` och `Owl.metal` använder Metal för att rita samma 3D-modell som på webben. Tryck på ugglan för att få den att snurra. Efter en stund somnar den. Den reagerar på svar och påminner om tiden när fem sekunder återstår. Vid minskad rörelse visas en stilla uggla. [Guiden till spelgrafiken](../../README.md#game-art-and-animation) beskriver hur modellen byggs. Soffkudden, handskarna och pokalen har kvar sina korta bildserier.
+Ugglan, soffan, handskarna och pokalen animeras i realtid. `OwlRig.swift` och `Owl.metal` använder Metal för att rita samma 3D-modeller som på Android och webben. Telefonen och AirPlay delar modellernas data. På startsidan studsar soffkudden och sedan möts handskarna. Varje rörelse tar 1,5 sekunder. Mellan rörelserna vilar renderingen. Små ikoner under 50 punkter visas som stillbilder.
+
+Tryck på ugglan för att få den att snurra. Efter en stund somnar den. Den reagerar på svar och påminner om tiden när fem sekunder återstår. Med **Minska rörelse** visas alla fyra figurer stilla. [Guiden till spelgrafiken](../../README.md#game-art-and-animation) beskriver hur modellerna byggs.
 
 På startsidan finns **Dagens utmaning** med tio gemensamma frågor varje dag. Under **Profil → Min samling** kan du välja avatar och låsa upp en blomma efter fem rätt och en krona efter tjugo rätt i Mot alla och dueller. Dina val sparas på enheten per profil.
 

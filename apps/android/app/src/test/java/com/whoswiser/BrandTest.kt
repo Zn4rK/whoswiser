@@ -7,6 +7,32 @@ import org.junit.Assert.*
 import org.junit.Test
 
 class BrandTest {
+    @Test fun livePiecesMoveAndReturnToRestWithTheirOwnMatrixStride() {
+        for (model in listOf("duel", "sofa", "trophy")) {
+            val mesh = RigMesh(File("../../../brand/$model.bin").readBytes())
+            fun pose(t: Float) = FloatArray(mesh.bones * 16).also { mesh.interpolate(0, t, it) }
+            val start = pose(0f)
+            assertArrayEquals(model, start, pose(1f), .00001f)
+            val mid = pose(.5f)
+            assertTrue(model, mid.indices.any { kotlin.math.abs(mid[it] - start[it]) > .01f })
+            val before = pose(17f / 35f)
+            val after = pose(18f / 35f)
+            val expected = FloatArray(mid.size) { (before[it] + after[it]) / 2f }
+            assertArrayEquals(model, expected, mid, .00001f)
+        }
+    }
+
+    @Test fun owlKeepsAllSevenGesturesAndSeparateAccessoryRanges() {
+        val mesh = RigMesh(File("../../../brand/owl.bin").readBytes())
+        assertTrue(mesh.body < mesh.crown && mesh.crown < mesh.flower)
+        val pose = FloatArray(mesh.bones * 16)
+        for (clip in 0..6) {
+            pose.fill(Float.NaN)
+            mesh.interpolate(clip, 1f, pose)
+            assertTrue(pose.all { it.isFinite() })
+        }
+    }
+
     @Test fun allTopicsHaveDistinctIcons() {
         val categories = Json.parseToJsonElement(File("../../../questions/taxonomy.json").readText())
             .jsonObject.getValue("categories").jsonArray.map { it.jsonObject.getValue("sv").jsonPrimitive.content }

@@ -14,12 +14,12 @@ require(castId.isEmpty() || castId.matches(Regex("[0-9A-Fa-f]{8}")))
 val prepareBrand = tasks.register<Sync>("prepareBrand") {
     from(rootProject.file("../../brand")) {
         include("owl.png", "wordmark.png", "play-sofa.webp", "play-trophy.webp", "play-duel.webp", "friends.png", "code.png",
-            "google.png", "apple.png", "motion_*.webp")
+            "google.png", "apple.png")
         rename { it.removePrefix("play-") }
         into("drawable-nodpi")
     }
     from(rootProject.file("../../brand")) {
-        include("owl.bin", "owl.vert", "owl.frag")
+        include("owl.bin", "duel.bin", "sofa.bin", "trophy.bin", "owl.vert", "owl.frag")
         rename { it.replace(".", "_") }
         into("raw")
     }
@@ -38,8 +38,8 @@ android {
         applicationId = "com.whoswiser"
         minSdk = 26
         targetSdk = 35
-        versionCode = 27
-        versionName = "0.8.0"
+        versionCode = 28
+        versionName = "0.8.1"
         buildConfigField("String", "ORIGIN", "\"$origin\"")
         buildConfigField("String", "CAST_ID", "\"$castId\"")
     }

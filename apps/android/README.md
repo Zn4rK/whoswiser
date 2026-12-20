@@ -52,7 +52,9 @@ På startsidan öppnar **Mot alla** listan med ämnen. Under ugglan delar **Soff
 
 `QuizType` i `Typography.kt` använder Familjen Grotesk för hela spelet. Vikten är 400 för brödtext och chatt, 500 för svar, etiketter och kategorinamn, 600 för ämnen och knappar, 625 för frågor och 700 för rubriker och stora siffror. På mobilen är frågan 22–24 sp och svaren 18 sp. I helskärm används samma roller med storlek anpassad för tv. Apple och Google har egna knappstilar.
 
-Ugglan animeras direkt i appen. `OwlRig.kt` använder OpenGL ES för att rita samma 3D-modell som på webben. Tryck på ugglan för att få den att snurra. Efter en stund somnar den. Den reagerar på svar och påminner om tiden när fem sekunder återstår. Vid minskad rörelse visas en stilla uggla. [Guiden till spelgrafiken](../../README.md#game-art-and-animation) beskriver hur modellen byggs. Soffkudden, handskarna och pokalen har kvar sina korta bildserier.
+`GameRig.kt` använder OpenGL ES för att animera ugglan, soffan, handskarna och pokalen med samma 3D-modeller som i iOS och på webben. På startsidan rör sig figurerna i tur och ordning. Tryck på ugglan för att få den att snurra. Efter en stund somnar den. Den reagerar på svar och påminner om tiden när fem sekunder återstår.
+
+Mellan rörelserna behåller figurerna sin viloposition. Animationerna pausas när de rullas ut ur bild eller appen hamnar i bakgrunden. Vid minskad rörelse står figurerna stilla. Ikoner för spelval som är mindre än 50 dp använder en stillbild. [Guiden till spelgrafiken](../../README.md#game-art-and-animation) beskriver hur modellerna byggs.
 
 På startsidan finns **Dagens utmaning** med tio gemensamma frågor varje dag. Under **Profil → Min samling** kan du välja avatar och låsa upp en blomma efter fem rätt och en krona efter tjugo rätt i Mot alla och dueller. Dina val sparas på enheten per profil.
 

@@ -1,7 +1,6 @@
 package com.whoswiser
 
 import android.animation.ValueAnimator
-import android.graphics.BitmapFactory
 import androidx.compose.animation.core.*
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
@@ -18,25 +17,20 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.*
 import androidx.compose.ui.graphics.drawscope.rotate
 import androidx.compose.ui.graphics.drawscope.translate
-import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.layout.boundsInWindow
+import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.Dp
-import androidx.compose.ui.unit.IntOffset
-import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.viewinterop.AndroidView
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.repeatOnLifecycle
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.withContext
-import kotlinx.coroutines.delay
-import kotlinx.coroutines.isActive
 import kotlin.math.PI
 import kotlin.math.cos
-import kotlin.math.roundToInt
 import kotlin.math.sin
 
 /** Local screen mirroring only. The brushes are cached, and only the background
@@ -118,42 +112,27 @@ internal fun Modifier.answerMotion(mark: AnswerMark): Modifier {
     }
 }
 
+/** The poster covers startup or a failed EGL context. The surface never owns the card's tap. */
 @Composable
-private fun Frames(still: Int, sheet: ImageBitmap?, frame: Int, modifier: Modifier) {
-    if (sheet == null) Image(painterResource(still), null, modifier)
-    else Canvas(modifier) {
-        val cell = sheet.width / 6
-        drawImage(sheet, srcOffset = IntOffset(frame % 6 * cell, frame / 6 * cell),
-            srcSize = IntSize(cell, cell), dstSize = IntSize(size.width.roundToInt(), size.height.roundToInt()))
-    }
-}
-
-@Composable
-internal fun Piece(art: Int, clip: Int, stagger: Long, modifier: Modifier) {
-    val resources = LocalContext.current.resources
+internal fun RigArt(still: Int, model: Int, animation: RigAnimation, modifier: Modifier) = key(model) {
     val owner = LocalLifecycleOwner.current
-    var sheet by remember(clip) { mutableStateOf<ImageBitmap?>(null) }
-    var frame by remember(clip) { mutableIntStateOf(0) }
-    LaunchedEffect(owner, clip) {
+    var active by remember(owner) { mutableStateOf(false) }
+    var visible by remember { mutableStateOf(false) }
+    var ready by remember { mutableStateOf(false) }
+    LaunchedEffect(owner) {
         owner.lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
-            delay(stagger)
-            while (isActive && ValueAnimator.areAnimatorsEnabled()) {
-                try {
-                    sheet = withContext(Dispatchers.IO) {
-                        BitmapFactory.decodeResource(resources, clip)?.asImageBitmap()?.apply { prepareToDraw() }
-                    } ?: break
-                    animate(0f, 36f, animationSpec = tween(1500, easing = LinearEasing)) { n, _ ->
-                        frame = n.toInt().coerceAtMost(35)
-                    }
-                } finally {
-                    sheet = null
-                    frame = 0
-                }
-                delay(7000)
-            }
+            active = true
+            try { kotlinx.coroutines.awaitCancellation() } finally { active = false }
         }
     }
-    Frames(art, sheet, frame, modifier)
+    Box(modifier.onGloballyPositioned { visible = !it.boundsInWindow().isEmpty }) {
+        if (!ready) Image(painterResource(still), null, Modifier.fillMaxSize())
+        AndroidView(
+            factory = { RigSurface(it, model) { shown -> ready = shown } },
+            modifier = Modifier.fillMaxSize(),
+            update = { it.show(if (active && visible) animation else null) },
+        )
+    }
 }
 
 // Scoped to personal screens so a public presentation has its own neutral mascot.
@@ -165,17 +144,8 @@ internal fun Owl(
     side: Dp, modifier: Modifier = Modifier, interactive: Boolean = false, reaction: AnswerMark? = null,
     accessory: String? = LocalOwlAccessory.current, mood: String? = null,
 ) {
-    val owner = LocalLifecycleOwner.current
     val enabled = ValueAnimator.areAnimatorsEnabled()
-    var active by remember(owner) { mutableStateOf(false) }
-    LaunchedEffect(owner) {
-        owner.lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
-            active = true
-            try { kotlinx.coroutines.awaitCancellation() } finally { active = false }
-        }
-    }
     var turn by remember { mutableIntStateOf(0) }
-    var ready by remember { mutableStateOf(false) }
     val pose = when {
         !enabled -> 0
         mood == "cheer" -> 4
@@ -189,11 +159,10 @@ internal fun Owl(
         role = Role.Button, onClickLabel = "Snurra", onClick = { turn++ },
     ).semantics { contentDescription = "Ugglan" } else Modifier
     Box(modifier.size(side).then(tap), contentAlignment = Alignment.Center) {
-        if (!ready) Image(painterResource(R.drawable.owl), null, Modifier.fillMaxSize(.93f))
-        androidx.compose.ui.viewinterop.AndroidView(
-            factory = { OwlSurface(it) { shown -> ready = shown } },
-            modifier = Modifier.fillMaxSize(.93f),
-            update = { it.show(pose, turn, accessory, interactive, !enabled, active) },
+        RigArt(
+            R.drawable.owl, R.raw.owl_bin,
+            RigAnimation(clip = pose, trigger = turn, hat = accessory, idle = interactive, reduced = !enabled),
+            Modifier.fillMaxSize(.93f),
         )
         if (interactive) {
             Symbol(Emblem.Spark, 22, Color(0xFFF88432), Modifier.align(Alignment.TopStart)
