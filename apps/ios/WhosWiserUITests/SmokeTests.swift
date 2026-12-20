@@ -25,6 +25,14 @@ final class SmokeTests: XCTestCase {
         func choiceLabel(_ index: Int) -> String {
             app.buttons["room-answer-\(index)"].firstMatch.label
         }
+        func readyRoomTopic() -> String {
+            // Answers enter the accessibility tree only when the server clock opens.
+            _ = button("room-answer-3")
+            let title = app.descendants(matching: .any)["play-topic"].firstMatch
+            XCTAssertTrue(title.waitForExistence(timeout: 3))
+            XCTAssertFalse(title.label.isEmpty)
+            return title.label
+        }
         let guestButton = button("play-guest")
         capture("Inloggning")
         guestButton.tap()
@@ -186,6 +194,8 @@ final class SmokeTests: XCTestCase {
         let progress = app.staticTexts["room-progress"]
         XCTAssertTrue(progress.waitForExistence(timeout: 8))
         XCTAssertTrue(progress.label.hasPrefix("Fråga 1 av 2"))
+        let mirroredTopic = readyRoomTopic()
+        for i in 0..<4 { XCTAssertTrue(button("room-answer-\(i)").isHittable) }
         let roomCategory = app.staticTexts["room-category"].firstMatch
         XCTAssertEqual(roomCategory.label, votedSubject)
         capture("Soffquizfråga")
@@ -204,12 +214,14 @@ final class SmokeTests: XCTestCase {
         let enabled = XCTNSPredicateExpectation(predicate: NSPredicate(format: "enabled == true"), object: next)
         await fulfillment(of: [enabled], timeout: 6)
         XCTAssertEqual(roomCategory.label, votedSubject)
+        XCTAssertEqual(topic.label, mirroredTopic)
         XCTAssertTrue(choiceLabel(0).contains("Mira (du)"))
         XCTAssertTrue(choiceLabel(1).contains("Nils · Leo"))
         capture("Soffquizfacit")
         button("room-review").tap()
         XCTAssertTrue(app.staticTexts["room-correct-count"].waitForExistence(timeout: 4))
         XCTAssertEqual(roomCategory.label, votedSubject)
+        XCTAssertEqual(topic.label, mirroredTopic)
         capture("Alla svar på tv")
         next.tap()
         let advanced = XCTNSPredicateExpectation(predicate: NSPredicate(format: "label BEGINSWITH 'Fråga 2 '"), object: progress)
@@ -264,6 +276,7 @@ final class SmokeTests: XCTestCase {
         button("room-next").tap()
         XCTAssertTrue(progress.waitForExistence(timeout: 5))
         XCTAssertTrue(progress.label.hasPrefix("Fråga 1 av 5"))
+        let hostTopic = readyRoomTopic()
         let mixedSubject = roomCategory.label
         XCTAssertNotEqual(mixedSubject, "Blandat")
         button("room-answer-1").tap()
@@ -272,6 +285,7 @@ final class SmokeTests: XCTestCase {
         XCTAssertEqual(questionCategory, mixedSubject)
         XCTAssertTrue(app.staticTexts["room-correct-count"].waitForExistence(timeout: 5))
         XCTAssertEqual(roomCategory.label, mixedSubject)
+        XCTAssertEqual(topic.label, hostTopic)
 
         // Dismissing the warning keeps the result. Confirming in full screen
         // keeps the same room and removes any pending answer from the last game.
@@ -298,10 +312,12 @@ final class SmokeTests: XCTestCase {
         await checkParticipation("0")
         button("room-next").tap()
         XCTAssertTrue(progress.waitForExistence(timeout: 5))
+        let nonPlayerTopic = readyRoomTopic()
         XCTAssertFalse(app.buttons["room-answer-0"].firstMatch.isEnabled)
         XCTAssertTrue(removeGuest.exists)
         try await guest("answer", ["game": 3, "index": 0, "choice": 3])
         XCTAssertTrue(app.staticTexts["room-correct-count"].waitForExistence(timeout: 5))
+        XCTAssertEqual(topic.label, nonPlayerTopic)
         XCTAssertTrue(choiceLabel(3).contains("Nils"))
         capture("Spelledarens facit")
         let advance = XCTNSPredicateExpectation(predicate: NSPredicate(format: "enabled == true"), object: next)

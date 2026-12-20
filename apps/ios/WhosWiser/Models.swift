@@ -44,6 +44,7 @@ struct Duel: Decodable, Identifiable {
     let categoryChoices: [String]
     let deadline: Double?
     let rematchId: String?
+    let question: OpeningQuestion?
     var opponent: String? { players.count == 2 ? players[1 - you].name : nil }
     var score: String { "\(scores[you])–\(scores[1 - you])" }
     var mine: Bool { action == .play || action == .pick }
@@ -61,11 +62,22 @@ struct Duel: Decodable, Identifiable {
     }
 }
 
-struct Question: Decodable {
+struct Question: Decodable, Hashable {
     let round, index, total: Int
     let category, topic, question: String
     let options: [String]
     let startsAt, timeLimitMs, serverNow: Double
+}
+
+/// Capture the server offset when the response arrives, before navigation.
+struct OpeningQuestion: Hashable, Decodable {
+    let value: Question
+    let start: ContinuousClock.Instant
+
+    init(from decoder: Decoder) throws {
+        value = try Question(from: decoder)
+        start = ContinuousClock.now.advanced(by: .milliseconds(value.startsAt - value.serverNow))
+    }
 }
 
 struct Verdict: Decodable {
@@ -94,6 +106,7 @@ struct Pool: Decodable {
 struct PoolNext: Decodable {
     struct Ticket: Decodable { let setId: String; let number, answered, questionCount: Int }
     let ticket: Ticket?
+    let question: OpeningQuestion?
 }
 struct Standing: Decodable {
     struct Entry: Decodable {
@@ -166,6 +179,10 @@ struct Room: Decodable {
     let serverNow: Double
     var myScore: Int { players.first { $0.name == you }?.score ?? 0 }
     var questionCount: String { total == 1 ? "1 fråga" : "\(total) frågor" }
+    func advanceTitle(pending: Bool) -> String {
+        if pending { return phase == .lobby ? "Startar …" : "Hämtar …" }
+        return phase == .lobby ? "Starta quizet" : index + 1 == total ? "Visa resultat" : "Nästa fråga"
+    }
     var numberCorrect: Int { players.filter { $0.choice != nil && $0.choice == correctChoice }.count }
     func names(for choice: Int?) -> [String] {
         // A missing choice is only a timeout once everyone's answers are public.

@@ -1,5 +1,51 @@
 import Foundation
 
+/// The first server snapshot for this slot defines one pair of local instants.
+/// A later tally, reconnect or result must not move either of them.
+struct RoomQuestionClock: Equatable {
+    let code: String
+    let game, index: Int
+    let start, deadline: ContinuousClock.Instant
+
+    init(code: String, game: Int, index: Int, startsAt: Double, serverNow: Double, limitMs: Double,
+         previous: Self?, now: ContinuousClock.Instant = .now) {
+        if let previous, previous.code == code, previous.game == game, previous.index == index {
+            self = previous
+            return
+        }
+        self.code = code
+        self.game = game
+        self.index = index
+        start = now.advanced(by: .milliseconds(startsAt - serverNow))
+        deadline = start.advanced(by: .milliseconds(limitMs))
+    }
+
+    func isOpen(at now: ContinuousClock.Instant = .now) -> Bool {
+        start <= now && now < deadline
+    }
+
+    func secondsLeft(at now: ContinuousClock.Instant = .now) -> Double {
+        let time = max(start, now).duration(to: deadline).components
+        return max(0, Double(time.seconds) + Double(time.attoseconds) / 1e18)
+    }
+}
+
+/// Layout below the measured heading. Portrait phones can give each answer
+/// the entire row. Keep four tappable cells even on a short landscape screen.
+struct RoomGrid {
+    let columns, rows: Int
+    let gap, rowHeight, questionHeight: CGFloat
+
+    init(available: CGSize) {
+        columns = available.width >= 460 || available.height < 270 ? 2 : 1
+        rows = 4 / columns
+        gap = min(16, max(4, available.height * 0.029))
+        let space = max(0, available.height - gap * CGFloat(rows))
+        rowHeight = max(44, floor(space * (columns == 1 ? 0.68 : 0.66) / CGFloat(rows)))
+        questionHeight = max(0, space - CGFloat(rows) * rowHeight)
+    }
+}
+
 /// One server-relative timeline. A resumed question jumps straight to its current frame.
 struct TopicMotion {
     private let elapsed: CGFloat
@@ -38,7 +84,7 @@ struct TopicLines {
     let restingScale: CGFloat
     let distance: CGFloat
 
-    init(words: [CGFloat], gap: CGFloat, width: CGFloat, height: CGFloat) {
+    init(words: [CGFloat], gap: CGFloat, width: CGFloat, height: CGFloat, singleLine: Bool = false) {
         let usable = max(1, width - 12)
         func length(_ row: Range<Int>) -> CGFloat {
             words[row].reduce(0, +) + gap * CGFloat(max(0, row.count - 1))
@@ -46,7 +92,7 @@ struct TopicLines {
 
         var lines = [words.indices]
         var longest = length(words.indices)
-        if words.count > 1, longest * 1.4 > usable {
+        if !singleLine, words.count > 1, longest * 1.4 > usable {
             for split in 1..<words.count {
                 let first = 0..<split, second = split..<words.count
                 let widest = max(length(first), length(second))

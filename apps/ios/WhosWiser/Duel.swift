@@ -96,11 +96,11 @@ struct DuelView: View {
             ForEach(duel.categoryChoices, id: \.self) { category in
                 Button {
                     game.perform {
-                        let picked: Duel = try await game.api.post("duels/\(id)/category", ["category": category])
+                        let picked: Duel = try await game.api.post("duels/\(id)/category", ["category": category, "open": true])
                         self.duel = picked
                         // Only the active picker may open a timed question automatically.
                         if picked.action == .play, game.path.last == .duel(id), phase == .active {
-                            play(picked)
+                            play(picked, opening: picked.question)
                         }
                     }
                 } label: {
@@ -140,8 +140,8 @@ struct DuelView: View {
         }
     }
 
-    private func play(_ duel: Duel) {
-        game.path.append(.play(path: "duels/\(id)", opponent: duel.opponent))
+    private func play(_ duel: Duel, opening: OpeningQuestion? = nil) {
+        game.play(path: "duels/\(id)", opponent: duel.opponent, opening: opening, from: game.path)
     }
 
     private func rounds(_ duel: Duel) -> some View {

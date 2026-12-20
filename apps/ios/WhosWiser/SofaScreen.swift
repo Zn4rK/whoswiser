@@ -4,8 +4,9 @@ import SwiftUI
 struct SofaScreen: View {
     let room: Room
     let qr: UIImage?
-    let deadline: ContinuousClock.Instant
-    let reconnecting: Bool
+    let clock: RoomQuestionClock?
+    let started, expired: Bool
+    let reconnecting, advancing: Bool
     let canAdvance: Bool
     let sending, needsRetry: Bool
     let choose: (Int) -> Void
@@ -13,30 +14,27 @@ struct SofaScreen: View {
     let close, advance, restart, cancel: () -> Void
     @State private var showAnswers = false
     @Environment(\.scenePhase) private var scenePhase
+    @ScaledMetric(relativeTo: .body) private var textScale: CGFloat = 1
     @State private var previousIdleSetting: Bool?
 
     var body: some View {
         GeometryReader { geo in
             let scale = min(1.7, max(0.9, min(geo.size.width, geo.size.height) / 370))
-            VStack(spacing: 10 * scale) {
-                let compact = geo.size.width < 600 * scale
-                header(scale, compact: compact)
-                if compact, let question = room.question {
-                    QuestionCategory(category: question.category, scale: scale)
-                }
+            let compact = geo.size.height < 390 && room.question != nil
+            VStack(spacing: (compact ? 4 : 10) * scale) {
+                header(scale)
                 GeometryReader { content in
                     switch room.phase {
                     case .lobby: welcome(content.size)
                     case .question, .reveal:
-                        if room.phase == .reveal && showAnswers { review(scale) }
-                        else if let q = room.question { board(q, size: content.size) }
+                        if let q = room.question, let clock { board(q, clock, size: content.size, scale: scale) }
                     case .finished: podium(scale)
                     }
                 }
                 footer(scale)
             }
             .padding(.horizontal, Space.page * scale)
-            .padding(.vertical, 8 * scale)
+            .padding(.vertical, (compact ? 4 : 8) * scale)
             .foregroundStyle(Color.ink)
             .buttonStyle(Press())
             .frame(width: geo.size.width, height: geo.size.height)
@@ -61,7 +59,7 @@ struct SofaScreen: View {
         }
     }
 
-    private func header(_ scale: CGFloat, compact: Bool) -> some View {
+    private func header(_ scale: CGFloat) -> some View {
         HStack(spacing: 10) {
             Button(action: close) {
                 Image(systemName: "arrow.down.right.and.arrow.up.left")
@@ -75,10 +73,6 @@ struct SofaScreen: View {
                 BrandTitle(size: 23 * scale)
             }
             Spacer(minLength: 0)
-            if !compact, let question = room.question {
-                QuestionCategory(category: question.category, scale: scale)
-                Spacer(minLength: 0)
-            }
             if reconnecting {
                 Label("Återansluter", systemImage: "wifi.exclamationmark")
             } else if room.phase == .question {
@@ -133,42 +127,59 @@ struct SofaScreen: View {
         }.frame(width: size.width, height: size.height)
     }
 
-    private func board(_ q: Question, size: CGSize) -> some View {
-        let wide = size.width > size.height
-        let heading = min(52, wide ? size.height * 0.12 : size.width * 0.088)
-        let gap = max(8, min(18, size.height * 0.042))
-        return VStack(spacing: gap) {
-            Text(q.question)
-                .font(.rounded(heading, .heavy)).multilineTextAlignment(.center)
-                .lineLimit(wide ? 3 : 6).minimumScaleFactor(0.55)
-                .frame(maxWidth: .infinity, minHeight: 0, maxHeight: .infinity)
-            VStack(spacing: gap) {
-                ForEach(0..<2, id: \.self) { row in
-                    HStack(spacing: gap) {
-                        ForEach(0..<2, id: \.self) { col in
-                            let i = row * 2 + col
-                            Button { choose(i) } label: {
-                                option(q.options[i], index: i, wide: wide, size: size)
-                            }
-                            .accessibilityIdentifier("room-answer-\(i)")
-                            .disabled(room.you == nil || room.phase != .question || room.choice != nil || sending)
-                        }
-                    }
+    private func board(_ q: Question, _ clock: RoomQuestionClock, size: CGSize, scale: CGFloat) -> some View {
+        let inline = size.width >= 460 && size.height < 460
+        let title = TopicHeading(q, content: size, compact: inline, size: scale)
+        return TopicTimeline(start: clock.start, started: started) { motion in
+            VStack(spacing: inline ? Space.detail : Space.compact) {
+                title.view(motion)
+                GeometryReader { content in
+                    if room.phase == .reveal && showAnswers { review(scale) }
+                    else { answers(q, size: content.size, motion: motion) }
                 }
-            }.frame(height: size.height * 0.58)
-        }.frame(width: size.width, height: size.height)
+            }.frame(width: size.width, height: size.height)
+        }
     }
 
-    private func option(_ title: String, index: Int, wide: Bool, size: CGSize) -> some View {
-        let correct = room.correctChoice == index
+    private func answers(_ q: Question, size: CGSize, motion: TopicMotion) -> some View {
+        let grid = RoomGrid(available: size)
+        let scale = min(1.35, max(1, textScale))
+        let heading = min(52, max(20, min(size.width * 0.085, grid.questionHeight * 0.45))) * scale
+        let font = min(37, max(17, min(size.width * 0.057, grid.rowHeight * 0.38))) * scale
+        return VStack(spacing: grid.gap) {
+            Text(q.question)
+                .font(.rounded(heading, .heavy)).multilineTextAlignment(.center)
+                .lineLimit(grid.columns == 2 ? 4 : 6).minimumScaleFactor(0.36)
+                .frame(maxWidth: .infinity).frame(height: grid.questionHeight)
+                .topicEntrance(motion.question)
+            ForEach(0..<grid.rows, id: \.self) { row in
+                HStack(spacing: grid.gap) {
+                    ForEach(0..<grid.columns, id: \.self) { col in
+                        let i = row * grid.columns + col
+                        Button { choose(i) } label: {
+                            option(q.options[i], index: i, font: font, rowHeight: grid.rowHeight)
+                        }
+                        .buttonStyle(AnswerPress(shared: true))
+                        .accessibilityIdentifier("room-answer-\(i)")
+                        .disabled(!started || expired || room.you == nil || room.phase != .question || room.choice != nil || sending)
+                        .topicEntrance(motion.answer(i))
+                    }
+                }.frame(height: grid.rowHeight)
+            }
+        }
+        .frame(width: size.width, height: size.height)
+        .accessibilityHidden(!started)
+    }
+
+    private func option(_ title: String, index: Int, font: CGFloat, rowHeight: CGFloat) -> some View {
+        let correct = room.phase == .reveal && room.correctChoice == index
         let names = room.names(for: index)
-        let font = min(37, max(17, wide ? size.height * 0.093 : size.width * 0.057))
-        let layout = wide ? AnyLayout(HStackLayout(spacing: 10)) : AnyLayout(VStackLayout(spacing: Space.compact))
-        return layout {
-            AnswerKey(index: index, mark: correct ? "checkmark" : nil, size: font * 1.52)
-            VStack(alignment: wide ? .leading : .center, spacing: 3) {
-                Text(title).font(.rounded(font)).multilineTextAlignment(wide ? .leading : .center)
-                    .lineLimit(wide ? 2 : 5).minimumScaleFactor(0.52)
+        let compact = rowHeight < 60
+        return HStack(spacing: compact ? 6 : 10) {
+            AnswerKey(index: index, mark: correct ? "checkmark" : nil, size: min(rowHeight * 0.61, font * 1.52))
+            VStack(alignment: .leading, spacing: compact ? 0 : 2) {
+                Text(title).font(.rounded(font)).multilineTextAlignment(.leading)
+                    .lineLimit(3).minimumScaleFactor(0.36)
                 if let first = names.first {
                     // Keep the answer readable. The host can show the full list via Alla svar.
                     ViewThatFits(in: .horizontal) {
@@ -178,14 +189,14 @@ struct SofaScreen: View {
                             if names.count > 1 { Text("+\(names.count - 1)").fixedSize() }
                         }
                     }
-                    .font(.rounded(max(13, font * 0.68), .bold))
+                    .font(.rounded(min(rowHeight * 0.26, max(13, font * 0.65)), .bold))
                     .fixedSize(horizontal: false, vertical: true)
                     .layoutPriority(1)
                 }
-            }.frame(maxWidth: .infinity, alignment: wide ? .leading : .center)
+            }.frame(maxWidth: .infinity, alignment: .leading)
         }
-        .foregroundStyle(Color.ink).padding(.horizontal, font * 0.54)
-        .padding(.vertical, 4)
+        .foregroundStyle(Color.ink).padding(.horizontal, compact ? 8 : font * 0.5)
+        .padding(.vertical, compact ? 2 : 4)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .panel(correct ? .sea : .white, radius: font * 0.78)
         .opacity(room.phase != .reveal || correct ? 1 : names.isEmpty ? 0.62 : 0.90)
@@ -193,19 +204,19 @@ struct SofaScreen: View {
     }
 
     @ViewBuilder private func footer(_ scale: CGFloat) -> some View {
-        if room.phase == .question, let q = room.question {
+        if room.phase == .question, let q = room.question, let clock {
             TimelineView(.periodic(from: .now, by: 0.1)) { _ in
-                let time = ContinuousClock.now.duration(to: deadline).components
-                let left = max(0, Double(time.seconds) + Double(time.attoseconds) / 1e18)
+                let left = clock.secondsLeft()
                 HStack(spacing: 18) {
-                    if needsRetry {
+                    if needsRetry && !expired {
                         Button(action: retry) {
                             Text("Skicka igen").font(.rounded(16 * scale)).fixedSize().frame(minHeight: Layout.target)
                         }
                     } else if room.you != nil {
                         // Shared screen. Never echo the host's private choice or result.
-                        Text(room.choice != nil ? "Svar låst" : sending ? "Skickar …" : "Välj ett svar")
+                        Text(room.choice != nil ? "Svar låst" : sending ? "Svar valt" : expired ? "Tiden är ute" : "Välj ett svar")
                             .font(.rounded(16 * scale)).fixedSize().accessibilityIdentifier("shared-answer-status")
+                            .opacity(started ? 1 : 0)
                     }
                     ProgressView(value: min(1, left * 1000 / q.timeLimitMs))
                         .tint(left <= 5 ? .red : .violet).scaleEffect(x: 1, y: 2)
@@ -231,12 +242,12 @@ struct SofaScreen: View {
                 }
                 Spacer(minLength: 0)
                 let end = room.phase == .finished
-                let title = end ? "Spela igen" : room.phase == .lobby ? "Starta quizet" :
-                    room.index + 1 == room.total ? "Visa resultat" : "Nästa fråga"
+                let title = end ? "Spela igen" : room.advanceTitle(pending: advancing)
                 Button(action: end ? restart : advance) {
                     HStack {
                         Text(title)
-                        Image(systemName: end ? "arrow.clockwise" : "arrow.right")
+                        if advancing { ProgressView() }
+                        else { Image(systemName: end ? "arrow.clockwise" : "arrow.right") }
                     }
                     .foregroundStyle(Color.ink).padding(.horizontal, 18)
                     .frame(height: max(Layout.target, 44 * scale)).panel(.sun, radius: 16)

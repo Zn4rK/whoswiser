@@ -1,6 +1,60 @@
 import XCTest
 
 final class TopicMotionTests: XCTestCase {
+    func testRoomClockKeepsOneServerStartFromIntroToReveal() {
+        let now = ContinuousClock.now
+        let clock = RoomQuestionClock(code: "ABC123", game: 1, index: 0, startsAt: 1650,
+                                      serverNow: 1000, limitMs: 20000, previous: nil, now: now)
+        XCTAssertEqual(clock.start, now.advanced(by: .milliseconds(650)))
+        XCTAssertEqual(clock.secondsLeft(at: now), 20)
+        XCTAssertFalse(clock.isOpen(at: now.advanced(by: .milliseconds(649))))
+        XCTAssertTrue(clock.isOpen(at: clock.start))
+        XCTAssertFalse(clock.isOpen(at: clock.deadline))
+        XCTAssertEqual(clock.secondsLeft(at: now.advanced(by: .milliseconds(1650))), 19)
+        XCTAssertEqual(clock.secondsLeft(at: clock.deadline.advanced(by: .seconds(2))), 0)
+        for ms in [50, 450, 700, 5000, 20800] {
+            let receipt = now.advanced(by: .milliseconds(ms + 120))
+            let next = RoomQuestionClock(code: "ABC123", game: 1, index: 0, startsAt: 1650,
+                                         serverNow: 1000 + Double(ms), limitMs: 20000, previous: clock, now: receipt)
+            XCTAssertEqual(next, clock)
+            if ms >= 650 {
+                let motion = TopicMotion(remaining: receipt.duration(to: next.start), reduced: false)
+                XCTAssertEqual(motion.travel, 0)
+                XCTAssertEqual(motion.answer(3), 1)
+            }
+        }
+    }
+
+    func testReopeningMidQuestionAndChangingSlot() {
+        let now = ContinuousClock.now
+        let first = RoomQuestionClock(code: "ABC123", game: 1, index: 0, startsAt: 1650,
+                                      serverNow: 6650, limitMs: 20000, previous: nil, now: now)
+        XCTAssertTrue(first.isOpen(at: now))
+        XCTAssertEqual(first.secondsLeft(at: now), 15)
+        for (code, game, index) in [("ABC123", 1, 1), ("ABC123", 2, 0), ("DEF456", 1, 0)] {
+            let next = RoomQuestionClock(code: code, game: game, index: index, startsAt: 7200,
+                                         serverNow: 6900, limitMs: 20000, previous: first, now: now)
+            XCTAssertFalse(next.isOpen(at: now))
+            XCTAssertEqual(now.duration(to: next.start), .milliseconds(300))
+        }
+    }
+
+    func testSharedScreenFitsFourAnswersBelowHeading() {
+        for size in [CGSize(width: 277, height: 298), CGSize(width: 350, height: 510),
+                     CGSize(width: 524, height: 156), CGSize(width: 690, height: 223),
+                     CGSize(width: 900, height: 498)] {
+            let grid = RoomGrid(available: size)
+            XCTAssertEqual(grid.columns * grid.rows, 4)
+            XCTAssertGreaterThanOrEqual(grid.rowHeight, 44)
+            XCTAssertGreaterThanOrEqual(grid.questionHeight, 44)
+            XCTAssertEqual(CGFloat(grid.rows) * (grid.rowHeight + grid.gap) + grid.questionHeight,
+                           size.height, accuracy: 0.01)
+        }
+        let inline = TopicLines(words: [126, 35, 155], gap: 6, width: 270, height: 200, singleLine: true)
+        XCTAssertEqual(inline.rows, [0..<3])
+        XCTAssertLessThanOrEqual(inline.restingScale * 328, 270)
+    }
+
     func testOneContinuousHeadingAndNoDelayAfterStart() {
         func frame(_ elapsed: Int) -> TopicMotion {
             TopicMotion(remaining: .milliseconds(650 - elapsed), reduced: false)

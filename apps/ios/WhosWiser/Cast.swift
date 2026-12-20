@@ -57,6 +57,7 @@ final class RoomCast: NSObject, ObservableObject, GCKSessionManagerListener {
     private var attached = false
 
     func attach(code: String, sound: Bool) {
+        guard !attached else { update(code: code, sound: sound); return }
         self.code = code
         self.sound = sound
         attached = true
@@ -166,18 +167,8 @@ final class RoomCast: NSObject, ObservableObject, GCKSessionManagerListener {
 }
 
 struct CastButton: UIViewRepresentable {
-    let code: String
-    let sound: Bool
-    let cast: RoomCast
-
-    func makeCoordinator() -> RoomCast { cast }
     func makeUIView(context: Context) -> GCKUICastButton {
-        let button = GCKUICastButton(frame: CGRect(x: 0, y: 0, width: 48, height: 48))
-        context.coordinator.attach(code: code, sound: sound)
-        return button
+        GCKUICastButton(frame: CGRect(x: 0, y: 0, width: 48, height: 48))
     }
-    func updateUIView(_ uiView: GCKUICastButton, context: Context) {
-        context.coordinator.update(code: code, sound: sound)
-    }
-    static func dismantleUIView(_ uiView: GCKUICastButton, coordinator: RoomCast) { coordinator.detach() }
+    func updateUIView(_ uiView: GCKUICastButton, context: Context) {}
 }

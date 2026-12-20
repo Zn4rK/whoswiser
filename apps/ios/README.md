@@ -33,13 +33,15 @@ CAST_APP_ID =
 
 Rubriker, knappar och brödtext använder Nunito från `brand`. Korta entréer och återkoppling vid tryck följer iOS-inställningen **Minska rörelse**.
 
-Version 0.5.1 (bygge 11) hämtar ämnesbilderna från [den gemensamma bildkatalogen](../../brand/Categories.xcassets). De 24 kategorierna, **Blandat** och okända ämnen har var sin SVG. Xcode bevarar vektorerna och originalfärgerna. `CategoryArtwork.swift` kopplar svenska namn, äldre namn och kategori-id till rätt bild. Testmålet kontrollerar att alla bilder går att läsa ur den kompilerade katalogen och att namnen stämmer med [ämneslistan](../../questions/taxonomy.json).
+Version 0.5.2 (bygge 12) hämtar ämnesbilderna från [den gemensamma bildkatalogen](../../brand/Categories.xcassets). De 24 kategorierna, **Blandat** och okända ämnen har var sin SVG. Xcode bevarar vektorerna och originalfärgerna. `CategoryArtwork.swift` kopplar svenska namn, äldre namn och kategori-id till rätt bild. Testmålet kontrollerar att alla bilder går att läsa ur den kompilerade katalogen och att namnen stämmer med [ämneslistan](../../questions/taxonomy.json).
 
 Strecken bredvid frågenumret visar var du är i omgången. När du svarar får du en kort visuell bekräftelse direkt på knappen.
 
 ## Svar i duell och Mot alla
 
 Efter kategorivalet går spelaren direkt till första frågan om servern ger klartecken och duellen fortfarande är öppen på skärmen. Motspelaren öppnar sin egen rond när det är dags. Introduktionen följer serverns starttid, normalt efter 650 ms.
+
+När du väljer ett set eller en duellkategori ber appen om frågan i samma svar med `open: true`. Om frågan saknas används `/reveal` som vanligt. Förhandsvisningarna på kategori- och resultatsidorna startar ingen fråga.
 
 Ämnesbilden, kategorin och rubriken flyttar upp ovanför frågan och ligger kvar när rätt svar visas. Orden behåller sina radbrytningar under rörelsen. Med **Minska rörelse** visas rubriken direkt på sin slutliga plats. `TopicMotion.swift` utgår från tiden fram till frågestart, så en återupptagen fråga behåller sin återstående svarstid. `TopicMotionTests` kontrollerar tidsförloppet och långa rubriker.
 
@@ -53,7 +55,9 @@ Du leder quizet och spelar med ditt profilnamn i samma app. Välj **Byt namn** i
 
 I lobbyn kan alla spelare rösta på antal frågor, ämnen eller båda. Välj ett förslag eller ange **Eget antal** inom intervallet som visas. Välj upp till tre ämnen eller **Blandat** för hela frågebanken. Tryck på **Spara min röst** för att skicka valen. Du kan ändra rösten eller välja **Rensa** och **Ta bort min röst** fram till start. Lobbyn visar löpande vilket antal och vilka ämnen som leder. Utan röster får ni tio blandade frågor.
 
-Frågans kategori visas högst upp i värdvyn och i helskärm, även när ni spelar blandat. Tryck på ett svar på din egen skärm. Du får direkt veta om du svarade rätt och ser en kort förklaring med svårighetsgrad och källänk när uppgifterna finns.
+Ämnesbilden, kategorin och rubriken flyttar upp ovanför frågan och ligger kvar under facit även i Soffquiz. Det gäller både när du spelar själv och när du bara leder quizet. I liggande helskärm delar kategori och rubrik en rad på mindre skärmar. Med **Minska rörelse** visas rubriken direkt på sin slutliga plats.
+
+När du svarar på din egen skärm markeras valet genast. När servern bekräftar svaret får du veta om du svarade rätt och ser en kort förklaring med svårighetsgrad och källänk när uppgifterna finns.
 
 När alla svarat eller tiden gått ut visas namnen under varje valt svarsalternativ. Ditt namn har tillägget **(du)**. Spelare som inte hann svara står under **Inget svar**. Även om du enbart är spelledare ser du alla namn, poäng och hur många som svarade rätt. Tryck på **Nästa fråga** när alla är redo.
 
@@ -65,13 +69,15 @@ Välj **Spela igen** från slutresultatet för att återgå till lobbyn med samm
 - **AirPlay** – anslut telefon och Apple TV eller AirPlay-kompatibel tv till samma wifi. Öppna Kontrollcenter och välj **Skärmdubblering**. Välj tv:n och återgå till appen.
 - **HDMI** – anslut telefonen eller surfplattan till tv:n med rätt adapter och välj motsvarande HDMI-ingång.
 
-För AirPlay och HDMI, tryck på **Visa i helskärm** och vrid telefonen på sidan. Slå av stående riktningslås om bilden inte följer med. Helskärmen har QR-kod, nedräkning, fyra svar i ett rutnät, poäng och knappar för att starta och gå vidare. Du kan svara även här. Helskärmen visar att svaret är låst och väntar med facit, namn och förklaring tills frågan stängs. Om alla namn inte ryms under ett svar visas första namnet och antalet övriga. Välj **Alla svar** för att se hela listan.
+För AirPlay och HDMI, tryck på **Visa i helskärm** och vrid telefonen på sidan. Slå av stående riktningslås om bilden inte följer med. Helskärmen har QR-kod, nedräkning, fyra svar i en eller två kolumner, poäng och knappar för att starta och gå vidare. Du kan svara även här. Helskärmen visar att svaret är låst och väntar med facit, namn och förklaring tills frågan stängs. Om alla namn inte ryms under ett svar visas första namnet och antalet övriga. Välj **Alla svar** för att se hela listan.
 
 Knappen uppe till vänster återgår till värdvyn i samma rum. Appen håller skärmen vaken i helskärm tills du lämnar vyn eller går till en annan app. Tänk på att skärmdubblering visar hela mobilskärmen, även tryck och aviseringar.
 
 ## Uppdateringar i Soffquiz
 
-Värden skapar eller återupptar ett rum via HTTP. När vyn är aktiv öppnar appen en WebSocket mot `/api/rooms/:code/ws` med spelsessionen i Authorization-huvudet. Över samma anslutning kommer rumsuppdateringar och värden skickar både svar och kommandot för nästa fråga. Om ett svar saknar bekräftelse efter två sekunder försöker appen via HTTP med exakt samma frågenummer och val. Klockan räknar ned lokalt från serverns tidsstämpel. Appen skickar inga periodiska frågor till servern under en fungerande anslutning.
+Värden skapar eller återupptar ett rum via HTTP. När vyn är aktiv öppnar appen en WebSocket mot `/api/rooms/:code/ws` med spelsessionen i Authorization-huvudet. Över samma anslutning kommer rumsuppdateringar och värden skickar både svar och kommandot för nästa fråga. Om bekräftelsen saknas efter 1,2 sekunder försöker appen via HTTP med samma spelnummer, frågenummer och eventuella svarsval. Appen skickar inga periodiska frågor till servern under en fungerande anslutning.
+
+Första uppdateringen för en fråga förankrar serverns `startsAt` och `serverNow` i telefonens monotona klocka. Klockan fortsätter när andra svarar, anslutningen återupptas eller du byter visningsläge. Svaren låses upp vid start. **Nästa fråga** är tillgänglig direkt vid facit och visar att den nya frågan hämtas tills servern har bekräftat bytet.
 
 Anslutningen förblir öppen på slutskärmen så att listan uppdateras när spelare lämnar rummet. Den stängs när appen lämnar förgrunden eller värden lämnar vyn. Vid avbrott försöker appen på nytt efter 1, 2, 4, 8, 16 och därefter 30 sekunder. Medan anslutningen ligger nere hämtas rummet via HTTP vid varje nytt försök. Värden kan då även gå vidare via HTTP.
 

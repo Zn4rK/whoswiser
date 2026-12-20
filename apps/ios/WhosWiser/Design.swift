@@ -181,7 +181,7 @@ struct Press: ButtonStyle {
         configuration.label
             .scaleEffect(configuration.isPressed && !reduced ? 0.982 : 1)
             .opacity(configuration.isPressed ? 0.82 : 1)
-            .animation(reduced ? nil : .smooth(duration: 0.16), value: configuration.isPressed)
+            .animation((reduced || configuration.isPressed) ? nil : .easeOut(duration: 0.12), value: configuration.isPressed)
     }
 }
 

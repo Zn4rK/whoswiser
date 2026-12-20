@@ -3,6 +3,7 @@ import SwiftUI
 struct PlayView: View {
     let path: String
     let opponent: String?
+    let opening: OpeningQuestion?
     @Environment(Game.self) private var game
     @Environment(\.dismiss) private var dismiss
     @State private var question: Question?
@@ -24,6 +25,17 @@ struct PlayView: View {
 
     private var pool: Bool { path.hasPrefix("pool/") }
 
+    init(path: String, opponent: String?, opening: OpeningQuestion?) {
+        self.path = path
+        self.opponent = opponent
+        self.opening = opening
+        if let opening {
+            _question = State(initialValue: opening.value)
+            _started = State(initialValue: opening.start <= .now)
+            _deadline = State(initialValue: opening.start.advanced(by: .milliseconds(opening.value.timeLimitMs)))
+        }
+    }
+
     var body: some View {
         VStack(spacing: 0) {
             HStack {
@@ -37,24 +49,19 @@ struct PlayView: View {
             }.padding(.horizontal, Space.page).padding(.vertical, Space.item)
             if let question {
                 GeometryReader { geo in
-                    let title = TopicHeading(question, viewport: geo.size)
+                    let title = TopicHeading(question, content: CGSize(width: geo.size.width - 2 * Space.page, height: geo.size.height))
                     let start = deadline.advanced(by: .milliseconds(-question.timeLimitMs))
-                    TimelineView(.animation(minimumInterval: 1.0 / 60, paused: started || reduced)) { _ in
-                        let remaining = started ? Duration.zero : ContinuousClock.now.duration(to: start)
-                        let motion = TopicMotion(remaining: remaining, reduced: reduced)
+                    TopicTimeline(start: start, started: started) { motion in
                         ScrollView {
                             VStack(spacing: Space.row) {
                                 title.view(motion)
                                 prompt(question)
-                                    .opacity(motion.question)
-                                    .offset(y: reduced ? 0 : 14 * (1 - motion.question))
+                                    .topicEntrance(motion.question)
                                     .accessibilityHidden(!started)
                                 VStack(spacing: Space.item) {
                                     ForEach(question.options.indices, id: \.self) { i in
-                                        let reveal = motion.answer(i)
                                         option(question, i)
-                                            .offset(y: reduced ? 0 : 14 * (1 - reveal))
-                                            .opacity(reveal)
+                                            .topicEntrance(motion.answer(i))
                                     }
                                 }
                                 .accessibilityHidden(!started)
@@ -183,6 +190,7 @@ struct PlayView: View {
     @ViewBuilder private func details(_ result: Verdict) -> some View {
         Button {
             guard self.result?.questionId == result.questionId else { return }
+            impact.impactOccurred()
             if !result.done {
                 question = nil
                 self.result = nil
@@ -220,8 +228,11 @@ struct PlayView: View {
     // Only the Worker decides when an answer is late. Compensate for device clock skew,
     // preserving elapsed time on resume, including when a previously seen slot is reopened.
     private func reveal() async {
-        question = nil
-        started = false
+        let first = revealNumber == 0 ? opening : nil
+        if first == nil {
+            question = nil
+            started = false
+        }
         result = nil
         choice = nil
         submission = nil
@@ -229,13 +240,15 @@ struct PlayView: View {
         failedAnswer = false
         reported = false
         do {
-            let q: Question = try await game.api.post("\(path)/reveal")
+            let opened: OpeningQuestion
+            if let first { opened = first }
+            else { opened = try await game.api.post("\(path)/reveal") }
             try Task.checkCancellation()
-            let start = ContinuousClock.now.advanced(by: .milliseconds(q.startsAt - q.serverNow))
-            deadline = start.advanced(by: .milliseconds(q.timeLimitMs))
-            question = q
+            let start = opened.start
+            deadline = start.advanced(by: .milliseconds(opened.value.timeLimitMs))
+            question = opened.value
             impact.prepare()
-            try await Task.sleep(until: start, clock: .continuous)
+            if start > .now { try await Task.sleep(until: start, clock: .continuous) }
             try Task.checkCancellation()
             started = true
             try await Task.sleep(until: deadline, clock: .continuous)
@@ -265,68 +278,116 @@ struct PlayView: View {
     }
 }
 
+extension View {
+    func topicEntrance(_ progress: CGFloat) -> some View {
+        // Reduced motion produces only the binary hidden and resting states.
+        opacity(progress).offset(y: 14 * (1 - progress))
+    }
+}
+
+/// Draw only while the heading moves. The owning screen wakes at start even
+/// with Reduce Motion, or if the device skipped the last animation frame.
+struct TopicTimeline<Content: View>: View {
+    let start: ContinuousClock.Instant
+    let started: Bool
+    @ViewBuilder let content: (TopicMotion) -> Content
+    @Environment(\.accessibilityReduceMotion) private var reduced
+
+    var body: some View {
+        TimelineView(.animation(minimumInterval: 1.0 / 60, paused: started || reduced)) { _ in
+            let remaining = started ? Duration.zero : ContinuousClock.now.duration(to: start)
+            content(TopicMotion(remaining: remaining, reduced: reduced))
+        }
+    }
+}
+
 /// Measure once per viewport, outside the display-link timeline. The icon, label,
 /// title words and underline remain mounted all the way through the verdict.
 @MainActor
-private struct TopicHeading {
+struct TopicHeading {
     let question: Question
     let words: [String]
     let lines: TopicLines
     let gap: CGFloat
     let lineHeight: CGFloat
 
-    init(_ question: Question, viewport: CGSize) {
+    let compact: Bool
+    let size: CGFloat
+    private let compactZoom: CGFloat
+    private let categoryWidth: CGFloat
+    private let topicWidth: CGFloat
+
+    init(_ question: Question, content: CGSize, compact: Bool = false, size: CGFloat = 1) {
         self.question = question
-        let font = UIFont(name: "Nunito-ExtraBold", size: 22) ?? .systemFont(ofSize: 22, weight: .heavy)
+        self.compact = compact
+        self.size = size
+        let fontSize = (compact ? 19 : 22) * size
+        let font = UIFont(name: "Nunito-ExtraBold", size: fontSize) ?? .systemFont(ofSize: fontSize, weight: .heavy)
         func width(_ word: String) -> CGFloat { ceil((word as NSString).size(withAttributes: [.font: font]).width) }
         words = question.topic.split(whereSeparator: { $0.isWhitespace }).map(String.init)
         lineHeight = ceil(font.lineHeight)
         gap = width(" ")
-        lines = TopicLines(words: words.map(width), gap: gap,
-                           width: viewport.width - 2 * Space.page, height: viewport.height)
+        let widths = words.map(width)
+        let available = max(1, content.width)
+        let caption = UIFont(name: "Nunito-SemiBold", size: 15 * size) ?? .systemFont(ofSize: 15 * size)
+        let label = (question.category as NSString).size(withAttributes: [.font: caption]).width
+        categoryWidth = min(available * 0.44, ceil(label) + 37 * size)
+        let reserved = compact ? categoryWidth + Space.row * size : 0
+        lines = TopicLines(words: widths, gap: gap, width: available - reserved,
+                           height: content.height, singleLine: compact)
+        topicWidth = (widths.reduce(0, +) + gap * CGFloat(max(0, words.count - 1))) * lines.restingScale
+        compactZoom = min(1.65, available / max(1, reserved + topicWidth))
     }
 
     func view(_ motion: TopicMotion) -> some View {
         let travel = motion.travel
-        let scale = lines.restingScale + (lines.zoom - lines.restingScale) * travel
+        let scale = lines.restingScale + (compact ? 0 : (lines.zoom - lines.restingScale) * travel)
         let extra = max(0, scale - 1) * lineHeight * CGFloat(lines.rows.count) / 2
-        return VStack(spacing: Space.compact) {
-            HStack(spacing: Space.compact) {
-                CategoryIcon(category: question.category, size: 26)
-                    .scaleEffect(1 + 0.55 * travel, anchor: .trailing)
-                Text(question.category).font(.gameCaption).foregroundStyle(Color.muted)
-                    .lineLimit(1).minimumScaleFactor(0.75).accessibilityIdentifier("room-category")
-            }
-            .padding(.horizontal, Space.row)
-            .offset(y: -extra - 10 * travel + 6 * (1 - motion.eyebrow))
-            .opacity(motion.eyebrow)
-            VStack(spacing: 0) {
-                ForEach(lines.rows.indices, id: \.self) { row in
-                    HStack(spacing: gap) {
-                        ForEach(lines.rows[row], id: \.self) { index in
-                            let rise = motion.word(index)
-                            Text(words[index]).fixedSize().opacity(rise).offset(y: 8 * (1 - rise))
+        let layout = compact ? AnyLayout(HStackLayout(spacing: Space.row * size)) : AnyLayout(VStackLayout(spacing: Space.compact * size))
+        return VStack(spacing: (compact ? Space.detail : Space.compact) * size) {
+            layout {
+                HStack(spacing: Space.compact * size) {
+                    CategoryIcon(category: question.category, size: 26 * size)
+                        .scaleEffect(1 + (compact ? 0 : 0.55 * travel), anchor: .trailing)
+                    Text(question.category).font(.rounded(15 * size, .semibold)).foregroundStyle(Color.muted)
+                        .lineLimit(1).minimumScaleFactor(0.72).accessibilityIdentifier("room-category")
+                }
+                .frame(width: compact ? categoryWidth : nil)
+                .padding(.horizontal, compact ? 0 : Space.row)
+                .offset(y: -extra - (compact ? 0 : 10 * travel) + 6 * (1 - motion.eyebrow))
+                .opacity(motion.eyebrow)
+                VStack(spacing: 0) {
+                    ForEach(lines.rows.indices, id: \.self) { row in
+                        HStack(spacing: gap) {
+                            ForEach(lines.rows[row], id: \.self) { index in
+                                let rise = motion.word(index)
+                                Text(words[index]).fixedSize().opacity(rise).offset(y: 8 * (1 - rise))
+                            }
                         }
                     }
                 }
+                .font(.rounded((compact ? 19 : 22) * size, .heavy)).foregroundStyle(Color.ink)
+                .fixedSize().scaleEffect(scale)
+                .frame(width: compact ? topicWidth : nil)
+                .accessibilityElement(children: .ignore)
+                .accessibilityLabel(question.topic).accessibilityIdentifier("play-topic")
+                .accessibilityAddTraits(.isHeader)
             }
-            .font(.rounded(22, .heavy)).foregroundStyle(Color.ink)
-            .fixedSize().scaleEffect(scale)
-            .accessibilityElement(children: .ignore)
-            .accessibilityLabel(question.topic).accessibilityIdentifier("play-topic")
-            .accessibilityAddTraits(.isHeader)
-            Capsule().fill(Color.sun).frame(width: 50, height: 4)
+            Capsule().fill(Color.sun).frame(width: 50 * size, height: 4 * size)
                 .scaleEffect(x: motion.underline * (1 + travel * 0.65), y: 1 + travel * 0.5)
                 .offset(y: extra + 8 * travel).accessibilityHidden(true)
         }
+        .scaleEffect(compact ? 1 + (compactZoom - 1) * travel : 1)
         .offset(y: (lines.distance + 8) * travel)
     }
 }
 
-private struct AnswerPress: ButtonStyle {
+struct AnswerPress: ButtonStyle {
+    var shared = false
+
     func makeBody(configuration: Configuration) -> some View {
         configuration.label.overlay {
-            if configuration.isPressed {
+            if configuration.isPressed && !shared {
                 RoundedRectangle(cornerRadius: Layout.buttonRadius).strokeBorder(Color.sun, lineWidth: 2)
             }
         }

@@ -7,7 +7,7 @@ enum DuelIntent: Hashable {
 enum Screen: Hashable {
     case account(DuelIntent)
     case duel(String), pool, profile, join(String), host, results(String)
-    case play(path: String, opponent: String?)
+    case play(path: String, opponent: String?, opening: OpeningQuestion?)
 }
 
 @MainActor @Observable
@@ -92,9 +92,20 @@ final class Game {
 
     func startSet(_ category: String?) {
         perform {
-            let plan: PoolNext = try await self.api.post("pool/next", category.map { ["category": $0] } ?? [:])
+            var request: [String: Any] = ["open": true]
+            request["category"] = category
+            let plan: PoolNext = try await self.api.post("pool/next", request)
             guard let ticket = plan.ticket else { throw Failure("set_finished") }
-            self.path = [.pool, .play(path: "pool/sets/\(ticket.setId)", opponent: nil)]
+            self.play(path: "pool/sets/\(ticket.setId)", opponent: nil, opening: plan.question, from: [.pool])
+        }
+    }
+
+    func play(path: String, opponent: String?, opening: OpeningQuestion?, from screens: [Screen]) {
+        // A push animation would cover the first half of a running introduction.
+        var transition = Transaction()
+        transition.disablesAnimations = opening != nil
+        withTransaction(transition) {
+            self.path = screens + [.play(path: path, opponent: opponent, opening: opening)]
         }
     }
 }
@@ -134,10 +145,10 @@ struct WhosWiserApp: App {
                         else { DuelGate(intent: .join(code)) }
                     case .host: HostView()
                     case .results(let id): ResultsView(id: id)
-                    case .play(let path, let opponent):
+                    case .play(let path, let opponent, let opening):
                         if !game.signedIn && path.hasPrefix("duels/") {
                             DuelGate(intent: .existing(String(path.dropFirst("duels/".count))))
-                        } else { PlayView(path: path, opponent: opponent) }
+                        } else { PlayView(path: path, opponent: opponent, opening: opening) }
                     }
                 }
             }

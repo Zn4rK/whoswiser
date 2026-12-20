@@ -25,6 +25,7 @@ struct HostView: View {
     @Environment(Game.self) private var game
     @Environment(\.scenePhase) private var phase
     @Environment(\.isSceneCaptured) private var captured
+    @Environment(\.dismiss) private var dismiss
     @State private var room: Room?
     @State private var pick: HostPick?
     @State private var needsRetry = false
@@ -36,8 +37,9 @@ struct HostView: View {
     @State private var socket: URLSessionWebSocketTask?
     @State private var pendingIndex: Int?
     @State private var reconnecting = false
-    @State private var deadline = ContinuousClock.now
-    @State private var mayAdvance = false
+    @State private var clock: RoomQuestionClock?
+    @State private var started = false
+    @State private var expired = false
     @State private var presenting = false
     @State private var showInstructions = false
     @State private var showVote = false
@@ -52,14 +54,15 @@ struct HostView: View {
     }
 
     var body: some View {
-        // Keep the host, Cast sender and WebSocket mounted when changing layouts.
+        // Keep the Cast sender and WebSocket independent of toolbar and board layout.
         ZStack {
             host
                 .opacity(presenting ? 0 : 1)
                 .accessibilityHidden(presenting)
                 .allowsHitTesting(!presenting)
             if presenting, let room {
-                SofaScreen(room: room, qr: qr, deadline: deadline, reconnecting: reconnecting,
+                SofaScreen(room: room, qr: qr, clock: clock, started: started, expired: expired,
+                           reconnecting: reconnecting, advancing: pendingIndex != nil,
                            canAdvance: canAdvance(room), sending: pick != nil,
                            needsRetry: needsRetry, choose: { answer(room, choice: $0) }, retry: retry,
                            close: { presenting = false },
@@ -103,6 +106,15 @@ struct HostView: View {
             }
         }
         .onChange(of: room?.you) { if room?.you == nil { showVote = false } }
+        .task(id: room?.code) {
+            guard !Settings.castID.isEmpty else { return }
+            if let room { cast.attach(code: room.code, sound: castSound) }
+            else { cast.detach() }
+        }
+        .onChange(of: castSound) {
+            if let room { cast.update(code: room.code, sound: castSound) }
+        }
+        .onDisappear { if !Settings.castID.isEmpty { cast.detach() } }
         .task(id: phase) {
             if phase == .active && room == nil && !failed { await load() }
         }
@@ -115,34 +127,39 @@ struct HostView: View {
             await submit(pick)
         }
         .task(id: pendingIndex) {
-            // Recover from a half-open connection without periodic pings.
-            guard let pendingIndex else { return }
-            try? await Task.sleep(for: .seconds(8))
-            guard !Task.isCancelled, self.pendingIndex == pendingIndex else { return }
-            socket?.cancel(with: .goingAway, reason: nil)
+            guard let room, pendingIndex == room.index else { return }
+            await sendAdvance(room)
+        }
+        .task(id: room?.phase == .question ? clock : nil) {
+            guard let clock, room?.phase == .question else { return }
+            if clock.start > .now { try? await Task.sleep(until: clock.start, clock: .continuous) }
+            guard !Task.isCancelled, self.clock == clock else { return }
+            started = true
+            try? await Task.sleep(until: clock.deadline, clock: .continuous)
+            if !Task.isCancelled, self.clock == clock { expired = true }
         }
         .task(id: room?.phase) {
             if room?.phase != .lobby {
                 showVote = false
                 showName = false
             }
-            mayAdvance = false
-            guard room?.phase == .reveal else { return }
-            try? await Task.sleep(for: .milliseconds(1500))
-            if !Task.isCancelled { mayAdvance = true }
         }
     }
 
     private func canAdvance(_ room: Room) -> Bool {
         !game.busy && !room.players.isEmpty && pendingIndex == nil &&
-            (room.phase == .lobby || (room.phase == .reveal && mayAdvance))
+            (room.phase == .lobby || room.phase == .reveal)
     }
 
-    private var host: some View {
-        ScrollViewReader { reader in
-            Page(title: "Soffquiz", category: presenting ? nil : room?.question?.category, icon: .sofa) {
+    @ViewBuilder private var host: some View {
+        if let room, let question = room.question, let clock {
+            if !presenting {
+                playing(room, question, clock)
+            }
+        } else {
+            Page(title: "Soffquiz", icon: .sofa) {
                 if let room {
-                    controls(room).id("room-top")
+                    controls(room)
                     if room.phase == .lobby {
                         lobby(room)
                         if let voting = room.voting { ballotSummary(room, voting) }
@@ -154,8 +171,6 @@ struct HostView: View {
                         Button { returnToLobby(room, action: .rematch) } label: { ActionLabel("Spela igen", "arrow.clockwise", .sun) }
                             .accessibilityIdentifier("room-rematch")
                         Text("Alla spelare stannar kvar i samma rum.").font(.rounded(15, .medium))
-                    } else if let question = room.question {
-                        prompt(room, question)
                     }
                     ranking(room)
                     if room.phase == .finished {
@@ -170,27 +185,55 @@ struct HostView: View {
                     RetryView { await load() }
                 }
             }
-            .onChange(of: room?.index) { reader.scrollTo("room-top", anchor: .top) }
         }
+    }
+
+    private func playing(_ room: Room, _ question: Question, _ clock: RoomQuestionClock) -> some View {
+        VStack(spacing: 0) {
+            controls(room).padding(.vertical, Space.compact)
+            GeometryReader { geo in
+                ScrollView {
+                    VStack(alignment: .leading, spacing: Space.section) {
+                        prompt(room, question, clock, size: geo.size)
+                        if started { ranking(room) }
+                    }
+                    .frame(width: geo.size.width).padding(.bottom, Space.bottom)
+                }
+                .scrollDisabled(!started)
+                .id(clock.start)
+            }
+        }
+        .padding(.horizontal, Space.card).frame(maxWidth: Layout.pageLimit)
+        .frame(maxWidth: .infinity).foregroundStyle(Color.ink).buttonStyle(Press())
+        .background { Sky(height: 355, veil: 0.69).ignoresSafeArea() }
     }
 
     private func controls(_ room: Room) -> some View {
         VStack(spacing: Space.item) {
             HStack {
+                if room.question != nil {
+                    Button { dismiss() } label: {
+                        Image(systemName: "chevron.left").font(.rounded(18))
+                            .frame(width: Layout.target, height: Layout.target).panel(.white, radius: 22)
+                    }.accessibilityLabel("Tillbaka")
+                }
                 Text("Rum \(room.code)").font(.rounded(19, .heavy)).lineLimit(1).minimumScaleFactor(0.75).textSelection(.enabled)
                     .accessibilityValue(socket == nil ? "Frånkopplad" : "Ansluten")
                     .accessibilityIdentifier("room-code")
                 Spacer(minLength: 0)
                 if room.phase == .question || room.phase == .reveal {
                     Button { requestCancel(room) } label: {
-                        Text("Avbryt quiz").font(.rounded(15)).lineLimit(1).minimumScaleFactor(0.8)
-                            .padding(.horizontal, 10).frame(height: Layout.target).panel(.white, radius: 16)
+                        ViewThatFits(in: .horizontal) {
+                            Text("Avbryt quiz").font(.rounded(15)).fixedSize().padding(.horizontal, 10)
+                            Image(systemName: "xmark.circle.fill").font(.rounded(21))
+                        }.frame(minWidth: Layout.target, minHeight: Layout.target).panel(.white, radius: 16)
                     }
+                    .accessibilityLabel("Avbryt quiz")
                     .accessibilityIdentifier("room-cancel")
                     .disabled(game.busy || pendingIndex != nil)
                 }
                 if !Settings.castID.isEmpty {
-                    CastButton(code: room.code, sound: castSound, cast: cast)
+                    CastButton()
                         .frame(width: Layout.target, height: Layout.target)
                         .disabled(cast.state == .stopping)
                 }
@@ -334,7 +377,7 @@ struct HostView: View {
     @ViewBuilder private func ranking(_ room: Room) -> some View {
         if room.phase == .lobby || room.phase == .reveal {
             Button { advance(room) } label: {
-                ActionLabel(room.phase == .lobby ? "Starta quizet" : room.index + 1 == room.total ? "Visa resultat" : "Nästa fråga", "play.fill", .sun)
+                ActionLabel(room.advanceTitle(pending: pendingIndex != nil), pendingIndex != nil ? "hourglass" : "play.fill", .sun)
             }.disabled(!canAdvance(room))
                 .accessibilityIdentifier("room-next")
             if room.phase == .reveal { RoomFact(room: room) }
@@ -383,27 +426,48 @@ struct HostView: View {
         if room.players.isEmpty { Text("Väntar på första spelaren …").foregroundStyle(Color.muted) }
     }
 
-    private func prompt(_ room: Room, _ question: Question) -> some View {
-        VStack(alignment: .leading, spacing: Space.row) {
-            HStack {
-                Text("Fråga \(room.index + 1) av \(room.total)").accessibilityIdentifier("room-progress")
-                Spacer()
-                Label("\(room.answered) av \(room.players.count) svar", systemImage: "person.2.fill").pop(on: room.answered)
-            }.font(.rounded(16)).foregroundStyle(Color.violet)
-            Text(question.question).font(.rounded(question.question.count > 85 ? 21 : 24, .heavy))
-            if room.phase == .question {
-                TimelineView(.periodic(from: .now, by: 0.1)) { _ in
-                    let duration = ContinuousClock.now.duration(to: deadline).components
-                    let left = max(0, Double(duration.seconds) + Double(duration.attoseconds) / 1e18)
-                    HStack(spacing: Space.item) {
+    private func prompt(_ room: Room, _ question: Question, _ clock: RoomQuestionClock, size: CGSize) -> some View {
+        let wide = size.height < 450 && size.width >= 460
+        let compact = size.height < 600
+        let spacing = compact ? Space.compact : Space.item
+        let title = TopicHeading(question, content: size, compact: wide, size: compact ? 0.92 : 1)
+        let font: CGFloat = wide ? 18 : compact || question.question.count > 85 ? 21 : 24
+        return VStack(spacing: spacing) {
+            HStack(spacing: Space.compact) {
+                Text("Fråga \(room.index + 1) av \(room.total)")
+                    .accessibilityIdentifier("room-progress")
+                if room.phase == .question {
+                    TimelineView(.periodic(from: .now, by: 0.1)) { _ in
+                        let left = clock.secondsLeft()
                         ProgressView(value: min(1, left * 1000 / question.timeLimitMs))
                             .tint(left < 5 ? .red : .violet).scaleEffect(x: 1, y: 1.6)
-                        Text("\(Int(ceil(left))) s").font(.rounded(16)).monospacedDigit()
+                        Text("\(Int(ceil(left))) s").monospacedDigit()
                     }
-                }
+                } else { Spacer(minLength: 0) }
+                Label(size.width < 345 ? "\(room.answered)/\(room.players.count)" :
+                        "\(room.answered) av \(room.players.count) svar", systemImage: "person.2.fill")
+                    .pop(on: room.answered)
             }
-            ForEach(question.options.indices, id: \.self) { i in
-                answerCard(room, question.options[i], i)
+            .font(.rounded(15)).lineLimit(1).minimumScaleFactor(0.82).foregroundStyle(Color.violet)
+            TopicTimeline(start: clock.start, started: started) { motion in
+                VStack(spacing: spacing) {
+                    title.view(motion)
+                    Text(question.question).font(.rounded(font, .heavy)).multilineTextAlignment(.center)
+                        .lineLimit(wide ? 3 : 6).minimumScaleFactor(0.75)
+                        .frame(maxWidth: .infinity, maxHeight: wide ? 59 : compact ? 120 : 170)
+                        .topicEntrance(motion.question).accessibilityHidden(!started)
+                    VStack(spacing: spacing) {
+                        ForEach(0..<(wide ? 2 : 4), id: \.self) { row in
+                            HStack(spacing: spacing) {
+                                ForEach(0..<(wide ? 2 : 1), id: \.self) { col in
+                                    let i = wide ? row * 2 + col : row
+                                    answerCard(room, question.options[i], i, compact: compact)
+                                        .topicEntrance(motion.answer(i))
+                                }
+                            }
+                        }
+                    }.accessibilityHidden(!started)
+                }
             }
             let missed = room.names(for: nil)
             if !missed.isEmpty {
@@ -412,7 +476,7 @@ struct HostView: View {
                     .fixedSize(horizontal: false, vertical: true)
                     .accessibilityIdentifier("room-missed")
             }
-            if let name = room.you {
+            if started, let name = room.you {
                 HStack(spacing: 9) {
                     Avatar(name: name, color: .sun, size: 32)
                     VStack(alignment: .leading, spacing: 1) {
@@ -429,18 +493,18 @@ struct HostView: View {
         }
     }
 
-    private func answerCard(_ room: Room, _ title: String, _ index: Int) -> some View {
+    private func answerCard(_ room: Room, _ title: String, _ index: Int, compact: Bool) -> some View {
         let shared = captured || presenting
         let mine = (room.choice ?? pick?.choice) == index && (!shared || room.phase == .reveal)
-        let correct = room.correctChoice == index || (mine && room.yourAnswerCorrect == true)
+        let correct = (room.phase == .reveal && room.correctChoice == index) || (mine && room.yourAnswerCorrect == true)
         let wrong = mine && (room.yourAnswerCorrect == false || (room.phase == .reveal && !correct))
         let color: Color = correct ? .sea : wrong ? .coral : mine ? .sun : .white
         let names = room.names(for: index)
         return Button { answer(room, choice: index) } label: {
-            HStack(alignment: names.isEmpty ? .center : .top, spacing: Space.item) {
+            HStack(spacing: Space.item) {
                 AnswerKey(index: index, mark: correct ? "checkmark" : wrong ? "xmark" : nil, size: 32)
                 VStack(alignment: .leading, spacing: 4) {
-                    Text(title).font(.rounded(18, .semibold))
+                    Text(title).font(.rounded(compact ? 17 : 18, .semibold))
                     if !names.isEmpty {
                         Text(names.joined(separator: " · ")).font(.rounded(15, .semibold))
                             .foregroundStyle(color == .white ? Color.violet : .ink)
@@ -450,15 +514,18 @@ struct HostView: View {
                 .fixedSize(horizontal: false, vertical: true)
                 Spacer(minLength: 0)
                 if mine { Image(systemName: "person.fill").accessibilityLabel("Ditt svar") }
-            }.padding(Space.row).panel(color, radius: Layout.buttonRadius)
+            }.padding(.horizontal, Space.item).padding(.vertical, Space.compact)
+                // Leave room for one line of names without moving the next answer on reveal.
+                .frame(maxWidth: .infinity, minHeight: compact ? Layout.target : 62).panel(color, radius: Layout.buttonRadius)
         }
-        .disabled(room.you == nil || room.phase != .question || room.choice != nil || pick != nil)
+        .buttonStyle(AnswerPress(shared: shared))
+        .disabled(!started || expired || room.you == nil || room.phase != .question || room.choice != nil || pick != nil)
         .accessibilityIdentifier("room-answer-\(index)")
         .accessibilityValue(correct ? "Rätt svar" : wrong ? "Fel svar" : mine ? "Valt" : "")
     }
 
     @ViewBuilder private func feedback(_ room: Room) -> some View {
-        if needsRetry {
+        if needsRetry && !expired {
             Button(action: retry) {
                 Label("Skicka igen", systemImage: "arrow.clockwise")
                     .padding(.horizontal, Space.item).frame(minHeight: Layout.target).panel(.sun, radius: 14)
@@ -470,8 +537,8 @@ struct HostView: View {
                 .background(correct ? Color.sea : .coral, in: Capsule())
                 .accessibilityIdentifier("room-verdict")
         } else {
-            Text(room.phase == .reveal ? "Tiden är ute" : room.choice != nil ? "Svar låst" :
-                    pick != nil ? "Skickar …" : "Välj ett svar")
+            Text(room.choice != nil ? "Svar låst" : room.phase == .reveal || expired ? "Tiden är ute" :
+                    pick != nil ? "Svar valt" : "Välj ett svar")
                 .font(.rounded(16)).foregroundStyle(Color.violet)
         }
     }
@@ -482,6 +549,7 @@ struct HostView: View {
             guard value.gameNumber >= room.gameNumber else { return }
             if value.gameNumber == room.gameNumber {
                 if value.index < room.index || (value.index == room.index && value.serverNow < room.serverNow) { return }
+                if value.index == room.index && room.phase == .reveal && value.phase == .question { return }
             } else {
                 pendingIndex = nil
                 showVote = false
@@ -507,12 +575,18 @@ struct HostView: View {
             }
         }
         if let name = value.you { preferredName = name }
-        if let question = value.question, value.phase == .question {
-            let remaining = question.startsAt + question.timeLimitMs - value.serverNow
-            let candidate = ContinuousClock.now.advanced(by: .milliseconds(remaining))
-            // A burst of guest answers must never add time to a running question.
-            let current = room?.phase == .question && room?.gameNumber == value.gameNumber && room?.index == value.index
-            deadline = current ? min(deadline, candidate) : candidate
+        if let question = value.question {
+            let now = ContinuousClock.now
+            let sample = RoomQuestionClock(code: value.code, game: value.gameNumber, index: value.index,
+                                           startsAt: question.startsAt, serverNow: question.serverNow,
+                                           limitMs: question.timeLimitMs, previous: clock, now: now)
+            clock = sample
+            started = value.phase == .reveal || now >= sample.start
+            expired = value.phase == .reveal || now >= sample.deadline
+        } else {
+            clock = nil
+            started = false
+            expired = false
         }
         if pendingIndex != value.index || value.phase == .finished { pendingIndex = nil }
         if value.code != room?.code || value.gameNumber != room?.gameNumber {
@@ -528,6 +602,8 @@ struct HostView: View {
     private func expire() {
         UserDefaults.standard.removeObject(forKey: game.roomKey)
         room = nil
+        clock = nil
+        pendingIndex = nil
         cancelTarget = nil
         removal = nil
         pick = nil
@@ -624,10 +700,7 @@ struct HostView: View {
                 let began = ContinuousClock.now
                 defer {
                     task.cancel(with: .normalClosure, reason: nil)
-                    if socket === task {
-                        socket = nil
-                        pendingIndex = nil
-                    }
+                    if socket === task { socket = nil }
                     if began.duration(to: .now) > .seconds(30) { backoff = 1 }
                 }
                 task.resume()
@@ -694,16 +767,16 @@ struct HostView: View {
     }
 
     private func answer(_ room: Room, choice: Int) {
-        guard room.phase == .question, room.you != nil, room.choice == nil, pick == nil,
-              room.gameNumber == self.room?.gameNumber, room.index == self.room?.index,
-              ContinuousClock.now < deadline else { return }
+        guard let current = self.room, current.phase == .question, current.you != nil,
+              current.choice == nil, pick == nil, clock?.isOpen() == true,
+              room.code == current.code, room.gameNumber == current.gameNumber, room.index == current.index else { return }
         UIImpactFeedbackGenerator(style: .light).impactOccurred()
         personalFeedback.prepare()
         pick = HostPick(code: room.code, game: room.gameNumber, index: room.index, choice: choice)
     }
 
     private func retry() {
-        guard needsRetry, let pick, ContinuousClock.now < deadline else { return }
+        guard needsRetry, let pick, clock?.isOpen() == true else { return }
         needsRetry = false
         self.pick = HostPick(code: pick.code, game: pick.game, index: pick.index, choice: pick.choice)
     }
@@ -714,7 +787,7 @@ struct HostView: View {
         if let socket {
             do {
                 try await socket.send(.string(#"{"type":"answer","game":\#(attempt.game),"index":\#(attempt.index),"choice":\#(attempt.choice)}"#))
-                try await Task.sleep(for: .seconds(2))
+                try await Task.sleep(for: .milliseconds(1200))
             } catch {
                 if Task.isCancelled { return }
                 socket.cancel(with: .goingAway, reason: nil)
@@ -735,22 +808,40 @@ struct HostView: View {
     }
 
     private func advance(_ room: Room) {
-        guard canAdvance(room), room.gameNumber == self.room?.gameNumber, room.index == self.room?.index else { return }
-        game.perform {
-            if let socket {
-                pendingIndex = room.index
-                do {
-                    try await socket.send(.string(#"{"type":"next","game":\#(room.gameNumber),"index":\#(room.index)}"#))
-                    return
-                } catch {
-                    socket.cancel(with: .goingAway, reason: nil)
-                    pendingIndex = nil
-                }
+        guard let current = self.room, canAdvance(current), room.code == current.code,
+              room.gameNumber == current.gameNumber, room.index == current.index else { return }
+        pendingIndex = room.index
+        UIImpactFeedbackGenerator(style: .light).impactOccurred()
+    }
+
+    private func sendAdvance(_ room: Room) async {
+        let path = "rooms/\(room.code)"
+        if let socket {
+            do {
+                try await socket.send(.string(#"{"type":"next","game":\#(room.gameNumber),"index":\#(room.index)}"#))
+                // Acknowledgement changes the index and cancels this task immediately.
+                try await Task.sleep(for: .milliseconds(1200))
+            } catch {
+                if Task.isCancelled { return }
             }
-            // The Worker checks the expected index, including on an ambiguous send failure.
-            let updated: Room = try await game.api.post("rooms/\(room.code)/next",
+            guard !Task.isCancelled, pendingIndex == room.index else { return }
+            socket.cancel(with: .goingAway, reason: nil)
+        }
+        guard !Task.isCancelled, pendingIndex == room.index else { return }
+        // The Worker checks both game and index. Even an ambiguous send cannot skip a slot.
+        do {
+            let updated: Room = try await game.api.post("\(path)/next",
                                                         ["game": room.gameNumber, "index": room.index])
-            if updated.code == self.room?.code { apply(updated) }
+            if !Task.isCancelled, updated.code == self.room?.code { apply(updated) }
+        } catch {
+            guard !Task.isCancelled, pendingIndex == room.index else { return }
+            if (error as? Failure)?.code == "not_found" { expire(); return }
+            if let latest: Room = try? await game.api.get(path),
+               !Task.isCancelled, latest.code == self.room?.code { apply(latest) }
+            if !Task.isCancelled, pendingIndex == room.index {
+                pendingIndex = nil
+                game.handle(error)
+            }
         }
     }
 }
