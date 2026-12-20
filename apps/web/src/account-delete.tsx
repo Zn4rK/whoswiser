@@ -145,7 +145,7 @@ function DeleteAccount({ initial }: { initial: Step }) {
         <h1>Klart!</h1>
         <p>Om du hade ett spelkonto kopplat till inloggningen har vi påbörjat raderingen. Det kan ta en stund. Du behöver inte göra något mer.</p>
         <a href="/">Till startsidan</a>
-      </> : <p className="deletion-details">Din profil, statistik och dina matcher tas bort. Det kan ta en stund. <strong>Det går inte att ångra.</strong></p>}
+      </> : <p className="deletion-details">Vi tar bort din profil, din statistik, dina matcher, din vänlista och dina chattar. Det kan ta en stund. <strong>Det går inte att ångra.</strong></p>}
       {step.phase === "confirm" && <div className="deletion-actions">
         <button className="deletion-confirm" disabled={busy} onClick={confirm}>{busy ? "Raderar…" : "Ja, radera mitt konto"}</button>
         <button className="deletion-cancel" disabled={busy} onClick={() => setStep({ phase: "choose", message: cancelled })}>Avbryt</button>
@@ -154,6 +154,7 @@ function DeleteAccount({ initial }: { initial: Step }) {
         <h2>Spelar du som gäst?</h2>
         <p>Öppna din profil i appen på enheten där du spelar och välj att radera gästprofilen.</p>
       </aside>}
+      {step.phase === "choose" && <a className="deletion-details" href="/regler#sparas">Vad sparas om vänner och chattar?</a>}
     </section>
   </main>;
 }

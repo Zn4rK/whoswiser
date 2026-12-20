@@ -82,6 +82,7 @@ private fun Quiz(game: Game) {
     val focus = LocalFocusManager.current
     val route = when (page) {
         Screen.Welcome -> "welcome-${game.awaitingName}-${game.retryLogin}"
+        is Screen.Chat -> "chat-${page.id}"
         is Screen.Match -> "match-${page.duel.id}"
         is Screen.Play -> "${page.route}-${page.question.round}-${page.question.index}"
         is Screen.Host -> "host-${page.room.code}-${page.room.game}-${page.room.index}"
@@ -96,6 +97,10 @@ private fun Quiz(game: Game) {
     val roomCode = (page as? Screen.Host)?.room?.code
     val hostQuestion = page is Screen.Host && page.room.question != null
     val compactHost = hostQuestion && LocalConfiguration.current.screenHeightDp < 720
+    val social = game.social?.takeIf { page == Screen.Home || page == Screen.Friends || page is Screen.Chat }
+    LaunchedEffect(social, owner) {
+        if (social != null) owner.lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED) { social.watch() }
+    }
     LaunchedEffect(roomCode, owner) {
         if (roomCode != null) owner.lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED) {
             game.watchRoom(roomCode)
@@ -133,6 +138,8 @@ private fun Quiz(game: Game) {
         Box(Modifier.fillMaxSize().then(chrome), Alignment.TopCenter) {
             if (presenting && page is Screen.Host) {
                 Presentation(game, page) { presenting = false }
+            } else if (social != null && (page == Screen.Friends || page is Screen.Chat)) {
+                key(social, route) { SocialScreen(game, social, page) }
             } else key(route) {
                 // Timed controls stay anchored from the first frame. The Home tiles enter individually.
                 val entrance = when (page) {
@@ -168,6 +175,7 @@ private fun Quiz(game: Game) {
                         is Screen.Result -> Results(game, page.result)
                         is Screen.PlayerProfile -> Profile(game, page.profile)
                         is Screen.Host -> Host(game, page, cast) { presenting = true }
+                        Screen.Friends, is Screen.Chat -> Unit
                     }
                     Spacer(Modifier.height(Space.tight))
                 }

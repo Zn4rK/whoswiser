@@ -1,6 +1,6 @@
 import { createRoot } from "react-dom/client";
 import { APP_NAME, SITE_ORIGIN } from "@whoswiser/shared";
-import { duelInvite, roomPath } from "./site";
+import { duelInvite, isRulesPage, roomPath } from "./site";
 import { installFonts } from "./ui/fonts";
 import { Landing } from "./landing";
 import sky from "../../../brand/sky.jpg";
@@ -13,21 +13,35 @@ async function boot() {
   }
   const path = location.pathname;
   const deleting = /^\/account\/delete\/?$/.test(path);
+  const rules = isRulesPage(path);
   const fragment = deleting ? location.hash.slice(1) : "";
   if (deleting && (location.hash || location.search)) history.replaceState(null, "", "/account/delete");
+  if (rules && (path !== "/regler" || location.search)) history.replaceState(null, "", "/regler" + location.hash);
   installFonts();
   const root = document.getElementById("app")!;
   root.style.setProperty("--sky", `url("${sky}")`);
   const renderer = createRoot(root);
-  if (deleting) {
-    document.title = "Radera konto · " + APP_NAME;
+  if (deleting || rules) {
+    document.title = (rules ? "Regler för vänner och chatt" : "Radera konto") + " · " + APP_NAME;
+    const description = rules
+      ? "Läs reglerna för vänner och chatt, hur du anmäler eller blockerar en spelare och hur länge dina meddelanden sparas."
+      : "Så raderar du ditt konto, din spelhistorik och dina chattar.";
+    document.querySelector('meta[property="og:title"]')?.setAttribute("content", document.title);
+    for (const meta of document.querySelectorAll('meta[name="description"], meta[property="og:description"]')) {
+      meta.setAttribute("content", description);
+    }
     try {
-      const { accountDeletion } = await import("./account-delete");
-      renderer.render(accountDeletion(fragment));
+      if (rules) {
+        const { CommunityRules } = await import("./community");
+        renderer.render(<CommunityRules />);
+      } else {
+        const { accountDeletion } = await import("./account-delete");
+        renderer.render(accountDeletion(fragment));
+      }
     } catch {
       renderer.render(<main className="deletion"><section>
         <h1>Det gick inte att läsa in sidan</h1>
-        <a href="/account/delete">Försök igen</a>
+        <a href={rules ? "/regler" : "/account/delete"}>Försök igen</a>
       </section></main>);
     }
     return;

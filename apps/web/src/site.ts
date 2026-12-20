@@ -8,3 +8,7 @@ export function roomPath(path: string) {
   const result = /^\/(play|tv)(?:\/([^/]+))?\/?$/.exec(path);
   return result ? { mode: result[1] as "play" | "tv", code: result[2] } : null;
 }
+
+export function isRulesPage(path: string) {
+  return /^\/regler\/?$/.test(path);
+}

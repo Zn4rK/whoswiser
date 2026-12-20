@@ -63,7 +63,8 @@ const modes = [
 
 const faq = [
   ["Behöver alla ladda ner appen?", "Bara den som startar och leder ett soffquiz behöver appen för iOS eller Android. Gästerna spelar direkt i webbläsaren utan konto. Duell och Mot alla spelar du i appen."],
-  ["När behöver jag ett konto?", "I en duell loggar båda spelarna in med Apple eller Google i appen. Du kan spela Mot alla och Soffquiz som gäst."],
+  ["När behöver jag ett konto?", "För att spela dueller, lägga till vänner och chatta loggar du in med Apple eller Google i appen. Du kan spela Mot alla och Soffquiz som gäst."],
+  ["Hur lägger jag till en vän?", "Välj Vänner i appen. Dela din vänkod med åtta tecken eller skriv in din kompis kod och skicka en vänförfrågan. När ni båda har sagt ja kan ni chatta och utmana varandra på duell."],
   ["Hur hittar jag rumskoden?", "Välj Soffquiz i appen. Koden med sex tecken syns under QR-koden på värdens mobil och på tv:n. Har du fått fem tecken är det en duellkod. Välj Ange duellkod i appen."],
   ["Kan vi spela utan Chromecast?", "Ja. Öppna tv-vyn i en webbläsare på en större skärm och ange rumskoden. Ni kan också spela med bara mobilerna."],
   ["Hur väljer vi ämnen och antal frågor?", "Tryck på Rösta på quizet i lobbyn. Välj upp till tre favoriter eller Blandat och önska hur många frågor ni vill spela. Utan röster får ni tio blandade frågor."],
@@ -115,6 +116,7 @@ function GameInfo() {
     <footer><div className="bound">
       <a href="#start">{wordmark()}</a>
       <a href="/tv">{tvIcon} Visa på tv</a>
+      <a href="/regler">Regler för vänner och chatt</a>
       <a href="/account/delete">Radera konto</a>
       <a href="#start">Till rumskoden {arrowUpIcon}</a>
     </div></footer>

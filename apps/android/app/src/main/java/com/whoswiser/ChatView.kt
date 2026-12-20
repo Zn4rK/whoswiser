@@ -1,0 +1,152 @@
+package com.whoswiser
+
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.Send
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.input.KeyboardCapitalization
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LocalLifecycleOwner
+import androidx.lifecycle.repeatOnLifecycle
+import kotlinx.coroutines.launch
+
+@Composable
+internal fun ColumnScope.ChatView(game: Game, social: Social, room: Conversation, friend: Person) {
+    val history = room.history
+    val owner = LocalLifecycleOwner.current
+    val list = rememberLazyListState()
+    val scope = rememberCoroutineScope()
+    val latest = history?.messages?.lastOrNull()
+    val aboveBottom by remember { derivedStateOf { list.firstVisibleItemIndex > 0 } }
+    LaunchedEffect(latest?.id) {
+        if (latest != null && (!aboveBottom || latest.sender == social.viewer || list.firstVisibleItemIndex == 1)) {
+            list.scrollToItem(0)
+        }
+    }
+    LaunchedEffect(room, owner, social.syncError) {
+        owner.lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
+            snapshotFlow {
+                val visible = list.layoutInfo.visibleItemsInfo.mapNotNull { it.key as? Long }
+                val through = room.history?.messages?.lastOrNull { it.sender == room.id && it.id in visible }?.id
+                through to social.board?.friend(room.id)?.unread
+            }.collect { (through, unread) ->
+                if (through != null && unread != null && unread > 0) social.read(room, through)
+            }
+        }
+    }
+    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
+        Copy("Bara ni två · upp till 90 dagar", size = 14, modifier = Modifier.weight(1f))
+        ChallengeButton(game, social, friend)
+    }
+    room.problem?.let {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Copy(it, size = 14, modifier = Modifier.weight(1f))
+            TextButton(onClick = social::retry) { Text("Försök igen") }
+        }
+    }
+    LazyColumn(Modifier.fillMaxWidth().weight(1f), state = list, reverseLayout = true,
+        verticalArrangement = Arrangement.spacedBy(Space.item, Alignment.Bottom)) {
+        when {
+            history == null -> if (room.problem == null) item { Copy("Hämtar chatt …") }
+            history.messages.isEmpty() -> item {
+                Tile {
+                    GameArt(R.drawable.ic_friends, 56)
+                    Title("Säg hej till ${friend.name}!", 22)
+                    Copy("Skriv ett meddelande eller utmana din vän på en duell.")
+                }
+            }
+            else -> {
+                items(history.messages.asReversed(), key = { it.id }) { message ->
+                    MessageBubble(game, social, friend, message)
+                }
+                if (history.more) item {
+                    TextButton(onClick = { social.older(room) }, modifier = Modifier.fillMaxWidth(), enabled = !room.loadingOlder) {
+                        Text(if (room.loadingOlder) "Hämtar …" else "Visa äldre meddelanden")
+                    }
+                }
+            }
+        }
+    }
+    if (aboveBottom) {
+        FilledTonalButton(onClick = { scope.launch { list.scrollToItem(0) } },
+            modifier = Modifier.align(Alignment.CenterHorizontally)) {
+            Text(if (friend.unread > 0) "Nya meddelanden" else "Till senaste")
+        }
+    }
+    val pending = social.pending(room.id)
+    if (pending?.failure != null) {
+        Tile(padding = Space.item, color = Lilac) {
+            Text(pending.outgoing.text ?: "Duellinbjudan", maxLines = 2, overflow = TextOverflow.Ellipsis)
+            Copy(pending.failure, size = 14)
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(Space.tight, Alignment.End)) {
+                TextButton(onClick = { social.discard(room) }) {
+                    Text(if (pending.outgoing.text == null) "Avbryt" else "Ändra")
+                }
+                Button(onClick = { social.retrySend(room) }) { Text("Försök igen") }
+            }
+        }
+    } else Composer(room, pending != null) { social.send(room, room.draft) }
+}
+
+@Composable
+private fun Composer(room: Conversation, sending: Boolean, send: () -> Unit) {
+    val draft = room.draft
+    val valid = draft.canSend()
+    Column(verticalArrangement = Arrangement.spacedBy(Space.micro)) {
+        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
+            OutlinedTextField(draft, { if (!sending) room.draft = it }, Modifier.weight(1f),
+                shape = RoundedCornerShape(ShapeSize.field.dp), maxLines = 5,
+                placeholder = { Text(if (sending) "Skickar …" else "Meddelande") },
+                keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Sentences),
+                colors = OutlinedTextFieldDefaults.colors(unfocusedContainerColor = Color.White, focusedContainerColor = Color.White),
+                isError = draft.isNotBlank() && !valid)
+            FilledIconButton(onClick = send, enabled = valid && !sending, modifier = Modifier.size(50.dp)) {
+                Icon(Icons.AutoMirrored.Rounded.Send, "Skicka")
+            }
+        }
+        if (draft.length > 420 || draft.lines().size >= 5) {
+            Copy("${draft.length}/500 tecken · högst 5 rader", size = 13, modifier = Modifier.align(Alignment.End))
+        }
+    }
+}
+
+@Composable
+private fun MessageBubble(game: Game, social: Social, friend: Person, message: ChatMessage) {
+    val mine = message.sender == social.viewer
+    val code = message.duelCode
+    val background = when {
+        code != null -> Apricot
+        mine -> Grape
+        else -> Color.White
+    }
+    val ink = if (background == Grape) Color.White else Ink
+    Row(Modifier.fillMaxWidth(), horizontalArrangement = if (mine) Arrangement.End else Arrangement.Start,
+        verticalAlignment = Alignment.Bottom) {
+        Column(Modifier.fillMaxWidth(.8f)
+            .surfaceFace(background, RoundedCornerShape(20.dp, 20.dp, if (mine) 5.dp else 20.dp, if (mine) 20.dp else 5.dp))
+            .padding(horizontal = Space.group, vertical = Space.item), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
+            if (code != null) GameArt(R.drawable.duel, 44)
+            // Content is always plain text. Only a separate, server-issued code can open the internal duel screen.
+            Copy(message.text, color = ink)
+            if (code != null) {
+                Button(onClick = { game.receiveInvite(code) }) { Text("Öppna duell") }
+            }
+            Copy(timestamp(message.at, includeTime = true), color = if (ink == Ink) Muted else Color.White,
+                size = 12, modifier = Modifier.align(Alignment.End))
+        }
+        if (!mine) PlayerMenu(social, friend, message)
+    }
+}

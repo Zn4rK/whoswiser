@@ -9,7 +9,7 @@ import okhttp3.*
 import java.io.IOException
 
 // No application-level heartbeat. A quiet lobby should generate no Worker requests.
-private val roomClient = OkHttpClient.Builder().followRedirects(false).build()
+internal val liveClient = OkHttpClient.Builder().followRedirects(false).build()
 
 // Recover quickly from a single radio handoff. Repeated failures use bounded backoff.
 internal fun retryDelay(failures: Int): Long =
@@ -83,7 +83,7 @@ internal class RoomSocket(origin: String, private val code: String, token: Strin
     }
 
     suspend fun watch(onRoom: (Room) -> Unit) {
-        val active = roomClient.newWebSocket(request, listener)
+        val active = liveClient.newWebSocket(request, listener)
         try {
             var wait: Long? = 10_000L // Bound the handshake and initial snapshot.
             while (true) {

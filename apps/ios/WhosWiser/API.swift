@@ -121,13 +121,29 @@ struct API {
     }
 
     func roomSocket(_ code: String) throws -> URLSessionWebSocketTask {
-        let endpoint = Settings.origin.appendingPathComponent("api/rooms/\(code)/ws")
+        try socket("rooms/\(code)/ws")
+    }
+
+    func friendsSocket() throws -> URLSessionWebSocketTask { try socket("friends/ws") }
+
+    private func socket(_ path: String) throws -> URLSessionWebSocketTask {
+        let endpoint = Settings.origin.appendingPathComponent("api/\(path)")
         var components = URLComponents(url: endpoint, resolvingAgainstBaseURL: false)
         components?.scheme = endpoint.scheme == "https" ? "wss" : "ws"
         guard let url = components?.url, let token else { throw Failure("unauthorized") }
         var request = URLRequest(url: url, timeoutInterval: 12)
         request.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization")
+        request.setValue("ios", forHTTPHeaderField: "X-WhosWiser-Client")
         return URLSession.shared.webSocketTask(with: request)
+    }
+
+    func chatHistory(_ id: String, before: Int64?) async throws -> ChatPage {
+        var request = makeRequest("friends/\(id)/messages", body: nil)
+        if let before {
+            request.url = request.url?.appending(queryItems: [URLQueryItem(name: "before", value: String(before))])
+        }
+        let (data, response) = try await URLSession.shared.data(for: request)
+        return try decode(data, response)
     }
 
     private func makeRequest(_ path: String, body: Data?) -> URLRequest {

@@ -20,14 +20,18 @@ internal data class Providers(val apple: Boolean, val google: Boolean) {
 @Serializable internal data class BrowserStart(val url: String, val state: String)
 @Serializable internal data class Acknowledgement(val ok: Boolean)
 
-enum class AfterLogin { Home, CreateDuel, JoinDuel }
+enum class AfterLogin { Home, CreateDuel, JoinDuel, Friends }
 
 internal fun String?.isLoginProvider() = this == "apple" || this == "google"
+
+internal fun localTestOrigin(origin: String) =
+    origin.matches(Regex("http://(?:127\\.0\\.0\\.1|localhost)(?::[0-9]{1,5})?")) && validOrigin(origin)
 
 internal fun User.nextScreen(invite: String, destination: AfterLogin): Screen = when {
     invite.isNotEmpty() || destination == AfterLogin.JoinDuel ->
         if (provider.isLoginProvider()) Screen.Join else Screen.Account(AfterLogin.JoinDuel)
     destination == AfterLogin.CreateDuel && !provider.isLoginProvider() -> Screen.Account(AfterLogin.CreateDuel)
+    destination == AfterLogin.Friends -> if (provider.isLoginProvider()) Screen.Friends else Screen.Account(destination)
     else -> Screen.Home
 }
 

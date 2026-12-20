@@ -175,7 +175,16 @@ fun Home(game: Game) {
             ModeTile(R.drawable.sofa, "Soffquiz", if (opening) "Öppnar …" else "Spela på tv",
                 if (opening) Mint else Lagoon, 55) { game.sofa() }
         }
-        Tile(Modifier.arrive(65), action = game::join, radius = ShapeSize.action, padding = Space.group) {
+        Tile(Modifier.arrive(65), action = game::friends, radius = ShapeSize.action, padding = Space.group) {
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
+                GameArt(R.drawable.ic_friends, 36)
+                Title("Vänner", 18, modifier = Modifier.weight(1f))
+                val count = game.social?.board?.badge ?: 0
+                if (count > 0) SocialBadge(count, "olästa meddelanden och förfrågningar")
+                DuelAction(game.guest)
+            }
+        }
+        Tile(Modifier.arrive(80), action = game::join, radius = ShapeSize.action, padding = Space.group) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
                 Icon(painterResource(R.drawable.ic_invite_code), null, tint = Grape,
                     modifier = Modifier.size(36.dp).background(Lilac, CircleShape).padding(Space.tight))
@@ -186,7 +195,7 @@ fun Home(game: Game) {
     }
     val turns = game.duels.count { it.action == "pick" || it.action == "play" }
     if (game.guest) {
-        Copy("Logga in med Apple eller Google för att spela dueller.",
+        Copy("Logga in för att chatta och spela dueller.",
             centered = true, size = 15)
         return
     }

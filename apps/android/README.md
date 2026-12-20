@@ -21,7 +21,7 @@ Appen använder [den publika Workern](https://whoswiser.com/) och Cast-ID `DF92C
 
 ## Konto och inloggning
 
-**Mot alla** och **Soffquiz** är öppna för gäster. **Duell** kräver ett konto, även när du har fått en inbjudan. Välj Apple eller Google på välkomstskärmen för att skapa ett konto eller logga in. Första gången väljer du ett spelarnamn. Bara aktiverade inloggningssätt visas. Appen läser tillgängligheten från `GET /api/auth/providers`.
+**Mot alla** och **Soffquiz** är öppna för gäster. **Vänner** och **Duell** kräver ett konto, även när du har fått en inbjudan. Välj Apple eller Google på välkomstskärmen för att skapa ett konto eller logga in. Första gången väljer du ett spelarnamn. Bara aktiverade inloggningssätt visas. Appen läser tillgängligheten från `GET /api/auth/providers`.
 
 Öppna **Profil** som gäst för att spara profilen med Apple eller Google. Om du redan har ett konto med den inloggningen får du välja om du vill byta till det kontot. I så fall sparas gästprofilen separat på telefonen. Du kommer tillbaka till gästen när du loggar ut från kontot. **Radera konto** och **Radera profil** finns under **Profil** och kräver en bekräftelse.
 
@@ -29,6 +29,20 @@ Appen använder [den publika Workern](https://whoswiser.com/) och Cast-ID `DF92C
 - `whoswiser://auth` tar emot ett engångsärende. Appen kontrollerar adressen och att `state` hör till den pågående inloggningen. Sedan skickas koden och verifieraren till `POST /api/auth/finish`. Inbjudningskoden följer med genom inloggningen.
 - `CredentialStore.kt` skyddar spelarens session, en eventuell gästsession och ett påbörjat inloggningsflöde med AES-GCM och en nyckel i [Android Keystore](https://developer.android.com/privacy-and-security/keystore). Vid uppdatering flyttas en äldre gästtoken till det krypterade formatet. Appdata ingår inte i Androids säkerhetskopiering.
 - Knapparna använder grafik från [Google](https://developers.google.com/identity/branding-guidelines) och [Apple](https://developer.apple.com/documentation/signinwithapple/incorporating-sign-in-with-apple-into-other-platforms).
+
+## Vänner och chatt
+
+Från version 0.6.0 kan två inloggade spelare välja **Vänner** på startskärmen. Båda behöver godkänna [spelreglerna](https://whoswiser.com/regler) innan de kan hittas via vänkod. Kopiera eller dela din åttateckenskod. Din vän anger den under **En väns kod** och skickar en förfrågan. Du kan acceptera eller avböja, och avsändaren kan återkalla. Siffran på startskärmen räknar både inkommande förfrågningar och olästa meddelanden.
+
+Öppna **Chatta** för att skicka text på upp till 500 tecken och fem rader. Med **Utmana** och **Skicka utmaning** skickar du en duellinbjudan i chatten. Mottagaren väljer **Öppna duell** för att få koden ifylld i appen. Text i meddelanden öppnar aldrig externa länkar.
+
+Öppna menyn med tre punkter vid en förfrågan, spelare eller ett mottaget meddelande för att anmäla eller blockera. I spelarens meny kan du även ta bort vänskapen. Under **Blockerade** kan du häva en blockering. De senaste 200 meddelandena sparas i högst 90 dagar. Om någon tar bort vänskapen eller blockerar den andra raderas chatten. Anmält innehåll kan sparas för granskning.
+
+`Social.kt` håller chatt och oskickade meddelanden i minnet per konto. `SocialApi.kt` prenumererar på ändringar via en autentiserad WebSocket när startskärmen, vänlistan eller chatten visas. Anslutningen stängs i bakgrunden och hämtar aktuella uppgifter när den öppnas igen. Appen markerar synliga meddelanden som lästa i den aktiva chatten. Vid nätverksfel kan spelaren själv försöka skicka igen med samma meddelande-id för att undvika dubbletter.
+
+### Testa lokalt med två spelare
+
+Kör den lokala utvecklingsservern med `npm run dev:worker`. För varje emulator med debugversionen, kör `adb -s <serienummer> reverse tcp:8787 tcp:8787`. Ange `http://127.0.0.1:8787` under **Byt server** och skapa en gäst per emulator. Välj **Vänner** och **Länka lokalt testkonto**. Knappen visas bara i debugbyggen på loopbackadresser. Testkontot kräver den lokala Workerns utvecklingskonfiguration. Följ stegen ovan för att kontrollera förfrågningar, olästmarkering, chatt, dueller och blockering. Enhetstesterna i `SocialTest.kt` använder en lokal testserver.
 
 ## Design
 

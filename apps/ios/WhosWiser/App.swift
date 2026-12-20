@@ -1,11 +1,12 @@
 import SwiftUI
 
-enum DuelIntent: Hashable {
-    case start, join(String), existing(String)
+enum AccountIntent: Hashable {
+    case start, join(String), existing(String), friends
 }
 
 enum Screen: Hashable {
-    case account(DuelIntent)
+    case account(AccountIntent)
+    case friends, chat(String, challenge: Bool)
     case duel(String), pool, profile, join(String), host, results(String)
     case play(path: String, opponent: String?, opening: OpeningQuestion?)
 }
@@ -17,7 +18,18 @@ enum Selection: Equatable {
 @MainActor @Observable
 final class Game {
     var api = API(token: Credential.load())
-    var player: Player?
+    var player: Player? {
+        didSet {
+            social?.invalidate()
+            social = nil
+            if let player, player.provider != nil {
+                social = Social(userID: player.id, api: api) { [weak self] in
+                    self?.handle(Failure("unauthorized"))
+                }
+            }
+        }
+    }
+    private(set) var social: Social?
     var registration: Registration?
     var signedIn: Bool { player?.provider != nil }
     var path: [Screen] = [] {
@@ -61,12 +73,12 @@ final class Game {
 
     func openInvite() {
         guard player != nil, !pendingCode.isEmpty else { return }
-        requestDuel(.join(pendingCode))
+        openFeature(.join(pendingCode))
         if signedIn { pendingCode = "" }
     }
 
     /// The Worker enforces this too. Retain the requested destination during sign-in.
-    func requestDuel(_ intent: DuelIntent) {
+    func openFeature(_ intent: AccountIntent) {
         guard signedIn else {
             path = [.account(intent)]
             return
@@ -78,6 +90,8 @@ final class Game {
             path = [.join(code)]
         case .existing(let id):
             path = [.duel(id)]
+        case .friends:
+            path = [.friends]
         }
     }
 
@@ -87,7 +101,7 @@ final class Game {
     }
 
     func showDuel(_ duel: Duel) {
-        guard signedIn else { requestDuel(.existing(duel.id)); return }
+        guard signedIn else { openFeature(.existing(duel.id)); return }
         duelPreview = duel
         path = [.duel(duel.id)]
     }
@@ -152,6 +166,7 @@ final class Game {
 @main
 struct WhosWiserApp: App {
     @State private var game = Game()
+    @Environment(\.scenePhase) private var phase
     init() { Cast.configure() }
 
     var body: some Scene {
@@ -173,20 +188,28 @@ struct WhosWiserApp: App {
                 .background(Color.paper.ignoresSafeArea())
                 .navigationDestination(for: Screen.self) { screen in
                     switch screen {
-                    case .account(let intent): DuelGate(intent: intent)
+                    case .account(let intent): AccountGate(intent: intent)
+                    case .friends:
+                        if let social = game.social {
+                            FriendsView(social: social).id(social.session)
+                        } else { AccountGate(intent: .friends) }
+                    case .chat(let id, let challenge):
+                        if let social = game.social {
+                            ChatView(social: social, id: id, challenge: challenge).id(social.session)
+                        } else { AccountGate(intent: .friends) }
                     case .duel(let id):
                         if game.signedIn { DuelView(id: id, preview: game.duelPreview) }
-                        else { DuelGate(intent: .existing(id)) }
+                        else { AccountGate(intent: .existing(id)) }
                     case .pool: PoolView()
                     case .profile: ProfileView()
                     case .join(let code):
                         if game.signedIn { JoinView(code: code) }
-                        else { DuelGate(intent: .join(code)) }
+                        else { AccountGate(intent: .join(code)) }
                     case .host: HostView()
                     case .results(let id): ResultsView(id: id)
                     case .play(let path, let opponent, let opening):
                         if !game.signedIn && path.hasPrefix("duels/") {
-                            DuelGate(intent: .existing(String(path.dropFirst("duels/".count))))
+                            AccountGate(intent: .existing(String(path.dropFirst("duels/".count))))
                         } else { PlayView(path: path, opponent: opponent, opening: opening) }
                     }
                 }
@@ -199,6 +222,9 @@ struct WhosWiserApp: App {
             .environment(\.locale, Locale(identifier: "sv_SE"))
             .disabled(game.busy)
             .task { await game.restore() }
+            .task(id: phase == .active ? game.social?.session : nil) {
+                if phase == .active, let social = game.social { await social.listen() }
+            }
             .onOpenURL { url in
                 guard url.scheme?.lowercased() == "whoswiser" else { return }
                 if url.host == "home" {

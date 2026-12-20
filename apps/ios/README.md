@@ -7,9 +7,21 @@ SwiftUI för iPhone och iPad från iOS 17. Öppna `WhosWiser.xcodeproj` i Xcode 
 
 ## Konton och gästspel
 
-Välj **Spela som gäst** för att spela Mot alla eller leda ett soffquiz. För att spela en duell krävs ett konto. Du kan fortsätta med Apple eller Google direkt från välkomstvyn eller spara en gästprofil från **Profil**. Om du öppnar en duellinbjudan före inloggningen följer koden med. När du skapar ett nytt konto väljer du ett spelarnamn. Nästa gång loggar du in med samma leverantör. I profilen kan du logga ut eller bekräfta att kontot ska raderas.
+Välj **Spela som gäst** för att spela Mot alla eller leda ett soffquiz. Dueller, vänner och chatt kräver ett konto. Du kan fortsätta med Apple eller Google direkt från välkomstvyn eller spara en gästprofil från **Profil**. Om du öppnar en duellinbjudan före inloggningen följer koden med. När du skapar ett nytt konto väljer du ett spelarnamn. Nästa gång loggar du in med samma leverantör. I profilen kan du logga ut eller bekräfta att kontot ska raderas.
 
 Appen hämtar tillgängliga inloggningsalternativ från `GET /api/auth/providers`. [Apples systemknapp](https://developer.apple.com/documentation/authenticationservices/asauthorizationappleidbutton) och [Googles inloggningsknapp](https://developers.google.com/identity/branding-guidelines) öppnar [ASWebAuthenticationSession](https://developer.apple.com/documentation/authenticationservices/aswebauthenticationsession). Workern hanterar leverantörernas OAuth-inställningar och nycklar. Appen öppnar bara HTTPS-adresser på samma server under `/api/auth/` och kontrollerar att svaret på `whoswiser://auth` har rätt engångsvärde. Den lokala verifieraren finns bara i minnet. Avbryts inloggningen kan spelaren försöka igen.
+
+## Vänner och chatt
+
+På startsidan visar **Vänner** antalet inkommande vänförfrågningar och olästa meddelanden. Båda spelarna behöver först godkänna [reglerna](https://whoswiser.com/regler). Dela eller kopiera din vänkod. Välj **Lägg till vän** för att skriva in någon annans kod med åtta tecken. Mellanslag och bindestreck går bra. Mottagaren kan acceptera eller avböja. Du kan dra tillbaka en skickad förfrågan.
+
+Välj **Chatta** för att skriva ett meddelande på högst 500 tecken och fem rader. Med **Utmana** får du bekräfta att du vill skicka en duellinbjudan i chatten. Mottagaren öppnar duellen med **Visa duellen** och väljer sedan om de vill anta utmaningen.
+
+Öppna menyn med tre punkter vid en förfrågan, spelare eller ett mottaget meddelande för att anmäla eller blockera. Du behöver inte godkänna reglerna för att anmäla. Under **Blockerade** kan du häva en blockering. Du hittar reglerna igen under **Regler och sparande**.
+
+De senaste 200 meddelandena sparas i högst 90 dagar. Om någon tar bort vänskapen eller blockerar den andra raderas chatten. Anmält innehåll kan sparas för granskning.
+
+För inloggade spelare tar en WebSocket mot `/api/friends/ws` i förgrunden emot ändringssignaler. Samma konto hämtar vänlistan och den öppna konversationen igen vid ändring och återanslutning. Historiken hämtas i grupper om 40. Vid omsändning används samma `nonce` så att ett avbrutet svar inte skapar dubbla meddelanden. Kontobyte och utloggning rensar den lokala vyn och utgående meddelanden.
 
 ## Starta lokalt
 
@@ -33,7 +45,7 @@ CAST_APP_ID =
 
 Rubriker, knappar och brödtext använder Nunito från `brand`. Korta entréer och återkoppling vid tryck följer iOS-inställningen **Minska rörelse**.
 
-Version 0.5.3 (bygge 13) hämtar ämnesbilderna från [den gemensamma bildkatalogen](../../brand/Categories.xcassets). De 24 kategorierna, **Blandat** och okända ämnen har var sin SVG. Xcode bevarar vektorerna och originalfärgerna. `CategoryArtwork.swift` kopplar svenska namn, äldre namn och kategori-id till rätt bild. Testmålet kontrollerar att alla bilder går att läsa ur den kompilerade katalogen och att namnen stämmer med [ämneslistan](../../questions/taxonomy.json).
+Version 0.6.0 (bygge 14) hämtar ämnesbilderna från [den gemensamma bildkatalogen](../../brand/Categories.xcassets). De 24 kategorierna, **Blandat** och okända ämnen har var sin SVG. Xcode bevarar vektorerna och originalfärgerna. `CategoryArtwork.swift` kopplar svenska namn, äldre namn och kategori-id till rätt bild. Testmålet kontrollerar att alla bilder går att läsa ur den kompilerade katalogen och att namnen stämmer med [ämneslistan](../../questions/taxonomy.json).
 
 Strecken bredvid frågenumret visar var du är i omgången. När du svarar får du en kort visuell bekräftelse direkt på knappen.
 
@@ -109,6 +121,8 @@ xcodebuild -project WhosWiser.xcodeproj -scheme WhosWiser \
   -configuration Debug -destination 'platform=iOS Simulator,name=iPhone 16 Pro' \
   -parallel-testing-enabled NO test
 ```
+
+`SocialTests` kontrollerar vänkoder, olästa meddelanden och historik. Testet med två lokala konton öppnar Vänner från gästläget, godkänner reglerna, skickar och drar tillbaka en förfrågan, accepterar en inkommande förfrågan och provar meddelanden och duellinbjudningar i båda riktningarna. Den andra spelaren använder HTTP mot samma lokala Worker som appen.
 
 `OAuthTests` kontrollerar verifieraren, startadressen, engångskoden och avbruten inloggning. I appens lokala simulatortest verifieras att gästläget spärrar både nya dueller och anslutning med kod. Testet använder sedan `POST /api/auth/test-account` på den lokala Workern för att prova en duell. Kör också en riktig inloggning med varje konfigurerad leverantör från ett HTTPS-bygge.
 

@@ -204,6 +204,8 @@ export const landing = defineGlobalStyles({
     ".front .join-bar label": { paddingInline: space.tight },
     ".front .join-bar input": { fontSize: "21px", letterSpacing: ".08em" },
     ".front .join-bar .sun-button": { paddingInline: space.item, fontSize: "17px" },
+    ".front footer .bound": { justifyContent: "center", flexWrap: "wrap", gap: `${space.tight} ${space.roomy}` },
+    ".front footer a:first-child": { width: "100%" },
   },
   "@media (max-width: 820px)": {
     ".showtime": { backgroundSize: "100% 100%, 140% 100%" },
@@ -223,8 +225,6 @@ export const landing = defineGlobalStyles({
     ".front .mode-art": { top: "-16px", right: "12px", width: "min(34%,120px)" },
     ".front .mode h3": { marginTop: space.roomy, fontSize: "34px" },
     ".front .topics ul": { gridTemplateColumns: "1fr" },
-    ".front footer .bound": { justifyContent: "center", flexWrap: "wrap", gap: `${space.tight} ${space.roomy}` },
-    ".front footer a:first-child": { width: "100%" },
   },
   "@media (max-width: 500px)": {
     ".showtime .wordmark": { width: "min(49vw,207px)" },

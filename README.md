@@ -7,6 +7,7 @@ Jetpack Compose, Android 8+) and [iOS](apps/ios/README.md) (SwiftUI, iOS 17+).
 The apps, [Soffquiz website](https://whoswiser.com/) and TV share one [Cloudflare Worker](apps/worker/README.md).
 
 - **Duell** pairs two signed-in players for six rounds of three questions. Share a link or a five-character invitation code. Both players need an [Apple or Google login](apps/worker/README.md#auth).
+- **Vänner** lets signed-in players exchange a private friend code, approve requests, chat one-to-one and invite a friend to a duel. [Community rules](https://whoswiser.com/regler) cover consent, reporting, blocking and deletion.
 - **Mot alla** ranks players on a fixed set of ten questions. Choose a category or play a mixed set.
 - **Soffquiz** puts the questions on the TV. Guests scan a QR code and answer in their phone browser without an account or app.
 
@@ -32,6 +33,20 @@ The native projects include PNG icons directly. For the web, export each icon wi
 The native apps use bundled Nunito with a shared spacing scale and the web
 uses a Latin subset of Nunito for headings. The license is in [brand/OFL.txt](brand/OFL.txt).
 Regenerate the subset with FontTools after replacing the source font.
+
+### Friends in 0.6.0
+
+<p>
+  <img src="screens/native/android-friends.png" width="23%" alt="Friend list on Android">
+  <img src="screens/native/android-chat.png" width="23%" alt="Chat on Android">
+  <img src="screens/native/ios-friends.png" width="23%" alt="Friend list on iOS">
+  <img src="screens/native/ios-chat.png" width="23%" alt="Chat and invitation on iOS">
+</p>
+
+To test locally with two profiles, see [Android](apps/android/README.md#vänner-och-chatt)
+and [iOS](apps/ios/README.md). Local test identities are unavailable on the public Worker.
+Check [moderation and account configuration](apps/worker/README.md#friends-and-moderation)
+before enabling public access.
 
 ### Category art and motion
 

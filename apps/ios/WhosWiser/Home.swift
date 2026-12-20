@@ -110,7 +110,7 @@ struct HomeView: View {
                     }.accessibilityLabel("Din profil, \(player.name)").accessibilityIdentifier("profile")
                 }
 
-                Button { game.requestDuel(.start) } label: {
+                Button { game.openFeature(.start) } label: {
                     VStack(spacing: Space.row) {
                         invitation
                         HStack(spacing: Space.item) {
@@ -133,7 +133,8 @@ struct HomeView: View {
                     mode("Mot alla", "10 frågor", .trophy, .butter, .pool)
                     mode("Soffquiz", "Spela på tv", .sofa, .lagoon, .host)
                 }.arrive(delay: 0.04)
-                Button { game.requestDuel(.join(game.pendingCode)) } label: {
+                FriendsEntry()
+                Button { game.openFeature(.join(game.pendingCode)) } label: {
                     HStack(spacing: Space.item) {
                         Image(systemName: "number").font(.system(size: 16, weight: .semibold)).foregroundStyle(Color.violet)
                             .frame(width: 36, height: 36).background(Color.mist, in: Circle()).accessibilityHidden(true)
@@ -145,7 +146,7 @@ struct HomeView: View {
                 if game.signedIn {
                     duelList
                 } else {
-                    Label("Logga in med Apple eller Google för att spela dueller.", systemImage: "person.crop.circle")
+                    Label("Logga in med Apple eller Google för att spela dueller och chatta med vänner.", systemImage: "person.crop.circle")
                         .font(.rounded(15, .semibold)).foregroundStyle(Color.muted)
                         .padding(.horizontal, Space.compact)
                 }

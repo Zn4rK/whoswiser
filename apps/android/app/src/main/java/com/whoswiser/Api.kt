@@ -133,7 +133,7 @@ internal suspend fun postAnswer(url: URL, bearer: String?, body: JsonObject, ver
     }
 }
 
-private suspend fun <T> exchange(
+internal suspend fun <T> exchange(
     url: URL, bearer: String?, body: JsonObject?, streamAnswer: Boolean = false,
     read: suspend (HttpURLConnection) -> T,
 ): T = withContext(Dispatchers.IO) {

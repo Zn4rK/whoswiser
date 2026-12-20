@@ -15,6 +15,8 @@ sealed interface Screen {
     data object Welcome : Screen
     data class Account(val destination: AfterLogin) : Screen
     data object Home : Screen
+    data object Friends : Screen
+    data class Chat(val id: String) : Screen
     data object Join : Screen
     data class Challenge(val invite: Invite) : Screen
     data class Match(val duel: Duel) : Screen
@@ -90,6 +92,8 @@ class Game(app: Application) : AndroidViewModel(app) {
     val hasSession get() = api.token != null
     val savedGuest get() = api.hasGuest
     val guest get() = !provider.isLoginProvider()
+    internal var social by mutableStateOf<Social?>(null)
+        private set
 
     var provider by mutableStateOf<String?>(null)
         private set
@@ -128,6 +132,8 @@ class Game(app: Application) : AndroidViewModel(app) {
     }
 
     private fun resetPlayer() {
+        social?.close()
+        social = null
         cachedPool = null
         name = ""
         provider = null
@@ -188,6 +194,12 @@ class Game(app: Application) : AndroidViewModel(app) {
         profileId = user.id
         name = user.name
         provider = user.provider
+        social?.close()
+        social = if (guest) null else Social(
+            user.id, SocialApi(api.origin, requireNotNull(api.token)), viewModelScope
+        ) {
+            if (profileId == user.id && !busy) perform { throw ApiError("unauthorized") }
+        }
         show(user.nextScreen(inviteCode, destination))
         if (guest) {
             duels = emptyList()
@@ -198,6 +210,7 @@ class Game(app: Application) : AndroidViewModel(app) {
 
     private fun show(next: Screen) {
         disconnected = false
+        if (screen is Screen.Chat && next !is Screen.Chat) social?.leaveChat()
         screen = next
     }
 
@@ -247,6 +260,17 @@ class Game(app: Application) : AndroidViewModel(app) {
         val session = api.call<Session>("users", buildJsonObject { put("name", nick.trim()) })
         api.replaceSession(session.token)
         enter(session.user)
+    }
+
+    internal val canTestAccount get() = BuildConfig.DEBUG && guest && hasSession && localTestOrigin(api.origin)
+
+    internal fun linkLocalAccount() = perform {
+        if (!canTestAccount) return@perform
+        val destination = (screen as? Screen.Account)?.destination ?: AfterLogin.Home
+        val session = api.call<Session>("auth/test-account", emptyBody)
+        if (session.user.id != profileId || !session.user.provider.isLoginProvider()) throw ApiError("auth_failed")
+        api.replaceSession(session.token, keepRoom = true)
+        enter(session.user, destination)
     }
 
     internal fun startLogin(provider: String, switch: Boolean = false) = perform {
@@ -363,6 +387,7 @@ class Game(app: Application) : AndroidViewModel(app) {
     fun back() {
         if (busy) return
         when (val page = screen) {
+            is Screen.Chat -> friends()
             is Screen.Play -> if (page.route.startsWith("duels/")) match(page.route.substringAfter('/')) else browse()
             is Screen.Ready, is Screen.Result -> browse()
             is Screen.Challenge -> show(Screen.Join)
@@ -371,6 +396,15 @@ class Game(app: Application) : AndroidViewModel(app) {
     }
 
     fun profile() = perform(HomeAction.Profile) { show(Screen.PlayerProfile(api.call("profile"))) }
+
+    fun friends() {
+        if (busy) return
+        show(if (guest) Screen.Account(AfterLogin.Friends) else Screen.Friends)
+    }
+
+    internal fun chat(id: String) {
+        if (!busy && !guest && social?.open(id) == true) show(Screen.Chat(id))
+    }
     private fun canDuel(destination: AfterLogin): Boolean {
         if (guest) show(Screen.Account(destination))
         return !guest

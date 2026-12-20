@@ -47,8 +47,10 @@ extension Game {
                 do { try await startDuel() }
                 catch { path = []; throw error }
             case .join, .existing:
-                requestDuel(intent)
+                openFeature(intent)
                 pendingCode = ""
+            case .friends:
+                openFeature(intent)
             }
         } else {
             openInvite()
@@ -220,7 +222,7 @@ struct AccountPanel: View {
             } else {
                 Label("Spara din profil", systemImage: "person.crop.circle.badge.plus")
                     .font(.sectionHeading)
-                Text("Logga in för att spela dueller och behålla dina poäng när du byter mobil.")
+                Text("Logga in för att spela dueller, chatta med vänner och behålla dina poäng när du byter mobil.")
                     .font(.gameBody).foregroundStyle(Color.muted)
                 ProviderChoices()
             }
@@ -259,16 +261,21 @@ struct AccountPanel: View {
     }
 }
 
-struct DuelGate: View {
-    let intent: DuelIntent
+struct AccountGate: View {
+    let intent: AccountIntent
     @Environment(Game.self) private var game
 
     var body: some View {
-        Page(title: "Duell", icon: .duel) {
+        Page(title: intent == .friends ? "Vänner" : "Duell", icon: intent == .friends ? nil : .duel) {
             VStack(spacing: Space.row) {
-                GameIcon.duel.art(88).arrive()
-                Text("Dueller kräver konto").font(.rounded(25, .heavy))
-                Text("Logga in för att utmana vänner och fortsätta spela på en annan enhet.")
+                if intent == .friends {
+                    Image(systemName: "person.2.fill").font(.system(size: 36, weight: .semibold))
+                        .foregroundStyle(Color.violet).frame(width: 88, height: 88)
+                        .background(Color.mist, in: Circle()).accessibilityHidden(true).arrive()
+                } else { GameIcon.duel.art(88).arrive() }
+                Text(intent == .friends ? "Vänner kräver konto" : "Dueller kräver konto").font(.rounded(25, .heavy))
+                Text(intent == .friends ? "Logga in för att lägga till vänner, chatta och utmana varandra." :
+                        "Logga in för att utmana vänner och fortsätta spela på en annan enhet.")
                     .font(.gameBody).foregroundStyle(Color.muted)
                 if case .join(let code) = intent, !code.isEmpty {
                     Text("Din duellkod är \(code)").font(.rounded(17)).foregroundStyle(Color.violet)

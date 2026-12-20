@@ -75,6 +75,9 @@ internal fun ProviderOptions(game: Game) {
         }
         else -> Copy("Inloggning är inte tillgänglig just nu.", centered = true, size = 14)
     }
+    if (game.canTestAccount) TextButton(onClick = game::linkLocalAccount, enabled = !game.busy) {
+        Text("Länka lokalt testkonto")
+    }
 }
 
 @Composable
@@ -144,16 +147,26 @@ internal fun ProfileAccount(game: Game) {
 @Composable
 internal fun DuelSignIn(game: Game, destination: AfterLogin) {
     LaunchedEffect(game.origin) { game.loadProviders() }
-    Header(if (destination == AfterLogin.CreateDuel) "Ny duell" else "Duell", game::home)
-    GameArt(R.drawable.duel, 136, Modifier.arrive())
+    val friends = destination == AfterLogin.Friends
+    Header(when (destination) {
+        AfterLogin.Friends -> "Vänner"
+        AfterLogin.CreateDuel -> "Ny duell"
+        else -> "Duell"
+    }, game::home)
+    GameArt(if (friends) R.drawable.ic_friends else R.drawable.duel, 136, Modifier.arrive())
     Tile {
         Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(Space.group)) {
             if (game.retryLogin) RetryLogin(game)
             else {
-                Title(if (game.inviteCode.isEmpty()) "Redo för en duell?" else "Du är utmanad!", 25, centered = true)
-                if (game.inviteCode.isNotEmpty()) Tag("Duellkod · ${game.inviteCode}")
-                Copy("Du behöver ett konto för att spela dueller. Dina resultat följer med när du sparar gästprofilen.", centered = true)
+                if (friends) {
+                    Title("Samla dina vänner", 25, centered = true)
+                    Copy("Logga in för att lägga till vänner, chatta och utmana varandra. Dina resultat följer med.", centered = true)
+                } else {
+                    Title(if (game.inviteCode.isEmpty()) "Redo för en duell?" else "Du är utmanad!", 25, centered = true)
+                    if (game.inviteCode.isNotEmpty()) Tag("Duellkod · ${game.inviteCode}")
+                    Copy("Du behöver ett konto för att spela dueller. Dina resultat följer med när du sparar gästprofilen.", centered = true)
+                }
                 ProviderOptions(game)
             }
         }
