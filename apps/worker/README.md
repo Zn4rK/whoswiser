@@ -151,6 +151,57 @@ secret is not set:
 - `GET /api/admin/questions` — quarantined, reported and suspicious questions from all shards.
 - `POST /api/admin/questions/:id/clear` — back in rotation; earlier reports stop counting.
 
+## Friends and moderation
+
+Native clients use [the social contract](../../packages/shared/src/social.ts) with a verified
+account bearer. Guests and room tickets cannot use it. Both parties must accept the
+[community rules](https://whoswiser.com/regler) before sharing friend codes. A request
+is addressed by the random eight-character code, never by display name. Only the recipient
+can accept or decline. After a decline, the sender must wait 24 hours to ask again.
+
+A single SQLite-backed `SocialDO` serializes changes to links, blocks, read cursors,
+chat history and reports. The setup favors simplicity for the test audience. Monitor
+load, storage and concurrent sockets before expanding. No social calls are needed for
+QR guests. The hibernating `/api/friends/ws` socket uses a bearer header and only sends
+a change signal. Clients fetch private data over authenticated HTTPS. There are no
+background push notifications. The server stores plain text for delivery and moderation.
+There is no end-to-end encryption.
+
+- Up to 100 pending or accepted relationships per player. Each sender may attempt 10
+  friend codes per minute and 50 per day, send 30 texts and 3 invitations per minute,
+  and file 15 reports per minute. A nonce deduplicates sends in retained chat history.
+- Read pages of 40 messages using `?before=<oldest-id>`. Each conversation keeps the
+  latest 200 messages for up to 90 days. The read cursor never advances beyond an
+  existing message in that conversation. The sender does not see read receipts.
+- Removing or blocking a friend clears the conversation on both sides. Unblocking
+  leaves the players disconnected. Direct invitations and rematches require the same
+  friendship. Messages, social links, blocks and associated reports are erased when an
+  account is deleted. Game results have a separate lifecycle.
+- The plain-text filter is a first pass. Arrange human review of incoming reports,
+  publish a monitored support contact and verify sign-in before inviting real users.
+  Only reported content is copied to the review queue, for at most 90 days after the
+  report. Dismissing a report or suspending the reported user removes that report.
+
+Use a separate, private `SOCIAL_MODERATOR_TOKEN` Worker secret and provide it to the
+moderator's command line via the environment or macOS Keychain (service
+`com.whoswiser.moderation`, account `whoswiser.com`). If absent, the Worker falls back
+to `ADMIN_TOKEN`. If both are missing, access is closed. Never share credentials or
+reports with players, put them in the apps, or commit them. From the repository root,
+run Node 22.18+ and use `--local` before the verb for local development.
+
+```sh
+node scripts/moderate-chat.ts list
+node scripts/moderate-chat.ts list 50        # after report ID 50
+node scripts/moderate-chat.ts dismiss 42
+node scripts/moderate-chat.ts suspend 42     # report ID, removes all of this player's social links and chats
+node scripts/moderate-chat.ts restore PLAYER_UUID
+```
+
+Record the target UUID privately before suspension for any appeal. Restoration allows new
+requests. Deleted conversations cannot be restored. The production CLI connects only to
+`https://whoswiser.com/api/admin/social`. The local flag uses a fixed development token
+and loopback address.
+
 ## Auth
 
 Duels require a verified account for both players, including invitations and rematches.

@@ -6,6 +6,7 @@
   "compatibility_flags": ["nodejs_compat"],
   "durable_objects": {
     "bindings": [
+      { "name": "SOCIAL", "class_name": "SocialDO" },
       { "name": "ACCOUNTS", "class_name": "AccountDO" },
       { "name": "ROOM", "class_name": "RoomDO" },
       { "name": "USER", "class_name": "UserDO" },
@@ -21,7 +22,8 @@
     { "tag": "v1", "new_sqlite_classes": ["UserDO", "DuelDO", "SetDO", "DirectoryDO"] },
     { "tag": "v2", "new_sqlite_classes": ["StatsDO", "LadderDO"] },
     { "tag": "v3", "new_sqlite_classes": ["RoomDO"] },
-    { "tag": "v4", "new_sqlite_classes": ["AccountDO"] }
+    { "tag": "v4", "new_sqlite_classes": ["AccountDO"] },
+    { "tag": "v5", "new_sqlite_classes": ["SocialDO"] }
   ],
   // Dev defaults only. Production: `wrangler secret put AUTH_SECRET` and `wrangler secret put ADMIN_TOKEN`.
   "vars": { "AUTH_SECRET": "dev-only-secret-change-me", "ADMIN_TOKEN": "dev-only-admin-token" }

@@ -4,6 +4,7 @@
  * native Swift and Kotlin clients. See `routes` at the bottom for the endpoints.
  */
 import { z } from "zod";
+import { socialRoutes, socialAdminRoutes } from "./social";
 
 export const UserSchema = z.object({ id: z.string(), name: z.string() });
 export type User = z.infer<typeof UserSchema>;
@@ -294,6 +295,7 @@ export const ErrorCodeSchema = z.enum([
   "app_required",
   "not_found",
   "bad_request",
+  "social_conflict", "social_limit", "social_rules", "social_suspended", "social_content",
   "not_your_turn",
   "duel_full",
   "duel_finished",
@@ -386,6 +388,7 @@ export type RoomView = z.infer<typeof RoomViewSchema>;
 /** Host commands use normal bearer auth. Reading the TV screen is public.
  * QR guests join and answer with a client-generated X-Room-Ticket (32 random bytes, hex). */
 export const routes = {
+  ...socialRoutes,
   watchRoom: { method: "GET", path: "/api/rooms/:code/ws", response: z.union([RoomViewSchema, ErrorBodySchema]) },
   createRoom: { method: "POST", path: "/api/rooms", body: RoomCreateSchema.optional(), response: RoomViewSchema },
   roomParticipation: { method: "POST", path: "/api/rooms/:code/participation", body: RoomParticipationSchema, response: RoomViewSchema },
@@ -426,6 +429,7 @@ export const routes = {
 
 /** Reviewer endpoints. They take `Authorization: Bearer <ADMIN_TOKEN>` instead of a player token. */
 export const adminRoutes = {
+  ...socialAdminRoutes,
   reviewList: { method: "GET", path: "/api/admin/questions", response: z.array(AdminQuestionSchema) },
   clearQuarantine: { method: "POST", path: "/api/admin/questions/:id/clear", response: AdminQuestionSchema },
 } as const;

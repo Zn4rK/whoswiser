@@ -1,7 +1,7 @@
 import { SqliteDurableObject } from "durable-db/db";
 import type { Provider } from "@whoswiser/shared";
 import { digest, randomKey, type Viewer } from "./auth";
-import { userStub, type Env } from "./env";
+import { socialStub, userStub, type Env } from "./env";
 import { revokeApple } from "./oidc";
 
 export type Login = {
@@ -53,8 +53,9 @@ export class AccountDO extends SqliteDurableObject<Env> {
     ).toArray()[0] ?? null;
   }
 
-  logout(viewer: Viewer, hash: string) {
+  async logout(viewer: Viewer, hash: string) {
     this.sql.exec("DELETE FROM sessions WHERE hash=? AND user_id=?", hash, viewer.id);
+    await socialStub(this.env).disconnect(hash);
   }
 
   private flow(state: string): Pending | null {
@@ -145,7 +146,13 @@ export class AccountDO extends SqliteDurableObject<Env> {
       this.sql.exec("INSERT OR IGNORE INTO removals (id, revocation) VALUES (?,?)", id, freshRevocation ?? row?.revocation ?? null);
     });
     await this.schedule(Date.now() + 1000);
+    await this.erasePlayer(id);
+  }
+
+  private async erasePlayer(id: string) {
     await userStub(this.env, id).erase(id);
+    // Remove the profile first so a delayed first visit cannot recreate membership.
+    await socialStub(this.env).erase(id);
   }
 
   async alarm() {
@@ -157,7 +164,7 @@ export class AccountDO extends SqliteDurableObject<Env> {
     ).toArray();
     for (const { id, revocation, failures } of jobs) {
       try {
-        await userStub(this.env, id).erase(id);
+        await this.erasePlayer(id);
         if (revocation) await revokeApple(this.env, revocation);
         this.sql.exec("DELETE FROM removals WHERE id=?", id);
       } catch {

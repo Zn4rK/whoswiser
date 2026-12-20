@@ -22,7 +22,7 @@ import {
   type User,
 } from "@whoswiser/shared";
 import { bankSv } from "@whoswiser/shared/bank";
-import { directoryStub, duelStub, userStub, type Env } from "./env";
+import { directoryStub, duelStub, socialStub, userStub, type Env } from "./env";
 import { answerResponse, peekStats, recordAnswer } from "./record";
 import { attempt, type Result } from "./result";
 
@@ -39,7 +39,7 @@ export class DuelDO extends SqliteDurableObject<Env> {
       "CREATE TABLE IF NOT EXISTS duel (id INTEGER PRIMARY KEY CHECK (id = 1), state TEXT NOT NULL)",
     ]] },
   };
-  private state: DuelState | null = null;
+  private state: (DuelState & { friendLink?: string }) | null = null;
 
   constructor(ctx: DurableObjectState, env: Env) {
     super(ctx, env);
@@ -51,9 +51,10 @@ export class DuelDO extends SqliteDurableObject<Env> {
     this.ctx.setWebSocketAutoResponse(new WebSocketRequestResponsePair('{"type":"ping"}', '{"type":"pong"}'));
   }
 
-  async create(id: string, code: string, players: User[]): Promise<DuelView> {
+  async create(id: string, code: string, players: User[], friendLink?: string): Promise<DuelView> {
     const now = Date.now();
     this.state = newDuel(id, code, players[0]!, now);
+    if (friendLink) this.state.friendLink = friendLink;
     if (players[1]) joinDuel(this.state, players[1], now);
     await this.commit();
     return viewFor(this.state, 0, bankSv);
@@ -82,8 +83,16 @@ export class DuelDO extends SqliteDurableObject<Env> {
     return !!host && !!await userStub(this.env, host.id).profile();
   }
 
+  private async permits(userId: string) {
+    const host = this.state?.players[0]?.id;
+    if (!host) return false;
+    if (host === userId) return true;
+    if (!userId) return !this.state?.friendLink;
+    return socialStub(this.env).permitsDuel(host, userId, this.state?.friendLink);
+  }
+
   async invite(userId: string): Promise<Result<InviteInfo>> {
-    if (!await this.hostActive()) return unknownDuel;
+    if (!await this.hostActive() || !await this.permits(userId)) return unknownDuel;
     return attempt(() => {
       const state = this.loaded();
       const view = viewFor(state, 0, bankSv);
@@ -98,7 +107,7 @@ export class DuelDO extends SqliteDurableObject<Env> {
   }
 
   async join(user: User): Promise<Result<DuelView>> {
-    if (!await this.hostActive()) return unknownDuel;
+    if (!await this.hostActive() || !await this.permits(user.id)) return unknownDuel;
     return this.mutate((state) => {
       joinDuel(state, user, Date.now());
       return viewFor(state, this.seat(user.id), bankSv);
@@ -164,12 +173,13 @@ export class DuelDO extends SqliteDurableObject<Env> {
       // The account can already be gone while this duel is still queued for cleanup.
       const players = await Promise.all(state.players.map((player) => userStub(this.env, player.id).profile()));
       if (players.some((player) => !player)) return null;
+      if (!await socialStub(this.env).permitsDuel(state.players[0]!.id, state.players[1]!.id, state.friendLink)) return null;
       if (state.rematchId) return state.rematchId;
       const newId = crypto.randomUUID();
       const newCode = await directoryStub(this.env).claim(newId);
       const challenger = state.players[seat.value]!;
       const opponent = state.players[seat.value === 0 ? 1 : 0]!;
-      await duelStub(this.env, newId).create(newId, newCode, [challenger, opponent]);
+      await duelStub(this.env, newId).create(newId, newCode, [challenger, opponent], state.friendLink);
       state.rematchId = newId;
       state.updatedAt = Date.now();
       await this.commit();
@@ -202,7 +212,7 @@ export class DuelDO extends SqliteDurableObject<Env> {
     else await this.schedule();
   }
 
-  private loaded(): DuelState {
+  private loaded(): DuelState & { friendLink?: string } {
     if (!this.state) throw new GameError("not_found", "Unknown duel");
     return this.state;
   }

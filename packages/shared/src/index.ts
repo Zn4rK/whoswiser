@@ -1,5 +1,6 @@
 export * from "./config";
 export * from "./contract";
+export * from "./social";
 export * from "./errors";
 export * from "./rng";
 export * from "./taxonomy";

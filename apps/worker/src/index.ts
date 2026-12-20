@@ -29,6 +29,7 @@ import {
   type Session,
   type User,
 } from "@whoswiser/shared";
+import { friends, moderation } from "./social-api";
 import { identity } from "./identity";
 export { AccountDO } from "./account-do";
 import { authenticate, signToken, verifyToken, type Viewer } from "./auth";
@@ -37,6 +38,7 @@ import { directoryStub, duelStub, roomStub, setStub, STATS_SHARDS, statsShard, s
 import { unwrap } from "./result";
 import { ANSWER_STREAM } from "./record";
 
+export { SocialDO } from "./social-do";
 export { RoomDO } from "./room-do";
 export { DirectoryDO } from "./directory-do";
 export { LadderDO } from "./ladder-do";
@@ -90,12 +92,16 @@ app.get("/invites/:code", async (c) => {
   return c.json(await unwrap(duelStub(c.env, duelId).invite(viewer ?? "")));
 });
 
-/** Reviewer endpoints, behind their own secret. Closed entirely when ADMIN_TOKEN is not set. */
+/** Review endpoints are closed by default. Never put a moderator token in a client. */
 app.use("/admin/*", async (c, next) => {
   const given = c.req.header("Authorization")?.replace(/^Bearer /, "");
-  if (!c.env.ADMIN_TOKEN || given !== c.env.ADMIN_TOKEN) throw new GameError("unauthorized");
+  const social = /^\/api\/admin\/social(?:\/|$)/.test(c.req.path);
+  const required = (social && c.env.SOCIAL_MODERATOR_TOKEN) || c.env.ADMIN_TOKEN;
+  if (!required || given !== required) throw new GameError("unauthorized");
   await next();
 });
+
+app.route("/admin/social", moderation);
 
 /** Reported, quarantined and statistically suspicious questions, most reported first. */
 app.get("/admin/questions", async (c) => {
@@ -170,7 +176,7 @@ app.post("/rooms/:code/answer", async (c) => {
 
 /** Everything below needs a token. WebSockets can't set headers, so `?token=` is accepted too. */
 app.use("*", async (c, next) => {
-  const socket = c.req.header("Upgrade") === "websocket" && c.req.path.endsWith("/ws");
+  const socket = c.req.header("Upgrade") === "websocket" && c.req.path.endsWith("/ws") && !c.req.path.startsWith("/api/friends");
   const token = c.req.header("Authorization")?.replace(/^Bearer /, "") ?? (socket ? c.req.query("token") : undefined);
   const viewer = await authenticate(token, c.env);
   if (!viewer) throw new GameError("unauthorized");
@@ -178,6 +184,8 @@ app.use("*", async (c, next) => {
   c.set("viewer", viewer);
   await next();
 });
+
+app.route("/friends", friends);
 
 const requireAccount: import("hono").MiddlewareHandler<App> = async (c, next) => {
   if (!c.var.viewer.provider) throw new GameError("account_required");

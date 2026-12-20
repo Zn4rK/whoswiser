@@ -1,3 +1,4 @@
+import type { SocialDO } from "./social-do";
 import type { AccountDO } from "./account-do";
 import { hashSeed } from "@whoswiser/shared";
 import type { DirectoryDO } from "./directory-do";
@@ -9,6 +10,7 @@ import type { StatsDO } from "./stats-do";
 import type { UserDO } from "./user-do";
 
 export interface Env {
+  SOCIAL: DurableObjectNamespace<SocialDO>;
   ROOM: DurableObjectNamespace<RoomDO>;
   USER: DurableObjectNamespace<UserDO>;
   DUEL: DurableObjectNamespace<DuelDO>;
@@ -26,6 +28,8 @@ export interface Env {
   APPLE_PRIVATE_KEY?: string;
   /** Unlocks /api/admin/*. Unset means the admin endpoints are closed. */
   ADMIN_TOKEN?: string;
+  /** A reviewer of chat reports does not need question administration rights. */
+  SOCIAL_MODERATOR_TOKEN?: string;
 }
 
 /**
@@ -45,4 +49,5 @@ export const statsStub = (env: Env, questionId: string) => statsShard(env, hashS
 export const ladderStub = (env: Env) => env.LADDER.get(env.LADDER.idFromName("ladder"));
 export const roomStub = (env: Env, code: string) => env.ROOM.get(env.ROOM.idFromName(code));
 
+export const socialStub = (env: Env) => env.SOCIAL.getByName("friends");
 export const accountStub = (env: Env) => env.ACCOUNTS.getByName("identity");
