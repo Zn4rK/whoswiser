@@ -191,7 +191,8 @@ struct ProviderChoices: View {
                         .frame(minHeight: Layout.target)
                 }
             } else {
-                ProgressView().tint(Color.violet).frame(minHeight: Layout.target)
+                Text("Hämtar inloggningsalternativ …").font(.gameCaption)
+                    .foregroundStyle(Color.muted).frame(minHeight: Layout.target)
             }
         }
         .frame(maxWidth: .infinity)
@@ -238,6 +239,9 @@ struct AccountPanel: View {
                     .frame(maxWidth: .infinity, minHeight: Layout.target, alignment: .leading)
             }
             .accessibilityIdentifier("auth-delete")
+            if game.busy {
+                Text("Uppdaterar din profil …").font(.gameCaption).foregroundStyle(Color.violet)
+            }
         }
         .padding(Space.card).panel()
         .alert("Logga ut?", isPresented: $logout) {

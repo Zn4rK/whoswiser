@@ -246,8 +246,7 @@ struct SofaScreen: View {
                 Button(action: end ? restart : advance) {
                     HStack {
                         Text(title)
-                        if advancing { ProgressView() }
-                        else { Image(systemName: end ? "arrow.clockwise" : "arrow.right") }
+                        Image(systemName: end ? "arrow.clockwise" : "arrow.right")
                     }
                     .foregroundStyle(Color.ink).padding(.horizontal, 18)
                     .frame(height: max(Layout.target, 44 * scale)).panel(.sun, radius: 16)

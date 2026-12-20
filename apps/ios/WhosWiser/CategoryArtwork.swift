@@ -1,7 +1,9 @@
+import Foundation
+
 /// Match the Swedish names and legacy aliases in packages/shared/src/categories.ts.
 /// Only known identifiers may select an image from the app's asset catalogs.
 enum CategoryArtwork {
-    private static let names = [
+    private static let canonical = [
         "Geografi": "geografi",
         "Flaggor och huvudstäder": "flaggor-och-huvudstader",
         "Historia": "historia",
@@ -26,6 +28,8 @@ enum CategoryArtwork {
         "Företag och varumärken": "foretag-och-varumarken",
         "Vardag och traditioner": "vardag-och-traditioner",
         "Fordon och resor": "fordon-och-resor",
+    ]
+    private static let aliases = [
         "Djur och natur": "djur",
         "Språk": "sprak-och-ord",
         "Konst och kultur": "konst-och-design",
@@ -35,11 +39,22 @@ enum CategoryArtwork {
         "Samhälle": "vardag-och-traditioner",
         "Blandat": "mixed",
     ]
-    private static let ids = Set(names.values)
+    private static let ids = Set(canonical.values).union(["mixed"])
+
+    /// Same initial order as the Swedish question bank. No network request or
+    /// guessed availability is needed to show the first tappable shelves.
+    static let categories = canonical.keys.sorted {
+        $0.compare($1, locale: Locale(identifier: "sv_SE")) == .orderedAscending
+    }
+
+    static func orderedCategories(including server: [String]) -> [String] {
+        var known = Set(categories)
+        return categories + server.filter { known.insert($0).inserted }
+    }
 
     /// An absent category is the mixed pool. A new, unrecognized category has its own fallback.
     static func name(for category: String?) -> String {
         guard let category else { return "mixed" }
-        return names[category] ?? (ids.contains(category) ? category : "unknown")
+        return canonical[category] ?? aliases[category] ?? (ids.contains(category) ? category : "unknown")
     }
 }

@@ -9,6 +9,11 @@ struct DuelView: View {
     @State private var failed = false
     @State private var copied = false
 
+    init(id: String, preview: Duel?) {
+        self.id = id
+        _duel = State(initialValue: preview?.id == id ? preview : nil)
+    }
+
     var body: some View {
         Page(title: "Duell", icon: .duel) {
             if let duel {
@@ -16,7 +21,7 @@ struct DuelView: View {
                 if duel.status == "open" { invitation(duel) }
                 controls(duel)
                 rounds(duel)
-            } else if !failed { ProgressView() }
+            } else if !failed { Label("Hämtar duellen …", systemImage: "person.2").font(.gameBody) }
             if failed { RetryView { await load() } }
         }
         .task(id: phase) {
@@ -37,6 +42,7 @@ struct DuelView: View {
             failed = false
             if current.action == .pick, profile == nil { profile = try? await game.api.get("profile") }
         } catch {
+            guard !Task.isCancelled else { return }
             failed = true
             if (error as? Failure)?.code == "unauthorized" { game.handle(error) }
         }
@@ -94,9 +100,11 @@ struct DuelView: View {
         case .pick:
             Text("Välj kategori för rond \(duel.round + 1)").font(.sectionHeading)
             ForEach(duel.categoryChoices, id: \.self) { category in
+                let selected = game.selection == .category(category)
                 Button {
-                    game.perform {
+                    game.choose(.category(category)) {
                         let picked: Duel = try await game.api.post("duels/\(id)/category", ["category": category, "open": true])
+                        try Task.checkCancellation()
                         self.duel = picked
                         // Only the active picker may open a timed question automatically.
                         if picked.action == .play, game.path.last == .duel(id), phase == .active {
@@ -108,14 +116,16 @@ struct DuelView: View {
                         CategoryIcon(category: category)
                         VStack(alignment: .leading, spacing: Space.detail) {
                             Text(category).font(.rounded(18))
-                            if let record = profile?.categories.first(where: { $0.category == category }) {
+                            if selected {
+                                Text("Öppnar frågan …").font(.gameCaption)
+                            } else if let record = profile?.categories.first(where: { $0.category == category }) {
                                 Text(record.record).font(.gameCaption).foregroundStyle(Color.muted)
                             }
                         }
                         Spacer(minLength: 0)
                         Image(systemName: "chevron.right").font(.system(size: 15, weight: .semibold))
-                    }.multilineTextAlignment(.leading).padding(Space.row).panel()
-                }.accessibilityIdentifier("duel-category")
+                    }.multilineTextAlignment(.leading).padding(Space.row).panel(selected ? .sea : .white)
+                }.accessibilityIdentifier("duel-category").disabled(game.selection != nil)
             }
         case .play:
             Button { play(duel) } label: { ActionLabel("Spela rond \(duel.round + 1)", "play.fill") }
@@ -132,10 +142,10 @@ struct DuelView: View {
                             game.path = [.duel(next)]
                         } else {
                             let next: Duel = try await game.api.post("duels/\(id)/rematch")
-                            game.path = [.duel(next.id)]
+                            game.showDuel(next)
                         }
                     }
-                } label: { ActionLabel(duel.rematchId == nil ? "Spela igen" : "Öppna returmötet", "arrow.clockwise") }
+                } label: { ActionLabel(game.busy ? "Öppnar returmötet …" : duel.rematchId == nil ? "Spela igen" : "Öppna returmötet", "arrow.clockwise") }
             }
         }
     }

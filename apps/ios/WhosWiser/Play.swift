@@ -19,6 +19,7 @@ struct PlayView: View {
     @State private var reportSheet = false
     @State private var reported = false
     @State private var revealNumber = 0
+    @State private var openingNext = false
     @State private var deadline = ContinuousClock.now
     @State private var showExit = false
     @Environment(\.accessibilityReduceMotion) private var reduced
@@ -80,14 +81,15 @@ struct PlayView: View {
                             .padding(.horizontal, Space.page).padding(.top, Space.item).padding(.bottom, Space.bottom)
                         }
                         .scrollDisabled(!started)
-                        .id(revealNumber)
+                        .id(question.startsAt)
                     }
                 }
             } else if failed {
                 RetryView { revealNumber += 1 }.panel().padding()
             } else {
                 Spacer()
-                ProgressView().tint(.violet)
+                Label("Hämtar frågan …", systemImage: "questionmark.bubble")
+                    .font(.gameBody).foregroundStyle(Color.muted)
                 Spacer()
             }
         }
@@ -139,7 +141,6 @@ struct PlayView: View {
                         .accessibilityIdentifier("verdict")
                 } else if locked {
                     HStack(spacing: Space.compact) {
-                        if !failedAnswer { ProgressView().tint(.violet) }
                         Text(failedAnswer ? "Svaret kunde inte skickas" : choice == nil ? "Tiden är ute" : "Svar valt")
                     }.font(.rounded(16, .bold)).foregroundStyle(Color.ink)
                 } else {
@@ -189,19 +190,17 @@ struct PlayView: View {
 
     @ViewBuilder private func details(_ result: Verdict) -> some View {
         Button {
-            guard self.result?.questionId == result.questionId else { return }
+            guard !openingNext, self.result?.questionId == result.questionId else { return }
             impact.impactOccurred()
             if !result.done {
-                question = nil
-                self.result = nil
-                submission = nil
+                openingNext = true
                 revealNumber += 1
             } else if pool, let id = path.split(separator: "/").last {
                 game.path = [.pool, .results(String(id))]
             } else { dismiss() }
         } label: {
-            ActionLabel(result.done ? (pool ? "Se resultatet" : "Se ronden") : "Nästa fråga", "arrow.right", .sun)
-        }.padding(.top, Space.compact).accessibilityIdentifier("continue")
+            ActionLabel(openingNext ? "Hämtar frågan …" : result.done ? (pool ? "Se resultatet" : "Se ronden") : "Nästa fråga", "arrow.right", .sun)
+        }.disabled(openingNext).padding(.top, Space.compact).accessibilityIdentifier("continue")
         VStack(alignment: .leading, spacing: Space.item) {
             if let explanation = result.explanation {
                 HStack(alignment: .top, spacing: Space.item) {
@@ -220,7 +219,7 @@ struct PlayView: View {
             Button { reportSheet = true } label: {
                 Label(reported ? "Rapporterad" : "Rapportera frågan", systemImage: "flag")
                     .frame(minHeight: Layout.target).contentShape(Rectangle())
-            }.disabled(reported)
+            }.disabled(reported || openingNext)
         }.font(.rounded(15, .medium)).foregroundStyle(Color.ink).tint(.violet)
             .frame(maxWidth: .infinity, alignment: .leading).padding(Space.card).panel().arrive()
     }
@@ -229,22 +228,21 @@ struct PlayView: View {
     // preserving elapsed time on resume, including when a previously seen slot is reopened.
     private func reveal() async {
         let first = revealNumber == 0 ? opening : nil
-        if first == nil {
-            question = nil
-            started = false
-        }
-        result = nil
-        choice = nil
-        submission = nil
         failed = false
-        failedAnswer = false
-        reported = false
         do {
             let opened: OpeningQuestion
             if let first { opened = first }
             else { opened = try await game.api.post("\(path)/reveal") }
             try Task.checkCancellation()
             let start = opened.start
+            // Keep the previous verdict in place until the next real question arrives.
+            openingNext = false
+            started = start <= .now
+            result = nil
+            choice = nil
+            submission = nil
+            failedAnswer = false
+            reported = false
             deadline = start.advanced(by: .milliseconds(opened.value.timeLimitMs))
             question = opened.value
             impact.prepare()
@@ -256,6 +254,8 @@ struct PlayView: View {
             if !locked { submission = UUID() }
         } catch {
             guard !Task.isCancelled else { return }
+            openingNext = false
+            question = nil
             failed = true
             game.handle(error)
         }

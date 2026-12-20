@@ -179,7 +179,11 @@ struct HostView: View {
                         }.accessibilityIdentifier("room-new")
                     }
                 } else if !failed {
-                    ProgressView().frame(maxWidth: .infinity)
+                    VStack(alignment: .leading, spacing: Space.item) {
+                        Text("Samla gänget").font(.pageHeading)
+                        Text("När rummet är klart kan vännerna skanna koden med mobilkameran och rösta på ämnen.")
+                            .font(.gameBody).foregroundStyle(Color.muted)
+                    }.frame(maxWidth: .infinity, alignment: .leading).padding(Space.card).skyPanel()
                 }
                 if failed {
                     RetryView { await load() }

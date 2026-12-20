@@ -102,6 +102,7 @@ struct Pool: Decodable {
     }
     let mixed: Shelf
     let categories: [Shelf]
+    let resumeMixed: PoolNext.Ticket?
 }
 struct PoolNext: Decodable {
     struct Ticket: Decodable { let setId: String; let number, answered, questionCount: Int }

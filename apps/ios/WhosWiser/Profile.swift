@@ -7,16 +7,22 @@ struct ProfileView: View {
 
     var body: some View {
         Page(title: "Din profil") {
-            if let profile {
+            if let name = profile?.name ?? game.player?.name {
                 HStack(spacing: Space.row) {
-                    Avatar(name: profile.name, color: .sun, size: 66)
+                    Avatar(name: name, color: .sun, size: 66)
                     VStack(alignment: .leading, spacing: Space.detail) {
-                        Text(profile.name).font(.rounded(27, .heavy)).lineLimit(2).minimumScaleFactor(0.75)
-                        Text("\(profile.correct) rätt av \(profile.answered) svar").font(.rounded(17, .semibold))
+                        Text(name).font(.rounded(27, .heavy)).lineLimit(2).minimumScaleFactor(0.75)
+                        if let profile {
+                            Text("\(profile.correct) rätt av \(profile.answered) svar").font(.rounded(17, .semibold))
+                        } else {
+                            Text(failed ? "Statistik saknas" : "Hämtar statistik …").font(.rounded(17, .semibold))
+                        }
                     }.foregroundStyle(Color.ink)
                     Spacer()
                 }.padding(Space.card).skyPanel()
-                AccountPanel()
+            }
+            AccountPanel().disabled(game.selection != nil)
+            if let profile {
                 if let strongest = profile.strongest {
                     HStack {
                         GameIcon.trophy.art(38)
@@ -24,7 +30,9 @@ struct ProfileView: View {
                     }
                 }
                 if let weakest = profile.weakest, weakest != profile.strongest {
-                    Button { game.startSet(weakest) } label: { ActionLabel("Öva på \(weakest)", "arrow.right", .sun) }
+                    Button { game.startSet(weakest) } label: {
+                        ActionLabel(game.selection == .set(weakest) ? "Öppnar frågan …" : "Öva på \(weakest)", "arrow.right", .sun)
+                    }.disabled(game.selection != nil)
                 }
                 if profile.answered == 0 {
                     Text("Spela din första omgång så ser du vilka ämnen du är bäst på.")
@@ -53,11 +61,10 @@ struct ProfileView: View {
                             }.multilineTextAlignment(.leading)
                             Spacer(minLength: 0)
                             Image(systemName: "chevron.right").font(.system(size: 15, weight: .semibold))
-                        }.padding(Space.row).panel()
-                    }
+                        }.padding(Space.row).panel(game.selection == .set(item.category) ? .sea : .white)
+                    }.disabled(game.selection != nil)
                 }
             } else if failed { RetryView { await load() } }
-            else { ProgressView() }
         }.task { await load() }
     }
 
@@ -69,8 +76,10 @@ struct ProfileView: View {
     }
 
     private func load() async {
+        failed = false
         do { profile = try await game.api.get("profile") }
         catch {
+            guard !Task.isCancelled else { return }
             failed = true
             if (error as? Failure)?.code == "unauthorized" { game.handle(error) }
         }

@@ -12,6 +12,10 @@ final class CategoryArtworkTests: XCTestCase {
         let url = try XCTUnwrap(bundle.url(forResource: "taxonomy", withExtension: "json"))
         let catalog = try JSONDecoder().decode(Taxonomy.self, from: Data(contentsOf: url))
         XCTAssertFalse(catalog.categories.isEmpty)
+        let expected = catalog.categories.map(\.sv).sorted {
+            $0.compare($1, locale: Locale(identifier: "sv_SE")) == .orderedAscending
+        }
+        XCTAssertEqual(CategoryArtwork.categories, expected, "The instant picker must omit aliases and Blandat.")
         for topic in catalog.categories {
             XCTAssertEqual(CategoryArtwork.name(for: topic.sv), topic.id)
             XCTAssertEqual(CategoryArtwork.name(for: topic.id), topic.id)
@@ -22,6 +26,13 @@ final class CategoryArtworkTests: XCTestCase {
             XCTAssertGreaterThan(artwork.size.width, 0, id)
             XCTAssertNotEqual(artwork.renderingMode, .alwaysTemplate, id)
         }
+    }
+
+    func testServerExtrasLeaveAllBundledRowsInPlace() {
+        let bundled = CategoryArtwork.categories
+        XCTAssertEqual(CategoryArtwork.orderedCategories(including: []), bundled)
+        let updates = ["Sport", "Nytt ämne", "Historia", "Nytt ämne", "Ytterligare ett"]
+        XCTAssertEqual(CategoryArtwork.orderedCategories(including: updates), bundled + ["Nytt ämne", "Ytterligare ett"])
     }
 
     func testLegacyAndMixedNames() {

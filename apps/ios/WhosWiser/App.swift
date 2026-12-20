@@ -10,13 +10,28 @@ enum Screen: Hashable {
     case play(path: String, opponent: String?, opening: OpeningQuestion?)
 }
 
+enum Selection: Equatable {
+    case set(String?), category(String)
+}
+
 @MainActor @Observable
 final class Game {
     var api = API(token: Credential.load())
     var player: Player?
     var registration: Registration?
     var signedIn: Bool { player?.provider != nil }
-    var path: [Screen] = []
+    var path: [Screen] = [] {
+        didSet {
+            guard path != oldValue else { return }
+            selectionTask?.cancel()
+            selectionTask = nil
+            selection = nil
+            if let duelPreview, !path.contains(.duel(duelPreview.id)) { self.duelPreview = nil }
+        }
+    }
+    @ObservationIgnored private var selectionTask: Task<Void, Never>?
+    private(set) var selection: Selection?
+    var duelPreview: Duel?
     var pendingCode = ""
     var restoring = true
     var busy = false
@@ -68,7 +83,12 @@ final class Game {
 
     func startDuel() async throws {
         guard signedIn else { throw Failure("account_required") }
-        let duel: Duel = try await api.post("duels")
+        showDuel(try await api.post("duels"))
+    }
+
+    func showDuel(_ duel: Duel) {
+        guard signedIn else { requestDuel(.existing(duel.id)); return }
+        duelPreview = duel
         path = [.duel(duel.id)]
     }
 
@@ -81,7 +101,7 @@ final class Game {
     }
 
     func perform(_ job: @escaping @MainActor () async throws -> Void) {
-        guard !busy else { return }
+        guard !busy, selection == nil else { return }
         busy = true
         Task {
             defer { busy = false }
@@ -90,11 +110,30 @@ final class Game {
         }
     }
 
+    /// Lock only the choice. Leaving this screen cancels its request and a
+    /// late response can never move the player out of their new screen.
+    func choose(_ choice: Selection, _ job: @escaping @MainActor () async throws -> Void) {
+        guard !busy, selection == nil else { return }
+        selection = choice
+        UIImpactFeedbackGenerator(style: .light).impactOccurred()
+        selectionTask = Task {
+            defer {
+                if !Task.isCancelled {
+                    selection = nil
+                    selectionTask = nil
+                }
+            }
+            do { try await job() }
+            catch { handle(error) }
+        }
+    }
+
     func startSet(_ category: String?) {
-        perform {
+        choose(.set(category)) {
             var request: [String: Any] = ["open": true]
             request["category"] = category
             let plan: PoolNext = try await self.api.post("pool/next", request)
+            try Task.checkCancellation()
             guard let ticket = plan.ticket else { throw Failure("set_finished") }
             self.play(path: "pool/sets/\(ticket.setId)", opponent: nil, opening: plan.question, from: [.pool])
         }
@@ -121,7 +160,7 @@ struct WhosWiserApp: App {
             NavigationStack(path: $game.path) {
                 Group {
                     if game.restoring {
-                        ProgressView()
+                        BrandTitle(size: 42)
                     } else if let player = game.player {
                         HomeView(player: player)
                     } else if game.failedRestore {
@@ -136,7 +175,7 @@ struct WhosWiserApp: App {
                     switch screen {
                     case .account(let intent): DuelGate(intent: intent)
                     case .duel(let id):
-                        if game.signedIn { DuelView(id: id) }
+                        if game.signedIn { DuelView(id: id, preview: game.duelPreview) }
                         else { DuelGate(intent: .existing(id)) }
                     case .pool: PoolView()
                     case .profile: ProfileView()
@@ -158,12 +197,7 @@ struct WhosWiserApp: App {
             .tint(.violet)
             .preferredColorScheme(.light)
             .environment(\.locale, Locale(identifier: "sv_SE"))
-            .overlay {
-                if game.busy {
-                    Color.black.opacity(0.08).ignoresSafeArea()
-                        .overlay { ProgressView().padding(24).background(.regularMaterial, in: Circle()) }
-                }
-            }
+            .disabled(game.busy)
             .task { await game.restore() }
             .onOpenURL { url in
                 guard url.scheme?.lowercased() == "whoswiser" else { return }

@@ -68,7 +68,7 @@ struct WelcomeView: View {
                 .accessibilityLabel("Ditt namn")
                 .accessibilityIdentifier("nickname")
             Button { submitName() } label: {
-                ActionLabel(guest ? "Nu kör vi!" : "Skapa konto", "arrow.right", .sun)
+                ActionLabel(game.busy ? "Skapar profil …" : guest ? "Nu kör vi!" : "Skapa konto", "arrow.right", .sun)
             }.accessibilityIdentifier("signup").disabled(!valid)
             Button {
                 game.registration = nil
@@ -116,7 +116,7 @@ struct HomeView: View {
                         HStack(spacing: Space.item) {
                             GameIcon.duel.art(54)
                             VStack(alignment: .leading, spacing: 0) {
-                                Text("Ny duell").font(.sectionHeading)
+                                Text(game.busy && game.signedIn ? "Skapar duell …" : "Ny duell").font(.sectionHeading)
                                 Text(game.signedIn ? "Spela mot en vän" : "Kräver konto")
                                     .font(.rounded(14, .semibold))
                             }
@@ -183,11 +183,13 @@ struct HomeView: View {
                 }.foregroundStyle(Color.muted).padding(.horizontal, 4)
             }
             ForEach(duels.filter(\.mine) + duels.filter { $0.action == .wait } + duels.filter { $0.action == .done }) { duel in
-                Button { game.requestDuel(.existing(duel.id)) } label: { duelRow(duel) }
+                Button { game.showDuel(duel) } label: { duelRow(duel) }
             }
         } else if unavailable {
             RetryView { await load() }
-        } else { ProgressView() }
+        } else {
+            Text("Hämtar dina dueller …").font(.gameCaption).foregroundStyle(Color.muted)
+        }
     }
 
     private func load() async {
@@ -276,16 +278,18 @@ struct JoinView: View {
                     Button {
                         game.perform {
                             if !invite.yours {
-                                let _: Duel = try await game.api.post("invites/\(invite.code)/join")
+                                game.showDuel(try await game.api.post("invites/\(invite.code)/join"))
+                            } else {
+                                game.path = [.duel(invite.duelId)]
                             }
-                            game.path = [.duel(invite.duelId)]
                         }
-                    } label: { ActionLabel(invite.yours ? "Öppna duellen" : "Anta utmaningen", "arrow.right") }
+                    } label: { ActionLabel(game.busy ? "Öppnar duellen …" : invite.yours ? "Öppna duellen" : "Anta utmaningen", "arrow.right") }
                 } else {
                     Text("Duellen är stängd.")
                 }
             } else {
-                Button(action: lookup) { ActionLabel("Hitta duellen", "magnifyingglass") }.disabled(inviteCode(code) == nil)
+                Button(action: lookup) { ActionLabel(game.busy ? "Söker …" : "Hitta duellen", "magnifyingglass") }
+                    .disabled(inviteCode(code) == nil)
             }
         }.onAppear { if inviteCode(code) != nil { lookup() } }
     }

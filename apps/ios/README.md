@@ -23,7 +23,7 @@ CAST_APP_ID =
 ```
 
 - Utmana en vän, dela webblänken `https://whoswiser.com/join/ABCDE` eller ange en femteckenskod. Formuläret tar också emot en inklistrad länk. En installerad app kan öppnas direkt med `whoswiser://join/ABCDE`.
-- I **Mot alla** kan du spela blandade frågor eller välja ämne. Välj samma ämne igen för att fortsätta ett påbörjat set.
+- I **Mot alla** kan du spela blandade frågor eller välja ämne. Välj samma ämne igen för att fortsätta en påbörjad omgång.
 - Tryck på din avatar för att se statistiken och öva på ett ämne.
 - I **Soffquiz** leder du spelet. Gästerna använder sina kameror och svarar i webbläsaren. QR-koden och delningsknappen går båda till `https://whoswiser.com/play/ABCDEF`. Mottagaren finns på `https://whoswiser.com/cast` och tv-vyn på `https://whoswiser.com/tv/ABCDEF`.
 
@@ -33,15 +33,19 @@ CAST_APP_ID =
 
 Rubriker, knappar och brödtext använder Nunito från `brand`. Korta entréer och återkoppling vid tryck följer iOS-inställningen **Minska rörelse**.
 
-Version 0.5.2 (bygge 12) hämtar ämnesbilderna från [den gemensamma bildkatalogen](../../brand/Categories.xcassets). De 24 kategorierna, **Blandat** och okända ämnen har var sin SVG. Xcode bevarar vektorerna och originalfärgerna. `CategoryArtwork.swift` kopplar svenska namn, äldre namn och kategori-id till rätt bild. Testmålet kontrollerar att alla bilder går att läsa ur den kompilerade katalogen och att namnen stämmer med [ämneslistan](../../questions/taxonomy.json).
+Version 0.5.3 (bygge 13) hämtar ämnesbilderna från [den gemensamma bildkatalogen](../../brand/Categories.xcassets). De 24 kategorierna, **Blandat** och okända ämnen har var sin SVG. Xcode bevarar vektorerna och originalfärgerna. `CategoryArtwork.swift` kopplar svenska namn, äldre namn och kategori-id till rätt bild. Testmålet kontrollerar att alla bilder går att läsa ur den kompilerade katalogen och att namnen stämmer med [ämneslistan](../../questions/taxonomy.json).
 
 Strecken bredvid frågenumret visar var du är i omgången. När du svarar får du en kort visuell bekräftelse direkt på knappen.
 
 ## Svar i duell och Mot alla
 
+**Mot alla** visar **Blandat** och appens svenska ämnen direkt. Spelhistoriken och en eventuell påbörjad blandad omgång hämtas i ett enda anrop till `GET /pool`. Ämnena behåller sina platser. Nya ämnen läggs sist och ämnen som saknas på servern blir inaktiva. Vid anslutningsfel kan du hämta historiken igen utan att lämna ämneslistan. När du trycker på ett ämne markeras valet medan frågan hämtas. Backar du under tiden kan ett sent svar inte öppna frågan på en annan skärm.
+
+I dueller och Mot alla ligger facit kvar tills nästa fråga kommer. Knapparna visar när ett val väntar på bekräftelse. Tidsmätaren visar svarstiden och staplarna i profilen visar din nivå.
+
 Efter kategorivalet går spelaren direkt till första frågan om servern ger klartecken och duellen fortfarande är öppen på skärmen. Motspelaren öppnar sin egen rond när det är dags. Introduktionen följer serverns starttid, normalt efter 650 ms.
 
-När du väljer ett set eller en duellkategori ber appen om frågan i samma svar med `open: true`. Om frågan saknas används `/reveal` som vanligt. Förhandsvisningarna på kategori- och resultatsidorna startar ingen fråga.
+När du väljer en omgång eller en duellkategori ber appen om frågan i samma svar med `open: true`. Om frågan saknas används `/reveal` som vanligt. Att öppna ämneslistan eller resultatet startar ingen fråga.
 
 Ämnesbilden, kategorin och rubriken flyttar upp ovanför frågan och ligger kvar när rätt svar visas. Orden behåller sina radbrytningar under rörelsen. Med **Minska rörelse** visas rubriken direkt på sin slutliga plats. `TopicMotion.swift` utgår från tiden fram till frågestart, så en återupptagen fråga behåller sin återstående svarstid. `TopicMotionTests` kontrollerar tidsförloppet och långa rubriker.
 
