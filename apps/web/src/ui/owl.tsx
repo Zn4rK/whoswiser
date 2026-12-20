@@ -1,8 +1,6 @@
 import { createContext, useContext, useEffect, useMemo, useRef, useState } from "react";
 import still from "../../../../brand/owl.webp";
-import wave from "../../../../brand/owl_wave.webp";
-import spin from "../../../../brand/owl_spin.webp";
-import peek from "../../../../brand/owl_peek.webp";
+import { makeOwl, type Pose } from "./owl-rig";
 import sofa from "../../../../brand/motion_sofa.webp";
 import trophy from "../../../../brand/motion_trophy.webp";
 import duel from "../../../../brand/motion_duel.webp";
@@ -11,8 +9,7 @@ import duel from "../../../../brand/motion_duel.webp";
 export const DisplayVisible = createContext(true);
 
 const columns = 6;
-const clips = { wave, spin, peek, sofa, trophy, duel };
-const cellSize = (clip: Clip) => ["wave", "spin", "peek"].includes(clip) ? 320 : 192;
+const clips = { sofa, trophy, duel };
 type Clip = keyof typeof clips;
 type Sheets = Partial<Record<Clip, Promise<HTMLImageElement | null>>>;
 
@@ -25,7 +22,7 @@ function load(sheets: Sheets, clip: Clip) {
       image.fetchPriority = "low";
       image.src = clips[clip];
       await image.decode();
-      const size = cellSize(clip);
+      const size = 192;
       return image.naturalWidth === size * columns && image.naturalHeight === size * columns ? image : null;
     } catch { return null; }
   })().then(image => {
@@ -36,8 +33,8 @@ function load(sheets: Sheets, clip: Clip) {
 
 function play(canvas: HTMLCanvasElement, sheets: Sheets, clip: Clip, finish: () => void) {
   const container = canvas.parentElement!;
-  const size = cellSize(clip);
-  const fps = size === 320 ? 18 : 24;
+  const size = 192;
+  const fps = 24;
   let stopped = false, frame = 0;
   void load(sheets, clip).then(sheet => {
     if (stopped) return;
@@ -127,46 +124,60 @@ export function Piece({ clip, src, delay = 150 }: {
   </span>;
 }
 
-// A reaction belongs to one checked answer. It plays once, even if the room
-// subsequently updates the scoreboard or reveals everyone's choices.
-export function Owl({ interactive = false, reaction }: { interactive?: boolean; reaction?: "wave" | "peek" }) {
-  const { canvas, visible, sheets } = useVisibleCanvas();
-  const entered = useRef(false);
-  const queued = useRef(false);
-  const [clip, setClip] = useState<Clip | undefined>(reaction ?? "wave");
-  const size = cellSize("wave");
+// A visible mascot has exactly one mesh. A settled pose consumes no animation frames.
+export function Owl({ interactive = false, reaction }: { interactive?: boolean; reaction?: Pose }) {
+  const { canvas, visible } = useVisibleCanvas();
+  const [turn, setTurn] = useState(0);
+  const rig = useRef<Awaited<ReturnType<typeof makeOwl>>>(undefined);
+  const [ready, setReady] = useState(false);
   useEffect(() => {
-    if (!clip && visible && !reaction) {
-      const idle = window.setTimeout(() => setClip("peek"), 4500);
-      return () => clearTimeout(idle);
+    const target = canvas.current;
+    if (!target || !visible) return;
+    let live = true;
+    const lost = () => { target.parentElement?.classList.remove("playing"); setReady(false); };
+    target.addEventListener("webglcontextlost", lost);
+    void makeOwl(target, () => live).then(result => {
+      if (!live) { result?.release(); return; }
+      rig.current = result;
+      setReady(!!result);
+    }).catch(() => { /* Keep the fallback poster on older receivers. */ });
+    return () => {
+      live = false;
+      target.removeEventListener("webglcontextlost", lost);
+      lost();
+      rig.current?.release();
+      rig.current = undefined;
+    };
+  }, [canvas, visible]);
+  useEffect(() => {
+    const owl = rig.current, parent = canvas.current?.parentElement;
+    if (!ready || !owl || !parent) return;
+    let raf = 0, timer = 0;
+    function animate(clip: Pose, length: number, done?: () => void) {
+      let start: number | undefined;
+      const paint = (now: number) => {
+        start ??= now;
+        const t = Math.min(1, (now - start) / length);
+        owl!.draw(clip, t);
+        parent!.classList.add("playing");
+        if (t < 1) raf = requestAnimationFrame(paint);
+        else done?.();
+      };
+      raf = requestAnimationFrame(paint);
     }
-    if (!clip) return;
-    if (!visible) {
-      queued.current = false;
-      if (entered.current) setClip(undefined);
-      return;
-    }
-    entered.current = true;
-    return play(canvas.current!, sheets, clip, () => {
-      if (reaction || clip !== "peek") delete sheets[clip];
-      setClip(queued.current ? "spin" : undefined);
-      queued.current = false;
+    if (reaction) animate(reaction, reaction === "worry" ? 3500 : 1450);
+    else animate(turn ? "spin" : "wave", 1870, () => {
+      timer = window.setTimeout(() => animate("peek", 1720, () => {
+        if (interactive) timer = window.setTimeout(() => animate("sleep", 2450), 14000);
+      }), 4400);
     });
-  }, [visible, sheets, clip, reaction]);
-
-  function turn() {
-    // Let a tap during the greeting start loading the spin immediately.
-    // Both clips meet in the same pose, so finish the wave before turning.
-    if (clip === "wave" || clip === "peek") {
-      void load(sheets, "spin");
-      queued.current = true;
-    } else setClip("spin");
-  }
-
+    return () => { cancelAnimationFrame(raf); clearTimeout(timer); };
+  }, [canvas, ready, turn, reaction, interactive]);
+  const size = reaction && reaction !== "cheer" ? 144 : 512;
   return <span className="owl" data-visible={visible} data-reaction={reaction}>
     <img src={still} alt="" draggable={false} />
     <canvas ref={canvas} width={size} height={size} aria-hidden="true" />
-    {interactive && visible && <button type="button" aria-label="Snurra på ugglan" onClick={turn} />}
+    {interactive && ready && <button type="button" aria-label="Snurra på ugglan" onClick={() => setTurn(n => n+1)} />}
     {!reaction && <><i/><i/><i/></>}
   </span>;
 }

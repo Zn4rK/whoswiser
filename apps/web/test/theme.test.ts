@@ -1,6 +1,17 @@
 import { describe, expect, it } from "vitest";
 import { CATEGORIES, LEGACY_CATEGORIES, MIXED_CATEGORY } from "@whoswiser/shared";
 import { subjectIcon } from "../src/ui/subjects";
+import config from "../panda.config";
+
+it("keeps landing and room animations under the same motion preference", () => {
+  const animations = config.globalCss?.["@media (prefers-reduced-motion: no-preference)"];
+  expect(animations).toMatchObject({
+    ".tv-example.shown .sample-hit svg": { animation: expect.stringContaining("answer-hit") },
+    ".sofa-timer.urgent::before": { animation: expect.stringContaining("clock-pulse") },
+    ".sofa-board li[data-step]": { animation: expect.stringContaining("podium-rise") },
+    ".sofa-option.right b": { animation: expect.stringContaining("answer-hit") },
+  });
+});
 
 const source = (name: string): string => subjectIcon(name).props.src;
 

@@ -8,6 +8,7 @@ import { MyVote } from "./ballot";
 import { GuestControls } from "./controls";
 import { listenForRoom } from "./cast";
 import { Board, Entry, Intro, Lobby, Stage } from "./views";
+import { priorRun } from "./feedback";
 import { DisplayVisible } from "../ui/owl";
 import { css } from "../../styled-system/css";
 
@@ -61,7 +62,7 @@ function Welcome({ room, cancelled }: { room: RoomView; cancelled: boolean }) {
 }
 
 type RoomProps = { root: HTMLElement; mode: "tv" | "play" | "cast"; code?: string };
-type Session = { room: RoomView; cancelled: boolean; deadline: number };
+type Session = { room: RoomView; cancelled: boolean; deadline: number; run: number };
 const noTick = () => {};
 
 export function Room({ root, mode, code: initial }: RoomProps) {
@@ -95,7 +96,7 @@ export function Room({ root, mode, code: initial }: RoomProps) {
     const deadline = sameQuestion && view.phase === "question"
       ? initial ? Math.min(last!.deadline, serverDeadline) : last!.deadline
       : serverDeadline;
-    active.current = { room: view, cancelled, deadline };
+    active.current = { room: view, cancelled, deadline, run: priorRun(view, last) };
     sounds?.update(view, previous);
     if (view.phase === "finished") awake.current?.stop();
     else awake.current?.activity();
@@ -224,7 +225,7 @@ export function Room({ root, mode, code: initial }: RoomProps) {
   else if (guest && !room.you) content = <Intro><p>Spelet har redan börjat.</p><a className="sofa-link" href="/play">Välj ett annat rum</a></Intro>;
   else if (room.phase === "lobby") content = guest ? <Welcome room={room} cancelled={session.cancelled} /> : <Lobby room={room} />;
   else content = <Stage key={room.code + "-" + room.game + "-" + room.index} room={room} tv={tv}
-    deadline={session.deadline} onTick={sounds?.tick ?? noTick}
+    deadline={session.deadline} run={session.run} onTick={sounds?.tick ?? noTick}
     pendingAnswer={pending?.type === "answer" ? pending.choice : null}
     answer={choice => connection.current?.send({ type: "answer", game: room.game, index: room.index, choice })} />;
 

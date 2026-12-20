@@ -13,7 +13,7 @@ export const colors = defineTokens.colors({
   lilac: { value: "#ddc5fb" },
   mist: { value: "#f3eaf9" },
   butter: { value: "#fff0bd" },
-  edge: { value: "#ede1e2" },
+  edge: { value: "#f0e7e5" },
   rim: { value: "#29183722" },
   ink: { value: "#291837" },
   muted: { value: "#68556d" }
@@ -38,8 +38,8 @@ export const answerFeedback = {
 } as const;
 
 export const panels = {
-  sofa: { backgroundImage: "linear-gradient(135deg, #ffe1de, #f5b0b9)", "--relief": "#d58d9b" },
-  duel: { backgroundImage: "linear-gradient(135deg, #d3f2ed, #90d6ce)", "--relief": "#6cb3ae" },
+  sofa: { backgroundImage: "linear-gradient(135deg, #ffe7de, #f6c6c1)", "--relief": "#dba6a1" },
+  duel: { backgroundImage: "linear-gradient(135deg, #dff3ee, #addbd6)", "--relief": "#82bcb5" },
   friends: { backgroundImage: "linear-gradient(135deg, #f1e3ff, #d5b3fb)", "--relief": "#ad83d6" },
 } as const;
 
@@ -50,7 +50,7 @@ export const artRays = {
 
 export const sunshine = "linear-gradient(135deg, #ffe896, #ffb958)";
 export const raised = "inset 0 0 0 max(1.5px, .055em) #ffffff73, 0 max(3px, .1em) 0 var(--relief, #df8b37)";
-export const lip = "0 max(2px, .07em) 0 #eadbe0";
+export const lip = "0 max(1px, .04em) 0 #eadbe0";
 
 // Shared four-point rhythm. Keep the roles in sync with the native layouts.
 export const spacing = defineTokens.spacing({
@@ -131,6 +131,14 @@ export const primaryAction = {
 } as const;
 
 export const keyframes = defineKeyframes({
+  "clock-pulse": {
+    from: { transform: "scale(.98)", opacity: ".5" },
+    "72%, 100%": { transform: "scale(1.21)", opacity: "0" },
+  },
+  "podium-rise": {
+    from: { transform: "translateY(1.6em) scaleY(.55)", opacity: "0" },
+    "72%": { transform: "translateY(-.1em) scaleY(1.03)", opacity: "1" },
+  },
   "answer-hit": {
     "0%": { transform: "scale(.86)" },
     "30%": { transform: "scale(1.22) rotate(-10deg)" },

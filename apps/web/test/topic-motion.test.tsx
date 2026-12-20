@@ -1,8 +1,9 @@
 import { renderToStaticMarkup } from "react-dom/server";
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import { ANSWER_TIME_MS, TOPIC_INTRO_MS, type RoomView } from "@whoswiser/shared";
 import { questionPhase, remainingTime, topicPlacement } from "../src/room/topic-motion";
 import { Board, Stage } from "../src/room/views";
+import { playerVerdict, playPoint, pointPath, priorRun } from "../src/room/feedback";
 
 const duration = ANSWER_TIME_MS;
 const room: RoomView = {
@@ -35,12 +36,109 @@ describe("Soffquiz scores", () => {
     expect(results([2, 1], null)).toContain("Player0 vinner!");
     expect(results([], null)).toContain("Quizet är slut!");
   });
+
+  it("announces real awards, ties and the personal score beyond the podium", () => {
+    const html = renderToStaticMarkup(<Board room={{ ...room, phase: "finished", question: null,
+      players: ["Kim", "Mira", "Noel", "Liv"].map((name, score) => ({ name, score: 4 - score })),
+      awards: [
+        { kind: "fastest", value: 1430, names: ["Kim", "Noel"] },
+        { kind: "upset", value: 2, names: ["Liv"] },
+      ] }} />);
+    expect(html.match(/data-step="true"/g)).toHaveLength(3);
+    expect(html).toContain("Kim &amp; Noel");
+    expect(html).toContain("1,43 s");
+    expect(html).toContain("Ensam rätt 2 gånger");
+    expect(html).toContain("Liv</span><small>Du</small>");
+    expect(results([1, 0], null)).not.toContain("sofa-awards");
+  });
 });
 
-function render(remaining: number, patch: Partial<RoomView> = {}, pending: number | null = null) {
+function render(remaining: number, patch: Partial<RoomView> = {}, pending: number | null = null, run = 0) {
   return renderToStaticMarkup(<Stage room={{ ...room, ...patch }} tv={patch.you === null}
-    deadline={performance.now() + remaining} answer={() => {}} onTick={() => {}} pendingAnswer={pending} />);
+    deadline={performance.now() + remaining} answer={() => {}} onTick={() => {}} pendingAnswer={pending} run={run} />);
 }
+
+describe("Personal feedback", () => {
+  const first = { ...room, choice: 1, yourAnswerCorrect: true };
+  const second = { ...first, index: 1 };
+  const third = { ...first, index: 2 };
+
+  it("counts consecutive questions once, including private answers and reconnects", () => {
+    const run = priorRun(second, { room: first, run: 0 });
+    expect(run).toBe(1);
+    const reveal = { ...second, phase: "reveal" as const, correctChoice: second.choice };
+    expect(priorRun(reveal, { room: second, run })).toBe(1);
+    expect(priorRun(third, { room: reveal, run })).toBe(2);
+    expect(priorRun(third, { room: third, run: 2 })).toBe(2);
+    expect(priorRun(third)).toBe(0);
+    for (const patch of [{ yourAnswerCorrect: false }, { yourAnswerCorrect: null },
+      { choice: null }, { game: 2 }, { index: 0 }, { you: null }, { code: "DEFABC" }]) {
+      expect(priorRun(third, { room: { ...second, ...patch }, run })).toBe(0);
+    }
+    expect(playerVerdict({ ...first, you: null })).toBeNull();
+  });
+
+  it("shows a private point on confirmation and celebrates from the third answer", () => {
+    const normal = render(4000, second, null, 1);
+    expect(normal).toContain('class="sofa-flight" aria-hidden="true"');
+    expect(normal).not.toContain("sofa-run");
+    const streak = render(4000, third, null, 2);
+    expect(streak).toContain('data-reaction="cheer"');
+    expect(streak).toContain('aria-label="Rätt! +1 poäng. 3 i rad!"');
+    expect(streak.split('class="sofa-flight"')[1]?.match(/<i><\/i>/g)).toHaveLength(10);
+    for (const html of [
+      render(4000, {}, 1, 2), render(4000, { ...third, yourAnswerCorrect: false }, null, 2),
+      render(4000, { ...third, you: null }, null, 2),
+      render(0, { ...third, you: null, phase: "reveal", correctChoice: 1 }, null, 2),
+    ]) expect(html).not.toMatch(/sofa-flight|sofa-run|i rad!|data-reaction="cheer"/);
+  });
+
+  it("keeps the warning beside the live clock, only while waiting for an answer", () => {
+    for (const you of [null, "Liv"]) {
+      expect(render(4800, { you })).toContain('data-reaction="worry"');
+      expect(render(6100, { you })).not.toContain('data-reaction="worry"');
+      expect(render(-1, { you })).not.toContain('data-reaction="worry"');
+    }
+    expect(render(1000, first)).not.toContain('data-reaction="worry"');
+    expect(render(1000, {}, 0)).not.toContain('data-reaction="worry"');
+  });
+
+  it("measures badge centres relative to the scrolled stage on either side", () => {
+    const layer = { left: 16, top: -50, width: 320, height: 700 };
+    const choice = { left: 30, top: 84, width: 40, height: 40 };
+    const pill = { left: 144, top: 415, width: 24, height: 24 };
+    const path = pointPath(layer, choice, pill);
+    expect(path.from).toEqual({ x: 34, y: 154 });
+    expect(path.to).toEqual({ x: 140, y: 477 });
+    expect(pointPath(layer, pill, choice).from).toEqual(path.to);
+    expect(path.via.y).toBeLessThan((path.from.y + path.to.y) / 2);
+  });
+
+  it("skips the transfer for reduced motion and cancels all particles if preferences change", () => {
+    const motion = Object.assign(new EventTarget(), { matches: true });
+    const cancel = vi.fn();
+    const animate = vi.fn(() => ({ cancel }));
+    const rect = () => ({ left: 10, top: 10, width: 30, height: 30 });
+    const layer = {
+      animate, getBoundingClientRect: rect,
+      parentElement: { querySelector: () => ({ getBoundingClientRect: rect }) },
+      querySelector: () => ({ animate }), querySelectorAll: () => [{ animate }, { animate }],
+    } as unknown as HTMLElement;
+    vi.stubGlobal("document", { hidden: false });
+    vi.stubGlobal("window", Object.assign(new EventTarget(), { matchMedia: () => motion }));
+    try {
+      expect(playPoint(layer)).toBeUndefined();
+      expect(animate).not.toHaveBeenCalled();
+      motion.matches = false;
+      const cleanup = playPoint(layer);
+      expect(animate).toHaveBeenCalledTimes(3);
+      motion.matches = true;
+      motion.dispatchEvent(new Event("change"));
+      expect(cancel).toHaveBeenCalledTimes(3);
+      cleanup?.();
+    } finally { vi.unstubAllGlobals(); }
+  });
+});
 
 describe("Soffquiz topic intro", () => {
   it("reserves the entire answer time and opens exactly at the start, excluding the deadline", () => {
@@ -119,7 +217,7 @@ describe("Soffquiz topic intro", () => {
     }
     expect(right).toContain('data-reaction="wave"');
     expect(right).toContain("Rätt! +1 poäng");
-    expect(wrong).toContain('data-reaction="peek"');
+    expect(wrong).toContain('data-reaction="shy"');
     expect(wrong).toContain("Fel svar");
     expect(wrong).not.toContain("sofa-flash");
     for (const html of [right, tv]) expect(html.match(/sofa-flash/g)).toHaveLength(1);

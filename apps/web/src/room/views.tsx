@@ -4,10 +4,11 @@ import { invitationQR } from "./qr";
 import { wordmark } from "../ui/brand";
 import { FeatureHeading } from "../ui/playroom";
 import { Owl, Piece } from "../ui/owl";
-import { arrowOutIcon, checkIcon, crossIcon, lockIcon, bulbIcon } from "../ui/dom";
+import { arrowOutIcon, checkIcon, crossIcon, lockIcon, bulbIcon, svg } from "../ui/dom";
 import { subjectIcon } from "../ui/subjects";
 import { VoteSummary } from "./ballot";
 import { playTopicIntro, questionPhase, remainingTime } from "./topic-motion";
+import { playerVerdict, playPoint } from "./feedback";
 import couch from "../../../../brand/play-sofa.webp";
 import trophy from "../../../../brand/play-trophy.webp";
 
@@ -83,38 +84,86 @@ export function Lobby({ room }: { room: RoomView }) {
   </section>;
 }
 
+function FinalCount({ score }: { score: number }) {
+  const [shown, setShown] = useState(score);
+  useLayoutEffect(() => {
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+    if (reduced.matches || !score) { setShown(score); return; }
+    const start = performance.now();
+    let frame = 0;
+    const tick = () => {
+      const progress = reduced.matches ? 1 : Math.min(1, (performance.now() - start) / 850);
+      setShown(Math.round(score * (1 - (1 - progress) ** 2)));
+      if (progress < 1) frame = requestAnimationFrame(tick);
+    };
+    tick();
+    return () => cancelAnimationFrame(frame);
+  }, [score]);
+  return <><span aria-hidden="true">{shown}</span><span className="sofa-sr-only">{score}</span></>;
+}
+
+function Awards({ awards }: { awards: RoomView["awards"] }) {
+  if (!awards?.length) return null;
+  return <dl className="sofa-awards">
+    {awards.map(({ kind, names, value }) => {
+      const speed = kind === "fastest";
+      const detail = speed ? (value / 1000).toFixed(2).replace(".", ",") + " s"
+        : "Ensam rätt " + value + (value === 1 ? " gång" : " gånger");
+      return <div key={kind}>
+        <dt>{speed ? svg(<path d="M14 2 4 14h7l-1 8 10-12h-7Z" />)
+          : svg(<path d="m12 2 2.8 6.7L22 10l-5.3 5 .9 7-5.6-3.5L6 22l1-7-5-5 7-1.3Z" />)}
+          {speed ? "Snabbast på knappen" : "Kvällens skräll"}</dt>
+        <dd>
+          <strong title={names.join(", ")} aria-label={names.join(", ")}>
+            {names.length <= 2 ? names.join(" & ") : names.length + " delar priset"}
+          </strong>
+          <span>{detail}</span>
+        </dd>
+      </div>;
+    })}
+  </dl>;
+}
+
 export function Board({ room }: { room: RoomView }) {
-  const top = leaders(room, 5);
+  // Keep the podium in place on TV and give everyone else a turn below it.
+  // Overlap by one on the final page for an odd number of remaining players.
+  const pages = room.you ? 1 : Math.max(1, Math.ceil((room.players.length - 3) / 2));
+  const [page, setPage] = useState(0);
+  useEffect(() => {
+    setPage(0);
+    if (pages <= 1) return;
+    const timer = window.setInterval(() => setPage(current => (current + 1) % pages), 3600);
+    return () => clearInterval(timer);
+  }, [pages, room.game, room.code]);
+  const start = Math.min(3 + 2 * page, room.players.length - 2);
+  const top = pages === 1 ? leaders(room, 5)
+    : room.players.slice(0, 3).concat(room.players.slice(start, start + 2));
   const own = top.find(p => p.name === room.you);
   const [first, second] = top;
   const rank = (score: number) => room.players.findIndex(p => p.score === score) + 1;
   return <section className="sofa-board">
     <div className="sofa-finale">
-      <Piece src={trophy} clip="trophy" />
+      <div className="sofa-celebration"><Owl reaction="cheer"/><Piece src={trophy} clip="trophy" delay={1300}/></div>
       <div>
         <p>Slutresultat</p>
         <h1>{!first ? "Quizet är slut!" : first.score === second?.score ? "Delad seger!" :
           first === own ? "Du vann!" : first.name + " vinner!"}</h1>
-        {first && <strong>{first.score} av {room.total} rätt</strong>}
+        {first && <strong><FinalCount score={first.score}/> av {room.total} rätt</strong>}
       </div>
     </div>
-    <ol>{top.map(player => <li key={player.name} className={player === own ? "mine" : ""} data-winner={player.score === first?.score} data-place={rank(player.score)}>
+    <ol data-count={Math.min(top.length, 3)}>{top.map((player, index) => <li key={player.name}
+      className={player === own ? "mine" : ""} data-step={index < 3 || undefined}
+      data-winner={player.score === first?.score} data-place={rank(player.score)}>
       <b>{rank(player.score)}</b>
       <span>{player.name}</span>{player === own && <small>Du</small>}<strong>{player.score} / {room.total}</strong>
     </li>)}</ol>
     {room.players.length > top.length && <p>Av {room.players.length} spelare</p>}
+    <Awards awards={room.awards} />
   </section>;
 }
 
-function playerVerdict(room: RoomView) {
-  if (!room.you || room.choice === null) return null;
-  return room.phase === "reveal" ? room.choice === room.correctChoice : room.yourAnswerCorrect;
-}
-
-function statusText(room: RoomView, correct: boolean | null) {
-  const revealed = room.phase === "reveal";
-  if (!room.you) return room.answered + " av " + room.players.length + " har svarat";
-  if (room.choice === null) return revealed ? "Tiden är ute" : "Välj ditt svar";
+function statusText(room: RoomView, correct: boolean | null, expired: boolean) {
+  if (room.choice === null) return expired || room.phase === "reveal" ? "Tiden är ute" : "Välj ditt svar";
   if (correct == null) return "Svar låst · Väntar på de andra";
   return correct ? "Rätt! +1 poäng" : "Fel svar";
 }
@@ -180,7 +229,9 @@ function Facts({ room, tv }: { room: RoomView; tv: boolean }) {
 
 // A deadline is updated from server time, never from a fresh 20-second timer.
 // The ring advances locally, with no network traffic and just one React update each second.
-function Clock({ deadline, duration, onTick }: { deadline: number; duration: number; onTick: (n: number) => void }) {
+function Clock({ deadline, duration, onTick, waiting }: {
+  deadline: number; duration: number; onTick: (n: number) => void; waiting: boolean;
+}) {
   const [seconds, setSeconds] = useState(() => Math.ceil(remainingTime(performance.now(), deadline, duration) / 1000));
   const ring = useRef<SVGCircleElement>(null);
   useEffect(() => {
@@ -195,7 +246,10 @@ function Clock({ deadline, duration, onTick }: { deadline: number; duration: num
     const id = window.setInterval(tick, 100);
     return () => clearInterval(id);
   }, [deadline, duration, onTick]);
-  return <div className={"sofa-timer" + (seconds <= 5 ? " urgent" : "")} role="timer" aria-label={seconds + " sekunder kvar"}>
+  const urgent = waiting && seconds > 0 && seconds <= 5;
+  return <div className={"sofa-timer" + (urgent ? " urgent" : "")} role="timer"
+    aria-label={seconds === 1 ? "1 sekund kvar" : seconds + " sekunder kvar"}>
+    {urgent && <Owl reaction="worry" />}
     <svg viewBox="0 0 40 40" fill="none" strokeWidth="3" aria-hidden="true">
       <circle cx="20" cy="20" r="18" stroke="var(--colors-mist)" fill="white" />
       <circle cx="20" cy="20" r="18" pathLength="100" strokeDasharray="100" stroke="currentColor"
@@ -233,20 +287,35 @@ function TopicHeading({ category, topic }: { category: string; topic: string }) 
   </div>;
 }
 
-export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer }: {
+export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer, run = 0 }: {
   room: RoomView; tv: boolean; deadline: number; answer: (i: number) => void; onTick: (n: number) => void;
-  pendingAnswer: number | null;
+  pendingAnswer: number | null; run?: number;
 }) {
   const q = room.question!;
   const revealed = room.phase === "reveal";
   const stage = useRef<HTMLElement>(null);
+  const flight = useRef<HTMLDivElement>(null);
   const start = deadline - q.timeLimitMs;
   const [phase, setPhase] = useState(() => questionPhase(performance.now(), deadline, q.timeLimitMs));
   const intro = !revealed && phase === "intro";
-  const sending = !revealed && room.choice === null && pendingAnswer !== null;
-  const locked = revealed || phase !== "open" || room.choice !== null || sending;
-  const verdict = playerVerdict(room);
-  const classes = ["sofa-stage", revealed && "show-picks", room.choice !== null && "just-picked"];
+  const personal = !tv && !!room.you;
+  const choice = personal ? room.choice : null;
+  const sending = personal && !revealed && choice === null && pendingAnswer !== null;
+  const locked = revealed || phase !== "open" || choice !== null || sending;
+  const verdict = personal ? playerVerdict(room) : null;
+  const streak = verdict && run >= 2 ? run + 1 : 0;
+  const classes = ["sofa-stage", revealed && "show-picks", choice !== null && "just-picked"];
+  const status = !personal ? room.answered + " av " + room.players.length + " har svarat"
+    : sending ? "Skickar svaret …" : statusText(room, verdict, phase === "expired");
+
+  // Only a new, checked answer launches a point. A reconnect restores the
+  // existing verdict immediately, without replaying it on each room update.
+  const credited = useRef(verdict === true);
+  useLayoutEffect(() => {
+    if (!verdict || credited.current || !flight.current) return;
+    credited.current = true;
+    return playPoint(flight.current);
+  }, [verdict]);
 
   useLayoutEffect(() => {
     if (revealed) return;
@@ -283,17 +352,19 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer }: {
       <header>
         {wordmark()}
         <QuestionCount index={q.index} total={q.total} />
-        {revealed ? <span className="sofa-closed" role="img" aria-label="Frågan är stängd">{lockIcon}</span>
-          : <Clock deadline={deadline} duration={q.timeLimitMs} onTick={onTick} />}
+        <div className="sofa-clock">
+          {revealed ? <span className="sofa-closed" role="img" aria-label="Frågan är stängd">{lockIcon}</span>
+            : <Clock deadline={deadline} duration={q.timeLimitMs} onTick={onTick} waiting={!locked} />}
+        </div>
       </header>
       <TopicHeading category={q.category} topic={q.topic} />
       <h1 aria-hidden={intro}>{q.question}</h1>
     </div>
     <div className="sofa-options" aria-hidden={intro}>
       {q.options.map((option, i) => {
-        const picked = i === room.choice;
-        const state = i === room.correctChoice || (picked && room.yourAnswerCorrect === true) ? "right"
-          : picked && (revealed || room.yourAnswerCorrect === false) ? "wrong" : "";
+        const picked = i === choice;
+        const state = (revealed && i === room.correctChoice) || (picked && verdict === true) ? "right"
+          : picked && verdict === false ? "wrong" : "";
         const style = ["sofa-option", picked && "chosen", sending && pendingAnswer === i && "pending", state].filter(Boolean).join(" ");
         const content = <><b>{state ? <>
           {state === "right" ? checkIcon : crossIcon}
@@ -304,24 +375,32 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer }: {
           <span className="sofa-sr-only">{state === "right" ? "Rätt svar" : "Fel svar"}</span>
         </> : "ABCD"[i]}</b>
           <span>{option}{revealed && <Names room={room} tv={tv} choice={i} />}</span></>;
-        return room.you
+        return personal
           ? <button className={style} key={i} disabled={locked}
               onClick={() => { if (!locked && questionPhase(performance.now(), deadline, q.timeLimitMs) === "open") answer(i); }}>{content}</button>
           : <div className={style} key={i}>{content}</div>;
       })}
     </div>
     <div className="sofa-summary">
-      {(!revealed || room.you) && <p className="sofa-status" role="status" data-correct={verdict} aria-hidden={intro}>
-        {verdict != null && <Owl reaction={verdict ? "wave" : "peek"} />}
-        {sending ? "Skickar svaret …" : phase === "expired" && room.you && room.choice === null ? "Tiden är ute" : statusText(room, verdict)}
-      </p>}
+      {(!revealed || personal) && <div className="sofa-response">
+        <p className="sofa-status" role="status" data-correct={verdict} aria-hidden={intro}
+          aria-label={streak ? status + ". " + streak + " i rad!" : undefined}>
+          {verdict != null && <Owl reaction={streak ? "cheer" : verdict ? "wave" : "shy"} />}
+          {status}
+        </p>
+        {streak > 0 && <span className="sofa-run" aria-hidden="true">{streak} i rad!</span>}
+      </div>}
       {revealed && <Names room={room} tv={tv} choice={null} />}
-      <Facts room={room} tv={tv} />
+      {(revealed || personal) && <Facts room={room} tv={tv} />}
       {(revealed || tv) && <div className="sofa-guests" aria-label="Poängställning">{leaders(room, 3).map(p =>
         <span key={p.name} style={p.name === room.you ? undefined : playerColor(p.name)} data-self={p.name === room.you}>
           <span className="score-name">{p.name}{p.name === room.you && " (du)"}</span>
           <b key={p.score}>{p.score}<span className="sofa-sr-only"> poäng</span></b>
         </span>)}</div>}
     </div>
+    {verdict === true && <div className="sofa-flight" ref={flight} aria-hidden="true">
+      <span className="sofa-point">+1</span>
+      {streak > 0 && Array.from({ length: 10 }, (_, i) => <i key={i} />)}
+    </div>}
   </section>;
 }

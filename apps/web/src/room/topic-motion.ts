@@ -48,7 +48,12 @@ export function playTopicIntro(stage: HTMLElement, start: number) {
   heading.querySelectorAll(".sofa-topic span").forEach((word, i) => rise(word, Math.min(i * 20, 60), 180));
   cue(stage.querySelector(".sofa-paper")!, 375, 560, { opacity: 0 }, { opacity: 1 });
   rise(stage.querySelector("h1")!, 475, 610);
-  stage.querySelectorAll(".sofa-option").forEach((option, i) => rise(option, 505 + i * 12, TOPIC_INTRO_MS));
+  // The spring settles before the answer clock opens. Never move a live target.
+  stage.querySelectorAll(".sofa-option").forEach((option, i) => {
+    cue(option, 478 + i * 14, TOPIC_INTRO_MS,
+      { opacity: 0, transform: "translateY(.82em) scale(.96)" },
+      { opacity: 1, transform: "none" }, "cubic-bezier(.24,1.46,.42,1)");
+  });
   stage.querySelectorAll(".sofa-timer > *, .sofa-status, .sofa-guests").forEach(el => cue(el, 560, TOPIC_INTRO_MS, { opacity: 0 }, { opacity: 1 }));
 
   const cancel = () => animations.forEach(animation => animation.cancel());

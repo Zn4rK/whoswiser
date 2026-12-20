@@ -576,10 +576,25 @@ async function play(browser, client) {
   await tv.emulateMedia({ reducedMotion: "no-preference" });
   const canvas = owl.locator("canvas");
   await canvas.waitFor({ state: "visible", timeout: 8000 });
-  await canvas.waitFor({ state: "hidden", timeout: 4000 });
+  // The mesh retains its final pose on the GPU. Sample the canvas itself to
+  // distinguish movement, rest and a fresh gesture from a CSS visibility change.
+  const snapshot = () => canvas.evaluate(el => el.toDataURL());
+  const checkGesture = async () => {
+    const start = await snapshot();
+    await tv.waitForFunction(previous => document.querySelector(".owl canvas").toDataURL() !== previous,
+      start, { polling: 120, timeout: 3500 });
+    await tv.waitForTimeout(2060);
+    const settled = await snapshot();
+    await tv.waitForTimeout(180);
+    assert.equal((await snapshot()) === settled, true, "Owl holds a still pose between gestures");
+    return settled;
+  };
+  const neutral = await checkGesture();
   await gesture.click();
-  await canvas.waitFor({ state: "visible", timeout: 8000 });
-  await canvas.waitFor({ state: "hidden", timeout: 4000 });
+  await tv.waitForFunction(previous => document.querySelector(".owl canvas").toDataURL() !== previous,
+    neutral, { polling: 120, timeout: 3500 });
+  await checkGesture();
+  assert.ok(await canvas.isVisible(), "The mesh stays mounted between gestures");
   assert.deepEqual(await owl.boundingBox(), bounds, "Both owl gestures keep the landing layout stable");
   await tv.locator(".mode-list").scrollIntoViewIfNeeded();
   const moving = tv.locator(".mode-list .piece canvas");
@@ -588,6 +603,7 @@ async function play(browser, client) {
   // An idle piece should use the crisp still, not a low-resolution canvas frame.
   await moving.last().waitFor({ state: "hidden", timeout: 3500 });
   await tv.emulateMedia({ reducedMotion: "reduce" });
+  await canvas.waitFor({ state: "hidden", timeout: 4000 });
   await tv.locator(".piece.playing").first().waitFor({ state: "detached" });
   await tv.getByText("Utforska kategorierna").click();
   const counts = await tv.locator(".topics li span").allTextContents();
