@@ -135,7 +135,7 @@ fun Play(game: Game, page: Screen.Play) {
 
 @Composable
 internal fun Option(
-    index: Int, text: String, color: Color, mark: AnswerMark, names: List<String> = emptyList(),
+    index: Int, text: String, color: Color, mark: AnswerMark, voters: List<AnswerVoter> = emptyList(),
     celebrate: Boolean = false, compact: Boolean = false, reserveNames: Boolean = false, action: (() -> Unit)? = null,
 ) {
     // Change the icon immediately. Only the background eases into the verdict.
@@ -153,7 +153,7 @@ internal fun Option(
                 if (compact) FitText(text, Modifier.fillMaxWidth().heightIn(max = Space.screen * 2),
                     maxSize = 18, align = androidx.compose.ui.text.style.TextAlign.Start, style = QuizType.choice)
                 else Title(text, style = QuizType.choice)
-                if (names.isNotEmpty()) Copy(names.joinToString(" · "), Ink, size = 15)
+                if (voters.isNotEmpty()) VoterPills(voters, onColor = color != Color.White)
             }
         }
     }

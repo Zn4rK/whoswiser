@@ -85,19 +85,41 @@ function statusText(room: RoomView) {
 }
 
 function Names({ room, choice, tv }: { room: RoomView; choice: number | null; tv: boolean }) {
-  const [page, setPage] = useState(0);
-  const names = room.players.filter(p => p.choice === choice).map(p => p.name + (p.name === room.you ? " (du)" : ""));
-  const all = names.join(" · ");
-  const pages = tv && all.length > 52 ? Math.ceil(names.length / 3) : 1;
-  useEffect(() => {
-    if (pages <= 1) return;
-    const id = setInterval(() => setPage(current => (current + 1) % pages), 2600);
-    return () => clearInterval(id);
-  }, [pages]);
-  if (!all) return null;
-  const current = page % pages;
-  return <span className="sofa-picks">{choice === null && "Inget svar · "}
-    {pages === 1 ? all : names.slice(current * 3, current * 3 + 3).join(" · ") + " (" + (current + 1) + "/" + pages + ")"}
+  const track = useRef<HTMLSpanElement>(null);
+  const names = room.players.filter(player => player.choice === choice);
+  // A phone can wrap freely. On Cast, page between actual rows of name tags,
+  // keeping the answer grid stationary even for names with very different widths.
+  useLayoutEffect(() => {
+    const list = track.current;
+    if (!tv || !list || names.length < 2) return;
+    let timer: number | undefined;
+    function measure() {
+      if (!list) return;
+      clearInterval(timer);
+      list.style.transform = "";
+      const rows = [...new Set(Array.from(list.children, pill => (pill as HTMLElement).offsetTop))];
+      if (rows.length < 2) return;
+      let page = 0;
+      timer = window.setInterval(() => {
+        page = (page + 1) % rows.length;
+        list.style.transform = `translateY(-${rows[page]}px)`;
+      }, 2600);
+    }
+    const observer = new ResizeObserver(measure);
+    observer.observe(list);
+    return () => { observer.disconnect(); clearInterval(timer); list.style.transform = ""; };
+  }, [tv, names.length, room.index, room.game]);
+
+  if (!names.length) return null;
+  return <span className="sofa-picks">
+    {choice === null && <span className="sofa-missed">Inget svar</span>}
+    <span className="sofa-pick-window">
+      <span className="sofa-pick-list" ref={track}>
+        {names.map(({ name }) => <span className="sofa-pick" key={name} data-self={name === room.you}>
+          {name}{name === room.you && " (du)"}
+        </span>)}
+      </span>
+    </span>
   </span>;
 }
 

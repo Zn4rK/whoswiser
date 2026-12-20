@@ -174,7 +174,7 @@ internal fun RoomStandings(room: Room, host: Game? = null) {
         room.players.forEachIndexed { index, player ->
             if (index > 0) HorizontalDivider(color = Edge)
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-                val me = player.name == room.you
+                val me = host != null && player.name == room.you
                 Column(Modifier.weight(1f)) {
                     Title(if (me) "${player.name} (du)" else player.name, 17, if (me) Grape else Ink)
                     room.playerAnswer(player)?.let { text ->
@@ -284,7 +284,7 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question, turn: RoomT
                         else -> if (selected == index) Sun else Color.White
                     }
                     Box(Modifier.weight(1f).then(turn.reveal(index))) {
-                        Option(index, q.options[index], fill, mark, names = room.namesFor(index),
+                        Option(index, q.options[index], fill, mark, voters = room.votersFor(index),
                             compact = compact, reserveNames = !compact, celebrate = verdict == true && selected == index,
                             action = if (room.canAnswer && selected == null && turn.canAnswer && !game.busy)
                                 ({ game.answerRoom(room, index) }) else null)
@@ -293,8 +293,7 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question, turn: RoomT
             }
         }
     }
-    val unanswered = room.namesFor(null)
-    if (unanswered.isNotEmpty()) Copy("Inget svar · " + unanswered.joinToString(" · "), centered = true, size = 15)
+    UnansweredVoters(room)
     val revealed = room.phase == "reveal"
     val besideVerdict = revealed && room.playing &&
         LocalConfiguration.current.screenWidthDp >= 360 * LocalDensity.current.fontScale.coerceAtLeast(1f)

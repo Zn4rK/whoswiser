@@ -191,18 +191,9 @@ struct SofaScreen: View {
             VStack(alignment: .leading, spacing: compact ? 0 : 2) {
                 Text(title).font(.answerText(font)).multilineTextAlignment(.leading)
                     .lineLimit(3).minimumScaleFactor(0.36)
-                if let first = names.first {
-                    // Keep the answer readable. The host can show the full list via Alla svar.
-                    ViewThatFits(in: .horizontal) {
-                        Text(names.joined(separator: " · ")).fixedSize()
-                        HStack(spacing: 5) {
-                            Text(first).lineLimit(1).minimumScaleFactor(0.72)
-                            if names.count > 1 { Text("+\(names.count - 1)").fixedSize() }
-                        }
-                    }
-                    .font(.gameLabel(min(rowHeight * 0.26, max(13, font * 0.65))))
-                    .fixedSize(horizontal: false, vertical: true)
-                    .layoutPriority(1)
+                if !names.isEmpty {
+                    VoterNames(names: names, colored: correct, mirrored: true)
+                        .fixedSize(horizontal: false, vertical: true).layoutPriority(1)
                 }
             }.frame(maxWidth: .infinity, alignment: .leading)
         }
@@ -274,7 +265,7 @@ struct SofaScreen: View {
                     let guest = room.players[i]
                     HStack(spacing: 10) {
                         MarkView(value: guest.choice == nil ? nil : guest.choice == room.correctChoice ? .right : .wrong)
-                        Text(guest.name).font(.gameLabel(17 * scale))
+                        VoterPill(name: guest.name).fixedSize(horizontal: false, vertical: true)
                         Text(room.answerText(for: guest)).font(.gameText(16 * scale))
                         Spacer()
                         Text("\(guest.score) p").font(.gameLabel(17 * scale)).fixedSize()

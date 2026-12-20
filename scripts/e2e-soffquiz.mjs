@@ -167,6 +167,47 @@ async function checkTVReveal(browser) {
   socket.send(JSON.stringify(room));
   await checkLayout("wrapped", 0, "Låten spelades in av The Buggles.");
 
+  // Many people may pick the same answer. The phone wraps whole tags and
+  // Cast cycles the actual rows, even if several people have the same initial.
+  const names = ["Alex", "Alicia", "Andreas", "Anna-Lisa", "Alexandra", "Astrid", "Anne Maj"];
+  const crowded = {
+    ...room, phase: "reveal", serverNow: 25_001, index: 2, answered: names.length,
+    correctChoice: 0, players: names.map(name => ({ name, score: 1, choice: 0 })),
+    question: { ...room.question, index: 2, category: "Fordon och resor", topic: "Jaktflygplan",
+      question: "Vem konstruerade det brittiska jaktflygplanet Spitfire?",
+      options: ["Reginald Mitchell", "Geoffrey de Havilland", "Frank Whittle", "Sydney Camm"] },
+  };
+  socket.send(JSON.stringify(crowded));
+  await page.locator(".sofa-option .sofa-pick").nth(names.length - 1).waitFor();
+  await checkHeading(page);
+  await checkTV(page);
+  await shot(page, "crowd-tv");
+  const stable = await boxes();
+  const track = page.locator(".sofa-pick-list");
+  await page.waitForFunction(() => document.querySelector(".sofa-pick-list").style.transform.includes("translateY"), null, { timeout: 5000 });
+  assert.deepEqual(await boxes(), stable, "Showing more votes must not shift the question and answers");
+  assert.deepEqual(await track.locator(".sofa-pick").allTextContents(), names);
+  await shot(page, "crowd-tv-next");
+
+  const phone = await browser.newPage({ baseURL: base, viewport: { width: 320, height: 640 }, reducedMotion: "reduce" });
+  await phone.routeWebSocket("**/api/rooms/**", ws => ws.send(JSON.stringify({
+    ...crowded, you: "Alicia", choice: 0, yourAnswerCorrect: true,
+    question: { ...crowded.question, category: "Kungligheter och makthavare", topic: "Generaler som presidenter",
+      question: "Vilken amerikansk president hade varit de allierades överbefälhavare i Europa under andra världskriget?",
+      options: ["Dwight D. Eisenhower", "Harry S. Truman", "John F. Kennedy", "Gerald Ford"] },
+  })));
+  await phone.goto("/play/" + room.code);
+  await phone.locator(".sofa-pick").nth(names.length - 1).waitFor();
+  await phone.evaluate(() => document.fonts.ready);
+  await checkHeading(phone);
+  assert.equal(await phone.locator(".sofa-pick[data-self=true]").innerText(), "Alicia (du)");
+  assert.ok(await phone.locator(".sofa-pick-list").evaluate(list => {
+    const pills = Array.from(list.children);
+    return pills[0].offsetTop < pills.at(-1).offsetTop && pills.every(p => p.scrollWidth <= p.clientWidth + 1);
+  }));
+  await shot(phone, "crowd-phone");
+  await phone.close();
+
   // A receiver without the local video should still have soft lighting, then
   // switch to a static background as soon as reduced motion is requested.
   await page.route("**/*.mp4", route => route.fulfill({ status: 404, body: "" }));
@@ -739,8 +780,11 @@ async function play(browser, client) {
   for (const page of [mira, otto]) await page.locator(".sofa-option").first().tap();
   await waitForAll('.sofa-stage[data-phase="reveal"]');
   await checkCategory(mixed);
-  const grouped = await tv.locator(".sofa-option").first().locator(".sofa-picks").textContent();
-  assert.deepEqual(grouped.split(" · ").sort(), ["Alex", "Mira", "Otto"]);
+  const grouped = await tv.locator(".sofa-option").first().locator(".sofa-pick").allTextContents();
+  assert.deepEqual(grouped.sort(), ["Alex", "Mira", "Otto"]);
+  assert.equal(await mira.locator(".sofa-option .sofa-pick[data-self=true]").innerText(), "Mira (du)");
+  await shot(tv, "grouped-tv");
+  await shot(mira, "grouped-phone");
   assert.equal(await tv.locator(".sofa-option .sofa-picks").count(), 1);
   await host.next();
   await waitForAll(".sofa-board");

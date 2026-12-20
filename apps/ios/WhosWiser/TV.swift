@@ -476,10 +476,13 @@ struct HostView: View {
             }
             let missed = room.names(for: nil)
             if !missed.isEmpty {
-                Label("Inget svar · \(missed.joined(separator: " · "))", systemImage: "timer")
-                    .font(.gameCaption).foregroundStyle(Color.muted)
-                    .fixedSize(horizontal: false, vertical: true)
-                    .accessibilityIdentifier("room-missed")
+                VStack(alignment: .leading, spacing: 5) {
+                    Label("Inget svar", systemImage: "timer").font(.gameCaption).foregroundStyle(Color.muted)
+                    VoterNames(names: missed, you: captured || presenting ? nil : room.you)
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .accessibilityElement(children: .combine)
+                .accessibilityIdentifier("room-missed")
             }
             if started, let name = room.you {
                 HStack(spacing: 9) {
@@ -511,17 +514,16 @@ struct HostView: View {
                 VStack(alignment: .leading, spacing: 4) {
                     Text(title).font(.answerText(compact ? 17 : 18))
                     if !names.isEmpty {
-                        Text(names.joined(separator: " · ")).font(.gameCaption)
-                            .foregroundStyle(color == .white ? Color.violet : .ink)
+                        VoterNames(names: names, you: shared ? nil : room.you, colored: color != .white)
                     }
                 }
                 .multilineTextAlignment(.leading).lineLimit(nil)
                 .fixedSize(horizontal: false, vertical: true)
                 Spacer(minLength: 0)
-                if mine { Image(systemName: "person.fill").accessibilityLabel("Ditt svar") }
-            }.padding(.horizontal, Space.item).padding(.vertical, Space.compact)
+                if mine && room.phase != .reveal { Image(systemName: "person.fill").accessibilityLabel("Ditt svar") }
+            }.padding(.horizontal, Space.item).padding(.vertical, 6)
                 // Leave room for one line of names without moving the next answer on reveal.
-                .frame(maxWidth: .infinity, minHeight: compact ? Layout.target : 62).panel(color, radius: Layout.buttonRadius)
+                .frame(maxWidth: .infinity, minHeight: compact ? 56 : 62).panel(color, radius: Layout.buttonRadius)
         }
         .buttonStyle(AnswerPress(shared: shared))
         .disabled(!started || expired || room.you == nil || room.phase != .question || room.choice != nil || pick != nil)

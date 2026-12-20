@@ -72,6 +72,22 @@ describe("Soffquiz topic intro", () => {
     }
   });
 
+  it("reveals individual name tags only after closing, including missed answers", () => {
+    const players = [
+      { name: "Liv", score: 1, choice: 1 }, { name: "Linn", score: 1, choice: 1 },
+      { name: "Lou", score: 0, choice: null },
+    ];
+    expect(render(5000, { players, choice: 1, yourAnswerCorrect: true })).not.toContain('class="sofa-pick"');
+    const page = render(0, { phase: "reveal", players, correctChoice: 1, choice: 1 });
+    expect(page.match(/class="sofa-pick"/g)).toHaveLength(3);
+    expect(page).toContain('data-self="true">Liv (du)');
+    expect(page).toContain('data-self="false">Linn');
+    expect(page.indexOf("Inget svar")).toBeLessThan(page.indexOf('data-self="false">Lou'));
+    const tv = render(0, { phase: "reveal", players, correctChoice: 1, you: null });
+    expect(tv).not.toContain(" (du)");
+    expect(tv).toContain("Inget svar");
+  });
+
   it("only labels a repeated category once, keeping the icon and the spoken title", () => {
     const html = render(4000, { question: { ...room.question!, topic: "Historia" } });
     expect(html).toContain('class="sofa-topic sofa-category" role="heading" aria-level="2" aria-label="Historia"');

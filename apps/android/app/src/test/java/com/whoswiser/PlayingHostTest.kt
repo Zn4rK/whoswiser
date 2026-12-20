@@ -187,13 +187,28 @@ class PlayingHostTest {
         val names = reveal.namesFor(3)
         assertEquals(100, names.size)
         assertEquals("Långt namn 100 (du)", names.last())
-        val pages = namePages(names) { it.length <= 40 }
+        val mirror = reveal.namesFor(3, shared = true)
+        assertEquals(players.map { it.name }, mirror)
+        val widths = mirror.map { it.length * 7 + 16 }
+        val pages = namePages(widths, 330, 6, 2)
         assertTrue(pages.size > 1)
-        assertTrue(pages.all { it.length <= 40 })
-        assertEquals(names.joinToString(" · "), pages.joinToString(" · "))
-        assertEquals(names, namePages(names) { false })
-        assertEquals(listOf(names.joinToString(" · ")), namePages(names) { true })
-        assertEquals(emptyList<String>(), namePages(emptyList()) { true })
+        assertTrue(pages.all { it.size <= 2 })
+        assertTrue(pages.flatten().all { row -> row.sumOf { widths[it] } + (row.last - row.first) * 6 <= 330 })
+        assertEquals(mirror, pages.flatten().flatMap { row -> row.map { mirror[it] } })
+        assertEquals(listOf(listOf(0..0), listOf(1..2)), namePages(listOf(300, 30, 34), 70, 6, 1))
+        assertTrue(namePages(emptyList(), 70, 6, 2).isEmpty())
+    }
+
+    @Test fun sameInitialsAndPersonalLabelsNeverConfuseVoters() {
+        val voters = listOf(Player("Mia", 2, 1), Player("Mira", 2, 1), Player("Mia (du)", 2, 1), Player("Milo", 0))
+        val reveal = room.copy(phase = "reveal", players = voters, you = "Mia", correctChoice = 1)
+        val picks = reveal.votersFor(1)
+        assertEquals(listOf("Mia", "Mira", "Mia (du)"), picks.map { it.name })
+        assertEquals(listOf(true, false, false), picks.map { it.mine })
+        assertEquals(listOf("Mia", "Mira", "Mia (du)"), reveal.namesFor(1, shared = true))
+        assertEquals(listOf(AnswerVoter("Milo")), reveal.votersFor(null))
+        assertTrue(reveal.copy(phase = "question").votersFor(1).isEmpty())
+        assertTrue(reveal.copy(correctChoice = null).votersFor(null).isEmpty())
     }
 
     @Test fun aGuestCountCannotUnlockAnOutstandingHostAnswer() = runBlocking {

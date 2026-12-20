@@ -188,10 +188,7 @@ struct Room: Decodable {
     func names(for choice: Int?) -> [String] {
         // A missing choice is only a timeout once everyone's answers are public.
         guard phase == .reveal else { return [] }
-        return players.compactMap { player in
-            guard player.choice == choice else { return nil }
-            return player.name == you ? "\(player.name) (du)" : player.name
-        }
+        return players.compactMap { $0.choice == choice ? $0.name : nil }
     }
 
     func answerText(for guest: Guest) -> String {

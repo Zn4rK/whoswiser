@@ -233,6 +233,96 @@ struct AnswerKey: View {
     }
 }
 
+struct VoterPill: View {
+    let name: String
+    var mine = false
+    var colored = false
+    var compact = false
+
+    var body: some View {
+        Text(verbatim: name)
+            .font(.gameLabel(compact ? 14 : 15))
+            .lineLimit(compact ? 1 : 2).minimumScaleFactor(0.65)
+            .padding(.horizontal, compact ? 7 : 9).padding(.vertical, compact ? 1 : 2)
+            .foregroundStyle(mine ? Color.white : .ink)
+            .background(mine ? Color.violet : colored ? .white.opacity(0.92) : Color(rgb: 0xEEE8FF), in: Capsule())
+    }
+}
+
+/// Each name is an indivisible item, even if it contains spaces.
+private struct VoterRows: SwiftUI.Layout {
+    private func rows(_ children: Subviews, width: CGFloat) -> [CGRect] {
+        var x: CGFloat = 0, y: CGFloat = 0, bottom: CGFloat = 0
+        return children.map { child in
+            let size = child.sizeThatFits(ProposedViewSize(width: width.isFinite ? width : nil, height: nil))
+            if x > 0 && x + size.width > width {
+                x = 0
+                y = bottom + 5
+            }
+            let rect = CGRect(x: x, y: y, width: min(width, size.width), height: size.height)
+            x = rect.maxX + 5
+            bottom = max(bottom, rect.maxY)
+            return rect
+        }
+    }
+
+    func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {
+        let frames = rows(subviews, width: proposal.width ?? .infinity)
+        return CGSize(width: frames.map(\.maxX).max() ?? 0, height: frames.map(\.maxY).max() ?? 0)
+    }
+
+    func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) {
+        for (child, frame) in zip(subviews, rows(subviews, width: bounds.width)) {
+            child.place(at: CGPoint(x: bounds.minX + frame.minX, y: bounds.minY + frame.minY),
+                        anchor: .topLeading, proposal: ProposedViewSize(frame.size))
+        }
+    }
+}
+
+/// The scrolling phone wraps freely. The shared board has fixed-height cells,
+/// so fit complete names on one line and expose the remainder via Alla svar.
+struct VoterNames: View {
+    let names: [String]
+    var you: String? = nil
+    var colored = false
+    var mirrored = false
+
+    private func label(_ name: String) -> String { name == you ? "\(name) (du)" : name }
+
+    var body: some View {
+        Group {
+            if mirrored {
+                ViewThatFits(in: .horizontal) {
+                    if names.count > 3 { strip(names.count) }
+                    if names.count >= 3 { strip(3) }
+                    if names.count >= 2 { strip(2) }
+                    strip(1)
+                    VoterPill(name: "+\(names.count)", colored: colored, compact: true)
+                }
+            } else {
+                VoterRows {
+                    ForEach(names, id: \.self) { name in
+                        VoterPill(name: label(name), mine: name == you, colored: colored)
+                    }
+                }
+            }
+        }
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(names.map(label).joined(separator: " · "))
+    }
+
+    private func strip(_ limit: Int) -> some View {
+        HStack(spacing: 4) {
+            ForEach(names.prefix(limit), id: \.self) { name in
+                VoterPill(name: name, colored: colored, compact: true)
+            }
+            if names.count > limit {
+                VoterPill(name: "+\(names.count - limit)", colored: colored, compact: true)
+            }
+        }.fixedSize()
+    }
+}
+
 struct Press: ButtonStyle {
     @Environment(\.accessibilityReduceMotion) private var reduced
     func makeBody(configuration: Configuration) -> some View {

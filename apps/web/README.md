@@ -76,6 +76,9 @@ test guests. See [the full guide](../../README.md) for native hosting and deploy
   Development startup, tests, type checking and production builds run it automatically.
 - `src/room/connection.ts` maintains one WebSocket per screen and reconciles unconfirmed
   actions against the next snapshot. Healthy idle connections have no periodic polling.
+- After a question closes, each player gets a name tag under the answer they picked.
+  The phone wraps full names and highlights the current player. The TV displays one
+  row per answer and cycles the rows locally every 2.6 seconds if they overflow.
 - `src/room/cast.ts` loads Google's receiver SDK only on `/cast`. Android and iOS are
   the senders. A browser can display a room using `/tv`.
 - `node scripts/e2e-soffquiz.mjs` uses installed Chrome to test two guests, a TV

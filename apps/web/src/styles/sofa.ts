@@ -633,23 +633,48 @@ export const sofa = defineGlobalStyles({
   ".sofa-fact a svg": { display: "inline-block", width: "1em", height: "1em", verticalAlign: "-.14em" },
   ".sofa-picks": {
     ...typography.label,
+    display: "flex",
+    alignItems: "center",
+    color: "var(--colors-ink)",
+    gap: ".55em",
     fontSize: ".82em",
-    display: "block",
-    marginTop: space.detail,
+    marginTop: ".24em"
+  },
+  ".sofa-pick-window": { minWidth: "0", flex: "1" },
+  ".sofa-pick-list": {
+    position: "relative",
+    display: "flex",
+    flexWrap: "wrap",
+    gap: ".28em"
+  },
+  ".sofa-pick": {
+    display: "inline-flex",
+    alignItems: "center",
+    padding: ".14em .62em",
+    borderRadius: "2em",
+    background: "#EEE8FF",
+    fontWeight: "600",
+    lineHeight: "1.25",
+    maxWidth: "100%",
     overflowWrap: "anywhere"
   },
+  ".sofa-option:is(.right, .wrong) .sofa-pick": { background: "#FFFFFFE8" },
+  ".sofa .sofa-pick[data-self=true]": { color: "white", background: "var(--colors-violet)" },
   ".sofa-summary > .sofa-picks": {
     background: "#ffffffeb",
     borderRadius: "1em",
     padding: ".32em .7em",
-    maxWidth: "100%"
+    maxWidth: "100%",
+    width: "fit-content"
   },
-  // Reserve one line for names even when the answer itself wraps. Centre the
-  // answer in that space until reveal, then let the names take it over.
-  ".sofa-option > span": { minWidth: "0", "--name-size": ".82em" },
-  ".sofa.tv .sofa-option > span": { "--name-size": ".78em" },
-  ".sofa-option .sofa-picks": { fontSize: "var(--name-size)", lineHeight: "1.2", marginTop: ".1em" },
-  ".sofa-option > span:not(:has(.sofa-picks))": { marginBlock: "calc(var(--name-size) * 1.3 / 2)" },
+  ".sofa-missed": { flex: "none", color: "var(--colors-muted)" },
+  // Reserve the first tag row, including its top gap. The text may wrap independently.
+  ".sofa-option > span": { minWidth: "0", flex: "1", "--name-size": ".82em" },
+  ".sofa.tv .sofa-option > span": { "--name-size": ".76em" },
+  ".sofa-option .sofa-picks": { fontSize: "var(--name-size)" },
+  ".sofa-option > span:not(:has(.sofa-picks))": { marginBlock: "calc(var(--name-size) * 1.77 / 2)" },
+  ".sofa.tv .sofa-pick-window": { height: "1.53em", overflow: "hidden" },
+  ".sofa.tv .sofa-pick": { whiteSpace: "nowrap", flex: "none" },
   ".sofa dialog": {
     color: "var(--colors-ink)",
     background: "#f5f2ff",
@@ -836,9 +861,7 @@ export const sofa = defineGlobalStyles({
     gap: space.inset
   },
   ".sofa.tv .sofa-fact div": { flexShrink: "0", maxWidth: "52%" },
-  ".sofa.tv .sofa-picks": {
-    fontSize: ".78em"
-  },
+  ".sofa.tv .sofa-summary > .sofa-picks": { fontSize: ".78em" },
   ".sofa.tv .sofa-stage .sofa-guests": {
     fontSize: ".9em"
   },
@@ -896,7 +919,7 @@ export const sofa = defineGlobalStyles({
     },
     ".sofa.tv .sofa-option": {
       fontSize: "1.2em",
-      padding: ".34em .68em",
+      padding: ".28em .68em",
       minHeight: "3.08em",
       gap: ".6em"
     },

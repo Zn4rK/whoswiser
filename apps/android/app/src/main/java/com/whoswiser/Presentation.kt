@@ -23,9 +23,7 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.text.TextStyle
-import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.*
 import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
@@ -102,6 +100,7 @@ fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
                             room.correctChoice?.let { index ->
                                 FitText("Rätt svar · ${q.options[index]}", Modifier.fillMaxWidth(), 24, Good, TextAlign.Start)
                             }
+                            UnansweredVoters(room, shared = true)
                             if (wide) {
                                 Row(horizontalArrangement = Arrangement.spacedBy(Space.item)) {
                                     if (room.details != null) Column(Modifier.weight(1f)) { RoomInfo(room) }
@@ -264,57 +263,20 @@ private fun ColumnScope.StageQuestion(
                     verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(gap)) {
                     AnswerBadge(index, if (correct) Color.White else palette[index],
                         if (correct) AnswerMark.Right else AnswerMark.None, if (big) 52 else if (short) 28 else 34)
-                    val names = room.namesFor(index)
+                    val names = room.namesFor(index, shared = true)
                     val size = if (big) 40 else 26
                     if (names.isEmpty()) {
                         FitText(q.options[index], Modifier.weight(1f).fillMaxHeight(), size, Ink, TextAlign.Start, style = QuizType.choice)
                     } else {
                         Column(Modifier.weight(1f).fillMaxHeight(), verticalArrangement = Arrangement.Center) {
                             FitText(q.options[index], Modifier.weight(1f, fill = false), size, Ink, TextAlign.Start, style = QuizType.choice)
-                            MirroredNames(names, big)
+                            MirroredNames(names, big, onColor = fill != Color.White)
                         }
                     }
                 }
             }
         }
     }
-}
-
-/** Use the space under the option for names. The full list is always available in Allas svar. */
-@Composable
-private fun MirroredNames(names: List<String>, big: Boolean) {
-    val measure = rememberTextMeasurer()
-    val style = QuizType.metadata.copy(color = Ink,
-        fontSize = with(LocalDensity.current) { (if (big) 17.dp else 13.dp).toSp() }, lineHeight = 1.15.em)
-    BoxWithConstraints(Modifier.fillMaxWidth()) {
-        val width = constraints.maxWidth
-        val lines = if (maxHeight >= 94.dp) 2 else 1
-        val pages = remember(names, width, lines, measure, style) {
-            namePages(names) { label ->
-                !measure.measure(label, style, maxLines = lines, constraints = Constraints(maxWidth = width)).hasVisualOverflow
-            }
-        }
-        var page by remember(pages) { mutableIntStateOf(0) }
-        if (pages.size > 1) LaunchedEffect(pages) {
-            while (true) {
-                kotlinx.coroutines.delay(3_000)
-                page = (page + 1) % pages.size
-            }
-        }
-        Text(pages[page], style = style, minLines = lines, maxLines = lines, overflow = TextOverflow.Ellipsis)
-    }
-}
-
-internal fun namePages(names: List<String>, fits: (String) -> Boolean): List<String> = buildList {
-    var current = ""
-    for (name in names) {
-        val next = if (current.isEmpty()) name else "$current · $name"
-        if (current.isNotEmpty() && !fits(next)) {
-            add(current)
-            current = name
-        } else current = next
-    }
-    if (current.isNotEmpty()) add(current)
 }
 
 @Composable

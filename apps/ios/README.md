@@ -77,7 +77,7 @@ I lobbyn kan alla spelare rösta på antal frågor, ämnen eller båda. Välj et
 
 När du svarar på din egen skärm markeras valet genast. När servern bekräftar svaret får du veta om du svarade rätt och ser en kort förklaring med svårighetsgrad och källänk när uppgifterna finns.
 
-När alla svarat eller tiden gått ut visas namnen under varje valt svarsalternativ. Ditt namn har tillägget **(du)**. Spelare som inte hann svara står under **Inget svar**. Även om du enbart är spelledare ser du alla namn, poäng och hur många som svarade rätt. Tryck på **Nästa fråga** när alla är redo.
+När frågan stängs visas en namnbricka per spelare under det valda svaret. På din mobil är din egen bricka lila med tillägget **(du)**. Brickorna kan fördelas på flera rader. Spelare som inte hann svara står under **Inget svar**. Även om du enbart är spelledare ser du alla namn, poäng och hur många som svarade rätt. Tryck på **Nästa fråga** när alla är redo.
 
 Värden kan välja **Ta bort** bredvid en gäst i spelarlistan och bekräfta borttagningen. Listan finns i den vanliga värdvyn under hela spelet. Tryck på **Avbryt quiz** i värdvyn eller i helskärm för att återgå till lobbyn. När du bekräftar nollställs poängen. Deltagarna behåller sina namn, rumskoden och tv-anslutningen.
 
@@ -87,7 +87,7 @@ Välj **Spela igen** från slutresultatet för att återgå till lobbyn med samm
 - **AirPlay** – anslut telefon och Apple TV eller AirPlay-kompatibel tv till samma wifi. Öppna Kontrollcenter och välj **Skärmdubblering**. Välj tv:n och återgå till appen.
 - **HDMI** – anslut telefonen eller surfplattan till tv:n med rätt adapter och välj motsvarande HDMI-ingång.
 
-För AirPlay och HDMI, tryck på **Visa i helskärm** och vrid telefonen på sidan. Slå av stående riktningslås om bilden inte följer med. Helskärmen har QR-kod, nedräkning, fyra svar i en eller två kolumner, poäng och knappar för att starta och gå vidare. Du kan svara även här. Helskärmen visar att svaret är låst och väntar med facit, namn och förklaring tills frågan stängs. Om alla namn inte ryms under ett svar visas första namnet och antalet övriga. Välj **Alla svar** för att se hela listan.
+För AirPlay och HDMI, tryck på **Visa i helskärm** och vrid telefonen på sidan. Slå av stående riktningslås om bilden inte följer med. Helskärmen har QR-kod, nedräkning, fyra svar i en eller två kolumner, poäng och knappar för att starta och gå vidare. Du kan svara även här. Helskärmen visar att svaret är låst och väntar med facit, namn och förklaring tills frågan stängs. I helskärm visas alla spelare på samma sätt. Om brickorna inte ryms på en rad visar en extra bricka hur många namn som återstår. Välj **Alla svar** för att se hela listan. VoiceOver läser hela namnen även i trånga lägen.
 
 Knappen uppe till vänster återgår till värdvyn i samma rum. Appen håller skärmen vaken i helskärm tills du lämnar vyn eller går till en annan app. Tänk på att skärmdubblering visar hela mobilskärmen, även tryck och aviseringar.
 

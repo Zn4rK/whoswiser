@@ -82,6 +82,9 @@ internal class PoolChoices(private val overview: Pool?) {
     val scopes: Scopes, val strongest: String?, val weakest: String?,
 )
 @Serializable data class Player(val name: String, val score: Int, val choice: Int? = null)
+internal data class AnswerVoter(val name: String, val mine: Boolean = false) {
+    val label get() = if (mine) "$name (du)" else name
+}
 internal const val MIXED = "Blandat"
 
 @Serializable data class RoomVote(val categories: List<String>, val count: Int?)
@@ -141,13 +144,15 @@ internal fun List<String>.toggleCategory(name: String): List<String> = when {
     }
 
     /** A locked personal answer alone is never permission to show the other players' picks. */
-    fun namesFor(option: Int?): List<String> {
+    internal fun votersFor(option: Int?, shared: Boolean = false): List<AnswerVoter> {
         if (phase != "reveal" || correctChoice == null) return emptyList()
         return players.mapNotNull { player ->
             if (player.choice != option) null
-            else if (player.name == you) "${player.name} (du)" else player.name
+            else AnswerVoter(player.name, mine = !shared && player.name == you)
         }
     }
+
+    fun namesFor(option: Int?, shared: Boolean = false) = votersFor(option, shared).map { it.label }
 
     fun playerAnswer(player: Player): String? {
         if (phase != "reveal" || correctChoice == null) return null
