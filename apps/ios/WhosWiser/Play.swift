@@ -258,7 +258,7 @@ struct PlayView: View {
                 openingNext = true
                 revealNumber += 1
             } else if pool, let id = path.split(separator: "/").last {
-                game.path = [.pool, .results(String(id))]
+                game.path = Array(game.path.dropLast()) + [.results(String(id))]
             } else { dismiss() }
         } label: {
             ActionLabel(openingNext ? "Hämtar frågan …" : result.done ? (pool ? "Se resultatet" : "Se ronden") : "Nästa fråga", "arrow.right")

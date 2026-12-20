@@ -136,8 +136,8 @@ export const keyframes = defineKeyframes({
     "72%, 100%": { transform: "scale(1.21)", opacity: "0" },
   },
   "podium-rise": {
-    from: { transform: "translateY(1.6em) scaleY(.55)", opacity: "0" },
-    "72%": { transform: "translateY(-.1em) scaleY(1.03)", opacity: "1" },
+    from: { transform: "translateY(1em)", opacity: "0" },
+    "72%": { transform: "translateY(-.1em)", opacity: "1" },
   },
   "answer-hit": {
     "0%": { transform: "scale(.86)" },

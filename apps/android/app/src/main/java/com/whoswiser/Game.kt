@@ -28,7 +28,7 @@ sealed interface Screen {
             internal set
     }
     data class Ready(val ticket: Ticket) : Screen
-    data class Result(val result: PoolResult) : Screen
+    data class Result(val result: PoolResult, val fromHome: Boolean = false) : Screen
     data class PlayerProfile(val profile: Profile) : Screen
     data class Host(
         val room: Room, val deadline: Long?, val pendingChoice: Int? = null,
@@ -60,7 +60,7 @@ sealed interface Screen {
     data class Play(
         val route: String, val question: Question, val start: Long, val opponent: String?,
         val choice: Int? = null, val answer: Answer? = null, val reported: Boolean = false,
-        val locked: Boolean = false, val pick: CategoryPick? = null,
+        val locked: Boolean = false, val pick: CategoryPick? = null, val fromHome: Boolean = false,
     ) : Screen
 }
 
@@ -428,8 +428,13 @@ class Game(app: Application) : AndroidViewModel(app) {
         if (busy) return
         when (val page = screen) {
             is Screen.Chat -> friends()
-            is Screen.Play -> if (page.route.startsWith("duels/")) match(page.route.substringAfter('/')) else browse()
-            is Screen.Ready, is Screen.Result -> browse()
+            is Screen.Play -> when {
+                page.route.startsWith("duels/") -> match(page.route.substringAfter('/'))
+                page.fromHome -> home()
+                else -> browse()
+            }
+            is Screen.Result -> if (page.fromHome) home() else browse()
+            is Screen.Ready -> browse()
             is Screen.Challenge -> show(Screen.Join)
             else -> home()
         }
@@ -537,11 +542,11 @@ class Game(app: Application) : AndroidViewModel(app) {
         if (screen != Screen.Home || ticket != snapshot.resume && ticket != snapshot.daily.ticket) return@perform
         val route = "pool/sets/${Uri.encode(ticket.setId)}"
         if (ticket == snapshot.daily.ticket && snapshot.daily.completed) {
-            show(Screen.Result(api.call("$route/result")))
+            show(Screen.Result(api.call("$route/result"), fromHome = true))
         } else {
             beginPick(ticket.category ?: MIXED)
             try {
-                openQuestion(route, null)
+                openQuestion(route, null, fromHome = true)
             } catch (e: ApiError) {
                 if (e.code == "not_found") viewModelScope.launch { refreshProgress() }
                 throw e
@@ -596,15 +601,17 @@ class Game(app: Application) : AndroidViewModel(app) {
 
     fun reveal(route: String, opponent: String? = null) = perform { openQuestion(route, opponent) }
 
-    private suspend fun openQuestion(route: String, opponent: String?, first: Question? = null) {
+    private suspend fun openQuestion(
+        route: String, opponent: String?, first: Question? = null, fromHome: Boolean = false,
+    ) {
         if (route.startsWith("duels/") && !canDuel(AfterLogin.Home)) return
         try {
             val q = first ?: api.call<Question>("$route/reveal", emptyBody)
-            show(Screen.Play(route, q, q.startTime(SystemClock.elapsedRealtime()), opponent, pick = pendingPick))
+            show(Screen.Play(route, q, q.startTime(SystemClock.elapsedRealtime()), opponent, pick = pendingPick, fromHome = fromHome))
         } catch (e: ApiError) {
             currentCoroutineContext().ensureActive()
             when (e.code) {
-                "set_finished" -> show(Screen.Result(api.call("$route/result")))
+                "set_finished" -> show(Screen.Result(api.call("$route/result"), fromHome))
                 "duel_finished", "not_your_turn" -> show(Screen.Match(api.call(route)))
                 else -> throw e
             }
@@ -659,9 +666,9 @@ class Game(app: Application) : AndroidViewModel(app) {
     }
 
     fun next(page: Screen.Play) {
-        if (page.answer?.done != true) reveal(page.route, page.opponent)
+        if (page.answer?.done != true) perform { openQuestion(page.route, page.opponent, fromHome = page.fromHome) }
         else if (page.route.startsWith("duels/")) match(page.route.substringAfter('/'))
-        else perform { show(Screen.Result(api.call("${page.route}/result"))) }
+        else perform { show(Screen.Result(api.call("${page.route}/result"), page.fromHome)) }
     }
 
     private var roomConnection: RoomConnection? = null

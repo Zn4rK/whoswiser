@@ -316,6 +316,8 @@ final class SmokeTests: XCTestCase {
         next.tap()
         let again = button("room-rematch")
         XCTAssertTrue(removeGuest.exists)
+        // The podium and score count settle independently of the rematch control.
+        try await Task.sleep(for: .milliseconds(850))
         capture("Slutresultat")
         XCTAssertEqual(room.value as? String, "Ansluten")
         try await guest("leave", ["game": 1], using: departingTicket)

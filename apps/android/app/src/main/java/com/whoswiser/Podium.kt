@@ -12,7 +12,6 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
-import androidx.compose.ui.graphics.TransformOrigin
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.semantics.*
 import androidx.compose.ui.unit.dp
@@ -69,7 +68,7 @@ internal fun ScorePodium(room: Room, modifier: Modifier = Modifier) {
                     2 -> Lavender
                     else -> Color(0xFFFFE6CB)
                 }
-                val rise = remember { Animatable(if (ValueAnimator.areAnimatorsEnabled()) 0.48f else 1f) }
+                val rise = remember { Animatable(if (ValueAnimator.areAnimatorsEnabled()) 0f else 1f) }
                 LaunchedEffect(Unit) {
                     if (rise.value < 1f) {
                         rise.animateTo(1f, tween(460, delayMillis = (3 - rank) * 90,
@@ -77,8 +76,8 @@ internal fun ScorePodium(room: Room, modifier: Modifier = Modifier) {
                     }
                 }
                 Box(Modifier.weight(1f).graphicsLayer {
-                    transformOrigin = TransformOrigin(0.5f, 1f)
-                    scaleY = rise.value
+                    translationY = (1f - rise.value) * 16.dp.toPx()
+                    alpha = rise.value.coerceIn(0f, 1f)
                 }.clearAndSetSemantics {
                     traversalIndex = rank.toFloat()
                     contentDescription = "Plats $rank, ${player.name}, ${player.score} av ${room.total} rätt"

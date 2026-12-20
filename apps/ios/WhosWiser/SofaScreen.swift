@@ -437,7 +437,8 @@ struct ScorePodium: View {
                 .accessibilityElement(children: .ignore)
                 .accessibilityLabel("Plats \(rank), \(player.name), \(player.score) av \(room.total) rätt")
                 .accessibilitySortPriority(Double(4 - rank))
-                .scaleEffect(x: 1, y: reduced || raised ? 1 : 0.42, anchor: .bottom)
+                .offset(y: reduced || raised ? 0 : 16 * scale)
+                .opacity(reduced || raised ? 1 : 0)
                 .animation(reduced ? nil : .spring(duration: 0.46, bounce: 0.18)
                     .delay(Double(3 - rank) * 0.09), value: raised)
             }
