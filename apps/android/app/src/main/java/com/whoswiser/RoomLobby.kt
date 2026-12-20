@@ -59,7 +59,7 @@ internal fun VoteSummary(game: Game, room: Room, voting: Voting) {
     Tile(padding = Space.group, radius = ShapeSize.action) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.tight)) {
-                Title("${room.questionCount} · ${voting.voters} har röstat", 17)
+                Title("${room.questionCount} · ${voting.voters} har röstat", 17, style = QuizType.label)
                 voting.leaders.take(3).ifEmpty { listOf(Leader(MIXED, 0)) }.forEach { leader ->
                     Row(verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.spacedBy(Space.tight)) {

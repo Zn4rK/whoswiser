@@ -7,15 +7,27 @@ import org.junit.Assert.*
 import org.junit.Test
 
 class TypographyTest {
-    @Test fun gameplayAndReadingUseSystemTextAtTwoWeights() {
-        for (role in listOf(QuizType.body, QuizType.choice, QuizType.metadata)) {
-            assertEquals(FontFamily.SansSerif, role.fontFamily)
-            assertEquals(FontWeight.Normal, role.fontWeight)
+    @Test fun sharedVariableFamilyCoversAllRolesAndMaterialDefaults() {
+        val family = requireNotNull(QuizType.body.fontFamily)
+        assertNotEquals(FontFamily.SansSerif, family)
+        val material = with(gameTypography) {
+            listOf(displayLarge, displayMedium, displaySmall, headlineLarge, headlineMedium, headlineSmall,
+                titleLarge, titleMedium, titleSmall, bodyLarge, bodyMedium, bodySmall, labelLarge, labelMedium, labelSmall)
         }
-        for (role in listOf(QuizType.label, QuizType.heading, QuizType.topBar, QuizType.question, QuizType.category)) {
-            assertEquals(FontFamily.SansSerif, role.fontFamily)
-            assertEquals(FontWeight.Medium, role.fontWeight)
+        for (role in material + listOf(QuizType.category, QuizType.choice, QuizType.question, QuizType.code)) {
+            assertEquals(family, role.fontFamily)
         }
+    }
+
+    @Test fun readingAndGameplayUseDistinctLightWeights() {
+        assertEquals(FontWeight.Normal, QuizType.body.fontWeight)
+        assertEquals(FontWeight.Normal, QuizType.metadata.fontWeight)
+        assertEquals(FontWeight(450), QuizType.choice.fontWeight)
+        assertEquals(FontWeight.Medium, QuizType.label.fontWeight)
+        assertEquals(FontWeight(550), QuizType.question.fontWeight)
+        assertEquals(FontWeight.SemiBold, QuizType.heading.fontWeight)
+        assertEquals(FontWeight.SemiBold, QuizType.action.fontWeight)
+        assertEquals(QuizType.action, gameTypography.labelLarge)
         assertEquals(20.sp, QuizType.topBar.fontSize)
         assertEquals(18.sp, QuizType.choice.fontSize)
         assertEquals(24, questionSize("Vilken stad ligger längst norrut?"))

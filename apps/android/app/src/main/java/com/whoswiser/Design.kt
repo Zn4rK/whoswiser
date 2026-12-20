@@ -136,7 +136,7 @@ fun CTA(label: String, color: Color = Grape, enabled: Boolean = true, action: ()
     val textColor = if (color == Grape || color == Ink) Color.White else Ink
     Tile(color = color, action = action, enabled = enabled, radius = ShapeSize.action, padding = Space.group) {
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.Center) {
-            Title(label, 17, textColor, centered = true, modifier = Modifier.weight(1f, fill = false), style = QuizType.label)
+            Title(label, 17, textColor, centered = true, modifier = Modifier.weight(1f, fill = false), style = QuizType.action)
             Spacer(Modifier.width(Space.item))
             Icon(Icons.AutoMirrored.Rounded.ArrowForward, null, tint = textColor,
                 modifier = Modifier.size(22.dp))

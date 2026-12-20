@@ -17,6 +17,8 @@ val prepareBrand = tasks.register<Sync>("prepareBrand") {
         into("drawable-nodpi")
     }
     from(rootProject.file("../../brand/nunito.ttf")) { into("font") }
+    from(rootProject.file("../../brand/familjen_grotesk.ttf")) { into("font") }
+    from(rootProject.file("../../brand/familjen_ofl.txt")) { into("raw") }
     from(rootProject.file("../../brand/google_sans.ttf")) { into("font") }
     from(rootProject.file("../../brand/google_ofl.txt")) { into("raw") }
     from(rootProject.file("../../brand/OFL.txt")) { into("raw"); rename { "nunito_license.txt" } }
@@ -31,8 +33,8 @@ android {
         applicationId = "com.whoswiser"
         minSdk = 26
         targetSdk = 35
-        versionCode = 16
-        versionName = "0.6.2"
+        versionCode = 17
+        versionName = "0.6.3"
         buildConfigField("String", "ORIGIN", "\"$origin\"")
         buildConfigField("String", "CAST_ID", "\"$castId\"")
     }

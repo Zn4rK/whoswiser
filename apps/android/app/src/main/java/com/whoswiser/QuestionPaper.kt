@@ -19,58 +19,6 @@ import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.unit.*
 
-/** Stationery printed at the very edges. The central reading column stays plain. */
-@Composable
-internal fun PaperEdges() {
-    Canvas(Modifier.fillMaxSize()) {
-        val scale = minOf(1f, size.height / 590.dp.toPx()) * 1.dp.toPx()
-        val inset = ((size.width - 540.dp.toPx()) / 4f).coerceIn(0f, 64.dp.toPx())
-        fun stamp(x: Float, y: Float, angle: Float, draw: DrawScope.() -> Unit) {
-            withTransform({
-                translate(x, y)
-                rotate(angle, Offset.Zero)
-                scale(scale, scale, Offset.Zero)
-            }, draw)
-        }
-        stamp(inset + 4.dp.toPx(), size.height * .215f, -21f) {
-            val ink = Color(0xFFD8CCFF)
-            val question = Path().apply {
-                moveTo(-15f, -9f)
-                cubicTo(-14f, -29f, 17f, -27f, 16f, -9f)
-                cubicTo(15f, 2f, 3f, 1f, 3f, 11f)
-            }
-            drawPath(question, ink, style = Stroke(10f, cap = StrokeCap.Round))
-            drawPath(question, Ivory, style = Stroke(5f, cap = StrokeCap.Round))
-            drawCircle(ink, 4f, Offset(3f, 24f), style = Stroke(2.5f))
-        }
-        stamp(size.width - inset - 3.dp.toPx(), size.height * .365f, 14f) {
-            drawPath(Path().apply {
-                moveTo(0f, -31f)
-                lineTo(7f, -7f)
-                lineTo(26f, 0f)
-                lineTo(7f, 7f)
-                lineTo(0f, 31f)
-                lineTo(-7f, 7f)
-                lineTo(-26f, 0f)
-                lineTo(-7f, -7f)
-                close()
-            }, Color(0xFFFFDF91))
-        }
-        stamp(inset - 6.dp.toPx(), size.height * .695f, 17f) {
-            drawRoundRect(Color(0xFFDACFFF), Offset(-21f, -23f), Size(41f, 53f), CornerRadius(8f))
-            drawRoundRect(Ivory, Offset(-27f, -17f), Size(41f, 53f), CornerRadius(8f))
-        }
-        stamp(size.width - inset, size.height * .855f, -12f) {
-            drawPath(Path().apply {
-                moveTo(9f, -27f)
-                lineTo(-17f, -15f)
-                lineTo(-2f, 2f)
-                lineTo(-18f, 23f)
-            }, Color(0xFFB5EDDA), style = Stroke(9f, cap = StrokeCap.Round, join = StrokeJoin.Round))
-        }
-    }
-}
-
 /** Draw behind the moving title without clipping its larger starting position. */
 internal fun Modifier.questionPaper(category: String, intro: State<TopicIntro>, compact: Boolean = false): Modifier =
     drawWithCache {

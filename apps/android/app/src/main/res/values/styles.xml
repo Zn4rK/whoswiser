@@ -4,6 +4,6 @@
     <style name="QuizTheme" parent="Theme.AppCompat.Light.NoActionBar">
         <item name="android:windowBackground">@color/ivory</item>
         <item name="android:windowLightStatusBar">true</item>
-        <item name="android:fontFamily">sans</item>
+        <item name="android:fontFamily">@font/familjen_grotesk</item>
     </style>
 </resources>

@@ -125,7 +125,7 @@ fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
                                 modifier = if (wide && cancelInHeader) Modifier.width(137.dp) else Modifier.weight(1f),
                                 contentPadding = PaddingValues(horizontal = Space.tight)) {
                                 FitText(if (showAnswers) "Visa frågan" else "Allas svar",
-                                    Modifier.fillMaxWidth().heightIn(max = 36.dp), 16)
+                                    Modifier.fillMaxWidth().heightIn(max = 36.dp), 16, style = QuizType.action)
                             }
                             StageButton(room.advanceLabel(game.advancing), !game.busy,
                                 if (wide && cancelInHeader) Modifier.width(158.dp) else Modifier.weight(1f)) { game.advance(room) }
@@ -151,7 +151,7 @@ private fun StageButton(text: String, enabled: Boolean, modifier: Modifier = Mod
     Button(onClick = action, enabled = enabled, modifier = modifier.height(48.dp),
         contentPadding = PaddingValues(horizontal = Space.tight),
         colors = ButtonDefaults.buttonColors(containerColor = Sun, disabledContainerColor = Lilac)) {
-        FitText(text, Modifier.fillMaxWidth().heightIn(max = 40.dp), 18)
+        FitText(text, Modifier.fillMaxWidth().heightIn(max = 40.dp), 18, style = QuizType.action)
     }
 }
 

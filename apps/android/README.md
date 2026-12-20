@@ -3,7 +3,7 @@ Från version 0.3.0 skapar och styr du soffquiz i appen. Webben används av gäs
 att visa quizet på en skärm. Länken `whoswiser://home` öppnar appen. Välj **Soffquiz**
 för att skapa eller återuppta ett rum. Uppdatera äldre testbyggen innan du startar ett rum.
 
-Native Kotlin och Jetpack Compose, Android 8 (API 26) eller senare. Appen använder samma Worker och frågor som iOS och webbklienten. Appnamnet finns i `app/src/main/res/values/styles.xml`. Gradle hämtar spelgrafik, inloggningsikoner, typsnitten Nunito och Google Sans och deras licenser från `../../brand` vid bygget.
+Native Kotlin och Jetpack Compose, Android 8 (API 26) eller senare. Appen använder samma Worker och frågor som iOS och webbklienten. Appnamnet finns i `app/src/main/res/values/styles.xml`. Gradle paketerar spelgrafik, inloggningsikoner, typsnitten Familjen Grotesk, Nunito och Google Sans samt deras licenser från `../../brand`. Typsnitten finns lokalt i appen.
 
 Applikations-id och Kotlin-paket är `com.whoswiser`. Gradle-projektet heter `WhosWiser`. När systemets animationer är avstängda ligger ugglan och stjärnorna stilla och konfettin uteblir. Ett svar är alltid spelbart så snart serverns klocka tillåter det.
 
@@ -48,11 +48,11 @@ Kör den lokala utvecklingsservern med `npm run dev:worker`. För varje emulator
 
 `Design.kt` samlar paletten, `Space` och `ShapeSize`. Använd 24 dp för skärmkanter och avstånd mellan avsnitt. Paneler har 20 dp invändig marginal, grupper 16 dp, närliggande element 12 dp och täta rader 8 eller 4 dp. Paneler, knappar och fält har hörnradier på 24, 20 respektive 16 dp. QR-koden har minst fyra fria moduler runt om, utöver kortets marginal. På smala skärmar visas koden ovanför texten.
 
-Från 0.6.2 samlar `QuizType` i `Typography.kt` alla textroller. Androids systemtypsnitt används i normal vikt för brödtext, chatt och svarsalternativ och i medium för rubriker, frågor, kategorier och knappar. På mobilen är frågan 22–24 sp och svaren 18 sp. I helskärm används samma roller med storlek anpassad för tv. Nunito används för välkomstrubriken på startskärmen, den animerade ämnesrubriken, frågeräknarens aktuella nummer, klockan och stora resultat. Apple och Google har kvar sina egna knappstilar.
+I 0.6.3 använder appen Familjen Grotesk. `QuizType` i `Typography.kt` anger vikt 400 för brödtext och chatt, 450 för svarsalternativ, 500 för etiketter och kategorier, 550 för frågor och 600 för rubriker och knappar. På mobilen är frågan 22–24 sp och svaren 18 sp. I helskärm används samma roller med storlek anpassad för tv. Nunito används för välkomstrubriken på startskärmen, den animerade ämnesrubriken, frågeräknarens aktuella nummer, klockan och stora resultat. Apple och Google har kvar sina egna knappstilar.
 
 Kort får en ljus kontur. I `Motion.kt` rör sig ugglan kort när vyn öppnas. Vanliga sidbyten flyttar innehållet högst 8 dp.
 
-Från 0.6.1 har alla skärmar en varm elfenbensvit grund (`#FFF9EF`), violett accent (`#6540E8`) och mörk text (`#251941`). `QuestionPaper.kt` ritar stilla dekorationer i ytterkanterna. Frågekortets vikta hörn och kontur ligger bakom rubriken så att ämnet kan röra sig fritt. Kategorierna växlar mellan persika, lavendel, mint och smörgult i ordningen från `questions/taxonomy.json`.
+Alla skärmar har en enfärgad elfenbensvit bakgrund (`#FFF9EF`), violett accent (`#6540E8`) och mörk text (`#251941`). `QuestionPaper.kt` ritar frågekortets vikta hörn och kontur bakom rubriken så att ämnet kan röra sig fritt. Kategorierna växlar mellan persika, lavendel, mint och smörgult i ordningen från `questions/taxonomy.json`.
 
 Duell, Mot alla och Soffquiz delar frågeräknare och klocka, även vid skärmspegling. **1 / 10** läses upp som ”Fråga 1 av 10”. Ringen visar hur mycket tid som återstår och siffran i mitten anger antal sekunder avrundat uppåt. När svaret visas ligger rubriken och svarsalternativen kvar på samma plats. På en liggande soffquizskärm delar ämnet och frågan kortets bredd.
 

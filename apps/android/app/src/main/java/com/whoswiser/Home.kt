@@ -135,7 +135,7 @@ fun Home(game: Game) {
             .clickable(onClick = game::profile)
             .padding(start = Space.group, end = Space.micro, top = Space.micro, bottom = Space.micro),
             horizontalArrangement = Arrangement.spacedBy(Space.tight), verticalAlignment = Alignment.CenterVertically) {
-            Title("Profil", 15)
+            Title("Profil", style = QuizType.label)
             Avatar(game.name)
         }
     }

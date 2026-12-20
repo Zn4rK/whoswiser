@@ -225,7 +225,7 @@ internal fun CancelQuiz(game: Game, room: Room, mirrored: Boolean = false) {
     var confirming by rememberSaveable { mutableStateOf<String?>(null) }
     TextButton(onClick = { confirming = turn }, enabled = !game.busy,
         contentPadding = PaddingValues(horizontal = Space.tight)) {
-        if (mirrored) FitText("Avbryt quiz", Modifier.width(84.dp).height(32.dp), 15)
+        if (mirrored) FitText("Avbryt quiz", Modifier.width(84.dp).height(32.dp), 15, style = QuizType.action)
         else Title("Avbryt quiz", 15, Color(0xFF942134))
     }
     if (confirming == turn) AlertDialog(
@@ -552,7 +552,7 @@ private fun CastControl(cast: HostCast) {
             }
             if (cast.device != null) {
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                    Title("Tv-ljud", 14)
+                    Title("Tv-ljud", 14, style = QuizType.label)
                     Switch(checked = cast.sound, enabled = !cast.target.stopping, onCheckedChange = { cast.sound = it },
                         modifier = Modifier.semantics { contentDescription = "Tv-ljud" })
                 }

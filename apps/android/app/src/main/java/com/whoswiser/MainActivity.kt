@@ -128,7 +128,6 @@ private fun Quiz(game: Game) {
     val chrome = if (presenting) Modifier else Modifier.safeDrawingPadding().imePadding()
     val scroll = key(route) { rememberScrollState() }
     Box(Modifier.fillMaxSize().background(Ivory), Alignment.TopCenter) {
-        PaperEdges()
         Box(Modifier.fillMaxSize().then(chrome), Alignment.TopCenter) {
             if (presenting && page is Screen.Host) {
                 Presentation(game, page) { presenting = false }
