@@ -139,6 +139,17 @@ For Vite hot reload, run `npm run dev` in another terminal. Soffquiz requires th
 [Lobby vote](screens/native/vote.png) · [Player answers on TV](screens/native/tv-answers.png) ·
 [Android host](screens/native/android-sofa.png) · [iOS host](screens/native/ios-sofa.png)
 
+Each revealed answer has a separate name tag per player. Personal screens
+highlight your name in violet and add **(du)**. Phones wrap the tags. Cast
+and Android screen mirroring cycle through rows of names. The iOS mirror
+shows **+N** for names that would overflow. Tap **Alla svar** for the full list.
+
+<p>
+  <img src="screens/native/android-answers.png" width="21%" alt="Android host and guest who chose the same answer">
+  <img src="screens/native/ios-answers.png" width="20%" alt="Answer tags on the iPhone host screen">
+  <img src="screens/native/ios-wide.png" width="56%" alt="Shared answer grid on a mirrored iPhone">
+</p>
+
 ### Manage the room
 
 - **Avbryt quiz** returns everyone to the lobby, resets scores and votes, and keeps the TV connected. Confirm the choice or use **Fortsätt spela** to keep playing.
