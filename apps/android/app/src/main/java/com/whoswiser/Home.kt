@@ -38,10 +38,10 @@ fun Welcome(game: Game) {
         if (game.awaitingName) game.cancelLogin()
     }
     BackHandler(enabled = naming, onBack = back)
-    Wordmark(Modifier.fillMaxWidth().padding(top = Space.item).arrive(), large = true)
-    SkyOwl(184.dp, Modifier.arrive(40))
+    Wordmark(Modifier.fillMaxWidth().padding(top = Space.tight).arrive(), large = true)
+    SkyOwl(164.dp, Modifier.arrive(30))
     Tile(Modifier.arrive(65)) {
-        Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(Space.item),
+        Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(Space.group),
             horizontalAlignment = Alignment.CenterHorizontally) {
             when {
                 game.retryLogin -> RetryLogin(game)
@@ -128,43 +128,48 @@ fun ServerSettings(game: Game) {
 fun Home(game: Game) {
     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
         Wordmark(Modifier.weight(1f).padding(end = Space.item))
-        Row(Modifier.shadow(4.dp, CircleShape, ambientColor = Ink, spotColor = Grape)
-            .polishedFace(Color.White, CircleShape).clickable(onClick = game::profile)
-            .padding(start = Space.group, end = Space.micro, top = 4.dp, bottom = 4.dp),
+        Row(Modifier.surfaceFace(Color.White, CircleShape).clickable(onClick = game::profile)
+            .padding(start = Space.group, end = Space.micro, top = Space.micro, bottom = Space.micro),
             horizontalArrangement = Arrangement.spacedBy(Space.tight), verticalAlignment = Alignment.CenterVertically) {
             Title("Profil", 15)
             Avatar(game.name)
         }
     }
     BoxWithConstraints(Modifier.fillMaxWidth().arrive()) {
-        val owl = minOf(200.dp, maxWidth * .50f)
-        val heading = (maxWidth.value * .116f).toInt().coerceIn(29, 43)
+        val owl = minOf(182.dp, maxWidth * .47f)
+        val scale = androidx.compose.ui.platform.LocalDensity.current.fontScale
+        val heading = (maxWidth.value * .106f).toInt().coerceIn(28, 40)
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-            Column(Modifier.weight(1f).padding(start = Space.micro), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
-                Text("Hej, ${game.name}!", fontFamily = Nunito, fontWeight = FontWeight.Black,
-                    color = Grape, fontSize = 18.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
-                Title("Utmana\nen vän", heading)
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.tight)) {
+                Text("Hej, ${game.name}!", fontFamily = Nunito, fontWeight = FontWeight.Bold,
+                    color = Grape, fontSize = 17.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                Title(if (game.guest) "Dags för\nquiz!" else "Utmana\nen vän", heading)
             }
-            SkyOwl(owl)
+            if (scale <= 1.4f) SkyOwl(if (scale > 1.15f) owl * .72f else owl)
         }
     }
-    Tile(Modifier.arrive(25), Sun, game::create, radius = ShapeSize.panel, padding = Space.tight) {
-        Row(Modifier.fillMaxWidth().padding(horizontal = Space.item), verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-            GameArt(R.drawable.duel, 65, Modifier.rotate(-5f))
-            Title("Ny duell", 25, centered = true, modifier = Modifier.weight(1f))
-            Forward(37)
+    Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(Space.group)) {
+        Tile(Modifier.arrive(20), Sun, game::create, padding = Space.item) {
+            Row(Modifier.fillMaxWidth().padding(horizontal = Space.tight), verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(Space.item)) {
+                GameArt(R.drawable.duel, 56, Modifier.rotate(-5f))
+                Column(Modifier.weight(1f)) {
+                    Title("Ny duell", 22)
+                    Copy(if (game.guest) "Kräver konto" else "Spela mot en vän", Ink, size = 14)
+                }
+                Forward()
+            }
         }
-    }
-    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-        ModeTile(R.drawable.trophy, "Mot alla", "10 frågor", Apricot, 55, game::browse)
-        ModeTile(R.drawable.sofa, "Soffquiz", "Spela på tv", Lagoon, 85) { game.sofa() }
-    }
-    Tile(Modifier.arrive(115), action = game::join, radius = ShapeSize.action, padding = Space.item) {
-        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-            Tag("ABC")
-            Title("Ange duellkod", 18, modifier = Modifier.weight(1f))
-            Icon(Icons.AutoMirrored.Rounded.ArrowForward, null, tint = Grape)
+        Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(Space.group)) {
+            ModeTile(R.drawable.trophy, "Mot alla", "10 frågor", Apricot, 38, game::browse)
+            ModeTile(R.drawable.sofa, "Soffquiz", "Spela på tv", Lagoon, 55) { game.sofa() }
+        }
+        Tile(Modifier.arrive(65), action = game::join, radius = ShapeSize.action, padding = Space.group) {
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
+                Tag("ABC")
+                Title("Ange duellkod", 18, modifier = Modifier.weight(1f))
+                Forward()
+            }
         }
     }
     val turns = game.duels.count { it.action == "pick" || it.action == "play" }
@@ -173,7 +178,7 @@ fun Home(game: Game) {
             centered = true, size = 15)
         return
     }
-    Row(Modifier.fillMaxWidth().padding(top = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
         Title("Dina dueller", 23, modifier = Modifier.weight(1f))
         if (turns > 0) Tag("Din tur · $turns", Ink, Mint)
     }
@@ -205,28 +210,27 @@ fun Home(game: Game) {
 }
 
 @Composable
-private fun Forward(size: Int) {
-    Icon(Icons.AutoMirrored.Rounded.ArrowForward, null, tint = Ink,
-        modifier = Modifier.size(size.dp).background(Color.White.copy(alpha = .63f), CircleShape).padding(Space.micro))
+private fun Forward() {
+    Icon(Icons.AutoMirrored.Rounded.ArrowForward, null, tint = Ink, modifier = Modifier.size(22.dp))
 }
 
 @Composable
 private fun RowScope.ModeTile(art: Int, label: String, detail: String, tint: Color, stagger: Int, act: () -> Unit) {
-    Tile(Modifier.weight(1f).arrive(stagger), tint, act, radius = ShapeSize.panel, padding = Space.item) {
+    Tile(Modifier.weight(1f).fillMaxHeight().arrive(stagger), tint, act, padding = Space.group) {
         Box(Modifier.fillMaxWidth()) {
-            GameArt(art, 80, Modifier.align(Alignment.CenterStart))
-            Box(Modifier.align(Alignment.TopEnd)) { Forward(29) }
+            GameArt(art, 62, Modifier.align(Alignment.CenterStart))
+            Box(Modifier.align(Alignment.TopEnd)) { Forward() }
         }
-        Column(Modifier.padding(start = Space.micro, bottom = 2.dp)) {
-            Title(label, 22)
-            Copy(detail, Ink, size = 15)
+        Column(verticalArrangement = Arrangement.spacedBy(Space.micro)) {
+            Title(label, 20)
+            Copy(detail, Ink, size = 14)
         }
     }
 }
 
 @Composable
 fun Join(game: Game) {
-    var code by rememberSaveable { mutableStateOf(game.inviteCode) }
+    var code by rememberSaveable(game.inviteCode) { mutableStateOf(game.inviteCode) }
     Header("Gå med", game::back)
     GameArt(R.drawable.duel, 135, Modifier.arrive())
     Title("Har du en kod?", 28)

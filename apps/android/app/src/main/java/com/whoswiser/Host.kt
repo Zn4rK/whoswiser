@@ -97,7 +97,7 @@ private fun Invitation(room: Room, guest: String, share: () -> Unit) {
             }
         }
         BoxWithConstraints(Modifier.fillMaxWidth()) {
-            if (maxWidth < 308.dp || androidx.compose.ui.platform.LocalDensity.current.fontScale > 1.15f) {
+            if (maxWidth < 304.dp || androidx.compose.ui.platform.LocalDensity.current.fontScale > 1.15f) {
                 val side = minOf(maxWidth, 208.dp)
                 Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.spacedBy(Space.item)) {
@@ -105,7 +105,7 @@ private fun Invitation(room: Room, guest: String, share: () -> Unit) {
                     label()
                 }
             } else {
-                val side = minOf(maxWidth * .5f, 200.dp)
+                val side = minOf(maxWidth * .51f, 200.dp)
                 Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.group)) {
                     Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally,
                         verticalArrangement = Arrangement.spacedBy(Space.item)) { label() }
@@ -126,7 +126,7 @@ internal fun RoomInfo(room: Room) {
         val links = LocalUriHandler.current
         details.source?.takeIf { it.url.startsWith("https://") }?.let { source ->
             TextButton(onClick = { links.openUri(source.url) }, contentPadding = PaddingValues(0.dp)) {
-                Text("Källa · ${source.title} ↗")
+                Text("Källa · ${source.title}")
             }
         }
     }
@@ -240,7 +240,7 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question) {
     if (room.phase == "question") Bar(left.toFloat() / q.timeLimitMs, if (left < 5000) Coral else Grape)
     else Bar(1f, Mint)
     QuestionHeading(q)
-    Column(verticalArrangement = Arrangement.spacedBy(Space.tight)) {
+    Column(verticalArrangement = Arrangement.spacedBy(Space.item)) {
         q.options.forEachIndexed { index, text ->
             val mark = room.mark(index)
             val fill = when (mark) {
@@ -248,13 +248,10 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question) {
                 AnswerMark.Wrong -> Coral
                 else -> if (selected == index) Sun else Color.White
             }
-            val label = when (mark) {
-                AnswerMark.Right -> "✓"
-                AnswerMark.Wrong -> "×"
-                else -> ('A' + index).toString()
-            }
-            Option(label, text, fill, names = room.namesFor(index), celebrate = verdict == true && selected == index, action = if (room.canAnswer && selected == null && left > 0 && !game.busy)
-                ({ game.answerRoom(room, index) }) else null)
+            Option(index, text, fill, mark, names = room.namesFor(index),
+                celebrate = verdict == true && selected == index,
+                action = if (room.canAnswer && selected == null && left > 0 && !game.busy)
+                    ({ game.answerRoom(room, index) }) else null)
         }
     }
     val unanswered = room.namesFor(null)

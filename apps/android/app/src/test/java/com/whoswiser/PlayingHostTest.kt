@@ -104,9 +104,9 @@ class PlayingHostTest {
         val revealed = locked.copy(phase = "reveal", correctChoice = 1,
             players = listOf(Player("Mia", 2, 1), Player("Agnes", 0, 0), Player("Eva", 0)))
         assertEquals("1 av 3 svarade rätt", revealed.tally)
-        assertEquals("✓  B · Tyskland", revealed.playerAnswer(revealed.players[0]))
-        assertEquals("×  A · Frankrike", revealed.playerAnswer(revealed.players[1]))
-        assertEquals("–  Inget svar", revealed.playerAnswer(revealed.players[2]))
+        assertEquals("Rätt · B · Tyskland", revealed.playerAnswer(revealed.players[0]))
+        assertEquals("Fel · A · Frankrike", revealed.playerAnswer(revealed.players[1]))
+        assertEquals("Inget svar", revealed.playerAnswer(revealed.players[2]))
         assertEquals(2, revealed.ownScore)
     }
 

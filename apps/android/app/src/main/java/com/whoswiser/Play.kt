@@ -1,6 +1,8 @@
 package com.whoswiser
 
+import android.animation.ValueAnimator
 import android.os.Build
+import androidx.compose.animation.animateColorAsState
 import android.os.SystemClock
 import androidx.compose.animation.core.*
 import androidx.compose.foundation.*
@@ -45,7 +47,7 @@ fun Play(game: Game, page: Screen.Play) {
         }
     }
     if (elapsed < 0) {
-        val pop = remember { Animatable(.92f) }
+        val pop = remember { Animatable(if (ValueAnimator.areAnimatorsEnabled()) .96f else 1f) }
         LaunchedEffect(Unit) { pop.animateTo(1f, tween(145)) }
         Spacer(Modifier.height(46.dp))
         TopicLabel(q.category)
@@ -74,7 +76,7 @@ fun Play(game: Game, page: Screen.Play) {
     if (answer == null) Bar(1f - elapsed / q.timeLimitMs.toFloat(), if (q.timeLimitMs - elapsed < 4000) Coral else Grape)
     else Bar(1f, if (answer.correct) Mint else Coral)
     QuestionHeading(q, includeTopic = true)
-    Column(verticalArrangement = Arrangement.spacedBy(Space.tight)) {
+    Column(verticalArrangement = Arrangement.spacedBy(Space.item)) {
         q.options.forEachIndexed { index, text ->
             val selected = page.choice == index
             val right = answer?.correctChoice == index
@@ -83,13 +85,14 @@ fun Play(game: Game, page: Screen.Play) {
                 selected -> if (answer == null) Sun else Coral
                 else -> Color.White
             }
-            val label = when {
-                right -> "✓"
-                selected && answer != null -> "×"
-                selected -> "●"
-                else -> ('A' + index).toString()
+            val mark = when {
+                right -> AnswerMark.Right
+                selected && answer != null -> AnswerMark.Wrong
+                selected -> AnswerMark.Locked
+                else -> AnswerMark.None
             }
-            Option(label, text, color, celebrate = selected && right, action = if (page.locked) null else ({ game.answer(page, index) }))
+            Option(index, text, color, mark, celebrate = selected && right,
+                action = if (page.locked) null else ({ game.answer(page, index) }))
         }
     }
     if (answer != null) {
@@ -144,12 +147,17 @@ internal fun QuestionHeading(q: Question, includeTopic: Boolean = false) {
 }
 
 @Composable
-fun Option(label: String, text: String, color: Color, names: List<String> = emptyList(), celebrate: Boolean = false, action: (() -> Unit)? = null) {
-    Tile(color = color, action = action, radius = ShapeSize.action, padding = Space.item) {
+internal fun Option(
+    index: Int, text: String, color: Color, mark: AnswerMark, names: List<String> = emptyList(),
+    celebrate: Boolean = false, action: (() -> Unit)? = null,
+) {
+    // Change the icon immediately. Only the background eases into the verdict.
+    val fill by animateColorAsState(color, tween(125), label = "Svar")
+    Tile(color = fill, action = action, radius = ShapeSize.action, padding = Space.item) {
         Row(horizontalArrangement = Arrangement.spacedBy(Space.item), verticalAlignment = Alignment.CenterVertically) {
-            val badge = if (color == Color.White) palette.getOrNull(label.first() - 'A') ?: Lilac else Color.White
-            if (celebrate) Celebration { LetterBadge(label, badge) }
-            else LetterBadge(label, badge)
+            val badge = if (color == Color.White) palette[index] else Color.White
+            if (celebrate) Celebration { AnswerBadge(index, badge, mark) }
+            else AnswerBadge(index, badge, mark)
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
                 Title(text, 18)
                 if (names.isNotEmpty()) Copy(names.joinToString(" · "), Ink, size = 15)

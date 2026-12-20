@@ -5,7 +5,7 @@ för att skapa eller återuppta ett rum. Uppdatera äldre testbyggen innan du st
 
 Native Kotlin och Jetpack Compose, Android 8 (API 26) eller senare. Appen använder samma Worker och frågor som iOS och webbklienten. Appnamnet finns i `app/src/main/res/values/styles.xml`. Gradle hämtar spelgrafik, inloggningsikoner, typsnitten Nunito och Google Sans och deras licenser från `../../brand` vid bygget.
 
-Applikations-id och Kotlin-paket är `com.whoswiser`. Gradle-projektet heter `WhosWiser`. Varje kategori har en egen symbol i ämnesval, frågor, röstning och profil. Symbolerna i `Topics.kt` följer ämnena i `questions/taxonomy.json`. När systemets animationer är avstängda ligger ugglan och stjärnorna stilla och konfettin uteblir. Ett svar är alltid spelbart så snart serverns klocka tillåter det.
+Applikations-id och Kotlin-paket är `com.whoswiser`. Gradle-projektet heter `WhosWiser`. `Topics.kt` kopplar ämnena i `questions/taxonomy.json` till egna vektorikoner i `res/drawable/topic_*.xml`. De följer samma former som webben i `../web/src/ui/subjects.tsx`. När systemets animationer är avstängda ligger ugglan och stjärnorna stilla och konfettin uteblir. Ett svar är alltid spelbart så snart serverns klocka tillåter det.
 
 ## Bygg och kör lokalt
 
@@ -32,7 +32,9 @@ Appen använder [den publika Workern](https://whoswiser.com/) och Cast-ID `DF92C
 
 ## Design
 
-`Design.kt` samlar paletten, `Space` och `ShapeSize`. Använd 20 dp för skärmkanter, paneler och avstånd mellan avsnitt. Grupper har 16 dp, närliggande element 12 dp och täta rader 8 eller 4 dp. Paneler, knappar och fält har hörnradier på 24, 20 respektive 16 dp. QR-koden har minst fyra fria moduler runt om, utöver kortets marginal. På smala skärmar visas koden ovanför texten.
+`Design.kt` samlar paletten, textstilarna, `Space` och `ShapeSize`. Använd 24 dp för skärmkanter och avstånd mellan avsnitt. Paneler har 20 dp invändig marginal, grupper 16 dp, närliggande element 12 dp och täta rader 8 eller 4 dp. Paneler, knappar och fält har hörnradier på 24, 20 respektive 16 dp. QR-koden har minst fyra fria moduler runt om, utöver kortets marginal. På smala skärmar visas koden ovanför texten.
+
+Kort får en ljus kontur. Brödtext i Nunito Medium växlar med fetare rubriker och knappar. I `Motion.kt` rör sig ugglan kort när vyn öppnas. Övergångar flyttar innehåll högst 8 dp och lämnar tidsstyrda svarsalternativ på plats.
 
 ## Spela
 

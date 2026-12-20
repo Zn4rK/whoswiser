@@ -4,6 +4,10 @@ import android.net.Uri
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.ArrowForward
+import androidx.compose.material.icons.rounded.Check
+import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
@@ -26,7 +30,7 @@ fun Match(game: Game, duel: Duel) {
     Header("Duell", game::home) {
         Tag("Rond ${duel.round + 1} / ${duel.totalRounds}")
     }
-    Tile(color = Grape, padding = Space.item) {
+    Tile(color = Grape, padding = Space.group) {
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
             Title("Du", 19, Color.White, centered = true, modifier = Modifier.weight(1f))
             Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(horizontal = Space.item)) {
@@ -54,12 +58,12 @@ fun Match(game: Game, duel: Duel) {
         "pick" -> {
             Title("Välj kategori", 25, modifier = Modifier.fillMaxWidth())
             duel.categoryChoices.forEachIndexed { index, category ->
-                Tile(Modifier.arrive(index * 35), palette[index % palette.size],
-                    action = { game.pick(duel.id, category) }, radius = ShapeSize.action, padding = Space.item) {
+                Tile(Modifier.arrive(index * 24), palette[index % palette.size],
+                    action = { game.pick(duel.id, category) }, radius = ShapeSize.action, padding = Space.group) {
                     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
                         TopicIcon(category, 42, Cream)
                         Title(category, 19, modifier = Modifier.weight(1f))
-                        Title("→", 22)
+                        Icon(Icons.AutoMirrored.Rounded.ArrowForward, null, tint = Ink)
                     }
                 }
             }
@@ -98,7 +102,11 @@ fun Match(game: Game, duel: Duel) {
                 HorizontalDivider(color = Edge)
                 Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
                     Marks(round.questions.map { it.you })
-                    Copy("${topicIcon(round.category)} ${round.category}", Ink, centered = true, size = 14, modifier = Modifier.weight(1f))
+                    Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally,
+                        verticalArrangement = Arrangement.spacedBy(Space.micro)) {
+                        TopicIcon(round.category, 30, Lilac)
+                        Copy(round.category, Ink, centered = true, size = 14)
+                    }
                     Marks(round.questions.map { it.them })
                 }
             }
@@ -112,7 +120,11 @@ private fun Marks(values: List<String?>) {
         values.forEach { mark ->
             val fill = when (mark) { "right" -> Mint; "wrong" -> Coral; else -> Lilac }
             Box(Modifier.size(18.dp).background(fill, CircleShape), contentAlignment = Alignment.Center) {
-                Title(when (mark) { "right" -> "✓"; "wrong" -> "×"; else -> "·" }, 13)
+                when (mark) {
+                    "right" -> Icon(Icons.Rounded.Check, "Rätt", Modifier.size(14.dp), tint = Ink)
+                    "wrong" -> Icon(Icons.Rounded.Close, "Fel", Modifier.size(14.dp), tint = Ink)
+                    else -> Unit
+                }
             }
         }
     }
@@ -121,7 +133,7 @@ private fun Marks(values: List<String?>) {
 @Composable
 fun Browse(game: Game, pool: Pool) {
     Header("Mot alla", game::home)
-    Tile(Modifier.arrive(), color = Apricot, action = { game.plan(null) }) {
+    Tile(color = Apricot, action = { game.plan(null) }) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.group)) {
             GameArt(R.drawable.trophy, 73)
             Column(Modifier.weight(1f)) {
@@ -131,13 +143,16 @@ fun Browse(game: Game, pool: Pool) {
             }
         }
     }
-    Title("Eller välj ett ämne", 22, modifier = Modifier.fillMaxWidth().padding(top = 5.dp))
-    pool.categories.forEachIndexed { i, shelf ->
-        Tile(action = { game.plan(shelf.category) }, enabled = shelf.setsTotal > shelf.setsPlayed, padding = Space.group, radius = ShapeSize.action) {
-            Row(horizontalArrangement = Arrangement.spacedBy(Space.tight), verticalAlignment = Alignment.CenterVertically) {
-                TopicIcon(shelf.category ?: MIXED, 40, palette[i % palette.size].copy(alpha = .46f))
-                Title(shelf.category.orEmpty(), 17, modifier = Modifier.weight(1f))
-                Copy("${shelf.setsPlayed} / ${shelf.setsTotal}", size = 14)
+    Title("Eller välj ett ämne", 22, modifier = Modifier.fillMaxWidth())
+    Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(Space.item)) {
+        pool.categories.forEachIndexed { i, shelf ->
+            Tile(action = { game.plan(shelf.category) }, enabled = shelf.setsTotal > shelf.setsPlayed,
+                padding = Space.group, radius = ShapeSize.action) {
+                Row(horizontalArrangement = Arrangement.spacedBy(Space.item), verticalAlignment = Alignment.CenterVertically) {
+                    TopicIcon(shelf.category ?: MIXED, 40, palette[i % palette.size].copy(alpha = .46f))
+                    Title(shelf.category.orEmpty(), 17, modifier = Modifier.weight(1f))
+                    Copy("${shelf.setsPlayed} / ${shelf.setsTotal}", size = 14)
+                }
             }
         }
     }
@@ -220,7 +235,7 @@ fun Profile(game: Game, profile: Profile) {
         Tile(padding = Space.group) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 TopicIcon(row.category, 36, Lilac)
-                Spacer(Modifier.width(10.dp))
+                Spacer(Modifier.width(Space.item))
                 Title(row.category, 18, modifier = Modifier.weight(1f))
                 if (row.answered > 0) Tag("Nivå ${row.level}")
             }

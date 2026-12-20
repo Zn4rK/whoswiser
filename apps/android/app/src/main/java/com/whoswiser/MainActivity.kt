@@ -42,7 +42,7 @@ class MainActivity : AppCompatActivity() {
                     game.browserReturned(unavailable = true)
                 }
             }
-            MaterialTheme(colorScheme = lightColorScheme(primary = Grape, onPrimary = Color.White,
+            MaterialTheme(typography = gameTypography, colorScheme = lightColorScheme(primary = Grape, onPrimary = Color.White,
                 background = SkyFloor, surface = Color.White, onSurface = Ink, onBackground = Ink,
                 secondary = Grape, secondaryContainer = Lilac, onSecondaryContainer = Ink,
                 outline = Color(0xFF8579A7), surfaceContainerHigh = Color.White)) {
@@ -129,13 +129,20 @@ private fun Quiz(game: Game) {
             if (presenting && page is Screen.Host) {
                 Presentation(game, page) { presenting = false }
             } else key(route) {
+                // Timed controls stay anchored from the first frame. The Home tiles enter individually.
+                val entrance = when (page) {
+                    Screen.Welcome, Screen.Home, is Screen.Play, is Screen.Host -> Modifier
+                    else -> Modifier.arrive()
+                }
                 Column(
-                    Modifier.widthIn(max = 540.dp).fillMaxSize().verticalScroll(scroll)
-                        .padding(horizontal = Space.screen, vertical = Space.group),
+                    Modifier.widthIn(max = 540.dp).fillMaxSize().then(entrance).verticalScroll(scroll)
+                        .padding(horizontal = Space.screen, vertical = Space.panel),
                     horizontalAlignment = Alignment.CenterHorizontally,
-                    verticalArrangement = Arrangement.spacedBy(
-                        if (page is Screen.Host || page is Screen.Play) Space.item else Space.section
-                    ),
+                    verticalArrangement = Arrangement.spacedBy(when (page) {
+                        is Screen.Play -> Space.item
+                        is Screen.Host -> if (page.room.phase == "lobby") Space.group else Space.item
+                        else -> Space.section
+                    }),
                 ) {
                     when (page) {
                         Screen.Welcome -> Welcome(game)
@@ -151,7 +158,7 @@ private fun Quiz(game: Game) {
                         is Screen.PlayerProfile -> Profile(game, page.profile)
                         is Screen.Host -> Host(game, page, cast) { presenting = true }
                     }
-                    Spacer(Modifier.height(8.dp))
+                    Spacer(Modifier.height(Space.tight))
                 }
             }
             if (game.busy) LinearProgressIndicator(Modifier.fillMaxWidth(), color = Grape)

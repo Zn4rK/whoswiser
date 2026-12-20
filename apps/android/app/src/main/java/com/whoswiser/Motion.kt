@@ -31,30 +31,45 @@ internal fun Modifier.arrive(stagger: Int = 0): Modifier {
     LaunchedEffect(Unit) {
         if (!played) {
             played = true
-            entrance.animateTo(1f, tween(240, delayMillis = stagger, easing = LinearOutSlowInEasing))
+            entrance.animateTo(1f, tween(210, delayMillis = stagger.coerceAtMost(65), easing = LinearOutSlowInEasing))
         }
     }
     return graphicsLayer {
         compositingStrategy = CompositingStrategy.ModulateAlpha
-        translationY = 13.dp.toPx() * (1f - entrance.value)
-        alpha = .6f + .4f * entrance.value
+        translationY = 8.dp.toPx() * (1f - entrance.value)
+        alpha = .78f + .22f * entrance.value
     }
 }
 
-/** Motion only on decorative sparkles; the adjacent actions never move. */
+/** One welcome gesture, shared by the mascot and its stars. Never loop while the player reads. */
 @Composable
-internal fun Twinkle(size: Int, color: Color, modifier: Modifier = Modifier) {
-    val animated = if (ValueAnimator.areAnimatorsEnabled()) {
-        val loop = rememberInfiniteTransition(label = "Stjärna")
-        val swing by loop.animateFloat(-1f, 1f, infiniteRepeatable(
-            tween(1050 + size * 15, easing = FastOutSlowInEasing), RepeatMode.Reverse), label = "Glitter")
-        Modifier.graphicsLayer {
-            rotationZ = swing * 21f
-            scaleX = 1f + swing * .15f
-            scaleY = scaleX
+internal fun SkyOwl(side: Dp, modifier: Modifier = Modifier) {
+    var greeted by rememberSaveable { mutableStateOf(false) }
+    val wave = remember { Animatable(if (greeted || !ValueAnimator.areAnimatorsEnabled()) 1f else 0f) }
+    LaunchedEffect(Unit) {
+        if (wave.value == 0f) {
+            greeted = true
+            wave.animateTo(1f, tween(660, easing = LinearEasing))
         }
-    } else Modifier
-    Symbol(Emblem.Spark, size, color, modifier.then(animated))
+    }
+    fun Modifier.glint(delay: Float) = graphicsLayer {
+        val t = ((wave.value - delay) / .55f).coerceIn(0f, 1f)
+        val accent = sin(PI * t).toFloat()
+        rotationZ = 18f * accent
+        scaleX = 1f + .18f * accent
+        scaleY = scaleX
+    }
+    Box(modifier.size(side), contentAlignment = Alignment.Center) {
+        Image(painterResource(R.drawable.owl), null, Modifier.fillMaxSize(.93f).graphicsLayer {
+            val t = wave.value
+            translationY = -5.dp.toPx() * sin(PI * t).toFloat()
+            rotationZ = -3f * sin(2 * PI * t).toFloat()
+        })
+        Symbol(Emblem.Spark, 22, Color(0xFFFFB715), Modifier.align(Alignment.TopStart)
+            .offset(side * .06f, side * .14f).glint(.10f))
+        Symbol(Emblem.Spark, 15, Sun, Modifier.align(Alignment.BottomEnd)
+            .offset(y = -(side * .21f)).glint(.38f))
+    }
 }
 
 /** A one-shot pop around the player's correct answer, or a medal at the end of the game. */
@@ -69,7 +84,7 @@ internal fun Celebration(modifier: Modifier = Modifier, content: @Composable () 
     LaunchedEffect(Unit) {
         if (!played) {
             played = true
-            burst.animateTo(1f, tween(670, easing = LinearEasing))
+            burst.animateTo(1f, tween(540, easing = LinearEasing))
         }
     }
     Box(modifier, contentAlignment = Alignment.Center) {
@@ -77,8 +92,8 @@ internal fun Celebration(modifier: Modifier = Modifier, content: @Composable () 
             val t = burst.value
             if (t >= 1f) return@Canvas
             val radius = size.minDimension * (.52f + 1.1f * (1f - (1f - t) * (1f - t)))
-            repeat(14) { i ->
-                val angle = 2 * PI * i / 14
+            repeat(10) { i ->
+                val angle = 2 * PI * i / 10
                 val point = center + Offset(cos(angle).toFloat() * radius,
                     sin(angle).toFloat() * radius * .75f + t * t * 10.dp.toPx())
                 val color = when (i % 4) { 0 -> Grape; 1 -> Sun; 2 -> Coral; else -> Ink }
@@ -90,9 +105,9 @@ internal fun Celebration(modifier: Modifier = Modifier, content: @Composable () 
         }
         Box(Modifier.graphicsLayer {
             val t = (burst.value * 2.4f).coerceAtMost(1f)
-            scaleX = 1f + .14f * sin(PI * t).toFloat()
+            scaleX = 1f + .09f * sin(PI * t).toFloat()
             scaleY = scaleX
-            rotationZ = -7f * sin(2 * PI * t).toFloat()
+            rotationZ = -4f * sin(2 * PI * t).toFloat()
         }) { content() }
     }
 }
@@ -127,29 +142,15 @@ internal fun Sky(height: Dp?, modifier: Modifier = Modifier) {
                     }, contentScale = ContentScale.Crop, alignment = Alignment.CenterEnd)
             }
             val wash = if (height != null && height <= 280.dp) Brush.verticalGradient(
-                0f to Color.White.copy(alpha = .33f),
-                .62f to SkyFloor.copy(alpha = .58f), 1f to SkyFloor
+                0f to Color.White.copy(alpha = .48f),
+                .62f to SkyFloor.copy(alpha = .69f), 1f to SkyFloor
             ) else if (fullBleed) Brush.verticalGradient(
                 listOf(Color.White.copy(alpha = .23f), SkyFloor.copy(alpha = .52f))
             ) else Brush.verticalGradient(
-                0f to Color.White.copy(alpha = .20f),
-                .62f to Color.White.copy(alpha = .08f), .76f to SkyFloor.copy(alpha = .12f), 1f to SkyFloor
+                0f to Color.White.copy(alpha = .36f),
+                .62f to Color.White.copy(alpha = .24f), .76f to SkyFloor.copy(alpha = .32f), 1f to SkyFloor
             )
             Spacer(Modifier.matchParentSize().background(wash))
         }
-    }
-}
-
-/** A soft ground shadow stays in place while the owl bobs above it. */
-@Composable
-internal fun SkyOwl(side: Dp, modifier: Modifier = Modifier) {
-    Box(modifier.size(side), contentAlignment = Alignment.Center) {
-        Spacer(Modifier.align(Alignment.BottomCenter).fillMaxWidth(.65f).height(side * .07f)
-            .graphicsLayer { scaleY = .6f }
-            .background(Ink.copy(alpha = .09f), androidx.compose.foundation.shape.CircleShape))
-        Owl((side * .93f).value.toInt())
-        Twinkle(26, Color(0xFFFFB715), Modifier.align(Alignment.TopStart).offset(side * .04f, side * .14f))
-        Twinkle(14, Color.White, Modifier.align(Alignment.TopStart).offset(side * .02f, side * .31f))
-        Twinkle(20, Sun, Modifier.align(Alignment.BottomEnd).offset(y = -(side * .21f)))
     }
 }

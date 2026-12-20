@@ -132,10 +132,10 @@ internal fun List<String>.toggleCategory(name: String): List<String> = when {
 
     fun playerAnswer(player: Player): String? {
         if (phase != "reveal" || correctChoice == null) return null
-        val choice = player.choice ?: return "–  Inget svar"
+        val choice = player.choice ?: return "Inget svar"
         val option = question?.options?.getOrNull(choice) ?: return null
-        val mark = if (choice == correctChoice) "✓" else "×"
-        return "$mark  ${'A' + choice} · $option"
+        val mark = if (choice == correctChoice) "Rätt" else "Fel"
+        return "$mark · ${'A' + choice} · $option"
     }
 
     // The full-screen layout may be mirrored. Before reveal it is a public display.
