@@ -24,6 +24,18 @@ describe("pool sets", () => {
 });
 
 describe("pool run", () => {
+  it("overlaps a category tap with the intro without replacing an open clock", () => {
+    const set = sets[0]!;
+    const run = newPoolRun(set, "u1");
+    const first = revealPoolQuestion(run, set, bank, 1000, "pick");
+    expect(first).toMatchObject({ startsAt: 1420, timeLimitMs: 20000 });
+    expect(revealPoolQuestion(run, set, bank, 1230).startsAt).toBe(1420);
+    answerPoolQuestion(run, set, { round: 0, index: 0, choice: 1 }, bank, 2000);
+    const next = revealPoolQuestion(run, set, bank, 3000);
+    expect(next.startsAt).toBe(3650);
+    expect(revealPoolQuestion(run, set, bank, 3150, "pick").startsAt).toBe(3650);
+  });
+
   it("plays through a set and scores it", () => {
     const set = sets[0]!;
     const run = newPoolRun(set, "u1");

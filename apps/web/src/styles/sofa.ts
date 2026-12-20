@@ -116,14 +116,6 @@ export const sofa = defineGlobalStyles({
     letterSpacing: ".14em",
     textTransform: "uppercase"
   },
-  ".sofa-title small::before, .sofa-title small::after": {
-    content: '""',
-    height: ".18em",
-    width: "1.6em",
-    background: "#7352d2",
-    borderRadius: "1em",
-    boxShadow: "0 .07em #ffffffad"
-  },
   ".sofa-intro, .sofa-party, .sofa-invite, .sofa-board, .sofa-stage, .sofa-form, .sofa-card, .sofa-roster": {
     display: "flex",
     flexDirection: "column",

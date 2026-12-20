@@ -132,7 +132,7 @@ export class DuelDO extends SqliteDurableObject<Env> {
       const seat = this.seat(userId);
       const now = Date.now();
       picked = pickCategory(state, seat, category, bankSv, new Set(seenLists.flat()), now, new Set(quarantined));
-      const question = open && revealQuestion(state, seat, bankSv, now);
+      const question = open && revealQuestion(state, seat, bankSv, now, "pick");
       const view = viewFor(state, seat, bankSv);
       return question ? { ...view, question } : view;
     });
@@ -224,15 +224,19 @@ export class DuelDO extends SqliteDurableObject<Env> {
   }
 
   private async mutate<T>(run: (state: DuelState) => T, notify = true): Promise<Result<T>> {
+    const previousDeadline = this.state?.deadline;
     const result = attempt(() => run(this.loaded()));
-    if (this.state && (result.ok || settle(this.state, bankSv, Date.now()))) await this.commit(notify);
+    if (this.state && (result.ok || settle(this.state, bankSv, Date.now()))) {
+      // A pick and a normal reveal keep the existing turn alarm.
+      await this.commit(notify, this.state.deadline !== previousDeadline);
+    }
     return result;
   }
 
-  private async commit(notify = true): Promise<void> {
+  private async commit(notify = true, reschedule = true): Promise<void> {
     const state = this.loaded();
     this.sql.exec("INSERT OR REPLACE INTO duel (id, state) VALUES (1, ?)", JSON.stringify(state));
-    await this.schedule();
+    if (reschedule) await this.schedule();
     if (!notify || this.state !== state) return;
     await Promise.all(state.players.map((p, i) => userStub(this.env, p.id).putDuel(viewFor(state, i as Seat, bankSv))));
     const message: ServerMessage = { type: "changed", duelId: state.id };

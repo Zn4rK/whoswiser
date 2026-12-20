@@ -15,6 +15,7 @@ import {
   type PoolResult,
   type PoolRun,
   type PoolSet,
+  type QuestionEntry,
   type QuestionView,
 } from "@whoswiser/shared";
 import { bankSv } from "@whoswiser/shared/bank";
@@ -61,7 +62,7 @@ export class SetDO extends SqliteDurableObject<Env> {
     });
   }
 
-  reveal(setId: string, userId: string): Result<QuestionView> {
+  reveal(setId: string, userId: string, entry?: QuestionEntry): Result<QuestionView> {
     return attempt(() => {
       const set = this.set(setId);
       let run = this.run(userId);
@@ -72,7 +73,7 @@ export class SetDO extends SqliteDurableObject<Env> {
         }));
       }
       try {
-        return revealPoolQuestion(run, set, bankSv, Date.now());
+        return revealPoolQuestion(run, set, bankSv, Date.now(), entry);
       } finally {
         this.save(set, run);
       }

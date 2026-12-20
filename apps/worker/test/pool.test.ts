@@ -77,9 +77,16 @@ describe("pool mode over HTTP", () => {
 
   it("resumes a half-played set", async () => {
     const dan = await Player.signUp("Dan");
-    const { ticket, question } = await dan.call<PoolNext>("POST", "/pool/next", { open: true });
+    const response = await dan.raw("POST", "/pool/next", { open: true });
+    expect(response.ok).toBe(true);
+    for (const stage of ["auth", "progress", "quarantine", "set", "worker"]) {
+      expect(response.headers.get("Server-Timing")).toMatch(new RegExp(stage + ";dur=\\d+"));
+    }
+    const { ticket, question } = await response.json<PoolNext>();
     expect(question).toMatchObject({ index: 0, round: 0 });
     expect(question).not.toHaveProperty("answer");
+    expect(question!.startsAt - question!.serverNow).toBeLessThanOrEqual(420);
+    expect(question!.timeLimitMs).toBe(20_000);
     for (let i = 0; i < 3; i++) {
       const q = await dan.call<QuestionView>("POST", `/pool/sets/${ticket!.setId}/reveal`);
       await dan.call("POST", `/pool/sets/${ticket!.setId}/answer`, { round: 0, index: q.index, choice: 0 });

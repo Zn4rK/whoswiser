@@ -45,6 +45,8 @@ export function listenForRoom(onCode: (code: string, sound: boolean) => void, on
     const system = browser.cast?.framework.system;
     if (!receiver || !system) return onError();
     let closed = false;
+    let activeCode: string | undefined;
+    let sound = true;
     let grace = 0;
     const cancelStop = () => window.clearTimeout(grace);
     function close() {
@@ -84,7 +86,11 @@ export function listenForRoom(onCode: (code: string, sound: boolean) => void, on
         const code = RoomCodeSchema.safeParse(payload && typeof payload === "object" ? payload.code : null);
         if (!code.success) return;
         cancelStop();
-        onCode(code.data, payload.sound !== false);
+        // A sender may repeat just the room code on reconnect. Keep a muted room muted.
+        if (code.data !== activeCode) sound = true;
+        if (typeof payload.sound === "boolean") sound = payload.sound;
+        activeCode = code.data;
+        onCode(code.data, sound);
       } catch {
         // Ignore malformed sender messages.
       }

@@ -174,12 +174,21 @@ app.post("/rooms/:code/answer", async (c) => {
   return c.json(await unwrap(roomStub(c.env, RoomCodeSchema.parse(c.req.param("code"))).answer(ticket, index, choice, game)));
 });
 
+// Aggregate only elapsed times. No extra storage, queries or user data in the header.
+app.post("/pool/next", async (c, next) => {
+  const start = Date.now();
+  await next();
+  c.header("Server-Timing", `worker;dur=${Date.now() - start}`, { append: true });
+});
+
 /** Everything below needs a token. WebSockets can't set headers, so `?token=` is accepted too. */
 app.use("*", async (c, next) => {
   const socket = c.req.header("Upgrade") === "websocket" && c.req.path.endsWith("/ws") && !c.req.path.startsWith("/api/friends");
   const token = c.req.header("Authorization")?.replace(/^Bearer /, "") ?? (socket ? c.req.query("token") : undefined);
+  const start = Date.now();
   const viewer = await authenticate(token, c.env);
   if (!viewer) throw new GameError("unauthorized");
+  if (c.req.path === "/api/pool/next") c.header("Server-Timing", `auth;dur=${Date.now() - start}`);
   c.set("userId", viewer.id);
   c.set("viewer", viewer);
   await next();
@@ -275,7 +284,10 @@ app.get("/duels/:id", async (c) => c.json(await unwrap(duelStub(c.env, c.req.par
 
 app.post("/duels/:id/category", async (c) => {
   const { category, open } = PickCategoryRequestSchema.parse(await c.req.json());
-  return c.json(await unwrap(duelStub(c.env, c.req.param("id")).pick(c.var.userId, category, open)));
+  const picked = await unwrap(duelStub(c.env, c.req.param("id")).pick(c.var.userId, category, open));
+  // The slot clock already ran during the commit and RPC back to this Worker.
+  if (picked.question) picked.question.serverNow = Math.max(picked.question.serverNow, Date.now());
+  return c.json(picked);
 });
 
 app.post("/duels/:id/reveal", async (c) => c.json(await unwrap(duelStub(c.env, c.req.param("id")).reveal(c.var.userId))));
@@ -310,11 +322,6 @@ app.post("/reports", async (c) => {
 
 app.get("/profile", async (c) => c.json(await userStub(c.env, c.var.userId).profileView()));
 
-const poolProgress = async (env: Env, userId: string) => {
-  const [state, quarantined] = await Promise.all([userStub(env, userId).poolState(), directoryStub(env).quarantined()]);
-  return { played: new Set(state.played), started: new Set(state.started), seen: new Set(state.seen), blocked: new Set(quarantined) };
-};
-
 app.get("/pool", async (c) => {
   const { userId } = c.var;
   const state = await userStub(c.env, userId).poolSets();
@@ -338,16 +345,29 @@ app.get("/pool", async (c) => {
 /** The next set in a category, or of the mixed sets when the body names none. */
 app.post("/pool/next", async (c) => {
   const { category = null, open } = PoolStartRequestSchema.parse(await c.req.json().catch(() => ({})));
-  const plan = planNextSet(catalog, category, await poolProgress(c.env, c.var.userId), () => 0);
+  const reads = Date.now();
+  const record = (name: string, start: number) =>
+    c.header("Server-Timing", `${name};dur=${Date.now() - start}`, { append: true });
+  const [state, quarantined] = await Promise.all([
+    userStub(c.env, c.var.userId).poolState().then(value => { record("progress", reads); return value; }),
+    directoryStub(c.env).quarantined().then(value => { record("quarantine", reads); return value; }),
+  ]);
+  const plan = planNextSet(catalog, category, {
+    played: new Set(state.played), started: new Set(state.started),
+    seen: new Set(state.seen), blocked: new Set(quarantined),
+  }, () => 0);
   if (plan.ticket) {
+    const start = Date.now();
     const { setId } = plan.ticket;
     const set = setStub(c.env, setId);
     if (open) {
-      plan.question = await unwrap(set.reveal(setId, c.var.userId));
+      plan.question = await unwrap(set.reveal(setId, c.var.userId, "pick"));
+      plan.question.serverNow = Math.max(plan.question.serverNow, Date.now());
       plan.ticket.answered = plan.question.index;
     } else {
       plan.ticket.answered = await set.progress(setId, c.var.userId);
     }
+    record("set", start);
   }
   return c.json<PoolNext>(plan);
 });

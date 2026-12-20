@@ -3,7 +3,7 @@
  * shown, when the clock started and what they answered. Shared by duels and
  * the pool mode. All timing is decided here from the caller's `now`.
  */
-import { ANSWER_GRACE_MS, ANSWER_TIME_MS, TOPIC_INTRO_MS } from "./config";
+import { ANSWER_GRACE_MS, ANSWER_TIME_MS, PICK_INTRO_MS, TOPIC_INTRO_MS } from "./config";
 import type { AnswerResult, Mark, QuestionView } from "./contract";
 import type { Question } from "./questions";
 import { createRng, shuffled } from "./rng";
@@ -19,8 +19,11 @@ export interface Slot {
   elapsedMs?: number;
 }
 
-export function openSlot(seed: string, now: number): Slot {
-  return { order: shuffled([0, 1, 2, 3], createRng(seed)), startsAt: now + TOPIC_INTRO_MS };
+export type QuestionEntry = "pick" | "next";
+
+export function openSlot(seed: string, now: number, entry: QuestionEntry = "next"): Slot {
+  const intro = entry === "pick" ? PICK_INTRO_MS : TOPIC_INTRO_MS;
+  return { order: shuffled([0, 1, 2, 3], createRng(seed)), startsAt: now + intro };
 }
 
 export const isAnswered = (slot: Slot | null | undefined): slot is Slot => slot?.answeredAt !== undefined;

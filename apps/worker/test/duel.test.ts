@@ -75,7 +75,8 @@ describe("duel over HTTP", () => {
     expect((await anna.raw("POST", `/duels/${duel.id}/reveal`)).status).toBe(409);
     expect((await anna.raw("POST", `/duels/${duel.id}/category`, { category: "Finns inte" })).status).toBe(400);
     const picked = PickCategoryResultSchema.parse(await anna.call("POST", `/duels/${duel.id}/category`, { category: duel.categoryChoices[0], open: true }));
-    expect(picked.question).toMatchObject({ index: 0, round: 0, category: duel.categoryChoices[0] });
+    expect(picked.question).toMatchObject({ index: 0, round: 0, category: duel.categoryChoices[0], timeLimitMs: 20_000 });
+    expect(picked.question!.startsAt - picked.question!.serverNow).toBeLessThanOrEqual(420);
     expect(await anna.call("GET", `/duels/${duel.id}`)).not.toHaveProperty("question");
     expect(await anna.call("GET", "/duels")).not.toHaveProperty("0.question");
 

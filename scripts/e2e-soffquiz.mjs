@@ -548,6 +548,12 @@ async function play(browser, client) {
   const link = decode(new Uint8ClampedArray(png.data), png.width, png.height)?.data;
   assert.equal(link, base + "/play/" + code, "TV QR must point to the guest URL");
   await cast(receiver, code);
+  for (const display of displays) {
+    const title = display.locator(".sofa-lobby .sofa-title small");
+    assert.equal(await title.textContent(), "Soffquiz");
+    assert.deepEqual(await title.evaluate(label => ["::before", "::after"].map(part =>
+      getComputedStyle(label, part).content)), ["none", "none"], "No decorative lines beside the TV title");
+  }
   const renamed = await host.move("participation", { play: true, name: "Alex" });
   assert.equal(renamed.you, "Alex");
   await tv.locator(".sofa-guests").getByText("Alex").waitFor();
@@ -732,6 +738,7 @@ async function play(browser, client) {
   assert.equal(nativeTraffic.POST - setupHostRequests, 2 * total + 1, "Only start, answer and advance should use host HTTP");
   const beforeMute = await receiver.evaluate((code) => {
     window.onRoom.handler({ data: { code, sound: false } });
+    window.onRoom.handler({ data: { code } });
     return window.effects;
   }, code);
   await host.move("rematch");

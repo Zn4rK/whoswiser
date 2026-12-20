@@ -90,6 +90,15 @@ describe("scope balance in pool sets", () => {
     }
   });
 
+  it("prefers an eligible resume even when a fresh set appears earlier", () => {
+    const sets = poolSets(loadBank(scoped(40, 10)));
+    const progress = { played: new Set<string>(), started: new Set(["s002", "s003"]),
+      blocked: new Set([sets[1]!.questionIds[0]!]), seen: new Set(sets[2]!.questionIds) };
+    expect(nextPoolSet(sets, progress)?.id).toBe("s003");
+    progress.played.add("s003");
+    expect(nextPoolSet(sets, progress)?.id).toBe("s001");
+  });
+
   it("skips a set that contains a quarantined question", () => {
     const bank = loadBank(scoped(40, 10));
     const sets = poolSets(bank);

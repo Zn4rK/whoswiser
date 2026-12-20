@@ -129,12 +129,21 @@ preview request still leaves the timer untouched, and a repeated reveal reuses t
 2. `StatsDO` (the question's shard) adds the attempt and recalibrates the difficulty `b`;
 3. `UserDO` logs the answer and moves `θ` against `b`, then pushes the new skill to `LadderDO`.
 
-The 650 ms intro precedes the 20 second clock. Clients sending
+The 20 second clock starts after the intro. A new slot requested during a
+category pick has a 420 ms intro since the apps already showed the category
+on tap. The Worker updates `serverNow` before returning the pick response to
+include elapsed RPC time. Other reveals use 650 ms. Existing slots always
+retain their original `startsAt`. Clients sending
 `Accept: application/x-ndjson` on either answer endpoint receive the locked
 `AnswerResult` with `stats: null` first. The same response carries a second line
 with the statistics. The object uses `waitUntil` so leaving after the verdict
 does not cancel the history update. Legacy clients get one JSON object with stats.
 Errors before a verdict are regular JSON errors.
+
+To diagnose category latency, `POST /api/pool/next` returns `Server-Timing` in
+milliseconds. `worker` includes `auth`, the parallel `progress` and `quarantine` reads,
+and `set` when a set is available. These timings include RPC waits. They do
+not isolate SQLite execution time or the trip from the client to the Worker.
 
 A retried answer is served from storage and is not counted twice. A question that was opened and
 abandoned times out as wrong for the game but is not counted in the statistics.

@@ -9,7 +9,7 @@ import { GameError } from "./errors";
 import { mustGet, type Bank } from "./questions";
 import { createRng } from "./rng";
 import { categoryChoices, selectRound } from "./select";
-import { closeSlot, isAnswered, isOverdue, isPending, markOf, openSlot, toAnswerResult, toQuestionView, type Slot } from "./slots";
+import { closeSlot, isAnswered, isOverdue, isPending, markOf, openSlot, toAnswerResult, toQuestionView, type QuestionEntry, type Slot } from "./slots";
 
 export interface RoundState {
   category: string;
@@ -157,14 +157,14 @@ export function settle(state: DuelState, bank: Bank, now: number): boolean {
 }
 
 /** Opens the player's next question. Asking again returns the same slot: the clock never restarts. */
-export function revealQuestion(state: DuelState, seat: Seat, bank: Bank, now: number): QuestionView {
+export function revealQuestion(state: DuelState, seat: Seat, bank: Bank, now: number, entry?: QuestionEntry): QuestionView {
   settle(state, bank, now);
   const turn = requireTurn(state, seat, "play");
   const round = state.rounds[turn.round]!;
   const slots = round.slots[seat];
   const index = slots.findIndex((slot) => !isAnswered(slot));
   const question = mustGet(bank, round.questionIds[index]!);
-  const slot = (slots[index] ??= openSlot(`${state.id}:${seat}:${question.id}`, now));
+  const slot = (slots[index] ??= openSlot(`${state.id}:${seat}:${question.id}`, now, entry));
   state.updatedAt = now;
   return toQuestionView(slot, question, { round: turn.round, index, total: QUESTIONS_PER_ROUND }, now);
 }

@@ -76,9 +76,10 @@ Android bundles native vector drawables generated from the same paths.
 The category icon, name and topic settle along the left edge of the question.
 Use a small chevron between the labels when they fit on a single line. Stack
 long labels and show identical names only once. The question below uses the
-same left inset. Keep the header in place through the reveal. Android, iOS, the
-guest web page and the Cast receiver share a 650 ms intro window before the
-20-second timer. Reduced motion keeps the header in place. Resuming a question
+same left inset. Keep the header in place through the reveal. The apps show the chosen category immediately while the request is in flight.
+A new question opened by the pick has 420 ms of intro time on the server.
+Subsequent questions and all Soffquiz screens use the full 650 ms intro.
+Every question still has 20 seconds of answer time. Reduced motion keeps the header in place. Resuming a question
 uses the remaining time without replaying the entrance.
 
 The question sits on a folded card with a tint chosen by category. Peach, lilac,

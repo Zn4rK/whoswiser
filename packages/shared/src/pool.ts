@@ -7,7 +7,7 @@ import { canonicalCategory } from "./categories";
 import { GameError } from "./errors";
 import { mustGet, type Bank } from "./questions";
 import { nextPoolSet, setsOf, type PoolCatalog, type PoolProgress, type PoolSet } from "./select";
-import { closeSlot, isAnswered, isOverdue, isPending, openSlot, toAnswerResult, toQuestionView, type Slot } from "./slots";
+import { closeSlot, isAnswered, isOverdue, isPending, openSlot, toAnswerResult, toQuestionView, type QuestionEntry, type Slot } from "./slots";
 
 export interface PoolRun {
   setId: string;
@@ -49,12 +49,12 @@ function settleRun(run: PoolRun, set: PoolSet, bank: Bank, now: number): void {
   });
 }
 
-export function revealPoolQuestion(run: PoolRun, set: PoolSet, bank: Bank, now: number): QuestionView {
+export function revealPoolQuestion(run: PoolRun, set: PoolSet, bank: Bank, now: number, entry?: QuestionEntry): QuestionView {
   settleRun(run, set, bank, now);
   const index = run.slots.findIndex((slot) => !isAnswered(slot));
   if (index < 0) throw new GameError("set_finished");
   const question = mustGet(bank, set.questionIds[index]!);
-  const slot = (run.slots[index] ??= openSlot(`${set.id}:${run.userId}:${question.id}`, now));
+  const slot = (run.slots[index] ??= openSlot(`${set.id}:${run.userId}:${question.id}`, now, entry));
   return toQuestionView(slot, question, { round: 0, index, total: set.questionIds.length }, now);
 }
 

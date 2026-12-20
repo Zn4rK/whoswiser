@@ -10,11 +10,15 @@ const inCategory = (q: Question, category: string) => category === MIXED_CATEGOR
 
 /** Up to three categories that still have a full round of unused questions, never the previous one. */
 export function categoryChoices(bank: Bank, used: ReadonlySet<string>, previous: string | null, rng: Rng): string[] {
-  const viable = bank.categories.filter(
-    (category) =>
-      category !== previous &&
-      (bank.byCategory.get(category) ?? []).filter((q) => !used.has(q.id)).length >= QUESTIONS_PER_ROUND,
-  );
+  const viable = bank.categories.filter(category => {
+    if (category === previous) return false;
+    let available = 0;
+    for (const question of bank.byCategory.get(category) ?? []) {
+      if (!used.has(question.id)) available++;
+      if (available === QUESTIONS_PER_ROUND) return true;
+    }
+    return false;
+  });
   return viable.length > 0 ? shuffled(viable, rng).slice(0, CATEGORY_CHOICES) : [MIXED_CATEGORY];
 }
 
@@ -157,9 +161,30 @@ export interface PoolProgress {
  * seen that is simply the first unplayed set, which keeps players on the same sets.
  */
 export function nextPoolSet(sets: readonly PoolSet[], progress: PoolProgress): PoolSet | null {
-  const open = sets.filter((set) => !progress.played.has(set.id) && !set.questionIds.some((id) => progress.blocked?.has(id)));
-  const begun = open.find((set) => progress.started?.has(set.id));
-  if (begun) return begun;
-  const seenIn = (set: PoolSet) => set.questionIds.filter((id) => progress.seen?.has(id)).length;
-  return open.reduce<PoolSet | null>((best, set) => (best === null || seenIn(set) < seenIn(best) ? set : best), null);
+  const playable = (set: PoolSet) => !progress.played.has(set.id)
+    && !set.questionIds.some(id => progress.blocked?.has(id));
+  // Check resumable sets before returning the first fresh candidate, even
+  // when there are thousands of mixed sets and no question history.
+  const { started, seen } = progress;
+  if (started?.size) {
+    const begun = sets.find(set => started.has(set.id) && playable(set));
+    if (begun) return begun;
+  }
+  let best: PoolSet | null = null;
+  let leastSeen = Infinity;
+  for (const set of sets) {
+    if (!playable(set)) continue;
+    if (!seen?.size) return set;
+    let count = 0;
+    for (const id of set.questionIds) {
+      if (seen.has(id)) count++;
+      if (count >= leastSeen) break;
+    }
+    if (count === 0) return set;
+    if (count < leastSeen) {
+      best = set;
+      leastSeen = count;
+    }
+  }
+  return best;
 }
