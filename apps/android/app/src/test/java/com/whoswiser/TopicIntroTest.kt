@@ -6,6 +6,19 @@ import org.junit.Test
 class TopicIntroTest {
     private fun at(ms: Long) = TopicIntro(ms - 650, motion = true)
 
+    @Test fun topicModelsSampleOnlyTheExistingIntroAndHoldStillAfterStart() {
+        val waiting = TopicIntro(2500L, motion = true, ageOfPick = 2620L, preview = true)
+        val reply = TopicIntro(-420L, motion = true, ageOfPick = 2620L)
+        assertEquals(0f, waiting.pose)
+        assertEquals(waiting.pose, reply.pose)
+        assertEquals(.5f, reply.copy(elapsed = -210L).pose)
+        assertEquals(.5f, at(325).pose)
+        assertEquals(1f, at(650).pose)
+        assertEquals(1f, at(14_000).pose)
+        assertEquals(1f, reply.copy(elapsed = 0L).pose)
+        assertEquals(1f, reply.copy(motion = false).pose)
+    }
+
     @Test fun explicitPickRespondsImmediatelyAndWaitsForTheAuthoritativeQuestion() {
         val tap = TopicIntro(-120L, motion = true, ageOfPick = 0L, preview = true)
         assertTrue(tap.eyebrow > .5f)

@@ -461,7 +461,7 @@ struct JoinView: View {
     var body: some View {
         Page(title: "Gå med") {
             FeatureHeading(title: invite.map { "\($0.hostName) utmanar dig!" } ?? "Har du fått en inbjudan?",
-                           icon: .duel, color: .sea)
+                           icon: invite == nil ? .code : .duel, color: .sea)
             if invite == nil {
                 Text("Skriv in de fem tecknen eller klistra in länken från din vän.")
                     .font(.gameBody).foregroundStyle(Color.muted)

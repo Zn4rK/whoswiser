@@ -114,7 +114,9 @@ internal fun Modifier.answerMotion(mark: AnswerMark): Modifier {
 
 /** The poster covers startup or a failed EGL context. The surface never owns the card's tap. */
 @Composable
-internal fun RigArt(still: Int, model: Int, animation: RigAnimation, modifier: Modifier) = key(model) {
+internal fun RigArt(
+    still: Int, model: Int, animation: RigAnimation, modifier: Modifier, progress: (() -> Float)? = null,
+) = key(model) {
     val owner = LocalLifecycleOwner.current
     var active by remember(owner) { mutableStateOf(false) }
     var visible by remember { mutableStateOf(false) }
@@ -130,7 +132,13 @@ internal fun RigArt(still: Int, model: Int, animation: RigAnimation, modifier: M
         AndroidView(
             factory = { RigSurface(it, model) { shown -> ready = shown } },
             modifier = Modifier.fillMaxSize(),
-            update = { it.show(if (active && visible) animation else null) },
+            update = {
+                it.show(when {
+                    !active || !visible -> null
+                    progress != null -> animation.copy(progress = progress())
+                    else -> animation
+                })
+            },
         )
     }
 }

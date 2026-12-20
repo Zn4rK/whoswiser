@@ -498,7 +498,7 @@ struct TopicHeading {
         let size = layout.scale
         return ZStack(alignment: .topLeading) {
             HStack(spacing: Space.compact * size) {
-                CategoryIcon(category: labels.category, size: layout.icon)
+                LiveCategoryIcon(category: labels.category, size: layout.icon, progress: motion.iconProgress)
                 Text(labels.category).font(categoryFont).foregroundStyle(Color.muted)
                     .lineLimit(1).minimumScaleFactor(0.65).accessibilityIdentifier("room-category")
             }

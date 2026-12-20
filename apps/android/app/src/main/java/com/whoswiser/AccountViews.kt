@@ -197,16 +197,23 @@ internal fun ProfileAccount(game: Game) {
 internal fun DuelSignIn(game: Game, destination: AfterLogin) {
     LaunchedEffect(game.origin) { game.loadProviders() }
     val friends = destination == AfterLogin.Friends
+    val joining = destination == AfterLogin.JoinDuel || game.inviteCode.isNotEmpty()
     Header(when (destination) {
         AfterLogin.Friends -> "Vänner"
         AfterLogin.CreateDuel -> "Ny duell"
+        AfterLogin.JoinDuel -> "Duellkod"
         else -> "Duell"
     }, game::home)
     FeatureRow(if (friends) Lavender else Mint, {
-        GameArt(R.drawable.duel, it)
+        GameArt(when {
+            friends -> R.drawable.friends
+            joining -> R.drawable.code
+            else -> R.drawable.duel
+        }, it)
     }) {
         Title(when {
             friends -> "Samla dina vänner"
+            joining && game.inviteCode.isEmpty() -> "Har du en kod?"
             game.inviteCode.isEmpty() -> "Redo för en duell?"
             else -> "Du är utmanad!"
         }, 25)

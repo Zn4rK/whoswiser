@@ -44,6 +44,33 @@ class BrandTest {
         assertFalse(topicIcon("Framtida ämne") in icons)
     }
 
+    @Test fun activeTopicRigsIncludeEverySubjectAndTheMixedAndUnknownFallbacks() {
+        val categories = Json.parseToJsonElement(File("../../../questions/taxonomy.json").readText())
+            .jsonObject.getValue("categories").jsonArray.associate {
+                it.jsonObject.getValue("sv").jsonPrimitive.content to it.jsonObject.getValue("id").jsonPrimitive.content
+            } + mapOf(MIXED to "mixed", "Framtida ämne" to "unknown")
+        val ids = categories.keys.map(::topicModel)
+        assertEquals(ids.size, ids.toSet().size)
+        assertEquals(R.raw.topic_mixed_bin, topicModel(MIXED))
+        assertEquals(R.raw.topic_unknown_bin, topicModel("Framtida ämne"))
+        assertEquals(topicModel("Djur"), topicModel("Djur och natur"))
+        assertEquals(topicModel("Film"), topicModel("Film & TV"))
+        assertEquals(topicModel("Språk och ord"), topicModel("Språk"))
+        val rigs = categories.values.map { "topics/$it" } + listOf("friends", "code")
+        for (name in rigs) {
+            val mesh = RigMesh(File("../../../brand/$name.bin").readBytes())
+            val pose = FloatArray(mesh.bones * 16)
+            mesh.interpolate(0, 0f, pose)
+            val initial = pose.copyOf()
+            val moved = (1..35).map { frame ->
+                mesh.interpolate(0, frame / 35f, pose)
+                assertTrue(name, pose.all { it.isFinite() })
+                !initial.contentEquals(pose)
+            }
+            assertTrue(name, moved.any { it })
+        }
+    }
+
     @Test fun paperFollowsTheTaxonomyEvenWhenThePickerIsAlphabetical() {
         val colors = listOf(Color(0xFFFFE5D4), Color(0xFFE9E2FF), Color(0xFFD4F5E9), Color(0xFFFFEEBB))
         val categories = Json.parseToJsonElement(File("../../../questions/taxonomy.json").readText())

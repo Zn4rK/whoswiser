@@ -140,7 +140,7 @@ private fun ColumnScope.FriendList(game: Game, social: Social, board: Friends) {
 @Composable
 private fun Agreement(social: Social) {
     val uri = LocalUriHandler.current
-    FeatureRow(Lavender, { GameArt(R.drawable.duel, it) }) { Title("Spela med vänner", 25) }
+    FeatureRow(Lavender, { GameArt(R.drawable.friends, it) }) { Title("Spela med vänner", 25) }
     Spacer(Modifier.height(Space.group))
     Tile {
         Copy("Godkänn spelreglerna för att dela din vänkod, bli hittad av vänner och börja chatta.")
@@ -180,7 +180,7 @@ private fun FriendCodes(social: Social, code: String) {
         }
     }
     Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(Space.group)) {
-        PlayerTicket("Din vänkod", R.drawable.duel, identity = {
+        PlayerTicket("Din vänkod", R.drawable.friends, identity = {
             FitText(code.chunked(4).joinToString("\u00A0"), Modifier.fillMaxWidth().height(40.dp)
                 .clearAndSetSemantics { contentDescription = code }, 30, Ink, TextAlign.Start, QuizType.code)
         }) {

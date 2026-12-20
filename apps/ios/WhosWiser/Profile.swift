@@ -156,7 +156,11 @@ private struct CollectionView: View {
                         ForEach(Collectibles.avatars.indices, id: \.self) { i in
                             let item = Collectibles.avatars[i]
                             collectible(item, label: item.0, hat: false) {
-                                CategoryIcon(category: item.0, size: 44)
+                                if game.avatar == item.0 {
+                                    LiveCategoryIcon(category: item.0, size: 44)
+                                } else {
+                                    CategoryIcon(category: item.0, size: 44)
+                                }
                             }
                         }
                     }

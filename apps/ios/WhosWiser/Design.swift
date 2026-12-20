@@ -270,7 +270,7 @@ struct RoomTime: View {
     }
 }
 
-enum GameIcon: String {
+enum GameIcon: String, Sendable {
     case duel, sofa, trophy, friends, code
 
     private var image: UIImage? {
@@ -286,8 +286,8 @@ enum GameIcon: String {
     @ViewBuilder func art(_ size: CGFloat, delay: Double? = nil) -> some View {
         if let image {
             Group {
-                if size >= 50, let model = RigModel(rawValue: rawValue) {
-                    AnimatedPiece(model: model, still: image, delay: delay ?? (self == .trophy ? 0.15 : 0.5))
+                if size >= 50 {
+                    AnimatedPiece(model: .piece(self), still: image, delay: delay ?? (self == .trophy ? 0.15 : 0.5))
                 } else {
                     Image(uiImage: image).resizable().scaledToFit()
                 }

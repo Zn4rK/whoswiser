@@ -421,7 +421,7 @@ private fun ActiveDuels(game: Game, priority: Duel?) {
 fun Join(game: Game) {
     var code by rememberSaveable(game.inviteCode) { mutableStateOf(game.inviteCode) }
     Header("Gå med", game::back)
-    FeatureRow(Mint, { GameArt(R.drawable.duel, it) }) {
+    FeatureRow(Mint, { GameArt(R.drawable.code, it) }) {
         Title("Har du en kod?", 25)
         Copy("Skriv de fem tecknen som din vän delade med dig.", Ink)
     }

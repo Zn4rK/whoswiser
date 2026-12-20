@@ -19,7 +19,7 @@ struct CommunityRules: View {
 
     var body: some View {
         if needsConsent {
-            FeatureHeading(title: "Hitta dina vänner", icon: .duel, color: .lavender,
+            FeatureHeading(title: "Hitta dina vänner", icon: .friends, color: .lavender,
                            detail: "Godkänn reglerna för att få din vänkod.")
         }
         VStack(alignment: .leading, spacing: Space.item) {
@@ -97,7 +97,7 @@ struct FriendsView: View {
     private func codeCard(_ state: FriendsSnapshot) -> some View {
         let display = String(state.code.prefix(4)) + " " + String(state.code.suffix(4))
         return VStack(alignment: .leading, spacing: Space.row) {
-            PlayerTicket(label: "Din vänkod", art: .duel) {
+            PlayerTicket(label: "Din vänkod", art: .friends) {
                 Text(display).font(.heading(30)).tracking(1).monospacedDigit()
                     .lineLimit(1).minimumScaleFactor(0.55)
                     .accessibilityLabel(state.code).accessibilityIdentifier("friend-code")

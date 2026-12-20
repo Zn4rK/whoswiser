@@ -112,7 +112,7 @@ struct DuelView: View {
                     }.accessibilityLabel("Kopiera kod \(duel.code)")
                 }
                 Spacer(minLength: 0)
-                GameIcon.duel.art(76)
+                GameIcon.code.art(76)
             }
             ShareLink(item: Settings.invite(duel.code), message: Text("Spela med mig i \(Settings.title) Använd duellkod \(duel.code).")) {
                 ActionLabel("Dela inbjudan", "square.and.arrow.up")

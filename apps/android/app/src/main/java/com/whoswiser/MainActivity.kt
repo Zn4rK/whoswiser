@@ -39,10 +39,10 @@ class MainActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        open(intent)
         // The canvas stays light even when Android switches to night mode.
         val lightBars = SystemBarStyle.light(scrim = TRANSPARENT, darkScrim = TRANSPARENT)
         enableEdgeToEdge(statusBarStyle = lightBars, navigationBarStyle = lightBars)
+        open(intent)
         setContent {
             LaunchedEffect(game.browserUrl) {
                 val url = game.browserUrl ?: return@LaunchedEffect

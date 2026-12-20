@@ -64,6 +64,31 @@ final class CategoryArtworkTests: XCTestCase {
         }
     }
 
+    func testEveryTopicAndInvitationHasAnAnimatedModel() throws {
+        let bundle = Bundle(for: Self.self)
+        func check(_ name: String, subdirectory: String? = nil) throws {
+            let url = try XCTUnwrap(bundle.url(forResource: name, withExtension: "bin", subdirectory: subdirectory), name)
+            let data = try Data(contentsOf: url)
+            guard data.count >= 32 else { return XCTFail("Missing header in " + name) }
+            let header = data.withUnsafeBytes { Array($0.bindMemory(to: UInt32.self).prefix(8)).map(Int.init) }
+            XCTAssertEqual(header[0], 0x314c574f, name)
+            XCTAssertTrue((1...65535).contains(header[1]), name)
+            XCTAssertGreaterThan(header[2], 0, name)
+            XCTAssertEqual(header[2], header[3], name)
+            XCTAssertEqual(header[3], header[4], name)
+            XCTAssertTrue((1...16).contains(header[5]), name)
+            XCTAssertEqual(header[6], 36, name)
+            XCTAssertEqual(header[7], 36, name)
+            let matrices = (32 + 48 * header[1] + 2 * header[4] + 3) & ~3
+            XCTAssertEqual(data.count, matrices + 36 * header[5] * 64, name)
+        }
+        try check("friends")
+        try check("code")
+        for topic in CategoryArtwork.categories + ["Blandat", "Okänt ämne"] {
+            try check(CategoryArtwork.name(for: topic), subdirectory: "topics")
+        }
+    }
+
     func testServerExtrasLeaveAllBundledRowsInPlace() {
         let bundled = CategoryArtwork.categories
         XCTAssertEqual(CategoryArtwork.orderedCategories(including: []), bundled)

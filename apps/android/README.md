@@ -52,7 +52,7 @@ På startsidan öppnar **Mot alla** listan med ämnen. Under ugglan delar **Soff
 
 `QuizType` i `Typography.kt` använder Familjen Grotesk för hela spelet. Vikten är 400 för brödtext och chatt, 500 för svar, etiketter och kategorinamn, 600 för ämnen och knappar, 625 för frågor och 700 för rubriker och stora siffror. På mobilen är frågan 22–24 sp och svaren 18 sp. I helskärm används samma roller med storlek anpassad för tv. Apple och Google har egna knappstilar.
 
-`GameRig.kt` använder OpenGL ES för att animera ugglan, soffan, handskarna och pokalen med samma 3D-modeller som i iOS och på webben. På startsidan rör sig figurerna i tur och ordning. Tryck på ugglan för att få den att snurra. Efter en stund somnar den. Den reagerar på svar och påminner om tiden när fem sekunder återstår.
+`GameRig.kt` använder OpenGL ES för att animera ugglan, soffan, handskarna och pokalen med samma 3D-modeller som i iOS och på webben. På startsidan rör sig figurerna i tur och ordning. Tryck på ugglan för att få den att snurra. Efter en stund somnar den. Den reagerar på svar och påminner om tiden när fem sekunder återstår. Vänner har en egen figur på vänkortet, vid inloggning, bland spelreglerna och i nya chattar. Vid inbjudan och när man anger duellkod visas kodsymbolen.
 
 Mellan rörelserna behåller figurerna sin viloposition. Animationerna pausas när de rullas ut ur bild eller appen hamnar i bakgrunden. Vid minskad rörelse står figurerna stilla. Ikoner för spelval som är mindre än 50 dp använder en stillbild. [Guiden till spelgrafiken](../../README.md#game-art-and-animation) beskriver hur modellerna byggs.
 
@@ -65,6 +65,8 @@ Vid skärmspegling rör sig mjuka färgfält längs kanterna i en 16-sekunderssl
 Duell, Mot alla och Soffquiz delar frågeräknare och klocka, även vid skärmspegling. **1 / 10** läses upp som ”Fråga 1 av 10”. Ringen visar hur mycket tid som återstår och siffran i mitten anger antal sekunder avrundat uppåt. När svaret visas ligger rubriken och svarsalternativen kvar på samma plats.
 
 `TopicIntro.kt` placerar ikonen, kategorin och ämnet i en vänsterställd rad ovanför frågan. På mobilen står kategorin i 15 sp och ämnet i 17 sp. En liten pil skiljer dem åt. När raden blir för lång fortsätter ämnet under kategorin. Om båda heter samma sak visas namnet bara en gång. Frågan börjar vid samma vänsterkant som ikonen, även vid skärmspegling.
+
+I 0.8.2 använder frågerubriken en 3D-modell per kategori, inklusive **Blandat** och en reservsymbol för nya ämnen. Modellen följer rubrikens befintliga rörelse och stannar när svarstiden börjar. Ett svar eller en återanslutning startar inte om den. Listor visar vektorikoner. Bara det senast valda ämnet i omröstningen och den valda avataren i samlingen får en egen animering. Modellerna läses in vid behov och den gemensamma cachen är begränsad till 5 MiB.
 
 I 0.6.6 visas kategorins ikon och namn direkt när du väljer i Mot alla eller Duell. Vid Blandat visas tärningen tills servern har valt kategori. Under tiden kan du inte råka starta en andra omgång. Vid ett långsamt svar kan du välja **Tillbaka**. Om servern redan öppnat frågan fortsätter tiden att gå. Om valet misslyckas finns kategorilistan kvar på samma plats.
 

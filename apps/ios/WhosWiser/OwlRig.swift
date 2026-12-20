@@ -1,8 +1,29 @@
 import MetalKit
 import SwiftUI
 
-enum RigModel: String, Sendable {
-    case owl, sofa, duel, trophy
+enum RigModel: Hashable, Sendable {
+    case owl, piece(GameIcon), topic(String)
+
+    var resource: URL? {
+        switch self {
+        case .owl: Bundle.main.url(forResource: "owl", withExtension: "bin")
+        case .piece(let piece): Bundle.main.url(forResource: piece.rawValue, withExtension: "bin")
+        case .topic(let id): Bundle.main.url(forResource: id, withExtension: "bin", subdirectory: "topics")
+        }
+    }
+
+    var isTopic: Bool {
+        if case .topic = self { return true }
+        return false
+    }
+
+    func duration(clip: Int) -> Double {
+        switch self {
+        case .piece: 1.5
+        case .topic: 0.42
+        case .owl: clip == 3 ? 2.45 : clip == 6 ? 3.5 : clip >= 4 ? 1.45 : 1.87
+        }
+    }
 }
 
 /// All views use the same Metal device, compiled shaders and queue. The first mesh
@@ -39,7 +60,16 @@ private final class RigPipeline {
 private final class RigMesh: @unchecked Sendable {
     @MainActor private static var loads: [RigModel: Task<RigMesh?, Never>] = [:]
 
+    // Keep a small working set for a long mixed round. Live views retain their
+    // own references, including any selections still visible in the ballot.
+    @MainActor private static var recentTopics: [RigModel] = []
+
     @MainActor static func load(_ model: RigModel) async -> RigMesh? {
+        if model.isTopic {
+            recentTopics.removeAll { $0 == model }
+            recentTopics.append(model)
+            if recentTopics.count > 6 { loads.removeValue(forKey: recentTopics.removeFirst()) }
+        }
         if let task = loads[model] { return await task.value }
         let task = Task.detached(priority: .userInitiated) { RigMesh(model) }
         loads[model] = task
@@ -52,7 +82,7 @@ private final class RigMesh: @unchecked Sendable {
 
     private init?(_ model: RigModel) {
         guard let renderer = RigPipeline.shared,
-              let url = Bundle.main.url(forResource: model.rawValue, withExtension: "bin"),
+              let url = model.resource,
               let data = try? Data(contentsOf: url), data.count >= 32 else { return nil }
         let info = data.withUnsafeBytes { Array($0.bindMemory(to: UInt32.self).prefix(8)).map(Int.init) }
         // OWL1 stores 36 poses per gesture, with a 4×4 matrix per joint.
@@ -91,6 +121,7 @@ private struct Performance: Equatable {
     var hat: String?
     var interactive = false
     var delay: Double = 0
+    var pose: Double?
     let active: Bool
     var reduced = false
 }
@@ -105,7 +136,11 @@ private final class RigCanvas: MTKView {
 
     init(model: RigModel, still: UIImage?) {
         self.model = model
-        fallback = UIImageView(image: still)
+        if case .topic(let id) = model {
+            fallback = UIImageView(image: UIImage(named: id))
+        } else {
+            fallback = UIImageView(image: still)
+        }
         super.init(frame: .zero, device: nil)
         isPaused = true
         enableSetNeedsDisplay = true
@@ -129,7 +164,14 @@ private final class RigCanvas: MTKView {
 
     func show(_ next: Performance) {
         guard performance != next else { return }
+        let previous = performance
         performance = next
+        // TopicTimeline already owns the clock. Advance an existing buffer in
+        // place and let any in-flight load catch up to the latest pose.
+        if let pose = next.pose, previous?.pose != nil, next.active, previous?.active == true {
+            if window != nil, let mesh { render(mesh, clip: 0, progress: pose) }
+            return
+        }
         playIfVisible()
     }
 
@@ -153,7 +195,11 @@ private final class RigCanvas: MTKView {
         guard window != nil, let next = performance, next.active else { return }
         animation = Task { [weak self, model] in
             guard let mesh = await RigMesh.load(model), !Task.isCancelled else { return }
-            if next.reduced {
+            if let pose = self?.performance?.pose {
+                self?.render(mesh, clip: 0, progress: pose)
+                return
+            }
+            if next.reduced || (model.isTopic && self?.mesh != nil) {
                 self?.render(mesh, clip: 0, progress: 1)
                 return
             }
@@ -165,7 +211,7 @@ private final class RigCanvas: MTKView {
                 var clip = next.clip
                 while self != nil && !Task.isCancelled {
                     let start = CACurrentMediaTime()
-                    let duration = model != .owl ? 1.5 : clip == 3 ? 2.45 : clip == 6 ? 3.5 : clip >= 4 ? 1.45 : 1.87
+                    let duration = model.duration(clip: clip)
                     while self != nil && !Task.isCancelled {
                         let t = min(1, (CACurrentMediaTime() - start) / duration)
                         self?.render(mesh, clip: clip, progress: t)
@@ -173,9 +219,12 @@ private final class RigCanvas: MTKView {
                         try await Task.sleep(for: .milliseconds(32))
                     }
                     // A paused MTKView retains its last pose with no render loop.
-                    if model != .owl {
+                    switch model {
+                    case .topic:
+                        return
+                    case .piece:
                         try await Task.sleep(for: .seconds(7))
-                    } else {
+                    case .owl:
                         guard next.interactive && clip < 3 else { return }
                         clip = clip < 2 ? 2 : 3
                         try await Task.sleep(for: .milliseconds(clip == 2 ? 4400 : 14000))
@@ -232,6 +281,30 @@ struct AnimatedPiece: View {
         } else {
             RigView(model: model, still: still, performance: Performance(delay: delay, active: phase == .active))
                 .id(model)
+                .allowsHitTesting(false)
+        }
+    }
+}
+
+/// Questions supply a server-relative pose. A selected avatar or vote plays
+/// one short gesture on selection. All other list rows use the vector icon.
+struct LiveCategoryIcon: View {
+    let category: String?
+    var size: CGFloat = Layout.rowArt
+    var progress: Double?
+    @Environment(\.scenePhase) private var phase
+    @Environment(\.accessibilityReduceMotion) private var reduced
+
+    var body: some View {
+        if reduced {
+            CategoryIcon(category: category, size: size)
+        } else {
+            let id = CategoryArtwork.name(for: category)
+            RigView(model: .topic(id), still: nil, performance: Performance(
+                pose: progress, active: phase == .active))
+                .id(id)
+                .frame(width: size, height: size)
+                .accessibilityHidden(true)
                 .allowsHitTesting(false)
         }
     }

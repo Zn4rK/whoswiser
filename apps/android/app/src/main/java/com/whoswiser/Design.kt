@@ -108,6 +108,8 @@ internal fun GameArt(
         R.drawable.duel -> R.raw.duel_bin
         R.drawable.sofa -> R.raw.sofa_bin
         R.drawable.trophy -> R.raw.trophy_bin
+        R.drawable.friends -> R.raw.friends_bin
+        R.drawable.code -> R.raw.code_bin
         else -> null
     }
     if (model == null || size < 50 || !ValueAnimator.areAnimatorsEnabled()) {

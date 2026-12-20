@@ -150,10 +150,7 @@ private struct Conversation: View {
                             }.padding(Space.item).panel()
                         } else if history.messages.isEmpty {
                             VStack(spacing: Space.item) {
-                                Image(systemName: "bubble.left.and.bubble.right.fill")
-                                    .font(.system(size: 36)).foregroundStyle(Color.accentPlum)
-                                    .frame(width: 76, height: 76).background(Color.mist, in: Circle())
-                                    .accessibilityHidden(true)
+                                GameIcon.friends.art(76)
                                 Text(loadedRevision == nil ? "Öppnar chatten …" : "Säg hej till \(person.name)!")
                                     .font(.sectionHeading).multilineTextAlignment(.center)
                                 if loadedRevision != nil {

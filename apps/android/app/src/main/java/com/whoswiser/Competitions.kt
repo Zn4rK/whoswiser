@@ -80,7 +80,7 @@ fun Match(game: Game, duel: Duel) {
                 }
                 Column(verticalArrangement = Arrangement.spacedBy(Space.item)) {
                     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-                        GameArt(R.drawable.duel, 48)
+                        GameArt(R.drawable.code, 52)
                         Column(Modifier.weight(1f)) {
                             Copy("Duellkod", Ink, size = 14)
                             FitText(duel.code, Modifier.fillMaxWidth().height(32.dp), 24, Accent, TextAlign.Start, QuizType.code)

@@ -52,8 +52,24 @@ final class TopicMotionTests: XCTestCase {
             if ms >= 650 {
                 let motion = TopicMotion(remaining: receipt.duration(to: next.start), reduced: false)
                 XCTAssertEqual(motion.travel, 0)
+                XCTAssertEqual(motion.iconProgress, 1)
                 XCTAssertEqual(motion.answer(3), 1)
             }
+        }
+    }
+
+    func testCategoryModelUsesTheQuestionClockAndHoldsTheFinalPose() {
+        for previewed in [false, true] {
+            let duration = previewed ? 420 : 650
+            func pose(_ remaining: Int, reduced: Bool = false) -> Double {
+                TopicMotion(remaining: .milliseconds(remaining), reduced: reduced, previewed: previewed).iconProgress
+            }
+            XCTAssertEqual(pose(duration + 100), 0)
+            XCTAssertEqual(pose(duration), 0)
+            XCTAssertEqual(pose(duration / 2), 0.5, accuracy: 0.001)
+            XCTAssertEqual(pose(0), 1)
+            XCTAssertEqual(pose(-5100), 1)
+            XCTAssertEqual(pose(duration, reduced: true), 1)
         }
     }
 

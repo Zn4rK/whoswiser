@@ -78,6 +78,14 @@ struct TopicMotion {
         return 1 - (1 - t) * (1 - t) * (1 - t)
     }
 
+    /// The selection preview holds the first pose. A question already in progress
+    /// stays on the last one, even across a tally update or a reconnect.
+    var iconProgress: Double {
+        if reduced { return 1 }
+        let start = previewed ? 230.0 : 0.0
+        return min(1, max(0, (Double(elapsed) - start) / (650 - start)))
+    }
+
     var eyebrow: CGFloat { reduced || previewed ? 1 : ease(0, 130) }
     func word(_ index: Int) -> CGFloat {
         if reduced { return 1 }

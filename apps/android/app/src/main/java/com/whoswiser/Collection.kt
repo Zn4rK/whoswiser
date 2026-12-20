@@ -45,7 +45,7 @@ internal fun CollectionButton(game: Game, correct: Int) {
                         choices.forEach { (name, threshold) ->
                             Collectible(name, threshold, correct, selected = game.avatar == name,
                                 select = { game.customize(name, false) }) {
-                                TopicIcon(name, 32)
+                                if (game.avatar == name) SelectedTopic(name, 32) else TopicIcon(name, 32)
                             }
                         }
                     }

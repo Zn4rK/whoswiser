@@ -55,6 +55,15 @@ internal data class TopicIntro(
     }
     val swap = if (motion) progress(230, 335) else 1f
 
+    // Keep the first pose while waiting for a pick, then use the authoritative
+    // 420 ms or 650 ms intro. A late reply or resumed question skips ahead.
+    val pose = when {
+        !motion -> 1f
+        preview -> 0f
+        ageOfPick != null -> (ms - 230).coerceAtLeast(0) / 420f
+        else -> ms / 650f
+    }
+
     fun word(index: Int): Float {
         val delay = index.coerceAtMost(3) * 20
         if (!motion) return 1f
@@ -200,13 +209,17 @@ internal fun MovingTopic(
 ) {
     val category = q?.category ?: requireNotNull(pick).category
     val topic = q?.let { distinctTopic(category, it.topic) }
-    val outgoing = pick?.category?.takeIf { it != category }
+    val swapping by remember(intro) { derivedStateOf { intro.value.swap < 1f } }
+    val outgoing = pick?.category?.takeIf { it != category && swapping }
     val words = remember(topic) { topic?.split(Regex("\\s+")).orEmpty() }
     val screen = LocalConfiguration.current.screenHeightDp.dp
     val icon = if (large) 32 else 26
     @Composable fun CategoryLabel(name: String) {
         Row(horizontalArrangement = Arrangement.spacedBy(Space.tight), verticalAlignment = Alignment.CenterVertically) {
-            TopicIcon(name, icon)
+            // The outgoing mixed label fades in 105 ms. Reuse its static icon
+            // during preview and crossfade so only the real question opens EGL.
+            if (q != null && name == category) TopicIcon(name, icon) { intro.value.pose }
+            else TopicIcon(name, icon)
             Text(name, style = QuizType.category, color = if (topic == null && pick == null) Ink else Muted,
                 fontSize = if (large) 19.sp else 15.sp, textAlign = TextAlign.Start)
         }

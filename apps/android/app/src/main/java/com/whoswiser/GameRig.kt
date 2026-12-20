@@ -11,10 +11,10 @@ import android.os.Handler
 import android.os.HandlerThread
 import android.os.SystemClock
 import android.util.Log
+import android.util.LruCache
 import android.view.TextureView
 import java.nio.ByteBuffer
 import java.nio.ByteOrder
-import java.util.concurrent.ConcurrentHashMap
 
 /** OWL1 contains one bind mesh and a variable number of joint matrices per pose.
  * The owl has optional index ranges for accessories. The other models use one range. */
@@ -50,9 +50,18 @@ internal class RigMesh(data: ByteArray) {
     }
 
     companion object {
-        private val meshes = ConcurrentHashMap<Int, RigMesh>()
-        fun get(res: Resources, model: Int) = meshes.computeIfAbsent(model) {
-            RigMesh(res.openRawResource(it).use { stream -> stream.readBytes() })
+        // A long mixed quiz must not retain every topic in addition to the home models.
+        private val meshes by lazy {
+            object : LruCache<Int, RigMesh>(5 * 1024 * 1024) {
+                override fun sizeOf(key: Int, value: RigMesh) = value.bytes.capacity() + value.poses.size * 4
+            }
+        }
+
+        fun get(res: Resources, model: Int): RigMesh {
+            meshes.get(model)?.let { return it }
+            val mesh = RigMesh(res.openRawResource(model).use { it.readBytes() })
+            meshes.put(model, mesh)
+            return mesh
         }
     }
 }
@@ -60,6 +69,7 @@ internal class RigMesh(data: ByteArray) {
 internal data class RigAnimation(
     val clip: Int = 0, val trigger: Int = 0, val hat: String? = null,
     val idle: Boolean = false, val reduced: Boolean = false, val pieceDelayMs: Long? = null,
+    val progress: Float? = null,
 )
 
 /** An EGL context and its texture belong to one worker, even during rapid detach/reattach. */
@@ -104,6 +114,14 @@ private class RigSession(val texture: SurfaceTexture, resources: Resources, mode
     fun play(spec: RigAnimation?) {
         val ticket = stop()
         if (spec == null) return
+        // Topics follow the existing intro clock. A later frame supersedes pending work
+        // during EGL startup and the final transform stays resident until the next question.
+        spec.progress?.let { progress ->
+            schedule(Runnable {
+                if (ticket == generation) graphics?.draw(spec.clip, progress, spec.hat)
+            }, ticket, SystemClock.uptimeMillis())
+            return
+        }
         var clip = spec.clip
         var began = 0L
         var waiting = spec.pieceDelayMs

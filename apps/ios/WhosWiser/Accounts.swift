@@ -311,10 +311,18 @@ struct AccountGate: View {
     let intent: AccountIntent
     @Environment(Game.self) private var game
 
+    private var illustration: GameIcon {
+        switch intent {
+        case .friends: .friends
+        case .join: .code
+        case .start, .existing: .duel
+        }
+    }
+
     var body: some View {
         Page(title: intent == .friends ? "Vänner" : "Duell") {
             FeatureHeading(title: intent == .friends ? "Vänner kräver konto" : "Dueller kräver konto",
-                           icon: .duel,
+                           icon: illustration,
                            color: intent == .friends ? .lavender : .sea)
             VStack(alignment: .leading, spacing: Space.row) {
                 Text(intent == .friends ? "Logga in för att lägga till vänner, chatta och utmana varandra." :
