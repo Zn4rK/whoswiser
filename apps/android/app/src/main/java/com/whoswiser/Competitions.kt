@@ -331,7 +331,7 @@ private fun RowScope.RegionScore(label: String, tally: Tally) {
 
 @Composable
 fun Profile(game: Game, profile: Profile) {
-    Header("Din profil", game::home)
+    TabHeading("Din profil")
     LaunchedEffect(profile) { game.refreshProgress() }
     val member = if (game.guest) "Gäst" else "Spelare"
     PlayerTicket("$member · Nivå ${Collectibles.level(profile.correct)}", R.drawable.trophy, identity = {

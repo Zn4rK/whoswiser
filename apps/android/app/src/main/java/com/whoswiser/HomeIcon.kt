@@ -10,7 +10,7 @@ import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.drawscope.scale
 import androidx.compose.ui.unit.dp
 
-internal enum class HomeSymbol { Play, Friends, Profile, Hash, Arrow, Copy, Chat }
+internal enum class HomeSymbol { Play, Friends, Profile, Hash, Arrow, Copy, Chat, Timer, Flag }
 
 /** One 24-unit grid for navigation and actions. Each icon sits inside a labelled target. */
 @Composable
@@ -20,6 +20,25 @@ internal fun HomeIcon(symbol: HomeSymbol, side: Int, tint: Color = Ink) {
             val stroke = Stroke(width = 1.8f, cap = StrokeCap.Round, join = StrokeJoin.Round)
             val path = Path()
             when (symbol) {
+                HomeSymbol.Timer -> {
+                    drawCircle(tint, 8.3f, Offset(12f, 13.5f), style = stroke)
+                    path.moveTo(9f, 2f)
+                    path.lineTo(15f, 2f)
+                    path.moveTo(12f, 2f)
+                    path.lineTo(12f, 5f)
+                    path.moveTo(18f, 7.5f)
+                    path.lineTo(20f, 5.5f)
+                    path.moveTo(12f, 13.5f)
+                    path.lineTo(15f, 10.5f)
+                    drawCircle(tint, 1.4f, Offset(12f, 13.5f))
+                }
+                HomeSymbol.Flag -> {
+                    path.moveTo(5f, 21f)
+                    path.lineTo(5f, 4f)
+                    path.cubicTo(10f, -.6f, 15f, 7.5f, 20f, 3f)
+                    path.lineTo(20f, 13f)
+                    path.cubicTo(15f, 17.5f, 10f, 9.4f, 5f, 14f)
+                }
                 HomeSymbol.Play -> {
                     path.moveTo(2.5f, 10.5f)
                     path.quadraticTo(2.5f, 9.5f, 4f, 8f)

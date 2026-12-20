@@ -3,6 +3,7 @@ package com.whoswiser
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -58,7 +59,7 @@ internal fun timestamp(millis: Long, includeTime: Boolean = false): String {
 }
 
 @Composable
-internal fun SocialScreen(game: Game, social: Social, page: Screen) {
+internal fun SocialScreen(game: Game, social: Social, page: Screen, listState: LazyListState) {
     val board = social.board
     val room = social.chat?.takeIf { it.id == (page as? Screen.Chat)?.id }
     val friend = room?.let { board?.friend(it.id) }
@@ -69,7 +70,7 @@ internal fun SocialScreen(game: Game, social: Social, page: Screen) {
         if (page is Screen.Chat && friend != null) {
             ChatHeader(game, social, friend)
         } else {
-            Header("Vänner", game::home) {
+            TabHeading("Vänner") {
                 TextButton(onClick = { uri.openUri(rules) }) { Text("Regler") }
             }
         }
@@ -92,20 +93,20 @@ internal fun SocialScreen(game: Game, social: Social, page: Screen) {
             board.suspended -> Tile { Copy(socialError(ApiError("social_suspended"))) }
             room != null && friend != null -> ChatView(game, social, room, friend)
             page is Screen.Chat -> LaunchedEffect(Unit) { game.friends() }
-            else -> FriendList(game, social, board)
+            else -> FriendList(game, social, board, listState)
         }
     }
 }
 
 @Composable
-private fun ColumnScope.FriendList(game: Game, social: Social, board: Friends) {
+private fun ColumnScope.FriendList(game: Game, social: Social, board: Friends, listState: LazyListState) {
     LaunchedEffect(social) { game.refreshProgress() }
     val groups = board.people.groupBy { it.relation }
     val incoming = groups["incoming"].orEmpty()
     val friends = groups["friend"].orEmpty()
     val outgoing = groups["outgoing"].orEmpty()
     val blocked = groups["blocked"].orEmpty()
-    LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(bottom = Space.panel),
+    LazyColumn(Modifier.weight(1f), state = listState, contentPadding = PaddingValues(bottom = Space.panel),
         verticalArrangement = Arrangement.spacedBy(Space.item)) {
         if (!board.agreed) item("rules") { Agreement(social) }
         if (board.agreed) item("invite") { FriendCodes(social, board.code) }

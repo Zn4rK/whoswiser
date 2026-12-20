@@ -59,7 +59,8 @@ sealed interface Screen {
     }
     data class Play(
         val route: String, val question: Question, val start: Long, val opponent: String?,
-        val choice: Int? = null, val answer: Answer? = null, val reported: Boolean = false,
+        val choice: Int? = null, val answer: Answer? = null, val report: Report? = null,
+        val reportIssue: String? = null,
         val locked: Boolean = false, val pick: CategoryPick? = null, val fromHome: Boolean = false,
     ) : Screen
 }
@@ -655,14 +656,27 @@ class Game(app: Application) : AndroidViewModel(app) {
         }
     }
 
-    fun report(page: Screen.Play, reason: String, note: String) = perform {
-        api.call<Report>("reports", buildJsonObject {
-            put("questionId", page.answer!!.questionId)
-            put("reason", reason)
-            if (note.isNotBlank()) put("note", note.trim())
-        })
-        val current = screen as? Screen.Play
-        if (current != null && current.question === page.question) screen = current.copy(reported = true)
+    fun report(page: Screen.Play, reason: String, note: String) {
+        val current = screen as? Screen.Play ?: return
+        if (busy || current.question !== page.question) return
+        val body = current.reportPayload(reason, note) ?: return
+        screen = current.copy(reportIssue = null)
+        perform {
+            // Merge with any later statistics frame for this question. Keep network
+            // errors in the sheet so the player's choice and comment survive a retry.
+            fun finish(result: Report?, issue: String?) {
+                val latest = screen as? Screen.Play ?: return
+                if (latest.question === page.question) screen = latest.copy(report = result, reportIssue = issue)
+            }
+            try {
+                finish(api.call<Report>("reports", body), null)
+            } catch (e: IOException) {
+                if (e is ApiError && e.code == "unauthorized") throw e
+                finish(null, "Rapporten kunde inte skickas. Kontrollera anslutningen och försök igen.")
+            } catch (_: SerializationException) {
+                finish(null, "Vi kunde inte bekräfta rapporten. Försök igen.")
+            }
+        }
     }
 
     fun next(page: Screen.Play) {

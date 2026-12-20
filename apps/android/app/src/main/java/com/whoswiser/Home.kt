@@ -2,6 +2,7 @@ package com.whoswiser
 
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardActions
@@ -195,7 +196,6 @@ fun Home(game: Game, scroll: ScrollState) {
                 if (!game.guest) ActiveDuels(game, firstTurn)
             }
         }
-        HomeBar(game) { scope.launch { scroll.animateScrollTo(0) } }
     }
 }
 
@@ -352,17 +352,41 @@ private fun MultiplayerMode(
     }
 }
 
+internal enum class MainTab { Play, Friends, Profile }
+
+internal val Screen.tab: MainTab? get() = when (this) {
+    Screen.Home -> MainTab.Play
+    Screen.Friends -> MainTab.Friends
+    is Screen.Account -> MainTab.Friends.takeIf { destination == AfterLogin.Friends }
+    is Screen.PlayerProfile -> MainTab.Profile
+    else -> null
+}
+
 @Composable
-private fun HomeBar(game: Game, toTop: () -> Unit) {
+internal fun TabHeading(label: String, end: @Composable RowScope.() -> Unit = {}) {
+    Row(Modifier.fillMaxWidth().heightIn(min = 48.dp), verticalAlignment = Alignment.CenterVertically) {
+        Title(label, 27, modifier = Modifier.weight(1f).semantics { heading() })
+        end()
+    }
+}
+
+@Composable
+internal fun HomeBar(game: Game, current: MainTab, toTop: () -> Unit) {
     val badge = game.social?.board?.badge ?: 0
-    Row(Modifier.fillMaxWidth().background(Edge, RoundedCornerShape(topStart = 28.dp, topEnd = 28.dp))
+    Row(Modifier.fillMaxWidth().selectableGroup().background(Edge, RoundedCornerShape(topStart = 28.dp, topEnd = 28.dp))
         .padding(top = 1.dp).background(Color.White, RoundedCornerShape(topStart = 28.dp, topEnd = 28.dp))
         .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Bottom))
         .padding(horizontal = Space.group, vertical = Space.item),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
-        HomeItem(HomeSymbol.Play, "Spela", active = true, action = toTop)
-        HomeItem(HomeSymbol.Friends, "Vänner", badge = badge, action = game::friends)
-        HomeItem(HomeSymbol.Profile, "Profil", action = game::profile)
+        HomeItem(HomeSymbol.Play, "Spela", active = current == MainTab.Play) {
+            if (current == MainTab.Play) toTop() else game.home()
+        }
+        HomeItem(HomeSymbol.Friends, "Vänner", active = current == MainTab.Friends, badge = badge) {
+            if (current == MainTab.Friends) toTop() else game.friends()
+        }
+        HomeItem(HomeSymbol.Profile, "Profil", active = current == MainTab.Profile) {
+            if (current == MainTab.Profile) toTop() else game.profile()
+        }
     }
 }
 
@@ -371,7 +395,7 @@ private fun RowScope.HomeItem(
     symbol: HomeSymbol, text: String, active: Boolean = false, badge: Int = 0, action: () -> Unit,
 ) {
     val shape = RoundedCornerShape(ShapeSize.action.dp)
-    Box(Modifier.weight(1f).tilePress(action).semantics { selected = active }
+    Box(Modifier.weight(1f).tilePress(action, role = Role.Tab).semantics { selected = active }
         .then(if (active) Modifier.background(SelectedTab, shape) else Modifier)
         .padding(vertical = Space.tight), contentAlignment = Alignment.Center) {
         Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(Space.micro)) {

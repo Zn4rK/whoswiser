@@ -34,6 +34,25 @@ class ApiError(val code: String) : IOException(when (code) {
 internal val wire = Json { ignoreUnknownKeys = true }
 internal val emptyBody = buildJsonObject {}
 
+internal const val REPORT_LIMIT = 280
+internal val questionReasons = linkedMapOf(
+    "wrong_answer" to "Fel svar i facit",
+    "multiple_correct" to "Flera rätta svar",
+    "outdated" to "Inaktuell fråga",
+    "unclear" to "Otydlig fråga",
+    "typo" to "Skrivfel",
+)
+
+internal fun Screen.Play.reportPayload(reason: String, note: String): JsonObject? {
+    val id = answer?.questionId ?: return null
+    if (report != null || reason !in questionReasons || note.length > REPORT_LIMIT) return null
+    return buildJsonObject {
+        put("questionId", id)
+        put("reason", reason)
+        if (note.isNotBlank()) put("note", note.trim())
+    }
+}
+
 // Only an explicit category selection can start a timed question.
 internal fun openRequest(category: String?) = buildJsonObject {
     put("open", true)

@@ -77,7 +77,7 @@ internal fun Play(game: Game, page: Screen.Play, points: PointAnchors, receipt: 
         if (!answer.timedOut) playVerdict(soundContext, answer.correct, (game.answerRuns[page.route]?.count ?: 0) >= 3)
     }
 
-    // The title, question and choices keep the same layout through the verdict.
+    // Keep feedback attached to the original question even when stats arrive later.
     val waiting by remember(page.start) { derivedStateOf { elapsed < 0 } }
     val conceal = if (waiting) Modifier.clearAndSetSemantics { } else Modifier
     Column(Modifier.fillMaxWidth().questionPanel(intro, compact).padding(if (compact) Space.group else Space.panel),
@@ -85,6 +85,7 @@ internal fun Play(game: Game, page: Screen.Play, points: PointAnchors, receipt: 
         MovingTopic(q, intro, originTop = 100.dp, pick = page.pick)
         Title(q.question, questionSize(q.question), modifier = Modifier.fillMaxWidth().then(conceal).reveal(intro),
             style = QuizType.question)
+        if (answer != null) QuestionFeedback(answer.feedback())
     }
     Column(conceal, verticalArrangement = Arrangement.spacedBy(gap)) {
         q.options.forEachIndexed { index, text ->
@@ -104,12 +105,6 @@ internal fun Play(game: Game, page: Screen.Play, points: PointAnchors, receipt: 
         }
     }
     if (answer != null) {
-        val label = when {
-            !answer.done -> "Nästa fråga"
-            page.route.startsWith("duels/") -> "Till duellen"
-            else -> "Visa resultat"
-        }
-        CTA(if (game.busy) "Hämtar …" else label, enabled = !game.busy) { game.next(page) }
         val opponent = answer.opponent?.let { other ->
             val name = page.opponent ?: "Motståndaren"
             other.choice?.let { "$name valde ${'A' + it} · ${q.options[it]}" } ?: "$name hann inte svara."
@@ -118,19 +113,7 @@ internal fun Play(game: Game, page: Screen.Play, points: PointAnchors, receipt: 
         val share = stats?.let { data ->
             data.correctShare?.let { "${shareOf(it)} svarade rätt" } ?: "För få svar för statistik"
         }
-        AnswerFacts(
-            answer.explanation, answer.source, difficultyLabel(stats?.difficulty), share,
-            time = if (answer.timedOut) null else "Din svarstid · ${seconds(answer.elapsedMs)}",
-            opponent = opponent,
-        )
-        var reporting by remember { mutableStateOf(false) }
-        TextButton(onClick = { reporting = true }, enabled = !page.reported) {
-            Text(if (page.reported) "Rapporterad" else "Rapportera fråga")
-        }
-        if (reporting) ReportDialog({ reporting = false }) { reason, note ->
-            reporting = false
-            game.report(page, reason, note)
-        }
+        AnswerFacts(answer.source, difficultyLabel(stats?.difficulty), share, opponent)
     } else if (page.locked && !game.busy) {
         CTA("Skicka svaret igen") { game.answer(page, page.choice) }
     }
@@ -208,25 +191,4 @@ internal fun Option(
             }
         }
     }
-}
-
-@Composable
-private fun ReportDialog(close: () -> Unit, send: (String, String) -> Unit) {
-    val reasons = mapOf("wrong_answer" to "Fel facit", "multiple_correct" to "Flera rätta svar",
-        "outdated" to "Inaktuell", "unclear" to "Otydlig", "typo" to "Skrivfel")
-    var selected by remember { mutableStateOf("wrong_answer") }
-    var note by remember { mutableStateOf("") }
-    AlertDialog(onDismissRequest = close, title = { Title("Rapportera fråga", 22) }, text = {
-        Column(Modifier.verticalScroll(rememberScrollState())) {
-            reasons.forEach { (key, text) ->
-                Row(Modifier.fillMaxWidth().clickable { selected = key }, verticalAlignment = Alignment.CenterVertically) {
-                    RadioButton(selected == key, { selected = key })
-                    Copy(text, Ink)
-                }
-            }
-            OutlinedTextField(note, { if (it.length <= 280) note = it }, label = { Text("Kommentar (valfritt)") },
-                shape = RoundedCornerShape(ShapeSize.field.dp), maxLines = 4)
-        }
-    }, confirmButton = { TextButton({ send(selected, note) }) { Text("Skicka") } },
-        dismissButton = { TextButton(close) { Text("Avbryt") } })
 }

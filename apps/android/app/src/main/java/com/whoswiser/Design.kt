@@ -183,7 +183,7 @@ fun Tag(value: String, color: Color = Accent, background: Color = Mist) {
 
 /** Animate a press without changing layout or shrinking the touch target. */
 @Composable
-internal fun Modifier.tilePress(action: (() -> Unit)?, enabled: Boolean = true): Modifier {
+internal fun Modifier.tilePress(action: (() -> Unit)?, enabled: Boolean = true, role: Role = Role.Button): Modifier {
     val source = remember { MutableInteractionSource() }
     val pressed by source.collectIsPressedAsState()
     val haptic = LocalHapticFeedback.current
@@ -192,7 +192,7 @@ internal fun Modifier.tilePress(action: (() -> Unit)?, enabled: Boolean = true):
         animationSpec = if (pressed) tween(65) else spring(dampingRatio = .58f, stiffness = 580f), label = "Tryck",
     )
     val touch = if (action == null) Modifier else Modifier.heightIn(min = 48.dp)
-        .clickable(source, null, enabled, role = Role.Button) {
+        .clickable(source, null, enabled, role = role) {
             haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
             action()
         }

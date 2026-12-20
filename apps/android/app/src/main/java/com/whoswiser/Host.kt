@@ -109,7 +109,7 @@ internal fun Host(game: Game, page: Screen.Host, cast: HostCast?, points: PointA
                 centered = true, size = 14)
             TextButton(enabled = !game.busy, onClick = { game.sofa(fresh = true) }) { Text("Skapa nytt rum") }
         } else if (q != null && turn != null) HostQuestion(game, page, q, turn, wide, points, receipt)
-        RoomInfo(room, showTally = false)
+        RoomInfo(room, shared = false)
         if (room.phase == "finished") ScreenControls(cast) { instructions = true }
     }
     // A second tap on Start must not hit a Cast control. Keep the introduction clear,
@@ -154,11 +154,11 @@ private fun Invitation(room: Room, guest: String, share: () -> Unit) {
 }
 
 @Composable
-internal fun RoomInfo(room: Room, showTally: Boolean = true) {
-    // A personal answer unlocks the explanation. The tally stays private until reveal.
-    if (room.phase != "reveal" && (room.phase != "question" || room.choice == null)) return
+internal fun RoomInfo(room: Room, shared: Boolean = true) {
+    val feedback = room.feedback(shared) ?: return
     val details = room.details
-    AnswerFacts(details?.explanation, details?.source, details?.level, if (showTally) room.tally else null)
+    AnswerFacts(details?.source, details?.level, if (shared) room.tally else null,
+        publicExplanation = feedback.note.takeIf { shared })
 }
 
 @Composable
@@ -291,6 +291,7 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question, turn: RoomT
             originTop = if (wide) 80.dp else 152.dp)
         FitText(q.question, Modifier.fillMaxWidth().heightIn(max = if (wide) 68.dp else if (compact) 80.dp else 116.dp)
             .then(turn.reveal()), prompt, align = androidx.compose.ui.text.style.TextAlign.Start, style = QuizType.question)
+        room.feedback(shared = false)?.let { QuestionFeedback(it) }
     }
     val columns = if (wide || LocalConfiguration.current.screenHeightDp < 600) 2 else 1
     val gap = if (compact) Space.tight else Space.item
@@ -313,12 +314,6 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question, turn: RoomT
         }
     }
     val revealed = room.phase == "reveal"
-    // Keep the full label and forward action on their own rows when either would wrap.
-    val besideVerdict = revealed && room.playing &&
-        LocalConfiguration.current.screenWidthDp >= 380 * LocalDensity.current.fontScale.coerceAtLeast(1f)
-    val advance: @Composable () -> Unit = {
-        CTA(room.advanceLabel(game.advancing), enabled = !game.busy) { game.advance(room) }
-    }
     if (room.playing) {
         // Keep the same reaction mounted when the public reveal follows a private answer.
         Row(Modifier.heightIn(min = 44.dp).then(turn.reveal()), verticalAlignment = Alignment.CenterVertically,
@@ -333,16 +328,13 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question, turn: RoomT
                     selected != null -> if (game.busy) "Skickar …" else "Svaret är inte bekräftat"
                     else -> "Tryck på ditt svar"
                 }
-                if (besideVerdict) Tag(status, Ink, Mist)
-                else Copy(status, Muted, centered = true, size = 16,
+                Copy(status, Muted, centered = true, size = 16,
                     modifier = Modifier.fillMaxWidth().padding(vertical = Space.tight))
             }
-            if (besideVerdict) Box(Modifier.weight(1f)) { advance() }
         }
         if (page.pendingChoice != null && room.canAnswer && !game.busy && turn.canAnswer)
             CTA("Skicka samma svar igen") { game.answerRoom(room, page.pendingChoice) }
     }
-    if (revealed && !besideVerdict) advance()
     UnansweredVoters(room)
 }
 

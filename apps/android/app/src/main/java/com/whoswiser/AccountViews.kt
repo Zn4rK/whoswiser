@@ -198,8 +198,7 @@ internal fun DuelSignIn(game: Game, destination: AfterLogin) {
     LaunchedEffect(game.origin) { game.loadProviders() }
     val friends = destination == AfterLogin.Friends
     val joining = destination == AfterLogin.JoinDuel || game.inviteCode.isNotEmpty()
-    Header(when (destination) {
-        AfterLogin.Friends -> "Vänner"
+    if (friends) TabHeading("Vänner") else Header(when (destination) {
         AfterLogin.CreateDuel -> "Ny duell"
         AfterLogin.JoinDuel -> "Duellkod"
         else -> "Duell"
@@ -227,7 +226,7 @@ internal fun DuelSignIn(game: Game, destination: AfterLogin) {
             ProviderOptions(game)
         }
     }
-    TextButton(onClick = game::home, enabled = !game.busy) { Text("Tillbaka till start") }
+    if (!friends) TextButton(onClick = game::home, enabled = !game.busy) { Text("Tillbaka till start") }
 }
 
 @Composable

@@ -20,16 +20,46 @@ import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.unit.dp
 
-/** The caller decides which facts are public. Missing details do not reserve any space. */
+internal data class Feedback(val elapsedMs: Long?, val explanation: String?) {
+    val time = elapsedMs?.takeIf { it >= 0 }?.let { "Din svarstid · ${seconds(it)}" }
+    val note = explanation?.trim()?.takeIf(String::isNotEmpty)
+}
+
+internal fun Answer.feedback() = Feedback(elapsedMs.takeUnless { timedOut }, explanation)
+
+/** Pending taps never unlock facts. Even with a host snapshot, a shared display
+ * gets only the public explanation after reveal and no personal clock. */
+internal fun Room.feedback(shared: Boolean): Feedback? {
+    val mine = !shared && playing && choice != null
+    if (phase != "reveal" && !(phase == "question" && mine && yourAnswerCorrect != null)) return null
+    return Feedback(yourElapsedMs.takeIf { mine }, details?.explanation)
+}
+
+@Composable
+internal fun QuestionFeedback(feedback: Feedback) {
+    if (feedback.time == null && feedback.note == null) return
+    HorizontalDivider(color = Ink.copy(alpha = .14f))
+    Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(Space.tight)) {
+        feedback.time?.let { time ->
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
+                HomeIcon(HomeSymbol.Timer, 19, Accent)
+                Title(time, 15, Accent, style = QuizType.action)
+            }
+        }
+        feedback.note?.let { Copy(it, Ink, size = 16) }
+    }
+}
+
+/** Source, difficulty and statistics stay together below the answer choices. */
 @Composable
 internal fun AnswerFacts(
-    explanation: String?, source: Source?, level: String?, summary: String?,
-    time: String? = null, opponent: String? = null,
+    source: Source?, level: String?, summary: String?, opponent: String? = null,
+    publicExplanation: String? = null,
 ) {
-    val note = explanation?.trim()?.takeIf { it.isNotEmpty() }
+    val note = publicExplanation
     val link = source?.takeIf { it.url.startsWith("https://") }
     val hasStats = level != null || summary != null
-    if (note == null && link == null && !hasStats && time == null && opponent == null) return
+    if (note == null && link == null && !hasStats && opponent == null) return
 
     Tile(Modifier.arrive(), padding = Space.group, radius = ShapeSize.action) {
         if (hasStats) BoxWithConstraints(Modifier.fillMaxWidth()) {
@@ -49,9 +79,8 @@ internal fun AnswerFacts(
                 if (!hasStats) FactBulb()
                 Copy(note, Ink, size = 17, modifier = Modifier.weight(1f))
             }
-            if (time != null || opponent != null || link != null) HorizontalDivider(color = Edge)
+            if (link != null) HorizontalDivider(color = Edge)
         }
-        if (time != null) Copy(time, size = 14)
         if (opponent != null) Copy(opponent, size = 15)
         if (link != null) {
             val links = LocalUriHandler.current

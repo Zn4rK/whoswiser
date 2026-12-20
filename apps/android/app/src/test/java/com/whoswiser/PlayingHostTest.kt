@@ -19,6 +19,26 @@ class PlayingHostTest {
          "serverNow":4100,"correctChoice":null,"choice":null,"you":"Mia","yourAnswerCorrect":null}
     """.trimIndent())
 
+    @Test fun roomFeedbackNeedsAnAcknowledgedChoiceAndTheSharedScreenNeverGetsTheTime() {
+        val details = RoomDetails("Berlin ligger i Tyskland.")
+        val pending = room.copy(details = details, yourElapsedMs = 1420L)
+        assertNull(pending.feedback(shared = false))
+        assertNull(pending.copy(choice = 0).feedback(shared = false))
+        val mine = pending.copy(choice = 0, yourAnswerCorrect = false)
+        val snapshot = wire.decodeFromString<Room>(wire.encodeToString(mine))
+        assertEquals("Din svarstid · 1,4 s", snapshot.feedback(shared = false)?.time)
+        assertEquals(details.explanation, mine.feedback(shared = false)?.note)
+        assertNull(mine.feedback(shared = true))
+        assertNull(mine.copy(you = null).feedback(shared = false))
+        val revealed = mine.copy(phase = "reveal", correctChoice = 1)
+        assertEquals(details.explanation, revealed.feedback(shared = true)?.note)
+        assertNull(revealed.feedback(shared = true)?.time)
+        assertNull(revealed.copy(choice = null).feedback(shared = false)?.time)
+        assertNull(revealed.copy(yourElapsedMs = null).feedback(shared = false)?.time)
+        assertNull(revealed.copy(phase = "finished").feedback(shared = false))
+        assertNull(Screen.Host(revealed, null).tab)
+    }
+
     @Test fun onlyAParticipatingHostCanAnswerAndRetryTheSamePick() {
         val page = Screen.Host(room, deadline = 100L)
         assertTrue(page.accepts(1, 50L))

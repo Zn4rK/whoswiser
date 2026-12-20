@@ -32,6 +32,8 @@ Appen använder [den publika Workern](https://whoswiser.com/) och Cast-ID `DF92C
 
 ## Vänner och chatt
 
+I 0.8.4 ligger flikarna **Spela**, **Vänner** och **Profil** kvar när du byter flik. Tryck på den aktiva fliken för att rulla till början. Androids bakåtknapp går från en chatt till Vänner och från Vänner eller Profil till Spela. Som gäst kan du öppna Vänner för att logga in.
+
 Från version 0.6.0 kan två inloggade spelare välja **Vänner** på startskärmen. Båda behöver godkänna [spelreglerna](https://whoswiser.com/regler) innan de kan hittas via vänkod. Kopiera eller dela din åttateckenskod. Din vän väljer **Lägg till vän**, anger koden under **En väns kod** och skickar en förfrågan. Du kan acceptera eller avböja, och avsändaren kan återkalla. Siffran på startskärmen räknar både inkommande förfrågningar och olästa meddelanden.
 
 Öppna **Chatta** för att skicka text på upp till 500 tecken och fem rader. Med **Utmana** och **Skicka utmaning** skickar du en duellinbjudan i chatten. Mottagaren väljer **Öppna duell** för att få koden ifylld i appen. Text i meddelanden öppnar aldrig externa länkar.
@@ -66,7 +68,11 @@ Duell, Mot alla och Soffquiz delar frågeräknare och klocka, även vid skärmsp
 
 `TopicIntro.kt` placerar ikonen, kategorin och ämnet i en vänsterställd rad ovanför frågan. På mobilen står kategorin i 15 sp och ämnet i 17 sp. En liten pil skiljer dem åt. När raden blir för lång fortsätter ämnet under kategorin. Om båda heter samma sak visas namnet bara en gång. Frågan börjar vid samma vänsterkant som ikonen, även vid skärmspegling.
 
-I 0.8.3 använder listor, avatarer och frågerubriker samma 3D-modeller för varje kategori, inklusive **Blandat** och en reservsymbol för nya ämnen. I Mot alla, dueller och profilen startar en 420 ms lång rörelse direkt vid valet och fortsätter i frågerubriken. Om svaret dröjer väntar figuren stilla. I omröstningen och samlingen ger även ett nytt tryck på samma ämne eller avatar en ny rörelse. Att rulla i listan, återställa ett val eller återansluta startar ingen rörelse.
+När ett svar är bekräftat visas din svarstid och eventuell förklaring direkt under frågan. Vid tidsgränsen visas ingen svarstid. I Soffquiz kommer värdens svarstid från det personliga svaret. På den delade skärmen syns bara förklaringen när frågan har stängts.
+
+Knappen för nästa fråga ligger kvar längst ner även när du rullar. I Mot alla och dueller öppnar flaggan bredvid knappen **Rapportera frågan**. Välj en orsak och skriv eventuellt en kommentar på högst 280 tecken. Om anslutningen bryts kan du försöka igen med samma text. Servern behåller bara din första rapport om frågan.
+
+Listor, avatarer och frågerubriker använder samma 3D-modeller för varje kategori, inklusive **Blandat** och en reservsymbol för nya ämnen. I Mot alla, dueller och profilen startar en 420 ms lång rörelse direkt vid valet och fortsätter i frågerubriken. Om svaret dröjer väntar figuren stilla. I omröstningen och samlingen ger även ett nytt tryck på samma ämne eller avatar en ny rörelse. Att rulla i listan, återställa ett val eller återansluta startar ingen rörelse.
 
 En gemensam bakgrundstråd ritar vilopositionerna vid behov i en EGL-pbuffer. Varje modell ger en 144 × 144 px stor bild som delas mellan listor. Cachen rymmer 3 MiB bilder och modellcachen rymmer 5 MiB. Efter två sekunders inaktivitet frigörs EGL-resurserna. Vilande rader saknar egna renderingsytor och bildrutetimers. Den aktiva ikonen använder samma OpenGL ES-kod som ugglan medan rörelsen pågår. Vektorikonerna finns kvar som reserv om enheten saknar stöd.
 

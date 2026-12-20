@@ -19,6 +19,8 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.browser.customtabs.CustomTabsIntent
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyListState
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -33,6 +35,7 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.repeatOnLifecycle
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
 
 class MainActivity : AppCompatActivity() {
     private val game by viewModels<Game>()
@@ -85,9 +88,12 @@ fun Context.share(text: String) {
     startActivity(Intent.createChooser(intent, "Dela"))
 }
 
+private data class TabPositions(val play: ScrollState, val friends: LazyListState, val profile: ScrollState)
+
 @Composable
 private fun Quiz(game: Game) {
     val page = game.screen
+    val tab = page.tab
     val pick = game.pendingPick?.takeIf {
         page == Screen.Home || page is Screen.Browse || page is Screen.PlayerProfile || page is Screen.Match || page is Screen.Result
     }
@@ -110,7 +116,7 @@ private fun Quiz(game: Game) {
     val roomCode = (page as? Screen.Host)?.room?.code
     val hostQuestion = page is Screen.Host && page.room.question != null
     val compactHost = hostQuestion && LocalConfiguration.current.screenHeightDp < 720
-    val social = game.social?.takeIf { page == Screen.Home || page == Screen.Friends || page is Screen.Chat }
+    val social = game.social?.takeIf { tab != null || page is Screen.Chat }
     LaunchedEffect(social, owner) {
         if (social != null) owner.lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED) { social.watch() }
     }
@@ -158,11 +164,21 @@ private fun Quiz(game: Game) {
     }
     val chrome = when {
         presenting -> Modifier
-        page == Screen.Home -> Modifier.windowInsetsPadding(
-            WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal + WindowInsetsSides.Top))
+        tab != null -> Modifier.windowInsetsPadding(
+            WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal + WindowInsetsSides.Top)).imePadding()
         else -> Modifier.safeDrawingPadding().imePadding()
     }
-    val scroll = key(route) { rememberScrollState() }
+    // Keep only scroll positions across tab changes. Offscreen tabs own no live
+    // renderers, dialogs or polling tasks, and a new player starts at the top.
+    val tabs = key(game.origin, game.name, game.guest) {
+        TabPositions(rememberScrollState(), rememberLazyListState(), rememberScrollState())
+    }
+    val scroll = when (tab) {
+        MainTab.Play -> tabs.play
+        MainTab.Profile -> tabs.profile
+        else -> key(route) { rememberScrollState() }
+    }
+    val scope = rememberCoroutineScope()
     val points = remember(route) { PointAnchors() }
     val receipt = when {
         page is Screen.Play && page.answer?.correct == true -> game.answerRuns[page.route]
@@ -172,54 +188,62 @@ private fun Quiz(game: Game) {
     }
     Box(Modifier.fillMaxSize().background(GameBackground), Alignment.TopCenter) {
         Box(Modifier.fillMaxSize().then(chrome), Alignment.TopCenter) {
-            if (presenting && page is Screen.Host) {
-                Presentation(game, page) { presenting = false }
-            } else if (page == Screen.Home) {
-                Home(game, scroll)
-            } else if (social != null && (page == Screen.Friends || page is Screen.Chat)) {
-                key(social, route) { SocialScreen(game, social, page) }
-            } else key(route) {
-                // Timed controls stay anchored from the first frame. The Home tiles enter individually.
-                val entrance = when (page) {
-                    Screen.Welcome, is Screen.Play, is Screen.Host, is Screen.Browse,
-                    is Screen.PlayerProfile, is Screen.Match -> Modifier
-                    else -> Modifier.arrive()
+            PageFrame(game, page, tab, presenting, pick != null, toTop = {
+                focus.clearFocus()
+                scope.launch {
+                    if (page == Screen.Friends) {
+                        if (tabs.friends.layoutInfo.totalItemsCount > 0) tabs.friends.animateScrollToItem(0)
+                    } else scroll.animateScrollTo(0)
                 }
-                Column(
-                    Modifier.widthIn(max = if (hostQuestion) 940.dp else 540.dp).fillMaxSize()
-                        .then(if (pick != null) Modifier.clearAndSetSemantics { } else Modifier)
-                        .then(entrance).then(if (page is Screen.Browse) Modifier else Modifier.verticalScroll(scroll))
-                        .padding(horizontal = if (compactHost) Space.group else Space.screen,
-                            vertical = if (compactHost) Space.tight else Space.panel),
-                    horizontalAlignment = Alignment.CenterHorizontally,
-                    verticalArrangement = Arrangement.spacedBy(when (page) {
-                        is Screen.Play -> Space.item
-                        is Screen.Host -> when {
-                            compactHost -> Space.tight
-                            page.room.phase == "lobby" -> Space.group
-                            else -> Space.item
-                        }
-                        else -> Space.section
-                    }),
-                ) {
-                    CompositionLocalProvider(LocalOwlAccessory provides game.accessory) {
-                        when (page) {
-                            Screen.Welcome -> Welcome(game)
-                            Screen.Home -> Unit // Fixed navigation is outside the scrolling content.
-                            is Screen.Account -> DuelSignIn(game, page.destination)
-                            Screen.Join -> Join(game)
-                            is Screen.Challenge -> Challenge(game, page.invite)
-                            is Screen.Match -> Match(game, page.duel)
-                            is Screen.Browse -> Browse(game, page)
-                            is Screen.Ready -> Ready(game, page.ticket)
-                            is Screen.Play -> Play(game, page, points, receipt)
-                            is Screen.Result -> Results(game, page.result)
-                            is Screen.PlayerProfile -> Profile(game, page.profile)
-                            is Screen.Host -> Host(game, page, cast, points, receipt) { presenting = true }
-                            Screen.Friends, is Screen.Chat -> Unit
-                        }
+            }) {
+                if (presenting && page is Screen.Host) {
+                    Presentation(game, page) { presenting = false }
+                } else if (page == Screen.Home) {
+                    Home(game, scroll)
+                } else if (social != null && (page == Screen.Friends || page is Screen.Chat)) {
+                    key(social, route) { SocialScreen(game, social, page, tabs.friends) }
+                } else key(route) {
+                    // Timed controls stay anchored from the first frame. The Home tiles enter individually.
+                    val entrance = when (page) {
+                        Screen.Welcome, is Screen.Play, is Screen.Host, is Screen.Browse,
+                        is Screen.PlayerProfile, is Screen.Match -> Modifier
+                        else -> Modifier.arrive()
                     }
-                    Spacer(Modifier.height(Space.tight))
+                    Column(
+                        Modifier.widthIn(max = if (hostQuestion) 940.dp else 540.dp).fillMaxSize()
+                            .then(entrance).then(if (page is Screen.Browse) Modifier else Modifier.verticalScroll(scroll))
+                            .padding(horizontal = if (compactHost) Space.group else Space.screen,
+                                vertical = if (compactHost) Space.tight else Space.panel),
+                        horizontalAlignment = Alignment.CenterHorizontally,
+                        verticalArrangement = Arrangement.spacedBy(when (page) {
+                            is Screen.Play -> Space.item
+                            is Screen.Host -> when {
+                                compactHost -> Space.tight
+                                page.room.phase == "lobby" -> Space.group
+                                else -> Space.item
+                            }
+                            else -> Space.section
+                        }),
+                    ) {
+                        CompositionLocalProvider(LocalOwlAccessory provides game.accessory) {
+                            when (page) {
+                                Screen.Welcome -> Welcome(game)
+                                Screen.Home -> Unit // Fixed navigation is outside the scrolling content.
+                                is Screen.Account -> DuelSignIn(game, page.destination)
+                                Screen.Join -> Join(game)
+                                is Screen.Challenge -> Challenge(game, page.invite)
+                                is Screen.Match -> Match(game, page.duel)
+                                is Screen.Browse -> Browse(game, page)
+                                is Screen.Ready -> Ready(game, page.ticket)
+                                is Screen.Play -> Play(game, page, points, receipt)
+                                is Screen.Result -> Results(game, page.result)
+                                is Screen.PlayerProfile -> Profile(game, page.profile)
+                                is Screen.Host -> Host(game, page, cast, points, receipt) { presenting = true }
+                                Screen.Friends, is Screen.Chat -> Unit
+                            }
+                        }
+                        Spacer(Modifier.height(Space.tight))
+                    }
                 }
             }
             PointFlight(points, receipt)
@@ -236,5 +260,19 @@ private fun Quiz(game: Game) {
             }
             if (game.existingAccount != null) AccountCollision(game)
         }
+    }
+}
+
+/** Navigation and post-answer actions never compete for the same space. */
+@Composable
+private fun PageFrame(
+    game: Game, page: Screen, tab: MainTab?, presenting: Boolean, picking: Boolean,
+    toTop: () -> Unit, content: @Composable BoxScope.() -> Unit,
+) {
+    Column(Modifier.fillMaxSize().then(if (picking) Modifier.clearAndSetSemantics { } else Modifier),
+        horizontalAlignment = Alignment.CenterHorizontally) {
+        Box(Modifier.fillMaxWidth().weight(1f), Alignment.TopCenter, content = content)
+        if (tab != null) HomeBar(game, tab, toTop)
+        else if (!presenting) QuestionActions(game, page)
     }
 }

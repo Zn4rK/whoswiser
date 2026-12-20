@@ -5,6 +5,50 @@ import org.junit.Assert.*
 import org.junit.Test
 
 class ContractTest {
+    private val prompt = Question(0, 0, 10, "Film", "Hjältar", "Vem?",
+        listOf("A", "B", "C", "D"), 1650, 20000, 1000)
+    private val answer = Answer("subject-1", true, false, 1, 1420, "  En förklaring. ", null, null, false)
+
+    @Test fun responseTimeUsesTheVerdictAndNeverTheTimeoutPenalty() {
+        assertEquals("Din svarstid · 1,4 s", answer.feedback().time)
+        assertEquals("En förklaring.", answer.feedback().note)
+        val late = answer.copy(timedOut = true, elapsedMs = 20000)
+        assertNull(late.feedback().time)
+        assertEquals("En förklaring.", late.feedback().note)
+        assertNull(answer.copy(explanation = "  ").feedback().note)
+    }
+
+    @Test fun reportsRequireAVerdictOneKnownReasonAndAtMost280Characters() {
+        val unanswered = Screen.Play("pool/sets/test", prompt, 123, null)
+        assertNull(unanswered.reportPayload("typo", ""))
+        val play = unanswered.copy(answer = answer)
+        assertEquals(listOf("wrong_answer", "multiple_correct", "outdated", "unclear", "typo"),
+            questionReasons.keys.toList())
+        assertNull(play.reportPayload("other", ""))
+        assertEquals(wire.parseToJsonElement("""{"questionId":"subject-1","reason":"typo"}"""),
+            play.reportPayload("typo", "  "))
+        assertEquals("Rätta ordet", play.reportPayload("typo", "  Rätta ordet ")?.get("note")?.jsonPrimitive?.content)
+        assertNotNull(play.reportPayload("typo", "a".repeat(280)))
+        assertNull(play.reportPayload("typo", "a".repeat(281)))
+        assertNotNull(play.copy(reportIssue = "Försök igen").reportPayload("typo", "Ord"))
+        for (result in listOf(Report(true), Report(false))) {
+            assertNull(play.copy(report = result).reportPayload("typo", "Ord"))
+        }
+    }
+
+    @Test fun tabsBelongOnlyToRootDestinationsIncludingTheGuestFriendsGate() {
+        val scores = Scopes(Tally(0, 0), Tally(0, 0))
+        val profile = Profile("Alex", 0, 0, emptyList(), scores, null, null)
+        assertEquals(MainTab.Play, Screen.Home.tab)
+        assertEquals(MainTab.Friends, Screen.Friends.tab)
+        assertEquals(MainTab.Friends, Screen.Account(AfterLogin.Friends).tab)
+        assertEquals(MainTab.Profile, Screen.PlayerProfile(profile).tab)
+        for (screen in listOf(Screen.Welcome, Screen.Join, Screen.Chat("id"), Screen.Browse(null),
+            Screen.Account(AfterLogin.CreateDuel), Screen.Play("pool/sets/test", prompt, 123, null))) {
+            assertNull(screen.tab)
+        }
+    }
+
     @Test fun mixedProgressReusesTheCountSlotOnlyAfterAnAnswer() {
         val legacy = wire.decodeFromString<Pool>("""{"mixed":{"setsPlayed":2,"setsTotal":40},"categories":[]}""")
         val current = wire.decodeFromString<Pool>("""
