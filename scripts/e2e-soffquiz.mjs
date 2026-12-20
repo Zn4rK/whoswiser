@@ -23,6 +23,7 @@ const http = [];
 const sockets = [];
 const backdropRequests = [];
 const topicRequests = [];
+const responseTimes = {};
 
 function observe(page, role) {
   const meter = traffic[role] = { GET: 0, POST: 0, WS: 0, sent: 0, received: 0 };
@@ -42,7 +43,15 @@ function observe(page, role) {
     meter.WS++;
     sockets.push(pathname);
     ws.on("framesent", () => meter.sent++);
-    ws.on("framereceived", () => meter.received++);
+    ws.on("framereceived", ({ payload }) => {
+      meter.received++;
+      if (typeof payload !== "string" || !payload.includes('"yourElapsedMs"')) return;
+      const view = JSON.parse(payload);
+      if (view.you !== role || !Number.isInteger(view.choice) || role === "TV" || role === "Cast") {
+        failures.push(role + ": received a response time without a personal answer");
+      }
+      responseTimes[role] = view.yourElapsedMs;
+    });
     ws.on("socketerror", () => failures.push(role + ": socket error"));
   });
 }
@@ -59,6 +68,23 @@ async function checkTV(page) {
     dw: root.scrollWidth - root.clientWidth, dh: root.scrollHeight - root.clientHeight,
   }));
   assert.ok(dw <= 1 && dh <= 1, `TV must fit on screen, overflow ${dw} × ${dh}`);
+  assert.equal(await page.locator(".sofa-elapsed").count(), 0, "Never show a personal time on a public screen");
+}
+
+async function checkResponseTime(page, elapsedMs) {
+  assert.ok(Number.isInteger(elapsedMs) && elapsedMs >= 0);
+  const timer = page.locator(".sofa-question h1 + .sofa-answer-note .sofa-elapsed");
+  const expected = (Math.round(elapsedMs / 100) / 10).toFixed(1).replace(".", ",");
+  assert.equal(await timer.textContent(), "Din svarstid · " + expected + " s");
+  assert.equal(await page.locator(".sofa-elapsed").count(), 1);
+  assert.ok(await timer.evaluate(el => {
+    const box = selector => document.querySelector(selector).getBoundingClientRect();
+    const note = box(".sofa-answer-note"), card = box(".sofa-paper");
+    const root = document.querySelector("#app");
+    return el.querySelector("svg") && box(".sofa-question h1").bottom <= note.top + 1 &&
+      note.bottom <= card.bottom + 1 && card.bottom <= box(".sofa-options").top + 1 &&
+      note.left >= card.left && note.right <= card.right && root.scrollWidth <= root.clientWidth + 1;
+  }), "The timer and explanation must fit between the prompt and choices, inside the card");
 }
 
 async function checkType(page) {
@@ -200,22 +226,43 @@ async function checkTVReveal(browser) {
   await shot(page, "crowd-tv-next");
 
   const phone = await browser.newPage({ baseURL: base, viewport: { width: 320, height: 640 }, reducedMotion: "reduce" });
-  await phone.routeWebSocket("**/api/rooms/**", ws => ws.send(JSON.stringify({
-    ...crowded, you: "Alicia", choice: 0, yourAnswerCorrect: true,
+  const explanation = "Dwight D. Eisenhower var överbefälhavare för de allierade styrkorna i Europa. Han valdes till USA:s president 1952.";
+  const personal = {
+    ...crowded, you: "Alicia", choice: 0, yourAnswerCorrect: true, yourElapsedMs: 1432,
+    details: { explanation, difficulty: "medium", source: null },
     question: { ...crowded.question, category: "Kungligheter och makthavare", topic: "Generaler som presidenter",
       question: "Vilken amerikansk president hade varit de allierades överbefälhavare i Europa under andra världskriget?",
       options: ["Dwight D. Eisenhower", "Harry S. Truman", "John F. Kennedy", "Gerald Ford"] },
-  })));
+  };
+  let guest;
+  await phone.routeWebSocket("**/api/rooms/**", ws => {
+    guest = ws;
+    ws.send(JSON.stringify(personal));
+  });
   await phone.goto("/play/" + room.code);
   await phone.locator(".sofa-pick").nth(names.length - 1).waitFor();
   await phone.evaluate(() => document.fonts.ready);
   await checkHeading(phone);
+  await checkResponseTime(phone, 1432);
+  assert.equal(await phone.getByText(explanation, { exact: true }).count(), 1);
   assert.equal(await phone.locator(".sofa-pick[data-self=true]").innerText(), "Alicia (du)");
   assert.ok(await phone.locator(".sofa-pick-list").evaluate(list => {
     const pills = Array.from(list.children);
     return pills[0].offsetTop < pills.at(-1).offsetTop && pills.every(p => p.scrollWidth <= p.clientWidth + 1);
   }));
   await shot(phone, "crowd-phone");
+  await phone.setViewportSize({ width: 568, height: 320 });
+  await checkResponseTime(phone, 1432);
+  await phone.locator(".sofa-option").last().scrollIntoViewIfNeeded();
+  guest.send(JSON.stringify({
+    ...personal, index: 3, choice: null, yourAnswerCorrect: null, yourElapsedMs: undefined,
+    players: personal.players.map(p => p.name === "Alicia" ? { ...p, score: 0, choice: null } : p),
+    answered: names.length - 1, question: { ...personal.question, index: 3 },
+  }));
+  await phone.getByText("Tiden är ute").waitFor();
+  assert.equal(await phone.locator(".sofa-elapsed").count(), 0);
+  assert.equal(await phone.locator(".sofa-question .sofa-explanation").textContent(), explanation);
+  assert.equal(await phone.locator("#app").evaluate(root => root.scrollTop), 0);
   await phone.close();
 
   // A receiver without the local video should still have soft lighting, then
@@ -840,6 +887,7 @@ async function play(browser, client) {
     assert.ok(await receiver.evaluate(() => window.topicCanvas === document.querySelector(".sofa-heading canvas")),
       "Keep a single category canvas on Cast across all questions");
     const pick = index % 4;
+    assert.equal(await mira.locator(".sofa-answer-note").count(), 0);
     await mira.locator(".sofa-option").nth(pick).tap();
     await mira.locator(".sofa-option.chosen").waitFor();
     const timing = await mira.evaluate(() => window.answerTiming);
@@ -849,11 +897,13 @@ async function play(browser, client) {
     const privateOutcome = await mira.locator(".sofa-status").innerText();
     assert.ok(["Rätt! +1 poäng", "Fel svar"].includes(privateOutcome));
     await mira.locator(".sofa-fact").waitFor();
+    const savedTime = responseTimes.Mira;
+    await checkResponseTime(mira, savedTime);
     assert.equal(await mira.locator(".sofa-picks").count(), 0, "A private verdict cannot reveal other players' choices");
     await Promise.all(displays.map((page) => page.getByText("1 av 3 har svarat").waitFor()));
     for (const page of [...displays, otto]) {
       assert.equal(await page.locator(".sofa-option.right, .sofa-option.wrong").count(), 0, "Other screens cannot see Mira's verdict");
-      assert.equal(await page.locator(".sofa-fact, .sofa-picks").count(), 0);
+      assert.equal(await page.locator(".sofa-answer-note, .sofa-fact, .sofa-picks").count(), 0);
     }
     if (index === 0) {
       await mira.reload();
@@ -861,17 +911,25 @@ async function play(browser, client) {
       assert.equal(await mira.locator(".sofa-option:enabled").count(), 0, "Reload must keep answers locked");
       assert.ok(await mira.locator(".sofa-option").nth(pick).evaluate((el) => el.classList.contains("chosen")));
       assert.equal(await mira.locator(".sofa-status").innerText(), privateOutcome);
+      await checkResponseTime(mira, savedTime);
     }
     const hostPick = (pick + 2) % 4;
     const own = await host.move("answer", { index, choice: hostPick });
     assert.equal(own.choice, hostPick);
     assert.ok(own.details);
+    assert.ok(Number.isInteger(own.yourElapsedMs) && own.yourElapsedMs >= 0);
+    if (own.details.explanation?.trim()) {
+      assert.equal(await mira.locator(".sofa-question .sofa-explanation").textContent(), own.details.explanation.trim());
+      assert.equal(await mira.locator(".sofa-fact p").count(), 0, "The explanation belongs in the card only");
+    }
     assert.equal(own.correctChoice, null);
     assert.ok(own.players.every(p => p.choice === undefined), "Private host verdict cannot reveal guests' answers");
     await tv.getByText("2 av 3 har svarat").waitFor();
     assert.equal(await tv.locator(".sofa-fact, .sofa-picks").count(), 0);
     await otto.locator(".sofa-option").nth((pick + 1) % 4).tap();
     await waitForAll('.sofa-stage[data-phase="reveal"]');
+    await checkResponseTime(mira, savedTime);
+    await checkResponseTime(otto, responseTimes.Otto);
     await checkCategory("Musik");
     for (const heading of headings) {
       assert.ok(await heading.evaluate(el => el === document.querySelector(".sofa-topic")), "Reveal should keep the same heading");

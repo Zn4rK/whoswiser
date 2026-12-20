@@ -35,9 +35,12 @@ The website, guest screens and receiver share Panda tokens and component styles 
 smaller cards 18 px and fields 16 px. Give each featured panel a lower edge
 in a deeper shade of its own color. Keep rays behind the owl and the trophy.
 Use the shared SVG scenes behind the three animated pieces on the home page.
-The question card and QR panel use soft gradients. A guest who answers sees a
-one-shot owl reaction beside the verdict. The TV only reveals the correct choice
-when the question closes.
+The question card and QR panel use soft gradients. When the server confirms
+a guest’s answer, their phone shows the recorded response time and any
+explanation just below the prompt. The owl reacts beside the verdict.
+Difficulty, group results and a source link stay below the choices when
+available. The TV shows the explanation in its reserved summary area once
+the question closes. It never shows a guest’s response time on a question.
 
 | Role | Phone / web | TV |
 | --- | ---: | ---: |
@@ -124,6 +127,10 @@ test guests. See [the full guide](../../README.md) for native hosting and deploy
   actions against the next snapshot. After five seconds away or a network change,
   the browser reconnects and restores the same seat. For shorter absences it checks
   the existing connection once. Healthy idle connections have no periodic polling.
+- The private `yourElapsedMs` field comes from the room snapshot and survives
+  reconnects. Show it in seconds with one decimal place. A pending or missed
+  answer has no time. A guest who missed the question sees the explanation
+  when the question closes.
 - After a question closes, each player gets a name tag under the answer they picked.
   The phone wraps full names and highlights the current player. The TV displays one
   row per answer and cycles the rows locally every 2.6 seconds if they overflow.
@@ -132,6 +139,6 @@ test guests. See [the full guide](../../README.md) for native hosting and deploy
 - `node scripts/e2e-soffquiz.mjs` uses installed Chrome to test two guests, a TV
   and a Cast receiver against the local Worker. The host uses the native HTTP contract.
   It also checks rejected web hosting, public metadata, voting, scoring, rematches,
-  moderation, idle traffic, category animation, model reuse and Cast shutdown.
-  Test panel power saving and speaker
-  volume on real hardware as well.
+  moderation, idle traffic, category animation, model reuse, response-time
+  privacy and Cast shutdown. Test panel power saving and speaker volume on
+  real hardware as well.

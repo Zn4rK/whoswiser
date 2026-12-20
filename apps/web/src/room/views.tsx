@@ -4,7 +4,7 @@ import { invitationQR } from "./qr";
 import { wordmark } from "../ui/brand";
 import { FeatureHeading } from "../ui/playroom";
 import { Owl, Piece } from "../ui/owl";
-import { arrowOutIcon, checkIcon, crossIcon, lockIcon, bulbIcon, svg } from "../ui/dom";
+import { arrowOutIcon, checkIcon, crossIcon, lockIcon, bulbIcon, stopwatchIcon, svg } from "../ui/dom";
 import { SubjectModel } from "../ui/topic-art";
 import { VoteSummary } from "./ballot";
 import { playTopicIntro, questionPhase, remainingTime } from "./topic-motion";
@@ -208,9 +208,36 @@ function Names({ room, choice, tv }: { room: RoomView; choice: number | null; tv
   </span>;
 }
 
+const secondsFormat = new Intl.NumberFormat("sv-SE", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+
+function AnswerNote({ room }: { room: RoomView }) {
+  const elapsed = room.choice === null ? undefined : room.yourElapsedMs;
+  const explanation = room.details?.explanation?.trim();
+  const note = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => {
+    // On a very short phone the player may have scrolled past the prompt to
+    // reach D. Reveal the start of the note once, without chasing room updates.
+    const element = note.current;
+    const main = element?.closest("main");
+    const root = main?.parentElement;
+    if (!element || !main || !root || !root.scrollTop || room.choice === null) return;
+    const offset = element.getBoundingClientRect().top - root.getBoundingClientRect().top;
+    const safeTop = parseFloat(getComputedStyle(main).paddingTop);
+    if (offset < safeTop) root.scrollTop += offset - safeTop;
+  }, [room.choice]);
+
+  if (elapsed === undefined && !explanation) return null;
+  return <div ref={note} className="sofa-answer-note">
+    {elapsed !== undefined && <p className="sofa-elapsed">
+      {stopwatchIcon}Din svarstid · {secondsFormat.format(elapsed / 1000)} s
+    </p>}
+    {explanation && <p className="sofa-explanation">{bulbIcon}<span>{explanation}</span></p>}
+  </div>;
+}
+
 function Facts({ room, tv }: { room: RoomView; tv: boolean }) {
-  if (!room.details) return null;
-  const { difficulty, source, explanation } = room.details;
+  const { difficulty, source } = room.details ?? {};
+  const explanation = tv ? room.details?.explanation?.trim() : undefined;
   const level = difficulty && { easy: "Lätt", medium: "Medel", hard: "Svår" }[difficulty];
   const right = room.players.filter(p => p.choice === room.correctChoice).length;
   const share = room.phase === "reveal" ? right + " av " + room.players.length + " svarade rätt" : null;
@@ -219,7 +246,7 @@ function Facts({ room, tv }: { room: RoomView; tv: boolean }) {
   return <aside className="sofa-fact">
     {explanation && <p>{bulbIcon}{explanation}</p>}
     {(level || share) && <div>
-      {!explanation && bulbIcon}
+      {!room.details?.explanation?.trim() && bulbIcon}
       {level && <strong>{level}</strong>}{share && <span>{share}</span>}
     </div>}
     {sourceLink && <a href={sourceLink.url} target="_blank" rel="noopener noreferrer">
@@ -302,6 +329,7 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer, run =
   const intro = !revealed && phase === "intro";
   const personal = !tv && !!room.you;
   const choice = personal ? room.choice : null;
+  const showDetails = revealed || choice !== null;
   const sending = personal && !revealed && choice === null && pendingAnswer !== null;
   const locked = revealed || phase !== "open" || choice !== null || sending;
   const verdict = personal ? playerVerdict(room) : null;
@@ -361,6 +389,7 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer, run =
       </header>
       <TopicHeading category={q.category} topic={q.topic} opens={start} />
       <h1 aria-hidden={intro}>{q.question}</h1>
+      {personal && showDetails && <AnswerNote room={room}/>}
     </div>
     <div className="sofa-options" aria-hidden={intro}>
       {q.options.map((option, i) => {
@@ -393,7 +422,7 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer, run =
         {streak > 0 && <span className="sofa-run" aria-hidden="true">{streak} i rad!</span>}
       </div>}
       {revealed && <Names room={room} tv={tv} choice={null} />}
-      {(revealed || personal) && <Facts room={room} tv={tv} />}
+      {showDetails && <Facts room={room} tv={tv} />}
       {(revealed || tv) && <div className="sofa-guests" aria-label="Poängställning">{leaders(room, 3).map(p =>
         <span key={p.name} style={p.name === room.you ? undefined : playerColor(p.name)} data-self={p.name === room.you}>
           <span className="score-name">{p.name}{p.name === room.you && " (du)"}</span>

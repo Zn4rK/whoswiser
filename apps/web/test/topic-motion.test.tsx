@@ -219,6 +219,48 @@ describe("Soffquiz topic intro", () => {
     expect(render(4000, { choice: 0, details: { ...details, explanation: "" } })).not.toContain('class="sofa-fact"');
   });
 
+  it("uses the saved personal time under the question, keeping facts and links in one place", () => {
+    const details = {
+      explanation: "En kort förklaring.", difficulty: "medium" as const,
+      source: { title: "Museet", url: "https://example.com/kalla" },
+    };
+    const answered = { choice: 0, yourAnswerCorrect: false, yourElapsedMs: 1432, details };
+    for (const html of [render(4000, answered), render(1, answered),
+      render(0, { ...answered, phase: "reveal", correctChoice: 2 })]) {
+      expect(html).toContain("Din svarstid · 1,4 s");
+      expect(html.match(/Din svarstid/g)).toHaveLength(1);
+      expect(html.match(/En kort förklaring/g)).toHaveLength(1);
+      expect(html.indexOf("Din svarstid")).toBeGreaterThan(html.indexOf("</h1>"));
+      expect(html.indexOf("Din svarstid")).toBeLessThan(html.indexOf(details.explanation));
+      expect(html.indexOf(details.explanation)).toBeLessThan(html.indexOf('class="sofa-options"'));
+      expect(html).toContain("Medel");
+      expect(html.match(/Källa · Museet/g)).toHaveLength(1);
+    }
+    expect(render(4000, answered)).not.toContain("svarade rätt");
+    expect(render(0, { ...answered, phase: "reveal", correctChoice: 2 })).toContain("0 av 1 svarade rätt");
+    expect(render(1000, { choice: 1, yourElapsedMs: 0 })).toContain("Din svarstid · 0,0 s");
+    expect(render(1000, { choice: 1, yourElapsedMs: 1450 })).toContain("Din svarstid · 1,5 s");
+    expect(render(1000, { choice: 1, details })).not.toContain("Din svarstid");
+  });
+
+  it("hides private feedback until a confirmed choice and never times a missed answer or the TV", () => {
+    const details = { explanation: "Förklaringen.", difficulty: "hard" as const, source: null };
+    const pending = { details, yourElapsedMs: 1532 };
+    for (const html of [render(4000, pending), render(4000, pending, 2), render(-1, pending),
+      render(4000, { ...pending, you: null, choice: 2 })]) {
+      expect(html).not.toMatch(/Din svarstid|Förklaringen|Svår|sofa-answer-note/);
+    }
+    const reveal = { ...pending, phase: "reveal" as const, correctChoice: 1 };
+    const missed = render(0, reveal);
+    expect(missed).toContain("Tiden är ute");
+    expect(missed).toContain('class="sofa-explanation"');
+    expect(missed).not.toContain("Din svarstid");
+    const tv = render(0, { ...reveal, you: null, choice: 2 });
+    expect(tv).not.toMatch(/Din svarstid|sofa-answer-note/);
+    expect(tv.match(/Förklaringen/g)).toHaveLength(1);
+    expect(tv.indexOf(details.explanation)).toBeGreaterThan(tv.indexOf('class="sofa-summary"'));
+  });
+
   it("only gives the player a verdict after the answer has been checked", () => {
     expect(render(5000, {}, 1)).not.toContain("data-correct");
     expect(render(5000, { choice: 1 })).not.toContain("data-correct");

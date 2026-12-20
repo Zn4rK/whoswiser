@@ -323,7 +323,7 @@ export const sofa = defineGlobalStyles({
     isolation: "isolate"
   },
   ".sofa-paper": {
-    gridArea: "2 / 1 / 4 / -1",
+    gridArea: "2 / 1 / 5 / -1",
     alignSelf: "stretch",
     backgroundColor: "var(--colors-butter)",
     backgroundImage: "linear-gradient(135deg, #fff8e1, #ffebb4)",
@@ -440,6 +440,26 @@ export const sofa = defineGlobalStyles({
     fontSize: "clamp(1.35em, 5.4vmin, 2em)",
     textWrap: "pretty"
   },
+  ".sofa-question h1:has(+ .sofa-answer-note)": { paddingBottom: space.item },
+  ".sofa-answer-note": {
+    gridArea: "4 / 2 / auto / -2",
+    display: "grid",
+    gap: space.tight,
+    minWidth: "0",
+    color: "#513440",
+    borderTop: "1px solid #77481230",
+    paddingBlock: `${space.item} ${space.inset}`,
+    fontSize: "max(15px, .92em)",
+    overflowWrap: "anywhere"
+  },
+  ".sofa-answer-note p": {
+    display: "flex", gap: ".45em", alignItems: "flex-start", textWrap: "pretty",
+  },
+  ".sofa-answer-note svg": { width: "1.25em", height: "1.25em", flex: "none", marginTop: ".05em" },
+  ".sofa-answer-note .sofa-elapsed": {
+    ...typography.action, alignItems: "center", fontVariantNumeric: "tabular-nums",
+  },
+  ".sofa-elapsed svg": { color: "var(--colors-accent)", marginTop: "0" },
   ".sofa-options": {
     display: "grid",
     width: "100%",
@@ -690,7 +710,7 @@ export const sofa = defineGlobalStyles({
     background: "white",
     gap: space.tight
   },
-  ".sofa .sofa-fact p": { maxWidth: "none", textWrap: "pretty", display: "flex", gap: ".55em" },
+  ".sofa .sofa-fact p": { minWidth: "0", maxWidth: "none", textWrap: "pretty", display: "flex", gap: ".55em" },
   ".sofa-fact :is(p,div) > svg": { width: "1.24em", height: "1.24em", flex: "none" },
   ".sofa-fact div": {
     display: "flex",
@@ -1112,6 +1132,7 @@ export const sofa = defineGlobalStyles({
   },
   "@media (max-width: 660px) and (max-height: 700px)": {
     ".sofa-stage, .sofa-options": { gap: space.tight },
+    ".sofa-answer-note": { gap: space.detail, paddingBlock: `${space.tight} ${space.item}` },
     ".sofa.phone .sofa-intro": { gap: space.item },
     ".sofa.phone .sofa-card": { padding: space.inset },
     ".sofa.phone .feature-heading": { gridTemplateColumns: "minmax(0, 1fr) 26%" },

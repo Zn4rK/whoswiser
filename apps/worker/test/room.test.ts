@@ -23,6 +23,12 @@ function checkVisibility(data: unknown) {
     if (view.you === null) expect(view.voting.mine).toBeNull();
     for (const index of view.players.keys()) expect(data).not.toHaveProperty(`players.${index}.vote`);
   }
+  if (view.choice == null || view.you == null) {
+    expect(data).not.toHaveProperty("yourElapsedMs");
+  } else {
+    expect(view.yourElapsedMs).toEqual(expect.any(Number));
+    expect(view.yourElapsedMs!).toBeLessThan(view.question!.timeLimitMs);
+  }
   const revealed = view.phase === "reveal";
   if (revealed || view.choice !== null) {
     expect(view.details).toBeDefined();
@@ -32,7 +38,8 @@ function checkVisibility(data: unknown) {
       expect(data).not.toHaveProperty("question." + key);
     }
   }
-  for (const player of view.players) {
+  for (const [index, player] of view.players.entries()) {
+    expect(data).not.toHaveProperty(`players.${index}.elapsedMs`);
     if (revealed) expect(player).toHaveProperty("choice");
     else expect(player).not.toHaveProperty("choice");
   }

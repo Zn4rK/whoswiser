@@ -13,6 +13,7 @@ export const bulbIcon = <svg viewBox="0 0 24 24" fill="none" strokeLinecap="roun
 </svg>;
 
 export const checkIcon = svg(<path d="m4 12 5.5 5.5L20 6.5"/>, 2.4);
+export const stopwatchIcon = svg(<><circle cx="12" cy="14" r="8"/><path d="M10 2h4m-2 0v4m6.8 1.2 1.4-1.4M12 14l3-3"/></>);
 export const lockIcon = svg(<><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></>);
 export const crossIcon = svg(<path d="m5.5 5.5 13 13m0-13-13 13"/>, 2.4);
 export const arrowUpIcon = svg(<path d="M12 20V4m-7 7 7-7 7 7"/>);
