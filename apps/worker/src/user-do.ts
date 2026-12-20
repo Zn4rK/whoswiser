@@ -170,10 +170,16 @@ export class UserDO extends SqliteDurableObject<Env> {
     return true;
   }
 
-  /** Everything needed to choose the player's next set, in one read. */
+  /** The category picker needs only set ids, even after thousands of questions. */
+  poolSets(): { played: string[]; started: string[] } {
+    const ids = (table: "pool_played" | "pool_started") =>
+      this.sql.exec<{ set_id: string }>(`SELECT set_id FROM ${table}`).toArray().map((row) => row.set_id);
+    return { played: ids("pool_played"), started: ids("pool_started") };
+  }
+
+  /** Choosing a new set also requires the player's question history. */
   poolState(): { played: string[]; started: string[]; seen: string[] } {
-    const ids = (table: string) => this.sql.exec<{ set_id: string }>(`SELECT set_id FROM ${table}`).toArray().map((row) => row.set_id);
-    return { played: ids("pool_played"), started: ids("pool_started"), seen: this.seen() };
+    return { ...this.poolSets(), seen: this.seen() };
   }
 
   /** The player's skill θ in a category; 0 until they have played it. */

@@ -1,6 +1,8 @@
+import { env } from "cloudflare:workers";
 import { describe, expect, it } from "vitest";
 import { findCategory, PoolOverviewSchema, PoolResultSchema, type AnswerResult, type PoolNext, type PoolOverview, type QuestionView } from "@whoswiser/shared";
 import { bankSv } from "@whoswiser/shared/bank";
+import { catalog } from "../src/catalog";
 import { Player } from "./client";
 
 /** Plays a whole set. `aim` decides per question whether to pick the right option (learned from a scout run). */
@@ -33,6 +35,7 @@ describe("pool mode over HTTP", () => {
     expect(alone.questions.map((q) => q.correctShare)).toEqual(marks);
 
     // Finished sets are not handed out again.
+    expect(await anna.call("GET", "/pool")).not.toHaveProperty("resumeMixed");
     const after = await anna.call<PoolNext>("POST", "/pool/next");
     expect(after.setsPlayed).toBe(1);
     expect(after.ticket?.setId).not.toBe(setId);
@@ -49,6 +52,27 @@ describe("pool mode over HTTP", () => {
     expect(later.percentile).not.toBeNull();
     expect(later.rank).toBeGreaterThanOrEqual(1);
     expect(later.rank).toBeLessThanOrEqual(3);
+  });
+
+  it("includes mixed progress in the picker without opening a question or offering quarantined sets", async () => {
+    const user = await Player.signUp("Eli");
+    const overview = async () => PoolOverviewSchema.parse(await user.call("GET", "/pool"));
+    expect((await overview()).resumeMixed).toBeUndefined();
+    const set = catalog.mixed.at(-2)!;
+    const path = `/pool/sets/${set.id}`;
+    await user.call("POST", path + "/reveal");
+    await user.call("POST", path + "/answer", { round: 0, index: 0, choice: 1 });
+    expect((await overview()).resumeMixed).toMatchObject({ setId: set.id, category: null, answered: 1 });
+    expect((await user.raw("POST", path + "/answer", { round: 0, index: 1, choice: 0 })).status).toBe(409);
+    const directory = env.DIRECTORY.get(env.DIRECTORY.idFromName("directory"));
+    const id = set.questionIds[1]!;
+    await directory.setQuarantined(id, true);
+    try {
+      expect((await overview()).resumeMixed).toBeUndefined();
+    } finally {
+      await directory.setQuarantined(id, false);
+    }
+    expect((await overview()).resumeMixed?.answered).toBe(1);
   });
 
   it("resumes a half-played set", async () => {
@@ -88,6 +112,7 @@ describe("pool mode over HTTP", () => {
     expect(first.category).toBe(category);
     await eva.call("POST", `/pool/sets/${setId}/answer`, { round: 0, index: 0, choice: 0 });
     // A begun set is handed out again until it is finished, in its own category only.
+    expect(await eva.call("GET", "/pool")).not.toHaveProperty("resumeMixed");
     expect((await eva.call<PoolNext>("POST", "/pool/next", { category })).ticket).toMatchObject({ setId, answered: 1 });
     expect((await eva.call<PoolNext>("POST", "/pool/next")).ticket?.category).toBeNull();
     await playSet(eva, setId, () => 0);

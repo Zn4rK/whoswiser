@@ -184,6 +184,8 @@ const PoolShelf = z.object({ setsTotal: z.number().int(), setsPlayed: z.number()
 /** What the "Mot alla" picker needs: how many sets there are and how many the player has finished. */
 export const PoolOverviewSchema = z.object({
   mixed: PoolShelf,
+  /** Existing playable mixed run only. Reading it never starts a question. */
+  resumeMixed: PoolTicketSchema.optional(),
   categories: z.array(PoolShelf.extend({ category: z.string() })),
 });
 export type PoolOverview = z.infer<typeof PoolOverviewSchema>;

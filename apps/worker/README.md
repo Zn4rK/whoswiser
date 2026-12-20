@@ -111,6 +111,11 @@ or messages. Use production metrics to determine actual charges.
 
 ## Opening a duel or pool question
 
+`GET /api/pool` returns the category counts and, when available, a `resumeMixed`
+ticket for a playable mixed set already in progress. Browsing does not read the
+player's seen-question history or start a timer. With no unfinished mixed set,
+only the player's object is needed for this overview.
+
 Send `open: true` in the body of `POST /api/duels/:id/category` or `POST /api/pool/next`
 to get the first playable `question` in the same response. Category picks and openings
 share one duel write. Pool openings read progress from the revealed slot. The ordinary

@@ -307,7 +307,25 @@ const poolProgress = async (env: Env, userId: string) => {
   return { played: new Set(state.played), started: new Set(state.started), seen: new Set(state.seen), blocked: new Set(quarantined) };
 };
 
-app.get("/pool", async (c) => c.json(poolOverview(catalog, (await poolProgress(c.env, c.var.userId)).played)));
+app.get("/pool", async (c) => {
+  const { userId } = c.var;
+  const state = await userStub(c.env, userId).poolSets();
+  const played = new Set(state.played);
+  const overview = poolOverview(catalog, played);
+  const pending = state.started.filter(id => !played.has(id) && catalog.byId.get(id)?.category === null);
+  if (pending.length) {
+    // Reuse the same quarantine and ordering rules as /pool/next. The player's
+    // seen-question history only breaks ties between sets they haven't begun.
+    const started = new Set(pending);
+    const blocked = new Set(await directoryStub(c.env).quarantined());
+    const { ticket } = planNextSet(catalog, null, { played, started, blocked }, () => 0);
+    if (ticket && started.has(ticket.setId)) {
+      const answered = await setStub(c.env, ticket.setId).progress(ticket.setId, userId);
+      if (answered < ticket.questionCount) overview.resumeMixed = { ...ticket, answered };
+    }
+  }
+  return c.json(overview);
+});
 
 /** The next set in a category, or of the mixed sets when the body names none. */
 app.post("/pool/next", async (c) => {
