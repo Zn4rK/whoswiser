@@ -10,7 +10,7 @@ private struct PlayCard {
     init(_ size: CGSize) {
         compact = size.height < 630
         inset = compact ? Space.item : Space.card
-        vertical = compact ? Space.row : Space.section
+        vertical = compact ? Space.row : Space.card
         width = max(1, size.width - Space.page * 2)
         content = CGSize(width: width - 2 * inset, height: size.height)
         inline = size.height < 400 && width > 460
@@ -126,7 +126,7 @@ struct PlayView: View {
                     let start = deadline.advanced(by: .milliseconds(-question.timeLimitMs))
                     TopicTimeline(start: start, started: started, previewed: previewed) { motion in
                         ScrollView {
-                            VStack(spacing: compact ? Space.item : Space.card) {
+                            VStack(spacing: compact ? Space.item : Space.section) {
                                 VStack(alignment: .leading, spacing: compact ? Space.compact : Space.item) {
                                     title.view(motion)
                                     Text(question.question)
@@ -200,14 +200,14 @@ struct PlayView: View {
                 if !result.timedOut { Text(seconds(result.elapsedMs)).font(.gameText(13)).monospacedDigit().lineLimit(1) }
             }.foregroundStyle(Color.ink).multilineTextAlignment(.center).minimumScaleFactor(0.78)
                 .frame(width: 72, height: 50)
-                .panel(result.correct ? .sea : result.timedOut ? .sun : .coral, radius: 18)
+                .panel(result.correct ? .sea : result.timedOut ? .sun : .coral, radius: Layout.buttonRadius)
                 .accessibilityElement(children: .combine).accessibilityIdentifier("verdict")
                 .pop(on: result.correct)
         } else if locked {
             Text(failedAnswer ? "Avbrott" : choice == nil ? "Tiden är ute" : "Svar valt")
                 .font(.gameLabel(15)).lineLimit(2).minimumScaleFactor(0.78)
                 .multilineTextAlignment(.center).foregroundStyle(Color.ink)
-                .frame(width: 72, height: 50).panel(.butter, radius: 18)
+                .frame(width: 72, height: 50).panel(.butter, radius: Layout.buttonRadius)
         } else {
             CountdownRing(deadline: deadline, limitMs: q.timeLimitMs)
         }

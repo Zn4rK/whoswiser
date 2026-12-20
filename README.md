@@ -27,9 +27,18 @@ from the app. Account deletion is available in Profile and [on the web](https://
 The custom vector lettering in `brand/wordmark.svg` is the source for every client. To refresh
 the shared iOS and Android resource, run
 `rsvg-convert -w 1850 brand/wordmark.svg -o brand/wordmark.png` from the repository root.
-The original owl, wordmark and three game mode icons live in `brand/`.
-The native projects include PNG icons directly. For the web, export each icon with
-`cwebp -q 91 brand/sofa.png -o brand/sofa.webp` and repeat for `duel` and `trophy`.
+The original owl, wordmark and five illustrated shortcuts live in `brand/`.
+Edit `duel.svg`, `trophy.svg`, `sofa.svg`, `friends.svg` and `code.svg` there and run
+`sh scripts/render-game-art.sh` to build the native PNGs and lossless WebP files.
+
+### Cards and icons
+
+Use the same rounded, two-tone illustration style for modes, shortcuts and categories.
+A typical outline is 2.45 units of berry ink (`#483267`) on a 64-unit grid.
+Cards have a 1.5-unit lavender edge (`#D9CFE8`) on white or a translucent
+`#40285F` edge on coloured paper. Use a radius of 24 for panels, 20 for
+actions and 16 for fields. Keep controls at least 44 points on iOS or 48 dp
+on Android. Prefer a single divider between related actions. Avoid drop shadows.
 
 ### Typography
 
@@ -173,9 +182,11 @@ that expose [Samsung AppCommon](https://developer.samsung.com/smarttv/develop/gu
 can also pause their in-app screensaver. A [Cast session's idle timeout](https://developers.google.com/cast/docs/reference/web_receiver/cast.framework.CastReceiverOptions)
 is separate from TV panel protection, which the TV firmware ultimately controls.
 
-During the lobby and game, a subtle wash of light moves behind the TV content.
-A silent 99 KiB video loops locally after a single download. A CSS gradient takes
-over if the receiver cannot play the video. The QR code and text stay still.
+During the lobby and game, soft pools of light orbit the edges of the TV.
+A silent 174 KiB video loops locally every 20 seconds after a single download.
+CSS keeps the light moving if playback is unsupported, paused or stalled.
+The QR code and text stay still. The native mirrored screens draw their own
+moving gradients locally without downloading the TV video.
 Reduced motion disables the lighting effect and skips the download.
 The backdrop and screen lock pause when the display is hidden, the game finishes
 or the room is idle for five minutes. Run `node scripts/make-tv-background.mjs`

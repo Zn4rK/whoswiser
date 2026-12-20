@@ -49,7 +49,7 @@ struct RoomBallot: View {
                                 countText = active ? "" : String(value)
                             } label: {
                                 Text("\(value)").font(.gameLabel(18)).frame(maxWidth: .infinity, minHeight: Layout.target)
-                                    .panel(active ? .sun : .white, radius: 15)
+                                    .panel(active ? .sun : .white, radius: Layout.fieldRadius)
                             }
                             .accessibilityValue(active ? "Valt" : "")
                             .accessibilityIdentifier("vote-count-\(value)")
@@ -129,7 +129,7 @@ struct RoomBallot: View {
                 if custom {
                     TextField("1–\(voting.maxCount)", text: $countText)
                         .keyboardType(.numberPad).focused($typing).multilineTextAlignment(.center)
-                        .font(.gameLabel(18)).frame(width: 92, height: 44).panel(.white, radius: 14)
+                        .font(.gameLabel(18)).frame(width: 92, height: 44).panel(.white, radius: Layout.fieldRadius)
                         .accessibilityIdentifier("vote-number")
                 } else {
                     Text("1–\(voting.maxCount)").font(.gameText(14)).foregroundStyle(Color.muted)
@@ -167,13 +167,8 @@ struct RoomBallot: View {
                     .multilineTextAlignment(.leading)
                     .frame(maxWidth: .infinity, alignment: .leading)
             }
-            .padding(Space.row).panel(active ? .mist : .white, radius: Layout.buttonRadius)
-            .overlay {
-                if active {
-                    RoundedRectangle(cornerRadius: Layout.buttonRadius, style: .continuous)
-                        .strokeBorder(Color.violet, lineWidth: 1.5)
-                }
-            }
+            .padding(Space.row)
+            .panel(active ? .mist : .white, radius: Layout.buttonRadius, edge: active ? .violet : nil)
         }
         .accessibilityLabel(category)
         .disabled(disabled).opacity(disabled ? 0.48 : 1)

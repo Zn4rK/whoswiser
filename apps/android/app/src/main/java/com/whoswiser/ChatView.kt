@@ -62,7 +62,7 @@ internal fun ColumnScope.ChatView(game: Game, social: Social, room: Conversation
             history == null -> if (room.problem == null) item { Copy("Hämtar chatt …") }
             history.messages.isEmpty() -> item {
                 Tile {
-                    GameArt(R.drawable.ic_friends, 56)
+                    GameArt(R.drawable.friends, 56)
                     Title("Säg hej till ${friend.name}!", 22)
                     Copy("Skriv ett meddelande eller utmana din vän på en duell.")
                 }
@@ -81,6 +81,7 @@ internal fun ColumnScope.ChatView(game: Game, social: Social, room: Conversation
     }
     if (aboveBottom) {
         FilledTonalButton(onClick = { scope.launch { list.scrollToItem(0) } },
+            border = faceBorder(Lilac),
             modifier = Modifier.align(Alignment.CenterHorizontally)) {
             Text(if (friend.unread > 0) "Nya meddelanden" else "Till senaste")
         }

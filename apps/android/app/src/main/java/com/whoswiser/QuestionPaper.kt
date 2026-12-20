@@ -23,9 +23,11 @@ import androidx.compose.ui.unit.*
 internal fun Modifier.questionPaper(category: String, intro: State<TopicIntro>, compact: Boolean = false): Modifier =
     drawWithCache {
         val tint = topicPaper(category)
-        val w = size.width
-        val h = size.height
-        val radius = minOf((if (compact) 18.dp else 26.dp).toPx(), h / 3, w / 4)
+        // Centre the stroke inside the available bounds, like a normal tile.
+        val line = EdgeWidth.toPx()
+        val w = (size.width - line).coerceAtLeast(0f)
+        val h = (size.height - line).coerceAtLeast(0f)
+        val radius = minOf((if (compact) ShapeSize.field else ShapeSize.panel).dp.toPx(), h / 3, w / 4)
         val fold = radius * 1.15f
         val sheet = Path().apply {
             moveTo(radius, 0f)
@@ -46,12 +48,14 @@ internal fun Modifier.questionPaper(category: String, intro: State<TopicIntro>, 
             lineTo(w, fold)
             close()
         }
-        val outline = Stroke(1.dp.toPx(), join = StrokeJoin.Round)
+        val outline = Stroke(line, join = StrokeJoin.Round)
         onDrawBehind {
             val opacity = intro.value.reveal()
-            drawPath(sheet, tint, alpha = opacity)
-            drawPath(corner, Ink, alpha = .105f * opacity)
-            drawPath(sheet, Ink, alpha = .075f * opacity, style = outline)
+            translate(line / 2f, line / 2f) {
+                drawPath(sheet, tint, alpha = opacity)
+                drawPath(corner, Ink, alpha = .105f * opacity)
+                drawPath(sheet, TintedEdge, alpha = opacity, style = outline)
+            }
         }
     }
 
@@ -145,5 +149,5 @@ internal fun Countdown(limit: Long, remaining: () -> Long) {
 @Composable
 internal fun Verdict(text: String, color: Color) {
     FitText(text, Modifier.widthIn(max = 90.dp).height(42.dp)
-        .surfaceFace(color, RoundedCornerShape(18.dp)).padding(horizontal = Space.tight, vertical = Space.micro), 16)
+        .surfaceFace(color, RoundedCornerShape(ShapeSize.action.dp)).padding(horizontal = Space.tight, vertical = Space.micro), 16)
 }

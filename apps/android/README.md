@@ -50,9 +50,9 @@ Kör den lokala utvecklingsservern med `npm run dev:worker`. För varje emulator
 
 Appen använder Familjen Grotesk. `QuizType` i `Typography.kt` anger vikt 400 för brödtext och chatt, 450 för svarsalternativ, 500 för etiketter och kategorier, 550 för frågor och 600 för ämnen, rubriker och knappar. På mobilen är frågan 22–24 sp och svaren 18 sp. I helskärm används samma roller med storlek anpassad för tv. Nunito används för välkomstrubriken på startskärmen, frågeräknarens aktuella nummer, klockan och stora resultat. Apple och Google har kvar sina egna knappstilar.
 
-Kort får en ljus kontur. I `Motion.kt` rör sig ugglan kort när vyn öppnas. Vanliga sidbyten flyttar innehållet högst 8 dp.
+Från 0.6.7 får kort och knappar en 1,5 dp bred kontur. Vita kort har en lavendelfärgad kant och färgade kort har en halvgenomskinlig lila kant. Spellägen, Vänner och Ange duellkod använder samma illustrationsstil som kategorierna. I `Motion.kt` rör sig ugglan kort när vyn öppnas. Vanliga sidbyten flyttar innehållet högst 8 dp.
 
-Alla skärmar har en enfärgad elfenbensvit bakgrund (`#FFF9EF`), violett accent (`#6540E8`) och mörk text (`#251941`). Statusfältet och navigeringsfältet använder mörka ikoner även när telefonen har mörkt tema. `QuestionPaper.kt` ritar frågekortets vikta hörn och kontur bakom rubriken så att ämnet kan röra sig fritt. Kategorierna växlar mellan persika, lavendel, mint och smörgult i ordningen från `questions/taxonomy.json`.
+Vid skärmspegling rör sig mjuka färgfält längs kanterna i en 20-sekundersslinga. De ritas på telefonen och stängs av när systemets animationer är avstängda. Vanliga vyer har en enfärgad elfenbensvit bakgrund (`#FFF9EF`), violett accent (`#6540E8`) och mörk text (`#251941`). Statusfältet och navigeringsfältet använder mörka ikoner även när telefonen har mörkt tema. `QuestionPaper.kt` ritar frågekortets vikta hörn och kontur bakom rubriken så att ämnet kan röra sig fritt. Kategorierna växlar mellan persika, lavendel, mint och smörgult i ordningen från `questions/taxonomy.json`.
 
 Duell, Mot alla och Soffquiz delar frågeräknare och klocka, även vid skärmspegling. **1 / 10** läses upp som ”Fråga 1 av 10”. Ringen visar hur mycket tid som återstår och siffran i mitten anger antal sekunder avrundat uppåt. När svaret visas ligger rubriken och svarsalternativen kvar på samma plats.
 

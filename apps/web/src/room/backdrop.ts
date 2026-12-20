@@ -15,10 +15,26 @@ export function tvBackdrop(root: HTMLElement) {
   let disposed = false;
   let url: string | undefined;
 
-  video.onplaying = () => { if (!video.paused) root.classList.add("sofa-playing"); };
+  // Some receivers stall without raising a media error. Keep the CSS lights
+  // running unless we have evidence that the video clock is advancing.
+  let stall = 0;
+  let lastTime = -1;
+  function fallback() {
+    window.clearTimeout(stall);
+    root.classList.remove("sofa-playing");
+  }
+  video.onwaiting = fallback;
+  video.ontimeupdate = () => {
+    if (disposed || !visible || reduced.matches || video.paused || video.error || video.currentTime === lastTime) return;
+    lastTime = video.currentTime;
+    video.hidden = false;
+    root.classList.add("sofa-playing");
+    window.clearTimeout(stall);
+    stall = window.setTimeout(fallback, 2200);
+  };
   video.onpause = video.onerror = () => {
     if (!video.paused && !video.error) return;
-    root.classList.remove("sofa-playing");
+    fallback();
     video.hidden = true;
   };
 
@@ -26,6 +42,7 @@ export function tvBackdrop(root: HTMLElement) {
     const moving = visible && !reduced.matches && !disposed;
     root.classList.toggle("sofa-lit", moving);
     if (!moving) {
+      fallback();
       video.pause();
       video.hidden = true;
       return;
@@ -46,7 +63,12 @@ export function tvBackdrop(root: HTMLElement) {
     }
     if (!url || disposed || !visible || reduced.matches) return;
     video.hidden = false;
-    try { await video.play(); } catch { if (video.paused) video.hidden = true; }
+    try { await video.play(); } catch {
+      if (video.paused) {
+        fallback();
+        video.hidden = true;
+      }
+    }
   }
 
   reduced.addEventListener?.("change", sync);

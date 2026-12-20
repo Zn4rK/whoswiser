@@ -7,8 +7,13 @@ export const base = defineGlobalStyles({
     "--body": "\"Familjen Grotesk Variable\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
     "--spring": "cubic-bezier(0.2, 1.4, 0.4, 1)",
     "--glide": "cubic-bezier(0.22, 1, 0.36, 1)",
+    "--stroke": "1.5px",
+    "--gutter": "var(--spacing-roomy)",
     "--safe-top": "max(var(--spacing-card), env(safe-area-inset-top))",
     "--safe-bottom": "max(var(--spacing-card), env(safe-area-inset-bottom))"
+  },
+  "@media (max-width: 360px)": {
+    ":root": { "--gutter": "var(--spacing-inset)" }
   },
   "*, *::before, *::after": {
     boxSizing: "border-box"
@@ -65,7 +70,6 @@ export const base = defineGlobalStyles({
     height: "100%",
     objectFit: "contain",
     display: "block",
-    filter: "drop-shadow(0 .3em .3em #2e167933)",
     "@media (prefers-reduced-motion: no-preference)": { animation: "hover-owl 4s ease-in-out infinite" }
   },
   ".owl i": {

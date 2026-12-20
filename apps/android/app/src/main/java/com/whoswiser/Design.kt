@@ -38,17 +38,20 @@ val Mint = Color(0xFF7AE9C2)
 val Coral = Color(0xFFFFAB9E)
 val Lilac = Color(0xFFEFEBFF)
 val Muted = Color(0xFF5E527D)
-val Edge = Color(0xFFE8E0EB)
+val Edge = Color(0xFFD9CFE8)
+internal val TintedEdge = Color(0x3340285F)
+internal val EdgeWidth = 1.5.dp
 val Good = Color(0xFF096045)
 val Ivory = Color(0xFFFFF9EF)
 val Apricot = Color(0xFFFFEAB3)
 val Lagoon = Color(0xFFABF1E1)
+val Lavender = Color(0xFFE9E2FF)
 val palette = listOf(Sun, Mint, Coral, Color(0xFFD5C2FF))
 
 /** Match screen gutters to section spacing. Tighten only inside related groups. */
 internal object Space {
     val screen = 24.dp
-    val section = 24.dp
+    val section = 16.dp
     val panel = 20.dp
     val group = 16.dp
     val item = 12.dp
@@ -62,9 +65,13 @@ internal object ShapeSize {
     const val field = 16
 }
 
-/** Color carries the hierarchy. Give white cards a single soft outline. */
+/** A single keyline for cards and controls. Tinted faces retain their own hue at the edge. */
+internal fun faceBorder(color: Color) = BorderStroke(
+    EdgeWidth, if (color == Color.White || color == Ivory || color == Lilac) Edge else TintedEdge,
+)
+
 internal fun Modifier.surfaceFace(color: Color, shape: Shape): Modifier =
-    clip(shape).background(color).then(if (color == Color.White) Modifier.border(1.dp, Edge, shape) else Modifier)
+    clip(shape).background(color).border(faceBorder(color), shape)
 
 @Composable
 internal fun GameArt(art: Int, size: Int, modifier: Modifier = Modifier) {
@@ -106,11 +113,7 @@ fun Tag(value: String, color: Color = Grape, background: Color = Lilac) {
 
 /** Animate a press without changing layout or shrinking the touch target. */
 @Composable
-fun Tile(
-    modifier: Modifier = Modifier, color: Color = Color.White, action: (() -> Unit)? = null,
-    enabled: Boolean = true, radius: Int = ShapeSize.panel, padding: Dp = Space.panel, content: @Composable ColumnScope.() -> Unit,
-) {
-    val shape = RoundedCornerShape(radius.dp)
+internal fun Modifier.tilePress(action: (() -> Unit)?, enabled: Boolean = true): Modifier {
     val source = remember { MutableInteractionSource() }
     val pressed by source.collectIsPressedAsState()
     val haptic = LocalHapticFeedback.current
@@ -123,11 +126,21 @@ fun Tile(
             haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
             action()
         }
-    Column(modifier.fillMaxWidth().then(touch).graphicsLayer {
+    return then(touch).graphicsLayer {
         scaleX = scale
         scaleY = scale
         alpha = if (enabled) 1f else .62f
-    }.surfaceFace(color, shape).padding(padding),
+    }
+}
+
+@Composable
+fun Tile(
+    modifier: Modifier = Modifier, color: Color = Color.White, action: (() -> Unit)? = null,
+    enabled: Boolean = true, radius: Int = ShapeSize.panel, padding: Dp = Space.panel,
+    horizontalPadding: Dp = padding, content: @Composable ColumnScope.() -> Unit,
+) {
+    Column(modifier.fillMaxWidth().tilePress(action, enabled)
+        .surfaceFace(color, RoundedCornerShape(radius.dp)).padding(horizontal = horizontalPadding, vertical = padding),
         verticalArrangement = Arrangement.spacedBy(Space.item), content = content)
 }
 
@@ -156,15 +169,15 @@ fun Header(label: String, back: () -> Unit, end: @Composable RowScope.() -> Unit
 }
 
 @Composable
-fun Avatar(name: String, color: Color = Sun) {
-    Box(Modifier.size(40.dp).surfaceFace(color, CircleShape), contentAlignment = Alignment.Center) {
-        Title(name.take(1).uppercase(), 19, style = QuizType.label)
+fun Avatar(name: String, color: Color = Sun, size: Int = 40) {
+    Box(Modifier.size(size.dp).background(color, CircleShape), contentAlignment = Alignment.Center) {
+        Title(name.take(1).uppercase(), size / 2, style = QuizType.label)
     }
 }
 
 @Composable
 internal fun AnswerBadge(index: Int, color: Color, mark: AnswerMark, size: Int = 36) {
-    Box(Modifier.size(size.dp).surfaceFace(color, CircleShape), contentAlignment = Alignment.Center) {
+    Box(Modifier.size(size.dp).background(color, CircleShape), contentAlignment = Alignment.Center) {
         when (mark) {
             AnswerMark.Right -> Icon(Icons.Rounded.Check, "Rätt", Modifier.size((size * .65f).dp), tint = Good)
             AnswerMark.Wrong -> Icon(Icons.Rounded.Close, "Fel", Modifier.size((size * .65f).dp), tint = Color(0xFFA02332))
@@ -181,7 +194,7 @@ fun Bar(value: Float, color: Color = Grape) {
     }
 }
 
-enum class Emblem { Spark, Bolt, TV }
+enum class Emblem { Spark, TV }
 
 @Composable
 fun Symbol(kind: Emblem, size: Int, color: Color, modifier: Modifier = Modifier) {
@@ -197,17 +210,13 @@ fun Symbol(kind: Emblem, size: Int, color: Color, modifier: Modifier = Modifier)
                     p.quadraticTo(18f, 22f, 0f, 20f)
                     p.quadraticTo(18f, 18f, 20f, 0f)
                 }
-                Emblem.Bolt -> {
-                    p.moveTo(22f, 2f); p.lineTo(6f, 23f); p.lineTo(18f, 23f)
-                    p.lineTo(15f, 38f); p.lineTo(34f, 15f); p.lineTo(21f, 15f)
-                }
                 Emblem.TV -> {
-                    drawRoundRect(color, Offset(3f, 10f), Size(34f, 23f), CornerRadius(5f), Stroke(3.2f))
+                    drawRoundRect(color, Offset(3f, 10f), Size(34f, 23f), CornerRadius(5f), Stroke(2.2f))
                     p.moveTo(13f, 3f); p.lineTo(20f, 10f); p.lineTo(27f, 3f)
-                    drawPath(p, color, style = Stroke(3.2f, cap = StrokeCap.Round))
+                    drawPath(p, color, style = Stroke(2.2f, cap = StrokeCap.Round))
                     drawCircle(color, 2.2f, Offset(13f, 20f))
                     drawCircle(color, 2.2f, Offset(27f, 20f))
-                    drawArc(color, 15f, 150f, false, Offset(16f, 19f), Size(8f, 7f), style = Stroke(2.5f))
+                    drawArc(color, 15f, 150f, false, Offset(16f, 19f), Size(8f, 7f), style = Stroke(2.2f))
                 }
             }
             if (kind != Emblem.TV) {

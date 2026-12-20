@@ -30,19 +30,22 @@ QR code. The receiver only gets a room code and a sound preference.
 ## Layout
 
 The website, guest screens and receiver share Panda tokens and component styles in
-`src/styles/theme.ts`. Import `space` for gaps and padding and `primaryAction` for
-the raised gold action. The four-point steps match the native layouts.
+`src/styles/theme.ts`. Use `space` for gaps and padding, `radius` for corners and
+`primaryAction` for gold buttons. The four-point steps match the native layouts.
+Panels use a 24 px radius, actions 20 px and fields 16 px. Give white and pale
+surfaces a soft 1.5 px `edge.light` border and use the translucent `edge.tint`
+on colored tiles. Keep shadows off the controls and illustrations.
 
 | Role | Phone / web | TV |
 | --- | ---: | ---: |
 | Detail | 4 px | 0.25 em |
 | Tight group | 8 px | 0.5 em |
 | Related items | 12 px | 0.75 em |
-| Control inset | 16 px | 1 em |
-| Card padding and section gaps | 20 px | 1.25 em |
+| Control inset and section gaps | 16 px | 1 em |
+| Card padding | 20 px | 1.25 em |
 | Roomy, block, wide | 24, 32, 40 px | 1.5, 2, 2.5 em |
 
-Phone gutters use at least 20 px and respect the device's safe area. On a
+Phone gutters use 24 px, or 16 px on screens up to 360 px wide, and respect the device's safe area. On a
 wide TV, leave 5% on each side and 4% above and below. Size controls and panels
 in em so long questions can shrink as a unit. The lobby fits the player list
 independently to keep the invitation still. The QR image includes five white
@@ -58,7 +61,7 @@ uses a 64 × 64 viewBox. Use the taxonomy ID for new artwork. The extra IDs
 `mixed` and `unknown` cover mixed quizzes and unrecognized labels.
 
 Keep the category name beside the decorative image. Size the image with
-`--subject-size` on its container. The landing list uses 48 px, while in-game
+`--subject-size` on its container. The landing list uses 40 px, while in-game
 images scale in em with the surrounding type and TV layout. The icon tests
 check the bundled artwork and mappings for current and older Swedish names.
 

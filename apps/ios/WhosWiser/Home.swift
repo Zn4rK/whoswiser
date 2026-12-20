@@ -35,7 +35,7 @@ struct WelcomeView: View {
                     }
                     .multilineTextAlignment(.center)
                     .padding(Space.card).padding(.vertical, Space.compact)
-                    .panel(radius: 28).arrive(delay: 0.06)
+                    .panel().arrive(delay: 0.06)
                     Spacer(minLength: 0)
                 }
                 .buttonStyle(Press())
@@ -92,57 +92,45 @@ struct HomeView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: Space.section) {
-                HStack {
+                HStack(spacing: Space.item) {
                     BrandTitle(size: 32)
-                    Spacer()
+                    Spacer(minLength: 0)
                     Button { game.path.append(.profile) } label: {
                         HStack(spacing: Space.compact) {
                             Text("Profil").font(.gameLabel(15))
                             Avatar(name: player.name, size: 36)
                         }.padding(.leading, Space.row).padding(.trailing, Space.detail)
-                            .padding(.vertical, Space.detail).panel(radius: 26).fixedSize()
+                            .padding(.vertical, Space.detail).panel(radius: Layout.target / 2).fixedSize()
                     }.accessibilityLabel("Din profil, \(player.name)").accessibilityIdentifier("profile")
                 }
 
-                Button { game.openFeature(.start) } label: {
-                    VStack(spacing: Space.row) {
-                        invitation
+                invitation
+                VStack(spacing: Space.item) {
+                    Button { game.openFeature(.start) } label: {
                         HStack(spacing: Space.item) {
-                            GameIcon.duel.art(54)
-                            VStack(alignment: .leading, spacing: 0) {
+                            GameIcon.duel.art(Layout.modeArt)
+                            VStack(alignment: .leading, spacing: Space.detail) {
                                 Text(game.busy && game.signedIn ? "Skapar duell …" : "Ny duell").font(.sectionHeading)
-                                Text(game.signedIn ? "Spela mot en vän" : "Kräver konto")
-                                    .font(.gameText(14))
+                                Text(game.signedIn ? "Spela mot en vän" : "Kräver konto").font(.gameCaption)
                             }
-                            Spacer()
-                            Image(systemName: game.signedIn ? "arrow.right" : "lock").font(.system(size: 19, weight: .semibold))
+                            Spacer(minLength: 0)
+                            RowIndicator(locked: !game.signedIn)
                         }
-                        .padding(.horizontal, Space.card)
-                        .frame(maxWidth: .infinity, minHeight: 80)
+                        .padding(.horizontal, Space.card).padding(.vertical, Space.row)
                         .panel(.sun)
-                    }
-                }.accessibilityIdentifier("challenge")
-
-                HStack(spacing: Space.row) {
-                    mode("Mot alla", "10 frågor", .trophy, .butter, .pool)
-                    mode("Soffquiz", "Spela på tv", .sofa, .lagoon, .host)
-                }.arrive(delay: 0.04)
-                FriendsEntry()
-                Button { game.openFeature(.join(game.pendingCode)) } label: {
+                    }.accessibilityIdentifier("challenge")
                     HStack(spacing: Space.item) {
-                        Image(systemName: "number").font(.system(size: 16, weight: .semibold)).foregroundStyle(Color.violet)
-                            .frame(width: 36, height: 36).background(Color.mist, in: Circle()).accessibilityHidden(true)
-                        Text("Ange duellkod").font(.gameLabel(18))
-                        Spacer()
-                        Image(systemName: game.signedIn ? "arrow.right" : "lock").font(.system(size: 17, weight: .semibold)).foregroundStyle(Color.violet)
-                    }.padding(.horizontal, Space.card).padding(.vertical, Space.item).panel(.white, radius: Layout.buttonRadius)
-                }.accessibilityIdentifier("enter-duel-code")
+                        mode("Mot alla", "10 frågor", .trophy, .butter, .pool)
+                        mode("Soffquiz", "Spela på tv", .sofa, .lagoon, .host)
+                    }.arrive(delay: 0.04)
+                }
+                shortcuts
                 if game.signedIn {
                     duelList
                 } else {
-                    Label("Logga in med Apple eller Google för att spela dueller och chatta med vänner.", systemImage: "person.crop.circle")
+                    Text("Logga in för att chatta och spela dueller.")
                         .font(.gameCaption).foregroundStyle(Color.muted)
-                        .padding(.horizontal, Space.compact)
+                        .multilineTextAlignment(.center).frame(maxWidth: .infinity)
                 }
             }
             .frame(maxWidth: Layout.pageLimit).padding(.horizontal, Space.page).padding(.vertical, Space.row)
@@ -159,6 +147,36 @@ struct HomeView: View {
                 try? await Task.sleep(for: .seconds(6))
             }
         }
+    }
+
+    private var shortcuts: some View {
+        let count = game.social?.snapshot?.badge ?? 0
+        return VStack(spacing: 0) {
+            Button { game.openFeature(.friends) } label: {
+                shortcut("Vänner", .friends, count: count)
+            }
+            .accessibilityIdentifier("friends")
+            .accessibilityValue(count == 0 ? "" : "\(count) nya")
+            Rectangle().fill(Color.outline).frame(height: 1)
+                .padding(.leading, Space.card + Layout.rowArt + Space.item).padding(.trailing, Space.card)
+                .accessibilityHidden(true)
+            Button { game.openFeature(.join(game.pendingCode)) } label: {
+                shortcut("Ange duellkod", .code)
+            }.accessibilityIdentifier("enter-duel-code")
+        }.panel()
+    }
+
+    private func shortcut(_ title: String, _ icon: GameIcon, count: Int = 0) -> some View {
+        HStack(spacing: Space.item) {
+            icon.art(Layout.rowArt)
+            Text(title).font(.gameLabel(18))
+            Spacer(minLength: 0)
+            UnreadBadge(count: count)
+            RowIndicator(locked: !game.signedIn)
+        }
+        .padding(.horizontal, Space.card).padding(.vertical, Space.item)
+        .contentShape(Rectangle())
+        .accessibilityHint(game.signedIn ? "" : "Kräver konto")
     }
 
     @ViewBuilder private var duelList: some View {
@@ -220,15 +238,15 @@ struct HomeView: View {
     private func mode(_ title: String, _ detail: String, _ icon: GameIcon, _ color: Color, _ screen: Screen) -> some View {
         Button { game.path.append(screen) } label: {
             VStack(alignment: .leading, spacing: Space.detail) {
-                HStack(spacing: 0) {
-                    icon.art(54)
+                HStack(alignment: .top, spacing: 0) {
+                    icon.art(Layout.modeArt)
                     Spacer(minLength: 2)
-                    Image(systemName: "arrow.up.right").font(.system(size: 16, weight: .semibold))
+                    RowIndicator()
                 }.padding(.bottom, Space.compact)
                 Text(title).font(.sectionHeading).lineLimit(1).minimumScaleFactor(0.82)
-                Text(detail).font(.gameCaption)
+                Text(detail).font(.gameCaption).lineLimit(1).minimumScaleFactor(0.82)
             }
-            .padding(.horizontal, Space.card).padding(.vertical, Space.row)
+            .padding(Space.row)
             .frame(maxWidth: .infinity, alignment: .leading).panel(color)
         }.accessibilityIdentifier(screen == .pool ? "pool" : "host")
     }
@@ -242,7 +260,7 @@ struct HomeView: View {
             }
             Spacer()
             Text(duel.score).font(.scoreNumber(22)).monospacedDigit()
-            Image(systemName: "chevron.right").font(.system(size: 14, weight: .medium))
+            RowIndicator()
         }.padding(Space.row).panel()
     }
 }
@@ -254,7 +272,7 @@ struct JoinView: View {
     init(code: String) { _code = State(initialValue: code) }
 
     var body: some View {
-        Page(title: "Gå med", icon: .duel) {
+        Page(title: "Gå med", icon: .code) {
             VStack(alignment: .leading, spacing: Space.compact) {
                 Text("Har du fått en inbjudan?").font(.pageHeading)
                 Text("Skriv in de fem tecknen eller klistra in länken från din vän.")

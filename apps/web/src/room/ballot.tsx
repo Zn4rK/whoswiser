@@ -64,7 +64,7 @@ export function Ballot({ voting, submit, close }: {
         <button type="button" key={name} onClick={() => toggle(name)} aria-label={name}
           aria-pressed={selected.has(name)} disabled={!selected.has(name) && selected.size === 3 && name !== MIXED_CATEGORY}>
           {subjectIcon(name)}{name}
-          {selected.has(name) && <span className="sofa-check">{checkIcon}</span>}
+          <span className="sofa-check" aria-hidden="true">{checkIcon}</span>
         </button>)}</div>
     </div>
     <div className="sofa-save">

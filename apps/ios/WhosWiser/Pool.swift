@@ -8,11 +8,6 @@ struct PoolView: View {
 
     var body: some View {
         Page(title: "Mot alla", icon: .trophy) {
-            VStack(alignment: .leading, spacing: Space.compact) {
-                Text("Vad kan du bäst?").font(.pageHeading)
-                Text("Svara på tio frågor och jämför dig med andra som fått samma frågor.")
-                    .font(.gameBody).foregroundStyle(Color.muted)
-            }
             shelf(nil, counts: pool?.mixed).accessibilityIdentifier("mixed")
             if failed {
                 Button { revision += 1 } label: {
@@ -21,8 +16,8 @@ struct PoolView: View {
                         .frame(maxWidth: .infinity, minHeight: Layout.target)
                 }
             }
-            VStack(alignment: .leading, spacing: Space.row) {
-                Text("Eller välj ett ämne").font(.sectionHeading)
+            VStack(alignment: .leading, spacing: Space.item) {
+                Text("Eller välj ett ämne").font(.sectionHeading).padding(.vertical, Space.detail)
                 let categories = CategoryArtwork.orderedCategories(including: pool?.categories.compactMap(\.category) ?? [])
                 ForEach(categories, id: \.self) { category in
                     shelf(category, counts: pool?.categories.first { $0.category == category })
@@ -46,32 +41,51 @@ struct PoolView: View {
     }
 
     private func shelf(_ category: String?, counts: Pool.Shelf?) -> some View {
-        let mixed = category == nil
         let unavailable = pool != nil && (counts?.setsTotal ?? 0) == 0
         let complete = counts.map { $0.setsTotal > 0 && $0.setsPlayed >= $0.setsTotal } ?? false
         return Button { game.startSet(category) } label: {
-            HStack(spacing: Space.row) {
-                CategoryIcon(category: category, size: mixed ? 42 : 40)
-                VStack(alignment: .leading, spacing: Space.detail) {
-                    Text(category ?? "Blandat").font(mixed ? .sectionHeading : .gameLabel(18)).foregroundStyle(Color.ink)
-                    if unavailable {
-                        Text("Inte tillgängligt just nu")
-                    } else if mixed, let ticket = pool?.resumeMixed, ticket.answered > 0 {
-                        Text("Fortsätt omgång \(ticket.number) • \(ticket.answered) av \(ticket.questionCount) svar")
-                            .lineLimit(1).minimumScaleFactor(0.75)
-                    } else if let item = counts {
-                        Text("\(item.setsPlayed) av \(item.setsTotal) omgångar klara")
-                            .lineLimit(1).minimumScaleFactor(0.8)
-                    } else {
-                        Text("10 frågor")
+            if let category {
+                HStack(spacing: Space.item) {
+                    CategoryIcon(category: category)
+                    Text(category).font(.gameLabel(18)).multilineTextAlignment(.leading)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                    // Reserve the same trailing space before and after the network response.
+                    Group {
+                        if unavailable {
+                            Text("–").accessibilityLabel("Inte tillgängligt just nu")
+                        } else if let counts {
+                            Text("\(counts.setsPlayed) / \(counts.setsTotal)").monospacedDigit()
+                                .accessibilityLabel("\(counts.setsPlayed) av \(counts.setsTotal) omgångar klara")
+                        } else { RowIndicator() }
                     }
-                }.font(.gameCaption).foregroundStyle(mixed ? Color.ink : .muted)
-                Spacer(minLength: 0)
-                Image(systemName: complete ? "checkmark" : "chevron.right")
-                    .font(.system(size: 15, weight: .semibold)).frame(width: 18).opacity(unavailable ? 0 : 1)
-            }.multilineTextAlignment(.leading)
-                .foregroundStyle(Color.ink)
-                .padding(mixed ? Space.card : Space.row).panel(mixed ? .sun : .white)
+                    .frame(width: 60, alignment: .trailing).lineLimit(1).minimumScaleFactor(0.8)
+                    .font(.gameLabel(14)).foregroundStyle(Color.muted)
+                }
+                .padding(.horizontal, Space.row).padding(.vertical, Space.item)
+                .panel(radius: Layout.buttonRadius)
+            } else {
+                HStack(spacing: Space.row) {
+                    CategoryIcon(category: nil, size: 48)
+                    VStack(alignment: .leading, spacing: Space.detail) {
+                        Text("Blandat").font(.heading(22))
+                        Text("10 frågor från olika kategorier").font(.gameText(16))
+                        Group {
+                            if unavailable {
+                                Text("Inte tillgängligt just nu")
+                            } else if let ticket = pool?.resumeMixed, ticket.answered > 0 {
+                                Text("Fortsätt omgång \(ticket.number) • \(ticket.answered) av \(ticket.questionCount) svar")
+                            } else if let counts {
+                                Text("\(counts.setsPlayed) av \(counts.setsTotal) omgångar klara")
+                            } else {
+                                Color.clear.frame(height: 18).accessibilityHidden(true)
+                            }
+                        }
+                        .font(.gameText(14)).lineLimit(1).minimumScaleFactor(0.75)
+                        .frame(minHeight: 18)
+                    }
+                    .multilineTextAlignment(.leading).frame(maxWidth: .infinity, alignment: .leading)
+                }.padding(Space.card).panel(.butter)
+            }
         }.disabled(unavailable || complete).opacity(unavailable ? 0.65 : 1)
     }
 }

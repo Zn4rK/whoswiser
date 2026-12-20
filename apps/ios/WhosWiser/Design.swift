@@ -9,14 +9,18 @@ enum Space {
     static let row: CGFloat = 16
     static let page: CGFloat = 24
     static let card: CGFloat = 20
-    static let section: CGFloat = 24
+    static let section: CGFloat = 16
     static let bottom: CGFloat = 32
 }
 
 enum Layout {
     static let target: CGFloat = 44
-    static let buttonRadius: CGFloat = 18
+    static let fieldRadius: CGFloat = 16
+    static let buttonRadius: CGFloat = 20
     static let cardRadius: CGFloat = 24
+    static let edge: CGFloat = 1.5
+    static let rowArt: CGFloat = 36
+    static let modeArt: CGFloat = 52
     static let pageLimit: CGFloat = 620
 }
 
@@ -31,28 +35,33 @@ extension Color {
     static let sea = Color(rgb: 0x7AE9C2)
     static let coral = Color(rgb: 0xFFAB9E)
     static let mist = Color(rgb: 0xEFEBFF)
-    static let muted = Color(rgb: 0x625980)
+    static let muted = Color(rgb: 0x5E527D)
     static let lagoon = Color(rgb: 0xABF1E1)
     static let peach = Color(rgb: 0xFFE5D4)
     static let lavender = Color(rgb: 0xE9E2FF)
     static let mintPaper = Color(rgb: 0xD4F5E9)
-    static let butter = Color(rgb: 0xFFEEBB)
+    static let butter = Color(rgb: 0xFFEAB3)
+    static let butterPaper = Color(rgb: 0xFFEEBB)
 
-    static let outline = ink.opacity(0.11)
+    static let outline = Color(rgb: 0xD9CFE8)
+    static let tintedOutline = Color(rgb: 0x40285F).opacity(0.20)
+
+    var panelOutline: Color {
+        self == .white || self == .mist || self == .paper ? .outline : .tintedOutline
+    }
 }
 
 extension View {
-    func panel(_ color: Color = .white, radius: CGFloat = Layout.cardRadius) -> some View {
+    func panel(_ color: Color = .white, radius: CGFloat = Layout.cardRadius, edge: Color? = nil) -> some View {
         let shape = RoundedRectangle(cornerRadius: radius, style: .continuous)
         return background(color, in: shape)
-            .overlay(shape.strokeBorder(Color.outline, lineWidth: 1).allowsHitTesting(false))
+            .overlay(shape.strokeBorder(edge ?? color.panelOutline, lineWidth: Layout.edge).allowsHitTesting(false))
             .contentShape(shape)
     }
 
     func field() -> some View {
         font(.gameText(18)).padding(Space.row)
-            .background(Color.paper, in: RoundedRectangle(cornerRadius: 18))
-            .overlay(RoundedRectangle(cornerRadius: 18).strokeBorder(Color.violet.opacity(0.24), lineWidth: 1.5))
+            .panel(.paper, radius: Layout.fieldRadius)
     }
 }
 
@@ -67,6 +76,8 @@ enum Artwork {
     static let duel = image("duel")
     static let sofa = image("sofa")
     static let trophy = image("trophy")
+    static let friends = image("friends")
+    static let code = image("code")
 }
 
 // The four-point star on the top card of the question counter.
@@ -83,11 +94,15 @@ private struct FoldedPaper: View {
     let corner: CGFloat
 
     var body: some View {
-        let shade = [Color.peach, .lavender, .mintPaper, .butter][CategoryArtwork.paperIndex(for: category)]
+        let shade = [Color.peach, .lavender, .mintPaper, .butterPaper][CategoryArtwork.paperIndex(for: category)]
         Canvas { context, size in
-            let w = size.width, h = size.height
+            // Inset the path by half a stroke so the rounded edges stay the same
+            // width as the answer panels and the fold never clips the outline.
+            let inset = Layout.edge / 2
+            context.translateBy(x: inset, y: inset)
+            let w = size.width - Layout.edge, h = size.height - Layout.edge
             let c = min(corner, w / 4, h / 3)
-            let r = c * 0.86
+            let r = max(0, min(c * 0.86, Layout.cardRadius) - inset)
             var sheet = Path()
             sheet.move(to: CGPoint(x: r, y: 0))
             sheet.addLine(to: CGPoint(x: w - c, y: 0))
@@ -106,8 +121,7 @@ private struct FoldedPaper: View {
             flap.addQuadCurve(to: CGPoint(x: w - c * 0.58, y: c), control: CGPoint(x: w - c, y: c))
             flap.addLine(to: CGPoint(x: w, y: c))
             context.fill(flap, with: .color(Color.ink.opacity(0.105)))
-            context.stroke(flap, with: .color(Color.ink.opacity(0.06)), lineWidth: 1)
-            context.stroke(sheet, with: .color(Color.ink.opacity(0.10)), lineWidth: 1.5)
+            context.stroke(sheet, with: .color(.tintedOutline), style: StrokeStyle(lineWidth: Layout.edge, lineJoin: .round))
         }.accessibilityHidden(true)
     }
 }
@@ -192,13 +206,15 @@ struct RoomTime: View {
 }
 
 enum GameIcon {
-    case duel, sofa, trophy
+    case duel, sofa, trophy, friends, code
 
     private var image: UIImage? {
         switch self {
         case .duel: Artwork.duel
         case .sofa: Artwork.sofa
         case .trophy: Artwork.trophy
+        case .friends: Artwork.friends
+        case .code: Artwork.code
         }
     }
 
@@ -208,6 +224,19 @@ enum GameIcon {
                 .frame(width: size, height: size)
                 .accessibilityHidden(true)
         }
+    }
+}
+
+/// One indicator for tappable rows. The title and hint carry the meaning for VoiceOver.
+struct RowIndicator: View {
+    var locked = false
+
+    var body: some View {
+        Image(systemName: locked ? "lock" : "arrow.right")
+            .font(.system(size: 18, weight: .semibold))
+            .foregroundStyle(Color.ink)
+            .frame(width: 20, height: 20)
+            .accessibilityHidden(true)
     }
 }
 
@@ -460,7 +489,7 @@ struct MarkView: View {
 /// Render the shared vector artwork in its original colors at every screen size.
 struct CategoryIcon: View {
     let category: String?
-    var size: CGFloat = 40
+    var size: CGFloat = Layout.rowArt
 
     var body: some View {
         Image(CategoryArtwork.name(for: category))

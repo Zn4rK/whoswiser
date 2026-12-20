@@ -266,13 +266,9 @@ struct AccountGate: View {
     @Environment(Game.self) private var game
 
     var body: some View {
-        Page(title: intent == .friends ? "Vänner" : "Duell", icon: intent == .friends ? nil : .duel) {
+        Page(title: intent == .friends ? "Vänner" : "Duell") {
             VStack(spacing: Space.row) {
-                if intent == .friends {
-                    Image(systemName: "person.2.fill").font(.system(size: 36, weight: .semibold))
-                        .foregroundStyle(Color.violet).frame(width: 88, height: 88)
-                        .background(Color.mist, in: Circle()).accessibilityHidden(true).arrive()
-                } else { GameIcon.duel.art(88).arrive() }
+                (intent == .friends ? GameIcon.friends : .duel).art(88).arrive()
                 Text(intent == .friends ? "Vänner kräver konto" : "Dueller kräver konto").font(.heading(24))
                 Text(intent == .friends ? "Logga in för att lägga till vänner, chatta och utmana varandra." :
                         "Logga in för att utmana vänner och fortsätta spela på en annan enhet.")

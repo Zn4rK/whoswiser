@@ -6,6 +6,7 @@ import android.os.SystemClock
 import androidx.compose.animation.core.*
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -173,7 +174,8 @@ private fun ReportDialog(close: () -> Unit, send: (String, String) -> Unit) {
                     Copy(text, Ink)
                 }
             }
-            OutlinedTextField(note, { if (it.length <= 280) note = it }, label = { Text("Kommentar (valfritt)") }, maxLines = 4)
+            OutlinedTextField(note, { if (it.length <= 280) note = it }, label = { Text("Kommentar (valfritt)") },
+                shape = RoundedCornerShape(ShapeSize.field.dp), maxLines = 4)
         }
     }, confirmButton = { TextButton({ send(selected, note) }) { Text("Skicka") } },
         dismissButton = { TextButton(close) { Text("Avbryt") } })

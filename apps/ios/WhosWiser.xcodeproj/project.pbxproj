@@ -22,6 +22,8 @@
 		52194543FEC52EED1BC77941 /* sofa.png in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269281 /* sofa.png */; };
 		52194543FEC52EED1BC77942 /* trophy.png in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269282 /* trophy.png */; };
 		52194543FEC52EED1BC77943 /* duel.png in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269283 /* duel.png */; };
+		52194543FEC52EED1BC7794C /* friends.png in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F5626928C /* friends.png */; };
+		52194543FEC52EED1BC7794D /* code.png in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F5626928D /* code.png */; };
 		52194543FEC52EED1BC77944 /* google.png in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269284 /* google.png */; };
 		52194543FEC52EED1BC77945 /* google_sans.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269285 /* google_sans.ttf */; };
 		52194543FEC52EED1BC77949 /* familjen_grotesk.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269289 /* familjen_grotesk.ttf */; };
@@ -88,6 +90,8 @@
 		8EDF4873850F476F56269281 /* sofa.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = sofa.png; path = ../../brand/sofa.png; sourceTree = "<group>"; };
 		8EDF4873850F476F56269282 /* trophy.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = trophy.png; path = ../../brand/trophy.png; sourceTree = "<group>"; };
 		8EDF4873850F476F56269283 /* duel.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = duel.png; path = ../../brand/duel.png; sourceTree = "<group>"; };
+		8EDF4873850F476F5626928C /* friends.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = friends.png; path = ../../brand/friends.png; sourceTree = "<group>"; };
+		8EDF4873850F476F5626928D /* code.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = code.png; path = ../../brand/code.png; sourceTree = "<group>"; };
 		8EDF4873850F476F56269284 /* google.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = google.png; path = ../../brand/google.png; sourceTree = "<group>"; };
 		8EDF4873850F476F56269285 /* google_sans.ttf */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file; name = google_sans.ttf; path = ../../brand/google_sans.ttf; sourceTree = "<group>"; };
 		8EDF4873850F476F56269289 /* familjen_grotesk.ttf */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file; name = familjen_grotesk.ttf; path = ../../brand/familjen_grotesk.ttf; sourceTree = "<group>"; };
@@ -158,6 +162,8 @@
 				8EDF4873850F476F56269281 /* sofa.png */,
 				8EDF4873850F476F56269282 /* trophy.png */,
 				8EDF4873850F476F56269283 /* duel.png */,
+				8EDF4873850F476F5626928C /* friends.png */,
+				8EDF4873850F476F5626928D /* code.png */,
 				8EDF4873850F476F56269284 /* google.png */,
 				8EDF4873850F476F56269285 /* google_sans.ttf */,
 				8EDF4873850F476F56269289 /* familjen_grotesk.ttf */,
@@ -317,6 +323,8 @@
 				52194543FEC52EED1BC77941 /* sofa.png in Resources */,
 				52194543FEC52EED1BC77942 /* trophy.png in Resources */,
 				52194543FEC52EED1BC77943 /* duel.png in Resources */,
+				52194543FEC52EED1BC7794C /* friends.png in Resources */,
+				52194543FEC52EED1BC7794D /* code.png in Resources */,
 				52194543FEC52EED1BC77944 /* google.png in Resources */,
 				52194543FEC52EED1BC77945 /* google_sans.ttf in Resources */,
 				52194543FEC52EED1BC77949 /* familjen_grotesk.ttf in Resources */,
@@ -407,7 +415,7 @@
 			buildSettings = {
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 20;
+				CURRENT_PROJECT_VERSION = 21;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -415,7 +423,7 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.6.6;
+				MARKETING_VERSION = 0.6.7;
 				PRODUCT_BUNDLE_IDENTIFIER = com.whoswiser.app.uitests;
 				SDKROOT = iphoneos;
 				SWIFT_VERSION = 5.0;
@@ -432,7 +440,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 20;
+				CURRENT_PROJECT_VERSION = 21;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = WhosWiser/Info.plist;
@@ -441,7 +449,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.6.6;
+				MARKETING_VERSION = 0.6.7;
 				PRODUCT_BUNDLE_IDENTIFIER = com.whoswiser.app;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -456,7 +464,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 20;
+				CURRENT_PROJECT_VERSION = 21;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = WhosWiser/Info.plist;
@@ -465,7 +473,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.6.6;
+				MARKETING_VERSION = 0.6.7;
 				PRODUCT_BUNDLE_IDENTIFIER = com.whoswiser.app;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -592,7 +600,7 @@
 			buildSettings = {
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 20;
+				CURRENT_PROJECT_VERSION = 21;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -600,7 +608,7 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.6.6;
+				MARKETING_VERSION = 0.6.7;
 				PRODUCT_BUNDLE_IDENTIFIER = com.whoswiser.app.uitests;
 				SDKROOT = iphoneos;
 				SWIFT_VERSION = 5.0;

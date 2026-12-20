@@ -1,5 +1,38 @@
 import SwiftUI
 
+/// Only the mirrored screen moves. This timeline is independent of the room
+/// and the question clock, so a new snapshot cannot restart it or move the QR.
+private struct MirroredBackdrop: View {
+    @Environment(\.accessibilityReduceMotion) private var reduced
+    @Environment(\.scenePhase) private var phase
+
+    var body: some View {
+        Color.paper.overlay {
+            if !reduced && phase == .active {
+                TimelineView(.animation(minimumInterval: 1.0 / 24)) { frame in
+                    let seconds = frame.date.timeIntervalSinceReferenceDate.truncatingRemainder(dividingBy: 20)
+                    let t = CGFloat(seconds) * .pi / 10
+                    Canvas { context, size in
+                        let bounds = Path(CGRect(origin: .zero, size: size))
+                        let radius = max(size.width, size.height) * 0.50
+                        func glow(_ rgb: Int, _ x: CGFloat, _ y: CGFloat) {
+                            let color = Color(rgb: rgb)
+                            let center = CGPoint(x: x * size.width, y: y * size.height)
+                            context.fill(bounds, with: .radialGradient(
+                                Gradient(colors: [color.opacity(0.90), color.opacity(0)]),
+                                center: center, startRadius: 0, endRadius: radius))
+                        }
+                        glow(0xD5C9FF, 0.05 + 0.08 * sin(t), 0.46 - 0.43 * cos(t))
+                        glow(0xB6EFE5, 0.95 - 0.08 * sin(t), 0.46 + 0.43 * cos(t))
+                        glow(0xFFE1A8, 0.50 + 0.45 * cos(t), 0.98 + 0.05 * sin(t))
+                    }
+                }
+            }
+        }
+        .ignoresSafeArea().allowsHitTesting(false).accessibilityHidden(true)
+    }
+}
+
 /// A second layout of the host's live room. No independent session or network requests.
 struct SofaScreen: View {
     let room: Room
@@ -39,7 +72,7 @@ struct SofaScreen: View {
             .buttonStyle(Press())
             .frame(width: geo.size.width, height: geo.size.height)
         }
-        .background(Color.paper.ignoresSafeArea())
+        .background { MirroredBackdrop() }
         .onChange(of: scenePhase, initial: true) { _, phase in
             if phase == .active {
                 if previousIdleSetting == nil { previousIdleSetting = UIApplication.shared.isIdleTimerDisabled }

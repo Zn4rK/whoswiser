@@ -20,7 +20,7 @@ import kotlinx.coroutines.delay
 
 private val pillGap = 6.dp
 private val nameStyle = QuizType.label.copy(fontSize = 14.sp, lineHeight = 1.2.em)
-private fun pillColor(onColor: Boolean) = if (onColor) Color(0xFFFFFEFC) else Color(0xFFEEE8FF)
+private fun pillColor(onColor: Boolean) = if (onColor) Color.White else Lilac
 
 /** The phone scrolls, so allow every name and the user's chosen font size to wrap freely. */
 @OptIn(ExperimentalLayoutApi::class)

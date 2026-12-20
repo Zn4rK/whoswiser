@@ -52,7 +52,7 @@ fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
         }
     }
 
-    BoxWithConstraints(Modifier.fillMaxSize().safeDrawingPadding()
+    BoxWithConstraints(Modifier.fillMaxSize().mirrorLight().safeDrawingPadding()
         .padding(horizontal = Space.screen, vertical = Space.tight)) {
         val wide = maxWidth > maxHeight
         val big = maxWidth > 900.dp && maxHeight > 500.dp
@@ -121,6 +121,7 @@ fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
                                 FitText(leaders, Modifier.weight(1f), 19, Ink, TextAlign.Start, style = QuizType.metadata)
                             }
                             FilledTonalButton(onClick = { showAnswers = !showAnswers },
+                                border = faceBorder(Lilac),
                                 modifier = if (wide && cancelInHeader) Modifier.width(137.dp) else Modifier.weight(1f),
                                 contentPadding = PaddingValues(horizontal = Space.tight)) {
                                 FitText(if (showAnswers) "Visa frågan" else "Allas svar",
@@ -148,6 +149,7 @@ fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
 @Composable
 private fun StageButton(text: String, enabled: Boolean, modifier: Modifier = Modifier.width(180.dp), action: () -> Unit) {
     Button(onClick = action, enabled = enabled, modifier = modifier.height(48.dp),
+        border = faceBorder(if (enabled) Sun else Lilac),
         contentPadding = PaddingValues(horizontal = Space.tight),
         colors = ButtonDefaults.buttonColors(containerColor = Sun, disabledContainerColor = Lilac)) {
         FitText(text, Modifier.fillMaxWidth().heightIn(max = 40.dp), 18, style = QuizType.action)
@@ -189,7 +191,7 @@ private fun Party(room: Room, guest: String, wide: Boolean) {
     }
     val invite: @Composable (Modifier) -> Unit = { modifier ->
         val shape = RoundedCornerShape(ShapeSize.panel.dp)
-        BoxWithConstraints(modifier.surfaceFace(Color.White, shape).padding(Space.panel)) {
+        BoxWithConstraints(modifier.surfaceFace(Lavender, shape).padding(Space.panel)) {
             val showInstruction = maxHeight >= 212.dp
             val showCode = maxHeight >= 276.dp
             Column(Modifier.fillMaxSize(), horizontalAlignment = Alignment.CenterHorizontally,

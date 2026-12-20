@@ -57,7 +57,7 @@ internal fun SocialScreen(game: Game, social: Social, page: Screen) {
     val friend = room?.let { board?.friend(it.id) }
     val uri = LocalUriHandler.current
     Column(Modifier.widthIn(max = 570.dp).fillMaxSize().arrive()
-        .padding(horizontal = Space.panel, vertical = Space.item),
+        .padding(horizontal = Space.screen, vertical = Space.item),
         verticalArrangement = Arrangement.spacedBy(Space.item)) {
         if (page is Screen.Chat && friend != null) {
             Header(friend.name, game::back) { PlayerMenu(social, friend) }
@@ -69,7 +69,7 @@ internal fun SocialScreen(game: Game, social: Social, page: Screen) {
         val error = social.syncError
         val notice = social.notice
         if (error != null || social.offline || notice != null) {
-            Row(Modifier.fillMaxWidth().surfaceFace(if (notice != null) Lilac else Apricot, RoundedCornerShape(18.dp))
+            Row(Modifier.fillMaxWidth().surfaceFace(if (notice != null) Lilac else Apricot, RoundedCornerShape(ShapeSize.action.dp))
                 .padding(start = Space.group, end = Space.micro), verticalAlignment = Alignment.CenterVertically) {
                 Copy(notice ?: error ?: "Återansluter till Vänner …", Ink, size = 14,
                     modifier = Modifier.weight(1f).semantics { liveRegion = LiveRegionMode.Polite })
@@ -112,7 +112,7 @@ private fun ColumnScope.FriendList(game: Game, social: Social, board: Friends) {
             item("empty") {
                 Column(Modifier.fillMaxWidth().padding(Space.group), horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.spacedBy(Space.tight)) {
-                    GameArt(R.drawable.ic_friends, 72)
+                    GameArt(R.drawable.friends, 72)
                     Title("Vem vill du utmana?", 22, centered = true)
                     Copy("Dela din kod med en kompis. När ni är vänner kan ni chatta och spela dueller.", centered = true)
                 }
@@ -133,7 +133,7 @@ private fun ColumnScope.FriendList(game: Game, social: Social, board: Friends) {
 private fun Agreement(social: Social) {
     val uri = LocalUriHandler.current
     Tile {
-        GameArt(R.drawable.ic_friends, 64)
+        GameArt(R.drawable.friends, 64)
         Title("Spela med vänner", 26)
         Copy("Godkänn spelreglerna för att dela din vänkod, bli hittad av vänner och börja chatta.")
         Copy("Trakasserier, hot, sexuellt innehåll, spam och delning av privata uppgifter är inte tillåtna.", Ink)
@@ -157,7 +157,7 @@ private fun FriendCodes(social: Social, code: String) {
     Tile {
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-            GameArt(R.drawable.ic_friends, 48)
+            GameArt(R.drawable.friends, 48)
             Column(Modifier.weight(1f)) {
                 Copy("Din vänkod", size = 14)
                 Text(code.chunked(4).joinToString(" "), color = Ink, style = QuizType.code)
@@ -165,10 +165,12 @@ private fun FriendCodes(social: Social, code: String) {
         }
         Row(horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
             FilledTonalButton(onClick = { clipboard.setText(AnnotatedString(code)); copied = true },
+                border = faceBorder(Lilac),
                 modifier = Modifier.weight(1f), contentPadding = PaddingValues(horizontal = Space.tight)) {
                 Text(if (copied) "Kopierad" else "Kopiera")
             }
             FilledTonalButton(onClick = { context.share("Lägg till mig i Who’s Wiser! Min vänkod är $code") },
+                border = faceBorder(Lilac),
                 modifier = Modifier.weight(1f), contentPadding = PaddingValues(horizontal = Space.tight)) {
                 Icon(Icons.Rounded.Share, null, Modifier.size(18.dp))
                 Spacer(Modifier.width(Space.tight))

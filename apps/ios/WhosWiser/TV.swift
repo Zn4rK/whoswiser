@@ -165,7 +165,7 @@ struct HostView: View {
                         if let voting = room.voting { ballotSummary(room, voting) }
                     } else if room.phase == .finished {
                         HStack(spacing: Space.compact) {
-                            GameIcon.trophy.art(54)
+                            GameIcon.trophy.art(Layout.modeArt)
                             Text("Slutresultat").font(.pageHeading)
                         }
                         Button { returnToLobby(room, action: .rematch) } label: { ActionLabel("Spela igen", "arrow.clockwise", .sun) }
@@ -207,7 +207,7 @@ struct HostView: View {
                 .id(clock.start)
             }
         }
-        .padding(.horizontal, Space.card).frame(maxWidth: Layout.pageLimit)
+        .padding(.horizontal, Space.page).frame(maxWidth: Layout.pageLimit)
         .frame(maxWidth: .infinity).foregroundStyle(Color.ink).buttonStyle(Press())
         .background(Color.paper.ignoresSafeArea())
     }
@@ -250,7 +250,37 @@ struct HostView: View {
             }
             if cast.state != .idle { connectedTV }
             if room.phase == .lobby {
-                VStack(spacing: Space.item) {
+                VStack(alignment: .leading, spacing: Space.compact) {
+                    if !Settings.castID.isEmpty && cast.state == .idle {
+                        Button {
+                            cast.error = nil
+                            Cast.chooseTV()
+                        } label: { ActionLabel("Välj tv med Google Cast", "tv", .lagoon) }
+                    }
+                    HStack(spacing: Space.compact) {
+                        Button { presenting = true } label: {
+                            Label("Visa i helskärm", systemImage: "arrow.up.left.and.arrow.down.right")
+                                .font(.gameLabel(17)).frame(maxWidth: .infinity, minHeight: Layout.target)
+                                .foregroundStyle(Color.violet)
+                                .contentShape(Rectangle())
+                        }.accessibilityIdentifier("present-room")
+                        Button { showInstructions.toggle() } label: {
+                            Image(systemName: showInstructions ? "info.circle.fill" : "info.circle")
+                                .font(.system(size: 19, weight: .medium)).foregroundStyle(Color.violet)
+                                .frame(width: Layout.target, height: Layout.target).contentShape(Rectangle())
+                        }
+                        .accessibilityLabel("Spegla med AirPlay eller HDMI")
+                        .accessibilityValue(showInstructions ? "Visas" : "Dold")
+                    }
+                    if showInstructions {
+                        VStack(alignment: .leading, spacing: Space.compact) {
+                            Text("Spegla med AirPlay eller HDMI").font(.gameLabel(16))
+                            Text("1. Anslut telefonen och en tv med AirPlay till samma wifi.")
+                            Text("2. Öppna Kontrollcenter. Tryck på Skärmdubblering och välj din tv.")
+                            Text("3. Välj Visa i helskärm här och vrid telefonen på sidan.")
+                            Text("Du kan också ansluta med en HDMI-adapter. AirPlay kräver en kompatibel tv eller Apple TV.")
+                        }.font(.gameCaption).padding(Space.row).panel()
+                    }
                     HStack {
                         VStack(alignment: .leading, spacing: Space.detail) {
                             Text("Jag spelar också").font(.gameLabel(18))
@@ -270,28 +300,6 @@ struct HostView: View {
                         Toggle("Jag spelar också", isOn: Binding(get: { room.you != nil }, set: { participate($0, in: room) }))
                             .labelsHidden().tint(.violet).accessibilityIdentifier("room-participate")
                     }.disabled(game.busy || pendingIndex != nil)
-                    if !Settings.castID.isEmpty && cast.state == .idle {
-                        Button {
-                            cast.error = nil
-                            Cast.chooseTV()
-                        } label: { ActionLabel("Välj tv med Google Cast", "tv", .violet) }
-                    }
-                    Button { presenting = true } label: {
-                        Label("Visa i helskärm", systemImage: "arrow.up.left.and.arrow.down.right")
-                            .font(.gameLabel(17)).frame(maxWidth: .infinity, minHeight: 52)
-                            .foregroundStyle(Color.violet).panel(.mist, radius: Layout.buttonRadius)
-                    }.accessibilityIdentifier("present-room")
-                    DisclosureGroup(isExpanded: $showInstructions) {
-                        VStack(alignment: .leading, spacing: Space.compact) {
-                            Text("1. Anslut telefonen och en tv med AirPlay till samma wifi.")
-                            Text("2. Öppna Kontrollcenter. Tryck på Skärmdubblering och välj din tv.")
-                            Text("3. Välj Visa i helskärm här och vrid telefonen på sidan.")
-                            Text("Du kan också ansluta med en HDMI-adapter. AirPlay kräver en kompatibel tv eller Apple TV.")
-                        }.font(.gameCaption).padding(.top, 8)
-                    } label: {
-                        Label("Spegla med AirPlay eller HDMI", systemImage: "rectangle.on.rectangle")
-                            .font(.gameCaption).frame(minHeight: Layout.target)
-                    }
                     if room.you != nil {
                         Text("När du speglar ser alla din skärm och dina tryck.")
                             .font(.gameText(14)).foregroundStyle(Color.muted)
@@ -299,7 +307,7 @@ struct HostView: View {
                     if Settings.isLoopback {
                         Text("Lokal testserver. Andra enheter behöver en delad serveradress.").font(.gameText(13))
                     }
-                }.padding(Space.card).panel()
+                }
             }
             if reconnecting {
                 Label("Återansluter till rummet …", systemImage: "wifi.exclamationmark").font(.gameText(13))
@@ -372,7 +380,8 @@ struct HostView: View {
             if room.you != nil {
                 Button { showVote = true } label: {
                     Text(voting.mine == nil ? "Rösta" : "Ändra").font(.gameLabel(16))
-                        .padding(.horizontal, Space.row).frame(height: Layout.target).panel(.lagoon, radius: 16)
+                        .padding(.horizontal, Space.row).frame(height: Layout.target)
+                        .foregroundStyle(Color.white).panel(.violet, radius: Layout.buttonRadius)
                 }.fixedSize().accessibilityIdentifier("room-vote")
             }
         }.padding(Space.card).panel()
@@ -521,9 +530,9 @@ struct HostView: View {
                 .fixedSize(horizontal: false, vertical: true)
                 Spacer(minLength: 0)
                 if mine && room.phase != .reveal { Image(systemName: "person.fill").accessibilityLabel("Ditt svar") }
-            }.padding(.horizontal, Space.item).padding(.vertical, 6)
+            }.padding(.horizontal, compact ? Space.item : Space.row).padding(.vertical, 6)
                 // Leave room for one line of names without moving the next answer on reveal.
-                .frame(maxWidth: .infinity, minHeight: compact ? 56 : 62).panel(color, radius: Layout.buttonRadius)
+                .frame(maxWidth: .infinity, minHeight: compact ? 56 : 64).panel(color, radius: Layout.buttonRadius)
         }
         .buttonStyle(AnswerPress(shared: shared))
         .disabled(!started || expired || room.you == nil || room.phase != .question || room.choice != nil || pick != nil)

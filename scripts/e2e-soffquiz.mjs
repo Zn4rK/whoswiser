@@ -344,6 +344,24 @@ async function checkBackdrop(page, moving) {
   }
 }
 
+// A playing video can be hidden behind a solid layer or too faint to see.
+// Compare the actual display edges, away from player names, timers and the owl.
+async function checkVisibleMotion(page) {
+  const first = PNG.sync.read(await page.screenshot());
+  await sleep(1750);
+  const second = PNG.sync.read(await page.screenshot());
+  let samples = 0, changed = 0;
+  for (let y = 0; y < first.height; y += 6) {
+    for (const x of [10, first.width - 11]) {
+      const start = 4 * (y * first.width + x);
+      samples++;
+      if ([0, 1, 2].some(channel =>
+        Math.abs(first.data[start + channel] - second.data[start + channel]) >= 7)) changed++;
+    }
+  }
+  assert.ok(changed / samples > .24, "The light must visibly move at the edges of the screen");
+}
+
 async function checkAwake(receiver) {
   const active = () => receiver.waitForFunction(() => {
     const video = document.querySelector(".sofa-aurora");
@@ -351,6 +369,14 @@ async function checkAwake(receiver) {
       video.currentTime > .1 && video.getBoundingClientRect().width === window.innerWidth;
   });
   await active();
+  await receiver.waitForSelector("#app.sofa-playing");
+  await checkVisibleMotion(receiver);
+  await receiver.locator(".sofa-aurora").evaluate(video => video.pause());
+  await receiver.waitForSelector("#app.sofa-lit:not(.sofa-playing)");
+  await checkBackdrop(receiver, true);
+  await checkTV(receiver);
+  await receiver.locator(".sofa-aurora").evaluate(video => video.play());
+  await receiver.waitForSelector("#app.sofa-playing");
   await receiver.evaluate(() => window.lock.release());
   await active();
   await receiver.evaluate(() => {
@@ -598,6 +624,7 @@ async function play(browser, client) {
   assert.equal(await tv.locator(".sofa-poll strong").innerText(), "Musik");
   await shot(mira, "voted");
   await shot(tv, "tv");
+  await shot(receiver, "cast-lobby");
   await checkTV(tv);
   if (hosted) {
     for (const display of displays) {
@@ -708,6 +735,7 @@ async function play(browser, client) {
     }
     if (index === 0) {
       await shot(tv, "reveal");
+      await shot(receiver, "cast-reveal");
       await shot(mira, "phone-reveal");
       assert.ok(await receiver.evaluate(() => window.effects > 0));
       await checkTV(tv);

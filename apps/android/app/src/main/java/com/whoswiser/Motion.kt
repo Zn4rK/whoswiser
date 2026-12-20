@@ -11,13 +11,47 @@ import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.drawWithCache
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.*
 import androidx.compose.ui.graphics.drawscope.rotate
+import androidx.compose.ui.graphics.drawscope.translate
 import androidx.compose.ui.unit.dp
 import kotlin.math.PI
 import kotlin.math.cos
 import kotlin.math.sin
+
+/** Local screen mirroring only. The brushes are cached, and only the background
+ * reads the clock, so the QR code and question never move or need to recompose. */
+@Composable
+internal fun Modifier.mirrorLight(): Modifier {
+    if (!ValueAnimator.areAnimatorsEnabled()) return this
+    val cycle = rememberInfiniteTransition(label = "Tv-bakgrund")
+    val time = cycle.animateFloat(0f, (2 * PI).toFloat(),
+        infiniteRepeatable(tween(20_000, easing = LinearEasing)), label = "Ljus")
+    return drawWithCache {
+        val radius = size.minDimension * .76f
+        fun glow(color: Color) = Brush.radialGradient(
+            listOf(color.copy(alpha = .85f), color.copy(alpha = 0f)), center = Offset.Zero, radius = radius,
+        )
+        val lilac = glow(Color(0xFFD5C9FF))
+        val mint = glow(Color(0xFFB6EFE5))
+        val apricot = glow(Color(0xFFFFE1A8))
+        onDrawBehind {
+            val x = cos(time.value)
+            val y = sin(time.value)
+            translate(-radius * .09f, size.height * (.48f + .46f * y)) {
+                drawCircle(lilac, radius, Offset.Zero)
+            }
+            translate(size.width + radius * .06f, size.height * (.49f - .43f * y)) {
+                drawCircle(mint, radius, Offset.Zero)
+            }
+            translate(size.width * (.5f + .40f * x), size.height + radius * .14f) {
+                drawCircle(apricot, radius, Offset.Zero)
+            }
+        }
+    }
+}
 
 /** Brief, non-blocking entrances. Do not animate an in-progress question on activity recreation. */
 @Composable

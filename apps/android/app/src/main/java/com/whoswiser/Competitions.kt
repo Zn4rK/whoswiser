@@ -29,30 +29,48 @@ fun seconds(ms: Number) = String.format(swedish, "%.1f s", ms.toDouble() / 1000)
 fun shareOf(n: Double) = "${(n * 100).roundToInt()} %"
 
 @Composable
+private fun RowScope.Seat(name: String?, caption: String, color: Color) {
+    Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.spacedBy(Space.tight)) {
+        Avatar(name ?: "?", color, size = 44)
+        FitText(caption, Modifier.fillMaxWidth().height(22.dp), 15)
+    }
+}
+
+@Composable
 fun Match(game: Game, duel: Duel) {
     val context = LocalContext.current
     Header("Duell", game::home) {
         Tag("Rond ${duel.round + 1} / ${duel.totalRounds}")
     }
-    Tile(color = Grape, padding = Space.group) {
+    Tile(color = Lavender) {
+        Title(when (duel.action) {
+            "wait" -> if (duel.other == null) "Väntar på en vän" else "Väntar på svar"
+            "done" -> "Slutresultat"
+            else -> "Din tur"
+        }, 21, Grape, centered = true, modifier = Modifier.fillMaxWidth())
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-            Title("Du", 19, Color.White, centered = true, modifier = Modifier.weight(1f))
-            Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(horizontal = Space.item)) {
-                GameArt(R.drawable.duel, 58, Modifier.arrive())
-                Title(duel.score, color = Sun, centered = true, style = QuizType.score)
-            }
-            Title(duel.other ?: "?", 19, Color.White, centered = true, modifier = Modifier.weight(1f))
+            Seat(game.name, "Du", Mint)
+            FitText(duel.score, Modifier.weight(1.6f).height(52.dp), 42, style = QuizType.score)
+            Seat(duel.other, duel.other ?: "Vän", Sun)
+        }
+        duel.deadline?.let {
+            val time = DateFormat.getDateTimeInstance(DateFormat.SHORT, DateFormat.SHORT, swedish).format(Date(it))
+            Copy("Spela senast $time", size = 14, centered = true, modifier = Modifier.fillMaxWidth())
         }
     }
     if (duel.status == "open") {
         Tile(padding = Space.group) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
+                GameArt(R.drawable.code, 36)
                 Column(Modifier.weight(1f)) {
                     Copy("Duellkod", Ink, size = 14)
-                    Title(duel.code, color = Grape, style = QuizType.code)
+                    FitText(duel.code, Modifier.fillMaxWidth().height(32.dp), 24, Grape, TextAlign.Start, QuizType.code)
                 }
-                Button(onClick = { context.share("${context.getString(R.string.app_name)} Spela mot mig med koden ${duel.code}\n${duelLink(game.origin, duel.code)}") }) {
-                    Text("Bjud in en vän")
+                Button(onClick = { context.share("${context.getString(R.string.app_name)} Spela mot mig med koden ${duel.code}\n${duelLink(game.origin, duel.code)}") },
+                    border = faceBorder(Sun), colors = ButtonDefaults.buttonColors(containerColor = Sun, contentColor = Ink),
+                    contentPadding = PaddingValues(horizontal = Space.group)) {
+                    Text("Bjud in")
                 }
             }
         }
@@ -60,15 +78,10 @@ fun Match(game: Game, duel: Duel) {
     }
     when (duel.action) {
         "pick" -> {
-            Title("Välj kategori", 25, modifier = Modifier.fillMaxWidth())
-            duel.categoryChoices.forEachIndexed { index, category ->
-                Tile(Modifier.arrive(index * 24), palette[index % palette.size],
-                    action = { game.pick(duel.id, category) }, radius = ShapeSize.action, padding = Space.group) {
-                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-                        TopicIcon(category, 42)
-                        Title(category, 18, modifier = Modifier.weight(1f), style = QuizType.category)
-                        Icon(Icons.AutoMirrored.Rounded.ArrowForward, null, tint = Ink)
-                    }
+            Title("Välj kategori för rond ${duel.round + 1}", 21, modifier = Modifier.fillMaxWidth())
+            Column(verticalArrangement = Arrangement.spacedBy(Space.item)) {
+                duel.categoryChoices.forEachIndexed { index, category ->
+                    CategoryRow(category, Modifier.arrive(index * 24), action = { game.pick(duel.id, category) })
                 }
             }
         }
@@ -93,10 +106,6 @@ fun Match(game: Game, duel: Duel) {
                 game.rematch(duel)
             }
         }
-    }
-    duel.deadline?.let {
-        val time = DateFormat.getDateTimeInstance(DateFormat.SHORT, DateFormat.SHORT, swedish).format(Date(it))
-        Copy("Turen går ut $time", size = 14)
     }
     if (duel.rounds.isNotEmpty()) {
         Tile {
@@ -137,6 +146,23 @@ private fun Marks(values: List<String?>) {
 }
 
 @Composable
+private fun CategoryRow(
+    category: String, modifier: Modifier = Modifier, enabled: Boolean = true, action: () -> Unit,
+    trailing: @Composable () -> Unit = {
+        Icon(Icons.AutoMirrored.Rounded.ArrowForward, null, modifier = Modifier.size(20.dp), tint = Ink)
+    },
+) {
+    Tile(modifier, action = action, enabled = enabled, radius = ShapeSize.action,
+        padding = Space.item, horizontalPadding = Space.group) {
+        Row(horizontalArrangement = Arrangement.spacedBy(Space.item), verticalAlignment = Alignment.CenterVertically) {
+            TopicIcon(category)
+            Title(category, modifier = Modifier.weight(1f), style = QuizType.category)
+            trailing()
+        }
+    }
+}
+
+@Composable
 fun Browse(game: Game, page: Screen.Browse) {
     LaunchedEffect(page) { game.refreshPool(page) }
     val pool = page.pool
@@ -163,20 +189,16 @@ fun Browse(game: Game, page: Screen.Browse) {
                     }
                 }
             }
-            item { Title("Eller välj ett ämne", 22, modifier = Modifier.padding(vertical = Space.item)) }
+            item { Title("Eller välj ett ämne", 21, modifier = Modifier.padding(vertical = Space.tight)) }
             items(choices.topics, key = { it }) { category ->
-                Tile(action = { game.plan(category) }, enabled = choices.available(category),
-                    padding = Space.group, radius = ShapeSize.action) {
-                    Row(horizontalArrangement = Arrangement.spacedBy(Space.item), verticalAlignment = Alignment.CenterVertically) {
-                        TopicIcon(category)
-                        Title(category, modifier = Modifier.weight(1f), style = QuizType.category)
-                        // A fixed slot avoids a label reflow or shifted tap targets on the first fetch.
-                        Box(Modifier.size(60.dp, 32.dp), contentAlignment = Alignment.CenterEnd) {
-                            val shelf = choices.shelves[category]
-                            if (shelf != null) FitText("${shelf.setsPlayed} / ${shelf.setsTotal}",
-                                Modifier.fillMaxSize(), 14, Muted, TextAlign.End)
-                            else if (pool == null) Icon(Icons.AutoMirrored.Rounded.ArrowForward, null, tint = Grape)
-                        }
+                CategoryRow(category, action = { game.plan(category) }, enabled = choices.available(category)) {
+                    // A fixed slot avoids a label reflow or shifted tap targets on the first fetch.
+                    Box(Modifier.size(60.dp, 32.dp), contentAlignment = Alignment.CenterEnd) {
+                        val shelf = choices.shelves[category]
+                        if (shelf != null) FitText("${shelf.setsPlayed} / ${shelf.setsTotal}",
+                            Modifier.fillMaxSize(), 14, Muted, TextAlign.End)
+                        else if (pool == null) Icon(Icons.AutoMirrored.Rounded.ArrowForward, null,
+                            modifier = Modifier.size(20.dp), tint = Ink)
                     }
                 }
             }

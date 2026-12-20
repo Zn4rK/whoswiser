@@ -64,7 +64,7 @@ struct DuelView: View {
                 Text("Spela senast \(Date(timeIntervalSince1970: ms / 1000).formatted(.dateTime.locale(Locale(identifier: "sv_SE")).day().month().hour().minute()))")
                     .font(.gameText(14))
             }
-        }.multilineTextAlignment(.center).foregroundStyle(Color.ink).padding(Space.card).panel(.lavender, radius: 28)
+        }.multilineTextAlignment(.center).foregroundStyle(Color.ink).padding(Space.card).panel(.lavender)
     }
 
     private func seat(_ name: String?, _ caption: String, _ color: Color) -> some View {
@@ -111,7 +111,7 @@ struct DuelView: View {
                         }
                     }
                 } label: {
-                    HStack(spacing: Space.row) {
+                    HStack(spacing: Space.item) {
                         CategoryIcon(category: category)
                         VStack(alignment: .leading, spacing: Space.detail) {
                             Text(category).font(.gameLabel(18))
@@ -120,8 +120,10 @@ struct DuelView: View {
                             }
                         }
                         Spacer(minLength: 0)
-                        Image(systemName: "chevron.right").font(.system(size: 15, weight: .semibold))
-                    }.multilineTextAlignment(.leading).padding(Space.row).panel()
+                        RowIndicator()
+                    }.multilineTextAlignment(.leading)
+                        .padding(.horizontal, Space.row).padding(.vertical, Space.item)
+                        .panel(radius: Layout.buttonRadius)
                 }.accessibilityIdentifier("duel-category")
             }
         case .play:

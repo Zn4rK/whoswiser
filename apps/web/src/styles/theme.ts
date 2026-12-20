@@ -1,14 +1,19 @@
 import { defineKeyframes, defineTokens } from "@pandacss/dev";
 
 export const colors = defineTokens.colors({
-  gold: { value: "#ffcf4a" },
+  gold: { value: "#ffd566" },
   cream: { value: "#fff9ef" },
-  mint: { value: "#56e7bc" },
+  mint: { value: "#7ae9c2" },
   violet: { value: "#6540e8" },
-  coral: { value: "#ff9783" },
-  lilac: { value: "#c3a2ff" },
+  coral: { value: "#ffab9e" },
+  lilac: { value: "#d5c2ff" },
+  mist: { value: "#efebff" },
+  butter: { value: "#ffeab3" },
+  lagoon: { value: "#abf1e1" },
+  edge: { value: "#d9cfe8" },
+  rim: { value: "#40285f33" },
   ink: { value: "#251941" },
-  muted: { value: "#554878" }
+  muted: { value: "#5e527d" }
 });
 
 // Shared four-point rhythm. Keep the roles in sync with the native layouts.
@@ -29,15 +34,29 @@ export const space = {
   item: "var(--spacing-item)",
   inset: "var(--spacing-inset)",
   card: "var(--spacing-card)",
-  section: "var(--spacing-card)",
+  section: "var(--spacing-inset)",
   roomy: "var(--spacing-roomy)",
   block: "var(--spacing-block)",
   wide: "var(--spacing-wide)",
-  gutter: "max(var(--spacing-card), env(safe-area-inset-left), env(safe-area-inset-right))",
+  gutter: "max(var(--gutter), env(safe-area-inset-left), env(safe-area-inset-right))",
+} as const;
+
+// Keep the same edge and corner hierarchy as the native panels, actions and fields.
+export const radius = {
+  panel: space.roomy,
+  action: space.card,
+  field: space.inset,
+} as const;
+
+export const edge = {
+  light: "var(--stroke) solid var(--colors-edge)",
+  tint: "var(--stroke) solid var(--colors-rim)",
+  divider: "1px solid var(--colors-edge)",
 } as const;
 
 // Use the same steps on a large display, scaling with fitTV and its local type.
 export const tvSpacing = {
+  "--stroke": "max(1.5px, .075em)",
   "--spacing-detail": ".25em",
   "--spacing-tight": ".5em",
   "--spacing-item": ".75em",
@@ -50,8 +69,8 @@ export const tvSpacing = {
 
 export const golden = {
   color: "var(--colors-ink)",
-  background: "linear-gradient(#ffe785, #ffcb3e 74%, #ffbd2c)",
-  boxShadow: "inset 0 .12em #fff7b0, 0 .2em #dd821b, 0 .35em .6em #d6751833",
+  background: "var(--colors-gold)",
+  border: edge.tint,
 } as const;
 
 // Use display type sparingly. Prompts, controls and answers share the reading face.
@@ -70,9 +89,8 @@ export const typography = {
 export const primaryAction = {
   ...golden,
   ...typography.action,
-  borderRadius: "1em",
+  borderRadius: radius.action,
   minHeight: "48px",
-  marginBottom: space.detail,
 } as const;
 
 export const keyframes = defineKeyframes({
@@ -92,12 +110,10 @@ export const keyframes = defineKeyframes({
     }
   },
   "sofa-drift": {
-    from: {
-      transform: "translate(-32%, -22%)"
-    },
-    to: {
-      transform: "translate(32%, 20%)"
-    }
+    "0%, 100%": { transform: "translate(-18%, 0%) scale(1.42)" },
+    "25%": { transform: "translate(0%, -18%) scale(1.42)" },
+    "50%": { transform: "translate(18%, 0%) scale(1.42)" },
+    "75%": { transform: "translate(0%, 18%) scale(1.42)" }
   },
   "sofa-in": {
     from: {

@@ -153,7 +153,11 @@ internal fun DuelSignIn(game: Game, destination: AfterLogin) {
         AfterLogin.CreateDuel -> "Ny duell"
         else -> "Duell"
     }, game::home)
-    GameArt(if (friends) R.drawable.ic_friends else R.drawable.duel, 136, Modifier.arrive())
+    GameArt(when (destination) {
+        AfterLogin.Friends -> R.drawable.friends
+        AfterLogin.JoinDuel -> R.drawable.code
+        else -> R.drawable.duel
+    }, 136, Modifier.arrive())
     Tile {
         Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(Space.group)) {

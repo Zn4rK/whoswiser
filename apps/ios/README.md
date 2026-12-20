@@ -41,13 +41,15 @@ CAST_APP_ID =
 
 ## Utseende och rörelse
 
-`Design.swift` innehåller gemensamma mått för vyer och komponenter. `Space` använder 24 punkter för sidmarginal och avsnitt, 20 för paneler, 16 för rader, 12 mellan element, 8 för täta grupper och 4 för detaljer. `Layout` styr rundning, spaltbredd och tryckytor. Både värdvyn och helskärmsläget använder `RoomQR` med en vit friyta på minst fyra moduler och ett helt antal skärmpixlar per modul.
+`Design.swift` innehåller gemensamma mått för vyer och komponenter. `Space` använder 24 punkter för sidmarginal, 20 för paneler, 16 för avsnitt och rader, 12 mellan element, 8 för täta grupper och 4 för detaljer. `Layout` styr rundning, spaltbredd och tryckytor. Kort, knappar och fält har hörnradier på 24, 20 respektive 16 punkter. De delar en 1,5 punkter bred kontur som följer bakgrundens färg. Både värdvyn och helskärmsläget använder `RoomQR` med en vit friyta på minst fyra moduler och ett helt antal skärmpixlar per modul.
 
 Appen innehåller [Familjen Grotesk](../../brand/familjen_grotesk.ttf) och [licensen](../../brand/familjen_ofl.txt). `Typography.swift` använder vikt 400 för brödtext, chatt och metadata, 450 för svar, 500 för etiketter och kategorinamn, 550 för frågor och 600 för rubriker och primära knappar. `TypographyTests` kontrollerar att alla fem vikterna går att läsa ur fontfilen. På telefon visas frågor i 22–24 punkter och svar i 17–18 punkter. Den speglade vyn anpassar storlekarna efter skärmytan.
 
 Nunito används för välkomstrubriken på startsidan och utvalda siffror som poäng och tid. Apple och Google har sina egna inloggningsknappar. Korta entréer och återkoppling vid tryck följer iOS-inställningen **Minska rörelse**.
 
-Version 0.6.6 (bygge 20) hämtar ämnesbilderna från [den gemensamma bildkatalogen](../../brand/Categories.xcassets). De 24 kategorierna, **Blandat** och okända ämnen har var sin SVG. Xcode bevarar vektorerna och originalfärgerna. `CategoryArtwork.swift` kopplar svenska namn, äldre namn och kategori-id till rätt bild. Testmålet kontrollerar att alla bilder går att läsa ur den kompilerade katalogen och att namnen stämmer med [ämneslistan](../../questions/taxonomy.json).
+I version 0.6.7 (bygge 21) använder startsidans tre spellägen samma bildstorlek på 52 punkter. **Vänner** och **Ange duellkod** delar ett kort med två separata tryckytor. De fem illustrationerna hämtas från [brand](../../brand).
+
+Appen hämtar ämnesbilderna från [den gemensamma bildkatalogen](../../brand/Categories.xcassets). De 24 kategorierna, **Blandat** och okända ämnen har var sin SVG. Xcode bevarar vektorerna och originalfärgerna. `CategoryArtwork.swift` kopplar svenska namn, äldre namn och kategori-id till rätt bild. Testmålet kontrollerar att alla bilder går att läsa ur den kompilerade katalogen och att namnen stämmer med [ämneslistan](../../questions/taxonomy.json).
 
 Den enfärgade varmvita bakgrunden ger ugglan och frågekorten utrymme. Frågekortets färg följer ämnets plats i ämneslistan. I alla spellägen visas frågenumret som **1 / 10** och VoiceOver läser ”Fråga 1 av 10”. Ringen visar hur många sekunder som återstår. I dueller och Mot alla visas beskedet om svaret på samma plats som klockan, så att frågan och svaren ligger kvar.
 
@@ -75,6 +77,8 @@ I lobbyn kan alla spelare rösta på antal frågor, ämnen eller båda. Välj et
 
 Ämnesbilden, kategorin och rubriken flyttar upp ovanför frågan och ligger kvar under facit även i Soffquiz. Det gäller både när du spelar själv och när du bara leder quizet. I liggande helskärm delar kategori och rubrik en rad på mindre skärmar. Med **Minska rörelse** visas rubriken direkt på sin slutliga plats.
 
+I den speglade helskärmsvyn rör sig mjuka färgfält längs kanterna i en 20 sekunder lång slinga. SwiftUI ritar dem lokalt och QR-koden och korten ligger stilla. Med **Minska rörelse** är bakgrunden enfärgad. Appen håller iOS-skärmen vaken medan helskärmsvyn är aktiv. Tv:ns eget bildskydd kan fortfarande aktiveras.
+
 När du svarar på din egen skärm markeras valet genast. När servern bekräftar svaret får du veta om du svarade rätt och ser en kort förklaring med svårighetsgrad och källänk när uppgifterna finns.
 
 När frågan stängs visas en namnbricka per spelare under det valda svaret. På din mobil är din egen bricka lila med tillägget **(du)**. Brickorna kan fördelas på flera rader. Spelare som inte hann svara står under **Inget svar**. Även om du enbart är spelledare ser du alla namn, poäng och hur många som svarade rätt. Tryck på **Nästa fråga** när alla är redo.
@@ -87,7 +91,7 @@ Välj **Spela igen** från slutresultatet för att återgå till lobbyn med samm
 - **AirPlay** – anslut telefon och Apple TV eller AirPlay-kompatibel tv till samma wifi. Öppna Kontrollcenter och välj **Skärmdubblering**. Välj tv:n och återgå till appen.
 - **HDMI** – anslut telefonen eller surfplattan till tv:n med rätt adapter och välj motsvarande HDMI-ingång.
 
-För AirPlay och HDMI, tryck på **Visa i helskärm** och vrid telefonen på sidan. Slå av stående riktningslås om bilden inte följer med. Helskärmen har QR-kod, nedräkning, fyra svar i en eller två kolumner, poäng och knappar för att starta och gå vidare. Du kan svara även här. Helskärmen visar att svaret är låst och väntar med facit, namn och förklaring tills frågan stängs. I helskärm visas alla spelare på samma sätt. Om brickorna inte ryms på en rad visar en extra bricka hur många namn som återstår. Välj **Alla svar** för att se hela listan. VoiceOver läser hela namnen även i trånga lägen.
+För AirPlay och HDMI, tryck på **Visa i helskärm** och vrid telefonen på sidan. Infoknappen bredvid visar instruktioner för skärmdubblering. Slå av stående riktningslås om bilden inte följer med. Helskärmen har QR-kod, nedräkning, fyra svar i en eller två kolumner, poäng och knappar för att starta och gå vidare. Du kan svara även här. Helskärmen visar att svaret är låst och väntar med facit, namn och förklaring tills frågan stängs. I helskärm visas alla spelare på samma sätt. Om brickorna inte ryms på en rad visar en extra bricka hur många namn som återstår. Välj **Alla svar** för att se hela listan. VoiceOver läser hela namnen även i trånga lägen.
 
 Knappen uppe till vänster återgår till värdvyn i samma rum. Appen håller skärmen vaken i helskärm tills du lämnar vyn eller går till en annan app. Tänk på att skärmdubblering visar hela mobilskärmen, även tryck och aviseringar.
 

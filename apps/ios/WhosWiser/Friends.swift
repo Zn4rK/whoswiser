@@ -1,31 +1,6 @@
 import SwiftUI
 
-struct FriendsEntry: View {
-    @Environment(Game.self) private var game
-
-    var body: some View {
-        let count = game.social?.snapshot?.badge ?? 0
-        Button { game.openFeature(.friends) } label: {
-            HStack(spacing: Space.item) {
-                Image(systemName: "person.2.fill").font(.system(size: 18, weight: .semibold))
-                    .foregroundStyle(Color.violet).frame(width: 40, height: 40)
-                    .background(Color.mist, in: Circle()).accessibilityHidden(true)
-                VStack(alignment: .leading, spacing: 1) {
-                    Text("Vänner").font(.heading(18))
-                    Text(game.signedIn ? "Chatt och utmaningar" : "Kräver konto")
-                        .font(.gameText(14)).foregroundStyle(Color.muted)
-                }
-                Spacer(minLength: 0)
-                UnreadBadge(count: count)
-                Image(systemName: game.signedIn ? "arrow.right" : "lock")
-                    .font(.system(size: 17, weight: .semibold)).foregroundStyle(Color.violet)
-            }.padding(.horizontal, Space.card).padding(.vertical, Space.item).panel(.white, radius: Layout.buttonRadius)
-        }.accessibilityIdentifier("friends")
-            .accessibilityValue(count == 0 ? "" : "\(count) nya")
-    }
-}
-
-private struct UnreadBadge: View {
+struct UnreadBadge: View {
     let count: Int
 
     var body: some View {
@@ -45,9 +20,7 @@ struct CommunityRules: View {
     var body: some View {
         VStack(alignment: .leading, spacing: Space.item) {
             if needsConsent {
-                Image(systemName: "bubble.left.and.bubble.right.fill").font(.system(size: 29, weight: .semibold))
-                    .foregroundStyle(Color.violet).frame(width: 64, height: 64)
-                    .background(Color.mist, in: Circle()).accessibilityHidden(true)
+                GameIcon.friends.art(Layout.modeArt)
                 Text("Hitta dina vänner").font(.pageHeading)
                 Text("Godkänn reglerna för att få din vänkod. Då kan du och dina vänner hitta varandra, chatta och spela dueller.")
                     .font(.gameBody)
@@ -85,7 +58,7 @@ struct FriendsView: View {
     @FocusState private var focused: Bool
 
     var body: some View {
-        Page(title: "Vänner") {
+        Page(title: "Vänner", icon: .friends) {
             if let state = social.snapshot {
                 if state.suspended {
                     Label("Ditt konto har inte tillgång till Vänner och chatt.", systemImage: "lock")

@@ -1,19 +1,19 @@
 import { defineGlobalStyles } from "@pandacss/dev";
-import { space, typography } from "./theme";
+import { edge, radius, space, typography } from "./theme";
 
 export const deletion = defineGlobalStyles({
   ".deletion": {
     display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center",
     minHeight: "100dvh", gap: space.block, paddingInline: space.gutter,
     paddingBlock: `max(${space.block}, var(--safe-top)) max(${space.block}, var(--safe-bottom))`,
-    background: "#FFF9EF",
+    background: "var(--colors-cream)",
     textAlign: "center", textWrap: "pretty", color: "var(--colors-muted)", fontSize: "18px",
   },
   ".deletion .wordmark": { width: "clamp(212px, 64vw, 270px)" },
   ".deletion section": {
     display: "flex", flexDirection: "column", alignItems: "center", gap: space.section,
-    width: "min(100%, 490px)", padding: `clamp(${space.card}, 6vw, ${space.wide})`, borderRadius: "32px",
-    background: "white", border: "2px solid #DCD1F8", boxShadow: "5px 6px #E9E2FF",
+    width: "min(100%, 490px)", padding: `clamp(${space.card}, 6vw, ${space.wide})`, borderRadius: radius.panel,
+    background: "white", border: edge.light,
   },
   ".deletion :is(h1,h2)": {
     ...typography.heading,
@@ -38,10 +38,10 @@ export const deletion = defineGlobalStyles({
   },
   ".deletion .deletion-apple": { background: "black", color: "white", font: "500 18px system-ui, sans-serif" },
   ".deletion-apple img": { marginInline: "-10px -8px" },
-  ".deletion .deletion-confirm": { background: "#ae1d42", color: "white" },
-  ".deletion .deletion-cancel": { background: "#f0ebff", color: "var(--colors-ink)" },
+  ".deletion .deletion-confirm": { background: "#ae1d42", color: "white", border: edge.tint, borderRadius: radius.action },
+  ".deletion .deletion-cancel": { background: "var(--colors-mist)", color: "var(--colors-ink)", border: edge.light, borderRadius: radius.action },
   ".deletion :is([role=alert], .deletion-note, aside)": {
-    padding: space.inset, borderRadius: "20px", background: "#D4F5E9", fontSize: "16px", width: "100%",
+    padding: space.inset, borderRadius: radius.field, border: edge.tint, background: "#D4F5E9", fontSize: "16px", width: "100%",
   },
   ".deletion [role=alert]": { background: "#FFE5D4", color: "#871843" },
   ".deletion-details": { fontSize: "16px" },

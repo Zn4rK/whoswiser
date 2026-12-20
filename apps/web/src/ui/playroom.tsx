@@ -14,24 +14,17 @@ export function ModeArt({ mode }: { mode: keyof typeof art }) {
   return <img className="mode-art" src={art[mode]} alt="" draggable={false}/>;
 }
 
-// A fan of quiz cards. All the decoration sits on the outer corners.
+// The same folded paper as a live question, with two mode cards behind it.
 export function Playroom() {
   return <div className="playroom" aria-hidden="true">
-    <svg viewBox="0 0 560 480" fill="none" strokeLinejoin="round" strokeLinecap="round">
-      <g transform="rotate(-17 220 278)">
-        <rect x="76" y="79" width="298" height="350" rx="32" fill="#D4F5E9" stroke="#90D9BF" strokeWidth="3"/>
-        <path d="M98 346v39q0 20 20 20h42" stroke="#4EC99E" strokeWidth="12"/>
-      </g>
-      <g transform="rotate(16 342 278)">
-        <rect x="193" y="82" width="298" height="346" rx="32" fill="#FFE5D4" stroke="#FFBE91" strokeWidth="3"/>
-        <path d="M467 145v-20q0-20-20-20h-34" stroke="#FFA66B" strokeWidth="12"/>
-      </g>
+    <svg viewBox="0 0 560 480" fill="none" stroke="var(--colors-rim)" strokeWidth="2" strokeLinejoin="round">
+      <rect x="76" y="79" width="298" height="350" rx="36" transform="rotate(-17 220 278)" fill="var(--colors-lagoon)"/>
+      <rect x="193" y="82" width="298" height="346" rx="36" transform="rotate(16 342 278)" fill="var(--colors-butter)"/>
       <g transform="rotate(-4 280 245)">
-        <rect x="118" y="67" width="340" height="366" rx="38" fill="#B5A3FF"/>
-        <rect x="110" y="57" width="340" height="366" rx="38" fill="white" stroke="#6540E8" strokeWidth="4"/>
-        <rect x="124" y="71" width="312" height="338" rx="26" fill="#E9E2FF"/>
-        <path d="m429 303 18 42 45 12-43 19-12 44-19-42-44-13 42-18Z" fill="#FFCF4A" stroke="white" strokeWidth="7"/>
-        <g transform="rotate(-12 135 81)" stroke="#6540E8" fill="#FFF9EF" strokeWidth="5">
+        <path d="M148 57H400L450 107V385Q450 423 412 423H148Q110 423 110 385V95Q110 57 148 57Z" fill="var(--colors-mist)"/>
+        <path d="M400 57V89Q400 107 418 107H450Z" fill="var(--colors-rim)" stroke="none"/>
+        <path d="m429 303 18 42 45 12-43 19-12 44-19-42-44-13 42-18Z" fill="var(--colors-gold)"/>
+        <g transform="rotate(-12 135 81)" fill="var(--colors-violet)" stroke="none">
           <path d="M95 56c3-44 82-47 82 0 0 25-27 27-27 42h-25c0-30 26-28 26-42 0-15-28-14-30 4Z"/>
           <circle cx="137" cy="122" r="13"/>
         </g>

@@ -44,11 +44,12 @@ fun Host(game: Game, page: Screen.Host, cast: HostCast?, present: () -> Unit) {
     val accessory: @Composable () -> Unit = {
         if (cast != null && cast.device != null) {
             FilledTonalButton(onClick = cast::stop, enabled = !cast.target.stopping,
+                border = faceBorder(Coral),
                 colors = ButtonDefaults.filledTonalButtonColors(containerColor = Color(0xFFFFDFDA)),
                 contentPadding = PaddingValues(horizontal = Space.tight)) {
                 Title(if (cast.target.stopping) "Stoppar …" else "Stoppa cast", 15, Color(0xFF942134))
             }
-        } else if (room.phase == "lobby") GameArt(R.drawable.sofa, 50)
+        } else if (room.phase == "lobby") GameArt(R.drawable.sofa, 52)
         else if (room.playing) Tag("Du · ${room.ownScore} p")
     }
     if (q != null && turn != null) {
@@ -116,11 +117,11 @@ fun Host(game: Game, page: Screen.Host, cast: HostCast?, present: () -> Unit) {
 
 @Composable
 private fun Invitation(room: Room, guest: String, share: () -> Unit) {
-    Tile(Modifier.arrive(), color = Lilac) {
+    Tile(Modifier.arrive(), color = Lavender) {
         val label: @Composable () -> Unit = {
             Title("Skanna för att spela", 19, centered = true)
             Title(room.code, color = Grape, centered = true, style = QuizType.code)
-            FilledTonalButton(onClick = share,
+            FilledTonalButton(onClick = share, border = faceBorder(Color.White),
                 colors = ButtonDefaults.filledTonalButtonColors(containerColor = Color.White),
                 contentPadding = PaddingValues(horizontal = Space.item)) {
                 Title("Dela länk", 16)
@@ -331,7 +332,7 @@ private fun ScreenControls(cast: HostCast?, mirror: () -> Unit) {
             TextButton(onClick = mirror) { Text("Helskärm för skärmspegling") }
         }
     } else {
-        Tile(color = Sun, action = mirror, padding = Space.item, radius = ShapeSize.action) {
+        Tile(color = Lagoon, action = mirror, padding = Space.item, horizontalPadding = Space.group, radius = ShapeSize.action) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.group)) {
                 Symbol(Emblem.TV, 36, Ink)
                 Column {

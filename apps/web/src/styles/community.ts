@@ -1,5 +1,5 @@
 import { defineGlobalStyles } from "@pandacss/dev";
-import { space } from "./theme";
+import { edge, radius, space } from "./theme";
 
 export const community = defineGlobalStyles({
   ".community .rules-intro": {
@@ -13,7 +13,7 @@ export const community = defineGlobalStyles({
   },
   ".community .show-tv svg": { transform: "rotate(90deg)" },
   ".community article": {
-    maxWidth: "740px", borderTop: "2px solid #E9E2FF", paddingBlock: `${space.wide} clamp(48px, 6vw, 88px)`,
+    maxWidth: "740px", borderTop: edge.divider, paddingBlock: `${space.wide} clamp(48px, 6vw, 88px)`,
     color: "var(--colors-muted)", textWrap: "pretty", lineHeight: "1.5", overflowWrap: "anywhere",
   },
   ".community article :is(h2,h3,strong)": { color: "var(--colors-ink)" },
@@ -23,18 +23,18 @@ export const community = defineGlobalStyles({
   ".community li": { display: "grid", gridTemplateColumns: "auto 1fr", gap: space.inset },
   ".community li > span": {
     display: "grid", placeItems: "center", alignSelf: "start", width: "clamp(42px, 7vw, 54px)", aspectRatio: "1",
-    background: "#E9E2FF", color: "#5421ae", borderRadius: "27%", transform: "rotate(-6deg)",
+    background: "var(--colors-mist)", color: "#5421ae", borderRadius: radius.field, border: edge.tint, transform: "rotate(-6deg)",
   },
-  ".community li:nth-child(2) > span": { background: "#D4F5E9", color: "#075a49", transform: "rotate(5deg)" },
-  ".community li:nth-child(3) > span": { background: "#FFEEBB", color: "#813914" },
+  ".community li:nth-child(2) > span": { background: "var(--colors-lagoon)", color: "#075a49", transform: "rotate(5deg)" },
+  ".community li:nth-child(3) > span": { background: "var(--colors-butter)", color: "#813914" },
   ".community li svg": { width: "58%", height: "58%" },
   ".community .rules-limit": {
-    borderTop: "2px solid #eae5f5", paddingTop: space.card, fontSize: "16px",
+    borderTop: edge.divider, paddingTop: space.card, fontSize: "16px",
   },
   ".community section": { marginTop: space.wide, scrollMarginTop: "var(--safe-top)" },
   ".community section p + p": { marginTop: space.inset },
   ".community #anmal": {
-    padding: `clamp(${space.card}, 5vw, ${space.wide})`, background: "#E9E2FF", borderRadius: "28px",
+    padding: `clamp(${space.card}, 5vw, ${space.wide})`, background: "var(--colors-mist)", borderRadius: radius.panel, border: edge.light,
   },
   ".community #anmal .open-app": {
     marginBottom: space.detail,

@@ -42,6 +42,7 @@ internal fun Participation(game: Game, room: Room) {
             text = {
                 OutlinedTextField(nick, { if (it.length <= 16) nick = it }, singleLine = true,
                     enabled = !game.busy, label = { Text("Namn i rummet") }, isError = taken,
+                    shape = RoundedCornerShape(ShapeSize.field.dp),
                     supportingText = { Text(if (taken) "Namnet är upptaget." else "Ditt profilnamn ändras inte.") })
             },
             confirmButton = {
@@ -70,6 +71,7 @@ internal fun VoteSummary(game: Game, room: Room, voting: Voting) {
                 }
             }
             if (room.playing) Button(enabled = !game.busy, onClick = { editing = true },
+                border = faceBorder(Grape),
                 contentPadding = PaddingValues(horizontal = Space.group)) {
                 Title(if (voting.mine == null) "Rösta" else "Ändra", 16, Color.White)
             }
@@ -122,6 +124,7 @@ private fun Ballot(game: Game, room: Room, voting: Voting, close: () -> Unit) {
                     custom = it
                     preset = null
                 }, Modifier.fillMaxWidth(), enabled = !game.busy, singleLine = true,
+                    shape = RoundedCornerShape(ShapeSize.field.dp),
                     label = { Text("Eget antal (1–${voting.maxCount})") },
                     keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number), isError = !valid)
                 if (!valid) Copy("Välj ett heltal mellan 1 och ${voting.maxCount}.", Color(0xFFB32C38), size = 14)
@@ -147,7 +150,7 @@ private fun Ballot(game: Game, room: Room, voting: Voting, close: () -> Unit) {
                                 }) {
                                 Row(Modifier.fillMaxHeight().heightIn(min = 36.dp), verticalAlignment = Alignment.CenterVertically,
                                     horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-                                    TopicIcon(topic, 34)
+                                    TopicIcon(topic)
                                     Title(topic, 16, modifier = Modifier.weight(1f), style = QuizType.category)
                                     if (active) Icon(Icons.Rounded.Check, null, Modifier.size(20.dp), tint = Ink)
                                 }

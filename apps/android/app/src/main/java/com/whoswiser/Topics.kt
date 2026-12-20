@@ -42,7 +42,7 @@ private val topicDrawables = mapOf(
 internal val bundledTopics = topicDrawables.keys.sortedWith(java.text.Collator.getInstance(swedish))
 
 // Keep the taxonomy order, independent of the localized A–Z order of the picker.
-private val paperColors = listOf(Color(0xFFFFE5D4), Color(0xFFE9E2FF), Color(0xFFD4F5E9), Color(0xFFFFEEBB))
+private val paperColors = listOf(Color(0xFFFFE5D4), Lavender, Color(0xFFD4F5E9), Color(0xFFFFEEBB))
 internal fun topicPaper(category: String): Color {
     val index = topicDrawables.values.indexOf(topicIcon(category))
     return if (index < 0) paperColors[1] else paperColors[index % paperColors.size]
@@ -61,7 +61,7 @@ internal fun topicIcon(category: String): Int = when (category) {
 }
 
 @Composable
-internal fun TopicIcon(category: String, size: Int = 40) {
+internal fun TopicIcon(category: String, size: Int = 36) {
     // The full-color illustration always has a visible label next to it.
     Image(painterResource(topicIcon(category)), contentDescription = null, modifier = Modifier.size(size.dp))
 }

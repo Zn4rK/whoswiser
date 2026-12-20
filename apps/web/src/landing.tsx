@@ -21,7 +21,7 @@ function JoinRoom() {
   }}>
     <div className="join-bar">
       <label>
-        {svg(<path d="M5 8h15M4 16h15M10 3 7 21M17 3l-3 18"/>, 2.8)}
+        {svg(<path d="M5 8h15M4 16h15M10 3 7 21M17 3l-3 18"/>)}
         <input aria-label="Rumskod" placeholder="Rumskod" maxLength={6} autoComplete="off"
           spellCheck={false} autoCapitalize="characters" enterKeyHint="go" value={code}
           aria-invalid={error} aria-describedby={error ? "error" : undefined}
