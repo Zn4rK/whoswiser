@@ -13,7 +13,7 @@ import {
   type User,
 } from "@whoswiser/shared";
 import { bankSv } from "@whoswiser/shared/bank";
-import { ladderStub, type Env } from "./env";
+import { duelStub, ladderStub, roomStub, setStub, statsStub, type Env } from "./env";
 import { attempt, type Result } from "./result";
 
 export interface AnswerLog {
@@ -25,6 +25,12 @@ export interface AnswerLog {
   mode: "duel" | "pool";
   at: number;
 }
+
+type Cleanup = {
+  kind: "ladder" | "duel" | "room" | "set" | "report";
+  target: string;
+  owner: string;
+};
 
 /** One per player: profile, an index of their duels, seen questions, finished pool sets, every answer and the skill per category. */
 export class UserDO extends SqliteDurableObject<Env> {
@@ -41,6 +47,11 @@ export class UserDO extends SqliteDurableObject<Env> {
       "CREATE TABLE IF NOT EXISTS reports (question_id TEXT PRIMARY KEY, reason TEXT NOT NULL, note TEXT NOT NULL, at INTEGER NOT NULL)",
     ]] },
     "0002_duels_by_update": { chunks: [["CREATE INDEX IF NOT EXISTS duels_by_update ON duels (updated_at DESC)"]] },
+    "0003_account_cleanup": { chunks: [[
+      "CREATE TABLE hosted_rooms (code TEXT PRIMARY KEY)",
+      "CREATE TABLE erase_queue (kind TEXT NOT NULL, target TEXT NOT NULL, owner TEXT NOT NULL, retry_at INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (kind, target))",
+      "CREATE INDEX erase_queue_by_retry ON erase_queue (retry_at)",
+    ]] },
   };
 
   constructor(ctx: DurableObjectState, env: Env) {
@@ -58,9 +69,77 @@ export class UserDO extends SqliteDurableObject<Env> {
     return row ? { id: row.id, name: row.name } : null;
   }
 
+  trackRoom(code: string): boolean {
+    if (!this.profile()) return false;
+    this.sql.exec("INSERT OR IGNORE INTO hosted_rooms VALUES (?)", code);
+    return true;
+  }
+
+  forgetRoom(code: string): void {
+    this.sql.exec("DELETE FROM hosted_rooms WHERE code = ?", code);
+  }
+
+  /** Remove local data atomically, retaining only the addresses needed to erase remote copies. */
+  async erase(userId: string): Promise<void> {
+    await this.ctx.blockConcurrencyWhile(async () => {
+      if (this.profile()?.id !== userId) return;
+      await this.ctx.storage.setAlarm(Date.now() + 1000);
+      this.ctx.storage.transactionSync(() => {
+        this.sql.exec(`INSERT OR IGNORE INTO erase_queue (kind, target, owner)
+          SELECT 'ladder', '', id FROM profile
+          UNION ALL SELECT 'room', code, ? FROM hosted_rooms
+          UNION ALL SELECT 'duel', duel_id, ? FROM duels
+          UNION ALL SELECT 'set', set_id, ? FROM pool_started
+          UNION ALL SELECT 'set', set_id, ? FROM pool_played`,
+          userId, userId, userId, userId);
+        // A Durable Object accepts at most five terms per compound SELECT.
+        this.sql.exec("INSERT OR IGNORE INTO erase_queue (kind, target, owner) SELECT 'report', question_id, ? FROM reports WHERE note != ''", userId);
+        for (const table of ["profile", "hosted_rooms", "duels", "pool_started", "pool_played", "seen", "answers", "skills", "reports"]) {
+          this.sql.exec(`DELETE FROM ${table}`);
+        }
+      });
+    });
+  }
+
+  /** A long match history may exceed one invocation's RPC limit. Each operation is idempotent. */
+  async alarm(): Promise<void> {
+    const jobs = this.sql.exec<Cleanup>("SELECT kind, target, owner FROM erase_queue WHERE retry_at <= ? ORDER BY retry_at, rowid LIMIT 8", Date.now()).toArray();
+    // Keep an alarm even if the worker shuts down partway through the batch.
+    await this.ctx.storage.setAlarm(Date.now() + 60_000);
+    await Promise.all(jobs.map(async ({ kind, target, owner }) => {
+      try {
+        switch (kind) {
+          case "ladder": await ladderStub(this.env).erase(owner); break;
+          case "duel": await duelStub(this.env, target).erase(owner); break;
+          case "room": await roomStub(this.env, target).erase(owner); break;
+          case "set": await setStub(this.env, target).erase(owner); break;
+          case "report": await statsStub(this.env, target).eraseReport(owner, target); break;
+        }
+        this.sql.exec("DELETE FROM erase_queue WHERE kind = ? AND target = ?", kind, target);
+      } catch {
+        // A failing target shouldn't delay work on healthy objects.
+        console.warn("Account cleanup will retry", kind);
+        this.sql.exec("UPDATE erase_queue SET retry_at = ? WHERE kind = ? AND target = ?", Date.now() + 60_000, kind, target);
+      }
+    }));
+    const next = this.sql.exec<{ retry_at: number }>("SELECT retry_at FROM erase_queue ORDER BY retry_at LIMIT 1").toArray()[0];
+    if (next) await this.ctx.storage.setAlarm(Math.max(Date.now() + 1000, next.retry_at));
+    else await this.ctx.storage.deleteAlarm();
+  }
+
   /** DuelDO pushes the player's view here after every change, so the home screen is one read. */
-  putDuel(view: DuelView): void {
+  async putDuel(view: DuelView): Promise<void> {
+    if (!this.profile()) {
+      // Creation of a duel or rematch may have been in flight when the account was erased.
+      this.sql.exec("INSERT OR IGNORE INTO erase_queue (kind, target, owner) VALUES ('duel', ?, ?)", view.id, view.players[view.you]!.id);
+      await this.ctx.storage.setAlarm(Date.now() + 1000);
+      return;
+    }
     this.sql.exec("INSERT OR REPLACE INTO duels (duel_id, view, updated_at) VALUES (?, ?, ?)", view.id, JSON.stringify(view), view.updatedAt);
+  }
+
+  forgetDuel(duelId: string): void {
+    this.sql.exec("DELETE FROM duels WHERE duel_id = ?", duelId);
   }
 
   listDuels(): DuelView[] {
@@ -75,16 +154,20 @@ export class UserDO extends SqliteDurableObject<Env> {
   }
 
   addSeen(questionIds: string[]): void {
+    if (!this.profile()) return;
     for (const id of questionIds) this.sql.exec("INSERT OR IGNORE INTO seen (question_id) VALUES (?)", id);
   }
 
   finishPoolSet(setId: string, questionIds: string[]): void {
+    if (!this.profile()) return;
     this.sql.exec("INSERT OR IGNORE INTO pool_played (set_id, finished_at) VALUES (?, ?)", setId, Date.now());
     this.addSeen(questionIds);
   }
 
-  startPoolSet(setId: string): void {
+  startPoolSet(setId: string): boolean {
+    if (!this.profile()) return false;
     this.sql.exec("INSERT OR IGNORE INTO pool_started (set_id, started_at) VALUES (?, ?)", setId, Date.now());
+    return true;
   }
 
   /** Everything needed to choose the player's next set, in one read. */
@@ -100,6 +183,8 @@ export class UserDO extends SqliteDurableObject<Env> {
 
   /** Logs an answer and moves the category skill against the question's difficulty `b`. */
   recordAnswer(log: AnswerLog, b: number): void {
+    const userId = this.profile()?.id;
+    if (!userId) return;
     this.sql.exec(
       "INSERT INTO answers (question_id, category, scope, correct, ms, mode, at) VALUES (?, ?, ?, ?, ?, ?, ?)",
       log.questionId, log.category, log.scope, log.correct ? 1 : 0, log.ms, log.mode, log.at,
@@ -107,8 +192,7 @@ export class UserDO extends SqliteDurableObject<Env> {
     const row = this.skillRow(log.category);
     applyAnswer(row, log.correct, log.ms, b);
     this.sql.exec("INSERT OR REPLACE INTO skills (category, theta, answers, correct, total_ms) VALUES (?, ?, ?, ?, ?)", row.category, row.theta, row.answers, row.correct, row.totalMs);
-    const userId = this.profile()?.id;
-    if (userId) this.ctx.waitUntil(ladderStub(this.env).put(userId, { category: row.category, theta: row.theta, answers: row.answers }));
+    this.ctx.waitUntil(ladderStub(this.env).put(userId, { category: row.category, theta: row.theta, answers: row.answers }));
   }
 
   /** One report per question, and only for a question the player has actually answered. */

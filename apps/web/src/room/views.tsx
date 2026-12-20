@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import type { RoomView } from "@whoswiser/shared";
 import { invitationQR } from "./qr";
 import { mascot, wordmark } from "../ui/brand";
+import { arrowOutIcon, checkIcon, crossIcon } from "../ui/dom";
 import { subjectIcon } from "../ui/subjects";
 import { VoteSummary } from "./ballot";
 import couch from "../../../../brand/sofa.webp";
@@ -109,7 +110,9 @@ function Facts({ room, tv }: { room: RoomView; tv: boolean }) {
     {explanation && <p>{explanation}</p>}
     <div><strong>{[level, share].filter(Boolean).join(" · ")}</strong>
       {!tv && source?.url.startsWith("https://") &&
-        <a href={source.url} target="_blank" rel="noopener noreferrer">Källa · {source.title} ↗</a>}
+        <a href={source.url} target="_blank" rel="noopener noreferrer">
+          Källa · {source.title} {arrowOutIcon}<span className="sofa-sr-only"> (öppnas i ny flik)</span>
+        </a>}
     </div>
   </aside>;
 }
@@ -164,7 +167,10 @@ export function Stage({ room, tv, deadline, answer, onTick }: {
         const state = i === room.correctChoice || (picked && room.yourAnswerCorrect === true) ? "right"
           : picked && (revealed || room.yourAnswerCorrect === false) ? "wrong" : "";
         const style = ["sofa-option", picked && "chosen", sending && pending === i && "pending", state].filter(Boolean).join(" ");
-        const content = <><b>{state === "right" ? "✓" : state === "wrong" ? "×" : "ABCD"[i]}</b>
+        const content = <><b>{state ? <>
+          {state === "right" ? checkIcon : crossIcon}
+          <span className="sofa-sr-only">{state === "right" ? "Rätt svar" : "Fel svar"}</span>
+        </> : "ABCD"[i]}</b>
           <span>{option}{revealed && <Names room={room} tv={tv} choice={i} />}</span></>;
         return room.you
           ? <button className={style} key={i} disabled={revealed || expired || room.choice !== null || sending}

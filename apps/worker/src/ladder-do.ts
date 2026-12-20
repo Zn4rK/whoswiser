@@ -29,6 +29,10 @@ export class LadderDO extends SqliteDurableObject<Env> {
     this.sql.exec("INSERT OR REPLACE INTO skills (user_id, category, theta, answers) VALUES (?, ?, ?, ?)", userId, entry.category, entry.theta, entry.answers);
   }
 
+  erase(userId: string): void {
+    this.sql.exec("DELETE FROM skills WHERE user_id = ?", userId);
+  }
+
   /** Per category: percent of the other rated players below this player. Categories without enough players are left out. */
   percentiles(userId: string): Record<string, number> {
     const result: Record<string, number> = {};

@@ -15,7 +15,7 @@ import {
 } from "@whoswiser/shared";
 import { bankSv } from "@whoswiser/shared/bank";
 import { needsReview, toAdminQuestion, type ReportNote } from "./admin";
-import { directoryStub, type Env } from "./env";
+import { directoryStub, userStub, type Env } from "./env";
 import { attempt, type Result } from "./result";
 
 /**
@@ -29,6 +29,7 @@ export class StatsDO extends SqliteDurableObject<Env> {
       "CREATE TABLE IF NOT EXISTS report_notes (question_id TEXT NOT NULL, reason TEXT NOT NULL, note TEXT NOT NULL, at INTEGER NOT NULL)",
     ]] },
     "0002_notes_by_question": { chunks: [["CREATE INDEX IF NOT EXISTS notes_by_question ON report_notes (question_id, at DESC)"]] },
+    "0003_note_author": { chunks: [["ALTER TABLE report_notes ADD COLUMN user_id TEXT"]] },
   };
 
   constructor(ctx: DurableObjectState, env: Env) {
@@ -48,13 +49,19 @@ export class StatsDO extends SqliteDurableObject<Env> {
     return toStatsView(this.load(questionId), false);
   }
 
-  async report(questionId: string, reason: ReportReason, note: string): Promise<void> {
+  async report(questionId: string, reason: ReportReason, note: string, userId: string): Promise<void> {
+    if (note && !await userStub(this.env, userId).profile()) return;
     const stats = this.load(questionId);
     const was = stats.quarantined;
     recordReport(stats, reason);
     this.save(questionId, stats);
-    if (note) this.sql.exec("INSERT INTO report_notes (question_id, reason, note, at) VALUES (?, ?, ?, ?)", questionId, reason, note, Date.now());
+    if (note) this.sql.exec("INSERT INTO report_notes (question_id, reason, note, at, user_id) VALUES (?, ?, ?, ?, ?)", questionId, reason, note, Date.now(), userId);
     if (stats.quarantined && !was) await directoryStub(this.env).setQuarantined(questionId, true);
+  }
+
+  /** Difficulty and review totals are anonymous. Free text is specific to its author. */
+  eraseReport(userId: string, questionId: string): void {
+    this.sql.exec("DELETE FROM report_notes WHERE user_id = ? AND question_id = ?", userId, questionId);
   }
 
   /** Everything in this shard a reviewer should look at. */

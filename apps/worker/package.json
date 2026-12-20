@@ -1,10 +1,10 @@
 {
   "name": "@whoswiser/worker",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "wrangler dev --var AUTH_SECRET:dev-only-secret-change-me --var ADMIN_TOKEN:dev-only-admin-token",
+    "dev": "wrangler dev src/dev.ts --local-upstream 127.0.0.1 --var AUTH_SECRET:dev-only-secret-change-me --var ADMIN_TOKEN:dev-only-admin-token",
     "deploy": "wrangler deploy",
     "build": "wrangler deploy --dry-run --outdir dist",
     "test": "vitest run",
@@ -14,6 +14,7 @@
     "@whoswiser/shared": "*",
     "durable-db": "^0.15.1",
     "hono": "^4.6.0",
+    "jose": "^6.3.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {

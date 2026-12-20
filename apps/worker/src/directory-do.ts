@@ -37,6 +37,10 @@ export class DirectoryDO extends SqliteDurableObject<Env> {
     throw new Error("Unable to allocate an invite code");
   }
 
+  async release(code: string, duelId: string): Promise<void> {
+    this.sql.exec("DELETE FROM codes WHERE code = ? AND duel_id = ?", code, duelId);
+  }
+
   async lookup(code: string): Promise<string | null> {
     const row = await this.directory.selectFrom("codes")
       .select("duelId").where("code", "=", code.toUpperCase()).executeTakeFirst();

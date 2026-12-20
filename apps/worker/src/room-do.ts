@@ -6,7 +6,7 @@ import {
 } from "@whoswiser/shared";
 import { bankSv } from "@whoswiser/shared/bank";
 import { verifyToken } from "./auth";
-import { directoryStub, type Env } from "./env";
+import { directoryStub, userStub, type Env } from "./env";
 import { attempt, type Result } from "./result";
 
 interface Seat { ticket?: string; host?: string }
@@ -197,7 +197,7 @@ export class RoomDO extends SqliteDurableObject<Env> {
   async fetch(request: Request) {
     const role = new URL(request.url).searchParams.get("role");
     const header = request.headers.get("Authorization");
-    const user = header ? await verifyToken(header.replace(/^Bearer /, ""), this.env.AUTH_SECRET) : null;
+    const user = header ? await verifyToken(header.replace(/^Bearer /, ""), this.env) : null;
     const initial = this.view(user ?? undefined);
     if (!initial.ok) return new Response("Unknown room", { status: 404 });
     if (header && (role === "guest" || user !== this.room?.host)) return new Response("Not the host", { status: 403 });
@@ -270,14 +270,28 @@ export class RoomDO extends SqliteDurableObject<Env> {
     ws.close(code === 1005 || code === 1006 ? 1000 : code);
   }
 
+  async erase(userId: string): Promise<void> {
+    // An expired room code may already have been assigned to a different host.
+    if (this.room?.host === userId) await this.dispose();
+  }
+
+  private async dispose(): Promise<void> {
+    this.disposed = true;
+    this.room = undefined;
+    this.savedQuestions = undefined;
+    for (const ws of this.ctx.getWebSockets()) {
+      if (ws.readyState === WebSocket.OPEN) ws.close(4004, "Room expired");
+    }
+    await this.ctx.storage.deleteAlarm();
+    await this.ctx.storage.deleteAll();
+  }
+
   async alarm() {
     const room = this.room;
     const now = Date.now();
     if (!room || room.expiresAt <= now) {
-      this.disposed = true;
-      this.room = undefined;
-      for (const ws of this.ctx.getWebSockets()) ws.close(4004, "Room expired");
-      await this.ctx.storage.deleteAll();
+      if (room) this.ctx.waitUntil(userStub(this.env, room.host).forgetRoom(room.code));
+      await this.dispose();
       return;
     }
     const view = roomView(room, now);

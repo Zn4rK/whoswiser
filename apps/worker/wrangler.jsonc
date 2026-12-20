@@ -17,6 +17,7 @@
   },
   "durable_objects": {
     "bindings": [
+      { "name": "ACCOUNTS", "class_name": "AccountDO" },
       { "name": "ROOM", "class_name": "RoomDO" },
       { "name": "USER", "class_name": "UserDO" },
       { "name": "DUEL", "class_name": "DuelDO" },
@@ -30,6 +31,7 @@
   "migrations": [
     { "tag": "v1", "new_sqlite_classes": ["UserDO", "DuelDO", "SetDO", "DirectoryDO"] },
     { "tag": "v2", "new_sqlite_classes": ["StatsDO", "LadderDO"] },
-    { "tag": "v3", "new_sqlite_classes": ["RoomDO"] }
+    { "tag": "v3", "new_sqlite_classes": ["RoomDO"] },
+    { "tag": "v4", "new_sqlite_classes": ["AccountDO"] }
   ]
 }

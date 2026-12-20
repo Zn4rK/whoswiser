@@ -429,6 +429,15 @@ export const sofa = defineGlobalStyles({
     placeItems: "center",
     flex: "none"
   },
+  ".sofa-option b svg": { width: "1.28em", height: "1.28em" },
+  ".sofa-sr-only": {
+    position: "absolute",
+    width: "1px",
+    height: "1px",
+    overflow: "hidden",
+    clipPath: "inset(50%)",
+    whiteSpace: "nowrap"
+  },
   ".sofa-option:disabled": { cursor: "default", opacity: "1" },
   ".sofa .sofa-option:is(.pending, .chosen)": { ...golden },
   ".sofa .sofa-option.right": {
@@ -550,7 +559,14 @@ export const sofa = defineGlobalStyles({
     fontSize: ".86em",
     background: "#ffffffd9"
   },
-  ".sofa-voted strong": { color: "#136952" },
+  ".sofa-voted strong": {
+    color: "#136952",
+    display: "flex",
+    justifyContent: "center",
+    alignItems: "center",
+    gap: space.tight
+  },
+  ".sofa-voted strong svg": { width: "1.15em", height: "1.15em", flex: "none" },
   ".sofa-poll strong, .sofa-voted .subject-icon": { color: "#5730cc" },
   ".sofa-poll > span": { fontSize: ".91em", fontWeight: "600" },
   ".sofa-poll strong": { lineHeight: "1.24" },
@@ -576,6 +592,7 @@ export const sofa = defineGlobalStyles({
     textDecoration: "underline",
     textUnderlineOffset: ".15em"
   },
+  ".sofa-fact a svg": { display: "inline-block", width: "1em", height: "1em", verticalAlign: "-.14em" },
   ".sofa-picks": {
     font: "650 .82em/1.2 var(--body)",
     display: "block",
@@ -652,13 +669,15 @@ export const sofa = defineGlobalStyles({
     color: "#fff"
   },
   ".sofa-ballot header button": {
-    fontSize: "1.6em",
+    display: "grid",
+    placeItems: "center",
     minWidth: "44px",
     height: "44px",
     borderRadius: "50%",
     background: "#eee7ff",
     color: "#5226cb"
   },
+  ".sofa-ballot header button svg": { width: "24px", height: "24px" },
   ".sofa-vote-body": {
     padding: space.card,
     overflow: "auto",
@@ -748,8 +767,7 @@ export const sofa = defineGlobalStyles({
     minHeight: "44px"
   },
   ".sofa-save .sofa-cta": { paddingInline: space.inset, flex: "1" },
-  ".sofa-categories [aria-pressed=true]::after": {
-    content: '"✓"',
+  ".sofa-check": {
     fontSize: ".8em",
     position: "absolute",
     top: "-.42em",
@@ -763,6 +781,7 @@ export const sofa = defineGlobalStyles({
     placeItems: "center",
     boxShadow: "0 0 0 2px #f5f2ff"
   },
+  ".sofa-check svg": { width: "1em", height: "1em" },
   ".sofa-categories [aria-pressed=true]": { position: "relative" },
   "@media (hover: hover) and (pointer: fine)": {
     ".sofa :is(.sofa-cta, .sofa-option, .sofa-categories button):enabled:hover:not(:active)": {

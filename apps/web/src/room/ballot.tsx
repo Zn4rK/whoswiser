@@ -1,5 +1,6 @@
 import { Fragment, useState } from "react";
 import { MIXED_CATEGORY, type RoomView, type RoomVote } from "@whoswiser/shared";
+import { checkIcon, crossIcon } from "../ui/dom";
 import { subjectIcon } from "../ui/subjects";
 
 type Voting = NonNullable<RoomView["voting"]>;
@@ -15,7 +16,7 @@ export function VoteSummary({ voting, total }: { voting: Voting; total: number }
 // Only the TV and native host receive every lobby update. Each guest sees their own confirmed vote.
 export function MyVote({ vote }: { vote: RoomVote }) {
   return <div className="sofa-voted" role="status">
-    <strong>✓ Din röst är sparad</strong>
+    <strong>{checkIcon}Din röst är sparad</strong>
     <div>{vote.categories.map(name => <span key={name}>{subjectIcon(name)}{name}</span>)}
       {vote.count && <span>{vote.count}{vote.count === 1 ? " fråga" : " frågor"}</span>}
     </div>
@@ -47,7 +48,7 @@ export function Ballot({ voting, submit, close }: {
   }}>
     <header>
       <h2 id="ballot-heading">Rösta på quizet</h2>
-      <button type="button" onClick={close} aria-label="Stäng">×</button>
+      <button type="button" onClick={close} aria-label="Stäng">{crossIcon}</button>
     </header>
     <div className="sofa-vote-body">
       <h3>Hur många frågor?</h3>
@@ -63,6 +64,7 @@ export function Ballot({ voting, submit, close }: {
         <button type="button" key={name} onClick={() => toggle(name)} aria-label={name}
           aria-pressed={selected.has(name)} disabled={!selected.has(name) && selected.size === 3 && name !== MIXED_CATEGORY}>
           {subjectIcon(name)}{name}
+          {selected.has(name) && <span className="sofa-check">{checkIcon}</span>}
         </button>)}</div>
     </div>
     <div className="sofa-save">

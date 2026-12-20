@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { APP_NAME, CATEGORIES, RoomCodeSchema } from "@whoswiser/shared";
 import { mascot, wordmark } from "./ui/brand";
-import { svg } from "./ui/dom";
+import { arrowUpIcon, svg } from "./ui/dom";
 import { subjectIcon } from "./ui/subjects";
 import { arrow, ModeArt, phoneIcon, Playroom, ScreenWave, tvIcon } from "./ui/playroom";
 
@@ -50,7 +50,7 @@ function Invitation({ code }: { code: string }) {
     </button>
     {feedback && <span role="status">{feedback}</span>}
     <a className="sun-button" href={"whoswiser://join/" + code}>Öppna i appen {arrow}</a>
-    <p>Du kan också välja <b>Ange duellkod</b> i appen och skriva in koden ovan.</p>
+    <p>Logga in med Apple eller Google i appen. Du kan också välja <b>Ange duellkod</b> och skriva in koden ovan.</p>
     <a href="/">Till soffquiz</a>
   </>;
 }
@@ -63,6 +63,7 @@ const modes = [
 
 const faq = [
   ["Behöver alla ladda ner appen?", "Bara den som startar och leder ett soffquiz behöver appen för iOS eller Android. Gästerna spelar direkt i webbläsaren utan konto. Duell och Mot alla spelar du i appen."],
+  ["När behöver jag ett konto?", "I en duell loggar båda spelarna in med Apple eller Google i appen. Du kan spela Mot alla och Soffquiz som gäst."],
   ["Hur hittar jag rumskoden?", "Välj Soffquiz i appen. Koden med sex tecken syns under QR-koden på värdens mobil och på tv:n. Har du fått fem tecken är det en duellkod. Välj Ange duellkod i appen."],
   ["Kan vi spela utan Chromecast?", "Ja. Öppna tv-vyn i en webbläsare på en större skärm och ange rumskoden. Ni kan också spela med bara mobilerna."],
   ["Hur väljer vi ämnen och antal frågor?", "Tryck på Rösta på quizet i lobbyn. Välj upp till tre favoriter eller Blandat och önska hur många frågor ni vill spela. Utan röster får ni tio blandade frågor."],
@@ -114,7 +115,8 @@ function GameInfo() {
     <footer><div className="bound">
       <a href="#start">{wordmark()}</a>
       <a href="/tv">{tvIcon} Visa på tv</a>
-      <a href="#start">Till rumskoden ↑</a>
+      <a href="/account/delete">Radera konto</a>
+      <a href="#start">Till rumskoden {arrowUpIcon}</a>
     </div></footer>
   </>;
 }

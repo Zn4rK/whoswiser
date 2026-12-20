@@ -7,7 +7,7 @@ import { Player } from "./client";
 
 describe("accounts", () => {
   it("signs up a guest and rejects missing or forged tokens", async () => {
-    const anna = await Player.signUp("Anna");
+    const anna = await Player.guest("Anna");
     expect(await anna.call("GET", "/me")).toEqual({ id: anna.id, name: "Anna" });
     expect((await exports.default.fetch("http://test/api/me")).status).toBe(401);
     const forged = await exports.default.fetch("http://test/api/me", { headers: { Authorization: `Bearer ${anna.id}.AAAA` } });

@@ -6,6 +6,11 @@ export class Player {
   private constructor(readonly session: Session) {}
 
   static async signUp(name: string): Promise<Player> {
+    const guest = await Player.guest(name);
+    return new Player(await guest.call<Session>("POST", "/auth/test-account"));
+  }
+
+  static async guest(name: string): Promise<Player> {
     const response = await exports.default.fetch("http://test/api/users", { method: "POST", body: JSON.stringify({ name }) });
     return new Player(await response.json());
   }

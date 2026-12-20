@@ -11,11 +11,27 @@ async function boot() {
     location.replace(SITE_ORIGIN + location.pathname + location.search + location.hash);
     return;
   }
+  const path = location.pathname;
+  const deleting = /^\/account\/delete\/?$/.test(path);
+  const fragment = deleting ? location.hash.slice(1) : "";
+  if (deleting && (location.hash || location.search)) history.replaceState(null, "", "/account/delete");
   installFonts();
   const root = document.getElementById("app")!;
   root.style.setProperty("--sky", `url("${sky}")`);
   const renderer = createRoot(root);
-  const path = location.pathname;
+  if (deleting) {
+    document.title = "Radera konto · " + APP_NAME;
+    try {
+      const { accountDeletion } = await import("./account-delete");
+      renderer.render(accountDeletion(fragment));
+    } catch {
+      renderer.render(<main className="deletion"><section>
+        <h1>Det gick inte att läsa in sidan</h1>
+        <a href="/account/delete">Försök igen</a>
+      </section></main>);
+    }
+    return;
+  }
   const room = roomPath(path);
   if (room) {
     try {

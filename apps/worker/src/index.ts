@@ -29,7 +29,9 @@ import {
   type Session,
   type User,
 } from "@whoswiser/shared";
-import { signToken, verifyToken } from "./auth";
+import { identity } from "./identity";
+export { AccountDO } from "./account-do";
+import { authenticate, signToken, verifyToken, type Viewer } from "./auth";
 import { catalog } from "./catalog";
 import { directoryStub, duelStub, roomStub, setStub, STATS_SHARDS, statsShard, statsStub, userStub, type Env } from "./env";
 import { unwrap } from "./result";
@@ -43,7 +45,7 @@ export { DuelDO } from "./duel-do";
 export { SetDO } from "./set-do";
 export { UserDO } from "./user-do";
 
-type App = { Bindings: Env; Variables: { userId: string } };
+type App = { Bindings: Env; Variables: { userId: string; viewer: Viewer } };
 const fail = (code: ErrorCode, message: string = code) => Response.json({ error: { code, message } }, { status: HTTP_STATUS[code] });
 
 const app = new Hono<App>().basePath("/api");
@@ -66,6 +68,8 @@ app.use("*", async (c, next) => {
   await next();
 });
 
+app.route("/auth", identity);
+
 app.post("/users", async (c) => {
   const { name } = SignUpRequestSchema.parse(await c.req.json());
   const user: User = { id: crypto.randomUUID(), name };
@@ -82,7 +86,7 @@ const duelIdFor = async (env: Env, code: string) => {
 /** Public on purpose: a newcomer sees who is challenging them before picking a name. */
 app.get("/invites/:code", async (c) => {
   const duelId = await duelIdFor(c.env, c.req.param("code"));
-  const viewer = await verifyToken(c.req.header("Authorization")?.replace(/^Bearer /, ""), c.env.AUTH_SECRET);
+  const viewer = await verifyToken(c.req.header("Authorization")?.replace(/^Bearer /, ""), c.env);
   return c.json(await unwrap(duelStub(c.env, duelId).invite(viewer ?? "")));
 });
 
@@ -120,18 +124,18 @@ app.get("/rooms/:code/ws", async (c) => {
 
 // A host plays under their authenticated account UUID, never a client-supplied ID.
 // The guest ticket schema excludes UUIDs, including in WebSocket commands.
-async function roomSeat(headers: Headers, secret: string): Promise<string | undefined> {
+async function roomSeat(headers: Headers, env: Env): Promise<string | undefined> {
   const ticket = headers.get("X-Room-Ticket");
   if (ticket !== null) return RoomTicketSchema.parse(ticket);
   const bearer = headers.get("Authorization");
   if (!bearer) return undefined;
-  const id = await verifyToken(bearer.replace(/^Bearer /, ""), secret);
+  const id = await verifyToken(bearer.replace(/^Bearer /, ""), env);
   if (!id) throw new GameError("unauthorized");
   return id;
 }
 
 app.get("/rooms/:code", async (c) => {
-  const ticket = await roomSeat(c.req.raw.headers, c.env.AUTH_SECRET);
+  const ticket = await roomSeat(c.req.raw.headers, c.env);
   return c.json(await unwrap(roomStub(c.env, RoomCodeSchema.parse(c.req.param("code"))).view(ticket)));
 });
 
@@ -151,14 +155,14 @@ app.post("/rooms/:code/leave", async (c) => {
 });
 
 app.post("/rooms/:code/vote", async (c) => {
-  const ticket = await roomSeat(c.req.raw.headers, c.env.AUTH_SECRET);
+  const ticket = await roomSeat(c.req.raw.headers, c.env);
   if (!ticket) throw new GameError("unauthorized");
   const { game, ...vote } = RoomVoteRequestSchema.parse(await c.req.json());
   return c.json(await unwrap(roomStub(c.env, RoomCodeSchema.parse(c.req.param("code"))).vote(ticket, vote, game)));
 });
 
 app.post("/rooms/:code/answer", async (c) => {
-  const ticket = await roomSeat(c.req.raw.headers, c.env.AUTH_SECRET);
+  const ticket = await roomSeat(c.req.raw.headers, c.env);
   if (!ticket) throw new GameError("unauthorized");
   const { index, choice, game } = RoomAnswerSchema.parse(await c.req.json());
   return c.json(await unwrap(roomStub(c.env, RoomCodeSchema.parse(c.req.param("code"))).answer(ticket, index, choice, game)));
@@ -168,11 +172,17 @@ app.post("/rooms/:code/answer", async (c) => {
 app.use("*", async (c, next) => {
   const socket = c.req.header("Upgrade") === "websocket" && c.req.path.endsWith("/ws");
   const token = c.req.header("Authorization")?.replace(/^Bearer /, "") ?? (socket ? c.req.query("token") : undefined);
-  const userId = await verifyToken(token, c.env.AUTH_SECRET);
-  if (!userId) throw new GameError("unauthorized");
-  c.set("userId", userId);
+  const viewer = await authenticate(token, c.env);
+  if (!viewer) throw new GameError("unauthorized");
+  c.set("userId", viewer.id);
+  c.set("viewer", viewer);
   await next();
 });
+
+const requireAccount: import("hono").MiddlewareHandler<App> = async (c, next) => {
+  if (!c.var.viewer.provider) throw new GameError("account_required");
+  await next();
+};
 
 const me = async (c: { env: Env; var: { userId: string } }): Promise<User> => {
   const user = await userStub(c.env, c.var.userId).profile();
@@ -201,7 +211,12 @@ app.on("POST", ["/rooms", "/rooms/"], async (c) => {
   for (let attempt = 0; attempt < 5; attempt++) {
     const code = randomCode(CODE_ALPHABET, 6, () => crypto.getRandomValues(new Uint32Array(1))[0]! / 2 ** 32);
     const room = await roomStub(c.env, code).create(code, host.id, blocked, play ? host.name : undefined);
-    if (room) return c.json(room);
+    if (!room) continue;
+    if (!await userStub(c.env, host.id).trackRoom(code)) {
+      await roomStub(c.env, code).erase(host.id);
+      throw new GameError("unauthorized");
+    }
+    return c.json(room);
   }
   throw new Error("Unable to allocate a room");
 });
@@ -235,9 +250,13 @@ app.post("/rooms/:code/next", async (c) => {
   return c.json(await unwrap(roomStub(c.env, RoomCodeSchema.parse(c.req.param("code"))).next(c.var.userId, index, game)));
 });
 
-app.get("/me", async (c) => c.json(await me(c)));
+app.get("/me", async (c) => c.json({ ...await me(c), provider: c.var.viewer.provider }));
 app.get("/duels", async (c) => c.json(await userStub(c.env, c.var.userId).listDuels()));
 
+// Guests may still fetch the home list, but no match, invite acceptance or
+// duel socket can be opened until this exact session has a verified identity.
+app.use("/duels/*", requireAccount);
+app.use("/invites/:code/join", requireAccount);
 app.post("/duels", async (c) => {
   const id = crypto.randomUUID();
   const code = await directoryStub(c.env).claim(id);
@@ -277,7 +296,7 @@ app.post("/invites/:code/join", async (c) => {
 app.post("/reports", async (c) => {
   const request = ReportRequestSchema.parse(await c.req.json());
   const result = await unwrap(userStub(c.env, c.var.userId).report(request));
-  if (result.accepted) await statsStub(c.env, request.questionId).report(request.questionId, request.reason, request.note ?? "");
+  if (result.accepted) await statsStub(c.env, request.questionId).report(request.questionId, request.reason, request.note ?? "", c.var.userId);
   return c.json(result);
 });
 

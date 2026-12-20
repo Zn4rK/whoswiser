@@ -1,3 +1,4 @@
+import type { AccountDO } from "./account-do";
 import { hashSeed } from "@whoswiser/shared";
 import type { DirectoryDO } from "./directory-do";
 import type { DuelDO } from "./duel-do";
@@ -16,6 +17,13 @@ export interface Env {
   STATS: DurableObjectNamespace<StatsDO>;
   LADDER: DurableObjectNamespace<LadderDO>;
   AUTH_SECRET: string;
+  ACCOUNTS: DurableObjectNamespace<AccountDO>;
+  GOOGLE_CLIENT_ID?: string;
+  GOOGLE_CLIENT_SECRET?: string;
+  APPLE_SERVICE_ID?: string;
+  APPLE_TEAM_ID?: string;
+  APPLE_KEY_ID?: string;
+  APPLE_PRIVATE_KEY?: string;
   /** Unlocks /api/admin/*. Unset means the admin endpoints are closed. */
   ADMIN_TOKEN?: string;
 }
@@ -36,3 +44,5 @@ export const statsShard = (env: Env, shard: number) => env.STATS.get(env.STATS.i
 export const statsStub = (env: Env, questionId: string) => statsShard(env, hashSeed(questionId) % STATS_SHARDS);
 export const ladderStub = (env: Env) => env.LADDER.get(env.LADDER.idFromName("ladder"));
 export const roomStub = (env: Env, code: string) => env.ROOM.get(env.ROOM.idFromName(code));
+
+export const accountStub = (env: Env) => env.ACCOUNTS.getByName("identity");

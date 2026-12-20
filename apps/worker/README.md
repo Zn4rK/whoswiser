@@ -5,6 +5,7 @@ for SQLite storage in Durable Objects.
 
 | Object | One per | Stores | Notes |
 | --- | --- | --- | --- |
+| `AccountDO` | (single) | login transactions, hashed provider identities and sessions, retired guest IDs and a deletion queue | enforces one account per provider subject |
 | `UserDO` | player | profile, index of duels (the player's own view of each), seen questions, begun and finished pool sets, every answer, skill per category, own reports | the home screen and the profile are single reads |
 | `DuelDO` | duel | the authoritative duel state | single writer, so turns cannot race; `alarm()` forfeits an expired turn; hibernating WebSockets tell an open duel screen to refetch |
 | `SetDO` | pool set, mixed or category | every run, finished results, per-question right counts | addressed by set id, which carries the category id from the taxonomy (`natur-och-vader-003` vs `s003`); ranking and distribution are SQL aggregates over real results only |
@@ -135,13 +136,38 @@ secret is not set:
 
 ## Auth
 
-Guests only. `POST /api/users` returns a token `<userId>.<HMAC-SHA256>` signed with
-`AUTH_SECRET`. Nothing is stored per session. Send it as `Authorization: Bearer …`.
-Only the duel WebSocket accepts `?token=`. `GET /api/invites/:code` is public so that an invited
-newcomer can see who is challenging them.
+Duels require a verified account for both players, including invitations and rematches.
+`POST /api/users` creates a guest profile for Mot alla and Soffquiz. A player joining
+via QR uses a room ticket and never needs an account. Guests can save their progress
+by linking a provider that has no existing account. A successful link retires the guest token.
 
-The local dev script supplies fixed development secrets. Keep it on loopback.
-Use independent secrets for deployment. The API requires `AUTH_SECRET`.
+Set the following Worker secrets from `apps/worker` with `npx wrangler secret put NAME`.
+Keep them out of source control, the web bundle and the native clients. Keep the existing
+`AUTH_SECRET` stable. It signs guest tokens and protects stored Apple revocation credentials.
+
+| Provider | Console setup | Worker secrets |
+| --- | --- | --- |
+| [Google](https://developers.google.com/identity/openid-connect/reference) | Web application client with redirect URI `https://whoswiser.com/api/auth/callback/google` | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` |
+| [Apple](https://developer.apple.com/help/account/capabilities/configure-sign-in-with-apple-for-the-web) | Enable Sign in with Apple for the primary App ID `com.whoswiser.app` and associate a Services ID. Register `whoswiser.com` and return URL `https://whoswiser.com/api/auth/callback/apple`. Create a Sign in with Apple key for the same app. | `APPLE_SERVICE_ID`, `APPLE_TEAM_ID`, `APPLE_KEY_ID`, `APPLE_PRIVATE_KEY` (the complete PKCS#8 .p8 file, with newlines or escaped `\n`) |
+
+`GET /api/auth/providers` reports whether each provider has all its settings. Check the
+full login and cancellation flows on both platforms with test accounts after configuration.
+The app opens the Worker authorization URL in a system browser. The Worker verifies the
+provider response and returns a short-lived code bound to the initiating app's proof.
+The player chooses a nickname. The game never asks for email, contacts or a password.
+Send the resulting 90-day session as `Authorization: Bearer …`. The duel WebSocket
+also accepts `?token=`. `POST /api/auth/logout` signs out the current device.
+
+`POST /api/auth/delete` invalidates sessions on all devices and removes the profile.
+The [web deletion page](https://whoswiser.com/account/delete) requires a fresh provider
+login and explicit confirmation. Durable alarms clear shared game data and retry Apple
+revocation. Retired guest identifiers prevent old signed tokens from restoring access.
+Older anonymous reports cannot be associated with an account. Legacy rooms expire
+after four hours.
+
+`npm run dev:worker` starts `src/dev.ts` with local secrets for simulator testing.
+Keep this server on loopback. The simulator-only test account route needs a valid
+local guest session. Production deploys `src/index.ts`, which excludes this route.
 
 ## Endpoints
 
@@ -161,7 +187,7 @@ npm run deploy
 
 The `whoswiser` Worker serves `apps/web/dist` as static assets on `whoswiser.com`
 and `www.whoswiser.com`. Browser navigation falls back to the React app for room
-and invitation links. Requests to `/api/*` always reach the Worker first. `wrangler.test.jsonc` is the same without assets, so tests need no web build.
+and invitation links. Requests to `/api/*` always reach the Worker first. `wrangler.test.jsonc` uses the local entry point without assets, so tests need no web build.
 The Vitest 4 integration tests call the Worker through `exports.default.fetch`.
 Each test creates its own players. The migration test uses `evictDurableObject` to
 exercise a fresh constructor against populated storage.

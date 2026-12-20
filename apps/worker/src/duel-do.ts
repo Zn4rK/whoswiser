@@ -25,6 +25,8 @@ import { directoryStub, duelStub, userStub, type Env } from "./env";
 import { answerResponse, peekStats, recordAnswer } from "./record";
 import { attempt, type Result } from "./result";
 
+const unknownDuel = { ok: false, code: "not_found", message: "Unknown duel" } as const;
+
 /**
  * One per duel and the only writer of its state, so turns can't race.
  * The rules live in @whoswiser/shared; this class adds persistence, the turn
@@ -56,7 +58,31 @@ export class DuelDO extends SqliteDurableObject<Env> {
     return viewFor(this.state, 0, bankSv);
   }
 
-  invite(userId: string): Result<InviteInfo> {
+  /** Clear both indexes before discarding the only copy of their addresses. Safe to retry. */
+  async erase(userId: string): Promise<void> {
+    await this.ctx.blockConcurrencyWhile(async () => {
+      const state = this.state;
+      if (!state || seatOf(state, userId) === null) return;
+      await directoryStub(this.env).release(state.code, state.id);
+      for (const player of state.players) {
+        if (player.id !== userId) await userStub(this.env, player.id).forgetDuel(state.id);
+      }
+      await this.ctx.storage.deleteAlarm();
+      this.sql.exec("DELETE FROM duel");
+      this.state = null;
+      for (const ws of this.ctx.getWebSockets()) {
+        if (ws.readyState === WebSocket.OPEN) ws.close(4004, "Duel removed");
+      }
+    });
+  }
+
+  private async hostActive(): Promise<boolean> {
+    const host = this.state?.players[0];
+    return !!host && !!await userStub(this.env, host.id).profile();
+  }
+
+  async invite(userId: string): Promise<Result<InviteInfo>> {
+    if (!await this.hostActive()) return unknownDuel;
     return attempt(() => {
       const state = this.loaded();
       const view = viewFor(state, 0, bankSv);
@@ -71,6 +97,7 @@ export class DuelDO extends SqliteDurableObject<Env> {
   }
 
   async join(user: User): Promise<Result<DuelView>> {
+    if (!await this.hostActive()) return unknownDuel;
     return this.mutate((state) => {
       joinDuel(state, user, Date.now());
       return viewFor(state, this.seat(user.id), bankSv);
@@ -81,10 +108,11 @@ export class DuelDO extends SqliteDurableObject<Env> {
     const seat = attempt(() => this.seat(userId));
     if (!seat.ok) return seat;
     if (settle(this.loaded(), bankSv, Date.now())) await this.commit();
-    return { ok: true, value: viewFor(this.loaded(), seat.value, bankSv) };
+    return attempt(() => viewFor(this.loaded(), seat.value, bankSv));
   }
 
   async pick(userId: string, category: string): Promise<Result<DuelView>> {
+    if (!this.state) return unknownDuel;
     const [seenLists, quarantined] = await Promise.all([
       Promise.all(this.loaded().players.map((p) => userStub(this.env, p.id).seen())),
       directoryStub(this.env).quarantined(),
@@ -103,6 +131,7 @@ export class DuelDO extends SqliteDurableObject<Env> {
   }
 
   async answer(userId: string, request: AnswerRequest, stream = false): Promise<Result<Response>> {
+    if (!this.state) return unknownDuel;
     const slotOf = () => {
       const seat = seatOf(this.loaded(), userId);
       return seat === null ? undefined : this.loaded().rounds[request.round]?.slots[seat][request.index];
@@ -110,6 +139,7 @@ export class DuelDO extends SqliteDurableObject<Env> {
     const fresh = isPending(slotOf());
     const result = await this.mutate((state) => answerQuestion(state, this.seat(userId), request, bankSv, Date.now()));
     if (!result.ok) return result;
+    if (!this.state) return unknownDuel;
     const round = this.loaded().rounds[request.round]!;
     const question = mustGet(bankSv, result.value.questionId);
     // A retried answer returns the stored result and is not counted twice.
@@ -125,7 +155,11 @@ export class DuelDO extends SqliteDurableObject<Env> {
     const state = this.loaded();
     if (state.players.length < 2) return { ok: false, code: "bad_request", message: "No opponent to rematch" };
     // Keep a second request from allocating another code while the first awaits the new duel.
-    const rematchId = state.rematchId ?? await this.ctx.blockConcurrencyWhile(async () => {
+    const rematchId = await this.ctx.blockConcurrencyWhile(async () => {
+      // The account can already be gone while this duel is still queued for cleanup.
+      const players = await Promise.all(state.players.map((player) => userStub(this.env, player.id).profile()));
+      if (players.some((player) => !player)) return null;
+      if (state.rematchId) return state.rematchId;
       const newId = crypto.randomUUID();
       const newCode = await directoryStub(this.env).claim(newId);
       const challenger = state.players[seat.value]!;
@@ -136,6 +170,7 @@ export class DuelDO extends SqliteDurableObject<Env> {
       await this.commit();
       return newId;
     });
+    if (!rematchId) return unknownDuel;
     return (await duelStub(this.env, rematchId).view(userId)) as Result<DuelView>;
   }
 
@@ -183,7 +218,7 @@ export class DuelDO extends SqliteDurableObject<Env> {
     const state = this.loaded();
     this.sql.exec("INSERT OR REPLACE INTO duel (id, state) VALUES (1, ?)", JSON.stringify(state));
     await this.schedule();
-    if (!notify) return;
+    if (!notify || this.state !== state) return;
     await Promise.all(state.players.map((p, i) => userStub(this.env, p.id).putDuel(viewFor(state, i as Seat, bankSv))));
     const message: ServerMessage = { type: "changed", duelId: state.id };
     for (const ws of this.ctx.getWebSockets()) ws.send(JSON.stringify(message));

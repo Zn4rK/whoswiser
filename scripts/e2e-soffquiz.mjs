@@ -249,6 +249,15 @@ async function nativeHost(client) {
   const { token } = await post("users", { name: "Värd" });
   assert.ok(token);
   headers.Authorization = "Bearer " + token;
+  const duel = await client.post("/api/duels", { headers, data: {} });
+  nativeTraffic.POST++;
+  assert.equal(duel.status(), 403, "Guest room hosts cannot challenge other players");
+  assert.equal((await duel.json()).error.code, "account_required");
+  if (base === "https://whoswiser.com") {
+    const testOnly = await client.post("/api/auth/test-account", { headers, data: {} });
+    nativeTraffic.POST++;
+    assert.equal(testOnly.status(), 404, "The simulator login must not be deployed");
+  }
   await post("rooms", { play: true }, { Origin: base });
   let view = await post("rooms", { play: true });
   const { code } = view;
@@ -589,6 +598,14 @@ const browser = await chromium.launch({
 });
 const client = await request.newContext({ baseURL: base });
 try {
+  const account = await browser.newPage({ viewport: { width: 320, height: 640 } });
+  await account.goto(base + "/account/delete#state=invalid&code=invalid");
+  await account.getByRole("heading", { name: "Radera ditt konto" }).waitFor({ timeout: 8000 });
+  assert.match(await account.getByRole("alert").innerText(), /samma flik/);
+  assert.equal(new URL(account.url()).hash, "");
+  assert.equal(await account.locator(".deletion-confirm").count(), 0);
+  assert.equal(await account.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+  await account.close();
   await play(browser, client);
 } finally {
   traffic["Native HTTP + gate checks"] = nativeTraffic;

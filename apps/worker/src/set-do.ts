@@ -48,13 +48,28 @@ export class SetDO extends SqliteDurableObject<Env> {
     return run ? answeredCount(run) : 0;
   }
 
+  erase(userId: string): void {
+    this.ctx.storage.transactionSync(() => {
+      const result = this.sql.exec<{ marks: string }>("SELECT marks FROM results WHERE user_id = ?", userId).toArray()[0];
+      if (result) {
+        [...result.marks].forEach((mark, idx) => {
+          if (mark === "1") this.sql.exec("UPDATE question_right SET players = players - 1 WHERE idx = ?", idx);
+        });
+        this.sql.exec("DELETE FROM results WHERE user_id = ?", userId);
+      }
+      this.sql.exec("DELETE FROM runs WHERE user_id = ?", userId);
+    });
+  }
+
   reveal(setId: string, userId: string): Result<QuestionView> {
     return attempt(() => {
       const set = this.set(setId);
       let run = this.run(userId);
       if (!run) {
         run = newPoolRun(set, userId);
-        this.ctx.waitUntil(userStub(this.env, userId).startPoolSet(set.id));
+        this.ctx.waitUntil(userStub(this.env, userId).startPoolSet(set.id).then((active) => {
+          if (!active) this.erase(userId);
+        }));
       }
       try {
         return revealPoolQuestion(run, set, bankSv, Date.now());

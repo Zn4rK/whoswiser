@@ -16,6 +16,7 @@ live in the [Android](../android/README.md) and [iOS](../ios/README.md) apps.
 | `/tv`, `/tv/:code` | Large-screen display with a QR code and live updates |
 | `/cast` | Web Receiver for Google Cast application `DF92C4B2` |
 | `/join/:code` | Validate a duel code locally and offer `whoswiser://join/:code` plus a copy button |
+| `/account/delete` | Verify a saved account with its provider, then request explicit confirmation before erasing it |
 
 The landing and invitation screens make no game API requests. Vite counts the questions
 in each category at build time and sends only the totals to the client. The app link
