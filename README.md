@@ -24,6 +24,28 @@ provides guest controls and a display. Use native build 0.5.0 or later for accou
 Players can start as guests in Soffquiz and Mot alla, then save their current profile
 from the app. Account deletion is available in Profile and [on the web](https://whoswiser.com/account/delete).
 
+### Daily quiz and progress
+
+[Today’s result](screens/native/android-daily.png) · [Collection](screens/native/android-collection.png) · [TV podium](screens/native/tv-results.png) · [Shared victory on iPhone](screens/native/ios-results.png)
+
+**Dagens utmaning** gives everyone the same ten mixed questions for the day.
+The first player starts the draw in the day's SetDO. The date rolls over at
+midnight in Stockholm. A game in progress can continue for another 30 minutes.
+The home screen also offers the most recently played unfinished regular set.
+`GET /api/progress` supplies these tickets, personal best, answer totals and
+head-to-head duel records. Older scores are recovered one per visit.
+
+Each ten correct answers in duels and pool play adds a level. Three more avatars
+unlock at 3, 10 and 15 correct answers. The owl gets a flower at 5 and a crown
+at 20. Choices are local to the device and profile. Subject ratings are separate.
+A streak of three or more correct answers triggers extra celebration in the current
+session. Personal answer sounds can be turned off in account settings.
+
+At the end of Soffquiz the podium shares positions for tied scores. The fastest
+correct answer is measured at the room server. A solo correct answer counts
+towards the second award when at least one other player guessed. Rematches
+reset both counters and keep the room.
+
 ### Game art and animation
 
 The clients share the [wordmark](brand/wordmark.svg), [owl](brand/owl.blend) and
@@ -32,32 +54,37 @@ editing it, refresh the native image with `rsvg-convert -w 1850 brand/wordmark.s
 For the friends and code illustrations, edit `brand/friends.svg` and `brand/code.svg`,
 then run `sh scripts/render-game-art.sh`.
 
-The owl waves when it appears, glances to the side after a pause and spins when
-tapped on the home screen. In [Blender](brand/owl.blend), the three clips are
-**Wave** (frames 1–36), **Spin** (37–72) and **Peek** (73–108). The
-[GLB](brand/owl.glb) contains the same animated model for other 3D tools.
+The owl is a single 3D mesh with 16 joints. Android uses OpenGL ES, iOS uses
+Metal and browsers use WebGL. Each renderer interpolates the same joint
+transforms from [owl.bin](brand/owl.bin). The motions are wave, spin, peek,
+sleep, cheer, shy and worry. A tap spins the owl on the home screen. Wearable
+parts share the head joint. No animation images are needed for a new accessory.
+The renderer stops between movements. Reduced motion keeps a static pose.
+A single poster covers initial loading and devices without a compatible GPU.
 
-| Motion | WebP sheets in `brand/` | Frame size | Playback |
-| --- | --- | --- | --- |
-| Owl | `owl_wave`, `owl_spin`, `owl_peek` | 320 × 320 | 18 fps for 2 s |
-| Bouncing cushion, glove bump, turning trophy | `motion_sofa`, `motion_duel`, `motion_trophy` | 192 × 192 | 24 fps for 1.5 s |
-
-Each sheet holds 36 frames in six rows. Clients play the rendered frames locally
-and use still images for reduced motion. The 3D scenes stay out of the client builds.
-
-To rebuild, edit `scripts/owl.py` or `scripts/modes.py`. Use Python 3.11 with
-`bpy==4.5.3`, FFmpeg and `cwebp` on PATH. From the repository root, render the
-owl, the three `play-*` stills and the three `motion_*` sheets in that order.
+The exporter [owl_rig.py](scripts/owl_rig.py) writes an OWL1 header, vertices,
+16-bit triangle indices for the body, crown and flower, and 36 samples per
+gesture. Keep the shader inputs and motion order in sync with all three clients.
+Use Python 3.11 with `bpy==4.5.3` to rebuild from [owl.py](scripts/owl.py).
+Run `node --test scripts/owl.test.mjs` to check the file layout, head attachments
+and camera bounds for all 252 poses. This check also runs during `npm test`.
 
 ```sh
-sh scripts/render-owl.sh /tmp/whoswiser-owl
+sh scripts/render-owl.sh /tmp/whoswiser-owl --rig-only
+```
+
+Omit `--rig-only` to export the [Blender scene](brand/owl.blend),
+[GLB](brand/owl.glb) and fallback still as well. This requires `cwebp`.
+
+The cushion, gloves and trophy use independent WebP sheets. Each sheet holds
+36 frames at 192 × 192 pixels and plays for 1.5 seconds. To rebuild with
+FFmpeg and `cwebp` on PATH, run the commands below. Add `--only sofa`,
+`--only duel` or `--only trophy` to target a single piece.
+
+```sh
 python3 scripts/modes.py brand
 python3 scripts/modes.py brand --motion
 ```
-
-Pass `--pack-only` after the owl output directory to reuse existing frames.
-For a single piece, add `--only sofa`, `--only duel` or `--only trophy` to either
-`modes.py` command.
 
 ### Layout and type
 
@@ -79,8 +106,8 @@ to update Android. The website and SwiftUI load the same source artwork directly
 | Panel | Start | End | Lower edge |
 | --- | --- | --- | --- |
 | Mot alla and final scores | `#FFE896` | `#FFB958` | `#DF8B37` |
-| Soffquiz, room codes and voting | `#FFE1DE` | `#F5B0B9` | `#D58D9B` |
-| Duels and invitations | `#D3F2ED` | `#90D6CE` | `#6CB3AE` |
+| Soffquiz, room codes and voting | `#FFE7DE` | `#F6C6C1` | `#DBA6A1` |
+| Duels and invitations | `#DFF3EE` | `#ADDBD6` | `#82BCB5` |
 | Profiles and friend codes | `#F1E3FF` | `#D5B3FB` | `#AD83D6` |
 
 Use dark plum for primary actions and outgoing messages. Mark selected votes with an

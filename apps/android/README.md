@@ -52,9 +52,9 @@ På startsidan öppnar **Mot alla** listan med ämnen. Under ugglan delar **Soff
 
 `QuizType` i `Typography.kt` använder Familjen Grotesk för hela spelet. Vikten är 400 för brödtext och chatt, 500 för svar, etiketter och kategorinamn, 600 för ämnen och knappar, 625 för frågor och 700 för rubriker och stora siffror. På mobilen är frågan 22–24 sp och svaren 18 sp. I helskärm används samma roller med storlek anpassad för tv. Apple och Google har egna knappstilar.
 
-Ugglan vinkar när den dyker upp och tittar åt sidan efter en paus. Tryck på den på välkomstskärmen eller startsidan för att få den att snurra. Vid ett rätt svar vinkar ugglan en gång vid beskedet. Vid ett fel tittar den åt sidan. Du kan gå vidare direkt. Soffkudden studsar, boxningshandskarna möts och pokalen snurrar i korta klipp på 1,5 sekunder.
+Ugglan animeras direkt i appen. `OwlRig.kt` använder OpenGL ES för att rita samma 3D-modell som på webben. Tryck på ugglan för att få den att snurra. Efter en stund somnar den. Den reagerar på svar och påminner om tiden när fem sekunder återstår. Vid minskad rörelse visas en stilla uggla. [Guiden till spelgrafiken](../../README.md#game-art-and-animation) beskriver hur modellen byggs. Soffkudden, handskarna och pokalen har kvar sina korta bildserier.
 
-Alla klipp består av 36 bildrutor. [Guiden till spelgrafiken](../../README.md#game-art-and-animation) beskriver hur du skapar dem från 3D-modellerna. `Motion.kt` läser in en bildserie i bakgrunden och släpper den efter uppspelning. När appen pausas eller systemets animationer är avstängda visas stillbilder.
+På startsidan finns **Dagens utmaning** med tio gemensamma frågor varje dag. Under **Profil → Min samling** kan du välja avatar och låsa upp en blomma efter fem rätt och en krona efter tjugo rätt i Mot alla och dueller. Dina val sparas på enheten per profil.
 
 `QuestionPaper.kt` ritar den ljust smörgula panelen bakom rubriken så att ämnet kan röra sig fritt. Svaren har samma färg tills du väljer. Vid rätt och fel rör sig symbolen på plats medan tryckytan ligger kvar.
 

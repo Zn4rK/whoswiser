@@ -56,11 +56,12 @@ modules on each edge. Leave another control inset above and below it for text.
 
 ## Motion
 
-The owl waves on arrival, glances to the side after a pause and spins on a tap
-on the home page. The cushion, boxing gloves and trophy move in turn. The
-[`Owl` and `Piece` components](src/ui/owl.tsx) load each WebP sheet on demand
-and draw its frames on a canvas. Leaving the viewport, hiding the page or
-putting Cast on standby stops playback. Reduced motion keeps the stills.
+The [owl](src/ui/owl-rig.ts) renders the same joint-driven mesh as both
+native apps. The first visible owl loads the model once. Each WebGL canvas
+holds the last pose between gestures. Reduced motion and receivers without WebGL
+use a still. The [Piece component](src/ui/owl.tsx) draws the cushion, gloves
+and trophy from WebP sheets. Leaving the viewport, hiding the page or putting
+Cast on standby stops playback.
 See [game art and animation](../../README.md#game-art-and-animation) for the
 source models, timing and render commands.
 
