@@ -34,6 +34,12 @@ class ApiError(val code: String) : IOException(when (code) {
 internal val wire = Json { ignoreUnknownKeys = true }
 internal val emptyBody = buildJsonObject {}
 
+// Only an explicit category selection can start a timed question.
+internal fun openRequest(category: String?) = buildJsonObject {
+    put("open", true)
+    if (category != null) put("category", category)
+}
+
 internal fun RoomVote.payload(game: Int) = buildJsonObject {
     put("game", game)
     putJsonArray("categories") { categories.forEach { add(it) } }
@@ -80,7 +86,7 @@ class Api(context: Context) {
     }
 
     internal suspend inline fun <reified T> loginRequest(path: String, data: JsonObject, linking: Boolean): T = try {
-        wire.decodeFromString(request("auth/$path", data, authenticated = linking))
+        request("auth/$path", data, authenticated = linking) { wire.decodeFromString<T>(it) }
     } catch (e: ApiError) {
         // A failed anonymous sign-in says nothing about a local guest session kept during switching.
         if (!linking && e.code == "unauthorized") throw ApiError("auth_failed")
@@ -88,16 +94,15 @@ class Api(context: Context) {
     }
 
     internal suspend fun providers(): Providers =
-        exchange(URL("$origin/api/auth/providers"), null, null) { http ->
-            wire.decodeFromString(http.inputStream.bufferedReader().use { it.readText() })
-        }
+        request("auth/providers", null, authenticated = false) { wire.decodeFromString<Providers>(it) }
 
     internal suspend inline fun <reified T> call(path: String, body: JsonObject? = null): T =
-        wire.decodeFromString(request(path, body))
+        request(path, body) { wire.decodeFromString<T>(it) }
 
-    suspend fun request(path: String, body: JsonObject?, authenticated: Boolean = true): String =
+    // Capture the active origin and bearer together, then decode on the exchange's IO dispatcher.
+    internal suspend fun <T> request(path: String, body: JsonObject?, authenticated: Boolean = true, decode: (String) -> T): T =
         exchange(URL("$origin/api/$path"), if (authenticated) token else null, body) { http ->
-            http.inputStream.bufferedReader().use { it.readText() }
+            decode(http.inputStream.bufferedReader().use { it.readText() })
         }
 
     suspend fun submit(route: String, body: JsonObject, verdict: (Answer) -> Unit): Stats? =

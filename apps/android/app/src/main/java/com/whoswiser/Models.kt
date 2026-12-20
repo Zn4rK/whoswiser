@@ -12,6 +12,7 @@ import kotlinx.serialization.json.JsonPrimitive
     val action: String, val round: Int, val totalRounds: Int, val rounds: List<Round>,
     val scores: List<Int>, val winner: JsonPrimitive?, val forfeited: Boolean,
     val categoryChoices: List<String>, val deadline: Long?, val rematchId: String?,
+    val question: Question? = null,
 ) {
     val other get() = players.getOrNull(1 - you)?.name
     val score get() = "${scores[you]} – ${scores[1 - you]}"
@@ -45,7 +46,7 @@ import kotlinx.serialization.json.JsonPrimitive
 @Serializable data class Report(val accepted: Boolean)
 @Serializable data class Shelf(val category: String? = null, val setsPlayed: Int, val setsTotal: Int)
 @Serializable data class Pool(val mixed: Shelf, val categories: List<Shelf>)
-@Serializable data class Plan(val ticket: Ticket?)
+@Serializable data class Plan(val ticket: Ticket?, val question: Question? = null)
 @Serializable data class Ticket(val setId: String, val answered: Int, val number: Int, val questionCount: Int, val category: String?)
 @Serializable data class ResultRow(val question: String, val correctAnswer: String, val you: String, val correctShare: Double)
 @Serializable data class PoolResult(

@@ -22,8 +22,15 @@ sealed interface Screen {
     data class Ready(val ticket: Ticket) : Screen
     data class Result(val result: PoolResult) : Screen
     data class PlayerProfile(val profile: Profile) : Screen
-    data class Host(val room: Room, val deadline: Long?, val pendingChoice: Int? = null) : Screen {
-        fun accepts(index: Int, now: Long) = room.canAnswer && deadline != null && now < deadline &&
+    data class Host(
+        val room: Room, val deadline: Long?, val pendingChoice: Int? = null,
+        val start: Long? = room.question?.let { deadline?.minus(it.timeLimitMs) },
+    ) : Screen {
+        // A reveal can be the first snapshot after a reconnect. Never replay its entrance.
+        val introStart get() = start?.takeIf { room.phase == "question" } ?: 0L
+
+        fun accepts(index: Int, now: Long) = room.canAnswer && start != null && now >= start &&
+            deadline != null && now < deadline &&
             index in 0..3 && (pendingChoice == null || pendingChoice == index)
 
         fun canCancel(request: Room) = request.canCancel && room.canCancel && room.sameTurn(request)
@@ -37,7 +44,9 @@ sealed interface Screen {
             val clock = next.deadline(now)?.let { time ->
                 if (same && deadline != null) minOf(time, deadline) else time
             }
-            return Host(next, clock, pendingChoice.takeIf { same && next.canAnswer })
+            // A new count may shorten the remaining deadline, never shift an ongoing entrance.
+            if (!same) return Host(next, clock)
+            return Host(next, clock, pendingChoice.takeIf { next.canAnswer }, start)
         }
     }
     data class Play(
@@ -57,6 +66,10 @@ class Game(app: Application) : AndroidViewModel(app) {
     var duels by mutableStateOf<List<Duel>>(emptyList())
         private set
     var busy by mutableStateOf(false)
+        private set
+    var advancing by mutableStateOf(false)
+        private set
+    var pendingCategory by mutableStateOf<String?>(null)
         private set
     var error by mutableStateOf<String?>(null)
         private set
@@ -169,8 +182,6 @@ class Game(app: Application) : AndroidViewModel(app) {
             duels = emptyList()
         } else if (destination == AfterLogin.CreateDuel && inviteCode.isEmpty()) {
             show(Screen.Match(api.call("duels", emptyBody)))
-        } else {
-            duels = api.call("duels")
         }
     }
 
@@ -204,6 +215,7 @@ class Game(app: Application) : AndroidViewModel(app) {
             } catch (_: SerializationException) {
                 error = "Servern skickade ett okänt svar."
             } finally {
+                pendingCategory = null
                 busy = false
             }
         }
@@ -333,7 +345,6 @@ class Game(app: Application) : AndroidViewModel(app) {
         if (retryLogin) cancelLogin()
         inviteCode = ""
         show(Screen.Home)
-        if (!guest) perform { duels = api.call("duels") }
     }
 
     fun back() {
@@ -375,11 +386,12 @@ class Game(app: Application) : AndroidViewModel(app) {
     }
     fun pick(id: String, category: String) = perform {
         if (!canDuel(AfterLogin.Home)) return@perform
-        val duel = api.call<Duel>("duels/$id/category", buildJsonObject { put("category", category) })
+        pendingCategory = category
+        val duel = api.call<Duel>("duels/$id/category", openRequest(category))
         if (duel.action != "play") return@perform show(Screen.Match(duel))
         // Only a successful explicit pick starts a round. Passive refresh never opens a timed question.
         try {
-            openQuestion("duels/$id", duel.other)
+            openQuestion("duels/$id", duel.other, duel.question)
         } catch (e: Exception) {
             if (e is CancellationException) throw e
             show(Screen.Match(duel)) // Resume at the existing "Spela fråga" button on a dropped reveal.
@@ -389,14 +401,15 @@ class Game(app: Application) : AndroidViewModel(app) {
 
     fun browse() = perform { show(Screen.Browse(api.call("pool"))) }
     fun plan(category: String?) = perform {
-        val plan = api.call<Plan>("pool/next", buildJsonObject { if (category != null) put("category", category) })
+        pendingCategory = category ?: MIXED
+        val plan = api.call<Plan>("pool/next", openRequest(category))
         val ticket = plan.ticket
         if (ticket == null) {
             error = "Du har spelat alla omgångar här!"
             return@perform
         }
         try {
-            openQuestion("pool/sets/${Uri.encode(ticket.setId)}", null)
+            openQuestion("pool/sets/${Uri.encode(ticket.setId)}", null, plan.question)
         } catch (e: Exception) {
             if (e is CancellationException) throw e
             show(Screen.Ready(ticket)) // Allow a retry against this exact set if the reveal failed.
@@ -406,10 +419,10 @@ class Game(app: Application) : AndroidViewModel(app) {
 
     fun reveal(route: String, opponent: String? = null) = perform { openQuestion(route, opponent) }
 
-    private suspend fun openQuestion(route: String, opponent: String?) {
+    private suspend fun openQuestion(route: String, opponent: String?, first: Question? = null) {
         if (route.startsWith("duels/") && !canDuel(AfterLogin.Home)) return
         try {
-            val q = api.call<Question>("$route/reveal", emptyBody)
+            val q = first ?: api.call<Question>("$route/reveal", emptyBody)
             show(Screen.Play(route, q, q.startTime(SystemClock.elapsedRealtime()), opponent))
         } catch (e: ApiError) {
             when (e.code) {
@@ -637,6 +650,7 @@ class Game(app: Application) : AndroidViewModel(app) {
 
     fun advance(room: Room) = perform {
         if (!onTurn(room) || room.phase !in listOf("lobby", "reveal")) return@perform
+        advancing = true
         try {
             if (live?.advance(room.index, room.game) != true) {
                 roomPost(room, "next", buildJsonObject { put("index", room.index); put("game", room.game) })
@@ -645,6 +659,8 @@ class Game(app: Application) : AndroidViewModel(app) {
             if (!onTurn(room)) return@perform
             if (e !is ApiError || e.code != "wrong_question") throw e
             host(api.call("rooms/${room.code}"))
+        } finally {
+            advancing = false
         }
     }
 

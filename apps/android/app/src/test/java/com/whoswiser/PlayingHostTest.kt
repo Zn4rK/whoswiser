@@ -32,6 +32,58 @@ class PlayingHostTest {
         assertFalse(room.copy(phase = "reveal").canAnswer)
     }
 
+    @Test fun oneStartSurvivesFreshCountsPrivateFeedbackReconnectAndReveal() {
+        val q = requireNotNull(room.question).copy(startsAt = 4750L)
+        val opening = room.copy(question = q)
+        val page = Screen.Host(opening, opening.deadline(1_000L))
+        assertEquals(1650L, page.start)
+        assertEquals(1650L, page.introStart)
+        assertFalse(page.accepts(1, 1649L))
+        assertTrue(page.accepts(1, 1650L))
+        assertFalse(page.accepts(1, 21650L))
+        assertFalse(page.copy(room = opening.copy(you = null)).accepts(1, 1650L))
+
+        val counts = opening.copy(answered = 1, serverNow = 4550L, question = q.copy(serverNow = 4550L))
+        val updated = page.updated(counts, 1410L)
+        assertEquals(page.start, updated.start)
+        assertEquals(21610L, updated.deadline) // more accurate deadline, unchanged animation
+        val locked = updated.copy(pendingChoice = 1)
+        val reconnect = locked.updated(counts.copy(serverNow = 5000L), 1950L)
+        assertEquals(1, reconnect.pendingChoice)
+        assertEquals(page.start, reconnect.start)
+        assertFalse(reconnect.accepts(0, 1950L))
+        val feedback = reconnect.updated(counts.copy(serverNow = 5100L, choice = 1,
+            yourAnswerCorrect = true), 2050L)
+        assertEquals(page.start, feedback.start)
+        assertNull(feedback.pendingChoice)
+        assertFalse(feedback.accepts(1, 2050L))
+        val revealed = feedback.room.copy(phase = "reveal", serverNow = 5200L, correctChoice = 1)
+        val closed = feedback.updated(revealed, 2150L)
+        assertEquals(page.start, closed.start)
+        assertNull(closed.deadline)
+        assertEquals(0L, closed.introStart)
+        assertEquals(0L, Screen.Host(revealed, null).introStart)
+        val next = opening.copy(index = 2, serverNow = 5500L, question = q.copy(index = 2, startsAt = 6150L, serverNow = 5500L))
+        assertEquals(3050L, closed.updated(next, 2400L).start)
+    }
+
+    @Test fun reconnectingToAnAlreadyRunningQuestionNeverBuysAFreshIntro() {
+        val page = Screen.Host(room, room.deadline(10_000L))
+        assertEquals(7900L, page.introStart)
+        assertEquals(1f, TopicIntro(10_000L - page.introStart, true).reveal(3))
+        assertTrue(page.accepts(0, 10_000L))
+    }
+
+    @Test fun stageAndLoadingStatesRespectScreenSpaceAndTheCurrentMove() {
+        assertEquals(1, stageColumns(330f, 740f))
+        assertEquals(2, stageColumns(712f, 350f))
+        assertEquals(2, stageColumns(320f, 475f))
+        assertEquals("Startar …", room.copy(phase = "lobby").advanceLabel(true))
+        assertEquals("Hämtar …", room.copy(phase = "reveal").advanceLabel(true))
+        assertEquals("Nästa fråga", room.copy(phase = "reveal").advanceLabel(false))
+        assertEquals("Visa resultat", room.copy(phase = "reveal", index = 9).advanceLabel(false))
+    }
+
     @Test fun aPresenterCanCancelButAnOldDialogCannotCancelTheNextQuestionOrGame() {
         val presenting = room.copy(you = null)
         val page = Screen.Host(presenting, deadline = 100L)

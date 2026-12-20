@@ -19,6 +19,7 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.delay
@@ -103,27 +104,32 @@ internal fun topicLines(widths: List<Int>, gap: Int, available: Int): List<IntRa
 
 /** Measure once at the final text size. Only placement and transforms depend on the clock. */
 @Composable
-internal fun MovingTopic(q: Question, intro: State<TopicIntro>) {
+internal fun MovingTopic(
+    q: Question, intro: State<TopicIntro>, modifier: Modifier = Modifier,
+    originTop: Dp = 116.dp, large: Boolean = false,
+) {
     val words = remember(q.topic) { q.topic.trim().split(Regex("\\s+")) }
     val screen = LocalConfiguration.current.screenHeightDp.dp
     val repeated = q.category == q.topic
-    Layout(modifier = Modifier.fillMaxWidth().clearAndSetSemantics {
+    Layout(modifier = modifier.fillMaxWidth().clearAndSetSemantics {
         heading()
         contentDescription = if (repeated) q.topic else "${q.category}, ${q.topic}"
     }, content = {
         Row(horizontalArrangement = Arrangement.spacedBy(Space.tight), verticalAlignment = Alignment.CenterVertically) {
-            TopicIcon(q.category, 26)
+            TopicIcon(q.category, if (large) 32 else 26)
             Text(if (repeated) "Kategori" else q.category, fontFamily = Nunito, fontWeight = FontWeight.Bold,
-                color = Ink, fontSize = 15.sp, lineHeight = 19.sp, textAlign = TextAlign.Center)
+                color = Ink, fontSize = if (large) 19.sp else 15.sp,
+                lineHeight = if (large) 23.sp else 19.sp, textAlign = TextAlign.Center)
         }
         words.forEach { word ->
-            Text(word, fontFamily = Nunito, fontWeight = FontWeight.ExtraBold, fontSize = 22.sp,
-                lineHeight = 26.sp, color = Ink, textAlign = TextAlign.Center)
+            Text(word, fontFamily = Nunito, fontWeight = FontWeight.ExtraBold,
+                fontSize = if (large) 30.sp else 22.sp, lineHeight = if (large) 35.sp else 26.sp,
+                color = Ink, textAlign = TextAlign.Center)
         }
         Spacer(Modifier.size(50.dp, 4.dp).background(Sun, CircleShape))
     }) { elements, constraints ->
         val width = constraints.maxWidth
-        val loose = constraints.copy(minWidth = 0, minHeight = 0)
+        val loose = androidx.compose.ui.unit.Constraints(maxWidth = width)
         val label = elements.first().measure(loose)
         val rule = elements.last().measure(loose)
         val title = elements.subList(1, elements.lastIndex).map { it.measure(loose) }
@@ -138,13 +144,16 @@ internal fun MovingTopic(q: Question, intro: State<TopicIntro>) {
         val labelZoom = minOf(1.45f, width.toFloat() / label.width.coerceAtLeast(1))
         val zoom = minOf(1.8f, width.toFloat() / widths.max().coerceAtLeast(1))
         val bigHeight = labelHeight * labelZoom + titleHeight * zoom
-        val travel = (screen.toPx() * .40f - 116.dp.toPx() - bigHeight / 2f).coerceIn(0f, 180.dp.toPx())
+        val travel = (screen.toPx() * .40f - originTop.toPx() - bigHeight / 2f).coerceIn(0f, 180.dp.toPx())
+        // The mirrored landscape header is height-constrained. Shrink the same layers as a unit.
+        val height = labelHeight + titleHeight
+        val settled = minOf(1f, constraints.maxHeight.toFloat() / height.coerceAtLeast(1))
 
-        layout(width, labelHeight + titleHeight) {
+        layout(width, height.coerceIn(constraints.minHeight, constraints.maxHeight)) {
             val frame = intro.value
             val remaining = 1f - frame.settle
-            val scale = 1f + (zoom - 1f) * remaining
-            val eyebrowScale = 1f + (labelZoom - 1f) * remaining
+            val scale = settled + (zoom - settled) * remaining
+            val eyebrowScale = settled + (labelZoom - settled) * remaining
             var top = travel * remaining
             fun Placeable.draw(x: Float, y: Float, factor: Float, opacity: Float, stretch: Float = 1f) {
                 placeWithLayer(0, 0) {

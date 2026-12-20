@@ -11,7 +11,29 @@ import org.junit.Test
 
 class RoomSocketTest {
     @Test fun exponentialReconnectIsBounded() {
-        assertEquals(listOf(2000L, 4000L, 8000L, 16000L, 32000L, 32000L), (0..5).map(::retryDelay))
+        assertEquals(listOf(250L, 2000L, 4000L, 8000L, 16000L, 32000L, 32000L), (0..6).map(::retryDelay))
+    }
+
+    @Test fun missingAcknowledgementDisconnectsWithoutRepeatingTheMove() = runBlocking {
+        val lobby = """{"code":"ABC234","phase":"lobby","index":-1,"total":1,"players":[],"answered":0,"serverNow":4100,"question":null,"correctChoice":null}"""
+        val ready = CompletableDeferred<Unit>()
+        val commands = Channel<String>(Channel.UNLIMITED)
+        MockWebServer().use { server ->
+            server.enqueue(MockResponse().withWebSocketUpgrade(object : WebSocketListener() {
+                override fun onOpen(webSocket: WebSocket, response: Response) { webSocket.send(lobby) }
+                override fun onMessage(webSocket: WebSocket, text: String) { commands.trySend(text) }
+            }))
+            val stream = RoomSocket(server.url("/").toString().trimEnd('/'), "ABC234", "guest-token")
+            val watch = launch {
+                try { stream.watch { ready.complete(Unit) } } catch (_: java.io.IOException) { }
+            }
+            withTimeout(5_000L) { ready.await() }
+            val error = withTimeout(4_000L) { runCatching { stream.advance(-1) }.exceptionOrNull() }
+            assertEquals("Missing room acknowledgement", error?.message)
+            assertEquals("""{"type":"next","index":-1}""", commands.tryReceive().getOrNull())
+            assertTrue(commands.tryReceive().isFailure)
+            watch.cancelAndJoin()
+        }
     }
 
     @Test fun oneAuthenticatedConnectionCoversPlayingResultsDeparturesAndRematch() = runBlocking {

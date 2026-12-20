@@ -99,7 +99,7 @@ fun Play(game: Game, page: Screen.Play) {
             page.route.startsWith("duels/") -> "Till duellen"
             else -> "Visa resultat"
         }
-        CTA(label) { game.next(page) }
+        CTA(if (game.busy) "Hämtar …" else label, enabled = !game.busy) { game.next(page) }
         if (!answer.timedOut) Copy("Din svarstid · ${seconds(answer.elapsedMs)}", size = 14)
         answer.opponent?.let { other ->
             val name = page.opponent ?: "Motståndaren"
@@ -135,28 +135,23 @@ fun Play(game: Game, page: Screen.Play) {
 }
 
 @Composable
-internal fun QuestionHeading(q: Question) {
-    Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.spacedBy(Space.item)) {
-        TopicLabel(q.category, size = 15)
-        Title(q.question, if (q.question.length > 78) 22 else 26, centered = true)
-    }
-}
-
-@Composable
 internal fun Option(
     index: Int, text: String, color: Color, mark: AnswerMark, names: List<String> = emptyList(),
-    celebrate: Boolean = false, action: (() -> Unit)? = null,
+    celebrate: Boolean = false, compact: Boolean = false, action: (() -> Unit)? = null,
 ) {
     // Change the icon immediately. Only the background eases into the verdict.
-    val fill by animateColorAsState(color, tween(125), label = "Svar")
-    Tile(color = fill, action = action, radius = ShapeSize.action, padding = Space.item) {
-        Row(horizontalArrangement = Arrangement.spacedBy(Space.item), verticalAlignment = Alignment.CenterVertically) {
+    val fill by animateColorAsState(color, if (mark == AnswerMark.Locked) snap() else tween(105), label = "Svar")
+    Tile(color = fill, action = action, radius = ShapeSize.action, padding = if (compact) Space.tight else Space.item) {
+        Row(horizontalArrangement = Arrangement.spacedBy(if (compact) Space.tight else Space.item),
+            verticalAlignment = Alignment.CenterVertically) {
             val badge = if (color == Color.White) palette[index] else Color.White
-            if (celebrate) Celebration { AnswerBadge(index, badge, mark) }
-            else AnswerBadge(index, badge, mark)
+            val diameter = if (compact) 30 else 36
+            if (celebrate) Celebration { AnswerBadge(index, badge, mark, diameter) }
+            else AnswerBadge(index, badge, mark, diameter)
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
-                Title(text, 18)
+                if (compact) FitText(text, Modifier.fillMaxWidth().heightIn(max = Space.screen * 2),
+                    maxSize = 18, align = androidx.compose.ui.text.style.TextAlign.Start)
+                else Title(text, 18)
                 if (names.isNotEmpty()) Copy(names.joinToString(" · "), Ink, size = 15)
             }
         }

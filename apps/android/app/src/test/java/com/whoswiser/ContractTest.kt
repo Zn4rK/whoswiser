@@ -5,6 +5,25 @@ import org.junit.Assert.*
 import org.junit.Test
 
 class ContractTest {
+    @Test fun categoryActionsCanReceiveTheQuestionInTheFirstReplyOrUseTheOlderFlow() {
+        assertEquals(wire.parseToJsonElement("""{"open":true}"""), openRequest(null))
+        assertEquals(wire.parseToJsonElement("""{"open":true,"category":"Film"}"""), openRequest("Film"))
+        val q = """{"round":0,"index":0,"total":10,"category":"Film","topic":"Hjältar",
+            "question":"Vem?","options":["A","B","C","D"],"startsAt":1650,"serverNow":1000,"timeLimitMs":20000}"""
+        val ticket = """{"setId":"set","answered":0,"number":1,"questionCount":10,"category":"Film"}"""
+        val legacyPlan = wire.decodeFromString<Plan>("""{"ticket":$ticket}""")
+        val plan = wire.decodeFromString<Plan>("""{"ticket":$ticket,"question":$q}""")
+        assertEquals(legacyPlan.ticket, plan.ticket)
+        assertNull(legacyPlan.question)
+        assertEquals(1650L, plan.question?.startTime(1000L))
+        val duel = wire.decodeFromString<Duel>("""
+            {"id":"d","code":"ABC23","status":"playing","players":[],"you":0,"action":"play",
+             "round":0,"totalRounds":6,"rounds":[],"scores":[0,0],"winner":null,"forfeited":false,
+             "categoryChoices":[],"deadline":null,"rematchId":null,"question":$q}
+        """.trimIndent())
+        assertEquals(plan.question, duel.question)
+    }
+
     @Test fun roomCodeAndCurrentQuestionDecode() {
         val room = wire.decodeFromString<Room>("""
             {"code":"ABC234","phase":"question","index":1,"total":10,
@@ -30,6 +49,7 @@ class ContractTest {
              "scores":[8,9],"winner":1,"forfeited":false,"categoryChoices":[],"deadline":null,"rematchId":null}
         """.trimIndent())
         assertEquals("9 – 8", d.score)
+        assertNull(d.question)
         assertEquals("Du vann!", d.verdict)
         assertEquals("Oavgjort!", d.copy(winner = JsonPrimitive("draw")).verdict)
         assertEquals("A vann", d.copy(winner = JsonPrimitive(0)).verdict)

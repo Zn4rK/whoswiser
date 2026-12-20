@@ -1,7 +1,6 @@
 package com.whoswiser
 
 import android.content.Context
-import android.os.SystemClock
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -12,6 +11,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.*
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
@@ -36,7 +37,15 @@ fun Host(game: Game, page: Screen.Host, cast: HostCast?, present: () -> Unit) {
     val room = page.room
     val guest = guestLink(game.origin, room.code)
     var instructions by rememberSaveable { mutableStateOf(false) }
-    Header("Soffquiz", game::home) {
+    val q = room.question
+    val turn = q?.let { rememberRoomTurn(page, it) }
+    val config = LocalConfiguration.current
+    val wide = config.screenWidthDp > config.screenHeightDp
+    Header(if (q == null) "Soffquiz" else "Fråga ${q.index + 1} / ${q.total}", game::home) {
+        if (wide && turn != null) {
+            HostCount(room, turn)
+            CancelQuiz(game, room)
+        }
         if (cast != null && cast.device != null) {
             FilledTonalButton(onClick = cast::stop, enabled = !cast.target.stopping,
                 colors = ButtonDefaults.filledTonalButtonColors(containerColor = Color(0xFFFFDFDA)),
@@ -61,7 +70,7 @@ fun Host(game: Game, page: Screen.Host, cast: HostCast?, present: () -> Unit) {
             context.share("${context.getString(R.string.app_name)} Hoppa in i vårt soffquiz!\n$guest")
         }
         Copy("${room.players.size} spelare  ·  ${room.questionCount}", centered = true)
-        CTA("Starta quizet", Sun, enabled = room.players.isNotEmpty() && !game.busy) { game.advance(room) }
+        CTA(room.advanceLabel(game.advancing), Sun, enabled = room.players.isNotEmpty() && !game.busy) { game.advance(room) }
     } else {
         if (room.phase == "finished") {
             Prize(105)
@@ -76,7 +85,7 @@ fun Host(game: Game, page: Screen.Host, cast: HostCast?, present: () -> Unit) {
             CTA("Spela igen", Sun, enabled = !game.busy) { game.replay(room) }
             Copy("Samma spelare och rumskod, nya frågor.", centered = true, size = 14)
             TextButton(enabled = !game.busy, onClick = { game.sofa(fresh = true) }) { Text("Skapa nytt rum") }
-        } else room.question?.let { HostQuestion(game, page, it) }
+        } else if (q != null && turn != null) HostQuestion(game, page, q, turn, wide)
         if (room.choice != null || room.phase == "reveal") RoomInfo(room)
         if (room.phase != "reveal") ScreenControls(cast) { instructions = true }
     }
@@ -195,7 +204,8 @@ internal fun CancelQuiz(game: Game, room: Room, mirrored: Boolean = false) {
     var confirming by rememberSaveable { mutableStateOf<String?>(null) }
     TextButton(onClick = { confirming = turn }, enabled = !game.busy,
         contentPadding = PaddingValues(horizontal = Space.tight)) {
-        Title("Avbryt quiz", 15, if (mirrored) Ink else Color(0xFF942134))
+        if (mirrored) FitText("Avbryt quiz", Modifier.width(84.dp).height(32.dp), 15)
+        else Title("Avbryt quiz", 15, Color(0xFF942134))
     }
     if (confirming == turn) AlertDialog(
         onDismissRequest = { confirming = null },
@@ -217,9 +227,14 @@ internal fun CancelQuiz(game: Game, room: Room, mirrored: Boolean = false) {
 }
 
 @Composable
-private fun HostQuestion(game: Game, page: Screen.Host, q: Question) {
+private fun HostCount(room: Room, turn: RoomTurn) {
+    Copy(room.tally ?: "${room.answered} av ${room.players.size} svar · ${turn.seconds} s", size = 14)
+}
+
+@Composable
+private fun HostQuestion(game: Game, page: Screen.Host, q: Question, turn: RoomTurn, wide: Boolean) {
     val room = page.room
-    val left = page.deadline?.let { remainingTime(it, q.timeLimitMs) } ?: 0L
+    val compact = wide || LocalConfiguration.current.screenHeightDp < 720 || LocalDensity.current.fontScale > 1.15f
     val selected = room.choice ?: page.pendingChoice
     val verdict = room.yourAnswerCorrect ?: if (room.phase == "reveal" && room.choice != null)
         room.choice == room.correctChoice else null
@@ -229,29 +244,41 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question) {
         felt = true
         haptic.performHapticFeedback(if (verdict) HapticFeedbackType.Confirm else HapticFeedbackType.Reject)
     }
-    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
+    if (!wide) Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
-        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
-            Tag("Fråga ${q.index + 1} / ${q.total}")
-            Copy(room.tally ?: "${room.answered} av ${room.players.size} svar · ${(left + 999) / 1000} s", size = 14)
-        }
+        Box(Modifier.weight(1f)) { HostCount(room, turn) }
         CancelQuiz(game, room)
     }
-    if (room.phase == "question") Bar(left.toFloat() / q.timeLimitMs, if (left < 5000) Coral else Grape)
-    else Bar(1f, Mint)
-    QuestionHeading(q)
-    Column(verticalArrangement = Arrangement.spacedBy(Space.item)) {
-        q.options.forEachIndexed { index, text ->
-            val mark = room.mark(index)
-            val fill = when (mark) {
-                AnswerMark.Right -> Mint
-                AnswerMark.Wrong -> Coral
-                else -> if (selected == index) Sun else Color.White
+    RoomProgress(turn, room.phase == "reveal")
+    MovingTopic(q, turn.intro, Modifier.heightIn(max = if (wide) 54.dp else if (compact) 72.dp else 100.dp),
+        originTop = if (wide) 80.dp else 152.dp)
+    FitText(q.question, Modifier.fillMaxWidth().heightIn(max = when {
+        wide -> 66.dp
+        compact -> 80.dp
+        else -> 116.dp
+    }).then(turn.reveal()), if (q.question.length > 78) 22 else 26)
+    val columns = if (wide || LocalConfiguration.current.screenHeightDp < 600) 2 else 1
+    val gap = if (compact) Space.tight else Space.item
+    Column(verticalArrangement = Arrangement.spacedBy(gap)) {
+        repeat(4 / columns) { row ->
+            Row(horizontalArrangement = Arrangement.spacedBy(gap)) {
+                repeat(columns) { col ->
+                    val index = row * columns + col
+                    val mark = if (page.pendingChoice == index && room.choice == null && room.phase == "question")
+                        AnswerMark.Locked else room.mark(index)
+                    val fill = when (mark) {
+                        AnswerMark.Right -> Mint
+                        AnswerMark.Wrong -> Coral
+                        else -> if (selected == index) Sun else Color.White
+                    }
+                    Box(Modifier.weight(1f).then(turn.reveal(index))) {
+                        Option(index, q.options[index], fill, mark, names = room.namesFor(index),
+                            compact = compact, celebrate = verdict == true && selected == index,
+                            action = if (room.canAnswer && selected == null && turn.canAnswer && !game.busy)
+                                ({ game.answerRoom(room, index) }) else null)
+                    }
+                }
             }
-            Option(index, text, fill, mark, names = room.namesFor(index),
-                celebrate = verdict == true && selected == index,
-                action = if (room.canAnswer && selected == null && left > 0 && !game.busy)
-                    ({ game.answerRoom(room, index) }) else null)
         }
     }
     val unanswered = room.namesFor(null)
@@ -261,17 +288,16 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question) {
             verdict == true -> "Rätt! +1 poäng"
             verdict == false -> "Fel svar"
             room.choice != null -> "Svar låst"
-            room.phase == "reveal" || left == 0L -> "Tiden är ute"
+            room.phase == "reveal" || turn.seconds == 0L -> "Tiden är ute"
             selected != null -> if (game.busy) "Skickar …" else "Svaret är inte bekräftat"
             else -> "Tryck på ditt svar"
         }
-        Tag(status, Ink, when (verdict) { true -> Mint; false -> Coral; null -> Lilac })
-        if (page.pendingChoice != null && room.canAnswer && !game.busy && left > 0)
+        Box(turn.reveal()) { Tag(status, Ink, when (verdict) { true -> Mint; false -> Coral; null -> Lilac }) }
+        if (page.pendingChoice != null && room.canAnswer && !game.busy && turn.canAnswer)
             CTA("Skicka samma svar igen") { game.answerRoom(room, page.pendingChoice) }
     }
     if (room.phase == "reveal") {
-        CTA(if (room.index == room.total - 1) "Visa resultat" else "Nästa fråga",
-            enabled = revealReady(room.index) && !game.busy) { game.advance(room) }
+        CTA(room.advanceLabel(game.advancing), enabled = !game.busy) { game.advance(room) }
     }
 }
 
@@ -311,29 +337,6 @@ private fun MirrorInstructions(close: () -> Unit, present: () -> Unit) {
         confirmButton = { Button(onClick = present) { Text("Öppna helskärm") } },
         dismissButton = { TextButton(onClick = close) { Text("Avbryt") } },
     )
-}
-
-@Composable
-internal fun revealReady(index: Int): Boolean {
-    var ready by remember(index) { mutableStateOf(false) }
-    LaunchedEffect(index) {
-        kotlinx.coroutines.delay(1500)
-        ready = true
-    }
-    return ready
-}
-
-@Composable
-internal fun remainingTime(deadline: Long, limit: Long): Long {
-    fun remaining() = (deadline - SystemClock.elapsedRealtime()).coerceIn(0L, limit)
-    var left by remember(deadline) { mutableLongStateOf(remaining()) }
-    LaunchedEffect(deadline) {
-        while (left > 0) {
-            kotlinx.coroutines.delay(100)
-            left = remaining()
-        }
-    }
-    return left
 }
 
 // Four full white modules on all sides of the code, independent of the card inset.

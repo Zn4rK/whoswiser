@@ -3,6 +3,7 @@ package com.whoswiser
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.withTimeoutOrNull
+import kotlinx.serialization.SerializationException
 import kotlinx.serialization.json.*
 import okhttp3.*
 import java.io.IOException
@@ -10,23 +11,25 @@ import java.io.IOException
 // No application-level heartbeat. A quiet lobby should generate no Worker requests.
 private val roomClient = OkHttpClient.Builder().followRedirects(false).build()
 
-internal fun retryDelay(failures: Int): Long = 2_000L shl failures.coerceIn(0, 4)
+// Recover quickly from a single radio handoff. Repeated failures use bounded backoff.
+internal fun retryDelay(failures: Int): Long =
+    if (failures <= 0) 250L else 2_000L shl (failures - 1).coerceAtMost(4)
 
-private fun parseRoom(text: String): Room {
-    val body = wire.parseToJsonElement(text).jsonObject
-    val error = body["error"]?.jsonObject
-    if (error != null) throw ApiError(error.getValue("code").jsonPrimitive.content)
-    return wire.decodeFromJsonElement(body)
+private fun parseRoom(text: String): Room = try {
+    wire.decodeFromString<Room>(text)
+} catch (e: SerializationException) {
+    val error = wire.parseToJsonElement(text).jsonObject["error"]?.jsonObject ?: throw e
+    throw ApiError(error.getValue("code").jsonPrimitive.content)
 }
 
 /**
- * One connection per visible room. OkHttp callbacks only write to a channel.
+ * Parse each snapshot once on OkHttp's reader thread, away from Compose and touch input.
  * The caller's coroutine handles snapshots and acknowledges commands in order.
  */
 internal class RoomSocket(origin: String, private val code: String, token: String) {
     private val request = Request.Builder().url("$origin/api/rooms/$code/ws")
         .header("Authorization", "Bearer $token").build()
-    private val messages = Channel<String>(capacity = 128)
+    private val messages = Channel<Result<Room>>(capacity = 128)
     private var socket: WebSocket? = null
     private class Pending(val game: Int, val index: Int, val answering: Boolean) {
         val ack = CompletableDeferred<Unit>()
@@ -37,7 +40,8 @@ internal class RoomSocket(origin: String, private val code: String, token: Strin
 
     private val listener = object : WebSocketListener() {
         override fun onMessage(webSocket: WebSocket, text: String) {
-            if (messages.trySend(text).isFailure) messages.close(IOException("Room updates overflow"))
+            val result = runCatching { parseRoom(text) }
+            if (messages.trySend(result).isFailure) messages.close(IOException("Room updates overflow"))
         }
 
         override fun onClosing(webSocket: WebSocket, code: Int, reason: String) {
@@ -68,7 +72,7 @@ internal class RoomSocket(origin: String, private val code: String, token: Strin
             }
             if (!active.send(command.toString())) return false
             // A lost response must not trigger an automatic second move. Re-sync on reconnect.
-            if (withTimeoutOrNull(7_000L) { move.ack.await() } == null) {
+            if (withTimeoutOrNull(2_750L) { move.ack.await() } == null) {
                 active.cancel()
                 throw IOException("Missing room acknowledgement")
             }
@@ -84,11 +88,11 @@ internal class RoomSocket(origin: String, private val code: String, token: Strin
             var wait: Long? = 10_000L // Bound the handshake and initial snapshot.
             while (true) {
                 val timeout = wait
-                val text = if (timeout == null) messages.receive()
+                val snapshot = if (timeout == null) messages.receive()
                     else withTimeoutOrNull(timeout) { messages.receive() }
                         ?: throw IOException("Missing room snapshot")
                 val next = try {
-                    parseRoom(text)
+                    snapshot.getOrThrow()
                 } catch (e: ApiError) {
                     val command = pending ?: throw e
                     command.ack.completeExceptionally(e)

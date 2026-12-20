@@ -36,7 +36,11 @@ Appen använder [den publika Workern](https://whoswiser.com/) och Cast-ID `DF92C
 
 Kort får en ljus kontur. Brödtext i Nunito Medium växlar med fetare rubriker och knappar. I `Motion.kt` rör sig ugglan kort när vyn öppnas. Vanliga sidbyten flyttar innehållet högst 8 dp.
 
-I Duell och Mot alla använder `TopicIntro.kt` de 650 ms som servern avsätter före frågans start. Kategori, ikon, rubrik och linje flyttas tillsammans till sin plats ovanför frågan. Rubrikens radbrytning ligger fast. Frågan och svaren tonas in under de sista 175 ms. Vid återupptagning styr återstående servertid vilken del av rörelsen som visas. Om systemets animationer är avstängda ligger rubriken direkt på sin slutplats. I båda fallen öppnas svaren från samma starttid.
+I Duell, Mot alla och Soffquiz använder `TopicIntro.kt` de 650 ms som servern avsätter före frågans start. Kategori, ikon, rubrik och linje flyttas tillsammans till sin plats ovanför frågan. Rubrikens radbrytning ligger fast. Frågan och svaren tonas in under de sista 175 ms. Vid återupptagning styr återstående servertid vilken del av rörelsen som visas. Om systemets animationer är avstängda ligger rubriken direkt på sin slutplats. I båda fallen öppnas svaren från samma starttid.
+
+I Soffquiz behåller värdvyn och skärmspeglingen frågans starttid när poäng, svar eller anslutning uppdateras. När frågan stänger kan värden gå vidare direkt. På värdens telefon markeras det egna valet genast och servern bekräftar sedan om det var rätt. Vid spegling visas en neutral bekräftelse tills alla får se svaren. Höga skärmar har fyra breda svarsrader och i liggande eller kompakt helskärm används två kolumner.
+
+Vid ett aktivt kategorival i Duell eller Mot alla skickar appen `open: true` och kan ta emot frågan i samma svar. Om frågan saknas hämtas den separat. Att öppna listan över dueller startar aldrig en fråga.
 
 ### Kategoriikoner
 

@@ -19,6 +19,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.*
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
@@ -93,6 +94,8 @@ private fun Quiz(game: Game) {
     }
     // The same room stays live on the podium and through a reset or rematch.
     val roomCode = (page as? Screen.Host)?.room?.code
+    val hostQuestion = page is Screen.Host && page.room.question != null
+    val compactHost = hostQuestion && LocalConfiguration.current.screenHeightDp < 720
     LaunchedEffect(roomCode, owner) {
         if (roomCode != null) owner.lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED) {
             game.watchRoom(roomCode)
@@ -101,6 +104,8 @@ private fun Quiz(game: Game) {
     LaunchedEffect(route, poll, owner) {
         focus.clearFocus()
         if (poll != null) owner.lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED) {
+            // Refresh the list without blocking a tap into a game mode.
+            if (page == Screen.Home) game.refresh()
             while (true) {
                 delay(poll)
                 game.refresh()
@@ -135,12 +140,18 @@ private fun Quiz(game: Game) {
                     else -> Modifier.arrive()
                 }
                 Column(
-                    Modifier.widthIn(max = 540.dp).fillMaxSize().then(entrance).verticalScroll(scroll)
-                        .padding(horizontal = Space.screen, vertical = Space.panel),
+                    Modifier.widthIn(max = if (hostQuestion) 940.dp else 540.dp).fillMaxSize()
+                        .then(entrance).verticalScroll(scroll)
+                        .padding(horizontal = if (compactHost) Space.group else Space.screen,
+                            vertical = if (compactHost) Space.tight else Space.panel),
                     horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.spacedBy(when (page) {
                         is Screen.Play -> Space.item
-                        is Screen.Host -> if (page.room.phase == "lobby") Space.group else Space.item
+                        is Screen.Host -> when {
+                            compactHost -> Space.tight
+                            page.room.phase == "lobby" -> Space.group
+                            else -> Space.item
+                        }
                         else -> Space.section
                     }),
                 ) {

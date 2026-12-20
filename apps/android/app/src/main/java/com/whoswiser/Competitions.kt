@@ -63,7 +63,8 @@ fun Match(game: Game, duel: Duel) {
                     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
                         TopicIcon(category, 42)
                         Title(category, 19, modifier = Modifier.weight(1f))
-                        Icon(Icons.AutoMirrored.Rounded.ArrowForward, null, tint = Ink)
+                        if (game.pendingCategory == category) LoadingMark()
+                        else Icon(Icons.AutoMirrored.Rounded.ArrowForward, null, tint = Ink)
                     }
                 }
             }
@@ -141,6 +142,7 @@ fun Browse(game: Game, pool: Pool) {
                 Copy("10 frågor från olika kategorier", Ink)
                 Copy("${pool.mixed.setsPlayed} av ${pool.mixed.setsTotal} omgångar klara", Ink, size = 14)
             }
+            if (game.pendingCategory == MIXED) LoadingMark()
         }
     }
     Title("Eller välj ett ämne", 22, modifier = Modifier.fillMaxWidth())
@@ -152,7 +154,8 @@ fun Browse(game: Game, pool: Pool) {
                     val category = shelf.category ?: MIXED
                     TopicIcon(category)
                     Title(category, 17, modifier = Modifier.weight(1f))
-                    Copy("${shelf.setsPlayed} / ${shelf.setsTotal}", size = 14)
+                    if (game.pendingCategory == category) LoadingMark()
+                    else Copy("${shelf.setsPlayed} / ${shelf.setsTotal}", size = 14)
                 }
             }
         }
