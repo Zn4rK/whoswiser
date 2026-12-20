@@ -1,6 +1,25 @@
 import XCTest
 
 final class TopicMotionTests: XCTestCase {
+    func testOwlTapsDoNotRestartExtendOrQueueASpin() {
+        var spin = OwlSpin()
+        let start = ContinuousClock.now
+        XCTAssertNil(spin.activeStart(at: start))
+        spin.tap(at: start)
+        let first = spin
+        for ms in [0, 40, 440, 780, 1159] {
+            let now = start.advanced(by: .milliseconds(ms))
+            spin.tap(at: now)
+            XCTAssertEqual(spin, first)
+            XCTAssertEqual(spin.activeStart(at: now), start)
+        }
+        let landed = start.advanced(by: .milliseconds(1160))
+        XCTAssertNil(spin.activeStart(at: landed))
+        spin.tap(at: landed)
+        XCTAssertEqual(spin.activeStart(at: landed), landed)
+        XCTAssertNil(spin.activeStart(at: landed.advanced(by: .seconds(2))))
+    }
+
     func testStreaksIgnoreDuplicatesAndResetAfterMissesOrNewGames() {
         var runs = AnswerRuns()
         let key = "room/ABCD/1"

@@ -198,23 +198,24 @@ internal fun Owl(
     accessory: String? = LocalOwlAccessory.current, mood: String? = null,
 ) {
     val enabled = ValueAnimator.areAnimatorsEnabled()
-    var turn by remember { mutableIntStateOf(0) }
+    var spin by remember { mutableStateOf<OwlSpin?>(null) }
     val pose = when {
         !enabled -> 0
         mood == "cheer" -> 4
         mood == "worry" -> 6
         reaction == AnswerMark.Wrong -> 5
-        turn > 0 -> 1
         else -> 0
     }
-    val tap = if (interactive && enabled) Modifier.clickable(
+    // Keep consuming taps on the owl while it turns, even inside the Play card.
+    val tap = if (interactive) Modifier.clickable(
         interactionSource = remember { MutableInteractionSource() }, indication = null,
-        role = Role.Button, onClickLabel = "Snurra", onClick = { turn++ },
+        enabled = enabled, role = Role.Button, onClickLabel = "Snurra",
+        onClick = { spin = OwlSpin.request(spin) },
     ).semantics { contentDescription = "Ugglan" } else Modifier
     Box(modifier.size(side).then(tap), contentAlignment = Alignment.Center) {
         RigArt(
             R.drawable.owl, R.raw.owl_bin,
-            RigAnimation(clip = pose, trigger = turn, hat = accessory, idle = interactive, reduced = !enabled),
+            RigAnimation(clip = pose, spin = spin, hat = accessory, idle = interactive, reduced = !enabled),
             Modifier.fillMaxSize(.93f),
         )
         if (interactive) {

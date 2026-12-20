@@ -17,11 +17,18 @@ enum RigModel: Hashable, Sendable {
         return false
     }
 
-    func duration(clip: Int) -> Double {
+    func duration(clip: Int) -> Duration {
         switch self {
-        case .piece: 1.5
-        case .topic: 0.42
-        case .owl: clip == 3 ? 2.45 : clip == 6 ? 3.5 : clip >= 4 ? 1.45 : 1.87
+        case .piece: .milliseconds(1500)
+        case .topic: .milliseconds(420)
+        case .owl:
+            switch clip {
+            case 1: OwlSpin.duration
+            case 3: .milliseconds(2450)
+            case 6: .milliseconds(3500)
+            case 4...: .milliseconds(1450)
+            default: .milliseconds(1870)
+            }
         }
     }
 }
@@ -222,7 +229,7 @@ struct RigPoster: View {
 
 private struct Performance: Equatable {
     var clip = 0
-    var tap = 0
+    var spin = OwlSpin()
     var hat: String?
     var interactive = false
     var delay: Double = 0
@@ -313,15 +320,18 @@ private final class RigCanvas: MTKView {
                     self?.render(mesh, clip: 0, progress: 0)
                     try await Task.sleep(for: .seconds(next.delay))
                 }
-                var clip = next.clip
+                // A reattached view catches up to the tap instead of replaying it.
+                let spinStart = next.spin.activeStart()
+                var start = spinStart ?? ContinuousClock.now
+                var clip = spinStart == nil ? next.clip : 1
                 while self != nil && !Task.isCancelled {
-                    let start = CACurrentMediaTime()
                     let duration = model.duration(clip: clip)
+                    let interval = Duration.milliseconds(clip == 1 ? 16 : 32)
                     while self != nil && !Task.isCancelled {
-                        let t = min(1, (CACurrentMediaTime() - start) / duration)
+                        let t = min(1, start.duration(to: .now) / duration)
                         self?.render(mesh, clip: clip, progress: t)
                         if t >= 1 { break }
-                        try await Task.sleep(for: .milliseconds(32))
+                        try await Task.sleep(for: interval)
                     }
                     // A paused MTKView retains its last pose with no render loop.
                     switch model {
@@ -334,6 +344,7 @@ private final class RigCanvas: MTKView {
                         clip = clip < 2 ? 2 : 3
                         try await Task.sleep(for: .milliseconds(clip == 2 ? 4400 : 14000))
                     }
+                    start = .now
                 }
             } catch { return }
         }
@@ -444,6 +455,11 @@ extension EnvironmentValues {
     @Entry var owlAccessory: String? = nil
 }
 
+/// The jump provides the feedback. Keep the owl fully visible during rapid taps.
+private struct OwlButtonStyle: ButtonStyle {
+    func makeBody(configuration: Configuration) -> some View { configuration.label }
+}
+
 struct Owl: View {
     @Environment(\.owlAccessory) private var selectedAccessory
     var interactive = false
@@ -452,24 +468,28 @@ struct Owl: View {
     var mood: String?
     @Environment(\.scenePhase) private var phase
     @Environment(\.accessibilityReduceMotion) private var reduced
-    @State private var tap = 0
+    @State private var spin = OwlSpin()
 
     private var clip: Int {
         if mood == "cheer" { return 4 }
         if mood == "worry" { return 6 }
         if reaction == .wrong { return 5 }
-        return tap > 0 ? 1 : 0
+        return 0
     }
 
     var body: some View {
         let artwork = RigView(model: .owl, still: Artwork.owl, performance: Performance(
-            clip: clip, tap: tap, hat: accessory ?? selectedAccessory, interactive: interactive,
+            clip: clip, spin: spin, hat: accessory ?? selectedAccessory, interactive: interactive,
             active: phase == .active, reduced: reduced))
             .aspectRatio(1, contentMode: .fit).contentShape(Rectangle())
         Group {
-            if interactive && !reduced {
-                Button { tap += 1 } label: { artwork }
-                    .buttonStyle(.plain)
+            if interactive {
+                // Keep the entire hit target above the underlying Play button.
+                Button {
+                    if !reduced && phase == .active { spin.tap() }
+                } label: { artwork }
+                    .buttonStyle(OwlButtonStyle())
+                    .accessibilityHidden(reduced)
                     .accessibilityLabel("Snurra på ugglan")
                     .accessibilityIdentifier("owl-spin")
             } else {

@@ -73,8 +73,23 @@ internal class RigMesh(data: ByteArray) {
     }
 }
 
+/** One press owns the spin through the last buffer swap. Repeated presses
+ * keep the same identity, so Compose never posts another animation to EGL. */
+internal class OwlSpin private constructor() {
+    @Volatile var finished = false
+        private set
+
+    fun finish() { finished = true }
+
+    companion object {
+        const val CLIP = 1
+        const val DURATION_MS = 1160
+        fun request(current: OwlSpin?) = current?.takeUnless { it.finished } ?: OwlSpin()
+    }
+}
+
 internal data class RigAnimation(
-    val clip: Int = 0, val trigger: Int = 0, val hat: String? = null,
+    val clip: Int = 0, val spin: OwlSpin? = null, val hat: String? = null,
     val idle: Boolean = false, val reduced: Boolean = false, val pieceDelayMs: Long? = null,
     val progress: Float? = null,
 )
@@ -84,6 +99,7 @@ private class RigSession(val texture: SurfaceTexture, resources: Resources, mode
     private val worker = HandlerThread("GameRig").apply { start() }
     private val loop = Handler(worker.looper)
     private var graphics: RigGL? = null // Only accessed on this worker.
+    private var activeSpin: OwlSpin? = null
     @Volatile private var generation = 0L
 
     init {
@@ -110,6 +126,8 @@ private class RigSession(val texture: SurfaceTexture, resources: Resources, mode
     @Synchronized
     private fun stop(): Long {
         generation++
+        activeSpin?.finish()
+        activeSpin = null
         loop.removeCallbacksAndMessages(this)
         return generation
     }
@@ -130,18 +148,22 @@ private class RigSession(val texture: SurfaceTexture, resources: Resources, mode
             }, ticket, SystemClock.uptimeMillis())
             return
         }
-        var clip = spec.clip
+        // A resumed or resized surface must not replay a consumed tap.
+        val spin = spec.spin?.takeUnless { it.finished }
+        activeSpin = spin
+        var clip = if (spin != null) OwlSpin.CLIP else spec.clip
         var began = 0L
         var waiting = spec.pieceDelayMs
         val task = object : Runnable {
             override fun run() {
                 if (ticket != generation) return
-                val device = graphics ?: return
+                val device = graphics ?: run { spin?.finish(); return }
                 val now = SystemClock.uptimeMillis()
                 // Show the actual rest pose while waiting for this piece's turn.
                 // No drawing or decoding occurs between gestures.
                 val reduced = spec.reduced || !ValueAnimator.areAnimatorsEnabled()
                 if (waiting != null || reduced) {
+                    if (reduced) spin?.finish()
                     if (!device.draw(clip, 1f, spec.hat) || reduced) return
                     waiting?.let { schedule(this, ticket, now + it) }
                     waiting = null
@@ -149,14 +171,18 @@ private class RigSession(val texture: SurfaceTexture, resources: Resources, mode
                 }
                 if (began == 0L) began = now
                 val length = if (spec.pieceDelayMs != null) 1500 else when (clip) {
+                    OwlSpin.CLIP -> OwlSpin.DURATION_MS
                     3 -> 2450
                     6 -> 3500
                     4, 5 -> 1450
                     else -> 1870
                 }
                 val t = ((now - began) / length.toFloat()).coerceIn(0f,1f)
-                if (!device.draw(clip, t, spec.hat)) return
+                val drawn = device.draw(clip, t, spec.hat)
+                if (clip == OwlSpin.CLIP && (!drawn || t >= 1f)) spin?.finish()
+                if (!drawn) return
                 val delay = when {
+                    t < 1f && clip == OwlSpin.CLIP -> minOf(16L, began + length - now)
                     t < 1f -> 33L
                     spec.pieceDelayMs != null -> { began = 0; 7000L }
                     spec.idle && clip < 2 -> { clip = 2; began = 0; 4400L }

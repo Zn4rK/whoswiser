@@ -33,6 +33,20 @@ class BrandTest {
         }
     }
 
+    @Test fun repeatedOwlPressesKeepOneAnimationUntilItLands() {
+        val first = OwlSpin.request(null)
+        val initial = RigAnimation(spin = first, hat = "crown", idle = true)
+        repeat(30) {
+            assertEquals(initial, initial.copy(spin = OwlSpin.request(first)))
+        }
+        first.finish()
+        val next = OwlSpin.request(first)
+        assertNotSame(first, next)
+        // A late cancellation on the old surface cannot unlock the new spin.
+        first.finish()
+        assertSame(next, OwlSpin.request(next))
+    }
+
     @Test fun allTopicsHaveDistinctIcons() {
         val categories = Json.parseToJsonElement(File("../../../questions/taxonomy.json").readText())
             .jsonObject.getValue("categories").jsonArray.map { it.jsonObject.getValue("sv").jsonPrimitive.content }

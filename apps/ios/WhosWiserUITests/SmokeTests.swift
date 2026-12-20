@@ -70,8 +70,13 @@ final class SmokeTests: XCTestCase {
         XCTAssertEqual(hostFrame.midY, duelFrame.midY, accuracy: 1)
         XCTAssertGreaterThan(hostFrame.width, 120)
         let spin = app.buttons["owl-spin"].firstMatch
-        if spin.exists { XCTAssertGreaterThan(spin.frame.minX, play.frame.midX) }
         capture("Start")
+        if spin.exists {
+            XCTAssertGreaterThan(spin.frame.minX, play.frame.midX)
+            spin.tap(withNumberOfTaps: 3, numberOfTouches: 1)
+            XCTAssertTrue(play.exists, "Tapping the owl must not start a match")
+            XCTAssertFalse(app.buttons["mixed"].exists)
+        }
         play.tap()
         let mixed = button("mixed")
         XCTAssertTrue(mixed.isEnabled)

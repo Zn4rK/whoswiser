@@ -59,6 +59,22 @@ struct RoomGrid {
     }
 }
 
+/// The button and the Metal renderer share one clock. Repeated taps can't
+/// extend the flight or queue another spin, even if a frame runs late.
+struct OwlSpin: Equatable {
+    static let duration = Duration.milliseconds(1160)
+    private var start: ContinuousClock.Instant?
+
+    func activeStart(at instant: ContinuousClock.Instant = .now) -> ContinuousClock.Instant? {
+        guard let start, instant < start.advanced(by: Self.duration) else { return nil }
+        return start
+    }
+
+    mutating func tap(at instant: ContinuousClock.Instant = .now) {
+        if activeStart(at: instant) == nil { start = instant }
+    }
+}
+
 /// Created only by a successful button activation. Keeping the original instant
 /// through the preview lets the question catch up without replaying the gesture.
 struct TopicPress: Hashable {
