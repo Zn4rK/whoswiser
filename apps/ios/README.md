@@ -95,6 +95,8 @@ Välj **Spela igen** från slutresultatet för att återgå till lobbyn med samm
 
 ### Egen vy på tv:n
 
+[Anslut via AirPlay](../../screens/native/ios-airplay-help.png) · [Värdens mobil](../../screens/native/ios-airplay-phone.png) · [Tv:n under frågan](../../screens/native/ios-airplay-tv.png) · [Tv:n efter frågan](../../screens/native/ios-airplay-reveal.png)
+
 När iOS ansluter en separat skärm visas **Egen vy på tv:n** i lobbyn. Håll appen öppen och spela på mobilen som vanligt. Tv:n visar QR-kod, röstläget och spelarna. När en fråga är öppen ser alla hur många som svarat. Ditt val, rätt eller fel och förklaringen visas bara på mobilen tills frågan stängs. Därefter visar tv:n namnen vid varje alternativ. Långa listor byter sida automatiskt.
 
 Tryck på **Egen vy på tv:n** eller tv-symbolen under en fråga för att hantera visningen. **Tv-ljud** styr de korta signalerna för nya deltagare, frågor, nedräkning och resultat. De spelas bara när iOS skickar ljudet via AirPlay eller HDMI och mobilen har ljudet på. **Pausa tv-visningen** döljer quizet medan spelet fortsätter. Avsluta AirPlay under **Skärmdubblering** i Kontrollcenter. När du lämnar rummet visas en neutral vänteskärm på tv:n.
