@@ -38,7 +38,7 @@ struct RoomBallot: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: Space.row) {
                     Text("Rösta på antal frågor, ämnen eller båda. Flest röster vinner.")
-                        .font(.rounded(16, .medium)).foregroundStyle(Color.muted)
+                        .font(.gameText(16)).foregroundStyle(Color.muted)
                     Text("Antal frågor").font(.sectionHeading).padding(.top, Space.compact)
                     HStack(spacing: Space.item) {
                         ForEach(voting.counts, id: \.self) { value in
@@ -48,7 +48,7 @@ struct RoomBallot: View {
                                 custom = false
                                 countText = active ? "" : String(value)
                             } label: {
-                                Text("\(value)").font(.rounded(19)).frame(maxWidth: .infinity, minHeight: Layout.target)
+                                Text("\(value)").font(.gameLabel(18)).frame(maxWidth: .infinity, minHeight: Layout.target)
                                     .panel(active ? .sun : .white, radius: 15)
                             }
                             .accessibilityValue(active ? "Valt" : "")
@@ -57,13 +57,13 @@ struct RoomBallot: View {
                     }
                     customAmount
                     HStack {
-                        Text("Välj upp till tre ämnen").font(.rounded(20, .heavy))
+                        Text("Välj upp till tre ämnen").font(.sectionHeading)
                         Spacer()
-                        Text("\(selected.count)/3").font(.rounded(15)).foregroundStyle(Color.violet)
+                        Text("\(selected.count)/3").font(.gameLabel(15)).foregroundStyle(Color.violet)
                             .pop(on: selected.count)
                     }
                     Text("Välj Blandat för frågor från alla ämnen.")
-                        .font(.rounded(15, .medium)).foregroundStyle(Color.muted)
+                        .font(.gameCaption).foregroundStyle(Color.muted)
                     LazyVGrid(columns: [GridItem(.adaptive(minimum: 142), spacing: Space.item)], spacing: Space.item) {
                         ForEach(voting.categories, id: \.self) { category in
                             topic(category)
@@ -123,16 +123,16 @@ struct RoomBallot: View {
                     typing = custom
                 } label: {
                     Label("Eget antal", systemImage: custom ? "checkmark.circle.fill" : "plus.circle")
-                        .foregroundStyle(Color.violet).font(.rounded(16)).frame(minHeight: Layout.target)
+                        .foregroundStyle(Color.violet).font(.gameLabel(16)).frame(minHeight: Layout.target)
                 }.accessibilityIdentifier("vote-custom")
                 Spacer()
                 if custom {
                     TextField("1–\(voting.maxCount)", text: $countText)
                         .keyboardType(.numberPad).focused($typing).multilineTextAlignment(.center)
-                        .font(.rounded(18)).frame(width: 92, height: 44).panel(.white, radius: 14)
+                        .font(.gameLabel(18)).frame(width: 92, height: 44).panel(.white, radius: 14)
                         .accessibilityIdentifier("vote-number")
                 } else {
-                    Text("1–\(voting.maxCount)").font(.rounded(14, .bold)).foregroundStyle(Color.muted)
+                    Text("1–\(voting.maxCount)").font(.gameText(14)).foregroundStyle(Color.muted)
                 }
             }.frame(minHeight: Layout.target)
             if !valid && !countText.isEmpty {
@@ -163,7 +163,7 @@ struct RoomBallot: View {
                             .foregroundStyle(Color.violet, Color.white).accessibilityHidden(true)
                     }
                 }
-                Text(category).font(.rounded(16)).lineLimit(2, reservesSpace: true).minimumScaleFactor(0.8)
+                Text(category).font(.gameLabel(16)).lineLimit(2, reservesSpace: true).minimumScaleFactor(0.8)
                     .multilineTextAlignment(.leading)
                     .frame(maxWidth: .infinity, alignment: .leading)
             }

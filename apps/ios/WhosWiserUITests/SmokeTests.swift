@@ -25,9 +25,17 @@ final class SmokeTests: XCTestCase {
         func choiceLabel(_ index: Int) -> String {
             app.buttons["room-answer-\(index)"].firstMatch.label
         }
+        func checkQuestionLayout(firstAnswer: XCUIElement) {
+            let question = app.staticTexts["question-text"].firstMatch
+            XCTAssertTrue(question.waitForExistence(timeout: 3))
+            XCTAssertFalse(question.label.isEmpty)
+            XCTAssertLessThanOrEqual(question.frame.maxY, firstAnswer.frame.minY + 1)
+            XCTAssertGreaterThanOrEqual(firstAnswer.frame.height, 44)
+        }
         func readyRoomTopic() -> String {
             // Answers enter the accessibility tree only when the server clock opens.
             _ = button("room-answer-3")
+            checkQuestionLayout(firstAnswer: app.buttons["room-answer-0"].firstMatch)
             let title = app.descendants(matching: .any)["play-topic"].firstMatch
             XCTAssertTrue(title.waitForExistence(timeout: 3))
             XCTAssertFalse(title.label.isEmpty)
@@ -55,6 +63,7 @@ final class SmokeTests: XCTestCase {
         capture("Kategorier")
         mixed.tap()
         let answer = button("option-0")
+        checkQuestionLayout(firstAnswer: answer)
         let counter = app.staticTexts["play-progress"]
         XCTAssertEqual(counter.label, "Fråga 1 av 10")
         XCTAssertEqual(counter.frame.midX, app.frame.midX, accuracy: 18)

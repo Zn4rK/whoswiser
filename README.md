@@ -30,9 +30,24 @@ the shared iOS and Android resource, run
 The original owl, wordmark and three game mode icons live in `brand/`.
 The native projects include PNG icons directly. For the web, export each icon with
 `cwebp -q 91 brand/sofa.png -o brand/sofa.webp` and repeat for `duel` and `trophy`.
-The native apps use bundled Nunito with a shared spacing scale and the web
-uses a Latin subset of Nunito for headings. The license is in [brand/OFL.txt](brand/OFL.txt).
-Regenerate the subset with FontTools after replacing the source font.
+### Typography
+
+Reserve [Nunito](brand/OFL.txt) for the welcome headline, the animated topic and
+selected game numbers. The apps use the platform system font for reading and
+controls. The guest and TV pages bundle Familjen Grotesk. A question is slightly
+heavier than its answers. Keep supporting text regular and use size and spacing
+to separate sections.
+
+| Role | Android | iOS | Web and Cast |
+| --- | --- | --- | --- |
+| Question | Medium, 22–24 sp | Medium, 22–24 pt | Familjen Grotesk 600 |
+| Answer | Regular, 18 sp | Regular, 17–18 pt | Familjen Grotesk 500 |
+| Topic | Nunito 700 | Nunito 700 | Nunito 700 |
+| Body | Regular | Regular | Familjen Grotesk 400 |
+
+Mirrored screens and Cast scale text to fit. Type styles live in Android’s
+`Typography.kt`, iOS’s `Design.swift` and the web’s `src/styles/theme.ts`.
+Regenerate the web subset of Nunito with FontTools after replacing the source font.
 
 ### Friends in 0.6.0
 

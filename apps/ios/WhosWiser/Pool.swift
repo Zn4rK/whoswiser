@@ -54,7 +54,7 @@ struct PoolView: View {
             HStack(spacing: Space.row) {
                 CategoryIcon(category: category, size: mixed ? 42 : 40)
                 VStack(alignment: .leading, spacing: Space.detail) {
-                    Text(category ?? "Blandat").font(mixed ? .sectionHeading : .rounded(18)).foregroundStyle(Color.ink)
+                    Text(category ?? "Blandat").font(mixed ? .sectionHeading : .gameLabel(18)).foregroundStyle(Color.ink)
                     if selected {
                         Text("Öppnar frågan …")
                     } else if unavailable {
@@ -90,9 +90,9 @@ struct ResultsView: View {
             if let result {
                 VStack(spacing: Space.row) {
                     QuestionCategory(category: result.category ?? "Blandat")
-                    Text("Omgång \(result.number)").font(.rounded(16))
-                    Text("\(result.score) av \(result.questions.count) rätt").font(.rounded(38, .heavy)).foregroundStyle(Color.violet)
-                    Text("Plats \(result.rank) av \(result.players) • \(seconds(result.timeMs))").font(.rounded(19))
+                    Text("Omgång \(result.number)").font(.gameLabel(16))
+                    Text("\(result.score) av \(result.questions.count) rätt").font(.scoreNumber(36)).foregroundStyle(Color.violet)
+                    Text("Plats \(result.rank) av \(result.players) • \(seconds(result.timeMs))").font(.gameBody)
                     if let p = result.percentile {
                         Text("Du slog \(Int(p.rounded())) % av de andra spelarna.")
                     } else {
@@ -112,7 +112,7 @@ struct ResultsView: View {
                             let n = result.distribution[i]
                             Capsule().fill(i == result.score ? Color.violet : .sea)
                                 .frame(height: max(4, 90 * CGFloat(n) / CGFloat(max(result.distribution.max() ?? 1, 1))))
-                            Text("\(i)").font(.rounded(12))
+                            Text("\(i)").font(.gameText(12))
                         }.accessibilityElement(children: .ignore).accessibilityLabel("\(i) rätt, \(result.distribution[i]) spelare")
                     }
                 }.padding(Space.card).panel()
@@ -122,11 +122,11 @@ struct ResultsView: View {
                     HStack(alignment: .top) {
                         MarkView(value: q.you)
                         VStack(alignment: .leading, spacing: 6) {
-                            Text(q.question).font(.rounded(16, .bold))
-                            Text(q.correctAnswer).font(.rounded(16)).foregroundStyle(Color.violet)
+                            Text(q.question).font(.gameLabel(16))
+                            Text(q.correctAnswer).font(.gameLabel(16)).foregroundStyle(Color.violet)
                         }
                         Spacer()
-                        Text(percent(q.correctShare)).font(.rounded(15)).fixedSize()
+                        Text(percent(q.correctShare)).font(.gameLabel(15)).fixedSize()
                     }.padding(Space.row).panel()
                 }
                 Button { game.path = [] } label: { ActionLabel("Till startsidan", "house.fill") }

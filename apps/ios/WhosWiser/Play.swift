@@ -43,7 +43,7 @@ struct PlayView: View {
                 Button {
                     if result != nil || failed { dismiss() } else { showExit = true }
                 } label: {
-                    Image(systemName: "xmark").font(.rounded(18)).frame(width: Layout.target, height: Layout.target).panel(.white, radius: 22)
+                    Image(systemName: "xmark").font(.gameLabel(18)).frame(width: Layout.target, height: Layout.target).panel(.white, radius: 22)
                 }.accessibilityLabel("Avsluta")
                 Spacer()
                 if let question { status(question) }
@@ -67,7 +67,9 @@ struct PlayView: View {
                                 VStack(spacing: compact ? Space.item : Space.row) {
                                     title.view(motion)
                                     Text(question.question)
-                                        .font(.rounded(compact ? 21 : question.question.count > 85 ? 23 : 26, .heavy))
+                                        .accessibilityIdentifier("question-text")
+                                        .font(.questionText(compact || question.question.count > 85 ? 22 : 24))
+                                        .lineSpacing(compact ? 1 : 2)
                                         .multilineTextAlignment(.center).foregroundStyle(Color.ink)
                                         .lineLimit(compact ? 6 : 8).minimumScaleFactor(0.78)
                                         .frame(maxWidth: .infinity, maxHeight: compact ? 130 : 224)
@@ -133,8 +135,8 @@ struct PlayView: View {
         if let result {
             VStack(spacing: 0) {
                 Text(result.correct ? "Rätt!" : result.timedOut ? "Tiden är ute" : "Fel svar")
-                    .font(.rounded(16, .heavy)).lineLimit(2)
-                if !result.timedOut { Text(seconds(result.elapsedMs)).font(.rounded(13, .bold)).lineLimit(1) }
+                    .font(.heading(16)).lineLimit(2)
+                if !result.timedOut { Text(seconds(result.elapsedMs)).font(.gameText(13)).monospacedDigit().lineLimit(1) }
             }.foregroundStyle(Color.ink).multilineTextAlignment(.center).minimumScaleFactor(0.78)
                 .frame(width: 72, height: 50)
                 .panel(result.correct ? .sea : result.timedOut ? .sun : .coral, radius: 18)
@@ -142,7 +144,7 @@ struct PlayView: View {
                 .pop(on: result.correct)
         } else if locked {
             Text(failedAnswer ? "Avbrott" : choice == nil ? "Tiden är ute" : "Svar valt")
-                .font(.rounded(15, .heavy)).lineLimit(2).minimumScaleFactor(0.78)
+                .font(.gameLabel(15)).lineLimit(2).minimumScaleFactor(0.78)
                 .multilineTextAlignment(.center).foregroundStyle(Color.ink)
                 .frame(width: 72, height: 50).panel(.butter, radius: 18)
         } else {
@@ -164,7 +166,7 @@ struct PlayView: View {
         } label: {
             HStack(spacing: Space.item) {
                 AnswerKey(index: i, mark: right || picked ? mark : nil, size: compact ? 32 : 36)
-                Text(q.options[i]).font(.rounded(compact ? 17 : 18, .bold)).multilineTextAlignment(.leading)
+                Text(q.options[i]).font(.answerText(compact ? 17 : 18)).lineSpacing(1).multilineTextAlignment(.leading)
                 Spacer(minLength: 0)
                 if opponent != nil {
                     Avatar(name: opponent, size: 30).opacity(result?.opponent?.choice == i ? 1 : 0)
@@ -204,7 +206,7 @@ struct PlayView: View {
             if let stats = result.stats {
                 let difficulty = ["easy": "Lätt", "medium": "Medel", "hard": "Svår"][stats.difficulty] ?? ""
                 let share = stats.correctShare.map { "\(percent($0)) svarade rätt" } ?? "För få svar för statistik"
-                Text("\(difficulty) • \(share)").font(.rounded(14, .bold))
+                Text("\(difficulty) • \(share)").font(.gameText(14))
             }
             if let source = result.source, let url = URL(string: source.url), url.scheme == "https" {
                 Link(destination: url) { Label(source.title, systemImage: "link").underline().frame(minHeight: Layout.target) }
@@ -213,7 +215,7 @@ struct PlayView: View {
                 Label(reported ? "Rapporterad" : "Rapportera frågan", systemImage: "flag")
                     .frame(minHeight: Layout.target).contentShape(Rectangle())
             }.disabled(reported || openingNext)
-        }.font(.rounded(15, .medium)).foregroundStyle(Color.ink).tint(.violet)
+        }.font(.gameLabel(15)).foregroundStyle(Color.ink).tint(.violet)
             .frame(maxWidth: .infinity, alignment: .leading).padding(Space.card).panel().arrive()
     }
 
@@ -306,6 +308,7 @@ struct TopicHeading {
 
     let compact: Bool
     let size: CGFloat
+    private let titleFont, categoryFont: Font
     private let compactZoom: CGFloat
     private let categoryWidth: CGFloat
     private let topicWidth: CGFloat
@@ -318,14 +321,16 @@ struct TopicHeading {
         self.compact = compact
         self.size = size
         let fontSize = (compact ? 19 : 22) * size
-        let font = UIFont(name: "Nunito-ExtraBold", size: fontSize) ?? .systemFont(ofSize: fontSize, weight: .heavy)
+        let font = TopicType.title(fontSize)
+        titleFont = Font(font)
         func width(_ word: String) -> CGFloat { ceil((word as NSString).size(withAttributes: [.font: font]).width) }
         words = question.topic.split(whereSeparator: { $0.isWhitespace }).map(String.init)
         lineHeight = ceil(font.lineHeight)
         gap = width(" ")
         let widths = words.map(width)
         let available = max(1, content.width)
-        let caption = UIFont(name: "Nunito-SemiBold", size: 15 * size) ?? .systemFont(ofSize: 15 * size)
+        let caption = TopicType.category(15 * size)
+        categoryFont = Font(caption)
         let label = (question.category as NSString).size(withAttributes: [.font: caption]).width
         categoryWidth = min(available * 0.44, ceil(label) + 37 * size)
         let reserved = compact ? categoryWidth + Space.row * size : 0
@@ -345,7 +350,7 @@ struct TopicHeading {
                 HStack(spacing: Space.compact * size) {
                     CategoryIcon(category: question.category, size: 26 * size)
                         .scaleEffect(1 + (compact ? 0 : 0.55 * travel), anchor: .trailing)
-                    Text(question.category).font(.rounded(15 * size, .semibold)).foregroundStyle(Color.muted)
+                    Text(question.category).font(categoryFont).foregroundStyle(Color.muted)
                         .lineLimit(1).minimumScaleFactor(0.72).accessibilityIdentifier("room-category")
                 }
                 .frame(width: compact ? categoryWidth : nil)
@@ -362,7 +367,7 @@ struct TopicHeading {
                         }
                     }
                 }
-                .font(.rounded((compact ? 19 : 22) * size, .heavy)).foregroundStyle(Color.ink)
+                .font(titleFont).foregroundStyle(Color.ink)
                 .fixedSize().scaleEffect(scale)
                 .frame(width: compact ? topicWidth : nil)
                 .accessibilityElement(children: .ignore)

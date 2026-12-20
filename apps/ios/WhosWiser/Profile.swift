@@ -11,11 +11,11 @@ struct ProfileView: View {
                 HStack(spacing: Space.row) {
                     Avatar(name: name, color: .sun, size: 66)
                     VStack(alignment: .leading, spacing: Space.detail) {
-                        Text(name).font(.rounded(27, .heavy)).lineLimit(2).minimumScaleFactor(0.75)
+                        Text(name).font(.pageHeading).lineLimit(2).minimumScaleFactor(0.75)
                         if let profile {
-                            Text("\(profile.correct) rätt av \(profile.answered) svar").font(.rounded(17, .semibold))
+                            Text("\(profile.correct) rätt av \(profile.answered) svar").font(.gameBody)
                         } else {
-                            Text(failed ? "Statistik saknas" : "Hämtar statistik …").font(.rounded(17, .semibold))
+                            Text(failed ? "Statistik saknas" : "Hämtar statistik …").font(.gameBody)
                         }
                     }.foregroundStyle(Color.ink)
                     Spacer()
@@ -26,7 +26,7 @@ struct ProfileView: View {
                 if let strongest = profile.strongest {
                     HStack {
                         GameIcon.trophy.art(38)
-                        Text("Starkast i \(strongest)").font(.rounded(19))
+                        Text("Starkast i \(strongest)").font(.gameLabel(18))
                     }
                 }
                 if let weakest = profile.weakest, weakest != profile.strongest {
@@ -49,13 +49,13 @@ struct ProfileView: View {
                         HStack(spacing: Space.row) {
                             CategoryIcon(category: item.category)
                             VStack(alignment: .leading, spacing: Space.compact) {
-                                Text(item.category).font(.rounded(17))
+                                Text(item.category).font(.gameLabel(17))
                                 Text(item.record).font(.gameCaption).foregroundStyle(Color.muted)
                                 if item.answered > 0 {
                                     ProgressView(value: item.skill)
-                                    Text("Nivå \(item.level) av 10 • \(seconds(item.avgMs)) i snitt").font(.rounded(14, .bold))
+                                    Text("Nivå \(item.level) av 10 • \(seconds(item.avgMs)) i snitt").font(.gameLabel(14))
                                     if let p = item.percentile {
-                                        Text("Bättre än \(Int(p.rounded())) %").font(.rounded(14, .medium))
+                                        Text("Bättre än \(Int(p.rounded())) %").font(.gameText(14))
                                     }
                                 }
                             }.multilineTextAlignment(.leading)
@@ -71,7 +71,7 @@ struct ProfileView: View {
     private func tally(_ label: String, _ item: Profile.Tally) -> some View {
         VStack(spacing: Space.detail) {
             Text(label).font(.gameCaption).lineLimit(1).minimumScaleFactor(0.82)
-            Text("\(item.correct)/\(item.answered)").font(.rounded(23))
+            Text("\(item.correct)/\(item.answered)").font(.scoreNumber(23)).monospacedDigit()
         }.frame(maxWidth: .infinity).padding(Space.row).panel()
     }
 

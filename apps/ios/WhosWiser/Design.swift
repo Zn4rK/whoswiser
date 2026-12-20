@@ -42,23 +42,31 @@ extension Color {
 }
 
 extension Font {
-    /// Named instances of the shared Nunito variable font, from body copy to display.
-    static func rounded(_ size: CGFloat, _ weight: Font.Weight = .bold) -> Font {
-        let face = switch weight {
-        case .medium: "Nunito-Medium"
-        case .semibold: "Nunito-SemiBold"
-        case .bold: "Nunito-Bold"
-        case .heavy: "Nunito-ExtraBold"
-        case .black: "Nunito-Black"
-        default: "Nunito-Regular"
-        }
-        return .custom(face, fixedSize: size)
+    static let pageHeading = Font.heading(26)
+    static let sectionHeading = Font.heading(20)
+    static let topBarTitle = Font.heading(19)
+    static let primaryAction = Font.system(size: 17, weight: .semibold)
+    static let gameBody = Font.gameText(17)
+    static let gameCaption = Font.gameText(15)
+
+    static func heading(_ size: CGFloat) -> Font { .system(size: size, weight: .semibold) }
+    static func gameLabel(_ size: CGFloat) -> Font { .system(size: size, weight: .medium) }
+    static func gameText(_ size: CGFloat) -> Font { .system(size: size, weight: .regular) }
+
+    static func questionText(_ size: CGFloat) -> Font { .system(size: size, weight: .medium) }
+    static func answerText(_ size: CGFloat) -> Font { .system(size: size, weight: .regular) }
+
+    static func welcomeHeadline(_ size: CGFloat) -> Font { .custom("Nunito-ExtraBold", fixedSize: size) }
+    static func scoreNumber(_ size: CGFloat) -> Font { .custom("Nunito-Bold", fixedSize: size) }
+}
+
+/// Use the same font instances to measure and draw the travelling heading.
+enum TopicType {
+    static func title(_ size: CGFloat) -> UIFont {
+        UIFont(name: "Nunito-Bold", size: size) ?? .systemFont(ofSize: size, weight: .semibold)
     }
 
-    static let pageHeading = Font.rounded(30, .heavy)
-    static let sectionHeading = Font.rounded(22, .heavy)
-    static let gameBody = Font.rounded(17, .medium)
-    static let gameCaption = Font.rounded(15, .semibold)
+    static func category(_ size: CGFloat) -> UIFont { .systemFont(ofSize: size, weight: .medium) }
 }
 
 extension View {
@@ -70,7 +78,7 @@ extension View {
     }
 
     func field() -> some View {
-        font(.rounded(20, .semibold)).padding(Space.row)
+        font(.gameText(18)).padding(Space.row)
             .background(Color.paper, in: RoundedRectangle(cornerRadius: 18))
             .overlay(RoundedRectangle(cornerRadius: 18).strokeBorder(Color.violet.opacity(0.24), lineWidth: 1.5))
     }
@@ -206,8 +214,8 @@ struct QuestionCounter: View {
                     }
                     .rotationEffect(.degrees(8))
             }.frame(width: 17 * scale, height: 22 * scale).padding(.leading, 5 * scale).accessibilityHidden(true)
-            (Text("\(index + 1)").font(.rounded(25 * scale, .heavy)).foregroundColor(.ink)
-             + Text(" / \(total)").font(.rounded(18 * scale, .bold)).foregroundColor(.muted))
+            (Text("\(index + 1)").font(.scoreNumber(25 * scale)).foregroundColor(.ink)
+             + Text(" / \(total)").font(.gameLabel(17 * scale)).foregroundColor(.muted))
                 .monospacedDigit().lineLimit(1).minimumScaleFactor(0.72)
                 .accessibilityLabel("Fråga \(index + 1) av \(total)")
                 .accessibilityIdentifier(room ? "room-progress" : "play-progress")
@@ -232,9 +240,10 @@ struct CountdownRing: View {
                     .trim(from: 0, to: value.fraction)
                     .stroke(accent, style: StrokeStyle(lineWidth: size * 0.08, lineCap: .round))
                     .rotationEffect(.degrees(-90))
-                Text("\(value.seconds)").font(.rounded(size * 0.41, .heavy)).monospacedDigit()
+                Text("\(value.seconds)").font(.scoreNumber(size * 0.41)).monospacedDigit()
                     .foregroundStyle(value.seconds <= 5 ? accent : Color.ink)
-                    .accessibilityLabel("\(value.seconds) sekunder kvar").accessibilityIdentifier("question-time")
+                    .accessibilityLabel(value.seconds == 1 ? "1 sekund kvar" : "\(value.seconds) sekunder kvar")
+                    .accessibilityIdentifier("question-time")
             }
         }.frame(width: size, height: size)
     }
@@ -249,7 +258,7 @@ struct RoomTime: View {
         if room.phase == .question, let q = room.question {
             CountdownRing(deadline: clock.deadline, limitMs: q.timeLimitMs, size: size)
         } else {
-            Image(systemName: "checkmark").font(.system(size: size * 0.42, weight: .bold))
+            Image(systemName: "checkmark").font(.system(size: size * 0.42, weight: .semibold))
                 .foregroundStyle(Color.ink).frame(width: size, height: size)
                 .background(Color.sea, in: Circle()).accessibilityLabel("Frågan är stängd")
         }
@@ -293,7 +302,7 @@ struct AnswerKey: View {
                 Text(["A", "B", "C", "D"][index]).foregroundStyle(Color.ink)
             }
         }
-        .font(.rounded(size * 0.5, .heavy)).frame(width: size, height: size)
+        .font(.gameLabel(size * 0.5)).frame(width: size, height: size)
         .pop(on: mark)
     }
 }
@@ -323,7 +332,7 @@ struct ActionLabel: View {
             Text(title).multilineTextAlignment(.center).fixedSize(horizontal: false, vertical: true)
             Image(systemName: icon).font(.system(size: 17, weight: .semibold))
         }
-        .font(.rounded(18, .heavy)).padding(.horizontal, Space.row).padding(.vertical, Space.row)
+        .font(.primaryAction).padding(.horizontal, Space.row).padding(.vertical, Space.row)
         .frame(maxWidth: .infinity, minHeight: 56)
         .foregroundStyle(color == .violet || color == .ink ? .white : Color.ink)
         .panel(color, radius: Layout.buttonRadius)
@@ -342,7 +351,7 @@ struct Page<Content: View>: View {
         VStack(spacing: 0) {
             HStack {
                 Button { dismiss() } label: {
-                    Image(systemName: "chevron.left").font(.rounded(18))
+                    Image(systemName: "chevron.left").font(.gameLabel(18))
                         .frame(width: Layout.target, height: Layout.target).panel(.white, radius: 22)
                 }.accessibilityLabel("Tillbaka")
                 Spacer()
@@ -351,7 +360,7 @@ struct Page<Content: View>: View {
                 } else {
                     HStack(spacing: Space.compact) {
                         icon?.art(32)
-                        Text(title).font(.sectionHeading)
+                        Text(title).font(.topBarTitle)
                     }
                 }
                 Spacer()
@@ -381,7 +390,7 @@ struct QuestionCategory: View {
             Text(category).lineLimit(2).minimumScaleFactor(0.82)
                 .multilineTextAlignment(.center).accessibilityIdentifier("room-category")
         }
-        .font(.rounded(17 * scale)).foregroundStyle(Color.ink)
+        .font(.gameLabel(17 * scale)).foregroundStyle(Color.ink)
         .padding(.horizontal, Space.item * scale).padding(.vertical, 6 * scale)
         .panel(.white, radius: 38)
         .pop(on: category)
@@ -412,7 +421,7 @@ struct Avatar: View {
     var size: CGFloat = 44
     var body: some View {
         Text(name.map { String($0.prefix(1)).uppercased() } ?? "?")
-            .font(.rounded(size * 0.53, .heavy)).foregroundStyle(Color.ink)
+            .font(.gameLabel(size * 0.50)).foregroundStyle(Color.ink)
             .frame(width: size, height: size)
             .background(color, in: Circle())
             .accessibilityHidden(true)
@@ -425,7 +434,7 @@ struct MarkView: View {
         ZStack {
             RoundedRectangle(cornerRadius: 7).fill(value == .right ? Color.sea : value == .wrong ? Color.coral : Color.mist)
             if let value {
-                Image(systemName: value == .right ? "checkmark" : "xmark").font(.rounded(12, .heavy))
+                Image(systemName: value == .right ? "checkmark" : "xmark").font(.gameLabel(12))
             }
         }.frame(width: 22, height: 22)
             .accessibilityLabel(value == .right ? "Rätt" : value == .wrong ? "Fel" : "Inget svar")
@@ -456,7 +465,7 @@ struct BrandTitle: View {
                 .accessibilityLabel(Settings.title)
                 .accessibilityIdentifier("brand-title")
         } else {
-            Text(Settings.title).font(.rounded(size, .heavy)).minimumScaleFactor(0.6)
+            Text(Settings.title).font(.heading(size)).minimumScaleFactor(0.6)
         }
     }
 }

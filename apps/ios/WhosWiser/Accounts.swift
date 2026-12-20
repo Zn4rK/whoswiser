@@ -182,14 +182,14 @@ struct ProviderChoices: View {
                 }
                 if !providers.any {
                     Text("Inloggning är inte tillgänglig just nu.")
-                        .font(.rounded(15, .medium)).foregroundStyle(Color.muted)
+                        .font(.gameCaption).foregroundStyle(Color.muted)
                         .multilineTextAlignment(.center)
                         .fixedSize(horizontal: false, vertical: true)
                 }
             } else if failed {
                 Button { revision += 1 } label: {
                     Label("Hämta inloggningsalternativ igen", systemImage: "arrow.clockwise")
-                        .font(.rounded(15, .bold)).foregroundStyle(Color.violet)
+                        .font(.gameLabel(15)).foregroundStyle(Color.violet)
                         .frame(minHeight: Layout.target)
                 }
             } else {
@@ -230,14 +230,14 @@ struct AccountPanel: View {
             if provider != nil {
                 Button { logout = true } label: {
                     Label("Logga ut", systemImage: "rectangle.portrait.and.arrow.right")
-                        .font(.rounded(16)).foregroundStyle(Color.violet)
+                        .font(.gameLabel(16)).foregroundStyle(Color.violet)
                         .frame(maxWidth: .infinity, minHeight: Layout.target, alignment: .leading)
                 }
                 .accessibilityIdentifier("auth-logout")
             }
             Button(role: .destructive) { deleting = true } label: {
                 Label(deleteLabel, systemImage: "trash")
-                    .font(.rounded(16)).foregroundStyle(Color(rgb: 0xA12243))
+                    .font(.gameLabel(16)).foregroundStyle(Color(rgb: 0xA12243))
                     .frame(maxWidth: .infinity, minHeight: Layout.target, alignment: .leading)
             }
             .accessibilityIdentifier("auth-delete")
@@ -273,19 +273,19 @@ struct AccountGate: View {
                         .foregroundStyle(Color.violet).frame(width: 88, height: 88)
                         .background(Color.mist, in: Circle()).accessibilityHidden(true).arrive()
                 } else { GameIcon.duel.art(88).arrive() }
-                Text(intent == .friends ? "Vänner kräver konto" : "Dueller kräver konto").font(.rounded(25, .heavy))
+                Text(intent == .friends ? "Vänner kräver konto" : "Dueller kräver konto").font(.heading(24))
                 Text(intent == .friends ? "Logga in för att lägga till vänner, chatta och utmana varandra." :
                         "Logga in för att utmana vänner och fortsätta spela på en annan enhet.")
                     .font(.gameBody).foregroundStyle(Color.muted)
                 if case .join(let code) = intent, !code.isEmpty {
-                    Text("Din duellkod är \(code)").font(.rounded(17)).foregroundStyle(Color.violet)
+                    Text("Din duellkod är \(code)").font(.gameLabel(17)).foregroundStyle(Color.violet)
                 }
                 ProviderChoices()
             }
             .multilineTextAlignment(.center)
             .padding(Space.card).panel()
             Text("Du kan spela Mot alla och Soffquiz som gäst.")
-                .font(.rounded(15, .semibold)).frame(maxWidth: .infinity)
+                .font(.gameCaption).frame(maxWidth: .infinity)
                 .foregroundStyle(Color.muted).multilineTextAlignment(.center)
             #if DEBUG && targetEnvironment(simulator)
             if Settings.testing && Settings.isLoopback {

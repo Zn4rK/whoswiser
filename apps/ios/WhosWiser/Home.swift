@@ -18,12 +18,12 @@ struct WelcomeView: View {
                     Owl().frame(width: side, height: side)
                     VStack(spacing: Space.row) {
                         if !game.pendingCode.isEmpty {
-                            Text("Du är inbjuden till en duell!").font(.rounded(17)).foregroundStyle(Color.violet)
+                            Text("Du är inbjuden till en duell!").font(.gameLabel(17)).foregroundStyle(Color.violet)
                         }
                         if naming {
                             nickname
                         } else {
-                            Text("Spela tillsammans").font(.rounded(26, .heavy)).tracking(-0.4)
+                            Text("Spela tillsammans").font(.pageHeading).tracking(-0.4)
                             ProviderChoices()
                             Button { guest = true } label: {
                                 ActionLabel("Spela som gäst", "arrow.right", .sun)
@@ -50,9 +50,9 @@ struct WelcomeView: View {
     private var nickname: some View {
         VStack(spacing: Space.row) {
             HStack(spacing: Space.compact) {
-                Text("Vad vill du kallas?").font(.rounded(20, .heavy))
+                Text("Vad vill du kallas?").font(.sectionHeading)
                 Spacer()
-                Text("\(trimmed.utf16.count)/16").font(.rounded(14, .bold))
+                Text("\(trimmed.utf16.count)/16").font(.gameLabel(14))
                     .foregroundStyle(trimmed.utf16.count > 16 ? Color.red : Color.muted)
             }
             TextField("Ditt namn", text: $name)
@@ -69,7 +69,7 @@ struct WelcomeView: View {
                 name = ""
                 guest = false
             } label: {
-                Text("Tillbaka").font(.rounded(16)).foregroundStyle(Color.violet)
+                Text("Tillbaka").font(.gameLabel(16)).foregroundStyle(Color.violet)
                     .frame(minHeight: Layout.target)
             }
         }
@@ -97,7 +97,7 @@ struct HomeView: View {
                     Spacer()
                     Button { game.path.append(.profile) } label: {
                         HStack(spacing: Space.compact) {
-                            Text("Profil").font(.rounded(15))
+                            Text("Profil").font(.gameLabel(15))
                             Avatar(name: player.name, size: 36)
                         }.padding(.leading, Space.row).padding(.trailing, Space.detail)
                             .padding(.vertical, Space.detail).panel(radius: 26).fixedSize()
@@ -112,7 +112,7 @@ struct HomeView: View {
                             VStack(alignment: .leading, spacing: 0) {
                                 Text(game.busy && game.signedIn ? "Skapar duell …" : "Ny duell").font(.sectionHeading)
                                 Text(game.signedIn ? "Spela mot en vän" : "Kräver konto")
-                                    .font(.rounded(14, .semibold))
+                                    .font(.gameText(14))
                             }
                             Spacer()
                             Image(systemName: game.signedIn ? "arrow.right" : "lock").font(.system(size: 19, weight: .semibold))
@@ -132,7 +132,7 @@ struct HomeView: View {
                     HStack(spacing: Space.item) {
                         Image(systemName: "number").font(.system(size: 16, weight: .semibold)).foregroundStyle(Color.violet)
                             .frame(width: 36, height: 36).background(Color.mist, in: Circle()).accessibilityHidden(true)
-                        Text("Ange duellkod").font(.rounded(18))
+                        Text("Ange duellkod").font(.gameLabel(18))
                         Spacer()
                         Image(systemName: game.signedIn ? "arrow.right" : "lock").font(.system(size: 17, weight: .semibold)).foregroundStyle(Color.violet)
                     }.padding(.horizontal, Space.card).padding(.vertical, Space.item).panel(.white, radius: Layout.buttonRadius)
@@ -141,7 +141,7 @@ struct HomeView: View {
                     duelList
                 } else {
                     Label("Logga in med Apple eller Google för att spela dueller och chatta med vänner.", systemImage: "person.crop.circle")
-                        .font(.rounded(15, .semibold)).foregroundStyle(Color.muted)
+                        .font(.gameCaption).foregroundStyle(Color.muted)
                         .padding(.horizontal, Space.compact)
                 }
             }
@@ -165,7 +165,7 @@ struct HomeView: View {
         HStack {
             Text("Mina dueller").font(.sectionHeading)
             if let duels, !duels.isEmpty {
-                Text(String(duels.count)).font(.rounded(14)).foregroundStyle(Color.violet)
+                Text(String(duels.count)).font(.gameLabel(14)).foregroundStyle(Color.violet)
                     .padding(.horizontal, 10).padding(.vertical, 4)
                     .background(Color.mist, in: Capsule()).pop(on: duels.count)
             }
@@ -202,10 +202,10 @@ struct HomeView: View {
             let side = min(geo.size.height, width * 0.47)
             HStack(spacing: 0) {
                 VStack(alignment: .leading, spacing: Space.compact) {
-                    Text("Hej, \(player.name)!").font(.rounded(17)).foregroundStyle(Color.violet)
+                    Text("Hej, \(player.name)!").font(.gameLabel(17)).foregroundStyle(Color.violet)
                         .lineLimit(2).minimumScaleFactor(0.8)
                     Text(game.signedIn ? "Utmana\nen vän" : "Dags för\nquiz!")
-                        .font(.rounded(min(44, width * 0.115), .heavy))
+                        .font(.welcomeHeadline(min(43, width * 0.115)))
                         .tracking(-0.9).minimumScaleFactor(0.85)
                 }.multilineTextAlignment(.leading).frame(width: width * 0.52, alignment: .leading)
                 Spacer(minLength: 0)
@@ -237,12 +237,12 @@ struct HomeView: View {
         HStack(spacing: Space.item) {
             Avatar(name: duel.opponent, color: duel.mine ? .sun : .mist)
             VStack(alignment: .leading, spacing: 3) {
-                Text(duel.opponent ?? "Bjud in en vän").font(.rounded(18)).lineLimit(1)
-                Text(duel.statusLine).font(.rounded(14, .bold)).foregroundStyle(duel.mine ? Color.violet : .muted)
+                Text(duel.opponent ?? "Bjud in en vän").font(.gameLabel(18)).lineLimit(1)
+                Text(duel.statusLine).font(.gameLabel(14)).foregroundStyle(duel.mine ? Color.violet : .muted)
             }
             Spacer()
-            Text(duel.score).font(.rounded(22))
-            Image(systemName: "chevron.right").font(.rounded(14))
+            Text(duel.score).font(.scoreNumber(22)).monospacedDigit()
+            Image(systemName: "chevron.right").font(.gameLabel(14))
         }.padding(Space.row).panel()
     }
 }
@@ -264,7 +264,7 @@ struct JoinView: View {
                 .autocorrectionDisabled().submitLabel(.go).onSubmit(lookup)
                 .onChange(of: code) { invite = nil }
             if let invite {
-                Text("\(invite.hostName) utmanar dig!").font(.rounded(22))
+                Text("\(invite.hostName) utmanar dig!").font(.sectionHeading)
                 if invite.joinable || invite.yours {
                     Button {
                         game.perform {

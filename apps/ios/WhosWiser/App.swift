@@ -215,7 +215,6 @@ struct WhosWiserApp: App {
                 }
             }
             .environment(game)
-            .fontDesign(.rounded)
             .foregroundStyle(Color.ink)
             .tint(.violet)
             .preferredColorScheme(.light)

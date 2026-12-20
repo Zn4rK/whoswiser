@@ -102,23 +102,23 @@ private struct Conversation: View {
     private var header: some View {
         HStack(spacing: Space.compact) {
             Button { dismiss() } label: {
-                Image(systemName: "chevron.left").font(.rounded(18))
+                Image(systemName: "chevron.left").font(.gameLabel(18))
                     .frame(width: Layout.target, height: Layout.target).panel(.white, radius: 22)
             }.accessibilityLabel("Tillbaka")
             Avatar(name: person.name, color: .sea, size: 38)
             VStack(alignment: .leading, spacing: 1) {
-                Text(verbatim: person.name).font(.rounded(20, .heavy))
+                Text(verbatim: person.name).font(.topBarTitle)
                     .lineLimit(1).minimumScaleFactor(0.74)
                 if social.offline {
-                    Text("Återansluter …").font(.rounded(13, .semibold)).foregroundStyle(Color.muted)
+                    Text("Återansluter …").font(.gameText(13)).foregroundStyle(Color.muted)
                 }
             }
             Spacer(minLength: 0)
             Button { challenge = true } label: {
                 ViewThatFits(in: .horizontal) {
-                    Label("Utmana", systemImage: "bolt.fill").font(.rounded(15))
+                    Label("Utmana", systemImage: "bolt.fill").font(.gameLabel(15))
                         .fixedSize().padding(.horizontal, Space.item)
-                    Image(systemName: "bolt.fill").font(.rounded(18))
+                    Image(systemName: "bolt.fill").font(.gameLabel(18))
                 }
                 .frame(minWidth: Layout.target, minHeight: Layout.target).panel(.sun, radius: 17)
             }.accessibilityLabel("Utmana").accessibilityIdentifier("chat-challenge")
@@ -143,7 +143,7 @@ private struct Conversation: View {
                             VStack(spacing: Space.compact) {
                                 Text(loadError).font(.gameCaption)
                                 Button("Försök igen") { Task { await reload() } }
-                                    .font(.rounded(16)).foregroundStyle(Color.violet).frame(minHeight: Layout.target)
+                                    .font(.gameLabel(16)).foregroundStyle(Color.violet).frame(minHeight: Layout.target)
                             }.padding(Space.item).panel()
                         } else if history.messages.isEmpty {
                             VStack(spacing: Space.item) {
@@ -211,10 +211,10 @@ private struct Conversation: View {
                         .fixedSize(horizontal: false, vertical: true)
                     if let code = message.duelCode, inviteCode(code) == code {
                         if mine {
-                            Label("Duellkod \(code)", systemImage: "bolt.fill").font(.rounded(15, .heavy))
+                            Label("Duellkod \(code)", systemImage: "bolt.fill").font(.gameLabel(15))
                         } else {
                             Button { game.path.append(.join(code)) } label: {
-                                Label("Visa duellen", systemImage: "bolt.fill").font(.rounded(16))
+                                Label("Visa duellen", systemImage: "bolt.fill").font(.gameLabel(16))
                                     .padding(.horizontal, Space.row).frame(minHeight: Layout.target)
                                     .panel(.sun, radius: 16)
                             }.accessibilityIdentifier("chat-join")
@@ -225,7 +225,7 @@ private struct Conversation: View {
                 .padding(.horizontal, Space.row).padding(.vertical, Space.item)
                 .panel(mine ? .violet : message.duelCode == nil ? .white : .butter, radius: 20)
                 Text(socialTime(message.at, includeTime: true))
-                    .font(.rounded(13, .semibold)).foregroundStyle(Color.muted)
+                    .font(.gameText(13)).foregroundStyle(Color.muted)
                     .padding(.horizontal, Space.compact)
             }
             if !mine {
@@ -277,7 +277,7 @@ private struct Conversation: View {
                     Button("Ta bort") { social.discard(person.id) }
                 }.frame(minHeight: Layout.target).foregroundStyle(Color.violet)
             } else { Text("Skickar …").foregroundStyle(Color.muted) }
-        }.font(.rounded(15)).frame(maxWidth: .infinity, alignment: .leading)
+        }.font(.gameLabel(15)).frame(maxWidth: .infinity, alignment: .leading)
             .padding(Space.item).panel(.mist, radius: 18).padding(.horizontal, Space.row)
     }
 

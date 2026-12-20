@@ -50,10 +50,10 @@ struct DuelView: View {
 
     private func scoreboard(_ duel: Duel) -> some View {
         VStack(spacing: Space.row) {
-            Text(duel.statusLine).font(.rounded(23)).foregroundStyle(Color.violet)
+            Text(duel.statusLine).font(.heading(21)).foregroundStyle(Color.violet)
             HStack {
                 seat(game.player?.name, "Du", .sea)
-                Text(duel.score).font(.rounded(43, .heavy)).monospacedDigit().pop(on: duel.score)
+                Text(duel.score).font(.scoreNumber(43)).monospacedDigit().pop(on: duel.score)
                 seat(duel.opponent, duel.opponent ?? "Vän", .sun)
             }
             if duel.forfeited {
@@ -62,7 +62,7 @@ struct DuelView: View {
                 Text("Lika många rätt. Den snabbaste vann.")
             } else if let ms = duel.deadline {
                 Text("Spela senast \(Date(timeIntervalSince1970: ms / 1000).formatted(.dateTime.locale(Locale(identifier: "sv_SE")).day().month().hour().minute()))")
-                    .font(.rounded(14, .semibold))
+                    .font(.gameText(14))
             }
         }.multilineTextAlignment(.center).foregroundStyle(Color.ink).padding(Space.card).panel(.lavender, radius: 28)
     }
@@ -70,7 +70,7 @@ struct DuelView: View {
     private func seat(_ name: String?, _ caption: String, _ color: Color) -> some View {
         VStack {
             Avatar(name: name, color: color)
-            Text(caption).font(.rounded(15, .bold)).lineLimit(1).minimumScaleFactor(0.7)
+            Text(caption).font(.gameLabel(15)).lineLimit(1).minimumScaleFactor(0.7)
         }.frame(maxWidth: .infinity)
     }
 
@@ -82,7 +82,7 @@ struct DuelView: View {
                 copied = true
             } label: {
                 HStack {
-                    Text(duel.code).tracking(5).font(.rounded(31, .heavy)).foregroundStyle(Color.violet)
+                    Text(duel.code).tracking(5).font(.heading(29)).foregroundStyle(Color.violet)
                     Image(systemName: copied ? "checkmark" : "doc.on.doc")
                 }.frame(minHeight: Layout.target).contentShape(Rectangle())
             }.accessibilityLabel("Kopiera kod \(duel.code)")
@@ -115,7 +115,7 @@ struct DuelView: View {
                     HStack(spacing: Space.row) {
                         CategoryIcon(category: category)
                         VStack(alignment: .leading, spacing: Space.detail) {
-                            Text(category).font(.rounded(18))
+                            Text(category).font(.gameLabel(18))
                             if selected {
                                 Text("Öppnar frågan …").font(.gameCaption)
                             } else if let record = profile?.categories.first(where: { $0.category == category }) {
@@ -132,7 +132,7 @@ struct DuelView: View {
         case .wait:
             if let name = duel.opponent {
                 Label("\(name) spelar härnäst.", systemImage: "hourglass")
-                    .font(.rounded(17, .bold)).frame(maxWidth: .infinity)
+                    .font(.gameBody).frame(maxWidth: .infinity)
             }
         case .done:
             if duel.opponent != nil {
@@ -162,7 +162,7 @@ struct DuelView: View {
                 Text("\(duel.totalRounds) ronder").foregroundStyle(Color.muted)
                 Spacer()
                 Text(duel.opponent ?? "Vän").lineLimit(1)
-            }.font(.rounded(15))
+            }.font(.gameLabel(15))
             ForEach(0..<duel.totalRounds, id: \.self) { i in
                 if i < duel.rounds.count {
                     let round = duel.rounds[i]
@@ -173,7 +173,7 @@ struct DuelView: View {
                             HStack {
                                 MarkView(value: slot.you)
                                 Spacer()
-                                Text(slot.topic ?? "Fråga \(j + 1)").font(.rounded(15, .medium))
+                                Text(slot.topic ?? "Fråga \(j + 1)").font(.gameCaption)
                                 Spacer()
                                 MarkView(value: slot.them)
                             }
@@ -183,7 +183,7 @@ struct DuelView: View {
                     HStack {
                         ForEach(0..<3) { _ in MarkView(value: nil) }
                         Spacer()
-                        Text("Rond \(i+1)").font(.rounded(15, .bold)).foregroundStyle(Color.muted)
+                        Text("Rond \(i+1)").font(.gameLabel(15)).foregroundStyle(Color.muted)
                         Spacer()
                         ForEach(0..<3) { _ in MarkView(value: nil) }
                     }

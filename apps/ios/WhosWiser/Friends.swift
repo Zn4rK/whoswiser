@@ -11,9 +11,9 @@ struct FriendsEntry: View {
                     .foregroundStyle(Color.violet).frame(width: 40, height: 40)
                     .background(Color.mist, in: Circle()).accessibilityHidden(true)
                 VStack(alignment: .leading, spacing: 1) {
-                    Text("Vänner").font(.rounded(19, .heavy))
+                    Text("Vänner").font(.heading(18))
                     Text(game.signedIn ? "Chatt och utmaningar" : "Kräver konto")
-                        .font(.rounded(14, .semibold)).foregroundStyle(Color.muted)
+                        .font(.gameText(14)).foregroundStyle(Color.muted)
                 }
                 Spacer(minLength: 0)
                 UnreadBadge(count: count)
@@ -30,7 +30,7 @@ private struct UnreadBadge: View {
 
     var body: some View {
         if count > 0 {
-            Text(count > 99 ? "99+" : String(count)).font(.rounded(14, .heavy)).foregroundStyle(.white)
+            Text(count > 99 ? "99+" : String(count)).font(.gameLabel(14)).foregroundStyle(.white)
                 .padding(.horizontal, 7).frame(minWidth: 26, minHeight: 26)
                 .background(Color.violet, in: Capsule())
                 .accessibilityLabel("\(count) nya").pop(on: count)
@@ -53,14 +53,14 @@ struct CommunityRules: View {
                     .font(.gameBody)
             }
             Label("Spela schysst", systemImage: "checkmark.shield.fill")
-                .font(.rounded(19, .heavy)).foregroundStyle(Color.violet)
+                .font(.heading(18)).foregroundStyle(Color.violet)
             Text("Trakasserier, hot, sexuellt innehåll och spam är förbjudna. Dela inga privata uppgifter.")
-                .font(.rounded(16, .semibold))
+                .font(.gameText(16))
             Text("De senaste 200 meddelandena sparas i högst 90 dagar. Om någon tar bort vänskapen eller blockerar den andra raderas chatten. Anmält innehåll kan sparas för granskning.")
                 .font(.gameCaption).foregroundStyle(Color.muted)
             Link(destination: URL(string: "https://whoswiser.com/regler")!) {
                 Label("Läs alla regler", systemImage: "arrow.up.right.square")
-                    .font(.rounded(16)).foregroundStyle(Color.violet).frame(minHeight: Layout.target)
+                    .font(.gameLabel(16)).foregroundStyle(Color.violet).frame(minHeight: Layout.target)
             }.accessibilityIdentifier("friends-rules")
             if needsConsent {
                 Button { social.submit(.agree) } label: {
@@ -100,7 +100,7 @@ struct FriendsView: View {
                             CommunityRules(social: social, needsConsent: false)
                         } label: {
                             Label("Regler och sparande", systemImage: "checkmark.shield")
-                                .font(.rounded(17)).frame(minHeight: Layout.target)
+                                .font(.gameLabel(17)).frame(minHeight: Layout.target)
                         }.accessibilityIdentifier("friends-rules-section")
                     }
                 }
@@ -128,7 +128,7 @@ struct FriendsView: View {
             HStack(spacing: Space.compact) {
                 VStack(alignment: .leading, spacing: Space.detail) {
                     Text("Din vänkod").font(.gameCaption).foregroundStyle(Color.muted)
-                    Text(display).font(.rounded(27, .heavy)).tracking(1).lineLimit(1).minimumScaleFactor(0.7)
+                    Text(display).font(.heading(25)).tracking(1).lineLimit(1).minimumScaleFactor(0.7)
                         .accessibilityLabel(state.code).accessibilityIdentifier("friend-code")
                 }
                 Spacer(minLength: 0)
@@ -158,7 +158,7 @@ struct FriendsView: View {
                         .submitLabel(.send).onSubmit(request)
                         .field().accessibilityIdentifier("friend-code-field")
                     Button { adding = false; focused = false } label: {
-                        Image(systemName: "xmark").font(.rounded(17))
+                        Image(systemName: "xmark").font(.gameLabel(17))
                             .frame(width: Layout.target, height: Layout.target)
                     }.accessibilityLabel("Stäng")
                 }
@@ -203,17 +203,17 @@ struct FriendsView: View {
             DisclosureGroup(isExpanded: $showBlocked) {
                 ForEach(blocked) { person in
                     HStack {
-                        Text(verbatim: person.name).font(.rounded(17))
+                        Text(verbatim: person.name).font(.gameLabel(17))
                         Spacer()
                         Button { social.submit(.action(person.id, .unblock)) } label: {
-                            Text("Avblockera").font(.rounded(16)).frame(minHeight: Layout.target)
+                            Text("Avblockera").font(.gameLabel(16)).frame(minHeight: Layout.target)
                         }.accessibilityIdentifier("friend-unblock").disabled(social.pending != nil)
                         SafetyMenu(person: person, prompt: $safety)
                     }
                 }
             } label: {
                 Label("Blockerade (\(blocked.count))", systemImage: "hand.raised")
-                    .font(.rounded(17)).frame(minHeight: Layout.target)
+                    .font(.gameLabel(17)).frame(minHeight: Layout.target)
             }.accessibilityIdentifier("blocked-list")
         }
     }
@@ -242,16 +242,16 @@ struct FriendsView: View {
             Avatar(name: person.name, color: showMessage ? .sea : .sun)
             VStack(alignment: .leading, spacing: Space.detail) {
                 HStack {
-                    Text(verbatim: person.name).font(.rounded(18, .heavy)).lineLimit(1).minimumScaleFactor(0.75)
+                    Text(verbatim: person.name).font(.gameLabel(18)).lineLimit(1).minimumScaleFactor(0.75)
                     Spacer(minLength: 0)
                     if showMessage, person.latest != nil {
-                        Text(socialTime(person.at)).font(.rounded(13, .semibold)).foregroundStyle(Color.muted)
+                        Text(socialTime(person.at)).font(.gameText(13)).foregroundStyle(Color.muted)
                     }
                 }
                 if showMessage {
                     HStack {
                         Text(verbatim: person.latest ?? "Skriv ett meddelande")
-                            .font(.rounded(15, person.unread > 0 ? .bold : .medium))
+                            .font(person.unread > 0 ? .gameLabel(15) : .gameCaption)
                             .lineLimit(1).foregroundStyle(person.unread > 0 ? Color.ink : Color.muted)
                         Spacer(minLength: 0)
                         UnreadBadge(count: person.unread)
@@ -280,7 +280,7 @@ struct FriendsView: View {
                 }.accessibilityIdentifier("friend-challenge")
             default: EmptyView()
             }
-        }.font(.rounded(16)).lineLimit(1).minimumScaleFactor(0.8).disabled(social.pending != nil)
+        }.font(.gameLabel(16)).lineLimit(1).minimumScaleFactor(0.8).disabled(social.pending != nil)
     }
 
     private func action(_ title: String, _ action: FriendAction, _ person: Friend) -> some View {
@@ -324,7 +324,7 @@ struct SafetyMenu: View {
                 }
             }
         } label: {
-            Image(systemName: "ellipsis").font(.system(size: 19, weight: .bold))
+            Image(systemName: "ellipsis").font(.system(size: 19, weight: .semibold))
                 .foregroundStyle(Color.violet).frame(width: Layout.target, height: Layout.target)
                 .contentShape(Rectangle())
         }
