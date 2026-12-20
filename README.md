@@ -59,7 +59,7 @@ interpolates joint transforms from the same 32 meshes on the device.
 
 | Model | Joints | Motion |
 | --- | ---: | --- |
-| [Owl](brand/owl.bin) | 16 | Head, face, wings, bow and feet |
+| [Owl](brand/owl.bin) | 16 | Head, eyes, brows, lower bill, wings, bow and feet |
 | [Sofa](brand/sofa.bin) | 2 | The small cushion jumps as the seat rebounds |
 | [Gloves](brand/duel.bin) | 5 | Two gloves and three impact marks |
 | [Trophy](brand/trophy.bin) | 7 | The cup rotates and the ribbons follow the handles |
@@ -67,9 +67,11 @@ interpolates joint transforms from the same 32 meshes on the device.
 | [Duel code](brand/code.bin) | 2 | Two tickets fan apart |
 | [Topics](brand/topics) | 1–5 | Each of the 24 categories, mixed and unknown has its own gesture |
 
-The owl's motions are wave, spin, peek,
-sleep, cheer, shy and worry. A tap spins the owl on the home screen. Wearable
-parts share the head joint. No animation images are needed for a new accessory.
+The [owl](screens/native/owl.png) can wave, spin, peek, sleep, cheer, look shy
+or worry. Tap the owl on the home screen to spin it. When it peeks, the pupils
+turn toward Play. As it blinks, the eyes slip behind the face and the lids take
+over. The exporter bakes shadows separately for each joint so the open eyes
+leave no shadows behind. The crown and flower follow the head joint.
 The renderer stops between movements. Reduced motion keeps a static pose.
 A single poster covers initial loading and devices without a compatible GPU.
 
@@ -77,8 +79,9 @@ The exporter [owl_rig.py](scripts/owl_rig.py) writes an OWL1 header, vertices,
 16-bit triangle indices for the body, crown and flower, and 36 samples per
 gesture. Keep the shader inputs and motion order in sync with all three clients.
 Use Python 3.11 with `bpy==4.5.3` to rebuild from [owl.py](scripts/owl.py).
-Run `node --test scripts/owl.test.mjs` to check the file layout, head attachments
-and camera bounds for all 1,368 poses. This check also runs during `npm test`.
+Run `node --test scripts/owl.test.mjs` to check the file layout, head attachments,
+gesture transitions, blinks between frames and camera bounds for all 1,368 poses.
+This check also runs during `npm test`.
 
 ```sh
 sh scripts/render-owl.sh /tmp/whoswiser-owl --rig-only
