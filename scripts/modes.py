@@ -1,16 +1,19 @@
-"""Render the three game pieces. Run with bpy 4.5 (Python 3.11) FFmpeg and cwebp.
+"""Build the three game pieces with bpy 4.5 (Python 3.11).
 
-    python scripts/modes.py brand
-    python scripts/modes.py brand --motion
+    python scripts/modes.py brand --rig   # meshes and joints, no renders
+    python scripts/modes.py brand         # optional fallback posters, requires cwebp
 """
 import argparse
 from math import cos, sin, pi, radians, copysign
 from pathlib import Path
-from tempfile import TemporaryDirectory
 import subprocess
 
 import bpy
-from mathutils import Vector
+from mathutils import Matrix, Vector
+
+
+# The compact mesh is used for realtime rendering only.
+compact = False
 
 
 def paint(name, code, rough=.42, metal=0, cloth=0):
@@ -47,7 +50,7 @@ def shape(parent, pos, color, verts, faces, angles=(0,0,0), smooth=0, bevel=0):
     o = place(color.name, parent, data, pos, angles, color)
     if bevel:
         m = o.modifiers.new("Edge", 'BEVEL')
-        m.width, m.segments, m.harden_normals = bevel, 4, True
+        m.width, m.segments, m.harden_normals = bevel, 2 if compact else 4, True
         o.modifiers.new("Normals", 'WEIGHTED_NORMAL')
     else:
         for poly in data.polygons:
@@ -64,6 +67,15 @@ def power(x, exponent):
 
 def rings(parent, pos, color, sections, angles=(0,0,0), exponent=1, n=48, smooth=2):
     # Vertical form described from bottom up, with an optional moving axis.
+    if compact:
+        # Keep additional segments on the rim, glove silhouette and raised details.
+        n = {72: 40, 48: 24, 24: 12}[n]
+        if color.name == "Polished cup" and len(sections) == 14:
+            n, smooth = 28, 1
+        elif color.name in ("Cherry", "Sapphire") and len(sections) == 8:
+            n, smooth = 10, 1
+        else:
+            smooth = int(color.name in ("Cherry", "Periwinkle") and len(sections) == 10)
     vertices = []
     for z, rx, ry, *offset in sections:
         x, y = offset or (0,0)
@@ -83,8 +95,9 @@ def rings(parent, pos, color, sections, angles=(0,0,0), exponent=1, n=48, smooth
 def cushion(parent, pos, color, size, angles=(0,0,0), exponent=.4):
     x, y, z = size
     profile = []
-    for i in range(-19,20):
-        a = i*pi/40
+    steps = 8 if compact else 20
+    for i in range(1-steps,steps):
+        a = i*pi/(2*steps)
         w = power(cos(a),exponent)
         profile.append((z*power(sin(a),exponent), x*w, y*w))
     return rings(parent,pos,color,profile,angles,exponent=exponent,smooth=1)
@@ -101,9 +114,9 @@ def disk(parent, pos, color, radius, thickness, slope=1, angles=(0,0,0)):
 def tube(parent, color, points, width, loop=False):
     data = bpy.data.curves.new(color.name,'CURVE')
     data.dimensions = '3D'
-    data.resolution_u = 12
+    data.resolution_u = (2 if loop else 6) if compact else 12
     data.bevel_depth = width
-    data.bevel_resolution = 4
+    data.bevel_resolution = 1 if compact else 4
     data.use_fill_caps = True
     curve = data.splines.new('BEZIER')
     curve.bezier_points.add(len(points)-1)
@@ -223,8 +236,15 @@ def trophy():
             (1.54,1.036),(1.507,.979),(.282,.825),(.049,.664),
             (-.201,.41),(-.236,.073)]
     rings(root,(0,0,0),gold,[(z,r,r) for z,r in bowl],n=72)
-    rings(root,(0,0,1.486),sunny,[(.077+.076*sin(i*pi/8),1.054+.093*cos(i*pi/8),
-             1.054+.093*cos(i*pi/8)) for i in range(-4,13)],n=72)
+    if compact:
+        # Keep a single planar inside face. Overlapping end caps flicker at
+        # grazing angles on a 16-bit depth buffer.
+        disk(root,(0,0,1.54),paint("Honey","FFBF73"),1.06,.042)
+        tube(root, sunny, [(1.054*cos(i*pi/10),1.054*sin(i*pi/10),1.56)
+                           for i in range(20)], .085, True)
+    else:
+        rings(root,(0,0,1.486),sunny,[(.077+.076*sin(i*pi/8),1.054+.093*cos(i*pi/8),
+                 1.054+.093*cos(i*pi/8)) for i in range(-4,13)],n=72)
     for s, silk in [(-1,red),(1,blue)]:
         tube(root,sunny,[(s*.97,.02,1.283),(s*1.572,.022,1.217),
              (s*1.555,.012,.586),(s*1.25,0,.238),(s*.738,0,.185)],.083)
@@ -239,9 +259,11 @@ def trophy():
                 (-.702,.064,.03,-s*.05,.01),(-.456,.117,.027,s*.029,.051),
                 (-.197,.124,.027,s*.03,-.004),(0,.109,.024,0,0)],
                 exponent=.48,n=24)
-    disk(root,(0,-.985,.679),sunny,.574,.192,.93,(82,0,0))
-    disk(root,(0,-1.073,.659),navy,.473,.086,.94,(82,0,0))
-    star(root,(0,-1.133,.65),ivory,.384,(82-90,0,0))
+    # Keep the entire medallion visible above the curved front of the cup.
+    front = -.052 if compact else 0
+    disk(root,(0,front-.985,.679),sunny,.574,.192,.93,(82,0,0))
+    disk(root,(0,front-1.073,.659),navy,.473,.086,.94,(82,0,0))
+    star(root,(0,front-1.133,.65),ivory,.384,(82-90,0,0))
 
 
 def compose(scene):
@@ -274,68 +296,114 @@ def compose(scene):
         light.rotation_euler = (-Vector(pos)).to_track_quat('-Z','Y').to_euler()
 
 
-def animate(scene, model, output):
-    # Short loops with matching first and last poses. Render in 3D so the
-    # ribbons, seams and lighting follow the actual orientation of the prop.
-    scene.cycles.samples = 10
-    scene.render.use_persistent_data = True
-    scene.render.resolution_x = scene.render.resolution_y = 192
+def material(paint):
+    # Negative gloss values select the prop lighting in both fragment shaders.
+    if paint.name in ("Polished cup", "Bright gold", "Brass"):
+        return -1
+    if paint.name in ("Cherry", "Periwinkle", "Iris", "Carmine", "Blue", "Sapphire"):
+        return -.58
+    if paint.name in ("Enamel", "Midnight", "White", "Amber"):
+        return -.36
+    return -.12
+
+
+def export_piece(scene, model, output):
+    from owl_rig import write_rig
     root = scene.objects[{"sofa":"Loveseat","duel":"Fist bump","trophy":"Champion"}[model]]
+    if model == "sofa":
+        bones = [root, scene.objects["Saffron"]]
+    elif model == "duel":
+        bones = list(root.children)  # two gloves and three impact marks
+    else:
+        bones = [root] + [o for o in root.children_recursive if o.name.startswith(("Pennant", "Streamers"))]
+    bpy.context.view_layer.update()
+    deps = bpy.context.evaluated_depsgraph_get()
+    local = [[] for _ in bones]
+    for obj in root.children_recursive:
+        if obj.type not in ("MESH", "CURVE"):
+            continue
+        bone = obj
+        while bone not in bones:
+            bone = bone.parent
+        evaluated = obj.evaluated_get(deps)
+        mesh = evaluated.to_mesh()
+        bind = bone.matrix_world.inverted() @ evaluated.matrix_world
+        local[bones.index(bone)].extend(bind @ v.co for v in mesh.vertices)
+        evaluated.to_mesh_clear()
+
     rest = {o: (o.location.copy(),o.rotation_euler.copy()) for o in root.children_recursive + [root]}
-    with TemporaryDirectory() as work:
-        for index in range(36):
-            t = index / 35
-            envelope = sin(pi*t)**2
-            for obj,(pos,rot) in rest.items():
-                obj.location, obj.rotation_euler = pos, rot
-                obj.scale = (1,1,1)
-            if model == "duel":
-                # A backswing, a short padded collision and a smaller recoil.
-                pull = .33*sin(pi*min(t/.43,1))**2 + .12*sin(pi*min(1,max(0,(t-.43)/.43)))**2
-                hit = max(0,1-abs(t-.43)/.09)
-                root.scale = (1 - .24*pull,)*3
-                for obj in root.children:
-                    if obj.name.startswith("Glove"):
-                        side = copysign(1, obj.location.x)
-                        obj.location.x += side*(pull - .055*hit)
-                        obj.location.z -= .34*pull
-                        obj.rotation_euler.y += radians(side*52*pull)
-                        obj.scale.z = 1-.07*hit
-                    else:
-                        obj.scale = (max(.01,1-3*pull)+.26*hit,)*3
-                        obj.location.z += .14*hit
-            elif model == "sofa":
-                # The cushion launches as the sofa rebounds, then lands twice.
-                lift = max(0,1-((t-.41)/.235)**2) + .28*max(0,1-((t-.75)/.105)**2)
-                sink = sum(a*max(0,1-((t-b)/.09)**2) for a,b in [(.09,.12),(.08,.645),(.025,.86)])
-                root.scale.z = 1-sink
-                root.location.z -= 1.18*sink
-                root.rotation_euler.y += radians(3.2*sin(4*pi*t)*envelope)
-                pad = scene.objects["Saffron"]
-                pad.location.z += .82*lift
-                pad.location.x += .19*lift
-                pad.rotation_euler.y += radians(30*lift)
-                pad.rotation_euler.z += radians(-18*lift)
-            else:
-                root.scale = (1 - .07*envelope,)*3
-                root.rotation_euler.z += 2*pi*t*t*(3-2*t)
-                root.rotation_euler.y += radians(12*envelope)
-                root.location.z += .14*envelope
-                for piece in root.children:
-                    if piece.name.startswith("Pennant"):
-                        side = copysign(1, piece.location.x)
-                        piece.rotation_euler.x -= radians(side*42*envelope)
-                        piece.rotation_euler.y -= radians(side*(7+5*sin(6*pi*t))*envelope)
-            scene.render.filepath = str(Path(work) / f'{index:02}.png')
-            bpy.ops.render.render(write_still=True)
-        sheet = Path(work) / "sheet.png"
-        subprocess.run(["ffmpeg","-v","error","-i",str(Path(work)/"%02d.png"),
-                        "-vf","format=rgba,tile=6x6","-frames:v","1",sheet], check=True)
-        subprocess.run(["cwebp","-quiet","-q","85","-m","5",sheet,
-                        "-o", output/("motion_"+model+".webp")], check=True)
+    poses = []
+    for index in range(36):
+        t = index / 35
+        envelope = sin(pi*t)**2
+        for obj,(pos,rot) in rest.items():
+            obj.location, obj.rotation_euler = pos, rot
+            obj.scale = (1,1,1)
+        if model == "duel":
+            # A backswing, a short padded collision and a smaller recoil.
+            pull = .33*sin(pi*min(t/.43,1))**2 + .12*sin(pi*min(1,max(0,(t-.43)/.43)))**2
+            hit = max(0,1-abs(t-.43)/.09)
+            root.scale = (1 - .24*pull,)*3
+            for obj in root.children:
+                if obj.name.startswith("Glove"):
+                    side = copysign(1, obj.location.x)
+                    obj.location.x += side*(pull - .055*hit)
+                    obj.location.z -= .34*pull
+                    obj.rotation_euler.y += radians(side*52*pull)
+                    obj.scale.z = 1-.07*hit
+                else:
+                    obj.scale = (max(.01,1-3*pull)+.26*hit,)*3
+                    obj.location.z += .14*hit
+        elif model == "sofa":
+            # The cushion launches as the sofa rebounds, then lands twice.
+            lift = max(0,1-((t-.41)/.235)**2) + .28*max(0,1-((t-.75)/.105)**2)
+            sink = sum(a*max(0,1-((t-b)/.09)**2) for a,b in [(.09,.12),(.08,.645),(.025,.86)])
+            root.scale.z = 1-sink
+            root.location.z -= 1.18*sink
+            root.rotation_euler.y += radians(3.2*sin(4*pi*t)*envelope)
+            pad = scene.objects["Saffron"]
+            pad.location.z += .82*lift
+            pad.location.x += .19*lift
+            pad.rotation_euler.y += radians(30*lift)
+            pad.rotation_euler.z += radians(-18*lift)
+        else:
+            root.scale = (1 - .07*envelope,)*3
+            root.rotation_euler.z += 2*pi*t*t*(3-2*t)
+            root.rotation_euler.y += radians(12*envelope)
+            root.location.z += .14*envelope
+            for piece in root.children:
+                if piece.name.startswith("Pennant"):
+                    side = copysign(1, piece.location.x)
+                    piece.rotation_euler.x -= radians(side*42*envelope)
+                    piece.rotation_euler.y -= radians(side*(7+5*sin(6*pi*t))*envelope)
+                    # The free ends trail behind the handle, then settle separately.
+                    for ribbon in piece.children:
+                        if ribbon.name.startswith("Streamers"):
+                            ribbon.rotation_euler.z += radians(24 * sin(4*pi*t) * envelope)
+                            ribbon.rotation_euler.y += radians(side * 5 * sin(7*pi*t) * envelope)
+        bpy.context.view_layer.update()
+        poses.append([bone.matrix_world.copy() for bone in bones])
+    poses[-1] = poses[0]
+    for obj, (pos, rot) in rest.items():
+        obj.location, obj.rotation_euler, obj.scale = pos, rot, (1,1,1)
+    bpy.context.view_layer.update()
+
+    # Lock the camera to the poster framing. Allow room for the entire sweep
+    # of each moving part. Uniform framing prevents zooming during playback.
+    def bounds(pose):
+        points = [matrix @ p for matrix, group in zip(pose, local) for p in group]
+        xs, zs = [p.x for p in points], [p.z + .0225*p.y for p in points]
+        return min(xs), max(xs), min(zs), max(zs)
+    left, right, bottom, top = bounds(poses[0])
+    x, z = (left+right)/2, (bottom+top)/2
+    distance = max(max(x-a, b-x, z-c, d-z) for a,b,c,d in map(bounds, poses))
+    scale = 2.325 * min(1.84/max(right-left,top-bottom), .975/distance)
+    camera = Matrix.Scale(scale, 4) @ Matrix.Translation((-x,0,-z))
+    poses = [[camera @ m for m in pose] for pose in poses]
+    write_rig(output/(model+".bin"), scene, bones, poses=poses, material=material)
 
 
-def render(builder, output, preview, motion):
+def render(builder, output, preview, rig):
     bpy.ops.wm.read_factory_settings(use_empty=True)
     scene = bpy.context.scene
     scene.world = bpy.data.worlds.new("Studio")
@@ -354,9 +422,9 @@ def render(builder, output, preview, motion):
     scene.cycles.samples = 8 if preview else 48
     scene.view_settings.view_transform = 'Khronos PBR Neutral'
     builder()
+    if rig:
+        return export_piece(scene, builder.__name__, output)
     compose(scene)
-    if motion:
-        return animate(scene, builder.__name__, output)
     path = output/("play-"+builder.__name__+".png")
     scene.render.filepath = str(path)
     bpy.ops.render.render(write_still=True)
@@ -367,11 +435,12 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('output', type=Path)
     parser.add_argument('--preview', action='store_true')
-    parser.add_argument('--motion', action='store_true', help='Render animated sheets instead of stills')
+    parser.add_argument('--rig', action='store_true', help='Export real-time meshes and transforms without rendering')
     parser.add_argument('--only', choices=['sofa','duel','trophy'])
     options = parser.parse_args()
+    compact = options.rig
     target = options.output.resolve()
     target.mkdir(parents=True,exist_ok=True)
     for model in (sofa,duel,trophy):
         if not options.only or model.__name__ == options.only:
-            render(model,target,options.preview,options.motion)
+            render(model,target,options.preview,options.rig)
