@@ -1,4 +1,5 @@
 import { defineGlobalStyles } from "@pandacss/dev";
+import { typography } from "./theme";
 
 export const base = defineGlobalStyles({
   ":root": {
@@ -19,14 +20,14 @@ export const base = defineGlobalStyles({
     overscrollBehavior: "none"
   },
   body: {
-    fontFamily: "var(--body)",
+    ...typography.body,
     fontSize: "17px",
-    lineHeight: "1.4",
     color: "var(--colors-ink)",
     WebkitFontSmoothing: "antialiased",
     WebkitTapHighlightColor: "transparent",
     touchAction: "manipulation"
   },
+  "b, strong": { fontWeight: "600" },
   "h1, h2, h3, p": {
     margin: "0"
   },

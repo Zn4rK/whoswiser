@@ -1,5 +1,5 @@
 import { defineGlobalStyles } from "@pandacss/dev";
-import { space } from "./theme";
+import { space, typography } from "./theme";
 
 export const deletion = defineGlobalStyles({
   ".deletion": {
@@ -16,17 +16,17 @@ export const deletion = defineGlobalStyles({
     background: "white", border: "2px solid #DCD1F8", boxShadow: "5px 6px #E9E2FF",
   },
   ".deletion :is(h1,h2)": {
-    fontFamily: "var(--display)", fontWeight: "900", lineHeight: "1.1", letterSpacing: "-.035em",
+    ...typography.heading,
     textWrap: "balance", color: "var(--colors-ink)",
   },
   ".deletion h1": { fontSize: "clamp(28px, 7vw, 38px)" },
-  ".deletion h2": { fontSize: "21px", marginBottom: space.tight, fontWeight: "800" },
-  ".deletion a": { color: "var(--colors-violet)", fontWeight: "700", textUnderlineOffset: "4px" },
+  ".deletion h2": { fontSize: "21px", marginBottom: space.tight },
+  ".deletion a": { color: "var(--colors-violet)", fontWeight: "600", textUnderlineOffset: "4px" },
   ".deletion :focus-visible": { outlineColor: "var(--colors-violet)" },
   ".deletion-actions": { display: "grid", gap: space.item, width: "min(100%, 328px)" },
   ".deletion button": {
     minHeight: "52px", display: "flex", alignItems: "center", justifyContent: "center",
-    gap: space.item, paddingInline: space.item, fontWeight: "700", borderRadius: "16px",
+    gap: space.item, paddingInline: space.item, fontWeight: "600", borderRadius: "16px",
     transition: "transform .16s var(--glide), opacity .16s",
   },
   ".deletion button:disabled": { cursor: "progress", opacity: ".64" },

@@ -8,7 +8,7 @@ export const community = defineGlobalStyles({
   },
   ".community h1": { fontSize: "clamp(38px, 6vw, 68px)" },
   ".community .rules-intro p": {
-    maxWidth: "50ch", marginTop: space.inset, textWrap: "pretty", fontWeight: "500",
+    maxWidth: "50ch", marginTop: space.inset, textWrap: "pretty", fontWeight: "400",
     fontSize: "clamp(18px, 2vw, 21px)",
   },
   ".community .show-tv svg": { transform: "rotate(90deg)" },
@@ -40,7 +40,7 @@ export const community = defineGlobalStyles({
     marginBottom: space.detail,
     "@media (hover: hover) and (pointer: fine) and (min-width: 821px)": { display: "none" },
   },
-  ".community #sparas a": { color: "var(--splash)", fontWeight: "700", textDecoration: "underline", textUnderlineOffset: "4px" },
+  ".community #sparas a": { color: "var(--splash)", fontWeight: "600", textDecoration: "underline", textUnderlineOffset: "4px" },
   "@media (max-width: 700px)": {
     ".community .rules-intro": { gridTemplateColumns: "1fr", gap: space.inset, paddingTop: space.tight, textAlign: "center" },
     ".community .rules-intro .playroom": { width: "min(38vw, 166px)", order: "-1", justifySelf: "center" },

@@ -1,5 +1,5 @@
 import { defineGlobalStyles } from "@pandacss/dev";
-import { golden, primaryAction, space, tvSpacing } from "./theme";
+import { golden, primaryAction, space, tvSpacing, typography } from "./theme";
 
 const tile = {
   color: "var(--colors-ink)",
@@ -92,22 +92,17 @@ export const sofa = defineGlobalStyles({
     minWidth: "0",
     textAlign: "center"
   },
-  ".sofa :is(h1, h2, strong, button, b)": {
-    fontFamily: "var(--display)",
-    fontWeight: "800",
-    lineHeight: "1.05"
-  },
   ".sofa :is(h1, h2)": {
-    letterSpacing: "-.035em",
+    ...typography.heading,
     textWrap: "balance",
     overflowWrap: "anywhere"
   },
   ".sofa p": {
-    lineHeight: "1.25",
+    lineHeight: "1.35",
     textWrap: "balance"
   },
   ".sofa :focus-visible": { outlineColor: "#4b27c1" },
-  ".sofa button": { touchAction: "manipulation" },
+  ".sofa button": { ...typography.action, touchAction: "manipulation" },
   ".sofa .owl": {
     width: "min(10em, 28vh, 60vw)",
     filter: "drop-shadow(0 .24em .04em #704bac28)"
@@ -137,9 +132,8 @@ export const sofa = defineGlobalStyles({
     marginTop: ".65em",
     color: "#5530bf",
     fontSize: ".3em",
-    fontWeight: "800",
+    ...typography.action,
     letterSpacing: ".14em",
-    textShadow: "0 .08em #ffffffa6",
     textTransform: "uppercase"
   },
   ".sofa-title small::before, .sofa-title small::after": {
@@ -176,7 +170,8 @@ export const sofa = defineGlobalStyles({
   ".sofa.phone main:has(.sofa-stage)": { marginTop: "0", flex: "1 0 auto", alignItems: "start" },
   ".sofa-tag": {
     fontVariantNumeric: "tabular-nums",
-    font: "800 .9em/1.1 var(--display)",
+    ...typography.action,
+    fontSize: ".9em",
     borderRadius: "2em",
     color: "white",
     background: "var(--colors-violet)",
@@ -191,7 +186,9 @@ export const sofa = defineGlobalStyles({
   },
   ".sofa-guests:empty": { display: "none" },
   ".sofa-guests span": {
-    font: "800 .9em/1.15 var(--display)",
+    ...typography.label,
+    fontSize: ".9em",
+    fontVariantNumeric: "tabular-nums",
     borderRadius: "2em",
     padding: ".4em .78em",
     whiteSpace: "nowrap",
@@ -203,7 +200,7 @@ export const sofa = defineGlobalStyles({
   ".sofa-guests span:nth-child(3n+1)": { background: "#7df1ce" },
   ".sofa-guests span:nth-child(3n+2)": { background: "#ffda65" },
   ".sofa-form": { width: "100%" },
-  ".sofa-form label": { font: "800 1.25em/1.1 var(--display)" },
+  ".sofa-form label": { ...typography.heading, fontSize: "1.25em" },
   ".sofa-form input": {
     textAlign: "center",
     background: "#f1edff",
@@ -213,14 +210,15 @@ export const sofa = defineGlobalStyles({
     boxShadow: "inset 0 .1em #2519480a",
     borderRadius: ".86em",
     border: "2px solid #d6cbfb",
-    fontWeight: "700"
+    fontWeight: "600"
   },
   ".sofa-form input[maxlength='6']": {
     textTransform: "uppercase",
     letterSpacing: ".15em"
   },
   ".sofa-form input::placeholder": {
-    font: "600 .85em var(--body)",
+    fontWeight: "400",
+    fontSize: ".85em",
     color: "#635986",
     textTransform: "none",
     letterSpacing: "0"
@@ -238,10 +236,10 @@ export const sofa = defineGlobalStyles({
     transform: "translateY(.17em)",
     boxShadow: "none"
   },
-  ".sofa-link": {
+  ".sofa .sofa-link": {
     color: "#4923ba",
     fontSize: ".9em",
-    fontWeight: "700",
+    fontWeight: "600",
     textUnderlineOffset: ".25em"
   },
   ".sofa footer": {
@@ -261,8 +259,7 @@ export const sofa = defineGlobalStyles({
     borderRadius: "2em",
     padding: `${space.tight} ${space.card}`,
     minHeight: "44px",
-    fontFamily: "var(--body)",
-    fontWeight: "700"
+    ...typography.label
   },
   ".sofa-notice:not(:empty)": {
     position: "fixed",
@@ -293,8 +290,8 @@ export const sofa = defineGlobalStyles({
     display: "flex",
     gap: ".3em",
     alignItems: "center",
-    font: "800 1.15em/1.12 var(--display)",
-    letterSpacing: "-.03em"
+    ...typography.heading,
+    fontSize: "1.15em"
   },
   ".sofa-roster > p > img": {
     width: "2.15em",
@@ -330,6 +327,7 @@ export const sofa = defineGlobalStyles({
   ".sofa-invite p": { fontSize: ".83em", overflowWrap: "anywhere" },
   ".sofa-invite p b": { display: "block", letterSpacing: "-.02em", lineHeight: "1.25" },
   ".sofa-invite strong": {
+    ...typography.number,
     fontSize: "1.6em",
     color: "#ffe375",
     letterSpacing: ".15em",
@@ -383,11 +381,11 @@ export const sofa = defineGlobalStyles({
     alignItems: "center",
     gap: ".4em",
     whiteSpace: "nowrap",
-    font: "800 1em/1 var(--display)",
+    ...typography.label,
     fontVariantNumeric: "tabular-nums"
   },
   ".sofa-count svg": { width: "1.48em", height: "1.48em", color: "var(--colors-violet)" },
-  ".sofa-count b": { fontSize: "1.48em", color: "var(--colors-ink)", fontWeight: "950" },
+  ".sofa-count b": { ...typography.number, fontSize: "1.48em", color: "var(--colors-ink)" },
   ".sofa-timer, .sofa-closed": {
     gridColumn: "3",
     justifySelf: "end",
@@ -401,7 +399,7 @@ export const sofa = defineGlobalStyles({
   ".sofa-timer svg, .sofa-seconds": { gridArea: "1 / 1" },
   ".sofa-timer svg": { display: "block", width: "100%", height: "100%" },
   ".sofa-timer circle:last-child": { transition: "stroke-dashoffset .1s linear" },
-  ".sofa-seconds": { font: "950 1.06em/1 var(--display)" },
+  ".sofa-seconds": { ...typography.number, fontSize: "1.06em" },
   ".sofa-timer.urgent": { color: "#BC3429" },
   ".sofa-closed": { background: "white", borderRadius: "50%" },
   ".sofa-closed svg": { width: "1.55em", height: "1.55em" },
@@ -419,6 +417,7 @@ export const sofa = defineGlobalStyles({
     textWrap: "balance"
   },
   ".sofa-label": {
+    ...typography.label,
     display: "flex",
     alignItems: "center",
     color: "#48346e",
@@ -427,8 +426,8 @@ export const sofa = defineGlobalStyles({
     fontSize: ".85em"
   },
   ".sofa-topic": {
-    font: "950 1.26em/1.1 var(--display)",
-    letterSpacing: "-.025em",
+    ...typography.topic,
+    fontSize: "1.16em",
     maxWidth: "100%"
   },
   ".sofa-topic span": {
@@ -447,11 +446,11 @@ export const sofa = defineGlobalStyles({
     background: "#FFBD24"
   },
   ".sofa-stage h1": {
+    ...typography.prompt,
     gridArea: "3 / 1",
     color: "var(--colors-ink)",
     padding: ".6em .8em .85em",
     fontSize: "clamp(1.35em, 5.4vmin, 2em)",
-    lineHeight: "1.14",
     textWrap: "balance"
   },
   ".sofa-options": {
@@ -469,7 +468,8 @@ export const sofa = defineGlobalStyles({
     padding: `${space.item} ${space.inset}`,
     gap: space.item,
     minHeight: "3.5em",
-    font: "800 1.15em/1.12 var(--display)",
+    ...typography.answer,
+    fontSize: "1.15em",
     textAlign: "left",
     overflowWrap: "anywhere"
   },
@@ -510,7 +510,7 @@ export const sofa = defineGlobalStyles({
     borderRadius: "2em",
     padding: ".32em .86em",
     background: "#ffffffeb",
-    fontWeight: "700",
+    ...typography.label,
     marginTop: ".12em"
   },
   ".sofa-board": {
@@ -523,8 +523,7 @@ export const sofa = defineGlobalStyles({
   ".sofa-finale": {
     marginTop: "-2.4em",
     flexDirection: "column",
-    fontSize: ".8em",
-    fontFamily: "var(--display)"
+    fontSize: ".8em"
   },
   ".sofa-finale img": {
     height: "4.6em",
@@ -532,7 +531,7 @@ export const sofa = defineGlobalStyles({
     objectFit: "contain",
     filter: "drop-shadow(0 .15em .24em #aa6d382b)"
   },
-  ".sofa-board h1": { fontSize: "2.1em" },
+  ".sofa-board h1": { ...typography.topic, fontSize: "2.1em" },
   ".sofa-board ol": {
     width: "100%",
     margin: "0",
@@ -548,7 +547,7 @@ export const sofa = defineGlobalStyles({
     background: "#ede7ff",
     padding: ".43em .8em",
     borderRadius: ".85em",
-    fontWeight: "700",
+    ...typography.label,
     border: "1px solid #D9CDFA"
   },
   ".sofa-board li b": {
@@ -599,7 +598,7 @@ export const sofa = defineGlobalStyles({
   ".sofa-voted span": {
     padding: ".4em .72em",
     borderRadius: ".8em",
-    fontWeight: "700",
+    ...typography.label,
     fontSize: ".86em",
     background: "#ffffffd9"
   },
@@ -611,7 +610,7 @@ export const sofa = defineGlobalStyles({
     gap: space.tight
   },
   ".sofa-voted strong svg": { width: "1.15em", height: "1.15em", flex: "none" },
-  ".sofa-poll > span": { fontSize: ".91em", fontWeight: "600" },
+  ".sofa-poll > span": { fontSize: ".91em", ...typography.label },
   ".sofa-poll strong": {
     "--subject-size": "1.625em",
     display: "flex",
@@ -625,8 +624,7 @@ export const sofa = defineGlobalStyles({
     textAlign: "left",
     padding: `${space.item} ${space.inset}`,
     background: "#F0EBFF",
-    gap: space.tight,
-    fontWeight: "550"
+    gap: space.tight
   },
   ".sofa .sofa-fact p": { maxWidth: "none", textWrap: "pretty" },
   ".sofa-fact div": {
@@ -644,7 +642,8 @@ export const sofa = defineGlobalStyles({
   },
   ".sofa-fact a svg": { display: "inline-block", width: "1em", height: "1em", verticalAlign: "-.14em" },
   ".sofa-picks": {
-    font: "650 .82em/1.2 var(--body)",
+    ...typography.label,
+    fontSize: ".82em",
     display: "block",
     marginTop: space.detail,
     overflowWrap: "anywhere"
@@ -740,8 +739,8 @@ export const sofa = defineGlobalStyles({
   },
   ".sofa-vote-body h3": {
     margin: "0",
-    font: "800 1.12em var(--display)",
-    letterSpacing: "-.02em"
+    ...typography.heading,
+    fontSize: "1.12em"
   },
   ".sofa-vote-body p": {
     fontSize: ".95em",
@@ -765,6 +764,7 @@ export const sofa = defineGlobalStyles({
     background: "#fff",
     minHeight: "48px",
     fontSize: ".96em",
+    ...typography.label,
     flex: "auto",
     border: "1px solid #d9cff4"
   },
@@ -773,7 +773,7 @@ export const sofa = defineGlobalStyles({
     width: "6.5em",
     paddingInline: space.tight,
     textAlign: "center",
-    fontWeight: "700"
+    fontWeight: "600"
   },
   ".sofa-vote-body input::placeholder": {
     color: "#695882"
@@ -876,7 +876,7 @@ export const sofa = defineGlobalStyles({
     ".sofa.tv .sofa-stage h1": {
       fontSize: "1.78em",
       padding: ".32em .7em .49em",
-      lineHeight: "1.09"
+      lineHeight: "1.13"
     },
     ".sofa.tv .sofa-summary": {
       display: "flex",
@@ -955,7 +955,7 @@ export const sofa = defineGlobalStyles({
     },
     ".sofa-topic:has(span + span)": { maxWidth: "min(100%, max(68vw, 10em))" },
     ".sofa-stage h1": {
-      fontSize: "1.32em"
+      fontSize: "1.28em"
     },
     ".sofa-options": {
       gridTemplateColumns: "minmax(0, 1fr)",

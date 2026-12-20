@@ -56,6 +56,28 @@ async function checkTV(page) {
   assert.ok(dw <= 1 && dh <= 1, `TV must fit on screen, overflow ${dw} × ${dh}`);
 }
 
+async function checkType(page) {
+  const { topic, prompt, answer, timer } = await page.locator(".sofa-stage").evaluate(async stage => {
+    await document.fonts.ready;
+    function type(selector) {
+      const css = getComputedStyle(stage.querySelector(selector));
+      return {
+        family: css.fontFamily.split(",")[0].replaceAll('"', ""),
+        weight: Number(css.fontWeight),
+        size: parseFloat(css.fontSize),
+        numbers: css.fontVariantNumeric,
+      };
+    }
+    return { topic: type(".sofa-topic"), prompt: type("h1"), answer: type(".sofa-option > span"), timer: type(".sofa-seconds") };
+  });
+  assert.equal(topic.family, "Nunito");
+  assert.equal(prompt.family, "Familjen Grotesk Variable");
+  assert.equal(answer.family, prompt.family);
+  assert.ok(answer.weight < prompt.weight && prompt.weight <= 600, "Keep answers lighter than the question");
+  assert.ok(answer.size < prompt.size && topic.size < prompt.size, "The question should be the main text");
+  assert.equal(timer.numbers, "tabular-nums");
+}
+
 // Exercise the real TV renderer with fixed text. Long names and facts in the live
 // game may legitimately require the layout to shrink, so measure a known round.
 async function checkTVReveal(browser) {
@@ -85,6 +107,11 @@ async function checkTVReveal(browser) {
     await page.locator('.sofa-stage[data-phase="question"][data-started="true"]').waitFor();
     await page.evaluate(() => document.fonts.ready);
     await checkTV(page);
+    if (prefix === "wrapped") {
+      const lines = await page.locator(".sofa-option > span").first().evaluate(span =>
+        span.offsetHeight / parseFloat(getComputedStyle(span).lineHeight));
+      assert.ok(lines > 1.5, "The wrapped fixture must actually use at least two lines");
+    }
     await shot(page, `${prefix}-question`);
     const before = await boxes();
     socket.send(JSON.stringify({
@@ -106,13 +133,13 @@ async function checkTVReveal(browser) {
     }
   }
   await checkLayout("fixed", 3, "Hendrix föddes 1942.");
-  // A real two-line answer needs the same space before and after Mira's name appears.
+  // A two-line answer needs the same space before and after Mira's name appears.
   room.serverNow = 10_000;
   room.index = 1;
   room.question = {
     ...room.question, serverNow: room.serverNow, startsAt: room.serverNow, index: room.index, topic: "Musikvideor",
     question: "Vilken musikvideo var den första som visades när MTV startade 1981?",
-    options: ["Video Killed the Radio Star", "Take on Me", "Thriller", "Eye of the Tiger"],
+    options: ["Video Killed the Radio Star (The Buggles)", "Take on Me", "Thriller", "Eye of the Tiger"],
   };
   socket.send(JSON.stringify(room));
   await checkLayout("wrapped", 0, "Låten spelades in av The Buggles.");
@@ -534,6 +561,7 @@ async function play(browser, client) {
       assert.ok(parseInt(await page.locator(".sofa-seconds").innerText()) <= 20, "Intro can't add a 21st second");
     }
     if (index === 0) {
+      await Promise.all(all.map(checkType));
       await Promise.all([checkMargins(receiver, true), checkMargins(tv, false)]);
       await shot(mira, "phone");
       await shot(tv, "tv-question");

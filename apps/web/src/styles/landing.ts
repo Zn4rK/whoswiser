@@ -1,5 +1,5 @@
 import { defineGlobalStyles } from "@pandacss/dev";
-import { space } from "./theme";
+import { space, typography } from "./theme";
 
 const ink = "#251941";
 const cream = "#FFF9EF";
@@ -20,18 +20,15 @@ export const landing = defineGlobalStyles({
   ".front .bound": { width: "min(1152px,88%)", marginInline: "auto" },
   ".front a": { color: "inherit", textDecoration: "none" },
   ".front :is(a, button, summary):focus-visible": { outline: "3px solid currentColor", outlineOffset: "5px" },
-  ".front :is(h1,h2,h3)": {
-    fontFamily: "var(--display)", lineHeight: "1.03", fontWeight: "1000",
-    letterSpacing: "-.045em", textWrap: "balance",
-  },
+  ".front :is(h1,h2,h3)": { ...typography.heading, textWrap: "balance" },
   ".front h2": { fontSize: "clamp(34px, 4vw, 52px)" },
   ".front :is(button,a) svg": { width: "1.22em", flex: "none" },
   ".showtime header": { ...wide, gap: space.roomy, paddingBlock: `max(${space.roomy}, var(--safe-top)) ${space.inset}` },
   ".showtime .wordmark": { width: "clamp(214px,19vw,265px)" },
-  ".showtime nav": { display: "flex", gap: `clamp(${space.roomy}, 3vw, ${space.wide})`, fontSize: "18px", fontWeight: "700" },
+  ".showtime nav": { display: "flex", gap: `clamp(${space.roomy}, 3vw, ${space.wide})`, fontSize: "18px", ...typography.label },
   ".showtime nav a": { paddingBlock: space.item },
   ".front .show-tv": {
-    ...center, borderRadius: "18px", padding: `${space.item} ${space.card}`, fontSize: "17px", fontWeight: "700",
+    ...center, borderRadius: "18px", padding: `${space.item} ${space.card}`, fontSize: "17px", ...typography.action,
     background: lavender, whiteSpace: "nowrap", color: "#4624B8",
     transition: "transform .2s var(--spring), background-color .15s",
   },
@@ -45,13 +42,13 @@ export const landing = defineGlobalStyles({
   },
   ".pitch": { position: "relative", zIndex: "2", paddingBlock: space.item, minWidth: "0" },
   ".pitch h1": {
-    fontSize: "clamp(56px, 7vw, 94px)", lineHeight: ".99", letterSpacing: "-.053em",
+    ...typography.hero, fontSize: "clamp(56px, 7vw, 94px)",
   },
   ".pitch em": { color: violet, fontStyle: "normal", position: "relative", whiteSpace: "nowrap" },
   ".pitch em svg": { position: "absolute", bottom: "-.048em", height: ".25em", left: "2%", width: "96%", zIndex: "-1" },
   ".pitch > p": {
     fontSize: "clamp(18px, 1.65vw, 23px)", maxWidth: "min(100%, 485px)", textWrap: "pretty",
-    marginBlock: `${space.block} ${space.roomy}`, lineHeight: "1.36", color: "#3d3464", fontWeight: "500",
+    marginBlock: `${space.block} ${space.roomy}`, lineHeight: "1.45", color: "#3d3464",
   },
   ".front .join-room": { width: "min(100%,495px)" },
   ".front .join-bar": {
@@ -60,26 +57,26 @@ export const landing = defineGlobalStyles({
   },
   ".front .join-bar label": {
     display: "flex", alignItems: "center", gap: space.tight, paddingInline: space.item,
-    fontWeight: "700", color: "#8571b4", minWidth: "0", flex: "1",
+    color: "#8571b4", minWidth: "0", flex: "1",
   },
   ".front .join-bar label svg": { width: "24px", flex: "none", color: "#734bf3" },
   ".front .join-bar input": {
     width: "100%", height: "54px", padding: "0", border: "none", borderRadius: "9px", minWidth: "0",
-    fontWeight: "700", fontSize: "25px", color: ink, letterSpacing: ".12em", background: "transparent", outline: "none",
+    fontWeight: "600", fontSize: "25px", color: ink, letterSpacing: ".12em", background: "transparent", outline: "none",
   },
-  ".front .join-bar input::placeholder": { fontSize: "21px", color: "#726587", letterSpacing: "0", opacity: "1" },
+  ".front .join-bar input::placeholder": { fontSize: "21px", fontWeight: "400", color: "#726587", letterSpacing: "0", opacity: "1" },
   ".front .join-bar:focus-within": { outline: "3px solid #6939cc", outlineOffset: "4px" },
   ".front .sun-button, .front .open-app": {
     ...center, background: violet, color: "white", borderRadius: "16px", paddingInline: space.card,
-    font: "900 19px/1.1 var(--display)", letterSpacing: "-.025em", minHeight: "54px",
+    ...typography.action, fontSize: "19px", minHeight: "54px",
     transition: "transform .18s var(--spring), background-color .15s", whiteSpace: "nowrap",
   },
   ".front .sun-button:hover, .front .open-app:hover": { backgroundColor: "#4F2ACC", transform: "translateY(-2px)" },
   ".front .sun-button:active, .front .open-app:active": { transform: "translateY(1px)" },
   ".front :is(.sun-button, .open-app):focus-visible": { outlineColor: ink },
-  ".front .join-room [role=alert]": { marginTop: space.inset, color: "#871843", fontWeight: "700", fontSize: "16px" },
+  ".front .join-room [role=alert]": { marginTop: space.inset, color: "#871843", fontWeight: "600", fontSize: "16px" },
   ".front .how": {
-    ...center, marginTop: space.section, minHeight: "44px", fontSize: "17px", fontWeight: "700", gap: space.tight,
+    ...center, marginTop: space.section, minHeight: "44px", fontSize: "17px", ...typography.label, gap: space.tight,
     color: "#504076",
   },
   ".front .how svg:last-child": { width: "17px", transition: "transform .25s var(--spring)" },
@@ -118,14 +115,14 @@ export const landing = defineGlobalStyles({
   ".front .guide li": { position: "relative", paddingLeft: "72px", counterIncrement: "step" },
   ".front .guide li::before": {
     content: "counter(step)", position: "absolute", left: "0", top: "1px", display: "grid", placeItems: "center",
-    color: "#5522c4", backgroundColor: lavender, font: "1000 27px var(--display)", width: "50px", height: "50px",
+    color: "#5522c4", backgroundColor: lavender, ...typography.number, fontSize: "27px", width: "50px", height: "50px",
     borderRadius: "17px", transform: "rotate(-6deg)",
   },
   ".front .guide li:nth-child(2)::before": { backgroundColor: butter, color: "#813914", transform: "rotate(6deg)" },
   ".front .guide li:last-child::before": { backgroundColor: mint, color: "#075a49" },
-  ".front .guide h3": { fontSize: "26px", letterSpacing: "-.025em", marginBottom: space.tight },
+  ".front .guide h3": { fontSize: "26px", marginBottom: space.tight },
   ".front .guide li p, .front .faq p": { color: "var(--colors-muted)" },
-  ".front .guide li a": { textDecoration: "underline", color: "var(--splash)", fontWeight: "700" },
+  ".front .guide li a": { textDecoration: "underline", color: "var(--splash)", fontWeight: "600" },
   ".front .topics": {
     background: lavender, textAlign: "center",
     borderRadius: "36px", padding: `clamp(${space.block},4vw,72px) clamp(${space.card},4vw,64px)`,
@@ -142,7 +139,7 @@ export const landing = defineGlobalStyles({
   ".front .topic-samples > div:nth-child(4)": { "--swatch": mint, "--tilt": "12deg" },
   ".front .topic-samples > div:nth-child(5)": { "--swatch": cream, "--tilt": "-9deg" },
   ".front .topics p": { margin: `${space.inset} auto ${space.roomy}`, textWrap: "balance", maxWidth: "54ch" },
-  ".front summary": { cursor: "pointer", listStyle: "none", fontWeight: "700", gap: space.section },
+  ".front summary": { cursor: "pointer", listStyle: "none", fontWeight: "600", gap: space.section },
   ".front summary::-webkit-details-marker": { display: "none" },
   ".front summary::after": { content: '"+"', fontSize: "1.25em", lineHeight: "1", transition: "transform .2s" },
   ".front details[open] summary::after": { transform: "rotate(45deg)" },
@@ -166,18 +163,18 @@ export const landing = defineGlobalStyles({
   ".front .faq p": { marginBottom: space.roomy, paddingRight: space.roomy, maxWidth: "64ch" },
   ".front footer": { background: ink, color: cream, paddingBlock: `${space.block} max(${space.block},var(--safe-bottom))` },
   ".front footer .bound": { ...wide, gap: space.block },
-  ".front footer a": { ...center, fontSize: "16px", fontWeight: "700", minHeight: "44px" },
+  ".front footer a": { ...center, fontSize: "16px", ...typography.label, minHeight: "44px" },
   ".front footer .wordmark": { width: "210px" },
   ".front.handoff": { minHeight: "100dvh", display: "grid", placeItems: "center", padding: `${space.block} ${space.gutter}` },
   ".front.handoff section": {
     display: "grid", justifyItems: "center", width: "min(100%, 380px)", gap: space.section, textAlign: "center",
-    fontWeight: "600", textWrap: "balance",
+    textWrap: "balance",
   },
   ".front.handoff .playroom": { width: "min(76%, 29svh)" },
   ".front.handoff h1": { fontSize: "24px", letterSpacing: "-.02em" },
   ".front.handoff .sun-button, .front.handoff .invite-code": { width: "100%", height: "60px" },
   ".front.handoff .invite-code": {
-    ...center, borderRadius: "18px", fontSize: "26px", background: lavender, color: ink, letterSpacing: ".18em", fontWeight: "700",
+    ...center, borderRadius: "18px", fontSize: "26px", background: lavender, color: ink, letterSpacing: ".18em", fontWeight: "600",
   },
   ".front.handoff .invite-code svg": { width: "22px" },
   "@media (prefers-reduced-motion: no-preference) and (hover: hover)": {

@@ -54,12 +54,22 @@ export const golden = {
   boxShadow: "inset 0 .12em #fff7b0, 0 .2em #dd821b, 0 .35em .6em #d6751833",
 } as const;
 
+// Use display type sparingly. Prompts, controls and answers share the reading face.
+export const typography = {
+  hero: { fontFamily: "var(--display)", fontWeight: "780", letterSpacing: "-.04em", lineHeight: "1.04" },
+  topic: { fontFamily: "var(--display)", fontWeight: "700", letterSpacing: "-.015em", lineHeight: "1.15" },
+  number: { fontFamily: "var(--display)", fontWeight: "700", fontVariantNumeric: "tabular-nums", lineHeight: "1" },
+  heading: { fontFamily: "var(--body)", fontWeight: "600", letterSpacing: "-.025em", lineHeight: "1.14" },
+  prompt: { fontFamily: "var(--body)", fontWeight: "600", letterSpacing: "-.015em", lineHeight: "1.2" },
+  action: { fontFamily: "var(--body)", fontWeight: "600", letterSpacing: "0", lineHeight: "1.2" },
+  answer: { fontFamily: "var(--body)", fontWeight: "500", letterSpacing: "0", lineHeight: "1.2" },
+  label: { fontFamily: "var(--body)", fontWeight: "500", lineHeight: "1.25" },
+  body: { fontFamily: "var(--body)", fontWeight: "400", lineHeight: "1.45" },
+} as const;
+
 export const primaryAction = {
   ...golden,
-  fontFamily: "var(--display)",
-  fontWeight: "1000",
-  lineHeight: "1.1",
-  letterSpacing: "-.025em",
+  ...typography.action,
   borderRadius: "1em",
   minHeight: "48px",
   marginBottom: space.detail,
