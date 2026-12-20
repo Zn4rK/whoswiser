@@ -56,7 +56,7 @@ struct FriendsView: View {
     @FocusState private var focused: Bool
 
     var body: some View {
-        Page(title: "Vänner") {
+        Page(title: "Vänner", root: true) {
             if let state = social.snapshot {
                 if state.suspended {
                     Label("Ditt konto har inte tillgång till Vänner och chatt.", systemImage: "lock")

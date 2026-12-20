@@ -104,8 +104,79 @@ struct ProfileAvatar: View {
     }
 }
 
+struct GameTabs: View {
+    static let height: CGFloat = 58 + 2 * Space.item
+    let active: MainTab
+    let scrollToTop: () -> Void
+    @Environment(Game.self) private var game
+
+    private func select(_ tab: MainTab) {
+        if active == tab {
+            if tab == .play { scrollToTop() }
+            return
+        }
+        // Switching sections replaces the top level, never stacks tabs.
+        var transition = Transaction()
+        transition.disablesAnimations = true
+        withTransaction(transition) {
+            switch tab {
+            case .play: game.path = []
+            case .friends: game.openFeature(.friends)
+            case .profile: game.path = [.profile]
+            }
+        }
+    }
+
+    var body: some View {
+        let count = game.social?.snapshot?.badge ?? 0
+        let box = UnevenRoundedRectangle(topLeadingRadius: 28, topTrailingRadius: 28)
+        return HStack(spacing: Space.item) {
+            Button { select(.play) } label: {
+                dockLabel("Spela", active == .play ? "house.fill" : "house", active: active == .play)
+            }
+            .accessibilityHint(active == .play ? "Gå till toppen av startsidan" : "Gå till startsidan")
+            .accessibilityAddTraits(active == .play ? .isSelected : [])
+            .accessibilityIdentifier("home-play")
+            Button { select(.friends) } label: {
+                dockLabel("Vänner", active == .friends ? "person.2.fill" : "person.2", active: active == .friends, count: count)
+            }
+            .accessibilityIdentifier("friends")
+            .accessibilityAddTraits(active == .friends ? .isSelected : [])
+            .accessibilityHint(game.signedIn ? "" : "Kräver konto")
+            .accessibilityValue(count == 0 ? "" : "\(count) nya")
+            Button { select(.profile) } label: {
+                dockLabel("Profil", active == .profile ? "person.fill" : "person", active: active == .profile)
+            }
+            .accessibilityIdentifier("home-profile")
+            .accessibilityAddTraits(active == .profile ? .isSelected : [])
+        }
+        .buttonStyle(Press())
+        .padding(.horizontal, Space.page).padding(.vertical, Space.item)
+        .frame(maxWidth: Layout.pageLimit)
+        .background(box.fill(.white).ignoresSafeArea(edges: .bottom))
+        .background(box.fill(Color.outline).offset(y: -1))
+    }
+
+    private func dockLabel(_ title: String, _ symbol: String, active: Bool, count: Int = 0) -> some View {
+        let chip = RoundedRectangle(cornerRadius: Layout.buttonRadius, style: .continuous)
+        return VStack(spacing: Space.detail) {
+            Image(systemName: symbol).font(.system(size: 20, weight: .medium))
+                .frame(width: 26, height: 22)
+                .overlay(alignment: .topTrailing) {
+                    if count > 0 { UnreadBadge(count: count).offset(x: 18, y: -4) }
+                }
+            Text(title).font(.gameLabel(14))
+        }
+        .frame(maxWidth: .infinity, minHeight: 58)
+        .foregroundStyle(active ? Color.accentPlum : .muted)
+        .background(active ? Color.selectedTab : .clear, in: chip)
+        .contentShape(chip)
+    }
+}
+
 struct HomeView: View {
     let player: Player
+    let scrollRequest: Int
     @State private var duels: [Duel]?
     @State private var unavailable = false
     @Environment(Game.self) private var game
@@ -115,8 +186,9 @@ struct HomeView: View {
 
     var body: some View {
         GeometryReader { geo in
-            let height = geo.size.height + geo.safeAreaInsets.top + geo.safeAreaInsets.bottom
-            let compact = height < 730 || geo.size.height < 705
+            let pageHeight = geo.size.height + GameTabs.height
+            let height = pageHeight + geo.safeAreaInsets.top + geo.safeAreaInsets.bottom
+            let compact = height < 730 || pageHeight < 705
             ScrollViewReader { proxy in
                 ScrollView {
                     VStack(alignment: .leading, spacing: compact ? Space.item : Space.section) {
@@ -132,7 +204,7 @@ struct HomeView: View {
                             resumeButton(resume)
                         }
                         let pinned = firstTurn != nil || game.progress?.resume != nil
-                        let room = geo.size.height - (compact ? 240 : 267) - (pinned ? 184 : 92)
+                        let room = pageHeight - (compact ? 240 : 267) - (pinned ? 184 : 92)
                         modes(height: min(498, max(348, room)), compact: compact)
                         if firstTurn != nil, let resume = game.progress?.resume { resumeButton(resume) }
                         dailyButton
@@ -142,11 +214,9 @@ struct HomeView: View {
                     .padding(.horizontal, Space.page).padding(.top, compact ? Space.item : Space.row)
                     .padding(.bottom, Space.row).frame(maxWidth: .infinity)
                 }
-                .safeAreaInset(edge: .bottom, spacing: 0) {
-                    dock {
-                        withAnimation(reduced ? nil : .easeOut(duration: 0.22)) {
-                            proxy.scrollTo("home-header", anchor: .top)
-                        }
+                .onChange(of: scrollRequest) {
+                    withAnimation(reduced ? nil : .easeOut(duration: 0.22)) {
+                        proxy.scrollTo("home-header", anchor: .top)
                     }
                 }
             }
@@ -251,48 +321,6 @@ struct HomeView: View {
             .accessibilityHint(game.signedIn ? "" : "Kräver konto")
             .accessibilityIdentifier("enter-duel-code")
         }
-    }
-
-    private func dock(scrollToTop: @escaping () -> Void) -> some View {
-        let count = game.social?.snapshot?.badge ?? 0
-        let box = UnevenRoundedRectangle(topLeadingRadius: 28, topTrailingRadius: 28)
-        return HStack(spacing: Space.item) {
-            Button(action: scrollToTop) {
-                dockLabel("Spela", "house.fill", active: true)
-            }
-            .accessibilityHint("Gå till toppen av startsidan")
-            .accessibilityAddTraits(.isSelected)
-            .accessibilityIdentifier("home-play")
-            Button { game.openFeature(.friends) } label: {
-                dockLabel("Vänner", "person.2", count: count)
-            }
-            .accessibilityIdentifier("friends")
-            .accessibilityHint(game.signedIn ? "" : "Kräver konto")
-            .accessibilityValue(count == 0 ? "" : "\(count) nya")
-            Button { game.path.append(.profile) } label: {
-                dockLabel("Profil", "person")
-            }.accessibilityIdentifier("home-profile")
-        }
-        .padding(.horizontal, Space.page).padding(.vertical, Space.item)
-        .frame(maxWidth: Layout.pageLimit)
-        .background(box.fill(.white).ignoresSafeArea(edges: .bottom))
-        .background(box.fill(Color.outline).offset(y: -1))
-    }
-
-    private func dockLabel(_ title: String, _ symbol: String, active: Bool = false, count: Int = 0) -> some View {
-        let chip = RoundedRectangle(cornerRadius: Layout.buttonRadius, style: .continuous)
-        return VStack(spacing: Space.detail) {
-            Image(systemName: symbol).font(.system(size: 20, weight: .medium))
-                .frame(width: 26, height: 22)
-                .overlay(alignment: .topTrailing) {
-                    if count > 0 { UnreadBadge(count: count).offset(x: 18, y: -4) }
-                }
-            Text(title).font(.gameLabel(14))
-        }
-        .frame(maxWidth: .infinity, minHeight: 58)
-        .foregroundStyle(active ? Color.accentPlum : .muted)
-        .background(active ? Color.selectedTab : .clear, in: chip)
-        .contentShape(chip)
     }
 
     @ViewBuilder private var duelList: some View {

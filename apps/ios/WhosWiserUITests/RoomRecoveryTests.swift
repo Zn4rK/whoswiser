@@ -73,7 +73,7 @@ final class RoomDisplayTests: XCTestCase {
              question: .init(round: 0, index: 2, total: 7, category: "Musik", topic: "Rock",
                              question: "Vilket år?", options: ["1990", "1991", "1992", "1993"],
                              startsAt: 1000, timeLimitMs: 20000, serverNow: 3000),
-             correctChoice: 1, you: "Alex", choice: 1, yourAnswerCorrect: true,
+             correctChoice: 1, you: "Alex", choice: 1, yourAnswerCorrect: true, yourElapsedMs: 1410,
              details: .init(explanation: "År 1991", source: nil, difficulty: "easy"),
              voting: .init(categories: ["Musik", "Djur"], counts: [5, 10],
                            leaders: [.init(category: "Musik", votes: 2)], voters: 3, maxCount: 30,
@@ -107,12 +107,32 @@ final class RoomDisplayTests: XCTestCase {
         XCTAssertEqual(host(.finished, players: []).winnerTitle, "Quizet är slut!")
     }
 
+    func testOnlyAConfirmedPersonalAnswerHasATime() throws {
+        XCTAssertEqual(host(.question).answerTime, 1410)
+        XCTAssertEqual(host(.reveal).answerTime, 1410)
+        XCTAssertNil(host(.lobby).answerTime)
+        XCTAssertNil(host(.finished).answerTime)
+        XCTAssertEqual(seconds(1410), "1,4 s")
+        let fields = """
+        {"code":"ABC234","phase":"question","index":0,"total":4,"answered":1,"players":[],
+         "serverNow":3000,"you":"Mira","choice":1,"yourAnswerCorrect":false}
+        """
+        let existing = try JSONDecoder().decode(Room.self, from: Data(fields.utf8))
+        XCTAssertNil(existing.answerTime)
+        let timed = fields.replacingOccurrences(of: "}", with: ",\"yourElapsedMs\":1500}")
+        let missed = timed.replacingOccurrences(of: "\"choice\":1", with: "\"choice\":null")
+        XCTAssertEqual(try JSONDecoder().decode(Room.self, from: Data(timed.utf8)).answerTime, 1500)
+        XCTAssertNil(try JSONDecoder().decode(Room.self, from: Data(missed.utf8)).answerTime)
+    }
+
     func testDisplayNeverIdentifiesTheHostOrShowsTheirBallot() throws {
         for phase in [Room.Phase.lobby, .question, .reveal, .finished] {
             let tv = host(phase).publicDisplay
             XCTAssertNil(tv.you)
             XCTAssertNil(tv.choice)
             XCTAssertNil(tv.yourAnswerCorrect)
+            XCTAssertNil(tv.yourElapsedMs)
+            XCTAssertNil(tv.answerTime)
             XCTAssertNil(tv.voting?.mine)
             if phase == .lobby {
                 let tally = try XCTUnwrap(tv.voting)

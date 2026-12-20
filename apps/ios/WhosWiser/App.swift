@@ -4,6 +4,8 @@ enum AccountIntent: Hashable {
     case start, join(String), existing(String), friends
 }
 
+enum MainTab { case play, friends, profile }
+
 enum Screen: Hashable {
     case account(AccountIntent)
     case friends, chat(String, challenge: Bool)
@@ -113,6 +115,18 @@ final class Game {
             if let duelPreview, !path.contains(.duel(duelPreview.id)) { self.duelPreview = nil }
         }
     }
+    /// Only the root screens share the dock. A guest signing in for Vänner
+    /// stays on that tab before and after authentication.
+    var activeTab: MainTab? {
+        guard player != nil, !restoring, path.count <= 1 else { return nil }
+        switch path.first {
+        case nil: return .play
+        case .friends, .account(.friends): return .friends
+        case .profile: return .profile
+        default: return nil
+        }
+    }
+
     @ObservationIgnored private var selectionTask: Task<Void, Never>?
     private(set) var selection: TopicPress?
     var duelPreview: Duel?
@@ -256,6 +270,7 @@ final class Game {
 struct WhosWiserApp: App {
     @UIApplicationDelegateAdaptor(DisplayAppDelegate.self) private var appDelegate
     @State private var game = Game()
+    @State private var scrollRequest = 0
     @Environment(\.scenePhase) private var phase
     init() { Cast.configure() }
 
@@ -267,7 +282,7 @@ struct WhosWiserApp: App {
                     if game.restoring {
                         BrandTitle(size: 42)
                     } else if let player = game.player {
-                        HomeView(player: player)
+                        HomeView(player: player, scrollRequest: scrollRequest)
                     } else if game.failedRestore {
                         RetryView { await game.restore() }
                     } else {
@@ -302,6 +317,11 @@ struct WhosWiserApp: App {
                             AccountGate(intent: .existing(String(path.dropFirst("duels/".count))))
                         } else { PlayView(path: path, opponent: opponent, opening: opening, press: press) }
                     }
+                }
+            }
+            .safeAreaInset(edge: .bottom, spacing: 0) {
+                if let tab = game.activeTab {
+                    GameTabs(active: tab) { scrollRequest += 1 }
                 }
             }
             .allowsHitTesting(game.selection == nil)

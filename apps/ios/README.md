@@ -41,7 +41,9 @@ CAST_APP_ID =
 
 ## Utseende och rörelse
 
-På startsidan öppnar **Mot alla** listan med ämnen. Under ugglan delar **Soffquiz** och **Ny duell** på en rad. Välj **Skapa rum** på det rosa kortet **Soffquiz** för att spela på tv. Från det mintgröna kortet **Ny duell** kan du logga in eller utmana en vän. Välj **Duellkod** vid spelarnamnet för att gå med i en duell. I menyn längst ner tar **Spela** dig till sidans början. **Vänner** visar förfrågningar och chattar. Tryck på ett ämne under **Profil** för att öva. Där kan du också öppna **Konto och inloggning** som gäst eller **Kontoinställningar** som inloggad.
+På startsidan öppnar **Mot alla** listan med ämnen. Under ugglan delar **Soffquiz** och **Ny duell** på en rad. Välj **Skapa rum** på det rosa kortet **Soffquiz** för att spela på tv. Från det mintgröna kortet **Ny duell** kan du logga in eller utmana en vän. Välj **Duellkod** vid spelarnamnet för att gå med i en duell.
+
+Flikarna **Spela**, **Vänner** och **Profil** ligger kvar längst ned när du byter mellan de tre huvudvyerna. Ett extra tryck på **Spela** tar dig till sidans början. Kategorival, chatt och pågående spel får hela skärmen. I **Vänner** ser du förfrågningar och chattar. Som gäst kan du logga in där eller byta flik direkt. Tryck på ett ämne under **Profil** för att öva. Där kan du också öppna **Konto och inloggning** som gäst eller **Kontoinställningar** som inloggad.
 
 `Design.swift` innehåller gemensamma mått för vyer och komponenter. `Space` använder 20 punkter för sidmarginal och panelernas inre marginal, 16 för avsnitt och rader, 12 mellan element, 8 för täta grupper och 4 för detaljer. I `Layout` är hörnradierna 26 punkter för paneler, 18 för mindre kort och 16 för fält. Både värdvyn och helskärmsläget använder `RoomQR` med en vit friyta på minst fyra moduler och ett helt antal skärmpixlar per modul.
 
@@ -59,13 +61,15 @@ I **Mot alla**, på profilen och i duellvalet ligger ämnena i en gemensam vit l
 
 Ett tryck på en tillgänglig kategori startar en rörelse på 420 ms samtidigt som appen begär frågan. Förhandsvisningen och frågan delar tidpunkten för trycket. När frågan kommer följer modellen den av tryckets och frågans klockor som hunnit längst. **Blandat** visar först tärningen. Den nya kategorin får sin egen rörelse. Andra frågor följer rubriken i 650 ms, även i Soffquiz och på AirPlay. Modellen vilar senast vid frågestart och rörelsen spelas aldrig om vid svar eller återanslutning. I omröstningen och samlingen ger varje tryck en rörelse, även om du avmarkerar ett ämne eller väljer samma avatar igen. Att öppna eller rulla i listan startar ingen rörelse.
 
-Frågan ligger på en ljust smörgul panel. Svarsalternativen har samma färg tills du väljer. I alla spellägen visas frågenumret som **1 / 10** och VoiceOver läser ”Fråga 1 av 10”. Ringen visar hur många sekunder som återstår. I dueller och Mot alla visas beskedet om svaret på samma plats som klockan, så att frågan och svaren ligger kvar.
+Frågan ligger på en ljust smörgul panel. Svarsalternativen har samma färg tills du väljer. I alla spellägen visas frågenumret som **1 / 10** och VoiceOver läser ”Fråga 1 av 10”. Ringen visar hur många sekunder som återstår. I dueller och Mot alla ersätts klockan av beskedet om du svarade rätt, svarade fel eller inte hann svara.
 
 ## Svar i duell och Mot alla
 
 **Mot alla** visar **Blandat** och appens svenska ämnen direkt. Spelhistoriken och en eventuell påbörjad blandad omgång hämtas i ett enda anrop till `GET /pool`. Ämnena behåller sina platser. Nya ämnen läggs sist och ämnen som saknas på servern blir inaktiva. Vid anslutningsfel kan du hämta historiken igen utan att lämna ämneslistan. När du trycker på ett ämne visas bilden och namnet direkt på den plats där frågans introduktion börjar. För **Blandat** visas spelläget tills servern har skickat frågans kategori. Du kan avbryta med krysset medan du väntar. Ett sent svar kan då inte öppna frågan på en annan skärm.
 
-I dueller och Mot alla ligger facit kvar tills nästa fråga kommer. Knapparna visar när ett val väntar på bekräftelse. Tidsmätaren visar svarstiden och staplarna i profilen visar din nivå.
+När servern har bekräftat svaret visas **Din svarstid** direkt under frågan, i sekunder med en decimal. Om tiden tog slut utelämnas svarstiden. En eventuell förklaring står under frågan. Svårighetsgrad, statistik och källänk följer efter svarsalternativen. **Nästa fråga** är alltid inom räckhåll längst ned, även när du rullar genom en längre förklaring. Facit ligger kvar tills nästa fråga kommer.
+
+Tryck på flaggan bredvid **Nästa fråga** för att rapportera frågan. Välj en av fem orsaker och skriv en valfri kommentar på högst 280 tecken. Rapporten skickas först när du trycker på **Skicka rapport**. Om anslutningen bryts kan du försöka igen med samma text. När servern bekräftar rapporten spärras flaggan för den frågan.
 
 Efter kategorivalet går spelaren direkt till första frågan om servern ger klartecken och duellen fortfarande är öppen på skärmen. Motspelaren öppnar sin egen rond när det är dags. En ny fråga som öppnas direkt vid kategorivalet har normalt 420 ms till serverns starttid. Kategoribilden är redan synlig när frågan kommer, så bara de nya orden tonas in innan rubriken flyttar upp. Övriga nya frågor och Soffquiz har kvar hela introduktionen på 650 ms. En pågående fråga behåller sin ursprungliga starttid.
 
@@ -87,7 +91,7 @@ I lobbyn kan alla spelare rösta på antal frågor, ämnen eller båda. Välj et
 
 I tv-vyn och i helskärm rör sig mjuka färgfält längs kanterna i en 16-sekundersslinga. SwiftUI ritar dem lokalt och QR-koden och korten ligger stilla. Med **Minska rörelse** står bakgrunden stilla. Appen håller iOS-skärmen vaken medan tv-vyn eller helskärmsvyn är aktiv. Tv:ns eget bildskydd kan fortfarande aktiveras.
 
-När du svarar på din egen skärm markeras valet genast. När servern bekräftar svaret får du veta om du svarade rätt och ser en kort förklaring med svårighetsgrad och källänk när uppgifterna finns.
+När du svarar på din egen skärm markeras valet genast. Efter serverns bekräftelse visas din svarstid och en eventuell förklaring direkt under frågan. Tiden hämtas från `yourElapsedMs` i ditt personliga rumssvar. Den utelämnas om du inte spelade, om du inte hann svara eller om servern saknar uppgiften. Värdet rensas i `Room.publicDisplay` och visas aldrig i helskärm eller på tv. Den delade skärmen väntar med förklaringen tills frågan har stängts.
 
 När frågan stängs visas en namnbricka per spelare under det valda svaret. På din mobil är din egen bricka lila med tillägget **(du)**. Brickorna kan fördelas på flera rader. Spelare som inte hann svara står under **Inget svar**. Även om du enbart är spelledare ser du alla namn, poäng och hur många som svarade rätt. Tryck på **Nästa fråga** när alla är redo.
 
@@ -156,7 +160,7 @@ Kör hela sviten utan ansluten extraskärm för att testa helskärm och AirPlay-
 
 `OAuthTests` kontrollerar verifieraren, startadressen, engångskoden och avbruten inloggning. I appens lokala simulatortest verifieras att gästläget spärrar både nya dueller och anslutning med kod. Testet använder sedan `POST /api/auth/test-account` på den lokala Workern för att prova en duell. Kör också en riktig inloggning med varje konfigurerad leverantör från ett HTTPS-bygge.
 
-Testet verifierar namnet på både välkomstvyn och startsidan, skapar en ny lokal spelare, kontrollerar att ämnet syns på frågan och att svaret ligger kvar på samma plats i Mot alla. Sedan går testet vidare till fråga två. Det öppnar profilen och kontrollerar att en duell startar direkt efter kategorivalet.
+`SmokeTests` verifierar namnet på välkomstvyn och startsidan och skapar en lokal spelare. I Mot alla kontrollerar det att svarstiden och en eventuell förklaring visas mellan frågan och svaren när facit kommer. Det öppnar rapportformuläret, väljer en orsak, sparar en skärmbild och stänger utan att skicka. Därefter provar det nästa fråga, växlar mellan de tre flikarna och kontrollerar att en duell startar direkt efter kategorivalet.
 
 I Soffquiz provar testet att slå av och på värdens deltagande, rösta på eget antal och Blandat, ta bort rösten och välja ett ämne med två frågor. Det ansluter två gäster, provar ett upptaget namn och byter sedan värdens namn. Det besvarar frågor i både liggande helskärm och stående värdvy. Testet kontrollerar att namnen grupperas vid rätt svarsalternativ först när frågan stängts och att värdens privata återkoppling hålls borta från helskärmen.
 

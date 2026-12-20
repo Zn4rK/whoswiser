@@ -264,10 +264,18 @@ struct Room: Decodable {
     let you: String?
     let choice: Int?
     let yourAnswerCorrect: Bool?
+    let yourElapsedMs: Double?
     let details: Details?
     let voting: Voting?
     let serverNow: Double
     var awards: [Award]? = nil
+
+    /// Never infer personal time from the public clock or from a pending tap.
+    var answerTime: Double? {
+        guard phase == .question || phase == .reveal, you != nil, choice != nil,
+              yourAnswerCorrect != nil, let ms = yourElapsedMs, ms.isFinite, ms >= 0 else { return nil }
+        return ms
+    }
 
     /// Match the Worker's unauthenticated display view. A playing host receives
     /// their verdict and explanation early, even after reconnecting mid-question.
@@ -285,7 +293,7 @@ struct Room: Decodable {
         return Room(code: code, phase: phase, game: game, index: index, total: total,
                     answered: hasQuestion ? answered : 0, players: standings,
                     question: hasQuestion ? question : nil, correctChoice: revealed ? correctChoice : nil,
-                    you: nil, choice: nil, yourAnswerCorrect: nil, details: revealed ? details : nil,
+                    you: nil, choice: nil, yourAnswerCorrect: nil, yourElapsedMs: nil, details: revealed ? details : nil,
                     voting: phase == .lobby ? ballot : nil, serverNow: serverNow,
                     awards: phase == .finished ? awards : nil)
     }

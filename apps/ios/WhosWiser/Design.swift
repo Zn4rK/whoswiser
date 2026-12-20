@@ -576,16 +576,19 @@ struct Page<Content: View>: View {
     let title: String
     var category: String? = nil
     var icon: GameIcon? = nil
+    var root = false
     @ViewBuilder var content: () -> Content
     @Environment(\.dismiss) private var dismiss
 
     var body: some View {
         VStack(spacing: 0) {
             HStack(spacing: Space.item) {
-                Button { dismiss() } label: {
-                    Image(systemName: "chevron.left").font(.system(size: 18, weight: .medium))
-                        .frame(width: Layout.target, height: Layout.target).panel(.white, radius: 22)
-                }.accessibilityLabel("Tillbaka")
+                if !root {
+                    Button { dismiss() } label: {
+                        Image(systemName: "chevron.left").font(.system(size: 18, weight: .medium))
+                            .frame(width: Layout.target, height: Layout.target).panel(.white, radius: 22)
+                    }.accessibilityLabel("Tillbaka")
+                }
                 if let category {
                     QuestionCategory(category: category)
                 } else {
@@ -595,6 +598,7 @@ struct Page<Content: View>: View {
                 Spacer(minLength: 0)
                 icon?.art(Layout.target)
             }
+            .frame(minHeight: Layout.target)
             .padding(.horizontal, Space.page).padding(.vertical, Space.compact)
             .frame(maxWidth: Layout.pageLimit)
             ScrollView {

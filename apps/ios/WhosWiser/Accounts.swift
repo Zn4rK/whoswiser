@@ -320,7 +320,7 @@ struct AccountGate: View {
     }
 
     var body: some View {
-        Page(title: intent == .friends ? "Vänner" : "Duell") {
+        Page(title: intent == .friends ? "Vänner" : "Duell", root: game.activeTab == .friends) {
             FeatureHeading(title: intent == .friends ? "Vänner kräver konto" : "Dueller kräver konto",
                            icon: illustration,
                            color: intent == .friends ? .lavender : .sea)

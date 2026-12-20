@@ -267,6 +267,11 @@ struct HostView: View {
                     .frame(width: geo.size.width).padding(.bottom, Space.bottom)
                 }
                 .scrollDisabled(!started)
+                .safeAreaInset(edge: .bottom, spacing: 0) {
+                    if room.phase == .reveal {
+                        AnswerActions { nextButton(room) }
+                    }
+                }
                 .id(clock.start)
             }
         }
@@ -542,13 +547,17 @@ struct HostView: View {
         }.padding(Space.row).panel()
     }
 
+    private func nextButton(_ room: Room) -> some View {
+        Button { advance(room) } label: {
+            ActionLabel(room.advanceTitle(pending: advancing), advancing ? "hourglass" : room.phase == .lobby ? "play.fill" : "arrow.right")
+        }.disabled(!canAdvance(room))
+            .accessibilityIdentifier("room-next")
+    }
+
     @ViewBuilder private func ranking(_ room: Room) -> some View {
         if room.phase == .lobby || room.phase == .reveal {
-            Button { advance(room) } label: {
-                ActionLabel(room.advanceTitle(pending: advancing), advancing ? "hourglass" : room.phase == .lobby ? "play.fill" : "arrow.right")
-            }.disabled(!canAdvance(room))
-                .accessibilityIdentifier("room-next")
-            if room.phase == .reveal { RoomFact(room: room) }
+            if room.phase == .lobby { nextButton(room) }
+            if room.phase == .reveal { RoomFact(room: room, showExplanation: captured || presenting) }
             let missed = room.names(for: nil)
             if !missed.isEmpty {
                 VStack(alignment: .leading, spacing: 5) {
@@ -654,6 +663,10 @@ struct HostView: View {
                             .lineLimit(wide ? 3 : 6).minimumScaleFactor(0.72)
                             .frame(maxWidth: .infinity, maxHeight: wide ? 59 : compact ? 120 : 170, alignment: .leading)
                             .topicEntrance(motion.question).accessibilityHidden(!started)
+                        if started, !captured, !presenting, room.phase == .reveal ||
+                            (room.you != nil && room.choice != nil && room.yourAnswerCorrect != nil) {
+                            AnswerDetails(elapsed: room.answerTime, explanation: room.details?.explanation, prefix: "room")
+                        }
                     }
                     .padding(.horizontal, inset).padding(.vertical, wide ? Space.compact : inset)
                     .frame(width: size.width).questionPanel(motion)
@@ -682,7 +695,7 @@ struct HostView: View {
                 }.frame(minHeight: 44).padding(.top, 5)
             }
             if room.phase == .question && room.choice != nil && !captured && !presenting {
-                RoomFact(room: room)
+                RoomFact(room: room, showExplanation: false)
             }
         }
     }
@@ -1171,11 +1184,13 @@ private struct RoomNameForm: View {
 /// Shared by the host and the post-reveal presentation. Its caller gates private facts.
 struct RoomFact: View {
     let room: Room
+    var showExplanation = true
     var body: some View {
         if room.details != nil || room.phase == .reveal {
             let summary = room.phase == .reveal ? "\(room.numberCorrect) av \(room.players.count) svarade rätt" : nil
-            FactPanel(level: room.details?.level, summary: summary, explanation: room.details?.explanation,
-                      source: room.details?.source, prefix: "room") { EmptyView() }
+            FactPanel(level: room.details?.level, summary: summary,
+                      explanation: showExplanation ? room.details?.explanation : nil,
+                      source: room.details?.source, prefix: "room")
         }
     }
 }

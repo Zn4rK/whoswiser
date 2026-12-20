@@ -142,6 +142,10 @@ struct PlayView: View {
                                         .lineLimit(compact ? 6 : 8).minimumScaleFactor(0.78)
                                         .frame(maxWidth: .infinity, maxHeight: compact ? 130 : 224, alignment: .leading)
                                         .topicEntrance(motion.question).accessibilityHidden(!started)
+                                    if let result {
+                                        AnswerDetails(elapsed: result.timedOut ? nil : result.elapsedMs,
+                                                      explanation: result.explanation, prefix: "play")
+                                    }
                                 }
                                 .padding(.horizontal, card.inset).padding(.vertical, card.vertical).frame(width: width)
                                 .questionPanel(motion)
@@ -167,6 +171,15 @@ struct PlayView: View {
                             .padding(.horizontal, Space.page).padding(.top, Space.item).padding(.bottom, Space.bottom)
                         }
                         .scrollDisabled(!started)
+                        .safeAreaInset(edge: .bottom, spacing: 0) {
+                            if let result {
+                                AnswerActions {
+                                    nextButton(result)
+                                    reportButton
+                                }
+                                .padding(.horizontal, Space.page)
+                            }
+                        }
                         .id(question.startsAt)
                     }
                 }
@@ -194,18 +207,18 @@ struct PlayView: View {
             Button("Fortsätt spela", role: .cancel) {}
         }
         .sheet(isPresented: $reportSheet) {
-            if let result { ReportView(id: result.questionId, reported: $reported) }
+            if let result, let question {
+                ReportView(id: result.questionId, question: question.question, reported: $reported)
+            }
         }
     }
 
     @ViewBuilder private func status(_ q: Question) -> some View {
         if let result {
             let verdict: Mark? = result.timedOut ? nil : result.correct ? .right : .wrong
-            VStack(spacing: 0) {
-                Text(result.correct ? "Rätt!" : result.timedOut ? "Tiden är ute" : "Fel svar")
-                    .font(.heading(16)).lineLimit(result.timedOut ? 2 : 1)
-                if !result.timedOut { Text(seconds(result.elapsedMs)).font(.gameText(13)).monospacedDigit().lineLimit(1) }
-            }.multilineTextAlignment(.center).minimumScaleFactor(0.78)
+            Text(result.correct ? "Rätt!" : result.timedOut ? "Tiden är ute" : "Fel svar")
+                .font(.heading(16)).lineLimit(result.timedOut ? 2 : 1)
+                .multilineTextAlignment(.center).minimumScaleFactor(0.78)
                 .frame(maxWidth: 56, minHeight: 46)
                 .verdictBadge(verdict, streak: receipt?.count ?? 0)
                 .accessibilityElement(children: .combine).accessibilityIdentifier("verdict")
@@ -252,7 +265,7 @@ struct PlayView: View {
         .animation(reduced ? nil : .easeOut(duration: 0.1), value: result != nil)
     }
 
-    @ViewBuilder private func details(_ result: Verdict) -> some View {
+    private func nextButton(_ result: Verdict) -> some View {
         Button {
             guard !openingNext, self.result?.questionId == result.questionId else { return }
             impact.impactOccurred()
@@ -265,16 +278,25 @@ struct PlayView: View {
         } label: {
             ActionLabel(openingNext ? "Hämtar frågan …" : result.done ? (pool ? "Se resultatet" : "Se ronden") : "Nästa fråga", "arrow.right")
         }.disabled(openingNext).accessibilityIdentifier("continue")
+    }
+
+    private var reportButton: some View {
+        Button { reportSheet = true } label: {
+            Image(systemName: reported ? "checkmark" : "flag")
+                .font(.system(size: 19, weight: .medium)).foregroundStyle(Color.accentPlum)
+                .frame(width: 56, height: 56).background(Color.mist, in: Circle()).contentShape(Circle())
+        }
+        .disabled(reported || openingNext)
+        .accessibilityLabel(reported ? "Rapporterad" : "Rapportera frågan")
+        .accessibilityIdentifier("report-open")
+    }
+
+    @ViewBuilder private func details(_ result: Verdict) -> some View {
         let level = result.stats.flatMap { ["easy": "Lätt", "medium": "Medel", "hard": "Svår"][$0.difficulty] }
         let summary = result.stats.map { stats in
             stats.correctShare.map { "\(percent($0)) svarade rätt" } ?? "För få svar för statistik"
         }
-        FactPanel(level: level, summary: summary, explanation: result.explanation, source: result.source, prefix: "play") {
-            Button { reportSheet = true } label: {
-                Label(reported ? "Rapporterad" : "Rapportera frågan", systemImage: "flag")
-                    .frame(minHeight: Layout.target).contentShape(Rectangle())
-            }.disabled(reported || openingNext).foregroundStyle(Color.muted)
-        }
+        FactPanel(level: level, summary: summary, explanation: nil, source: result.source, prefix: "play")
     }
 
     // Only the Worker decides when an answer is late. Compensate for device clock skew,
@@ -537,51 +559,91 @@ struct TopicHeading {
     }
 }
 
-/// Both game modes expose the same reading order. The room caller controls when
-/// private information is allowed to be shown on a shared display.
-struct FactPanel<Footer: View>: View {
+/// Inserted only once the player is allowed to see the verdict.
+struct AnswerDetails: View {
+    let elapsed: Double?
+    let explanation: String?
+    let prefix: String
+
+    var body: some View {
+        let fact = explanation?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
+        if elapsed != nil || !fact.isEmpty {
+            VStack(alignment: .leading, spacing: Space.compact) {
+                Divider()
+                if let elapsed {
+                    HStack(spacing: 6) {
+                        Image(systemName: "timer").font(.system(size: 15, weight: .medium))
+                            .accessibilityHidden(true)
+                        Text("Din svarstid · \(seconds(elapsed))").font(.gameLabel(15)).monospacedDigit()
+                            .accessibilityIdentifier("\(prefix)-answer-time")
+                    }.foregroundStyle(Color.accentPlum)
+                }
+                if !fact.isEmpty {
+                    Text(fact).font(.gameText(16)).lineSpacing(3)
+                        .multilineTextAlignment(.leading).fixedSize(horizontal: false, vertical: true)
+                        .accessibilityIdentifier("\(prefix)-explanation")
+                }
+            }.frame(maxWidth: .infinity, alignment: .leading)
+        }
+    }
+}
+
+/// A long explanation scrolls with the question while the next button stays in reach.
+struct AnswerActions<Content: View>: View {
+    @ViewBuilder let content: () -> Content
+
+    var body: some View {
+        HStack(spacing: Space.item, content: content)
+            .padding(.vertical, Space.compact)
+            .background(Color.paper.ignoresSafeArea(edges: .bottom))
+    }
+}
+
+/// Stats and sources follow the options. Shared screens show the explanation here
+/// at reveal, without exposing a player's time or an early answer.
+struct FactPanel: View {
     let level: String?
     let summary: String?
     let explanation: String?
     let source: Verdict.Source?
     let prefix: String
-    @ViewBuilder let footer: () -> Footer
 
     var body: some View {
-        VStack(alignment: .leading, spacing: Space.item) {
-            if level != nil || summary != nil || explanation?.isEmpty == false || source != nil {
-                HStack(spacing: Space.compact) {
-                    Image(systemName: "lightbulb.fill").font(.system(size: 18))
-                        .foregroundStyle(Color(rgb: 0xBF7200)).accessibilityHidden(true)
-                    if let level {
-                        Text(level).font(.gameLabel(14)).foregroundStyle(Color.accentPlum)
-                            .padding(.horizontal, 10).padding(.vertical, 4)
-                            .background(Color.mist, in: Capsule()).fixedSize()
-                    }
-                    if let summary {
-                        Text(summary).font(.gameLabel(15)).foregroundStyle(Color.muted)
-                            .fixedSize(horizontal: false, vertical: true)
-                            .accessibilityIdentifier("\(prefix)-correct-count")
+        if level != nil || summary != nil || explanation?.isEmpty == false || source != nil {
+            VStack(alignment: .leading, spacing: Space.item) {
+                if level != nil || summary != nil {
+                    HStack(spacing: Space.compact) {
+                        Image(systemName: "lightbulb.fill").font(.system(size: 18))
+                            .foregroundStyle(Color(rgb: 0xBF7200)).accessibilityHidden(true)
+                        if let level {
+                            Text(level).font(.gameLabel(14)).foregroundStyle(Color.accentPlum)
+                                .padding(.horizontal, 10).padding(.vertical, 4)
+                                .background(Color.mist, in: Capsule()).fixedSize()
+                        }
+                        if let summary {
+                            Text(summary).font(.gameLabel(15)).foregroundStyle(Color.muted)
+                                .fixedSize(horizontal: false, vertical: true)
+                                .accessibilityIdentifier("\(prefix)-correct-count")
+                        }
                     }
                 }
-            }
-            if let explanation, !explanation.isEmpty {
-                Text(explanation).font(.gameBody).lineSpacing(4)
-                    .fixedSize(horizontal: false, vertical: true)
-                    .accessibilityIdentifier("\(prefix)-explanation")
-            }
-            if let source, let url = URL(string: source.url), url.scheme == "https" {
-                Divider()
-                Link(destination: url) {
-                    Label(source.title, systemImage: "arrow.up.right.square").underline()
+                if let explanation, !explanation.isEmpty {
+                    Text(explanation).font(.gameBody).lineSpacing(4)
                         .fixedSize(horizontal: false, vertical: true)
-                        .foregroundStyle(Color.accentPlum).frame(minHeight: Layout.target)
-                }.accessibilityIdentifier("\(prefix)-source")
+                        .accessibilityIdentifier("\(prefix)-explanation")
+                }
+                if let source, let url = URL(string: source.url), url.scheme == "https" {
+                    if summary != nil || level != nil || explanation?.isEmpty == false { Divider() }
+                    Link(destination: url) {
+                        Label(source.title, systemImage: "arrow.up.right.square").underline()
+                            .fixedSize(horizontal: false, vertical: true)
+                            .foregroundStyle(Color.accentPlum).frame(minHeight: Layout.target)
+                    }.accessibilityIdentifier("\(prefix)-source")
+                }
             }
-            footer()
+            .font(.gameLabel(15)).multilineTextAlignment(.leading).foregroundStyle(Color.ink)
+            .frame(maxWidth: .infinity, alignment: .leading).padding(Space.card).panel().arrive()
         }
-        .font(.gameLabel(15)).multilineTextAlignment(.leading).foregroundStyle(Color.ink)
-        .frame(maxWidth: .infinity, alignment: .leading).padding(Space.card).panel().arrive()
     }
 }
 
@@ -602,54 +664,145 @@ struct AnswerPress: ButtonStyle {
 
 private struct ReportView: View {
     let id: String
+    let question: String
     @Binding var reported: Bool
     @Environment(Game.self) private var game
     @Environment(\.dismiss) private var dismiss
-    @State private var reason = "wrong_answer"
+    @Environment(\.verticalSizeClass) private var vertical
+    @FocusState private var editing: Bool
+    @State private var reason: String?
     @State private var note = ""
     @State private var sending = false
     @State private var status: String?
 
+    private static let choices = [
+        ("wrong_answer", "Fel svar i facit"), ("multiple_correct", "Flera rätta svar"),
+        ("outdated", "Inaktuell fråga"), ("unclear", "Otydlig fråga"), ("typo", "Skrivfel")
+    ]
+    private var valid: Bool { reason != nil && note.utf16.count <= 280 }
+    private var inlineSubmit: Bool { vertical == .compact && editing }
+
     var body: some View {
-        NavigationStack {
-            Form {
-                Picker("Orsak", selection: $reason) {
-                    Text("Fel svar i facit").tag("wrong_answer")
-                    Text("Flera rätta svar").tag("multiple_correct")
-                    Text("Inaktuell fråga").tag("outdated")
-                    Text("Otydlig fråga").tag("unclear")
-                    Text("Skrivfel").tag("typo")
-                }.pickerStyle(.inline)
-                Section("Kommentar • \(note.utf16.count)/280") {
-                    TextField("Valfritt", text: $note, axis: .vertical).font(.gameBody)
+        ScrollView {
+            VStack(alignment: .leading, spacing: Space.section) {
+                HStack(spacing: Space.item) {
+                    Image(systemName: "flag.fill").font(.system(size: 19))
+                        .frame(width: 44, height: 44).foregroundStyle(Color.accentPlum)
+                        .background(Color.mist, in: Circle()).accessibilityHidden(true)
+                    Text("Rapportera frågan").font(.heading(23)).tracking(-0.4)
+                        .lineLimit(2).minimumScaleFactor(0.82).accessibilityAddTraits(.isHeader)
+                    Spacer(minLength: 0)
+                    Button { dismiss() } label: {
+                        Image(systemName: "xmark").font(.system(size: 17, weight: .medium))
+                            .frame(width: 44, height: 44).background(.white, in: Circle())
+                    }
+                    .disabled(sending)
+                    .accessibilityLabel("Stäng").accessibilityIdentifier("report-close")
                 }
-                if let status { Text(status) }
-                Button(reported ? "Klar" : "Skicka") {
-                    if reported { dismiss() } else { Task { await report() } }
-                }.font(.primaryAction).disabled(note.utf16.count > 280 || sending)
-            }
-            .font(.gameBody)
-            .scrollContentBackground(.hidden).background(LinearGradient.gameBackground.ignoresSafeArea())
-            .navigationBarTitleDisplayMode(.inline)
-            .toolbar {
-                ToolbarItem(placement: .principal) {
-                    Text("Rapportera frågan").font(.topBarTitle).lineLimit(1).minimumScaleFactor(0.8)
-                        .accessibilityAddTraits(.isHeader)
+                Text(question).font(.gameText(16)).foregroundStyle(Color.muted)
+                    .lineSpacing(2).lineLimit(3).fixedSize(horizontal: false, vertical: true)
+                    .accessibilityIdentifier("report-question")
+                if reported {
+                    Label(status ?? "Tack för hjälpen!", systemImage: "checkmark.circle.fill")
+                        .font(.heading(18)).foregroundStyle(Color.accentPlum)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .padding(Space.card).background(Color.mist, in: RoundedRectangle(cornerRadius: 22))
+                        .accessibilityIdentifier("report-success")
+                } else {
+                    reasons.disabled(sending)
+                    comment.disabled(sending)
                 }
-                ToolbarItem(placement: .topBarTrailing) { Button("Stäng") { dismiss() }.font(.gameLabel(17)) }
+                if inlineSubmit { submit }
             }
+            .padding(.horizontal, Space.page).padding(.top, 24).padding(.bottom, Space.item)
+        }
+        .scrollDismissesKeyboard(.interactively)
+        .safeAreaInset(edge: .bottom, spacing: 0) {
+            if !inlineSubmit { submit.padding(.horizontal, Space.page).background(Color.paper) }
+        }
+        .presentationBackground(Color.paper)
+        .presentationCornerRadius(32)
+        .presentationDetents([.height(640), .large])
+        .presentationDragIndicator(.visible)
+        .interactiveDismissDisabled(sending)
+        .foregroundStyle(Color.ink).buttonStyle(Press())
+        .sensoryFeedback(.selection, trigger: reason)
+    }
+
+    private var reasons: some View {
+        VStack(spacing: 0) {
+            ForEach(Self.choices, id: \.0) { item in
+                let selected = reason == item.0
+                Button {
+                    editing = false
+                    reason = item.0
+                } label: {
+                    HStack(spacing: Space.item) {
+                        Text(item.1).font(.gameLabel(17))
+                        Spacer()
+                        Image(systemName: selected ? "largecircle.fill.circle" : "circle")
+                            .font(.system(size: 21)).foregroundStyle(selected ? Color.accentPlum : .muted)
+                            .accessibilityHidden(true)
+                    }
+                    .padding(.horizontal, Space.row).frame(minHeight: 48)
+                    .background(selected ? Color.mist : .white).contentShape(Rectangle())
+                }
+                .accessibilityAddTraits(selected ? .isSelected : [])
+                .accessibilityIdentifier("report-reason-" + item.0)
+                if item.0 != Self.choices.last?.0 { Divider() }
+            }
+        }.clipShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
+    }
+
+    private var comment: some View {
+        VStack(alignment: .leading, spacing: Space.compact) {
+            HStack {
+                Text("Kommentar").font(.gameLabel(17))
+                Text("(valfritt)").font(.gameText(15)).foregroundStyle(Color.muted)
+                Spacer()
+                Text("\(note.utf16.count)/280").font(.gameLabel(14)).monospacedDigit()
+                    .foregroundStyle(note.utf16.count > 280 ? Mark.wrong.text : Color.muted)
+                    .accessibilityIdentifier("report-count")
+            }
+            TextField("Vad tycker du behöver ändras?", text: $note, axis: .vertical)
+                .font(.gameText(16)).lineLimit(3...6).focused($editing)
+                .padding(Space.row).background(.white, in: RoundedRectangle(cornerRadius: 18))
+                .accessibilityLabel("Kommentar").accessibilityIdentifier("report-comment")
         }
     }
 
-    private func report() async {
+    private var submit: some View {
+        VStack(spacing: Space.compact) {
+            if let status, !reported {
+                Text(status).font(.gameLabel(15)).foregroundStyle(Mark.wrong.text)
+                    .accessibilityIdentifier("report-error")
+            }
+            Button {
+                if reported { dismiss() } else { send() }
+            } label: {
+                ActionLabel(reported ? "Klar" : sending ? "Skickar …" : "Skicka rapport",
+                            reported ? "checkmark" : "paperplane.fill", .accentPlum)
+            }
+            .disabled(sending || (!reported && !valid))
+            .accessibilityIdentifier("report-submit")
+        }.padding(.vertical, Space.compact)
+    }
+
+    private func send() {
+        guard !sending, !reported, valid, let reason else { return }
+        editing = false
         sending = true
-        defer { sending = false }
-        do {
-            let response: ReportResult = try await game.api.post("reports", ["questionId": id, "reason": reason, "note": note])
-            reported = true
-            status = response.accepted ? "Tack för hjälpen!" : "Du har redan rapporterat den här frågan."
-        } catch {
-            status = "Kunde inte skicka. Försök igen."
+        status = nil
+        let payload = ["questionId": id, "reason": reason, "note": note]
+        Task {
+            defer { sending = false }
+            do {
+                let response: ReportResult = try await game.api.post("reports", payload)
+                status = response.accepted ? "Tack för hjälpen!" : "Du har redan rapporterat den här frågan."
+                reported = true
+            } catch {
+                status = "Kunde inte skicka rapporten. Försök igen."
+            }
         }
     }
 }

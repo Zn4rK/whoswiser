@@ -7,7 +7,7 @@ struct ProfileView: View {
     @State private var customizing = false
 
     var body: some View {
-        Page(title: "Din profil") {
+        Page(title: "Din profil", root: true) {
             if let name = profile?.name ?? game.player?.name {
                 ticket(name)
             }
