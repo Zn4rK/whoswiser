@@ -655,7 +655,12 @@ export const sofa = defineGlobalStyles({
     padding: ".32em .7em",
     maxWidth: "100%"
   },
-  ".sofa-option > span": { minWidth: "0" },
+  // Reserve one line for names even when the answer itself wraps. Centre the
+  // answer in that space until reveal, then let the names take it over.
+  ".sofa-option > span": { minWidth: "0", "--name-size": ".82em" },
+  ".sofa.tv .sofa-option > span": { "--name-size": ".78em" },
+  ".sofa-option .sofa-picks": { fontSize: "var(--name-size)", lineHeight: "1.2", marginTop: ".1em" },
+  ".sofa-option > span:not(:has(.sofa-picks))": { marginBlock: "calc(var(--name-size) * 1.3 / 2)" },
   ".sofa dialog": {
     color: "var(--colors-ink)",
     background: "#f5f2ff",
@@ -902,7 +907,6 @@ export const sofa = defineGlobalStyles({
       minHeight: "3.08em",
       gap: ".6em"
     },
-    ".sofa.tv .sofa-option .sofa-picks": { marginTop: ".1em" },
     ".sofa.tv .sofa-option b": {
       width: "1.72em",
       height: "1.72em"
@@ -962,7 +966,6 @@ export const sofa = defineGlobalStyles({
       fontSize: "1em",
       padding: space.item
     },
-    // Reserve one line of names inside a normal answer tile. Longer lists can still wrap.
     ".sofa.phone .sofa-option": {
       minHeight: `calc(2.125em + ${space.roomy})`,
       paddingBlock: space.tight

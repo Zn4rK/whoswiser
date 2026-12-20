@@ -81,28 +81,41 @@ async function checkTVReveal(browser) {
       return { x, y, width, height };
     }));
   await page.goto("/tv/" + room.code);
-  await page.locator('.sofa-stage[data-phase="question"][data-started="true"]').waitFor();
-  await page.evaluate(() => document.fonts.ready);
-  await checkTV(page);
-  await shot(page, "fixed-question");
-  const before = await boxes();
-  socket.send(JSON.stringify({
-    ...room, phase: "reveal", serverNow: 5000, answered: 3, correctChoice: 3,
-    players: room.players.map(({ name }, i) => ({ name, score: Number(i === 0), choice: [3, 0, 1][i] })),
-    details: { explanation: "Hendrix föddes 1942.", difficulty: "medium", source: null },
-  }));
-  await page.locator(".sofa-fact").waitFor();
-  await checkTV(page);
-  await shot(page, "fixed-reveal");
-  const after = await boxes();
-  assert.equal(before.length, 5);
-  assert.equal(after.length, 5);
-  for (const [i, rect] of before.entries()) {
-    for (const [edge, value] of Object.entries(rect)) {
-      assert.ok(Math.abs(value - after[i][edge]) <= 1,
-        `TV ${i ? "answer " + i : "prompt"} shifted on reveal: ${edge} ${value} → ${after[i][edge]}`);
+  async function checkLayout(prefix, correctChoice, explanation) {
+    await page.locator('.sofa-stage[data-phase="question"][data-started="true"]').waitFor();
+    await page.evaluate(() => document.fonts.ready);
+    await checkTV(page);
+    await shot(page, `${prefix}-question`);
+    const before = await boxes();
+    socket.send(JSON.stringify({
+      ...room, phase: "reveal", serverNow: room.serverNow + 5000, answered: 3, correctChoice,
+      players: room.players.map(({ name }, i) => ({ name, score: Number([3, 0, 1][i] === correctChoice), choice: [3, 0, 1][i] })),
+      details: { explanation, difficulty: "medium", source: null },
+    }));
+    await page.locator(".sofa-fact").waitFor();
+    await checkTV(page);
+    await shot(page, `${prefix}-reveal`);
+    const after = await boxes();
+    assert.equal(before.length, 5);
+    assert.equal(after.length, 5);
+    for (const [i, rect] of before.entries()) {
+      for (const [edge, value] of Object.entries(rect)) {
+        assert.ok(Math.abs(value - after[i][edge]) <= 1,
+          `TV ${prefix} ${i ? "answer " + i : "prompt"} shifted on reveal: ${edge} ${value} → ${after[i][edge]}`);
+      }
     }
   }
+  await checkLayout("fixed", 3, "Hendrix föddes 1942.");
+  // A real two-line answer needs the same space before and after Mira's name appears.
+  room.serverNow = 10_000;
+  room.index = 1;
+  room.question = {
+    ...room.question, serverNow: room.serverNow, startsAt: room.serverNow, index: room.index, topic: "Musikvideor",
+    question: "Vilken musikvideo var den första som visades när MTV startade 1981?",
+    options: ["Video Killed the Radio Star", "Take on Me", "Thriller", "Eye of the Tiger"],
+  };
+  socket.send(JSON.stringify(room));
+  await checkLayout("wrapped", 0, "Låten spelades in av The Buggles.");
   await page.close();
 }
 
