@@ -81,6 +81,14 @@ Ett tryck låser valet, markerar knappen och ger en lätt vibration på enheter 
 
 Appen begär `application/x-ndjson` för svaren i dessa två spellägen. Första raden innehåller facit och aktiverar nästa fråga direkt. Andra raden kan fylla på med statistik. Om den saknas, kommer sent eller hör till en annan fråga behåller appen facit. Vid avbrott före facit kan spelaren skicka samma val igen. Äldre servrar som returnerar ett enda JSON-svar fungerar också.
 
+## Facit efter en omgång
+
+I **Blandat**, ämnesomgångar och **Dagens utmaning** ser du antal rätt och total tid överst. Om fler har spelat samma omgång ser du också din placering och kan jämföra resultaten under sista frågan.
+
+Varje kort visar frågans kategori och rätt svar. Vid en miss ser du också ditt eget val eller **Tiden gick ut**. Välj **Missade** för att bara gå igenom missarna. Frågorna behåller sina nummer. Tryck igen för att visa alla frågor.
+
+Tryck på ett kort med pil för att fälla ut förklaringen, källan och andelen rätt när uppgifterna finns. Appen läser allt från det hämtade resultatet. **Byt ämne** och **Spela igen** ligger kvar längst ned när du rullar. Om alla omgångar är spelade kan du välja ett annat ämne.
+
 ## Visa Soffquiz på tv
 
 Du leder quizet och spelar med ditt profilnamn i samma app. Välj **Byt namn** i lobbyn för att använda ett annat namn på 1–16 tecken i just det här rummet. Namnet följer med vid omspel och din profil behåller sitt vanliga namn. Vill du enbart vara spelledare kan du slå av **Jag spelar också** i lobbyn. Valet går att ändra tills du startar. Låt de andra spelarna skanna QR-koden med sina mobilkameror.
@@ -165,6 +173,8 @@ Kör hela sviten utan ansluten extraskärm för att testa helskärm och AirPlay-
 I Soffquiz provar testet att slå av och på värdens deltagande, rösta på eget antal och Blandat, ta bort rösten och välja ett ämne med två frågor. Det ansluter två gäster, provar ett upptaget namn och byter sedan värdens namn. Det besvarar frågor i både liggande helskärm och stående värdvy. Testet kontrollerar att namnen grupperas vid rätt svarsalternativ först när frågan stängts och att värdens privata återkoppling hålls borta från helskärmen.
 
 När en gäst lämnar rummet kontrollerar testet att slutresultatet uppdateras direkt. Värden startar ett omspel med fem blandade frågor och den kvarvarande gästen. Testet jämför kategorin med serverns svar, avbryter quizet som både deltagande och icke deltagande värd och tar bort gästen.
+
+`PoolReviewTests` spelar en hel blandad omgång med två lokala gäster, jämför svaren, visar bara missarna och öppnar en förklaring. Testet kontrollerar även frågor där tiden tog slut och äldre resultat utan sparat svar.
 
 Se skärmbilder i testresultatets bilagor. Testläget är begränsat till Debug i simulatorn, använder loopback och lämnar din vanliga spelare i nyckelringen orörd.
 

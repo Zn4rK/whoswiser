@@ -576,6 +576,7 @@ struct Page<Content: View>: View {
     let title: String
     var category: String? = nil
     var icon: GameIcon? = nil
+    var badge: String? = nil
     var root = false
     @ViewBuilder var content: () -> Content
     @Environment(\.dismiss) private var dismiss
@@ -596,6 +597,12 @@ struct Page<Content: View>: View {
                         .lineLimit(2).minimumScaleFactor(0.82).accessibilityAddTraits(.isHeader)
                 }
                 Spacer(minLength: 0)
+                if let badge {
+                    Label(badge, systemImage: "rosette").font(.gameLabel(15))
+                        .lineLimit(1).minimumScaleFactor(0.82)
+                        .padding(.horizontal, Space.item).padding(.vertical, Space.compact)
+                        .foregroundStyle(Color.accentPlum).background(Color.selectedTab, in: Capsule())
+                }
                 icon?.art(Layout.target)
             }
             .frame(minHeight: Layout.target)

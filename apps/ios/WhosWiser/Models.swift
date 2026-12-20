@@ -188,8 +188,38 @@ enum Collectibles {
 struct Standing: Decodable {
     struct Entry: Decodable {
         let question, correctAnswer: String
+        let category, topic, yourAnswer: String?
+        let timedOut: Bool?
+        let elapsedMs: Double?
+        let explanation: String?
+        let source: Verdict.Source?
         let you: Mark
         let correctShare: Double
+
+        // Older results have a mark but no choice. A missing choice alone
+        // does not imply a timeout.
+        var mistake: String? {
+            guard you == .wrong else { return nil }
+            if timedOut == true { return "Tiden gick ut" }
+            return yourAnswer ?? "Fel svar"
+        }
+
+        var answerTime: String? {
+            guard timedOut != true, let elapsedMs, elapsedMs >= 0 else { return nil }
+            return seconds(elapsedMs)
+        }
+
+        var note: String? {
+            guard let text = explanation?.trimmingCharacters(in: .whitespacesAndNewlines),
+                  !text.isEmpty else { return nil }
+            return text
+        }
+
+        var sourceURL: URL? {
+            guard let source, let url = URL(string: source.url),
+                  url.scheme == "https", url.host != nil else { return nil }
+            return url
+        }
     }
     let number, score, players, rank: Int
     let timeMs: Double
@@ -197,6 +227,9 @@ struct Standing: Decodable {
     let percentile: Double?
     let distribution: [Int]
     let questions: [Entry]
+
+    /// The filter keeps question numbers and open cards anchored to the round.
+    var missed: [Int] { questions.indices.filter { questions[$0].you == .wrong } }
 }
 struct Profile: Decodable {
     struct Category: Decodable {

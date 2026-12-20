@@ -595,3 +595,146 @@ final class ExternalDisplayTests: XCTestCase {
         capture("efter avslut")
     }
 }
+
+final class PoolReviewTests: XCTestCase {
+    func testReviewDistinguishesTimeoutAndMissingHistory() throws {
+        let data = Data("""
+        {
+            "number":1,"score":1,"players":1,"rank":1,"timeMs":32050,"distribution":[0,1,0,0],
+            "questions":[
+                {"question":"A","topic":"Äldre","correctAnswer":"A","correctShare":0,"you":"wrong"},
+                {"question":"B","category":"Film","correctAnswer":"B","correctShare":1,"you":"right",
+                 "yourAnswer":"B","elapsedMs":1250,"explanation":" Bra! ","source":{"title":"a","url":"https://example.com"}},
+                {"question":"C","correctAnswer":"C","correctShare":0,"you":"wrong","timedOut":true,
+                 "elapsedMs":20000,"explanation":" ","source":{"title":"b","url":"file:///tmp/no"}}
+            ]
+        }
+        """.utf8)
+        let result = try JSONDecoder().decode(Standing.self, from: data)
+        XCTAssertEqual(result.missed, [0, 2])
+        XCTAssertEqual(result.questions[0].mistake, "Fel svar")
+        XCTAssertNil(result.questions[0].answerTime)
+        XCTAssertNil(result.questions[1].mistake)
+        XCTAssertEqual(result.questions[1].answerTime, seconds(1250))
+        XCTAssertEqual(result.questions[1].note, "Bra!")
+        XCTAssertNotNil(result.questions[1].sourceURL)
+        XCTAssertEqual(result.questions[2].mistake, "Tiden gick ut")
+        XCTAssertNil(result.questions[2].answerTime)
+        XCTAssertNil(result.questions[2].note)
+        XCTAssertNil(result.questions[2].sourceURL)
+    }
+
+    /// The local comparison guest completes the same set. Use its result to
+    /// choose three misses deterministically despite each player's shuffle.
+    private func comparisonRound() async throws -> Standing {
+        var token: String?
+        func call<T: Decodable>(_ path: String, _ body: [String: Any]? = nil) async throws -> T {
+            let url = try XCTUnwrap(URL(string: "http://127.0.0.1:8787/api/\(path)"))
+            var request = URLRequest(url: url)
+            request.setValue("ios", forHTTPHeaderField: "X-WhosWiser-Client")
+            if let token { request.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization") }
+            if let body {
+                request.httpMethod = "POST"
+                request.httpBody = try JSONSerialization.data(withJSONObject: body)
+                request.setValue("application/json", forHTTPHeaderField: "Content-Type")
+            }
+            let (data, reply) = try await URLSession.shared.data(for: request)
+            XCTAssertEqual((reply as? HTTPURLResponse)?.statusCode, 200, path)
+            return try JSONDecoder().decode(T.self, from: data)
+        }
+        let peer: Session = try await call("users", ["name": "Elias"])
+        token = peer.token
+        let plan: PoolNext = try await call("pool/next", [:])
+        let ticket = try XCTUnwrap(plan.ticket)
+        let path = "pool/sets/\(ticket.setId)"
+        for _ in 0..<ticket.questionCount {
+            let question: Question = try await call("\(path)/reveal", [:])
+            let _: Verdict = try await call("\(path)/answer", ["round": 0, "index": question.index, "choice": 0])
+        }
+        return try await call("\(path)/result")
+    }
+
+    @MainActor
+    func testMixedRoundReview() async throws {
+        continueAfterFailure = false
+        let peer = try await comparisonRound()
+        XCTAssertEqual(peer.questions.count, 10)
+        XCTAssertNil(peer.category)
+        let app = XCUIApplication()
+        XCUIDevice.shared.orientation = .portrait
+        app.launchArguments += ["--local-smoke-test"]
+        app.launch()
+
+        func button(_ id: String) -> XCUIElement {
+            let element = app.buttons[id].firstMatch
+            XCTAssertTrue(element.waitForExistence(timeout: 8), id)
+            return element
+        }
+        func capture(_ name: String) {
+            let shot = XCTAttachment(screenshot: XCUIScreen.main.screenshot())
+            shot.lifetime = .keepAlways
+            shot.name = name
+            add(shot)
+        }
+
+        button("play-guest").tap()
+        let field = app.textFields["nickname"]
+        XCTAssertTrue(field.waitForExistence(timeout: 5))
+        field.tap()
+        field.typeText("Mira\n")
+        button("pool").tap()
+        button("mixed").tap()
+
+        let misses = [2, 5, 8]
+        var picks: [String] = []
+        for (index, row) in peer.questions.enumerated() {
+            let pattern = misses.contains(index) ? "label != %@" : "label == %@"
+            let predicate = NSPredicate(format: "identifier BEGINSWITH 'option-' AND enabled == true AND " + pattern,
+                                        row.correctAnswer)
+            let option = app.buttons.matching(predicate).firstMatch
+            XCTAssertTrue(option.waitForExistence(timeout: 10), row.question)
+            picks.append(option.label)
+            option.tap()
+            button("continue").tap()
+        }
+
+        let filter = button("review-filter")
+        XCTAssertEqual(app.descendants(matching: .any)["review-score"].firstMatch.label, "7 av 10 rätt")
+        XCTAssertEqual(filter.label, "3 missade")
+        let replay = button("review-replay")
+        let subjects = button("review-subjects")
+        XCTAssertLessThanOrEqual(subjects.frame.maxX, replay.frame.minX)
+        let first = button("review-question-1")
+        XCTAssertTrue(first.label.contains(picks[0]))
+        try await Task.sleep(for: .milliseconds(800))
+        capture("Blandat resultat")
+
+        filter.tap()
+        XCTAssertTrue(filter.isSelected)
+        XCTAssertFalse(first.exists)
+        let missed = button("review-question-3")
+        let row = peer.questions[2]
+        XCTAssertTrue(missed.label.contains(try XCTUnwrap(row.category)))
+        XCTAssertTrue(missed.label.contains(picks[2]))
+        XCTAssertTrue(missed.label.contains(row.correctAnswer))
+        let share = app.descendants(matching: .any)["review-share-3"].firstMatch
+        XCTAssertFalse(share.exists)
+        capture("Blandat missade")
+        missed.tap()
+        XCTAssertTrue(share.waitForExistence(timeout: 4))
+        if let note = row.note { XCTAssertEqual(app.staticTexts["review-explanation-3"].label, note) }
+        capture("Blandat förklaring")
+        XCTAssertTrue(replay.isHittable)
+        missed.tap()
+        XCTAssertFalse(share.exists)
+        filter.tap()
+        XCTAssertTrue(first.waitForExistence(timeout: 4))
+        app.swipeUp()
+        XCTAssertTrue(replay.isHittable)
+        XCTAssertTrue(subjects.isHittable)
+        subjects.tap()
+        XCTAssertTrue(button("mixed").isEnabled)
+        button("Tillbaka").tap()
+        XCTAssertTrue(button("home-play").isSelected)
+    }
+}

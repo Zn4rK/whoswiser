@@ -99,78 +99,64 @@ struct ResultsView: View {
     @State private var hasNext = false
     @State private var failed = false
     private var daily: Bool { id.hasPrefix("daily-") }
+    private var best: Bool { result != nil && game.progress?.best?.setId == id }
 
     var body: some View {
-        Page(title: daily ? "Dagens utmaning" : "Resultat", icon: .trophy) {
+        Page(title: daily ? "Dagens utmaning" : "Resultat", badge: best ? "Personbästa" : nil) {
             if let result {
-                VStack(spacing: Space.row) {
-                    QuestionCategory(category: result.category ?? "Blandat")
-                    if result.rank == 1 && result.players > 1 || result.score == result.questions.count {
-                        Owl(mood: "cheer").frame(width: 104, height: 104)
-                    }
-                    if game.progress?.best?.setId == id {
-                        Text("Personbästa").font(.heading(18))
-                    } else if !daily {
-                        Text("Omgång \(result.number)").font(.gameLabel(16))
-                    }
-                    HStack(spacing: Space.compact) {
-                        CountedScore(value: result.score)
-                        Text("av \(result.questions.count) rätt")
-                    }
-                    .font(.heading(34)).lineLimit(1).minimumScaleFactor(0.7)
-                    .accessibilityElement(children: .ignore)
-                    .accessibilityLabel("\(result.score) av \(result.questions.count) rätt")
-                    Text("Plats \(result.rank) av \(result.players) • \(seconds(result.timeMs))").font(.gameBody)
-                    if let p = result.percentile {
-                        Text("Du slog \(Int(p.rounded())) % av de andra spelarna.")
-                    } else {
-                        Text("Du är först med att klara den här omgången!")
-                    }
-                }.frame(maxWidth: .infinity).foregroundStyle(Color.ink).multilineTextAlignment(.center).padding(Space.card).feature()
+                RoundHero(result: result, daily: daily)
                 if daily {
-                    Text("Du har klarat dagens quiz. Nästa utmaning släpps vid midnatt svensk tid.")
+                    Text("Nästa utmaning släpps vid midnatt svensk tid.")
                         .font(.gameBody).foregroundStyle(Color.muted)
                 }
-                if hasNext {
-                    Button { game.startSet(result.category) } label: {
-                        ActionLabel(daily ? "Spela Mot alla" : "Spela igen", "arrow.right")
-                    }
+                RoundReview(result: result)
+                if result.players > 1 {
+                    RoundComparison(result: result)
                 }
-                Button { game.path = [.pool] } label: { ActionLabel("Byt ämne", "square.grid.2x2", .white) }
-                Text("Antal rätt i omgången").font(.sectionHeading)
-                HStack(alignment: .bottom, spacing: 5) {
-                    ForEach(result.distribution.indices, id: \.self) { i in
-                        VStack {
-                            let n = result.distribution[i]
-                            Capsule().fill(i == result.score ? Color.accentPlum : .sea)
-                                .frame(height: max(4, 90 * CGFloat(n) / CGFloat(max(result.distribution.max() ?? 1, 1))))
-                            Text("\(i)").font(.gameText(12))
-                        }.accessibilityElement(children: .ignore).accessibilityLabel("\(i) rätt, \(result.distribution[i]) spelare")
-                    }
-                }.padding(Space.card).panel()
-                Text("Andel som svarade rätt").font(.sectionHeading)
-                ForEach(result.questions.indices, id: \.self) { i in
-                    let q = result.questions[i]
-                    HStack(alignment: .top) {
-                        MarkView(value: q.you)
-                        VStack(alignment: .leading, spacing: 6) {
-                            Text(q.question).font(.gameLabel(16))
-                            Text(q.correctAnswer).font(.gameLabel(16)).foregroundStyle(Color.accentPlum)
-                        }
-                        Spacer()
-                        Text(percent(q.correctShare)).font(.gameLabel(15)).fixedSize()
-                    }.padding(Space.row).panel()
-                }
-                Button { game.path = [] } label: { ActionLabel("Till startsidan", "house.fill") }
+                Button { game.path = [] } label: { ActionLabel("Till startsidan", "house.fill", .white) }
             } else if failed { RetryView { await load() } }
             else { Label("Hämtar ditt resultat …", systemImage: "trophy").font(.gameBody) }
-        }.task { await load() }
+        }
+        .safeAreaInset(edge: .bottom, spacing: 0) {
+            if let result {
+                actions(result)
+            }
+        }
+        .task { await load() }
         .task { await game.refreshProgress() }
+    }
+
+    private func actions(_ result: Standing) -> some View {
+        HStack(spacing: Space.item) {
+            Button { game.path = [.pool] } label: {
+                Text("Byt ämne").font(.primaryAction)
+                    .frame(maxWidth: .infinity, minHeight: 54)
+                    .foregroundStyle(Color.ink).panel(.white, radius: 48)
+            }.accessibilityIdentifier("review-subjects")
+            if hasNext {
+                Button { game.startSet(result.category) } label: {
+                    HStack(spacing: Space.compact) {
+                        Text(daily ? "Spela Mot alla" : "Spela igen").font(.primaryAction)
+                        Image(systemName: daily ? "arrow.right" : "arrow.clockwise")
+                            .font(.system(size: 16, weight: .semibold)).accessibilityHidden(true)
+                    }
+                    .lineLimit(1).minimumScaleFactor(0.8)
+                    .padding(.horizontal, Space.compact)
+                    .frame(maxWidth: .infinity, minHeight: 54)
+                    .foregroundStyle(.white).panel(.ink, radius: 48)
+                }.accessibilityIdentifier("review-replay")
+            }
+        }
+        .buttonStyle(Press())
+        .padding(.horizontal, Space.page).padding(.vertical, Space.compact)
+        .frame(maxWidth: Layout.pageLimit).frame(maxWidth: .infinity)
+        .background(Color.paper.ignoresSafeArea(edges: .bottom))
     }
 
     private func load() async {
         do {
             let result: Standing = try await game.api.get("pool/sets/\(id)/result")
+            try Task.checkCancellation()
             self.result = result
             // A completed or quarantined category might have no further playable rounds.
             let plan: PoolNext = try await game.api.post("pool/next", result.category.map { ["category": $0] } ?? [:])
@@ -180,5 +166,233 @@ struct ResultsView: View {
             failed = true
             if (error as? Failure)?.code == "unauthorized" { game.handle(error) }
         }
+    }
+}
+
+private struct RoundHero: View {
+    let result: Standing
+    let daily: Bool
+    private var won: Bool {
+        result.score == result.questions.count || (result.rank == 1 && result.players > 1)
+    }
+
+    var body: some View {
+        HStack(spacing: Space.detail) {
+            VStack(alignment: .leading, spacing: Space.detail) {
+                let subject = result.category ?? "Blandat"
+                Text(daily ? subject : "\(subject) · Omgång \(result.number)")
+                    .font(.gameLabel(16)).fixedSize(horizontal: false, vertical: true)
+                HStack(alignment: .firstTextBaseline, spacing: Space.compact) {
+                    CountedScore(value: result.score).font(.scoreNumber(48))
+                    Text("av \(result.questions.count) rätt").font(.heading(23))
+                }
+                .lineLimit(1).minimumScaleFactor(0.72)
+                .accessibilityElement(children: .ignore)
+                .accessibilityLabel("\(result.score) av \(result.questions.count) rätt")
+                .accessibilityIdentifier("review-score")
+                HStack(spacing: 5) {
+                    Image(systemName: "timer").font(.system(size: 15, weight: .medium))
+                        .accessibilityHidden(true)
+                    Text(seconds(result.timeMs)).monospacedDigit()
+                        .accessibilityLabel("Total tid \(seconds(result.timeMs))")
+                    if result.players > 1 {
+                        Text("·").accessibilityHidden(true)
+                        Text("Plats \(result.rank) av \(result.players)")
+                    }
+                }
+                .font(.gameLabel(15)).fixedSize(horizontal: false, vertical: true)
+            }.frame(maxWidth: .infinity, alignment: .leading)
+            if won {
+                Owl(mood: "cheer").frame(width: 96, height: 96)
+            } else {
+                GameIcon.trophy.art(96)
+            }
+        }
+        .padding(.leading, Space.card).padding(.trailing, Space.item).padding(.vertical, Space.row)
+        .feature(source: UnitPoint(x: 0.82, y: 0.5))
+    }
+}
+
+private struct RoundReview: View {
+    let result: Standing
+    @State private var missedOnly = false
+    @Environment(\.accessibilityReduceMotion) private var reduced
+
+    var body: some View {
+        let missed = result.missed
+        VStack(spacing: Space.item) {
+            HStack {
+                Text("Facit").font(.sectionHeading).accessibilityAddTraits(.isHeader)
+                Spacer()
+                if !missed.isEmpty {
+                    Button {
+                        withAnimation(reduced ? nil : .easeInOut(duration: 0.2)) { missedOnly.toggle() }
+                    } label: {
+                        HStack(spacing: 6) {
+                            Image(systemName: missedOnly ? "checkmark" : "line.3.horizontal.decrease")
+                                .font(.system(size: 14, weight: .semibold)).frame(width: 16)
+                            Text("Missade \(missed.count)").font(.gameLabel(16))
+                        }
+                        .foregroundStyle(missedOnly ? Color.white : .accentPlum)
+                        .padding(.horizontal, Space.item).padding(.vertical, Space.compact)
+                        .background(missedOnly ? Color.accentPlum : .selectedTab, in: Capsule())
+                        .frame(minHeight: Layout.target).contentShape(Rectangle())
+                    }
+                    .accessibilityLabel("\(missed.count) missade")
+                    .accessibilityHint(missedOnly ? "Visa hela facit" : "Visa bara missade frågor")
+                    .accessibilityAddTraits(missedOnly ? .isSelected : [])
+                    .accessibilityIdentifier("review-filter")
+                }
+            }
+            ForEach(missedOnly ? missed : Array(result.questions.indices), id: \.self) { i in
+                let entry = result.questions[i]
+                ReviewCard(number: i + 1, entry: entry,
+                           subject: entry.category ?? result.category ?? entry.topic ?? "Blandat",
+                           compare: result.players > 1)
+                    .transition(.opacity)
+            }
+        }
+    }
+}
+
+/// A result always shows the original choice beside the correction. More
+/// context opens in place, keeping the source link outside the disclosure button.
+private struct ReviewCard: View {
+    let number: Int
+    let entry: Standing.Entry
+    let subject: String
+    let compare: Bool
+
+    @Environment(\.accessibilityReduceMotion) private var reduced
+    @State private var expanded = false
+    @State private var press: TopicPress?
+
+    private var hasDetails: Bool { compare || entry.note != nil || entry.sourceURL != nil }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 0) {
+            if hasDetails {
+                Button {
+                    if !reduced { press = TopicPress(subject) }
+                    withAnimation(reduced ? nil : .smooth(duration: 0.24)) { expanded.toggle() }
+                } label: { summary }
+                .buttonStyle(.plain)
+                .accessibilityValue(expanded ? "Detaljer visas" : "Detaljer dolda")
+                .accessibilityHint(expanded ? "Dölj detaljer" : "Visa detaljer")
+                .accessibilityIdentifier("review-question-\(number)")
+                if expanded {
+                    details.transition(.opacity)
+                }
+            } else {
+                summary.accessibilityIdentifier("review-question-\(number)")
+            }
+        }
+        .multilineTextAlignment(.leading)
+        .panel(radius: 22)
+    }
+
+    private var summary: some View {
+        VStack(alignment: .leading, spacing: Space.compact) {
+            HStack(spacing: Space.compact) {
+                CategoryIcon(category: subject, size: 28, press: press)
+                Text("\(number) · \(subject)").font(.gameLabel(15))
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .accessibilityLabel("Fråga \(number), \(subject)")
+                if let time = entry.answerTime {
+                    HStack(spacing: Space.detail) {
+                        Image(systemName: "timer").font(.system(size: 14, weight: .medium))
+                            .accessibilityHidden(true)
+                        Text(time).font(.gameLabel(15)).monospacedDigit()
+                            .accessibilityLabel("Din svarstid \(time)")
+                    }.fixedSize()
+                }
+                if hasDetails {
+                    Image(systemName: "chevron.down")
+                        .font(.system(size: 14, weight: .semibold)).foregroundStyle(Color.accentPlum)
+                        .rotationEffect(.degrees(expanded ? 180 : 0)).accessibilityHidden(true)
+                }
+            }
+            .foregroundStyle(Color.muted)
+            Text(entry.question).font(.questionText(19)).lineSpacing(1)
+                .fixedSize(horizontal: false, vertical: true)
+            if let mistake = entry.mistake {
+                answer(mistake, mark: .wrong)
+            }
+            answer(entry.correctAnswer, mark: .right)
+        }
+        .padding(Space.row)
+        .contentShape(Rectangle())
+        .accessibilityElement(children: .combine)
+    }
+
+    private func answer(_ text: String, mark: Mark) -> some View {
+        HStack(alignment: .top, spacing: Space.compact) {
+            AnswerKey(index: 0, mark: mark, size: 21)
+            Text(text).font(.answerText(17)).foregroundStyle(mark.text)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(mark == .right ? "Rätt svar, \(text)" : entry.yourAnswer == nil ? text : "Du svarade \(text)")
+    }
+
+    private var details: some View {
+        VStack(alignment: .leading, spacing: Space.compact) {
+            Divider()
+            if let note = entry.note {
+                Text(note).font(.gameText(16)).lineSpacing(3)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .accessibilityIdentifier("review-explanation-\(number)")
+            }
+            if compare {
+                Label("\(percent(entry.correctShare)) svarade rätt", systemImage: "person.2.fill")
+                    .font(.gameLabel(15)).foregroundStyle(Color.muted)
+                    .accessibilityIdentifier("review-share-\(number)")
+            }
+            if let url = entry.sourceURL, let source = entry.source {
+                Link(destination: url) {
+                    Label(source.title, systemImage: "arrow.up.right.square")
+                        .font(.gameLabel(15)).underline().foregroundStyle(Color.accentPlum)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .frame(minHeight: Layout.target)
+                }
+            }
+        }
+        .padding(.horizontal, Space.row)
+        .padding(.bottom, entry.sourceURL == nil ? Space.row : Space.compact)
+    }
+}
+
+private struct RoundComparison: View {
+    let result: Standing
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: Space.item) {
+            Text("Så gick det för alla").font(.sectionHeading).accessibilityAddTraits(.isHeader)
+            if let p = result.percentile {
+                Text("Du slog \(Int(p.rounded())) % av de andra spelarna.").font(.gameBody)
+            }
+            HStack(alignment: .bottom, spacing: 5) {
+                let maximum = max(result.distribution.max() ?? 1, 1)
+                ForEach(result.distribution.indices, id: \.self) { i in
+                    let count = result.distribution[i]
+                    let mine = i == result.score
+                    VStack(spacing: Space.compact) {
+                        if count > 0 {
+                            Text("\(count)").font(.gameLabel(13))
+                                .lineLimit(1).minimumScaleFactor(0.65)
+                        }
+                        Capsule().fill(mine ? Color.accentPlum : .sea)
+                            .frame(height: max(4, 76 * CGFloat(count) / CGFloat(maximum)))
+                        Text("\(i)").font(.gameLabel(14))
+                    }
+                    .foregroundStyle(mine ? Color.accentPlum : .muted)
+                    .accessibilityElement(children: .ignore)
+                    .accessibilityLabel("\(i) rätt, \(count) spelare\(mine ? ", ditt resultat" : "")")
+                }
+            }.padding(.top, Space.compact)
+            Text("Antal rätt").font(.gameCaption).foregroundStyle(Color.muted)
+                .frame(maxWidth: .infinity)
+        }.padding(Space.card).panel()
     }
 }
