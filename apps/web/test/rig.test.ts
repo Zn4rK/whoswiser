@@ -1,5 +1,5 @@
 import { afterEach, expect, it, vi } from "vitest";
-import { playOwl } from "../src/ui/owl";
+import { fitRig, playOwl } from "../src/ui/owl";
 import { makeRig, play, readMesh } from "../src/ui/rig";
 
 afterEach(() => {
@@ -54,6 +54,37 @@ it("keeps the poster without requesting geometry when WebGL is unavailable", asy
   const canvas = { getContext: () => null };
   expect(await makeRig("sofa", canvas, () => true)).toBeUndefined();
   expect(fetch).not.toHaveBeenCalled();
+});
+
+it("fits the live buffer to physical pixels without resetting an active or sleeping owl", () => {
+  const density = new EventTarget();
+  const viewport = Object.assign(new EventTarget(), { devicePixelRatio: 2, matchMedia: () => density });
+  let width = 481.4;
+  vi.stubGlobal("window", viewport);
+  vi.stubGlobal("ResizeObserver", undefined);
+  vi.stubGlobal("getComputedStyle", () => ({ width: width + "px" }));
+  const canvas = { width: 512, height: 512 } as HTMLCanvasElement;
+  const draw = vi.fn(), release = vi.fn();
+  const owl = fitRig(canvas, { draw, release }, "owl");
+  expect([canvas.width, canvas.height]).toEqual([963, 963]);
+  owl.draw(.6, "spin");
+  viewport.devicePixelRatio = 3;
+  density.dispatchEvent(new Event("change"));
+  expect(canvas.width).toBe(1024);
+  expect(draw).toHaveBeenLastCalledWith(.6, "spin");
+  owl.draw(1, "sleep");
+  width = 130;
+  viewport.dispatchEvent(new Event("resize"));
+  expect(canvas.width).toBe(512);
+  expect(draw).toHaveBeenLastCalledWith(1, "sleep");
+  draw.mockClear();
+  viewport.dispatchEvent(new Event("resize"));
+  owl.release();
+  width = 300;
+  density.dispatchEvent(new Event("change"));
+  viewport.dispatchEvent(new Event("resize"));
+  expect(draw).not.toHaveBeenCalled();
+  expect(release).toHaveBeenCalledOnce();
 });
 
 function mockFrames() {

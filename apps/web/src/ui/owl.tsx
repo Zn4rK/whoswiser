@@ -7,6 +7,53 @@ export const DisplayVisible = createContext(true);
 
 type Rig = NonNullable<Awaited<ReturnType<typeof makeRig>>>;
 
+const buffers = {
+  owl: { min: 512, max: 1024 },
+  piece: { min: 256, max: 384 },
+  reaction: { min: 144, max: 192 },
+} as const;
+type BufferKind = keyof typeof buffers;
+
+// CSS controls layout. Match its unrotated width in physical pixels, keeping
+// the existing oversampling on small screens and bounding MSAA memory on TVs.
+export function fitRig(canvas: HTMLCanvasElement, rig: Rig, kind: BufferKind): Rig {
+  const { min, max } = buffers[kind];
+  let progress = 0, pose: Pose | undefined, side = 0;
+  let density: MediaQueryList | undefined;
+  function resize() {
+    const width = parseFloat(getComputedStyle(canvas).width) || 0;
+    const next = Math.min(max, Math.max(min, Math.round(width * window.devicePixelRatio)));
+    if (side === next) return;
+    side = next;
+    if (canvas.width !== side) canvas.width = canvas.height = side;
+    // Resizing clears WebGL even when the animation is asleep.
+    rig.draw(progress, pose);
+  }
+  function watchDensity() {
+    density?.removeEventListener?.("change", watchDensity);
+    density = window.matchMedia(`(resolution: ${window.devicePixelRatio}dppx)`);
+    density.addEventListener?.("change", watchDensity);
+    resize();
+  }
+  const observer = typeof ResizeObserver === "undefined" ? undefined : new ResizeObserver(resize);
+  if (observer) observer.observe(canvas);
+  else window.addEventListener("resize", resize);
+  watchDensity();
+  return {
+    draw(t, clip) {
+      progress = t;
+      pose = clip;
+      rig.draw(t, clip);
+    },
+    release() {
+      observer?.disconnect();
+      if (!observer) window.removeEventListener("resize", resize);
+      density?.removeEventListener?.("change", watchDensity);
+      rig.release();
+    },
+  };
+}
+
 export function useMotionAllowed() {
   const display = useContext(DisplayVisible);
   const [active, setActive] = useState(false);
@@ -31,7 +78,7 @@ export function useMotionAllowed() {
 
 // One mesh per visible canvas. Standby, context loss and reduced motion all
 // restore the poster. A later mount can reuse the same downloaded geometry.
-function useRig(model: Model) {
+function useRig(model: Model, kind: BufferKind) {
   const canvas = useRef<HTMLCanvasElement>(null);
   const allowed = useMotionAllowed();
   const [onScreen, setOnScreen] = useState(false);
@@ -65,9 +112,8 @@ function useRig(model: Model) {
       void makeRig(model, target, live).then(result => {
         if (!result) return;
         if (!live()) { result.release(); return; }
-        current = result;
-        result.draw(0);
-        setRig(result);
+        current = fitRig(target, result, kind);
+        setRig(current);
       }).catch(() => { /* Keep the fallback poster on older receivers. */ });
     };
     target.addEventListener("webglcontextlost", lost);
@@ -78,21 +124,21 @@ function useRig(model: Model) {
       target.removeEventListener("webglcontextrestored", mount);
       stop();
     };
-  }, [model, visible]);
+  }, [model, visible, kind]);
 
-  return { canvas, visible, rig: visible ? rig : undefined };
+  return { canvas, visible, rig: visible ? rig : undefined, size: buffers[kind].min };
 }
 
 export function Piece({ clip, src, delay = 150 }: {
   clip: Exclude<Model, "owl">; src: string; delay?: number;
 }) {
-  const { canvas, rig } = useRig(clip);
+  const { canvas, rig, size } = useRig(clip, "piece");
   useEffect(() => {
     if (rig) return play(rig.draw, [{ duration: 1500, delay }], 7000);
   }, [rig, delay]);
   return <span className={rig ? "piece playing" : "piece"} aria-hidden="true">
     <img src={src} alt="" draggable={false} />
-    <canvas ref={canvas} width={256} height={256} />
+    <canvas ref={canvas} width={size} height={size} />
   </span>;
 }
 
@@ -118,7 +164,7 @@ export function playOwl(draw: Rig["draw"], interactive: boolean) {
 }
 
 export function Owl({ interactive = false, reaction }: { interactive?: boolean; reaction?: Pose }) {
-  const { canvas, visible, rig } = useRig("owl");
+  const { canvas, visible, rig, size } = useRig("owl", reaction && reaction !== "cheer" ? "reaction" : "owl");
   const spin = useRef<(() => void) | null>(null);
   useEffect(() => {
     if (!rig) return;
@@ -130,7 +176,6 @@ export function Owl({ interactive = false, reaction }: { interactive?: boolean; 
       owl.stop();
     };
   }, [rig, reaction, interactive]);
-  const size = reaction && reaction !== "cheer" ? 144 : 512;
   return <span className={rig ? "owl playing" : "owl"} data-visible={visible} data-reaction={reaction}>
     <img src={still} alt="" draggable={false} />
     <canvas ref={canvas} width={size} height={size} aria-hidden="true" />
