@@ -121,8 +121,10 @@ that expose [Samsung AppCommon](https://developer.samsung.com/smarttv/develop/gu
 can also pause their in-app screensaver. A [Cast session's idle timeout](https://developers.google.com/cast/docs/reference/web_receiver/cast.framework.CastReceiverOptions)
 is separate from TV panel protection, which the TV firmware ultimately controls.
 
-During play the TV downloads one silent, 99 KiB moving gradient and loops it
-locally. The questions and QR code stay still. Reduced motion skips the download.
+In the lobby and during play, the Cast receiver and TV page animate the illustrated
+sky and glints independently of the QR code and question cards. These CSS animations
+work even if the receiver cannot play the silent 99 KiB lighting loop. It is fetched
+once per TV session. Reduced motion disables the animation and skips the download.
 The backdrop and screen lock pause when the display is hidden, the game finishes
 or the room is idle for five minutes. Run `node scripts/make-tv-background.mjs`
 with FFmpeg and libx264 to regenerate the checked-in backdrop.
@@ -231,7 +233,7 @@ SOFFQUIZ_IDLE_MS=15000 node scripts/e2e-soffquiz.mjs
 ```
 
 The Soffquiz test checks the app handoff and room entry, decodes the rendered QR code, votes for seven questions,
-reloads one guest and starts another game on the same connections. It measures the median time from a click to the local answer lock and the server verdict in the DOM. It checks scores, facts, traffic,
+reloads one guest and starts another game on the same connections. It measures the median time from a click to the local answer lock and the server verdict in the DOM. It checks cloud motion, QR stability, scores, facts, traffic,
 text fit and mute controls. It cancels a round, checks the category in a mixed game,
 stops Cast mid-question, checks the TV releases its socket and wake lock, and completes
 the quiz on the phones. It also checks departures, rejoining and removal. The script runs two guests, a TV and a Cast receiver in Chrome. It simulates the native

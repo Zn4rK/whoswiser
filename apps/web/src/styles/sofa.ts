@@ -26,6 +26,16 @@ export const sofa = defineGlobalStyles({
     background: "var(--sky) center / cover no-repeat",
     zIndex: "-3"
   },
+  ".sofa-sparks": {
+    position: "fixed",
+    inset: "0",
+    overflow: "hidden",
+    pointerEvents: "none",
+    zIndex: "-1",
+    opacity: "0",
+    transition: "opacity .45s ease"
+  },
+  ".sofa-sparks svg": { position: "absolute", height: "auto" },
   ".sofa.tv .sofa-aurora, .sofa.tv.sofa-lit::after": {
     position: "fixed",
     inset: "0",
@@ -37,6 +47,16 @@ export const sofa = defineGlobalStyles({
     zIndex: "-2"
   },
   "@media (prefers-reduced-motion: no-preference)": {
+    // Keep motion outside the layout tree measured by fitTV. The drift works
+    // even on receivers that cannot play the silent lighting loop.
+    ".sofa.tv::before": {
+      animation: "sofa-sky 12s ease-in-out -5s infinite alternate paused"
+    },
+    ".sofa-sparks svg": {
+      animation: "sofa-spark 6s linear infinite paused"
+    },
+    ".sofa.tv.sofa-lit::before, .sofa-lit .sofa-sparks svg": { animationPlayState: "running" },
+    ".sofa-lit .sofa-sparks": { opacity: "1" },
     ".sofa.tv.sofa-lit:not(.sofa-playing)::after": {
       content: "\"\"",
       background: "radial-gradient(ellipse closest-side, #7941e3, transparent)",

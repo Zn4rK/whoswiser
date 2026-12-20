@@ -81,6 +81,18 @@ export const keyframes = defineKeyframes({
       scale: "1.07"
     }
   },
+  // The sky extends 4% past the viewport on each edge. Leave enough bleed at both ends.
+  "sofa-sky": {
+    from: { transform: "translate3d(-3.5%, .9%, 0) scale(1.08)" },
+    to: { transform: "translate3d(3.5%, -.9%, 0) scale(1.08)" }
+  },
+  "sofa-spark": {
+    "0%": { opacity: "0", transform: "translate3d(-35%, 4vh, 0) rotate(-18deg) scale(.5)" },
+    "28%": { opacity: ".9" },
+    "54%": { transform: "translate3d(30%, -1vh, 0) rotate(6deg) scale(1)" },
+    "70%": { opacity: ".82" },
+    "100%": { opacity: "0", transform: "translate3d(55%, -6vh, 0) rotate(24deg) scale(.48)" }
+  },
   "sofa-drift": {
     from: {
       transform: "translate(-32%, -22%)"

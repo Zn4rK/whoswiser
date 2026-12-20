@@ -60,6 +60,20 @@ function Welcome({ room, cancelled }: { room: RoomView; cancelled: boolean }) {
   </Intro>;
 }
 
+// Glints stay near the edges, clear of the topic and countdown. Keep this layer
+// mounted across questions so a new snapshot never resets the motion.
+const sparks = <div className="sofa-sparks" aria-hidden="true">
+  {[
+    [2, 29, 3.2, 6], [3, 73, 2.4, 8], [22, 9, 2.6, 7], [16, 94, 3.4, 7],
+    [96, 42, 2.9, 7], [96, 83, 3.3, 6], [76, 11, 3.1, 8], [80, 95, 2.6, 6],
+  ].map(([x, y, size, seconds], i) =>
+    <svg key={i} viewBox="0 0 42 46" fill={i % 3 === 0 ? "#ffe282" : "#fffdf2"}
+      style={{ left: x + "%", top: y + "%", width: size + "vmin", animationDuration: seconds + "s", animationDelay: -1.7 * i + "s" }}>
+      <path d="M17 2C20 16 22 19 34 22Q36 23 34 24C22 27 20 30 17 44Q16 46 15 44C12 30 10 27 1 24Q-1 23 1 22C10 19 12 16 15 2Q16 0 17 2Z" />
+      <circle cx="37" cy="8" r="3" fill="white" />
+    </svg>)}
+</div>;
+
 type RoomProps = { root: HTMLElement; mode: "tv" | "play" | "cast"; code?: string };
 type Session = { room: RoomView; cancelled: boolean; deadline: number };
 const noTick = () => {};
@@ -222,6 +236,7 @@ export function Room({ root, mode, code: initial }: RoomProps) {
     answer={choice => connection.current?.send({ type: "answer", game: room.game, index: room.index, choice })} />;
 
   return <>
+    {tv && sparks}
     <main>{content}</main>
     {guest && room?.you && <GuestControls key={room.code + "-" + room.game} view={room} leave={leave} voting={pending?.type === "vote"}
       vote={vote => connection.current?.send({ type: "vote", game: room.game, ...vote })} />}
