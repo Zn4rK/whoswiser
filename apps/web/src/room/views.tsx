@@ -3,7 +3,7 @@ import type { RoomView } from "@whoswiser/shared";
 import { invitationQR } from "./qr";
 import { wordmark } from "../ui/brand";
 import { Owl, Piece } from "../ui/owl";
-import { arrowOutIcon, checkIcon, crossIcon, lockIcon } from "../ui/dom";
+import { arrowOutIcon, checkIcon, crossIcon, lockIcon, bulbIcon } from "../ui/dom";
 import { subjectIcon } from "../ui/subjects";
 import { VoteSummary } from "./ballot";
 import { playTopicIntro, questionPhase, remainingTime } from "./topic-motion";
@@ -67,11 +67,18 @@ export function Board({ room }: { room: RoomView }) {
   const [first, second] = top;
   const rank = (score: number) => room.players.findIndex(p => p.score === score) + 1;
   return <section className="sofa-board">
-    <div className="sofa-finale"><Piece src={trophy} clip="trophy" />Slutresultat</div>
-    <h1>{!first ? "Quizet är slut!" : first.score === second?.score ? "Delad seger!" : first.name + " vinner!"}</h1>
+    <div className="sofa-finale">
+      <Piece src={trophy} clip="trophy" />
+      <div>
+        <p>Slutresultat</p>
+        <h1>{!first ? "Quizet är slut!" : first.score === second?.score ? "Delad seger!" :
+          first === own ? "Du vann!" : first.name + " vinner!"}</h1>
+        {first && <strong>{first.score} av {room.total} rätt</strong>}
+      </div>
+    </div>
     <ol>{top.map(player => <li key={player.name} className={player === own ? "mine" : ""} data-winner={player.score === first?.score} data-place={rank(player.score)}>
       <b>{rank(player.score)}</b>
-      <span>{player.name}</span><strong>{player.score} / {room.total}</strong>
+      <span>{player.name}</span>{player === own && <small>Du</small>}<strong>{player.score} / {room.total}</strong>
     </li>)}</ol>
     {room.players.length > top.length && <p>Av {room.players.length} spelare</p>}
   </section>;
@@ -137,8 +144,8 @@ function Facts({ room, tv }: { room: RoomView; tv: boolean }) {
   const right = room.players.filter(p => p.choice === room.correctChoice).length;
   const share = room.phase === "reveal" ? right + " av " + room.players.length + " svarade rätt" : null;
   return <aside className="sofa-fact">
-    {explanation && <p>{explanation}</p>}
-    <div><strong>{[level, share].filter(Boolean).join(" · ")}</strong>
+    {explanation && <p>{bulbIcon}{explanation}</p>}
+    <div>{level && <strong>{level}</strong>}{share && <span>{share}</span>}
       {!tv && source?.url.startsWith("https://") &&
         <a href={source.url} target="_blank" rel="noopener noreferrer">
           Källa · {source.title} {arrowOutIcon}<span className="sofa-sr-only"> (öppnas i ny flik)</span>
@@ -166,7 +173,7 @@ function Clock({ deadline, duration, onTick }: { deadline: number; duration: num
   }, [deadline, duration, onTick]);
   return <div className={"sofa-timer" + (seconds <= 5 ? " urgent" : "")} role="timer" aria-label={seconds + " sekunder kvar"}>
     <svg viewBox="0 0 40 40" fill="none" strokeWidth="3" aria-hidden="true">
-      <circle cx="20" cy="20" r="18" stroke="#dbe7fd" fill="white" />
+      <circle cx="20" cy="20" r="18" stroke="var(--colors-mist)" fill="white" />
       <circle cx="20" cy="20" r="18" pathLength="100" strokeDasharray="100" stroke="currentColor"
         strokeLinecap="round" transform="rotate(-90 20 20)" ref={ring} />
     </svg>
@@ -281,7 +288,7 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer }: {
       {revealed && <Names room={room} tv={tv} choice={null} />}
       <Facts room={room} tv={tv} />
       {(revealed || tv) && <div className="sofa-guests" aria-label="Poängställning">{room.players.slice(0, 3).map(p =>
-        <span key={p.name}>{p.name} · {p.score}</span>)}</div>}
+        <span key={p.name} data-self={p.name === room.you}>{p.name} · <b key={p.score}>{p.score}</b></span>)}</div>}
     </div>
   </section>;
 }

@@ -2,7 +2,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 import { ANSWER_TIME_MS, TOPIC_INTRO_MS, type RoomView } from "@whoswiser/shared";
 import { questionPhase, remainingTime, topicPlacement } from "../src/room/topic-motion";
-import { Stage } from "../src/room/views";
+import { Board, Stage } from "../src/room/views";
 
 const duration = ANSWER_TIME_MS;
 const room: RoomView = {
@@ -15,6 +15,27 @@ const room: RoomView = {
     serverNow: 0, startsAt: TOPIC_INTRO_MS, timeLimitMs: duration,
   },
 };
+
+describe("Soffquiz scores", () => {
+  function results(scores: number[], you: string | null) {
+    return renderToStaticMarkup(<Board room={{ ...room, phase: "finished", question: null,
+      players: scores.map((score, i) => ({ name: "Player" + i, score })), you }} />);
+  }
+
+  it("uses competition ranks for ties and marks the player's row outside the top five", () => {
+    const html = results([8, 8, 7, 6, 6, 5, 4], "Player6");
+    expect(html).toContain("Delad seger!");
+    expect(html.match(/data-place="\d+"/g)).toEqual([1, 1, 3, 4, 4, 7].map(n => 'data-place="' + n + '"'));
+    expect(html).toContain("Player6</span><small>Du</small>");
+    expect(html).not.toContain("Player5");
+  });
+
+  it("keeps the TV public and handles empty rooms", () => {
+    expect(results([2, 1], "Player0")).toContain("Du vann!");
+    expect(results([2, 1], null)).toContain("Player0 vinner!");
+    expect(results([], null)).toContain("Quizet är slut!");
+  });
+});
 
 function render(remaining: number, patch: Partial<RoomView> = {}, pending: number | null = null) {
   return renderToStaticMarkup(<Stage room={{ ...room, ...patch }} tv={patch.you === null}
