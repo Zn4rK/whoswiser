@@ -102,20 +102,8 @@ struct ResultsView: View {
     private var best: Bool { result != nil && game.progress?.best?.setId == id }
 
     var body: some View {
-        Page(title: daily ? "Dagens utmaning" : "Resultat", badge: best ? "Personbästa" : nil) {
-            if let result {
-                RoundHero(result: result, daily: daily)
-                if daily {
-                    Text("Nästa utmaning släpps vid midnatt svensk tid.")
-                        .font(.gameBody).foregroundStyle(Color.muted)
-                }
-                RoundReview(result: result)
-                if result.players > 1 {
-                    RoundComparison(result: result)
-                }
-                Button { game.path = [] } label: { ActionLabel("Till startsidan", "house.fill", .white) }
-            } else if failed { RetryView { await load() } }
-            else { Label("Hämtar ditt resultat …", systemImage: "trophy").font(.gameBody) }
+        ScrollViewReader { reader in
+            page(reader)
         }
         .safeAreaInset(edge: .bottom, spacing: 0) {
             if let result {
@@ -124,6 +112,24 @@ struct ResultsView: View {
         }
         .task { await load() }
         .task { await game.refreshProgress() }
+    }
+
+    private func page(_ reader: ScrollViewProxy) -> some View {
+        Page(title: daily ? "Dagens utmaning" : "Resultat", badge: best ? "Personbästa" : nil) {
+            if let result {
+                RoundHero(result: result, daily: daily)
+                if daily {
+                    Text("Nästa utmaning släpps vid midnatt svensk tid.")
+                        .font(.gameBody).foregroundStyle(Color.muted)
+                }
+                RoundReview(result: result, reader: reader)
+                if result.players > 1 {
+                    RoundComparison(result: result)
+                }
+                Button { game.path = [] } label: { ActionLabel("Till startsidan", "house.fill", .white) }
+            } else if failed { RetryView { await load() } }
+            else { Label("Hämtar ditt resultat …", systemImage: "trophy").font(.gameBody) }
+        }
     }
 
     private func actions(_ result: Standing) -> some View {
@@ -215,6 +221,7 @@ private struct RoundHero: View {
 
 private struct RoundReview: View {
     let result: Standing
+    let reader: ScrollViewProxy
     @State private var missedOnly = false
     @Environment(\.accessibilityReduceMotion) private var reduced
 
@@ -248,7 +255,7 @@ private struct RoundReview: View {
                 let entry = result.questions[i]
                 ReviewCard(number: i + 1, entry: entry,
                            subject: entry.category ?? result.category ?? entry.topic ?? "Blandat",
-                           compare: result.players > 1)
+                           compare: result.players > 1, reader: reader)
                     .transition(.opacity)
             }
         }
@@ -262,26 +269,29 @@ private struct ReviewCard: View {
     let entry: Standing.Entry
     let subject: String
     let compare: Bool
+    let reader: ScrollViewProxy
 
     @Environment(\.accessibilityReduceMotion) private var reduced
     @State private var expanded = false
     @State private var press: TopicPress?
 
     private var hasDetails: Bool { compare || entry.note != nil || entry.sourceURL != nil }
+    private var detailsID: String { "review-details-\(number)" }
+    private var motion: Animation? { reduced ? nil : .smooth(duration: 0.24) }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
             if hasDetails {
                 Button {
                     if !reduced { press = TopicPress(subject) }
-                    withAnimation(reduced ? nil : .smooth(duration: 0.24)) { expanded.toggle() }
+                    withAnimation(motion) { expanded.toggle() }
                 } label: { summary }
                 .buttonStyle(.plain)
                 .accessibilityValue(expanded ? "Detaljer visas" : "Detaljer dolda")
                 .accessibilityHint(expanded ? "Dölj detaljer" : "Visa detaljer")
                 .accessibilityIdentifier("review-question-\(number)")
                 if expanded {
-                    details.transition(.opacity)
+                    details.id(detailsID).transition(.opacity)
                 }
             } else {
                 summary.accessibilityIdentifier("review-question-\(number)")
@@ -289,6 +299,12 @@ private struct ReviewCard: View {
         }
         .multilineTextAlignment(.leading)
         .panel(radius: 22)
+        .onChange(of: expanded) {
+            // With no fixed anchor, only the space needed for the newly
+            // opened details scrolls into view above the pinned buttons.
+            guard expanded else { return }
+            withAnimation(motion) { reader.scrollTo(detailsID) }
+        }
     }
 
     private var summary: some View {
@@ -355,7 +371,7 @@ private struct ReviewCard: View {
                         .font(.gameLabel(15)).underline().foregroundStyle(Color.accentPlum)
                         .fixedSize(horizontal: false, vertical: true)
                         .frame(minHeight: Layout.target)
-                }
+                }.accessibilityIdentifier("review-source-\(number)")
             }
         }
         .padding(.horizontal, Space.row)

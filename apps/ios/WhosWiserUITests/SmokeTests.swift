@@ -727,6 +727,16 @@ final class PoolReviewTests: XCTestCase {
         XCTAssertTrue(replay.isHittable)
         missed.tap()
         XCTAssertFalse(share.exists)
+        // The second missed card sits just above the bottom buttons on
+        // portrait iPhones. Expanding it should reveal even its last line.
+        let lower = button("review-question-6")
+        lower.tap()
+        let lastLine = peer.questions[5].sourceURL == nil ? "review-share-6" : "review-source-6"
+        let end = app.descendants(matching: .any)[lastLine].firstMatch
+        XCTAssertTrue(end.waitForExistence(timeout: 4))
+        XCTAssertLessThanOrEqual(end.frame.maxY, replay.frame.minY)
+        capture("Blandat nedre frågan")
+        lower.tap()
         filter.tap()
         XCTAssertTrue(first.waitForExistence(timeout: 4))
         app.swipeUp()
