@@ -156,11 +156,14 @@ internal fun Piece(art: Int, clip: Int, stagger: Long, modifier: Modifier) {
     Frames(art, sheet, frame, modifier)
 }
 
+// Scoped to personal screens so a public presentation has its own neutral mascot.
+internal val LocalOwlAccessory = compositionLocalOf<String?> { null }
+
 /** Animate joints in the shared mesh. Costume pieces follow the skull during every gesture. */
 @Composable
 internal fun Owl(
     side: Dp, modifier: Modifier = Modifier, interactive: Boolean = false, reaction: AnswerMark? = null,
-    accessory: String? = null, mood: String? = null,
+    accessory: String? = LocalOwlAccessory.current, mood: String? = null,
 ) {
     val owner = LocalLifecycleOwner.current
     val enabled = ValueAnimator.areAnimatorsEnabled()

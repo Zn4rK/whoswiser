@@ -44,7 +44,7 @@ def write_rig(path, scene, bones, accessories):
             triangles.extend(tuple(offset+i for i in t.vertices) for t in mesh.loop_triangles)
             obj.to_mesh_clear()
         ends.append(len(triangles)*3)
-    assert len(vertices)<65535 and len(bones)<=24 and ends[0]<ends[1]<ends[2]
+    assert len(vertices)<65535 and len(bones)==16 and scene.frame_end==252 and ends[0]<ends[1]<ends[2]
     # Subtle contact shading at seams. Accessories must not cast permanent shadows.
     tree = BVHTree.FromPolygons([v[5] for v in vertices],triangles[:ends[0]//3],all_triangles=True)
     rays = []

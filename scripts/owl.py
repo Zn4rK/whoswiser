@@ -229,7 +229,7 @@ softbox('Bounce',(-2,-3,-3),84,3.8,(1,.64,.41))
 
 # These are children of the skull, including when the owl turns its back.
 if options.rig:
-    hat = group("Quiz crown",head,(.04,-.15,.88))
+    hat = group("Quiz crown",head,(.04,-.15,.79))
     hat.rotation_euler.y = radians(7)
     brass = mat("Polished rims", "FFA216", gloss=.26)
     gem = mat("Ruby", "EE3364", gloss=.16)

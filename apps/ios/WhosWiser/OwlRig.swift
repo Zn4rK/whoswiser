@@ -158,7 +158,12 @@ private struct OwlRig: UIViewRepresentable {
     static func dismantleUIView(_ uiView: OwlCanvas, coordinator: ()) { uiView.stop() }
 }
 
+extension EnvironmentValues {
+    @Entry var owlAccessory: String? = nil
+}
+
 struct Owl: View {
+    @Environment(\.owlAccessory) private var selectedAccessory
     var interactive = false
     var reaction: Mark?
     var accessory: String?
@@ -175,7 +180,7 @@ struct Owl: View {
     }
 
     var body: some View {
-        let artwork = OwlRig(performance: Performance(clip: clip, tap: tap, hat: accessory,
+        let artwork = OwlRig(performance: Performance(clip: clip, tap: tap, hat: accessory ?? selectedAccessory,
             interactive: interactive, active: phase == .active, reduced: reduced))
             .aspectRatio(1, contentMode: .fit).contentShape(Rectangle())
         Group {

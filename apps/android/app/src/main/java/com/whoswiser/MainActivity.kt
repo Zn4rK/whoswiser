@@ -201,20 +201,22 @@ private fun Quiz(game: Game) {
                         else -> Space.section
                     }),
                 ) {
-                    when (page) {
-                        Screen.Welcome -> Welcome(game)
-                        Screen.Home -> Unit // Fixed navigation is outside the scrolling content.
-                        is Screen.Account -> DuelSignIn(game, page.destination)
-                        Screen.Join -> Join(game)
-                        is Screen.Challenge -> Challenge(game, page.invite)
-                        is Screen.Match -> Match(game, page.duel)
-                        is Screen.Browse -> Browse(game, page)
-                        is Screen.Ready -> Ready(game, page.ticket)
-                        is Screen.Play -> Play(game, page, points, receipt)
-                        is Screen.Result -> Results(game, page.result)
-                        is Screen.PlayerProfile -> Profile(game, page.profile)
-                        is Screen.Host -> Host(game, page, cast, points, receipt) { presenting = true }
-                        Screen.Friends, is Screen.Chat -> Unit
+                    CompositionLocalProvider(LocalOwlAccessory provides game.accessory) {
+                        when (page) {
+                            Screen.Welcome -> Welcome(game)
+                            Screen.Home -> Unit // Fixed navigation is outside the scrolling content.
+                            is Screen.Account -> DuelSignIn(game, page.destination)
+                            Screen.Join -> Join(game)
+                            is Screen.Challenge -> Challenge(game, page.invite)
+                            is Screen.Match -> Match(game, page.duel)
+                            is Screen.Browse -> Browse(game, page)
+                            is Screen.Ready -> Ready(game, page.ticket)
+                            is Screen.Play -> Play(game, page, points, receipt)
+                            is Screen.Result -> Results(game, page.result)
+                            is Screen.PlayerProfile -> Profile(game, page.profile)
+                            is Screen.Host -> Host(game, page, cast, points, receipt) { presenting = true }
+                            Screen.Friends, is Screen.Chat -> Unit
+                        }
                     }
                     Spacer(Modifier.height(Space.tight))
                 }

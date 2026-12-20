@@ -321,6 +321,7 @@ struct WhosWiserApp: App {
                     CategoryPreview(title: selection.title, cancel: game.cancelSelection)
                 }
             }
+            .environment(\.owlAccessory, game.accessory)
             .externalTelevision()
             .environment(game)
             .font(.gameBody)
