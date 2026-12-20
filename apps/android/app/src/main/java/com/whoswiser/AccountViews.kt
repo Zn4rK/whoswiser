@@ -100,7 +100,7 @@ internal fun ProfileAccount(game: Game) {
             if (!game.retryLogin) {
                 HorizontalDivider(color = Edge)
                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceEvenly) {
-                    TextButton(onClick = { confirm = "logout" }, enabled = !game.busy) { Text("Logga ut") }
+                    if (!guest) TextButton(onClick = { confirm = "logout" }, enabled = !game.busy) { Text("Logga ut") }
                     TextButton(onClick = { confirm = "delete" }, enabled = !game.busy) {
                         Text(if (guest) "Radera profil" else "Radera konto", color = Color(0xFF942134))
                     }
@@ -117,7 +117,6 @@ internal fun ProfileAccount(game: Game) {
             title = { Title(if (delete) "Radera $label?" else "Logga ut?", 24) },
             text = { Copy(when {
                 delete -> "Din profil och dina sparade resultat försvinner permanent. Det går inte att ångra."
-                guest -> "Du förlorar åtkomsten till gästprofilen och dina resultat. Det går inte att logga in som samma gäst igen."
                 else -> "Du kan logga in igen och fortsätta där du slutade."
             } + if (game.savedGuest) " Du återgår till din tidigare gästprofil." else "") },
             dismissButton = { TextButton(onClick = close) { Text("Avbryt") } },

@@ -67,10 +67,7 @@ final class SmokeTests: XCTestCase {
         let deleteGuest = app.alerts["Radera gästprofil?"]
         XCTAssertTrue(deleteGuest.waitForExistence(timeout: 4))
         deleteGuest.buttons["Avbryt"].tap()
-        button("auth-logout").tap()
-        let logoutGuest = app.alerts["Lämna gästprofilen?"]
-        XCTAssertTrue(logoutGuest.waitForExistence(timeout: 4))
-        logoutGuest.buttons["Avbryt"].tap()
+        XCTAssertFalse(app.buttons["auth-logout"].exists, "A guest cannot recover a signed-out profile")
         button("Tillbaka").tap()
         button("host").tap()
         XCTAssertTrue(app.staticTexts["Samla gänget!"].waitForExistence(timeout: 10))

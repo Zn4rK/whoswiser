@@ -6,7 +6,7 @@ A Swedish quiz with native clients for [Android](apps/android/README.md) (Kotlin
 Jetpack Compose, Android 8+) and [iOS](apps/ios/README.md) (SwiftUI, iOS 17+).
 The apps, [Soffquiz website](https://whoswiser.com/) and TV share one [Cloudflare Worker](apps/worker/README.md).
 
-- **Duell** pairs two players for six rounds of three questions. Share a link or a five-character invitation code.
+- **Duell** pairs two signed-in players for six rounds of three questions. Share a link or a five-character invitation code. Both players need an [Apple or Google login](apps/worker/README.md#auth).
 - **Mot alla** ranks players on a fixed set of ten questions. Choose a category or play a mixed set.
 - **Soffquiz** puts the questions on the TV. Guests scan a QR code and answer in their phone browser without an account or app.
 
@@ -19,7 +19,9 @@ The apps, [Soffquiz website](https://whoswiser.com/) and TV share one [Cloudflar
 Duell, Mot alla and player profiles are native app features. The [web project](apps/web/README.md)
 uses React, TypeScript and Panda CSS 2.0 for Soffquiz, the TV receiver and a small invitation
 page that opens the native app. The native apps create and manage rooms, and the website
-provides guest controls and a display. Use native build 0.3.0 or later when hosting.
+provides guest controls and a display. Use native build 0.5.0 or later for accounts.
+Players can start as guests in Soffquiz and Mot alla, then save their current profile
+from the app. Account deletion is available in Profile and [on the web](https://whoswiser.com/account/delete).
 
 The custom vector lettering in `brand/wordmark.svg` is the source for every client. To refresh
 the shared iOS and Android resource, run
@@ -27,7 +29,7 @@ the shared iOS and Android resource, run
 The original owl, illustrated sky and three game mode icons live in `brand/`.
 The native projects include PNG icons directly. For the web, export each icon with
 `cwebp -q 91 brand/sofa.png -o brand/sofa.webp` and repeat for `duel` and `trophy`.
-Android uses the bundled Nunito font, iOS uses the system rounded font and the web
+The native apps use bundled Nunito with a shared spacing scale and the web
 uses a Latin subset of Nunito for headings. The license is in [brand/OFL.txt](brand/OFL.txt).
 Regenerate the subset with FontTools after replacing the source font.
 
@@ -130,11 +132,12 @@ See [room traffic and cost](apps/worker/README.md#soffquiz-traffic-and-cost).
 ```sh
 npm run build
 cd apps/worker
-npx wrangler secret put AUTH_SECRET   # once; signs the guest tokens
+npx wrangler secret put AUTH_SECRET   # first install only, keep stable across deploys
 npx wrangler secret put ADMIN_TOKEN   # optional, enables review endpoints
 npx wrangler deploy --keep-vars        # API and Soffquiz on the same origin
 ```
 
+Configure [Apple and Google](apps/worker/README.md#auth) to enable sign-in and duels.
 Cloudflare serves the static site at `whoswiser.com` and `www.whoswiser.com`.
 Durable Objects store game state in SQLite. Set the custom domains in
 `apps/worker/wrangler.jsonc` to your own domains for a separate installation.

@@ -29,7 +29,9 @@ CAST_APP_ID =
 
 ## Utseende och rörelse
 
-`Design.swift` innehåller gemensamma mått för vyer och komponenter. `Space` använder 20 punkter för sidmarginal, paneler och avsnitt, 16 för rader, 12 mellan element och 8 för täta grupper. `Layout` styr rundning, spaltbredd och tryckytor. Både värdvyn och helskärmsläget använder `RoomQR` med en vit friyta på minst fyra moduler och ett helt antal skärmpixlar per modul.
+`Design.swift` innehåller gemensamma mått för vyer och komponenter. `Space` använder 24 punkter för sidmarginal och avsnitt, 20 för paneler, 16 för rader, 12 mellan element, 8 för täta grupper och 4 för detaljer. `Layout` styr rundning, spaltbredd och tryckytor. Både värdvyn och helskärmsläget använder `RoomQR` med en vit friyta på minst fyra moduler och ett helt antal skärmpixlar per modul.
+
+Rubriker, knappar och brödtext använder Nunito från `brand`. Kategorierna har egna SF Symbols. Korta entréer och återkoppling vid tryck följer iOS-inställningen **Minska rörelse**.
 
 Appen använder samma uggla och ämnessymboler som webben. Alla 24 ämnen har egen symbol. Tärningen står för Blandat. I **Soffquiz** visar röstkort, röstresultat och frågor samma symboler som i duell och Mot alla.
 

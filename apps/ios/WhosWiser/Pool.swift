@@ -8,13 +8,17 @@ struct PoolView: View {
 
     var body: some View {
         Page(title: "Mot alla", icon: .trophy) {
-            Text("Vad kan du bäst?").font(.rounded(30, .black))
-            Text("Svara på tio frågor och jämför dig med alla som spelat samma set.").font(.rounded(17, .medium))
-                .foregroundStyle(Color.muted)
+            VStack(alignment: .leading, spacing: Space.compact) {
+                Text("Vad kan du bäst?").font(.pageHeading)
+                Text("Svara på tio frågor och jämför dig med andra som fått samma frågor.")
+                    .font(.gameBody).foregroundStyle(Color.muted)
+            }
             if let pool {
                 shelf(pool.mixed).accessibilityIdentifier("mixed")
-                Text("Välj ett ämne").font(.rounded(22)).padding(.top, 6)
-                ForEach(pool.categories, id: \.category) { shelf($0) }
+                VStack(alignment: .leading, spacing: Space.row) {
+                    Text("Välj ett ämne").font(.sectionHeading)
+                    ForEach(pool.categories, id: \.category) { shelf($0) }
+                }
             } else if failed {
                 RetryView { await load() }
             } else { ProgressView() }
@@ -37,17 +41,17 @@ struct PoolView: View {
         let complete = item.setsPlayed >= item.setsTotal
         return Button { game.startSet(item.category) } label: {
             HStack(spacing: Space.row) {
-                CategoryBadge(category: item.category ?? "")
-                VStack(alignment: .leading, spacing: 3) {
-                    Text(item.category ?? "Blandat").font(.rounded(mixed ? 22 : 18))
+                CategoryBadge(category: item.category ?? "Blandat")
+                VStack(alignment: .leading, spacing: Space.detail) {
+                    Text(item.category ?? "Blandat").font(mixed ? .sectionHeading : .rounded(18)).foregroundStyle(Color.ink)
                     if mixed, let ticket, ticket.answered > 0 {
                         Text("Fortsätt set \(ticket.number) • \(ticket.answered) av \(ticket.questionCount) svar")
                     } else {
                         Text("\(item.setsPlayed) av \(item.setsTotal) set klara")
                     }
-                }.font(.rounded(14, .semibold))
-                Spacer()
-                Image(systemName: complete ? "checkmark" : "chevron.right").font(.rounded(15))
+                }.font(.gameCaption).foregroundStyle(mixed ? Color.ink : .muted)
+                Spacer(minLength: 0)
+                Image(systemName: complete ? "checkmark" : "chevron.right").font(.system(size: 15, weight: .semibold))
             }.multilineTextAlignment(.leading)
                 .foregroundStyle(Color.ink)
                 .padding(mixed ? Space.card : Space.row).panel(mixed ? .sun : .white)
@@ -67,7 +71,7 @@ struct ResultsView: View {
                 VStack(spacing: Space.row) {
                     QuestionCategory(category: result.category ?? "Blandat")
                     Text("Set \(result.number)").font(.rounded(16))
-                    Text("\(result.score) av \(result.questions.count) rätt").font(.rounded(38, .black)).foregroundStyle(Color.violet)
+                    Text("\(result.score) av \(result.questions.count) rätt").font(.rounded(38, .heavy)).foregroundStyle(Color.violet)
                     Text("Plats \(result.rank) av \(result.players) • \(seconds(result.timeMs))").font(.rounded(19))
                     if let p = result.percentile {
                         Text("Du slog \(Int(p.rounded())) % av de andra spelarna.")
@@ -79,7 +83,7 @@ struct ResultsView: View {
                     Button { game.startSet(result.category) } label: { ActionLabel("Nästa set", "arrow.right", .sun) }
                 }
                 Button { game.path = [.pool] } label: { ActionLabel("Byt ämne", "square.grid.2x2", .white) }
-                Text("Antal rätt i setet").font(.rounded(22)).padding(.top, 8)
+                Text("Antal rätt i setet").font(.sectionHeading)
                 HStack(alignment: .bottom, spacing: 5) {
                     ForEach(result.distribution.indices, id: \.self) { i in
                         VStack {
@@ -89,8 +93,8 @@ struct ResultsView: View {
                             Text("\(i)").font(.rounded(12))
                         }.accessibilityElement(children: .ignore).accessibilityLabel("\(i) rätt, \(result.distribution[i]) spelare")
                     }
-                }.padding(16).panel()
-                Text("Andel som svarade rätt").font(.rounded(22))
+                }.padding(Space.card).panel()
+                Text("Andel som svarade rätt").font(.sectionHeading)
                 ForEach(result.questions.indices, id: \.self) { i in
                     let q = result.questions[i]
                     HStack(alignment: .top) {

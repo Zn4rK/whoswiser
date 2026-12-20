@@ -43,11 +43,11 @@ struct DuelView: View {
     }
 
     private func scoreboard(_ duel: Duel) -> some View {
-        VStack(spacing: 13) {
+        VStack(spacing: Space.row) {
             Text(duel.statusLine).font(.rounded(23)).foregroundStyle(Color.violet)
             HStack {
                 seat(game.player?.name, "Du", .sea)
-                Text(duel.score).font(.rounded(43, .black)).monospacedDigit().pop(on: duel.score)
+                Text(duel.score).font(.rounded(43, .heavy)).monospacedDigit().pop(on: duel.score)
                 seat(duel.opponent, duel.opponent ?? "Vän", .sun)
             }
             if duel.forfeited {
@@ -69,22 +69,22 @@ struct DuelView: View {
     }
 
     private func invitation(_ duel: Duel) -> some View {
-        VStack(spacing: 10) {
-            Text("Bjud in en vän").font(.rounded(20))
+        VStack(spacing: Space.item) {
+            Text("Bjud in en vän").font(.sectionHeading)
             Button {
                 UIPasteboard.general.string = duel.code
                 copied = true
             } label: {
                 HStack {
-                    Text(duel.code).tracking(5).font(.rounded(31, .black)).foregroundStyle(Color.violet)
+                    Text(duel.code).tracking(5).font(.rounded(31, .heavy)).foregroundStyle(Color.violet)
                     Image(systemName: copied ? "checkmark" : "doc.on.doc")
-                }
+                }.frame(minHeight: Layout.target).contentShape(Rectangle())
             }.accessibilityLabel("Kopiera kod \(duel.code)")
             ShareLink(item: Settings.invite(duel.code), message: Text("Spela med mig i \(Settings.title) Använd duellkod \(duel.code).")) {
                 ActionLabel("Dela inbjudan", "square.and.arrow.up", .sun)
             }
             if duel.mine {
-                Text("Du kan börja spela direkt.").font(.rounded(15, .semibold)).padding(.top, 5)
+                Text("Du kan börja spela direkt.").font(.gameCaption).foregroundStyle(Color.muted)
             }
         }.padding(Space.card).panel()
     }
@@ -92,7 +92,7 @@ struct DuelView: View {
     @ViewBuilder private func controls(_ duel: Duel) -> some View {
         switch duel.action {
         case .pick:
-            Text("Välj kategori för rond \(duel.round + 1)").font(.rounded(22))
+            Text("Välj kategori för rond \(duel.round + 1)").font(.sectionHeading)
             ForEach(duel.categoryChoices, id: \.self) { category in
                 Button {
                     game.perform {
@@ -104,16 +104,16 @@ struct DuelView: View {
                         }
                     }
                 } label: {
-                    HStack(spacing: Space.item) {
+                    HStack(spacing: Space.row) {
                         CategoryBadge(category: category)
-                        VStack(alignment: .leading, spacing: 4) {
+                        VStack(alignment: .leading, spacing: Space.detail) {
                             Text(category).font(.rounded(18))
                             if let record = profile?.categories.first(where: { $0.category == category }) {
-                                Text(record.record).font(.rounded(14, .medium)).foregroundStyle(Color.muted)
+                                Text(record.record).font(.gameCaption).foregroundStyle(Color.muted)
                             }
                         }
-                        Spacer()
-                        Image(systemName: "chevron.right").font(.rounded(15))
+                        Spacer(minLength: 0)
+                        Image(systemName: "chevron.right").font(.system(size: 15, weight: .semibold))
                     }.multilineTextAlignment(.leading).padding(Space.row).panel()
                 }.accessibilityIdentifier("duel-category")
             }

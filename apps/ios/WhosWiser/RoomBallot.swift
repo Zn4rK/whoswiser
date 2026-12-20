@@ -39,8 +39,8 @@ struct RoomBallot: View {
                 VStack(alignment: .leading, spacing: Space.row) {
                     Text("Rösta på antal frågor, ämnen eller båda. Flest röster vinner.")
                         .font(.rounded(16, .medium)).foregroundStyle(Color.muted)
-                    Text("Antal frågor").font(.rounded(20))
-                    HStack(spacing: 10) {
+                    Text("Antal frågor").font(.sectionHeading).padding(.top, Space.compact)
+                    HStack(spacing: Space.item) {
                         ForEach(voting.counts, id: \.self) { value in
                             let active = !custom && value == count
                             Button {
@@ -57,14 +57,14 @@ struct RoomBallot: View {
                     }
                     customAmount
                     HStack {
-                        Text("Välj upp till tre ämnen").font(.rounded(19))
+                        Text("Välj upp till tre ämnen").font(.rounded(20, .heavy))
                         Spacer()
                         Text("\(selected.count)/3").font(.rounded(15)).foregroundStyle(Color.violet)
                             .pop(on: selected.count)
                     }
                     Text("Välj Blandat för frågor från alla ämnen.")
                         .font(.rounded(15, .medium)).foregroundStyle(Color.muted)
-                    LazyVGrid(columns: [GridItem(.adaptive(minimum: 142), spacing: 10)], spacing: Space.item) {
+                    LazyVGrid(columns: [GridItem(.adaptive(minimum: 142), spacing: Space.item)], spacing: Space.item) {
                         ForEach(voting.categories, id: \.self) { category in
                             topic(category)
                         }
@@ -72,7 +72,7 @@ struct RoomBallot: View {
                 }.padding(Space.page)
             }
             .scrollDismissesKeyboard(.immediately)
-            .background { Sky(height: 360, veil: 0.54).ignoresSafeArea() }
+            .background { Sky(height: 360, veil: 0.72).ignoresSafeArea() }
             .safeAreaInset(edge: .bottom) {
                 VStack(spacing: Space.compact) {
                     if let error { Text(error).font(.footnote).foregroundStyle(.red) }
@@ -86,7 +86,7 @@ struct RoomBallot: View {
                     }
                     .disabled(!valid || saving || (count == nil && selected.isEmpty && voting.mine == nil))
                     .accessibilityIdentifier("vote-save")
-                }.padding(Space.page).background(.regularMaterial)
+                }.padding(.horizontal, Space.page).padding(.vertical, Space.row).background(.regularMaterial)
             }
             .foregroundStyle(Color.ink)
             .buttonStyle(Press())
@@ -123,7 +123,7 @@ struct RoomBallot: View {
                     typing = custom
                 } label: {
                     Label("Eget antal", systemImage: custom ? "checkmark.circle.fill" : "plus.circle")
-                        .foregroundStyle(Color.violet).font(.rounded(16))
+                        .foregroundStyle(Color.violet).font(.rounded(16)).frame(minHeight: Layout.target)
                 }.accessibilityIdentifier("vote-custom")
                 Spacer()
                 if custom {
@@ -154,22 +154,26 @@ struct RoomBallot: View {
                 if selected.count < 3 { selected.append(category) }
             }
         } label: {
-            HStack(spacing: 9) {
-                CategoryBadge(category: category, size: 35)
-                    .overlay(alignment: .bottomTrailing) {
-                        if active {
-                            Image(systemName: "checkmark.circle.fill").font(.rounded(16))
-                                .foregroundStyle(Color.ink, Color.white)
-                                .background(.white, in: Circle()).offset(x: 4, y: 3)
-                                .accessibilityHidden(true)
-                        }
+            VStack(alignment: .leading, spacing: Space.compact) {
+                HStack {
+                    CategoryBadge(category: category, size: 36).pop(on: active)
+                    Spacer()
+                    if active {
+                        Image(systemName: "checkmark.circle.fill").font(.system(size: 20))
+                            .foregroundStyle(Color.violet, Color.white).accessibilityHidden(true)
                     }
-                    .pop(on: active)
-                Text(category).font(.rounded(15)).lineLimit(3).minimumScaleFactor(0.78)
+                }
+                Text(category).font(.rounded(16)).lineLimit(2, reservesSpace: true).minimumScaleFactor(0.8)
                     .multilineTextAlignment(.leading)
                     .frame(maxWidth: .infinity, alignment: .leading)
             }
-            .padding(.horizontal, 10).frame(minHeight: 65).panel(active ? .sea : .white, radius: 17)
+            .padding(Space.row).panel(active ? .mist : .white, radius: Layout.buttonRadius)
+            .overlay {
+                if active {
+                    RoundedRectangle(cornerRadius: Layout.buttonRadius, style: .continuous)
+                        .strokeBorder(Color.violet, lineWidth: 1.5)
+                }
+            }
         }
         .accessibilityLabel(category)
         .disabled(disabled).opacity(disabled ? 0.48 : 1)

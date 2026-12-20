@@ -40,9 +40,12 @@ extension Game {
         registration = nil
         failedRestore = false
         if signedIn, case .account(let intent) = path.last {
-            path = []
+            // Replace the sign-in screen in one navigation update. An intermediate
+            // pop to Home can swallow a fast response while UIKit is animating.
             switch intent {
-            case .start: try await startDuel()
+            case .start:
+                do { try await startDuel() }
+                catch { path = []; throw error }
             case .join, .existing:
                 requestDuel(intent)
                 pendingCode = ""
@@ -176,9 +179,10 @@ struct ProviderChoices: View {
                     GoogleButton { game.authenticate(.google) }
                 }
                 if !providers.any {
-                    Text("Inloggning med Apple och Google är inte tillgänglig än.")
+                    Text("Inloggning är inte tillgänglig just nu.")
                         .font(.rounded(15, .medium)).foregroundStyle(Color.muted)
                         .multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
                 }
             } else if failed {
                 Button { revision += 1 } label: {
@@ -210,22 +214,24 @@ struct AccountPanel: View {
     var body: some View {
         VStack(alignment: .leading, spacing: Space.row) {
             if let provider {
-                Label("Ditt konto", systemImage: "checkmark.seal.fill").font(.rounded(21))
-                Text("Inloggad med \(provider.title)").font(.rounded(16, .medium))
+                Label("Ditt konto", systemImage: "checkmark.seal").font(.sectionHeading)
+                Text("Inloggad med \(provider.title)").font(.gameBody).foregroundStyle(Color.muted)
             } else {
                 Label("Spara din profil", systemImage: "person.crop.circle.badge.plus")
-                    .font(.rounded(21))
-                Text("Som gäst spelar du på den här enheten. Koppla profilen för att ta med poäng och dueller till nästa mobil.")
-                    .font(.rounded(16, .medium)).foregroundStyle(Color.muted)
+                    .font(.sectionHeading)
+                Text("Logga in för att spela dueller och behålla dina poäng när du byter mobil.")
+                    .font(.gameBody).foregroundStyle(Color.muted)
                 ProviderChoices()
             }
             Divider()
-            Button { logout = true } label: {
-                Label(provider == nil ? "Lämna gästprofilen" : "Logga ut", systemImage: "rectangle.portrait.and.arrow.right")
-                    .font(.rounded(16)).foregroundStyle(Color.violet)
-                    .frame(maxWidth: .infinity, minHeight: Layout.target, alignment: .leading)
+            if provider != nil {
+                Button { logout = true } label: {
+                    Label("Logga ut", systemImage: "rectangle.portrait.and.arrow.right")
+                        .font(.rounded(16)).foregroundStyle(Color.violet)
+                        .frame(maxWidth: .infinity, minHeight: Layout.target, alignment: .leading)
+                }
+                .accessibilityIdentifier("auth-logout")
             }
-            .accessibilityIdentifier("auth-logout")
             Button(role: .destructive) { deleting = true } label: {
                 Label(deleteLabel, systemImage: "trash")
                     .font(.rounded(16)).foregroundStyle(Color(rgb: 0xA12243))
@@ -234,13 +240,11 @@ struct AccountPanel: View {
             .accessibilityIdentifier("auth-delete")
         }
         .padding(Space.card).panel()
-        .alert(provider == nil ? "Lämna gästprofilen?" : "Logga ut?", isPresented: $logout) {
+        .alert("Logga ut?", isPresented: $logout) {
             Button("Avbryt", role: .cancel) {}
-            Button(provider == nil ? "Lämna" : "Logga ut", role: .destructive) { game.endSession(delete: false) }
+            Button("Logga ut", role: .destructive) { game.endSession(delete: false) }
         } message: {
-            Text(provider == nil
-                ? "Du kommer inte åt den här profilen igen. Spara den först om du vill behålla dina resultat."
-                : "Du kan logga in igen med samma konto.")
+            Text("Du kan logga in igen med samma konto.")
         }
         .alert(deleteLabel + "?", isPresented: $deleting) {
             Button("Avbryt", role: .cancel) {}
@@ -258,10 +262,10 @@ struct DuelGate: View {
     var body: some View {
         Page(title: "Duell", icon: .duel) {
             VStack(spacing: Space.row) {
-                GameIcon.duel.art(100)
-                Text("Dueller kräver konto").font(.rounded(25, .black))
-                Text("Spara din spelare för att utmana vänner och fortsätta dueller på en annan enhet.")
-                    .font(.rounded(17, .medium)).foregroundStyle(Color.muted)
+                GameIcon.duel.art(88).arrive()
+                Text("Dueller kräver konto").font(.rounded(25, .heavy))
+                Text("Logga in för att utmana vänner och fortsätta spela på en annan enhet.")
+                    .font(.gameBody).foregroundStyle(Color.muted)
                 if case .join(let code) = intent, !code.isEmpty {
                     Text("Din duellkod är \(code)").font(.rounded(17)).foregroundStyle(Color.violet)
                 }

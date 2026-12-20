@@ -149,7 +149,7 @@ struct HostView: View {
                     } else if room.phase == .finished {
                         HStack(spacing: Space.compact) {
                             GameIcon.trophy.art(54)
-                            Text("Slutresultat").font(.rounded(31, .black))
+                            Text("Slutresultat").font(.pageHeading)
                         }
                         Button { returnToLobby(room, action: .rematch) } label: { ActionLabel("Spela igen", "arrow.clockwise", .sun) }
                             .accessibilityIdentifier("room-rematch")
@@ -177,14 +177,14 @@ struct HostView: View {
     private func controls(_ room: Room) -> some View {
         VStack(spacing: Space.item) {
             HStack {
-                Text("Rum \(room.code)").font(.rounded(19, .black)).lineLimit(1).minimumScaleFactor(0.75).textSelection(.enabled)
+                Text("Rum \(room.code)").font(.rounded(19, .heavy)).lineLimit(1).minimumScaleFactor(0.75).textSelection(.enabled)
                     .accessibilityValue(socket == nil ? "Frånkopplad" : "Ansluten")
                     .accessibilityIdentifier("room-code")
                 Spacer(minLength: 0)
                 if room.phase == .question || room.phase == .reveal {
                     Button { requestCancel(room) } label: {
                         Text("Avbryt quiz").font(.rounded(15)).lineLimit(1).minimumScaleFactor(0.8)
-                            .padding(.horizontal, 10).frame(height: Layout.target).panel(.white, radius: 16, edge: 2)
+                            .padding(.horizontal, 10).frame(height: Layout.target).panel(.white, radius: 16)
                     }
                     .accessibilityIdentifier("room-cancel")
                     .disabled(game.busy || pendingIndex != nil)
@@ -197,7 +197,7 @@ struct HostView: View {
                 if room.phase != .lobby {
                     Button { presenting = true } label: {
                         Image(systemName: "arrow.up.left.and.arrow.down.right").font(.rounded(17))
-                            .frame(width: Layout.target, height: Layout.target).panel(.white, radius: 16, edge: 2)
+                            .frame(width: Layout.target, height: Layout.target).panel(.white, radius: 16)
                     }.accessibilityLabel("Visa i helskärm").accessibilityIdentifier("present-room")
                 }
             }
@@ -205,14 +205,15 @@ struct HostView: View {
             if room.phase == .lobby {
                 VStack(spacing: Space.item) {
                     HStack {
-                        VStack(alignment: .leading, spacing: 5) {
+                        VStack(alignment: .leading, spacing: Space.detail) {
                             Text("Jag spelar också").font(.rounded(18))
                             if let name = room.you {
                                 Button { showName = true } label: {
-                                    HStack(spacing: 6) {
+                                    HStack(spacing: Space.compact) {
                                         Text(name).lineLimit(1).minimumScaleFactor(0.82)
                                         Label("Byt namn", systemImage: "pencil").foregroundStyle(Color.violet)
-                                    }.font(.rounded(15, .bold)).padding(.vertical, 3)
+                                    }.font(.gameCaption).frame(minWidth: Layout.target, minHeight: Layout.target)
+                                        .contentShape(Rectangle())
                                 }.accessibilityIdentifier("room-edit-name")
                             } else {
                                 Text("Du leder bara quizet").font(.rounded(14, .medium)).foregroundStyle(Color.muted)
@@ -230,11 +231,11 @@ struct HostView: View {
                     }
                     Button { presenting = true } label: {
                         Label("Visa i helskärm", systemImage: "arrow.up.left.and.arrow.down.right")
-                            .font(.rounded(17)).frame(maxWidth: .infinity).padding(.vertical, 11)
-                            .foregroundStyle(Color.violet).panel(.mist, radius: 16, edge: 3)
+                            .font(.rounded(17)).frame(maxWidth: .infinity, minHeight: 52)
+                            .foregroundStyle(Color.violet).panel(.mist, radius: Layout.buttonRadius)
                     }.accessibilityIdentifier("present-room")
                     DisclosureGroup(isExpanded: $showInstructions) {
-                        VStack(alignment: .leading, spacing: 9) {
+                        VStack(alignment: .leading, spacing: Space.compact) {
                             Text("1. Anslut telefonen och en tv med AirPlay till samma wifi.")
                             Text("2. Öppna Kontrollcenter. Tryck på Skärmdubblering och välj din tv.")
                             Text("3. Välj Visa i helskärm här och vrid telefonen på sidan.")
@@ -242,11 +243,11 @@ struct HostView: View {
                         }.font(.rounded(15, .medium)).padding(.top, 8)
                     } label: {
                         Label("Spegla med AirPlay eller HDMI", systemImage: "rectangle.on.rectangle")
-                            .font(.rounded(15, .bold))
+                            .font(.gameCaption).frame(minHeight: Layout.target)
                     }
                     if room.you != nil {
                         Text("När du speglar ser alla din skärm och dina tryck.")
-                            .font(.rounded(13, .medium)).foregroundStyle(Color.muted)
+                            .font(.rounded(14, .medium)).foregroundStyle(Color.muted)
                     }
                     if Settings.isLoopback {
                         Text("Lokal testserver. Andra enheter behöver en delad serveradress.").font(.footnote)
@@ -265,7 +266,7 @@ struct HostView: View {
             Button(action: cast.stop) {
                 Label(cast.state == .stopping ? "Stoppar cast …" : "Stoppa cast", systemImage: "stop.circle.fill")
                     .font(.rounded(17)).frame(maxWidth: .infinity, minHeight: Layout.target)
-                    .panel(.coral, radius: 16, edge: 3)
+                    .panel(.coral, radius: 16)
             }.accessibilityIdentifier("cast-stop")
             Button {
                 cast.error = nil
@@ -273,7 +274,7 @@ struct HostView: View {
             } label: {
                 Image(systemName: castSound ? "speaker.wave.2.fill" : "speaker.slash.fill")
                     .font(.rounded(18)).frame(width: 48, height: 44)
-                    .panel(.mist, radius: 16, edge: 3)
+                    .panel(.mist, radius: 16)
             }
             .accessibilityLabel(castSound ? "Stäng av tv-ljud" : "Slå på tv-ljud")
             .accessibilityIdentifier("cast-sound")
@@ -282,11 +283,11 @@ struct HostView: View {
 
     private func lobby(_ room: Room) -> some View {
         ViewThatFits(in: .horizontal) {
-            HStack(spacing: Space.section) {
+            HStack(spacing: Space.card) {
                 invitation(room).frame(minWidth: 128, idealWidth: 128, maxWidth: .infinity, alignment: .leading)
                 if let qr { RoomQR(image: qr, code: room.code, side: 156) }
             }
-            VStack(spacing: Space.row) {
+            VStack(spacing: Space.card) {
                 invitation(room, centered: true)
                 if let qr { RoomQR(image: qr, code: room.code, side: 180) }
             }.frame(maxWidth: .infinity)
@@ -297,8 +298,8 @@ struct HostView: View {
 
     private func invitation(_ room: Room, centered: Bool = false) -> some View {
         VStack(alignment: centered ? .center : .leading, spacing: Space.compact) {
-            Text("Samla gänget!").font(.rounded(22, .black))
-            Text("Skanna koden för att gå med och rösta.").font(.rounded(15, .medium))
+            Text("Samla gänget!").font(.sectionHeading)
+            Text("Skanna koden för att gå med och rösta.").font(.gameCaption)
             ShareLink(item: Settings.guest(room.code)) {
                 Label("Dela länk", systemImage: "square.and.arrow.up").font(.rounded(15))
                     .padding(.horizontal, Space.item).padding(.vertical, Space.compact)
@@ -311,18 +312,20 @@ struct HostView: View {
     }
 
     private func ballotSummary(_ room: Room, _ voting: Room.Voting) -> some View {
-        HStack(spacing: 10) {
-            VStack(alignment: .leading, spacing: 5) {
+        HStack(spacing: Space.item) {
+            VStack(alignment: .leading, spacing: Space.compact) {
                 Text("\(room.questionCount) • \(voting.voters) har röstat")
                     .font(.rounded(17)).accessibilityIdentifier("room-voting-result")
-                Text(voting.summaryWithIcons).font(.rounded(15, .semibold)).foregroundStyle(Color.muted)
-                    .accessibilityLabel(voting.summary)
+                HStack(spacing: Space.compact) {
+                    CategoryGlyph(category: voting.leaders.first?.category ?? "Blandat", size: 16)
+                    Text(voting.summary).font(.gameCaption).foregroundStyle(Color.muted)
+                }
             }
             Spacer(minLength: 0)
             if room.you != nil {
                 Button { showVote = true } label: {
                     Text(voting.mine == nil ? "Rösta" : "Ändra").font(.rounded(16))
-                        .padding(.horizontal, Space.row).frame(height: Layout.target).panel(.lagoon, radius: 16, edge: 3)
+                        .padding(.horizontal, Space.row).frame(height: Layout.target).panel(.lagoon, radius: 16)
                 }.fixedSize().accessibilityIdentifier("room-vote")
             }
         }.padding(Space.card).panel()
@@ -337,7 +340,7 @@ struct HostView: View {
             if room.phase == .reveal { RoomFact(room: room) }
         }
         if room.phase != .finished {
-            Text("Spelare • \(room.players.count)").font(.rounded(22))
+            Text("Spelare • \(room.players.count)").font(.sectionHeading)
         }
         ForEach(room.players.indices, id: \.self) { i in
             let guest = room.players[i]
@@ -375,19 +378,19 @@ struct HostView: View {
                         }
                     }
                 }
-            }.font(.rounded(18)).padding(12).panel()
+            }.font(.rounded(18)).padding(Space.row).panel()
         }
         if room.players.isEmpty { Text("Väntar på första spelaren …").foregroundStyle(Color.muted) }
     }
 
     private func prompt(_ room: Room, _ question: Question) -> some View {
-        VStack(alignment: .leading, spacing: 13) {
+        VStack(alignment: .leading, spacing: Space.row) {
             HStack {
                 Text("Fråga \(room.index + 1) av \(room.total)").accessibilityIdentifier("room-progress")
                 Spacer()
                 Label("\(room.answered) av \(room.players.count) svar", systemImage: "person.2.fill").pop(on: room.answered)
             }.font(.rounded(16)).foregroundStyle(Color.violet)
-            Text(question.question).font(.rounded(question.question.count > 85 ? 21 : 24))
+            Text(question.question).font(.rounded(question.question.count > 85 ? 21 : 24, .heavy))
             if room.phase == .question {
                 TimelineView(.periodic(from: .now, by: 0.1)) { _ in
                     let duration = ContinuousClock.now.duration(to: deadline).components
@@ -437,7 +440,7 @@ struct HostView: View {
             HStack(alignment: names.isEmpty ? .center : .top, spacing: Space.item) {
                 AnswerKey(index: index, mark: correct ? "checkmark" : wrong ? "xmark" : nil, size: 32)
                 VStack(alignment: .leading, spacing: 4) {
-                    Text(title).font(.rounded(18, .bold))
+                    Text(title).font(.rounded(18, .semibold))
                     if !names.isEmpty {
                         Text(names.joined(separator: " · ")).font(.rounded(15, .semibold))
                             .foregroundStyle(color == .white ? Color.violet : .ink)
@@ -447,7 +450,7 @@ struct HostView: View {
                 .fixedSize(horizontal: false, vertical: true)
                 Spacer(minLength: 0)
                 if mine { Image(systemName: "person.fill").accessibilityLabel("Ditt svar") }
-            }.padding(12).panel(color, radius: 19)
+            }.padding(Space.row).panel(color, radius: Layout.buttonRadius)
         }
         .disabled(room.you == nil || room.phase != .question || room.choice != nil || pick != nil)
         .accessibilityIdentifier("room-answer-\(index)")
@@ -457,7 +460,8 @@ struct HostView: View {
     @ViewBuilder private func feedback(_ room: Room) -> some View {
         if needsRetry {
             Button(action: retry) {
-                Label("Skicka igen", systemImage: "arrow.clockwise").padding(9).panel(.sun, radius: 14)
+                Label("Skicka igen", systemImage: "arrow.clockwise")
+                    .padding(.horizontal, Space.item).frame(minHeight: Layout.target).panel(.sun, radius: 14)
             }
         } else if let correct = room.yourAnswerCorrect,
                   room.phase == .reveal || (!captured && !presenting) {
@@ -778,11 +782,12 @@ private struct RoomNameForm: View {
     }
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 14) {
+        VStack(alignment: .leading, spacing: Space.row) {
             HStack {
-                Text("Ditt namn i rummet").font(.rounded(22))
+                Text("Ditt namn i rummet").font(.sectionHeading)
                 Spacer()
-                Button("Avbryt") { dismiss() }.font(.rounded(16, .bold)).foregroundStyle(Color.violet)
+                Button { dismiss() } label: { Text("Avbryt").frame(minHeight: Layout.target) }
+                    .font(.rounded(16, .bold)).foregroundStyle(Color.violet)
             }
             HStack {
                 TextField("Ditt namn", text: $name)
@@ -791,6 +796,7 @@ private struct RoomNameForm: View {
                 if !name.isEmpty {
                     Button { name = ""; typing = true } label: {
                         Image(systemName: "xmark.circle.fill").foregroundStyle(Color.muted)
+                            .frame(width: Layout.target, height: Layout.target).contentShape(Rectangle())
                     }.accessibilityLabel("Rensa namn").accessibilityIdentifier("room-name-clear")
                 }
             }.field()
@@ -800,7 +806,7 @@ private struct RoomNameForm: View {
                 .disabled(validation != nil).accessibilityIdentifier("room-name-save")
         }
         .padding(Space.page).foregroundStyle(Color.ink).buttonStyle(Press())
-        .presentationBackground(Color.paper).presentationDetents([.height(280), .large])
+        .presentationBackground(Color.paper).presentationDetents([.height(340), .large])
         .presentationDragIndicator(.visible)
         .disabled(saving).interactiveDismissDisabled(saving)
         .onChange(of: name) { error = nil }
@@ -830,7 +836,7 @@ struct RoomFact: View {
     let room: Room
     var body: some View {
         if room.details != nil || room.phase == .reveal {
-            VStack(alignment: .leading, spacing: 7) {
+            VStack(alignment: .leading, spacing: Space.item) {
                 HStack {
                     Image(systemName: "lightbulb.fill").foregroundStyle(Color.sun).accessibilityHidden(true)
                     if let level = room.details?.level {
@@ -850,11 +856,11 @@ struct RoomFact: View {
                 if let source = room.details?.source, let url = URL(string: source.url), url.scheme == "https" {
                     Link(destination: url) {
                         Label(source.title, systemImage: "link").font(.rounded(15, .bold)).underline()
-                            .foregroundStyle(Color.violet).padding(.vertical, 4)
+                            .foregroundStyle(Color.violet).frame(minHeight: Layout.target)
                     }.accessibilityIdentifier("room-source")
                 }
             }.foregroundStyle(Color.ink).frame(maxWidth: .infinity, alignment: .leading)
-                .padding(Space.row).panel(.white, radius: 19)
+                .padding(Space.card).panel().arrive()
         }
     }
 }

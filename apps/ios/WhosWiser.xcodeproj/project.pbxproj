@@ -22,6 +22,8 @@
 		52194543FEC52EED1BC77944 /* google.png in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269284 /* google.png */; };
 		52194543FEC52EED1BC77945 /* google_sans.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269285 /* google_sans.ttf */; };
 		52194543FEC52EED1BC77946 /* google_ofl.txt in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269286 /* google_ofl.txt */; };
+		52194543FEC52EED1BC77947 /* nunito.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269287 /* nunito.ttf */; };
+		52194543FEC52EED1BC77948 /* OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269288 /* OFL.txt */; };
 		078AA334396C391403BD9111 /* wordmark.png in Resources */ = {isa = PBXBuildFile; fileRef = BD311993528EF739A233CA00 /* wordmark.png */; };
 		70CB7F82DE1975C90BCA7DF6 /* Home.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D3892D14D351BFAF58397FB /* Home.swift */; };
 		785E6C2574060F1788A2C29C /* API.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2AE6414D83CC5378CCA09F0 /* API.swift */; };
@@ -69,6 +71,8 @@
 		8EDF4873850F476F56269284 /* google.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = google.png; path = ../../brand/google.png; sourceTree = "<group>"; };
 		8EDF4873850F476F56269285 /* google_sans.ttf */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file; name = google_sans.ttf; path = ../../brand/google_sans.ttf; sourceTree = "<group>"; };
 		8EDF4873850F476F56269286 /* google_ofl.txt */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = google_ofl.txt; path = ../../brand/google_ofl.txt; sourceTree = "<group>"; };
+		8EDF4873850F476F56269287 /* nunito.ttf */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file; name = nunito.ttf; path = ../../brand/nunito.ttf; sourceTree = "<group>"; };
+		8EDF4873850F476F56269288 /* OFL.txt */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = OFL.txt; path = ../../brand/OFL.txt; sourceTree = "<group>"; };
 		BD311993528EF739A233CA00 /* wordmark.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = wordmark.png; path = ../../brand/wordmark.png; sourceTree = "<group>"; };
 		B368283C7F682FB8524BCA07 /* Design.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Design.swift; sourceTree = "<group>"; };
 		BB0DE66B784B4B04EAED7C5D /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -123,6 +127,8 @@
 				8EDF4873850F476F56269284 /* google.png */,
 				8EDF4873850F476F56269285 /* google_sans.ttf */,
 				8EDF4873850F476F56269286 /* google_ofl.txt */,
+				8EDF4873850F476F56269287 /* nunito.ttf */,
+				8EDF4873850F476F56269288 /* OFL.txt */,
 				BD311993528EF739A233CA00 /* wordmark.png */,
 				2C0CA3A1AAA14C60DA01499F /* Config.xcconfig */,
 				C3067274C1DE7604B424D18D /* WhosWiserUITests */,
@@ -267,6 +273,8 @@
 				52194543FEC52EED1BC77944 /* google.png in Resources */,
 				52194543FEC52EED1BC77945 /* google_sans.ttf in Resources */,
 				52194543FEC52EED1BC77946 /* google_ofl.txt in Resources */,
+				52194543FEC52EED1BC77947 /* nunito.ttf in Resources */,
+				52194543FEC52EED1BC77948 /* OFL.txt in Resources */,
 				078AA334396C391403BD9111 /* wordmark.png in Resources */,
 				8EA935C4D1CAB1B3834A74B6 /* Assets.xcassets in Resources */,
 			);

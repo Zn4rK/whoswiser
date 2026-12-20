@@ -10,8 +10,8 @@ struct ProfileView: View {
             if let profile {
                 HStack(spacing: Space.row) {
                     Avatar(name: profile.name, color: .sun, size: 66)
-                    VStack(alignment: .leading, spacing: 6) {
-                        Text(profile.name).font(.rounded(27, .black))
+                    VStack(alignment: .leading, spacing: Space.detail) {
+                        Text(profile.name).font(.rounded(27, .heavy)).lineLimit(2).minimumScaleFactor(0.75)
                         Text("\(profile.correct) rätt av \(profile.answered) svar").font(.rounded(17, .semibold))
                     }.foregroundStyle(Color.ink)
                     Spacer()
@@ -27,21 +27,22 @@ struct ProfileView: View {
                     Button { game.startSet(weakest) } label: { ActionLabel("Öva på \(weakest)", "arrow.right", .sun) }
                 }
                 if profile.answered == 0 {
-                    Text("Spela din första omgång så ser du vilka ämnen du är bäst på.").foregroundStyle(Color.muted)
+                    Text("Spela din första omgång så ser du vilka ämnen du är bäst på.")
+                        .font(.gameBody).foregroundStyle(Color.muted)
                 } else {
-                    HStack {
+                    HStack(spacing: Space.row) {
                         tally("Norden", profile.scopes.local)
                         tally("Övriga världen", profile.scopes.global)
                     }
                 }
-                Text("Din nivå per ämne").font(.rounded(22))
+                Text("Din nivå per ämne").font(.sectionHeading)
                 ForEach(profile.categories, id: \.category) { item in
                     Button { game.startSet(item.category) } label: {
-                        HStack(spacing: Space.item) {
+                        HStack(spacing: Space.row) {
                             CategoryBadge(category: item.category)
-                            VStack(alignment: .leading, spacing: 6) {
+                            VStack(alignment: .leading, spacing: Space.compact) {
                                 Text(item.category).font(.rounded(17))
-                                Text(item.record).font(.rounded(14, .medium))
+                                Text(item.record).font(.gameCaption).foregroundStyle(Color.muted)
                                 if item.answered > 0 {
                                     ProgressView(value: item.skill)
                                     Text("Nivå \(item.level) av 10 • \(seconds(item.avgMs)) i snitt").font(.rounded(14, .bold))
@@ -50,8 +51,8 @@ struct ProfileView: View {
                                     }
                                 }
                             }.multilineTextAlignment(.leading)
-                            Spacer()
-                            Image(systemName: "chevron.right").font(.rounded(14))
+                            Spacer(minLength: 0)
+                            Image(systemName: "chevron.right").font(.system(size: 15, weight: .semibold))
                         }.padding(Space.row).panel()
                     }
                 }
@@ -61,10 +62,10 @@ struct ProfileView: View {
     }
 
     private func tally(_ label: String, _ item: Profile.Tally) -> some View {
-        VStack(spacing: 6) {
-            Text(label).font(.rounded(15))
+        VStack(spacing: Space.detail) {
+            Text(label).font(.gameCaption).lineLimit(1).minimumScaleFactor(0.82)
             Text("\(item.correct)/\(item.answered)").font(.rounded(23))
-        }.frame(maxWidth: .infinity).padding(12).panel()
+        }.frame(maxWidth: .infinity).padding(Space.row).panel()
     }
 
     private func load() async {
