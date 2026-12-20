@@ -7,6 +7,10 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		A179AA57A581491E8001C004 /* TelevisionSounds.swift in Sources */ = {isa = PBXBuildFile; fileRef = A179AA57A581491E8001AB04 /* TelevisionSounds.swift */; };
+		A179AA57A581491E8001C001 /* ExternalDisplay.swift in Sources */ = {isa = PBXBuildFile; fileRef = A179AA57A581491E8001AB01 /* ExternalDisplay.swift */; };
+		A179AA57A581491E8001C002 /* ExternalBoard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A179AA57A581491E8001AB02 /* ExternalBoard.swift */; };
+		A179AA57A581491E8001C003 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 297145B483D9B8326A6061F9 /* Models.swift */; };
 		0D91AE252F69FDFA2829FE0F /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 297145B483D9B8326A6061F9 /* Models.swift */; };
 		106EF714CA2013BFF345ADC8 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEAAD8421997B67F3DAD9974 /* App.swift */; };
 		CAA870AA711AA01111111032 /* Chat.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAA870AA711AA01111111031 /* Chat.swift */; };
@@ -78,6 +82,9 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		A179AA57A581491E8001AB04 /* TelevisionSounds.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TelevisionSounds.swift; sourceTree = "<group>"; };
+		A179AA57A581491E8001AB01 /* ExternalDisplay.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ExternalDisplay.swift; sourceTree = "<group>"; };
+		A179AA57A581491E8001AB02 /* ExternalBoard.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ExternalBoard.swift; sourceTree = "<group>"; };
 		18BBC18D8EBBCFC6369464E1 /* WhosWiser.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WhosWiser.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		2863E70EC79F2AF02C1EA0E0 /* Cast.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Cast.swift; sourceTree = "<group>"; };
 		297145B483D9B8326A6061F9 /* Models.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
@@ -212,6 +219,9 @@
 				57F0F477FB4E25A4521831AF /* Pool.swift */,
 				8D2BF86D1B3955D065C140F4 /* Profile.swift */,
 				AA3312869213F05448F31999 /* SofaScreen.swift */,
+				A179AA57A581491E8001AB01 /* ExternalDisplay.swift */,
+				A179AA57A581491E8001AB02 /* ExternalBoard.swift */,
+				A179AA57A581491E8001AB04 /* TelevisionSounds.swift */,
 				CC4412869213F05448F31213 /* RoomBallot.swift */,
 				DE3492869213F05448F31881 /* TV.swift */,
 				BB0DE66B784B4B04EAED7C5D /* Info.plist */,
@@ -391,6 +401,9 @@
 				974C5ABCC5D39ADE19E88ABD /* Pool.swift in Sources */,
 				D4C813542434524225178DAC /* Profile.swift in Sources */,
 				C6F648CD8044892F2AF391CC /* SofaScreen.swift in Sources */,
+				A179AA57A581491E8001C001 /* ExternalDisplay.swift in Sources */,
+				A179AA57A581491E8001C002 /* ExternalBoard.swift in Sources */,
+				A179AA57A581491E8001C004 /* TelevisionSounds.swift in Sources */,
 				B3F648CD8044892F2AF39B9B /* RoomBallot.swift in Sources */,
 				47F648CD8044892F2AF391EB /* TV.swift in Sources */,
 			);
@@ -403,6 +416,7 @@
 				C06AB00A1010101010101022 /* CategoryArtwork.swift in Sources */,
 				C06AB00A1010101010101052 /* TopicMotion.swift in Sources */,
 				C067CC791155668AFACE7752 /* RoomRecovery.swift in Sources */,
+				A179AA57A581491E8001C003 /* Models.swift in Sources */,
 				C06AB00A1010101010101072 /* Typography.swift in Sources */,
 				C06AB00A1010101010101031 /* CategoryArtworkTests.swift in Sources */,
 				C06AB00A1010101010101061 /* TopicMotionTests.swift in Sources */,
@@ -433,7 +447,7 @@
 			buildSettings = {
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 22;
+				CURRENT_PROJECT_VERSION = 23;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -441,7 +455,7 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.6.8;
+				MARKETING_VERSION = 0.6.9;
 				PRODUCT_BUNDLE_IDENTIFIER = com.whoswiser.app.uitests;
 				SDKROOT = iphoneos;
 				SWIFT_VERSION = 5.0;
@@ -458,7 +472,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 22;
+				CURRENT_PROJECT_VERSION = 23;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = WhosWiser/Info.plist;
@@ -467,7 +481,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.6.8;
+				MARKETING_VERSION = 0.6.9;
 				PRODUCT_BUNDLE_IDENTIFIER = com.whoswiser.app;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -482,7 +496,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 22;
+				CURRENT_PROJECT_VERSION = 23;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = WhosWiser/Info.plist;
@@ -491,7 +505,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.6.8;
+				MARKETING_VERSION = 0.6.9;
 				PRODUCT_BUNDLE_IDENTIFIER = com.whoswiser.app;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -618,7 +632,7 @@
 			buildSettings = {
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 22;
+				CURRENT_PROJECT_VERSION = 23;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -626,7 +640,7 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.6.8;
+				MARKETING_VERSION = 0.6.9;
 				PRODUCT_BUNDLE_IDENTIFIER = com.whoswiser.app.uitests;
 				SDKROOT = iphoneos;
 				SWIFT_VERSION = 5.0;

@@ -193,6 +193,7 @@ final class Game {
 
 @main
 struct WhosWiserApp: App {
+    @UIApplicationDelegateAdaptor(DisplayAppDelegate.self) private var appDelegate
     @State private var game = Game()
     @Environment(\.scenePhase) private var phase
     init() { Cast.configure() }
@@ -249,6 +250,7 @@ struct WhosWiserApp: App {
                     CategoryPreview(title: selection.title, cancel: game.cancelSelection)
                 }
             }
+            .externalTelevision()
             .environment(game)
             .font(.gameBody)
             .foregroundStyle(Color.ink)

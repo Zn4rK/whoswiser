@@ -42,12 +42,31 @@ struct HostView: View {
     @State private var started = false
     @State private var expired = false
     @State private var presenting = false
-    @State private var showInstructions = false
+    @State private var displayOptions = false
+    @State private var channel = TelevisionChannel()
+    @State private var previousIdleSetting: Bool?
+    private let television = Television.shared
+
     @State private var showVote = false
     @State private var showName = false
     @State private var preferredName: String?
     @State private var cancelTarget: Room?
     @State private var removal: Removal?
+
+    private var external: Bool { television.connected && television.channel === channel }
+    private var keepAwake: Bool {
+        phase == .active && room != nil && (presenting || (external && !channel.paused))
+    }
+
+    private func maintainDisplay(_ active: Bool) {
+        if active {
+            if previousIdleSetting == nil { previousIdleSetting = UIApplication.shared.isIdleTimerDisabled }
+            UIApplication.shared.isIdleTimerDisabled = true
+        } else if let previousIdleSetting {
+            UIApplication.shared.isIdleTimerDisabled = previousIdleSetting
+            self.previousIdleSetting = nil
+        }
+    }
 
     private var activeCode: String? {
         guard phase == .active, !failed else { return nil }
@@ -63,7 +82,7 @@ struct HostView: View {
         return pending
     }
 
-    var body: some View {
+    private var phone: some View {
         // Keep the Cast sender and WebSocket independent of toolbar and board layout.
         ZStack {
             host
@@ -101,6 +120,7 @@ struct HostView: View {
         } message: { target in
             Text("\(target.name) lämnar rummet och försvinner från poänglistan.")
         }
+        .sheet(isPresented: $displayOptions) { televisionOptions }
         .sheet(isPresented: $showVote) {
             if let room, let voting = room.voting {
                 RoomBallot(code: room.code, gameNumber: room.gameNumber, voting: voting) { updated in
@@ -116,53 +136,74 @@ struct HostView: View {
             }
         }
         .onChange(of: room?.you) { if room?.you == nil { showVote = false } }
-        .task(id: room?.code) {
-            guard !Settings.castID.isEmpty else { return }
-            if let room { cast.attach(code: room.code, sound: castSound) }
-            else { cast.detach() }
-        }
-        .onChange(of: castSound) {
-            if let room { cast.update(code: room.code, sound: castSound) }
-        }
-        .onDisappear {
-            pauseConnection()
-            if !Settings.castID.isEmpty { cast.detach() }
-        }
-        .onChange(of: phase) {
-            if phase != .active { pauseConnection() }
-        }
-        .task(id: phase == .active && !failed) {
-            if phase == .active && room == nil && !failed { await load() }
-        }
-        .task(id: activeCode) {
-            guard let code = activeCode else { return }
-            await watch(code)
-        }
-        .task(id: deliverable) {
-            guard let move = deliverable else { return }
-            await send(move)
-        }
-        .task(id: activeCode != nil && room?.phase == .question ? clock : nil) {
-            guard activeCode != nil, let clock, room?.phase == .question else { return }
-            if clock.start > .now { try? await Task.sleep(until: clock.start, clock: .continuous) }
-            guard !Task.isCancelled, self.clock == clock else { return }
-            started = true
-            try? await Task.sleep(until: clock.deadline, clock: .continuous)
-            guard !Task.isCancelled, self.clock == clock else { return }
-            expired = true
-            // Only an open question promises another frame. An idle lobby
-            // or scoreboard must not produce heartbeat traffic.
-            try? await Task.sleep(for: .seconds(2))
-            if !Task.isCancelled, self.clock == clock, room?.phase == .question {
-                socket?.cancel(with: .goingAway, reason: nil)
+    }
+
+    var body: some View {
+        phone
+            .task(id: room?.code) {
+                guard !Settings.castID.isEmpty else { return }
+                if let room { cast.attach(code: room.code, sound: castSound) }
+                else { cast.detach() }
             }
-        }
-        .task(id: room?.phase) {
-            if room?.phase != .lobby {
-                showVote = false
-                showName = false
+            .onChange(of: castSound) {
+                if let room { cast.update(code: room.code, sound: castSound) }
             }
-        }
+            .onAppear {
+                channel.active = phase == .active
+                channel.reconnecting = reconnecting
+                television.show(channel)
+                if let room { channel.publish(room, qr: qr, clock: clock) }
+            }
+            .onChange(of: external) {
+                if external {
+                    presenting = false
+                    displayOptions = false
+                }
+            }
+            .onChange(of: reconnecting) { channel.reconnecting = reconnecting }
+            .onChange(of: keepAwake, initial: true) { maintainDisplay(keepAwake) }
+            .onDisappear {
+                television.end(channel)
+                maintainDisplay(false)
+                pauseConnection()
+                if !Settings.castID.isEmpty { cast.detach() }
+            }
+            .onChange(of: phase) {
+                channel.active = phase == .active
+                if phase != .active { pauseConnection() }
+            }
+            .task(id: phase == .active && !failed) {
+                if phase == .active && room == nil && !failed { await load() }
+            }
+            .task(id: activeCode) {
+                guard let code = activeCode else { return }
+                await watch(code)
+            }
+            .task(id: deliverable) {
+                guard let move = deliverable else { return }
+                await send(move)
+            }
+            .task(id: activeCode != nil && room?.phase == .question ? clock : nil) {
+                guard activeCode != nil, let clock, room?.phase == .question else { return }
+                if clock.start > .now { try? await Task.sleep(until: clock.start, clock: .continuous) }
+                guard !Task.isCancelled, self.clock == clock else { return }
+                started = true
+                try? await Task.sleep(until: clock.deadline, clock: .continuous)
+                guard !Task.isCancelled, self.clock == clock else { return }
+                expired = true
+                // Only an open question promises another frame. An idle lobby
+                // or scoreboard must not produce heartbeat traffic.
+                try? await Task.sleep(for: .seconds(2))
+                if !Task.isCancelled, self.clock == clock, room?.phase == .question {
+                    socket?.cancel(with: .goingAway, reason: nil)
+                }
+            }
+            .task(id: room?.phase) {
+                if room?.phase != .lobby {
+                    showVote = false
+                    showName = false
+                }
+            }
     }
 
     private func canAdvance(_ room: Room) -> Bool {
@@ -256,50 +297,57 @@ struct HostView: View {
                     .accessibilityIdentifier("room-cancel")
                     .disabled(game.busy || advancing)
                 }
-                if !Settings.castID.isEmpty {
+                if !Settings.castID.isEmpty && !external {
                     CastButton()
                         .frame(width: Layout.target, height: Layout.target)
                         .disabled(cast.state == .stopping)
                 }
                 if room.phase != .lobby {
-                    Button { presenting = true } label: {
-                        Image(systemName: "arrow.up.left.and.arrow.down.right").font(.system(size: 17, weight: .medium))
-                            .frame(width: Layout.target, height: Layout.target).panel(.white, radius: 16)
-                    }.accessibilityLabel("Visa i helskärm").accessibilityIdentifier("present-room")
+                    if external {
+                        Button { displayOptions = true } label: {
+                            Image(systemName: channel.paused ? "pause.fill" : "airplayvideo")
+                                .font(.system(size: 19, weight: .medium))
+                                .frame(width: Layout.target, height: Layout.target)
+                                .panel(channel.paused ? .lavender : .sea, radius: 16)
+                        }.accessibilityLabel("Tv-visning").accessibilityIdentifier("external-settings")
+                    } else {
+                        fullscreenButton(iconOnly: true)
+                    }
                 }
             }
             if cast.state != .idle { connectedTV }
             if room.phase == .lobby {
                 VStack(alignment: .leading, spacing: Space.compact) {
-                    if !Settings.castID.isEmpty && cast.state == .idle {
+                    if !Settings.castID.isEmpty && !external && cast.state == .idle {
                         Button {
                             cast.error = nil
                             Cast.chooseTV()
                         } label: { ActionLabel("Välj tv med Google Cast", "tv", .lagoon) }
                     }
-                    HStack(spacing: Space.compact) {
-                        Button { presenting = true } label: {
-                            Label("Visa i helskärm", systemImage: "arrow.up.left.and.arrow.down.right")
-                                .font(.gameLabel(17)).frame(maxWidth: .infinity, minHeight: Layout.target)
-                                .foregroundStyle(Color.violet)
-                                .contentShape(Rectangle())
-                        }.accessibilityIdentifier("present-room")
-                        Button { showInstructions.toggle() } label: {
-                            Image(systemName: showInstructions ? "info.circle.fill" : "info.circle")
-                                .font(.system(size: 19, weight: .medium)).foregroundStyle(Color.violet)
-                                .frame(width: Layout.target, height: Layout.target).contentShape(Rectangle())
-                        }
-                        .accessibilityLabel("Spegla med AirPlay eller HDMI")
-                        .accessibilityValue(showInstructions ? "Visas" : "Dold")
-                    }
-                    if showInstructions {
-                        VStack(alignment: .leading, spacing: Space.compact) {
-                            Text("Spegla med AirPlay eller HDMI").font(.gameLabel(16))
-                            Text("1. Anslut telefonen och en tv med AirPlay till samma wifi.")
-                            Text("2. Öppna Kontrollcenter. Tryck på Skärmdubblering och välj din tv.")
-                            Text("3. Välj Visa i helskärm här och vrid telefonen på sidan.")
-                            Text("Du kan också ansluta med en HDMI-adapter. AirPlay kräver en kompatibel tv eller Apple TV.")
-                        }.font(.gameCaption).padding(Space.row).panel()
+                    if external {
+                        Button { displayOptions = true } label: {
+                            HStack(spacing: Space.item) {
+                                Image(systemName: "airplayvideo").font(.title2)
+                                VStack(alignment: .leading, spacing: 2) {
+                                    Text(channel.paused ? "Tv-visningen är pausad" : "Egen vy på tv:n").font(.gameLabel(17))
+                                    Text(channel.paused ? "Tryck för att hantera visningen" : "Spela och styr quizet här")
+                                        .font(.gameText(14))
+                                }
+                                Spacer()
+                                Image(systemName: "chevron.right")
+                            }
+                            .padding(Space.row).foregroundStyle(Color.ink)
+                            .panel(channel.paused ? .lavender : .sea)
+                        }.accessibilityIdentifier("external-settings")
+                    } else {
+                        HStack(spacing: Space.item) {
+                            Button { displayOptions = true } label: {
+                                Label("AirPlay", systemImage: "airplayvideo").font(.gameLabel(17))
+                                    .frame(maxWidth: .infinity, minHeight: Layout.target)
+                                    .panel(.lavender, radius: 16)
+                            }.accessibilityIdentifier("airplay-help")
+                            fullscreenButton(iconOnly: false)
+                        }.foregroundStyle(Color.violet)
                     }
                     HStack {
                         VStack(alignment: .leading, spacing: Space.detail) {
@@ -320,8 +368,8 @@ struct HostView: View {
                         Toggle("Jag spelar också", isOn: Binding(get: { room.you != nil }, set: { participate($0, in: room) }))
                             .labelsHidden().tint(.violet).accessibilityIdentifier("room-participate")
                     }.disabled(game.busy || advancing)
-                    if room.you != nil {
-                        Text("När du speglar ser alla din skärm och dina tryck.")
+                    if captured && !external && room.you != nil {
+                        Text("Hela skärmen delas. Välj Helskärm för att dölja ditt svar.")
                             .font(.gameText(14)).foregroundStyle(Color.muted)
                     }
                     if Settings.isLoopback {
@@ -334,6 +382,65 @@ struct HostView: View {
             }
             if let error = cast.error { Text(error) }
         }
+    }
+
+    private func fullscreenButton(iconOnly: Bool) -> some View {
+        Button { presenting = true } label: {
+            if iconOnly {
+                Image(systemName: "arrow.up.left.and.arrow.down.right").font(.system(size: 17, weight: .medium))
+                    .frame(width: Layout.target, height: Layout.target).panel(.white, radius: 16)
+            } else {
+                Label("Helskärm", systemImage: "arrow.up.left.and.arrow.down.right")
+                    .font(.gameLabel(17)).frame(maxWidth: .infinity, minHeight: Layout.target)
+                    .panel(.white, radius: 16)
+            }
+        }.accessibilityLabel("Visa i helskärm").accessibilityIdentifier("present-room")
+    }
+
+    private var televisionOptions: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: Space.section) {
+                HStack {
+                    Image(systemName: "airplayvideo").font(.title2).foregroundStyle(Color.violet)
+                    Text(external ? "Tv-visning" : "AirPlay").font(.pageHeading)
+                    Spacer()
+                    Button { displayOptions = false } label: {
+                        Image(systemName: "xmark").frame(width: Layout.target, height: Layout.target)
+                            .panel(.white, radius: 22)
+                    }.accessibilityLabel("Stäng").accessibilityIdentifier("airplay-close")
+                }
+                if external {
+                    Text("På tv:n ser ni frågorna och poängen. Alla svar visas när frågan stängs.")
+                    @Bindable var settings = channel
+                    Toggle(isOn: $settings.soundEnabled) {
+                        Label("Tv-ljud", systemImage: channel.soundEnabled ? "speaker.wave.2.fill" : "speaker.slash.fill")
+                            .font(.gameLabel(17))
+                    }.tint(.violet).accessibilityIdentifier("external-sound")
+                    Button {
+                        channel.paused.toggle()
+                        displayOptions = false
+                    } label: {
+                        ActionLabel(channel.paused ? "Visa quizet på tv:n" : "Pausa tv-visningen",
+                                    channel.paused ? "play.fill" : "pause.fill", .sun)
+                    }.accessibilityIdentifier("external-pause")
+                    Text("Quizet fortsätter under pausen. Avsluta AirPlay under Skärmdubblering i Kontrollcenter eller koppla ur kabeln.")
+                        .font(.gameCaption).foregroundStyle(Color.muted)
+                } else {
+                    Text("Visa quizet på tv:n och spela samtidigt på mobilen.").font(.gameLabel(19))
+                    Label("Anslut mobilen och tv:n till samma wifi.", systemImage: "wifi")
+                    Label("Öppna Kontrollcenter, tryck på Skärmdubblering och välj din tv.", systemImage: "rectangle.on.rectangle")
+                    Label("Gå tillbaka hit. När du ser ”Egen vy på tv:n” kan du spela direkt på mobilen.", systemImage: "iphone")
+                    Text("Du kan också ansluta med HDMI. Om tv:n visar mobilens skärm kan du välja Helskärm och vrida mobilen.")
+                        .font(.gameCaption).foregroundStyle(Color.muted)
+                }
+            }
+            .foregroundStyle(Color.ink).font(.gameBody)
+            .frame(maxWidth: Layout.pageLimit, alignment: .leading)
+            .padding(Space.page)
+        }
+        .background(Color.paper.ignoresSafeArea())
+        .presentationDetents([.height(430), .large])
+        .presentationDragIndicator(.visible)
     }
 
     private var connectedTV: some View {
@@ -631,12 +738,14 @@ struct HostView: View {
             value.phase == .lobby || value.phase == .finished { cancelTarget = nil }
         if let target = removal, !target.isValid(in: value) { removal = nil }
         room = value
+        channel.publish(value, qr: qr, clock: clock)
         failed = false
     }
 
     private func expire() {
         UserDefaults.standard.removeObject(forKey: game.roomKey)
         room = nil
+        channel.clear()
         clock = nil
         pauseConnection()
         cancelTarget = nil

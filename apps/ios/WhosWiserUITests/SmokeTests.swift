@@ -1,9 +1,11 @@
 import XCTest
+import CoreImage
 
 /// A full-stack simulator smoke test. Use a disposable local Worker on port 8787.
 final class SmokeTests: XCTestCase {
     @MainActor
     func testGame() async throws {
+        try XCTSkipIf(XCUIScreen.screens.count > 1, "Disconnect the simulator TV to test local full screen")
         continueAfterFailure = false
         XCUIDevice.shared.orientation = .portrait
         let app = XCUIApplication()
@@ -403,5 +405,119 @@ final class SmokeTests: XCTestCase {
         button("option-1").tap()
         _ = button("continue")
         capture("Duellfacit")
+    }
+}
+
+
+/// Attach I/O > External Displays > 1280×720 in Simulator, then run this
+/// case with a local Worker. Each attachment pair comes from one live room.
+final class ExternalDisplayTests: XCTestCase {
+    @MainActor
+    func testTelevisionControls() async throws {
+        continueAfterFailure = false
+        let app = XCUIApplication()
+        app.launchArguments = ["--local-smoke-test"]
+        XCUIDevice.shared.orientation = .portrait
+        app.launch()
+
+        func button(_ id: String) -> XCUIElement {
+            let item = app.buttons[id].firstMatch
+            XCTAssertTrue(item.waitForExistence(timeout: 8), id)
+            return item
+        }
+        func capture(_ name: String) {
+            for (index, screen) in XCUIScreen.screens.enumerated() {
+                let shot = XCTAttachment(screenshot: screen.screenshot())
+                shot.name = (index == 0 ? "Mobil " : "Tv ") + name
+                shot.lifetime = .keepAlways
+                add(shot)
+            }
+        }
+
+        button("play-guest").tap()
+        let field = app.textFields["nickname"]
+        XCTAssertTrue(field.waitForExistence(timeout: 8))
+        field.tap()
+        field.typeText("Mira\n")
+        button("host").tap()
+        let room = app.staticTexts["room-code"].firstMatch
+        XCTAssertTrue(room.waitForExistence(timeout: 8))
+        guard XCUIScreen.screens.count > 1 else {
+            button("airplay-help").tap()
+            XCTAssertTrue(app.staticTexts.matching(NSPredicate(format: "label CONTAINS 'Skärmdubblering'")).firstMatch.waitForExistence(timeout: 4))
+            capture("AirPlay")
+            button("airplay-close").tap()
+            XCTAssertTrue(button("present-room").isEnabled)
+            XCTAssertFalse(app.buttons["external-settings"].exists)
+            return
+        }
+        let settings = button("external-settings")
+        XCTAssertFalse(app.buttons["present-room"].exists)
+        let code = try XCTUnwrap(room.label.split(separator: " ").last)
+        XCTAssertEqual(code.count, 6)
+        let ticket = String(repeating: UUID().uuidString.replacingOccurrences(of: "-", with: "").lowercased(), count: 2)
+        func guest(_ path: String, _ body: [String: Any]) async throws {
+            let url = try XCTUnwrap(URL(string: "http://127.0.0.1:8787/api/rooms/\(code)/\(path)"))
+            var request = URLRequest(url: url)
+            request.httpMethod = "POST"
+            request.httpBody = try JSONSerialization.data(withJSONObject: body)
+            request.setValue(ticket, forHTTPHeaderField: "X-Room-Ticket")
+            request.setValue("application/json", forHTTPHeaderField: "Content-Type")
+            let (_, response) = try await URLSession.shared.data(for: request)
+            XCTAssertEqual((response as? HTTPURLResponse)?.statusCode, 200)
+        }
+        try await guest("join", ["name": "Nils"])
+        try await guest("vote", ["game": 1, "categories": ["Musik"], "count": 1])
+        XCTAssertTrue(app.staticTexts["Nils"].firstMatch.waitForExistence(timeout: 5))
+        let tally = app.staticTexts["room-voting-result"].firstMatch
+        let single = XCTNSPredicateExpectation(predicate: NSPredicate(format: "label BEGINSWITH '1 fråga '"), object: tally)
+        await fulfillment(of: [single], timeout: 5)
+        capture("lobby")
+        let tv = XCUIScreen.screens[1]
+        let image = tv.screenshot().image
+        XCTAssertGreaterThan(image.size.width, image.size.height)
+        let context = CIContext(options: [.useSoftwareRenderer: true])
+        let reader = try XCTUnwrap(CIDetector(ofType: CIDetectorTypeQRCode, context: context))
+        let qr = reader.features(in: CIImage(cgImage: try XCTUnwrap(image.cgImage))).first as? CIQRCodeFeature
+        XCTAssertEqual(qr?.messageString, "http://127.0.0.1:8787/play/\(code)")
+        settings.tap()
+        let sound = app.switches["external-sound"].firstMatch
+        XCTAssertTrue(sound.waitForExistence(timeout: 4))
+        XCTAssertEqual(sound.value as? String, "1")
+        sound.coordinate(withNormalizedOffset: CGVector(dx: 0.9, dy: 0.5)).tap()
+        XCTAssertEqual(sound.value as? String, "0")
+        capture("tv-inställningar")
+        button("external-pause").tap()
+        XCTAssertTrue(app.staticTexts["Tv-visningen är pausad"].firstMatch.waitForExistence(timeout: 4)
+                      || settings.label.contains("pausad"))
+        capture("paus")
+        settings.tap()
+        button("external-pause").tap()
+        XCTAssertEqual(room.label, "Rum \(code)")
+        button("room-next").tap()
+        let answer = button("room-answer-1")
+        XCTAssertTrue(answer.isEnabled)
+        answer.tap()
+        XCTAssertTrue(app.staticTexts["room-verdict"].firstMatch.waitForExistence(timeout: 5))
+        XCTAssertFalse(app.staticTexts["room-correct-count"].firstMatch.exists)
+        capture("privat svar")
+        try await guest("answer", ["game": 1, "index": 0, "choice": 3])
+        XCTAssertTrue(app.staticTexts["room-correct-count"].firstMatch.waitForExistence(timeout: 5))
+        capture("alla svar")
+        button("room-next").tap()
+        let rematch = button("room-rematch")
+        capture("resultat")
+        rematch.tap()
+        XCTAssertTrue(settings.waitForExistence(timeout: 5))
+        XCTAssertEqual(room.label, "Rum \(code)")
+        button("room-next").tap()
+        _ = button("room-answer-3")
+        button("room-cancel").tap()
+        app.alerts["Avbryt quizet?"].buttons["Avbryt quiz"].tap()
+        XCTAssertTrue(settings.waitForExistence(timeout: 5))
+        XCTAssertEqual(room.label, "Rum \(code)")
+        button("Tillbaka").tap()
+        _ = button("host")
+        capture("efter avslut")
     }
 }

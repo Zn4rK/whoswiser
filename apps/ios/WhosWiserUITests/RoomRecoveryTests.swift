@@ -61,3 +61,62 @@ final class RoomRecoveryTests: XCTestCase {
         XCTAssertEqual(RoomRecovery.delay(after: 1_000), .seconds(30))
     }
 }
+
+final class RoomDisplayTests: XCTestCase {
+    // Include private fields and stale data from other phases deliberately.
+    // The display should trust the server phase, even on a late snapshot.
+    private func host(_ phase: Room.Phase) -> Room {
+        Room(code: "ABC234", phase: phase, game: 3, index: 2, total: 7, answered: 1,
+             players: [.init(name: "Alex", score: 2, choice: 1), .init(name: "Mira", score: 1, choice: nil)],
+             question: .init(round: 0, index: 2, total: 7, category: "Musik", topic: "Rock",
+                             question: "Vilket år?", options: ["1990", "1991", "1992", "1993"],
+                             startsAt: 1000, timeLimitMs: 20000, serverNow: 3000),
+             correctChoice: 1, you: "Alex", choice: 1, yourAnswerCorrect: true,
+             details: .init(explanation: "År 1991", source: nil, difficulty: "easy"),
+             voting: .init(categories: ["Musik", "Djur"], counts: [5, 10],
+                           leaders: [.init(category: "Musik", votes: 2)], voters: 3, maxCount: 30,
+                           mine: .init(categories: ["Djur"], count: 7)), serverNow: 3000)
+    }
+
+    func testDisplayNeverIdentifiesTheHostOrShowsTheirBallot() throws {
+        for phase in [Room.Phase.lobby, .question, .reveal, .finished] {
+            let tv = host(phase).publicDisplay
+            XCTAssertNil(tv.you)
+            XCTAssertNil(tv.choice)
+            XCTAssertNil(tv.yourAnswerCorrect)
+            XCTAssertNil(tv.voting?.mine)
+            if phase == .lobby {
+                let tally = try XCTUnwrap(tv.voting)
+                XCTAssertEqual(tally.voters, 3)
+                XCTAssertEqual(tally.summary, "Musik (2)")
+            } else {
+                XCTAssertNil(tv.voting)
+            }
+            XCTAssertEqual(tv.players.map(\.name), ["Alex", "Mira"])
+            XCTAssertEqual(tv.players.map(\.score), [2, 1])
+        }
+    }
+
+    func testDisplayWithholdsAllChoicesAndExplanationUntilReveal() {
+        for phase in [Room.Phase.lobby, .question, .finished] {
+            let phone = host(phase)
+            let tv = phone.publicDisplay
+            XCTAssertTrue(tv.players.allSatisfy { $0.choice == nil })
+            XCTAssertNil(tv.correctChoice)
+            XCTAssertNil(tv.details)
+            XCTAssertEqual(tv.question, phase == .question ? phone.question : nil)
+            XCTAssertEqual(tv.answered, phase == .question ? 1 : 0)
+            XCTAssertEqual(phone.choice, 1)
+            XCTAssertEqual(phone.details?.explanation, "År 1991")
+        }
+    }
+
+    func testRevealIncludesPublicChoicesAndTimeouts() {
+        let tv = host(.reveal).publicDisplay
+        XCTAssertEqual(tv.correctChoice, 1)
+        XCTAssertEqual(tv.names(for: 1), ["Alex"])
+        XCTAssertEqual(tv.names(for: nil), ["Mira"])
+        XCTAssertEqual(tv.numberCorrect, 1)
+        XCTAssertEqual(tv.details?.explanation, "År 1991")
+    }
+}

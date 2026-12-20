@@ -178,6 +178,27 @@ struct Room: Decodable {
     let details: Details?
     let voting: Voting?
     let serverNow: Double
+
+    /// Match the Worker's unauthenticated display view. A playing host receives
+    /// their verdict and explanation early, even after reconnecting mid-question.
+    var publicDisplay: Room {
+        let revealed = phase == .reveal
+        let hasQuestion = phase == .question || revealed
+        let ballot = voting.map {
+            Voting(categories: $0.categories, counts: $0.counts, leaders: $0.leaders,
+                   voters: $0.voters, maxCount: $0.maxCount, mine: nil)
+        }
+        // Scores already include only points from publicly revealed questions.
+        let standings = players.map {
+            Guest(name: $0.name, score: $0.score, choice: revealed ? $0.choice : nil)
+        }
+        return Room(code: code, phase: phase, game: game, index: index, total: total,
+                    answered: hasQuestion ? answered : 0, players: standings,
+                    question: hasQuestion ? question : nil, correctChoice: revealed ? correctChoice : nil,
+                    you: nil, choice: nil, yourAnswerCorrect: nil, details: revealed ? details : nil,
+                    voting: phase == .lobby ? ballot : nil, serverNow: serverNow)
+    }
+
     var myScore: Int { players.first { $0.name == you }?.score ?? 0 }
     var questionCount: String { total == 1 ? "1 fråga" : "\(total) frågor" }
     func advanceTitle(pending: Bool) -> String {

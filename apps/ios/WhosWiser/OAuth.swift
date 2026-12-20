@@ -72,7 +72,7 @@ final class SignInBrowser: NSObject, ASWebAuthenticationPresentationContextProvi
 
     init?(app: UIApplication) {
         let window = app.connectedScenes.compactMap { $0 as? UIWindowScene }
-            .first(where: { $0.activationState == .foregroundActive })?.keyWindow
+            .first(where: { $0.session.role == .windowApplication && $0.activationState == .foregroundActive })?.keyWindow
         guard let window else { return nil }
         self.window = window
     }

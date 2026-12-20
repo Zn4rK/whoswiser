@@ -1,8 +1,8 @@
 import SwiftUI
 
-/// Only the mirrored screen moves. This timeline is independent of the room
+/// Both TV presentations use the same motion. This timeline is independent of the room
 /// and the question clock, so a new snapshot cannot restart it or move the QR.
-private struct MirroredBackdrop: View {
+struct MirroredBackdrop: View {
     @Environment(\.accessibilityReduceMotion) private var reduced
     @Environment(\.scenePhase) private var phase
 
@@ -46,9 +46,7 @@ struct SofaScreen: View {
     let retry: () -> Void
     let close, advance, restart, cancel: () -> Void
     @State private var showAnswers = false
-    @Environment(\.scenePhase) private var scenePhase
     @ScaledMetric(relativeTo: .body) private var textScale: CGFloat = 1
-    @State private var previousIdleSetting: Bool?
 
     var body: some View {
         GeometryReader { geo in
@@ -73,21 +71,7 @@ struct SofaScreen: View {
             .frame(width: geo.size.width, height: geo.size.height)
         }
         .background { MirroredBackdrop() }
-        .onChange(of: scenePhase, initial: true) { _, phase in
-            if phase == .active {
-                if previousIdleSetting == nil { previousIdleSetting = UIApplication.shared.isIdleTimerDisabled }
-                UIApplication.shared.isIdleTimerDisabled = true
-            } else { restoreSleep() }
-        }
-        .onDisappear { restoreSleep() }
         .onChange(of: room.index) { showAnswers = false }
-    }
-
-    private func restoreSleep() {
-        if let previousIdleSetting {
-            UIApplication.shared.isIdleTimerDisabled = previousIdleSetting
-            self.previousIdleSetting = nil
-        }
     }
 
     private func header(_ scale: CGFloat, width: CGFloat) -> some View {
