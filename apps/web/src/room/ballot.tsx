@@ -28,7 +28,11 @@ export function Ballot({ voting, submit, close }: {
   voting: Voting; submit: (vote: RoomVote) => void; close: () => void;
 }) {
   const [selected, setSelected] = useState(() => new Set<string>(voting.mine?.categories));
-  const [count, setCount] = useState(voting.mine?.count?.toString() ?? "");
+  // A number is a preset, a string is a draft in the custom field.
+  const [count, setCount] = useState<number | string>(() => {
+    const saved = voting.mine?.count;
+    return saved && voting.counts.includes(saved) ? saved : saved?.toString() ?? "";
+  });
   const empty = !selected.size && !count;
   const names = [...voting.categories].sort((a, b) =>
     a === MIXED_CATEGORY ? -1 : b === MIXED_CATEGORY ? 1 : a.localeCompare(b, "sv"));
@@ -53,12 +57,17 @@ export function Ballot({ voting, submit, close }: {
     <div className="sofa-vote-body">
       <h3>Hur många frågor?</h3>
       <div className="sofa-counts">
-        {voting.counts.map(n => <button key={n} type="button" aria-pressed={Number(count) === n}
-          onClick={() => setCount(Number(count) === n ? "" : String(n))}>{n}</button>)}
-        <input type="number" min={1} max={voting.maxCount} inputMode="numeric"
-          placeholder="Eget antal" aria-label="Eget antal frågor" value={count} onChange={event => setCount(event.target.value)} />
+        {voting.counts.map(n => <button key={n} type="button" aria-pressed={count === n}
+          onClick={() => setCount(count === n ? "" : n)}>{n}</button>)}
       </div>
-      <h3>Vilka ämnen?</h3>
+      <label className="sofa-custom">Eget antal
+        <input type="number" min={1} max={voting.maxCount} inputMode="numeric"
+          placeholder={"1–" + voting.maxCount} aria-label="Eget antal frågor"
+          value={typeof count === "string" ? count : ""} onChange={event => setCount(event.target.value)} />
+      </label>
+      <h3 className="sofa-subjects">Vilka ämnen?
+        <span aria-live="polite">{selected.has(MIXED_CATEGORY) ? MIXED_CATEGORY : selected.size + " / 3"}</span>
+      </h3>
       <p>Välj Blandat eller upp till tre favoriter.</p>
       <div className="sofa-categories">{names.map(name =>
         <button type="button" key={name} onClick={() => toggle(name)} aria-label={name}

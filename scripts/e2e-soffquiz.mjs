@@ -633,7 +633,13 @@ async function play(browser, client) {
   const vote = async (page, category, count) => {
     await page.getByRole("button", { name: "Rösta på quizet" }).click();
     await page.getByRole("button", { name: category, exact: true }).click();
-    await page.getByLabel("Eget antal frågor").fill(String(count));
+    const field = page.getByLabel("Eget antal frågor");
+    const presets = page.locator(".sofa-counts button");
+    await presets.first().click();
+    assert.equal(await field.inputValue(), "", "Choosing a preset leaves the custom amount blank");
+    assert.equal(await presets.first().getAttribute("aria-pressed"), "true");
+    await field.fill(String(count));
+    assert.equal(await page.locator(".sofa-counts [aria-pressed=true]").count(), 0, "Editing a custom amount clears preset highlights");
     if (page === mira) await shot(page, "vote");
     await page.getByText("Spara min röst").click();
     await page.getByText("Ändra min röst").waitFor();

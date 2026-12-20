@@ -1,5 +1,5 @@
 import { defineGlobalStyles } from "@pandacss/dev";
-import { edge, lip, panels, radius, raised, rays, space, sunshine, typography } from "./theme";
+import { answerFeedback, edge, lip, panels, radius, raised, rays, space, sunshine, typography } from "./theme";
 
 const ink = "var(--colors-ink)";
 const canvas = "var(--colors-canvas)";
@@ -65,7 +65,7 @@ export const landing = defineGlobalStyles({
     fontWeight: "600", fontSize: "25px", color: ink, letterSpacing: ".12em", background: "transparent", outline: "none",
   },
   ".front .join-bar input::placeholder": { fontSize: "21px", fontWeight: "400", color: "var(--colors-muted)", letterSpacing: "0", opacity: "1" },
-  ".front .join-bar:has(input:focus-visible)": { borderColor: accent, outline: `1px solid ${accent}` },
+  ".front .join-bar:focus-within": { borderColor: accent, outline: `1px solid ${accent}` },
   ".front .sun-button, .front .open-app": {
     ...center, background: ink, color: "white", border: edge.tint, borderRadius: "999px", paddingInline: space.card,
     ...typography.action, fontSize: "19px", minHeight: "54px",
@@ -100,7 +100,7 @@ export const landing = defineGlobalStyles({
     rotate: "6deg",
     "@media (prefers-reduced-motion: no-preference)": { animation: "sofa-deal .36s var(--glide)" },
   },
-  ".front .modes": { paddingBlock: `clamp(${space.roomy},3.5vw,52px) clamp(56px,7vw,96px)` },
+  ".front .modes": { paddingBlock: `clamp(${space.roomy},3.5vw,52px) clamp(40px,5vw,72px)` },
   ".front .modes h2": { fontSize: "clamp(30px, 3.2vw, 44px)", marginBottom: space.roomy },
   ".front .mode-list": { display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: space.roomy },
   ".front .mode": {
@@ -124,11 +124,57 @@ export const landing = defineGlobalStyles({
   ".front .mode h3": { fontSize: "clamp(30px,3vw,40px)", margin: `${space.roomy} 0 ${space.tight}` },
   ".front .mode p": { fontSize: "18px", textWrap: "pretty" },
   ".front .guide": {
-    borderTop: edge.divider, paddingBlock: "clamp(50px,7vw,100px)", display: "grid",
-    gridTemplateColumns: "1fr 1.15fr", gap: "7%", alignItems: "center",
+    borderTop: edge.divider, paddingBlock: "clamp(44px,6vw,84px)", display: "grid",
+    gridTemplateColumns: "1fr 1.05fr", gap: "6%", alignItems: "center",
   },
-  ".front .open-app": { marginBlock: `${space.roomy} ${space.inset}` },
-  ".front .guide > div > p": { fontSize: "16px", color: "var(--colors-muted)", maxWidth: "35ch" },
+  ".front .guide h2": { marginBottom: space.block },
+  ".front .guide .open-app": { marginTop: space.roomy },
+  ".front .tv-example": {
+    containerType: "inline-size", width: "100%", maxWidth: "560px", justifySelf: "center", position: "relative",
+  },
+  ".tv-example::before, .tv-example::after": {
+    content: '""', position: "absolute", bottom: "0", height: "11%", width: "3.2%", borderRadius: radius.field,
+    background: ink, transform: "skewX(-32deg)", left: "14%",
+  },
+  ".tv-example::after": { left: "auto", right: "14%", transform: "skewX(32deg)" },
+  ".tv-bezel": {
+    position: "relative", zIndex: "1", background: ink, padding: "2.2% 2.2% 3.2%",
+    borderRadius: "5cqw", marginBottom: "5%", boxShadow: "inset 0 0 0 2px #ffffff42",
+  },
+  ".tv-bezel::after": {
+    content: '""', position: "absolute", bottom: "1.5%", width: "1%", aspectRatio: "1", right: "6%",
+    background: yellow, borderRadius: "50%",
+  },
+  ".tv-sample": {
+    background: "linear-gradient(145deg,#dbc8f7, #fffaf5 53%, #f8c7d0)", padding: "4%", borderRadius: "3cqw",
+    display: "grid", gridTemplateColumns: "1fr 1fr", gap: "2cqw", color: ink, fontSize: "3.6cqw",
+  },
+  ".sample-prompt": {
+    gridColumn: "1 / -1", ...typography.prompt, background: "linear-gradient(125deg,#fff8e1,#ffebb4)",
+    borderRadius: "3cqw", padding: "3cqw", fontSize: "1.19em",
+  },
+  ".sample-prompt span": {
+    display: "flex", alignItems: "center", gap: ".4em", ...typography.label, fontSize: ".8em", marginBottom: ".45em",
+  },
+  ".sample-answer": {
+    display: "flex", alignItems: "center", gap: "2cqw", borderRadius: "2.4cqw", padding: "2cqw",
+    background: "white", minHeight: "14cqw", boxShadow: lip, ...typography.answer,
+  },
+  ".sample-answer :is(b, svg)": {
+    width: "1.6em", height: "1.6em", borderRadius: "50%", display: "grid", placeItems: "center", background: mist,
+  },
+  ".sample-answer small": {
+    display: "block", width: "fit-content", marginTop: ".18em", borderRadius: "1em", padding: ".05em .7em", background: yellow,
+  },
+  ".sample-hit": { ...answerFeedback.right },
+  ".sample-hit svg": { background: "var(--badge)", color: "white", padding: ".2em" },
+  ".sample-hit small": { background: mint },
+  "@media (prefers-reduced-motion: no-preference)": {
+    ".tv-example.shown .sample-answer small": { animation: "sofa-turn .35s .35s var(--spring) backwards" },
+    ".tv-example.shown .sample-hit small": { animationDelay: ".16s" },
+    ".tv-example.shown .sample-hit svg": { animation: "answer-hit .42s .48s ease-out" },
+    ".front details[open] > :is(ul,p)": { animation: "sofa-in .22s var(--glide)" },
+  },
   ".front .guide ol": { margin: "0", listStyle: "none", padding: "0", display: "grid", gap: space.roomy, counterReset: "step" },
   ".front .guide li": { position: "relative", paddingLeft: "72px", counterIncrement: "step" },
   ".front .guide li::before": {
@@ -140,13 +186,14 @@ export const landing = defineGlobalStyles({
   ".front .guide li:last-child::before": { backgroundColor: mint, color: "#075a49" },
   ".front .guide h3": { fontSize: "26px", marginBottom: space.tight },
   ".front .guide li p, .front .faq p": { color: "var(--colors-muted)" },
-  ".front .guide li a": { textDecoration: "underline", color: "var(--splash)", fontWeight: "600" },
+  ".front .guide li a": { whiteSpace: "nowrap", textDecoration: "underline", color: "var(--splash)", fontWeight: "600" },
   ".front .topics": {
     background: mist, textAlign: "center",
     borderRadius: radius.panel, border: edge.light, padding: `clamp(${space.block},4vw,72px) clamp(${space.card},4vw,64px)`,
   },
   ".front .topic-samples": { ...center, gap: `clamp(${space.tight},1.3vw,${space.inset})`, marginBottom: space.block },
   ".front .topic-samples > div": {
+    flexShrink: "0",
     display: "grid", placeItems: "center", width: "clamp(32px,11vw,72px)", aspectRatio: "1",
     "--subject-size": "75%", gridTemplate: "minmax(0,1fr) / minmax(0,1fr)",
     background: "var(--swatch)", borderRadius: "24%", border: edge.tint, transform: "rotate(var(--tilt))",
@@ -201,7 +248,6 @@ export const landing = defineGlobalStyles({
   },
   "@media (hover: hover) and (pointer: fine) and (min-width: 821px)": {
     ".front .guide .open-app": { display: "none" },
-    ".front .guide > div > p": { marginTop: space.section, fontSize: "19px" },
   },
   "@media (max-width: 1030px)": {
     ".front .bound": { width: "92%" },
@@ -230,7 +276,11 @@ export const landing = defineGlobalStyles({
     ".front .how": { marginTop: space.inset, fontSize: "16px" },
     ".front .modes": { paddingTop: space.wide },
     ".front .mode-list, .front .guide": { gridTemplateColumns: "1fr", gap: space.section },
-    ".front .guide": { gap: space.wide },
+    ".front .guide": { gap: space.block },
+    ".front .guide li": { paddingLeft: "56px" },
+    ".front .guide li::before": { width: "40px", height: "40px", fontSize: "22px" },
+    ".front .guide h3": { fontSize: "22px" },
+    ".front .guide li p": { fontSize: "17px" },
     ".front .modes h2": { marginBottom: space.roomy },
     ".front .mode": { padding: space.card },
     ".front .mode .mode-art": { width: "min(32%, 98px)", top: "1%" },

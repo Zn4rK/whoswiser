@@ -1,7 +1,7 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { APP_NAME, CATEGORIES, RoomCodeSchema } from "@whoswiser/shared";
 import { wordmark } from "./ui/brand";
-import { arrowUpIcon, svg } from "./ui/dom";
+import { arrowUpIcon, checkIcon, svg } from "./ui/dom";
 import { subjectIcon } from "./ui/subjects";
 import { arrow, FeatureHeading, ModeArt, phoneIcon, Playroom, tvIcon } from "./ui/playroom";
 
@@ -50,7 +50,7 @@ function Invitation({ code }: { code: string }) {
     </button>
     {feedback && <span role="status">{feedback}</span>}
     <a className="sun-button" href={"whoswiser://join/" + code}>Öppna i appen {arrow}</a>
-    <p>Logga in med Apple eller Google i appen. Du kan också välja <b>Ange duellkod</b> och skriva in koden ovan.</p>
+    <p>Logga in med Apple eller Google i appen. Du kan också välja <b>Duellkod</b> och skriva in koden ovan.</p>
     <a href="/">Till soffquiz</a>
   </>;
 }
@@ -65,11 +65,41 @@ const faq = [
   ["Behöver alla ladda ner appen?", "Bara den som startar och leder ett soffquiz behöver appen för iOS eller Android. Gästerna spelar direkt i webbläsaren utan konto. Duell och Mot alla spelar du i appen."],
   ["När behöver jag ett konto?", "För att spela dueller, lägga till vänner och chatta loggar du in med Apple eller Google i appen. Du kan spela Mot alla och Soffquiz som gäst."],
   ["Hur lägger jag till en vän?", "Välj Vänner i appen. Dela din vänkod med åtta tecken eller skriv in din kompis kod och skicka en vänförfrågan. När ni båda har sagt ja kan ni chatta och utmana varandra på duell."],
-  ["Hur hittar jag rumskoden?", "Välj Soffquiz i appen. Koden med sex tecken syns under QR-koden på värdens mobil och på tv:n. Har du fått fem tecken är det en duellkod. Välj Ange duellkod i appen."],
+  ["Hur hittar jag rumskoden?", "Välj Soffquiz i appen. Koden med sex tecken syns vid QR-koden på värdens mobil och på tv:n. Har du fått fem tecken är det en duellkod. Välj Duellkod i appen."],
   ["Kan vi spela utan Chromecast?", "Ja. Från iPhone kan ni välja Skärmdubblering i Kontrollcenter och ansluta till en AirPlay-tv. Ni kan också öppna tv-vyn i en webbläsare och ange rumskoden eller spela med bara mobilerna."],
   ["Hur väljer vi ämnen och antal frågor?", "Tryck på Rösta på quizet i lobbyn. Välj upp till tre favoriter eller Blandat och önska hur många frågor ni vill spela. Utan röster får ni tio blandade frågor."],
   ["Måste vi skanna koden igen för nästa omgång?", "Nej. När värden väljer Spela igen stannar alla kvar i rummet och ni får rösta på nytt."],
 ] as const;
+
+/** A single local illustration of the reveal, with no room, clock or connection. */
+function TelevisionExample() {
+  const tv = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const screen = tv.current;
+    if (!screen || !("IntersectionObserver" in window)) return;
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry?.isIntersecting) return;
+      screen.classList.add("shown");
+      observer.disconnect();
+    }, { threshold: .55 });
+    observer.observe(screen);
+    return () => observer.disconnect();
+  }, []);
+  return <div ref={tv} className="tv-example" aria-hidden="true">
+    <div className="tv-bezel">
+      <div className="tv-sample">
+        <div className="sample-prompt">
+          <span>{subjectIcon("Fordon och resor")} Under jord</span>
+          Vilken stad fick världens första tunnelbana 1863?
+        </div>
+        <div className="sample-answer sample-hit">{checkIcon}<div>London<small>Alex</small></div></div>
+        <div className="sample-answer"><b>B</b><div>New York</div></div>
+        <div className="sample-answer"><b>C</b><div>Budapest</div></div>
+        <div className="sample-answer"><b>D</b><div>Paris<small>Mira</small></div></div>
+      </div>
+    </div>
+  </div>;
+}
 
 function GameInfo() {
   return <>
@@ -84,16 +114,16 @@ function GameInfo() {
       </div>
     </section>
     <section id="guide" className="guide bound">
-      <div>
+      <div className="guide-copy">
         <h2>Så startar du ett soffquiz</h2>
+        <ol>
+          <li><h3>Välj Soffquiz i appen</h3><p>Öppna appen på iPhone eller Android. Välj om du vill spela själv eller bara leda quizet.</p></li>
+          <li><h3>Visa frågorna på tv:n</h3><p>Anslut via Google Cast eller AirPlay. Ni kan också öppna <a href="/tv">tv-vyn</a> på en större skärm.</p></li>
+          <li><h3>Bjud in och kör!</h3><p>Gästerna skannar QR-koden och röstar i mobilen. Bara du som är värd behöver appen.</p></li>
+        </ol>
         <a className="open-app" href="whoswiser://home">{phoneIcon} Öppna appen {arrow}</a>
-        <p>Öppna appen på din iPhone eller Android. Resten av gänget kan spela i webbläsaren.</p>
       </div>
-      <ol>
-        <li><h3>Välj Soffquiz i appen</h3><p>Ett rum skapas direkt. Du kan vara med och spela eller bara leda quizet.</p></li>
-        <li><h3>Visa frågorna på tv:n</h3><p>Anslut via Google Cast eller AirPlay. Ni kan också öppna <a href="/tv">tv-vyn</a> på en större skärm.</p></li>
-        <li><h3>Bjud in och kör!</h3><p>Låt alla skanna QR-koden och rösta på ämnen och antal frågor. Starta när alla är med.</p></li>
-      </ol>
+      <TelevisionExample/>
     </section>
     <section className="topics bound">
       <div className="topic-samples" aria-hidden="true">
@@ -151,9 +181,9 @@ export function Landing({ invite, invalid, offline, formerHost }: LandingProps) 
       <section className="hero bound" aria-label={APP_NAME}>
         <div className="pitch">
           <h1>Soffquiz för<br/><em>hela gänget!</em></h1>
-          <p>Ange koden på tv:n eller skanna QR‑koden. Du svarar direkt i mobilen.</p>
+          <p>Skriv in rumskoden eller skanna QR‑koden på tv:n. Svara direkt i mobilen.</p>
           <JoinRoom/>
-          <a className="how" href="#guide">{phoneIcon}{formerHost ? "Du startar rum i appen. Så gör du" : "Vill du vara värd? Starta i appen"} {arrow}</a>
+          <a className="how" href="#guide">{phoneIcon}{formerHost ? "Du startar rum i appen. Så gör du" : "Vill du vara värd? Så gör du"} {arrow}</a>
         </div>
         <Playroom interactive />
       </section>

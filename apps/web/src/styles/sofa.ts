@@ -46,7 +46,7 @@ export const sofa = defineGlobalStyles({
     animation: "sofa-drift 16s linear infinite"
   },
   "@media (prefers-reduced-motion: no-preference)": {
-    ".sofa-vote-body [aria-pressed=true] .subject-icon": {
+    ".sofa-poll .subject-icon, .sofa-voted strong svg, .sofa-vote-body [aria-pressed=true] .subject-icon": {
       animation: "sofa-turn .32s var(--spring)"
     },
     ".sofa-stage.show-picks .sofa-picks, .sofa-board li, .sofa .arriving, .sofa dialog[open]": {
@@ -149,7 +149,7 @@ export const sofa = defineGlobalStyles({
     gap: space.tight
   },
   ".sofa-guests:empty": { display: "none" },
-  ".sofa-guests span": {
+  ".sofa-guests > span": {
     ...typography.label,
     fontSize: ".9em",
     fontVariantNumeric: "tabular-nums",
@@ -157,14 +157,19 @@ export const sofa = defineGlobalStyles({
     padding: ".4em .78em",
     whiteSpace: "nowrap",
     overflow: "hidden",
-    maxWidth: "14em",
+    maxWidth: "min(100%, 14em)",
     textOverflow: "ellipsis",
     background: "var(--colors-lilac)"
   },
-  ".sofa-guests span:nth-child(3n+1)": { background: "var(--colors-mint)" },
-  ".sofa-guests span:nth-child(3n+2)": { background: "var(--colors-gold)" },
   ".sofa-guests span[data-self=true]": { color: "white", background: "var(--colors-accent)" },
-  ".sofa-guests span b": { display: "inline-block", fontVariantNumeric: "tabular-nums" },
+  ".sofa-stage .sofa-guests > span": {
+    display: "inline-flex", alignItems: "center", gap: ".55em", padding: ".25em .32em .25em .78em"
+  },
+  ".sofa-guests .score-name": { overflow: "hidden", textOverflow: "ellipsis" },
+  ".sofa-guests span b": {
+    display: "inline-block", fontVariantNumeric: "tabular-nums", flexShrink: "0", minWidth: "1.65em",
+    background: "#ffffffcc", color: "var(--colors-ink)", padding: ".18em .4em", borderRadius: "2em",
+  },
   ".sofa-form": { width: "100%" },
   ".sofa-form label": { ...typography.heading, fontSize: "1.25em" },
   ".sofa-form input": {
@@ -177,7 +182,7 @@ export const sofa = defineGlobalStyles({
     border: edge.light,
     fontWeight: "500"
   },
-  ".sofa :is(.sofa-form, .sofa-counts) input:focus-visible": {
+  ".sofa :is(.sofa-form, .sofa-custom) input:focus-visible": {
     borderColor: "var(--colors-accent)",
     outline: "1px solid var(--colors-accent)",
     outlineOffset: "0"
@@ -252,7 +257,8 @@ export const sofa = defineGlobalStyles({
   ".sofa-lobby .owl": { width: "min(8em, 31vh)" },
   ".sofa-lobby .sofa-title": { marginTop: "0" },
   ".sofa-party": { minWidth: "0" },
-  ".sofa-roster": { padding: `${space.item} ${space.card} ${space.inset}`, gap: space.tight },
+  ".sofa-roster": { padding: `${space.item} ${space.inset} ${space.inset}`, gap: space.item },
+  ".sofa-roster .sofa-guests": { fontSize: "1.1em" },
   ".sofa-roster > p": {
     display: "flex",
     gap: ".3em",
@@ -483,6 +489,9 @@ export const sofa = defineGlobalStyles({
     ...typography.label,
     marginTop: ".12em"
   },
+  ".sofa.phone .sofa-status:not([data-correct])": {
+    padding: space.detail, color: "var(--colors-muted)", fontSize: ".92em", border: 0, background: "transparent"
+  },
   ".sofa-status[data-correct=true]": { background: "var(--colors-correct)", color: "#36551a", borderColor: "transparent" },
   ".sofa-status[data-correct=false]": { background: "var(--colors-incorrect)", color: "#922443", borderColor: "transparent" },
   ".sofa-board": {
@@ -604,7 +613,7 @@ export const sofa = defineGlobalStyles({
     gap: space.tight
   },
   ".sofa .sofa-fact p": { maxWidth: "none", textWrap: "pretty", display: "flex", gap: ".55em" },
-  ".sofa-fact p > svg": { width: "1.24em", height: "1.24em", flex: "none" },
+  ".sofa-fact :is(p,div) > svg": { width: "1.24em", height: "1.24em", flex: "none" },
   ".sofa-fact div": {
     display: "flex",
     flexWrap: "wrap",
@@ -618,6 +627,7 @@ export const sofa = defineGlobalStyles({
   },
   ".sofa-fact div span": { color: "var(--colors-muted)", ...typography.label },
   ".sofa-fact a": {
+    justifySelf: "start", fontSize: ".9em", textAlign: "left",
     color: "var(--colors-accent)",
     textDecoration: "underline",
     textUnderlineOffset: ".15em"
@@ -650,7 +660,7 @@ export const sofa = defineGlobalStyles({
     maxWidth: "100%",
     overflowWrap: "anywhere"
   },
-  ".sofa-option:is(.right, .wrong) .sofa-pick": { background: "#FFFFFFE8" },
+  ".sofa-option:is(.right, .wrong) .sofa-pick": { boxShadow: "0 0 0 max(1px, .06em) #ffffffd9" },
   ".sofa .sofa-pick[data-self=true]": { color: "white", background: "var(--colors-accent)" },
   ".sofa-summary > .sofa-picks": {
     background: "#ffffffeb",
@@ -756,11 +766,14 @@ export const sofa = defineGlobalStyles({
     marginTop: space.tight
   },
   ".sofa-counts": {
-    display: "flex",
-    flexWrap: "wrap",
-    marginTop: space.item,
-    gap: space.tight,
-    marginBottom: space.roomy
+    display: "grid", gridAutoColumns: "minmax(0, 1fr)", gridAutoFlow: "column", gap: space.tight, marginTop: space.item
+  },
+  ".sofa-custom, .sofa-subjects": {
+    display: "flex", justifyContent: "space-between", alignItems: "center", gap: space.tight,
+  },
+  ".sofa-custom": { ...typography.label, marginBlock: `${space.item} ${space.roomy}` },
+  ".sofa-subjects span": {
+    ...typography.action, fontSize: ".82em", color: "var(--colors-accent)", fontVariantNumeric: "tabular-nums",
   },
   ".sofa-vote-body :is(button,input)": {
     ...tile,
@@ -772,7 +785,7 @@ export const sofa = defineGlobalStyles({
   },
   ".sofa-vote-body input": {
     minWidth: "0",
-    flex: "2 1 7em",
+    width: "min(46%, 8em)",
     paddingInline: space.tight,
     textAlign: "center",
     fontWeight: "600"
@@ -780,15 +793,15 @@ export const sofa = defineGlobalStyles({
   ".sofa-vote-body input::placeholder": {
     color: "var(--colors-muted)"
   },
-  ".sofa-vote-body button[aria-pressed=true], .sofa-counts input:not(:placeholder-shown)": {
+  ".sofa-vote-body button[aria-pressed=true], .sofa-custom input:not(:placeholder-shown)": {
     background: "var(--colors-pink)",
     borderColor: "var(--colors-ink)",
     boxShadow: "inset 0 0 0 1px var(--colors-ink)",
   },
   ".sofa-vote-body .sofa-counts button": {
-    flex: "1 1 44px",
-    paddingInline: space.tight,
-    minWidth: "44px"
+    paddingInline: space.detail,
+    borderRadius: "2em",
+    fontWeight: "600"
   },
   ".sofa-categories": {
     display: "grid",
@@ -898,13 +911,16 @@ export const sofa = defineGlobalStyles({
     },
     ".sofa.tv .sofa-summary > .sofa-picks": { order: "1", flex: "0 1 100%", marginTop: "0" },
     ".sofa.tv .sofa-summary .sofa-status": { marginTop: "0" },
+    // Two lines of explanation and the score bubbles fit in the reserved summary row.
+    ".sofa.tv .sofa-summary .sofa-fact p": { lineHeight: "1.2" },
+    ".sofa.tv .sofa-stage .sofa-guests > span": { paddingLeft: ".6em", gap: ".34em" },
     ".sofa.tv .sofa-summary .sofa-guests": { flex: "none", maxWidth: "45%" },
     ".sofa.tv .sofa-summary .sofa-fact": {
       flex: "1",
       gap: space.tight,
       minWidth: "0",
       fontSize: ".9em",
-      padding: ".45em .78em",
+      padding: ".4em .78em",
       lineHeight: "1.2"
     },
     ".sofa.tv .sofa-options": {
@@ -923,12 +939,14 @@ export const sofa = defineGlobalStyles({
     ".sofa.tv .sofa-lobby": {
       width: "100%"
     },
-    ".sofa.tv .sofa-lobby .owl": { width: "5.75em" },
+    ".sofa.tv .sofa-lobby .owl": { width: "6.4em" },
+    ".sofa.tv .sofa-party .sofa-title": { fontSize: "2.5em" },
+    ".sofa.tv .sofa-party .sofa-title small": { marginTop: ".22em", fontSize: ".42em" },
     ".sofa.tv .sofa-party": {
       gap: space.tight
     },
     ".sofa.tv .sofa-invite p b": {
-      fontSize: "min(1em, 1.72vw)"
+      fontSize: "min(1.16em, 2.1vw)"
     },
     ".sofa.tv .sofa-board": {
       width: "100%", display: "grid", gridTemplateColumns: "42% minmax(0, 1fr)", gap: "0 5%",
@@ -990,6 +1008,9 @@ export const sofa = defineGlobalStyles({
   },
   "@media (max-width: 660px) and (max-height: 700px)": {
     ".sofa-stage, .sofa-options": { gap: space.tight },
+    ".sofa.phone .sofa-intro": { gap: space.item },
+    ".sofa.phone .sofa-card": { padding: space.inset },
+    ".sofa.phone .feature-heading": { gridTemplateColumns: "minmax(0, 1fr) 26%" },
     ".sofa-stage h1": { fontSize: "1.2em", paddingBlock: `${space.tight} ${space.inset}` }
   }
 });

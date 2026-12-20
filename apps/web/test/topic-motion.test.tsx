@@ -82,6 +82,24 @@ describe("Soffquiz topic intro", () => {
     }
   });
 
+  it("keeps a player's colour after a lead change and shows the guest outside the top three", () => {
+    const players = ["Alex", "Mira", "Otto", "Liv"].map((name, i) => ({ name, score: 3 - i, choice: 1 }));
+    const live = render(4000, { you: null, players });
+    const after = render(0, { you: null, phase: "reveal", players: [players[1]!, players[0]!, ...players.slice(2)], correctChoice: 1 });
+    const tag = 'style="background-color:var(--colors-mint)" data-self="false"><span class="score-name">Alex';
+    expect(live).toContain(tag);
+    expect(after).toContain(tag);
+    expect(after).not.toContain('class="score-name">Liv');
+    expect(render(0, { phase: "reveal", players, correctChoice: 1 })).toContain('class="score-name">Liv (du)');
+    expect(render(4000, { players })).not.toContain('class="score-name"');
+  });
+
+  it("keeps a factual note without metadata and drops empty fact boxes", () => {
+    const details = { explanation: "En kort förklaring.", difficulty: null, source: null };
+    expect(render(4000, { choice: 0, details })).toContain(details.explanation);
+    expect(render(4000, { choice: 0, details: { ...details, explanation: "" } })).not.toContain('class="sofa-fact"');
+  });
+
   it("only gives the player a verdict after the answer has been checked", () => {
     expect(render(5000, {}, 1)).not.toContain("data-correct");
     expect(render(5000, { choice: 1 })).not.toContain("data-correct");

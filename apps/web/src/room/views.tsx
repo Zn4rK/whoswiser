@@ -40,6 +40,23 @@ export function Entry({ label, submit, send, code = false, pending = false }: {
   </form>;
 }
 
+// Keep the same colour when the scoreboard changes order, including a reconnect.
+// The native clients use the same five colours and UTF-16 code units.
+function playerColor(name: string) {
+  const palette = ["mint", "lilac", "pink", "gold", "apricot"];
+  let index = 0;
+  for (let i = 0; i < name.length; i++) index = (index * 3 + name.charCodeAt(i)) % palette.length;
+  return { backgroundColor: "var(--colors-" + palette[index] + ")" };
+}
+
+function leaders(room: RoomView, limit: number) {
+  const top = room.players.slice(0, limit);
+  if (!room.you) return top;
+  const own = room.players.find(p => p.name === room.you);
+  if (own && !top.includes(own)) top.push(own);
+  return top;
+}
+
 export function Lobby({ room }: { room: RoomView }) {
   const url = location.origin + "/play/" + room.code;
   const image = useMemo(() => invitationQR(url), [url]);
@@ -49,7 +66,7 @@ export function Lobby({ room }: { room: RoomView }) {
       <div className="sofa-roster">
         <p><Piece src={couch} clip="sofa" delay={2000}/>{players.length ? players.length + " i soffan" : "Vem tar första platsen?"}</p>
         <div className="sofa-guests">
-          {players.slice(0, 8).map(player => <span className="arriving" key={player.name}>{player.name}</span>)}
+          {players.slice(0, 8).map(player => <span className="arriving" style={playerColor(player.name)} key={player.name}>{player.name}</span>)}
           {players.length > 8 && <span>+{players.length - 8}</span>}
         </div>
         {voting && <VoteSummary voting={voting} total={room.total} />}
@@ -67,9 +84,8 @@ export function Lobby({ room }: { room: RoomView }) {
 }
 
 export function Board({ room }: { room: RoomView }) {
-  const top = room.players.slice(0, 5);
-  const own = room.players.find(p => p.name === room.you);
-  if (own && !top.includes(own)) top.push(own);
+  const top = leaders(room, 5);
+  const own = top.find(p => p.name === room.you);
   const [first, second] = top;
   const rank = (score: number) => room.players.findIndex(p => p.score === score) + 1;
   return <section className="sofa-board">
@@ -135,7 +151,7 @@ function Names({ room, choice, tv }: { room: RoomView; choice: number | null; tv
     {choice === null && <span className="sofa-missed">Inget svar</span>}
     <span className="sofa-pick-window">
       <span className="sofa-pick-list" ref={track}>
-        {names.map(({ name }) => <span className="sofa-pick" key={name} data-self={name === room.you}>
+        {names.map(({ name }) => <span className="sofa-pick" key={name} style={name === room.you ? undefined : playerColor(name)} data-self={name === room.you}>
           {name}{name === room.you && " (du)"}
         </span>)}
       </span>
@@ -149,14 +165,17 @@ function Facts({ room, tv }: { room: RoomView; tv: boolean }) {
   const level = difficulty && { easy: "Lätt", medium: "Medel", hard: "Svår" }[difficulty];
   const right = room.players.filter(p => p.choice === room.correctChoice).length;
   const share = room.phase === "reveal" ? right + " av " + room.players.length + " svarade rätt" : null;
+  const sourceLink = !tv && source?.url.startsWith("https://") ? source : null;
+  if (!explanation && !level && !share && !sourceLink) return null;
   return <aside className="sofa-fact">
     {explanation && <p>{bulbIcon}{explanation}</p>}
-    <div>{level && <strong>{level}</strong>}{share && <span>{share}</span>}
-      {!tv && source?.url.startsWith("https://") &&
-        <a href={source.url} target="_blank" rel="noopener noreferrer">
-          Källa · {source.title} {arrowOutIcon}<span className="sofa-sr-only"> (öppnas i ny flik)</span>
-        </a>}
-    </div>
+    {(level || share) && <div>
+      {!explanation && bulbIcon}
+      {level && <strong>{level}</strong>}{share && <span>{share}</span>}
+    </div>}
+    {sourceLink && <a href={sourceLink.url} target="_blank" rel="noopener noreferrer">
+      Källa · {sourceLink.title} {arrowOutIcon}<span className="sofa-sr-only"> (öppnas i ny flik)</span>
+    </a>}
   </aside>;
 }
 
@@ -293,8 +312,11 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer }: {
       </p>}
       {revealed && <Names room={room} tv={tv} choice={null} />}
       <Facts room={room} tv={tv} />
-      {(revealed || tv) && <div className="sofa-guests" aria-label="Poängställning">{room.players.slice(0, 3).map(p =>
-        <span key={p.name} data-self={p.name === room.you}>{p.name} · <b key={p.score}>{p.score}</b></span>)}</div>}
+      {(revealed || tv) && <div className="sofa-guests" aria-label="Poängställning">{leaders(room, 3).map(p =>
+        <span key={p.name} style={p.name === room.you ? undefined : playerColor(p.name)} data-self={p.name === room.you}>
+          <span className="score-name">{p.name}{p.name === room.you && " (du)"}</span>
+          <b key={p.score}>{p.score}<span className="sofa-sr-only"> poäng</span></b>
+        </span>)}</div>}
     </div>
   </section>;
 }
