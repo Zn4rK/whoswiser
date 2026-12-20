@@ -150,6 +150,12 @@ On phones, use 22–24 sp/pt for prompts and 17–18 sp/pt for choices. Mirrored
 screens and Cast scale text to fit. Type styles live in Android’s `Typography.kt`,
 iOS’s `Typography.swift` and the web’s `src/styles/theme.ts`.
 
+### Navigation
+
+The bottom bar stays visible on **Spela**, **Vänner** and **Profil**. Guests
+can switch tabs directly from the sign-in prompt in **Vänner**. Opening a chat,
+choosing a category or starting a quiz gives the activity the full screen.
+
 ### Player profiles
 
 [Android profile](screens/native/android-profile.png) · [iPhone profile](screens/native/ios-profile.png) · [iPhone collection](screens/native/ios-collection.png)
@@ -216,6 +222,23 @@ it. A white check on a leaf-green badge and a cross on a berry-red badge disting
 the two verdicts. Only the badge moves, keeping tap targets still. A single counter shows the current
 question and total. Screen readers announce the whole phrase, e.g. “Fråga 1 av 10”.
 A ring shows the seconds remaining.
+
+After a confirmed answer, the question card shows **Din svarstid** in seconds
+and the explanation when available. A timeout has no personal time. In Soffquiz,
+the server keeps the first accepted time across retries and reconnects. Only
+the answering player sees it. The shared screen waits for the reveal before
+showing an explanation.
+
+In **Mot alla** and duels, the flag beside **Nästa fråga** opens a report
+sheet. Select a reason and optionally add up to 280 characters. The sheet keeps
+both fields if sending fails. A check replaces the flag after confirmation.
+
+<p>
+  <img src="screens/native/android-feedback.png" width="23%" alt="Time and explanation beneath the question on Android">
+  <img src="screens/native/android-report.png" width="23%" alt="Report with a selected reason on Android">
+  <img src="screens/native/ios-feedback.png" width="23%" alt="Question without an explanation on iOS">
+  <img src="screens/native/ios-report.png" width="23%" alt="Report with a selected reason on iOS">
+</p>
 
 <p>
   <img src="screens/native/android-categories.png" width="23%" alt="Category list on Android">
