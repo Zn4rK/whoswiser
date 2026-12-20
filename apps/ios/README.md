@@ -45,9 +45,9 @@ CAST_APP_ID =
 
 Rubriker, knappar och brödtext använder Nunito från `brand`. Korta entréer och återkoppling vid tryck följer iOS-inställningen **Minska rörelse**.
 
-Version 0.6.0 (bygge 14) hämtar ämnesbilderna från [den gemensamma bildkatalogen](../../brand/Categories.xcassets). De 24 kategorierna, **Blandat** och okända ämnen har var sin SVG. Xcode bevarar vektorerna och originalfärgerna. `CategoryArtwork.swift` kopplar svenska namn, äldre namn och kategori-id till rätt bild. Testmålet kontrollerar att alla bilder går att läsa ur den kompilerade katalogen och att namnen stämmer med [ämneslistan](../../questions/taxonomy.json).
+Version 0.6.1 (bygge 15) hämtar ämnesbilderna från [den gemensamma bildkatalogen](../../brand/Categories.xcassets). De 24 kategorierna, **Blandat** och okända ämnen har var sin SVG. Xcode bevarar vektorerna och originalfärgerna. `CategoryArtwork.swift` kopplar svenska namn, äldre namn och kategori-id till rätt bild. Testmålet kontrollerar att alla bilder går att läsa ur den kompilerade katalogen och att namnen stämmer med [ämneslistan](../../questions/taxonomy.json).
 
-Strecken bredvid frågenumret visar var du är i omgången. När du svarar får du en kort visuell bekräftelse direkt på knappen.
+Bakgrunden är varmvit med stilla teckningar i ytterkanterna. Frågekortets färg följer ämnets plats i ämneslistan. I alla spellägen visas frågenumret som **1 / 10** och VoiceOver läser ”Fråga 1 av 10”. Ringen visar hur många sekunder som återstår. I dueller och Mot alla visas beskedet om svaret på samma plats som klockan, så att frågan och svaren ligger kvar.
 
 ## Svar i duell och Mot alla
 

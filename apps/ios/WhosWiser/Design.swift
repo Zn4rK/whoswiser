@@ -24,18 +24,21 @@ extension Color {
     init(rgb: Int) {
         self.init(red: Double(rgb >> 16) / 255, green: Double((rgb >> 8) & 255) / 255, blue: Double(rgb & 255) / 255)
     }
-    static let ink = Color(rgb: 0x251948)
-    static let paper = Color(rgb: 0xF7F6FD)
-    static let violet = Color(rgb: 0x6340DF)
+    static let ink = Color(rgb: 0x251941)
+    static let paper = Color(rgb: 0xFFF9EF)
+    static let violet = Color(rgb: 0x6540E8)
     static let sun = Color(rgb: 0xFFD566)
     static let sea = Color(rgb: 0x7AE9C2)
     static let coral = Color(rgb: 0xFFAB9E)
     static let mist = Color(rgb: 0xEFEBFF)
     static let muted = Color(rgb: 0x625980)
     static let lagoon = Color(rgb: 0xABF1E1)
-    static let butter = Color(rgb: 0xFFEAB3)
+    static let peach = Color(rgb: 0xFFE5D4)
+    static let lavender = Color(rgb: 0xE9E2FF)
+    static let mintPaper = Color(rgb: 0xD4F5E9)
+    static let butter = Color(rgb: 0xFFEEBB)
 
-    static let outline = ink.opacity(0.09)
+    static let outline = ink.opacity(0.11)
 }
 
 extension Font {
@@ -78,7 +81,6 @@ enum Artwork {
     static func image(_ name: String, ext: String = "png") -> UIImage? {
         Bundle.main.url(forResource: name, withExtension: ext).flatMap { UIImage(contentsOfFile: $0.path) }
     }
-    static let sky = image("sky", ext: "jpg")
     static let owl = image("owl")
     static let google = image("google")
     static let logo = image("wordmark")
@@ -87,48 +89,169 @@ enum Artwork {
     static let trophy = image("trophy")
 }
 
-struct Sky: View {
-    /// Omit the height for an edge-to-edge sky on the shared display.
-    var height: CGFloat? = nil
-    var veil: Double = 0
+// The same four-point star appears on the top card of the counter and in the margin.
+private let paperStar = Path { star in
+    star.addLines([CGPoint(x: 0, y: -41), CGPoint(x: 9, y: -10), CGPoint(x: 34, y: 0),
+                   CGPoint(x: 9, y: 10), CGPoint(x: 0, y: 41), CGPoint(x: -9, y: 10),
+                   CGPoint(x: -34, y: 0), CGPoint(x: -9, y: -10)])
+    star.closeSubpath()
+}
+
+/// Static, cropped shapes printed at the edges, with an empty center for content.
+struct PaperBackground: View {
+    var body: some View {
+        Color.paper.overlay {
+            Canvas { ctx, size in
+                let unit = min(1.7, max(0.82, min(size.width, size.height) / 400))
+                var mark = ctx
+                mark.translateBy(x: 0, y: size.height * 0.21)
+                mark.rotate(by: .degrees(-21))
+                mark.scaleBy(x: unit, y: unit)
+                var question = Path()
+                question.move(to: CGPoint(x: -23, y: -21))
+                question.addCurve(to: CGPoint(x: 22, y: -24), control1: CGPoint(x: -20, y: -48), control2: CGPoint(x: 21, y: -46))
+                question.addCurve(to: CGPoint(x: 2, y: 7), control1: CGPoint(x: 23, y: -7), control2: CGPoint(x: 2, y: -9))
+                let style = StrokeStyle(lineWidth: 12, lineCap: .round)
+                mark.stroke(question, with: .color(Color.violet.opacity(0.21)), style: style)
+                mark.stroke(question, with: .color(Color.paper), style: StrokeStyle(lineWidth: 7, lineCap: .round))
+                mark.stroke(Path(ellipseIn: CGRect(x: -3, y: 19, width: 10, height: 10)),
+                            with: .color(Color.violet.opacity(0.21)), lineWidth: 2.5)
+
+                var sparkle = ctx
+                sparkle.translateBy(x: size.width - 4, y: size.height * 0.37)
+                sparkle.rotate(by: .degrees(12))
+                sparkle.scaleBy(x: unit, y: unit)
+                sparkle.fill(paperStar, with: .color(Color.sun.opacity(0.54)))
+
+                var paper = ctx
+                paper.translateBy(x: 0, y: size.height * 0.79)
+                paper.rotate(by: .degrees(19))
+                paper.scaleBy(x: unit, y: unit)
+                let slip = CGRect(x: -46, y: -41, width: 64, height: 82)
+                paper.fill(Path(roundedRect: slip, cornerRadius: 12), with: .color(Color.lavender))
+                paper.stroke(Path(roundedRect: slip.offsetBy(dx: 8, dy: -9), cornerRadius: 12),
+                             with: .color(Color.violet.opacity(0.15)), lineWidth: 2.5)
+
+                var mint = ctx
+                mint.translateBy(x: size.width, y: size.height * 0.88)
+                mint.scaleBy(x: unit, y: unit)
+                var bend = Path()
+                bend.addLines([CGPoint(x: 8, y: -39), CGPoint(x: -23, y: -16), CGPoint(x: 6, y: 32)])
+                mint.stroke(bend, with: .color(Color.sea.opacity(0.46)), style: StrokeStyle(lineWidth: 11, lineJoin: .round))
+            }
+        }.allowsHitTesting(false).accessibilityHidden(true)
+    }
+}
+
+/// Paint only the background, so the travelling topic is never clipped by the fold.
+private struct FoldedPaper: View {
+    let category: String
+    let corner: CGFloat
 
     var body: some View {
-        Color.paper.overlay(alignment: .top) {
-            GeometryReader { geo in
-                let h = height ?? geo.size.height
-                ZStack {
-                    if let image = Artwork.sky {
-                        landscape(image, width: geo.size.width, height: h)
-                    }
-                    Color.paper.opacity(veil)
-                    if height != nil {
-                        LinearGradient(stops: [
-                            .init(color: .clear, location: 0.75),
-                            .init(color: Color.paper, location: 1)
-                        ], startPoint: .top, endPoint: .bottom)
-                    }
-                }
-                .frame(width: geo.size.width, height: h)
-            }.clipped()
-        }
-        .allowsHitTesting(false).accessibilityHidden(true)
+        let shade = [Color.peach, .lavender, .mintPaper, .butter][CategoryArtwork.paperIndex(for: category)]
+        Canvas { context, size in
+            let w = size.width, h = size.height
+            let c = min(corner, w / 4, h / 3)
+            let r = c * 0.86
+            var sheet = Path()
+            sheet.move(to: CGPoint(x: r, y: 0))
+            sheet.addLine(to: CGPoint(x: w - c, y: 0))
+            sheet.addLine(to: CGPoint(x: w, y: c))
+            sheet.addLine(to: CGPoint(x: w, y: h - r))
+            sheet.addQuadCurve(to: CGPoint(x: w - r, y: h), control: CGPoint(x: w, y: h))
+            sheet.addLine(to: CGPoint(x: r, y: h))
+            sheet.addQuadCurve(to: CGPoint(x: 0, y: h - r), control: CGPoint(x: 0, y: h))
+            sheet.addLine(to: CGPoint(x: 0, y: r))
+            sheet.addQuadCurve(to: CGPoint(x: r, y: 0), control: .zero)
+            sheet.closeSubpath()
+            context.fill(sheet, with: .color(shade))
+            var flap = Path()
+            flap.move(to: CGPoint(x: w - c, y: 0))
+            flap.addLine(to: CGPoint(x: w - c, y: c * 0.58))
+            flap.addQuadCurve(to: CGPoint(x: w - c * 0.58, y: c), control: CGPoint(x: w - c, y: c))
+            flap.addLine(to: CGPoint(x: w, y: c))
+            context.fill(flap, with: .color(Color.ink.opacity(0.105)))
+            context.stroke(flap, with: .color(Color.ink.opacity(0.06)), lineWidth: 1)
+            context.stroke(sheet, with: .color(Color.ink.opacity(0.10)), lineWidth: 1.5)
+        }.accessibilityHidden(true)
     }
+}
 
-    /// Keep both islands visible in portrait by blending the empty center of the sky.
-    @ViewBuilder private func landscape(_ image: UIImage, width: CGFloat, height: CGFloat) -> some View {
-        let sky = Image(uiImage: image).resizable().scaledToFill()
-        if width < height * 1.45 {
-            sky.frame(width: width, height: height, alignment: .leading).clipped()
-                .overlay {
-                    sky.frame(width: width, height: height, alignment: .trailing).clipped()
-                        .mask {
-                            LinearGradient(colors: [.clear, .white],
-                                           startPoint: UnitPoint(x: 0.43, y: 0.5),
-                                           endPoint: UnitPoint(x: 0.57, y: 0.5))
+extension View {
+    func questionPaper(_ category: String, motion: TopicMotion, corner: CGFloat = 30) -> some View {
+        background { FoldedPaper(category: category, corner: corner).opacity(1 - motion.travel) }
+            .zIndex(1)
+    }
+}
+
+struct QuestionCounter: View {
+    let index, total: Int
+    var scale: CGFloat = 1
+    var room = false
+
+    var body: some View {
+        HStack(spacing: 9 * scale) {
+            ZStack {
+                RoundedRectangle(cornerRadius: 4 * scale)
+                    .fill(Color.violet.opacity(0.34)).rotationEffect(.degrees(-15)).offset(x: -4 * scale, y: -2 * scale)
+                RoundedRectangle(cornerRadius: 4 * scale)
+                    .fill(Color.violet)
+                    .overlay {
+                        Canvas { context, size in
+                            context.translateBy(x: size.width / 2, y: size.height / 2)
+                            context.scaleBy(x: scale * 0.15, y: scale * 0.15)
+                            context.fill(paperStar, with: .color(.white))
                         }
-                }
+                    }
+                    .rotationEffect(.degrees(8))
+            }.frame(width: 17 * scale, height: 22 * scale).padding(.leading, 5 * scale).accessibilityHidden(true)
+            (Text("\(index + 1)").font(.rounded(25 * scale, .heavy)).foregroundColor(.ink)
+             + Text(" / \(total)").font(.rounded(18 * scale, .bold)).foregroundColor(.muted))
+                .monospacedDigit().lineLimit(1).minimumScaleFactor(0.72)
+                .accessibilityLabel("Fråga \(index + 1) av \(total)")
+                .accessibilityIdentifier(room ? "room-progress" : "play-progress")
+        }
+    }
+}
+
+struct CountdownRing: View {
+    let deadline: ContinuousClock.Instant
+    let limitMs: Double
+    var size: CGFloat = 50
+    @Environment(\.accessibilityReduceMotion) private var reduced
+
+    var body: some View {
+        TimelineView(.periodic(from: .now, by: reduced ? 0.25 : 0.1)) { _ in
+            let value = QuizTime(remaining: ContinuousClock.now.duration(to: deadline), limitMs: limitMs)
+            let accent = value.seconds <= 5 ? Color(rgb: 0xB62D48) : Color.violet
+            ZStack {
+                Circle().fill(.white)
+                Circle().strokeBorder(accent.opacity(0.13), lineWidth: size * 0.08)
+                Circle().inset(by: size * 0.04)
+                    .trim(from: 0, to: value.fraction)
+                    .stroke(accent, style: StrokeStyle(lineWidth: size * 0.08, lineCap: .round))
+                    .rotationEffect(.degrees(-90))
+                Text("\(value.seconds)").font(.rounded(size * 0.41, .heavy)).monospacedDigit()
+                    .foregroundStyle(value.seconds <= 5 ? accent : Color.ink)
+                    .accessibilityLabel("\(value.seconds) sekunder kvar").accessibilityIdentifier("question-time")
+            }
+        }.frame(width: size, height: size)
+    }
+}
+
+struct RoomTime: View {
+    let room: Room
+    let clock: RoomQuestionClock
+    let size: CGFloat
+
+    var body: some View {
+        if room.phase == .question, let q = room.question {
+            CountdownRing(deadline: clock.deadline, limitMs: q.timeLimitMs, size: size)
         } else {
-            sky.frame(width: width, height: height).clipped()
+            Image(systemName: "checkmark").font(.system(size: size * 0.42, weight: .bold))
+                .foregroundStyle(Color.ink).frame(width: size, height: size)
+                .background(Color.sea, in: Circle()).accessibilityLabel("Frågan är stängd")
         }
     }
 }
@@ -243,7 +366,7 @@ struct Page<Content: View>: View {
         }
         .foregroundStyle(Color.ink)
         .buttonStyle(Press())
-        .background { Sky(height: 355, veil: 0.69).ignoresSafeArea() }
+        .background { PaperBackground().ignoresSafeArea() }
         .toolbar(.hidden, for: .navigationBar)
     }
 }
@@ -280,18 +403,6 @@ struct Owl: View {
         Image(uiImage: Artwork.owl ?? UIImage(systemName: "bird.fill")!)
             .resizable().scaledToFit().accessibilityHidden(true)
             .arrive()
-    }
-}
-
-struct Spark: Shape {
-    func path(in rect: CGRect) -> Path {
-        var path = Path()
-        path.move(to: CGPoint(x: rect.midX, y: 0))
-        for point in [CGPoint(x: rect.width, y: rect.midY), CGPoint(x: rect.midX, y: rect.height),
-                      CGPoint(x: 0, y: rect.midY), CGPoint(x: rect.midX, y: 0)] {
-            path.addQuadCurve(to: point, control: CGPoint(x: rect.midX, y: rect.midY))
-        }
-        return path
     }
 }
 
@@ -350,17 +461,6 @@ struct BrandTitle: View {
     }
 }
 
-struct Glint: View {
-    let color: Color
-    let width: CGFloat
-
-    var body: some View {
-        Spark().fill(color).frame(width: width, height: width * 1.3)
-            .allowsHitTesting(false).accessibilityHidden(true)
-            .arrive(delay: 0.08)
-    }
-}
-
 /// One short entrance. Returning from a pushed screen does not restart it.
 private struct Entrance: ViewModifier {
     let delay: TimeInterval
@@ -399,14 +499,6 @@ extension View {
 
     /// Apply to small details only so controls stay under the player's finger.
     func pop<Value: Equatable>(on value: Value) -> some View { modifier(Pop(trigger: value)) }
-
-    func skyPanel(radius: CGFloat = Layout.cardRadius) -> some View {
-        let shape = RoundedRectangle(cornerRadius: radius, style: .continuous)
-        return background {
-            Sky(veil: 0.54).clipShape(shape)
-                .overlay(shape.strokeBorder(Color.outline, lineWidth: 1))
-        }
-    }
 }
 
 extension Color {

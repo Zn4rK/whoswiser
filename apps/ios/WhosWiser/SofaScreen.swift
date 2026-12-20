@@ -22,7 +22,7 @@ struct SofaScreen: View {
             let scale = min(1.7, max(0.9, min(geo.size.width, geo.size.height) / 370))
             let compact = geo.size.height < 390 && room.question != nil
             VStack(spacing: (compact ? 4 : 10) * scale) {
-                header(scale)
+                header(scale, width: geo.size.width - Space.page * scale * 2)
                 GeometryReader { content in
                     switch room.phase {
                     case .lobby: welcome(content.size)
@@ -40,7 +40,7 @@ struct SofaScreen: View {
             .frame(width: geo.size.width, height: geo.size.height)
         }
         .background {
-            Sky(veil: room.phase == .lobby ? 0.06 : 0.4).ignoresSafeArea()
+            PaperBackground().ignoresSafeArea()
         }
         .onChange(of: scenePhase, initial: true) { _, phase in
             if phase == .active {
@@ -59,41 +59,41 @@ struct SofaScreen: View {
         }
     }
 
-    private func header(_ scale: CGFloat) -> some View {
-        HStack(spacing: 10) {
+    private func header(_ scale: CGFloat, width: CGFloat) -> some View {
+        let compact = width < 500 * scale
+        let side = max(Layout.target, 44 * scale)
+        return HStack(spacing: compact ? 4 : 10) {
             Button(action: close) {
                 Image(systemName: "arrow.down.right.and.arrow.up.left")
                     .font(.rounded(18 * scale)).frame(width: max(Layout.target, 44 * scale), height: max(Layout.target, 44 * scale))
                     .panel(radius: 40)
             }.accessibilityLabel("Stäng helskärm").accessibilityIdentifier("close-presentation")
-            if room.phase == .question || room.phase == .reveal {
-                Text("Fråga \(room.index + 1) av \(room.total)").font(.rounded(19 * scale))
-                    .accessibilityIdentifier("room-progress")
-            } else {
-                BrandTitle(size: 23 * scale)
-            }
-            Spacer(minLength: 0)
-            if reconnecting {
-                Label("Återansluter", systemImage: "wifi.exclamationmark")
-            } else if room.phase == .question {
-                Label("\(room.answered) av \(room.players.count) svar", systemImage: "person.2.fill").pop(on: room.answered)
-            } else if room.phase == .reveal {
-                Text("\(room.numberCorrect) av \(room.players.count) rätt").foregroundStyle(Color.violet)
-            } else {
-                Text("Rum \(room.code)").foregroundStyle(Color.violet)
-            }
-            if room.phase == .question || room.phase == .reveal {
+            if let clock, room.question != nil {
                 Button(action: cancel) {
-                    ViewThatFits(in: .horizontal) {
-                        Text("Avbryt quiz").font(.rounded(15 * scale)).fixedSize()
-                        Image(systemName: "xmark.circle.fill").font(.rounded(21 * scale))
+                    Group {
+                        if compact { Image(systemName: "xmark.circle.fill").font(.rounded(21 * scale)) }
+                        else { Text("Avbryt quiz").font(.rounded(15 * scale)).fixedSize().padding(.horizontal, 10 * scale) }
                     }
-                    .padding(.horizontal, 10 * scale).frame(minWidth: Layout.target, minHeight: max(Layout.target, 44 * scale))
-                    .panel(radius: 16)
+                    .frame(minWidth: side, minHeight: side).panel(radius: 16)
                 }
                 .accessibilityLabel("Avbryt quiz").accessibilityIdentifier("room-cancel")
+                Spacer(minLength: 0)
+                if reconnecting { Image(systemName: "wifi.exclamationmark").accessibilityLabel("Återansluter") }
+                RoomTime(room: room, clock: clock, size: side)
+            } else {
+                BrandTitle(size: 23 * scale)
+                Spacer(minLength: 0)
+                if reconnecting {
+                    Label("Återansluter", systemImage: "wifi.exclamationmark")
+                } else { Text("Rum \(room.code)").foregroundStyle(Color.violet) }
             }
         }.font(.rounded(17 * scale)).lineLimit(1).minimumScaleFactor(0.72)
+        .overlay {
+            if room.question != nil {
+                QuestionCounter(index: room.index, total: room.total, scale: scale * (compact ? 0.9 : 1), room: true)
+                    .frame(maxWidth: max(72, width - 4 * side - 16))
+            }
+        }
     }
 
     private func welcome(_ size: CGSize) -> some View {
@@ -103,10 +103,6 @@ struct SofaScreen: View {
         return layout {
             VStack(spacing: max(Space.compact, span * 0.035)) {
                 Owl().frame(height: span * (wide ? 0.38 : 0.32))
-                    .overlay(alignment: .topTrailing) {
-                        Glint(color: .sun, width: span * 0.1)
-                            .offset(x: span * 0.04, y: -3)
-                    }
                 Text("Häng med!").font(.rounded(min(66, span * 0.143), .heavy)).foregroundStyle(Color.violet)
                 Text("Skanna för att gå med och rösta.").font(.rounded(min(32, max(17, span * 0.07)), .semibold))
                     .multilineTextAlignment(.center).lineLimit(2).minimumScaleFactor(0.78)
@@ -129,29 +125,40 @@ struct SofaScreen: View {
 
     private func board(_ q: Question, _ clock: RoomQuestionClock, size: CGSize, scale: CGFloat) -> some View {
         let inline = size.width >= 460 && size.height < 460
-        let title = TopicHeading(q, content: size, compact: inline, size: scale)
+        let inset = (inline ? Space.row : Space.item) * scale
+        let vertical = (inline ? Space.detail : Space.item) * scale
+        let gap = inline ? 0 : Space.compact * scale
+        let content = CGSize(width: size.width - 2 * inset, height: size.height)
+        let title = TopicHeading(q, content: content, compact: inline, size: scale)
+        let area = CGSize(width: size.width, height: size.height - title.restingHeight - vertical * 2 - gap)
+        let grid = RoomGrid(available: area)
+        let font = min(52, max(20, min(content.width * 0.09, grid.questionHeight * 0.45))) * min(1.35, max(1, textScale))
         return TopicTimeline(start: clock.start, started: started) { motion in
-            VStack(spacing: inline ? Space.detail : Space.compact) {
-                title.view(motion)
-                GeometryReader { content in
-                    if room.phase == .reveal && showAnswers { review(scale) }
-                    else { answers(q, size: content.size, motion: motion) }
+            let reviewing = room.phase == .reveal && showAnswers
+            VStack(spacing: grid.gap) {
+                VStack(spacing: gap) {
+                    title.view(motion).frame(height: title.restingHeight)
+                    if !reviewing {
+                        Text(q.question)
+                            .font(.rounded(font, .heavy)).multilineTextAlignment(.center)
+                            .lineLimit(grid.columns == 2 ? 4 : 6).minimumScaleFactor(0.36)
+                            .frame(maxWidth: .infinity).frame(height: grid.questionHeight)
+                            .topicEntrance(motion.question).accessibilityHidden(!started)
+                    }
                 }
+                .padding(.horizontal, inset).padding(.vertical, vertical)
+                .frame(width: size.width)
+                .questionPaper(q.category, motion: motion, corner: (inline ? 20 : 30) * scale)
+                if reviewing { review(scale) }
+                else { answers(q, grid: grid, width: size.width, motion: motion) }
             }.frame(width: size.width, height: size.height)
         }
     }
 
-    private func answers(_ q: Question, size: CGSize, motion: TopicMotion) -> some View {
-        let grid = RoomGrid(available: size)
+    private func answers(_ q: Question, grid: RoomGrid, width: CGFloat, motion: TopicMotion) -> some View {
         let scale = min(1.35, max(1, textScale))
-        let heading = min(52, max(20, min(size.width * 0.085, grid.questionHeight * 0.45))) * scale
-        let font = min(37, max(17, min(size.width * 0.057, grid.rowHeight * 0.38))) * scale
+        let font = min(37, max(17, min(width * 0.057, grid.rowHeight * 0.38))) * scale
         return VStack(spacing: grid.gap) {
-            Text(q.question)
-                .font(.rounded(heading, .heavy)).multilineTextAlignment(.center)
-                .lineLimit(grid.columns == 2 ? 4 : 6).minimumScaleFactor(0.36)
-                .frame(maxWidth: .infinity).frame(height: grid.questionHeight)
-                .topicEntrance(motion.question)
             ForEach(0..<grid.rows, id: \.self) { row in
                 HStack(spacing: grid.gap) {
                     ForEach(0..<grid.columns, id: \.self) { col in
@@ -167,7 +174,7 @@ struct SofaScreen: View {
                 }.frame(height: grid.rowHeight)
             }
         }
-        .frame(width: size.width, height: size.height)
+        .frame(width: width)
         .accessibilityHidden(!started)
     }
 
@@ -204,25 +211,22 @@ struct SofaScreen: View {
     }
 
     @ViewBuilder private func footer(_ scale: CGFloat) -> some View {
-        if room.phase == .question, let q = room.question, let clock {
-            TimelineView(.periodic(from: .now, by: 0.1)) { _ in
-                let left = clock.secondsLeft()
-                HStack(spacing: 18) {
-                    if needsRetry && !expired {
-                        Button(action: retry) {
-                            Text("Skicka igen").font(.rounded(16 * scale)).fixedSize().frame(minHeight: Layout.target)
-                        }
-                    } else if room.you != nil {
-                        // Shared screen. Never echo the host's private choice or result.
-                        Text(room.choice != nil ? "Svar låst" : sending ? "Svar valt" : expired ? "Tiden är ute" : "Välj ett svar")
-                            .font(.rounded(16 * scale)).fixedSize().accessibilityIdentifier("shared-answer-status")
-                            .opacity(started ? 1 : 0)
+        if room.phase == .question {
+            HStack(spacing: Space.row) {
+                Label("\(room.answered) av \(room.players.count) svar", systemImage: "person.2.fill")
+                    .font(.rounded(17 * scale)).foregroundStyle(Color.violet).pop(on: room.answered)
+                if room.you != nil { Spacer(minLength: 0) }
+                if needsRetry && !expired {
+                    Button(action: retry) {
+                        Text("Skicka igen").font(.rounded(16 * scale)).fixedSize().frame(minHeight: Layout.target)
                     }
-                    ProgressView(value: min(1, left * 1000 / q.timeLimitMs))
-                        .tint(left <= 5 ? .red : .violet).scaleEffect(x: 1, y: 2)
-                    Text("\(Int(ceil(left))) s").font(.rounded(23 * scale, .heavy)).monospacedDigit()
+                } else if room.you != nil {
+                    // Shared screen. Never echo the host's private choice or result.
+                    Text(room.choice != nil ? "Svar låst" : sending ? "Svar valt" : expired ? "Tiden är ute" : "Välj ett svar")
+                        .font(.rounded(16 * scale)).accessibilityIdentifier("shared-answer-status")
+                        .opacity(started ? 1 : 0)
                 }
-            }.frame(height: max(Layout.target, 44 * scale))
+            }.lineLimit(1).minimumScaleFactor(0.72).frame(height: max(Layout.target, 44 * scale))
         } else {
             HStack(spacing: Space.item) {
                 if room.phase == .lobby {
@@ -233,11 +237,12 @@ struct SofaScreen: View {
                             .padding(.horizontal, Space.item).frame(height: max(Layout.target, 44 * scale))
                             .panel(radius: 16)
                     }.accessibilityIdentifier("room-review")
+                    ViewThatFits(in: .horizontal) {
+                        Text("\(room.numberCorrect) av \(room.players.count) rätt").foregroundStyle(Color.violet).fixedSize()
+                        EmptyView()
+                    }
                     if let first = room.players.first {
-                        ViewThatFits(in: .horizontal) {
-                            Text("\(first.name) • \(first.score) p").fixedSize()
-                            EmptyView()
-                        }
+                        ViewThatFits(in: .horizontal) { Text("\(first.name) • \(first.score) p").fixedSize(); EmptyView() }
                     }
                 }
                 Spacer(minLength: 0)

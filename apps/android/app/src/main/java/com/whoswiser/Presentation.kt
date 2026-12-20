@@ -68,31 +68,19 @@ fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
             wide -> 68.dp
             else -> 90.dp
         }
+        val cancelInHeader = maxWidth >= 476.dp
         Column(Modifier.fillMaxSize(), verticalArrangement = Arrangement.spacedBy(spacing),
             horizontalAlignment = Alignment.CenterHorizontally) {
-            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(spacing)) {
-                IconButton(onClick = close, modifier = Modifier.surfaceFace(Color.White, CircleShape)) {
-                    Icon(Icons.Rounded.Close, "Tillbaka till värdvyn", tint = Ink)
-                }
-                if (q != null && turn != null) {
-                    val count = "${room.index + 1} / ${room.total}"
-                    FitText(if (wide) "Fråga $count" else count, Modifier.weight(1f).heightIn(max = 44.dp),
-                        maxSize = if (big) 29 else 21, align = TextAlign.Start)
-                    if (wide) {
-                        // Reserve the same space through feedback, including changes to the counter.
-                        MovingTopic(q, turn.intro, Modifier.weight(2.6f).heightIn(max = headingLimit),
-                            originTop = Space.tight, large = big)
-                        Box(Modifier.weight(1f), contentAlignment = Alignment.Center) {
-                            if (room.phase == "reveal")
-                                FitText(room.tally.orEmpty(), Modifier.fillMaxWidth().heightIn(max = 44.dp), 18, Good)
-                            else TimerTag(turn)
-                        }
-                    } else if (room.phase == "reveal") {
-                        FitText(room.tally.orEmpty(), Modifier.width(72.dp).heightIn(max = 44.dp), 16, Good)
-                    } else TimerTag(turn)
-                    CancelQuiz(game, room, mirrored = true)
-                } else {
+            if (q != null && turn != null) {
+                QuestionHeader(room.index + 1, room.total, close, "Tillbaka till värdvyn", leading = {
+                    if (cancelInHeader) CancelQuiz(game, room, mirrored = true)
+                }) { RoomClock(turn, room) }
+            } else {
+                Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(spacing)) {
+                    IconButton(onClick = close, modifier = Modifier.surfaceFace(Color.White, CircleShape)) {
+                        Icon(Icons.Rounded.Close, "Tillbaka till värdvyn", tint = Ink)
+                    }
                     Wordmark(Modifier.weight(1f))
                     Tag(room.code, Ink, Mint)
                 }
@@ -107,9 +95,9 @@ fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
                     StageButton("Spela igen", !game.busy) { game.replay(room) }
                 }
                 else -> if (q != null && turn != null) {
-                    if (!wide) MovingTopic(q, turn.intro, Modifier.heightIn(max = headingLimit),
-                        originTop = 64.dp, large = big)
                     if (showAnswers && room.phase == "reveal") {
+                        MovingTopic(q, turn.intro, Modifier.heightIn(max = headingLimit),
+                            originTop = 64.dp, large = big)
                         Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()),
                             verticalArrangement = Arrangement.spacedBy(Space.item)) {
                             room.correctChoice?.let { index ->
@@ -125,22 +113,23 @@ fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
                                 RoomStandings(room)
                             }
                         }
-                    } else StageQuestion(game, page, q, turn, columns, big, short)
+                    } else StageQuestion(game, page, q, turn, columns, wide, big, short)
                     Row(Modifier.fillMaxWidth().height(48.dp), verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.spacedBy(Space.item)) {
+                        if (!cancelInHeader) CancelQuiz(game, room, mirrored = true)
                         if (room.phase == "reveal") {
-                            if (wide) {
+                            if (wide && cancelInHeader) {
                                 val leaders = room.players.take(2).joinToString("    ") { "${it.name}  ${it.score} p" }
                                 FitText(leaders, Modifier.weight(1f), 19, Ink, TextAlign.Start)
                             }
                             FilledTonalButton(onClick = { showAnswers = !showAnswers },
-                                modifier = if (wide) Modifier.width(137.dp) else Modifier.weight(1f),
+                                modifier = if (wide && cancelInHeader) Modifier.width(137.dp) else Modifier.weight(1f),
                                 contentPadding = PaddingValues(horizontal = Space.tight)) {
                                 FitText(if (showAnswers) "Visa frågan" else "Allas svar",
                                     Modifier.fillMaxWidth().heightIn(max = 36.dp), 16)
                             }
                             StageButton(room.advanceLabel(game.advancing), !game.busy,
-                                if (wide) Modifier.width(158.dp) else Modifier.weight(1f)) { game.advance(room) }
+                                if (wide && cancelInHeader) Modifier.width(158.dp) else Modifier.weight(1f)) { game.advance(room) }
                         } else {
                             val prompt = when {
                                 !room.playing -> ""
@@ -155,12 +144,6 @@ fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
             }
         }
     }
-}
-
-@Composable
-private fun TimerTag(turn: RoomTurn) {
-    FitText("${turn.seconds} s", Modifier.size(58.dp, 34.dp)
-        .background(if (turn.seconds < 5) Coral else Sun, CircleShape).padding(Space.micro), 16)
 }
 
 @Composable
@@ -195,7 +178,7 @@ private fun Party(room: Room, guest: String, wide: Boolean) {
             verticalArrangement = Arrangement.spacedBy(Space.micro)) {
             BoxWithConstraints(Modifier.weight(1f).fillMaxWidth(), contentAlignment = Alignment.Center) {
                 val side = minOf(maxWidth, maxHeight, 248.dp)
-                SkyOwl(side)
+                Owl(side)
             }
             FitText(if (guests.isEmpty()) "Samla gänget!" else "${room.players.size} i soffan",
                 Modifier.fillMaxWidth().heightIn(max = 70.dp), if (wide) 40 else 32)
@@ -240,14 +223,29 @@ internal fun stageColumns(width: Float, height: Float): Int =
 
 @Composable
 private fun ColumnScope.StageQuestion(
-    game: Game, page: Screen.Host, q: Question, turn: RoomTurn, columns: Int, big: Boolean, short: Boolean,
+    game: Game, page: Screen.Host, q: Question, turn: RoomTurn, columns: Int, wide: Boolean, big: Boolean, short: Boolean,
 ) {
     val room = page.room
     val haptic = LocalHapticFeedback.current
     val gap = if (short) Space.micro else Space.tight
-    RoomProgress(turn, room.phase == "reveal", mirrored = true)
-    FitText(q.question, Modifier.weight(if (columns == 1) 1.6f else 1.2f).fillMaxWidth().then(turn.reveal()),
-        if (big) 56 else 38)
+    val weight = if (wide) 1.45f else if (columns == 1) 2.45f else 1.9f
+    val paper = Modifier.weight(weight).fillMaxWidth().questionPaper(q.category, turn.intro, short)
+        .padding(horizontal = Space.group, vertical = if (short) Space.micro else Space.tight)
+    if (wide) {
+        Row(paper, verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.group)) {
+            MovingTopic(q, turn.intro, Modifier.weight(1f), originTop = 72.dp, large = big)
+            FitText(q.question, Modifier.weight(1.7f).fillMaxHeight().then(turn.reveal()), if (big) 52 else 32)
+        }
+    } else {
+        BoxWithConstraints(paper) {
+            val cap = maxHeight * .48f
+            Column(Modifier.fillMaxSize(), horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.spacedBy(gap, Alignment.CenterVertically)) {
+                MovingTopic(q, turn.intro, Modifier.heightIn(max = cap), originTop = 72.dp, large = big)
+                FitText(q.question, Modifier.weight(1f, fill = false).fillMaxWidth().then(turn.reveal()), if (big) 56 else 32)
+            }
+        }
+    }
     repeat(4 / columns) { row ->
         Row(Modifier.weight(1f).fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(gap)) {
             repeat(columns) { col ->

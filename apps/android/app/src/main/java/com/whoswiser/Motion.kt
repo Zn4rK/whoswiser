@@ -4,8 +4,6 @@ import android.animation.ValueAnimator
 import androidx.compose.animation.core.*
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
-import androidx.compose.foundation.background
-import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.Dp
 import androidx.compose.foundation.layout.*
@@ -13,7 +11,6 @@ import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.drawWithCache
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.*
 import androidx.compose.ui.graphics.drawscope.rotate
@@ -43,7 +40,7 @@ internal fun Modifier.arrive(stagger: Int = 0): Modifier {
 
 /** One welcome gesture, shared by the mascot and its stars. Never loop while the player reads. */
 @Composable
-internal fun SkyOwl(side: Dp, modifier: Modifier = Modifier) {
+internal fun Owl(side: Dp, modifier: Modifier = Modifier) {
     var greeted by rememberSaveable { mutableStateOf(false) }
     val wave = remember { Animatable(if (greeted || !ValueAnimator.areAnimatorsEnabled()) 1f else 0f) }
     LaunchedEffect(Unit) {
@@ -115,42 +112,4 @@ internal fun Celebration(modifier: Modifier = Modifier, content: @Composable () 
 @Composable
 internal fun Prize(size: Int, modifier: Modifier = Modifier) {
     Celebration(modifier) { GameArt(R.drawable.trophy, size) }
-}
-
-/** Keep the horizon behind the mascot and let the sky soften into the reading surface. */
-@Composable
-internal fun Sky(height: Dp?, modifier: Modifier = Modifier) {
-    BoxWithConstraints(modifier.fillMaxWidth()) {
-        val fullBleed = height == null && maxWidth > maxHeight
-        val scene = painterResource(R.drawable.sky)
-        val skyHeight = height ?: minOf(maxHeight, maxWidth * 1.16f)
-        val portrait = maxWidth < skyHeight * 1.45f
-        Box(Modifier.fillMaxWidth().height(skyHeight)) {
-            // Compress the empty middle on phones. Both floating islands retain their proportions.
-            Image(scene, null, Modifier.matchParentSize(), contentScale = ContentScale.Crop,
-                alignment = if (portrait) Alignment.CenterStart else Alignment.Center)
-            if (portrait) {
-                Image(scene, null, Modifier.matchParentSize()
-                    .graphicsLayer { compositingStrategy = CompositingStrategy.Offscreen }
-                    .drawWithCache {
-                        val mask = Brush.horizontalGradient(listOf(Color.Transparent, Color.Black),
-                            startX = size.width * .42f, endX = size.width * .58f)
-                        onDrawWithContent {
-                            drawContent()
-                            drawRect(mask, blendMode = BlendMode.DstIn)
-                        }
-                    }, contentScale = ContentScale.Crop, alignment = Alignment.CenterEnd)
-            }
-            val wash = if (height != null && height <= 280.dp) Brush.verticalGradient(
-                0f to Color.White.copy(alpha = .48f),
-                .62f to SkyFloor.copy(alpha = .69f), 1f to SkyFloor
-            ) else if (fullBleed) Brush.verticalGradient(
-                listOf(Color.White.copy(alpha = .23f), SkyFloor.copy(alpha = .52f))
-            ) else Brush.verticalGradient(
-                0f to Color.White.copy(alpha = .36f),
-                .62f to Color.White.copy(alpha = .24f), .76f to SkyFloor.copy(alpha = .32f), 1f to SkyFloor
-            )
-            Spacer(Modifier.matchParentSize().background(wash))
-        }
-    }
 }

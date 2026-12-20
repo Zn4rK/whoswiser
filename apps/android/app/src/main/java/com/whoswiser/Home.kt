@@ -41,7 +41,7 @@ fun Welcome(game: Game) {
     }
     BackHandler(enabled = naming, onBack = back)
     Wordmark(Modifier.fillMaxWidth().padding(top = Space.tight).arrive(), large = true)
-    SkyOwl(164.dp, Modifier.arrive(30))
+    Owl(164.dp, Modifier.arrive(30))
     Tile(Modifier.arrive(65)) {
         Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(Space.group),
             horizontalAlignment = Alignment.CenterHorizontally) {
@@ -150,7 +150,7 @@ fun Home(game: Game) {
                     color = Grape, fontSize = 17.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
                 Title(if (game.guest) "Dags för\nquiz!" else "Utmana\nen vän", heading)
             }
-            if (scale <= 1.4f) SkyOwl(if (scale > 1.15f) owl * .72f else owl)
+            if (scale <= 1.4f) Owl(if (scale > 1.15f) owl * .72f else owl)
         }
     }
     Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(Space.group)) {

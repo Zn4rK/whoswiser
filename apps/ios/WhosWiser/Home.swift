@@ -15,13 +15,7 @@ struct WelcomeView: View {
                     Spacer(minLength: 0)
                     BrandTitle(size: 46)
                     let side = min(226, max(140, geo.size.height * 0.27))
-                    ZStack {
-                        Owl()
-                        Glint(color: .sun, width: 30).offset(x: -side * 0.45, y: -side * 0.29)
-                        Glint(color: .white, width: 24).offset(x: side * 0.47, y: side * 0.25)
-                        Glint(color: .white, width: 20).offset(x: -side * 0.42, y: side * 0.33)
-                        Glint(color: .sun, width: 16).offset(x: side * 0.42, y: -side * 0.36)
-                    }.frame(width: side, height: side)
+                    Owl().frame(width: side, height: side)
                     VStack(spacing: Space.row) {
                         if !game.pendingCode.isEmpty {
                             Text("Du är inbjuden till en duell!").font(.rounded(17)).foregroundStyle(Color.violet)
@@ -49,7 +43,7 @@ struct WelcomeView: View {
                 .padding(.horizontal, Space.page).frame(maxWidth: .infinity)
             }
             .scrollDismissesKeyboard(.immediately)
-            .background { Sky(height: min(600, geo.size.height * 0.7), veil: 0.12).ignoresSafeArea() }
+            .background { PaperBackground().ignoresSafeArea() }
         }
     }
 
@@ -154,7 +148,7 @@ struct HomeView: View {
             .frame(maxWidth: Layout.pageLimit).padding(.horizontal, Space.page).padding(.vertical, Space.row)
             .padding(.bottom, Space.section).frame(maxWidth: .infinity)
         }
-        .background { Sky(height: 370, veil: 0.22).ignoresSafeArea() }
+        .background { PaperBackground().ignoresSafeArea() }
         .buttonStyle(Press())
         .toolbar(.hidden, for: .navigationBar)
         .refreshable { if game.signedIn { await load() } }
@@ -219,10 +213,6 @@ struct HomeView: View {
             .frame(width: width, height: geo.size.height)
             .overlay(alignment: .trailing) {
                 Owl().frame(width: side, height: side)
-                    .overlay {
-                        Glint(color: .sun, width: 20).offset(x: -side * 0.41, y: -side * 0.34)
-                        Glint(color: .white, width: 15).offset(x: side * 0.38, y: side * 0.28)
-                    }
             }
         }.frame(height: 168)
     }

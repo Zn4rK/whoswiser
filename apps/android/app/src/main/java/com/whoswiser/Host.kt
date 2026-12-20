@@ -41,20 +41,37 @@ fun Host(game: Game, page: Screen.Host, cast: HostCast?, present: () -> Unit) {
     val turn = q?.let { rememberRoomTurn(page, it) }
     val config = LocalConfiguration.current
     val wide = config.screenWidthDp > config.screenHeightDp
-    Header(if (q == null) "Soffquiz" else "Fråga ${q.index + 1} / ${q.total}", game::home) {
-        if (wide && turn != null) {
-            HostCount(room, turn)
-            CancelQuiz(game, room)
-        }
+    val accessory: @Composable () -> Unit = {
         if (cast != null && cast.device != null) {
             FilledTonalButton(onClick = cast::stop, enabled = !cast.target.stopping,
                 colors = ButtonDefaults.filledTonalButtonColors(containerColor = Color(0xFFFFDFDA)),
-                contentPadding = PaddingValues(horizontal = Space.group)) {
-                Title(if (cast.target.stopping) "Stoppar …" else "Stoppa cast", 16, Color(0xFF942134))
+                contentPadding = PaddingValues(horizontal = Space.tight)) {
+                Title(if (cast.target.stopping) "Stoppar …" else "Stoppa cast", 15, Color(0xFF942134))
             }
         } else if (room.phase == "lobby") GameArt(R.drawable.sofa, 50)
         else if (room.playing) Tag("Du · ${room.ownScore} p")
     }
+    if (q != null && turn != null) {
+        val singleRow = wide && config.screenWidthDp >= 620 && LocalDensity.current.fontScale <= 1.15f
+        val count = "${room.answered} av ${room.players.size} svar"
+        QuestionHeader(q.index + 1, q.total, game::home, "Till startsidan", leading = {
+            if (singleRow) {
+                CancelQuiz(game, room)
+                FitText(count, Modifier.weight(1f).heightIn(max = 44.dp), 15, Muted)
+            }
+        }) {
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
+                if (singleRow) accessory()
+                RoomClock(turn, room)
+            }
+        }
+        if (!singleRow) Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
+            FitText(count, Modifier.weight(1f).heightIn(max = 46.dp), 15, Muted)
+            accessory()
+            CancelQuiz(game, room)
+        }
+    } else Header("Soffquiz", game::home) { accessory() }
     if (instructions) MirrorInstructions({ instructions = false }) {
         instructions = false
         present()
@@ -231,11 +248,6 @@ internal fun CancelQuiz(game: Game, room: Room, mirrored: Boolean = false) {
 }
 
 @Composable
-private fun HostCount(room: Room, turn: RoomTurn) {
-    Copy(room.tally ?: "${room.answered} av ${room.players.size} svar · ${turn.seconds} s", size = 14)
-}
-
-@Composable
 private fun HostQuestion(game: Game, page: Screen.Host, q: Question, turn: RoomTurn, wide: Boolean) {
     val room = page.room
     val compact = wide || LocalConfiguration.current.screenHeightDp < 720 || LocalDensity.current.fontScale > 1.15f
@@ -248,19 +260,21 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question, turn: RoomT
         felt = true
         haptic.performHapticFeedback(if (verdict) HapticFeedbackType.Confirm else HapticFeedbackType.Reject)
     }
-    if (!wide) Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
-        Box(Modifier.weight(1f)) { HostCount(room, turn) }
-        CancelQuiz(game, room)
+    val paper = Modifier.fillMaxWidth().questionPaper(q.category, turn.intro, compact)
+        .padding(horizontal = Space.group, vertical = if (compact) Space.tight else Space.group)
+    val prompt = if (q.question.length > 78) 22 else 26
+    if (wide) {
+        Row(paper, verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.group)) {
+            MovingTopic(q, turn.intro, Modifier.weight(1f).heightIn(max = 72.dp), originTop = 80.dp)
+            FitText(q.question, Modifier.weight(1.7f).heightIn(max = 84.dp).then(turn.reveal()), prompt)
+        }
+    } else {
+        Column(paper, horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.spacedBy(if (compact) Space.tight else Space.item)) {
+            MovingTopic(q, turn.intro, Modifier.heightIn(max = if (compact) 72.dp else 100.dp), originTop = 152.dp)
+            FitText(q.question, Modifier.fillMaxWidth().heightIn(max = if (compact) 80.dp else 116.dp).then(turn.reveal()), prompt)
+        }
     }
-    RoomProgress(turn, room.phase == "reveal")
-    MovingTopic(q, turn.intro, Modifier.heightIn(max = if (wide) 54.dp else if (compact) 72.dp else 100.dp),
-        originTop = if (wide) 80.dp else 152.dp)
-    FitText(q.question, Modifier.fillMaxWidth().heightIn(max = when {
-        wide -> 66.dp
-        compact -> 80.dp
-        else -> 116.dp
-    }).then(turn.reveal()), if (q.question.length > 78) 22 else 26)
     val columns = if (wide || LocalConfiguration.current.screenHeightDp < 600) 2 else 1
     val gap = if (compact) Space.tight else Space.item
     Column(verticalArrangement = Arrangement.spacedBy(gap)) {

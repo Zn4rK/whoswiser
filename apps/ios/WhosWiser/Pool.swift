@@ -98,7 +98,7 @@ struct ResultsView: View {
                     } else {
                         Text("Du är först med att klara den här omgången!")
                     }
-                }.frame(maxWidth: .infinity).foregroundStyle(Color.ink).multilineTextAlignment(.center).padding(Space.card).skyPanel()
+                }.frame(maxWidth: .infinity).foregroundStyle(Color.ink).multilineTextAlignment(.center).padding(Space.card).panel(.lavender)
                 if hasNext {
                     Button { game.startSet(result.category) } label: {
                         ActionLabel(game.selection == .set(result.category) ? "Öppnar frågan …" : "Spela igen", "arrow.right", .sun)

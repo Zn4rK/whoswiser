@@ -55,6 +55,11 @@ final class SmokeTests: XCTestCase {
         capture("Kategorier")
         mixed.tap()
         let answer = button("option-0")
+        let counter = app.staticTexts["play-progress"]
+        XCTAssertEqual(counter.label, "Fråga 1 av 10")
+        XCTAssertEqual(counter.frame.midX, app.frame.midX, accuracy: 18)
+        XCTAssertTrue(app.staticTexts["question-time"].exists)
+        XCTAssertFalse(app.progressIndicators.firstMatch.exists)
         XCTAssertTrue(app.staticTexts["room-category"].exists)
         let topic = app.descendants(matching: .any)["play-topic"].firstMatch
         XCTAssertTrue(topic.waitForExistence(timeout: 3))
@@ -71,7 +76,8 @@ final class SmokeTests: XCTestCase {
         XCTAssertEqual(topic.frame.midY, headingY, accuracy: 1)
         capture("Facit")
         continueButton.tap()
-        XCTAssertTrue(app.staticTexts["Fråga 2 av 10"].waitForExistence(timeout: 8))
+        let advancedCounter = XCTNSPredicateExpectation(predicate: NSPredicate(format: "label == 'Fråga 2 av 10'"), object: counter)
+        await fulfillment(of: [advancedCounter], timeout: 8)
         let secondAnswer = button("option-2")
         XCTAssertTrue(secondAnswer.isEnabled)
         XCTAssertFalse(app.buttons["continue"].exists)
@@ -199,6 +205,8 @@ final class SmokeTests: XCTestCase {
         XCTAssertTrue(progress.waitForExistence(timeout: 8))
         XCTAssertTrue(progress.label.hasPrefix("Fråga 1 av 2"))
         let mirroredTopic = readyRoomTopic()
+        XCTAssertTrue(app.staticTexts["question-time"].exists)
+        XCTAssertFalse(app.progressIndicators.firstMatch.exists)
         for i in 0..<4 { XCTAssertTrue(button("room-answer-\(i)").isHittable) }
         let roomCategory = app.staticTexts["room-category"].firstMatch
         XCTAssertEqual(roomCategory.label, votedSubject)
@@ -281,6 +289,8 @@ final class SmokeTests: XCTestCase {
         XCTAssertTrue(progress.waitForExistence(timeout: 5))
         XCTAssertTrue(progress.label.hasPrefix("Fråga 1 av 5"))
         let hostTopic = readyRoomTopic()
+        XCTAssertTrue(app.staticTexts["question-time"].exists)
+        XCTAssertFalse(app.progressIndicators.firstMatch.exists)
         let mixedSubject = roomCategory.label
         XCTAssertNotEqual(mixedSubject, "Blandat")
         button("room-answer-1").tap()
@@ -364,7 +374,9 @@ final class SmokeTests: XCTestCase {
         capture("Duell")
         category.tap()
         // The player picking a category goes straight into their round.
-        XCTAssertTrue(app.staticTexts["Fråga 1 av 3"].waitForExistence(timeout: 8))
+        XCTAssertTrue(counter.waitForExistence(timeout: 8))
+        XCTAssertEqual(counter.label, "Fråga 1 av 3")
+        XCTAssertTrue(app.staticTexts["question-time"].exists)
         button("option-1").tap()
         _ = button("continue")
         capture("Duellfacit")

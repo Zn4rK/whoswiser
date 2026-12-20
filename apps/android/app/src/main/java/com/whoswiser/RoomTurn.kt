@@ -17,7 +17,7 @@ internal class RoomTurn(
 ) {
     val started by derivedStateOf { intro.value.elapsed >= 0L }
     val canAnswer by derivedStateOf { started && left.longValue > 0L }
-    val seconds by derivedStateOf { (left.longValue + 999L) / 1000L }
+    val seconds by derivedStateOf { secondsLeft(left.longValue) }
     val remaining get() = left.longValue
 
     fun reveal(index: Int = -1): Modifier {
@@ -42,16 +42,11 @@ internal fun rememberRoomTurn(page: Screen.Host, q: Question): RoomTurn {
     return remember(intro, left) { RoomTurn(intro, left, q.timeLimitMs) }
 }
 
-/** Only this small composable reads the sub-second countdown. */
 @Composable
-internal fun RoomProgress(turn: RoomTurn, revealed: Boolean, mirrored: Boolean = false) {
-    Box(Modifier.graphicsLayer { alpha = turn.intro.value.reveal() }) {
-        if (revealed) Bar(1f, Mint)
-        else Bar(turn.remaining.toFloat() / turn.limit, when {
-            turn.remaining < 5_000L -> Coral
-            mirrored -> Mint
-            else -> Grape
-        })
+internal fun RoomClock(turn: RoomTurn, room: Room) {
+    if (room.phase == "reveal") Verdict("${room.players.count { it.choice == room.correctChoice }} / ${room.players.size} rätt", Mint)
+    else Box(Modifier.graphicsLayer { alpha = turn.intro.value.reveal() }) {
+        Countdown(turn.limit) { turn.remaining }
     }
 }
 

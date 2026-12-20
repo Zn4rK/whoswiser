@@ -91,7 +91,7 @@ private fun Ballot(game: Game, room: Room, voting: Voting, close: () -> Unit) {
     Dialog(onDismissRequest = { if (!game.busy) close() }, properties = DialogProperties(usePlatformDefaultWidth = false)) {
         val focus = LocalFocusManager.current
         Column(Modifier.widthIn(max = 540.dp).fillMaxWidth().safeDrawingPadding().imePadding().padding(Space.group)
-            .surfaceFace(SkyFloor, RoundedCornerShape(ShapeSize.panel.dp)).padding(Space.panel),
+            .surfaceFace(Ivory, RoundedCornerShape(ShapeSize.panel.dp)).padding(Space.panel),
             verticalArrangement = Arrangement.spacedBy(Space.tight)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Title("Din röst", 25, modifier = Modifier.weight(1f))

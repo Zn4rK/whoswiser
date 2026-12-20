@@ -36,16 +36,16 @@ fun Play(game: Game, page: Screen.Play) {
             delay(if (elapsed < 0) -elapsed else minOf(65L, q.timeLimitMs - elapsed))
         }
     }
-    Header("Fråga ${q.index + 1} av ${q.total}", game::back) {
+    QuestionHeader(q.index + 1, q.total, game::back, "Stäng frågan") {
         when {
-            answer != null -> Tag(when {
+            answer != null -> Verdict(when {
                 answer.correct -> "Rätt!"
                 answer.timedOut -> "Tiden är ute"
                 else -> "Fel svar"
-            }, Ink, if (answer.correct) Mint else Coral)
-            page.locked -> Tag(if (game.busy) "Skickar …" else "Paus", Ink, Sun)
+            }, if (answer.correct) Mint else Coral)
+            page.locked -> Verdict(if (game.busy) "Skickar …" else "Paus", Sun)
             else -> Box(Modifier.graphicsLayer { alpha = intro.value.reveal() }) {
-                Tag("${((q.timeLimitMs - elapsed.coerceAtLeast(0) + 999) / 1000).coerceAtLeast(0)} s")
+                Countdown(q.timeLimitMs) { q.timeLimitMs - elapsed.coerceAtLeast(0) }
             }
         }
     }
@@ -63,15 +63,14 @@ fun Play(game: Game, page: Screen.Play) {
     }
 
     // The title, question and choices keep the same layout through the verdict.
-    val waiting = elapsed < 0
+    val waiting by remember(page.start) { derivedStateOf { elapsed < 0 } }
     val conceal = if (waiting) Modifier.clearAndSetSemantics { } else Modifier
-    Box(Modifier.graphicsLayer { alpha = intro.value.reveal() }) {
-        if (answer == null) Bar(1f - elapsed / q.timeLimitMs.toFloat(), if (q.timeLimitMs - elapsed < 4000) Coral else Grape)
-        else Bar(1f, if (answer.correct) Mint else Coral)
-    }
-    MovingTopic(q, intro)
-    Box(Modifier.fillMaxWidth().then(conceal).reveal(intro), contentAlignment = Alignment.Center) {
-        Title(q.question, if (q.question.length > 78) 22 else 26, centered = true)
+    Column(Modifier.fillMaxWidth().questionPaper(q.category, intro).padding(Space.panel),
+        verticalArrangement = Arrangement.spacedBy(Space.group), horizontalAlignment = Alignment.CenterHorizontally) {
+        MovingTopic(q, intro, originTop = 100.dp)
+        Box(Modifier.fillMaxWidth().then(conceal).reveal(intro), contentAlignment = Alignment.Center) {
+            Title(q.question, if (q.question.length > 78) 22 else 26, centered = true)
+        }
     }
     Column(conceal, verticalArrangement = Arrangement.spacedBy(Space.item)) {
         q.options.forEachIndexed { index, text ->
@@ -144,7 +143,7 @@ internal fun Option(
     val fill by animateColorAsState(color, if (mark == AnswerMark.Locked) snap() else tween(105), label = "Svar")
     Tile(color = fill, action = action, radius = ShapeSize.action, padding = if (compact || reserveNames) Space.tight else Space.item) {
         // A single row of names fits without shifting the other answers down on reveal.
-        Row(Modifier.heightIn(min = if (reserveNames) 50.dp else 0.dp),
+        Row(Modifier.heightIn(min = if (reserveNames) 50.dp else if (compact) 32.dp else 40.dp),
             horizontalArrangement = Arrangement.spacedBy(if (compact) Space.tight else Space.item),
             verticalAlignment = Alignment.CenterVertically) {
             val badge = if (color == Color.White) palette[index] else Color.White

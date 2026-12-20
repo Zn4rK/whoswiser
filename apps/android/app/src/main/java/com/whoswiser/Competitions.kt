@@ -81,7 +81,7 @@ fun Match(game: Game, duel: Duel) {
             }
         }
         "wait" -> {
-            SkyOwl(110.dp)
+            Owl(110.dp)
             Title(duel.other?.let { "Nu är det $it som spelar!" } ?: "Väntar på en vän", 23, centered = true)
             Copy("Duellen uppdateras automatiskt.", centered = true)
         }
@@ -199,7 +199,6 @@ fun Ready(game: Game, ticket: Ticket) {
     TopicLabel(ticket.category ?: MIXED, size = 21)
     Copy("${ticket.questionCount} frågor. Flest rätt vinner och vid lika resultat avgör tiden.", centered = true)
     if (ticket.answered > 0) {
-        Bar(ticket.answered.toFloat() / ticket.questionCount)
         Copy("${ticket.answered} av ${ticket.questionCount} besvarade")
     }
     CTA(if (game.busy) "Öppnar …" else if (ticket.answered > 0) "Fortsätt" else "Starta", enabled = !game.busy) {

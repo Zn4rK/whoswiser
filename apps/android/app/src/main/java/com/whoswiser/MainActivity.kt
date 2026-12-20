@@ -44,7 +44,7 @@ class MainActivity : AppCompatActivity() {
                 }
             }
             MaterialTheme(typography = gameTypography, colorScheme = lightColorScheme(primary = Grape, onPrimary = Color.White,
-                background = SkyFloor, surface = Color.White, onSurface = Ink, onBackground = Ink,
+                background = Ivory, surface = Color.White, onSurface = Ink, onBackground = Ink,
                 secondary = Grape, secondaryContainer = Lilac, onSecondaryContainer = Ink,
                 outline = Color(0xFF8579A7), surfaceContainerHigh = Color.White)) {
                 Quiz(game)
@@ -127,14 +127,8 @@ private fun Quiz(game: Game) {
     }
     val chrome = if (presenting) Modifier else Modifier.safeDrawingPadding().imePadding()
     val scroll = key(route) { rememberScrollState() }
-    Box(Modifier.fillMaxSize().background(SkyFloor), Alignment.TopCenter) {
-        val skyHeight = when {
-            presenting -> null
-            page == Screen.Welcome -> 412.dp
-            page == Screen.Home -> 349.dp
-            else -> 280.dp
-        }
-        Sky(skyHeight, Modifier.offset { androidx.compose.ui.unit.IntOffset(0, if (presenting) 0 else -scroll.value) })
+    Box(Modifier.fillMaxSize().background(Ivory), Alignment.TopCenter) {
+        PaperEdges()
         Box(Modifier.fillMaxSize().then(chrome), Alignment.TopCenter) {
             if (presenting && page is Screen.Host) {
                 Presentation(game, page) { presenting = false }

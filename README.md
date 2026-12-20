@@ -27,7 +27,7 @@ from the app. Account deletion is available in Profile and [on the web](https://
 The custom vector lettering in `brand/wordmark.svg` is the source for every client. To refresh
 the shared iOS and Android resource, run
 `rsvg-convert -w 1850 brand/wordmark.svg -o brand/wordmark.png` from the repository root.
-The original owl, illustrated sky and three game mode icons live in `brand/`.
+The original owl, wordmark and three game mode icons live in `brand/`.
 The native projects include PNG icons directly. For the web, export each icon with
 `cwebp -q 91 brand/sofa.png -o brand/sofa.webp` and repeat for `duel` and `trophy`.
 The native apps use bundled Nunito with a shared spacing scale and the web
@@ -61,11 +61,16 @@ guest web page and the Cast receiver share a 650 ms intro window before the
 20-second timer. Reduced motion keeps the header in place. Resuming a question
 uses the remaining time without replaying the entrance.
 
+The question sits on a folded card with a tint chosen by category. Peach, lilac,
+mint and butter repeat in taxonomy order. A single counter shows the current
+question and total. Screen readers announce the whole phrase, e.g. “Fråga 1 av 10”.
+A ring shows the seconds remaining.
+
 <p>
   <img src="screens/native/android-categories.png" width="23%" alt="Category list on Android">
-  <img src="screens/native/android-topic.png" width="23%" alt="Topic and answer on Android">
+  <img src="screens/native/android-topic.png" width="23%" alt="Question card on Android">
   <img src="screens/native/ios-categories.png" width="23%" alt="Category list on iOS">
-  <img src="screens/native/ios-topic.png" width="23%" alt="Topic and answer on iOS">
+  <img src="screens/native/ios-topic.png" width="23%" alt="Question card on iOS">
 </p>
 
 ```sh
@@ -136,8 +141,8 @@ that expose [Samsung AppCommon](https://developer.samsung.com/smarttv/develop/gu
 can also pause their in-app screensaver. A [Cast session's idle timeout](https://developers.google.com/cast/docs/reference/web_receiver/cast.framework.CastReceiverOptions)
 is separate from TV panel protection, which the TV firmware ultimately controls.
 
-In the lobby and during play, the Cast receiver and TV page animate the illustrated
-sky and glints independently of the QR code and question cards. These CSS animations
+In the lobby and during play, the Cast receiver and TV page animate small drawings in
+the margins independently of the QR code and question cards. These CSS animations
 work even if the receiver cannot play the silent 99 KiB lighting loop. It is fetched
 once per TV session. Reduced motion disables the animation and skips the download.
 The backdrop and screen lock pause when the display is hidden, the game finishes
@@ -248,7 +253,7 @@ SOFFQUIZ_IDLE_MS=15000 node scripts/e2e-soffquiz.mjs
 ```
 
 The Soffquiz test checks the app handoff and room entry, decodes the rendered QR code, votes for seven questions,
-reloads one guest and starts another game on the same connections. It measures the median time from a click to the local answer lock and the server verdict in the DOM. It checks cloud motion, QR stability, scores, facts, traffic,
+reloads one guest and starts another game on the same connections. It measures the median time from a click to the local answer lock and the server verdict in the DOM. It checks motion in the margins, QR stability, scores, facts, traffic,
 text fit and mute controls. It cancels a round, checks the category in a mixed game,
 stops Cast mid-question, checks the TV releases its socket and wake lock, and completes
 the quiz on the phones. It also checks departures, rejoining and removal. The script runs two guests, a TV and a Cast receiver in Chrome. It simulates the native

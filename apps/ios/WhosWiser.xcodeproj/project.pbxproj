@@ -19,7 +19,6 @@
 		B3F648CD8044892F2AF39B9B /* RoomBallot.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC4412869213F05448F31213 /* RoomBallot.swift */; };
 		47F648CD8044892F2AF391EB /* TV.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE3492869213F05448F31881 /* TV.swift */; };
 		52194543FEC52EED1BC77935 /* owl.png in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269279 /* owl.png */; };
-		52194543FEC52EED1BC77940 /* sky.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269280 /* sky.jpg */; };
 		52194543FEC52EED1BC77941 /* sofa.png in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269281 /* sofa.png */; };
 		52194543FEC52EED1BC77942 /* trophy.png in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269282 /* trophy.png */; };
 		52194543FEC52EED1BC77943 /* duel.png in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269283 /* duel.png */; };
@@ -80,7 +79,6 @@
 		87B67BC2BFC6229B862449FC /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		8D2BF86D1B3955D065C140F4 /* Profile.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Profile.swift; sourceTree = "<group>"; };
 		8EDF4873850F476F56269279 /* owl.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = owl.png; path = ../../brand/owl.png; sourceTree = "<group>"; };
-		8EDF4873850F476F56269280 /* sky.jpg */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.jpeg; name = sky.jpg; path = ../../brand/sky.jpg; sourceTree = "<group>"; };
 		8EDF4873850F476F56269281 /* sofa.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = sofa.png; path = ../../brand/sofa.png; sourceTree = "<group>"; };
 		8EDF4873850F476F56269282 /* trophy.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = trophy.png; path = ../../brand/trophy.png; sourceTree = "<group>"; };
 		8EDF4873850F476F56269283 /* duel.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = duel.png; path = ../../brand/duel.png; sourceTree = "<group>"; };
@@ -147,7 +145,6 @@
 				6E9042D23191761FE7A8EC20 /* WhosWiser */,
 				C06AB00A1010101010101010 /* Categories.xcassets */,
 				8EDF4873850F476F56269279 /* owl.png */,
-				8EDF4873850F476F56269280 /* sky.jpg */,
 				8EDF4873850F476F56269281 /* sofa.png */,
 				8EDF4873850F476F56269282 /* trophy.png */,
 				8EDF4873850F476F56269283 /* duel.png */,
@@ -303,7 +300,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				52194543FEC52EED1BC77935 /* owl.png in Resources */,
-				52194543FEC52EED1BC77940 /* sky.jpg in Resources */,
 				52194543FEC52EED1BC77941 /* sofa.png in Resources */,
 				52194543FEC52EED1BC77942 /* trophy.png in Resources */,
 				52194543FEC52EED1BC77943 /* duel.png in Resources */,
@@ -391,7 +387,7 @@
 			buildSettings = {
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 14;
+				CURRENT_PROJECT_VERSION = 15;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -399,7 +395,7 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.6.0;
+				MARKETING_VERSION = 0.6.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.whoswiser.app.uitests;
 				SDKROOT = iphoneos;
 				SWIFT_VERSION = 5.0;
@@ -416,7 +412,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 14;
+				CURRENT_PROJECT_VERSION = 15;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = WhosWiser/Info.plist;
@@ -425,7 +421,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.6.0;
+				MARKETING_VERSION = 0.6.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.whoswiser.app;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -440,7 +436,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 14;
+				CURRENT_PROJECT_VERSION = 15;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = WhosWiser/Info.plist;
@@ -449,7 +445,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.6.0;
+				MARKETING_VERSION = 0.6.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.whoswiser.app;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -576,7 +572,7 @@
 			buildSettings = {
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 14;
+				CURRENT_PROJECT_VERSION = 15;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -584,7 +580,7 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.6.0;
+				MARKETING_VERSION = 0.6.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.whoswiser.app.uitests;
 				SDKROOT = iphoneos;
 				SWIFT_VERSION = 5.0;

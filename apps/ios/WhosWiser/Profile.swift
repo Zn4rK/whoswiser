@@ -19,7 +19,7 @@ struct ProfileView: View {
                         }
                     }.foregroundStyle(Color.ink)
                     Spacer()
-                }.padding(Space.card).skyPanel()
+                }.padding(Space.card).panel(.lavender)
             }
             AccountPanel().disabled(game.selection != nil)
             if let profile {

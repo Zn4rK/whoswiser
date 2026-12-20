@@ -1,5 +1,18 @@
 import Foundation
 
+struct QuizTime {
+    let fraction: CGFloat
+    let seconds: Int
+
+    init(remaining: Duration, limitMs: Double) {
+        let time = remaining.components
+        let milliseconds = Double(time.seconds) * 1000 + Double(time.attoseconds) / 1e15
+        let left = min(max(0, limitMs), max(0, milliseconds))
+        fraction = CGFloat(left / max(1, limitMs))
+        seconds = Int(ceil(left / 1000))
+    }
+}
+
 /// The first server snapshot for this slot defines one pair of local instants.
 /// A later tally, reconnect or result must not move either of them.
 struct RoomQuestionClock: Equatable {

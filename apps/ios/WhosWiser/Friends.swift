@@ -173,7 +173,7 @@ struct FriendsView: View {
                     ActionLabel("Lägg till vän", "person.badge.plus", .sun)
                 }.accessibilityIdentifier("add-friend")
             }
-        }.padding(Space.card).skyPanel()
+        }.padding(Space.card).panel(.lavender)
     }
 
     private func request() {

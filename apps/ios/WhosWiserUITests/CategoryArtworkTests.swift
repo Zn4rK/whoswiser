@@ -16,9 +16,11 @@ final class CategoryArtworkTests: XCTestCase {
             $0.compare($1, locale: Locale(identifier: "sv_SE")) == .orderedAscending
         }
         XCTAssertEqual(CategoryArtwork.categories, expected, "The instant picker must omit aliases and Blandat.")
-        for topic in catalog.categories {
+        for (index, topic) in catalog.categories.enumerated() {
             XCTAssertEqual(CategoryArtwork.name(for: topic.sv), topic.id)
             XCTAssertEqual(CategoryArtwork.name(for: topic.id), topic.id)
+            XCTAssertEqual(CategoryArtwork.paperIndex(for: topic.sv), index % 4)
+            XCTAssertEqual(CategoryArtwork.paperIndex(for: topic.id), index % 4)
         }
         for id in catalog.categories.map(\.id) + ["mixed", "unknown"] {
             let artwork = try XCTUnwrap(UIImage(named: id, in: bundle, compatibleWith: nil), id)
@@ -41,6 +43,7 @@ final class CategoryArtworkTests: XCTestCase {
             "Film och tv": "film", "Film & TV": "film", "Sport och spel": "sport", "Samhälle": "vardag-och-traditioner"
         ] {
             XCTAssertEqual(CategoryArtwork.name(for: old), canonical)
+            XCTAssertEqual(CategoryArtwork.paperIndex(for: old), CategoryArtwork.paperIndex(for: canonical))
         }
         XCTAssertEqual(CategoryArtwork.name(for: "Blandat"), "mixed")
         XCTAssertEqual(CategoryArtwork.name(for: "mixed"), "mixed")

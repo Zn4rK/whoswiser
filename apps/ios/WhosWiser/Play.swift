@@ -39,29 +39,45 @@ struct PlayView: View {
 
     var body: some View {
         VStack(spacing: 0) {
-            HStack {
+            HStack(spacing: 0) {
                 Button {
                     if result != nil || failed { dismiss() } else { showExit = true }
                 } label: {
                     Image(systemName: "xmark").font(.rounded(18)).frame(width: Layout.target, height: Layout.target).panel(.white, radius: 22)
                 }.accessibilityLabel("Avsluta")
-                if let question { progress(question) }
-                else { Spacer() }
-            }.padding(.horizontal, Space.page).padding(.vertical, Space.item)
+                Spacer()
+                if let question { status(question) }
+            }
+            .frame(height: 52)
+            .overlay {
+                if let question { QuestionCounter(index: question.index, total: question.total) }
+            }
+            .padding(.horizontal, Space.page).padding(.vertical, Space.compact)
             if let question {
                 GeometryReader { geo in
-                    let title = TopicHeading(question, content: CGSize(width: geo.size.width - 2 * Space.page, height: geo.size.height))
+                    let compact = geo.size.height < 630
+                    let inset = compact ? Space.item : Space.card
+                    let width = max(1, geo.size.width - Space.page * 2)
+                    let title = TopicHeading(question, content: CGSize(width: width - 2 * inset, height: geo.size.height),
+                                             compact: geo.size.height < 400 && width > 460, size: compact ? 0.94 : 1)
                     let start = deadline.advanced(by: .milliseconds(-question.timeLimitMs))
                     TopicTimeline(start: start, started: started) { motion in
                         ScrollView {
-                            VStack(spacing: Space.row) {
-                                title.view(motion)
-                                prompt(question)
-                                    .topicEntrance(motion.question)
-                                    .accessibilityHidden(!started)
-                                VStack(spacing: Space.item) {
+                            VStack(spacing: compact ? Space.item : Space.card) {
+                                VStack(spacing: compact ? Space.item : Space.row) {
+                                    title.view(motion)
+                                    Text(question.question)
+                                        .font(.rounded(compact ? 21 : question.question.count > 85 ? 23 : 26, .heavy))
+                                        .multilineTextAlignment(.center).foregroundStyle(Color.ink)
+                                        .lineLimit(compact ? 6 : 8).minimumScaleFactor(0.78)
+                                        .frame(maxWidth: .infinity, maxHeight: compact ? 130 : 224)
+                                        .topicEntrance(motion.question).accessibilityHidden(!started)
+                                }
+                                .padding(inset).frame(width: width).frame(minHeight: compact ? 174 : 208)
+                                .questionPaper(question.category, motion: motion)
+                                VStack(spacing: compact ? Space.compact : Space.item) {
                                     ForEach(question.options.indices, id: \.self) { i in
-                                        option(question, i)
+                                        option(question, i, compact: compact)
                                             .topicEntrance(motion.answer(i))
                                     }
                                 }
@@ -77,7 +93,7 @@ struct PlayView: View {
                                 }
                                 if let result { details(result) }
                             }
-                            .frame(width: max(1, geo.size.width - Space.page * 2))
+                            .frame(width: width)
                             .padding(.horizontal, Space.page).padding(.top, Space.item).padding(.bottom, Space.bottom)
                         }
                         .scrollDisabled(!started)
@@ -95,7 +111,7 @@ struct PlayView: View {
         }
         .frame(maxWidth: Layout.pageLimit).frame(maxWidth: .infinity, maxHeight: .infinity)
         .background {
-            Sky(height: 460, veil: 0.62).ignoresSafeArea()
+            PaperBackground().ignoresSafeArea()
         }
         .toolbar(.hidden, for: .navigationBar)
         .buttonStyle(Press())
@@ -113,52 +129,28 @@ struct PlayView: View {
         }
     }
 
-    private func progress(_ q: Question) -> some View {
-        HStack(spacing: Space.item) {
-            Text("Fråga \(q.index + 1) av \(q.total)").font(.rounded(16)).foregroundStyle(Color.ink)
-            HStack(spacing: Space.detail) {
-                ForEach(0..<q.total, id: \.self) { index in
-                    Capsule().fill(index < q.index ? Color.sea : index == q.index ? .violet : .ink.opacity(0.12))
-                        .frame(height: 6)
-                }
-            }.accessibilityHidden(true)
-        }.padding(.leading, Space.compact)
-    }
-
-    private func prompt(_ q: Question) -> some View {
-        VStack(spacing: Space.item) {
-            Text(q.question).font(.rounded(q.question.count > 85 ? 22 : 26, .heavy))
+    @ViewBuilder private func status(_ q: Question) -> some View {
+        if let result {
+            VStack(spacing: 0) {
+                Text(result.correct ? "Rätt!" : result.timedOut ? "Tiden är ute" : "Fel svar")
+                    .font(.rounded(16, .heavy)).lineLimit(2)
+                if !result.timedOut { Text(seconds(result.elapsedMs)).font(.rounded(13, .bold)).lineLimit(1) }
+            }.foregroundStyle(Color.ink).multilineTextAlignment(.center).minimumScaleFactor(0.78)
+                .frame(width: 72, height: 50)
+                .panel(result.correct ? .sea : result.timedOut ? .sun : .coral, radius: 18)
+                .accessibilityElement(children: .combine).accessibilityIdentifier("verdict")
+                .pop(on: result.correct)
+        } else if locked {
+            Text(failedAnswer ? "Avbrott" : choice == nil ? "Tiden är ute" : "Svar valt")
+                .font(.rounded(15, .heavy)).lineLimit(2).minimumScaleFactor(0.78)
                 .multilineTextAlignment(.center).foregroundStyle(Color.ink)
-            // Reserve the same row for the timer, selection and verdict.
-            Group {
-                if let result {
-                    HStack {
-                        Text(result.correct ? "Rätt!" : result.timedOut ? "Tiden är ute" : "Fel svar")
-                        if !result.timedOut { Text(seconds(result.elapsedMs)) }
-                    }.font(.rounded(17, .heavy)).padding(.horizontal, Space.card).padding(.vertical, Space.compact)
-                        .background(result.correct ? Color.sea : .sun, in: Capsule())
-                        .accessibilityElement(children: .combine)
-                        .accessibilityIdentifier("verdict")
-                } else if locked {
-                    HStack(spacing: Space.compact) {
-                        Text(failedAnswer ? "Svaret kunde inte skickas" : choice == nil ? "Tiden är ute" : "Svar valt")
-                    }.font(.rounded(16, .bold)).foregroundStyle(Color.ink)
-                } else {
-                    TimelineView(.periodic(from: .now, by: 0.1)) { _ in
-                        let time = ContinuousClock.now.duration(to: deadline).components
-                        let left = min(q.timeLimitMs / 1000, max(0, Double(time.seconds) + Double(time.attoseconds) / 1e18))
-                        HStack {
-                            ProgressView(value: min(1, left * 1000 / q.timeLimitMs))
-                                .tint(left < 5 ? .red : .violet).scaleEffect(x: 1, y: 1.8)
-                            Text("\(Int(ceil(left))) s").font(.rounded(18)).monospacedDigit().foregroundStyle(Color.ink)
-                        }
-                    }
-                }
-            }.frame(height: 38).pop(on: result?.correct == true)
+                .frame(width: 72, height: 50).panel(.butter, radius: 18)
+        } else {
+            CountdownRing(deadline: deadline, limitMs: q.timeLimitMs)
         }
     }
 
-    private func option(_ q: Question, _ i: Int) -> some View {
+    private func option(_ q: Question, _ i: Int, compact: Bool) -> some View {
         let right = result?.correctChoice == i
         let picked = choice == i
         let color: Color = right ? .sea : picked ? (result == nil ? .sun : .coral) : .white
@@ -171,13 +163,14 @@ struct PlayView: View {
             feedback.prepare()
         } label: {
             HStack(spacing: Space.item) {
-                AnswerKey(index: i, mark: right || picked ? mark : nil)
-                Text(q.options[i]).font(.rounded(18, .semibold)).multilineTextAlignment(.leading)
+                AnswerKey(index: i, mark: right || picked ? mark : nil, size: compact ? 32 : 36)
+                Text(q.options[i]).font(.rounded(compact ? 17 : 18, .bold)).multilineTextAlignment(.leading)
                 Spacer(minLength: 0)
                 if opponent != nil {
                     Avatar(name: opponent, size: 30).opacity(result?.opponent?.choice == i ? 1 : 0)
                 }
-            }.padding(.horizontal, Space.row).padding(.vertical, Space.item).frame(minHeight: 62)
+            }.padding(.horizontal, Space.row).padding(.vertical, compact ? Space.compact : Space.item)
+                .frame(minHeight: compact ? 52 : 64)
                 .panel(color, radius: Layout.buttonRadius)
         }
         .buttonStyle(AnswerPress())
@@ -316,6 +309,9 @@ struct TopicHeading {
     private let compactZoom: CGFloat
     private let categoryWidth: CGFloat
     private let topicWidth: CGFloat
+    var restingHeight: CGFloat {
+        compact ? max(lineHeight, 26 * size) + 8 * size : 46 * size + lineHeight * CGFloat(lines.rows.count)
+    }
 
     init(_ question: Question, content: CGSize, compact: Bool = false, size: CGFloat = 1) {
         self.question = question
@@ -379,6 +375,7 @@ struct TopicHeading {
         }
         .scaleEffect(compact ? 1 + (compactZoom - 1) * travel : 1)
         .offset(y: (lines.distance + 8) * travel)
+        .zIndex(1)
     }
 }
 

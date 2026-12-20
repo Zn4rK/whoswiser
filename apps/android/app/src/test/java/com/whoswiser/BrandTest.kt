@@ -1,5 +1,6 @@
 package com.whoswiser
 
+import androidx.compose.ui.graphics.Color
 import java.io.File
 import kotlinx.serialization.json.*
 import org.junit.Assert.*
@@ -15,6 +16,26 @@ class BrandTest {
         assertEquals(R.drawable.topic_die, topicIcon(MIXED))
         assertEquals(R.drawable.topic_sparkle, topicIcon("Framtida ämne"))
         assertFalse(topicIcon("Framtida ämne") in icons)
+    }
+
+    @Test fun paperFollowsTheTaxonomyEvenWhenThePickerIsAlphabetical() {
+        val colors = listOf(Color(0xFFFFE5D4), Color(0xFFE9E2FF), Color(0xFFD4F5E9), Color(0xFFFFEEBB))
+        val categories = Json.parseToJsonElement(File("../../../questions/taxonomy.json").readText())
+            .jsonObject.getValue("categories").jsonArray.map { it.jsonObject.getValue("sv").jsonPrimitive.content }
+        categories.forEachIndexed { index, name ->
+            assertEquals(name, colors[index % 4], topicPaper(name))
+        }
+        assertEquals(topicPaper("Djur"), topicPaper("Djur och natur"))
+        assertEquals(topicPaper("Språk och ord"), topicPaper("Språk"))
+        assertEquals(colors[1], topicPaper(MIXED))
+        assertEquals(colors[1], topicPaper("Framtida ämne"))
+    }
+
+    @Test fun countdownAndQuestionNarrationAreSharedAcrossModes() {
+        assertEquals("Fråga 1 av 10", questionLabel(1, 10))
+        assertEquals("Fråga 21 av 120", questionLabel(21, 120))
+        assertEquals(listOf(10L, 10L, 2L, 1L, 1L, 0L, 0L),
+            listOf(10_000L, 9_999L, 1_001L, 1_000L, 1L, 0L, -50L).map(::secondsLeft))
     }
 
     @Test fun categoriesAreSelectableBeforeCountsAndStayInPlaceWhenTheyArrive() {

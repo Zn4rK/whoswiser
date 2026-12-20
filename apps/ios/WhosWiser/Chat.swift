@@ -77,7 +77,7 @@ private struct Conversation: View {
         }
         .frame(maxWidth: Layout.pageLimit).frame(maxWidth: .infinity)
         .foregroundStyle(Color.ink).buttonStyle(Press())
-        .background { Sky(height: 410, veil: 0.65).ignoresSafeArea() }
+        .background { PaperBackground().ignoresSafeArea() }
         .toolbar(.hidden, for: .navigationBar)
         .safetyPrompts(social: social, prompt: $safety)
         .alert("Utmana \(person.name)?", isPresented: $challenge) {

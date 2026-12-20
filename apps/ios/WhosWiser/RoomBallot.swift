@@ -72,7 +72,7 @@ struct RoomBallot: View {
                 }.padding(Space.page)
             }
             .scrollDismissesKeyboard(.immediately)
-            .background { Sky(height: 360, veil: 0.72).ignoresSafeArea() }
+            .background { PaperBackground().ignoresSafeArea() }
             .safeAreaInset(edge: .bottom) {
                 VStack(spacing: Space.compact) {
                     if let error { Text(error).font(.footnote).foregroundStyle(.red) }

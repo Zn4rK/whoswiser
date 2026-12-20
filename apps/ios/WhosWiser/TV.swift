@@ -183,7 +183,7 @@ struct HostView: View {
                         Text("Samla gänget").font(.pageHeading)
                         Text("När rummet är klart kan vännerna skanna koden med mobilkameran och rösta på ämnen.")
                             .font(.gameBody).foregroundStyle(Color.muted)
-                    }.frame(maxWidth: .infinity, alignment: .leading).padding(Space.card).skyPanel()
+                    }.frame(maxWidth: .infinity, alignment: .leading).padding(Space.card).panel(.lavender)
                 }
                 if failed {
                     RetryView { await load() }
@@ -209,7 +209,7 @@ struct HostView: View {
         }
         .padding(.horizontal, Space.card).frame(maxWidth: Layout.pageLimit)
         .frame(maxWidth: .infinity).foregroundStyle(Color.ink).buttonStyle(Press())
-        .background { Sky(height: 355, veil: 0.69).ignoresSafeArea() }
+        .background { PaperBackground().ignoresSafeArea() }
     }
 
     private func controls(_ room: Room) -> some View {
@@ -340,7 +340,7 @@ struct HostView: View {
             }.frame(maxWidth: .infinity)
         }
         .padding(Space.card)
-        .skyPanel()
+        .panel(.lavender)
     }
 
     private func invitation(_ room: Room, centered: Bool = false) -> some View {
@@ -434,32 +434,31 @@ struct HostView: View {
         let wide = size.height < 450 && size.width >= 460
         let compact = size.height < 600
         let spacing = compact ? Space.compact : Space.item
-        let title = TopicHeading(question, content: size, compact: wide, size: compact ? 0.92 : 1)
+        let inset = compact ? Space.item : Space.row
+        let content = CGSize(width: size.width - 2 * inset, height: size.height)
+        let title = TopicHeading(question, content: content, compact: wide, size: compact ? 0.92 : 1)
         let font: CGFloat = wide ? 18 : compact || question.question.count > 85 ? 21 : 24
         return VStack(spacing: spacing) {
-            HStack(spacing: Space.compact) {
-                Text("Fråga \(room.index + 1) av \(room.total)")
-                    .accessibilityIdentifier("room-progress")
-                if room.phase == .question {
-                    TimelineView(.periodic(from: .now, by: 0.1)) { _ in
-                        let left = clock.secondsLeft()
-                        ProgressView(value: min(1, left * 1000 / question.timeLimitMs))
-                            .tint(left < 5 ? .red : .violet).scaleEffect(x: 1, y: 1.6)
-                        Text("\(Int(ceil(left))) s").monospacedDigit()
-                    }
-                } else { Spacer(minLength: 0) }
-                Label(size.width < 345 ? "\(room.answered)/\(room.players.count)" :
-                        "\(room.answered) av \(room.players.count) svar", systemImage: "person.2.fill")
-                    .pop(on: room.answered)
+            HStack {
+                Label("\(room.answered)/\(room.players.count)", systemImage: "person.2.fill")
+                    .accessibilityLabel("\(room.answered) av \(room.players.count) svar")
+                    .font(.rounded(15)).foregroundStyle(Color.violet)
+                    .lineLimit(1).minimumScaleFactor(0.76).pop(on: room.answered)
+                Spacer()
+                RoomTime(room: room, clock: clock, size: compact ? 40 : 46)
             }
-            .font(.rounded(15)).lineLimit(1).minimumScaleFactor(0.82).foregroundStyle(Color.violet)
+            .overlay { QuestionCounter(index: room.index, total: room.total, scale: compact ? 0.9 : 1, room: true) }
             TopicTimeline(start: clock.start, started: started) { motion in
                 VStack(spacing: spacing) {
-                    title.view(motion)
-                    Text(question.question).font(.rounded(font, .heavy)).multilineTextAlignment(.center)
-                        .lineLimit(wide ? 3 : 6).minimumScaleFactor(0.75)
-                        .frame(maxWidth: .infinity, maxHeight: wide ? 59 : compact ? 120 : 170)
-                        .topicEntrance(motion.question).accessibilityHidden(!started)
+                    VStack(spacing: spacing) {
+                        title.view(motion)
+                        Text(question.question).font(.rounded(font, .heavy)).multilineTextAlignment(.center)
+                            .lineLimit(wide ? 3 : 6).minimumScaleFactor(0.72)
+                            .frame(maxWidth: .infinity, maxHeight: wide ? 59 : compact ? 120 : 170)
+                            .topicEntrance(motion.question).accessibilityHidden(!started)
+                    }
+                    .padding(.horizontal, inset).padding(.vertical, wide ? Space.detail : inset)
+                    .frame(width: size.width).questionPaper(question.category, motion: motion)
                     VStack(spacing: spacing) {
                         ForEach(0..<(wide ? 2 : 4), id: \.self) { row in
                             HStack(spacing: spacing) {

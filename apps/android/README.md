@@ -50,6 +50,10 @@ Kör den lokala utvecklingsservern med `npm run dev:worker`. För varje emulator
 
 Kort får en ljus kontur. Brödtext i Nunito Medium växlar med fetare rubriker och knappar. I `Motion.kt` rör sig ugglan kort när vyn öppnas. Vanliga sidbyten flyttar innehållet högst 8 dp.
 
+Från 0.6.1 har alla skärmar en varm elfenbensvit grund (`#FFF9EF`), violett accent (`#6540E8`) och mörk text (`#251941`). `QuestionPaper.kt` ritar stilla dekorationer i ytterkanterna. Frågekortets vikta hörn och kontur ligger bakom rubriken så att ämnet kan röra sig fritt. Kategorierna växlar mellan persika, lavendel, mint och smörgult i ordningen från `questions/taxonomy.json`.
+
+Duell, Mot alla och Soffquiz delar frågeräknare och klocka, även vid skärmspegling. **1 / 10** läses upp som ”Fråga 1 av 10”. Ringen visar hur mycket tid som återstår och siffran i mitten anger antal sekunder avrundat uppåt. När svaret visas ligger rubriken och svarsalternativen kvar på samma plats. På en liggande soffquizskärm delar ämnet och frågan kortets bredd.
+
 I Duell, Mot alla och Soffquiz använder `TopicIntro.kt` de 650 ms som servern avsätter före frågans start. Kategori, ikon, rubrik och linje flyttas tillsammans till sin plats ovanför frågan. Rubrikens radbrytning ligger fast. Frågan och svaren tonas in under de sista 175 ms. Vid återupptagning styr återstående servertid vilken del av rörelsen som visas. Om systemets animationer är avstängda ligger rubriken direkt på sin slutplats. I båda fallen öppnas svaren från samma starttid.
 
 I Soffquiz behåller värdvyn och skärmspeglingen frågans starttid när poäng, svar eller anslutning uppdateras. När frågan stänger kan värden gå vidare direkt. På värdens telefon markeras det egna valet genast och servern bekräftar sedan om det var rätt. Vid spegling visas en neutral bekräftelse tills alla får se svaren. Höga skärmar har fyra breda svarsrader och i liggande eller kompakt helskärm används två kolumner.

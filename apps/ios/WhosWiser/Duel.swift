@@ -64,7 +64,7 @@ struct DuelView: View {
                 Text("Spela senast \(Date(timeIntervalSince1970: ms / 1000).formatted(.dateTime.locale(Locale(identifier: "sv_SE")).day().month().hour().minute()))")
                     .font(.rounded(14, .semibold))
             }
-        }.multilineTextAlignment(.center).foregroundStyle(Color.ink).padding(Space.card).skyPanel(radius: 28)
+        }.multilineTextAlignment(.center).foregroundStyle(Color.ink).padding(Space.card).panel(.lavender, radius: 28)
     }
 
     private func seat(_ name: String?, _ caption: String, _ color: Color) -> some View {

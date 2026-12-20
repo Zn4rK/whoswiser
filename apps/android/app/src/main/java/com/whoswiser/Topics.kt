@@ -7,6 +7,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
 
@@ -40,6 +41,13 @@ private val topicDrawables = mapOf(
 
 internal val bundledTopics = topicDrawables.keys.sortedWith(java.text.Collator.getInstance(swedish))
 
+// Keep the taxonomy order, independent of the localized A–Z order of the picker.
+private val paperColors = listOf(Color(0xFFFFE5D4), Color(0xFFE9E2FF), Color(0xFFD4F5E9), Color(0xFFFFEEBB))
+internal fun topicPaper(category: String): Color {
+    val index = topicDrawables.values.indexOf(topicIcon(category))
+    return if (index < 0) paperColors[1] else paperColors[index % paperColors.size]
+}
+
 @DrawableRes
 internal fun topicIcon(category: String): Int = when (category) {
     "Djur och natur" -> R.drawable.topic_djur
@@ -60,7 +68,7 @@ internal fun TopicIcon(category: String, size: Int = 40) {
 
 @Composable
 internal fun TopicLabel(category: String, size: Int = 17) {
-    Row(Modifier.surfaceFace(Apricot, RoundedCornerShape(ShapeSize.field.dp))
+    Row(Modifier.surfaceFace(topicPaper(category), RoundedCornerShape(ShapeSize.field.dp))
         .padding(horizontal = Space.item, vertical = Space.tight),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
         TopicIcon(category, (size + 7).coerceIn(24, 28))

@@ -1,6 +1,19 @@
 import XCTest
 
 final class TopicMotionTests: XCTestCase {
+    func testTimerRingClampsIntroAndExpiresAtDeadline() {
+        let intro = QuizTime(remaining: .milliseconds(20650), limitMs: 20000)
+        XCTAssertEqual(intro.fraction, 1)
+        XCTAssertEqual(intro.seconds, 20)
+        let midway = QuizTime(remaining: .milliseconds(10000), limitMs: 20000)
+        XCTAssertEqual(midway.fraction, 0.5)
+        XCTAssertEqual(midway.seconds, 10)
+        XCTAssertEqual(QuizTime(remaining: .milliseconds(1), limitMs: 20000).seconds, 1)
+        let done = QuizTime(remaining: .milliseconds(-150), limitMs: 20000)
+        XCTAssertEqual(done.fraction, 0)
+        XCTAssertEqual(done.seconds, 0)
+    }
+
     func testRoomClockKeepsOneServerStartFromIntroToReveal() {
         let now = ContinuousClock.now
         let clock = RoomQuestionClock(code: "ABC123", game: 1, index: 0, startsAt: 1650,
