@@ -64,7 +64,7 @@ internal fun ProviderOptions(game: Game) {
             Copy("Det gick inte att hämta inloggningssätten.", centered = true, size = 14)
             TextButton(onClick = { scope.launch { game.loadProviders() } }) { Text("Försök igen") }
         }
-        else -> Copy("Inloggning med Apple och Google är inte aktiverad än.", centered = true, size = 14)
+        else -> Copy("Inloggning är inte tillgänglig just nu.", centered = true, size = 14)
     }
 }
 

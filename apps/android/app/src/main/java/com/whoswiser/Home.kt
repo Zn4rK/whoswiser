@@ -10,6 +10,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowForward
 import androidx.activity.compose.BackHandler
 import androidx.compose.material.icons.rounded.Person
+import androidx.compose.material.icons.rounded.Lock
 import androidx.compose.material.icons.rounded.Settings
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -18,6 +19,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.*
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.input.*
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
@@ -157,7 +159,7 @@ fun Home(game: Game) {
                     Title("Ny duell", 22)
                     Copy(if (game.guest) "Kräver konto" else "Spela mot en vän", Ink, size = 14)
                 }
-                Forward()
+                DuelAction(game.guest)
             }
         }
         Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(Space.group)) {
@@ -166,15 +168,16 @@ fun Home(game: Game) {
         }
         Tile(Modifier.arrive(65), action = game::join, radius = ShapeSize.action, padding = Space.group) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-                Tag("ABC")
+                Icon(painterResource(R.drawable.ic_invite_code), null, tint = Grape,
+                    modifier = Modifier.size(36.dp).background(Lilac, CircleShape).padding(Space.tight))
                 Title("Ange duellkod", 18, modifier = Modifier.weight(1f))
-                Forward()
+                DuelAction(game.guest)
             }
         }
     }
     val turns = game.duels.count { it.action == "pick" || it.action == "play" }
     if (game.guest) {
-        Copy("Logga in för att spela dueller. Som gäst kan du spela Mot alla och Soffquiz.",
+        Copy("Logga in med Apple eller Google för att spela dueller.",
             centered = true, size = 15)
         return
     }
@@ -207,6 +210,12 @@ fun Home(game: Game) {
             }
         }
     }
+}
+
+@Composable
+private fun DuelAction(guest: Boolean) {
+    if (guest) Icon(Icons.Rounded.Lock, "Kräver konto", modifier = Modifier.size(19.dp), tint = Ink)
+    else Forward()
 }
 
 @Composable
