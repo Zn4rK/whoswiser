@@ -28,6 +28,7 @@ struct HostView: View {
     @Environment(\.isSceneCaptured) private var captured
     @Environment(\.dismiss) private var dismiss
     @State private var room: Room?
+    @State private var receipt: AnswerRuns.Receipt?
     @State private var pending: RoomMove?
     @State private var recovery = RoomRecovery()
     @State private var needsRetry = false
@@ -224,7 +225,9 @@ struct HostView: View {
                         lobby(room)
                         if let voting = room.voting { ballotSummary(room, voting) }
                     } else if room.phase == .finished {
-                        winnerPanel(room)
+                        RoomFinaleHeader(room: room)
+                        ScorePodium(room: room)
+                        RoomAwards(room: room)
                         Button { returnToLobby(room, action: .rematch) } label: { ActionLabel("Spela igen", "arrow.clockwise") }
                             .accessibilityIdentifier("room-rematch")
                         if !room.players.isEmpty {
@@ -270,6 +273,7 @@ struct HostView: View {
         .padding(.horizontal, Space.page).frame(maxWidth: Layout.pageLimit)
         .frame(maxWidth: .infinity).foregroundStyle(Color.ink).buttonStyle(Press())
         .background(LinearGradient.gameBackground.ignoresSafeArea())
+        .pointFlight(captured || presenting ? nil : receipt)
     }
 
     private func roomCode(_ room: Room) -> some View {
@@ -538,26 +542,6 @@ struct HostView: View {
         }.padding(Space.row).panel()
     }
 
-    private func winnerPanel(_ room: Room) -> some View {
-        HStack(spacing: Space.item) {
-            GameIcon.trophy.art(94)
-            VStack(alignment: .leading, spacing: Space.detail) {
-                Text("Slutresultat").font(.gameLabel(15))
-                Text(verbatim: room.winnerTitle)
-                    .font(.heading(28)).tracking(-0.5).lineLimit(3).minimumScaleFactor(0.75)
-                    .accessibilityAddTraits(.isHeader)
-                    .accessibilityIdentifier("room-winner")
-                if let first = room.players.first {
-                    Text("\(first.score) av \(room.total) rätt").font(.gameLabel(17))
-                }
-            }
-            .frame(maxWidth: .infinity, alignment: .leading)
-        }
-        .padding(Space.card)
-        .feature(source: UnitPoint(x: 0.19, y: 0.5))
-        .arrive()
-    }
-
     @ViewBuilder private func ranking(_ room: Room) -> some View {
         if room.phase == .lobby || room.phase == .reveal {
             Button { advance(room) } label: {
@@ -695,7 +679,7 @@ struct HostView: View {
                     }
                     Spacer()
                     feedback(room)
-                }.padding(.top, 5)
+                }.frame(minHeight: 44).padding(.top, 5)
             }
             if room.phase == .question && room.choice != nil && !captured && !presenting {
                 RoomFact(room: room)
@@ -715,6 +699,7 @@ struct HostView: View {
             HStack(spacing: Space.item) {
                 AnswerKey(index: index, mark: mark, pending: pending, size: 32,
                           celebrate: mine && correct && !shared)
+                    .pointSource(mine && correct && !shared)
                 VStack(alignment: .leading, spacing: 4) {
                     Text(title).font(.answerText(compact ? 17 : 18))
                     if !names.isEmpty {
@@ -746,7 +731,8 @@ struct HostView: View {
             let verdict: Mark = correct ? .right : .wrong
             Text(correct ? "Rätt! +1 poäng" : "Fel svar").font(.heading(16))
                 .lineLimit(1).minimumScaleFactor(0.8).accessibilityIdentifier("room-verdict")
-                .verdictBadge(verdict).layoutPriority(1)
+                .verdictBadge(verdict, streak: captured || presenting ? 0 : receipt?.count ?? 0)
+                .layoutPriority(1)
         } else {
             Text(room.choice != nil ? "Svar låst" : room.phase == .reveal || expired ? "Tiden är ute" :
                     pick != nil ? "Svar valt" : "Välj ett svar")
@@ -764,6 +750,15 @@ struct HostView: View {
             } else {
                 showVote = false
             }
+        }
+        if let correct = value.yourAnswerCorrect, let choice = value.choice, value.question != nil {
+            let mine = pending?.choice == choice && pending?.code == value.code &&
+                pending?.game == value.gameNumber && pending?.index == value.index
+            receipt = game.answerRuns.record("room/\(value.code)/\(value.gameNumber)", round: 0,
+                                             index: value.index, correct: correct,
+                                             submitted: mine && !captured && !presenting)
+        } else {
+            receipt = nil
         }
         if let move = pending, !move.stillOpen(in: value) {
             if move.choice != nil, value.code == move.code, value.gameNumber == move.game, value.index == move.index,

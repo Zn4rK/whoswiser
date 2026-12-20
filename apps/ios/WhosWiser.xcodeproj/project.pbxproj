@@ -23,9 +23,7 @@
 		B3F648CD8044892F2AF39B9B /* RoomBallot.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC4412869213F05448F31213 /* RoomBallot.swift */; };
 		47F648CD8044892F2AF391EB /* TV.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE3492869213F05448F31881 /* TV.swift */; };
 		52194543FEC52EED1BC77935 /* owl.png in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269279 /* owl.png */; };
-		42394543FEC52EED1CC77098 /* owl_wave.webp in Resources */ = {isa = PBXBuildFile; fileRef = 89DA4873850F476F56269098 /* owl_wave.webp */; };
-		42394543FEC52EED1CC77099 /* owl_spin.webp in Resources */ = {isa = PBXBuildFile; fileRef = 89DA4873850F476F56269099 /* owl_spin.webp */; };
-		42394543FEC52EED1CC770A0 /* owl_peek.webp in Resources */ = {isa = PBXBuildFile; fileRef = 89DA4873850F476F562690A0 /* owl_peek.webp */; };
+		42394543FEC52EED1CC77098 /* owl.bin in Resources */ = {isa = PBXBuildFile; fileRef = 89DA4873850F476F56269098 /* owl.bin */; };
 		42394543FEC52EED1CC770A1 /* motion_duel.webp in Resources */ = {isa = PBXBuildFile; fileRef = 89DA4873850F476F562690A1 /* motion_duel.webp */; };
 		42394543FEC52EED1CC770A2 /* motion_trophy.webp in Resources */ = {isa = PBXBuildFile; fileRef = 89DA4873850F476F562690A2 /* motion_trophy.webp */; };
 		42394543FEC52EED1CC770A3 /* motion_sofa.webp in Resources */ = {isa = PBXBuildFile; fileRef = 89DA4873850F476F562690A3 /* motion_sofa.webp */; };
@@ -50,6 +48,8 @@
 		8EA935C4D1CAB1B3834A74B6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 87B67BC2BFC6229B862449FC /* Assets.xcassets */; };
 		974C5ABCC5D39ADE19E88ABD /* Pool.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57F0F477FB4E25A4521831AF /* Pool.swift */; };
 		A1E833471ED9F19168436361 /* Design.swift in Sources */ = {isa = PBXBuildFile; fileRef = B368283C7F682FB8524BCA07 /* Design.swift */; };
+		A1E833471ED9F1916843636D /* OwlRig.swift in Sources */ = {isa = PBXBuildFile; fileRef = B368283C7F682FB8524BCA0D /* OwlRig.swift */; };
+		A1E833471ED9F1916843636E /* Owl.metal in Sources */ = {isa = PBXBuildFile; fileRef = B368283C7F682FB8524BCA0E /* Owl.metal */; };
 		B053C65E5CB344880E91969C /* SmokeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC847B943AF155A4C203276 /* SmokeTests.swift */; };
 		CAA870AA711AA01111111042 /* SocialTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAA870AA711AA01111111041 /* SocialTests.swift */; };
 		CAA870AA711AA01111111003 /* SocialModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAA870AA711AA01111111001 /* SocialModels.swift */; };
@@ -101,9 +101,7 @@
 		87B67BC2BFC6229B862449FC /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		8D2BF86D1B3955D065C140F4 /* Profile.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Profile.swift; sourceTree = "<group>"; };
 		8EDF4873850F476F56269279 /* owl.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = owl.png; path = ../../brand/owl.png; sourceTree = "<group>"; };
-		89DA4873850F476F56269098 /* owl_wave.webp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file; name = owl_wave.webp; path = ../../brand/owl_wave.webp; sourceTree = "<group>"; };
-		89DA4873850F476F56269099 /* owl_spin.webp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file; name = owl_spin.webp; path = ../../brand/owl_spin.webp; sourceTree = "<group>"; };
-		89DA4873850F476F562690A0 /* owl_peek.webp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file; name = owl_peek.webp; path = ../../brand/owl_peek.webp; sourceTree = "<group>"; };
+		89DA4873850F476F56269098 /* owl.bin */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file; name = owl.bin; path = ../../brand/owl.bin; sourceTree = "<group>"; };
 		89DA4873850F476F562690A1 /* motion_duel.webp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file; name = motion_duel.webp; path = ../../brand/motion_duel.webp; sourceTree = "<group>"; };
 		89DA4873850F476F562690A2 /* motion_trophy.webp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file; name = motion_trophy.webp; path = ../../brand/motion_trophy.webp; sourceTree = "<group>"; };
 		89DA4873850F476F562690A3 /* motion_sofa.webp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file; name = motion_sofa.webp; path = ../../brand/motion_sofa.webp; sourceTree = "<group>"; };
@@ -119,6 +117,8 @@
 		8EDF4873850F476F5626928A /* familjen_ofl.txt */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = familjen_ofl.txt; path = ../../brand/familjen_ofl.txt; sourceTree = "<group>"; };
 		BD311993528EF739A233CA00 /* wordmark.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = wordmark.png; path = ../../brand/wordmark.png; sourceTree = "<group>"; };
 		B368283C7F682FB8524BCA07 /* Design.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Design.swift; sourceTree = "<group>"; };
+		B368283C7F682FB8524BCA0D /* OwlRig.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OwlRig.swift; sourceTree = "<group>"; };
+		B368283C7F682FB8524BCA0E /* Owl.metal */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.metal; path = Owl.metal; sourceTree = "<group>"; };
 		BB0DE66B784B4B04EAED7C5D /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		BEAAD8421997B67F3DAD9974 /* App.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
 		CAA870AA711AA01111111031 /* Chat.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Chat.swift; sourceTree = "<group>"; };
@@ -179,9 +179,7 @@
 				6E9042D23191761FE7A8EC20 /* WhosWiser */,
 				C06AB00A1010101010101010 /* Categories.xcassets */,
 				8EDF4873850F476F56269279 /* owl.png */,
-				89DA4873850F476F56269098 /* owl_wave.webp */,
-				89DA4873850F476F56269099 /* owl_spin.webp */,
-				89DA4873850F476F562690A0 /* owl_peek.webp */,
+				89DA4873850F476F56269098 /* owl.bin */,
 				89DA4873850F476F562690A1 /* motion_duel.webp */,
 				89DA4873850F476F562690A2 /* motion_trophy.webp */,
 				89DA4873850F476F562690A3 /* motion_sofa.webp */,
@@ -218,6 +216,8 @@
 				C067CC791155668AFACE7750 /* RoomRecovery.swift */,
 				C06AB00A1010101010101070 /* Typography.swift */,
 				B368283C7F682FB8524BCA07 /* Design.swift */,
+				B368283C7F682FB8524BCA0D /* OwlRig.swift */,
+				B368283C7F682FB8524BCA0E /* Owl.metal */,
 				53B4DBB5BD9ED77780AE0394 /* Duel.swift */,
 				3D3892D14D351BFAF58397FB /* Home.swift */,
 				297145B483D9B8326A6061F9 /* Models.swift */,
@@ -349,9 +349,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				52194543FEC52EED1BC77935 /* owl.png in Resources */,
-				42394543FEC52EED1CC77098 /* owl_wave.webp in Resources */,
-				42394543FEC52EED1CC77099 /* owl_spin.webp in Resources */,
-				42394543FEC52EED1CC770A0 /* owl_peek.webp in Resources */,
+				42394543FEC52EED1CC77098 /* owl.bin in Resources */,
 				42394543FEC52EED1CC770A1 /* motion_duel.webp in Resources */,
 				42394543FEC52EED1CC770A2 /* motion_trophy.webp in Resources */,
 				42394543FEC52EED1CC770A3 /* motion_sofa.webp in Resources */,
@@ -402,6 +400,8 @@
 				C067CC791155668AFACE7751 /* RoomRecovery.swift in Sources */,
 				C06AB00A1010101010101071 /* Typography.swift in Sources */,
 				A1E833471ED9F19168436361 /* Design.swift in Sources */,
+				A1E833471ED9F1916843636D /* OwlRig.swift in Sources */,
+				A1E833471ED9F1916843636E /* Owl.metal in Sources */,
 				CAA852BB579E4C6FE9F575CA /* Duel.swift in Sources */,
 				70CB7F82DE1975C90BCA7DF6 /* Home.swift in Sources */,
 				0D91AE252F69FDFA2829FE0F /* Models.swift in Sources */,
@@ -455,7 +455,7 @@
 			buildSettings = {
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 26;
+				CURRENT_PROJECT_VERSION = 27;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -463,7 +463,7 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.7.2;
+				MARKETING_VERSION = 0.8.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.whoswiser.app.uitests;
 				SDKROOT = iphoneos;
 				SWIFT_VERSION = 5.0;
@@ -480,7 +480,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 26;
+				CURRENT_PROJECT_VERSION = 27;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = WhosWiser/Info.plist;
@@ -489,7 +489,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.7.2;
+				MARKETING_VERSION = 0.8.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.whoswiser.app;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -504,7 +504,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 26;
+				CURRENT_PROJECT_VERSION = 27;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = WhosWiser/Info.plist;
@@ -513,7 +513,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.7.2;
+				MARKETING_VERSION = 0.8.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.whoswiser.app;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -640,7 +640,7 @@
 			buildSettings = {
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 26;
+				CURRENT_PROJECT_VERSION = 27;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -648,7 +648,7 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.7.2;
+				MARKETING_VERSION = 0.8.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.whoswiser.app.uitests;
 				SDKROOT = iphoneos;
 				SWIFT_VERSION = 5.0;

@@ -73,11 +73,24 @@ private struct TelevisionSounds: ViewModifier {
 
 /// Short, local mallet cues matching the Cast receiver. Synthesis and audio
 /// setup run off the UI thread. No continuously running engine or route override.
-private actor TelevisionSpeaker {
+struct GameplayAudioToggle: View {
+    @AppStorage("gameplaySound") private var on = true
+    var body: some View {
+        Toggle("Ljud i Mot alla och dueller", isOn: $on).tint(.accentPlum).font(.gameLabel(16))
+    }
+}
+
+actor TelevisionSpeaker {
+    private let personal: Bool
+    init(personal: Bool = false) { self.personal = personal }
+
     private var player: AVAudioPlayer?
 
     private var connected: Bool {
         let outputs = AVAudioSession.sharedInstance().currentRoute.outputs
+        if personal {
+            return !outputs.isEmpty && outputs.allSatisfy { $0.portType != .airPlay && $0.portType != .HDMI }
+        }
         return !outputs.isEmpty && outputs.allSatisfy { $0.portType == .airPlay || $0.portType == .HDMI }
     }
 

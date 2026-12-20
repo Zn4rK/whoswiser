@@ -122,6 +122,7 @@ extension Game {
         perform {
             let reply: Reply = try await self.api.post(delete ? "auth/delete" : "auth/logout")
             guard reply.ok else { throw Failure("network") }
+            if delete { self.clearAppearance() }
             self.resetSession()
         }
     }
@@ -269,6 +270,7 @@ struct AccountPanel: View {
                         .font(.gameBody).lineSpacing(2).foregroundStyle(Color.muted)
                     ProviderChoices()
                 }
+                GameplayAudioToggle()
                 Divider()
                 if provider != nil {
                     Button { logout = true } label: {

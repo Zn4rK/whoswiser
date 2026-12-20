@@ -105,10 +105,86 @@ struct Pool: Decodable {
     let resumeMixed: PoolNext.Ticket?
 }
 struct PoolNext: Decodable {
-    struct Ticket: Decodable { let setId: String; let number, answered, questionCount: Int }
+    struct Ticket: Decodable {
+        let setId: String
+        let number, answered, questionCount: Int
+        let category: String?
+    }
     let ticket: Ticket?
     let question: OpeningQuestion?
 }
+struct PlayerProgress: Decodable {
+    let answered, correct: Int
+    let daily: Daily
+    let resume: PoolNext.Ticket?
+    let best: Best?
+    let rivals: [Rival]
+    struct Daily: Decodable {
+        let date: String
+        let completed: Bool
+        let ticket: PoolNext.Ticket
+        var detail: String {
+            if completed { return "Klar · Visa resultat" }
+            if ticket.answered > 0 { return "Fortsätt · \(ticket.answered) av \(ticket.questionCount) svar" }
+            return "\(ticket.questionCount) frågor · Nytt quiz varje dag"
+        }
+    }
+    struct Best: Decodable {
+        let score, questionCount: Int
+        let setId: String
+        let category: String?
+        let timeMs: Double
+    }
+    struct Rival: Decodable {
+        let id: String
+        let wins, draws, losses: Int
+        var detail: String { "Vinster \(wins)  ·  Oavgjorda \(draws)  ·  Förluster \(losses)" }
+    }
+    static func untilTomorrow(now: Date = .now) -> TimeInterval {
+        var calendar = Calendar(identifier: .gregorian)
+        calendar.timeZone = TimeZone(identifier: "Europe/Stockholm")!
+        let midnight = calendar.date(byAdding: .day, value: 1, to: calendar.startOfDay(for: now))!
+        return midnight.timeIntervalSince(now) + 1
+    }
+}
+
+/// One match can produce several snapshots for the same answer.
+struct AnswerRuns {
+    struct Receipt {
+        let round, index, count: Int
+        let awardedAt: ContinuousClock.Instant?
+    }
+    private var last: [String: Receipt] = [:]
+    private var recent: [String] = []
+
+    mutating func record(_ path: String, round: Int, index: Int, correct: Bool,
+                         submitted: Bool = true) -> Receipt? {
+        let old = last[path]
+        if let old {
+            guard (round, index) >= (old.round, old.index) else { return nil }
+            if round == old.round, index == old.index { return old }
+        }
+        let continued = old.map {
+            (round == $0.round && index == $0.index + 1) || (round == $0.round + 1 && index == 0)
+        } ?? false
+        let count = !correct ? 0 : continued ? (old?.count ?? 0) + 1 : 1
+        let receipt = Receipt(round: round, index: index, count: count,
+                              awardedAt: correct && submitted ? .now : nil)
+        last[path] = receipt
+        recent.removeAll { $0 == path }
+        recent.append(path)
+        if recent.count > 64 { last.removeValue(forKey: recent.removeFirst()) }
+        return receipt
+    }
+}
+
+enum Collectibles {
+    static let avatars = [("Djur", 0), ("Rymden", 0), ("Barn och unga", 0),
+                          ("Spel", 3), ("Mat och dryck", 10), ("Mytologi och legender", 15)]
+    static let accessories = [("none", 0), ("bloom", 5), ("crown", 20)]
+    static func level(_ correct: Int) -> Int { 1 + correct / 10 }
+}
+
 struct Standing: Decodable {
     struct Entry: Decodable {
         let question, correctAnswer: String
@@ -142,6 +218,19 @@ struct Profile: Decodable {
 }
 struct Room: Decodable {
     enum Phase: String, Decodable { case lobby, question, reveal, finished }
+    struct Award: Decodable {
+        let kind: String
+        let names: [String]
+        let value: Int
+        var title: String { kind == "fastest" ? "Snabbast på knappen" : "Kvällens skräll" }
+        var detail: String {
+            if kind == "fastest" {
+                return String(format: "%.2f s", locale: Locale(identifier: "sv_SE"), Double(value) / 1000)
+            }
+            return value == 1 ? "Ensam rätt 1 gång" : "Ensam rätt \(value) gånger"
+        }
+        var winners: String { names.count > 2 ? "\(names.count) delar priset" : names.joined(separator: " & ") }
+    }
     struct Guest: Decodable { let name: String; let score: Int; let choice: Int? }
     struct Voting: Decodable {
         struct Leader: Decodable { let category: String; let votes: Int }
@@ -178,6 +267,7 @@ struct Room: Decodable {
     let details: Details?
     let voting: Voting?
     let serverNow: Double
+    var awards: [Award]? = nil
 
     /// Match the Worker's unauthenticated display view. A playing host receives
     /// their verdict and explanation early, even after reconnecting mid-question.
@@ -196,7 +286,8 @@ struct Room: Decodable {
                     answered: hasQuestion ? answered : 0, players: standings,
                     question: hasQuestion ? question : nil, correctChoice: revealed ? correctChoice : nil,
                     you: nil, choice: nil, yourAnswerCorrect: nil, details: revealed ? details : nil,
-                    voting: phase == .lobby ? ballot : nil, serverNow: serverNow)
+                    voting: phase == .lobby ? ballot : nil, serverNow: serverNow,
+                    awards: phase == .finished ? awards : nil)
     }
 
     /// Scores arrive in descending order. Equal scores share a place on both displays.

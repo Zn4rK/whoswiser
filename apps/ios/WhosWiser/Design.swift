@@ -42,7 +42,7 @@ extension Color {
     static let mist = Color(rgb: 0xF3EAF9)
     static let lavender = Color(rgb: 0xDDC5FB)
     static let butter = Color(rgb: 0xFFF0BD)
-    static let outline = Color(rgb: 0xEDE1E2)
+    static let outline = Color(rgb: 0xF0E7E5)
     static let lip = Color(rgb: 0xEADBE0)
 
     // Match the web and Android roster even after the players are re-sorted by score.
@@ -89,8 +89,8 @@ private struct FeatureBackground: View {
     private var lip: Color {
         switch color {
         case .butter: Color(rgb: 0xEACD85)
-        case .rose: Color(rgb: 0xD58D9B)
-        case .sea: Color(rgb: 0x6CB3AE)
+        case .rose: Color(rgb: 0xDBA6A1)
+        case .sea: Color(rgb: 0x82BCB5)
         case .lavender: Color(rgb: 0xAD83D6)
         default: Color(rgb: 0xDF8B37)
         }
@@ -99,8 +99,8 @@ private struct FeatureBackground: View {
     private var colors: [Color] {
         switch color {
         case .butter: [Color(rgb: 0xFFF8E1), Color(rgb: 0xFFEBB4)]
-        case .rose: [Color(rgb: 0xFFE1DE), Color(rgb: 0xF5B0B9)]
-        case .sea: [Color(rgb: 0xD3F2ED), Color(rgb: 0x90D6CE)]
+        case .rose: [Color(rgb: 0xFFE7DE), Color(rgb: 0xF6C6C1)]
+        case .sea: [Color(rgb: 0xDFF3EE), Color(rgb: 0xADDBD6)]
         case .lavender: [Color(rgb: 0xF1E3FF), Color(rgb: 0xD5B3FB)]
         default: [Color(rgb: 0xFFE896), Color(rgb: 0xFFB958)]
         }
@@ -151,7 +151,7 @@ extension View {
         let shape = RoundedRectangle(cornerRadius: radius, style: .continuous)
         let border: Color = edge ?? (color == .white || color == .paper ? .outline : .clear)
         return background(color, in: shape)
-            .background(shape.fill(color == .white ? Color.lip : .clear).offset(y: 2))
+            .background(shape.fill(color == .white ? Color.lip : .clear).offset(y: 1))
             .overlay(shape.strokeBorder(border, lineWidth: edge == nil ? Layout.edge : 2).allowsHitTesting(false))
             .contentShape(shape)
     }
@@ -236,6 +236,10 @@ struct CountdownRing: View {
             let value = QuizTime(remaining: ContinuousClock.now.duration(to: deadline), limitMs: limitMs)
             let accent = value.seconds <= 5 ? Color(rgb: 0xB62D48) : Color.accentPlum
             ZStack {
+                if !reduced && (1...5).contains(value.seconds) {
+                    Owl(mood: "worry").frame(width: size * 0.7, height: size * 0.7)
+                        .offset(x: -size * 0.85).allowsHitTesting(false)
+                }
                 Circle().fill(.white)
                 Circle().strokeBorder(accent.opacity(0.13), lineWidth: size * 0.08)
                 Circle().inset(by: size * 0.04)
@@ -336,7 +340,7 @@ extension View {
                 } else {
                     shape.fill(pending ? Color.butter : .white)
                         .overlay(shape.strokeBorder(pending ? Color.sun : .outline, lineWidth: 1))
-                        .background(shape.fill(Color.lip).offset(y: 2))
+                        .background(shape.fill(Color.lip).offset(y: 1))
                 }
             }
             .contentShape(shape)
@@ -635,57 +639,6 @@ struct RetryView: View {
             Button { Task { await action() } } label: { ActionLabel("Försök igen", "arrow.clockwise") }
         }.frame(maxWidth: .infinity).padding(Space.card)
     }
-}
-
-struct Owl: View {
-    var interactive = false
-    var reaction: Mark?
-    @Environment(\.scenePhase) private var phase
-    @Environment(\.accessibilityReduceMotion) private var reduced
-    @State private var clip: Clip?
-    @State private var frame: UIImage?
-
-    private enum Clip: String { case wave, spin, peek }
-    private var playing: Clip? { phase == .active && !reduced ? clip : nil }
-
-    init(interactive: Bool = false, reaction: Mark? = nil) {
-        self.interactive = interactive
-        self.reaction = reaction
-        _clip = State(initialValue: reaction == .wrong ? .peek : .wave)
-    }
-
-    var body: some View {
-        Group {
-            if interactive && !reduced {
-                Button { clip = .spin } label: { artwork }
-                    .buttonStyle(.plain)
-                    .accessibilityLabel("Snurra på ugglan")
-                    .accessibilityIdentifier("owl-spin")
-            } else {
-                artwork.accessibilityHidden(true)
-            }
-        }
-        .arrive()
-        .task(id: playing) {
-            guard let playing else { return }
-            await SpriteSheet.play("owl_" + playing.rawValue, size: 320,
-                                   fps: reaction == nil ? 18 : 24, halfSize: reaction != nil) { frame = $0 }
-            if !Task.isCancelled { clip = nil; frame = nil }
-        }
-        .task(id: playing == nil && phase == .active && !reduced) {
-            guard reaction == nil, phase == .active, !reduced, playing == nil else { return }
-            do { try await Task.sleep(for: .seconds(4.5)) } catch { return }
-            if clip == nil && !Task.isCancelled { clip = .peek }
-        }
-        .onChange(of: playing) { if playing == nil { frame = nil; clip = nil } }
-        .onDisappear { frame = nil; clip = reaction == nil ? .wave : nil }
-    }
-
-    private var artwork: some View {
-        Image(uiImage: frame ?? Artwork.owl ?? UIImage(systemName: "bird.fill")!)
-            .renderingMode(.original).resizable().scaledToFit()
-    }
-
 }
 
 private struct AnimatedPiece: View {

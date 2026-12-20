@@ -61,7 +61,7 @@ struct SofaScreen: View {
                     case .lobby: welcome(content.size)
                     case .question, .reveal:
                         if let q = room.question, let clock { board(q, clock, size: content.size, scale: scale) }
-                    case .finished: podium(scale)
+                    case .finished: podium(scale, size: content.size)
                     }
                 }
                 footer(scale)
@@ -325,25 +325,152 @@ struct SofaScreen: View {
         }
     }
 
-    private func podium(_ scale: CGFloat) -> some View {
-        VStack(spacing: 10) {
-            HStack(spacing: 9) {
-                GameIcon.trophy.art(45 * scale)
-                Text("Slutresultat").font(.heading(28 * scale)).foregroundStyle(Color.accentPlum)
+    private func podium(_ scale: CGFloat, size: CGSize) -> some View {
+        let wide = size.width > 575 * scale
+        let layout = wide ? AnyLayout(HStackLayout(spacing: 18)) : AnyLayout(VStackLayout(spacing: 16))
+        let fit = min(scale, max(0.85, size.height / 242))
+        return ScrollView {
+            VStack(spacing: 14) {
+                layout {
+                    RoomFinaleHeader(room: room, scale: fit)
+                    ScorePodium(room: room, scale: fit)
+                }
+                RoomAwards(room: room, scale: fit, wide: wide)
+                ForEach(room.players.indices.dropFirst(3), id: \.self) { i in
+                    let guest = room.players[i]
+                    HStack {
+                        Text("\(room.rank(at: i))").font(.scoreNumber(18 * scale))
+                            .frame(width: 33 * scale, height: 33 * scale)
+                            .background(Color.roomPlayer(guest.name), in: Circle())
+                        Text(guest.name)
+                        Spacer()
+                        Text("\(guest.score) p")
+                    }.font(.gameLabel(20 * scale)).foregroundStyle(Color.ink)
+                        .padding(10).panel(room.rank(at: i) == 1 ? .sun : .white, radius: 17)
+                }
+            }.padding(.vertical, 6)
+        }
+    }
+}
+
+/// Count on the local animation clock. Always announce the final score to VoiceOver.
+struct CountedScore: View {
+    let value: Int
+    @Environment(\.accessibilityReduceMotion) private var reduced
+    @State private var entered = false
+
+    var body: some View {
+        let still = reduced
+        KeyframeAnimator(initialValue: 0.0, trigger: entered) { progress in
+            let count = still ? value : Int((Double(value) * progress).rounded())
+            Text(String(count)).monospacedDigit()
+        } keyframes: { _ in
+            LinearKeyframe(1, duration: 0.68, timingCurve: .easeOut)
+        }
+        .accessibilityElement(children: .ignore).accessibilityLabel(String(value))
+        .onAppear { entered = true }
+    }
+}
+
+struct RoomFinaleHeader: View {
+    let room: Room
+    var scale: CGFloat = 1
+    var tv = false
+
+    var body: some View {
+        let side = (tv ? 120 : 82) * scale
+        let layout = tv ? AnyLayout(VStackLayout(spacing: 6)) : AnyLayout(HStackLayout(spacing: Space.item))
+        layout {
+            ZStack(alignment: .bottomTrailing) {
+                Owl(mood: "cheer").frame(width: side, height: side)
+                GameIcon.trophy.art(side * 0.48).offset(x: side * 0.05, y: side * 0.05)
             }
-            ScrollView {
-                VStack(spacing: 10) {
-                    ForEach(room.players.indices, id: \.self) { i in
-                        let guest = room.players[i]
+            VStack(alignment: tv ? .center : .leading, spacing: 4 * scale) {
+                Text("Slutresultat").font(.gameLabel(15 * scale))
+                Text(verbatim: room.winnerTitle)
+                    .font(.heading(27 * scale)).tracking(-0.5).lineLimit(2).minimumScaleFactor(0.6)
+                    .accessibilityAddTraits(.isHeader).accessibilityIdentifier("room-winner")
+                if let first = room.players.first {
+                    HStack(spacing: 4 * scale) {
+                        CountedScore(value: first.score)
+                        Text("av \(room.total) rätt")
+                    }.font(.gameLabel(17 * scale)).lineLimit(1).minimumScaleFactor(0.7)
+                }
+            }
+            .multilineTextAlignment(tv ? .center : .leading)
+            .frame(maxWidth: .infinity, alignment: tv ? .center : .leading)
+        }
+        .padding(Space.row * scale)
+        .feature(source: tv ? UnitPoint(x: 0.5, y: 0.32) : UnitPoint(x: 0.19, y: 0.5))
+        .arrive()
+    }
+}
+
+struct ScorePodium: View {
+    let room: Room
+    var scale: CGFloat = 1
+    @Environment(\.accessibilityReduceMotion) private var reduced
+    @State private var raised = false
+
+    var body: some View {
+        let positions = room.players.count >= 3 ? [1, 0, 2] : Array(room.players.indices)
+        HStack(alignment: .bottom, spacing: 8 * scale) {
+            ForEach(positions, id: \.self) { i in
+                let player = room.players[i]
+                let rank = room.rank(at: i)
+                VStack(spacing: 5 * scale) {
+                    Text(verbatim: player.name).font(.heading(17 * scale))
+                        .multilineTextAlignment(.center).lineLimit(2).minimumScaleFactor(0.58)
+                    HStack(spacing: 3 * scale) {
+                        CountedScore(value: player.score)
+                        Text("/ \(room.total)")
+                    }.font(.gameLabel(16 * scale)).lineLimit(1).minimumScaleFactor(0.7)
+                }
+                .padding(.horizontal, 4 * scale).padding(.top, 14 * scale)
+                .frame(maxWidth: .infinity, minHeight: CGFloat(136 - 16 * rank) * scale)
+                .panel(rank == 1 ? .sun : rank == 2 ? .lavender : Color(rgb: 0xFFE6CB), radius: 16 * scale)
+                .overlay(alignment: .top) {
+                    Text("\(rank)").font(.scoreNumber(18 * scale)).foregroundStyle(.white)
+                        .frame(width: 32 * scale, height: 32 * scale).background(Color.ink, in: Circle())
+                        .offset(y: -14 * scale)
+                }
+                .accessibilityElement(children: .ignore)
+                .accessibilityLabel("Plats \(rank), \(player.name), \(player.score) av \(room.total) rätt")
+                .accessibilitySortPriority(Double(4 - rank))
+                .scaleEffect(x: 1, y: reduced || raised ? 1 : 0.42, anchor: .bottom)
+                .animation(reduced ? nil : .spring(duration: 0.46, bounce: 0.18)
+                    .delay(Double(3 - rank) * 0.09), value: raised)
+            }
+        }
+        .padding(.top, 16 * scale)
+        .onAppear { raised = true }
+    }
+}
+
+struct RoomAwards: View {
+    let room: Room
+    var scale: CGFloat = 1
+    var wide = false
+
+    var body: some View {
+        if room.phase == .finished, let awards = room.awards, !awards.isEmpty {
+            let layout = wide ? AnyLayout(HStackLayout(spacing: Space.row)) : AnyLayout(VStackLayout(spacing: Space.compact))
+            layout {
+                ForEach(awards, id: \.kind) { award in
+                    VStack(alignment: .leading, spacing: 4 * scale) {
+                        Label(award.title, systemImage: award.kind == "fastest" ? "bolt.fill" : "star.fill")
+                            .font(.gameLabel(15 * scale)).foregroundStyle(Color.accentPlum)
                         HStack {
-                            Avatar(name: guest.name, color: .roomPlayer(guest.name), size: 33 * scale)
-                            Text(guest.name)
-                            Spacer()
-                            Text("\(guest.score) p")
-                        }.font(.gameLabel(20 * scale)).foregroundStyle(Color.ink)
-                            .padding(10).panel(guest.score == room.players.first?.score ? .sun : .white, radius: 17)
+                            Text(verbatim: award.winners).font(.heading(18 * scale)).lineLimit(2).minimumScaleFactor(0.65)
+                                .accessibilityLabel(award.names.joined(separator: ", "))
+                            Spacer(minLength: 4)
+                            Text(award.detail).font(.gameLabel(14 * scale)).foregroundStyle(Color.muted)
+                                .lineLimit(1).minimumScaleFactor(0.75).layoutPriority(1)
+                        }
                     }
-                }.frame(maxWidth: 700).padding(.bottom, 8)
+                    .padding(10 * scale).panel(.white, radius: 16 * scale)
+                    .accessibilityElement(children: .combine)
+                }
             }
         }
     }

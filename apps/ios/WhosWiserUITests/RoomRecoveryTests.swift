@@ -80,6 +80,20 @@ final class RoomDisplayTests: XCTestCase {
                            mine: .init(categories: ["Djur"], count: 7)), serverNow: 3000)
     }
 
+    func testRoomAwardsAreOnlyPublicAtTheEnd() {
+        for phase in [Room.Phase.lobby, .question, .reveal, .finished] {
+            var room = host(phase)
+            room.awards = [.init(kind: "fastest", names: ["Alex", "Mira"], value: 1234)]
+            let shown = room.publicDisplay.awards
+            if phase == .finished {
+                XCTAssertEqual(shown?.first?.winners, "Alex & Mira")
+                XCTAssertEqual(shown?.first?.detail, "1,23 s")
+            } else {
+                XCTAssertNil(shown)
+            }
+        }
+    }
+
     func testWinnerAndTiedRanksMatchOnBothScreens() {
         let room = host(.finished, players: [
             .init(name: "Mira", score: 5, choice: nil), .init(name: "Alex", score: 5, choice: nil),

@@ -101,13 +101,28 @@ struct ResultsView: View {
     @State private var result: Standing?
     @State private var hasNext = false
     @State private var failed = false
+    private var daily: Bool { id.hasPrefix("daily-") }
+
     var body: some View {
-        Page(title: "Resultat", icon: .trophy) {
+        Page(title: daily ? "Dagens utmaning" : "Resultat", icon: .trophy) {
             if let result {
                 VStack(spacing: Space.row) {
                     QuestionCategory(category: result.category ?? "Blandat")
-                    Text("Omgång \(result.number)").font(.gameLabel(16))
-                    Text("\(result.score) av \(result.questions.count) rätt").font(.heading(36)).marker()
+                    if result.rank == 1 && result.players > 1 || result.score == result.questions.count {
+                        Owl(mood: "cheer").frame(width: 104, height: 104)
+                    }
+                    if game.progress?.best?.setId == id {
+                        Text("Personbästa").font(.heading(18))
+                    } else if !daily {
+                        Text("Omgång \(result.number)").font(.gameLabel(16))
+                    }
+                    HStack(spacing: Space.compact) {
+                        CountedScore(value: result.score)
+                        Text("av \(result.questions.count) rätt")
+                    }
+                    .font(.heading(34)).lineLimit(1).minimumScaleFactor(0.7)
+                    .accessibilityElement(children: .ignore)
+                    .accessibilityLabel("\(result.score) av \(result.questions.count) rätt")
                     Text("Plats \(result.rank) av \(result.players) • \(seconds(result.timeMs))").font(.gameBody)
                     if let p = result.percentile {
                         Text("Du slog \(Int(p.rounded())) % av de andra spelarna.")
@@ -115,9 +130,13 @@ struct ResultsView: View {
                         Text("Du är först med att klara den här omgången!")
                     }
                 }.frame(maxWidth: .infinity).foregroundStyle(Color.ink).multilineTextAlignment(.center).padding(Space.card).feature()
+                if daily {
+                    Text("Du har klarat dagens quiz. Nästa utmaning släpps vid midnatt svensk tid.")
+                        .font(.gameBody).foregroundStyle(Color.muted)
+                }
                 if hasNext {
                     Button { game.startSet(result.category) } label: {
-                        ActionLabel("Spela igen", "arrow.right")
+                        ActionLabel(daily ? "Spela Mot alla" : "Spela igen", "arrow.right")
                     }
                 }
                 Button { game.path = [.pool] } label: { ActionLabel("Byt ämne", "square.grid.2x2", .white) }
@@ -149,6 +168,7 @@ struct ResultsView: View {
             } else if failed { RetryView { await load() } }
             else { Label("Hämtar ditt resultat …", systemImage: "trophy").font(.gameBody) }
         }.task { await load() }
+        .task { await game.refreshProgress() }
     }
 
     private func load() async {

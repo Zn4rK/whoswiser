@@ -84,6 +84,7 @@ struct FriendsView: View {
                 Label("Återansluter …", systemImage: "wifi.exclamationmark").font(.gameCaption)
             }
         }
+        .task { await game.refreshProgress() }
         .safetyPrompts(social: social, prompt: $safety)
         .onChange(of: social.pending) { previous, current in
             if case .request = previous, current == nil, social.notice == nil {
@@ -173,7 +174,7 @@ struct FriendsView: View {
         if !outgoing.isEmpty { section("Skickade förfrågningar", people: outgoing, agreed: state.agreed) }
         if state.agreed && friends.isEmpty && incoming.isEmpty && outgoing.isEmpty {
             VStack(spacing: Space.item) {
-                Owl().frame(width: 108, height: 108)
+                Owl(accessory: game.accessory).frame(width: 108, height: 108)
                 Text("Vem vill du utmana?").font(.sectionHeading)
                 Text("Dela din kod med en vän eller lägg till någon med deras kod.")
                     .font(.gameBody).foregroundStyle(Color.muted)
@@ -210,6 +211,10 @@ struct FriendsView: View {
                             }.accessibilityIdentifier("friend-chat")
                         } else { identity(person, showMessage: false) }
                         SafetyMenu(person: person, prompt: $safety)
+                    }
+                    if person.relation == .friend, agreed, let rival = game.progress?.rivals.first(where: { $0.id == person.id }) {
+                        Text(rival.detail).font(.gameText(14)).foregroundStyle(Color.muted)
+                            .frame(maxWidth: .infinity, alignment: .leading)
                     }
                     actions(person, agreed: agreed)
                 }.padding(Space.row).panel()

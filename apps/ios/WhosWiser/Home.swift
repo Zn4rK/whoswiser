@@ -94,6 +94,16 @@ struct WelcomeView: View {
     }
 }
 
+struct ProfileAvatar: View {
+    let category: String
+    let size: CGFloat
+    var body: some View {
+        CategoryIcon(category: category, size: size * 0.70)
+            .frame(width: size, height: size)
+            .background([Color.butter, .mist, .sea.opacity(0.5), .selectedTab][CategoryArtwork.paperIndex(for: category)], in: Circle())
+    }
+}
+
 struct HomeView: View {
     let player: Player
     @State private var duels: [Duel]?
@@ -112,9 +122,20 @@ struct HomeView: View {
                     VStack(alignment: .leading, spacing: compact ? Space.item : Space.section) {
                         BrandTitle(size: 31).frame(maxWidth: .infinity).id("home-header")
                         playerHeader
-                        // Reserve space for the dock, wordmark, player and page margins.
-                        let room = geo.size.height - (compact ? 240 : 267) - (game.signedIn ? 124 : 0)
+                        if let firstTurn {
+                            shortcut("Din tur · Rond \(firstTurn.round + 1)",
+                                     firstTurn.opponent ?? "Dela kod \(firstTurn.code)", .selectedTab,
+                                     icon: { GameIcon.duel.art(44) }) {
+                                game.showDuel(firstTurn)
+                            }.accessibilityIdentifier("my-turn")
+                        } else if let resume = game.progress?.resume {
+                            resumeButton(resume)
+                        }
+                        let pinned = firstTurn != nil || game.progress?.resume != nil
+                        let room = geo.size.height - (compact ? 240 : 267) - (pinned ? 184 : 92)
                         modes(height: min(498, max(348, room)), compact: compact)
+                        if firstTurn != nil, let resume = game.progress?.resume { resumeButton(resume) }
+                        dailyButton
                         if game.signedIn { duelList }
                     }
                     .frame(maxWidth: Layout.pageLimit)
@@ -133,7 +154,19 @@ struct HomeView: View {
         .background(LinearGradient.gameBackground.ignoresSafeArea())
         .buttonStyle(Press())
         .toolbar(.hidden, for: .navigationBar)
-        .refreshable { if game.signedIn { await load() } }
+        .refreshable {
+            await game.refreshProgress()
+            if game.signedIn { await load() }
+        }
+        .task(id: phase) {
+            guard phase == .active else { return }
+            // Refresh once on rollover, independent of the duel polling clock.
+            while !Task.isCancelled {
+                await game.refreshProgress()
+                do { try await Task.sleep(for: .seconds(PlayerProgress.untilTomorrow())) }
+                catch { return }
+            }
+        }
         .task(id: phase == .active && game.signedIn) {
             guard phase == .active, game.signedIn else { return }
             while !Task.isCancelled {
@@ -143,15 +176,64 @@ struct HomeView: View {
         }
     }
 
+    private var firstTurn: Duel? { duels?.first(where: \.mine) }
+
+    private func shortcut<Icon: View>(_ title: String, _ detail: String, _ tint: Color,
+                                      @ViewBuilder icon: () -> Icon, action: @escaping () -> Void) -> some View {
+        let artwork = icon()
+        return Button(action: action) {
+            HStack(spacing: Space.item) {
+                artwork
+                VStack(alignment: .leading, spacing: Space.detail) {
+                    Text(title).font(.heading(18))
+                    Text(detail).font(.gameText(14)).foregroundStyle(Color.muted)
+                }
+                .multilineTextAlignment(.leading).frame(maxWidth: .infinity, alignment: .leading)
+                RowIndicator()
+            }
+            .frame(minHeight: 48)
+            .padding(.horizontal, Space.row).padding(.vertical, Space.item)
+            .panel(tint, radius: Layout.buttonRadius)
+        }
+    }
+
+    private var dailyButton: some View {
+        let daily = game.progress?.daily
+        let done = daily?.completed == true
+        let detail = game.progressFailed ? "Försök hämta dagens quiz igen" : daily?.detail ?? "Nytt quiz varje dag"
+        return shortcut("Dagens utmaning", detail, .white, icon: {
+            Image(systemName: done ? "checkmark" : "calendar")
+                .font(.system(size: 21, weight: .semibold)).foregroundStyle(Color.ink)
+                .frame(width: 42, height: 42)
+                .background(done ? Color(rgb: 0xE2F1CB) : .butter, in: Circle())
+        }) {
+            if let daily, !game.progressFailed { game.openTicket(daily.ticket) }
+            else {
+                Task {
+                    await game.refreshProgress()
+                    guard game.player?.id == player.id, let next = game.progress?.daily, !game.progressFailed else { return }
+                    game.openTicket(next.ticket)
+                }
+            }
+        }.accessibilityIdentifier("daily")
+    }
+
+    private func resumeButton(_ ticket: PoolNext.Ticket) -> some View {
+        let topic = ticket.category ?? "Blandat"
+        return shortcut("Fortsätt · \(topic)", "\(ticket.answered) av \(ticket.questionCount) svar", .mist,
+                        icon: { CategoryIcon(category: topic) }) { game.openTicket(ticket) }
+            .accessibilityIdentifier("resume-set")
+    }
+
     private var playerHeader: some View {
         HStack(spacing: Space.item) {
             Button { game.path.append(.profile) } label: {
                 HStack(spacing: Space.item) {
-                    Avatar(name: player.name, color: .lavender, size: 50)
+                    ProfileAvatar(category: game.avatar, size: 50)
                     VStack(alignment: .leading, spacing: 1) {
                         Text(player.name).font(.heading(22)).tracking(-0.4)
                             .lineLimit(1).minimumScaleFactor(0.75)
-                        Text(game.signedIn ? "Profil" : "Gäst").font(.gameLabel(15))
+                        Text(game.progress.map { "Nivå \(Collectibles.level($0.correct))" } ?? (game.signedIn ? "Profil" : "Gäst")).font(.gameLabel(15))
                             .foregroundStyle(Color.muted)
                     }
                 }
@@ -214,6 +296,12 @@ struct HomeView: View {
     }
 
     @ViewBuilder private var duelList: some View {
+        let pinned = firstTurn?.id
+        let others = duels?.filter { $0.id != pinned }
+        if pinned == nil || others?.isEmpty == false { remainingDuels(others) }
+    }
+
+    @ViewBuilder private func remainingDuels(_ duels: [Duel]?) -> some View {
         HStack {
             Text("Dina dueller").font(.sectionHeading)
             if let duels, !duels.isEmpty {
@@ -249,7 +337,7 @@ struct HomeView: View {
     }
 
     @ViewBuilder private func modes(height: CGFloat, compact: Bool) -> some View {
-        SoloMode(height: height * 0.46) { game.path.append(.pool) }
+        SoloMode(height: height * 0.46, accessory: game.accessory) { game.path.append(.pool) }
         let gap = compact ? Space.item : Space.section
         HStack(spacing: gap) {
             MultiplayerMode(sofa: true, height: height * 0.54, label: "Skapa rum") {
@@ -279,6 +367,7 @@ struct HomeView: View {
 
 private struct SoloMode: View {
     let height: CGFloat
+    let accessory: String?
     let action: () -> Void
     private let anchor = UnitPoint(x: 0.75, y: 0.5)
 
@@ -309,7 +398,7 @@ private struct SoloMode: View {
             .accessibilityLabel("Mot alla, 10 frågor")
             .accessibilityHint("Spela")
             .accessibilityIdentifier("pool")
-            Owl(interactive: true).frame(width: side, height: side)
+            Owl(interactive: true, accessory: accessory).frame(width: side, height: side)
                 .position(x: geo.size.width * anchor.x, y: geo.size.height * anchor.y)
         }
         .frame(height: height)

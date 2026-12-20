@@ -2,6 +2,40 @@ import UIKit
 import XCTest
 
 final class CategoryArtworkTests: XCTestCase {
+    func testEveryCollectibleHasArtworkAndAnAttainableMilestone() {
+        for (category, threshold) in Collectibles.avatars {
+            XCTAssertTrue(CategoryArtwork.categories.contains(category), category)
+            XCTAssertGreaterThanOrEqual(threshold, 0)
+        }
+        XCTAssertEqual(Collectibles.level(9), 1)
+        XCTAssertEqual(Collectibles.level(10), 2)
+    }
+
+    func testFinishedDailyAndOngoingQuizHaveSeparateDestinations() throws {
+        let response = """
+        {"answered":14,"correct":10,
+          "daily":{"date":"2026-03-29","completed":true,
+            "ticket":{"setId":"daily-2026-03-29","number":1,"category":null,"questionCount":10,"answered":10}},
+          "best":{"setId":"daily-2026-03-29","category":null,"score":8,"timeMs":47105,"questionCount":10},
+          "resume":{"setId":"space","number":5,"category":"Rymden","questionCount":10,"answered":4},
+          "rivals":[{"id":"opponent","wins":2,"draws":1,"losses":0}]}
+        """
+        let progress = try JSONDecoder().decode(PlayerProgress.self, from: Data(response.utf8))
+        XCTAssertEqual(progress.daily.detail, "Klar · Visa resultat")
+        XCTAssertEqual(progress.best?.setId, progress.daily.ticket.setId)
+        XCTAssertEqual(progress.resume?.setId, "space")
+        XCTAssertEqual(progress.rivals.first?.wins, 2)
+        XCTAssertEqual(Collectibles.level(progress.correct), 2)
+    }
+
+    func testDailyRolloverFollowsStockholmClockChanges() throws {
+        let parser = ISO8601DateFormatter()
+        let spring = try XCTUnwrap(parser.date(from: "2026-03-29T00:00:00+01:00"))
+        let autumn = try XCTUnwrap(parser.date(from: "2026-10-25T00:00:00+02:00"))
+        XCTAssertEqual(PlayerProgress.untilTomorrow(now: spring), 23 * 3600 + 1)
+        XCTAssertEqual(PlayerProgress.untilTomorrow(now: autumn), 25 * 3600 + 1)
+    }
+
     func testEveryCategoryLoadsFromTheCompiledCatalog() throws {
         struct Taxonomy: Decodable {
             struct Topic: Decodable { let id, sv: String }

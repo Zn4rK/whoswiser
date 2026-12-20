@@ -27,6 +27,15 @@ final class Game {
     var api = API(token: Credential.load())
     var player: Player? {
         didSet {
+            if player?.id != oldValue?.id {
+                answerRuns = AnswerRuns()
+                progress = nil
+                progressFailed = false
+                progressRequest += 1
+                avatar = Collectibles.avatars.first { $0.0 == UserDefaults.standard.string(forKey: styleKey + "/avatar") }?.0
+                    ?? Collectibles.avatars[0].0
+                accessory = Collectibles.accessories.first { $0.0 == UserDefaults.standard.string(forKey: styleKey + "/hat") }?.0
+            }
             social?.invalidate()
             social = nil
             if let player, player.provider != nil {
@@ -37,6 +46,68 @@ final class Game {
         }
     }
     private(set) var social: Social?
+    private(set) var progress: PlayerProgress?
+    private(set) var progressFailed = false
+    private(set) var avatar = Collectibles.avatars[0].0
+    private(set) var accessory: String?
+    private var styleKey: String { "style.\(Settings.origin.absoluteString)/\(player?.id ?? "")" }
+    @ObservationIgnored private var progressRequest = 0
+    @ObservationIgnored var answerRuns = AnswerRuns()
+
+    func customize(_ choice: String, hat: Bool, correct: Int) {
+        let options = hat ? Collectibles.accessories : Collectibles.avatars
+        guard let item = options.first(where: { $0.0 == choice }), correct >= item.1 else { return }
+        if hat {
+            accessory = choice == "none" ? nil : choice
+            UserDefaults.standard.set(accessory, forKey: styleKey + "/hat")
+        } else {
+            avatar = choice
+            UserDefaults.standard.set(choice, forKey: styleKey + "/avatar")
+        }
+    }
+
+    func clearAppearance() {
+        UserDefaults.standard.removeObject(forKey: styleKey + "/hat")
+        UserDefaults.standard.removeObject(forKey: styleKey + "/avatar")
+    }
+
+    func refreshProgress() async {
+        guard let id = player?.id else { return }
+        progressRequest += 1
+        let request = progressRequest
+        progressFailed = false
+        do {
+            let next: PlayerProgress = try await api.get("progress")
+            guard request == progressRequest, id == player?.id, !Task.isCancelled else { return }
+            progress = next
+        } catch {
+            guard request == progressRequest, id == player?.id, !Task.isCancelled else { return }
+            progressFailed = true
+            if (error as? Failure)?.code == "unauthorized" { handle(error) }
+        }
+    }
+
+    func openTicket(_ ticket: PoolNext.Ticket) {
+        guard let progress, path.isEmpty else { return }
+        let id = ticket.setId
+        if id == progress.daily.ticket.setId && progress.daily.completed {
+            path = [.results(id)]
+            return
+        }
+        let route = "pool/sets/\(id)"
+        choose(.set(ticket.category)) {
+            do {
+                let question: OpeningQuestion = try await self.api.post("\(route)/reveal")
+                try Task.checkCancellation()
+                self.play(path: route, opponent: nil, opening: question, from: [])
+            } catch let error as Failure {
+                try Task.checkCancellation()
+                if error.code == "set_finished" { self.path = [.results(id)]; return }
+                if error.code == "not_found" { await self.refreshProgress() }
+                throw error
+            }
+        }
+    }
     var registration: Registration?
     var signedIn: Bool { player?.provider != nil }
     var path: [Screen] = [] {

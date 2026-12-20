@@ -93,42 +93,38 @@ struct ExternalBoard: View {
     }
 
     private var podium: some View {
-        VStack(spacing: 16) {
-            if reconnecting {
-                ReconnectingLabel()
-            } else {
-                HStack(spacing: Space.item) {
-                    GameIcon.trophy.art(54)
-                    Text("SLUTRESULTAT").tracking(3).font(.gameLabel(24)).foregroundStyle(Color.accentPlum)
+        VStack(spacing: 22) {
+            if reconnecting { ReconnectingLabel() }
+            HStack(spacing: 44) {
+                RoomFinaleHeader(room: room, scale: 1.55, tv: true).frame(width: 424)
+                VStack(spacing: 16) {
+                    ScorePodium(room: room, scale: 1.85)
+                    let count = room.players.count
+                    if count > 3 {
+                        TVPages(count: (count - 3 + 1) / 2) { page in
+                            VStack(spacing: 10) {
+                                ForEach(room.players.indices.dropFirst(3 + 2 * page).prefix(2), id: \.self) { i in
+                                    let player = room.players[i]
+                                    let rank = room.rank(at: i)
+                                    HStack(spacing: 20) {
+                                        Text("\(rank)").font(.scoreNumber(25)).foregroundStyle(.white)
+                                            .frame(width: 40, height: 40).background(Color.ink, in: Circle())
+                                        Text(verbatim: player.name).font(.gameLabel(28)).lineLimit(1).minimumScaleFactor(0.6)
+                                        Spacer()
+                                        Text("\(player.score) / \(room.total)").font(.scoreNumber(28))
+                                    }
+                                    .padding(.horizontal, 18).frame(height: 58)
+                                    .panel(rank == 1 ? .sun : .white, radius: 24)
+                                }
+                            }
+                        }
+                        .frame(height: count > 4 ? 126 : 58, alignment: .top)
+                        Text("\(count) spelare").font(.gameLabel(23)).foregroundStyle(Color.muted)
+                    }
                 }
             }
-            Text(verbatim: room.winnerTitle).font(.heading(56)).marker().lineLimit(1).minimumScaleFactor(0.62)
-            let count = room.players.count
-            if count > 0 {
-                TVPages(count: (count + 4) / 5) { page in
-                    VStack(spacing: 12) {
-                        ForEach(room.players.indices.dropFirst(page * 5).prefix(5), id: \.self) { i in
-                            let player = room.players[i]
-                            let rank = room.rank(at: i)
-                            HStack(spacing: 20) {
-                                Text("\(rank)").font(.scoreNumber(27)).foregroundStyle(.white)
-                                    .frame(width: 44, height: 44).background(Color.accentPlum, in: Circle())
-                                Text(verbatim: player.name).font(.gameLabel(30)).lineLimit(1).minimumScaleFactor(0.65)
-                                Spacer()
-                                Text("\(player.score) / \(room.total)").font(.scoreNumber(30))
-                            }
-                            .padding(.horizontal, 22).frame(height: 68)
-                            .panel(rank == 1 ? .sun : .mist, radius: 32)
-                        }
-                    }
-                }.frame(height: CGFloat(min(5, count) * 80 - 12), alignment: .top)
-            }
-            if count > 5 {
-                Text("\(count) spelare").font(.gameLabel(24)).foregroundStyle(Color.muted)
-            }
+            RoomAwards(room: room, scale: 1.55, wide: true)
         }
-        .frame(width: 820)
-        .padding(32).feature()
     }
 }
 

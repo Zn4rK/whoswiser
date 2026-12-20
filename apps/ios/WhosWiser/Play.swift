@@ -71,9 +71,12 @@ struct PlayView: View {
     @State private var question: Question?
     @State private var started = false
     @State private var result: Verdict?
+    @State private var receipt: AnswerRuns.Receipt?
     @State private var choice: Int?
     @State private var submission: UUID?
     @State private var impact = UIImpactFeedbackGenerator(style: .light)
+    @State private var speaker = TelevisionSpeaker(personal: true)
+    @AppStorage("gameplaySound") private var gameSound = true
     @State private var feedback = UINotificationFeedbackGenerator()
     private var locked: Bool { submission != nil }
     @State private var failed = false
@@ -178,6 +181,7 @@ struct PlayView: View {
         .background(LinearGradient.gameBackground.ignoresSafeArea())
         .toolbar(.hidden, for: .navigationBar)
         .buttonStyle(Press())
+        .pointFlight(receipt)
         .task(id: revealNumber) { await reveal() }
         .task(id: submission) {
             guard let submission, let question, result == nil, !failedAnswer else { return }
@@ -201,7 +205,7 @@ struct PlayView: View {
                 if !result.timedOut { Text(seconds(result.elapsedMs)).font(.gameText(13)).monospacedDigit().lineLimit(1) }
             }.multilineTextAlignment(.center).minimumScaleFactor(0.78)
                 .frame(maxWidth: 56, minHeight: 46)
-                .verdictBadge(verdict)
+                .verdictBadge(verdict, streak: receipt?.count ?? 0)
                 .accessibilityElement(children: .combine).accessibilityIdentifier("verdict")
         } else if locked {
             Text(failedAnswer ? "Avbrott" : choice == nil ? "Tiden är ute" : "Svar valt")
@@ -228,6 +232,7 @@ struct PlayView: View {
             HStack(spacing: Space.item) {
                 AnswerKey(index: i, mark: mark, pending: pending, size: compact ? 32 : 36,
                           celebrate: picked && right)
+                    .pointSource(picked && right)
                 Text(q.options[i]).font(.answerText(compact ? 17 : 18)).lineSpacing(1).multilineTextAlignment(.leading)
                 Spacer(minLength: 0)
                 if opponent != nil {
@@ -287,6 +292,7 @@ struct PlayView: View {
             openingNext = false
             started = start <= .now
             result = nil
+            receipt = nil
             choice = nil
             submission = nil
             failedAnswer = false
@@ -315,7 +321,13 @@ struct PlayView: View {
             try await game.api.answer(path, round: q.round, index: q.index, choice: choice) { verdict in
                 guard !Task.isCancelled, submission == attempt else { return }
                 if result == nil {
+                    receipt = game.answerRuns.record(path, round: q.round, index: q.index, correct: verdict.correct)
                     feedback.notificationOccurred(verdict.correct ? .success : verdict.timedOut ? .warning : .error)
+                    if gameSound && !verdict.timedOut {
+                        let notes: [Double] = !verdict.correct ? [64, 59]
+                            : (receipt?.count ?? 0) >= 3 ? [74, 78, 81, 86] : [74, 81]
+                        Task { await speaker.play(notes, duration: 0.25, step: 0.07, volume: 0.095) }
+                    }
                 }
                 result = verdict
             }
@@ -327,9 +339,91 @@ struct PlayView: View {
     }
 }
 
+private enum PointEnd { case answer, verdict }
+
+private struct PointAnchorKey: PreferenceKey {
+    static var defaultValue: [PointEnd: Anchor<CGPoint>] { [:] }
+    static func reduce(value: inout [PointEnd: Anchor<CGPoint>], nextValue: () -> [PointEnd: Anchor<CGPoint>]) {
+        value.merge(nextValue()) { _, new in new }
+    }
+}
+
+extension View {
+    func pointSource(_ active: Bool) -> some View {
+        anchorPreference(key: PointAnchorKey.self, value: .center) { active ? [.answer: $0] : [:] }
+    }
+
+    /// Draw on top of the scroll view without changing tap targets, layout or VoiceOver focus.
+    func pointFlight(_ receipt: AnswerRuns.Receipt?) -> some View {
+        overlayPreferenceValue(PointAnchorKey.self) { points in
+            if let receipt, let at = receipt.awardedAt, let start = points[.answer], let end = points[.verdict] {
+                GeometryReader { geo in
+                    FlyingPoint(from: geo[start], to: geo[end], bounds: geo.size, at: at, streak: receipt.count >= 3)
+                        .id(at)
+                }
+                .allowsHitTesting(false)
+                .accessibilityHidden(true)
+            }
+        }
+    }
+}
+
+private struct FlyingPoint: View {
+    let from, to: CGPoint
+    let bounds: CGSize
+    let at: ContinuousClock.Instant
+    let streak: Bool
+    @State private var finished = false
+    @Environment(\.accessibilityReduceMotion) private var reduced
+
+    var body: some View {
+        if !reduced && !finished {
+            TimelineView(.animation(minimumInterval: 1 / 60)) { _ in
+                let time = at.duration(to: .now).components
+                let seconds = CGFloat(time.seconds) + CGFloat(time.attoseconds) / 1e18
+                chip(seconds)
+            }
+            .task {
+                try? await Task.sleep(until: at.advanced(by: .milliseconds(streak ? 800 : 620)), clock: .continuous)
+                if !Task.isCancelled { finished = true }
+            }
+        }
+    }
+
+    private func chip(_ seconds: CGFloat) -> some View {
+        let t = min(1, max(0, seconds / 0.59))
+        let u = t * t * (3 - 2 * t)
+        let scale = sin(.pi * t)
+        let inset: CGFloat = streak ? 42 : 24
+        let x = from.x + (to.x - from.x) * u + 36 * scale
+        let y = from.y + (to.y - from.y) * u
+        return ZStack {
+            Text("+1").font(.scoreNumber(19)).foregroundStyle(Color.ink)
+                .minimumScaleFactor(0.7).lineLimit(1)
+                .frame(width: 36, height: 36).background(Color.sun, in: Circle())
+                .scaleEffect(0.6 + scale * 0.5).rotationEffect(.degrees(-12 * Double(1 - t)))
+                .opacity(min(1, max(0, Double(scale * 3))))
+            if streak {
+                let v = min(1, max(0, (seconds - 0.48) / 0.32))
+                let radius = 35 * (1 - (1 - v) * (1 - v))
+                ForEach(0..<7, id: \.self) { i in
+                    let angle = 2 * CGFloat.pi * CGFloat(i) / 7
+                    Image(systemName: "sparkle")
+                        .font(.system(size: i.isMultiple(of: 2) ? 12 : 9))
+                        .foregroundStyle(i.isMultiple(of: 2) ? Color.sun : Color.accentPlum)
+                        .scaleEffect(sin(.pi * v))
+                        .rotationEffect(.degrees(Double(v) * 48))
+                        .offset(x: cos(angle) * radius, y: sin(angle) * radius)
+                }
+            }
+        }
+        .position(x: max(inset, min(bounds.width - inset, x)), y: max(inset, min(bounds.height - inset, y)))
+    }
+}
+
 extension View {
     /// Only personal results get a one-shot reaction. Timeouts keep a neutral label.
-    func verdictBadge(_ mark: Mark?) -> some View {
+    func verdictBadge(_ mark: Mark?, streak: Int = 0) -> some View {
         foregroundStyle(mark?.text ?? Color.muted)
             .padding(.leading, mark == nil ? Space.item : 30).padding(.trailing, Space.item)
             .frame(minHeight: 36)
@@ -337,15 +431,17 @@ extension View {
             .padding(.leading, mark == nil ? 0 : Space.row)
             .overlay(alignment: .leading) {
                 if let mark {
-                    Owl(reaction: mark).frame(width: 42, height: 42)
+                    Owl(reaction: mark, mood: mark == .right && streak >= 3 ? "cheer" : nil)
+                        .frame(width: 42, height: 42)
                         .allowsHitTesting(false)
                 }
             }
+            .anchorPreference(key: PointAnchorKey.self, value: .center) { [.verdict: $0] }
     }
 
     func topicEntrance(_ progress: CGFloat) -> some View {
         // Reduced motion produces only the binary hidden and resting states.
-        opacity(progress).offset(y: 14 * (1 - progress))
+        opacity(progress).offset(y: 14 * (1 - progress) - 7 * sin(.pi * progress))
     }
 }
 

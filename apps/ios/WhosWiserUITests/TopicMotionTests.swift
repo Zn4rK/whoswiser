@@ -1,6 +1,25 @@
 import XCTest
 
 final class TopicMotionTests: XCTestCase {
+    func testStreaksIgnoreDuplicatesAndResetAfterMissesOrNewGames() {
+        var runs = AnswerRuns()
+        let key = "room/ABCD/1"
+        for i in 0...1 { _ = runs.record(key, round: 0, index: i, correct: true) }
+        let third = runs.record(key, round: 0, index: 2, correct: true)
+        XCTAssertEqual(third?.count, 3)
+        let duplicate = runs.record(key, round: 0, index: 2, correct: true)
+        XCTAssertEqual(duplicate?.awardedAt, third?.awardedAt)
+        XCTAssertNotNil(third?.awardedAt)
+        XCTAssertNil(runs.record(key, round: 0, index: 1, correct: false))
+        let replay = runs.record("room/ABCD/2", round: 0, index: 0, correct: true, submitted: false)
+        XCTAssertEqual(replay?.count, 1)
+        XCTAssertNil(replay?.awardedAt)
+        XCTAssertEqual(runs.record(key, round: 0, index: 4, correct: true)?.count, 1)
+        let miss = runs.record(key, round: 0, index: 5, correct: false)
+        XCTAssertEqual(miss?.count, 0)
+        XCTAssertNil(miss?.awardedAt)
+    }
+
     func testTimerRingClampsIntroAndExpiresAtDeadline() {
         let intro = QuizTime(remaining: .milliseconds(20650), limitMs: 20000)
         XCTAssertEqual(intro.fraction, 1)

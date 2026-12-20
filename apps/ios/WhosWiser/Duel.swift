@@ -50,11 +50,28 @@ struct DuelView: View {
 
     private func scoreboard(_ duel: Duel) -> some View {
         VStack(spacing: Space.row) {
+            if duel.action == .done, duel.winner == .seat(duel.you) {
+                Owl(mood: "cheer").frame(width: 100, height: 100)
+            }
             Text(duel.statusLine).font(.heading(23)).tracking(-0.3)
                 .accessibilityAddTraits(.isHeader)
             HStack {
-                seat(game.player?.name, "Du", .white)
-                Text(duel.score).font(.scoreNumber(43)).monospacedDigit().pop(on: duel.score)
+                VStack {
+                    ProfileAvatar(category: game.avatar, size: 44)
+                    Text("Du").font(.gameLabel(15))
+                }.frame(maxWidth: .infinity)
+                Group {
+                    if duel.action == .done {
+                        HStack(spacing: Space.detail) {
+                            CountedScore(value: duel.scores[duel.you])
+                            Text("–")
+                            CountedScore(value: duel.scores[1 - duel.you])
+                        }
+                        .accessibilityElement(children: .ignore)
+                        .accessibilityLabel(duel.score)
+                    } else { Text(duel.score).pop(on: duel.score) }
+                }
+                .font(.scoreNumber(43)).monospacedDigit().lineLimit(1).minimumScaleFactor(0.7)
                 seat(duel.opponent, duel.opponent ?? "Vän", .lavender)
             }
             if duel.forfeited {
@@ -155,7 +172,7 @@ struct DuelView: View {
                             game.showDuel(next)
                         }
                     }
-                } label: { ActionLabel(game.busy ? "Öppnar returmötet …" : duel.rematchId == nil ? "Spela igen" : "Öppna returmötet", "arrow.clockwise") }
+                } label: { ActionLabel(game.busy ? "Öppnar …" : duel.rematchId == nil ? "Spela revansch" : "Öppna revansch", "arrow.clockwise") }
             }
         }
     }
