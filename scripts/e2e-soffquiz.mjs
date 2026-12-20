@@ -46,7 +46,10 @@ function observe(page, role) {
 }
 
 async function shot(page, name) {
-  if (output) await page.screenshot({ path: join(output, name + ".png") });
+  if (!output) return;
+  // Finish control transitions so the captured selection matches the submitted vote.
+  await page.screenshot({ path: join(output, name + ".png"),
+    animations: name === "vote" || name === "join" ? "disabled" : "allow" });
 }
 
 async function checkTV(page) {

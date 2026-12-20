@@ -25,7 +25,12 @@ struct WelcomeView: View {
                         }
                     VStack(spacing: Space.row) {
                         if !game.pendingCode.isEmpty {
-                            Text("Du är inbjuden till en duell!").font(.gameLabel(17)).foregroundStyle(Color.accentPlum)
+                            HStack(spacing: Space.compact) {
+                                GameIcon.duel.art(40)
+                                Text("Du är inbjuden till en duell!").font(.gameLabel(17))
+                            }
+                            .frame(maxWidth: .infinity).padding(Space.item)
+                            .panel(.sea, radius: Layout.buttonRadius)
                         }
                         if naming {
                             nickname
@@ -331,9 +336,10 @@ struct JoinView: View {
     init(code: String) { _code = State(initialValue: code) }
 
     var body: some View {
-        Page(title: "Gå med", icon: .code) {
-            VStack(alignment: .leading, spacing: Space.compact) {
-                Text("Har du fått en inbjudan?").font(.pageHeading)
+        Page(title: "Gå med") {
+            FeatureHeading(title: invite.map { "\($0.hostName) utmanar dig!" } ?? "Har du fått en inbjudan?",
+                           icon: .duel, color: .sea)
+            if invite == nil {
                 Text("Skriv in de fem tecknen eller klistra in länken från din vän.")
                     .font(.gameBody).foregroundStyle(Color.muted)
             }
@@ -341,7 +347,6 @@ struct JoinView: View {
                 .autocorrectionDisabled().submitLabel(.go).onSubmit(lookup)
                 .onChange(of: code) { invite = nil }
             if let invite {
-                Text("\(invite.hostName) utmanar dig!").font(.sectionHeading)
                 if invite.joinable || invite.yours {
                     Button {
                         game.perform {

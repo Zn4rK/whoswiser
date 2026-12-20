@@ -18,13 +18,11 @@ struct CommunityRules: View {
     let needsConsent: Bool
 
     var body: some View {
+        if needsConsent {
+            FeatureHeading(title: "Hitta dina vänner", icon: .friends, color: .lavender,
+                           detail: "Godkänn reglerna för att få din vänkod.")
+        }
         VStack(alignment: .leading, spacing: Space.item) {
-            if needsConsent {
-                GameIcon.friends.art(Layout.modeArt)
-                Text("Hitta dina vänner").font(.pageHeading)
-                Text("Godkänn reglerna för att få din vänkod. Då kan du och dina vänner hitta varandra, chatta och spela dueller.")
-                    .font(.gameBody)
-            }
             Label("Spela schysst", systemImage: "checkmark.shield.fill")
                 .font(.heading(18)).foregroundStyle(Color.accentPlum)
             Text("Trakasserier, hot, sexuellt innehåll och spam är förbjudna. Dela inga privata uppgifter.")
@@ -58,7 +56,7 @@ struct FriendsView: View {
     @FocusState private var focused: Bool
 
     var body: some View {
-        Page(title: "Vänner", icon: .friends) {
+        Page(title: "Vänner") {
             if let state = social.snapshot {
                 if state.suspended {
                     Label("Ditt konto har inte tillgång till Vänner och chatt.", systemImage: "lock")
@@ -97,11 +95,12 @@ struct FriendsView: View {
 
     private func codeCard(_ state: FriendsSnapshot) -> some View {
         let display = String(state.code.prefix(4)) + " " + String(state.code.suffix(4))
-        return VStack(alignment: .leading, spacing: Space.item) {
+        return VStack(alignment: .leading, spacing: Space.row) {
             HStack(spacing: Space.compact) {
                 VStack(alignment: .leading, spacing: Space.detail) {
-                    Text("Din vänkod").font(.gameCaption).foregroundStyle(Color.muted)
-                    Text(display).font(.heading(25)).tracking(1).lineLimit(1).minimumScaleFactor(0.7)
+                    Text("Din vänkod").font(.gameLabel(16)).accessibilityAddTraits(.isHeader)
+                    Text(display).font(.heading(28)).tracking(1).monospacedDigit()
+                        .lineLimit(1).minimumScaleFactor(0.55)
                         .accessibilityLabel(state.code).accessibilityIdentifier("friend-code")
                 }
                 Spacer(minLength: 0)
@@ -112,7 +111,7 @@ struct FriendsView: View {
                 } label: {
                     Image(systemName: copied ? "checkmark" : "doc.on.doc")
                         .font(.system(size: 19, weight: .semibold)).frame(width: Layout.target, height: Layout.target)
-                        .panel(copied ? .sea : .white, radius: 16)
+                        .panel(copied ? .sea : .white, radius: 22)
                 }.accessibilityLabel(copied ? "Kopierad" : "Kopiera vänkod")
                     .task(id: copied) {
                         guard copied else { return }
@@ -121,7 +120,7 @@ struct FriendsView: View {
                     }
                 ShareLink(item: "Lägg till mig i Who’s Wiser! Min vänkod är \(state.code).") {
                     Image(systemName: "square.and.arrow.up").font(.system(size: 19, weight: .semibold))
-                        .frame(width: Layout.target, height: Layout.target).panel(.white, radius: 16)
+                        .frame(width: Layout.target, height: Layout.target).panel(.white, radius: 22)
                 }.accessibilityLabel("Dela vänkod")
             }
             if adding {
@@ -136,7 +135,7 @@ struct FriendsView: View {
                     }.accessibilityLabel("Stäng")
                 }
                 Text("Koden har åtta bokstäver eller siffror. Din vän behöver också godkänna reglerna.")
-                    .font(.gameCaption).foregroundStyle(Color.muted)
+                    .font(.gameCaption).foregroundStyle(Color.ink)
                 Button(action: request) {
                     ActionLabel(social.pending != nil ? "Skickar …" : "Skicka förfrågan", "paperplane.fill")
                 }.disabled(FriendsSnapshot.normalize(entered) == nil || social.pending != nil)
@@ -146,7 +145,7 @@ struct FriendsView: View {
                     ActionLabel("Lägg till vän", "person.badge.plus")
                 }.accessibilityIdentifier("add-friend")
             }
-        }.padding(Space.card).panel(.lavender)
+        }.padding(Space.card).feature(.lavender, source: UnitPoint(x: 0.79, y: 0.30))
     }
 
     private func request() {
@@ -212,14 +211,25 @@ struct FriendsView: View {
 
     private func identity(_ person: Friend, showMessage: Bool) -> some View {
         HStack(spacing: Space.item) {
-            Avatar(name: person.name, color: showMessage ? .sea : .sun)
+            Avatar(name: person.name, color: showMessage ? .lavender : .mist)
             VStack(alignment: .leading, spacing: Space.detail) {
-                HStack {
-                    Text(verbatim: person.name).font(.gameLabel(18)).lineLimit(1).minimumScaleFactor(0.75)
-                    Spacer(minLength: 0)
-                    if showMessage, person.latest != nil {
-                        Text(socialTime(person.at)).font(.gameText(13)).foregroundStyle(Color.muted)
+                let name = Text(verbatim: person.name).font(.heading(19))
+                if showMessage, person.latest != nil {
+                    let time = Text(socialTime(person.at)).font(.gameText(13)).foregroundStyle(Color.muted)
+                    ViewThatFits(in: .horizontal) {
+                        HStack {
+                            name.fixedSize()
+                            Spacer(minLength: 0)
+                            time.fixedSize()
+                        }
+                        VStack(alignment: .leading, spacing: Space.detail) {
+                            name.lineLimit(2).minimumScaleFactor(0.8)
+                            time
+                        }
                     }
+                } else {
+                    name.lineLimit(2).minimumScaleFactor(0.8)
+                        .frame(maxWidth: .infinity, alignment: .leading)
                 }
                 if showMessage {
                     HStack {
@@ -245,11 +255,14 @@ struct FriendsView: View {
             case .friend where agreed:
                 Button { game.path.append(.chat(person.id, challenge: false)) } label: {
                     Label("Chatta", systemImage: "bubble.left")
-                        .frame(maxWidth: .infinity, minHeight: Layout.target).panel(.mist, radius: 15)
+                        .frame(maxWidth: .infinity, minHeight: Layout.target).panel(.mist, radius: 22)
                 }.accessibilityIdentifier("friend-chat-button")
                 Button { game.path.append(.chat(person.id, challenge: true)) } label: {
-                    Label("Utmana", systemImage: "bolt.fill")
-                        .frame(maxWidth: .infinity, minHeight: Layout.target).panel(.sun, radius: 15)
+                    HStack(spacing: Space.compact) {
+                        GameIcon.duel.art(28)
+                        Text("Utmana")
+                    }
+                    .frame(maxWidth: .infinity, minHeight: Layout.target).panel(.sea, radius: 22)
                 }.accessibilityIdentifier("friend-challenge")
             default: EmptyView()
             }
@@ -261,7 +274,8 @@ struct FriendsView: View {
         return Button { social.submit(command) } label: {
             Text(social.pending == command ? "Sparar …" : title)
                 .frame(maxWidth: .infinity, minHeight: Layout.target)
-                .panel(action == .accept ? .sea : .mist, radius: 15)
+                .foregroundStyle(action == .accept ? Color.white : .ink)
+                .panel(action == .accept ? .ink : .mist, radius: 22)
         }.accessibilityIdentifier("friend-\(action.rawValue)")
     }
 }

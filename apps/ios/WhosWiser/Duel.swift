@@ -15,7 +15,7 @@ struct DuelView: View {
     }
 
     var body: some View {
-        Page(title: "Duell", icon: .duel) {
+        Page(title: "Duell", icon: duel?.status == "open" ? nil : .duel) {
             if let duel {
                 scoreboard(duel)
                 if duel.status == "open" { invitation(duel) }
@@ -50,11 +50,12 @@ struct DuelView: View {
 
     private func scoreboard(_ duel: Duel) -> some View {
         VStack(spacing: Space.row) {
-            Text(duel.statusLine).font(.heading(21)).marker()
+            Text(duel.statusLine).font(.heading(23)).tracking(-0.3)
+                .accessibilityAddTraits(.isHeader)
             HStack {
-                seat(game.player?.name, "Du", .sea)
+                seat(game.player?.name, "Du", .white)
                 Text(duel.score).font(.scoreNumber(43)).monospacedDigit().pop(on: duel.score)
-                seat(duel.opponent, duel.opponent ?? "Vän", .sun)
+                seat(duel.opponent, duel.opponent ?? "Vän", .lavender)
             }
             if duel.forfeited {
                 Text("Tiden för turen gick ut.")
@@ -64,7 +65,9 @@ struct DuelView: View {
                 Text("Spela senast \(Date(timeIntervalSince1970: ms / 1000).formatted(.dateTime.locale(Locale(identifier: "sv_SE")).day().month().hour().minute()))")
                     .font(.gameText(14))
             }
-        }.multilineTextAlignment(.center).foregroundStyle(Color.ink).padding(Space.card).feature()
+        }
+        .multilineTextAlignment(.center).foregroundStyle(Color.ink)
+        .padding(Space.card).feature(.sea, source: UnitPoint(x: 0.8, y: 0.48))
     }
 
     private func seat(_ name: String?, _ caption: String, _ color: Color) -> some View {
@@ -75,17 +78,25 @@ struct DuelView: View {
     }
 
     private func invitation(_ duel: Duel) -> some View {
-        VStack(spacing: Space.item) {
-            Text("Bjud in en vän").font(.sectionHeading)
-            Button {
-                UIPasteboard.general.string = duel.code
-                copied = true
-            } label: {
-                HStack {
-                    Text(duel.code).tracking(5).font(.heading(29)).foregroundStyle(Color.accentPlum)
-                    Image(systemName: copied ? "checkmark" : "doc.on.doc")
-                }.frame(minHeight: Layout.target).contentShape(Rectangle())
-            }.accessibilityLabel("Kopiera kod \(duel.code)")
+        VStack(alignment: .leading, spacing: Space.item) {
+            HStack(spacing: Space.item) {
+                VStack(alignment: .leading, spacing: Space.detail) {
+                    Text("Bjud in en vän").font(.sectionHeading)
+                    Button {
+                        UIPasteboard.general.string = duel.code
+                        copied = true
+                    } label: {
+                        HStack(spacing: Space.compact) {
+                            Text(duel.code).tracking(3).font(.heading(26)).lineLimit(1).minimumScaleFactor(0.75)
+                            Image(systemName: copied ? "checkmark" : "doc.on.doc")
+                        }
+                        .foregroundStyle(Color.accentPlum)
+                        .frame(minHeight: Layout.target).contentShape(Rectangle())
+                    }.accessibilityLabel("Kopiera kod \(duel.code)")
+                }
+                Spacer(minLength: 0)
+                GameIcon.duel.art(76)
+            }
             ShareLink(item: Settings.invite(duel.code), message: Text("Spela med mig i \(Settings.title) Använd duellkod \(duel.code).")) {
                 ActionLabel("Dela inbjudan", "square.and.arrow.up")
             }

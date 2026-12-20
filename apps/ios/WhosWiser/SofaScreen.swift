@@ -7,7 +7,7 @@ struct MirroredBackdrop: View {
     @Environment(\.scenePhase) private var phase
 
     var body: some View {
-        LinearGradient(colors: [Color(rgb: 0xEEE1FA), Color(rgb: 0xFAF7FC), Color(rgb: 0xF9DFEC)],
+        LinearGradient(colors: [Color(rgb: 0xEEE1FA), Color(rgb: 0xFAF7FC), Color(rgb: 0xF8E8EB)],
                        startPoint: .topLeading, endPoint: .bottomTrailing).overlay {
             if !reduced && phase == .active {
                 TimelineView(.animation(minimumInterval: 1.0 / 24)) { frame in
@@ -25,7 +25,7 @@ struct MirroredBackdrop: View {
                         }
                         glow(0xFFFDF7, 0.50 - 0.42 * cos(t), 0.02)
                         glow(0xC5A2E7, 0.05 + 0.08 * sin(t), 0.46 - 0.43 * cos(t))
-                        glow(0xFFB1CC, 0.95 - 0.08 * sin(t), 0.46 + 0.43 * cos(t))
+                        glow(0xF8C7D0, 0.95 - 0.08 * sin(t), 0.46 + 0.43 * cos(t))
                         glow(0xAEC5FA, 0.50 + 0.45 * cos(t), 0.98 + 0.05 * sin(t))
                     }
                 }

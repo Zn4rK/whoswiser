@@ -217,7 +217,7 @@ struct HostView: View {
                 playing(room, question, clock)
             }
         } else {
-            Page(title: "Soffquiz", icon: .sofa) {
+            Page(title: "Soffquiz", icon: room?.phase == .finished ? .sofa : nil) {
                 if let room {
                     controls(room)
                     if room.phase == .lobby {
@@ -240,12 +240,10 @@ struct HostView: View {
                         }.accessibilityIdentifier("room-new")
                     }
                 } else if !failed {
-                    VStack(alignment: .leading, spacing: Space.item) {
-                        Text(reconnecting ? "Återansluter …" : "Samla gänget").font(.pageHeading)
-                        Text(reconnecting ? "Rummet öppnas automatiskt när du har kontakt igen." :
-                             "När rummet är klart kan vännerna skanna koden med mobilkameran och rösta på ämnen.")
-                            .font(.gameBody).foregroundStyle(Color.muted)
-                    }.frame(maxWidth: .infinity, alignment: .leading).padding(Space.card).panel(.lavender)
+                    FeatureHeading(title: reconnecting ? "Återansluter …" : "Samla gänget",
+                                   icon: .sofa, color: .rose,
+                                   detail: reconnecting ? "Rummet öppnas automatiskt när du har kontakt igen." :
+                                    "När rummet är klart kan vännerna skanna koden med mobilkameran och rösta på ämnen.")
                 }
                 if failed {
                     RetryView { failed = false }
@@ -283,7 +281,8 @@ struct HostView: View {
                             .frame(width: Layout.target, height: Layout.target).panel(.white, radius: 22)
                     }.accessibilityLabel("Tillbaka")
                 }
-                Text("Rum \(room.code)").font(.topBarTitle).lineLimit(1).minimumScaleFactor(0.75).textSelection(.enabled)
+                if room.phase == .lobby { GameIcon.sofa.art(54) }
+                Text("Rum \(room.code)").font(room.phase == .lobby ? .heading(23) : .topBarTitle).lineLimit(1).minimumScaleFactor(0.75).textSelection(.enabled)
                     .accessibilityValue(socket == nil ? "Frånkopplad" : "Ansluten")
                     .accessibilityIdentifier("room-code")
                 Spacer(minLength: 0)
@@ -323,7 +322,7 @@ struct HostView: View {
                         Button {
                             cast.error = nil
                             Cast.chooseTV()
-                        } label: { ActionLabel("Välj tv med Google Cast", "tv", .apricot) }
+                        } label: { ActionLabel("Välj tv med Google Cast", "tv") }
                     }
                     if external {
                         Button { displayOptions = true } label: {
@@ -393,7 +392,7 @@ struct HostView: View {
             } else {
                 Label("Helskärm", systemImage: "arrow.up.left.and.arrow.down.right")
                     .font(.gameLabel(17)).frame(maxWidth: .infinity, minHeight: Layout.target)
-                    .panel(.white, radius: 16)
+                    .panel(.white, radius: 22)
             }
         }.accessibilityLabel("Visa i helskärm").accessibilityIdentifier("present-room")
     }
@@ -476,7 +475,7 @@ struct HostView: View {
             }.frame(maxWidth: .infinity)
         }
         .padding(Space.card)
-        .feature()
+        .feature(.rose, source: UnitPoint(x: 0.72, y: 0.5))
     }
 
     private func invitation(_ room: Room, centered: Bool = false) -> some View {
@@ -498,7 +497,7 @@ struct HostView: View {
         HStack(spacing: Space.item) {
             VStack(alignment: .leading, spacing: Space.compact) {
                 Text("\(room.questionCount) • \(voting.voters) har röstat")
-                    .font(.gameLabel(17)).accessibilityIdentifier("room-voting-result")
+                    .font(.heading(18)).accessibilityIdentifier("room-voting-result")
                 HStack(spacing: Space.compact) {
                     CategoryIcon(category: voting.leaders.first?.category, size: 24)
                     Text(voting.summary).font(.gameCaption).foregroundStyle(Color.muted)

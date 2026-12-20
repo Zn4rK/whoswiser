@@ -9,17 +9,21 @@ struct ProfileView: View {
         Page(title: "Din profil") {
             if let name = profile?.name ?? game.player?.name {
                 HStack(spacing: Space.row) {
-                    Avatar(name: name, color: .lavender, size: 66)
                     VStack(alignment: .leading, spacing: Space.detail) {
-                        Text(name).font(.pageHeading).lineLimit(2).minimumScaleFactor(0.75)
+                        Text(game.signedIn ? "Spelare" : "Gäst").font(.gameLabel(15))
+                            .foregroundStyle(Color.muted)
+                        Text(name).font(.heading(28)).tracking(-0.5).lineLimit(2).minimumScaleFactor(0.75)
+                            .accessibilityAddTraits(.isHeader)
                         if let profile {
-                            Text("\(profile.correct) rätt av \(profile.answered) svar").font(.gameBody)
+                            Text("\(profile.correct) rätt av \(profile.answered) svar").font(.gameLabel(16))
                         } else {
-                            Text(failed ? "Statistik saknas" : "Hämtar statistik …").font(.gameBody)
+                            Text(failed ? "Statistik saknas" : "Hämtar statistik …").font(.gameLabel(16))
                         }
-                    }.foregroundStyle(Color.ink)
-                    Spacer()
-                }.padding(Space.card).feature()
+                    }
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    Avatar(name: name, color: .white, size: 68)
+                }
+                .padding(Space.card).feature(.lavender, source: UnitPoint(x: 0.84, y: 0.5))
             }
             AccountPanel()
             if let profile {
@@ -49,8 +53,8 @@ struct ProfileView: View {
                         HStack(spacing: Space.row) {
                             CategoryIcon(category: item.category)
                             VStack(alignment: .leading, spacing: Space.compact) {
-                                Text(item.category).font(.gameLabel(17))
-                                Text(item.record).font(.gameCaption).foregroundStyle(Color.muted)
+                                Text(item.category).font(.heading(18))
+                                Text(item.record).font(.gameText(15)).foregroundStyle(Color.muted)
                                 if item.answered > 0 {
                                     ProgressView(value: item.skill)
                                     Text("Nivå \(item.level) av 10 • \(seconds(item.avgMs)) i snitt").font(.gameLabel(14))
@@ -61,7 +65,7 @@ struct ProfileView: View {
                             }.multilineTextAlignment(.leading)
                             Spacer(minLength: 0)
                             Image(systemName: "chevron.right").font(.system(size: 15, weight: .semibold))
-                        }.padding(Space.row).panel()
+                        }.padding(Space.row).panel(radius: Layout.buttonRadius)
                     }
                 }
             } else if failed { RetryView { await load() } }
@@ -70,7 +74,7 @@ struct ProfileView: View {
 
     private func tally(_ label: String, _ item: Profile.Tally) -> some View {
         VStack(spacing: Space.detail) {
-            Text(label).font(.gameCaption).lineLimit(1).minimumScaleFactor(0.82)
+            Text(label).font(.gameCaption).foregroundStyle(Color.muted).lineLimit(1).minimumScaleFactor(0.82)
             Text("\(item.correct)/\(item.answered)").font(.scoreNumber(23)).monospacedDigit()
         }.frame(maxWidth: .infinity).padding(Space.row).panel()
     }

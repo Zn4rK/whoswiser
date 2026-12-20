@@ -2,6 +2,7 @@ import { Fragment, useEffect, useLayoutEffect, useMemo, useRef, useState, type R
 import type { RoomView } from "@whoswiser/shared";
 import { invitationQR } from "./qr";
 import { wordmark } from "../ui/brand";
+import { FeatureHeading } from "../ui/playroom";
 import { Owl, Piece } from "../ui/owl";
 import { arrowOutIcon, checkIcon, crossIcon, lockIcon, bulbIcon } from "../ui/dom";
 import { subjectIcon } from "../ui/subjects";
@@ -11,9 +12,14 @@ import couch from "../../../../brand/play-sofa.webp";
 import trophy from "../../../../brand/play-trophy.webp";
 
 const Title = () => <h1 className="sofa-title">{wordmark()}<small>Soffquiz</small></h1>;
-export const Intro = ({ children, lobby }: { children: ReactNode; lobby?: boolean }) =>
+export const Intro = ({ children, tv, code, lobby }: {
+  children: ReactNode; tv?: boolean; code?: string; lobby?: boolean;
+}) =>
   <section className={lobby ? "sofa-intro sofa-welcome" : "sofa-intro"}>
-    <Owl /><Title />
+    {tv ? <><Owl/><Title/></> : <>
+      {wordmark()}
+      <FeatureHeading mode="sofa" title="Soffquiz" detail={code ? "Rum " + code : undefined}/>
+    </>}
     <div className="sofa-card">{children}</div>
   </section>;
 

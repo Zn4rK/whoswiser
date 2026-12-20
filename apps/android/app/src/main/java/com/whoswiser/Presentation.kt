@@ -149,10 +149,9 @@ fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
 @Composable
 private fun StageButton(text: String, enabled: Boolean, modifier: Modifier = Modifier.width(180.dp), action: () -> Unit) {
     Button(onClick = action, enabled = enabled, modifier = modifier.height(48.dp),
-        border = faceBorder(if (enabled) Sun else Mist),
         contentPadding = PaddingValues(horizontal = Space.tight),
-        colors = ButtonDefaults.buttonColors(containerColor = Sun, disabledContainerColor = Mist)) {
-        FitText(text, Modifier.fillMaxWidth().heightIn(max = 40.dp), 18, style = QuizType.action)
+        colors = ButtonDefaults.buttonColors(containerColor = Ink, disabledContainerColor = Mist)) {
+        FitText(text, Modifier.fillMaxWidth().heightIn(max = 40.dp), 18, if (enabled) Color.White else Ink, style = QuizType.action)
     }
 }
 
@@ -190,7 +189,7 @@ private fun Party(room: Room, guest: String, wide: Boolean) {
         }
     }
     val invite: @Composable (Modifier) -> Unit = { modifier ->
-        BoxWithConstraints(modifier.featurePanel().padding(Space.panel)) {
+        BoxWithConstraints(modifier.featurePanel(Pink).padding(Space.panel)) {
             val showInstruction = maxHeight >= 212.dp
             val showCode = maxHeight >= 276.dp
             Column(Modifier.fillMaxSize(), horizontalAlignment = Alignment.CenterHorizontally,
@@ -200,7 +199,7 @@ private fun Party(room: Room, guest: String, wide: Boolean) {
                     Qr(guest, minOf(maxWidth, maxHeight))
                 }
                 // The code is already available in the header on short displays.
-                if (showCode) FitText(room.code, Modifier.fillMaxWidth().heightIn(max = 42.dp), 28, Accent, style = QuizType.code)
+                if (showCode) FitText(room.code, Modifier.fillMaxWidth().heightIn(max = 42.dp), 28, Ink, style = QuizType.code)
             }
         }
     }

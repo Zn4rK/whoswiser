@@ -267,9 +267,10 @@ struct AccountGate: View {
 
     var body: some View {
         Page(title: intent == .friends ? "Vänner" : "Duell") {
-            VStack(spacing: Space.row) {
-                (intent == .friends ? GameIcon.friends : .duel).art(88).arrive()
-                Text(intent == .friends ? "Vänner kräver konto" : "Dueller kräver konto").font(.heading(24))
+            FeatureHeading(title: intent == .friends ? "Vänner kräver konto" : "Dueller kräver konto",
+                           icon: intent == .friends ? .friends : .duel,
+                           color: intent == .friends ? .lavender : .sea)
+            VStack(alignment: .leading, spacing: Space.row) {
                 Text(intent == .friends ? "Logga in för att lägga till vänner, chatta och utmana varandra." :
                         "Logga in för att utmana vänner och fortsätta spela på en annan enhet.")
                     .font(.gameBody).foregroundStyle(Color.muted)
@@ -278,7 +279,6 @@ struct AccountGate: View {
                 }
                 ProviderChoices()
             }
-            .multilineTextAlignment(.center)
             .padding(Space.card).panel()
             Text("Du kan spela Mot alla och Soffquiz som gäst.")
                 .font(.gameCaption).frame(maxWidth: .infinity)

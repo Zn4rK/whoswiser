@@ -3,7 +3,7 @@ import { APP_NAME, CATEGORIES, RoomCodeSchema } from "@whoswiser/shared";
 import { wordmark } from "./ui/brand";
 import { arrowUpIcon, svg } from "./ui/dom";
 import { subjectIcon } from "./ui/subjects";
-import { arrow, ModeArt, phoneIcon, Playroom, tvIcon } from "./ui/playroom";
+import { arrow, FeatureHeading, ModeArt, phoneIcon, Playroom, tvIcon } from "./ui/playroom";
 
 declare const __CATEGORY_TOTALS__: Record<string, number>;
 const format = (n: number) => n.toLocaleString("sv-SE");
@@ -44,7 +44,7 @@ function Invitation({ code }: { code: string }) {
     }
   }
   return <>
-    <h1>Du har blivit utmanad på duell!</h1>
+    <FeatureHeading mode="duel" title="Du har blivit utmanad på duell!"/>
     <button className="invite-code" onClick={copy} aria-label={"Kopiera duellkod " + code}>
       {code} {svg(<path d="M7 6V3h14v14h-3M3 7h13v14H3Z"/>, 2)}
     </button>
@@ -132,7 +132,7 @@ export function Landing({ invite, invalid, offline, formerHost }: LandingProps) 
   }, []);
   if (offline || invalid || invite) return <main className="front handoff">
     <section>
-      <Playroom/>
+      {!invite && <Playroom/>}
       <a href="/">{wordmark()}</a>
       {invite ? <Invitation code={invite}/> : <>
         <h1>{offline ? "Det gick inte att ladda quizet." : "Duellkoden i länken är ogiltig."}</h1>

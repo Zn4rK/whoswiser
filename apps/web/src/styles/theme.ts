@@ -4,12 +4,12 @@ export const colors = defineTokens.colors({
   gold: { value: "#ffda68" },
   canvas: { value: "#fffaf5" },
   apricot: { value: "#ffd276" },
-  pink: { value: "#ffb7cb" },
-  mint: { value: "#a2e9d1" },
+  pink: { value: "#f9c9cf" },
+  mint: { value: "#b6e5dc" },
   accent: { value: "#7634a6" },
   coral: { value: "#ffb6ad" },
-  correct: { value: "#dff5ae" },
-  incorrect: { value: "#ffd3ce" },
+  correct: { value: "#e2f1cb" },
+  incorrect: { value: "#fbdbd6" },
   lilac: { value: "#ddc5fb" },
   mist: { value: "#f3eaf9" },
   butter: { value: "#fff0bd" },
@@ -26,15 +26,26 @@ export const rays = (origin: string, light = "#ffffff33") =>
 // Feedback uses its own colours, separate from player names and votes.
 export const answerFeedback = {
   right: {
-    background: "linear-gradient(90deg, #f0fbd3, #d1f197)",
-    borderColor: "#a9cd61", boxShadow: "0 max(2px, .07em) 0 #96b952",
+    background: "linear-gradient(90deg, #f3fae4, #d9eeb9)",
+    borderColor: "#aecf87", boxShadow: "0 max(2px, .07em) 0 #91b46b",
     "--badge": "#416d1e",
   },
   wrong: {
-    background: "linear-gradient(90deg, #fff0ea, #ffc8c6)",
-    borderColor: "#f5aaa9", boxShadow: "0 max(2px, .07em) 0 #e28a8f",
+    background: "linear-gradient(90deg, #fff0ea, #fad1cd)",
+    borderColor: "#ecb7b3", boxShadow: "0 max(2px, .07em) 0 #d99296",
     "--badge": "#ab3052",
   },
+} as const;
+
+export const panels = {
+  sofa: { backgroundImage: "linear-gradient(135deg, #ffe1de, #f5b0b9)", "--relief": "#d58d9b" },
+  duel: { backgroundImage: "linear-gradient(135deg, #d3f2ed, #90d6ce)", "--relief": "#6cb3ae" },
+  friends: { backgroundImage: "linear-gradient(135deg, #f1e3ff, #d5b3fb)", "--relief": "#ad83d6" },
+} as const;
+
+export const artRays = {
+  content: '""', position: "absolute", inset: "-80%", backgroundImage: rays("50% 50%"), zIndex: "-1",
+  maskImage: "radial-gradient(circle, black 12%, transparent 62%)",
 } as const;
 
 export const sunshine = "linear-gradient(135deg, #ffe896, #ffb958)";

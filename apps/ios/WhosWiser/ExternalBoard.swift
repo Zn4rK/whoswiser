@@ -88,7 +88,7 @@ struct ExternalBoard: View {
             }
             .foregroundStyle(Color.ink)
             .padding(.horizontal, 30)
-            .frame(width: 488, height: 648).feature(radius: 40)
+            .frame(width: 488, height: 648).feature(.rose, source: .center, radius: 40)
         }
     }
 

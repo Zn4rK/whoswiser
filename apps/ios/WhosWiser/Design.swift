@@ -35,9 +35,9 @@ extension Color {
     static let accentPlum = Color(rgb: 0x7634A6)
     static let apricot = Color(rgb: 0xFFD276)
     static let selectedTab = Color(rgb: 0xF1E3FF)
-    static let rose = Color(rgb: 0xFFB7CB)
+    static let rose = Color(rgb: 0xF9C9CF)
     static let sun = Color(rgb: 0xFFDA68)
-    static let sea = Color(rgb: 0xA2E9D1)
+    static let sea = Color(rgb: 0xB6E5DC)
     static let coral = Color(rgb: 0xFFB6AD)
     static let mist = Color(rgb: 0xF3EAF9)
     static let lavender = Color(rgb: 0xDDC5FB)
@@ -48,7 +48,7 @@ extension Color {
 
 extension LinearGradient {
     static var gameBackground: LinearGradient {
-        LinearGradient(colors: [Color(rgb: 0xFFE9D9), Color.paper, Color(rgb: 0xF8E3F0)],
+        LinearGradient(colors: [Color(rgb: 0xFFE9D9), Color.paper, Color(rgb: 0xF5E9F1)],
                        startPoint: .top, endPoint: .bottom)
     }
 }
@@ -82,8 +82,9 @@ private struct FeatureBackground: View {
     private var lip: Color {
         switch color {
         case .butter: Color(rgb: 0xEACD85)
-        case .rose: Color(rgb: 0xDE7896)
-        case .sea: Color(rgb: 0x50B79D)
+        case .rose: Color(rgb: 0xD58D9B)
+        case .sea: Color(rgb: 0x6CB3AE)
+        case .lavender: Color(rgb: 0xAD83D6)
         default: Color(rgb: 0xDF8B37)
         }
     }
@@ -91,8 +92,9 @@ private struct FeatureBackground: View {
     private var colors: [Color] {
         switch color {
         case .butter: [Color(rgb: 0xFFF8E1), Color(rgb: 0xFFEBB4)]
-        case .rose: [Color(rgb: 0xFFD2DC), Color(rgb: 0xFF8CAB)]
-        case .sea: [Color(rgb: 0xC1F6DF), Color(rgb: 0x63DDB6)]
+        case .rose: [Color(rgb: 0xFFE1DE), Color(rgb: 0xF5B0B9)]
+        case .sea: [Color(rgb: 0xD3F2ED), Color(rgb: 0x90D6CE)]
+        case .lavender: [Color(rgb: 0xF1E3FF), Color(rgb: 0xD5B3FB)]
         default: [Color(rgb: 0xFFE896), Color(rgb: 0xFFB958)]
         }
     }
@@ -102,7 +104,7 @@ private struct FeatureBackground: View {
         LinearGradient(colors: colors, startPoint: .topLeading, endPoint: .bottomTrailing)
         .overlay {
             Rays(source: source).fill(LinearGradient(
-                colors: [.white.opacity(0), .white.opacity(0.20)],
+                colors: [.white.opacity(0), .white.opacity(color == .lavender ? 0.13 : 0.20)],
                 startPoint: UnitPoint(x: source.x < 0.5 ? 0.55 : (color == .butter ? 0.45 : 0.18), y: 0.5),
                 endPoint: UnitPoint(x: source.x, y: 0.5)))
         }
@@ -295,14 +297,14 @@ struct RowIndicator: View {
 
 /// Separate verdicts from the decorative mint and rose used by the game modes.
 extension Mark {
-    var badge: Color { Color(rgb: self == .right ? 0xDFF5AE : 0xFFD3CE) }
+    var badge: Color { Color(rgb: self == .right ? 0xE2F1CB : 0xFBDBD6) }
     var text: Color { Color(rgb: self == .right ? 0x36551A : 0x922443) }
     var symbol: Color { Color(rgb: self == .right ? 0x416D1E : 0xAB3052) }
-    var edge: Color { Color(rgb: self == .right ? 0xA9CD61 : 0xF5AAA9) }
-    var lip: Color { Color(rgb: self == .right ? 0x96B952 : 0xE28A8F) }
+    var edge: Color { Color(rgb: self == .right ? 0xAECF87 : 0xECB7B3) }
+    var lip: Color { Color(rgb: self == .right ? 0x91B46B : 0xD99296) }
     var gradient: LinearGradient {
-        let start = Color(rgb: self == .right ? 0xF0FBD3 : 0xFFF0EA)
-        let end = Color(rgb: self == .right ? 0xD1F197 : 0xFFC8C6)
+        let start = Color(rgb: self == .right ? 0xF3FAE4 : 0xFFF0EA)
+        let end = Color(rgb: self == .right ? 0xD9EEB9 : 0xFAD1CD)
         return LinearGradient(colors: [start, end], startPoint: .leading, endPoint: .trailing)
     }
 }
@@ -470,6 +472,30 @@ struct Press: ButtonStyle {
             .scaleEffect(configuration.isPressed && !reduced ? 0.955 : 1)
             .opacity(configuration.isPressed ? 0.82 : 1)
             .animation((reduced || configuration.isPressed) ? nil : .spring(duration: 0.26, bounce: 0.38), value: configuration.isPressed)
+    }
+}
+
+/// Section introductions use one illustration beside their copy. Controls below
+/// remain in the scroll view, including when a long title wraps or the keyboard opens.
+struct FeatureHeading: View {
+    let title: String
+    let icon: GameIcon
+    let color: Color
+    var detail: String? = nil
+
+    var body: some View {
+        HStack(spacing: Space.item) {
+            VStack(alignment: .leading, spacing: Space.compact) {
+                Text(title).font(.pageHeading).tracking(-0.45).accessibilityAddTraits(.isHeader)
+                if let detail { Text(detail).font(.gameText(16)) }
+            }
+            .fixedSize(horizontal: false, vertical: true)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            icon.art(76)
+        }
+        .multilineTextAlignment(.leading).foregroundStyle(Color.ink)
+        .padding(Space.card)
+        .feature(color, source: UnitPoint(x: 0.83, y: 0.5))
     }
 }
 

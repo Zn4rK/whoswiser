@@ -1,9 +1,9 @@
 import { defineGlobalStyles } from "@pandacss/dev";
-import { typography } from "./theme";
+import { artRays, panels, radius, raised, space, typography } from "./theme";
 
 export const base = defineGlobalStyles({
   ":root": {
-    "--background": "linear-gradient(#ffe9d9, #fffaf5 50vh, #f8e3f0 100vh)",
+    "--background": "linear-gradient(#ffe9d9, #fffaf5 50vh, #f5e9f1 100vh)",
     "--display": "var(--body)",
     "--body": "\"Familjen Grotesk Variable\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
     "--spring": "cubic-bezier(0.2, 1.4, 0.4, 1)",
@@ -59,6 +59,21 @@ export const base = defineGlobalStyles({
     isolation: "isolate"
   },
   ".wordmark": { display: "block", maxWidth: "100%", height: "auto" },
+  ".feature-heading": {
+    display: "grid", gridTemplateColumns: "minmax(0, 1fr) 32%", alignItems: "center", gap: space.tight,
+    width: "100%", textAlign: "left", padding: `${space.item} ${space.item} ${space.item} ${space.card}`,
+    borderRadius: radius.panel, boxShadow: raised, isolation: "isolate", overflow: "clip",
+  },
+  ".feature-heading.mode-sofa": panels.sofa,
+  ".feature-heading.mode-duel": panels.duel,
+  ".feature-heading h1": { fontSize: "clamp(28px, 8vw, 36px)" },
+  ".feature-heading div > span": {
+    ...typography.action, display: "inline-block", background: "#ffffffad", borderRadius: "2em",
+    marginTop: space.tight, fontSize: "clamp(14px, 4vw, 18px)", padding: ".35em .72em",
+    fontVariantNumeric: "tabular-nums", overflowWrap: "anywhere",
+  },
+  ".feature-heading .mode-art": { position: "relative", aspectRatio: "1", pointerEvents: "none" },
+  ".mode-art::before": artRays,
   ".owl": {
     display: "block",
     position: "relative",

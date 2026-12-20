@@ -110,14 +110,13 @@ fun Host(game: Game, page: Screen.Host, cast: HostCast?, present: () -> Unit) {
 
 @Composable
 private fun Invitation(room: Room, guest: String, share: () -> Unit) {
-    Tile(Modifier.arrive(), color = Lavender) {
+    Column(Modifier.fillMaxWidth().arrive().featurePanel(Pink, artCenter = .71f).padding(Space.panel)) {
         val label: @Composable () -> Unit = {
             Title("Skanna för att spela", 19, centered = true)
-            Title(room.code, color = Accent, centered = true, style = QuizType.code)
-            FilledTonalButton(onClick = share, border = faceBorder(Color.White),
-                colors = ButtonDefaults.filledTonalButtonColors(containerColor = Color.White),
+            Title(room.code, color = Ink, centered = true, style = QuizType.code)
+            Button(onClick = share, colors = inkButtonColors(),
                 contentPadding = PaddingValues(horizontal = Space.item)) {
-                Title("Dela länk", 16)
+                Title("Dela länk", 16, Color.White)
             }
         }
         BoxWithConstraints(Modifier.fillMaxWidth()) {
@@ -353,7 +352,7 @@ private fun ScreenControls(cast: HostCast?, mirror: () -> Unit) {
             TextButton(onClick = mirror) { Text("Helskärm för skärmspegling") }
         }
     } else {
-        Tile(color = Apricot, action = mirror, padding = Space.item, horizontalPadding = Space.group, radius = ShapeSize.action) {
+        Tile(color = Color.White, action = mirror, padding = Space.item, horizontalPadding = Space.group, radius = ShapeSize.action) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.group)) {
                 Symbol(Emblem.TV, 36, Ink)
                 Column {
@@ -546,7 +545,7 @@ fun hostCast(code: String): HostCast {
 @Composable
 private fun CastControl(cast: HostCast) {
     var route by remember { mutableStateOf<MediaRouteButton?>(null) }
-    Tile(color = Apricot, padding = Space.item, radius = ShapeSize.action, action = {
+    Tile(color = Color.White, padding = Space.item, radius = ShapeSize.action, action = {
         val button = route
         if (button == null || !button.isEnabled || !button.performClick()) cast.failed = true
     }) {

@@ -1,5 +1,6 @@
 package com.whoswiser
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -46,7 +47,7 @@ internal fun Participation(game: Game, room: Room) {
                     supportingText = { Text(if (taken) "Namnet är upptaget." else "Ditt profilnamn ändras inte.") })
             },
             confirmButton = {
-                Button(enabled = !game.busy && !taken && nick.isNotBlank() && nick.trim() != room.you,
+                Button(enabled = !game.busy && !taken && nick.isNotBlank() && nick.trim() != room.you, colors = inkButtonColors(),
                     onClick = { game.participate(room, true, nick) { editing = false } }) { Text("Spara") }
             },
             dismissButton = { TextButton(enabled = !game.busy, onClick = { editing = false }) { Text("Avbryt") } },
@@ -57,10 +58,10 @@ internal fun Participation(game: Game, room: Room) {
 @Composable
 internal fun VoteSummary(game: Game, room: Room, voting: Voting) {
     var editing by rememberSaveable { mutableStateOf(false) }
-    Tile(padding = Space.group, radius = ShapeSize.action) {
+    Tile(color = Color(0xFFFFF0F0), padding = Space.group, radius = ShapeSize.action) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.tight)) {
-                Title("${room.questionCount} · ${voting.voters} har röstat", 17, style = QuizType.label)
+                Title("${room.questionCount} · ${voting.voters} har röstat", 17, style = QuizType.action)
                 voting.leaders.take(3).ifEmpty { listOf(Leader(MIXED, 0)) }.forEach { leader ->
                     Row(verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
@@ -71,7 +72,7 @@ internal fun VoteSummary(game: Game, room: Room, voting: Voting) {
                 }
             }
             if (room.playing) Button(enabled = !game.busy, onClick = { editing = true },
-                border = faceBorder(Accent),
+                colors = inkButtonColors(),
                 contentPadding = PaddingValues(horizontal = Space.group)) {
                 Title(if (voting.mine == null) "Rösta" else "Ändra", 16, Color.White)
             }
@@ -96,7 +97,8 @@ private fun Ballot(game: Game, room: Room, voting: Voting, close: () -> Unit) {
             .surfaceFace(CanvasColor, RoundedCornerShape(ShapeSize.panel.dp)).padding(Space.panel),
             verticalArrangement = Arrangement.spacedBy(Space.tight)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Title("Din röst", 25, modifier = Modifier.weight(1f))
+                GameArt(R.drawable.sofa, 40)
+                Title("Din röst", 25, modifier = Modifier.weight(1f).padding(start = Space.tight))
                 TextButton(enabled = !game.busy, onClick = {
                     topics = emptyList()
                     preset = null
@@ -112,7 +114,9 @@ private fun Ballot(game: Game, room: Room, voting: Voting, close: () -> Unit) {
                     voting.counts.forEach { value ->
                         val active = preset == value
                         Tile(modifier = Modifier.weight(1f).semantics { selected = active },
-                            color = if (active) Sun else Color.White, padding = Space.item, radius = ShapeSize.field, enabled = !game.busy,
+                            color = if (active) Pink else Color.White, padding = Space.item, horizontalPadding = Space.micro,
+                            stroke = if (active) BorderStroke(2.dp, Ink) else faceBorder(Color.White),
+                            radius = ShapeSize.field, enabled = !game.busy,
                             action = {
                                 focus.clearFocus()
                                 custom = ""
@@ -142,7 +146,7 @@ private fun Ballot(game: Game, room: Room, voting: Voting, close: () -> Unit) {
                         pair.forEach { topic ->
                             val active = topic in topics
                             Tile(modifier = Modifier.weight(1f).semantics { selected = active },
-                                color = if (active) Mint else Color.White, padding = Space.item, radius = ShapeSize.field,
+                                color = if (active) Pink else Color.White, padding = Space.item, radius = ShapeSize.field,
                                 enabled = !game.busy && (active || topic == MIXED || topics.size < 3),
                                 action = {
                                     focus.clearFocus()
@@ -163,7 +167,7 @@ private fun Ballot(game: Game, room: Room, voting: Voting, close: () -> Unit) {
             Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.SpaceBetween) {
                 TextButton(enabled = !game.busy, onClick = close) { Text("Avbryt") }
-                Button(enabled = valid && !game.busy && (!empty || initial != null),
+                Button(enabled = valid && !game.busy && (!empty || initial != null), colors = inkButtonColors(),
                     onClick = { game.vote(room, RoomVote(topics, count), close) }) {
                     Text(if (empty && initial != null) "Ta bort röst" else "Spara röst")
                 }

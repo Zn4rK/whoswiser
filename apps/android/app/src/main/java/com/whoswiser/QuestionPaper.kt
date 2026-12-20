@@ -40,23 +40,25 @@ private fun rays(size: Size, origin: Offset) = Path().apply {
 /** Clip just the painted background so the moving subject can begin outside the panel. */
 internal fun Modifier.featurePanel(
     color: Color = Apricot, radius: Dp = ShapeSize.panel.dp, intro: State<TopicIntro>? = null,
-    artCenter: Float = .5f, leadingArt: Boolean = false,
+    artCenter: Float = .5f, leadingArt: Boolean = false, trailingArt: Dp? = null,
 ) = drawWithCache {
     val r = minOf(radius.toPx(), size.height / 2f, size.width / 2f)
     val panel = Path().apply { addRoundRect(RoundRect(Rect(Offset.Zero, size), CornerRadius(r))) }
     val source = when {
+        trailingArt != null -> Offset(size.width - (Space.panel + trailingArt / 2).toPx(), size.height / 2f)
         leadingArt -> Offset((Space.panel + 36.dp).toPx(), size.height / 2f)
         intro != null -> Offset(size.width * .88f, size.height)
         else -> Offset(size.width * artCenter, size.height / 2f)
     }
     val beams = rays(size, source)
-    val fade = when { leadingArt -> .55f; color == Butter -> .45f; else -> .18f }
-    val gleam = Brush.linearGradient(listOf(Color.Transparent, Color.White.copy(alpha = .2f)),
+    val fade = when { color == Lavender -> .08f; leadingArt -> .55f; color == Butter -> .45f; else -> .18f }
+    val gleam = Brush.linearGradient(listOf(Color.Transparent, Color.White.copy(alpha = if (color == Lavender) .12f else .2f)),
         start = Offset(size.width * fade, source.y), end = source)
     val (light, deep, relief) = when (color) {
+        Lavender -> Triple(Color(0xFFF1E3FF), Color(0xFFD5B3FB), Color(0xFFAD83D6))
         Butter -> Triple(Color(0xFFFFF8E1), Color(0xFFFFEBB4), Color(0xFFEACD85))
-        Pink -> Triple(Color(0xFFFFD2DC), Color(0xFFFF8CAB), Color(0xFFDE7896))
-        Mint -> Triple(Color(0xFFC1F6DF), Color(0xFF63DDB6), Color(0xFF50B79D))
+        Pink -> Triple(Color(0xFFFFE1DE), Color(0xFFF5B0B9), Color(0xFFD58D9B))
+        Mint -> Triple(Color(0xFFD3F2ED), Color(0xFF90D6CE), Color(0xFF6CB3AE))
         else -> Triple(Color(0xFFFFE896), Color(0xFFFFB958), Color(0xFFDF8B37))
     }
     val face = Brush.linearGradient(listOf(light, deep))

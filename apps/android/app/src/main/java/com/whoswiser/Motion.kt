@@ -44,7 +44,7 @@ import kotlin.math.sin
 @Composable
 internal fun Modifier.mirrorLight(): Modifier {
     val screen = background(Brush.linearGradient(listOf(
-        Color(0xFFEEE1FA), Color(0xFFFAF7FC), Color(0xFFF9DFEC),
+        Color(0xFFEEE1FA), Color(0xFFFAF7FC), Color(0xFFF8E8EB),
     )))
     if (!ValueAnimator.areAnimatorsEnabled()) return screen
     val cycle = rememberInfiniteTransition(label = "Tv-bakgrund")
@@ -56,7 +56,7 @@ internal fun Modifier.mirrorLight(): Modifier {
             listOf(color.copy(alpha = .85f), color.copy(alpha = 0f)), center = Offset.Zero, radius = radius,
         )
         val lilac = glow(Color(0xFFC5A2E7))
-        val rose = glow(Color(0xFFFFB1CC))
+        val rose = glow(Color(0xFFF8C7D0))
         val periwinkle = glow(Color(0xFFAEC5FA))
         val cream = glow(Color(0xFFFFFDF7))
         onDrawBehind {

@@ -37,8 +37,8 @@ struct RoomBallot: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: Space.row) {
-                    Text("Rösta på antal frågor, ämnen eller båda. Flest röster vinner.")
-                        .font(.gameText(16)).foregroundStyle(Color.muted)
+                    FeatureHeading(title: "Flest röster vinner", icon: .sofa, color: .rose,
+                                   detail: "Rösta på antal frågor, ämnen eller båda.")
                     Text("Antal frågor").font(.sectionHeading).padding(.top, Space.compact)
                     HStack(spacing: Space.item) {
                         ForEach(voting.counts, id: \.self) { value in
@@ -49,7 +49,7 @@ struct RoomBallot: View {
                                 countText = active ? "" : String(value)
                             } label: {
                                 Text("\(value)").font(.gameLabel(18)).frame(maxWidth: .infinity, minHeight: Layout.target)
-                                    .panel(active ? .sun : .white, radius: Layout.fieldRadius)
+                                    .panel(active ? .rose : .white, radius: 22, edge: active ? .ink : nil)
                             }
                             .accessibilityValue(active ? "Valt" : "")
                             .accessibilityIdentifier("vote-count-\(value)")
@@ -168,7 +168,7 @@ struct RoomBallot: View {
                     .frame(maxWidth: .infinity, alignment: .leading)
             }
             .padding(Space.row)
-            .panel(active ? .mist : .white, radius: Layout.buttonRadius, edge: active ? .accentPlum : nil)
+            .panel(active ? .rose : .white, radius: Layout.buttonRadius, edge: active ? .ink : nil)
         }
         .accessibilityLabel(category)
         .disabled(disabled).opacity(disabled ? 0.48 : 1)

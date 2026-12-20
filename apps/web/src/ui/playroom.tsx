@@ -17,6 +17,16 @@ export function ModeArt({ mode }: { mode: keyof typeof art }) {
   </span>;
 }
 
+/** A compact version of the home cards, used when entering a room or opening an invitation. */
+export function FeatureHeading({ mode, title, detail }: {
+  mode: "sofa" | "duel"; title: string; detail?: string;
+}) {
+  return <div className={"feature-heading mode-" + mode}>
+    <div><h1>{title}</h1>{detail && <span>{detail}</span>}</div>
+    <ModeArt mode={mode}/>
+  </div>;
+}
+
 export function Playroom({ interactive = false }: { interactive?: boolean }) {
   return <div className="playroom">
     <Owl interactive={interactive} />

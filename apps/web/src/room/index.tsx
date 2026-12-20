@@ -52,8 +52,7 @@ function fitContent(section: HTMLElement, height: number, width: number) {
 
 function Welcome({ room, cancelled }: { room: RoomView; cancelled: boolean }) {
   const mine = room.voting?.mine;
-  return <Intro lobby>
-    <span className="sofa-tag">Rum {room.code}</span>
+  return <Intro lobby code={room.code}>
     <h2>Välkommen, {room.you}!</h2>
     <p>{cancelled ? "Värden avbröt quizet. Du är kvar i rummet." : "Första frågan dyker upp här när värden startar."}</p>
     {mine ? <MyVote vote={mine} /> :
@@ -206,19 +205,19 @@ export function Room({ root, mode, code: initial }: RoomProps) {
   if (closed) return null;
   const room = session?.room;
   let content: ReactNode;
-  if (ended) content = <Intro><h2>{ended}</h2>
+  if (ended) content = <Intro tv={tv}><h2>{ended}</h2>
     {receiver ? <p>Välj ett rum på mobilen.</p> : <a className="sofa-link" href={"/" + mode}>Gå till ett annat rum</a>}
   </Intro>;
   else if (!room) {
-    if (code) content = <Intro><p>Ansluter …</p></Intro>;
-    else if (receiver) content = <Intro><p>Välj ett rum på mobilen.</p></Intro>;
-    else content = <Intro>
+    if (code) content = <Intro tv={tv}><p>Ansluter …</p></Intro>;
+    else if (receiver) content = <Intro tv><p>Välj ett rum på mobilen.</p></Intro>;
+    else content = <Intro tv={tv}>
       <p>{tv ? "Ange koden från värdens app för att visa quizet här." : "Hämta rumskoden från tv:n eller den som leder quizet."}</p>
       <Entry code label="Rumskod" submit={tv ? "Visa på skärmen" : "Gå vidare"} send={open} />
       <a className="sofa-link" href="/">Till startsidan</a>
     </Intro>;
   } else if (guest && !room.you && room.phase === "lobby") {
-    content = <Intro><span className="sofa-tag">Rum {code}</span>
+    content = <Intro code={code}>
       <Entry pending={pending?.type === "join"} label="Vad heter du?" submit="Hoppa in" send={name => connection.current?.send({ type: "join", name })} />
     </Intro>;
   } else if (room.phase === "finished") content = <Board room={room} />;

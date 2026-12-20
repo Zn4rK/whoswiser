@@ -21,7 +21,7 @@ function paint(t) {
   const lights = [
     [197, 162, 231],
     [255, 253, 247],
-    [255, 177, 204],
+    [248, 199, 208],
     [174, 197, 250],
   ].map(([r, g, b], i) => {
     const angle = t + i * Math.PI / 2;

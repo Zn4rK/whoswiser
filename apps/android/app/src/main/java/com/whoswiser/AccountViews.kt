@@ -95,13 +95,12 @@ internal fun ProfileAccount(game: Game) {
         if (guest) game.loadProviders()
     }
     Tile {
-        Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.spacedBy(Space.item)) {
+        Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(Space.item)) {
             when {
                 game.retryLogin -> RetryLogin(game)
                 guest -> {
                     Title(if (game.providers?.available == true) "Spara din profil" else "Gästprofil", 22)
-                    Copy("Logga in för att spela dueller och spara dina resultat.", centered = true)
+                    Copy("Logga in för att spela dueller och spara dina resultat.")
                     ProviderOptions(game)
                 }
                 else -> {
@@ -134,7 +133,7 @@ internal fun ProfileAccount(game: Game) {
             dismissButton = { TextButton(onClick = close) { Text("Avbryt") } },
             confirmButton = {
                 Button(enabled = !game.busy, colors = ButtonDefaults.buttonColors(
-                    containerColor = if (delete || guest) Color(0xFFA02332) else Accent
+                    containerColor = if (delete || guest) Color(0xFFA02332) else Ink
                 ), onClick = {
                     close()
                     game.leaveAccount(delete)
@@ -153,26 +152,22 @@ internal fun DuelSignIn(game: Game, destination: AfterLogin) {
         AfterLogin.CreateDuel -> "Ny duell"
         else -> "Duell"
     }, game::home)
-    GameArt(when (destination) {
-        AfterLogin.Friends -> R.drawable.friends
-        AfterLogin.JoinDuel -> R.drawable.code
-        else -> R.drawable.duel
-    }, 136, Modifier.arrive())
+    FeatureRow(if (friends) Lavender else Mint, {
+        GameArt(if (friends) R.drawable.friends else R.drawable.duel, it)
+    }) {
+        Title(when {
+            friends -> "Samla dina vänner"
+            game.inviteCode.isEmpty() -> "Redo för en duell?"
+            else -> "Du är utmanad!"
+        }, 25)
+        if (!friends && game.inviteCode.isNotEmpty()) Title("Duellkod · ${game.inviteCode}", 16, style = QuizType.action)
+    }
     Tile {
-        Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.spacedBy(Space.group)) {
-            if (game.retryLogin) RetryLogin(game)
-            else {
-                if (friends) {
-                    Title("Samla dina vänner", 25, centered = true)
-                    Copy("Logga in för att lägga till vänner, chatta och utmana varandra. Dina resultat följer med.", centered = true)
-                } else {
-                    Title(if (game.inviteCode.isEmpty()) "Redo för en duell?" else "Du är utmanad!", 25, centered = true)
-                    if (game.inviteCode.isNotEmpty()) Tag("Duellkod · ${game.inviteCode}")
-                    Copy("Du behöver ett konto för att spela dueller. Dina resultat följer med när du sparar gästprofilen.", centered = true)
-                }
-                ProviderOptions(game)
-            }
+        if (game.retryLogin) RetryLogin(game)
+        else {
+            Copy(if (friends) "Logga in för att lägga till vänner, chatta och utmana varandra. Dina resultat följer med."
+                else "Du behöver ett konto för att spela dueller. Dina resultat följer med när du sparar gästprofilen.", Ink)
+            ProviderOptions(game)
         }
     }
     TextButton(onClick = game::home, enabled = !game.busy) { Text("Tillbaka till start") }

@@ -1,19 +1,22 @@
 import { defineGlobalStyles } from "@pandacss/dev";
-import { edge, radius, space } from "./theme";
+import { artRays, edge, panels, radius, raised, space } from "./theme";
 
 export const community = defineGlobalStyles({
   ".community .rules-intro": {
     display: "grid", alignItems: "center", gridTemplateColumns: "minmax(0, 1fr) 32%",
-    gap: "6%", maxWidth: "900px", paddingBlock: `clamp(${space.roomy}, 4vw, 56px)`,
+    ...panels.friends, boxShadow: raised, isolation: "isolate", overflow: "clip",
+    borderRadius: radius.panel, gap: "4%", maxWidth: "900px",
+    padding: `clamp(${space.card}, 4vw, 48px)`, marginBlock: `${space.inset} ${space.block}`,
   },
-  ".community h1": { fontSize: "clamp(38px, 6vw, 68px)" },
+  ".community .rules-intro .playroom::before": artRays,
+  ".community h1": { fontSize: "clamp(30px, 5vw, 56px)" },
   ".community .rules-intro p": {
     maxWidth: "50ch", marginTop: space.inset, textWrap: "pretty", fontWeight: "400",
     fontSize: "clamp(18px, 2vw, 21px)",
   },
   ".community .show-tv svg": { transform: "rotate(90deg)" },
   ".community article": {
-    maxWidth: "740px", borderTop: edge.divider, paddingBlock: `${space.wide} clamp(48px, 6vw, 88px)`,
+    maxWidth: "740px", paddingBlock: `${space.item} clamp(48px, 6vw, 88px)`,
     color: "var(--colors-muted)", textWrap: "pretty", lineHeight: "1.5", overflowWrap: "anywhere",
   },
   ".community article :is(h2,h3,strong)": { color: "var(--colors-ink)" },
@@ -42,9 +45,10 @@ export const community = defineGlobalStyles({
   },
   ".community #sparas a": { color: "var(--splash)", fontWeight: "600", textDecoration: "underline", textUnderlineOffset: "4px" },
   "@media (max-width: 700px)": {
-    ".community .rules-intro": { gridTemplateColumns: "1fr", gap: space.inset, paddingTop: space.tight, textAlign: "center" },
-    ".community .rules-intro .playroom": { width: "min(38vw, 166px)", order: "-1", justifySelf: "center" },
-    ".community .rules-intro p": { marginInline: "auto" },
+    ".community .rules-intro": { gridTemplateColumns: "minmax(0, 1fr) 30%", gap: space.tight, marginTop: space.tight },
+    ".community .rules-intro > div:first-child": { display: "contents" },
+    ".community .rules-intro .playroom": { gridArea: "1 / 2" },
+    ".community .rules-intro p": { gridColumn: "1 / -1", marginTop: space.tight },
     ".community li": { gap: space.item },
   },
 });

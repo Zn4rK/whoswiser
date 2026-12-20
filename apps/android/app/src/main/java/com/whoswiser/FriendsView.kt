@@ -110,11 +110,10 @@ private fun ColumnScope.FriendList(game: Game, social: Social, board: Friends) {
             items(friends, key = { it.id }) { PlayerCard(game, social, it, board.agreed) }
         } else if (board.agreed && incoming.isEmpty() && outgoing.isEmpty()) {
             item("empty") {
-                Column(Modifier.fillMaxWidth().padding(Space.group), horizontalAlignment = Alignment.CenterHorizontally,
+                Column(Modifier.fillMaxWidth().padding(vertical = Space.item),
                     verticalArrangement = Arrangement.spacedBy(Space.tight)) {
-                    GameArt(R.drawable.friends, 72)
-                    Title("Vem vill du utmana?", 22, centered = true)
-                    Copy("Dela din kod med en kompis. När ni är vänner kan ni chatta och spela dueller.", centered = true)
+                    Title("Vem vill du utmana?", 22)
+                    Copy("Dela din kod med en kompis. När ni är vänner kan ni chatta och spela dueller.")
                 }
             }
         }
@@ -132,9 +131,9 @@ private fun ColumnScope.FriendList(game: Game, social: Social, board: Friends) {
 @Composable
 private fun Agreement(social: Social) {
     val uri = LocalUriHandler.current
+    FeatureRow(Lavender, { GameArt(R.drawable.friends, it) }) { Title("Spela med vänner", 25) }
+    Spacer(Modifier.height(Space.group))
     Tile {
-        GameArt(R.drawable.friends, 64)
-        Title("Spela med vänner", 26)
         Copy("Godkänn spelreglerna för att dela din vänkod, bli hittad av vänner och börja chatta.")
         Copy("Trakasserier, hot, sexuellt innehåll, spam och delning av privata uppgifter är inte tillåtna.", Ink)
         Copy("De senaste 200 meddelandena sparas i högst 90 dagar. Om någon tar bort vänskapen eller blockerar den andra raderas chatten. Anmält innehåll kan sparas för granskning.", size = 14)
@@ -154,29 +153,33 @@ private fun FriendCodes(social: Social, code: String) {
     var requested by remember { mutableStateOf(false) }
     LaunchedEffect(copied) { if (copied) { delay(2200); copied = false } }
     LaunchedEffect(social.acting) { if (!social.acting) requested = false }
-    Tile {
+    Column(Modifier.fillMaxWidth().featurePanel(Lavender).padding(Space.panel),
+        verticalArrangement = Arrangement.spacedBy(Space.item)) {
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-            GameArt(R.drawable.friends, 48)
+            GameArt(R.drawable.friends, 56)
             Column(Modifier.weight(1f)) {
-                Copy("Din vänkod", size = 14)
+                Title("Din vänkod", 16, style = QuizType.label)
                 Text(code.chunked(4).joinToString(" "), color = Ink, style = QuizType.code)
             }
         }
         Row(horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
-            FilledTonalButton(onClick = { clipboard.setText(AnnotatedString(code)); copied = true },
-                border = faceBorder(Mist),
+            Button(onClick = { clipboard.setText(AnnotatedString(code)); copied = true },
+                colors = ButtonDefaults.buttonColors(containerColor = Color.White, contentColor = Ink),
                 modifier = Modifier.weight(1f), contentPadding = PaddingValues(horizontal = Space.tight)) {
                 Text(if (copied) "Kopierad" else "Kopiera")
             }
-            FilledTonalButton(onClick = { context.share("Lägg till mig i Who’s Wiser! Min vänkod är $code") },
-                border = faceBorder(Mist),
+            Button(onClick = { context.share("Lägg till mig i Who’s Wiser! Min vänkod är $code") },
+                colors = inkButtonColors(),
                 modifier = Modifier.weight(1f), contentPadding = PaddingValues(horizontal = Space.tight)) {
                 Icon(Icons.Rounded.Share, null, Modifier.size(18.dp))
                 Spacer(Modifier.width(Space.tight))
                 Text("Dela kod")
             }
         }
+    }
+    Spacer(Modifier.height(Space.group))
+    Tile(padding = Space.group) {
         OutlinedTextField(input, { if (it.length <= 20) input = it }, Modifier.fillMaxWidth(),
             label = { Text("En väns kod") }, placeholder = { Text("ABCD 1234") }, singleLine = true,
             keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Characters),
@@ -222,7 +225,7 @@ private fun PlayerCard(game: Game, social: Social, person: Person, agreed: Boole
                 }
                 "incoming" -> {
                     TextButton(onClick = { social.change(person, "decline") }, enabled = !social.acting) { Text("Avböj") }
-                    Button(onClick = { social.change(person, "accept") }, enabled = agreed && !social.acting) { Text("Acceptera") }
+                    Button(onClick = { social.change(person, "accept") }, colors = inkButtonColors(), enabled = agreed && !social.acting) { Text("Acceptera") }
                 }
                 "outgoing" -> TextButton(onClick = { social.change(person, "cancel") }, enabled = !social.acting) { Text("Återkalla") }
                 "blocked" -> TextButton(onClick = { social.change(person, "unblock") }, enabled = !social.acting) { Text("Häv blockering") }

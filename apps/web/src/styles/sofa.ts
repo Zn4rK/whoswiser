@@ -1,5 +1,5 @@
 import { defineGlobalStyles } from "@pandacss/dev";
-import { answerFeedback, edge, golden, lip, primaryAction, radius, raised, rays, space, sunshine, tvSpacing, typography } from "./theme";
+import { answerFeedback, edge, golden, lip, panels, primaryAction, radius, raised, rays, space, sunshine, tvSpacing, typography } from "./theme";
 
 const tile = {
   color: "var(--colors-ink)",
@@ -19,11 +19,9 @@ export const sofa = defineGlobalStyles({
     alignItems: "center",
     fontSize: "clamp(18px, 3.2vmin, 50px)"
   },
-  ".sofa.phone .sofa-intro .owl::before": {
-    content: '""', position: "absolute", inset: "-30%", zIndex: "-1",
-    backgroundImage: "radial-gradient(circle, var(--colors-apricot), transparent 70%)",
-  },
-  "#app.sofa.tv": { "--background": "linear-gradient(135deg, #eee1fa, #faf7fc 50%, #f9dfec)" },
+  ".sofa.phone .sofa-intro > .wordmark": { width: "min(68%, 14em)", marginBottom: space.tight },
+  ".sofa.phone .feature-heading": { marginBottom: space.detail },
+  "#app.sofa.tv": { "--background": "linear-gradient(135deg, #eee1fa, #faf7fc 50%, #f8e8eb)" },
   ".sofa.tv .sofa-aurora, .sofa.tv.sofa-lit::after": {
     position: "fixed",
     inset: "0",
@@ -41,7 +39,7 @@ export const sofa = defineGlobalStyles({
     content: "\"\"",
     background: [
       "radial-gradient(ellipse at 20% 14%, #c5a2e7 0%, transparent 46%)",
-      "radial-gradient(ellipse at 80% 75%, #ffb1cc 0%, transparent 46%)",
+      "radial-gradient(ellipse at 80% 75%, #f8c7d0 0%, transparent 46%)",
       "radial-gradient(ellipse at 65% 10%, #fffdf7 0%, transparent 42%)",
       "radial-gradient(ellipse at 10% 85%, #aec5fa 0%, transparent 42%)"
     ].join(", "),
@@ -136,7 +134,6 @@ export const sofa = defineGlobalStyles({
   },
   ".sofa-welcome h2": { fontSize: "1.65em" },
   ".sofa-hint": { color: "var(--colors-muted)", fontSize: ".92em" },
-  ".sofa .sofa-welcome .owl": { width: "min(8.5em, 20vh)" },
   ".sofa.phone main": {
     flex: "0 0 auto",
     marginTop: "auto",
@@ -145,16 +142,6 @@ export const sofa = defineGlobalStyles({
   ".sofa.phone main:has(+ .sofa-notice)": { marginBottom: "auto" },
   // Keep the topic anchored when a private explanation or other players' names arrive.
   ".sofa.phone main:has(.sofa-stage)": { marginTop: "0", flex: "1 0 auto", alignItems: "start" },
-  ".sofa-tag": {
-    fontVariantNumeric: "tabular-nums",
-    ...typography.action,
-    fontSize: ".9em",
-    borderRadius: "2em",
-    color: "white",
-    background: "var(--colors-accent)",
-    padding: ".48em .92em",
-    whiteSpace: "nowrap"
-  },
   ".sofa-guests": {
     display: "flex",
     flexWrap: "wrap",
@@ -280,8 +267,9 @@ export const sofa = defineGlobalStyles({
   },
   ".sofa-invite": {
     gap: space.inset,
-    backgroundColor: "var(--colors-apricot)",
-    backgroundImage: [rays("50% 45%"), sunshine].join(", "),
+    ...panels.sofa,
+    backgroundColor: "var(--colors-pink)",
+    backgroundImage: [rays("50% 45%"), panels.sofa.backgroundImage].join(", "),
     boxShadow: raised,
     border: "none"
   },
@@ -567,8 +555,8 @@ export const sofa = defineGlobalStyles({
     width: "100%",
     padding: space.inset,
     borderRadius: radius.field,
-    background: "#D4F5E9",
-    border: edge.tint
+    background: "#fff0f0",
+    border: "1px solid #f3d0d5"
   },
   ".sofa-voted div": {
     display: "flex",
@@ -592,7 +580,7 @@ export const sofa = defineGlobalStyles({
     background: "#ffffffd9"
   },
   ".sofa-voted strong": {
-    color: "#136952",
+    color: "var(--colors-ink)",
     display: "flex",
     justifyContent: "center",
     alignItems: "center",
@@ -737,7 +725,7 @@ export const sofa = defineGlobalStyles({
     justifyContent: "space-between"
   },
   ".sofa-ballot header": {
-    gap: space.tight,
+    ...panels.sofa, gap: space.tight,
     borderBottom: edge.divider,
     textAlign: "left"
   },
@@ -793,8 +781,9 @@ export const sofa = defineGlobalStyles({
     color: "var(--colors-muted)"
   },
   ".sofa-vote-body button[aria-pressed=true], .sofa-counts input:not(:placeholder-shown)": {
-    border: edge.tint,
-    background: "var(--colors-mint)"
+    background: "var(--colors-pink)",
+    borderColor: "var(--colors-ink)",
+    boxShadow: "inset 0 0 0 1px var(--colors-ink)",
   },
   ".sofa-vote-body .sofa-counts button": {
     flex: "1 1 44px",
@@ -840,7 +829,7 @@ export const sofa = defineGlobalStyles({
   ".sofa-check": {
     marginLeft: "auto",
     flex: "none",
-    background: "#0c684e",
+    background: "var(--colors-ink)",
     color: "white",
     borderRadius: "50%",
     width: "1.34em",
@@ -994,9 +983,6 @@ export const sofa = defineGlobalStyles({
     ".sofa.phone .sofa-option": {
       minHeight: `calc(2.125em + ${space.roomy})`,
       paddingBlock: space.tight
-    },
-    ".sofa.phone .sofa-intro:has(.sofa-cta) .owl": {
-      width: "min(9.5em, 23vh)"
     },
     ".sofa .sofa-title": {
       fontSize: "min(2.92em, 13.2vw)"

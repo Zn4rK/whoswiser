@@ -105,7 +105,7 @@ private struct Conversation: View {
                 Image(systemName: "chevron.left").font(.system(size: 18, weight: .medium))
                     .frame(width: Layout.target, height: Layout.target).panel(.white, radius: 22)
             }.accessibilityLabel("Tillbaka")
-            Avatar(name: person.name, color: .sea, size: 38)
+            Avatar(name: person.name, color: .lavender, size: 38)
             VStack(alignment: .leading, spacing: 1) {
                 Text(verbatim: person.name).font(.topBarTitle)
                     .lineLimit(1).minimumScaleFactor(0.74)
@@ -116,11 +116,14 @@ private struct Conversation: View {
             Spacer(minLength: 0)
             Button { challenge = true } label: {
                 ViewThatFits(in: .horizontal) {
-                    Label("Utmana", systemImage: "bolt.fill").font(.gameLabel(15))
-                        .fixedSize().padding(.horizontal, Space.item)
-                    Image(systemName: "bolt.fill").font(.system(size: 18, weight: .medium))
+                    HStack(spacing: 6) {
+                        GameIcon.duel.art(26)
+                        Text("Utmana").font(.gameLabel(15))
+                    }
+                    .fixedSize().padding(.horizontal, Space.item)
+                    GameIcon.duel.art(28)
                 }
-                .frame(minWidth: Layout.target, minHeight: Layout.target).panel(.sun, radius: 17)
+                .frame(minWidth: Layout.target, minHeight: Layout.target).panel(.sea, radius: 22)
             }.accessibilityLabel("Utmana").accessibilityIdentifier("chat-challenge")
                 .disabled(outbox != nil || social.pending != nil)
             SafetyMenu(person: person, prompt: $safety)
@@ -193,7 +196,7 @@ private struct Conversation: View {
                         } label: {
                             Label(person.unread > 0 ? "\(person.unread) nya" : "Senaste", systemImage: "arrow.down")
                                 .font(.gameCaption).padding(.horizontal, Space.row)
-                                .frame(minHeight: Layout.target).panel(.sun)
+                                .frame(minHeight: Layout.target).foregroundStyle(Color.white).panel(.ink)
                         }.padding(.bottom, Space.compact)
                     }
                 }
@@ -206,24 +209,15 @@ private struct Conversation: View {
         return HStack(alignment: .bottom, spacing: Space.compact) {
             if mine { Spacer(minLength: Layout.target) }
             VStack(alignment: mine ? .trailing : .leading, spacing: Space.detail) {
-                VStack(alignment: .leading, spacing: Space.item) {
+                if let code = message.duelCode, inviteCode(code) == code {
+                    invitation(message.text, code: code, mine: mine)
+                } else {
                     Text(verbatim: message.text).font(.gameBody)
                         .fixedSize(horizontal: false, vertical: true)
-                    if let code = message.duelCode, inviteCode(code) == code {
-                        if mine {
-                            Label("Duellkod \(code)", systemImage: "bolt.fill").font(.gameLabel(15))
-                        } else {
-                            Button { game.path.append(.join(code)) } label: {
-                                Label("Visa duellen", systemImage: "bolt.fill").font(.gameLabel(16))
-                                    .padding(.horizontal, Space.row).frame(minHeight: Layout.target)
-                                    .panel(.sun, radius: 16)
-                            }.accessibilityIdentifier("chat-join")
-                        }
-                    }
+                        .foregroundStyle(mine ? Color.white : .ink)
+                        .padding(.horizontal, Space.row).padding(.vertical, Space.item)
+                        .panel(mine ? .accentPlum : .white, radius: 20)
                 }
-                .foregroundStyle(mine ? Color.white : .ink)
-                .padding(.horizontal, Space.row).padding(.vertical, Space.item)
-                .panel(mine ? .accentPlum : message.duelCode == nil ? .white : .butter, radius: 20)
                 Text(socialTime(message.at, includeTime: true))
                     .font(.gameText(13)).foregroundStyle(Color.muted)
                     .padding(.horizontal, Space.compact)
@@ -233,6 +227,26 @@ private struct Conversation: View {
                 Spacer(minLength: 0)
             }
         }
+    }
+
+    private func invitation(_ message: String, code: String, mine: Bool) -> some View {
+        VStack(alignment: .leading, spacing: Space.compact) {
+            HStack(spacing: Space.item) {
+                Text(verbatim: message).font(.heading(18)).fixedSize(horizontal: false, vertical: true)
+                GameIcon.duel.art(44)
+            }
+            if mine {
+                Text("Duellkod \(code)").font(.gameLabel(16)).monospacedDigit()
+            } else {
+                Button { game.path.append(.join(code)) } label: {
+                    Label("Visa duellen", systemImage: "arrow.up.right").font(.gameLabel(16))
+                        .padding(.horizontal, Space.row).frame(minHeight: Layout.target)
+                        .foregroundStyle(Color.white).panel(.ink, radius: 22)
+                }.accessibilityIdentifier("chat-join")
+            }
+        }
+        .padding(Space.row)
+        .feature(.sea, source: UnitPoint(x: 0.85, y: 0.30), radius: 20)
     }
 
     private var composer: some View {
@@ -255,7 +269,7 @@ private struct Conversation: View {
                 } label: {
                     Image(systemName: "paperplane.fill").font(.system(size: 19, weight: .semibold))
                         .foregroundStyle(canSend ? .white : Color.muted)
-                        .frame(width: 48, height: 48).panel(canSend ? .accentPlum : .mist)
+                        .frame(width: 48, height: 48).panel(canSend ? .ink : .mist)
                 }.accessibilityLabel("Skicka").accessibilityIdentifier("chat-send").disabled(!canSend)
             }
         }.padding(.horizontal, Space.row).padding(.vertical, Space.item).background(Color.paper)

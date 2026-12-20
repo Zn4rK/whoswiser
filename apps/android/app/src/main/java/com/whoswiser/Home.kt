@@ -295,13 +295,15 @@ private fun ActiveDuels(game: Game) {
 fun Join(game: Game) {
     var code by rememberSaveable(game.inviteCode) { mutableStateOf(game.inviteCode) }
     Header("Gå med", game::back)
-    GameArt(R.drawable.code, 135, Modifier.arrive())
-    Title("Har du en kod?", 28)
-    Copy("Skriv de fem tecknen som din vän delade med dig.", centered = true)
+    FeatureRow(Mint, { GameArt(R.drawable.duel, it) }) {
+        Title("Har du en kod?", 25)
+        Copy("Skriv de fem tecknen som din vän delade med dig.", Ink)
+    }
     OutlinedTextField(code, {
         code = it.substringAfterLast('/').trim().uppercase().filter { c -> c.isLetterOrDigit() }.take(5)
     }, Modifier.fillMaxWidth(), shape = RoundedCornerShape(ShapeSize.field.dp), singleLine = true,
         label = { Text("Duellkod") },
+        colors = OutlinedTextFieldDefaults.colors(unfocusedContainerColor = Color.White, focusedContainerColor = Color.White),
         keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Characters, imeAction = ImeAction.Done),
         keyboardActions = KeyboardActions { if (code.length == 5) game.lookup(code) })
     CTA(if (game.busy) "Söker …" else "Hitta duell", enabled = code.length == 5 && !game.busy) { game.lookup(code) }
@@ -310,9 +312,10 @@ fun Join(game: Game) {
 @Composable
 fun Challenge(game: Game, invite: Invite) {
     Header("Inbjudan", game::back)
-    GameArt(R.drawable.duel, 144, Modifier.arrive())
-    Title("${invite.hostName} utmanar dig!", centered = true)
-    Copy(if (invite.joinable) "Sex ronder med tre frågor i varje. Flest rätt vinner!" else "Duellen är stängd.", centered = true)
+    FeatureRow(Mint, { GameArt(R.drawable.duel, it) }) {
+        Title("${invite.hostName} utmanar dig!", 25)
+        Copy(if (invite.joinable) "Sex ronder med tre frågor i varje. Flest rätt vinner!" else "Duellen är stängd.", Ink)
+    }
     CTA(if (game.busy) "Ansluter …" else "Anta utmaningen", enabled = invite.joinable && !game.busy) {
         game.accept(invite.code)
     }

@@ -61,10 +61,9 @@ internal fun ColumnScope.ChatView(game: Game, social: Social, room: Conversation
         when {
             history == null -> if (room.problem == null) item { Copy("Hämtar chatt …") }
             history.messages.isEmpty() -> item {
-                Tile {
-                    GameArt(R.drawable.friends, 56)
+                FeatureRow(Lavender, { GameArt(R.drawable.friends, it) }) {
                     Title("Säg hej till ${friend.name}!", 22)
-                    Copy("Skriv ett meddelande eller utmana din vän på en duell.")
+                    Copy("Skriv ett meddelande eller utmana din vän på en duell.", Ink)
                 }
             }
             else -> {
@@ -114,7 +113,8 @@ private fun Composer(room: Conversation, sending: Boolean, send: () -> Unit) {
                 keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Sentences),
                 colors = OutlinedTextFieldDefaults.colors(unfocusedContainerColor = Color.White, focusedContainerColor = Color.White),
                 isError = draft.isNotBlank() && !valid)
-            FilledIconButton(onClick = send, enabled = valid && !sending, modifier = Modifier.size(50.dp)) {
+            FilledIconButton(onClick = send, enabled = valid && !sending, modifier = Modifier.size(50.dp),
+                colors = IconButtonDefaults.filledIconButtonColors(containerColor = Ink, contentColor = Color.White)) {
                 Icon(Icons.AutoMirrored.Rounded.Send, "Skicka")
             }
         }
@@ -129,23 +129,29 @@ private fun MessageBubble(game: Game, social: Social, friend: Person, message: C
     val mine = message.sender == social.viewer
     val code = message.duelCode
     val background = when {
-        code != null -> Butter
-        mine -> Accent
+        code != null -> Mint
+        mine -> Ink
         else -> Color.White
     }
-    val ink = if (background == Accent) Color.White else Ink
     Row(Modifier.fillMaxWidth(), horizontalArrangement = if (mine) Arrangement.End else Arrangement.Start,
         verticalAlignment = Alignment.Bottom) {
         Column(Modifier.fillMaxWidth(.8f)
             .surfaceFace(background, RoundedCornerShape(20.dp, 20.dp, if (mine) 5.dp else 20.dp, if (mine) 20.dp else 5.dp))
             .padding(horizontal = Space.group, vertical = Space.item), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
-            if (code != null) GameArt(R.drawable.duel, 44)
             // Content is always plain text. Only a separate, server-issued code can open the internal duel screen.
-            Copy(message.text, color = ink)
             if (code != null) {
-                Button(onClick = { game.receiveInvite(code) }) { Text("Öppna duell") }
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
+                    GameArt(R.drawable.duel, 44)
+                    Title(message.text, 17, modifier = Modifier.weight(1f), style = QuizType.action)
+                }
+                Button(onClick = { game.receiveInvite(code) }, colors = inkButtonColors()) { Text("Öppna duell") }
+            } else Copy(message.text, color = if (mine) Color.White else Ink)
+            val timeColor = when {
+                code != null -> Ink
+                mine -> Color.White.copy(alpha = .8f)
+                else -> Muted
             }
-            Copy(timestamp(message.at, includeTime = true), color = if (ink == Ink) Muted else Color.White,
+            Copy(timestamp(message.at, includeTime = true), color = timeColor,
                 size = 12, modifier = Modifier.align(Alignment.End))
         }
         if (!mine) PlayerMenu(social, friend, message)

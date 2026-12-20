@@ -1,19 +1,19 @@
 import { defineGlobalStyles } from "@pandacss/dev";
-import { edge, radius, space, typography } from "./theme";
+import { edge, lip, radius, space, typography } from "./theme";
 
 export const deletion = defineGlobalStyles({
   ".deletion": {
     display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center",
     minHeight: "100dvh", gap: space.block, paddingInline: space.gutter,
     paddingBlock: `max(${space.block}, var(--safe-top)) max(${space.block}, var(--safe-bottom))`,
-    background: "var(--colors-canvas)",
+    background: "var(--background)",
     textAlign: "center", textWrap: "pretty", color: "var(--colors-muted)", fontSize: "18px",
   },
   ".deletion .wordmark": { width: "clamp(212px, 64vw, 270px)" },
   ".deletion section": {
     display: "flex", flexDirection: "column", alignItems: "center", gap: space.section,
     width: "min(100%, 490px)", padding: `clamp(${space.card}, 6vw, ${space.wide})`, borderRadius: radius.panel,
-    background: "white", border: edge.light,
+    background: "white", border: edge.light, boxShadow: lip,
   },
   ".deletion :is(h1,h2)": {
     ...typography.heading,
@@ -26,7 +26,7 @@ export const deletion = defineGlobalStyles({
   ".deletion-actions": { display: "grid", gap: space.item, width: "min(100%, 328px)" },
   ".deletion button": {
     minHeight: "52px", display: "flex", alignItems: "center", justifyContent: "center",
-    gap: space.item, paddingInline: space.item, fontWeight: "600", borderRadius: "16px",
+    gap: space.item, paddingInline: space.item, fontWeight: "600", borderRadius: "999px",
     transition: "transform .16s var(--glide), opacity .16s",
   },
   ".deletion button:disabled": { cursor: "progress", opacity: ".64" },
@@ -38,10 +38,10 @@ export const deletion = defineGlobalStyles({
   },
   ".deletion .deletion-apple": { background: "black", color: "white", font: "500 18px system-ui, sans-serif" },
   ".deletion-apple img": { marginInline: "-10px -8px" },
-  ".deletion .deletion-confirm": { background: "#ae1d42", color: "white", border: edge.tint, borderRadius: radius.action },
-  ".deletion .deletion-cancel": { background: "var(--colors-mist)", color: "var(--colors-ink)", border: edge.light, borderRadius: radius.action },
+  ".deletion .deletion-confirm": { background: "#ae1d42", color: "white", border: edge.tint },
+  ".deletion .deletion-cancel": { background: "var(--colors-mist)", color: "var(--colors-ink)", border: edge.light },
   ".deletion :is([role=alert], .deletion-note, aside)": {
-    padding: space.inset, borderRadius: radius.field, border: edge.tint, background: "#D4F5E9", fontSize: "16px", width: "100%",
+    padding: space.inset, borderRadius: radius.field, border: edge.tint, background: "var(--colors-mist)", fontSize: "16px", width: "100%",
   },
   ".deletion [role=alert]": { background: "#FFE5D4", color: "#871843" },
   ".deletion-details": { fontSize: "16px" },

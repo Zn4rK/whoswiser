@@ -17,6 +17,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import java.text.DateFormat
@@ -43,34 +44,44 @@ fun Match(game: Game, duel: Duel) {
     Header("Duell", game::home) {
         Tag("Rond ${duel.round + 1} / ${duel.totalRounds}")
     }
-    Tile(color = Lavender) {
+    Column(Modifier.fillMaxWidth().featurePanel(Mint).padding(Space.group),
+        verticalArrangement = Arrangement.spacedBy(Space.item)) {
         Title(when (duel.action) {
             "wait" -> if (duel.other == null) "Väntar på en vän" else "Väntar på svar"
             "done" -> "Slutresultat"
             else -> "Din tur"
-        }, 21, Accent, centered = true, modifier = Modifier.fillMaxWidth())
+        }, 21, Ink, centered = true, modifier = Modifier.fillMaxWidth())
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-            Seat(game.name, "Du", Mint)
+            Seat(game.name, "Du", Color.White)
             FitText(duel.score, Modifier.weight(1.6f).height(52.dp), 42, style = QuizType.score)
             Seat(duel.other, duel.other ?: "Vän", Sun)
         }
         duel.deadline?.let {
             val time = DateFormat.getDateTimeInstance(DateFormat.SHORT, DateFormat.SHORT, swedish).format(Date(it))
-            Copy("Spela senast $time", size = 14, centered = true, modifier = Modifier.fillMaxWidth())
+            Copy("Spela senast $time", Ink, size = 14, centered = true, modifier = Modifier.fillMaxWidth())
         }
     }
     if (duel.status == "open") {
         Tile(padding = Space.group) {
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-                GameArt(R.drawable.code, 36)
-                Column(Modifier.weight(1f)) {
-                    Copy("Duellkod", Ink, size = 14)
-                    FitText(duel.code, Modifier.fillMaxWidth().height(32.dp), 24, Accent, TextAlign.Start, QuizType.code)
+            BoxWithConstraints(Modifier.fillMaxWidth()) {
+                val stacked = maxWidth < 272.dp || LocalDensity.current.fontScale > 1.15f
+                val invite: @Composable (Modifier) -> Unit = { modifier ->
+                    Button(onClick = { context.share("${context.getString(R.string.app_name)} Spela mot mig med koden ${duel.code}\n${duelLink(game.origin, duel.code)}") },
+                        modifier = modifier, colors = inkButtonColors(),
+                        contentPadding = PaddingValues(horizontal = Space.group)) {
+                        Text("Bjud in")
+                    }
                 }
-                Button(onClick = { context.share("${context.getString(R.string.app_name)} Spela mot mig med koden ${duel.code}\n${duelLink(game.origin, duel.code)}") },
-                    border = faceBorder(Sun), colors = ButtonDefaults.buttonColors(containerColor = Sun, contentColor = Ink),
-                    contentPadding = PaddingValues(horizontal = Space.group)) {
-                    Text("Bjud in")
+                Column(verticalArrangement = Arrangement.spacedBy(Space.item)) {
+                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
+                        GameArt(R.drawable.duel, 48)
+                        Column(Modifier.weight(1f)) {
+                            Copy("Duellkod", Ink, size = 14)
+                            FitText(duel.code, Modifier.fillMaxWidth().height(32.dp), 24, Accent, TextAlign.Start, QuizType.code)
+                        }
+                        if (!stacked) invite(Modifier)
+                    }
+                    if (stacked) invite(Modifier.fillMaxWidth())
                 }
             }
         }
@@ -215,9 +226,13 @@ fun Browse(game: Game, page: Screen.Browse) {
 @Composable
 fun Ready(game: Game, ticket: Ticket) {
     Header("Mot alla", game::back)
-    GameArt(R.drawable.trophy, 148, Modifier.arrive())
-    Tag("Omgång ${ticket.number}")
-    TopicLabel(ticket.category ?: MIXED, size = 21)
+    FeatureRow(Apricot, { GameArt(R.drawable.trophy, it) }) {
+        Title("Omgång ${ticket.number}", 16, style = QuizType.label)
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
+            TopicIcon(ticket.category ?: MIXED, 27)
+            Title(ticket.category ?: MIXED, 21)
+        }
+    }
     Copy("${ticket.questionCount} frågor. Flest rätt vinner och vid lika resultat avgör tiden.", centered = true)
     if (ticket.answered > 0) {
         Copy("${ticket.answered} av ${ticket.questionCount} besvarade")
@@ -230,11 +245,10 @@ fun Ready(game: Game, ticket: Ticket) {
 @Composable
 fun Results(game: Game, result: PoolResult) {
     Header("Resultat", game::back)
-    Tile(color = Butter) {
-        Prize(85, Modifier.align(Alignment.CenterHorizontally))
-        Title("${result.score} av ${result.questions.size} rätt", centered = true, modifier = Modifier.fillMaxWidth(), style = QuizType.score)
-        Copy("Plats ${result.rank} av ${result.players}  ·  ${seconds(result.timeMs)}", Ink, true, modifier = Modifier.fillMaxWidth())
-        result.percentile?.let { Copy("Du slog ${it.roundToInt()} % av motståndarna.", Ink, true, modifier = Modifier.fillMaxWidth()) }
+    FeatureRow(Apricot, { Prize(it) }) {
+        Title("${result.score} av ${result.questions.size} rätt", 26, style = QuizType.score)
+        Copy("Plats ${result.rank} av ${result.players}  ·  ${seconds(result.timeMs)}", Ink)
+        result.percentile?.let { Copy("Du slog ${it.roundToInt()} % av motståndarna.", Ink, size = 15) }
     }
     CTA(if (game.busy) "Öppnar …" else "Spela igen", enabled = !game.busy) { game.plan(result.category) }
     if (result.players > 1) Tile {
@@ -263,17 +277,11 @@ fun Results(game: Game, result: PoolResult) {
 @Composable
 fun Profile(game: Game, profile: Profile) {
     Header("Din profil", game::home)
-    Tile(Modifier.arrive()) {
-        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(Space.item),
-            verticalAlignment = Alignment.CenterVertically) {
-            Avatar(profile.name)
-            Column(Modifier.weight(1f)) {
-                Title(profile.name, 26)
-                Copy("${profile.correct} rätt på ${profile.answered} frågor", Ink)
-            }
-        }
-        profile.strongest?.let { Copy("Starkast i $it", Accent) }
-        profile.weakest?.let { Copy("Öva gärna på $it", Ink) }
+    FeatureRow(Lavender, { Avatar(profile.name, Color.White, it) }, leadingAvatar = true) {
+        Title(profile.name, 26)
+        Copy("${profile.correct} rätt på ${profile.answered} frågor", Ink)
+        profile.strongest?.let { Copy("Starkast i $it", Ink, size = 15) }
+        profile.weakest?.let { Copy("Öva gärna på $it", Ink, size = 15) }
     }
     ProfileAccount(game)
     ServerSettings(game)
@@ -281,7 +289,7 @@ fun Profile(game: Game, profile: Profile) {
         listOf("Sverige och Norden" to profile.scopes.local, "Övriga världen" to profile.scopes.global).forEach { (name, tally) ->
             Title(name, 18)
             Copy("${tally.correct} rätt av ${tally.answered}", size = 14)
-            Bar(tally.correct.toFloat() / tally.answered.coerceAtLeast(1), Mint)
+            Bar(tally.correct.toFloat() / tally.answered.coerceAtLeast(1), Accent)
         }
     }
     Title("Dina kategorier", 22, modifier = Modifier.fillMaxWidth())

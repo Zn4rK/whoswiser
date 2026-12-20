@@ -17,7 +17,14 @@ import androidx.compose.ui.unit.dp
 internal fun ChallengeButton(game: Game, social: Social, person: Person) {
     var confirming by remember(person.id) { mutableStateOf(false) }
     val enabled = !game.busy && !social.acting && social.pending(person.id) == null
-    Button(onClick = { confirming = true }, enabled = enabled) { Text("Utmana") }
+    Button(onClick = { confirming = true }, enabled = enabled, colors = inkButtonColors(),
+        contentPadding = PaddingValues(horizontal = Space.item)) {
+        if (social.chat != null) {
+            GameArt(R.drawable.duel, 28)
+            Spacer(Modifier.width(Space.tight))
+        }
+        Text("Utmana")
+    }
     if (confirming) AlertDialog(
         onDismissRequest = { confirming = false },
         title = { Title("Utmana ${person.name}?", 23) },
@@ -27,7 +34,7 @@ internal fun ChallengeButton(game: Game, social: Social, person: Person) {
                 confirming = false
                 if (social.chat == null) game.chat(person.id)
                 social.chat?.takeIf { it.id == person.id }?.let { social.send(it, null) }
-            }, enabled = enabled) { Text("Skicka utmaning") }
+            }, enabled = enabled, colors = inkButtonColors()) { Text("Skicka utmaning") }
         },
         dismissButton = { TextButton(onClick = { confirming = false }) { Text("Avbryt") } },
     )

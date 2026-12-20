@@ -1,5 +1,5 @@
 import { defineGlobalStyles } from "@pandacss/dev";
-import { edge, radius, raised, rays, space, sunshine, typography } from "./theme";
+import { edge, lip, panels, radius, raised, rays, space, sunshine, typography } from "./theme";
 
 const ink = "var(--colors-ink)";
 const canvas = "var(--colors-canvas)";
@@ -14,7 +14,7 @@ const center = { display: "inline-flex", alignItems: "center", justifyContent: "
 
 export const landing = defineGlobalStyles({
   ".front": {
-    background: "linear-gradient(#ffe9d9, #fffaf5 50vh, #f8e3f0 100vh, #fffaf5 165vh)", color: ink, overflow: "clip", fontSize: "18px", lineHeight: "1.45",
+    background: "linear-gradient(#ffe9d9, #fffaf5 50vh, #f5e9f1 100vh, #fffaf5 165vh)", color: ink, overflow: "clip", fontSize: "18px", lineHeight: "1.45",
     "--splash": accent,
   },
   ".front .bound": { width: "min(1152px,88%)", marginInline: "auto" },
@@ -107,16 +107,12 @@ export const landing = defineGlobalStyles({
     position: "relative", padding: `clamp(${space.card},2.4vw,${space.block})`,
     borderRadius: radius.panel, boxShadow: raised, isolation: "isolate", overflow: "clip",
   },
-  ".front .mode-sofa": { backgroundImage: "linear-gradient(135deg, #ffd2dc, #ff8cab)", "--relief": "#de7896" },
-  ".front .mode-duel": { backgroundImage: "linear-gradient(135deg, #c1f6df, #63ddb6)", "--relief": "#50b79d" },
+  ".front .mode-sofa": panels.sofa,
+  ".front .mode-duel": panels.duel,
   ".front .mode-all": { backgroundImage: sunshine },
-  ".front .mode-art": {
+  ".front .mode .mode-art": {
     position: "absolute", top: "1%", right: "3%", width: "36%", maxWidth: "142px",
     aspectRatio: "1", pointerEvents: "none",
-  },
-  ".front .mode-art::before": {
-    content: '""', position: "absolute", inset: "-80%", backgroundImage: rays("50% 50%"), zIndex: "-1",
-    maskImage: "radial-gradient(circle, black 12%, transparent 62%)",
   },
   ".front .mode-art .piece": {
     width: "100%", transition: "transform .3s var(--spring)",
@@ -193,10 +189,11 @@ export const landing = defineGlobalStyles({
     textWrap: "balance",
   },
   ".front.handoff .playroom": { width: "min(76%, 29svh)" },
-  ".front.handoff h1": { fontSize: "24px", letterSpacing: "-.02em" },
+  ".front.handoff h1": { fontSize: "clamp(23px, 6.5vw, 28px)", letterSpacing: "-.02em" },
+  ".front.handoff .wordmark": { width: "min(64vw, 255px)", marginBottom: space.tight },
   ".front.handoff .sun-button, .front.handoff .invite-code": { width: "100%", height: "60px" },
   ".front.handoff .invite-code": {
-    ...center, borderRadius: radius.action, border: edge.light, fontSize: "26px", background: mist, color: ink, letterSpacing: ".18em", fontWeight: "600",
+    ...center, borderRadius: radius.action, border: edge.light, fontSize: "26px", background: "white", boxShadow: lip, color: ink, letterSpacing: ".18em", fontWeight: "600",
   },
   ".front.handoff .invite-code svg": { width: "22px" },
   "@media (prefers-reduced-motion: no-preference) and (hover: hover)": {
@@ -236,7 +233,7 @@ export const landing = defineGlobalStyles({
     ".front .guide": { gap: space.wide },
     ".front .modes h2": { marginBottom: space.roomy },
     ".front .mode": { padding: space.card },
-    ".front .mode-art": { width: "min(32%, 98px)", top: "1%" },
+    ".front .mode .mode-art": { width: "min(32%, 98px)", top: "1%" },
     ".front .mode h3": { marginTop: space.item, fontSize: "32px" },
     ".front .topics ul": { gridTemplateColumns: "1fr" },
   },

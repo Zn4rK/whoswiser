@@ -35,11 +35,11 @@ import androidx.compose.ui.unit.*
 val Ink = Color(0xFF291837)
 val CanvasColor = Color(0xFFFFFAF5)
 internal val GameBackground = Brush.verticalGradient(listOf(
-    Color(0xFFFFE9D9), CanvasColor, Color(0xFFF8E3F0)
+    Color(0xFFFFE9D9), CanvasColor, Color(0xFFF5E9F1)
 ))
 val Accent = Color(0xFF7634A6)
 val Sun = Color(0xFFFFDA68)
-val Mint = Color(0xFFA2E9D1)
+val Mint = Color(0xFFB6E5DC)
 val Coral = Color(0xFFFFB6AD)
 val Mist = Color(0xFFF3EAF9)
 val Muted = Color(0xFF68556D)
@@ -48,13 +48,13 @@ internal val TintedEdge = Color(0x22291837)
 internal val EdgeWidth = 1.dp
 // Keep verdicts distinct from mint game tiles, vote selections and player colours.
 val Good = Color(0xFF36551A)
-val CorrectTint = Color(0xFFDFF5AE)
-val ErrorTint = Color(0xFFFFD3CE)
+val CorrectTint = Color(0xFFE2F1CB)
+val ErrorTint = Color(0xFFFBDBD6)
 val ErrorText = Color(0xFF922443)
 val Butter = Color(0xFFFFF0BD)
 val Apricot = Color(0xFFFFD276)
 val SelectedTab = Color(0xFFF1E3FF)
-val Pink = Color(0xFFFFB7CB)
+val Pink = Color(0xFFF9C9CF)
 val Lavender = Color(0xFFDDC5FB)
 val palette = listOf(Lavender, Mint, Sun, Pink, Apricot)
 
@@ -80,7 +80,7 @@ internal fun faceBorder(color: Color) = BorderStroke(
     EdgeWidth, if (color == Color.White || color == CanvasColor || color == Mist) Edge else TintedEdge,
 )
 
-internal fun Modifier.surfaceFace(color: Color, shape: Shape): Modifier =
+internal fun Modifier.surfaceFace(color: Color, shape: Shape, stroke: BorderStroke = faceBorder(color)): Modifier =
     drawWithCache {
         val outline = shape.createOutline(size, layoutDirection, this)
         onDrawBehind {
@@ -88,7 +88,7 @@ internal fun Modifier.surfaceFace(color: Color, shape: Shape): Modifier =
                 drawOutline(outline, Color(0xFFEADBE0))
             }
         }
-    }.clip(shape).background(color).border(faceBorder(color), shape)
+    }.clip(shape).background(color).border(stroke, shape)
 
 @Composable
 internal fun GameArt(art: Int, size: Int, modifier: Modifier = Modifier) {
@@ -110,6 +110,24 @@ internal fun GameArt(art: Int, size: Int, modifier: Modifier = Modifier) {
         Piece(art, clip, delay, modifier.size(size.dp))
     }
 }
+
+/** Secondary screens keep one illustration beside a left-aligned title. */
+@Composable
+internal fun FeatureRow(
+    color: Color, art: @Composable (Int) -> Unit, leadingAvatar: Boolean = false,
+    content: @Composable ColumnScope.() -> Unit,
+) {
+    val size = if (leadingAvatar) 60 else 76
+    Row(Modifier.fillMaxWidth().featurePanel(color, trailingArt = if (leadingAvatar) null else size.dp).padding(Space.panel),
+        verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
+        if (leadingAvatar) art(size)
+        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.micro), content = content)
+        if (!leadingAvatar) art(size)
+    }
+}
+
+@Composable
+internal fun inkButtonColors() = ButtonDefaults.buttonColors(containerColor = Ink, contentColor = Color.White)
 
 @Composable
 internal fun Wordmark(modifier: Modifier = Modifier, large: Boolean = false) {
@@ -170,10 +188,10 @@ internal fun Modifier.tilePress(action: (() -> Unit)?, enabled: Boolean = true):
 fun Tile(
     modifier: Modifier = Modifier, color: Color = Color.White, action: (() -> Unit)? = null,
     enabled: Boolean = true, radius: Int = ShapeSize.panel, padding: Dp = Space.panel,
-    horizontalPadding: Dp = padding, content: @Composable ColumnScope.() -> Unit,
+    horizontalPadding: Dp = padding, stroke: BorderStroke = faceBorder(color), content: @Composable ColumnScope.() -> Unit,
 ) {
     Column(modifier.fillMaxWidth().tilePress(action, enabled)
-        .surfaceFace(color, RoundedCornerShape(radius.dp)).padding(horizontal = horizontalPadding, vertical = padding),
+        .surfaceFace(color, RoundedCornerShape(radius.dp), stroke).padding(horizontal = horizontalPadding, vertical = padding),
         verticalArrangement = Arrangement.spacedBy(Space.item), content = content)
 }
 
@@ -208,12 +226,12 @@ fun Avatar(name: String, color: Color = Lavender, size: Int = 40) {
 
 private data class AnswerStyle(val face: Brush, val stroke: Color, val lip: Color, val badge: Color)
 private val hit = AnswerStyle(
-    Brush.horizontalGradient(listOf(Color(0xFFF0FBD3), Color(0xFFD1F197))),
-    Color(0xFFA9CD61), Color(0xFF96B952), Color(0xFF416D1E),
+    Brush.horizontalGradient(listOf(Color(0xFFF3FAE4), Color(0xFFD9EEB9))),
+    Color(0xFFAECF87), Color(0xFF91B46B), Color(0xFF416D1E),
 )
 private val miss = AnswerStyle(
-    Brush.horizontalGradient(listOf(Color(0xFFFFF0EA), Color(0xFFFFC8C6))),
-    Color(0xFFF5AAA9), Color(0xFFE28A8F), Color(0xFFAB3052),
+    Brush.horizontalGradient(listOf(Color(0xFFFFF0EA), Color(0xFFFAD1CD))),
+    Color(0xFFECB7B3), Color(0xFFD99296), Color(0xFFAB3052),
 )
 
 internal fun Modifier.answerFace(mark: AnswerMark, shape: Shape): Modifier {
