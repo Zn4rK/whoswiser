@@ -40,9 +40,11 @@ rounded outlines and solid fills. Each category has a single SVG in
 [`brand/Categories.xcassets`](brand/Categories.xcassets). iOS and Vite use the originals.
 Android bundles native vector drawables generated from the same paths.
 
-In Duell and Mot alla the category icon, name, topic and underline move into the
-question header together. They stay there when the answer arrives. Both apps use
-the server's 650 ms intro window and skip movement when reduced motion is enabled.
+In all three modes the category icon, name, topic and underline move into the
+question header together and stay there through the reveal. Android, iOS, the
+guest web page and the Cast receiver share a 650 ms intro window before the
+20-second timer. Reduced motion keeps the header in place. Resuming a question
+uses the remaining time without replaying the entrance.
 
 <p>
   <img src="screens/native/android-categories.png" width="23%" alt="Category list on Android">
@@ -89,8 +91,8 @@ For Vite hot reload, run `npm run dev` in another terminal. Soffquiz requires th
 2. Guests scan the live QR code or enter the code on [the player page](http://127.0.0.1:8787/play). To test locally, open a separate browser profile for each guest.
 3. The host plays too by default. Use **Byt namn** to set a room nickname, or turn off **Jag spelar också** to moderate. Up to 100 players can take part.
 4. After **Hoppa in**, guests tap **Rösta på quizet**. A playing host taps **Rösta** in the app. Each player gets one ballot for **Blandat** or up to three topics, a question count, or both. The host's vote has the same weight as a guest's. The most popular count wins. Use a preset or enter a custom number. Without votes the quiz has ten mixed questions. The TV shows the current leaders.
-5. The host starts the game. A yellow label shows the category of each question, including in **Blandat**. Each question closes after 20 seconds or when everyone has answered. Players see their own verdict, source and any available explanation as soon as they lock an answer. At reveal, the TV and phones show who picked each option, who timed out and how many got it right. Each correct answer earns one point.
-6. Advance through the questions, then choose **Spela igen** for a fresh vote and another quiz with the same players and TV. **Skapa nytt rum** starts a separate room with a new code. A room expires four hours after creation or the last rematch.
+5. The host starts the game. The heading shows the category of each question, including in **Blandat**. Each question closes after 20 seconds or when everyone has answered. Players see their own verdict, source and any available explanation as soon as they lock an answer. At reveal, the TV and phones show who picked each option, who timed out and how many got it right. Each correct answer earns one point.
+6. **Nästa fråga** becomes available as soon as the answers are public. Advance through the questions, then choose **Spela igen** for a fresh vote and another quiz with the same players and TV. **Skapa nytt rum** starts a separate room with a new code. A room expires four hours after creation or the last rematch.
 
 [![Example TV question](screens/native/tv-question.png)](screens/native/tv.png)
 

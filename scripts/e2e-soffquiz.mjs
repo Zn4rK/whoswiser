@@ -277,7 +277,7 @@ async function nativeHost(client) {
 async function play(browser, client) {
   const screen = async (role, width, height) => {
     const context = await browser.newContext({
-      baseURL: base, viewport: { width, height }, reducedMotion: role === "Cast" ? "no-preference" : "reduce", hasTouch: width < 500,
+      baseURL: base, viewport: { width, height }, reducedMotion: role === "Cast" || role === "Mira" ? "no-preference" : "reduce", hasTouch: width < 500,
     });
     const page = await context.newPage();
     observe(page, role);
@@ -300,6 +300,27 @@ async function play(browser, client) {
     return categories[0];
   };
 
+  // Inspect the DOM update of the local choice separately from the server verdict.
+  const timings = [];
+  await mira.addInitScript(() => {
+    document.addEventListener("click", event => {
+      const button = event.target.closest(".sofa-option");
+      if (!button) return;
+      const at = performance.now();
+      window.answerTiming = {};
+      const observer = new MutationObserver(() => {
+        if (button.classList.contains("pending")) {
+          window.answerTiming.locked = button.disabled;
+          window.answerTiming.local = performance.now() - at;
+        }
+        if (button.classList.contains("chosen")) {
+          window.answerTiming.verdict = performance.now() - at;
+          observer.disconnect();
+        }
+      });
+      observer.observe(button, { attributes: true });
+    }, true);
+  });
   await mira.goto("/join/abc45");
   const invitation = mira.getByRole("link", { name: "Öppna i appen" });
   assert.equal(await invitation.getAttribute("href"), "whoswiser://join/ABC45");
@@ -401,7 +422,7 @@ async function play(browser, client) {
   const started = Date.now();
   let current = await host.next();
   for (let index = 0; index < total; index++) {
-    await waitForAll('.sofa-stage[data-phase="question"]');
+    await waitForAll('.sofa-stage[data-phase="question"][data-started="true"]');
     const questions = await Promise.all(all.map((page) => page.locator(".sofa-stage h1").textContent()));
     assert.equal(current.phase, "question");
     assert.equal(current.index, index);
@@ -409,6 +430,13 @@ async function play(browser, client) {
     assert.equal(current.question.category, "Musik");
     assert.ok(questions.every(q => q === current.question.question), "Every screen must match the host question");
     await checkCategory("Musik");
+    assert.equal(current.question.startsAt - current.serverNow, 650);
+    assert.equal(current.question.timeLimitMs, 20_000);
+    const headings = await Promise.all(displays.map(page => page.locator(".sofa-topic").elementHandle()));
+    for (const page of all) {
+      assert.equal(await page.locator(".sofa-topic").getAttribute("aria-label"), current.question.topic);
+      assert.ok(parseInt(await page.locator(".sofa-seconds").innerText()) <= 20, "Intro can't add a 21st second");
+    }
     if (index === 0) {
       await shot(mira, "phone");
       await shot(tv, "tv-question");
@@ -418,6 +446,9 @@ async function play(browser, client) {
     const pick = index % 4;
     await mira.locator(".sofa-option").nth(pick).tap();
     await mira.locator(".sofa-option.chosen").waitFor();
+    const timing = await mira.evaluate(() => window.answerTiming);
+    assert.ok(timing.locked && timing.local <= timing.verdict, "The local lock must precede the verdict");
+    timings.push(timing);
     assert.equal(await mira.locator(".sofa-category").innerText(), "Musik");
     const privateOutcome = await mira.locator(".sofa-status").innerText();
     assert.ok(["Rätt! +1 poäng", "Fel svar"].includes(privateOutcome));
@@ -446,6 +477,10 @@ async function play(browser, client) {
     await otto.locator(".sofa-option").nth((pick + 1) % 4).tap();
     await waitForAll('.sofa-stage[data-phase="reveal"]');
     await checkCategory("Musik");
+    for (const heading of headings) {
+      assert.ok(await heading.evaluate(el => el === document.querySelector(".sofa-topic")), "Reveal should keep the same heading");
+      await heading.dispose();
+    }
     const correct = await Promise.all(all.map((page) => page.locator(".sofa-option").evaluateAll(
       (options) => options.findIndex((option) => option.classList.contains("right")),
     )));
@@ -484,6 +519,8 @@ async function play(browser, client) {
   }
   await shot(tv, "results");
   await shot(otto, "result-phone");
+  const median = key => timings.map(sample => sample[key]).sort((a, b) => a - b)[Math.floor(timings.length / 2)];
+  console.log(`Median click-to-DOM update over ${total} answers: local lock ${median("local").toFixed(1)} ms, verdict ${median("verdict").toFixed(1)} ms.`);
   const seconds = ((Date.now() - started) / 1000).toFixed(1);
   console.log(`${total} questions in ${seconds}s. Browser HTTP requests after lobby: ${http.length - setupRequests}.`);
   assert.equal(http.length, setupRequests);
@@ -505,7 +542,7 @@ async function play(browser, client) {
   await vote(otto, "Kungligheter och makthavare", 2);
   await tv.getByText("2 frågor · 1 har röstat").waitFor();
   await host.next();
-  await waitForAll('.sofa-stage[data-phase="question"]');
+  await waitForAll('.sofa-stage[data-phase="question"][data-started="true"]');
   await checkCategory("Kungligheter och makthavare");
   await checkTV(receiver);
   await shot(otto, "long-category");
@@ -527,7 +564,7 @@ async function play(browser, client) {
   await vote(otto, "Blandat", 1);
   await tv.getByText("1 fråga · 1 har röstat").waitFor();
   await host.next();
-  await waitForAll('.sofa-stage[data-phase="question"]');
+  await waitForAll('.sofa-stage[data-phase="question"][data-started="true"]');
   const mixed = await checkCategory();
   assert.equal(await receiver.evaluate(() => window.effects), beforeMute, "Muted Cast should stay quiet");
   await stopCast(receiver, code);
@@ -570,7 +607,7 @@ async function play(browser, client) {
   await click(mira, "Hoppa in");
   await tv.getByText("3 i soffan").waitFor();
   await host.next();
-  await waitForAll('.sofa-stage[data-phase="question"]');
+  await waitForAll('.sofa-stage[data-phase="question"][data-started="true"]');
   await host.move("answer", { index: 0, choice: 0 });
   await mira.locator(".sofa-option").first().tap();
   await tv.getByText("2 av 3 har svarat").waitFor();

@@ -1,10 +1,11 @@
-import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { Fragment, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import type { RoomView } from "@whoswiser/shared";
 import { invitationQR } from "./qr";
 import { mascot, wordmark } from "../ui/brand";
 import { arrowOutIcon, checkIcon, crossIcon } from "../ui/dom";
 import { subjectIcon } from "../ui/subjects";
 import { VoteSummary } from "./ballot";
+import { playTopicIntro, questionPhase, remainingTime } from "./topic-motion";
 import couch from "../../../../brand/sofa.webp";
 import trophy from "../../../../brand/trophy.webp";
 
@@ -15,20 +16,20 @@ export const Intro = ({ children, lobby }: { children: ReactNode; lobby?: boolea
     <div className="sofa-card">{children}</div>
   </section>;
 
-export function Entry({ label, submit, send, code = false }: {
-  label: string; submit: string; send: (text: string) => void; code?: boolean;
+export function Entry({ label, submit, send, code = false, pending = false }: {
+  label: string; submit: string; send: (text: string) => void; code?: boolean; pending?: boolean;
 }) {
   const [value, setValue] = useState("");
-  return <form className="sofa-form" onSubmit={event => {
+  return <form className="sofa-form" aria-busy={pending} onSubmit={event => {
     event.preventDefault();
-    if (value.trim()) send(value.trim());
+    if (!pending && value.trim()) send(value.trim());
   }}>
     <label htmlFor="entry">{label}</label>
-    <input id="entry" type="text" required maxLength={code ? 6 : 16} autoComplete={code ? "off" : "nickname"}
+    <input id="entry" type="text" required disabled={pending} maxLength={code ? 6 : 16} autoComplete={code ? "off" : "nickname"}
       autoCapitalize={code ? "characters" : "words"} spellCheck={false} enterKeyHint="go"
       placeholder={code ? "Sex tecken" : "Ditt namn"} value={value}
       onChange={event => setValue(code ? event.target.value.toUpperCase().replace(/\s/g, "") : event.target.value)} />
-    <button className="sofa-cta" disabled={!value.trim()}>{submit}</button>
+    <button className="sofa-cta" disabled={pending || !value.trim()}>{pending ? "Ansluter …" : submit}</button>
   </form>;
 }
 
@@ -120,13 +121,13 @@ function Facts({ room, tv }: { room: RoomView; tv: boolean }) {
 // A deadline is updated from server time, never from a fresh 20-second timer.
 // The bar advances locally, with no network traffic and just one React update each second.
 function Clock({ deadline, duration, onTick }: { deadline: number; duration: number; onTick: (n: number) => void }) {
-  const [seconds, setSeconds] = useState(() => Math.max(0, Math.ceil((deadline - performance.now()) / 1000)));
+  const [seconds, setSeconds] = useState(() => Math.ceil(remainingTime(performance.now(), deadline, duration) / 1000));
   const bar = useRef<HTMLElement>(null);
   useEffect(() => {
     const tick = () => {
-      const ms = Math.max(0, deadline - performance.now());
+      const ms = remainingTime(performance.now(), deadline, duration);
       const n = Math.ceil(ms / 1000);
-      if (bar.current) bar.current.style.transform = "scaleX(" + Math.min(1, ms / duration) + ")";
+      if (bar.current) bar.current.style.transform = "scaleX(" + ms / duration + ")";
       setSeconds(n);
       onTick(n);
     };
@@ -140,49 +141,92 @@ function Clock({ deadline, duration, onTick }: { deadline: number; duration: num
   </>;
 }
 
-export function Stage({ room, tv, deadline, answer, onTick }: {
+function TopicHeading({ category, topic }: { category: string; topic: string }) {
+  const repeated = category === topic;
+  return <div className="sofa-heading">
+    <strong className={repeated ? "sofa-label" : "sofa-label sofa-category"}>
+      {subjectIcon(category)}{repeated ? "Kategori" : category}
+    </strong>
+    <div className={repeated ? "sofa-topic sofa-category" : "sofa-topic"} role="heading" aria-level={2} aria-label={topic}>
+      {topic.trim().split(/\s+/).map((word, i) =>
+        <Fragment key={i}>{i > 0 && " "}<span>{word}</span></Fragment>)}
+    </div>
+    <span className="sofa-underline" aria-hidden="true"><i /></span>
+  </div>;
+}
+
+export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer }: {
   room: RoomView; tv: boolean; deadline: number; answer: (i: number) => void; onTick: (n: number) => void;
+  pendingAnswer: number | null;
 }) {
   const q = room.question!;
   const revealed = room.phase === "reveal";
-  const [pending, setPending] = useState<number | null>(null);
-  const [expired, setExpired] = useState(false);
-  const sending = !revealed && room.choice === null && pending !== null;
-  const classes = ["sofa-stage", revealed ? "show-picks" : "dealt", room.choice !== null && "just-picked"];
-  useEffect(() => {
+  const stage = useRef<HTMLElement>(null);
+  const start = deadline - q.timeLimitMs;
+  const [phase, setPhase] = useState(() => questionPhase(performance.now(), deadline, q.timeLimitMs));
+  const intro = !revealed && phase === "intro";
+  const sending = !revealed && room.choice === null && pendingAnswer !== null;
+  const locked = revealed || phase !== "open" || room.choice !== null || sending;
+  const classes = ["sofa-stage", revealed && "show-picks", room.choice !== null && "just-picked"];
+
+  useLayoutEffect(() => {
     if (revealed) return;
-    const timer = setTimeout(() => setExpired(true), Math.max(0, deadline - performance.now()));
-    return () => clearTimeout(timer);
-  }, [deadline, revealed]);
-  return <section className={classes.filter(Boolean).join(" ")} data-phase={room.phase}>
+    let timer: number;
+    function sync() {
+      clearTimeout(timer);
+      const now = performance.now();
+      const current = questionPhase(now, deadline, q.timeLimitMs);
+      setPhase(current);
+      if (current !== "expired") timer = window.setTimeout(sync, Math.ceil((current === "intro" ? start : deadline) - now));
+    }
+    sync();
+    document.addEventListener("visibilitychange", sync);
+    return () => {
+      clearTimeout(timer);
+      document.removeEventListener("visibilitychange", sync);
+    };
+  }, [start, deadline, revealed, q.timeLimitMs]);
+
+  useLayoutEffect(() => {
+    if (!intro) return;
+    let active = true;
+    let cancel: (() => void) | undefined;
+    // Let the TV's layout observer run before we measure the static heading.
+    queueMicrotask(() => {
+      if (active && stage.current) cancel = playTopicIntro(stage.current, start);
+    });
+    return () => { active = false; cancel?.(); };
+  }, [intro, start]);
+
+  return <section ref={stage} className={classes.filter(Boolean).join(" ")} data-phase={room.phase} data-started={!intro}>
     <header>
       <span className="sofa-tag">Fråga {q.index + 1} / {q.total}</span>
-      <strong className="sofa-category" aria-label={"Kategori " + q.category}>{subjectIcon(q.category)}{q.category}</strong>
+      <TopicHeading category={q.category} topic={q.topic} />
       {revealed ? wordmark() : <Clock deadline={deadline} duration={q.timeLimitMs} onTick={onTick} />}
     </header>
-    <h1>{q.question}</h1>
-    <div className="sofa-options">
+    <h1 aria-hidden={intro}>{q.question}</h1>
+    <div className="sofa-options" aria-hidden={intro}>
       {q.options.map((option, i) => {
         const picked = i === room.choice;
         const state = i === room.correctChoice || (picked && room.yourAnswerCorrect === true) ? "right"
           : picked && (revealed || room.yourAnswerCorrect === false) ? "wrong" : "";
-        const style = ["sofa-option", picked && "chosen", sending && pending === i && "pending", state].filter(Boolean).join(" ");
+        const style = ["sofa-option", picked && "chosen", sending && pendingAnswer === i && "pending", state].filter(Boolean).join(" ");
         const content = <><b>{state ? <>
           {state === "right" ? checkIcon : crossIcon}
           <span className="sofa-sr-only">{state === "right" ? "Rätt svar" : "Fel svar"}</span>
         </> : "ABCD"[i]}</b>
           <span>{option}{revealed && <Names room={room} tv={tv} choice={i} />}</span></>;
         return room.you
-          ? <button className={style} key={i} disabled={revealed || expired || room.choice !== null || sending}
-              onClick={() => { if (performance.now() < deadline) { setPending(i); answer(i); } }}>{content}</button>
+          ? <button className={style} key={i} disabled={locked}
+              onClick={() => { if (!locked && questionPhase(performance.now(), deadline, q.timeLimitMs) === "open") answer(i); }}>{content}</button>
           : <div className={style} key={i}>{content}</div>;
       })}
     </div>
-    {(!revealed || room.you) && <p className="sofa-status" role="status">
+    {(!revealed || room.you) && <p className="sofa-status" role="status" aria-hidden={intro}>
       {tv && room.players.length <= 12 && <span className="sofa-lamps" aria-hidden="true">
         {room.players.map((_, i) => <i key={i} data-lit={i < room.answered} />)}
       </span>}
-      {sending ? "Skickar svaret …" : statusText(room)}
+      {sending ? "Skickar svaret …" : phase === "expired" && room.you && room.choice === null ? "Tiden är ute" : statusText(room)}
     </p>}
     {revealed && <Names room={room} tv={tv} choice={null} />}
     <Facts room={room} tv={tv} />

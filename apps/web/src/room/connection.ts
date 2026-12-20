@@ -4,13 +4,14 @@ interface ConnectionOptions {
   code: string;
   ticket?: string;
   show: (view: RoomView) => void;
+  onPending: (move?: Move) => void;
   notice: (message: string) => void;
   expired: () => void;
   unauthorized: () => void;
   removed: (kicked: boolean) => void;
 }
 
-type Move = Extract<RoomCommand, { type: "answer" | "join" | "vote" }>;
+export type Move = Extract<RoomCommand, { type: "answer" | "join" | "vote" }>;
 
 function awaitingVote(view: RoomView, move: Extract<Move, { type: "vote" }>) {
   if (!view.voting || !view.you) return false;
@@ -24,7 +25,7 @@ function awaitingVote(view: RoomView, move: Extract<Move, { type: "vote" }>) {
  * Never poll a healthy socket. After a disconnect, reconcile pending moves
  * against the next snapshot. An indexed move can never affect another question.
  */
-export function connectRoom({ code, ticket, show, notice, expired, unauthorized, removed }: ConnectionOptions) {
+export function connectRoom({ code, ticket, show, onPending, notice, expired, unauthorized, removed }: ConnectionOptions) {
   const role = ticket ? "guest" : "display";
   const path = "/api/rooms/" + code;
   const url = location.origin.replace(/^http/, "ws") + path + "/ws?role=" + role;
@@ -55,15 +56,21 @@ export function connectRoom({ code, ticket, show, notice, expired, unauthorized,
     watchdog = window.setTimeout(reconnect, ms);
   }
 
+  function setPending(move?: Move) {
+    pending = move;
+    onPending(move);
+  }
+
   function write(move: Move) {
-    if (!pending) pending = move;
+    if (closed) return;
+    if (!pending) setPending(move);
     if (pending !== move) return;
     if (!ready || socket?.readyState !== WebSocket.OPEN) {
       notice("Återansluter …");
       return;
     }
     socket.send(JSON.stringify(move));
-    timeout(4000);
+    timeout(2500);
   }
 
   function handle(view: RoomView) {
@@ -77,13 +84,13 @@ export function connectRoom({ code, ticket, show, notice, expired, unauthorized,
       const outstanding = pending.type === "join" ? !view.you && view.phase === "lobby"
         : pending.type === "vote" ? awaitingVote(view, pending)
         : pending.index === view.index && view.phase === "question" && view.choice === null;
-      if (!outstanding || ("game" in pending && pending.game !== view.game)) pending = undefined;
+      if (!outstanding || ("game" in pending && pending.game !== view.game)) setPending();
     }
     show(view);
     // Keep an idle socket at the podium. A rematch starts in this same room.
     if (ticket && !view.you && view.phase !== "lobby") return stop();
     if (pending && initial) write(pending);
-    else if (pending) timeout(4000);
+    else if (pending) timeout(2500);
     else if (view.phase === "question" && view.question) {
       timeout(Math.max(0, view.question.startsAt + view.question.timeLimitMs - view.serverNow) + 4000);
     }
@@ -110,7 +117,7 @@ export function connectRoom({ code, ticket, show, notice, expired, unauthorized,
       if (!("error" in frame)) return handle(frame);
       const { error } = frame;
       const move = pending;
-      pending = undefined;
+      setPending();
       clearTimeout(watchdog);
       if (error.code === "not_found") { stop(); expired(); }
       else if (error.code === "unauthorized") { stop(); unauthorized(); }
@@ -122,6 +129,7 @@ export function connectRoom({ code, ticket, show, notice, expired, unauthorized,
       if (socket !== ws || closed) return;
       clearTimeout(watchdog);
       clearTimeout(pongTimeout);
+      const wasReady = ready;
       ready = false;
       reconnecting = true;
       if (ticket && (event.code === 4002 || event.code === 4003)) {
@@ -132,12 +140,17 @@ export function connectRoom({ code, ticket, show, notice, expired, unauthorized,
       if (event.code === 4004) { stop(); expired(); return; }
       // A browser doesn't expose an HTTP status on a failed upgrade.
       // Check just the first failure so stale QR codes don't retry forever.
+      notice("Återansluter …");
+      // A known room can reconnect in one round trip. Probe only a failed upgrade.
+      if (wasReady) {
+        retry = window.setTimeout(reconnect, 180);
+        return;
+      }
       if (attempts === 0) {
         const response = await fetch(path, { cache: "no-store", signal: AbortSignal.timeout(5000) }).catch(() => null);
         if (socket !== ws || closed) return;
         if (response?.status === 404) { stop(); expired(); return; }
       }
-      notice("Återansluter …");
       retry = window.setTimeout(reconnect, Math.min(20_000, 700 * 2 ** attempts++));
     };
   }

@@ -1,7 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { APP_NAME, RoomCodeSchema, RoomTicketSchema, type RoomView } from "@whoswiser/shared";
 import { safeStorage } from "../backend/storage";
-import { connectRoom } from "./connection";
+import { connectRoom, type Move } from "./connection";
 import { tvWakeLock } from "./awake";
 import { castSounds } from "./sound";
 import { MyVote } from "./ballot";
@@ -74,6 +74,7 @@ export function Room({ root, mode, code: initial }: RoomProps) {
   const [ended, setEnded] = useState("");
   const [closed, setClosed] = useState(false);
   const [notice, say] = useState("");
+  const [pending, setPending] = useState<Move>();
   const awake = useRef<ReturnType<typeof tvWakeLock> | undefined>(undefined);
   const [sounds] = useState(() => receiver ? castSounds() : undefined);
   const active = useRef<Session | undefined>(undefined);
@@ -86,12 +87,10 @@ export function Room({ root, mode, code: initial }: RoomProps) {
     const cancelled = sameGame ? last!.cancelled : view.phase === "lobby" &&
       (previous?.phase === "question" || previous?.phase === "reveal");
     const q = view.question;
-    let deadline = 0;
-    if (q && view.phase === "question") {
-      const proposed = performance.now() + q.startsAt + q.timeLimitMs - view.serverNow;
-      deadline = sameGame && previous.index === view.index && previous.phase === "question"
-        ? Math.min(proposed, last!.deadline) : proposed;
-    }
+    // Anchor a question once. A count update, an ack or a reconnect must never replay the intro.
+    const sameQuestion = q && sameGame && previous.index === view.index && previous.question?.startsAt === q.startsAt;
+    const deadline = sameQuestion ? last!.deadline : q && view.phase === "question"
+      ? performance.now() + (q.startsAt + q.timeLimitMs - view.serverNow) : 0;
     active.current = { room: view, cancelled, deadline };
     sounds?.update(view, previous);
     if (view.phase === "finished") awake.current?.stop();
@@ -106,6 +105,7 @@ export function Room({ root, mode, code: initial }: RoomProps) {
     connection.current = undefined;
     active.current = undefined;
     awake.current?.stop();
+    setPending(undefined);
     render(undefined);
     say("");
   }
@@ -167,7 +167,7 @@ export function Room({ root, mode, code: initial }: RoomProps) {
   useEffect(() => {
     if (closed || !code) return;
     const socket = connectRoom({
-      code, ticket: guest ? ticketFor(code) : undefined, show, notice: say,
+      code, ticket: guest ? ticketFor(code) : undefined, show, onPending: setPending, notice: say,
       expired: () => end("Rummet finns inte längre."),
       unauthorized: () => end("Kunde inte ansluta till rummet."),
       removed: kicked => end(kicked ? "Värden tog bort dig från quizet." : "Du har lämnat quizet.", !kicked),
@@ -211,17 +211,19 @@ export function Room({ root, mode, code: initial }: RoomProps) {
     </Intro>;
   } else if (guest && !room.you && room.phase === "lobby") {
     content = <Intro><span className="sofa-tag">Rum {code}</span>
-      <Entry label="Vad heter du?" submit="Hoppa in" send={name => connection.current?.send({ type: "join", name })} />
+      <Entry pending={pending?.type === "join"} label="Vad heter du?" submit="Hoppa in" send={name => connection.current?.send({ type: "join", name })} />
     </Intro>;
   } else if (room.phase === "finished") content = <Board room={room} />;
   else if (guest && !room.you) content = <Intro><p>Spelet har redan börjat.</p><a className="sofa-link" href="/play">Välj ett annat rum</a></Intro>;
   else if (room.phase === "lobby") content = guest ? <Welcome room={room} cancelled={session.cancelled} /> : <Lobby room={room} />;
-  else content = <Stage key={room.game + "-" + room.index} room={room} tv={tv} deadline={session.deadline} onTick={sounds?.tick ?? noTick}
+  else content = <Stage key={room.code + "-" + room.game + "-" + room.index} room={room} tv={tv}
+    deadline={session.deadline} onTick={sounds?.tick ?? noTick}
+    pendingAnswer={pending?.type === "answer" ? pending.choice : null}
     answer={choice => connection.current?.send({ type: "answer", game: room.game, index: room.index, choice })} />;
 
   return <>
     <main>{content}</main>
-    {guest && room?.you && <GuestControls key={room.code + "-" + room.game} view={room} leave={leave}
+    {guest && room?.you && <GuestControls key={room.code + "-" + room.game} view={room} leave={leave} voting={pending?.type === "vote"}
       vote={vote => connection.current?.send({ type: "vote", game: room.game, ...vote })} />}
     <div className={"sofa-notice " + css({ overflowWrap: "anywhere", textAlign: "center" })} role="alert">{notice}</div>
   </>;

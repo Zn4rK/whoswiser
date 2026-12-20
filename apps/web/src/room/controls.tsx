@@ -5,18 +5,19 @@ import { Dialog } from "./management";
 
 type GuestControlsProps = {
   view: RoomView;
+  voting: boolean;
   leave: () => Promise<void>;
   vote: (vote: RoomVote) => void;
 };
 
-export function GuestControls({ view, leave, vote }: GuestControlsProps) {
+export function GuestControls({ view, leave, vote, voting }: GuestControlsProps) {
   const [dialog, setDialog] = useState<"leave" | "ballot">();
   const [leaving, setLeaving] = useState(false);
   const close = () => setDialog(undefined);
   const ballot = view.phase === "lobby" && view.voting;
   return <footer>
-    {ballot && <button className="sofa-cta" onClick={() => setDialog("ballot")}>
-      {ballot.mine ? "Ändra min röst" : "Rösta på quizet"}
+    {ballot && <button className="sofa-cta" disabled={voting} aria-live="polite" onClick={() => setDialog("ballot")}>
+      {voting ? "Sparar röst …" : ballot.mine ? "Ändra min röst" : "Rösta på quizet"}
     </button>}
     {view.phase === "finished" && <p>Stanna kvar så är du med när värden startar nästa omgång.</p>}
     <button className="sofa-link" onClick={() => setDialog("leave")}>Lämna quizet</button>
@@ -33,7 +34,7 @@ export function GuestControls({ view, leave, vote }: GuestControlsProps) {
           await leave();
           setLeaving(false);
           close();
-        }}>Lämna quizet</button>
+        }}>{leaving ? "Lämnar …" : "Lämna quizet"}</button>
       </div>
     </Dialog>}
   </footer>;
