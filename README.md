@@ -247,6 +247,22 @@ both fields if sending fails. A check replaces the flag after confirmation.
   <img src="screens/native/ios-topic.png" width="23%" alt="Question card on iOS">
 </p>
 
+### Round review
+
+**Mot alla** and **Dagens utmaning** show your score and total time above
+**Facit**. Each question keeps its number and category. A missed answer appears
+above the correction. A timeout shows **Tiden gick ut** with no answer time.
+Tap [**Missade**](screens/native/ios-missed.png) to filter the list or open a card with a chevron for context,
+a source and the share of correct answers when available. Filtering and
+expanding cards use the result already on the phone.
+
+<p>
+  <img src="screens/native/android-round.png" width="23%" alt="Mixed round score and question cards on Android">
+  <img src="screens/native/android-review.png" width="23%" alt="Opening a correction on Android">
+  <img src="screens/native/ios-round.png" width="23%" alt="Mixed round score and question cards on iOS">
+  <img src="screens/native/ios-review.png" width="23%" alt="Filtering missed answers and checking the source on iOS">
+</p>
+
 | On whoswiser.com | Use |
 | --- | --- |
 | [Home](https://whoswiser.com/) | Enter a six-character room code |
