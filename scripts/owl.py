@@ -1,4 +1,4 @@
-# Render the original Who's Wiser? mascot. Requires Blender 4.5 (bpy) and Python 3.11.
+# Build the original Who's Wiser? mascot. Requires Blender 4.5 (bpy) and Python 3.11.
 # Run: python scripts/owl.py /path/to/output [--preview]
 import argparse
 import math
@@ -10,14 +10,13 @@ from mathutils import Vector
 args = argparse.ArgumentParser()
 args.add_argument('output', type=Path)
 args.add_argument('--preview', action='store_true')
-args.add_argument('--start', type=int, default=1)
-args.add_argument('--end', type=int, default=108)
+args.add_argument('--rig', action='store_true', help='Export the realtime rig, without rendering any frames')
 options = args.parse_args()
 out = options.output.resolve()
 out.mkdir(parents=True, exist_ok=True)
 bpy.ops.wm.read_factory_settings(use_empty=True)
 sc = bpy.context.scene
-sc.name = 'Who’s Wiser • Wave 1–36 • Spin 37–72 • Peek 73–108'
+sc.name = 'Who’s Wiser • Flight'
 sc.render.engine = 'CYCLES'
 sc.render.film_transparent = True
 sc.render.image_settings.file_format = 'PNG'
@@ -92,7 +91,7 @@ def group(name, parent=None, pos=(0,0,0)):
     return place(o,name,parent,pos)
 
 def ball(name, boss, xyz, r, paint, angles=(0,0,0), shape=None):
-    bpy.ops.mesh.primitive_uv_sphere_add(segments=36,ring_count=22)
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=20 if options.rig else 36,ring_count=13 if options.rig else 22)
     o = bpy.context.object
     for v in o.data.vertices:
         x,y,z = v.co
@@ -110,7 +109,7 @@ def mesh(name, parent, vertices, faces, paint, level=2):
     place(o,name,parent,(0,0,0),paint)
     if level:
         smooth = o.modifiers.new("Soft edges",'SUBSURF')
-        smooth.levels = smooth.render_levels = level
+        smooth.levels = smooth.render_levels = 1 if options.rig else level
     return o
 
 # Cross-sections are listed from left to right with x,depth,z and two radii.
@@ -144,7 +143,7 @@ ball("Tail centre",body,(0,.699,-1.05),(.121,.168,.407),purple,(-34,0,0))
 head=group("Look",body,(0,-.015,.55))
 ball("Crown",head,(0,0,0),(1.225,.916,.935),purple,
      shape=lambda x,y,z:(soften(x,.91)*(1-.14*z),y,soften(z,.9)))
-wings, feet, eyes, brows, lids = [], [], [], [], []
+wings, feet, eyes, brows, lids, cheeks = [], [], [], [], [], []
 for s,side in [(-1,"L"),(1,"R")]:
     for j in range(3):
         length=.61-.128*j
@@ -169,7 +168,7 @@ for s,side in [(-1,"L"),(1,"R")]:
     brows.append(browbone)
     sweep("Eyebrow",browbone,[(-.247,-.012,-.037,.018,.014),(-.16,-.04,.057,.063,.071),
          (0,-.051,.095,.075,.09),(.16,-.04,.057,.063,.071),(.247,-.012,-.037,.018,.014)],brow)
-    ball("Rouge",head,(s*.772,-.868,-.313),(.173,.095,.124),blush,(0,-s*8,s*26))
+    cheeks.append(ball("Rouge",head,(s*.772,-.868,-.313),(.173,.095,.124),blush,(0,-s*8,s*26)))
     wing=group("Wing "+side,body,(s*.63,-.007,-.254))
     wings.append(wing)
     ball("Wing base",wing,(s*.532,0,-.09),(.686,.245,.37),purple,(0,s*4,0))
@@ -228,9 +227,51 @@ softbox('Fill',(3,-4,.8),255,4,(.84,.85,1))
 softbox('Velvet rim',(1,2.4,4.8),795,3,(1,.74,1))
 softbox('Bounce',(-2,-3,-3),84,3.8,(1,.64,.41))
 
+# These are children of the skull, including when the owl turns its back.
+if options.rig:
+    hat = group("Quiz crown",head,(.04,-.15,.88))
+    hat.rotation_euler.y = radians(7)
+    brass = mat("Polished rims", "FFA216", gloss=.26)
+    gem = mat("Ruby", "EE3364", gloss=.16)
+    n = 48
+    levels = [(.34,0),(.36,.09),(.39,.21),(.43,.285)]
+    points = []
+    for k,(r,z) in enumerate(levels):
+        for j in range(n):
+            angle = 2*pi*j/n
+            h = z + (.16*(.5+.5*cos(angle*6))**2 if k==3 else 0)
+            points.append((r*cos(angle),r*sin(angle),h))
+    faces = [(j+n*k,(j+1)%n+n*k,(j+1)%n+n*(k+1),j+n*(k+1))
+             for k in range(3) for j in range(n)]
+    base = mesh("Crown",hat,points,faces,gold,0)
+    base.modifiers.new("Felt lining","SOLIDIFY").thickness=.055
+    bevel=base.modifiers.new("Rounded trim","BEVEL")
+    bevel.width=.018
+    bevel.segments=3
+    for j in range(6):
+        angle = j*pi/3
+        ball("Pearl",hat,(.42*cos(angle),.42*sin(angle),.435),(.055,)*3,banana)
+    ball("Band",hat,(0,0,.048),(.39,.39,.09),brass)
+    ball("Jewel",hat,(0,-.4,.175),(.091,.057,.096),gem)
+if options.rig:
+    petals=mat("Coral petals", "FF5485", .12)
+    mint=mat("Mint leaf","28BF9D")
+    pin=group("Dahlia",head,(-.84,-.63,.65))
+    pin.rotation_euler.z=radians(-15)
+    for k in (-1,1):
+        ball("Leaf",pin,(.27*k,.035,.15),(.127,.07,.29),mint,(0,k*64,0))
+    for j in range(7):
+        a=j*2*pi/7
+        ball("Petal",pin,(.2*sin(a),-.04,.2*cos(a)),(.119,.112,.175),petals,(0,360*j/7,0))
+    ball("Flower centre",pin,(0,-.155,0),(.157,.083,.157),banana)
+
 def pose(n):
     spin = 36 < n <= 72
-    peek = n > 72
+    peek = 72 < n <= 108
+    sleep = 108 < n <= 144
+    cheer = 144 < n <= 180
+    shy = 180 < n <= 216
+    worry = n > 216
     t = ((n-1)%36)/35
     u = sin(t*pi)**2
     sway = sin(4*pi*t)*u
@@ -250,6 +291,28 @@ def pose(n):
         body.rotation_euler = (radians(1-3*u), radians(-8+4*u), radians(5-11*u))
         head.rotation_euler = (radians(2+8*u+4*sway), radians(-4-9*u+7*sway), radians(-3-15*u))
         bow.rotation_euler.y = radians(8*beat)
+    # Sleep holds its last frame until the next interaction. The other clips
+    # start and finish in the common standing pose.
+    ease = (1 - cos(pi * min(1, t*1.35)))*.5
+    duck = ease if sleep else u
+    rapid = sin(8*pi*t)*u
+    bill.scale=(1,1,1)
+    if sleep or shy:
+        body.location=(.06*duck,0,.012-.16*duck+.028*sway)
+        body.rotation_euler=(radians(1-5*duck),radians(-8+8*duck),radians(5-10*duck))
+        head.rotation_euler=(radians(2+20*duck),radians(-4+(21 if sleep else -11)*duck),
+                             radians(-3+((5 if sleep else -18)*duck)))
+        bill.scale=(1-.24*duck,1,1-.42*duck)
+    if cheer:
+        body.location=(.12*sway,0,.012+.25*u-.12*rapid)
+        body.rotation_euler=(radians(1-8*u),radians(-8+8*u+17*sway),radians(5+11*sway))
+        head.rotation_euler=(radians(2-9*u+7*rapid),radians(-4-12*sway),radians(-3+7*sway))
+        bill.scale=(1+.09*u,1,1+.11*u)
+    if worry:
+        body.location=(.055*rapid,0,.012+.045*u+.045*rapid)
+        body.rotation_euler=(radians(1-5*u),radians(-8+6*u+6*rapid),radians(5-3*u))
+        head.rotation_euler=(radians(2-6*u),radians(-4+6*sway),radians(-3+23*sway))
+        bill.scale=(1-.32*u,1,1-.14*u)
     for i,side in enumerate((-1,1)):
         wings[i].rotation_euler = (radians(2-15*sway),
             radians(-side*(13 + (12 if i else -7) + (u*6+28*salute if spin else
@@ -266,22 +329,43 @@ def pose(n):
             feet[i].rotation_euler.x = radians((-8 if i else -105) + (9 if i else 24)*u-6*sway)
             feet[i].rotation_euler.z = radians(side*10 + (1-i)*18)
             blink = max(0, 1-abs(t-.685)/.073)
+        if sleep or shy or cheer or worry:
+            rest = 25 if i else 6
+            lift = (62+29*rapid)*u if cheer else (-43+10*rapid)*duck if worry else -44*duck
+            wings[i].rotation_euler=(radians(2+5*sway),radians(-side*(rest*(1-duck)+lift)),
+                                      radians(-side*(12+((43 if worry else 18)*duck))))
+            feet[i].rotation_euler.x = radians((-8 if i else -105) + (15 if i else 88)*duck + 20*rapid)
+            feet[i].rotation_euler.z = radians(side*10 + (1-i)*18)
+            if sleep: blink = min(1,max(0,(t-.23)*5))
+            elif cheer: blink = min(1, u*1.55)
+            elif shy: blink = min(1, u*1.22)
+            else: blink = max(0,1-abs(t-.64)/.066)
+        lids[i].rotation_euler.y = pi if sleep or shy else 0
         closed = min(1, blink * 1.48)
         eyes[i].scale = (.001,)*3 if closed>.78 else (1,1,1-closed)
         lids[i].scale = (.001,)*3 if closed<.79 else (1,1,1)
         brows[i].location.z = .631 + u*.037 + side*.044*sway - .068*blink
         brows[i].rotation_euler.y = radians(side*(10+blink*14)-12*sway)
-    for o in [body,head,bow,*eyes,*lids,*feet,*wings,*brows]:
+        if worry or shy:
+            brows[i].rotation_euler.y -= radians(side*39*u)
+        if sleep or shy or cheer or worry:
+            cheek = 1+.43*u if shy else 1
+            cheeks[i].scale=(cheek,cheek,cheek)
+    for o in [body,head,bow,bill,*cheeks,*eyes,*lids,*feet,*wings,*brows]:
         for prop in ['location','rotation_euler','scale']:
             o.keyframe_insert(data_path=prop,frame=n)
 
 sc.frame_start=1
-sc.frame_end=108
-for f in range(1,109):
+sc.frame_end=252
+for f in range(1,sc.frame_end+1):
     pose(f)
 sc.timeline_markers.new('Wave',frame=1)
 sc.timeline_markers.new('Spin',frame=37)
 sc.timeline_markers.new('Peek',frame=73)
+sc.timeline_markers.new('Sleep',frame=109)
+sc.timeline_markers.new('Cheer',frame=145)
+sc.timeline_markers.new('Shy',frame=181)
+sc.timeline_markers.new('Worry',frame=217)
 sc.frame_set(1)
 
 def render(frame, name, size, samples):
@@ -291,9 +375,14 @@ def render(frame, name, size, samples):
     sc.render.filepath = str(out / (name+'.png'))
     bpy.ops.render.render(write_still=True)
 
-if options.preview:
+if options.rig:
+    import sys
+    sys.path.insert(0,str(Path(__file__).parent))
+    from owl_rig import write_rig
+    write_rig(out/'owl.bin', sc, [body,head,bow,bill,*wings,*feet,*eyes,*lids,*brows,*cheeks], [hat,pin])
+elif options.preview:
     render(1,'pose',500,8)
-    for f in [8,16,24,49,54]:
+    for f in [144,158,166,200,234]:
         render(f,'pose'+str(f),304,5)
 else:
     sc.render.resolution_x = sc.render.resolution_y = 640
@@ -306,7 +395,4 @@ else:
     bpy.ops.export_scene.gltf(filepath=str(out/'Owl.glb'),export_format='GLB',use_selection=True,
         export_apply=True,export_animations=True,export_animation_mode='SCENE',
         export_anim_scene_split_object=False,export_frame_range=True)
-    if options.start==1:
-        render(1,'still',900,24)
-    for f in range(options.start,options.end+1):
-        render(f,f'frame{f:02d}',480,12)
+    render(1,'still',900,24)
