@@ -1,4 +1,4 @@
-import { Fragment, useState } from "react";
+import { useState } from "react";
 import { MIXED_CATEGORY, type RoomView, type RoomVote } from "@whoswiser/shared";
 import { checkIcon, crossIcon } from "../ui/dom";
 import { subjectIcon } from "../ui/subjects";
@@ -8,7 +8,7 @@ type Voting = NonNullable<RoomView["voting"]>;
 export function VoteSummary({ voting, total }: { voting: Voting; total: number }) {
   const leaders = voting.leaders.length ? voting.leaders.map(({ category }) => category) : [MIXED_CATEGORY];
   return <div className="sofa-poll">
-    <strong>{leaders.map((category, i) => <Fragment key={category}>{i > 0 && " · "}{subjectIcon(category)}{category}</Fragment>)}</strong>
+    <strong>{leaders.map(category => <span key={category}>{subjectIcon(category)}{category}</span>)}</strong>
     <span>{total}{total === 1 ? " fråga" : " frågor"} · {voting.voters} har röstat</span>
   </div>;
 }

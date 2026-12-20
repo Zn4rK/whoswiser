@@ -287,7 +287,7 @@ export const sofa = defineGlobalStyles({
     font: "800 1.15em/1.12 var(--display)",
     letterSpacing: "-.03em"
   },
-  ".sofa-roster img": {
+  ".sofa-roster > p > img": {
     width: "2.15em",
     height: "1.8em",
     objectFit: "contain"
@@ -353,15 +353,16 @@ export const sofa = defineGlobalStyles({
   },
   ".sofa-stage .sofa-seconds.urgent": { color: "#8d1d23", background: "#ffd1c2" },
   ".sofa-seconds.urgent + .sofa-track i": { background: "linear-gradient(#ff9756,#ff5c5a)" },
-  ".sofa-poll .subject-icon": { margin: "-.17em .3em .07em 0" },
   ".sofa-category": {
     ...golden,
+    "--subject-size": "1.75em",
     gridColumn: "2",
     justifySelf: "center",
     display: "flex",
     alignItems: "center",
     gap: space.tight,
-    padding: ".3em .85em",
+    padding: ".25em .85em .25em .625em",
+    maxWidth: "100%",
     borderRadius: "2em",
     fontSize: "1.1em",
     letterSpacing: "-.025em",
@@ -549,10 +550,15 @@ export const sofa = defineGlobalStyles({
     justifyContent: "center",
     flexWrap: "wrap"
   },
-  ".sofa-voted span": {
+  ".sofa-voted span, .sofa-poll strong > span": {
     display: "inline-flex",
     alignItems: "center",
     gap: space.tight,
+    maxWidth: "100%",
+    textWrap: "balance",
+    overflowWrap: "anywhere"
+  },
+  ".sofa-voted span": {
     padding: ".4em .72em",
     borderRadius: ".8em",
     fontWeight: "700",
@@ -567,9 +573,16 @@ export const sofa = defineGlobalStyles({
     gap: space.tight
   },
   ".sofa-voted strong svg": { width: "1.15em", height: "1.15em", flex: "none" },
-  ".sofa-poll strong, .sofa-voted .subject-icon": { color: "#5730cc" },
   ".sofa-poll > span": { fontSize: ".91em", fontWeight: "600" },
-  ".sofa-poll strong": { lineHeight: "1.24" },
+  ".sofa-poll strong": {
+    "--subject-size": "1.625em",
+    display: "flex",
+    flexWrap: "wrap",
+    justifyContent: "center",
+    gap: `${space.detail} ${space.item}`,
+    color: "#5730cc",
+    lineHeight: "1.18"
+  },
   ".sofa-fact": {
     textAlign: "left",
     padding: `${space.item} ${space.inset}`,
@@ -738,14 +751,9 @@ export const sofa = defineGlobalStyles({
     alignItems: "center",
     justifyContent: "center",
     textWrap: "balance",
+    overflowWrap: "anywhere",
+    maxWidth: "100%",
     gap: space.tight
-  },
-  ".sofa-categories .subject-icon": {
-    color: "#653be0",
-    fontSize: "1.14em"
-  },
-  ".sofa-categories [aria-pressed=true] .subject-icon": {
-    color: "var(--colors-ink)"
   },
   ".sofa-vote-body button:disabled": {
     opacity: ".55",

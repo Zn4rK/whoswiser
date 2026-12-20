@@ -47,6 +47,20 @@ in em so long questions can shrink as a unit. The lobby fits the player list
 independently to keep the invitation still. The QR image includes five white
 modules on each edge. Leave another control inset above and below it for text.
 
+## Category artwork
+
+The landing page, ballot, lobby and question header use `subjectIcon` from
+`src/ui/subjects.tsx`. Vite inlines the full-color SVGs from the shared
+[`Categories.xcassets`](../../brand/Categories.xcassets) catalog so changing
+questions on Cast requires no image requests. Each `<id>.imageset/<id>.svg`
+uses a 64 × 64 viewBox. Use the taxonomy ID for new artwork. The extra IDs
+`mixed` and `unknown` cover mixed quizzes and unrecognized labels.
+
+Keep the category name beside the decorative image. Size the image with
+`--subject-size` on its container. The landing list uses 48 px, while in-game
+images scale in em with the surrounding type and TV layout. The icon tests
+check the bundled artwork and mappings for current and older Swedish names.
+
 ## Development
 
 From the repository root, run `npm ci`, `npm run build` and `npm run dev:worker`.

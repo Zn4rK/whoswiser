@@ -93,17 +93,13 @@ export const base = defineGlobalStyles({
     animationDelay: "-2s"
   },
   ".subject-icon": {
-    display: "inline-grid",
-    placeItems: "center",
+    display: "inline-block",
     flex: "none",
-    height: "1.28em",
-    width: "1.28em",
+    width: "var(--subject-size, 1.875em)",
+    height: "var(--subject-size, 1.875em)",
+    objectFit: "contain",
     verticalAlign: "middle",
     pointerEvents: "none"
-  },
-  ".subject-icon svg": {
-    width: "100%",
-    height: "100%"
   },
   "@media (prefers-reduced-motion: reduce)": {
     "*, *::before, *::after": {
