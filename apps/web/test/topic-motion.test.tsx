@@ -2,6 +2,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it, vi } from "vitest";
 import { ANSWER_TIME_MS, TOPIC_INTRO_MS, type RoomView } from "@whoswiser/shared";
 import { questionPhase, remainingTime, topicPlacement } from "../src/room/topic-motion";
+import { topicProgress } from "../src/room/subject-model";
 import { Board, Stage } from "../src/room/views";
 import { playerVerdict, playPoint, pointPath, priorRun } from "../src/room/feedback";
 
@@ -141,6 +142,26 @@ describe("Personal feedback", () => {
 });
 
 describe("Soffquiz topic intro", () => {
+  it("uses the question clock for category gestures and holds the last pose on reconnect", () => {
+    const opens = 3000;
+    expect(topicProgress(0, opens)).toBe(0);
+    expect(topicProgress(opens - TOPIC_INTRO_MS, opens)).toBe(0);
+    expect(topicProgress(opens - TOPIC_INTRO_MS / 2, opens)).toBe(.5);
+    expect(topicProgress(opens, opens)).toBe(1);
+    expect(topicProgress(opens + duration, opens)).toBe(1);
+  });
+
+  it("reserves one inline fallback before a model is available on either screen", () => {
+    for (const you of [null, "Liv"]) {
+      for (const topic of ["Historia", "Romarriket"]) {
+        const html = render(duration + TOPIC_INTRO_MS, { you, question: { ...room.question!, topic } });
+        expect(html.match(/class="subject-icon"/g)).toHaveLength(1);
+        expect(html).toMatch(/class="subject-icon" aria-hidden="true"><img [^>]+data:image\/svg\+xml/);
+        expect(html).not.toContain("<canvas");
+      }
+    }
+  });
+
   it("reserves the entire answer time and opens exactly at the start, excluding the deadline", () => {
     const deadline = TOPIC_INTRO_MS + duration;
     expect(remainingTime(0, deadline, duration)).toBe(duration);

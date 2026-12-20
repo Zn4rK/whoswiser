@@ -10,6 +10,7 @@ import { listenForRoom } from "./cast";
 import { Board, Entry, Intro, Lobby, Stage } from "./views";
 import { priorRun } from "./feedback";
 import { DisplayVisible } from "../ui/owl";
+import { TopicModels } from "./subject-model";
 import { css } from "../../styled-system/css";
 
 const storage = safeStorage();
@@ -212,7 +213,7 @@ export function Room({ root, mode, code: initial }: RoomProps) {
   else if (!room) {
     if (code) content = <Intro tv={tv}><p>Ansluter …</p></Intro>;
     else if (receiver) content = <Intro tv><p>Välj ett rum på mobilen.</p></Intro>;
-    else content = <Intro tv={tv}>
+    else content = <Intro tv={tv} ticket>
       <p>{tv ? "Ange koden från värdens app för att visa quizet här." : "Hämta rumskoden från tv:n eller den som leder quizet."}</p>
       <Entry code label="Rumskod" submit={tv ? "Visa på skärmen" : "Gå vidare"} send={open} />
       <a className="sofa-link" href="/">Till startsidan</a>
@@ -230,9 +231,13 @@ export function Room({ root, mode, code: initial }: RoomProps) {
     answer={choice => connection.current?.send({ type: "answer", game: room.game, index: room.index, choice })} />;
 
   return <>
-    <main><DisplayVisible value={castVisible}>{content}</DisplayVisible></main>
-    {guest && room?.you && <GuestControls key={room.code + "-" + room.game} view={room} leave={leave} voting={pending?.type === "vote"}
-      vote={vote => connection.current?.send({ type: "vote", game: room.game, ...vote })} />}
+    <DisplayVisible value={castVisible}>
+      <TopicModels active={!!room && room.phase !== "finished" && (tv || !!room.you)}>
+        <main>{content}</main>
+        {guest && room?.you && <GuestControls key={room.code + "-" + room.game} view={room} leave={leave} voting={pending?.type === "vote"}
+          vote={vote => connection.current?.send({ type: "vote", game: room.game, ...vote })} />}
+      </TopicModels>
+    </DisplayVisible>
     <div className={"sofa-notice " + css({ overflowWrap: "anywhere", textAlign: "center" })} role="alert">{notice}</div>
   </>;
 }

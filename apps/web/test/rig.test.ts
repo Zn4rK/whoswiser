@@ -21,7 +21,9 @@ function fixture(joints: number, clips = 1) {
 }
 
 it("interpolates each piece's actual joints through the last sample", () => {
-  for (const [model, joints] of [["sofa", 2], ["duel", 5], ["trophy", 3]] as const) {
+  for (const [model, joints] of [
+    ["sofa", 2], ["duel", 5], ["trophy", 3], ["friends", 3], ["code", 2], ["topic", 4],
+  ] as const) {
     const mesh = readMesh(model, fixture(joints));
     const out = new Float32Array(mesh.stride);
     expect(mesh.stride).toBe(16 * joints);

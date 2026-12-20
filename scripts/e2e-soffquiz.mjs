@@ -22,6 +22,7 @@ const traffic = {};
 const http = [];
 const sockets = [];
 const backdropRequests = [];
+const topicRequests = [];
 
 function observe(page, role) {
   const meter = traffic[role] = { GET: 0, POST: 0, WS: 0, sent: 0, received: 0 };
@@ -30,6 +31,7 @@ function observe(page, role) {
   page.on("request", (req) => {
     const { pathname } = new URL(req.url());
     if (pathname.endsWith(".mp4")) backdropRequests.push(role);
+    if (/\/assets\/topics-.*\.bin$/.test(pathname)) topicRequests.push(role);
     if (!pathname.startsWith("/api/") || req.resourceType() === "websocket") return;
     meter[req.method()] = (meter[req.method()] ?? 0) + 1;
     http.push(role + " " + req.method() + " " + pathname);
@@ -224,7 +226,25 @@ async function checkTVReveal(browser) {
   await missing;
   await checkBackdrop(page, true);
   await checkTV(page);
+  const icon = page.locator(".sofa-heading .subject-icon");
+  await icon.locator("canvas").waitFor();
+  const held = await icon.locator("canvas").evaluate(canvas => canvas.toDataURL());
+  await page.waitForTimeout(140);
+  assert.ok(await icon.locator("canvas").evaluate((canvas, previous) => canvas.toDataURL() === previous, held),
+    "Loading a past question should hold its final pose");
+  // Use one known intro to check actual pixels, including a repeated category/title.
+  socket.send(JSON.stringify({
+    ...room, index: 3, question: { ...room.question, index: 3, topic: "Musik", startsAt: room.serverNow + 650 },
+  }));
+  await page.locator('.sofa-stage[data-started="false"] .sofa-topic canvas').waitFor();
+  const moving = await icon.locator("canvas").evaluate(canvas => canvas.toDataURL());
+  await page.waitForFunction(previous => document.querySelector(".sofa-topic canvas").toDataURL() !== previous,
+    moving, { polling: 60, timeout: 1500 });
+  await page.locator('.sofa-stage[data-started="true"]').waitFor();
+  await checkHeading(page);
   await page.emulateMedia({ reducedMotion: "reduce" });
+  await icon.locator("canvas").waitFor({ state: "detached" });
+  await icon.locator("img").waitFor();
   await page.waitForFunction(() => !document.querySelector("#app").classList.contains("sofa-lit"));
   await checkBackdrop(page, false);
   await page.close();
@@ -550,6 +570,8 @@ async function play(browser, client) {
       observer.observe(button, { attributes: true });
     }, true);
   });
+  await mira.goto("/play");
+  await mira.locator(".feature-heading > .piece canvas").waitFor();
   await mira.goto("/join/abc45");
   const invitation = mira.getByRole("link", { name: "Öppna i appen" });
   assert.equal(await invitation.getAttribute("href"), "whoswiser://join/ABC45");
@@ -649,6 +671,7 @@ async function play(browser, client) {
   await tv.getByText("Behöver alla ladda ner appen?").click();
   await tv.locator(".faq details[open] p").waitFor();
   assert.deepEqual(http, [], "game info and the FAQ must work without API calls");
+  assert.deepEqual(topicRequests, [], "Invitations, code entry and landing pages skip the topic pack");
   await tv.goto("/tv/" + code);
   await tv.locator(".sofa-invite img").evaluate(image => image.decode());
   const png = PNG.sync.read(await tv.screenshot());
@@ -683,9 +706,16 @@ async function play(browser, client) {
     await page.getByText("Välkommen, " + name + "!").waitFor();
   }
   await Promise.all(displays.map((page) => page.getByText("3 i soffan").waitFor()));
+  await mira.locator(".sofa-welcome .feature-heading > .piece canvas").waitFor();
   const vote = async (page, category, count) => {
     await page.getByRole("button", { name: "Rösta på quizet" }).click();
-    await page.getByRole("button", { name: category, exact: true }).click();
+    const option = page.getByRole("button", { name: category, exact: true });
+    await option.click();
+    if (page === mira) {
+      await option.locator("canvas").waitFor();
+      assert.equal(await page.locator(".sofa-categories canvas").count(), 1);
+      await option.evaluate(button => { window.ballotCanvas = button.querySelector("canvas"); });
+    } else await option.locator("img").waitFor();
     const field = page.getByLabel("Eget antal frågor");
     const presets = page.locator(".sofa-counts button");
     await presets.first().click();
@@ -720,6 +750,7 @@ async function play(browser, client) {
     }
   }
   const setupRequests = http.length;
+  assert.deepEqual([...topicRequests].sort(), ["Cast", "Mira"], "Only animated rooms prefetch topics in the lobby");
   const setupHostRequests = nativeTraffic.POST;
   if (idle) {
     const sent = () => Object.values(traffic).reduce((sum, role) => sum + role.sent, 0);
@@ -759,6 +790,11 @@ async function play(browser, client) {
       assert.ok(parseInt(await page.locator(".sofa-seconds").innerText()) <= 20, "Intro can't add a 21st second");
     }
     if (index === 0) {
+      await Promise.all([receiver, mira].map(page => page.locator(".sofa-heading .subject-icon canvas").waitFor()));
+      await Promise.all([tv, otto].map(page => page.locator(".sofa-heading .subject-icon img").waitFor()));
+      await receiver.evaluate(() => { window.topicCanvas = document.querySelector(".sofa-heading canvas"); });
+      assert.ok(await mira.evaluate(() => window.ballotCanvas === document.querySelector(".sofa-heading canvas")),
+        "Reuse the guest's ballot canvas in the question heading");
       await Promise.all(all.map(checkType));
       await Promise.all([checkBackdrop(receiver, true), checkBackdrop(tv, false)]);
       await shot(mira, "phone");
@@ -767,6 +803,8 @@ async function play(browser, client) {
       await shot(receiver, "cast-question");
       await checkTV(tv);
     }
+    assert.ok(await receiver.evaluate(() => window.topicCanvas === document.querySelector(".sofa-heading canvas")),
+      "Keep a single category canvas on Cast across all questions");
     const pick = index % 4;
     await mira.locator(".sofa-option").nth(pick).tap();
     await mira.locator(".sofa-option.chosen").waitFor();
@@ -873,6 +911,7 @@ async function play(browser, client) {
   await host.next();
   await waitForAll('.sofa-stage[data-phase="question"][data-started="true"]');
   await checkCategory("Kungligheter och makthavare");
+  assert.equal(topicRequests.filter(role => role === "Cast").length, 1, "Topic changes and rematches use the same archive");
   await checkTV(receiver);
   await shot(otto, "long-category");
   await shot(receiver, "long-category-tv");

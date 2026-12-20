@@ -3,6 +3,8 @@ import { svg } from "./dom";
 import sofa from "../../../../brand/play-sofa.webp";
 import duel from "../../../../brand/play-duel.webp";
 import trophy from "../../../../brand/play-trophy.webp";
+import code from "../../../../brand/code.svg?inline";
+import friends from "../../../../brand/friends.svg?inline";
 import room from "../../../../brand/Categories.xcassets/Scenes/scene-sofa.imageset/scene-sofa.svg?inline";
 import ring from "../../../../brand/Categories.xcassets/Scenes/scene-duel.imageset/scene-duel.svg?inline";
 import podium from "../../../../brand/Categories.xcassets/Scenes/scene-trophy.imageset/scene-trophy.svg?inline";
@@ -13,6 +15,7 @@ export const phoneIcon = svg(<path d="M8 2h8q3 0 3 3v14q0 3-3 3H8q-3 0-3-3V5q0-3
 
 const art = { sofa, duel, all: trophy };
 const scenes = { sofa: room, duel: ring, all: podium };
+const symbols = { code, friends };
 
 export function ModeArt({ mode }: { mode: keyof typeof art }) {
   return <span className="mode-art" aria-hidden="true">
@@ -23,12 +26,12 @@ export function ModeArt({ mode }: { mode: keyof typeof art }) {
 }
 
 /** A compact version of the home cards, used when entering a room or opening an invitation. */
-export function FeatureHeading({ mode, title, detail }: {
-  mode: "sofa" | "duel"; title: string; detail?: string;
+export function FeatureHeading({ mode, title, detail, symbol }: {
+  mode: "sofa" | "duel"; title: string; detail?: string; symbol?: keyof typeof symbols;
 }) {
   return <div className={"feature-heading mode-" + mode}>
     <div><h1>{title}</h1>{detail && <span>{detail}</span>}</div>
-    <ModeArt mode={mode}/>
+    {symbol ? <Piece key={symbol} clip={symbol} src={symbols[symbol]}/> : <ModeArt mode={mode}/>}
   </div>;
 }
 

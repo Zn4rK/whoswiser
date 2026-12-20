@@ -5,12 +5,16 @@ const icons = import.meta.glob<string>("../../../../brand/Categories.xcassets/*.
   eager: true, import: "default", query: "?inline",
 });
 
-const artwork = (id: CategoryId | "mixed" | "unknown") =>
+export const artwork = (id: CategoryId | "mixed" | "unknown") =>
   icons[`../../../../brand/Categories.xcassets/${id}.imageset/${id}.svg`];
 
 // Only known IDs select images. Names and legacy labels never become URLs or markup.
+export function subjectId(name: string) {
+  return findCategory(name)?.id ?? (name === MIXED_CATEGORY || name === "mixed" ? "mixed" : "unknown");
+}
+
 export function subjectIcon(name: string) {
-  const id = findCategory(name)?.id ?? (name === MIXED_CATEGORY || name === "mixed" ? "mixed" : "unknown");
+  const id = subjectId(name);
   return <img className="subject-icon" src={artwork(id) ?? artwork("unknown")}
     width={64} height={64} alt="" aria-hidden="true" draggable={false} />;
 }

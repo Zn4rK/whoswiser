@@ -1,7 +1,8 @@
 import { useState } from "react";
-import { MIXED_CATEGORY, type RoomView, type RoomVote } from "@whoswiser/shared";
+import { MIXED_CATEGORY, TOPIC_INTRO_MS, type RoomView, type RoomVote } from "@whoswiser/shared";
 import { checkIcon, crossIcon } from "../ui/dom";
 import { subjectIcon } from "../ui/subjects";
+import { SubjectModel } from "./subject-model";
 
 type Voting = NonNullable<RoomView["voting"]>;
 
@@ -28,6 +29,7 @@ export function Ballot({ voting, submit, close }: {
   voting: Voting; submit: (vote: RoomVote) => void; close: () => void;
 }) {
   const [selected, setSelected] = useState(() => new Set<string>(voting.mine?.categories));
+  const [preview, setPreview] = useState<{ name: string; endsAt: number }>();
   // A number is a preset, a string is a draft in the custom field.
   const [count, setCount] = useState<number | string>(() => {
     const saved = voting.mine?.count;
@@ -42,6 +44,7 @@ export function Ballot({ voting, submit, close }: {
       if (name === MIXED_CATEGORY) next.clear();
       else next.delete(MIXED_CATEGORY);
       next.add(name);
+      setPreview({ name, endsAt: performance.now() + TOPIC_INTRO_MS });
     }
     setSelected(next);
   }
@@ -72,7 +75,8 @@ export function Ballot({ voting, submit, close }: {
       <div className="sofa-categories">{names.map(name =>
         <button type="button" key={name} onClick={() => toggle(name)} aria-label={name}
           aria-pressed={selected.has(name)} disabled={!selected.has(name) && selected.size === 3 && name !== MIXED_CATEGORY}>
-          {subjectIcon(name)}{name}
+          {selected.has(name) && preview?.name === name
+            ? <SubjectModel category={name} endsAt={preview.endsAt}/> : subjectIcon(name)}{name}
           <span className="sofa-check" aria-hidden="true">{checkIcon}</span>
         </button>)}</div>
     </div>

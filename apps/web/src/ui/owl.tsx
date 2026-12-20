@@ -7,41 +7,46 @@ export const DisplayVisible = createContext(true);
 
 type Rig = NonNullable<Awaited<ReturnType<typeof makeRig>>>;
 
-// One mesh per visible canvas. Standby, context loss and reduced motion all
-// restore the poster. A later mount can reuse the same downloaded geometry.
-function useRig(model: Model) {
-  const canvas = useRef<HTMLCanvasElement>(null);
+export function useMotionAllowed() {
   const display = useContext(DisplayVisible);
-  const [onScreen, setOnScreen] = useState(false);
-  const [rig, setRig] = useState<Rig>();
-
+  const [active, setActive] = useState(false);
   useEffect(() => {
-    if (typeof IntersectionObserver === "undefined") return;
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
-    let inView = false;
-    const hide = () => setOnScreen(false);
-    function sync() {
-      setOnScreen(inView && !document.hidden && !reduced.matches);
-    }
-    const observer = new IntersectionObserver(entries => {
-      inView = !!entries[entries.length - 1]?.isIntersecting;
-      sync();
-    });
-    observer.observe(canvas.current!.parentElement!);
+    const hide = () => setActive(false);
+    const sync = () => setActive(!document.hidden && !reduced.matches);
+    sync();
     reduced.addEventListener?.("change", sync);
     document.addEventListener("visibilitychange", sync);
     window.addEventListener("pagehide", hide);
     window.addEventListener("pageshow", sync);
     return () => {
-      observer.disconnect();
       reduced.removeEventListener?.("change", sync);
       document.removeEventListener("visibilitychange", sync);
       window.removeEventListener("pagehide", hide);
       window.removeEventListener("pageshow", sync);
     };
   }, []);
+  return display && active;
+}
 
-  const visible = display && onScreen;
+// One mesh per visible canvas. Standby, context loss and reduced motion all
+// restore the poster. A later mount can reuse the same downloaded geometry.
+function useRig(model: Model) {
+  const canvas = useRef<HTMLCanvasElement>(null);
+  const allowed = useMotionAllowed();
+  const [onScreen, setOnScreen] = useState(false);
+  const [rig, setRig] = useState<Rig>();
+
+  useEffect(() => {
+    if (typeof IntersectionObserver === "undefined") return;
+    const observer = new IntersectionObserver(entries => {
+      setOnScreen(!!entries[entries.length - 1]?.isIntersecting);
+    });
+    observer.observe(canvas.current!.parentElement!);
+    return () => observer.disconnect();
+  }, []);
+
+  const visible = allowed && onScreen;
   useEffect(() => {
     const target = canvas.current;
     if (!target || !visible) return;

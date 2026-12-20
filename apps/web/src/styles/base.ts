@@ -73,6 +73,7 @@ export const base = defineGlobalStyles({
     fontVariantNumeric: "tabular-nums", overflowWrap: "anywhere",
   },
   ".feature-heading .mode-art": { position: "relative", aspectRatio: "1", pointerEvents: "none" },
+  ".feature-heading > .piece": { width: "90%", justifySelf: "center", pointerEvents: "none" },
   ".mode-art .scene": { position: "absolute", inset: "0", width: "100%", height: "100%" },
   ".mode-art > .piece": { position: "absolute", width: "82%", top: "7%", left: "9%" },
   ".mode-sofa .mode-art > .piece": { width: "76%", top: "19%", left: "12%" },

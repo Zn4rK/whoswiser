@@ -5,7 +5,7 @@ import { wordmark } from "../ui/brand";
 import { FeatureHeading } from "../ui/playroom";
 import { Owl, Piece } from "../ui/owl";
 import { arrowOutIcon, checkIcon, crossIcon, lockIcon, bulbIcon, svg } from "../ui/dom";
-import { subjectIcon } from "../ui/subjects";
+import { SubjectModel } from "./subject-model";
 import { VoteSummary } from "./ballot";
 import { playTopicIntro, questionPhase, remainingTime } from "./topic-motion";
 import { playerVerdict, playPoint } from "./feedback";
@@ -13,13 +13,14 @@ import couch from "../../../../brand/play-sofa.webp";
 import trophy from "../../../../brand/play-trophy.webp";
 
 const Title = () => <h1 className="sofa-title">{wordmark()}<small>Soffquiz</small></h1>;
-export const Intro = ({ children, tv, code, lobby }: {
-  children: ReactNode; tv?: boolean; code?: string; lobby?: boolean;
+export const Intro = ({ children, tv, code, lobby, ticket }: {
+  children: ReactNode; tv?: boolean; code?: string; lobby?: boolean; ticket?: boolean;
 }) =>
   <section className={lobby ? "sofa-intro sofa-welcome" : "sofa-intro"}>
     {tv ? <><Owl/><Title/></> : <>
       {wordmark()}
-      <FeatureHeading mode="sofa" title="Soffquiz" detail={code ? "Rum " + code : undefined}/>
+      <FeatureHeading mode="sofa" title="Soffquiz" detail={code ? "Rum " + code : undefined}
+        symbol={lobby ? "friends" : ticket ? "code" : undefined}/>
     </>}
     <div className="sofa-card">{children}</div>
   </section>;
@@ -273,14 +274,15 @@ function QuestionCount({ index, total }: { index: number; total: number }) {
   </div>;
 }
 
-function TopicHeading({ category, topic }: { category: string; topic: string }) {
+function TopicHeading({ category, topic, opens }: { category: string; topic: string; opens: number }) {
+  const icon = <SubjectModel category={category} endsAt={opens}/>;
   const repeated = category === topic;
   return <div className="sofa-heading">
-    {!repeated && <strong className="sofa-label">{subjectIcon(category)}
+    {!repeated && <strong className="sofa-label">{icon}
       <span className="sofa-category">{category}</span>
     </strong>}
     <div className={repeated ? "sofa-topic sofa-category" : "sofa-topic"} role="heading" aria-level={2} aria-label={topic}>
-      {repeated && subjectIcon(category)}
+      {repeated && icon}
       {topic.trim().split(/\s+/).map((word, i) =>
         <Fragment key={i}>{i > 0 && " "}<span>{word}</span></Fragment>)}
     </div>
@@ -357,7 +359,7 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer, run =
             : <Clock deadline={deadline} duration={q.timeLimitMs} onTick={onTick} waiting={!locked} />}
         </div>
       </header>
-      <TopicHeading category={q.category} topic={q.topic} />
+      <TopicHeading category={q.category} topic={q.topic} opens={start} />
       <h1 aria-hidden={intro}>{q.question}</h1>
     </div>
     <div className="sofa-options" aria-hidden={intro}>

@@ -3,6 +3,8 @@ import { CATEGORIES, LEGACY_CATEGORIES, MIXED_CATEGORY } from "@whoswiser/shared
 import { subjectIcon } from "../src/ui/subjects";
 import config from "../panda.config";
 
+declare const __TOPIC_PACK__: { url: string; ranges: Record<string, [number, number]> };
+
 it("keeps landing and room animations under the same motion preference", () => {
   const animations = config.globalCss?.["@media (prefers-reduced-motion: no-preference)"];
   expect(animations).toMatchObject({
@@ -16,6 +18,21 @@ it("keeps landing and room animations under the same motion preference", () => {
 const source = (name: string): string => subjectIcon(name).props.src;
 
 describe("category icons", () => {
+  it("includes each topic exactly once in one versioned model pack", () => {
+    const ids = [...CATEGORIES.map(({ id }) => id), "mixed", "unknown"].sort();
+    const { url, ranges } = __TOPIC_PACK__;
+    expect(url).toMatch(/^\/assets\/topics-[a-f0-9]{12}\.bin$/);
+    expect(Object.keys(ranges).sort()).toEqual(ids);
+    let offset = 0;
+    for (const id of ids) {
+      const [start, end] = ranges[id]!;
+      expect(start).toBe(offset);
+      expect(end).toBeGreaterThan(start + 32);
+      expect(end % 4).toBe(0);
+      offset = end;
+    }
+  });
+
   it("bundles a distinct 64-unit SVG for every category, mixed and unknown", () => {
     const ids = [...CATEGORIES.map(({ id }) => id), "mixed", "unknown"];
     const images = ids.map(id => {

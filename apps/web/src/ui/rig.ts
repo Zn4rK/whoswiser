@@ -2,10 +2,12 @@ import owl from "../../../../brand/owl.bin?url";
 import sofa from "../../../../brand/sofa.bin?url";
 import duel from "../../../../brand/duel.bin?url";
 import trophy from "../../../../brand/trophy.bin?url";
+import code from "../../../../brand/code.bin?url";
+import friends from "../../../../brand/friends.bin?url";
 import vertex from "../../../../brand/owl.vert?raw";
 import fragment from "../../../../brand/owl.frag?raw";
 
-const models = { owl, sofa, duel, trophy };
+const models = { owl, sofa, duel, trophy, code, friends };
 export type Model = keyof typeof models;
 const poses = ["wave", "spin", "peek", "sleep", "cheer", "shy", "worry"] as const;
 export type Pose = typeof poses[number];
@@ -13,7 +15,7 @@ const loaded: Partial<Record<Model, Promise<Mesh>>> = {};
 
 // OWL1 stores an indexed mesh and world transforms, shared with Metal and Android.
 // The owl has seven gestures. Each game piece has one, with a smaller joint palette.
-export function readMesh(model: Model, data: ArrayBuffer) {
+export function readMesh(model: Model | "topic", data: ArrayBuffer) {
   if (data.byteLength < 32) throw new Error("Missing mesh header");
   const [magic, verts, count, , end, joints, samples, length] = new Uint32Array(data, 0, 8);
   const clips = model === "owl" ? poses.length : 1;
@@ -46,11 +48,23 @@ function geometry(model: Model) {
   }).catch(error => { delete loaded[model]; throw error; });
 }
 
+export function context(canvas: Pick<HTMLCanvasElement, "getContext">) {
+  try {
+    return canvas.getContext("webgl", { alpha: true, antialias: true, preserveDrawingBuffer: true });
+  } catch { return null; }
+}
+
 export async function makeRig(model: Model, canvas: Pick<HTMLCanvasElement, "getContext">, live: () => boolean) {
-  const gl = canvas.getContext("webgl", { alpha: true, antialias: true, preserveDrawingBuffer: true });
+  const gl = context(canvas);
   if (!gl) return;
   const mesh = await geometry(model);
   if (!live() || gl.isContextLost()) return;
+  const renderer = makeRenderer(gl);
+  if (renderer) return { draw: renderer.bind(mesh), release: renderer.release };
+}
+
+/** Reuse the same program, vertex layout and buffers across topic changes on Cast. */
+export function makeRenderer(gl: WebGLRenderingContext) {
   const program = gl.createProgram();
   if (!program) return;
   for (const [type, code] of [[gl.VERTEX_SHADER, vertex], [gl.FRAGMENT_SHADER, fragment]] as const) {
@@ -74,26 +88,26 @@ export async function makeRig(model: Model, canvas: Pick<HTMLCanvasElement, "get
   if (!buffer || !indices || !uniform) { release(); return; }
   gl.useProgram(program);
   gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
-  gl.bufferData(gl.ARRAY_BUFFER, mesh.vertices, gl.STATIC_DRAW);
   gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, indices);
-  gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, mesh.indices, gl.STATIC_DRAW);
   for (const [i, name] of ["point", "direction", "pigment"].entries()) {
     const location = gl.getAttribLocation(program, name);
     gl.enableVertexAttribArray(location);
     gl.vertexAttribPointer(location, 4, gl.FLOAT, false, 48, i * 16);
   }
   gl.enable(gl.DEPTH_TEST);
-  const matrices = new Float32Array(mesh.stride);
-  return {
-    draw(progress: number, pose?: Pose) {
+  function bind(mesh: Mesh) {
+    gl.bufferData(gl.ARRAY_BUFFER, mesh.vertices, gl.STATIC_DRAW);
+    gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, mesh.indices, gl.STATIC_DRAW);
+    const matrices = new Float32Array(mesh.stride);
+    return (progress: number, pose?: Pose) => {
       mesh.sample(matrices, progress, pose);
       gl.viewport(0, 0, gl.drawingBufferWidth, gl.drawingBufferHeight);
       gl.uniformMatrix4fv(uniform, false, matrices);
       gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
       gl.drawElements(gl.TRIANGLES, mesh.indices.length, gl.UNSIGNED_SHORT, 0);
-    },
-    release,
-  };
+    };
+  }
+  return { bind, release };
 }
 
 // Each gesture leaves its final pose on the GPU. No frame callbacks run

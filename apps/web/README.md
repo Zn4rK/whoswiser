@@ -56,8 +56,9 @@ modules on each edge. Leave another control inset above and below it for text.
 
 ## Motion
 
-The [WebGL renderer](src/ui/rig.ts) shares the owl, sofa, gloves and trophy
-meshes with both native apps. The first visible instance of each model loads
+The [WebGL renderer](src/ui/rig.ts) shares the owl, sofa, gloves, trophy,
+ticket and friends meshes with both native apps. A ticket appears on the code
+entry form and friends greet guests in the lobby. Each piece loads
 its geometry once. Each canvas retains the last pose while resting. Leaving the
 viewport, hiding the page or putting Cast on standby stops playback. Reduced
 motion and receivers without WebGL use the static posters and skip model downloads.
@@ -73,12 +74,23 @@ and libx264 installed.
 
 ## Category artwork
 
-The landing page, ballot, lobby and question header use `subjectIcon` from
-`src/ui/subjects.tsx`. Vite inlines the full-color SVGs from the shared
-[`Categories.xcassets`](../../brand/Categories.xcassets) catalog so changing
-questions on Cast requires no image requests. Each `<id>.imageset/<id>.svg`
+The landing page and ballot use `subjectIcon` from `src/ui/subjects.tsx`.
+Question headers start with the same inline SVG from the shared
+[`Categories.xcassets`](../../brand/Categories.xcassets) catalog.
+Each `<id>.imageset/<id>.svg`
 uses a 64 × 64 viewBox. Use the taxonomy ID for new artwork. The extra IDs
 `mixed` and `unknown` cover mixed quizzes and unrecognized labels.
+
+Vite packs [the category meshes](../../brand/topics) into one versioned gzip
+asset. The TV and joined guests load it once in the lobby and reuse it across
+questions and rematches. The landing page skips it. With reduced motion or
+without WebGL or `DecompressionStream`, the inline SVG stays in place.
+
+[The ballot and question header](src/room/subject-model.tsx) share one WebGL
+canvas and program. Only the guest’s latest selection moves in the ballot.
+In a question, a gesture runs during the 650 ms intro, then
+holds its last pose without drawing more frames. A late download or reconnect
+picks up at the current pose. The question and timer never wait for the model.
 
 Keep the category name beside the decorative image. Size the image with
 `--subject-size` on its container. The landing list uses 40 px, while in-game
@@ -112,5 +124,6 @@ test guests. See [the full guide](../../README.md) for native hosting and deploy
 - `node scripts/e2e-soffquiz.mjs` uses installed Chrome to test two guests, a TV
   and a Cast receiver against the local Worker. The host uses the native HTTP contract.
   It also checks rejected web hosting, public metadata, voting, scoring, rematches,
-  moderation, idle traffic and Cast shutdown. Test panel power saving and speaker
+  moderation, idle traffic, category animation, model reuse and Cast shutdown.
+  Test panel power saving and speaker
   volume on real hardware as well.
