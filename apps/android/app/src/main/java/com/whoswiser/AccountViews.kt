@@ -59,7 +59,16 @@ internal fun ProviderOptions(game: Game) {
             if (providers.google) LoginButton(game, "google")
             if (providers.apple) LoginButton(game, "apple")
         }
-        game.checkingProviders -> LinearProgressIndicator(Modifier.fillMaxWidth())
+        game.checkingProviders -> {
+            var slow by remember { mutableStateOf(false) }
+            LaunchedEffect(Unit) {
+                kotlinx.coroutines.delay(450)
+                slow = true
+            }
+            Box(Modifier.fillMaxWidth().heightIn(min = 20.dp), contentAlignment = Alignment.Center) {
+                if (slow) Copy("Kontrollerar inloggningssätt …", centered = true, size = 14)
+            }
+        }
         providers == null -> {
             Copy("Det gick inte att hämta inloggningssätten.", centered = true, size = 14)
             TextButton(onClick = { scope.launch { game.loadProviders() } }) { Text("Försök igen") }

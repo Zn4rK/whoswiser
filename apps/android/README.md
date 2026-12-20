@@ -42,6 +42,8 @@ I Soffquiz behåller värdvyn och skärmspeglingen frågans starttid när poäng
 
 Vid ett aktivt kategorival i Duell eller Mot alla skickar appen `open: true` och kan ta emot frågan i samma svar. Om frågan saknas hämtas den separat. Att öppna listan över dueller startar aldrig en fråga.
 
+**Mot alla** öppnar direkt med de 24 ämnen som finns i appen. Spelaren kan välja ett ämne eller Blandat medan antalet omgångar hämtas i bakgrunden. Om du har svarat på frågor i en pågående Blandat-omgång visar kortet hur långt du har kommit. Siffrorna har reserverad plats så att knapparna ligger kvar. Appen behåller den senaste översikten i minnet för den aktuella spelaren och rensar den vid byte av profil eller server. Vid anslutningsfel går det att uppdatera siffrorna med **Försök igen**. Ett sent svar kan bara uppdatera den vy som begärde det.
+
 ### Kategoriikoner
 
 De 24 ämnena, Blandat och reservsymbolen har egna färgillustrationer i `brand/Categories.xcassets`. `Topics.kt` väljer rätt Android-resurs för varje kategori i `questions/taxonomy.json`. Compose visar originalfärgerna med `Image` i listor, röstning och frågor. Ikonerna är dekorativa eftersom namnet står bredvid.

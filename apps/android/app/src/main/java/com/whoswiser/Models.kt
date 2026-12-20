@@ -45,7 +45,25 @@ import kotlinx.serialization.json.JsonPrimitive
 )
 @Serializable data class Report(val accepted: Boolean)
 @Serializable data class Shelf(val category: String? = null, val setsPlayed: Int, val setsTotal: Int)
-@Serializable data class Pool(val mixed: Shelf, val categories: List<Shelf>)
+@Serializable data class Pool(
+    val mixed: Shelf, val categories: List<Shelf>, val resumeMixed: Ticket? = null,
+) {
+    val mixedStatus get() = resumeMixed?.takeIf { it.answered > 0 }?.let {
+        "Fortsätt · ${it.answered} av ${it.questionCount} besvarade"
+    } ?: "${mixed.setsPlayed} av ${mixed.setsTotal} omgångar klara"
+}
+
+// Keep local rows in place as counts arrive. Additional server categories follow the bundled rows.
+internal class PoolChoices(private val overview: Pool?) {
+    val shelves = overview?.categories.orEmpty().associateBy { it.category }
+    val topics = (bundledTopics + shelves.keys.filterNotNull()).distinct()
+    fun available(category: String?): Boolean {
+        if (overview == null) return true
+        val shelf = if (category == null) overview.mixed else shelves[category] ?: return false
+        return shelf.setsPlayed < shelf.setsTotal
+    }
+}
+
 @Serializable data class Plan(val ticket: Ticket?, val question: Question? = null)
 @Serializable data class Ticket(val setId: String, val answered: Int, val number: Int, val questionCount: Int, val category: String?)
 @Serializable data class ResultRow(val question: String, val correctAnswer: String, val you: String, val correctShare: Double)

@@ -141,7 +141,7 @@ private fun Quiz(game: Game) {
                 }
                 Column(
                     Modifier.widthIn(max = if (hostQuestion) 940.dp else 540.dp).fillMaxSize()
-                        .then(entrance).verticalScroll(scroll)
+                        .then(entrance).then(if (page is Screen.Browse) Modifier else Modifier.verticalScroll(scroll))
                         .padding(horizontal = if (compactHost) Space.group else Space.screen,
                             vertical = if (compactHost) Space.tight else Space.panel),
                     horizontalAlignment = Alignment.CenterHorizontally,
@@ -162,7 +162,7 @@ private fun Quiz(game: Game) {
                         Screen.Join -> Join(game)
                         is Screen.Challenge -> Challenge(game, page.invite)
                         is Screen.Match -> Match(game, page.duel)
-                        is Screen.Browse -> Browse(game, page.pool)
+                        is Screen.Browse -> Browse(game, page)
                         is Screen.Ready -> Ready(game, page.ticket)
                         is Screen.Play -> Play(game, page)
                         is Screen.Result -> Results(game, page.result)
@@ -172,7 +172,6 @@ private fun Quiz(game: Game) {
                     Spacer(Modifier.height(Space.tight))
                 }
             }
-            if (game.busy) LinearProgressIndicator(Modifier.fillMaxWidth(), color = Grape)
             if (game.disconnected) {
                 Snackbar(Modifier.align(Alignment.BottomCenter).padding(Space.item)) { Text("Försöker återansluta …") }
             }

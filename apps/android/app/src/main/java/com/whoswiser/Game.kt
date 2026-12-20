@@ -18,7 +18,13 @@ sealed interface Screen {
     data object Join : Screen
     data class Challenge(val invite: Invite) : Screen
     data class Match(val duel: Duel) : Screen
-    data class Browse(val pool: Pool) : Screen
+    // Each visit has its own identity so a late reply cannot overwrite a later visit.
+    class Browse(initial: Pool?) : Screen {
+        var pool by mutableStateOf(initial)
+            internal set
+        var failed by mutableStateOf(false)
+            internal set
+    }
     data class Ready(val ticket: Ticket) : Screen
     data class Result(val result: PoolResult) : Screen
     data class PlayerProfile(val profile: Profile) : Screen
@@ -58,6 +64,7 @@ sealed interface Screen {
 
 class Game(app: Application) : AndroidViewModel(app) {
     private val api = Api(app)
+    private var cachedPool: Pool? = null
     val origin get() = api.origin
     var screen by mutableStateOf<Screen>(Screen.Welcome)
         private set
@@ -70,6 +77,8 @@ class Game(app: Application) : AndroidViewModel(app) {
     var advancing by mutableStateOf(false)
         private set
     var pendingCategory by mutableStateOf<String?>(null)
+        private set
+    var pendingHome by mutableStateOf<HomeAction?>(null)
         private set
     var error by mutableStateOf<String?>(null)
         private set
@@ -119,6 +128,7 @@ class Game(app: Application) : AndroidViewModel(app) {
     }
 
     private fun resetPlayer() {
+        cachedPool = null
         name = ""
         provider = null
         profileId = null
@@ -174,6 +184,7 @@ class Game(app: Application) : AndroidViewModel(app) {
     }
 
     private suspend fun enter(user: User, destination: AfterLogin = AfterLogin.Home) {
+        if (profileId != user.id) cachedPool = null
         profileId = user.id
         name = user.name
         provider = user.provider
@@ -192,9 +203,10 @@ class Game(app: Application) : AndroidViewModel(app) {
 
     fun clearError() { error = null }
 
-    private fun perform(action: suspend () -> Unit) {
+    private fun perform(homeAction: HomeAction? = null, action: suspend () -> Unit) {
         if (busy) return
         busy = true
+        pendingHome = homeAction
         clearError()
         viewModelScope.launch {
             try {
@@ -216,6 +228,7 @@ class Game(app: Application) : AndroidViewModel(app) {
                 error = "Servern skickade ett okänt svar."
             } finally {
                 pendingCategory = null
+                pendingHome = null
                 busy = false
             }
         }
@@ -357,7 +370,7 @@ class Game(app: Application) : AndroidViewModel(app) {
         }
     }
 
-    fun profile() = perform { show(Screen.PlayerProfile(api.call("profile"))) }
+    fun profile() = perform(HomeAction.Profile) { show(Screen.PlayerProfile(api.call("profile"))) }
     private fun canDuel(destination: AfterLogin): Boolean {
         if (guest) show(Screen.Account(destination))
         return !guest
@@ -373,7 +386,7 @@ class Game(app: Application) : AndroidViewModel(app) {
     fun accept(code: String) = perform {
         if (canDuel(AfterLogin.JoinDuel)) show(Screen.Match(api.call("invites/$code/join", emptyBody)))
     }
-    fun create() = perform {
+    fun create() = perform(HomeAction.Duel) {
         if (canDuel(AfterLogin.CreateDuel)) show(Screen.Match(api.call("duels", emptyBody)))
     }
     fun match(id: String) = perform {
@@ -399,7 +412,32 @@ class Game(app: Application) : AndroidViewModel(app) {
         }
     }
 
-    fun browse() = perform { show(Screen.Browse(api.call("pool"))) }
+    fun browse() {
+        if (!busy) show(Screen.Browse(cachedPool))
+    }
+
+    suspend fun refreshPool(page: Screen.Browse) {
+        if (screen !== page) return
+        val result = try {
+            api.call<Pool>("pool")
+        } catch (e: ApiError) {
+            if (e.code == "unauthorized" && screen === page && !busy) {
+                perform { throw e }
+                return
+            }
+            null
+        } catch (_: IOException) {
+            null
+        } catch (_: SerializationException) {
+            null
+        }
+        if (screen !== page) return
+        if (result != null) {
+            cachedPool = result
+            page.pool = result
+        }
+        page.failed = result == null
+    }
     fun plan(category: String?) = perform {
         pendingCategory = category ?: MIXED
         val plan = api.call<Plan>("pool/next", openRequest(category))
@@ -538,7 +576,7 @@ class Game(app: Application) : AndroidViewModel(app) {
         }
     }
 
-    fun sofa(fresh: Boolean = false) = perform {
+    fun sofa(fresh: Boolean = false) = perform(HomeAction.Sofa) {
         val last = api.room
         if (!fresh && last != null) {
             try {

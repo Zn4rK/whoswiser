@@ -3,7 +3,10 @@ package com.whoswiser
 import android.net.Uri
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowForward
 import androidx.compose.material.icons.rounded.Check
@@ -14,6 +17,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import java.text.DateFormat
 import java.util.Date
@@ -58,13 +62,12 @@ fun Match(game: Game, duel: Duel) {
         "pick" -> {
             Title("Välj kategori", 25, modifier = Modifier.fillMaxWidth())
             duel.categoryChoices.forEachIndexed { index, category ->
-                Tile(Modifier.arrive(index * 24), palette[index % palette.size],
+                Tile(Modifier.arrive(index * 24), if (game.pendingCategory == category) Lilac else palette[index % palette.size],
                     action = { game.pick(duel.id, category) }, radius = ShapeSize.action, padding = Space.group) {
                     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
                         TopicIcon(category, 42)
                         Title(category, 19, modifier = Modifier.weight(1f))
-                        if (game.pendingCategory == category) LoadingMark()
-                        else Icon(Icons.AutoMirrored.Rounded.ArrowForward, null, tint = Ink)
+                        Icon(Icons.AutoMirrored.Rounded.ArrowForward, null, tint = Ink)
                     }
                 }
             }
@@ -73,7 +76,9 @@ fun Match(game: Game, duel: Duel) {
             val current = duel.rounds[duel.round]
             TopicLabel(current.category, size = 21)
             val index = current.questions.count { it.you != null } + 1
-            CTA("Spela fråga $index av ${current.questions.size}") { game.reveal("duels/${duel.id}", duel.other) }
+            CTA(if (game.busy) "Öppnar …" else "Spela fråga $index av ${current.questions.size}", enabled = !game.busy) {
+                game.reveal("duels/${duel.id}", duel.other)
+            }
         }
         "wait" -> {
             SkyOwl(110.dp)
@@ -132,32 +137,56 @@ private fun Marks(values: List<String?>) {
 }
 
 @Composable
-fun Browse(game: Game, pool: Pool) {
+fun Browse(game: Game, page: Screen.Browse) {
+    LaunchedEffect(page) { game.refreshPool(page) }
+    val pool = page.pool
+    val choices = remember(pool) { PoolChoices(pool) }
     Header("Mot alla", game::home)
-    Tile(color = Apricot, action = { game.plan(null) }) {
-        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.group)) {
-            TopicIcon(MIXED, 48)
-            Column(Modifier.weight(1f)) {
-                Title(MIXED, 25)
-                Copy("10 frågor från olika kategorier", Ink)
-                Copy("${pool.mixed.setsPlayed} av ${pool.mixed.setsTotal} omgångar klara", Ink, size = 14)
-            }
-            if (game.pendingCategory == MIXED) LoadingMark()
-        }
-    }
-    Title("Eller välj ett ämne", 22, modifier = Modifier.fillMaxWidth())
-    Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(Space.item)) {
-        pool.categories.forEach { shelf ->
-            Tile(action = { game.plan(shelf.category) }, enabled = shelf.setsTotal > shelf.setsPlayed,
-                padding = Space.group, radius = ShapeSize.action) {
-                Row(horizontalArrangement = Arrangement.spacedBy(Space.item), verticalAlignment = Alignment.CenterVertically) {
-                    val category = shelf.category ?: MIXED
-                    TopicIcon(category)
-                    Title(category, 17, modifier = Modifier.weight(1f))
-                    if (game.pendingCategory == category) LoadingMark()
-                    else Copy("${shelf.setsPlayed} / ${shelf.setsTotal}", size = 14)
+    Column(Modifier.fillMaxSize()) {
+        LazyColumn(Modifier.weight(1f).fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(Space.item),
+            contentPadding = PaddingValues(bottom = if (page.failed) Space.item else Space.section)) {
+            item {
+                Tile(color = if (game.pendingCategory == MIXED) Sun else Apricot,
+                    enabled = choices.available(null), action = { game.plan(null) }) {
+                    Row(verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(Space.group)) {
+                        TopicIcon(MIXED, 48)
+                        Column(Modifier.weight(1f)) {
+                            Title(MIXED, 25)
+                            Copy("10 frågor från olika kategorier", Ink)
+                            Box(Modifier.fillMaxWidth().height(22.dp)) {
+                                pool?.let {
+                                    FitText(it.mixedStatus, Modifier.fillMaxSize(), 14, Ink, TextAlign.Start)
+                                }
+                            }
+                        }
+                    }
                 }
             }
+            item { Title("Eller välj ett ämne", 22, modifier = Modifier.padding(vertical = Space.item)) }
+            items(choices.topics, key = { it }) { category ->
+                Tile(action = { game.plan(category) }, enabled = choices.available(category),
+                    color = if (game.pendingCategory == category) Lilac else Color.White,
+                    padding = Space.group, radius = ShapeSize.action) {
+                    Row(horizontalArrangement = Arrangement.spacedBy(Space.item), verticalAlignment = Alignment.CenterVertically) {
+                        TopicIcon(category)
+                        Title(category, 17, modifier = Modifier.weight(1f))
+                        // A fixed slot avoids a label reflow or shifted tap targets on the first fetch.
+                        Box(Modifier.size(60.dp, 32.dp), contentAlignment = Alignment.CenterEnd) {
+                            val shelf = choices.shelves[category]
+                            if (shelf != null) FitText("${shelf.setsPlayed} / ${shelf.setsTotal}",
+                                Modifier.fillMaxSize(), 14, Muted, TextAlign.End)
+                            else if (pool == null) Icon(Icons.AutoMirrored.Rounded.ArrowForward, null, tint = Grape)
+                        }
+                    }
+                }
+            }
+        }
+        if (page.failed) Snackbar(
+            shape = RoundedCornerShape(ShapeSize.action.dp), containerColor = Lilac, contentColor = Ink,
+            action = { TextButton(onClick = game::browse) { Text("Försök igen", color = Grape) } },
+        ) {
+            Copy("Kunde inte uppdatera omgångarna.", Ink, size = 14)
         }
     }
 }
@@ -173,7 +202,9 @@ fun Ready(game: Game, ticket: Ticket) {
         Bar(ticket.answered.toFloat() / ticket.questionCount)
         Copy("${ticket.answered} av ${ticket.questionCount} besvarade")
     }
-    CTA(if (ticket.answered > 0) "Fortsätt" else "Starta") { game.reveal("pool/sets/${Uri.encode(ticket.setId)}") }
+    CTA(if (game.busy) "Öppnar …" else if (ticket.answered > 0) "Fortsätt" else "Starta", enabled = !game.busy) {
+        game.reveal("pool/sets/${Uri.encode(ticket.setId)}")
+    }
 }
 
 @Composable
@@ -185,7 +216,7 @@ fun Results(game: Game, result: PoolResult) {
         Copy("Plats ${result.rank} av ${result.players}  ·  ${seconds(result.timeMs)}", Ink, true, modifier = Modifier.fillMaxWidth())
         result.percentile?.let { Copy("Du slog ${it.roundToInt()} % av motståndarna.", Ink, true, modifier = Modifier.fillMaxWidth()) }
     }
-    CTA("Spela igen") { game.plan(result.category) }
+    CTA(if (game.busy) "Öppnar …" else "Spela igen", enabled = !game.busy) { game.plan(result.category) }
     if (result.players > 1) Tile {
         Title("Så gick det för alla", 20)
         val max = result.distribution.maxOrNull()?.coerceAtLeast(1) ?: 1

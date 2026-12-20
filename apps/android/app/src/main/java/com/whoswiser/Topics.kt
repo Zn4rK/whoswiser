@@ -10,35 +10,46 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
 
-// The shared artwork lives in brand/Categories.xcassets. Keep the older category aliases readable.
+// The same bundled names drive instant category selection and the shared illustrations.
+private val topicDrawables = mapOf(
+    "Geografi" to R.drawable.topic_geografi,
+    "Flaggor och huvudstäder" to R.drawable.topic_flaggor_och_huvudstader,
+    "Historia" to R.drawable.topic_historia,
+    "Kungligheter och makthavare" to R.drawable.topic_kungligheter_och_makthavare,
+    "Vetenskap" to R.drawable.topic_vetenskap,
+    "Rymden" to R.drawable.topic_rymden,
+    "Teknik och uppfinningar" to R.drawable.topic_teknik_och_uppfinningar,
+    "Kropp och knopp" to R.drawable.topic_kropp_och_knopp,
+    "Djur" to R.drawable.topic_djur,
+    "Natur och väder" to R.drawable.topic_natur_och_vader,
+    "Språk och ord" to R.drawable.topic_sprak_och_ord,
+    "Litteratur" to R.drawable.topic_litteratur,
+    "Barn och unga" to R.drawable.topic_barn_och_unga,
+    "Konst och design" to R.drawable.topic_konst_och_design,
+    "Mytologi och legender" to R.drawable.topic_mytologi_och_legender,
+    "Musik" to R.drawable.topic_musik,
+    "Film" to R.drawable.topic_film,
+    "Tv-serier" to R.drawable.topic_tv_serier,
+    "Sport" to R.drawable.topic_sport,
+    "Spel" to R.drawable.topic_spel,
+    "Mat och dryck" to R.drawable.topic_mat_och_dryck,
+    "Företag och varumärken" to R.drawable.topic_foretag_och_varumarken,
+    "Vardag och traditioner" to R.drawable.topic_vardag_och_traditioner,
+    "Fordon och resor" to R.drawable.topic_fordon_och_resor,
+)
+
+internal val bundledTopics = topicDrawables.keys.sortedWith(java.text.Collator.getInstance(swedish))
+
 @DrawableRes
 internal fun topicIcon(category: String): Int = when (category) {
-    "Geografi" -> R.drawable.topic_geografi
-    "Flaggor och huvudstäder" -> R.drawable.topic_flaggor_och_huvudstader
-    "Historia" -> R.drawable.topic_historia
-    "Kungligheter och makthavare" -> R.drawable.topic_kungligheter_och_makthavare
-    "Vetenskap" -> R.drawable.topic_vetenskap
-    "Rymden" -> R.drawable.topic_rymden
-    "Teknik och uppfinningar" -> R.drawable.topic_teknik_och_uppfinningar
-    "Kropp och knopp" -> R.drawable.topic_kropp_och_knopp
-    "Djur", "Djur och natur" -> R.drawable.topic_djur
-    "Natur och väder" -> R.drawable.topic_natur_och_vader
-    "Språk och ord", "Språk" -> R.drawable.topic_sprak_och_ord
-    "Litteratur" -> R.drawable.topic_litteratur
-    "Barn och unga" -> R.drawable.topic_barn_och_unga
-    "Konst och design", "Konst och kultur" -> R.drawable.topic_konst_och_design
-    "Mytologi och legender" -> R.drawable.topic_mytologi_och_legender
-    "Musik" -> R.drawable.topic_musik
-    "Film", "Film och tv", "Film & TV" -> R.drawable.topic_film
-    "Tv-serier" -> R.drawable.topic_tv_serier
-    "Sport", "Sport och spel" -> R.drawable.topic_sport
-    "Spel" -> R.drawable.topic_spel
-    "Mat och dryck" -> R.drawable.topic_mat_och_dryck
-    "Företag och varumärken" -> R.drawable.topic_foretag_och_varumarken
-    "Vardag och traditioner", "Samhälle" -> R.drawable.topic_vardag_och_traditioner
-    "Fordon och resor" -> R.drawable.topic_fordon_och_resor
+    "Djur och natur" -> R.drawable.topic_djur
+    "Språk" -> R.drawable.topic_sprak_och_ord
+    "Konst och kultur" -> R.drawable.topic_konst_och_design
+    "Film och tv", "Film & TV" -> R.drawable.topic_film
+    "Sport och spel" -> R.drawable.topic_sport
+    "Samhälle" -> R.drawable.topic_vardag_och_traditioner
     MIXED -> R.drawable.topic_die
-    else -> R.drawable.topic_sparkle
+    else -> topicDrawables[category] ?: R.drawable.topic_sparkle
 }
 
 @Composable

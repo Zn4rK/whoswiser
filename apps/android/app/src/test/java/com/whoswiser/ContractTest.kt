@@ -5,6 +5,17 @@ import org.junit.Assert.*
 import org.junit.Test
 
 class ContractTest {
+    @Test fun mixedProgressReusesTheCountSlotOnlyAfterAnAnswer() {
+        val legacy = wire.decodeFromString<Pool>("""{"mixed":{"setsPlayed":2,"setsTotal":40},"categories":[]}""")
+        val current = wire.decodeFromString<Pool>("""
+            {"mixed":{"setsPlayed":2,"setsTotal":40},"categories":[],
+             "resumeMixed":{"setId":"set","answered":3,"number":3,"questionCount":10,"category":null}}
+        """.trimIndent())
+        assertEquals("2 av 40 omgångar klara", legacy.mixedStatus)
+        assertEquals("Fortsätt · 3 av 10 besvarade", current.mixedStatus)
+        assertEquals(legacy.mixedStatus, current.copy(resumeMixed = current.resumeMixed?.copy(answered = 0)).mixedStatus)
+    }
+
     @Test fun categoryActionsCanReceiveTheQuestionInTheFirstReplyOrUseTheOlderFlow() {
         assertEquals(wire.parseToJsonElement("""{"open":true}"""), openRequest(null))
         assertEquals(wire.parseToJsonElement("""{"open":true,"category":"Film"}"""), openRequest("Film"))

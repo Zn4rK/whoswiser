@@ -160,11 +160,6 @@ fun Tile(
 }
 
 @Composable
-internal fun LoadingMark() {
-    CircularProgressIndicator(Modifier.size(22.dp), color = Ink, strokeWidth = 2.dp)
-}
-
-@Composable
 fun CTA(label: String, color: Color = Grape, enabled: Boolean = true, action: () -> Unit) {
     val textColor = if (color == Grape || color == Ink) Color.White else Ink
     Tile(color = color, action = action, enabled = enabled, radius = ShapeSize.action, padding = Space.group) {

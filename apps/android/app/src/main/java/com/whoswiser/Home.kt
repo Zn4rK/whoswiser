@@ -48,7 +48,7 @@ fun Welcome(game: Game) {
             when {
                 game.retryLogin -> RetryLogin(game)
                 !game.sessionReady || game.hasSession -> {
-                    if (game.busy) CircularProgressIndicator()
+                    if (game.busy) Title("Välkommen!", 25, centered = true)
                     else {
                         Title("Välkommen tillbaka!", 25, centered = true)
                         CTA("Anslut igen", Sun) { game.resumeSession() }
@@ -126,11 +126,14 @@ fun ServerSettings(game: Game) {
     )
 }
 
+enum class HomeAction { Profile, Duel, Sofa }
+
 @Composable
 fun Home(game: Game) {
     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
         Wordmark(Modifier.weight(1f).padding(end = Space.item))
-        Row(Modifier.surfaceFace(Color.White, CircleShape).clickable(onClick = game::profile)
+        Row(Modifier.surfaceFace(if (game.pendingHome == HomeAction.Profile) Lilac else Color.White, CircleShape)
+            .clickable(onClick = game::profile)
             .padding(start = Space.group, end = Space.micro, top = Space.micro, bottom = Space.micro),
             horizontalArrangement = Arrangement.spacedBy(Space.tight), verticalAlignment = Alignment.CenterVertically) {
             Title("Profil", 15)
@@ -151,20 +154,26 @@ fun Home(game: Game) {
         }
     }
     Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(Space.group)) {
-        Tile(Modifier.arrive(20), Sun, game::create, padding = Space.item) {
+        Tile(Modifier.arrive(20), if (game.pendingHome == HomeAction.Duel) Apricot else Sun, game::create, padding = Space.item) {
             Row(Modifier.fillMaxWidth().padding(horizontal = Space.tight), verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(Space.item)) {
                 GameArt(R.drawable.duel, 56, Modifier.rotate(-5f))
                 Column(Modifier.weight(1f)) {
                     Title("Ny duell", 22)
-                    Copy(if (game.guest) "Kräver konto" else "Spela mot en vän", Ink, size = 14)
+                    Copy(when {
+                        game.guest -> "Kräver konto"
+                        game.pendingHome == HomeAction.Duel -> "Skapar duell …"
+                        else -> "Spela mot en vän"
+                    }, Ink, size = 14)
                 }
                 DuelAction(game.guest)
             }
         }
         Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(Space.group)) {
             ModeTile(R.drawable.trophy, "Mot alla", "10 frågor", Apricot, 38, game::browse)
-            ModeTile(R.drawable.sofa, "Soffquiz", "Spela på tv", Lagoon, 55) { game.sofa() }
+            val opening = game.pendingHome == HomeAction.Sofa
+            ModeTile(R.drawable.sofa, "Soffquiz", if (opening) "Öppnar …" else "Spela på tv",
+                if (opening) Mint else Lagoon, 55) { game.sofa() }
         }
         Tile(Modifier.arrive(65), action = game::join, radius = ShapeSize.action, padding = Space.group) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
@@ -250,7 +259,7 @@ fun Join(game: Game) {
         label = { Text("Duellkod") },
         keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Characters, imeAction = ImeAction.Done),
         keyboardActions = KeyboardActions { if (code.length == 5) game.lookup(code) })
-    CTA("Hitta duell", enabled = code.length == 5) { game.lookup(code) }
+    CTA(if (game.busy) "Söker …" else "Hitta duell", enabled = code.length == 5 && !game.busy) { game.lookup(code) }
 }
 
 @Composable
@@ -259,5 +268,7 @@ fun Challenge(game: Game, invite: Invite) {
     GameArt(R.drawable.duel, 144, Modifier.arrive())
     Title("${invite.hostName} utmanar dig!", centered = true)
     Copy(if (invite.joinable) "Sex ronder med tre frågor i varje. Flest rätt vinner!" else "Duellen är stängd.", centered = true)
-    CTA("Anta utmaningen", enabled = invite.joinable) { game.accept(invite.code) }
+    CTA(if (game.busy) "Ansluter …" else "Anta utmaningen", enabled = invite.joinable && !game.busy) {
+        game.accept(invite.code)
+    }
 }
