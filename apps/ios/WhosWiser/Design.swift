@@ -110,10 +110,18 @@ private struct FeatureBackground: View {
         let shape = RoundedRectangle(cornerRadius: radius, style: .continuous)
         LinearGradient(colors: colors, startPoint: .topLeading, endPoint: .bottomTrailing)
         .overlay {
-            Rays(source: source).fill(LinearGradient(
-                colors: [.white.opacity(0), .white.opacity(color == .lavender ? 0.13 : 0.20)],
-                startPoint: UnitPoint(x: source.x < 0.5 ? 0.55 : (color == .butter ? 0.45 : 0.18), y: 0.5),
-                endPoint: UnitPoint(x: source.x, y: 0.5)))
+            if color != .butter {
+                GeometryReader { geo in
+                    let light = RadialGradient(colors: [.white.opacity(0.24), .white.opacity(0)],
+                                               center: source, startRadius: 0,
+                                               endRadius: max(geo.size.width, geo.size.height) * 0.73)
+                    if color == .apricot {
+                        Rays(source: source).fill(light)
+                    } else {
+                        light
+                    }
+                }
+            }
         }
         .clipShape(shape)
         .overlay(shape.strokeBorder(.white.opacity(0.45), lineWidth: 1.5))
@@ -341,6 +349,8 @@ struct AnswerKey: View {
     var mark: Mark? = nil
     var pending = false
     var size: CGFloat = 34
+    var celebrate = false
+    @Environment(\.accessibilityReduceMotion) private var reduced
 
     var body: some View {
         ZStack {
@@ -358,6 +368,37 @@ struct AnswerKey: View {
         }
         .font(.gameLabel(size * 0.5)).frame(width: size, height: size)
         .modifier(AnswerMotion(mark: mark))
+        .overlay {
+            if celebrate && !reduced { AnswerGlints() }
+        }
+    }
+}
+
+/// Three flashes of the question counter's star, confined to the selected badge.
+private struct AnswerGlints: View {
+    @State private var fired = false
+
+    var body: some View {
+        KeyframeAnimator(initialValue: 0.0, trigger: fired) { progress in
+            Canvas { context, size in
+                let points = [CGPoint(x: -0.87, y: -0.50), CGPoint(x: -0.22, y: -0.98), CGPoint(x: 0.76, y: -0.65)]
+                for (i, point) in points.enumerated() {
+                    let t = (CGFloat(progress) - CGFloat(i) * 0.08) / 0.84
+                    guard t > 0, t < 1 else { continue }
+                    let distance = size.width * (0.67 - 0.3 * (1 - t) * (1 - t))
+                    let scale = sin(.pi * t) * (i == 1 ? 13 : 10) / 82
+                    var star = context
+                    star.translateBy(x: size.width / 2 + distance * point.x, y: size.height / 2 + distance * point.y)
+                    star.rotate(by: .degrees(32 * Double(t) - 16))
+                    star.scaleBy(x: scale, y: scale)
+                    star.fill(paperStar, with: .color(Color(rgb: 0xF9AC19)))
+                }
+            }
+        } keyframes: { _ in
+            LinearKeyframe(1, duration: 0.46)
+        }
+        .accessibilityHidden(true).allowsHitTesting(false)
+        .onAppear { fired = true }
     }
 }
 
@@ -368,11 +409,12 @@ private struct AnswerMotion: ViewModifier {
 
     func body(content: Content) -> some View {
         let wrong = mark == .wrong
+        let animate = !reduced && mark != nil
         return content.keyframeAnimator(initialValue: 0.0, trigger: mark) { view, amount in
-            let t = reduced || mark == nil ? 0 : amount
-            view.scaleEffect(1 + t * (wrong ? 0.06 : 0.22))
-                .rotationEffect(.degrees(t * (wrong ? 16 : -10)))
-                .offset(x: wrong ? -4*t : 0)
+            let t = animate ? amount : 0
+            view.scaleEffect(1 + t * (wrong ? -0.04 : 0.18))
+                .rotationEffect(.degrees(t * (wrong ? 7 : -7)))
+                .offset(x: wrong ? -2*t : 0)
         } keyframes: { _ in
             CubicKeyframe(1, duration: 0.10)
             CubicKeyframe(-0.45, duration: 0.09)
@@ -597,13 +639,20 @@ struct RetryView: View {
 
 struct Owl: View {
     var interactive = false
+    var reaction: Mark?
     @Environment(\.scenePhase) private var phase
     @Environment(\.accessibilityReduceMotion) private var reduced
-    @State private var clip: Clip? = .wave
+    @State private var clip: Clip?
     @State private var frame: UIImage?
 
     private enum Clip: String { case wave, spin, peek }
     private var playing: Clip? { phase == .active && !reduced ? clip : nil }
+
+    init(interactive: Bool = false, reaction: Mark? = nil) {
+        self.interactive = interactive
+        self.reaction = reaction
+        _clip = State(initialValue: reaction == .wrong ? .peek : .wave)
+    }
 
     var body: some View {
         Group {
@@ -619,16 +668,17 @@ struct Owl: View {
         .arrive()
         .task(id: playing) {
             guard let playing else { return }
-            await SpriteSheet.play("owl_" + playing.rawValue, size: 320, fps: 18) { frame = $0 }
+            await SpriteSheet.play("owl_" + playing.rawValue, size: 320,
+                                   fps: reaction == nil ? 18 : 24, halfSize: reaction != nil) { frame = $0 }
             if !Task.isCancelled { clip = nil; frame = nil }
         }
         .task(id: playing == nil && phase == .active && !reduced) {
-            guard phase == .active, !reduced, playing == nil else { return }
+            guard reaction == nil, phase == .active, !reduced, playing == nil else { return }
             do { try await Task.sleep(for: .seconds(4.5)) } catch { return }
             if clip == nil && !Task.isCancelled { clip = .peek }
         }
         .onChange(of: playing) { if playing == nil { frame = nil; clip = nil } }
-        .onDisappear { frame = nil; clip = .wave }
+        .onDisappear { frame = nil; clip = reaction == nil ? .wave : nil }
     }
 
     private var artwork: some View {
@@ -667,12 +717,13 @@ private struct AnimatedPiece: View {
 
 @MainActor private enum SpriteSheet {
     // Drop the decoded sheet between gestures, including when leaving the app.
-    static func play(_ resource: String, size: Int, fps: Double, show: (UIImage) -> Void) async {
+    static func play(_ resource: String, size: Int, fps: Double, halfSize: Bool = false, show: (UIImage) -> Void) async {
         guard let url = Bundle.main.url(forResource: resource, withExtension: "webp"),
-              let sheet = await decode(url, extent: 6 * size), !Task.isCancelled else { return }
+              let sheet = await decode(url, extent: 6 * size, halfSize: halfSize), !Task.isCancelled else { return }
+        let side = sheet.width / 6
         let start = ContinuousClock.now
         for index in 0..<36 {
-            let rect = CGRect(x: (index % 6) * size, y: (index / 6) * size, width: size, height: size)
+            let rect = CGRect(x: (index % 6) * side, y: (index / 6) * side, width: side, height: side)
             guard !Task.isCancelled, let cell = sheet.cropping(to: rect) else { return }
             show(UIImage(cgImage: cell))
             let end = start.advanced(by: .seconds(Double(index + 1) / fps))
@@ -681,9 +732,15 @@ private struct AnimatedPiece: View {
         }
     }
 
-    private nonisolated static func decode(_ url: URL, extent: Int) async -> CGImage? {
-        guard let source = CGImageSourceCreateWithURL(url as CFURL, nil),
-              let image = CGImageSourceCreateImageAtIndex(source, 0,
+    private nonisolated static func decode(_ url: URL, extent: Int, halfSize: Bool) async -> CGImage? {
+        guard let source = CGImageSourceCreateWithURL(url as CFURL, nil) else { return nil }
+        // A 160px frame covers even a 3x verdict sticker at a quarter of the sheet memory.
+        if halfSize, let thumb = CGImageSourceCreateThumbnailAtIndex(source, 0, [
+            kCGImageSourceCreateThumbnailFromImageAlways: true,
+            kCGImageSourceThumbnailMaxPixelSize: extent / 2,
+            kCGImageSourceShouldCacheImmediately: true
+        ] as CFDictionary), thumb.width == extent / 2, thumb.height == extent / 2 { return thumb }
+        guard let image = CGImageSourceCreateImageAtIndex(source, 0,
                   [kCGImageSourceShouldCacheImmediately: true] as CFDictionary),
               image.width == extent, image.height == extent else { return nil }
         return image

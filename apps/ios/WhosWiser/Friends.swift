@@ -19,7 +19,7 @@ struct CommunityRules: View {
 
     var body: some View {
         if needsConsent {
-            FeatureHeading(title: "Hitta dina vänner", icon: .friends, color: .lavender,
+            FeatureHeading(title: "Hitta dina vänner", icon: .duel, color: .lavender,
                            detail: "Godkänn reglerna för att få din vänkod.")
         }
         VStack(alignment: .leading, spacing: Space.item) {
@@ -96,33 +96,12 @@ struct FriendsView: View {
     private func codeCard(_ state: FriendsSnapshot) -> some View {
         let display = String(state.code.prefix(4)) + " " + String(state.code.suffix(4))
         return VStack(alignment: .leading, spacing: Space.row) {
-            HStack(spacing: Space.compact) {
-                VStack(alignment: .leading, spacing: Space.detail) {
-                    Text("Din vänkod").font(.gameLabel(16)).accessibilityAddTraits(.isHeader)
-                    Text(display).font(.heading(28)).tracking(1).monospacedDigit()
-                        .lineLimit(1).minimumScaleFactor(0.55)
-                        .accessibilityLabel(state.code).accessibilityIdentifier("friend-code")
-                }
-                Spacer(minLength: 0)
-                Button {
-                    UIPasteboard.general.setItems([["public.utf8-plain-text": state.code]],
-                                                  options: [.localOnly: true, .expirationDate: Date().addingTimeInterval(300)])
-                    copied = true
-                } label: {
-                    Image(systemName: copied ? "checkmark" : "doc.on.doc")
-                        .font(.system(size: 19, weight: .semibold)).frame(width: Layout.target, height: Layout.target)
-                        .panel(copied ? .sea : .white, radius: 22).pop(on: copied)
-                }.accessibilityLabel(copied ? "Kopierad" : "Kopiera vänkod")
-                    .sensoryFeedback(.success, trigger: copied) { _, isCopied in isCopied }
-                    .task(id: copied) {
-                        guard copied else { return }
-                        try? await Task.sleep(for: .seconds(2))
-                        if !Task.isCancelled { copied = false }
-                    }
-                ShareLink(item: "Lägg till mig i Who’s Wiser! Min vänkod är \(state.code).") {
-                    Image(systemName: "square.and.arrow.up").font(.system(size: 19, weight: .semibold))
-                        .frame(width: Layout.target, height: Layout.target).panel(.white, radius: 22)
-                }.accessibilityLabel("Dela vänkod")
+            PlayerTicket(label: "Din vänkod", art: .duel) {
+                Text(display).font(.heading(30)).tracking(1).monospacedDigit()
+                    .lineLimit(1).minimumScaleFactor(0.55)
+                    .accessibilityLabel(state.code).accessibilityIdentifier("friend-code")
+            } stub: {
+                sharing(state.code)
             }
             if adding {
                 HStack {
@@ -146,7 +125,35 @@ struct FriendsView: View {
                     ActionLabel("Lägg till vän", "person.badge.plus")
                 }.accessibilityIdentifier("add-friend")
             }
-        }.padding(Space.card).feature(.lavender, source: UnitPoint(x: 0.79, y: 0.30))
+        }
+    }
+
+    private func sharing(_ code: String) -> some View {
+        HStack(spacing: Space.item) {
+            Button {
+                UIPasteboard.general.setItems([["public.utf8-plain-text": code]],
+                                              options: [.localOnly: true, .expirationDate: Date().addingTimeInterval(300)])
+                copied = true
+            } label: {
+                Label(copied ? "Kopierad" : "Kopiera", systemImage: copied ? "checkmark" : "doc.on.doc")
+                    .frame(maxWidth: .infinity, minHeight: Layout.target)
+                    .background(copied ? Color.sea : .white, in: Capsule())
+                    .pop(on: copied)
+            }
+            .accessibilityLabel(copied ? "Kopierad" : "Kopiera vänkod")
+            .sensoryFeedback(.success, trigger: copied) { _, isCopied in isCopied }
+            .task(id: copied) {
+                guard copied else { return }
+                try? await Task.sleep(for: .seconds(2))
+                if !Task.isCancelled { copied = false }
+            }
+            ShareLink(item: "Lägg till mig i Who’s Wiser! Min vänkod är \(code)") {
+                Label("Dela", systemImage: "square.and.arrow.up")
+                    .frame(maxWidth: .infinity, minHeight: Layout.target)
+                    .background(Color.white, in: Capsule())
+            }.accessibilityLabel("Dela vänkod")
+        }
+        .font(.gameLabel(16)).lineLimit(1).minimumScaleFactor(0.78)
     }
 
     private func request() {

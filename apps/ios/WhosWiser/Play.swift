@@ -109,13 +109,13 @@ struct PlayView: View {
                 } label: {
                     Image(systemName: "xmark").font(.system(size: 18, weight: .medium)).frame(width: Layout.target, height: Layout.target).panel(.white, radius: 22)
                 }.accessibilityLabel("Avsluta")
-                Spacer()
-                if let question { status(question) }
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                if let question {
+                    QuestionCounter(index: question.index, total: question.total).fixedSize()
+                    status(question).frame(maxWidth: .infinity, alignment: .trailing)
+                }
             }
             .frame(height: 52)
-            .overlay {
-                if let question { QuestionCounter(index: question.index, total: question.total) }
-            }
             .padding(.horizontal, Space.page).padding(.vertical, Space.compact)
             if let question {
                 GeometryReader { geo in
@@ -197,13 +197,12 @@ struct PlayView: View {
             let verdict: Mark? = result.timedOut ? nil : result.correct ? .right : .wrong
             VStack(spacing: 0) {
                 Text(result.correct ? "Rätt!" : result.timedOut ? "Tiden är ute" : "Fel svar")
-                    .font(.heading(16)).lineLimit(2)
+                    .font(.heading(16)).lineLimit(result.timedOut ? 2 : 1)
                 if !result.timedOut { Text(seconds(result.elapsedMs)).font(.gameText(13)).monospacedDigit().lineLimit(1) }
-            }.foregroundStyle(verdict?.text ?? Color.muted).multilineTextAlignment(.center).minimumScaleFactor(0.78)
-                .frame(width: 72, height: 50)
-                .panel(verdict?.badge ?? .mist, radius: Layout.buttonRadius)
+            }.multilineTextAlignment(.center).minimumScaleFactor(0.78)
+                .frame(maxWidth: 56, minHeight: 46)
+                .verdictBadge(verdict)
                 .accessibilityElement(children: .combine).accessibilityIdentifier("verdict")
-                .pop(on: result.correct)
         } else if locked {
             Text(failedAnswer ? "Avbrott" : choice == nil ? "Tiden är ute" : "Svar valt")
                 .font(.gameLabel(15)).lineLimit(2).minimumScaleFactor(0.78)
@@ -227,7 +226,8 @@ struct PlayView: View {
             feedback.prepare()
         } label: {
             HStack(spacing: Space.item) {
-                AnswerKey(index: i, mark: mark, pending: pending, size: compact ? 32 : 36)
+                AnswerKey(index: i, mark: mark, pending: pending, size: compact ? 32 : 36,
+                          celebrate: picked && right)
                 Text(q.options[i]).font(.answerText(compact ? 17 : 18)).lineSpacing(1).multilineTextAlignment(.leading)
                 Spacer(minLength: 0)
                 if opponent != nil {
@@ -328,6 +328,21 @@ struct PlayView: View {
 }
 
 extension View {
+    /// Only personal results get a one-shot reaction. Timeouts keep a neutral label.
+    func verdictBadge(_ mark: Mark?) -> some View {
+        foregroundStyle(mark?.text ?? Color.muted)
+            .padding(.leading, mark == nil ? Space.item : 30).padding(.trailing, Space.item)
+            .frame(minHeight: 36)
+            .background(mark?.badge ?? .mist, in: Capsule())
+            .padding(.leading, mark == nil ? 0 : Space.row)
+            .overlay(alignment: .leading) {
+                if let mark {
+                    Owl(reaction: mark).frame(width: 42, height: 42)
+                        .allowsHitTesting(false)
+                }
+            }
+    }
+
     func topicEntrance(_ progress: CGFloat) -> some View {
         // Reduced motion produces only the binary hidden and resting states.
         opacity(progress).offset(y: 14 * (1 - progress))

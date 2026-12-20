@@ -87,7 +87,7 @@ private struct Conversation: View {
                 social.send(.challenge, to: person.id)
             }
         } message: {
-            Text("Skapa en duell och skicka en inbjudan i chatten. Du hittar duellen under Mina dueller.")
+            Text("Skapa en duell och skicka en inbjudan i chatten. Du hittar duellen under Dina dueller.")
         }
         .task(id: social.revision) { await reload() }
         .task(id: before) { if let before { await older(before) } }

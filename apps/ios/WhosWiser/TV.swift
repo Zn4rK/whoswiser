@@ -713,7 +713,8 @@ struct HostView: View {
         let names = room.names(for: index)
         return Button { answer(room, choice: index) } label: {
             HStack(spacing: Space.item) {
-                AnswerKey(index: index, mark: mark, pending: pending, size: 32)
+                AnswerKey(index: index, mark: mark, pending: pending, size: 32,
+                          celebrate: mine && correct && !shared)
                 VStack(alignment: .leading, spacing: 4) {
                     Text(title).font(.answerText(compact ? 17 : 18))
                     if !names.isEmpty {
@@ -743,11 +744,9 @@ struct HostView: View {
         } else if let correct = room.yourAnswerCorrect,
                   room.phase == .reveal || (!captured && !presenting) {
             let verdict: Mark = correct ? .right : .wrong
-            Text(correct ? "Rätt!" : "Fel svar").font(.heading(17))
-                .padding(.horizontal, Space.row).padding(.vertical, 9)
-                .foregroundStyle(verdict.text)
-                .background(verdict.badge, in: Capsule())
-                .accessibilityIdentifier("room-verdict").arrive()
+            Text(correct ? "Rätt! +1 poäng" : "Fel svar").font(.heading(16))
+                .lineLimit(1).minimumScaleFactor(0.8).accessibilityIdentifier("room-verdict")
+                .verdictBadge(verdict).layoutPriority(1)
         } else {
             Text(room.choice != nil ? "Svar låst" : room.phase == .reveal || expired ? "Tiden är ute" :
                     pick != nil ? "Svar valt" : "Välj ett svar")

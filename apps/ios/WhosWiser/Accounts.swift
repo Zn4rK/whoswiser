@@ -206,46 +206,90 @@ struct ProviderChoices: View {
     }
 }
 
+/// The same ticket carries a friend's invitation or a player's record.
+struct PlayerTicket<Identity: View, Stub: View>: View {
+    let label: String
+    let art: GameIcon
+    @ViewBuilder var identity: () -> Identity
+    @ViewBuilder var stub: () -> Stub
+
+    var body: some View {
+        VStack(spacing: Space.item) {
+            HStack(spacing: Space.item) {
+                VStack(alignment: .leading, spacing: Space.detail) {
+                    Text(label).font(.gameLabel(15))
+                    identity()
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+                art.art(84)
+            }
+            Canvas { context, size in
+                var seam = Path()
+                seam.move(to: CGPoint(x: 1, y: size.height / 2))
+                seam.addLine(to: CGPoint(x: size.width - 1, y: size.height / 2))
+                context.stroke(seam, with: .color(Color.ink.opacity(0.24)),
+                               style: StrokeStyle(lineWidth: 1.5, lineCap: .round, dash: [4, 5]))
+            }.frame(height: 2).accessibilityHidden(true)
+            stub()
+        }
+        .padding(.horizontal, Space.row).padding(.vertical, Space.item)
+        .feature(.lavender, source: UnitPoint(x: 0.83, y: 0.32))
+    }
+}
+
 struct AccountPanel: View {
     @Environment(Game.self) private var game
     @State private var logout = false
     @State private var deleting = false
+    @State private var expanded = false
 
     private var provider: Provider? { game.player?.provider }
     private var deleteLabel: String { provider == nil ? "Radera gästprofil" : "Radera konto" }
 
     var body: some View {
         VStack(alignment: .leading, spacing: Space.item) {
-            if let provider {
-                Label("Ditt konto", systemImage: "checkmark.seal").font(.sectionHeading)
-                Text("Inloggad med \(provider.title)").font(.gameBody).foregroundStyle(Color.muted)
-            } else {
-                Label("Spara din profil", systemImage: "person.crop.circle.badge.plus")
-                    .font(.sectionHeading)
-                Text("Logga in för att spela dueller, chatta med vänner och behålla dina poäng när du byter mobil.")
-                    .font(.gameBody).lineSpacing(2).foregroundStyle(Color.muted)
-                ProviderChoices()
+            Button { expanded.toggle() } label: {
+                HStack(spacing: Space.item) {
+                    Image(systemName: "person").foregroundStyle(Color.accentPlum)
+                    Text(provider == nil ? "Konto och inloggning" : "Kontoinställningar")
+                        .font(.questionText(17))
+                    Spacer(minLength: 0)
+                    Image(systemName: expanded ? "chevron.up" : "chevron.down")
+                        .font(.system(size: 15, weight: .semibold))
+                }
+                .frame(maxWidth: .infinity, minHeight: Layout.target).contentShape(Rectangle())
             }
-            Divider()
-            if provider != nil {
-                Button { logout = true } label: {
-                    Label("Logga ut", systemImage: "rectangle.portrait.and.arrow.right")
-                        .font(.gameLabel(16)).foregroundStyle(Color.accentPlum)
+            .accessibilityValue(expanded ? "Öppen" : "Stängd")
+            .accessibilityIdentifier("profile-account")
+            if expanded {
+                if let provider {
+                    Text("Inloggad med \(provider.title)").font(.gameBody).foregroundStyle(Color.muted)
+                } else {
+                    Text("Logga in för att spela dueller, chatta med vänner och behålla dina poäng när du byter mobil.")
+                        .font(.gameBody).lineSpacing(2).foregroundStyle(Color.muted)
+                    ProviderChoices()
+                }
+                Divider()
+                if provider != nil {
+                    Button { logout = true } label: {
+                        Label("Logga ut", systemImage: "rectangle.portrait.and.arrow.right")
+                            .font(.gameLabel(16)).foregroundStyle(Color.accentPlum)
+                            .frame(maxWidth: .infinity, minHeight: Layout.target, alignment: .leading)
+                    }
+                    .accessibilityIdentifier("auth-logout")
+                }
+                Button(role: .destructive) { deleting = true } label: {
+                    Label(deleteLabel, systemImage: "trash")
+                        .font(.gameLabel(16)).foregroundStyle(Color(rgb: 0xA12243))
                         .frame(maxWidth: .infinity, minHeight: Layout.target, alignment: .leading)
                 }
-                .accessibilityIdentifier("auth-logout")
-            }
-            Button(role: .destructive) { deleting = true } label: {
-                Label(deleteLabel, systemImage: "trash")
-                    .font(.gameLabel(16)).foregroundStyle(Color(rgb: 0xA12243))
-                    .frame(maxWidth: .infinity, minHeight: Layout.target, alignment: .leading)
-            }
-            .accessibilityIdentifier("auth-delete")
-            if game.busy {
-                Text("Uppdaterar din profil …").font(.gameCaption).foregroundStyle(Color.accentPlum)
+                .accessibilityIdentifier("auth-delete")
+                if game.busy {
+                    Text("Uppdaterar din profil …").font(.gameCaption).foregroundStyle(Color.accentPlum)
+                }
             }
         }
-        .padding(Space.card).panel()
+        .padding(.horizontal, Space.row).padding(.vertical, Space.compact).panel(radius: Layout.buttonRadius)
         .alert("Logga ut?", isPresented: $logout) {
             Button("Avbryt", role: .cancel) {}
             Button("Logga ut", role: .destructive) { game.endSession(delete: false) }
@@ -268,7 +312,7 @@ struct AccountGate: View {
     var body: some View {
         Page(title: intent == .friends ? "Vänner" : "Duell") {
             FeatureHeading(title: intent == .friends ? "Vänner kräver konto" : "Dueller kräver konto",
-                           icon: intent == .friends ? .friends : .duel,
+                           icon: .duel,
                            color: intent == .friends ? .lavender : .sea)
             VStack(alignment: .leading, spacing: Space.row) {
                 Text(intent == .friends ? "Logga in för att lägga till vänner, chatta och utmana varandra." :

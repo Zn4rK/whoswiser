@@ -63,6 +63,14 @@ final class SmokeTests: XCTestCase {
         XCTAssertTrue(button("home-play").isSelected)
         XCTAssertEqual(button("profile").label, "Din profil, Alva")
         XCTAssertTrue(button("enter-duel-code").isEnabled)
+        let hostFrame = button("host").frame
+        let duelFrame = button("challenge").frame
+        XCTAssertLessThanOrEqual(play.frame.maxY, hostFrame.minY)
+        XCTAssertLessThan(hostFrame.maxX, duelFrame.minX)
+        XCTAssertEqual(hostFrame.midY, duelFrame.midY, accuracy: 1)
+        XCTAssertGreaterThan(hostFrame.width, 120)
+        let spin = app.buttons["owl-spin"].firstMatch
+        if spin.exists { XCTAssertGreaterThan(spin.frame.minX, play.frame.midX) }
         capture("Start")
         play.tap()
         let mixed = button("mixed")
@@ -89,6 +97,7 @@ final class SmokeTests: XCTestCase {
         let optionY = answer.frame.midY
         answer.tap()
         let continueButton = button("continue")
+        XCTAssertEqual(counter.frame.midX, app.frame.midX, accuracy: 18)
         XCTAssertFalse(answer.isEnabled)
         XCTAssertEqual(answer.frame.midY, optionY, accuracy: 1)
         XCTAssertEqual(topic.label, heading)
@@ -107,6 +116,8 @@ final class SmokeTests: XCTestCase {
         button("profile").tap()
         XCTAssertTrue(app.staticTexts["Din nivå per ämne"].waitForExistence(timeout: 8))
         capture("Profil")
+        XCTAssertFalse(app.buttons["auth-delete"].exists)
+        button("profile-account").tap()
         button("auth-delete").tap()
         let deleteGuest = app.alerts["Radera gästprofil?"]
         XCTAssertTrue(deleteGuest.waitForExistence(timeout: 4))
