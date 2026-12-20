@@ -3,8 +3,10 @@ package com.whoswiser
 import android.content.Context
 import android.content.ActivityNotFoundException
 import android.content.Intent
+import android.graphics.Color.TRANSPARENT
 import android.net.Uri
 import android.os.Bundle
+import androidx.activity.SystemBarStyle
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
@@ -32,7 +34,9 @@ class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         open(intent)
-        enableEdgeToEdge()
+        // The canvas stays ivory even when Android switches to night mode.
+        val lightBars = SystemBarStyle.light(scrim = TRANSPARENT, darkScrim = TRANSPARENT)
+        enableEdgeToEdge(statusBarStyle = lightBars, navigationBarStyle = lightBars)
         setContent {
             LaunchedEffect(game.browserUrl) {
                 val url = game.browserUrl ?: return@LaunchedEffect
