@@ -16,6 +16,8 @@ interface Participant {
   score: number;
   choice: number | null;
   vote?: RoomVote;
+  /** Current question only. Older saved rooms may have a choice without a time. */
+  elapsedMs?: number;
   fastestMs?: number;
   upsets?: number;
 }
@@ -234,8 +236,9 @@ export function roomAnswer(room: Room, ticket: string, index: number, choice: nu
   if (player.choice === choice) return false;
   if (now < room.startsAt || phase(room, now) !== "question" || player.choice !== null) throw new GameError("no_open_question");
   player.choice = choice;
+  player.elapsedMs = now - room.startsAt;
   if (choice === room.questions[index]?.answer) {
-    player.fastestMs = Math.min(player.fastestMs ?? Infinity, now - room.startsAt);
+    player.fastestMs = Math.min(player.fastestMs ?? Infinity, player.elapsedMs);
   }
   return true;
 }
@@ -284,6 +287,7 @@ export function advanceRoom(room: Room, host: string, index: number, now: number
   for (const player of room.players) {
     player.score += point(room, player);
     player.choice = null;
+    delete player.elapsedMs;
   }
   room.index++;
   // Broadcast the whole question once. Clients animate against this clock, including on reconnect.
@@ -293,10 +297,11 @@ export function advanceRoom(room: Room, host: string, index: number, now: number
 /** Reuse the same sorted board for all screens without copying another player's answer. */
 export function roomPersonalView(room: Room, view: RoomView, me?: Participant): RoomView {
   const q = room.questions[room.index];
-  const { details: _private, voting, ...common } = view;
+  const { details: _private, yourElapsedMs: _time, voting, ...common } = view;
   return {
     ...common, you: me?.name ?? null, choice: me?.choice ?? null,
     yourAnswerCorrect: me?.choice == null ? null : me.choice === q?.answer,
+    ...(me?.choice != null && me.elapsedMs != null ? { yourElapsedMs: me.elapsedMs } : {}),
     ...(voting ? { voting: { ...voting, mine: me?.vote ?? null } } : {}),
     ...(q?.details && (view.phase === "reveal" || me?.choice != null) ? { details: q.details } : {}),
   };

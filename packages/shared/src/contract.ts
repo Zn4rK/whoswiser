@@ -409,6 +409,8 @@ export const RoomViewSchema = z.object({
   you: NameSchema.nullable(),
   choice: z.number().int().nullable(),
   yourAnswerCorrect: z.boolean().nullable(),
+  /** Only the caller's locked answer, measured from the server's start signal. */
+  yourElapsedMs: z.number().int().nonnegative().optional(),
 });
 export type RoomView = z.infer<typeof RoomViewSchema>;
 

@@ -102,6 +102,9 @@ out of the answer path.
 - The server owns the deadline and releases the correct option when everyone has
   answered or time is up. Clients render the clock locally. The room uses hibernating
   WebSockets and one alarm for the next deadline or expiry. No timer runs every second.
+  The private `yourElapsedMs` field measures the first accepted answer from
+  `startsAt`. It survives resends and reconnects until the next question. The
+  object omits it for spectators, missing answers and older saves without a time.
   An accepted move writes one state row. At expiry the object closes sockets and
   deletes its storage.
 

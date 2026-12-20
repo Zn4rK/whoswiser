@@ -296,7 +296,8 @@ it("scores a host exactly once over HTTP and keeps the early verdict private acr
   const waiting = { phase: "question", answered: 1, correctChoice: null };
   await waitForIntro();
   const locked = await read(await host.raw("POST", path + "/answer", answer));
-  const own = { ...waiting, you: "Märta", choice, yourAnswerCorrect: true, details: locked.details };
+  expect(locked.yourElapsedMs).toEqual(expect.any(Number));
+  const own = { ...waiting, you: "Märta", choice, yourAnswerCorrect: true, details: locked.details, yourElapsedMs: locked.yourElapsedMs };
   expect(locked).toMatchObject(own);
   expect(await read(await host.raw("POST", path + "/answer", answer))).toMatchObject(own);
   await failed(await host.raw("POST", path + "/answer", wrong), 409);
@@ -311,6 +312,7 @@ it("scores a host exactly once over HTTP and keeps the early verdict private acr
     expect(raw).not.toContain("e".repeat(64));
     const data = checkVisibility(JSON.parse(raw));
     expect(data).toMatchObject({ ...waiting, ...spectator });
+    expect(data).not.toHaveProperty("yourElapsedMs");
     expect(data.players).toEqual([{ name: "Märta", score: 0 }, { name: "Sam", score: 0 }]);
   }
 
@@ -339,6 +341,7 @@ it("scores a host exactly once over HTTP and keeps the early verdict private acr
   });
   await evictDurableObject(stub);
   const timedOut = await read(await guest("e"));
+  expect(timedOut).not.toHaveProperty("yourElapsedMs");
   expect(timedOut).toMatchObject({
     phase: "reveal", answered: 1, you: "Sam", choice: null, yourAnswerCorrect: null, details: second.details,
     players: [{ name: "Märta", choice: 0 }, { name: "Sam", choice: null }],
@@ -383,7 +386,10 @@ it("grants host rights only on an authenticated native upgrade and restores them
     const locked = RoomViewSchema.parse(await mobile.read());
     expect(locked).toMatchObject({ phase: "question", you: "Alma", choice: 1, answered: 1, correctChoice: null });
     expect(typeof locked.yourAnswerCorrect).toBe("boolean");
-    expect(await tv.read()).toMatchObject({ ...joined, ...spectator, answered: 1, correctChoice: null });
+    expect(locked.yourElapsedMs).toEqual(expect.any(Number));
+    const display = await tv.read();
+    expect(display).toMatchObject({ ...joined, ...spectator, answered: 1, correctChoice: null });
+    expect(display).not.toHaveProperty("yourElapsedMs");
     // These different replies act as barriers. A duplicate acknowledgement would come first.
     mobile.send({ ...command, choice: 3 });
     expect(await mobile.read()).toMatchObject({ error: { code: "no_open_question" } });
@@ -395,10 +401,12 @@ it("grants host rights only on an authenticated native upgrade and restores them
     clients.push(reconnected);
     expect(await reconnected.read()).toMatchObject({
       you: "Alma", choice: 1, yourAnswerCorrect: locked.yourAnswerCorrect, correctChoice: null, details: locked.details,
+      yourElapsedMs: locked.yourElapsedMs,
     });
     guest.send({ ...command, choice: 2 });
     const reveal = RoomViewSchema.parse(await tv.read());
     expect(reveal).toMatchObject({ ...spectator, phase: "reveal", answered: 2, details: locked.details });
+    expect(reveal).not.toHaveProperty("yourElapsedMs");
     expect(reveal.players).toEqual(expect.arrayContaining([
       expect.objectContaining({ name: "Alma", choice: 1 }), expect.objectContaining({ name: "Liv", choice: 2 }),
     ]));

@@ -51,6 +51,36 @@ it("never treats a timeout as a competing guess or reveals a speed after a wrong
   expect(roomView(room, room.startsAt).awards).toEqual([{ kind: "fastest", value: 2234, names: ["Sam"] }]);
 });
 
+it("carries only the answering player's original response time across snapshots", () => {
+  const room = createRoom("ABC234", "host", makeBank(), new Set(), createRng(7), 0);
+  joinRoom(room, "a", "Sam");
+  joinRoom(room, "b", "Kim");
+  advanceRoom(room, "host", -1, 100);
+  const start = room.startsAt;
+  const right = room.questions[0]!.answer;
+  const wrong = (right + 1) % 4;
+  roomAnswer(room, "a", 0, wrong, start);
+  expect(roomAnswer(room, "a", 0, wrong, start + 35)).toBe(false);
+  const locked = RoomViewSchema.parse(roomView(room, start + 40, "a"));
+  expect(locked).toMatchObject({ yourElapsedMs: 0, yourAnswerCorrect: false });
+  // Broadcast takes the mover's private view as input, then builds each recipient.
+  expect(roomPersonalView(room, locked)).not.toHaveProperty("yourElapsedMs");
+  expect(roomPersonalView(room, locked, room.players[1])).not.toHaveProperty("yourElapsedMs");
+  roomAnswer(room, "b", 0, right, start + 1973);
+  const reveal = roomView(room, start + 2100, "b");
+  expect(reveal.yourElapsedMs).toBe(1973);
+  expect(roomPersonalView(room, reveal, room.players[0]).yourElapsedMs).toBe(0);
+  expect(roomPersonalView(room, reveal)).not.toHaveProperty("yourElapsedMs");
+  expect(reveal.players.every(p => !("elapsedMs" in p))).toBe(true);
+  const restored = structuredClone(room);
+  expect(roomView(restored, start + 3200, "b").yourElapsedMs).toBe(1973);
+  delete restored.players[1]!.elapsedMs;
+  expect(roomView(restored, start + 3200, "b")).not.toHaveProperty("yourElapsedMs");
+  advanceRoom(room, "host", 0, start + 3300);
+  expect(room.players.every(p => p.elapsedMs === undefined)).toBe(true);
+  expect(roomView(room, room.startsAt + ANSWER_TIME_MS, "a")).not.toHaveProperty("yourElapsedMs");
+});
+
 it("locks answers, hides points during play and reveals even if a phone disconnects", () => {
   const bank = makeBank(1, 11);
   const room = createRoom("ABC234", "host", bank, new Set(["c0q0"]), createRng(7), 0);
