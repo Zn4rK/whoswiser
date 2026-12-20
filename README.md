@@ -49,13 +49,13 @@ reset both counters and keep the room.
 ### Game art and animation
 
 The clients share the [wordmark](brand/wordmark.svg), [owl](brand/owl.blend) and
-[game pieces](scripts/modes.py). Vite uses the vector wordmark directly. After
+[game pieces](scripts/modes.py), including the smaller [subject models](scripts/pins.py). Vite uses the vector wordmark directly. After
 editing it, refresh the native image with `rsvg-convert -w 1850 brand/wordmark.svg -o brand/wordmark.png`.
-For the friends and code illustrations, edit `brand/friends.svg` and `brand/code.svg`,
+For the static friends and code illustrations, edit `brand/friends.svg` and `brand/code.svg`,
 then run `sh scripts/render-game-art.sh`.
 
 Android uses OpenGL ES, iOS uses Metal and browsers use WebGL. Each client
-interpolates joint transforms from the same four meshes on the device.
+interpolates joint transforms from the same 32 meshes on the device.
 
 | Model | Joints | Motion |
 | --- | ---: | --- |
@@ -63,6 +63,9 @@ interpolates joint transforms from the same four meshes on the device.
 | [Sofa](brand/sofa.bin) | 2 | The small cushion jumps as the seat rebounds |
 | [Gloves](brand/duel.bin) | 5 | Two gloves and three impact marks |
 | [Trophy](brand/trophy.bin) | 7 | The cup rotates and the ribbons follow the handles |
+| [Friends](brand/friends.bin) | 3 | Two players hop together under a spark |
+| [Duel code](brand/code.bin) | 2 | Two tickets fan apart |
+| [Topics](brand/topics) | 1–5 | Each of the 24 categories, mixed and unknown has its own gesture |
 
 The owl's motions are wave, spin, peek,
 sleep, cheer, shy and worry. A tap spins the owl on the home screen. Wearable
@@ -75,7 +78,7 @@ The exporter [owl_rig.py](scripts/owl_rig.py) writes an OWL1 header, vertices,
 gesture. Keep the shader inputs and motion order in sync with all three clients.
 Use Python 3.11 with `bpy==4.5.3` to rebuild from [owl.py](scripts/owl.py).
 Run `node --test scripts/owl.test.mjs` to check the file layout, head attachments
-and camera bounds for all 360 poses. This check also runs during `npm test`.
+and camera bounds for all 1,368 poses. This check also runs during `npm test`.
 
 ```sh
 sh scripts/render-owl.sh /tmp/whoswiser-owl --rig-only
@@ -84,7 +87,7 @@ sh scripts/render-owl.sh /tmp/whoswiser-owl --rig-only
 Omit `--rig-only` to export the [Blender scene](brand/owl.blend),
 [GLB](brand/owl.glb) and fallback still as well. This requires `cwebp`.
 
-The other pieces play for 1.5 seconds and rest for seven seconds. Small native
+The home and social illustrations play for 1.5 seconds and rest for seven seconds. Small native
 icons use static artwork. The [exporter](scripts/modes.py) builds the compact
 meshes, contact shading and 36 joint poses per model with no image rendering.
 The negative gloss values in the mesh distinguish fabric, leather and metal.
@@ -175,6 +178,19 @@ The [category illustrations](screens/native/categories.png) share a 64-unit grid
 rounded outlines and solid fills. Each category has a single SVG in
 [`brand/Categories.xcassets`](brand/Categories.xcassets). iOS and Vite use the originals.
 Android bundles native vector drawables generated from the same paths.
+Lists keep the lightweight illustrations. The latest ballot choice and active
+question use the animated model. On the web, Soffquiz loads one compressed
+archive during the lobby and shares one WebGL canvas across topics. A missing
+GPU, reduced motion or a pending download leaves the SVG visible.
+
+The [model builders](scripts/pins.py) use the category IDs from
+[the taxonomy](questions/taxonomy.json). Rebuild all 28 small models or append
+`--only film` for one model. No image frames are generated.
+
+```sh
+python3 scripts/pins.py brand
+node --test scripts/owl.test.mjs
+```
 
 The category icon, name and topic settle along the left edge of the question.
 Use a small chevron between the labels when they fit on a single line. Stack

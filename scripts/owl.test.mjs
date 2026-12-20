@@ -4,7 +4,11 @@ import { readFileSync } from "node:fs";
 
 // All clients share the same little-endian resource, including two optional
 // triangle ranges for the owl's wearables. Check the shipped models.
-for (const [model, joints] of Object.entries({ owl: 16, trophy: 7, duel: 5, sofa: 2 })) {
+const taxonomy = JSON.parse(readFileSync(new URL("../questions/taxonomy.json", import.meta.url), "utf8"));
+const models = { owl: 16, trophy: 7, duel: 5, sofa: 2, friends: 3, code: 2 };
+for (const id of [...taxonomy.categories.map(c => c.id), "mixed", "unknown"]) models[`topics/${id}`] = null;
+
+for (const [model, joints] of Object.entries(models)) {
   const data = readFileSync(new URL(`../brand/${model}.bin`, import.meta.url));
   const [magic, count, body, crown, end, bones, poses, length] = new Uint32Array(data.buffer, data.byteOffset, 8);
   const vertices = new Float32Array(data.buffer, data.byteOffset + 32, count * 12);
@@ -13,7 +17,8 @@ for (const [model, joints] of Object.entries({ owl: 16, trophy: 7, duel: 5, sofa
   const matrices = new Float32Array(data.buffer, start, poses * bones * 16);
 
   test(`${model} geometry agrees with the three renderers`, () => {
-    assert.deepEqual([magic, bones, poses, length], [0x314c574f, joints, model === "owl" ? 252 : 36, 36]);
+    assert.ok(bones >= 1 && bones <= 16);
+    assert.deepEqual([magic, bones, poses, length], [0x314c574f, joints ?? bones, model === "owl" ? 252 : 36, 36]);
     assert.equal(start + matrices.byteLength, data.byteOffset + data.byteLength);
     assert.ok(count > 0 && count < 65536 && body > 0 && body <= crown && crown <= end);
     for (const limit of [body, crown, end]) assert.equal(limit % 3, 0);
