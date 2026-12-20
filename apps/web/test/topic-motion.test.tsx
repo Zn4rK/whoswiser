@@ -67,21 +67,26 @@ describe("Soffquiz topic intro", () => {
     ]) {
       expect(html).toContain('data-started="true"');
       expect(html).toContain('aria-label="Romarriket och kristendomen"');
-      expect(html).toContain('class="sofa-underline"');
+      expect(html).toContain('class="sofa-category">Historia</span>');
+      expect(html).not.toContain('sofa-underline');
     }
   });
 
-  it("centers the moving topic and keeps a two-line title within a 320px phone", () => {
+  it("only labels a repeated category once, keeping the icon and the spoken title", () => {
+    const html = render(4000, { question: { ...room.question!, topic: "Historia" } });
+    expect(html).toContain('class="sofa-topic sofa-category" role="heading" aria-level="2" aria-label="Historia"');
+    expect(html).toContain('class="subject-icon"');
+    expect(html).not.toContain('sofa-label');
+    expect(html).not.toContain("Kategori");
+  });
+
+  it("starts a left-aligned two-line header in view on a 320px phone", () => {
     const stage = { top: 20, left: 20, width: 280, height: 508 };
-    const label = { left: 55, top: 68, width: 210, height: 28 };
-    const title = { left: 60, top: 100, width: 200, height: 48 };
-    const p = topicPlacement(stage, label, title, 568);
-    expect(p.titleScale).toBeGreaterThan(1);
-    expect(p.titleScale * title.width).toBeLessThanOrEqual(stage.width);
-    expect(p.labelScale * label.width).toBeLessThanOrEqual(stage.width);
-    const center = title.top + title.height / 2 + p.dy;
-    expect(center).toBeCloseTo(568 * .44);
-    expect(label.top + p.labelY + label.height * (1 + p.labelScale) / 2)
-      .toBeLessThan(center - p.titleScale * title.height / 2);
+    const heading = { left: 36, top: 88, width: 210, height: 52 };
+    const p = topicPlacement(stage, heading, 568);
+    expect(p.scale).toBeGreaterThan(1);
+    expect(p.scale * heading.width).toBeLessThanOrEqual(stage.width);
+    expect(heading.left + heading.width / 2 + p.dx).toBeCloseTo(160);
+    expect(heading.top + heading.height / 2 + p.dy).toBeCloseTo(568 * .44);
   });
 });

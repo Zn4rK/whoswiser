@@ -124,8 +124,9 @@ struct SofaScreen: View {
     private func board(_ q: Question, _ clock: RoomQuestionClock, size: CGSize, scale: CGFloat) -> some View {
         let inline = size.width >= 460 && size.height < 460
         let inset = (inline ? Space.row : Space.item) * scale
-        let vertical = (inline ? Space.detail : Space.item) * scale
-        let gap = inline ? 0 : Space.compact * scale
+        let short = inline && size.height < 210
+        let vertical = (short ? Space.detail : inline ? Space.compact : Space.item) * scale
+        let gap = (short ? Space.detail : Space.compact) * scale
         let content = CGSize(width: size.width - 2 * inset, height: size.height)
         let title = TopicHeading(q, content: content, compact: inline, size: scale)
         let area = CGSize(width: size.width, height: size.height - title.restingHeight - vertical * 2 - gap)
@@ -137,17 +138,18 @@ struct SofaScreen: View {
         return TopicTimeline(start: clock.start, started: started) { motion in
             let reviewing = room.phase == .reveal && showAnswers
             VStack(spacing: grid.gap) {
-                VStack(spacing: gap) {
-                    title.view(motion).frame(height: title.restingHeight)
+                VStack(alignment: .leading, spacing: gap) {
+                    title.view(motion)
                     if !reviewing {
                         Text(q.question)
                             .accessibilityIdentifier("question-text")
-                            .font(.questionText(font)).multilineTextAlignment(.center)
+                            .font(.questionText(font)).multilineTextAlignment(.leading)
                             .lineLimit(grid.columns == 2 ? 4 : 6).minimumScaleFactor(0.36)
-                            .frame(maxWidth: .infinity).frame(height: grid.questionHeight)
+                            .frame(maxWidth: .infinity, alignment: .leading)
                             .topicEntrance(motion.question).accessibilityHidden(!started)
                     }
                 }
+                .frame(height: reviewing ? title.restingHeight : title.restingHeight + gap + grid.questionHeight, alignment: .leading)
                 .padding(.horizontal, inset).padding(.vertical, vertical)
                 .frame(width: size.width)
                 .questionPaper(q.category, motion: motion, corner: (inline ? 20 : 30) * scale)

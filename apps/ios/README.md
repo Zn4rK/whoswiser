@@ -45,9 +45,9 @@ CAST_APP_ID =
 
 Appen innehåller [Familjen Grotesk](../../brand/familjen_grotesk.ttf) och [licensen](../../brand/familjen_ofl.txt). `Typography.swift` använder vikt 400 för brödtext, chatt och metadata, 450 för svar, 500 för etiketter och kategorinamn, 550 för frågor och 600 för rubriker och primära knappar. `TypographyTests` kontrollerar att alla fem vikterna går att läsa ur fontfilen. På telefon visas frågor i 22–24 punkter och svar i 17–18 punkter. Den speglade vyn anpassar storlekarna efter skärmytan.
 
-Nunito används för välkomstrubriken på startsidan, den animerade ämnesrubriken och utvalda siffror som poäng och tid. Apple och Google har sina egna inloggningsknappar. Korta entréer och återkoppling vid tryck följer iOS-inställningen **Minska rörelse**.
+Nunito används för välkomstrubriken på startsidan och utvalda siffror som poäng och tid. Apple och Google har sina egna inloggningsknappar. Korta entréer och återkoppling vid tryck följer iOS-inställningen **Minska rörelse**.
 
-Version 0.6.3 (bygge 17) hämtar ämnesbilderna från [den gemensamma bildkatalogen](../../brand/Categories.xcassets). De 24 kategorierna, **Blandat** och okända ämnen har var sin SVG. Xcode bevarar vektorerna och originalfärgerna. `CategoryArtwork.swift` kopplar svenska namn, äldre namn och kategori-id till rätt bild. Testmålet kontrollerar att alla bilder går att läsa ur den kompilerade katalogen och att namnen stämmer med [ämneslistan](../../questions/taxonomy.json).
+Version 0.6.4 (bygge 18) hämtar ämnesbilderna från [den gemensamma bildkatalogen](../../brand/Categories.xcassets). De 24 kategorierna, **Blandat** och okända ämnen har var sin SVG. Xcode bevarar vektorerna och originalfärgerna. `CategoryArtwork.swift` kopplar svenska namn, äldre namn och kategori-id till rätt bild. Testmålet kontrollerar att alla bilder går att läsa ur den kompilerade katalogen och att namnen stämmer med [ämneslistan](../../questions/taxonomy.json).
 
 Den enfärgade varmvita bakgrunden ger ugglan och frågekorten utrymme. Frågekortets färg följer ämnets plats i ämneslistan. I alla spellägen visas frågenumret som **1 / 10** och VoiceOver läser ”Fråga 1 av 10”. Ringen visar hur många sekunder som återstår. I dueller och Mot alla visas beskedet om svaret på samma plats som klockan, så att frågan och svaren ligger kvar.
 
@@ -61,7 +61,7 @@ Efter kategorivalet går spelaren direkt till första frågan om servern ger kla
 
 När du väljer en omgång eller en duellkategori ber appen om frågan i samma svar med `open: true`. Om frågan saknas används `/reveal` som vanligt. Att öppna ämneslistan eller resultatet startar ingen fråga.
 
-Ämnesbilden, kategorin och rubriken flyttar upp ovanför frågan och ligger kvar när rätt svar visas. Orden behåller sina radbrytningar under rörelsen. Med **Minska rörelse** visas rubriken direkt på sin slutliga plats. `TopicMotion.swift` utgår från tiden fram till frågestart, så en återupptagen fråga behåller sin återstående svarstid. `TopicMotionTests` kontrollerar tidsförloppet och långa rubriker.
+Kategoribilden, kategorin och ämnet flyttar upp till en vänsterställd rad ovanför frågan och ligger kvar när rätt svar visas. Kategorin använder Familjen Grotesk i 15–16 punkter och vikt 500, ämnet 16–17 punkter och vikt 600. En liten pil skiljer namnen åt. Långa ämnen får en egen rad och identiska namn visas bara en gång. Orden behåller sina radbrytningar under rörelsen. Med **Minska rörelse** visas rubriken direkt på sin slutliga plats. `TopicMotion.swift` utgår från tiden fram till frågestart, så en återupptagen fråga behåller sin återstående svarstid. `TopicMotionTests` kontrollerar tidsförloppet och långa rubriker.
 
 Ett tryck låser valet, markerar knappen och ger en lätt vibration på enheter med haptik. När facit kommer byter knapparna färg och symbol på plats. Rätt, fel och timeout har olika haptik.
 

@@ -70,13 +70,33 @@ async function checkType(page) {
     }
     return { topic: type(".sofa-topic"), prompt: type("h1"), answer: type(".sofa-option > span"), timer: type(".sofa-seconds") };
   });
-  assert.equal(topic.family, "Nunito");
+  assert.equal(topic.family, prompt.family);
+  assert.equal(topic.weight, 600);
   assert.equal(prompt.family, "Familjen Grotesk Variable");
   assert.equal(answer.family, prompt.family);
   assert.equal(prompt.weight, 550);
   assert.equal(answer.weight, 450);
   assert.ok(answer.size < prompt.size && topic.size < prompt.size, "The question should be the main text");
   assert.equal(timer.numbers, "tabular-nums");
+}
+
+async function checkHeading(page) {
+  const box = await page.locator(".sofa-question").evaluate(card => {
+    const bounds = selector => card.querySelector(selector).getBoundingClientRect();
+    const heading = bounds(".sofa-heading");
+    const prompt = bounds("h1");
+    const status = bounds("header");
+    const icon = bounds(".subject-icon");
+    return {
+      inset: icon.left - prompt.left,
+      align: getComputedStyle(card.querySelector("h1")).textAlign,
+      gap: prompt.top + parseFloat(getComputedStyle(card.querySelector("h1")).paddingTop) - heading.bottom,
+      fits: heading.right <= status.left || heading.top >= status.bottom - 1,
+      overflow: Math.max(...[...card.querySelectorAll(".sofa-heading, .sofa-topic, h1")].map(el => el.scrollWidth - el.clientWidth)),
+    };
+  });
+  assert.equal(box.align, "left");
+  assert.ok(Math.abs(box.inset) <= 1 && box.gap > 0 && box.fits && box.overflow <= 1, JSON.stringify(box));
 }
 
 // Exercise the real TV renderer with fixed text. Long names and facts in the live
@@ -113,6 +133,7 @@ async function checkTVReveal(browser) {
         span.offsetHeight / parseFloat(getComputedStyle(span).lineHeight));
       assert.ok(lines > 1.5, "The wrapped fixture must actually use at least two lines");
     }
+    await checkHeading(page);
     await shot(page, `${prefix}-question`);
     const before = await boxes();
     socket.send(JSON.stringify({
@@ -122,6 +143,7 @@ async function checkTVReveal(browser) {
     }));
     await page.locator(".sofa-fact").waitFor();
     await checkTV(page);
+    await checkHeading(page);
     await shot(page, `${prefix}-reveal`);
     const after = await boxes();
     assert.equal(before.length, 5);
@@ -579,6 +601,7 @@ async function play(browser, client) {
       await Promise.all(all.map(checkType));
       await Promise.all([checkBackdrop(receiver, true), checkBackdrop(tv, false)]);
       await shot(mira, "phone");
+      await Promise.all(all.map(checkHeading));
       await shot(tv, "tv-question");
       await shot(receiver, "cast-question");
       await checkTV(tv);
@@ -688,6 +711,7 @@ async function play(browser, client) {
   await checkTV(receiver);
   await shot(otto, "long-category");
   await shot(receiver, "long-category-tv");
+  await Promise.all([otto, receiver].map(checkHeading));
   assert.equal(await mira.getByRole("button", { name: "Avbryt quiz" }).count(), 0);
   await mira.locator(".sofa-option").first().tap();
   await mira.locator(".sofa-option.chosen").waitFor();

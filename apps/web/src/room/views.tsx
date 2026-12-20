@@ -167,14 +167,14 @@ function paperTone(category: string) {
 function TopicHeading({ category, topic }: { category: string; topic: string }) {
   const repeated = category === topic;
   return <div className="sofa-heading">
-    <strong className={repeated ? "sofa-label" : "sofa-label sofa-category"}>
-      {subjectIcon(category)}{repeated ? "Kategori" : category}
-    </strong>
+    {!repeated && <strong className="sofa-label">{subjectIcon(category)}
+      <span className="sofa-category">{category}</span>
+    </strong>}
     <div className={repeated ? "sofa-topic sofa-category" : "sofa-topic"} role="heading" aria-level={2} aria-label={topic}>
+      {repeated && subjectIcon(category)}
       {topic.trim().split(/\s+/).map((word, i) =>
         <Fragment key={i}>{i > 0 && " "}<span>{word}</span></Fragment>)}
     </div>
-    <span className="sofa-underline" aria-hidden="true"><i /></span>
   </div>;
 }
 

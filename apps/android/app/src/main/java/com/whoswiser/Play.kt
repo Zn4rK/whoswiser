@@ -66,11 +66,10 @@ fun Play(game: Game, page: Screen.Play) {
     val waiting by remember(page.start) { derivedStateOf { elapsed < 0 } }
     val conceal = if (waiting) Modifier.clearAndSetSemantics { } else Modifier
     Column(Modifier.fillMaxWidth().questionPaper(q.category, intro).padding(Space.panel),
-        verticalArrangement = Arrangement.spacedBy(Space.group), horizontalAlignment = Alignment.CenterHorizontally) {
+        verticalArrangement = Arrangement.spacedBy(Space.item)) {
         MovingTopic(q, intro, originTop = 100.dp)
-        Box(Modifier.fillMaxWidth().then(conceal).reveal(intro), contentAlignment = Alignment.Center) {
-            Title(q.question, questionSize(q.question), centered = true, style = QuizType.question)
-        }
+        Title(q.question, questionSize(q.question), modifier = Modifier.fillMaxWidth().then(conceal).reveal(intro),
+            style = QuizType.question)
     }
     Column(conceal, verticalArrangement = Arrangement.spacedBy(Space.item)) {
         q.options.forEachIndexed { index, text ->

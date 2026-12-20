@@ -10,7 +10,7 @@ class TopicIntroTest {
         assertEquals(0f, at(0).word(0))
         assertTrue(at(30).word(0) > at(30).word(1))
         assertEquals(1f, at(180).word(8))
-        assertEquals(1f, at(220).underline)
+        assertEquals(1f, at(220).eyebrow)
         assertEquals(0f, at(235).settle)
         assertTrue(at(250).settle < .02f)
         assertTrue(at(475).settle > .92f)
@@ -39,11 +39,32 @@ class TopicIntroTest {
 
     @Test fun longHeadingsKeepEveryWordAtNormalAndAccessibleSizes() {
         assertEquals(listOf(0..1), topicLines(listOf(60, 50), 5, 340))
-        assertEquals(listOf(0..1, 2..2), topicLines(listOf(86, 28, 132), 5, 330))
+        assertEquals(listOf(0..1, 2..2), topicLines(listOf(86, 28, 132), 5, 240))
         assertEquals(listOf(0..0), topicLines(listOf(304), 5, 312))
         val words = listOf(170, 55, 184, 255)
         val rows = topicLines(words, 10, 290)
         assertEquals(words.indices.toList(), rows.flatMap { it.toList() })
         assertTrue(rows.all { row -> row.sumOf { words[it] } + (row.last - row.first) * 10 <= 290 })
+    }
+
+    @Test fun repeatIsAnnouncedOnceAndNeedsNoSeparator() {
+        assertNull(distinctTopic("Musik", " musik "))
+        assertNull(distinctTopic("Film", " "))
+        assertEquals("Oscars", distinctTopic("Film", "Oscars"))
+        assertEquals(TopicLayout(80, 26, 0, 0, 0, 0, 0), arrangeTopic(240, 80, 26, 0, 0, 0, 26, 8, 12))
+    }
+
+    @Test fun labelAndTopicAlignInlineOrStackWithinAvailableWidth() {
+        val inline = arrangeTopic(228, 90, 26, 110, 22, 22, 26, 8, 12)
+        assertEquals(228, inline.width)
+        assertEquals(26, inline.height)
+        assertEquals(2, inline.topicY)
+        val stacked = arrangeTopic(227, 90, 26, 110, 22, 22, 26, 8, 12)
+        assertEquals(34, stacked.topicX)
+        assertTrue(stacked.topicY >= 26)
+        assertTrue(stacked.chevronX + 12 < stacked.topicX)
+        val multiline = arrangeTopic(240, 140, 44, 196, 66, 22, 26, 8, 12)
+        assertEquals(230, multiline.width)
+        assertEquals(114, multiline.height)
     }
 }

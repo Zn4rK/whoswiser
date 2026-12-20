@@ -450,16 +450,16 @@ struct HostView: View {
             .overlay { QuestionCounter(index: room.index, total: room.total, scale: compact ? 0.9 : 1, room: true) }
             TopicTimeline(start: clock.start, started: started) { motion in
                 VStack(spacing: spacing) {
-                    VStack(spacing: spacing) {
+                    VStack(alignment: .leading, spacing: wide ? Space.detail : spacing) {
                         title.view(motion)
                         Text(question.question).font(.questionText(font)).lineSpacing(compact ? 1 : 2)
                             .accessibilityIdentifier("question-text")
-                            .multilineTextAlignment(.center)
+                            .multilineTextAlignment(.leading)
                             .lineLimit(wide ? 3 : 6).minimumScaleFactor(0.72)
-                            .frame(maxWidth: .infinity, maxHeight: wide ? 59 : compact ? 120 : 170)
+                            .frame(maxWidth: .infinity, maxHeight: wide ? 59 : compact ? 120 : 170, alignment: .leading)
                             .topicEntrance(motion.question).accessibilityHidden(!started)
                     }
-                    .padding(.horizontal, inset).padding(.vertical, wide ? Space.detail : inset)
+                    .padding(.horizontal, inset).padding(.vertical, wide ? Space.compact : inset)
                     .frame(width: size.width).questionPaper(question.category, motion: motion)
                     VStack(spacing: spacing) {
                         ForEach(0..<(wide ? 2 : 4), id: \.self) { row in

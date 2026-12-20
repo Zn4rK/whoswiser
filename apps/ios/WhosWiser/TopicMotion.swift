@@ -78,7 +78,6 @@ struct TopicMotion {
 
     var eyebrow: CGFloat { reduced ? 1 : ease(0, 130) }
     func word(_ index: Int) -> CGFloat { reduced ? 1 : ease(min(60, CGFloat(index) * 20), 180) }
-    var underline: CGFloat { reduced ? 1 : ease(65, 200) }
     /// Start and finish at rest. The last part of the movement overlaps the prompt's entrance.
     var travel: CGFloat {
         if reduced { return 0 }
@@ -95,7 +94,7 @@ struct TopicLines {
     let rows: [Range<Int>]
     let zoom: CGFloat
     let restingScale: CGFloat
-    let distance: CGFloat
+    let width: CGFloat
 
     init(words: [CGFloat], gap: CGFloat, width: CGFloat, height: CGFloat, singleLine: Bool = false) {
         let usable = max(1, width - 12)
@@ -105,7 +104,7 @@ struct TopicLines {
 
         var lines = [words.indices]
         var longest = length(words.indices)
-        if !singleLine, words.count > 1, longest * 1.4 > usable {
+        if !singleLine, words.count > 1, longest > usable {
             for split in 1..<words.count {
                 let first = 0..<split, second = split..<words.count
                 let widest = max(length(first), length(second))
@@ -119,6 +118,71 @@ struct TopicLines {
         let fit = usable / max(longest, 1)
         restingScale = min(1, fit)
         zoom = min(height < 320 ? 1.4 : 1.8, fit)
-        distance = min(210, max(0, min(height * 0.29, height - 150)))
+        self.width = longest
+    }
+}
+
+/// Keep a repeated category or placeholder out of the visible and spoken heading.
+struct TopicLabels {
+    let category, topic: String
+
+    init(category: String, topic: String) {
+        func clean(_ name: String) -> String {
+            let value = name.split(whereSeparator: { $0.isWhitespace }).joined(separator: " ")
+            return value.caseInsensitiveCompare("Kategori") == .orderedSame ? "" : value
+        }
+        let first = clean(category), second = clean(topic)
+        self.category = first.isEmpty ? (second.isEmpty ? "Blandat" : second) : first
+        self.topic = self.category.caseInsensitiveCompare(second) == .orderedSame ? "" : second
+    }
+}
+
+/// The category and topic move horizontally while on separate lines. They only
+/// join after both are at their final x positions, so they cannot cross in flight.
+struct TopicLayout {
+    let lines: TopicLines
+    let stacked: Bool
+    let categoryWidth, height, icon, scale, indent, separator: CGFloat
+    private let width, distance, lineHeight: CGFloat
+    private let hasTopic: Bool
+
+    init(content: CGSize, size: CGFloat, category: CGFloat, words: [CGFloat],
+         gap: CGFloat, lineHeight: CGFloat, compact: Bool) {
+        scale = max(1, size)
+        icon = (compact ? 24 : 26) * scale
+        width = max(1, content.width - 12 * scale) // Leave room for the corner fold.
+        categoryWidth = min(width, category + icon + 8 * scale)
+        separator = 22 * scale
+        hasTopic = !words.isEmpty
+        let natural = words.reduce(0, +) + gap * CGFloat(max(0, words.count - 1))
+        stacked = hasTopic && categoryWidth + separator + natural > width
+        indent = stacked ? icon + 8 * scale : categoryWidth + separator
+        lines = TopicLines(words: words, gap: gap, width: width - (stacked ? indent : 0) + 12,
+                           height: content.height, singleLine: compact || !stacked)
+        self.lineHeight = lineHeight
+        height = icon + (stacked ? 2 * scale + lineHeight * CGFloat(lines.rows.count) * lines.restingScale : 0)
+        distance = min(195, max(0, min(content.height * 0.25, content.height - height - 80 * scale)))
+    }
+
+    struct Frame {
+        let category, topic: CGRect
+        let categoryScale, topicScale, chevron: CGFloat
+    }
+
+    func frame(travel: CGFloat) -> Frame {
+        let across = max(0, (travel - 0.3) / 0.7)
+        let down = min(1, travel / 0.3)
+        let categoryZoom = min(hasTopic ? 1.2 : 1.65, width / max(1, categoryWidth))
+        let catScale = 1 + (categoryZoom - 1) * across
+        let cat = CGRect(x: (width - categoryWidth * catScale) * across / 2, y: distance * travel,
+                         width: categoryWidth * catScale, height: icon * catScale)
+        let zoom = lines.restingScale + (lines.zoom - lines.restingScale) * across
+        let topicWidth = lines.width * zoom
+        let restY = stacked ? icon + 2 * scale : (icon - lineHeight * lines.restingScale) / 2
+        let title = CGRect(x: indent * (1 - across) + (width - lines.width * lines.zoom) * across / 2,
+                           y: cat.minY + restY * (1 - down) + (cat.height + 6 * scale) * down,
+                           width: topicWidth, height: lineHeight * CGFloat(lines.rows.count) * zoom)
+        return Frame(category: cat, topic: title, categoryScale: catScale, topicScale: zoom,
+                     chevron: hasTopic ? max(0, 1 - down * 2) : 0)
     }
 }

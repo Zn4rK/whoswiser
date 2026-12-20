@@ -71,7 +71,7 @@ test guests. See [the full guide](../../README.md) for native hosting and deploy
 
 - React and TypeScript render all screens. `src/main.tsx` loads the room module on demand.
 - Panda CSS 2.0.1 generates utilities and styles into the ignored `styled-system/` folder.
-  Typography, spacing and keyframes live in `src/styles/theme.ts`. `src/ui/fonts.ts` loads local Nunito for the hero, topic and game numbers. Familjen Grotesk supplies the remaining text and loads extended Latin glyphs on demand.
+  Typography, spacing and keyframes live in `src/styles/theme.ts`. `src/ui/fonts.ts` loads local Nunito for the hero, results and game numbers. Familjen Grotesk supplies the remaining text and loads extended Latin glyphs on demand.
   Run `npm run styles -w @whoswiser/web` to regenerate after editing styles during development.
   Development startup, tests, type checking and production builds run it automatically.
 - `src/room/connection.ts` maintains one WebSocket per screen and reconciles unconfirmed

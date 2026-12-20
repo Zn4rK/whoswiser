@@ -37,8 +37,7 @@ The apps, web and Cast use [Familjen Grotesk](https://github.com/google/fonts/tr
 for the interface and game text. Both native builds bundle the same
 [variable font](brand/familjen_grotesk.ttf) and [license](brand/familjen_ofl.txt).
 The web uses local Fontsource subsets. There is no runtime font service.
-Reserve [Nunito](brand/OFL.txt) for the welcome headline, the animated topic and
-selected game numbers. Keep the warm ivory background clear around the cards.
+Reserve [Nunito](brand/OFL.txt) for the welcome headline, results and selected game numbers. Keep the warm ivory background clear around the cards.
 
 | Role | Familjen Grotesk weight |
 | --- | --- |
@@ -46,7 +45,7 @@ selected game numbers. Keep the warm ivory background clear around the cards.
 | Answer | 450 |
 | Label and category | 500 |
 | Question | 550 |
-| Section heading and primary action | 600 |
+| Topic, section heading and primary action | 600 |
 
 On phones, use 22–24 sp/pt for prompts and 17–18 sp/pt for choices. Mirrored
 screens and Cast scale text to fit. Type styles live in Android’s `Typography.kt`,
@@ -74,8 +73,10 @@ rounded outlines and solid fills. Each category has a single SVG in
 [`brand/Categories.xcassets`](brand/Categories.xcassets). iOS and Vite use the originals.
 Android bundles native vector drawables generated from the same paths.
 
-In all three modes the category icon, name, topic and underline move into the
-question header together and stay there through the reveal. Android, iOS, the
+The category icon, name and topic settle along the left edge of the question.
+Use a small chevron between the labels when they fit on a single line. Stack
+long labels and show identical names only once. The question below uses the
+same left inset. Keep the header in place through the reveal. Android, iOS, the
 guest web page and the Cast receiver share a 650 ms intro window before the
 20-second timer. Reduced motion keeps the header in place. Resuming a question
 uses the remaining time without replaying the entrance.

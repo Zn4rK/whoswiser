@@ -2,13 +2,14 @@ package com.whoswiser
 
 import android.animation.ValueAnimator
 import android.os.SystemClock
-import androidx.compose.foundation.background
+import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.*
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.Text
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.TransformOrigin
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.Layout
@@ -36,7 +37,6 @@ internal data class TopicIntro(val elapsed: Long, val motion: Boolean) {
     private val t = ((ms - 235) / 325f).coerceIn(0f, 1f)
     val settle = if (motion) 1f - (1f - t) * (1f - t) * (1f - t) * (1f + 3f * t) else 1f
     val eyebrow = if (motion) progress(0, 130) else 1f
-    val underline = if (motion) progress(65, 200) else 1f
 
     fun word(index: Int): Float {
         val delay = index.coerceAtMost(3) * 20
@@ -71,10 +71,10 @@ internal fun Modifier.reveal(intro: State<TopicIntro>, option: Int = -1): Modifi
     translationY = 12.dp.toPx() * (1f - visible)
 }
 
-/** Prefer one line if it can grow, then balance two lines. Larger accessibility fonts may need more. */
+/** Keep phrases on one line when possible, then balance two lines. Larger accessibility fonts may need more. */
 internal fun topicLines(widths: List<Int>, gap: Int, available: Int): List<IntRange> {
     val total = widths.sum() + gap * (widths.size - 1)
-    if (widths.size <= 1 || total * 1.45f <= available) return listOf(widths.indices)
+    if (widths.size <= 1 || total <= available) return listOf(widths.indices)
     var left = -gap
     var best = available + 1
     var cut = 0
@@ -101,82 +101,116 @@ internal fun topicLines(widths: List<Int>, gap: Int, available: Int): List<IntRa
     return lines + listOf(start..widths.lastIndex)
 }
 
-/** Measure once at the final text size. Only placement and transforms depend on the clock. */
+internal fun distinctTopic(category: String, topic: String): String? =
+    topic.trim().takeIf { it.isNotEmpty() && !it.equals(category.trim(), ignoreCase = true) }
+
+internal data class TopicLayout(
+    val width: Int, val height: Int, val categoryY: Int, val topicX: Int, val topicY: Int,
+    val chevronX: Int, val chevronY: Int,
+)
+
+/** Stack the complete topic under the category when the combined row won't fit.
+ * The chevron moves into the icon column, leaving the two text columns aligned. */
+internal fun arrangeTopic(
+    available: Int, categoryWidth: Int, categoryHeight: Int,
+    topicWidth: Int, topicHeight: Int, firstLineHeight: Int,
+    icon: Int, gap: Int, chevron: Int,
+): TopicLayout {
+    if (topicHeight == 0) return TopicLayout(categoryWidth, categoryHeight, 0, 0, 0, 0, 0)
+    val inlineX = categoryWidth + gap * 2 + chevron
+    if (inlineX + topicWidth <= available && topicHeight == firstLineHeight) {
+        val height = maxOf(categoryHeight, topicHeight)
+        return TopicLayout(inlineX + topicWidth, height, (height - categoryHeight) / 2,
+            inlineX, (height - topicHeight) / 2, categoryWidth + gap, (height - chevron) / 2)
+    }
+    val start = icon + gap
+    val top = categoryHeight + gap / 2
+    return TopicLayout(maxOf(categoryWidth, start + topicWidth), top + topicHeight, 0,
+        start, top, (icon - chevron) / 2, top + (firstLineHeight - chevron) / 2)
+}
+
+@Composable
+private fun TopicChevron(large: Boolean) {
+    Canvas(Modifier.size(if (large) 15.dp else 12.dp)) {
+        val middle = Offset(size.width * .66f, center.y)
+        val width = if (large) 2.dp.toPx() else 1.75.dp.toPx()
+        val color = Muted.copy(alpha = .7f)
+        drawLine(color, Offset(size.width * .36f, size.height * .2f), middle, width, StrokeCap.Round)
+        drawLine(color, middle, Offset(size.width * .36f, size.height * .8f), width, StrokeCap.Round)
+    }
+}
+
+/** Measure once at the final reading width. The same row grows and travels without reflow. */
 @Composable
 internal fun MovingTopic(
     q: Question, intro: State<TopicIntro>, modifier: Modifier = Modifier,
     originTop: Dp = 116.dp, large: Boolean = false,
 ) {
-    val words = remember(q.topic) { q.topic.trim().split(Regex("\\s+")) }
+    val topic = distinctTopic(q.category, q.topic)
+    val words = remember(topic) { topic?.split(Regex("\\s+")).orEmpty() }
     val screen = LocalConfiguration.current.screenHeightDp.dp
-    val repeated = q.category == q.topic
+    val icon = if (large) 32 else 26
     Layout(modifier = modifier.fillMaxWidth().clearAndSetSemantics {
         heading()
-        contentDescription = if (repeated) q.topic else "${q.category}, ${q.topic}"
+        contentDescription = if (topic == null) q.category else "${q.category}, $topic"
     }, content = {
         Row(horizontalArrangement = Arrangement.spacedBy(Space.tight), verticalAlignment = Alignment.CenterVertically) {
-            TopicIcon(q.category, if (large) 32 else 26)
-            Text(if (repeated) "Kategori" else q.category, style = QuizType.category,
-                color = Ink, fontSize = if (large) 19.sp else 15.sp,
-                lineHeight = if (large) 23.sp else 19.sp, textAlign = TextAlign.Center)
+            TopicIcon(q.category, icon)
+            Text(q.category, style = QuizType.category, color = if (topic == null) Ink else Muted,
+                fontSize = if (large) 19.sp else 15.sp, textAlign = TextAlign.Start)
         }
+        if (topic != null) TopicChevron(large)
         words.forEach { word ->
-            Text(word, style = QuizType.topic,
-                fontSize = if (large) 30.sp else 22.sp, lineHeight = if (large) 35.sp else 26.sp,
-                color = Ink, textAlign = TextAlign.Center)
+            Text(word, style = QuizType.topic, fontSize = if (large) 21.sp else 17.sp,
+                color = Ink, textAlign = TextAlign.Start)
         }
-        Spacer(Modifier.size(50.dp, 4.dp).background(Sun, CircleShape))
     }) { elements, constraints ->
         val width = constraints.maxWidth
-        val loose = androidx.compose.ui.unit.Constraints(maxWidth = width)
-        val label = elements.first().measure(loose)
-        val rule = elements.last().measure(loose)
-        val title = elements.subList(1, elements.lastIndex).map { it.measure(loose) }
-        val gap = 5.sp.roundToPx()
-        val rows = topicLines(title.map { it.width }, gap, width)
-        val widths = rows.map { row -> row.sumOf { title[it].width } + gap * (row.last - row.first) }
+        // Leave the folded corner clear, even with tighter landscape insets.
+        val available = (width - Space.item.roundToPx()).coerceAtLeast(1)
+        val gap = Space.tight.roundToPx()
+        val iconSize = icon.dp.roundToPx()
+        val label = elements.first().measure(androidx.compose.ui.unit.Constraints(maxWidth = available))
+        val arrow = elements.getOrNull(1)?.measure(androidx.compose.ui.unit.Constraints())
+        val textWidth = (available - iconSize - gap).coerceAtLeast(1)
+        val title = elements.drop(2).map { it.measure(androidx.compose.ui.unit.Constraints(maxWidth = textWidth)) }
+        val wordGap = (if (large) 5.sp else 4.sp).roundToPx()
+        val rows = if (title.isEmpty()) emptyList() else topicLines(title.map { it.width }, wordGap, textWidth)
+        val widths = rows.map { row -> row.sumOf { title[it].width } + wordGap * (row.last - row.first) }
         val heights = rows.map { row -> row.maxOf { title[it].height } }
-        val labelGap = Space.micro.roundToPx()
-        val ruleGap = Space.tight.roundToPx()
-        val labelHeight = label.height + labelGap
-        val titleHeight = heights.sum() + ruleGap + rule.height
-        val labelZoom = minOf(1.45f, width.toFloat() / label.width.coerceAtLeast(1))
-        val zoom = minOf(1.8f, width.toFloat() / widths.max().coerceAtLeast(1))
-        val bigHeight = labelHeight * labelZoom + titleHeight * zoom
-        val travel = (screen.toPx() * .40f - originTop.toPx() - bigHeight / 2f).coerceIn(0f, 180.dp.toPx())
-        // The mirrored landscape header is height-constrained. Shrink the same layers as a unit.
-        val height = labelHeight + titleHeight
-        val settled = minOf(1f, constraints.maxHeight.toFloat() / height.coerceAtLeast(1))
+        val line = arrangeTopic(available, label.width, label.height, widths.maxOrNull() ?: 0, heights.sum(),
+            heights.firstOrNull() ?: 0, iconSize, gap, arrow?.width ?: 0)
+        val settled = minOf(1f, constraints.maxHeight.toFloat() / line.height.coerceAtLeast(1))
+        val zoom = minOf(1.85f, (width + 20.dp.toPx()) / line.width.coerceAtLeast(1),
+            (screen.toPx() - originTop.toPx()).coerceAtLeast(1f) / line.height.coerceAtLeast(1))
+        val travel = (screen.toPx() * .40f - originTop.toPx() - line.height * zoom / 2f).coerceIn(0f, 180.dp.toPx())
+        val offset = (width - line.width * zoom) / 2f
 
-        layout(width, height.coerceIn(constraints.minHeight, constraints.maxHeight)) {
+        layout(width, line.height.coerceIn(constraints.minHeight, constraints.maxHeight)) {
             val frame = intro.value
             val remaining = 1f - frame.settle
             val scale = settled + (zoom - settled) * remaining
-            val eyebrowScale = settled + (labelZoom - settled) * remaining
-            var top = travel * remaining
-            fun Placeable.draw(x: Float, y: Float, factor: Float, opacity: Float, stretch: Float = 1f) {
+            fun Placeable.draw(x: Int, y: Int, opacity: Float) {
                 placeWithLayer(0, 0) {
                     transformOrigin = TransformOrigin(0f, 0f)
-                    translationX = x
-                    translationY = y + (1f - opacity) * 8.dp.toPx()
+                    translationX = offset * remaining + x * scale
+                    translationY = travel * remaining + y * scale + (1f - opacity) * 8.dp.toPx()
                     alpha = opacity
-                    scaleX = factor * stretch
-                    scaleY = factor
+                    scaleX = scale
+                    scaleY = scale
                 }
             }
-
-            label.draw((width - label.width * eyebrowScale) / 2, top, eyebrowScale, frame.eyebrow)
-            top += labelHeight * eyebrowScale
+            label.draw(0, line.categoryY, frame.eyebrow)
+            arrow?.draw(line.chevronX, line.chevronY, frame.word(0))
+            var top = line.topicY
             rows.forEachIndexed { index, row ->
-                var x = (width - widths[index] * scale) / 2
+                var x = line.topicX
                 for (i in row) {
-                    title[i].draw(x, top, scale, frame.word(i))
-                    x += (title[i].width + gap) * scale
+                    title[i].draw(x, top, frame.word(i))
+                    x += title[i].width + wordGap
                 }
-                top += heights[index] * scale
+                top += heights[index]
             }
-            rule.draw((width - rule.width * scale * frame.underline) / 2, top + ruleGap * scale,
-                scale, frame.underline, frame.underline)
         }
     }
 }

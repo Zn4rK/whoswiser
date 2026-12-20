@@ -84,7 +84,6 @@ final class TopicMotionTests: XCTestCase {
         for ms in stride(from: 235, through: 650, by: 10) {
             XCTAssertLessThanOrEqual(frame(ms).travel, frame(ms - 1).travel)
             XCTAssertEqual(frame(ms).word(0), 1)
-            XCTAssertEqual(frame(ms).underline, 1)
         }
         for ms in [650, 2000, 25_000] {
             XCTAssertEqual(frame(ms).travel, 0)
@@ -100,6 +99,32 @@ final class TopicMotionTests: XCTestCase {
             XCTAssertEqual(frame.word(2), 1)
             XCTAssertEqual(frame.answer(0), ms > 0 ? 0 : 1)
             XCTAssertEqual(frame.question, frame.answer(3))
+        }
+    }
+
+    func testOneLabelForRepeatedOrMissingTopics() {
+        XCTAssertEqual(TopicLabels(category: "Sport", topic: " SPORT ").topic, "")
+        XCTAssertEqual(TopicLabels(category: "Historia", topic: "Kategori").topic, "")
+        let generic = TopicLabels(category: "Kategori", topic: "Vikingar")
+        XCTAssertEqual(generic.category, "Vikingar")
+        XCTAssertEqual(generic.topic, "")
+        XCTAssertEqual(TopicLabels(category: "Musik", topic: "Opera").topic, "Opera")
+    }
+
+    func testTopicDoesNotCrossCategoryDuringTheIntro() {
+        for width in [228, 295, 350, 492, 700] {
+            let layout = TopicLayout(content: CGSize(width: width, height: 205), size: 1,
+                                     category: 185, words: [130, 77], gap: 5, lineHeight: 21, compact: width > 400)
+            XCTAssertEqual(layout.stacked, width < 400)
+            for i in 0...100 {
+                let frame = layout.frame(travel: CGFloat(i) / 100)
+                XCTAssertFalse(frame.category.intersects(frame.topic))
+                XCTAssertLessThanOrEqual(max(frame.category.maxX, frame.topic.maxX), CGFloat(width))
+                if i == 0 {
+                    XCTAssertEqual(frame.category.minX, 0)
+                    XCTAssertLessThanOrEqual(frame.topic.maxY, layout.height + 0.01)
+                }
+            }
         }
     }
 

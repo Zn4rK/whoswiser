@@ -64,18 +64,18 @@ struct PlayView: View {
                     TopicTimeline(start: start, started: started) { motion in
                         ScrollView {
                             VStack(spacing: compact ? Space.item : Space.card) {
-                                VStack(spacing: compact ? Space.item : Space.row) {
+                                VStack(alignment: .leading, spacing: compact ? Space.compact : Space.item) {
                                     title.view(motion)
                                     Text(question.question)
                                         .accessibilityIdentifier("question-text")
                                         .font(.questionText(compact || question.question.count > 85 ? 22 : 24))
                                         .lineSpacing(compact ? 1 : 2)
-                                        .multilineTextAlignment(.center).foregroundStyle(Color.ink)
+                                        .multilineTextAlignment(.leading).foregroundStyle(Color.ink)
                                         .lineLimit(compact ? 6 : 8).minimumScaleFactor(0.78)
-                                        .frame(maxWidth: .infinity, maxHeight: compact ? 130 : 224)
+                                        .frame(maxWidth: .infinity, maxHeight: compact ? 130 : 224, alignment: .leading)
                                         .topicEntrance(motion.question).accessibilityHidden(!started)
                                 }
-                                .padding(inset).frame(width: width).frame(minHeight: compact ? 174 : 208)
+                                .padding(inset).frame(width: width).frame(minHeight: compact ? 130 : 158)
                                 .questionPaper(question.category, motion: motion)
                                 VStack(spacing: compact ? Space.compact : Space.item) {
                                     ForEach(question.options.indices, id: \.self) { i in
@@ -294,71 +294,55 @@ struct TopicTimeline<Content: View>: View {
     }
 }
 
-/// Measure once per viewport, outside the display-link timeline. The icon, label,
-/// title words and underline remain mounted all the way through the verdict.
+/// Measure once per viewport, outside the display-link timeline. The same words
+/// travel into place and stay mounted through feedback.
 @MainActor
 struct TopicHeading {
-    let question: Question
-    let words: [String]
-    let lines: TopicLines
-    let gap: CGFloat
-    let lineHeight: CGFloat
-
-    let compact: Bool
-    let size: CGFloat
+    private let labels: TopicLabels
+    private let words: [String]
+    private let layout: TopicLayout
+    private let gap, contentWidth: CGFloat
     private let titleFont, categoryFont: Font
-    private let compactZoom: CGFloat
-    private let categoryWidth: CGFloat
-    private let topicWidth: CGFloat
-    var restingHeight: CGFloat {
-        compact ? max(lineHeight, 26 * size) + 8 * size : 46 * size + lineHeight * CGFloat(lines.rows.count)
-    }
+    var restingHeight: CGFloat { layout.height }
 
     init(_ question: Question, content: CGSize, compact: Bool = false, size: CGFloat = 1) {
-        self.question = question
-        self.compact = compact
-        self.size = size
-        let fontSize = (compact ? 19 : 22) * size
-        let font = TopicType.title(fontSize)
+        contentWidth = max(1, content.width)
+        labels = TopicLabels(category: question.category, topic: question.topic)
+        let font = TopicType.title((compact ? 16 : 17) * max(1, size))
+        let caption = TopicType.category((compact ? 15 : 16) * max(1, size))
         titleFont = Font(font)
-        func width(_ word: String) -> CGFloat { ceil((word as NSString).size(withAttributes: [.font: font]).width) }
-        words = question.topic.split(whereSeparator: { $0.isWhitespace }).map(String.init)
-        lineHeight = ceil(font.lineHeight)
-        gap = width(" ")
-        let widths = words.map(width)
-        let available = max(1, content.width)
-        let caption = TopicType.category(15 * size)
         categoryFont = Font(caption)
-        let label = (question.category as NSString).size(withAttributes: [.font: caption]).width
-        categoryWidth = min(available * 0.44, ceil(label) + 37 * size)
-        let reserved = compact ? categoryWidth + Space.row * size : 0
-        lines = TopicLines(words: widths, gap: gap, width: available - reserved,
-                           height: content.height, singleLine: compact)
-        topicWidth = (widths.reduce(0, +) + gap * CGFloat(max(0, words.count - 1))) * lines.restingScale
-        compactZoom = min(1.65, available / max(1, reserved + topicWidth))
+        func width(_ word: String) -> CGFloat { ceil((word as NSString).size(withAttributes: [.font: font]).width) }
+        words = labels.topic.split(separator: " ").map(String.init)
+        gap = width(" ")
+        let label = (labels.category as NSString).size(withAttributes: [.font: caption]).width
+        layout = TopicLayout(content: content, size: size, category: ceil(label) + 1,
+                             words: words.map(width), gap: gap, lineHeight: ceil(font.lineHeight), compact: compact)
     }
 
     func view(_ motion: TopicMotion) -> some View {
-        let travel = motion.travel
-        let scale = lines.restingScale + (compact ? 0 : (lines.zoom - lines.restingScale) * travel)
-        let extra = max(0, scale - 1) * lineHeight * CGFloat(lines.rows.count) / 2
-        let layout = compact ? AnyLayout(HStackLayout(spacing: Space.row * size)) : AnyLayout(VStackLayout(spacing: Space.compact * size))
-        return VStack(spacing: (compact ? Space.detail : Space.compact) * size) {
-            layout {
-                HStack(spacing: Space.compact * size) {
-                    CategoryIcon(category: question.category, size: 26 * size)
-                        .scaleEffect(1 + (compact ? 0 : 0.55 * travel), anchor: .trailing)
-                    Text(question.category).font(categoryFont).foregroundStyle(Color.muted)
-                        .lineLimit(1).minimumScaleFactor(0.72).accessibilityIdentifier("room-category")
-                }
-                .frame(width: compact ? categoryWidth : nil)
-                .padding(.horizontal, compact ? 0 : Space.row)
-                .offset(y: -extra - (compact ? 0 : 10 * travel) + 6 * (1 - motion.eyebrow))
-                .opacity(motion.eyebrow)
-                VStack(spacing: 0) {
-                    ForEach(lines.rows.indices, id: \.self) { row in
+        let frame = layout.frame(travel: motion.travel)
+        let size = layout.scale
+        return ZStack(alignment: .topLeading) {
+            HStack(spacing: Space.compact * size) {
+                CategoryIcon(category: labels.category, size: layout.icon)
+                Text(labels.category).font(categoryFont).foregroundStyle(Color.muted)
+                    .lineLimit(1).minimumScaleFactor(0.65).accessibilityIdentifier("room-category")
+            }
+            .frame(width: layout.categoryWidth, height: layout.icon, alignment: .leading)
+            .scaleEffect(frame.categoryScale, anchor: .topLeading)
+            .offset(x: frame.category.minX, y: frame.category.minY + 6 * (1 - motion.eyebrow))
+            .opacity(motion.eyebrow)
+            if !words.isEmpty {
+                Image(systemName: "chevron.right").font(.system(size: 10 * size, weight: .semibold))
+                    .foregroundStyle(Color.muted.opacity(0.72)).accessibilityHidden(true)
+                    .position(x: layout.stacked ? layout.icon / 2 : layout.indent - layout.separator / 2,
+                              y: frame.topic.minY + frame.topic.height / CGFloat(layout.lines.rows.count) / 2)
+                    .opacity(frame.chevron)
+                VStack(alignment: .leading, spacing: 0) {
+                    ForEach(layout.lines.rows.indices, id: \.self) { row in
                         HStack(spacing: gap) {
-                            ForEach(lines.rows[row], id: \.self) { index in
+                            ForEach(layout.lines.rows[row], id: \.self) { index in
                                 let rise = motion.word(index)
                                 Text(words[index]).fixedSize().opacity(rise).offset(y: 8 * (1 - rise))
                             }
@@ -366,18 +350,14 @@ struct TopicHeading {
                     }
                 }
                 .font(titleFont).foregroundStyle(Color.ink)
-                .fixedSize().scaleEffect(scale)
-                .frame(width: compact ? topicWidth : nil)
+                .fixedSize().scaleEffect(frame.topicScale, anchor: .topLeading)
+                .offset(x: frame.topic.minX, y: frame.topic.minY)
                 .accessibilityElement(children: .ignore)
-                .accessibilityLabel(question.topic).accessibilityIdentifier("play-topic")
+                .accessibilityLabel(labels.topic).accessibilityIdentifier("play-topic")
                 .accessibilityAddTraits(.isHeader)
             }
-            Capsule().fill(Color.sun).frame(width: 50 * size, height: 4 * size)
-                .scaleEffect(x: motion.underline * (1 + travel * 0.65), y: 1 + travel * 0.5)
-                .offset(y: extra + 8 * travel).accessibilityHidden(true)
         }
-        .scaleEffect(compact ? 1 + (compactZoom - 1) * travel : 1)
-        .offset(y: (lines.distance + 8) * travel)
+        .frame(width: contentWidth, height: restingHeight, alignment: .topLeading)
         .zIndex(1)
     }
 }

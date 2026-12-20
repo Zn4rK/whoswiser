@@ -100,7 +100,7 @@ fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
                         Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()),
                             verticalArrangement = Arrangement.spacedBy(Space.item)) {
                             room.correctChoice?.let { index ->
-                                FitText("Rätt svar · ${q.options[index]}", Modifier.fillMaxWidth(), 24, Good)
+                                FitText("Rätt svar · ${q.options[index]}", Modifier.fillMaxWidth(), 24, Good, TextAlign.Start)
                             }
                             if (wide) {
                                 Row(horizontalArrangement = Arrangement.spacedBy(Space.item)) {
@@ -228,24 +228,15 @@ private fun ColumnScope.StageQuestion(
     val room = page.room
     val haptic = LocalHapticFeedback.current
     val gap = if (short) Space.micro else Space.tight
-    val weight = if (wide) 1.45f else if (columns == 1) 2.45f else 1.9f
+    val weight = if (wide) 1.55f else if (columns == 1) 2.15f else 1.9f
     val paper = Modifier.weight(weight).fillMaxWidth().questionPaper(q.category, turn.intro, short)
         .padding(horizontal = Space.group, vertical = if (short) Space.micro else Space.tight)
-    if (wide) {
-        Row(paper, verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.group)) {
-            MovingTopic(q, turn.intro, Modifier.weight(1f), originTop = 72.dp, large = big)
-            FitText(q.question, Modifier.weight(1.7f).fillMaxHeight().then(turn.reveal()),
-                if (big) 52 else 30, style = QuizType.question)
-        }
-    } else {
-        BoxWithConstraints(paper) {
-            val cap = maxHeight * .48f
-            Column(Modifier.fillMaxSize(), horizontalAlignment = Alignment.CenterHorizontally,
-                verticalArrangement = Arrangement.spacedBy(gap, Alignment.CenterVertically)) {
-                MovingTopic(q, turn.intro, Modifier.heightIn(max = cap), originTop = 72.dp, large = big)
-                FitText(q.question, Modifier.weight(1f, fill = false).fillMaxWidth().then(turn.reveal()),
-                    if (big) 56 else 30, style = QuizType.question)
-            }
+    BoxWithConstraints(paper) {
+        val cap = maxHeight * if (wide) .38f else .46f
+        Column(Modifier.fillMaxSize(), verticalArrangement = Arrangement.spacedBy(gap, Alignment.CenterVertically)) {
+            MovingTopic(q, turn.intro, Modifier.heightIn(max = cap), originTop = 72.dp, large = big)
+            FitText(q.question, Modifier.weight(1f, fill = false).fillMaxWidth().then(turn.reveal()),
+                if (big) 52 else 30, align = TextAlign.Start, style = QuizType.question)
         }
     }
     repeat(4 / columns) { row ->

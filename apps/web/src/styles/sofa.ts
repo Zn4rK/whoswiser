@@ -320,7 +320,8 @@ export const sofa = defineGlobalStyles({
   ".sofa-question": {
     "--paper": "#E9E2FF", "--fold": "#CABBFB",
     display: "grid",
-    gridTemplateColumns: "minmax(0, 1fr)",
+    gridTemplateColumns: `${space.inset} minmax(0, 1fr) ${space.inset}`,
+    textAlign: "left",
     width: "100%",
     alignItems: "center",
     isolation: "isolate"
@@ -329,7 +330,7 @@ export const sofa = defineGlobalStyles({
   ".sofa-question[data-tone=mint]": { "--paper": "#D4F5E9", "--fold": "#93E4CB" },
   ".sofa-question[data-tone=butter]": { "--paper": "#FFEEBB", "--fold": "#FFD66C" },
   ".sofa-paper": {
-    gridArea: "2 / 1 / 4",
+    gridArea: "2 / 1 / 4 / -1",
     alignSelf: "stretch",
     position: "relative",
     background: "var(--paper)",
@@ -346,7 +347,7 @@ export const sofa = defineGlobalStyles({
     background: "var(--fold)"
   },
   ".sofa-stage header": {
-    gridArea: "1 / 1",
+    gridArea: "1 / 1 / auto / -1",
     display: "grid",
     gridTemplateColumns: "minmax(0, 1fr) auto minmax(0, 1fr)",
     alignItems: "center",
@@ -383,55 +384,64 @@ export const sofa = defineGlobalStyles({
   ".sofa-timer.urgent": { color: "#BC3429" },
   ".sofa-closed": { background: "white", borderRadius: "50%" },
   ".sofa-closed svg": { width: "1.55em", height: "1.55em" },
+  // Keep the chevron in the icon column if the topic needs its own row.
+  // The text starts one icon and one gap from the edge in both rows.
   ".sofa-heading": {
-    gridArea: "2 / 1",
-    justifySelf: "center",
+    gridArea: "2 / 2",
+    justifySelf: "start",
     display: "flex",
-    flexDirection: "column",
+    flexWrap: "wrap",
     alignItems: "center",
-    padding: "1em 1.6em 0",
-    gap: space.detail,
+    marginTop: space.inset,
+    marginRight: space.inset,
+    rowGap: space.detail,
     minWidth: "0",
-    maxWidth: "100%",
-    overflowWrap: "anywhere",
-    textWrap: "balance"
+    overflowWrap: "anywhere"
   },
   ".sofa-label": {
     ...typography.label,
     display: "flex",
     alignItems: "center",
-    color: "#48346e",
+    color: "var(--colors-muted)",
     gap: space.tight,
-    maxWidth: "100%",
-    fontSize: ".85em"
+    fontSize: ".85em",
+    "--subject-size": "1.7em"
   },
   ".sofa-topic": {
-    ...typography.topic,
-    fontSize: "1.16em",
+    ...typography.action,
+    fontSize: ".94em",
+    position: "relative",
     maxWidth: "100%"
+  },
+  ".sofa-topic .subject-icon": {
+    marginRight: space.tight,
+    "--subject-size": "1.68em"
+  },
+  ".sofa-label + .sofa-topic": { paddingLeft: `calc(1.54em + ${space.tight})` },
+  ".sofa-label + .sofa-topic::before": {
+    content: '""',
+    position: "absolute",
+    top: ".6em",
+    left: ".77em",
+    width: ".38em",
+    height: ".38em",
+    borderTop: ".12em solid",
+    borderRight: ".12em solid",
+    color: "var(--colors-muted)",
+    opacity: ".65",
+    transform: "translate(-50%, -50%) rotate(45deg)"
   },
   ".sofa-topic span": {
     display: "inline-block",
     maxWidth: "100%"
   },
-  ".sofa-underline": {
-    width: "2.9em",
-    height: ".225em",
-    marginTop: ".1em"
-  },
-  ".sofa-underline i": {
-    display: "block",
-    height: "100%",
-    borderRadius: "1em",
-    background: "#FFBD24"
-  },
   ".sofa-stage h1": {
     ...typography.prompt,
-    gridArea: "3 / 1",
+    gridArea: "3 / 2 / auto / -2",
     color: "var(--colors-ink)",
-    padding: ".6em .8em .85em",
+    paddingBlock: `${space.item} ${space.card}`,
     fontSize: "clamp(1.35em, 5.4vmin, 2em)",
-    textWrap: "balance"
+    textWrap: "pretty"
   },
   ".sofa-options": {
     display: "grid",
@@ -842,20 +852,23 @@ export const sofa = defineGlobalStyles({
     },
     // Reserve the same rows while playing and when showing everyone's answers.
     ".sofa.tv .sofa-stage": { width: "100%", gap: ".61em" },
+    ".sofa.tv .sofa-question": {
+      gridTemplateColumns: "1.2em minmax(0, 1fr) auto 1.2em"
+    },
     ".sofa.tv .sofa-stage header": {
-      gridArea: "2 / 1",
-      padding: ".62em 1.55em 0",
-      marginBottom: "0"
+      gridArea: "2 / 3",
+      display: "flex",
+      gap: space.inset,
+      margin: ".75em .38em 0 0"
     },
     ".sofa.tv .sofa-stage header .wordmark": { display: "none" },
-    ".sofa.tv .sofa-count": { justifySelf: "start" },
     ".sofa.tv .sofa-heading": {
-      maxWidth: "calc(100% - 17em)",
-      padding: ".62em 0 0"
+      marginTop: ".75em",
+      fontSize: "1.1em"
     },
     ".sofa.tv .sofa-stage h1": {
       fontSize: "1.78em",
-      padding: ".32em .7em .49em",
+      paddingBlock: ".22em .55em",
       lineHeight: "1.13"
     },
     ".sofa.tv .sofa-summary": {
@@ -933,7 +946,6 @@ export const sofa = defineGlobalStyles({
     ".sofa-stage": {
       gap: space.item
     },
-    ".sofa-topic:has(span + span)": { maxWidth: "min(100%, max(68vw, 10em))" },
     ".sofa-stage h1": {
       fontSize: "1.28em"
     },
@@ -959,6 +971,6 @@ export const sofa = defineGlobalStyles({
   },
   "@media (max-width: 660px) and (max-height: 700px)": {
     ".sofa-stage, .sofa-options": { gap: space.tight },
-    ".sofa-stage h1": { fontSize: "1.2em", padding: space.item }
+    ".sofa-stage h1": { fontSize: "1.2em", paddingBlock: `${space.tight} ${space.inset}` }
   }
 });

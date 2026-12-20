@@ -263,18 +263,11 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question, turn: RoomT
     val paper = Modifier.fillMaxWidth().questionPaper(q.category, turn.intro, compact)
         .padding(horizontal = Space.group, vertical = if (compact) Space.tight else Space.group)
     val prompt = questionSize(q.question)
-    if (wide) {
-        Row(paper, verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.group)) {
-            MovingTopic(q, turn.intro, Modifier.weight(1f).heightIn(max = 72.dp), originTop = 80.dp)
-            FitText(q.question, Modifier.weight(1.7f).heightIn(max = 84.dp).then(turn.reveal()), prompt, style = QuizType.question)
-        }
-    } else {
-        Column(paper, horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.spacedBy(if (compact) Space.tight else Space.item)) {
-            MovingTopic(q, turn.intro, Modifier.heightIn(max = if (compact) 72.dp else 100.dp), originTop = 152.dp)
-            FitText(q.question, Modifier.fillMaxWidth().heightIn(max = if (compact) 80.dp else 116.dp).then(turn.reveal()),
-                prompt, style = QuizType.question)
-        }
+    Column(paper, verticalArrangement = Arrangement.spacedBy(if (compact) Space.tight else Space.item)) {
+        MovingTopic(q, turn.intro, Modifier.heightIn(max = if (wide) 48.dp else if (compact) 72.dp else 100.dp),
+            originTop = if (wide) 80.dp else 152.dp)
+        FitText(q.question, Modifier.fillMaxWidth().heightIn(max = if (wide) 68.dp else if (compact) 80.dp else 116.dp)
+            .then(turn.reveal()), prompt, align = androidx.compose.ui.text.style.TextAlign.Start, style = QuizType.question)
     }
     val columns = if (wide || LocalConfiguration.current.screenHeightDp < 600) 2 else 1
     val gap = if (compact) Space.tight else Space.item

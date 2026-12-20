@@ -31,12 +31,13 @@ internal object QuizType {
     val choice = body.copy(fontWeight = FontWeight(450), fontSize = 18.sp, lineHeight = 1.28.em)
     val code = label.copy(fontSize = 24.sp, letterSpacing = .035.em, fontFeatureSettings = "tnum")
 
-    // The owl's greeting, moving headline and game numbers are the only illustrated type treatments.
+    val topic = heading.copy(fontSize = 17.sp, lineHeight = 1.24.em)
+
+    // Reserve the rounded type for the owl's greeting and game numbers.
     val welcome = heading.copy(fontFamily = nunito, fontWeight = FontWeight.ExtraBold,
         fontSize = 36.sp, lineHeight = 1.15.em, letterSpacing = (-.02).em)
-    val topic = heading.copy(fontFamily = nunito, fontWeight = FontWeight.Bold,
-        fontSize = 22.sp, lineHeight = 1.18.em)
-    val number = topic.copy(fontSize = 26.sp, fontFeatureSettings = "tnum")
+    val number = heading.copy(fontFamily = nunito, fontWeight = FontWeight.Bold,
+        fontSize = 26.sp, lineHeight = 1.18.em, fontFeatureSettings = "tnum")
     val score = number.copy(fontSize = 32.sp)
     val total = label.copy(fontSize = 18.sp, fontFeatureSettings = "tnum")
 }

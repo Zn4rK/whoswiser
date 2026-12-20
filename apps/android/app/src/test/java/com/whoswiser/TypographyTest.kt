@@ -25,6 +25,8 @@ class TypographyTest {
         assertEquals(FontWeight(450), QuizType.choice.fontWeight)
         assertEquals(FontWeight.Medium, QuizType.label.fontWeight)
         assertEquals(FontWeight(550), QuizType.question.fontWeight)
+        assertEquals(FontWeight.SemiBold, QuizType.topic.fontWeight)
+        assertEquals(17.sp, QuizType.topic.fontSize)
         assertEquals(FontWeight.SemiBold, QuizType.heading.fontWeight)
         assertEquals(FontWeight.SemiBold, QuizType.action.fontWeight)
         assertEquals(QuizType.action, gameTypography.labelLarge)
@@ -36,8 +38,8 @@ class TypographyTest {
 
     @Test fun onlyGreetingUsesHeaviestWeightAndScoreboardKeepsAlignedDigits() {
         assertEquals(FontWeight.ExtraBold, QuizType.welcome.fontWeight)
-        assertNotEquals(QuizType.body.fontFamily, QuizType.topic.fontFamily)
-        for (role in listOf(QuizType.topic, QuizType.number, QuizType.score)) {
+        assertEquals(QuizType.body.fontFamily, QuizType.topic.fontFamily)
+        for (role in listOf(QuizType.number, QuizType.score)) {
             assertEquals(QuizType.welcome.fontFamily, role.fontFamily)
             assertEquals(FontWeight.Bold, role.fontWeight)
         }

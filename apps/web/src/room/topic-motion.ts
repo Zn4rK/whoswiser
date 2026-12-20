@@ -11,20 +11,14 @@ export function remainingTime(now: number, deadline: number, duration: number) {
 
 type Bounds = Pick<DOMRect, "width" | "height" | "top" | "left">;
 
-// Keep the final line breaks throughout. Only the scale and position of each layer change.
-export function topicPlacement(stage: Bounds, label: Bounds, title: Bounds, height: number) {
-  const width = Math.max(1, stage.width - 12);
-  const zoom = (rect: Bounds, limit: number) => Math.max(1, Math.min(limit, width / Math.max(1, rect.width)));
-  const labelScale = zoom(label, 1.45);
-  const titleScale = zoom(title, height < 400 ? 1.4 : 1.8);
-  const center = stage.left + stage.width / 2;
-  const dx = center - (title.left + title.width / 2);
-  const extra = (titleScale - 1) * title.height / 2 + label.height * .25;
-  const dy = Math.max(extra + (labelScale - 1) * label.height, height * .44 - (title.top + title.height / 2));
+// Keep the final line breaks and move the row as a unit so the category
+// and topic cannot pass through one another on the way to the left inset.
+export function topicPlacement(stage: Bounds, heading: Bounds, height: number) {
+  const scale = Math.max(1, Math.min(height < 400 ? 1.4 : 1.8, (stage.width - 12) / Math.max(1, heading.width)));
   return {
-    dx, dy, titleScale, labelScale,
-    labelY: dy - extra - (labelScale - 1) * label.height / 2,
-    ruleY: dy + extra,
+    dx: stage.left + stage.width / 2 - (heading.left + heading.width / 2),
+    dy: Math.max((scale - 1) * heading.height / 2, height * .44 - (heading.top + heading.height / 2)),
+    scale,
   };
 }
 
@@ -33,11 +27,8 @@ export function topicPlacement(stage: Bounds, label: Bounds, title: Bounds, heig
 export function playTopicIntro(stage: HTMLElement, start: number) {
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
   if (reduced.matches || !stage.animate || performance.now() >= start) return;
-  const label = stage.querySelector<HTMLElement>(".sofa-label")!;
-  const topic = stage.querySelector<HTMLElement>(".sofa-topic")!;
-  const rule = stage.querySelector<HTMLElement>(".sofa-underline")!;
-  const placement = topicPlacement(stage.getBoundingClientRect(), label.getBoundingClientRect(),
-    topic.getBoundingClientRect(), window.innerHeight);
+  const heading = stage.querySelector<HTMLElement>(".sofa-heading")!;
+  const placement = topicPlacement(stage.getBoundingClientRect(), heading.getBoundingClientRect(), window.innerHeight);
   const animations: Animation[] = [];
   const out = "cubic-bezier(.333,1,.667,1)";
   const settle = "cubic-bezier(.3,0,.32,1)";
@@ -47,20 +38,14 @@ export function playTopicIntro(stage: HTMLElement, start: number) {
     motion.startTime = start - TOPIC_INTRO_MS;
     animations.push(motion);
   }
-  function travel(target: Element, y: number, scale: string) {
-    const transform = `translate(${placement.dx}px, ${y}px) scale(${scale})`;
-    cue(target, 235, 560, { transform }, { transform: "none" }, settle);
-  }
   function rise(target: Element, begin: number, end: number) {
     cue(target, begin, end, { opacity: 0, transform: "translateY(.4em)" }, { opacity: 1, transform: "none" });
   }
 
-  travel(label, placement.labelY, String(placement.labelScale));
-  travel(topic, placement.dy, String(placement.titleScale));
-  travel(rule, placement.ruleY, "1.65, 1.5");
-  cue(label, 0, 130, { opacity: 0 }, { opacity: 1 });
-  topic.querySelectorAll("span").forEach((word, i) => rise(word, Math.min(i * 20, 60), 180));
-  cue(rule.firstElementChild!, 65, 200, { transform: "scaleX(0)" }, { transform: "none" });
+  const { dx, dy, scale } = placement;
+  cue(heading, 235, 560, { transform: `translate(${dx}px, ${dy}px) scale(${scale})` }, { transform: "none" }, settle);
+  cue(heading, 0, 130, { opacity: 0 }, { opacity: 1 });
+  heading.querySelectorAll(".sofa-topic span").forEach((word, i) => rise(word, Math.min(i * 20, 60), 180));
   cue(stage.querySelector(".sofa-paper")!, 375, 560, { opacity: 0 }, { opacity: 1 });
   rise(stage.querySelector("h1")!, 475, 610);
   stage.querySelectorAll(".sofa-option").forEach((option, i) => rise(option, 505 + i * 12, TOPIC_INTRO_MS));

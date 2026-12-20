@@ -44,7 +44,7 @@ extension Font {
 /// Measure and draw the travelling heading with the same font instances.
 enum TopicType {
     static func title(_ size: CGFloat) -> UIFont {
-        UIFont(name: "Nunito-Bold", size: size) ?? .systemFont(ofSize: size, weight: .semibold)
+        ReadingType.heading.font(size)
     }
 
     static func category(_ size: CGFloat) -> UIFont { ReadingType.label.font(size) }
