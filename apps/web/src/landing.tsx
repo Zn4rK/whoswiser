@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from "react";
-import { APP_NAME, CATEGORIES, RoomCodeSchema } from "@whoswiser/shared";
+import { APP_NAME, CATEGORIES, RoomCodeSchema, TOPIC_INTRO_MS, type CategoryId } from "@whoswiser/shared";
 import { wordmark } from "./ui/brand";
 import { arrowUpIcon, checkIcon, svg } from "./ui/dom";
 import { subjectIcon } from "./ui/subjects";
+import { SubjectModel, TopicModels } from "./ui/topic-art";
 import { arrow, FeatureHeading, ModeArt, phoneIcon, Playroom, tvIcon } from "./ui/playroom";
 
 declare const __CATEGORY_TOTALS__: Record<string, number>;
@@ -101,6 +102,73 @@ function TelevisionExample() {
   </div>;
 }
 
+// Short examples keep the bank and its answer keys out of the landing page.
+const examples: Record<CategoryId, string> = {
+  geografi: "Öar och floder",
+  "flaggor-och-huvudstader": "Flaggor och valutor",
+  historia: "Romarriket och fredsslut",
+  "kungligheter-och-makthavare": "Slott och drottningar",
+  vetenskap: "Kemi och Nobelpris",
+  rymden: "Planeter och galaxer",
+  "teknik-och-uppfinningar": "Mobiler och uppfinnare",
+  "kropp-och-knopp": "Hjärnan och skelettet",
+  djur: "Kattdjur och dinosaurier",
+  "natur-och-vader": "Vulkaner och moln",
+  "sprak-och-ord": "Lånord och ortnamn",
+  litteratur: "Fantasy och klassiker",
+  "barn-och-unga": "Barnböcker och leksaker",
+  "konst-och-design": "Måleri och museer",
+  "mytologi-och-legender": "Asagudar och fabeldjur",
+  musik: "Eurovision och festivaler",
+  film: "Agenter och musikaler",
+  "tv-serier": "Humor och deckare",
+  sport: "Fotboll och vinter-OS",
+  spel: "Schack och mobilspel",
+  "mat-och-dryck": "Kryddor och bakverk",
+  "foretag-och-varumarken": "Mode och elektronik",
+  "vardag-och-traditioner": "Påsk och karneval",
+  "fordon-och-resor": "Bilar och flygplatser",
+};
+
+function CategoryGuide() {
+  const [open, setOpen] = useState(false);
+  const [press, setPress] = useState<{ id: CategoryId; endsAt: number }>();
+  const [expanded, setExpanded] = useState<CategoryId>();
+  const selected = CATEGORIES.find(topic => topic.id === expanded);
+  return <section className="topics bound">
+    <TopicModels active={open}>
+      <div className="topic-samples" aria-hidden="true">
+        {(["geografi", "musik", "rymden", "sport", "vetenskap"] as const).map(id =>
+          <div key={id}><SubjectModel category={id}/></div>)}
+      </div>
+      <h2>{format(questionCount)} frågor i {CATEGORIES.length} kategorier</h2>
+      <p>Vilket är ditt bästa ämne?</p>
+      <details onToggle={event => {
+        setOpen(event.currentTarget.open);
+        if (!event.currentTarget.open) { setPress(undefined); setExpanded(undefined); }
+      }}>
+        <summary>Utforska kategorierna</summary>
+        <p>Tryck på ett ämne för att se exempel.</p>
+        <ul>{CATEGORIES.map(({ id, sv }) => <li key={id}>
+          <button type="button" aria-expanded={expanded === id}
+            aria-label={`${sv}, ${format(__CATEGORY_TOTALS__[sv] ?? 0)} frågor`} onClick={() => {
+            setExpanded(current => current === id ? undefined : id);
+            setPress({ id, endsAt: performance.now() + TOPIC_INTRO_MS });
+          }}>
+            <SubjectModel category={id} endsAt={press?.id === id ? press.endsAt : undefined}/>
+            <strong>{sv}</strong>
+            <span>{format(__CATEGORY_TOTALS__[sv] ?? 0)} frågor</span>
+            <small hidden={expanded !== id}>{examples[id]}</small>
+          </button>
+        </li>)}</ul>
+        <div role="status" className="topic-announcement">
+          {selected && `${selected.sv}. ${examples[selected.id]}.`}
+        </div>
+      </details>
+    </TopicModels>
+  </section>;
+}
+
 function GameInfo() {
   return <>
     <section className="bound modes" id="spel">
@@ -125,20 +193,7 @@ function GameInfo() {
       </div>
       <TelevisionExample/>
     </section>
-    <section className="topics bound">
-      <div className="topic-samples" aria-hidden="true">
-        {(["geografi", "musik", "rymden", "sport", "vetenskap"] as const).map(id =>
-          <div key={id}>{subjectIcon(id)}</div>)}
-      </div>
-      <h2>{format(questionCount)} frågor i {CATEGORIES.length} kategorier</h2>
-      <p>Vilket är ditt bästa ämne?</p>
-      <details>
-        <summary>Utforska kategorierna</summary>
-        <ul>{CATEGORIES.map(({ id, sv }) => <li key={id}>
-          {subjectIcon(id)}<strong>{sv}</strong><span>{format(__CATEGORY_TOTALS__[sv] ?? 0)} frågor</span>
-        </li>)}</ul>
-      </details>
-    </section>
+    <CategoryGuide/>
     <section id="fragor" className="faq bound">
       <h2>Vanliga frågor</h2>
       {faq.map(([title, text]) => <details key={title}><summary>{title}</summary><p>{text}</p></details>)}

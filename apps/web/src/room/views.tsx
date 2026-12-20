@@ -5,7 +5,7 @@ import { wordmark } from "../ui/brand";
 import { FeatureHeading } from "../ui/playroom";
 import { Owl, Piece } from "../ui/owl";
 import { arrowOutIcon, checkIcon, crossIcon, lockIcon, bulbIcon, svg } from "../ui/dom";
-import { SubjectModel } from "./subject-model";
+import { SubjectModel } from "../ui/topic-art";
 import { VoteSummary } from "./ballot";
 import { playTopicIntro, questionPhase, remainingTime } from "./topic-motion";
 import { playerVerdict, playPoint } from "./feedback";
@@ -275,7 +275,7 @@ function QuestionCount({ index, total }: { index: number; total: number }) {
 }
 
 function TopicHeading({ category, topic, opens }: { category: string; topic: string; opens: number }) {
-  const icon = <SubjectModel category={category} endsAt={opens}/>;
+  const icon = <SubjectModel heading category={category} endsAt={opens}/>;
   const repeated = category === topic;
   return <div className="sofa-heading">
     {!repeated && <strong className="sofa-label">{icon}

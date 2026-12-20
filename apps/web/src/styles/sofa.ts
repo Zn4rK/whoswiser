@@ -46,7 +46,7 @@ export const sofa = defineGlobalStyles({
     animation: "sofa-drift 16s linear infinite"
   },
   "@media (prefers-reduced-motion: no-preference)": {
-    ".sofa-poll .subject-icon, .sofa-voted strong svg, .sofa-vote-body [aria-pressed=true] .subject-icon": {
+    ".sofa-voted strong svg": {
       animation: "sofa-turn .32s var(--spring)"
     },
     ".sofa-stage.show-picks .sofa-picks, .sofa-board li, .sofa .arriving, .sofa dialog[open]": {
@@ -409,7 +409,7 @@ export const sofa = defineGlobalStyles({
   ".subject-icon img, .subject-icon canvas": {
     position: "absolute", inset: "0", width: "100%", height: "100%",
   },
-  ".subject-icon[data-live] img": { visibility: "hidden" },
+  ".subject-icon[data-live] img, .subject-icon[data-moving] :is(img, canvas[data-still])": { visibility: "hidden" },
   ".sofa-topic .subject-icon": {
     marginRight: space.tight,
     "--subject-size": "1.68em"
@@ -885,16 +885,31 @@ export const sofa = defineGlobalStyles({
     display: "grid",
     gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 12em), 1fr))",
     marginTop: space.item,
-    gap: space.tight
+    borderRadius: radius.action,
+    border: edge.light,
+    background: "white",
+    overflow: "clip"
   },
-  ".sofa-categories button": {
+  ".sofa-vote-body .sofa-categories button": {
     display: "flex",
     alignItems: "center",
     textAlign: "left",
     textWrap: "pretty",
     overflowWrap: "anywhere",
     maxWidth: "100%",
-    gap: space.item
+    gap: space.item,
+    position: "relative",
+    "--subject-size": "2.375em",
+    minHeight: "3.625em",
+    border: "none",
+    borderRadius: "0",
+    boxShadow: "none",
+    outlineOffset: "-3px"
+  },
+  ".sofa-categories button::before": {
+    content: '""', position: "absolute", top: "-1px",
+    left: `calc(var(--subject-size) + 2 * ${space.item})`,
+    right: space.item, borderTop: edge.divider,
   },
   "@media (max-width: 412px)": {
     ".sofa-ballot header, .sofa-save, .sofa-vote-body": { padding: space.inset }
@@ -931,10 +946,11 @@ export const sofa = defineGlobalStyles({
   ".sofa-check svg": { width: "1em", height: "1em" },
   ".sofa-categories button[aria-pressed=false] .sofa-check": { visibility: "hidden" },
   "@media (hover: hover) and (pointer: fine)": {
-    ".sofa :is(.sofa-cta, .sofa-option, .sofa-categories button):enabled:hover:not(:active)": {
+    ".sofa :is(.sofa-cta, .sofa-option):enabled:hover:not(:active)": {
       transform: "translateY(-.1em)",
       filter: "brightness(1.02)"
-    }
+    },
+    ".sofa-categories button[aria-pressed=false]:enabled:hover": { background: "var(--colors-canvas)" },
   },
 
   // TV sizes are em-based so fitTV can scale unusually long question and answer sets together.

@@ -1,15 +1,14 @@
 import { useState } from "react";
 import { MIXED_CATEGORY, TOPIC_INTRO_MS, type RoomView, type RoomVote } from "@whoswiser/shared";
 import { checkIcon, crossIcon } from "../ui/dom";
-import { subjectIcon } from "../ui/subjects";
-import { SubjectModel } from "./subject-model";
+import { SubjectModel } from "../ui/topic-art";
 
 type Voting = NonNullable<RoomView["voting"]>;
 
 export function VoteSummary({ voting, total }: { voting: Voting; total: number }) {
   const leaders = voting.leaders.length ? voting.leaders.map(({ category }) => category) : [MIXED_CATEGORY];
   return <div className="sofa-poll">
-    <strong>{leaders.map(category => <span key={category}>{subjectIcon(category)}{category}</span>)}</strong>
+    <strong>{leaders.map(category => <span key={category}><SubjectModel category={category}/>{category}</span>)}</strong>
     <span>{total}{total === 1 ? " fråga" : " frågor"} · {voting.voters} har röstat</span>
   </div>;
 }
@@ -18,7 +17,7 @@ export function VoteSummary({ voting, total }: { voting: Voting; total: number }
 export function MyVote({ vote }: { vote: RoomVote }) {
   return <div className="sofa-voted" role="status">
     <strong>{checkIcon}Din röst är sparad</strong>
-    <div>{vote.categories.map(name => <span key={name}>{subjectIcon(name)}{name}</span>)}
+    <div>{vote.categories.map(name => <span key={name}><SubjectModel category={name}/>{name}</span>)}
       {vote.count && <span>{vote.count}{vote.count === 1 ? " fråga" : " frågor"}</span>}
     </div>
   </div>;
@@ -44,8 +43,8 @@ export function Ballot({ voting, submit, close }: {
       if (name === MIXED_CATEGORY) next.clear();
       else next.delete(MIXED_CATEGORY);
       next.add(name);
-      setPreview({ name, endsAt: performance.now() + TOPIC_INTRO_MS });
     }
+    setPreview({ name, endsAt: performance.now() + TOPIC_INTRO_MS });
     setSelected(next);
   }
   return <form onSubmit={event => {
@@ -75,8 +74,7 @@ export function Ballot({ voting, submit, close }: {
       <div className="sofa-categories">{names.map(name =>
         <button type="button" key={name} onClick={() => toggle(name)} aria-label={name}
           aria-pressed={selected.has(name)} disabled={!selected.has(name) && selected.size === 3 && name !== MIXED_CATEGORY}>
-          {selected.has(name) && preview?.name === name
-            ? <SubjectModel category={name} endsAt={preview.endsAt}/> : subjectIcon(name)}{name}
+          <SubjectModel category={name} endsAt={preview?.name === name ? preview.endsAt : undefined}/>{name}
           <span className="sofa-check" aria-hidden="true">{checkIcon}</span>
         </button>)}</div>
     </div>

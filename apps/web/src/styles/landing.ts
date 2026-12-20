@@ -212,14 +212,36 @@ export const landing = defineGlobalStyles({
     ...center, background: "white", borderRadius: radius.action, border: edge.light, color: ink, padding: `${space.item} ${space.inset}`,
   },
   ".front .topics summary:hover": { color: accent },
-  ".front .topics ul": { display: "grid", gap: space.item, listStyle: "none", padding: "0", marginTop: space.block, gridTemplateColumns: "repeat(3,minmax(0,1fr))" },
-  ".front .topics li": {
-    display: "grid", gridTemplateColumns: "auto minmax(0,1fr)", textAlign: "left", alignItems: "center",
-    columnGap: space.item, padding: `${space.item} ${space.inset}`, background: "white", borderRadius: radius.action, border: edge.light,
-    color: ink, overflowWrap: "anywhere", textWrap: "pretty",
+  ".front .topic-announcement": {
+    position: "absolute", width: "1px", height: "1px", overflow: "hidden", clipPath: "inset(50%)",
   },
-  ".front .topics li .subject-icon": { gridRow: "1/3", "--subject-size": "40px" },
-  ".front .topics li > span": { fontSize: "15px", color: "var(--colors-muted)" },
+  ".front .topics details p": { color: "var(--colors-muted)", fontSize: "16px", margin: space.inset },
+  ".front .topics ul": {
+    display: "grid", listStyle: "none", padding: "0", margin: "0", gridTemplateColumns: "repeat(3,minmax(0,1fr))",
+    columnGap: space.inset, background: "white", borderRadius: radius.action, overflow: "hidden",
+  },
+  ".front .topics li button": {
+    position: "relative", display: "grid", gridTemplateColumns: "auto minmax(0,1fr)",
+    width: "100%", height: "100%", textAlign: "left", alignContent: "center",
+    alignItems: "center", columnGap: space.item, rowGap: "2px",
+    padding: `${space.inset} ${space.item}`, color: ink, lineHeight: "1.18", fontSize: "18px",
+    overflowWrap: "anywhere", textWrap: "pretty", transition: "background-color .15s", "--subject-size": "44px",
+  },
+  ".front .topics li button::before": {
+    content: '""', position: "absolute", bottom: "100%", right: space.inset, borderTop: edge.divider,
+    left: `calc(var(--subject-size) + 2 * ${space.item})`,
+  },
+  ".front .topics li button:focus-visible": { outlineOffset: "-4px", outlineColor: accent, borderRadius: radius.action },
+  "@media (hover: hover)": {
+    ".front .topics li button:hover": { backgroundColor: canvas },
+  },
+  ".front .topics li button[aria-expanded=true]": { backgroundColor: butter },
+  ".front .topics li .subject-icon": { gridRow: "1/3" },
+  ".front .topics li :is(span, small)": { gridArea: "2/2", fontSize: "15px", color: "var(--colors-muted)" },
+  // Reserve the example's line breaks so opening it never moves the next tap target.
+  ".front .topics li small[hidden]": { display: "block", visibility: "hidden" },
+  ".front .topics li button[aria-expanded=true] span": { visibility: "hidden" },
+  ".front .topics li button small": { color: ink, fontWeight: "500" },
   ".front .faq": { paddingBlock: "clamp(56px,8vw,109px)", maxWidth: "780px" },
   ".front .faq h2": { marginBottom: space.block },
   ".front .faq details": { borderBottom: edge.divider },
@@ -286,6 +308,7 @@ export const landing = defineGlobalStyles({
     ".front .mode .mode-art": { width: "min(34%, 98px)", top: "3%" },
     ".front .mode h3": { marginTop: space.item, fontSize: "32px" },
     ".front .topics ul": { gridTemplateColumns: "1fr" },
+    ".front .topics li button": { "--subject-size": "40px" },
   },
   "@media (max-width: 500px)": {
     ".showtime .wordmark": { width: "min(49vw,207px)" },

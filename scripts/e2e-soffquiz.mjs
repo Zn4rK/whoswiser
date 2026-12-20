@@ -710,12 +710,43 @@ async function play(browser, client) {
   const vote = async (page, category, count) => {
     await page.getByRole("button", { name: "Rösta på quizet" }).click();
     const option = page.getByRole("button", { name: category, exact: true });
-    await option.click();
     if (page === mira) {
-      await option.locator("canvas").waitFor();
-      assert.equal(await page.locator(".sofa-categories canvas").count(), 1);
-      await option.evaluate(button => { window.ballotCanvas = button.querySelector("canvas"); });
-    } else await option.locator("img").waitFor();
+      await page.waitForFunction(() => {
+        const rows = [...document.querySelectorAll(".sofa-categories button")];
+        return rows.length && rows.every(row => row.querySelector("canvas[data-still]"));
+      });
+      const live = page.locator(".sofa-categories canvas[data-motion]");
+      await page.locator(".sofa-categories button").last().scrollIntoViewIfNeeded();
+      await option.scrollIntoViewIfNeeded();
+      assert.equal(await live.count(), 0, "Opening and scrolling the ballot must leave every model at rest");
+      const still = option.locator("canvas[data-still]");
+      const original = await still.evaluate(canvas => canvas.toDataURL());
+      await option.click();
+      await live.waitFor();
+      const start = await live.evaluate(canvas => {
+        window.ballotCanvas = canvas;
+        return canvas.toDataURL();
+      });
+      await page.waitForFunction(first => window.ballotCanvas.toDataURL() !== first, start, { timeout: 1500 });
+      await live.waitFor({ state: "detached" });
+      await still.waitFor();
+      assert.equal(await still.evaluate(canvas => canvas.toDataURL()), original, "Finish on the same resting pose");
+      await option.click();
+      await option.locator("canvas[data-motion]").waitFor();
+      assert.equal(await option.getAttribute("aria-pressed"), "false", "Removing a vote also plays its gesture");
+      const other = page.getByRole("button", { name: "Musik", exact: true });
+      await other.click();
+      await other.locator("canvas[data-motion]").waitFor();
+      await still.waitFor();
+      assert.equal(await live.count(), 1);
+      assert.ok(await live.evaluate(canvas => canvas === window.ballotCanvas), "A quick change reuses the same WebGL surface");
+      await option.click();
+      await option.locator("canvas[data-motion]").waitFor();
+    } else {
+      await option.click();
+      await option.locator("img").waitFor();
+      assert.equal(await page.locator(".sofa-categories canvas").count(), 0);
+    }
     const field = page.getByLabel("Eget antal frågor");
     const presets = page.locator(".sofa-counts button");
     await presets.first().click();
@@ -733,6 +764,9 @@ async function play(browser, client) {
   await vote(otto, "Musik", total);
   await tv.getByText("7 frågor · 3 har röstat").waitFor();
   await receiver.getByText("7 frågor · 3 har röstat").waitFor();
+  await receiver.locator(".sofa-poll canvas[data-still]").first().waitFor();
+  await mira.locator(".sofa-voted canvas[data-still]").first().waitFor();
+  assert.equal(await receiver.locator(".sofa-poll canvas[data-motion]").count(), 0, "Remote votes do not animate TV lists");
   const qr = receiver.locator(".sofa-invite img");
   const qrPosition = await qr.boundingBox();
   assert.ok(qrPosition);

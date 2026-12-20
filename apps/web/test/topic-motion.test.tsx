@@ -2,7 +2,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it, vi } from "vitest";
 import { ANSWER_TIME_MS, TOPIC_INTRO_MS, type RoomView } from "@whoswiser/shared";
 import { questionPhase, remainingTime, topicPlacement } from "../src/room/topic-motion";
-import { topicProgress } from "../src/room/subject-model";
+import { topicProgress } from "../src/ui/topic-art";
 import { Board, Stage } from "../src/room/views";
 import { playerVerdict, playPoint, pointPath, priorRun } from "../src/room/feedback";
 

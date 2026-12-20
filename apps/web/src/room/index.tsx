@@ -10,7 +10,7 @@ import { listenForRoom } from "./cast";
 import { Board, Entry, Intro, Lobby, Stage } from "./views";
 import { priorRun } from "./feedback";
 import { DisplayVisible } from "../ui/owl";
-import { TopicModels } from "./subject-model";
+import { TopicModels } from "../ui/topic-art";
 import { css } from "../../styled-system/css";
 
 const storage = safeStorage();

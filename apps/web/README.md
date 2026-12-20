@@ -74,28 +74,36 @@ and libx264 installed.
 
 ## Category artwork
 
-The landing page and ballot use `subjectIcon` from `src/ui/subjects.tsx`.
-Question headers start with the same inline SVG from the shared
-[`Categories.xcassets`](../../brand/Categories.xcassets) catalog.
-Each `<id>.imageset/<id>.svg`
-uses a 64 × 64 viewBox. Use the taxonomy ID for new artwork. The extra IDs
+Category lists, vote summaries and question headers start with an inline SVG
+from the shared [`Categories.xcassets`](../../brand/Categories.xcassets) catalog.
+Each `<id>.imageset/<id>.svg` uses a 64 × 64 viewBox.
+Use the taxonomy ID for new artwork. The extra IDs
 `mixed` and `unknown` cover mixed quizzes and unrecognized labels.
 
 Vite packs [the category meshes](../../brand/topics) into one versioned gzip
 asset. The TV and joined guests load it once in the lobby and reuse it across
-questions and rematches. The landing page skips it. With reduced motion or
-without WebGL or `DecompressionStream`, the inline SVG stays in place.
+questions and rematches. The landing page waits until someone opens the
+category list. With reduced motion or without WebGL or `DecompressionStream`,
+the inline SVG stays in place.
 
-[The ballot and question header](src/room/subject-model.tsx) share one WebGL
-canvas and program. Only the guest’s latest selection moves in the ballot.
-In a question, a gesture runs during the 650 ms intro, then
+[Category artwork](src/ui/topic-art.tsx) shares one WebGL canvas and program.
+The browser draws each requested model in its resting pose and caches a small
+copy locally. Opening or scrolling a list keeps the icons still. Tapping a row
+plays a short gesture, including when removing a vote. A new tap moves the
+canvas to the latest row and immediately restores the previous resting pose.
+During a question, a gesture runs during the 650 ms intro, then
 holds its last pose without drawing more frames. A late download or reconnect
 picks up at the current pose. The question and timer never wait for the model.
 
 Keep the category name beside the decorative image. Size the image with
-`--subject-size` on its container. The landing list uses 40 px, while in-game
+`--subject-size` on its container. The landing list uses 40–44 px, while in-game
 images scale in em with the surrounding type and TV layout. The icon tests
 check the bundled artwork and mappings for current and older Swedish names.
+
+Run `node scripts/e2e-topics.mjs [origin] [screenshots]` against the website
+to check the 24 resting poses, taps, keyboard access, WebGL recovery, reduced
+motion and layout across six widths. Only opening the subject list loads the
+topic archive on the home page. The examples beside the icons use local copy.
 
 ## Development
 
