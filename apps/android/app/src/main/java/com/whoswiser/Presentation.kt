@@ -121,7 +121,7 @@ fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
                                 FitText(leaders, Modifier.weight(1f), 19, Ink, TextAlign.Start, style = QuizType.metadata)
                             }
                             FilledTonalButton(onClick = { showAnswers = !showAnswers },
-                                border = faceBorder(Lilac),
+                                border = faceBorder(Mist),
                                 modifier = if (wide && cancelInHeader) Modifier.width(137.dp) else Modifier.weight(1f),
                                 contentPadding = PaddingValues(horizontal = Space.tight)) {
                                 FitText(if (showAnswers) "Visa frågan" else "Allas svar",
@@ -149,9 +149,9 @@ fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
 @Composable
 private fun StageButton(text: String, enabled: Boolean, modifier: Modifier = Modifier.width(180.dp), action: () -> Unit) {
     Button(onClick = action, enabled = enabled, modifier = modifier.height(48.dp),
-        border = faceBorder(if (enabled) Sun else Lilac),
+        border = faceBorder(if (enabled) Sun else Mist),
         contentPadding = PaddingValues(horizontal = Space.tight),
-        colors = ButtonDefaults.buttonColors(containerColor = Sun, disabledContainerColor = Lilac)) {
+        colors = ButtonDefaults.buttonColors(containerColor = Sun, disabledContainerColor = Mist)) {
         FitText(text, Modifier.fillMaxWidth().heightIn(max = 40.dp), 18, style = QuizType.action)
     }
 }
@@ -184,14 +184,13 @@ private fun Party(room: Room, guest: String, wide: Boolean) {
             FitText(if (guests.isEmpty()) "Samla gänget!" else "${room.players.size} i soffan",
                 Modifier.fillMaxWidth().heightIn(max = 70.dp), if (wide) 40 else 32)
             FitText(guests.ifEmpty { "Svara i mobilen" },
-                Modifier.heightIn(max = 62.dp), 21, Grape, style = QuizType.body)
+                Modifier.heightIn(max = 62.dp), 21, Accent, style = QuizType.body)
             FitText(room.voting?.let { "${room.questionCount} · ${it.summary}" } ?: room.questionCount,
                 Modifier.heightIn(max = 55.dp), 18, Good, style = QuizType.metadata)
         }
     }
     val invite: @Composable (Modifier) -> Unit = { modifier ->
-        val shape = RoundedCornerShape(ShapeSize.panel.dp)
-        BoxWithConstraints(modifier.surfaceFace(Lavender, shape).padding(Space.panel)) {
+        BoxWithConstraints(modifier.featurePanel().padding(Space.panel)) {
             val showInstruction = maxHeight >= 212.dp
             val showCode = maxHeight >= 276.dp
             Column(Modifier.fillMaxSize(), horizontalAlignment = Alignment.CenterHorizontally,
@@ -201,7 +200,7 @@ private fun Party(room: Room, guest: String, wide: Boolean) {
                     Qr(guest, minOf(maxWidth, maxHeight))
                 }
                 // The code is already available in the header on short displays.
-                if (showCode) FitText(room.code, Modifier.fillMaxWidth().heightIn(max = 42.dp), 28, Grape, style = QuizType.code)
+                if (showCode) FitText(room.code, Modifier.fillMaxWidth().heightIn(max = 42.dp), 28, Accent, style = QuizType.code)
             }
         }
     }
@@ -230,7 +229,7 @@ private fun ColumnScope.StageQuestion(
     val haptic = LocalHapticFeedback.current
     val gap = if (short) Space.micro else Space.tight
     val weight = if (wide) 1.55f else if (columns == 1) 2.15f else 1.9f
-    val paper = Modifier.weight(weight).fillMaxWidth().questionPaper(q.category, turn.intro, short)
+    val paper = Modifier.weight(weight).fillMaxWidth().questionPanel(turn.intro, short)
         .padding(horizontal = Space.group, vertical = if (short) Space.micro else Space.tight)
     BoxWithConstraints(paper) {
         val cap = maxHeight * if (wide) .38f else .46f
@@ -245,11 +244,7 @@ private fun ColumnScope.StageQuestion(
             repeat(columns) { col ->
                 val index = row * columns + col
                 val correct = room.phase == "reveal" && room.correctChoice == index
-                val fill = when {
-                    correct -> Mint
-                    room.phase == "reveal" -> Lilac
-                    else -> Color.White
-                }
+                val mark = if (correct) AnswerMark.Right else AnswerMark.None
                 // A public screen acknowledges a tap only with a discreet haptic and neutral status.
                 val source = remember { MutableInteractionSource() }
                 val tap = if (turn.canAnswer && !game.busy &&
@@ -260,11 +255,10 @@ private fun ColumnScope.StageQuestion(
                     }
                 else Modifier
                 Row(Modifier.weight(1f).fillMaxHeight().then(turn.reveal(index))
-                    .surfaceFace(fill, RoundedCornerShape(ShapeSize.field.dp)).then(tap)
+                    .answerFace(mark, RoundedCornerShape(ShapeSize.field.dp)).then(tap)
                     .padding(horizontal = if (short) Space.tight else Space.item, vertical = if (short) 2.dp else Space.micro),
                     verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(gap)) {
-                    AnswerBadge(index, if (correct) Color.White else palette[index],
-                        if (correct) AnswerMark.Right else AnswerMark.None, if (big) 52 else if (short) 28 else 34)
+                    AnswerBadge(index, mark, if (big) 52 else if (short) 28 else 34)
                     val names = room.namesFor(index, shared = true)
                     val size = if (big) 40 else 26
                     if (names.isEmpty()) {
@@ -272,7 +266,7 @@ private fun ColumnScope.StageQuestion(
                     } else {
                         Column(Modifier.weight(1f).fillMaxHeight(), verticalArrangement = Arrangement.Center) {
                             FitText(q.options[index], Modifier.weight(1f, fill = false), size, Ink, TextAlign.Start, style = QuizType.choice)
-                            MirroredNames(names, big, onColor = fill != Color.White)
+                            MirroredNames(names, big, onColor = correct)
                         }
                     }
                 }
@@ -292,14 +286,14 @@ private fun ColumnScope.Board(room: Room) {
             else -> "${winner.name} vann!"
         },
             Modifier.weight(1f).heightIn(max = 76.dp), 46, Ink)
-        GameArt(R.drawable.trophy, 55)
+        Spacer(Modifier.size(55.dp))
     }
     LazyColumn(Modifier.weight(1f).widthIn(max = 680.dp).fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(Space.tight)) {
         itemsIndexed(room.players) { _, player ->
             Row(Modifier.fillMaxWidth().surfaceFace(if (player.score == winner?.score) Sun else Color.White, RoundedCornerShape(ShapeSize.field.dp))
                 .padding(horizontal = Space.group, vertical = Space.item), verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(Space.group)) {
-                Title((room.players.indexOfFirst { it.score == player.score } + 1).toString(), 20, Grape)
+                Title((room.players.indexOfFirst { it.score == player.score } + 1).toString(), 20, Accent)
                 FitText(player.name, Modifier.weight(1f), 23, Ink, TextAlign.Start)
                 Title("${player.score} / ${room.total}", 20, Ink)
             }

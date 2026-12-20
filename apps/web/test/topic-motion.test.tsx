@@ -44,20 +44,30 @@ describe("Soffquiz topic intro", () => {
     expect(render(5000)).not.toContain("disabled");
   });
 
-  it("pairs a single accessible counter with the same folded card on phone and TV", () => {
+  it("pairs a single accessible counter with the same question panel on phone and TV", () => {
     for (const you of ["Liv", null]) {
       const open = render(4000, { you });
       const closed = render(0, { you, phase: "reveal", correctChoice: 2 });
       for (const html of [open, closed]) {
         expect(html).toContain('class="sofa-sr-only">Fråga 1 av 10</span>');
         expect(html).toContain('<span aria-hidden="true"><b>1</b> / 10</span>');
-        expect(html).toContain('data-tone="mint"');
+        expect(html).toContain('class="sofa-question"><div class="sofa-paper" aria-hidden="true"');
+        expect(html).not.toContain("data-tone=");
         expect(html).not.toMatch(/sofa-track|sofa-lamps/);
       }
       expect(open).toContain('sofa-timer urgent');
       expect(closed).not.toContain('role="timer"');
       expect(closed).toContain('aria-label="Frågan är stängd"');
     }
+  });
+
+  it("only gives the player a verdict after the answer has been checked", () => {
+    expect(render(5000, {}, 1)).not.toContain("data-correct");
+    expect(render(5000, { choice: 1 })).not.toContain("data-correct");
+    expect(render(5000, { choice: 1, yourAnswerCorrect: false })).toContain('data-correct="false"');
+    expect(render(5000, { choice: 2, yourAnswerCorrect: true })).toContain('data-correct="true"');
+    expect(render(0, { choice: 2, phase: "reveal", correctChoice: 2 })).toContain('data-correct="true"');
+    expect(render(0, { you: null, phase: "reveal", correctChoice: 2 })).not.toContain("data-correct");
   });
 
   it("keeps the topic at reconnect, during private feedback and on the public TV reveal", () => {

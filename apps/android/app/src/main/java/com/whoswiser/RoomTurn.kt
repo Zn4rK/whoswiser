@@ -44,7 +44,7 @@ internal fun rememberRoomTurn(page: Screen.Host, q: Question): RoomTurn {
 
 @Composable
 internal fun RoomClock(turn: RoomTurn, room: Room) {
-    if (room.phase == "reveal") Verdict("${room.players.count { it.choice == room.correctChoice }} / ${room.players.size} rätt", Mint)
+    if (room.phase == "reveal") Verdict("${room.players.count { it.choice == room.correctChoice }} / ${room.players.size} rätt", Mist)
     else Box(Modifier.graphicsLayer { alpha = turn.intro.value.reveal() }) {
         Countdown(turn.limit) { turn.remaining }
     }

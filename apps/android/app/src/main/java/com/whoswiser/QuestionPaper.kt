@@ -4,6 +4,9 @@ import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import kotlin.math.PI
+import kotlin.math.cos
+import kotlin.math.sin
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material3.*
@@ -19,45 +22,64 @@ import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.unit.*
 
-/** Draw behind the moving title without clipping its larger starting position. */
-internal fun Modifier.questionPaper(category: String, intro: State<TopicIntro>, compact: Boolean = false): Modifier =
-    drawWithCache {
-        val tint = topicPaper(category)
-        // Centre the stroke inside the available bounds, like a normal tile.
-        val line = EdgeWidth.toPx()
-        val w = (size.width - line).coerceAtLeast(0f)
-        val h = (size.height - line).coerceAtLeast(0f)
-        val radius = minOf((if (compact) ShapeSize.field else ShapeSize.panel).dp.toPx(), h / 3, w / 4)
-        val fold = radius * 1.15f
-        val sheet = Path().apply {
-            moveTo(radius, 0f)
-            lineTo(w - fold, 0f)
-            lineTo(w, fold)
-            lineTo(w, h - radius)
-            quadraticTo(w, h, w - radius, h)
-            lineTo(radius, h)
-            quadraticTo(0f, h, 0f, h - radius)
-            lineTo(0f, radius)
-            quadraticTo(0f, 0f, radius, 0f)
-            close()
-        }
-        val corner = Path().apply {
-            moveTo(w - fold, 0f)
-            lineTo(w - fold, fold * .62f)
-            quadraticTo(w - fold, fold, w - fold * .62f, fold)
-            lineTo(w, fold)
-            close()
-        }
-        val outline = Stroke(line, join = StrokeJoin.Round)
-        onDrawBehind {
-            val opacity = intro.value.reveal()
-            translate(line / 2f, line / 2f) {
-                drawPath(sheet, tint, alpha = opacity)
-                drawPath(corner, Ink, alpha = .105f * opacity)
-                drawPath(sheet, TintedEdge, alpha = opacity, style = outline)
-            }
+/** Keep the brightest part of the panel behind the illustration. */
+private fun rays(size: Size, origin: Offset) = Path().apply {
+    val radius = size.maxDimension + (origin - size.center).getDistance()
+    fun point(turn: Double) {
+        val angle = 2 * PI * turn
+        lineTo(origin.x + radius * cos(angle).toFloat(), origin.y + radius * sin(angle).toFloat())
+    }
+    repeat(16) {
+        moveTo(origin.x, origin.y)
+        point((it + .25) / 16)
+        point((it + .75) / 16)
+        close()
+    }
+}
+
+/** Clip just the painted background so the moving subject can begin outside the panel. */
+internal fun Modifier.featurePanel(
+    color: Color = Apricot, radius: Dp = ShapeSize.panel.dp, intro: State<TopicIntro>? = null,
+    circles: Boolean = false, owlSize: Dp? = null, leadingArt: Boolean = false,
+) = drawWithCache {
+    val r = minOf(radius.toPx(), size.height / 2f, size.width / 2f)
+    val panel = Path().apply { addRoundRect(RoundRect(Rect(Offset.Zero, size), CornerRadius(r))) }
+    val source = when {
+        owlSize != null -> Offset(size.width - owlSize.toPx() / 2f, size.height / 2f)
+        leadingArt -> Offset((Space.panel + 36.dp).toPx(), size.height / 2f)
+        intro != null -> Offset(size.width * .88f, size.height)
+        else -> size.center
+    }
+    val beams = if (circles) null else rays(size, source)
+    val gleam = Brush.linearGradient(listOf(Color.Transparent, Color.White.copy(alpha = .2f)),
+        start = Offset(size.width * (if (leadingArt) .55f else .18f), source.y), end = source)
+    val face = Brush.linearGradient(
+        if (circles) listOf(lerp(color, Color.White, .24f), color)
+        else listOf(Color(0xFFFFE896), Color(0xFFFFB958)),
+    )
+    val relief = when (color) {
+        Pink -> Color(0xFFDE7896)
+        Mint -> Color(0xFF50B79D)
+        else -> Color(0xFFDF8B37)
+    }
+    val lip = 3.dp.toPx()
+    val highlight = Stroke(3.dp.toPx())
+    onDrawBehind {
+        val visible = intro?.value?.reveal() ?: 1f
+        if (visible <= 0f) return@onDrawBehind
+        translate(top = lip) { drawPath(panel, relief, alpha = visible) }
+        drawPath(panel, face, alpha = visible)
+        clipPath(panel) {
+            if (beams != null) drawPath(beams, gleam, alpha = visible)
+            else drawCircle(Color.White, size.width * .66f, Offset(size.width * .88f, size.height * .86f),
+                alpha = .20f * visible)
+            drawPath(panel, Color.White, alpha = .45f * visible, style = highlight)
         }
     }
+}
+
+internal fun Modifier.questionPanel(intro: State<TopicIntro>, compact: Boolean = false) =
+    featurePanel(radius = (if (compact) ShapeSize.field else ShapeSize.panel).dp, intro = intro)
 
 @Composable
 private fun CardStack() {
@@ -68,11 +90,11 @@ private fun CardStack() {
             val dimensions = Size(16f, 21f)
             val corner = CornerRadius(4f)
             rotate(-17f, middle) {
-                drawRoundRect(Grape, Offset(3f, 3f), dimensions, corner)
+                drawRoundRect(Accent, Offset(3f, 3f), dimensions, corner)
             }
             rotate(9f, middle) {
-                drawRoundRect(Ivory, Offset(9f, 4f), dimensions, corner, style = Stroke(3f))
-                drawRoundRect(Grape, Offset(9f, 4f), dimensions, corner)
+                drawRoundRect(CanvasColor, Offset(9f, 4f), dimensions, corner, style = Stroke(3f))
+                drawRoundRect(Accent, Offset(9f, 4f), dimensions, corner)
                 drawPath(Path().apply {
                     moveTo(17f, 9f)
                     lineTo(18.6f, 13f)
@@ -139,15 +161,21 @@ internal fun Countdown(limit: Long, remaining: () -> Long) {
             val fraction = (left.toFloat() / limit.coerceAtLeast(1L)).coerceIn(0f, 1f)
             drawCircle(Color.White)
             drawCircle(Edge, radius, style = Stroke(width))
-            drawArc(if (left <= 5_000L) Color(0xFFB62D48) else Grape, -90f, fraction * 360f, false,
+            drawArc(if (left <= 5_000L) Color(0xFFB62D48) else Accent, -90f, fraction * 360f, false,
                 Offset(inset, inset), Size(radius * 2f, radius * 2f), style = Stroke(width, cap = StrokeCap.Round))
         }
         FitText(seconds.toString(), Modifier.size(32.dp), 19, style = QuizType.number)
     }
 }
 
+internal fun verdictText(color: Color) = when (color) {
+    CorrectTint -> Good
+    ErrorTint -> ErrorText
+    else -> Ink
+}
+
 @Composable
 internal fun Verdict(text: String, color: Color) {
     FitText(text, Modifier.widthIn(max = 90.dp).height(42.dp)
-        .surfaceFace(color, RoundedCornerShape(ShapeSize.action.dp)).padding(horizontal = Space.tight, vertical = Space.micro), 16)
+        .surfaceFace(color, RoundedCornerShape(ShapeSize.action.dp)).padding(horizontal = Space.tight, vertical = Space.micro), 16, verdictText(color))
 }

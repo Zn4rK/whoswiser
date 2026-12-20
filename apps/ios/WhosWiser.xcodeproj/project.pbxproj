@@ -25,9 +25,13 @@
 		52194543FEC52EED1BC77935 /* owl.png in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269279 /* owl.png */; };
 		42394543FEC52EED1CC77098 /* owl_wave.webp in Resources */ = {isa = PBXBuildFile; fileRef = 89DA4873850F476F56269098 /* owl_wave.webp */; };
 		42394543FEC52EED1CC77099 /* owl_spin.webp in Resources */ = {isa = PBXBuildFile; fileRef = 89DA4873850F476F56269099 /* owl_spin.webp */; };
-		52194543FEC52EED1BC77941 /* sofa.png in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269281 /* sofa.png */; };
-		52194543FEC52EED1BC77942 /* trophy.png in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269282 /* trophy.png */; };
-		52194543FEC52EED1BC77943 /* duel.png in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269283 /* duel.png */; };
+		42394543FEC52EED1CC770A0 /* owl_peek.webp in Resources */ = {isa = PBXBuildFile; fileRef = 89DA4873850F476F562690A0 /* owl_peek.webp */; };
+		42394543FEC52EED1CC770A1 /* motion_duel.webp in Resources */ = {isa = PBXBuildFile; fileRef = 89DA4873850F476F562690A1 /* motion_duel.webp */; };
+		42394543FEC52EED1CC770A2 /* motion_trophy.webp in Resources */ = {isa = PBXBuildFile; fileRef = 89DA4873850F476F562690A2 /* motion_trophy.webp */; };
+		42394543FEC52EED1CC770A3 /* motion_sofa.webp in Resources */ = {isa = PBXBuildFile; fileRef = 89DA4873850F476F562690A3 /* motion_sofa.webp */; };
+		52194543FEC52EED1BC77941 /* play-sofa.png in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269281 /* play-sofa.png */; };
+		52194543FEC52EED1BC77942 /* play-trophy.png in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269282 /* play-trophy.png */; };
+		52194543FEC52EED1BC77943 /* play-duel.png in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269283 /* play-duel.png */; };
 		52194543FEC52EED1BC7794C /* friends.png in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F5626928C /* friends.png */; };
 		52194543FEC52EED1BC7794D /* code.png in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F5626928D /* code.png */; };
 		52194543FEC52EED1BC77944 /* google.png in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269284 /* google.png */; };
@@ -36,8 +40,6 @@
 		52194543FEC52EED1BC7794B /* familjen_grotesk.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269289 /* familjen_grotesk.ttf */; };
 		52194543FEC52EED1BC77946 /* google_ofl.txt in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269286 /* google_ofl.txt */; };
 		52194543FEC52EED1BC7794A /* familjen_ofl.txt in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F5626928A /* familjen_ofl.txt */; };
-		52194543FEC52EED1BC77947 /* nunito.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269287 /* nunito.ttf */; };
-		52194543FEC52EED1BC77948 /* OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269288 /* OFL.txt */; };
 		078AA334396C391403BD9111 /* wordmark.png in Resources */ = {isa = PBXBuildFile; fileRef = BD311993528EF739A233CA00 /* wordmark.png */; };
 		70CB7F82DE1975C90BCA7DF6 /* Home.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D3892D14D351BFAF58397FB /* Home.swift */; };
 		785E6C2574060F1788A2C29C /* API.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2AE6414D83CC5378CCA09F0 /* API.swift */; };
@@ -101,9 +103,13 @@
 		8EDF4873850F476F56269279 /* owl.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = owl.png; path = ../../brand/owl.png; sourceTree = "<group>"; };
 		89DA4873850F476F56269098 /* owl_wave.webp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file; name = owl_wave.webp; path = ../../brand/owl_wave.webp; sourceTree = "<group>"; };
 		89DA4873850F476F56269099 /* owl_spin.webp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file; name = owl_spin.webp; path = ../../brand/owl_spin.webp; sourceTree = "<group>"; };
-		8EDF4873850F476F56269281 /* sofa.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = sofa.png; path = ../../brand/sofa.png; sourceTree = "<group>"; };
-		8EDF4873850F476F56269282 /* trophy.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = trophy.png; path = ../../brand/trophy.png; sourceTree = "<group>"; };
-		8EDF4873850F476F56269283 /* duel.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = duel.png; path = ../../brand/duel.png; sourceTree = "<group>"; };
+		89DA4873850F476F562690A0 /* owl_peek.webp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file; name = owl_peek.webp; path = ../../brand/owl_peek.webp; sourceTree = "<group>"; };
+		89DA4873850F476F562690A1 /* motion_duel.webp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file; name = motion_duel.webp; path = ../../brand/motion_duel.webp; sourceTree = "<group>"; };
+		89DA4873850F476F562690A2 /* motion_trophy.webp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file; name = motion_trophy.webp; path = ../../brand/motion_trophy.webp; sourceTree = "<group>"; };
+		89DA4873850F476F562690A3 /* motion_sofa.webp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file; name = motion_sofa.webp; path = ../../brand/motion_sofa.webp; sourceTree = "<group>"; };
+		8EDF4873850F476F56269281 /* play-sofa.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = play-sofa.png; path = ../../brand/play-sofa.png; sourceTree = "<group>"; };
+		8EDF4873850F476F56269282 /* play-trophy.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = play-trophy.png; path = ../../brand/play-trophy.png; sourceTree = "<group>"; };
+		8EDF4873850F476F56269283 /* play-duel.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = play-duel.png; path = ../../brand/play-duel.png; sourceTree = "<group>"; };
 		8EDF4873850F476F5626928C /* friends.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = friends.png; path = ../../brand/friends.png; sourceTree = "<group>"; };
 		8EDF4873850F476F5626928D /* code.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = code.png; path = ../../brand/code.png; sourceTree = "<group>"; };
 		8EDF4873850F476F56269284 /* google.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = google.png; path = ../../brand/google.png; sourceTree = "<group>"; };
@@ -111,8 +117,6 @@
 		8EDF4873850F476F56269289 /* familjen_grotesk.ttf */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file; name = familjen_grotesk.ttf; path = ../../brand/familjen_grotesk.ttf; sourceTree = "<group>"; };
 		8EDF4873850F476F56269286 /* google_ofl.txt */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = google_ofl.txt; path = ../../brand/google_ofl.txt; sourceTree = "<group>"; };
 		8EDF4873850F476F5626928A /* familjen_ofl.txt */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = familjen_ofl.txt; path = ../../brand/familjen_ofl.txt; sourceTree = "<group>"; };
-		8EDF4873850F476F56269287 /* nunito.ttf */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file; name = nunito.ttf; path = ../../brand/nunito.ttf; sourceTree = "<group>"; };
-		8EDF4873850F476F56269288 /* OFL.txt */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = OFL.txt; path = ../../brand/OFL.txt; sourceTree = "<group>"; };
 		BD311993528EF739A233CA00 /* wordmark.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = wordmark.png; path = ../../brand/wordmark.png; sourceTree = "<group>"; };
 		B368283C7F682FB8524BCA07 /* Design.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Design.swift; sourceTree = "<group>"; };
 		BB0DE66B784B4B04EAED7C5D /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -177,9 +181,13 @@
 				8EDF4873850F476F56269279 /* owl.png */,
 				89DA4873850F476F56269098 /* owl_wave.webp */,
 				89DA4873850F476F56269099 /* owl_spin.webp */,
-				8EDF4873850F476F56269281 /* sofa.png */,
-				8EDF4873850F476F56269282 /* trophy.png */,
-				8EDF4873850F476F56269283 /* duel.png */,
+				89DA4873850F476F562690A0 /* owl_peek.webp */,
+				89DA4873850F476F562690A1 /* motion_duel.webp */,
+				89DA4873850F476F562690A2 /* motion_trophy.webp */,
+				89DA4873850F476F562690A3 /* motion_sofa.webp */,
+				8EDF4873850F476F56269281 /* play-sofa.png */,
+				8EDF4873850F476F56269282 /* play-trophy.png */,
+				8EDF4873850F476F56269283 /* play-duel.png */,
 				8EDF4873850F476F5626928C /* friends.png */,
 				8EDF4873850F476F5626928D /* code.png */,
 				8EDF4873850F476F56269284 /* google.png */,
@@ -187,8 +195,6 @@
 				8EDF4873850F476F56269289 /* familjen_grotesk.ttf */,
 				8EDF4873850F476F56269286 /* google_ofl.txt */,
 				8EDF4873850F476F5626928A /* familjen_ofl.txt */,
-				8EDF4873850F476F56269287 /* nunito.ttf */,
-				8EDF4873850F476F56269288 /* OFL.txt */,
 				BD311993528EF739A233CA00 /* wordmark.png */,
 				2C0CA3A1AAA14C60DA01499F /* Config.xcconfig */,
 				C3067274C1DE7604B424D18D /* WhosWiserUITests */,
@@ -345,9 +351,13 @@
 				52194543FEC52EED1BC77935 /* owl.png in Resources */,
 				42394543FEC52EED1CC77098 /* owl_wave.webp in Resources */,
 				42394543FEC52EED1CC77099 /* owl_spin.webp in Resources */,
-				52194543FEC52EED1BC77941 /* sofa.png in Resources */,
-				52194543FEC52EED1BC77942 /* trophy.png in Resources */,
-				52194543FEC52EED1BC77943 /* duel.png in Resources */,
+				42394543FEC52EED1CC770A0 /* owl_peek.webp in Resources */,
+				42394543FEC52EED1CC770A1 /* motion_duel.webp in Resources */,
+				42394543FEC52EED1CC770A2 /* motion_trophy.webp in Resources */,
+				42394543FEC52EED1CC770A3 /* motion_sofa.webp in Resources */,
+				52194543FEC52EED1BC77941 /* play-sofa.png in Resources */,
+				52194543FEC52EED1BC77942 /* play-trophy.png in Resources */,
+				52194543FEC52EED1BC77943 /* play-duel.png in Resources */,
 				52194543FEC52EED1BC7794C /* friends.png in Resources */,
 				52194543FEC52EED1BC7794D /* code.png in Resources */,
 				52194543FEC52EED1BC77944 /* google.png in Resources */,
@@ -355,8 +365,6 @@
 				52194543FEC52EED1BC77949 /* familjen_grotesk.ttf in Resources */,
 				52194543FEC52EED1BC77946 /* google_ofl.txt in Resources */,
 				52194543FEC52EED1BC7794A /* familjen_ofl.txt in Resources */,
-				52194543FEC52EED1BC77947 /* nunito.ttf in Resources */,
-				52194543FEC52EED1BC77948 /* OFL.txt in Resources */,
 				078AA334396C391403BD9111 /* wordmark.png in Resources */,
 				C06AB00A1010101010101011 /* Categories.xcassets in Resources */,
 				8EA935C4D1CAB1B3834A74B6 /* Assets.xcassets in Resources */,
@@ -447,7 +455,7 @@
 			buildSettings = {
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 23;
+				CURRENT_PROJECT_VERSION = 24;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -455,7 +463,7 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.6.9;
+				MARKETING_VERSION = 0.7.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.whoswiser.app.uitests;
 				SDKROOT = iphoneos;
 				SWIFT_VERSION = 5.0;
@@ -472,7 +480,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 23;
+				CURRENT_PROJECT_VERSION = 24;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = WhosWiser/Info.plist;
@@ -481,7 +489,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.6.9;
+				MARKETING_VERSION = 0.7.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.whoswiser.app;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -496,7 +504,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 23;
+				CURRENT_PROJECT_VERSION = 24;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = WhosWiser/Info.plist;
@@ -505,7 +513,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.6.9;
+				MARKETING_VERSION = 0.7.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.whoswiser.app;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -632,7 +640,7 @@
 			buildSettings = {
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 23;
+				CURRENT_PROJECT_VERSION = 24;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -640,7 +648,7 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.6.9;
+				MARKETING_VERSION = 0.7.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.whoswiser.app.uitests;
 				SDKROOT = iphoneos;
 				SWIFT_VERSION = 5.0;

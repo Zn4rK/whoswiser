@@ -22,6 +22,7 @@ import androidx.compose.ui.geometry.*
 import androidx.compose.ui.graphics.*
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.drawscope.scale
+import androidx.compose.ui.graphics.drawscope.translate
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.res.painterResource
@@ -31,26 +32,35 @@ import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.style.*
 import androidx.compose.ui.unit.*
 
-val Ink = Color(0xFF251941)
-val Grape = Color(0xFF6540E8)
-val Sun = Color(0xFFFFD566)
-val Mint = Color(0xFF7AE9C2)
-val Coral = Color(0xFFFFAB9E)
-val Lilac = Color(0xFFEFEBFF)
-val Muted = Color(0xFF5E527D)
-val Edge = Color(0xFFD9CFE8)
-internal val TintedEdge = Color(0x3340285F)
-internal val EdgeWidth = 1.5.dp
-val Good = Color(0xFF096045)
-val Ivory = Color(0xFFFFF9EF)
-val Apricot = Color(0xFFFFEAB3)
-val Lagoon = Color(0xFFABF1E1)
-val Lavender = Color(0xFFE9E2FF)
-val palette = listOf(Sun, Mint, Coral, Color(0xFFD5C2FF))
+val Ink = Color(0xFF291837)
+val CanvasColor = Color(0xFFFFFAF5)
+internal val GameBackground = Brush.verticalGradient(listOf(
+    Color(0xFFFFE9D9), CanvasColor, Color(0xFFF8E3F0)
+))
+val Accent = Color(0xFF7634A6)
+val Sun = Color(0xFFFFDA68)
+val Mint = Color(0xFFA2E9D1)
+val Coral = Color(0xFFFFB6AD)
+val Mist = Color(0xFFF3EAF9)
+val Muted = Color(0xFF68556D)
+val Edge = Color(0xFFEDE1E2)
+internal val TintedEdge = Color(0x22291837)
+internal val EdgeWidth = 1.dp
+// Keep verdicts distinct from mint game tiles, vote selections and player colours.
+val Good = Color(0xFF36551A)
+val CorrectTint = Color(0xFFDFF5AE)
+val ErrorTint = Color(0xFFFFD3CE)
+val ErrorText = Color(0xFF922443)
+val Butter = Color(0xFFFFF0BD)
+val Apricot = Color(0xFFFFD276)
+val SelectedTab = Color(0xFFF1E3FF)
+val Pink = Color(0xFFFFB7CB)
+val Lavender = Color(0xFFDDC5FB)
+val palette = listOf(Lavender, Mint, Sun, Pink, Apricot)
 
 /** Match screen gutters to section spacing. Tighten only inside related groups. */
 internal object Space {
-    val screen = 24.dp
+    val screen = 20.dp
     val section = 16.dp
     val panel = 20.dp
     val group = 16.dp
@@ -60,22 +70,45 @@ internal object Space {
 }
 
 internal object ShapeSize {
-    const val panel = 24
-    const val action = 20
+    const val panel = 26
+    const val action = 18
     const val field = 16
 }
 
 /** A single keyline for cards and controls. Tinted faces retain their own hue at the edge. */
 internal fun faceBorder(color: Color) = BorderStroke(
-    EdgeWidth, if (color == Color.White || color == Ivory || color == Lilac) Edge else TintedEdge,
+    EdgeWidth, if (color == Color.White || color == CanvasColor || color == Mist) Edge else TintedEdge,
 )
 
 internal fun Modifier.surfaceFace(color: Color, shape: Shape): Modifier =
-    clip(shape).background(color).border(faceBorder(color), shape)
+    drawWithCache {
+        val outline = shape.createOutline(size, layoutDirection, this)
+        onDrawBehind {
+            translate(top = 2.dp.toPx()) {
+                drawOutline(outline, Color(0xFFEADBE0))
+            }
+        }
+    }.clip(shape).background(color).border(faceBorder(color), shape)
 
 @Composable
 internal fun GameArt(art: Int, size: Int, modifier: Modifier = Modifier) {
-    Image(painterResource(art), null, modifier.size(size.dp))
+    val clip = when (art) {
+        R.drawable.duel -> R.drawable.motion_duel
+        R.drawable.sofa -> R.drawable.motion_sofa
+        R.drawable.trophy -> R.drawable.motion_trophy
+        else -> null
+    }
+    if (clip == null || size < 50 || !ValueAnimator.areAnimatorsEnabled()) {
+        Image(painterResource(art), null, modifier.size(size.dp))
+    } else {
+        val delay = when {
+            art == R.drawable.trophy -> 150L
+            size < 90 -> 500L
+            art == R.drawable.sofa -> 1650L
+            else -> 3350L
+        }
+        Piece(art, clip, delay, modifier.size(size.dp))
+    }
 }
 
 @Composable
@@ -85,7 +118,7 @@ internal fun Wordmark(modifier: Modifier = Modifier, large: Boolean = false) {
         Image(
             painterResource(R.drawable.wordmark),
             contentDescription = stringResource(R.string.app_name),
-            modifier = Modifier.widthIn(max = if (large) 395.dp else 226.dp).fillMaxWidth().aspectRatio(988f / 178f),
+            modifier = Modifier.widthIn(max = if (large) 320.dp else 226.dp).fillMaxWidth().aspectRatio(1010f / 177f),
         )
     }
 }
@@ -106,7 +139,7 @@ fun Copy(value: String, color: Color = Muted, centered: Boolean = false, size: I
 }
 
 @Composable
-fun Tag(value: String, color: Color = Grape, background: Color = Lilac) {
+fun Tag(value: String, color: Color = Accent, background: Color = Mist) {
     Text(value, Modifier.background(background, CircleShape).padding(horizontal = Space.item, vertical = Space.tight),
         color = color, style = gameTypography.labelMedium)
 }
@@ -118,8 +151,8 @@ internal fun Modifier.tilePress(action: (() -> Unit)?, enabled: Boolean = true):
     val pressed by source.collectIsPressedAsState()
     val haptic = LocalHapticFeedback.current
     val scale by animateFloatAsState(
-        targetValue = if (pressed && ValueAnimator.areAnimatorsEnabled()) .98f else 1f,
-        animationSpec = tween(if (pressed) 75 else 155, easing = FastOutSlowInEasing), label = "Tryck",
+        targetValue = if (pressed && ValueAnimator.areAnimatorsEnabled()) .955f else 1f,
+        animationSpec = if (pressed) tween(65) else spring(dampingRatio = .58f, stiffness = 580f), label = "Tryck",
     )
     val touch = if (action == null) Modifier else Modifier.heightIn(min = 48.dp)
         .clickable(source, null, enabled, role = Role.Button) {
@@ -145,15 +178,13 @@ fun Tile(
 }
 
 @Composable
-fun CTA(label: String, color: Color = Grape, enabled: Boolean = true, action: () -> Unit) {
-    val textColor = if (color == Grape || color == Ink) Color.White else Ink
-    Tile(color = color, action = action, enabled = enabled, radius = ShapeSize.action, padding = Space.group) {
-        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.Center) {
-            Title(label, 17, textColor, centered = true, modifier = Modifier.weight(1f, fill = false), style = QuizType.action)
-            Spacer(Modifier.width(Space.item))
-            Icon(Icons.AutoMirrored.Rounded.ArrowForward, null, tint = textColor,
-                modifier = Modifier.size(22.dp))
-        }
+fun CTA(label: String, enabled: Boolean = true, action: () -> Unit) {
+    Row(Modifier.fillMaxWidth().tilePress(action, enabled).background(Ink, CircleShape)
+        .padding(horizontal = Space.panel, vertical = Space.group),
+        verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.Center) {
+        Title(label, 17, Color.White, centered = true, modifier = Modifier.weight(1f, fill = false), style = QuizType.action)
+        Spacer(Modifier.width(Space.item))
+        Icon(Icons.AutoMirrored.Rounded.ArrowForward, null, tint = Color.White, modifier = Modifier.size(22.dp))
     }
 }
 
@@ -169,18 +200,50 @@ fun Header(label: String, back: () -> Unit, end: @Composable RowScope.() -> Unit
 }
 
 @Composable
-fun Avatar(name: String, color: Color = Sun, size: Int = 40) {
+fun Avatar(name: String, color: Color = Lavender, size: Int = 40) {
     Box(Modifier.size(size.dp).background(color, CircleShape), contentAlignment = Alignment.Center) {
         Title(name.take(1).uppercase(), size / 2, style = QuizType.label)
     }
 }
 
+private data class AnswerStyle(val face: Brush, val stroke: Color, val lip: Color, val badge: Color)
+private val hit = AnswerStyle(
+    Brush.horizontalGradient(listOf(Color(0xFFF0FBD3), Color(0xFFD1F197))),
+    Color(0xFFA9CD61), Color(0xFF96B952), Color(0xFF416D1E),
+)
+private val miss = AnswerStyle(
+    Brush.horizontalGradient(listOf(Color(0xFFFFF0EA), Color(0xFFFFC8C6))),
+    Color(0xFFF5AAA9), Color(0xFFE28A8F), Color(0xFFAB3052),
+)
+
+internal fun Modifier.answerFace(mark: AnswerMark, shape: Shape): Modifier {
+    val style = when (mark) {
+        AnswerMark.Right -> hit
+        AnswerMark.Wrong -> miss
+        AnswerMark.None -> return surfaceFace(Color.White, shape)
+        AnswerMark.Locked -> return surfaceFace(Butter, shape)
+    }
+    return drawWithCache {
+        val outline = shape.createOutline(size, layoutDirection, this)
+        onDrawBehind {
+            translate(top = 2.dp.toPx()) { drawOutline(outline, style.lip) }
+            drawOutline(outline, style.face)
+        }
+    }.clip(shape).border(EdgeWidth, style.stroke, shape)
+}
+
 @Composable
-internal fun AnswerBadge(index: Int, color: Color, mark: AnswerMark, size: Int = 36) {
-    Box(Modifier.size(size.dp).background(color, CircleShape), contentAlignment = Alignment.Center) {
+internal fun AnswerBadge(index: Int, mark: AnswerMark, size: Int = 36) {
+    val color = when (mark) {
+        AnswerMark.None -> Mist
+        AnswerMark.Locked -> Color.White
+        AnswerMark.Right -> hit.badge
+        AnswerMark.Wrong -> miss.badge
+    }
+    Box(Modifier.size(size.dp).answerMotion(mark).background(color, CircleShape), contentAlignment = Alignment.Center) {
         when (mark) {
-            AnswerMark.Right -> Icon(Icons.Rounded.Check, "Rätt", Modifier.size((size * .65f).dp), tint = Good)
-            AnswerMark.Wrong -> Icon(Icons.Rounded.Close, "Fel", Modifier.size((size * .65f).dp), tint = Color(0xFFA02332))
+            AnswerMark.Right -> Icon(Icons.Rounded.Check, "Rätt", Modifier.size((size * .65f).dp), tint = Color.White)
+            AnswerMark.Wrong -> Icon(Icons.Rounded.Close, "Fel", Modifier.size((size * .65f).dp), tint = Color.White)
             AnswerMark.Locked -> Box(Modifier.size((size * .33f).dp).background(Ink, CircleShape))
             AnswerMark.None -> Title(('A' + index).toString(), size / 2, style = QuizType.label)
         }
@@ -188,8 +251,8 @@ internal fun AnswerBadge(index: Int, color: Color, mark: AnswerMark, size: Int =
 }
 
 @Composable
-fun Bar(value: Float, color: Color = Grape) {
-    Box(Modifier.fillMaxWidth().height(8.dp).clip(CircleShape).background(Lilac)) {
+fun Bar(value: Float, color: Color = Accent) {
+    Box(Modifier.fillMaxWidth().height(8.dp).clip(CircleShape).background(Mist)) {
         Box(Modifier.fillMaxHeight().fillMaxWidth(value.coerceIn(0f, 1f)).background(color, CircleShape))
     }
 }

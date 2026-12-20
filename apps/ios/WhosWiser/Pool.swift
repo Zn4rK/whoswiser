@@ -7,12 +7,12 @@ struct PoolView: View {
     @State private var revision = 0
 
     var body: some View {
-        Page(title: "Mot alla", icon: .trophy) {
+        Page(title: "Mot alla") {
             shelf(nil, counts: pool?.mixed).accessibilityIdentifier("mixed")
             if failed {
                 Button { revision += 1 } label: {
                     Label("Hämta din spelhistorik igen", systemImage: "arrow.clockwise")
-                        .font(.gameCaption).foregroundStyle(Color.violet)
+                        .font(.gameCaption).foregroundStyle(Color.accentPlum)
                         .frame(maxWidth: .infinity, minHeight: Layout.target)
                 }
             }
@@ -65,9 +65,9 @@ struct PoolView: View {
                 .panel(radius: Layout.buttonRadius)
             } else {
                 HStack(spacing: Space.row) {
-                    CategoryIcon(category: nil, size: 48)
+                    GameIcon.trophy.art(72)
                     VStack(alignment: .leading, spacing: Space.detail) {
-                        Text("Blandat").font(.heading(22))
+                        Text("Blandat").font(.heading(25)).tracking(-0.4)
                         Text("10 frågor från olika kategorier").font(.gameText(16))
                         Group {
                             if unavailable {
@@ -84,7 +84,7 @@ struct PoolView: View {
                         .frame(minHeight: 18)
                     }
                     .multilineTextAlignment(.leading).frame(maxWidth: .infinity, alignment: .leading)
-                }.padding(Space.card).panel(.butter)
+                }.padding(Space.card).feature(source: UnitPoint(x: 0.16, y: 0.5))
             }
         }.disabled(unavailable || complete).opacity(unavailable ? 0.65 : 1)
     }
@@ -102,17 +102,17 @@ struct ResultsView: View {
                 VStack(spacing: Space.row) {
                     QuestionCategory(category: result.category ?? "Blandat")
                     Text("Omgång \(result.number)").font(.gameLabel(16))
-                    Text("\(result.score) av \(result.questions.count) rätt").font(.scoreNumber(36)).foregroundStyle(Color.violet)
+                    Text("\(result.score) av \(result.questions.count) rätt").font(.heading(36)).marker()
                     Text("Plats \(result.rank) av \(result.players) • \(seconds(result.timeMs))").font(.gameBody)
                     if let p = result.percentile {
                         Text("Du slog \(Int(p.rounded())) % av de andra spelarna.")
                     } else {
                         Text("Du är först med att klara den här omgången!")
                     }
-                }.frame(maxWidth: .infinity).foregroundStyle(Color.ink).multilineTextAlignment(.center).padding(Space.card).panel(.lavender)
+                }.frame(maxWidth: .infinity).foregroundStyle(Color.ink).multilineTextAlignment(.center).padding(Space.card).feature()
                 if hasNext {
                     Button { game.startSet(result.category) } label: {
-                        ActionLabel("Spela igen", "arrow.right", .sun)
+                        ActionLabel("Spela igen", "arrow.right")
                     }
                 }
                 Button { game.path = [.pool] } label: { ActionLabel("Byt ämne", "square.grid.2x2", .white) }
@@ -121,7 +121,7 @@ struct ResultsView: View {
                     ForEach(result.distribution.indices, id: \.self) { i in
                         VStack {
                             let n = result.distribution[i]
-                            Capsule().fill(i == result.score ? Color.violet : .sea)
+                            Capsule().fill(i == result.score ? Color.accentPlum : .sea)
                                 .frame(height: max(4, 90 * CGFloat(n) / CGFloat(max(result.distribution.max() ?? 1, 1))))
                             Text("\(i)").font(.gameText(12))
                         }.accessibilityElement(children: .ignore).accessibilityLabel("\(i) rätt, \(result.distribution[i]) spelare")
@@ -134,7 +134,7 @@ struct ResultsView: View {
                         MarkView(value: q.you)
                         VStack(alignment: .leading, spacing: 6) {
                             Text(q.question).font(.gameLabel(16))
-                            Text(q.correctAnswer).font(.gameLabel(16)).foregroundStyle(Color.violet)
+                            Text(q.correctAnswer).font(.gameLabel(16)).foregroundStyle(Color.accentPlum)
                         }
                         Spacer()
                         Text(percent(q.correctShare)).font(.gameLabel(15)).fixedSize()

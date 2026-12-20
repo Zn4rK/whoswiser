@@ -66,7 +66,7 @@ const faq = [
   ["När behöver jag ett konto?", "För att spela dueller, lägga till vänner och chatta loggar du in med Apple eller Google i appen. Du kan spela Mot alla och Soffquiz som gäst."],
   ["Hur lägger jag till en vän?", "Välj Vänner i appen. Dela din vänkod med åtta tecken eller skriv in din kompis kod och skicka en vänförfrågan. När ni båda har sagt ja kan ni chatta och utmana varandra på duell."],
   ["Hur hittar jag rumskoden?", "Välj Soffquiz i appen. Koden med sex tecken syns under QR-koden på värdens mobil och på tv:n. Har du fått fem tecken är det en duellkod. Välj Ange duellkod i appen."],
-  ["Kan vi spela utan Chromecast?", "Ja. Öppna tv-vyn i en webbläsare på en större skärm och ange rumskoden. Ni kan också spela med bara mobilerna."],
+  ["Kan vi spela utan Chromecast?", "Ja. Från iPhone kan ni välja Skärmdubblering i Kontrollcenter och ansluta till en AirPlay-tv. Ni kan också öppna tv-vyn i en webbläsare och ange rumskoden eller spela med bara mobilerna."],
   ["Hur väljer vi ämnen och antal frågor?", "Tryck på Rösta på quizet i lobbyn. Välj upp till tre favoriter eller Blandat och önska hur många frågor ni vill spela. Utan röster får ni tio blandade frågor."],
   ["Måste vi skanna koden igen för nästa omgång?", "Nej. När värden väljer Spela igen stannar alla kvar i rummet och ni får rösta på nytt."],
 ] as const;
@@ -78,7 +78,7 @@ function GameInfo() {
       <div className="mode-list">
         {modes.map(({ id, name, label, text }) =>
           <article key={id} className={"mode mode-" + id}>
-            <ModeArt mode={id}/><b>{label}</b>
+            <b>{label}</b><ModeArt mode={id}/>
             <h3>{name}</h3><p>{text}</p>
           </article>)}
       </div>
@@ -91,7 +91,7 @@ function GameInfo() {
       </div>
       <ol>
         <li><h3>Välj Soffquiz i appen</h3><p>Ett rum skapas direkt. Du kan vara med och spela eller bara leda quizet.</p></li>
-        <li><h3>Visa frågorna på tv:n</h3><p>Välj tv i appen med Google Cast eller öppna <a href="/tv">tv-vyn</a> på en större skärm.</p></li>
+        <li><h3>Visa frågorna på tv:n</h3><p>Anslut via Google Cast eller AirPlay. Ni kan också öppna <a href="/tv">tv-vyn</a> på en större skärm.</p></li>
         <li><h3>Bjud in och kör!</h3><p>Låt alla skanna QR-koden och rösta på ämnen och antal frågor. Starta när alla är med.</p></li>
       </ol>
     </section>
@@ -150,8 +150,8 @@ export function Landing({ invite, invalid, offline, formerHost }: LandingProps) 
       </header>
       <section className="hero bound" aria-label={APP_NAME}>
         <div className="pitch">
-          <h1>Soffquiz för<br/><em>hela gänget!<svg aria-hidden="true" viewBox="0 0 400 28" preserveAspectRatio="none"><path fill="#ffc222" d="M5 18Q185-10 387 9Q413 17 386 20Q197 9 10 27Q-3 27 5 18"/></svg></em></h1>
-          <p>Skriv in rumskoden eller skanna QR‑koden på tv:n. Du svarar direkt i mobilen.</p>
+          <h1>Soffquiz för<br/><em>hela gänget!</em></h1>
+          <p>Ange koden på tv:n eller skanna QR‑koden. Du svarar direkt i mobilen.</p>
           <JoinRoom/>
           <a className="how" href="#guide">{phoneIcon}{formerHost ? "Du startar rum i appen. Så gör du" : "Vill du vara värd? Starta i appen"} {arrow}</a>
         </div>

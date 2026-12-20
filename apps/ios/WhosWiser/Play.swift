@@ -52,7 +52,7 @@ struct CategoryPreview: View {
             }
         }
         .frame(maxWidth: Layout.pageLimit).frame(maxWidth: .infinity, maxHeight: .infinity)
-        .background(Color.paper.ignoresSafeArea())
+        .background(LinearGradient.gameBackground.ignoresSafeArea())
         .buttonStyle(Press())
         .task {
             // This only reveals an explanation on slow connections. It never gates play.
@@ -139,7 +139,7 @@ struct PlayView: View {
                                         .topicEntrance(motion.question).accessibilityHidden(!started)
                                 }
                                 .padding(.horizontal, card.inset).padding(.vertical, card.vertical).frame(width: width)
-                                .questionPaper(question.category, motion: motion)
+                                .questionPanel(motion)
                                 VStack(spacing: compact ? Space.compact : Space.item) {
                                     ForEach(question.options.indices, id: \.self) { i in
                                         option(question, i, compact: compact)
@@ -153,7 +153,7 @@ struct PlayView: View {
                                         failedAnswer = false
                                         submission = UUID()
                                     } label: {
-                                        ActionLabel("Skicka svaret igen", "arrow.clockwise", .sun)
+                                        ActionLabel("Skicka svaret igen", "arrow.clockwise")
                                     }
                                 }
                                 if let result { details(result) }
@@ -175,7 +175,7 @@ struct PlayView: View {
             }
         }
         .frame(maxWidth: Layout.pageLimit).frame(maxWidth: .infinity, maxHeight: .infinity)
-        .background(Color.paper.ignoresSafeArea())
+        .background(LinearGradient.gameBackground.ignoresSafeArea())
         .toolbar(.hidden, for: .navigationBar)
         .buttonStyle(Press())
         .task(id: revealNumber) { await reveal() }
@@ -194,20 +194,21 @@ struct PlayView: View {
 
     @ViewBuilder private func status(_ q: Question) -> some View {
         if let result {
+            let verdict: Mark? = result.timedOut ? nil : result.correct ? .right : .wrong
             VStack(spacing: 0) {
                 Text(result.correct ? "Rätt!" : result.timedOut ? "Tiden är ute" : "Fel svar")
                     .font(.heading(16)).lineLimit(2)
                 if !result.timedOut { Text(seconds(result.elapsedMs)).font(.gameText(13)).monospacedDigit().lineLimit(1) }
-            }.foregroundStyle(Color.ink).multilineTextAlignment(.center).minimumScaleFactor(0.78)
+            }.foregroundStyle(verdict?.text ?? Color.muted).multilineTextAlignment(.center).minimumScaleFactor(0.78)
                 .frame(width: 72, height: 50)
-                .panel(result.correct ? .sea : result.timedOut ? .sun : .coral, radius: Layout.buttonRadius)
+                .panel(verdict?.badge ?? .mist, radius: Layout.buttonRadius)
                 .accessibilityElement(children: .combine).accessibilityIdentifier("verdict")
                 .pop(on: result.correct)
         } else if locked {
             Text(failedAnswer ? "Avbrott" : choice == nil ? "Tiden är ute" : "Svar valt")
                 .font(.gameLabel(15)).lineLimit(2).minimumScaleFactor(0.78)
-                .multilineTextAlignment(.center).foregroundStyle(Color.ink)
-                .frame(width: 72, height: 50).panel(.butter, radius: Layout.buttonRadius)
+                .multilineTextAlignment(.center).foregroundStyle(Color.muted)
+                .frame(width: 72, height: 50).panel(.mist, radius: Layout.buttonRadius)
         } else {
             CountdownRing(deadline: deadline, limitMs: q.timeLimitMs)
         }
@@ -216,8 +217,8 @@ struct PlayView: View {
     private func option(_ q: Question, _ i: Int, compact: Bool) -> some View {
         let right = result?.correctChoice == i
         let picked = choice == i
-        let color: Color = right ? .sea : picked ? (result == nil ? .sun : .coral) : .white
-        let mark = right ? "checkmark" : result == nil ? "checkmark.circle.fill" : "xmark"
+        let mark: Mark? = right ? .right : picked && result != nil ? .wrong : nil
+        let pending = picked && result == nil
         return Button {
             guard started, !locked, question?.index == q.index, question?.round == q.round else { return }
             choice = ContinuousClock.now < deadline ? i : nil
@@ -226,7 +227,7 @@ struct PlayView: View {
             feedback.prepare()
         } label: {
             HStack(spacing: Space.item) {
-                AnswerKey(index: i, mark: right || picked ? mark : nil, size: compact ? 32 : 36)
+                AnswerKey(index: i, mark: mark, pending: pending, size: compact ? 32 : 36)
                 Text(q.options[i]).font(.answerText(compact ? 17 : 18)).lineSpacing(1).multilineTextAlignment(.leading)
                 Spacer(minLength: 0)
                 if opponent != nil {
@@ -234,7 +235,7 @@ struct PlayView: View {
                 }
             }.padding(.horizontal, Space.row).padding(.vertical, compact ? Space.compact : Space.item)
                 .frame(minHeight: compact ? 52 : 64)
-                .panel(color, radius: Layout.buttonRadius)
+                .answerPanel(mark, pending: pending)
         }
         .buttonStyle(AnswerPress())
         .disabled(!started || locked).accessibilityIdentifier("option-\(i)")
@@ -255,7 +256,7 @@ struct PlayView: View {
                 game.path = [.pool, .results(String(id))]
             } else { dismiss() }
         } label: {
-            ActionLabel(openingNext ? "Hämtar frågan …" : result.done ? (pool ? "Se resultatet" : "Se ronden") : "Nästa fråga", "arrow.right", .sun)
+            ActionLabel(openingNext ? "Hämtar frågan …" : result.done ? (pool ? "Se resultatet" : "Se ronden") : "Nästa fråga", "arrow.right")
         }.disabled(openingNext).padding(.top, Space.compact).accessibilityIdentifier("continue")
         VStack(alignment: .leading, spacing: Space.item) {
             if let explanation = result.explanation {
@@ -276,7 +277,7 @@ struct PlayView: View {
                 Label(reported ? "Rapporterad" : "Rapportera frågan", systemImage: "flag")
                     .frame(minHeight: Layout.target).contentShape(Rectangle())
             }.disabled(reported || openingNext)
-        }.font(.gameLabel(15)).foregroundStyle(Color.ink).tint(.violet)
+        }.font(.gameLabel(15)).foregroundStyle(Color.ink).tint(.accentPlum)
             .frame(maxWidth: .infinity, alignment: .leading).padding(Space.card).panel().arrive()
     }
 
@@ -475,7 +476,7 @@ private struct ReportView: View {
                 }.font(.primaryAction).disabled(note.utf16.count > 280 || sending)
             }
             .font(.gameBody)
-            .scrollContentBackground(.hidden).background(Color.paper.ignoresSafeArea())
+            .scrollContentBackground(.hidden).background(LinearGradient.gameBackground.ignoresSafeArea())
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .principal) {

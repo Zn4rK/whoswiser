@@ -7,11 +7,11 @@ struct MirroredBackdrop: View {
     @Environment(\.scenePhase) private var phase
 
     var body: some View {
-        Color.paper.overlay {
+        LinearGradient.gameBackground.overlay {
             if !reduced && phase == .active {
                 TimelineView(.animation(minimumInterval: 1.0 / 24)) { frame in
-                    let seconds = frame.date.timeIntervalSinceReferenceDate.truncatingRemainder(dividingBy: 20)
-                    let t = CGFloat(seconds) * .pi / 10
+                    let seconds = frame.date.timeIntervalSinceReferenceDate.truncatingRemainder(dividingBy: 16)
+                    let t = CGFloat(seconds) * .pi / 8
                     Canvas { context, size in
                         let bounds = Path(CGRect(origin: .zero, size: size))
                         let radius = max(size.width, size.height) * 0.50
@@ -22,9 +22,10 @@ struct MirroredBackdrop: View {
                                 Gradient(colors: [color.opacity(0.90), color.opacity(0)]),
                                 center: center, startRadius: 0, endRadius: radius))
                         }
-                        glow(0xD5C9FF, 0.05 + 0.08 * sin(t), 0.46 - 0.43 * cos(t))
-                        glow(0xB6EFE5, 0.95 - 0.08 * sin(t), 0.46 + 0.43 * cos(t))
-                        glow(0xFFE1A8, 0.50 + 0.45 * cos(t), 0.98 + 0.05 * sin(t))
+                        glow(0xFFF9E8, 0.50 - 0.42 * cos(t), 0.02)
+                        glow(0xFFD276, 0.05 + 0.08 * sin(t), 0.46 - 0.43 * cos(t))
+                        glow(0xFFB6AD, 0.95 - 0.08 * sin(t), 0.46 + 0.43 * cos(t))
+                        glow(0xDDC5FB, 0.50 + 0.45 * cos(t), 0.98 + 0.05 * sin(t))
                     }
                 }
             }
@@ -100,7 +101,7 @@ struct SofaScreen: View {
                 Spacer(minLength: 0)
                 if reconnecting {
                     Label("Återansluter", systemImage: "wifi.exclamationmark")
-                } else { Text("Rum \(room.code)").foregroundStyle(Color.violet) }
+                } else { Text("Rum \(room.code)").foregroundStyle(Color.accentPlum) }
             }
         }.font(.gameLabel(17 * scale)).lineLimit(1).minimumScaleFactor(0.72)
         .overlay {
@@ -118,11 +119,11 @@ struct SofaScreen: View {
         return layout {
             VStack(spacing: max(Space.compact, span * 0.035)) {
                 Owl().frame(height: span * (wide ? 0.38 : 0.32))
-                Text("Häng med!").font(.heading(min(60, span * 0.14))).foregroundStyle(Color.violet)
+                Text("Häng med!").font(.heading(min(60, span * 0.14))).foregroundStyle(Color.accentPlum)
                 Text("Skanna för att gå med och rösta.").font(.gameText(min(32, max(17, span * 0.07))))
                     .multilineTextAlignment(.center).lineLimit(2).minimumScaleFactor(0.78)
                 if let voting = room.voting {
-                    Text("\(room.questionCount) • \(voting.summary)").foregroundStyle(Color.violet)
+                    Text("\(room.questionCount) • \(voting.summary)").foregroundStyle(Color.accentPlum)
                         .font(.gameLabel(min(25, span * 0.063))).multilineTextAlignment(.center)
                         .lineLimit(2).minimumScaleFactor(0.75)
                 } else if !room.players.isEmpty {
@@ -169,7 +170,7 @@ struct SofaScreen: View {
                 .frame(height: reviewing ? title.restingHeight : title.restingHeight + gap + grid.questionHeight, alignment: .leading)
                 .padding(.horizontal, inset).padding(.vertical, vertical)
                 .frame(width: size.width)
-                .questionPaper(q.category, motion: motion, corner: (inline ? 20 : 30) * scale)
+                .questionPanel(motion, radius: (inline ? 20 : 30) * scale)
                 if reviewing { review(scale) }
                 else { answers(q, grid: grid, width: size.width, scale: scale, motion: motion) }
             }.frame(width: size.width, height: size.height)
@@ -204,7 +205,7 @@ struct SofaScreen: View {
         let names = room.names(for: index)
         let compact = rowHeight < 60
         return HStack(spacing: compact ? 6 : 10) {
-            AnswerKey(index: index, mark: correct ? "checkmark" : nil, size: min(rowHeight * 0.61, font * 1.52))
+            AnswerKey(index: index, mark: correct ? .right : nil, size: min(rowHeight * 0.61, font * 1.52))
             VStack(alignment: .leading, spacing: compact ? 0 : 2) {
                 Text(title).font(.answerText(font)).multilineTextAlignment(.leading)
                     .lineLimit(3).minimumScaleFactor(0.36)
@@ -217,7 +218,7 @@ struct SofaScreen: View {
         .foregroundStyle(Color.ink).padding(.horizontal, compact ? 8 : font * 0.5)
         .padding(.vertical, compact ? 2 : 4)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .panel(correct ? .sea : .white, radius: font * 0.78)
+        .answerPanel(correct ? .right : nil, radius: font * 0.78)
         .opacity(room.phase != .reveal || correct ? 1 : names.isEmpty ? 0.62 : 0.90)
         .accessibilityElement(children: .combine)
     }
@@ -226,7 +227,7 @@ struct SofaScreen: View {
         if room.phase == .question {
             HStack(spacing: Space.row) {
                 Label("\(room.answered) av \(room.players.count) svar", systemImage: "person.2.fill")
-                    .font(.gameLabel(17 * scale)).foregroundStyle(Color.violet).pop(on: room.answered)
+                    .font(.gameLabel(17 * scale)).foregroundStyle(Color.accentPlum).pop(on: room.answered)
                 if room.you != nil { Spacer(minLength: 0) }
                 if needsRetry && !expired {
                     Button(action: retry) {
@@ -250,7 +251,7 @@ struct SofaScreen: View {
                             .panel(radius: 16)
                     }.accessibilityIdentifier("room-review")
                     ViewThatFits(in: .horizontal) {
-                        Text("\(room.numberCorrect) av \(room.players.count) rätt").foregroundStyle(Color.violet).fixedSize()
+                        Text("\(room.numberCorrect) av \(room.players.count) rätt").foregroundStyle(Color.accentPlum).fixedSize()
                         EmptyView()
                     }
                     if let first = room.players.first {
@@ -265,8 +266,8 @@ struct SofaScreen: View {
                         Text(title)
                         Image(systemName: end ? "arrow.clockwise" : "arrow.right")
                     }
-                    .foregroundStyle(Color.ink).padding(.horizontal, 18)
-                    .frame(height: max(Layout.target, 44 * scale)).panel(.sun, radius: 16)
+                    .foregroundStyle(Color.white).padding(.horizontal, 18)
+                    .frame(height: max(Layout.target, 44 * scale)).panel(.ink, radius: 36)
                 }.disabled(!end && !canAdvance)
                     .opacity(end || canAdvance ? 1 : 0.6)
                     .accessibilityIdentifier("room-next")
@@ -296,7 +297,7 @@ struct SofaScreen: View {
         VStack(spacing: 10) {
             HStack(spacing: 9) {
                 GameIcon.trophy.art(45 * scale)
-                Text("Slutresultat").font(.heading(28 * scale)).foregroundStyle(Color.violet)
+                Text("Slutresultat").font(.heading(28 * scale)).foregroundStyle(Color.accentPlum)
             }
             ScrollView {
                 VStack(spacing: 10) {

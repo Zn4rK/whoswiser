@@ -9,7 +9,7 @@ struct ProfileView: View {
         Page(title: "Din profil") {
             if let name = profile?.name ?? game.player?.name {
                 HStack(spacing: Space.row) {
-                    Avatar(name: name, color: .sun, size: 66)
+                    Avatar(name: name, color: .lavender, size: 66)
                     VStack(alignment: .leading, spacing: Space.detail) {
                         Text(name).font(.pageHeading).lineLimit(2).minimumScaleFactor(0.75)
                         if let profile {
@@ -19,7 +19,7 @@ struct ProfileView: View {
                         }
                     }.foregroundStyle(Color.ink)
                     Spacer()
-                }.padding(Space.card).panel(.lavender)
+                }.padding(Space.card).feature()
             }
             AccountPanel()
             if let profile {
@@ -31,7 +31,7 @@ struct ProfileView: View {
                 }
                 if let weakest = profile.weakest, weakest != profile.strongest {
                     Button { game.startSet(weakest) } label: {
-                        ActionLabel("Öva på \(weakest)", "arrow.right", .sun)
+                        ActionLabel("Öva på \(weakest)", "arrow.right")
                     }
                 }
                 if profile.answered == 0 {

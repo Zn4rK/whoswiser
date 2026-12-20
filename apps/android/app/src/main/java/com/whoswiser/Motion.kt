@@ -31,6 +31,8 @@ import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.repeatOnLifecycle
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.isActive
 import kotlin.math.PI
 import kotlin.math.cos
 import kotlin.math.roundToInt
@@ -43,26 +45,30 @@ internal fun Modifier.mirrorLight(): Modifier {
     if (!ValueAnimator.areAnimatorsEnabled()) return this
     val cycle = rememberInfiniteTransition(label = "Tv-bakgrund")
     val time = cycle.animateFloat(0f, (2 * PI).toFloat(),
-        infiniteRepeatable(tween(20_000, easing = LinearEasing)), label = "Ljus")
+        infiniteRepeatable(tween(16_000, easing = LinearEasing)), label = "Ljus")
     return drawWithCache {
         val radius = size.minDimension * .76f
         fun glow(color: Color) = Brush.radialGradient(
             listOf(color.copy(alpha = .85f), color.copy(alpha = 0f)), center = Offset.Zero, radius = radius,
         )
-        val lilac = glow(Color(0xFFD5C9FF))
-        val mint = glow(Color(0xFFB6EFE5))
-        val apricot = glow(Color(0xFFFFE1A8))
+        val peach = glow(Color(0xFFFFAD83))
+        val rose = glow(Color(0xFFFF95B3))
+        val orchid = glow(Color(0xFFDAA6EF))
+        val cream = glow(Color(0xFFFFF6D3))
         onDrawBehind {
             val x = cos(time.value)
             val y = sin(time.value)
-            translate(-radius * .09f, size.height * (.48f + .46f * y)) {
-                drawCircle(lilac, radius, Offset.Zero)
+            translate(size.width * (.5f - .42f * x), -radius * .12f) {
+                drawCircle(cream, radius, Offset.Zero)
+            }
+            translate(-radius * .04f, size.height * (.48f + .46f * y)) {
+                drawCircle(peach, radius, Offset.Zero)
             }
             translate(size.width + radius * .06f, size.height * (.49f - .43f * y)) {
-                drawCircle(mint, radius, Offset.Zero)
+                drawCircle(rose, radius, Offset.Zero)
             }
             translate(size.width * (.5f + .40f * x), size.height + radius * .14f) {
-                drawCircle(apricot, radius, Offset.Zero)
+                drawCircle(orchid, radius, Offset.Zero)
             }
         }
     }
@@ -87,6 +93,65 @@ internal fun Modifier.arrive(stagger: Int = 0): Modifier {
     }
 }
 
+/** Animating the badge never moves the answer or its tap area. */
+@Composable
+internal fun Modifier.answerMotion(mark: AnswerMark): Modifier {
+    if (!ValueAnimator.areAnimatorsEnabled() || mark !in listOf(AnswerMark.Right, AnswerMark.Wrong)) return this
+    val beat = remember(mark) { Animatable(0f) }
+    LaunchedEffect(mark) {
+        beat.animateTo(0f, keyframes {
+            durationMillis = 350
+            1f at 100; -.45f at 190; .18f at 270
+        })
+    }
+    return graphicsLayer {
+        val wrong = mark == AnswerMark.Wrong
+        val t = beat.value
+        scaleX = 1f + (if (wrong) .06f else .22f) * t
+        scaleY = scaleX
+        translationX = if (wrong) -4.dp.toPx()*t else 0f
+        rotationZ = (if (wrong) 16 else -10)*t
+    }
+}
+
+@Composable
+private fun Frames(still: Int, sheet: ImageBitmap?, frame: Int, modifier: Modifier) {
+    if (sheet == null) Image(painterResource(still), null, modifier)
+    else Canvas(modifier) {
+        val cell = sheet.width / 6
+        drawImage(sheet, srcOffset = IntOffset(frame % 6 * cell, frame / 6 * cell),
+            srcSize = IntSize(cell, cell), dstSize = IntSize(size.width.roundToInt(), size.height.roundToInt()))
+    }
+}
+
+@Composable
+internal fun Piece(art: Int, clip: Int, stagger: Long, modifier: Modifier) {
+    val resources = LocalContext.current.resources
+    val owner = LocalLifecycleOwner.current
+    var sheet by remember(clip) { mutableStateOf<ImageBitmap?>(null) }
+    var frame by remember(clip) { mutableIntStateOf(0) }
+    LaunchedEffect(owner, clip) {
+        owner.lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
+            delay(stagger)
+            while (isActive && ValueAnimator.areAnimatorsEnabled()) {
+                try {
+                    sheet = withContext(Dispatchers.IO) {
+                        BitmapFactory.decodeResource(resources, clip)?.asImageBitmap()?.apply { prepareToDraw() }
+                    } ?: break
+                    animate(0f, 36f, animationSpec = tween(1500, easing = LinearEasing)) { n, _ ->
+                        frame = n.toInt().coerceAtMost(35)
+                    }
+                } finally {
+                    sheet = null
+                    frame = 0
+                }
+                delay(7000)
+            }
+        }
+    }
+    Frames(art, sheet, frame, modifier)
+}
+
 /** 36 renders in a 6×6 WebP. Keep only the still at rest, including while backgrounded. */
 @Composable
 internal fun Owl(side: Dp, modifier: Modifier = Modifier, interactive: Boolean = false) {
@@ -98,6 +163,14 @@ internal fun Owl(side: Dp, modifier: Modifier = Modifier, interactive: Boolean =
     var frames by remember { mutableStateOf<ImageBitmap?>(null) }
     var frame by remember { mutableIntStateOf(0) }
     val requested = gesture
+    if (enabled && requested == null) {
+        LaunchedEffect(owner) {
+            owner.lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
+                delay(4500)
+                if (gesture == null && ValueAnimator.areAnimatorsEnabled()) gesture = R.drawable.owl_peek
+            }
+        }
+    }
     if (enabled && requested != null) {
         LaunchedEffect(owner, requested) {
             owner.lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
@@ -133,18 +206,11 @@ internal fun Owl(side: Dp, modifier: Modifier = Modifier, interactive: Boolean =
     }
     Box(modifier.size(side).then(tap), contentAlignment = Alignment.Center) {
         val area = Modifier.fillMaxSize(.93f)
-        val still = painterResource(R.drawable.owl)
-        val sheet = frames
-        if (sheet == null) Image(still, null, area)
-        else Canvas(area) {
-            val cell = sheet.width / 6
-            drawImage(sheet, srcOffset = IntOffset(frame % 6 * cell, frame / 6 * cell),
-                srcSize = IntSize(cell, cell), dstSize = IntSize(size.width.roundToInt(), size.height.roundToInt()))
-        }
-        Symbol(Emblem.Spark, 22, Color(0xFFFFB715), Modifier.align(Alignment.TopStart)
+        Frames(R.drawable.owl, frames, frame, area)
+        Symbol(Emblem.Spark, 22, Color(0xFFF88432), Modifier.align(Alignment.TopStart)
             .offset(side * .06f, side * .14f).glint(.10f))
-        Symbol(Emblem.Spark, 15, Sun, Modifier.align(Alignment.BottomEnd)
-            .offset(y = -(side * .21f)).glint(.38f))
+        Symbol(Emblem.Spark, 15, Color.White, Modifier.align(Alignment.BottomEnd)
+            .offset(x = -(side * .065f), y = -(side * .21f)).glint(.38f))
     }
 }
 
@@ -172,7 +238,7 @@ internal fun Celebration(modifier: Modifier = Modifier, content: @Composable () 
                 val angle = 2 * PI * i / 10
                 val point = center + Offset(cos(angle).toFloat() * radius,
                     sin(angle).toFloat() * radius * .75f + t * t * 10.dp.toPx())
-                val color = when (i % 4) { 0 -> Grape; 1 -> Sun; 2 -> Coral; else -> Ink }
+                val color = when (i % 4) { 0 -> Accent; 1 -> Sun; 2 -> Coral; else -> Ink }
                 rotate(i * 26f + 170f * t, point) {
                     drawLine(color, point, point + Offset(0f, 5.dp.toPx()), 3.dp.toPx(),
                         cap = StrokeCap.Round, alpha = 1f - t * t)

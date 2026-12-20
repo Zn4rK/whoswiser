@@ -71,7 +71,7 @@ internal fun VoteSummary(game: Game, room: Room, voting: Voting) {
                 }
             }
             if (room.playing) Button(enabled = !game.busy, onClick = { editing = true },
-                border = faceBorder(Grape),
+                border = faceBorder(Accent),
                 contentPadding = PaddingValues(horizontal = Space.group)) {
                 Title(if (voting.mine == null) "Rösta" else "Ändra", 16, Color.White)
             }
@@ -93,7 +93,7 @@ private fun Ballot(game: Game, room: Room, voting: Voting, close: () -> Unit) {
     Dialog(onDismissRequest = { if (!game.busy) close() }, properties = DialogProperties(usePlatformDefaultWidth = false)) {
         val focus = LocalFocusManager.current
         Column(Modifier.widthIn(max = 540.dp).fillMaxWidth().safeDrawingPadding().imePadding().padding(Space.group)
-            .surfaceFace(Ivory, RoundedCornerShape(ShapeSize.panel.dp)).padding(Space.panel),
+            .surfaceFace(CanvasColor, RoundedCornerShape(ShapeSize.panel.dp)).padding(Space.panel),
             verticalArrangement = Arrangement.spacedBy(Space.tight)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Title("Din röst", 25, modifier = Modifier.weight(1f))

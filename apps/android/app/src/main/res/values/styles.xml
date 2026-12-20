@@ -1,8 +1,8 @@
 <resources>
-    <color name="ivory">#FFF9EF</color>
+    <color name="canvas_color">#FFFAF5</color>
     <string name="app_name">Who’s Wiser?</string>
     <style name="QuizTheme" parent="Theme.AppCompat.Light.NoActionBar">
-        <item name="android:windowBackground">@color/ivory</item>
+        <item name="android:windowBackground">@color/canvas_color</item>
         <item name="android:statusBarColor">@android:color/transparent</item>
         <item name="android:windowLightStatusBar">true</item>
         <item name="android:fontFamily">@font/familjen_grotesk</item>

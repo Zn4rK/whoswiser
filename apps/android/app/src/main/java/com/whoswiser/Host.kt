@@ -88,7 +88,7 @@ fun Host(game: Game, page: Screen.Host, cast: HostCast?, present: () -> Unit) {
             context.share("${context.getString(R.string.app_name)} Hoppa in i vårt soffquiz!\n$guest")
         }
         Copy("${room.players.size} spelare  ·  ${room.questionCount}", centered = true)
-        CTA(room.advanceLabel(game.advancing), Sun, enabled = room.players.isNotEmpty() && !game.busy) { game.advance(room) }
+        CTA(room.advanceLabel(game.advancing), enabled = room.players.isNotEmpty() && !game.busy) { game.advance(room) }
     } else {
         if (room.phase == "finished") {
             Prize(105)
@@ -100,7 +100,7 @@ fun Host(game: Game, page: Screen.Host, cast: HostCast?, present: () -> Unit) {
                 winners.first().name == room.you -> "Du vann!"
                 else -> "${winners.first().name} vann!"
             }, centered = true)
-            CTA("Spela igen", Sun, enabled = !game.busy) { game.replay(room) }
+            CTA("Spela igen", enabled = !game.busy) { game.replay(room) }
             Copy("Samma spelare och rumskod, nya frågor.", centered = true, size = 14)
             TextButton(enabled = !game.busy, onClick = { game.sofa(fresh = true) }) { Text("Skapa nytt rum") }
         } else if (q != null && turn != null) HostQuestion(game, page, q, turn, wide)
@@ -120,7 +120,7 @@ private fun Invitation(room: Room, guest: String, share: () -> Unit) {
     Tile(Modifier.arrive(), color = Lavender) {
         val label: @Composable () -> Unit = {
             Title("Skanna för att spela", 19, centered = true)
-            Title(room.code, color = Grape, centered = true, style = QuizType.code)
+            Title(room.code, color = Accent, centered = true, style = QuizType.code)
             FilledTonalButton(onClick = share, border = faceBorder(Color.White),
                 colors = ButtonDefaults.filledTonalButtonColors(containerColor = Color.White),
                 contentPadding = PaddingValues(horizontal = Space.item)) {
@@ -151,8 +151,8 @@ private fun Invitation(room: Room, guest: String, share: () -> Unit) {
 internal fun RoomInfo(room: Room) {
     val details = room.details ?: return
     if (details.explanation == null && details.source == null && details.level == null) return
-    Tile(color = Lilac, padding = Space.group, radius = ShapeSize.action) {
-        details.level?.let { Tag(it, Grape, Color.White) }
+    Tile(color = Mist, padding = Space.group, radius = ShapeSize.action) {
+        details.level?.let { Tag(it, Accent, Color.White) }
         details.explanation?.let { Copy(it, Ink) }
         val links = LocalUriHandler.current
         details.source?.takeIf { it.url.startsWith("https://") }?.let { source ->
@@ -177,7 +177,7 @@ internal fun RoomStandings(room: Room, host: Game? = null) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
                 val me = host != null && player.name == room.you
                 Column(Modifier.weight(1f)) {
-                    Title(if (me) "${player.name} (du)" else player.name, 17, if (me) Grape else Ink)
+                    Title(if (me) "${player.name} (du)" else player.name, 17, if (me) Accent else Ink)
                     room.playerAnswer(player)?.let { text ->
                         Copy(text, when (player.choice) {
                             null -> Muted
@@ -186,7 +186,7 @@ internal fun RoomStandings(room: Room, host: Game? = null) {
                         }, size = 15)
                     }
                 }
-                if (room.phase != "lobby") Title("${player.score} p", 17, Grape)
+                if (room.phase != "lobby") Title("${player.score} p", 17, Accent)
                 if (host != null && !me) key(room.code, room.game, room.index, player.name) {
                     RemoveGuest(host, room, player.name)
                 }
@@ -261,7 +261,7 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question, turn: RoomT
         felt = true
         haptic.performHapticFeedback(if (verdict) HapticFeedbackType.Confirm else HapticFeedbackType.Reject)
     }
-    val paper = Modifier.fillMaxWidth().questionPaper(q.category, turn.intro, compact)
+    val paper = Modifier.fillMaxWidth().questionPanel(turn.intro, compact)
         .padding(horizontal = Space.group, vertical = if (compact) Space.tight else Space.group)
     val prompt = questionSize(q.question)
     Column(paper, verticalArrangement = Arrangement.spacedBy(if (compact) Space.tight else Space.item)) {
@@ -279,13 +279,8 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question, turn: RoomT
                     val index = row * columns + col
                     val mark = if (page.pendingChoice == index && room.choice == null && room.phase == "question")
                         AnswerMark.Locked else room.mark(index)
-                    val fill = when (mark) {
-                        AnswerMark.Right -> Mint
-                        AnswerMark.Wrong -> Coral
-                        else -> if (selected == index) Sun else Color.White
-                    }
                     Box(Modifier.weight(1f).then(turn.reveal(index))) {
-                        Option(index, q.options[index], fill, mark, voters = room.votersFor(index),
+                        Option(index, q.options[index], mark, voters = room.votersFor(index),
                             compact = compact, reserveNames = !compact, celebrate = verdict == true && selected == index,
                             action = if (room.canAnswer && selected == null && turn.canAnswer && !game.busy)
                                 ({ game.answerRoom(room, index) }) else null)
@@ -310,14 +305,14 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question, turn: RoomT
             selected != null -> if (game.busy) "Skickar …" else "Svaret är inte bekräftat"
             else -> "Tryck på ditt svar"
         }
-        val color = when (verdict) { true -> Mint; false -> Coral; null -> Lilac }
+        val color = when (verdict) { true -> CorrectTint; false -> ErrorTint; null -> Mist }
         if (besideVerdict) {
             Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-                Tag(status, Ink, color)
+                Tag(status, verdictText(color), color)
                 Box(Modifier.weight(1f)) { advance() }
             }
-        } else Box(turn.reveal()) { Tag(status, Ink, color) }
+        } else Box(turn.reveal()) { Tag(status, verdictText(color), color) }
         if (page.pendingChoice != null && room.canAnswer && !game.busy && turn.canAnswer)
             CTA("Skicka samma svar igen") { game.answerRoom(room, page.pendingChoice) }
     }
@@ -332,7 +327,7 @@ private fun ScreenControls(cast: HostCast?, mirror: () -> Unit) {
             TextButton(onClick = mirror) { Text("Helskärm för skärmspegling") }
         }
     } else {
-        Tile(color = Lagoon, action = mirror, padding = Space.item, horizontalPadding = Space.group, radius = ShapeSize.action) {
+        Tile(color = Apricot, action = mirror, padding = Space.item, horizontalPadding = Space.group, radius = ShapeSize.action) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.group)) {
                 Symbol(Emblem.TV, 36, Ink)
                 Column {
@@ -525,7 +520,7 @@ fun hostCast(code: String): HostCast {
 @Composable
 private fun CastControl(cast: HostCast) {
     var route by remember { mutableStateOf<MediaRouteButton?>(null) }
-    Tile(color = Lagoon, padding = Space.item, radius = ShapeSize.action, action = {
+    Tile(color = Apricot, padding = Space.item, radius = ShapeSize.action, action = {
         val button = route
         if (button == null || !button.isEnabled || !button.performClick()) cast.failed = true
     }) {

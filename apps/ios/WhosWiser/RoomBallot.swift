@@ -59,7 +59,7 @@ struct RoomBallot: View {
                     HStack {
                         Text("Välj upp till tre ämnen").font(.sectionHeading)
                         Spacer()
-                        Text("\(selected.count)/3").font(.gameLabel(15)).foregroundStyle(Color.violet)
+                        Text("\(selected.count)/3").font(.gameLabel(15)).foregroundStyle(Color.accentPlum)
                             .pop(on: selected.count)
                     }
                     Text("Välj Blandat för frågor från alla ämnen.")
@@ -72,7 +72,7 @@ struct RoomBallot: View {
                 }.padding(Space.page)
             }
             .scrollDismissesKeyboard(.immediately)
-            .background(Color.paper.ignoresSafeArea())
+            .background(LinearGradient.gameBackground.ignoresSafeArea())
             .safeAreaInset(edge: .bottom) {
                 VStack(spacing: Space.compact) {
                     if let error { Text(error).font(.gameText(13)).foregroundStyle(.red) }
@@ -82,7 +82,7 @@ struct RoomBallot: View {
                         saving = true
                         Task { await save() }
                     } label: {
-                        ActionLabel(count == nil && selected.isEmpty ? "Ta bort min röst" : "Spara min röst", "checkmark", .sun)
+                        ActionLabel(count == nil && selected.isEmpty ? "Ta bort min röst" : "Spara min röst", "checkmark")
                     }
                     .disabled(!valid || saving || (count == nil && selected.isEmpty && voting.mine == nil))
                     .accessibilityIdentifier("vote-save")
@@ -123,7 +123,7 @@ struct RoomBallot: View {
                     typing = custom
                 } label: {
                     Label("Eget antal", systemImage: custom ? "checkmark.circle.fill" : "plus.circle")
-                        .foregroundStyle(Color.violet).font(.gameLabel(16)).frame(minHeight: Layout.target)
+                        .foregroundStyle(Color.accentPlum).font(.gameLabel(16)).frame(minHeight: Layout.target)
                 }.accessibilityIdentifier("vote-custom")
                 Spacer()
                 if custom {
@@ -160,7 +160,7 @@ struct RoomBallot: View {
                     Spacer()
                     if active {
                         Image(systemName: "checkmark.circle.fill").font(.system(size: 20))
-                            .foregroundStyle(Color.violet, Color.white).accessibilityHidden(true)
+                            .foregroundStyle(Color.accentPlum, Color.white).accessibilityHidden(true)
                     }
                 }
                 Text(category).font(.gameLabel(16)).lineLimit(2, reservesSpace: true).minimumScaleFactor(0.8)
@@ -168,7 +168,7 @@ struct RoomBallot: View {
                     .frame(maxWidth: .infinity, alignment: .leading)
             }
             .padding(Space.row)
-            .panel(active ? .mist : .white, radius: Layout.buttonRadius, edge: active ? .violet : nil)
+            .panel(active ? .mist : .white, radius: Layout.buttonRadius, edge: active ? .accentPlum : nil)
         }
         .accessibilityLabel(category)
         .disabled(disabled).opacity(disabled ? 0.48 : 1)

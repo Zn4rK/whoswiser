@@ -214,7 +214,7 @@ struct WhosWiserApp: App {
                     }
                 }
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
-                .background(Color.paper.ignoresSafeArea())
+                .background(LinearGradient.gameBackground.ignoresSafeArea())
                 .navigationDestination(for: Screen.self) { screen in
                     switch screen {
                     case .account(let intent): AccountGate(intent: intent)
@@ -254,7 +254,7 @@ struct WhosWiserApp: App {
             .environment(game)
             .font(.gameBody)
             .foregroundStyle(Color.ink)
-            .tint(.violet)
+            .tint(.accentPlum)
             .preferredColorScheme(.light)
             .environment(\.locale, Locale(identifier: "sv_SE"))
             .disabled(game.busy)

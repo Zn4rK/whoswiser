@@ -3,7 +3,7 @@ Från version 0.3.0 skapar och styr du soffquiz i appen. Webben används av gäs
 att visa quizet på en skärm. Länken `whoswiser://home` öppnar appen. Välj **Soffquiz**
 för att skapa eller återuppta ett rum. Uppdatera äldre testbyggen innan du startar ett rum.
 
-Native Kotlin och Jetpack Compose, Android 8 (API 26) eller senare. Appen använder samma Worker och frågor som iOS och webbklienten. Appnamnet finns i `app/src/main/res/values/styles.xml`. Gradle paketerar spelgrafik, inloggningsikoner, typsnitten Familjen Grotesk, Nunito och Google Sans samt deras licenser från `../../brand`. Typsnitten finns lokalt i appen.
+Native Kotlin och Jetpack Compose, Android 8 (API 26) eller senare. Appen använder samma Worker och frågor som iOS och webbklienten. Appnamnet finns i `app/src/main/res/values/styles.xml`. Gradle paketerar spelgrafik, inloggningsikoner, typsnitten Familjen Grotesk och Google Sans samt deras licenser från `../../brand`. Typsnitten finns lokalt i appen.
 
 Applikations-id och Kotlin-paket är `com.whoswiser`. Gradle-projektet heter `WhosWiser`. När systemets animationer är avstängda ligger ugglan och stjärnorna stilla och konfettin uteblir. Ett svar är alltid spelbart så snart serverns klocka tillåter det.
 
@@ -46,15 +46,19 @@ Kör den lokala utvecklingsservern med `npm run dev:worker`. För varje emulator
 
 ## Design
 
-`Design.kt` samlar paletten, `Space` och `ShapeSize`. Använd 24 dp för skärmkanter och avstånd mellan avsnitt. Paneler har 20 dp invändig marginal, grupper 16 dp, närliggande element 12 dp och täta rader 8 eller 4 dp. Paneler, knappar och fält har hörnradier på 24, 20 respektive 16 dp. QR-koden har minst fyra fria moduler runt om, utöver kortets marginal. På smala skärmar visas koden ovanför texten.
+På startsidan öppnar **Mot alla** listan med ämnen. Under **Fler sätt att spela** ligger det rosa kortet **Soffquiz** och det mintgröna kortet **Ny duell**. Välj **Duellkod** vid spelarnamnet för att gå med i en duell. I menyn längst ner tar **Spela** dig till sidans början. **Vänner** visar förfrågningar och chattar. Under **Profil** hittar du resultat och kontoinställningar.
 
-Appen använder Familjen Grotesk. `QuizType` i `Typography.kt` anger vikt 400 för brödtext och chatt, 450 för svarsalternativ, 500 för etiketter och kategorier, 550 för frågor och 600 för ämnen, rubriker och knappar. På mobilen är frågan 22–24 sp och svaren 18 sp. I helskärm används samma roller med storlek anpassad för tv. Nunito används för välkomstrubriken på startskärmen, frågeräknarens aktuella nummer, klockan och stora resultat. Apple och Google har kvar sina egna knappstilar.
+`Design.kt` samlar paletten, `Space` och `ShapeSize`. Sidmarginal och panelernas inre marginal är 20 dp. Använd 16 dp mellan avsnitt, 12 dp mellan närliggande element och 8 eller 4 dp för detaljer. Paneler, mindre kort och fält har hörnradier på 26, 18 respektive 16 dp. QR-koden har minst fyra fria moduler runt om, utöver kortets marginal. På smala skärmar visas koden ovanför texten.
 
-Från 0.6.7 får kort och knappar en 1,5 dp bred kontur. Vita kort har en lavendelfärgad kant och färgade kort har en halvgenomskinlig lila kant. Spellägen, Vänner och Ange duellkod använder samma illustrationsstil som kategorierna. Vanliga sidbyten flyttar innehållet högst 8 dp.
+`QuizType` i `Typography.kt` använder Familjen Grotesk för hela spelet. Vikten är 400 för brödtext och chatt, 500 för svar, etiketter och kategorinamn, 600 för ämnen och knappar, 625 för frågor och 700 för rubriker och stora siffror. På mobilen är frågan 22–24 sp och svaren 18 sp. I helskärm används samma roller med storlek anpassad för tv. Apple och Google har egna knappstilar.
 
-Ugglan vinkar en gång när vyn öppnas. Tryck på den på välkomstskärmen eller startsidan för att få den att snurra. `Motion.kt` läser in en WebP med 36 bilder av 3D-modellen i bakgrunden och spelar upp dem under två sekunder. När rörelsen är klar eller appen pausas släpper den bildserien och visar stillbilden.
+Ugglan vinkar när den dyker upp och tittar åt sidan efter en paus. Tryck på den på välkomstskärmen eller startsidan för att få den att snurra. Varje rörelse tar två sekunder. Soffkudden studsar, boxningshandskarna möts och pokalen snurrar i korta klipp på 1,5 sekunder.
 
-Vid skärmspegling rör sig mjuka färgfält längs kanterna i en 20-sekundersslinga. De ritas på telefonen och stängs av när systemets animationer är avstängda. Vanliga vyer har en enfärgad elfenbensvit bakgrund (`#FFF9EF`), violett accent (`#6540E8`) och mörk text (`#251941`). Statusfältet och navigeringsfältet använder mörka ikoner även när telefonen har mörkt tema. `QuestionPaper.kt` ritar frågekortets vikta hörn och kontur bakom rubriken så att ämnet kan röra sig fritt. Kategorierna växlar mellan persika, lavendel, mint och smörgult i ordningen från `questions/taxonomy.json`.
+Alla klipp består av 36 bildrutor. [Guiden till spelgrafiken](../../README.md#game-art-and-animation) beskriver hur du skapar dem från 3D-modellerna. `Motion.kt` läser in en bildserie i bakgrunden och släpper den efter uppspelning. När appen pausas eller systemets animationer är avstängda visas stillbilder.
+
+`QuestionPaper.kt` ritar den aprikosfärgade panelen bakom rubriken så att ämnet kan röra sig fritt. Svaren har samma färg tills du väljer. Vid rätt och fel rör sig symbolen på plats medan tryckytan ligger kvar.
+
+Vid skärmspegling rör sig mjuka färgfält längs kanterna i en 16-sekundersslinga. De ritas på telefonen och stängs av när systemets animationer är avstängda. Statusfältet och navigeringsfältet använder mörka ikoner även när telefonen har mörkt tema.
 
 Duell, Mot alla och Soffquiz delar frågeräknare och klocka, även vid skärmspegling. **1 / 10** läses upp som ”Fråga 1 av 10”. Ringen visar hur mycket tid som återstår och siffran i mitten anger antal sekunder avrundat uppåt. När svaret visas ligger rubriken och svarsalternativen kvar på samma plats.
 
@@ -83,7 +87,7 @@ node scripts/sync-category-drawables.mjs --check
 
 ## Spela
 
-* **Ny duell** skapar en duell. Dela länken eller ange koden under **Ange duellkod**. Appen delar exempelvis `https://whoswiser.com/join/ABCDE`. Både den adressen och djuplänken `whoswiser://join/ABCDE` fyller i koden när de öppnas i appen. Android verifierar webbdomänens koppling till den signerade appen med `/.well-known/assetlinks.json`. Utan verifiering öppnas delade webblänkar normalt i webbläsaren. Spelarna väljer kategori varannan rond. Efter sex ronder kan de begära revansch.
+* **Ny duell** skapar en duell. Dela länken eller ange koden under **Duellkod**. Appen delar exempelvis `https://whoswiser.com/join/ABCDE`. Både den adressen och djuplänken `whoswiser://join/ABCDE` fyller i koden när de öppnas i appen. Android verifierar webbdomänens koppling till den signerade appen med `/.well-known/assetlinks.json`. Utan verifiering öppnas delade webblänkar normalt i webbläsaren. Spelarna väljer kategori varannan rond. Efter sex ronder kan de begära revansch.
 * **Mot alla** ger en omgång med tio frågor. Välj samma kategori igen för att fortsätta en pausad omgång. Efter varje svar går det att läsa källan och rapportera frågan.
 * **Soffquiz** låter dig leda och spela samtidigt. Nya rum har **Jag spelar också** aktiverat med ditt profilnamn. Slå av reglaget i lobbyn om du bara vill leda spelet. Du kan även slå på det när du återvänder till ett äldre rum som ännu inte startat. Tryck på **Visa på tv** för helskärm med skärmspegling eller **Välj tv** om Google Cast är konfigurerat. Gästerna skannar QR-koden med mobilkameran och svarar i webbläsaren på en adress som `https://whoswiser.com/play/ABC234`. På en separat skärm går det också att visa `https://whoswiser.com/tv/ABC234`. Tryck på start när alla är med. Öppna Soffquiz igen för att återvända till det senaste rummet.
 

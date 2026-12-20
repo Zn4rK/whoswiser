@@ -189,7 +189,7 @@ struct ProviderChoices: View {
             } else if failed {
                 Button { revision += 1 } label: {
                     Label("Hämta inloggningsalternativ igen", systemImage: "arrow.clockwise")
-                        .font(.gameLabel(15)).foregroundStyle(Color.violet)
+                        .font(.gameLabel(15)).foregroundStyle(Color.accentPlum)
                         .frame(minHeight: Layout.target)
                 }
             } else {
@@ -230,7 +230,7 @@ struct AccountPanel: View {
             if provider != nil {
                 Button { logout = true } label: {
                     Label("Logga ut", systemImage: "rectangle.portrait.and.arrow.right")
-                        .font(.gameLabel(16)).foregroundStyle(Color.violet)
+                        .font(.gameLabel(16)).foregroundStyle(Color.accentPlum)
                         .frame(maxWidth: .infinity, minHeight: Layout.target, alignment: .leading)
                 }
                 .accessibilityIdentifier("auth-logout")
@@ -242,7 +242,7 @@ struct AccountPanel: View {
             }
             .accessibilityIdentifier("auth-delete")
             if game.busy {
-                Text("Uppdaterar din profil …").font(.gameCaption).foregroundStyle(Color.violet)
+                Text("Uppdaterar din profil …").font(.gameCaption).foregroundStyle(Color.accentPlum)
             }
         }
         .padding(Space.card).panel()
@@ -274,7 +274,7 @@ struct AccountGate: View {
                         "Logga in för att utmana vänner och fortsätta spela på en annan enhet.")
                     .font(.gameBody).foregroundStyle(Color.muted)
                 if case .join(let code) = intent, !code.isEmpty {
-                    Text("Din duellkod är \(code)").font(.gameLabel(17)).foregroundStyle(Color.violet)
+                    Text("Din duellkod är \(code)").font(.gameLabel(17)).foregroundStyle(Color.accentPlum)
                 }
                 ProviderChoices()
             }

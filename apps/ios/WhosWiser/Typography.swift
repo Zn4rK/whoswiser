@@ -1,14 +1,14 @@
 import CoreText
 import SwiftUI
 
-/// Reuse the variable font's five weights at any size, including while mirroring.
+/// Reuse the variable font's weights at any size, including while mirroring.
 /// A custom axis value keeps the question and answer between the named faces.
 struct ReadingType {
     static let body = ReadingType(400)
-    static let answer = ReadingType(450)
+    static let answer = ReadingType(500)
     static let label = ReadingType(500)
-    static let question = ReadingType(550)
-    static let heading = ReadingType(600)
+    static let question = ReadingType(625)
+    static let heading = ReadingType(700)
 
     private let descriptor: CTFontDescriptor
 
@@ -25,7 +25,7 @@ struct ReadingType {
 
 extension Font {
     static let pageHeading = Font.heading(26)
-    static let sectionHeading = Font.heading(20)
+    static let sectionHeading = Font.heading(22)
     static let topBarTitle = Font.heading(19)
     static let primaryAction = Font.heading(17)
     static let gameBody = Font.gameText(17)
@@ -37,8 +37,7 @@ extension Font {
     static func questionText(_ size: CGFloat) -> Font { Font(ReadingType.question.font(size)) }
     static func answerText(_ size: CGFloat) -> Font { Font(ReadingType.answer.font(size)) }
 
-    static func welcomeHeadline(_ size: CGFloat) -> Font { .custom("Nunito-ExtraBold", fixedSize: size) }
-    static func scoreNumber(_ size: CGFloat) -> Font { .custom("Nunito-Bold", fixedSize: size) }
+    static func scoreNumber(_ size: CGFloat) -> Font { .heading(size).monospacedDigit() }
 }
 
 /// Measure and draw the travelling heading with the same font instances.

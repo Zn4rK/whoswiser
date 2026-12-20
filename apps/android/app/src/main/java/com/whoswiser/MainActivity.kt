@@ -40,7 +40,7 @@ class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         open(intent)
-        // The canvas stays ivory even when Android switches to night mode.
+        // The canvas stays light even when Android switches to night mode.
         val lightBars = SystemBarStyle.light(scrim = TRANSPARENT, darkScrim = TRANSPARENT)
         enableEdgeToEdge(statusBarStyle = lightBars, navigationBarStyle = lightBars)
         setContent {
@@ -53,10 +53,10 @@ class MainActivity : AppCompatActivity() {
                     game.browserReturned(unavailable = true)
                 }
             }
-            MaterialTheme(typography = gameTypography, colorScheme = lightColorScheme(primary = Grape, onPrimary = Color.White,
-                background = Ivory, surface = Color.White, onSurface = Ink, onBackground = Ink,
-                secondary = Grape, secondaryContainer = Lilac, onSecondaryContainer = Ink,
-                outline = Color(0xFF8579A7), surfaceContainerHigh = Color.White)) {
+            MaterialTheme(typography = gameTypography, colorScheme = lightColorScheme(primary = Accent, onPrimary = Color.White,
+                background = CanvasColor, surface = Color.White, onSurface = Ink, onBackground = Ink,
+                secondary = Accent, secondaryContainer = Mist, onSecondaryContainer = Ink,
+                outline = Muted, onSurfaceVariant = Muted, surfaceVariant = Mist, surfaceContainerHigh = Color.White)) {
                 Quiz(game)
             }
         }
@@ -156,16 +156,18 @@ private fun Quiz(game: Game) {
     }
     val chrome = if (presenting) Modifier else Modifier.safeDrawingPadding().imePadding()
     val scroll = key(route) { rememberScrollState() }
-    Box(Modifier.fillMaxSize().background(Ivory), Alignment.TopCenter) {
+    Box(Modifier.fillMaxSize().background(GameBackground), Alignment.TopCenter) {
         Box(Modifier.fillMaxSize().then(chrome), Alignment.TopCenter) {
             if (presenting && page is Screen.Host) {
                 Presentation(game, page) { presenting = false }
+            } else if (page == Screen.Home) {
+                Home(game, scroll)
             } else if (social != null && (page == Screen.Friends || page is Screen.Chat)) {
                 key(social, route) { SocialScreen(game, social, page) }
             } else key(route) {
                 // Timed controls stay anchored from the first frame. The Home tiles enter individually.
                 val entrance = when (page) {
-                    Screen.Welcome, Screen.Home, is Screen.Play, is Screen.Host -> Modifier
+                    Screen.Welcome, is Screen.Play, is Screen.Host -> Modifier
                     else -> Modifier.arrive()
                 }
                 Column(
@@ -187,7 +189,7 @@ private fun Quiz(game: Game) {
                 ) {
                     when (page) {
                         Screen.Welcome -> Welcome(game)
-                        Screen.Home -> Home(game)
+                        Screen.Home -> Unit // Fixed navigation is outside the scrolling content.
                         is Screen.Account -> DuelSignIn(game, page.destination)
                         Screen.Join -> Join(game)
                         is Screen.Challenge -> Challenge(game, page.invite)

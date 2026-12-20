@@ -67,7 +67,7 @@ struct TelevisionView: View {
                         Owl().frame(width: size * 0.35, height: size * 0.35)
                         BrandTitle(size: size * 0.09)
                         Text(television.channel?.paused == true ? "Paus på tv:n" : "Öppna Soffquiz i appen")
-                            .font(.heading(size * 0.05)).foregroundStyle(Color.violet)
+                            .font(.heading(size * 0.05)).foregroundStyle(Color.accentPlum)
                     }.frame(width: geo.size.width, height: geo.size.height)
                 }
                 .background { MirroredBackdrop() }
@@ -78,7 +78,7 @@ struct TelevisionView: View {
         // The phone's lifecycle controls animation and the public game clock.
         .environment(\.scenePhase, television.channel?.active == true ? .active : .inactive)
         .ignoresSafeArea()
-        .background(Color.paper.ignoresSafeArea())
+        .background(LinearGradient.gameBackground.ignoresSafeArea())
         .foregroundStyle(Color.ink)
         .font(.gameBody)
         .dynamicTypeSize(.large)

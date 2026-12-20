@@ -1,12 +1,12 @@
 import { defineGlobalStyles } from "@pandacss/dev";
-import { edge, radius, space, typography } from "./theme";
+import { edge, radius, raised, rays, space, sunshine, typography } from "./theme";
 
 const ink = "var(--colors-ink)";
-const cream = "var(--colors-cream)";
-const violet = "var(--colors-violet)";
+const canvas = "var(--colors-canvas)";
+const accent = "var(--colors-accent)";
 const peach = "#FFE5D4";
-const lavender = "var(--colors-mist)";
-const mint = "var(--colors-lagoon)";
+const mist = "var(--colors-mist)";
+const mint = "var(--colors-mint)";
 const butter = "var(--colors-butter)";
 const yellow = "var(--colors-gold)";
 const wide = { display: "flex", alignItems: "center", justifyContent: "space-between" } as const;
@@ -14,8 +14,8 @@ const center = { display: "inline-flex", alignItems: "center", justifyContent: "
 
 export const landing = defineGlobalStyles({
   ".front": {
-    background: cream, color: ink, overflow: "clip", fontSize: "18px", lineHeight: "1.45",
-    "--splash": violet,
+    background: "linear-gradient(#ffe9d9, #fffaf5 50vh, #f8e3f0 100vh, #fffaf5 165vh)", color: ink, overflow: "clip", fontSize: "18px", lineHeight: "1.45",
+    "--splash": accent,
   },
   ".front .bound": { width: "min(1152px,88%)", marginInline: "auto" },
   ".front a": { color: "inherit", textDecoration: "none" },
@@ -28,87 +28,99 @@ export const landing = defineGlobalStyles({
   ".showtime nav": { display: "flex", gap: `clamp(${space.roomy}, 3vw, ${space.wide})`, fontSize: "18px", ...typography.label },
   ".showtime nav a": { paddingBlock: space.item },
   ".front .show-tv": {
-    ...center, borderRadius: radius.action, border: edge.light, padding: `${space.item} ${space.card}`, fontSize: "17px", ...typography.action,
-    background: lavender, whiteSpace: "nowrap", color: "#4624B8",
+    ...center, borderRadius: "999px", border: "1.5px solid currentColor", padding: `${space.item} ${space.card}`, fontSize: "17px", ...typography.action,
+    background: "white", whiteSpace: "nowrap",
     transition: "transform .2s var(--spring), background-color .15s",
   },
-  ".showtime .show-tv:hover": { backgroundColor: "#DCD2FF", transform: "translateY(-2px)" },
+  ".showtime .show-tv:hover": { backgroundColor: mist, transform: "translateY(-2px)" },
   ".showtime .show-tv:active": { transform: "translateY(2px)" },
   ".showtime nav a:hover, .front .how:hover": { color: "var(--splash)" },
   ".front footer a:hover": { color: yellow },
   ".front .hero": {
-    display: "grid", alignItems: "center", gridTemplateColumns: "1fr 1fr",
-    paddingBlock: "clamp(32px,3.8vw,60px) clamp(36px,4vw,64px)", minHeight: "min(610px, 45vw)",
+    display: "grid", alignItems: "center", gridTemplateColumns: "1.12fr 1fr",
+    padding: "clamp(32px,4.2vw,64px)", marginTop: space.inset,
+    backgroundColor: "var(--colors-apricot)", backgroundImage: sunshine, overflow: "clip", isolation: "isolate",
+    borderRadius: "clamp(28px, 3.8vw, 48px)", boxShadow: raised,
   },
   ".pitch": { position: "relative", zIndex: "2", paddingBlock: space.item, minWidth: "0" },
   ".pitch h1": {
-    ...typography.hero, fontSize: "clamp(56px, 7vw, 94px)",
+    ...typography.hero, fontSize: "clamp(52px, 6.7vw, 88px)",
   },
-  ".pitch em": { color: violet, fontStyle: "normal", position: "relative", whiteSpace: "nowrap" },
-  ".pitch em svg": { position: "absolute", bottom: "-.048em", height: ".25em", left: "2%", width: "96%", zIndex: "-1" },
+  ".pitch em": { fontStyle: "normal", whiteSpace: "nowrap" },
   ".pitch > p": {
     fontSize: "clamp(18px, 1.65vw, 23px)", maxWidth: "min(100%, 485px)", textWrap: "pretty",
-    marginBlock: `${space.block} ${space.roomy}`, lineHeight: "1.45", color: "#3d3464",
+    marginBlock: `${space.card} ${space.roomy}`, lineHeight: "1.35", color: "#4b2d42",
   },
   ".front .join-room": { width: "min(100%,495px)" },
   ".front .join-bar": {
-    ...wide, padding: space.tight, background: "white", borderRadius: radius.panel, border: edge.light,
+    ...wide, padding: space.tight, background: "white", borderRadius: "50px", border: "1px solid transparent",
   },
   ".front .join-bar label": {
     display: "flex", alignItems: "center", gap: space.tight, paddingInline: space.item,
-    color: "#8571b4", minWidth: "0", flex: "1",
+    color: ink, minWidth: "0", flex: "1",
   },
-  ".front .join-bar label svg": { width: "24px", flex: "none", color: violet },
+  ".front .join-bar label svg": { width: "24px", flex: "none", color: accent },
   ".front .join-bar input": {
     width: "100%", height: "54px", padding: "0", border: "none", borderRadius: "9px", minWidth: "0",
     fontWeight: "600", fontSize: "25px", color: ink, letterSpacing: ".12em", background: "transparent", outline: "none",
   },
-  ".front .join-bar input::placeholder": { fontSize: "21px", fontWeight: "400", color: "#726587", letterSpacing: "0", opacity: "1" },
-  ".front .join-bar:has(input:focus-visible)": { borderColor: violet, outline: `1px solid ${violet}` },
+  ".front .join-bar input::placeholder": { fontSize: "21px", fontWeight: "400", color: "var(--colors-muted)", letterSpacing: "0", opacity: "1" },
+  ".front .join-bar:has(input:focus-visible)": { borderColor: accent, outline: `1px solid ${accent}` },
   ".front .sun-button, .front .open-app": {
-    ...center, background: violet, color: "white", border: edge.tint, borderRadius: radius.action, paddingInline: space.card,
+    ...center, background: ink, color: "white", border: edge.tint, borderRadius: "999px", paddingInline: space.card,
     ...typography.action, fontSize: "19px", minHeight: "54px",
     transition: "transform .18s var(--spring), background-color .15s", whiteSpace: "nowrap",
   },
-  ".front .join-bar .sun-button": { borderRadius: radius.field },
-  ".front .sun-button:hover, .front .open-app:hover": { backgroundColor: "#4F2ACC", transform: "translateY(-2px)" },
+  ".front .sun-button:hover, .front .open-app:hover": { backgroundColor: accent, transform: "translateY(-2px)" },
   ".front .sun-button:active, .front .open-app:active": { transform: "translateY(1px)" },
   ".front :is(.sun-button, .open-app):focus-visible": { outlineColor: ink },
   ".front .join-room [role=alert]": { marginTop: space.inset, color: "#871843", fontWeight: "600", fontSize: "16px" },
   ".front .how": {
     ...center, marginTop: space.section, minHeight: "44px", fontSize: "17px", ...typography.label, gap: space.tight,
-    color: "#504076",
+    color: ink,
   },
   ".front .how svg:last-child": { width: "17px", transition: "transform .25s var(--spring)" },
   ".front .how:hover svg:last-child": { transform: "translateX(4px)" },
-  ".front .playroom": { position: "relative", aspectRatio: "560 / 480", width: "100%", pointerEvents: "none" },
-  ".front .playroom > svg": { display: "block", width: "100%" },
-  ".front .playroom .owl": { width: "69%", position: "absolute", top: "6%", left: "16%" },
+  ".front .playroom": { position: "relative", aspectRatio: "1", width: "100%", pointerEvents: "none" },
+  ".front .playroom .owl": { width: "100%" },
   ".front .playroom .owl i": { display: "none" },
+  ".front .hero .owl i": { display: "block", background: "#ffffff", width: "9%", height: "11%" },
+  ".front .hero .owl i:first-of-type": { left: "7%", top: "21%" },
+  ".front .hero .owl i:nth-of-type(2)": { left: "85%", top: "4%" },
+  ".front .hero .owl i:last-child": { left: "93%", top: "67%" },
   ".front .hero .playroom": {
+    width: "99%", justifySelf: "end",
+  },
+  // Anchor the ray origin to the illustration, including the stacked mobile layout.
+  ".front .hero .playroom::before": {
+    content: '""', position: "absolute", inset: "-110%", backgroundImage: rays("50% 50%"), zIndex: "-1",
+    maskImage: "radial-gradient(circle, black 16%, transparent 58%)",
+  },
+  ".front .hero .owl": {
+    rotate: "6deg",
     "@media (prefers-reduced-motion: no-preference)": { animation: "sofa-deal .36s var(--glide)" },
   },
   ".front .modes": { paddingBlock: `clamp(${space.roomy},3.5vw,52px) clamp(56px,7vw,96px)` },
-  ".front .modes h2": { textAlign: "center", marginBottom: space.block },
+  ".front .modes h2": { fontSize: "clamp(30px, 3.2vw, 44px)", marginBottom: space.roomy },
   ".front .mode-list": { display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: space.roomy },
   ".front .mode": {
-    display: "grid", gridTemplateColumns: "minmax(0, 1fr) auto", gridTemplateRows: "auto auto 1fr",
-    alignItems: "start", columnGap: space.tight, padding: `clamp(${space.card},2.4vw,${space.block})`,
-    borderRadius: radius.panel, border: edge.tint,
+    position: "relative", padding: `clamp(${space.card},2.4vw,${space.block})`,
+    borderRadius: radius.panel, boxShadow: raised,
+    backgroundImage: "radial-gradient(circle at 88% 12%, #ffffff30 0% 35%, transparent 35.3%), linear-gradient(135deg, #ffffff3d, transparent)",
   },
-  ".front .mode-sofa": { background: mint },
-  ".front .mode-duel": { background: yellow },
-  ".front .mode-all": { background: butter },
+  ".front .mode-sofa": { backgroundColor: "var(--colors-pink)", "--relief": "#de7896" },
+  ".front .mode-duel": { backgroundColor: mint, "--relief": "#50b79d" },
+  ".front .mode-all": { backgroundColor: yellow },
   ".front .mode-art": {
-    width: "clamp(64px, 6vw, 88px)", maxWidth: "100%", aspectRatio: "1", objectFit: "contain",
-    transition: "transform .3s var(--spring)",
+    position: "absolute", top: "-5%", right: "3%", width: "39%", maxWidth: "152px",
+    aspectRatio: "1", objectFit: "contain", transition: "transform .3s var(--spring)",
   },
   ".front .mode b": {
-    ...typography.label, fontSize: "15px", padding: `${space.detail} ${space.item}`,
+    ...typography.label, display: "inline-flex", fontSize: "15px", padding: `${space.detail} ${space.item}`,
     borderRadius: "2em", background: "#ffffffa6",
   },
-  ".front .mode h3": { gridColumn: "1 / -1", fontSize: "clamp(30px,3vw,42px)", margin: `${space.inset} 0 ${space.tight}` },
-  ".front .mode p": { gridColumn: "1 / -1", fontSize: "18px", textWrap: "pretty" },
+  ".front .mode h3": { fontSize: "clamp(30px,3vw,40px)", margin: `${space.roomy} 0 ${space.tight}` },
+  ".front .mode p": { fontSize: "18px", textWrap: "pretty" },
   ".front .guide": {
     borderTop: edge.divider, paddingBlock: "clamp(50px,7vw,100px)", display: "grid",
     gridTemplateColumns: "1fr 1.15fr", gap: "7%", alignItems: "center",
@@ -119,7 +131,7 @@ export const landing = defineGlobalStyles({
   ".front .guide li": { position: "relative", paddingLeft: "72px", counterIncrement: "step" },
   ".front .guide li::before": {
     content: "counter(step)", position: "absolute", left: "0", top: "1px", display: "grid", placeItems: "center",
-    color: "#5522c4", backgroundColor: lavender, ...typography.number, fontSize: "27px", width: "50px", height: "50px",
+    color: ink, backgroundColor: mist, ...typography.number, fontSize: "27px", width: "50px", height: "50px",
     borderRadius: radius.field, border: edge.tint, transform: "rotate(-6deg)",
   },
   ".front .guide li:nth-child(2)::before": { backgroundColor: butter, color: "#813914", transform: "rotate(6deg)" },
@@ -128,7 +140,7 @@ export const landing = defineGlobalStyles({
   ".front .guide li p, .front .faq p": { color: "var(--colors-muted)" },
   ".front .guide li a": { textDecoration: "underline", color: "var(--splash)", fontWeight: "600" },
   ".front .topics": {
-    background: lavender, textAlign: "center",
+    background: mist, textAlign: "center",
     borderRadius: radius.panel, border: edge.light, padding: `clamp(${space.block},4vw,72px) clamp(${space.card},4vw,64px)`,
   },
   ".front .topic-samples": { ...center, gap: `clamp(${space.tight},1.3vw,${space.inset})`, marginBottom: space.block },
@@ -141,16 +153,16 @@ export const landing = defineGlobalStyles({
   ".front .topic-samples > div:nth-child(2)": { "--swatch": peach, "--tilt": "8deg" },
   ".front .topic-samples > div:nth-child(3)": { "--swatch": butter, "--tilt": "-6deg" },
   ".front .topic-samples > div:nth-child(4)": { "--swatch": mint, "--tilt": "12deg" },
-  ".front .topic-samples > div:nth-child(5)": { "--swatch": cream, "--tilt": "-9deg" },
+  ".front .topic-samples > div:nth-child(5)": { "--swatch": canvas, "--tilt": "-9deg" },
   ".front .topics p": { margin: `${space.inset} auto ${space.roomy}`, textWrap: "balance", maxWidth: "54ch" },
   ".front summary": { cursor: "pointer", listStyle: "none", fontWeight: "600", gap: space.section },
   ".front summary::-webkit-details-marker": { display: "none" },
   ".front summary::after": { content: '"+"', fontSize: "1.25em", lineHeight: "1", transition: "transform .2s" },
   ".front details[open] summary::after": { transform: "rotate(45deg)" },
   ".front .topics summary": {
-    ...center, background: "white", borderRadius: radius.action, border: edge.light, color: "#4726B8", padding: `${space.item} ${space.inset}`,
+    ...center, background: "white", borderRadius: radius.action, border: edge.light, color: ink, padding: `${space.item} ${space.inset}`,
   },
-  ".front .topics summary:hover": { color: violet },
+  ".front .topics summary:hover": { color: accent },
   ".front .topics ul": { display: "grid", gap: space.item, listStyle: "none", padding: "0", marginTop: space.block, gridTemplateColumns: "repeat(3,minmax(0,1fr))" },
   ".front .topics li": {
     display: "grid", gridTemplateColumns: "auto minmax(0,1fr)", textAlign: "left", alignItems: "center",
@@ -165,7 +177,7 @@ export const landing = defineGlobalStyles({
   ".front .faq summary": { ...wide, paddingBlock: space.section, fontSize: "clamp(18px,2.1vw,22px)" },
   ".front .faq summary:hover, .front .faq summary::after": { color: "var(--splash)" },
   ".front .faq p": { marginBottom: space.roomy, paddingRight: space.roomy, maxWidth: "64ch" },
-  ".front footer": { background: ink, color: cream, paddingBlock: `${space.block} max(${space.block},var(--safe-bottom))` },
+  ".front footer": { background: ink, color: canvas, paddingBlock: `${space.block} max(${space.block},var(--safe-bottom))` },
   ".front footer .bound": { ...wide, gap: space.block },
   ".front footer a": { ...center, fontSize: "16px", ...typography.label, minHeight: "44px" },
   ".front footer .wordmark": { width: "210px" },
@@ -178,7 +190,7 @@ export const landing = defineGlobalStyles({
   ".front.handoff h1": { fontSize: "24px", letterSpacing: "-.02em" },
   ".front.handoff .sun-button, .front.handoff .invite-code": { width: "100%", height: "60px" },
   ".front.handoff .invite-code": {
-    ...center, borderRadius: radius.action, border: edge.light, fontSize: "26px", background: lavender, color: ink, letterSpacing: ".18em", fontWeight: "600",
+    ...center, borderRadius: radius.action, border: edge.light, fontSize: "26px", background: mist, color: ink, letterSpacing: ".18em", fontWeight: "600",
   },
   ".front.handoff .invite-code svg": { width: "22px" },
   "@media (prefers-reduced-motion: no-preference) and (hover: hover)": {
@@ -190,7 +202,7 @@ export const landing = defineGlobalStyles({
   },
   "@media (max-width: 1030px)": {
     ".front .bound": { width: "92%" },
-    ".front .hero": { gridTemplateColumns: "1.1fr 1fr" },
+    ".front .hero": { gridTemplateColumns: "1.22fr 1fr", padding: space.block },
     ".front .mode-list": { gap: space.inset },
     ".front .mode b": { fontSize: "13px" },
     ".front .topics ul": { gridTemplateColumns: "repeat(2,minmax(0,1fr))" },
@@ -204,37 +216,47 @@ export const landing = defineGlobalStyles({
     ".showtime header": { gap: space.item, paddingBlock: `var(--safe-top) ${space.item}` },
     ".showtime nav": { display: "none" },
     ".front .bound": { width: `min(100% - 2 * ${space.gutter}, 620px)` },
-    ".front .hero": { display: "flex", flexDirection: "column", paddingBlock: `${space.detail} ${space.section}` },
-    ".front .hero .playroom": { order: "-1", width: "min(81vw, 36svh, 345px)" },
+    ".front .hero": {
+      display: "flex", flexDirection: "column", padding: space.card, marginTop: space.tight,
+    },
+    ".front .hero .playroom": { order: "-1", width: "min(60vw, 26svh, 270px)" },
     ".front .pitch": { textAlign: "center", width: "100%", paddingTop: space.tight, paddingBottom: "0" },
-    ".front .pitch h1": { fontSize: "clamp(42px,12.4vw,65px)" },
+    ".front .pitch h1": { fontSize: "clamp(37px,11.4vw,65px)" },
     ".front .pitch > p": { maxWidth: "37ch", margin: `${space.section} auto`, fontSize: "18px", textWrap: "balance" },
     ".front .join-room": { margin: "0 auto" },
     ".front .how": { marginTop: space.inset, fontSize: "16px" },
-    ".front .modes": { paddingTop: "56px" },
+    ".front .modes": { paddingTop: space.wide },
     ".front .mode-list, .front .guide": { gridTemplateColumns: "1fr", gap: space.section },
     ".front .guide": { gap: space.wide },
     ".front .modes h2": { marginBottom: space.roomy },
     ".front .mode": { padding: space.card },
+    ".front .mode-art": { width: "112px", top: "-3%" },
     ".front .mode h3": { marginTop: space.item, fontSize: "32px" },
     ".front .topics ul": { gridTemplateColumns: "1fr" },
   },
   "@media (max-width: 500px)": {
     ".showtime .wordmark": { width: "min(49vw,207px)" },
+    ".front .hero": { padding: space.inset },
+    ".front .join-bar": { padding: "5px" },
     ".front .show-tv": { fontSize: "14px", padding: `${space.tight} ${space.item}`, gap: space.tight, minHeight: "44px" },
     ".front .join-bar label": { gap: space.detail, paddingInline: space.detail },
     ".front .join-bar label svg": { width: "18px" },
     ".front .join-bar input, .front .join-bar input::placeholder": { fontSize: "18px" },
     ".front .join-bar .sun-button": { paddingInline: space.item, gap: space.detail, fontSize: "16px", minHeight: "48px" },
     ".front .pitch > p": { fontSize: "17px" },
-    ".front .how": { fontSize: "15px", paddingInline: space.item },
+    ".front .how": { fontSize: "15px", gap: space.detail, marginTop: space.tight },
   },
-  "@media (max-width: 370px)": {
-    ".front .join-bar :is(label,button) svg": { display: "none" },
+  "@media (max-width: 390px)": {
+    ".front .hero": { padding: space.item },
+    ".front .join-bar button svg": { display: "none" },
+    ".front .join-bar label": { paddingInline: space.tight },
     ".front .join-bar input": { letterSpacing: ".04em" },
     ".front .join-bar .sun-button": { paddingInline: space.tight },
     ".front .mode b": { fontSize: "12px" },
     ".front .how": { fontSize: "14px", paddingInline: space.tight },
     ".front .show-tv": { padding: space.tight, gap: space.detail },
+  },
+  "@media (max-width: 350px)": {
+    ".front .join-bar label svg": { display: "none" },
   },
 });

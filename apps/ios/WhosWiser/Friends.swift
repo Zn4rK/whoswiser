@@ -7,7 +7,7 @@ struct UnreadBadge: View {
         if count > 0 {
             Text(count > 99 ? "99+" : String(count)).font(.gameLabel(14)).foregroundStyle(.white)
                 .padding(.horizontal, 7).frame(minWidth: 26, minHeight: 26)
-                .background(Color.violet, in: Capsule())
+                .background(Color.accentPlum, in: Capsule())
                 .accessibilityLabel("\(count) nya").pop(on: count)
         }
     }
@@ -26,18 +26,18 @@ struct CommunityRules: View {
                     .font(.gameBody)
             }
             Label("Spela schysst", systemImage: "checkmark.shield.fill")
-                .font(.heading(18)).foregroundStyle(Color.violet)
+                .font(.heading(18)).foregroundStyle(Color.accentPlum)
             Text("Trakasserier, hot, sexuellt innehåll och spam är förbjudna. Dela inga privata uppgifter.")
                 .font(.gameText(16))
             Text("De senaste 200 meddelandena sparas i högst 90 dagar. Om någon tar bort vänskapen eller blockerar den andra raderas chatten. Anmält innehåll kan sparas för granskning.")
                 .font(.gameCaption).foregroundStyle(Color.muted)
             Link(destination: URL(string: "https://whoswiser.com/regler")!) {
                 Label("Läs alla regler", systemImage: "arrow.up.right.square")
-                    .font(.gameLabel(16)).foregroundStyle(Color.violet).frame(minHeight: Layout.target)
+                    .font(.gameLabel(16)).foregroundStyle(Color.accentPlum).frame(minHeight: Layout.target)
             }.accessibilityIdentifier("friends-rules")
             if needsConsent {
                 Button { social.submit(.agree) } label: {
-                    ActionLabel(social.pending == .agree ? "Sparar …" : "Jag godkänner reglerna", "checkmark", .sun)
+                    ActionLabel(social.pending == .agree ? "Sparar …" : "Jag godkänner reglerna", "checkmark")
                 }.disabled(social.pending != nil).accessibilityIdentifier("friends-agree")
             }
         }
@@ -138,12 +138,12 @@ struct FriendsView: View {
                 Text("Koden har åtta bokstäver eller siffror. Din vän behöver också godkänna reglerna.")
                     .font(.gameCaption).foregroundStyle(Color.muted)
                 Button(action: request) {
-                    ActionLabel(social.pending != nil ? "Skickar …" : "Skicka förfrågan", "paperplane.fill", .sun)
+                    ActionLabel(social.pending != nil ? "Skickar …" : "Skicka förfrågan", "paperplane.fill")
                 }.disabled(FriendsSnapshot.normalize(entered) == nil || social.pending != nil)
                     .accessibilityIdentifier("friend-request")
             } else {
                 Button { adding = true; focused = true } label: {
-                    ActionLabel("Lägg till vän", "person.badge.plus", .sun)
+                    ActionLabel("Lägg till vän", "person.badge.plus")
                 }.accessibilityIdentifier("add-friend")
             }
         }.padding(Space.card).panel(.lavender)
@@ -298,7 +298,7 @@ struct SafetyMenu: View {
             }
         } label: {
             Image(systemName: "ellipsis").font(.system(size: 19, weight: .semibold))
-                .foregroundStyle(Color.violet).frame(width: Layout.target, height: Layout.target)
+                .foregroundStyle(Color.accentPlum).frame(width: Layout.target, height: Layout.target)
                 .contentShape(Rectangle())
         }
         .accessibilityLabel(messageID == nil ? "Alternativ för \(person.name)" : "Anmäl eller blockera")

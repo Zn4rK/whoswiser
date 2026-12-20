@@ -3,7 +3,6 @@
 <plist version="1.0"><dict>
   <key>UIAppFonts</key><array>
     <string>familjen_grotesk.ttf</string>
-    <string>nunito.ttf</string>
     <string>google_sans.ttf</string>
   </array>
   <key>CFBundleDisplayName</key><string>Who’s Wiser?</string>

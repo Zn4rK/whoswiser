@@ -81,14 +81,14 @@ internal fun ColumnScope.ChatView(game: Game, social: Social, room: Conversation
     }
     if (aboveBottom) {
         FilledTonalButton(onClick = { scope.launch { list.scrollToItem(0) } },
-            border = faceBorder(Lilac),
+            border = faceBorder(Mist),
             modifier = Modifier.align(Alignment.CenterHorizontally)) {
             Text(if (friend.unread > 0) "Nya meddelanden" else "Till senaste")
         }
     }
     val pending = social.pending(room.id)
     if (pending?.failure != null) {
-        Tile(padding = Space.item, color = Lilac) {
+        Tile(padding = Space.item, color = Mist) {
             Text(pending.outgoing.text ?: "Duellinbjudan", maxLines = 2, overflow = TextOverflow.Ellipsis)
             Copy(pending.failure, size = 14)
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(Space.tight, Alignment.End)) {
@@ -129,11 +129,11 @@ private fun MessageBubble(game: Game, social: Social, friend: Person, message: C
     val mine = message.sender == social.viewer
     val code = message.duelCode
     val background = when {
-        code != null -> Apricot
-        mine -> Grape
+        code != null -> Butter
+        mine -> Accent
         else -> Color.White
     }
-    val ink = if (background == Grape) Color.White else Ink
+    val ink = if (background == Accent) Color.White else Ink
     Row(Modifier.fillMaxWidth(), horizontalArrangement = if (mine) Arrangement.End else Arrangement.Start,
         verticalAlignment = Alignment.Bottom) {
         Column(Modifier.fillMaxWidth(.8f)

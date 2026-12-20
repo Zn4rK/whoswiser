@@ -20,7 +20,7 @@ import kotlinx.coroutines.delay
 
 private val pillGap = 6.dp
 private val nameStyle = QuizType.label.copy(fontSize = 14.sp, lineHeight = 1.2.em)
-private fun pillColor(onColor: Boolean) = if (onColor) Color.White else Lilac
+private fun pillColor(onColor: Boolean) = if (onColor) Color.White else Mist
 
 /** The phone scrolls, so allow every name and the user's chosen font size to wrap freely. */
 @OptIn(ExperimentalLayoutApi::class)
@@ -29,7 +29,7 @@ internal fun VoterPills(voters: List<AnswerVoter>, onColor: Boolean = false) {
     FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(pillGap),
         verticalArrangement = Arrangement.spacedBy(Space.micro)) {
         voters.forEach { voter ->
-            val fill = if (voter.mine) Grape else pillColor(onColor)
+            val fill = if (voter.mine) Accent else pillColor(onColor)
             Text(voter.label, Modifier.background(fill, CircleShape)
                 .padding(horizontal = Space.tight, vertical = 3.dp),
                 color = if (voter.mine) Color.White else Ink, style = nameStyle)

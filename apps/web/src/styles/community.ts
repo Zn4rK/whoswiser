@@ -23,9 +23,9 @@ export const community = defineGlobalStyles({
   ".community li": { display: "grid", gridTemplateColumns: "auto 1fr", gap: space.inset },
   ".community li > span": {
     display: "grid", placeItems: "center", alignSelf: "start", width: "clamp(42px, 7vw, 54px)", aspectRatio: "1",
-    background: "var(--colors-mist)", color: "#5421ae", borderRadius: radius.field, border: edge.tint, transform: "rotate(-6deg)",
+    background: "var(--colors-mist)", color: "var(--colors-accent)", borderRadius: radius.field, border: edge.tint, transform: "rotate(-6deg)",
   },
-  ".community li:nth-child(2) > span": { background: "var(--colors-lagoon)", color: "#075a49", transform: "rotate(5deg)" },
+  ".community li:nth-child(2) > span": { background: "var(--colors-mint)", color: "#075a49", transform: "rotate(5deg)" },
   ".community li:nth-child(3) > span": { background: "var(--colors-butter)", color: "#813914" },
   ".community li svg": { width: "58%", height: "58%" },
   ".community .rules-limit": {

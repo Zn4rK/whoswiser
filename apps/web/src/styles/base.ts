@@ -3,12 +3,13 @@ import { typography } from "./theme";
 
 export const base = defineGlobalStyles({
   ":root": {
-    "--display": "\"Nunito\", \"Arial Narrow\", system-ui, sans-serif",
+    "--background": "linear-gradient(#ffe9d9, #fffaf5 50vh, #f8e3f0 100vh)",
+    "--display": "var(--body)",
     "--body": "\"Familjen Grotesk Variable\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
     "--spring": "cubic-bezier(0.2, 1.4, 0.4, 1)",
     "--glide": "cubic-bezier(0.22, 1, 0.36, 1)",
-    "--stroke": "1.5px",
-    "--gutter": "var(--spacing-roomy)",
+    "--stroke": "1px",
+    "--gutter": "var(--spacing-card)",
     "--safe-top": "max(var(--spacing-card), env(safe-area-inset-top))",
     "--safe-bottom": "max(var(--spacing-card), env(safe-area-inset-bottom))"
   },
@@ -21,7 +22,7 @@ export const base = defineGlobalStyles({
   "html, body": {
     height: "100%",
     margin: "0",
-    background: "var(--colors-cream)",
+    background: "var(--colors-canvas)",
     overscrollBehavior: "none"
   },
   body: {
@@ -49,7 +50,7 @@ export const base = defineGlobalStyles({
     WebkitUserSelect: "none"
   },
   ":focus-visible": {
-    outline: "3px solid var(--colors-gold)",
+    outline: "3px solid var(--colors-accent)",
     outlineOffset: "3px"
   },
   "#app": {
@@ -65,24 +66,25 @@ export const base = defineGlobalStyles({
     aspectRatio: "1",
     pointerEvents: "none"
   },
-  ".owl img": {
+  ".piece": { display: "block", position: "relative", aspectRatio: "1", flexShrink: "0" },
+  ".owl img, .piece img": {
     width: "100%",
     height: "100%",
     objectFit: "contain",
     display: "block"
   },
-  ".owl canvas, .owl button": {
+  ".owl canvas, .owl button, .piece canvas": {
     position: "absolute",
     inset: "0",
     width: "100%",
     height: "100%"
   },
-  ".owl canvas": { visibility: "hidden" },
-  ".owl.playing canvas": { visibility: "visible" },
-  ".owl.playing img": { visibility: "hidden" },
+  ".owl canvas, .piece canvas": { visibility: "hidden" },
+  ".owl.playing canvas, .piece.playing canvas": { visibility: "visible" },
+  ".owl.playing img, .piece.playing img": { visibility: "hidden" },
   ".owl button": {
     pointerEvents: "auto",
-    color: "var(--colors-violet)",
+    color: "var(--colors-accent)",
     borderRadius: "16%",
     "@media (prefers-reduced-motion: reduce)": { display: "none" }
   },
@@ -109,7 +111,7 @@ export const base = defineGlobalStyles({
     left: "111%",
     top: "20%",
     transform: "scale(.4)",
-    background: "var(--colors-cream)",
+    background: "var(--colors-canvas)",
     animationDelay: "-2s"
   },
   ".subject-icon": {

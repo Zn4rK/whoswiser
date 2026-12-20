@@ -1,9 +1,7 @@
 package com.whoswiser
 
 import android.os.Build
-import androidx.compose.animation.animateColorAsState
 import android.os.SystemClock
-import androidx.compose.animation.core.*
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -43,7 +41,7 @@ fun Play(game: Game, page: Screen.Play) {
                 answer.correct -> "Rätt!"
                 answer.timedOut -> "Tiden är ute"
                 else -> "Fel svar"
-            }, if (answer.correct) Mint else Coral)
+            }, when { answer.correct -> CorrectTint; answer.timedOut -> Butter; else -> ErrorTint })
             page.locked -> Verdict(if (game.busy) "Skickar …" else "Paus", Sun)
             else -> Box(Modifier.graphicsLayer { alpha = intro.value.reveal() }) {
                 Countdown(q.timeLimitMs) { q.timeLimitMs - elapsed.coerceAtLeast(0) }
@@ -66,7 +64,7 @@ fun Play(game: Game, page: Screen.Play) {
     // The title, question and choices keep the same layout through the verdict.
     val waiting by remember(page.start) { derivedStateOf { elapsed < 0 } }
     val conceal = if (waiting) Modifier.clearAndSetSemantics { } else Modifier
-    Column(Modifier.fillMaxWidth().questionPaper(q.category, intro).padding(Space.panel),
+    Column(Modifier.fillMaxWidth().questionPanel(intro).padding(Space.panel),
         verticalArrangement = Arrangement.spacedBy(Space.item)) {
         MovingTopic(q, intro, originTop = 100.dp, pick = page.pick)
         Title(q.question, questionSize(q.question), modifier = Modifier.fillMaxWidth().then(conceal).reveal(intro),
@@ -76,11 +74,6 @@ fun Play(game: Game, page: Screen.Play) {
         q.options.forEachIndexed { index, text ->
             val selected = page.choice == index
             val right = answer?.correctChoice == index
-            val color = when {
-                right -> Mint
-                selected -> if (answer == null) Sun else Coral
-                else -> Color.White
-            }
             val mark = when {
                 right -> AnswerMark.Right
                 selected && answer != null -> AnswerMark.Wrong
@@ -88,7 +81,7 @@ fun Play(game: Game, page: Screen.Play) {
                 else -> AnswerMark.None
             }
             Box(Modifier.reveal(intro, index)) {
-                Option(index, text, color, mark, celebrate = selected && right,
+                Option(index, text, mark, celebrate = selected && right,
                     action = if (waiting || page.locked) null else ({ game.answer(page, index) }))
             }
         }
@@ -106,7 +99,7 @@ fun Play(game: Game, page: Screen.Play) {
             Copy(other.choice?.let { "$name valde ${'A' + it} · ${q.options[it]}" } ?: "$name hann inte svara.", size = 14)
         }
         answer.explanation?.let {
-            Tile(Modifier.arrive(), color = Lilac, radius = ShapeSize.action, padding = Space.group) {
+            Tile(Modifier.arrive(), color = Mist, radius = ShapeSize.action, padding = Space.group) {
                 Copy(it, Ink)
             }
         }
@@ -136,25 +129,24 @@ fun Play(game: Game, page: Screen.Play) {
 
 @Composable
 internal fun Option(
-    index: Int, text: String, color: Color, mark: AnswerMark, voters: List<AnswerVoter> = emptyList(),
+    index: Int, text: String, mark: AnswerMark, voters: List<AnswerVoter> = emptyList(),
     celebrate: Boolean = false, compact: Boolean = false, reserveNames: Boolean = false, action: (() -> Unit)? = null,
 ) {
-    // Change the icon immediately. Only the background eases into the verdict.
-    val fill by animateColorAsState(color, if (mark == AnswerMark.Locked) snap() else tween(105), label = "Svar")
-    Tile(color = fill, action = action, radius = ShapeSize.action, padding = if (compact || reserveNames) Space.tight else Space.item) {
+    val inset = if (compact || reserveNames) Space.tight else Space.item
+    Box(Modifier.fillMaxWidth().tilePress(action)
+        .answerFace(mark, RoundedCornerShape(ShapeSize.action.dp)).padding(inset)) {
         // A single row of names fits without shifting the other answers down on reveal.
         Row(Modifier.heightIn(min = if (reserveNames) 50.dp else if (compact) 32.dp else 40.dp),
             horizontalArrangement = Arrangement.spacedBy(if (compact) Space.tight else Space.item),
             verticalAlignment = Alignment.CenterVertically) {
-            val badge = if (color == Color.White) palette[index] else Color.White
             val diameter = if (compact) 30 else 36
-            if (celebrate) Celebration { AnswerBadge(index, badge, mark, diameter) }
-            else AnswerBadge(index, badge, mark, diameter)
+            if (celebrate) Celebration { AnswerBadge(index, mark, diameter) }
+            else AnswerBadge(index, mark, diameter)
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
-                if (compact) FitText(text, Modifier.fillMaxWidth().heightIn(max = Space.screen * 2),
+                if (compact) FitText(text, Modifier.fillMaxWidth().heightIn(max = 48.dp),
                     maxSize = 18, align = androidx.compose.ui.text.style.TextAlign.Start, style = QuizType.choice)
                 else Title(text, style = QuizType.choice)
-                if (voters.isNotEmpty()) VoterPills(voters, onColor = color != Color.White)
+                if (voters.isNotEmpty()) VoterPills(voters, onColor = mark != AnswerMark.None)
             }
         }
     }

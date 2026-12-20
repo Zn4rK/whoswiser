@@ -50,7 +50,7 @@ struct DuelView: View {
 
     private func scoreboard(_ duel: Duel) -> some View {
         VStack(spacing: Space.row) {
-            Text(duel.statusLine).font(.heading(21)).foregroundStyle(Color.violet)
+            Text(duel.statusLine).font(.heading(21)).marker()
             HStack {
                 seat(game.player?.name, "Du", .sea)
                 Text(duel.score).font(.scoreNumber(43)).monospacedDigit().pop(on: duel.score)
@@ -64,7 +64,7 @@ struct DuelView: View {
                 Text("Spela senast \(Date(timeIntervalSince1970: ms / 1000).formatted(.dateTime.locale(Locale(identifier: "sv_SE")).day().month().hour().minute()))")
                     .font(.gameText(14))
             }
-        }.multilineTextAlignment(.center).foregroundStyle(Color.ink).padding(Space.card).panel(.lavender)
+        }.multilineTextAlignment(.center).foregroundStyle(Color.ink).padding(Space.card).feature()
     }
 
     private func seat(_ name: String?, _ caption: String, _ color: Color) -> some View {
@@ -82,12 +82,12 @@ struct DuelView: View {
                 copied = true
             } label: {
                 HStack {
-                    Text(duel.code).tracking(5).font(.heading(29)).foregroundStyle(Color.violet)
+                    Text(duel.code).tracking(5).font(.heading(29)).foregroundStyle(Color.accentPlum)
                     Image(systemName: copied ? "checkmark" : "doc.on.doc")
                 }.frame(minHeight: Layout.target).contentShape(Rectangle())
             }.accessibilityLabel("Kopiera kod \(duel.code)")
             ShareLink(item: Settings.invite(duel.code), message: Text("Spela med mig i \(Settings.title) Använd duellkod \(duel.code).")) {
-                ActionLabel("Dela inbjudan", "square.and.arrow.up", .sun)
+                ActionLabel("Dela inbjudan", "square.and.arrow.up")
             }
             if duel.mine {
                 Text("Du kan börja spela direkt.").font(.gameCaption).foregroundStyle(Color.muted)

@@ -1,14 +1,14 @@
 import { Fragment, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
-import { CATEGORIES, findCategory, type RoomView } from "@whoswiser/shared";
+import type { RoomView } from "@whoswiser/shared";
 import { invitationQR } from "./qr";
 import { wordmark } from "../ui/brand";
-import { Owl } from "../ui/owl";
-import { arrowOutIcon, checkIcon, crossIcon } from "../ui/dom";
+import { Owl, Piece } from "../ui/owl";
+import { arrowOutIcon, checkIcon, crossIcon, lockIcon } from "../ui/dom";
 import { subjectIcon } from "../ui/subjects";
 import { VoteSummary } from "./ballot";
 import { playTopicIntro, questionPhase, remainingTime } from "./topic-motion";
-import couch from "../../../../brand/sofa.webp";
-import trophy from "../../../../brand/trophy.webp";
+import couch from "../../../../brand/play-sofa.webp";
+import trophy from "../../../../brand/play-trophy.webp";
 
 const Title = () => <h1 className="sofa-title">{wordmark()}<small>Soffquiz</small></h1>;
 export const Intro = ({ children, lobby }: { children: ReactNode; lobby?: boolean }) =>
@@ -41,7 +41,7 @@ export function Lobby({ room }: { room: RoomView }) {
   return <section className="sofa-lobby">
     <div className="sofa-party"><Owl /><Title />
       <div className="sofa-roster">
-        <p><img src={couch} alt="" />{players.length ? players.length + " i soffan" : "Vem tar första platsen?"}</p>
+        <p><Piece src={couch} clip="sofa" delay={2000}/>{players.length ? players.length + " i soffan" : "Vem tar första platsen?"}</p>
         <div className="sofa-guests">
           {players.slice(0, 8).map(player => <span className="arriving" key={player.name}>{player.name}</span>)}
           {players.length > 8 && <span>+{players.length - 8}</span>}
@@ -65,22 +65,28 @@ export function Board({ room }: { room: RoomView }) {
   const own = room.players.find(p => p.name === room.you);
   if (own && !top.includes(own)) top.push(own);
   const [first, second] = top;
+  const rank = (score: number) => room.players.findIndex(p => p.score === score) + 1;
   return <section className="sofa-board">
-    <div className="sofa-finale"><img src={trophy} alt="" />Slutresultat</div>
+    <div className="sofa-finale"><Piece src={trophy} clip="trophy" />Slutresultat</div>
     <h1>{!first ? "Quizet är slut!" : first.score === second?.score ? "Delad seger!" : first.name + " vinner!"}</h1>
-    <ol>{top.map(player => <li key={player.name} className={player === own ? "mine" : ""} data-winner={player.score === first?.score}>
-      <b>{room.players.findIndex(p => p.score === player.score) + 1}</b>
+    <ol>{top.map(player => <li key={player.name} className={player === own ? "mine" : ""} data-winner={player.score === first?.score} data-place={rank(player.score)}>
+      <b>{rank(player.score)}</b>
       <span>{player.name}</span><strong>{player.score} / {room.total}</strong>
     </li>)}</ol>
     {room.players.length > top.length && <p>Av {room.players.length} spelare</p>}
   </section>;
 }
 
+function playerVerdict(room: RoomView) {
+  if (!room.you || room.choice === null) return null;
+  return room.phase === "reveal" ? room.choice === room.correctChoice : room.yourAnswerCorrect;
+}
+
 function statusText(room: RoomView) {
   const revealed = room.phase === "reveal";
   if (!room.you) return room.answered + " av " + room.players.length + " har svarat";
   if (room.choice === null) return revealed ? "Tiden är ute" : "Välj ditt svar";
-  const correct = revealed ? room.choice === room.correctChoice : room.yourAnswerCorrect;
+  const correct = playerVerdict(room);
   if (correct == null) return "Svar låst · Väntar på de andra";
   return correct ? "Rätt! +1 poäng" : "Fel svar";
 }
@@ -160,7 +166,7 @@ function Clock({ deadline, duration, onTick }: { deadline: number; duration: num
   }, [deadline, duration, onTick]);
   return <div className={"sofa-timer" + (seconds <= 5 ? " urgent" : "")} role="timer" aria-label={seconds + " sekunder kvar"}>
     <svg viewBox="0 0 40 40" fill="none" strokeWidth="3" aria-hidden="true">
-      <circle cx="20" cy="20" r="18" stroke="#E8E2F8" fill="white" />
+      <circle cx="20" cy="20" r="18" stroke="#dbe7fd" fill="white" />
       <circle cx="20" cy="20" r="18" pathLength="100" strokeDasharray="100" stroke="currentColor"
         strokeLinecap="round" transform="rotate(-90 20 20)" ref={ring} />
     </svg>
@@ -180,11 +186,6 @@ function QuestionCount({ index, total }: { index: number; total: number }) {
     </svg>
     <span aria-hidden="true"><b>{index + 1}</b> / {total}</span>
   </div>;
-}
-
-function paperTone(category: string) {
-  const subject = findCategory(category);
-  return subject ? ["peach", "lilac", "mint", "butter"][CATEGORIES.indexOf(subject) % 4] : "lilac";
 }
 
 function TopicHeading({ category, topic }: { category: string; topic: string }) {
@@ -245,12 +246,12 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer }: {
   }, [intro, start]);
 
   return <section ref={stage} className={classes.filter(Boolean).join(" ")} data-phase={room.phase} data-started={!intro}>
-    <div className="sofa-question" data-tone={paperTone(q.category)}>
+    <div className="sofa-question">
       <div className="sofa-paper" aria-hidden="true" />
       <header>
         {wordmark()}
         <QuestionCount index={q.index} total={q.total} />
-        {revealed ? <span className="sofa-closed" role="img" aria-label="Frågan är stängd">{checkIcon}</span>
+        {revealed ? <span className="sofa-closed" role="img" aria-label="Frågan är stängd">{lockIcon}</span>
           : <Clock deadline={deadline} duration={q.timeLimitMs} onTick={onTick} />}
       </header>
       <TopicHeading category={q.category} topic={q.topic} />
@@ -274,7 +275,7 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer }: {
       })}
     </div>
     <div className="sofa-summary">
-      {(!revealed || room.you) && <p className="sofa-status" role="status" aria-hidden={intro}>
+      {(!revealed || room.you) && <p className="sofa-status" role="status" data-correct={playerVerdict(room)} aria-hidden={intro}>
         {sending ? "Skickar svaret …" : phase === "expired" && room.you && room.choice === null ? "Tiden är ute" : statusText(room)}
       </p>}
       {revealed && <Names room={room} tv={tv} choice={null} />}

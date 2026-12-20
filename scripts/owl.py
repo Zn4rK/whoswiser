@@ -11,13 +11,13 @@ args = argparse.ArgumentParser()
 args.add_argument('output', type=Path)
 args.add_argument('--preview', action='store_true')
 args.add_argument('--start', type=int, default=1)
-args.add_argument('--end', type=int, default=72)
+args.add_argument('--end', type=int, default=108)
 options = args.parse_args()
 out = options.output.resolve()
 out.mkdir(parents=True, exist_ok=True)
 bpy.ops.wm.read_factory_settings(use_empty=True)
 sc = bpy.context.scene
-sc.name = 'Who’s Wiser • Wave 1–36 • Spin 37–72'
+sc.name = 'Who’s Wiser • Wave 1–36 • Spin 37–72 • Peek 73–108'
 sc.render.engine = 'CYCLES'
 sc.render.film_transparent = True
 sc.render.image_settings.file_format = 'PNG'
@@ -229,7 +229,8 @@ softbox('Velvet rim',(1,2.4,4.8),795,3,(1,.74,1))
 softbox('Bounce',(-2,-3,-3),84,3.8,(1,.64,.41))
 
 def pose(n):
-    spin = n>36
+    spin = 36 < n <= 72
+    peek = n > 72
     t = ((n-1)%36)/35
     u = sin(t*pi)**2
     sway = sin(4*pi*t)*u
@@ -241,6 +242,14 @@ def pose(n):
     head.rotation_euler = (radians(2+9*sway),radians(-4+u*5-17*sway),
                            radians(-3+u*10-8*sway))
     bow.rotation_euler.y = radians(sway*16)
+    if peek:
+        # Glance at the play button to the left, dip, blink, and return.
+        # The first and last frames use the neutral pose shared by all clips.
+        beat = sin(4*pi*t - .8)*u
+        body.location = (-.075*u, 0, .012+.085*u+.071*beat)
+        body.rotation_euler = (radians(1-3*u), radians(-8+4*u), radians(5-11*u))
+        head.rotation_euler = (radians(2+8*u+4*sway), radians(-4-9*u+7*sway), radians(-3-15*u))
+        bow.rotation_euler.y = radians(8*beat)
     for i,side in enumerate((-1,1)):
         wings[i].rotation_euler = (radians(2-15*sway),
             radians(-side*(13 + (12 if i else -7) + (u*6+28*salute if spin else
@@ -251,6 +260,12 @@ def pose(n):
         blink = max(0,1-abs(t-when)/(.067 if spin or i else .1))
         if not spin and i==1:
             blink*=.05
+        if peek:
+            wings[i].rotation_euler = (radians(2-5*beat),
+                radians(-side*((25 if i else 6)+13*sway)), radians(-side*(12+4*u)))
+            feet[i].rotation_euler.x = radians((-8 if i else -105) + (9 if i else 24)*u-6*sway)
+            feet[i].rotation_euler.z = radians(side*10 + (1-i)*18)
+            blink = max(0, 1-abs(t-.685)/.073)
         closed = min(1, blink * 1.48)
         eyes[i].scale = (.001,)*3 if closed>.78 else (1,1,1-closed)
         lids[i].scale = (.001,)*3 if closed<.79 else (1,1,1)
@@ -261,11 +276,12 @@ def pose(n):
             o.keyframe_insert(data_path=prop,frame=n)
 
 sc.frame_start=1
-sc.frame_end=72
-for f in range(1,73):
+sc.frame_end=108
+for f in range(1,109):
     pose(f)
 sc.timeline_markers.new('Wave',frame=1)
 sc.timeline_markers.new('Spin',frame=37)
+sc.timeline_markers.new('Peek',frame=73)
 sc.frame_set(1)
 
 def render(frame, name, size, samples):

@@ -13,7 +13,7 @@ struct ChatView: View {
             } else {
                 Page(title: "Chatt") {
                     Text("Den här chatten är inte längre tillgänglig.").font(.gameBody)
-                    Button { dismiss() } label: { ActionLabel("Till vänner", "arrow.left", .sun) }
+                    Button { dismiss() } label: { ActionLabel("Till vänner", "arrow.left") }
                 }
             }
         }
@@ -77,7 +77,7 @@ private struct Conversation: View {
         }
         .frame(maxWidth: Layout.pageLimit).frame(maxWidth: .infinity)
         .foregroundStyle(Color.ink).buttonStyle(Press())
-        .background(Color.paper.ignoresSafeArea())
+        .background(LinearGradient.gameBackground.ignoresSafeArea())
         .toolbar(.hidden, for: .navigationBar)
         .safetyPrompts(social: social, prompt: $safety)
         .alert("Utmana \(person.name)?", isPresented: $challenge) {
@@ -135,7 +135,7 @@ private struct Conversation: View {
                         if history.more, let first = history.messages.first {
                             Button { before = first.id } label: {
                                 Text(before != nil ? "Hämtar …" : earlierError ? "Försök igen" : "Visa äldre meddelanden")
-                                    .font(.gameCaption).foregroundStyle(Color.violet)
+                                    .font(.gameCaption).foregroundStyle(Color.accentPlum)
                                     .padding(.horizontal, Space.row).frame(minHeight: Layout.target).panel()
                             }.disabled(before != nil).accessibilityIdentifier("chat-older")
                         }
@@ -143,12 +143,12 @@ private struct Conversation: View {
                             VStack(spacing: Space.compact) {
                                 Text(loadError).font(.gameCaption)
                                 Button("Försök igen") { Task { await reload() } }
-                                    .font(.gameLabel(16)).foregroundStyle(Color.violet).frame(minHeight: Layout.target)
+                                    .font(.gameLabel(16)).foregroundStyle(Color.accentPlum).frame(minHeight: Layout.target)
                             }.padding(Space.item).panel()
                         } else if history.messages.isEmpty {
                             VStack(spacing: Space.item) {
                                 Image(systemName: "bubble.left.and.bubble.right.fill")
-                                    .font(.system(size: 36)).foregroundStyle(Color.violet)
+                                    .font(.system(size: 36)).foregroundStyle(Color.accentPlum)
                                     .frame(width: 76, height: 76).background(Color.mist, in: Circle())
                                     .accessibilityHidden(true)
                                 Text(loadedRevision == nil ? "Öppnar chatten …" : "Säg hej till \(person.name)!")
@@ -223,7 +223,7 @@ private struct Conversation: View {
                 }
                 .foregroundStyle(mine ? Color.white : .ink)
                 .padding(.horizontal, Space.row).padding(.vertical, Space.item)
-                .panel(mine ? .violet : message.duelCode == nil ? .white : .butter, radius: 20)
+                .panel(mine ? .accentPlum : message.duelCode == nil ? .white : .butter, radius: 20)
                 Text(socialTime(message.at, includeTime: true))
                     .font(.gameText(13)).foregroundStyle(Color.muted)
                     .padding(.horizontal, Space.compact)
@@ -255,7 +255,7 @@ private struct Conversation: View {
                 } label: {
                     Image(systemName: "paperplane.fill").font(.system(size: 19, weight: .semibold))
                         .foregroundStyle(canSend ? .white : Color.muted)
-                        .frame(width: 48, height: 48).panel(canSend ? .violet : .mist)
+                        .frame(width: 48, height: 48).panel(canSend ? .accentPlum : .mist)
                 }.accessibilityLabel("Skicka").accessibilityIdentifier("chat-send").disabled(!canSend)
             }
         }.padding(.horizontal, Space.row).padding(.vertical, Space.item).background(Color.paper)
@@ -275,7 +275,7 @@ private struct Conversation: View {
                         Button("Ändra") { draft = original; social.discard(person.id); typing = true }
                     }
                     Button("Ta bort") { social.discard(person.id) }
-                }.frame(minHeight: Layout.target).foregroundStyle(Color.violet)
+                }.frame(minHeight: Layout.target).foregroundStyle(Color.accentPlum)
             } else { Text("Skickar …").foregroundStyle(Color.muted) }
         }.font(.gameLabel(15)).frame(maxWidth: .infinity, alignment: .leading)
             .padding(Space.item).panel(.mist, radius: 18).padding(.horizontal, Space.row)

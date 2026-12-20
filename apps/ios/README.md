@@ -41,19 +41,19 @@ CAST_APP_ID =
 
 ## Utseende och rörelse
 
-`Design.swift` innehåller gemensamma mått för vyer och komponenter. `Space` använder 24 punkter för sidmarginal, 20 för paneler, 16 för avsnitt och rader, 12 mellan element, 8 för täta grupper och 4 för detaljer. `Layout` styr rundning, spaltbredd och tryckytor. Kort, knappar och fält har hörnradier på 24, 20 respektive 16 punkter. De delar en 1,5 punkter bred kontur som följer bakgrundens färg. Både värdvyn och helskärmsläget använder `RoomQR` med en vit friyta på minst fyra moduler och ett helt antal skärmpixlar per modul.
+På startsidan öppnar **Mot alla** listan med ämnen. Under **Fler sätt att spela** ligger det rosa kortet **Soffquiz** och det mintgröna kortet **Ny duell**. Välj **Duellkod** vid spelarnamnet för att gå med i en duell. I menyn längst ner tar **Spela** dig till sidans början. **Vänner** visar förfrågningar och chattar. Under **Profil** hittar du resultat och kontoinställningar.
 
-Appen innehåller [Familjen Grotesk](../../brand/familjen_grotesk.ttf) och [licensen](../../brand/familjen_ofl.txt). `Typography.swift` använder vikt 400 för brödtext, chatt och metadata, 450 för svar, 500 för etiketter och kategorinamn, 550 för frågor och 600 för rubriker och primära knappar. `TypographyTests` kontrollerar att alla fem vikterna går att läsa ur fontfilen. På telefon visas frågor i 22–24 punkter och svar i 17–18 punkter. Den speglade vyn anpassar storlekarna efter skärmytan.
+`Design.swift` innehåller gemensamma mått för vyer och komponenter. `Space` använder 20 punkter för sidmarginal och panelernas inre marginal, 16 för avsnitt och rader, 12 mellan element, 8 för täta grupper och 4 för detaljer. I `Layout` är hörnradierna 26 punkter för paneler, 18 för mindre kort och 16 för fält. Både värdvyn och helskärmsläget använder `RoomQR` med en vit friyta på minst fyra moduler och ett helt antal skärmpixlar per modul.
 
-Nunito används för välkomstrubriken på startsidan och utvalda siffror som poäng och tid. Apple och Google har sina egna inloggningsknappar. Korta entréer och återkoppling vid tryck följer iOS-inställningen **Minska rörelse**.
+Appen innehåller [Familjen Grotesk](../../brand/familjen_grotesk.ttf) och [licensen](../../brand/familjen_ofl.txt). `Typography.swift` använder vikt 400 för brödtext, chatt och metadata, 500 för svar, etiketter och kategorinamn, 625 för frågor och 700 för rubriker, poäng och primära knappar. `TypographyTests` kontrollerar att rollerna får rätt vikt från fontfilen. På telefon visas frågor i 22–24 punkter och svar i 17–18 punkter. Den speglade vyn anpassar storlekarna efter skärmytan. Apple och Google har egna inloggningsknappar.
 
-Startsidans tre spellägen använder samma bildstorlek på 52 punkter. **Vänner** och **Ange duellkod** delar ett kort med två separata tryckytor. De fem illustrationerna hämtas från [brand](../../brand).
+Ugglan vinkar när den dyker upp och tittar åt sidan efter en paus. Tryck på den på välkomstskärmen eller startsidan för att få den att snurra. Varje rörelse tar två sekunder. Soffkudden studsar, boxningshandskarna möts och pokalen snurrar i korta klipp på 1,5 sekunder.
 
-Ugglan vinkar en gång när den dyker upp. På välkomstskärmen och startsidan kan du trycka på den för att få den att snurra. Båda rörelserna består av 36 bildrutor från 3D-modellen och tar två sekunder. Appen läser in en bildserie åt gången utanför huvudtråden och släpper den när rörelsen tar slut. Med **Minska rörelse** eller när appen ligger i bakgrunden visas stillbilden.
+Alla klipp består av 36 bildrutor. [Guiden till spelgrafiken](../../README.md#game-art-and-animation) beskriver hur du skapar dem från 3D-modellerna. `SpriteSheet` i `Design.swift` läser in bildserien utanför huvudtråden och släpper den efter uppspelning. Med **Minska rörelse** eller när appen ligger i bakgrunden visas stillbilder.
 
 Appen hämtar ämnesbilderna från [den gemensamma bildkatalogen](../../brand/Categories.xcassets). De 24 kategorierna, **Blandat** och okända ämnen har var sin SVG. Xcode bevarar vektorerna och originalfärgerna. `CategoryArtwork.swift` kopplar svenska namn, äldre namn och kategori-id till rätt bild. Testmålet kontrollerar att alla bilder går att läsa ur den kompilerade katalogen och att namnen stämmer med [ämneslistan](../../questions/taxonomy.json).
 
-Den enfärgade varmvita bakgrunden ger ugglan och frågekorten utrymme. Frågekortets färg följer ämnets plats i ämneslistan. I alla spellägen visas frågenumret som **1 / 10** och VoiceOver läser ”Fråga 1 av 10”. Ringen visar hur många sekunder som återstår. I dueller och Mot alla visas beskedet om svaret på samma plats som klockan, så att frågan och svaren ligger kvar.
+Frågan ligger på en aprikosfärgad panel. Svarsalternativen har samma färg tills du väljer. I alla spellägen visas frågenumret som **1 / 10** och VoiceOver läser ”Fråga 1 av 10”. Ringen visar hur många sekunder som återstår. I dueller och Mot alla visas beskedet om svaret på samma plats som klockan, så att frågan och svaren ligger kvar.
 
 ## Svar i duell och Mot alla
 
@@ -65,7 +65,7 @@ Efter kategorivalet går spelaren direkt till första frågan om servern ger kla
 
 När du väljer en omgång eller en duellkategori ber appen om frågan i samma svar med `open: true`. Om frågan saknas används `/reveal` som vanligt. Att öppna ämneslistan eller resultatet startar ingen fråga.
 
-Kategoribilden, kategorin och ämnet flyttar upp till en vänsterställd rad ovanför frågan och ligger kvar när rätt svar visas. Kategorin använder Familjen Grotesk i 15–16 punkter och vikt 500, ämnet 16–17 punkter och vikt 600. En liten pil skiljer namnen åt. Långa ämnen får en egen rad och identiska namn visas bara en gång. Orden behåller sina radbrytningar under rörelsen. Med **Minska rörelse** visas rubriken direkt på sin slutliga plats. `TopicMotion.swift` utgår från tiden fram till frågestart, så en återupptagen fråga behåller sin återstående svarstid. `TopicMotionTests` kontrollerar tidsförloppet och långa rubriker.
+Kategoribilden, kategorin och ämnet flyttar upp till en vänsterställd rad ovanför frågan och ligger kvar när rätt svar visas. Kategorin använder Familjen Grotesk i 15–16 punkter och vikt 500, ämnet 16–17 punkter och vikt 700. En liten pil skiljer namnen åt. Långa ämnen får en egen rad och identiska namn visas bara en gång. Orden behåller sina radbrytningar under rörelsen. Med **Minska rörelse** visas rubriken direkt på sin slutliga plats. `TopicMotion.swift` utgår från tiden fram till frågestart, så en återupptagen fråga behåller sin återstående svarstid. `TopicMotionTests` kontrollerar tidsförloppet och långa rubriker.
 
 Ett tryck låser valet, markerar knappen och ger en lätt vibration på enheter med haptik. När facit kommer byter knapparna färg och symbol på plats. Rätt, fel och timeout har olika haptik.
 
@@ -79,7 +79,7 @@ I lobbyn kan alla spelare rösta på antal frågor, ämnen eller båda. Välj et
 
 Ämnesbilden, kategorin och rubriken flyttar upp ovanför frågan och ligger kvar under facit även i Soffquiz. Det gäller både när du spelar själv och när du bara leder quizet. I liggande helskärm delar kategori och rubrik en rad på mindre skärmar. Med **Minska rörelse** visas rubriken direkt på sin slutliga plats.
 
-I tv-vyn och i helskärm rör sig mjuka färgfält längs kanterna i en 20 sekunder lång slinga. SwiftUI ritar dem lokalt och QR-koden och korten ligger stilla. Med **Minska rörelse** är bakgrunden enfärgad. Appen håller iOS-skärmen vaken medan tv-vyn eller helskärmsvyn är aktiv. Tv:ns eget bildskydd kan fortfarande aktiveras.
+I tv-vyn och i helskärm rör sig mjuka färgfält längs kanterna i en 16-sekundersslinga. SwiftUI ritar dem lokalt och QR-koden och korten ligger stilla. Med **Minska rörelse** står bakgrunden stilla. Appen håller iOS-skärmen vaken medan tv-vyn eller helskärmsvyn är aktiv. Tv:ns eget bildskydd kan fortfarande aktiveras.
 
 När du svarar på din egen skärm markeras valet genast. När servern bekräftar svaret får du veta om du svarade rätt och ser en kort förklaring med svårighetsgrad och källänk när uppgifterna finns.
 

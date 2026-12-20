@@ -12,7 +12,7 @@ final class TypographyTests: XCTestCase {
         }
 
         let roles: [(ReadingType, Int)] = [
-            (.body, 400), (.answer, 450), (.label, 500), (.question, 550), (.heading, 600)
+            (.body, 400), (.answer, 500), (.label, 500), (.question, 625), (.heading, 700)
         ]
         for (role, expected) in roles {
             let font = role.font(18)

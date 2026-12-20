@@ -52,13 +52,17 @@ final class SmokeTests: XCTestCase {
         guestButton.tap()
         let nickname = app.textFields["nickname"]
         XCTAssertTrue(nickname.waitForExistence(timeout: 12))
-        let brand = app.images["brand-title"].firstMatch
+        let brand = app.descendants(matching: .any)["brand-title"].firstMatch
         XCTAssertEqual(brand.label, "Who’s Wiser?")
         capture("Välkommen")
         nickname.tap()
         nickname.typeText("Alva\n")
         let play = button("pool")
         XCTAssertEqual(brand.label, "Who’s Wiser?")
+        XCTAssertEqual(play.label, "Mot alla, 10 frågor")
+        XCTAssertTrue(button("home-play").isSelected)
+        XCTAssertEqual(button("profile").label, "Din profil, Alva")
+        XCTAssertTrue(button("enter-duel-code").isEnabled)
         capture("Start")
         play.tap()
         let mixed = button("mixed")

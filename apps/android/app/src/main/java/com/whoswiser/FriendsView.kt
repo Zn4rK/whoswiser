@@ -34,7 +34,7 @@ private const val rules = "https://whoswiser.com/regler"
 @Composable
 internal fun SocialBadge(count: Int, description: String) {
     Box(Modifier.clearAndSetSemantics { contentDescription = "$count $description" }
-        .background(Grape, CircleShape).defaultMinSize(28.dp, 28.dp).padding(horizontal = Space.tight),
+        .background(Accent, CircleShape).defaultMinSize(28.dp, 28.dp).padding(horizontal = Space.tight),
         contentAlignment = Alignment.Center) {
         Title(if (count > 99) "99+" else count.toString(), 14, Color.White)
     }
@@ -69,7 +69,7 @@ internal fun SocialScreen(game: Game, social: Social, page: Screen) {
         val error = social.syncError
         val notice = social.notice
         if (error != null || social.offline || notice != null) {
-            Row(Modifier.fillMaxWidth().surfaceFace(if (notice != null) Lilac else Apricot, RoundedCornerShape(ShapeSize.action.dp))
+            Row(Modifier.fillMaxWidth().surfaceFace(if (notice != null) Mist else Butter, RoundedCornerShape(ShapeSize.action.dp))
                 .padding(start = Space.group, end = Space.micro), verticalAlignment = Alignment.CenterVertically) {
                 Copy(notice ?: error ?: "Återansluter till Vänner …", Ink, size = 14,
                     modifier = Modifier.weight(1f).semantics { liveRegion = LiveRegionMode.Polite })
@@ -165,12 +165,12 @@ private fun FriendCodes(social: Social, code: String) {
         }
         Row(horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
             FilledTonalButton(onClick = { clipboard.setText(AnnotatedString(code)); copied = true },
-                border = faceBorder(Lilac),
+                border = faceBorder(Mist),
                 modifier = Modifier.weight(1f), contentPadding = PaddingValues(horizontal = Space.tight)) {
                 Text(if (copied) "Kopierad" else "Kopiera")
             }
             FilledTonalButton(onClick = { context.share("Lägg till mig i Who’s Wiser! Min vänkod är $code") },
-                border = faceBorder(Lilac),
+                border = faceBorder(Mist),
                 modifier = Modifier.weight(1f), contentPadding = PaddingValues(horizontal = Space.tight)) {
                 Icon(Icons.Rounded.Share, null, Modifier.size(18.dp))
                 Spacer(Modifier.width(Space.tight))

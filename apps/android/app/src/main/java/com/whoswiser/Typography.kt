@@ -16,28 +16,24 @@ internal object QuizType {
             variationSettings = FontVariation.Settings(FontVariation.weight(weight)))
     })
 
-    private val familjen = variableFamily(R.font.familjen_grotesk, 400, 450, 500, 550, 600)
-    private val nunito = variableFamily(R.font.nunito, 700, 800)
+    private val familjen = variableFamily(R.font.familjen_grotesk, 400, 500, 600, 625, 700)
 
     val body = TextStyle(fontFamily = familjen, fontWeight = FontWeight.Normal,
         fontSize = 16.sp, lineHeight = 1.45.em)
     val metadata = body.copy(fontSize = 14.sp, lineHeight = 1.35.em)
     val label = body.copy(fontSize = 15.sp, fontWeight = FontWeight.Medium, lineHeight = 1.3.em)
     val action = label.copy(fontWeight = FontWeight.SemiBold)
-    val heading = label.copy(fontWeight = FontWeight.SemiBold, fontSize = 24.sp, lineHeight = 1.25.em, letterSpacing = (-.01).em)
+    val heading = label.copy(fontWeight = FontWeight.Bold, fontSize = 24.sp, lineHeight = 1.19.em, letterSpacing = (-.02).em)
     val topBar = heading.copy(fontSize = 20.sp)
     val category = label.copy(fontSize = 17.sp)
-    val question = heading.copy(fontWeight = FontWeight(550), lineHeight = 1.24.em)
-    val choice = body.copy(fontWeight = FontWeight(450), fontSize = 18.sp, lineHeight = 1.28.em)
-    val code = label.copy(fontSize = 24.sp, letterSpacing = .035.em, fontFeatureSettings = "tnum")
+    val question = heading.copy(fontWeight = FontWeight(625), lineHeight = 1.21.em)
+    val choice = body.copy(fontWeight = FontWeight.Medium, fontSize = 18.sp, lineHeight = 1.28.em)
+    val code = action.copy(fontSize = 24.sp, letterSpacing = .035.em, fontFeatureSettings = "tnum")
 
-    val topic = heading.copy(fontSize = 17.sp, lineHeight = 1.24.em)
+    val topic = heading.copy(fontWeight = FontWeight.SemiBold, fontSize = 17.sp, lineHeight = 1.24.em)
 
-    // Reserve the rounded type for the owl's greeting and game numbers.
-    val welcome = heading.copy(fontFamily = nunito, fontWeight = FontWeight.ExtraBold,
-        fontSize = 36.sp, lineHeight = 1.15.em, letterSpacing = (-.02).em)
-    val number = heading.copy(fontFamily = nunito, fontWeight = FontWeight.Bold,
-        fontSize = 26.sp, lineHeight = 1.18.em, fontFeatureSettings = "tnum")
+    val welcome = heading.copy(fontSize = 36.sp, lineHeight = 1.15.em, letterSpacing = (-.02).em)
+    val number = heading.copy(fontSize = 26.sp, lineHeight = 1.18.em, fontFeatureSettings = "tnum")
     val score = number.copy(fontSize = 32.sp)
     val total = label.copy(fontSize = 18.sp, fontFeatureSettings = "tnum")
 }

@@ -97,7 +97,7 @@ internal fun CategoryOpening(pick: CategoryPick, dismiss: () -> Unit) {
         delay(pick.tappedAt + 1_300L - SystemClock.elapsedRealtime())
         slow = true
     }
-    Box(Modifier.fillMaxSize().background(Ivory), contentAlignment = Alignment.TopCenter) {
+    Box(Modifier.fillMaxSize().background(CanvasColor), contentAlignment = Alignment.TopCenter) {
         Spacer(Modifier.matchParentSize().pointerInput(pick) {
             awaitPointerEventScope { while (true) awaitPointerEvent().changes.forEach { it.consume() } }
         })
@@ -221,8 +221,7 @@ internal fun MovingTopic(
         if (outgoing != null) CategoryLabel(outgoing)
     }) { elements, constraints ->
         val width = constraints.maxWidth
-        // Leave the folded corner clear, even with tighter landscape insets.
-        val available = (width - Space.item.roundToPx()).coerceAtLeast(1)
+        val available = width.coerceAtLeast(1)
         val gap = Space.tight.roundToPx()
         val iconSize = icon.dp.roundToPx()
         val label = elements.first().measure(androidx.compose.ui.unit.Constraints(maxWidth = available))

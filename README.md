@@ -24,56 +24,73 @@ provides guest controls and a display. Use native build 0.5.0 or later for accou
 Players can start as guests in Soffquiz and Mot alla, then save their current profile
 from the app. Account deletion is available in Profile and [on the web](https://whoswiser.com/account/delete).
 
-The custom vector lettering in `brand/wordmark.svg` is the source for every client. To refresh
-the shared iOS and Android resource, run
-`rsvg-convert -w 1850 brand/wordmark.svg -o brand/wordmark.png` from the repository root.
-The original owl, wordmark and five illustrated shortcuts live in `brand/`.
-Edit `duel.svg`, `trophy.svg`, `sofa.svg`, `friends.svg` and `code.svg` there and run
-`sh scripts/render-game-art.sh` to build the native PNGs and lossless WebP files.
+### Game art and animation
 
-### Animated owl
+The clients share the [wordmark](brand/wordmark.svg), [owl](brand/owl.blend) and
+[game pieces](scripts/modes.py). Vite uses the vector wordmark directly. After
+editing it, refresh the native image with `rsvg-convert -w 1850 brand/wordmark.svg -o brand/wordmark.png`.
+For the friends and code illustrations, edit `brand/friends.svg` and `brand/code.svg`,
+then run `sh scripts/render-game-art.sh`.
 
-Open [the Blender scene](brand/owl.blend) to edit the pose, lighting and animation.
-[The GLB](brand/owl.glb) contains the same animated model for other 3D tools.
-Frames 1–36 show the greeting and 37–72 show the spin. Tap the owl on the
-home screen to play the spin. Reduced motion keeps the still image.
+The owl waves when it appears, glances to the side after a pause and spins when
+tapped on the home screen. In [Blender](brand/owl.blend), the three clips are
+**Wave** (frames 1–36), **Spin** (37–72) and **Peek** (73–108). The
+[GLB](brand/owl.glb) contains the same animated model for other 3D tools.
 
-The apps and website play two short WebP sprite sheets at 18 fps. Neither
-3D file ships with the clients. To rebuild the scene and renders, install
-`bpy==4.5.3` in a Python 3.11 environment and put FFmpeg and `cwebp` on PATH.
-Run `sh scripts/render-owl.sh /tmp/whoswiser-owl` from the repository root.
-Use `--pack-only` as the second argument to repack an existing render.
-Change the model in `scripts/owl.py` before regenerating it from scratch.
+| Motion | WebP sheets in `brand/` | Frame size | Playback |
+| --- | --- | --- | --- |
+| Owl | `owl_wave`, `owl_spin`, `owl_peek` | 320 × 320 | 18 fps for 2 s |
+| Bouncing cushion, glove bump, turning trophy | `motion_sofa`, `motion_duel`, `motion_trophy` | 192 × 192 | 24 fps for 1.5 s |
 
-### Cards and icons
+Each sheet holds 36 frames in six rows. Clients play the rendered frames locally
+and use still images for reduced motion. The 3D scenes stay out of the client builds.
 
-Use the same rounded, two-tone illustration style for modes, shortcuts and categories.
-A typical outline is 2.45 units of berry ink (`#483267`) on a 64-unit grid.
-Cards have a 1.5-unit lavender edge (`#D9CFE8`) on white or a translucent
-`#40285F` edge on coloured paper. Use a radius of 24 for panels, 20 for
-actions and 16 for fields. Keep controls at least 44 points on iOS or 48 dp
-on Android. Prefer a single divider between related actions. Avoid drop shadows.
+To rebuild, edit `scripts/owl.py` or `scripts/modes.py`. Use Python 3.11 with
+`bpy==4.5.3`, FFmpeg and `cwebp` on PATH. From the repository root, render the
+owl, the three `play-*` stills and the three `motion_*` sheets in that order.
 
-### Typography
+```sh
+sh scripts/render-owl.sh /tmp/whoswiser-owl
+python3 scripts/modes.py brand
+python3 scripts/modes.py brand --motion
+```
+
+Pass `--pack-only` after the owl output directory to reuse existing frames.
+For a single piece, add `--only sofa`, `--only duel` or `--only trophy` to either
+`modes.py` command.
+
+### Layout and type
+
+In both native apps, **Mot alla** opens the category picker. **Soffquiz** and
+**Ny duell** follow under **Fler sätt att spela**. Enter a friend's invitation
+via **Duellkod** beside the player name. The bottom bar links to **Spela**,
+**Vänner** and **Profil**.
+
+Use plum ink (`#291837`) on a peach, cream and pink background
+(`#FFE9D9`, `#FFFAF5`, `#F8E3F0`). Keep the rays inside the golden apricot
+panel (`#FFE896` to `#FFB958`). Soffquiz uses pink and Ny duell uses mint.
+Give each featured panel a darker lower edge in its own hue.
+Default phone margins and card insets are 20 units, with 16 between sections.
+Corner radii are 26 for panels, 18 for smaller cards and 16 for fields.
+Keep controls at least 44 points on iOS or 48 dp on Android.
 
 The apps, web and Cast use [Familjen Grotesk](https://github.com/google/fonts/tree/main/ofl/familjengrotesk)
-for the interface and game text. Both native builds bundle the same
+for the interface, scores and game text. Both native builds bundle the same
 [variable font](brand/familjen_grotesk.ttf) and [license](brand/familjen_ofl.txt).
 The web uses local Fontsource subsets. There is no runtime font service.
-Reserve [Nunito](brand/OFL.txt) for the welcome headline, results and selected game numbers. Keep the warm ivory background clear around the cards.
 
-| Role | Familjen Grotesk weight |
-| --- | --- |
-| Body and chat | 400 |
-| Answer | 450 |
-| Label and category | 500 |
-| Question | 550 |
-| Topic, section heading and primary action | 600 |
+| Role | Android | iOS | Web and Cast |
+| --- | ---: | ---: | ---: |
+| Body and chat | 400 | 400 | 400 |
+| Answer, label and category | 500 | 500 | 500 |
+| Question | 625 | 625 | 625 |
+| Topic | 600 | 700 | 700 |
+| Primary action | 600 | 700 | 600 |
+| Heading and score | 700 | 700 | 700 |
 
 On phones, use 22–24 sp/pt for prompts and 17–18 sp/pt for choices. Mirrored
 screens and Cast scale text to fit. Type styles live in Android’s `Typography.kt`,
 iOS’s `Typography.swift` and the web’s `src/styles/theme.ts`.
-Regenerate the web subset of Nunito with FontTools after replacing the source font.
 
 ### Friends in 0.6.0
 
@@ -105,8 +122,10 @@ Subsequent questions and all Soffquiz screens use the full 650 ms intro.
 Every question still has 20 seconds of answer time. Reduced motion keeps the header in place. Resuming a question
 uses the remaining time without replaying the entrance.
 
-The question sits on a folded card with a tint chosen by category. Peach, lilac,
-mint and butter repeat in taxonomy order. A single counter shows the current
+Questions use the same apricot panel across subjects. Every answer starts with the same
+background and letter color. A pending answer stays neutral until the server confirms
+it. A white check on a leaf-green badge and a cross on a berry-red badge distinguish
+the two verdicts. Only the badge moves, keeping tap targets still. A single counter shows the current
 question and total. Screen readers announce the whole phrase, e.g. “Fråga 1 av 10”.
 A ring shows the seconds remaining.
 
@@ -116,10 +135,6 @@ A ring shows the seconds remaining.
   <img src="screens/native/ios-categories.png" width="23%" alt="Category list on iOS">
   <img src="screens/native/ios-topic.png" width="23%" alt="Question card on iOS">
 </p>
-
-```sh
-pyftsubset brand/nunito.ttf --unicodes="U+0000-024F,U+1E00-1EFF,U+2000-206F,U+20AC,U+2122,U+2190-2199,U+2212" --flavor=woff --output-file=brand/nunito.woff
-```
 
 | On whoswiser.com | Use |
 | --- | --- |
@@ -164,7 +179,7 @@ For Vite hot reload, run `npm run dev` in another terminal. Soffquiz requires th
 [Android host](screens/native/android-sofa.png) · [iOS host](screens/native/ios-sofa.png)
 
 Each revealed answer has a separate name tag per player. Personal screens
-highlight your name in violet and add **(du)**. Phones wrap the tags. Cast
+highlight your name and add **(du)**. Phones wrap the tags. Cast
 and Android screen mirroring cycle through rows of names. The iOS mirror
 shows **+N** for names that would overflow. Tap **Alla svar** for the full list.
 
@@ -207,7 +222,7 @@ can also pause their in-app screensaver. A [Cast session's idle timeout](https:/
 is separate from TV panel protection, which the TV firmware ultimately controls.
 
 During the lobby and game, soft pools of light orbit the edges of the TV.
-A silent 174 KiB video loops locally every 20 seconds after a single download.
+A silent MP4 loops locally every 16 seconds after a single download.
 CSS keeps the light moving if playback is unsupported, paused or stalled.
 The QR code and text stay still. The native mirrored screens draw their own
 moving gradients locally without downloading the TV video.

@@ -48,7 +48,7 @@ fun Match(game: Game, duel: Duel) {
             "wait" -> if (duel.other == null) "Väntar på en vän" else "Väntar på svar"
             "done" -> "Slutresultat"
             else -> "Din tur"
-        }, 21, Grape, centered = true, modifier = Modifier.fillMaxWidth())
+        }, 21, Accent, centered = true, modifier = Modifier.fillMaxWidth())
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
             Seat(game.name, "Du", Mint)
             FitText(duel.score, Modifier.weight(1.6f).height(52.dp), 42, style = QuizType.score)
@@ -65,7 +65,7 @@ fun Match(game: Game, duel: Duel) {
                 GameArt(R.drawable.code, 36)
                 Column(Modifier.weight(1f)) {
                     Copy("Duellkod", Ink, size = 14)
-                    FitText(duel.code, Modifier.fillMaxWidth().height(32.dp), 24, Grape, TextAlign.Start, QuizType.code)
+                    FitText(duel.code, Modifier.fillMaxWidth().height(32.dp), 24, Accent, TextAlign.Start, QuizType.code)
                 }
                 Button(onClick = { context.share("${context.getString(R.string.app_name)} Spela mot mig med koden ${duel.code}\n${duelLink(game.origin, duel.code)}") },
                     border = faceBorder(Sun), colors = ButtonDefaults.buttonColors(containerColor = Sun, contentColor = Ink),
@@ -133,7 +133,7 @@ fun Match(game: Game, duel: Duel) {
 private fun Marks(values: List<String?>) {
     Row(horizontalArrangement = Arrangement.spacedBy(Space.micro)) {
         values.forEach { mark ->
-            val fill = when (mark) { "right" -> Mint; "wrong" -> Coral; else -> Lilac }
+            val fill = when (mark) { "right" -> CorrectTint; "wrong" -> ErrorTint; else -> Mist }
             Box(Modifier.size(18.dp).background(fill, CircleShape), contentAlignment = Alignment.Center) {
                 when (mark) {
                     "right" -> Icon(Icons.Rounded.Check, "Rätt", Modifier.size(14.dp), tint = Ink)
@@ -172,13 +172,13 @@ fun Browse(game: Game, page: Screen.Browse) {
         LazyColumn(Modifier.weight(1f).fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(Space.item),
             contentPadding = PaddingValues(bottom = if (page.failed) Space.item else Space.section)) {
             item {
-                Tile(color = Apricot,
-                    enabled = choices.available(null), action = { game.plan(null) }) {
+                Box(Modifier.fillMaxWidth().tilePress({ game.plan(null) }, choices.available(null))
+                    .featurePanel(leadingArt = true).padding(Space.panel)) {
                     Row(verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.spacedBy(Space.group)) {
-                        TopicIcon(MIXED, 48)
+                        GameArt(R.drawable.trophy, 72)
                         Column(Modifier.weight(1f)) {
-                            Title(MIXED, 22, style = QuizType.category)
+                            Title(MIXED, 25)
                             Copy("10 frågor från olika kategorier", Ink)
                             Box(Modifier.fillMaxWidth().height(22.dp)) {
                                 pool?.let {
@@ -204,8 +204,8 @@ fun Browse(game: Game, page: Screen.Browse) {
             }
         }
         if (page.failed) Snackbar(
-            shape = RoundedCornerShape(ShapeSize.action.dp), containerColor = Lilac, contentColor = Ink,
-            action = { TextButton(onClick = game::browse) { Text("Försök igen", color = Grape) } },
+            shape = RoundedCornerShape(ShapeSize.action.dp), containerColor = Mist, contentColor = Ink,
+            action = { TextButton(onClick = game::browse) { Text("Försök igen", color = Accent) } },
         ) {
             Copy("Kunde inte uppdatera omgångarna.", Ink, size = 14)
         }
@@ -230,7 +230,7 @@ fun Ready(game: Game, ticket: Ticket) {
 @Composable
 fun Results(game: Game, result: PoolResult) {
     Header("Resultat", game::back)
-    Tile(color = Apricot) {
+    Tile(color = Butter) {
         Prize(85, Modifier.align(Alignment.CenterHorizontally))
         Title("${result.score} av ${result.questions.size} rätt", centered = true, modifier = Modifier.fillMaxWidth(), style = QuizType.score)
         Copy("Plats ${result.rank} av ${result.players}  ·  ${seconds(result.timeMs)}", Ink, true, modifier = Modifier.fillMaxWidth())
@@ -243,7 +243,7 @@ fun Results(game: Game, result: PoolResult) {
         result.distribution.forEachIndexed { score, count ->
             if (count > 0) Row(verticalAlignment = Alignment.CenterVertically) {
                 Copy("$score rätt", size = 14, modifier = Modifier.width(64.dp))
-                Box(Modifier.weight(1f)) { Bar(count.toFloat() / max, if (result.score == score) Grape else Mint) }
+                Box(Modifier.weight(1f)) { Bar(count.toFloat() / max, if (result.score == score) Accent else Mint) }
                 Copy("  $count", size = 14)
             }
         }
@@ -252,7 +252,7 @@ fun Results(game: Game, result: PoolResult) {
     result.questions.forEachIndexed { i, row ->
         Tile(padding = Space.group) {
             val correct = row.you == "right"
-            Tag("${i + 1} · ${if (correct) "Rätt" else "Fel"}", Ink, if (correct) Mint else Coral)
+            Tag("${i + 1} · ${if (correct) "Rätt" else "Fel"}", Ink, if (correct) CorrectTint else ErrorTint)
             Copy(row.question, Ink)
             Title(row.correctAnswer, 19, Good)
             Copy("${shareOf(row.correctShare)} svarade rätt", size = 13)
@@ -272,7 +272,7 @@ fun Profile(game: Game, profile: Profile) {
                 Copy("${profile.correct} rätt på ${profile.answered} frågor", Ink)
             }
         }
-        profile.strongest?.let { Copy("Starkast i $it", Grape) }
+        profile.strongest?.let { Copy("Starkast i $it", Accent) }
         profile.weakest?.let { Copy("Öva gärna på $it", Ink) }
     }
     ProfileAccount(game)

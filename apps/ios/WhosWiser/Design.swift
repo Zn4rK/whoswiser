@@ -8,7 +8,7 @@ enum Space {
     static let compact: CGFloat = 8
     static let item: CGFloat = 12
     static let row: CGFloat = 16
-    static let page: CGFloat = 24
+    static let page: CGFloat = 20
     static let card: CGFloat = 20
     static let section: CGFloat = 16
     static let bottom: CGFloat = 32
@@ -17,9 +17,9 @@ enum Space {
 enum Layout {
     static let target: CGFloat = 44
     static let fieldRadius: CGFloat = 16
-    static let buttonRadius: CGFloat = 20
-    static let cardRadius: CGFloat = 24
-    static let edge: CGFloat = 1.5
+    static let buttonRadius: CGFloat = 18
+    static let cardRadius: CGFloat = 26
+    static let edge: CGFloat = 1
     static let rowArt: CGFloat = 36
     static let modeArt: CGFloat = 52
     static let pageLimit: CGFloat = 620
@@ -29,34 +29,118 @@ extension Color {
     init(rgb: Int) {
         self.init(red: Double(rgb >> 16) / 255, green: Double((rgb >> 8) & 255) / 255, blue: Double(rgb & 255) / 255)
     }
-    static let ink = Color(rgb: 0x251941)
-    static let paper = Color(rgb: 0xFFF9EF)
-    static let violet = Color(rgb: 0x6540E8)
-    static let sun = Color(rgb: 0xFFD566)
-    static let sea = Color(rgb: 0x7AE9C2)
-    static let coral = Color(rgb: 0xFFAB9E)
-    static let mist = Color(rgb: 0xEFEBFF)
-    static let muted = Color(rgb: 0x5E527D)
-    static let lagoon = Color(rgb: 0xABF1E1)
-    static let peach = Color(rgb: 0xFFE5D4)
-    static let lavender = Color(rgb: 0xE9E2FF)
-    static let mintPaper = Color(rgb: 0xD4F5E9)
-    static let butter = Color(rgb: 0xFFEAB3)
-    static let butterPaper = Color(rgb: 0xFFEEBB)
+    static let ink = Color(rgb: 0x291837)
+    static let paper = Color(rgb: 0xFFFAF5)
+    static let muted = Color(rgb: 0x68556D)
+    static let accentPlum = Color(rgb: 0x7634A6)
+    static let apricot = Color(rgb: 0xFFD276)
+    static let selectedTab = Color(rgb: 0xF1E3FF)
+    static let rose = Color(rgb: 0xFFB7CB)
+    static let sun = Color(rgb: 0xFFDA68)
+    static let sea = Color(rgb: 0xA2E9D1)
+    static let coral = Color(rgb: 0xFFB6AD)
+    static let mist = Color(rgb: 0xF3EAF9)
+    static let lavender = Color(rgb: 0xDDC5FB)
+    static let butter = Color(rgb: 0xFFF0BD)
+    static let outline = Color(rgb: 0xEDE1E2)
+    static let lip = Color(rgb: 0xEADBE0)
+}
 
-    static let outline = Color(rgb: 0xD9CFE8)
-    static let tintedOutline = Color(rgb: 0x40285F).opacity(0.20)
+extension LinearGradient {
+    static var gameBackground: LinearGradient {
+        LinearGradient(colors: [Color(rgb: 0xFFE9D9), Color.paper, Color(rgb: 0xF8E3F0)],
+                       startPoint: .top, endPoint: .bottom)
+    }
+}
 
-    var panelOutline: Color {
-        self == .white || self == .mist || self == .paper ? .outline : .tintedOutline
+private struct Rays: Shape {
+    let source: UnitPoint
+
+    func path(in rect: CGRect) -> Path {
+        let center = CGPoint(x: rect.width * source.x, y: rect.height * source.y)
+        let radius = hypot(rect.width, rect.height) + hypot(rect.midX - center.x, rect.midY - center.y)
+        let pitch = CGFloat.pi * 2 / 16
+        func point(_ angle: CGFloat) -> CGPoint {
+            CGPoint(x: center.x + radius * cos(angle), y: center.y + radius * sin(angle))
+        }
+        var rays = Path()
+        for i in 0..<16 {
+            let start = CGFloat(i) * pitch + 0.08
+            rays.addLines([center, point(start), point(start + 0.44 * pitch)])
+            rays.closeSubpath()
+        }
+        return rays
+    }
+}
+
+/// Keep decoration behind the contents. The owl and travelling topic can extend past the edge.
+private struct FeatureBackground: View {
+    let color: Color
+    let source: UnitPoint?
+    let radius: CGFloat
+
+    private var lip: Color {
+        switch color {
+        case .rose: Color(rgb: 0xDE7896)
+        case .sea: Color(rgb: 0x50B79D)
+        default: Color(rgb: 0xDF8B37)
+        }
+    }
+
+    var body: some View {
+        let shape = RoundedRectangle(cornerRadius: radius, style: .continuous)
+        Group {
+            if let source {
+                LinearGradient(colors: [Color(rgb: 0xFFE896), Color(rgb: 0xFFB958)],
+                               startPoint: .topLeading, endPoint: .bottomTrailing)
+                    .overlay {
+                        Rays(source: source).fill(LinearGradient(
+                            colors: [.white.opacity(0), .white.opacity(0.20)],
+                            startPoint: UnitPoint(x: source.x < 0.5 ? 0.55 : 0.18, y: 0.5),
+                            endPoint: UnitPoint(x: source.x < 0.5 ? source.x : 0.75, y: 0.5)))
+                    }
+            } else {
+                color.overlay {
+                    LinearGradient(colors: [.white.opacity(0.24), .white.opacity(0)],
+                                   startPoint: .topLeading, endPoint: .bottomTrailing)
+                    GeometryReader { geo in
+                        Circle().fill(.white.opacity(0.19))
+                            .frame(width: geo.size.width * 1.4)
+                            .position(x: geo.size.width * 0.87, y: geo.size.height)
+                    }
+                }
+            }
+        }
+        .clipShape(shape)
+        .overlay(shape.strokeBorder(.white.opacity(0.45), lineWidth: 1.5))
+        .background(shape.fill(lip).offset(y: 3))
+        .allowsHitTesting(false).accessibilityHidden(true)
     }
 }
 
 extension View {
+    func feature(_ color: Color = .apricot, source: UnitPoint? = UnitPoint(x: 0.78, y: 0.72),
+                 radius: CGFloat = Layout.cardRadius) -> some View {
+        background { FeatureBackground(color: color, source: source, radius: radius) }
+            .contentShape(RoundedRectangle(cornerRadius: radius, style: .continuous))
+    }
+
+    func marker() -> some View {
+        background {
+            GeometryReader { geo in
+                Rectangle().fill(Color.sun)
+                    .frame(height: geo.size.height * 0.23)
+                    .offset(y: geo.size.height * 0.63)
+            }
+        }
+    }
+
     func panel(_ color: Color = .white, radius: CGFloat = Layout.cardRadius, edge: Color? = nil) -> some View {
         let shape = RoundedRectangle(cornerRadius: radius, style: .continuous)
+        let border: Color = edge ?? (color == .white || color == .paper ? .outline : .clear)
         return background(color, in: shape)
-            .overlay(shape.strokeBorder(edge ?? color.panelOutline, lineWidth: Layout.edge).allowsHitTesting(false))
+            .background(shape.fill(color == .white ? Color.lip : .clear).offset(y: 2))
+            .overlay(shape.strokeBorder(border, lineWidth: edge == nil ? Layout.edge : 2).allowsHitTesting(false))
             .contentShape(shape)
     }
 
@@ -71,12 +155,12 @@ enum Artwork {
     static func image(_ name: String, ext: String = "png") -> UIImage? {
         Bundle.main.url(forResource: name, withExtension: ext).flatMap { UIImage(contentsOfFile: $0.path) }
     }
+    static let logo = image("wordmark")
     static let owl = image("owl")
     static let google = image("google")
-    static let logo = image("wordmark")
-    static let duel = image("duel")
-    static let sofa = image("sofa")
-    static let trophy = image("trophy")
+    static let duel = image("play-duel")
+    static let sofa = image("play-sofa")
+    static let trophy = image("play-trophy")
     static let friends = image("friends")
     static let code = image("code")
 }
@@ -89,48 +173,13 @@ private let paperStar = Path { star in
     star.closeSubpath()
 }
 
-/// Paint only the background, so the travelling topic is never clipped by the fold.
-private struct FoldedPaper: View {
-    let category: String
-    let corner: CGFloat
-
-    var body: some View {
-        let shade = [Color.peach, .lavender, .mintPaper, .butterPaper][CategoryArtwork.paperIndex(for: category)]
-        Canvas { context, size in
-            // Inset the path by half a stroke so the rounded edges stay the same
-            // width as the answer panels and the fold never clips the outline.
-            let inset = Layout.edge / 2
-            context.translateBy(x: inset, y: inset)
-            let w = size.width - Layout.edge, h = size.height - Layout.edge
-            let c = min(corner, w / 4, h / 3)
-            let r = max(0, min(c * 0.86, Layout.cardRadius) - inset)
-            var sheet = Path()
-            sheet.move(to: CGPoint(x: r, y: 0))
-            sheet.addLine(to: CGPoint(x: w - c, y: 0))
-            sheet.addLine(to: CGPoint(x: w, y: c))
-            sheet.addLine(to: CGPoint(x: w, y: h - r))
-            sheet.addQuadCurve(to: CGPoint(x: w - r, y: h), control: CGPoint(x: w, y: h))
-            sheet.addLine(to: CGPoint(x: r, y: h))
-            sheet.addQuadCurve(to: CGPoint(x: 0, y: h - r), control: CGPoint(x: 0, y: h))
-            sheet.addLine(to: CGPoint(x: 0, y: r))
-            sheet.addQuadCurve(to: CGPoint(x: r, y: 0), control: .zero)
-            sheet.closeSubpath()
-            context.fill(sheet, with: .color(shade))
-            var flap = Path()
-            flap.move(to: CGPoint(x: w - c, y: 0))
-            flap.addLine(to: CGPoint(x: w - c, y: c * 0.58))
-            flap.addQuadCurve(to: CGPoint(x: w - c * 0.58, y: c), control: CGPoint(x: w - c, y: c))
-            flap.addLine(to: CGPoint(x: w, y: c))
-            context.fill(flap, with: .color(Color.ink.opacity(0.105)))
-            context.stroke(sheet, with: .color(.tintedOutline), style: StrokeStyle(lineWidth: Layout.edge, lineJoin: .round))
-        }.accessibilityHidden(true)
-    }
-}
-
 extension View {
-    func questionPaper(_ category: String, motion: TopicMotion, corner: CGFloat = 30) -> some View {
-        background { FoldedPaper(category: category, corner: corner).opacity(1 - motion.travel) }
-            .zIndex(1)
+    func questionPanel(_ motion: TopicMotion, radius: CGFloat = Layout.cardRadius) -> some View {
+        background {
+            FeatureBackground(color: .apricot, source: UnitPoint(x: 0.88, y: 1), radius: radius)
+                .opacity(1 - motion.travel)
+        }
+        .zIndex(1)
     }
 }
 
@@ -143,9 +192,9 @@ struct QuestionCounter: View {
         HStack(spacing: 9 * scale) {
             ZStack {
                 RoundedRectangle(cornerRadius: 4 * scale)
-                    .fill(Color.violet.opacity(0.34)).rotationEffect(.degrees(-15)).offset(x: -4 * scale, y: -2 * scale)
+                    .fill(Color.accentPlum.opacity(0.34)).rotationEffect(.degrees(-15)).offset(x: -4 * scale, y: -2 * scale)
                 RoundedRectangle(cornerRadius: 4 * scale)
-                    .fill(Color.violet)
+                    .fill(Color.accentPlum)
                     .overlay {
                         Canvas { context, size in
                             context.translateBy(x: size.width / 2, y: size.height / 2)
@@ -173,7 +222,7 @@ struct CountdownRing: View {
     var body: some View {
         TimelineView(.periodic(from: .now, by: reduced ? 0.25 : 0.1)) { _ in
             let value = QuizTime(remaining: ContinuousClock.now.duration(to: deadline), limitMs: limitMs)
-            let accent = value.seconds <= 5 ? Color(rgb: 0xB62D48) : Color.violet
+            let accent = value.seconds <= 5 ? Color(rgb: 0xB62D48) : Color.accentPlum
             ZStack {
                 Circle().fill(.white)
                 Circle().strokeBorder(accent.opacity(0.13), lineWidth: size * 0.08)
@@ -199,14 +248,14 @@ struct RoomTime: View {
         if room.phase == .question, let q = room.question {
             CountdownRing(deadline: clock.deadline, limitMs: q.timeLimitMs, size: size)
         } else {
-            Image(systemName: "checkmark").font(.system(size: size * 0.42, weight: .semibold))
-                .foregroundStyle(Color.ink).frame(width: size, height: size)
-                .background(Color.sea, in: Circle()).accessibilityLabel("Frågan är stängd")
+            Image(systemName: "lock.fill").font(.system(size: size * 0.42, weight: .semibold))
+                .foregroundStyle(Color.muted).frame(width: size, height: size)
+                .background(Color.mist, in: Circle()).accessibilityLabel("Frågan är stängd")
         }
     }
 }
 
-enum GameIcon {
+enum GameIcon: String {
     case duel, sofa, trophy, friends, code
 
     private var image: UIImage? {
@@ -221,9 +270,17 @@ enum GameIcon {
 
     @ViewBuilder func art(_ size: CGFloat) -> some View {
         if let image {
-            Image(uiImage: image).resizable().scaledToFit()
-                .frame(width: size, height: size)
-                .accessibilityHidden(true)
+            Group {
+                if (self == .sofa || self == .duel || self == .trophy) && size >= 50 {
+                    // Let the owl finish greeting before the two home tiles take turns.
+                    let delay = self == .trophy ? 0.15 : size < 90 ? 0.5 : self == .sofa ? 1.65 : 3.35
+                    AnimatedPiece(still: image, sheet: "motion_" + rawValue, delay: delay)
+                } else {
+                    Image(uiImage: image).resizable().scaledToFit()
+                }
+            }
+            .frame(width: size, height: size)
+            .accessibilityHidden(true)
         }
     }
 }
@@ -241,25 +298,83 @@ struct RowIndicator: View {
     }
 }
 
-/// The order of the four colors matches the guests' phones and the TV.
+/// Separate verdicts from the decorative mint and rose used by the game modes.
+extension Mark {
+    var badge: Color { Color(rgb: self == .right ? 0xDFF5AE : 0xFFD3CE) }
+    var text: Color { Color(rgb: self == .right ? 0x36551A : 0x922443) }
+    var symbol: Color { Color(rgb: self == .right ? 0x416D1E : 0xAB3052) }
+    var edge: Color { Color(rgb: self == .right ? 0xA9CD61 : 0xF5AAA9) }
+    var lip: Color { Color(rgb: self == .right ? 0x96B952 : 0xE28A8F) }
+    var gradient: LinearGradient {
+        let start = Color(rgb: self == .right ? 0xF0FBD3 : 0xFFF0EA)
+        let end = Color(rgb: self == .right ? 0xD1F197 : 0xFFC8C6)
+        return LinearGradient(colors: [start, end], startPoint: .leading, endPoint: .trailing)
+    }
+}
+
+extension View {
+    func answerPanel(_ mark: Mark?, pending: Bool = false, radius: CGFloat = Layout.buttonRadius) -> some View {
+        let shape = RoundedRectangle(cornerRadius: radius, style: .continuous)
+        return foregroundStyle(Color.ink)
+            .background {
+                if let mark {
+                    shape.fill(mark.gradient)
+                        .overlay(shape.strokeBorder(mark.edge, lineWidth: 1))
+                        .background(shape.fill(mark.lip).offset(y: 2))
+                } else {
+                    shape.fill(pending ? Color.butter : .white)
+                        .overlay(shape.strokeBorder(pending ? Color.sun : .outline, lineWidth: 1))
+                        .background(shape.fill(Color.lip).offset(y: 2))
+                }
+            }
+            .contentShape(shape)
+    }
+}
+
+/// Keep color reserved for the selected answer and feedback.
 struct AnswerKey: View {
     let index: Int
-    var mark: String? = nil
+    var mark: Mark? = nil
+    var pending = false
     var size: CGFloat = 34
 
     var body: some View {
-        let color = Color.option(index)
         ZStack {
             if let mark {
-                Circle().fill(Color.ink)
-                Image(systemName: mark).foregroundStyle(.white)
+                Circle().fill(mark.symbol)
+                Image(systemName: mark == .right ? "checkmark" : "xmark")
+                    .font(.system(size: size * 0.48, weight: .bold)).foregroundStyle(.white)
+            } else if pending {
+                Circle().fill(Color.white)
+                Circle().fill(Color.muted).frame(width: size * 0.32, height: size * 0.32)
             } else {
-                Circle().fill(color)
+                Circle().fill(Color.mist)
                 Text(["A", "B", "C", "D"][index]).foregroundStyle(Color.ink)
             }
         }
         .font(.gameLabel(size * 0.5)).frame(width: size, height: size)
-        .pop(on: mark)
+        .modifier(AnswerMotion(mark: mark))
+    }
+}
+
+/// Only move the badge. The text, input area and other choices stay fixed.
+private struct AnswerMotion: ViewModifier {
+    let mark: Mark?
+    @Environment(\.accessibilityReduceMotion) private var reduced
+
+    func body(content: Content) -> some View {
+        let wrong = mark == .wrong
+        return content.keyframeAnimator(initialValue: 0.0, trigger: mark) { view, amount in
+            let t = reduced || mark == nil ? 0 : amount
+            view.scaleEffect(1 + t * (wrong ? 0.06 : 0.22))
+                .rotationEffect(.degrees(t * (wrong ? 16 : -10)))
+                .offset(x: wrong ? -4*t : 0)
+        } keyframes: { _ in
+            CubicKeyframe(1, duration: 0.10)
+            CubicKeyframe(-0.45, duration: 0.09)
+            CubicKeyframe(0.18, duration: 0.08)
+            CubicKeyframe(0, duration: 0.08)
+        }
     }
 }
 
@@ -275,7 +390,7 @@ struct VoterPill: View {
             .lineLimit(compact ? 1 : 2).minimumScaleFactor(0.65)
             .padding(.horizontal, compact ? 7 : 9).padding(.vertical, compact ? 1 : 2)
             .foregroundStyle(mine ? Color.white : .ink)
-            .background(mine ? Color.violet : colored ? .white.opacity(0.92) : Color(rgb: 0xEEE8FF), in: Capsule())
+            .background(mine ? Color.accentPlum : colored ? .white.opacity(0.92) : Color.mist, in: Capsule())
     }
 }
 
@@ -357,18 +472,18 @@ struct Press: ButtonStyle {
     @Environment(\.accessibilityReduceMotion) private var reduced
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
-            .scaleEffect(configuration.isPressed && !reduced ? 0.982 : 1)
+            .scaleEffect(configuration.isPressed && !reduced ? 0.955 : 1)
             .opacity(configuration.isPressed ? 0.82 : 1)
-            .animation((reduced || configuration.isPressed) ? nil : .easeOut(duration: 0.12), value: configuration.isPressed)
+            .animation((reduced || configuration.isPressed) ? nil : .spring(duration: 0.26, bounce: 0.38), value: configuration.isPressed)
     }
 }
 
 struct ActionLabel: View {
     let title: String
     let icon: String
-    var color: Color = .violet
+    let color: Color
     @Environment(\.isEnabled) private var enabled
-    init(_ title: String, _ icon: String, _ color: Color = .violet) {
+    init(_ title: String, _ icon: String, _ color: Color = .ink) {
         self.title = title
         self.icon = icon
         self.color = color
@@ -380,8 +495,8 @@ struct ActionLabel: View {
         }
         .font(.primaryAction).padding(.horizontal, Space.row).padding(.vertical, Space.row)
         .frame(maxWidth: .infinity, minHeight: 56)
-        .foregroundStyle(color == .violet || color == .ink ? .white : Color.ink)
-        .panel(color, radius: Layout.buttonRadius)
+        .foregroundStyle(color == .accentPlum || color == .ink ? .white : Color.ink)
+        .panel(color, radius: 48)
         .opacity(enabled ? 1 : 0.5)
     }
 }
@@ -421,7 +536,7 @@ struct Page<Content: View>: View {
         }
         .foregroundStyle(Color.ink)
         .buttonStyle(Press())
-        .background(Color.paper.ignoresSafeArea())
+        .background(LinearGradient.gameBackground.ignoresSafeArea())
         .toolbar(.hidden, for: .navigationBar)
     }
 }
@@ -460,7 +575,7 @@ struct Owl: View {
     @State private var clip: Clip? = .wave
     @State private var frame: UIImage?
 
-    private enum Clip: String { case wave, spin }
+    private enum Clip: String { case wave, spin, peek }
     private var playing: Clip? { phase == .active && !reduced ? clip : nil }
 
     var body: some View {
@@ -477,8 +592,13 @@ struct Owl: View {
         .arrive()
         .task(id: playing) {
             guard let playing else { return }
-            await play(playing)
+            await SpriteSheet.play("owl_" + playing.rawValue, size: 320, fps: 18) { frame = $0 }
             if !Task.isCancelled { clip = nil; frame = nil }
+        }
+        .task(id: playing == nil && phase == .active && !reduced) {
+            guard phase == .active, !reduced, playing == nil else { return }
+            do { try await Task.sleep(for: .seconds(4.5)) } catch { return }
+            if clip == nil && !Task.isCancelled { clip = .peek }
         }
         .onChange(of: playing) { if playing == nil { frame = nil; clip = nil } }
         .onDisappear { frame = nil; clip = .wave }
@@ -489,34 +609,63 @@ struct Owl: View {
             .renderingMode(.original).resizable().scaledToFit()
     }
 
-    private func play(_ clip: Clip) async {
-        guard let url = Bundle.main.url(forResource: "owl_\(clip.rawValue)", withExtension: "webp"),
-              let sheet = await Self.decode(url), !Task.isCancelled else { return }
-        // Hold one sheet only during playback. Absolute deadlines keep the
-        // 36 frames on the same two-second timeline even on a busy screen.
+}
+
+private struct AnimatedPiece: View {
+    let still: UIImage
+    let sheet: String
+    let delay: Double
+    @Environment(\.scenePhase) private var phase
+    @Environment(\.accessibilityReduceMotion) private var reduced
+    @State private var frame: UIImage?
+
+    var body: some View {
+        Image(uiImage: frame ?? still).resizable().scaledToFit()
+            .task(id: phase == .active && !reduced) {
+                frame = nil
+                guard phase == .active, !reduced else { return }
+                do {
+                    try await Task.sleep(for: .seconds(delay))
+                    while !Task.isCancelled {
+                        await SpriteSheet.play(sheet, size: 192, fps: 24) { frame = $0 }
+                        if Task.isCancelled { return }
+                        frame = nil
+                        try await Task.sleep(for: .seconds(7))
+                    }
+                } catch { return }
+            }
+            .onDisappear { frame = nil }
+    }
+}
+
+@MainActor private enum SpriteSheet {
+    // Drop the decoded sheet between gestures, including when leaving the app.
+    static func play(_ resource: String, size: Int, fps: Double, show: (UIImage) -> Void) async {
+        guard let url = Bundle.main.url(forResource: resource, withExtension: "webp"),
+              let sheet = await decode(url, extent: 6 * size), !Task.isCancelled else { return }
         let start = ContinuousClock.now
         for index in 0..<36 {
-            let rect = CGRect(x: (index % 6) * 320, y: (index / 6) * 320, width: 320, height: 320)
+            let rect = CGRect(x: (index % 6) * size, y: (index / 6) * size, width: size, height: size)
             guard !Task.isCancelled, let cell = sheet.cropping(to: rect) else { return }
-            frame = UIImage(cgImage: cell)
-            let end = start.advanced(by: .seconds(Double(index + 1) / 18))
+            show(UIImage(cgImage: cell))
+            let end = start.advanced(by: .seconds(Double(index + 1) / fps))
             do { try await Task.sleep(until: end, clock: .continuous) }
             catch { return }
         }
     }
 
-    private nonisolated static func decode(_ url: URL) async -> CGImage? {
+    private nonisolated static func decode(_ url: URL, extent: Int) async -> CGImage? {
         guard let source = CGImageSourceCreateWithURL(url as CFURL, nil),
               let image = CGImageSourceCreateImageAtIndex(source, 0,
                   [kCGImageSourceShouldCacheImmediately: true] as CFDictionary),
-              image.width == 1920, image.height == 1920 else { return nil }
+              image.width == extent, image.height == extent else { return nil }
         return image
     }
 }
 
 struct Avatar: View {
     let name: String?
-    var color: Color = .sun
+    var color: Color = .lavender
     var size: CGFloat = 44
     var body: some View {
         Text(name.map { String($0.prefix(1)).uppercased() } ?? "?")
@@ -531,9 +680,10 @@ struct MarkView: View {
     let value: Mark?
     var body: some View {
         ZStack {
-            RoundedRectangle(cornerRadius: 7).fill(value == .right ? Color.sea : value == .wrong ? Color.coral : Color.mist)
+            RoundedRectangle(cornerRadius: 7).fill(value?.badge ?? Color.mist)
             if let value {
-                Image(systemName: value == .right ? "checkmark" : "xmark").font(.system(size: 12, weight: .medium))
+                Image(systemName: value == .right ? "checkmark" : "xmark")
+                    .font(.system(size: 12, weight: .bold)).foregroundStyle(value.text)
             }
         }.frame(width: 22, height: 22)
             .accessibilityLabel(value == .right ? "Rätt" : value == .wrong ? "Fel" : "Inget svar")
@@ -560,7 +710,7 @@ struct BrandTitle: View {
         if let artwork = Artwork.logo {
             Image(uiImage: artwork)
                 .resizable().scaledToFit()
-                .frame(maxWidth: size * 6.7, maxHeight: size * 1.21)
+                .frame(maxWidth: size * 6.7, maxHeight: size * 1.18)
                 .accessibilityLabel(Settings.title)
                 .accessibilityIdentifier("brand-title")
         } else {
@@ -607,12 +757,6 @@ extension View {
 
     /// Apply to small details only so controls stay under the player's finger.
     func pop<Value: Equatable>(on value: Value) -> some View { modifier(Pop(trigger: value)) }
-}
-
-extension Color {
-    static func option(_ index: Int) -> Color {
-        [Color.sun, .sea, .coral, Color(rgb: 0xC3A2FF)][index]
-    }
 }
 
 /// Shared by the lobby and full-screen display. QR input is rendered at one

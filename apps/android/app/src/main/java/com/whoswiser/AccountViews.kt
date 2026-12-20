@@ -83,7 +83,7 @@ internal fun ProviderOptions(game: Game) {
 @Composable
 internal fun RetryLogin(game: Game) {
     Title("Fortsätt inloggningen", 22, centered = true)
-    CTA("Försök igen", Sun, enabled = !game.busy) { game.completeLogin() }
+    CTA("Försök igen", enabled = !game.busy) { game.completeLogin() }
     TextButton(onClick = game::cancelLogin, enabled = !game.busy) { Text("Avbryt") }
 }
 
@@ -134,7 +134,7 @@ internal fun ProfileAccount(game: Game) {
             dismissButton = { TextButton(onClick = close) { Text("Avbryt") } },
             confirmButton = {
                 Button(enabled = !game.busy, colors = ButtonDefaults.buttonColors(
-                    containerColor = if (delete || guest) Color(0xFFA02332) else Grape
+                    containerColor = if (delete || guest) Color(0xFFA02332) else Accent
                 ), onClick = {
                     close()
                     game.leaveAccount(delete)

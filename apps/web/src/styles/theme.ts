@@ -1,20 +1,45 @@
 import { defineKeyframes, defineTokens } from "@pandacss/dev";
 
 export const colors = defineTokens.colors({
-  gold: { value: "#ffd566" },
-  cream: { value: "#fff9ef" },
-  mint: { value: "#7ae9c2" },
-  violet: { value: "#6540e8" },
-  coral: { value: "#ffab9e" },
-  lilac: { value: "#d5c2ff" },
-  mist: { value: "#efebff" },
-  butter: { value: "#ffeab3" },
-  lagoon: { value: "#abf1e1" },
-  edge: { value: "#d9cfe8" },
-  rim: { value: "#40285f33" },
-  ink: { value: "#251941" },
-  muted: { value: "#5e527d" }
+  gold: { value: "#ffda68" },
+  canvas: { value: "#fffaf5" },
+  apricot: { value: "#ffd276" },
+  pink: { value: "#ffb7cb" },
+  mint: { value: "#a2e9d1" },
+  accent: { value: "#7634a6" },
+  coral: { value: "#ffb6ad" },
+  correct: { value: "#dff5ae" },
+  incorrect: { value: "#ffd3ce" },
+  lilac: { value: "#ddc5fb" },
+  mist: { value: "#f3eaf9" },
+  butter: { value: "#fff0bd" },
+  edge: { value: "#ede1e2" },
+  rim: { value: "#29183722" },
+  ink: { value: "#291837" },
+  muted: { value: "#68556d" }
 });
+
+// Keep the centre of the rays away from body copy.
+export const rays = (origin: string, light = "#ffffff33") =>
+  `repeating-conic-gradient(from 6deg at ${origin}, ${light} 0deg 9deg, transparent 9.2deg 19.8deg, ${light} 20deg)`;
+
+// Feedback uses its own colours, separate from player names and votes.
+export const answerFeedback = {
+  right: {
+    background: "linear-gradient(90deg, #f0fbd3, #d1f197)",
+    borderColor: "#a9cd61", boxShadow: "0 max(2px, .07em) 0 #96b952",
+    "--badge": "#416d1e",
+  },
+  wrong: {
+    background: "linear-gradient(90deg, #fff0ea, #ffc8c6)",
+    borderColor: "#f5aaa9", boxShadow: "0 max(2px, .07em) 0 #e28a8f",
+    "--badge": "#ab3052",
+  },
+} as const;
+
+export const sunshine = "linear-gradient(135deg, #ffe896, #ffb958)";
+export const raised = "inset 0 0 0 max(1.5px, .055em) #ffffff73, 0 max(3px, .1em) 0 var(--relief, #df8b37)";
+export const lip = "0 max(2px, .07em) 0 #eadbe0";
 
 // Shared four-point rhythm. Keep the roles in sync with the native layouts.
 export const spacing = defineTokens.spacing({
@@ -43,8 +68,8 @@ export const space = {
 
 // Keep the same edge and corner hierarchy as the native panels, actions and fields.
 export const radius = {
-  panel: space.roomy,
-  action: space.card,
+  panel: "calc(var(--spacing-card) + var(--spacing-detail) * 1.5)",
+  action: "calc(var(--spacing-inset) + var(--spacing-detail) / 2)",
   field: space.inset,
 } as const;
 
@@ -75,26 +100,37 @@ export const golden = {
 
 // Use display type sparingly. Prompts, controls and answers share the reading face.
 export const typography = {
-  hero: { fontFamily: "var(--display)", fontWeight: "780", letterSpacing: "-.04em", lineHeight: "1.04" },
+  hero: { fontFamily: "var(--display)", fontWeight: "700", letterSpacing: "-.04em", lineHeight: "1.04" },
   topic: { fontFamily: "var(--display)", fontWeight: "700", letterSpacing: "-.015em", lineHeight: "1.15" },
   number: { fontFamily: "var(--display)", fontWeight: "700", fontVariantNumeric: "tabular-nums", lineHeight: "1" },
-  heading: { fontFamily: "var(--body)", fontWeight: "600", letterSpacing: "-.025em", lineHeight: "1.14" },
-  prompt: { fontFamily: "var(--body)", fontWeight: "550", letterSpacing: "-.015em", lineHeight: "1.2" },
+  heading: { fontFamily: "var(--body)", fontWeight: "700", letterSpacing: "-.025em", lineHeight: "1.14" },
+  prompt: { fontFamily: "var(--body)", fontWeight: "625", letterSpacing: "-.015em", lineHeight: "1.2" },
   action: { fontFamily: "var(--body)", fontWeight: "600", letterSpacing: "0", lineHeight: "1.2" },
-  answer: { fontFamily: "var(--body)", fontWeight: "450", letterSpacing: "0", lineHeight: "1.2" },
+  answer: { fontFamily: "var(--body)", fontWeight: "500", letterSpacing: "0", lineHeight: "1.2" },
   label: { fontFamily: "var(--body)", fontWeight: "500", lineHeight: "1.25" },
   body: { fontFamily: "var(--body)", fontWeight: "400", lineHeight: "1.45" },
 } as const;
 
 export const primaryAction = {
-  ...golden,
   ...typography.action,
-  borderRadius: radius.action,
+  background: "var(--colors-ink)",
+  color: "white",
+  borderRadius: "999px",
   minHeight: "48px",
 } as const;
 
 export const keyframes = defineKeyframes({
-  "tile-jump": { to: { transform: "translateY(-11%) rotate(calc(var(--tilt) + 7deg))" } },
+  "answer-hit": {
+    "0%": { transform: "scale(.86)" },
+    "30%": { transform: "scale(1.22) rotate(-10deg)" },
+    "55%": { transform: "scale(.91) rotate(4deg)" },
+    "78%": { transform: "scale(1.04)" }
+  },
+  "answer-miss": {
+    "25%": { transform: "translateX(-12%) rotate(16deg)" },
+    "50%": { transform: "translateX(6%) rotate(-7deg)" },
+    "75%": { transform: "translateX(-3%) rotate(3deg)" }
+  },
   glint: {
     "35%": {
       scale: ".58",

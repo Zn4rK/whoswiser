@@ -43,7 +43,7 @@ struct ExternalBoard: View {
                 if reconnecting {
                     ReconnectingLabel()
                 } else {
-                    Text("SOFFQUIZ").tracking(4).font(.gameLabel(24)).foregroundStyle(Color.violet)
+                    Text("SOFFQUIZ").tracking(4).font(.gameLabel(24)).foregroundStyle(Color.accentPlum)
                 }
                 VStack(spacing: 18) {
                     HStack(spacing: Space.row) {
@@ -58,7 +58,7 @@ struct ExternalBoard: View {
                         VStack(spacing: 8) {
                             HStack(spacing: 12) {
                                 CategoryIcon(category: voting.leaders.first?.category, size: 40)
-                                Text(voting.summary).font(.heading(26)).foregroundStyle(Color.violet)
+                                Text(voting.summary).font(.heading(26)).foregroundStyle(Color.accentPlum)
                                     .lineLimit(2).minimumScaleFactor(0.64)
                             }
                             Text("\(room.questionCount) · \(voting.voters) har röstat").font(.gameLabel(24))
@@ -83,12 +83,12 @@ struct ExternalBoard: View {
                     Text(verbatim: Settings.origin.appending(path: "play").formatted(.url.scheme(.never).port(.always)))
                         .font(.heading(25)).lineLimit(1).minimumScaleFactor(0.64)
                     Text(verbatim: room.code).tracking(7).font(.scoreNumber(54))
-                        .foregroundStyle(Color.sun).accessibilityIdentifier("airplay-code")
+                        .foregroundStyle(Color.ink).accessibilityIdentifier("airplay-code")
                 }
             }
-            .foregroundStyle(Color.white)
+            .foregroundStyle(Color.ink)
             .padding(.horizontal, 30)
-            .frame(width: 488, height: 648).panel(.violet, radius: 40)
+            .frame(width: 488, height: 648).feature(radius: 40)
         }
     }
 
@@ -104,10 +104,10 @@ struct ExternalBoard: View {
             } else {
                 HStack(spacing: Space.item) {
                     GameIcon.trophy.art(54)
-                    Text("SLUTRESULTAT").tracking(3).font(.gameLabel(24)).foregroundStyle(Color.violet)
+                    Text("SLUTRESULTAT").tracking(3).font(.gameLabel(24)).foregroundStyle(Color.accentPlum)
                 }
             }
-            Text(verbatim: winner).font(.welcomeHeadline(56)).lineLimit(1).minimumScaleFactor(0.62)
+            Text(verbatim: winner).font(.heading(56)).marker().lineLimit(1).minimumScaleFactor(0.62)
             let count = room.players.count
             if count > 0 {
                 TVPages(count: (count + 4) / 5) { page in
@@ -117,7 +117,7 @@ struct ExternalBoard: View {
                             let rank = (room.players.firstIndex { $0.score == player.score } ?? i) + 1
                             HStack(spacing: 20) {
                                 Text("\(rank)").font(.scoreNumber(27)).foregroundStyle(.white)
-                                    .frame(width: 44, height: 44).background(Color.violet, in: Circle())
+                                    .frame(width: 44, height: 44).background(Color.accentPlum, in: Circle())
                                 Text(verbatim: player.name).font(.gameLabel(30)).lineLimit(1).minimumScaleFactor(0.65)
                                 Spacer()
                                 Text("\(player.score) / \(room.total)").font(.scoreNumber(30))
@@ -133,7 +133,7 @@ struct ExternalBoard: View {
             }
         }
         .frame(width: 820)
-        .padding(32).panel(radius: 40)
+        .padding(32).feature()
     }
 }
 
@@ -165,7 +165,7 @@ private struct ExternalQuestion: View {
                 }
                 .padding(.horizontal, 32).padding(.vertical, 22)
                 .frame(height: 260)
-                .questionPaper(question.category, motion: motion, corner: 42)
+                .questionPanel(motion, radius: 42)
                 ForEach(0..<2, id: \.self) { row in
                     HStack(spacing: 16) {
                         ForEach(0..<2, id: \.self) { col in
@@ -190,7 +190,7 @@ private struct ExternalQuestion: View {
         let correct = room.phase == .reveal && room.correctChoice == index
         let names = room.names(for: index)
         return HStack(spacing: 18) {
-            AnswerKey(index: index, mark: correct ? "checkmark" : nil, size: 60)
+            AnswerKey(index: index, mark: correct ? .right : nil, size: 60)
             VStack(alignment: .leading, spacing: 5) {
                 Text(question.options[index]).font(.answerText(34)).multilineTextAlignment(.leading)
                     .lineLimit(3).minimumScaleFactor(0.42)
@@ -201,7 +201,7 @@ private struct ExternalQuestion: View {
             }
             .frame(width: 442, height: 102, alignment: .leading)
         }
-        .frame(width: 568, height: 124).panel(correct ? .sea : .white, radius: 32)
+        .frame(width: 568, height: 124).answerPanel(correct ? .right : nil, radius: 32)
         .accessibilityElement(children: .contain)
         .accessibilityIdentifier("airplay-option-\(index)")
     }
@@ -220,7 +220,7 @@ private struct ExternalQuestion: View {
                         if let level = room.details?.level { Text(level) }
                         Text("\(room.numberCorrect) av \(room.players.count) rätt")
                     }
-                    .font(.gameLabel(23)).foregroundStyle(Color.violet).fixedSize()
+                    .font(.gameLabel(23)).foregroundStyle(Color.accentPlum).fixedSize()
                 }
                 .padding(.horizontal, 20).frame(width: 748, height: 92).panel()
                 if missed.isEmpty {
@@ -236,7 +236,7 @@ private struct ExternalQuestion: View {
         } else {
             HStack {
                 Label("\(room.answered) av \(room.players.count) har svarat", systemImage: "person.2.fill")
-                    .font(.gameLabel(30)).foregroundStyle(Color.violet).pop(on: room.answered)
+                    .font(.gameLabel(30)).foregroundStyle(Color.accentPlum).pop(on: room.answered)
                 Spacer(minLength: 0)
                 scores(width: 740)
             }
@@ -251,7 +251,7 @@ private struct ExternalQuestion: View {
 private struct ReconnectingLabel: View {
     var body: some View {
         Label("Återansluter …", systemImage: "wifi.exclamationmark")
-            .font(.gameLabel(25)).foregroundStyle(Color.violet)
+            .font(.gameLabel(25)).foregroundStyle(Color.accentPlum)
             .accessibilityIdentifier("airplay-reconnecting")
     }
 }
@@ -271,7 +271,7 @@ private struct NamePages: View {
         switch style {
         case .correct: return .white
         case .answer: return .mist
-        case .roster: return [Color.sea, .sun, Color(rgb: 0xD4C1FF), .coral][index % 4]
+        case .roster: return .mist
         }
     }
 

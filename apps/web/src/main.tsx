@@ -1,7 +1,7 @@
 import { createRoot } from "react-dom/client";
 import { APP_NAME, SITE_ORIGIN } from "@whoswiser/shared";
 import { duelInvite, isRulesPage, roomPath } from "./site";
-import { installFonts } from "./ui/fonts";
+import "@fontsource-variable/familjen-grotesk/wght.css";
 import { Landing } from "./landing";
 import "../styled-system/styles.css";
 
@@ -16,7 +16,6 @@ async function boot() {
   const fragment = deleting ? location.hash.slice(1) : "";
   if (deleting && (location.hash || location.search)) history.replaceState(null, "", "/account/delete");
   if (rules && (path !== "/regler" || location.search)) history.replaceState(null, "", "/regler" + location.hash);
-  installFonts();
   const root = document.getElementById("app")!;
   const renderer = createRoot(root);
   if (deleting || rules) {

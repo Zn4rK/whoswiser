@@ -74,10 +74,15 @@ async function checkType(page) {
   assert.equal(topic.weight, 600);
   assert.equal(prompt.family, "Familjen Grotesk Variable");
   assert.equal(answer.family, prompt.family);
-  assert.equal(prompt.weight, 550);
-  assert.equal(answer.weight, 450);
+  assert.equal(prompt.weight, 625);
+  assert.equal(answer.weight, 500);
   assert.ok(answer.size < prompt.size && topic.size < prompt.size, "The question should be the main text");
+  assert.equal(timer.family, prompt.family);
   assert.equal(timer.numbers, "tabular-nums");
+  const markers = await page.locator(".sofa-option b").evaluateAll(nodes =>
+    nodes.map(node => getComputedStyle(node).backgroundColor));
+  assert.equal(markers.length, 4);
+  assert.equal(new Set(markers).size, 1, "Unanswered choices should have equal visual weight");
 }
 
 async function checkHeading(page) {
@@ -573,7 +578,14 @@ async function play(browser, client) {
   await canvas.waitFor({ state: "visible", timeout: 8000 });
   await canvas.waitFor({ state: "hidden", timeout: 4000 });
   assert.deepEqual(await owl.boundingBox(), bounds, "Both owl gestures keep the landing layout stable");
+  await tv.locator(".mode-list").scrollIntoViewIfNeeded();
+  const moving = tv.locator(".mode-list .piece canvas");
+  assert.equal(await moving.count(), 3);
+  await Promise.all((await moving.all()).map(el => el.waitFor({ state: "visible", timeout: 12500 })));
+  // An idle piece should use the crisp still, not a low-resolution canvas frame.
+  await moving.last().waitFor({ state: "hidden", timeout: 3500 });
   await tv.emulateMedia({ reducedMotion: "reduce" });
+  await tv.locator(".piece.playing").first().waitFor({ state: "detached" });
   await tv.getByText("Utforska kategorierna").click();
   const counts = await tv.locator(".topics li span").allTextContents();
   assert.equal(counts.length, 24);
