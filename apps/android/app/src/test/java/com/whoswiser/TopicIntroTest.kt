@@ -50,6 +50,15 @@ class TopicIntroTest {
         assertFalse(Screen.Home.canPlan("Musik"))
     }
 
+    @Test fun profileCanStartOnlyAnExplicitCategoryFromTheCurrentRecord() {
+        val topic = Category("Musik", 0, 0, 1, 0f, 0.0, null)
+        val scopes = Scopes(Tally(0, 0), Tally(0, 0))
+        val page = Screen.PlayerProfile(Profile("Alex", 0, 0, listOf(topic), scopes, null, null))
+        assertTrue(page.canPlan("Musik"))
+        assertFalse(page.canPlan(null))
+        assertFalse(page.canPlan("Historia"))
+    }
+
     @Test fun wordsRiseThenHoldUntilTheSharedSettle() {
         assertEquals(0f, at(0).word(0))
         assertTrue(at(30).word(0) > at(30).word(1))

@@ -326,30 +326,29 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question, turn: RoomT
         }
     }
     val revealed = room.phase == "reveal"
-    val besideVerdict = revealed && room.playing && !compactWidth()
+    // Keep the full label and forward action on their own rows when either would wrap.
+    val besideVerdict = revealed && room.playing &&
+        LocalConfiguration.current.screenWidthDp >= 380 * LocalDensity.current.fontScale.coerceAtLeast(1f)
     val advance: @Composable () -> Unit = {
         CTA(room.advanceLabel(game.advancing), enabled = !game.busy) { game.advance(room) }
     }
     if (room.playing) {
-        val status = when {
-            verdict == true -> "Rätt! +1 poäng"
-            verdict == false -> "Fel svar"
-            room.choice != null -> "Svar låst"
-            room.phase == "reveal" || turn.seconds == 0L -> "Tiden är ute"
-            selected != null -> if (game.busy) "Skickar …" else "Svaret är inte bekräftat"
-            else -> "Tryck på ditt svar"
-        }
-        val color = when (verdict) { true -> CorrectTint; false -> ErrorTint; null -> Mist }
-        if (besideVerdict) {
-            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-                Tag(status, verdictText(color), color)
-                Box(Modifier.weight(1f)) { advance() }
+        // Keep the same reaction mounted when the public reveal follows a private answer.
+        Row(turn.reveal(), verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(Space.item)) {
+            if (verdict != null) PersonalVerdict(verdict, showPoint = true)
+            else {
+                val status = when {
+                    room.choice != null -> "Svar låst"
+                    revealed || turn.seconds == 0L -> "Tiden är ute"
+                    selected != null -> if (game.busy) "Skickar …" else "Svaret är inte bekräftat"
+                    else -> "Tryck på ditt svar"
+                }
+                if (besideVerdict) Tag(status, Ink, Mist)
+                else Copy(status, Muted, centered = true, size = 16,
+                    modifier = Modifier.fillMaxWidth().padding(vertical = Space.tight))
             }
-        } else Box(turn.reveal()) {
-            if (verdict == null) Copy(status, Muted, centered = true, size = 16,
-                modifier = Modifier.fillMaxWidth().padding(vertical = Space.tight))
-            else Tag(status, verdictText(color), color)
+            if (besideVerdict) Box(Modifier.weight(1f)) { advance() }
         }
         if (page.pendingChoice != null && room.canAnswer && !game.busy && turn.canAnswer)
             CTA("Skicka samma svar igen") { game.answerRoom(room, page.pendingChoice) }

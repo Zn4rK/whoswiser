@@ -65,6 +65,7 @@ sealed interface Screen {
 }
 
 internal fun Screen.canPlan(category: String?) = this is Screen.Browse ||
+    (this is Screen.PlayerProfile && profile.categories.any { it.category == category }) ||
     (this is Screen.Result && result.category == category)
 
 class Game(app: Application) : AndroidViewModel(app) {

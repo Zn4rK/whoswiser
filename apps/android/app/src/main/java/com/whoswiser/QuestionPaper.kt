@@ -50,10 +50,10 @@ internal fun Modifier.featurePanel(
         intro != null -> Offset(size.width * .88f, size.height)
         else -> Offset(size.width * artCenter, size.height / 2f)
     }
-    val beams = rays(size, source)
-    val fade = when { color == Lavender -> .08f; leadingArt -> .55f; color == Butter -> .45f; else -> .18f }
-    val gleam = Brush.linearGradient(listOf(Color.Transparent, Color.White.copy(alpha = if (color == Lavender) .12f else .2f)),
-        start = Offset(size.width * fade, source.y), end = source)
+    // Only the golden headline and podium use rays. Keep the question paper quiet.
+    val beams = if (color == Apricot) rays(size, source) else null
+    val gleam = Brush.radialGradient(listOf(Color.White.copy(alpha = .24f), Color.White.copy(alpha = 0f)),
+        center = source, radius = size.maxDimension * .73f)
     val (light, deep, relief) = when (color) {
         Lavender -> Triple(Color(0xFFF1E3FF), Color(0xFFD5B3FB), Color(0xFFAD83D6))
         Butter -> Triple(Color(0xFFFFF8E1), Color(0xFFFFEBB4), Color(0xFFEACD85))
@@ -70,7 +70,8 @@ internal fun Modifier.featurePanel(
         translate(top = lip) { drawPath(panel, relief, alpha = visible) }
         drawPath(panel, face, alpha = visible)
         clipPath(panel) {
-            drawPath(beams, gleam, alpha = visible)
+            if (beams != null) drawPath(beams, gleam, alpha = visible)
+            else if (color != Butter) drawPath(panel, gleam, alpha = visible)
             drawPath(panel, Color.White, alpha = .45f * visible, style = highlight)
         }
     }

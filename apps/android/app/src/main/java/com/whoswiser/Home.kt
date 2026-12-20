@@ -18,6 +18,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.*
 import androidx.compose.ui.unit.Dp
 import kotlinx.coroutines.launch
@@ -136,28 +137,22 @@ fun Home(game: Game, scroll: ScrollState) {
     val scope = rememberCoroutineScope()
     Column(Modifier.widthIn(max = 540.dp).fillMaxSize()) {
         BoxWithConstraints(Modifier.weight(1f).fillMaxWidth()) {
-            // Reserve enough height for the wordmark, player and gaps. Grow with larger text
-            // and let this area scroll rather than clipping the third action on short phones.
             val short = maxHeight < 600.dp
             val gap = if (short) Space.item else Space.section
             val top = if (short) Space.item else Space.screen
             val brand = if (short) 190.dp else 222.dp
             val reserved = top * 2 + gap * 4 + brand * (177f / 1010f) + 48.dp
-            val height = ((maxHeight - reserved) / 3).coerceIn(124.dp, 174.dp)
+            // Signed-in players should see the start of their turn list without waiting for it to load.
+            val duels = if (game.guest) 0.dp else 128.dp
+            val room = (maxHeight - reserved - duels).coerceIn(348.dp, 498.dp)
             Column(
                 Modifier.fillMaxWidth().verticalScroll(scroll).padding(horizontal = Space.screen, vertical = top),
                 verticalArrangement = Arrangement.spacedBy(gap),
             ) {
                 Wordmark(Modifier.width(brand).align(Alignment.CenterHorizontally))
                 PlayerHeader(game)
-                ModeCard("Mot alla", "10 frågor", "Spela", Apricot, height, action = game::browse)
-                ModeCard("Soffquiz", "Spela på tv", if (game.pendingHome == HomeAction.Sofa) "Öppnar …" else "Skapa rum",
-                    Pink, height, R.drawable.sofa, delay = 40) { game.sofa() }
-                ModeCard("Ny duell", "Utmana en vän", when {
-                    game.guest -> "Logga in"
-                    game.pendingHome == HomeAction.Duel -> "Skapar …"
-                    else -> "Utmana"
-                }, Mint, height, R.drawable.duel, locked = game.guest, delay = 65, action = game::create)
+                MainMode(room * .46f, game::browse)
+                MultiplayerModes(game, room * .54f, gap)
                 if (!game.guest) ActiveDuels(game)
             }
         }
@@ -189,38 +184,100 @@ private fun PlayerHeader(game: Game) {
 }
 
 @Composable
-private fun ModeCard(
-    title: String, detail: String, button: String, color: Color, height: Dp,
-    art: Int? = null, locked: Boolean = false, delay: Int = 0, action: () -> Unit,
-) {
-    val scale = LocalDensity.current.fontScale
-    val center = if (scale > 1.15f) .81f else .76f
-    BoxWithConstraints(
-        Modifier.fillMaxWidth().arrive(delay).tilePress(action).featurePanel(color, artCenter = center)
-            .heightIn(min = height),
-        contentAlignment = Alignment.CenterStart,
-    ) {
-        val compact = maxWidth < 320.dp || height < 145.dp
+private fun MainMode(height: Dp, play: () -> Unit) {
+    val fontScale = LocalDensity.current.fontScale
+    val center = if (fontScale > 1.15f) .81f else .75f
+    BoxWithConstraints(Modifier.fillMaxWidth().arrive().tilePress(play)
+        .featurePanel(Apricot, artCenter = center).heightIn(min = height),
+        contentAlignment = Alignment.CenterStart) {
+        val compact = maxWidth < 326.dp || height < 175.dp
         val inset = if (compact) Space.group else Space.panel
         val area = maxWidth * (1f - center) * 2f
-        val side = if (art == null) minOf(area, height - 3.dp)
-            else minOf(area * .82f, height * .85f)
-        val position = Modifier.align(Alignment.CenterEnd).offset(x = (side - area) / 2)
-        val vertical = if (compact) Space.tight else Space.item
-        Column(Modifier.padding(start = inset, end = (area + side) / 2, top = vertical, bottom = vertical)) {
-            Title(title, if (compact) 27 else 30, style = QuizType.welcome)
-            Copy(detail, Ink, size = 16, modifier = Modifier.padding(top = Space.micro))
-            Spacer(Modifier.height(if (compact) Space.tight else Space.group))
-            Row(Modifier.background(Ink, CircleShape).heightIn(min = 42.dp)
-                .padding(horizontal = if (compact) Space.item else Space.group, vertical = Space.tight),
+        val side = minOf(area, height, maxWidth * .47f)
+        Column(Modifier.padding(start = inset, end = (area + side) / 2, top = inset, bottom = inset)) {
+            Title("Mot alla", if (compact) 30 else 36, style = QuizType.welcome)
+            Copy("10 frågor", Ink, size = 17, modifier = Modifier.padding(top = Space.micro))
+            Spacer(Modifier.height(if (compact) Space.item else Space.panel))
+            Row(Modifier.background(Ink, CircleShape).heightIn(min = 46.dp)
+                .padding(horizontal = Space.group, vertical = Space.tight),
                 horizontalArrangement = Arrangement.spacedBy(Space.tight), verticalAlignment = Alignment.CenterVertically) {
-                Title(button, 16, Color.White, style = QuizType.action, modifier = Modifier.weight(1f, fill = false))
-                if (locked) Icon(Icons.Rounded.Lock, null, modifier = Modifier.size(17.dp), tint = Color.White)
-                else HomeIcon(HomeSymbol.Arrow, 18, Color.White)
+                Title("Spela", 18, Color.White, style = QuizType.action, modifier = Modifier.weight(1f, fill = false))
+                HomeIcon(HomeSymbol.Arrow, 19, Color.White)
             }
         }
-        if (art == null) Owl(side, position, interactive = true)
-        else GameArt(art, side.value.toInt(), position)
+        Owl(side, Modifier.align(Alignment.CenterEnd).offset(x = (side - area) / 2), interactive = true)
+    }
+}
+
+@Composable
+private fun MultiplayerModes(game: Game, height: Dp, gap: Dp) {
+    BoxWithConstraints(Modifier.fillMaxWidth()) {
+        // Keep both actions legible when the player increases the system text size.
+        val stack = (maxWidth - gap) / 2 < 132.dp * LocalDensity.current.fontScale.coerceAtLeast(1f)
+        val side = minOf(height - 86.dp, (maxWidth - gap) / 2 - Space.group)
+        val sofaLabel = if (game.pendingHome == HomeAction.Sofa) "Öppnar …" else "Skapa rum"
+        val duelLabel = when {
+            game.guest -> "Logga in"
+            game.pendingHome == HomeAction.Duel -> "Skapar …"
+            else -> "Utmana"
+        }
+        @Composable fun sofa(modifier: Modifier) {
+            MultiplayerMode(modifier, "Soffquiz", sofaLabel, Pink, R.drawable.sofa, R.drawable.scene_sofa,
+                height, side, stack, false, 40) { game.sofa() }
+        }
+        @Composable fun duel(modifier: Modifier) {
+            MultiplayerMode(modifier, "Ny duell", duelLabel, Mint, R.drawable.duel, R.drawable.scene_duel,
+                height, side, stack, game.guest, 70, game::create)
+        }
+        if (stack) Column(verticalArrangement = Arrangement.spacedBy(gap)) {
+            sofa(Modifier.fillMaxWidth())
+            duel(Modifier.fillMaxWidth())
+        } else Row(horizontalArrangement = Arrangement.spacedBy(gap), modifier = Modifier.height(IntrinsicSize.Min)) {
+            sofa(Modifier.weight(1f).fillMaxHeight())
+            duel(Modifier.weight(1f).fillMaxHeight())
+        }
+    }
+}
+
+@Composable
+private fun MultiplayerMode(
+    modifier: Modifier, title: String, action: String, color: Color, art: Int, scene: Int,
+    height: Dp, side: Dp, horizontal: Boolean, locked: Boolean, delay: Int, open: () -> Unit,
+) {
+    val face = modifier.arrive(delay).tilePress(open).featurePanel(color, artCenter = if (horizontal) .8f else .5f)
+    val compact = compactWidth()
+    val inset = if (compact) Space.item else Space.group
+    @Composable fun illustration(side: Dp) {
+        Box(Modifier.size(side), contentAlignment = Alignment.Center) {
+            Image(painterResource(scene), null, Modifier.fillMaxSize())
+            val sofa = art == R.drawable.sofa
+            GameArt(art, (side * (if (sofa) .76f else .82f)).value.toInt(),
+                Modifier.offset(y = side * (if (sofa) .07f else -.02f)))
+        }
+    }
+    @Composable fun caption(modifier: Modifier) {
+        Column(modifier, verticalArrangement = Arrangement.spacedBy(Space.micro)) {
+            Title(title, if (compact) 23 else 26, style = QuizType.welcome)
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(Space.micro)) {
+                Title(action, 16, style = QuizType.label, modifier = Modifier.weight(1f))
+                if (locked) Icon(Icons.Rounded.Lock, null, modifier = Modifier.size(16.dp), tint = Ink)
+                else HomeIcon(HomeSymbol.Arrow, 18)
+            }
+        }
+    }
+    if (horizontal) {
+        Row(face.padding(start = Space.group, end = Space.tight, top = Space.tight, bottom = Space.tight),
+            verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
+            caption(Modifier.weight(1f))
+            illustration(88.dp)
+        }
+    } else {
+        Column(face.heightIn(min = height).padding(top = Space.tight, bottom = inset),
+            horizontalAlignment = Alignment.CenterHorizontally) {
+            Box(Modifier.weight(1f), contentAlignment = Alignment.Center) { illustration(side) }
+            caption(Modifier.padding(horizontal = inset))
+        }
     }
 }
 
@@ -265,11 +322,9 @@ private fun ActiveDuels(game: Game) {
         if (turns > 0) Tag("Din tur · $turns", Ink, Mint)
     }
     if (game.duels.isEmpty()) {
-        Tile(padding = Space.group) {
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-                GameArt(R.drawable.code, 36)
-                Copy("Bjud in en vän eller ange en duellkod så visas er match här.", size = 15)
-            }
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
+            GameArt(R.drawable.code, 32)
+            Copy("Här ser du dina matcher när du utmanat en vän.", size = 15)
         }
     }
     game.duels.sortedBy { when (it.action) { "done" -> 2; "wait" -> 1; else -> 0 } }.forEach { duel ->

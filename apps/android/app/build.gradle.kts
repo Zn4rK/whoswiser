@@ -33,8 +33,8 @@ android {
         applicationId = "com.whoswiser"
         minSdk = 26
         targetSdk = 35
-        versionCode = 25
-        versionName = "0.7.1"
+        versionCode = 26
+        versionName = "0.7.2"
         buildConfigField("String", "ORIGIN", "\"$origin\"")
         buildConfigField("String", "CAST_ID", "\"$castId\"")
     }

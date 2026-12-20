@@ -1,16 +1,25 @@
 package com.whoswiser
 
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.KeyboardArrowDown
+import androidx.compose.material.icons.rounded.KeyboardArrowUp
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.PathEffect
+import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.ExperimentalTextApi
 import androidx.compose.ui.text.font.*
 import androidx.compose.ui.text.style.TextAlign
@@ -87,25 +96,64 @@ internal fun RetryLogin(game: Game) {
     TextButton(onClick = game::cancelLogin, enabled = !game.busy) { Text("Avbryt") }
 }
 
+/** Both the invitation and the player's record use the same perforated ticket. */
+@Composable
+internal fun PlayerTicket(
+    label: String, art: Int, identity: @Composable ColumnScope.() -> Unit,
+    stub: @Composable () -> Unit,
+) {
+    val artSize = if (compactWidth()) 64 else 84
+    Column(Modifier.fillMaxWidth().featurePanel(Lavender, trailingArt = artSize.dp)
+        .padding(horizontal = Space.group, vertical = Space.item),
+        verticalArrangement = Arrangement.spacedBy(Space.item)) {
+        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(Space.item),
+            verticalAlignment = Alignment.CenterVertically) {
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
+                Title(label, 15, style = QuizType.label)
+                identity()
+            }
+            GameArt(art, artSize)
+        }
+        Canvas(Modifier.fillMaxWidth().height(2.dp)) {
+            drawLine(Ink.copy(alpha = .24f), Offset(1.dp.toPx(), center.y),
+                Offset(size.width - 1.dp.toPx(), center.y), strokeWidth = 1.5.dp.toPx(),
+                cap = StrokeCap.Round, pathEffect = PathEffect.dashPathEffect(floatArrayOf(4.dp.toPx(), 5.dp.toPx())))
+        }
+        stub()
+    }
+}
+
 @Composable
 internal fun ProfileAccount(game: Game) {
     val guest = game.guest
     var confirm by rememberSaveable { mutableStateOf<String?>(null) }
-    LaunchedEffect(game.origin, guest) {
-        if (guest) game.loadProviders()
+    var expanded by rememberSaveable(guest) { mutableStateOf(false) }
+    val open = expanded || game.retryLogin
+    LaunchedEffect(game.origin, guest, open) {
+        if (guest && open) game.loadProviders()
     }
-    Tile {
-        Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(Space.item)) {
+    Tile(padding = Space.tight, horizontalPadding = Space.group, radius = ShapeSize.action) {
+        Row(Modifier.fillMaxWidth().tilePress({ expanded = !open }, enabled = !game.retryLogin)
+            .semantics { stateDescription = if (open) "Öppen" else "Stängd" },
+            verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
+            HomeIcon(HomeSymbol.Profile, 22, Accent)
+            Title(if (guest) "Konto och inloggning" else "Kontoinställningar", 17,
+                modifier = Modifier.weight(1f), style = QuizType.action)
+            Icon(if (open) Icons.Rounded.KeyboardArrowUp else Icons.Rounded.KeyboardArrowDown, null, tint = Ink)
+        }
+        if (open) Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(Space.item)) {
             when {
                 game.retryLogin -> RetryLogin(game)
                 guest -> {
-                    Title(if (game.providers?.available == true) "Spara din profil" else "Gästprofil", 22)
-                    Copy("Logga in för att spela dueller och spara dina resultat.")
+                    Copy("Logga in för att spela dueller, chatta och behålla dina resultat när du byter mobil.")
                     ProviderOptions(game)
                 }
                 else -> {
-                    Title("Ditt konto", 22)
-                    Copy(if (game.provider == "apple") "Inloggad med Apple" else "Inloggad med Google")
+                    Copy(when (game.provider) {
+                        "apple" -> "Inloggad med Apple"
+                        "google" -> "Inloggad med Google"
+                        else -> "Inloggad"
+                    })
                 }
             }
             if (!game.retryLogin) {
@@ -117,6 +165,7 @@ internal fun ProfileAccount(game: Game) {
                     }
                 }
             }
+            ServerSettings(game)
         }
     }
     if (confirm != null) {
@@ -153,7 +202,7 @@ internal fun DuelSignIn(game: Game, destination: AfterLogin) {
         else -> "Duell"
     }, game::home)
     FeatureRow(if (friends) Lavender else Mint, {
-        GameArt(if (friends) R.drawable.friends else R.drawable.duel, it)
+        GameArt(R.drawable.duel, it)
     }) {
         Title(when {
             friends -> "Samla dina vänner"

@@ -18,6 +18,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import java.text.DateFormat
@@ -270,39 +272,65 @@ fun Results(game: Game, result: PoolResult) {
 }
 
 @Composable
+private fun RowScope.RegionScore(label: String, tally: Tally) {
+    Column(Modifier.weight(1f).clearAndSetSemantics {
+        contentDescription = if (tally.answered == 0) "$label, inga svar än" else "$label, ${tally.correct} av ${tally.answered} rätt"
+    }, horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.spacedBy(Space.micro)) {
+        Title(label, 15, centered = true, style = QuizType.label)
+        FitText(if (tally.answered == 0) "–" else "${tally.correct} / ${tally.answered}",
+            Modifier.fillMaxWidth().height(32.dp), 23,
+            style = QuizType.number)
+    }
+}
+
+@Composable
 fun Profile(game: Game, profile: Profile) {
     Header("Din profil", game::home)
-    FeatureRow(Lavender, { Avatar(profile.name, Color.White, it) }, leadingAvatar = true) {
-        Title(profile.name, 26)
-        Copy("${profile.correct} rätt på ${profile.answered} frågor", Ink)
-        profile.strongest?.let { Copy("Starkast i $it", Ink, size = 15) }
-        profile.weakest?.let { Copy("Öva gärna på $it", Ink, size = 15) }
-    }
-    ProfileAccount(game)
-    ServerSettings(game)
-    if (profile.answered > 0) Tile {
-        listOf("Sverige och Norden" to profile.scopes.local, "Övriga världen" to profile.scopes.global).forEach { (name, tally) ->
-            Title(name, 18)
-            Copy("${tally.correct} rätt av ${tally.answered}", size = 14)
-            Bar(tally.correct.toFloat() / tally.answered.coerceAtLeast(1), Accent)
+    PlayerTicket(if (game.guest) "Gäst" else "Spelare", R.drawable.trophy, identity = {
+        Title(profile.name, if (compactWidth()) 24 else 28)
+        if (profile.answered > 0) Title("${profile.correct} av ${profile.answered} rätt", 16, style = QuizType.label)
+    }) {
+        if (profile.answered == 0) {
+            Copy("Spela din första omgång så ser du vilka ämnen du är bäst på.", Ink,
+                size = 15, modifier = Modifier.padding(bottom = Space.micro))
+        } else {
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                RegionScore("Norden", profile.scopes.local)
+                VerticalDivider(Modifier.height(36.dp), color = Ink.copy(alpha = .16f))
+                RegionScore("Övriga världen", profile.scopes.global)
+            }
         }
     }
-    Title("Dina kategorier", 22, modifier = Modifier.fillMaxWidth())
-    if (profile.answered == 0) Copy("Spela din första omgång för att se din nivå i varje ämne.")
+    profile.strongest?.let {
+        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(Space.item)) {
+            TopicIcon(it, 32)
+            Title("Starkast i $it", 18, style = QuizType.action)
+        }
+    }
+    ProfileAccount(game)
+    Title("Din nivå per ämne", 22, modifier = Modifier.fillMaxWidth())
+    profile.weakest?.takeIf { it != profile.strongest }?.let {
+        CTA("Öva på $it", enabled = !game.busy) { game.plan(it) }
+    }
     profile.categories.forEach { row ->
-        Tile(padding = Space.group) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                TopicIcon(row.category)
-                Spacer(Modifier.width(Space.item))
-                Title(row.category, modifier = Modifier.weight(1f), style = QuizType.category)
-                if (row.answered > 0 && !compactWidth()) Tag("Nivå ${row.level}")
-            }
-            if (row.answered == 0) Copy("Inte spelad ännu", size = 14)
-            else {
-                if (compactWidth()) Title("Nivå ${row.level}", 15, Accent, style = QuizType.action)
-                Bar(row.skill)
-                Copy("${row.correct} av ${row.answered} rätt · ${seconds(row.avgMs)} i snitt", size = 14)
-                row.percentile?.let { Copy("Bättre än ${it.roundToInt()} % av spelarna", Good, size = 14) }
+        Tile(action = { game.plan(row.category) }, enabled = !game.busy, radius = ShapeSize.action,
+            padding = Space.group) {
+            Row(verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(if (compactWidth()) Space.tight else Space.item)) {
+                TopicIcon(row.category, if (compactWidth()) 30 else 36)
+                Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
+                    Title(row.category, 18)
+                    if (row.answered == 0) Copy("Nytt för dig", size = 15)
+                    else {
+                        Copy("${row.correct} av ${row.answered} rätt · ${seconds(row.avgMs)} i snitt", size = 15)
+                        Title("Nivå ${row.level} av 10", 15, Accent, style = QuizType.action)
+                        Bar(row.skill)
+                        row.percentile?.let { Copy("Bättre än ${it.roundToInt()} % av spelarna", size = 14) }
+                    }
+                }
+                Icon(Icons.AutoMirrored.Rounded.ArrowForward, "Spela", modifier = Modifier.size(20.dp), tint = Ink)
             }
         }
     }

@@ -88,7 +88,9 @@ fun Context.share(text: String) {
 @Composable
 private fun Quiz(game: Game) {
     val page = game.screen
-    val pick = game.pendingPick?.takeIf { page is Screen.Browse || page is Screen.Match || page is Screen.Result }
+    val pick = game.pendingPick?.takeIf {
+        page is Screen.Browse || page is Screen.PlayerProfile || page is Screen.Match || page is Screen.Result
+    }
     val owner = LocalLifecycleOwner.current
     val focus = LocalFocusManager.current
     val route = when (page) {

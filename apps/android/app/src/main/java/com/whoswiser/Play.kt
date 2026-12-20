@@ -1,9 +1,14 @@
 package com.whoswiser
 
+import android.animation.ValueAnimator
 import android.os.Build
 import android.os.SystemClock
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.LinearEasing
+import androidx.compose.animation.core.tween
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -15,9 +20,14 @@ import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.liveRegion
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.delay
+import kotlin.math.PI
+import kotlin.math.sin
 
 @Composable
 fun Play(game: Game, page: Screen.Play) {
@@ -40,11 +50,8 @@ fun Play(game: Game, page: Screen.Play) {
     }
     QuestionHeader(q.index + 1, q.total, game::back, "Stäng frågan") {
         when {
-            answer != null -> Verdict(when {
-                answer.correct -> "Rätt!"
-                answer.timedOut -> "Tiden är ute"
-                else -> "Fel svar"
-            }, when { answer.correct -> CorrectTint; answer.timedOut -> Butter; else -> ErrorTint })
+            answer?.timedOut == true -> Verdict("Tiden är ute", Butter)
+            answer != null -> PersonalVerdict(answer.correct)
             page.locked -> Verdict(if (game.busy) "Skickar …" else "Paus", Sun)
             else -> Box(Modifier.graphicsLayer { alpha = intro.value.reveal() }) {
                 Countdown(q.timeLimitMs) { q.timeLimitMs - elapsed.coerceAtLeast(0) }
@@ -122,6 +129,51 @@ fun Play(game: Game, page: Screen.Play) {
     }
 }
 
+/** A personal reaction only. The owl shares the verdict's slot, never the answer grid. */
+@Composable
+internal fun PersonalVerdict(correct: Boolean, showPoint: Boolean = false) {
+    val label = if (!correct) "Fel svar" else if (showPoint) "Rätt! +1 poäng" else "Rätt!"
+    val tint = if (correct) CorrectTint else ErrorTint
+    // Keep room for the centred question counter on narrow phones and at large text sizes.
+    if (!showPoint && compactWidth()) {
+        Verdict(label, tint)
+        return
+    }
+    Box(Modifier.semantics { liveRegion = LiveRegionMode.Polite }, contentAlignment = Alignment.CenterStart) {
+        Title(label, 15, verdictText(tint), style = QuizType.action, modifier = Modifier
+            .padding(start = Space.group).background(tint, CircleShape)
+            .padding(start = 30.dp, end = Space.item, top = Space.tight, bottom = Space.tight))
+        Owl(42.dp, reaction = if (correct) AnswerMark.Right else AnswerMark.Wrong)
+    }
+}
+
+/** Three gold glints stay on the rim of the selected badge, clear of the option text. */
+@Composable
+private fun AnswerGlints(diameter: Int) {
+    if (!ValueAnimator.areAnimatorsEnabled()) return
+    var played by rememberSaveable { mutableStateOf(false) }
+    val burst = remember { Animatable(if (played) 1f else 0f) }
+    LaunchedEffect(Unit) {
+        if (!played) {
+            played = true
+            burst.animateTo(1f, tween(460, easing = LinearEasing))
+        }
+    }
+    Box(Modifier.size(diameter.dp), contentAlignment = Alignment.Center) {
+        repeat(3) { i ->
+            Symbol(Emblem.Spark, if (i == 1) 13 else 10, Color(0xFFF9AC19), Modifier.graphicsLayer {
+                val t = ((burst.value - i * .08f) / .84f).coerceIn(0f, 1f)
+                val distance = diameter.dp.toPx() * (.67f - .3f * (1f - t) * (1f - t))
+                translationX = distance * when (i) { 0 -> -.87f; 1 -> -.22f; else -> .76f }
+                translationY = distance * when (i) { 0 -> -.5f; 1 -> -.98f; else -> -.65f }
+                scaleX = sin(PI * t).toFloat()
+                scaleY = scaleX
+                rotationZ = 32f * t - 16f
+            })
+        }
+    }
+}
+
 @Composable
 internal fun Option(
     index: Int, text: String, mark: AnswerMark, voters: List<AnswerVoter> = emptyList(),
@@ -136,8 +188,10 @@ internal fun Option(
             horizontalArrangement = Arrangement.spacedBy(if (compact) Space.tight else Space.item),
             verticalAlignment = Alignment.CenterVertically) {
             val diameter = if (compact) 30 else 36
-            if (celebrate) Celebration { AnswerBadge(index, mark, diameter) }
-            else AnswerBadge(index, mark, diameter)
+            Box {
+                AnswerBadge(index, mark, diameter)
+                if (celebrate) AnswerGlints(diameter)
+            }
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
                 if (compact) FitText(text, Modifier.fillMaxWidth().heightIn(max = 48.dp),
                     maxSize = 18, align = androidx.compose.ui.text.style.TextAlign.Start, style = QuizType.choice)

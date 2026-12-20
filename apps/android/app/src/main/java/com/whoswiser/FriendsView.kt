@@ -139,7 +139,7 @@ private fun ColumnScope.FriendList(game: Game, social: Social, board: Friends) {
 @Composable
 private fun Agreement(social: Social) {
     val uri = LocalUriHandler.current
-    FeatureRow(Lavender, { GameArt(R.drawable.friends, it) }) { Title("Spela med vänner", 25) }
+    FeatureRow(Lavender, { GameArt(R.drawable.duel, it) }) { Title("Spela med vänner", 25) }
     Spacer(Modifier.height(Space.group))
     Tile {
         Copy("Godkänn spelreglerna för att dela din vänkod, bli hittad av vänner och börja chatta.")
@@ -178,26 +178,35 @@ private fun FriendCodes(social: Social, code: String) {
             }
         }
     }
-    Column(Modifier.fillMaxWidth().featurePanel(Lavender, artCenter = .79f).padding(Space.group),
-        verticalArrangement = Arrangement.spacedBy(Space.item)) {
-        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
-            Column(Modifier.weight(1f)) {
-                Title("Din vänkod", 16, style = QuizType.label)
-                FitText(code.chunked(4).joinToString("\u00A0"), Modifier.fillMaxWidth().height(36.dp),
-                    24, Ink, TextAlign.Start, QuizType.code)
-            }
-            IconButton(onClick = { clipboard.setText(AnnotatedString(code)); copied = true },
-                modifier = Modifier.surfaceFace(if (copied) Mint else Color.White, CircleShape)
-                    .semantics {
-                        contentDescription = if (copied) "Kopierad" else "Kopiera vänkod"
-                        liveRegion = LiveRegionMode.Polite
-                    }) {
-                if (copied) Icon(Icons.Rounded.Check, null, tint = Ink) else HomeIcon(HomeSymbol.Copy, 22)
-            }
-            IconButton(onClick = { context.share("Lägg till mig i Who’s Wiser! Min vänkod är $code") },
-                modifier = Modifier.surfaceFace(Color.White, CircleShape)) {
-                Icon(Icons.Rounded.Share, "Dela vänkod", Modifier.size(21.dp), tint = Ink)
+    Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(Space.group)) {
+        PlayerTicket("Din vänkod", R.drawable.duel, identity = {
+            FitText(code.chunked(4).joinToString("\u00A0"), Modifier.fillMaxWidth().height(40.dp)
+                .clearAndSetSemantics { contentDescription = code }, 30, Ink, TextAlign.Start, QuizType.code)
+        }) {
+            val roomy = !compactWidth()
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(Space.item)) {
+                Row(Modifier.weight(1.2f).tilePress({ clipboard.setText(AnnotatedString(code)); copied = true })
+                    .background(if (copied) Mint else Color.White, CircleShape)
+                    .semantics { liveRegion = LiveRegionMode.Polite }
+                    .padding(vertical = Space.tight), verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(Space.tight, Alignment.CenterHorizontally)) {
+                    if (roomy) {
+                        if (copied) Icon(Icons.Rounded.Check, null, Modifier.size(19.dp), tint = Ink)
+                        else HomeIcon(HomeSymbol.Copy, 19)
+                    }
+                    Title(if (copied) "Kopierad" else "Kopiera", 16, style = QuizType.action, centered = true,
+                        modifier = Modifier.clearAndSetSemantics {
+                            contentDescription = if (copied) "Kopierad" else "Kopiera vänkod"
+                        })
+                }
+                Row(Modifier.weight(1f).tilePress({ context.share("Lägg till mig i Who’s Wiser! Min vänkod är $code") })
+                    .background(Color.White, CircleShape).padding(vertical = Space.tight),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(Space.tight, Alignment.CenterHorizontally)) {
+                    if (roomy) Icon(Icons.Rounded.Share, null, Modifier.size(19.dp), tint = Ink)
+                    Title("Dela", 16, style = QuizType.action,
+                        modifier = Modifier.clearAndSetSemantics { contentDescription = "Dela vänkod" })
+                }
             }
         }
         if (!adding) CTA("Lägg till vän") {

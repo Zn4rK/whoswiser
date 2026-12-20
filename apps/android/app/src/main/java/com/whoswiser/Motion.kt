@@ -111,10 +111,10 @@ internal fun Modifier.answerMotion(mark: AnswerMark): Modifier {
     return graphicsLayer {
         val wrong = mark == AnswerMark.Wrong
         val t = beat.value
-        scaleX = 1f + (if (wrong) .06f else .22f) * t
+        scaleX = 1f + (if (wrong) -.04f else .18f) * t
         scaleY = scaleX
-        translationX = if (wrong) -4.dp.toPx()*t else 0f
-        rotationZ = (if (wrong) 16 else -10)*t
+        translationX = if (wrong) -2.dp.toPx() * t else 0f
+        rotationZ = (if (wrong) 7 else -7) * t
     }
 }
 
@@ -158,16 +158,19 @@ internal fun Piece(art: Int, clip: Int, stagger: Long, modifier: Modifier) {
 
 /** 36 renders in a 6×6 WebP. Keep only the still at rest, including while backgrounded. */
 @Composable
-internal fun Owl(side: Dp, modifier: Modifier = Modifier, interactive: Boolean = false) {
+internal fun Owl(
+    side: Dp, modifier: Modifier = Modifier, interactive: Boolean = false, reaction: AnswerMark? = null,
+) {
     val resources = LocalContext.current.resources
     val owner = LocalLifecycleOwner.current
     val enabled = ValueAnimator.areAnimatorsEnabled()
     var greeted by rememberSaveable { mutableStateOf(false) }
-    var gesture by remember { mutableStateOf(if (greeted || !enabled) null else R.drawable.owl_wave) }
+    val greeting = if (reaction == AnswerMark.Wrong) R.drawable.owl_peek else R.drawable.owl_wave
+    var gesture by remember { mutableStateOf(if (greeted || !enabled) null else greeting) }
     var frames by remember { mutableStateOf<ImageBitmap?>(null) }
     var frame by remember { mutableIntStateOf(0) }
     val requested = gesture
-    if (enabled && requested == null) {
+    if (enabled && requested == null && reaction == null) {
         LaunchedEffect(owner) {
             owner.lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
                 delay(4500)
@@ -182,9 +185,12 @@ internal fun Owl(side: Dp, modifier: Modifier = Modifier, interactive: Boolean =
                 greeted = true
                 try {
                     frames = withContext(Dispatchers.IO) {
-                        BitmapFactory.decodeResource(resources, requested)?.asImageBitmap()?.apply { prepareToDraw() }
+                        // Keep the 42dp sticker at a quarter of the sheet memory.
+                        val options = BitmapFactory.Options().apply { inSampleSize = if (reaction == null) 1 else 2 }
+                        BitmapFactory.decodeResource(resources, requested, options)?.asImageBitmap()?.apply { prepareToDraw() }
                     } ?: return@repeatOnLifecycle
-                    animate(0f, 36f, animationSpec = tween(2_000, easing = LinearEasing)) { value, _ ->
+                    val duration = if (reaction == null) 2_000 else 1_500
+                    animate(0f, 36f, animationSpec = tween(duration, easing = LinearEasing)) { value, _ ->
                         frame = value.toInt().coerceAtMost(35)
                     }
                 } finally {
@@ -209,8 +215,9 @@ internal fun Owl(side: Dp, modifier: Modifier = Modifier, interactive: Boolean =
         scaleY = scaleX
     }
     Box(modifier.size(side).then(tap), contentAlignment = Alignment.Center) {
-        val area = Modifier.fillMaxSize(.93f)
+        val area = Modifier.fillMaxSize(if (reaction == null) .93f else 1f)
         Frames(R.drawable.owl, frames, frame, area)
+        if (reaction != null) return@Box
         Symbol(Emblem.Spark, 22, Color(0xFFF88432), Modifier.align(Alignment.TopStart)
             .offset(side * .06f, side * .14f).glint(.10f))
         Symbol(Emblem.Spark, 15, Color.White, Modifier.align(Alignment.BottomEnd)
@@ -218,7 +225,7 @@ internal fun Owl(side: Dp, modifier: Modifier = Modifier, interactive: Boolean =
     }
 }
 
-/** A one-shot pop around the player's correct answer, or a medal at the end of the game. */
+/** A one-shot burst around the trophy at the end of the game. */
 @Composable
 internal fun Celebration(modifier: Modifier = Modifier, content: @Composable () -> Unit) {
     if (!ValueAnimator.areAnimatorsEnabled()) {
