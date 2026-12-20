@@ -322,6 +322,10 @@ async function nativeHost(client) {
   nativeTraffic.POST++;
   assert.equal(duel.status(), 403, "Guest room hosts cannot challenge other players");
   assert.equal((await duel.json()).error.code, "account_required");
+  const friends = await client.get("/api/friends", { headers });
+  nativeTraffic.GET++;
+  assert.equal(friends.status(), 403, "Room hosts need an account to see a friend list");
+  assert.equal((await friends.json()).error.code, "account_required");
   if (base === "https://whoswiser.com") {
     const testOnly = await client.post("/api/auth/test-account", { headers, data: {} });
     nativeTraffic.POST++;
@@ -719,6 +723,16 @@ try {
   assert.equal(new URL(account.url()).hash, "");
   assert.equal(await account.locator(".deletion-confirm").count(), 0);
   assert.equal(await account.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+  await account.goto(base + "/regler");
+  await account.getByRole("heading", { name: "Regler för vänner och chatt" }).waitFor({ timeout: 8000 });
+  await account.evaluate(() => document.fonts.ready);
+  for (const width of [320, 1280]) {
+    await account.setViewportSize({ width, height: 800 });
+    assert.equal(await account.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+    await shot(account, "rules-" + width);
+  }
+  await account.getByRole("link", { name: "Få hjälp" }).click();
+  assert.equal(new URL(account.url()).hash, "#anmal");
   await account.close();
   await play(browser, client);
   if (["127.0.0.1", "localhost", "[::1]"].includes(new URL(base).hostname)) await checkTVReveal(browser);
