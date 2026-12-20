@@ -322,6 +322,13 @@ app.post("/reports", async (c) => {
 
 app.get("/profile", async (c) => c.json(await userStub(c.env, c.var.userId).profileView()));
 
+app.get("/progress", async (c) => {
+  const progress = await userStub(c.env, c.var.userId).progress();
+  if (!progress) throw new GameError("unauthorized");
+  c.header("Cache-Control", "private, no-store");
+  return c.json(progress);
+});
+
 app.get("/pool", async (c) => {
   const { userId } = c.var;
   const state = await userStub(c.env, userId).poolSets();

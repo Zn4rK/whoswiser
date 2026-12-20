@@ -24,7 +24,7 @@ it("adopts a pre-durable-db player's storage and applies the new index once", as
   expect(await user.profile()).toEqual({ id: "player", name: "Åsa" });
   expect(await user.poolState()).toEqual({ played: [], started: [], seen: ["q1"] });
   expect(await user.getMigrationStatus()).toMatchObject({
-    applied: ["0001_user", "0002_duels_by_update", "0003_account_cleanup"],
+    applied: ["0001_user", "0002_duels_by_update", "0003_account_cleanup", "0004_progress"],
     pending: [],
   });
   await runInDurableObject(user, (_user, state) => {

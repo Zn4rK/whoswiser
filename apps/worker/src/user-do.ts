@@ -4,16 +4,19 @@ import {
   buildProfile,
   GameError,
   newSkillRow,
+  POOL_SET_SIZE,
   type DuelView,
   type ProfileView,
+  type Progress,
   type ReportRequest,
   type ReportResult,
   type ScopeTally,
   type SkillRow,
   type User,
 } from "@whoswiser/shared";
-import { bankSv } from "./catalog";
-import { duelStub, ladderStub, roomStub, setStub, statsStub, type Env } from "./env";
+import { bankSv, catalog } from "./catalog";
+import { stockholmDate } from "./daily";
+import { directoryStub, duelStub, ladderStub, roomStub, setStub, statsStub, type Env } from "./env";
 import { attempt, type Result } from "./result";
 
 export interface AnswerLog {
@@ -23,6 +26,7 @@ export interface AnswerLog {
   correct: boolean;
   ms: number;
   mode: "duel" | "pool";
+  pool?: { setId: string; answered: number };
   at: number;
 }
 
@@ -51,6 +55,14 @@ export class UserDO extends SqliteDurableObject<Env> {
       "CREATE TABLE hosted_rooms (code TEXT PRIMARY KEY)",
       "CREATE TABLE erase_queue (kind TEXT NOT NULL, target TEXT NOT NULL, owner TEXT NOT NULL, retry_at INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (kind, target))",
       "CREATE INDEX erase_queue_by_retry ON erase_queue (retry_at)",
+    ]] },
+    "0004_progress": { chunks: [[
+      "ALTER TABLE pool_played ADD COLUMN score INTEGER",
+      "ALTER TABLE pool_played ADD COLUMN time_ms INTEGER",
+      "CREATE INDEX pool_records ON pool_played (score DESC, time_ms, finished_at)",
+      "DELETE FROM pool_started WHERE set_id IN (SELECT set_id FROM pool_played)",
+      "ALTER TABLE pool_started ADD COLUMN answered INTEGER",
+      "ALTER TABLE pool_started ADD COLUMN active_at INTEGER",
     ]] },
   };
 
@@ -158,28 +170,94 @@ export class UserDO extends SqliteDurableObject<Env> {
     for (const id of questionIds) this.sql.exec("INSERT OR IGNORE INTO seen (question_id) VALUES (?)", id);
   }
 
-  finishPoolSet(setId: string, questionIds: string[]): void {
+  finishPoolSet(setId: string, questionIds: string[], entry?: { score: number; timeMs: number }): void {
     if (!this.profile()) return;
-    this.sql.exec("INSERT OR IGNORE INTO pool_played (set_id, finished_at) VALUES (?, ?)", setId, Date.now());
+    this.sql.exec("INSERT OR IGNORE INTO pool_played (set_id, finished_at, score, time_ms) VALUES (?, ?, ?, ?)",
+      setId, Date.now(), entry?.score ?? null, entry?.timeMs ?? null);
+    this.sql.exec("DELETE FROM pool_started WHERE set_id = ?", setId);
     this.addSeen(questionIds);
   }
 
   startPoolSet(setId: string): boolean {
     if (!this.profile()) return false;
-    this.sql.exec("INSERT OR IGNORE INTO pool_started (set_id, started_at) VALUES (?, ?)", setId, Date.now());
+    this.sql.exec(`INSERT OR IGNORE INTO pool_started (set_id, started_at, answered)
+      SELECT ?, ?, 0 WHERE NOT EXISTS (SELECT 1 FROM pool_played WHERE set_id = ?)`, setId, Date.now(), setId);
     return true;
   }
 
   /** The category picker needs only set ids, even after thousands of questions. */
   poolSets(): { played: string[]; started: string[] } {
     const ids = (table: "pool_played" | "pool_started") =>
-      this.sql.exec<{ set_id: string }>(`SELECT set_id FROM ${table}`).toArray().map((row) => row.set_id);
+      this.sql.exec<{ set_id: string }>(`SELECT set_id FROM ${table} WHERE set_id NOT LIKE 'daily-%'`).toArray().map((row) => row.set_id);
     return { played: ids("pool_played"), started: ids("pool_started") };
   }
 
   /** Choosing a new set also requires the player's question history. */
   poolState(): { played: string[]; started: string[]; seen: string[] } {
     return { ...this.poolSets(), seen: this.seen() };
+  }
+
+  /** Existing indexes only recorded which sets were finished. Upgrade one per visit
+   * without fanning a home request out to every SetDO in a player's history. */
+  private async restoreScore(userId: string, setId: string): Promise<void> {
+    const record = await setStub(this.env, setId).score(userId);
+    this.sql.exec("UPDATE pool_played SET score = ?, time_ms = ? WHERE set_id = ? AND score IS NULL",
+      record?.score ?? -1, record?.timeMs ?? 0, setId);
+  }
+
+  private async latestRun(userId: string): Promise<Progress["resume"]> {
+    const pending = this.sql.exec<{ id: string; answered: number | null }>(`
+      SELECT set_id AS id, answered FROM pool_started WHERE set_id NOT LIKE 'daily-%'
+      ORDER BY COALESCE(active_at, started_at) DESC, rowid DESC`).toArray();
+    if (!pending.length) return null;
+    const blocked = new Set(await directoryStub(this.env).quarantined());
+    for (const run of pending) {
+      const set = catalog.byId.get(run.id);
+      if (!set || set.questionIds.some(id => blocked.has(id))) continue;
+      const answered = run.answered ?? await setStub(this.env, run.id).progress(run.id, userId);
+      if (answered >= set.questionIds.length) continue;
+      return { setId: set.id, number: set.number, category: set.category, questionCount: set.questionIds.length, answered };
+    }
+    return null;
+  }
+
+  /** The home only needs aggregate stats, never question history, a ladder read or a room. */
+  async progress(): Promise<Progress | null> {
+    const user = this.profile();
+    if (!user) return null;
+    const missing = this.sql.exec<{ id: string }>(
+      "SELECT set_id AS id FROM pool_played WHERE score IS NULL LIMIT 1",
+    ).toArray()[0];
+    if (missing) await this.restoreScore(user.id, missing.id);
+    const resume = await this.latestRun(user.id);
+    if (!this.profile()) return null;
+    const totals = this.sql.exec<{ answered: number; correct: number }>(
+      "SELECT COALESCE(SUM(answers), 0) AS answered, COALESCE(SUM(correct), 0) AS correct FROM skills",
+    ).one();
+    const record = this.sql.exec<{ setId: string; score: number; timeMs: number }>(`
+      SELECT set_id AS setId, score, time_ms AS timeMs FROM pool_played
+      WHERE score >= 0 ORDER BY score DESC, time_ms, finished_at LIMIT 1`).toArray()[0];
+    const best = record ? {
+      ...record, questionCount: POOL_SET_SIZE, category: catalog.byId.get(record.setId)?.category ?? null,
+    } : null;
+    // Both seats and rematches count once. Deleting a duel removes its contribution
+    // automatically. The 60-row limit on the visible duel list doesn't apply here.
+    const rivals = this.sql.exec<Progress["rivals"][number]>(`
+      WITH completed AS (
+        SELECT json_extract(view, CASE json_extract(view,'$.you') WHEN 0 THEN '$.players[1].id' ELSE '$.players[0].id' END) AS id,
+          json_extract(view,'$.winner') AS winner, json_extract(view,'$.you') AS seat
+        FROM duels WHERE json_extract(view,'$.status') = 'finished'
+      )
+      SELECT id, SUM(winner = seat) AS wins, SUM(winner = 1 - seat) AS losses, SUM(winner = 'draw') AS draws
+      FROM completed WHERE id IS NOT NULL AND winner IS NOT NULL GROUP BY id`).toArray();
+    const date = stockholmDate(Date.now());
+    const setId = "daily-" + date;
+    const completed = !!this.sql.exec("SELECT 1 FROM pool_played WHERE set_id = ?", setId).toArray().length;
+    const answered = completed ? POOL_SET_SIZE : this.sql.exec<{ answered: number }>(
+      "SELECT answered FROM pool_started WHERE set_id = ?", setId,
+    ).toArray()[0]?.answered ?? 0;
+    const ticket = { setId, number: 1, category: null, questionCount: POOL_SET_SIZE, answered };
+    return { ...totals, resume, best, rivals, daily: { date, ticket, completed } };
   }
 
   /** The player's skill θ in a category; 0 until they have played it. */
@@ -191,6 +269,11 @@ export class UserDO extends SqliteDurableObject<Env> {
   recordAnswer(log: AnswerLog, b: number): void {
     const userId = this.profile()?.id;
     if (!userId) return;
+    if (log.pool) {
+      // Stats for streamed answers can arrive out of order. Never rewind progress.
+      this.sql.exec(`UPDATE pool_started SET active_at = ?, answered = ?
+        WHERE set_id = ? AND COALESCE(answered, 0) < ?`, log.at, log.pool.answered, log.pool.setId, log.pool.answered);
+    }
     this.sql.exec(
       "INSERT INTO answers (question_id, category, scope, correct, ms, mode, at) VALUES (?, ?, ?, ?, ?, ?, ?)",
       log.questionId, log.category, log.scope, log.correct ? 1 : 0, log.ms, log.mode, log.at,

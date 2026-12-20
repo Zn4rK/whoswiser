@@ -19,7 +19,8 @@ import {
   type QuestionView,
 } from "@whoswiser/shared";
 import { bankSv, catalog } from "./catalog";
-import { userStub, type Env } from "./env";
+import { canRevealDaily, drawDaily } from "./daily";
+import { directoryStub, userStub, type Env } from "./env";
 import { answerResponse, peekStats, recordAnswer } from "./record";
 import { attempt, type Result } from "./result";
 
@@ -61,10 +62,17 @@ export class SetDO extends SqliteDurableObject<Env> {
     });
   }
 
-  reveal(setId: string, userId: string, entry?: QuestionEntry): Result<QuestionView> {
+  async reveal(setId: string, userId: string, entry?: QuestionEntry): Promise<Result<QuestionView>> {
+    const daily = setId.startsWith("daily-");
+    if (daily && !this.ctx.storage.kv.get("daily") && canRevealDaily(setId, false, Date.now())) {
+      // Pin the draw on the first reveal. The recheck after the RPC handles concurrent starts.
+      const blocked = await directoryStub(this.env).quarantined();
+      if (!this.ctx.storage.kv.get("daily")) this.ctx.storage.kv.put("daily", drawDaily(setId, blocked));
+    }
     return attempt(() => {
       const set = this.set(setId);
       let run = this.run(userId);
+      if (daily && !canRevealDaily(setId, !!run, Date.now())) throw new GameError("not_found");
       if (!run) {
         run = newPoolRun(set, userId);
         this.ctx.waitUntil(userStub(this.env, userId).startPoolSet(set.id).then((active) => {
@@ -93,7 +101,8 @@ export class SetDO extends SqliteDurableObject<Env> {
     if (!result.ok) return result;
     const { answered, slot } = result.value;
     const question = mustGet(bankSv, answered.questionId);
-    const stats = fresh ? recordAnswer(this.env, userId, question, slot, "pool") : peekStats(this.env, question.id);
+    const stats = fresh ? recordAnswer(this.env, userId, question, slot, "pool", { setId, answered: request.index + 1 })
+      : peekStats(this.env, question.id);
     return { ok: true, value: await answerResponse(this.ctx, answered, stats, stream) };
   }
 
@@ -114,9 +123,16 @@ export class SetDO extends SqliteDurableObject<Env> {
     });
   }
 
+  /** Old UserDO indexes only stored the set id. Read its score without computing a ranking. */
+  score(userId: string) {
+    return this.sql.exec<{ score: number; timeMs: number }>(
+      "SELECT score, time_ms AS timeMs FROM results WHERE user_id = ?", userId,
+    ).toArray()[0] ?? null;
+  }
+
   private set(setId: string): PoolSet {
-    const set = catalog.byId.get(setId);
-    if (!set) throw new GameError("not_found", "Unknown set");
+    const set = setId.startsWith("daily-") ? this.ctx.storage.kv.get<PoolSet>("daily") : catalog.byId.get(setId);
+    if (!set || set.id !== setId) throw new GameError("not_found", "Unknown set");
     return set;
   }
 
@@ -135,6 +151,8 @@ export class SetDO extends SqliteDurableObject<Env> {
     entry.marks.forEach((right, idx) => {
       if (right) this.sql.exec("INSERT INTO question_right (idx, players) VALUES (?, 1) ON CONFLICT (idx) DO UPDATE SET players = players + 1", idx);
     });
-    this.ctx.waitUntil(userStub(this.env, run.userId).finishPoolSet(set.id, set.questionIds));
+    this.ctx.waitUntil(userStub(this.env, run.userId).finishPoolSet(set.id, set.questionIds, {
+      score: entry.score, timeMs: entry.timeMs,
+    }));
   }
 }

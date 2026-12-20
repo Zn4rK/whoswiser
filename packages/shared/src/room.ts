@@ -1,5 +1,5 @@
 import { ANSWER_TIME_MS, TOPIC_INTRO_MS } from "./config";
-import type { RoomView, RoomVote, User } from "./contract";
+import type { RoomAward, RoomView, RoomVote, User } from "./contract";
 import { GameError } from "./errors";
 import { mustGet, type Bank, type Question } from "./questions";
 import { difficultyLabel, seedDifficulty } from "./rating";
@@ -16,6 +16,8 @@ interface Participant {
   score: number;
   choice: number | null;
   vote?: RoomVote;
+  fastestMs?: number;
+  upsets?: number;
 }
 
 export interface Room {
@@ -232,7 +234,25 @@ export function roomAnswer(room: Room, ticket: string, index: number, choice: nu
   if (player.choice === choice) return false;
   if (now < room.startsAt || phase(room, now) !== "question" || player.choice !== null) throw new GameError("no_open_question");
   player.choice = choice;
+  if (choice === room.questions[index]?.answer) {
+    player.fastestMs = Math.min(player.fastestMs ?? Infinity, now - room.startsAt);
+  }
   return true;
+}
+
+// Keep two numbers per player instead of a question history. Removing a player
+// also removes them from contention. A rematch starts with fresh participants.
+function awards(players: Participant[]): RoomAward[] {
+  const result: RoomAward[] = [];
+  const fastest = Math.min(...players.map(p => p.fastestMs ?? Infinity));
+  if (Number.isFinite(fastest)) {
+    result.push({ kind: "fastest", value: fastest, names: players.filter(p => p.fastestMs === fastest).map(p => p.name) });
+  }
+  const most = Math.max(...players.map(p => p.upsets ?? 0));
+  if (most > 0) {
+    result.push({ kind: "upset", value: most, names: players.filter(p => p.upsets === most).map(p => p.name) });
+  }
+  return result;
 }
 
 /** Post points only after a reveal so the public standings don't give away the answer. */
@@ -255,6 +275,11 @@ export function advanceRoom(room: Room, host: string, index: number, now: number
     }
     delete room.voting;
     for (const player of room.players) delete player.vote;
+  }
+  // Only award an upset against another actual guess, not a room of timeouts.
+  if (current === "reveal" && room.players.filter(p => p.choice !== null).length > 1) {
+    const correct = room.players.filter(p => point(room, p));
+    if (correct.length === 1) correct[0]!.upsets = (correct[0]!.upsets ?? 0) + 1;
   }
   for (const player of room.players) {
     player.score += point(room, player);
@@ -289,6 +314,7 @@ export function roomView(room: Room, now: number, ticket?: string): RoomView {
   return roomPersonalView(room, {
     code: room.code, game: room.game ?? 1, phase: current, index: room.index, ...tally(room),
     serverNow: now, players, answered: room.players.filter((p) => p.choice !== null).length,
+    ...(current === "finished" ? { awards: awards(room.players) } : {}),
     you: null, choice: null, yourAnswerCorrect: null,
     question: q ? {
       round: 0, index: room.index, total: room.questions.length, category: q.category,

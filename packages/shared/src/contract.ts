@@ -169,6 +169,23 @@ export const PoolTicketSchema = z.object({
 });
 export type PoolTicket = z.infer<typeof PoolTicketSchema>;
 
+/** Private home screen data. These tickets never start a clock by themselves. */
+export const ProgressSchema = z.object({
+  answered: z.int().nonnegative(),
+  correct: z.int().nonnegative(),
+  best: z.object({
+    setId: z.string(), score: z.int().nonnegative(), timeMs: z.int().nonnegative(),
+    questionCount: z.int().positive(), category: z.string().nullable(),
+  }).nullable(),
+  resume: PoolTicketSchema.nullable(),
+  daily: z.object({ date: z.iso.date(), ticket: PoolTicketSchema, completed: z.boolean() }),
+  /** Finished matches by opponent, in the viewer's perspective. IDs match FriendList.people. */
+  rivals: z.array(z.object({
+    id: z.string(), wins: z.int().nonnegative(), losses: z.int().nonnegative(), draws: z.int().nonnegative(),
+  })),
+});
+export type Progress = z.infer<typeof ProgressSchema>;
+
 export const PoolNextSchema = z.object({
   /** Returned only when open was requested and there is a set to play. */
   question: QuestionViewSchema.optional(),
@@ -348,10 +365,20 @@ export const RoomCommandSchema = z.discriminatedUnion("type", [
 ]);
 export type RoomCommand = z.infer<typeof RoomCommandSchema>;
 
+const RoomAwardSchema = z.object({
+  kind: z.enum(["fastest", "upset"]),
+  names: z.array(NameSchema).min(1).max(100),
+  /** Fastest correct answer in milliseconds, or number of sole correct answers. */
+  value: z.number().int().nonnegative(),
+});
+export type RoomAward = z.infer<typeof RoomAwardSchema>;
+
 export const RoomViewSchema = z.object({
   code: RoomCodeSchema,
   game: RoomGame.default(1),
   phase: z.enum(["lobby", "question", "reveal", "finished"]),
+  /** Only the final standings include the winning values, never live answer times. */
+  awards: z.array(RoomAwardSchema).max(2).optional(),
   index: z.number().int(),
   total: z.number().int(),
   /** Lobby only. The caller's ballot is private, standings are shared. */
@@ -418,6 +445,7 @@ export const routes = {
   watchDuel: { method: "GET", path: "/api/duels/:id/ws", response: ServerMessageSchema },
   peekInvite: { method: "GET", path: "/api/invites/:code", response: InviteInfoSchema },
   joinInvite: { method: "POST", path: "/api/invites/:code/join", response: DuelViewSchema },
+  progress: { method: "GET", path: "/api/progress", response: ProgressSchema },
   poolOverview: { method: "GET", path: "/api/pool", response: PoolOverviewSchema },
   poolNext: { method: "POST", path: "/api/pool/next", body: PoolStartRequestSchema, response: PoolNextSchema },
   poolReveal: { method: "POST", path: "/api/pool/sets/:id/reveal", response: QuestionViewSchema },

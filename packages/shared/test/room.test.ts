@@ -6,6 +6,51 @@ import {
 } from "../src";
 import { makeBank } from "./helpers";
 
+it("keeps timings private, shares tied awards and forgets leavers and previous games", () => {
+  const bank = makeBank();
+  const rng = createRng(7);
+  const room = createRoom("ABC234", "host", bank, new Set(), rng, 0);
+  joinRoom(room, "a", "Sam");
+  joinRoom(room, "b", "Kim");
+  voteRoom(room, "a", { categories: [], count: 2 });
+  advanceRoom(room, "host", -1, 0, { bank, rng });
+  for (const [i, winner, other] of [[0, "a", "b"], [1, "b", "a"]] as const) {
+    const right = room.questions[i]!.answer;
+    roomAnswer(room, other, i, (right + 1) % 4, room.startsAt + 5);
+    roomAnswer(room, winner, i, right, room.startsAt + 200);
+    expect(roomAnswer(room, winner, i, right, room.startsAt + 800)).toBe(false);
+    expect(roomView(room, room.startsAt + 800, winner)).not.toHaveProperty("awards");
+    expect(JSON.stringify(roomView(room, room.startsAt + 800))).not.toContain("fastestMs");
+    advanceRoom(room, "host", i, room.startsAt + 900);
+  }
+  const final = RoomViewSchema.parse(roomView(room, room.startsAt));
+  expect(final.awards).toEqual([
+    { kind: "fastest", value: 200, names: ["Sam", "Kim"] },
+    { kind: "upset", value: 1, names: ["Sam", "Kim"] },
+  ]);
+  removeRoomGuest(room, "b", { type: "leave" }, bank, new Set(), rng, room.startsAt);
+  expect(roomView(room, room.startsAt).awards?.map(a => a.names)).toEqual([["Sam"], ["Sam"]]);
+  rematchRoom(room, "host", 1, bank, new Set(), rng, room.startsAt);
+  expect(roomView(room, room.startsAt)).not.toHaveProperty("awards");
+  voteRoom(room, "a", { categories: [], count: 1 });
+  advanceRoom(room, "host", -1, 5000, { bank, rng });
+  advanceRoom(room, "host", 0, room.startsAt + ANSWER_TIME_MS);
+  expect(roomView(room, room.startsAt).awards).toEqual([]);
+});
+
+it("never treats a timeout as a competing guess or reveals a speed after a wrong answer", () => {
+  const bank = makeBank();
+  const rng = createRng(5);
+  const room = createRoom("ABC234", "host", bank, new Set(), rng, 0);
+  joinRoom(room, "a", "Sam");
+  joinRoom(room, "b", "Kim");
+  voteRoom(room, "a", { categories: [], count: 1 });
+  advanceRoom(room, "host", -1, 0, { bank, rng });
+  roomAnswer(room, "a", 0, room.questions[0]!.answer, room.startsAt + 2234);
+  advanceRoom(room, "host", 0, room.startsAt + ANSWER_TIME_MS);
+  expect(roomView(room, room.startsAt).awards).toEqual([{ kind: "fastest", value: 2234, names: ["Sam"] }]);
+});
+
 it("locks answers, hides points during play and reveals even if a phone disconnects", () => {
   const bank = makeBank(1, 11);
   const room = createRoom("ABC234", "host", bank, new Set(["c0q0"]), createRng(7), 0);
