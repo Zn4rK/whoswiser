@@ -33,6 +33,24 @@ The native apps use bundled Nunito with a shared spacing scale and the web
 uses a Latin subset of Nunito for headings. The license is in [brand/OFL.txt](brand/OFL.txt).
 Regenerate the subset with FontTools after replacing the source font.
 
+### Category art and motion
+
+The [category illustrations](screens/native/categories.png) share a 64-unit grid,
+rounded outlines and solid fills. Each category has a single SVG in
+[`brand/Categories.xcassets`](brand/Categories.xcassets). iOS and Vite use the originals.
+Android bundles native vector drawables generated from the same paths.
+
+In Duell and Mot alla the category icon, name, topic and underline move into the
+question header together. They stay there when the answer arrives. Both apps use
+the server's 650 ms intro window and skip movement when reduced motion is enabled.
+
+<p>
+  <img src="screens/native/android-categories.png" width="23%" alt="Category list on Android">
+  <img src="screens/native/android-topic.png" width="23%" alt="Topic and answer on Android">
+  <img src="screens/native/ios-categories.png" width="23%" alt="Category list on iOS">
+  <img src="screens/native/ios-topic.png" width="23%" alt="Topic and answer on iOS">
+</p>
+
 ```sh
 pyftsubset brand/nunito.ttf --unicodes="U+0000-024F,U+1E00-1EFF,U+2000-206F,U+20AC,U+2122,U+2190-2199,U+2212" --flavor=woff --output-file=brand/nunito.woff
 ```
@@ -160,8 +178,11 @@ The script ships only what the app reads: `id`, `category`, `topic`, `question`,
 answered). `evidence`, `answer_aliases`, tags and the rest of the editorial data never reach a bundle.
 
 The categories live in `packages/shared/src/taxonomy.ts`, a generated copy of `questions/taxonomy.json`;
-the app never reads `questions/` at runtime. Add an icon to `apps/web/src/ui/subjects.tsx` and to both native
-clients for each new category. The web tests check icon coverage.
+the app never reads `questions/` at runtime. Add a path-only SVG in
+`brand/Categories.xcassets/<id>.imageset/<id>.svg` with its corresponding `Contents.json`
+and update the native name mappings in `CategoryArtwork.swift` and `Topics.kt`.
+Run `node scripts/sync-category-drawables.mjs` after artwork changes.
+Use `node scripts/sync-category-drawables.mjs --check` to verify the generated files.
 Names from older banks ("Djur och natur", "Film & TV", …) are mapped to their successors in
 `packages/shared/src/categories.ts`.
 
