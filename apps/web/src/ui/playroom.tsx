@@ -3,15 +3,20 @@ import { svg } from "./dom";
 import sofa from "../../../../brand/play-sofa.webp";
 import duel from "../../../../brand/play-duel.webp";
 import trophy from "../../../../brand/play-trophy.webp";
+import room from "../../../../brand/Categories.xcassets/Scenes/scene-sofa.imageset/scene-sofa.svg?inline";
+import ring from "../../../../brand/Categories.xcassets/Scenes/scene-duel.imageset/scene-duel.svg?inline";
+import podium from "../../../../brand/Categories.xcassets/Scenes/scene-trophy.imageset/scene-trophy.svg?inline";
 
 export const tvIcon = svg(<path d="M5 4h14q3 0 3 3v8q0 3-3 3H5q-3 0-3-3V7q0-3 3-3ZM9 21h6"/>, 2);
 export const arrow = svg(<path d="M4 12h16m-7-7 7 7-7 7"/>);
 export const phoneIcon = svg(<path d="M8 2h8q3 0 3 3v14q0 3-3 3H8q-3 0-3-3V5q0-3 3-3ZM11 18h2"/>, 2);
 
 const art = { sofa, duel, all: trophy };
+const scenes = { sofa: room, duel: ring, all: podium };
 
 export function ModeArt({ mode }: { mode: keyof typeof art }) {
-  return <span className="mode-art">
+  return <span className="mode-art" aria-hidden="true">
+    <img className="scene" src={scenes[mode]} alt="" draggable={false}/>
     <Piece src={art[mode]} clip={mode === "all" ? "trophy" : mode}
       delay={mode === "sofa" ? 350 : mode === "duel" ? 2000 : 3650}/>
   </span>;

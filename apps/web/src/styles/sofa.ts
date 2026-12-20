@@ -62,6 +62,7 @@ export const sofa = defineGlobalStyles({
       animationDelay: "90ms"
     },
     ".sofa-option.right b": { animation: "answer-hit .36s ease-out" },
+    ".sofa-option .sofa-flash": { animation: "answer-flash .46s ease-out" },
     ".sofa-option.wrong b": { animation: "answer-miss .33s ease-out" },
     ".sofa-finale .piece": {
       animation: "sofa-turn .4s var(--spring)"
@@ -275,7 +276,7 @@ export const sofa = defineGlobalStyles({
     gap: space.inset,
     ...panels.sofa,
     backgroundColor: "var(--colors-pink)",
-    backgroundImage: [rays("50% 45%"), panels.sofa.backgroundImage].join(", "),
+    backgroundImage: ["radial-gradient(circle at 50% 50%, #ffffff3d, transparent 70%)", panels.sofa.backgroundImage].join(", "),
     boxShadow: raised,
     border: "none"
   },
@@ -327,10 +328,7 @@ export const sofa = defineGlobalStyles({
     gridArea: "2 / 1 / 4 / -1",
     alignSelf: "stretch",
     backgroundColor: "var(--colors-butter)",
-    backgroundImage: [
-      "linear-gradient(100deg, #fff8e1 12%, transparent 88%)", rays("88% 100%"),
-      "linear-gradient(135deg, #fff8e1, #ffebb4)",
-    ].join(", "),
+    backgroundImage: "linear-gradient(135deg, #fff8e1, #ffebb4)",
     borderRadius: radius.panel,
     boxShadow: "inset 0 0 0 max(1.5px, .055em) #ffffff73, 0 max(2px, .07em) 0 #eacd85",
     zIndex: "-1"
@@ -452,6 +450,7 @@ export const sofa = defineGlobalStyles({
     overflowWrap: "anywhere"
   },
   ".sofa-option b": {
+    position: "relative",
     background: "var(--colors-mist)",
     borderRadius: "50%",
     width: "1.92em",
@@ -461,6 +460,10 @@ export const sofa = defineGlobalStyles({
     flex: "none"
   },
   ".sofa-option b svg": { width: "1.28em", height: "1.28em" },
+  ".sofa-option b .sofa-flash": {
+    position: "absolute", left: "-.36em", top: "-.36em", transformOrigin: "100% 100%",
+    color: "#e39315", opacity: "0", pointerEvents: "none"
+  },
   ".sofa-sr-only": {
     position: "absolute",
     width: "1px",
@@ -491,6 +494,12 @@ export const sofa = defineGlobalStyles({
   },
   ".sofa.phone .sofa-status:not([data-correct])": {
     padding: space.detail, color: "var(--colors-muted)", fontSize: ".92em", border: 0, background: "transparent"
+  },
+  ".sofa-status[data-correct]": {
+    position: "relative", paddingLeft: "46px", ...typography.action
+  },
+  ".sofa-status .owl": {
+    position: "absolute", width: "42px", left: "-4px", top: "50%", transform: "translateY(-50%)"
   },
   ".sofa-status[data-correct=true]": { background: "var(--colors-correct)", color: "#36551a", borderColor: "transparent" },
   ".sofa-status[data-correct=false]": { background: "var(--colors-incorrect)", color: "#922443", borderColor: "transparent" },

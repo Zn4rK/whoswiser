@@ -111,11 +111,10 @@ function playerVerdict(room: RoomView) {
   return room.phase === "reveal" ? room.choice === room.correctChoice : room.yourAnswerCorrect;
 }
 
-function statusText(room: RoomView) {
+function statusText(room: RoomView, correct: boolean | null) {
   const revealed = room.phase === "reveal";
   if (!room.you) return room.answered + " av " + room.players.length + " har svarat";
   if (room.choice === null) return revealed ? "Tiden är ute" : "Välj ditt svar";
-  const correct = playerVerdict(room);
   if (correct == null) return "Svar låst · Väntar på de andra";
   return correct ? "Rätt! +1 poäng" : "Fel svar";
 }
@@ -246,6 +245,7 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer }: {
   const intro = !revealed && phase === "intro";
   const sending = !revealed && room.choice === null && pendingAnswer !== null;
   const locked = revealed || phase !== "open" || room.choice !== null || sending;
+  const verdict = playerVerdict(room);
   const classes = ["sofa-stage", revealed && "show-picks", room.choice !== null && "just-picked"];
 
   useLayoutEffect(() => {
@@ -297,6 +297,10 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer }: {
         const style = ["sofa-option", picked && "chosen", sending && pendingAnswer === i && "pending", state].filter(Boolean).join(" ");
         const content = <><b>{state ? <>
           {state === "right" ? checkIcon : crossIcon}
+          {state === "right" && (tv || picked) && <svg className="sofa-flash" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" strokeWidth="3" strokeLinecap="round" aria-hidden="true">
+            <path d="M4 4l5 5M2 17l5 1M17 2l1 5" />
+          </svg>}
           <span className="sofa-sr-only">{state === "right" ? "Rätt svar" : "Fel svar"}</span>
         </> : "ABCD"[i]}</b>
           <span>{option}{revealed && <Names room={room} tv={tv} choice={i} />}</span></>;
@@ -307,8 +311,9 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer }: {
       })}
     </div>
     <div className="sofa-summary">
-      {(!revealed || room.you) && <p className="sofa-status" role="status" data-correct={playerVerdict(room)} aria-hidden={intro}>
-        {sending ? "Skickar svaret …" : phase === "expired" && room.you && room.choice === null ? "Tiden är ute" : statusText(room)}
+      {(!revealed || room.you) && <p className="sofa-status" role="status" data-correct={verdict} aria-hidden={intro}>
+        {verdict != null && <Owl reaction={verdict ? "wave" : "peek"} />}
+        {sending ? "Skickar svaret …" : phase === "expired" && room.you && room.choice === null ? "Tiden är ute" : statusText(room, verdict)}
       </p>}
       {revealed && <Names room={room} tv={tv} choice={null} />}
       <Facts room={room} tv={tv} />

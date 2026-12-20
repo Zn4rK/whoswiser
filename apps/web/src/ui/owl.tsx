@@ -127,14 +127,16 @@ export function Piece({ clip, src, delay = 150 }: {
   </span>;
 }
 
-export function Owl({ interactive = false }: { interactive?: boolean }) {
+// A reaction belongs to one checked answer. It plays once, even if the room
+// subsequently updates the scoreboard or reveals everyone's choices.
+export function Owl({ interactive = false, reaction }: { interactive?: boolean; reaction?: "wave" | "peek" }) {
   const { canvas, visible, sheets } = useVisibleCanvas();
   const entered = useRef(false);
   const queued = useRef(false);
-  const [clip, setClip] = useState<Clip | undefined>("wave");
+  const [clip, setClip] = useState<Clip | undefined>(reaction ?? "wave");
   const size = cellSize("wave");
   useEffect(() => {
-    if (!clip && visible) {
+    if (!clip && visible && !reaction) {
       const idle = window.setTimeout(() => setClip("peek"), 4500);
       return () => clearTimeout(idle);
     }
@@ -146,11 +148,11 @@ export function Owl({ interactive = false }: { interactive?: boolean }) {
     }
     entered.current = true;
     return play(canvas.current!, sheets, clip, () => {
-      if (clip !== "peek") delete sheets[clip];
+      if (reaction || clip !== "peek") delete sheets[clip];
       setClip(queued.current ? "spin" : undefined);
       queued.current = false;
     });
-  }, [visible, sheets, clip]);
+  }, [visible, sheets, clip, reaction]);
 
   function turn() {
     // Let a tap during the greeting start loading the spin immediately.
@@ -161,10 +163,10 @@ export function Owl({ interactive = false }: { interactive?: boolean }) {
     } else setClip("spin");
   }
 
-  return <span className="owl" data-visible={visible}>
+  return <span className="owl" data-visible={visible} data-reaction={reaction}>
     <img src={still} alt="" draggable={false} />
     <canvas ref={canvas} width={size} height={size} aria-hidden="true" />
     {interactive && visible && <button type="button" aria-label="Snurra på ugglan" onClick={turn} />}
-    <i/><i/><i/>
+    {!reaction && <><i/><i/><i/></>}
   </span>;
 }

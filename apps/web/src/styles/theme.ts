@@ -137,6 +137,11 @@ export const keyframes = defineKeyframes({
     "55%": { transform: "scale(.91) rotate(4deg)" },
     "78%": { transform: "scale(1.04)" }
   },
+  "answer-flash": {
+    "0%": { opacity: "0", transform: "scale(.6)" },
+    "24%": { opacity: "1", transform: "scale(1)" },
+    "100%": { opacity: "0", transform: "scale(1.38)" }
+  },
   "answer-miss": {
     "25%": { transform: "translateX(-12%) rotate(16deg)" },
     "50%": { transform: "translateX(6%) rotate(-7deg)" },

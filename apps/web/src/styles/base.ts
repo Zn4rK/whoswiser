@@ -1,5 +1,5 @@
 import { defineGlobalStyles } from "@pandacss/dev";
-import { artRays, panels, radius, raised, space, typography } from "./theme";
+import { panels, radius, raised, space, typography } from "./theme";
 
 export const base = defineGlobalStyles({
   ":root": {
@@ -73,7 +73,9 @@ export const base = defineGlobalStyles({
     fontVariantNumeric: "tabular-nums", overflowWrap: "anywhere",
   },
   ".feature-heading .mode-art": { position: "relative", aspectRatio: "1", pointerEvents: "none" },
-  ".mode-art::before": artRays,
+  ".mode-art .scene": { position: "absolute", inset: "0", width: "100%", height: "100%" },
+  ".mode-art > .piece": { position: "absolute", width: "82%", top: "7%", left: "9%" },
+  ".mode-sofa .mode-art > .piece": { width: "76%", top: "19%", left: "12%" },
   ".owl": {
     display: "block",
     position: "relative",

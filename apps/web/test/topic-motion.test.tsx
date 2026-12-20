@@ -109,6 +109,22 @@ describe("Soffquiz topic intro", () => {
     expect(render(0, { you: null, phase: "reveal", correctChoice: 2 })).not.toContain("data-correct");
   });
 
+  it("reacts to a checked answer only, keeping the player's result personal at reveal", () => {
+    const reveal = { phase: "reveal" as const, correctChoice: 2 };
+    const right = render(5000, { choice: 2, yourAnswerCorrect: true });
+    const wrong = render(0, { ...reveal, choice: 1 });
+    const tv = render(0, { ...reveal, you: null });
+    for (const html of [render(5000, {}, 2), render(5000, { choice: 1 }), render(0, reveal), tv]) {
+      expect(html).not.toContain("data-reaction");
+    }
+    expect(right).toContain('data-reaction="wave"');
+    expect(right).toContain("Rätt! +1 poäng");
+    expect(wrong).toContain('data-reaction="peek"');
+    expect(wrong).toContain("Fel svar");
+    expect(wrong).not.toContain("sofa-flash");
+    for (const html of [right, tv]) expect(html.match(/sofa-flash/g)).toHaveLength(1);
+  });
+
   it("keeps the topic at reconnect, during private feedback and on the public TV reveal", () => {
     for (const html of [
       render(5000), render(5000, { choice: 2, yourAnswerCorrect: true }),

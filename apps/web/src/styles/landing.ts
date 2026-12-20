@@ -111,17 +111,17 @@ export const landing = defineGlobalStyles({
   ".front .mode-duel": panels.duel,
   ".front .mode-all": { backgroundImage: sunshine },
   ".front .mode .mode-art": {
-    position: "absolute", top: "1%", right: "3%", width: "36%", maxWidth: "142px",
+    position: "absolute", top: "3%", right: "3%", width: "38%", maxWidth: "130px",
     aspectRatio: "1", pointerEvents: "none",
   },
   ".front .mode-art .piece": {
-    width: "100%", transition: "transform .3s var(--spring)",
+    transition: "transform .3s var(--spring)",
   },
   ".front .mode b": {
     ...typography.label, display: "inline-flex", fontSize: "15px", padding: `${space.detail} ${space.item}`,
     borderRadius: "2em", background: "#ffffffa6",
   },
-  ".front .mode h3": { fontSize: "clamp(30px,3vw,40px)", margin: `${space.roomy} 0 ${space.tight}` },
+  ".front .mode h3": { fontSize: "clamp(30px,3vw,40px)", margin: `clamp(22px,2.4vw,36px) 0 ${space.tight}` },
   ".front .mode p": { fontSize: "18px", textWrap: "pretty" },
   ".front .guide": {
     borderTop: edge.divider, paddingBlock: "clamp(44px,6vw,84px)", display: "grid",
@@ -283,7 +283,7 @@ export const landing = defineGlobalStyles({
     ".front .guide li p": { fontSize: "17px" },
     ".front .modes h2": { marginBottom: space.roomy },
     ".front .mode": { padding: space.card },
-    ".front .mode .mode-art": { width: "min(32%, 98px)", top: "1%" },
+    ".front .mode .mode-art": { width: "min(34%, 98px)", top: "3%" },
     ".front .mode h3": { marginTop: space.item, fontSize: "32px" },
     ".front .topics ul": { gridTemplateColumns: "1fr" },
   },
