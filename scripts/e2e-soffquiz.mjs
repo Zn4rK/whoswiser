@@ -73,7 +73,8 @@ async function checkType(page) {
   assert.equal(topic.family, "Nunito");
   assert.equal(prompt.family, "Familjen Grotesk Variable");
   assert.equal(answer.family, prompt.family);
-  assert.ok(answer.weight < prompt.weight && prompt.weight <= 600, "Keep answers lighter than the question");
+  assert.equal(prompt.weight, 550);
+  assert.equal(answer.weight, 450);
   assert.ok(answer.size < prompt.size && topic.size < prompt.size, "The question should be the main text");
   assert.equal(timer.numbers, "tabular-nums");
 }
@@ -143,6 +144,18 @@ async function checkTVReveal(browser) {
   };
   socket.send(JSON.stringify(room));
   await checkLayout("wrapped", 0, "Låten spelades in av The Buggles.");
+
+  // A receiver without the local video should still have soft lighting, then
+  // switch to a static background as soon as reduced motion is requested.
+  await page.route("**/*.mp4", route => route.fulfill({ status: 404, body: "" }));
+  const missing = page.waitForResponse(response => response.url().endsWith(".mp4") && response.status() === 404);
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await missing;
+  await checkBackdrop(page, true);
+  await checkTV(page);
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.waitForFunction(() => !document.querySelector("#app").classList.contains("sofa-lit"));
+  await checkBackdrop(page, false);
   await page.close();
 }
 
@@ -249,20 +262,22 @@ async function cast(receiver, code) {
   assert.equal(await receiver.evaluate(() => window.stops), 0, "Allow other senders and brief network drops");
 }
 
-// Check the actual illustration, independently of the muted background video.
-async function checkMargins(page, moving) {
-  const art = await page.locator(".sofa-margins svg").first().evaluate(icon => {
-    const style = getComputedStyle(icon);
+// Verify playback as well as the fallback, so a stopped video cannot pass as motion.
+async function checkBackdrop(page, moving) {
+  const state = await page.locator("#app").evaluate(root => {
+    const video = root.querySelector(".sofa-aurora");
+    const fallback = getComputedStyle(root, "::after");
     return {
-      running: style.animationName === "sofa-sway" && style.animationPlayState === "running",
-      transform: style.transform,
+      video: video && !video.hidden && !video.paused ? video.currentTime : null,
+      gradient: fallback.animationName === "sofa-drift" && fallback.animationPlayState === "running",
+      transform: fallback.transform,
     };
   });
-  assert.equal(art.running, moving, "Margin motion must follow TV activity and reduced motion");
-  if (moving) {
-    await page.waitForFunction(initial => {
-      return getComputedStyle(document.querySelector(".sofa-margins svg")).transform !== initial;
-    }, art.transform);
+  assert.equal(state.video !== null || state.gradient, moving, "TV lighting must follow activity and reduced motion");
+  if (state.video !== null) {
+    await page.waitForFunction(time => document.querySelector(".sofa-aurora").currentTime !== time, state.video);
+  } else if (state.gradient) {
+    await page.waitForFunction(before => getComputedStyle(document.querySelector("#app"), "::after").transform !== before, state.transform);
   }
 }
 
@@ -281,7 +296,7 @@ async function checkAwake(receiver) {
   });
   assert.equal(await receiver.evaluate(() => window.locks), 0);
   assert.equal(await receiver.locator(".sofa-aurora").evaluate((video) => video.paused), true);
-  await checkMargins(receiver, false);
+  await checkBackdrop(receiver, false);
   await receiver.evaluate(() => {
     window.standby = "awake";
     window.castVisibility = "hidden";
@@ -309,7 +324,7 @@ async function stopCast(receiver, code) {
   assert.equal(await receiver.evaluate(() => window.locks), 0, "Release the TV wake lock immediately");
   assert.equal(await receiver.evaluate(() => window.saver.at(-1)), 1);
   assert.equal(await receiver.locator("video.sofa-aurora").count(), 0);
-  assert.equal(await receiver.locator(".sofa-margins").count(), 0, "Remove the moving illustrations on shutdown");
+  await checkBackdrop(receiver, false);
   assert.equal(await receiver.locator("#app").innerText(), "", "Late messages must not restart the receiver");
 }
 
@@ -509,8 +524,8 @@ async function play(browser, client) {
   const qr = receiver.locator(".sofa-invite img");
   const qrPosition = await qr.boundingBox();
   assert.ok(qrPosition);
-  await Promise.all([checkMargins(receiver, true), checkMargins(tv, false)]);
-  assert.deepEqual(await qr.boundingBox(), qrPosition, "The QR code must stay fixed while the decorations move");
+  await Promise.all([checkBackdrop(receiver, true), checkBackdrop(tv, false), checkBackdrop(mira, false)]);
+  assert.deepEqual(await qr.boundingBox(), qrPosition, "The QR code must stay fixed while the TV light moves");
   assert.equal(await tv.locator(".sofa-poll strong").innerText(), "Musik");
   await shot(mira, "voted");
   await shot(tv, "tv");
@@ -562,7 +577,7 @@ async function play(browser, client) {
     }
     if (index === 0) {
       await Promise.all(all.map(checkType));
-      await Promise.all([checkMargins(receiver, true), checkMargins(tv, false)]);
+      await Promise.all([checkBackdrop(receiver, true), checkBackdrop(tv, false)]);
       await shot(mira, "phone");
       await shot(tv, "tv-question");
       await shot(receiver, "cast-question");
@@ -633,7 +648,7 @@ async function play(browser, client) {
   assert.equal(current.phase, "finished");
   assert.deepEqual(Object.fromEntries(current.players.map(p => [p.name, p.score])), scores);
   await waitForAll(".sofa-board");
-  await checkMargins(receiver, false);
+  await checkBackdrop(receiver, false);
   assert.equal(await receiver.evaluate(() => window.locks), 0);
   assert.equal(await receiver.locator(".sofa-aurora").evaluate((video) => video.paused), true);
   assert.equal(await receiver.evaluate(() => window.saver.at(-1)), 1);

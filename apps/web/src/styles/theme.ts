@@ -60,9 +60,9 @@ export const typography = {
   topic: { fontFamily: "var(--display)", fontWeight: "700", letterSpacing: "-.015em", lineHeight: "1.15" },
   number: { fontFamily: "var(--display)", fontWeight: "700", fontVariantNumeric: "tabular-nums", lineHeight: "1" },
   heading: { fontFamily: "var(--body)", fontWeight: "600", letterSpacing: "-.025em", lineHeight: "1.14" },
-  prompt: { fontFamily: "var(--body)", fontWeight: "600", letterSpacing: "-.015em", lineHeight: "1.2" },
+  prompt: { fontFamily: "var(--body)", fontWeight: "550", letterSpacing: "-.015em", lineHeight: "1.2" },
   action: { fontFamily: "var(--body)", fontWeight: "600", letterSpacing: "0", lineHeight: "1.2" },
-  answer: { fontFamily: "var(--body)", fontWeight: "500", letterSpacing: "0", lineHeight: "1.2" },
+  answer: { fontFamily: "var(--body)", fontWeight: "450", letterSpacing: "0", lineHeight: "1.2" },
   label: { fontFamily: "var(--body)", fontWeight: "500", lineHeight: "1.25" },
   body: { fontFamily: "var(--body)", fontWeight: "400", lineHeight: "1.45" },
 } as const;
@@ -90,10 +90,6 @@ export const keyframes = defineKeyframes({
     "60%": {
       scale: "1.07"
     }
-  },
-  "sofa-sway": {
-    from: { transform: "translate3d(-9%, -11%, 0) rotate(-8deg)" },
-    to: { transform: "translate3d(9%, 11%, 0) rotate(9deg)" }
   },
   "sofa-drift": {
     from: {

@@ -60,29 +60,6 @@ function Welcome({ room, cancelled }: { room: RoomView; cancelled: boolean }) {
   </Intro>;
 }
 
-// Keep the illustrations mounted between questions. Only the margins move on TV.
-const margins = <div className="sofa-margins" aria-hidden="true">
-  <svg viewBox="0 0 120 150" fill="#EEE8FF" stroke="#B9A5F8" strokeWidth="6" strokeLinejoin="round">
-    <g transform="rotate(-16 60 75)">
-      <path d="M15 49C16-5 106-8 106 47C106 76 72 77 72 96H45C45 63 77 64 77 48C77 30 43 29 43 51Z"/>
-      <circle cx="58" cy="123" r="14"/>
-    </g>
-  </svg>
-  <svg viewBox="0 0 120 120" fill="#FFDC78">
-    <path d="M43 0 72 37 120 43 82 73 76 120 47 82 0 76 37 47Z"/>
-  </svg>
-  <svg viewBox="0 0 144 116" fill="none" stroke="#88E1C5" strokeWidth="18" strokeLinecap="round" strokeLinejoin="round">
-    <path d="m9 73 45-54 15 79 66-56"/>
-  </svg>
-  <svg viewBox="0 0 170 155" fill="none">
-    <g transform="rotate(19 85 77)">
-      <rect x="39" y="23" width="116" height="129" rx="18" fill="#CFBEFF"/>
-      <rect x="25" y="10" width="116" height="129" rx="18" fill="#EEE8FF" stroke="#AC95F5" strokeWidth="4"/>
-      <path d="M49 40h65M49 62h40" stroke="#C9B6FE" strokeWidth="10" strokeLinecap="round"/>
-    </g>
-  </svg>
-</div>;
-
 type RoomProps = { root: HTMLElement; mode: "tv" | "play" | "cast"; code?: string };
 type Session = { room: RoomView; cancelled: boolean; deadline: number };
 const noTick = () => {};
@@ -156,7 +133,6 @@ export function Room({ root, mode, code: initial }: RoomProps) {
   useLayoutEffect(() => {
     root.className = "sofa " + (tv ? "tv" : "phone");
     document.title = "Soffquiz · " + APP_NAME;
-    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", "#b8e4ff");
     if (tv) {
       awake.current = tvWakeLock(root);
       const resize = () => fitTV(root);
@@ -245,7 +221,6 @@ export function Room({ root, mode, code: initial }: RoomProps) {
     answer={choice => connection.current?.send({ type: "answer", game: room.game, index: room.index, choice })} />;
 
   return <>
-    {margins}
     <main>{content}</main>
     {guest && room?.you && <GuestControls key={room.code + "-" + room.game} view={room} leave={leave} voting={pending?.type === "vote"}
       vote={vote => connection.current?.send({ type: "vote", game: room.game, ...vote })} />}

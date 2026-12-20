@@ -18,22 +18,6 @@ export const sofa = defineGlobalStyles({
     alignItems: "center",
     fontSize: "clamp(18px, 3.2vmin, 50px)"
   },
-  ".sofa-margins": {
-    position: "fixed",
-    inset: "0",
-    overflow: "hidden",
-    pointerEvents: "none",
-    zIndex: "-1"
-  },
-  ".sofa-margins svg": { position: "absolute", height: "auto" },
-  ".sofa-margins svg:first-child": { width: "14vmin", left: "-4vmin", top: "7%" },
-  ".sofa-margins svg:nth-child(2)": { width: "17vmin", right: "-4vmin", top: "-3vmin" },
-  ".sofa-margins svg:nth-child(3)": { width: "18vmin", left: "-5vmin", bottom: "8%" },
-  ".sofa-margins svg:last-child": { width: "20vmin", right: "-6vmin", bottom: "-6vmin" },
-  ".sofa.phone .sofa-margins": { opacity: ".65" },
-  ".sofa.phone .sofa-margins svg:first-child": { left: "-9vmin", top: "19%" },
-  ".sofa.phone .sofa-margins svg:nth-child(2)": { right: "-10vmin", top: "34%" },
-  ".sofa.phone .sofa-margins svg:nth-child(3)": { left: "-12vmin" },
   ".sofa.tv .sofa-aurora, .sofa.tv.sofa-lit::after": {
     position: "fixed",
     inset: "0",
@@ -45,11 +29,7 @@ export const sofa = defineGlobalStyles({
     zIndex: "-2"
   },
   "@media (prefers-reduced-motion: no-preference)": {
-    // The illustrations only move at the edges. No QR code or text is transformed.
-    ".sofa.tv .sofa-margins svg": { animation: "sofa-sway 7s ease-in-out infinite alternate paused" },
-    ".sofa.tv .sofa-margins svg:nth-child(even)": { animationDelay: "-5s", animationDuration: "9s" },
-    ".sofa.tv .sofa-margins svg:nth-child(n+3)": { animationDirection: "alternate-reverse" },
-    ".sofa.tv.sofa-lit .sofa-margins svg": { animationPlayState: "running" },
+    // Only the TV has a moving wash of light. Use CSS if the silent loop cannot play.
     ".sofa.tv.sofa-lit:not(.sofa-playing)::after": {
       content: "\"\"",
       background: "radial-gradient(ellipse closest-side, #7941e3, transparent)",
