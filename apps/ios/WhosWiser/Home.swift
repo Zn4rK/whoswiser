@@ -13,7 +13,7 @@ struct WelcomeView: View {
             ScrollView {
                 VStack(spacing: Space.section) {
                     Spacer(minLength: 0)
-                    BrandTitle(size: 46).padding(.top, Space.page)
+                    BrandTitle(size: geo.size.width < 375 ? 39 : 46).padding(.top, Space.page)
                     let side = min(226, max(140, geo.size.height * 0.27))
                     Owl(interactive: true).frame(width: side, height: side)
                         .background {
@@ -62,7 +62,7 @@ struct WelcomeView: View {
     private var nickname: some View {
         VStack(spacing: Space.row) {
             HStack(spacing: Space.compact) {
-                Text("Vad vill du kallas?").font(.sectionHeading)
+                Text("Vad vill du kallas?").font(.sectionHeading).lineLimit(1).minimumScaleFactor(0.78)
                 Spacer()
                 Text("\(trimmed.utf16.count)/16").font(.gameLabel(14))
                     .foregroundStyle(trimmed.utf16.count > 16 ? Color.red : Color.muted)
@@ -159,10 +159,10 @@ struct HomeView: View {
             Spacer(minLength: 0)
             Button { game.openFeature(.join(game.pendingCode)) } label: {
                 Label("Duellkod", systemImage: "number").font(.gameLabel(16))
-                    .padding(.horizontal, Space.row).frame(height: Layout.target)
+                    .padding(.horizontal, Space.row).frame(minHeight: Layout.target)
                     .panel(.white, radius: Layout.target / 2)
             }
-            .fixedSize()
+            .fixedSize(horizontal: true, vertical: false)
             .accessibilityLabel("Ange duellkod")
             .accessibilityHint(game.signedIn ? "" : "Kräver konto")
             .accessibilityIdentifier("enter-duel-code")

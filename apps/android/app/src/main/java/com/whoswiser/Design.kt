@@ -24,10 +24,15 @@ import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.drawscope.scale
 import androidx.compose.ui.graphics.drawscope.translate
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.style.*
 import androidx.compose.ui.unit.*
@@ -56,7 +61,11 @@ val Apricot = Color(0xFFFFD276)
 val SelectedTab = Color(0xFFF1E3FF)
 val Pink = Color(0xFFF9C9CF)
 val Lavender = Color(0xFFDDC5FB)
-val palette = listOf(Lavender, Mint, Sun, Pink, Apricot)
+private val lobbyColors = listOf(Mint, Lavender, Pink, Sun, Apricot)
+
+// Iterate UTF-16 code units so the same player keeps their colour across clients.
+internal fun lobbyColor(name: String): Color =
+    lobbyColors[name.fold(0) { index, unit -> (index * 3 + unit.code) % lobbyColors.size }]
 
 /** Match screen gutters to section spacing. Tighten only inside related groups. */
 internal object Space {
@@ -111,14 +120,22 @@ internal fun GameArt(art: Int, size: Int, modifier: Modifier = Modifier) {
     }
 }
 
+/** Allow labels and user-entered names more room at larger font sizes. */
+@Composable
+internal fun compactWidth() = LocalConfiguration.current.screenWidthDp < 360 * LocalDensity.current.fontScale.coerceAtLeast(1f)
+
 /** Secondary screens keep one illustration beside a left-aligned title. */
 @Composable
 internal fun FeatureRow(
     color: Color, art: @Composable (Int) -> Unit, leadingAvatar: Boolean = false,
-    content: @Composable ColumnScope.() -> Unit,
+    modifier: Modifier = Modifier, content: @Composable ColumnScope.() -> Unit,
 ) {
-    val size = if (leadingAvatar) 60 else 76
-    Row(Modifier.fillMaxWidth().featurePanel(color, trailingArt = if (leadingAvatar) null else size.dp).padding(Space.panel),
+    val size = when {
+        compactWidth() -> 52
+        leadingAvatar -> 60
+        else -> 76
+    }
+    Row(modifier.fillMaxWidth().featurePanel(color, trailingArt = if (leadingAvatar) null else size.dp).padding(Space.panel),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
         if (leadingAvatar) art(size)
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.micro), content = content)
@@ -198,7 +215,7 @@ fun Tile(
 @Composable
 fun CTA(label: String, enabled: Boolean = true, action: () -> Unit) {
     Row(Modifier.fillMaxWidth().tilePress(action, enabled).background(Ink, CircleShape)
-        .padding(horizontal = Space.panel, vertical = Space.group),
+        .padding(horizontal = if (compactWidth()) Space.item else Space.panel, vertical = Space.group),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.Center) {
         Title(label, 17, Color.White, centered = true, modifier = Modifier.weight(1f, fill = false), style = QuizType.action)
         Spacer(Modifier.width(Space.item))
@@ -212,14 +229,14 @@ fun Header(label: String, back: () -> Unit, end: @Composable RowScope.() -> Unit
         IconButton(onClick = back, modifier = Modifier.surfaceFace(Color.White, CircleShape)) {
             Icon(Icons.AutoMirrored.Rounded.ArrowBack, "Tillbaka", tint = Ink)
         }
-        Title(label, modifier = Modifier.weight(1f), style = QuizType.topBar)
+        Title(label, modifier = Modifier.weight(1f).semantics { heading() }, style = QuizType.topBar)
         end()
     }
 }
 
 @Composable
 fun Avatar(name: String, color: Color = Lavender, size: Int = 40) {
-    Box(Modifier.size(size.dp).background(color, CircleShape), contentAlignment = Alignment.Center) {
+    Box(Modifier.size(size.dp).background(color, CircleShape).clearAndSetSemantics { }, contentAlignment = Alignment.Center) {
         Title(name.take(1).uppercase(), size / 2, style = QuizType.label)
     }
 }

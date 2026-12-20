@@ -115,29 +115,59 @@ struct SofaScreen: View {
 
     private func welcome(_ size: CGSize) -> some View {
         let wide = size.width > size.height
-        let span = min(size.width, size.height)
-        let layout = wide ? AnyLayout(HStackLayout(spacing: Space.bottom)) : AnyLayout(VStackLayout(spacing: Space.section))
+        let span = min(size.width, size.height * (wide ? 1 : 0.64))
+        let layout = wide ? AnyLayout(HStackLayout(spacing: Space.page)) : AnyLayout(VStackLayout(spacing: Space.row))
+        let names = room.players.map(\.name)
         return layout {
-            VStack(spacing: max(Space.compact, span * 0.035)) {
-                Owl().frame(height: span * (wide ? 0.38 : 0.32))
-                Text("Häng med!").font(.heading(min(60, span * 0.14))).foregroundStyle(Color.accentPlum)
-                Text("Skanna för att gå med och rösta.").font(.gameText(min(32, max(17, span * 0.07))))
-                    .multilineTextAlignment(.center).lineLimit(2).minimumScaleFactor(0.78)
-                if let voting = room.voting {
-                    Text("\(room.questionCount) • \(voting.summary)").foregroundStyle(Color.accentPlum)
-                        .font(.gameLabel(min(25, span * 0.063))).multilineTextAlignment(.center)
-                        .lineLimit(2).minimumScaleFactor(0.75)
-                } else if !room.players.isEmpty {
-                    Text(room.players.map(\.name).prefix(4).joined(separator: "  ·  "))
-                        .lineLimit(1).font(.gameText(min(25, span * 0.068)))
+            VStack(spacing: max(Space.detail, span * 0.025)) {
+                Owl().frame(height: span * (wide ? 0.39 : 0.28))
+                Text("Häng med!").font(.heading(min(60, span * 0.14)))
+                    .lineLimit(1).minimumScaleFactor(0.75).accessibilityAddTraits(.isHeader)
+                if !names.isEmpty {
+                    roster(names, size: min(27, span * 0.073))
                 }
-            }.frame(maxWidth: .infinity)
+                if let voting = room.voting {
+                    Text("\(room.questionCount) • \(voting.summary)")
+                        .font(.gameText(min(25, span * 0.065)))
+                        .lineLimit(2).minimumScaleFactor(0.75)
+                }
+            }
+            .multilineTextAlignment(.center).frame(maxWidth: .infinity)
             if let qr {
-                let length = min(wide ? size.width * 0.42 : size.width * 0.84,
-                                 size.height * (wide ? 0.91 : 0.47))
-                RoomQR(image: qr, code: room.code, side: length)
+                let width = size.width * (wide ? 0.47 : 0.96)
+                let height = size.height * (wide ? 0.98 : 0.53)
+                let side = min(width * 0.90, height * 0.81)
+                VStack(spacing: height * 0.025) {
+                    Text("Skanna för att spela och rösta").font(.heading(min(32, height * 0.077)))
+                        .lineLimit(1).minimumScaleFactor(0.68).padding(.horizontal, Space.item)
+                    RoomQR(image: qr, code: room.code, side: side)
+                }
+                .frame(width: width, height: height)
+                .feature(.rose, source: UnitPoint(x: 0.54, y: 0.56), radius: min(42, span * 0.10))
             }
         }.frame(width: size.width, height: size.height)
+    }
+
+    private func roster(_ names: [String], size: CGFloat) -> some View {
+        func row(_ limit: Int) -> some View {
+            HStack(spacing: size * 0.35) {
+                ForEach(names.prefix(limit), id: \.self) { name in
+                    Text(verbatim: name).padding(.horizontal, size * 0.58)
+                        .padding(.vertical, size * 0.16)
+                        .background(Color.roomPlayer(name), in: Capsule())
+                }
+                if names.count > limit { Text("+\(names.count - limit)").fixedSize() }
+            }
+        }
+        return ViewThatFits(in: .horizontal) {
+            if names.count >= 4 { row(4).fixedSize() }
+            if names.count >= 3 { row(3).fixedSize() }
+            if names.count >= 2 { row(2).fixedSize() }
+            row(1).minimumScaleFactor(0.68)
+        }
+        .font(.gameLabel(size)).lineLimit(1)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(names.joined(separator: ", "))
     }
 
     private func board(_ q: Question, _ clock: RoomQuestionClock, size: CGSize, scale: CGFloat) -> some View {
@@ -244,7 +274,8 @@ struct SofaScreen: View {
         } else {
             HStack(spacing: Space.item) {
                 if room.phase == .lobby {
-                    Label("\(room.players.count) spelare", systemImage: "person.2.fill")
+                    Label("\(room.players.count) i soffan", systemImage: "person.2.fill")
+                        .pop(on: room.players.count)
                 } else if room.phase == .reveal {
                     Button { showAnswers.toggle() } label: {
                         Label(showAnswers ? "Visa frågan" : "Alla svar", systemImage: showAnswers ? "rectangle.grid.2x2" : "list.bullet")
@@ -305,7 +336,7 @@ struct SofaScreen: View {
                     ForEach(room.players.indices, id: \.self) { i in
                         let guest = room.players[i]
                         HStack {
-                            Avatar(name: guest.name, color: i.isMultiple(of: 2) ? .sun : .sea, size: 33 * scale)
+                            Avatar(name: guest.name, color: .roomPlayer(guest.name), size: 33 * scale)
                             Text(guest.name)
                             Spacer()
                             Text("\(guest.score) p")

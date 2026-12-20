@@ -108,11 +108,11 @@ private struct Conversation: View {
             Avatar(name: person.name, color: .lavender, size: 38)
             VStack(alignment: .leading, spacing: 1) {
                 Text(verbatim: person.name).font(.topBarTitle)
-                    .lineLimit(1).minimumScaleFactor(0.74)
+                    .lineLimit(1).minimumScaleFactor(0.74).accessibilityAddTraits(.isHeader)
                 if social.offline {
                     Text("Återansluter …").font(.gameText(13)).foregroundStyle(Color.muted)
                 }
-            }
+            }.layoutPriority(1)
             Spacer(minLength: 0)
             Button { challenge = true } label: {
                 ViewThatFits(in: .horizontal) {
@@ -127,7 +127,7 @@ private struct Conversation: View {
             }.accessibilityLabel("Utmana").accessibilityIdentifier("chat-challenge")
                 .disabled(outbox != nil || social.pending != nil)
             SafetyMenu(person: person, prompt: $safety)
-        }.padding(.horizontal, Space.row).padding(.vertical, Space.item)
+        }.padding(.horizontal, Space.row).padding(.vertical, Space.compact)
     }
 
     private var thread: some View {
@@ -270,6 +270,7 @@ private struct Conversation: View {
                     Image(systemName: "paperplane.fill").font(.system(size: 19, weight: .semibold))
                         .foregroundStyle(canSend ? .white : Color.muted)
                         .frame(width: 48, height: 48).panel(canSend ? .ink : .mist)
+                        .animation(reduced ? nil : .easeOut(duration: 0.12), value: canSend)
                 }.accessibilityLabel("Skicka").accessibilityIdentifier("chat-send").disabled(!canSend)
             }
         }.padding(.horizontal, Space.row).padding(.vertical, Space.item).background(Color.paper)

@@ -164,9 +164,10 @@ private fun CategoryRow(
     },
 ) {
     Tile(modifier, action = action, enabled = enabled, radius = ShapeSize.action,
-        padding = Space.item, horizontalPadding = Space.group) {
-        Row(horizontalArrangement = Arrangement.spacedBy(Space.item), verticalAlignment = Alignment.CenterVertically) {
-            TopicIcon(category)
+        padding = Space.item, horizontalPadding = if (compactWidth()) Space.item else Space.group) {
+        Row(horizontalArrangement = Arrangement.spacedBy(if (compactWidth()) Space.tight else Space.item),
+            verticalAlignment = Alignment.CenterVertically) {
+            TopicIcon(category, if (compactWidth()) 30 else 36)
             Title(category, modifier = Modifier.weight(1f), style = QuizType.category)
             trailing()
         }
@@ -183,19 +184,13 @@ fun Browse(game: Game, page: Screen.Browse) {
         LazyColumn(Modifier.weight(1f).fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(Space.item),
             contentPadding = PaddingValues(bottom = if (page.failed) Space.item else Space.section)) {
             item {
-                Box(Modifier.fillMaxWidth().tilePress({ game.plan(null) }, choices.available(null))
-                    .featurePanel(leadingArt = true).padding(Space.panel)) {
-                    Row(verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(Space.group)) {
-                        GameArt(R.drawable.trophy, 72)
-                        Column(Modifier.weight(1f)) {
-                            Title(MIXED, 25)
-                            Copy("10 frågor från olika kategorier", Ink)
-                            Box(Modifier.fillMaxWidth().height(22.dp)) {
-                                pool?.let {
-                                    FitText(it.mixedStatus, Modifier.fillMaxSize(), 14, Ink, TextAlign.Start)
-                                }
-                            }
+                FeatureRow(Apricot, { GameArt(R.drawable.trophy, it) },
+                    modifier = Modifier.fillMaxWidth().tilePress({ game.plan(null) }, choices.available(null))) {
+                    Title(MIXED, 25)
+                    Copy("10 frågor från olika kategorier", Ink)
+                    Box(Modifier.fillMaxWidth().height(22.dp)) {
+                        pool?.let {
+                            FitText(it.mixedStatus, Modifier.fillMaxSize(), 14, Ink, TextAlign.Start)
                         }
                     }
                 }
@@ -204,7 +199,7 @@ fun Browse(game: Game, page: Screen.Browse) {
             items(choices.topics, key = { it }) { category ->
                 CategoryRow(category, action = { game.plan(category) }, enabled = choices.available(category)) {
                     // A fixed slot avoids a label reflow or shifted tap targets on the first fetch.
-                    Box(Modifier.size(60.dp, 32.dp), contentAlignment = Alignment.CenterEnd) {
+                    Box(Modifier.size(if (compactWidth()) 48.dp else 60.dp, 32.dp), contentAlignment = Alignment.CenterEnd) {
                         val shelf = choices.shelves[category]
                         if (shelf != null) FitText("${shelf.setsPlayed} / ${shelf.setsTotal}",
                             Modifier.fillMaxSize(), 14, Muted, TextAlign.End)
@@ -233,7 +228,7 @@ fun Ready(game: Game, ticket: Ticket) {
             Title(ticket.category ?: MIXED, 21)
         }
     }
-    Copy("${ticket.questionCount} frågor. Flest rätt vinner och vid lika resultat avgör tiden.", centered = true)
+    Copy("${ticket.questionCount} frågor. Flest rätt vinner och vid lika resultat avgör tiden.", modifier = Modifier.fillMaxWidth())
     if (ticket.answered > 0) {
         Copy("${ticket.answered} av ${ticket.questionCount} besvarade")
     }
@@ -300,10 +295,11 @@ fun Profile(game: Game, profile: Profile) {
                 TopicIcon(row.category)
                 Spacer(Modifier.width(Space.item))
                 Title(row.category, modifier = Modifier.weight(1f), style = QuizType.category)
-                if (row.answered > 0) Tag("Nivå ${row.level}")
+                if (row.answered > 0 && !compactWidth()) Tag("Nivå ${row.level}")
             }
             if (row.answered == 0) Copy("Inte spelad ännu", size = 14)
             else {
+                if (compactWidth()) Title("Nivå ${row.level}", 15, Accent, style = QuizType.action)
                 Bar(row.skill)
                 Copy("${row.correct} av ${row.answered} rätt · ${seconds(row.avgMs)} i snitt", size = 14)
                 row.percentile?.let { Copy("Bättre än ${it.roundToInt()} % av spelarna", Good, size = 14) }

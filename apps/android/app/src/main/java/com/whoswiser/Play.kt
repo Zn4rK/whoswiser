@@ -13,6 +13,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.*
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalHapticFeedback
+import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.delay
@@ -23,6 +25,8 @@ fun Play(game: Game, page: Screen.Play) {
     val answer = page.answer
     val haptic = LocalHapticFeedback.current
     val intro = rememberIntro(page.start, page.pick)
+    val compact = LocalConfiguration.current.screenHeightDp < 730 || LocalDensity.current.fontScale > 1.15f
+    val gap = if (compact) Space.tight else Space.item
     var elapsed by remember(page.start) { mutableLongStateOf(SystemClock.elapsedRealtime() - page.start) }
     LaunchedEffect(page.start, page.locked) {
         while (!page.locked) {
@@ -63,13 +67,13 @@ fun Play(game: Game, page: Screen.Play) {
     // The title, question and choices keep the same layout through the verdict.
     val waiting by remember(page.start) { derivedStateOf { elapsed < 0 } }
     val conceal = if (waiting) Modifier.clearAndSetSemantics { } else Modifier
-    Column(Modifier.fillMaxWidth().questionPanel(intro).padding(Space.panel),
-        verticalArrangement = Arrangement.spacedBy(Space.item)) {
+    Column(Modifier.fillMaxWidth().questionPanel(intro, compact).padding(if (compact) Space.group else Space.panel),
+        verticalArrangement = Arrangement.spacedBy(gap)) {
         MovingTopic(q, intro, originTop = 100.dp, pick = page.pick)
         Title(q.question, questionSize(q.question), modifier = Modifier.fillMaxWidth().then(conceal).reveal(intro),
             style = QuizType.question)
     }
-    Column(conceal, verticalArrangement = Arrangement.spacedBy(Space.item)) {
+    Column(conceal, verticalArrangement = Arrangement.spacedBy(gap)) {
         q.options.forEachIndexed { index, text ->
             val selected = page.choice == index
             val right = answer?.correctChoice == index
@@ -80,7 +84,7 @@ fun Play(game: Game, page: Screen.Play) {
                 else -> AnswerMark.None
             }
             Box(Modifier.reveal(intro, index)) {
-                Option(index, text, mark, celebrate = selected && right,
+                Option(index, text, mark, celebrate = selected && right, slim = compact,
                     action = if (waiting || page.locked) null else ({ game.answer(page, index) }))
             }
         }
@@ -121,9 +125,10 @@ fun Play(game: Game, page: Screen.Play) {
 @Composable
 internal fun Option(
     index: Int, text: String, mark: AnswerMark, voters: List<AnswerVoter> = emptyList(),
-    celebrate: Boolean = false, compact: Boolean = false, reserveNames: Boolean = false, action: (() -> Unit)? = null,
+    celebrate: Boolean = false, compact: Boolean = false, reserveNames: Boolean = false, slim: Boolean = false,
+    action: (() -> Unit)? = null,
 ) {
-    val inset = if (compact || reserveNames) Space.tight else Space.item
+    val inset = if (compact || reserveNames || slim) Space.tight else Space.item
     Box(Modifier.fillMaxWidth().tilePress(action)
         .answerFace(mark, RoundedCornerShape(ShapeSize.action.dp)).padding(inset)) {
         // A single row of names fits without shifting the other answers down on reveal.

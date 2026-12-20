@@ -68,17 +68,17 @@ internal fun namePages(widths: List<Int>, available: Int, gap: Int, rowsPerPage:
  * expose everyone at once to screen readers and in the scrollable Allas svar view. */
 @OptIn(ExperimentalFoundationApi::class)
 @Composable
-internal fun MirroredNames(names: List<String>, big: Boolean, onColor: Boolean) {
+internal fun MirroredNames(names: List<String>, big: Boolean, onColor: Boolean, lobby: Boolean = false) {
     if (names.isEmpty()) return
     val measurer = rememberTextMeasurer()
     val density = LocalDensity.current
-    val style = nameStyle.copy(color = Ink, fontSize = if (big) 15.sp else 14.sp)
+    val style = nameStyle.copy(color = Ink, fontSize = if (lobby) 17.sp else if (big) 15.sp else 14.sp)
     BoxWithConstraints(Modifier.fillMaxWidth().clearAndSetSemantics {
         contentDescription = names.joinToString(", ")
     }) {
         val width = constraints.maxWidth
         val rowHeight = if (maxHeight < 54.dp) 19.dp else if (big) 25.dp else 23.dp
-        val limit = if (maxHeight >= 110.dp) 2 else 1
+        val limit = if (maxHeight >= (if (lobby) 56.dp else 110.dp)) 2 else 1
         val widths = remember(names, measurer, style, density) {
             val padding = with(density) { Space.tight.roundToPx() * 2 }
             names.map { name -> measurer.measure(name, style, softWrap = false, maxLines = 1).size.width + padding }
@@ -97,10 +97,12 @@ internal fun MirroredNames(names: List<String>, big: Boolean, onColor: Boolean) 
         Column(Modifier.padding(top = 2.dp).height(rowHeight * rows + Space.micro * (rows - 1)),
             verticalArrangement = Arrangement.spacedBy(Space.micro)) {
             for (row in pages[page]) {
-                Row(Modifier.fillMaxWidth().height(rowHeight), horizontalArrangement = Arrangement.spacedBy(pillGap)) {
+                Row(Modifier.fillMaxWidth().height(rowHeight),
+                    horizontalArrangement = Arrangement.spacedBy(pillGap, if (lobby) Alignment.CenterHorizontally else Alignment.Start)) {
                     for (i in row) {
                         val span = with(density) { minOf(widths[i], width).toDp() }
-                        Box(Modifier.width(span).fillMaxHeight().background(pillColor(onColor), CircleShape)
+                        val color = if (lobby) lobbyColor(names[i]) else pillColor(onColor)
+                        Box(Modifier.width(span).fillMaxHeight().background(color, CircleShape)
                             .padding(horizontal = Space.tight), contentAlignment = Alignment.Center) {
                             BasicText(names[i], style = style, softWrap = false, maxLines = 1,
                                 autoSize = TextAutoSize.StepBased(4.sp, style.fontSize, .5.sp))

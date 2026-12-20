@@ -3,6 +3,7 @@ package com.whoswiser
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -14,6 +15,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.scale
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.unit.dp
@@ -30,16 +32,24 @@ internal fun AnswerFacts(
     if (note == null && link == null && !hasStats && time == null && opponent == null) return
 
     Tile(Modifier.arrive(), padding = Space.group, radius = ShapeSize.action) {
-        if (hasStats) Row(verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
-            FactBulb()
-            if (level != null) Text(level, Modifier.background(Mist, CircleShape)
-                .padding(horizontal = Space.item, vertical = Space.micro), color = Accent, style = QuizType.label)
-            if (summary != null) Text(summary, Modifier.weight(1f), color = Ink, style = QuizType.label)
+        if (hasStats) BoxWithConstraints(Modifier.fillMaxWidth()) {
+            val stacked = maxWidth < 266.dp * LocalDensity.current.fontScale && level != null && summary != null
+            Column(verticalArrangement = Arrangement.spacedBy(Space.tight)) {
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
+                    FactBulb()
+                    if (level != null) Text(level, Modifier.background(Mist, CircleShape)
+                        .padding(horizontal = Space.item, vertical = Space.micro), color = Accent, style = QuizType.label)
+                    if (summary != null && !stacked) Text(summary, Modifier.weight(1f), color = Ink, style = QuizType.label)
+                }
+                if (stacked) Text(summary, color = Ink, style = QuizType.label)
+            }
         }
-        if (note != null) Row(horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
-            if (!hasStats) FactBulb()
-            Copy(note, Ink, modifier = Modifier.weight(1f))
+        if (note != null) {
+            Row(horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
+                if (!hasStats) FactBulb()
+                Copy(note, Ink, size = 17, modifier = Modifier.weight(1f))
+            }
+            if (time != null || opponent != null || link != null) HorizontalDivider(color = Edge)
         }
         if (time != null) Copy(time, size = 14)
         if (opponent != null) Copy(opponent, size = 15)

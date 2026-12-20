@@ -38,33 +38,20 @@ struct RoomBallot: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: Space.row) {
                     FeatureHeading(title: "Flest röster vinner", icon: .sofa, color: .rose,
-                                   detail: "Rösta på antal frågor, ämnen eller båda.")
-                    Text("Antal frågor").font(.sectionHeading).padding(.top, Space.compact)
-                    HStack(spacing: Space.item) {
-                        ForEach(voting.counts, id: \.self) { value in
-                            let active = !custom && value == count
-                            Button {
-                                typing = false
-                                custom = false
-                                countText = active ? "" : String(value)
-                            } label: {
-                                Text("\(value)").font(.gameLabel(18)).frame(maxWidth: .infinity, minHeight: Layout.target)
-                                    .panel(active ? .rose : .white, radius: 22, edge: active ? .ink : nil)
-                            }
-                            .accessibilityValue(active ? "Valt" : "")
-                            .accessibilityIdentifier("vote-count-\(value)")
+                                   detail: "Välj antal frågor, ämnen eller båda.")
+                    Text("Antal frågor").font(.sectionHeading).accessibilityAddTraits(.isHeader)
+                    amountChoices
+                    VStack(alignment: .leading, spacing: Space.detail) {
+                        HStack(alignment: .firstTextBaseline) {
+                            Text("Ämnen").font(.sectionHeading).accessibilityAddTraits(.isHeader)
+                            Spacer()
+                            Text("\(selected.count) av 3 valda").font(.gameLabel(15))
+                                .foregroundStyle(Color.accentPlum).pop(on: selected.count)
                         }
+                        Text("Blandat ger frågor från alla ämnen.")
+                            .font(.gameCaption).foregroundStyle(Color.muted)
                     }
-                    customAmount
-                    HStack {
-                        Text("Välj upp till tre ämnen").font(.sectionHeading)
-                        Spacer()
-                        Text("\(selected.count)/3").font(.gameLabel(15)).foregroundStyle(Color.accentPlum)
-                            .pop(on: selected.count)
-                    }
-                    Text("Välj Blandat för frågor från alla ämnen.")
-                        .font(.gameCaption).foregroundStyle(Color.muted)
-                    LazyVGrid(columns: [GridItem(.adaptive(minimum: 142), spacing: Space.item)], spacing: Space.item) {
+                    LazyVGrid(columns: [GridItem(.adaptive(minimum: 132), spacing: Space.item)], spacing: Space.item) {
                         ForEach(voting.categories, id: \.self) { category in
                             topic(category)
                         }
@@ -86,7 +73,8 @@ struct RoomBallot: View {
                     }
                     .disabled(!valid || saving || (count == nil && selected.isEmpty && voting.mine == nil))
                     .accessibilityIdentifier("vote-save")
-                }.padding(.horizontal, Space.page).padding(.vertical, Space.row).background(.regularMaterial)
+                }.padding(.horizontal, Space.page).padding(.vertical, Space.item).background(Color.paper)
+                    .overlay(alignment: .top) { Divider() }
             }
             .foregroundStyle(Color.ink)
             .buttonStyle(Press())
@@ -111,7 +99,30 @@ struct RoomBallot: View {
         }
         .interactiveDismissDisabled(saving)
         .sensoryFeedback(.selection, trigger: selected)
+        .sensoryFeedback(.selection, trigger: custom ? nil : count)
         .presentationDragIndicator(.visible)
+    }
+
+    private var amountChoices: some View {
+        VStack(spacing: Space.compact) {
+            HStack(spacing: Space.compact) {
+                ForEach(voting.counts, id: \.self) { value in
+                    let active = !custom && value == count
+                    Button {
+                        typing = false
+                        custom = false
+                        countText = active ? "" : String(value)
+                    } label: {
+                        Text("\(value)").font(.heading(18)).pop(on: active)
+                            .frame(maxWidth: .infinity, minHeight: Layout.target)
+                            .panel(active ? .rose : .white, radius: 22, edge: active ? .ink : nil)
+                    }
+                    .accessibilityValue(active ? "Valt" : "")
+                    .accessibilityIdentifier("vote-count-\(value)")
+                }
+            }
+            customAmount
+        }
     }
 
     private var customAmount: some View {
@@ -167,7 +178,7 @@ struct RoomBallot: View {
                     .multilineTextAlignment(.leading)
                     .frame(maxWidth: .infinity, alignment: .leading)
             }
-            .padding(Space.row)
+            .padding(.horizontal, Space.row).padding(.vertical, Space.item)
             .panel(active ? .rose : .white, radius: Layout.buttonRadius, edge: active ? .ink : nil)
         }
         .accessibilityLabel(category)

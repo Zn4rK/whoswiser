@@ -17,7 +17,12 @@ struct PoolView: View {
                 }
             }
             VStack(alignment: .leading, spacing: Space.item) {
-                Text("Eller välj ett ämne").font(.sectionHeading).padding(.vertical, Space.detail)
+                HStack(alignment: .firstTextBaseline, spacing: Space.compact) {
+                    Text("Välj ämne").font(.sectionHeading).accessibilityAddTraits(.isHeader)
+                    Spacer(minLength: 0)
+                    Text("Klara omgångar").font(.gameLabel(15)).foregroundStyle(Color.muted)
+                        .padding(.trailing, Space.row)
+                }.padding(.vertical, Space.detail)
                 let categories = CategoryArtwork.orderedCategories(including: pool?.categories.compactMap(\.category) ?? [])
                 ForEach(categories, id: \.self) { category in
                     shelf(category, counts: pool?.categories.first { $0.category == category })
@@ -59,7 +64,7 @@ struct PoolView: View {
                         } else { RowIndicator() }
                     }
                     .frame(width: 60, alignment: .trailing).lineLimit(1).minimumScaleFactor(0.8)
-                    .font(.gameLabel(14)).foregroundStyle(Color.muted)
+                    .font(.gameLabel(15)).foregroundStyle(Color.muted)
                 }
                 .padding(.horizontal, Space.row).padding(.vertical, Space.item)
                 .panel(radius: Layout.buttonRadius)
@@ -68,7 +73,7 @@ struct PoolView: View {
                     GameIcon.trophy.art(72)
                     VStack(alignment: .leading, spacing: Space.detail) {
                         Text("Blandat").font(.heading(25)).tracking(-0.4)
-                        Text("10 frågor från olika kategorier").font(.gameText(16))
+                        Text("10 frågor från olika ämnen").font(.gameText(16))
                         Group {
                             if unavailable {
                                 Text("Inte tillgängligt just nu")

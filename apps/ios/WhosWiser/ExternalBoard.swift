@@ -239,7 +239,7 @@ private struct ExternalQuestion: View {
     }
 
     private func scores(width: CGFloat) -> some View {
-        NamePages(names: room.players.map { "\($0.name) · \($0.score)" }, width: width, style: .roster)
+        NamePages(names: room.players.map(\.name), width: width, style: .roster, scores: room.players.map(\.score))
     }
 }
 
@@ -258,6 +258,12 @@ private struct NamePages: View {
     let names: [String]
     let width: CGFloat
     let style: Style
+    var scores: [Int]? = nil
+
+    private func label(_ index: Int) -> String {
+        guard let scores, scores.indices.contains(index) else { return names[index] }
+        return "\(names[index]) · \(scores[index])"
+    }
 
     private var size: CGFloat { style == .roster ? 25 : 23 }
     private var height: CGFloat { style == .roster ? 52 : 38 }
@@ -266,7 +272,7 @@ private struct NamePages: View {
         switch style {
         case .correct: return .white
         case .answer: return .mist
-        case .roster: return .mist
+        case .roster: return .roomPlayer(names[index])
         }
     }
 
@@ -275,7 +281,7 @@ private struct NamePages: View {
         var rows: [[Int]] = []
         var used: CGFloat = 0
         for index in names.indices {
-            let text = (names[index] as NSString).size(withAttributes: [.font: font])
+            let text = (label(index) as NSString).size(withAttributes: [.font: font])
             let length = ceil(text.width) + 30
             if rows.isEmpty || used + length > width {
                 rows.append([])
@@ -292,7 +298,7 @@ private struct NamePages: View {
         TVPages(count: rows.count) { page in
             HStack(spacing: 10) {
                 ForEach(rows[page], id: \.self) { index in
-                    Text(verbatim: names[index]).font(.gameLabel(size))
+                    Text(verbatim: label(index)).font(.gameLabel(size))
                         .lineLimit(1).minimumScaleFactor(0.55)
                         .padding(.horizontal, 14).frame(height: height)
                         .background(color(index), in: Capsule())
@@ -301,7 +307,7 @@ private struct NamePages: View {
         }
         .frame(width: width, height: height, alignment: style == .roster ? .center : .leading)
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel(names.joined(separator: " · "))
+        .accessibilityLabel(names.indices.map(label).joined(separator: " · "))
     }
 }
 

@@ -11,19 +11,26 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 
 @Composable
-internal fun ChallengeButton(game: Game, social: Social, person: Person) {
+internal fun ChallengeButton(
+    game: Game, social: Social, person: Person, modifier: Modifier = Modifier, iconOnly: Boolean = false,
+) {
     var confirming by remember(person.id) { mutableStateOf(false) }
     val enabled = !game.busy && !social.acting && social.pending(person.id) == null
-    Button(onClick = { confirming = true }, enabled = enabled, colors = inkButtonColors(),
-        contentPadding = PaddingValues(horizontal = Space.item)) {
-        if (social.chat != null) {
-            GameArt(R.drawable.duel, 28)
+    Row(modifier.tilePress({ confirming = true }, enabled)
+        .surfaceFace(Mint, androidx.compose.foundation.shape.CircleShape)
+        .then(if (iconOnly) Modifier.semantics { contentDescription = "Utmana" } else Modifier)
+        .padding(horizontal = if (iconOnly) 10.dp else Space.item, vertical = Space.tight),
+        verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.Center) {
+        GameArt(R.drawable.duel, 28)
+        if (!iconOnly) {
             Spacer(Modifier.width(Space.tight))
+            Title("Utmana", 16, style = QuizType.action)
         }
-        Text("Utmana")
     }
     if (confirming) AlertDialog(
         onDismissRequest = { confirming = false },

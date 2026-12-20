@@ -5,6 +5,8 @@ import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.Share
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
@@ -17,6 +19,7 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.semantics.*
 import androidx.compose.ui.unit.dp
@@ -50,11 +53,12 @@ fun Host(game: Game, page: Screen.Host, cast: HostCast?, present: () -> Unit) {
                 Title(if (cast.target.stopping) "Stoppar …" else "Stoppa cast", 15, Color(0xFF942134))
             }
         } else if (room.phase == "lobby") GameArt(R.drawable.sofa, 52)
-        else if (room.playing) Tag("Du · ${room.ownScore} p")
+        else if (room.playing && q == null) Tag("Du · ${room.ownScore} p")
     }
     if (q != null && turn != null) {
         val singleRow = wide && config.screenWidthDp >= 620 && LocalDensity.current.fontScale <= 1.15f
-        val count = "${room.answered} av ${room.players.size} svar"
+        val responses = "${room.answered} av ${room.players.size} svar"
+        val count = if (room.playing) "$responses  ·  Du har ${room.ownScore} p" else responses
         QuestionHeader(q.index + 1, q.total, game::home, "Till startsidan", leading = {
             if (singleRow) {
                 CancelQuiz(game, room)
@@ -66,11 +70,16 @@ fun Host(game: Game, page: Screen.Host, cast: HostCast?, present: () -> Unit) {
                 RoomClock(turn, room)
             }
         }
-        if (!singleRow) Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
-            FitText(count, Modifier.weight(1f).heightIn(max = 46.dp), 15, Muted, style = QuizType.metadata)
-            accessory()
-            CancelQuiz(game, room)
+        if (!singleRow) {
+            val separateCount = cast?.device != null && compactWidth()
+            if (separateCount) Copy(count, size = 14, modifier = Modifier.fillMaxWidth())
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
+                if (!separateCount) FitText(count, Modifier.weight(1f).heightIn(max = 46.dp), 15, Muted, TextAlign.Start, QuizType.metadata)
+                accessory()
+                if (separateCount) Spacer(Modifier.weight(1f))
+                CancelQuiz(game, room)
+            }
         }
     } else Header("Soffquiz", game::home) { accessory() }
     if (instructions) MirrorInstructions({ instructions = false }) {
@@ -80,14 +89,13 @@ fun Host(game: Game, page: Screen.Host, cast: HostCast?, present: () -> Unit) {
     if (room.phase == "lobby") {
         ScreenControls(cast) { instructions = true }
         Participation(game, room)
-        room.voting?.let { VoteSummary(game, room, it) }
         if (game.origin.startsWith("http://10.0.2.2")) Copy(
-            "Emulatorns adress fungerar bara här. Välj en server på ert wifi via Profil för att bjuda in andra.",
-            centered = true, size = 14)
+            "Lokal testserver. Välj en server på ert wifi i Profil för att bjuda in andra.", size = 14)
         Invitation(room, guest) {
             context.share("${context.getString(R.string.app_name)} Hoppa in i vårt soffquiz!\n$guest")
         }
-        Copy("${room.players.size} spelare  ·  ${room.questionCount}", centered = true)
+        room.voting?.let { VoteSummary(game, room, it) } ?: Copy(room.questionCount)
+        if (room.players.isEmpty()) Copy("Väntar på första spelaren …", size = 15)
         CTA(room.advanceLabel(game.advancing), enabled = room.players.isNotEmpty() && !game.busy) { game.advance(room) }
     } else {
         if (room.phase == "finished") {
@@ -97,7 +105,7 @@ fun Host(game: Game, page: Screen.Host, cast: HostCast?, present: () -> Unit) {
                 centered = true, size = 14)
             TextButton(enabled = !game.busy, onClick = { game.sofa(fresh = true) }) { Text("Skapa nytt rum") }
         } else if (q != null && turn != null) HostQuestion(game, page, q, turn, wide)
-        RoomInfo(room)
+        RoomInfo(room, showTally = false)
         if (room.phase == "finished") ScreenControls(cast) { instructions = true }
     }
     // A second tap on Start must not hit a Cast control. Keep the introduction clear,
@@ -111,27 +119,29 @@ fun Host(game: Game, page: Screen.Host, cast: HostCast?, present: () -> Unit) {
 @Composable
 private fun Invitation(room: Room, guest: String, share: () -> Unit) {
     Column(Modifier.fillMaxWidth().arrive().featurePanel(Pink, artCenter = .71f).padding(Space.panel)) {
-        val label: @Composable () -> Unit = {
-            Title("Skanna för att spela", 19, centered = true)
-            Title(room.code, color = Ink, centered = true, style = QuizType.code)
-            Button(onClick = share, colors = inkButtonColors(),
+        val label: @Composable (Boolean) -> Unit = { centered ->
+            Title("Samla gänget!", 20, centered = centered)
+            Copy("Skanna koden för att gå med och rösta.", Ink, centered = centered, size = 14)
+            Title(room.code, color = Ink, centered = centered, style = QuizType.code)
+            Button(onClick = share, colors = ButtonDefaults.buttonColors(containerColor = Color.White, contentColor = Ink),
                 contentPadding = PaddingValues(horizontal = Space.item)) {
-                Title("Dela länk", 16, Color.White)
+                Icon(Icons.Rounded.Share, null, Modifier.size(18.dp))
+                Spacer(Modifier.width(Space.tight))
+                Title("Dela länk", 15, style = QuizType.action)
             }
         }
         BoxWithConstraints(Modifier.fillMaxWidth()) {
-            if (maxWidth < 304.dp || androidx.compose.ui.platform.LocalDensity.current.fontScale > 1.15f) {
+            if (maxWidth < 304.dp || LocalDensity.current.fontScale > 1.15f) {
                 val side = minOf(maxWidth, 208.dp)
                 Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.spacedBy(Space.item)) {
+                    label(true)
                     Qr(guest, side)
-                    label()
                 }
             } else {
                 val side = minOf(maxWidth * .51f, 200.dp)
                 Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.group)) {
-                    Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally,
-                        verticalArrangement = Arrangement.spacedBy(Space.item)) { label() }
+                    Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.tight)) { label(false) }
                     Qr(guest, side)
                 }
             }
@@ -140,11 +150,11 @@ private fun Invitation(room: Room, guest: String, share: () -> Unit) {
 }
 
 @Composable
-internal fun RoomInfo(room: Room) {
+internal fun RoomInfo(room: Room, showTally: Boolean = true) {
     // A personal answer unlocks the explanation. The tally stays private until reveal.
     if (room.phase != "reveal" && (room.phase != "question" || room.choice == null)) return
     val details = room.details
-    AnswerFacts(details?.explanation, details?.source, details?.level, room.tally)
+    AnswerFacts(details?.explanation, details?.source, details?.level, if (showTally) room.tally else null)
 }
 
 @Composable
@@ -170,10 +180,10 @@ private fun FinalScore(room: Room) {
 internal fun RoomStandings(room: Room, host: Game? = null) {
     if (room.players.isEmpty()) return
     val finished = room.phase == "finished"
-    val stacked = finished && LocalConfiguration.current.screenWidthDp < 360 * LocalDensity.current.fontScale.coerceAtLeast(1f)
+    val stacked = room.phase != "lobby" && compactWidth()
     Tile(padding = Space.group) {
         Title(when (room.phase) {
-            "lobby" -> "Redo att spela"
+            "lobby" -> "Redo att spela · ${room.players.size}"
             "reveal" -> "Så svarade ni"
             else -> "Poängställning"
         }, 20)
@@ -193,6 +203,7 @@ internal fun RoomStandings(room: Room, host: Game? = null) {
             }
             Row(row.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(if (finished) Space.tight else Space.item)) {
+                if (room.phase == "lobby") Avatar(player.name, lobbyColor(player.name), 36)
                 if (place != null) Box(
                     Modifier.defaultMinSize(34.dp, 34.dp).background(if (place == 1) Sun else Color.White, CircleShape)
                         .padding(Space.micro).clearAndSetSemantics { contentDescription = "Plats $place" },
@@ -314,10 +325,8 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question, turn: RoomT
             }
         }
     }
-    UnansweredVoters(room)
     val revealed = room.phase == "reveal"
-    val besideVerdict = revealed && room.playing &&
-        LocalConfiguration.current.screenWidthDp >= 360 * LocalDensity.current.fontScale.coerceAtLeast(1f)
+    val besideVerdict = revealed && room.playing && !compactWidth()
     val advance: @Composable () -> Unit = {
         CTA(room.advanceLabel(game.advancing), enabled = !game.busy) { game.advance(room) }
     }
@@ -337,11 +346,16 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question, turn: RoomT
                 Tag(status, verdictText(color), color)
                 Box(Modifier.weight(1f)) { advance() }
             }
-        } else Box(turn.reveal()) { Tag(status, verdictText(color), color) }
+        } else Box(turn.reveal()) {
+            if (verdict == null) Copy(status, Muted, centered = true, size = 16,
+                modifier = Modifier.fillMaxWidth().padding(vertical = Space.tight))
+            else Tag(status, verdictText(color), color)
+        }
         if (page.pendingChoice != null && room.canAnswer && !game.busy && turn.canAnswer)
             CTA("Skicka samma svar igen") { game.answerRoom(room, page.pendingChoice) }
     }
     if (revealed && !besideVerdict) advance()
+    UnansweredVoters(room)
 }
 
 @Composable
@@ -357,7 +371,7 @@ private fun ScreenControls(cast: HostCast?, mirror: () -> Unit) {
                 Symbol(Emblem.TV, 36, Ink)
                 Column {
                     Title("Visa på tv", 20)
-                    Copy("Helskärm för skärmspegling", Ink, size = 14)
+                    Copy("Helskärm för skärmspegling", size = 14)
                 }
             }
         }
@@ -561,7 +575,7 @@ private fun CastControl(cast: HostCast) {
             } else Symbol(Emblem.TV, 36, Ink)
             Column(Modifier.weight(1f)) {
                 Title(if (cast.device == null) "Välj tv" else "Ansluten till ${cast.device}", 20)
-                Copy(if (cast.device == null) "Visa quizet med Google Cast" else "Hantera anslutningen", Ink, size = 14)
+                Copy(if (cast.device == null) "Visa quizet med Google Cast" else "Hantera anslutningen", size = 14)
             }
             if (cast.device != null) {
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {

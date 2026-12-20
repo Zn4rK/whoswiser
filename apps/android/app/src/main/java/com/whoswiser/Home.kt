@@ -41,7 +41,7 @@ fun Welcome(game: Game) {
     }
     BackHandler(enabled = naming, onBack = back)
     Wordmark(Modifier.fillMaxWidth().padding(top = Space.tight).arrive(), large = true)
-    Owl(196.dp, Modifier.background(
+    Owl(if (compactWidth() || naming) 140.dp else 196.dp, Modifier.background(
         androidx.compose.ui.graphics.Brush.radialGradient(listOf(Apricot, Apricot.copy(alpha = 0f))),
     ).arrive(30), interactive = true)
     Tile(Modifier.arrive(65)) {
@@ -91,7 +91,7 @@ private fun PlayerName(game: Game, account: Boolean) {
     }
     OutlinedTextField(nick, { if (it.length <= 16) nick = it }, Modifier.fillMaxWidth(),
         label = { Text("Spelarnamn") }, shape = RoundedCornerShape(ShapeSize.field.dp), singleLine = true,
-        leadingIcon = { Icon(Icons.Rounded.Person, null, tint = Accent) },
+        leadingIcon = if (compactWidth()) null else ({ Icon(Icons.Rounded.Person, null, tint = Accent) }),
         trailingIcon = { Copy("${nick.length}/16", size = 13, modifier = Modifier.padding(end = Space.group)) },
         keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Words, imeAction = ImeAction.Done),
         keyboardActions = KeyboardActions { if (ready) submit() })
@@ -182,8 +182,8 @@ private fun PlayerHeader(game: Game) {
             .background(Color.White, CircleShape).border(1.dp, TintedEdge, CircleShape)
             .padding(horizontal = Space.group), verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
-            HomeIcon(HomeSymbol.Hash, 18)
-            if (LocalDensity.current.fontScale < 1.35f) Title("Duellkod", 15, style = QuizType.action)
+            if (!compactWidth()) HomeIcon(HomeSymbol.Hash, 18)
+            Title("Duellkod", 15, style = QuizType.action)
         }
     }
 }
@@ -275,7 +275,7 @@ private fun ActiveDuels(game: Game) {
     game.duels.sortedBy { when (it.action) { "done" -> 2; "wait" -> 1; else -> 0 } }.forEach { duel ->
         Tile(action = { game.match(duel.id) }, padding = Space.group) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-                Avatar(duel.other ?: "?", Mist)
+                Avatar(duel.other ?: "?", if (duel.other == null) Mist else Lavender)
                 Column(Modifier.weight(1f)) {
                     Title(duel.other ?: "Kod ${duel.code}", 18)
                     val label = when (duel.action) {

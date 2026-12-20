@@ -28,7 +28,7 @@ struct CommunityRules: View {
             Text("Trakasserier, hot, sexuellt innehåll och spam är förbjudna. Dela inga privata uppgifter.")
                 .font(.gameText(16))
             Text("De senaste 200 meddelandena sparas i högst 90 dagar. Om någon tar bort vänskapen eller blockerar den andra raderas chatten. Anmält innehåll kan sparas för granskning.")
-                .font(.gameCaption).foregroundStyle(Color.muted)
+                .font(.gameCaption).lineSpacing(2).foregroundStyle(Color.muted)
             Link(destination: URL(string: "https://whoswiser.com/regler")!) {
                 Label("Läs alla regler", systemImage: "arrow.up.right.square")
                     .font(.gameLabel(16)).foregroundStyle(Color.accentPlum).frame(minHeight: Layout.target)
@@ -111,8 +111,9 @@ struct FriendsView: View {
                 } label: {
                     Image(systemName: copied ? "checkmark" : "doc.on.doc")
                         .font(.system(size: 19, weight: .semibold)).frame(width: Layout.target, height: Layout.target)
-                        .panel(copied ? .sea : .white, radius: 22)
+                        .panel(copied ? .sea : .white, radius: 22).pop(on: copied)
                 }.accessibilityLabel(copied ? "Kopierad" : "Kopiera vänkod")
+                    .sensoryFeedback(.success, trigger: copied) { _, isCopied in isCopied }
                     .task(id: copied) {
                         guard copied else { return }
                         try? await Task.sleep(for: .seconds(2))

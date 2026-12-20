@@ -171,8 +171,7 @@ internal fun FitText(
 
 @Composable
 private fun Party(room: Room, guest: String, wide: Boolean) {
-    val guests = room.players.take(6).joinToString("  •  ") { it.name } +
-        if (room.players.size > 6) "   +${room.players.size - 6}" else ""
+    val guests = room.players.map { it.name }
     val welcome: @Composable (Modifier) -> Unit = { modifier ->
         Column(modifier.padding(Space.tight), horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(Space.micro)) {
@@ -182,8 +181,11 @@ private fun Party(room: Room, guest: String, wide: Boolean) {
             }
             FitText(if (guests.isEmpty()) "Samla gänget!" else "${room.players.size} i soffan",
                 Modifier.fillMaxWidth().heightIn(max = 70.dp), if (wide) 40 else 32)
-            FitText(guests.ifEmpty { "Svara i mobilen" },
+            if (guests.isEmpty()) FitText("Svara i mobilen",
                 Modifier.heightIn(max = 62.dp), 21, Accent, style = QuizType.body)
+            else Box(Modifier.fillMaxWidth().heightIn(max = 62.dp)) {
+                MirroredNames(guests, big = true, onColor = false, lobby = true)
+            }
             FitText(room.voting?.let { "${room.questionCount} · ${it.summary}" } ?: room.questionCount,
                 Modifier.heightIn(max = 55.dp), 18, Good, style = QuizType.metadata)
         }

@@ -10,7 +10,7 @@ import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.drawscope.scale
 import androidx.compose.ui.unit.dp
 
-internal enum class HomeSymbol { Play, Friends, Profile, Hash, Arrow }
+internal enum class HomeSymbol { Play, Friends, Profile, Hash, Arrow, Copy, Chat }
 
 /** One 24-unit grid for navigation and actions. Each icon sits inside a labelled target. */
 @Composable
@@ -55,6 +55,29 @@ internal fun HomeIcon(symbol: HomeSymbol, side: Int, tint: Color = Ink) {
                     path.moveTo(17.5f, 2f); path.lineTo(14.2f, 22f)
                     path.moveTo(3.5f, 8f); path.lineTo(22f, 8f)
                     path.moveTo(2f, 16f); path.lineTo(20.5f, 16f)
+                }
+                HomeSymbol.Copy -> {
+                    drawRoundRect(tint, Offset(8f, 7f), Size(12f, 15f), CornerRadius(3f), style = stroke)
+                    path.moveTo(15f, 3f)
+                    path.quadraticTo(14.5f, 2f, 13f, 2f)
+                    path.lineTo(6f, 2f)
+                    path.quadraticTo(3f, 2f, 3f, 5f)
+                    path.lineTo(3f, 14f)
+                    path.quadraticTo(3f, 16f, 4f, 16f)
+                }
+                HomeSymbol.Chat -> {
+                    path.moveTo(7f, 3f)
+                    path.lineTo(16f, 3f)
+                    path.quadraticTo(21f, 3f, 21f, 8f)
+                    path.lineTo(21f, 13f)
+                    path.quadraticTo(21f, 18f, 16f, 18f)
+                    path.lineTo(11f, 18f)
+                    path.lineTo(5f, 22f)
+                    path.lineTo(5f, 17f)
+                    path.quadraticTo(2f, 16f, 2f, 13f)
+                    path.lineTo(2f, 8f)
+                    path.quadraticTo(2f, 3f, 7f, 3f)
+                    path.close()
                 }
                 HomeSymbol.Arrow -> {
                     path.moveTo(6f, 18f); path.lineTo(18f, 6f)

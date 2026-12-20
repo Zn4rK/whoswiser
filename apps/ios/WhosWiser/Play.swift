@@ -257,7 +257,7 @@ struct PlayView: View {
             } else { dismiss() }
         } label: {
             ActionLabel(openingNext ? "Hämtar frågan …" : result.done ? (pool ? "Se resultatet" : "Se ronden") : "Nästa fråga", "arrow.right")
-        }.disabled(openingNext).padding(.top, Space.compact).accessibilityIdentifier("continue")
+        }.disabled(openingNext).accessibilityIdentifier("continue")
         let level = result.stats.flatMap { ["easy": "Lätt", "medium": "Medel", "hard": "Svår"][$0.difficulty] }
         let summary = result.stats.map { stats in
             stats.correctShare.map { "\(percent($0)) svarade rätt" } ?? "För få svar för statistik"
@@ -453,13 +453,15 @@ struct FactPanel<Footer: View>: View {
                 }
             }
             if let explanation, !explanation.isEmpty {
-                Text(explanation).font(.gameBody).lineSpacing(2)
+                Text(explanation).font(.gameBody).lineSpacing(4)
                     .fixedSize(horizontal: false, vertical: true)
                     .accessibilityIdentifier("\(prefix)-explanation")
             }
             if let source, let url = URL(string: source.url), url.scheme == "https" {
+                Divider()
                 Link(destination: url) {
-                    Label(source.title, systemImage: "link").underline()
+                    Label(source.title, systemImage: "arrow.up.right.square").underline()
+                        .fixedSize(horizontal: false, vertical: true)
                         .foregroundStyle(Color.accentPlum).frame(minHeight: Layout.target)
                 }.accessibilityIdentifier("\(prefix)-source")
             }
@@ -472,6 +474,7 @@ struct FactPanel<Footer: View>: View {
 
 struct AnswerPress: ButtonStyle {
     var shared = false
+    @Environment(\.accessibilityReduceMotion) private var reduced
 
     func makeBody(configuration: Configuration) -> some View {
         configuration.label.overlay {
@@ -479,6 +482,8 @@ struct AnswerPress: ButtonStyle {
                 RoundedRectangle(cornerRadius: Layout.buttonRadius).strokeBorder(Color.sun, lineWidth: 2)
             }
         }
+        .scaleEffect(configuration.isPressed && !shared && !reduced ? 0.988 : 1)
+        .animation(reduced || configuration.isPressed || shared ? nil : .easeOut(duration: 0.12), value: configuration.isPressed)
     }
 }
 

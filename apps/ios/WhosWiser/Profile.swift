@@ -47,7 +47,7 @@ struct ProfileView: View {
                         tally("Övriga världen", profile.scopes.global)
                     }
                 }
-                Text("Din nivå per ämne").font(.sectionHeading)
+                Text("Din nivå per ämne").font(.sectionHeading).accessibilityAddTraits(.isHeader)
                 ForEach(profile.categories, id: \.category) { item in
                     Button { game.startSet(item.category) } label: {
                         HStack(spacing: Space.row) {
@@ -56,8 +56,9 @@ struct ProfileView: View {
                                 Text(item.category).font(.heading(18))
                                 Text(item.record).font(.gameText(15)).foregroundStyle(Color.muted)
                                 if item.answered > 0 {
-                                    ProgressView(value: item.skill)
-                                    Text("Nivå \(item.level) av 10 • \(seconds(item.avgMs)) i snitt").font(.gameLabel(14))
+                                    Text("Nivå \(item.level) av 10 • \(seconds(item.avgMs)) i snitt")
+                                        .font(.gameLabel(15)).foregroundStyle(Color.accentPlum)
+                                        .accessibilityValue("Färdighet \(percent(item.skill))")
                                     if let p = item.percentile {
                                         Text("Bättre än \(Int(p.rounded())) %").font(.gameText(14))
                                     }
@@ -75,7 +76,7 @@ struct ProfileView: View {
     private func tally(_ label: String, _ item: Profile.Tally) -> some View {
         VStack(spacing: Space.detail) {
             Text(label).font(.gameCaption).foregroundStyle(Color.muted).lineLimit(1).minimumScaleFactor(0.82)
-            Text("\(item.correct)/\(item.answered)").font(.scoreNumber(23)).monospacedDigit()
+            Text("\(item.correct)/\(item.answered)").font(.scoreNumber(23)).lineLimit(1).minimumScaleFactor(0.65)
         }.frame(maxWidth: .infinity).padding(Space.row).panel()
     }
 

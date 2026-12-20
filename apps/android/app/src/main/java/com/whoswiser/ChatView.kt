@@ -1,18 +1,22 @@
 package com.whoswiser
 
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.automirrored.rounded.Send
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
@@ -20,6 +24,24 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.repeatOnLifecycle
 import kotlinx.coroutines.launch
+
+@Composable
+internal fun ChatHeader(game: Game, social: Social, friend: Person) {
+    BoxWithConstraints(Modifier.fillMaxWidth()) {
+        val showAvatar = maxWidth >= 304.dp
+        val compact = maxWidth < (if (friend.name.length <= 6) 325.dp else 400.dp) * LocalDensity.current.fontScale
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
+            IconButton(onClick = game::back, modifier = Modifier.surfaceFace(Color.White, CircleShape)) {
+                Icon(Icons.AutoMirrored.Rounded.ArrowBack, "Tillbaka", tint = Ink)
+            }
+            if (showAvatar) Avatar(friend.name, size = 36)
+            Text(friend.name, Modifier.weight(1f), color = Ink, style = QuizType.topBar,
+                maxLines = 2, overflow = TextOverflow.Ellipsis)
+            ChallengeButton(game, social, friend, iconOnly = compact)
+            PlayerMenu(social, friend)
+        }
+    }
+}
 
 @Composable
 internal fun ColumnScope.ChatView(game: Game, social: Social, room: Conversation, friend: Person) {
@@ -45,11 +67,7 @@ internal fun ColumnScope.ChatView(game: Game, social: Social, room: Conversation
             }
         }
     }
-    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
-        Copy("Bara ni två · upp till 90 dagar", size = 14, modifier = Modifier.weight(1f))
-        ChallengeButton(game, social, friend)
-    }
+    Copy("Bara ni två · Chatten sparas i högst 90 dagar", size = 13, centered = true, modifier = Modifier.fillMaxWidth())
     room.problem?.let {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Copy(it, size = 14, modifier = Modifier.weight(1f))
@@ -57,7 +75,7 @@ internal fun ColumnScope.ChatView(game: Game, social: Social, room: Conversation
         }
     }
     LazyColumn(Modifier.fillMaxWidth().weight(1f), state = list, reverseLayout = true,
-        verticalArrangement = Arrangement.spacedBy(Space.item, Alignment.Bottom)) {
+        verticalArrangement = Arrangement.spacedBy(Space.tight, Alignment.Bottom)) {
         when {
             history == null -> if (room.problem == null) item { Copy("Hämtar chatt …") }
             history.messages.isEmpty() -> item {
@@ -108,7 +126,7 @@ private fun Composer(room: Conversation, sending: Boolean, send: () -> Unit) {
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
             OutlinedTextField(draft, { if (!sending) room.draft = it }, Modifier.weight(1f),
-                shape = RoundedCornerShape(ShapeSize.field.dp), maxLines = 5,
+                shape = RoundedCornerShape(ShapeSize.panel.dp), maxLines = 5,
                 placeholder = { Text(if (sending) "Skickar …" else "Meddelande") },
                 keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Sentences),
                 colors = OutlinedTextFieldDefaults.colors(unfocusedContainerColor = Color.White, focusedContainerColor = Color.White),
@@ -135,9 +153,11 @@ private fun MessageBubble(game: Game, social: Social, friend: Person, message: C
     }
     Row(Modifier.fillMaxWidth(), horizontalArrangement = if (mine) Arrangement.End else Arrangement.Start,
         verticalAlignment = Alignment.Bottom) {
-        Column(Modifier.fillMaxWidth(.8f)
-            .surfaceFace(background, RoundedCornerShape(20.dp, 20.dp, if (mine) 5.dp else 20.dp, if (mine) 20.dp else 5.dp))
-            .padding(horizontal = Space.group, vertical = Space.item), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
+        if (mine) Spacer(Modifier.width(48.dp))
+        Column(Modifier.weight(1f, fill = false)
+            .background(background, RoundedCornerShape(20.dp, 20.dp, if (mine) 5.dp else 20.dp, if (mine) 20.dp else 5.dp))
+            .padding(horizontal = Space.group, vertical = if (code == null) Space.tight else Space.item),
+            verticalArrangement = Arrangement.spacedBy(Space.micro)) {
             // Content is always plain text. Only a separate, server-issued code can open the internal duel screen.
             if (code != null) {
                 Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
@@ -152,7 +172,7 @@ private fun MessageBubble(game: Game, social: Social, friend: Person, message: C
                 else -> Muted
             }
             Copy(timestamp(message.at, includeTime = true), color = timeColor,
-                size = 12, modifier = Modifier.align(Alignment.End))
+                size = 12, modifier = Modifier.align(if (mine) Alignment.End else Alignment.Start))
         }
         if (!mine) PlayerMenu(social, friend, message)
     }

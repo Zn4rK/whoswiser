@@ -43,10 +43,10 @@ private fun LoginButton(game: Game, provider: String) {
         Box(Modifier.size(44.dp), contentAlignment = Alignment.Center) {
             Image(painterResource(icon), null, Modifier.size(if (google) 20.dp else 44.dp))
         }
-        Text(label, fontFamily = if (google) googleSans else FontFamily.SansSerif,
+        Text(label, Modifier.weight(1f, fill = false), fontFamily = if (google) googleSans else FontFamily.SansSerif,
             fontWeight = FontWeight.Medium, fontSize = if (google) 15.sp else 16.sp,
             textAlign = TextAlign.Center)
-        Spacer(Modifier.width(Space.item))
+        if (!compactWidth()) Spacer(Modifier.width(Space.item))
     }
 }
 
@@ -110,10 +110,10 @@ internal fun ProfileAccount(game: Game) {
             }
             if (!game.retryLogin) {
                 HorizontalDivider(color = Edge)
-                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceEvenly) {
-                    if (!guest) TextButton(onClick = { confirm = "logout" }, enabled = !game.busy) { Text("Logga ut") }
-                    TextButton(onClick = { confirm = "delete" }, enabled = !game.busy) {
-                        Text(if (guest) "Radera profil" else "Radera konto", color = Color(0xFF942134))
+                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceEvenly, verticalAlignment = Alignment.CenterVertically) {
+                    if (!guest) TextButton(onClick = { confirm = "logout" }, enabled = !game.busy, modifier = Modifier.weight(1f)) { Text("Logga ut") }
+                    TextButton(onClick = { confirm = "delete" }, enabled = !game.busy, modifier = Modifier.weight(1.35f)) {
+                        Text(if (guest) "Radera profil" else "Radera konto", color = Color(0xFF942134), textAlign = TextAlign.Center)
                     }
                 }
             }

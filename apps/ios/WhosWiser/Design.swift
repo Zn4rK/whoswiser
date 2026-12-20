@@ -44,6 +44,13 @@ extension Color {
     static let butter = Color(rgb: 0xFFF0BD)
     static let outline = Color(rgb: 0xEDE1E2)
     static let lip = Color(rgb: 0xEADBE0)
+
+    // Match the web and Android roster even after the players are re-sorted by score.
+    static func roomPlayer(_ name: String) -> Color {
+        let swatches: [Color] = [.sea, .lavender, .rose, .sun, .apricot]
+        let index = name.utf16.reduce(0) { ($0 * 3 + Int($1)) % swatches.count }
+        return swatches[index]
+    }
 }
 
 extension LinearGradient {
@@ -531,26 +538,25 @@ struct Page<Content: View>: View {
 
     var body: some View {
         VStack(spacing: 0) {
-            HStack {
+            HStack(spacing: Space.item) {
                 Button { dismiss() } label: {
                     Image(systemName: "chevron.left").font(.system(size: 18, weight: .medium))
                         .frame(width: Layout.target, height: Layout.target).panel(.white, radius: 22)
                 }.accessibilityLabel("Tillbaka")
-                Spacer()
                 if let category {
                     QuestionCategory(category: category)
                 } else {
-                    HStack(spacing: Space.compact) {
-                        icon?.art(32)
-                        Text(title).font(.topBarTitle)
-                    }
+                    Text(title).font(.sectionHeading).tracking(-0.3)
+                        .lineLimit(2).minimumScaleFactor(0.82).accessibilityAddTraits(.isHeader)
                 }
-                Spacer()
-                Color.clear.frame(width: Layout.target, height: Layout.target)
-            }.padding(.horizontal, Space.page).padding(.vertical, Space.item)
+                Spacer(minLength: 0)
+                icon?.art(Layout.target)
+            }
+            .padding(.horizontal, Space.page).padding(.vertical, Space.compact)
+            .frame(maxWidth: Layout.pageLimit)
             ScrollView {
                 VStack(alignment: .leading, spacing: Space.section, content: content)
-                    .padding(.horizontal, Space.page).padding(.top, Space.row).padding(.bottom, Space.bottom)
+                    .padding(.horizontal, Space.page).padding(.top, Space.item).padding(.bottom, Space.bottom)
                     .frame(maxWidth: Layout.pageLimit)
                     .frame(maxWidth: .infinity)
             }.scrollDismissesKeyboard(.immediately)

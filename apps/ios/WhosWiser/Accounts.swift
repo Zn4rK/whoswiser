@@ -215,7 +215,7 @@ struct AccountPanel: View {
     private var deleteLabel: String { provider == nil ? "Radera gästprofil" : "Radera konto" }
 
     var body: some View {
-        VStack(alignment: .leading, spacing: Space.row) {
+        VStack(alignment: .leading, spacing: Space.item) {
             if let provider {
                 Label("Ditt konto", systemImage: "checkmark.seal").font(.sectionHeading)
                 Text("Inloggad med \(provider.title)").font(.gameBody).foregroundStyle(Color.muted)
@@ -223,7 +223,7 @@ struct AccountPanel: View {
                 Label("Spara din profil", systemImage: "person.crop.circle.badge.plus")
                     .font(.sectionHeading)
                 Text("Logga in för att spela dueller, chatta med vänner och behålla dina poäng när du byter mobil.")
-                    .font(.gameBody).foregroundStyle(Color.muted)
+                    .font(.gameBody).lineSpacing(2).foregroundStyle(Color.muted)
                 ProviderChoices()
             }
             Divider()
@@ -273,7 +273,7 @@ struct AccountGate: View {
             VStack(alignment: .leading, spacing: Space.row) {
                 Text(intent == .friends ? "Logga in för att lägga till vänner, chatta och utmana varandra." :
                         "Logga in för att utmana vänner och fortsätta spela på en annan enhet.")
-                    .font(.gameBody).foregroundStyle(Color.muted)
+                    .font(.gameBody).lineSpacing(2).foregroundStyle(Color.muted)
                 if case .join(let code) = intent, !code.isEmpty {
                     Text("Din duellkod är \(code)").font(.gameLabel(17)).foregroundStyle(Color.accentPlum)
                 }

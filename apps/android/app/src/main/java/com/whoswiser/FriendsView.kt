@@ -6,19 +6,26 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.Share
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.*
 import androidx.compose.ui.semantics.*
 import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardCapitalization
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -60,7 +67,7 @@ internal fun SocialScreen(game: Game, social: Social, page: Screen) {
         .padding(horizontal = Space.screen, vertical = Space.item),
         verticalArrangement = Arrangement.spacedBy(Space.item)) {
         if (page is Screen.Chat && friend != null) {
-            Header(friend.name, game::back) { PlayerMenu(social, friend) }
+            ChatHeader(game, social, friend)
         } else {
             Header("Vänner", game::home) {
                 TextButton(onClick = { uri.openUri(rules) }) { Text("Regler") }
@@ -100,20 +107,21 @@ private fun ColumnScope.FriendList(game: Game, social: Social, board: Friends) {
     LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(bottom = Space.panel),
         verticalArrangement = Arrangement.spacedBy(Space.item)) {
         if (!board.agreed) item("rules") { Agreement(social) }
+        if (board.agreed) item("invite") { FriendCodes(social, board.code) }
         if (incoming.isNotEmpty()) {
             item("incoming") { Title("Vänförfrågningar", 22) }
             items(incoming, key = { it.id }) { PlayerCard(game, social, it, board.agreed) }
         }
-        if (board.agreed) item("invite") { FriendCodes(social, board.code) }
         if (friends.isNotEmpty()) {
             item("list") { Title("Mina vänner", 22, modifier = Modifier.padding(top = Space.tight)) }
             items(friends, key = { it.id }) { PlayerCard(game, social, it, board.agreed) }
         } else if (board.agreed && incoming.isEmpty() && outgoing.isEmpty()) {
             item("empty") {
-                Column(Modifier.fillMaxWidth().padding(vertical = Space.item),
-                    verticalArrangement = Arrangement.spacedBy(Space.tight)) {
-                    Title("Vem vill du utmana?", 22)
-                    Copy("Dela din kod med en kompis. När ni är vänner kan ni chatta och spela dueller.")
+                Column(Modifier.fillMaxWidth().padding(vertical = Space.panel),
+                    horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(Space.item)) {
+                    Owl(108.dp)
+                    Title("Vem vill du utmana?", 22, centered = true)
+                    Copy("Dela din kod med en vän eller lägg till någon med deras kod.", centered = true)
                 }
             }
         }
@@ -149,46 +157,71 @@ private fun FriendCodes(social: Social, code: String) {
     val clipboard = LocalClipboardManager.current
     val focus = LocalFocusManager.current
     var copied by remember(code) { mutableStateOf(false) }
-    var input by remember { mutableStateOf("") }
+    val field = remember { FocusRequester() }
+    var adding by rememberSaveable(code) { mutableStateOf(false) }
+    var input by rememberSaveable(code) { mutableStateOf("") }
+    var focusOnOpen by remember { mutableStateOf(false) }
     var requested by remember { mutableStateOf(false) }
     LaunchedEffect(copied) { if (copied) { delay(2200); copied = false } }
     LaunchedEffect(social.acting) { if (!social.acting) requested = false }
-    Column(Modifier.fillMaxWidth().featurePanel(Lavender).padding(Space.panel),
-        verticalArrangement = Arrangement.spacedBy(Space.item)) {
-        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-            GameArt(R.drawable.friends, 56)
-            Column(Modifier.weight(1f)) {
-                Title("Din vänkod", 16, style = QuizType.label)
-                Text(code.chunked(4).joinToString(" "), color = Ink, style = QuizType.code)
-            }
-        }
-        Row(horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
-            Button(onClick = { clipboard.setText(AnnotatedString(code)); copied = true },
-                colors = ButtonDefaults.buttonColors(containerColor = Color.White, contentColor = Ink),
-                modifier = Modifier.weight(1f), contentPadding = PaddingValues(horizontal = Space.tight)) {
-                Text(if (copied) "Kopierad" else "Kopiera")
-            }
-            Button(onClick = { context.share("Lägg till mig i Who’s Wiser! Min vänkod är $code") },
-                colors = inkButtonColors(),
-                modifier = Modifier.weight(1f), contentPadding = PaddingValues(horizontal = Space.tight)) {
-                Icon(Icons.Rounded.Share, null, Modifier.size(18.dp))
-                Spacer(Modifier.width(Space.tight))
-                Text("Dela kod")
-            }
-        }
-    }
-    Spacer(Modifier.height(Space.group))
-    Tile(padding = Space.group) {
-        OutlinedTextField(input, { if (it.length <= 20) input = it }, Modifier.fillMaxWidth(),
-            label = { Text("En väns kod") }, placeholder = { Text("ABCD 1234") }, singleLine = true,
-            keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Characters),
-            shape = RoundedCornerShape(ShapeSize.field.dp))
-        CTA(if (requested && social.acting) "Skickar …" else "Skicka vänförfrågan", enabled = !social.acting && friendCode(input) != null) {
+    val ready = !social.acting && friendCode(input) != null
+    val send = {
+        if (ready) {
             focus.clearFocus()
             requested = true
             val submitted = input
-            social.request(submitted) { if (input == submitted) input = "" }
+            social.request(submitted) {
+                if (input == submitted) {
+                    input = ""
+                    adding = false
+                }
+            }
+        }
+    }
+    Column(Modifier.fillMaxWidth().featurePanel(Lavender, artCenter = .79f).padding(Space.group),
+        verticalArrangement = Arrangement.spacedBy(Space.item)) {
+        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
+            Column(Modifier.weight(1f)) {
+                Title("Din vänkod", 16, style = QuizType.label)
+                FitText(code.chunked(4).joinToString("\u00A0"), Modifier.fillMaxWidth().height(36.dp),
+                    24, Ink, TextAlign.Start, QuizType.code)
+            }
+            IconButton(onClick = { clipboard.setText(AnnotatedString(code)); copied = true },
+                modifier = Modifier.surfaceFace(if (copied) Mint else Color.White, CircleShape)
+                    .semantics {
+                        contentDescription = if (copied) "Kopierad" else "Kopiera vänkod"
+                        liveRegion = LiveRegionMode.Polite
+                    }) {
+                if (copied) Icon(Icons.Rounded.Check, null, tint = Ink) else HomeIcon(HomeSymbol.Copy, 22)
+            }
+            IconButton(onClick = { context.share("Lägg till mig i Who’s Wiser! Min vänkod är $code") },
+                modifier = Modifier.surfaceFace(Color.White, CircleShape)) {
+                Icon(Icons.Rounded.Share, "Dela vänkod", Modifier.size(21.dp), tint = Ink)
+            }
+        }
+        if (!adding) CTA("Lägg till vän") {
+            adding = true
+            focusOnOpen = true
+        } else {
+            Row(Modifier.fillMaxWidth().arrive(), verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
+                OutlinedTextField(input, { if (it.length <= 20) input = it }, Modifier.weight(1f).focusRequester(field),
+                    label = { Text("En väns kod") }, placeholder = { Text("ABCD 1234") }, singleLine = true,
+                    keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Characters, imeAction = ImeAction.Send),
+                    keyboardActions = KeyboardActions(onSend = { send() }),
+                    colors = OutlinedTextFieldDefaults.colors(unfocusedContainerColor = Color.White, focusedContainerColor = Color.White),
+                    shape = RoundedCornerShape(ShapeSize.field.dp))
+                IconButton(onClick = { focus.clearFocus(); adding = false }) {
+                    Icon(Icons.Rounded.Close, "Stäng", tint = Ink)
+                }
+            }
+            if (focusOnOpen) LaunchedEffect(Unit) {
+                field.requestFocus()
+                focusOnOpen = false
+            }
+            Copy("Koden har åtta bokstäver eller siffror. Din vän behöver också godkänna reglerna.", Ink, size = 14)
+            CTA(if (requested && social.acting) "Skickar …" else "Skicka förfrågan", enabled = ready, action = send)
         }
     }
 }
@@ -196,23 +229,26 @@ private fun FriendCodes(social: Social, code: String) {
 @Composable
 private fun PlayerCard(game: Game, social: Social, person: Person, agreed: Boolean) {
     val canChat = person.relation == "friend" && agreed
-    Tile(padding = Space.group) {
+    Tile(padding = Space.item, horizontalPadding = Space.group) {
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
             Row(Modifier.weight(1f).heightIn(min = 48.dp)
                 .then(if (canChat) Modifier.clickable(onClickLabel = "Öppna chatt") { game.chat(person.id) } else Modifier),
                 verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-                Avatar(person.name, palette[person.id.hashCode().ushr(1) % palette.size])
-                Column(Modifier.weight(1f)) {
-                    Title(person.name, 18)
-                    if (canChat) {
-                        Text(person.latest ?: "Säg hej!", color = if (person.unread > 0) Ink else Muted,
-                            style = if (person.unread > 0) QuizType.label else QuizType.body,
-                            fontSize = 15.sp, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                Avatar(person.name, if (canChat) Lavender else Mist)
+                Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
+                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
+                        Text(person.name, Modifier.weight(1f), style = QuizType.heading, color = Ink, fontSize = 19.sp,
+                            maxLines = 2, overflow = TextOverflow.Ellipsis)
+                        if (canChat && person.latest != null && !compactWidth()) Copy(timestamp(person.at), size = 13)
                     }
-                }
-                if (canChat) Column(horizontalAlignment = Alignment.End, verticalArrangement = Arrangement.spacedBy(Space.micro)) {
-                    if (person.latest != null) Copy(timestamp(person.at), size = 12)
-                    if (person.unread > 0) SocialBadge(person.unread, "olästa meddelanden")
+                    if (canChat && person.latest != null && compactWidth()) Copy(timestamp(person.at), size = 13)
+                    if (canChat) Row(verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
+                        Text(person.latest ?: "Skriv ett meddelande", Modifier.weight(1f), color = if (person.unread > 0) Ink else Muted,
+                            style = if (person.unread > 0) QuizType.label else QuizType.body,
+                            fontSize = 15.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                        if (person.unread > 0) SocialBadge(person.unread, "olästa meddelanden")
+                    }
                 }
             }
             PlayerMenu(social, person)
@@ -220,8 +256,17 @@ private fun PlayerCard(game: Game, social: Social, person: Person, agreed: Boole
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(Space.tight, Alignment.End)) {
             when (person.relation) {
                 "friend" -> if (canChat) {
-                    TextButton(onClick = { game.chat(person.id) }) { Text("Chatta") }
-                    ChallengeButton(game, social, person)
+                    val roomy = LocalConfiguration.current.screenWidthDp >= 340 * LocalDensity.current.fontScale
+                    Row(Modifier.weight(1f).tilePress({ game.chat(person.id) })
+                        .surfaceFace(Mist, CircleShape).padding(vertical = Space.tight),
+                        verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.Center) {
+                        if (roomy) {
+                            HomeIcon(HomeSymbol.Chat, 20)
+                            Spacer(Modifier.width(Space.tight))
+                        }
+                        Title("Chatta", 16, style = QuizType.action)
+                    }
+                    ChallengeButton(game, social, person, Modifier.weight(if (roomy) 1f else 1.5f))
                 }
                 "incoming" -> {
                     TextButton(onClick = { social.change(person, "decline") }, enabled = !social.acting) { Text("Avböj") }
