@@ -15,7 +15,7 @@ internal class RoomTurn(
     private val left: LongState,
     val limit: Long,
 ) {
-    private val started by derivedStateOf { intro.value.elapsed >= 0L }
+    val started by derivedStateOf { intro.value.elapsed >= 0L }
     val canAnswer by derivedStateOf { started && left.longValue > 0L }
     val seconds by derivedStateOf { (left.longValue + 999L) / 1000L }
     val remaining get() = left.longValue

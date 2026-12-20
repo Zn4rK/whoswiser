@@ -87,10 +87,14 @@ fun Host(game: Game, page: Screen.Host, cast: HostCast?, present: () -> Unit) {
             TextButton(enabled = !game.busy, onClick = { game.sofa(fresh = true) }) { Text("Skapa nytt rum") }
         } else if (q != null && turn != null) HostQuestion(game, page, q, turn, wide)
         if (room.choice != null || room.phase == "reveal") RoomInfo(room)
-        if (room.phase != "reveal") ScreenControls(cast) { instructions = true }
+        if (room.phase == "finished") ScreenControls(cast) { instructions = true }
     }
-    RoomStandings(room, host = game)
-    if (room.phase == "reveal") ScreenControls(cast) { instructions = true }
+    // A second tap on Start must not hit a Cast control. Keep the introduction clear,
+    // and keep the same control order when the answer comes in.
+    if (turn == null || turn.started) {
+        RoomStandings(room, host = game)
+        if (turn != null) ScreenControls(cast) { instructions = true }
+    }
 }
 
 @Composable
@@ -273,7 +277,7 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question, turn: RoomT
                     }
                     Box(Modifier.weight(1f).then(turn.reveal(index))) {
                         Option(index, q.options[index], fill, mark, names = room.namesFor(index),
-                            compact = compact, celebrate = verdict == true && selected == index,
+                            compact = compact, reserveNames = !compact, celebrate = verdict == true && selected == index,
                             action = if (room.canAnswer && selected == null && turn.canAnswer && !game.busy)
                                 ({ game.answerRoom(room, index) }) else null)
                     }
@@ -283,6 +287,12 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question, turn: RoomT
     }
     val unanswered = room.namesFor(null)
     if (unanswered.isNotEmpty()) Copy("Inget svar · " + unanswered.joinToString(" · "), centered = true, size = 15)
+    val revealed = room.phase == "reveal"
+    val besideVerdict = revealed && room.playing &&
+        LocalConfiguration.current.screenWidthDp >= 360 * LocalDensity.current.fontScale.coerceAtLeast(1f)
+    val advance: @Composable () -> Unit = {
+        CTA(room.advanceLabel(game.advancing), enabled = !game.busy) { game.advance(room) }
+    }
     if (room.playing) {
         val status = when {
             verdict == true -> "Rätt! +1 poäng"
@@ -292,13 +302,18 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question, turn: RoomT
             selected != null -> if (game.busy) "Skickar …" else "Svaret är inte bekräftat"
             else -> "Tryck på ditt svar"
         }
-        Box(turn.reveal()) { Tag(status, Ink, when (verdict) { true -> Mint; false -> Coral; null -> Lilac }) }
+        val color = when (verdict) { true -> Mint; false -> Coral; null -> Lilac }
+        if (besideVerdict) {
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(Space.item)) {
+                Tag(status, Ink, color)
+                Box(Modifier.weight(1f)) { advance() }
+            }
+        } else Box(turn.reveal()) { Tag(status, Ink, color) }
         if (page.pendingChoice != null && room.canAnswer && !game.busy && turn.canAnswer)
             CTA("Skicka samma svar igen") { game.answerRoom(room, page.pendingChoice) }
     }
-    if (room.phase == "reveal") {
-        CTA(room.advanceLabel(game.advancing), enabled = !game.busy) { game.advance(room) }
-    }
+    if (revealed && !besideVerdict) advance()
 }
 
 @Composable

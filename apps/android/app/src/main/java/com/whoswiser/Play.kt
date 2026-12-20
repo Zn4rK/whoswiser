@@ -16,6 +16,7 @@ import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.delay
 
 @Composable
@@ -137,12 +138,14 @@ fun Play(game: Game, page: Screen.Play) {
 @Composable
 internal fun Option(
     index: Int, text: String, color: Color, mark: AnswerMark, names: List<String> = emptyList(),
-    celebrate: Boolean = false, compact: Boolean = false, action: (() -> Unit)? = null,
+    celebrate: Boolean = false, compact: Boolean = false, reserveNames: Boolean = false, action: (() -> Unit)? = null,
 ) {
     // Change the icon immediately. Only the background eases into the verdict.
     val fill by animateColorAsState(color, if (mark == AnswerMark.Locked) snap() else tween(105), label = "Svar")
-    Tile(color = fill, action = action, radius = ShapeSize.action, padding = if (compact) Space.tight else Space.item) {
-        Row(horizontalArrangement = Arrangement.spacedBy(if (compact) Space.tight else Space.item),
+    Tile(color = fill, action = action, radius = ShapeSize.action, padding = if (compact || reserveNames) Space.tight else Space.item) {
+        // A single row of names fits without shifting the other answers down on reveal.
+        Row(Modifier.heightIn(min = if (reserveNames) 50.dp else 0.dp),
+            horizontalArrangement = Arrangement.spacedBy(if (compact) Space.tight else Space.item),
             verticalAlignment = Alignment.CenterVertically) {
             val badge = if (color == Color.White) palette[index] else Color.White
             val diameter = if (compact) 30 else 36
