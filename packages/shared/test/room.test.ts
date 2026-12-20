@@ -1,6 +1,6 @@
 import { expect, it } from "vitest";
 import {
-  ANSWER_TIME_MS, MIXED_CATEGORY, ROOM_LIFETIME_MS, RoomViewSchema,
+  ANSWER_TIME_MS, TOPIC_INTRO_MS, MIXED_CATEGORY, ROOM_LIFETIME_MS, RoomViewSchema,
   advanceRoom, cancelRoom, createRoom, createRng, joinRoom, rematchRoom, removeRoomGuest, roomAnswer, roomPersonalView, roomView, setHostParticipation, voteRoom,
   type Room,
 } from "../src";
@@ -14,16 +14,20 @@ it("locks answers, hides points during play and reveals even if a phone disconne
   joinRoom(room, "2", "Maja");
   advanceRoom(room, "host", -1, 100);
   const right = room.questions[0]!.answer;
-  roomAnswer(room, "1", 0, right, 110);
-  roomAnswer(room, "1", 0, right, 120);
-  expect(() => roomAnswer(room, "1", 0, (right + 1) % 4, 130)).toThrow();
-  expect(roomView(room, 150, "1")).toMatchObject({ choice: right, yourAnswerCorrect: true, correctChoice: null });
-  expect(roomView(room, 150, "2")).toMatchObject({ choice: null, yourAnswerCorrect: null, correctChoice: null });
-  expect(roomView(room, 150)).toMatchObject({
+  expect(room.startsAt).toBe(100 + TOPIC_INTRO_MS);
+  expect(roomView(room, 100).question).toMatchObject({ startsAt: room.startsAt, serverNow: 100, timeLimitMs: ANSWER_TIME_MS });
+  expect(() => roomAnswer(room, "1", 0, right, room.startsAt - 1)).toThrow("no_open_question");
+  expect(roomView(room, room.startsAt).answered).toBe(0);
+  roomAnswer(room, "1", 0, right, room.startsAt);
+  roomAnswer(room, "1", 0, right, room.startsAt + 20);
+  expect(() => roomAnswer(room, "1", 0, (right + 1) % 4, room.startsAt + 30)).toThrow();
+  expect(roomView(room, room.startsAt + 50, "1")).toMatchObject({ choice: right, yourAnswerCorrect: true, correctChoice: null });
+  expect(roomView(room, room.startsAt + 50, "2")).toMatchObject({ choice: null, yourAnswerCorrect: null, correctChoice: null });
+  expect(roomView(room, room.startsAt + 50)).toMatchObject({
     phase: "question", answered: 1, correctChoice: null, you: null, choice: null, yourAnswerCorrect: null,
     players: [{ name: "Åke", score: 0 }, { name: "Maja", score: 0 }],
   });
-  const end = 100 + ANSWER_TIME_MS;
+  const end = room.startsAt + ANSWER_TIME_MS;
   expect(roomView(room, end - 1).phase).toBe("question");
   expect(roomView(room, end)).toMatchObject({ phase: "reveal", correctChoice: right });
   expect(() => roomAnswer(room, "2", 0, right, end)).toThrow();
@@ -32,8 +36,8 @@ it("locks answers, hides points during play and reveals even if a phone disconne
     phase: "question", index: 1, you: "Åke", choice: null, answered: 0, yourAnswerCorrect: null,
     players: [{ name: "Åke", score: 1 }, { name: "Maja", score: 0 }],
   });
-  roomAnswer(room, "1", 1, (room.questions[1]!.answer + 1) % 4, end + 3);
-  expect(roomView(room, end + 4, "1")).toMatchObject({ yourAnswerCorrect: false, correctChoice: null });
+  roomAnswer(room, "1", 1, (room.questions[1]!.answer + 1) % 4, room.startsAt + 2);
+  expect(roomView(room, room.startsAt + 3, "1")).toMatchObject({ yourAnswerCorrect: false, correctChoice: null });
 });
 
 it("keeps facts private until locking, reveals timeouts and clears everyone's picks for the next question", () => {
@@ -48,14 +52,14 @@ it("keeps facts private until locking, reveals timeouts and clears everyone's pi
   advanceRoom(room, host.id, -1, 100);
   expect(() => setHostParticipation(room, host, false)).toThrow();
   const right = room.questions[0]!.answer;
-  roomAnswer(room, host.id, 0, right, 110);
-  expect(roomView(room, 120, host.id).details?.explanation).toBe("Because.");
+  roomAnswer(room, host.id, 0, right, room.startsAt + 10);
+  expect(roomView(room, room.startsAt + 20, host.id).details?.explanation).toBe("Because.");
   for (const ticket of [undefined, "guest"]) {
-    const waiting = roomView(room, 150, ticket);
+    const waiting = roomView(room, room.startsAt + 50, ticket);
     expect(waiting).not.toHaveProperty("details");
     expect(waiting.players.every((p) => !("choice" in p))).toBe(true);
   }
-  const end = 100 + ANSWER_TIME_MS;
+  const end = room.startsAt + ANSWER_TIME_MS;
   const revealed = roomView(room, end);
   expect(revealed.details?.explanation).toBe("Because.");
   expect(revealed.players).toEqual([
@@ -184,7 +188,7 @@ it("offers all 24 categories and caps custom lengths at the room lifetime", () =
   expect(voting.categories).toHaveLength(25);
   expect(voting.categories).toEqual(expect.arrayContaining([...bank.categories]));
   expect(voting.counts).toEqual([5, 10, 15, 20]);
-  expect(voting.maxCount).toBe(Math.floor(ROOM_LIFETIME_MS / ANSWER_TIME_MS));
+  expect(voting.maxCount).toBe(Math.floor(ROOM_LIFETIME_MS / (TOPIC_INTRO_MS + ANSWER_TIME_MS)));
   expect(() => voteRoom(room, "1", { categories: bank.categories.slice(0, 4), count: null })).toThrow("bad_request");
   expect(() => voteRoom(room, "1", { categories: [], count: voting.maxCount + 1 })).toThrow("bad_request");
   for (const count of [1, voting.maxCount]) {
@@ -226,15 +230,16 @@ it("keeps all seats and starts a fresh lobby only after the host finishes the pr
   advanceRoom(room, host.id, -1, 10, { bank, rng });
   expect(() => again(1)).toThrow("not_your_turn");
   const first = room.questions[0]!;
-  roomAnswer(room, host.id, 0, first.answer, 20);
-  roomAnswer(room, "guest", 0, first.answer, 30);
+  const start = room.startsAt;
+  roomAnswer(room, host.id, 0, first.answer, start + 10);
+  roomAnswer(room, "guest", 0, first.answer, start + 20);
   expect(() => again(1)).toThrow("not_your_turn");
-  advanceRoom(room, host.id, 0, 40);
-  const finished = roomView(room, 50);
+  advanceRoom(room, host.id, 0, start + 30);
+  const finished = roomView(room, start + 40);
   expect(finished).toMatchObject({ phase: "finished", game: 1, players: [{ score: 1 }, { score: 1 }] });
   expect(() => again(1, "guest")).toThrow("unauthorized");
   expect(() => again(2)).toThrow("wrong_question");
-  expect(roomView(room, 50)).toEqual(finished);
+  expect(roomView(room, start + 40)).toEqual(finished);
 
   expect(again(1)).toBe(true);
   expect(room).toMatchObject({
@@ -263,7 +268,7 @@ it("keeps all seats and starts a fresh lobby only after the host finishes the pr
 
   advanceRoom(room, host.id, -1, 2_001, { bank, rng });
   expect(() => again(1)).toThrow("wrong_question");
-  advanceRoom(room, host.id, 0, 2_001 + ANSWER_TIME_MS);
+  advanceRoom(room, host.id, 0, room.startsAt + ANSWER_TIME_MS);
   expect(() => again(1)).toThrow("wrong_question");
   expect(rematchRoom(room, host.id, 2, bank, blocked, rng, 25_000)).toBe(true);
   expect(roomView(room, 25_001)).toMatchObject({ game: 3, phase: "lobby", voting: { voters: 0 } });
@@ -290,39 +295,39 @@ it.each(["question", "reveal"])("cancels a %s back to a clean lobby, preserving 
   const rng = createRng(7);
   const host = { id: "host", name: "Liv" };
   const room = createRoom("ABC234", host.id, bank, new Set(), rng, 0);
-  const cancel = (game: number, user = host.id) => cancelRoom(room, user, game, bank, new Set(), rng, 500);
+  const cancel = (game: number, user = host.id) => cancelRoom(room, user, game, bank, new Set(), rng, 2_500);
   setHostParticipation(room, host, true, "Mira");
   setHostParticipation(room, host, false);
   joinRoom(room, "guest", "Sam");
   voteRoom(room, "guest", { categories: ["Cat 0"], count: 2 });
   expect(() => cancel(1)).toThrow("not_your_turn");
   advanceRoom(room, host.id, -1, 10, { bank, rng });
-  roomAnswer(room, "guest", 0, room.questions[0]!.answer, 20);
-  advanceRoom(room, host.id, 0, 30);
-  if (phase === "reveal") roomAnswer(room, "guest", 1, 0, 40);
-  expect(roomView(room, 50).phase).toBe(phase);
+  roomAnswer(room, "guest", 0, room.questions[0]!.answer, room.startsAt);
+  advanceRoom(room, host.id, 0, room.startsAt + 1);
+  if (phase === "reveal") roomAnswer(room, "guest", 1, 0, room.startsAt);
+  expect(roomView(room, room.startsAt + 1).phase).toBe(phase);
   expect(() => cancel(1, "guest")).toThrow("unauthorized");
   expect(() => cancel(2)).toThrow("wrong_question");
   expect(cancel(1)).toBe(true);
   expect(room).toMatchObject({
-    game: 2, code: "ABC234", index: -1, startsAt: 0, hostName: "Mira", expiresAt: 500 + ROOM_LIFETIME_MS,
+    game: 2, code: "ABC234", index: -1, startsAt: 0, hostName: "Mira", expiresAt: 2_500 + ROOM_LIFETIME_MS,
     players: [{ name: "Sam", ticket: "guest", score: 0, choice: null }],
   });
-  expect(roomView(room, 501, "guest")).toMatchObject({
+  expect(roomView(room, 2_501, "guest")).toMatchObject({
     phase: "lobby", total: 10, you: "Sam", answered: 0, choice: null, yourAnswerCorrect: null,
     question: null, correctChoice: null, voting: { voters: 0, leaders: [], mine: null },
   });
-  expect(roomView(room, 501, host.id).you).toBeNull();
+  expect(roomView(room, 2_501, host.id).you).toBeNull();
   voteRoom(room, "guest", { categories: [], count: 1 });
   expect(() => cancel(1, "guest")).toThrow("unauthorized");
-  expect(() => rematchRoom(room, host.id, 1, bank, new Set(), rng, 502)).toThrow("wrong_question");
+  expect(() => rematchRoom(room, host.id, 1, bank, new Set(), rng, 2_502)).toThrow("wrong_question");
   expect(cancel(1)).toBe(false);
-  expect(roomView(room, 503).voting?.voters).toBe(1);
+  expect(roomView(room, 2_503).voting?.voters).toBe(1);
   setHostParticipation(room, host, true);
-  expect(roomView(room, 503, host.id).you).toBe("Mira");
-  advanceRoom(room, host.id, -1, 510, { bank, rng });
+  expect(roomView(room, 2_503, host.id).you).toBe("Mira");
+  advanceRoom(room, host.id, -1, 2_510, { bank, rng });
   expect(() => cancel(1)).toThrow("wrong_question");
-  advanceRoom(room, host.id, 0, 510 + ANSWER_TIME_MS);
+  advanceRoom(room, host.id, 0, room.startsAt + ANSWER_TIME_MS);
   expect(() => cancel(2)).toThrow("not_your_turn");
 });
 
@@ -347,21 +352,21 @@ it("removes precisely one guest and their ballot, answer and points without expo
   joinRoom(room, "d", "Kim");
   advanceRoom(room, room.host, -1, 110);
   const right = room.questions[0]!.answer;
-  roomAnswer(room, room.host, 0, right, 115);
-  roomAnswer(room, "a", 0, right, 115);
+  roomAnswer(room, room.host, 0, right, room.startsAt + 5);
+  roomAnswer(room, "a", 0, right, room.startsAt + 5);
   expect(kick("Maj")).toBe("a");
-  expect(roomView(room, 116)).toMatchObject({ phase: "question", answered: 1, correctChoice: null });
-  expect(roomView(room, 116, "b")).not.toHaveProperty("details");
-  expect(roomView(room, 116, "a").you).toBeNull();
-  expect(() => roomAnswer(room, "a", 0, right, 116)).toThrow("unauthorized");
-  roomAnswer(room, "b", 0, right, 117);
+  expect(roomView(room, room.startsAt + 6)).toMatchObject({ phase: "question", answered: 1, correctChoice: null });
+  expect(roomView(room, room.startsAt + 6, "b")).not.toHaveProperty("details");
+  expect(roomView(room, room.startsAt + 6, "a").you).toBeNull();
+  expect(() => roomAnswer(room, "a", 0, right, room.startsAt + 6)).toThrow("unauthorized");
+  roomAnswer(room, "b", 0, right, room.startsAt + 7);
   expect(leave("d")).toBe("d");
-  expect(roomView(room, 118)).toMatchObject({
+  expect(roomView(room, room.startsAt + 8)).toMatchObject({
     phase: "reveal", answered: 2, correctChoice: right,
     players: [{ name: "Liv", score: 1 }, { name: "Sam", score: 1 }],
   });
   expect(kick("Sam")).toBe("b");
-  expect(roomView(room, 119)).toMatchObject({ phase: "reveal", players: [{ name: "Liv", score: 1 }] });
+  expect(roomView(room, room.startsAt + 9)).toMatchObject({ phase: "reveal", players: [{ name: "Liv", score: 1 }] });
 });
 
 it.each(["question", "reveal"])("resets an empty %s to a fresh playable lobby", (phase) => {
@@ -370,13 +375,14 @@ it.each(["question", "reveal"])("resets an empty %s to a fresh playable lobby", 
   const room = createRoom("ABC234", "host", bank, new Set(), rng, 0);
   joinRoom(room, "a", "Maj");
   advanceRoom(room, room.host, -1, 10);
-  if (phase === "reveal") roomAnswer(room, "a", 0, 0, 20);
-  expect(removeRoomGuest(room, "a", { type: "leave" }, bank, new Set(), rng, 30)).toBe("a");
-  expect(roomView(room, 31)).toMatchObject({
+  const start = room.startsAt;
+  if (phase === "reveal") roomAnswer(room, "a", 0, 0, start + 10);
+  expect(removeRoomGuest(room, "a", { type: "leave" }, bank, new Set(), rng, start + 20)).toBe("a");
+  expect(roomView(room, start + 21)).toMatchObject({
     game: 2, phase: "lobby", players: [], voting: { voters: 0 }, question: null, correctChoice: null,
   });
-  expect(() => cancelRoom(room, room.host, 1, bank, new Set(), rng, 32)).toThrow("wrong_question");
+  expect(() => cancelRoom(room, room.host, 1, bank, new Set(), rng, start + 22)).toThrow("wrong_question");
   joinRoom(room, "b", "Sam");
-  advanceRoom(room, room.host, -1, 40);
-  expect(roomView(room, 41)).toMatchObject({ phase: "question", players: [{ name: "Sam" }] });
+  advanceRoom(room, room.host, -1, start + 30);
+  expect(roomView(room, start + 31)).toMatchObject({ phase: "question", players: [{ name: "Sam" }] });
 });

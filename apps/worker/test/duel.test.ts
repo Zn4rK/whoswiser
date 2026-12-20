@@ -1,7 +1,7 @@
 import { env, exports } from "cloudflare:workers";
 import { runDurableObjectAlarm, runInDurableObject } from "cloudflare:test";
 import { describe, expect, it } from "vitest";
-import { DuelViewSchema, QuestionViewSchema, TURN_TIME_MS, type AnswerResult, type DuelView, type InviteInfo, type QuestionView } from "@whoswiser/shared";
+import { DuelViewSchema, PickCategoryResultSchema, QuestionViewSchema, TURN_TIME_MS, type AnswerResult, type DuelView, type InviteInfo, type QuestionView } from "@whoswiser/shared";
 import type { DuelDO } from "../src/duel-do";
 import { Player } from "./client";
 
@@ -74,7 +74,10 @@ describe("duel over HTTP", () => {
     const duel = await anna.call<DuelView>("POST", "/duels");
     expect((await anna.raw("POST", `/duels/${duel.id}/reveal`)).status).toBe(409);
     expect((await anna.raw("POST", `/duels/${duel.id}/category`, { category: "Finns inte" })).status).toBe(400);
-    await anna.call("POST", `/duels/${duel.id}/category`, { category: duel.categoryChoices[0] });
+    const picked = PickCategoryResultSchema.parse(await anna.call("POST", `/duels/${duel.id}/category`, { category: duel.categoryChoices[0], open: true }));
+    expect(picked.question).toMatchObject({ index: 0, round: 0, category: duel.categoryChoices[0] });
+    expect(await anna.call("GET", `/duels/${duel.id}`)).not.toHaveProperty("question");
+    expect(await anna.call("GET", "/duels")).not.toHaveProperty("0.question");
 
     const first = await anna.raw("POST", `/duels/${duel.id}/reveal`);
     const text = await first.text();
@@ -82,6 +85,7 @@ describe("duel over HTTP", () => {
     expect(text).not.toContain("explanation");
     const q = QuestionViewSchema.parse(JSON.parse(text));
     expect(q.startsAt).toBeGreaterThan(q.serverNow);
+    expect(picked.question).toMatchObject({ startsAt: q.startsAt, options: q.options });
 
     // Revealing again does not restart the clock or reshuffle.
     const again = await anna.call<QuestionView>("POST", `/duels/${duel.id}/reveal`);

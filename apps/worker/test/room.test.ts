@@ -1,8 +1,11 @@
 import { env, exports } from "cloudflare:workers";
 import { evictDurableObject, runDurableObjectAlarm, runInDurableObject } from "cloudflare:test";
 import { expect, it } from "vitest";
-import { MIXED_CATEGORY, RoomViewSchema, type RoomView } from "@whoswiser/shared";
+import { TOPIC_INTRO_MS, MIXED_CATEGORY, RoomViewSchema, type RoomView } from "@whoswiser/shared";
 import { Player } from "./client";
+
+// A real Worker clock exercises the socket and HTTP paths without changing the stored question.
+const waitForIntro = () => new Promise(resolve => setTimeout(resolve, TOPIC_INTRO_MS + 5));
 
 const guests = (path: string) => (ticket: string, action = "", body?: unknown) => exports.default.fetch("http://test/api" + path + action, {
   method: body ? "POST" : "GET",
@@ -113,10 +116,11 @@ it("requires a signed-in app for room creation and controls while web guests sti
   expect(await read(await post(path + "/join", guest, { name: "Liv" }))).toMatchObject({ you: "Liv" });
   await read(await post(path + "/vote", guest, { categories: ["Blandat"], count: 3 }));
   expect(await read(await post(path + "/next", ios, { index: -1 }))).toMatchObject({ phase: "question", total: 3 });
+  await waitForIntro();
   expect(await read(await post(path + "/answer", guest, { index: 0, choice: 1 }))).toMatchObject({ choice: 1 });
 });
 
-it("runs a complete room for two QR guests, keeps secrets off the display and expires it", async () => {
+it("runs a complete room for two QR guests, keeps secrets off the display and expires it", { timeout: 20_000 }, async () => {
   const host = await Player.signUp("Hedda");
   const other = await Player.signUp("Gustav");
   let room = RoomViewSchema.parse(await host.call<RoomView>("POST", "/rooms"));
@@ -144,6 +148,7 @@ it("runs a complete room for two QR guests, keeps secrets off the display and ex
       await failed(await host.raw("POST", path + "/next", { index: -1 }), 409);
       await failed(await host.raw("POST", path + "/next", { index }), 409);
     }
+    await waitForIntro();
     await read(await guest("a", "/answer", { index, choice: 0 }));
     expect(await read(await guest("a"))).toMatchObject({ you: "Svea", choice: 0 });
     const display = await guest("");
@@ -198,8 +203,10 @@ it("pushes private acknowledgements and public results without granting a screen
     remote.send({ type: "next", index: -1 });
     const question = RoomViewSchema.parse(await tv.read());
     expect(question).toMatchObject({ phase: "question", index: 0, correctChoice: null });
+    expect(question.question!.startsAt - question.serverNow).toBe(TOPIC_INTRO_MS);
     expect(await guest.read()).toMatchObject({ question: question.question, you: "Åsa" });
     expect(await remote.read()).toMatchObject({ phase: "question" });
+    await waitForIntro();
     guest.send({ type: "answer", index: 0, choice: 1 });
     expect(await guest.read()).toMatchObject({ choice: 1, phase: "reveal" });
     for (const display of [tv, remote]) {
@@ -239,6 +246,7 @@ it("keeps hosting optional and allows only the host to opt in or out in the lobb
   expect(await read(await host.raw("POST", path + "/next", { index: -1 }))).toMatchObject(withdrawn);
   await failed(await toggle(true), 409);
   await failed(await host.raw("POST", path + "/answer", { index: 0, choice: 1 }), 401);
+  await waitForIntro();
   expect(await read(await guest("b", "/answer", { index: 0, choice: 2 }))).toMatchObject({
     phase: "reveal", answered: 1, you: "Bob", choice: 2,
   });
@@ -286,6 +294,7 @@ it("scores a host exactly once over HTTP and keeps the early verdict private acr
   const wrong = { index: 0, choice: (choice + 1) % 4 };
   await failed(await other.raw("POST", path + "/answer", answer), 401);
   const waiting = { phase: "question", answered: 1, correctChoice: null };
+  await waitForIntro();
   const locked = await read(await host.raw("POST", path + "/answer", answer));
   const own = { ...waiting, you: "Märta", choice, yourAnswerCorrect: true, details: locked.details };
   expect(locked).toMatchObject(own);
@@ -323,6 +332,7 @@ it("scores a host exactly once over HTTP and keeps the early verdict private acr
   await failed(await host.raw("POST", path + "/answer", answer), 409);
 
   // Let the next question time out without waiting on the real clock.
+  await waitForIntro();
   const second = await read(await host.raw("POST", path + "/answer", { index: 1, choice: 0 }));
   await runInDurableObject(stub, (_, state) => {
     state.storage.sql.exec("UPDATE room SET state = json_set(state, '$.startsAt', 0)");
@@ -365,6 +375,7 @@ it("grants host rights only on an authenticated native upgrade and restores them
 
     mobile.send({ type: "next", index: -1 });
     for (const client of clients) expect(await client.read()).toMatchObject({ phase: "question", index: 0, answered: 0 });
+    await waitForIntro();
     const command = { type: "answer", index: 0, choice: 1 };
     tv.send(command);
     expect(await tv.read()).toMatchObject({ error: { code: "unauthorized" } });
@@ -404,6 +415,7 @@ it("grants host rights only on an authenticated native upgrade and restores them
     for (const client of clients) {
       expect(await client.read()).toMatchObject({ phase: "question", index: 1, choice: null, yourAnswerCorrect: null });
     }
+    await waitForIntro();
     guest.send({ type: "answer", index: 1, choice: 0 });
     const first = RoomViewSchema.parse(await guest.read());
     expect(first).toMatchObject({ phase: "question", you: "Liv", choice: 0, correctChoice: null });
@@ -569,6 +581,7 @@ it("migrates a legacy room's inline questions on its next move without reshuffli
   const [first] = JSON.parse(original);
   expect(start.question).toMatchObject({ question: first.question, options: first.options });
   await evictDurableObject(stub);
+  await waitForIntro();
   const reveal = await read(await host.raw("POST", path + "/answer", { index: 0, choice: first.answer }));
   expect(reveal).toMatchObject({ phase: "reveal", yourAnswerCorrect: true, players: [{ name: "Pia", score: 1 }] });
   await runInDurableObject(stub, (_, state) => {
@@ -593,6 +606,7 @@ async function finishedParty() {
   const choice = await runInDurableObject(stub, (_, state) =>
     state.storage.sql.exec<{ answer: number }>("SELECT json_extract(items, '$[0].answer') AS answer FROM room_questions").one().answer,
   );
+  await waitForIntro();
   await read(await post("/answer", { index: 0, choice }));
   await read(await guest("a", "/answer", { index: 0, choice }));
   await read(await guest("b", "/answer", { index: 0, choice }));
@@ -638,6 +652,7 @@ it("reopens the same room on every connected screen and keeps guest sockets play
     for (const client of clients) expect(await client.read()).toMatchObject({ phase: "question", game: 2, index: 0, total: 1 });
     maj.send({ type: "answer", game: 1, index: 0, choice: 1 });
     expect(await maj.read()).toMatchObject({ error: { code: "wrong_question" } });
+    await waitForIntro();
     maj.send({ type: "answer", game: 2, index: 0, choice: 2 });
     expect(await maj.read()).toMatchObject({ game: 2, you: "Maj", choice: 2, answered: 1 });
     expect(await tv.read()).toMatchObject({ game: 2, ...spectator, answered: 1 });
@@ -668,6 +683,7 @@ it("rejects stale first-game commands after eviction, even when the new question
     await stale(await post("/answer", { ...old, index: 0, choice: 1 }));
     await stale(await guest("a", "/answer", { ...old, index: 0, choice: 1 }));
   }
+  await waitForIntro();
   const answer = { game: 2, index: 0, choice: 0 };
   expect(await read(await post("/answer", answer))).toMatchObject({ game: 2, answered: 1, choice: 0 });
   await read(await guest("a", "/answer", answer));
@@ -716,6 +732,7 @@ it("cancels an active quiz for every screen and replaces the question alarm with
     await failed(await post("/cancel", { game: 1 }), 409);
     maj.send({ type: "answer", game: 1, index: 0, choice: 1 });
     expect(await maj.read()).toMatchObject({ error: { code: "wrong_question" } });
+    await waitForIntro();
     maj.send({ type: "answer", game: 2, index: 0, choice: 1 });
     for (const client of clients) expect(await client.read()).toMatchObject({ phase: "reveal", answered: 1 });
     expect(await read(await post("/cancel", { game: 2 }))).toMatchObject({ ...lobby, game: 3 });
@@ -785,6 +802,7 @@ it("refreshes all remaining devices privately after departure, reveals when read
     await read(await guest(ticket, "/join", { name }));
   }
   await read(await post("/next", { index: -1 }));
+  await waitForIntro();
   await read(await guest("a", "/answer", { index: 0, choice: 1 }));
   await failed(await leave(""), 401);
   await failed(await leave("d"), 401);
@@ -853,6 +871,7 @@ it("reopens the lobby when the final guest leaves a podium with a non-playing ho
   await read(await guest("a", "/join", { name: "Maj" }));
   await read(await guest("a", "/vote", { categories: [], count: 1 }));
   await read(await post("/next", { index: -1 }));
+  await waitForIntro();
   await read(await guest("a", "/answer", { index: 0, choice: 1 }));
   expect(await read(await post("/next", { index: 0 }))).toMatchObject({ phase: "finished" });
   const lobby = { phase: "lobby", game: 2, total: 10, players: [], voting: { voters: 0 } };

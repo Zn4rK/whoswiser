@@ -1,4 +1,4 @@
-import { ANSWER_TIME_MS } from "./config";
+import { ANSWER_TIME_MS, TOPIC_INTRO_MS } from "./config";
 import type { RoomView, RoomVote, User } from "./contract";
 import { GameError } from "./errors";
 import { mustGet, type Bank, type Question } from "./questions";
@@ -74,7 +74,7 @@ export function createRoom(code: string, host: string, bank: Bank, blocked: Set<
   const eligible = bank.categories.filter((name) => name !== MIXED_CATEGORY &&
     bank.byCategory.get(name)?.some((q) => !blocked.has(q.id)));
   const quarantined = [...blocked].filter((id) => bank.byId.has(id));
-  const maxCount = Math.min(bank.all.length - quarantined.length, Math.floor(ROOM_LIFETIME_MS / ANSWER_TIME_MS));
+  const maxCount = Math.min(bank.all.length - quarantined.length, Math.floor(ROOM_LIFETIME_MS / (TOPIC_INTRO_MS + ANSWER_TIME_MS)));
   const voting = {
     categories: [MIXED_CATEGORY, ...shuffled(eligible, rng)],
     counts: [5, 10, 15, 20].filter((count) => count <= maxCount),
@@ -230,7 +230,7 @@ export function roomAnswer(room: Room, ticket: string, index: number, choice: nu
   if (!player) throw new GameError("unauthorized");
   if (room.index !== index) throw new GameError("wrong_question");
   if (player.choice === choice) return false;
-  if (phase(room, now) !== "question" || player.choice !== null) throw new GameError("no_open_question");
+  if (now < room.startsAt || phase(room, now) !== "question" || player.choice !== null) throw new GameError("no_open_question");
   player.choice = choice;
   return true;
 }
@@ -261,7 +261,8 @@ export function advanceRoom(room: Room, host: string, index: number, now: number
     player.choice = null;
   }
   room.index++;
-  room.startsAt = now;
+  // Broadcast the whole question once. Clients animate against this clock, including on reconnect.
+  room.startsAt = now + TOPIC_INTRO_MS;
 }
 
 /** Reuse the same sorted board for all screens without copying another player's answer. */

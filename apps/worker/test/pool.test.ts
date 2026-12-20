@@ -53,12 +53,18 @@ describe("pool mode over HTTP", () => {
 
   it("resumes a half-played set", async () => {
     const dan = await Player.signUp("Dan");
-    const { ticket } = await dan.call<PoolNext>("POST", "/pool/next");
+    const { ticket, question } = await dan.call<PoolNext>("POST", "/pool/next", { open: true });
+    expect(question).toMatchObject({ index: 0, round: 0 });
+    expect(question).not.toHaveProperty("answer");
     for (let i = 0; i < 3; i++) {
       const q = await dan.call<QuestionView>("POST", `/pool/sets/${ticket!.setId}/reveal`);
       await dan.call("POST", `/pool/sets/${ticket!.setId}/answer`, { round: 0, index: q.index, choice: 0 });
     }
     expect((await dan.call<PoolNext>("POST", "/pool/next")).ticket).toMatchObject({ setId: ticket!.setId, answered: 3 });
+    const resumed = await dan.call<PoolNext>("POST", "/pool/next", { open: true });
+    expect(resumed).toMatchObject({ ticket: { setId: ticket!.setId, answered: 3 }, question: { index: 3 } });
+    const retry = await dan.call<PoolNext>("POST", "/pool/next", { open: true });
+    expect(retry.question).toMatchObject({ startsAt: resumed.question!.startsAt, options: resumed.question!.options });
     expect((await dan.raw("POST", "/pool/sets/nope/reveal")).status).toBe(404);
   });
 

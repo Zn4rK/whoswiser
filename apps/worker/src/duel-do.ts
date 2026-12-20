@@ -15,6 +15,7 @@ import {
   type DuelState,
   type DuelView,
   type InviteInfo,
+  type PickCategoryResult,
   type QuestionView,
   type Seat,
   type ServerMessage,
@@ -111,7 +112,7 @@ export class DuelDO extends SqliteDurableObject<Env> {
     return attempt(() => viewFor(this.loaded(), seat.value, bankSv));
   }
 
-  async pick(userId: string, category: string): Promise<Result<DuelView>> {
+  async pick(userId: string, category: string, open = false): Promise<Result<PickCategoryResult>> {
     if (!this.state) return unknownDuel;
     const [seenLists, quarantined] = await Promise.all([
       Promise.all(this.loaded().players.map((p) => userStub(this.env, p.id).seen())),
@@ -119,8 +120,12 @@ export class DuelDO extends SqliteDurableObject<Env> {
     ]);
     let picked: string[] = [];
     const result = await this.mutate((state) => {
-      picked = pickCategory(state, this.seat(userId), category, bankSv, new Set(seenLists.flat()), Date.now(), new Set(quarantined));
-      return viewFor(state, this.seat(userId), bankSv);
+      const seat = this.seat(userId);
+      const now = Date.now();
+      picked = pickCategory(state, seat, category, bankSv, new Set(seenLists.flat()), now, new Set(quarantined));
+      const question = open && revealQuestion(state, seat, bankSv, now);
+      const view = viewFor(state, seat, bankSv);
+      return question ? { ...view, question } : view;
     });
     if (result.ok) this.ctx.waitUntil(userStub(this.env, userId).addSeen(picked));
     return result;

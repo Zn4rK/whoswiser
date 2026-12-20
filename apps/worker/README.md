@@ -63,9 +63,14 @@ out of the answer path.
   An empty request creates a moderator-only seat. Hosts can change participation and their room nickname in the lobby.
   Their existing socket also delivers their own answers. No second guest session is needed.
 - Players can send one editable ballot with up to three categories or Blandat and an optional
-  integer question count. The current maximum is 720, limited by bank size and room lifetime.
+  integer question count. The maximum depends on the bank size and room lifetime.
+  Four hours at 20.65 seconds per question allows up to 697 questions.
   The top three categories share the draw. Blandat wins a tie for first. The most popular
   count wins, with ties settled by distance to ten, then the smaller count.
+- One snapshot includes the topic, prompt, options and server start time. The 650 ms
+  introduction uses the time before `startsAt`. Answers are accepted from that instant
+  up to the 20-second deadline. There is no separate broadcast to start the clock.
+  The host can advance immediately upon reveal.
 - Guests send `join`, `vote` and `answer`. Only the host may send `next`. Every answer
   or advance refers to the current game and question index. Retries cannot advance twice
   or change a locked choice. A reconnect restores the guest's choice from SQLite.
@@ -103,6 +108,13 @@ Run `SOFFQUIZ_IDLE_MS=15000 node scripts/e2e-soffquiz.mjs` from the repository r
 against the local Worker. The test simulates the native host and Cast receiver,
 drives guests and a TV in Chrome and checks that idle rooms need no requests
 or messages. Use production metrics to determine actual charges.
+
+## Opening a duel or pool question
+
+Send `open: true` in the body of `POST /api/duels/:id/category` or `POST /api/pool/next`
+to get the first playable `question` in the same response. Category picks and openings
+share one duel write. Pool openings read progress from the revealed slot. The ordinary
+preview request still leaves the timer untouched, and a repeated reveal reuses the slot.
 
 ## What happens on a duel or pool answer
 

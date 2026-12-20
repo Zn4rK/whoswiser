@@ -77,7 +77,7 @@ export const DuelViewSchema = z.object({
 });
 export type DuelView = z.infer<typeof DuelViewSchema>;
 
-export const PickCategoryRequestSchema = z.object({ category: z.string().min(1) });
+export const PickCategoryRequestSchema = z.object({ category: z.string().min(1), open: z.boolean().optional() });
 
 /** A revealed question. `options` are shuffled per player; the answer is not included. */
 export const QuestionViewSchema = z.object({
@@ -95,6 +95,10 @@ export const QuestionViewSchema = z.object({
   serverNow: z.number(),
 });
 export type QuestionView = z.infer<typeof QuestionViewSchema>;
+
+/** Only the picker receives the opened question, never the shared duel summary. */
+export const PickCategoryResultSchema = DuelViewSchema.extend({ question: QuestionViewSchema.optional() });
+export type PickCategoryResult = z.infer<typeof PickCategoryResultSchema>;
 
 export const AnswerRequestSchema = z.object({
   round: z.number().int().min(0),
@@ -149,7 +153,7 @@ export const InviteInfoSchema = z.object({
 export type InviteInfo = z.infer<typeof InviteInfoSchema>;
 
 /** Starts or resumes a set. Without a category the player gets the mixed sets ("Blandat"). */
-export const PoolStartRequestSchema = z.object({ category: z.string().min(1).optional() });
+export const PoolStartRequestSchema = z.object({ category: z.string().min(1).optional(), open: z.boolean().optional() });
 export type PoolStartRequest = z.infer<typeof PoolStartRequestSchema>;
 
 export const PoolTicketSchema = z.object({
@@ -165,6 +169,8 @@ export const PoolTicketSchema = z.object({
 export type PoolTicket = z.infer<typeof PoolTicketSchema>;
 
 export const PoolNextSchema = z.object({
+  /** Returned only when open was requested and there is a set to play. */
+  question: QuestionViewSchema.optional(),
   /** null when the player has finished every set in the category (or every mixed set). */
   ticket: PoolTicketSchema.nullable(),
   category: z.string().nullable(),
@@ -400,7 +406,7 @@ export const routes = {
   listDuels: { method: "GET", path: "/api/duels", response: z.array(DuelViewSchema) },
   createDuel: { method: "POST", path: "/api/duels", response: DuelViewSchema },
   getDuel: { method: "GET", path: "/api/duels/:id", response: DuelViewSchema },
-  pickCategory: { method: "POST", path: "/api/duels/:id/category", body: PickCategoryRequestSchema, response: DuelViewSchema },
+  pickCategory: { method: "POST", path: "/api/duels/:id/category", body: PickCategoryRequestSchema, response: PickCategoryResultSchema },
   revealQuestion: { method: "POST", path: "/api/duels/:id/reveal", response: QuestionViewSchema },
   answerQuestion: { method: "POST", path: "/api/duels/:id/answer", body: AnswerRequestSchema, response: AnswerResultSchema },
   rematch: { method: "POST", path: "/api/duels/:id/rematch", response: DuelViewSchema },

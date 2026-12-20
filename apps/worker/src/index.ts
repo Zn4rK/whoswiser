@@ -266,8 +266,8 @@ app.post("/duels", async (c) => {
 app.get("/duels/:id", async (c) => c.json(await unwrap(duelStub(c.env, c.req.param("id")).view(c.var.userId))));
 
 app.post("/duels/:id/category", async (c) => {
-  const { category } = PickCategoryRequestSchema.parse(await c.req.json());
-  return c.json(await unwrap(duelStub(c.env, c.req.param("id")).pick(c.var.userId, category)));
+  const { category, open } = PickCategoryRequestSchema.parse(await c.req.json());
+  return c.json(await unwrap(duelStub(c.env, c.req.param("id")).pick(c.var.userId, category, open)));
 });
 
 app.post("/duels/:id/reveal", async (c) => c.json(await unwrap(duelStub(c.env, c.req.param("id")).reveal(c.var.userId))));
@@ -311,9 +311,18 @@ app.get("/pool", async (c) => c.json(poolOverview(catalog, (await poolProgress(c
 
 /** The next set in a category, or of the mixed sets when the body names none. */
 app.post("/pool/next", async (c) => {
-  const { category = null } = PoolStartRequestSchema.parse(await c.req.json().catch(() => ({})));
+  const { category = null, open } = PoolStartRequestSchema.parse(await c.req.json().catch(() => ({})));
   const plan = planNextSet(catalog, category, await poolProgress(c.env, c.var.userId), () => 0);
-  if (plan.ticket) plan.ticket.answered = await setStub(c.env, plan.ticket.setId).progress(plan.ticket.setId, c.var.userId);
+  if (plan.ticket) {
+    const { setId } = plan.ticket;
+    const set = setStub(c.env, setId);
+    if (open) {
+      plan.question = await unwrap(set.reveal(setId, c.var.userId));
+      plan.ticket.answered = plan.question.index;
+    } else {
+      plan.ticket.answered = await set.progress(setId, c.var.userId);
+    }
+  }
   return c.json<PoolNext>(plan);
 });
 
