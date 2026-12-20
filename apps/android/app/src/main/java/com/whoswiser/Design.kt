@@ -56,7 +56,6 @@ internal val gameTypography = Typography(
     labelSmall = gameStyle(13, 18, FontWeight.SemiBold),
 )
 
-val Cream = Color(0xFFFFFBF4)
 val Ink = Color(0xFF251948)
 val Grape = Color(0xFF6340DF)
 val Sun = Color(0xFFFFD566)

@@ -105,7 +105,7 @@ struct DuelView: View {
                     }
                 } label: {
                     HStack(spacing: Space.row) {
-                        CategoryBadge(category: category)
+                        CategoryIcon(category: category)
                         VStack(alignment: .leading, spacing: Space.detail) {
                             Text(category).font(.rounded(18))
                             if let record = profile?.categories.first(where: { $0.category == category }) {

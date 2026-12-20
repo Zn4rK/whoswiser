@@ -44,12 +44,19 @@ final class SmokeTests: XCTestCase {
         mixed.tap()
         let answer = button("option-0")
         XCTAssertTrue(app.staticTexts["room-category"].exists)
+        let topic = app.descendants(matching: .any)["play-topic"].firstMatch
+        XCTAssertTrue(topic.waitForExistence(timeout: 3))
+        let heading = topic.label
+        XCTAssertFalse(heading.isEmpty)
+        let headingY = topic.frame.midY
         capture("Mot alla")
         let optionY = answer.frame.midY
         answer.tap()
         let continueButton = button("continue")
         XCTAssertFalse(answer.isEnabled)
         XCTAssertEqual(answer.frame.midY, optionY, accuracy: 1)
+        XCTAssertEqual(topic.label, heading)
+        XCTAssertEqual(topic.frame.midY, headingY, accuracy: 1)
         capture("Facit")
         continueButton.tap()
         XCTAssertTrue(app.staticTexts["Fråga 2 av 10"].waitForExistence(timeout: 8))

@@ -61,7 +61,7 @@ fun Match(game: Game, duel: Duel) {
                 Tile(Modifier.arrive(index * 24), palette[index % palette.size],
                     action = { game.pick(duel.id, category) }, radius = ShapeSize.action, padding = Space.group) {
                     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-                        TopicIcon(category, 42, Cream)
+                        TopicIcon(category, 42)
                         Title(category, 19, modifier = Modifier.weight(1f))
                         Icon(Icons.AutoMirrored.Rounded.ArrowForward, null, tint = Ink)
                     }
@@ -104,7 +104,7 @@ fun Match(game: Game, duel: Duel) {
                     Marks(round.questions.map { it.you })
                     Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally,
                         verticalArrangement = Arrangement.spacedBy(Space.micro)) {
-                        TopicIcon(round.category, 30, Lilac)
+                        TopicIcon(round.category, 32)
                         Copy(round.category, Ink, centered = true, size = 14)
                     }
                     Marks(round.questions.map { it.them })
@@ -135,9 +135,9 @@ fun Browse(game: Game, pool: Pool) {
     Header("Mot alla", game::home)
     Tile(color = Apricot, action = { game.plan(null) }) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.group)) {
-            GameArt(R.drawable.trophy, 73)
+            TopicIcon(MIXED, 48)
             Column(Modifier.weight(1f)) {
-                Title("Blandat", 25)
+                Title(MIXED, 25)
                 Copy("10 frågor från olika kategorier", Ink)
                 Copy("${pool.mixed.setsPlayed} av ${pool.mixed.setsTotal} omgångar klara", Ink, size = 14)
             }
@@ -145,12 +145,13 @@ fun Browse(game: Game, pool: Pool) {
     }
     Title("Eller välj ett ämne", 22, modifier = Modifier.fillMaxWidth())
     Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(Space.item)) {
-        pool.categories.forEachIndexed { i, shelf ->
+        pool.categories.forEach { shelf ->
             Tile(action = { game.plan(shelf.category) }, enabled = shelf.setsTotal > shelf.setsPlayed,
                 padding = Space.group, radius = ShapeSize.action) {
                 Row(horizontalArrangement = Arrangement.spacedBy(Space.item), verticalAlignment = Alignment.CenterVertically) {
-                    TopicIcon(shelf.category ?: MIXED, 40, palette[i % palette.size].copy(alpha = .46f))
-                    Title(shelf.category.orEmpty(), 17, modifier = Modifier.weight(1f))
+                    val category = shelf.category ?: MIXED
+                    TopicIcon(category)
+                    Title(category, 17, modifier = Modifier.weight(1f))
                     Copy("${shelf.setsPlayed} / ${shelf.setsTotal}", size = 14)
                 }
             }
@@ -234,7 +235,7 @@ fun Profile(game: Game, profile: Profile) {
     profile.categories.forEach { row ->
         Tile(padding = Space.group) {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                TopicIcon(row.category, 36, Lilac)
+                TopicIcon(row.category)
                 Spacer(Modifier.width(Space.item))
                 Title(row.category, 18, modifier = Modifier.weight(1f))
                 if (row.answered > 0) Tag("Nivå ${row.level}")

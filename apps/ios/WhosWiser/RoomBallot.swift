@@ -156,7 +156,7 @@ struct RoomBallot: View {
         } label: {
             VStack(alignment: .leading, spacing: Space.compact) {
                 HStack {
-                    CategoryBadge(category: category, size: 36).pop(on: active)
+                    CategoryIcon(category: category).pop(on: active)
                     Spacer()
                     if active {
                         Image(systemName: "checkmark.circle.fill").font(.system(size: 20))

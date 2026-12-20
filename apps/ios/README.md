@@ -31,15 +31,17 @@ CAST_APP_ID =
 
 `Design.swift` innehåller gemensamma mått för vyer och komponenter. `Space` använder 24 punkter för sidmarginal och avsnitt, 20 för paneler, 16 för rader, 12 mellan element, 8 för täta grupper och 4 för detaljer. `Layout` styr rundning, spaltbredd och tryckytor. Både värdvyn och helskärmsläget använder `RoomQR` med en vit friyta på minst fyra moduler och ett helt antal skärmpixlar per modul.
 
-Rubriker, knappar och brödtext använder Nunito från `brand`. Kategorierna har egna SF Symbols. Korta entréer och återkoppling vid tryck följer iOS-inställningen **Minska rörelse**.
+Rubriker, knappar och brödtext använder Nunito från `brand`. Korta entréer och återkoppling vid tryck följer iOS-inställningen **Minska rörelse**.
 
-Appen använder samma uggla och ämnessymboler som webben. Alla 24 ämnen har egen symbol. Tärningen står för Blandat. I **Soffquiz** visar röstkort, röstresultat och frågor samma symboler som i duell och Mot alla.
+Version 0.5.1 (bygge 11) hämtar ämnesbilderna från [den gemensamma bildkatalogen](../../brand/Categories.xcassets). De 24 kategorierna, **Blandat** och okända ämnen har var sin SVG. Xcode bevarar vektorerna och originalfärgerna. `CategoryArtwork.swift` kopplar svenska namn, äldre namn och kategori-id till rätt bild. Testmålet kontrollerar att alla bilder går att läsa ur den kompilerade katalogen och att namnen stämmer med [ämneslistan](../../questions/taxonomy.json).
 
-Det gula strecket bredvid frågenumret i en duell eller Mot alla visar var du är i omgången. När du svarar får du en kort visuell bekräftelse direkt på knappen. Rörliga detaljer som ugglan, stjärnorna och poängmarkeringarna följer iOS-inställningen **Minska rörelse**.
+Strecken bredvid frågenumret visar var du är i omgången. När du svarar får du en kort visuell bekräftelse direkt på knappen.
 
 ## Svar i duell och Mot alla
 
 Efter kategorivalet går spelaren direkt till första frågan om servern ger klartecken och duellen fortfarande är öppen på skärmen. Motspelaren öppnar sin egen rond när det är dags. Introduktionen följer serverns starttid, normalt efter 650 ms.
+
+Ämnesbilden, kategorin och rubriken flyttar upp ovanför frågan och ligger kvar när rätt svar visas. Orden behåller sina radbrytningar under rörelsen. Med **Minska rörelse** visas rubriken direkt på sin slutliga plats. `TopicMotion.swift` utgår från tiden fram till frågestart, så en återupptagen fråga behåller sin återstående svarstid. `TopicMotionTests` kontrollerar tidsförloppet och långa rubriker.
 
 Ett tryck låser valet, markerar knappen och ger en lätt vibration på enheter med haptik. När facit kommer byter knapparna färg och symbol på plats. Rätt, fel och timeout har olika haptik.
 

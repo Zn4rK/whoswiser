@@ -39,7 +39,7 @@ struct ProfileView: View {
                 ForEach(profile.categories, id: \.category) { item in
                     Button { game.startSet(item.category) } label: {
                         HStack(spacing: Space.row) {
-                            CategoryBadge(category: item.category)
+                            CategoryIcon(category: item.category)
                             VStack(alignment: .leading, spacing: Space.compact) {
                                 Text(item.category).font(.rounded(17))
                                 Text(item.record).font(.gameCaption).foregroundStyle(Color.muted)

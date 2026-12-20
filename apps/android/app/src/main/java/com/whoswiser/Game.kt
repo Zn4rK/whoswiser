@@ -422,6 +422,7 @@ class Game(app: Application) : AndroidViewModel(app) {
 
     fun answer(page: Screen.Play, choice: Int?) {
         if (screen !== page || page.answer != null || busy) return
+        if (SystemClock.elapsedRealtime() < page.start) return
         if (page.route.startsWith("duels/") && !canDuel(AfterLogin.Home)) return
         // Keep the first choice while retrying. The server answers retries idempotently.
         val locked = if (page.locked) page else page.copy(locked = true, choice = choice)

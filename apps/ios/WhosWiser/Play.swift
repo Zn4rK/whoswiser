@@ -32,44 +32,49 @@ struct PlayView: View {
                 } label: {
                     Image(systemName: "xmark").font(.rounded(18)).frame(width: Layout.target, height: Layout.target).panel(.white, radius: 22)
                 }.accessibilityLabel("Avsluta")
-                Spacer()
-                if let question {
-                    QuestionCategory(category: question.category, scale: 0.9)
-                    Spacer()
-                    Color.clear.frame(width: Layout.target, height: Layout.target)
-                }
+                if let question { progress(question) }
+                else { Spacer() }
             }.padding(.horizontal, Space.page).padding(.vertical, Space.item)
             if let question {
-                progress(question)
-                if started {
-                    ScrollView {
-                        VStack(spacing: Space.row) {
-                            prompt(question)
-                            VStack(spacing: Space.item) {
-                                ForEach(question.options.indices, id: \.self) { i in option(question, i) }
-                            }
-                            if failedAnswer {
-                                Button {
-                                    guard failedAnswer else { return }
-                                    failedAnswer = false
-                                    submission = UUID()
-                                } label: {
-                                    ActionLabel("Skicka svaret igen", "arrow.clockwise", .sun)
+                GeometryReader { geo in
+                    let title = TopicHeading(question, viewport: geo.size)
+                    let start = deadline.advanced(by: .milliseconds(-question.timeLimitMs))
+                    TimelineView(.animation(minimumInterval: 1.0 / 60, paused: started || reduced)) { _ in
+                        let remaining = started ? Duration.zero : ContinuousClock.now.duration(to: start)
+                        let motion = TopicMotion(remaining: remaining, reduced: reduced)
+                        ScrollView {
+                            VStack(spacing: Space.row) {
+                                title.view(motion)
+                                prompt(question)
+                                    .opacity(motion.question)
+                                    .offset(y: reduced ? 0 : 14 * (1 - motion.question))
+                                    .accessibilityHidden(!started)
+                                VStack(spacing: Space.item) {
+                                    ForEach(question.options.indices, id: \.self) { i in
+                                        let reveal = motion.answer(i)
+                                        option(question, i)
+                                            .offset(y: reduced ? 0 : 14 * (1 - reveal))
+                                            .opacity(reveal)
+                                    }
                                 }
+                                .accessibilityHidden(!started)
+                                if failedAnswer {
+                                    Button {
+                                        guard failedAnswer else { return }
+                                        failedAnswer = false
+                                        submission = UUID()
+                                    } label: {
+                                        ActionLabel("Skicka svaret igen", "arrow.clockwise", .sun)
+                                    }
+                                }
+                                if let result { details(result) }
                             }
-                            if let result { details(result) }
-                        }.padding(.horizontal, Space.page).padding(.top, Space.item).padding(.bottom, Space.bottom)
-                    }.id(revealNumber).transition(.opacity)
-                } else {
-                    Spacer()
-                    VStack(spacing: Space.item) {
-                        CategoryBadge(category: question.category, size: 78)
-                            .overlay { Glint(color: .sun, width: 20).offset(x: -64, y: -15) }
-                            .overlay { Glint(color: .white, width: 14).offset(x: 62, y: 18) }
-                        Text(question.topic).font(.rounded(43, .heavy)).foregroundStyle(Color.ink)
-                            .lineLimit(3).minimumScaleFactor(0.65)
-                    }.multilineTextAlignment(.center).padding(.horizontal, Space.page).transition(.opacity)
-                    Spacer()
+                            .frame(width: max(1, geo.size.width - Space.page * 2))
+                            .padding(.horizontal, Space.page).padding(.top, Space.item).padding(.bottom, Space.bottom)
+                        }
+                        .scrollDisabled(!started)
+                        .id(revealNumber)
+                    }
                 }
             } else if failed {
                 RetryView { revealNumber += 1 }.panel().padding()
@@ -108,12 +113,11 @@ struct PlayView: View {
                         .frame(height: 6)
                 }
             }.accessibilityHidden(true)
-        }.padding(.horizontal, Space.page)
+        }.padding(.leading, Space.compact)
     }
 
     private func prompt(_ q: Question) -> some View {
         VStack(spacing: Space.item) {
-            Text(q.topic).font(.rounded(17)).foregroundStyle(Color.violet)
             Text(q.question).font(.rounded(q.question.count > 85 ? 22 : 26, .heavy))
                 .multilineTextAlignment(.center).foregroundStyle(Color.ink)
             // Reserve the same row for the timer, selection and verdict.
@@ -134,7 +138,7 @@ struct PlayView: View {
                 } else {
                     TimelineView(.periodic(from: .now, by: 0.1)) { _ in
                         let time = ContinuousClock.now.duration(to: deadline).components
-                        let left = max(0, Double(time.seconds) + Double(time.attoseconds) / 1e18)
+                        let left = min(q.timeLimitMs / 1000, max(0, Double(time.seconds) + Double(time.attoseconds) / 1e18))
                         HStack {
                             ProgressView(value: min(1, left * 1000 / q.timeLimitMs))
                                 .tint(left < 5 ? .red : .violet).scaleEffect(x: 1, y: 1.8)
@@ -143,7 +147,7 @@ struct PlayView: View {
                     }
                 }
             }.frame(height: 38).pop(on: result?.correct == true)
-        }.padding(.vertical, Space.compact)
+        }
     }
 
     private func option(_ q: Question, _ i: Int) -> some View {
@@ -169,7 +173,7 @@ struct PlayView: View {
                 .panel(color, radius: Layout.buttonRadius)
         }
         .buttonStyle(AnswerPress())
-        .disabled(locked).accessibilityIdentifier("option-\(i)")
+        .disabled(!started || locked).accessibilityIdentifier("option-\(i)")
         .accessibilityLabel(q.options[i])
         .accessibilityValue(right ? "Rätt svar" : picked ? (result == nil ? "Valt" : "Fel svar") : "")
         .opacity(result == nil || picked || right || result?.opponent?.choice == i ? 1 : 0.62)
@@ -233,7 +237,7 @@ struct PlayView: View {
             impact.prepare()
             try await Task.sleep(until: start, clock: .continuous)
             try Task.checkCancellation()
-            withAnimation(reduced ? nil : .easeOut(duration: 0.10)) { started = true }
+            started = true
             try await Task.sleep(until: deadline, clock: .continuous)
             try Task.checkCancellation()
             if !locked { submission = UUID() }
@@ -258,6 +262,64 @@ struct PlayView: View {
             failedAnswer = true
             game.handle(error)
         }
+    }
+}
+
+/// Measure once per viewport, outside the display-link timeline. The icon, label,
+/// title words and underline remain mounted all the way through the verdict.
+@MainActor
+private struct TopicHeading {
+    let question: Question
+    let words: [String]
+    let lines: TopicLines
+    let gap: CGFloat
+    let lineHeight: CGFloat
+
+    init(_ question: Question, viewport: CGSize) {
+        self.question = question
+        let font = UIFont(name: "Nunito-ExtraBold", size: 22) ?? .systemFont(ofSize: 22, weight: .heavy)
+        func width(_ word: String) -> CGFloat { ceil((word as NSString).size(withAttributes: [.font: font]).width) }
+        words = question.topic.split(whereSeparator: { $0.isWhitespace }).map(String.init)
+        lineHeight = ceil(font.lineHeight)
+        gap = width(" ")
+        lines = TopicLines(words: words.map(width), gap: gap,
+                           width: viewport.width - 2 * Space.page, height: viewport.height)
+    }
+
+    func view(_ motion: TopicMotion) -> some View {
+        let travel = motion.travel
+        let scale = lines.restingScale + (lines.zoom - lines.restingScale) * travel
+        let extra = max(0, scale - 1) * lineHeight * CGFloat(lines.rows.count) / 2
+        return VStack(spacing: Space.compact) {
+            HStack(spacing: Space.compact) {
+                CategoryIcon(category: question.category, size: 26)
+                    .scaleEffect(1 + 0.55 * travel, anchor: .trailing)
+                Text(question.category).font(.gameCaption).foregroundStyle(Color.muted)
+                    .lineLimit(1).minimumScaleFactor(0.75).accessibilityIdentifier("room-category")
+            }
+            .padding(.horizontal, Space.row)
+            .offset(y: -extra - 10 * travel + 6 * (1 - motion.eyebrow))
+            .opacity(motion.eyebrow)
+            VStack(spacing: 0) {
+                ForEach(lines.rows.indices, id: \.self) { row in
+                    HStack(spacing: gap) {
+                        ForEach(lines.rows[row], id: \.self) { index in
+                            let rise = motion.word(index)
+                            Text(words[index]).fixedSize().opacity(rise).offset(y: 8 * (1 - rise))
+                        }
+                    }
+                }
+            }
+            .font(.rounded(22, .heavy)).foregroundStyle(Color.ink)
+            .fixedSize().scaleEffect(scale)
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel(question.topic).accessibilityIdentifier("play-topic")
+            .accessibilityAddTraits(.isHeader)
+            Capsule().fill(Color.sun).frame(width: 50, height: 4)
+                .scaleEffect(x: motion.underline * (1 + travel * 0.65), y: 1 + travel * 0.5)
+                .offset(y: extra + 8 * travel).accessibilityHidden(true)
+        }
+        .offset(y: (lines.distance + 8) * travel)
     }
 }
 

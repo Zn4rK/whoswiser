@@ -1,6 +1,5 @@
 package com.whoswiser
 
-import android.animation.ValueAnimator
 import android.os.Build
 import androidx.compose.animation.animateColorAsState
 import android.os.SystemClock
@@ -16,7 +15,7 @@ import androidx.compose.ui.graphics.*
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.platform.LocalUriHandler
-import androidx.compose.ui.unit.dp
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import kotlinx.coroutines.delay
 
 @Composable
@@ -24,6 +23,7 @@ fun Play(game: Game, page: Screen.Play) {
     val q = page.question
     val answer = page.answer
     val haptic = LocalHapticFeedback.current
+    val intro = rememberIntro(page.start)
     var elapsed by remember(page.start) { mutableLongStateOf(SystemClock.elapsedRealtime() - page.start) }
     LaunchedEffect(page.start, page.locked) {
         while (!page.locked) {
@@ -43,21 +43,10 @@ fun Play(game: Game, page: Screen.Play) {
                 else -> "Fel svar"
             }, Ink, if (answer.correct) Mint else Coral)
             page.locked -> Tag(if (game.busy) "Skickar …" else "Paus", Ink, Sun)
-            elapsed >= 0 -> Tag("${((q.timeLimitMs - elapsed + 999) / 1000).coerceAtLeast(0)} s")
-        }
-    }
-    if (elapsed < 0) {
-        val pop = remember { Animatable(if (ValueAnimator.areAnimatorsEnabled()) .96f else 1f) }
-        LaunchedEffect(Unit) { pop.animateTo(1f, tween(145)) }
-        Spacer(Modifier.height(46.dp))
-        TopicLabel(q.category)
-        Box(Modifier.graphicsLayer { scaleX = pop.value; scaleY = pop.value }) {
-            Tile(color = Grape, padding = Space.panel) {
-                Symbol(Emblem.Spark, 34, Sun, Modifier.align(Alignment.CenterHorizontally))
-                Title(q.topic, 32, Color.White, centered = true, modifier = Modifier.fillMaxWidth())
+            else -> Box(Modifier.graphicsLayer { alpha = intro.value.reveal() }) {
+                Tag("${((q.timeLimitMs - elapsed.coerceAtLeast(0) + 999) / 1000).coerceAtLeast(0)} s")
             }
         }
-        return
     }
 
     // Tile gives a light tap when a choice is locked. The final effect fires only once,
@@ -72,11 +61,18 @@ fun Play(game: Game, page: Screen.Play) {
         })
     }
 
-    // Keep topic, progress and all four rows in place from selection through verdict.
-    if (answer == null) Bar(1f - elapsed / q.timeLimitMs.toFloat(), if (q.timeLimitMs - elapsed < 4000) Coral else Grape)
-    else Bar(1f, if (answer.correct) Mint else Coral)
-    QuestionHeading(q, includeTopic = true)
-    Column(verticalArrangement = Arrangement.spacedBy(Space.item)) {
+    // The title, question and choices keep the same layout through the verdict.
+    val waiting = elapsed < 0
+    val conceal = if (waiting) Modifier.clearAndSetSemantics { } else Modifier
+    Box(Modifier.graphicsLayer { alpha = intro.value.reveal() }) {
+        if (answer == null) Bar(1f - elapsed / q.timeLimitMs.toFloat(), if (q.timeLimitMs - elapsed < 4000) Coral else Grape)
+        else Bar(1f, if (answer.correct) Mint else Coral)
+    }
+    MovingTopic(q, intro)
+    Box(Modifier.fillMaxWidth().then(conceal).reveal(intro), contentAlignment = Alignment.Center) {
+        Title(q.question, if (q.question.length > 78) 22 else 26, centered = true)
+    }
+    Column(conceal, verticalArrangement = Arrangement.spacedBy(Space.item)) {
         q.options.forEachIndexed { index, text ->
             val selected = page.choice == index
             val right = answer?.correctChoice == index
@@ -91,8 +87,10 @@ fun Play(game: Game, page: Screen.Play) {
                 selected -> AnswerMark.Locked
                 else -> AnswerMark.None
             }
-            Option(index, text, color, mark, celebrate = selected && right,
-                action = if (page.locked) null else ({ game.answer(page, index) }))
+            Box(Modifier.reveal(intro, index)) {
+                Option(index, text, color, mark, celebrate = selected && right,
+                    action = if (waiting || page.locked) null else ({ game.answer(page, index) }))
+            }
         }
     }
     if (answer != null) {
@@ -137,11 +135,10 @@ fun Play(game: Game, page: Screen.Play) {
 }
 
 @Composable
-internal fun QuestionHeading(q: Question, includeTopic: Boolean = false) {
-    val label = if (includeTopic && q.category != q.topic) "${q.category} · ${q.topic}" else q.category
+internal fun QuestionHeading(q: Question) {
     Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.spacedBy(Space.item)) {
-        TopicLabel(q.category, label, 15)
+        TopicLabel(q.category, size = 15)
         Title(q.question, if (q.question.length > 78) 22 else 26, centered = true)
     }
 }

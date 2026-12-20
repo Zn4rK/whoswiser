@@ -254,13 +254,13 @@ struct QuestionCategory: View {
 
     var body: some View {
         HStack(spacing: Space.compact * scale) {
-            CategoryGlyph(category: category, size: 18 * scale)
+            CategoryIcon(category: category, size: 27 * scale)
             Text(category).lineLimit(2).minimumScaleFactor(0.82)
                 .multilineTextAlignment(.center).accessibilityIdentifier("room-category")
         }
         .font(.rounded(17 * scale)).foregroundStyle(Color.ink)
-        .padding(.horizontal, Space.row * scale).padding(.vertical, Space.compact * scale)
-        .panel(CategoryTheme(category).color, radius: 38)
+        .padding(.horizontal, Space.item * scale).padding(.vertical, 6 * scale)
+        .panel(.white, radius: 38)
         .pop(on: category)
     }
 }
@@ -321,65 +321,15 @@ struct MarkView: View {
     }
 }
 
-/// Native symbols share a consistent stroke and a soft, color-coded background.
-struct CategoryTheme {
-    let symbol: String
-    let color: Color
-
-    init(_ category: String) {
-        let style: (String, Color) = switch category {
-        case "Geografi": ("globe.europe.africa", .lagoon)
-        case "Flaggor och huvudstäder": ("flag", .mist)
-        case "Historia": ("building.columns", .butter)
-        case "Kungligheter och makthavare": ("crown", .mist)
-        case "Vetenskap": ("atom", .lagoon)
-        case "Rymden": ("moon.stars", .mist)
-        case "Teknik och uppfinningar": ("lightbulb", .lagoon)
-        case "Kropp och knopp": ("brain.head.profile", .mist)
-        case "Djur": ("pawprint", .butter)
-        case "Natur och väder": ("cloud.sun", .lagoon)
-        case "Språk och ord": ("text.bubble", .mist)
-        case "Litteratur": ("book", .lagoon)
-        case "Barn och unga": ("teddybear", .butter)
-        case "Konst och design": ("paintpalette", .mist)
-        case "Mytologi och legender": ("wand.and.stars", .butter)
-        case "Musik": ("music.note", .coral)
-        case "Film": ("film", .butter)
-        case "Tv-serier": ("tv", .mist)
-        case "Sport": ("soccerball", .coral)
-        case "Spel": ("gamecontroller", .lagoon)
-        case "Mat och dryck": ("fork.knife", .mist)
-        case "Företag och varumärken": ("briefcase", .butter)
-        case "Vardag och traditioner": ("party.popper", .mist)
-        case "Fordon och resor": ("airplane", .lagoon)
-        default: ("shuffle", .butter)
-        }
-        (symbol, color) = style
-    }
-}
-
-struct CategoryGlyph: View {
-    let category: String
-    var size: CGFloat = 22
+/// Render the shared vector artwork in its original colors at every screen size.
+struct CategoryIcon: View {
+    let category: String?
+    var size: CGFloat = 40
 
     var body: some View {
-        Image(systemName: CategoryTheme(category).symbol)
-            .resizable().scaledToFit().fontWeight(.semibold)
+        Image(CategoryArtwork.name(for: category))
+            .renderingMode(.original).resizable().scaledToFit()
             .frame(width: size, height: size)
-            .foregroundStyle(Color.ink).accessibilityHidden(true)
-    }
-}
-
-struct CategoryBadge: View {
-    let category: String
-    var size: CGFloat = 46
-
-    var body: some View {
-        let color = CategoryTheme(category).color
-        let shape = RoundedRectangle(cornerRadius: size * 0.33, style: .continuous)
-        CategoryGlyph(category: category, size: size * 0.52)
-            .frame(width: size, height: size)
-            .background(color, in: shape)
             .accessibilityHidden(true)
     }
 }

@@ -317,7 +317,7 @@ struct HostView: View {
                 Text("\(room.questionCount) • \(voting.voters) har röstat")
                     .font(.rounded(17)).accessibilityIdentifier("room-voting-result")
                 HStack(spacing: Space.compact) {
-                    CategoryGlyph(category: voting.leaders.first?.category ?? "Blandat", size: 16)
+                    CategoryIcon(category: voting.leaders.first?.category, size: 24)
                     Text(voting.summary).font(.gameCaption).foregroundStyle(Color.muted)
                 }
             }

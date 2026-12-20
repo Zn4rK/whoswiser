@@ -11,6 +11,8 @@ class BrandTest {
             .jsonObject.getValue("categories").jsonArray.map { it.jsonObject.getValue("sv").jsonPrimitive.content }
         val icons = (categories + MIXED).map(::topicIcon)
         assertEquals(icons.size, icons.toSet().size)
+        assertEquals(R.drawable.topic_die, topicIcon(MIXED))
+        assertEquals(R.drawable.topic_sparkle, topicIcon("Framtida ämne"))
         assertFalse(topicIcon("Framtida ämne") in icons)
     }
 

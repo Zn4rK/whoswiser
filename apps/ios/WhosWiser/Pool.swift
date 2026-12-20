@@ -41,7 +41,7 @@ struct PoolView: View {
         let complete = item.setsPlayed >= item.setsTotal
         return Button { game.startSet(item.category) } label: {
             HStack(spacing: Space.row) {
-                CategoryBadge(category: item.category ?? "Blandat")
+                CategoryIcon(category: item.category, size: mixed ? 42 : 40)
                 VStack(alignment: .leading, spacing: Space.detail) {
                     Text(item.category ?? "Blandat").font(mixed ? .sectionHeading : .rounded(18)).foregroundStyle(Color.ink)
                     if mixed, let ticket, ticket.answered > 0 {

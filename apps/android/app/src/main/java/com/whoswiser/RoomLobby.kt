@@ -60,10 +60,13 @@ internal fun VoteSummary(game: Game, room: Room, voting: Voting) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.tight)) {
                 Title("${room.questionCount} · ${voting.voters} har röstat", 17)
-                Row(verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
-                    TopicIcon(voting.leaders.firstOrNull()?.category ?: MIXED, 28, Lilac)
-                    Copy(voting.summary, Ink, size = 14)
+                voting.leaders.take(3).ifEmpty { listOf(Leader(MIXED, 0)) }.forEach { leader ->
+                    Row(verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
+                        TopicIcon(leader.category, 30)
+                        Copy(if (leader.votes == 0) leader.category else "${leader.category} (${leader.votes})",
+                            Ink, size = 14)
+                    }
                 }
             }
             if (room.playing) Button(enabled = !game.busy, onClick = { editing = true },
@@ -144,7 +147,7 @@ private fun Ballot(game: Game, room: Room, voting: Voting, close: () -> Unit) {
                                 }) {
                                 Row(Modifier.fillMaxHeight().heightIn(min = 36.dp), verticalAlignment = Alignment.CenterVertically,
                                     horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-                                    TopicIcon(topic, 32, if (active) Color.White else Lilac)
+                                    TopicIcon(topic, 34)
                                     Title(topic, 16, modifier = Modifier.weight(1f))
                                     if (active) Icon(Icons.Rounded.Check, null, Modifier.size(20.dp), tint = Ink)
                                 }

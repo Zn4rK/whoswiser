@@ -5,7 +5,7 @@ för att skapa eller återuppta ett rum. Uppdatera äldre testbyggen innan du st
 
 Native Kotlin och Jetpack Compose, Android 8 (API 26) eller senare. Appen använder samma Worker och frågor som iOS och webbklienten. Appnamnet finns i `app/src/main/res/values/styles.xml`. Gradle hämtar spelgrafik, inloggningsikoner, typsnitten Nunito och Google Sans och deras licenser från `../../brand` vid bygget.
 
-Applikations-id och Kotlin-paket är `com.whoswiser`. Gradle-projektet heter `WhosWiser`. `Topics.kt` kopplar ämnena i `questions/taxonomy.json` till egna vektorikoner i `res/drawable/topic_*.xml`. De följer samma former som webben i `../web/src/ui/subjects.tsx`. När systemets animationer är avstängda ligger ugglan och stjärnorna stilla och konfettin uteblir. Ett svar är alltid spelbart så snart serverns klocka tillåter det.
+Applikations-id och Kotlin-paket är `com.whoswiser`. Gradle-projektet heter `WhosWiser`. När systemets animationer är avstängda ligger ugglan och stjärnorna stilla och konfettin uteblir. Ett svar är alltid spelbart så snart serverns klocka tillåter det.
 
 ## Bygg och kör lokalt
 
@@ -34,7 +34,20 @@ Appen använder [den publika Workern](https://whoswiser.com/) och Cast-ID `DF92C
 
 `Design.kt` samlar paletten, textstilarna, `Space` och `ShapeSize`. Använd 24 dp för skärmkanter och avstånd mellan avsnitt. Paneler har 20 dp invändig marginal, grupper 16 dp, närliggande element 12 dp och täta rader 8 eller 4 dp. Paneler, knappar och fält har hörnradier på 24, 20 respektive 16 dp. QR-koden har minst fyra fria moduler runt om, utöver kortets marginal. På smala skärmar visas koden ovanför texten.
 
-Kort får en ljus kontur. Brödtext i Nunito Medium växlar med fetare rubriker och knappar. I `Motion.kt` rör sig ugglan kort när vyn öppnas. Övergångar flyttar innehåll högst 8 dp och lämnar tidsstyrda svarsalternativ på plats.
+Kort får en ljus kontur. Brödtext i Nunito Medium växlar med fetare rubriker och knappar. I `Motion.kt` rör sig ugglan kort när vyn öppnas. Vanliga sidbyten flyttar innehållet högst 8 dp.
+
+I Duell och Mot alla använder `TopicIntro.kt` de 650 ms som servern avsätter före frågans start. Kategori, ikon, rubrik och linje flyttas tillsammans till sin plats ovanför frågan. Rubrikens radbrytning ligger fast. Frågan och svaren tonas in under de sista 175 ms. Vid återupptagning styr återstående servertid vilken del av rörelsen som visas. Om systemets animationer är avstängda ligger rubriken direkt på sin slutplats. I båda fallen öppnas svaren från samma starttid.
+
+### Kategoriikoner
+
+De 24 ämnena, Blandat och reservsymbolen har egna färgillustrationer i `brand/Categories.xcassets`. `Topics.kt` väljer rätt Android-resurs för varje kategori i `questions/taxonomy.json`. Compose visar originalfärgerna med `Image` i listor, röstning och frågor. Ikonerna är dekorativa eftersom namnet står bredvid.
+
+Uppdatera SVG-originalen i det gemensamma biblioteket. Varje ikon har en rityta på 64 × 64 och består av `path`-element med fyllning och eventuella rundade konturer. Kör följande från repots rot för att generera Androids VectorDrawable-filer i `apps/android/app/src/main/res/drawable/topic_*.xml`. Det andra kommandot kontrollerar att alla filer stämmer utan att skriva till dem.
+
+```sh
+node scripts/sync-category-drawables.mjs
+node scripts/sync-category-drawables.mjs --check
+```
 
 ## Spela
 
@@ -90,7 +103,7 @@ Vid anslutningsfel hämtar appen en ögonblicksbild via HTTP per misslyckat för
 
 ## Snabba svar i dueller och Mot alla
 
-När du väljer kategori i en duell öppnas första frågan direkt om servern bekräftar att du ska spela. I Mot alla startar eller återupptar du en omgång direkt när du väljer ett ämne eller Blandat. En uppdatering i bakgrunden startar aldrig din tur. Ämneskortet visas fram till serverns starttid, normalt efter 650 ms. När du trycker på ett svar låses valet och markeras i gult. Rätt och fel visas med färg, symbol och olika vibrationer på enheter som stöder det. Alternativen ligger kvar i samma ordning.
+När du väljer kategori i en duell öppnas första frågan direkt om servern bekräftar att du ska spela. I Mot alla startar eller återupptar du en omgång direkt när du väljer ett ämne eller Blandat. En uppdatering i bakgrunden startar aldrig din tur. Ämnesrubriken följer med upp och ligger kvar under hela frågan och svaret. När du trycker på ett svar låses valet och markeras i gult. Rätt och fel visas med färg, symbol och olika vibrationer på enheter som stöder det. Alternativen ligger kvar i samma ordning.
 
 Bara svarsanropen för dessa två lägen begär `application/x-ndjson`. Första raden visar facit och låser upp nästa fråga. Statistik kan komma på en andra rad, som bara uppdaterar den aktuella frågan. Vid avbrott före facit kan du skicka samma val igen. Om statistik saknas efter facit skickar appen inget nytt svar. Servern kan även skicka ett vanligt JSON-svar. `AnswerStreamTest` täcker fördröjd och utebliven statistik samt JSON-svar och fel.
 

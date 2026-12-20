@@ -1,19 +1,16 @@
 package com.whoswiser
 
 import androidx.annotation.DrawableRes
-import androidx.compose.foundation.background
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.*
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.Icon
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
 
-// Native vectors match the original 24-unit drawings in web/src/ui/subjects.tsx.
+// The shared artwork lives in brand/Categories.xcassets. Keep the older category aliases readable.
 @DrawableRes
 internal fun topicIcon(category: String): Int = when (category) {
     "Geografi" -> R.drawable.topic_geografi
@@ -45,18 +42,17 @@ internal fun topicIcon(category: String): Int = when (category) {
 }
 
 @Composable
-internal fun TopicIcon(category: String, size: Int = 40, background: Color = Color.White) {
-    Box(Modifier.size(size.dp).background(background, CircleShape), contentAlignment = Alignment.Center) {
-        Icon(painterResource(topicIcon(category)), null, Modifier.size((size * .60f).dp), tint = Ink)
-    }
+internal fun TopicIcon(category: String, size: Int = 40) {
+    // The full-color illustration always has a visible label next to it.
+    Image(painterResource(topicIcon(category)), contentDescription = null, modifier = Modifier.size(size.dp))
 }
 
 @Composable
-internal fun TopicLabel(category: String, label: String = category, size: Int = 17) {
+internal fun TopicLabel(category: String, size: Int = 17) {
     Row(Modifier.surfaceFace(Apricot, RoundedCornerShape(ShapeSize.field.dp))
         .padding(horizontal = Space.item, vertical = Space.tight),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
-        Icon(painterResource(topicIcon(category)), null, Modifier.size((size + 5).dp), tint = Ink)
-        Title(label, size, Ink, centered = true, modifier = Modifier.weight(1f, fill = false))
+        TopicIcon(category, (size + 7).coerceIn(24, 28))
+        Title(category, size, Ink, centered = true, modifier = Modifier.weight(1f, fill = false))
     }
 }
