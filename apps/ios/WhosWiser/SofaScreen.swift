@@ -387,8 +387,9 @@ struct RoomFinaleHeader: View {
             }
             VStack(alignment: tv ? .center : .leading, spacing: 4 * scale) {
                 Text("Slutresultat").font(.gameLabel(15 * scale))
+                    .foregroundStyle(tv ? Color(rgb: 0x713D21) : Color.ink)
                 Text(verbatim: room.winnerTitle)
-                    .font(.heading(27 * scale)).tracking(-0.5).lineLimit(2).minimumScaleFactor(0.6)
+                    .font(.heading((tv ? 33 : 27) * scale)).tracking(tv ? -1.6 : -0.5).lineLimit(2).minimumScaleFactor(0.6)
                     .accessibilityAddTraits(.isHeader).accessibilityIdentifier("room-winner")
                 if let first = room.players.first {
                     HStack(spacing: 4 * scale) {
@@ -401,7 +402,8 @@ struct RoomFinaleHeader: View {
             .frame(maxWidth: .infinity, alignment: tv ? .center : .leading)
         }
         .padding(Space.row * scale)
-        .feature(source: tv ? UnitPoint(x: 0.5, y: 0.32) : UnitPoint(x: 0.19, y: 0.5))
+        .feature(source: tv ? UnitPoint(x: 0.5, y: 0.32) : UnitPoint(x: 0.19, y: 0.5),
+                 radius: tv ? 46 : Layout.cardRadius)
         .arrive()
     }
 }
@@ -409,6 +411,7 @@ struct RoomFinaleHeader: View {
 struct ScorePodium: View {
     let room: Room
     var scale: CGFloat = 1
+    var tv = false
     @Environment(\.accessibilityReduceMotion) private var reduced
     @State private var raised = false
 
@@ -427,12 +430,27 @@ struct ScorePodium: View {
                     }.font(.gameLabel(16 * scale)).lineLimit(1).minimumScaleFactor(0.7)
                 }
                 .padding(.horizontal, 4 * scale).padding(.top, 14 * scale)
-                .frame(maxWidth: .infinity, minHeight: CGFloat(136 - 16 * rank) * scale)
-                .panel(rank == 1 ? .sun : rank == 2 ? .lavender : Color(rgb: 0xFFE6CB), radius: 16 * scale)
+                .padding(.bottom, tv ? 10 * scale : 0)
+                .frame(maxWidth: .infinity, minHeight: CGFloat(136 - 16 * rank) * scale,
+                       alignment: tv ? .bottom : .center)
+                .background {
+                    if tv {
+                        let shape = RoundedRectangle(cornerRadius: 16 * scale, style: .continuous)
+                        let top = rank == 1 ? 0xFFF4CA : rank == 2 ? 0xF3EAFF : 0xFFE6CB
+                        let bottom = rank == 1 ? 0xFFDB77 : rank == 2 ? 0xDFC5FF : 0xFFE6CB
+                        let lip = rank == 1 ? 0xE9B64D : rank == 2 ? 0xB599DC : 0xEAB585
+                        shape.fill(LinearGradient(colors: [Color(rgb: top), Color(rgb: bottom)],
+                                                  startPoint: .top, endPoint: .bottom))
+                            .overlay(shape.strokeBorder(Color.ink.opacity(0.13), lineWidth: 2))
+                            .background(shape.fill(Color(rgb: lip)).offset(y: 3))
+                    } else {
+                        Color.clear.panel(rank == 1 ? .sun : rank == 2 ? .lavender : Color(rgb: 0xFFE6CB), radius: 16 * scale)
+                    }
+                }
                 .overlay(alignment: .top) {
                     Text("\(rank)").font(.scoreNumber(18 * scale)).foregroundStyle(.white)
-                        .frame(width: 32 * scale, height: 32 * scale).background(Color.ink, in: Circle())
-                        .offset(y: -14 * scale)
+                        .frame(width: (tv ? 25 : 32) * scale, height: (tv ? 25 : 32) * scale).background(Color.ink, in: Circle())
+                        .offset(y: (tv ? -12 : -14) * scale)
                 }
                 .accessibilityElement(children: .ignore)
                 .accessibilityLabel("Plats \(rank), \(player.name), \(player.score) av \(room.total) rätt")

@@ -157,7 +157,7 @@ async function checkTVReveal(browser) {
   const page = await browser.newPage({ baseURL: base, viewport: { width: 1280, height: 720 }, reducedMotion: "reduce" });
   const room = {
     code: "ABC234", game: 1, phase: "question", index: 0, total: 7, serverNow: 1,
-    players: ["Alex", "Mira", "Otto"].map(name => ({ name, score: 0 })),
+    players: ["Alex", "Mira", "Nils", "Elsa"].map(name => ({ name, score: 0 })),
     answered: 0, correctChoice: null, you: null, choice: null, yourAnswerCorrect: null,
     question: {
       round: 0, index: 0, total: 7, startsAt: 0, serverNow: 1, timeLimitMs: 20_000,
@@ -188,14 +188,18 @@ async function checkTVReveal(browser) {
     await checkHeading(page);
     await shot(page, `${prefix}-question`);
     const before = await boxes();
+    const choices = [3, 0, 1, 2];
     socket.send(JSON.stringify({
-      ...room, phase: "reveal", serverNow: room.serverNow + 5000, answered: 3, correctChoice,
-      players: room.players.map(({ name }, i) => ({ name, score: Number([3, 0, 1][i] === correctChoice), choice: [3, 0, 1][i] })),
+      ...room, phase: "reveal", serverNow: room.serverNow + 5000, answered: choices.length, correctChoice,
+      players: room.players.map(({ name }, i) => ({ name, score: Number(choices[i] === correctChoice), choice: choices[i] })),
       details: { explanation, difficulty: "medium", source: null },
     }));
     await page.locator(".sofa-fact").waitFor();
     await checkTV(page);
     await checkHeading(page);
+    assert.ok(await page.locator(".sofa-summary .sofa-guests").evaluate(list =>
+      list.children.length === 4 && list.offsetHeight <= list.parentElement.clientHeight + 1),
+      "Four short names and their scores should fit on one row next to the explanation");
     await shot(page, `${prefix}-reveal`);
     const after = await boxes();
     assert.equal(before.length, 5);

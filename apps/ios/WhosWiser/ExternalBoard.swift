@@ -39,11 +39,11 @@ struct ExternalBoard: View {
         HStack(spacing: 64) {
             VStack(spacing: 16) {
                 Owl().frame(width: 170, height: 170)
-                BrandTitle(size: 80)
+                BrandTitle(size: 68)
                 if reconnecting {
                     ReconnectingLabel()
                 } else {
-                    Text("SOFFQUIZ").tracking(4).font(.gameLabel(24)).foregroundStyle(Color.accentPlum)
+                    Text("SOFFQUIZ").tracking(4).font(.questionText(25)).foregroundStyle(Color.accentPlum)
                 }
                 VStack(spacing: 18) {
                     HStack(spacing: Space.row) {
@@ -67,10 +67,10 @@ struct ExternalBoard: View {
                         .padding(.horizontal, 12).frame(width: 528, height: 116).panel(.mist)
                     }
                 }
-                .frame(width: 600, height: 304).panel(radius: 40)
+                .frame(width: 600, height: 304).panel(radius: 48)
             }
             .frame(width: 600)
-            VStack(spacing: 16) {
+            VStack(spacing: 22) {
                 Text("Skanna för att\nspela och rösta")
                     .font(.heading(36)).multilineTextAlignment(.center)
                 if let qr {
@@ -82,33 +82,35 @@ struct ExternalBoard: View {
                     if qr != nil { Text("Eller öppna").font(.gameText(23)) }
                     Text(verbatim: Settings.origin.appending(path: "play").formatted(.url.scheme(.never).port(.always)))
                         .font(.heading(25)).lineLimit(1).minimumScaleFactor(0.64)
-                    Text(verbatim: room.code).tracking(7).font(.scoreNumber(54))
-                        .foregroundStyle(Color.ink).accessibilityIdentifier("airplay-code")
+                    Text(verbatim: room.code).tracking(7).font(.scoreNumber(49))
+                        .padding(.leading, 7).padding(.horizontal, 32).frame(height: 68)
+                        .background(.white, in: Capsule()).padding(.top, 8)
+                        .accessibilityIdentifier("airplay-code")
                 }
             }
             .foregroundStyle(Color.ink)
             .padding(.horizontal, 30)
-            .frame(width: 488, height: 648).feature(.rose, source: .center, radius: 40)
+            .frame(width: 488, height: 648).feature(.rose, source: .center, radius: 48)
         }
     }
 
     private var podium: some View {
-        VStack(spacing: 22) {
+        VStack(spacing: 32) {
             if reconnecting { ReconnectingLabel() }
             HStack(spacing: 44) {
-                RoomFinaleHeader(room: room, scale: 1.55, tv: true).frame(width: 424)
+                RoomFinaleHeader(room: room, scale: 1.67, tv: true).frame(width: 424)
                 VStack(spacing: 16) {
-                    ScorePodium(room: room, scale: 1.85)
                     let count = room.players.count
+                    ScorePodium(room: room, scale: count > 3 ? 2.08 : 2.2, tv: true)
                     if count > 3 {
-                        TVPages(count: (count - 3 + 1) / 2) { page in
+                        TVPages(count: (count - 2) / 2, interval: .milliseconds(3600)) { page in
                             VStack(spacing: 10) {
                                 ForEach(room.players.indices.dropFirst(3 + 2 * page).prefix(2), id: \.self) { i in
                                     let player = room.players[i]
                                     let rank = room.rank(at: i)
                                     HStack(spacing: 20) {
-                                        Text("\(rank)").font(.scoreNumber(25)).foregroundStyle(.white)
-                                            .frame(width: 40, height: 40).background(Color.ink, in: Circle())
+                                        Text("\(rank)").font(.scoreNumber(25)).foregroundStyle(Color.ink)
+                                            .frame(width: 40, height: 40).background(Color(rgb: 0xDFC5FF), in: Circle())
                                         Text(verbatim: player.name).font(.gameLabel(28)).lineLimit(1).minimumScaleFactor(0.6)
                                         Spacer()
                                         Text("\(player.score) / \(room.total)").font(.scoreNumber(28))
@@ -119,11 +121,13 @@ struct ExternalBoard: View {
                             }
                         }
                         .frame(height: count > 4 ? 126 : 58, alignment: .top)
-                        Text("\(count) spelare").font(.gameLabel(23)).foregroundStyle(Color.muted)
+                        if count > 5 {
+                            Text("\(count) spelare").font(.gameLabel(23)).foregroundStyle(Color.muted)
+                        }
                     }
                 }
             }
-            RoomAwards(room: room, scale: 1.55, wide: true)
+            RoomAwards(room: room, scale: 1.65, wide: true)
         }
     }
 }
@@ -136,33 +140,47 @@ private struct ExternalQuestion: View {
     @State private var opened: ContinuousClock.Instant?
 
     var body: some View {
-        let title = TopicHeading(question, content: CGSize(width: 822, height: 648), compact: true, size: 1.8)
+        // Keep the last five seconds' owl inside the clock slot, clear of the counter.
+        // Reserve both slots during the intro so the topic lands without a layout shift.
+        let clockWidth: CGFloat = 144
+        let counterWidth: CGFloat = room.total >= 1000 ? 230 : 154
+        let trailingWidth = clockWidth + counterWidth + 2 * 18
+        let titleWidth = 1152 - 2 * 32 - trailingWidth
+        let title = TopicHeading(question, content: CGSize(width: titleWidth, height: 648), compact: true, size: 1.8)
+        // Give a third line to longer questions, keeping all four answers at
+        // the same positions before and after the names are revealed.
+        let font = ReadingType.question.font(53)
+        let bounds = (question.question as NSString).boundingRect(
+            with: CGSize(width: 1088, height: CGFloat.greatestFiniteMagnitude),
+            options: .usesLineFragmentOrigin, attributes: [.font: font], context: nil)
+        let tall = bounds.height > 2 * font.lineHeight + 1
         let started = room.phase == .reveal || opened == clock.start || ContinuousClock.now >= clock.start
         TopicTimeline(start: clock.start, started: started) { motion in
             VStack(spacing: 16) {
                 VStack(alignment: .leading, spacing: 6) {
                     HStack(spacing: 18) {
-                        title.view(motion).offset(x: 133 * motion.travel)
-                        Spacer(minLength: 0)
+                        title.view(motion).offset(x: trailingWidth / 2 * motion.travel)
                         QuestionCounter(index: room.index, total: room.total, scale: 1.6, room: true)
-                            .frame(maxWidth: 150).opacity(motion.question)
-                        RoomTime(room: room, clock: clock, size: 76).opacity(motion.question)
+                            .frame(width: counterWidth, alignment: .trailing).opacity(motion.question)
+                        RoomTime(room: room, clock: clock, size: 76)
+                            .frame(width: clockWidth, alignment: .trailing).opacity(motion.question)
                     }.frame(height: 76)
-                    Text(question.question).font(.questionText(48))
+                    Text(question.question).font(Font(font))
                         .multilineTextAlignment(.leading).lineLimit(3).minimumScaleFactor(0.5)
                         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
                         .topicEntrance(motion.question).accessibilityHidden(!started)
                         .accessibilityIdentifier("question-text")
                 }
-                .padding(.horizontal, 32).padding(.vertical, 22)
-                .frame(height: 260)
+                .padding(.horizontal, 32).padding(.vertical, tall ? 16 : 22)
+                .frame(height: tall ? 300 : 260)
                 .questionPanel(motion, radius: 42)
                 ForEach(0..<2, id: \.self) { row in
                     HStack(spacing: 16) {
                         ForEach(0..<2, id: \.self) { col in
                             let index = row * 2 + col
                             if question.options.indices.contains(index) {
-                                option(index).topicEntrance(motion.answer(index))
+                                option(index).frame(width: 568, height: tall ? 104 : 124)
+                                    .topicEntrance(motion.answer(index))
                             }
                         }
                     }.accessibilityHidden(!started)
@@ -180,19 +198,30 @@ private struct ExternalQuestion: View {
     private func option(_ index: Int) -> some View {
         let correct = room.phase == .reveal && room.correctChoice == index
         let names = room.names(for: index)
+        let dimmed = room.phase == .reveal && !correct
         return HStack(spacing: 18) {
-            AnswerKey(index: index, mark: correct ? .right : nil, size: 60)
+            AnswerKey(index: index, mark: correct ? .right : nil, size: 60, celebrate: correct)
+                .opacity(dimmed ? 0.72 : 1)
             VStack(alignment: .leading, spacing: 5) {
-                Text(question.options[index]).font(.answerText(34)).multilineTextAlignment(.leading)
+                Text(question.options[index]).font(.answerText(35)).multilineTextAlignment(.leading)
+                    .foregroundStyle(dimmed ? Color.muted : Color.ink)
                     .lineLimit(3).minimumScaleFactor(0.42)
                 if !names.isEmpty {
                     NamePages(names: names, width: 442, style: correct ? .correct : .answer)
                         .layoutPriority(1)
                 }
             }
-            .frame(width: 442, height: 102, alignment: .leading)
+            .frame(width: 442, alignment: .leading)
+            .padding(.vertical, 6)
         }
-        .frame(width: 568, height: 124).answerPanel(correct ? .right : nil, radius: 32)
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .background {
+            if dimmed {
+                RoundedRectangle(cornerRadius: 32, style: .continuous).fill(.white.opacity(names.isEmpty ? 0.68 : 0.85))
+            } else {
+                Color.clear.answerPanel(correct ? .right : nil, radius: 32)
+            }
+        }
         .accessibilityElement(children: .contain)
         .accessibilityIdentifier("airplay-option-\(index)")
     }
@@ -202,32 +231,45 @@ private struct ExternalQuestion: View {
             ReconnectingLabel()
         } else if room.phase == .reveal {
             let missed = room.names(for: nil)
-            HStack(spacing: 24) {
-                HStack(spacing: 16) {
-                    if let fact = room.details?.explanation, !fact.isEmpty {
-                        Text(fact).font(.gameText(24)).lineLimit(3).minimumScaleFactor(0.58)
+            let fact = room.details?.explanation ?? ""
+            HStack(spacing: 20) {
+                HStack(spacing: 14) {
+                    if !fact.isEmpty {
+                        Text(fact).font(.gameText(25)).lineLimit(3).minimumScaleFactor(0.55)
                     }
-                    VStack(spacing: 2) {
-                        if let level = room.details?.level { Text(level) }
+                    HStack(spacing: 10) {
+                        CategoryIcon(category: "Teknik och uppfinningar", size: 40)
+                        if let level = room.details?.level {
+                            Text(level).font(.questionText(23)).foregroundStyle(Color.accentPlum)
+                                .padding(.horizontal, 14).padding(.vertical, 5)
+                                .background(Color.mist, in: Capsule())
+                        }
                         Text("\(room.numberCorrect) av \(room.players.count) rätt")
+                            .font(.gameLabel(23)).foregroundStyle(Color.muted)
                     }
-                    .font(.gameLabel(23)).foregroundStyle(Color.accentPlum).fixedSize()
+                    .fixedSize()
                 }
-                .padding(.horizontal, 20).frame(width: 748, height: 92).panel()
+                .padding(.horizontal, 18).padding(.vertical, 8)
+                .frame(maxWidth: fact.isEmpty ? nil : 636, minHeight: fact.isEmpty ? 58 : 82,
+                       maxHeight: fact.isEmpty ? 58 : 92, alignment: .leading)
+                .panel(radius: 30)
+                Spacer(minLength: 0)
                 if missed.isEmpty {
-                    scores(width: 380)
+                    scores(width: fact.isEmpty ? 740 : 496)
                 } else {
-                    VStack(spacing: 8) {
+                    VStack(spacing: 5) {
                         Text("Inget svar").font(.gameLabel(23)).foregroundStyle(Color.muted)
-                        NamePages(names: missed, width: 380, style: .answer)
+                        NamePages(names: missed, width: 440, style: .missed)
                     }
-                    .frame(width: 380)
+                    .frame(width: 472, height: 82).panel(radius: 30)
                 }
             }
         } else {
             HStack {
                 Label("\(room.answered) av \(room.players.count) har svarat", systemImage: "person.2.fill")
-                    .font(.gameLabel(30)).foregroundStyle(Color.accentPlum).pop(on: room.answered)
+                    .font(.questionText(29)).foregroundStyle(Color.accentPlum)
+                    .padding(.horizontal, 24).frame(height: 58)
+                    .background(.white, in: Capsule()).pop(on: room.answered)
                 Spacer(minLength: 0)
                 scores(width: 740)
             }
@@ -250,41 +292,62 @@ private struct ReconnectingLabel: View {
 /// Keep each name intact. Page only the overflowing rows, without a scroll
 /// view, so every guest can see where they landed from across the room.
 private struct NamePages: View {
-    enum Style { case roster, answer, correct }
+    enum Style { case roster, answer, correct, missed }
     let names: [String]
     let width: CGFloat
     let style: Style
     var scores: [Int]? = nil
 
-    private func label(_ index: Int) -> String {
-        guard let scores, scores.indices.contains(index) else { return names[index] }
-        return "\(names[index]) · \(scores[index])"
+    private func score(at index: Int) -> Int? {
+        guard let scores, scores.indices.contains(index) else { return nil }
+        return scores[index]
     }
 
-    private var size: CGFloat { style == .roster ? 25 : 23 }
-    private var height: CGFloat { style == .roster ? 52 : 38 }
+    private func label(_ index: Int) -> String {
+        guard let score = score(at: index) else { return names[index] }
+        return "\(names[index]) · \(score)"
+    }
+
+    private var size: CGFloat { scores != nil ? 23 : style == .roster ? 28 : 25 }
+    private var height: CGFloat { scores != nil ? 54 : style == .roster ? 60 : 40 }
+    private var alignment: Alignment {
+        if scores != nil { return .trailing }
+        return style == .roster || style == .missed ? .center : .leading
+    }
+
+    private func badgeWidth(_ score: Int) -> CGFloat {
+        let font = ReadingType.heading.font(24)
+        return max(40, ceil((String(score) as NSString).size(withAttributes: [.font: font]).width) + 22)
+    }
 
     private func color(_ index: Int) -> Color {
         switch style {
         case .correct: return .white
-        case .answer: return .mist
+        case .answer, .missed: return .mist
         case .roster: return .roomPlayer(names[index])
         }
     }
 
+    private let leading: CGFloat = 14
+    private var trailing: CGFloat { scores == nil ? 14 : 6 }
+    private let scoreGap: CGFloat = 8
+    private let gap: CGFloat = 10
+
     private var pages: [[Int]] {
         let font = ReadingType.label.font(size)
+        let edge = leading + trailing
         var rows: [[Int]] = []
         var used: CGFloat = 0
         for index in names.indices {
-            let text = (label(index) as NSString).size(withAttributes: [.font: font])
-            let length = ceil(text.width) + 30
+            let text = (names[index] as NSString).size(withAttributes: [.font: font])
+            let badge = score(at: index).map { badgeWidth($0) + scoreGap } ?? 0
+            let length = ceil(text.width) + edge + badge
             if rows.isEmpty || used + length > width {
                 rows.append([])
                 used = 0
             }
             rows[rows.count - 1].append(index)
-            used += length + 10
+            used += length + gap
         }
         return rows
     }
@@ -292,16 +355,24 @@ private struct NamePages: View {
     var body: some View {
         let rows = pages
         TVPages(count: rows.count) { page in
-            HStack(spacing: 10) {
+            HStack(spacing: gap) {
                 ForEach(rows[page], id: \.self) { index in
-                    Text(verbatim: label(index)).font(.gameLabel(size))
-                        .lineLimit(1).minimumScaleFactor(0.55)
-                        .padding(.horizontal, 14).frame(height: height)
-                        .background(color(index), in: Capsule())
+                    HStack(spacing: scoreGap) {
+                        Text(verbatim: names[index]).font(.gameLabel(size))
+                            .lineLimit(1).minimumScaleFactor(0.55)
+                        if let score = score(at: index) {
+                            Text(String(score)).font(.scoreNumber(24))
+                                .frame(width: badgeWidth(score), height: 40)
+                                .background(.white.opacity(0.8), in: Capsule())
+                        }
+                    }
+                    .padding(.leading, leading).padding(.trailing, trailing)
+                    .frame(height: height)
+                    .background(color(index), in: Capsule())
                 }
             }
         }
-        .frame(width: width, height: height, alignment: style == .roster ? .center : .leading)
+        .frame(width: width, height: height, alignment: alignment)
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(names.indices.map(label).joined(separator: " · "))
     }
@@ -309,6 +380,7 @@ private struct NamePages: View {
 
 private struct TVPages<Content: View>: View {
     let count: Int
+    var interval: Duration = .milliseconds(2600)
     @ViewBuilder let content: (Int) -> Content
     @State private var page = 0
 
@@ -319,7 +391,7 @@ private struct TVPages<Content: View>: View {
                     page = 0
                     guard count > 1 else { return }
                     while !Task.isCancelled {
-                        do { try await Task.sleep(for: .seconds(2.6)) }
+                        do { try await Task.sleep(for: interval) }
                         catch { return }
                         page = (page + 1) % count
                     }

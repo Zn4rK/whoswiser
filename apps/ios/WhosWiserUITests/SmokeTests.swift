@@ -565,6 +565,15 @@ final class ExternalDisplayTests: XCTestCase {
         let reader = try XCTUnwrap(CIDetector(ofType: CIDetectorTypeQRCode, context: context))
         let qr = reader.features(in: CIImage(cgImage: try XCTUnwrap(image.cgImage))).first as? CIQRCodeFeature
         XCTAssertEqual(qr?.messageString, "http://127.0.0.1:8787/play/\(code)")
+        // A scannable code can still belong to a smaller window in the top left.
+        // On a full TV canvas the invitation sits to the right of the midpoint.
+        let bounds = try XCTUnwrap(qr?.bounds)
+        let pixels = try XCTUnwrap(image.cgImage)
+        let scale = min(CGFloat(pixels.width) / 1280, CGFloat(pixels.height) / 720)
+        guard bounds.midX > CGFloat(pixels.width) / 2 + 160 * scale,
+              bounds.height > 160 * scale else {
+            return XCTFail("TV invitation at \(bounds) does not fill the expected area of \(pixels.width) × \(pixels.height)")
+        }
         settings.tap()
         let sound = app.switches["external-sound"].firstMatch
         XCTAssertTrue(sound.waitForExistence(timeout: 4))

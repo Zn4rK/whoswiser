@@ -851,8 +851,10 @@ export const sofa = defineGlobalStyles({
     ".sofa.tv .sofa-summary .sofa-status": { marginTop: "0", color: "var(--colors-accent)", ...typography.action },
     // Two lines of explanation and the score bubbles fit in the reserved summary row.
     ".sofa.tv .sofa-summary .sofa-fact p": { lineHeight: "1.2" },
-    ".sofa.tv .sofa-stage .sofa-guests > span": { paddingLeft: ".6em", gap: ".34em" },
-    ".sofa.tv .sofa-summary .sofa-player-window": { flex: "none", width: "43%" },
+    // Match the AirPlay score badges. Give them the fact's unused space
+    // before wrapping to another page, especially when there is no explanation.
+    ".sofa.tv .sofa-stage .sofa-guests > span": { fontSize: ".87em", paddingInline: ".6em .26em", gap: ".34em" },
+    ".sofa.tv .sofa-summary .sofa-player-window": { flex: "1 0 43%" },
     ".sofa.tv .sofa-stage:not(.show-picks) .sofa-summary .sofa-player-window": { flex: "1", minWidth: "0" },
     ".sofa.tv .sofa-summary .sofa-guests": { justifyContent: "flex-end" },
     ".sofa.tv .sofa-summary .sofa-fact": {

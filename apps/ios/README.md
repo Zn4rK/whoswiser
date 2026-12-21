@@ -113,9 +113,11 @@ Välj **Spela igen** från slutresultatet för att återgå till lobbyn med samm
 
 ### Egen vy på tv:n
 
-[Anslut via AirPlay](../../screens/native/ios-airplay-help.png) · [Värdens mobil](../../screens/native/ios-airplay-phone.png) · [Tv:n under frågan](../../screens/native/ios-airplay-tv.png) · [Tv:n efter frågan](../../screens/native/ios-airplay-reveal.png)
+[Anslut via AirPlay](../../screens/native/ios-airplay-help.png) · [Lobbyn på tv:n](../../screens/native/ios-airplay-lobby.png) · [Värdens mobil](../../screens/native/ios-airplay-phone.png) · [Tv:n under frågan](../../screens/native/ios-airplay-tv.png) · [Tv:n efter frågan](../../screens/native/ios-airplay-reveal.png) · [Slutresultat](../../screens/native/ios-airplay-results.png)
 
-När iOS ansluter en separat skärm visas **Egen vy på tv:n** i lobbyn. Håll appen öppen och spela på mobilen som vanligt. Tv:n visar QR-kod, röstläget och spelarna. När en fråga är öppen ser alla hur många som svarat. Ditt val, rätt eller fel och förklaringen visas bara på mobilen tills frågan stängs. Därefter visar tv:n namnen vid varje alternativ. Långa listor byter sida automatiskt.
+När iOS ansluter en separat skärm visas **Egen vy på tv:n** i lobbyn. Håll appen öppen och spela på mobilen som vanligt. Tv:n visar QR-kod, röstläget och spelarna. När en fråga är öppen ser alla hur många som svarat. Ditt val, rätt eller fel och förklaringen visas bara på mobilen tills frågan stängs. Därefter visar tv:n namnen vid varje alternativ och vilka som avstod från att svara.
+
+Precis som i Cast-vyn visas hela namn. Om alla inte ryms på en rad byter tv:n rad var 2,6 sekund. I slutresultatet står de tre första spelarna kvar på prispallen. Övriga visas två åt gången under den, med sidbyte var 3,6 sekund.
 
 Tryck på **Egen vy på tv:n** eller tv-symbolen under en fråga för att hantera visningen. **Tv-ljud** styr de korta signalerna för nya deltagare, frågor, nedräkning och resultat. De spelas bara när iOS skickar ljudet via AirPlay eller HDMI och mobilen har ljudet på. **Pausa tv-visningen** döljer quizet medan spelet fortsätter. Avsluta AirPlay under **Skärmdubblering** i Kontrollcenter. När du lämnar rummet visas en neutral vänteskärm på tv:n.
 
@@ -162,7 +164,7 @@ xcodebuild -project WhosWiser.xcodeproj -scheme WhosWiser \
   -parallel-testing-enabled NO test
 ```
 
-Kör hela sviten utan ansluten extraskärm för att testa helskärm och AirPlay-guiden. För tv-vyn, välj **I/O → External Displays → 1280×720** i Simulator och kör samma kommando med `-only-testing:WhosWiserUITests/ExternalDisplayTests`. Testet läser QR-koden från den andra skärmen, ansluter en gäst, provar röstning, paus, svar, resultat och omspel och sparar båda skärmarna i testresultatet. `RoomDisplayTests` kontrollerar att privata uppgifter hålls borta från tv:n.
+Kör hela sviten utan ansluten extraskärm för att testa helskärm och AirPlay-guiden. För tv-vyn, välj **I/O → External Displays → 1280×720** i Simulator och kör samma kommando med `-only-testing:WhosWiserUITests/ExternalDisplayTests`. Testet kontrollerar QR-kodens innehåll, läge och storlek på den andra skärmen, ansluter en gäst, provar röstning, paus, svar, resultat och omspel och sparar båda skärmarna i testresultatet. Om tv-bilden bara fyller ett hörn efter att simulatorn startats om, välj **Disabled** och anslut sedan **1280×720** igen medan simulatorn körs. `RoomDisplayTests` kontrollerar att privata uppgifter hålls borta från tv:n.
 
 `SocialTests` kontrollerar vänkoder, olästa meddelanden och historik. Testet med två lokala konton öppnar Vänner från gästläget, godkänner reglerna, skickar och drar tillbaka en förfrågan, accepterar en inkommande förfrågan och provar meddelanden och duellinbjudningar i båda riktningarna. Den andra spelaren använder HTTP mot samma lokala Worker som appen.
 

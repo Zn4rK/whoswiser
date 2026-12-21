@@ -403,7 +403,7 @@ Stop AirPlay from Control Center.
   <img src="screens/native/ios-airplay-tv.png" width="77%" alt="The same question on the TV while other players are answering">
 </p>
 
-[TV lobby](screens/native/ios-airplay-lobby.png) · [Public results after the question closes](screens/native/ios-airplay-reveal.png)
+[TV lobby](screens/native/ios-airplay-lobby.png) · [Public results after the question closes](screens/native/ios-airplay-reveal.png) · [Final standings](screens/native/ios-airplay-results.png)
 
 For ordinary mirroring, use **Helskärm** on iOS or
 [Google Home on Android](https://support.google.com/chromecast/answer/6059461?hl=sv).
