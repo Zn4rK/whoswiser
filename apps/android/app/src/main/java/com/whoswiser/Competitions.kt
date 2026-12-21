@@ -8,7 +8,6 @@ import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.rounded.ArrowForward
 import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material3.*
@@ -17,14 +16,16 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalClipboardManager
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import java.text.DateFormat
+import kotlinx.coroutines.delay
+import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
 import kotlin.math.roundToInt
@@ -44,7 +45,6 @@ private fun RowScope.Seat(name: String?, caption: String, color: Color, avatar: 
 
 @Composable
 fun Match(game: Game, duel: Duel) {
-    val context = LocalContext.current
     Header("Duell", game::home) {
         Tag("Rond ${duel.round + 1} / ${duel.totalRounds}")
     }
@@ -52,9 +52,9 @@ fun Match(game: Game, duel: Duel) {
         verticalArrangement = Arrangement.spacedBy(Space.item)) {
         Title(when (duel.action) {
             "wait" -> if (duel.other == null) "Väntar på en vän" else "Väntar på svar"
-            "done" -> "Slutresultat"
+            "done" -> duel.verdict
             else -> "Din tur"
-        }, 21, Ink, centered = true, modifier = Modifier.fillMaxWidth())
+        }, 22, Ink, centered = true, modifier = Modifier.fillMaxWidth())
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
             Seat(game.name, "Du", Color.White, game.avatar)
             val score = if (duel.action != "done") duel.score else
@@ -65,36 +65,11 @@ fun Match(game: Game, duel: Duel) {
             Seat(duel.other, duel.other ?: "Vän", Sun)
         }
         duel.deadline?.let {
-            val time = DateFormat.getDateTimeInstance(DateFormat.SHORT, DateFormat.SHORT, swedish).format(Date(it))
+            val time = SimpleDateFormat("d MMM HH:mm", swedish).format(Date(it))
             Copy("Spela senast $time", Ink, size = 14, centered = true, modifier = Modifier.fillMaxWidth())
         }
     }
-    if (duel.status == "open") {
-        Tile(padding = Space.group) {
-            BoxWithConstraints(Modifier.fillMaxWidth()) {
-                val stacked = maxWidth < 272.dp || LocalDensity.current.fontScale > 1.15f
-                val invite: @Composable (Modifier) -> Unit = { modifier ->
-                    Button(onClick = { context.share("${context.getString(R.string.app_name)} Spela mot mig med koden ${duel.code}\n${duelLink(game.origin, duel.code)}") },
-                        modifier = modifier, colors = inkButtonColors(),
-                        contentPadding = PaddingValues(horizontal = Space.group)) {
-                        Text("Bjud in")
-                    }
-                }
-                Column(verticalArrangement = Arrangement.spacedBy(Space.item)) {
-                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-                        GameArt(R.drawable.code, 52)
-                        Column(Modifier.weight(1f)) {
-                            Copy("Duellkod", Ink, size = 14)
-                            FitText(duel.code, Modifier.fillMaxWidth().height(32.dp), 24, Accent, TextAlign.Start, QuizType.code)
-                        }
-                        if (!stacked) invite(Modifier)
-                    }
-                    if (stacked) invite(Modifier.fillMaxWidth())
-                }
-            }
-        }
-        if (game.origin.startsWith("http://10.0.2.2")) Copy("Länken fungerar i emulatorn. Byt server i Profil för att spela över wifi.", size = 13)
-    }
+    if (duel.status == "open") DuelInvitation(duel, game.origin)
     when (duel.action) {
         "pick" -> {
             Title("Välj kategori för rond ${duel.round + 1}", 21, modifier = Modifier.fillMaxWidth())
@@ -122,8 +97,10 @@ fun Match(game: Game, duel: Duel) {
             val victory = duel.winner?.content == duel.you.toString()
             if (victory) Celebration { Owl(110.dp, mood = "cheer") }
             else Owl(98.dp, accessory = game.accessory)
-            Title(duel.verdict, centered = true)
-            if (duel.forfeited) Copy("Tiden för den sista turen gick ut.")
+            if (duel.forfeited) Copy("Tiden för turen gick ut.")
+            else if (duel.scores[0] == duel.scores[1] && duel.winner?.content in listOf("0", "1")) {
+                Copy("Lika många rätt. Den snabbaste vann.")
+            }
             if (duel.other != null) CTA(if (duel.rematchId != null) "Öppna revansch" else "Spela revansch", enabled = !game.busy) {
                 game.rematch(duel)
             }
@@ -151,6 +128,37 @@ fun Match(game: Game, duel: Duel) {
     }
 }
 
+@Suppress("DEPRECATION")
+@Composable
+private fun DuelInvitation(duel: Duel, origin: String) {
+    val context = LocalContext.current
+    val clipboard = LocalClipboardManager.current
+    var copied by remember(duel.code) { mutableStateOf(false) }
+    LaunchedEffect(copied) { if (copied) { delay(2200); copied = false } }
+    Tile {
+        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(Space.item)) {
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
+                Title("Bjud in en vän", 22)
+                Row(Modifier.tilePress({ clipboard.setText(AnnotatedString(duel.code)); copied = true })
+                    .semantics { contentDescription = if (copied) "Kopierad" else "Kopiera kod ${duel.code}" },
+                    horizontalArrangement = Arrangement.spacedBy(Space.tight),
+                    verticalAlignment = Alignment.CenterVertically) {
+                    FitText(duel.code, Modifier.weight(1f, fill = false).widthIn(max = 108.dp).height(36.dp), 26, Accent, TextAlign.Start, QuizType.code)
+                    if (copied) Icon(Icons.Rounded.Check, null, Modifier.size(19.dp), tint = Accent)
+                    else HomeIcon(HomeSymbol.Copy, 19, Accent)
+                }
+            }
+            GameArt(R.drawable.code, featureArtSize())
+        }
+        CTA("Dela inbjudan") {
+            context.share("Spela med mig i ${context.getString(R.string.app_name)} Använd duellkod ${duel.code}\n${duelLink(origin, duel.code)}")
+        }
+        if (duel.action in listOf("pick", "play")) Copy("Du kan börja spela direkt.", size = 15)
+    }
+    if (origin.startsWith("http://10.0.2.2")) Copy("Länken fungerar i emulatorn. Byt server i Profil för att spela över wifi.", size = 13)
+}
+
 @Composable
 private fun Marks(values: List<String?>) {
     Row(horizontalArrangement = Arrangement.spacedBy(Space.micro)) {
@@ -173,9 +181,7 @@ private fun Marks(values: List<String?>) {
 private fun CategoryRow(
     category: String, index: Int, last: Int, enabled: Boolean, action: () -> Unit,
     details: (@Composable ColumnScope.() -> Unit)? = null,
-    trailing: @Composable () -> Unit = {
-        Icon(Icons.AutoMirrored.Rounded.ArrowForward, null, modifier = Modifier.size(20.dp), tint = Ink)
-    },
+    trailing: @Composable () -> Unit = { RowIndicator() },
 ) {
     val compact = compactWidth()
     val icon = if (compact) 36 else 40
@@ -212,10 +218,10 @@ fun Browse(game: Game, page: Screen.Browse) {
                 FeatureRow(Apricot, { TopicIcon(MIXED, it) },
                     modifier = Modifier.fillMaxWidth().tilePress({ game.plan(null) }, !game.busy && choices.available(null))) {
                     Title(MIXED, 25)
-                    Copy("10 frågor från olika kategorier", Ink)
-                    Box(Modifier.fillMaxWidth().height(22.dp)) {
+                    Copy("10 frågor från olika ämnen", Ink)
+                    Box(Modifier.fillMaxWidth().height(20.dp)) {
                         pool?.let {
-                            FitText(it.mixedStatus, Modifier.fillMaxSize(), 14, Ink, TextAlign.Start)
+                            FitText(if (it.mixed.setsTotal == 0) "Inte tillgängligt just nu" else it.mixedStatus, Modifier.fillMaxSize(), 14, Ink, TextAlign.Start)
                         }
                     }
                 }
@@ -223,21 +229,27 @@ fun Browse(game: Game, page: Screen.Browse) {
             item {
                 Row(Modifier.fillMaxWidth().padding(top = Space.panel, bottom = Space.item),
                     verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
-                    Title("Välj ämne", 21, modifier = Modifier.weight(1f).semantics { heading() })
+                    Title("Välj ämne", 22, modifier = Modifier.weight(1f).semantics { heading() })
                     Text("Klara omgångar", Modifier.weight(1f).padding(end = if (compactWidth()) Space.item else Space.group),
-                        textAlign = TextAlign.End, color = Muted, style = QuizType.metadata)
+                        textAlign = TextAlign.End, color = Muted, style = QuizType.label)
                 }
             }
             itemsIndexed(choices.topics, key = { _, category -> category }) { index, category ->
                 CategoryRow(category, index, choices.topics.lastIndex, action = { game.plan(category) },
                     enabled = !game.busy && choices.available(category)) {
                     // A fixed slot avoids a label reflow or shifted tap targets on the first fetch.
-                    Box(Modifier.size(if (compactWidth()) 48.dp else 60.dp, 32.dp), contentAlignment = Alignment.CenterEnd) {
+                    Box(Modifier.size(48.dp, 32.dp), contentAlignment = Alignment.CenterEnd) {
                         val shelf = choices.shelves[category]
-                        if (shelf != null) FitText("${shelf.setsPlayed} / ${shelf.setsTotal}",
-                            Modifier.fillMaxSize(), 14, Muted, TextAlign.End)
-                        else if (pool == null) Icon(Icons.AutoMirrored.Rounded.ArrowForward, null,
-                            modifier = Modifier.size(20.dp), tint = Ink)
+                        when {
+                            pool == null -> RowIndicator()
+                            shelf == null || shelf.setsTotal == 0 -> Copy("–", modifier = Modifier.semantics {
+                                contentDescription = "Inte tillgängligt just nu"
+                            })
+                            else -> FitText("${shelf.setsPlayed} / ${shelf.setsTotal}",
+                                Modifier.fillMaxSize().clearAndSetSemantics {
+                                    contentDescription = "${shelf.setsPlayed} av ${shelf.setsTotal} omgångar klara"
+                                }, 15, Muted, TextAlign.End, QuizType.label)
+                        }
                     }
                 }
             }

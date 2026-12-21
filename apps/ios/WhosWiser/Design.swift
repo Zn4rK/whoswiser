@@ -21,7 +21,7 @@ enum Layout {
     static let edge: CGFloat = 1
     static let rowArt: CGFloat = 36
     static let modeArt: CGFloat = 52
-    static let pageLimit: CGFloat = 620
+    static let pageLimit: CGFloat = 540
 }
 
 extension Color {
@@ -43,6 +43,11 @@ extension Color {
     static let butter = Color(rgb: 0xFFF0BD)
     static let outline = Color(rgb: 0xF0E7E5)
     static let lip = Color(rgb: 0xEADBE0)
+
+    private static let topicSwatches = [0xFFE5D4, 0xE9E2FF, 0xD4F5E9, 0xFFEEBB].map { Color(rgb: $0) }
+    static func topicPaper(for category: String) -> Color {
+        topicSwatches[CategoryArtwork.paperIndex(for: category)]
+    }
 
     // Match the web and Android roster even after the players are re-sorted by score.
     static func roomPlayer(_ name: String) -> Color {
@@ -84,6 +89,7 @@ private struct FeatureBackground: View {
     let color: Color
     let source: UnitPoint
     let radius: CGFloat
+    var trailingArt: CGFloat? = nil
 
     private var lip: Color {
         switch color {
@@ -111,11 +117,14 @@ private struct FeatureBackground: View {
         .overlay {
             if color != .butter {
                 GeometryReader { geo in
+                    let center = trailingArt.map {
+                        UnitPoint(x: 1 - (Space.card + $0 / 2) / max(1, geo.size.width), y: 0.5)
+                    } ?? source
                     let light = RadialGradient(colors: [.white.opacity(0.24), .white.opacity(0)],
-                                               center: source, startRadius: 0,
+                                               center: center, startRadius: 0,
                                                endRadius: max(geo.size.width, geo.size.height) * 0.73)
                     if color == .apricot {
-                        Rays(source: source).fill(light)
+                        Rays(source: center).fill(light)
                     } else {
                         light
                     }
@@ -131,8 +140,8 @@ private struct FeatureBackground: View {
 
 extension View {
     func feature(_ color: Color = .apricot, source: UnitPoint = UnitPoint(x: 0.78, y: 0.72),
-                 radius: CGFloat = Layout.cardRadius) -> some View {
-        background { FeatureBackground(color: color, source: source, radius: radius) }
+                 radius: CGFloat = Layout.cardRadius, trailingArt: CGFloat? = nil) -> some View {
+        background { FeatureBackground(color: color, source: source, radius: radius, trailingArt: trailingArt) }
             .contentShape(RoundedRectangle(cornerRadius: radius, style: .continuous))
     }
 
@@ -525,8 +534,31 @@ struct Press: ButtonStyle {
     }
 }
 
-/// Section introductions use one illustration beside their copy. Controls below
-/// remain in the scroll view, including when a long title wraps or the keyboard opens.
+extension EnvironmentValues {
+    @Entry var compactPage = false
+}
+
+/// Match Android's FeatureRow. Keep the light centred on the illustration at every width.
+struct FeatureRow<Art: View, Content: View>: View {
+    let color: Color
+    @ViewBuilder let art: (CGFloat) -> Art
+    @ViewBuilder let content: () -> Content
+    @Environment(\.compactPage) private var compact
+
+    var body: some View {
+        let side: CGFloat = compact ? 52 : 76
+        HStack(spacing: Space.item) {
+            VStack(alignment: .leading, spacing: Space.detail, content: content)
+                .fixedSize(horizontal: false, vertical: true)
+                .frame(maxWidth: .infinity, alignment: .leading)
+            art(side)
+        }
+        .multilineTextAlignment(.leading).foregroundStyle(Color.ink)
+        .padding(Space.card)
+        .feature(color, trailingArt: side)
+    }
+}
+
 struct FeatureHeading: View {
     let title: String
     let icon: GameIcon
@@ -534,18 +566,10 @@ struct FeatureHeading: View {
     var detail: String? = nil
 
     var body: some View {
-        HStack(spacing: Space.item) {
-            VStack(alignment: .leading, spacing: Space.compact) {
-                Text(title).font(.pageHeading).tracking(-0.45).accessibilityAddTraits(.isHeader)
-                if let detail { Text(detail).font(.gameText(16)) }
-            }
-            .fixedSize(horizontal: false, vertical: true)
-            .frame(maxWidth: .infinity, alignment: .leading)
-            icon.art(76)
+        FeatureRow(color: color, art: { icon.art($0) }) {
+            Text(title).font(.pageHeading).tracking(-0.45).accessibilityAddTraits(.isHeader)
+            if let detail { Text(detail).font(.gameText(16)) }
         }
-        .multilineTextAlignment(.leading).foregroundStyle(Color.ink)
-        .padding(Space.card)
-        .feature(color, source: UnitPoint(x: 0.83, y: 0.5))
     }
 }
 
@@ -577,11 +601,14 @@ struct Page<Content: View>: View {
     var category: String? = nil
     var icon: GameIcon? = nil
     var badge: String? = nil
+    var badgeIcon: String? = nil
     var root = false
     @ViewBuilder var content: () -> Content
     @Environment(\.dismiss) private var dismiss
+    @State private var compact = false
 
     var body: some View {
+        let gutter = compact ? Space.row : Space.page
         VStack(spacing: 0) {
             HStack(spacing: Space.item) {
                 if !root {
@@ -593,12 +620,15 @@ struct Page<Content: View>: View {
                 if let category {
                     QuestionCategory(category: category)
                 } else {
-                    Text(title).font(.sectionHeading).tracking(-0.3)
+                    Text(title).font(root ? .pageHeading : .topBarTitle).tracking(-0.3)
                         .lineLimit(2).minimumScaleFactor(0.82).accessibilityAddTraits(.isHeader)
                 }
                 Spacer(minLength: 0)
                 if let badge {
-                    Label(badge, systemImage: "rosette").font(.gameLabel(15))
+                    HStack(spacing: Space.compact) {
+                        if let badgeIcon { Image(systemName: badgeIcon).accessibilityHidden(true) }
+                        Text(badge)
+                    }.font(.gameLabel(15))
                         .lineLimit(1).minimumScaleFactor(0.82)
                         .padding(.horizontal, Space.item).padding(.vertical, Space.compact)
                         .foregroundStyle(Color.accentPlum).background(Color.selectedTab, in: Capsule())
@@ -606,15 +636,17 @@ struct Page<Content: View>: View {
                 icon?.art(Layout.target)
             }
             .frame(minHeight: Layout.target)
-            .padding(.horizontal, Space.page).padding(.vertical, Space.compact)
+            .padding(.horizontal, gutter).padding(.vertical, Space.item)
             .frame(maxWidth: Layout.pageLimit)
             ScrollView {
                 VStack(alignment: .leading, spacing: Space.section, content: content)
-                    .padding(.horizontal, Space.page).padding(.top, Space.item).padding(.bottom, Space.bottom)
+                    .padding(.horizontal, gutter).padding(.top, Space.item).padding(.bottom, Space.bottom)
                     .frame(maxWidth: Layout.pageLimit)
                     .frame(maxWidth: .infinity)
             }.scrollDismissesKeyboard(.immediately)
         }
+        .onGeometryChange(for: Bool.self, of: { $0.size.width < 360 }) { compact = $0 }
+        .environment(\.compactPage, compact)
         .foregroundStyle(Color.ink)
         .buttonStyle(Press())
         .background(LinearGradient.gameBackground.ignoresSafeArea())
@@ -682,20 +714,21 @@ struct CategorySection<Item, Row: View>: View {
     let items: [Item]
     let category: KeyPath<Item, String>
     @ViewBuilder let row: (Item, CGFloat) -> Row
-    @State private var compact = false
+    @Environment(\.compactPage) private var compact
 
     var body: some View {
         let side: CGFloat = compact ? 36 : 40
+        let inset = compact ? Space.item : Space.row
+        let gap = compact ? Space.compact : Space.item
         VStack(spacing: 0) {
             ForEach(items, id: category) { item in
                 if let first = items.first, first[keyPath: category] != item[keyPath: category] {
-                    Divider().padding(.leading, Space.row + side + Space.item).accessibilityHidden(true)
+                    Divider().padding(.leading, inset + side + gap).padding(.trailing, inset).accessibilityHidden(true)
                 }
                 row(item, side)
             }
         }
         .background(.white, in: RoundedRectangle(cornerRadius: 22, style: .continuous))
-        .onGeometryChange(for: Bool.self, of: { $0.size.width < 320 }) { compact = $0 }
     }
 }
 
@@ -705,14 +738,14 @@ struct CategoryRow<Content: View>: View {
     @ViewBuilder let content: () -> Content
 
     var body: some View {
-        HStack(spacing: Space.item) {
+        HStack(spacing: side == 36 ? Space.compact : Space.item) {
             CategoryIcon(category: category, size: side)
             content()
         }
         .multilineTextAlignment(.leading)
-        .padding(.horizontal, Space.row)
-        .padding(.vertical, side == 36 ? Space.item : 14)
-        .frame(maxWidth: .infinity, alignment: .leading)
+        .padding(.horizontal, side == 36 ? Space.item : Space.row)
+        .padding(.vertical, Space.compact)
+        .frame(maxWidth: .infinity, minHeight: side == 36 ? 60 : 68, alignment: .leading)
         .contentShape(Rectangle())
     }
 }

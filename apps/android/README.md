@@ -36,7 +36,7 @@ I 0.8.4 ligger flikarna **Spela**, **Vänner** och **Profil** kvar när du byter
 
 Från version 0.6.0 kan två inloggade spelare välja **Vänner** på startskärmen. Båda behöver godkänna [spelreglerna](https://whoswiser.com/regler) innan de kan hittas via vänkod. Kopiera eller dela din åttateckenskod. Din vän väljer **Lägg till vän**, anger koden under **En väns kod** och skickar en förfrågan. Du kan acceptera eller avböja, och avsändaren kan återkalla. Siffran på startskärmen räknar både inkommande förfrågningar och olästa meddelanden.
 
-Öppna **Chatta** för att skicka text på upp till 500 tecken och fem rader. Med **Utmana** och **Skicka utmaning** skickar du en duellinbjudan i chatten. Mottagaren väljer **Öppna duell** för att få koden ifylld i appen. Text i meddelanden öppnar aldrig externa länkar.
+Öppna **Chatta** för att skicka text på upp till 500 tecken och fem rader. Med **Utmana** och **Skicka utmaning** skickar du en duellinbjudan i chatten. Mottagaren väljer **Öppna duell** och kan sedan anta utmaningen eller gå tillbaka till chatten. Text i meddelanden öppnar aldrig externa länkar.
 
 Öppna menyn med tre punkter vid en förfrågan, spelare eller ett mottaget meddelande för att anmäla eller blockera. I spelarens meny kan du även ta bort vänskapen. Under **Blockerade** kan du häva en blockering. De senaste 200 meddelandena sparas i högst 90 dagar. Om någon tar bort vänskapen eller blockerar den andra raderas chatten. Anmält innehåll kan sparas för granskning.
 

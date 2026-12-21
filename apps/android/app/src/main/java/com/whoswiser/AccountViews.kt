@@ -198,11 +198,7 @@ internal fun DuelSignIn(game: Game, destination: AfterLogin) {
     LaunchedEffect(game.origin) { game.loadProviders() }
     val friends = destination == AfterLogin.Friends
     val joining = destination == AfterLogin.JoinDuel || game.inviteCode.isNotEmpty()
-    if (friends) TabHeading("Vänner") else Header(when (destination) {
-        AfterLogin.CreateDuel -> "Ny duell"
-        AfterLogin.JoinDuel -> "Duellkod"
-        else -> "Duell"
-    }, game::home)
+    if (friends) TabHeading("Vänner") else Header("Duell", game::home)
     FeatureRow(if (friends) Lavender else Mint, {
         GameArt(when {
             friends -> R.drawable.friends
@@ -210,23 +206,18 @@ internal fun DuelSignIn(game: Game, destination: AfterLogin) {
             else -> R.drawable.duel
         }, it)
     }) {
-        Title(when {
-            friends -> "Samla dina vänner"
-            joining && game.inviteCode.isEmpty() -> "Har du en kod?"
-            game.inviteCode.isEmpty() -> "Redo för en duell?"
-            else -> "Du är utmanad!"
-        }, 25)
-        if (!friends && game.inviteCode.isNotEmpty()) Title("Duellkod · ${game.inviteCode}", 16, style = QuizType.action)
+        Title(if (friends) "Vänner kräver konto" else "Dueller kräver konto", 26)
     }
     Tile {
         if (game.retryLogin) RetryLogin(game)
         else {
-            Copy(if (friends) "Logga in för att lägga till vänner, chatta och utmana varandra. Dina resultat följer med."
-                else "Du behöver ett konto för att spela dueller. Dina resultat följer med när du sparar gästprofilen.", Ink)
+            Copy(if (friends) "Logga in för att lägga till vänner, chatta och utmana varandra."
+                else "Logga in för att utmana vänner och fortsätta spela på en annan enhet.", size = 17)
+            if (joining && game.inviteCode.isNotEmpty()) Title("Din duellkod är ${game.inviteCode}", 17, Accent, style = QuizType.label)
             ProviderOptions(game)
         }
     }
-    if (!friends) TextButton(onClick = game::home, enabled = !game.busy) { Text("Tillbaka till start") }
+    Copy("Du kan spela Mot alla och Soffquiz som gäst.", centered = true, size = 15)
 }
 
 @Composable

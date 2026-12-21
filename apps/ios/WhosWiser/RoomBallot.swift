@@ -29,6 +29,14 @@ struct RoomBallot: View {
     }
 
     private var count: Int? { Int(countText) }
+    private var orderedTopics: [String] {
+        let locale = Locale(identifier: "sv_SE")
+        return voting.categories.sorted { lhs, rhs in
+            if lhs == mixed || rhs == mixed { return lhs == mixed && rhs != mixed }
+            return lhs.compare(rhs, locale: locale) == .orderedAscending
+        }
+    }
+
     private var valid: Bool {
         guard let count else { return countText.isEmpty && !custom }
         return count >= 1 && count <= voting.maxCount
@@ -46,14 +54,14 @@ struct RoomBallot: View {
                         HStack(alignment: .firstTextBaseline) {
                             Text("Ämnen").font(.sectionHeading).accessibilityAddTraits(.isHeader)
                             Spacer()
-                            Text("\(selected.count) av 3 valda").font(.gameLabel(15))
-                                .foregroundStyle(Color.accentPlum).pop(on: selected.count)
+                            Text(selected.contains(mixed) ? mixed : "\(selected.count) av 3 valda").font(.gameLabel(15))
+                                .foregroundStyle(Color.accentPlum).pop(on: selected)
                         }
                         Text("Blandat ger frågor från alla ämnen.")
                             .font(.gameCaption).foregroundStyle(Color.muted)
                     }
                     LazyVGrid(columns: [GridItem(.adaptive(minimum: 132), spacing: Space.item)], spacing: Space.item) {
-                        ForEach(voting.categories, id: \.self) { category in
+                        ForEach(orderedTopics, id: \.self) { category in
                             topic(category)
                         }
                     }
@@ -70,7 +78,7 @@ struct RoomBallot: View {
                         saving = true
                         Task { await save() }
                     } label: {
-                        ActionLabel(count == nil && selected.isEmpty ? "Ta bort min röst" : "Spara min röst", "checkmark")
+                        ActionLabel(voting.mine != nil && count == nil && selected.isEmpty ? "Ta bort min röst" : "Spara min röst", "checkmark")
                     }
                     .disabled(!valid || saving || (count == nil && selected.isEmpty && voting.mine == nil))
                     .accessibilityIdentifier("vote-save")

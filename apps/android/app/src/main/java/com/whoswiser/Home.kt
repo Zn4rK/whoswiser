@@ -139,6 +139,18 @@ fun ServerSettings(game: Game) {
 
 enum class HomeAction { Profile, Duel, Sofa }
 
+/** Matches HomeLayout on iOS. The daily row has a slot even before its snapshot arrives. */
+internal class HomeLayout(height: Dp, hasTurn: Boolean, hasResume: Boolean) {
+    private val short = height < 600.dp
+    val gap = if (short) Space.item else Space.section
+    val inset = if (short) Space.item else Space.screen
+    val brand = if (short) 190.dp else 222.dp
+    private val headerHeight = brand * (177f / 1010f) + 48.dp
+    private val shortcutCount = 1 + (if (hasTurn) 1 else 0) + (if (hasResume) 1 else 0)
+    private val reserved = headerHeight + (76.dp + gap) * shortcutCount + inset * 2 + gap * 3
+    val modesHeight = (height - reserved).coerceIn(348.dp, 498.dp)
+}
+
 @Composable
 fun Home(game: Game, scroll: ScrollState) {
     val scope = rememberCoroutineScope()
@@ -153,29 +165,22 @@ fun Home(game: Game, scroll: ScrollState) {
     }
     val firstTurn = game.duels.firstOrNull { it.action == "pick" || it.action == "play" }
     val resume = game.progress?.resume
-    Column(Modifier.widthIn(max = 540.dp).fillMaxSize()) {
+    Column(Modifier.widthIn(max = Space.pageLimit).fillMaxSize()) {
         BoxWithConstraints(Modifier.weight(1f).fillMaxWidth()) {
-            val short = maxHeight < 600.dp
-            val gap = if (short) Space.item else Space.section
-            val top = if (short) Space.item else Space.screen
-            val brand = if (short) 190.dp else 222.dp
-            val reserved = top * 2 + gap * 4 + brand * (177f / 1010f) + 48.dp
-            // The daily tile has a fixed slot even before its server snapshot arrives.
-            val shortcuts = (76.dp + gap) * (if (firstTurn == null && resume == null) 1 else 2)
-            val room = (maxHeight - reserved - shortcuts).coerceIn(348.dp, 498.dp)
+            val layout = HomeLayout(maxHeight, firstTurn != null, resume != null)
             Column(
-                Modifier.fillMaxWidth().verticalScroll(scroll).padding(horizontal = Space.screen, vertical = top),
-                verticalArrangement = Arrangement.spacedBy(gap),
+                Modifier.fillMaxWidth().verticalScroll(scroll).padding(horizontal = pageInset(), vertical = layout.inset),
+                verticalArrangement = Arrangement.spacedBy(layout.gap),
             ) {
-                Wordmark(Modifier.width(brand).align(Alignment.CenterHorizontally))
+                Wordmark(Modifier.width(layout.brand).align(Alignment.CenterHorizontally))
                 PlayerHeader(game)
                 if (firstTurn != null) {
                     val press = remember(firstTurn.id) { IconPress() }
                     Shortcut("Din tur · Rond ${firstTurn.round + 1}", firstTurn.other ?: "Dela kod ${firstTurn.code}",
                         { GameArt(R.drawable.duel, 44, press = press) }, SelectedTab) { press.play(); game.match(firstTurn.id) }
                 } else if (resume != null) ResumeSet(game, resume)
-                MainMode(room * .46f, game.accessory, game::browse)
-                MultiplayerModes(game, room * .54f, gap)
+                MainMode(layout.modesHeight * .46f, game.accessory, game::browse)
+                MultiplayerModes(game, layout.modesHeight * .54f, layout.gap)
                 if (firstTurn != null && resume != null) ResumeSet(game, resume)
                 val daily = game.progress?.daily
                 val retry = game.progressFailed
@@ -217,7 +222,7 @@ private fun Shortcut(title: String, detail: String, icon: @Composable () -> Unit
                 Title(title, 18)
                 Copy(detail, size = 14)
             }
-            HomeIcon(HomeSymbol.Arrow, 18)
+            RowIndicator()
         }
     }
 }
@@ -365,7 +370,7 @@ internal val Screen.tab: MainTab? get() = when (this) {
 @Composable
 internal fun TabHeading(label: String, end: @Composable RowScope.() -> Unit = {}) {
     Row(Modifier.fillMaxWidth().heightIn(min = 48.dp), verticalAlignment = Alignment.CenterVertically) {
-        Title(label, 27, modifier = Modifier.weight(1f).semantics { heading() })
+        Title(label, 26, modifier = Modifier.weight(1f).semantics { heading() })
         end()
     }
 }
@@ -415,7 +420,7 @@ private fun ActiveDuels(game: Game, priority: Duel?) {
     if (others.isEmpty() && priority != null) return
     val turns = others.count { it.action == "pick" || it.action == "play" }
     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-        Title("Dina dueller", 23, modifier = Modifier.weight(1f))
+        Title("Dina dueller", 22, modifier = Modifier.weight(1f))
         if (turns > 0) Tag("Din tur · $turns", Ink, Mint)
     }
     if (game.duels.isEmpty()) {
@@ -427,17 +432,18 @@ private fun ActiveDuels(game: Game, priority: Duel?) {
     others.sortedBy { when (it.action) { "done" -> 2; "wait" -> 1; else -> 0 } }.forEach { duel ->
         Tile(action = { game.match(duel.id) }, padding = Space.group) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-                Avatar(duel.other ?: "?", if (duel.other == null) Mist else Lavender)
+                Avatar(duel.other ?: "?", if (duel.action in listOf("pick", "play")) Sun else Mist)
                 Column(Modifier.weight(1f)) {
-                    Title(duel.other ?: "Kod ${duel.code}", 18)
+                    Title(duel.other ?: "Bjud in en vän", 18, style = QuizType.label)
                     val label = when (duel.action) {
-                        "wait" -> "Väntar på ${duel.other ?: "en vän"}"
+                        "wait" -> if (duel.other == null) "Väntar på en vän" else "Väntar på svar"
                         "done" -> duel.verdict
                         else -> "Din tur · rond ${duel.round + 1}"
                     }
                     Copy(label, if (duel.action in listOf("pick", "play")) Accent else Muted, size = 14)
                 }
-                Title(duel.score, 19)
+                Title(duel.score, 22, style = QuizType.number)
+                RowIndicator()
             }
         }
     }
@@ -449,7 +455,7 @@ fun Join(game: Game) {
     Header("Gå med", game::back)
     FeatureRow(Mint, { GameArt(R.drawable.code, it) }) {
         Title("Har du en kod?", 25)
-        Copy("Skriv de fem tecknen som din vän delade med dig.", Ink)
+        Copy("Skriv in de fem tecknen eller klistra in länken från din vän.", Ink)
     }
     OutlinedTextField(code, {
         code = it.substringAfterLast('/').trim().uppercase().filter { c -> c.isLetterOrDigit() }.take(5)
@@ -458,7 +464,7 @@ fun Join(game: Game) {
         colors = OutlinedTextFieldDefaults.colors(unfocusedContainerColor = Color.White, focusedContainerColor = Color.White),
         keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Characters, imeAction = ImeAction.Done),
         keyboardActions = KeyboardActions { if (code.length == 5) game.lookup(code) })
-    CTA(if (game.busy) "Söker …" else "Hitta duell", enabled = code.length == 5 && !game.busy) { game.lookup(code) }
+    CTA(if (game.busy) "Söker …" else "Hitta duellen", enabled = code.length == 5 && !game.busy) { game.lookup(code) }
 }
 
 @Composable

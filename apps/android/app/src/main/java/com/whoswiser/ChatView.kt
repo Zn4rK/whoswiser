@@ -1,6 +1,5 @@
 package com.whoswiser
 
-import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -34,7 +33,7 @@ internal fun ChatHeader(game: Game, social: Social, friend: Person) {
             IconButton(onClick = game::back, modifier = Modifier.surfaceFace(Color.White, CircleShape)) {
                 Icon(Icons.AutoMirrored.Rounded.ArrowBack, "Tillbaka", tint = Ink)
             }
-            if (showAvatar) Avatar(friend.name, size = 36)
+            if (showAvatar) Avatar(friend.name, size = 38)
             Text(friend.name, Modifier.weight(1f), color = Ink, style = QuizType.topBar,
                 maxLines = 2, overflow = TextOverflow.Ellipsis)
             ChallengeButton(game, social, friend, iconOnly = compact)
@@ -75,12 +74,12 @@ internal fun ColumnScope.ChatView(game: Game, social: Social, room: Conversation
         }
     }
     LazyColumn(Modifier.fillMaxWidth().weight(1f), state = list, reverseLayout = true,
-        verticalArrangement = Arrangement.spacedBy(Space.tight, Alignment.Bottom)) {
+        verticalArrangement = Arrangement.spacedBy(Space.item, Alignment.Bottom)) {
         when {
-            history == null -> if (room.problem == null) item { Copy("Hämtar chatt …") }
+            history == null -> if (room.problem == null) item { Copy("Öppnar chatten …") }
             history.messages.isEmpty() -> item {
                 FeatureRow(Lavender, { GameArt(R.drawable.friends, it) }) {
-                    Title("Säg hej till ${friend.name}!", 22)
+                    Title("Säg hej till ${friend.name}!", 26)
                     Copy("Skriv ett meddelande eller utmana din vän på en duell.", Ink)
                 }
             }
@@ -145,35 +144,41 @@ private fun Composer(room: Conversation, sending: Boolean, send: () -> Unit) {
 @Composable
 private fun MessageBubble(game: Game, social: Social, friend: Person, message: ChatMessage) {
     val mine = message.sender == social.viewer
-    val code = message.duelCode
-    val background = when {
-        code != null -> Mint
-        mine -> Ink
-        else -> Color.White
-    }
+    val code = message.duelCode?.takeIf(invitationCode::matches)
     Row(Modifier.fillMaxWidth(), horizontalArrangement = if (mine) Arrangement.End else Arrangement.Start,
         verticalAlignment = Alignment.Bottom) {
         if (mine) Spacer(Modifier.width(48.dp))
-        Column(Modifier.weight(1f, fill = false)
-            .background(background, RoundedCornerShape(20.dp, 20.dp, if (mine) 5.dp else 20.dp, if (mine) 20.dp else 5.dp))
-            .padding(horizontal = Space.group, vertical = if (code == null) Space.tight else Space.item),
+        Column(Modifier.weight(1f, fill = false), horizontalAlignment = if (mine) Alignment.End else Alignment.Start,
             verticalArrangement = Arrangement.spacedBy(Space.micro)) {
             // Content is always plain text. Only a separate, server-issued code can open the internal duel screen.
             if (code != null) {
                 val press = remember(code) { IconPress() }
-                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
-                    GameArt(R.drawable.duel, 44, press = press)
-                    Title(message.text, 17, modifier = Modifier.weight(1f), style = QuizType.action)
+                Column(Modifier.fillMaxWidth().featurePanel(Mint, radius = 20.dp, artCenter = .85f)
+                    .padding(Space.group), verticalArrangement = Arrangement.spacedBy(Space.tight)) {
+                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
+                        Title(message.text, 18, modifier = Modifier.weight(1f))
+                        GameArt(R.drawable.duel, 44, press = press)
+                    }
+                    if (mine) {
+                        Row(Modifier.tilePress({ press.play(); game.lookup(code) }, !game.busy),
+                            verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
+                            Title("Duellkod $code", 16, style = QuizType.action)
+                            RowIndicator()
+                        }
+                    } else {
+                        Button(onClick = { press.play(); game.lookup(code) }, enabled = !game.busy, colors = inkButtonColors()) {
+                            HomeIcon(HomeSymbol.Arrow, 16, Color.White)
+                            Spacer(Modifier.width(Space.tight))
+                            Title("Öppna duell", 16, Color.White, style = QuizType.action)
+                        }
+                    }
                 }
-                Button(onClick = { press.play(); game.receiveInvite(code) }, colors = inkButtonColors()) { Text("Öppna duell") }
-            } else Copy(message.text, color = if (mine) Color.White else Ink)
-            val timeColor = when {
-                code != null -> Ink
-                mine -> Color.White.copy(alpha = .8f)
-                else -> Muted
+            } else {
+                Copy(message.text, color = if (mine) Color.White else Ink, size = 17,
+                    modifier = Modifier.surfaceFace(if (mine) Accent else Color.White, RoundedCornerShape(20.dp))
+                        .padding(horizontal = Space.group, vertical = Space.item))
             }
-            Copy(timestamp(message.at, includeTime = true), color = timeColor,
-                size = 12, modifier = Modifier.align(if (mine) Alignment.End else Alignment.Start))
+            Copy(timestamp(message.at, includeTime = true), size = 13, modifier = Modifier.padding(horizontal = Space.tight))
         }
         if (!mine) PlayerMenu(social, friend, message)
     }

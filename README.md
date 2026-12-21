@@ -122,7 +122,7 @@ via **Duellkod** beside the player name. The bottom bar links to **Spela**,
 **Vänner** and **Profil**.
 
 Use plum ink (`#291837`) on a peach, cream and pale mauve background
-(`#FFE9D9`, `#FFFAF5`, `#F5E9F1`). Reserve rays for the owl and the gold trophy.
+(`#FFE9D9`, `#FFFAF5`, `#F5E9F1`). Reserve rays for gold panels with the owl, mixed die or trophy.
 The question card uses a quiet cream gradient. A checked answer gets a single owl
 reaction beside the verdict. The correct choice stays legible throughout the animation.
 
@@ -132,7 +132,7 @@ to update Android. The website and SwiftUI load the same source artwork directly
 
 | Panel | Start | End | Lower edge |
 | --- | --- | --- | --- |
-| Mot alla and final scores | `#FFE896` | `#FFB958` | `#DF8B37` |
+| Mot alla, Blandat and final scores | `#FFE896` | `#FFB958` | `#DF8B37` |
 | Soffquiz, room codes and voting | `#FFE7DE` | `#F6C6C1` | `#DBA6A1` |
 | Duels and invitations | `#DFF3EE` | `#ADDBD6` | `#82BCB5` |
 | Profiles and friend codes | `#F1E3FF` | `#D5B3FB` | `#AD83D6` |
@@ -140,7 +140,15 @@ to update Android. The website and SwiftUI load the same source artwork directly
 Use dark plum for primary actions and outgoing messages. Mark selected votes with an
 outline or a check so that players can distinguish them without relying on color.
 
+Use the same reading order in both apps. On feature cards, place the title
+and detail on the left and the illustration on the right. Centre the light on
+the illustration. In lists, lead with the icon and put progress or a forward
+arrow at the end. Reserve the count column while the categories load.
+
 Default phone margins and card insets are 20 units, with 16 between sections.
+Compact pages use a 16-unit margin. Home sizes the game cards after reserving
+space for the logo, player, shortcuts and bottom navigation. Short screens
+scroll once the two rows of game cards reach their combined minimum of 348.
 Corner radii are 26 for panels, 18 for smaller cards and 16 for fields.
 Keep controls at least 44 points on iOS or 48 dp on Android.
 
@@ -247,8 +255,8 @@ sheet. Select a reason and optionally add up to 280 characters. The sheet keeps
 both fields if sending fails. A check replaces the flag after confirmation.
 
 <p>
-  <img src="screens/native/android-feedback.png" width="23%" alt="Time and explanation beneath the question on Android">
-  <img src="screens/native/android-report.png" width="23%" alt="Report with a selected reason on Android">
+  <img src="screens/native/android-feedback.png" width="23%" alt="Time beneath the question on Android">
+  <img src="screens/native/android-report.png" width="23%" alt="Report form on Android">
   <img src="screens/native/ios-feedback.png" width="23%" alt="Question without an explanation on iOS">
   <img src="screens/native/ios-report.png" width="23%" alt="Report with a selected reason on iOS">
 </p>
@@ -316,7 +324,7 @@ For Vite hot reload, run `npm run dev` in another terminal. Soffquiz requires th
 [![Example TV question](screens/native/tv-question.png)](screens/native/tv.png)
 
 [Guest entry](screens/native/join.png) · [Lobby vote](screens/native/vote.png) · [Guest answers](screens/native/guest-answers.png) · [Player answers on TV](screens/native/tv-answers.png) · [Final scores](screens/native/tv-results.png) ·
-[Android host](screens/native/android-sofa.png) · [iOS host](screens/native/ios-sofa.png)
+[Android host](screens/native/android-sofa.png) · [iOS host](screens/native/ios-sofa.png) · [Android ballot](screens/native/android-vote.png) · [iOS ballot](screens/native/ios-vote.png)
 
 Lobby and scoreboard colours follow each player's name across score changes and reconnects.
 The name stays visible because several people can share a colour. Guests see their own

@@ -62,31 +62,27 @@ struct PoolView: View {
                                 .accessibilityLabel("\(counts.setsPlayed) av \(counts.setsTotal) omgångar klara")
                         } else { RowIndicator() }
                     }
-                    .frame(width: 60, alignment: .trailing).lineLimit(1).minimumScaleFactor(0.8)
+                    .frame(width: side == 36 ? 48 : 56, alignment: .trailing).lineLimit(1).minimumScaleFactor(0.8)
                     .font(.gameLabel(15)).foregroundStyle(Color.muted)
                 }
             } else {
-                HStack(spacing: Space.row) {
-                    CategoryIcon(category: nil, size: 72)
-                    VStack(alignment: .leading, spacing: Space.detail) {
-                        Text("Blandat").font(.heading(25)).tracking(-0.4)
-                        Text("10 frågor från olika ämnen").font(.gameText(16))
-                        Group {
-                            if unavailable {
-                                Text("Inte tillgängligt just nu")
-                            } else if let ticket = pool?.resumeMixed, ticket.answered > 0 {
-                                Text("Fortsätt omgång \(ticket.number) • \(ticket.answered) av \(ticket.questionCount) svar")
-                            } else if let counts {
-                                Text("\(counts.setsPlayed) av \(counts.setsTotal) omgångar klara")
-                            } else {
-                                Color.clear.frame(height: 18).accessibilityHidden(true)
-                            }
+                FeatureRow(color: .apricot, art: { CategoryIcon(category: nil, size: $0) }) {
+                    Text("Blandat").font(.heading(25)).tracking(-0.4)
+                    Text("10 frågor från olika ämnen").font(.gameText(16))
+                    Group {
+                        if unavailable {
+                            Text("Inte tillgängligt just nu")
+                        } else if let ticket = pool?.resumeMixed, ticket.answered > 0 {
+                            Text("Fortsätt · \(ticket.answered) av \(ticket.questionCount) besvarade")
+                        } else if let counts {
+                            Text("\(counts.setsPlayed) av \(counts.setsTotal) omgångar klara")
+                        } else {
+                            Color.clear.frame(height: 20).accessibilityHidden(true)
                         }
-                        .font(.gameText(14)).lineLimit(1).minimumScaleFactor(0.75)
-                        .frame(minHeight: 18)
                     }
-                    .multilineTextAlignment(.leading).frame(maxWidth: .infinity, alignment: .leading)
-                }.padding(Space.card).feature(source: UnitPoint(x: 0.16, y: 0.5))
+                    .font(.gameText(14)).lineLimit(1).minimumScaleFactor(0.75)
+                    .frame(minHeight: 20)
+                }
             }
         }.disabled(unavailable || complete).opacity(unavailable ? 0.65 : 1)
     }
@@ -115,7 +111,7 @@ struct ResultsView: View {
     }
 
     private func page(_ reader: ScrollViewProxy) -> some View {
-        Page(title: daily ? "Dagens utmaning" : "Resultat", badge: best ? "Personbästa" : nil) {
+        Page(title: daily ? "Dagens utmaning" : "Resultat", badge: best ? "Personbästa" : nil, badgeIcon: "rosette") {
             if let result {
                 RoundHero(result: result, daily: daily)
                 if daily {

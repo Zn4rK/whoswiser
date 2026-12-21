@@ -5,6 +5,7 @@ import android.os.Build
 import android.os.SystemClock
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.LinearEasing
+import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
@@ -25,6 +26,7 @@ import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.delay
 import kotlin.math.PI
@@ -83,7 +85,7 @@ internal fun Play(game: Game, page: Screen.Play, points: PointAnchors, receipt: 
     Column(Modifier.fillMaxWidth().questionPanel(intro, compact).padding(if (compact) Space.group else Space.panel),
         verticalArrangement = Arrangement.spacedBy(gap)) {
         MovingTopic(q, intro, originTop = 100.dp, pick = page.pick)
-        Title(q.question, questionSize(q.question), modifier = Modifier.fillMaxWidth().then(conceal).reveal(intro),
+        Title(q.question, if (compact) 22 else questionSize(q.question), modifier = Modifier.fillMaxWidth().then(conceal).reveal(intro),
             style = QuizType.question)
         if (answer != null) QuestionFeedback(answer.feedback())
     }
@@ -97,9 +99,22 @@ internal fun Play(game: Game, page: Screen.Play, points: PointAnchors, receipt: 
                 selected -> AnswerMark.Locked
                 else -> AnswerMark.None
             }
-            Box(Modifier.reveal(intro, index)) {
+            val opponentPicked = answer?.opponent?.choice == index
+            val dim = answer != null && !selected && !right && !opponentPicked
+            val emphasis = animateFloatAsState(if (dim) .7f else 1f, tween(100), label = "Answer emphasis")
+            val spoken = if (opponentPicked) Modifier.semantics(mergeDescendants = true) {
+                stateDescription = "${page.opponent ?: "Motståndaren"} valde detta svar"
+            } else Modifier
+            Box(Modifier.reveal(intro, index).graphicsLayer { alpha = emphasis.value }.then(spoken)) {
                 Option(index, text, mark, celebrate = selected && right, slim = compact,
                     points = points.takeIf { selected && right },
+                    trailing = {
+                        // Reserve the same width before reveal so multiline answers stay put.
+                        if (page.opponent != null) {
+                            if (opponentPicked) Avatar(page.opponent, size = 30)
+                            else Spacer(Modifier.size(30.dp))
+                        }
+                    },
                     action = if (waiting || page.locked) null else ({ game.answer(page, index) }))
             }
         }
@@ -169,7 +184,7 @@ private fun AnswerGlints(diameter: Int) {
 internal fun Option(
     index: Int, text: String, mark: AnswerMark, voters: List<AnswerVoter> = emptyList(),
     celebrate: Boolean = false, compact: Boolean = false, reserveNames: Boolean = false, slim: Boolean = false,
-    points: PointAnchors? = null, action: (() -> Unit)? = null,
+    points: PointAnchors? = null, trailing: @Composable () -> Unit = {}, action: (() -> Unit)? = null,
 ) {
     val inset = if (compact || reserveNames || slim) Space.tight else Space.item
     Box(Modifier.fillMaxWidth().tilePress(action)
@@ -178,7 +193,7 @@ internal fun Option(
         Row(Modifier.heightIn(min = if (reserveNames) 50.dp else if (compact) 32.dp else 40.dp),
             horizontalArrangement = Arrangement.spacedBy(if (compact) Space.tight else Space.item),
             verticalAlignment = Alignment.CenterVertically) {
-            val diameter = if (compact) 30 else 36
+            val diameter = if (compact) 30 else if (slim) 32 else 36
             Box(if (points != null) Modifier.onGloballyPositioned(points::answer) else Modifier) {
                 AnswerBadge(index, mark, diameter)
                 if (celebrate) AnswerGlints(diameter)
@@ -186,9 +201,10 @@ internal fun Option(
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
                 if (compact) FitText(text, Modifier.fillMaxWidth().heightIn(max = 48.dp),
                     maxSize = 18, align = androidx.compose.ui.text.style.TextAlign.Start, style = QuizType.choice)
-                else Title(text, style = QuizType.choice)
+                else Title(text, if (slim) 17 else 18, style = QuizType.choice)
                 if (voters.isNotEmpty()) VoterPills(voters, onColor = mark != AnswerMark.None)
             }
+            trailing()
         }
     }
 }

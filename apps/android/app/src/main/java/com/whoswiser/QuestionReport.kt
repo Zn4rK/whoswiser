@@ -23,16 +23,20 @@ import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.semantics.*
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 
 /** Keep next and report available even while reading a long explanation. */
 @Composable
 internal fun QuestionActions(game: Game, page: Screen) {
-    val bounds = Modifier.widthIn(max = 540.dp).fillMaxWidth()
-        .padding(horizontal = Space.screen, vertical = Space.item)
+    val bounds = Modifier.widthIn(max = Space.pageLimit).fillMaxWidth()
+        .padding(horizontal = pageInset(), vertical = Space.item)
     if (page is Screen.Host && page.room.phase == "reveal" && page.room.question != null) {
         Box(bounds) { CTA(page.room.advanceLabel(game.advancing), enabled = !game.busy) { game.advance(page.room) } }
         return
@@ -49,10 +53,11 @@ internal fun QuestionActions(game: Game, page: Screen) {
     Row(bounds, verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(Space.item)) {
         Box(Modifier.weight(1f)) {
-            CTA(if (!open && game.busy) "Hämtar …" else label, enabled = !game.busy) { game.next(page) }
+            val loading = if (answer.done) "Hämtar …" else "Hämtar frågan …"
+            CTA(if (!open && game.busy) loading else label, enabled = !game.busy) { game.next(page) }
         }
         IconButton(onClick = { open = true }, enabled = !reported && !game.busy,
-            modifier = Modifier.size(52.dp).surfaceFace(if (reported) CorrectTint else Color.White, CircleShape)
+            modifier = Modifier.size(56.dp).background(if (reported) CorrectTint else Mist, CircleShape)
                 .semantics { contentDescription = if (reported) "Frågan är rapporterad" else "Rapportera frågan" }) {
             if (reported) Icon(Icons.Rounded.Check, null, tint = Good)
             else HomeIcon(HomeSymbol.Flag, 23, Accent)
@@ -73,7 +78,7 @@ private fun QuestionReport(game: Game, page: Screen.Play, close: () -> Unit) {
     var note by rememberSaveable { mutableStateOf("") }
     var attempted by rememberSaveable { mutableStateOf(false) }
     ModalBottomSheet(onDismissRequest = { if (!blocked) close() }, sheetState = sheet, containerColor = CanvasColor,
-        shape = RoundedCornerShape(topStart = 28.dp, topEnd = 28.dp), tonalElevation = 0.dp) {
+        shape = RoundedCornerShape(topStart = 32.dp, topEnd = 32.dp), tonalElevation = 0.dp) {
         val focus = LocalFocusManager.current
         val inline = LocalConfiguration.current.screenHeightDp < 480 && WindowInsets.ime.getBottom(LocalDensity.current) > 0
         val tooLong = note.length > REPORT_LIMIT
@@ -99,7 +104,7 @@ private fun QuestionReport(game: Game, page: Screen.Play, close: () -> Unit) {
                 Icon(if (result != null) Icons.Rounded.Check else Icons.AutoMirrored.Rounded.Send, null, Modifier.size(19.dp))
             }
         }
-        Column(Modifier.fillMaxWidth().imePadding().padding(horizontal = Space.screen).padding(bottom = Space.group),
+        Column(Modifier.fillMaxWidth().imePadding().padding(horizontal = pageInset()).padding(bottom = Space.group),
             verticalArrangement = Arrangement.spacedBy(Space.item)) {
             Column(Modifier.weight(1f, fill = false).verticalScroll(rememberScrollState()),
                 verticalArrangement = Arrangement.spacedBy(Space.group)) {
@@ -148,7 +153,10 @@ private fun QuestionReport(game: Game, page: Screen.Play, close: () -> Unit) {
                     Column(verticalArrangement = Arrangement.spacedBy(Space.tight)) {
                         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
-                            Title("Kommentar (valfritt)", 17, modifier = Modifier.weight(1f), style = QuizType.label)
+                            Text(buildAnnotatedString {
+                                append("Kommentar ")
+                                withStyle(SpanStyle(color = Muted, fontSize = 15.sp)) { append("(valfritt)") }
+                            }, Modifier.weight(1f), color = Ink, style = QuizType.label, fontSize = 17.sp)
                             Text("${note.length}/$REPORT_LIMIT", style = QuizType.metadata, color = if (tooLong) ErrorText else Muted)
                         }
                         OutlinedTextField(note, { note = it },

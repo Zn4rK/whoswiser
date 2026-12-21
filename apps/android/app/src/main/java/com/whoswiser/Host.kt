@@ -122,11 +122,11 @@ internal fun Host(game: Game, page: Screen.Host, cast: HostCast?, points: PointA
 
 @Composable
 private fun Invitation(room: Room, guest: String, share: () -> Unit) {
-    Column(Modifier.fillMaxWidth().arrive().featurePanel(Pink, artCenter = .71f).padding(Space.panel)) {
+    Column(Modifier.fillMaxWidth().arrive().featurePanel(Pink, artCenter = .72f).padding(Space.group)) {
         val label: @Composable (Boolean) -> Unit = { centered ->
             Title("Samla gänget!", 20, centered = centered)
-            Copy("Skanna koden för att gå med och rösta.", Ink, centered = centered, size = 14)
-            Title(room.code, color = Ink, centered = centered, style = QuizType.code)
+            Copy("Skanna för att gå med och rösta.", Ink, centered = centered, size = 14)
+            Title("Rum ${room.code}", 18, centered = centered)
             Button(onClick = share, colors = ButtonDefaults.buttonColors(containerColor = Color.White, contentColor = Ink),
                 contentPadding = PaddingValues(horizontal = Space.item)) {
                 Icon(Icons.Rounded.Share, null, Modifier.size(18.dp))
@@ -135,15 +135,15 @@ private fun Invitation(room: Room, guest: String, share: () -> Unit) {
             }
         }
         BoxWithConstraints(Modifier.fillMaxWidth()) {
-            if (maxWidth < 304.dp || LocalDensity.current.fontScale > 1.15f) {
-                val side = minOf(maxWidth, 208.dp)
+            if (maxWidth < 300.dp || LocalDensity.current.fontScale > 1.15f) {
+                val side = minOf(maxWidth, 180.dp)
                 Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.spacedBy(Space.item)) {
                     label(true)
                     Qr(guest, side)
                 }
             } else {
-                val side = minOf(maxWidth * .51f, 200.dp)
+                val side = 156.dp
                 Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.group)) {
                     Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.tight)) { label(false) }
                     Qr(guest, side)

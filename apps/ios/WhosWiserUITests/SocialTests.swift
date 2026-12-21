@@ -110,8 +110,17 @@ final class SocialTests: XCTestCase {
         XCTAssertTrue(code.waitForExistence(timeout: 4))
         code.tap()
         code.typeText(String(ready.code.prefix(4)) + "-" + String(ready.code.suffix(4)))
-        button("friend-request").tap()
-        button("friend-cancel").tap()
+        let send = button("friend-request")
+        XCTAssertTrue(send.isHittable)
+        XCTAssertLessThanOrEqual(send.frame.maxY, button("home-play").frame.minY - 12)
+        capture("Lägg till vän")
+        send.tap()
+        let cancel = app.buttons["friend-cancel"].firstMatch
+        guard cancel.waitForExistence(timeout: 10) else {
+            XCTFail("The outgoing request must be visible after sending")
+            return
+        }
+        cancel.tap()
         let cancelled = XCTNSPredicateExpectation(predicate: NSPredicate(format: "exists == false"),
                                                    object: app.buttons["friend-cancel"].firstMatch)
         await fulfillment(of: [cancelled], timeout: 8)

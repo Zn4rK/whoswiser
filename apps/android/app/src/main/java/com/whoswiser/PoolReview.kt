@@ -45,9 +45,9 @@ internal fun Results(game: Game, result: PoolResult) {
     }
     // Scrolling back to the top must not count up from zero again.
     val score = countedScore(result.score)
-    Column(Modifier.widthIn(max = 540.dp).fillMaxSize()) {
+    Column(Modifier.widthIn(max = Space.pageLimit).fillMaxSize()) {
         LazyColumn(Modifier.fillMaxWidth().weight(1f),
-            contentPadding = PaddingValues(Space.screen),
+            contentPadding = PaddingValues(horizontal = pageInset(), vertical = Space.screen),
             verticalArrangement = Arrangement.spacedBy(Space.item)) {
             item {
                 Header(if (result.daily) "Dagens utmaning" else "Resultat", game::back) {
@@ -267,7 +267,7 @@ private fun RoundComparison(result: PoolResult) {
 private fun RoundActions(game: Game, result: PoolResult) {
     val small = compactWidth() || LocalDensity.current.fontScale > 1.15f
     Row(Modifier.fillMaxWidth().background(CanvasColor)
-        .padding(horizontal = Space.screen, vertical = Space.tight),
+        .padding(horizontal = pageInset(), vertical = Space.tight),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
         Box(Modifier.weight(1f).tilePress(game::browse, !game.busy)
             .surfaceFace(Color.White, CircleShape).heightIn(min = 54.dp), Alignment.Center) {

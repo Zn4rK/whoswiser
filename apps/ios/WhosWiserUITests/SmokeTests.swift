@@ -69,6 +69,12 @@ final class SmokeTests: XCTestCase {
         XCTAssertLessThan(hostFrame.maxX, duelFrame.minX)
         XCTAssertEqual(hostFrame.midY, duelFrame.midY, accuracy: 1)
         XCTAssertGreaterThan(hostFrame.width, 120)
+        let daily = button("daily")
+        XCTAssertGreaterThanOrEqual(daily.frame.minY, hostFrame.maxY)
+        if app.frame.height >= 800 && app.frame.width < app.frame.height {
+            XCTAssertLessThanOrEqual(daily.frame.maxY, button("home-play").frame.minY - 12,
+                                     "The daily shortcut must clear the tab bar")
+        }
         let spin = app.buttons["owl-spin"].firstMatch
         capture("Start")
         if spin.exists {

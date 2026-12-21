@@ -26,7 +26,7 @@ struct ReadingType {
 extension Font {
     static let pageHeading = Font.heading(26)
     static let sectionHeading = Font.heading(22)
-    static let topBarTitle = Font.heading(19)
+    static let topBarTitle = Font.heading(20)
     static let primaryAction = Font.heading(17)
     static let gameBody = Font.gameText(17)
     static let gameCaption = Font.gameText(15)

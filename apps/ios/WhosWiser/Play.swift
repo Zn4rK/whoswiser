@@ -136,7 +136,7 @@ struct PlayView: View {
                                     title.view(motion, press: previewed ? press : nil)
                                     Text(question.question)
                                         .accessibilityIdentifier("question-text")
-                                        .font(.questionText(compact || question.question.count > 85 ? 22 : 24))
+                                        .font(.questionText(compact || question.question.count > 78 ? 22 : 24))
                                         .lineSpacing(compact ? 1 : 2)
                                         .multilineTextAlignment(.leading).foregroundStyle(Color.ink)
                                         .lineLimit(compact ? 6 : 8).minimumScaleFactor(0.78)
@@ -235,6 +235,9 @@ struct PlayView: View {
     private func option(_ q: Question, _ i: Int, compact: Bool) -> some View {
         let right = result?.correctChoice == i
         let picked = choice == i
+        let opponentPicked = result?.opponent?.choice == i
+        let verdict = right ? "Rätt svar" : picked ? (result == nil ? "Valt" : "Fel svar") : ""
+        let other = opponentPicked ? "\(opponent ?? "Motståndaren") valde detta svar" : ""
         let mark: Mark? = right ? .right : picked && result != nil ? .wrong : nil
         let pending = picked && result == nil
         return Button {
@@ -251,7 +254,7 @@ struct PlayView: View {
                 Text(q.options[i]).font(.answerText(compact ? 17 : 18)).lineSpacing(1).multilineTextAlignment(.leading)
                 Spacer(minLength: 0)
                 if opponent != nil {
-                    Avatar(name: opponent, size: 30).opacity(result?.opponent?.choice == i ? 1 : 0)
+                    Avatar(name: opponent, size: 30).opacity(opponentPicked ? 1 : 0)
                 }
             }.padding(.horizontal, Space.row).padding(.vertical, compact ? Space.compact : Space.item)
                 .frame(minHeight: compact ? 52 : 64)
@@ -260,8 +263,8 @@ struct PlayView: View {
         .buttonStyle(AnswerPress())
         .disabled(!started || locked).accessibilityIdentifier("option-\(i)")
         .accessibilityLabel(q.options[i])
-        .accessibilityValue(right ? "Rätt svar" : picked ? (result == nil ? "Valt" : "Fel svar") : "")
-        .opacity(result == nil || picked || right || result?.opponent?.choice == i ? 1 : 0.62)
+        .accessibilityValue([verdict, other].filter { !$0.isEmpty }.joined(separator: ". "))
+        .opacity(result == nil || picked || right || opponentPicked ? 1 : 0.7)
         .animation(reduced ? nil : .easeOut(duration: 0.1), value: result != nil)
     }
 
@@ -276,18 +279,18 @@ struct PlayView: View {
                 game.path = Array(game.path.dropLast()) + [.results(String(id))]
             } else { dismiss() }
         } label: {
-            ActionLabel(openingNext ? "Hämtar frågan …" : result.done ? (pool ? "Se resultatet" : "Se ronden") : "Nästa fråga", "arrow.right")
+            ActionLabel(openingNext ? "Hämtar frågan …" : result.done ? (pool ? "Visa resultat" : "Till duellen") : "Nästa fråga", "arrow.right")
         }.disabled(openingNext).accessibilityIdentifier("continue")
     }
 
     private var reportButton: some View {
         Button { reportSheet = true } label: {
             Image(systemName: reported ? "checkmark" : "flag")
-                .font(.system(size: 19, weight: .medium)).foregroundStyle(Color.accentPlum)
-                .frame(width: 56, height: 56).background(Color.mist, in: Circle()).contentShape(Circle())
+                .font(.system(size: 19, weight: .medium)).foregroundStyle(reported ? Mark.right.text : Color.accentPlum)
+                .frame(width: 56, height: 56).background(reported ? Mark.right.badge : Color.mist, in: Circle()).contentShape(Circle())
         }
         .disabled(reported || openingNext)
-        .accessibilityLabel(reported ? "Rapporterad" : "Rapportera frågan")
+        .accessibilityLabel(reported ? "Frågan är rapporterad" : "Rapportera frågan")
         .accessibilityIdentifier("report-open")
     }
 
@@ -613,8 +616,7 @@ struct FactPanel: View {
             VStack(alignment: .leading, spacing: Space.item) {
                 if level != nil || summary != nil {
                     HStack(spacing: Space.compact) {
-                        Image(systemName: "lightbulb.fill").font(.system(size: 18))
-                            .foregroundStyle(Color(rgb: 0xBF7200)).accessibilityHidden(true)
+                        CategoryIcon(category: "teknik-och-uppfinningar", size: 24)
                         if let level {
                             Text(level).font(.gameLabel(14)).foregroundStyle(Color.accentPlum)
                                 .padding(.horizontal, 10).padding(.vertical, 4)
@@ -635,7 +637,8 @@ struct FactPanel: View {
                 if let source, let url = URL(string: source.url), url.scheme == "https" {
                     if summary != nil || level != nil || explanation?.isEmpty == false { Divider() }
                     Link(destination: url) {
-                        Label(source.title, systemImage: "arrow.up.right.square").underline()
+                        Text(source.title.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+                             ? "Öppna källa" : "Källa · \(source.title)").underline()
                             .fixedSize(horizontal: false, vertical: true)
                             .foregroundStyle(Color.accentPlum).frame(minHeight: Layout.target)
                     }.accessibilityIdentifier("\(prefix)-source")
@@ -673,7 +676,8 @@ private struct ReportView: View {
     @State private var reason: String?
     @State private var note = ""
     @State private var sending = false
-    @State private var status: String?
+    @State private var accepted = false
+    @State private var failed = false
 
     private static let choices = [
         ("wrong_answer", "Fel svar i facit"), ("multiple_correct", "Flera rätta svar"),
@@ -681,15 +685,19 @@ private struct ReportView: View {
     ]
     private var valid: Bool { reason != nil && note.utf16.count <= 280 }
     private var inlineSubmit: Bool { vertical == .compact && editing }
+    private var heading: String {
+        guard reported else { return "Rapportera frågan" }
+        return accepted ? "Tack för hjälpen!" : "Redan rapporterad"
+    }
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: Space.section) {
                 HStack(spacing: Space.item) {
-                    Image(systemName: "flag.fill").font(.system(size: 19))
-                        .frame(width: 44, height: 44).foregroundStyle(Color.accentPlum)
-                        .background(Color.mist, in: Circle()).accessibilityHidden(true)
-                    Text("Rapportera frågan").font(.heading(23)).tracking(-0.4)
+                    Image(systemName: reported ? "checkmark" : "flag.fill").font(.system(size: 19))
+                        .frame(width: 44, height: 44).foregroundStyle(reported ? Mark.right.text : Color.accentPlum)
+                        .background(reported ? Mark.right.badge : Color.mist, in: Circle()).accessibilityHidden(true)
+                    Text(heading).font(.heading(23)).tracking(-0.4)
                         .lineLimit(2).minimumScaleFactor(0.82).accessibilityAddTraits(.isHeader)
                     Spacer(minLength: 0)
                     Button { dismiss() } label: {
@@ -699,16 +707,14 @@ private struct ReportView: View {
                     .disabled(sending)
                     .accessibilityLabel("Stäng").accessibilityIdentifier("report-close")
                 }
-                Text(question).font(.gameText(16)).foregroundStyle(Color.muted)
-                    .lineSpacing(2).lineLimit(3).fixedSize(horizontal: false, vertical: true)
-                    .accessibilityIdentifier("report-question")
                 if reported {
-                    Label(status ?? "Tack för hjälpen!", systemImage: "checkmark.circle.fill")
-                        .font(.heading(18)).foregroundStyle(Color.accentPlum)
-                        .frame(maxWidth: .infinity, alignment: .leading)
-                        .padding(Space.card).background(Color.mist, in: RoundedRectangle(cornerRadius: 22))
+                    Text(accepted ? "Vi har tagit emot din rapport." : "Du har redan rapporterat den här frågan. Din första rapport finns kvar.")
+                        .font(.gameText(16)).fixedSize(horizontal: false, vertical: true)
                         .accessibilityIdentifier("report-success")
                 } else {
+                    Text(question).font(.gameText(16)).foregroundStyle(Color.muted)
+                        .lineSpacing(2).lineLimit(3).fixedSize(horizontal: false, vertical: true)
+                        .accessibilityIdentifier("report-question")
                     reasons.disabled(sending)
                     comment.disabled(sending)
                 }
@@ -738,7 +744,7 @@ private struct ReportView: View {
                     reason = item.0
                 } label: {
                     HStack(spacing: Space.item) {
-                        Text(item.1).font(.gameLabel(17))
+                        Text(item.1).font(.gameLabel(17)).foregroundStyle(selected ? Color.accentPlum : Color.ink)
                         Spacer()
                         Image(systemName: selected ? "largecircle.fill.circle" : "circle")
                             .font(.system(size: 21)).foregroundStyle(selected ? Color.accentPlum : .muted)
@@ -764,23 +770,26 @@ private struct ReportView: View {
                     .foregroundStyle(note.utf16.count > 280 ? Mark.wrong.text : Color.muted)
                     .accessibilityIdentifier("report-count")
             }
-            TextField("Vad tycker du behöver ändras?", text: $note, axis: .vertical)
-                .font(.gameText(16)).lineLimit(3...6).focused($editing)
+            TextField("Kommentar", text: $note, prompt: Text("Vad tycker du behöver ändras?").foregroundColor(.muted), axis: .vertical)
+                .font(.gameText(16)).lineLimit(2...5).focused($editing)
                 .padding(Space.row).background(.white, in: RoundedRectangle(cornerRadius: 18))
                 .accessibilityLabel("Kommentar").accessibilityIdentifier("report-comment")
+            if note.utf16.count > 280 {
+                Text("Korta kommentaren till högst 280 tecken.").font(.gameText(14)).foregroundStyle(Mark.wrong.text)
+            }
         }
     }
 
     private var submit: some View {
         VStack(spacing: Space.compact) {
-            if let status, !reported {
-                Text(status).font(.gameLabel(15)).foregroundStyle(Mark.wrong.text)
+            if failed {
+                Text("Kunde inte skicka rapporten. Försök igen.").font(.gameLabel(15)).foregroundStyle(Mark.wrong.text)
                     .accessibilityIdentifier("report-error")
             }
             Button {
                 if reported { dismiss() } else { send() }
             } label: {
-                ActionLabel(reported ? "Klar" : sending ? "Skickar …" : "Skicka rapport",
+                ActionLabel(reported ? "Klar" : sending ? "Skickar …" : failed ? "Försök igen" : "Skicka rapport",
                             reported ? "checkmark" : "paperplane.fill", .accentPlum)
             }
             .disabled(sending || (!reported && !valid))
@@ -792,16 +801,16 @@ private struct ReportView: View {
         guard !sending, !reported, valid, let reason else { return }
         editing = false
         sending = true
-        status = nil
+        failed = false
         let payload = ["questionId": id, "reason": reason, "note": note]
         Task {
             defer { sending = false }
             do {
                 let response: ReportResult = try await game.api.post("reports", payload)
-                status = response.accepted ? "Tack för hjälpen!" : "Du har redan rapporterat den här frågan."
+                accepted = response.accepted
                 reported = true
             } catch {
-                status = "Kunde inte skicka rapporten. Försök igen."
+                failed = true
             }
         }
     }

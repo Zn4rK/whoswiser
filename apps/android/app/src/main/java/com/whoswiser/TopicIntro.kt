@@ -112,8 +112,8 @@ internal fun CategoryOpening(pick: CategoryPick, dismiss: () -> Unit) {
         Spacer(Modifier.matchParentSize().pointerInput(pick) {
             awaitPointerEventScope { while (true) awaitPointerEvent().changes.forEach { it.consume() } }
         })
-        Box(Modifier.widthIn(max = 540.dp).fillMaxWidth()
-            .padding(horizontal = Space.screen + Space.panel)
+        Box(Modifier.widthIn(max = Space.pageLimit).fillMaxWidth()
+            .padding(horizontal = pageInset() + Space.panel)
             .padding(top = Space.panel + 48.dp + Space.item + Space.panel)) {
             MovingTopic(null, intro, originTop = 100.dp, pick = pick)
         }

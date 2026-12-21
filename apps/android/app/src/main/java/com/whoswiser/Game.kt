@@ -18,7 +18,7 @@ sealed interface Screen {
     data object Friends : Screen
     data class Chat(val id: String) : Screen
     data object Join : Screen
-    data class Challenge(val invite: Invite) : Screen
+    data class Challenge(val invite: Invite, val fromChat: Chat? = null) : Screen
     data class Match(val duel: Duel) : Screen
     // Each visit has its own identity so a late reply cannot overwrite a later visit.
     class Browse(initial: Pool?) : Screen {
@@ -187,7 +187,7 @@ class Game(app: Application) : AndroidViewModel(app) {
 
     fun receiveInvite(input: String) {
         val code = input.uppercase()
-        if (!code.matches(Regex("[A-HJKMNP-Z2-9]{5}"))) return
+        if (!code.matches(invitationCode)) return
         inviteCode = code
         if (!busy && name.isNotEmpty()) join()
     }
@@ -436,7 +436,12 @@ class Game(app: Application) : AndroidViewModel(app) {
             }
             is Screen.Result -> if (page.fromHome) home() else browse()
             is Screen.Ready -> browse()
-            is Screen.Challenge -> show(Screen.Join)
+            is Screen.Challenge -> {
+                val chat = page.fromChat
+                if (chat == null) show(Screen.Join)
+                else if (social?.open(chat.id) == true) show(chat)
+                else friends()
+            }
             else -> home()
         }
     }
@@ -461,7 +466,7 @@ class Game(app: Application) : AndroidViewModel(app) {
         if (!canDuel(AfterLogin.JoinDuel)) return@perform
         val invite = api.call<Invite>("invites/${Uri.encode(code)}")
         if (invite.yours) show(Screen.Match(api.call("duels/${invite.duelId}")))
-        else show(Screen.Challenge(invite))
+        else show(Screen.Challenge(invite, screen as? Screen.Chat))
     }
     fun accept(code: String) = perform {
         if (canDuel(AfterLogin.JoinDuel)) show(Screen.Match(api.call("invites/$code/join", emptyBody)))

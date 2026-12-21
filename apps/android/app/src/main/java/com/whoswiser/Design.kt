@@ -69,6 +69,7 @@ internal fun lobbyColor(name: String): Color =
 
 /** Match screen gutters to section spacing. Tighten only inside related groups. */
 internal object Space {
+    val pageLimit = 540.dp
     val screen = 20.dp
     val section = 16.dp
     val panel = 20.dp
@@ -126,17 +127,24 @@ internal fun GameArt(
 @Composable
 internal fun compactWidth() = LocalConfiguration.current.screenWidthDp < 360 * LocalDensity.current.fontScale.coerceAtLeast(1f)
 
+@Composable
+internal fun pageInset() = if (compactWidth()) Space.group else Space.screen
+
+@Composable
+internal fun featureArtSize() = if (compactWidth()) 52 else 76
+
+@Composable
+internal fun RowIndicator() {
+    Icon(Icons.AutoMirrored.Rounded.ArrowForward, null, Modifier.size(20.dp), tint = Ink)
+}
+
 /** Secondary screens keep one illustration beside a left-aligned title. */
 @Composable
 internal fun FeatureRow(
     color: Color, art: @Composable (Int) -> Unit, leadingAvatar: Boolean = false,
     modifier: Modifier = Modifier, content: @Composable ColumnScope.() -> Unit,
 ) {
-    val size = when {
-        compactWidth() -> 52
-        leadingAvatar -> 60
-        else -> 76
-    }
+    val size = if (leadingAvatar && !compactWidth()) 60 else featureArtSize()
     Row(modifier.fillMaxWidth().featurePanel(color, trailingArt = if (leadingAvatar) null else size.dp).padding(Space.panel),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
         if (leadingAvatar) art(size)

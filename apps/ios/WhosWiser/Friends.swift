@@ -97,16 +97,10 @@ struct FriendsView: View {
     private func codeCard(_ state: FriendsSnapshot) -> some View {
         let display = String(state.code.prefix(4)) + " " + String(state.code.suffix(4))
         return VStack(alignment: .leading, spacing: Space.row) {
-            PlayerTicket(label: "Din vänkod", art: .friends) {
-                Text(display).font(.heading(30)).tracking(1).monospacedDigit()
-                    .lineLimit(1).minimumScaleFactor(0.55)
-                    .accessibilityLabel(state.code).accessibilityIdentifier("friend-code")
-            } stub: {
-                sharing(state.code)
-            }
             if adding {
+                Text("Lägg till vän").font(.sectionHeading).accessibilityAddTraits(.isHeader)
                 HStack {
-                    TextField("Vännens kod", text: $entered)
+                    TextField("En väns kod", text: $entered)
                         .textInputAutocapitalization(.characters).autocorrectionDisabled().focused($focused)
                         .submitLabel(.send).onSubmit(request)
                         .field().accessibilityIdentifier("friend-code-field")
@@ -122,6 +116,13 @@ struct FriendsView: View {
                 }.disabled(FriendsSnapshot.normalize(entered) == nil || social.pending != nil)
                     .accessibilityIdentifier("friend-request")
             } else {
+                PlayerTicket(label: "Din vänkod", art: .friends) {
+                    Text(display).font(.heading(30)).tracking(1).monospacedDigit()
+                        .lineLimit(1).minimumScaleFactor(0.55)
+                        .accessibilityLabel(state.code).accessibilityIdentifier("friend-code")
+                } stub: {
+                    sharing(state.code)
+                }
                 Button { adding = true; focused = true } label: {
                     ActionLabel("Lägg till vän", "person.badge.plus")
                 }.accessibilityIdentifier("add-friend")
@@ -172,7 +173,7 @@ struct FriendsView: View {
         if !incoming.isEmpty { section("Vänförfrågningar", people: incoming, agreed: state.agreed) }
         if !friends.isEmpty { section("Mina vänner", people: friends, agreed: state.agreed) }
         if !outgoing.isEmpty { section("Skickade förfrågningar", people: outgoing, agreed: state.agreed) }
-        if state.agreed && friends.isEmpty && incoming.isEmpty && outgoing.isEmpty {
+        if !adding && state.agreed && friends.isEmpty && incoming.isEmpty && outgoing.isEmpty {
             VStack(spacing: Space.item) {
                 Owl(accessory: game.accessory).frame(width: 108, height: 108)
                 Text("Vem vill du utmana?").font(.sectionHeading)
@@ -264,7 +265,7 @@ struct FriendsView: View {
                 action("Avböj", .decline, person)
                 if agreed { action("Acceptera", .accept, person) }
             case .outgoing:
-                action("Dra tillbaka", .cancel, person)
+                action("Återkalla", .cancel, person)
             case .friend where agreed:
                 Button { game.path.append(.chat(person.id, challenge: false)) } label: {
                     Label("Chatta", systemImage: "bubble.left")

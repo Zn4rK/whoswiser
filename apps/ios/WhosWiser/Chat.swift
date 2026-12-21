@@ -65,7 +65,9 @@ private struct Conversation: View {
     var body: some View {
         VStack(spacing: 0) {
             header
-            Divider()
+            Text("Bara ni två · Chatten sparas i högst 90 dagar")
+                .font(.gameText(13)).foregroundStyle(Color.muted).multilineTextAlignment(.center)
+                .padding(.horizontal, Space.page)
             thread
             if readFailed {
                 Button("Kunde inte markera som läst. Försök igen") {
@@ -127,7 +129,7 @@ private struct Conversation: View {
             }.accessibilityLabel("Utmana").accessibilityIdentifier("chat-challenge")
                 .disabled(outbox != nil || social.pending != nil)
             SafetyMenu(person: person, prompt: $safety)
-        }.padding(.horizontal, Space.row).padding(.vertical, Space.compact)
+        }.padding(.horizontal, Space.page).padding(.vertical, Space.compact)
     }
 
     private var thread: some View {
@@ -149,15 +151,12 @@ private struct Conversation: View {
                                     .font(.gameLabel(16)).foregroundStyle(Color.accentPlum).frame(minHeight: Layout.target)
                             }.padding(Space.item).panel()
                         } else if history.messages.isEmpty {
-                            VStack(spacing: Space.item) {
-                                GameIcon.friends.art(76)
-                                Text(loadedRevision == nil ? "Öppnar chatten …" : "Säg hej till \(person.name)!")
-                                    .font(.sectionHeading).multilineTextAlignment(.center)
-                                if loadedRevision != nil {
-                                    Text("Skriv ett meddelande eller utmana din vän på en duell.")
-                                        .font(.gameBody).multilineTextAlignment(.center).foregroundStyle(Color.muted)
-                                }
-                            }.padding(Space.page).padding(.top, Space.bottom)
+                            if loadedRevision == nil {
+                                Text("Öppnar chatten …").font(.gameBody).foregroundStyle(Color.muted)
+                            } else {
+                                FeatureHeading(title: "Säg hej till \(person.name)!", icon: .friends, color: .lavender,
+                                               detail: "Skriv ett meddelande eller utmana din vän på en duell.")
+                            }
                         }
                         ForEach(history.messages) { message in
                             bubble(message).id(message.id)
@@ -168,7 +167,7 @@ private struct Conversation: View {
                                 Color.clear.preference(key: TailVisibility.self, value: y >= 0 && y <= geo.size.height)
                             }
                         }
-                    }.padding(.horizontal, Space.row).padding(.top, Space.item)
+                    }.padding(.horizontal, Space.page).padding(.top, Space.item)
                 }
                 .coordinateSpace(name: "chat")
                 .scrollDismissesKeyboard(.interactively)
@@ -230,13 +229,20 @@ private struct Conversation: View {
         VStack(alignment: .leading, spacing: Space.compact) {
             HStack(spacing: Space.item) {
                 Text(verbatim: message).font(.heading(18)).fixedSize(horizontal: false, vertical: true)
+                    .frame(maxWidth: .infinity, alignment: .leading)
                 GameIcon.duel.art(44)
             }
             if mine {
-                Text("Duellkod \(code)").font(.gameLabel(16)).monospacedDigit()
+                HStack(spacing: Space.compact) {
+                    Text("Duellkod \(code)").font(.gameLabel(16)).monospacedDigit()
+                    Button { game.path.append(.join(code)) } label: {
+                        RowIndicator().frame(width: Layout.target, height: Layout.target)
+                    }
+                    .accessibilityLabel("Öppna din duell")
+                }
             } else {
                 Button { game.path.append(.join(code)) } label: {
-                    Label("Visa duellen", systemImage: "arrow.up.right").font(.gameLabel(16))
+                    Label("Öppna duell", systemImage: "arrow.up.right").font(.gameLabel(16))
                         .padding(.horizontal, Space.row).frame(minHeight: Layout.target)
                         .foregroundStyle(Color.white).panel(.ink, radius: 22)
                 }.accessibilityIdentifier("chat-join")
@@ -270,7 +276,7 @@ private struct Conversation: View {
                         .animation(reduced ? nil : .easeOut(duration: 0.12), value: canSend)
                 }.accessibilityLabel("Skicka").accessibilityIdentifier("chat-send").disabled(!canSend)
             }
-        }.padding(.horizontal, Space.row).padding(.vertical, Space.item).background(Color.paper)
+        }.padding(.horizontal, Space.page).padding(.vertical, Space.item).background(Color.paper)
     }
 
     @ViewBuilder private func pending(_ attempt: ChatAttempt) -> some View {

@@ -15,7 +15,7 @@ Appen hämtar tillgängliga inloggningsalternativ från `GET /api/auth/providers
 
 På startsidan visar **Vänner** antalet inkommande vänförfrågningar och olästa meddelanden. Båda spelarna behöver först godkänna [reglerna](https://whoswiser.com/regler). Dela eller kopiera din vänkod. Välj **Lägg till vän** för att skriva in någon annans kod med åtta tecken. Mellanslag och bindestreck går bra. Mottagaren kan acceptera eller avböja. Du kan dra tillbaka en skickad förfrågan.
 
-Välj **Chatta** för att skriva ett meddelande på högst 500 tecken och fem rader. Med **Utmana** får du bekräfta att du vill skicka en duellinbjudan i chatten. Mottagaren öppnar duellen med **Visa duellen** och väljer sedan om de vill anta utmaningen.
+Välj **Chatta** för att skriva ett meddelande på högst 500 tecken och fem rader. Med **Utmana** får du bekräfta att du vill skicka en duellinbjudan i chatten. Mottagaren öppnar duellen med **Öppna duell** och väljer sedan om de vill anta utmaningen.
 
 Öppna menyn med tre punkter vid en förfrågan, spelare eller ett mottaget meddelande för att anmäla eller blockera. Du behöver inte godkänna reglerna för att anmäla. Under **Blockerade** kan du häva en blockering. Du hittar reglerna igen under **Regler och sparande**.
 

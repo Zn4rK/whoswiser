@@ -15,7 +15,7 @@ struct DuelView: View {
     }
 
     var body: some View {
-        Page(title: "Duell", icon: duel?.status == "open" ? nil : .duel) {
+        Page(title: "Duell", badge: duel.map { "Rond \($0.round + 1) / \($0.totalRounds)" }) {
             if let duel {
                 scoreboard(duel)
                 if duel.status == "open" { invitation(duel) }
@@ -49,11 +49,11 @@ struct DuelView: View {
     }
 
     private func scoreboard(_ duel: Duel) -> some View {
-        VStack(spacing: Space.row) {
+        VStack(spacing: Space.item) {
             if duel.action == .done, duel.winner == .seat(duel.you) {
                 Owl(mood: "cheer").frame(width: 100, height: 100)
             }
-            Text(duel.statusLine).font(.heading(23)).tracking(-0.3)
+            Text(duel.statusLine).font(.sectionHeading).tracking(-0.3)
                 .accessibilityAddTraits(.isHeader)
             HStack {
                 VStack {
@@ -71,8 +71,8 @@ struct DuelView: View {
                         .accessibilityLabel(duel.score)
                     } else { Text(duel.score).pop(on: duel.score) }
                 }
-                .font(.scoreNumber(43)).monospacedDigit().lineLimit(1).minimumScaleFactor(0.7)
-                seat(duel.opponent, duel.opponent ?? "Vän", .lavender)
+                .font(.scoreNumber(42)).monospacedDigit().lineLimit(1).minimumScaleFactor(0.7)
+                seat(duel.opponent, duel.opponent ?? "Vän", .sun)
             }
             if duel.forfeited {
                 Text("Tiden för turen gick ut.")
@@ -84,12 +84,12 @@ struct DuelView: View {
             }
         }
         .multilineTextAlignment(.center).foregroundStyle(Color.ink)
-        .padding(Space.card).feature(.sea, source: UnitPoint(x: 0.8, y: 0.48))
+        .padding(Space.row).feature(.sea, source: .center)
     }
 
     private func seat(_ name: String?, _ caption: String, _ color: Color) -> some View {
         VStack {
-            Avatar(name: name, color: color)
+            Avatar(name: name, color: color, size: 44)
             Text(caption).font(.gameLabel(15)).lineLimit(1).minimumScaleFactor(0.7)
         }.frame(maxWidth: .infinity)
     }
@@ -152,7 +152,14 @@ struct DuelView: View {
                 }.accessibilityIdentifier("duel-category")
             }
         case .play:
-            Button { play(duel) } label: { ActionLabel("Spela rond \(duel.round + 1)", "play.fill") }
+            if duel.rounds.indices.contains(duel.round) {
+                let current = duel.rounds[duel.round]
+                let index = current.questions.filter { $0.you != nil }.count + 1
+                QuestionCategory(category: current.category)
+                Button { play(duel) } label: { ActionLabel("Spela fråga \(index) av \(current.questions.count)", "play.fill") }
+            } else {
+                Button { play(duel) } label: { ActionLabel("Spela rond \(duel.round + 1)", "play.fill") }
+            }
         case .wait:
             if let name = duel.opponent {
                 Label("\(name) spelar härnäst.", systemImage: "hourglass")

@@ -4,37 +4,46 @@ import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.AddCircle
 import androidx.compose.material.icons.rounded.Check
+import androidx.compose.material.icons.rounded.CheckCircle
+import androidx.compose.material.icons.rounded.Edit
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.*
+import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 
 @Composable
 internal fun Participation(game: Game, room: Room) {
     var editing by rememberSaveable { mutableStateOf(false) }
-    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-        Column(Modifier.weight(1f)) {
+    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
+        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
             Title("Jag spelar också", 18)
-            if (room.playing) {
-                TextButton(enabled = !game.busy, onClick = { editing = true }, contentPadding = PaddingValues(0.dp)) {
-                    Copy(room.you.orEmpty(), Ink, size = 15, modifier = Modifier.weight(1f, fill = false))
-                    Spacer(Modifier.width(Space.item))
-                    Text("Byt namn")
-                }
-            } else Copy("Du leder bara quizet", size = 14)
+            Copy(room.you ?: "Du leder bara quizet", size = 14)
+        }
+        if (room.playing) {
+            TextButton(enabled = !game.busy, onClick = { editing = true }, contentPadding = PaddingValues(0.dp)) {
+                if (compactWidth()) Icon(Icons.Rounded.Edit, "Byt namn", tint = Accent)
+                else Title("Byt namn", 16, Accent, style = QuizType.label)
+            }
         }
         Switch(checked = room.playing, enabled = !game.busy,
             onCheckedChange = { game.participate(room, it) },
@@ -72,9 +81,9 @@ internal fun VoteSummary(game: Game, room: Room, voting: Voting) {
                 if (!narrow) LeadingTopics(voting)
             }
             if (room.playing) Button(enabled = !game.busy, onClick = { editing = true },
-                colors = ButtonDefaults.buttonColors(containerColor = Pink, contentColor = Ink),
+                colors = ButtonDefaults.buttonColors(containerColor = Mist, contentColor = Accent),
                 contentPadding = PaddingValues(horizontal = Space.group)) {
-                Title(if (voting.mine == null) "Rösta" else "Ändra", 16, style = QuizType.action)
+                Title(if (voting.mine == null) "Rösta" else "Ändra", 16, Accent, style = QuizType.label)
             }
         }
         if (narrow) LeadingTopics(voting)
@@ -85,8 +94,8 @@ internal fun VoteSummary(game: Game, room: Room, voting: Voting) {
 @Composable
 private fun LeadingTopics(voting: Voting) {
     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
-        TopicIcon(voting.leaders.firstOrNull()?.category ?: MIXED, 26)
-        Copy(voting.summary, size = 15)
+        TopicIcon(voting.leaders.firstOrNull()?.category ?: MIXED, 24)
+        Copy(voting.summary, size = 14)
     }
 }
 
@@ -95,32 +104,38 @@ private fun LeadingTopics(voting: Voting) {
 private fun Ballot(game: Game, room: Room, voting: Voting, close: () -> Unit) {
     val initial = voting.mine
     var topics by rememberSaveable { mutableStateOf(initial?.categories.orEmpty()) }
-    val press = remember { IconPress() }
     var preset by rememberSaveable { mutableStateOf(initial?.count?.takeIf { it in voting.counts }) }
     var custom by rememberSaveable { mutableStateOf(initial?.count?.takeUnless { it in voting.counts }?.toString().orEmpty()) }
+    var editingCount by rememberSaveable { mutableStateOf(custom.isNotEmpty()) }
     val count = custom.toIntOrNull() ?: preset
-    val valid = voting.validCount(custom)
+    val valid = voting.validCount(custom) && (!editingCount || custom.isNotEmpty())
     val empty = topics.isEmpty() && count == null
-    Dialog(onDismissRequest = { if (!game.busy) close() }, properties = DialogProperties(usePlatformDefaultWidth = false)) {
+    Dialog(onDismissRequest = { if (!game.busy) close() },
+        properties = DialogProperties(usePlatformDefaultWidth = false, decorFitsSystemWindows = false)) {
         val focus = LocalFocusManager.current
-        Column(Modifier.widthIn(max = 540.dp).fillMaxWidth().safeDrawingPadding().imePadding().padding(Space.group)
+        val gutter = pageInset()
+        Column(Modifier.widthIn(max = Space.pageLimit).fillMaxWidth().safeDrawingPadding().imePadding().padding(vertical = Space.tight)
             .surfaceFace(CanvasColor, RoundedCornerShape(ShapeSize.panel.dp))
-            .padding(if (LocalDensity.current.fontScale > 1.15f) Space.item else Space.panel),
+            .padding(horizontal = gutter, vertical = Space.tight),
             verticalArrangement = Arrangement.spacedBy(Space.tight)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                GameArt(R.drawable.sofa, 40)
-                Title("Din röst", 25, modifier = Modifier.weight(1f).padding(start = Space.tight))
+                TextButton(enabled = !game.busy, onClick = close) { Text("Avbryt") }
+                Title("Din röst", centered = true, modifier = Modifier.weight(1f).semantics { heading() }, style = QuizType.topBar)
                 TextButton(enabled = !game.busy, onClick = {
                     topics = emptyList()
                     preset = null
                     custom = ""
+                    editingCount = false
                     focus.clearFocus()
                 }) { Text("Rensa") }
             }
             Column(Modifier.weight(1f, fill = false).verticalScroll(rememberScrollState()),
-                verticalArrangement = Arrangement.spacedBy(Space.item)) {
-                Copy("Välj antal frågor, ämnen eller båda. Flest röster vinner.", size = 15)
-                Title("Antal frågor", 19, modifier = Modifier.padding(top = Space.tight))
+                verticalArrangement = Arrangement.spacedBy(Space.section)) {
+                FeatureRow(Pink, { GameArt(R.drawable.sofa, it) }) {
+                    Title("Flest röster vinner", 26)
+                    Copy("Välj antal frågor, ämnen eller båda.", Ink)
+                }
+                Title("Antal frågor", 22)
                 Row(horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
                     voting.counts.forEach { value ->
                         val active = preset == value
@@ -131,61 +146,93 @@ private fun Ballot(game: Game, room: Room, voting: Voting, close: () -> Unit) {
                             action = {
                                 focus.clearFocus()
                                 custom = ""
+                                editingCount = false
                                 preset = if (active) null else value
                             }) { Title(value.toString(), 18, centered = true, modifier = Modifier.fillMaxWidth()) }
                     }
                 }
-                OutlinedTextField(custom, {
-                    custom = it
-                    preset = null
-                }, Modifier.fillMaxWidth(), enabled = !game.busy, singleLine = true,
-                    shape = RoundedCornerShape(ShapeSize.field.dp),
-                    label = { Text("Eget antal (1–${voting.maxCount})") },
-                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number), isError = !valid)
-                if (!valid) Copy("Välj ett heltal mellan 1 och ${voting.maxCount}.", Color(0xFFB32C38), size = 14)
-                Row(Modifier.fillMaxWidth().padding(top = Space.tight), verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
-                    Title("Ämnen", 19, modifier = Modifier.weight(1f))
-                    Copy(if (MIXED in topics) MIXED else "${topics.size} av 3 valda", Accent, size = 15)
-                }
-                Copy("Blandat ger frågor från alla ämnen.", size = 14)
-                val ordered = remember(voting.categories) {
-                    voting.categories.sortedWith(compareBy<String> { it != MIXED }
-                        .then(java.text.Collator.getInstance(java.util.Locale.forLanguageTag("sv-SE"))))
-                }
-                // Keep the 24 topic labels readable on narrow displays.
-                val columns = if (androidx.compose.ui.platform.LocalConfiguration.current.screenWidthDp < 490 ||
-                    LocalDensity.current.fontScale > 1.15f) 1 else 2
-                ordered.chunked(columns).forEach { pair ->
-                    Row(Modifier.height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-                        pair.forEach { topic ->
-                            val active = topic in topics
-                            Tile(modifier = Modifier.weight(1f).semantics { selected = active },
-                                color = if (active) Pink else Color.White, padding = Space.item, radius = ShapeSize.field,
-                                enabled = !game.busy && (active || topic == MIXED || topics.size < 3),
-                                action = {
-                                    focus.clearFocus()
-                                    topics = topics.toggleCategory(topic)
-                                    press.play(topic)
-                                }) {
-                                Row(Modifier.fillMaxHeight().heightIn(min = 36.dp), verticalAlignment = Alignment.CenterVertically,
-                                    horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-                                    TopicIcon(topic, progress = press.progress(topic))
-                                    Title(topic, 16, modifier = Modifier.weight(1f), style = QuizType.category)
-                                    if (active) Icon(Icons.Rounded.Check, null, Modifier.size(20.dp), tint = Ink)
-                                }
-                            }
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
+                    val range = "1–${voting.maxCount}"
+                    Box(Modifier.weight(1f)) {
+                        TextButton(enabled = !game.busy, onClick = {
+                            focus.clearFocus()
+                            custom = ""
+                            preset = null
+                            editingCount = !editingCount
+                        }) {
+                            Icon(if (editingCount) Icons.Rounded.CheckCircle else Icons.Rounded.AddCircle, null, tint = Accent)
+                            Spacer(Modifier.width(Space.tight))
+                            Title("Eget antal", 16, Accent, style = QuizType.label)
                         }
-                        if (pair.size < columns) Spacer(Modifier.weight(1f))
                     }
+                    if (editingCount) {
+                        val requester = remember { FocusRequester() }
+                        OutlinedTextField(custom, { custom = it }, Modifier.width(112.dp).focusRequester(requester)
+                            .semantics { contentDescription = "Eget antal frågor" }, enabled = !game.busy, singleLine = true,
+                            shape = RoundedCornerShape(ShapeSize.field.dp), placeholder = { Text(range) },
+                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number, imeAction = ImeAction.Done),
+                            keyboardActions = KeyboardActions(onDone = { focus.clearFocus() }),
+                            isError = custom.isNotEmpty() && !valid)
+                        LaunchedEffect(Unit) { if (custom.isEmpty()) requester.requestFocus() }
+                    } else Copy(range, size = 14)
+                }
+                if (!valid && custom.isNotEmpty()) Copy("Ange ett heltal mellan 1 och ${voting.maxCount}.", Color(0xFFB32C38), size = 14)
+                Column(verticalArrangement = Arrangement.spacedBy(Space.micro)) {
+                    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
+                        Title("Ämnen", 22, modifier = Modifier.weight(1f))
+                        Copy(if (MIXED in topics) MIXED else "${topics.size} av 3 valda", Accent, size = 15)
+                    }
+                    Copy("Blandat ger frågor från alla ämnen.", size = 14)
+                }
+                BallotTopics(voting.categories, topics, enabled = !game.busy) { topic ->
+                    focus.clearFocus()
+                    topics = topics.toggleCategory(topic)
                 }
             }
-            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.SpaceBetween) {
-                TextButton(enabled = !game.busy, onClick = close) { Text("Avbryt") }
-                Button(enabled = valid && !game.busy && (!empty || initial != null), colors = inkButtonColors(),
-                    onClick = { game.vote(room, RoomVote(topics, count), close) }) {
-                    Text(if (empty && initial != null) "Ta bort röst" else "Spara röst")
+            Button(enabled = valid && !game.busy && (!empty || initial != null), colors = inkButtonColors(),
+                modifier = Modifier.fillMaxWidth().heightIn(min = 54.dp),
+                onClick = { game.vote(room, RoomVote(topics, count), close) }) {
+                Text(if (empty && initial != null) "Ta bort min röst" else "Spara min röst", style = QuizType.action, fontSize = 17.sp)
+                Spacer(Modifier.width(Space.item))
+                Icon(Icons.Rounded.Check, null, Modifier.size(22.dp))
+            }
+        }
+    }
+}
+
+@Composable
+private fun BallotTopics(categories: List<String>, topics: List<String>, enabled: Boolean, onToggle: (String) -> Unit) {
+    val press = remember { IconPress() }
+    val ordered = remember(categories) {
+        categories.sortedWith(compareBy<String> { it != MIXED }
+            .then(java.text.Collator.getInstance(swedish)))
+    }
+    BoxWithConstraints(Modifier.fillMaxWidth()) {
+        val minimum = 132.dp * LocalDensity.current.fontScale.coerceAtLeast(1f)
+        val columns = ((maxWidth + Space.item) / (minimum + Space.item)).toInt().coerceIn(1, 3)
+        Column(verticalArrangement = Arrangement.spacedBy(Space.item)) {
+            ordered.chunked(columns).forEach { row ->
+                Row(Modifier.height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(Space.item)) {
+                    row.forEach { topic ->
+                        val active = topic in topics
+                        Tile(modifier = Modifier.weight(1f).fillMaxHeight().semantics { selected = active },
+                            color = if (active) Pink else Color.White, padding = Space.item, radius = ShapeSize.action,
+                            stroke = if (active) BorderStroke(2.dp, Ink) else faceBorder(Color.White),
+                            enabled = enabled && (active || topic == MIXED || topics.size < 3),
+                            action = {
+                                onToggle(topic)
+                                press.play(topic)
+                            }) {
+                            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.SpaceBetween) {
+                                TopicIcon(topic, 40, progress = press.progress(topic))
+                                if (active) Icon(Icons.Rounded.CheckCircle, null, Modifier.size(20.dp), tint = Accent)
+                            }
+                            Text(topic, color = Ink, style = QuizType.category, fontSize = 16.sp, minLines = 2)
+                        }
+                    }
+                    repeat(columns - row.size) { Spacer(Modifier.weight(1f)) }
                 }
             }
         }

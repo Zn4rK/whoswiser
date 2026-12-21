@@ -100,12 +100,11 @@ struct ProfileAvatar: View {
     var body: some View {
         CategoryIcon(category: category, size: size * 0.70)
             .frame(width: size, height: size)
-            .background([Color.butter, .mist, .sea.opacity(0.5), .selectedTab][CategoryArtwork.paperIndex(for: category)], in: Circle())
+            .background(Color.topicPaper(for: category), in: Circle())
     }
 }
 
 struct GameTabs: View {
-    static let height: CGFloat = 58 + 2 * Space.item
     let active: MainTab
     let scrollToTop: () -> Void
     @Environment(Game.self) private var game
@@ -130,7 +129,7 @@ struct GameTabs: View {
     var body: some View {
         let count = game.social?.snapshot?.badge ?? 0
         let box = UnevenRoundedRectangle(topLeadingRadius: 28, topTrailingRadius: 28)
-        return HStack(spacing: Space.item) {
+        return HStack(spacing: Space.compact) {
             Button { select(.play) } label: {
                 dockLabel("Spela", active == .play ? "house.fill" : "house", active: active == .play)
             }
@@ -151,7 +150,7 @@ struct GameTabs: View {
             .accessibilityAddTraits(active == .profile ? .isSelected : [])
         }
         .buttonStyle(Press())
-        .padding(.horizontal, Space.page).padding(.vertical, Space.item)
+        .padding(.horizontal, Space.row).padding(.vertical, Space.item)
         .frame(maxWidth: Layout.pageLimit)
         .background(box.fill(.white).ignoresSafeArea(edges: .bottom))
         .background(box.fill(Color.outline).offset(y: -1))
@@ -174,6 +173,27 @@ struct GameTabs: View {
     }
 }
 
+/// Mirrors Home.kt. Keep the daily shortcut above the dock even before its data arrives.
+private struct HomeLayout {
+    let compact: Bool
+    let gap: CGFloat
+    let inset: CGFloat
+    let brand: CGFloat
+    let modesHeight: CGFloat
+
+    init(height: CGFloat, hasTurn: Bool, hasResume: Bool) {
+        compact = height < 600
+        gap = compact ? Space.item : Space.section
+        inset = compact ? Space.item : Space.page
+        brand = compact ? 190 : 222
+        let headerHeight = brand * (177.0 / 1010.0) + 48
+        let shortcutCount: CGFloat = 1 + (hasTurn ? 1 : 0) + (hasResume ? 1 : 0)
+        let shortcutHeight = shortcutCount * (76 + gap)
+        let reserved = headerHeight + shortcutHeight + inset * 2 + gap * 3
+        modesHeight = min(498, max(348, height - reserved))
+    }
+}
+
 struct HomeView: View {
     let player: Player
     let scrollRequest: Int
@@ -186,13 +206,12 @@ struct HomeView: View {
 
     var body: some View {
         GeometryReader { geo in
-            let pageHeight = geo.size.height + GameTabs.height
-            let height = pageHeight + geo.safeAreaInsets.top + geo.safeAreaInsets.bottom
-            let compact = height < 730 || pageHeight < 705
+            let layout = HomeLayout(height: geo.size.height - geo.safeAreaInsets.top - geo.safeAreaInsets.bottom,
+                                    hasTurn: firstTurn != nil, hasResume: game.progress?.resume != nil)
             ScrollViewReader { proxy in
                 ScrollView {
-                    VStack(alignment: .leading, spacing: compact ? Space.item : Space.section) {
-                        BrandTitle(size: 31).frame(maxWidth: .infinity).id("home-header")
+                    VStack(alignment: .leading, spacing: layout.gap) {
+                        BrandTitle(size: layout.brand / 6.7).frame(maxWidth: .infinity).id("home-header")
                         playerHeader
                         if let firstTurn {
                             shortcut("Din tur · Rond \(firstTurn.round + 1)",
@@ -203,16 +222,13 @@ struct HomeView: View {
                         } else if let resume = game.progress?.resume {
                             resumeButton(resume)
                         }
-                        let pinned = firstTurn != nil || game.progress?.resume != nil
-                        let room = pageHeight - (compact ? 240 : 267) - (pinned ? 184 : 92)
-                        modes(height: min(498, max(348, room)), compact: compact)
+                        modes(height: layout.modesHeight, compact: layout.compact)
                         if firstTurn != nil, let resume = game.progress?.resume { resumeButton(resume) }
                         dailyButton
                         if game.signedIn { duelList }
                     }
-                    .frame(maxWidth: Layout.pageLimit)
-                    .padding(.horizontal, Space.page).padding(.top, compact ? Space.item : Space.row)
-                    .padding(.bottom, Space.row).frame(maxWidth: .infinity)
+                    .padding(.horizontal, geo.size.width < 360 ? Space.row : Space.page).padding(.vertical, layout.inset)
+                    .frame(maxWidth: Layout.pageLimit).frame(maxWidth: .infinity)
                 }
                 .onChange(of: scrollRequest) {
                     withAnimation(reduced ? nil : .easeOut(duration: 0.22)) {
@@ -299,7 +315,7 @@ struct HomeView: View {
         HStack(spacing: Space.item) {
             Button { game.path.append(.profile) } label: {
                 HStack(spacing: Space.item) {
-                    ProfileAvatar(category: game.avatar, size: 50)
+                    ProfileAvatar(category: game.avatar, size: 48)
                     VStack(alignment: .leading, spacing: 1) {
                         Text(player.name).font(.heading(22)).tracking(-0.4)
                             .lineLimit(1).minimumScaleFactor(0.75)
@@ -312,9 +328,9 @@ struct HomeView: View {
             .accessibilityLabel("Din profil, \(player.name)").accessibilityIdentifier("profile")
             Spacer(minLength: 0)
             Button { game.openFeature(.join(game.pendingCode)) } label: {
-                Label("Duellkod", systemImage: "number").font(.gameLabel(16))
-                    .padding(.horizontal, Space.row).frame(minHeight: Layout.target)
-                    .panel(.white, radius: Layout.target / 2)
+                Label("Duellkod", systemImage: "number").font(.gameLabel(15))
+                    .padding(.horizontal, Space.row).frame(minHeight: 48)
+                    .panel(.white, radius: 24)
             }
             .fixedSize(horizontal: true, vertical: false)
             .accessibilityLabel("Ange duellkod")
@@ -332,12 +348,14 @@ struct HomeView: View {
     @ViewBuilder private func remainingDuels(_ duels: [Duel]?) -> some View {
         HStack {
             Text("Dina dueller").font(.sectionHeading)
-            if let duels, !duels.isEmpty {
-                Text(String(duels.count)).font(.gameLabel(14)).foregroundStyle(Color.accentPlum)
-                    .padding(.horizontal, 10).padding(.vertical, 4)
-                    .background(Color.mist, in: Capsule()).pop(on: duels.count)
+            let turns = duels?.filter(\.mine).count ?? 0
+            if turns > 0 {
+                Spacer()
+                Text("Din tur · \(turns)").font(.gameLabel(14))
+                    .padding(.horizontal, Space.item).padding(.vertical, Space.compact)
+                    .background(Color.sea, in: Capsule()).pop(on: turns)
             }
-        }.padding(.top, Space.compact)
+        }
         if let duels {
             if duels.isEmpty {
                 HStack(spacing: Space.item) {
@@ -384,7 +402,7 @@ struct HomeView: View {
             Avatar(name: duel.opponent, color: duel.mine ? .sun : .mist)
             VStack(alignment: .leading, spacing: 3) {
                 Text(duel.opponent ?? "Bjud in en vän").font(.gameLabel(18)).lineLimit(1)
-                Text(duel.statusLine).font(.gameLabel(14)).foregroundStyle(duel.mine ? Color.accentPlum : .muted)
+                Text(duel.mine ? "Din tur · rond \(duel.round + 1)" : duel.statusLine).font(.gameText(14)).foregroundStyle(duel.mine ? Color.accentPlum : .muted)
             }
             Spacer()
             Text(duel.score).font(.scoreNumber(22)).monospacedDigit()
@@ -488,12 +506,9 @@ struct JoinView: View {
 
     var body: some View {
         Page(title: "Gå med") {
-            FeatureHeading(title: invite.map { "\($0.hostName) utmanar dig!" } ?? "Har du fått en inbjudan?",
-                           icon: invite == nil ? .code : .duel, color: .sea)
-            if invite == nil {
-                Text("Skriv in de fem tecknen eller klistra in länken från din vän.")
-                    .font(.gameBody).foregroundStyle(Color.muted)
-            }
+            FeatureHeading(title: invite.map { "\($0.hostName) utmanar dig!" } ?? "Har du en kod?",
+                           icon: invite == nil ? .code : .duel, color: .sea,
+                           detail: invite == nil ? "Skriv in de fem tecknen eller klistra in länken från din vän." : nil)
             TextField("Duellkod", text: $code).field().textInputAutocapitalization(.characters)
                 .autocorrectionDisabled().submitLabel(.go).onSubmit(lookup)
                 .onChange(of: code) { invite = nil }

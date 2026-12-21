@@ -212,9 +212,9 @@ private fun Quiz(game: Game) {
                         else -> Modifier.arrive()
                     }
                     Column(
-                        Modifier.widthIn(max = if (hostQuestion) 940.dp else 540.dp).fillMaxSize()
+                        Modifier.widthIn(max = if (hostQuestion) 940.dp else Space.pageLimit).fillMaxSize()
                             .then(entrance).then(if (page is Screen.Browse) Modifier else Modifier.verticalScroll(scroll))
-                            .padding(horizontal = if (compactHost) Space.group else Space.screen,
+                            .padding(horizontal = if (compactHost) Space.group else pageInset(),
                                 vertical = if (compactHost) Space.tight else Space.panel),
                         horizontalAlignment = Alignment.CenterHorizontally,
                         verticalArrangement = Arrangement.spacedBy(when (page) {

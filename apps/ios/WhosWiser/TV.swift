@@ -529,7 +529,7 @@ struct HostView: View {
     private func ballotSummary(_ room: Room, _ voting: Room.Voting) -> some View {
         HStack(spacing: Space.item) {
             VStack(alignment: .leading, spacing: Space.compact) {
-                Text("\(room.questionCount) • \(voting.voters) har röstat")
+                Text("\(room.questionCount) · \(voting.voters) har röstat")
                     .font(.heading(18)).accessibilityIdentifier("room-voting-result")
                 HStack(spacing: Space.compact) {
                     CategoryIcon(category: voting.leaders.first?.category, size: 24).pop(on: voting.voters)

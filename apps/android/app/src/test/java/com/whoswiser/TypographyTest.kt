@@ -2,11 +2,24 @@ package com.whoswiser
 
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import org.junit.Assert.*
 import org.junit.Test
 
 class TypographyTest {
+    @Test fun homeReservesRoomForEachShortcutAboveTheTabs() {
+        val daily = HomeLayout(720.dp, hasTurn = false, hasResume = false)
+        val resume = HomeLayout(720.dp, hasTurn = false, hasResume = true)
+        val both = HomeLayout(840.dp, hasTurn = true, hasResume = true)
+        assertEquals(76f + daily.gap.value, (daily.modesHeight - resume.modesHeight).value, 0.1f)
+        // Wordmark, player header, three shortcuts and six gaps plus the two mode rows.
+        val used = both.brand * (177f / 1010f) + 48.dp + 76.dp * 3 + both.gap * 6 + both.inset * 2 + both.modesHeight
+        assertEquals(840f, used.value, 0.1f)
+        assertEquals(348.dp, HomeLayout(380.dp, hasTurn = false, hasResume = false).modesHeight)
+        assertEquals(498.dp, HomeLayout(1100.dp, hasTurn = false, hasResume = false).modesHeight)
+    }
+
     @Test fun sharedVariableFamilyCoversAllRolesAndMaterialDefaults() {
         val family = requireNotNull(QuizType.body.fontFamily)
         assertNotEquals(FontFamily.SansSerif, family)
