@@ -1,6 +1,6 @@
 import { createContext, useContext, useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { TOPIC_INTRO_MS } from "@whoswiser/shared";
-import { artwork, subjectId } from "./subjects";
+import { subjectIcon, subjectId } from "./subjects";
 import { useMotionAllowed } from "./owl";
 import { context, makeRenderer, readMesh } from "./rig";
 
@@ -27,19 +27,6 @@ function selectModel(renderer: Renderer, data: ArrayBuffer) {
   };
 }
 
-// Only the common WebGL surface ever draws meshes. Small 2D copies keep resting
-// poses available across taps, dialogs and rematches without animating a list.
-const stills = new Map<string, HTMLCanvasElement>();
-function snapshot(source: HTMLCanvasElement) {
-  const tile = document.createElement("canvas");
-  tile.width = tile.height = 128;
-  tile.dataset.still = "";
-  const ctx = tile.getContext("2d");
-  if (!ctx) return;
-  ctx.drawImage(source, 0, 0, tile.width, tile.height);
-  return tile;
-}
-
 type Surface = { canvas: HTMLCanvasElement; gl: WebGLRenderingContext };
 
 function createSurface(): Surface | undefined {
@@ -49,65 +36,15 @@ function createSurface(): Surface | undefined {
   if (gl && !gl.isContextLost()) return { canvas, gl };
 }
 
-function sharedArt({ canvas, gl }: Surface, renderer: Renderer, data: ArrayBuffer) {
+// Only a pressed row or the question heading needs a live surface.
+function sharedArt(canvas: HTMLCanvasElement, renderer: Renderer, data: ArrayBuffer) {
   const select = selectModel(renderer, data);
   canvas.dataset.motion = "";
-  const pending = new Map<HTMLElement, string>();
-  let batch = 0;
   let stopMotion: (() => void) | undefined;
-
-  function paint(slot: HTMLElement, id: string) {
-    pending.delete(slot);
-    try {
-      let tile = stills.get(id);
-      if (!tile) {
-        const draw = select(id);
-        if (!draw) return;
-        draw(1);
-        tile = snapshot(canvas);
-        // A loss can interrupt a readback before the browser delivers its event.
-        if (!tile || gl.isContextLost()) return;
-        stills.set(id, tile);
-      } else if (tile.parentNode) {
-        // A saved ballot can be visible behind the dialog for editing it.
-        tile = snapshot(tile);
-        if (!tile) return;
-      }
-      slot.appendChild(tile);
-      slot.parentElement!.dataset.live = "true";
-    } catch { /* The SVG remains visible if a mesh is unavailable. */ }
-  }
-
-  // Keep the first ballot responsive even if a GPU readback is slow. A tap
-  // takes priority over warming the next row and never waits on the queue.
-  function schedule() {
-    if (batch || !pending.size || stopMotion) return;
-    batch = requestAnimationFrame(() => {
-      batch = 0;
-      if (stopMotion) return;
-      const until = performance.now() + 4;
-      for (const [slot, id] of pending) {
-        paint(slot, id);
-        if (performance.now() >= until) break;
-      }
-      schedule();
-    });
-  }
-
-  function still(slot: HTMLElement, id: string) {
-    if (stills.has(id)) paint(slot, id);
-    else { pending.set(slot, id); schedule(); }
-    return () => {
-      pending.delete(slot);
-      slot.replaceChildren();
-      if (slot.parentElement) delete slot.parentElement.dataset.live;
-    };
-  }
 
   function motion(slot: HTMLElement, id: string, endsAt: number, heading: boolean) {
     if (!heading && endsAt <= performance.now()) return;
     stopMotion?.();
-    if (pending.has(slot)) paint(slot, id);
     let frame = 0;
     function stop() {
       if (stopMotion !== stop) return;
@@ -115,7 +52,6 @@ function sharedArt({ canvas, gl }: Surface, renderer: Renderer, data: ArrayBuffe
       cancelAnimationFrame(frame);
       canvas.remove();
       if (slot.parentElement) delete slot.parentElement.dataset.moving;
-      schedule();
     }
     try {
       const draw = select(id);
@@ -137,12 +73,10 @@ function sharedArt({ canvas, gl }: Surface, renderer: Renderer, data: ArrayBuffe
   }
 
   function release() {
-    pending.clear();
-    cancelAnimationFrame(batch);
     stopMotion?.();
     renderer.release();
   }
-  return { still, motion, release };
+  return { motion, release };
 }
 
 type Resources = ReturnType<typeof sharedArt>;
@@ -180,9 +114,9 @@ export function TopicModels({ active, children }: { active: boolean; children: R
         if (request !== generation || gl.isContextLost()) return;
         const renderer = makeRenderer(gl);
         if (!renderer) return;
-        art = sharedArt(target, renderer, data);
+        art = sharedArt(canvas, renderer, data);
         setResources(art);
-      }).catch(() => { /* The inline SVG stays in place. */ });
+      }).catch(() => { /* Keep the model posters visible. */ });
     };
     canvas.addEventListener("webglcontextlost", lost);
     canvas.addEventListener("webglcontextrestored", mount);
@@ -203,20 +137,12 @@ export function topicProgress(now: number, endsAt: number) {
 export function SubjectModel({ category, endsAt, heading = false }: {
   category: string; endsAt?: number; heading?: boolean;
 }) {
-  const id = subjectId(category);
   const resources = useContext(Topics);
   const slot = useRef<HTMLElement>(null);
 
   useLayoutEffect(() => {
-    if (!heading && slot.current) return resources?.still(slot.current, id);
-  }, [resources, id, heading]);
+    if (endsAt !== undefined && slot.current) return resources?.motion(slot.current, subjectId(category), endsAt, heading);
+  }, [resources, category, endsAt, heading]);
 
-  useLayoutEffect(() => {
-    if (endsAt !== undefined && slot.current) return resources?.motion(slot.current, id, endsAt, heading);
-  }, [resources, id, endsAt, heading]);
-
-  return <i className="subject-icon" aria-hidden="true">
-    <img alt="" src={artwork(id) ?? artwork("unknown")} width={64} height={64} draggable={false}/>
-    <i ref={slot}/>
-  </i>;
+  return subjectIcon(category, slot, !!resources);
 }

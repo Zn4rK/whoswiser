@@ -63,6 +63,22 @@ async function shot(page, name) {
     animations: name === "vote" || name === "join" ? "disabled" : "allow" });
 }
 
+// CSS reserves space even when a background fails to load. Decode the actual
+// sheet and compare its crop across the ballot, vote summary and question.
+async function topicPoster(container) {
+  const still = container.locator("[data-still]");
+  await still.waitFor();
+  return still.evaluate(async node => {
+    const { backgroundImage, backgroundPosition } = getComputedStyle(node);
+    const url = backgroundImage.match(/^url\("([^"]+\.webp)"\)$/)?.[1];
+    if (!url) throw new Error("Missing 3D topic poster");
+    const image = new Image();
+    image.src = url;
+    await image.decode();
+    return { url, position: backgroundPosition };
+  });
+}
+
 async function checkTV(page) {
   const { dw, dh } = await page.locator("#app").evaluate((root) => ({
     dw: root.scrollWidth - root.clientWidth, dh: root.scrollHeight - root.clientHeight,
@@ -291,7 +307,7 @@ async function checkTVReveal(browser) {
   await checkHeading(page);
   await page.emulateMedia({ reducedMotion: "reduce" });
   await icon.locator("canvas").waitFor({ state: "detached" });
-  await icon.locator("img").waitFor();
+  await topicPoster(icon);
   await page.waitForFunction(() => !document.querySelector("#app").classList.contains("sofa-lit"));
   await checkBackdrop(page, false);
   await page.close();
@@ -757,27 +773,27 @@ async function play(browser, client) {
   const vote = async (page, category, count) => {
     await page.getByRole("button", { name: "Rösta på quizet" }).click();
     const option = page.getByRole("button", { name: category, exact: true });
+    const original = await topicPoster(option);
     if (page === mira) {
-      await page.waitForFunction(() => {
-        const rows = [...document.querySelectorAll(".sofa-categories button")];
-        return rows.length && rows.every(row => row.querySelector("canvas[data-still]"));
-      });
+      await option.locator(".subject-icon[data-ready]").waitFor();
+      const positions = await page.locator(".sofa-categories button").evaluateAll(rows =>
+        rows.map(row => getComputedStyle(row.querySelector("[data-still]")).backgroundPosition));
+      assert.equal(new Set(positions).size, positions.length, "Each ballot option has its own resting pose");
       const live = page.locator(".sofa-categories canvas[data-motion]");
       await page.locator(".sofa-categories button").last().scrollIntoViewIfNeeded();
       await option.scrollIntoViewIfNeeded();
       assert.equal(await live.count(), 0, "Opening and scrolling the ballot must leave every model at rest");
-      const still = option.locator("canvas[data-still]");
-      const original = await still.evaluate(canvas => canvas.toDataURL());
+      const still = option.locator("[data-still]");
       await option.click();
       await live.waitFor();
+      assert.equal(await still.isVisible(), false, "The active model hides its resting pose");
       const start = await live.evaluate(canvas => {
         window.ballotCanvas = canvas;
         return canvas.toDataURL();
       });
       await page.waitForFunction(first => window.ballotCanvas.toDataURL() !== first, start, { timeout: 1500 });
       await live.waitFor({ state: "detached" });
-      await still.waitFor();
-      assert.equal(await still.evaluate(canvas => canvas.toDataURL()), original, "Finish on the same resting pose");
+      assert.deepEqual(await topicPoster(option), original, "Finish on the same resting pose");
       await option.click();
       await option.locator("canvas[data-motion]").waitFor();
       assert.equal(await option.getAttribute("aria-pressed"), "false", "Removing a vote also plays its gesture");
@@ -791,7 +807,7 @@ async function play(browser, client) {
       await option.locator("canvas[data-motion]").waitFor();
     } else {
       await option.click();
-      await option.locator("img").waitFor();
+      assert.deepEqual(await topicPoster(option), original, "Reduced motion keeps the same poster");
       assert.equal(await page.locator(".sofa-categories canvas").count(), 0);
     }
     const field = page.getByLabel("Eget antal frågor");
@@ -804,15 +820,16 @@ async function play(browser, client) {
     if (page === mira) await shot(page, "vote");
     await page.getByText("Spara min röst").click();
     await page.getByText("Ändra min röst").waitFor();
+    return original;
   };
   const total = 7;
   await host.move("vote", { categories: ["Musik"], count: total });
-  await vote(mira, "Blandat", 5);
-  await vote(otto, "Musik", total);
+  const mixedPoster = await vote(mira, "Blandat", 5);
+  const musicPoster = await vote(otto, "Musik", total);
   await tv.getByText("7 frågor · 3 har röstat").waitFor();
   await receiver.getByText("7 frågor · 3 har röstat").waitFor();
-  await receiver.locator(".sofa-poll canvas[data-still]").first().waitFor();
-  await mira.locator(".sofa-voted canvas[data-still]").first().waitFor();
+  assert.deepEqual(await topicPoster(receiver.locator(".sofa-poll")), musicPoster);
+  assert.deepEqual(await topicPoster(mira.locator(".sofa-voted")), mixedPoster);
   assert.equal(await receiver.locator(".sofa-poll canvas[data-motion]").count(), 0, "Remote votes do not animate TV lists");
   const qr = receiver.locator(".sofa-invite img");
   const qrPosition = await qr.boundingBox();
@@ -872,7 +889,9 @@ async function play(browser, client) {
     }
     if (index === 0) {
       await Promise.all([receiver, mira].map(page => page.locator(".sofa-heading .subject-icon canvas").waitFor()));
-      await Promise.all([tv, otto].map(page => page.locator(".sofa-heading .subject-icon img").waitFor()));
+      for (const page of [tv, otto]) {
+        assert.deepEqual(await topicPoster(page.locator(".sofa-heading")), musicPoster);
+      }
       await receiver.evaluate(() => { window.topicCanvas = document.querySelector(".sofa-heading canvas"); });
       assert.ok(await mira.evaluate(() => window.ballotCanvas === document.querySelector(".sofa-heading canvas")),
         "Reuse the guest's ballot canvas in the question heading");

@@ -137,10 +137,14 @@ export const base = defineGlobalStyles({
     flex: "none",
     width: "var(--subject-size, 1.875em)",
     height: "var(--subject-size, 1.875em)",
-    objectFit: "contain",
+    position: "relative",
     verticalAlign: "middle",
     pointerEvents: "none"
   },
+  ".subject-icon [data-still], .subject-icon canvas": {
+    position: "absolute", inset: "0", width: "100%", height: "100%", backgroundRepeat: "no-repeat"
+  },
+  ".subject-icon[data-moving] [data-still]": { visibility: "hidden" },
   "@media (prefers-reduced-motion: reduce)": {
     "*, *::before, *::after": {
       transition: "none !important",

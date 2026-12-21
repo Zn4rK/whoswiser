@@ -405,11 +405,6 @@ export const sofa = defineGlobalStyles({
     position: "relative",
     maxWidth: "100%"
   },
-  "i.subject-icon": { position: "relative" },
-  ".subject-icon img, .subject-icon canvas": {
-    position: "absolute", inset: "0", width: "100%", height: "100%",
-  },
-  ".subject-icon[data-live] img, .subject-icon[data-moving] :is(img, canvas[data-still])": { visibility: "hidden" },
   ".sofa-topic .subject-icon": {
     marginRight: space.tight,
     "--subject-size": "1.68em"

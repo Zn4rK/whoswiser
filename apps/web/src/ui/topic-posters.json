@@ -1,0 +1,31 @@
+{
+  "columns": 6,
+  "ids": [
+    "barn-och-unga",
+    "djur",
+    "film",
+    "flaggor-och-huvudstader",
+    "fordon-och-resor",
+    "foretag-och-varumarken",
+    "geografi",
+    "historia",
+    "konst-och-design",
+    "kropp-och-knopp",
+    "kungligheter-och-makthavare",
+    "litteratur",
+    "mat-och-dryck",
+    "mixed",
+    "musik",
+    "mytologi-och-legender",
+    "natur-och-vader",
+    "rymden",
+    "spel",
+    "sport",
+    "sprak-och-ord",
+    "teknik-och-uppfinningar",
+    "tv-serier",
+    "unknown",
+    "vardag-och-traditioner",
+    "vetenskap"
+  ]
+}

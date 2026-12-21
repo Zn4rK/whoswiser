@@ -151,12 +151,13 @@ describe("Soffquiz topic intro", () => {
     expect(topicProgress(opens + duration, opens)).toBe(1);
   });
 
-  it("reserves one inline fallback before a model is available on either screen", () => {
+  it("reserves the 3D resting pose before animation is available on either screen", () => {
     for (const you of [null, "Liv"]) {
       for (const topic of ["Historia", "Romarriket"]) {
         const html = render(duration + TOPIC_INTRO_MS, { you, question: { ...room.question!, topic } });
         expect(html.match(/class="subject-icon"/g)).toHaveLength(1);
-        expect(html).toMatch(/class="subject-icon" aria-hidden="true"><img [^>]+data:image\/svg\+xml/);
+        expect(html).toContain('data-still="historia"');
+        expect(html).toContain("topic-posters.webp");
         expect(html).not.toContain("<canvas");
       }
     }

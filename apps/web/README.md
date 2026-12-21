@@ -77,21 +77,21 @@ and libx264 installed.
 
 ## Category artwork
 
-Category lists, vote summaries and question headers start with an inline SVG
-from the shared [`Categories.xcassets`](../../brand/Categories.xcassets) catalog.
-Each `<id>.imageset/<id>.svg` uses a 64 × 64 viewBox.
-Use the taxonomy ID for new artwork. The extra IDs
-`mixed` and `unknown` cover mixed quizzes and unrecognized labels.
+The home page, vote summaries, lists and question headers use a single
+[WebP sheet](src/ui/topic-posters.webp) of 192 px resting poses. The same
+images stay visible during loading, with reduced motion and without WebGL.
+Run `node scripts/render-topic-posters.mjs` from the repository root after
+editing the [models](../../brand/topics) or shaders. The script runs the web
+renderer in Chrome and saves the sheet and its category IDs together. The
+extra IDs `mixed` and `unknown` cover mixed quizzes and unrecognized labels.
 
-Vite packs [the category meshes](../../brand/topics) into one versioned gzip
-asset. The TV and joined guests load it once in the lobby and reuse it across
-questions and rematches. The landing page waits until someone opens the
-category list. With reduced motion or without WebGL or `DecompressionStream`,
-the inline SVG stays in place.
+Vite packs the meshes into one versioned gzip asset for animation. The TV
+and joined guests load it once in the lobby and reuse it across questions
+and rematches. The landing page waits until someone opens the category list.
+The five preview icons above the list always use the same resting poses.
 
 [Category artwork](src/ui/topic-art.tsx) shares one WebGL canvas and program.
-The browser draws each requested model in its resting pose and caches a small
-copy locally. Opening or scrolling a list keeps the icons still. Tapping a row
+Opening or scrolling a list keeps the icons still. Tapping a row
 plays a short gesture, including when removing a vote. A new tap moves the
 canvas to the latest row and immediately restores the previous resting pose.
 During a question, a gesture runs during the 650 ms intro, then
@@ -104,7 +104,8 @@ images scale in em with the surrounding type and TV layout. The icon tests
 check the bundled artwork and mappings for current and older Swedish names.
 
 Run `node scripts/e2e-topics.mjs [origin] [screenshots]` against the website
-to check the 24 resting poses, taps, keyboard access, WebGL recovery, reduced
+to compare the preview before and after opening the list and check the 24
+resting poses, taps, keyboard access, WebGL recovery, reduced
 motion and layout across six widths. Only opening the subject list loads the
 topic archive on the home page. The examples beside the icons use local copy.
 

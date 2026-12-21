@@ -136,13 +136,13 @@ function CategoryGuide() {
   const [expanded, setExpanded] = useState<CategoryId>();
   const selected = CATEGORIES.find(topic => topic.id === expanded);
   return <section className="topics bound">
+    <div className="topic-samples" aria-hidden="true">
+      {["geografi", "musik", "rymden", "sport", "vetenskap"].map(id =>
+        <div key={id}>{subjectIcon(id)}</div>)}
+    </div>
+    <h2>{format(questionCount)} frågor i {CATEGORIES.length} kategorier</h2>
+    <p>Vilket är ditt bästa ämne?</p>
     <TopicModels active={open}>
-      <div className="topic-samples" aria-hidden="true">
-        {(["geografi", "musik", "rymden", "sport", "vetenskap"] as const).map(id =>
-          <div key={id}><SubjectModel category={id}/></div>)}
-      </div>
-      <h2>{format(questionCount)} frågor i {CATEGORIES.length} kategorier</h2>
-      <p>Vilket är ditt bästa ämne?</p>
       <details onToggle={event => {
         setOpen(event.currentTarget.open);
         if (!event.currentTarget.open) { setPress(undefined); setExpanded(undefined); }

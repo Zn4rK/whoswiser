@@ -193,12 +193,10 @@ before enabling public access.
 
 ### Category art and motion
 
-The [fallback illustrations](screens/native/categories.png) share a 64-unit grid,
-rounded outlines and solid fills. Each category has a single SVG in
-[`brand/Categories.xcassets`](brand/Categories.xcassets). iOS and Vite use the originals.
-Android bundles native vector drawables generated from the same paths.
-The list icons use the same models as the questions. OpenGL ES, Metal and
-WebGL draw each model at rest once and reuse that image on scroll. In Mot alla,
+The list icons use the same models as the questions. OpenGL ES and Metal
+cache each resting pose as it appears. If the GPU is unavailable, iOS uses
+the [fallback illustrations](brand/Categories.xcassets) and Android uses vector
+drawables generated from the same paths. In Mot alla,
 duel selection and the profile, a shared white surface and inset dividers keep
 the rows together. Taps play a short gesture, including repeat taps on the same
 avatar. On mobile, the first question inherits the tap time for its 420 ms
@@ -206,17 +204,19 @@ gesture. No request waits for the animation.
 
 Soffquiz loads a single compressed archive in the lobby and shares one WebGL
 canvas across votes and questions. On the public home page, the archive loads
-only after expanding **Utforska kategorierna**. Reduced motion keeps the cached
-pose on mobile and the inline SVG on the web. Both can fall back to vector
-artwork without a GPU. Run `node scripts/e2e-topics.mjs` against the local
+only after expanding **Utforska kategorierna**. The web, including Cast, uses
+[one sheet of resting poses](apps/web/src/ui/topic-posters.webp) for previews,
+lists and reduced motion. Run `node scripts/e2e-topics.mjs` against the local
 Worker to check all 24 categories and graphics context recovery.
 
 The [model builders](scripts/pins.py) use the category IDs from
 [the taxonomy](questions/taxonomy.json). Rebuild all 28 small models or append
-`--only film` for one model. No image frames are generated.
+`--only film` for one model. Refresh the web posters with Chrome after editing
+any topic model or its shader.
 
 ```sh
 python3 scripts/pins.py brand
+node scripts/render-topic-posters.mjs
 node --test scripts/owl.test.mjs
 ```
 
@@ -446,6 +446,7 @@ The categories live in `packages/shared/src/taxonomy.ts`, a generated copy of `q
 the app never reads `questions/` at runtime. Add a path-only SVG in
 `brand/Categories.xcassets/<id>.imageset/<id>.svg` with its corresponding `Contents.json`
 and update the native name mappings in `CategoryArtwork.swift` and `Topics.kt`.
+Build the [3D model and web poster](#category-art-and-motion) for the new category.
 Run `node scripts/sync-category-drawables.mjs` after artwork changes.
 Use `node scripts/sync-category-drawables.mjs --check` to verify the generated files.
 Names from older banks ("Djur och natur", "Film & TV", …) are mapped to their successors in
