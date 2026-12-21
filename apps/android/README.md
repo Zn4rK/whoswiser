@@ -76,7 +76,7 @@ I facit för **Mot alla** och **Dagens utmaning** står varje fråga i ett eget 
 
 Listor, avatarer och frågerubriker använder samma 3D-modeller för varje kategori, inklusive **Blandat** och en reservsymbol för nya ämnen. I Mot alla, dueller och profilen startar en 420 ms lång rörelse direkt vid valet och fortsätter i frågerubriken. Om svaret dröjer väntar figuren stilla. I omröstningen och samlingen ger även ett nytt tryck på samma ämne eller avatar en ny rörelse. Att rulla i listan, återställa ett val eller återansluta startar ingen rörelse.
 
-En gemensam bakgrundstråd ritar vilopositionerna vid behov i en EGL-pbuffer. Varje modell ger en 144 × 144 px stor bild som delas mellan listor. Cachen rymmer 3 MiB bilder och modellcachen rymmer 5 MiB. Efter två sekunders inaktivitet frigörs EGL-resurserna. Vilande rader saknar egna renderingsytor och bildrutetimers. Den aktiva ikonen använder samma OpenGL ES-kod som ugglan medan rörelsen pågår. Vektorikonerna finns kvar som reserv om enheten saknar stöd.
+Vilande kategorirader använder färdiga bilder av 3D-modellerna. Bara den aktiva ikonen behöver en OpenGL ES-yta medan rörelsen pågår. För de fem andra små figurerna (soffa, handskar, pokal, vänner och kod) ritar en gemensam bakgrundstråd vilopositionerna vid behov i en EGL-pbuffer. Varje figur ger en 144 × 144 px stor bild som delas mellan listor. Bildcachen för de fem figurerna rymmer 512 KiB och modellcachen rymmer 5 MiB. Efter två sekunders inaktivitet frigörs EGL-resurserna.
 
 I 0.6.6 visas kategorins ikon och namn direkt när du väljer i Mot alla eller Duell. Vid Blandat visas tärningen tills servern har valt kategori. Under tiden kan du inte råka starta en andra omgång. Vid ett långsamt svar kan du välja **Tillbaka**. Om servern redan öppnat frågan fortsätter tiden att gå. Om valet misslyckas finns kategorilistan kvar på samma plats.
 
@@ -90,14 +90,9 @@ Vid ett aktivt kategorival i Duell eller Mot alla skickar appen `open: true` och
 
 ### Kategoriikoner
 
-De 24 ämnena, Blandat och reservsymbolen har egna färgillustrationer i `brand/Categories.xcassets`. `Topics.kt` väljer rätt Android-resurs för varje kategori i `questions/taxonomy.json`. Compose visar originalfärgerna med `Image` i listor, röstning och frågor. Ikonerna är dekorativa eftersom namnet står bredvid.
+De 24 ämnena, **Blandat** och reservsymbolen har var sin transparent PNG på 192 × 192 px från 3D-modellens viloposition. Samma bild visas från första bildrutan, medan en rörelse laddas, vid minskad rörelse och om grafikdrivrutinen saknar stöd. Det gäller även avatarer, röstning, frågerubriker och facit.
 
-Uppdatera SVG-originalen i det gemensamma biblioteket. Varje ikon har en rityta på 64 × 64 och består av `path`-element med fyllning och eventuella rundade konturer. Kör följande från repots rot för att generera Androids VectorDrawable-filer i `apps/android/app/src/main/res/drawable/topic_*.xml`. Det andra kommandot kontrollerar att alla filer stämmer utan att skriva till dem.
-
-```sh
-node scripts/sync-category-drawables.mjs
-node scripts/sync-category-drawables.mjs --check
-```
+`Topics.kt` kopplar kategori-id, svenska namn och äldre namn till samma bild och modell. Gradles `prepareBrand` hämtar bilderna från `brand/Categories.xcassets/<id>.imageset/<id>.png` och paketerar dem i `drawable-nodpi` tillsammans med motsvarande modeller i `raw`. Följ [guiden till kategoriikonerna](../../README.md#category-art-and-motion) när du ändrar modellerna. `BrandTest` kontrollerar bilder och kopplingar mot `questions/taxonomy.json`.
 
 ## Spela
 

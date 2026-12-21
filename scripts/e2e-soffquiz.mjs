@@ -633,8 +633,16 @@ async function play(browser, client) {
       observer.observe(button, { attributes: true });
     }, true);
   });
+  const checkPiecePoster = async (page, name) => {
+    const src = await page.locator(".feature-heading > .piece img").evaluate(async image => {
+      await image.decode();
+      return image.currentSrc;
+    });
+    assert.ok(new URL(src).pathname.startsWith("/assets/" + name + "-") && src.endsWith(".webp"), src);
+  };
   await mira.goto("/play");
   await mira.locator(".feature-heading > .piece canvas").waitFor();
+  await checkPiecePoster(mira, "code");
   await mira.goto("/join/abc45");
   const invitation = mira.getByRole("link", { name: "Öppna i appen" });
   assert.equal(await invitation.getAttribute("href"), "whoswiser://join/ABC45");
@@ -770,6 +778,7 @@ async function play(browser, client) {
   }
   await Promise.all(displays.map((page) => page.getByText("3 i soffan").waitFor()));
   await mira.locator(".sofa-welcome .feature-heading > .piece canvas").waitFor();
+  await checkPiecePoster(otto, "friends");
   const vote = async (page, category, count) => {
     await page.getByRole("button", { name: "Rösta på quizet" }).click();
     const option = page.getByRole("button", { name: category, exact: true });

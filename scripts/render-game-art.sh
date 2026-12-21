@@ -1,10 +1,8 @@
 #!/bin/sh
-# Shared app illustrations. Run from anywhere with librsvg and the WebP tools installed.
+# Legacy mode illustrations only. The apps use play-* and the 3D model posters.
 set -eu
 cd "$(dirname "$0")/../brand"
-for icon in duel trophy sofa friends code; do
+for icon in duel trophy sofa; do
   rsvg-convert -w 384 "$icon.svg" -o "$icon.png"
-  case "$icon" in
-    duel|trophy|sofa) cwebp -quiet -lossless "$icon.png" -o "$icon.webp" ;;
-  esac
+  cwebp -quiet -lossless "$icon.png" -o "$icon.webp"
 done

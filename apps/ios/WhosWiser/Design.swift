@@ -287,9 +287,9 @@ enum GameIcon: String, Sendable {
         if let image {
             Group {
                 if size >= 50 {
-                    AnimatedPiece(model: .piece(self), still: image, delay: delay ?? (self == .trophy ? 0.15 : 0.5))
+                    AnimatedPiece(piece: self, still: image, delay: delay ?? (self == .trophy ? 0.15 : 0.5))
                 } else {
-                    RigPoster(model: .piece(self), fallback: image).id(self)
+                    PiecePoster(piece: self, fallback: image).id(self)
                 }
             }
             .frame(width: size, height: size)

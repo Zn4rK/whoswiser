@@ -207,51 +207,45 @@ private final class RigMesh: @unchecked Sendable {
     }
 }
 
-/// A fixed catalogue of 26 topics and five pieces costs about 3 MiB at 160 px.
-/// A second row asking for the same model shares the in-flight job as well.
+/// Only the five game pieces need offscreen rendering. Categories ship with
+/// their own resting poses and never enter this queue.
 @MainActor
-private enum RigPosters {
+private enum PiecePosters {
     private static let queue = DispatchQueue(label: "com.whoswiser.posters", qos: .userInitiated)
-    private static var pending: [RigModel: Task<UIImage?, Never>] = [:]
-    private(set) static var images: [RigModel: UIImage] = [:]
+    private static var pending: [GameIcon: Task<UIImage?, Never>] = [:]
+    private(set) static var images: [GameIcon: UIImage] = [:]
 
-    static func image(for model: RigModel) async -> UIImage? {
-        if let image = images[model] { return image }
-        if let existing = pending[model] { return await existing.value }
+    static func image(for piece: GameIcon) async -> UIImage? {
+        if let image = images[piece] { return image }
+        if let existing = pending[piece] { return await existing.value }
         let task = Task<UIImage?, Never> {
-            guard let mesh = await RigMesh.load(model) else { return nil }
+            guard let mesh = await RigMesh.load(.piece(piece)) else { return nil }
             return await withCheckedContinuation { result in
                 queue.async { result.resume(returning: mesh.restImage()) }
             }
         }
-        pending[model] = task
+        pending[piece] = task
         let image = await task.value
-        images[model] = image
-        pending[model] = nil
+        images[piece] = image
+        pending[piece] = nil
         return image
     }
 }
 
-struct RigPoster: View {
-    let model: RigModel
-    var fallback: UIImage?
+struct PiecePoster: View {
+    let piece: GameIcon
+    let fallback: UIImage
     @State private var loaded: UIImage?
 
     var body: some View {
-        if let image = loaded ?? RigPosters.images[model] {
+        if let image = loaded ?? PiecePosters.images[piece] {
             Image(uiImage: image).renderingMode(.original).resizable().scaledToFit()
         } else {
-            Group {
-                if case .topic(let id) = model {
-                    Image(id).renderingMode(.original).resizable().scaledToFit()
-                } else if let fallback {
-                    Image(uiImage: fallback).resizable().scaledToFit()
+            Image(uiImage: fallback).resizable().scaledToFit()
+                .task(id: piece) {
+                    let image = await PiecePosters.image(for: piece)
+                    if !Task.isCancelled { loaded = image }
                 }
-            }
-            .task(id: model) {
-                let image = await RigPosters.image(for: model)
-                if !Task.isCancelled { loaded = image }
-            }
         }
     }
 }
@@ -278,7 +272,7 @@ private final class RigCanvas: MTKView {
     init(model: RigModel, still: UIImage?) {
         self.model = model
         if case .topic(let id) = model {
-            fallback = UIImageView(image: RigPosters.images[model] ?? UIImage(named: id))
+            fallback = UIImageView(image: UIImage(named: id))
         } else {
             fallback = UIImageView(image: still)
         }
@@ -410,7 +404,7 @@ private struct RigView: UIViewRepresentable {
 }
 
 struct AnimatedPiece: View {
-    let model: RigModel
+    let piece: GameIcon
     let still: UIImage
     let delay: Double
     @Environment(\.scenePhase) private var phase
@@ -418,10 +412,10 @@ struct AnimatedPiece: View {
 
     var body: some View {
         if reduced {
-            RigPoster(model: model, fallback: still).id(model)
+            PiecePoster(piece: piece, fallback: still).id(piece)
         } else {
-            RigView(model: model, still: still, performance: Performance(delay: delay, active: phase == .active))
-                .id(model)
+            RigView(model: .piece(piece), still: still, performance: Performance(delay: delay, active: phase == .active))
+                .id(piece)
                 .allowsHitTesting(false)
         }
     }
@@ -438,31 +432,32 @@ struct CategoryIcon: View {
     @Environment(\.accessibilityReduceMotion) private var reduced
 
     var body: some View {
-        let model = RigModel.topic(CategoryArtwork.name(for: category))
+        let id = CategoryArtwork.name(for: category)
         let tap = press?.title == category ? press : nil
         Group {
-            if reduced || phase != .active {
-                RigPoster(model: model)
-            } else if let progress {
-                let pose = press?.pose(for: category, intro: progress) ?? progress
-                RigView(model: model, still: nil, performance: Performance(pose: pose, active: true))
-            } else if let tap {
-                PressedTopicIcon(tap: tap, model: model).id(tap)
+            if !reduced, phase == .active, let progress {
+                Self.pose(id, at: press?.pose(for: category, intro: progress) ?? progress)
+            } else if !reduced, phase == .active, let tap {
+                PressedTopicIcon(tap: tap, id: id).id(tap)
             } else {
-                RigPoster(model: model)
+                Self.still(id)
             }
         }
-        .id(model)
+        .id(id)
         .frame(width: size, height: size)
         .accessibilityHidden(true)
         .allowsHitTesting(false)
     }
 
-    @ViewBuilder fileprivate static func pose(_ model: RigModel, at progress: Double) -> some View {
+    private static func still(_ id: String) -> some View {
+        Image(id).renderingMode(.original).resizable().interpolation(.high).scaledToFit()
+    }
+
+    @ViewBuilder fileprivate static func pose(_ id: String, at progress: Double) -> some View {
         if progress < 1 {
-            RigView(model: model, still: nil, performance: Performance(pose: progress, active: true))
+            RigView(model: .topic(id), still: nil, performance: Performance(pose: progress, active: true))
         } else {
-            RigPoster(model: model)
+            still(id)
         }
     }
 }
@@ -471,11 +466,11 @@ struct CategoryIcon: View {
 /// sample the original press instant, so neither scrolling nor restoring replays it.
 private struct PressedTopicIcon: View {
     let tap: TopicPress
-    let model: RigModel
+    let id: String
     @State private var frame = 0.0
 
     var body: some View {
-        CategoryIcon.pose(model, at: max(frame, tap.progress()))
+        CategoryIcon.pose(id, at: max(frame, tap.progress()))
             .task {
                 while !Task.isCancelled {
                     frame = tap.progress()

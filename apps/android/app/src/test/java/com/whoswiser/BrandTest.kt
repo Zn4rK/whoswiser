@@ -2,6 +2,7 @@ package com.whoswiser
 
 import androidx.compose.ui.graphics.Color
 import java.io.File
+import java.nio.ByteBuffer
 import kotlinx.serialization.json.*
 import org.junit.Assert.*
 import org.junit.Test
@@ -65,15 +66,42 @@ class BrandTest {
         assertSame(next, OwlSpin.request(next))
     }
 
-    @Test fun allTopicsHaveDistinctIcons() {
+    @Test fun everyTopicUsesItsOwnBundled3dPosterAndMatchingMesh() {
         val categories = Json.parseToJsonElement(File("../../../questions/taxonomy.json").readText())
-            .jsonObject.getValue("categories").jsonArray.map { it.jsonObject.getValue("sv").jsonPrimitive.content }
-        assertEquals(categories.toSet(), bundledTopics.toSet())
-        val icons = (categories + MIXED).map(::topicIcon)
-        assertEquals(icons.size, icons.toSet().size)
-        assertEquals(R.drawable.topic_die, topicIcon(MIXED))
-        assertEquals(R.drawable.topic_sparkle, topicIcon("Framtida ämne"))
-        assertFalse(topicIcon("Framtida ämne") in icons)
+            .jsonObject.getValue("categories").jsonArray.associate {
+                it.jsonObject.getValue("sv").jsonPrimitive.content to it.jsonObject.getValue("id").jsonPrimitive.content
+            }
+        assertEquals(categories.keys, bundledTopics.toSet())
+        val topics = categories + mapOf(MIXED to "mixed", "Framtida ämne" to "unknown")
+        for ((name, id) in topics) {
+            val resource = "topic_" + id.replace('-', '_')
+            val still = R.drawable::class.java.getField(resource).getInt(null)
+            val model = R.raw::class.java.getField(resource + "_bin").getInt(null)
+            for (key in listOf(name, id)) {
+                assertEquals(key, still, topicIcon(key))
+                assertEquals(key, model, topicModel(key))
+            }
+            val poster = File("build/generated/brand/drawable-nodpi/$resource.png")
+            val original = File("../../../brand/Categories.xcassets/$id.imageset/$id.png")
+            val bytes = poster.readBytes()
+            assertArrayEquals(name, original.readBytes(), bytes)
+            // PNG IHDR stores width, height and colour type in network byte order.
+            val header = ByteBuffer.wrap(bytes)
+            assertEquals(name, 192, header.getInt(16))
+            assertEquals(name, 192, header.getInt(20))
+            assertEquals(name, 6, header.get(25).toInt()) // RGBA
+        }
+        assertFalse(File("src/main/res").walkTopDown().any { it.name.startsWith("topic_") && it.extension == "xml" })
+    }
+
+    @Test fun oldNamesUseTheSame3dArtAsCurrentCategories() {
+        val aliases = mapOf("Djur och natur" to "Djur", "Språk" to "Språk och ord",
+            "Konst och kultur" to "Konst och design", "Film och tv" to "Film", "Film & TV" to "Film",
+            "Sport och spel" to "Sport", "Samhälle" to "Vardag och traditioner")
+        for ((old, current) in aliases) {
+            assertEquals(old, topicIcon(current), topicIcon(old))
+            assertEquals(old, topicModel(current), topicModel(old))
+        }
     }
 
     @Test fun activeTopicRigsIncludeEverySubjectAndTheMixedAndUnknownFallbacks() {
@@ -85,9 +113,6 @@ class BrandTest {
         assertEquals(ids.size, ids.toSet().size)
         assertEquals(R.raw.topic_mixed_bin, topicModel(MIXED))
         assertEquals(R.raw.topic_unknown_bin, topicModel("Framtida ämne"))
-        assertEquals(topicModel("Djur"), topicModel("Djur och natur"))
-        assertEquals(topicModel("Film"), topicModel("Film & TV"))
-        assertEquals(topicModel("Språk och ord"), topicModel("Språk"))
         val rigs = categories.values.map { "topics/$it" } + listOf("friends", "code")
         for (name in rigs) {
             val mesh = RigMesh(File("../../../brand/$name.bin").readBytes())
@@ -104,10 +129,8 @@ class BrandTest {
         }
     }
 
-    @Test fun allListModelsFitInTheSharedRestPoseCache() {
-        // Categories plus mixed, unknown, friends, code and the three game modes.
-        val total = bundledTopics.size + 7
-        assertTrue(total * RigIcons.SIDE * RigIcons.SIDE * 4 <= RigIcons.BUDGET)
+    @Test fun allFiveGamePiecesFitInTheSharedRestPoseCache() {
+        assertTrue(5 * RigIcons.SIDE * RigIcons.SIDE * 4 <= RigIcons.BUDGET)
     }
 
     @Test fun paperFollowsTheTaxonomyEvenWhenThePickerIsAlphabetical() {

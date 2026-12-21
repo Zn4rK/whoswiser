@@ -11,36 +11,37 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 
 // The same bundled names drive instant category selection and the shared illustrations.
-private data class Artwork(@DrawableRes val still: Int, @RawRes val model: Int)
-private val mixed = Artwork(R.drawable.topic_die, R.raw.topic_mixed_bin)
-private val unknown = Artwork(R.drawable.topic_sparkle, R.raw.topic_unknown_bin)
+private data class Artwork(val id: String, @DrawableRes val still: Int, @RawRes val model: Int)
+private val mixed = Artwork("mixed", R.drawable.topic_mixed, R.raw.topic_mixed_bin)
+private val unknown = Artwork("unknown", R.drawable.topic_unknown, R.raw.topic_unknown_bin)
 private val topics = mapOf(
-    "Geografi" to Artwork(R.drawable.topic_geografi, R.raw.topic_geografi_bin),
-    "Flaggor och huvudstäder" to Artwork(R.drawable.topic_flaggor_och_huvudstader, R.raw.topic_flaggor_och_huvudstader_bin),
-    "Historia" to Artwork(R.drawable.topic_historia, R.raw.topic_historia_bin),
-    "Kungligheter och makthavare" to Artwork(R.drawable.topic_kungligheter_och_makthavare, R.raw.topic_kungligheter_och_makthavare_bin),
-    "Vetenskap" to Artwork(R.drawable.topic_vetenskap, R.raw.topic_vetenskap_bin),
-    "Rymden" to Artwork(R.drawable.topic_rymden, R.raw.topic_rymden_bin),
-    "Teknik och uppfinningar" to Artwork(R.drawable.topic_teknik_och_uppfinningar, R.raw.topic_teknik_och_uppfinningar_bin),
-    "Kropp och knopp" to Artwork(R.drawable.topic_kropp_och_knopp, R.raw.topic_kropp_och_knopp_bin),
-    "Djur" to Artwork(R.drawable.topic_djur, R.raw.topic_djur_bin),
-    "Natur och väder" to Artwork(R.drawable.topic_natur_och_vader, R.raw.topic_natur_och_vader_bin),
-    "Språk och ord" to Artwork(R.drawable.topic_sprak_och_ord, R.raw.topic_sprak_och_ord_bin),
-    "Litteratur" to Artwork(R.drawable.topic_litteratur, R.raw.topic_litteratur_bin),
-    "Barn och unga" to Artwork(R.drawable.topic_barn_och_unga, R.raw.topic_barn_och_unga_bin),
-    "Konst och design" to Artwork(R.drawable.topic_konst_och_design, R.raw.topic_konst_och_design_bin),
-    "Mytologi och legender" to Artwork(R.drawable.topic_mytologi_och_legender, R.raw.topic_mytologi_och_legender_bin),
-    "Musik" to Artwork(R.drawable.topic_musik, R.raw.topic_musik_bin),
-    "Film" to Artwork(R.drawable.topic_film, R.raw.topic_film_bin),
-    "Tv-serier" to Artwork(R.drawable.topic_tv_serier, R.raw.topic_tv_serier_bin),
-    "Sport" to Artwork(R.drawable.topic_sport, R.raw.topic_sport_bin),
-    "Spel" to Artwork(R.drawable.topic_spel, R.raw.topic_spel_bin),
-    "Mat och dryck" to Artwork(R.drawable.topic_mat_och_dryck, R.raw.topic_mat_och_dryck_bin),
-    "Företag och varumärken" to Artwork(R.drawable.topic_foretag_och_varumarken, R.raw.topic_foretag_och_varumarken_bin),
-    "Vardag och traditioner" to Artwork(R.drawable.topic_vardag_och_traditioner, R.raw.topic_vardag_och_traditioner_bin),
-    "Fordon och resor" to Artwork(R.drawable.topic_fordon_och_resor, R.raw.topic_fordon_och_resor_bin),
+    "Geografi" to Artwork("geografi", R.drawable.topic_geografi, R.raw.topic_geografi_bin),
+    "Flaggor och huvudstäder" to Artwork("flaggor-och-huvudstader", R.drawable.topic_flaggor_och_huvudstader, R.raw.topic_flaggor_och_huvudstader_bin),
+    "Historia" to Artwork("historia", R.drawable.topic_historia, R.raw.topic_historia_bin),
+    "Kungligheter och makthavare" to Artwork("kungligheter-och-makthavare", R.drawable.topic_kungligheter_och_makthavare, R.raw.topic_kungligheter_och_makthavare_bin),
+    "Vetenskap" to Artwork("vetenskap", R.drawable.topic_vetenskap, R.raw.topic_vetenskap_bin),
+    "Rymden" to Artwork("rymden", R.drawable.topic_rymden, R.raw.topic_rymden_bin),
+    "Teknik och uppfinningar" to Artwork("teknik-och-uppfinningar", R.drawable.topic_teknik_och_uppfinningar, R.raw.topic_teknik_och_uppfinningar_bin),
+    "Kropp och knopp" to Artwork("kropp-och-knopp", R.drawable.topic_kropp_och_knopp, R.raw.topic_kropp_och_knopp_bin),
+    "Djur" to Artwork("djur", R.drawable.topic_djur, R.raw.topic_djur_bin),
+    "Natur och väder" to Artwork("natur-och-vader", R.drawable.topic_natur_och_vader, R.raw.topic_natur_och_vader_bin),
+    "Språk och ord" to Artwork("sprak-och-ord", R.drawable.topic_sprak_och_ord, R.raw.topic_sprak_och_ord_bin),
+    "Litteratur" to Artwork("litteratur", R.drawable.topic_litteratur, R.raw.topic_litteratur_bin),
+    "Barn och unga" to Artwork("barn-och-unga", R.drawable.topic_barn_och_unga, R.raw.topic_barn_och_unga_bin),
+    "Konst och design" to Artwork("konst-och-design", R.drawable.topic_konst_och_design, R.raw.topic_konst_och_design_bin),
+    "Mytologi och legender" to Artwork("mytologi-och-legender", R.drawable.topic_mytologi_och_legender, R.raw.topic_mytologi_och_legender_bin),
+    "Musik" to Artwork("musik", R.drawable.topic_musik, R.raw.topic_musik_bin),
+    "Film" to Artwork("film", R.drawable.topic_film, R.raw.topic_film_bin),
+    "Tv-serier" to Artwork("tv-serier", R.drawable.topic_tv_serier, R.raw.topic_tv_serier_bin),
+    "Sport" to Artwork("sport", R.drawable.topic_sport, R.raw.topic_sport_bin),
+    "Spel" to Artwork("spel", R.drawable.topic_spel, R.raw.topic_spel_bin),
+    "Mat och dryck" to Artwork("mat-och-dryck", R.drawable.topic_mat_och_dryck, R.raw.topic_mat_och_dryck_bin),
+    "Företag och varumärken" to Artwork("foretag-och-varumarken", R.drawable.topic_foretag_och_varumarken, R.raw.topic_foretag_och_varumarken_bin),
+    "Vardag och traditioner" to Artwork("vardag-och-traditioner", R.drawable.topic_vardag_och_traditioner, R.raw.topic_vardag_och_traditioner_bin),
+    "Fordon och resor" to Artwork("fordon-och-resor", R.drawable.topic_fordon_och_resor, R.raw.topic_fordon_och_resor_bin),
 )
 
+private val topicsById = topics.values.associateBy { it.id }
 internal val bundledTopics = topics.keys.sortedWith(java.text.Collator.getInstance(swedish))
 
 // Keep the taxonomy order, independent of the localized A–Z order of the picker.
@@ -51,7 +52,7 @@ internal fun topicPaper(category: String): Color {
 }
 
 private fun artwork(category: String): Artwork {
-    if (category == MIXED) return mixed
+    if (category == MIXED || category == mixed.id) return mixed
     val current = when (category) {
         "Djur och natur" -> "Djur"
         "Språk" -> "Språk och ord"
@@ -61,7 +62,7 @@ private fun artwork(category: String): Artwork {
         "Samhälle" -> "Vardag och traditioner"
         else -> category
     }
-    return topics[current] ?: unknown
+    return topics[current] ?: topicsById[current] ?: unknown
 }
 
 @DrawableRes
@@ -72,7 +73,8 @@ internal fun topicModel(category: String) = artwork(category).model
 
 @Composable
 internal fun TopicIcon(category: String, size: Int = 36, progress: (() -> Float)? = null) {
-    RigIcon(topicIcon(category), topicModel(category), Modifier.size(size.dp), progress)
+    val icon = artwork(category)
+    RigIcon(icon.still, icon.model, Modifier.size(size.dp), progress)
 }
 
 @Composable

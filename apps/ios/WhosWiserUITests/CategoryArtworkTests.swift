@@ -56,11 +56,16 @@ final class CategoryArtworkTests: XCTestCase {
             XCTAssertEqual(CategoryArtwork.paperIndex(for: topic.sv), index % 4)
             XCTAssertEqual(CategoryArtwork.paperIndex(for: topic.id), index % 4)
         }
+        var posters = Set<Data>()
         for id in catalog.categories.map(\.id) + ["mixed", "unknown"] {
             let artwork = try XCTUnwrap(UIImage(named: id, in: bundle, compatibleWith: nil), id)
-            XCTAssertEqual(artwork.size.width, artwork.size.height, id)
-            XCTAssertGreaterThan(artwork.size.width, 0, id)
+            let image = try XCTUnwrap(artwork.cgImage, id)
+            XCTAssertEqual(image.width, 192, id)
+            XCTAssertEqual(image.height, 192, id)
+            XCTAssertTrue([CGImageAlphaInfo.premultipliedFirst, .premultipliedLast, .first, .last].contains(image.alphaInfo), id)
             XCTAssertNotEqual(artwork.renderingMode, .alwaysTemplate, id)
+            let pixels = try XCTUnwrap(artwork.pngData(), id)
+            XCTAssertTrue(posters.insert(pixels).inserted, "Duplicate category poster for " + id)
         }
     }
 
@@ -82,7 +87,7 @@ final class CategoryArtworkTests: XCTestCase {
             let matrices = (32 + 48 * header[1] + 2 * header[4] + 3) & ~3
             let poseSize = header[5] * 64
             guard data.count == matrices + 36 * poseSize else { return XCTFail("Invalid pose data for " + name) }
-            // The offscreen list image and live animation hand off at the same pose.
+            // The bundled poster and live animation hand off at the same pose.
             XCTAssertEqual(data[matrices..<(matrices + poseSize)], data.suffix(poseSize), name)
         }
         try check("friends")

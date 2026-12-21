@@ -252,12 +252,12 @@ internal class RigSurface(context: Context, private val model: Int, private val 
     }
 }
 
-/** Render each model's rest pose once for all list rows, including reduced motion.
+/** Render the five game pieces' rest poses once, including reduced motion.
  * The worker owns a single pbuffer and shader. After a burst of cache misses it
  * releases the GL context and then the thread, keeping only the small bitmaps. */
 internal object RigIcons {
     const val SIDE = 144
-    const val BUDGET = 3 * 1024 * 1024
+    const val BUDGET = 512 * 1024
     private val cache = object : LruCache<Int, Bitmap>(BUDGET) {
         override fun sizeOf(key: Int, value: Bitmap) = value.allocationByteCount
     }

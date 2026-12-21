@@ -51,17 +51,16 @@ reset both counters and keep the room.
 The clients share the [wordmark](brand/wordmark.svg), [owl](brand/owl.blend) and
 [game pieces](scripts/modes.py), including the smaller [subject models](scripts/pins.py). Vite uses the vector wordmark directly. After
 editing it, refresh the native image with `rsvg-convert -w 1850 brand/wordmark.svg -o brand/wordmark.png`.
-For the static friends and code illustrations, edit `brand/friends.svg` and `brand/code.svg`,
-then run `sh scripts/render-game-art.sh`.
+The friends and code illustrations share the [category poster generator](#category-art-and-motion).
 
 Android uses OpenGL ES, iOS uses Metal and browsers use WebGL. Each client
 interpolates joint transforms from the same 32 meshes on the device.
 
-Both apps prefer 4× MSAA for animated models and cached icons, then try 2×.
+Both apps prefer 4× MSAA for animated models and cached game pieces, then try 2×.
 Metal resolves to transparent BGRA. Android selects a compatible EGL format
 for each surface. Without MSAA it can double both dimensions on views up to
-640 pixels per side. The compositor downsamples live models and the icon cache
-still stores 144 px images. Both platforms can fall back to native resolution.
+640 pixels per side. The compositor downsamples live models. Android caches small
+game pieces at 144 px. Both platforms can fall back to native resolution.
 WebGL requests antialiasing and sizes the owl and props in physical pixels,
 capped at 1024 px for the owl and 384 px for props. Resizing preserves the pose.
 
@@ -193,10 +192,11 @@ before enabling public access.
 
 ### Category art and motion
 
-The list icons use the same models as the questions. OpenGL ES and Metal
-cache each resting pose as it appears. If the GPU is unavailable, iOS uses
-the [fallback illustrations](brand/Categories.xcassets) and Android uses vector
-drawables generated from the same paths. In Mot alla,
+The list icons use the same models as the questions. Android and iOS share
+[192 px resting poses](brand/Categories.xcassets) for all 24 categories, mixed
+and unknown. These appear immediately in lists, on avatars, during startup
+and with reduced motion. A live surface is needed only during a gesture.
+In Mot alla,
 duel selection and the profile, a shared white surface and inset dividers keep
 the rows together. Taps play a short gesture, including repeat taps on the same
 avatar. On mobile, the first question inherits the tap time for its 420 ms
@@ -211,8 +211,8 @@ Worker to check all 24 categories and graphics context recovery.
 
 The [model builders](scripts/pins.py) use the category IDs from
 [the taxonomy](questions/taxonomy.json). Rebuild all 28 small models or append
-`--only film` for one model. Refresh the web posters with Chrome after editing
-any topic model or its shader.
+`--only film` for one model. Refresh the native PNGs and web images with Chrome
+after editing the models or their shader. The same render produces both.
 
 ```sh
 python3 scripts/pins.py brand
@@ -443,12 +443,11 @@ The script ships only what the app reads: `id`, `category`, `topic`, `question`,
 answered). `evidence`, `answer_aliases`, tags and the rest of the editorial data never reach a bundle.
 
 The categories live in `packages/shared/src/taxonomy.ts`, a generated copy of `questions/taxonomy.json`;
-the app never reads `questions/` at runtime. Add a path-only SVG in
-`brand/Categories.xcassets/<id>.imageset/<id>.svg` with its corresponding `Contents.json`
-and update the native name mappings in `CategoryArtwork.swift` and `Topics.kt`.
-Build the [3D model and web poster](#category-art-and-motion) for the new category.
-Run `node scripts/sync-category-drawables.mjs` after artwork changes.
-Use `node scripts/sync-category-drawables.mjs --check` to verify the generated files.
+the app never reads `questions/` at runtime. Add a model in `scripts/pins.py`,
+update the native name mappings in `CategoryArtwork.swift` and `Topics.kt`,
+then [build the model and generate the posters](#category-art-and-motion).
+Xcode reads the generated image sets directly. Gradle copies the PNGs to
+`drawable-nodpi` and uses underscores for dashes in resource names.
 Names from older banks ("Djur och natur", "Film & TV", …) are mapped to their successors in
 `packages/shared/src/categories.ts`.
 

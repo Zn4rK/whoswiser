@@ -28,6 +28,11 @@ val prepareBrand = tasks.register<Sync>("prepareBrand") {
         rename { "topic_" + it.removeSuffix(".bin").replace("-", "_") + "_bin" }
         into("raw")
     }
+    from(rootProject.file("../../brand/Categories.xcassets")) {
+        include("*.imageset/*.png")
+        includeEmptyDirs = false
+        eachFile { path = "drawable-nodpi/topic_" + name.replace("-", "_") }
+    }
     from(rootProject.file("../../brand/familjen_grotesk.ttf")) { into("font") }
     from(rootProject.file("../../brand/familjen_ofl.txt")) { into("raw") }
     from(rootProject.file("../../brand/google_sans.ttf")) { into("font") }
@@ -43,8 +48,8 @@ android {
         applicationId = "com.whoswiser"
         minSdk = 26
         targetSdk = 35
-        versionCode = 35
-        versionName = "0.8.8"
+        versionCode = 36
+        versionName = "0.8.9"
         buildConfigField("String", "ORIGIN", "\"$origin\"")
         buildConfigField("String", "CAST_ID", "\"$castId\"")
     }

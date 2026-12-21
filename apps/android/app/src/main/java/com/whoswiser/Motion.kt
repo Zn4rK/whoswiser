@@ -139,10 +139,9 @@ private fun RigPoster(still: Int, bitmap: ImageBitmap?, modifier: Modifier) {
     else Image(bitmap, null, modifier)
 }
 
-/** A list row is just an image. Only the pressed icon owns a surface, and only
- * until it reaches the same resting pose that the offscreen renderer cached. */
+/** Only the five non-category game pieces need an offscreen render. */
 @Composable
-internal fun RigIcon(
+internal fun PieceIcon(
     still: Int, model: Int, modifier: Modifier, progress: (() -> Float)? = null,
 ) = key(model) {
     val resources = LocalContext.current.applicationContext.resources
@@ -150,6 +149,15 @@ internal fun RigIcon(
     if (bitmap == null) LaunchedEffect(model) {
         bitmap = RigIcons.load(resources, model)?.asImageBitmap()
     }
+    RigIcon(still, model, modifier, progress, bitmap)
+}
+
+/** Topics use their bundled 3D pose from the first frame. Only the pressed row
+ * or active question needs a surface, and only for the duration of the motion. */
+@Composable
+internal fun RigIcon(
+    still: Int, model: Int, modifier: Modifier, progress: (() -> Float)?, bitmap: ImageBitmap? = null,
+) {
     val moving = progress != null && ValueAnimator.areAnimatorsEnabled() &&
         remember(progress) { derivedStateOf { progress() < 1f } }.value
     if (moving) RigArt(still, model, RigAnimation(), modifier, progress, bitmap)

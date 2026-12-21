@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
+import { PNG } from "pngjs";
 
 // All clients share the same little-endian resource, including two optional
 // triangle ranges for the owl's wearables. Check the shipped models.
@@ -8,6 +9,24 @@ const taxonomy = JSON.parse(readFileSync(new URL("../questions/taxonomy.json", i
 const models = { owl: 16, trophy: 7, duel: 5, sofa: 2, friends: 3, code: 2 };
 const gestures = ["wave", "spin", "peek", "sleep", "cheer", "shy", "worry"];
 for (const id of [...taxonomy.categories.map(c => c.id), "mixed", "unknown"]) models[`topics/${id}`] = null;
+
+test("the native catalog contains just the current full-color category poses", () => {
+  const dir = new URL("../brand/Categories.xcassets/", import.meta.url);
+  const ids = [...taxonomy.categories.map(c => c.id), "mixed", "unknown"].sort();
+  assert.deepEqual(readdirSync(dir).filter(name => name.endsWith(".imageset")).sort(),
+    ids.map(id => id + ".imageset"));
+  for (const id of ids) {
+    const set = new URL(id + ".imageset/", dir);
+    const filename = id + ".png";
+    assert.deepEqual(readdirSync(set).filter(file => !file.startsWith(".")).sort(), ["Contents.json", filename], id);
+    const { images } = JSON.parse(readFileSync(new URL("Contents.json", set), "utf8"));
+    assert.deepEqual(images, [{ filename, idiom: "universal" }], id);
+    const { width, height, data } = PNG.sync.read(readFileSync(new URL(filename, set)));
+    assert.deepEqual([width, height], [192, 192], id);
+    const alpha = data.filter((_, i) => i % 4 === 3);
+    assert.ok(alpha.includes(0) && alpha.includes(255) && alpha.some(a => a > 0 && a < 255), id);
+  }
+});
 
 for (const [model, joints] of Object.entries(models)) {
   const data = readFileSync(new URL(`../brand/${model}.bin`, import.meta.url));

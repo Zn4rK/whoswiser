@@ -1,14 +1,12 @@
-// Android uses the same path-only category and mode artwork as iOS and the web.
+// Only the backdrop scenes use SVG. Gradle copies the category posters directly.
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { parseArgs } from "node:util";
 
 const { values: { check } } = parseArgs({ options: { check: { type: "boolean" } } });
 const root = new URL("../", import.meta.url);
-const { categories } = JSON.parse(readFileSync(new URL("questions/taxonomy.json", root), "utf8"));
-const aliases = { mixed: "die", unknown: "sparkle" };
 
-function vector(id, group = "") {
-  const svg = readFileSync(new URL(`brand/Categories.xcassets/${group}${id}.imageset/${id}.svg`, root), "utf8");
+function vector(id) {
+  const svg = readFileSync(new URL(`brand/Categories.xcassets/Scenes/${id}.imageset/${id}.svg`, root), "utf8");
   const body = svg.match(/<svg\b[^>]*\bviewBox="0 0 64 64"[^>]*>([\s\S]*)<\/svg>/)?.[1];
   const paths = [];
   const rest = body?.replace(/<path\s+([^>]+?)\s*\/>/g, (_, attributes) => {
@@ -39,11 +37,7 @@ ${paths.join("\n")}
 }
 
 // Validate the entire source set before replacing any existing drawables.
-const ids = [...categories.map(({ id }) => id), ...Object.keys(aliases)];
-const assets = ids.map(id => [`topic_${aliases[id] ?? id.replaceAll("-", "_")}.xml`, vector(id)]);
-for (const mode of ["sofa", "duel", "trophy"]) {
-  assets.push([`scene_${mode}.xml`, vector(`scene-${mode}`, "Scenes/")]);
-}
+const assets = ["sofa", "duel", "trophy"].map(mode => [`scene_${mode}.xml`, vector(`scene-${mode}`)]);
 for (const [file, xml] of assets) {
   const target = new URL(`apps/android/app/src/main/res/drawable/${file}`, root);
   if (existsSync(target) && readFileSync(target, "utf8") === xml) continue;

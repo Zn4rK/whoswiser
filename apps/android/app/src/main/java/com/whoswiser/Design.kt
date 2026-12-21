@@ -117,7 +117,7 @@ internal fun GameArt(
     when {
         model == null -> Image(painterResource(art), null, bounds)
         size < 50 || press != null || !ValueAnimator.areAnimatorsEnabled() ->
-            RigIcon(art, model, bounds, press?.progress())
+            PieceIcon(art, model, bounds, press?.progress())
         else -> RigArt(art, model, RigAnimation(pieceDelayMs = delayMs), bounds)
     }
 }
