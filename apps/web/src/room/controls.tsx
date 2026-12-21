@@ -1,6 +1,7 @@
 import { useState } from "react";
 import type { RoomView, RoomVote } from "@whoswiser/shared";
 import { Ballot } from "./ballot";
+import { arrow } from "../ui/playroom";
 import { Dialog } from "./management";
 
 type GuestControlsProps = {
@@ -17,7 +18,7 @@ export function GuestControls({ view, leave, vote, voting }: GuestControlsProps)
   const ballot = view.phase === "lobby" && view.voting;
   return <footer>
     {ballot && <button className="sofa-cta" disabled={voting} aria-live="polite" onClick={() => setDialog("ballot")}>
-      {voting ? "Sparar röst …" : ballot.mine ? "Ändra min röst" : "Rösta på quizet"}
+      {voting ? "Sparar röst …" : ballot.mine ? "Ändra min röst" : "Rösta på quizet"}{!voting && arrow}
     </button>}
     {view.phase === "finished" && <p>Stanna kvar så är du med när värden startar nästa omgång.</p>}
     <button className="sofa-link" onClick={() => setDialog("leave")}>Lämna quizet</button>

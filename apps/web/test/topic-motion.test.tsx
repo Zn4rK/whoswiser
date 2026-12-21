@@ -20,16 +20,19 @@ const room: RoomView = {
 
 describe("Soffquiz scores", () => {
   function results(scores: number[], you: string | null) {
-    return renderToStaticMarkup(<Board room={{ ...room, phase: "finished", question: null,
+    return renderToStaticMarkup(<Board tv={you === null} room={{ ...room, phase: "finished", question: null,
       players: scores.map((score, i) => ({ name: "Player" + i, score })), you }} />);
   }
 
   it("uses competition ranks for ties and marks the player's row outside the top five", () => {
     const html = results([8, 8, 7, 6, 6, 5, 4], "Player6");
     expect(html).toContain("Delad seger!");
-    expect(html.match(/data-place="\d+"/g)).toEqual([1, 1, 3, 4, 4, 7].map(n => 'data-place="' + n + '"'));
+    expect(html.match(/data-place="\d+"/g)).toEqual([1, 1, 3, 4, 4, 6, 7].map(n => 'data-place="' + n + '"'));
     expect(html).toContain("Player6</span><small>Du</small>");
-    expect(html).not.toContain("Player5");
+    expect(html).toContain("Player5");
+    const tv = results([8, 8, 7, 6, 6, 5, 4], null);
+    expect(tv).toContain('data-extra="2"');
+    expect(tv.match(/data-place=/g)).toHaveLength(5);
   });
 
   it("keeps the TV public and handles empty rooms", () => {
@@ -39,7 +42,7 @@ describe("Soffquiz scores", () => {
   });
 
   it("announces real awards, ties and the personal score beyond the podium", () => {
-    const html = renderToStaticMarkup(<Board room={{ ...room, phase: "finished", question: null,
+    const html = renderToStaticMarkup(<Board tv={false} room={{ ...room, phase: "finished", question: null,
       players: ["Kim", "Mira", "Noel", "Liv"].map((name, score) => ({ name, score: 4 - score })),
       awards: [
         { kind: "fastest", value: 1430, names: ["Kim", "Noel"] },
@@ -209,9 +212,19 @@ describe("Soffquiz topic intro", () => {
     const tag = 'style="background-color:var(--colors-mint)" data-self="false"><span class="score-name">Alex';
     expect(live).toContain(tag);
     expect(after).toContain(tag);
-    expect(after).not.toContain('class="score-name">Liv');
+    expect(after).toContain('class="score-name">Liv');
     expect(render(0, { phase: "reveal", players, correctChoice: 1 })).toContain('class="score-name">Liv (du)');
     expect(render(4000, { players })).not.toContain('class="score-name"');
+  });
+
+  it("adds a confirmed point only until the shared scores include it", () => {
+    const before = { players: [{ name: "Liv", score: 2 }] };
+    const locked = { ...before, choice: 2, yourAnswerCorrect: true };
+    const reveal = { ...locked, phase: "reveal" as const, correctChoice: 2, players: [{ name: "Liv", score: 3, choice: 2 }] };
+    expect(render(4000, before, 2)).toContain("<b>2 p</b>");
+    expect(render(4000, locked)).toContain("<b>3 p</b>");
+    expect(render(0, reveal)).toContain("<b>3 p</b>");
+    expect(render(0, { ...reveal, you: null })).not.toContain('class="sofa-me"');
   });
 
   it("keeps a factual note without metadata and drops empty fact boxes", () => {
@@ -259,6 +272,9 @@ describe("Soffquiz topic intro", () => {
     const tv = render(0, { ...reveal, you: null, choice: 2 });
     expect(tv).not.toMatch(/Din svarstid|sofa-answer-note/);
     expect(tv.match(/Förklaringen/g)).toHaveLength(1);
+    for (const html of [tv, missed]) {
+      expect(html.match(/data-still="teknik-och-uppfinningar"/g)).toHaveLength(1);
+    }
     expect(tv.indexOf(details.explanation)).toBeGreaterThan(tv.indexOf('class="sofa-summary"'));
   });
 
@@ -313,6 +329,8 @@ describe("Soffquiz topic intro", () => {
     const tv = render(0, { phase: "reveal", players, correctChoice: 1, you: null });
     expect(tv).not.toContain(" (du)");
     expect(tv).toContain("Inget svar");
+    expect(tv).not.toContain('class="sofa-player-window"');
+    expect(page).toContain('class="sofa-player-window"');
   });
 
   it("only labels a repeated category once, keeping the icon and the spoken title", () => {

@@ -128,6 +128,11 @@ test guests. See [the full guide](../../README.md) for native hosting and deploy
   actions against the next snapshot. After five seconds away or a network change,
   the browser reconnects and restores the same seat. For shorter absences it checks
   the existing connection once. Healthy idle connections have no periodic polling.
+- The guest ballot in `src/room/ballot.tsx` keeps **Blandat** first, followed by
+  topics in Swedish alphabetical order. Only the options scroll. The header and
+  save action stay within the visual viewport when the keyboard opens.
+- The guest score includes a confirmed point while a question is open. At reveal,
+  the room score already includes it. Only the host and TV get live answer counts.
 - The private `yourElapsedMs` field comes from the room snapshot and survives
   reconnects. Show it in seconds with one decimal place. A pending or missed
   answer has no time. A guest who missed the question sees the explanation
@@ -135,6 +140,8 @@ test guests. See [the full guide](../../README.md) for native hosting and deploy
 - After a question closes, each player gets a name tag under the answer they picked.
   The phone wraps full names and highlights the current player. The TV displays one
   row per answer and cycles the rows locally every 2.6 seconds if they overflow.
+  The lobby and live scores use the same paging, leaving the QR code stationary.
+  When someone times out, the TV uses the score row for **Inget svar**.
 - `src/room/cast.ts` loads Google's receiver SDK only on `/cast`. Android and iOS are
   the senders. A browser can display a room using `/tv`.
 - `node scripts/e2e-soffquiz.mjs` uses installed Chrome to test two guests, a TV

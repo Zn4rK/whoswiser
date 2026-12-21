@@ -239,6 +239,9 @@ async function checkTVReveal(browser) {
   await page.waitForFunction(() => document.querySelector(".sofa-pick-list").style.transform.includes("translateY"), null, { timeout: 5000 });
   assert.deepEqual(await boxes(), stable, "Showing more votes must not shift the question and answers");
   assert.deepEqual(await track.locator(".sofa-pick").allTextContents(), names);
+  const scoreTrack = page.locator(".sofa-player-window .sofa-guests");
+  assert.deepEqual(await scoreTrack.locator(".score-name").allTextContents(), names);
+  await page.waitForFunction(() => document.querySelector(".sofa-guests").style.transform.includes("translateY"));
   await shot(page, "crowd-tv-next");
 
   const phone = await browser.newPage({ baseURL: base, viewport: { width: 320, height: 640 }, reducedMotion: "reduce" });
@@ -310,6 +313,34 @@ async function checkTVReveal(browser) {
   await topicPoster(icon);
   await page.waitForFunction(() => !document.querySelector("#app").classList.contains("sofa-lit"));
   await checkBackdrop(page, false);
+
+  // The TV advances whole rows without hiding later arrivals or moving the QR.
+  const lobby = { ...room, phase: "lobby", index: -1, game: 2, question: null, players: [] };
+  socket.send(JSON.stringify(lobby));
+  const qr = page.locator(".sofa-invite img");
+  await qr.evaluate(img => img.decode());
+  const anchor = await qr.boundingBox();
+  const players = names.concat("Hanna", "Maja", "Noel").map(name => ({ name, score: 0 }));
+  socket.send(JSON.stringify({ ...lobby, players }));
+  const roster = page.locator(".sofa-roster .sofa-guests");
+  await roster.locator("span").nth(9).waitFor();
+  assert.deepEqual(await roster.locator("span").allTextContents(), players.map(p => p.name));
+  await page.waitForFunction(() => document.querySelector(".sofa-guests").style.transform.includes("translateY"));
+  assert.deepEqual(await qr.boundingBox(), anchor);
+  await checkTV(page);
+
+  // Six players leave a single last place on the second page below the podium.
+  socket.send(JSON.stringify({ ...lobby, phase: "finished", index: 7,
+    players: players.slice(0, 6).map((player, i) => ({ ...player, score: 6 - i })) }));
+  const remaining = page.locator(".sofa-board li:not([data-step]) > span");
+  await remaining.nth(1).waitFor();
+  const podium = page.locator(".sofa-board li[data-step]").first();
+  const position = await podium.boundingBox();
+  assert.deepEqual(await remaining.allTextContents(), ["Anna-Lisa", "Alexandra"]);
+  await remaining.filter({ hasText: "Astrid" }).waitFor();
+  assert.deepEqual(await remaining.allTextContents(), ["Astrid"]);
+  assert.deepEqual(await podium.boundingBox(), position);
+  await checkTV(page);
   await page.close();
 }
 
@@ -783,6 +814,20 @@ async function play(browser, client) {
     await page.getByRole("button", { name: "Rösta på quizet" }).click();
     const option = page.getByRole("button", { name: category, exact: true });
     const original = await topicPoster(option);
+    const topics = page.locator(".sofa-categories button");
+    const ordered = await topics.evaluateAll(items => items.map(item => item.getAttribute("aria-label")));
+    assert.equal(ordered[0], "Blandat");
+    assert.deepEqual(ordered.slice(1), ordered.slice(1).sort((a, b) => a.localeCompare(b, "sv")));
+    assert.ok(await topics.first().evaluate(item => {
+      const icon = item.querySelector(".subject-icon").getBoundingClientRect();
+      return icon.right < item.getBoundingClientRect().left + item.clientWidth / 2;
+    }), "The mixed dice should be on the left like the other categories");
+    const save = page.getByText("Spara min röst");
+    await page.locator(".sofa-ballot").evaluate(dialog => Promise.all(dialog.getAnimations().map(anim => anim.finished)));
+    const savedPosition = await save.boundingBox();
+    await topics.last().scrollIntoViewIfNeeded();
+    assert.deepEqual(await save.boundingBox(), savedPosition);
+    await option.scrollIntoViewIfNeeded();
     if (page === mira) {
       await option.locator(".subject-icon[data-ready]").waitFor();
       const positions = await page.locator(".sofa-categories button").evaluateAll(rows =>
@@ -826,7 +871,10 @@ async function play(browser, client) {
     assert.equal(await presets.first().getAttribute("aria-pressed"), "true");
     await field.fill(String(count));
     assert.equal(await page.locator(".sofa-counts [aria-pressed=true]").count(), 0, "Editing a custom amount clears preset highlights");
-    if (page === mira) await shot(page, "vote");
+    if (page === mira) {
+      await page.locator(".sofa-vote-body").evaluate(body => { body.scrollTop = 0; });
+      await shot(page, "vote");
+    }
     await page.getByText("Spara min röst").click();
     await page.getByText("Ändra min röst").waitFor();
     return original;
@@ -846,6 +894,7 @@ async function play(browser, client) {
   await Promise.all([checkBackdrop(receiver, true), checkBackdrop(tv, false), checkBackdrop(mira, false)]);
   assert.deepEqual(await qr.boundingBox(), qrPosition, "The QR code must stay fixed while the TV light moves");
   assert.equal(await tv.locator(".sofa-poll strong").innerText(), "Musik");
+  assert.match(await tv.locator(".sofa-poll").innerText(), /Musik\s+\(2\)/);
   await shot(mira, "voted");
   await shot(tv, "tv");
   await shot(receiver, "cast-lobby");

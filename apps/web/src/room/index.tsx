@@ -222,7 +222,7 @@ export function Room({ root, mode, code: initial }: RoomProps) {
     content = <Intro code={code}>
       <Entry pending={pending?.type === "join"} label="Vad heter du?" submit="Hoppa in" send={name => connection.current?.send({ type: "join", name })} />
     </Intro>;
-  } else if (room.phase === "finished") content = <Board room={room} />;
+  } else if (room.phase === "finished") content = <Board room={room} tv={tv} />;
   else if (guest && !room.you) content = <Intro><p>Spelet har redan börjat.</p><a className="sofa-link" href="/play">Välj ett annat rum</a></Intro>;
   else if (room.phase === "lobby") content = guest ? <Welcome room={room} cancelled={session.cancelled} /> : <Lobby room={room} />;
   else content = <Stage key={room.code + "-" + room.game + "-" + room.index} room={room} tv={tv}

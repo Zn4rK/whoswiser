@@ -42,7 +42,7 @@ export function playPoint(layer: HTMLElement) {
   if (reduced.matches) return;
   const choice = stage.querySelector(".sofa-option.chosen.right b");
   const status = stage.querySelector(".sofa-status[data-correct=true] .owl");
-  const score = stage.querySelector(".sofa-guests [data-self=true] b")?.getBoundingClientRect();
+  const score = stage.querySelector(".sofa-me b")?.getBoundingClientRect();
   const target = score && score.top >= 0 && score.bottom <= window.innerHeight ? score : status?.getBoundingClientRect();
   const token = layer.querySelector(".sofa-point");
   if (!choice || !target || !token) return;

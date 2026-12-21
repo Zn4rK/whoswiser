@@ -317,18 +317,19 @@ For Vite hot reload, run `npm run dev` in another terminal. Soffquiz requires th
 1. Choose **Soffquiz**. Pick a Google Cast device in the app, or select an AirPlay TV in iOS Control Center under **Skärmdubblering**. When AirPlay has a separate display, the app shows **Egen vy på tv:n**. You can also open the TV page in a browser and enter the room code.
 2. Guests scan the live QR code or enter the code on [the player page](http://127.0.0.1:8787/play). To test locally, open a separate browser profile for each guest.
 3. The host plays too by default. Use **Byt namn** to set a room nickname, or turn off **Jag spelar också** to moderate. Up to 100 players can take part.
-4. After **Hoppa in**, guests tap **Rösta på quizet**. A playing host taps **Rösta** in the app. Each player gets one ballot for **Blandat** or up to three topics, a question count, or both. The host's vote has the same weight as a guest's. The most popular count wins. Use a preset or enter a custom number. Without votes the quiz has ten mixed questions. The TV shows the current leaders.
+4. After **Hoppa in**, guests tap **Rösta på quizet**. A playing host taps **Rösta** in the app. Each player gets one ballot for **Blandat** or up to three topics, a question count, or both. The host's vote has the same weight as a guest's. The most popular count wins. Use a preset or enter a custom number. Without votes the quiz has ten mixed questions. The TV shows how many votes each leading topic received. Guests can change their vote until the quiz starts.
 5. The host starts the game. The heading shows the category of each question, including in **Blandat**. Each question closes after 20 seconds or when everyone has answered. Players see their own verdict, source and any available explanation as soon as they lock an answer. At reveal, the TV and phones show who picked each option, who timed out and how many got it right. Each correct answer earns one point.
 6. **Nästa fråga** becomes available as soon as the answers are public. Advance through the questions, then choose **Spela igen** for a fresh vote and another quiz with the same players and TV. **Skapa nytt rum** starts a separate room with a new code. A room expires four hours after creation or the last rematch.
 
 [![Example TV question](screens/native/tv-question.png)](screens/native/tv.png)
 
-[Guest entry](screens/native/join.png) · [Lobby vote](screens/native/vote.png) · [Guest answers](screens/native/guest-answers.png) · [Player answers on TV](screens/native/tv-answers.png) · [Final scores](screens/native/tv-results.png) ·
+[Guest entry](screens/native/join.png) · [Lobby vote](screens/native/vote.png) · [Guest answers](screens/native/guest-answers.png) · [Guest scores](screens/native/guest-results.png) · [Player answers on TV](screens/native/tv-answers.png) · [Final scores](screens/native/tv-results.png) ·
 [Android host](screens/native/android-sofa.png) · [iOS host](screens/native/ios-sofa.png) · [Android ballot](screens/native/android-vote.png) · [iOS ballot](screens/native/ios-vote.png)
 
 Lobby and scoreboard colours follow each player's name across score changes and reconnects.
-The name stays visible because several people can share a colour. Guests see their own
-score even when they fall outside the leading three.
+The name stays visible because several people can share a colour. Guests see their own score beside the question counter and can scroll through
+all final standings. On TV, the lobby and score rows cycle through all players.
+The top three stay on the podium while the remaining places advance two at a time.
 
 Each revealed answer has a separate name tag per player. Personal screens
 highlight your name and add **(du)**. Phones wrap the tags. Cast

@@ -2,15 +2,21 @@ import { Fragment, useEffect, useLayoutEffect, useMemo, useRef, useState, type R
 import type { RoomView } from "@whoswiser/shared";
 import { invitationQR } from "./qr";
 import { wordmark } from "../ui/brand";
-import { FeatureHeading } from "../ui/playroom";
+import { arrow, FeatureHeading } from "../ui/playroom";
 import { Owl, Piece } from "../ui/owl";
-import { arrowOutIcon, checkIcon, crossIcon, lockIcon, bulbIcon, stopwatchIcon, svg } from "../ui/dom";
+import { arrowOutIcon, checkIcon, crossIcon, lockIcon, stopwatchIcon, svg } from "../ui/dom";
+import { subjectIcon } from "../ui/subjects";
 import { SubjectModel } from "../ui/topic-art";
 import { VoteSummary } from "./ballot";
 import { playTopicIntro, questionPhase, remainingTime } from "./topic-motion";
 import { playerVerdict, playPoint } from "./feedback";
 import couch from "../../../../brand/play-sofa.webp";
 import trophy from "../../../../brand/play-trophy.webp";
+
+const playersIcon = <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+  <circle cx="9" cy="8" r="4"/><circle cx="18" cy="9" r="3"/>
+  <path d="M1 20a8 7 0 0 1 16 0H1Zm17.5 0c0-2.25-1.08-4.36-2.86-5.86C19.54 12.7 23 15.65 23 20Z"/>
+</svg>;
 
 const Title = () => <h1 className="sofa-title">{wordmark()}<small>Soffquiz</small></h1>;
 export const Intro = ({ children, tv, code, lobby, ticket }: {
@@ -38,7 +44,7 @@ export function Entry({ label, submit, send, code = false, pending = false }: {
       autoCapitalize={code ? "characters" : "words"} spellCheck={false} enterKeyHint="go"
       placeholder={code ? "Sex tecken" : "Ditt namn"} value={value}
       onChange={event => setValue(code ? event.target.value.toUpperCase().replace(/\s/g, "") : event.target.value)} />
-    <button className="sofa-cta" disabled={pending || !value.trim()}>{pending ? "Ansluter …" : submit}</button>
+    <button className="sofa-cta" disabled={pending || !value.trim()}>{pending ? "Ansluter …" : <>{submit}{arrow}</>}</button>
   </form>;
 }
 
@@ -51,12 +57,45 @@ function playerColor(name: string) {
   return { backgroundColor: "var(--colors-" + palette[index] + ")" };
 }
 
-function leaders(room: RoomView, limit: number) {
-  const top = room.players.slice(0, limit);
-  if (!room.you) return top;
-  const own = room.players.find(p => p.name === room.you);
-  if (own && !top.includes(own)) top.push(own);
-  return top;
+// All TV name lists page by measured rows, never by a fixed number of players.
+// Only translate the inner track so neither the QR code nor the answers move.
+function usePagedRow(tv: boolean, count: number) {
+  const track = useRef<HTMLSpanElement>(null);
+  useLayoutEffect(() => {
+    const list = track.current;
+    if (!tv || !list || count < 2) return;
+    let timer: number | undefined;
+    const measure = () => {
+      clearInterval(timer);
+      list.style.transform = "";
+      const rows = [...new Set(Array.from(list.children, pill => (pill as HTMLElement).offsetTop))];
+      if (rows.length < 2) return;
+      let page = 0;
+      timer = window.setInterval(() => {
+        page = (page + 1) % rows.length;
+        list.style.transform = `translateY(-${rows[page]}px)`;
+      }, 2600);
+    };
+    const observer = new ResizeObserver(measure);
+    observer.observe(list);
+    return () => { observer.disconnect(); clearInterval(timer); list.style.transform = ""; };
+  }, [tv, count]);
+  return track;
+}
+
+function Players({ room, tv, scores = false }: { room: RoomView; tv: boolean; scores?: boolean }) {
+  const track = usePagedRow(tv, room.players.length);
+  if (!room.players.length) return null;
+  return <div className="sofa-player-window" role="group" aria-label={scores ? "Poängställning" : "Spelare"}>
+    <span className="sofa-guests" ref={track}>
+      {room.players.map(({ name, score }) => scores ?
+        <span key={name} style={name === room.you ? undefined : playerColor(name)} data-self={name === room.you}>
+          <span className="score-name">{name}{name === room.you && " (du)"}</span>
+          <b key={score}>{score}<span className="sofa-sr-only"> poäng</span></b>
+        </span> :
+        <span className="arriving" style={playerColor(name)} key={name}>{name}</span>)}
+    </span>
+  </div>;
 }
 
 export function Lobby({ room }: { room: RoomView }) {
@@ -67,10 +106,7 @@ export function Lobby({ room }: { room: RoomView }) {
     <div className="sofa-party"><Owl /><Title />
       <div className="sofa-roster">
         <p><Piece src={couch} clip="sofa" delay={2000}/>{players.length ? players.length + " i soffan" : "Vem tar första platsen?"}</p>
-        <div className="sofa-guests">
-          {players.slice(0, 8).map(player => <span className="arriving" style={playerColor(player.name)} key={player.name}>{player.name}</span>)}
-          {players.length > 8 && <span>+{players.length - 8}</span>}
-        </div>
+        <Players room={room} tv/>
         {voting && <VoteSummary voting={voting} total={room.total} />}
       </div>
     </div>
@@ -125,10 +161,10 @@ function Awards({ awards }: { awards: RoomView["awards"] }) {
   </dl>;
 }
 
-export function Board({ room }: { room: RoomView }) {
-  // Keep the podium in place on TV and give everyone else a turn below it.
-  // Overlap by one on the final page for an odd number of remaining players.
-  const pages = room.you ? 1 : Math.max(1, Math.ceil((room.players.length - 3) / 2));
+export function Board({ room, tv }: { room: RoomView; tv: boolean }) {
+  // Guests can scroll the full standings. Keep the podium still on TV and
+  // reserve both rows below it even when the last page has just one player.
+  const pages = tv ? Math.max(1, Math.ceil((room.players.length - 3) / 2)) : 1;
   const [page, setPage] = useState(0);
   useEffect(() => {
     setPage(0);
@@ -136,8 +172,8 @@ export function Board({ room }: { room: RoomView }) {
     const timer = window.setInterval(() => setPage(current => (current + 1) % pages), 3600);
     return () => clearInterval(timer);
   }, [pages, room.game, room.code]);
-  const start = Math.min(3 + 2 * page, room.players.length - 2);
-  const top = pages === 1 ? leaders(room, 5)
+  const start = 3 + 2 * (page % pages);
+  const top = pages === 1 ? room.players
     : room.players.slice(0, 3).concat(room.players.slice(start, start + 2));
   const own = top.find(p => p.name === room.you);
   const [first, second] = top;
@@ -152,13 +188,13 @@ export function Board({ room }: { room: RoomView }) {
         {first && <strong><FinalCount score={first.score}/> av {room.total} rätt</strong>}
       </div>
     </div>
-    <ol data-count={Math.min(top.length, 3)}>{top.map((player, index) => <li key={player.name}
+    <ol data-count={Math.min(top.length, 3)} data-extra={Math.max(0, Math.min(2, room.players.length - 3))}>{top.map((player, index) => <li key={player.name}
       className={player === own ? "mine" : ""} data-step={index < 3 || undefined}
       data-winner={player.score === first?.score} data-place={rank(player.score)}>
       <b>{rank(player.score)}</b>
       <span>{player.name}</span>{player === own && <small>Du</small>}<strong>{player.score} / {room.total}</strong>
     </li>)}</ol>
-    {room.players.length > top.length && <p>Av {room.players.length} spelare</p>}
+    {room.players.length > top.length && <p>{room.players.length} spelare</p>}
     <Awards awards={room.awards} />
   </section>;
 }
@@ -170,37 +206,14 @@ function statusText(room: RoomView, correct: boolean | null, expired: boolean) {
 }
 
 function Names({ room, choice, tv }: { room: RoomView; choice: number | null; tv: boolean }) {
-  const track = useRef<HTMLSpanElement>(null);
   const names = room.players.filter(player => player.choice === choice);
-  // A phone can wrap freely. On Cast, page between actual rows of name tags,
-  // keeping the answer grid stationary even for names with very different widths.
-  useLayoutEffect(() => {
-    const list = track.current;
-    if (!tv || !list || names.length < 2) return;
-    let timer: number | undefined;
-    function measure() {
-      if (!list) return;
-      clearInterval(timer);
-      list.style.transform = "";
-      const rows = [...new Set(Array.from(list.children, pill => (pill as HTMLElement).offsetTop))];
-      if (rows.length < 2) return;
-      let page = 0;
-      timer = window.setInterval(() => {
-        page = (page + 1) % rows.length;
-        list.style.transform = `translateY(-${rows[page]}px)`;
-      }, 2600);
-    }
-    const observer = new ResizeObserver(measure);
-    observer.observe(list);
-    return () => { observer.disconnect(); clearInterval(timer); list.style.transform = ""; };
-  }, [tv, names.length, room.index, room.game]);
-
+  const track = usePagedRow(tv, names.length);
   if (!names.length) return null;
   return <span className="sofa-picks">
     {choice === null && <span className="sofa-missed">Inget svar</span>}
     <span className="sofa-pick-window">
       <span className="sofa-pick-list" ref={track}>
-        {names.map(({ name }) => <span className="sofa-pick" key={name} style={name === room.you ? undefined : playerColor(name)} data-self={name === room.you}>
+        {names.map(({ name }) => <span className="sofa-pick" key={name} data-self={name === room.you}>
           {name}{name === room.you && " (du)"}
         </span>)}
       </span>
@@ -231,7 +244,7 @@ function AnswerNote({ room }: { room: RoomView }) {
     {elapsed !== undefined && <p className="sofa-elapsed">
       {stopwatchIcon}Din svarstid · {secondsFormat.format(elapsed / 1000)} s
     </p>}
-    {explanation && <p className="sofa-explanation">{bulbIcon}<span>{explanation}</span></p>}
+    {explanation && <p className="sofa-explanation">{explanation}</p>}
   </div>;
 }
 
@@ -240,13 +253,15 @@ function Facts({ room, tv }: { room: RoomView; tv: boolean }) {
   const explanation = tv ? room.details?.explanation?.trim() : undefined;
   const level = difficulty && { easy: "Lätt", medium: "Medel", hard: "Svår" }[difficulty];
   const right = room.players.filter(p => p.choice === room.correctChoice).length;
-  const share = room.phase === "reveal" ? right + " av " + room.players.length + " svarade rätt" : null;
+  const share = room.phase === "reveal"
+    ? right + " av " + room.players.length + (tv ? " rätt" : " svarade rätt")
+    : null;
   const sourceLink = !tv && source?.url.startsWith("https://") ? source : null;
   if (!explanation && !level && !share && !sourceLink) return null;
-  return <aside className="sofa-fact">
-    {explanation && <p>{bulbIcon}{explanation}</p>}
+  return <aside className="sofa-fact" data-explained={!!explanation}>
+    {explanation && <p>{explanation}</p>}
     {(level || share) && <div>
-      {!room.details?.explanation?.trim() && bulbIcon}
+      {subjectIcon("Teknik och uppfinningar")}
       {level && <strong>{level}</strong>}{share && <span>{share}</span>}
     </div>}
     {sourceLink && <a href={sourceLink.url} target="_blank" rel="noopener noreferrer">
@@ -328,11 +343,14 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer, run =
   const [phase, setPhase] = useState(() => questionPhase(performance.now(), deadline, q.timeLimitMs));
   const intro = !revealed && phase === "intro";
   const personal = !tv && !!room.you;
+  const missed = revealed && room.players.some(player => player.choice === null);
   const choice = personal ? room.choice : null;
   const showDetails = revealed || choice !== null;
   const sending = personal && !revealed && choice === null && pendingAnswer !== null;
   const locked = revealed || phase !== "open" || choice !== null || sending;
   const verdict = personal ? playerVerdict(room) : null;
+  // Open snapshots exclude this question's point. The reveal already includes it.
+  const me = personal && room.players.find(p => p.name === room.you);
   const streak = verdict && run >= 2 ? run + 1 : 0;
   const classes = ["sofa-stage", revealed && "show-picks", choice !== null && "just-picked"];
   const status = !personal ? room.answered + " av " + room.players.length + " har svarat"
@@ -380,7 +398,10 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer, run =
     <div className="sofa-question">
       <div className="sofa-paper" aria-hidden="true" />
       <header>
-        {wordmark()}
+        {me ? <div className="sofa-me" aria-label={"Dina poäng, " + me.name} role="group">
+          <span style={playerColor(me.name)} aria-hidden="true">{Array.from(me.name)[0]?.toLocaleUpperCase("sv")}</span>
+          <b>{me.score + Number(!revealed && verdict)} p</b>
+        </div> : wordmark()}
         <QuestionCount index={q.index} total={q.total} />
         <div className="sofa-clock">
           {revealed ? <span className="sofa-closed" role="img" aria-label="Frågan är stängd">{lockIcon}</span>
@@ -396,7 +417,8 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer, run =
         const picked = i === choice;
         const state = (revealed && i === room.correctChoice) || (picked && verdict === true) ? "right"
           : picked && verdict === false ? "wrong" : "";
-        const style = ["sofa-option", picked && "chosen", sending && pendingAnswer === i && "pending", state].filter(Boolean).join(" ");
+        const hasPicks = revealed && room.players.some(player => player.choice === i);
+        const style = ["sofa-option", hasPicks && "has-picks", picked && "chosen", sending && pendingAnswer === i && "pending", state].filter(Boolean).join(" ");
         const content = <><b>{state ? <>
           {state === "right" ? checkIcon : crossIcon}
           {state === "right" && (tv || picked) && <svg className="sofa-flash" viewBox="0 0 24 24" fill="none"
@@ -405,7 +427,7 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer, run =
           </svg>}
           <span className="sofa-sr-only">{state === "right" ? "Rätt svar" : "Fel svar"}</span>
         </> : "ABCD"[i]}</b>
-          <span>{option}{revealed && <Names room={room} tv={tv} choice={i} />}</span></>;
+          <span>{option}{hasPicks && <Names room={room} tv={tv} choice={i} />}</span></>;
         return personal
           ? <button className={style} key={i} disabled={locked}
               onClick={() => { if (!locked && questionPhase(performance.now(), deadline, q.timeLimitMs) === "open") answer(i); }}>{content}</button>
@@ -417,17 +439,14 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer, run =
         <p className="sofa-status" role="status" data-correct={verdict} aria-hidden={intro}
           aria-label={streak ? status + ". " + streak + " i rad!" : undefined}>
           {verdict != null && <Owl reaction={streak ? "cheer" : verdict ? "wave" : "shy"} />}
-          {status}
+          {tv && playersIcon}{status}
         </p>
         {streak > 0 && <span className="sofa-run" aria-hidden="true">{streak} i rad!</span>}
       </div>}
-      {revealed && <Names room={room} tv={tv} choice={null} />}
+      {missed && <Names room={room} tv={tv} choice={null} />}
       {showDetails && <Facts room={room} tv={tv} />}
-      {(revealed || tv) && <div className="sofa-guests" aria-label="Poängställning">{leaders(room, 3).map(p =>
-        <span key={p.name} style={p.name === room.you ? undefined : playerColor(p.name)} data-self={p.name === room.you}>
-          <span className="score-name">{p.name}{p.name === room.you && " (du)"}</span>
-          <b key={p.score}>{p.score}<span className="sofa-sr-only"> poäng</span></b>
-        </span>)}</div>}
+      {/* As on AirPlay, the missed-answer row takes the scoreboard's slot on a timed-out TV question. */}
+      {(tv ? !missed : revealed) && <Players room={room} tv={tv} scores/>}
     </div>
     {verdict === true && <div className="sofa-flight" ref={flight} aria-hidden="true">
       <span className="sofa-point">+1</span>
