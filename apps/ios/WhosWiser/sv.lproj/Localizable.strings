@@ -500,6 +500,9 @@
 "Ansluten" = "Ansluten";
 "Avbryt quizet?" = "Avbryt quizet?";
 "Byt namn" = "Byt namn";
+"Det är namnet som visas för andra spelare." = "Det är namnet som visas för andra spelare.";
+"Ta bort radbrytningar och kontrolltecken." = "Ta bort radbrytningar och kontrolltecken.";
+"Välj ett annat namn. Undvik länkar, kontaktuppgifter och olämpligt innehåll." = "Välj ett annat namn. Undvik länkar, kontaktuppgifter och olämpligt innehåll.";
 "Dela länk" = "Dela länk";
 "Ditt namn i rummet" = "Ditt namn i rummet";
 "Ditt namn är %@" = "Ditt namn är %@";

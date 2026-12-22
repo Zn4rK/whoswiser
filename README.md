@@ -22,7 +22,10 @@ uses React, TypeScript and Panda CSS 2.0 for Soffquiz, the TV receiver and a sma
 page that opens the native app. The native apps create and manage rooms, and the website
 provides guest controls and a display. Use native build 0.5.0 or later for accounts.
 Players can start as guests in Soffquiz and Mot alla, then save their current profile
-from the app. Account deletion is available in Profile and [on the web](https://whoswiser.com/account/delete).
+from the app. Guests and signed-in players can use **Profile → Change name** to update
+their display name. Friends, pending invitations, active duels and newly hosted rooms
+use the new name. Finished duels and names chosen in an existing room stay as they were.
+Account deletion is available in Profile and [on the web](https://whoswiser.com/account/delete).
 
 ### Question languages
 

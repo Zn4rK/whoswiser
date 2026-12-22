@@ -295,13 +295,15 @@ private fun RowScope.RegionScore(label: String, tally: Tally) {
 }
 
 @Composable
-fun Profile(game: Game, profile: Profile) {
+fun Profile(game: Game, page: Screen.PlayerProfile) {
+    val profile = page.profile
     TabHeading(txt(R.string.your_profile))
-    LaunchedEffect(profile, QuestionLanguage.current) { game.refreshProgress() }
+    LaunchedEffect(game.profileId, QuestionLanguage.current) { game.refreshProgress() }
     val member = if (game.guest) txt(R.string.guest) else txt(R.string.player)
     PlayerTicket(txt(R.string.profile_level, member, Collectibles.level(profile.correct)), R.drawable.trophy, identity = {
         Title(profile.name, if (compactWidth()) 24 else 28)
         if (profile.answered > 0) Title(txt(R.string.score_of, profile.correct, profile.answered), 16, style = QuizType.label)
+        if (!game.reviewing) EditProfileName(game, page)
     }) {
         if (profile.answered == 0) {
             Copy(txt(R.string.discover_topics), Ink,

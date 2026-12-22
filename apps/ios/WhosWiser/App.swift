@@ -28,6 +28,8 @@ final class Game {
                     ?? Collectibles.avatars[0].0
                 accessory = Collectibles.accessories.first { $0.0 == UserDefaults.standard.string(forKey: styleKey + "/hat") }?.0
             }
+            // Renaming a player must keep their chat socket and pending messages.
+            if let player, player.provider != nil, social?.belongs(to: player.id, api: api) == true { return }
             social?.invalidate()
             social = nil
             if let player, player.provider != nil {

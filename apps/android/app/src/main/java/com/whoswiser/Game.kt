@@ -29,7 +29,7 @@ sealed interface Screen {
     }
     data class Ready(val ticket: Ticket) : Screen
     data class Result(val result: PoolResult, val fromHome: Boolean = false) : Screen
-    data class PlayerProfile(val profile: Profile) : Screen
+    data class PlayerProfile(val profile: Profile, val nameIssue: Int? = null) : Screen
     data class Host(
         val room: Room, val deadline: Long?, val pendingChoice: Int? = null,
         val start: Long? = room.question?.let { deadline?.minus(it.timeLimitMs) },
@@ -149,7 +149,8 @@ class Game(app: Application) : AndroidViewModel(app) {
         private set
     private var browserOpen = false
     private var opened = false
-    private var profileId: String? = null
+    internal var profileId: String? = null
+        private set
 
     /** Custom Tabs can return to this ViewModel or launch a completely fresh process. */
     fun open(uri: Uri?) {
@@ -498,7 +499,34 @@ class Game(app: Application) : AndroidViewModel(app) {
         }
     }
 
-    fun profile() = perform(HomeAction.Profile) { show(Screen.PlayerProfile(api.call("profile"))) }
+    fun profile() = perform(HomeAction.Profile) {
+        val profile = api.call<Profile>("profile")
+        name = profile.name
+        show(Screen.PlayerProfile(profile))
+    }
+
+    internal fun rename(page: Screen.PlayerProfile, input: ProfileName) = perform {
+        if (reviewing || screen !== page) return@perform
+        val body = input.request(page.profile.name) ?: return@perform
+        val id = profileId ?: return@perform
+        val client = api
+        val token = client.token ?: return@perform
+        fun current() = client === api && token == client.token && id == profileId && screen === page
+        try {
+            val user = client.call<User>("profile", body)
+            if (!current()) return@perform
+            // A rename updates only the visible name. Keep the session, room, friends and progress intact.
+            val profile = page.profile.renamed(user, id, provider)
+            name = profile.name
+            screen = Screen.PlayerProfile(profile)
+        } catch (e: IOException) {
+            if (!current()) return@perform
+            if (e is ApiError && e.code == "unauthorized") throw e
+            screen = page.copy(nameIssue = nameError((e as? ApiError)?.code))
+        } catch (_: SerializationException) {
+            if (current()) screen = page.copy(nameIssue = R.string.invalid_response)
+        }
+    }
 
     fun friends() {
         if (busy) return

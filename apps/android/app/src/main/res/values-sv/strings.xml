@@ -214,6 +214,9 @@
     <string name="choose_name">Välj spelarnamn</string>
     <string name="name_hint">Det är namnet som visas för andra spelare.</string>
     <string name="player_name">Spelarnamn</string>
+    <string name="name_format">Skriv ett namn med 1–16 tecken.</string>
+    <string name="name_characters">Ta bort radbrytningar och kontrolltecken.</string>
+    <string name="name_content">Välj ett annat namn. Undvik länkar, kontaktuppgifter och olämpligt innehåll.</string>
     <string name="create_account">Skapa konto</string>
     <string name="guest_hint">Som gäst kan du spela Mot alla och Soffquiz.</string>
     <string name="turn_round">Din tur · Rond %1$s</string>

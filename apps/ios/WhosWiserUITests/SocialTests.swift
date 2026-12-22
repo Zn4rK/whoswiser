@@ -84,6 +84,19 @@ final class SocialTests: XCTestCase {
         XCTAssertTrue(own.waitForExistence(timeout: 8))
         let myCode = try XCTUnwrap(FriendsSnapshot.normalize(own.label))
 
+        button("home-profile").tap()
+        button("profile-edit-name").tap()
+        let name = app.textFields["profile-name-field"].firstMatch
+        XCTAssertTrue(name.waitForExistence(timeout: 4))
+        XCTAssertEqual(name.value as? String, "Vilma")
+        button("profile-name-clear").tap()
+        name.typeText("Vera")
+        button("profile-name-save").tap()
+        XCTAssertTrue(app.staticTexts["Vera"].waitForExistence(timeout: 8))
+        button("friends").tap()
+        XCTAssertTrue(own.waitForExistence(timeout: 8))
+        XCTAssertEqual(FriendsSnapshot.normalize(own.label), myCode)
+
         struct LocalSession: Decodable { let token: String }
         var token: String?
         func call<T: Decodable>(_ path: String, _ body: [String: Any]? = nil) async throws -> T {
@@ -126,7 +139,7 @@ final class SocialTests: XCTestCase {
         await fulfillment(of: [cancelled], timeout: 8)
         let requested: FriendsSnapshot = try await call("friends/request", ["code": myCode])
         let target = try XCTUnwrap(requested.people.first { $0.relation == .outgoing })
-        XCTAssertEqual(target.name, "Vilma")
+        XCTAssertEqual(target.name, "Vera")
         let path = "friends/\(target.id)"
         button("friend-accept").tap()
         _ = button("friend-chat-button")

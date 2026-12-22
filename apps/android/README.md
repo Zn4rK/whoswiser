@@ -66,6 +66,8 @@ På välkomstskärmen, under **Profil** och vid inloggning för dueller eller v�
 
 **Mot alla** och **Soffquiz** är öppna för gäster. **Vänner** och **Duell** kräver ett konto, även när du har fått en inbjudan. Välj Apple eller Google på välkomstskärmen för att skapa ett konto eller logga in. Första gången väljer du ett spelarnamn. Bara aktiverade inloggningssätt visas. Appen läser tillgängligheten från `GET /api/auth/providers`.
 
+Välj **Profil → Byt namn** för att ändra ditt spelarnamn som gäst eller inloggad spelare. Ange 1–16 tecken och tryck på **Spara**. Ditt nya namn visas på startsidan och i nya soffquiz. Du behåller dina resultat och din samling. I ett befintligt rum ändrar du namnet separat i lobbyn.
+
 Öppna **Profil** och välj **Konto och inloggning** som gäst för att spara profilen med Apple eller Google. Om du redan har ett konto med den inloggningen får du välja om du vill byta till det kontot. I så fall sparas gästprofilen separat på telefonen. Du kommer tillbaka till gästen när du loggar ut från kontot. Du hittar **Radera konto** under **Kontoinställningar** och **Radera profil** under **Konto och inloggning**. Båda kräver en bekräftelse.
 
 - `AccountAuth.kt` skapar en ny kodverifierare och skickar dess S256-utmaning till Workern. Inloggningen öppnas på samma HTTPS-server via [Custom Tabs](https://developer.chrome.com/docs/android/custom-tabs/guide-get-started). Alla nycklar för Apple och Google stannar hos Workern.

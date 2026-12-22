@@ -1,6 +1,7 @@
 package com.whoswiser
 
 import kotlinx.serialization.Serializable
+import kotlinx.serialization.SerializationException
 import kotlinx.serialization.json.*
 import java.net.URI
 import java.security.MessageDigest
@@ -25,6 +26,40 @@ enum class AfterLogin { Home, CreateDuel, JoinDuel, Friends }
 internal fun String?.isLoginProvider() = this == "apple" || this == "google"
 
 internal fun String?.isPlayerAccount() = isLoginProvider() || this == ReviewAccount.PROVIDER
+
+// The Worker counts UTF-16 code units. Never truncate a pasted name in the middle of an emoji.
+internal const val PLAYER_NAME_LIMIT = 16
+
+private val invalidNameCharacters = Regex("""[\p{Cc}\p{Cs}\u2028-\u202e\u2066-\u2069]""")
+
+internal class ProfileName(input: String) {
+    val text = input.trim { it.isWhitespace() || it == '\uFEFF' }
+    val issue = when {
+        text.length !in 1..PLAYER_NAME_LIMIT -> R.string.name_format
+        invalidNameCharacters.containsMatchIn(text) -> R.string.name_characters
+        else -> null
+    }
+
+    fun request(current: String): JsonObject? {
+        if (issue != null || text == current) return null
+        return buildJsonObject { put("name", text) }
+    }
+}
+
+internal fun Profile.renamed(user: User, playerId: String, provider: String?): Profile {
+    val saved = ProfileName(user.name)
+    if (user.id != playerId || user.provider != provider || saved.issue != null || saved.text != user.name || user.name == name) {
+        throw SerializationException("Unexpected profile response")
+    }
+    return copy(name = user.name)
+}
+
+internal fun nameError(code: String?) = when (code) {
+    "bad_request" -> R.string.invalid_name
+    "social_content" -> R.string.name_content
+    "social_limit" -> R.string.social_limit
+    else -> R.string.connection_failed
+}
 
 internal fun localTestOrigin(origin: String) =
     origin.matches(Regex("http://(?:127\\.0\\.0\\.1|localhost)(?::[0-9]{1,5})?")) && validOrigin(origin)

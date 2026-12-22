@@ -499,7 +499,10 @@
 "Anslut mobilen och tv:n till samma wifi." = "Connect your phone and TV to the same Wi-Fi network.";
 "Ansluten" = "Connected";
 "Avbryt quizet?" = "Cancel the quiz?";
-"Byt namn" = "Edit name";
+"Byt namn" = "Change name";
+"Det är namnet som visas för andra spelare." = "Other players will see this name.";
+"Ta bort radbrytningar och kontrolltecken." = "Remove line breaks and control characters.";
+"Välj ett annat namn. Undvik länkar, kontaktuppgifter och olämpligt innehåll." = "Choose another name. Avoid links, contact details and inappropriate content.";
 "Dela länk" = "Share link";
 "Ditt namn i rummet" = "Your name in this room";
 "Ditt namn är %@" = "Your name is %@";

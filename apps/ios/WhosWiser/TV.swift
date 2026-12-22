@@ -132,9 +132,9 @@ struct HostView: View {
         }
         .sheet(isPresented: $showName) {
             if let room {
-                RoomNameForm(room: room, name: room.you ?? preferredName ?? game.player?.name ?? "") { updated in
+                PlayerNameForm(name: room.you ?? preferredName ?? game.player?.name ?? "", scope: .room(room) { updated in
                     if updated.code == self.room?.code { apply(updated) }
-                }
+                })
             }
         }
         .onChange(of: room?.you) { if room?.you == nil { showVote = false } }
@@ -1122,82 +1122,6 @@ struct HostView: View {
         guard awaiting(move) else { return }
         if move.choice != nil { needsRetry = true }
         else { pending = nil }
-    }
-}
-
-/// Changes only the host's public name in this room. The bearer and profile stay the same.
-private struct RoomNameForm: View {
-    let room: Room
-    let didSave: (Room) -> Void
-    @Environment(Game.self) private var game
-    @Environment(\.dismiss) private var dismiss
-    @State private var name: String
-    @FocusState private var typing: Bool
-    @State private var saving = false
-    @State private var error: String?
-
-    init(room: Room, name: String, didSave: @escaping (Room) -> Void) {
-        self.room = room
-        self.didSave = didSave
-        _name = State(initialValue: name)
-    }
-
-    private var trimmed: String { name.trimmingCharacters(in: .whitespacesAndNewlines) }
-    private var validation: String? {
-        if trimmed.isEmpty || trimmed.utf16.count > 16 { return String(localized: "Skriv ett namn med 1–16 tecken.") }
-        if room.players.contains(where: { $0.name != room.you && $0.name.lowercased() == trimmed.lowercased() }) {
-            return String(localized: "Namnet är upptaget. Välj ett annat.")
-        }
-        return nil
-    }
-
-    var body: some View {
-        VStack(alignment: .leading, spacing: Space.row) {
-            HStack {
-                Text("Ditt namn i rummet").font(.sectionHeading)
-                Spacer()
-                Button { dismiss() } label: { Text("Avbryt").frame(minHeight: Layout.target) }
-                    .font(.gameLabel(16)).foregroundStyle(Color.accentPlum)
-            }
-            HStack {
-                TextField("Ditt namn", text: $name)
-                    .textContentType(.nickname).autocorrectionDisabled().focused($typing)
-                    .submitLabel(.done).onSubmit(save).accessibilityIdentifier("room-name-field")
-                if !name.isEmpty {
-                    Button { name = ""; typing = true } label: {
-                        Image(systemName: "xmark.circle.fill").foregroundStyle(Color.muted)
-                            .frame(width: Layout.target, height: Layout.target).contentShape(Rectangle())
-                    }.accessibilityLabel("Rensa namn").accessibilityIdentifier("room-name-clear")
-                }
-            }.field()
-            Text(validation ?? error ?? String(localized: "Ditt profilnamn ändras inte."))
-                .font(.gameCaption).foregroundStyle(validation == nil && error == nil ? Color.muted : .red)
-            Button(action: save) { ActionLabel(String(localized: "Spara namn"), "checkmark") }
-                .disabled(validation != nil).accessibilityIdentifier("room-name-save")
-        }
-        .padding(Space.page).foregroundStyle(Color.ink).buttonStyle(Press())
-        .presentationBackground(Color.paper).presentationDetents([.height(340), .large])
-        .presentationDragIndicator(.visible)
-        .disabled(saving).interactiveDismissDisabled(saving)
-        .onChange(of: name) { error = nil }
-        .onAppear { typing = true }
-    }
-
-    private func save() {
-        guard !saving, validation == nil else { return }
-        saving = true
-        Task {
-            defer { saving = false }
-            do {
-                let update: Room = try await game.api.post("rooms/\(room.code)/participation",
-                                                           ["game": room.gameNumber, "play": true, "name": trimmed])
-                didSave(update)
-                dismiss()
-            } catch {
-                self.error = (error as? Failure)?.code == "bad_request"
-                    ? String(localized: "Namnet är upptaget. Välj ett annat.") : String(localized: "Namnet kunde inte sparas. Försök igen.")
-            }
-        }
     }
 }
 

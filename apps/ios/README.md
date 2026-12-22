@@ -39,6 +39,8 @@ Appen hämtar tillgängliga inloggningsalternativ från `GET /api/auth/providers
 
 Om en gäst försöker koppla ett Apple- eller Google-konto som redan har en spelarprofil kan spelaren välja **Logga in** eller **Avbryt**. Vid ett byte verifieras kontot på nytt. Gästprofilen finns kvar separat på enheten och kommer tillbaka vid utloggning. Om inloggningen är ny kopplas den i stället till gästprofilen, som behåller sina resultat.
 
+Välj **Profil → Byt namn** och sedan **Spara namn** för att ändra namnet som andra spelare ser. Både gäster och inloggade spelare kan byta namn. Du behåller dina resultat, din samling och dina vänner. Nya soffquiz använder det sparade namnet. Om du byter namn inne i ett rum gäller det bara där. Delade demokonton har fasta profilnamn.
+
 ### Integritet och support
 
 [Integritetspolicy](https://whoswiser.com/integritet) och [Hjälp och support](https://whoswiser.com/support) finns på välkomstsidan och i **Profil**. Appens [integritetsmanifest](WhosWiser/PrivacyInfo.xcprivacy) beskriver användar-id, spelhistorik, interaktioner, vänrelationer i spelet, privata meddelanden och anmälningar. Kontakter avser vänlistan i spelet. Appen läser inte telefonens adressbok. Resultat används bland annat för att föreslå ämnen att öva på.

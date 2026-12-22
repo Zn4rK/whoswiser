@@ -177,7 +177,7 @@ private fun Quiz(game: Game) {
     }
     // Keep only scroll positions across tab changes. Offscreen tabs own no live
     // renderers, dialogs or polling tasks, and a new player starts at the top.
-    val tabs = key(game.origin, game.name, game.guest) {
+    val tabs = key(game.origin, game.profileId, game.guest) {
         TabPositions(rememberScrollState(), rememberLazyListState(), rememberScrollState())
     }
     val scroll = when (tab) {
@@ -246,7 +246,7 @@ private fun Quiz(game: Game) {
                                 is Screen.Ready -> Ready(game, page.ticket)
                                 is Screen.Play -> Play(game, page, points, receipt)
                                 is Screen.Result -> Unit // Owns a scrolling list and safe-area actions.
-                                is Screen.PlayerProfile -> Profile(game, page.profile)
+                                is Screen.PlayerProfile -> Profile(game, page)
                                 is Screen.Host -> Host(game, page, cast, points, receipt) { presenting = true }
                                 Screen.Friends, is Screen.Chat -> Unit
                             }

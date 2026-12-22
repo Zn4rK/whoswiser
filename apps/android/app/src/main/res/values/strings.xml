@@ -214,6 +214,9 @@
     <string name="choose_name">Choose a player name</string>
     <string name="name_hint">Other players will see this name.</string>
     <string name="player_name">Player name</string>
+    <string name="name_format">Enter a name with 1–16 characters.</string>
+    <string name="name_characters">Remove line breaks and control characters.</string>
+    <string name="name_content">Choose another name. Avoid links, contact details and inappropriate content.</string>
     <string name="create_account">Create account</string>
     <string name="guest_hint">Guests can join Play Everyone and Couch Quiz.</string>
     <string name="turn_round">Your turn · Round %1$s</string>

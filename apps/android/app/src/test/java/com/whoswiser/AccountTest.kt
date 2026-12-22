@@ -1,6 +1,7 @@
 package com.whoswiser
 
 import kotlinx.serialization.encodeToString
+import kotlinx.serialization.SerializationException
 import kotlinx.serialization.json.jsonPrimitive
 import org.junit.Assert.*
 import org.junit.Test
@@ -18,6 +19,37 @@ class AccountTest : SwedishTextTest() {
         assertFalse(apple.supports("email"))
         assertFalse(apple.supports("google"))
         assertFalse(Providers(false, false).available)
+    }
+
+    @Test fun profileNameTrimsOuterSpacesAndChecksSingleLineUtf16Length() {
+        val change = ProfileName("   Ösa  Å   ")
+        assertEquals(wire.parseToJsonElement("""{"name":"Ösa  Å"}"""), change.request("Alex"))
+        assertNull(change.request("Ösa  Å"))
+        val fullName = "🦉".repeat(8)
+        assertEquals(fullName, ProfileName(" $fullName ").request("Alex")?.get("name")?.jsonPrimitive?.content)
+        listOf("", " \u00a0", "A\nB", "A\tB", "A\u0000B", "A\u0085B", "A\u2028B", "A\u2029B",
+            "A\u202eB", "A\u2066B", "A\uD800", "a".repeat(17), fullName + "a").forEach {
+            assertNull(it, ProfileName(it).request("Alex"))
+        }
+    }
+
+    @Test fun onlyTheSamePlayersNameChangesOnTheTicket() {
+        val scopes = Scopes(Tally(5, 2), Tally(7, 5))
+        val profile = Profile("Alex", 12, 7, listOf(Category("Djur", 12, 7, 2, .5f, 950.0, null)), scopes, "Djur", null)
+        for (provider in listOf(null, "apple", "google")) {
+            val saved = User("id", "Åsa", provider)
+            assertEquals(profile.copy(name = "Åsa"), profile.renamed(saved, "id", provider))
+            for (unexpected in listOf(saved.copy(id = "other"), saved.copy(provider = "review"), saved.copy(name = ""))) {
+                assertThrows(SerializationException::class.java) { profile.renamed(unexpected, "id", provider) }
+            }
+        }
+    }
+
+    @Test fun profileNameErrorsExplainHowToRetry() {
+        assertEquals(R.string.invalid_name, nameError("bad_request"))
+        assertEquals(R.string.name_content, nameError("social_content"))
+        assertEquals(R.string.social_limit, nameError("social_limit"))
+        assertEquals(R.string.connection_failed, nameError(null))
     }
 
     @Test fun proofMatchesRfc7636AndStartNeverSendsVerifier() {

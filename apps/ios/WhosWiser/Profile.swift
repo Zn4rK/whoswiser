@@ -5,11 +5,15 @@ struct ProfileView: View {
     @State private var profile: Profile?
     @State private var failed = false
     @State private var customizing = false
+    @State private var editingName = false
 
     var body: some View {
         Page(title: String(localized: "Din profil"), root: true) {
-            if let name = profile?.name ?? game.player?.name {
-                ticket(name)
+            if let player = game.player {
+                ticket(player)
+                    .sheet(isPresented: $editingName) {
+                        PlayerNameForm(name: player.name, scope: .profile)
+                    }
             }
             if let strongest = profile?.strongest {
                 HStack(spacing: Space.item) {
@@ -89,14 +93,24 @@ struct ProfileView: View {
         .task { await game.refreshProgress() }
     }
 
-    private func ticket(_ name: String) -> some View {
+    private func ticket(_ player: Player) -> some View {
         let member = game.signedIn ? String(localized: "Spelare") : String(localized: "Gäst")
         let label = profile.map { String(localized: "\(member) · Nivå \(Collectibles.level($0.correct))") } ?? member
         return PlayerTicket(label: label, art: .trophy) {
-            Text(name).font(.heading(28)).tracking(-0.5).lineLimit(2).minimumScaleFactor(0.75)
+            Text(player.name).font(.heading(28)).tracking(-0.5).lineLimit(2).minimumScaleFactor(0.75)
                 .accessibilityAddTraits(.isHeader)
             if let profile, profile.answered > 0 {
                 Text(String(localized: "\(profile.correct) av \(profile.answered) rätt")).font(.gameLabel(16))
+            }
+            if player.provider != .review {
+                Button { editingName = true } label: {
+                    Label("Byt namn", systemImage: "pencil").font(.gameLabel(15))
+                        .foregroundStyle(Color.accentPlum)
+                        .padding(.horizontal, Space.item).frame(minHeight: Layout.target)
+                        .panel(.white, radius: Layout.target / 2)
+                }
+                .padding(.top, Space.detail)
+                .accessibilityIdentifier("profile-edit-name")
             }
         } stub: {
             if let profile, profile.answered > 0 {
@@ -124,12 +138,157 @@ struct ProfileView: View {
     }
 
     private func load() async {
+        guard let player = game.player else { return }
+        let client = game.api
         failed = false
-        do { profile = try await game.api.get("profile") }
-        catch {
-            guard !Task.isCancelled else { return }
+        do {
+            let latest: Profile = try await client.get("profile")
+            guard !Task.isCancelled, game.api.token == client.token, game.player?.id == player.id else { return }
+            profile = latest
+            // Pick up changes from another device, unless we just saved a newer name.
+            if game.player?.name == player.name, latest.name != player.name {
+                game.player = Player(id: player.id, name: latest.name, provider: player.provider)
+            }
+        } catch {
+            guard !Task.isCancelled, game.api.token == client.token, game.player?.id == player.id else { return }
             failed = true
             if (error as? Failure)?.code == "unauthorized" { game.handle(error) }
+        }
+    }
+}
+
+/// A room nickname is local to that room. Only the profile action changes the player.
+struct PlayerNameForm: View {
+    enum Scope {
+        case profile
+        case room(Room, (Room) -> Void)
+    }
+
+    let scope: Scope
+    @Environment(Game.self) private var game
+    @Environment(\.dismiss) private var dismiss
+    @State private var name: String
+    @FocusState private var typing: Bool
+    @State private var saving = false
+    @State private var issue: String?
+
+    init(name: String, scope: Scope) {
+        self.scope = scope
+        _name = State(initialValue: name)
+    }
+
+    private var isProfile: Bool {
+        if case .profile = scope { return true }
+        return false
+    }
+    private var prefix: String { isProfile ? "profile-name-" : "room-name-" }
+    private var trimmed: String { name.trimmingCharacters(in: .whitespacesAndNewlines) }
+    private var validation: String? {
+        guard (1...16).contains(trimmed.utf16.count) else { return String(localized: "Skriv ett namn med 1–16 tecken.") }
+        switch scope {
+        case .profile:
+            if trimmed.range(of: #"[\p{Cc}\u2028-\u202E\u2066-\u2069]"#, options: .regularExpression) != nil {
+                return String(localized: "Ta bort radbrytningar och kontrolltecken.")
+            }
+        case .room(let room, _):
+            if room.players.contains(where: { $0.name != room.you && $0.name.lowercased() == trimmed.lowercased() }) {
+                return String(localized: "Namnet är upptaget. Välj ett annat.")
+            }
+        }
+        return nil
+    }
+    private var ready: Bool {
+        !saving && validation == nil && (!isProfile || (game.player?.name != trimmed && !game.api.isReview))
+    }
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: Space.row) {
+                HStack {
+                    Text(isProfile ? String(localized: "Byt namn") : String(localized: "Ditt namn i rummet"))
+                        .font(.sectionHeading).accessibilityAddTraits(.isHeader)
+                    Spacer()
+                    Button { dismiss() } label: { Text("Avbryt").frame(minHeight: Layout.target) }
+                        .font(.gameLabel(16)).foregroundStyle(Color.accentPlum)
+                        .accessibilityIdentifier(prefix + "cancel")
+                }
+                VStack(spacing: Space.compact) {
+                    HStack(spacing: Space.detail) {
+                        TextField("Ditt namn", text: $name)
+                            .textContentType(.nickname).autocorrectionDisabled().focused($typing)
+                            .submitLabel(.done).onSubmit(save).accessibilityIdentifier(prefix + "field")
+                        if !name.isEmpty {
+                            Button { name = ""; typing = true } label: {
+                                Image(systemName: "xmark.circle.fill").foregroundStyle(Color.muted)
+                                    .frame(width: Layout.target, height: Layout.target).contentShape(Rectangle())
+                            }.accessibilityLabel("Rensa namn").accessibilityIdentifier(prefix + "clear")
+                        }
+                    }
+                    .font(.gameText(18)).padding(.leading, Space.row).padding(.trailing, Space.compact)
+                    .frame(minHeight: 56).panel(.white, radius: Layout.fieldRadius, edge: typing ? .accentPlum : .outline)
+                    HStack(alignment: .top) {
+                        Text(validation ?? issue ?? (isProfile ? String(localized: "Det är namnet som visas för andra spelare.")
+                                                              : String(localized: "Ditt profilnamn ändras inte.")))
+                            .font(.gameCaption).foregroundStyle(validation == nil && issue == nil ? Color.muted : Color(rgb: 0xA12243))
+                            .fixedSize(horizontal: false, vertical: true)
+                        Spacer(minLength: Space.compact)
+                        Text("\(trimmed.utf16.count)/16").font(.gameLabel(14)).fixedSize()
+                            .foregroundStyle(trimmed.utf16.count > 16 ? Color(rgb: 0xA12243) : Color.muted)
+                    }
+                }
+                Button(action: save) {
+                    ActionLabel(saving ? String(localized: "Sparar …") : String(localized: "Spara namn"), "checkmark")
+                }.disabled(!ready).accessibilityIdentifier(prefix + "save")
+            }
+            .padding(Space.page).foregroundStyle(Color.ink).buttonStyle(Press())
+        }
+        .scrollDismissesKeyboard(.interactively)
+        .presentationBackground(Color.paper).presentationDetents([.height(310), .large])
+        .presentationDragIndicator(.visible)
+        .disabled(saving).interactiveDismissDisabled(saving)
+        .onChange(of: name) { issue = nil }
+        .onAppear { typing = true }
+    }
+
+    private func save() {
+        guard ready, let player = game.player else { return }
+        let client = game.api
+        let submitted = trimmed
+        saving = true
+        issue = nil
+        Task {
+            defer { saving = false }
+            do {
+                switch scope {
+                case .profile:
+                    let updated: Player = try await client.post("profile", ["name": submitted])
+                    guard game.api.token == client.token, game.player?.id == player.id else { return }
+                    guard updated.id == player.id, updated.provider == player.provider else { throw Failure("network") }
+                    game.player = updated
+                case .room(let room, let didSave):
+                    let update: Room = try await client.post("rooms/\(room.code)/participation",
+                                                             ["game": room.gameNumber, "play": true, "name": submitted])
+                    guard game.api.token == client.token, game.player?.id == player.id else { return }
+                    didSave(update)
+                }
+                dismiss()
+            } catch {
+                guard game.api.token == client.token, game.player?.id == player.id else { return }
+                switch (error as? Failure)?.code {
+                case "unauthorized":
+                    dismiss()
+                    game.handle(error)
+                case "bad_request":
+                    issue = isProfile ? String(localized: "Skriv ett namn med 1–16 tecken.")
+                                      : String(localized: "Namnet är upptaget. Välj ett annat.")
+                case "social_content":
+                    issue = String(localized: "Välj ett annat namn. Undvik länkar, kontaktuppgifter och olämpligt innehåll.")
+                case "social_limit":
+                    issue = String(localized: "Du har nått gränsen just nu. Försök igen senare.")
+                default:
+                    issue = String(localized: "Namnet kunde inte sparas. Försök igen.")
+                }
+            }
         }
     }
 }

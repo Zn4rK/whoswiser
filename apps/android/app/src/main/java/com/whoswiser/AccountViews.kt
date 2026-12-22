@@ -4,8 +4,13 @@ import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.Close
+import androidx.compose.material.icons.rounded.Edit
 import androidx.compose.material.icons.rounded.KeyboardArrowDown
 import androidx.compose.material.icons.rounded.KeyboardArrowUp
 import androidx.compose.material3.*
@@ -13,16 +18,24 @@ import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.semantics.LiveRegionMode
+import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.ExperimentalTextApi
+import androidx.compose.ui.text.TextRange
 import androidx.compose.ui.text.font.*
+import androidx.compose.ui.text.input.ImeAction
+import androidx.compose.ui.text.input.KeyboardCapitalization
+import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -150,6 +163,71 @@ internal fun PlayerTicket(
         }
         stub()
     }
+}
+
+@Composable
+internal fun EditProfileName(game: Game, page: Screen.PlayerProfile) {
+    val current = page.profile.name
+    // Saving installs the server's new name, which also dismisses the editor after a rotation.
+    var editing by rememberSaveable { mutableStateOf<String?>(null) }
+    Button(
+        onClick = { editing = current }, enabled = !game.busy,
+        colors = ButtonDefaults.buttonColors(containerColor = Color.White, contentColor = Accent),
+        contentPadding = PaddingValues(horizontal = Space.item, vertical = Space.micro),
+    ) {
+        Icon(Icons.Rounded.Edit, null, Modifier.size(17.dp))
+        Spacer(Modifier.width(Space.tight))
+        Text(txt(R.string.change_name), style = QuizType.label)
+    }
+    if (editing != current) return
+
+    var draft by rememberSaveable(stateSaver = TextFieldValue.Saver) {
+        mutableStateOf(TextFieldValue(current, TextRange(0, current.length)))
+    }
+    var attempted by rememberSaveable { mutableStateOf(false) }
+    val focus = remember { FocusRequester() }
+    val nick = ProfileName(draft.text)
+    val issue = nick.issue ?: page.nameIssue?.takeIf { attempted && !game.busy }
+    val close = { if (!game.busy) editing = null }
+    AlertDialog(
+        onDismissRequest = close,
+        title = { Title(txt(R.string.change_name), 24) },
+        text = {
+            Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()),
+                verticalArrangement = Arrangement.spacedBy(Space.tight)) {
+                OutlinedTextField(
+                    draft, {
+                        if (it.text != draft.text) attempted = false
+                        draft = it
+                    }, Modifier.fillMaxWidth().focusRequester(focus),
+                    enabled = !game.busy, singleLine = true, isError = issue != null,
+                    label = { Text(txt(R.string.player_name)) }, shape = RoundedCornerShape(ShapeSize.field.dp),
+                    trailingIcon = {
+                        if (draft.text.isNotEmpty()) IconButton(enabled = !game.busy, onClick = {
+                            draft = TextFieldValue()
+                            attempted = false
+                            focus.requestFocus()
+                        }) { Icon(Icons.Rounded.Close, txt(R.string.clear), Modifier.size(20.dp)) }
+                    },
+                    keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Words,
+                        autoCorrectEnabled = false, imeAction = ImeAction.Done),
+                )
+                Row(horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
+                    Copy(txt(issue ?: R.string.name_hint), if (issue == null) Muted else ErrorText,
+                        size = 14, modifier = Modifier.weight(1f).semantics { liveRegion = LiveRegionMode.Polite })
+                    Copy("${nick.text.length}/$PLAYER_NAME_LIMIT", if (nick.issue != null) ErrorText else Muted, size = 14)
+                }
+                LaunchedEffect(Unit) { if (!game.busy) focus.requestFocus() }
+            }
+        },
+        dismissButton = { TextButton(enabled = !game.busy, onClick = close) { Text(txt(R.string.cancel)) } },
+        confirmButton = {
+            Button(enabled = !game.busy && nick.issue == null && nick.text != current, colors = inkButtonColors(), onClick = {
+                attempted = true
+                game.rename(page, nick)
+            }) { Text(txt(if (game.busy) R.string.saving else R.string.save)) }
+        },
+    )
 }
 
 @Composable

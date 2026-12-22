@@ -37,6 +37,10 @@ final class Social {
         self.unauthorized = unauthorized
     }
 
+    func belongs(to userID: String, api: API) -> Bool {
+        active && self.userID == userID && self.api.token == api.token
+    }
+
     func invalidate() {
         active = false
         snapshot = nil
