@@ -1,0 +1,250 @@
+musf-0001 [På dansgolvet] Vilken pardans är ganska lik en snabb foxtrot? | 0) Rumba / 1) Tango / 2) Pasodoble / 3) Quickstep
+musf-0002 [Får jag lov?] Från vilket land kommer dansen rumba ursprungligen? | 0) Spanien / 1) Argentina / 2) Kuba / 3) Brasilien
+musf-0003 [Danser från världen] Vilken snabb tävlingsdans med höga knän och många sparkar har rötter i jitterbuggen? | 0) Jive / 1) Rumba / 2) Foxtrot / 3) Tango
+musf-0004 [På dansgolvet] Vem ska mannen föreställa i dansen pasodoble? | 0) En sjörövare / 1) En matador / 2) En flamingo / 3) En kung
+musf-0005 [Får jag lov?] I vilken stadsdel i New York skapades swingdansen lindy hop? | 0) Bronx / 1) Brooklyn / 2) Soho / 3) Harlem
+musf-0006 [Sextiotalets danser] Vad var ovanligt med pardansen twist när den slog igenom i början av 1960-talet? | 0) De dansande rörde inte vid varandra / 1) Den dansades i stora ringar / 2) Kvinnan förde i stället för mannen / 3) Den dansades helt utan musik
+musf-0007 [Sextiotalets danser] Vem sjöng Let's Twist Again 1961? | 0) Chuck Berry / 1) Little Richard / 2) Chubby Checker / 3) Buddy Holly
+musf-0008 [Stora tonsättare] Vad kallades den hysteri som uppstod kring en berömd ungersk pianist på 1840-talet? | 0) Chopinfebern / 1) Lisztomanin / 2) Brahmsyran / 3) Bartókvurmen
+musf-0009 [Vad betyder dansen?] Vad betyder det portugisiska ordet lambada, som gett dansen dess namn? | 0) Piskning / 1) Åska / 2) Kärlek / 3) Sommarnatt
+musf-0010 [Danser från världen] Varför kallas dansformen för linedance? | 0) Man följer linjer på golvet / 1) Alla håller i ett rep / 2) Man dansar bara rakt fram / 3) De dansande står i rader
+musf-0011 [Klapprande skor] Var på dansskorna sitter steppjärnen vid steppdans? | 0) Bara under hålfoten / 1) På skornas insidor / 2) På hälen och vid tårna / 3) Bara under hälen
+musf-0012 [Vad betyder dansen?] Vad betyder det franska ordet som gett dansen polonäs dess namn? | 0) Högtidlig / 1) Polsk / 2) Pudrad / 3) Parvis
+musf-0013 [På dansgolvet] Vilken italiensk folkdans har fått namn av att den liknar kramperna efter ett spindelbett? | 0) Tarantella / 1) Saltarello / 2) Siciliana / 3) Bergamasca
+musf-0014 [Vad betyder dansen?] Vad betyder bachata, namnet på en dans och musikstil från Dominikanska republiken? | 0) Solnedgång / 1) Gatufest / 2) Havsbris / 3) Hjärtesorg
+musf-0015 [Vid hovet] Från vilket land kommer den graciösa dansen gavott? | 0) Österrike / 1) Italien / 2) Frankrike / 3) Ryssland
+musf-0016 [På balettscenen] Vad ville 1800-talets ballerinor framstå som när de började dansa på tåspetsarna? | 0) Farliga / 1) Kungliga / 2) Osynliga / 3) Viktlösa
+musf-0017 [Tåskor och tyll] På vilket språk är de flesta av balettens fackord, som plié och pas de deux? | 0) Italienska / 1) Franska / 2) Ryska / 3) Latin
+musf-0018 [På balettscenen] Vilken fransk kung medverkade själv på balettscenen och grundade en dansakademi 1661? | 0) Henrik IV / 1) Ludvig XVI / 2) Napoleon III / 3) Ludvig XIV
+musf-0019 [Tåskor och tyll] Hur många grundläggande positioner har den klassiska baletten? | 0) Fem / 1) Tre / 2) Sju / 3) Tolv
+musf-0020 [Får jag lov?] Från vilket land kommer den hoppande kosackdansen hopak? | 0) Polen / 1) Bulgarien / 2) Ukraina / 3) Finland
+musf-0021 [Danser från världen] Vad är den franska varietédansen cancan mest känd för? | 0) Dans med eldfacklor / 1) Höga bensparkar / 2) Blixtsnabba piruetter / 3) Dans på händer
+musf-0022 [På dansgolvet] Vilken livlig keltisk dans har ett namn som troligen betyder ”snurra runt”? | 0) Polka / 1) Polska / 2) Reel / 3) Masurka
+musf-0023 [Får jag lov?] I vilken spansk region dansas ringdansen sardana? | 0) Katalonien / 1) Galicien / 2) Andalusien / 3) Baskien
+musf-0024 [Danser från världen] Vilken dansare slog igenom i pausnumret i Eurovision Song Contest i Dublin 1994? | 0) Joaquín Cortés / 1) Gene Kelly / 2) Michail Barysjnikov / 3) Michael Flatley
+musf-0025 [Scenens stjärnor] I vilken stad blev den amerikanska dansösen Joséphine Baker en stjärna på 1920-talet? | 0) Berlin / 1) London / 2) Paris / 3) Wien
+musf-0026 [På balettscenen] Vad gjorde balettdansören Rudolf Nurejev på en flygplats i Paris 1961? | 0) Dansade för de Gaulle / 1) Gav sin avskedsföreställning / 2) Friade till Margot Fonteyn / 3) Hoppade av till väst
+musf-0027 [Tåskor och tyll] Vilken avhoppad rysk dansör bildade ett berömt danspar med Margot Fonteyn på 1960-talet? | 0) Rudolf Nurejev / 1) Michail Barysjnikov / 2) Vaslav Nijinskij / 3) Sergej Djagilev
+musf-0028 [På balettscenen] Vilket djur dansade Anna Pavlova i sin mest berömda roll? | 0) En fjäril / 1) En svan / 2) En falk / 3) En hind
+musf-0029 [Tåskor och tyll] I vilken nuvarande huvudstad föddes balettstjärnan Michail Barysjnikov? | 0) Kiev / 1) Minsk / 2) Riga / 3) Tbilisi
+musf-0030 [Scenens stjärnor] Inom vilken dansform räknas amerikanskan Isadora Duncan som pionjär? | 0) Klassisk balett / 1) Steppdans / 2) Flamenco / 3) Modern dans
+musf-0031 [På balettscenen] Vilken Strindbergpjäs gjorde Birgit Cullberg balett av 1950? | 0) Fadren / 1) Fröken Julie / 2) Dödsdansen / 3) Hemsöborna
+musf-0032 [På musikalscenen] Vem spelade Eliza i My Fair Lady på Broadway men byttes ut när musikalen blev film? | 0) Julie Andrews / 1) Liza Minnelli / 2) Barbra Streisand / 3) Doris Day
+musf-0033 [Broadway och West End] Vad heter skolan i musikalen Grease? | 0) Bayside High / 1) East High / 2) Sunnydale High / 3) Rydell High
+musf-0034 [Sång och dans] Under vilket årtionde utspelar sig musikalen Grease? | 0) 1930-talet / 1) 1950-talet / 2) 1970-talet / 3) 1980-talet
+musf-0035 [Ridån går upp] På vilket språk sattes musikalen Les Misérables upp första gången, 1980? | 0) Engelska / 1) Tyska / 2) Franska / 3) Italienska
+musf-0036 [Musikaldags] Vad är huvudpersonens yrke i musikalen Hello, Dolly!? | 0) Äktenskapsmäklerska / 1) Lanthandlare / 2) Danslärare / 3) Modeskapare
+musf-0037 [På musikalscenen] Vilken författares skildring av Berlin ligger till grund för musikalen Cabaret? | 0) Erich Kästner / 1) Christopher Isherwood / 2) Graham Greene / 3) Thomas Mann
+musf-0038 [Broadway och West End] Under vilken period i USA:s historia utspelar sig musikalen Chicago? | 0) Inbördeskriget / 1) Guldrushen / 2) Förbudstiden / 3) Vietnamkriget
+musf-0039 [Sång och dans] Under vilket krig utspelar sig musikalen South Pacific? | 0) Första världskriget / 1) Koreakriget / 2) Vietnamkriget / 3) Andra världskriget
+musf-0040 [Ridån går upp] Vilken musikal fick den svenska titeln Änglar på Broadway? | 0) Guys and Dolls / 1) West Side Story / 2) Hello, Dolly! / 3) Oklahoma!
+musf-0041 [Musikaldags] Till vilket afrikanskt land skickas de unga missionärerna i musikalen The Book of Mormon? | 0) Uganda / 1) Etiopien / 2) Kongo / 3) Ghana
+musf-0042 [På musikalscenen] I vilken stad sattes The Rocky Horror Show upp för första gången 1973? | 0) New York / 1) Los Angeles / 2) Sydney / 3) London
+musf-0043 [Broadway och West End] Vilken popgrupp handlar musikalen Jersey Boys om? | 0) The Beach Boys / 1) The Temptations / 2) The Four Seasons / 3) The Monkees
+musf-0044 [Sång och dans] Vilken musikal innehåller sången Food, Glorious Food? | 0) Annie / 1) Oliver! / 2) Matilda / 3) Cats
+musf-0045 [Ridån går upp] På vilken flod går hjulångaren i musikalen Teaterbåten (Show Boat)? | 0) Mississippi / 1) Hudson / 2) Colorado / 3) Ohio
+musf-0046 [Musikaldags] Vilken sång ur musikalen Evita blev etta på den brittiska listan 1977? | 0) I Dreamed a Dream / 1) Memory / 2) Any Dream Will Do / 3) Don't Cry for Me Argentina
+musf-0047 [På musikalscenen] Vilken biblisk person har en färgstark drömrock i en tidig musikal av Andrew Lloyd Webber? | 0) Moses / 1) David / 2) Josef / 3) Noa
+musf-0048 [Broadway och West End] Vilken popstjärna skrev musiken till Disneymusikalen Aida från 2000? | 0) Phil Collins / 1) Elton John / 2) George Michael / 3) Billy Joel
+musf-0049 [Sång och dans] Vilket kärlekspar ur den grekiska mytologin står i centrum i musikalen Hadestown? | 0) Paris och Helena / 1) Orfeus och Eurydike / 2) Eros och Psyke / 3) Odysseus och Penelope
+musf-0050 [Ridån går upp] Vad heter den judiska byn i musikalen Spelman på taket? | 0) Brigadoon / 1) Pontevedro / 2) Odessa / 3) Anatevka
+musf-0051 [Musikaldags] Var bor Maria innan hon blir barnsköterska hos familjen von Trapp i Sound of Music? | 0) På ett slott / 1) På ett sjukhus / 2) I ett kloster / 3) I en skola
+musf-0052 [På musikalscenen] Hur många barn har kapten von Trapp i Sound of Music? | 0) Sju / 1) Fem / 2) Nio / 3) Fyra
+musf-0053 [Broadway och West End] Vilken sång är den mest kända ur musikalen Cats? | 0) Memory / 1) Tomorrow / 2) One Day More / 3) Cabaret
+musf-0054 [Sång och dans] Vad heter de två rivaliserande gängen i West Side Story? | 0) Mods och Rockers / 1) Jets och Sharks / 2) T-Birds och Scorpions / 3) Hawks och Tigers
+musf-0055 [Ridån går upp] Från vilken musikal kommer sången You'll Never Walk Alone? | 0) Oklahoma! / 1) South Pacific / 2) Carousel / 3) Oliver!
+musf-0056 [Musikaldags] Vem skrev sångtexterna till Jesus Christ Superstar och Evita? | 0) Elton John / 1) Don Black / 2) Stephen Sondheim / 3) Tim Rice
+musf-0057 [Musikord] Vad betyder tempobeteckningen largo? | 0) Livligt / 1) Brett och långsamt / 2) Måttligt fort / 3) Snabbt och glatt
+musf-0058 [Ur musiklexikonet] Vad betyder tempobeteckningen vivace? | 0) Sorgset / 1) Långsamt / 2) Livligt / 3) Måttligt
+musf-0059 [Noterat] Vad händer med tempot när det står accelerando i noterna? | 0) Det ökar / 1) Det minskar / 2) Det hålls exakt jämnt / 3) Det halveras
+musf-0060 [Musikens språk] Vad gör musikern med en ton när det ska spelas tremolo? | 0) Håller den så länge som möjligt / 1) Höjer den en oktav / 2) Dämpar den med handen / 3) Upprepar den mycket snabbt
+musf-0061 [Musikkunskap] Vad kallas det när en ton snabbt växlas med tonen intill, gång på gång? | 0) Paus / 1) Drill / 2) Klang / 3) Synkop
+musf-0062 [I musiksalen] Hur ska musiken spelas när det står cantabile i noterna? | 0) Sångbart / 1) Hotfullt / 2) Så svagt som möjligt / 3) Marschmässigt
+musf-0063 [Musikskolan] Vad använder en musiker en sordin till? | 0) Hålla takten / 1) Stämma strängarna / 2) Rengöra munstycket / 3) Dämpa klangen
+musf-0064 [Musikord] Vad slår stråkmusikern på strängarna med när det står col legno i noterna? | 0) Fingertopparna / 1) En liten hammare / 2) Stråkens trä / 3) Ett plektrum
+musf-0065 [Ur musiklexikonet] Vad gör stråken när en violinist spelar spiccato? | 0) Ligger helt stilla / 1) Rör sig bakom stallet / 2) Glider mycket långsamt / 3) Hoppar på strängen
+musf-0066 [Noterat] När i en opera spelas ofta ett intermezzo? | 0) Innan publiken släpps in / 1) Efter applåderna / 2) Mellan två scener / 3) Under hela slutscenen
+musf-0067 [Musikens språk] Var i ett längre musikverk hör ett preludium hemma? | 0) I början / 1) I slutet / 2) Mellan två soloverser / 3) Efter pausen
+musf-0068 [Musikkunskap] Vad kännetecknar en rapsodi? | 0) Samma ton hålls hela tiden / 1) Flera teman fogas ihop till ett stycke / 2) Den spelas utan solist och takt / 3) Den saknar melodi
+musf-0069 [I musiksalen] Vilka yrkesmäns sånger har gett barcarollen dess namn? | 0) Venetianska gondoljärer / 1) Portugisiska fiskare / 2) Schweiziska herdar / 3) Skotska vävare
+musf-0070 [Musikskolan] Vad är en berceuse, som bland andra Chopin skrev? | 0) En sorgmarsch / 1) En vaggvisa / 2) En jaktsång / 3) En bröllopsdans
+musf-0071 [Musikord] Hur ska ett impromptu låta? | 0) Som en militärmarsch / 1) Som fågelsång / 2) Som om det hittades på i stunden / 3) Som ett eko på avstånd
+musf-0072 [Ur musiklexikonet] Vad betyder det franska ordet suite, som gett den musikaliska sviten dess namn? | 0) Dans / 1) Kväll / 2) Klang / 3) Följd
+musf-0073 [Noterat] Var spelades den musik som på 1600-talet började kallas kammarmusik? | 0) I kyrkor / 1) På torg / 2) I furstliga hem / 3) Under fälttåg
+musf-0074 [Musikens språk] Vad kallas den spanska motsvarigheten till operett? | 0) Flamenco / 1) Bolero / 2) Paella / 3) Zarzuela
+musf-0075 [På operan] Vilken sorts opera är en opera buffa? | 0) Komisk / 1) Tragisk / 2) Religiös / 3) Ordlös
+musf-0076 [Musikkunskap] Vilka två röstlägen ligger barytonen mellan? | 0) Sopran och alt / 1) Tenor och bas / 2) Alt och tenor / 3) Mezzosopran och alt
+musf-0077 [I musiksalen] Vad betyder italienskans mezzo, som i mezzosopran? | 0) Mörk / 1) Kvinnlig / 2) Halv / 3) Hög
+musf-0078 [Musikskolan] Vad betyder latinets altus, som gett den låga kvinnostämman alt dess namn? | 0) Mjuk / 1) Djup / 2) Äldre / 3) Hög
+musf-0079 [Musikord] Vilket land var sist med att förbjuda den operation som gav kastratsångare? | 0) Italien / 1) Frankrike / 2) Spanien / 3) Österrike
+musf-0080 [Ur musiklexikonet] Vad betyder uttrycket punctus contra punctum, som gett kontrapunkten dess namn? | 0) Röst mot orkester / 1) Not mot not / 2) Tyst före starkt / 3) Slag efter slag
+musf-0081 [Noterat] Hur många musiker spelar i en nonett? | 0) Sju / 1) Åtta / 2) Nio / 3) Elva
+musf-0082 [Musikens språk] Hur många musiker spelar i en oktett? | 0) Fyra / 1) Åtta / 2) Sex / 3) Tio
+musf-0083 [På konsertkväll] Vad kallas låten en artist spelar när hen kommer tillbaka efter konsertens slut? | 0) Extranummer / 1) Förspel / 2) Mellanakt / 3) Soundcheck
+musf-0084 [Musikkunskap] Vilket instrument förknippas främst med fanfarer? | 0) Flöjt / 1) Violin / 2) Harpa / 3) Trumpet
+musf-0085 [I musiksalen] Vad betyder franskans pot pourri, ursprunget till musikordet potpurri, ordagrant? | 0) Söt blandning / 1) Full gryta / 2) Glad visa / 3) Rutten kruka
+musf-0086 [Operakväll] Med vilken musikalkompositör var sopranen Sarah Brightman gift? | 0) Stephen Sondheim / 1) Tim Rice / 2) Andrew Lloyd Webber / 3) Claude-Michel Schönberg
+musf-0087 [Musikskolan] Vem är det som står vid korset i den ofta tonsatta dikten Stabat mater? | 0) Maria Magdalena / 1) Jungfru Maria / 2) Aposteln Petrus / 3) Änglen Gabriel
+musf-0088 [På konsert] Vad innebär det att en artist uppträder med playback? | 0) Musik och sång är förinspelade / 1) Publiken sjunger med / 2) Artisten spelar baklänges / 3) Bandet spelar utan el
+musf-0089 [Musikord] Vad betydde det grekiska ordet choros, som ligger bakom ordet kör? | 0) Tempel / 1) Röst / 2) Dans / 3) Samling
+musf-0090 [Ur musiklexikonet] Vilken ton i en skala kallas kvinten? | 0) Den tredje / 1) Den femte / 2) Den fjärde / 3) Den sjätte
+musf-0091 [Noterat] Vad betyder italienskans toccare, som gett musikformen toccata dess namn? | 0) Springa / 1) Sjunga / 2) Vandra / 3) Beröra
+musf-0092 [Musikens språk] Vad betyder divertimento, namnet på lätta stycken av bland andra Mozart? | 0) Underhållning / 1) Omväg / 2) Morgonstund / 3) Väntan
+musf-0093 [Musikkunskap] Vad betyder det italienska ordet cantare, som gett kantaten dess namn? | 0) Sjunga / 1) Be / 2) Räkna / 3) Vandra
+musf-0094 [I musiksalen] Vad betyder latinets sonare, som ligger bakom ordet sonat? | 0) Sova / 1) Tävla / 2) Klinga / 3) Dansa
+musf-0095 [Musikskolan] Vad anger den undre siffran i en taktart, till exempel fyran i 3/4? | 0) Hur många takter stycket har / 1) Vilket notvärde som utgör slaget / 2) Hur starkt man ska spela / 3) Hur många musiker som behövs
+musf-0096 [Aria och drama] Vem komponerade operan Così fan tutte, ”Så gör de alla”? | 0) Gioacchino Rossini / 1) Giuseppe Verdi / 2) Joseph Haydn / 3) Wolfgang Amadeus Mozart
+musf-0097 [Från operascenen] Vem komponerade operan Norma? | 0) Vincenzo Bellini / 1) Gaetano Donizetti / 2) Giacomo Puccini / 3) Gioacchino Rossini
+musf-0098 [Opera i världen] Vad innehåller flaskan som Nemorino köper i Donizettis opera Kärleksdrycken? | 0) Hostmedicin / 1) Honung / 2) Källvatten / 3) Rödvin
+musf-0099 [Operakunskap] På vilken ö utspelar sig Mascagnis opera Cavalleria rusticana? | 0) Sardinien / 1) Sicilien / 2) Korsika / 3) Kreta
+musf-0100 [Bakom ridån] Vem komponerade operan Hoffmanns äventyr? | 0) Charles Gounod / 1) Georges Bizet / 2) Jacques Offenbach / 3) Richard Wagner
+musf-0101 [På operan] Från vilken opera av Léo Delibes kommer Blomsterduetten? | 0) Carmen / 1) Lakmé / 2) Manon / 3) Werther
+musf-0102 [Operakväll] Vem komponerade operan Simson och Delila? | 0) Hector Berlioz / 1) Jules Massenet / 2) Giuseppe Verdi / 3) Camille Saint-Saëns
+musf-0103 [Aria och drama] Vilken rysk tonsättare skrev operan Furst Igor? | 0) Aleksandr Borodin / 1) Modest Musorgskij / 2) Pjotr Tjajkovskij / 3) Michail Glinka
+musf-0104 [Från operascenen] Vilket spelkort har gett namn åt en opera av Tjajkovskij? | 0) Hjärter kung / 1) Ruter knekt / 2) Spader dam / 3) Klöver ess
+musf-0105 [Opera i världen] Vem gjorde opera av Pusjkins versroman Eugen Onegin? | 0) Aleksandr Borodin / 1) Sergej Prokofjev / 2) Nikolaj Rimskij-Korsakov / 3) Pjotr Tjajkovskij
+musf-0106 [Operakunskap] Vilken författares pjäs bygger Richard Strauss opera Salome på? | 0) Henrik Ibsens / 1) August Strindbergs / 2) Oscar Wildes / 3) Anton Tjechovs
+musf-0107 [Bakom ridån] Vem komponerade operan Rosenkavaljeren? | 0) Richard Strauss / 1) Johann Strauss den yngre / 2) Franz Lehár / 3) Gustav Mahler
+musf-0108 [På operan] Vem komponerade operan Wozzeck, med premiär 1925? | 0) Kurt Weill / 1) Alban Berg / 2) Paul Hindemith / 3) Béla Bartók
+musf-0109 [Operakväll] Vad har titelfiguren i Benjamin Brittens opera Peter Grimes för yrke? | 0) Fiskare / 1) Smed / 2) Präst / 3) Fyrvaktare
+musf-0110 [Aria och drama] Vilket brittiskt radarpar skapade operetten Mikadon? | 0) Rodgers och Hammerstein / 1) Lerner och Loewe / 2) Rice och Lloyd Webber / 3) Gilbert och Sullivan
+musf-0111 [Från operascenen] Vilken Shakespearetragedi blev Verdis näst sista opera? | 0) Hamlet / 1) Othello / 2) Kung Lear / 3) Julius Caesar
+musf-0112 [Opera i världen] Vilken tonsättare gjorde opera av legenden om den flygande holländaren? | 0) Carl Maria von Weber / 1) Giuseppe Verdi / 2) Richard Wagner / 3) Felix Mendelssohn
+musf-0113 [Operakunskap] Vad söker Parsifal efter i de medeltida riddarberättelser som Wagners sista opera bygger på? | 0) De vises sten / 1) Den heliga graal / 2) Nibelungarnas guld / 3) Det gyllene skinnet
+musf-0114 [Bakom ridån] Vad gjuter Max och Kaspar enligt ett magiskt recept i operan Friskytten? | 0) Kulor / 1) Mynt / 2) Ringar / 3) Kyrkklockor
+musf-0115 [På operan] Vilken tjeckisk tonsättare skrev den komiska operan Brudköpet? | 0) Antonín Dvořák / 1) Leoš Janáček / 2) Bohuslav Martinů / 3) Bedřich Smetana
+musf-0116 [Operakväll] Vem riktar sig Lauretta till i Puccinis berömda aria O mio babbino caro? | 0) Sin älskare / 1) Sin präst / 2) Sin far / 3) Sin bror
+musf-0117 [Aria och drama] Vem komponerade operan Orfeus och Eurydike, uruppförd i Wien 1762? | 0) Christoph Willibald Gluck / 1) Wolfgang Amadeus Mozart / 2) Georg Friedrich Händel / 3) Antonio Vivaldi
+musf-0118 [Från operascenen] Vilken saga bygger Rossinis opera La Cenerentola på? | 0) Törnrosa / 1) Snövit / 2) Mästerkatten i stövlar / 3) Askungen
+musf-0119 [Opera i världen] Vilken tonsättare skrev sagooperan Rusalka? | 0) Bedřich Smetana / 1) Antonín Dvořák / 2) Edvard Grieg / 3) Béla Bartók
+musf-0120 [Operakunskap] Var hittade Leoš Janáček berättelsen till operan Den listiga lilla räven? | 0) I en jakthandbok / 1) I en gammal psalmbok / 2) I en tidning / 3) I ett brev
+musf-0121 [Bakom ridån] Vem gjorde opera av Goethes roman om den unge Werther? | 0) Hector Berlioz / 1) Franz Schubert / 2) Camille Saint-Saëns / 3) Jules Massenet
+musf-0122 [På operan] Vad betyder titeln på Verdis opera La traviata? | 0) Den vilseförda / 1) Den trogna / 2) Den förklädda / 3) Den fattiga
+musf-0123 [Operakväll] Vilken sjukdom lider Mimì av i Puccinis La bohème? | 0) Malaria / 1) Tuberkulos / 2) Kolera / 3) Smittkoppor
+musf-0124 [Aria och drama] Vad eldar Rodolfo upp för att få värme i kaminen i La bohème? | 0) En stol / 1) Sina skor / 2) Ett manuskript / 3) En gammal tavla
+musf-0125 [Från operascenen] Vad har Mario Cavaradossi för yrke i Puccinis opera Tosca? | 0) Skådespelare / 1) Läkare / 2) Tonsättare / 3) Målare
+musf-0126 [Opera i världen] I vilken Verdiopera sjungs arian La donna è mobile? | 0) Aida / 1) Rigoletto / 2) Nabucco / 3) La traviata
+musf-0127 [Operakunskap] Censuren stoppade en opera om mordet på Gustav III. Vart flyttades handlingen? | 0) Boston / 1) Neapel / 2) London / 3) Sankt Petersburg
+musf-0128 [Bakom ridån] Varför klär Leonora ut sig till man i operan Fidelio? | 0) För att slåss i kriget / 1) För att få arbeta som musiker / 2) För att befria sin make ur fängelset / 3) För att undkomma en friare
+musf-0129 [På operan] Vilket hemligt sällskaps ritualer har påverkat Mozarts Trollflöjten? | 0) Tempelriddarnas / 1) Illuminaternas / 2) Rosenkorsarnas / 3) Frimurarnas
+musf-0130 [Tåskor och tyll] Vem komponerade baletten Askungen, uruppförd på Bolsjojteatern 1945? | 0) Igor Stravinskij / 1) Aram Chatjaturjan / 2) Sergej Prokofjev / 3) Dmitrij Sjostakovitj
+musf-0131 [Operakväll] Vem komponerade den komiska operetten Orfeus i underjorden 1858? | 0) Johann Strauss den yngre / 1) Jacques Offenbach / 2) Franz Lehár / 3) Arthur Sullivan
+musf-0132 [Klassiskt] Vem komponerade orkesterstycket Trollkarlens lärling, känt från Disneys Fantasia? | 0) Paul Dukas / 1) Claude Debussy / 2) Modest Musorgskij / 3) Maurice Ravel
+musf-0133 [I orkestern] Vad består rytminstrumentet claves av? | 0) En ihålig kokosnöt / 1) Två träpinnar / 2) Små bjällror på en ring / 3) En kedja med snäckor
+musf-0134 [Bland instrumenten] Vilka djur ska ha urholkat trästammen i en äkta didgeridoo? | 0) Hackspettar / 1) Möss / 2) Bin / 3) Termiter
+musf-0135 [Spela upp!] Vilket är det största av alla musikinstrument? | 0) Flygeln / 1) Kontrabasen / 2) Orgeln / 3) Harpan
+musf-0136 [Instrumentkunskap] Hur hålls en cello när man spelar? | 0) Mellan knäna / 1) Under hakan / 2) Över axeln / 3) Liggande i famnen
+musf-0137 [Ton och klang] Vad är det som skapar luftflödet i ett dragspel? | 0) Bälgen / 1) En fläkt / 2) Spelarens andedräkt / 3) En vattenpump
+musf-0138 [I orkestern] Hur får man fram toner ur ett munspel? | 0) Man knäpper med tungan / 1) Man nynnar i det / 2) Man blåser och suger / 3) Man vevar på en vev
+musf-0139 [Bland instrumenten] Vilket instrument är en blandning av munspel och små pianotangenter? | 0) Celesta / 1) Okarina / 2) Dulcimer / 3) Melodika
+musf-0140 [Spela upp!] Hur får spelaren luft till ett harmonium av den äldre sorten? | 0) Genom att blåsa / 1) Genom att trampa / 2) Genom att veva / 3) Genom att dra i ett rep
+musf-0141 [Instrumentkunskap] Vilket instrument är djupast i träblåsfamiljen? | 0) Engelskt horn / 1) Basklarinett / 2) Kontrafagott / 3) Oboe
+musf-0142 [Ton och klang] Vilket instrument är flygelhornet ett mjukare alternativ till inom jazzen? | 0) Trumpeten / 1) Saxofonen / 2) Klarinetten / 3) Trombonen
+musf-0143 [I orkestern] Var brukar stora klockspel, carillon, vara placerade? | 0) På skepp / 1) I orkesterdiken / 2) I källare / 3) I torn
+musf-0144 [Bland instrumenten] Vad kallas säckpipans ackompanjerande pipor, som bara spelar en enda ton? | 0) Diskanter / 1) Borduner / 2) Kvinter / 3) Ventiler
+musf-0145 [Spela upp!] Vad är det som ger virveltrumman dess smattrande ljud? | 0) Små stenar i trumman / 1) Bjällror på kanten / 2) Vatten under skinnet / 3) Metallsträngar mot skinnet
+musf-0146 [Instrumentkunskap] Från vilket lands militärmusik kom bastrumman till den västerländska konstmusiken? | 0) Ryssland / 1) Turkiet / 2) Kina / 3) Skottland
+musf-0147 [Ton och klang] Vilken kroppsdel från en åsna användes i föregångaren till slagverket vibraslap? | 0) Käken / 1) Hoven / 2) Svansen / 3) Örat
+musf-0148 [I orkestern] Vad brukar stålinstrumentet hang sägas likna? | 0) En cykelhjälm / 1) En ananas / 2) Ett flygande tefat / 3) En roddbåt
+musf-0149 [Bland instrumenten] Vilket djurs huvud har gett den mongoliska fiolen morin khuur dess smeknamn? | 0) Kamelens / 1) Örnens / 2) Hästens / 3) Vargens
+musf-0150 [Spela upp!] I vilket land har stränginstrumentet guqin traditionellt haft den högsta statusen? | 0) Kina / 1) Japan / 2) Sydkorea / 3) Vietnam
+musf-0151 [Instrumentkunskap] I vilken stad uppfanns vattenorgeln, hydraulis, på 200-talet före vår tideräkning? | 0) Rom / 1) Aten / 2) Babylon / 3) Alexandria
+musf-0152 [Ton och klang] Vilken frukt brukar lutans klanglåda liknas vid, skuren på mitten? | 0) En banan / 1) Ett päron / 2) En citron / 3) Ett äpple
+musf-0153 [I orkestern] I vilken musikstil är pedal steel guitar särskilt vanlig? | 0) Country / 1) Reggae / 2) Punk / 3) Techno
+musf-0154 [Bland instrumenten] Av vilket material är slaginstrumentet triangel gjord? | 0) Trä / 1) Metall / 2) Glas / 3) Horn
+musf-0155 [Spela upp!] Under vilken epok var det böjda blåsinstrumentet krumhorn populärt? | 0) Antiken / 1) Barocken / 2) Renässansen / 3) Romantiken
+musf-0156 [Instrumentkunskap] Vilket asiatiskt slaginstrument är orkesterns tamtam en variant av? | 0) Bongotrumman / 1) Marimban / 2) Kastanjetten / 3) Gongen
+musf-0157 [På konserthuset] Vad var orkestern i de antika grekiska teatrarna, där ordet har sitt ursprung? | 0) Den högsta läktarraden / 1) Ytan nedanför läktaren / 2) Biljettluckan / 3) Taket över scenen
+musf-0158 [Sånger från världen] På vilket språk skrevs texten till Kanadas nationalsång ursprungligen? | 0) Franska / 1) Engelska / 2) Latin / 3) Inuktitut
+musf-0159 [Alla sjunger] Vilket nordiskt land har två nationalsånger, varav en främst spelas för kungahuset? | 0) Norge / 1) Finland / 2) Island / 3) Danmark
+musf-0160 [En sång om] Vilket land har en nationalsång vars titel betyder ”Bergens land, land vid floden”? | 0) Schweiz / 1) Slovenien / 2) Österrike / 3) Tyskland
+musf-0161 [Kända melodier] På vilket språk skrevs Irlands nationalsång ursprungligen? | 0) Iriska / 1) Latin / 2) Skotsk gaeliska / 3) Engelska
+musf-0162 [Sånger från världen] Vem brukar inte sjunga med när den brittiska nationalsången sjungs? | 0) Premiärministern / 1) Ärkebiskopen / 2) Monarken / 3) Prinsen av Wales
+musf-0163 [Alla sjunger] Vilken brittisk patriotisk sång har melodi från en av Edward Elgars marscher? | 0) Rule, Britannia! / 1) Land of Hope and Glory / 2) God Save the King / 3) Scotland the Brave
+musf-0164 [En sång om] Vad betydde doodle i Yankee Doodle när sången kom till? | 0) Ungefär dumbom / 1) Ungefär hjälte / 2) Ungefär trumslagare / 3) Ungefär bonde
+musf-0165 [Kända melodier] Från vilket land kommer visan Kalinka? | 0) Polen / 1) Bulgarien / 2) Grekland / 3) Ryssland
+musf-0166 [Sånger från världen] Vilken engelsk kung sägs enligt legenden ha skrivit Greensleeves? | 0) Richard Lejonhjärta / 1) Henrik VIII / 2) Karl I / 3) Georg III
+musf-0167 [Alla sjunger] Vilket djur handlar den mexikanska sången La Cucaracha om? | 0) En åsna / 1) En tupp / 2) En kackerlacka / 3) En skallerorm
+musf-0168 [En sång om] Vem gjorde den mexikanska folksången La Bamba till rockhit 1958? | 0) Ritchie Valens / 1) Buddy Holly / 2) Carlos Santana / 3) Eddie Cochran
+musf-0169 [Kända melodier] Från vilket land kommer folksången Guantanamera? | 0) Spanien / 1) Kuba / 2) Mexiko / 3) Colombia
+musf-0170 [Sånger från världen] Vilken italienare gjorde Volare till en hit 1958? | 0) Domenico Modugno / 1) Adriano Celentano / 2) Andrea Bocelli / 3) Eros Ramazzotti
+musf-0171 [Alla sjunger] Vilken tysk sång älskades av soldater på båda sidor under andra världskriget? | 0) Edelweiss / 1) O Tannenbaum / 2) 99 Luftballons / 3) Lili Marleen
+musf-0172 [En sång om] Vilken brittisk sångerska gjorde We'll Meet Again känd under andra världskriget? | 0) Shirley Bassey / 1) Petula Clark / 2) Vera Lynn / 3) Dusty Springfield
+musf-0173 [Kända melodier] Vilken stads inofficiella ”nationalsång” är When the Saints Go Marching In? | 0) New Orleans / 1) Memphis / 2) Chicago / 3) Las Vegas
+musf-0174 [Sånger från världen] Vad är det Édith Piaf sjunger att hon inte gör i titeln Non, je ne regrette rien? | 0) Glömmer någon / 1) Fruktar döden / 2) Ångrar något / 3) Saknar Paris
+musf-0175 [Alla sjunger] Från vilket land kom Jacques Brel, som skrev Ne me quitte pas? | 0) Frankrike / 1) Belgien / 2) Schweiz / 3) Kanada
+musf-0176 [En sång om] Vilken duo gjorde den peruanska melodin El cóndor pasa världskänd 1970? | 0) Sonny & Cher / 1) The Everly Brothers / 2) The Righteous Brothers / 3) Simon & Garfunkel
+musf-0177 [Kända melodier] Efter vilken sorts sak fick en japansk hitlåt från 1961 namnet Sukiyaki i väst? | 0) Ett tempel / 1) En vulkan / 2) En brottningsstil / 3) En maträtt
+musf-0178 [Sånger från världen] Vilken sydafrikansk sångerska fick en internationell hit med Pata Pata 1967? | 0) Cesária Évora / 1) Angélique Kidjo / 2) Miriam Makeba / 3) Brenda Fassie
+musf-0179 [Alla sjunger] Från vilket land kommer originalet till The Lion Sleeps Tonight? | 0) Kenya / 1) Sydafrika / 2) Tanzania / 3) Nigeria
+musf-0180 [En sång om] Vad gör arbetarna i Harry Belafontes kända sång Day-O? | 0) Lastar bananer / 1) Fiskar tonfisk / 2) Skördar kaffe / 3) Bygger en järnväg
+musf-0181 [Kända melodier] Från vilket land kommer folkvisan bakom julsången Carol of the Bells? | 0) Irland / 1) Ukraina / 2) Tjeckien / 3) Österrike
+musf-0182 [Ton och klang] Vilket instrument är concertinan en engelsk variant av? | 0) Dragspel / 1) Flöjt / 2) Gitarr / 3) Trumpet
+musf-0183 [Stora tonsättare] Var hörde den trettonårige Mozart körverket Miserere av Allegri? | 0) I Notre-Dame / 1) I Stefansdomen / 2) I Sixtinska kapellet / 3) I Westminster Abbey
+musf-0184 [Sånger från världen] Vad är det som hyllas i den tyska julsången O Tannenbaum? | 0) Snön / 1) Stjärnan / 2) Tomten / 3) Granen
+musf-0185 [Alla sjunger] Vilken svensk supvisa sjungs till melodin från Battle Hymn of the Republic? | 0) Helan går / 1) Halta Lottas krog / 2) Fredmans epistel nr 1 / 3) Bordeaux, Bordeaux
+musf-0186 [En sång om] För vilken ung filmstjärna skrevs sången Over the Rainbow? | 0) Shirley Temple / 1) Ginger Rogers / 2) Judy Garland / 3) Doris Day
+musf-0187 [Kända melodier] Vem komponerade marschen Stars and Stripes Forever, USA:s nationalmarsch? | 0) John Philip Sousa / 1) Scott Joplin / 2) Irving Berlin / 3) George M. Cohan
+musf-0188 [Sånger från världen] Vad är tico-tico i den brasilianska låten Tico-Tico no Fubá? | 0) En maträtt / 1) En dans / 2) En väggklocka / 3) En fågel
+musf-0189 [På konserthuset] Vilket djur blir uppätet av vargen i Peter och vargen? | 0) Ankan / 1) Katten / 2) Grisen / 3) Hunden
+musf-0190 [Virtuoser] Vilket instrument spelade underbarnet Yehudi Menuhin? | 0) Piano / 1) Cello / 2) Flöjt / 3) Violin
+musf-0191 [I solistens stol] Vilket instrument spelade Mstislav Rostropovitj? | 0) Piano / 1) Cello / 2) Violin / 3) Klarinett
+musf-0192 [Klassiska stjärnor] Vad ledde till att sångaren Andrea Bocelli blev helt blind vid 12 års ålder? | 0) En bilkrock / 1) En bergsklättring / 2) En fotbollsolycka / 3) En brand
+musf-0193 [Virtuoser] Vilken sopran sjöng Time to Say Goodbye tillsammans med Andrea Bocelli? | 0) Montserrat Caballé / 1) Kiri Te Kanawa / 2) Sarah Brightman / 3) Anna Netrebko
+musf-0194 [I solistens stol] Inom vilken idrott drömde den unge Luciano Pavarotti om en karriär? | 0) Cykling / 1) Boxning / 2) Simning / 3) Fotboll
+musf-0195 [Klassiska stjärnor] Vilket instrument är den kinesiske stjärnan Lang Lang känd för? | 0) Violin / 1) Piano / 2) Cello / 3) Harpa
+musf-0196 [Virtuoser] I vilken Spielbergfilm spelar Itzhak Perlman violinsolona? | 0) Schindler's List / 1) E.T. / 2) Rädda menige Ryan / 3) München
+musf-0197 [I solistens stol] Från vilket land kommer dirigenten Gustavo Dudamel? | 0) Argentina / 1) Venezuela / 2) Mexiko / 3) Spanien
+musf-0198 [Klassiska stjärnor] I vilken sport tävlade violinisten Vanessa-Mae i vinter-OS 2014? | 0) Alpin skidåkning / 1) Konståkning / 2) Curling / 3) Skidskytte
+musf-0199 [Virtuoser] Från vilket land kommer violinisten och orkesterledaren André Rieu? | 0) Frankrike / 1) Österrike / 2) Belgien / 3) Nederländerna
+musf-0200 [I solistens stol] Vilken röst hade den svenske operasångaren Nicolai Gedda? | 0) Bas / 1) Baryton / 2) Tenor / 3) Kontratenor
+musf-0201 [Klassiska stjärnor] Vilket instrument ville spanjoren Andrés Segovia göra rumsrent i klassisk musik? | 0) Dragspelet / 1) Saxofonen / 2) Munspelet / 3) Gitarren
+musf-0202 [Virtuoser] Varför spelar slagverkaren Evelyn Glennie ofta barfota? | 0) Hon är döv och känner vibrationerna / 1) Hon följer en skotsk tradition / 2) Hon spelar trumma med tårna / 3) Skorna stör inspelningarna
+musf-0203 [I solistens stol] Vad blev sopranen Florence Foster Jenkins berömd för? | 0) Att hon sjöng på elva språk / 1) Att hon sjöng så dåligt / 2) Att hon alltid var maskerad / 3) Att hon sjöng ovanligt lågt
+musf-0204 [Klassiska stjärnor] Vilken berömd tonsättares syster komponerade över 460 egna verk? | 0) Robert Schumanns / 1) Franz Schuberts / 2) Felix Mendelssohns / 3) Johannes Brahms
+musf-0205 [Virtuoser] På vilket operahus blev Marian Anderson 1955 den första svarta sångaren i en huvudroll? | 0) La Scala / 1) Covent Garden / 2) Wiener Staatsoper / 3) Metropolitan
+musf-0206 [Stora händer] Vilken kroppsdel var tonsättaren och pianisten Rachmaninov omtalad för? | 0) Sina stora händer / 1) Sitt långa skägg / 2) Sina små fötter / 3) Sin långa näsa
+musf-0207 [Mästerverk] Var sitter musikerna när de spelar en berömd stråkkvartett av Karlheinz Stockhausen? | 0) I varsin båt / 1) I varsin helikopter / 2) I varsitt torn / 3) I varsin tågvagn
+musf-0208 [Klassiskt] Vilken sorts musik är amerikanen John Philip Sousa mest känd för? | 0) Operor / 1) Valser / 2) Marscher / 3) Psalmer
+musf-0209 [Stora tonsättare] Inom vilken musikstil kallades Scott Joplin kung? | 0) Blues / 1) Swing / 2) Gospel / 3) Ragtime
+musf-0210 [På konserthuset] Vilka var eleverna på barnhemmet i Venedig där Vivaldi undervisade i violin? | 0) Blinda pojkar / 1) Flickor / 2) Blivande präster / 3) Adelsmäns söner
+musf-0211 [Mästerverk] Vilket yrke ville Hector Berlioz far att sonen skulle utbilda sig till? | 0) Läkare / 1) Advokat / 2) Präst / 3) Officer
+musf-0212 [Klassiskt] Vad fick Georges Bizet aldrig uppleva? | 0) Att bo i Rom / 1) Att vinna Rompriset / 2) Carmens stora framgång / 3) Att få en opera uppförd
+musf-0213 [Stora tonsättare] Från vilket land kom tonsättaren och folkmusiksamlaren Béla Bartók? | 0) Polen / 1) Bulgarien / 2) Ungern / 3) Tjeckien
+musf-0214 [På konserthuset] Vad ska ha inspirerat Chopin till Minutvalsen? | 0) En klocka som slog tolv / 1) Ett tåg som kom för sent / 2) En katt på klaviaturen / 3) En hund som jagade sin svans
+musf-0215 [Mästerverk] Vilken stads fall sägs ha påverkat Chopins Revolutionsetyd? | 0) Warszawa / 1) Paris / 2) Wien / 3) Moskva
+musf-0216 [Klassiskt] Vilka porträtterade Edward Elgar i sina Enigmavariationer? | 0) Brittiska kungar / 1) Sina vänner / 2) Planeterna / 3) Shakespeares hjältar
+musf-0217 [Stora tonsättare] Var befann sig Olivier Messiaen när Kvartett för tidens ände kom till? | 0) I ett kloster / 1) På ett fartyg / 2) I ett krigsfångeläger / 3) I Bastiljen
+musf-0218 [På konserthuset] Vilket soloinstrument är Joaquín Rodrigos Concierto de Aranjuez skriven för? | 0) Gitarr / 1) Piano / 2) Harpa / 3) Trumpet
+musf-0219 [Mästerverk] Vilken skotsk naturscen inspirerade Mendelssohn till ouvertyren Hebriderna? | 0) Loch Ness / 1) Ben Nevis / 2) Klipporna vid Dover / 3) Fingals grotta
+musf-0220 [Klassiskt] Vilken fisk har gett namn åt en kvintett av Franz Schubert? | 0) Laxen / 1) Forellen / 2) Gäddan / 3) Karpen
+musf-0221 [Stora tonsättare] Hur många sånger ingår i Schuberts sångcykel Winterreise? | 0) 6 / 1) 24 / 2) 12 / 3) 100
+musf-0222 [Röster från världen] Vad höll Luciano Pavarotti alltid i handen under sina solokonserter? | 0) En näsduk / 1) En ros / 2) En taktpinne / 3) Ett nothäfte
+musf-0223 [Stora stjärnor] Vilken grekisk redare hade Maria Callas en känd kärlekshistoria med? | 0) Stavros Niarchos / 1) Georg Papadopoulos / 2) Spiros Latsis / 3) Aristoteles Onassis
+musf-0224 [I orkestern] Hur många strängar har en ukulele? | 0) Tre / 1) Fem / 2) Fyra / 3) Sex
+musf-0225 [Världsmusik] Vilken sångerska kallades Mama Africa? | 0) Miriam Makeba / 1) Cesária Évora / 2) Tina Turner / 3) Nina Simone
+musf-0226 [Scenens stjärnor] Varför kallades Cesária Évora från Kap Verde för Barfotadivan? | 0) Hon sålde skor som ung / 1) Hon dansade på glödande kol / 2) Hon uppträdde gärna utan skor / 3) Hon växte upp på en strand
+musf-0227 [Röster från världen] Vilken musikstil var portugisiskan Amália Rodrigues drottning av? | 0) Flamenco / 1) Fado / 2) Samba / 3) Tango
+musf-0228 [Stora stjärnor] Vilken musikstil blev Carlos Gardel den första superstjärnan inom? | 0) Salsa / 1) Bossa nova / 2) Mambo / 3) Tango
+musf-0229 [Världsmusik] Vilket instrument spelade tangons förnyare Ástor Piazzolla? | 0) Violin / 1) Klarinett / 2) Gitarr / 3) Bandoneon
+musf-0230 [Scenens stjärnor] På vilket Paul Simon-album medverkar den sydafrikanska kören Ladysmith Black Mambazo? | 0) Still Crazy After All These Years / 1) Graceland / 2) Hearts and Bones / 3) One-Trick Pony
+musf-0231 [Röster från världen] Vad betyder Piaf, Édith Piafs artistnamn, i fransk slang? | 0) Ros / 1) Gatsten / 2) Sparv / 3) Regn
+musf-0232 [Stora stjärnor] Vilket ursprung hade den franske sångaren Charles Aznavours familj? | 0) Armeniskt / 1) Grekiskt / 2) Italienskt / 3) Ungerskt
+musf-0233 [Världsmusik] Från vilket land kommer flamencogruppen Gipsy Kings? | 0) Spanien / 1) Portugal / 2) Mexiko / 3) Frankrike
+musf-0234 [Scenens stjärnor] Vilken musikstils drottning kallas kubanskan Celia Cruz? | 0) Reggaens / 1) Salsans / 2) Sambans / 3) Calypsons
+musf-0235 [Röster från världen] Från vilket land kommer sångerskan Nana Mouskouri? | 0) Grekland / 1) Turkiet / 2) Cypern / 3) Israel
+musf-0236 [Stora stjärnor] Från vilket land kommer sångerskan Enya? | 0) Island / 1) Skottland / 2) Irland / 3) Kanada
+musf-0237 [Världsmusik] Vad hette Harry Belafontes album från 1956 som sålde i över en miljon exemplar? | 0) Reggae / 1) Island Records / 2) Kingston Town / 3) Calypso
+musf-0238 [Scenens stjärnor] Vilken film- och tv-series berömda ledmotiv skrev argentinaren Lalo Schifrin? | 0) Mission: Impossible / 1) James Bond / 2) Star Trek / 3) Arkiv X
+musf-0239 [Berömda scener] I vilken stad ligger balettens och operans Mariinskijteatern? | 0) Moskva / 1) Sankt Petersburg / 2) Kiev / 3) Odessa
+musf-0240 [I salongen] I vilken stad ligger det berömda operahuset Teatro Colón? | 0) Madrid / 1) Lissabon / 2) Buenos Aires / 3) Havanna
+musf-0241 [Konsertlokaler] Vilket jubileum firades när Opéra Bastille i Paris invigdes 1989? | 0) Eiffeltornet fyllde 100 år / 1) 200 år sedan Bastiljen stormades / 2) 100 år sedan Hugos död / 3) 300 år sedan Molières födelse
+musf-0242 [Berömda scener] I vilken sorts byggnad hålls operafestivalen i finländska Nyslott? | 0) En fästning / 1) En katedral / 2) En järnvägsstation / 3) En sågverkshall
+musf-0243 [I salongen] Vad var konsertarenan Dalhalla innan den blev scen? | 0) En koppargruva / 1) Ett skjutfält / 2) En hoppbacke / 3) Ett kalkbrott
+musf-0244 [Konsertlokaler] I vilken tysk stad ligger operahuset Semperoper? | 0) Leipzig / 1) München / 2) Dresden / 3) Hamburg
+musf-0245 [Berömda scener] Vad är Wiener Sängerknaben? | 0) En dansgrupp / 1) En stråkorkester / 2) En operasal / 3) En gosskör
+musf-0246 [I salongen] Vilka kunde först 1997 bli medlemmar i Wienerfilharmonikerna? | 0) Utlänningar / 1) Slagverkare / 2) Kvinnor / 3) Musiker under 30 år
+musf-0247 [Konsertlokaler] Med vilket fartyg skulle London Symphony Orchestra ha rest till New York 1912? | 0) Titanic / 1) Lusitania / 2) Mauretania / 3) Queen Mary
+musf-0248 [Berömda scener] Vad hade Berlinerfilharmonikernas första fasta lokal varit tidigare? | 0) Ett badhus / 1) En rullskridskobana / 2) En fabrik / 3) En kyrka
+musf-0249 [I salongen] I vilken stad ligger Musikverein med sin gyllene sal? | 0) Berlin / 1) Prag / 2) Wien / 3) Budapest
+musf-0250 [Konsertlokaler] I vilken stad ligger jazzklubben Ronnie Scott's? | 0) New York / 1) London / 2) Chicago / 3) Paris

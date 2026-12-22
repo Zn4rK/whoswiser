@@ -128,3 +128,182 @@ vetd-0138  # time for natural verdigris varies widely
 kopd-0098  # white hair lacks pigment; the claim that it is light yellow is misleading
 vard-0152  # legend usually says vultures
 vard-0225  # origin of new year's resolutions is usually traced to antiquity
+geof-0150  # Moscow-Madrid is clearly shorter than Chile
+flae-0050  # pink was dropped for lack of fabric, not because it was hard to print
+flae-0153  # Morocco's flag before 1915 was normally plain red
+flae-0164  # front side of Iraq's flag is a disputed convention
+kunf-0084  # the Versailles mirrors were made in France
+kunf-0204  # sources say Charlemagne tried to learn to write as an adult
+kope-0179  # sources differ on the share of the cerebrum
+ryme-0180  # a quarter of the arc, not of the area of the sky
+lite-0034  # Buck is taken to the Yukon; the options only offer Alaska
+lite-0137  # Sal and Dean mostly travel by car
+barf-0122  # rule changed in 2021
+barf-0123  # older ski fragments are known from Russia
+rymf-0149  # the German lyrics say UFOs, not missiles
+spre-0029  # shaky etymology
+hise-0199  # sources give a different reason
+hise-0242  # corn cobs are the better known answer
+tekf-0075  # Petri dish had a lid from the start
+tekf-0093  # Tupper used polyethylene in the 1940s, not 1938
+tekf-0180  # greenhouse air does not hold more carbon dioxide by itself
+litf-0237  # the verses are not in the Quran itself
+vete-0178  # the Wrights mainly studied buzzards
+myte-0238  # the horse was given by the film company
+geoe-0226  # Soviet citizens needed permits as well
+sprf-0238  # aspirin is not the general word nearly everywhere
+kone-0094  # unconfirmed tradition
+mytf-0198  # the wolves chase the sun and moon
+spre-0013  # nylon was never registered as a trade mark
+hise-0236  # confusing premise
+muse-0097  # not the group's first single, and released in 1965
+spee-0010  # the usual Risk tip is about Australia
+spee-0190  # sources differ on the year of the Lego wheel
+file-0159  # shrek means fright in Yiddish
+matf-0042  # dubious allergy claim
+spef-0143  # the usual explanation is a trade mark conflict
+musf-0183  # Mozart was 14
+tvsf-0157  # the question contains the answer
+tvse-0233  # the title gives the answer
+tvsf-0177  # the title gives the answer
+mate-0249  # the word is usually traced to Norfolk
+forf-0131  # sources differ on year
+forf-0194  # year uncertain
+forf-0073  # disputed original meaning
+fore-0239  # Philips' first shaver came in 1939
+spof-0062  # record that has already moved
+fdnf-0227  # no reliable first sleeping bag
+flaf-0170  # same fact as myte-0188
+spee-0097  # same fact as spea-0001
+djuf-0005  # same fact as vard-0224
+kopf-0039  # same fact as spr-0121
+flaf-0161  # same fact as fdne-0122
+nate-0216  # same fact as matf-0004
+fdnf-0237  # same fact as geo-0010
+hisf-0191  # same fact as geob-0115
+musf-0159  # same fact as flaf-0096
+fdne-0096  # same fact as barc-0214
+flae-0166  # same fact as vard-0131
+flaf-0003  # same fact as flaa-0231
+natf-0206  # same fact as natb-0190
+djue-0038  # same fact as djue-0073
+fdnf-0060  # same fact as kopb-0239
+tvsf-0218  # same fact as geod-0245
+barf-0045  # same fact as mat-0018
+tekf-0121  # same fact as vetd-0167
+teke-0141  # same fact as veta-0197
+djue-0140  # same fact as djuf-0206
+geof-0166  # same fact as natc-0147
+ryme-0064  # same fact as hisa-0081
+hisf-0215  # same fact as hisb-0203
+geoe-0145  # same fact as geob-0201
+matf-0026  # same fact as flaa-0233
+kune-0203  # same fact as kunf-0095
+flae-0059  # same fact as sam-0024
+fdnf-0056  # same fact as noj-0093
+spoe-0171  # same fact as spob-1011
+geof-0151  # same fact as geob-0066
+fdne-0104  # same fact as fdnb-0199
+spee-0121  # same fact as spea-0177
+vare-0240  # same fact as mus-0131
+hisf-0039  # same fact as hisb-0230
+flaf-0225  # same fact as flac-0171
+bare-0114  # same fact as bara-0254
+djuf-0226  # same fact as djue-0188
+djue-0043  # same fact as djuc-0076
+djuf-0187  # same fact as djub-0093
+flae-0171  # same fact as flab-0005
+flae-0150  # same fact as flab-0059
+flae-0230  # same fact as flac-0209
+flae-0241  # same fact as flaa-0124
+flaf-0035  # same fact as flab-0161
+flaf-0162  # same fact as geo-0115
+flaf-0182  # same fact as flab-0145
+fdnf-0032  # same fact as fdnb-0114
+fdnf-0199  # same fact as fdnc-0250
+forf-0181  # same fact as fore-0180
+geoe-0181  # same fact as geof-0175
+geof-0229  # same fact as geo-0041
+geof-0231  # same fact as geoa-0047
+geof-0132  # same fact as geoa-0223
+geof-0214  # same fact as geoa-0190
+geof-0148  # same fact as geo-0198
+geof-0215  # same fact as geo-0135
+geof-0244  # same fact as geof-0099
+hisf-0008  # same fact as hisb-0122
+hisf-0030  # same fact as vet-0128
+hisf-0108  # same fact as vrl-0076
+hisf-0244  # same fact as hisa-0076
+hise-0198  # same fact as hisa-0037
+hisf-0156  # same fact as vrl-0079
+hise-0137  # same fact as hisa-0106
+hisf-0181  # same fact as hisa-0017
+hisf-0150  # same fact as hisa-0054
+hisf-0179  # same fact as hisb-0051
+hisf-0133  # same fact as hisa-0150
+hisf-0068  # same fact as hisa-0148
+hisf-0136  # same fact as sam-0007
+hisf-0152  # same fact as hisb-0013
+hisf-0167  # same fact as hisb-0163
+hisf-0175  # same fact as hisb-0160
+hisf-0117  # same fact as hisa-0221
+konf-0029  # same fact as kone-0134
+kone-0231  # same fact as kona-0186
+konf-0220  # same fact as kond-0083
+konf-0230  # same fact as kond-0196
+kope-0070  # same fact as kopa-0205
+kope-0116  # same fact as kopa-0105
+kopf-0154  # same fact as kopb-0074
+kope-0238  # same fact as kopb-0023
+kune-0186  # same fact as kunb-0178
+kunf-0028  # same fact as kund-0180
+kune-0120  # same fact as kunb-0148
+kunf-0138  # same fact as kund-0184
+kunf-0207  # same fact as kund-0133
+litf-0023  # same fact as litd-0182
+litf-0188  # same fact as lita-0137
+lite-0054  # same fact as litb-0125
+lite-0243  # same fact as litd-0193
+matf-0043  # same fact as mat-0074
+myte-0043  # same fact as myta-0151
+myte-0068  # same fact as myta-0226
+myte-0070  # same fact as myta-0021
+myte-0105  # same fact as myta-0028
+myte-0093  # same fact as myta-0176
+myte-0152  # same fact as myta-0212
+myte-0133  # same fact as myta-0097
+myte-0107  # same fact as myta-0204
+myte-0160  # same fact as mytb-0075
+mytf-0180  # same fact as mytb-0021
+mytf-0220  # same fact as mytc-0176
+nate-0217  # same fact as nate-0141
+natf-0231  # same fact as natb-0152
+natf-0232  # same fact as natb-0157
+natf-0237  # same fact as natb-0041
+natf-0250  # same fact as dju-0086
+natf-0163  # same fact as natf-0221
+natf-0214  # same fact as natf-0062
+nate-0142  # same fact as natd-0164
+nate-0197  # same fact as nata-0200
+rymf-0222  # same fact as rymd-0125
+rymf-0029  # same fact as rymc-0241
+ryme-0157  # same fact as ryma-0026
+rymf-0027  # same fact as rymc-0004
+spee-0184  # same fact as sped-0204
+spef-0245  # same fact as spec-0080
+spoe-0168  # same fact as spob-1103
+sprf-0141  # same fact as spre-0060
+sprf-0075  # same fact as sprd-0037
+spre-0199  # same fact as spra-0179
+tekf-0080  # same fact as vet-0118
+tvsf-0190  # same fact as tvsb-0074
+varf-0137  # same fact as varf-0122
+varf-0216  # same fact as vare-0097
+vete-0230  # same fact as vete-0052
+vete-0234  # same fact as vete-0002
+vetf-0078  # same fact as veta-0021
+lite-0199  # Puzo's family came from Campania
+mate-0216  # some knödel do contain meat
+flaf-0158  # same fact as flaa-0050
+filf-0121  # they met in Cannes in 1955, after the filming
+filf-0173  # the hall was a studio set inspired by Christ Church

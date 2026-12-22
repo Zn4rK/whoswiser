@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "matf-0001",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0002",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0003",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0004",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0005",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0006",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0007",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0008",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0009",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0010",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0011",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0012",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0013",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0014",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0015",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0016",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0017",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0018",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0019",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0020",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0021",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0022",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0023",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0024",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0025",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0026",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0027",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0028",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0029",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0030",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0031",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "matf-0032",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0033",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0034",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0035",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0036",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0037",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0038",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0039",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0040",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0041",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0042",
+  "answer": 0,
+  "confidence": "medium",
+  "flag": "Påståendet att allergiker tål gula men inte röda tomater på grund av färgen är tveksamt."
+ },
+ {
+  "id": "matf-0043",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0044",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0045",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0046",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0047",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0048",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0049",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0050",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0051",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0052",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0053",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0054",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0055",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0056",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0057",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0058",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0059",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0060",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0061",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0062",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0063",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0064",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0065",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0066",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0067",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0068",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0069",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0070",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0071",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0072",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0073",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0074",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0075",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0076",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0077",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0078",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0079",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0080",
+  "answer": 3,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "matf-0081",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0082",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0083",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0084",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0085",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0086",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0087",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0088",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0089",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0090",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0091",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0092",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0093",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0094",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0095",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0096",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0097",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0098",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0099",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0100",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": "Fårfiol görs oftast av låret men kan även göras av bogen."
+ },
+ {
+  "id": "matf-0101",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0102",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0103",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0104",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0105",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0106",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0107",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0108",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0109",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0110",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0111",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0112",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0113",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0114",
+  "answer": 1,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "matf-0115",
+  "answer": 0,
+  "confidence": "medium",
+  "flag": "'Kungsflundra' är oklart som benämning; kontrollera."
+ },
+ {
+  "id": "matf-0116",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0117",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0118",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0119",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0120",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0121",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0122",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0123",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0124",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0125",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0126",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0127",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0128",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0129",
+  "answer": 0,
+  "confidence": "medium",
+  "flag": "Priset brukar anges till 12 000 franc, inte 15 000."
+ },
+ {
+  "id": "matf-0130",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0131",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0132",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0133",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0134",
+  "answer": 0,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "matf-0135",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0136",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0137",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0138",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0139",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0140",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0141",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0142",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0143",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0144",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0145",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0146",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0147",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0148",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0149",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0150",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0151",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0152",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0153",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0154",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0155",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0156",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0157",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0158",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0159",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0160",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0161",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0162",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0163",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0164",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0165",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0166",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0167",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0168",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0169",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0170",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0171",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0172",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0173",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0174",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0175",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0176",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0177",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0178",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0179",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0180",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0181",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0182",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0183",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0184",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0185",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0186",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0187",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0188",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0189",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0190",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0191",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0192",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0193",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0194",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0195",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0196",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0197",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0198",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0199",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0200",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0201",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0202",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0203",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0204",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0205",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0206",
+  "answer": 0,
+  "confidence": "low",
+  "flag": ""
+ },
+ {
+  "id": "matf-0207",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0208",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0209",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0210",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0211",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0212",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0213",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0214",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0215",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0216",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0217",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0218",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0219",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0220",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0221",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0222",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0223",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0224",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0225",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0226",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0227",
+  "answer": 2,
+  "confidence": "high",
+  "flag": "HEADING: 'Där pepparn växer' avslöjar 'Pepprade priser'."
+ },
+ {
+  "id": "matf-0228",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0229",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0230",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0231",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0232",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0233",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0234",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0235",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0236",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0237",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0238",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0239",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0240",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0241",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0242",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0243",
+  "answer": 0,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "matf-0244",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0245",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0246",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0247",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0248",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0249",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "matf-0250",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ }
+]

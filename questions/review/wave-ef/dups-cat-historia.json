@@ -1,0 +1,336 @@
+{
+ "duplicates": [
+  {
+   "keep": "hisb-0122",
+   "drop": "hisf-0008",
+   "note": "Australien började som brittisk straffkoloni."
+  },
+  {
+   "keep": "vet-0128",
+   "drop": "hisf-0030",
+   "note": "Enigma som tysk chiffermaskin, omvänd fråga."
+  },
+  {
+   "keep": "vrl-0076",
+   "drop": "hisf-0108",
+   "note": "38:e breddgraden som gräns mellan Koreastaterna."
+  },
+  {
+   "keep": "hisa-0076",
+   "drop": "hisf-0244",
+   "note": "Vandalernas plundring av Rom 455, omvänd fråga."
+  },
+  {
+   "keep": "hisa-0037",
+   "drop": "hise-0198",
+   "note": "Purpur framställdes ur snäckor."
+  },
+  {
+   "keep": "vrl-0079",
+   "drop": "hisf-0156",
+   "note": "Sidenvägen och varan siden."
+  },
+  {
+   "keep": "hisa-0106",
+   "drop": "hise-0137",
+   "note": "Papperskonsten kom via kinesiska krigsfångar."
+  },
+  {
+   "keep": "hisa-0017",
+   "drop": "hisf-0181",
+   "note": "Trundholmsvagnens häst och sol, omvänd fråga."
+  },
+  {
+   "keep": "hisa-0054",
+   "drop": "hisf-0150",
+   "note": "Drakons stränga lagar, omvänd fråga."
+  },
+  {
+   "keep": "hisb-0051",
+   "drop": "hisf-0179",
+   "note": "Sansculotternas byxor."
+  },
+  {
+   "keep": "hisb-0203",
+   "drop": "hisf-0215",
+   "note": "Shoshonekvinnan Sacajawea."
+  },
+  {
+   "keep": "hisa-0150",
+   "drop": "hisf-0133",
+   "note": "Danelagen i England, omvänd fråga."
+  },
+  {
+   "keep": "hisa-0148",
+   "drop": "hisf-0068",
+   "note": "Väringagardet vaktade bysantinske kejsaren, omvänd fråga."
+  },
+  {
+   "keep": "sam-0007",
+   "drop": "hisf-0136",
+   "note": "Maastrichtfördraget skapade EU, omvänd fråga."
+  },
+  {
+   "keep": "hisb-0013",
+   "drop": "hisf-0152",
+   "note": "Bara ett av Magellans fem fartyg fullbordade resan."
+  },
+  {
+   "keep": "hisb-0163",
+   "drop": "hisf-0167",
+   "note": "Tretton kolonier."
+  },
+  {
+   "keep": "hisb-0160",
+   "drop": "hisf-0175",
+   "note": "Conquistador = erövrare, omvänd fråga."
+  },
+  {
+   "keep": "hisa-0221",
+   "drop": "hisf-0117",
+   "note": "Inkafolkets lamor."
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "hise-0224",
+   "because_of": "hisb-0122",
+   "note": "Säger att britterna sände straffångar till Australien."
+  },
+  {
+   "reword": "hisc-0233",
+   "because_of": "hisf-0208",
+   "note": "Jaktplan i slaget om Storbritannien avslöjar att det stod i luften."
+  },
+  {
+   "reword": "hise-0128",
+   "because_of": "nat-0089",
+   "note": "Säger att nederländarna hade tulpanmanin."
+  },
+  {
+   "reword": "hisf-0077",
+   "because_of": "hisd-0003",
+   "note": "Säger att muren byggdes 1961."
+  },
+  {
+   "reword": "hisf-0028",
+   "because_of": "his-0006",
+   "note": "Säger att Columbus kom till Amerika 1492."
+  },
+  {
+   "reword": "hise-0245",
+   "because_of": "his-0012",
+   "note": "Säger digerdöden på 1300-talet i Europa."
+  },
+  {
+   "reword": "hisf-0121",
+   "because_of": "his-0044",
+   "note": "Säger att osmanerna belägrade Konstantinopel 1453."
+  },
+  {
+   "reword": "hisf-0122",
+   "because_of": "his-0044",
+   "note": "Säger angreppet på Konstantinopel 1453."
+  },
+  {
+   "reword": "hise-0146",
+   "because_of": "hise-0145",
+   "note": "Säger att man gjorde prov för att bli ämbetsman."
+  },
+  {
+   "reword": "hisf-0160",
+   "because_of": "his-0109",
+   "note": "Säger Kubakrisen 1962."
+  },
+  {
+   "reword": "hisf-0223",
+   "because_of": "hisa-0130",
+   "note": "Säger att grekisk eld var bysantinsk."
+  },
+  {
+   "reword": "hisf-0059",
+   "because_of": "his-0103",
+   "note": "Säger fredsförhandlingarna i Versailles 1919."
+  },
+  {
+   "reword": "hisf-0234",
+   "because_of": "his-0103",
+   "note": "Nämner Versaillesfreden."
+  },
+  {
+   "reword": "hisf-0100",
+   "because_of": "his-0008",
+   "note": "Nämner fängelset Bastiljen i Paris."
+  },
+  {
+   "reword": "hisf-0250",
+   "because_of": "hisb-0029",
+   "note": "Säger att hugenotterna förföljdes i 1500-talets Frankrike."
+  },
+  {
+   "reword": "hisf-0017",
+   "because_of": "hisa-0093",
+   "note": "Säger amiral Zheng He."
+  },
+  {
+   "reword": "hisf-0101",
+   "because_of": "hisb-0066",
+   "note": "Säger Pariskommunen 1871."
+  },
+  {
+   "reword": "hisf-0098",
+   "because_of": "his-0091",
+   "note": "Säger Waterloo 1815."
+  },
+  {
+   "reword": "hisf-0067",
+   "because_of": "hisd-0001",
+   "note": "Nämner Berlinblockaden 1948 och flygpiloter."
+  },
+  {
+   "reword": "hisf-0120",
+   "because_of": "hise-0094",
+   "note": "Säger att Sverige skyddade sig mot Nordafrikas sjörövare."
+  },
+  {
+   "reword": "hisf-0118",
+   "because_of": "vrl-0051",
+   "note": "Säger att Cusco var inkarikets huvudstad."
+  },
+  {
+   "reword": "hisf-0095",
+   "because_of": "hisb-0033",
+   "note": "Säger att Fawkes greps under parlamentet 1605."
+  },
+  {
+   "reword": "hisf-0086",
+   "because_of": "hisa-0120",
+   "note": "Säger att hundraårskriget stod mellan England och Frankrike."
+  },
+  {
+   "reword": "hise-0010",
+   "because_of": "hise-0009",
+   "note": "Säger att man följde hur högt Nilen stod."
+  },
+  {
+   "reword": "hisf-0094",
+   "because_of": "hisa-0153",
+   "note": "Säger Osebergsskeppet i Norge."
+  },
+  {
+   "reword": "hisf-0097",
+   "because_of": "his-0086",
+   "note": "Säger att Mayflower var pilgrimernas skepp."
+  },
+  {
+   "reword": "hisf-0164",
+   "because_of": "vrl-0040",
+   "note": "Säger att Mandela tog över 1994."
+  },
+  {
+   "reword": "hisb-0045",
+   "because_of": "hisf-0166",
+   "note": "Säger att te förstördes vid tebjudningen."
+  },
+  {
+   "reword": "hisf-0188",
+   "because_of": "hisb-0106",
+   "note": "Säger upproret 1857 i Indien."
+  },
+  {
+   "reword": "vrl-0052",
+   "because_of": "hisf-0198",
+   "note": "Säger att aztekernas härskare fanns i Mexiko."
+  },
+  {
+   "reword": "hisf-0115",
+   "because_of": "his-0053",
+   "note": "Säger erövraren Cortés i Mexiko."
+  },
+  {
+   "reword": "hisf-0205",
+   "because_of": "his-0007",
+   "note": "Säger regalskeppet Vasa 1628."
+  },
+  {
+   "reword": "hisf-0076",
+   "because_of": "his-0007",
+   "note": "Säger regalskeppet Vasa."
+  },
+  {
+   "reword": "hisd-0197",
+   "because_of": "hisf-0207",
+   "note": "Säger att Argentina stred i Falklandskriget."
+  },
+  {
+   "reword": "hisf-0209",
+   "because_of": "his-0001",
+   "note": "Säger att Pompeji täcktes av aska."
+  },
+  {
+   "reword": "hisf-0212",
+   "because_of": "hisb-0214",
+   "note": "Säger polarskeppet Fram."
+  },
+  {
+   "reword": "hisf-0213",
+   "because_of": "hisb-0019",
+   "note": "Säger Cooks fartyg Endeavour."
+  },
+  {
+   "reword": "hisf-0227",
+   "because_of": "his-0009",
+   "note": "Säger Tutankhamons grav."
+  },
+  {
+   "reword": "hisf-0053",
+   "because_of": "vrl-0053",
+   "note": "Säger att Pizarro fångade Atahualpa."
+  },
+  {
+   "reword": "hisf-0053",
+   "because_of": "his-0056",
+   "note": "Säger Pizarro och inkahärskaren."
+  },
+  {
+   "reword": "hisf-0063",
+   "because_of": "his-0102",
+   "note": "Säger att Franz Ferdinand sköts i Sarajevo."
+  },
+  {
+   "reword": "hisf-0087",
+   "because_of": "hisd-0039",
+   "note": "Säger kriget i juni 1967."
+  },
+  {
+   "reword": "hisf-0096",
+   "because_of": "his-0073",
+   "note": "Säger spanska armadan 1588."
+  },
+  {
+   "reword": "hisf-0099",
+   "because_of": "hisb-0038",
+   "note": "Säger jordbävningen i Lissabon 1755."
+  },
+  {
+   "reword": "hisb-0031",
+   "because_of": "hisf-0015",
+   "note": "Defenestrationen i Prag säger att folk kastades ut genom fönster."
+  },
+  {
+   "reword": "hise-0060",
+   "because_of": "hisb-0166",
+   "note": "Säger ludditerna."
+  },
+  {
+   "reword": "hise-0097",
+   "because_of": "his-0125",
+   "note": "Säger att sumererna hade de tidigaste skrivtecknen."
+  },
+  {
+   "reword": "hise-0186",
+   "because_of": "hisb-0168",
+   "note": "Säger Crystal Palace i London."
+  }
+ ]
+}

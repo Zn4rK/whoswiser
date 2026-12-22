@@ -1,0 +1,250 @@
+barf-0001 [Dinosaurieparken] Vilket nu levande djur brukar Triceratops liknas vid? | 0) Struts / 1) Noshörning / 2) Krokodil / 3) Elefant
+barf-0002 [Skräcködlor] Vilket djur trodde upptäckaren först att de hittade pannhornen från en Triceratops hade suttit på? | 0) En älg / 1) En bisonoxe / 2) En mammut / 3) En noshörning
+barf-0003 [För länge sedan] Vad betyder namnet Stegosaurus? | 0) Taggödla / 1) Taködla / 2) Snabb tjuv / 3) Trehorning
+barf-0004 [Smått och stort] Ungefär hur stor var hjärnan hos den tio meter långa Stegosaurus? | 0) Som en kokosnöt / 1) Som ett plommon / 2) Som ett kålhuvud / 3) Som en fotboll
+barf-0005 [Dinosaurieparken] Vad hade Stegosaurus längst ut på svansen att försvara sig med? | 0) En benklubba / 1) Vassa klor / 2) En giftgadd / 3) Långa piggar
+barf-0006 [Skräcködlor] Ungefär hur mycket tros en Velociraptor ha vägt? | 0) 500 kilo / 1) 150 kilo / 2) 15 kilo / 3) 2 ton
+barf-0007 [Fossiljakten] Vilket sorts fossil ledde till att Iguanodon upptäcktes i England omkring 1820? | 0) En fjäder / 1) Ett fotspår / 2) En tand / 3) Ett ägg
+barf-0008 [För länge sedan] Vad hade den jättelika dinosaurien Spinosaurus på ryggen? | 0) Två pucklar / 1) Ett hårt skal / 2) Ett stort segel / 3) Ett par vingar
+barf-0009 [Dinosaurieparken] Vad tror forskare att Parasaurolophus använde den ihåliga kammen på huvudet till? | 0) Att spara vatten / 1) Att gräva efter rötter / 2) Att göra ljud / 3) Att andas under vatten
+barf-0010 [Urtidsdjur] Vad hade urfågeln Archaeopteryx som dagens fåglar saknar? | 0) Fjädrar / 1) Tänder / 2) Ägg / 3) Vingar
+barf-0011 [Skräcködlor] Vad betyder namnet på den snabba dinosaurien Gallimimus? | 0) Hönshärmare / 1) Vindlöpare / 2) Strutsfot / 3) Ankbror
+barf-0012 [För länge sedan] Vilket nu levande djur påminner Brachiosaurus om, med sin långa hals och sina långa framben? | 0) Flodhäst / 1) Noshörning / 2) Känguru / 3) Giraff
+barf-0013 [Urtidsdjur] Vad har svanödlorna, som levde i havet på dinosauriernas tid, fått sitt namn av? | 0) De vita fjädrarna / 1) De breda vingarna / 2) Den gula näbben / 3) Den långa halsen
+barf-0014 [Dinosaurieparken] Vilket djurs horn påminner rovdinosaurien Carnotaurus horn om, något som också hörs i namnet? | 0) Älgens / 1) Getens / 2) Tjurens / 3) Renens
+barf-0015 [Skräcködlor] Vad är rovdinosaurien Dilophosaurus känd för att ha haft på huvudet? | 0) Ett segel / 1) En näbb / 2) Tre horn / 3) Två kammar
+barf-0016 [Australiens djur] Vilket björnliknande pungdjur bor i långa tunnlar som det själv gräver? | 0) Vombat / 1) Koala / 2) Känguru / 3) Näbbdjur
+barf-0017 [Djur på utrikiska] Vad betyder det tyska namnet Meerschweinchen, som gett marsvinet dess namn? | 0) Pipande vän / 1) Liten havsgris / 2) Liten ekorre / 3) Mjuk råtta
+barf-0018 [Kungligt gosedjur] Vilken svensk kung hade ett marsvin när han var barn? | 0) Oscar II / 1) Gustav Vasa / 2) Karl XI / 3) Gustav III
+barf-0019 [Husdjur] Vilken sorts fågel är en undulat? | 0) Trast / 1) Duva / 2) Papegoja / 3) Fink
+barf-0020 [Grannspråk] Vad är ett rumpetroll på norska? | 0) Ett grodyngel / 1) En fladdermus / 2) En gråsugga / 3) En igelkott
+barf-0021 [Under jorden] Varför går det inte att dela in daggmaskar i hanar och honor? | 0) De byter kön varje år / 1) De saknar kön / 2) De är tvåkönade / 3) De delar sig på mitten
+barf-0022 [Rekordboken] Hur lång kan den sydafrikanska jättedaggmasken bli? | 0) 25 meter / 1) 7 meter / 2) 70 centimeter / 3) 2 meter
+barf-0023 [Havets djur] Vilken färg har nyfödda vitvalar? | 0) Vita eller gula / 1) Svarta och vita / 2) Gråa eller bruna / 3) Blå eller gröna
+barf-0024 [Vilda djur] I vilken del av världen lever dvärgflodhästen? | 0) Australien / 1) Västafrika / 2) Sydamerika / 3) Indien
+barf-0025 [Djur med två namn] Vilket djur kallas också kattbjörn? | 0) Röd panda / 1) Koala / 2) Tvättbjörn / 3) Lodjur
+barf-0026 [I rymdens värld] Vad kallas det lysande svärd som jediriddarna slåss med i Star Wars? | 0) Ljussabel / 1) Månklinga / 2) Stjärnspjut / 3) Eldlans
+barf-0027 [Prylar som låter] Vad finns inuti många visselpipor och gör att tonen drillar? | 0) En sträng / 1) En fjäder / 2) En kula / 3) Ett snöre
+barf-0028 [Cirkusskolan] Vilken form har jongleringsleksaken diabolo? | 0) Som en ring / 1) Som en stjärna / 2) Som en kägla / 3) Som ett timglas
+barf-0029 [I leklådan] Vad står en klassisk gunghäst på? | 0) Fyra hjul / 1) Böjda medar / 2) En vippbräda / 3) En rund platta
+barf-0030 [Sjung med] I vilken julsång får lillebror en gunghäst? | 0) Raska fötter / 1) Nu är det jul igen / 2) Hej, tomtegubbar / 3) Räven raskar över isen
+barf-0031 [På tre hjul] Var sitter pedalerna oftast på en trehjuling för små barn? | 0) På bakhjulen / 1) Under sadeln / 2) På framhjulet / 3) På styret
+barf-0032 [Högt över marken] Vad heter stängerna med klossar för fötterna, som clowner ofta går på? | 0) Stegar / 1) Kryckor / 2) Kängor / 3) Styltor
+barf-0033 [Lekplatsen] Vad kallas en studsmatta med ett annat ord? | 0) Svikt / 1) Barr / 2) Trampolin / 3) Bom
+barf-0034 [Lära sig cykla] Vad är det som saknas på en balanscykel? | 0) Styre / 1) Sadel / 2) Hjul / 3) Pedaler
+barf-0035 [Vattenkrig] Var arbetade ingenjören Lonnie Johnson, som fick idén till vattenpistolen Super Soaker? | 0) Lego / 1) Apple / 2) Disney / 3) NASA
+barf-0036 [Kommer tillbaka] Vilket folk har gjort bumerangen känd i hela världen? | 0) Australiens urbefolkning / 1) Sydamerikas inka / 2) Grönlands inuiter / 3) Nordens vikingar
+barf-0037 [Pappersvikning] Vilken fågel viker man tusen stycken av i den japanska traditionen senbazuru? | 0) Svan / 1) Trana / 2) Uggla / 3) Örn
+barf-0038 [Pappersvikning] Vilken form har pappret man brukar börja med när man viker origami? | 0) Kvadrat / 1) Stjärna / 2) Triangel / 3) Cirkel
+barf-0039 [Spelkväll] I vilket spel gissar man i vilka rutor motståndaren har gömt sina fartyg? | 0) Sänka skepp / 1) Othello / 2) Luffarschack / 3) Fia med knuff
+barf-0040 [Runt spelbordet] Hur många kort får varje spelare från början i Finns i sjön? | 0) Sju / 1) Tre / 2) Tretton / 3) Tio
+barf-0041 [Spelkväll] Vart ska man flytta klossarna i spelet Jenga? | 0) Till en egen hög / 1) Till motståndarens torn / 2) Till tornets botten / 3) Högst upp i tornet
+barf-0042 [Runt spelbordet] Vad är det som bestämmer vart spelarna ska flytta händer och fötter i Twister? | 0) En kortlek / 1) En tärning / 2) Ett timglas / 3) En snurra
+barf-0043 [I simhallen] Hur långt ska man kunna simma för att få Simborgarmärket? | 0) 75 meter / 1) 1 000 meter / 2) 25 meter / 3) 200 meter
+barf-0044 [Friidrott] Vad händer om en häcklöpare råkar riva ner en häck? | 0) Loppet startas om / 1) Tio sekunders tillägg / 2) Löparen diskas / 3) Ingenting, det är tillåtet
+barf-0045 [Fredagsmys] Vad är brödet i mexikanska tacos oftast bakat av? | 0) Råg / 1) Potatis / 2) Majs / 3) Ris
+barf-0046 [Glasskiosken] Vad kallas isglass i vissa delar av Sverige? | 0) Istapp / 1) Frostis / 2) Saftis / 3) Slush
+barf-0047 [Glasskiosken] Vad fylldes våffelstrutarna på världsutställningen 1904 med innan någon provade glass? | 0) Sylt och grädde / 1) Nötter och honung / 2) Kyckling och sallad / 3) Popcorn och smör
+barf-0048 [På tivoli] Ungefär hur mycket socker går det åt till en sockervadd? | 0) En halv liter / 1) Två matskedar / 2) Ett kilo / 3) Två deciliter
+barf-0049 [I godispåsen] Vad tuggade man på i Norden långt innan det fanns tuggummi från fabrik? | 0) Lakritsrot / 1) Kåda / 2) Bivax / 3) Gummiband
+barf-0050 [Vid lägerelden] Vilket godis lägger man mellan kexen i en s'more, förutom en grillad marshmallow? | 0) Kola / 1) Choklad / 2) Lakrits / 3) Polkagris
+barf-0051 [Leksakshyllan] Vad får det att smälla i en leksakspistol? | 0) Bakpulver / 1) Popcorn / 2) Tomtebloss / 3) Knallpulver
+barf-0052 [I miniatyr] Vilken är den vanligaste skalan på dockskåp? | 0) 1:50 / 1) 1:2 / 2) 1:12 / 3) 1:200
+barf-0053 [Lekplatsen] Vad kallas den stora luftfyllda bollen med handtag som man sitter på och studsar? | 0) Spökboll / 1) Badboll / 2) Hoppboll / 3) Stressboll
+barf-0054 [Vikt papper] Vad kallas ett pappersflygplan också? | 0) Pappershök / 1) Papperssvala / 2) Pappersmås / 3) Pappersduva
+barf-0055 [I snön] Vilken figur blir det när man ligger på rygg i snön och sveper med armar och ben? | 0) En snölykta / 1) En snökanon / 2) En snöängel / 3) En snögubbe
+barf-0056 [Lekplatsen] Vad kallas en rutschkana i Skåne? | 0) Hasebacke / 1) Glidkana / 2) Skridsla / 3) Kasebana
+barf-0057 [Stora bilar] Vad drog sopvagnarna innan sopbilarna tog över på 1950-talet? | 0) Oxar / 1) Hästar / 2) Ånglok / 3) Åsnor
+barf-0058 [Tatu tata] Vad drevs världens första polisbil av, i Ohio 1899? | 0) Bensin / 1) Pedaler / 2) Ånga / 3) El
+barf-0059 [Kroppens under] Vad kan gäspningar enligt en studie hjälpa till att kyla ner? | 0) Hjärnan / 1) Tungan / 2) Händerna / 3) Magen
+barf-0060 [I klassrummet] Vad slapp lärare och elever när krittavlan byttes mot en whiteboard? | 0) Kritdammet / 1) Läxorna / 2) Tavelsudden / 3) Skolklockan
+barf-0061 [I ateljén] Vad kan man blanda med vatten och karamellfärg för att göra egen fingerfärg? | 0) Majsmjöl / 1) Gips / 2) Sand / 3) Tvättmedel
+barf-0062 [I klassrummet] Vad gjordes suddgummin av innan plasten tog över? | 0) Lera / 1) Kork / 2) Bivax / 3) Kautschuk
+barf-0063 [Skiljetecken] Hur ser det extra utropstecken ut som spanjorer sätter i början av ett utrop? | 0) Det saknar prick / 1) Det är upp och ner / 2) Det är dubbelt / 3) Det ligger ner
+barf-0064 [Räknestugan] Hur många miljoner går det på en miljard? | 0) En miljon / 1) Hundra / 2) Tio / 3) Tusen
+barf-0065 [Geometrihörnan] Hur många sidor har den minsta pyramiden, tetraedern, om man räknar med botten? | 0) Fyra / 1) Tre / 2) Åtta / 3) Fem
+barf-0066 [Färglådan] Vilka två djurs svenska namn är besläktade med ordet brun? | 0) Varg och älg / 1) Hjort och hare / 2) Räv och ekorre / 3) Björn och bäver
+barf-0067 [Färglådan] Vad har färgen turkos fått sitt namn av? | 0) En blomma / 1) En fisk / 2) En havsvik / 3) En smyckesten
+barf-0068 [Lördagsgodis] Vilket utländskt godis försökte man härma när Ahlgrens bilar kom till? | 0) Tuggummi / 1) Marshmallows / 2) Kola / 3) Gelébönor
+barf-0069 [I godispåsen] Varför blev det allra första bubbelgummit rosa? | 0) Kunderna röstade / 1) Rosa var billigast / 2) Det var den enda färg som fanns / 3) Det smakade jordgubb
+barf-0070 [Lördagsgodis] Vilken smak har de skumtomtar som säljs som Juleskum i originalet? | 0) Pepparmint / 1) Hallon / 2) Vanilj / 3) Jordgubb
+barf-0071 [I godispåsen] Vad är geléhallon överdragna med? | 0) Lakritspulver / 1) Glasyr / 2) Socker / 3) Choklad
+barf-0072 [Lördagsgodis] Vilka nötter har gett godiset kola dess namn? | 0) Kokosnötter / 1) Kolanötter / 2) Pekannötter / 3) Cashewnötter
+barf-0073 [I godispåsen] Vad är det för skillnad i smak mellan röda och blå Smarties? | 0) Ingen alls / 1) Blå är surare / 2) Röda smakar jordgubb / 3) Blå smakar blåbär
+barf-0074 [Lördagsgodis] Vad är huvudingrediensen i PEZ-tabletter? | 0) Honung / 1) Mjölkpulver / 2) Bakpulver / 3) Druvsocker
+barf-0075 [I godispåsen] Vilken bokstav står det på godiset Skittles? | 0) K / 1) S / 2) M / 3) X
+barf-0076 [Glasskiosken] Vilket träslag görs glasspinnar oftast av, bland annat för att det inte smakar något? | 0) Ek / 1) Björk / 2) Gran / 3) Bok
+barf-0077 [I glaset] Hur blev det bubblor i sockerdrickan när den började tillverkas på 1800-talet? | 0) Den fick jäsa / 1) Man blåste i den / 2) Den vispades / 3) Den kokades länge
+barf-0078 [I glaset] Vilka var de två första extra smakerna av O'boy, på 1960-talet? | 0) Mint och apelsin / 1) Hallon och lakrits / 2) Jordgubb och vanilj / 3) Banan och kola
+barf-0079 [Cirkus kommer till stan] Vad var Circus Maximus i det gamla Rom, som cirkusen har fått sitt namn från? | 0) Ett badhus / 1) En teater med tak / 2) En kapplöpningsbana / 3) En djurpark
+barf-0080 [Cirkus kommer till stan] Vilken kroppsdel har gett ordet buktalare dess namn? | 0) Halsen / 1) Magen / 2) Knäet / 3) Ryggen
+barf-0081 [Cirkus kommer till stan] Vad håller en lindansare ofta i händerna för att inte ramla? | 0) Ett paraply av bly / 1) En lång stång / 2) Ett rep i taket / 3) Två hinkar
+barf-0082 [Cirkus kommer till stan] Hur många bollar använder den som jonglerar oftast? | 0) Sju / 1) Tre / 2) Två / 3) Tio
+barf-0083 [Kalasdags] Hur många ljus brukar man sätta i en födelsedagstårta? | 0) Lika många som åren man fyller / 1) Alltid tio / 2) Ett för varje gäst / 3) Ett för varje månad
+barf-0084 [Kalasdags] Vad fick den engelske godismakaren Tom Smith att uppfinna en karamell som smäller? | 0) Ett åskväder / 1) En trasig ballong / 2) En kanonsalut / 3) Sprakande ved i brasan
+barf-0085 [Bra att ha i trädgården] Vad har fågelskrämman i trädgårdslandet till uppgift? | 0) Locka dit bin / 1) Visa vindriktningen / 2) Hålla fåglar borta / 3) Ge skugga
+barf-0086 [Kuddkrig] Var sitter deltagarna i den gotländska leken Herre pa stang, där man slåss med kuddar? | 0) I en båt / 1) På en häst / 2) På ett tak / 3) På en stock
+barf-0087 [Låtsasrock] Vilket instrument låtsas man spela i en tävling utan något instrument alls? | 0) Dragspel / 1) Trumpet / 2) Gitarr / 3) Fiol
+barf-0088 [Ohoj, pirater!] Med vilket tecken brukar platsen vara utmärkt på piraternas skattkartor? | 0) W / 1) X / 2) O / 3) S
+barf-0089 [Sagodjur] Var sitter hornet på en enhörning? | 0) I pannan / 1) På svansen / 2) På nosen / 3) På ryggen
+barf-0090 [Lekar för alla] Hur får man visa ordet i leken charader? | 0) Genom att sjunga / 1) Bara med kroppsspråk / 2) Genom att rita / 3) Genom att rimma
+barf-0091 [Lekar för alla] Hur många personer har ett lag i dragkamp normalt? | 0) Åtta / 1) Elva / 2) Femton / 3) Fyra
+barf-0092 [I serierutan] Vad är märkligt med kläderna hos de flesta invånare i Ankeborg? | 0) De har kläder bara på överkroppen / 1) De har tröjan bak och fram / 2) De har kläder bara på vintern / 3) De har alltid samma hatt
+barf-0093 [Tecknade hjältar] Vilket nummer står det på registreringsskylten på Kalle Ankas röda bil? | 0) 313 / 1) 1934 / 2) 666 / 3) 007
+barf-0094 [Serietidningen] Vad har skurken Spökplumpen på sig? | 0) En röd mantel / 1) Ett vitt lakan / 2) En randig tröja / 3) En svart kåpa
+barf-0095 [I serierutan] Vad bär medlemmarna i Björnligan på bröstet, så att man kan skilja dem åt? | 0) En medalj / 1) En nummerskylt / 2) En namnlapp / 3) Ett foto
+barf-0096 [Tecknade hjältar] Vad heter den lata drängen på Farmor Ankas bondgård? | 0) Oppfinnar-Jocke / 1) Mårten Gås / 2) Långben / 3) Alexander Lukas
+barf-0097 [Serietidningen] Vad heter Musse Piggs två brorsöner? | 0) Jack och Gus / 1) Teddi och Freddi / 2) Piff och Puff / 3) Knatte och Fnatte
+barf-0098 [I serierutan] Vilket djur är Musse Piggs fiende Svarte Petter egentligen? | 0) En björn / 1) En hund / 2) En råtta / 3) En katt
+barf-0099 [Tecknade hjältar] Vad heter hunden som katten Gustaf gillar att bråka med? | 0) Rex / 1) Ådi / 2) Pluto / 3) Buster
+barf-0100 [Serietidningen] Vem försöker älgen Hälge ständigt komma undan? | 0) Skogvaktaren Sten / 1) Bonden Åsa-Nisse / 2) Polisen Kling / 3) Jägaren Edwin
+barf-0101 [I serierutan] Vad har seriefiguren Hagbard Handfaste för yrke? | 0) Piratkapten / 1) Stenåldersjägare / 2) Riddare / 3) Vikingahövding
+barf-0102 [Tecknade hjältar] Varför får läsarna aldrig se ögonen på den late soldaten Knasen? | 0) Han syns bara bakifrån / 1) Han blundar alltid / 2) Han har solglasögon / 3) Mössan täcker dem
+barf-0103 [Serietidningen] Vilka färger har Obelix randiga byxor? | 0) Grönt och vitt / 1) Blått och vitt / 2) Rött och vitt / 3) Gult och svart
+barf-0104 [Superhjältar] Vad betyder Batmans medhjälpare Robins namn på svenska? | 0) Fladdermus / 1) Rödräv / 2) Rödhake / 3) Falk
+barf-0105 [Superhjältar] Vilka två skräckhistorier inspirerade till den gröne Hulken? | 0) Frankenstein samt Jekyll och Hyde / 1) Dracula och Varulven / 2) Fantomen på Operan och Ringaren / 3) Mumien och King Kong
+barf-0106 [Superhjältar] Vad hette Wonder Woman i svenska serier förr i tiden? | 0) Stjärnflickan / 1) Mirakelkvinnan / 2) Superdamen / 3) Undertjejen
+barf-0107 [I serierutan] Varför tror folket i Bengali att Fantomen är odödlig? | 0) Han är en robot / 1) Rollen går i arv från far till son / 2) Han har nio liv / 3) Han dricker ur en magisk källa
+barf-0108 [Barn-tv] Vad är speciellt med Barbapapas kropp? | 0) Den kan byta form / 1) Den lyser i mörkret / 2) Den kan bli osynlig / 3) Den är av glas
+barf-0109 [Kända figurer] Vad gjorde Hello Kitty alltid på bild under de första åren? | 0) Vinkade / 1) Blundade / 2) Åt glass / 3) Satt ner
+barf-0110 [Kända figurer] Vad laddar Pikachu upp i de röda fläckarna på kinderna? | 0) Eld / 1) Sötma / 2) Elektricitet / 3) Vatten
+barf-0111 [Hundkoja] Vad sprang dalmatiner bredvid och vaktade i 1700-talets England? | 0) Kanalbåtar / 1) Fårhjordar / 2) Postlådor / 3) Hästvagnar
+barf-0112 [Hundkoja] Vad användes pudeln till från början? | 0) Gå i cirkus / 1) Dra slädar / 2) Vakta får / 3) Jakt vid vatten
+barf-0113 [Hundkoja] I vilket land har mopsen sitt gamla ursprung? | 0) Peru / 1) Kina / 2) Ryssland / 3) Egypten
+barf-0114 [På bondgården] Vad heter tuppens dunklädda ungar? | 0) Kycklingar / 1) Kalvar / 2) Killingar / 3) Kultingar
+barf-0115 [På bondgården] Vad kallas en grisunge som växer sämre än sina syskon? | 0) Pelle / 1) Nisse / 2) Lill-Olle / 3) Kalle
+barf-0116 [På bondgården] Vilka två djur är föräldrar till en mula? | 0) Ko och åsna / 1) Häst och åsna / 2) Ponny och kamel / 3) Häst och zebra
+barf-0117 [I stallet] Var fick shetlandsponnyer arbeta på 1800-talet i Storbritannien? | 0) På lyxhotell / 1) I fyrtorn / 2) I textilfabriker / 3) I kolgruvor
+barf-0118 [I stallet] Hur länge är ett sto dräktigt innan fölet föds? | 0) Elva månader / 1) Sex månader / 2) Tre månader / 3) Två år
+barf-0119 [I stallet] Var på Gotland lever halvvilda gotlandsruss i flock? | 0) Hoburgen / 1) Högklint / 2) Tofta strand / 3) Lojsta hed
+barf-0120 [Husdjur] I vilket land lever ödlan skäggagam vilt? | 0) Mexiko / 1) Indonesien / 2) Marocko / 3) Australien
+barf-0121 [Rekordboken] Hur gammal kan en landsköldpadda bli? | 0) Över 900 år / 1) Över 190 år / 2) Omkring 70 år / 3) Högst 30 år
+barf-0122 [Gympasalen] Vilka två färger ska en racket i tävlingsbordtennis ha på sina sidor? | 0) Blått och gult / 1) Vitt och grönt / 2) Rött och svart / 3) Rött och blått
+barf-0123 [Rekordboken] Var har världens äldsta skida hittats? | 0) Schweiz / 1) Alaska / 2) Västerbotten / 3) Bayern
+barf-0124 [Friidrott] Vad finns det efter plankan i längdhopp som avslöjar övertramp? | 0) Våt färg / 1) Plastellina / 2) Mjöl / 3) En ringklocka
+barf-0125 [Friidrott] Hur måste spjutet landa för att kastet ska räknas i spjutkastning? | 0) Stående rakt upp / 1) Helt plant / 2) Med bakänden först / 3) Med spetsen först
+barf-0126 [Kampsport] Vad får man inte göra i en judomatch, till skillnad från i karate? | 0) Sparka och slå / 1) Göra armlås / 2) Hålla fast / 3) Kasta
+barf-0127 [Kampsport] Hur vinner man i sumobrottning, förutom genom att fälla motståndaren? | 0) Man får hen att skratta / 1) Man tar hens bälte / 2) Man lyfter hen i tio sekunder / 3) Man får ut hen ur ringen
+barf-0128 [På prispallen] Hur är OS-guldmedaljerna gjorda sedan 1912? | 0) Av rent guld rakt igenom / 1) Av annan metall med guld utanpå / 2) Av glas med guldfärg / 3) Av trä med bladguld
+barf-0129 [I sportväskan] Vad är en ishockeypuck gjord av? | 0) Gummi / 1) Metall / 2) Trä / 3) Läder
+barf-0130 [I simhallen] Vilket simsätt brukar man lära sig först i svensk simskola? | 0) Ryggsim / 1) Bröstsim / 2) Crawl / 3) Fjärilsim
+barf-0131 [I simhallen] Vilket av tävlingssimningens fyra simsätt är nyast? | 0) Ryggsim / 1) Bröstsim / 2) Crawl / 3) Fjärilsim
+barf-0132 [Triathlon] Vilka tre grenar ingår i triathlon? | 0) Skidor, skytte och skridsko / 1) Simning, cykling och löpning / 2) Rodd, cykling och kast / 3) Löpning, hopp och simning
+barf-0133 [I barnkammaren] Vad har man hittat spår av i flera tusen år gamla nappflaskor av lera i Bayern? | 0) Mjölk / 1) Öl / 2) Honung / 3) Grönsakssoppa
+barf-0134 [Ut i snön] Från vilket språk har finskan, och sedan svenskan, fått ordet pulka? | 0) Tyska / 1) Ryska / 2) Isländska / 3) Samiska
+barf-0135 [På cykeln] Vad var cykelhjälmar gjorda av före 1970-talet? | 0) Tunn plåt / 1) Stoppade läderremmar / 2) Korgflätat trä / 3) Virkad ull
+barf-0136 [På stranden] Vad heter röret man andas genom när man simmar med ansiktet under vattnet? | 0) Snorkel / 1) Trumpet / 2) Periskop / 3) Slang
+barf-0137 [I glaset] Vad är bra att använda när man dricker sura drycker, om man vill skydda tänderna? | 0) Sugrör / 1) Vida glas / 2) Sked / 3) Stora klunkar
+barf-0138 [På hjul] Hur satt hjulen på vanliga rullskridskor innan inlines kom på 1980-talet? | 0) Tre på rad / 1) Två och två / 2) Ett fram och ett bak / 3) I en ring
+barf-0139 [I musiksalen] Vad finns det på sidorna av en tamburin som skallrar? | 0) Torkade ärtor / 1) Träkulor / 2) Snäckskal / 3) Plåtbrickor
+barf-0140 [I musiksalen] Vad gjordes maracas av förr i tiden? | 0) En fårmage / 1) En torkad frukt / 2) En kokt snäcka / 3) Ett strutsägg
+barf-0141 [I musiksalen] Vad består plattorna på en xylofon oftast av? | 0) Järn / 1) Glas / 2) Trä / 3) Sten
+barf-0142 [I musiksalen] Vad får triangeln låta som i Tjajkovskijs balett Nötknäpparen? | 0) En galopperande häst / 1) Regn på ett tak / 2) En väckarklocka / 3) Snö som faller
+barf-0143 [Trafikskolan] Vad kallades skolpatruller i Sverige före 1974? | 0) Skolvakter / 1) Vägvisare / 2) Trafikhjältar / 3) Skolpolis
+barf-0144 [Smarta prylar] Varför passade namnet ficklampa dåligt på den allra första ficklampan från 1898? | 0) Den var för stor för fickan / 1) Den satt på en hatt / 2) Den hade ingen lampa / 3) Den gick på fotogen
+barf-0145 [I trädgården] Vad gjordes de första hängmattorna av för omkring 4 000 år sedan? | 0) Fisknät / 1) Ull / 2) Bark / 3) Fjädrar
+barf-0146 [Hus i världen] Vilket djurs hudar syddes ihop till duken på präriefolkens tält, tipin? | 0) Kaninens / 1) Buffelns / 2) Hästens / 3) Björnens
+barf-0147 [Lekplatsen] Vad låter man ofta klätterställningen stå mitt i, så att man landar mjukt? | 0) En damm / 1) En hög med löv / 2) En sandlåda / 3) En snödriva
+barf-0148 [Leksakshyllan] Vad ska man fånga upp på träleksaken kendama? | 0) En fjäder / 1) En ring / 2) En boll / 3) Ett mynt
+barf-0149 [I leklådan] Hur länge kan en modern jojo med kullager snurra i ändläget? | 0) Högst tio sekunder / 1) En halv minut / 2) Över ett dygn / 3) Omkring en kvart
+barf-0150 [Leksakshyllan] Vad händer med en snurra när den tappar farten? | 0) Den låter högre / 1) Den hoppar / 2) Den vinglar och välter / 3) Den stannar upprätt
+barf-0151 [Pysselhörnan] Vad experimenterade pärlplattans uppfinnare med innan han gjorde en platta av plast? | 0) En kam och lera / 1) En träbit med spikar / 2) En bit nät / 3) En kaka med tandpetare
+barf-0152 [Pysselhörnan] Vad använder man för att pärlorna på en pärlplatta ska sitta ihop? | 0) En häftapparat / 1) Ett glas vatten / 2) En frys / 3) Ett strykjärn
+barf-0153 [Pysselhörnan] Vad innehåller trolldeg mycket av, så att barn inte vill äta upp den? | 0) Salt / 1) Senap / 2) Peppar / 3) Tvål
+barf-0154 [I leklådan] Vilken form har en såpbubbla som svävar fritt? | 0) En droppe / 1) En kub / 2) Ett ägg / 3) Ett klot
+barf-0155 [Leksakshyllan] Vilken leksak på British Museum i London är tillverkad i det romerska Egypten? | 0) En trumma / 1) Ett pussel / 2) En trasdocka / 3) En jojo
+barf-0156 [Spelkväll] Vad har alla misstänkta i spelet Cluedo gemensamt i sina namn? | 0) En färg / 1) En siffra / 2) En stad / 3) Ett djur
+barf-0157 [Runt spelbordet] Vilken kontinent är spelplanen i Den försvunna diamanten? | 0) Asien / 1) Europa / 2) Afrika / 3) Sydamerika
+barf-0158 [Spelkväll] Vad vill man undvika att kulan gör i ett labyrintspel? | 0) Krockar med en annan kula / 1) Rullar för långsamt / 2) Trillar ner i ett hål / 3) Byter färg
+barf-0159 [Runt spelbordet] Vad ropar man när man har fått en hel rad i ett känt sifferspel? | 0) Uno / 1) Bingo / 2) Schack / 3) Yatzy
+barf-0160 [Barnkalas] Vad sitter ofta som krok på metspöet i en fiskdamm på ett barnkalas? | 0) En klädnypa / 1) En sax / 2) En magnet / 3) Ett gem
+barf-0161 [På utflykt] Vad var skansen som gett Skansen dess namn från början byggd för? | 0) Att försvara staden / 1) Att lagra krut / 2) Att hålla björnar / 3) Kungasonens lek
+barf-0162 [På utflykt] Vilken seriefigur har en egen temapark i Kolmårdens djurpark? | 0) Bamse / 1) Alfons Åberg / 2) Kalle Anka / 3) Pelle Svanslös
+barf-0163 [På utflykt] Vilken biblisk berättelse anspelar den bohuslänska djurparken Nordens Ark på? | 0) David och Goliat / 1) Adam och Eva / 2) Noas ark / 3) Jona och valen
+barf-0164 [På utflykt] I vilken amerikansk delstat ligger det första Disneyland? | 0) Florida / 1) New York / 2) Kalifornien / 3) Texas
+barf-0165 [Tänder] Vad betydde det gamla nordiska ordet tannfé, som liknar vårt ord tandfe? | 0) Tandvärk / 1) Tandtroll / 2) Tandgåva / 3) Tandborste
+barf-0166 [Från topp till tå] Var gör växtvärk oftast ont? | 0) I armarna / 1) I benen / 2) I magen / 3) I ryggen
+barf-0167 [Från topp till tå] När på natten är det vanligast att gå i sömnen? | 0) Mitt i natten / 1) I början / 2) Strax efter gryningen / 3) På morgonen
+barf-0168 [Från topp till tå] När känns träningsvärken som mest? | 0) Ett par dagar efteråt / 1) Direkt efteråt / 2) Medan man tränar / 3) Efter en vecka
+barf-0169 [Från topp till tå] Vad kan man få ont i om man äter glass för fort? | 0) Öronen / 1) Huvudet / 2) Halsen / 3) Tårna
+barf-0170 [Från topp till tå] Var på kroppen visar sig vattkopporna oftast först? | 0) På magen och ryggen / 1) I hårbotten / 2) På händerna / 3) På fötterna
+barf-0171 [Från topp till tå] Ungefär hur länge klarar sig en huvudlus utanför håret? | 0) En minut / 1) En månad / 2) En vecka / 3) Ett dygn
+barf-0172 [Hemliga språk] Hur gör man för att läsa ett hemligt brev skrivet med citronjuice? | 0) Man blöter pappret / 1) Man fryser pappret / 2) Man värmer pappret / 3) Man håller det mot en spegel
+barf-0173 [Bokstavslek] Vad är speciellt med ordet kajak? | 0) Det rimmar på allt / 1) Det saknar vokaler / 2) Det är världens kortaste ord / 3) Det kan läsas baklänges
+barf-0174 [Bokstavslek] Vad packas i en känd svensk tungvrickare? | 0) Kapten Krokbens kista / 1) Mammas matsäck / 2) Farfars flyttlåda / 3) Pappas kappsäck
+barf-0175 [Skrattsalvor] Hur brukar Bellmanhistorier sluta? | 0) Bellman vinner / 1) Bellman gifter sig / 2) Bellman somnar / 3) Bellman flyr
+barf-0176 [Glada miner] Vilka två skrivtecken bildar den enklaste glada smileyn? | 0) Två utropstecken / 1) Komma och punkt / 2) Kolon och parentes / 3) Frågetecken och streck
+barf-0177 [I skolmatsalen] Vilka tre länder har lag på att skolmaten i grundskolan ska vara gratis? | 0) Norge, Danmark och Island / 1) Frankrike, Spanien och Italien / 2) USA, Kanada och Mexiko / 3) Sverige, Finland och Estland
+barf-0178 [Lekar för alla] Vad ska man ta sig under i den karibiska dansen limbo? | 0) En stege / 1) En filt / 2) En ribba / 3) Ett bord
+barf-0179 [Lekar för alla] Från vilket land kommer Fågeldansen? | 0) Finland / 1) USA / 2) Schweiz / 3) Frankrike
+barf-0180 [I leklådan] Vad slog ut käpphästen som favoritleksak under 1900-talet? | 0) Fotbollen / 1) Leksaksbilen / 2) Teddybjörnen / 3) Tv-spelet
+barf-0181 [På läktaren] Vilka var det som hejade i de första hejarklackarna i USA på 1800-talet? | 0) Män med megafoner / 1) Flickor med tofsar / 2) Barn med flaggor / 3) Soldater med trummor
+barf-0182 [Rekordboken] Vilka cyklar tros enhjulingen ha utvecklats ur? | 0) Höghjulingar / 1) Trehjulingar / 2) Tandemcyklar / 3) Mountainbikes
+barf-0183 [Juldags] Vad brukar man limma ihop pepparkakshus med? | 0) Tapetklister / 1) Honung / 2) Smält socker / 3) Smör
+barf-0184 [Juldags] Vad ska ett julklappsrim ge en ledtråd om? | 0) När man får öppna / 1) Vem som är tomten / 2) Vad det kostade / 3) Vad som är i paketet
+barf-0185 [Juldags] Vad förseglade man julklappar med innan tejpen blev vanlig? | 0) Tuggummi / 1) Sigillack / 2) Gem / 3) Stearin och ull
+barf-0186 [I snön] Vad kallas en snöboll som kramats så hårt att den nästan blivit is? | 0) Hagelboll / 1) Ispärla / 2) Snösten / 3) Frostkula
+barf-0187 [I skogen] Vad trodde de gamla grekerna att ekorren hade sin stora svans till? | 0) Sopa undan spår / 1) Skrämma ormar / 2) Ge sig själv skugga / 3) Simma snabbare
+barf-0188 [I skogen] Vad är alltid svart på skogsharen, fast resten av pälsen byter färg efter årstiden? | 0) Magen / 1) Svansen / 2) Öronspetsarna / 3) Nosen och tassarna
+barf-0189 [I skogen] Vilken färg har spetsen på rödrävens yviga svans oftast? | 0) Vit / 1) Svart / 2) Röd / 3) Grå
+barf-0190 [Fåglar] Vilket mycket litet slags fågel är tornseglaren nära släkt med, trots att den liknar svalan? | 0) Gärdsmyg / 1) Kungsfågel / 2) Blåmes / 3) Kolibri
+barf-0191 [Fåglar] Ungefär hur mycket väger en struts hjärna? | 0) 4 gram / 1) 40 gram / 2) 400 gram / 3) 1 kilo
+barf-0192 [Fåglar] Hur stor del av kroppen kan tukanens näbb utgöra? | 0) Två tredjedelar / 1) En tjugondel / 2) En tredjedel / 3) Tre fjärdedelar
+barf-0193 [Småkryp] Vad gör vandrande pinnar ofta när det blåser, för att lura fiender? | 0) Vecklar ut vingarna / 1) Svajar som kvistar / 2) Ramlar till marken / 3) Rullar ihop sig
+barf-0194 [Småkryp] Vad gör bladskärarmyror med bladen de samlar? | 0) Bygger båtar / 1) Täcker sina ägg / 2) Odlar svamp på dem / 3) Äter upp dem
+barf-0195 [Småkryp] Vad är fjärilarnas vingar täckta av? | 0) Fjädrar / 1) Hår / 2) Klister / 3) Små fjäll
+barf-0196 [Havets djur] Hur håller sjöhästen fast sig i växter på havets botten? | 0) Med tänderna / 1) Med framhovarna / 2) Med svansen / 3) Med sugkoppar
+barf-0197 [Havets djur] Vad är klumpfiskens favoritmat? | 0) Krabbor / 1) Sälar / 2) Maneter / 3) Tång
+barf-0198 [Småkryp] Vad kan två timmar räcka för att 16 000 dyngbaggar ska få bort från savannen? | 0) Ett termitbo / 1) En hög elefantbajs / 2) En nerfallen gren / 3) En död zebra
+barf-0199 [Fåglar] Vad gör pelikanen med den stora säcken under näbben? | 0) Blåser upp ett bo / 1) Fångar byten / 2) Bär sina ungar / 3) Lagrar luft
+barf-0200 [Hemliga meddelanden] Vad är det som för flaskposten framåt över havet? | 0) Månljuset / 1) Strömmarna / 2) Flaskans propeller / 3) Fiskarna
+barf-0201 [Hemliga meddelanden] Vad är tanken med en tidskapsel? | 0) Den ska väcka folk / 1) Den ska mäta tiden / 2) Den ska skickas till månen / 3) Den ska öppnas i framtiden
+barf-0202 [På skattjakt] Vad ska man göra med burken när man har hittat en gömma i geocaching? | 0) Ta med den hem / 1) Lägga tillbaka den / 2) Skicka den vidare / 3) Gräva ner den djupare
+barf-0203 [Samlarmani] Vad kallas bokmärken, de glansiga samlarbilderna, i Finland? | 0) Guldkort / 1) Klisterbilder / 2) Glansbilder / 3) Filmisar
+barf-0204 [Samlarmani] Vad kallades samlarbilder med filmstjärnor förr? | 0) Bioblad / 1) Filmisar / 2) Kändisar / 3) Stjärnisar
+barf-0205 [Samlarmani] Vad fick man använda för att fästa ett franskt frimärke på brevet på 1600-talet? | 0) En krampa eller sytråd / 1) Sigill av guld / 2) En nit av järn / 3) Honung eller sirap
+barf-0206 [Skämtlådan] Vilken antik kejsare påstås ha lagt pruttkuddar på middagsgästernas stolar? | 0) Hadrianus / 1) Heliogabalus / 2) Augustus / 3) Marcus Aurelius
+barf-0207 [Skämtlådan] Vad händer med den klassiska skämtblomman på kavajen när någon lutar sig fram? | 0) Den byter färg / 1) Den sprutar vatten / 2) Den exploderar / 3) Den börjar sjunga
+barf-0208 [Kalasdags] Vad gjorde romarna med fula masker för att skydda huset mot demoner? | 0) Grävde ner dem / 1) Hängde dem i träden / 2) Satte dem på hästarna / 3) Brände dem
+barf-0209 [Pysselhörnan] När var målarböcker som allra populärast? | 0) På 1960-talet / 1) På 1890-talet / 2) På 1920-talet / 3) På 2000-talet
+barf-0210 [Teaterlek] Vad behöver man, förutom händerna och en vägg, för att göra skuggfigurer? | 0) Vattenfärg / 1) En lampa / 2) En sax / 3) En spegel
+barf-0211 [På hjul] Vad driver en vanlig lådbil framåt i ett lådbilsrally? | 0) En propeller / 1) Nerförsbacken / 2) En bensinmotor / 3) Ett segel
+barf-0212 [På hjul] Hur gammal måste man vara för att börja tävla i karting i Sverige sedan 2019? | 0) Sex år / 1) Tio år / 2) Tre år / 3) Femton år
+barf-0213 [I barnkammaren] Åt vilket håll gungade vaggorna oftast i norra Sverige? | 0) Upp och ner / 1) Längsmed / 2) I sidled / 3) Runt i cirkel
+barf-0214 [I barnkammaren] Varför gillar små barn ofta inte att snuttefilten tvättas? | 0) Den blir kall / 1) Lukten och känslan ändras / 2) Den krymper / 3) Den byter färg
+barf-0215 [Högt i luften] Vad sitter i en hoppstylta och får den att studsa? | 0) En spiralfjäder / 1) En gummiboll / 2) Ett batteri / 3) En magnet
+barf-0216 [Leksakshyllan] Vilken bokstav liknar ramen på en slangbella? | 0) H / 1) T / 2) Y / 3) O
+barf-0217 [I badkaret] Varför har många badankor ett hål i näbben? | 0) De ska torka fortare / 1) De ska flyta bättre / 2) De ska kunna spruta vatten / 3) De ska hänga på en krok
+barf-0218 [På stranden] Vad brukar vissa badbollar vara målade som? | 0) Klockor / 1) Jordglober / 2) Dödskallar / 3) Apelsiner
+barf-0219 [I simhallen] Var fäster man en simdyna när man ska lära sig simma? | 0) På ryggen / 1) På fötterna / 2) På armarna / 3) Runt halsen
+barf-0220 [På stranden] I vilken skånsk by tävlar man sedan 1983 i att bygga sandskulpturer? | 0) Kivik / 1) Falsterbo / 2) Torekov / 3) Simrishamn
+barf-0221 [Glitter och glans] Vad gör glittrets små bitar som får det att blänka? | 0) Snurrar runt / 1) Lyser av sig själva / 2) Blir varma / 3) Reflekterar ljus
+barf-0222 [I glaset] Vad liknar en flaskkapsyl, enligt det amerikanska namnet crown cork? | 0) En sol / 1) En hatt / 2) En krona / 3) En knapp
+barf-0223 [I simhallen] Hur visas det ofta att det är din tur i vattenrutschkanan? | 0) Med en skylt med ditt namn / 1) Med en vit flagga / 2) Med en grön lampa / 3) Med en tutande lur
+barf-0224 [Kalasdags] Vad gör gästerna på natten under ett pyjamasparty? | 0) Sover över / 1) Städar huset / 2) Tältar på taket / 3) Går hem till sitt
+barf-0225 [I pennskrinet] Vilka två mått brukar man kunna läsa av på en linjal? | 0) Centimeter och millimeter / 1) Meter och kilometer / 2) Grader och minuter / 3) Gram och kilo
+barf-0226 [I pennskrinet] Vad är en pennformerare? | 0) En pennhållare / 1) Ett suddgummi / 2) En pennvässare / 3) Ett pennfodral
+barf-0227 [På stranden] Vad kan man sätta på fötterna för att simma snabbare? | 0) Simskor / 1) Skridskor / 2) Flythjul / 3) Simfenor
+barf-0228 [Lekar för alla] Vad börjar den som letar med att göra i kurragömma? | 0) Blunda och räkna / 1) Släcka lampan / 2) Gömma en burk / 3) Ropa allas namn
+barf-0229 [Lekar för alla] Vad behöver man, förutom en krita, för att hoppa hage? | 0) En boll / 1) Ett rep / 2) En sten / 3) En tärning
+barf-0230 [Gympasalen] Vilken av dessa lagsporter spelas utan målvakt? | 0) Innebandy / 1) Basket / 2) Bandy / 3) Handboll
+barf-0231 [Tecknade hjältar] Vad heter Knatte, Fnatte och Tjatte på engelska? | 0) Chip, Dale och Donald / 1) Alvin, Simon och Theodore / 2) Huey, Dewey och Louie / 3) Tick, Trick och Track
+barf-0232 [Serietidningen] Vad heter Karl-Alfreds flickvän i serien om den starke sjömannen? | 0) Olivia / 1) Rosita / 2) Kajsa / 3) Beatrice
+barf-0233 [Superhjältar] Vad heter Captain America egentligen? | 0) Bruce Banner / 1) Tony Stark / 2) Steve Rogers / 3) Peter Parker
+barf-0234 [Skräcködlor] Vad betyder namnet Microraptor? | 0) Vass klo / 1) Snabb skugga / 2) Kort vinge / 3) Liten tjuv
+barf-0235 [Skräcködlor] Vad gjorde Diplodocus huvud förvånande, om man tänker på hela djurets storlek? | 0) Det satt på sidan / 1) Det hade tre horn / 2) Det var så litet / 3) Det var så brett
+barf-0236 [Samlarmani] Vad drar man bort från baksidan av ett klistermärke innan man sätter fast det? | 0) En metallfolie / 1) En kork / 2) En tygbit / 3) Ett vaxat papper
+barf-0237 [Juldags] Vad lägger man ibland i pepparkakshusets skorsten för att det ska se ut som rök? | 0) Bomullsvadd / 1) Sockervadd / 2) Florsocker / 3) Kanelstänger
+barf-0238 [I leklådan] Hur styr man figurerna i en handdockteater? | 0) Med trådar uppifrån / 1) Med magneter under scenen / 2) Med handen inuti dockan / 3) Med fjärrkontroll
+barf-0239 [På bondgården] Vad brukar tuppen göra i gryningen? | 0) Bada / 1) Gala / 2) Lägga ägg / 3) Byta fjädrar
+barf-0240 [Friidrott] Vad kunde diskusen vara gjord av i antikens Grekland? | 0) Glas eller lera / 1) Sten eller brons / 2) Trä eller läder / 3) Guld eller silver
+barf-0241 [Glasskiosken] Var arbetade 23-åringen som hittade på efterrätten banana split 1904? | 0) I ett zoo / 1) På ett bageri / 2) På ett apotek / 3) På ett ångfartyg
+barf-0242 [Tivolikväll] Vad händer om bollen rullar ner mellan flipprarna i ett flipperspel? | 0) Poängen dubblas / 1) Man får en ny boll gratis / 2) Omgången är över / 3) Spelet lutar åt andra hållet
+barf-0243 [I pennskrinet] Vilket kladdigt skrivdon var vanligast när blyertspennan kom? | 0) Kritan / 1) Kulspetspennan / 2) Fjäderpennan / 3) Tuschpennan
+barf-0244 [I pennskrinet] Varför gillar inte de som sköter gamla arkiv att papper sitter ihop med gem? | 0) Gemen lockar till sig möss / 1) Gemen rostar / 2) Gemen är magnetiska / 3) Gemen luktar
+barf-0245 [Lekplatsen] Vilken del av en bil används ibland som sits på en gunga? | 0) En dörr / 1) En ratt / 2) En motorhuv / 3) Ett däck
+barf-0246 [Ut i snön] Varför är det lättare att gå i djup snö med snöskor? | 0) De är gjorda av is / 1) De har spikar / 2) De värmer snön / 3) Vikten sprids ut
+barf-0247 [Glasskiosken] Vilken smak är vanligast på mjukglass? | 0) Jordgubb / 1) Vanilj / 2) Choklad / 3) Päron
+barf-0248 [I glaset] Vad finns det gott om i en slush, förutom smaksatt dryck? | 0) Kolsyra / 1) Grädde / 2) Krossad is / 3) Fruktbitar
+barf-0249 [Tivolikväll] Vilket djur sitter man oftast på i en gammaldags karusell? | 0) En häst / 1) En kamel / 2) En gris / 3) En ko
+barf-0250 [Lekplatsen] Varför lägger man gummiasfalt under gungor och klätterställningar? | 0) För att dämpa fall / 1) För att det ska eka / 2) För att värma marken / 3) För att hålla borta regn

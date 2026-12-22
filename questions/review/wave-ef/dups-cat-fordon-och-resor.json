@@ -1,0 +1,116 @@
+{
+ "duplicates": [
+  {
+   "keep": "fdnb-0114",
+   "drop": "fdnf-0032",
+   "note": "Båda: Jakobsledens symbol är musslan"
+  },
+  {
+   "keep": "fdna-0196",
+   "drop": "fdne-0203",
+   "note": "Båda: pedalerna på tidiga cyklar/höghjulingen satt på framhjulet"
+  },
+  {
+   "keep": "fdnc-0250",
+   "drop": "fdnf-0199",
+   "note": "Båda: B&B betyder rum och frukost"
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "fdnb-0180",
+   "because_of": "fdnf-0206",
+   "note": "Nämner Promenade des Anglais i Nice"
+  },
+  {
+   "reword": "fdne-0202",
+   "because_of": "fdna-0153",
+   "note": "Nämner tandemcykel"
+  },
+  {
+   "reword": "fdne-0229",
+   "because_of": "fdna-0149",
+   "note": "Nämner Karl Drais och 1817"
+  },
+  {
+   "reword": "fdne-0189",
+   "because_of": "fdna-0175",
+   "note": "Nämner boxermotor"
+  },
+  {
+   "reword": "fdne-0126",
+   "because_of": "fdnf-0229",
+   "note": "Nämner loggboken"
+  },
+  {
+   "reword": "fdne-0015",
+   "because_of": "fdnb-0121",
+   "note": "Avslöjar att Michelin gör däck"
+  },
+  {
+   "reword": "fdne-0178",
+   "because_of": "fdnd-0229",
+   "note": "Nämner spårvagnarna i Norrköping"
+  },
+  {
+   "reword": "fdne-0179",
+   "because_of": "fdna-0032",
+   "note": "Nämner östtysk och Trabant"
+  },
+  {
+   "reword": "fdne-0180",
+   "because_of": "fdna-0020",
+   "note": "Nämner Toyota Prius"
+  },
+  {
+   "reword": "fdne-0042",
+   "because_of": "fdna-0035",
+   "note": "Nämner Citroën DS"
+  },
+  {
+   "reword": "fdne-0043",
+   "because_of": "fdna-0035",
+   "note": "Nämner Citroën DS"
+  },
+  {
+   "reword": "fdnf-0014",
+   "because_of": "fdnb-0184",
+   "note": "Nämner Copacabana i Rio de Janeiro"
+  },
+  {
+   "reword": "fdnf-0024",
+   "because_of": "fdnc-0131",
+   "note": "Nämner Kairos basar Khan el-Khalili"
+  },
+  {
+   "reword": "fdnf-0055",
+   "because_of": "fdna-0079",
+   "note": "Nämner uppfinnaren Nikola Tesla"
+  },
+  {
+   "reword": "fdnf-0115",
+   "because_of": "fdnc-0225",
+   "note": "Nämner att Grand Hôtel grundades 1874"
+  },
+  {
+   "reword": "fdnb-0067",
+   "because_of": "fdnf-0135",
+   "note": "Nämner Atlantens blå band"
+  },
+  {
+   "reword": "fdnb-0060",
+   "because_of": "fdnf-0201",
+   "note": "Nämner livbåtar och Titanic"
+  },
+  {
+   "reword": "fdnb-0133",
+   "because_of": "fdnf-0182",
+   "note": "Nämner Hotel Sacher i Wien"
+  },
+  {
+   "reword": "fdne-0224",
+   "because_of": "fdnf-0222",
+   "note": "Nämner pir som utbyggnad vid stranden"
+  }
+ ]
+}

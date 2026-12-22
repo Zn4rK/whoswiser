@@ -1,0 +1,250 @@
+lite-0001 [Arbetstitlar] Vilken roman av Jane Austen skulle från början ha hetat First Impressions? | 0) Stolthet och fördom / 1) Förnuft och känsla / 2) Mansfield Park / 3) Övertalning
+lite-0002 [Romanhjältinnor] Vad heter den unga huvudpersonen i Stolthet och fördom? | 0) Emma Woodhouse / 1) Elizabeth Bennet / 2) Elinor Dashwood / 3) Jane Eyre
+lite-0003 [Debutromaner] Vilken var Jane Austens första utgivna roman? | 0) Emma / 1) Förnuft och känsla / 2) Stolthet och fördom / 3) Mansfield Park
+lite-0004 [Bakom namnet] Vad stod det i stället för Jane Austens namn på hennes första roman 1811? | 0) Ellis Bell / 1) Mrs Woodhouse / 2) A Spinster / 3) A Lady
+lite-0005 [Med glimten i ögat] Vilket slags romaner driver Jane Austen med i Northanger Abbey? | 0) Riddarromaner / 1) Pikareska / 2) Sjöromaner / 3) Skräckromantiska
+lite-0006 [Kurorter] Till vilken engelsk stad flyttar familjen Elliot när godset måste hyras ut i Austens Övertalning? | 0) Harrogate / 1) Bath / 2) Oxford / 3) Brighton
+lite-0007 [Romanhjältinnor] Vilken romanfigur kallade Jane Austen en hjältinna som bara hon själv skulle tycka om? | 0) Fanny Price / 1) Elizabeth Bennet / 2) Emma Woodhouse / 3) Anne Elliot
+lite-0008 [Romanhjältinnor] Vad blir Jane Eyre till slut på den stränga skolan för fattiga flickor? | 0) Nunna / 1) Föreståndare / 2) Lärare / 3) Kokerska
+lite-0009 [Klassiska meningar] Från vilken klassisk roman kommer meningen Reader, I married him? | 0) Emma / 1) Svindlande höjder / 2) Jane Eyre / 3) Stolthet och fördom
+lite-0010 [Bakom titeln] Vad syftar den engelska titeln Wuthering Heights på i Emily Brontës roman? | 0) Ett fartyg / 1) En by / 2) Ett berg / 3) Ett hus
+lite-0011 [Hittebarn] På vilken engelsk stads gator hittas den föräldralöse Heathcliff i Svindlande höjder? | 0) Manchester / 1) London / 2) Bristol / 3) Liverpool
+lite-0012 [Verkliga förebilder] Vilken nationalitet hade sjömannen Alexander Selkirk, förebilden till Robinson Crusoe? | 0) Holländare / 1) Portugis / 2) Skotte / 3) Dansk
+lite-0013 [Verkliga förebilder] Hur länge levde den verklige sjömannen Alexander Selkirk ensam på sin öde ö? | 0) Fjorton år / 1) Fyra år / 2) Fyra månader / 3) Tjugoåtta år
+lite-0014 [Dumma krig] Vad tvistar lilliputtarna och grannön Blefuscu om i Gullivers resor? | 0) Hur högt en kung får sitta / 1) Vem som äger månen / 2) Vilken dag som är söndag / 3) Från vilken ände ägg ska knäckas
+lite-0015 [Dubbelliv] Vad förvandlar doktor Jekyll till mister Hyde? | 0) En förbannelse / 1) Ett slag i huvudet / 2) En egen brygd / 3) Fullmånen
+lite-0016 [Verkliga förebilder] Vad var den verkliga William Brodie, en trolig förebild till doktor Jekyll, på dagarna? | 0) Präst / 1) Möbelsnickare / 2) Apotekare / 3) Kirurg
+lite-0017 [Kända skepp] Vad heter skeppet som seglar till Skattkammarön i Stevensons roman? | 0) Jolly Roger / 1) Pequod / 2) Hispaniola / 3) Nautilus
+lite-0018 [Pirater] Vem har redan hittat och gömt om skatten när piraterna kommer fram i Skattkammarön? | 0) Ben Gunn / 1) Long John Silver / 2) Doktor Livesey / 3) Kapten Flint
+lite-0019 [Föräldralösa] Vad ber Oliver Twist om på fattighuset, så att han hamnar i arresten? | 0) En varm filt / 1) Mer mat / 2) Att få gå hem / 3) Ett par skor
+lite-0020 [Lärlingar] Hos vem sätts Oliver Twist i lära innan han rymmer till London? | 0) En begravningsentreprenör / 1) En bokbindare / 2) En skorstensfejare / 3) En skräddare
+lite-0021 [Smeknamn] Vad kallas huvudpersonen Philip Pirrip i Charles Dickens Lysande utsikter? | 0) Pip / 1) Filuren / 2) Rip / 3) Phil
+lite-0022 [Spöken] Vems vålnad besöker Scrooge först av alla i Dickens En julsaga? | 0) Systern Fan / 1) Kompanjonen Jacob Marley / 2) Lille Tim / 3) Bokhållaren Bob Cratchit
+lite-0023 [Rollfigurer] Vad heter Scrooges fattige bokhållare i Dickens En julsaga? | 0) Bob Cratchit / 1) Joe Gargery / 2) Uriah Heep / 3) Jacob Marley
+lite-0024 [Konstnärer] Vad heter konstnären som målar Dorian Grays porträtt i Oscar Wildes roman? | 0) James Vane / 1) Henry Wotton / 2) Basil Hallward / 3) Alan Campbell
+lite-0025 [Kaptener] Vad har valen Moby Dick tagit från kapten Ahab? | 0) En son / 1) Ett öga / 2) En arm / 3) Ett ben
+lite-0026 [Verkliga förebilder] Vad kallades den verkliga albinoval som inspirerade till romanen Moby Dick? | 0) Timor Jack / 1) New Zealand Tom / 2) Mocha Dick / 3) Old Tom
+lite-0027 [Första kärleken] Vem blir Tom Sawyer förälskad i? | 0) Becky Thatcher / 1) Polly Watson / 2) Wendy Darling / 3) Amy March
+lite-0028 [Författarnas yrken] Vad hade Mark Twain arbetat som på Mississippifloden? | 0) Lots / 1) Brobyggare / 2) Tullare / 3) Fiskare
+lite-0029 [Tidsresor] Vilken naturhändelse räddar Mark Twains yankee från att avrättas vid kung Arturs hov? | 0) En solförmörkelse / 1) Ett åskväder / 2) En jordbävning / 3) En översvämning
+lite-0030 [Förväxlingar] Vilken engelsk kungs son byter plats med en fattig pojke i en roman av Mark Twain? | 0) Rikard III / 1) Henrik V / 2) Karl I / 3) Henrik VIII
+lite-0031 [Böcker som förändrade] Vilken president lär ha kallat Harriet Beecher Stowe den lilla damen bakom det stora kriget? | 0) Abraham Lincoln / 1) Andrew Jackson / 2) Ulysses S. Grant / 3) George Washington
+lite-0032 [Föräldralösa] Vilken sjukdom gör Mary Lennox föräldralös i Den hemliga trädgården? | 0) Smittkoppor / 1) Tuberkulos / 2) Kolera / 3) Malaria
+lite-0033 [Titelroller] Vilken romanfigur är mest känd som den siste mohikanen? | 0) Magua / 1) Hiawatha / 2) Uncas / 3) Falköga
+lite-0034 [Hundböcker] Vart förs hunden Buck för att bli slädhund i Skriet från vildmarken? | 0) Lappland / 1) Sibirien / 2) Grönland / 3) Alaska
+lite-0035 [Till sjöss] Vilka djur jagar skeppet Ghost i Jack Londons roman Varg-Larsen? | 0) Hajar / 1) Sälar / 2) Valar / 3) Valrossar
+lite-0036 [Hundböcker] Vad heter varghunden i Jack Londons roman White Fang på svenska? | 0) Varg-Larsen / 1) Vitkäft / 2) Gråben / 3) Silvertass
+lite-0037 [Lånade namn] Varifrån kom kroppsarbetaren vars namn Jack London lånade till romanen Martin Eden? | 0) Sverige / 1) Tyskland / 2) Irland / 3) Polen
+lite-0038 [Krigsromaner] Vad ska Robert Jordan spränga i Hemingways Klockan klämtar för dig? | 0) En vapenfabrik / 1) En järnvägstunnel / 2) En bro / 3) En damm
+lite-0039 [Lånade titlar] Vilken engelsk poet har gett Hemingways Klockan klämtar för dig dess titel? | 0) Lord Byron / 1) William Blake / 2) John Keats / 3) John Donne
+lite-0040 [Fiskelycka] Vad kämpar den gamle mot i Hemingways Den gamle och havet? | 0) En jättelik fisk / 1) En vit val / 2) Ett skepp pirater / 3) En storm
+lite-0041 [Kärlek i krig] Vilket yrke har Catherine, som huvudpersonen blir kär i, i Farväl till vapnen? | 0) Lärare / 1) Tolk / 2) Journalist / 3) Sjuksköterska
+lite-0042 [Gamla svenska titlar] Vilken amerikansk klassiker hette först En man utan skrupler på svenska? | 0) Den store Gatsby / 1) Räddaren i nöden / 2) Moment 22 / 3) Vredens druvor
+lite-0043 [Rollfigurer] Vilken sport utövar Jordan Baker i Den store Gatsby? | 0) Ridning / 1) Simning / 2) Tennis / 3) Golf
+lite-0044 [Hårda tider] Under vilken kris utspelar sig Steinbecks Vredens druvor? | 0) Oljekrisen / 1) Spanska sjukan / 2) Den stora depressionen / 3) Amerikanska inbördeskriget
+lite-0045 [Bibliska titlar] Vilken biblisk person bosatte sig öster om Eden, som i titeln på Steinbecks roman? | 0) Mose / 1) Job / 2) Kain / 3) Noa
+lite-0046 [Enda romanen] Vem gav bara ut en enda roman, Räddaren i nöden? | 0) J.D. Salinger / 1) Jack Kerouac / 2) Truman Capote / 3) John Updike
+lite-0047 [Barn som berättar] Vad heter flickan som berättar historien i Harper Lees Dödssynden? | 0) Ramona / 1) Scout / 2) Dill / 3) Jem
+lite-0048 [Andra boken] Vad heter Harper Lees andra roman, som kom 55 år efter Dödssynden? | 0) Den blinde skeppsbyggaren / 1) Räddaren i nöden / 2) Ställ ut en väktare / 3) Härmtrastens sång
+lite-0049 [Olycklig kärlek] Vem gifter sig Scarlett O'Haras stora kärlek Ashley Wilkes med? | 0) Grannen Cathleen / 1) Systern Suellen / 2) Barnflickan Prissy / 3) Kusinen Melanie
+lite-0050 [Före filmen] Vad arbetade Peter Benchley som när han fick i uppdrag att skriva Hajen? | 0) Marinbiolog / 1) Journalist / 2) Livräddare / 3) Fiskare
+lite-0051 [Bästsäljare] Vilken legend spelar en stor roll i Dan Browns Da Vinci-koden? | 0) Den heliga graal / 1) Atlantis / 2) Det gyllene skinnet / 3) De vises sten
+lite-0052 [Bästsäljare] Vad hotar att utplåna Vatikanstaten i Dan Browns Änglar och demoner? | 0) Antimateria / 1) Nervgas / 2) En kärnvapenmissil / 3) En meteorit
+lite-0053 [Vanliga missförstånd] Vad heter monstret i Mary Shelleys roman Frankenstein? | 0) Victor / 1) Igor / 2) Det har inget namn / 3) Boris
+lite-0054 [Semesterläsning] I vilket land var Mary Shelley på besök när hon började skriva Frankenstein 1816? | 0) Norge / 1) Schweiz / 2) Italien / 3) Skottland
+lite-0055 [Mot kylan] Vart är Robert Walton på väg när han träffar Victor Frankenstein? | 0) Nordpolen / 1) Sahara / 2) Himalaya / 3) Transsylvanien
+lite-0056 [Berättargrepp] Hur är Bram Stokers Dracula berättad? | 0) Genom dagböcker och tidningsklipp / 1) Av en allvetande spåkvinna / 2) Av greven själv / 3) Som en lång dikt
+lite-0057 [Barnmode] I vilket material var kostymen som blev barnmode efter romanen Lille lorden? | 0) Sammet / 1) Linne / 2) Manchester / 3) Siden
+lite-0058 [Sagor för vuxna] Vem går grisen Snöboll att jämföra med i George Orwells Djurfarmen? | 0) Vladimir Lenin / 1) Karl Marx / 2) Lev Trotskij / 3) Nikita Chrusjtjov
+lite-0059 [Sagor för vuxna] Vem gör djuren uppror mot i Orwells Djurfarmen? | 0) Kungen / 1) Slaktaren / 2) Bonden / 3) Vargarna
+lite-0060 [Refuserade succéer] Hur många förlag sa nej innan William Golding fick ut Flugornas herre? | 0) 21 / 1) 47 / 2) 9 / 3) 3
+lite-0061 [Öde öar] Hur hamnar skolpojkarna på den öde ön i Flugornas herre? | 0) De blir kidnappade / 1) Genom ett skeppsbrott / 2) De rymmer dit / 3) Genom en flygkrasch
+lite-0062 [Öde öar] Vilken bekant romanfigur visar sig bo i en grotta i Jules Vernes Den hemlighetsfulla ön? | 0) Kapten Ahab / 1) Kapten Nemo / 2) Robinson Crusoe / 3) Phileas Fogg
+lite-0063 [Öde öar] Vad färdas männen i när de driver till Jules Vernes hemlighetsfulla ö? | 0) En timmerflotte / 1) En livbåt / 2) En ubåt / 3) En luftballong
+lite-0064 [Kapplöpning med tiden] Vad misstänks Phileas Fogg för under resan jorden runt på 80 dagar? | 0) Smuggling / 1) Spioneri / 2) Bortrövande / 3) Bankrån
+lite-0065 [Kapplöpning med tiden] Varför hinner Phileas Fogg i tid fast han tror sig ha förlorat vadet om resan? | 0) Han har rest österut och tjänat en dag / 1) Vadet flyttas fram en vecka / 2) Det är skottår / 3) Klockan i klubben går efter
+lite-0066 [Missförstånd till havs] Vilket djur tror professor Aronnax först att ubåten Nautilus är? | 0) En narval / 1) En blåval / 2) En jättehaj / 3) En sjöorm
+lite-0067 [Rymdresor i böcker] Hur tar sig resenärerna i väg i Jules Vernes Från jorden till månen? | 0) De flyger i en ballong / 1) De dras av svanar / 2) De skjuts ut med en kanon / 3) De åker raket från Paris
+lite-0068 [Flaskpost] I vilket djurs mage hittas flaskposten i Jules Vernes Kapten Grants barn? | 0) En torsks / 1) En hajs / 2) En krokodils / 3) En vals
+lite-0069 [Olyckliga äktenskap] Vad arbetar Madame Bovarys man som? | 0) Notarie / 1) Präst / 2) Läkare / 3) Apotekare
+lite-0070 [Under scenen] Var har Fantomen på Operan sin hemliga bostad? | 0) I ett klocktorn / 1) På operans vind / 2) Vid en sjö under operan / 3) I Paris katakomber
+lite-0071 [Drömländer] Vilket sagoland hittar Candide i Sydamerika i Voltaires roman? | 0) Atlantis / 1) Shangri-La / 2) Utopia / 3) Eldorado
+lite-0072 [Existentialister] I vilket land utspelar sig Albert Camus roman Främlingen? | 0) Frankrike / 1) Marocko / 2) Algeriet / 3) Egypten
+lite-0073 [Oväntat besök] Vilken dag i sitt liv arresteras Josef K. i Kafkas Processen? | 0) Sin trettioårsdag / 1) Sin första arbetsdag / 2) Sin bröllopsdag / 3) Sin pensionsdag
+lite-0074 [Modeikoner] Vilka färger har kläderna som Goethes unge Werther är känd för? | 0) Rött och svart / 1) Lila och guld / 2) Grönt och vitt / 3) Blått och gult
+lite-0075 [Brända böcker] Vad gjorde nazisterna med På västfronten intet nytt 1933? | 0) De skrev om slutet / 1) De brände den / 2) De filmade den / 3) De delade ut den i skolor
+lite-0076 [Rysk tegelsten] Vad är det för brott som driver handlingen i Dostojevskijs Bröderna Karamazov? | 0) Rånet mot kyrkan / 1) Mordet på fadern / 2) Attentatet mot tsaren / 3) Stölden av ett arv
+lite-0077 [På sjukhuset] Vad är det för plats som Hans Castorp blir kvar på i sju år i Bergtagen? | 0) Ett sanatorium / 1) Ett kloster / 2) Ett fängelse / 3) Ett bergshotell
+lite-0078 [Epidemier] Vilket yrke har berättaren i Albert Camus roman Pesten? | 0) Domare / 1) Präst / 2) Läkare / 3) Journalist
+lite-0079 [Maskerade hjältar] Vad betyder Zorro på svenska? | 0) Räv / 1) Örn / 2) Skugga / 3) Hämnare
+lite-0080 [Adliga djungelhjältar] Vilken adelstitel har Tarzan egentligen? | 0) Lord Jim / 1) Earl av Dorincourt / 2) Hertig av Kent / 3) Lord Greystoke
+lite-0081 [Äventyrsromaner] Vad heter jägaren som letar efter Kung Salomos skatt i Rider Haggards roman? | 0) Allan Quatermain / 1) Phileas Fogg / 2) Richard Hannay / 3) Indiana Jones
+lite-0082 [Dubbelgångare] Varför får en vanlig engelsman spela kung i Fången på Zenda? | 0) Han liknar kungen / 1) Han vinner ett vad / 2) Han är kungens tvilling / 3) Han köper kronan
+lite-0083 [Klosterdeckare] Var i klostret finns hemligheten bakom dödsfallen i Umberto Ecos Rosens namn? | 0) I vinkällaren / 1) I klocktornet / 2) I biblioteket / 3) I örtagården
+lite-0084 [Bästsäljare] Vad byggde Markus Zusak romanen Boktjuven på? | 0) Ett rättegångsprotokoll / 1) Egna krigsminnen / 2) Föräldrarnas berättelser / 3) En upphittad dagbok
+lite-0085 [Thrillers] Var sitter Rachel när hon ser något chockerande i Paula Hawkins thriller från 2015? | 0) I en hiss / 1) På ett tåg / 2) I en teaterloge / 3) På ett kafé
+lite-0086 [Thrillers] Vilken dag försvinner Amy i Gillian Flynns thriller Gone Girl? | 0) På nyårsafton / 1) På julafton / 2) På sin födelsedag / 3) På bröllopsdagen
+lite-0087 [Dystopier] Vad är kvinnorna förbjudna att göra i Margaret Atwoods Tjänarinnans berättelse? | 0) Bära färger / 1) Gå utomhus / 2) Läsa / 3) Laga mat
+lite-0088 [Felstavat] Vilket djur dör först i familjen i Stephen Kings Jurtjyrkogården? | 0) Hästen / 1) Hunden / 2) Hamstern / 3) Katten
+lite-0089 [Författare i böcker] Vilket slags böcker skriver den fångade författaren i Stephen Kings Lida (Misery)? | 0) Deckare / 1) Kokböcker / 2) Kärleksromaner / 3) Barnböcker
+lite-0090 [Alternativa titlar] Vilken deckare av Agatha Christie heter Dolken från Tunis på svenska? | 0) Death on the Nile / 1) The Murder of Roger Ackroyd / 2) Evil Under the Sun / 3) The ABC Murders
+lite-0091 [Mord på räls] I vilken stad går Hercule Poirot ombord på Orientexpressen i Agatha Christies deckare? | 0) Istanbul / 1) Kairo / 2) Wien / 3) Venedig
+lite-0092 [Sherlock Holmes] Från vilket land kommer arvtagaren sir Henry i Baskervilles hund? | 0) Australien / 1) Sydafrika / 2) Indien / 3) Kanada
+lite-0093 [Födelsedagspresenter] Hur får Rachel Verinder månstenen i Wilkie Collins detektivroman från 1868? | 0) Hon hittar den på en strand / 1) Hon stjäl den / 2) Hon köper den på auktion / 3) Hon ärver den
+lite-0094 [Utomjordingar] Vad liknar marsvarelserna i H.G. Wells Världarnas krig? | 0) Ödlor / 1) Gräshoppor / 2) Bläckfiskar / 3) Maneter
+lite-0095 [Galna forskare] Vad skapar doktor Moreau på sin ö i H.G. Wells roman? | 0) Tänkande maskiner / 1) Människolika djur / 2) Konstgjorda diamanter / 3) Jättelika växter
+lite-0096 [Sakprosa som sålde] Vad lyckades Thor Heyerdahl göra tack vare boken om Kon-Tiki? | 0) Betala expeditionens skulder / 1) Bygga ett universitet / 2) Få nobelpriset / 3) Köpa en ö
+lite-0097 [Kända dagböcker] Vem såg till att Anne Franks dagbok blev utgiven efter kriget? | 0) Hennes lärare / 1) Hennes syster Margot / 2) Hennes mamma Edith / 3) Hennes pappa Otto
+lite-0098 [Böcker om jobb] Vad odlade Karen Blixen på sin afrikanska farm? | 0) Tobak / 1) Bomull / 2) Kaffe / 3) Te
+lite-0099 [Hobbitar] Vad kallades hobbiten Bilbo i Tore Zetterholms svenska översättning Hompen? | 0) Bingo Bagge / 1) Birger Hålberg / 2) Bimbo Backlin / 3) Bilbo Secker
+lite-0100 [Dagboksromaner] Vad försöker Bridget Jones ständigt göra i sin dagbok från 1996? | 0) Köpa hus / 1) Bli vegetarian / 2) Lära sig franska / 3) Banta
+lite-0101 [Svenska succéer] Vad ska Allan slippa när han kliver ut genom fönstret i Jonas Jonassons roman? | 0) En begravning / 1) Ett läkarbesök / 2) Sitt födelsedagskalas / 3) En flytt
+lite-0102 [På luffen] Vilket yrke hade luffaren Bolle haft i Harry Martinsons Vägen till Klockrike? | 0) Skomakare / 1) Cigarrmakare / 2) Smed / 3) Sotare
+lite-0103 [Ensam på havet] Vem skrev Berättelsen om Pi, om en pojke och en tiger på havet? | 0) Paulo Coelho / 1) Michael Ondaatje / 2) Yann Martel / 3) Khaled Hosseini
+lite-0104 [Drömmar] Var drömmer herden i Paulo Coelhos Alkemisten att det finns skatter? | 0) Under Alhambra / 1) I Timbuktu / 2) På en öde ö / 3) Vid Egyptens pyramider
+lite-0105 [Äventyrsromaner] I vilken tysk stad bor professorn i Jules Vernes Till jordens medelpunkt? | 0) Berlin / 1) Heidelberg / 2) München / 3) Hamburg
+lite-0106 [Borttappat] Vad hände med originalbilden till den första svenska Harry Potter-bokens omslag? | 0) Den hänger på Nationalmuseum / 1) Den såldes till J.K. Rowling / 2) Den brann upp på tryckeriet / 3) Den tappades bort på en resa
+lite-0107 [Refuserade succéer] Vilken deckardrottning refuserades sex gånger i följd innan hon slog igenom? | 0) Ruth Rendell / 1) Agatha Christie / 2) P.D. James / 3) Dorothy L. Sayers
+lite-0108 [Giftiga kunskaper] Var lärde sig Agatha Christie så mycket om gifter? | 0) På sjukhusapotek / 1) Hos polisen / 2) På ett zoologiskt museum / 3) På en kryddplantage
+lite-0109 [Barndomsminnen] Vad tillverkades i fabriken där Charles Dickens slet som barn? | 0) Tvål / 1) Skokräm / 2) Knappar / 3) Tändstickor
+lite-0110 [Kärlek på löpande band] Vilken amerikansk författare har skrivit långt över hundra romantiska bästsäljare? | 0) Donna Tartt / 1) Harper Lee / 2) Danielle Steel / 3) Toni Morrison
+lite-0111 [Flitiga pennor] Ungefär hur många böcker skrev kärleksförfattaren Barbara Cartland? | 0) Drygt 700 / 1) Drygt 200 / 2) Drygt 70 / 3) Drygt 2 000
+lite-0112 [Författarnas yrken] Vad arbetade Dan Brown som innan han blev bästsäljande författare? | 0) Präst / 1) Advokat / 2) Lärare / 3) Museivakt
+lite-0113 [Vanliga namn] Varifrån kan J.K. Rowling ha fått efternamnet Potter? | 0) Från en tv-serie / 1) Från en krukmakare / 2) Från en gravsten / 3) Från grannbarn
+lite-0114 [Nära ögat] Vad gjorde Jules Verne med manuset till sin första roman efter alla refuseringar? | 0) Skickade det till kungen / 1) Kastade det i elden / 2) Sålde det till en teater / 3) Grävde ner det
+lite-0115 [Franska hamnstäder] I vilken fransk stad föddes Jules Verne? | 0) Marseille / 1) Bordeaux / 2) Lyon / 3) Nantes
+lite-0116 [Glömd i livstiden] Vad försörjde sig Herman Melville på när världen glömt författaren till Moby Dick? | 0) Han var tullinspektör / 1) Han drev ett tryckeri / 2) Han fångade valar / 3) Han var skollärare
+lite-0117 [Straffade författare] Vilket straff fick Daniel Defoe för en pamflett han skrev 1702? | 0) Han förlorade rösträtten / 1) Han piskades offentligt / 2) Han ställdes i straffstocken / 3) Han förvisades till Irland
+lite-0118 [Bakom galler] Var påbörjade Cervantes sin berättelse om Don Quijote? | 0) På ett krigsfartyg / 1) Vid hovet i Madrid / 2) I ett fängelse / 3) I ett kloster
+lite-0119 [Plötslig inspiration] Var fick Haruki Murakami plötsligt idén att skriva sin första roman? | 0) I badkaret / 1) På en begravning / 2) På en basebollmatch / 3) På ett tåg
+lite-0120 [Lekar som förbjöds] Vilket förbud fick Khaled Hosseini att börja skriva Flyga drake? | 0) Förbudet mot fotboll / 1) Förbudet mot böcker / 2) Förbudet mot musik / 3) Förbudet mot drakflygning
+lite-0121 [Antika förebilder] Vilken grekisk myt inspirerade Hungerspelen? | 0) Theseus och Minotauros / 1) Orfeus och Eurydike / 2) Daidalos och Ikaros / 3) Den trojanska hästen
+lite-0122 [Bakom namnet] Vad är speciellt med den italienska författaren Elena Ferrante? | 0) Hon är astronaut / 1) Hon är nunna / 2) Hon är anonym / 3) Hon är blind
+lite-0123 [Hemstäder] I vilken amerikansk stad föddes och dog Margaret Mitchell, som skrev Borta med vinden? | 0) New Orleans / 1) Charleston / 2) Memphis / 3) Atlanta
+lite-0124 [Före genombrottet] Vad jobbade Harper Lee med i New York medan hon försökte bli författare? | 0) Att boka flygbiljetter / 1) Att köra taxi / 2) Att sälja dammsugare / 3) Att klippa hår
+lite-0125 [Brokig bakgrund] Vad arbetade Liza Marklund som på Piteå stadshotell i ungdomen? | 0) Städare / 1) Kock / 2) Hisspojke / 3) Croupier
+lite-0126 [Julklappstips] Vad fick Camilla Läckberg i present, som ledde till debuten Isprinsessan? | 0) En detektivlåda / 1) En stuga i Fjällbacka / 2) En skrivkurs / 3) En skrivmaskin
+lite-0127 [Dubbla jobb] Vad arbetade Jens Lapidus som vid sidan av Snabba cash? | 0) Läkare / 1) Kriminalreporter / 2) Advokat / 3) Polis
+lite-0128 [Rörliga författare] Vad hade Peter Høeg arbetat som innan han skrev Fröken Smillas känsla för snö? | 0) Dansare / 1) Bagare / 2) Meteorolog / 3) Sjökapten
+lite-0129 [Militärthrillers] Vilken var Tom Clancys första roman? | 0) Örnen har landat / 1) Patriotspel / 2) Jakten på Röd Oktober / 3) Rysslandshuset
+lite-0130 [Språkbegåvning] Vad var speciellt med att Joseph Conrad skrev sina romaner på engelska? | 0) Det var hans tredje språk / 1) Han lärde sig det i fängelse / 2) Han dikterade dem på franska / 3) Han talade bara polska
+lite-0131 [Bilar och böcker] Vilket bilmärke sålde författaren Kurt Vonnegut innan han slog igenom? | 0) Volkswagen / 1) Volvo / 2) Ford / 3) Saab
+lite-0132 [Återkommande fraser] Vilken fras återkommer gång på gång i Kurt Vonneguts Slakthus 5? | 0) Det var en gång / 1) Tiden läker alla sår / 2) Livet är kort / 3) Så kan det gå
+lite-0133 [Uttryck från böcker] Vad menas med ett moment 22, efter Joseph Hellers roman? | 0) En perfekt lösning / 1) En omöjlig situation / 2) Ett oväntat besked / 3) En lång väntan
+lite-0134 [Krigsromaner] I vilken del av militären tjänstgör soldaterna i Joseph Hellers Moment 22? | 0) Flygvapnet / 1) Pansartrupperna / 2) Flottan / 3) Marinkåren
+lite-0135 [Udda berättare] Vad låtsas berättaren Bromden vara i Ken Keseys roman Gökboet? | 0) Förlamad / 1) Blind / 2) Läkare / 3) Dövstum
+lite-0136 [Mellan fyra väggar] Var utspelar sig Ken Keseys roman Gökboet? | 0) På en internatskola / 1) I ett fängelse / 2) På en fågelstation / 3) På ett mentalsjukhus
+lite-0137 [På resande fot] Hur tar sig vännerna till största delen fram i Jack Kerouacs På väg? | 0) De rider / 1) De vandrar / 2) De cyklar / 3) De liftar
+lite-0138 [Dystopier] Vilken företagare utgår tideräkningen från i Aldous Huxleys Du sköna nya värld? | 0) Henry Ford / 1) John D. Rockefeller / 2) Thomas Edison / 3) Alfred Nobel
+lite-0139 [Riddarromaner] Vad har gjort Don Quijote så förvirrad att han tror sig vara riddare? | 0) Han har fått solsting / 1) Han har slagit i huvudet / 2) Han har läst för många böcker / 3) Han är förtrollad
+lite-0140 [En för alla] Vilken kardinal är motståndare till de tre musketörerna? | 0) Mazarin / 1) Wolsey / 2) Borgia / 3) Richelieu
+lite-0141 [Skattjakt] Vad är Monte Cristo, som greven i Dumas roman tar sitt namn efter? | 0) En ö / 1) En fängelsecell / 2) Ett slott / 3) Ett berg i Alperna
+lite-0142 [Från fånge till ledare] Vilket ämbete får den före detta fången Jean Valjean i Samhällets olycksbarn? | 0) Biskop / 1) Borgmästare / 2) Domare / 3) Polischef
+lite-0143 [Under medeltiden] Vilket århundrade utspelar sig Victor Hugos Ringaren i Notre Dame i? | 0) 1400-talet / 1) 1600-talet / 2) 1100-talet / 3) 1800-talet
+lite-0144 [Klassiska meningar] Vad gör berättaren i första meningen i Daphne du Mauriers Rebecca? | 0) Drömmer / 1) Skrattar / 2) Gråter / 3) Springer
+lite-0145 [Moderna bästsäljare] Vilka djur är Kyas enda vänner i Där kräftorna sjunger? | 0) Fiskmåsar / 1) Hundar / 2) Uttrar / 3) Kräftor
+lite-0146 [Moderna bästsäljare] Vem skrev Där kräftorna sjunger från 2018? | 0) Donna Tartt / 1) Paula Hawkins / 2) Delia Owens / 3) Gillian Flynn
+lite-0147 [Chefer från helvetet] På vilket slags tidning får Andrea jobb i romanen Djävulen bär Prada? | 0) Ett skvallerblad / 1) Ett modemagasin / 2) En sporttidning / 3) En matlagningstidning
+lite-0148 [Verkliga förebilder] Vilken chefredaktör jobbade författaren till Djävulen bär Prada för i verkligheten? | 0) Diana Vreeland / 1) Anna Wintour / 2) Tina Brown / 3) Oprah Winfrey
+lite-0149 [Före filmen] Vem skrev romanen Forrest Gump från 1986? | 0) Stephen King / 1) Pat Conroy / 2) John Irving / 3) Winston Groom
+lite-0150 [Sanna historier] I vilken delstat slutar Christopher McCandless resa i boken In i vildmarken? | 0) Kalifornien / 1) Colorado / 2) Montana / 3) Alaska
+lite-0151 [Popkultur] Vad driver Rob för slags butik i Nick Hornbys High Fidelity? | 0) En bokhandel / 1) En spelbutik / 2) En cykelverkstad / 3) En skivaffär
+lite-0152 [Böcker om böcker] Vad finns gömt på platsen som Daniel får se i Vindens skugga? | 0) Kungliga juveler / 1) Bortglömda böcker / 2) Gamla vapen / 3) Stulna tavlor
+lite-0153 [Folkhemsläsning] Vad heter Rasks hustru i Vilhelm Mobergs roman Raskens? | 0) Kristina / 1) Ida / 2) Hanna / 3) Ulrika
+lite-0154 [Stockholmsskildringar] I vilken stadsdel i Stockholm utspelar sig Per Anders Fogelströms Mina drömmars stad? | 0) Vasastan / 1) Östermalm / 2) Södermalm / 3) Kungsholmen
+lite-0155 [Humorklassiker] På vilken flod åker Jerome K. Jeromes tre män i en båt? | 0) Rhen / 1) Themsen / 2) Donau / 3) Seine
+lite-0156 [Humorklassiker] Vad är Montmorency för en figur i Tre män i en båt? | 0) En papegoja / 1) En betjänt / 2) En roddare / 3) En hund
+lite-0157 [Betjänter] Vad heter betjänten som räddar Bertie Wooster ur knipor hos P.G. Wodehouse? | 0) Jeeves / 1) Passepartout / 2) Carson / 3) Hudson
+lite-0158 [Långsovare] Vad är Rip Van Winkle berömd för att ha gjort? | 0) Rest till månen / 1) Lurat djävulen / 2) Sovit i många år / 3) Simmat över Atlanten
+lite-0159 [Antihjältar] Vilket lands armé tjänstgör den tappre soldaten Švejk i? | 0) Rysslands / 1) Italiens / 2) Österrike-Ungerns / 3) Tysklands
+lite-0160 [Detektiver] Vad heter byn där miss Marple bor? | 0) St. Mary Mead / 1) Midsomer / 2) King's Abbot / 3) Cabot Cove
+lite-0161 [Detektiver] Vilket är miss Marples förnamn? | 0) Agatha / 1) Mary / 2) Emma / 3) Jane
+lite-0162 [Detektiver] Vad hade Hercule Poirot arbetat som i hemlandet innan han blev privatdetektiv? | 0) Läkare / 1) Präst / 2) Polis / 3) Advokat
+lite-0163 [Detektiver] Vilken form har Hercule Poirots huvud? | 0) Som ett päron / 1) Som en kub / 2) Som en banan / 3) Som ett ägg
+lite-0164 [Detektiver] Vad ägnar sig Sherlock Holmes åt som pensionär i Sussex? | 0) Rosodling / 1) Segling / 2) Fågelskådning / 3) Biodling
+lite-0165 [Detektiver] I vilket land sårades doktor Watson som militärläkare innan han träffade Sherlock Holmes? | 0) Egypten / 1) Afghanistan / 2) Krim / 3) Sydafrika
+lite-0166 [Hundböcker] Var dök den kloka hunden Lassie upp allra först? | 0) I en radioserie / 1) I en berättelse i en tidning / 2) I en stumfilm / 3) På en cirkus
+lite-0167 [Författarnas yrken] Vilket ämne undervisade Lewis Carroll, författaren till Alice i Underlandet, i? | 0) Grekiska / 1) Musik / 2) Matematik / 3) Historia
+lite-0168 [Tidsresor] Vilken var H.G. Wells debutroman från 1895? | 0) Doktor Moreaus ö / 1) Den osynlige mannen / 2) Världarnas krig / 3) Tidmaskinen
+lite-0169 [Skrivet för ett barn] Vem skrev Robert Louis Stevenson Skattkammarön särskilt för? | 0) Sin far / 1) Sin styvson / 2) Drottning Victoria / 3) En sjuk granne
+lite-0170 [Brokig bakgrund] Vilket av dessa yrken hann Tarzans skapare Edgar Rice Burroughs med innan han blev författare? | 0) Lejontämjare / 1) Tandläkare / 2) Cowboy / 3) Sjökapten
+lite-0171 [Dubbla jobb] Vad kallade läkaren Anton Tjechov litteraturen, när medicinen var hans äkta hustru? | 0) Sin dotter / 1) Sin svärmor / 2) Sin älskarinna / 3) Sin fiende
+lite-0172 [Författarnamn] Vad hette nobelpristagaren Toni Morrison från början i förnamn? | 0) Chloe / 1) Antonia / 2) Maya / 3) Harriet
+lite-0173 [Före genombrottet] I vilken bransch arbetade Salman Rushdie innan han slog igenom som författare? | 0) Reklam / 1) Mode / 2) Bank / 3) Hotell
+lite-0174 [Bakom muren] Hur länge har Den hemliga trädgården stått orörd när Mary Lennox letar efter den? | 0) Tio år / 1) Hundra år / 2) Femtio år / 3) Ett år
+lite-0175 [Före genombrottet] Vad försörjde sig Milan Kundera bland annat som efter andra världskriget? | 0) Brevbärare / 1) Lokförare / 2) Skådespelare / 3) Jazzmusiker
+lite-0176 [Författarnas yrken] Hos vem arbetade Patricia Cornwell innan hon började skriva deckare? | 0) En apotekare / 1) En fängelsechef / 2) En rättsläkare / 3) En privatdetektiv
+lite-0177 [Enda romanen] Hur många romaner fick Emily Brontë utgivna? | 0) Åtta / 1) Tre / 2) En / 3) Fem
+lite-0178 [Skräck i garaget] Vad är den onda Christine för något i Stephen Kings roman? | 0) En docka / 1) En bil / 2) En båt / 3) En katt
+lite-0179 [Hundböcker] Vilken sjukdom förvandlar den snälla hunden Cujo till en fara i Stephen Kings roman? | 0) Rabies / 1) Stelkramp / 2) Borrelia / 3) Valpsjuka
+lite-0180 [Övernaturliga krafter] Vilken kraft har den mobbade flickan Carrie i Stephen Kings roman? | 0) Se in i framtiden / 1) Flytta saker med tanken / 2) Bli osynlig / 3) Tala med döda
+lite-0181 [På jobbet] Vad har berättaren Paul arbetat som i Stephen Kings Den gröna milen? | 0) Präst / 1) Fångvaktare / 2) Läkare / 3) Lokförare
+lite-0182 [Déjà vu] Vilken tecknad film från 2007 tyckte många att Stephen Kings roman Under kupolen liknade? | 0) Bee Movie / 1) Shrek den tredje / 2) The Simpsons: Filmen / 3) Råttatouille
+lite-0183 [Hemma hos hobbitar] Vilken form har dörrarna till hobbitarnas hus hos Tolkien? | 0) Trekantiga / 1) Åttkantiga / 2) Hjärtformade / 3) Runda
+lite-0184 [Hemma hos hobbitar] Vad heter hobbitarnas hemland i Tolkiens böcker? | 0) Gondor / 1) Mordor / 2) Fylke / 3) Rohan
+lite-0185 [Rymdhumor] Varför sprängs jorden i Liftarens guide till galaxen? | 0) En väg ska byggas / 1) Någon trycker på fel knapp / 2) Den säljs som skrot / 3) Solen exploderar
+lite-0186 [Rymdhumor] Vad var Liftarens guide till galaxen innan den blev en bok? | 0) En radiopjäs / 1) En serietidning / 2) En rockmusikal / 3) Ett datorspel
+lite-0187 [Bästsäljare] Vem skrev romanserien Femtio nyanser? | 0) E.L. James / 1) Jackie Collins / 2) Danielle Steel / 3) Stephenie Meyer
+lite-0188 [Svenska succéer] Varför fick Stieg Larsson aldrig uppleva Millenniumböckernas succé? | 0) Han hade gått i kloster / 1) Han hade tappat minnet / 2) Han satt i fängelse / 3) Han hann dö
+lite-0189 [Arvtagare] Vilken författare fick 2021 uppdraget att skriva en tredje Millennium-trilogi? | 0) Camilla Grebe / 1) Leif GW Persson / 2) Karin Smirnoff / 3) Åsa Larsson
+lite-0190 [Rånmord] Varifrån kommer legosoldaterna som rånar prästgården i Herr Arnes penningar? | 0) Skottland / 1) Polen / 2) Ryssland / 3) Tyskland
+lite-0191 [Karantänläsning] Vad flyr de tio ungdomarna från i Boccaccios Decamerone? | 0) Digerdöden / 1) En vulkan / 2) Tvångsgifte / 3) Inkvisitionen
+lite-0192 [En för alla] Vilka har valspråket En för alla, alla för en i en äventyrsroman från 1844? | 0) Riddarna av runda bordet / 1) Kapten Bloods pirater / 2) De tre musketörerna / 3) Robin Hoods män
+lite-0193 [Lönnmord] Vem ska lönnmördaren döda i Frederick Forsyths Schakalen? | 0) Winston Churchill / 1) John F. Kennedy / 2) Charles de Gaulle / 3) Nikita Chrusjtjov
+lite-0194 [Hemliga hjältar] Vad gör hjälten Röda nejlikan i hemlighet i slutet av 1700-talet? | 0) Smugglar opium / 1) Räddar franska adelsmän / 2) Skriver kärleksbrev åt andra / 3) Rånar engelska banker
+lite-0195 [Fel blomma] Vilken blomma syftar det engelska namnet på Röda nejlikan egentligen på? | 0) Pion / 1) Vallmo / 2) Rödmire / 3) Rödklint
+lite-0196 [Riddarromaner] Vilken berömd fredlös dyker upp i Walter Scotts Ivanhoe? | 0) Zorro / 1) Dick Turpin / 2) Rob Roy / 3) Robin Hood
+lite-0197 [Författarnas yrken] Vilken militär grad hade Lew Wallace, som skrev romanen Ben Hur? | 0) Kapten / 1) Amiral / 2) Generalmajor / 3) Sergeant
+lite-0198 [Maffiaböcker] I vilken stad utspelar sig romanen Gudfadern om familjen Corleone? | 0) Boston / 1) Las Vegas / 2) Chicago / 3) New York
+lite-0199 [Bakom maffian] Från vilken ö kom familjen till mannen som skrev Gudfadern? | 0) Korsika / 1) Sardinien / 2) Malta / 3) Sicilien
+lite-0200 [Hårda dystopier] Vad består Winston Smiths jobb i, i romanen 1984? | 0) Att ändra historien / 1) Att vakta fångar / 2) Att bygga robotar / 3) Att skriva kärleksbrev
+lite-0201 [Uttryck från böcker] Från vilken roman kommer ordet dubbeltänk? | 0) Moment 22 / 1) Processen / 2) 1984 / 3) Flugornas herre
+lite-0202 [Från fågelbok till agent] Vad ägnade sig den verklige James Bond åt, mannen som agenten fick sitt namn efter? | 0) Diamanter / 1) Fåglar / 2) Vapen / 3) Bilar
+lite-0203 [Vapenskåpet] Vilket märke har James Bonds pistol i de senare böckerna? | 0) Glock / 1) Walther / 2) Colt / 3) Luger
+lite-0204 [Kända adresser] Vilket husnummer har Sherlock Holmes våning på Baker Street? | 0) 13C / 1) 221B / 2) 10A / 3) 314B
+lite-0205 [Fantasy och historia] Vilket verkligt krig har inspirerat böckerna Sagan om is och eld? | 0) Det trojanska kriget / 1) Rosornas krig / 2) Krimkriget / 3) Trettioåriga kriget
+lite-0206 [Syskonskaror] Hur många systrar handlar Louisa May Alcotts Unga kvinnor om? | 0) Sju / 1) Två / 2) Sex / 3) Fyra
+lite-0207 [Beställningsverk] Vad tyckte Louisa May Alcott först om idén att skriva Unga kvinnor? | 0) Hon hade drömt om den / 1) Hon stal den av sin syster / 2) Hon var emot den / 3) Hon ville ha mer betalt
+lite-0208 [Under jorden] Vad har den vita kaninen i Alice i Underlandet i sin västficka? | 0) En klocka / 1) En nyckel / 2) En tekopp / 3) En morot
+lite-0209 [Häxor] Vad får den elaka häxan att smälta i boken Trollkarlen från Oz? | 0) Vatten / 1) Eld / 2) Solljus / 3) Salt
+lite-0210 [Häxor] Vad vill Plåtmannen ha av Trollkarlen från Oz? | 0) En hjärna / 1) Ett hjärta / 2) En ny yxa / 3) Mod
+lite-0211 [Förbjudna böcker] Varför förbjöds hästboken Black Beauty i apartheidtidens Sydafrika? | 0) För att hästen vinner / 1) För att författaren var kvinna / 2) På grund av omslaget / 3) På grund av titeln
+lite-0212 [Dofter] Vad är det Jean-Baptiste Grenouille saknar i romanen Parfymen? | 0) Smaksinne / 1) Spegelbild / 2) Egen kroppslukt / 3) Skugga
+lite-0213 [Från låt till bok] Vilket band har gjort låten som gav Haruki Murakamis Norwegian Wood dess titel? | 0) The Rolling Stones / 1) The Beach Boys / 2) ABBA / 3) The Beatles
+lite-0214 [Svåra val] Vem skrev romanen Allt för min syster, om en flicka som ska rädda sin sjuka syster? | 0) Jojo Moyes / 1) Marian Keyes / 2) Nicholas Sparks / 3) Jodi Picoult
+lite-0215 [Resa till Japan] I vilken japansk stad blir den fattiga flickan geisha i En geishas memoarer? | 0) Kyoto / 1) Osaka / 2) Kobe / 3) Tokyo
+lite-0216 [Pirater] Vad saknar sjömannen som Jim ska hålla utkik efter i början av Skattkammarön? | 0) Ett öra / 1) Ett ben / 2) Ett öga / 3) En hand
+lite-0217 [Affärsresor] Varför skickas Jonathan Harker till greve Dracula? | 0) Greven är sjuk / 1) Greven har stulit pengar / 2) Greven vill flytta till England / 3) Greven ska gifta sig
+lite-0218 [Långväga resenärer] Vad är Gulliver utbildad till innan han ger sig ut på sina resor? | 0) Läkare / 1) Präst / 2) Kartritare / 3) Astronom
+lite-0219 [Smeknamn] Vad kallas den unge ficktjuven Jack Dawkins i Oliver Twist? | 0) Långfinger / 1) Skuggan / 2) Korpen / 3) Filuren
+lite-0220 [Julläsning] Vilken natt får Scrooge besök av andarna i En julsaga? | 0) Natten till nyårsdagen / 1) Natten till påskdagen / 2) Natten till juldagen / 3) Natten till lucia
+lite-0221 [Förbjudna böcker] Vad har fått skolor i USA att vilja förbjuda Räddaren i nöden? | 0) Slutet / 1) Omslaget / 2) Språket / 3) Längden
+lite-0222 [Böcker som förändrade] Vad handlar Harriet Beecher Stowes roman Onkel Toms stuga om? | 0) Guldrushen i Alaska / 1) Järnvägsbygget västerut / 2) Livet på en valfångare / 3) Slaveriet i USA
+lite-0223 [Bästsäljare] Vem påstås ha varit gift med Jesus i romanen Da Vinci-koden? | 0) Drottningen av Saba / 1) Salome / 2) Veronica / 3) Maria Magdalena
+lite-0224 [Författarnas yrken] Vilket yrke hade Selma Lagerlöf när hon bodde i Landskrona? | 0) Sömmerska / 1) Telegrafist / 2) Lärare / 3) Sjuksköterska
+lite-0225 [Hårt liv] Vad levde Harry Martinson som innan han blev författare? | 0) Skådespelare / 1) Präst / 2) Gruvarbetare / 3) Sjöman
+lite-0226 [Spioner som författare] Vad gjorde Ian Fleming under andra världskriget, innan han skrev om James Bond? | 0) Knäckte koder i Polen / 1) Satt i krigsfångenskap / 2) Flög bombplan / 3) Var underrättelseofficer
+lite-0227 [Spioner som författare] Vad arbetade spionförfattaren John le Carré själv för omkring 1960? | 0) Posten / 1) Underrättelsetjänsten / 2) Tullen / 3) Operan
+lite-0228 [Smeknamn] Vad bestämde C.S. Lewis som barn att han ville bli kallad? | 0) Teddy / 1) Aslan / 2) Jack / 3) Charlie
+lite-0229 [Arbetarförfattare] Vad arbetade Väinö Linna som innan han slog igenom med Okänd soldat? | 0) Präst / 1) Skollärare / 2) Bankman / 3) Fabriksarbetare
+lite-0230 [Indianböcker] Vad heter Winnetous vite vän i Karl Mays äventyrsböcker? | 0) Kit Carson / 1) Falköga / 2) Buffalo Bill / 3) Old Shatterhand
+lite-0231 [Bakom galler] Var började Karl May skriva sina första texter? | 0) Ombord på ett skepp / 1) På en prärie / 2) I fängelse / 3) I en indianby
+lite-0232 [Förbjudna böcker] Var gavs Milan Kunderas Varats olidliga lätthet ut allra först, 1984? | 0) I USA / 1) I Tjeckoslovakien / 2) I Frankrike / 3) I Sverige
+lite-0233 [Flickböcker] Hur kom Martha Sandwall-Bergströms första bok om Kulla-Gulla till? | 0) Som en radioserie / 1) Som en skoluppsats / 2) Som reklam / 3) Till en tävling
+lite-0234 [Lånade titlar] Vad har Steinbeck använt som förlaga för arbetarlivet i Möss och människor? | 0) En gammal film / 1) Sin fars dagbok / 2) En tidningsartikel / 3) Egna erfarenheter
+lite-0235 [Klassiska meningar] Vad ska mrs Dalloway köpa själv, enligt Virginia Woolfs berömda första mening? | 0) Hatten / 1) Vinet / 2) Tårtan / 3) Blommorna
+lite-0236 [Svenska succéer] Vilket pris fick Mikael Niemis Populärmusik från Vittula år 2000? | 0) Augustpriset / 1) Nobelpriset / 2) Polarpriset / 3) Bookerpriset
+lite-0237 [Galna forskare] Vad har den osynlige mannen lindat runt ansiktet i H.G. Wells roman? | 0) Ett fisknät / 1) Alufolie / 2) En halsduk / 3) Bandage
+lite-0238 [Tidsresor] Åt vilket håll reser uppfinnaren i H.G. Wells roman Tidmaskinen? | 0) Framåt i tiden / 1) Till antikens Rom / 2) Till dinosauriernas tid / 3) Till vikingatiden
+lite-0239 [Stenåldersliv] Vilka tar hand om den föräldralösa Ayla i Grottbjörnens folk? | 0) En flock vargar / 1) Vikingar / 2) Neandertalare / 3) Romerska soldater
+lite-0240 [Stenåldersliv] Vilket rovdjur tämjer Ayla i Jean M. Auels böcker om stenåldern? | 0) Ett grottlejon / 1) En varg / 2) En björn / 3) En sabeltandad tiger
+lite-0241 [Pirater] Vad är Peter Blod från början, innan han blir piraten Kapten Blod? | 0) Domare / 1) Smed / 2) Läkare / 3) Präst
+lite-0242 [Kända syskon] Vilken syster till skådespelaren Joan Collins skrev bästsäljare om Hollywood? | 0) Jackie Collins / 1) Suzanne Collins / 2) Judith Krantz / 3) Shirley Conran
+lite-0243 [Kända titlar] Vilken roman blev John Irvings stora genombrott 1978? | 0) Garp och hans värld / 1) Hotell New Hampshire / 2) En bön för Owen Meany / 3) Ciderhusreglerna
+lite-0244 [Högt i det blå] Vad blev thrillerförfattaren Frederick Forsyth redan vid nitton års ålder? | 0) Pilot / 1) Jurist / 2) Präst / 3) Racerförare
+lite-0245 [Dubbla jobb] Vad hade författaren till Törnfåglarna för yrkesbakgrund? | 0) Geolog / 1) Flygvärdinna / 2) Neurolog / 3) Advokat
+lite-0246 [Från tidning till roman] Vilken svensk tidning startade författaren Marianne Fredriksson? | 0) Damernas Värld / 1) Allt om Mat / 2) Allers / 3) Hemmets Journal
+lite-0247 [Släkten är värst] Vilka är de tre kvinnorna i Marianne Fredrikssons Anna, Hanna och Johanna? | 0) Tre generationer i en släkt / 1) Tre rivaler på en teater / 2) Tre systrar på en gård / 3) Tre nunnor i ett kloster
+lite-0248 [Lång väg hem] Hur lång tid tar Odysseus resa hem i Homeros Odysséen? | 0) Femtio år / 1) Hundra dagar / 2) Tio år / 3) Tre år
+lite-0249 [Bokserier] Ungefär hur många böcker skrev L. Frank Baum om landet Oz? | 0) 7 / 1) 14 / 2) 3 / 3) 40
+lite-0250 [Ur livet] Vem var förebild till farmodern i Tove Janssons Sommarboken? | 0) Toves lärare / 1) Toves mamma / 2) Toves förläggare / 3) Toves granne

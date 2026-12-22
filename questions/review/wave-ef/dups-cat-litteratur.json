@@ -1,0 +1,421 @@
+{
+ "duplicates": [
+  {
+   "keep": "litd-0182",
+   "drop": "litf-0023",
+   "note": "Helen Fielding wrote Bridget Jones (reversed)"
+  },
+  {
+   "keep": "lita-0137",
+   "drop": "litf-0188",
+   "note": "Ulysses and 16 June (reversed)"
+  },
+  {
+   "keep": "litb-0125",
+   "drop": "lite-0054",
+   "note": "Mary Shelley's 1816 summer at Lake Geneva in Switzerland"
+  },
+  {
+   "keep": "litd-0193",
+   "drop": "lite-0243",
+   "note": "John Irving wrote Garp (reversed)"
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "lite-0160",
+   "because_of": "litb-0284",
+   "note": "Names miss Marple and her village"
+  },
+  {
+   "reword": "lite-0165",
+   "because_of": "litb-0281",
+   "note": "Names doktor Watson alongside Holmes"
+  },
+  {
+   "reword": "lite-0170",
+   "because_of": "litb-0169",
+   "note": "States Burroughs created Tarzan"
+  },
+  {
+   "reword": "lite-0226",
+   "because_of": "kul-0119",
+   "note": "States Fleming wrote about James Bond"
+  },
+  {
+   "reword": "lite-0051",
+   "because_of": "litb-0297",
+   "note": "Dan Browns Da Vinci-koden"
+  },
+  {
+   "reword": "lite-0103",
+   "because_of": "lita-0211",
+   "note": "Mentions the tiger"
+  },
+  {
+   "reword": "lita-0211",
+   "because_of": "lite-0103",
+   "note": "States Martel wrote Berättelsen om Pi"
+  },
+  {
+   "reword": "lite-0222",
+   "because_of": "lita-0116",
+   "note": "Stowe's Onkel Toms stuga"
+  },
+  {
+   "reword": "lita-0153",
+   "because_of": "lite-0046",
+   "note": "Salingers Räddaren i nöden"
+  },
+  {
+   "reword": "lite-0010",
+   "because_of": "kul-0087",
+   "note": "Emily Brontë wrote Wuthering Heights"
+  },
+  {
+   "reword": "lite-0073",
+   "because_of": "lita-0142",
+   "note": "Josef K. in Kafka's Processen"
+  },
+  {
+   "reword": "lite-0073",
+   "because_of": "lita-0267",
+   "note": "Josef K. in Kafka's Processen"
+  },
+  {
+   "reword": "lite-0171",
+   "because_of": "lita-0128",
+   "note": "Calls Chekhov a doctor"
+  },
+  {
+   "reword": "lite-0200",
+   "because_of": "litd-0157",
+   "note": "Names Winston Smith in 1984"
+  },
+  {
+   "reword": "litf-0121",
+   "because_of": "kul-0002",
+   "note": "Orwell's 1984"
+  },
+  {
+   "reword": "litf-0177",
+   "because_of": "litf-0243",
+   "note": "Uses the word serieroman"
+  },
+  {
+   "reword": "litf-0092",
+   "because_of": "litb-0186",
+   "note": "Calls Neruda Chilean"
+  },
+  {
+   "reword": "lite-0118",
+   "because_of": "kul-0080",
+   "note": "Cervantes wrote Don Quijote"
+  },
+  {
+   "reword": "litf-0160",
+   "because_of": "kul-0080",
+   "note": "Cervantes wrote Don Quijote"
+  },
+  {
+   "reword": "litf-0084",
+   "because_of": "litd-0219",
+   "note": "Calls Mishima Japanese"
+  },
+  {
+   "reword": "litf-0101",
+   "because_of": "lita-0053",
+   "note": "Milton published Det förlorade paradiset"
+  },
+  {
+   "reword": "lite-0071",
+   "because_of": "lita-0069",
+   "note": "Voltaire wrote Candide"
+  },
+  {
+   "reword": "lite-0104",
+   "because_of": "lita-0214",
+   "note": "Calls the Alchemist hero a shepherd"
+  },
+  {
+   "reword": "lite-0220",
+   "because_of": "kul-0112",
+   "note": "Names Scrooge in En julsaga"
+  },
+  {
+   "reword": "lite-0022",
+   "because_of": "kul-0112",
+   "note": "Scrooge and Dickens' En julsaga"
+  },
+  {
+   "reword": "lite-0022",
+   "because_of": "lita-0294",
+   "note": "Scrooge and Dickens' En julsaga"
+  },
+  {
+   "reword": "lite-0023",
+   "because_of": "kul-0112",
+   "note": "Scrooge and Dickens' En julsaga"
+  },
+  {
+   "reword": "lite-0023",
+   "because_of": "lita-0294",
+   "note": "Scrooge and Dickens' En julsaga"
+  },
+  {
+   "reword": "lite-0011",
+   "because_of": "lita-0085",
+   "note": "Names Heathcliff in Svindlande höjder"
+  },
+  {
+   "reword": "lite-0025",
+   "because_of": "kul-0082",
+   "note": "Captain Ahab and Moby Dick"
+  },
+  {
+   "reword": "lite-0038",
+   "because_of": "lita-0290",
+   "note": "Hemingway wrote Klockan klämtar för dig"
+  },
+  {
+   "reword": "lite-0039",
+   "because_of": "lita-0290",
+   "note": "Hemingway wrote Klockan klämtar för dig"
+  },
+  {
+   "reword": "lite-0087",
+   "because_of": "litb-0296",
+   "note": "Atwood wrote Tjänarinnans berättelse"
+  },
+  {
+   "reword": "lite-0138",
+   "because_of": "litb-0301",
+   "note": "Huxley wrote Du sköna nya värld"
+  },
+  {
+   "reword": "lite-0094",
+   "because_of": "litb-0290",
+   "note": "Wells wrote Världarnas krig"
+  },
+  {
+   "reword": "lite-0115",
+   "because_of": "litd-0235",
+   "note": "Says Verne was born in a French city"
+  },
+  {
+   "reword": "lite-0064",
+   "because_of": "kul-0126",
+   "note": "Names Phileas Fogg's journey"
+  },
+  {
+   "reword": "lite-0065",
+   "because_of": "kul-0126",
+   "note": "Names Phileas Fogg's wager"
+  },
+  {
+   "reword": "lite-0060",
+   "because_of": "lita-0158",
+   "note": "Golding wrote Flugornas herre"
+  },
+  {
+   "reword": "lite-0234",
+   "because_of": "lita-0287",
+   "note": "Steinbeck wrote Möss och människor"
+  },
+  {
+   "reword": "lite-0123",
+   "because_of": "litd-0195",
+   "note": "Mitchell wrote Borta med vinden"
+  },
+  {
+   "reword": "lite-0053",
+   "because_of": "kul-0089",
+   "note": "Mary Shelley wrote Frankenstein"
+  },
+  {
+   "reword": "lite-0143",
+   "because_of": "lita-0262",
+   "note": "Hugo wrote Ringaren i Notre Dame"
+  },
+  {
+   "reword": "lite-0074",
+   "because_of": "lita-0071",
+   "note": "Goethe's Werther"
+  },
+  {
+   "reword": "lite-0083",
+   "because_of": "litb-0029",
+   "note": "Eco wrote Rosens namn"
+  },
+  {
+   "reword": "lite-0086",
+   "because_of": "litd-0114",
+   "note": "Gillian Flynn wrote Gone Girl"
+  },
+  {
+   "reword": "lite-0093",
+   "because_of": "litb-0024",
+   "note": "Collins' detective novel Månstenen"
+  },
+  {
+   "reword": "lite-0101",
+   "because_of": "kul-0008",
+   "note": "Names Allan and Jonas Jonasson's novel"
+  },
+  {
+   "reword": "lite-0101",
+   "because_of": "kul-0311",
+   "note": "Names Allan and Jonas Jonasson's novel"
+  },
+  {
+   "reword": "lite-0102",
+   "because_of": "litc-0177",
+   "note": "Martinson wrote Vägen till Klockrike"
+  },
+  {
+   "reword": "lite-0111",
+   "because_of": "litd-0248",
+   "note": "Calls Cartland a romance writer"
+  },
+  {
+   "reword": "lite-0116",
+   "because_of": "lita-0271",
+   "note": "Melville wrote Moby Dick"
+  },
+  {
+   "reword": "lite-0126",
+   "because_of": "litb-0307",
+   "note": "Läckberg debuted with Isprinsessan"
+  },
+  {
+   "reword": "lite-0128",
+   "because_of": "litb-0066",
+   "note": "Høeg wrote Fröken Smilla"
+  },
+  {
+   "reword": "lita-0167",
+   "because_of": "lite-0134",
+   "note": "Calls Yossarian's book hero a bombfällare (air force)"
+  },
+  {
+   "reword": "lite-0135",
+   "because_of": "lita-0205",
+   "note": "Kesey wrote Gökboet"
+  },
+  {
+   "reword": "lite-0136",
+   "because_of": "lita-0205",
+   "note": "Kesey wrote Gökboet"
+  },
+  {
+   "reword": "lite-0151",
+   "because_of": "litd-0186",
+   "note": "Hornby wrote High Fidelity"
+  },
+  {
+   "reword": "lite-0188",
+   "because_of": "litb-0286",
+   "note": "Larsson wrote Millennium"
+  },
+  {
+   "reword": "lite-0191",
+   "because_of": "lita-0017",
+   "note": "Boccaccio's Decamerone"
+  },
+  {
+   "reword": "lite-0193",
+   "because_of": "litb-0043",
+   "note": "Forsyth wrote Schakalen"
+  },
+  {
+   "reword": "lite-0196",
+   "because_of": "lita-0081",
+   "note": "Walter Scott wrote Ivanhoe"
+  },
+  {
+   "reword": "lite-0213",
+   "because_of": "lita-0217",
+   "note": "Murakami wrote Norwegian Wood"
+  },
+  {
+   "reword": "lite-0235",
+   "because_of": "lita-0139",
+   "note": "Woolf wrote Mrs Dalloway"
+  },
+  {
+   "reword": "lite-0240",
+   "because_of": "litd-0243",
+   "note": "Says Auel's books are set in the Stone Age"
+  },
+  {
+   "reword": "lite-0250",
+   "because_of": "litc-0040",
+   "note": "Tove Jansson wrote Sommarboken"
+  },
+  {
+   "reword": "lite-0058",
+   "because_of": "lita-0259",
+   "note": "Orwell wrote Djurfarmen"
+  },
+  {
+   "reword": "lite-0059",
+   "because_of": "lita-0259",
+   "note": "Orwell wrote Djurfarmen"
+  },
+  {
+   "reword": "lite-0091",
+   "because_of": "litb-0280",
+   "note": "Christie wrote the Orient Express novel"
+  },
+  {
+   "reword": "lite-0072",
+   "because_of": "lita-0285",
+   "note": "Camus wrote Främlingen"
+  },
+  {
+   "reword": "litf-0090",
+   "because_of": "litd-0198",
+   "note": "Places Vargas Llosa's candidacy in Peru"
+  },
+  {
+   "reword": "litf-0098",
+   "because_of": "kul-0301",
+   "note": "Says Lönnrot wrote Kalevala"
+  },
+  {
+   "reword": "litf-0221",
+   "because_of": "lita-0047",
+   "note": "Calls Montaigne an essayist"
+  },
+  {
+   "reword": "litf-0135",
+   "because_of": "litb-0251",
+   "note": "Calls Goncourt French"
+  },
+  {
+   "reword": "litf-0229",
+   "because_of": "kul-0128",
+   "note": "Poe wrote Korpen"
+  },
+  {
+   "reword": "litf-0239",
+   "because_of": "kul-0040",
+   "note": "Martinson wrote Aniara"
+  },
+  {
+   "reword": "litf-0242",
+   "because_of": "kul-0131",
+   "note": "Names Scheherazade as storyteller"
+  },
+  {
+   "reword": "lita-0300",
+   "because_of": "litf-0226",
+   "note": "Uses the word sensmoral"
+  },
+  {
+   "reword": "lita-0301",
+   "because_of": "litf-0241",
+   "note": "Calls a life story a biografi"
+  }
+ ]
+}

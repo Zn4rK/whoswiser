@@ -1,0 +1,326 @@
+{
+ "duplicates": [
+  {
+   "keep": "flab-0005",
+   "drop": "flae-0171",
+   "note": "taiji/yin-yang circle on South Korea's flag"
+  },
+  {
+   "keep": "flab-0059",
+   "drop": "flae-0150",
+   "note": "orange circle on Niger's flag, reversed"
+  },
+  {
+   "keep": "flac-0209",
+   "drop": "flae-0230",
+   "note": "yarn skein in Seville's NO8DO"
+  },
+  {
+   "keep": "flaa-0124",
+   "drop": "flae-0241",
+   "note": "Åland flag's red cross, reversed"
+  },
+  {
+   "keep": "flab-0161",
+   "drop": "flaf-0035",
+   "note": "China - renminbi/RMB, reversed"
+  },
+  {
+   "keep": "geo-0115",
+   "drop": "flaf-0162",
+   "note": "effectively asks Ethiopia's capital"
+  },
+  {
+   "keep": "flab-0145",
+   "drop": "flaf-0182",
+   "note": "effectively asks Botswana's capital"
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "flae-0126",
+   "because_of": "flaa-0142",
+   "note": "names the trident on Barbados' flag"
+  },
+  {
+   "reword": "flac-0201",
+   "because_of": "flae-0232",
+   "note": "calls Brittany's flag black and white"
+  },
+  {
+   "reword": "flaf-0213",
+   "because_of": "flab-0133",
+   "note": "names Yamoussoukro as Ivory Coast's capital"
+  },
+  {
+   "reword": "flae-0096",
+   "because_of": "geo-0236",
+   "note": "mentions the dragon on Wales' flag"
+  },
+  {
+   "reword": "flae-0242",
+   "because_of": "flab-0253",
+   "note": "says Liberia's flag resembles the USA's"
+  },
+  {
+   "reword": "flaf-0037",
+   "because_of": "geo-0242",
+   "note": "names baht as Thai currency"
+  },
+  {
+   "reword": "flaf-0040",
+   "because_of": "geo-0239",
+   "note": "names rupee as Indian currency"
+  },
+  {
+   "reword": "flaf-0038",
+   "because_of": "flab-0174",
+   "note": "names lira as Turkish currency"
+  },
+  {
+   "reword": "flaf-0041",
+   "because_of": "flaa-0184",
+   "note": "names the Finnish mark"
+  },
+  {
+   "reword": "flaf-0217",
+   "because_of": "geo-0241",
+   "note": "names real as Brazilian currency"
+  },
+  {
+   "reword": "flaf-0219",
+   "because_of": "flab-0180",
+   "note": "names pound as Egyptian currency"
+  },
+  {
+   "reword": "flaf-0039",
+   "because_of": "geo-0032",
+   "note": "names the Swiss franc"
+  },
+  {
+   "reword": "flaf-0045",
+   "because_of": "flad-0182",
+   "note": "names the French franc before the euro"
+  },
+  {
+   "reword": "flaf-0130",
+   "because_of": "flab-0184",
+   "note": "names naira as Nigerian currency"
+  },
+  {
+   "reword": "flaf-0215",
+   "because_of": "flaa-0178",
+   "note": "names the German mark"
+  },
+  {
+   "reword": "flaf-0216",
+   "because_of": "flaa-0179",
+   "note": "names the Spanish peseta"
+  },
+  {
+   "reword": "flaf-0048",
+   "because_of": "flaa-0166",
+   "note": "names kuna as Croatia's old currency"
+  },
+  {
+   "reword": "flaf-0049",
+   "because_of": "flab-0189",
+   "note": "names pula as Botswana's currency"
+  },
+  {
+   "reword": "flaf-0050",
+   "because_of": "flab-0185",
+   "note": "names cedi as Ghana's currency"
+  },
+  {
+   "reword": "flaf-0052",
+   "because_of": "flab-0164",
+   "note": "names tögrög as Mongolia's currency"
+  },
+  {
+   "reword": "flaf-0053",
+   "because_of": "flaa-0181",
+   "note": "Greek drachma"
+  },
+  {
+   "reword": "flaf-0021",
+   "because_of": "flaa-0176",
+   "note": "says euro notes show bridges"
+  },
+  {
+   "reword": "flaf-0082",
+   "because_of": "flaa-0054",
+   "note": "names Nassau as Bahamas' capital"
+  },
+  {
+   "reword": "flaf-0083",
+   "because_of": "geo-0081",
+   "note": "names Tórshavn as Faroese capital"
+  },
+  {
+   "reword": "flaf-0084",
+   "because_of": "geo-0082",
+   "note": "names Nuuk as Greenland's capital"
+  },
+  {
+   "reword": "flaf-0086",
+   "because_of": "geo-0252",
+   "note": "names Funchal as Madeira's capital"
+  },
+  {
+   "reword": "flaf-0089",
+   "because_of": "flaa-0040",
+   "note": "names Douglas as Isle of Man capital"
+  },
+  {
+   "reword": "flaf-0090",
+   "because_of": "flaa-0069",
+   "note": "names San Juan as Puerto Rico's capital"
+  },
+  {
+   "reword": "flaf-0098",
+   "because_of": "flaa-0218",
+   "note": "names Wilhelmus as Dutch anthem"
+  },
+  {
+   "reword": "flaf-0249",
+   "because_of": "flaa-0215",
+   "note": "name Marseljäsen gives Marseille"
+  },
+  {
+   "reword": "flaf-0111",
+   "because_of": "flaa-0203",
+   "note": "names Saint Patrick's Day"
+  },
+  {
+   "reword": "flaf-0156",
+   "because_of": "flab-0121",
+   "note": "names Mogadishu as Somalia's capital"
+  },
+  {
+   "reword": "flaf-0233",
+   "because_of": "flab-0141",
+   "note": "names Luanda as Angola's capital"
+  },
+  {
+   "reword": "flaf-0155",
+   "because_of": "flab-0112",
+   "note": "names Beirut as Lebanon's capital"
+  },
+  {
+   "reword": "flaf-0232",
+   "because_of": "flaa-0060",
+   "note": "names Lima as Peru's capital"
+  },
+  {
+   "reword": "flaf-0151",
+   "because_of": "flaa-0011",
+   "note": "names Vaduz as Liechtenstein's capital"
+  },
+  {
+   "reword": "flaf-0154",
+   "because_of": "vrl-0004",
+   "note": "names Vientiane as Laos' capital"
+  },
+  {
+   "reword": "flaf-0127",
+   "because_of": "flab-0151",
+   "note": "names Antananarivo as Madagascar's capital"
+  },
+  {
+   "reword": "flaf-0126",
+   "because_of": "vrl-0030",
+   "note": "names Kampala as Uganda's capital"
+  },
+  {
+   "reword": "flaf-0119",
+   "because_of": "flaa-0005",
+   "note": "names Sofia as Bulgaria's capital"
+  },
+  {
+   "reword": "flaf-0143",
+   "because_of": "flaa-0057",
+   "note": "names Bogotá as Colombia's capital"
+  },
+  {
+   "reword": "flac-0249",
+   "because_of": "flaf-0227",
+   "note": "names Berlin as Germany's capital"
+  },
+  {
+   "reword": "flae-0103",
+   "because_of": "geo-0098",
+   "note": "states blue and white are Finland's flag colours"
+  },
+  {
+   "reword": "flae-0087",
+   "because_of": "geo-0237",
+   "note": "mentions the map on Cyprus' flag"
+  },
+  {
+   "reword": "flae-0088",
+   "because_of": "geo-0237",
+   "note": "mentions the map on Cyprus' flag"
+  },
+  {
+   "reword": "flae-0156",
+   "because_of": "flab-0057",
+   "note": "gives 1994 for South Africa's new flag"
+  },
+  {
+   "reword": "flae-0090",
+   "because_of": "flaa-0114",
+   "note": "mentions the sun on North Macedonia's flag"
+  },
+  {
+   "reword": "flab-0040",
+   "because_of": "flae-0097",
+   "note": "five crosses gives four small ones"
+  },
+  {
+   "reword": "flae-0119",
+   "because_of": "geo-0235",
+   "note": "mentions the eagle on Mexico's flag"
+  },
+  {
+   "reword": "flaa-0105",
+   "because_of": "flae-0073",
+   "note": "states Spain's flag is red and yellow"
+  },
+  {
+   "reword": "flae-0138",
+   "because_of": "flab-0048",
+   "note": "names Ethiopia as model for African flags"
+  },
+  {
+   "reword": "flae-0174",
+   "because_of": "flab-0010",
+   "note": "says Thailand added blue"
+  },
+  {
+   "reword": "flae-0177",
+   "because_of": "flab-0023",
+   "note": "names sun and moon on Nepal's flag"
+  },
+  {
+   "reword": "flae-0210",
+   "because_of": "flae-0207",
+   "note": "uses the word knopp"
+  },
+  {
+   "reword": "flae-0220",
+   "because_of": "geo-0033",
+   "note": "mentions Canada's maple leaf"
+  },
+  {
+   "reword": "flae-0237",
+   "because_of": "flaa-0097",
+   "note": "states Estonia's colours"
+  },
+  {
+   "reword": "flae-0140",
+   "because_of": "flab-0046",
+   "note": "mentions Ghana's black star"
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+REWORD mate-0104: Vad täcker den ungerska dobostårtan på toppen? | options: Gelé / Karamell / Kokos / Marsipan | correct: Karamell
+   GIVES AWAY matf-0185: Från vilket land kommer den femvåniga dobostårtan med chokladsmörkräm? → Ungern
+   note: Kallar dobostårtan ungersk
+REWORD mate-0165: Vad är nudlarna i vietnamesisk phở gjorda av? | options: Durumvete / Sötpotatis / Ris / Bovete | correct: Ris
+   GIVES AWAY var-0107: Från vilket land kommer nudelsoppan phở? → Vietnam
+   note: Säger att phở är vietnamesisk
+REWORD mate-0218: Vilka två köttslag är den nordafrikanska korven merguez gjord på? | options: Kanin och anka / Nöt och lamm / Gris och kyckling / Häst och get | correct: Nöt och lamm
+   GIVES AWAY matf-0103: Från vilken del av världen kommer den kryddiga lammkorven merguez? → Nordafrika
+   note: Kallar merguez nordafrikansk
+REWORD matf-0069: Ungefär hur många krokusar krävs minst för att få fram ett kilo torkad saffran? | options: 1 000 / 100 000 / 20 000 / 5 000 | correct: 100 000
+   GIVES AWAY var-0019: Vilken krydda utvinns ur pistillmärken från en krokusart? → Saffran
+   note: Säger att saffran fås från krokusar
+REWORD matf-0104: Bratwurst har inte namn efter tyskans ord för steka, som många tror. Vad syftar brat- på? | options: En bakugn / En festplats / Finhackat kött / Rökig smak | correct: Finhackat kött
+   GIVES AWAY mata-0197: Från vilket land kommer korven bratwurst? → Tyskland
+   note: Visar att bratwurst är ett tyskt namn
+REWORD matf-0110: Vilken är den enda tillsats som får användas i äkta parmaskinka? | options: Vitlök / Havssalt / Peppar / Socker | correct: Havssalt
+   GIVES AWAY matb-0244: Vilken italiensk stad har gett namn åt en av världens mest kända lufttorkade skinkor? → Parma
+   note: Nämner parmaskinka
+REWORD matf-0140: Vad gör vitkål till surkål? | options: Citronsaft / Ättika / Jäst / Mjölksyrabakterier | correct: Mjölksyrabakterier
+   GIVES AWAY matb-0157: Vilken grönsak görs surkål av? → Vitkål
+   note: Säger att vitkål blir surkål
+REWORD matf-0151: Vilka djur skulle inte komma åt knäckebrödet när det hängde på stänger i taket? | options: Hundar / Höns / Råttor / Myror | correct: Råttor
+   GIVES AWAY matb-0062: Varför hade knäckebröd förr ett hål i mitten? → För att hängas på torkstänger
+   note: Säger att knäckebrödet hängde på stänger
+REWORD matf-0165: Vilken sjukdom skulle kininet i tonic ursprungligen skydda mot? | options: Skörbjugg / Pest / Malaria / Kolera | correct: Malaria
+   GIVES AWAY mat-0044: Vilket ämne gör att tonic water lyser under UV-ljus? → Kinin
+   note: Säger att tonic innehåller kinin
+REWORD matf-0248: Från vilken del av Indien sägs receptet på worcestershiresås ha kommit till England? | options: Bengalen / Kerala / Punjab / Goa | correct: Bengalen
+   GIVES AWAY var-0200: I vilket land skapades worcestershiresåsen? → England
+   note: Säger att worcestershiresåsen kom till England
+REWORD musa-0154: Vilket stycke av Scott Joplin blev ragtimens första stora hit 1899? | options: Maple Leaf Rag / The Entertainer / Elite Syncopations / Solace | correct: Maple Leaf Rag
+   GIVES AWAY musf-0209: Inom vilken musikstil kallades Scott Joplin kung? → Ragtime
+   note: Kopplar Scott Joplin till ragtime
+REWORD musa-0220: Vilken dans förknippas sedan Moulin Rouge med galoppen ur Offenbachs Orfeus i underjorden? | options: Cancan / Tango / Polka / Charleston | correct: Cancan
+   GIVES AWAY musf-0131: Vem komponerade den komiska operetten Orfeus i underjorden 1858? → Jacques Offenbach
+   note: Säger att Orfeus i underjorden är Offenbachs
+REWORD muse-0065: Från vilken engelsk stad kommer skabandet The Specials, som gjorde Ghost Town? | options: Leeds / Newcastle / Bristol / Coventry | correct: Coventry
+   GIVES AWAY musd-0150: Vilket av dessa band hörde till den brittiska 2 Tone-vågen, som blandade ska och punk? → The Specials
+   note: Kallar The Specials för skaband
+REWORD muse-0223: I vilket afrikanskt land spelade Paul McCartneys Wings in albumet Band on the Run? | options: Kenya / Sydafrika / Nigeria / Marocko | correct: Nigeria
+   GIVES AWAY muse-0222: Vad hette Paul McCartneys nya band på 1970-talet? → Wings
+   note: Nämner Paul McCartneys Wings
+REWORD muse-0226: Vad var Strawberry Field, som John Lennon sjöng om 1967? | options: En biograf / En godisfabrik / En bondgård / Ett barnhem | correct: Ett barnhem
+   GIVES AWAY musb-0034: Vad heter minnesplatsen för John Lennon i New Yorks Central Park? → Strawberry Fields
+   note: Nämner Strawberry Field och John Lennon
+REWORD muse-0235: Vad simmar bebisen mot på omslaget till Nirvanas album Nevermind? | options: En dollarsedel / En nappflaska / En guldfisk / En badanka | correct: En dollarsedel
+   GIVES AWAY mus-0119: Från vilket album kom Nirvanas genombrottslåt Smells Like Teen Spirit? → Nevermind
+   note: Nämner Nirvanas album Nevermind
+REWORD musf-0009: Vad betyder det portugisiska ordet lambada, som gett dansen dess namn? | options: Piskning / Åska / Kärlek / Sommarnatt | correct: Piskning
+   GIVES AWAY muse-0205: Vilken brasiliansk dans gjorde gruppen Kaoma till en världshit 1989? → Lambada
+   note: Nämner dansen lambada
+REWORD musf-0026: Vad gjorde balettdansören Rudolf Nurejev på en flygplats i Paris 1961? | options: Dansade för de Gaulle / Gav sin avskedsföreställning / Friade till Margot Fonteyn / Hoppade av till väst | correct: Hoppade av till väst
+   GIVES AWAY musf-0027: Vilken avhoppad rysk dansör bildade ett berömt danspar med Margot Fonteyn på 1960-talet? → Rudolf Nurejev
+   note: Nämner balettdansören Nurejev
+REWORD musf-0078: Vad betyder latinets altus, som gett den låga kvinnostämman alt dess namn? | options: Mjuk / Djup / Äldre / Hög | correct: Hög
+   GIVES AWAY musa-0250: Vad kallas det lägre kvinnliga röstläget i en kör? → Alt
+   note: Säger att alt är den låga kvinnostämman
+REWORD musf-0208: Vilken sorts musik är amerikanen John Philip Sousa mest känd för? | options: Operor / Valser / Marscher / Psalmer | correct: Marscher
+   GIVES AWAY musf-0187: Vem komponerade marschen Stars and Stripes Forever, USA:s nationalmarsch? → John Philip Sousa
+   note: Nämner amerikanen Sousa
+REWORD myta-0040: Av vad tillverkade den unge Hermes den lyra som han gav till Apollon? | options: En urholkad gren / Ett hjorthorn / Ett sköldpaddsskal / En snäcka | correct: Ett sköldpaddsskal
+   GIVES AWAY myte-0250: Vilket instrument håller guden Apollon ofta i handen? → En lyra
+   note: Apollon fick lyran
+REWORD myta-0060: Vilket ord kommer från herdeguden Pan, som kunde skrämma hela boskapshjordar? | options: Pantomim / Panorama / Panik / Pandemi | correct: Panik
+   GIVES AWAY myte-0242: Vilka var den grekiske guden Pan särskilt förknippad med? → Herdar och deras djur
+   note: herdeguden Pan
+REWORD myta-0061: Vad hette herdeguden Pan hos romarna? | options: Janus / Bacchus / Faunus / Vulcanus | correct: Faunus
+   GIVES AWAY myte-0242: Vilka var den grekiske guden Pan särskilt förknippad med? → Herdar och deras djur
+   note: herdeguden Pan
+REWORD myta-0067: Vilken av de tre ödesgudinnorna klipper av människans livstråd? | options: Nemesis / Klotho / Atropos / Lachesis | correct: Atropos
+   GIVES AWAY myte-0102: Hur många är de grekiska ödesgudinnorna, moirerna? → Tre
+   note: tre ödesgudinnor
+REWORD myta-0086: Hur lyckades Herakles rengöra kung Augias stall på en enda dag? | options: Han lät jättar bära ut den / Han bad Zeus om skyfall / Han brände upp gödseln / Han ledde en flod genom stallet | correct: Han ledde en flod genom stallet
+   GIVES AWAY myte-0001: Vad kallas något vanvårdat som kräver en rejäl storstädning? → Ett augiasstall
+   note: nämner Augias stall
+REWORD myta-0102: Hur dödade Perseus av misstag sin morfar Akrisios? | options: Med ett spjut på jakt / Med en kastad diskus / Med en förgiftad pil / Med Medusas huvud | correct: Med en kastad diskus
+   GIVES AWAY myte-0135: Varför låste kung Akrisios in sin dotter Danaë i en kopparkammare? → En dotterson skulle döda honom
+   note: Perseus dödade sin morfar
+REWORD myta-0135: Vilken kung var Helena gift med när Paris förde henne till Troja? | options: Nestor / Agamemnon / Menelaos / Diomedes | correct: Menelaos
+   GIVES AWAY myte-0218: Varför samlade kung Menelaos en stor här mot Troja? → Hans hustru hade förts bort
+   note: Helena fördes bort till Troja
+REWORD myta-0162: Vem var först med att känna igen Odysseus när han kom hem förklädd till tiggare? | options: Hunden Argos / Fadern Laertes / Hustrun Penelope / Sonen Telemachos | correct: Hunden Argos
+   GIVES AWAY myte-0168: I vilken förklädnad kom Odysseus hem till Ithaka? → Tiggare
+   note: Odysseus förklädd till tiggare
+REWORD myta-0172: Vad kallas de bockliknande naturväsen som följde vinguden Dionysos? | options: Nereider / Kentaurer / Satyrer / Cykloper | correct: Satyrer
+   GIVES AWAY myte-0174: Vilket djurs öron, svans eller ben brukar satyrerna i de grekiska myterna ha? → Bockens
+   note: bockliknande satyrer
+REWORD myta-0205: Ur vad kläcktes Helena och Polydeukes enligt myten om Leda och svanen? | options: En blomma / Ett ägg / Ett moln / En snäcka | correct: Ett ägg
+   GIVES AWAY myte-0140: I vilken gestalt närmade sig Zeus drottning Leda i Sparta? → En svan
+   note: Leda och svanen
+REWORD myte-0004: Vad är en ariadnetråd i bildlig mening? | options: En lögn som växer / En ledtråd ur svårigheter / Ett band mellan älskande / En oavslutad uppgift | correct: En ledtråd ur svårigheter
+   GIVES AWAY myta-0105: Vad gav Ariadne Theseus så att han hittade ut ur labyrinten? → Ett trådnystan
+   note: ariadnetråd avslöjar trådnystanet
+REWORD myte-0009: Vad hette osämjans gudinna Eris hos romarna? | options: Discordia / Concordia / Victoria / Fortuna | correct: Discordia
+   GIVES AWAY myta-0131: Vilken gudinna kastade in tvistens gyllene äpple på ett gudabröllop? → Eris
+   note: Eris är osämjans gudinna
+REWORD myte-0018: Vad straffade gudinnan Nemesis framför allt människor för? | options: Feghet i strid / Lättja / Övermod mot gudarna / Fattigdom | correct: Övermod mot gudarna
+   GIVES AWAY myta-0056: Vad var Nemesis gudinna för i grekisk mytologi? → Vedergällning
+   note: Nemesis straffade människor
+REWORD myte-0032: Vad lovade Afrodite Paris som muta i skönhetstävlingen mellan gudinnorna? | options: Den sköna Helena / Makten över Asien / Evig ungdom / En bevingad häst | correct: Den sköna Helena
+   GIVES AWAY myta-0133: Vilken gudinna fick det gyllene äpplet när Paris skulle döma vem som var vackrast? → Afrodite
+   note: Afrodites muta i skönhetstävlingen
+REWORD myte-0086: I vad blåste västanvinden kärleksgudinnan Afrodite till Cypern? | options: Ett näckrosblad / En svanfjäder / Ett musselskal / En vinamfora | correct: Ett musselskal
+   GIVES AWAY myta-0242: Vilken grekisk gudinna var kärlekens och fruktbarhetens gudinna? → Afrodite
+   note: kärleksgudinnan Afrodite
+REWORD myte-0089: Vad härskade den grekiske smidesguden Hefaistos över, förutom elden? | options: Stjärnorna / Floderna / Vulkanerna / Skogarna | correct: Vulkanerna
+   GIVES AWAY myta-0029: Vilken grekisk gud var smideskonstens gud och avbildades som halt? → Hefaistos
+   note: smidesguden Hefaistos
+REWORD myte-0091: Vad erbjöd Poseidon atenarna i tävlingen om staden, innan Athena gav olivträdet? | options: Ett fiskeskepp / En hummer / En delfin / En saltkälla | correct: En saltkälla
+   GIVES AWAY myta-0019: Vilken gåva gav Athena staden Aten när hon tävlade med Poseidon om den? → Ett olivträd
+   note: Athena gav olivträdet
+REWORD myte-0094: Vad var Zeus och hans hustru Hera också för varandra? | options: Syskon / Far och dotter / Kusiner / Tvillingsjälar | correct: Syskon
+   GIVES AWAY myta-0014: Vilken gudinna var äktenskapets gudinna och Olympens drottning? → Hera
+   note: Hera är Zeus hustru
+REWORD myte-0095: Vad var Poseidon gud för, förutom havet och källorna? | options: Krig / Skörd / Åskväder / Jordbävningar | correct: Jordbävningar
+   GIVES AWAY kul-0029: Vem var havets gud i grekisk mytologi? → Poseidon
+   note: Poseidon är havets gud
+REWORD myte-0099: Vad dog Semele, Dionysos mor, av? | options: Hon såg Zeus i hans rätta gestalt / Hon förvandlades till is / Hon föll från Olympen / Hon drack förgiftat vin | correct: Hon såg Zeus i hans rätta gestalt
+   GIVES AWAY myta-0031: Vilken gud var son till Zeus och den dödliga kvinnan Semele? → Dionysos
+   note: Semele är Dionysos mor
+REWORD myte-0100: Vilka stred krigsguden Ares med i det trojanska kriget? | options: Trojanerna / Egyptierna / Grekerna / Perserna | correct: Trojanerna
+   GIVES AWAY myta-0193: Vad var Ares gud för i grekisk mytologi? → Kriget
+   note: krigsguden Ares
+REWORD myte-0101: Vilken fågel var krigsguden Ares kännetecken? | options: Gamen / Svanen / Påfågeln / Tranan | correct: Gamen
+   GIVES AWAY myta-0193: Vad var Ares gud för i grekisk mytologi? → Kriget
+   note: krigsguden Ares
+REWORD myte-0114: Vilken kung gav Herakles order om de tolv stordåden? | options: Agamemnon / Kreon / Eurystheus / Priamos | correct: Eurystheus
+   GIVES AWAY kul-0272: Hur många stordåd fick Herakles utföra? → 12
+   note: tolv stordåd
+REWORD myte-0122: Varför skickade kung Pelias iväg Jason efter det gyllene skinnet? | options: Han ville bli av med honom / Han skulle gifta bort sin dotter / Han hade förlorat ett vad / Han behövde skinnet som bot | correct: Han ville bli av med honom
+   GIVES AWAY kul-0283: Vad sökte Jason och argonauterna? → Det gyllene skinnet
+   note: Jason och det gyllene skinnet
+REWORD myte-0123: Hur hjälpte Medea Jason förbi draken som vaktade det gyllene skinnet? | options: Hon stack ut dess ögon / Hon band den med sitt hår / Hon sövde den med en dryck / Hon gav den gift | correct: Hon sövde den med en dryck
+   GIVES AWAY kul-0283: Vad sökte Jason och argonauterna? → Det gyllene skinnet
+   note: Jason och det gyllene skinnet
+   GIVES AWAY myta-0116: Vilken trolldomskunnig kungadotter hjälpte Jason på hans stora uppdrag? → Medea
+   note: Medea hjälpte Jason
+REWORD myte-0124: I vilket nutida land låg större delen av riket Kolchis, målet för Jasons resa? | options: Egypten / Libyen / Georgien / Spanien | correct: Georgien
+   GIVES AWAY myta-0115: Till vilket land seglade Jason på sitt stora äventyr? → Kolchis
+   note: Kolchis var Jasons mål
+REWORD myte-0130: Vad symboliserar den springande bevingade hästen, pegasen? | options: Handeln / Jordbruket / Krigskonsten / Skaldekonsten | correct: Skaldekonsten
+   GIVES AWAY myta-0099: Vilken bevingad häst föddes ur Medusas blod? → Pegasos
+   note: pegasen är en bevingad häst
+REWORD myte-0131: Vilken gud var far till den bevingade hästen Pegasos? | options: Hermes / Apollon / Zeus / Poseidon | correct: Poseidon
+   GIVES AWAY myta-0099: Vilken bevingad häst föddes ur Medusas blod? → Pegasos
+   note: kallar Pegasos den bevingade hästen
+REWORD myte-0137: Hur dog Orfeus hustru Eurydike? | options: Av ett ormbett / I en brand / Av en pil / I vågorna | correct: Av ett ormbett
+   GIVES AWAY myta-0125: Vad hette Orfeus hustru, som han försökte hämta tillbaka från dödsriket? → Eurydike
+   note: Orfeus hustru Eurydike
+REWORD myte-0138: Vad hände med de vilda djuren när Orfeus spelade på sin lyra? | options: De blev tama / De somnade / De flydde / De blev till sten | correct: De blev tama
+   GIVES AWAY myta-0126: Vilket instrument spelade sångaren Orfeus? → Lyra
+   note: Orfeus spelade lyra
+REWORD myte-0141: I vilket djurs gestalt rövade Zeus bort Ganymedes, enligt en saga? | options: En örn / En delfin / En tjur / En svan | correct: En örn
+   GIVES AWAY myta-0063: Vilken trojansk prins fördes till Olympen för att bli gudarnas munskänk? → Ganymedes
+   note: Zeus rövade Ganymedes
+REWORD myte-0143: Av vad var statyn som kung Pygmalion förälskade sig i? | options: Elfenben / Ebenholts / Marmor / Guld | correct: Elfenben
+   GIVES AWAY myta-0200: Vilken kung på Cypern förälskade sig i en kvinnostaty som han själv skulpterat? → Pygmalion
+   note: kung Pygmalion och statyn
+REWORD myte-0144: Vem var cyklopen Polyfemos olyckligt kär i? | options: Trollkvinnan Kirke / Prinsessan Nausikaa / Gudinnan Iris / Havsnymfen Galatea | correct: Havsnymfen Galatea
+   GIVES AWAY kul-0280: Vad heter cyklopen som Odysseus bländar? → Polyfemos
+   note: cyklopen Polyfemos
+REWORD myte-0145: Vem var den ende som visste om kung Midas åsneöron? | options: Hans läkare / Hans hustru / Hans frisör / Hans kock | correct: Hans frisör
+   GIVES AWAY myta-0202: Vad gav Apollon kung Midas som straff för att han föredrog Pans musik? → Åsneöron
+   note: Midas har åsneöron
+REWORD myte-0146: Hur blev kung Midas av med sin förmåga att göra allt till guld? | options: Han tvättade sig i en flod / Han drack vin med en satyr / Han kröp genom en eld / Han kysste sin dotter | correct: Han tvättade sig i en flod
+   GIVES AWAY myta-0201: Vad hände med allt som kung Midas rörde vid efter hans önskan? → Det blev till guld
+   note: Midas gör allt till guld
+REWORD myte-0151: Vilken gud förklädde sig till vildsvin för att döda Adonis? | options: Apollon / Hades / Ares / Hefaistos | correct: Ares
+   GIVES AWAY myta-0207: Vilket djur dödade den vackre Adonis när han var ute på jakt? → Ett vildsvin
+   note: vildsvin dödade Adonis
+REWORD myte-0154: Vilka djur drog solguden Helios vagn över himlen? | options: Svanar / Lejon / Oxar / Hästar | correct: Hästar
+   GIVES AWAY myta-0194: Vilken grekisk gud var en personifiering av solen? → Helios
+   note: solguden Helios
+REWORD myte-0161: Vad menas med ett damoklessvärd? | options: En hård men ärlig kritik / Ett oslagbart argument / En ständigt hotande fara / En orättvis dom | correct: En ständigt hotande fara
+   GIVES AWAY myta-0228: Vilken hovman fick sitta under ett svärd som hängde i ett tagelstrå? → Damokles
+   note: damoklessvärd
+REWORD myte-0164: Var låg hesperidernas trädgård med de gyllene äpplena enligt sagan? | options: På havets botten / I yttersta västern / Vid Nilens källor / Under Olympen | correct: I yttersta västern
+   GIVES AWAY myta-0088: Vad skulle Herakles hämta från hesperidernas trädgård? → Gyllene äpplen
+   note: hesperidernas gyllene äpplen
+REWORD myte-0177: Vilka var de vilda kvinnorna i vinguden Dionysos följe? | options: Vestaler / Sibyllor / Najader / Menader | correct: Menader
+   GIVES AWAY myta-0248: Vilken grekisk gud var rusets och vinets gud? → Dionysos
+   note: vinguden Dionysos
+REWORD myte-0183: Vad var Psyche förbjuden att göra i sagan om henne och Amor? | options: Lämna palatset / Äta av frukten / Tala med sina systrar / Se sin älskades ansikte | correct: Se sin älskades ansikte
+   GIVES AWAY myta-0042: Vilken kungadotter förälskade sig Amor i enligt Apuleius saga? → Psyche
+   note: Psyche och Amor
+REWORD myte-0206: Varför har den romerske guden Janus två ansikten? | options: Han är både man och kvinna / Han sover med ett i taget / Han ser både framåt och bakåt i tiden / Han är två bröder | correct: Han ser både framåt och bakåt i tiden
+   GIVES AWAY kul-0271: Vilken romersk gud avbildas med två ansikten? → Janus
+   note: Janus har två ansikten
+REWORD myte-0210: Vilket redskap bär Fader Tid, en gestalt med rötter i guden Chronos? | options: En fackla / En lie / En såg / En spade | correct: En lie
+   GIVES AWAY myte-0193: Vad är Chronos en personifiering av, som gett oss ord som kronologi? → Tiden
+   note: Chronos som Fader Tid
+REWORD myte-0213: Vad fick de grekiska gudarna av att äta ambrosia? | options: Odödlighet / Styrka i strid / Goda drömmar / Osynlighet | correct: Odödlighet
+   GIVES AWAY myta-0195: Vad var tillsammans med nektar gudarnas mat i grekisk mytologi? → Ambrosia
+   note: gudarna äter ambrosia
+REWORD myte-0228: Vilken årstid råder alltid på de Elyseiska fälten, de goda själarnas hem? | options: Sommar / Vinter / Vår / Höst | correct: Vår
+   GIVES AWAY myta-0184: Vad kallas platsen dit goda människor kom när de dog, enligt grekisk-romersk mytologi? → Elyseiska fälten
+   note: Elyseiska fälten är goda själars hem
+REWORD myte-0231: Vilken konstform är vinguden Dionysos beskyddare av? | options: Byggnadskonsten / Skulpturen / Teatern / Måleriet | correct: Teatern
+   GIVES AWAY myta-0248: Vilken grekisk gud var rusets och vinets gud? → Dionysos
+   note: vinguden Dionysos
+REWORD myte-0236: Vad kastade Deukalion bakom sig för att skapa nya människor efter floden? | options: Äpplen / Frön / Stenar / Ben | correct: Stenar
+   GIVES AWAY myta-0210: Vem är den grekiska mytologins motsvarighet till Noa och överlevde en syndaflod? → Deukalion
+   note: Deukalion och floden
+REWORD mytf-0010: Vad förvandlades Nilens vatten till i den första av Egyptens tio plågor? | options: Is / Tjära / Sand / Blod | correct: Blod
+   GIVES AWAY mytb-0220: Hur många plågor drabbade Egypten enligt Andra Moseboken? → Tio
+   note: tio plågor
+REWORD mytf-0011: Vilket av dessa djur ingår i Egyptens tio plågor? | options: Skorpioner / Fladdermöss / Gräshoppor / Råttor | correct: Gräshoppor
+   GIVES AWAY mytb-0220: Hur många plågor drabbade Egypten enligt Andra Moseboken? → Tio
+   note: tio plågor
+REWORD mytf-0016: Vem förrådde Simson genom att låta klippa av hans hår? | options: Batseba / Delila / Rebecka / Salome | correct: Delila
+   GIVES AWAY mytb-0192: Var satt Simsons styrka enligt Bibeln? → I det långa håret
+   note: Simsons styrka i håret
+REWORD mytf-0020: Vem var mor till den vise kung Salomo? | options: Batseba / Rut / Sara / Isebel | correct: Batseba
+   GIVES AWAY mytb-0253: Vilken biblisk kung är känd för sin vishet och sitt tempelbygge i Jerusalem? → Salomo
+   note: den vise kung Salomo
+REWORD mytf-0060: Vad bär ärkeängeln Gabriel ofta i handen i konstens bebådelsescener? | options: En palmkvist / En vit lilja / Ett flammande svärd / En våg | correct: En vit lilja
+   GIVES AWAY mytf-0205: Vem berättade för Maria att hon skulle föda Jesus? → Ängeln Gabriel
+   note: Gabriel vid bebådelsen
+REWORD mytf-0071: Vad gjorde de sju magra korna i faraos dröm, som Josef tydde? | options: Åt upp sju feta kor / Förvandlades till lejon / Drack Nilen torr / Dansade på pyramiderna | correct: Åt upp sju feta kor
+   GIVES AWAY mytf-0007: Vilken förmåga var Josef, Jakobs son, känd för i Egypten? → Att tyda drömmar
+   note: Josef tydde drömmen
+REWORD mytf-0123: Vad förbjöd länsstyrelsen i Jämtland 1986 folk att göra med Storsjöodjuret? | options: Fotografera det / Döda eller fånga det / Mata det från bryggor / Skriva böcker om det | correct: Döda eller fånga det
+   GIVES AWAY mytb-0237: I vilket landskap ligger sjön där Storsjöodjuret sägs leva? → Jämtland
+   note: Storsjöodjuret och Jämtland
+REWORD mytf-0134: Var sågs det övergivna spökskeppet Baychimo driva omkring i flera decennier? | options: I Karibien / I Röda havet / I Arktis / I Medelhavet | correct: I Arktis
+   GIVES AWAY mytf-0245: Vad saknas ombord på ett så kallat spökskepp som hittas till sjöss? → Besättning
+   note: övergivet spökskepp
+REWORD mytf-0136: Hur gick det enligt Platon med det mäktiga riket Atlantis? | options: Det täcktes av is / Det sjönk i havet / Det begravdes i sand / Det brändes av Alexander | correct: Det sjönk i havet
+   GIVES AWAY mytb-0227: Vilken antik filosof omtalar ön Atlantis? → Platon
+   note: Platon om Atlantis
+REWORD mytf-0168: Vad kunde Sigurd plötsligt förstå när han smakat drakblod? | options: Stjärnornas gång / Runornas innebörd / Hästarnas drömmar / Fåglarnas tal | correct: Fåglarnas tal
+   GIVES AWAY mytb-0042: Vilken hjälte dödar draken Fafner och vinner hans guldskatt? → Sigurd
+   note: Sigurd och drakblodet
+REWORD mytf-0171: Av vad skapade gudarna de första människorna, Ask och Embla? | options: Två trädstammar / Två fiskar / Lera och is / Två stenar | correct: Två trädstammar
+   GIVES AWAY mytb-0030: Vad hette den första kvinnan i nordisk mytologi? → Embla
+   note: Ask och Embla som första människor
+REWORD mytf-0181: Varför hade Frigg inte bett misteln att lova att inte skada Balder? | options: Den växte i en annan värld / Den kunde inte tala / Den verkade för ung / Den var redan giftig | correct: Den verkade för ung
+   GIVES AWAY kul-0257: Vilken växt används för att döda guden Balder? → Mistel
+   note: misteln skadar Balder
+REWORD mytf-0186: Vad händer med Tors bockar på morgonen efter att gudarna ätit upp dem? | options: De blir levande igen / De blir till guld / De ersätts av killingar / De blir till moln | correct: De blir levande igen
+   GIVES AWAY kul-0252: Vilka djur drar Tors vagn? → Bockar
+   note: Tors bockar

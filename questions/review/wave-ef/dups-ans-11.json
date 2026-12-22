@@ -1,0 +1,21 @@
+{
+ "duplicates": [
+  {
+   "keep": "hisb-0230",
+   "drop": "hisf-0039",
+   "note": "Tobaksodlingen i Jamestown, som John Rolfe är känd för"
+  },
+  {
+   "keep": "vete-0050",
+   "drop": "fdne-0225",
+   "note": "Katter med extra tår (polydaktyli, typiskt för skeppskatter)"
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "fdnc-0016",
+   "because_of": "geoe-0011",
+   "note": "Texten säger att avenyerna strålar ut från platsen kring Triumfbågen"
+  }
+ ]
+}

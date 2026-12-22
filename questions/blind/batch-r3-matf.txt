@@ -1,0 +1,250 @@
+matf-0001 [Lyckad korsning] Jordgubben är en korsning av två smultronarter, en från östra Nordamerika. Varifrån kommer den andra? | 0) Indien / 1) Sydafrika / 2) Chile / 3) Japan
+matf-0002 [Frukt på resa] Frukten portokali i Grekland och portakal i Turkiet har namn efter ett land. Vilken frukt är det? | 0) Aprikos / 1) Granatäpple / 2) Apelsin / 3) Citron
+matf-0003 [I fruktskålen] Vilken hamnstad i Marocko har gett namn åt citrusfrukten tangerin? | 0) Casablanca / 1) Agadir / 2) Rabat / 3) Tanger
+matf-0004 [Surt sa räven] Vilken syra är det främst som gör citroner så sura? | 0) Mjölksyra / 1) Ättiksyra / 2) Citronsyra / 3) Äppelsyra
+matf-0005 [Melondags] Ungefär hur stor del av en vattenmelon består av vatten? | 0) 90 procent / 1) 50 procent / 2) 65 procent / 3) 75 procent
+matf-0006 [Nötiga frågor] Vad har paranöten fått sitt namn efter? | 0) En brasiliansk delstat / 1) Att nötterna växer i par / 2) En parisisk botaniker / 3) Landet Paraguay
+matf-0007 [Nötiga frågor] Från vilket land kommer macadamianöten ursprungligen? | 0) Hawaii / 1) Brasilien / 2) Australien / 3) Sydafrika
+matf-0008 [Nötiga frågor] Från vilken sorts träd kommer pinjenötter? | 0) Palm / 1) Ek / 2) Tall / 3) Lind
+matf-0009 [Nötiga frågor] Vad kan man mala äkta kastanjer till? | 0) Mjöl / 1) Kakao / 2) Senap / 3) Peppar
+matf-0010 [Nötiga frågor] Varför ska man inte rosta och äta nötterna från en hästkastanj? | 0) De är giftiga / 1) De smakar ingenting / 2) De är för hårda / 3) De exploderar alltid
+matf-0011 [I woken] Vilken del av växten är det man äter när man äter vattenkastanj? | 0) Bladens stjälk / 1) Nöten i kotten / 2) Knölen under jord / 3) Blommans knopp
+matf-0012 [Medelhavsmat] Vad är skillnaden mellan gröna och mörka oliver? | 0) Gröna växer på buskar / 1) Gröna är omogna / 2) Gröna är rökta / 3) Gröna saknar kärna
+matf-0013 [I trädgårdslandet] Vilken vara behövde bli billig innan rabarbern blev vanlig mat på 1700- och 1800-talen? | 0) Smör / 1) Vetemjöl / 2) Salt / 3) Socker
+matf-0014 [I fruktdisken] På vilken sorts växter växer drakfrukten? | 0) Kaktusar / 1) Vinrankor / 2) Bananplantor / 3) Palmer
+matf-0015 [I fruktdisken] När plockas frukterna från det gamla kulturträdet mispel? | 0) Efter första frosten / 1) Mitt i sommaren / 2) Före soluppgången / 3) När blommorna slår ut
+matf-0016 [I fruktdisken] Vilken gulorange frukt med pappersliknande hölje säljs ofta under namnet physalis? | 0) Kapkrusbär / 1) Mirabell / 2) Passionsfrukt / 3) Kumquat
+matf-0017 [Bärbuskar] Vilket nordligt bär ger den finska likören Mesimarja sin smak? | 0) Kråkbär / 1) Åkerbär / 2) Blåbär / 3) Hjortron
+matf-0018 [Bärbuskar] Hur ser hjortronet ut innan det har mognat? | 0) Blått och mjukt / 1) Vitt och luddigt / 2) Svart och skrumpet / 3) Rött och hårt
+matf-0019 [Gult är fult?] Från vilken världsdel tros själva ordet banan ytterst komma? | 0) Sydamerika / 1) Asien / 2) Afrika / 3) Oceanien
+matf-0020 [I fruktskålen] Hur växer en ananas? | 0) På en klängväxt / 1) Under jorden / 2) På en meterhög planta / 3) På en hög palm
+matf-0021 [Medelhavsmat] Fikonet äts både färskt och torkat. Vilken krukväxt är fikonträdet nära släkt med? | 0) Hibiskus / 1) Yuccapalm / 2) Fönsterfikus / 3) Pelargon
+matf-0022 [I salladsskålen] Vad anses isbergssalladen ha fått sitt namn av? | 0) En odlare vid namn Berg / 1) Isen den fraktades i / 2) Dess vita innersta blad / 3) Att den odlades på Island
+matf-0023 [I salladsskålen] Vilken sorts sallat hör till en klassisk caesarsallad? | 0) Maskrosblad / 1) Ruccola / 2) Romansallat / 3) Isbergssallat
+matf-0024 [I salladsskålen] Under vilket italienskt namn blev den gamla svenska odlingsväxten senapskål populär på nytt? | 0) Radicchio / 1) Mangold / 2) Ruccola / 3) Broccoli
+matf-0025 [I trädgårdslandet] Vad kallas zucchini på franska och brittisk engelska? | 0) Cornichon / 1) Potiron / 2) Aubergine / 3) Courgette
+matf-0026 [Runt om i Wales] Vilken grönsak bär många walesare som liten symbol på kavajen den 1 mars? | 0) Palsternacka / 1) Kålrot / 2) Rödlök / 3) Purjolök
+matf-0027 [Skogens skafferi] Vilken vild växt i lundar och på lövängar har blad som smakar vitlök? | 0) Ramslök / 1) Liljekonvalj / 2) Kirskål / 3) Harsyra
+matf-0028 [Lök på laxen] I vilken faraos berömda grav hittade man vitlök? | 0) Tutankhamons / 1) Kleopatras / 2) Cheops / 3) Ramses II:s
+matf-0029 [Kålhuvuden] Savojkålen har namn efter ett område i Alperna. I vilket land ligger det i dag? | 0) Slovenien / 1) Frankrike / 2) Tyskland / 3) Österrike
+matf-0030 [Kålhuvuden] Vilken av dessa grönsaker är INTE en odlad form av samma art som vitkål? | 0) Broccoli / 1) Blomkål / 2) Brysselkål / 3) Spenat
+matf-0031 [Kålhuvuden] Vilken grönsak är huvudingrediensen i långkål, ett måste på julbordet i Halland? | 0) Rödkål / 1) Vitkål / 2) Grönkål / 3) Savojkål
+matf-0032 [Rötter och knölar] Från vilken svensk dialekt kommer rutabaga, det amerikanska ordet för kålrot? | 0) Jämtska / 1) Västgötska / 2) Gotländska / 3) Skånska
+matf-0033 [Under jord] Till vilken skotsk rätt hör ”neeps and tatties”, mosad kålrot och potatis? | 0) Shepherd's pie / 1) Lammstek / 2) Haggis / 3) Scotch egg
+matf-0034 [Rötter och knölar] Vad använde man svartrot mot i Spanien, vilket det gamla namnet ormemörda minner om? | 0) Ormbett / 1) Sjösjuka / 2) Håravfall / 3) Huvudvärk
+matf-0035 [Under jord] Vilken ljus rotfrukt var mycket populärare under medeltiden än den är i dag? | 0) Potatis / 1) Jordärtskocka / 2) Sötpotatis / 3) Palsternacka
+matf-0036 [Rötter och knölar] Vad betyder det latinska ordet radix, som gett namn åt både rädisa och rättika? | 0) Röd / 1) Stark / 2) Rund / 3) Rot
+matf-0037 [Under jord] Vad har fransmännen kallat pepparrot, med tanke på dess popularitet i grannlandet? | 0) Tysk senap / 1) Belgisk peppar / 2) Schweizisk krydda / 3) Spansk rot
+matf-0038 [Rötter och knölar] Vad betyder det västafrikanska ordet nyam, som ligger bakom ordet jams? | 0) Jord / 1) Smaka / 2) Tung / 3) Koka
+matf-0039 [Under jord] Vad är de små tapiokapärlorna gjorda av? | 0) Kokt ris / 1) Gelatin / 2) Torkad fiskrom / 3) Stärkelse från en rot
+matf-0040 [I trädgårdslandet] Blekselleri och rotselleri är former av samma växt. Vilken del äter man av blekselleri? | 0) Stjälken / 1) Roten / 2) Blommorna / 3) Fröna
+matf-0041 [I trädgårdslandet] Vad brukar fänkål sägas dofta och smaka av? | 0) Citron / 1) Choklad / 2) Mynta / 3) Lakrits
+matf-0042 [Rött och gott] Varför kan en del allergiker äta gula tomater men inte röda? | 0) De tål inte det röda färgämnet / 1) De gula innehåller mer socker / 2) De gula saknar kärnor / 3) De röda är besprutade
+matf-0043 [Rött och gott] Paprika och chili tillhör samma släkte. Varför är paprikan inte stark? | 0) Den odlas i svalt klimat / 1) Den saknar capsaicin / 2) Den innehåller mer vatten / 3) Den skördas omogen
+matf-0044 [Hett om öronen] Vilken stad syftar namnet på chilin habanero på? | 0) Havanna / 1) Acapulco / 2) Cancún / 3) Lima
+matf-0045 [Hett om öronen] I vilken världsdel ligger staden Cayenne, som gett namn åt cayennepepparn? | 0) Asien / 1) Afrika / 2) Sydamerika / 3) Europa
+matf-0046 [Hett om öronen] Vad hade Tabascosåsens skapare Edmund McIlhenny arbetat som tidigare? | 0) Präst / 1) Skeppskapten / 2) Bankir / 3) Apotekare
+matf-0047 [Hett om öronen] Vad består den klassiska Tabascosåsen av, förutom chili och salt? | 0) Socker / 1) Vinäger / 2) Vitlök / 3) Tomater
+matf-0048 [På såshyllan] Vad tyckte kemisterna Lea och Perrins om sin första sats worcestershiresås? | 0) Den var för dyr / 1) Den var för svag / 2) Den var inte god / 3) Den var perfekt
+matf-0049 [På såshyllan] Vad innehåller dijonsenap inte, till skillnad från vanlig svensk senap? | 0) Vin / 1) Salt / 2) Senapsfrö / 3) Socker
+matf-0050 [I fruktskålen] Vilken äppelsort har pekats ut som äpplet på Beatles egna skivetiketter? | 0) Pink Lady / 1) Royal Gala / 2) Golden Delicious / 3) Granny Smith
+matf-0051 [Mjöligt] Grahamsmjöl är uppkallat efter amerikanen Sylvester Graham. Vad utmärker mjölet? | 0) Det är gjort av majs / 1) Det är blekt / 2) Det är helt glutenfritt / 3) Hela vetekornet är med
+matf-0052 [På smörgåsen] Vad är skillnaden mellan ättiksgurka och saltgurka? | 0) Gurkornas storlek / 1) Om skalet är kvar / 2) Hur gurkan skärs / 3) Lagen de läggs in i
+matf-0053 [På kolven] Vad är majs för slags växt? | 0) Ett gräs / 1) En rotfrukt / 2) En kaktus / 3) En baljväxt
+matf-0054 [I grytan] Vad gör okra med en gryta, utöver att ge smak? | 0) Får den att skumma / 1) Håller den varm / 2) Färgar den röd / 3) Gör den tjockare
+matf-0055 [Bönor i blöt] Från vilken världsdel kom de vanliga trädgårdsbönorna, som bruna och svarta bönor, till Europa? | 0) Asien / 1) Afrika / 2) Oceanien / 3) Amerika
+matf-0056 [Bönor i blöt] Vad betyder haricots verts på franska? | 0) Smala stjälkar / 1) Unga skott / 2) Små ärtor / 3) Gröna bönor
+matf-0057 [Bönor i blöt] Vilken baljväxt kallas också garbanzoböna? | 0) Lins / 1) Kikärt / 2) Sojaböna / 3) Bondböna
+matf-0058 [Svampkorgen] Vad betyder champignon på franska? | 0) Källare / 1) Fältherre / 2) Vit hatt / 3) Svamp
+matf-0059 [Svampkorgen] Vad är den stora bruna svampen portabello egentligen? | 0) En champinjon / 1) En riska / 2) En tryffel / 3) En karljohan
+matf-0060 [Svampkorgen] Varför är den odlade svampen enoki lång, smal och vit, fast den ser helt annorlunda ut i naturen? | 0) Den fryses som ung / 1) Den växer i vatten / 2) Den bleks med salt / 3) Den odlas i mörker
+matf-0061 [Svampkorgen] På vad kan man odla ostronskivling hemma? | 0) Snäckskal och kalk / 1) Halm och sågspån / 2) Saltvatten och tång / 3) Sand och grus
+matf-0062 [Där pepparn växer] Varför döpte europeiska upptäcktsresande även chilin till peppar? | 0) Den kom från Indien / 1) Den var svart som torkad / 2) Den smakade starkt / 3) Den växte på samma buske
+matf-0063 [Där pepparn växer] På vilken härskares tid hittade pepparn från Indien till Europa, på 300-talet f.Kr.? | 0) Karl den stores / 1) Perikles / 2) Julius Caesars / 3) Alexander den stores
+matf-0064 [Där pepparn växer] Vilken känsla ger sichuanpeppar i munnen? | 0) Kittlande och bedövande / 1) Torr och klibbig / 2) Brännande het / 3) Iskall och stickande
+matf-0065 [Kryddhyllan] Vad kan man enligt gammalt råd få bukt med genom att tugga på kummin? | 0) Nästäppa / 1) Hosta / 2) Trötthet / 3) Dålig andedräkt
+matf-0066 [En nypa krydda] Vilken krydda ingår i både tacokryddmix, garam masala och curry? | 0) Spiskummin / 1) Anis / 2) Saffran / 3) Dill
+matf-0067 [Krydda på resa] Vilket djur tros ha gett koriandern dess grekiska namn, på grund av lukten? | 0) Bocken / 1) Råttan / 2) Vägglusen / 3) Myran
+matf-0068 [Kryddhyllan] Vad lär den ursprungliga konfettin på karnevaler ha bestått av? | 0) Hackade mandlar / 1) Torkade rosenblad / 2) Färgade riskorn / 3) Kanderade korianderfrön
+matf-0069 [En nypa krydda] Ungefär hur många krokusar krävs minst för att få fram ett kilo torkad saffran? | 0) 1 000 / 1) 100 000 / 2) 20 000 / 3) 5 000
+matf-0070 [Krydda på resa] Vad betyder ordet vanilj ungefär på spanska? | 0) Svart orm / 1) Söt doft / 2) Liten skida / 3) Vit blomma
+matf-0071 [Kryddhyllan] Vad betyder det italienska ordet canella, som är besläktat med vårt ord kanel? | 0) Brun bark / 1) Torr kvist / 2) Litet rör / 3) Söt sten
+matf-0072 [En nypa krydda] Vilket påstående om anis och stjärnanis stämmer? | 0) De är samma krydda från olika länder / 1) De smakar lika men är inte släkt / 2) De är två delar av samma växt / 3) Den ena är giftig
+matf-0073 [Krydda på resa] Vad betyder foenum-graecum, bockhornsklöverns latinska artnamn? | 0) Bitter klöver / 1) Getens horn / 2) Romerskt gräs / 3) Grekiskt hö
+matf-0074 [Kryddhyllan] Vilken krydda kommer från samma växt som antikens segerkransar? | 0) Salvia / 1) Timjan / 2) Lagerblad / 3) Rosmarin
+matf-0075 [Örtagården] Vad påminner smaken hos fransk dragon om? | 0) Vitlök / 1) Citron / 2) Pepparmynta / 3) Lakrits
+matf-0076 [Örtagården] Vad var Minthe, som gett myntan dess namn, i den grekiska mytologin? | 0) En flod / 1) En stad / 2) En nymf / 3) En häst
+matf-0077 [Örtagården] Vad kallas örten kungsmynta i kryddhyllan? | 0) Oregano / 1) Salvia / 2) Timjan / 3) Basilika
+matf-0078 [En nypa krydda] Den syrliga kryddan sumak har även använts vid ett hantverk. Vilket? | 0) Ljusstöpning / 1) Bokbinderi / 2) Glasblåsning / 3) Garvning av läder
+matf-0079 [Krydda på resa] Vad kallas kryddblandningar av samma slag som curry i Indien? | 0) Naan / 1) Tandoor / 2) Masala / 3) Ghee
+matf-0080 [Sött från början] Vid vilket tillfälle nämns socker för första gången i svenska källor, år 1329? | 0) Ett barndop / 1) Ett kungabröllop / 2) En kröning / 3) Ett gravöl
+matf-0081 [Sött från början] Vilken grönsak är sockerbetan nära släkt med? | 0) Palsternacka / 1) Morot / 2) Rödbeta / 3) Rädisa
+matf-0082 [Sött från början] Vem har gett namn åt sötningsmedlet stevia? | 0) En spansk botaniker / 1) En fransk kock / 2) En amerikansk läkare / 3) En romersk gudinna
+matf-0083 [Smörklick] Vad skilde det allra första margarinet från dagens? | 0) Det gjordes av oliver / 1) Det var flytande / 2) Det gjordes av animaliskt fett / 3) Det såldes som medicin
+matf-0084 [Smörklick] Varför är smör ofta gulare på sommaren än på vintern? | 0) Det kärnas längre / 1) Det lagras varmare / 2) Det innehåller mer salt / 3) Det innehåller mer betakaroten
+matf-0085 [Oljebyte] Varför är den asiatiska sesamoljan ofta mörkbrun och starkt smakande? | 0) Fröna är rostade / 1) Den är blandad med soja / 2) Fröna är jästa / 3) Den är lagrad på ekfat
+matf-0086 [På såshyllan] Vad betyder hoisin, namnet på den kinesiska såsen, på kantonesiska? | 0) Anka / 1) Fem smaker / 2) Söt eld / 3) Skaldjur
+matf-0087 [På såshyllan] I vilket land ligger staden som gett namn åt den starka chilisåsen sriracha? | 0) Indonesien / 1) Thailand / 2) Vietnam / 3) Malaysia
+matf-0088 [I morteln] Vad betyder det italienska verbet pestare, som gett peston dess namn? | 0) Stöta / 1) Röra / 2) Riva / 3) Koka
+matf-0089 [I morteln] Vilken italiensk stad är den gröna basilikapeston förknippad med? | 0) Genua / 1) Palermo / 2) Venedig / 3) Bologna
+matf-0090 [På såshyllan] Majonnäsen kan enligt en teori ha fått namn efter huvudorten på en medelhavsö. Vilken ö? | 0) Kreta / 1) Sicilien / 2) Korsika / 3) Menorca
+matf-0091 [Vego] Vad kallas köttersättningen seitan ofta på asiatiska restauranger, på engelska? | 0) Garden pork / 1) Mock duck / 2) Green beef / 3) Faux fish
+matf-0092 [Vego] Vad är huvudråvaran i köttersättningen Quorn? | 0) En svamp / 1) Vetegluten / 2) Sojabönor / 3) Ärtor
+matf-0093 [Vego] Vilket livsmedels tillverkning brukar tofu jämföras med? | 0) Korv / 1) Glass / 2) Ost / 3) Bröd
+matf-0094 [Färgfest] Vilken krydda har traditionellt använts till färgpulvret i den indiska högtiden holi? | 0) Kanel / 1) Ingefära / 2) Saffran / 3) Gurkmeja
+matf-0095 [I köttdisken] Vilket smeknamn efter en kötträtt fick engelsmännen av fransmännen på 1800-talet? | 0) Les Rosbifs / 1) Les Haggis / 2) Les Bacons / 3) Les Steaks
+matf-0096 [Hos slaktaren] Varför är fläskfilén den möraste delen av grisen? | 0) Den ligger närmast hjärtat / 1) Muskeln används lite / 2) Den mjölkas ur / 3) Den saknar blodkärl
+matf-0097 [I köttdisken] Var på djuret sitter bringan? | 0) På ryggen / 1) På halsen / 2) På bakbenet / 3) På bröstet
+matf-0098 [Hos slaktaren] Vad kallas kalvbräss på engelska, trots att det varken är sött eller bröd? | 0) Honeycake / 1) Sweetbread / 2) Shortbread / 3) Sugarloaf
+matf-0099 [I köttdisken] Vad är det som gör köttet mört när det hängs? | 0) Köttets egna enzymer / 1) Kylan i rummet / 2) Mjölksyrabakterier / 3) Salt i luften
+matf-0100 [I rökeriet] Vilken del av fåret blir en fårfiol? | 0) Bogen / 1) Halsen / 2) Låret / 3) Bröstet
+matf-0101 [Tabu på tallriken] Vad består den japanska rätten basashi av? | 0) Kokt bläckfisk / 1) Rått hästkött / 2) Rökt anka / 3) Grillad ål
+matf-0102 [Korvskolan] Vad betyder worst i det lågtyska metworst, som gett oss medvurst? | 0) Rökt / 1) Gris / 2) Korv / 3) Skiva
+matf-0103 [Korvskolan] Från vilken del av världen kommer den kryddiga lammkorven merguez? | 0) Nordafrika / 1) Sydostasien / 2) Sydamerika / 3) Balkan
+matf-0104 [Korv med bröd] Bratwurst har inte namn efter tyskans ord för steka, som många tror. Vad syftar brat- på? | 0) En bakugn / 1) En festplats / 2) Finhackat kött / 3) Rökig smak
+matf-0105 [Korvskolan] Vilken hundras ska ha gett namn åt en 1600-talskorv och därmed åt hot dog? | 0) Pudeln / 1) Schäfern / 2) Boxern / 3) Taxen
+matf-0106 [Korv med bröd] Vid vilket evenemang i Stockholm 1897 lär varm korv ha serverats för första gången i Sverige? | 0) De nordiska spelen / 1) Kungens regeringsjubileum / 2) Konst- och industriutställningen / 3) Invigningen av Skansen
+matf-0107 [Korv med bröd] Vilken växt anses ligga bakom namnet på den italienska korven mortadella? | 0) Fläder / 1) Myrten / 2) En / 3) Lager
+matf-0108 [Italienska skivor] Av vilket kött görs den italienska lufttorkade delikatessen bresaola? | 0) Vildsvin / 1) Nötkött / 2) Fläskkött / 3) Lammkött
+matf-0109 [Italienska skivor] Vad är den viktigaste skillnaden mellan pancetta och vanligt bacon? | 0) Pancetta är kokt / 1) Pancetta är av nötkött / 2) Pancetta är inte saltad / 3) Pancetta är inte rökt
+matf-0110 [Italienska skivor] Vilken är den enda tillsats som får användas i äkta parmaskinka? | 0) Vitlök / 1) Havssalt / 2) Peppar / 3) Socker
+matf-0111 [Fiskdisken] Vilket ord tros fisknamnet torsk komma från? | 0) Torr / 1) Tor / 2) Tjock / 3) Trög
+matf-0112 [I rökeriet] Vilken fisk är det man äter när man äter böckling? | 0) Strömming eller sill / 1) Abborre eller gös / 2) Lax eller öring / 3) Makrill eller tonfisk
+matf-0113 [Fångat i nät] Vilken stads hamnvik lär ha fått namnet Gyllene hornet för sin rika tillgång på tonfisk? | 0) Istanbuls / 1) Atens / 2) Venedigs / 3) Alexandrias
+matf-0114 [Fiskdisken] Varför kallades hälleflundran förr helgeflundra eller helig flundra? | 0) Den har ett kors på ryggen / 1) Den åts under fastan / 2) Den fångades av munkar / 3) Den åts på julafton
+matf-0115 [Fångat i nät] Vilken fisk kallas ofta kungsflundra på restauranger? | 0) Piggvar / 1) Sjötunga / 2) Hälleflundra / 3) Rödspätta
+matf-0116 [Fiskdisken] I vilket land odlades matfisken tilapia redan i forntiden? | 0) Egypten / 1) Kina / 2) Indien / 3) Grekland
+matf-0117 [Fiskdisken] Från vilken fisk kommer stenbitsrom? | 0) Siklöja / 1) Havskatt / 2) Sjurygg / 3) Gädda
+matf-0118 [Fångat i nät] Vilken svensk delikatess blev 2010 landets första med EU:s skyddade ursprungsbeteckning? | 0) Västerbottensost / 1) Kalixlöjrom / 2) Spettekaka / 3) Falukorv
+matf-0119 [Skaldjursplatån] Hummerns två klor ser olika ut. Vad används den större till? | 0) Känna lukter / 1) Simma / 2) Krossa bytet / 3) Gräva sand
+matf-0120 [Skaldjursplatån] Vilket skaldjur kallas även kejsarhummer? | 0) Jätteräka / 1) Havskräfta / 2) Signalkräfta / 3) Krabba
+matf-0121 [Skaldjursplatån] Vad betyder edulis i blåmusslans latinska namn Mytilus edulis? | 0) Blå / 1) Ätlig / 2) Vanlig / 3) Hård
+matf-0122 [Skaldjursplatån] Varför trivs ostron i Sverige bara på västkusten? | 0) De äts upp av sälar / 1) De tål inte is / 2) De behöver tidvatten / 3) De kräver hög salthalt
+matf-0123 [Skaldjursplatån] Vilket oljebolag har pilgrimsmusslans skal som symbol? | 0) BP / 1) Texaco / 2) Shell / 3) Esso
+matf-0124 [Från havet] Vad beskriver de två franska orden i bouillabaisse? | 0) Hamn och marknad / 1) Fisk och skaldjur / 2) Koka upp och sänka värmen / 3) Röd och skummande
+matf-0125 [Från frysen] Vad har man gjort med fisken i fiskpinnar innan den steks? | 0) Torkat den / 1) Rökt den / 2) Gravat den / 3) Panerat den
+matf-0126 [Från havet] Vad betyder gefilte fisch, en klassisk judisk fiskrätt? | 0) Fylld fisk / 1) Fredagsfisk / 2) Friterad fisk / 3) Fattig fisk
+matf-0127 [På kalla bordet] Vad ligger köttet, fisken eller grönsakerna i när man serverar aladåb? | 0) Smördeg / 1) Grädde / 2) Gelé / 3) Olja
+matf-0128 [På kalla bordet] Vilket forntida folk upptäckte att vilda gäss som ätit upp sig hade särskilt god lever? | 0) Kelterna / 1) Egyptierna / 2) Perserna / 3) Vikingarna
+matf-0129 [På burk] Vem utlovade 15 000 franc till den som kunde få mat att hålla längre? | 0) Napoleon Bonaparte / 1) Drottning Victoria / 2) Fredrik den store / 3) Ludvig XVI
+matf-0130 [Håller länge] Vilken konserveringsmetod är troligen den äldsta? | 0) Djupfrysning / 1) Konservburk / 2) Pastörisering / 3) Torkning
+matf-0131 [Håller länge] Varför är det bra att frysa in mat snabbt? | 0) Maten blir saltare / 1) Bakterierna dör direkt / 2) Iskristallerna blir små / 3) Vitaminerna bildas då
+matf-0132 [Mjölkigt] Vad gjorde att den första kondenserade mjölken höll så länge? | 0) Den sockrades kraftigt / 1) Den saltades hårt / 2) Den frystes ner / 3) Den blandades med sprit
+matf-0133 [Mjölkigt] Vilken svensk kvinna gjorde på 1930-talet mjölkpulver möjligt att tillverka industriellt? | 0) Amalia Eriksson / 1) Laura Grubb / 2) Anna-Britt Agnsäter / 3) Ninni Kronberg
+matf-0134 [Mjölkigt] Vad kallas vispgrädde på finlandssvenska och äldre svenska? | 0) Snömos / 1) Molnfil / 2) Luftgrädde / 3) Vitskum
+matf-0135 [Mjölkigt] Vad är det man kokar ihop för att göra messmör? | 0) Vassla / 1) Filmjölk / 2) Grädde / 3) Kärnmjölk
+matf-0136 [Mjölkigt] Varför kan yoghurt vara lättare att tåla än mjölk för den som är känslig för laktos? | 0) Laktosen silas bort / 1) Den görs av sojamjölk / 2) Bakterierna äter upp en del av den / 3) Laktosen kokar bort
+matf-0137 [Glassigt] Vad består isglass mest av? | 0) Fryst kokosmjölk / 1) Fryst yoghurt / 2) Fryst grädde / 3) Fryst vatten med smak
+matf-0138 [Glassigt] Vad smaksattes den tidiga glassen i Persiska riket med, förutom frukt? | 0) Vitlök och lime / 1) Choklad och vanilj / 2) Rosenvatten och saffran / 3) Kaffe och kanel
+matf-0139 [På smörgåsen] Från vilket land kommer bostongurkan? | 0) Sverige / 1) Storbritannien / 2) Irland / 3) USA
+matf-0140 [Håller länge] Vad gör vitkål till surkål? | 0) Citronsaft / 1) Ättika / 2) Jäst / 3) Mjölksyrabakterier
+matf-0141 [Asiatiskt] Vad kan man se mer än hundra dokumenterade sorter av på ett museum i Seoul? | 0) Nudlar / 1) Kimchi / 2) Ris / 3) Sojasås
+matf-0142 [Håller länge] Till vilken sorts resor blev köttkonserven pemmikan klassisk proviant? | 0) Pilgrimsresor / 1) Ökenkaravaner / 2) Luftballongfärder / 3) Polarexpeditioner
+matf-0143 [Mat till sjöss] Varför bakades skeppsskorpor så hårda och torra? | 0) De skulle hålla länge / 1) Tänderna skulle stärkas / 2) De skulle väga mer / 3) Råttor avskydde dem
+matf-0144 [På burk] Vilken humorgrupp gjorde den sketch om köttkonserven Spam som gett namn åt skräppost? | 0) Marx Brothers / 1) Monty Python / 2) Bröderna Cartwright / 3) Hasse och Tage
+matf-0145 [På burk] Vilka två engelska ord uppgavs köttkonserven Spam från början vara en sammandragning av? | 0) Spiced ham / 1) Special jam / 2) Spoon and ham / 3) Spare lamb
+matf-0146 [I köket] Vad är fördelen med en tryckkokare? | 0) Man slipper vatten / 1) Maten blir krispig / 2) Ingen värme behövs / 3) Maten blir klar fortare
+matf-0147 [I köket] Vad behövde byggas ut innan elektriska kylskåp slog igenom på 1920- och 1930-talen? | 0) Elnätet / 1) Vattenledningarna / 2) Telefonnätet / 3) Järnvägen
+matf-0148 [I såsen] Varför ska majsstärkelse röras ut i kallt vatten och inte i varmt? | 0) Annars löses den aldrig upp / 1) Annars skummar den / 2) Annars blir den besk / 3) Annars blir det klumpar
+matf-0149 [Vårt dagliga bröd] Vilket verb är ordet bröd besläktat med? | 0) Bränna / 1) Breda / 2) Brygga / 3) Bryta
+matf-0150 [Vårt dagliga bröd] Varför behöver inte ett mörkt bröd vara fiberrikt? | 0) Det är alltid majsbröd / 1) Det kan vara färgat av sirap / 2) Det är bakat utan mjöl / 3) Det är bränt på ytan
+matf-0151 [Vårt dagliga bröd] Vilka djur skulle inte komma åt knäckebrödet när det hängde på stänger i taket? | 0) Hundar / 1) Höns / 2) Råttor / 3) Myror
+matf-0152 [På rostat bröd] Vad ska en konserv vara gjord av för att få kallas marmelad enligt skyddade regler? | 0) Äpplen / 1) Citrusfrukter / 2) Skogsbär / 3) Stenfrukter
+matf-0153 [På rostat bröd] Vad gör sockret i sylt, förutom att göra den söt? | 0) Dödar jästen direkt / 1) Gör att den håller längre / 2) Gör den röd / 3) Gör den syrlig
+matf-0154 [På rostat bröd] Vad lägger amerikaner klassiskt på smörgåsen tillsammans med jordnötssmör? | 0) Skinka / 1) Majonnäs / 2) Ost / 3) Sylt
+matf-0155 [På rostat bröd] Varför började Pietro Ferrero göra nötkräm, föregångaren till Nutella, på 1940-talet? | 0) Barn vägrade äta bröd / 1) Smör var förbjudet / 2) Choklad var ransonerat / 3) Han var allergisk mot kakao
+matf-0156 [Godispåsen] Varför heter chokladtryffel just tryffel? | 0) Den innehåller svamp / 1) Den luktas upp av grisar / 2) Den liknar svampen / 3) Den gjordes i orten Tryffel
+matf-0157 [Lördagsgodis] Hur mycket vin innehåller vingummi? | 0) Tio procent / 1) Några droppar / 2) Lika mycket som en likör / 3) Inget alls
+matf-0158 [Godispåsen] Vad var chicle, som Thomas Adams tuggummi gjordes av på 1870-talet? | 0) Torkad honung / 1) Mjölksaft från ett träd / 2) Kokta grisfötter / 3) Smält bivax
+matf-0159 [Lördagsgodis] Vad betydde gris i ordet polkagris? | 0) Smutsig / 1) Djuret gris / 2) Sötsak / 3) Rödrandig
+matf-0160 [Godispåsen] Vad betyder det arabiska ordet bakom godiset halva? | 0) Sesam / 1) Sötsak / 2) Hälften / 3) Fest
+matf-0161 [Lördagsgodis] I vilken form åt eller drack européerna choklad under de första århundradena? | 0) Som praliner / 1) Som glass / 2) Som dryck / 3) Som chokladkaka
+matf-0162 [Godispåsen] Vad är det iranska godiset lavashak, även kallat fruktläder? | 0) Rostade melonfrön / 1) Kanderad ingefära / 2) Torkad fruktpuré / 3) Dadlar i sirap
+matf-0163 [Lördagsgodis] Var såldes sötsaker som marsipan främst förr i tiden? | 0) I bokhandeln / 1) På apotek / 2) På skolor / 3) I kyrkor
+matf-0164 [Läskhyllan] I vilken italiensk stad lanserades Fanta med apelsinsmak 1955? | 0) Rom / 1) Venedig / 2) Milano / 3) Neapel
+matf-0165 [Läskhyllan] Vilken sjukdom skulle kininet i tonic ursprungligen skydda mot? | 0) Skörbjugg / 1) Pest / 2) Malaria / 3) Kolera
+matf-0166 [Läskhyllan] Vilken idrottsstjärna gav namn åt Ingo-läsken, som lanserades två år före Zingo? | 0) Sixten Jernberg / 1) Ingemar Johansson / 2) Gunder Hägg / 3) Ingemar Stenmark
+matf-0167 [I mixern] Vad innehåller en milkshake oftast, men en smoothie sällan? | 0) Glass / 1) Is / 2) Bär / 3) Frukt
+matf-0168 [I mixern] Vilket svenskt ord är den iskalla drycken slush troligen släkt med? | 0) Slask / 1) Slösa / 2) Slusk / 3) Slurk
+matf-0169 [Vid frukostbordet] Vad krävs i princip för att en dryck ska få kallas juice i Sverige? | 0) Att den saknar fruktkött / 1) Att den är ekologisk / 2) Att den är nypressad / 3) Att den är 100 % frukt
+matf-0170 [Vid frukostbordet] Vid mötet med vilken härskare upptäckte spanjorerna kakaodrycken 1519? | 0) Süleyman I / 1) Djingis khan / 2) Moctezuma II / 3) Atahualpa
+matf-0171 [Läskhyllan] Vad bestod de första läskedryckerna på 1600-talet av, förutom vatten och honung? | 0) Citronjuice / 1) Druvjuice / 2) Ingefära / 3) Myntablad
+matf-0172 [Läskhyllan] Vilket uppiggande ämne finns i nästan alla energidrycker? | 0) Kinin / 1) Koffein / 2) Melatonin / 3) Mentol
+matf-0173 [Drycker i världen] Vilket djurs mjölk jäses traditionellt till drycken kumys i Centralasien? | 0) Getens / 1) Hästens / 2) Fårets / 3) Kamelens
+matf-0174 [Drycker i världen] Vad är den mexikanska drycken atole gjord på? | 0) Rostat ris / 1) Kaktussaft / 2) Majsmjöl / 3) Havre
+matf-0175 [I baren] Vad betyder det engelska ordet cocktail ordagrant? | 0) Tuppstjärt / 1) Blandat glas / 2) Hanegäll / 3) Fågelbad
+matf-0176 [Skål!] Vad brukar glaskanten vara doppad i när man får en margarita? | 0) Riven kokos / 1) Salt / 2) Kakao / 3) Kanel
+matf-0177 [I baren] Drinken daiquiri sägs ha skapats när ett företag på Kuba fick gäster. Vilken sorts företag? | 0) Ett gruvbolag / 1) Ett rederi / 2) Ett tobaksbolag / 3) Ett järnvägsbolag
+matf-0178 [Skål!] Vilket ord är vodka en diminutivform av på ryska och polska? | 0) Eld / 1) Vinter / 2) Vatten / 3) Vete
+matf-0179 [I baren] Vad arbetade Franciscus Sylvius som, mannen som sägs ha uppfunnit ginen på 1600-talet? | 0) Munk / 1) Läkare / 2) Sjökapten / 3) Bagare
+matf-0180 [Skål!] Vilken kärna ger den mandelsmakande likören från Saronno sin smak? | 0) Plommonkärnor / 1) Pinjekärnor / 2) Hasselnötter / 3) Aprikoskärnor
+matf-0181 [I baren] I vilket hav ligger ön som gett namn åt den ofta klarblå citruslikören curaçao? | 0) Karibiska havet / 1) Söderhavet / 2) Indiska oceanen / 3) Medelhavet
+matf-0182 [Skål!] Hur upptäckte man att madeiravin blir godare och håller bättre av värme? | 0) I en bagarugn / 1) I en vulkan / 2) På långa sjöresor / 3) Vid en brand
+matf-0183 [I baren] Vilka två huvudingredienser är likören Baileys baserad på? | 0) Kokos och vodka / 1) Grädde och whiskey / 2) Mjölk och rom / 3) Ägg och konjak
+matf-0184 [Kaffebordet] Vad gjorde konditorn József Dobos med receptet på sin berömda tårta tills han gick i pension? | 0) Sålde det till kejsaren / 1) Höll det hemligt / 2) Glömde bort det / 3) Tryckte det på kartongen
+matf-0185 [Kaffebordet] Från vilket land kommer den femvåniga dobostårtan med chokladsmörkräm? | 0) Rumänien / 1) Tjeckien / 2) Ungern / 3) Österrike
+matf-0186 [Vid frukostbordet] När på dygnet serverades müsli från början? | 0) Vid elvakaffet / 1) På natten / 2) På kvällen / 3) Mitt på dagen
+matf-0187 [Vid frukostbordet] Vad blev bättre när Oscar Gyllenhammar införde ångpreparerade havregryn? | 0) Grynen blev billigare / 1) Koktiden blev kortare / 2) Gröten blev sötare / 3) Skalen kom med
+matf-0188 [Tomtens favorit] Varför åt vanligt folk sällan risgrynsgröt före 1800-talet? | 0) Mjölk saknades / 1) Riset var förbjudet / 2) Gröt var barnmat / 3) Riset var dyrt
+matf-0189 [I salladsskålen] Från vilket språk kommer ordet coleslaw? | 0) Nederländska / 1) Danska / 2) Irländska / 3) Polska
+matf-0190 [Framför filmen] Vad betyder pop i popcorn? | 0) Puffa upp / 1) Folklig / 2) Smälla / 3) Hoppa
+matf-0191 [Framför filmen] Vad är Pringles gjorda av, i stället för skivad potatis? | 0) En deg / 1) Majsgrynsgröt / 2) Potatisskal / 3) Risnudlar
+matf-0192 [Kaffebordet] Efter vad är det kransformade franska bakverket Paris-Brest uppkallat? | 0) Ett fredsavtal / 1) Ett cykellopp / 2) En tåglinje / 3) En roman
+matf-0193 [I bakskåpet] Vad kallas de små, gulaktiga och kärnfria russin som ofta kommer från Turkiet? | 0) Sviskon / 1) Sultanrussin / 2) Muskatrussin / 3) Korinter
+matf-0194 [I bakskåpet] Vilken vanlig åkomma äter många sviskon för att bota? | 0) Huvudvärk / 1) Hosta / 2) Förstoppning / 3) Halsbränna
+matf-0195 [I bakskåpet] Vad är skillnaden mellan vaniljsocker och vanillinsocker? | 0) Vanillinsocker är brunt / 1) Vaniljsocker är osötat / 2) Vanillinsocker saknar äkta vanilj / 3) Vaniljsocker är flytande
+matf-0196 [Pastahyllan] Vad var ”lasanum”, latinets ord som gett lasagnen dess namn? | 0) En ostbit / 1) En sorts vete / 2) En romersk kock / 3) Kärlet den lagades i
+matf-0197 [Pastahyllan] Vad ger gröna lasagneplattor deras färg? | 0) Broccoli / 1) Ärtor / 2) Basilika / 3) Spenat
+matf-0198 [I woken] Vad görs glasnudlar vanligen av? | 0) Stärkelse från mungbönor / 1) Finmalet ris / 2) Durumvete / 3) Ägg och vetemjöl
+matf-0199 [I misosoppan] Vad är wakame, som ofta flyter i misosoppa? | 0) En böna / 1) En alg / 2) En lök / 3) En svamp
+matf-0200 [Äggfrågor] Vad kallas den italienska släktingen till omelett och spansk tortilla? | 0) Crostata / 1) Polenta / 2) Focaccia / 3) Frittata
+matf-0201 [Äggfrågor] Hur kokar man ett pocherat ägg? | 0) Utan skal / 1) I kallt vatten / 2) I ånga / 3) Inlindat i folie
+matf-0202 [Olika regler] Vad betyder det hebreiska ordet kosher? | 0) Renad / 1) Välsmakande / 2) Helig / 3) Tillåten
+matf-0203 [Olika regler] Vad kallas mat som är tillåten enligt islam? | 0) Hadith / 1) Kosher / 2) Haram / 3) Halal
+matf-0204 [Skaldjursplatån] Vilken färg har en levande kräfta oftast, innan den blir röd i kokvattnet? | 0) Svart / 1) Vit / 2) Blå / 3) Gul
+matf-0205 [Till frukost] Vilket ämne tillsätts ofta i äppelmos för att det ska behålla färgen och hålla sig? | 0) Bikarbonat / 1) Citronsyra / 2) Salt / 3) Gelatin
+matf-0206 [Pulvret och glöden] Vilka tyckte att Felix första potatismospulver var nästan oätligt? | 0) Militärer / 1) Skolbarn / 2) Mannekänger / 3) Sjömän
+matf-0207 [Skogens skafferi] Vilken växt som bränns plockar många på våren för att koka grön soppa på? | 0) Maskros / 1) Kirskål / 2) Tistel / 3) Brännässla
+matf-0208 [På smörgåsen] Vad fanns från början på en smörgås? | 0) Bara ost / 1) Ost och skinka / 2) Bara smör / 3) Sirap
+matf-0209 [Vego] Vad äter många vegetarianer men inte veganer? | 0) Ägg och mjölk / 1) Svamp och tofu / 2) Nötter och frön / 3) Bönor och linser
+matf-0210 [Kyla och tid] Vilket sorts datum står på färsk fisk och köttfärs i stället för bäst före? | 0) Sista förbrukningsdag / 1) Slaktdag / 2) Första säljdag / 3) Tillverkningsår
+matf-0211 [Kyla och tid] Vad händer lätt med bröd som förvaras i kylskåp? | 0) Det jäser vidare / 1) Det blir surt / 2) Det blir torrt / 3) Det möglar fortare
+matf-0212 [I köket] Vad gör man med ett durkslag? | 0) Kavlar deg / 1) Häller av pastavattnet / 2) River ost / 3) Vispar grädde
+matf-0213 [I köket] I vilket land uppfanns den första elektriska brödrosten, Eclipse, 1893? | 0) Tyskland / 1) USA / 2) Storbritannien / 3) Frankrike
+matf-0214 [I köket] Varför är det en dålig idé att skära på glas? | 0) Knivarna blir slöa / 1) Glaset suger lukt / 2) Maten blir besk / 3) Glas går inte att diska
+matf-0215 [Vid bordet] Vad kallade romarna den del av middagen då man åt nötter, frukt och sötsaker? | 0) Gudarnas gåva / 1) Sista slaget / 2) Söta timmen / 3) Andra bordet
+matf-0216 [På ostbrickan] Vad är det vita skalet på ostar som brie och camembert? | 0) Mögel / 1) Mjöl / 2) Vax / 3) Salt
+matf-0217 [På ostbrickan] I vilket land måste osten vara tillverkad för att få kallas feta inom EU? | 0) Grekland / 1) Bulgarien / 2) Turkiet / 3) Cypern
+matf-0218 [På ostbrickan] Vad kallas keso i Finland, även på finlandssvenska? | 0) Grynost / 1) Skumost / 2) Kvark / 3) Mjukost
+matf-0219 [På ostbrickan] Vad gör man med mjölken i det första steget när man tillverkar ost? | 0) Vispar den till skum / 1) Får den att stelna / 2) Kokar den torr / 3) Fryser den
+matf-0220 [Nötiga frågor] I vilken amerikansk delstat odlas den allra största delen av världens mandlar? | 0) Florida / 1) Texas / 2) Hawaii / 3) Kalifornien
+matf-0221 [I såsen] Vad använder man ofta potatismjöl till i matlagningen? | 0) Göra krämer tjocka / 1) Göra sås besk / 2) Göra kött mört / 3) Göra bröd sött
+matf-0222 [Från bikupan] Vad gör bina för att försluta honungen när den är klar? | 0) Gräver ner den / 1) Täcker den med mossa / 2) Sätter på ett vaxlock / 3) Rullar den till bollar
+matf-0223 [Korvskolan] Vad görs senap av? | 0) Torkade blad / 1) Mosad frukt / 2) Riven rot / 3) Krossade frön
+matf-0224 [Hos slaktaren] Var på grisen sitter skinkan? | 0) Halsen / 1) Bakdelen / 2) Buken / 3) Ryggen
+matf-0225 [I köttdisken] Vad består vanlig blandfärs av? | 0) Nöt och fläsk / 1) Kyckling och fläsk / 2) Lamm och nöt / 3) Kalv och lamm
+matf-0226 [Hos slaktaren] Hur gammalt får djuret högst vara för att köttet ska kallas lamm? | 0) Tre år / 1) En månad / 2) Ett år / 3) Fem år
+matf-0227 [Där pepparn växer] Vilket uttryck om dyra varor kommer av att en krydda förr var så värdefull? | 0) Sockrade löften / 1) Saltade räkningar / 2) Pepprade priser / 3) Kryddade affärer
+matf-0228 [Där pepparn växer] På vilken fransk ö i Indiska oceanen anses den finaste rosépepparn växa? | 0) Korsika / 1) Tahiti / 2) Martinique / 3) Réunion
+matf-0229 [Örtagården] Vad betyder den grekiska förleden petros i persiljans namn, precis som i mansnamnet Peter? | 0) Trädgård / 1) Sten / 2) Grön / 3) Blad
+matf-0230 [På gatuköket] Vad ligger i en fiskburgare i stället för köttfärsbiff? | 0) Rökt lax / 1) Panerad fisk / 2) Tonfiskröra / 3) Räksallad
+matf-0231 [På rostat bröd] Varför rostade romarna bröd? | 0) För att döda råttgift / 1) För att offra till gudarna / 2) För att det skulle bli sött / 3) För att det skulle hålla längre
+matf-0232 [Potatisfrågor] Vad är speciellt med potatisen när man gör bakad potatis? | 0) Den är friterad / 1) Skalet är kvar / 2) Den är urholkad / 3) Den är riven
+matf-0233 [I plättlaggen] Vad menar man om något är lätt som en plätt? | 0) Det är väldigt gott / 1) Det väger nästan inget / 2) Det går fort över / 3) Det är mycket enkelt
+matf-0234 [Sött från början] Vad är melass? | 0) Honung som har jäst / 1) En restprodukt när man gör socker / 2) Saften från lönnträd / 3) Ett konstgjort sötningsmedel
+matf-0235 [Oljebyte] Vad menas med att olivolja är kallpressad? | 0) Den har frysts först / 1) Bara tryck har använts / 2) Den pressas under vatten / 3) Oliverna är vintriga
+matf-0236 [Doft av jul] Vad innehåller dagens pepparkakor sällan, trots namnet? | 0) Kryddnejlika / 1) Ingefära / 2) Peppar / 3) Kanel
+matf-0237 [Med senap till] Vilket gift sägs Erik XIV ha fått i sig med ärtsoppa 1577? | 0) Cyanid / 1) Arsenik / 2) Kvicksilver / 3) Stryknin
+matf-0238 [Godispåsen] Vad saknas i den röda ”lakrits” som på engelska heter red liquorice? | 0) Lakritsrot / 1) Socker / 2) Färgämne / 3) Smak
+matf-0239 [Lördagsgodis] Vad är grunden i en hård karamell? | 0) Kokt mjölk / 1) Stelnat fett / 2) Smält socker / 3) Torkad frukt
+matf-0240 [På lågstadiet] Från vilket djur kommer blodet i vanlig blodpudding? | 0) Får / 1) Älg / 2) Gris / 3) Ko
+matf-0241 [Skeda på] Vad gör man med en soppa när man reder den? | 0) Kyler den / 1) Gör den tjockare / 2) Smakar av den / 3) Silar den
+matf-0242 [I köket] Vad är vanlig stekfolie för matlagning gjord av? | 0) Aluminium / 1) Tenn / 2) Zink / 3) Silver
+matf-0243 [Korv med bröd] Den polska korven kabanoss har namn efter ett turkiskt ord för ett djur. Vilket djur? | 0) Galt / 1) Häst / 2) Kalv / 3) Get
+matf-0244 [Melondags] Varför heter honungsmelonen just så? | 0) Den odlas av biodlare / 1) Bin bygger bo i den / 2) Saften är klibbig som honung / 3) Smaken påminner om honung
+matf-0245 [Konserverat] Vad ger corned beef dess rosa färg? | 0) Rödbetssaft / 1) Rödvin / 2) Ett nitritsalt / 3) Paprikapulver
+matf-0246 [I skafferiet] Vilket ämne innehåller sädesslaget hirs fyra gånger så mycket av som råris? | 0) Fett / 1) Järn / 2) Jod / 3) Socker
+matf-0247 [I plättlaggen] Vilket köksredskap gav de antika grekiska pannkakorna teganites deras namn? | 0) Vispen / 1) Stekpannan / 2) Sleven / 3) Gaffeln
+matf-0248 [På såshyllan] Från vilken del av Indien sägs receptet på worcestershiresås ha kommit till England? | 0) Bengalen / 1) Kerala / 2) Punjab / 3) Goa
+matf-0249 [Örtagården] Varför ska man lägga i gräslöken sist i en varm rätt? | 0) Den färgar maten blå / 1) Smaken försvinner av värme / 2) Den blir giftig av värme / 3) Den gör maten tjock
+matf-0250 [Vego] I vilket land startade kampanjen Köttfri måndag 2003? | 0) Sverige / 1) USA / 2) Tyskland / 3) Indien

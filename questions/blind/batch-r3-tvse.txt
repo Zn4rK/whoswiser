@@ -1,0 +1,250 @@
+tvse-0001 [Smutsiga pengar] Vilket yrke har Marty Byrde när Netflix-serien Ozark börjar? | 0) Advokat / 1) Mäklare / 2) Revisor / 3) Polis
+tvse-0002 [Tillbaka i tiden] Vad är det som skickar Claire tillbaka till 1743 i tv-serien Outlander? | 0) En trollspegel / 1) En gammal klocka / 2) En stencirkel / 3) En dörr i ett slott
+tvse-0003 [Hårda gäng] Vilket slags klubb står i centrum i den amerikanska serien Sons of Anarchy? | 0) En boxningsklubb / 1) En motorcykelklubb / 2) En pokerklubb / 3) En skytteklubb
+tvse-0004 [Poliser på tv] Vad är utmärkande för poliserna i Vic Mackeys specialstyrka i The Shield? | 0) De är pensionerade / 1) De är korrupta / 2) De är civilklädda tonåringar / 3) De är före detta advokater
+tvse-0005 [Vilda västern] Vad letade man efter i det verkliga samhälle där westernserien Deadwood utspelar sig? | 0) Olja / 1) Guld / 2) Silver / 3) Diamanter
+tvse-0006 [Maffia på tv] I vilken stad på USA:s östkust utspelar sig maffiaserien Boardwalk Empire? | 0) Atlantic City / 1) Boston / 2) Baltimore / 3) Miami
+tvse-0007 [När i Rom] Vilken fältherre återvänder från Gallien i början av HBO-serien Rome? | 0) Marcus Antonius / 1) Hannibal / 2) Julius Caesar / 3) Augustus
+tvse-0008 [Bakom murarna] Vad är Oz smeknamnet på i HBO-serien Oz från 1997? | 0) Ett sjukhus / 1) En nattklubb / 2) Ett militärläger / 3) Ett fängelse
+tvse-0009 [Drömmar i Hollywood] Vilken skådespelares unga år är HBO-serien Entourage löst baserad på? | 0) Leonardo DiCaprio / 1) Mark Wahlberg / 2) Matt Damon / 3) Ben Affleck
+tvse-0010 [Komiker spelar sig själv] Vem är huvudpersonen i komediserien Simma lugnt, Larry! (Curb Your Enthusiasm)? | 0) Larry King / 1) Larry David / 2) Larry Hagman / 3) Jerry Seinfeld
+tvse-0011 [Makt och humor] Vilket ämbete har Selina Meyer när komediserien Veep börjar? | 0) USA:s vicepresident / 1) USA:s försvarsminister / 2) USA:s FN-ambassadör / 3) New Yorks borgmästare
+tvse-0012 [Nystartat företag] Vad heter it-företaget som vännerna startar i komediserien Silicon Valley? | 0) Hooli / 1) Big Bad Wolf / 2) Pied Piper / 3) Blue Beard
+tvse-0013 [Skaparen i huvudrollen] Vem skapade HBO-serien Girls och spelade själv huvudpersonen Hannah? | 0) Lena Dunham / 1) Tina Fey / 2) Greta Gerwig / 3) Amy Schumer
+tvse-0014 [Yrkesbyte] Vad lockas lönnmördaren Barry av i HBO-serien med samma namn? | 0) Matlagning / 1) Stand up-komik / 2) Bildkonst / 3) Skådespeleri
+tvse-0015 [Rampljus] Vad arbetar den legendariska Deborah Vance som i serien Hacks? | 0) Operasångerska / 1) Komiker / 2) Modeskapare / 3) Tv-kock
+tvse-0016 [Het gryta] Vad är Carmy, huvudpersonen i tv-serien The Bear, av yrket? | 0) Djurskötare / 1) Kock / 2) Boxare / 3) Brandman
+tvse-0017 [Rap och drömmar] Vilken artist och skådespelare skapade tv-serien Atlanta? | 0) Will Smith / 1) Jamie Foxx / 2) Kanye West / 3) Donald Glover
+tvse-0018 [Ung i Oklahoma] Vilka står i centrum i den amerikanska komediserien Reservation Dogs? | 0) Herrelösa hundar / 1) Unga urinvånare / 2) Hotellpersonal / 3) Unga soldater
+tvse-0019 [På jobbet] Vad har huvudpersonerna i komediserien Abbott Elementary för yrke? | 0) Brandmän / 1) Sjuksköterskor / 2) Lärare / 3) Bibliotekarier
+tvse-0020 [Ny i lägenheten] Vem spelar den glada läraren Jess i komediserien New Girl? | 0) Emily Deschanel / 1) Katy Perry / 2) Zooey Deschanel / 3) Anna Kendrick
+tvse-0021 [Tillbaka i skolbänken] Vad har Jeff Winger ljugit om, så att han tvingas börja på college i komediserien Community? | 0) Sin examen / 1) Sin ålder / 2) Sitt namn / 3) Sin bostadsort
+tvse-0022 [Verkliga förebilder] Vilket yrke gjorde Eddie Huang känd, mannen vars uppväxt inspirerade komediserien Fresh Off the Boat? | 0) Tv-kock / 1) Basketspelare / 2) Trollkarl / 3) Nyhetsankare
+tvse-0023 [Före kemilektionerna] Vilken komediserie spelade Bryan Cranston pappan Hal i, före Breaking Bad? | 0) Tummen mitt i handen / 1) Huset fullt / 2) Malcolm – Ett geni i familjen / 3) Alla älskar Raymond
+tvse-0024 [Gör om, gör rätt] Vad börjar småtjuven Earl tro på i My Name Is Earl, vilket får honom att gottgöra gamla synder? | 0) Astrologi / 1) Reinkarnation / 2) Numerologi / 3) Karma
+tvse-0025 [Bakom kulisserna] Vems problem försöker Michael J. Fox rollfigur ständigt lösa i komediserien Spin City? | 0) Presidentens / 1) Borgmästarens / 2) Polischefens / 3) Biskopens
+tvse-0026 [Oväntat jobb] Vad försöker Fran Fine sälja när hon ringer på hos familjen Sheffield i The Nanny? | 0) Dammsugare / 1) Smink / 2) Biblar / 3) Kakor
+tvse-0027 [Kvinnor på jobbet] Vad arbetar titelfiguren i komediserien Murphy Brown som? | 0) Advokat / 1) Journalist / 2) Flygkapten / 3) Domare
+tvse-0028 [Tv-familjer] Vad heter familjen i den amerikanska komediserien Roseanne i efternamn? | 0) Conner / 1) Bundy / 2) Taylor / 3) Tanner
+tvse-0029 [Olika som natt och dag] Vad hade den konservative Alex föräldrar varit i sin ungdom i komediserien Fem i familjen (Family Ties)? | 0) Hippier / 1) Soldater / 2) Rockstjärnor / 3) Präster
+tvse-0030 [Trångbott] Vem delar Doug och Carrie sitt hem med i Kungen av Queens? | 0) Dougs mamma / 1) Carries pappa / 2) Carries exman / 3) Dougs chef
+tvse-0031 [Smart pojke] I vilken delstat växer Sheldon Cooper upp i Young Sheldon? | 0) Kalifornien / 1) Ohio / 2) Florida / 3) Texas
+tvse-0032 [Ring supporten] Vilket råd löser de flesta problemen i den brittiska komediserien IT-supporten (The IT Crowd)? | 0) Att stänga av och slå på datorn / 1) Att köpa en ny dator / 2) Att byta lösenord / 3) Att läsa bruksanvisningen
+tvse-0033 [Tonårsliv] Vad var ovanligt med den brittiska ungdomsserien Skins? | 0) Rollistan byttes ut efter två säsonger / 1) Avsnitten spelades in utan manus / 2) Alla avsnitt saknade dialog / 3) Tittarna röstade fram handlingen
+tvse-0034 [Oväntade krafter] Vad ger ungdomarna övernaturliga krafter i den brittiska serien Misfits? | 0) Ett spindelbett / 1) Ett blixtnedslag / 2) En meteorit / 3) En trolldryck
+tvse-0035 [Gästspel] Vad har Orlando Bloom, Kate Winslet och David Bowie gemensamt i komediserien Extras? | 0) De spelar syskon / 1) De spelar utomjordingar / 2) De spelar sig själva / 3) De har bara röstroller
+tvse-0036 [Sorg och svart humor] Vilken brittisk komiker skapade Netflix-serien After Life och spelar änklingen Tony? | 0) Ricky Gervais / 1) Steve Coogan / 2) Rowan Atkinson / 3) Stephen Fry
+tvse-0037 [Pappa på jobbet] Vilket yrke har familjefadern Ben Harper i den brittiska komediserien Jämna plågor (My Family)? | 0) Tandläkare / 1) Lärare / 2) Bankman / 3) Veterinär
+tvse-0038 [Usel service] Vad är den vresige handlaren Bernard helt ointresserad av att sälja i Black Books? | 0) Blommor / 1) Skivor / 2) Skor / 3) Böcker
+tvse-0039 [I butiken] I komediserien Are You Being Served? delar herrkläder våning med en annan avdelning. Vilken? | 0) Damunderkläder / 1) Leksaker / 2) Möbler / 3) Sybehör
+tvse-0040 [Mord i London] Vilken ökänd mördares brott härmas i första säsongen av den brittiska serien Whitechapel? | 0) Jack Uppskäraren / 1) Sweeney Todd / 2) Dr. Crippen / 3) Bostonstryparen
+tvse-0041 [Experterna] Vilket slags experter löser brott i den brittiska serien Tyst vittne (Silent Witness)? | 0) Skriftexperter / 1) Språkforskare / 2) Rättsläkare / 3) Hundförare
+tvse-0042 [Öar och brott] Vilken författares böcker ligger bakom deckarserien Shetland? | 0) Val McDermid / 1) Ian Rankin / 2) P.D. James / 3) Ann Cleeves
+tvse-0043 [Mörk jakt] I vilken stad jagar Gillian Andersons polis en mördare i serien The Fall? | 0) Belfast / 1) Dublin / 2) Glasgow / 3) Cardiff
+tvse-0044 [Spioner på hotell] Vilken spionförfattare skrev boken som miniserien The Night Manager bygger på? | 0) Ian Fleming / 1) Graham Greene / 2) John le Carré / 3) Frederick Forsyth
+tvse-0045 [Hemliga agenter] Vilken brittisk organisation arbetar agenterna i tv-serien Spooks för? | 0) MI5 / 1) Scotland Yard / 2) MI6 / 3) Interpol
+tvse-0046 [Polis i fel tid] Vilket årtionde hamnar polisen Sam Tyler i efter en bilolycka i brittiska Life on Mars? | 0) 1950-talet / 1) 1960-talet / 2) 1980-talet / 3) 1970-talet
+tvse-0047 [Doktorn är inne] Varför kan läkaren i den brittiska serien Doc Martin inte längre arbeta som kirurg? | 0) Han darrar på händerna / 1) Han tål inte att se blod / 2) Han har blivit blind / 3) Han har förlorat sin legitimation
+tvse-0048 [Barn i farten] I vilken stad utspelar sig den brittiska serien Barnmorskan i East End (Call the Midwife)? | 0) Birmingham / 1) London / 2) Liverpool / 3) Manchester
+tvse-0049 [Shopping i historien] Från vilket land kom varuhusgrundaren som skildras i den brittiska serien Mr Selfridge? | 0) Kanada / 1) Irland / 2) Australien / 3) USA
+tvse-0050 [Kungligt på tv] Vilken fransk kungs hov skildras i dramaserien Versailles från 2015? | 0) Ludvig XVI / 1) Henrik IV / 2) Karl X / 3) Ludvig XIV
+tvse-0051 [Tronstrider] Vilket krig utgör bakgrunden till dramaserien The White Queen? | 0) Hundraårskriget / 1) Rosornas krig / 2) Trettioåriga kriget / 3) Engelska inbördeskriget
+tvse-0052 [Sand och svärd] Vad leder huvudpersonen i tv-serien Spartacus från 2010? | 0) Ett korståg / 1) En romersk legion / 2) En piratflotta / 3) Ett slavuppror
+tvse-0053 [Pirater på tv] Från vilken roman har piratserien Black Sails lånat Kapten Flint och John Silver? | 0) Skattkammarön / 1) Moby Dick / 2) Robinson Crusoe / 3) Kapten Blod
+tvse-0054 [Mellan två folk] Hos vilka växer den engelske adelssonen Uhtred upp i The Last Kingdom? | 0) Danska vikingar / 1) Skotska klaner / 2) Franska munkar / 3) Romerska soldater
+tvse-0055 [Mot väster] Vad byggs i westernserien Hell on Wheels, som utspelar sig 1865? | 0) En järnväg / 1) En damm / 2) En kanal / 3) En bro
+tvse-0056 [På hästryggen] Vad driver Gus och Woodrow mot Montana i westernserien Den långa färden (Lonesome Dove)? | 0) Vildhästar / 1) En fårflock / 2) En vagnskaravan med guld / 3) En boskapshjord
+tvse-0057 [Doktorn kommer] Vad blir stadens råd förvånat över när doktor Quinn kommer till Colorado Springs? | 0) Att hon är kvinna / 1) Att hon är barn / 2) Att hon är engelska / 3) Att hon är veterinär
+tvse-0058 [Livet på farmen] I vilket land utspelar sig tv-serien McLeods döttrar? | 0) Skottland / 1) Sydafrika / 2) Australien / 3) Kanada
+tvse-0059 [Hembesök] Hur tar sig läkarna ofta till sina patienter i den australiska serien Doktorn kan komma? | 0) Med kamel / 1) Med jeep / 2) Med båt / 3) Med flygplan
+tvse-0060 [Farligt vatten] Vad händer med de tre tjejerna i H2O: Just Add Water när de rör vid vatten? | 0) De blir sjöjungfrur / 1) De blir osynliga / 2) De fryser till is / 3) De kan andas eld
+tvse-0061 [Omöjlig kärlek] Vilket yrke har mannen som Meggie älskar i miniserien Törnfåglarna från 1983? | 0) Boxare / 1) Fårfarmare / 2) Katolsk präst / 3) Sjökapten
+tvse-0062 [Syskon på egen hand] Hur många syskon måste klara sig utan föräldrar i serien Ensamma hemma (Party of Five)? | 0) Tre / 1) Fyra / 2) Sju / 3) Fem
+tvse-0063 [Bröder och rivaler] I vilken sport är halvbröderna Lucas och Nathan talanger i One Tree Hill? | 0) Basket / 1) Baseboll / 2) Amerikansk fotboll / 3) Ishockey
+tvse-0064 [Musik i skolan] Vad är New Directions i tv-serien Glee? | 0) Ett basketlag / 1) En skoltidning / 2) En teaterförening / 3) En kör
+tvse-0065 [Från serietidning till tv] Vilken serietidnings figurer bygger ungdomsserien Riverdale på? | 0) Archie / 1) Spirou / 2) Tintin / 3) Knasen
+tvse-0066 [Hår överallt] Vad blir huvudpersonen Scott i tv-serien Teen Wolf? | 0) Vampyr / 1) Varulv / 2) Zombie / 3) Demonjägare
+tvse-0067 [Bitande kärlek] Vad heter vampyrbröderna som Elena dras till i The Vampire Diaries? | 0) Angel och Spike / 1) Edward och Jasper / 2) Stefan och Damon / 3) Bill och Eric
+tvse-0068 [Unga detektiver] Hur finansierade fansen långfilmen om Veronica Mars? | 0) Via Kickstarter / 1) Genom ett lotteri / 2) Med försålda autografer / 3) Med en konsertturné
+tvse-0069 [Dubbelliv] Vilken svensk skådespelare spelar spionen Irina Derevko i den amerikanska serien Alias? | 0) Lena Olin / 1) Pernilla August / 2) Izabella Scorupco / 3) Malin Åkerman
+tvse-0070 [Vanligt folk?] Vad upptäcker helt vanliga människor att de har i tv-serien Heroes från 2006? | 0) Dubbelgångare / 1) Kungligt blod / 2) Samma mamma / 3) Superkrafter
+tvse-0071 [Fansens makt] Vad skickade fansen till CBS i protest när serien Jericho lades ner 2007? | 0) Blommor / 1) Glasspinnar / 2) Jordnötter / 3) Skyddshjälmar
+tvse-0072 [En glimt av framtiden] Vad händer med hela jordens befolkning samtidigt i serien Flashforward? | 0) Den blir blind / 1) Den slutar åldras / 2) Den tappar talet / 3) Den svimmar
+tvse-0073 [Brott och siffror] Med hjälp av vad löser Charlie Eppes brott i den amerikanska serien Numb3rs? | 0) Matematik / 1) Kemi / 2) Hypnos / 3) Spårhundar
+tvse-0074 [Avslöjad] Vad är Cal Lightman expert på att avslöja i tv-serien Lie to Me? | 0) Lögner / 1) Falska tavlor / 2) Spökerier / 3) Dopning
+tvse-0075 [Omaka par] Vad har FBI:s medhjälpare Neal Caffrey försörjt sig som i tv-serien White Collar? | 0) Domare / 1) Kirurg / 2) Trollkarl / 3) Bedragare
+tvse-0076 [Falskt spel] Vad låtsas Shawn Spencer vara i kriminalkomedin Psych? | 0) Präst / 1) Synsk / 2) Blind / 3) Läkare
+tvse-0077 [Bengott] Vad undersöker Temperance Brennan för att lösa brott i tv-serien Bones? | 0) Skelett / 1) Blodstänk / 2) Handstilar / 3) Fingeravtryck
+tvse-0078 [Kalla spår] Vad utmärker morden som utreds i tv-serien Cold Case? | 0) De är gamla och olösta / 1) De sker vintertid / 2) De begås av poliser / 3) De sker till sjöss
+tvse-0079 [Två halvor] Vilka tar över efter poliserna i andra halvan av varje avsnitt av I lagens namn (Law & Order)? | 0) Journalisterna / 1) Åklagarna / 2) Läkarna / 3) Privatdetektiverna
+tvse-0080 [Bilar på tv] Vilken färg har poliserna Starskys och Hutchs berömda Ford Torino? | 0) Röd / 1) Blå / 2) Svart / 3) Gul
+tvse-0081 [Rundspark] Vilken kampsportare spelade huvudrollen i tv-serien Walker, Texas Ranger? | 0) Steven Seagal / 1) Jean-Claude Van Damme / 2) Dolph Lundgren / 3) Chuck Norris
+tvse-0082 [Patrull på stranden] Hur tar sig poliserna fram i 1990-talsserien Pacific Blue? | 0) På cykel / 1) Till häst / 2) På rullskridskor / 3) På vattenskoter
+tvse-0083 [Advokat med aptit] Vilken mat älskar försvarsadvokaten Matlock i tv-serien med samma namn? | 0) Pizza / 1) Äppelpaj / 2) Ostron / 3) Varmkorv
+tvse-0084 [Från rymden till rätten] Vilken Star Trek-skådespelare spelar advokaten Denny Crane i Boston Legal? | 0) Leonard Nimoy / 1) Patrick Stewart / 2) George Takei / 3) William Shatner
+tvse-0085 [Vassa jurister] Vem spelar toppadvokaten Patty Hewes i tv-serien Damages? | 0) Glenn Close / 1) Meryl Streep / 2) Sigourney Weaver / 3) Jessica Lange
+tvse-0086 [Deckare i ny tappning] Vem spelar doktor Watson i den amerikanska serien Elementary? | 0) Sandra Oh / 1) Lucy Liu / 2) Halle Berry / 3) Natalie Dormer
+tvse-0087 [Blått blod] Inom vad arbetar familjen Reagan i tv-serien Blue Bloods? | 0) Sjukvården / 1) Rättsväsendet / 2) Filmbranschen / 3) Oljebranschen
+tvse-0088 [Larmet går] Vilken yrkesgrupp följer man i tv-serien Chicago Fire? | 0) Kockar / 1) Basketspelare / 2) Brandmän / 3) Meteorologer
+tvse-0089 [Tidiga genombrott] Vilken Oscarsvinnare slog igenom i 1980-talets sjukhusserie St. Elsewhere? | 0) Morgan Freeman / 1) Denzel Washington / 2) Tom Hanks / 3) Forest Whitaker
+tvse-0090 [Snitt och lyft] Vad arbetar vännerna Sean och Christian som i tv-serien Nip/Tuck? | 0) Plastikkirurger / 1) Skräddare / 2) Frisörer / 3) Tandläkare
+tvse-0091 [På operation] Vad är huvudpersonen Shaun Murphy i The Good Doctor av yrket? | 0) Psykolog / 1) Kirurg / 2) Tandläkare / 3) Barnmorska
+tvse-0092 [Samma stad, nytt jobb] Vilken sjukhusserie är brandmansserien Station 19 en spinoff från? | 0) Cityakuten / 1) Grey's Anatomy / 2) House / 3) Chicago Hope
+tvse-0093 [Ring vid nödfall] Var arbetar Maddie Buckley i den amerikanska serien 9-1-1? | 0) På en tv-kanal / 1) På larmcentralen / 2) På en flygplats / 3) I en domstol
+tvse-0094 [Hjältar i vardagen] Vilka intervjuades på riktigt i ett specialavsnitt av New York-serien Tredje skiftet? | 0) Räddningspersonal från 11 september / 1) Månfarare från Apollo-programmet / 2) Veteraner från Vietnamkriget / 3) Överlevande från orkanen Katrina
+tvse-0095 [Nattskift] Var arbetar Tru Davies när döda ber henne om hjälp i tv-serien Tru Calling? | 0) På ett bårhus / 1) I en kyrka / 2) På ett museum / 3) I en blomsteraffär
+tvse-0096 [Sanna drömmar] Vem arbetar Allison DuBois åt i kraft av sina synska förmågor i tv-serien Medium? | 0) Presidenten / 1) Distriktsåklagaren / 2) En tidning / 3) En cirkus
+tvse-0097 [Andra sidan] Vilka kan Melinda Gordon tala med i tv-serien Ghost Whisperer? | 0) Djur / 1) Utomjordingar / 2) Träd / 3) Spöken
+tvse-0098 [Livet efter detta] Vilket jobb får 18-åriga George i tv-serien Mitt liv som död (Dead Like Me)? | 0) Dödgrävare / 1) Skyddsängel / 2) Begravningsentreprenör / 3) Lieman
+tvse-0099 [Magisk beröring] Vad kan pajbagaren Ned göra med en beröring i tv-serien Pushing Daisies? | 0) Läsa tankar / 1) Förvandla saker till guld / 2) Göra folk osynliga / 3) Väcka döda till liv
+tvse-0100 [Dålig affär] Vem har Sams föräldrar sålt hans själ till i tv-serien Reaper? | 0) En trollkarl / 1) En vampyr / 2) Djävulen / 3) Havets kung
+tvse-0101 [Tre i en lägenhet] Vilka tre delar bostad i den brittiska serien Being Human? | 0) Spöke, vampyr och varulv / 1) Häxa, zombie och ängel / 2) Robot, klon och android / 3) Mumie, demon och troll
+tvse-0102 [Skräck i ny förpackning] Vad är speciellt med säsongerna av American Horror Story? | 0) De sänds bara på halloween / 1) De är helt stumma / 2) De utspelar sig baklänges / 3) De är fristående berättelser
+tvse-0103 [Skräck med anor] Vad var de penny dreadfuls som gett skräckserien Penny Dreadful dess namn? | 0) Falska mynt / 1) Nöjesfält / 2) Hemliga sällskap / 3) Följetongsberättelser
+tvse-0104 [Djärv kock] Vilken författares romanfigurer bygger tv-serien Hannibal på? | 0) Stephen King / 1) Dan Brown / 2) Thomas Harris / 3) John Grisham
+tvse-0105 [Stor familj] Hur många fruar har Bill Henrickson i HBO-serien Big Love? | 0) Två / 1) Fyra / 2) Tre / 3) Sju
+tvse-0106 [Oväntad inkomst] Vad säljer hemmafrun Nancy Botwin för att klara ekonomin i tv-serien Weeds? | 0) Hembränt / 1) Förfalskade väskor / 2) Marijuana / 3) Stulna bilar
+tvse-0107 [Spårlöst borta] Hur stor del av jordens befolkning försvinner plötsligt i HBO-serien The Leftovers? | 0) Tio procent / 1) En tredjedel / 2) Hälften / 3) Två procent
+tvse-0108 [Vilse i rymden] Vad heter familjen som kraschlandar på en främmande planet i Lost in Space? | 0) Jetson / 1) Robinson / 2) Skywalker / 3) Tracy
+tvse-0109 [Människans sista hopp] Vad kallas mänsklighetens fiender i rymdserien Battlestar Galactica? | 0) Cyloner / 1) Daleker / 2) Replikanter / 3) Klingoner
+tvse-0110 [Långt hemifrån] Genom vad slungas astronauten John Crichton till en främmande del av universum i Farscape? | 0) Ett svart hål / 1) En stjärnport / 2) En tidsmaskin / 3) Ett maskhål
+tvse-0111 [Älskad av fansen] Vad ledde fansens kampanj till efter att rymdserien Firefly hade lagts ner? | 0) En långfilm / 1) Ett datorspel / 2) En nöjespark / 3) En musikal
+tvse-0112 [Under ytan] Vad är seaQuest i science fiction-serien från 1990-talet? | 0) En ubåt / 1) Ett rymdskepp / 2) En isbrytare / 3) En oljeplattform
+tvse-0113 [Svensk i framtiden] Vilken svensk skådespelare spelade huvudrollen i första säsongen av Altered Carbon? | 0) Joel Kinnaman / 1) Bill Skarsgård / 2) Alexander Skarsgård / 3) Michael Nyqvist
+tvse-0114 [Långt, långt borta] Vilken Star Wars-film är tv-serien Andor en förhistoria till? | 0) The Last Jedi / 1) Rogue One / 2) The Force Awakens / 3) Solo
+tvse-0115 [Tillbaka i rollen] Vilken skådespelare återkom som jediriddaren i tv-serien Obi-Wan Kenobi från 2022? | 0) Ewan McGregor / 1) Liam Neeson / 2) Samuel L. Jackson / 3) Mark Hamill
+tvse-0116 [Två i en kropp] Var arbetar den försynte Steven Grant i Marvel-serien Moon Knight? | 0) I en presentbutik / 1) I en skola / 2) På ett apotek / 3) På ett bageri
+tvse-0117 [Superkrafter i smyg] Vad försörjer sig superhjälten Jessica Jones som i Marvel-serien med samma namn? | 0) Privatdetektiv / 1) Boxare / 2) Taxichaufför / 3) Reporter
+tvse-0118 [Hjälte med pilbåge] Vad har miljardären Oliver Queen varit med om när tv-serien Arrow börjar? | 0) Tio år i fängelse / 1) Fem år på en öde ö / 2) Ett år i koma / 3) En resa till framtiden
+tvse-0119 [Släkt med stjärnorna] Hur är Supergirl släkt med Stålmannen i tv-serien om henne? | 0) De är kusiner / 1) De är syskon / 2) Hon är hans dotter / 3) Hon är hans moster
+tvse-0120 [Före Batman] Vilken välkänd polis tidiga karriär skildras i tv-serien Gotham? | 0) Jane Tennison / 1) Frank Columbo / 2) Theo Kojak / 3) James Gordon
+tvse-0121 [Mannen i stål] Vem spelade Lois Lane i 1990-talsserien Lois & Clark? | 0) Margot Kidder / 1) Teri Hatcher / 2) Lynda Carter / 3) Courteney Cox
+tvse-0122 [Rockstjärna och serieskapare] Vilken rocksångare skrev serietidningen som The Umbrella Academy bygger på? | 0) Gerard Way / 1) Billie Joe Armstrong / 2) Pete Wentz / 3) Chester Bennington
+tvse-0123 [Själ i pälsdräkt] I vilken form lever människornas själar utanför kroppen i His Dark Materials? | 0) Som skuggor / 1) Som stenar / 2) Som ljuslågor / 3) Som djur
+tvse-0124 [Midgård på tv] Vilken strömningstjänst gjorde Tolkienserien Maktens ringar? | 0) Netflix / 1) HBO Max / 2) Amazon Prime Video / 3) Apple TV+
+tvse-0125 [Sagor i nutid] Vilka är invånarna i småstaden Storybrooke egentligen i Once Upon a Time? | 0) Spöken / 1) Utomjordingar / 2) Skådespelare / 3) Sagofigurer
+tvse-0126 [Trollkarl som ung] Vilken legendarisk kungs ungdom skildras i den brittiska serien Merlin från 2008? | 0) Kung Lear / 1) Kung Alfred / 2) Kung Macbeth / 3) Kung Arthur
+tvse-0127 [Klanens krigare] Vad heter huvudpersonen i tv-serien Highlander, släkting till filmernas Connor? | 0) William Wallace / 1) Jamie Fraser / 2) Rob Roy MacGregor / 3) Duncan MacLeod
+tvse-0128 [Skattjakt] Vad letar historieläraren Sydney Fox efter världen över i Kultjägarna (Relic Hunter)? | 0) Utrotade djur / 1) Försvunna skatter / 2) Rymda fångar / 3) Sällsynta växter
+tvse-0129 [Välkommen in] Vem inleder varje avsnitt av skräckserien Röster från andra sidan graven (Tales from the Crypt)? | 0) En svart katt / 1) En blind präst / 2) En talande spegel / 3) Ett ruttnande lik
+tvse-0130 [Rysligt för unga] I serien Vadå, mörkrädd? berättar ungdomar spökhistorier för varandra. Var sitter de? | 0) I ett klocktorn / 1) I en källare / 2) Vid en lägereld / 3) På en kyrkogård
+tvse-0131 [Höga insatser] I vilken bransch är riksåklagarens motståndare Bobby Axelrod verksam i tv-serien Billions? | 0) Vapenbranschen / 1) Modebranschen / 2) Finansbranschen / 3) Filmbranschen
+tvse-0132 [Senaste nytt] Var utspelar sig HBO-serien The Newsroom, skapad av Aaron Sorkin? | 0) På en nyhetsredaktion / 1) På ett reklamkontor / 2) På en ambassad / 3) På ett förlag
+tvse-0133 [God morgon] Vilka två skådespelerskor spelar huvudrollerna i The Morning Show? | 0) Nicole Kidman och Laura Dern / 1) Sandra Bullock och Julia Roberts / 2) Jennifer Aniston och Reese Witherspoon / 3) Lisa Kudrow och Courteney Cox
+tvse-0134 [Grannar med hemligheter] Vad är föräldrarna i förortsfamiljen i tv-serien The Americans? | 0) Bankrånare / 1) Utomjordingar / 2) Ryska spioner / 3) Vittnen med skyddad identitet
+tvse-0135 [Oväntad president] Vilken skådespelare, känd från 24, har huvudrollen i Designated Survivor? | 0) Dennis Haysbert / 1) Kiefer Sutherland / 2) Martin Sheen / 3) Matthew Perry
+tvse-0136 [Kris i huvudstaden] Vad hjälper Olivia Pope USA:s maktelit med i tv-serien Scandal? | 0) Heminredning / 1) Bantning / 2) Krishantering / 3) Bokföring
+tvse-0137 [Mordisk undervisning] Vilken skådespelerska har huvudrollen som Annalise Keating i How to Get Away with Murder? | 0) Octavia Spencer / 1) Angela Bassett / 2) Viola Davis / 3) Taraji P. Henson
+tvse-0138 [Oförlåtet] Varför byter huvudpersonen i tv-serien Revenge namn och flyttar till The Hamptons? | 0) För att gifta sig rikt / 1) För att skriva en bok / 2) För att fly från polisen / 3) För att hämnas sin far
+tvse-0139 [Familjeföretaget] Vilket slags företag driver familjen Lyon i den amerikanska serien Empire? | 0) Ett flygbolag / 1) Ett kasino / 2) Ett klädmärke / 3) Ett musikföretag
+tvse-0140 [Musik på tv] Vilken musikstil sjunger rivalerna Rayna och Juliette i tv-serien Nashville? | 0) Opera / 1) Gospel / 2) Punk / 3) Country
+tvse-0141 [Oväntad nyhet] Hur blir Jane gravid i den amerikanska serien Jane the Virgin? | 0) Av en trolldryck / 1) I en dröm / 2) Av en läkares misstag / 3) I ett hemligt äktenskap
+tvse-0142 [Stjärnor i Paris] Vilka ses som sig själva i varje avsnitt av den franska serien Ring min agent!? | 0) Franska presidenter / 1) Michelinkockar / 2) Fotbollsspelare / 3) Kända franska skådespelare
+tvse-0143 [Undercover] Vilken fransk verksamhet skildras i serien Falsk identitet (Le Bureau des légendes)? | 0) Brandkåren / 1) Konstmarknaden / 2) Underrättelsetjänsten / 3) Vinindustrin
+tvse-0144 [Långa armar] Vad syftar titeln på i den italienska tv-serien Bläckfisken (La piovra)? | 0) Maffian / 1) Kyrkan / 2) Polisen / 3) Fiskarna
+tvse-0145 [Läkare i skogen] Var i Tyskland utspelar sig 1980-talsserien Kliniken om läkarna Brinkmann? | 0) I Bayerska alperna / 1) I Ruhrområdet / 2) I Schwarzwald / 3) På ön Sylt
+tvse-0146 [Under vattnet] Under vilket krig utspelar sig den tyska ubåtsserien Das Boot från 2018? | 0) Andra världskriget / 1) Första världskriget / 2) Kalla kriget / 3) Fransk-tyska kriget
+tvse-0147 [Flykten] Till vilken stad flyr Esty från sitt arrangerade äktenskap i miniserien Unorthodox? | 0) Paris / 1) Berlin / 2) London / 3) Tel Aviv
+tvse-0148 [Dålig affärsidé] Varför börjar gymnasisten Moritz sälja ecstasy på nätet i How to Sell Drugs Online (Fast)? | 0) Han vill köpa en sportbil / 1) Han vill vinna tillbaka sitt ex / 2) Han måste betala sin skolavgift / 3) Han är skuldsatt hos maffian
+tvse-0149 [Livsfarliga lekar] I vilken stad måste spelaren Arisu delta i dödliga tävlingar i Alice in Borderland? | 0) Seoul / 1) Osaka / 2) Tokyo / 3) Shanghai
+tvse-0150 [Skräck i korridoren] Vad drabbas skolan av i den sydkoreanska Netflix-serien All of Us Are Dead? | 0) Ett zombieutbrott / 1) En jordbävning / 2) Ett spöke / 3) En rymdinvasion
+tvse-0151 [Från spel till serie] Vilket datorspel ligger bakom den animerade Netflix-serien Arcane? | 0) World of Warcraft / 1) League of Legends / 2) Fortnite / 3) Overwatch
+tvse-0152 [Elementens krafter] Vilket element behärskar Aang från början i den tecknade serien Avatar? | 0) Luft / 1) Eld / 2) Vatten / 3) Jord
+tvse-0153 [Svårt att leva upp till] Vad är Mark Graysons pappa i den animerade serien Invincible? | 0) Superhjälte / 1) Astronaut / 2) Professor / 3) Boxningsmästare
+tvse-0154 [Jobba med mamma] Vem är chef för spionen Sterling Archer i den animerade serien Archer? | 0) Hans mamma / 1) Hans bror / 2) Hans exfru / 3) Hans hund
+tvse-0155 [Från scen till skärm] Vad utsätts komikern för i den brittiska Netflix-serien Baby Reindeer? | 0) Kidnappning / 1) Stalkning / 2) Id-stöld / 3) Utpressning
+tvse-0156 [Utan klipp] Vad är tekniskt ovanligt med avsnitten i den brittiska serien Adolescence från 2025? | 0) De är filmade med mobiltelefon / 1) De är helt svartvita / 2) De är filmade i en enda tagning / 3) De är inspelade under vatten
+tvse-0157 [Oväntat arv] Vilken filmregissör har skapat Netflix-serien The Gentlemen från 2024? | 0) Christopher Nolan / 1) Guy Ritchie / 2) Danny Boyle / 3) Ridley Scott
+tvse-0158 [Spioner i skamvrån] Varför har agenterna i den brittiska serien Slow Horses hamnat på samma avdelning? | 0) De är bäst i landet / 1) De är pensionerade / 2) De har gjort bort sig / 3) De är nyutexaminerade
+tvse-0159 [Livet där nere] Var bor de sista människorna i science fiction-serien Silo? | 0) Djupt under jorden / 1) På havets botten / 2) På månen / 3) Uppe i träden
+tvse-0160 [Framtiden enligt boken] Vilken science fiction-författares böcker ligger bakom tv-serien Foundation? | 0) Arthur C. Clarke / 1) Frank Herbert / 2) Ray Bradbury / 3) Isaac Asimov
+tvse-0161 [Efter smällen] Vad har drabbat USA i tv-serien Fallout? | 0) Ett kärnvapenkrig / 1) Ett meteoritnedslag / 2) En istid / 3) En maskinrevolt
+tvse-0162 [Oväntad talang] Vad upptäcker hemmafrun Midge att hon är bra på i The Marvelous Mrs. Maisel? | 0) Schack / 1) Racerkörning / 2) Ståuppkomik / 3) Klädsömnad
+tvse-0163 [Digitalt intrång] Vilka värvar it-teknikern Elliot i tv-serien Mr. Robot? | 0) En hackergrupp / 1) Ett filmbolag / 2) Rymdstyrelsen / 3) En robotfabrik
+tvse-0164 [Datorns barndom] I vilken bransch utspelar sig 1980-talsskildringen Halt and Catch Fire? | 0) Vapenbranschen / 1) Bilbranschen / 2) Databranschen / 3) Tobaksbranschen
+tvse-0165 [Djupt fall] Vad tvingas basebollstjärnan Kenny Powers bli i Eastbound & Down? | 0) Busschaufför / 1) Fotomodell / 2) Präst / 3) Idrottslärare
+tvse-0166 [Drömmen om skivkontrakt] Från vilket land kommer duon som försöker slå igenom i New York i Flight of the Conchords? | 0) Nya Zeeland / 1) Irland / 2) Kanada / 3) Sydafrika
+tvse-0167 [Kärlek i underjorden] Var bor den lejonlike Vincent i 1980-talsserien Skönheten och odjuret? | 0) I tunnlar under New York / 1) I ett slott i Frankrike / 2) På ett zoo i Chicago / 3) På en cirkus i Las Vegas
+tvse-0168 [Hjälp från ovan] Vad är Jonathan Smith, spelad av Michael Landon, i Highway to Heaven? | 0) En präst / 1) En trollkarl / 2) En läkare / 3) En ängel
+tvse-0169 [Instängda] Vad skärmar plötsligt av småstaden Chester's Mill i Under the Dome? | 0) En snöstorm / 1) En oförstörbar kupol / 2) En djup ravin / 3) En giftig dimma
+tvse-0170 [Storstadsbo på vischan] Vad arbetar New York-bon Joel Fleischman som i Det ljuva livet i Alaska? | 0) Pilot / 1) Skollärare / 2) Sheriff / 3) Läkare
+tvse-0171 [Stökig familj] I vilken stad bor den kaotiska familjen Gallagher i den amerikanska serien Shameless? | 0) Detroit / 1) Philadelphia / 2) Boston / 3) Chicago
+tvse-0172 [Från fronten] Vilket krig skildras i HBO-serien Generation Kill? | 0) Irakkriget / 1) Vietnamkriget / 2) Afghanistankriget / 3) Koreakriget
+tvse-0173 [Krig på andra sidan jorden] Vilken krigsserie är The Pacific från 2010 en systerserie till? | 0) Generation Kill / 1) Rötter / 2) M*A*S*H / 3) Band of Brothers
+tvse-0174 [Nya vänner] Varför tvingas de två kvinnorna i Grace and Frankie ihop? | 0) Deras män blir ett par / 1) De ärver samma hus / 2) De förlorar minnet / 3) De vinner på lotto
+tvse-0175 [Specialkost] Vad förvandlas mäklaren Sheila till i komediserien Santa Clarita Diet? | 0) En zombie / 1) En vampyr / 2) En varulv / 3) En häxa
+tvse-0176 [Rasande berättare] Vilken temperamentsfull tennisspelare är berättarröst i tonårsserien Never Have I Ever? | 0) John McEnroe / 1) Björn Borg / 2) Andre Agassi / 3) Boris Becker
+tvse-0177 [Kär i klasskompisen] Vad är Netflix-serien Heartstopper baserad på? | 0) En musikal / 1) En poplåt / 2) En långfilm / 3) En serieroman
+tvse-0178 [Diplomatiska förvecklingar] I vilket land blir Kate Wyler USA:s ambassadör i The Diplomat? | 0) Frankrike / 1) Storbritannien / 2) Tyskland / 3) Italien
+tvse-0179 [Sjuksköterskan före filmen] Från vilken klassisk film är sjuksköterskan i Netflix-serien Ratched hämtad? | 0) Gökboet / 1) The Shining / 2) En officer och en gentleman / 3) Rosemarys baby
+tvse-0180 [Verkliga rättsfall] Vems mordrättegång skildras i första säsongen av American Crime Story? | 0) Oscar Pistorius / 1) Phil Spectors / 2) O.J. Simpsons / 3) Charles Mansons
+tvse-0181 [Vilda katter] Vad drev huvudpersonen Joe Exotic i dokumentärserien Tiger King? | 0) En cirkus / 1) En rodeo / 2) Ett zoo / 3) En safaripark i Afrika
+tvse-0182 [Åter till Manhattan] Vilken av de fyra vännerna saknas i huvudrollerna när Sex and the City fortsätter i And Just Like That...? | 0) Charlotte / 1) Samantha / 2) Miranda / 3) Carrie
+tvse-0183 [Tillbaka till huset] Vem är huvudperson i Huset fullt – igen (Fuller House)? | 0) D.J. / 1) Michelle / 2) Stephanie / 3) Kimmy
+tvse-0184 [Före hitlåtarna] Vilken popstjärna spelade Maya i Disney-serien Här är ditt liv, Riley (Girl Meets World)? | 0) Sabrina Carpenter / 1) Olivia Rodrigo / 2) Ariana Grande / 3) Selena Gomez
+tvse-0185 [Från betjänt till huvudroll] Var arbetar titelfiguren i komediserien Benson? | 0) Hos en guvernör / 1) På ett lyxhotell / 2) Hos en filmstjärna / 3) I Vita huset
+tvse-0186 [Kompisboende] Vilken svensk komediserie har samma brittiska förlaga som amerikanska Three's Company? | 0) Svensson, Svensson / 1) Rederiet / 2) Albert & Herbert / 3) En fyra för tre
+tvse-0187 [Ofrivilliga bröder] Varför måste Drake och Josh flytta ihop i ungdomsserien Drake & Josh? | 0) Deras föräldrar gifter sig / 1) De vinner en lägenhet / 2) De börjar på internat / 3) De spelar i samma band
+tvse-0188 [Tvillingar i lobbyn] Varför bor Zack och Cody på hotell i Disney-serien om dem? | 0) Pappan är hotellets ägare / 1) Mamman sjunger där / 2) De har rymt hemifrån / 3) Deras hus har brunnit ner
+tvse-0189 [Se in i framtiden] Vilken förmåga har tonåringen Raven i Disney-serien That's So Raven? | 0) Hon kan flyga / 1) Hon kan tala med djur / 2) Hon kan bli osynlig / 3) Hon ser in i framtiden
+tvse-0190 [Trollkarl på deltid] Vad tävlar syskonen Russo om i Disney-serien Magi på Waverly Place? | 0) Att få ärva familjens slott / 1) Att få behålla sina trollkrafter / 2) Att få en plats i ett rockband / 3) Att få spela i en film
+tvse-0191 [Skvaller i societeten] Vilken filmstjärna är rösten bakom skvallerskribenten Lady Whistledown i Familjen Bridgerton? | 0) Maggie Smith / 1) Judi Dench / 2) Julie Andrews / 3) Helen Mirren
+tvse-0192 [Från roman till tv] Vilken författares kärleksromaner bygger Familjen Bridgerton på? | 0) Danielle Steel / 1) Barbara Cartland / 2) Julia Quinn / 3) Nora Roberts
+tvse-0193 [Mystisk småstad] Vad heter småstaden där pojken Will försvinner i Stranger Things? | 0) Derry / 1) Riverdale / 2) Sunnydale / 3) Hawkins
+tvse-0194 [Syskonkärlek] Vilka två är syskon i komediserien Vänner? | 0) Rachel och Joey / 1) Monica och Ross / 2) Phoebe och Chandler / 3) Monica och Joey
+tvse-0195 [Chefen] Vem äger kärnkraftverket där Homer Simpson arbetar? | 0) Ned Flanders / 1) Montgomery Burns / 2) Seymour Skinner / 3) Waylon Smithers
+tvse-0196 [Ordning på stationen] Vad heter den stoiske chefen som tar över polisstationen i Brooklyn Nine-Nine? | 0) Terry Jeffords / 1) Charles Boyle / 2) Michael Hitchcock / 3) Raymond Holt
+tvse-0197 [Rikedom på rymmen] Var tvingas den ruinerade familjen Rose bo i komediserien Schitt's Creek? | 0) I en husvagn / 1) På en bondgård / 2) I ett övergivet slott / 3) På ett motell
+tvse-0198 [Livsfarlig lek] Vad har deltagarna i Squid Game gemensamt? | 0) De är tidigare idrottare / 1) De är dömda mördare / 2) De kommer från samma skola / 3) De är djupt skuldsatta
+tvse-0199 [Semester från helvetet] Vad är The White Lotus i HBO-serien med samma namn? | 0) Ett kryssningsfartyg / 1) En lyxig hotellanläggning / 2) En golfklubb / 3) En nattklubb i Bangkok
+tvse-0200 [Hämndplan] Varför anställer klubbägaren Rebecca en okunnig tränare i Ted Lasso? | 0) Hon har ont om pengar / 1) Hon är kär i honom / 2) Hon har förlorat ett vad / 3) Hon vill förstöra klubben
+tvse-0201 [Flytten till Frankrike] Vilken amerikansk stad lämnar Emily för jobbet i Emily in Paris? | 0) Chicago / 1) Boston / 2) New York / 3) Los Angeles
+tvse-0202 [Fyra väninnor] I vilken bransch driver Samantha Jones egen firma i Sex and the City? | 0) Fastigheter / 1) PR / 2) Smycken / 3) Vinimport
+tvse-0203 [Mod på flaska] Vad måste Raj länge göra för att kunna prata med kvinnor i The Big Bang Theory? | 0) Byta till hindi / 1) Blunda / 2) Dricka alkohol / 3) Bära mask
+tvse-0204 [Nördig arbetsplats] Vad arbetar Howard Wolowitz som i The Big Bang Theory? | 0) Astronom / 1) Biolog / 2) Ingenjör / 3) Matematiklärare
+tvse-0205 [Tidens anda] Under vilket årtionde utspelar sig reklamserien Mad Men till största delen? | 0) 1940-talet / 1) 1920-talet / 2) 1960-talet / 3) 1980-talet
+tvse-0206 [Full rulle hemma] I vilken stad bor familjen Tanner i komediserien Huset fullt (Full House)? | 0) San Diego / 1) Seattle / 2) Chicago / 3) San Francisco
+tvse-0207 [Hårt klimat] Efter vilket krig utspelar sig gangsterserien Peaky Blinders? | 0) Andra världskriget / 1) Första världskriget / 2) Krimkriget / 3) Boerkriget
+tvse-0208 [Klädda för kupp] Vilken färg har rånarnas overaller i La casa de papel (Money Heist)? | 0) Svart / 1) Gul / 2) Röd / 3) Blå
+tvse-0209 [Experthjälp] Vilken tidigare världsmästare var rådgivare till miniserien The Queen's Gambit? | 0) Magnus Carlsen / 1) Garri Kasparov / 2) Anatolij Karpov / 3) Bobby Fischer
+tvse-0210 [Ny start] Vad har Rachel just gjort när hon flyttar in hos Monica i Vänner? | 0) Blivit vräkt från sin lägenhet / 1) Kommit hem från en världsresa / 2) Lämnat sin fästman vid altaret / 3) Fått sparken från ett modehus
+tvse-0211 [Farlig resa] Vem spelar smugglaren Joel i tv-serien The Last of Us? | 0) Oscar Isaac / 1) Diego Luna / 2) Pedro Pascal / 3) Jeremy Renner
+tvse-0212 [Stor och blandad] Vem är gift med den betydligt äldre Jay i Modern Family? | 0) Claire / 1) Gloria / 2) Haley / 3) Dede
+tvse-0213 [Jakten på en mördare] Vem spelar MI5-agenten Eve i tv-serien Killing Eve? | 0) Lucy Liu / 1) Sandra Oh / 2) Michelle Yeoh / 3) Gemma Chan
+tvse-0214 [Gamla synder] Vad hade Piper gjort i sin ungdom som leder till fängelse i Orange Is the New Black? | 0) Rånat en bank / 1) Förfalskat konst / 2) Smugglat knarkpengar / 3) Stulit en bil
+tvse-0215 [Broderskärlek] Varför har Michaels bror Lincoln hamnat i fängelse i Prison Break? | 0) Han har rymt från armén / 1) Han är oskyldigt dömd / 2) Han har rånat en bank / 3) Han vill skydda en vän
+tvse-0216 [Mord i huset] Vilket gemensamt intresse för samman grannarna i Only Murders in the Building? | 0) Antika möbler / 1) Brädspel / 2) Poddar om verkliga brott / 3) Klassisk musik
+tvse-0217 [Arvtagaren] Vilket yrke har Matthew Crawley när han blir arvtagare till Downton Abbey? | 0) Läkare / 1) Präst / 2) Bankir / 3) Jurist
+tvse-0218 [Smart lösning] Vilken utbildning har MacGyver nytta av när han löser knepiga situationer? | 0) Juridik och språk / 1) Medicin och biologi / 2) Fysik och kemi / 3) Historia och konst
+tvse-0219 [Sol och brott] På vilken amerikansk ögrupp löser privatdetektiven Magnum sina fall? | 0) Florida Keys / 1) Aleuterna / 2) Hawaii / 3) Jungfruöarna
+tvse-0220 [Femte medlemmen] Vilket husdjur har familjen Bundy i komediserien Våra värsta år? | 0) Katten Salem / 1) Papegojan Polly / 2) Grisen Arnold / 3) Hunden Buck
+tvse-0221 [Flytta in hos släkten] Varför skickas Will till sina rika släktingar i Fresh Prince i Bel Air? | 0) Han vann en tävling / 1) Han hamnade i bråk / 2) Hans hus brann ner / 3) Han ville bli filmstjärna
+tvse-0222 [Pappa på tidningen] Vad skriver Raymond om i sitt arbete i Alla älskar Raymond? | 0) Sport / 1) Mat / 2) Politik / 3) Teater
+tvse-0223 [Häng efter skolan] Vad heter restaurangen där gänget i Beverly Hills 90210 brukar träffas? | 0) The Max / 1) Central Perk / 2) Arnold's / 3) The Peach Pit
+tvse-0224 [Årtal som titel] Vad heter en av förhistorierna till tv-serien Yellowstone? | 0) 1883 / 1) 1776 / 2) 1812 / 3) 1945
+tvse-0225 [Beroende] Vilken dryck är Lorelai och Rory helt beroende av i Gilmore Girls? | 0) Te / 1) Läsk / 2) Kaffe / 3) Varm choklad
+tvse-0226 [Tidig mamma] Hur gammal var Lorelai när hon blev gravid med Rory i Gilmore Girls? | 0) 18 år / 1) 20 år / 2) 16 år / 3) 13 år
+tvse-0227 [Osynlig hjälpreda] I vilken form dyker vännen Al upp för tidsresenären Sam i Quantum Leap? | 0) Som en hund / 1) Som ett hologram / 2) Som en röst i radion / 3) Som en spegelbild
+tvse-0228 [Utvald] Vem spelar vampyrjägaren Buffy i Buffy och vampyrerna? | 0) Sarah Michelle Gellar / 1) Alyson Hannigan / 2) Jennifer Love Hewitt / 3) Eliza Dushku
+tvse-0229 [Oväntat uppvaknande] I vilket tillstånd har Rick Grimes legat innan han vaknar till zombievärlden i The Walking Dead? | 0) Dvala i en rymdkapsel / 1) Narkos hos tandläkaren / 2) Koma / 3) Hypnos
+tvse-0230 [Därför jagar han ufon] Vad har hänt Fox Mulders syster i Arkiv X (The X-Files)? | 0) Hon har blivit spion / 1) Hon har drunknat i en sjö / 2) Hon har gått med i en sekt / 3) Hon har rövats bort av utomjordingar
+tvse-0231 [Hjälte eller förrädare?] Vad misstänker Carrie att den hemvändande soldaten Brody är i Homeland? | 0) Desertör / 1) Bedragare med falskt namn / 2) Knarksmugglare / 3) Terrorist
+tvse-0232 [Fordon med muskler] Vad är Street Hawk i den amerikanska actionserien från 1985? | 0) En polishund / 1) En sportbil / 2) En motorbåt / 3) En motorcykel
+tvse-0233 [Vårdpersonal] Vad arbetar huvudpersonen i Nurse Jackie som? | 0) Barnmorska / 1) Hovmästare / 2) Barnflicka / 3) Sjuksköterska
+tvse-0234 [Kroppen spökar] Vad ställer till det för vännerna i den animerade serien Big Mouth? | 0) Puberteten / 1) En förtrollning / 2) En rymdresa / 3) En skolflytt
+tvse-0235 [Texas mystiska sida] Vad är den irländske Cassidy i tv-serien Preacher? | 0) Varulv / 1) Ängel / 2) Zombie / 3) Vampyr
+tvse-0236 [Från deckarhyllan] Vem har skrivit böckerna om polisen Harry Bosch, som blev tv-serie? | 0) Lee Child / 1) James Ellroy / 2) Michael Connelly / 3) Harlan Coben
+tvse-0237 [Hemligt på kartan] Vilka bor i den hemliga staden Eureka i science fiction-serien med samma namn? | 0) Landets sista guldgrävare / 1) Vittnen med ny identitet / 2) Utomjordiska flyktingar / 3) USA:s smartaste människor
+tvse-0238 [Artist på tv] Vilken R&B-sångerska spelade titelrollen i 1990-talsserien Moesha? | 0) Monica / 1) Aaliyah / 2) Ashanti / 3) Brandy
+tvse-0239 [Skurken i slottet] Vilken ökänd vampyr är huvudfienden i den animerade serien Castlevania? | 0) Nosferatu / 1) Lestat / 2) Edward Cullen / 3) Dracula
+tvse-0240 [Nationen föds] Vad var John Adams, som skildras i en miniserie från 2008, känd som? | 0) Uppfinnare i London / 1) President i USA / 2) Upptäcktsresande i Afrika / 3) Kompositör i Wien
+tvse-0241 [Hemligt uppdrag] Vem rekryterar den före detta CIA-mannen John Reese i Person of Interest? | 0) En domare / 1) En journalist / 2) En präst / 3) En miljardär
+tvse-0242 [Rika amatördeckare] Vad är Jonathan och Jennifer Hart i Par i hjärter (Hart to Hart)? | 0) Tvillingar / 1) Rivaler / 2) Far och dotter / 3) Gifta
+tvse-0243 [Före hjärnforskningen] Vilken skådespelerska, senare känd från The Big Bang Theory, spelade Blossom på 1990-talet? | 0) Kaley Cuoco / 1) Melissa Rauch / 2) Sara Gilbert / 3) Mayim Bialik
+tvse-0244 [Oväntade grannar] Vilken sorts djur är grannen Tim i den animerade The Cleveland Show? | 0) En tjur / 1) En giraff / 2) En björn / 3) En krokodil
+tvse-0245 [Från teaterscenen] Vad var Angels in America innan det blev en miniserie 2003? | 0) En teaterpjäs / 1) En opera / 2) En diktsamling / 3) En serietidning
+tvse-0246 [Komikern bakom] Vilken komiker var med och skapade Unbreakable Kimmy Schmidt, efter succén med 30 Rock? | 0) Amy Poehler / 1) Kristen Wiig / 2) Tina Fey / 3) Mindy Kaling
+tvse-0247 [Lurendrejare] Vad försörjer sig huvudpersonerna på i den brittiska serien Hustle? | 0) Konserter / 1) Hästkapplöpning / 2) Bedrägerier / 3) Antikhandel
+tvse-0248 [Husvagnsliv] Från vilket land kommer den låtsade dokumentärserien Trailer Park Boys? | 0) USA / 1) Australien / 2) Irland / 3) Kanada
+tvse-0249 [Stridbar hustru] Vad är Ragnar Lodbroks hustru Lagertha i tv-serien Vikings? | 0) Völva / 1) Skald / 2) Nunna / 3) Sköldmö
+tvse-0250 [Från tecknat till verklighet] Vem spelar titelrollen i Star Wars-serien Ahsoka från 2023? | 0) Rosario Dawson / 1) Zoe Saldaña / 2) Ming-Na Wen / 3) Daisy Ridley

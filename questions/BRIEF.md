@@ -6,7 +6,7 @@ You write questions for a Swedish general-knowledge quiz duel game. Every questi
 Append one JSON object per line to `parts/<your-slug>.jsonl` (UTF-8, no pretty printing):
 
 ```
-{"id":"geo-0001","topic":"Kända öar","question":"Till vilket land hör ön Madeira?","options":["Portugal","Spanien","Italien","Grekland"],"answer":0,"category":"Geografi","difficulty":1,"explanation":"Madeira ligger i Atlanten och är en självstyrande region i Portugal.","source":{"title":"Madeira","url":"https://sv.wikipedia.org/wiki/Madeira"},"evidence":"<verbatim passage from that article that proves the answer>","answer_aliases":[],"scope":"global","english_ok":true,"tags":["portugal","öar"],"region":["PT"],"era":null,"answer_type":"place","answer_wiki":"Portugal","translation_note":""}
+{"id":"geo-0001","topic":"Kända öar","question":"Till vilket land hör ön Madeira?","options":["Portugal","Spanien","Italien","Grekland"],"answer":0,"category":"Geografi","difficulty":1,"explanation":"Madeira ligger i Atlanten och är en självstyrande region i Portugal.","explanation_evidence":"<verbatim passage from the same article that proves the explanation>","source":{"title":"Madeira","url":"https://sv.wikipedia.org/wiki/Madeira"},"evidence":"<verbatim passage from that article that proves the answer>","answer_aliases":[],"scope":"global","english_ok":true,"tags":["portugal","öar"],"region":["PT"],"era":null,"answer_type":"place","answer_wiki":"Portugal","translation_note":""}
 ```
 
 - `id`: your slug prefix + 4 digits, unique.
@@ -66,3 +66,29 @@ When `check` passes and dupcheck shows no real duplicates, reply with: number of
 
 
 Working at scale: there is no need to keep your whole question list in context. Write your questions in a small Python data file in a scratch folder (e.g. /tmp/<slug>/), generate the JSONL from it with a script that shuffles the answer position, and check in batches of 30–50.
+
+## Lessons from earlier rounds (read this)
+- **Copy evidence from what the checker reads.** `tools/wiki.py text <url>` prints the same text `check` uses
+  (cache first, then the local dump). `corpus.py` can differ for some articles, so never copy evidence from it.
+- **Search for duplicates, don't read the whole list.** `existing_questions.txt` has almost 39 000 lines. Before writing
+  on a subject, `grep -i` it (and `parts/*.jsonl`) for the subject's key words. Look for the same fact asked
+  in other words, the same fact asked the other way round ("Vem skrev X?" vs "Vad skrev Y?"), and wording that
+  gives away another question's answer ("Vem ritade Turning Torso i Malmö?" when the bank asks where Turning
+  Torso stands). Questions in other categories count too.
+- **Skip shaky facts.** The blind check removed questions built on disputed "first", "oldest", "only" or
+  "largest" claims, disputed origins and etymologies, figures where sources disagree, and options that overlap
+  in meaning ("Himlen" and "Regn" for the blue in a flag). If you hesitate, leave the fact out.
+- **Freeze your file when you finish.** Once `check` passes for the last time, don't regenerate the file: the
+  answer positions must not change after that.
+- **The article can be wrong.** Swedish Wikipedia has errors and stale lines. If a statement clashes with what you
+  confidently know, skip it. Typical traps: "is the largest/first/only", "today", "planned", "current", a brand's
+  present owner, records without a year, a founder who was really an early boss.
+- **Vary the question.** Earlier files leaned on "Vilket land…", "Vem spelar…" and "Vilket år…". No question
+  pattern should make up more than about 15 % of your file. Ask also why, how, what something means, what it is
+  used for, what it consists of, which one does not belong, what happens when.
+- **Easy questions still exist.** The bank is thin on things most adults half-know. Think of what a family would
+  enjoy round a table, then find the source. Keep the explanation for the surprising detail.
+- **Explanations are required** with `explanation_evidence` (see above). Write them together with the question,
+  while you have the article open.
+- **The heading must not give the answer away.** Players see `topic` above the question. Name the subject area
+  ("Tyska regioner"), never the answer or a clue to it ("Bayerskt" when the answer is Bayern).

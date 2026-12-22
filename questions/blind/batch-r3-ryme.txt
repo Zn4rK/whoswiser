@@ -1,0 +1,250 @@
+ryme-0001 [Vulkanmånen] Vilket ämne dominerar det som vulkanerna på Jupiters måne Io slungar ut? | 0) Metan / 1) Svavel / 2) Järn / 3) Kväve
+ryme-0002 [Vulkanmånen] Hur många varv runt Jupiter hinner månen Io medan grannmånen Europa går ett? | 0) Två / 1) Tre / 2) Fem / 3) Tio
+ryme-0003 [Vulkanmånen] Ungefär hur högt nådde utbrottsmolnen som Voyagersonderna fotograferade på Jupiters måne Io? | 0) 3 km / 1) 30 km / 2) 300 km / 3) 3 000 km
+ryme-0004 [Jupiters månar] Vilken av Jupiters fyra stora månar kretsar närmast planeten? | 0) Ganymedes / 1) Io / 2) Europa / 3) Callisto
+ryme-0005 [Jupiters månar] Vad är Jupiters måne Ganymedes ensam om bland solsystemets månar? | 0) En atmosfär / 1) Aktiva vulkaner / 2) En egen magnetosfär / 3) En egen ring
+ryme-0006 [Jupiters månar] Vem gav Jupiters fyra största månar namnen Io, Europa, Ganymedes och Callisto? | 0) Christiaan Huygens / 1) Johannes Kepler / 2) Giovanni Cassini / 3) Simon Marius
+ryme-0007 [Galileis misstag] Vad trodde Galilei först att Jupiters fyra stora månar var? | 0) Fläckar på linsen / 1) Stjärnor / 2) Okända planeter / 3) Kometer
+ryme-0008 [Rödfärgad måne] Varifrån tros den lilla Jupitermånen Amalthea ha fått sin starkt röda färg? | 0) Från rostigt järn i dess kärna / 1) Från damm som blåst dit från Mars / 2) Från svavel som månen Io spytt ut / 3) Från Jupiters stora röda fläck
+ryme-0009 [Dödsdömd måne] Vad kommer till slut att hända med Jupiters innersta måne Metis? | 0) Den lämnar solsystemet / 1) Den blir en egen planet / 2) Den krockar med Io / 3) Den faller in i Jupiter
+ryme-0010 [Under isen] Vilken sorts vatten tros finnas i havet under isen på Jupiters måne Europa? | 0) Saltvatten / 1) Sötvatten / 2) Kolsyrat vatten / 3) Tungt vatten
+ryme-0011 [Under isen] Ungefär hur kallt är det på ytan av Jupiters måne Europa? | 0) Mellan –90 och –60 °C / 1) Mellan –270 och –260 °C / 2) Mellan –190 och –140 °C / 3) Mellan –50 och –10 °C
+ryme-0012 [Rymdfilm] Vilken rymdfarkost från filmens värld liknar Saturnus måne Mimas? | 0) Millennium Falcon / 1) USS Enterprise / 2) Discovery One / 3) Dödsstjärnan
+ryme-0013 [Spelfigur i rymden] Vilken tv-spelsfigur liknade NASA:s temperaturkarta över Saturnusmånen Mimas? | 0) Super Mario / 1) Sonic / 2) Donkey Kong / 3) Pac-Man
+ryme-0014 [Med svenska mått] Saturnusmånen Mimas har ungefär samma diameter som avståndet mellan Göteborg och vilken stad? | 0) Kiruna / 1) Oslo / 2) Stockholm / 3) Malmö
+ryme-0015 [Ringarnas hemlighet] Vad består materialet i Saturnus breda E-ring till stor del av? | 0) Vulkanaska från månen Titan / 1) Rester av en krossad komet / 2) Rost från planetens inre / 3) Ispartiklar från Enceladus gejsrar
+ryme-0016 [Kungligt smicker] Vilken kung ville Giovanni Cassini hedra när han döpte de fyra saturnusmånar han upptäckt? | 0) Ludvig XIV / 1) Henrik VIII / 2) Filip II / 3) Karl XII
+ryme-0017 [Näst störst] Vilken är Saturnus näst största måne, efter Titan? | 0) Phoebe / 1) Rhea / 2) Mimas / 3) Enceladus
+ryme-0018 [Udda landskap] Vad löper längs nästan hela ekvatorn på Saturnus tvåfärgade måne Japetus? | 0) En hög bergsrygg / 1) En flod av metan / 2) En kedja av vulkaner / 3) En djup kanjon
+ryme-0019 [Först med kameran] Hur upptäcktes Saturnus måne Phoebe, som första måne någonsin? | 0) Av en rymdsond / 1) På ett fotografi / 2) Med radar / 3) Genom en uträkning
+ryme-0020 [Kraternamn] Ur vilken grekisk myt har kratrarna på Saturnus måne Phoebe fått sina namn? | 0) Orfeus och Eurydike / 1) Jason och argonauterna / 2) Perseus och Medusa / 3) Theseus och Minotauros
+ryme-0021 [Månarnas dans] Vad gör Saturnus månar Janus och Epimetheus med varandra ungefär vart fjärde år? | 0) De byter färg / 1) De byter omloppsbana / 2) De krockar / 3) De smälter ihop
+ryme-0022 [Rymdens fårahundar] Vad kallas en måne vars gravitation håller ihop partiklarna i en planets ring? | 0) Vaktmåne / 1) Herdemåne / 2) Ringmåne / 3) Hundmåne
+ryme-0023 [Gömd i arkivet] Hur hittades Saturnus lilla måne Pan år 1990? | 0) Av ett plan på hög höjd / 1) Med det nya Hubbleteleskopet / 2) Av en japansk amatörastronom / 3) På tio år gamla bilder från Voyager
+ryme-0024 [Märklig form] Vad brukar Saturnus lilla måne Atlas liknas vid, på grund av åsen runt dess ekvator? | 0) En fotboll / 1) Ett flygande tefat / 2) Ett timglas / 3) En banan
+ryme-0025 [Månen som stjäl] Vad syns månen Prometheus göra med Saturnus F-ring på bilder från Cassini? | 0) Snurra den baklänges / 1) Skjuta hål i den med lava / 2) Lysa upp den / 3) Stjäla material från den
+ryme-0026 [Vimsig måne] Hur roterar Saturnus svampliknande måne Hyperion? | 0) Exakt en gång per dygn / 1) Kaotiskt, utan fast rytm / 2) Inte alls / 3) Fram och tillbaka som en pendel
+ryme-0027 [På månen Tethys] Vad är Ithaca Chasma, som sträcker sig runt tre fjärdedelar av Saturnus måne Tethys? | 0) Ett hav / 1) En bergskedja / 2) En kanjon / 3) En ring
+ryme-0028 [På månen Tethys] Kanjonen Ithaca Chasma ligger på månen Tethys. Vilken hjälte har fått ge namn åt en enorm krater där? | 0) Odysseus / 1) Herakles / 2) Akilles / 3) Theseus
+ryme-0029 [Nordiskt i rymden] Vad heter den största kratern på Jupiters måne Callisto, med ett namn ur nordisk mytologi? | 0) Ragnarök / 1) Bifrost / 2) Valhalla / 3) Midgård
+ryme-0030 [Rymdens högsta stup] Hur länge skulle ett fall från den 20 km höga klippan Verona Rupes på Uranusmånen Miranda ta? | 0) 1 dygn / 1) 2 timmar / 2) 12 minuter / 3) 12 sekunder
+ryme-0031 [Väder på Titan] Vad kan regna från himlen på Saturnus måne Titan? | 0) Svavelsyra / 1) Vanligt vatten / 2) Flytande metan / 3) Smält järn
+ryme-0032 [Väder på Titan] Vilken färg har Saturnus måne Titan sedd från rymden? | 0) Orange / 1) Vit / 2) Svart / 3) Blå
+ryme-0033 [Djupdykning] Vilken sorts farkost har NASA haft planer på att skicka till sjöarna på månen Titan? | 0) En ubåt / 1) En segelbåt / 2) En svävare / 3) En isbrytare
+ryme-0034 [Rymdens hav] Efter vilket sjöodjur är det största havet på Saturnus måne Titan döpt? | 0) Leviatan / 1) Storsjöodjuret / 2) Skylla / 3) Kraken
+ryme-0035 [Shakespeare i rymden] Ur vilken pjäs av Shakespeare har Uranus måne Ariel fått sitt namn? | 0) Othello / 1) Hamlet / 2) Stormen / 3) Macbeth
+ryme-0036 [Rymdens lapptäcke] Hur förklarar en teori den röriga ytan på Uranus måne Miranda? | 0) Den har färgats av Uranus moln / 1) Den är full av gamla floder / 2) Den slogs i bitar och klumpades ihop igen / 3) Den kommer från ett annat solsystem
+ryme-0037 [Shakespeare i rymden] Vilken måne vid Uranus är döpt efter älvkungen Oberons oberäknelige tjänare? | 0) Puck / 1) Ariel / 2) Umbriel / 3) Miranda
+ryme-0038 [Kall gejser] Vad sprutar gejsrarna på Neptunus iskalla måne Triton bland annat ut? | 0) Smält svavel / 1) Kokande vatten / 2) Flytande kväve / 3) Flytande syre
+ryme-0039 [Snabba upptäckter] Hur lång tid efter att Neptunus upptäckts hittades planetens största måne, Triton? | 0) 17 år / 1) 17 dagar / 2) 17 timmar / 3) 170 år
+ryme-0040 [Framtidens ringar] Vad kan Neptunus få om några miljarder år, när månen Triton kommit för nära? | 0) Ringar som Saturnus / 1) En egen sol / 2) En ny atmosfär / 3) Årstider som jordens
+ryme-0041 [Osynlig måne] Varför kunde Neptunus måne Proteus inte upptäckas med teleskop från jorden? | 0) Den döljs av en ring / 1) Den är för liten för att synas / 2) Den ligger bakom Triton / 3) Den drunknade i ljuset från Neptunus
+ryme-0042 [Romantisk astronom] Vem anspelade upptäckaren James Christy på när han föreslog namnet Charon på Plutos måne? | 0) Kung Charles III / 1) Sin son Charles / 2) Sin fru Charlene / 3) Charles Darwin
+ryme-0043 [Bula på bilden] Hur avslöjade sig månen Charon på förstorade fotografier av Pluto 1978? | 0) Som en skugga över Pluto / 1) Som en lång svans / 2) Som en utbuktning på Pluto / 3) Som ett blinkande ljus
+ryme-0044 [Öga mot öga] Vad är speciellt med hur Pluto och månen Charon rör sig? | 0) De vänder alltid samma sida mot varandra / 1) De roterar åt motsatta håll / 2) De står helt stilla / 3) De krockar vart hundrade år
+ryme-0045 [Dold hälsning] Vad syftar begynnelsebokstäverna i namnen på Plutos månar Nix och Hydra på? | 0) Upptäckaren Neil Harris / 1) Delstaten New Hampshire / 2) Observatoriet i New Haven / 3) Rymdsonden New Horizons
+ryme-0046 [Stavningen] Varför stavas Plutos måne Nix med i, fast den är döpt efter gudinnan Nyx? | 0) Upptäckaren hette Nixon / 1) En asteroid hette redan Nyx / 2) Nyx var ett skyddat varumärke / 3) Det var ett tryckfel
+ryme-0047 [Folkets val] Vilket namn vann nätomröstningen 2013 om Plutos nya månar men underkändes? | 0) Gandalf / 1) Skywalker / 2) Persephone / 3) Vulcan
+ryme-0048 [Plutos månar] Hur många månar kände man till runt Pluto när rymdsonden New Horizons flög förbi 2015? | 0) En / 1) Tre / 2) Fem / 3) Tolv
+ryme-0049 [Bakvänd måne] I vilket väderstreck går månen Phobos upp, sedd från Mars yta? | 0) I norr / 1) I söder / 2) I väster / 3) I öster
+ryme-0050 [Kvinnan bakom kratern] Efter vem är den stora kratern Stickney på Marsmånen Phobos döpt? | 0) Upptäckarens hustru / 1) Den första astronauten på Mars / 2) En amerikansk president / 3) Upptäckarens lärare
+ryme-0051 [Författare på en måne] Vilka två författare har gett namn åt de största kratrarna på Mars måne Deimos? | 0) Goethe och Schiller / 1) Verne och Wells / 2) Dickens och Dumas / 3) Swift och Voltaire
+ryme-0052 [Kallt utbrott] Vad spyr en isvulkan ut i stället för lava? | 0) Svavel och aska / 1) Vatten, ammoniak eller metan / 2) Flytande kvicksilver / 3) Smält salt
+ryme-0053 [Asteroidfynd] Vad räknades de första asteroiderna som, långt in på 1800-talet? | 0) Kometer / 1) Stjärnor / 2) Månar / 3) Planeter
+ryme-0054 [Asteroidfynd] Vilken var den fjärde asteroiden som upptäcktes, efter Ceres, Pallas och Juno? | 0) Vesta / 1) Eros / 2) Ida / 3) Psyche
+ryme-0055 [Krater med anor] Vilka tvillingars mor har gett namn åt jättekratern Rheasilvia på asteroiden Vesta? | 0) Artemis och Apollon / 1) Freja och Frej / 2) Castor och Pollux / 3) Romulus och Remus
+ryme-0056 [Rymdgrus] Vad visade sig asteroiden Itokawa bestå av när en japansk rymdsond kom dit? | 0) Stelnad lava / 1) En ihålig isboll / 2) En samling löst sammansatt grus / 3) Ett enda järnblock
+ryme-0057 [Namnen på himlen] Vad var Hideo Itokawa, som har gett namn åt en asteroid? | 0) Kejsare / 1) Raketforskare / 2) Judomästare / 3) Serietecknare
+ryme-0058 [Egyptisk asteroid] Vilket slags djur ur egyptisk mytologi har gett asteroiden Bennu dess namn? | 0) En katt / 1) En fågel / 2) En skarabé / 3) En krokodil
+ryme-0059 [Otäckt namn] Vem eller vad har asteroiden Apophis fått sitt namn efter? | 0) En egyptisk demon / 1) En indisk elefantgud / 2) En grekisk filosof / 3) En romersk kejsare
+ryme-0060 [Mörk rymdsten] Vilket ämne gör asteroiden Ryugu till en av solsystemets mörkaste himlakroppar? | 0) Svavel / 1) Kol / 2) Järn / 3) Koppar
+ryme-0061 [Asteroidbokstäver] Asteroider delas in i typerna S, C och M. Vad är M-asteroiderna rika på? | 0) Metall / 1) Metan / 2) Magma / 3) Marmor
+ryme-0062 [Första mötet] Vilken blev 1991 den första asteroiden att få besök av en rymdsond? | 0) Ceres / 1) Itokawa / 2) Gaspra / 3) Eros
+ryme-0063 [Mörk som natten] Vad har kratrarna på den mycket mörka asteroiden Mathilde fått sina namn efter? | 0) Jazzmusiker / 1) Svarta hundar / 2) Kolgruvor / 3) Kaffesorter
+ryme-0064 [Från balkongen] Efter vilken stad är asteroiden Lutetia uppkallad? | 0) Lissabon / 1) Paris / 2) London / 3) Wien
+ryme-0065 [Farligt nära] Varför passar namnet Icarus så bra på asteroiden som upptäcktes 1949? | 0) Den kommer mycket nära solen / 1) Den upptäcktes på Kreta / 2) Den störtade i Medelhavet / 3) Den är formad som en vinge
+ryme-0066 [Varken eller] Vad kallas småplaneterna mellan jätteplaneterna, som ibland beter sig som kometer? | 0) Titaner / 1) Minotaurer / 2) Centaurer / 3) Satyrer
+ryme-0067 [Vad liknar den?] Vad liknar asteroiden Kleopatra till formen? | 0) En pyramid / 1) En munk / 2) Ett hundben / 3) Ett ägg
+ryme-0068 [Långt borta] Vad brukar den avlägsna himlakroppen Arrokoth liknas vid, efter bilderna från 2019? | 0) En gitarr / 1) En snögubbe / 2) En fotboll / 3) En julgran
+ryme-0069 [Smakprov] Hur skulle ytan på den röda himlakroppen Arrokoth troligen smaka, enligt forskare? | 0) Salt / 1) Beskt / 2) Sött / 3) Surt
+ryme-0070 [Besök utifrån] Vad betyder namnet ʻOumuamua, på den första himlakropp från en annan stjärna som man sett? | 0) Spejare / 1) Eldsten / 2) Främling / 3) Ensamvarg
+ryme-0071 [Besök utifrån] Vad står bokstaven I för i namnet 1I/ʻOumuamua? | 0) Inofficiell / 1) Isig / 2) Interstellär / 3) Identifierad
+ryme-0072 [Bortsprungen planet] Vilken matematiker räknade 1801 ut var den försvunna Ceres skulle dyka upp igen? | 0) Leonhard Euler / 1) Carl Friedrich Gauss / 2) Isaac Newton / 3) Blaise Pascal
+ryme-0073 [Nytt ord] Vilken astronom hittade på ordet asteroid? | 0) Tycho Brahe / 1) William Herschel / 2) Galileo Galilei / 3) Edwin Hubble
+ryme-0074 [Präst med kikare] Vad var Giuseppe Piazzi, som upptäckte Ceres, vid sidan av astronomin? | 0) Präst / 1) Bagare / 2) Läkare / 3) Operasångare
+ryme-0075 [Ljusa fläckar] Vad trodde NASA att de lysande fläckarna i en krater på Ceres bestod av? | 0) Lysande svampar / 1) Glödande lava / 2) Is eller salter / 3) Rent silver
+ryme-0076 [Tungviktare] Vad har dvärgplaneten Eris mer av än Pluto? | 0) Månar / 1) Massa / 2) Volym / 3) Ringar
+ryme-0077 [Plutos fall] Vilken himlakropps upptäckt 2005 ledde till att Pluto förlorade sin status som planet? | 0) Ceres / 1) Eris / 2) Sedna / 3) Charon
+ryme-0078 [Osämjans dotter] Vad betyder Dysnomia, namnet på dvärgplaneten Eris måne? | 0) Köld / 1) Laglöshet / 2) Avundsjuka / 3) Mörker
+ryme-0079 [Långt år] Ungefär hur lång tid tar det för den avlägsna Sedna att gå ett varv runt solen? | 0) Cirka 100 år / 1) En miljon år / 2) Cirka 1 000 år / 3) Drygt 10 000 år
+ryme-0080 [Rymdens jättevulkaner] Varför kan vulkanerna på Mars bli så mycket större än jordens? | 0) Lavan på Mars är hårdare / 1) Mars är mycket varmare inuti / 2) Planeten snurrar långsammare / 3) Marken ligger stilla över samma heta punkt
+ryme-0081 [Oväntade smeknamn] Vilka gav först smeknamn åt fyra av de största vulkanerna på Mars? | 0) The Beatles / 1) Bröderna Marx / 2) De tre musketörerna och d'Artagnan / 3) Teletubbies
+ryme-0082 [Latin på Mars] Vulkanen Pavonis Mons på Mars har fått namn efter en fågel. Vilken? | 0) Örnen / 1) Pingvinen / 2) Tranan / 3) Påfågeln
+ryme-0083 [Marsjuvet] Vad har den enorma dalgången Valles Marineris på Mars fått sitt namn efter? | 0) Upptäckaren Marina Valle / 1) Den italienska flottan / 2) Djuphavsgraven Marianergraven / 3) Rymdsonden Mariner 9
+ryme-0084 [Synvilla på Mars] Vad tyckte sig många se på ett berömt foto av Mars yta från 1976? | 0) En väg / 1) En pyramid / 2) En fotbollsplan / 3) Ett ansikte
+ryme-0085 [Bär på Mars] Vilket bär fick ge smeknamn åt de små runda kulor som Marsrovern Opportunity hittade? | 0) Vinbär / 1) Lingon / 2) Hallon / 3) Blåbär
+ryme-0086 [Uddar på Mars] Vems upptäckter har gett namn åt uddar och vikar runt Marskratern Victoria? | 0) James Cooks / 1) Ferdinand Magellans / 2) Vasco da Gamas / 3) Roald Amundsens
+ryme-0087 [Under Mars himmel] Vilken färg visade sig himlen ha på Mars när Mars Pathfinder tog bilder 1997? | 0) Kolsvart / 1) Rosa / 2) Grön / 3) Klarblå
+ryme-0088 [Is på Mars] Vad händer oftast när is värms upp på ytan av Mars? | 0) Den blir till järnoxid / 1) Den blir direkt till vattenånga / 2) Den exploderar / 3) Den smälter till saltvatten
+ryme-0089 [Svensk Marsforskning] Forskare från vilket svenskt universitet var med och påvisade ett vattenkretslopp på Mars 2015? | 0) Luleå tekniska universitet / 1) Malmö universitet / 2) Karlstads universitet / 3) Linnéuniversitetet
+ryme-0090 [Bortblåst luft] Vad har fått Mars att förlora det mesta av sin atmosfär? | 0) En krock med en måne / 1) Vulkanutbrott / 2) Solvinden / 3) Växthuseffekten
+ryme-0091 [Skakigt] Vad kallas en jordbävning som sker på Mars? | 0) Marsbävning / 1) Planetskalv / 2) Marskramp / 3) Rödbävning
+ryme-0092 [Mars förflutna] Vad tror en del forskare att den släta slätten runt Mars nordpol var för miljarder år sedan? | 0) En vulkankrater / 1) Ett hav / 2) En sjö av lava / 3) En skog
+ryme-0093 [Ett nytt hem] Vad kallas det att göra om en planet så att den liknar jorden? | 0) Terraformering / 1) Kolonisering / 2) Geotermi / 3) Planetologi
+ryme-0094 [Ett nytt hem] Vad har föreslagits för att smälta isen vid Mars poler? | 0) Stora speglar i rymden / 1) En extra måne / 2) En tunnel till planetens kärna / 3) En konstgjord sol
+ryme-0095 [Sten på resa] Vad är en marsmeteorit? | 0) Ett stjärnfall i mars månad / 1) En sten som har landat på Mars / 2) En sten från Mars som landat på jorden / 3) En krater på Mars
+ryme-0096 [Rymddetektiver] Vad i vissa meteoriter övertygade på 1980-talet forskarna om att de kom från Mars? | 0) Spår av hjulen på en rover / 1) Små bitar av is / 2) Rostfärgen på ytan / 3) Instängd gas av samma sort som i Mars luft
+ryme-0097 [Sensationen 1996] Vad trodde NASA-forskare 1996 att de hittat spår av i en meteorit från Mars? | 0) Bakterier / 1) Fiskar / 2) Insekter / 3) Växter
+ryme-0098 [Sten på resa] På vilken kontinent hittades 1984 den berömda marsmeteoriten ALH 84001? | 0) Antarktis / 1) Australien / 2) Asien / 3) Afrika
+ryme-0099 [Landningsplats Mars] Vad heter slätten på Mars där både amerikanska Viking 2 och kinesiska Tianwen-1 har landat? | 0) Eldorado Planitia / 1) Utopia Planitia / 2) Arcadia Planitia / 3) Atlantis Planitia
+ryme-0100 [Latin i rymden] Vad betyder det latinska ord som har gett Merkurius jättekrater Caloris dess namn? | 0) Mörker / 1) Rost / 2) Hetta / 3) Skål
+ryme-0101 [Nordiskt i rymden] Vilken nordisk gudinna har gett namn åt en bergskedja på Venus? | 0) Embla / 1) Hel / 2) Saga / 3) Freja
+ryme-0102 [Rymdens jättevulkaner] Vad heter den högsta vulkanen på Venus, döpt efter en egyptisk gudinna för sanning? | 0) Maat Mons / 1) Bastet Mons / 2) Isis Mons / 3) Hathor Mons
+ryme-0103 [Torra hav] Varför kallas de mörka fälten på månen för hav? | 0) Där har funnits vatten / 1) De har vågor av sand / 2) Tidiga astronomer trodde att de var hav / 3) De är blå på nära håll
+ryme-0104 [Månens väder] Vad betyder namnet på månhavet Mare Imbrium på svenska? | 0) Vindarnas hav / 1) Regnens hav / 2) Snöns hav / 3) Isarnas hav
+ryme-0105 [Månens väder] Vad heter det största av månens så kallade hav? | 0) Stormarnas ocean / 1) Regnens hav / 2) Molnens hav / 3) Stillhetens hav
+ryme-0106 [Fel håll] Månhavet Mare Orientale betyder Östra havet. Var på månen ligger det? | 0) På nordpolen / 1) På sydpolen / 2) På östra sidan / 3) På västra sidan
+ryme-0107 [Polarforskare på månen] Var på månen ligger kratern Shackleton, döpt efter polarforskaren? | 0) Vid sydpolen / 1) Vid ekvatorn / 2) I Stillhetens hav / 3) Mitt på framsidan
+ryme-0108 [Damm på månen] Vad kallas det lösa lagret av damm och krossad sten på månens yta? | 0) Pimpsten / 1) Granit / 2) Humus / 3) Regolit
+ryme-0109 [Mor och måne] Varför passar gudinnan Theia som namn på planeten som tros ha gett upphov till månen? | 0) Hon krossade berg med händerna / 1) Hon bodde på månen / 2) Hon var gift med Jupiter / 3) Hon var mor till mångudinnan
+ryme-0110 [Månstenarnas vittnesmål] Vad liknade de månstenar som Apolloastronauterna tog med sig hem? | 0) Solens yta / 1) Jordskorpan / 2) Stenar från Mars / 3) Kometer
+ryme-0111 [Farlig gräns] Vad kallas avståndet där en måne kommer så nära sin planet att den slits sönder? | 0) Kármánlinjen / 1) Roche-gränsen / 2) Händelsehorisonten / 3) Heliopausen
+ryme-0112 [Farväl, jorden] Ungefär hur fort måste ett föremål kastas iväg för att aldrig falla tillbaka till jorden? | 0) 300 km i sekunden / 1) 11 km i sekunden / 2) 1 km i sekunden / 3) 3 000 km i sekunden
+ryme-0113 [Spegelblank planet] Vad gör att planeten Venus reflekterar så mycket solljus? | 0) Ljus sand / 1) Blanka isfält / 2) Stora hav / 3) Det tjocka molntäcket
+ryme-0114 [Längst bort] Vad kallas den punkt i en planets bana där den är som längst från solen? | 0) Aphelium / 1) Ekliptika / 2) Zenit / 3) Solstånd
+ryme-0115 [Planeternas byggklossar] Vad kallas de kilometerstora klumpar som planeterna en gång växte fram ur? | 0) Planetesimaler / 1) Meteoriter / 2) Satelliter / 3) Protoner
+ryme-0116 [Ordets ursprung] Vad arbetade James Blish med, han som hittade på ordet gasjätte? | 0) Science fiction-författare / 1) Ballongtillverkare / 2) Astronaut / 3) Meteorolog
+ryme-0117 [Främmande världar] Vad kallas jättelika gasplaneter som kretsar tätt intill sin stjärna? | 0) Heta Jupitrar / 1) Röda jättar / 2) Eldjättar / 3) Mini-solar
+ryme-0118 [Hur vet man det?] Hur har forskarna kunnat räkna ut solsystemets ålder? | 0) Genom att datera meteoriter / 1) Genom att räkna Saturnus ringar / 2) Genom att väga solen / 3) Genom att mäta månens kratrar
+ryme-0119 [Planeten som inte fanns] Var trodde astronomer på 1800-talet att den okända planeten Vulkan låg? | 0) Mellan Merkurius och solen / 1) Bakom månen / 2) Mellan jorden och Mars / 3) Bortom Neptunus
+ryme-0120 [Från 0 till 10] Vad anger Torinoskalan? | 0) Hur stark en solstorm är / 1) Hur gammal en meteorit är / 2) Risken att en himlakropp träffar jorden / 3) Hur ljusstark en stjärna är
+ryme-0121 [Hjältar i rymden] Ur vilket verk kommer namnen på asteroiderna som delar bana med Jupiter? | 0) Iliaden / 1) Don Quijote / 2) Den gudomliga komedin / 3) Bibeln
+ryme-0122 [Vanlig rymdsten] Vad består de allra flesta meteoriter mest av? | 0) Sten / 1) Glas / 2) Is / 3) Järn
+ryme-0123 [Dammregn] Ungefär hur mycket rymdgrus och damm tränger in i jordens atmosfär varje dygn? | 0) 100 kilo / 1) 100 gram / 2) 100 ton / 3) 100 miljoner ton
+ryme-0124 [Kallt hjärta] Hur är det inuti en större rymdsten medan ytan glöder på väg genom atmosfären? | 0) Fortfarande kallt / 1) Helt smält / 2) Ännu hetare än på ytan / 3) Fullt av kokande vatten
+ryme-0125 [Hjärtat av en värld] Varifrån tros järnmeteoriter ursprungligen komma? | 0) Från kärnan i en krossad himlakropp / 1) Från gamla satelliter / 2) Från solens inre / 3) Från Mars rostiga yta
+ryme-0126 [Rymdmetall] Vilken metall finns alltid i järnmeteoriter, förutom järn? | 0) Nickel / 1) Guld / 2) Aluminium / 3) Koppar
+ryme-0127 [Dolda mönster] Hur får man fram de vackra kristallmönstren i vissa järnmeteoriter? | 0) Man lyser på dem med laser / 1) Man slår på dem med hammare / 2) Man fryser dem i kväve / 3) Man slipar en yta och etsar den med syra
+ryme-0128 [Himmelskt glas] Vad är tektiter, som bildas vid stora meteoritnedslag på jorden? | 0) Fossil av djur / 1) Diamantringar / 2) Droppar av kvicksilver / 3) Bitar av glas
+ryme-0129 [Livets byggklossar] Vad väckte störst intresse i Murchisonmeteoriten, som föll i Australien 1969? | 0) Molekyler som ingår i DNA / 1) Bitar av rent guld / 2) Rester av ett rymdskepp / 3) Levande bakterier
+ryme-0130 [Ljusa nätter] Vad kunde man göra ute i svenska parker mitt i natten strax efter Tunguska-explosionen 1908? | 0) Se Saturnus ringar med blotta ögat / 1) Åka skridskor / 2) Plocka upp meteoriter / 3) Läsa tidningen
+ryme-0131 [Oskyldigt utpekad] Vilken uppfinnare har i konspirationsteorier anklagats för Tunguska-explosionen 1908? | 0) Alfred Nobel / 1) Nikola Tesla / 2) Alexander Graham Bell / 3) Thomas Edison
+ryme-0132 [Tudelad] Vad hade hänt med Bielas komet när den kom tillbaka 1846? | 0) Den hade blivit en planet / 1) Den hade bytt färg till grön / 2) Den hade delat sig i två / 3) Den hade fått en måne
+ryme-0133 [Ständigt på besök] Ungefär hur ofta kommer Enckes komet tillbaka till solen? | 0) Vart trehundrade år / 1) Vart tredje år / 2) Vart trettionde år / 3) Vart sjuttiosjätte år
+ryme-0134 [Rekordljus] När på dygnet kunde man se kometen Ikeya-Seki när den var som ljusast 1965? | 0) Bara vid midnatt / 1) Bara i gryningen / 2) Mitt på dagen / 3) Bara under norrsken
+ryme-0135 [Osynligt moln] Vad är märkligt med Oorts kometmoln, som omger hela solsystemet? | 0) Ingen har någonsin sett det / 1) Det kretsar runt månen / 2) Det består av regn / 3) Det försvinner varje vinter
+ryme-0136 [Inte som på film] Varför kan rymdsonder ganska lugnt flyga genom asteroidbältet? | 0) Asteroiderna består av gas / 1) Asteroiderna står helt stilla / 2) Asteroiderna ligger mycket glest / 3) Sonderna skyddas av magnetfält
+ryme-0137 [Planeten som aldrig blev] Vilken planets dragningskraft hindrade asteroidbältet från att klumpa ihop sig till en planet? | 0) Merkurius / 1) Uranus / 2) Venus / 3) Jupiters
+ryme-0138 [Korsande vägar] Varför krockar Pluto och Neptunus aldrig, fast deras banor korsar varandra? | 0) De stöter bort varandra som magneter / 1) De är aldrig där samtidigt / 2) Pluto är för liten för att krocka / 3) Pluto väjer med hjälp av sina månar
+ryme-0139 [Liten med ringar] Vad upptäckte astronomer 2014 kring den lilla himlakroppen Chariklo? | 0) En atmosfär / 1) Åtta månar / 2) Rymdskrot / 3) Ringar
+ryme-0140 [Bokstavsordning] I vilken ordning har Saturnus ringar fått sina bokstäver, som A, B och C? | 0) I den ordning de upptäcktes / 1) Efter hur ljusa de är / 2) Från planeten och utåt / 3) Efter hur breda de är
+ryme-0141 [Revolution i rymden] Vilka tre ord har gett namn åt delar av Neptunus yttersta ring? | 0) Tro, hopp och kärlek / 1) Fred, land och bröd / 2) Jord, eld och vatten / 3) Frihet, jämlikhet och broderskap
+ryme-0142 [Krympande jätte] Hur har Jupiters stora röda fläck förändrats sedan 1800-talet? | 0) Den har blivit blå / 1) Den har krympt / 2) Den har delat sig i fyra / 3) Den har flyttat till nordpolen
+ryme-0143 [Försvinnande storm] Vad hade hänt med Neptunus stora mörka fläck när Hubbleteleskopet tittade efter 1994? | 0) Den var borta / 1) Den hade blivit en måne / 2) Den täckte hela planeten / 3) Den hade blivit röd
+ryme-0144 [Moln med smeknamn] Vad döptes ett oregelbundet vitt moln på Neptunus till när Voyager 2 fick syn på det 1989? | 0) Limpan / 1) Kasper / 2) Scooter / 3) Bomullen
+ryme-0145 [Dubbel svans] Hur många svansar har en komet ofta? | 0) Ingen / 1) Två / 2) Åtta / 3) Fem
+ryme-0146 [Solen på diet] Ungefär hur mycket väger det som solen tappar varje sekund genom solvinden? | 0) En miljon ton / 1) En miljard miljarder ton / 2) Hundra ton / 3) Ett kilo
+ryme-0147 [Kulturkratrar] Vilka har kratrarna på Merkurius fått namn efter? | 0) Konstnärer, musiker och författare / 1) Floder och bergskedjor / 2) Romerska gudar och gudinnor / 3) Astronauter och piloter
+ryme-0148 [Kallt i hettan] Vad tros finnas i djupa kratrar vid polerna på den heta planeten Merkurius? | 0) Kokande lava / 1) Mossa / 2) Guld / 3) Is
+ryme-0149 [Solen i repris] Vad kan solen göra under en och samma dag, sedd från vissa platser på Merkurius? | 0) Slockna i några timmar / 1) Byta färg från gul till grön / 2) Gå upp, vända och sedan gå upp igen / 3) Dela sig i två
+ryme-0150 [Se men inte titta] Varför riktas Hubbleteleskopet aldrig mot planeten Merkurius? | 0) Solljuset kan skada instrumenten / 1) Merkurius ligger för långt bort / 2) Det är förbjudet enligt lag / 3) Planeten är osynlig i rymden
+ryme-0151 [Rymdens uppförsbacke] Att skicka en rymdsond till en viss planet kräver mer energi än att lämna solsystemet. Vilken? | 0) Merkurius / 1) Mars / 2) Jupiter / 3) Venus
+ryme-0152 [Skrynklig planet] Varför har Merkurius yta långa veck och kammar? | 0) Planeten krympte när den svalnade / 1) Den trycktes ihop av en ring / 2) Den nöttes av kraftiga regn / 3) Den träffades av solens lågor
+ryme-0153 [Dubbelnamn] Vilken snabbfotad gud döpte antikens greker Merkurius till när den syntes på kvällen? | 0) Ares / 1) Hermes / 2) Poseidon / 3) Dionysos
+ryme-0154 [Skyddande luft] Varför finns det inga små kratrar på Venus? | 0) Venus träffas aldrig av meteoriter / 1) Små meteoriter brinner upp i den täta luften / 2) De har fyllts med sand av vinden / 3) Regnet slätar ut dem
+ryme-0155 [Vriden planet] Vad liknar Uranus magnetfält till formen, eftersom planeten ligger på sidan? | 0) En pyramid / 1) En fyrklöver / 2) En korkskruv / 3) En spindel
+ryme-0156 [Dödlig luft] Vilken frätande syra finns det i atmosfären på Venus? | 0) Svavelsyra / 1) Mjölksyra / 2) Ättiksyra / 3) Citronsyra
+ryme-0157 [Under press] Trycket på Venus yta är lika stort som trycket i jordens hav på vilket djup? | 0) En meter / 1) Hundra kilometer / 2) En kilometer / 3) Tio meter
+ryme-0158 [Flygande sonder] Vad släppte två sovjetiska rymdsonder ut i Venus atmosfär 1985? | 0) Drakar av siden / 1) Radiostyrda bilar / 2) Duvor / 3) Ballonger
+ryme-0159 [Spökmånen] Vad trodde sig astronomen Cassini felaktigt ha sett vid Venus? | 0) En stad / 1) En svans / 2) En måne / 3) En ring
+ryme-0160 [Glömt vatten] Vad kan Venus ha haft gott om för fyra miljarder år sedan? | 0) Skogar / 1) Månar / 2) Hav av vatten / 3) Glittrande ringar
+ryme-0161 [Mjuk landning] Varför går det inte att stå på planeten Jupiter? | 0) Den är täckt av djupt vatten / 1) Den snurrar för långsamt / 2) Den har ingen fast yta / 3) Den är hal av is
+ryme-0162 [Blandat grus] Solsystemet har skämtsamt beskrivits som ”solen, … och blandat grus”. Vilken planet saknas? | 0) Venus / 1) Jupiter / 2) Jorden / 3) Mars
+ryme-0163 [Rund om magen] Varför är Jupiter lite tillplattad i stället för helt rund? | 0) Den är full av hål / 1) Den snurrar mycket fort / 2) Den trycks ihop av sina månar / 3) Den ligger nära solen
+ryme-0164 [Räkna jordklot] Ungefär hur många jordklot skulle få plats i Jupiter, räknat i volym? | 0) 130 / 1) 13 / 2) 1 300 / 3) 1 300 000
+ryme-0165 [Ringar i det dolda] Vad består Jupiters svaga ringar mest av? | 0) Lava / 1) Damm / 2) Guld / 3) Is
+ryme-0166 [Försvinnande rand] Vad hände med ett av Jupiters mörka bälten år 2010? | 0) Det blev lila / 1) Det delade sig i tre / 2) Det flyttade till nordpolen / 3) Det försvann
+ryme-0167 [Försvinnande ringar] Varför ser Saturnus ringar ibland ut att försvinna? | 0) En måne skymmer dem / 1) De kastas i mörker av Jupiter / 2) Vi ser dem rakt från kanten / 3) De smälter på sommaren
+ryme-0168 [Lyckad tajming] Hur ofta står de yttre planeterna så bra till att en sond kan besöka alla, som Voyager 2 gjorde? | 0) Varje år / 1) Vart 175:e år / 2) Vart 12:e år / 3) Vart 10 000:e år
+ryme-0169 [Först framme] Vilken rymdsond blev 1979 den första att besöka Saturnus? | 0) Pioneer 11 / 1) Galileo / 2) Cassini / 3) Voyager 1
+ryme-0170 [Stjärna på kvällen] Hur ser Saturnus ut på natthimlen utan kikare? | 0) Som en blinkande röd prick / 1) Som en ring / 2) Som en gulaktig stjärna / 3) Som en liten månskära
+ryme-0171 [Planet och metall] Vilket grundämne döptes 1789 efter en nyupptäckt planet? | 0) Platina / 1) Uran / 2) Kobolt / 3) Radium
+ryme-0172 [Välta planeten] Vad tros ha gjort att planeten Uranus ligger ner på sidan? | 0) En krock / 1) Solens värme / 2) En explosion i dess inre / 3) Kraftiga stormar
+ryme-0173 [Sedd men missad] Vad trodde John Flamsteed att Uranus var när han såg den 1690? | 0) En måne / 1) En stjärna / 2) Ett moln / 3) En komet
+ryme-0174 [Blinkande stjärna] Hur avslöjades Uranus ringar 1977? | 0) De kastade skugga på jorden / 1) De skymde en stjärnas ljus / 2) De störde radion / 3) De syntes med blotta ögat
+ryme-0175 [Kejserligt namn] Vad betyder namnet på planeten Uranus på kinesiska och japanska? | 0) Den blå pärlan / 1) Havets drottning / 2) Himlens kungastjärna / 3) Den sovande draken
+ryme-0176 [Sedd men missad] Vem såg Neptunus över 200 år före upptäckten men trodde att det var en stjärna? | 0) Galileo Galilei / 1) Albert Einstein / 2) Edwin Hubble / 3) Carl von Linné
+ryme-0177 [Äntligen i mål] Vad gjorde Neptunus 2011 för första gången sedan planeten upptäcktes 1846? | 0) Bytte färg till grönt / 1) Tappade en av sina månar / 2) Fullbordade ett varv runt solen / 3) Passerade framför solen
+ryme-0178 [Värme inifrån] Varför är Neptunus lite varmare än Uranus, trots att den ligger längre från solen? | 0) Den får värme från sitt inre / 1) Den är mörkare till färgen / 2) Den har fler vulkaner / 3) Den värms av sina månar
+ryme-0179 [Lång resa] Ungefär hur lång tid tog resan till Neptunus för rymdsonden Voyager 2? | 0) 12 år / 1) 120 år / 2) 12 dagar / 3) 12 månader
+ryme-0180 [Mäktig utsikt] Hur stor del av himlen skulle Mars täcka om man stod på månen Phobos? | 0) En fjärdedel / 1) En hundradel / 2) En tiondel / 3) Nästan hela
+ryme-0181 [Solnedgång på Mars] Vilken färg får ljuset kring solen när den går ner på Mars? | 0) Rött / 1) Lila / 2) Grönt / 3) Blått
+ryme-0182 [Packa varmt] Ungefär hur varmt är det i genomsnitt på Mars? | 0) –60 °C / 1) +60 °C / 2) –200 °C / 3) 0 °C
+ryme-0183 [Storm på gång] Hur stora kan dammstormarna på Mars bli? | 0) De kan täcka hela planeten / 1) Aldrig större än Sverige / 2) Högst som en fotbollsplan / 3) Ungefär som Gotland
+ryme-0184 [Herschels tro] Vad påstod astronomen William Herschel om Mars år 1784? | 0) Att planeten hade invånare / 1) Att den var ihålig / 2) Att den snart skulle explodera / 3) Att den saknade atmosfär
+ryme-0185 [Långa årstider] Ungefär hur långa är årstiderna på Mars jämfört med jordens? | 0) Tio gånger så långa / 1) Hälften så långa / 2) Dubbelt så långa / 3) Lika långa
+ryme-0186 [På kinesiska] Vad betyder planeten Mars namn på kinesiska och japanska? | 0) Eldstjärnan / 1) Rostkulan / 2) Krigsherren / 3) Rosen
+ryme-0187 [Klick!] Vad fångades på bild på Mars för första gången 2008? | 0) En regnbåge / 1) En översvämning / 2) En lavin / 3) En blixt
+ryme-0188 [Snön som inte fanns] Varför fick Mars största vulkan först namnet Olympens snö? | 0) Moln fick den att se vit ut / 1) Vulkanen spyr ut is / 2) Upptäckaren hette Snow / 3) Toppen är täckt av snö
+ryme-0189 [Topp i rymden] Ungefär hur högt är Olympus Mons på Mars jämfört med Mount Everest? | 0) Hälften så högt / 1) Hundra gånger så högt / 2) Lika högt / 3) Tre gånger så högt
+ryme-0190 [Jordens stöd] Vad hjälper till att hålla jordaxelns lutning stadig, till skillnad från Mars axel? | 0) Vindarna vid ekvatorn / 1) Månens dragningskraft / 2) Bergskedjorna / 3) Havens tyngd
+ryme-0191 [Marsfeber] Vad ägnade Percival Lowell flera böcker åt kring förra sekelskiftet? | 0) Stjärntecken / 1) Resor till Venus / 2) Månens guldgruvor / 3) Liv på Mars
+ryme-0192 [Laser på Mars] Vad använder Marsbilen Curiosity för att skala av ytan på stenar? | 0) En laser / 1) En högtryckstvätt / 2) En sandblästrare / 3) En yxa
+ryme-0193 [Snigelfart] Hur långt kan Marsbilen Curiosity som mest rulla på en timme? | 0) 90 meter / 1) 90 centimeter / 2) 90 kilometer / 3) 9 kilometer
+ryme-0194 [Andas på Mars] Vad har Marsbilen Perseverance utrustning för att tillverka av Mars luft? | 0) Socker / 1) Plast / 2) Syre / 3) Vatten
+ryme-0195 [Slutet för Oppy] Vad satte stopp för Marsbilen Opportunity 2018? | 0) En meteorit / 1) En sandstorm / 2) Ett vulkanutbrott / 3) En marsbävning
+ryme-0196 [Skakande måne] Hur har man kunnat mäta skalv på månen? | 0) Man ser månen gunga i teleskop / 1) Man räknar nya sprickor / 2) Astronauter ställde ut mätare där / 3) Man lyssnar med mikrofoner på jorden
+ryme-0197 [Sista vilan] Vad är unikt med geologen Eugene Shoemaker, som dog 1997? | 0) Hans aska finns på månen / 1) Han föddes i rymden / 2) Han är begravd på Mars / 3) Han har en egen stjärnbild
+ryme-0198 [Fördom om månen] Varför är det fel att kalla månens baksida för den mörka sidan? | 0) Solen lyser lika mycket där / 1) Den är täckt av is / 2) Där finns aktiva vulkaner / 3) Den vänds mot jorden ibland
+ryme-0199 [Två ansikten] Vad finns det gott om på månens framsida men nästan inte alls på baksidan? | 0) Stenar / 1) Berg / 2) Månhav / 3) Kratrar
+ryme-0200 [Kalenderns ursprung] Vilket tidsmått har fått sitt namn av månen? | 0) Årtiondet / 1) Kvarten / 2) Minuten / 3) Månaden
+ryme-0201 [Snillets huvudvärk] Vad sade sig Isaac Newton få huvudvärk av att studera? | 0) Regnbågen / 1) Skatteregler / 2) Månens rörelser / 3) Alkemi
+ryme-0202 [Jakten på is] Var på månen har man störst chans att hitta is? | 0) Mitt i Stillhetens hav / 1) På de högsta topparna / 2) Under Apollolandarna / 3) I djupa kratrar som aldrig får sol
+ryme-0203 [Lätt som luft] Ungefär hur mycket väger hela månens atmosfär? | 0) 25 miljarder ton / 1) 25 gram / 2) 25 miljoner ton / 3) 25 ton
+ryme-0204 [Medeltida väder] Vad trodde man under medeltiden att månen bidrog till? | 0) Höstens stormar / 1) Nattens kyla / 2) Åskväder / 3) Havens salt
+ryme-0205 [Vandrande stenar] Hur hamnar bitar av månen som meteoriter på jorden? | 0) De faller av när månen skakar / 1) De blåser hit med vinden / 2) De lossnar vid solförmörkelser / 3) De slungas ut när månen träffas av meteoriter
+ryme-0206 [Brutal metod] Hur gick NASA till väga för att leta efter vatten på månen 2009? | 0) De kraschade ett raketsteg i en krater / 1) De smälte marken med laser / 2) De borrade med en robot / 3) De skickade dit en rover
+ryme-0207 [Som en droppe] Varför har stora nedslagskratrar ofta en topp i mitten? | 0) Meteoriten sticker upp ur marken / 1) Vinden blåser dit sand / 2) Marken studsar upp efter smällen / 3) Regnvatten lämnar salt där
+ryme-0208 [Räkna hål] Vad kan forskare ta reda på om en planets yta genom att räkna kratrarna? | 0) Hur tung den är / 1) Hur varm den är / 2) Hur gammal den är / 3) Vilken färg den hade förr
+ryme-0209 [Kallt vatten] Vad bildas ofta i en gammal nedslagskrater på jorden? | 0) En vulkan / 1) En glaciär / 2) En öken / 3) En sjö
+ryme-0210 [Smutsig snöboll] Vilken färg har en komets kärna egentligen? | 0) Klarvit / 1) Knallgul / 2) Nästan svart / 3) Ljusblå
+ryme-0211 [Rymdens vattenbud] Vad kan kometer ha fört med sig till den unga jorden, enligt många forskare? | 0) Vatten till haven / 1) Syre till luften / 2) Salt till bergen / 3) Lava till vulkanerna
+ryme-0212 [Sten eller is?] Vad är den stora skillnaden mellan en asteroid och en komet? | 0) Asteroiden lyser själv / 1) Kometen är alltid äldre / 2) Kometen har mycket is / 3) Asteroiden är alltid större
+ryme-0213 [Större än solen] Vilken del av en komet kan bli större än solen, trots att kärnan är liten? | 0) Kratrarna / 1) Skuggan / 2) Gashöljet runt kärnan / 3) Isen i kärnan
+ryme-0214 [Namnsdag] Vem brukar en nyupptäckt komet få sitt namn efter? | 0) En stjärnbild / 1) Upptäckarens hemstad / 2) Den som upptäckte den / 3) En grekisk gud
+ryme-0215 [Konst i rymden] Varför döptes en kometsond till Giotto, efter en italiensk målare? | 0) Han upptäckte en komet / 1) Han ritade rymdsonden / 2) Han uppfann teleskopet / 3) Han hade målat en komet
+ryme-0216 [Komet i Eurovision] Vilket lands Eurovisionbidrag 1986 handlade om Halleys komet? | 0) Spaniens / 1) Turkiets / 2) Irlands / 3) Norges
+ryme-0217 [Emil och kometen] I vilken stad oroar sig invånarna för en komet i en av Astrid Lindgrens Emilböcker? | 0) Eksjö / 1) Hultsfred / 2) Kalmar / 3) Vimmerby
+ryme-0218 [Solsystemet i Sverige] I vilken stad hamnar solsystemets yttre gräns i skalmodellen Sweden Solar System? | 0) Malmö / 1) Örebro / 2) Göteborg / 3) Kiruna
+ryme-0219 [Solsystemet i Sverige] Vad gjorde professorn Nils Brenning när han fick idén till Sweden Solar System? | 0) Höll en föreläsning på KTH / 1) Flög in över Stockholm / 2) Cyklade förbi Globen / 3) Åkte tunnelbana
+ryme-0220 [Solsystemet i Sverige] I vilken djurpark invigdes modellen av Uranus i Sweden Solar System 1998? | 0) Kolmården / 1) Skansen / 2) Furuvik / 3) Borås djurpark
+ryme-0221 [Tungt fynd] Vad är de berömda meteoriterna från Muonionalusta i Pajala mest gjorda av? | 0) Glas / 1) Is / 2) Järn / 3) Kalksten
+ryme-0222 [Nyårssmäll] När föll Hesslemeteoriten, det första meteoritnedslag som bevittnats i Sverige? | 0) Julafton 1968 / 1) Nyårsdagen 1869 / 2) Påskdagen 1719 / 3) Midsommarafton 1523
+ryme-0223 [Himmelskt järn] Vad gjorde inuiter på Grönland med järnet från Kap York-meteoriterna? | 0) Kyrkklockor / 1) Verktyg och harpuner / 2) Smycken till kungen / 3) Kanoner
+ryme-0224 [Tung last] Vad var Robert Peary tvungen att bygga på Grönland för att få med sig jättemeteoriterna? | 0) En järnväg / 1) Ett flygfält / 2) En lyftballong / 3) En damm
+ryme-0225 [Två solar] Vad är speciellt med himlen sedd från planeten Kepler-16b? | 0) Där är det aldrig natt / 1) Där syns jorden / 2) Där finns inga stjärnor / 3) Där finns två solar
+ryme-0226 [Het värld] Hur långt är ett år på den glödheta planeten 55 Cancri e? | 0) 18 dagar / 1) 18 år / 2) 18 timmar / 3) 18 månader
+ryme-0227 [Granne i rymden] Vad är speciellt med planeten Proxima Centauri b? | 0) Den saknar stjärna helt / 1) Den är den största man känner till / 2) Den är den närmaste vid en annan stjärna / 3) Den har ringar som Saturnus
+ryme-0228 [Långt härifrån] Vad är en exomåne? | 0) En konstgjord måne / 1) En måne kring en planet vid en annan stjärna / 2) En måne som har exploderat / 3) En måne utan planet
+ryme-0229 [Stilla sjöar] Hur höga var vågorna som forskare trodde sig se på sjöar på Saturnus måne Titan? | 0) 150 meter / 1) 15 meter / 2) 1,5 centimeter / 3) 1,5 meter
+ryme-0230 [Antikens planeter] Vilka himlakroppar räknade de gamla grekerna som planeter, till skillnad från oss? | 0) Pluto och Ceres / 1) Solen och månen / 2) Uranus och Neptunus / 3) Sirius och Vega
+ryme-0231 [Två i samma smäll] Vilka två himlakroppar kretsade rymdsonden Dawn kring, den ena efter den andra? | 0) Pluto och Charon / 1) Vesta och Ceres / 2) Mars och Phobos / 3) Jupiter och Saturnus
+ryme-0232 [Trollslända] Vad för slags farkost är Dragonfly, som NASA utvecklar för månen Titan? | 0) Ett segelflygplan / 1) En drönare med propellrar / 2) En ubåt / 3) En larvfotsbil
+ryme-0233 [Leksaker i rymden] Vad fick följa med ombord på rymdsonden Juno till Jupiter? | 0) Ett schackspel / 1) En nallebjörn / 2) Tre Legofigurer / 3) En fotboll
+ryme-0234 [Rymdens saft] Vad ska ESA:s rymdsond Juice undersöka när den når Jupiter? | 0) Planetens fruktbara jord / 1) Vulkanerna på Io / 2) Kometer nära solen / 3) Planetens isiga månar
+ryme-0235 [Kraschlandning] Hur slutade rymdsonden Messengers uppdrag vid Merkurius 2015? | 0) Den landade mjukt i en krater / 1) Den brann upp i solen / 2) Den flög hem igen / 3) Den kraschades mot ytan
+ryme-0236 [Falskt alarm] Vad visade sig en liten asteroid som var på väg att passera nära jorden i november 2007 vara? | 0) En bit av månen / 1) Rymdsonden Rosetta / 2) Rymdstationen ISS / 3) En väderballong
+ryme-0237 [Stjärnfotografer] Vilket hjälpmedel gjorde det på 1890-talet mycket lättare att upptäcka asteroider? | 0) Radarn / 1) Telefonen / 2) Kameran / 3) Datorn
+ryme-0238 [Öknamn] Vad kallade irriterade astronomer förr asteroiderna, som det fanns så många av? | 0) Solens smulor / 1) Himlens fräknar / 2) Rymdens småsten / 3) Stjärnhimlens ohyra
+ryme-0239 [Nordiskt i rymden] Vilken plats ur nordisk mytologi har gett namn åt Callistos näst största krater? | 0) Jotunheim / 1) Utgård / 2) Hel / 3) Asgård
+ryme-0240 [Långt bort] Ungefär hur lång tid tar det för solens ljus att nå Neptunus? | 0) 4 dagar / 1) 4 sekunder / 2) 4 timmar / 3) 4 år
+ryme-0241 [Genom molnen] Hur kunde rymdsonden Magellan kartlägga Venus yta trots det täta molntäcket? | 0) Med radar / 1) Med en landare som körde runt / 2) Med strålkastare / 3) Med värmekamera på en ballong
+ryme-0242 [Tupplur i rymden] Vad gjorde rymdsonden Rosetta åren 2011–2013 på väg mot sin komet? | 0) Samlade is / 1) Kretsade runt Mars / 2) Låg i dvala / 3) Lagade sin motor
+ryme-0243 [Plask!] Vad kan ett stort meteoritnedslag i havet orsaka? | 0) Ebb / 1) Månförmörkelser / 2) Tsunamier / 3) Norrsken
+ryme-0244 [Flottan i rymden] Vad kallas den grupp rymdsonder som mötte Halleys komet i mars 1986? | 0) Halleys eskort / 1) Kometklubben / 2) Stjärnflottan / 3) Halleys armada
+ryme-0245 [Fart på färden] Vilken planets dragningskraft gav rymdsonden New Horizons extra fart mot Pluto? | 0) Merkurius / 1) Venus / 2) Jupiters / 3) Mars
+ryme-0246 [Gott om plats] Varför har Mars nästan lika stor landyta som jorden, trots att planeten är mycket mindre? | 0) Mars saknar hav / 1) Mars växer varje år / 2) Mars har fler berg / 3) Mars är platt
+ryme-0247 [Långsamt farväl] Vad händer sakta med avståndet mellan jorden och månen? | 0) Det ökar på sommaren och minskar på vintern / 1) Det blir mindre / 2) Det är alltid exakt lika stort / 3) Det blir större
+ryme-0248 [Håll utkik] Ungefär hur ofta går det att se en komet med blotta ögat från jorden? | 0) En gång i veckan / 1) Vart trehundrade år / 2) En gång om året / 3) Vart femtionde år
+ryme-0249 [Slocknad skönhet] Vad blir kvar av en komet när all is har dunstat bort? | 0) En mörk klump som liknar en asteroid / 1) Ingenting alls / 2) En liten stjärna / 3) En ring runt solen
+ryme-0250 [Planet med faser] Vad har planeten Merkurius gemensamt med månen, sedd genom teleskop från jorden? | 0) Den har ringar / 1) Den visar alltid samma sida / 2) Den har faser / 3) Den är blå

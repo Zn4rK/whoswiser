@@ -1,0 +1,381 @@
+{
+ "duplicates": [
+  {
+   "keep": "myta-0151",
+   "drop": "myte-0043",
+   "note": "Kassandra blir aldrig trodd, omvänt"
+  },
+  {
+   "keep": "myta-0226",
+   "drop": "myte-0068",
+   "note": "penaterna vakar över hem och härd"
+  },
+  {
+   "keep": "myta-0021",
+   "drop": "myte-0070",
+   "note": "Artemis är Apollons tvilling"
+  },
+  {
+   "keep": "myta-0028",
+   "drop": "myte-0105",
+   "note": "gudaparet Afrodite/Venus och Hefaistos/Vulcanus"
+  },
+  {
+   "keep": "myta-0176",
+   "drop": "myte-0093",
+   "note": "påfågeln som Heras fågel"
+  },
+  {
+   "keep": "myta-0212",
+   "drop": "myte-0152",
+   "note": "Selene är grekernas mångudinna"
+  },
+  {
+   "keep": "myta-0097",
+   "drop": "myte-0133",
+   "note": "gorgonernas ormhår"
+  },
+  {
+   "keep": "myta-0204",
+   "drop": "myte-0107",
+   "note": "Zeus som tjur med Europa"
+  },
+  {
+   "keep": "mytb-0075",
+   "drop": "myte-0160",
+   "note": "sfinxen har lejonkropp"
+  },
+  {
+   "keep": "mytb-0021",
+   "drop": "mytf-0180",
+   "note": "valkyrior väljer ut de stupade"
+  },
+  {
+   "keep": "mytc-0176",
+   "drop": "mytf-0220",
+   "note": "europeiska drakar sprutar eld, inte kinesiska"
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "myte-0091",
+   "because_of": "myta-0019",
+   "note": "Athena gav olivträdet"
+  },
+  {
+   "reword": "myte-0131",
+   "because_of": "myta-0099",
+   "note": "kallar Pegasos den bevingade hästen"
+  },
+  {
+   "reword": "myte-0130",
+   "because_of": "myta-0099",
+   "note": "pegasen är en bevingad häst"
+  },
+  {
+   "reword": "myta-0086",
+   "because_of": "myte-0001",
+   "note": "nämner Augias stall"
+  },
+  {
+   "reword": "myte-0004",
+   "because_of": "myta-0105",
+   "note": "ariadnetråd avslöjar trådnystanet"
+  },
+  {
+   "reword": "myte-0144",
+   "because_of": "kul-0280",
+   "note": "cyklopen Polyfemos"
+  },
+  {
+   "reword": "myte-0009",
+   "because_of": "myta-0131",
+   "note": "Eris är osämjans gudinna"
+  },
+  {
+   "reword": "myte-0228",
+   "because_of": "myta-0184",
+   "note": "Elyseiska fälten är goda själars hem"
+  },
+  {
+   "reword": "myte-0018",
+   "because_of": "myta-0056",
+   "note": "Nemesis straffade människor"
+  },
+  {
+   "reword": "myte-0032",
+   "because_of": "myta-0133",
+   "note": "Afrodites muta i skönhetstävlingen"
+  },
+  {
+   "reword": "myta-0162",
+   "because_of": "myte-0168",
+   "note": "Odysseus förklädd till tiggare"
+  },
+  {
+   "reword": "myte-0089",
+   "because_of": "myta-0029",
+   "note": "smidesguden Hefaistos"
+  },
+  {
+   "reword": "myte-0094",
+   "because_of": "myta-0014",
+   "note": "Hera är Zeus hustru"
+  },
+  {
+   "reword": "myte-0095",
+   "because_of": "kul-0029",
+   "note": "Poseidon är havets gud"
+  },
+  {
+   "reword": "myte-0099",
+   "because_of": "myta-0031",
+   "note": "Semele är Dionysos mor"
+  },
+  {
+   "reword": "myta-0067",
+   "because_of": "myte-0102",
+   "note": "tre ödesgudinnor"
+  },
+  {
+   "reword": "myte-0122",
+   "because_of": "kul-0283",
+   "note": "Jason och det gyllene skinnet"
+  },
+  {
+   "reword": "myte-0123",
+   "because_of": "kul-0283",
+   "note": "Jason och det gyllene skinnet"
+  },
+  {
+   "reword": "myte-0123",
+   "because_of": "myta-0116",
+   "note": "Medea hjälpte Jason"
+  },
+  {
+   "reword": "myte-0124",
+   "because_of": "myta-0115",
+   "note": "Kolchis var Jasons mål"
+  },
+  {
+   "reword": "myta-0102",
+   "because_of": "myte-0135",
+   "note": "Perseus dödade sin morfar"
+  },
+  {
+   "reword": "myte-0138",
+   "because_of": "myta-0126",
+   "note": "Orfeus spelade lyra"
+  },
+  {
+   "reword": "myte-0137",
+   "because_of": "myta-0125",
+   "note": "Orfeus hustru Eurydike"
+  },
+  {
+   "reword": "myta-0205",
+   "because_of": "myte-0140",
+   "note": "Leda och svanen"
+  },
+  {
+   "reword": "myte-0141",
+   "because_of": "myta-0063",
+   "note": "Zeus rövade Ganymedes"
+  },
+  {
+   "reword": "myte-0143",
+   "because_of": "myta-0200",
+   "note": "kung Pygmalion och statyn"
+  },
+  {
+   "reword": "myte-0145",
+   "because_of": "myta-0202",
+   "note": "Midas har åsneöron"
+  },
+  {
+   "reword": "myte-0146",
+   "because_of": "myta-0201",
+   "note": "Midas gör allt till guld"
+  },
+  {
+   "reword": "myte-0151",
+   "because_of": "myta-0207",
+   "note": "vildsvin dödade Adonis"
+  },
+  {
+   "reword": "myte-0154",
+   "because_of": "myta-0194",
+   "note": "solguden Helios"
+  },
+  {
+   "reword": "myte-0161",
+   "because_of": "myta-0228",
+   "note": "damoklessvärd"
+  },
+  {
+   "reword": "myte-0164",
+   "because_of": "myta-0088",
+   "note": "hesperidernas gyllene äpplen"
+  },
+  {
+   "reword": "myta-0172",
+   "because_of": "myte-0174",
+   "note": "bockliknande satyrer"
+  },
+  {
+   "reword": "myte-0183",
+   "because_of": "myta-0042",
+   "note": "Psyche och Amor"
+  },
+  {
+   "reword": "myte-0206",
+   "because_of": "kul-0271",
+   "note": "Janus har två ansikten"
+  },
+  {
+   "reword": "myte-0210",
+   "because_of": "myte-0193",
+   "note": "Chronos som Fader Tid"
+  },
+  {
+   "reword": "myte-0213",
+   "because_of": "myta-0195",
+   "note": "gudarna äter ambrosia"
+  },
+  {
+   "reword": "myta-0135",
+   "because_of": "myte-0218",
+   "note": "Helena fördes bort till Troja"
+  },
+  {
+   "reword": "myte-0236",
+   "because_of": "myta-0210",
+   "note": "Deukalion och floden"
+  },
+  {
+   "reword": "myta-0060",
+   "because_of": "myte-0242",
+   "note": "herdeguden Pan"
+  },
+  {
+   "reword": "myta-0061",
+   "because_of": "myte-0242",
+   "note": "herdeguden Pan"
+  },
+  {
+   "reword": "myta-0040",
+   "because_of": "myte-0250",
+   "note": "Apollon fick lyran"
+  },
+  {
+   "reword": "myte-0114",
+   "because_of": "kul-0272",
+   "note": "tolv stordåd"
+  },
+  {
+   "reword": "myte-0231",
+   "because_of": "myta-0248",
+   "note": "vinguden Dionysos"
+  },
+  {
+   "reword": "myte-0177",
+   "because_of": "myta-0248",
+   "note": "vinguden Dionysos"
+  },
+  {
+   "reword": "myte-0101",
+   "because_of": "myta-0193",
+   "note": "krigsguden Ares"
+  },
+  {
+   "reword": "myte-0100",
+   "because_of": "myta-0193",
+   "note": "krigsguden Ares"
+  },
+  {
+   "reword": "myte-0086",
+   "because_of": "myta-0242",
+   "note": "kärleksgudinnan Afrodite"
+  },
+  {
+   "reword": "mytf-0071",
+   "because_of": "mytf-0007",
+   "note": "Josef tydde drömmen"
+  },
+  {
+   "reword": "mytf-0011",
+   "because_of": "mytb-0220",
+   "note": "tio plågor"
+  },
+  {
+   "reword": "mytf-0010",
+   "because_of": "mytb-0220",
+   "note": "tio plågor"
+  },
+  {
+   "reword": "mytf-0016",
+   "because_of": "mytb-0192",
+   "note": "Simsons styrka i håret"
+  },
+  {
+   "reword": "mytf-0020",
+   "because_of": "mytb-0253",
+   "note": "den vise kung Salomo"
+  },
+  {
+   "reword": "mytf-0060",
+   "because_of": "mytf-0205",
+   "note": "Gabriel vid bebådelsen"
+  },
+  {
+   "reword": "mytf-0123",
+   "because_of": "mytb-0237",
+   "note": "Storsjöodjuret och Jämtland"
+  },
+  {
+   "reword": "mytf-0136",
+   "because_of": "mytb-0227",
+   "note": "Platon om Atlantis"
+  },
+  {
+   "reword": "mytf-0168",
+   "because_of": "mytb-0042",
+   "note": "Sigurd och drakblodet"
+  },
+  {
+   "reword": "mytf-0171",
+   "because_of": "mytb-0030",
+   "note": "Ask och Embla som första människor"
+  },
+  {
+   "reword": "mytf-0181",
+   "because_of": "kul-0257",
+   "note": "misteln skadar Balder"
+  },
+  {
+   "reword": "mytf-0186",
+   "because_of": "kul-0252",
+   "note": "Tors bockar"
+  },
+  {
+   "reword": "mytf-0194",
+   "because_of": "mytb-0032",
+   "note": "Tor klädde ut sig till Freja"
+  },
+  {
+   "reword": "mytf-0231",
+   "because_of": "kul-0028",
+   "note": "Odens häst heter Sleipner"
+  },
+  {
+   "reword": "mytf-0204",
+   "because_of": "mytb-0223",
+   "note": "Jesus född i Betlehem"
+  },
+  {
+   "reword": "mytf-0134",
+   "because_of": "mytf-0245",
+   "note": "övergivet spökskepp"
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+REWORD bara-0026: Vilken figur i Alice i Underlandet är känd för sitt breda grin? | options: Cheshirekatten / Hjärter dam / Falska sköldpaddan / Kålmasken | correct: Cheshirekatten
+   GIVES AWAY bare-0142: Vad blir kvar sist när Cheshirekatten tonar bort? → Leendet
+   note: 'breda grin' ger svaret Leendet
+REWORD bare-0018: Vad har tekannan Mrs. Potts son Chip blivit förvandlad till? | options: En sked / En sockerskål / En tekopp / En äggkopp | correct: En tekopp
+   GIVES AWAY barb-0614: Vad förvandlas slottets tjänare till i Skönheten och odjuret? → Hushållssaker
+   note: tekannan Mrs. Potts och förvandling
+REWORD bare-0023: Hur lurar dalmatinerna Cruella de Vil när de flyr mot London? | options: De rullar sig i sot / De simmar över Themsen / De klär ut sig till får / De gömmer sig i snön | correct: De rullar sig i sot
+   GIVES AWAY barb-0206: I vilken stad bor dalmatinern Pongo i Disneys film från 1961? → London
+   note: flykten mot London nämns
+REWORD bare-0036: Hur hypnotiserar ormen Kaa sina offer i Disneys Djungelboken? | options: Med ögonen / Med en dans / Med svansen / Med en visslande sång | correct: Med ögonen
+   GIVES AWAY barb-0615: Vilket djur är Kaa i Disneys Djungelboken? → En pytonorm
+   note: 'ormen Kaa'
+REWORD bare-0068: Vilket bilmärke är Sally, som Blixten McQueen blir kär i? | options: Volkswagen / Ferrari / Porsche / Jaguar | correct: Porsche
+   GIVES AWAY barb-0229: Vad heter den kaxiga racerbilen som kraschar in i Kylarköping i Pixars Bilar? → Blixten McQueen
+   note: Blixten McQueen nämns
+REWORD bare-0069: Vad heter Blixten McQueens bästa vän, som råkar bli inblandad i ett spionäventyr? | options: Guido / Bärgarn / Finn McMissile / Doc Hudson | correct: Bärgarn
+   GIVES AWAY barb-0229: Vad heter den kaxiga racerbilen som kraschar in i Kylarköping i Pixars Bilar? → Blixten McQueen
+   note: Blixten McQueen nämns
+REWORD bare-0075: Vilken känsla finns i Rileys huvud tillsammans med glädje, ilska, avsky och rädsla? | options: Vemod / Avund / Skam / Förvåning | correct: Vemod
+   GIVES AWAY barb-0234: Hur många känslor styr i flickans huvud i Pixars Insidan ut från 2015? → Fem
+   note: räknar upp fyra känslor utöver den femte
+REWORD bare-0108: Vad äter Guldlock upp hos de tre björnarna? | options: Gröt / Honung / Pannkakor / Soppa | correct: Gröt
+   GIVES AWAY bara-0245: Vilka bor i huset i skogen som Guldlock smyger in i? → Tre björnar
+   note: 'de tre björnarna' nämns
+REWORD bare-0123: Hur många bröder förvandlas till svanar i H.C. Andersens De vilda svanarna? | options: Elva / Sju / Tre / Nio | correct: Elva
+   GIVES AWAY bard-0117: Vilken av dessa sagor skrev H.C. Andersen? → De vilda svanarna
+   note: De vilda svanarna anges som H.C. Andersens
+REWORD bare-0130: Vad har Aladdin, förutom lampan, som också kan kalla fram en ande i den gamla sagan? | options: En flöjt / En ring / En turban / En sabel | correct: En ring
+   GIVES AWAY bara-0134: Vad ska Aladdin hämta åt trollkarlen i den magiska grottan? → En oljelampa
+   note: Aladdins lampa nämns
+REWORD bare-0133: Vad har den tredje grisen ställt under skorstenen när vargen klättrar ner? | options: En gryta med kokande vatten / En säck med stenar / En hög med nässlor / En rävsax | correct: En gryta med kokande vatten
+   GIVES AWAY bara-0248: Hur försöker vargen ta sig in i den tredje grisens hus? → Genom skorstenen
+   note: vargen klättrar ner genom skorstenen
+REWORD bare-0143: Hur låter det när fen Tingeling talar i berättelserna om Peter Pan? | options: Som fågelkvitter / Som en gnisslande dörr / Som en flöjt / Som bjällror | correct: Som bjällror
+   GIVES AWAY kul-0096: Vad heter fen som följer Peter Pan? → Tingeling
+   note: fen Tingeling och Peter Pan nämns
+REWORD bare-0144: Vad behövs, förutom tro, för att barnen ska kunna flyga med Tingeling i Disneys Peter Pan? | options: Ett par vingar / En fjäder / Hennes magiska stoft / En trollformel | correct: Hennes magiska stoft
+   GIVES AWAY kul-0096: Vad heter fen som följer Peter Pan? → Tingeling
+   note: Tingeling och Peter Pan nämns
+REWORD bare-0145: Vad blir Harry Potter uttagen till första året på Hogwarts, fast han är för ung? | options: Duellklubben / Quidditchlaget / Skolkören / Drakjakten | correct: Quidditchlaget
+   GIVES AWAY bara-0257: Vad heter skolan för häxkonster och trolldom som Harry Potter går på? → Hogwarts
+   note: Harry Potters skola Hogwarts nämns
+REWORD bare-0159: Vad heter skolorna som möter Hogwarts i den magiska trekampen? | options: Azkaban och Gringotts / Ilvermorny och Uagadou / Ravenclaw och Hufflepuff / Beauxbatons och Durmstrang | correct: Beauxbatons och Durmstrang
+   GIVES AWAY bara-0257: Vad heter skolan för häxkonster och trolldom som Harry Potter går på? → Hogwarts
+   note: skolan Hogwarts nämns
+REWORD bare-0160: Hur tar sig Harry och Ron till Hogwarts när de missar tåget inför andra skolåret? | options: I en flygande bil / Genom en öppen spis / På en drake / På kvastar | correct: I en flygande bil
+   GIVES AWAY bara-0257: Vad heter skolan för häxkonster och trolldom som Harry Potter går på? → Hogwarts
+   note: Harry och skolan Hogwarts nämns
+REWORD bare-0171: Hur skapar lejonet Aslan landet Narnia? | options: Han sjunger fram det / Han skriver ner det / Han drömmer fram det / Han målar det | correct: Han sjunger fram det
+   GIVES AWAY kul-0094: Vad heter lejonet i C.S. Lewis böcker om Narnia? → Aslan
+   note: 'lejonet Aslan'
+REWORD bare-0181: Hur många gyllene biljetter finns gömda i Willy Wonkas chokladkakor? | options: Tre / Fem / Sju / Tio | correct: Fem
+   GIVES AWAY bara-0038: Vad hittar Kalle i Kalle och chokladfabriken som ger honom tillträde till fabriken? → En gyllene biljett
+   note: 'gyllene biljetter' nämns
+   GIVES AWAY kul-0135: Vad heter chokladfabrikören i Roald Dahls Kalle och chokladfabriken? → Willy Wonka
+   note: Willy Wonkas choklad nämns
+REWORD bare-0182: Vad blir flickan som tuggar Willy Wonkas nya tuggummi förvandlad till? | options: En karamell / Ett blåbär / Ett äpple / En chokladkaka | correct: Ett blåbär
+   GIVES AWAY kul-0135: Vad heter chokladfabrikören i Roald Dahls Kalle och chokladfabriken? → Willy Wonka
+   note: Willy Wonka nämns
+REWORD bare-0183: Vilka djur sorterar bort dåliga nötter i Willy Wonkas fabrik? | options: Ekorrar / Papegojor / Möss / Apor | correct: Ekorrar
+   GIVES AWAY kul-0135: Vad heter chokladfabrikören i Roald Dahls Kalle och chokladfabriken? → Willy Wonka
+   note: Willy Wonkas fabrik nämns
+REWORD bare-0184: Vad får Kalle till slut av Willy Wonka? | options: En resa runt jorden / Chokladfabriken / Choklad för hela livet / En påse guld | correct: Chokladfabriken
+   GIVES AWAY kul-0135: Vad heter chokladfabrikören i Roald Dahls Kalle och chokladfabriken? → Willy Wonka
+   note: Kalle och Willy Wonka nämns
+REWORD bare-0185: Vad blåser Stora Vänliga Jätten in till sovande barn i Roald Dahls bok? | options: Goda drömmar / Vaggvisor / Glitter / Varm luft | correct: Goda drömmar
+   GIVES AWAY bara-0037: Vad står förkortningen SVJ för i Roald Dahls bok med samma namn? → Stora Vänliga Jätten
+   note: Stora Vänliga Jätten nämns
+REWORD bare-0193: Vad klär Grinchen ut sig till när han ska stjäla julen? | options: En ren / En snögubbe / En brevbärare / Jultomten | correct: Jultomten
+   GIVES AWAY bara-0007: Vilken figur av Dr. Seuss stjäl julen? → Grinchen
+   note: Grinchen stjäl julen
+REWORD bare-0201: Varför hamnar Padda i fängelse i Det susar i säven? | options: Han fuskar på kapplöpning / Han eldar upp ett slott / Han kör bil som en vettvilling / Han stjäl juveler | correct: Han kör bil som en vettvilling
+   GIVES AWAY bara-0017: Vilket djur är den skrytsamme bilentusiasten i Det susar i säven? → En padda
+   note: Padda och bilkörning i Det susar i säven
+REWORD bare-0225: Vad arbetar Stålmannen som när han är Clark Kent? | options: Brandman / Journalist / Polis / Läkare | correct: Journalist
+   GIVES AWAY barb-0441: Vad heter Stålmannen i det vanliga livet? → Clark Kent
+   note: Clark Kent nämns
+REWORD barf-0107: Varför tror folket i Bengali att Fantomen är odödlig? | options: Han är en robot / Rollen går i arv från far till son / Han har nio liv / Han dricker ur en magisk källa | correct: Rollen går i arv från far till son
+   GIVES AWAY barb-0440: I vilket fiktivt land bor Fantomen i den svenska översättningen? → Bengali
+   note: Bengali nämns
+REWORD barf-0138: Hur satt hjulen på vanliga rullskridskor innan inlines kom på 1980-talet? | options: Tre på rad / Två och två / Ett fram och ett bak / I en ring | correct: Två och två
+   GIVES AWAY barc-0197: Vad kallas rullskridskor där alla hjul sitter på rad? → Inlines
+   note: inlines nämns som rullskridskor
+REWORD barf-0228: Vad börjar den som letar med att göra i kurragömma? | options: Blunda och räkna / Släcka lampan / Gömma en burk / Ropa allas namn | correct: Blunda och räkna
+   GIVES AWAY barb-0621: Vad heter barnleken där en deltagare letar efter de andra som har gömt sig? → Kurragömma
+   note: 'den som letar i kurragömma'
+REWORD barf-0229: Vad behöver man, förutom en krita, för att hoppa hage? | options: En boll / Ett rep / En sten / En tärning | correct: En sten
+   GIVES AWAY barb-0620: Vilken lek går ut på att hoppa på numrerade rutor ritade på marken? → Hoppa hage
+   note: hoppa hage med krita nämns
+REWORD dju-0091: Vilket år kallas året utan sommar, efter vulkanen Tamboras utbrott? | options: 1816 / 1783 / 1815 / 1883 | correct: 1816
+   GIVES AWAY natf-0052: Vad hindrade solljuset från att nå jorden under det så kallade året utan sommar på 1800-talet? → Vulkanisk aska
+   note: året utan sommar och vulkanutbrott
+REWORD dju-0126: I vilket landskap finns den tusenåriga Kvilleken, även kallad Rumskullaeken? | options: Östergötland / Skåne / Uppland / Småland | correct: Småland
+   GIVES AWAY nate-0233: Ungefär hur gammal kan en ek bli? → Tusen år
+   note: tusenårig ek
+REWORD djua-0176: Från vilket vilt kameldjur härstammar laman? | options: Baktrisk kamel / Dromedar / Vikunja / Guanaco | correct: Guanaco
+   GIVES AWAY djue-0073: Vilken djurfamilj tillhör laman? → Kameldjur
+   note: laman kallas kameldjur
+REWORD djue-0001: Till vilken grupp av djur hör gnun, som drar fram i väldiga hjordar i Afrika? | options: Kameldjur / Antiloper / Hästdjur / Svindjur | correct: Antiloper
+   GIVES AWAY djua-0147: Vilka djur bildar i Serengeti den största ansamlingen av stora vilda däggdjur på jorden? → Strimmiga gnuer
+   note: gnuns väldiga hjordar
+REWORD djue-0030: Till vilka fåglar hör maraboun, som ofta äter as på Afrikas savanner? | options: Storkar / Pelikaner / Gamar / Tranor | correct: Storkar
+   GIVES AWAY djuf-0115: Varför försvann storken från Marabous choklad på 1960-talet? → Den äter döda djur
+   note: marabou äter as
+REWORD djue-0051: Vilken färg har den tasmanska djävulens päls? | options: Gulbrun / Vit / Röd / Svart | correct: Svart
+   GIVES AWAY dju-0006: Vilket köttätande pungdjur förekommer i dag bara på Tasmanien? → Pungdjävul
+   note: tasmanska djävulen nämns
+REWORD djue-0056: Vilken fågelgrupp tillhör den skrattande kokaburran? | options: Papegojor / Kungsfiskare / Ugglor / Kråkfåglar | correct: Kungsfiskare
+   GIVES AWAY djua-0118: Vilken australisk fågel är känd för ett läte som låter som ett skratt? → Kokaburra
+   note: skrattande kokaburran
+REWORD djue-0114: Vad har myskhjortens hane i stället för horn? | options: Sporrar på benen / Långa hörntänder / Taggar på ryggen / En benklubba | correct: Långa hörntänder
+   GIVES AWAY djuf-0174: Från vilket slags djur kom parfymämnet mysk ursprungligen? → Hjortdjur
+   note: myskhjorten
+REWORD djue-0115: Vad liknar fläckarna på påfågelhanens långa stjärttäckare? | options: Blad / Stjärnor / Ögon / Hjärtan | correct: Ögon
+   GIVES AWAY djua-0212: Vilken fågelhane har de längsta stjärttäckarna av alla fåglar? → Påfågel
+   note: påfågelns långa stjärttäckare
+REWORD djue-0120: Vilken säl anses vara isbjörnens viktigaste byte? | options: Munksäl / Vikare / Sjöelefant / Sjöleopard | correct: Vikare
+   GIVES AWAY djua-0230: Vad är isbjörnens huvudföda? → Säl
+   note: säl som isbjörnens byte
+REWORD djue-0144: Vilka av knölvalarna är det som sjunger de långa valsångerna? | options: De äldsta i flocken / Ungarna / Hanarna / Honorna | correct: Hanarna
+   GIVES AWAY dju-0032: Vilken val är välkänd för sina språng över vattenytan och för sin sång? → Knölval
+   note: knölvalens sång
+REWORD djue-0156: Varför kallas den jättelika klumpfisken också solfisk? | options: Den har strålformiga fenor / Den är klargul / Den ligger vid ytan i lugnt väder / Den lyser i mörkret | correct: Den ligger vid ytan i lugnt väder
+   GIVES AWAY djub-0002: Vilken fisk räknas som den största nu levande benfisken, med en genomsnittsvikt på över ett ton? → Klumpfisk
+   note: jättelika klumpfisken
+REWORD djue-0175: Hur långt kan en skunk ibland spruta sin stinkande vätska? | options: Sex meter / En meter / Tjugo centimeter / Trettio meter | correct: Sex meter
+   GIVES AWAY dju-0039: Vilket djur vänder baken mot angriparen och sprutar en illaluktande vätska? → Skunk
+   note: skunk sprutar stinkande vätska
+REWORD djue-0177: Vad har den röda fågeln kardinal fått sitt namn efter? | options: Ett rött vin / En amerikansk general / Kyrkans män i röda kläder / En röd blomma | correct: Kyrkans män i röda kläder
+   GIVES AWAY djuf-0119: Vilken röd fågel är symbol för hela sju amerikanska delstater? → Röd kardinal
+   note: röda fågeln kardinal nämns
+REWORD djue-0190: Vad har både bockar och getter, men aldrig får? | options: Horn / Klövar / Ull / Skägg | correct: Skägg
+   GIVES AWAY djue-0186: Vad kallas getens hane? → Bock
+   note: bockar och getter nämns ihop
+REWORD djue-0196: Vad kallas ett fågelrede som ligger direkt på marken? | options: Kula / Bale / Stack / Lega | correct: Bale
+   GIVES AWAY djue-0195: Vad kallas en fågels bo med ett annat ord? → Rede
+   note: ordet rede nämns
+REWORD djue-0198: Var har räven sina valpar? | options: I ett ide / I ett rede / I ett gryt / I en stack | correct: I ett gryt
+   GIVES AWAY djue-0247: Vad kallas rävens ungar? → Valpar
+   note: rävens valpar
+REWORD djue-0242: Ungefär hur lång tid om dagen kan jättepandan ägna åt att samla och äta bambu? | options: 3 timmar / 1 timme / 22 timmar / 12 timmar | correct: 12 timmar
+   GIVES AWAY dju-0015: Vad äter jättepandan främst? → Bambu
+   note: jättepandan äter bambu
+REWORD djue-0250: Vad gör näsapan på Borneo gärna, vilket är ovanligt för apor? | options: Sover i grottor / Går på två ben / Simmar / Äter fisk | correct: Simmar
+   GIVES AWAY djua-0037: På vilken ö lever näsapan, vars hanar har en stor hängande näsa? → Borneo
+   note: näsapan på Borneo
+REWORD djuf-0026: Hur fick det belägrade Paris ut sina brevduvor 1870–1871? | options: Med luftballonger / I matvagnar / Med ubåtar / Genom kloakerna | correct: Med luftballonger
+   GIVES AWAY djuc-0203: Vilken tam fågel har avlats och tränats för att flyga hem med meddelanden? → Brevduva
+   note: brevduvor nämns
+REWORD djuf-0115: Varför försvann storken från Marabous choklad på 1960-talet? | options: Den liknade en pelikan / Barn var rädda för den / Den äter döda djur / Arten hade dött ut | correct: Den äter döda djur
+   GIVES AWAY djue-0030: Till vilka fåglar hör maraboun, som ofta äter as på Afrikas savanner? → Storkar
+   note: marabou kallas stork
+REWORD djuf-0124: Vilka fåglar jagade den gigantiska moaörnen på Nya Zeeland? | options: Strutsar / Moafåglar / Pingviner / Kivier | correct: Moafåglar
+   GIVES AWAY djua-0077: I vilket land levde de utdöda moafåglarna? → Nya Zeeland
+   note: moafåglar på Nya Zeeland
+REWORD djuf-0132: Vad var speciellt med den utdöda katten Smilodons hörntänder? | options: De satt i pannan / De var av järn / De var giftiga / De var extremt långa | correct: De var extremt långa
+   GIVES AWAY djub-0160: Till vilken djurfamilj hörde den sabeltandade Smilodon? → Kattdjur
+   note: Smilodon kallas katt
+REWORD djuf-0183: Vad ska man inte göra med en ledarhund som har selen på sig? | options: Hålla upp dörren åt den / Klappa den / Gå förbi den / Titta på den | correct: Klappa den
+   GIVES AWAY djuc-0160: Vad kallas en hund som är tränad att leda människor med synnedsättning? → Ledarhund
+   note: ledarhund nämns
+REWORD fdnb-0060: Hur många livbåtar fanns ombord på Titanic? | options: 32 / 20 / 12 / 48 | correct: 20
+   GIVES AWAY fdnf-0201: Vilket fartygs förlisning 1912 gjorde att livbåtar på allvar slog igenom? → Titanic
+   note: Nämner livbåtar och Titanic
+REWORD fdnb-0067: Vilken oceanångare erövrade Atlantens blå band i båda riktningarna på sin jungfruresa 1952? | options: United States / Normandie / Queen Elizabeth / Queen Mary | correct: United States
+   GIVES AWAY fdnf-0135: Vad får fartyget som snabbast korsar Nordatlanten enligt en gammal tradition? → Atlantens blå band
+   note: Nämner Atlantens blå band
+REWORD fdnb-0133: Mittemot vilken byggnad ligger Hotel Sacher i Wien? | options: Hofburg / Statsoperan / Stefansdomen / Musikverein | correct: Statsoperan
+   GIVES AWAY fdnf-0182: I vilken stad ligger hotellet som gett namn åt chokladtårtan Sachertorte? → Wien
+   note: Nämner Hotel Sacher i Wien
+REWORD fdnb-0180: Efter vilka turister är strandpromenaden Promenade des Anglais i Nice uppkallad? | options: Engelsmän / Ryssar / Tyskar / Amerikaner | correct: Engelsmän
+   GIVES AWAY fdnf-0206: Vid vilken berömd gata i Nice ligger lyxhotellet Negresco? → Promenade des Anglais
+   note: Nämner Promenade des Anglais i Nice
+REWORD fdnc-0016: Hur många avenyer strålar ut från platsen kring Triumfbågen i Paris? | options: Tio / Tolv / Sex / Åtta | correct: Tolv
+   GIVES AWAY geoe-0011: Vilket monument står mitt på platsen i Paris där avenyerna strålar ut som en stjärna? → Triumfbågen
+   note: Texten säger att avenyerna strålar ut från platsen kring Triumfbågen
+REWORD fdne-0015: Varför är Michelingubben vit fast bildäck är svarta? | options: Däckgummi var ljust när han skapades / Han skulle likna en snögubbe / Svart tryckfärg var för dyr / Han var klädd som en kock | correct: Däckgummi var ljust när han skapades
+   GIVES AWAY fdnb-0121: Vilken sorts företag ger ut den röda Michelinguiden med sina restaurangstjärnor? → En däcktillverkare
+   note: Avslöjar att Michelin gör däck
+REWORD fdne-0042: Vilket franskt ord låter det som när man säger bilnamnet Citroën DS högt? | options: Frihet / Gudinna / Drottning / Blixt | correct: Gudinna
+   GIVES AWAY fdna-0035: Vilken futuristisk Citroënmodell presenterades 1955? → Citroën DS
+   note: Nämner Citroën DS
+REWORD fdne-0043: Vilket djur liknade svenskarna Citroën DS vid när de gav den ett smeknamn? | options: En säl / En sköldpadda / En mört / En padda | correct: En padda
+   GIVES AWAY fdna-0035: Vilken futuristisk Citroënmodell presenterades 1955? → Citroën DS
+   note: Nämner Citroën DS
+REWORD fdne-0126: Vad mätte man från början med loggen som gett loggboken dess namn? | options: Farten / Vindstyrkan / Temperaturen / Djupet | correct: Farten
+   GIVES AWAY fdnf-0229: I vad antecknar man vad som händer ombord på ett fartyg under resan? → Loggboken
+   note: Nämner loggboken
+REWORD fdne-0178: Vilken färg har spårvagnarna i Norrköping alltid haft? | options: Röd / Grön / Gul / Blå | correct: Gul
+   GIVES AWAY fdnd-0229: Vilken svensk stad har haft spårvagnar sedan 1904, i dag på en röd och en grön linje? → Norrköping
+   note: Nämner spårvagnarna i Norrköping
+REWORD fdne-0179: Hur länge kunde en östtysk få vänta på att köpa en ny Trabant? | options: Upp till en månad / Upp till 50 år / Upp till 15 år / Upp till 15 dagar | correct: Upp till 15 år
+   GIVES AWAY fdna-0032: I vilket land tillverkades bilen Trabant? → Östtyskland
+   note: Nämner östtysk och Trabant
+REWORD fdne-0180: Vad betyder det latinska ord som ligger bakom bilnamnet Toyota Prius? | options: Framtid / Snabb / Först / Ren | correct: Först
+   GIVES AWAY fdna-0020: Vilken bil blev 1997 den första serietillverkade bilen med både förbränningsmotor och elmotor? → Toyota Prius
+   note: Nämner Toyota Prius
+REWORD fdne-0189: Vilket bilmärke har använt boxermotor i nästan alla sina modeller? | options: Renault / Honda / Ford / Subaru | correct: Subaru
+   GIVES AWAY fdna-0175: Vad kallas en motor med liggande cylindrar på var sin sida om vevaxeln? → Boxermotor
+   note: Nämner boxermotor
+REWORD fdne-0202: Vad syftar ordet tandem på i en tandemcykel? | options: Att två personer uppfann den / Att sadlarna sitter efter varandra / Att den har två styren / Att den väger dubbelt | correct: Att sadlarna sitter efter varandra
+   GIVES AWAY fdna-0153: Vad kallas en cykel byggd för att flera personer ska cykla på den samtidigt? → Tandemcykel
+   note: Nämner tandemcykel
+REWORD fdne-0224: Vad är det för skillnad mellan en brygga och en pir? | options: Piren går bara att nå med båt / Piren är alltid av trä / Under bryggan är det öppet / Bryggan ligger alltid i en sjö | correct: Under bryggan är det öppet
+   GIVES AWAY fdnf-0222: Vad kallas en fast utbyggnad av sten eller betong som sticker ut från stranden? → Pir
+   note: Nämner pir som utbyggnad vid stranden
+REWORD fdne-0229: Vad var det ont om när Karl Drais byggde cykelns föregångare 1817? | options: Trä till vagnar / Järn till hästskor / Mat till hästarna / Folk som kunde gå | correct: Mat till hästarna
+   GIVES AWAY fdna-0149: Vem visade 1817 upp ett tvåhjuligt sparkfordon som räknas som cykelns föregångare? → Karl Drais
+   note: Nämner Karl Drais och 1817
+REWORD fdnf-0014: Vad har gett stranden Copacabana i Rio de Janeiro dess namn? | options: En blomma / Ett kapell / En dans / En cocktail | correct: Ett kapell
+   GIVES AWAY fdnb-0184: I vilken stad ligger den fyra kilometer långa stranden Copacabana? → Rio de Janeiro
+   note: Nämner Copacabana i Rio de Janeiro
+REWORD fdnf-0024: Vilken nobelpristagare har gett namn åt ett kafé i Kairos basar Khan el-Khalili? | options: Orhan Pamuk / Anwar Sadat / Naguib Mahfouz / Wole Soyinka | correct: Naguib Mahfouz
+   GIVES AWAY fdnc-0131: I vilken stad ligger den stora basaren Khan el-Khalili? → Kairo
+   note: Nämner Kairos basar Khan el-Khalili
+REWORD fdnf-0055: Vilken huvudstads flygplats är uppkallad efter uppfinnaren Nikola Tesla? | options: Sofias / Zagrebs / Belgrads / Budapests | correct: Belgrads
+   GIVES AWAY fdna-0079: Efter vilken uppfinnare är biltillverkaren Tesla uppkallad? → Nikola Tesla
+   note: Nämner uppfinnaren Nikola Tesla
+REWORD fdnf-0115: Vilken nationalitet hade Régis Cadier, som grundade Grand Hôtel i Stockholm 1874? | options: Fransman / Schweizare / Belgare / Italienare | correct: Fransman
+   GIVES AWAY fdnc-0225: Vilket år tog Grand Hôtel i Stockholm emot sina första gäster? → 1874
+   note: Nämner att Grand Hôtel grundades 1874
+REWORD fila-0051: I ungefär hur många av sina filmer skymtade Alfred Hitchcock själv förbi i en cameoroll? | options: 35 / 12 / 5 / 50 | correct: 35
+   GIVES AWAY filf-0045: Vad har skådespelaren i en cameoroll oftast för sig i filmen? → Syns bara till helt kort
+   note: says cameo means briefly glimpsed
+REWORD filc-0207: Vilket land var, förutom Italien, vanligt som inspelningsplats för spaghettivästerns? | options: Mexiko / Grekland / Portugal / Spanien | correct: Spanien
+   GIVES AWAY filf-0140: Från vilket land kom de flesta regissörerna bakom spaghettivästern? → Italien
+   note: 'besides Italy' gives the spaghetti western country
+REWORD file-0013: Vem var tänkt för huvudrollen i Snuten i Hollywood från 1984 innan Eddie Murphy fick den? | options: Mel Gibson / Sylvester Stallone / Arnold Schwarzenegger / Bruce Willis | correct: Sylvester Stallone
+   GIVES AWAY filb-0248: Vem spelar Detroitpolisen Axel Foley i Snuten i Hollywood från 1984? → Eddie Murphy
+   note: says Eddie Murphy got the lead in Snuten i Hollywood
+REWORD file-0024: Vad kallas Mavericks navigatör och bäste vän i Top Gun från 1986? | options: Iceman / Merlin / Viper / Goose | correct: Goose
+   GIVES AWAY filb-0006: Vilket smeknamn har Tom Cruises stridspilot i Top Gun från 1986? → Maverick
+   note: names Maverick as the Top Gun pilot
+REWORD file-0033: Var träffas Baby och Johnny i Dirty Dancing från 1987? | options: På ett kryssningsfartyg / På ett semesterpensionat / På en studentbal / På en dansskola i New York | correct: På ett semesterpensionat
+   GIVES AWAY file-0032: Vad kallas den unga Frances Houseman i Dirty Dancing från 1987? → Baby
+   note: calls Frances 'Baby'
+REWORD file-0052: Vad jobbar Deloris med innan hon göms bland nunnorna i En värsting till syster från 1992? | options: Taxichaufför / Nattklubbssångerska / Boxare / Polis | correct: Nattklubbssångerska
+   GIVES AWAY fild-0249: Var göms Whoopi Goldbergs rollfigur undan gangstrar i En värsting till syster från 1992? → I ett nunnekloster
+   note: says Deloris is hidden among nuns
+REWORD file-0053: Vad är det rånarna slår till mot i Tarantinos De hänsynslösa från 1992? | options: Ett konstmuseum / En juvelerarbutik / En bank / Ett kasino | correct: En juvelerarbutik
+   GIVES AWAY filb-0119: Vilken film från 1992 var Quentin Tarantinos första långfilm? → De hänsynslösa
+   note: names De hänsynslösa as Tarantino's 1992 film

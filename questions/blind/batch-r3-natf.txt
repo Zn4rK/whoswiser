@@ -1,0 +1,250 @@
+natf-0001 [Molnspaning] Vad kallas den utbredda toppen på ett stort åskmoln? | 0) Städet / 1) Kronan / 2) Slöjan / 3) Taket
+natf-0002 [Molnspaning] Vad betyder det latinska ord som ingår i molnnamnen cumulus och altocumulus? | 0) Anhopning / 1) Regnskur / 2) Slöja / 3) Hårlock
+natf-0003 [Molnspaning] Vilken fisk har gett namn åt de småfläckiga molnen cirrocumulus? | 0) Sillen / 1) Laxen / 2) Makrillen / 3) Gäddan
+natf-0004 [Vinterord] Vad kallas ovanligt stora snöflingor på svenska? | 0) Lapphandskar / 1) Snöugglor / 2) Vinterfjun / 3) Isblommor
+natf-0005 [Svenska öar] På vilken svensk ö kallas svåra snöstormar för fåk? | 0) Öland / 1) Ven / 2) Gotland / 3) Orust
+natf-0006 [Stormiga smeknamn] Vad döptes den stora snöstormen på USA:s östkust i februari 2010 skämtsamt till? | 0) Snowmageddon / 1) Whiteout City / 2) Frankenstorm / 3) Sharknado
+natf-0007 [Vinterord] Vad kallas den vita isbeläggning som bildas när underkylda små droppar blåser mot klippor och fasader? | 0) Skare / 1) Isbark / 2) Dimfrost / 3) Permafrost
+natf-0008 [Vinterord] Vad syftar trind på i ordet trindsnö, den hagelliknande nederbörden? | 0) Att kornen är genomskinliga / 1) Att kornen är runda / 2) Att den smälter genast / 3) Att den faller på natten
+natf-0009 [I folktron] Vad trodde man förr att kornblixtarna på sensommaren gjorde? | 0) Lockade fram svamparna / 1) Fick säden att mogna / 2) Väckte de döda / 3) Gjorde mjölken sur
+natf-0010 [Skydd mot åska] Vilken metall är den del av åskledaren som sitter i marken ofta gjord av? | 0) Bly / 1) Zink / 2) Koppar / 3) Aluminium
+natf-0011 [Ordens ursprung] Vad betyder grekiskans baros, som ingår i ordet barometer? | 0) Luft / 1) Höjd / 2) Tyngd / 3) Storm
+natf-0012 [Mätinstrument] Varför används sprit i stället för kvicksilver i termometrar för mycket låga temperaturer? | 0) Spriten avdunstar snabbare / 1) Spriten är tyngre än kvicksilver / 2) Spriten är lättare att färga blå / 3) Spriten fryser först vid mycket lägre temperatur
+natf-0013 [Vindar i världen] Från vilken öken för den heta vinden khamsin med sig sand och stoft? | 0) Gobi / 1) Sahara / 2) Atacama / 3) Kalahari
+natf-0014 [Höstväder] Vad bör ha inträffat innan man kan tala om indiansommar? | 0) Den första höststormen / 1) Minst en frostnatt / 2) Årets första snöfall / 3) Minst en vecka med regn
+natf-0015 [På södra halvklotet] Vilken årstid är det i Australien i april? | 0) Vinter / 1) Höst / 2) Sommar / 3) Vår
+natf-0016 [På kartan] Vad kallas området mellan Kräftans och Stenbockens vändkretsar? | 0) Subarktis / 1) Polcirkeln / 2) Tropikerna / 3) Orienten
+natf-0017 [Torrt som fnöske] Vilka berg hindrar fuktig luft från att nå Atacamaöknen? | 0) Atlasbergen / 1) Klippiga bergen / 2) Anderna / 3) Appalacherna
+natf-0018 [Grundämnen] Vilken metall till laddbara batterier finns i stora mängder i Atacamaöknen? | 0) Litium / 1) Bly / 2) Kvicksilver / 3) Nickel
+natf-0019 [Sand så långt ögat når] Vid vilket hav ligger Namiböknen med sina upp till 380 meter höga sanddyner? | 0) Röda havet / 1) Indiska oceanen / 2) Atlanten / 3) Medelhavet
+natf-0020 [Köldhål] Vad betyder namnet på Ojmjakon, den iskalla byn i Sibirien? | 0) Där solen sover / 1) Vattnet som inte fryser / 2) Den vita dalen / 3) Vinterns boning
+natf-0021 [Stormiga smeknamn] Varför kallades orkanen Sandy 2012 också för Frankenstorm? | 0) Den namngavs av Mary Shelley / 1) Den kunde slå till vid Halloween / 2) Den uppstod nära Frankfurt / 3) Den lät som ett monster
+natf-0022 [Orkaner] Vilken del av världen drabbades hårdast av orkanen Mitch 1998? | 0) Australien / 1) Centralamerika / 2) Sydostasien / 3) Östafrika
+natf-0023 [Orkaner] Vilken amerikansk delstat drabbades hårt av orkanen Andrew i augusti 1992? | 0) Florida / 1) Alaska / 2) Kalifornien / 3) Colorado
+natf-0024 [Stormen Gudrun] Vad heter stormen Gudrun från 2005 i Tyskland? | 0) Erwin / 1) Per / 2) Helga / 3) Adolf
+natf-0025 [Virvelvindar] Vad kallas en liten virvelvind av damm som bildas vid marken en klar, torr dag? | 0) Supercell / 1) Skydrag / 2) Stoftvirvel / 3) Fallvind
+natf-0026 [Ljus på himlen] Vad trodde man i äldre folktro att vädersolar varslade om? | 0) Onda tider / 1) Ett rikt fiske / 2) Barnafödslar / 3) En god skörd
+natf-0027 [Ljus på himlen] Vad består de höga moln av som ger en ljusring, en halo, runt solen? | 0) Regndroppar / 1) Rökpartiklar / 2) Saltkorn / 3) Iskristaller
+natf-0028 [Ljus på himlen] Vad kallas det när snöklädda bergstoppar skimrar i solnedgångens färger? | 0) Snösken / 1) Bergsbrand / 2) Alpglöd / 3) Toppljus
+natf-0029 [Rött från skyn] Vad beror det ofta på när regnet blir rödaktigt, så kallat blodregn? | 0) Rost i molnen / 1) Ovanligt varmt regn / 2) Alger från havet / 3) Damm från öknar
+natf-0030 [Högt upp] Vad betyder grekiskans atmos, som ingår i ordet atmosfär? | 0) Ånga / 1) Vind / 2) Ljus / 3) Himmel
+natf-0031 [Högt upp] I vilket lager av atmosfären brinner de flesta meteoriter upp, så att vi ser stjärnfall? | 0) Stratosfären / 1) Troposfären / 2) Mesosfären / 3) Exosfären
+natf-0032 [Beställt väder] Vad sköt Kina upp i molnen inför OS-invigningen i Peking 2008 för att slippa regn? | 0) Drönare / 1) Varmluftsballonger / 2) Fyrverkerier / 3) Raketer
+natf-0033 [Regnfakta] Vad kallas jämnt regn med mycket små droppar? | 0) Duggregn / 1) Skyfall / 2) Ösregn / 3) Störtskur
+natf-0034 [Regnfakta] Vilken form får en stor regndroppe innan den faller sönder i mindre droppar? | 0) En stjärna / 1) En droppe med spets / 2) En fallskärm / 3) En ring
+natf-0035 [Upp i det blå] Vad händer med en väderballong när den nått tillräckligt högt? | 0) Den brinner upp / 1) Den styrs tillbaka / 2) Den fryser fast i molnen / 3) Den spricker
+natf-0036 [Orkaner] Vad händer med namnet på en orkan som orsakat stor förödelse? | 0) Det ges till nästa års första orkan / 1) Det stryks och används inte igen / 2) Det sparas till en större orkan / 3) Det översätts till spanska
+natf-0037 [Orkaner] Var i en tropisk cyklon blåser det allra kraftigast? | 0) Mitt i ögat / 1) Högt ovanför molnen / 2) I ytterkanten / 3) I ringen av moln närmast ögat
+natf-0038 [Virvelvindar] Vad kallas tornador ofta i vardagligt tal i USA? | 0) Whirler / 1) Roller / 2) Spinner / 3) Twister
+natf-0039 [Tornadoland] Vilken bergskedja måste den kalla luft passera som bidrar till att USA får så många tromber? | 0) Appalacherna / 1) Alperna / 2) Klippiga bergen / 3) Anderna
+natf-0040 [Varma färger] Varför blir himlen orange vid solnedgången? | 0) Solljusets färger bryts olika mycket i luften / 1) Solen är kallare på kvällen / 2) Månen lyser på atmosfären / 3) Marken speglas i molnen
+natf-0041 [Glödhett] Vid vilken vulkan användes ordet lava om smält berg för första gången, i en skildring från 1737? | 0) Krakatau / 1) Hekla / 2) Etna / 3) Vesuvius
+natf-0042 [Vulkannamn] Vad betyder namnet på Javas aktiva vulkan Merapi? | 0) Svarta toppen / 1) Den sovande jätten / 2) Gudarnas tron / 3) Eldberget
+natf-0043 [Vulkannamn] Vad betyder namnet på den japanska vulkanen Sakurajima? | 0) Drakberget / 1) Körsbärsön / 2) Soluppgången / 3) Eldblomman
+natf-0044 [Vulkaner] I vilket land ligger den kägelformade vulkanen Mayon, provinsen Albays främsta landmärke? | 0) Mexiko / 1) Italien / 2) Island / 3) Filippinerna
+natf-0045 [Vulkaner] På vilken indonesisk semesterö ligger vulkanen Gunung Agung? | 0) Java / 1) Komodo / 2) Bali / 3) Lombok
+natf-0046 [Vulkannamn] Vad betyder namnet på vulkanön Fogo i Kap Verde på portugisiska? | 0) Eld / 1) Rök / 2) Helvete / 3) Dimma
+natf-0047 [Vulkaner] Vilken historisk sjöfarare från Karthago tycks ha beskrivit ett utbrott på Kamerunberget? | 0) Hanno / 1) Hannibal / 2) Pytheas / 3) Odysseus
+natf-0048 [Vulkannamn] Vad betyder Ol Doinyo Lengai, namnet på en vulkan i Tanzania, på massajernas språk? | 0) Lejonets kulle / 1) Guds berg / 2) Röda jorden / 3) Regnets hem
+natf-0049 [Vulkaner] På vilken fransk ö ligger Piton de la Fournaise, en av världens mest aktiva vulkaner? | 0) Korsika / 1) Réunion / 2) Guadeloupe / 3) Martinique
+natf-0050 [Vulkaner] I vilket land fick vulkanön White Island ett utbrott 2019 medan turister var på plats? | 0) Australien / 1) Nya Zeeland / 2) Island / 3) Japan
+natf-0051 [Berg på film] Vilket berg fick Nya Zeelands vulkan Mount Taranaki föreställa i filmen Den siste samurajen? | 0) Kilimanjaro / 1) Olympos / 2) Mount Everest / 3) Fuji
+natf-0052 [Årets väder] Vad hindrade solljuset från att nå jorden under det så kallade året utan sommar på 1800-talet? | 0) Rök från fabriker / 1) En komet / 2) Vulkanisk aska / 3) En solförmörkelse
+natf-0053 [Stora utbrott] Ungefär hur långt bort hördes vulkanen Krakataus utbrott 1883? | 0) 4 800 kilometer / 1) 480 kilometer / 2) 48 kilometer / 3) 48 000 kilometer
+natf-0054 [Stora utbrott] Vad hände med toppen på Mount Saint Helens vid utbrottet 1980? | 0) Den blev lägre / 1) Den växte 500 meter / 2) Den täcktes av is / 3) Den delades i två toppar
+natf-0055 [Vulkannamn] Vad betyder namnet på den livliga vulkanen Kilauea på hawaiiska? | 0) Brinna / 1) Spy / 2) Sova / 3) Ryta
+natf-0056 [Vulkannamn] Vad betyder namnet på Hawaiis högsta berg, Mauna Kea? | 0) Vita berget / 1) Höga ön / 2) Svarta berget / 3) Eldgudens berg
+natf-0057 [Island] Till vilket land nådde askan när den isländska vulkanen Hekla fick utbrott 1947? | 0) Kanada / 1) Finland / 2) Grekland / 3) Marocko
+natf-0058 [Island] Från vilket land kom vulkanaskan som föll över Stockholm i mars 1875? | 0) Island / 1) Italien / 2) Indonesien / 3) Grekland
+natf-0059 [Vulkaner] Nära vilken stad ligger det vulkaniska området Campi Flegrei? | 0) Venedig / 1) Milano / 2) Neapel / 3) Rom
+natf-0060 [Mätskalor] Vad mäter man med VEI-skalan, som går från 0 till 8? | 0) Vulkanutbrotts styrka / 1) Mineralers hårdhet / 2) Vindens hastighet / 3) Jordbävningars djup
+natf-0061 [Vulkanernas värld] Vad kommer ut ur en fumarol? | 0) Flytande kvicksilver / 1) Ren råolja / 2) Kallt havsvatten / 3) Ånga och gaser
+natf-0062 [Vulkanernas värld] Vad kallas en vulkan som inte visar någon aktivitet men inte är helt utdöd? | 0) Underkyld / 1) Släckt / 2) Mogen / 3) Vilande
+natf-0063 [Rakt ned från rymden] Vad trodde man först att Barringerkratern var, innan man förstod att en meteorit bildat den? | 0) En vulkankrater / 1) En sprängd gruva / 2) Ett övergivet stenbrott / 3) En uttorkad sjö
+natf-0064 [Osynlig kraft] Vad skapar jordens magnetfält? | 0) Järnmalm i bergen / 1) Strömmar i den flytande yttre kärnan / 2) Månens dragningskraft / 3) En jättemagnet under Nordpolen
+natf-0065 [Jordskalv] Ungefär hur länge kan en jordbävning som mest hålla på? | 0) 10 minuter / 1) 2 dygn / 2) 10 sekunder / 3) 10 timmar
+natf-0066 [Jordskalv] Varför blev skadorna i Mexico City så svåra vid jordbävningen 1985, trots att skalvet skedde långt bort? | 0) Staden ligger på en vulkan / 1) Det regnade kraftigt / 2) Husen var byggda av glas / 3) Staden är byggd på en igenfylld sjö
+natf-0067 [Jordskalv] I vilket land låg miljonstaden Tangshan, som utplånades av en jordbävning 1976? | 0) Japan / 1) Taiwan / 2) Sydkorea / 3) Kina
+natf-0068 [Jordskalv] Vilken medeltida italiensk stad skadades svårt av en jordbävning den 6 april 2009? | 0) L'Aquila / 1) Lucca / 2) Siena / 3) Verona
+natf-0069 [Jordskalv] Vad utlöste jordbävningen i Nepal 2015 på Mount Everest? | 0) En översvämning / 1) Laviner / 2) En skogsbrand / 3) Ett vulkanutbrott
+natf-0070 [Jordskalv i Norden] Utanför vilka öar inträffade 1904 det starkaste jordskalvet i Sverige i modern tid? | 0) Fjäderholmarna / 1) Åland / 2) Kosteröarna / 3) Karlsöarna
+natf-0071 [Forntida katastrof] Vad gav det väldiga undervattensskredet Storegga utanför Norge för 8 000 år sedan upphov till? | 0) En istid / 1) En tsunami / 2) En ny ö / 3) Ett vulkanutbrott
+natf-0072 [Jordskred] Vilken jordart var det som gav vika vid Tuveraset i Göteborg 1977? | 0) Lera / 1) Torv / 2) Grus / 3) Sand
+natf-0073 [Ny ö] Vem på en fiskebåt upptäckte röken från det utbrott som skapade Surtsey? | 0) Kaptenen / 1) Maskinisten / 2) Styrmannen / 3) Kocken
+natf-0074 [Ädla stenar] Vilken färg har en helt ren topas? | 0) Rosa / 1) Orange / 2) Himmelsblå / 3) Färglös
+natf-0075 [Smyckeskrinet] Vilken grön ädelsten är en nära släkting till den blå akvamarinen, eftersom båda är mineralet beryll? | 0) Malakit / 1) Smaragd / 2) Peridot / 3) Jade
+natf-0076 [Stenrika frågor] Vilken ädelsten har fått sitt namn av ett singalesiskt uttryck för mångfärgad sten? | 0) Safir / 1) Ametist / 2) Turmalin / 3) Opal
+natf-0077 [Ädla stenar] Vilken smyckesten är brun och guldglänsande och har namn efter ett rovdjurs öga? | 0) Lejonöga / 1) Vargöga / 2) Tigeröga / 3) Örnöga
+natf-0078 [Smyckeskrinet] Vad betyder det grekiska ord som har gett ädelstenen onyx dess namn? | 0) Natt / 1) Zebra / 2) Sköld / 3) Nagel eller klo
+natf-0079 [Stenrika frågor] Vad är typiskt för utseendet på ädelstenen agat? | 0) Små bubblor av guld / 1) Metallisk glans / 2) Olikfärgade band / 3) Stjärnformade hål
+natf-0080 [Ädla stenar] Vilken färg har ädelstenen jaspis oftast? | 0) Blå / 1) Lila / 2) Röd eller brun / 3) Genomskinlig
+natf-0081 [Smyckeskrinet] Vilken frukt har gett den gula ädelstenen citrin dess namn? | 0) Citron / 1) Apelsin / 2) Kvitten / 3) Banan
+natf-0082 [Stenrika frågor] Vilken färg har mineralet rosenkvarts? | 0) Svart / 1) Rosa / 2) Blå / 3) Grön
+natf-0083 [Ädla stenar] Vilket mineral är bergkristall en helt klar och färglös variant av? | 0) Diamant / 1) Fältspat / 2) Kvarts / 3) Halit
+natf-0084 [Färgstarka stenar] Vilken färg har mineralet azurit? | 0) Röd / 1) Blå / 2) Gul / 3) Vit
+natf-0085 [Färgstarka stenar] Vilken färg har mineralet olivin? | 0) Grön / 1) Orange / 2) Blå / 3) Rosa
+natf-0086 [Smyckeskrinet] Vilket smyckesföretag gav 1968 den blålila ädelstenen tanzanit dess namn? | 0) Swarovski / 1) Bulgari / 2) Tiffany & Co. / 3) Cartier
+natf-0087 [Stenrika frågor] Vad är speciellt med ädelstenen alexandrit? | 0) Den skiftar färg beroende på ljuset / 1) Den är mjuk som vax / 2) Den flyter på vatten / 3) Den lyser i mörker
+natf-0088 [Svart smycke] Vad är smyckematerialet jet, även kallat gagat, egentligen? | 0) En sorts metall / 1) Svart glas / 2) En sorts kol / 3) Bränt trä
+natf-0089 [Mjukast av alla] Vilket mineral används i puder eftersom det suger upp fukt? | 0) Talk / 1) Pyrit / 2) Grafit / 3) Kvarts
+natf-0090 [Stenar i vardagen] Vilket mineral är prydnadsstenen alabaster en finkornig variant av? | 0) Halit / 1) Gips / 2) Kvarts / 3) Grafit
+natf-0091 [Ordens ursprung] Vilken himlakropp har gett det genomskinliga gipsmineralet selenit dess namn? | 0) Venus / 1) Solen / 2) Saturnus / 3) Månen
+natf-0092 [Under jord] Vad är Naicagruvan i Mexiko mest känd för? | 0) Jättelika kristaller / 1) Grottmålningar / 2) En underjordisk sjö / 3) Lysande maskar
+natf-0093 [Förrädiska mineral] Vad betyder det grekiska ordet bakom mineralnamnet apatit? | 0) Vilseleda / 1) Lysa / 2) Äta / 3) Krossa
+natf-0094 [Stenar i vardagen] Vad används mineralet apatit främst till? | 0) Bensin / 1) Fönsterglas / 2) Tavelkrita / 3) Gödningsmedel
+natf-0095 [Ordens ursprung] Vad betyder det grekiska ord som mineralet grafit har fått sitt namn av? | 0) Skriva / 1) Smutsa / 2) Glida / 3) Kol
+natf-0096 [Ordens ursprung] Vad betyder det grekiska ord som asbest har fått sitt namn av? | 0) Osläckbar / 1) Vit ull / 2) Giftig / 3) Spindelväv
+natf-0097 [Järnmalm] Vilken metall innehåller mineralet magnetit, som också kallas svartmalm? | 0) Koppar / 1) Bly / 2) Aluminium / 3) Järn
+natf-0098 [Malm] Vilken ädelmetall finns ofta tillsammans med blyet i mineralet blyglans? | 0) Rodium / 1) Platina / 2) Silver / 3) Guld
+natf-0099 [Malm] Vilken metall utvinns ur mineralet kassiterit? | 0) Nickel / 1) Tenn / 2) Uran / 3) Koppar
+natf-0100 [Förrädiska mineral] Vilken metall utvinner man ur mineralet zinkblände? | 0) Silver / 1) Zink / 2) Bly / 3) Tenn
+natf-0101 [Bergarter] Vad består sandkornen i sandsten oftast av? | 0) Järn / 1) Krita / 2) Kvarts / 3) Lera
+natf-0102 [Bergarter] Vilken bergart är stora delar av Egyptens pyramider byggda av? | 0) Kalksten / 1) Marmor / 2) Basalt / 3) Skiffer
+natf-0103 [Gnistor] Vad användes flinta till i äldre gevär, som därför kallas flintlåsgevär? | 0) Att putsa pipan / 1) Att sikta bättre / 2) Att tillverka kulorna / 3) Att tända krutet
+natf-0104 [Bergarter] Varför är täljsten ett populärt material i kaminer? | 0) Den leder bort rök / 1) Den är självlysande / 2) Den luktar gott / 3) Den lagrar värme bra
+natf-0105 [Bergarter] Vilket av dessa byggnadsverk är byggt med kalkstenen travertin? | 0) Colosseum / 1) Parthenon / 2) Hagia Sofia / 3) Cheopspyramiden
+natf-0106 [Bergens namn] Vad har bergskedjan Dolomiterna i Italien fått sitt namn efter? | 0) En bergsgud / 1) Ett venetianskt ord för snö / 2) En romersk kejsare / 3) En fransk geolog
+natf-0107 [Droppstenar] Vad kallas det när en droppsten från taket har vuxit ihop med en från golvet? | 0) Ridå / 1) Portal / 2) Pelare / 3) Bro
+natf-0108 [Dold skatt] Vad döljer sig ofta inuti en geod? | 0) Lava / 1) Kristaller / 2) Vatten och fiskar / 3) Guldmynt
+natf-0109 [Vikt och värde] Vilket träds frön användes förr som viktenhet och gav karat dess namn? | 0) Valnötsträdet / 1) Johannesbrödsträdet / 2) Olivträdet / 3) Mandelträdet
+natf-0110 [Hårt mot hårt] Vad betyder det grekiska ord som diamanten har fått sitt namn av? | 0) Evig kärlek / 1) Genomskinlig / 2) Oövervinnerlig / 3) Himlasten
+natf-0111 [Hårt mot hårt] Hur djupt nere i jorden bildas diamanter? | 0) 2–3 kilometer / 1) 150–200 meter / 2) 150–200 kilometer / 3) 1 500–2 000 kilometer
+natf-0112 [Hårt mot hårt] Vad kan hända med diamanter i en husbrand? | 0) De kan bli mycket hårdare / 1) De kan smälta till glas / 2) De kan bli magnetiska / 3) De kan försvinna spårlöst
+natf-0113 [Rött och ädelt] Vad betyder det latinska ord som gett ädelstenen rubin dess namn? | 0) Eld / 1) Kunglig / 2) Dyrbar / 3) Röd
+natf-0114 [Antika berättelser] Vad kastade tyrannen Polykrates i havet som offer åt gudarna enligt en antik berättelse? | 0) En ring med en smaragd / 1) Ett svärd med rubiner / 2) En pärla från Röda havet / 3) En krona av guld
+natf-0115 [Havets guld] Vad händer om man tänder eld på bärnsten? | 0) Den smälter till vatten / 1) Den brinner och doftar gott / 2) Ingenting alls / 3) Den exploderar
+natf-0116 [Havets guld] Vad kallas bärnsten på danska och norska? | 0) Flint / 1) Rav / 2) Gul / 3) Brand
+natf-0117 [Rakt ned från rymden] Vad är meteoriter oftast splitter från? | 0) Gamla satelliter / 1) Exploderande stjärnor / 2) Månens vulkaner / 3) Krockar mellan asteroider
+natf-0118 [Parker i USA] Varför kallas Grand Canyon ibland världens största och äldsta historiebok? | 0) Väggarna är fulla av inristade texter / 1) Klippväggarna visar mängder av gamla bergarter / 2) Där hittades den äldsta bibeln / 3) Där finns världens första bibliotek
+natf-0119 [Parker i USA] Vad kallas de smala stenpelarna som Bryce Canyon i Utah är känt för? | 0) Raukar / 1) Totems / 2) Needles / 3) Hoodoos
+natf-0120 [Parker i USA] I vilken amerikansk delstat ligger nationalparken Zion? | 0) Florida / 1) Utah / 2) Oregon / 3) Texas
+natf-0121 [Parker i USA] Vad är nationalparken Petrified Forest i Arizona känd för? | 0) Förstenade träd / 1) Heta källor / 2) Världens högsta träd / 3) Vita sanddyner
+natf-0122 [Parker i USA] Vilka djur lever i en stor koloni i grottorna i Carlsbad Caverns i New Mexico? | 0) Fladdermöss / 1) Pingviner / 2) Sjölejon / 3) Pumor
+natf-0123 [Parker i USA] Vad gör sanddynerna i nationalparken White Sands bländande vita? | 0) Snö / 1) Snäckskal / 2) Gipskristaller / 3) Vanligt salt
+natf-0124 [Parker i USA] Vad är nationalparken Mesa Verde i Colorado mest känd för? | 0) Vilda hästar / 1) Dinosauriespår / 2) Boplatser byggda i klippor / 3) Sovande vulkaner
+natf-0125 [Björnens hem] Vad var speciellt med klippan Devils Tower när Theodore Roosevelt skyddade den 1906? | 0) Den blev USA:s första nationalmonument / 1) Den blev USA:s första zoo / 2) Den var USA:s sista vulkan / 3) Den var USA:s högsta punkt
+natf-0126 [Ljus och sten] Vad har format de böljande väggarna i Antelope Canyon, enligt navajofolkets namn på platsen? | 0) Vatten som rinner genom sten / 1) Vindens andetag / 2) Eld från underjorden / 3) Ormar som slingrar sig
+natf-0127 [Parker i Europa] Vilket land har Triglav som sin enda nationalpark? | 0) Schweiz / 1) Kroatien / 2) Slovenien / 3) Slovakien
+natf-0128 [Parker i Europa] I vilket land ligger Alpernas äldsta nationalpark, grundad 1914? | 0) Italien / 1) Frankrike / 2) Schweiz / 3) Tyskland
+natf-0129 [Parker i Europa] Vad används som värmekälla till grillen på restaurangen i Timanfaya på Lanzarote? | 0) Vulkanens värme / 1) Varmt havsvatten / 2) Samlade solstrålar / 3) Ved från pinjeträd
+natf-0130 [Parker i Europa] På vilken av Kanarieöarna ligger nationalparken Garajonay? | 0) La Gomera / 1) Fuerteventura / 2) Lanzarote / 3) Teneriffa
+natf-0131 [Stenskogar] På vilken ö finns Tsingy de Bemaraha med sin skog av vassa kalkstensnålar? | 0) Madagaskar / 1) Kreta / 2) Island / 3) Sri Lanka
+natf-0132 [Parker i Afrika] Varför ser elefanterna i Tsavo i Kenya röda ut? | 0) De täcker huden med sand / 1) De är en särskild röd art / 2) De äter röda bär / 3) De blir solbrända
+natf-0133 [Parker i Afrika] Vad är Ngorongorokratern i Tanzania egentligen? | 0) En uttorkad insjö / 1) En insjunken vulkan / 2) En nedlagd diamantgruva / 3) Ett meteorithål
+natf-0134 [Parker i Afrika] Vilket folk har gett reservatet Masai Mara dess namn? | 0) Tuaregerna / 1) Massajerna / 2) Zuluerna / 3) Berberna
+natf-0135 [Parker i Afrika] Varför är stora delar av Selous viltreservat i Tanzania nästan utan besökare? | 0) Där är evig snö / 1) Där finns gott om tsetseflugor / 2) Där saknas vatten helt / 3) Där är ständigt vulkanutbrott
+natf-0136 [Parker i Afrika] Ungefär hur stor är Krugerparken i Sydafrika jämfört med Skåne? | 0) Nästan dubbelt så stor / 1) Tio gånger så stor / 2) Hälften så stor / 3) Lika stor
+natf-0137 [Parker i Asien] Vad är Komodo nationalpark i Indonesien mest känd för? | 0) Världens största ödla / 1) Världens minsta apa / 2) Världens största blomma / 3) Världens djupaste sjö
+natf-0138 [Berg i Asien] Vad betyder namnet på det berömda kinesiska bergsområdet Huangshan? | 0) Molnens tak / 1) Heliga porten / 2) Gula berget / 3) Drakens rygg
+natf-0139 [Europas urskog] Vilket stort djur lever vilt i ett av världens största bestånd i Białowieżaskogen? | 0) Myskoxe / 1) Lejon / 2) Vildhäst / 3) Visent
+natf-0140 [Röda klippan] Varför reser sig Uluru ensam ur den australiska öknen? | 0) Den är en slocknad vulkan / 1) En meteorit landade där / 2) Människor har byggt upp den / 3) Berget runt omkring har nötts bort
+natf-0141 [Parker i Australien] Vad är de kupolformade klipporna i australiska Purnululu kända för? | 0) Orange och grå ränder / 1) Att de är helt blå / 2) Att de ekar / 3) Hällristningar av valar
+natf-0142 [Kallt på toppen] På vilken kontinent är Vinson Massif det högsta berget? | 0) Asien / 1) Australien / 2) Antarktis / 3) Sydamerika
+natf-0143 [Berg och öar] Vilket land har världens högsta berg på en ö, Puncak Jaya? | 0) Indonesien / 1) Japan / 2) Nya Zeeland / 3) Filippinerna
+natf-0144 [Bergens namn] Vad betyder Matte, första ledet i bergsnamnet Matterhorn? | 0) Måne / 1) Vass / 2) Snö / 3) Äng
+natf-0145 [Bergens namn] Vad betyder Denali, det athabaskiska namnet på Nordamerikas högsta berg? | 0) Den Vita / 1) Den Höge / 2) Björnens tron / 3) Solens hus
+natf-0146 [Vulkanernas värld] Varför slocknar en vulkan som ligger över en så kallad hotspot till slut? | 0) Glaciärer pressar ihop den / 1) Regnet släcker magman / 2) Plattan flyttar vulkanen bort från hettan / 3) Lavan tar slut i hela jorden
+natf-0147 [Runt Stilla havet] Hur stor andel av jordens jordskalv inträffar i den så kallade Eldringen? | 0) Cirka 90 procent / 1) Cirka 30 procent / 2) Cirka 50 procent / 3) Cirka 10 procent
+natf-0148 [Forntida jorden] Vad betyder namnet på superkontinenten Pangea ungefär? | 0) Brutna klippan / 1) Gamla havet / 2) Första landet / 3) Hela jorden
+natf-0149 [Forskare] På vilken ö omkom den tyske polarforskaren Alfred Wegener 1930? | 0) Island / 1) Grönland / 2) Madagaskar / 3) Tasmanien
+natf-0150 [Osäkert väder] Varför är vädret så ombytligt i april på norra halvklotet? | 0) Månen är närmast jorden / 1) Marken värms fort men luften högre upp är kall / 2) Vindarna står helt stilla / 3) Haven är som varmast
+natf-0151 [Vindens man] Inom vilket yrke arbetade Francis Beaufort, som har gett namn åt vindskalan? | 0) Präst / 1) Sjöofficer / 2) Läkare / 3) Ballongflygare
+natf-0152 [Mätinstrument] Vad betyder det när en vindstrut står rakt ut? | 0) Att det blåser mycket / 1) Att det snart regnar / 2) Att det är vindstilla / 3) Att vinden vänder
+natf-0153 [Mätinstrument] Vilken enhet mäts nederbörd vanligen i? | 0) Millimeter / 1) Gram / 2) Grader / 3) Kilometer
+natf-0154 [Ordens ursprung] Vad betyder grekiskans hygros, som ingår i ordet hygrometer? | 0) Varm / 1) Tung / 2) Våt / 3) Lätt
+natf-0155 [Regnbågens gåta] Vilken form kan en regnbåge få om man ser den från ett flygplan? | 0) En stjärna / 1) En spiral / 2) En hel cirkel / 3) En rak linje
+natf-0156 [Regnbågens gåta] Vad är annorlunda med den yttre bågen i en dubbel regnbåge? | 0) Den har bara två färger / 1) Den är starkare än den inre / 2) Färgerna kommer i omvänd ordning / 3) Den rör sig över himlen
+natf-0157 [Upp i det blå] Varför är himlen svart på natten? | 0) Havet slutar spegla sig / 1) Vi ser ut i rymdens mörker / 2) Molnen skymmer allt ljus / 3) Luften byter färg i kyla
+natf-0158 [Molnspaning] Vad består moln av, om det inte är vattenånga som många tror? | 0) Ren snö och salt / 1) Små vattendroppar och iskristaller / 2) Rök och syre / 3) Damm och tomma bubblor
+natf-0159 [Doften av åska] Vilken gas bildas vid åska och har en speciell lukt som gett den dess namn? | 0) Helium / 1) Ozon / 2) Argon / 3) Metan
+natf-0160 [Regnskydd] Vad betyder ordet parasoll ordagrant? | 0) Stor skugga / 1) Liten hatt / 2) För stranden / 3) Mot sol
+natf-0161 [Ljus på himlen] Vad kallas en meteor med ett vardagligare ord? | 0) Kometsvans / 1) Stjärnfall / 2) Stjärntecken / 3) Polsken
+natf-0162 [Kalla nätter] Varför är marken inne i en skog mindre utsatt för frost än en öppen åker? | 0) Skogsjorden är saltare / 1) Barren alstrar värme / 2) Träden skyddar marken / 3) Djuren värmer marken
+natf-0163 [Vindens kraft] Varför känns det kallare när det blåser än vad termometern visar? | 0) Termometern visar alltid fel / 1) Vinden för med sig is / 2) Luften blir tunnare / 3) Vinden kyler ned kroppen
+natf-0164 [Vindens kraft] När på dygnet blåser landbrisen, vinden från land ut mot havet? | 0) På förmiddagen / 1) På natten / 2) Mitt på dagen / 3) Bara vid lunchtid
+natf-0165 [Virvelvindar] Vad kallas ett extra våldsamt åskväder med en roterande uppvind i mitten? | 0) Megafront / 1) Klotblixt / 2) Supercell / 3) Dubbelstorm
+natf-0166 [Till sjöss] Vilken färg får havsytan av skummet när det stormar? | 0) Vit / 1) Röd / 2) Svart / 3) Grön
+natf-0167 [Orkaner] Vad kallas tropiska cykloner som bildas över Atlanten? | 0) Monsuner / 1) Skydrag / 2) Orkaner / 3) Tyfoner
+natf-0168 [Väder eller klimat] Hur lång period brukar man minst mäta över för att beskriva klimatet på en plats? | 0) 300 år / 1) 3 år / 2) 30 år / 3) 1 år
+natf-0169 [Väder eller klimat] Vad är typiskt för kustklimat? | 0) Svala somrar och milda vintrar / 1) Heta somrar och iskalla vintrar / 2) Ständig torka / 3) Snö året om
+natf-0170 [Kalla landskap] Varför växer det inga träd på tundran? | 0) Djuren äter upp alla frön / 1) Det regnar för mycket / 2) Det blåser salt från havet / 3) Det är för kallt och marken är frusen
+natf-0171 [Djungelns värld] Varför når nästan inget solljus ner till marken i regnskogen? | 0) Det är alltid molnigt / 1) Det regnar dygnet runt / 2) Marken ligger under vatten / 3) Trädkronorna skymmer
+natf-0172 [Torrt som fnöske] Var finns det köldöknar, där det är både iskallt och torrt? | 0) Hawaii / 1) Antarktis / 2) Sahara / 3) Karibien
+natf-0173 [Kalla landskap] På vilken kontinent ligger McMurdos torrdalar, ett nästan isfritt område? | 0) Nordamerika / 1) Asien / 2) Antarktis / 3) Afrika
+natf-0174 [Forntida jorden] Hur var klimatet i Antarktis när dinosaurierna levde där? | 0) Precis som i dag / 1) Ännu kallare än i dag / 2) Torrt som i Sahara / 3) Varmt och grönskande
+natf-0175 [Polernas värld] Vad gör man med skylten vid den geografiska Sydpolen varje nyårsdag? | 0) Flyttar den / 1) Gräver ned den / 2) Målar om den / 3) Tänder ljus på den
+natf-0176 [Polernas värld] Varför är det kallare på Sydpolen än på Nordpolen? | 0) Sydpolen är längre från solen / 1) Sydpolen har fler moln / 2) Sydpolen ligger högt på land / 3) Nordpolen har vulkaner
+natf-0177 [Polernas värld] Vilken tidszon gäller på Nordpolen? | 0) Kanadensisk tid / 1) Ingen alls / 2) Norsk tid / 3) Rysk tid
+natf-0178 [Droppande is] Hur ser en istapp ut inuti medan den växer? | 0) Den är fylld med vatten / 1) Den är genomfrusen / 2) Den är fylld med snö / 3) Den är helt tom
+natf-0179 [Stenhård fakta] I vilket land finns den fyra miljarder år gamla gnejsen vid Stora Slavsjön? | 0) Kanada / 1) Australien / 2) Finland / 3) Sydafrika
+natf-0180 [Stenhård fakta] Varför kan man hitta fossil i sedimentära bergarter men sällan i andra? | 0) De är yngre än människan / 1) De är alltid svarta / 2) De bildas utan stark hetta och högt tryck / 3) De bildas bara i vulkaner
+natf-0181 [Stenhård fakta] Hur bildas en magmatisk bergart? | 0) Sand pressas ihop / 1) Växter förmultnar / 2) Snö blir till is / 3) Magma stelnar
+natf-0182 [Stenhård fakta] Var bildas granit? | 0) På havets yta / 1) Djupt nere i jordskorpan / 2) Uppe i molnen / 3) I uttorkade sjöar
+natf-0183 [Stenhård fakta] Vilken färg har basalt innan den vittrar? | 0) Svart / 1) Grön / 2) Röd / 3) Vit
+natf-0184 [Stenar i vardagen] Vilken roll har kvartskristaller i många armbandsur? | 0) De gör uret vattentätt / 1) De laddar batteriet / 2) De lyser upp urtavlan / 3) De håller takten
+natf-0185 [Ädel metall] Hur lång tråd kan man dra av ett enda gram guld? | 0) Cirka 300 meter / 1) Cirka 30 meter / 2) Cirka 3 meter / 3) Cirka 3 kilometer
+natf-0186 [Ädel metall] Vad letade tusentals människor efter i Klondike i Kanada i slutet av 1890-talet? | 0) Diamanter / 1) Silver / 2) Guld / 3) Olja
+natf-0187 [I gruvan] Hur lösgjorde man hårt berg i gruvor innan sprängmedel användes? | 0) Med eld / 1) Med magneter / 2) Med syra / 3) Med trycket från vatten
+natf-0188 [Vitt guld] Varför är bergsalt ur saltgruvor ibland gråaktigt? | 0) Det är gammalt och skämt / 1) Det är blandat med aska / 2) Det innehåller andra mineral / 3) Det har legat för länge i solen
+natf-0189 [Svart energi] Vad har stenkol en gång bildats av? | 0) Växter / 1) Snäckor / 2) Vulkanaska / 3) Järnmalm
+natf-0190 [Svart energi] Vad har torv använts som i länder som Irland och Finland? | 0) Kosttillskott / 1) Bränsle / 2) Målarfärg / 3) Papper
+natf-0191 [Havets skatter] Hur börjar en pärla bildas i en mussla? | 0) Två skal skaver mot varandra / 1) Musslan lägger ett ägg / 2) Ett främmande korn kapslas in / 3) Saltvattnet fryser
+natf-0192 [Under jord] Hur stort måste ett hålrum i berget vara för att räknas som en grotta? | 0) Det ska vara minst 100 meter djupt / 1) En människa ska kunna ta sig in / 2) En hel by ska få plats / 3) Det ska rymma en underjordisk sjö
+natf-0193 [Landskapets former] Vad kallas en rund dal med berg på alla sidor, efter ett kokkärl? | 0) Kitteldal / 1) Grytdal / 2) Panndal / 3) Skåldal
+natf-0194 [Bergens hemlighet] Vad består den vita plym av som ofta syns från toppen av Mount Everest? | 0) Ånga från en het källa / 1) Sand / 2) Snö / 3) Vulkanrök
+natf-0195 [Bergens hemlighet] Vad betyder Jo-mo glang-ma, det tibetanska namnet på Mount Everest? | 0) Den vita jätten / 1) Universums moder / 2) Snölejonets hem / 3) Vindarnas port
+natf-0196 [Bergens hemlighet] Varför hade K2 inget använt lokalt namn när britterna mätte in berget? | 0) Det syntes inte från någon by / 1) Ingen trodde att det fanns / 2) Det låg gömt i moln / 3) Det var förbjudet att nämna
+natf-0197 [Full fart] Vad har den platta saltöknen Bonneville i Utah använts till sedan början av 1900-talet? | 0) Flygplansbyggen / 1) Hastighetsrekord / 2) Risodling / 3) Kamelkapplöpningar
+natf-0198 [Landskapets former] I vilket land ligger Fish River Canyon, Afrikas största kanjon? | 0) Madagaskar / 1) Namibia / 2) Egypten / 3) Kenya
+natf-0199 [Bergens namn] Vad betyder uKhahlamba, zuluernas namn på Drakensberg? | 0) Drakens tänder / 1) Regnets moder / 2) De sovande krigarna / 3) Barriären av spjut
+natf-0200 [Bergens namn] Vad liknar Taffelberget vid Kapstaden, som det också har fått sitt namn efter? | 0) En hatt / 1) En stol / 2) En kyrka / 3) Ett bord
+natf-0201 [Märkliga klippor] Vad är Kappadokiens märkliga klippformationer kring Göreme bildade av? | 0) Korallrev / 1) Hoppressat salt / 2) Gamla glaciärer / 3) Vulkanisk aska
+natf-0202 [Vidsträckta slätter] Vilka djur betar i stora hjordar på den sydamerikanska pampas? | 0) Getter / 1) Renar / 2) Kameler / 3) Nötkreatur
+natf-0203 [Vidsträckta slätter] Hur klarar präriens gräs långa perioder av torka? | 0) De lagrar vatten i blommorna / 1) De vattnas av floder / 2) De går i ide / 3) De har djupa rötter
+natf-0204 [Vidsträckta slätter] Hur skyddar sig många djur mot rovdjur på den öppna stäppen? | 0) De flyger söderut / 1) De klättrar i träd / 2) De lever i flock eller i jordhålor / 3) De gömmer sig i sjöar
+natf-0205 [När det brinner] Vad kallas en brand som anläggs med flit för att stoppa en skogsbrand? | 0) Backeld / 1) Bålbrand / 2) Motbrand / 3) Spökeld
+natf-0206 [Marken försvinner] Vilken bergart löses upp av surt vatten så att det kan bildas slukhål? | 0) Basalt / 1) Kalksten / 2) Gnejs / 3) Granit
+natf-0207 [Island] Varifrån kommer det varma vattnet i det isländska badet Blå lagunen? | 0) En insjö i närheten / 1) Djupt nere i jorden / 2) Golfströmmen / 3) En smältande glaciär
+natf-0208 [Naturens krafter] Vilket av dessa räknas som en naturkatastrof? | 0) Ett vulkanutbrott / 1) En tågolycka / 2) Ett oljeutsläpp / 3) En gruvkollaps
+natf-0209 [Naturens krafter] Vad kan man bygga längs en flod för att skydda marken intill mot översvämning? | 0) Vindkraftverk / 1) Vallar / 2) Gruvor / 3) Tunnlar
+natf-0210 [Berg i Asien] Hur många större sjöar ligger runt vulkanen Fuji i Japan? | 0) En / 1) Tolv / 2) Fem / 3) Tjugo
+natf-0211 [Köldhål] Vad gör det särskilt svårt att andas på forskningsstationen Vostok i Antarktis? | 0) Luften är för fuktig / 1) Luften är full av vulkanrök / 2) Luften är syrefattig på den höga höjden / 3) Luften luktar av svavel
+natf-0212 [Vulkannamn] Vad har vulkanen Mount Erebus fått sitt namn efter? | 0) En pingvinart / 1) En hund / 2) Ett fartyg / 3) En kung
+natf-0213 [Öar som ryker] Vad lever de flesta invånarna på den italienska vulkanön Stromboli av? | 0) Gruvdrift / 1) Risodling / 2) Oljeborrning / 3) Turism
+natf-0214 [Vulkaner] Vad menas med att vulkanen Teide kallas sovande? | 0) Den ryker bara på natten / 1) Den är helt utdöd / 2) Den kan få utbrott igen / 3) Den är täckt av vatten
+natf-0215 [Stormar] Vilken världsdel drabbades av tyfonen Haiyan i november 2013? | 0) Europa / 1) Sydamerika / 2) Asien / 3) Afrika
+natf-0216 [Stormar] Vilken amerikansk delstat drabbades särskilt hårt av orkanen Harvey 2017? | 0) Texas / 1) Hawaii / 2) Maine / 3) Alaska
+natf-0217 [Svenska stormar] Vilken av dessa var en kraftig storm som drabbade södra Sverige i januari 2007? | 0) Olof / 1) Per / 2) Lars / 3) Nils
+natf-0218 [Årets väder] Under vilken månad 2003 drabbades Europa av en värmebölja som kallats en av seklets värsta naturkatastrofer? | 0) Maj / 1) Juni / 2) September / 3) Augusti
+natf-0219 [Under fötterna] Vad är svartjord, tjernozem, särskilt bra för? | 0) Glastillverkning / 1) Tegelbränning / 2) Odling / 3) Eldning
+natf-0220 [Under fötterna] Varför sprider bönder ibland krita på sina åkrar? | 0) Jorden blir mindre sur / 1) Kritan skrämmer bort fåglar / 2) Jorden blir varmare / 3) Kritan suger upp allt vatten
+natf-0221 [Vindens kraft] Vad är det vinden blåser bort från huden så att det känns kallare? | 0) Ett varmt luftskikt / 1) Små iskristaller / 2) Hudens fett / 3) Alla döda hudceller
+natf-0222 [Till sjöss] Varför var passadvindarna så viktiga för segelfartygen förr? | 0) De är pålitliga / 1) De luktar inte salt / 2) De blåser bara på dagen / 3) De blåser alltid norrut
+natf-0223 [Vindar i världen] Vad för vinden harmattan med sig? | 0) Snö och hagel / 1) Tät havsdimma / 2) Regn och åska / 3) Sand och damm
+natf-0224 [Vindar i världen] Vad har den torra fallvinden bora fått sitt namn efter? | 0) En sorts fisk / 1) En grekisk vindgud / 2) En italiensk stad / 3) En romersk kejsare
+natf-0225 [Till sjöss] Vad är havsområdena som kallas hästlatituderna kända för? | 0) Höga vågor / 1) Svaga vindar / 2) Tät isdimma / 3) Starka strömmar
+natf-0226 [Väder på tv] På vilken höjd gäller vädret som de vanligaste väderkartorna visar? | 0) Vid marken / 1) Vid flygplanens höjd / 2) Vid 5 kilometer / 3) Högst upp i atmosfären
+natf-0227 [Väder på tv] Vilken färg har kallfronter på en väderkarta? | 0) Blå / 1) Svart / 2) Gul / 3) Röd
+natf-0228 [Väder på tv] Varför glider varm luft upp över kall luft när de möts? | 0) Kall luft är giftig / 1) Varm luft är torrare / 2) Varm luft är lättare / 3) Kall luft blåser uppåt
+natf-0229 [Stadsluft] Vad är det som ger upphov till smog i soliga storstäder varma dagar? | 0) Trafikens avgaser / 1) Havets salt / 2) Tunnelbanans värme / 3) Parkernas växter
+natf-0230 [Molnspaning] Varför kan nattlysande moln lysa flera timmar efter solnedgången? | 0) De nås fortfarande av solen / 1) De är fulla av blixtar / 2) De är självlysande / 3) De speglar stadens lampor
+natf-0231 [Molnspaning] Vad liknar cirrusmoln, som på svenska kallas fjädermoln? | 0) Trådar och fågelfjädrar / 1) Grå filtar / 2) Runda bollar / 3) Blomkål och bomull
+natf-0232 [Molnspaning] Vad betyder det latinska ord som gett de ufoliknande lenticularismolnen deras namn? | 0) Lins / 1) Tallrik / 2) Hatt / 3) Skepp
+natf-0233 [Snö på bild] Vad fotograferade amerikanen Wilson Bentley tusentals av runt år 1900? | 0) Regnbågar / 1) Blixtar / 2) Vulkaner / 3) Snöflingor
+natf-0234 [Kalla nätter] Vad blir svårare när det är tjäle i marken? | 0) Att åka skidor / 1) Att elda / 2) Att gå / 3) Att gräva
+natf-0235 [Stormar] Vad är det som faller vid en isstorm? | 0) Stora snöflingor / 1) Små stenar / 2) Underkylt regn / 3) Hagel
+natf-0236 [Märkliga landskap] Hur är det att ta sig fram till fots i ett landskap av typen badlands? | 0) Förbjudet överallt / 1) Lätt / 2) Livsfarligt varmt / 3) Svårt
+natf-0237 [Under fötterna] Var är jordskorpan som tunnast? | 0) Under oceanerna / 1) Under öknarna / 2) Under Europa / 3) Under Himalaya
+natf-0238 [Parker i Asien] I vilket land ligger nationalparken Khao Yai, ett populärt utflyktsmål från Bangkok? | 0) Thailand / 1) Mongoliet / 2) Japan / 3) Indien
+natf-0239 [Isiga parker] Vad är det gott om i den argentinska nationalparken Los Glaciares? | 0) Glaciärer / 1) Vulkaner / 2) Palmer / 3) Korallrev
+natf-0240 [Klart vatten] Vad gör vattnet i bäckar och sjöar kring berget Triglav så turkost? | 0) Små kristaller av kalcit / 1) Djup is / 2) Kopparmynt från turister / 3) Blåa alger
+natf-0241 [Isiga parker] Vad heter glaciären som ger namn åt en av Islands nationalparker? | 0) Jostedalsbreen / 1) Aletschglaciären / 2) Vatnajökull / 3) Perito Moreno
+natf-0242 [Stenar i vardagen] Vad händer när man slår mineralet pyrit, svavelkis, mot stål? | 0) Det slår gnistor / 1) Det smälter / 2) Det börjar flyta / 3) Det blir genomskinligt
+natf-0243 [Ädla stenar] Vilken sorts opal är mest sällsynt? | 0) Den svarta / 1) Den genomskinliga / 2) Den gula / 3) Den vita
+natf-0244 [Slipat och klart] Vad är en briljant? | 0) En sorts guld / 1) En slipning av ädelstenar / 2) En färg på rubiner / 3) En mycket stor pärla
+natf-0245 [Slipat och klart] Vad kallas slipade ädelstenar som sitter i smycken? | 0) Medaljer / 1) Kronor / 2) Juveler / 3) Kristallkulor
+natf-0246 [När regnet uteblir] I vilka klimatzoner kan torka inträffa? | 0) Bara i tropikerna / 1) I alla / 2) Bara vid polerna / 3) Bara i öknar
+natf-0247 [Skyddad natur] Vad är huvudsyftet med ett naturreservat? | 0) Att odla mat / 1) Att utvinna mineral / 2) Att bevara värdefull natur / 3) Att bygga sommarstugor
+natf-0248 [Väder på tv] Vad brukade meteorologerna förr peka med på väderkartan i tv? | 0) En pekpinne / 1) En linjal / 2) Ett metspö / 3) En ficklampa
+natf-0249 [Afrikas tak] Vad skiljer Kilimanjaro från höga berg som Mount Everest och Mont Blanc? | 0) Det saknar helt is och snö / 1) Det ingår inte i en bergskedja / 2) Det består av sand / 3) Det ligger under havsytan
+natf-0250 [Vindar i världen] Vad för sommarmonsunen med sig när den blåser in över land? | 0) Vulkanaska / 1) Snö och is / 2) Mycket regn / 3) Torr ökensand

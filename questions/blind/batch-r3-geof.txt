@@ -1,0 +1,250 @@
+geof-0001 [Platta världen] Varför ser Grönland så enormt ut på många världskartor? | 0) Områden nära polerna förstoras / 1) Havsisen räknas med i ytan / 2) Grönland var större förr / 3) Kartan ritas sedd från nordpolen
+geof-0002 [Platta världen] Vad är Mercators projektion från 1569 framför allt bra för? | 0) Att jämföra länders yta / 1) Att visa höjdskillnader / 2) Navigering till sjöss / 3) Att räkna invånare
+geof-0003 [Platta världen] Varför blir varje platt världskarta mer eller mindre fel? | 0) Kontinenterna rör sig / 1) Jorden är rund / 2) Havsytan stiger och sjunker / 3) Norr byter plats
+geof-0004 [Platta världen] Vilken uppfinnare skapade dymaxionkartan, en världskarta som kan vikas till en ikosaeder? | 0) Thomas Edison / 1) Alexander Graham Bell / 2) Nikola Tesla / 3) Buckminster Fuller
+geof-0005 [Platta världen] Vilken organisation valde 1988 Robinsons projektion för sina världskartor? | 0) Röda Korset / 1) National Geographic Society / 2) Unesco / 3) Internationella olympiska kommittén
+geof-0006 [Världen i miniatyr] Vilken världsdel saknas på den äldsta bevarade jordgloben, tillverkad 1492? | 0) Afrika / 1) Asien / 2) Europa / 3) Amerika
+geof-0007 [Kartläsaren] Vad visar höjdkurvorna på en karta? | 0) Vägarnas lutning / 1) Punkter på samma höjd / 2) Vattnets djup / 3) Gränser mellan län
+geof-0008 [Kartläsaren] Vad kallas höjdskillnaden mellan två höjdkurvor på en karta? | 0) Missvisning / 1) Ekvidistans / 2) Altitud / 3) Azimut
+geof-0009 [Kartläsaren] På en karta i skala 1:10 000, hur långt är en centimeter i verkligheten? | 0) 10 meter / 1) 1 kilometer / 2) 10 kilometer / 3) 100 meter
+geof-0010 [Kartläsaren] Vad kallas vetenskapen om att framställa kartor? | 0) Topologi / 1) Kartografi / 2) Kosmologi / 3) Geodesi
+geof-0011 [Kartläsaren] Vad visar den vackra figur på gamla kartor som kallas kompassros? | 0) Planeterna / 1) Väderstrecken / 2) Tidvattnet / 3) Årstiderna
+geof-0012 [Åt rätt håll] Hur många grader visar kompassen när man går rakt åt öster? | 0) 90 / 1) 45 / 2) 180 / 3) 270
+geof-0013 [Åt rätt håll] Vad menas med kompassens missvisning? | 0) Den fungerar bara på land / 1) Den visar fel i mörker / 2) Den tappar sin magnetism / 3) Den pekar inte exakt mot nordpolen
+geof-0014 [Åt rätt håll] Åt vilket håll vill en kompassnål peka vid den magnetiska polen i norr? | 0) Mot söder / 1) Rakt nedåt / 2) Rakt uppåt / 3) Mot solen
+geof-0015 [Amiralens karta] Vilket material är Piri Reis berömda karta från 1513 ritad på? | 0) Papyrus / 1) Siden / 2) Gasellskinn / 3) Bambu
+geof-0016 [Jordens midja] Vilken latitud har ekvatorn? | 0) 0 grader / 1) 45 grader / 2) 90 grader / 3) 180 grader
+geof-0017 [Grader på globen] Ungefär hur långt är det mellan två breddgrader? | 0) 111 kilometer / 1) 15 kilometer / 2) 360 kilometer / 3) 1 000 kilometer
+geof-0018 [Grader på globen] Vilken riktning löper longitudlinjerna i? | 0) Öst–väst / 1) Snett över ekvatorn / 2) Nord–syd / 3) I cirklar runt polerna
+geof-0019 [Grader på globen] Hur många grader hinner jorden vrida sig på en timme? | 0) 1 / 1) 15 / 2) 60 / 3) 90
+geof-0020 [Grader på globen] Genom vilken plats gick Sveriges egen nollmeridian från 1805? | 0) Uppsala domkyrka / 1) Karlskrona örlogsbas / 2) Stockholms gamla observatorium / 3) Lunds universitet
+geof-0021 [Grader på globen] Vilken kanarieö gav namn åt en nollmeridian som användes i Europa sedan antiken? | 0) Teneriffa / 1) Lanzarote / 2) El Hierro / 3) Fuerteventura
+geof-0022 [Grader på globen] Genom vilket av dessa afrikanska länder går nollmeridianen? | 0) Egypten / 1) Ghana / 2) Kenya / 3) Angola
+geof-0023 [Jordens midja] Genom vilket av dessa länder går ekvatorn? | 0) Egypten / 1) Mexiko / 2) Argentina / 3) Brasilien
+geof-0024 [Jordens midja] Vilket land har ekvatorn i namnet, fast ekvatorn inte går genom landet? | 0) Ecuador / 1) Gabon / 2) Uganda / 3) Ekvatorialguinea
+geof-0025 [Jordens midja] Ungefär hur långt är det runt jorden vid ekvatorn? | 0) 40 000 kilometer / 1) 4 000 kilometer / 2) 12 700 kilometer / 3) 150 000 kilometer
+geof-0026 [Jordens midja] Vad är speciellt med solnedgången vid ekvatorn? | 0) Den syns bara på vintern / 1) Den går mycket fort / 2) Den sker mitt på dagen / 3) Den dröjer flera timmar
+geof-0027 [Solens gränser] Vad är speciellt med området mellan de två vändkretsarna? | 0) Solen kan lysa dygnet runt / 1) Solen kan stå rakt ovanför en / 2) Där faller aldrig regn / 3) Där finns bara hav
+geof-0028 [Solens gränser] Vilket stjärntecken har gett namn åt den södra vändkretsen? | 0) Kräftan / 1) Vattumannen / 2) Skorpionen / 3) Stenbocken
+geof-0029 [Rakt genom jorden] Vad är en plats antipod? | 0) Punkten mitt emot, på andra sidan jorden / 1) Närmaste kust / 2) Närmaste punkt på ekvatorn / 3) Platsens lägsta punkt
+geof-0030 [Rakt genom jorden] Vilket europeiskt land ligger mitt emot Nya Zeeland på jordklotet? | 0) Norge / 1) Spanien / 2) Polen / 3) Grekland
+geof-0031 [Rakt genom jorden] Var skulle man hamna om man borrade rakt genom jorden från Sverige? | 0) I Australien / 1) På Antarktis / 2) I södra Stilla havet / 3) I Indiska oceanen
+geof-0032 [Hur mycket är klockan?] Vad är klockan i London när den är 13 i Stockholm? | 0) 11 / 1) 14 / 2) 12 / 3) 15
+geof-0033 [Hur mycket är klockan?] I vilket av dessa länder skiljer sig klockan inte ett helt antal timmar från världstiden UTC? | 0) Indien / 1) Japan / 2) Kina / 3) Brasilien
+geof-0034 [Hur mycket är klockan?] Två öar i Berings sund ligger 4 kilometer isär. Hur stor är tidsskillnaden? | 0) En timme / 1) Tre timmar / 2) Nästan ett dygn / 3) Ingen alls
+geof-0035 [Hur mycket är klockan?] Vilka två länder delar på Diomedeöarna i Berings sund? | 0) Kanada och USA / 1) USA och Ryssland / 2) Japan och Ryssland / 3) Norge och Kanada
+geof-0036 [Hur mycket är klockan?] Vilket örike fick datumgränsen flyttad 1995, så att hela landet hade samma dag? | 0) Kiribati / 1) Fiji / 2) Tonga / 3) Nauru
+geof-0037 [Landet i landet] Vad är en enklav? | 0) En ö utan invånare / 1) Ett område omgivet av ett annat land / 2) En stad under vatten / 3) En dal utan floder
+geof-0038 [Avskurna bitar] Vad kallas en enklav som ligger inuti en annan enklav? | 0) Kontraenklav / 1) Exklav / 2) Miniklav / 3) Transitzon
+geof-0039 [Omringade] Vad avgör vilket land ett hus tillhör i den delade byn Baarle? | 0) Var ytterdörren sitter / 1) Var skorstenen står / 2) Var köket ligger / 3) Husägarens pass
+geof-0040 [Landet i landet] Vilka två länders gräns går som ett lapptäcke genom orten Baarle? | 0) Tyskland och Danmark / 1) Belgien och Nederländerna / 2) Frankrike och Spanien / 3) Schweiz och Italien
+geof-0041 [Avskurna bitar] Vilket land tillhör byn Büsingen, som är helt omgiven av Schweiz? | 0) Italien / 1) Österrike / 2) Tyskland / 3) Frankrike
+geof-0042 [Omringade] Vilket land hör Campione d'Italia vid Luganosjön till, trots att Schweiz ligger runt om? | 0) Liechtenstein / 1) Frankrike / 2) Italien / 3) Österrike
+geof-0043 [Landet i landet] Staden Llívia ligger på fransk mark. Vilket land hör den till? | 0) Andorra / 1) Spanien / 2) Italien / 3) Monaco
+geof-0044 [Avskurna bitar] Vad är skillnaden mellan Kaliningrad och San Marino? | 0) Bara Kaliningrad ligger i Europa / 1) Bara San Marino saknar grannar / 2) Bara San Marino är omgivet av ett enda land / 3) Bara Kaliningrad är en egen stat
+geof-0045 [Omringade] Vilken del av USA har Kanada mellan sig och resten av landet på fastlandet? | 0) Maine / 1) Florida / 2) Alaska / 3) Hawaii
+geof-0046 [Landet i landet] Vilket land måste man passera för att resa landvägen till Point Roberts i USA? | 0) Mexiko / 1) Kanada / 2) Ryssland / 3) Kuba
+geof-0047 [Avskurna bitar] Vilken oljerik provins är skild från resten av Angola? | 0) Katanga / 1) Kabinda / 2) Biafra / 3) Darfur
+geof-0048 [Omringade] Vilket land skiljer Nachitjevan från resten av Azerbajdzjan? | 0) Georgien / 1) Armenien / 2) Turkiet / 3) Turkmenistan
+geof-0049 [Utan hav] Vad menas med att ett land är en inlandsstat? | 0) Att det saknar huvudstad / 1) Att det inte har några grannar / 2) Att det bara har öknar / 3) Att det saknar havskust
+geof-0050 [Utan hav] I vilken av dessa världsdelar har varje land kust? | 0) Afrika / 1) Asien / 2) Nordamerika / 3) Sydamerika
+geof-0051 [Utan hav] Vilket av dessa länder saknar kust? | 0) Österrike / 1) Kroatien / 2) Belgien / 3) Bulgarien
+geof-0052 [Utan hav] Vilket av dessa asiatiska länder saknar kust? | 0) Thailand / 1) Iran / 2) Bangladesh / 3) Nepal
+geof-0053 [Utan hav] Vilket av dessa afrikanska länder är en inlandsstat? | 0) Ghana / 1) Kenya / 2) Zambia / 3) Senegal
+geof-0054 [Ingen vill ha den] Vad är märkligt med ökenområdet Bir Tawil mellan Egypten och Sudan? | 0) Inget land gör anspråk på det / 1) Det ligger under havsytan / 2) Det styrs av FN / 3) Det byter land varje år
+geof-0055 [Ingen vill ha den] Varför utropade en amerikan ett eget kungadöme i öknen Bir Tawil 2014? | 0) Han hade hittat olja där / 1) Hans dotter ville bli prinsessa / 2) Han hade förlorat ett vad / 3) Han ville slippa skatt
+geof-0056 [Ingen vill ha den] Vad är Sealand utanför Englands kust? | 0) En sjunken medeltidsstad / 1) En konstgjord ö för flygplan / 2) Storbritanniens yngsta grevskap / 3) En gammal havsplattform som kallar sig land
+geof-0057 [Ingen vill ha den] Vad betyder det latinska uttrycket terra nullius? | 0) Okänt land / 1) Ingenmansland / 2) Heligt land / 3) Ny jord
+geof-0058 [Delad vårdnad] Vad är speciellt med Fasanön i gränsfloden mellan Spanien och Frankrike? | 0) Länderna styr den ett halvår var / 1) Bara kvinnor får besöka den / 2) Den flyter omkring i floden / 3) Den har egen kung
+geof-0059 [Mitt på gränsen] Vad kallas en plats där tre länders gränser möts? | 0) Trelandspunkt / 1) Riksröse / 2) Vändpunkt / 3) Buffertzon
+geof-0060 [Streck på kartan] Vilka tre länder möts vid kullen Vaalserberg? | 0) Frankrike, Schweiz och Italien / 1) Polen, Tjeckien och Slovakien / 2) Österrike, Ungern och Slovenien / 3) Nederländerna, Tyskland och Belgien
+geof-0061 [Mitt på gränsen] Vad består Treriksröset i norr egentligen av? | 0) En hög lösa stenar / 1) En betongklump / 2) En gammal runsten / 3) En naturlig klippa
+geof-0062 [Streck på kartan] Vilken breddgrad följer gränsen mellan USA och Kanada på en lång sträcka i väster? | 0) 38:e breddgraden / 1) 60:e breddgraden / 2) 49:e breddgraden / 3) 66:e breddgraden
+geof-0063 [Mitt på gränsen] Hur bred är den demilitariserade zonen mellan Nord- och Sydkorea? | 0) Ungefär fyra meter / 1) Ungefär 40 kilometer / 2) Ungefär fyra kilometer / 3) Ungefär 400 kilometer
+geof-0064 [Streck på kartan] Vilka två länder skiljs åt av Durandlinjen? | 0) Indien och Kina / 1) Iran och Irak / 2) Afghanistan och Pakistan / 3) Indien och Bangladesh
+geof-0065 [Mitt på gränsen] Mellan vilka två länder var Curzonlinjen från 1919 tänkt som gräns? | 0) Tyskland och Frankrike / 1) Grekland och Turkiet / 2) Finland och Sverige / 3) Polen och Sovjetunionen
+geof-0066 [Streck på kartan] I vilket land ligger utbrytarrepubliken Transnistrien? | 0) Georgien / 1) Moldavien / 2) Rumänien / 3) Bulgarien
+geof-0067 [Små länder] Vilka tre länder är Luxemburgs grannar? | 0) Nederländerna, Tyskland och Belgien / 1) Belgien, Tyskland och Frankrike / 2) Frankrike, Schweiz och Italien / 3) Tyskland, Österrike och Schweiz
+geof-0068 [Torrt som fnöske] Vad är det som gör att ett område räknas som öken? | 0) Mycket sand / 1) Hög temperatur / 2) Total avsaknad av djur / 3) Mycket lite nederbörd
+geof-0069 [Ökenvandring] Varför kan man kalla Antarktis inre för en öken? | 0) Det faller så lite snö där / 1) Isen är full av sand / 2) Vinden smälter all is / 3) Marken är för varm för is
+geof-0070 [Sand så långt man ser] Vilken världsdel saknar bofast befolkning? | 0) Antarktis / 1) Oceanien / 2) Arktis / 3) Australien
+geof-0071 [Torrt som fnöske] Vilken öken har ett namn som kanske betyder ungefär ”gå in och du kommer aldrig ut”? | 0) Gobi / 1) Sahara / 2) Kalahari / 3) Taklamakan
+geof-0072 [Ökenvandring] Vad betyder namnet på öknen Namib på namaspråket? | 0) Ett tomt område / 1) Lejonets land / 2) Den röda sanden / 3) Himlens kust
+geof-0073 [Sand så långt man ser] Varifrån får djur och växter i Namiböknen det mesta av sitt vatten? | 0) Från smältande snö / 1) Från dimma / 2) Från vinterregn / 3) Från underjordiska floder
+geof-0074 [Torrt som fnöske] Vad har arkeologer hittat i Sahara, som visar att området en gång var grönt? | 0) Båtar av vass / 1) Frusna mammutar / 2) Hällristningar av krokodiler / 3) Spår av risodlingar
+geof-0075 [Ökenvandring] Vad betyder Sahara på arabiska? | 0) Havet / 1) Solen / 2) Sanden / 3) Öknen
+geof-0076 [Sand så långt man ser] Vad är en wadi, som finns i många arabiska länder? | 0) En karavan av kameler / 1) En brunn med tak / 2) En flodbädd som oftast är torr / 3) En vind som bär med sig sand
+geof-0077 [Torrt som fnöske] Från vilket forntida språk kommer ordet oas, som vi fått via grekiskan? | 0) Sumeriska / 1) Sanskrit / 2) Etruskiska / 3) Egyptiska
+geof-0078 [Ökenvandring] I vilket land ligger Simpsonöknen? | 0) USA / 1) Sydafrika / 2) Australien / 3) Namibia
+geof-0079 [Sand så långt man ser] Vad menas med ”the outback” i Australien? | 0) Öarna utanför kusten / 1) Det torra, glesbefolkade inlandet / 2) Förorterna runt Sydney / 3) Regnskogen i norr
+geof-0080 [Högt belägen] Vad betyder Altiplano, namnet på det stora området i Peru och Bolivia? | 0) Saltsjö / 1) Bergspass / 2) Vindarnas dal / 3) Högplatå
+geof-0081 [Hav på alla sidor] Vad är det som skiljer en halvö från en ö? | 0) Den är alltid större / 1) Den saknar stränder / 2) Den sitter ihop med fastlandet / 3) Den har färre invånare
+geof-0082 [Hav på alla sidor] Vad har format de djupa och branta fjordarna i Norge och Nya Zeeland? | 0) Glaciärer / 1) Vulkaner / 2) Jordbävningar / 3) Meteoriter
+geof-0083 [Hav på alla sidor] Vad är speciellt med en tröskelfjord? | 0) Den är fylld med sötvatten / 1) Den saknar tidvatten / 2) Den är grundast vid mynningen / 3) Den går rakt genom en ö
+geof-0084 [Vatten som vandrar] På vilken sida om en flod ansluter ett högerbiflöde? | 0) Höger, sett uppströms / 1) Alltid den östra / 2) Alltid den västra / 3) Höger, sett nedströms
+geof-0085 [Vatten som vandrar] Vad följer gränsen mellan Sverige och Norge till stor del? | 0) En vandringsled / 1) En älvfåra / 2) En breddgrad / 3) En vattendelare
+geof-0086 [Vatten som vandrar] Vad är huvudorsaken till att Aralsjön nästan har torkat ut? | 0) Vattnet leddes bort till odlingar / 1) Ett jordskred stoppade floderna / 2) Sjön läckte ner i en grotta / 3) En vulkan värmde upp vattnet
+geof-0087 [Vatten som vandrar] Hur många länder har kust vid Kaspiska havet? | 0) Två / 1) Fem / 2) Tre / 3) Nio
+geof-0088 [Vatten som vandrar] Hur salt är Kaspiska havet jämfört med de flesta haven? | 0) Dubbelt så salt / 1) Lika salt / 2) Ungefär en tredjedel så salt / 3) Tio gånger så salt
+geof-0089 [Genvägar] Vilken av dessa ”kanaler” är inte grävd av människor? | 0) Panamakanalen / 1) Suezkanalen / 2) Göta kanal / 3) Engelska kanalen
+geof-0090 [Slussa vidare] Vilken världsdel slipper fartyg segla runt tack vare Suezkanalen? | 0) Sydamerika / 1) Australien / 2) Europa / 3) Afrika
+geof-0091 [Genvägar] Vad är oväntat med Panamakanalens mynning i Stilla havet? | 0) Den ligger längre österut än den andra / 1) Den ligger högre än bergen / 2) Den är fylld med sötvatten / 3) Den ligger i ett annat land
+geof-0092 [Slussa vidare] Vad kallas de små elektriska loken som håller stora fartyg på plats i Panamakanalens äldre slussar? | 0) Getter / 1) Mulor / 2) Myror / 3) Lotsar
+geof-0093 [Genvägar] Vilket hinder slipper fartyg förbi tack vare Wellandkanalen i Kanada? | 0) Klippiga bergen / 1) Hudson Bay / 2) Nordvästpassagen / 3) Niagarafallen
+geof-0094 [Slussa vidare] Varför kan man åka båt inåt landet från Nordsjön hela vägen till Svarta havet? | 0) Rhen mynnar i Svarta havet / 1) Volga rinner genom Tyskland / 2) En kanal förbinder Rhen och Donau / 3) Alperna har en båttunnel
+geof-0095 [Genvägar] Med vilken annan flod förbinds Volga av en rysk kanal från 1952? | 0) Don / 1) Dnepr / 2) Ob / 3) Donau
+geof-0096 [Slussa vidare] Vilket hav förbinds med Östersjön genom en rysk kanal från 1930-talet? | 0) Svarta havet / 1) Kaspiska havet / 2) Azovska sjön / 3) Vita havet
+geof-0097 [Genvägar] Hur tar sig fartyg på Mittellandkanalen förbi floden Elbe vid Magdeburg? | 0) På en bro fylld med vatten / 1) I en tunnel under floden / 2) På järnvägsvagnar / 3) Med en jättelik lyftkran
+geof-0098 [Slussa vidare] Genom vilket land har man sedan 1800-talet planerat en kanal som aldrig har byggts? | 0) Panama / 1) Egypten / 2) Grekland / 3) Nicaragua
+geof-0099 [Över bergen] Vad är ett bergspass? | 0) En tunnel för tåg / 1) Den högsta toppen i en kedja / 2) Den lägsta vägen mellan höga berg / 3) Ett tillstånd att bestiga berg
+geof-0100 [Över bergen] Vad är cyklister och bilister extra imponerade av i Stelviopasset i Italien? | 0) En glasbro över toppen / 1) Ett vattenfall över vägen / 2) 48 hårnålskurvor på ena sidan / 3) En rak backe på två mil
+geof-0101 [Över bergen] Vilka två länder förbinds av Kunjerabpasset, 4 693 meter över havet? | 0) Indien och Nepal / 1) Iran och Irak / 2) Bhutan och Myanmar / 3) Kina och Pakistan
+geof-0102 [Över bergen] Vilket av dessa länder har en del av Alperna? | 0) Ungern / 1) Slovenien / 2) Belgien / 3) Polen
+geof-0103 [Regioner på kartan] Vilket av dessa länder hör till regionen Maghreb? | 0) Egypten / 1) Etiopien / 2) Marocko / 3) Jordanien
+geof-0104 [Från Balkan till Baskien] I vilket väderstreck ligger Maghreb, om man går på det arabiska namnet? | 0) Öster / 1) Norr / 2) Söder / 3) Väster
+geof-0105 [Namn på kartan] Vid vilket hav ligger den region som kallas Levanten? | 0) Medelhavet / 1) Kaspiska havet / 2) Östersjön / 3) Röda havet
+geof-0106 [Kartans bitar] Vilket djur har Afrikas horn fått sitt namn efter? | 0) Antilopen / 1) Buffeln / 2) Noshörningen / 3) Väduren
+geof-0107 [Större än ett land] Vilket av dessa länder räknas till Afrikas horn? | 0) Nigeria / 1) Egypten / 2) Etiopien / 3) Angola
+geof-0108 [Del av världen] Vad betyder Mikronesien? | 0) De många öarna / 1) De små öarna / 2) De svarta öarna / 3) De varma öarna
+geof-0109 [Regioner på kartan] Till vilken region i Stilla havet räknas Fiji och Nya Guinea? | 0) Melanesien / 1) Mikronesien / 2) Polynesien / 3) Makaronesien
+geof-0110 [Från Balkan till Baskien] Vilken världsdel hör Nya Zeeland till? | 0) Asien / 1) Antarktis / 2) Sydamerika / 3) Oceanien
+geof-0111 [Namn på kartan] Vad kallas Europa och Asien med ett gemensamt namn? | 0) Eurasien / 1) Orienten / 2) Gondwana / 3) Laurasien
+geof-0112 [Kartans bitar] Vad har Latinamerikas länder gemensamt, som har gett regionen dess namn? | 0) Språk som härstammar från latin / 1) Att de var romerska kolonier / 2) Att latin lärs ut i skolan / 3) Att de har samma valuta
+geof-0113 [Större än ett land] Varför kallades öarna i Karibiska havet Västindien? | 0) De låg väster om Indien på kartan / 1) För att skilja dem från det riktiga Indien / 2) Indier hade flyttat dit / 3) En kung hette så
+geof-0114 [Del av världen] Vad är Antillerna uppkallade efter? | 0) En spansk drottning / 1) En sagoö på medeltida kartor / 2) Ett indianskt ord för storm / 3) En fransk hamnstad
+geof-0115 [Regioner på kartan] Vilken av dessa öar räknas till Stora Antillerna? | 0) Barbados / 1) Puerto Rico / 2) Trinidad / 3) Aruba
+geof-0116 [Från Balkan till Baskien] Från vilket språk kommer ordet balkan, som betyder ungefär ”skogklädda berg”? | 0) Grekiska / 1) Ungerska / 2) Turkiska / 3) Albanska
+geof-0117 [Namn på kartan] Vilket av dessa länder ligger på Balkanhalvön? | 0) Slovakien / 1) Portugal / 2) Albanien / 3) Litauen
+geof-0118 [Kartans bitar] Vilka tre länder ligger strax söder om bergskedjan Stora Kaukasus? | 0) Turkiet, Syrien och Irak / 1) Armenien, Azerbajdzjan och Georgien / 2) Ukraina, Moldavien och Rumänien / 3) Iran, Turkmenistan och Afghanistan
+geof-0119 [Större än ett land] I vilket av dessa länder är det officiella språket släkt med finskan? | 0) Lettland / 1) Litauen / 2) Estland / 3) Belarus
+geof-0120 [Del av världen] Vilka är de två största av Brittiska öarna? | 0) Skottland och Wales / 1) Irland och Isle of Man / 2) England och Skottland / 3) Storbritannien och Irland
+geof-0121 [Regioner på kartan] Vilka tre riksdelar delar på ön Storbritannien? | 0) England, Irland och Wales / 1) England, Skottland och Wales / 2) England, Skottland och Nordirland / 3) Skottland, Wales och Isle of Man
+geof-0122 [Från Balkan till Baskien] Vilken av dessa ögrupper hör till Makaronesien? | 0) Balearerna / 1) Kanarieöarna / 2) Seychellerna / 3) Hebriderna
+geof-0123 [Namn på kartan] Vilken ögrupp öster om Madagaskar består av Mauritius, Réunion och Rodrigues? | 0) Komorerna / 1) Seychellerna / 2) Maskarenerna / 3) Maldiverna
+geof-0124 [Kartans bitar] Vilket av dessa länder ligger på halvön Indokina? | 0) Indonesien / 1) Kambodja / 2) Filippinerna / 3) Nepal
+geof-0125 [Större än ett land] Hur stor del av Rysslands yta utgör Sibirien ungefär? | 0) Tre fjärdedelar / 1) En tiondel / 2) En tredjedel / 3) Hälften
+geof-0126 [Del av världen] Vad betyder namnet Transsylvanien? | 0) De sju bergen / 1) Vargarnas land / 2) Den mörka floden / 3) På andra sidan skogen
+geof-0127 [Regioner på kartan] Till vilket land hör största delen av den historiska regionen Schlesien i dag? | 0) Polen / 1) Tyskland / 2) Tjeckien / 3) Österrike
+geof-0128 [Från Balkan till Baskien] Vilka två länder delar i dag på det gamla Tyrolen? | 0) Österrike och Italien / 1) Schweiz och Frankrike / 2) Tyskland och Polen / 3) Slovenien och Ungern
+geof-0129 [Namn på kartan] Vilka tre länder kontrollerar var sin del av Kashmir? | 0) Indien, Pakistan och Kina / 1) Indien, Nepal och Bhutan / 2) Pakistan, Iran och Afghanistan / 3) Kina, Mongoliet och Ryssland
+geof-0130 [Kartans bitar] Baskien ligger vid Biscayabukten. Vilka två länder är det uppdelat mellan? | 0) Spanien och Portugal / 1) Frankrike och Belgien / 2) Italien och Schweiz / 3) Spanien och Frankrike
+geof-0131 [Större än ett land] Vilka två länder delar på Patagonien? | 0) Brasilien och Uruguay / 1) Peru och Bolivia / 2) Chile och Peru / 3) Argentina och Chile
+geof-0132 [Vem är grannen?] Vilket av dessa länder gränsar till Tyskland? | 0) Italien / 1) Ungern / 2) Danmark / 3) Spanien
+geof-0133 [Grannsämja] Hur många grannländer på land har Tyskland? | 0) Tre / 1) Nio / 2) Fem / 3) Sju
+geof-0134 [Vägg i vägg] Vilka två länder gränsar Nederländerna till på land i Europa? | 0) Belgien och Tyskland / 1) Frankrike och Tyskland / 2) Belgien och Luxemburg / 3) Danmark och Tyskland
+geof-0135 [Över gränsen] Vilket land är Sydkoreas enda granne på land? | 0) Kina / 1) Nordkorea / 2) Japan / 3) Ryssland
+geof-0136 [Vem är grannen?] Vilket av dessa länder gränsar inte till Schweiz? | 0) Italien / 1) Belgien / 2) Frankrike / 3) Österrike
+geof-0137 [Grannsämja] Vilket av dessa länder är inte granne med Tjeckien? | 0) Ungern / 1) Polen / 2) Slovakien / 3) Österrike
+geof-0138 [Vägg i vägg] Med vilket sydamerikanskt land har Frankrike landgräns? | 0) Argentina / 1) Peru / 2) Chile / 3) Brasilien
+geof-0139 [Över gränsen] Med vilket afrikanskt land har Spanien landgräns? | 0) Algeriet / 1) Tunisien / 2) Mauretanien / 3) Marocko
+geof-0140 [Vem är grannen?] Vilket av dessa länder har en kort gräns mot Ryssland längst i öster? | 0) Nordkorea / 1) Sydkorea / 2) Japan / 3) Tadzjikistan
+geof-0141 [Grannsämja] Vilka två länder är Turkiets grannar på den europeiska sidan? | 0) Rumänien och Bulgarien / 1) Grekland och Albanien / 2) Serbien och Rumänien / 3) Bulgarien och Grekland
+geof-0142 [Vägg i vägg] Vilket av dessa länder gränsar till Vietnam? | 0) Laos / 1) Thailand / 2) Malaysia / 3) Myanmar
+geof-0143 [Över gränsen] Vilket av dessa länder gränsar till Indien? | 0) Iran / 1) Pakistan / 2) Thailand / 3) Indonesien
+geof-0144 [Vem är grannen?] Vilket land ligger direkt öster om Irak? | 0) Iran / 1) Syrien / 2) Jordanien / 3) Egypten
+geof-0145 [Grannsämja] Vilket av dessa länder gränsar till Sydafrika? | 0) Kenya / 1) Angola / 2) Namibia / 3) Tanzania
+geof-0146 [Vägg i vägg] Vilket land ligger mellan Tunisien och Marocko? | 0) Libyen / 1) Mali / 2) Egypten / 3) Algeriet
+geof-0147 [Över gränsen] Vilket av dessa länder gränsar till Ukraina? | 0) Tyskland / 1) Polen / 2) Bulgarien / 3) Estland
+geof-0148 [Vem är grannen?] Hur kan Polen gränsa till Ryssland, trots att Belarus ligger emellan? | 0) Polen har en enklav i Belarus / 1) Ryssland har en exklav vid Östersjön / 2) Gränsen går ute i Svarta havet / 3) Belarus räknas som ryskt
+geof-0149 [Kort kust] Vilket land har bara 24 kilometer kust, inklämd mellan två delar av Kroatien? | 0) Slovenien / 1) Montenegro / 2) Bosnien och Hercegovina / 3) Albanien
+geof-0150 [Lång och smal] Från Moskva till vilken stad är det ungefär lika långt som Chile är från norr till söder? | 0) Berlin / 1) Stockholm / 2) Warszawa / 3) Madrid
+geof-0151 [Två världsdelar] Vilken halvö gör att Egypten ligger i både Afrika och Asien? | 0) Arabiska halvön / 1) Anatolien / 2) Sinaihalvön / 3) Krim
+geof-0152 [Två världsdelar] Vad har Turkiet, Ryssland och Kazakstan gemensamt? | 0) De saknar havskust / 1) De ligger i två världsdelar / 2) De är öriken / 3) De ligger söder om ekvatorn
+geof-0153 [Vad pratar de här?] Hur många inhemska språk talas ungefär i Papua Nya Guinea? | 0) Över 800 / 1) Omkring 10 / 2) Omkring 50 / 3) Omkring 200
+geof-0154 [Vad pratar de här?] Vilka två språk är nationalspråk i Finland? | 0) Finska och ryska / 1) Finska och estniska / 2) Finska och samiska / 3) Finska och svenska
+geof-0155 [Vad pratar de här?] Vilket språk är officiellt i Senegal i Västafrika? | 0) Engelska / 1) Portugisiska / 2) Franska / 3) Spanska
+geof-0156 [Vad pratar de här?] Vilket europeiskt språk var officiellt i Sydafrika tills afrikaans tog över 1925? | 0) Tyska / 1) Franska / 2) Nederländska / 3) Portugisiska
+geof-0157 [Stora länder i bitar] Hur många delstater har Brasilien, utöver huvudstadens federala distrikt? | 0) 9 / 1) 16 / 2) 26 / 3) 50
+geof-0158 [Öar i mängder] Ungefär hur många öar har Filippinerna? | 0) 76 / 1) 760 / 2) 76 000 / 3) 7 600
+geof-0159 [Jordens ändar] Vad finns under isen vid Nordpolen? | 0) Berg / 1) Hav / 2) En kontinent / 3) En vulkan
+geof-0160 [Jordens ändar] Ungefär hur tjock är isen vid Sydpolen? | 0) 27 meter / 1) 270 meter / 2) 2 700 meter / 3) 27 000 meter
+geof-0161 [Norr och söder] När är det sommar på södra halvklotet? | 0) I juni och juli / 1) I april och maj / 2) Kring årsskiftet / 3) I september och oktober
+geof-0162 [Norr och söder] Hur stor del av jordens befolkning bor på norra halvklotet? | 0) 50 procent / 1) 65 procent / 2) 90 procent / 3) 75 procent
+geof-0163 [Norr och söder] Vilket språk är det mest talade på södra halvklotet? | 0) Spanska / 1) Engelska / 2) Swahili / 3) Portugisiska
+geof-0164 [Norr och söder] Vilken av dessa världsdelar ligger helt på södra halvklotet? | 0) Afrika / 1) Sydamerika / 2) Antarktis / 3) Asien
+geof-0165 [Norr och söder] I vilket land ligger mitten av landhalvklotet, den jordhalva som har mest land? | 0) Turkiet / 1) Frankrike / 2) Ryssland / 3) Egypten
+geof-0166 [Norr och söder] I vilket väderstreck rinner Vita Nilen från Victoriasjön? | 0) Norrut / 1) Söderut / 2) Västerut / 3) Österut
+geof-0167 [Världen i delar] Hur många världsdelar brukar man räkna med i Sverige? | 0) Fyra / 1) Fem / 2) Tio / 3) Sju
+geof-0168 [Världen i delar] Vilka världsdelar menas med ”Gamla världen”? | 0) Europa och Nordamerika / 1) Afrika, Asien och Europa / 2) Asien, Europa och Oceanien / 3) Afrika och Sydamerika
+geof-0169 [Världen i delar] Vilka är de tre världshav som man traditionellt räknar med? | 0) Stilla havet, Atlanten och Indiska oceanen / 1) Atlanten, Medelhavet och Östersjön / 2) Stilla havet, Norra ishavet och Röda havet / 3) Atlanten, Svarta havet och Karibiska havet
+geof-0170 [Vid gränsen till havet] Hur långt ut från kusten sträcker sig ett lands territorialvatten vanligtvis? | 0) 1 nautisk mil / 1) 12 nautiska mil / 2) 50 nautiska mil / 3) 100 nautiska mil
+geof-0171 [Vid gränsen till havet] Varför sände piratradiostationer från fartyg på internationellt vatten? | 0) Ljudet bär bättre över hav / 1) Musikerna gillade att segla / 2) Där gällde inga nationella lagar / 3) Bränslet var gratis där
+geof-0172 [Vid gränsen] Vad är tanken med Schengenområdet i Europa? | 0) Att alla ska ha samma språk / 1) Att införa gemensam militär / 2) Att alla ska köra på högersidan / 3) Att slippa gränskontroller mellan länderna
+geof-0173 [Vid gränsen] Vilket land var buffertstat mellan Ryska och Brittiska imperiet på 1800-talet? | 0) Indien / 1) Turkiet / 2) Afghanistan / 3) Mongoliet
+geof-0174 [Där folk bor] Vad mäter man med ett lands befolkningstäthet? | 0) Invånare per hus / 1) Barn per familj / 2) Städer per län / 3) Invånare per kvadratkilometer
+geof-0175 [Där folk bor] Hur många invånare måste en ort ha för att räknas som tätort i Sverige? | 0) Minst 20 / 1) Minst 2 000 / 2) Minst 20 000 / 3) Minst 200
+geof-0176 [Där folk bor] Vilken stad räknas som världens första megastad, omkring 1950? | 0) London / 1) New York / 2) Paris / 3) Shanghai
+geof-0177 [Där folk bor] Vad studerar en demograf? | 0) Bergarter / 1) Gamla kartor / 2) Havsströmmar / 3) Befolkningen
+geof-0178 [Där folk bor] Vad kännetecknar nomader? | 0) De flyttar från plats till plats / 1) De bor på öar / 2) De lever ensamma / 3) De odlar ris
+geof-0179 [Vandrande djur] Vilken gammal svensk sed kan ses som en form av transhumans, flytt mellan betesmarker? | 0) Statarsystemet / 1) Valborgsfirande / 2) Husförhör / 3) Fäboddrift
+geof-0180 [Vem styr?] Vad är en federation för slags stat? | 0) Ett förbund av delstater / 1) Ett land styrt av präster / 2) Ett land utan regering / 3) En ö med egen kung
+geof-0181 [Vem styr?] Vad kännetecknar en satellitstat? | 0) Den har eget rymdprogram / 1) Den består av många öar / 2) Den styrs i praktiken av en stormakt / 3) Den har två huvudstäder
+geof-0182 [Runt i USA] Vilken stad är störst i den amerikanska regionen New England? | 0) Philadelphia / 1) Baltimore / 2) Buffalo / 3) Boston
+geof-0183 [Runt i USA] Vilken av dessa delstater räknas till New England? | 0) New Jersey / 1) Virginia / 2) Delaware / 3) Vermont
+geof-0184 [Runt i USA] Vilken av dessa delstater räknas till Mellanvästern? | 0) Nevada / 1) Georgia / 2) Iowa / 3) Oregon
+geof-0185 [Runt i USA] Varför heter det Rostbältet, om industriregionen i nordöstra USA? | 0) Industrierna förföll / 1) Jorden där är rostfärgad / 2) Där bröts järnmalm i dagen / 3) Alla hus målades röda
+geof-0186 [Runt i USA] I vilken del av USA ligger de så kallade sydstaterna? | 0) Sydväst / 1) Nordöst / 2) Sydöst / 3) Nordväst
+geof-0187 [Runt i Italien] Vad heter det stora slättlandet i norra Italien? | 0) Pampas / 1) Pustan / 2) Toscana / 3) Poslätten
+geof-0188 [Runt i Ungern] Vad kallas det torra stäpplandskapet på Ungerns slätter? | 0) Pampas / 1) Pusta / 2) Savann / 3) Tundra
+geof-0189 [Runt i England] Vad heter det platta låglandet i östra England med Norfolk och Suffolk? | 0) Midlands / 1) Östangeln / 2) Cornwall / 3) Lake District
+geof-0190 [Runt i England] I vilken del av England ligger regionen Midlands? | 0) Mitt i landet / 1) Längst i söder / 2) Vid skotska gränsen / 3) På en ö i väster
+geof-0191 [Runt i Frankrike] Vilken storstad ligger i den franska regionen Île-de-France? | 0) Paris / 1) Marseille / 2) Lyon / 3) Nice
+geof-0192 [Runt i Tyskland] Vad betyder det tyska namnet Schwarzwald? | 0) Vita berget / 1) Vilda dalen / 2) Svarta skogen / 3) Stora träsket
+geof-0193 [Runt i Australien] Vad saknas nästan helt på Nullarborslätten i Australien, enligt namnet? | 0) Vägar / 1) Träd / 2) Stenar / 3) Vind
+geof-0194 [Runt i Indien] Vilket är det största språket i Indien? | 0) Hindi / 1) Tamil / 2) Urdu / 3) Bengali
+geof-0195 [Runt i Indien] Varför används engelska så mycket mellan indier från olika delstater? | 0) Hindi saknar skriftspråk / 1) Alla skolor är brittiska / 2) De har ofta olika modersmål / 3) Engelska är äldst i landet
+geof-0196 [Runt i Kanada] Hur många territorier har Kanada, utöver sina provinser? | 0) Tre / 1) Ett / 2) Fem / 3) Tio
+geof-0197 [Runt i Kina] Vad är Hongkong för slags område i Kina? | 0) En särskild administrativ region / 1) En vanlig provins / 2) En brittisk koloni / 3) En självständig stat
+geof-0198 [Var går gränsen?] Vad räknas som gräns mellan Afrika och Asien? | 0) Uralbergen och Uralfloden / 1) Bosporen och Dardanellerna / 2) Gibraltar sund och Medelhavet / 3) Sueznäset och Röda havet
+geof-0199 [Var går gränsen?] Mellan vilka två länder brukar gränsen mellan Nord- och Sydamerika dras? | 0) Panama och Colombia / 1) Mexiko och Guatemala / 2) Costa Rica och Panama / 3) Venezuela och Brasilien
+geof-0200 [Var går gränsen?] Till vilken världsdel räknas Centralamerika vanligen? | 0) Sydamerika / 1) Oceanien / 2) Ingen alls / 3) Nordamerika
+geof-0201 [Var går gränsen?] Vilket EU-land ligger geografiskt i Asien? | 0) Cypern / 1) Malta / 2) Grekland / 3) Bulgarien
+geof-0202 [Storleksordning] I vilken världsdel bor mer än hälften av jordens befolkning? | 0) Afrika / 1) Europa / 2) Nordamerika / 3) Asien
+geof-0203 [Stort och smått] Vilken är den näst minsta världsdelen till ytan? | 0) Afrika / 1) Europa / 2) Sydamerika / 3) Antarktis
+geof-0204 [Storleksordning] Ungefär hur stor del av jordens yta täcker Stilla havet? | 0) En tiondel / 1) Hälften / 2) Tre fjärdedelar / 3) En tredjedel
+geof-0205 [Stort och smått] Vilket sund är smalast av dessa? | 0) Berings sund / 1) Bosporen / 2) Gibraltar sund / 3) Drakes sund
+geof-0206 [Storleksordning] Vilket av dessa sund är hela 900 kilometer brett? | 0) Magellans sund / 1) Drakes sund / 2) Bab al-Mandab / 3) Hormuzsundet
+geof-0207 [Stort och smått] Ungefär hur långt är det mellan Dover och Calais över Engelska kanalen? | 0) 3 kilometer / 1) 120 kilometer / 2) 340 kilometer / 3) 34 kilometer
+geof-0208 [Storleksordning] Hur stor del av Nederländerna ligger under havsytan? | 0) Ungefär hälften / 1) Ungefär en fjärdedel / 2) Ungefär en tiondel / 3) Nästan hela landet
+geof-0209 [Bada i det här] Varför flyter man så lätt i Döda havet? | 0) Vattnet är mycket kallt / 1) Strömmen lyfter en / 2) Vattnet är mycket salt / 3) Botten sprutar gas
+geof-0210 [Havskänning] Vilket av dessa länder har kust vid Svarta havet? | 0) Ungern / 1) Grekland / 2) Polen / 3) Ukraina
+geof-0211 [Bada i det här] Vad kallade antikens greker Svarta havet? | 0) Det gästvänliga havet / 1) Gudarnas badkar / 2) Det blå havet / 3) Det lilla havet
+geof-0212 [Havskänning] Varför är Persiska viken en av jordens saltaste havsarmar? | 0) Mycket vatten avdunstar / 1) Salt pumpas ut från fabriker / 2) Inga floder i Asien når dit / 3) Botten består av salt
+geof-0213 [Bada i det här] I vilket hav kan man bada i både Israel och Sudan? | 0) Medelhavet / 1) Persiska viken / 2) Svarta havet / 3) Röda havet
+geof-0214 [Havskänning] Mellan vilka tre världsdelar ligger Medelhavet? | 0) Europa, Asien och Oceanien / 1) Europa, Afrika och Asien / 2) Europa, Afrika och Sydamerika / 3) Asien, Afrika och Nordamerika
+geof-0215 [Bada i det här] Vad kan man säga om Kaspiska havet? | 0) Det ligger i Afrika / 1) Det är egentligen en sjö / 2) Det hör ihop med Medelhavet / 3) Det är fruset året om
+geof-0216 [Grannar i klubb] Vilka fyra länder bildar Visegrádgruppen? | 0) Estland, Lettland, Litauen och Polen / 1) Serbien, Kroatien, Slovenien och Bosnien / 2) Österrike, Schweiz, Tyskland och Italien / 3) Polen, Tjeckien, Slovakien och Ungern
+geof-0217 [Grannar i klubb] Vilket av dessa länder hör till Norden men inte till Skandinavien i snäv mening? | 0) Island / 1) Danmark / 2) Norge / 3) Sverige
+geof-0218 [Till sjöss] Vad betyder de många små siffrorna ute i vattnet på ett sjökort? | 0) Hur varmt vattnet är / 1) Hur djupt det är / 2) Hur hårt det brukar blåsa / 3) Hur många fiskar som finns
+geof-0219 [Till sjöss] Vad är Godahoppsudden inte, fast många tror det? | 0) En del av Sydafrika / 1) En udde vid havet / 2) Ett landmärke för sjöfarare / 3) Afrikas sydligaste punkt
+geof-0220 [Till sjöss] Varför har Hormuzsundet så stor betydelse för världen? | 0) Där fiskas mest tonfisk / 1) Där går världens längsta bro / 2) Mycket olja fraktas där / 3) Där möts tre världsdelar
+geof-0221 [Till sjöss] Vilken sorts brottslingar är Malackasundet känt för? | 0) Bankrånare / 1) Pirater / 2) Konsttjuvar / 3) Tjuvskyttar
+geof-0222 [Till sjöss] Vilket sund har ett arabiskt namn som betyder Tårarnas port? | 0) Hormuzsundet / 1) Bab al-Mandab / 2) Gibraltar sund / 3) Tiransundet
+geof-0223 [Holmar och skär] Vad är en holme? | 0) En låg halvö / 1) En liten ö / 2) En djup vik / 3) En smal bergstopp
+geof-0224 [Holmar och skär] Hur har en konstgjord ö kommit till? | 0) Den har flutit iland / 1) Den har byggts av människor / 2) Den har bildats av en vulkan / 3) Den har skapats av ett jordskalv
+geof-0225 [Holmar och skär] Vad betyder namnet på den grekiska ögruppen Kykladerna? | 0) Solbelyst / 1) Tusen öar / 2) Vit som snö / 3) Ringformad
+geof-0226 [Holmar och skär] Vad är Jersey och Guernsey i Engelska kanalen för något? | 0) Städer / 1) Sandbankar / 2) Fyrar / 3) Öar
+geof-0227 [Kust i solen] Vad betyder det spanska namnet Costa Blanca? | 0) Heta kusten / 1) Vita kusten / 2) Blå kusten / 3) Långa kusten
+geof-0228 [Kust i solen] Vilken spansk ögrupp har en annan tid än det spanska fastlandet? | 0) Balearerna / 1) Kykladerna / 2) Kanarieöarna / 3) Azorerna
+geof-0229 [Grannar i Norden] Vilka två länder skiljs åt av Svinesund? | 0) Sverige och Danmark / 1) Sverige och Finland / 2) Norge och Finland / 3) Sverige och Norge
+geof-0230 [Grannar i Norden] Vad markerar ett riksröse? | 0) En kunglig gravplats / 1) Landets högsta punkt / 2) Gränsen mellan två länder / 3) En gammal tingsplats
+geof-0231 [Floder på resa] Genom vilka fyra huvudstäder rinner Donau? | 0) Berlin, Prag, Wien och Budapest / 1) München, Wien, Zagreb och Sofia / 2) Bern, Wien, Budapest och Bukarest / 3) Wien, Bratislava, Budapest och Belgrad
+geof-0232 [Floder på resa] I vilken bergskedja börjar floden Rhen sin resa mot Nordsjön? | 0) Alperna / 1) Pyrenéerna / 2) Karpaterna / 3) Vogeserna
+geof-0233 [Floder på resa] Vilket av dessa länder rinner floden Mekong igenom? | 0) Laos / 1) Indien / 2) Malaysia / 3) Bangladesh
+geof-0234 [Eget djurliv] Varför är djurlivet i Bajkalsjön så speciellt? | 0) Alla fiskar är blinda / 1) Sjön saknar helt fiskar / 2) De flesta arter finns bara där / 3) Djuren kom dit från Afrika
+geof-0235 [Fred på isen] Vad ägnar sig de flesta länder med baser på Antarktis åt där? | 0) Gruvdrift / 1) Fiskodling / 2) Jordbruk / 3) Forskning
+geof-0236 [Vunnen mark] Vad låg där den nederländska provinsen Flevoland ligger i dag? | 0) En öken / 1) En urskog / 2) En bergskedja / 3) Ett innanhav
+geof-0237 [Grannsämja] Vilka tre länder gränsar Sverige till, om man räknar med Öresund? | 0) Norge, Finland och Ryssland / 1) Norge, Danmark och Tyskland / 2) Norge, Finland och Danmark / 3) Finland, Estland och Danmark
+geof-0238 [Vägg i vägg] Vilket av dessa länder gränsar till Frankrike? | 0) Portugal / 1) Österrike / 2) Nederländerna / 3) Spanien
+geof-0239 [Över gränsen] Vilket land gränsar Italien till i nordväst? | 0) Spanien / 1) Tyskland / 2) Kroatien / 3) Frankrike
+geof-0240 [Vem är grannen?] Vilket av dessa länder gränsar till Peru? | 0) Venezuela / 1) Colombia / 2) Argentina / 3) Uruguay
+geof-0241 [Grannsämja] Vilket av dessa länder gränsar till Österrike? | 0) Polen / 1) Ungern / 2) Rumänien / 3) Belgien
+geof-0242 [Vägg i vägg] Vilket av dessa länder gränsar till Tanzania? | 0) Kenya / 1) Etiopien / 2) Angola / 3) Sydafrika
+geof-0243 [Världen i delar] Vad skiljer en världsdel från en kontinent? | 0) Kontinenter är alltid mindre / 1) Världsdelar har människor bestämt / 2) Världsdelar saknar kust / 3) Kontinenter måste ha snö
+geof-0244 [Över bergen] Varför har bergspass varit så viktiga för handeln? | 0) Man slipper gå över topparna / 1) Där finns alltid guld / 2) Där är luften varmast / 3) Där gäller inga lagar
+geof-0245 [Runt i Kanada] Vilket område i Kanadas nordväst är ett territorium och inte en provins? | 0) Alberta / 1) Ontario / 2) Yukon / 3) Manitoba
+geof-0246 [Runt i Japan] Vilka tre storstäder ligger i den japanska regionen Kansai? | 0) Osaka, Kyoto och Kobe / 1) Tokyo, Yokohama och Chiba / 2) Sapporo, Sendai och Niigata / 3) Hiroshima, Fukuoka och Nagasaki
+geof-0247 [Världen i delar] Vilket är det tredje största av världshaven? | 0) Indiska oceanen / 1) Atlanten / 2) Stilla havet / 3) Norra ishavet
+geof-0248 [Var folk pratar vad] Vilket är det officiella språket i Österrike? | 0) Österrikiska / 1) Ungerska / 2) Tyska / 3) Italienska
+geof-0249 [Var folk pratar vad] Vilket språk är officiellt i Marocko vid sidan av arabiska? | 0) Franska / 1) Spanska / 2) Tamazight / 3) Hausa
+geof-0250 [Till sjöss] Vilket land har mark på båda sidor om Magellans sund? | 0) Argentina / 1) Peru / 2) Chile / 3) Uruguay

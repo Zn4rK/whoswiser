@@ -1,0 +1,250 @@
+filf-0001 [Innan filmen börjar] Varför heter reklamsnuttar för film ”trailer”, som egentligen betyder släpvagn? | 0) De spelades in i en ombyggd husvagn / 1) De visades först efter filmen / 2) De kördes ut till biograferna på släp / 3) De uppfanns av en man vid namn Trailer
+filf-0002 [Innan filmen börjar] Vad kallas en extra kort reklamfilm som ska reta aptiten på en kommande film, kortare än en trailer? | 0) Outtake / 1) Voice-over / 2) Spoiler / 3) Teaser
+filf-0003 [Kända filmprofiler] Vad var amerikanen Don LaFontaine känd för i filmbranschen? | 0) Sina farliga stunt / 1) Sin röst i trailrar / 2) Sina filmaffischer / 3) Sina konstgjorda monster
+filf-0004 [Yrken bakom kameran] Vad gör en trampkonstnär, på engelska foley artist, när en film ska bli färdig? | 0) Bygger trappor och golv / 1) Skapar vardagliga ljud / 2) Målar mönster på skor / 3) Lär skådespelare att dansa
+filf-0005 [Filmslang] Vad menas med en kalkonfilm? | 0) En film om lantbruk / 1) En mycket dålig film / 2) En film som visas till jul / 3) En film utan slut
+filf-0006 [Något stämmer inte] Vad kallas felet när en skådespelare har röd tröja i en kameravinkel och blå tröja i nästa? | 0) Replikskifte / 1) Bildfall / 2) Tagning / 3) Klaffel
+filf-0007 [Yrken bakom kameran] Vad ser scriptan till under en filminspelning? | 0) Att musiken är i takt / 1) Att biljetterna blir sålda / 2) Att allt stämmer mellan scenerna / 3) Att skådespelarna får lunch
+filf-0008 [Från idé till film] Vad liknar en storyboard, som filmskapare använder för att planera sina scener? | 0) En tecknad serie / 1) En dagbok / 2) En landkarta / 3) Ett notblad
+filf-0009 [Före och efter] Vad kallas en uppföljare som utspelar sig före den ursprungliga filmen? | 0) Biopic / 1) Spinoff / 2) Prequel / 3) Remake
+filf-0010 [Före och efter] Vad är en ”midquel”, som till exempel Disneys Bambi II? | 0) Den utspelar sig under originalet / 1) Den har bytt ut alla skådespelare / 2) Den kom ut samma dag som originalet / 3) Den är hälften så lång som originalet
+filf-0011 [Vi tar det från början] Vad kallas det när en filmserie får en helt ny start, som i Batman Begins och Casino Royale? | 0) Trailer / 1) Cameo / 2) Prolog / 3) Reboot
+filf-0012 [I samma fack] Vad är problemet för en skådespelare som har blivit ”typecastad”? | 0) Att bli sämre betald än andra / 1) Att aldrig få säga något / 2) Att bara få en sorts roller / 3) Att få för många erbjudanden
+filf-0013 [Snabbspolat] Med vilken teknik kan en hel dags händelser spelas upp på några få minuter? | 0) Rotoskopi / 1) Bakprojektion / 2) Ultrarapid / 3) Intervallfotografering
+filf-0014 [Genom kameran] Hur mycket av en person syns i en halvbild på film? | 0) Bara ansiktet / 1) Bara ena sidan / 2) Hela kroppen / 3) Från midjan och uppåt
+filf-0015 [Genom kameran] Vad ska en etableringsbild, eller totalbild, visa i början av en film? | 0) Var filmen utspelar sig / 1) Vad filmen har kostat / 2) Hur lång filmen är / 3) Vem som är skurken
+filf-0016 [Hos klipparen] Vad ser tittaren när en film innehåller en så kallad jump cut? | 0) Bilden ser ut att hoppa till / 1) Bilden blir svartvit / 2) Bilden vänds upp och ned / 3) Bilden delas i två rutor
+filf-0017 [Hos klipparen] Vad händer på duken vid en övertoning i en film? | 0) Ljudet blir plötsligt starkare / 1) Bilden fryser helt / 2) Texten rullar uppåt / 3) En bild glider över i en annan
+filf-0018 [Hos klipparen] Vad kännetecknar den klippstil som på 1980-talet fick namn efter musikkanalen MTV? | 0) Många snabba klipp / 1) Bara svartvita bilder / 2) Inga klipp alls / 3) Extremt långa tagningar
+filf-0019 [Yrken bakom kameran] Vad ansvarar en gaffer för vid en filminspelning? | 0) Hästarna / 1) Maten / 2) Kostymerna / 3) Belysningen
+filf-0020 [Genrer] Vad kretsar handlingen i en roadmovie kring? | 0) Ett bankrån / 1) En resa / 2) Ett bröllop / 3) En rättegång
+filf-0021 [Genrer] Vem brukar vara den enda som överlever i en typisk slasherfilm? | 0) En ung kvinna / 1) Stadens sheriff / 2) En gammal präst / 3) Mördarens hund
+filf-0022 [Genrer] Vad flödar det extra mycket av i en splatterfilm? | 0) Champagne / 1) Tårar / 2) Regn / 3) Blod
+filf-0023 [Dubbelt på bio] Vad var en B-film från början? | 0) Den andra filmen av två på samma biljett / 1) En film med bara en skådespelare / 2) Den fjärde filmen i en serie / 3) En film gjord på en öde bakgård
+filf-0024 [Pang och pladask] Vad ska ha gett namn åt humorstilen slapstick? | 0) En sorts klibbig gräddtårta / 1) En skådespelare som hette Slap / 2) Träpinnar som slogs ihop för ljudets skull / 3) Bananskal på en trottoar
+filf-0025 [Genrer] Vad handlar en biopic om? | 0) Ett dataspel / 1) Djur i det vilda / 2) En påhittad planet / 3) En verklig persons liv
+filf-0026 [På bio] Varför finns det ofta anledning att sitta kvar på bion under eftertexterna? | 0) Det kan komma en extra scen / 1) Man får popcorn på köpet / 2) Ljuset tänds inte annars / 3) Nästa film börjar direkt
+filf-0027 [På bio] Från vilket franskt ord kommer matiné, en tidig bioföreställning? | 0) Matin, morgon / 1) Mardi, tisdag / 2) Maison, hus / 3) Marin, sjöman
+filf-0028 [På bio] Vad betyder ”bio” i ordet biograf, som kommer från grekiskan? | 0) Mörk / 1) Rörlig / 2) Levande / 3) Stor
+filf-0029 [Dold vid datorn] Varför fästs små vita bollar på skådespelarna vid motion capture? | 0) För att skydda dem vid fall / 1) För att de ska synas i mörker / 2) För att mäta deras puls / 3) För att spela in deras rörelser
+filf-0030 [Filmtrick] Vad är en matte painting i filmens värld? | 0) En signerad affisch / 1) En sminkad mask / 2) En konstgjord bakgrund / 3) En målad kamera
+filf-0031 [Filmtrick] Vad är viktigast när man väljer färg på skärmen som ska bytas mot en annan bakgrund på film? | 0) Att den syns i mörker / 1) Att den lugnar skådespelarna / 2) Att den är billig att måla / 3) Att den skiljer sig från huden
+filf-0032 [Filmversioner] Vad betyder det att en film ges ut som ”director's cut”? | 0) Den saknar regissör / 1) Den är klippt som regissören vill / 2) Regissören spelar huvudrollen / 3) Den är förkortad för tv
+filf-0033 [Tre enkla regler] Vad måste två kvinnor göra i en film för att den ska klara Bechdeltestet? | 0) Vara med i varje scen / 1) Köra bil tillsammans / 2) Vinna över filmens skurk / 3) Prata om något annat än en man
+filf-0034 [Tyst på bio] När började man använda ordet stumfilm? | 0) När färgfilmen uppfanns / 1) När ljudfilmen hade blivit vanlig / 2) När den första filmen visades / 3) När biografpianisterna strejkade
+filf-0035 [Tyst på bio] Vad gjorde en benshi på japanska biografer under stumfilmens tid? | 0) Berättade och gjorde röster / 1) Målade biografens affischer / 2) Vevade filmen genom projektorn / 3) Sålde te och riskakor
+filf-0036 [Tyst på bio] Vad var ”den mäktige Wurlitzer”, som hördes på stora biografer under stumfilmstiden? | 0) En trollkarl / 1) En högtalare / 2) En trumma / 3) En orgel
+filf-0037 [På originalspråk] Varför blev det vanligt att texta filmer i stället för att dubba dem i Norden? | 0) Det blev billigare / 1) Lagen krävde det / 2) Publiken var hörselskadad / 3) Skådespelarna vägrade
+filf-0038 [Med glasögon på] Hur skapas känslan av djup när man ser en 3D-film? | 0) Bilden visas i ultrarapid / 1) Duken rör sig fram och tillbaka / 2) Ögonen får se olika bilder / 3) Salongen fylls av rök
+filf-0039 [Bredare än bredast] Hur många projektorer behövdes för att visa filmer i bredbildsformatet Cinerama på 1950-talet? | 0) Fem / 1) Åtta / 2) Två / 3) Tre
+filf-0040 [På stor duk] Vad är namnet på storbildssystemet IMAX en förkortning av? | 0) Image Maximum / 1) Illuminated Matrix / 2) Imagine Max / 3) International Maxima
+filf-0041 [Våghalsar] Vilka blev Hollywoods första stuntmän på västernfilmernas tid? | 0) Dansare och sångare / 1) Cirkusclowner och trollkarlar / 2) Soldater och poliser / 3) Cowboyer och idrottsmän
+filf-0042 [Kärlek på film] Ur vilken sorts film med snabba repliker växte den romantiska komedin fram på 1930-talet? | 0) Stumfilmsdramat / 1) Spaghettivästern / 2) Slasherfilmen / 3) Screwballkomedin
+filf-0043 [Jorden går under igen] Vilken regissör är känd för katastroffilmer som Independence Day, The Day After Tomorrow och 2012? | 0) Michael Bay / 1) James Cameron / 2) Roland Emmerich / 3) Ridley Scott
+filf-0044 [Skådespeleri] Vems idéer ligger till grund för metodskådespeleriet, där man lever sig helt in i rollen? | 0) Anton Tjechov / 1) Konstantin Stanislavskij / 2) Sergej Eisenstein / 3) Bertolt Brecht
+filf-0045 [Bara det bästa] Vad har skådespelaren i en cameoroll oftast för sig i filmen? | 0) Dör i sista scenen / 1) Spelar två tvillingar / 2) Talar inte ett ord engelska / 3) Syns bara till helt kort
+filf-0046 [Studiornas logotyper] Vad breder ut sina vingar i filmbolaget TriStars vinjett? | 0) En svart svan / 1) En vit häst / 2) En gyllene örn / 3) En röd drake
+filf-0047 [Studiornas logotyper] Vem föreställer kvinnan i filmbolaget Columbias logotyp? | 0) Filmstjärnan Rita Hayworth / 1) En symbol för USA / 2) Drottning Isabella / 3) Den romerska gudinnan Venus
+filf-0048 [I drömfabriken] Vad skröt filmbolaget MGM med att det hade fler av än himlen? | 0) Moln / 1) Änglar / 2) Stjärnor / 3) Fåglar
+filf-0049 [I drömfabriken] Vems patent på filmteknik ville bolagen komma undan när de flyttade till Hollywood? | 0) Bröderna Lumières / 1) Alexander Graham Bells / 2) George Eastmans / 3) Thomas Edisons
+filf-0050 [I drömfabriken] Vilken stad var USA:s filmcentrum innan bolagen flyttade till Hollywood? | 0) San Francisco / 1) Boston / 2) Chicago / 3) New York
+filf-0051 [I drömfabriken] Vad var Hollywoodskyltens bokstäver försedda med när den restes 1923? | 0) Speglar / 1) Flaggor / 2) Klockor / 3) Glödlampor
+filf-0052 [Under stjärnorna] Vilka hedras med en rund platta på Hollywood Walk of Fame? | 0) Astronauterna på Apollo 11 / 1) The Beatles / 2) Bröderna Warner / 3) De sju dvärgarna
+filf-0053 [Under stjärnorna] Vad betyder en grammofonskiva som symbol på Hollywood Walk of Fame? | 0) Personen hedras för musik / 1) Personen föddes i Hollywood / 2) Personen har avlidit / 3) Personen har vunnit en Oscar
+filf-0054 [Oscar i närbild] Vad står figuren på Oscarsstatyetten på? | 0) En bok / 1) En filmrulle / 2) En jordglob / 3) En stjärna
+filf-0055 [Oscar i närbild] Ungefär hur mycket väger en Oscarsstatyett? | 0) 1 kilo / 1) 10 kilo / 2) 4 kilo / 3) 16 kilo
+filf-0056 [Oscar i närbild] Vad ska en kvinna i filmakademin ha utropat att statyetten liknade, enligt sägnen om namnet Oscar? | 0) Sin chaufför / 1) Sin hund / 2) Sveriges kung / 3) Sin farbror
+filf-0057 [Oscar i närbild] Vilka nominerar till Oscar för bästa skådespelare? | 0) Tidigare regivinnare / 1) Filmkritikerna / 2) Biobesökarna / 3) Andra skådespelare
+filf-0058 [Oscar i närbild] Vad hette Dolby Theatre, där Oscarsgalan hålls, när teatern invigdes 2001? | 0) Kodak Theatre / 1) Paramount Theatre / 2) Disney Theatre / 3) Chinese Theatre
+filf-0059 [Alltid tvåa] Vilken skådespelare nominerades åtta gånger till Oscar men fick nöja sig med en heders-Oscar? | 0) Richard Harris / 1) Laurence Olivier / 2) Peter O'Toole / 3) Alec Guinness
+filf-0060 [Andra priser] Vilka låg bakom Golden Globe när priserna började delas ut på 1940-talet? | 0) Biografägare / 1) Utländska journalister / 2) Skådespelarnas fack / 3) Filmbolagens ägare
+filf-0061 [Andra priser] Vilken brittisk komiker retade stjärnorna som värd för Golden Globe-galorna 2010–2012? | 0) Stephen Fry / 1) Ricky Gervais / 2) John Cleese / 3) Rowan Atkinson
+filf-0062 [Andra priser] Vilken komiker vann Razzies för både manliga och kvinnliga roller i samma film, Norbit? | 0) Eddie Murphy / 1) Jim Carrey / 2) Mike Myers / 3) Adam Sandler
+filf-0063 [Bakom studioportarna] Vilken sorts film är bolaget Blumhouse mest känt för? | 0) Skräckfilm / 1) Västern / 2) Naturfilm / 3) Barnfilm
+filf-0064 [Bakom studioportarna] Vad var det brittiska filmbolaget Hammer mest känt för från slutet av 1950-talet? | 0) Tecknade barnfilmer / 1) Gotiska skräckfilmer / 2) Politiska dokumentärer / 3) Romantiska musikaler
+filf-0065 [Bakom studioportarna] Vid vilken engelsk studio har de flesta James Bond-filmerna spelats in? | 0) Ealing / 1) Elstree / 2) Shepperton / 3) Pinewood
+filf-0066 [Bakom studioportarna] Varför startade Disney filmbolaget Touchstone 1984? | 0) För filmer som inte var barnfilm / 1) För att sälja leksaker / 2) För att filma i Europa / 3) För att göra tecknad film billigare
+filf-0067 [Bakom studioportarna] Vilken klassisk apfilm gjordes av bolaget RKO 1933? | 0) Apornas planet / 1) King Kong / 2) Tarzan / 3) Djungelboken
+filf-0068 [Agent 007] Vad heter den allra första Bondfilmen, Agent 007 med rätt att döda, i original? | 0) Licence to Kill / 1) Goldfinger / 2) Dr. No / 3) Thunderball
+filf-0069 [Agent 007] Vad vill skurken störa från sin ö i den första Bondfilmen? | 0) Världens tv-sändningar / 1) Brittiska kungabröllopet / 2) Olympiska spelen / 3) Amerikanska rakettester
+filf-0070 [Svenska filmtitlar] Vilken Bondfilm heter From Russia with Love i original? | 0) Tid för hämnd / 1) Iskallt uppdrag / 2) Agent 007 ser rött / 3) Älskade spion
+filf-0071 [Agent 007] Vilken schackmästares verkliga parti kopierades i början av Bondfilmen Agent 007 ser rött? | 0) Magnus Carlsen / 1) Bobby Fischer / 2) Garri Kasparov / 3) Boris Spasskij
+filf-0072 [Agent 007] Vad har skurkarna stulit i Bondfilmen Åskbollen från 1965? | 0) Kronjuvelerna / 1) Två atombomber / 2) En rymdraket / 3) Ett dykarklot
+filf-0073 [Agent 007] Vad står bokstaven Q för, namnet på mannen som ger James Bond hans prylar? | 0) Quartermaster / 1) Quality / 2) Question / 3) Queen
+filf-0074 [I Hennes Majestäts tjänst] Vilken medlem i Monty Python har spelat vapenmästaren Q i James Bond-filmerna? | 0) Michael Palin / 1) Terry Jones / 2) John Cleese / 3) Eric Idle
+filf-0075 [I Hennes Majestäts tjänst] Vilket förnamn får Miss Moneypenny i Bondfilmen Skyfall från 2012? | 0) Vesper / 1) Jane / 2) Penny / 3) Eve
+filf-0076 [I Hennes Majestäts tjänst] Vilken organisation arbetar James Bonds amerikanske vän Felix Leiter för i de flesta Bondfilmer? | 0) NASA / 1) FBI / 2) CIA / 3) KGB
+filf-0077 [I Hennes Majestäts tjänst] Vad heter brottsorganisationen som leds av Bonds ärkefiende Blofeld? | 0) Hydra / 1) Quantum / 2) Spectre / 3) Kaos
+filf-0078 [I Hennes Majestäts tjänst] Vilket dyrbart föremål håller en döende agent, utklädd till clown, i början av Octopussy? | 0) En diamantring / 1) En pärlkrona / 2) Ett Fabergéägg / 3) En guldmask
+filf-0079 [I Hennes Majestäts tjänst] Vilken bransch härskar skurken Elliot Carver över i Bondfilmen Tomorrow Never Dies från 1997? | 0) Medier / 1) Diamanter / 2) Olja / 3) Vapen
+filf-0080 [Rätt att roa] Vad är annorlunda med skurken Renard i Bondfilmen Världen räcker inte till? | 0) Han kan inte tala / 1) Han känner ingen smärta / 2) Han har en tvillingbror / 3) Han är blind
+filf-0081 [Rätt att roa] Vilket spel möts Bond och Le Chiffre i filmen Casino Royale från 2006? | 0) Roulett / 1) Baccarat / 2) Poker / 3) Schack
+filf-0082 [Rätt att roa] Vad betyder Quantum of Solace, titeln på Daniel Craigs andra Bondfilm? | 0) En sista chans / 1) En gnutta tröst / 2) Ett hopp i mörkret / 3) En död soldat
+filf-0083 [Rätt att roa] Vilken högtid firas i Mexico City när Bondfilmen Spectre från 2015 börjar? | 0) De dödas dag / 1) Påsken / 2) Nyårsafton / 3) Självständighetsdagen
+filf-0084 [Rätt att roa] Vad gjorde att premiären på Bondfilmen No Time to Die sköts upp gång på gång? | 0) Coronapandemin / 1) En strejk i Hollywood / 2) Ett stulet manus / 3) En brand i studion
+filf-0085 [Rätt att roa] Vilken elegant Hollywoodstjärna var påtänkt som den förste James Bond på bio men ansåg sig för gammal? | 0) Gary Cooper / 1) Cary Grant / 2) Clark Gable / 3) Humphrey Bogart
+filf-0086 [I en avlägsen galax] Vad hette Darth Vader innan han gick över till den mörka sidan? | 0) Anakin Skywalker / 1) Jango Fett / 2) Ben Kenobi / 3) Greve Dooku
+filf-0087 [I en avlägsen galax] Vad är speciellt med mäster Yodas sätt att tala i Star Wars? | 0) Han viskar alltid / 1) Han talar bara på rim / 2) Orden kommer i omvänd ordning / 3) Han upprepar allt två gånger
+filf-0088 [I en avlägsen galax] Hur blev Han Solo ägare till rymdskeppet Årtusendefalken? | 0) Han vann det i spel / 1) Han byggde det själv / 2) Han stal det från Vader / 3) Han ärvde det
+filf-0089 [I en avlägsen galax] Vad händer med Han Solo i slutet av Rymdimperiet slår tillbaka? | 0) Han förlorar minnet / 1) Han blir blind / 2) Han blir kung / 3) Han blir nedfryst
+filf-0090 [I en avlägsen galax] Vad hugger Darth Vader av i duellen med Luke Skywalker i Rymdimperiet slår tillbaka? | 0) Hans vänstra öra / 1) Hans högra fot / 2) Hans högra hand / 3) Hans långa hår
+filf-0091 [Välbevarad hemlighet] Hur hölls det hemligt för filmteamet att Darth Vader är Lukes far? | 0) Skådespelarna bar ögonbindel / 1) Manuset hade en falsk sida / 2) Scenen spelades in utan kamera / 3) Alla fick öronproppar
+filf-0092 [Hundens bästa vän] Vad hette George Lucas hund, som gav idén till Chewbacca och namn åt en äventyrshjälte? | 0) Rambo / 1) Indiana / 2) Luke / 3) Rocky
+filf-0093 [Ljud från rymden] Hur skapades Chewbaccas morrande i den första Star Wars-filmen? | 0) Av en opera baklänges / 1) Av en jättestor orgelpipa / 2) Av inspelade djurläten / 3) Av en trasig bilmotor
+filf-0094 [Ljud från rymden] Vad användes för att skapa Darth Vaders tunga andning? | 0) Dykutrustning / 1) Ett dragspel / 2) En blåsbälg / 3) En dammsugare
+filf-0095 [Bakom stjärnorna] Vilken japansk regissörs film Den vilda flykten inspirerade George Lucas till Stjärnornas krig? | 0) Akira Kurosawa / 1) Kenji Mizoguchi / 2) Hayao Miyazaki / 3) Yasujiro Ozu
+filf-0096 [Bakom stjärnorna] Vad fick stå in för rymdstriderna när George Lucas visade en ofärdig Stjärnornas krig för sina vänner? | 0) Hajar i ett akvarium / 1) Fyrverkerier från 4 juli / 2) Flygstrider från andra världskriget / 3) Biljakter från Los Angeles
+filf-0097 [Bakom stjärnorna] Vilken svensk skådespelerska spelar Anakin Skywalkers mor i Star Wars: Episod I? | 0) Lena Olin / 1) Marie Richardson / 2) Lena Endre / 3) Pernilla August
+filf-0098 [Bakom stjärnorna] Vem spelar jedimästaren Qui-Gon Jinn i Star Wars: Episod I – Det mörka hotet? | 0) Liam Neeson / 1) Samuel L. Jackson / 2) Alec Guinness / 3) Christopher Lee
+filf-0099 [I en avlägsen galax] Vad är Jabba the Hutt i Star Wars-filmerna? | 0) En jediriddare / 1) En pilot / 2) En robot / 3) En maffiaboss
+filf-0100 [Över en natt] Vem regisserade Solo: A Star Wars Story från 2018, om Han Solos yngre år? | 0) J.J. Abrams / 1) Gareth Edwards / 2) Ron Howard / 3) Rian Johnson
+filf-0101 [Från elva år] Varför blev det bråk på svenska biografer när Rymdimperiet slår tillbaka hade premiär 1980? | 0) 15-årsgränsen utestängde barn / 1) Biljetterna var dubbelt så dyra / 2) Projektorerna gick sönder / 3) Filmen saknade text
+filf-0102 [Marvels hjältar] Var spelades öknen in när Tony Stark hålls fången i Afghanistan i Iron Man från 2008? | 0) Marocko / 1) Jordanien / 2) Australien / 3) Kalifornien
+filf-0103 [Marvels hjältar] Vad utvecklar Tony Stark för ett arbete innan han blir Iron Man? | 0) Mediciner / 1) Racerbilar / 2) Vapen / 3) Datorspel
+filf-0104 [Marvels hjältar] Hur mycket av allt liv utplånar Thanos med hjälp av Evighetsstenarna i Avengers-filmerna? | 0) En tiondel / 1) En tredjedel / 2) Allt / 3) Hälften
+filf-0105 [Marvels hjältar] Vilket yrke hade Stephen Strange innan en bilolycka förstörde hans händer? | 0) Pianist / 1) Trollkonstnär / 2) Tandläkare / 3) Neurokirurg
+filf-0106 [Marvels hjältar] Vem har cameoroller i film efter film från Marvel, till exempel Iron Man? | 0) Stan Lee / 1) Walt Disney / 2) Steven Spielberg / 3) George Lucas
+filf-0107 [Bakom masken] Varför får Steve Rogers först nej när han vill bli soldat, innan han blir Captain America? | 0) Han är för liten och klen / 1) Han är för ung / 2) Han är tävlingsidrottare / 3) Han är född i Tyskland
+filf-0108 [Bakom masken] Vilken nyzeeländsk regissör gjorde Marvelfilmen Thor: Ragnarök från 2017? | 0) Peter Jackson / 1) Jane Campion / 2) Lee Tamahori / 3) Taika Waititi
+filf-0109 [Bakom masken] Vilka två tidigare Spider-Man-skådespelare återvände i Spider-Man: No Way Home från 2021? | 0) Ben Affleck och Christian Bale / 1) Chris Evans och Ryan Reynolds / 2) Jake Gyllenhaal och Willem Dafoe / 3) Tobey Maguire och Andrew Garfield
+filf-0110 [Bakom masken] Vad kallar sig rymdäventyraren Peter Quill i Guardians of the Galaxy? | 0) Rocketman / 1) Iron Fist / 2) Star-Lord / 3) Moon Knight
+filf-0111 [Spänningens mästare] Vilket stort instrument bär Hitchcock själv ombord i sin korta roll i Främlingar på tåg? | 0) En kontrabas / 1) En harpa / 2) En bastrumma / 3) En tuba
+filf-0112 [Spänningens mästare] Vilket tal smög Hitchcock gärna in på skyltar, dörrar och kalendrar i sina filmer? | 0) 39 / 1) 100 / 2) 13 / 3) 7
+filf-0113 [Spänningens mästare] Hur dolde Hitchcock klippen i Repet, som ska se ut att vara filmad i ett enda svep? | 0) Något mörkt fyllde bilden / 1) Skådespelarna blundade / 2) Ljuset släcktes i rummet / 3) En dörr slogs igen
+filf-0114 [Spänningens mästare] Vad kallas en sak som driver handlingen men i sig är oviktig, ett knep Hitchcock älskade? | 0) Klaffel / 1) MacGuffin / 2) Cliffhanger / 3) Cameo
+filf-0115 [Spänningens mästare] Vad plågas Scottie av i Hitchcocks Studie i brott, som heter Vertigo i original? | 0) Mörkerrädsla / 1) Minnesförlust / 2) Talfel / 3) Höjdskräck
+filf-0116 [Spänningens mästare] Varför sitter fotografen i Hitchcocks Fönstret åt gården bara hemma och spanar på grannarna? | 0) Han har brutit benet / 1) Han vaktar ett barn / 2) Han är efterlyst / 3) Han har lunginflammation
+filf-0117 [Skrik och panik] Vad jagar Cary Grant över ett öppet majsfält i Hitchcocks I sista minuten? | 0) En hundflock / 1) En helikopter / 2) En lastbil / 3) Ett flygplan
+filf-0118 [Skrik och panik] Vilket byte föreslår den ene mannen för den andre i Hitchcocks Främlingar på tåg? | 0) Att byta hustru / 1) Att byta identitet / 2) Att byta mord / 3) Att byta biljett
+filf-0119 [Ute till havs] Hur smög Hitchcock in sig själv i Livbåt, där allt utspelar sig i en båt på öppet hav? | 0) Som en röst i radion / 1) Som en säl i vattnet / 2) I spegelbilden i en klocka / 3) I en tidningsannons
+filf-0120 [Skrik och panik] Vad fick biopubliken höra ur högtalare efter skräckfilmen Fåglarna i Storbritannien 1963? | 0) Nationalsången / 1) Fågelläten och vingslag / 2) Hitchcocks skratt / 3) Tystnad i en minut
+filf-0121 [Skrik och panik] Vem träffade Grace Kelly när hon spelade in Hitchcocks Ta fast tjuven på Rivieran? | 0) Prins Rainier av Monaco / 1) Aristoteles Onassis / 2) Prins Bertil av Sverige / 3) Orson Welles
+filf-0122 [Ta en paus] Vad gör Marion Crane i den berömda skräckscenen i Psycho? | 0) Kör bil / 1) Lagar mat / 2) Duschar / 3) Sover
+filf-0123 [Skrik och panik] Varför är Marion Crane på flykt när hon tar in på motellet i Psycho? | 0) Hon har kört på någon / 1) Hon har sett ett mord / 2) Hon har rymt från fängelse / 3) Hon har stulit pengar
+filf-0124 [Sov gott] Varför stod fel skådespelare på de första affischerna till Frankenstein från 1931? | 0) Monstret skulle bli en överraskning / 1) Tryckeriet blandade ihop två filmer / 2) Bela Lugosi hoppade av rollen / 3) Karloff ville vara hemlig
+filf-0125 [Sov gott] Vad överför en seriemördare till en docka i skräckfilmen Den onda dockan från 1988? | 0) Sin röst / 1) Sin sjukdom / 2) Sin själ / 3) Sina minnen
+filf-0126 [Sov gott] När slår mördaren Freddy Krueger till i Terror på Elm Street? | 0) När telefonen ringer / 1) När offren badar / 2) När det åskar / 3) När offren sover
+filf-0127 [Sov gott] Vad kan elvaårige Haley Joel Osments rollfigur se i Sjätte sinnet från 1999? | 0) In i framtiden / 1) Genom väggar / 2) Andras tankar / 3) Döda människor
+filf-0128 [Sov gott] Vad måste familjen undvika för att överleva i skräckfilmen A Quiet Place från 2018? | 0) Att låta / 1) Att gå ut i solen / 2) Att somna / 3) Att bli blöta
+filf-0129 [Sov gott] Vad vill Leigh Whannell och Cary Elwes rollfigurer fly från i början av skräckfilmen Saw? | 0) En vindsvåning / 1) Ett badrum / 2) En hiss / 3) Ett tåg
+filf-0130 [Hu så otäckt] I vilket land spelades skräckfilmen Midsommar från 2019, om en by i Hälsingland, in? | 0) Sverige / 1) Kanada / 2) Norge / 3) Ungern
+filf-0131 [Hu så otäckt] Vilket ord nämns aldrig i Night of the Living Dead från 1968, trots att filmen formade en hel genre? | 0) Zombie / 1) Vampyr / 2) Spöke / 3) Varulv
+filf-0132 [Hu så otäckt] Vad använde Michael Myers för att dölja ansiktet i Halloween från 1978? | 0) En säck / 1) En pumpa / 2) En vit mask / 3) En skidmössa
+filf-0133 [Hu så otäckt] Vems pianomelodi från albumet Tubular Bells förknippas starkt med skräckfilmen Exorcisten? | 0) Mike Oldfields / 1) Brian Enos / 2) Vangelis / 3) Rick Wakemans
+filf-0134 [Hu så otäckt] Vilket djur får vampyren i Nosferatu från 1922 en att tänka på, med sina tänder och naglar? | 0) En orm / 1) En örn / 2) En råtta / 3) En varg
+filf-0135 [Hu så otäckt] Vad är Damien, den lille pojken i skräckfilmen Omen från 1976? | 0) Ett spöke / 1) En robot / 2) En vampyr / 3) Antikrist
+filf-0136 [Något i vattnet] Varför syns hajen så sällan i bild i Steven Spielbergs Hajen från 1975? | 0) Vattnet var för grumligt / 1) Den mekaniska hajen krånglade / 2) Filmen skulle bli barntillåten / 3) Den riktiga hajen rymde
+filf-0137 [Något i vattnet] Efter vem döptes den mekaniska hajen Bruce i Steven Spielbergs Hajen? | 0) Kampsportaren Bruce Lee / 1) Spielbergs advokat / 2) Spielbergs hund / 3) Rocksångaren Springsteen
+filf-0138 [Något i vattnet] Hur reagerade Spielberg när han fick höra musiken till Hajen för första gången? | 0) Han somnade / 1) Han sprang ut / 2) Han grät / 3) Han skrattade
+filf-0139 [Från skratt till skräck] Vilken komiker skrev och regisserade skräckfilmen Get Out från 2017? | 0) Jordan Peele / 1) Chris Rock / 2) Will Ferrell / 3) Ben Stiller
+filf-0140 [I vilda västern] Från vilket land kom de flesta regissörerna bakom spaghettivästern? | 0) Frankrike / 1) Spanien / 2) Mexiko / 3) Italien
+filf-0141 [I vilda västern] Vad letar de tre revolvermännen efter i Den gode, den onde, den fule? | 0) En begravd skatt / 1) En kidnappad flicka / 2) En gammal karta / 3) En stulen hingst
+filf-0142 [I vilda västern] Hur tjänar Tuco och Blondie pengar i början av Den gode, den onde, den fule? | 0) De rånar en diligens / 1) De fuskar i poker / 2) De säljer falska vapen / 3) En lämnas in för belöningen
+filf-0143 [I vilda västern] Vilket instrument har gett Sergio Leones västern med Charles Bronson dess svenska titel? | 0) Trumpet / 1) Banjo / 2) Gitarr / 3) Harmonica
+filf-0144 [I vilda västern] Vad ska revolvermännen skydda i 7 vågade livet från 1960? | 0) En ung senator / 1) En järnväg / 2) En fattig by / 3) En guldtransport
+filf-0145 [I vilda västern] Vart flyr bankrånarna Butch Cassidy och Sundance Kid i filmen från 1969? | 0) Kanada / 1) Mexiko / 2) Bolivia / 3) Australien
+filf-0146 [Hårda bud] Vilka ger huvudpersonen hans nya namn i Dansar med vargar från 1990? | 0) Sina soldater / 1) Siouxindianerna / 2) En journalist / 3) Sin mor
+filf-0147 [Hårda bud] Varför blev John Wayne kallad Duke redan som barn? | 0) Han red så bra / 1) Hans far var hertig / 2) Hans hund hette så / 3) Han föddes i ett slott
+filf-0148 [Hårda bud] Vilket uppdrag hade Clint Eastwood i sin hemstad Carmel på 1980-talet? | 0) Präst / 1) Borgmästare / 2) Brandchef / 3) Polischef
+filf-0149 [Hårda bud] Vilken film av Mel Brooks driver med västernfilmer? | 0) Det våras för Hitler / 1) Det våras för rymden / 2) Det våras för Frankenstein / 3) Det våras för sheriffen
+filf-0150 [Kriget på vita duken] Varför skickas soldaterna genom fiendens område i krigsfilmen 1917? | 0) För att stoppa ett anfall / 1) För att hämta mat / 2) För att begrava en kamrat / 3) För att frita en general
+filf-0151 [Kriget på vita duken] Hur försöker fångarna ta sig ut ur lägret i Den stora flykten från 1963? | 0) Genom tunnlar / 1) I en luftballong / 2) I tomma vintunnor / 3) Utklädda till nunnor
+filf-0152 [Kriget på vita duken] I vilket land spelades Vietnamfilmen Apocalypse Now in? | 0) Filippinerna / 1) Vietnam / 2) Mexiko / 3) Thailand
+filf-0153 [Kriget på vita duken] Vad vägrar Desmond Doss att bära i Mel Gibsons krigsfilm Hacksaw Ridge? | 0) Hjälm / 1) Uniform / 2) Medaljer / 3) Vapen
+filf-0154 [Kriget på vita duken] Vad syftar titeln Full Metal Jacket på, Stanley Kubricks film om Vietnamkriget? | 0) En helikopter / 1) En skottsäker väst / 2) Ammunition / 3) En stridsvagn
+filf-0155 [Kriget på vita duken] Vilken händelse skildras i krigsfilmen Den längsta dagen från 1962? | 0) Berlinmurens fall / 1) Landstigningen i Normandie / 2) Slaget vid Stalingrad / 3) Atombomben över Hiroshima
+filf-0156 [Tysta skratt] Vad hänger Harold Lloyd i högt över gatan i stumfilmen Upp genom luften från 1923? | 0) En flaggstång / 1) Visarna på en klocka / 2) En telefonledning / 3) Kroken på en lyftkran
+filf-0157 [Tysta skratt] Vilken utbrytarkung sade Buster Keaton hade gett honom namnet Buster efter ett trappfall? | 0) Buffalo Bill / 1) Harry Houdini / 2) P.T. Barnum / 3) David Copperfield
+filf-0158 [Tysta skratt] Vad arbetar huvudpersonen med i början av filmen Moderna tider från 1936? | 0) Tvättar fönster / 1) Kör buss / 2) Säljer tidningar / 3) Skruvar åt muttrar
+filf-0159 [Tysta skratt] Hur gammal var Charlie Chaplin när han första gången klev upp på scen, i sin mors ställe? | 0) Sexton år / 1) Tolv år / 2) Tio år / 3) Fem år
+filf-0160 [Filmens pionjärer] Vilket yrke hade filmpionjären Georges Méliès innan han började göra film? | 0) Fotbollsspelare / 1) Astronom / 2) Bagare / 3) Trollkarl
+filf-0161 [Berömda filmscener] Vad är det som rullar nedför trappan i Pansarkryssaren Potemkins mest härmade scen? | 0) En kanonkula / 1) Ett kärrhjul / 2) En tunna / 3) En barnvagn
+filf-0162 [Framtidens stad] Var bor arbetarna i framtidsstaden i filmen Metropolis från 1927? | 0) I flygande hus / 1) På havet / 2) I höga torn / 3) Under jorden
+filf-0163 [Tysk expressionism] Vad är märkligt med husen i den tyska skräckfilmen Dr. Caligaris kabinett från 1920? | 0) De är miniatyrer av pepparkaka / 1) De är byggda av is / 2) De är upp och nedvända / 3) De är sneda och målade på kulisser
+filf-0164 [På riktigt] Vad åt Morgan Spurlock tre gånger om dagen i en månad i dokumentären Super Size Me? | 0) Frysta pizzor / 1) Mat ur soptunnor / 2) Mat från McDonald's / 3) Bara grönsaker
+filf-0165 [På riktigt] Vad handlar den Oscarsbelönade dokumentären En obekväm sanning från 2006 om? | 0) Valjakt / 1) Vapenlagar / 2) Snabbmat / 3) Global uppvärmning
+filf-0166 [På riktigt] I vilket land var musikern Rodriguez en stjärna utan att veta om det, i Searching for Sugar Man? | 0) Brasilien / 1) Japan / 2) Sydafrika / 3) Australien
+filf-0167 [På riktigt] Vad gör Alex Honnold utan rep i den Oscarsbelönade dokumentären Free Solo? | 0) Dyker under is / 1) Klättrar uppför en klippa / 2) Går på lina mellan torn / 3) Hoppar från ett flygplan
+filf-0168 [På riktigt] Vilka djur levde Timothy Treadwell nära i Werner Herzogs dokumentär från 2005? | 0) Lejon / 1) Vargar / 2) Grizzlybjörnar / 3) Alligatorer
+filf-0169 [På riktigt] Vad saknas helt i den hypnotiska dokumentärfilmen Koyaanisqatsi från 1983? | 0) Färg / 1) Musik / 2) Tal / 3) Människor
+filf-0170 [Här spelades det in] På vilken ö utanför USA:s östkust spelades Hajen från 1975 in? | 0) Nantucket / 1) Key West / 2) Long Island / 3) Martha's Vineyard
+filf-0171 [Här spelades det in] I vilket land ligger ”James Bond-ön”, känd från Mannen med den gyllene pistolen? | 0) Thailand / 1) Grekland / 2) Jamaica / 3) Filippinerna
+filf-0172 [Här spelades det in] Vad härmar turister gärna vid konstmuseet i Philadelphia? | 0) Chaplins sätt att gå / 1) Rockys löpning i trappan / 2) En dans ur Grease / 3) Rambos stridsrop
+filf-0173 [Här spelades det in] I vilken universitetsstad ligger matsalen som användes i den första Harry Potter-filmen? | 0) Durham / 1) Oxford / 2) Edinburgh / 3) Cambridge
+filf-0174 [Här spelades det in] Vilken verklig klippa drar till sig människor i filmen Närkontakt av tredje graden från 1977? | 0) Devils Tower / 1) Mount Rushmore / 2) El Capitan / 3) Uluru
+filf-0175 [Här spelades det in] Vad är Hobbitarnas by utanför Matamata, där Sagan om ringen spelades in, i dag? | 0) Ett fängelse / 1) En golfbana / 2) En flygplats / 3) En turistattraktion
+filf-0176 [Tystnad, tagning!] Vad har filmklappan för nytta när den smäller igen framför kameran? | 0) Bild och ljud kan passas ihop / 1) Belysningen tänds / 2) Skådespelarna vaknar till / 3) Kameran startar av smällen
+filf-0177 [Tystnad, tagning!] Hur många bilder i sekunden är det vanligaste för en biofilm? | 0) 12 / 1) 24 / 2) 100 / 3) 48
+filf-0178 [Ett skrik i skogen] Vad är Wilhelmskriket, som hörs i mängder av filmer? | 0) En målning av Munch / 1) En ensam varg / 2) En återanvänd ljudeffekt / 3) Ett tyskt filmpris
+filf-0179 [Ett skrik i skogen] Vad händer med mannen som ger ifrån sig det första Wilhelmskriket, i en film från 1951? | 0) Han möter ett spöke / 1) Han faller från en klippa / 2) Han äts upp av en alligator / 3) Han träffas av blixten
+filf-0180 [Skumt i gränden] Vad är typiskt för bilderna i en klassisk film noir? | 0) Långa skuggor i svartvitt / 1) Suddiga kanter / 2) Tecknade bakgrunder / 3) Klara färger i solsken
+filf-0181 [Sprit och kulor] Under vilken period i USA blev gangsterfilmerna populära? | 0) Guldrushen / 1) Inbördeskriget / 2) Vietnamkriget / 3) Förbudstiden
+filf-0182 [Bion i det fria] Varifrån kommer ljudet på en drive-in-bio? | 0) Ett par hörlurar / 1) En livs levande orkester / 2) Taket på duken / 3) Bilradion
+filf-0183 [Moraliska regler] Vad skulle filmmakare i Hollywood hålla nere på enligt 1930-talets moralregler? | 0) Heta kyssar / 1) Tecknade djur / 2) Hattar inomhus / 3) Långa eftertexter
+filf-0184 [Moraliska regler] Varför började filmbolagen i Hollywood att censurera sig själva på 1930-talet? | 0) För att spara dyr film / 1) För att slippa statlig censur / 2) För att konkurrera med tv / 3) För att locka fler barn
+filf-0185 [Moraliska regler] Vem släpps inte in på en film som i USA är märkt NC-17? | 0) Den som är över 17 år / 1) Den som är under 17 år / 2) Den som kommer 17 minuter sent / 3) Den som inte har 17 dollar
+filf-0186 [Minns du videon?] Vilken amerikansk kedja var länge en av de mest kända i världen för uthyrning av videofilmer? | 0) Walmart / 1) Starbucks / 2) Best Buy / 3) Blockbuster
+filf-0187 [Stadig på handen] Vad har fotografen på sig när hen filmar med en Steadicam? | 0) En fallskärm / 1) En väst / 2) Ett par skridskor / 3) En hjälm med lampa
+filf-0188 [Minnesvärda galor] Vem fick en örfil av Will Smith på scenen under Oscarsgalan 2022? | 0) Chris Rock / 1) Jimmy Kimmel / 2) Kevin Hart / 3) Eddie Murphy
+filf-0189 [Minnesvärda galor] Hur visade Marlon Brando sin protest när han vann en Oscar 1973? | 0) Han smälte ned statyetten / 1) Han skickade en aktivist / 2) Han stod tyst på scenen / 3) Han gav den till sin hund
+filf-0190 [Minnesvärda galor] Varför var vinnarna ingen överraskning när Oscar delades ut för första gången? | 0) Bara en film tävlade / 1) Publiken röstade öppet / 2) Alla fick varsitt pris / 3) Namnen var redan utlysta
+filf-0191 [Minnesvärda galor] Varför hölls Oscarsgalan 2021 två månader senare än vanligt? | 0) På grund av en strejk / 1) På grund av en brand / 2) På grund av ett val / 3) På grund av pandemin
+filf-0192 [Unga och lovande] Vad var speciellt med Marlee Matlin, som vann en Oscar för Bortom alla ord? | 0) Hon spelade en man / 1) Hon är tvilling / 2) Hon är döv / 3) Hon var tolv år
+filf-0193 [Före genombrottet] Vilket yrke hade Haing S. Ngor, som vann en Oscar för sin roll i Dödens fält? | 0) Advokat / 1) Läkare / 2) Munk / 3) Journalist
+filf-0194 [Före genombrottet] Vad arbetade Harrison Ford som vid sidan av filmen innan han slog igenom i Stjärnornas krig? | 0) Kock / 1) Brandman / 2) Snickare / 3) Pilot
+filf-0195 [Före genombrottet] Vad delade Sean Connery ut i Edinburgh innan han blev James Bond? | 0) Mjölk / 1) Post / 2) Tidningar / 3) Kol
+filf-0196 [Före genombrottet] Varför kallade Michael Caine den unge Roger Moore för ”den stora maskan”? | 0) Han dansade så stelt / 1) Han älskade att fiska / 2) Han hade hål i alla tröjor / 3) Han var modell för stickmönster
+filf-0197 [Före genombrottet] Vad drömde George Lucas om att bli innan en svår bilolycka 1962 ändrade hans planer? | 0) Astronaut / 1) Racerförare / 2) Musiker / 3) Präst
+filf-0198 [Före genombrottet] Vad satte stopp för Charlize Therons dröm om balett, så att hon blev skådespelare? | 0) Scenskräck / 1) En allergi / 2) Hon blev för lång / 3) En knäskada
+filf-0199 [Hjältar utan stuntman] Vad är kampsportsstjärnan Jackie Chan känd för att göra själv, trots många skador? | 0) Sina affischer / 1) Sin filmmusik / 2) Sina kostymer / 3) Sina stuntscener
+filf-0200 [Bakom kulisserna] Vad skrev Star Wars-stjärnan Carrie Fisher ofta om åt andra i Hollywood? | 0) Recensioner / 1) Sångtexter / 2) Kontrakt / 3) Filmmanus
+filf-0201 [Bakom kulisserna] Vilken elak seriefigurs röst har Star Wars-stjärnan Mark Hamill gjort? | 0) Lex Luthor / 1) Jokern / 2) Magneto / 3) Pingvinen
+filf-0202 [Bakom kulisserna] Vilken författares böcker läste Christopher Lee, trollkarlen Saruman på film, om varje år? | 0) Bram Stokers / 1) Agatha Christies / 2) Ian Flemings / 3) J.R.R. Tolkiens
+filf-0203 [Bakom kulisserna] Vilken animerad modeskapare fick sitt utseende av den verkliga kostymtecknaren Edith Head? | 0) Cruella de Vil / 1) Ursula / 2) Edna Mode / 3) Roz
+filf-0204 [Påhittade märken] Vad säljs under det påhittade märket Big Kahuna i Quentin Tarantinos filmer? | 0) Hamburgare / 1) Cigaretter / 2) Bilar / 3) Glass
+filf-0205 [Bakom sminket] Vad hette skräckfilmsstjärnan Boris Karloff egentligen? | 0) William Henry Pratt / 1) Béla Blaskó / 2) Maurice Micklewhite / 3) Archibald Leach
+filf-0206 [Dimma över Casablanca] Vilken replik ur Casablanca är världsberömd, trots att ingen säger den så i filmen? | 0) I'll be back / 1) Here's Johnny / 2) Play it again, Sam / 3) Show me the money
+filf-0207 [Dimma över Casablanca] Varför är det så dimmigt på flygplatsen i slutet av Casablanca? | 0) Dimman skulle dölja ett pappflygplan / 1) Kameran var trasig / 2) Det brann i studion / 3) Regissören rökte för mycket
+filf-0208 [Falsk vinter] Vad användes ofta som snö när Doktor Zjivago spelades in i ett varmt Spanien? | 0) Mjöl / 1) Popcorn / 2) Bomull / 3) Marmordamm
+filf-0209 [Falsk vinter] Varför kunde Doktor Zjivago från 1965 inte spelas in i Sovjetunionen? | 0) Boken var förbjuden där / 1) Huvudrollen saknade pass / 2) Kamerorna frös sönder / 3) Vintern var för mild
+filf-0210 [Fart och krasch] Vilket yrke hade regissören bakom Mad Max när han fick idén till filmen? | 0) Polis / 1) Läkare / 2) Racerförare / 3) Bilmekaniker
+filf-0211 [Fart och krasch] Vad lade rollbesättaren märke till hos den unge man som fick huvudrollen i Mad Max? | 0) Hans blåslagna ansikte / 1) Hans långa skägg / 2) Hans dyra motorcykel / 3) Hans amerikanska brytning
+filf-0212 [Fart och krasch] Vad fick motorcykelgängen i den första Mad Max-filmen betalt i, enligt historien om filmen? | 0) Hjälmar / 1) Öl / 2) Bensin / 3) Biobiljetter
+filf-0213 [Med hatt och piska] Vilka djur är äventyraren Indiana Jones livrädd för? | 0) Spindlar / 1) Hundar / 2) Ormar / 3) Råttor
+filf-0214 [Äventyrarens utrustning] Vilket vapen är Indiana Jones känd för att svinga? | 0) En sabel / 1) En oxpiska / 2) En slunga / 3) En yxa
+filf-0215 [Med hatt och piska] Vad söker både Indiana Jones och nazisterna i Jakten på den försvunna skatten från 1981? | 0) Den heliga graal / 1) Kung Salomos ring / 2) Drakulas kista / 3) Förbundsarken
+filf-0216 [Tårar i regn] Vem lade själv till orden om ”tårar i regn” i den berömda dödsscenen i Blade Runner? | 0) Kompositören Vangelis / 1) Skådespelaren Rutger Hauer / 2) Författaren Philip K. Dick / 3) Regissören Ridley Scott
+filf-0217 [Så dålig att den är bra] Vem gjorde Plan 9 from Outer Space, ofta kallad en av världens sämsta filmer? | 0) Tim Burton / 1) Mel Brooks / 2) Roger Corman / 3) Ed Wood
+filf-0218 [Så dålig att den är bra] Vad gick teamet med på för att en församling skulle betala Plan 9 from Outer Space? | 0) Att sjunga i kören / 1) Att fasta i en vecka / 2) Att döpas / 3) Att bygga en kyrka
+filf-0219 [Så dålig att den är bra] Vad är det som regnar ned över Los Angeles i katastroffilmen Sharknado från 2013? | 0) Hajar / 1) Meteoriter / 2) Bilar / 3) Grodor
+filf-0220 [Riddare utan häst] Vilket djur av trä bygger riddarna för att lura fienden i Monty Pythons galna värld? | 0) En groda / 1) En ko / 2) En kanin / 3) En hjort
+filf-0221 [Riddare utan häst] I vilket land ligger borgen Doune Castle, som användes i Monty Pythons galna värld? | 0) Frankrike / 1) Irland / 2) Wales / 3) Skottland
+filf-0222 [Handen i gapet] Vad sägs hända den som ljuger med handen i Sanningens mun, stenmasken i Prinsessa på vift? | 0) Håret blir vitt / 1) Rösten försvinner / 2) Handen blir avbiten / 3) Näsan växer
+filf-0223 [På fyra ben] Vilken hundras tillhörde filmhunden Rin Tin Tin? | 0) Dalmatin / 1) Schäfer / 2) Collie / 3) Terrier
+filf-0224 [På fyra ben] Vad hände med Lassies hundras i USA efter den första filmen 1943? | 0) Den bytte namn till lassie / 1) Den blev mycket populärare / 2) Den dog nästan ut / 3) Den blev förbjuden i städer
+filf-0225 [På fyra ben] Vilken av Tarzans vänner på film finns inte alls i böckerna? | 0) Lejonet Jad-bal-ja / 1) Schimpansen Cheeta / 2) Apmamman Kala / 3) Kärestan Jane
+filf-0226 [Upp ur ringhörnan] Hur lång tid ska det ha tagit att skriva manuset till Rocky från 1976? | 0) Tre dagar / 1) Tio år / 2) Ett år / 3) Tre månader
+filf-0227 [Upp ur ringhörnan] Vilken ovana slutade stjärnan i Rocky med när träningen gjorde honom andfådd? | 0) Att äta godis / 1) Att snarka / 2) Att bita på naglarna / 3) Att röka
+filf-0228 [Upp ur ringhörnan] Vilka djur har boxaren Rocky som husdjur i filmen från 1976? | 0) Marsvin / 1) Ödlor / 2) Kanariefåglar / 3) Sköldpaddor
+filf-0229 [Skepp i djungeln] Vad är märkligt med hur den stora ångbåten färdas i Werner Herzogs Fitzcarraldo? | 0) Den flyger under ballonger / 1) Den går bara baklänges / 2) Den åker på räls / 3) Den ska dras över ett berg
+filf-0230 [Skeppet på land] I vilket land byggdes ett skal av Titanic i full storlek till James Camerons film? | 0) USA / 1) Mexiko / 2) Irland / 3) Polen
+filf-0231 [Tysta bröder] Varifrån kommer Harpo Marx artistnamn? | 0) Han hette Harpool i efternamn / 1) Han spelade harpa / 2) Han jagade med harpun / 3) Han kom från Harlem
+filf-0232 [Tysta bröder] Vad var ovanligt med Groucho Marx mustasch i bröderna Marx filmer? | 0) Den satt upp och ned / 1) Den var gjord av tejp / 2) Den var blond / 3) Den var målad
+filf-0233 [Tala blåhudingarnas språk] Vad placerades framför skådespelarnas ansikten när Avatar från 2009 spelades in? | 0) En blå glasruta / 1) En spegel / 2) En fläkt / 3) En liten kamera
+filf-0234 [Stora siffror] Ungefär hur många statister hade storfilmen Ben-Hur från 1959? | 0) 80 / 1) 300 / 2) 8 000 / 3) 1 000 000
+filf-0235 [Slottet Xanadu] Hur blir den fattige pojken i Citizen Kane plötsligt rik? | 0) Hans mor får en guldfyndighet / 1) Han vinner på lotteri / 2) Han adopteras av en kung / 3) Han hittar en skattkarta
+filf-0236 [Öken eller Sevilla] Vilken stad ska Plaza de España i Sevilla föreställa i Lawrence av Arabien från 1962? | 0) Istanbul / 1) Kairo / 2) Bagdad / 3) Jerusalem
+filf-0237 [Vilse på slottet] Varför söker sig det unga paret till slottet i The Rocky Horror Picture Show? | 0) De har ärvt slottet / 1) De jagar en tjuv / 2) De ska gifta sig där / 3) Bilen har gått sönder
+filf-0238 [Rädda planeten] Vem leder rymdskeppet Enterprise i den första Star Trek-filmen från 1979? | 0) Buck Rogers / 1) Han Solo / 2) Jean-Luc Picard / 3) Kapten Kirk
+filf-0239 [Oscar i närbild] Vem får själva statyetten när Oscar för bästa film delas ut? | 0) Hela skådespelarlaget / 1) Filmens producenter / 2) Manusförfattaren / 3) Filmens regissör
+filf-0240 [Hu så läskigt] Vilken sorts film kallas ibland för en blodisare? | 0) Skräckfilm / 1) Krigsfilm / 2) Sjukhusfilm / 3) Vinterfilm
+filf-0241 [Saxen fram] Vad var Statens biografbyrås uppgift i Sverige fram till 2010? | 0) Att texta filmer / 1) Att granska filmer / 2) Att dela ut filmpriser / 3) Att bygga biografer
+filf-0242 [På stor duk] Vilken form har filmduken på Cosmonova vid Naturhistoriska riksmuseet i Stockholm? | 0) En kupol / 1) En cirkel på golvet / 2) En kub / 3) En lång våg
+filf-0243 [Filmteknikens historia] Vad blev Technicolor känt för i filmens värld? | 0) Extra breda dukar / 1) Tydligt ljud / 2) Starka färger / 3) Tredimensionella bilder
+filf-0244 [Kort men gott] Hur lång får en kortfilm högst vara enligt den amerikanska filmakademien? | 0) 90 minuter / 1) 40 minuter / 2) 10 minuter / 3) 75 minuter
+filf-0245 [Raka vägen] Vad är ett rakt klipp i en film? | 0) Ett tvärt byte av bild / 1) En film utan klippning / 2) En lång åktur med kameran / 3) En scen utan dialog
+filf-0246 [Tysta skratt] Vad samlar luffaren in pengar till åt den han älskar i Chaplins Stadens ljus? | 0) En egen blomsteraffär / 1) En ögonoperation / 2) En ledarhund / 3) En båtresa
+filf-0247 [Vaknar till liv] Vad var den levande mumien för något i sitt förra liv i Mumien vaknar från 1932? | 0) Farao / 1) Präst / 2) Slav / 3) Soldat
+filf-0248 [Som far, så son] Vad är Star Wars-figuren Boba Fett egentligen till Jango Fett, som han kallar sin far? | 0) En robot / 1) En fånge / 2) En klon / 3) En storebror
+filf-0249 [Filmbranschens ord] Vad menas med en indiefilm i USA? | 0) Den saknar skådespelare / 1) Den är gjord utanför storbolagen / 2) Den visas bara på nätet / 3) Den är inspelad i Indien
+filf-0250 [Minnesbilder] Vad är motsatsen till en flashback på film? | 0) Playback / 1) Fast motion / 2) Flashforward / 3) Fade-out

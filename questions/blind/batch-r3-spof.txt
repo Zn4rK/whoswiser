@@ -1,0 +1,250 @@
+spof-0001 [I simhallen] Varför hänger det ofta flaggor tvärs över bassängen i en simhall? | 0) För att märka ut var barn får simma / 1) För att hålla fåglar borta från vattnet / 2) För att visa hur djup bassängen är / 3) För att ryggsimmare ska veta när väggen kommer
+spof-0002 [Fyra simsätt] Vilket av tävlingssimningens fyra simsätt är långsammast? | 0) Ryggsim / 1) Crawl / 2) Fjärilsim / 3) Bröstsim
+spof-0003 [Som en fjäril] Hur förs armarna framåt i fjärilsim? | 0) Samtidigt, under vattenytan / 1) Samtidigt, ovanför vattenytan / 2) En i taget, under vattenytan / 3) En i taget, ovanför vattenytan
+spof-0004 [Plask i London] Hur beskrev tidningen The Times crawlsimmet vid en uppvisning i London 1844? | 0) Som elegant / 1) Som groteskt / 2) Som sövande / 3) Som livsfarligt
+spof-0005 [Pärldykarnas pryl] Vad var linserna gjorda av i de simglasögon som persiska pärldykare använde på 1300-talet? | 0) Tunn bergkristall / 1) Slipat sköldpaddsskal / 2) Torkad fiskblåsa / 3) Oljat papper
+spof-0006 [Över kanalen] Vad skyddade Thomas Burgess ögonen med när han simmade över Engelska kanalen 1911? | 0) En gasmask / 1) En riddarhjälm / 2) Motorcykelglasögon / 3) Ett cyklop av koppar
+spof-0007 [Fart i bassängen] Vilken ovanligt stor kroppsdel underlättade simmaren Ian Thorpes framfart i vattnet? | 0) Knäna / 1) Fötterna / 2) Öronen / 3) Armbågarna
+spof-0008 [Simlegend i final] I vad slog simhopparen Greg Louganis huvudet vid OS 1988, innan han ändå tog guld? | 0) Svikten / 1) Stegen / 2) Bassängkanten / 3) Bassängens botten
+spof-0009 [Från hög höjd] Vad händer med den högsta och den lägsta domarpoängen för ett hopp i simhopp? | 0) De byts ut mot medelvärdet / 1) De stryks / 2) De avgör vid lika poäng / 3) De räknas dubbelt
+spof-0010 [Från hög höjd] Hur ser kroppen ut i ett simhopp av typen pik? | 0) Ett ben böjt bakåt / 1) Raka ben och böjd höft / 2) Böjda knän och böjd höft / 3) Helt rak kropp
+spof-0011 [Guldfisk] Vilken amerikansk simmare tog sitt nionde OS-guld i Paris 2024? | 0) Lilly King / 1) Missy Franklin / 2) Regan Smith / 3) Katie Ledecky
+spof-0012 [Blågult guld] På vilka två sträckor vann Sarah Sjöström OS-guld i Paris 2024? | 0) 100 och 200 meter fjärilsim / 1) 50 och 100 meter fjärilsim / 2) 100 och 200 meter frisim / 3) 50 och 100 meter frisim
+spof-0013 [Hjälte på 100 meter] Vad kallades simmaren Eric Moussambani från Ekvatorialguinea efter sitt OS-lopp 2000? | 0) Eric the Shark / 1) Eric the Eel / 2) Eric the Frog / 3) Eric the Rocket
+spof-0014 [Bollspel i blött] Vilket lands herrar är mest framgångsrika genom tiderna i vattenpolo, med nio OS-guld? | 0) USA / 1) Italien / 2) Ungern / 3) Spanien
+spof-0015 [Bollspel i blött] Hur många perioder är en vattenpolomatch indelad i? | 0) Fyra / 1) Tre / 2) Fem / 3) Två
+spof-0016 [Vattenkonst] I vad uppträdde konstsimmets föregångare Annette Kellerman i New York 1907? | 0) Ett badkar på hjul / 1) En frusen damm / 2) En fontän i Central Park / 3) En vattentank av glas
+spof-0017 [I simhallen] Hur lång är bassängen vid tävlingar på kortbana i simning? | 0) 33 meter / 1) 50 meter / 2) 25 meter / 3) 15 meter
+spof-0018 [I simhallen] Hur långt får man som mest simma under vattnet efter starten i ett frisimslopp? | 0) 10 meter / 1) 5 meter / 2) 25 meter / 3) 15 meter
+spof-0019 [Två i ett] Vilka två grenar ingår i aquathlon? | 0) Rodd och löpning / 1) Simning och löpning / 2) Simning och rodd / 3) Simning och cykling
+spof-0020 [Med paddel] Vad kallas den öppna kanottyp som kommer från Nordamerikas urfolk? | 0) Kanadensare / 1) Gondol / 2) Eka / 3) Kajak
+spof-0021 [Drakar på vattnet] Vad slog fiskarna på för att skrämma bort onda andar i legenden bakom drakbåtsracen? | 0) Trummor / 1) Gonggongar / 2) Kastruller / 3) Sköldar
+spof-0022 [Vid årorna] Vilken roddare bestämmer takten i en tävlingsbåt? | 0) Den som sitter i mitten / 1) Den som sitter längst akterut / 2) Den som sitter längst fram / 3) Den som är yngst
+spof-0023 [Fem raka] I vilken sport vann Steve Redgrave OS-guld vid fem raka spel, 1984–2000? | 0) Rodd / 1) Cykling / 2) Segling / 3) Fäktning
+spof-0024 [Ensam till havs] Hur lång tid tog Ellen MacArthurs rekordsegling ensam jorden runt 2004–2005? | 0) Drygt 121 dagar / 1) Drygt 171 dagar / 2) Drygt 31 dagar / 3) Drygt 71 dagar
+spof-0025 [I vågorna] Vad är det egentligen som driver en surfare framåt på en våg? | 0) Vinden mot kroppen / 1) Vattnets ström och jordrotationen / 2) Vågens lutning och tyngdkraften / 3) Små vingar under brädan
+spof-0026 [I vågorna] Vad gör vattenskotern vid tow-in surfing? | 0) Drar surfaren till stora vågor / 1) Skrämmer bort hajar / 2) Skapar konstgjorda vågor / 3) Mäter vågornas höjd
+spof-0027 [Aloha!] Vilket yrke hade surfpionjären Duke Kahanamoku i Honolulu i närmare trettio år? | 0) Präst / 1) Fyrvaktare / 2) Tandläkare / 3) Sheriff
+spof-0028 [Från strand till tv] I vilken tv-serie hade surfstjärnan Kelly Slater en roll på 1990-talet? | 0) Beverly Hills / 1) Baywatch / 2) Flipper / 3) Miami Vice
+spof-0029 [I vågorna] Vilket mycket lätt träslag användes förr till surfingbrädor? | 0) Bok / 1) Ek / 2) Balsa / 3) Teak
+spof-0030 [Ståuppsport] Vad betyder SUP, som sporten med lång paddel och stor bräda kallas? | 0) Surf under pressure / 1) Single user pontoon / 2) Stand up paddle boarding / 3) Swift upstream paddling
+spof-0031 [I vågorna] Hur åker man vanligtvis på en bodyboard? | 0) Liggande på magen / 1) Stående på ett ben / 2) Hängande under brädan / 3) Sittande baklänges
+spof-0032 [Tillbaka på brädan] Vad heter filmen från 2011 om surfaren Bethany Hamilton? | 0) Soul Surfer / 1) Point Break / 2) Blue Crush / 3) Surf's Up
+spof-0033 [I vågorna] Vad har en vindsurfare på sin bräda, till skillnad från en vanlig vågsurfare? | 0) En drake / 1) Ett segel / 2) En motor / 3) Ett par åror
+spof-0034 [Mål över ytan] Hur sitter målen i kanotpolo? | 0) De står på bryggor bakom planen / 1) De ligger på botten / 2) De hänger två meter ovanför vattnet / 3) De flyter på vattenytan
+spof-0035 [Under ytan] Vad gör en tungdykare till skillnad från en lättdykare? | 0) Håller sig vid ytan / 1) Simmar fritt / 2) Dyker utan luft / 3) Går på botten
+spof-0036 [Smeknamn i klungan] Vilket smeknamn hade den italienske cyklisten Marco Pantani? | 0) Örnen / 1) Kejsaren / 2) Piraten / 3) Kannibalen
+spof-0037 [Först i mål] Vem blev 2012 den förste britten att vinna Tour de France? | 0) Chris Hoy / 1) Mark Cavendish / 2) Chris Froome / 3) Bradley Wiggins
+spof-0038 [Först i mål] I vilket land är den brittiske cykelstjärnan Chris Froome född? | 0) Jamaica / 1) Kenya / 2) Kanada / 3) Indien
+spof-0039 [Först i mål] Från vilket land kommer Tadej Pogačar, som vann Tour de France 2020 och 2021? | 0) Tjeckien / 1) Slovakien / 2) Slovenien / 3) Kroatien
+spof-0040 [Först i mål] Vem blev 1964 den förste att ha vunnit Tour de France fem gånger? | 0) Jacques Anquetil / 1) Raymond Poulidor / 2) Bernard Hinault / 3) Louison Bobet
+spof-0041 [Vårklassiker] Vad betyder smeknamnet la Primavera, som cykelloppet Milano–Sanremo har? | 0) Våren / 1) Havsbrisen / 2) Solskenet / 3) Den första
+spof-0042 [Vårklassiker] Vilket italienskt endagslopp vann Eddy Merckx hela sju gånger? | 0) Milano–Sanremo / 1) Milano–Turin / 2) Lombardiet runt / 3) Strade Bianche
+spof-0043 [Grova däck] I vilken amerikansk delstat brukar man säga att mountainbiken föddes på 1970-talet? | 0) Colorado / 1) Kalifornien / 2) Vermont / 3) Texas
+spof-0044 [Grova däck] Vad kännetecknar en mountainbike av typen hardtail? | 0) Den har bara en växel / 1) Den har dämpning bara fram / 2) Den har ingen dämpning alls / 3) Den har dämpning bara bak
+spof-0045 [Guld i Rio] I vilken cykelgren tog Jenny Rissveds OS-guld i Rio de Janeiro 2016? | 0) Bancykling / 1) BMX / 2) Mountainbike / 3) Landsvägslopp
+spof-0046 [Två hjul] Varför hittade pojkar i Kalifornien på BMX-cyklingen på 1970-talet? | 0) Vägarna var avstängda / 1) De var för unga för motocross / 2) Skateboard var förbjudet / 3) De hade inte råd med mopeder
+spof-0047 [Två hjul] Vad gör man i BMX-grenen flatland? | 0) Tävlar i fart på raka vägar / 1) Cyklar i djup sand / 2) Snurrar och balanserar på platt mark / 3) Hoppar mellan hustak
+spof-0048 [I klungan] Vem vinner ett etapplopp i cykling? | 0) Den som vunnit flest etapper / 1) Den som har cyklat i ledning längst / 2) Den med lägst sammanlagd tid / 3) Den som är först i mål sista dagen
+spof-0049 [I mål] I vilken stad brukar cykelloppet Vuelta a España av tradition gå i mål? | 0) Valencia / 1) Sevilla / 2) Barcelona / 3) Madrid
+spof-0050 [I ringen] Vad gjorde Mike Tyson mot Evander Holyfield i returmatchen 1997, så att han stängdes av? | 0) Sparkade honom / 1) Lämnade ringen / 2) Skallade domaren / 3) Bet honom i örat
+spof-0051 [I ringen] Vem slog sensationellt ut den obesegrade Mike Tyson i Tokyo 1990? | 0) Buster Douglas / 1) Evander Holyfield / 2) Lennox Lewis / 3) Riddick Bowe
+spof-0052 [Store Ali] Vad brukade den unge Muhammad Ali förutsäga på rimmad vers? | 0) Vem som skulle bli president / 1) I vilken rond motståndaren skulle falla / 2) Hur mycket han skulle tjäna / 3) Vilket väder det skulle bli
+spof-0053 [Store Ali] Varför fråntogs Muhammad Ali sin VM-titel i boxning 1967? | 0) Han bytte medborgarskap / 1) Han vägrade göra militärtjänst / 2) Han åkte fast för dopning / 3) Han hade gjort upp en match
+spof-0054 [I ringen] Vad arbetade tungviktsboxaren George Foreman som vid sidan av boxningen? | 0) Pilot / 1) Advokat / 2) Pastor / 3) Veterinär
+spof-0055 [Ingo] Varför fick Ingemar Johansson inte sin silvermedalj direkt vid OS 1952? | 0) Han vägde för mycket / 1) Han kom inte till finalen / 2) Han diskades för passivitet / 3) Han hade för tunga handskar
+spof-0056 [I ringen] Vad betyder det när någon i boxarens hörna kastar in handduken? | 0) Boxaren vill byta handskar / 1) Boxaren behöver torka sig / 2) Boxaren protesterar mot domaren / 3) Boxaren ger upp
+spof-0057 [I ringen] I hur många olika viktklasser blev filippinaren Manny Pacquiao världsmästare i boxning? | 0) Tio / 1) Åtta / 2) Fem / 3) Tre
+spof-0058 [Från ring till rådhus] I vilken stad blev tungviktsboxaren Vitalij Klytjko borgmästare 2014? | 0) Lviv / 1) Kiev / 2) Odessa / 3) Charkiv
+spof-0059 [På mattan] I vilken stad började man använda de färgade judobältena under svart, på 1920-talet? | 0) Tokyo / 1) Paris / 2) New York / 3) London
+spof-0060 [Tom hand?] Vad betydde namnet karate innan man bytte det första skrivtecknet? | 0) Järnhand / 1) Snabb hand / 2) Drakhand / 3) Kina-hand
+spof-0061 [Kampsport] Vad lägger taekwondo större vikt på än de flesta liknande kampsporter? | 0) Armlås / 1) Vapen / 2) Sparkar / 3) Kast
+spof-0062 [Tungviktare] I vilken kampsport har fransmannen Teddy Riner tagit tio VM-guld? | 0) Boxning / 1) Judo / 2) Brottning / 3) Karate
+spof-0063 [Tungviktare] Hur kan en sumobrottare förlora utan att lämna ringen? | 0) Genom att röra marken med knät / 1) Genom att ta i motståndarens bälte / 2) Genom att lyfta ena foten / 3) Genom att blinka
+spof-0064 [Kampsport] Vad menar en MMA-utövare som klappar i mattan? | 0) Jag ger upp / 1) Motståndaren fuskar / 2) Jag har vunnit / 3) Jag vill ha paus
+spof-0065 [Kampsport] Vad ville arrangörerna ta reda på med den allra första UFC-galan 1993? | 0) Hur länge en match kan pågå / 1) Vilken kampsport som är effektivast / 2) Vem som är världens starkaste / 3) Om boxare tål kyla
+spof-0066 [Kampsport] Från vilket land kommer MMA-stjärnan Conor McGregor? | 0) USA / 1) Skottland / 2) Irland / 3) Australien
+spof-0067 [Kampsport] I vilken sport blev Alexander Gustafsson från Arboga känd? | 0) MMA / 1) Sumo / 2) Judo / 3) Tyngdlyftning
+spof-0068 [Obesegrad] Vem besegrade den ryske brottaren Aleksandr Karelin i OS-finalen 2000, efter tretton segerår? | 0) Matt Lindland / 1) Mikael Ljungberg / 2) Mijaín López / 3) Rulon Gardner
+spof-0069 [Med svärd] Vad betyder ordet kendo ungefär? | 0) Svärdets väg / 1) Bågens väg / 2) Tom hand / 3) Den mjuka vägen
+spof-0070 [Kampsport] Vad försöker man utnyttja i jujutsu för att vinna med så lite styrka som möjligt? | 0) Motståndarens egen kraft / 1) Vinden i ryggen / 2) Solens ljus i ögonen / 3) Golvets lutning
+spof-0071 [Skurk eller hjälte] Vad är en heel i amerikansk fribrottning? | 0) En uppgjord match / 1) En maskerad domare / 2) En brottare som spelar god / 3) En brottare som spelar ond
+spof-0072 [Skurk eller hjälte] I vilken film gick fribrottaren Hulk Hogan upp mot Sylvester Stallone? | 0) Cliffhanger / 1) Rambo / 2) Rocky 3 / 3) Rocky 5
+spof-0073 [Dans eller strid?] Vad förklädde slavarna i Brasilien enligt sägnen sin kampkonst capoeira till? | 0) Dans / 1) Barnlek / 2) Teater / 3) Bön
+spof-0074 [Pang på] Vad är de flygande skivor som kallas lerduvor egentligen gjorda av? | 0) Bränd lera / 1) Pressat papper / 2) Gips och sågspån / 3) Asfalttjära och krita
+spof-0075 [Pang på] I vilken sport har Jonas Jacobsson tagit 17 paralympiska guld för Sverige? | 0) Bordtennis / 1) Sportskytte / 2) Simning / 3) Rullstolsracing
+spof-0076 [Tungt värre] Varför fick Paul Anderson OS-guldet 1956 när han och en argentinare lyfte lika mycket? | 0) Han vägde mindre / 1) Han var yngre / 2) Han lyfte först / 3) Han vann en slantsingling
+spof-0077 [Tungt värre] Hur många försök har en styrkelyftare i varje gren? | 0) Fem / 1) Tre / 2) Två / 3) Ett
+spof-0078 [Starka karlar] Vilken form har Atlasstenarna som lyfts i strongmantävlingar? | 0) Hjärtformade / 1) Runda / 2) Stavformade / 3) Fyrkantiga
+spof-0079 [Starka karlar] Vilken titel vann den svenske lantbrukaren Magnus Samuelsson 1998? | 0) Mr. Olympia / 1) Världens starkaste man / 2) Världens snabbaste man / 3) Årets bonde
+spof-0080 [Muskler] I vad tävlar man om titeln Mr. Olympia? | 0) Tyngdlyftning / 1) Tiokamp / 2) Kroppsbyggning / 3) Brottning
+spof-0081 [Muskler] Vad ska vila mot bordet under en match i armbrytning? | 0) Domarens händer / 1) Motståndarens panna / 2) Båda deltagarnas axlar / 3) Båda deltagarnas armbågar
+spof-0082 [Muskler] Vilken idrott hade Crossfits grundare Greg Glassman tidigare ägnat sig åt? | 0) Rodd / 1) Gymnastik / 2) Boxning / 3) Simning
+spof-0083 [En tia!] Vilket land tävlade gymnasten Nadia Comăneci för? | 0) Rumänien / 1) Sovjetunionen / 2) Bulgarien / 3) Ungern
+spof-0084 [På golvet] Varför kräver rytmisk gymnastik minst tio meter i tak? | 0) Redskapen kastas högt / 1) Musiken ska höras bättre / 2) Domarna sitter högt upp / 3) Gymnasterna hänger i linor
+spof-0085 [På golvet] Vad har damerna men inte herrarna i sitt fristående inom artistisk gymnastik? | 0) Volter / 1) Matta / 2) Domare / 3) Musik
+spof-0086 [På golvet] I hur många redskap tävlar kvinnor i artistisk gymnastik? | 0) Sex / 1) Fem / 2) Fyra / 3) Två
+spof-0087 [Heja, heja!] Vad gjordes cheerleadingens klassiska pompoms av på 1960-talet? | 0) Fjädrar / 1) Ull / 2) Papper / 3) Siden
+spof-0088 [I backen] Vem uppfann den moderna slalomtävlingen med portar 1922? | 0) Matthias Zdarsky / 1) Sondre Norheim / 2) Hannes Schneider / 3) Arnold Lunn
+spof-0089 [I backen] Vilken färg har portarna i en störtloppsbana? | 0) Röda och blåa / 1) Bara gula / 2) Svarta och vita / 3) Bara röda
+spof-0090 [I backen] Hur många åk avgör ett störtlopp? | 0) Fyra / 1) Tre / 2) Två / 3) Ett
+spof-0091 [I backen] Vad är speciellt med parallellslalom? | 0) Två åkare tävlar sida vid sida / 1) Åkarna håller varandra i handen / 2) Man åker på en enda skida / 3) Banan går i uppförsbacke
+spof-0092 [I spåret] Var under en klassisk längdskida lägger man fästvallan? | 0) Under mitten / 1) Längs kanterna / 2) Längst fram / 3) Längst bak
+spof-0093 [I spåret] Vad är Blå Extra för något i en längdskidåkares ryggsäck? | 0) Handskar / 1) Skidvalla / 2) Energidryck / 3) Solkräm
+spof-0094 [I spåret] Vad använde man på skidorna för bättre glid innan det fanns riktig skidvalla? | 0) Såpa eller sirap / 1) Sand eller aska / 2) Beck eller tjära / 3) Smör eller grädde
+spof-0095 [I spåret] Vad sitter längst ner på en skidstav för att den inte ska sjunka ner i snön? | 0) En mudd / 1) En truga / 2) En dubbsko / 3) En kloss
+spof-0096 [Skidor med hjul] Varför började längdskidåkare använda rullskidor på 1970-talet? | 0) För att spara på knäna / 1) För att ta sig till jobbet / 2) För att träna på sommaren / 3) För att åka på is
+spof-0097 [Pucklar och hopp] Vad väger tyngst i bedömningen i puckelpist? | 0) Klädseln / 1) Farten / 2) Hoppen / 3) Tekniken
+spof-0098 [Pucklar och hopp] Vad kallades freestylegrenen acroski tidigare? | 0) Pistgymnastik / 1) Fjälldans / 2) Snötango / 3) Skidbalett
+spof-0099 [Pucklar och hopp] Vad liknar en skicrossbana mest? | 0) En labyrint / 1) En golfbana / 2) En motocrossbana / 3) En velodrom
+spof-0100 [På brädan] I vilken snowboardgren tog Shaun White tre OS-guld? | 0) Slopestyle / 1) Parallellslalom / 2) Big air / 3) Halfpipe
+spof-0101 [Dubbel begåvning] I vilka två sporter tog Ester Ledecká guld vid vinter-OS 2018? | 0) Skidskytte och längdskidåkning / 1) Backhoppning och curling / 2) Skridsko och rodel / 3) Alpin skidåkning och snowboard
+spof-0102 [Fartens drottning] I vilken gren tog Lindsey Vonn OS-guld i Vancouver 2010? | 0) Skicross / 1) Storslalom / 2) Störtlopp / 3) Slalom
+spof-0103 [Hundra segrar] Vem tog i februari 2025 sin hundrade världscupseger i alpin skidåkning? | 0) Petra Vlhová / 1) Mikaela Shiffrin / 2) Marcel Hirscher / 3) Lindsey Vonn
+spof-0104 [Upp igen] Vad råkade Hermann Maier ut för i störtloppet i Nagano 1998, före sina två OS-guld? | 0) Han körde ner på fel sida berget / 1) Han missade starten / 2) En dramatisk krasch / 3) Han tappade ena skidan
+spof-0105 [I backen] Vilket land tävlade den alpina stjärnan Alberto Tomba för? | 0) Spanien / 1) Italien / 2) Österrike / 3) Schweiz
+spof-0106 [Skidfeber] Vad ledde den så kallade Stenmarksfebern till i Sverige? | 0) Att skidåkning blev skolämne / 1) Att pjäxor blev skolskor / 2) Att sportlovet infördes / 3) Att många skidanläggningar byggdes
+spof-0107 [Upp i luften] Vad kan sedan 2010 ge en backhoppare extra poäng eller avdrag, förutom själva hoppet? | 0) Färgen på dräkten / 1) Kroppslängden / 2) Publikens jubel / 3) Vinden
+spof-0108 [Upp i luften] Från vilket land kommer backhopparen Adam Małysz, fyrfaldig världsmästare? | 0) Slovenien / 1) Polen / 2) Finland / 3) Tjeckien
+spof-0109 [Åka och sikta] Vilka tävlade i den första kända tävlingen i skidskytte 1767? | 0) Finska brevbärare / 1) Norska gränssoldater / 2) Svenska jägmästare / 3) Schweiziska bergsguider
+spof-0110 [Åka och sikta] I vilka två ställningar skjuter man i skidskytte? | 0) Sittande och stående / 1) Knästående och sittande / 2) Liggande och knästående / 3) Liggande och stående
+spof-0111 [Guld i Vancouver] I vilken sport tog Björn Ferry OS-guld 2010? | 0) Skidskytte / 1) Backhoppning / 2) Curling / 3) Längdskidåkning
+spof-0112 [Sten på is] Vad betyder det engelska ordet curling, som gett sporten dess namn? | 0) Ringla sig / 1) Glida fram / 2) Slå ihop / 3) Sopa rent
+spof-0113 [Sten på is] Varför sopar curlingspelarna isen framför stenen? | 0) För att distrahera motståndarna / 1) För att styra dess längd och riktning / 2) För att markera målområdet / 3) För att få isen att smälta helt
+spof-0114 [Sten på is] Ungefär hur mycket väger en curlingsten? | 0) Drygt 30 kilo / 1) Drygt 5 kilo / 2) Knappt 20 kilo / 3) Runt 10 kilo
+spof-0115 [Sten på is] Vad kallas lagkaptenen i curling? | 0) Pilot / 1) Boss / 2) Skip / 3) Master
+spof-0116 [Guldlag] I vilken sport ledde Anna Hasselborg sitt lag till OS-guld 2018? | 0) Curling / 1) Bob / 2) Konståkning / 3) Ishockey
+spof-0117 [På isen] Varför kunde det allra första EM i konståkning 1891 inte slutföras? | 0) Isen smälte / 1) Orkestern kom inte / 2) Domarna strejkade / 3) Alla åkare blev sjuka
+spof-0118 [På isen] Vad var anmärkningsvärt när Madge Syers tog VM-silver i konståkning 1902? | 0) Hon var bara tolv år / 1) Hon hade brutit armen / 2) Hon tävlade mot män / 3) Hon åkte i gummistövlar
+spof-0119 [På isen] Vad fick musiken inte innehålla för singelåkare i konståkning fram till 2014? | 0) Sång / 1) Pauser / 2) Trummor / 3) Fioler
+spof-0120 [På isen] Hur många varv snurrar en konståkare i luften i ett kvadrupelhopp? | 0) Tre / 1) Fyra / 2) Två / 3) Fem
+spof-0121 [På isen] Vilket konststycke var Surya Bonaly först av alla kvinnor med att göra på skridskor? | 0) Ett språng genom en ring / 1) Ett hopp över tio tunnor / 2) En bakåtvolt / 3) En handstående piruett
+spof-0122 [På isen] Vilket land tävlade konståkerskan Katarina Witt för när hon vann OS 1984 och 1988? | 0) Österrike / 1) Västtyskland / 2) Sovjetunionen / 3) Östtyskland
+spof-0123 [Vassa skär] Vad gjordes de allra första skridskorna av? | 0) Bronsplåt / 1) Stenskivor / 2) Djurben / 3) Rotting
+spof-0124 [Vassa skär] Vad gör de två skridskoåkarna på bortre långsidan i ett hastighetslopp? | 0) De klappar varandra på axeln / 1) De vilar i tio meter / 2) De byter bana med varandra / 3) De byter riktning
+spof-0125 [Vassa skär] Varför är sargen klädd med tjocka dynor när man tävlar i short track? | 0) För att dämpa ljudet / 1) För att åkare som faller inte ska skada sig / 2) För att publiken ska sitta mjukt / 3) För att isen ska hålla kylan
+spof-0126 [Isig fart] Hur styr en rodelåkare sin kälke? | 0) Med en spak / 1) Med tänderna / 2) Med en ratt / 3) Med benen
+spof-0127 [Isig fart] Varför lägger en del skeletonåkare extra vikter på kälken? | 0) Isen slits mindre / 1) Tyngre ekipage går snabbare / 2) Bromsen fungerar bättre / 3) Kälken blir tystare
+spof-0128 [Iskallt OS] Vad saknades när idrottarna kom till vinter-OS i Lake Placid 1932? | 0) Mat / 1) Skridskor / 2) Snö / 3) Vatten
+spof-0129 [Iskallt OS] Hur löste värdlandet snöbristen före vinter-OS i Innsbruck 1964? | 0) Man spred ut vitt salt / 1) Armén forslade dit snö / 2) Man väntade till april / 3) Man flyttade spelen till Tyskland
+spof-0130 [Iskallt OS] Varför hölls vinter-OS 1976 inte i Denver, som först hade utsetts till värd? | 0) Staden glömde betala avgiften / 1) Invånarna röstade nej / 2) Staden fick jordbävning / 3) Bergen ansågs för låga
+spof-0131 [Iskallt OS] Vilken sport fanns på vinter-OS-programmet för första gången i Nagano 1998? | 0) Backhoppning / 1) Konståkning / 2) Snowboard / 3) Skidskytte
+spof-0132 [OS i Paris] Vilket djur tävlade i längdhopp vid OS i Paris 1900? | 0) Hund / 1) Hare / 2) Känguru / 3) Häst
+spof-0133 [Genväg till guld] Hur hade Fred Lorz fuskat när han kom först i mål i OS-maraton 1904? | 0) Han hade sprungit fel väg / 1) Han hade åkt bil / 2) Hans tvillingbror hade bytt av / 3) Han hade tagit tåget
+spof-0134 [Otroligt men sant] Vad var speciellt med gymnasten George Eyser, som vann tre OS-guld 1904? | 0) Han var 65 år / 1) Han var blind / 2) Han saknade tummar / 3) Han hade träben
+spof-0135 [OS som flyttade] Varför hölls OS 1908 i London och inte i Rom som planerat? | 0) Vesuvius hade fått ett utbrott / 1) Kolosseum hade rasat / 2) Italien låg i krig / 3) Tibern svämmade över
+spof-0136 [Seg match] Ungefär hur länge pågick den längsta brottningsmatchen vid OS i Stockholm 1912? | 0) 11 timmar / 1) 5 timmar / 2) 24 timmar / 3) 2 timmar
+spof-0137 [Högst upp] Vad fick medaljörerna stå på för första gången vid sommar-OS 1932? | 0) En prispall / 1) En scen av is / 2) En röd matta / 3) En hästrygg
+spof-0138 [Blodigt allvar] Vilka två länder fick inte vara med vid OS i London 1948? | 0) Tyskland och Japan / 1) Sovjetunionen och Kina / 2) Italien och Finland / 3) Spanien och Ungern
+spof-0139 [Högt läge] Varför var OS i Mexico City 1968 extra tufft för uthållighetsidrottare? | 0) Banorna var för långa / 1) Det regnade varje dag / 2) Vattnet var salt / 3) Luften var tunn
+spof-0140 [Först med facklan] Vad blev mexikanskan Enriqueta Basilio först av alla kvinnor med att göra, 1968? | 0) Leda IOK / 1) Tända den olympiska elden / 2) Bära USA:s flagga / 3) Svära OS-eden
+spof-0141 [Långt till hästarna] I vilken stad avgjordes ridsporten vid OS i Peking 2008? | 0) Macao / 1) Tianjin / 2) Shanghai / 3) Hongkong
+spof-0142 [Tillbaka till rötterna] Vilken gren avgjordes på antik mark i Olympia under OS i Aten 2004? | 0) Höjdhopp / 1) Stavhopp / 2) Maraton / 3) Kulstötning
+spof-0143 [Långt borta] På vilken ö i Stilla havet tävlade surfarna under OS i Paris 2024? | 0) Hawaii / 1) Fiji / 2) Bali / 3) Tahiti
+spof-0144 [Snabbare, högre] Vad var Henri Didon, som myntade orden Citius, altius, fortius? | 0) Tandläkare / 1) Brottare / 2) Kung / 3) Munk
+spof-0145 [Borta bra] Hur bodde idrottarna i den första riktiga OS-byn, i Paris 1924? | 0) På fartyg / 1) I tält / 2) I stugor / 3) På slott
+spof-0146 [I antikens Olympia] Vilket yrke hade Koroibos, den förste kände segraren i Olympia år 776 f.Kr.? | 0) Smed / 1) Herde / 2) Kock / 3) Fiskare
+spof-0147 [Guld i kultur] I vilken konstart tog svensken David Wallin OS-guld 1932? | 0) Arkitektur / 1) Skulptur / 2) Måleri / 3) Musik
+spof-0148 [Från åra till bok] Vad handlade boken om som OS-guldmedaljören i rodd Benjamin Spock senare skrev? | 0) Trädgårdsskötsel / 1) Barnuppfostran / 2) Rymdresor / 3) Matlagning
+spof-0149 [Först i sadeln] Vad var särskilt anmärkningsvärt med Lis Hartels OS-silver i dressyr 1952? | 0) Hon hade lånat hästen samma dag / 1) Hon var bara tretton år / 2) Hon red utan sadel / 3) Hon var förlamad i underbenen
+spof-0150 [Från Kuba till Florida] Vad klarade sig Diana Nyad utan när hon simmade från Kuba till Florida 2013? | 0) Badmössa / 1) Följebåt / 2) Hajbur / 3) Mat
+spof-0151 [Tysta spelen] För vilka är idrottstävlingen Deaflympics? | 0) Pensionärer / 1) Döva och hörselskadade / 2) Barn under tolv år / 3) Synskadade
+spof-0152 [Parasport] Vilka togs bollspelet goalball fram för i Österrike efter andra världskriget? | 0) Pensionerade fotbollsspelare / 1) Krigsveteraner som blivit blinda / 2) Soldater i väntan på hemresa / 3) Barn utan skolgård
+spof-0153 [Parasport] Hur många gånger får bollen studsa i rullstolstennis? | 0) Fyra / 1) Två / 2) En / 3) Tre
+spof-0154 [Parasport] Vad driver man fram en handcykel med? | 0) Armarna / 1) Vinden / 2) Benen / 3) En elmotor
+spof-0155 [På klippan] Vad har man under sig när man klättrar deep water solo? | 0) Snö / 1) En studsmatta / 2) Vatten / 3) Ett nät
+spof-0156 [På klippan] Vad betyder namnet på klätterleden La Dura Dura i Spanien? | 0) Den svåra svåra / 1) Den höga höga / 2) Den långa långa / 3) Den hala hala
+spof-0157 [På klippan] Vad användes karbinhaken till innan klättrarna tog över den? | 0) Att hänga upp lyktor / 1) Att fästa ryttarens gevär / 2) Att låsa skattkistor / 3) Att spänna båtsegel
+spof-0158 [Högt upp] Vad var Reinhold Messner först med att bestiga? | 0) Alla vulkaner i Europa / 1) Alla berg över 8 000 meter / 2) Mount Everest / 3) Matterhorn
+spof-0159 [Proffs vid skärmen] I vilket datorspel är sydkoreanen Lee Sang-hyeok, känd som Faker, en legendar? | 0) Fortnite / 1) Starcraft / 2) League of Legends / 3) Counter-Strike
+spof-0160 [På fyra hjul] Vad betyder ordet skateboard om man översätter det rakt av? | 0) Hjulbräda / 1) Gatubräda / 2) Skridskobräda / 3) Hoppbräda
+spof-0161 [På fyra hjul] Vem uppfann skateboardtricket kickflip? | 0) Stacy Peralta / 1) Tony Hawk / 2) Tony Alva / 3) Rodney Mullen
+spof-0162 [På fyra hjul] Vad får brädan att snurra i skateboardtricket kickflip? | 0) En knuff med knät / 1) Ett ryck med handen / 2) En spark med framfoten / 3) En sten på marken
+spof-0163 [Hoppa och rulla] Vad kallas en manlig utövare av parkour? | 0) Coureur / 1) Sauteur / 2) Traceur / 3) Parkeur
+spof-0164 [Kastat med snurr] Hur många hål har en discgolfbana oftast, om den inte har 18? | 0) 9 / 1) 12 / 2) 15 / 3) 6
+spof-0165 [Kastat med snurr] Vad kastade ungdomarna som spelade en tidig variant av discgolf 1926? | 0) Hattar / 1) Burklock / 2) Pannkakor / 3) Tallrikar
+spof-0166 [Oval boll] Vad måste en rugbyspelare göra med bollen i målområdet för att få poäng för ett försök? | 0) Sparka den genom en ring / 1) Hålla den över huvudet / 2) Lägga ner den mot marken / 3) Ge den till domaren
+spof-0167 [Oval boll] Vilket landslag spelade den store rugbystjärnan Jonah Lomu i? | 0) Nya Zeelands / 1) Australiens / 2) Englands / 3) Sydafrikas
+spof-0168 [Slagträ i hand] I vilken sport anses australiern Donald Bradman ofta vara tidernas bäste? | 0) Simning / 1) Cricket / 2) Rugby / 3) Tennis
+spof-0169 [Slagträ i hand] Vad kallas poängen i cricket? | 0) Runs / 1) Tries / 2) Goals / 3) Points
+spof-0170 [Slagträ i hand] Vad var australiern Shane Warne en mästare på i cricket? | 0) Att slå längst / 1) Att springa baklänges / 2) Att fånga med en hand / 3) Att kasta skruvade bollar
+spof-0171 [Baseboll och Hollywood] Vilken filmstjärna gifte sig basebollspelaren Joe DiMaggio med 1954? | 0) Marilyn Monroe / 1) Grace Kelly / 2) Elizabeth Taylor / 3) Rita Hayworth
+spof-0172 [Baseboll] Vilket mönster har New York Yankees klassiska matchdräkt? | 0) Stjärnor / 1) Kritstreck / 2) Rutor / 3) Prickar
+spof-0173 [Baseboll] Vilket smeknamn hade Yankees uthållige förstabasman Lou Gehrig? | 0) The Iron Horse / 1) The Rocket / 2) The Great One / 3) Mr. October
+spof-0174 [Baseboll] Vad kallades Boston Red Sox 86 år långa väntan på en ny World Series-titel? | 0) The Green Monster / 1) The Curse of the Bambino / 2) The Curse of the Black Cat / 3) The Big Drought
+spof-0175 [På sommarängen] Åt vilket håll springer man runt konerna i brännboll? | 0) Medsols / 1) Motsols / 2) Fram och tillbaka / 3) Valfritt
+spof-0176 [Baseboll] Hur skiljer sig bollen i softboll från den i baseboll? | 0) Den är av trä / 1) Den är oval / 2) Den är större / 3) Den är mindre
+spof-0177 [Klubba och gräs] Vilka två länder dominerade landhockeyn under stora delar av 1900-talet? | 0) Sverige och Finland / 1) Kanada och USA / 2) Kina och Japan / 3) Indien och Pakistan
+spof-0178 [Med långa klubbor] Vad saknar målen i hästpolo? | 0) Ribba / 1) Mållinje / 2) Stolpar / 3) Mitt
+spof-0179 [Med långa klubbor] Hur många poäng är ett mål under ribban värt i irländsk hurling? | 0) En / 1) Två / 2) Tre / 3) Fem
+spof-0180 [Down under] Vilka två sporter liknar australisk fotboll mest en blandning av? | 0) Fotboll och rugby / 1) Handboll och hockey / 2) Tennis och basket / 3) Baseboll och cricket
+spof-0181 [Till häst] I vilken ridsportgren har tyskan Isabell Werth vunnit åtta OS-guld? | 0) Dressyr / 1) Fälttävlan / 2) Hoppning / 3) Voltige
+spof-0182 [Till häst] Vad brukar galoppsport med fullblod kallas? | 0) Vindens sport / 1) Prinsarnas lek / 2) Kungarnas sport / 3) Den ädla konsten
+spof-0183 [I det blå] Hur styr piloten en hängglidare? | 0) Genom att blåsa i en pipa / 1) Genom att flytta sin kroppsvikt / 2) Med pedaler / 3) Med en ratt
+spof-0184 [I det blå] Vad hade de unga männen runt fötterna i den tradition som inspirerade bungyjump? | 0) Lianer / 1) Kedjor / 2) Tygremsor / 3) Gummiband
+spof-0185 [Tre i rad] Vad händer när en triathlet kommer till växlingen som kallas T1? | 0) En lagkamrat tar över / 1) Löpning byts mot simning / 2) Simning byts mot cykling / 3) Cykling byts mot löpning
+spof-0186 [Tre i rad] Vilken diskussion ledde fram till den första Ironmantävlingen på Hawaii? | 0) Om människan kan slå hästen / 1) Om kvinnor orkar springa maraton / 2) Vem som kunde äta mest / 3) Vilka idrottare som var bäst tränade
+spof-0187 [Hitta rätt] Vilket väderstreck har gett ordet orientering dess namn? | 0) Norr / 1) Väster / 2) Söder / 3) Öster
+spof-0188 [Hitta rätt] Hur syns kontrollerna i nattorientering? | 0) Genom ljudsignaler / 1) Genom facklor / 2) Genom reflexer / 3) Genom blinkande ficklampor
+spof-0189 [Hitta rätt] Vad visar de ljusgröna linjerna på en karta för skidorientering? | 0) Skidspår / 1) Elledningar / 2) Bäckar / 3) Höjdkurvor
+spof-0190 [Snabbt som blixten] I vilken racketsport har slag uppmätts till över 500 kilometer i timmen? | 0) Padel / 1) Squash / 2) Tennis / 3) Badminton
+spof-0191 [Under ytan] Vad gör att bollen sjunker i undervattensrugby? | 0) Den är gjord av bly / 1) Den har en propeller / 2) Den är fylld med sand / 3) Den är fylld med saltvatten
+spof-0192 [Under ytan] Vilket material är en våtdräkt gjord av? | 0) Ull / 1) Neopren / 2) Siden / 3) Läder
+spof-0193 [Masker i Mexiko] Vad betyder det spanska namnet på Mexikos fribrottning, lucha libre? | 0) Vild tjur / 1) Dold mask / 2) Fri brottning / 3) Lätta fötter
+spof-0194 [Jorden runt] Vilket stort biltillverkande företag gav namn åt en kappsegling jorden runt 2001–2019? | 0) Renault / 1) Volvo / 2) Toyota / 3) Audi
+spof-0195 [Runt en ö] Vilken svensk ö rundar båtarna i en berömd kappsegling som startar i Stockholm varje sommar? | 0) Gotland / 1) Orust / 2) Öland / 3) Ven
+spof-0196 [På rullskridskor] Vad har poängplockaren i roller derby på sin hjälm? | 0) En stjärna / 1) En krona / 2) En blixt / 3) Ett horn
+spof-0197 [Från hög höjd] Vad menas med synchro i simhopp? | 0) En hoppar till musik / 1) Man hoppar i mörker / 2) Två hoppar samtidigt / 3) Man hoppar baklänges
+spof-0198 [Runt i luften] Vad är en saltomortal? | 0) En kullerbytta på golvet / 1) En spagat på bom / 2) En volt i luften / 3) Ett livsfarligt svärdsslag
+spof-0199 [Runt i luften] Vad heter övningen där man svingar sig i sidled från fötter till händer till fötter? | 0) Kullerbytta / 1) Hjulning / 2) Spagat / 3) Brygga
+spof-0200 [Lättviktare] Vilket djur har fått ge namn åt en av boxningens allra lättaste viktklasser? | 0) Musen / 1) Myran / 2) Flugan / 3) Kolibrin
+spof-0201 [Under ytan] Vad är pucken i undervattenshockey tyngd med? | 0) Bly / 1) Is / 2) Guld / 3) Betong
+spof-0202 [Säkert på sjön] Vilken form kan en livboj ha, förutom ring? | 0) Triangel / 1) Fyrkant / 2) Stjärna / 3) Hästsko
+spof-0203 [Säkert på sjön] Vad har bommen för uppgift på en segelbåt? | 0) Att hålla masten upprätt / 1) Att fästa båten vid bryggan / 2) Att spänna ut seglets nederkant / 3) Att styra rodret
+spof-0204 [På balans] Vilken form har bandet i slackline, så att det är lättare att gå på än ett rep? | 0) Trekantigt / 1) Platt / 2) Tvinnat / 3) Runt
+spof-0205 [Till häst] Vad kallas travtävlingar där man rider hästen i stället för att sitta i sulky? | 0) Monté / 1) Passage / 2) Steeplechase / 3) Voltige
+spof-0206 [Till häst] Vilkas arbete ligger bakom ridstilen westernridning? | 0) Gladiatorernas / 1) Cowboyernas / 2) Brevbärarnas / 3) Riddarnas
+spof-0207 [Loppet går] I vilken månad körs Tour de France normalt? | 0) September / 1) April / 2) Oktober / 3) Juli
+spof-0208 [Loppet går] Hur startar de flesta etapperna i Tour de France? | 0) En cyklist i taget / 1) Ett lag i taget / 2) Alla cyklister på en gång / 3) Med den snabbaste först
+spof-0209 [OS-kalendern] Varför dröjde det bara två år mellan vinter-OS 1992 och 1994? | 0) Vinter- och sommarspel skulle inte krocka / 1) Snön hade tagit slut 1992 / 2) 1992 års spel avbröts / 3) Lillehammer blev klart för tidigt
+spof-0210 [OS-musik] Vilken rockstjärna skulle ha sjungit Barcelona vid OS där 1992 men hann dö året före? | 0) David Bowie / 1) Kurt Cobain / 2) Freddie Mercury / 3) George Michael
+spof-0211 [Elden i Tokyo] Vad hände samma dag som Yoshinori Sakai föddes, han som tände OS-elden i Tokyo 1964? | 0) Tokyo drabbades av en jordbävning / 1) Atombomben fälldes över Hiroshima / 2) Kriget i Europa tog slut / 3) Pearl Harbor anfölls
+spof-0212 [Familjeguld] Varför avstod roddaren Bill Havens från OS 1924? | 0) Hans fru skulle få barn / 1) Han hade tappat sin åra / 2) Han blev sjösjuk på resan / 3) Han skulle ta examen
+spof-0213 [Fair play] Vad hände med maratonledaren Vanderlei de Lima under OS i Aten 2004? | 0) En åskådare överföll honom / 1) Han sprang vilse / 2) Han stannade och hjälpte en rival / 3) Han krockade med en buss
+spof-0214 [Parasport] Hur många klasspoäng får ett landslag i rullstolsbasket högst ha på planen samtidigt? | 0) 5 / 1) 30 / 2) 14 / 3) 21
+spof-0215 [På gymmet] Vad ser en kettlebell ut som? | 0) En cykelkedja / 1) En hink med lock / 2) En kanonkula med handtag / 3) En träklubba
+spof-0216 [På pisten] Vad kallas banan där en fäktmatch utkämpas? | 0) Ring / 1) Pist / 2) Tatami / 3) Arena
+spof-0217 [Drakar på vattnet] Vad pryder fören på en drakbåt? | 0) En örn / 1) Ett svärd / 2) En lykta / 3) Ett drakhuvud
+spof-0218 [Vilda vatten] Varför kunde roddarna i en flottarbåt inte själva se stenarna i forsen? | 0) De rodde bara på natten / 1) De satt med ryggen framåt / 2) De hade ögonbindel / 3) De låg ner i båten
+spof-0219 [Under ytan] Vad har en sportdykare vanligast i flaskan på ryggen? | 0) Helium / 1) Komprimerad luft / 2) Kolsyra / 3) Ren syrgas
+spof-0220 [Baseboll] Vilken Yankeesspelare är känd för kluriga uttryck som It ain't over 'til it's over? | 0) Mickey Mantle / 1) Whitey Ford / 2) Joe DiMaggio / 3) Yogi Berra
+spof-0221 [Baseboll] Hur många matcher spelar varje MLB-lag i grundserien? | 0) 38 / 1) 82 / 2) 162 / 3) 120
+spof-0222 [I backen] Vilket land tävlade alpina Janica Kostelić för när hon tog tre OS-guld 2002? | 0) Tjeckien / 1) Slovenien / 2) Italien / 3) Kroatien
+spof-0223 [Långt på is] Vad kan man göra med långfärdsskridskor men sällan med andra skridskor? | 0) Ta loss skenan från skon / 1) Åka baklänges / 2) Åka på asfalt / 3) Fälla ihop dem till en stav
+spof-0224 [Långt på is] Vad behöver en skridskoseglare förutom is och skridskor? | 0) En pulka / 1) Ett hundspann / 2) Ett segel / 3) En motor
+spof-0225 [Efter båten] Ungefär hur fort måste det gå för att en vattenskidåkare ska flyta på en enda skida? | 0) 35 km/h / 1) 80 km/h / 2) 10 km/h / 3) 55 km/h
+spof-0226 [Kvinnor på mattan] Vid vilket OS fick kvinnor för första gången tävla i brottning? | 0) Aten 2004 / 1) Moskva 1980 / 2) Rio de Janeiro 2016 / 3) Atlanta 1996
+spof-0227 [Sten på is] Hur bestäms vem som vinner i curling om två stenar verkar ligga lika nära mitten? | 0) Man mäter med ett instrument / 1) Man singlar slant / 2) Publiken röstar / 3) Den äldsta spelaren vinner
+spof-0228 [På mattan] Vad betyder ordet dojo, som träningslokalen i budo kallas? | 0) Kampen på liv och död / 1) Platsen där Vägen utövas / 2) Rummet utan skor / 3) Den mjuka mattan
+spof-0229 [Träna med musik] Vad hör nästan alltid till ett aerobicspass? | 0) Musik / 1) Simglasögon / 2) Domare / 3) Hantlar
+spof-0230 [Spring på lätta fötter] Var fick rörelsesporten freerunning sitt namn 2003? | 0) I en franskspråkig rap / 1) I en amerikansk skoltidning / 2) I ett japanskt datorspel / 3) I en dokumentär från London
+spof-0231 [Proffs vid skärmen] Vad står bokstaven e för i ordet e-sport? | 0) Extrem / 1) Elektronisk / 2) Engelsk / 3) Evig
+spof-0232 [Nytt på OS] Vilken dansstil var tävlingsgren på OS för första gången i Paris 2024? | 0) Salsa / 1) Breakdance / 2) Tango / 3) Stepp
+spof-0233 [Nytt på OS] Vilken vattensport var ny på OS-programmet i Tokyo 2021? | 0) Surfing / 1) Kanotslalom / 2) Vattenpolo / 3) Konstsim
+spof-0234 [Nytt på OS] Vilken kampsport fanns på OS-programmet för första gången i Tokyo 2021? | 0) Taekwondo / 1) Boxning / 2) Judo / 3) Karate
+spof-0235 [I det blå] Vad saknar ett segelflygplan som andra flygplan har? | 0) Motor / 1) Cockpit / 2) Roder / 3) Vingar
+spof-0236 [I det blå] Vilken form har fallskärmarna som sportfallskärmshoppare använder i dag? | 0) Rund kupol / 1) Avlång korv / 2) Trekantig drake / 3) Rektangulär vinge
+spof-0237 [Grova däck] Vid vilket OS blev mountainbike en olympisk gren? | 0) Barcelona 1992 / 1) Sydney 2000 / 2) Aten 2004 / 3) Atlanta 1996
+spof-0238 [Bakom hästen] Vad arbetade Ginger McCain, stjärnhästen Red Rums tränare, egentligen som? | 0) Präst / 1) Bilförsäljare / 2) Bagare / 3) Polis
+spof-0239 [Bakom hästen] Hur ser ett hinder av typen svinrygg ut i banhoppning? | 0) Högst på mitten / 1) Helt slätt som en mur / 2) Rund som en tunna / 3) Lägst på mitten
+spof-0240 [På sommarängen] Vad ropar utelaget i brännboll när en löpare är fast mellan två koner? | 0) Stopp! / 1) Fångad! / 2) Ute! / 3) Bränd!
+spof-0241 [Åka och sikta] Vad kostar varje bom i distansloppet i skidskytte? | 0) Diskvalificering / 1) En minuts tillägg / 2) En extra uppförsbacke / 3) Tio sekunders tillägg
+spof-0242 [På fyra hjul] Vad sitter längst fram under en klassisk rullskridsko? | 0) Ett extra hjul / 1) En bromskloss / 2) En fjäder / 3) En strålkastare
+spof-0243 [På fyra hjul] Hur många hjul har en vanlig skateboard? | 0) Två / 1) Åtta / 2) Fyra / 3) Sex
+spof-0244 [Säkert på sjön] Vad bör den som ser någon i nöd i vattnet nära land helst göra? | 0) Simma ut direkt / 1) Kasta ut något som flyter / 2) Göra vågor mot land / 3) Ropa åt personen att dyka
+spof-0245 [På isen] Hur många olika program åker en singelåkare i en stor konståkningstävling? | 0) Ett / 1) Fyra / 2) Tre / 3) Två
+spof-0246 [Dubbla talanger] Vad inleder man numera med i nordisk kombination? | 0) Längdloppet / 1) Skyttet / 2) Slalomåket / 3) Backhoppningen
+spof-0247 [Dubbla talanger] Vad sitter spelarna på i cykelboll? | 0) Cyklar / 1) Kontorsstolar / 2) Ponnyer / 3) Hopprep
+spof-0248 [Volter på rad] Vad använder man en trampett till i truppgymnastik? | 0) Att jonglera med / 1) Att balansera på / 2) Att svinga sig i / 3) Att hoppa volter från
+spof-0249 [Pang på] Varför är lerduvor ofta målade i orange? | 0) För att tåla regn / 1) För att synas tydligt / 2) För att smälta i solen / 3) För att skrämma fåglar
+spof-0250 [Rekordguld] Hur många OS-medaljer hade gymnasten Simone Biles vunnit efter spelen i Paris 2024? | 0) 14 / 1) 9 / 2) 7 / 3) 11

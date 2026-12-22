@@ -1,0 +1,250 @@
+kunf-0001 [Bakom låsta dörrar] Vad kallas det strängt avspärrade rum där kardinalerna väljer ny påve? | 0) Kuria / 1) Synod / 2) Konklav / 3) Konsistorium
+kunf-0002 [Röksignaler] Vilken färg har röken när kardinalerna har enats om en ny påve? | 0) Vit / 1) Gul / 2) Röd / 3) Svart
+kunf-0003 [Titelns ursprung] Vad betyder det latinska och grekiska ord som titeln påve kommer av? | 0) Helig / 1) Härskare / 2) Fader / 3) Herde
+kunf-0004 [Påvens brobygge] Vad betyder påvetiteln pontifex maximus ordagrant? | 0) Den störste läraren / 1) Den störste brobyggaren / 2) Den helige fadern / 3) Den högste domaren
+kunf-0005 [Tyske påven] Vilken påve överraskade 2013 med att avgå från sitt ämbete? | 0) Benedictus XVI / 1) Franciskus / 2) Paulus VI / 3) Johannes Paulus II
+kunf-0006 [Eremiten som blev påve] Vad gjorde påven Celestinus V efter bara fem månader på posten 1294? | 0) Han avgick / 1) Han gifte sig / 2) Han förklarade krig mot Venedig / 3) Han flyttade till Avignon
+kunf-0007 [Kort på posten] Hur länge var Johannes Paulus I påve 1978? | 0) 33 veckor / 1) 3 dagar / 2) 13 månader / 3) 33 dagar
+kunf-0008 [Tolv dagar] Vilken påve har historiens kortaste officiella tid på påvestolen, tolv dagar år 1590? | 0) Leo XI / 1) Pius III / 2) Johannes Paulus I / 3) Urban VII
+kunf-0009 [Över tre decennier] Vilken 1800-talspåve satt nästan 32 år och har det längsta säkert belagda pontifikatet? | 0) Pius VII / 1) Leo XIII / 2) Gregorius XVI / 3) Pius IX
+kunf-0010 [Före detta kardinal] Vilken påveson lämnade kardinalsämbetet och inspirerade Machiavellis bok Fursten? | 0) Ludovico Sforza / 1) Cesare Borgia / 2) Giovanni Sforza / 3) Lorenzo de' Medici
+kunf-0011 [Påvens dotter] Vems dotter var den ökända renässanskvinnan Lucrezia Borgia? | 0) Lorenzo de' Medicis / 1) Dogen av Venedigs / 2) Kung Ferdinand av Neapels / 3) Påven Alexander VI:s
+kunf-0012 [Medici på påvestolen] Vilken påve ur släkten Medici bannlyste Martin Luther 1521? | 0) Pius V / 1) Leo X / 2) Julius II / 3) Clemens VII
+kunf-0013 [Krigarpåven] Vilken påve lät 1506 Bramante börja planera den nya Peterskyrkan? | 0) Leo X / 1) Sixtus IV / 2) Julius II / 3) Alexander VI
+kunf-0014 [Kapellets namne] Efter vilken påve har Sixtinska kapellet fått sitt namn? | 0) Sixtus V / 1) Julius II / 2) Sixtus IV / 3) Pius VI
+kunf-0015 [Påvens soldater] Från vilket land kommer soldaterna i påvens livgarde? | 0) Österrike / 1) Polen / 2) Schweiz / 3) Italien
+kunf-0016 [Rom plundras] Vid vilken händelse 1527 försvarade påvens schweizergardister Peterskyrkan? | 0) Slaget vid Pavia / 1) Siciliens uppror / 2) Roms skövling / 3) Turkarnas belägring av Wien
+kunf-0017 [Hemlig flyktväg] Vad förbinder den 800 meter långa hemliga gången Passetto di Borgo med Peterskyrkan i Rom? | 0) Pantheon / 1) Kvirinalpalatset / 2) Castel Sant'Angelo / 3) Colosseum
+kunf-0018 [Påvens sommarviste] Vad heter orten vid Albanosjön där påvarna har sitt sommarresidens? | 0) Ostia / 1) Tivoli / 2) Frascati / 3) Castel Gandolfo
+kunf-0019 [Åldersgräns] Vid vilken ålder förlorar en kardinal rätten att rösta i påvevalet? | 0) 80 år / 1) 70 år / 2) 65 år / 3) 90 år
+kunf-0020 [Rättegång mot ett lik] Vad gjorde påven Stefan VI med sin döde företrädare Formosus år 897? | 0) Lät smälta ned hans krona / 1) Flyttade graven till Avignon / 2) Balsamerade honom i Egypten / 3) Ställde liket inför rätta
+kunf-0021 [Påve i flera omgångar] Vad är unikt med Benedictus IX, som var påve på 1000-talet? | 0) Han var påve i tre perioder / 1) Han levde till över hundra års ålder / 2) Han var fransk kung samtidigt / 3) Han valdes av folket i Avignon
+kunf-0022 [En ensam engelsman] Vilket land kom Nicholas Breakspear från, som blev påve Hadrianus IV år 1154? | 0) England / 1) Irland / 2) Skottland / 3) Frankrike
+kunf-0023 [455 års väntan] Från vilket nuvarande land kom Hadrianus VI, den siste icke-italienske påven före Johannes Paulus II? | 0) Frankrike / 1) Tyskland / 2) Nederländerna / 3) Spanien
+kunf-0024 [Falsk påve] Vad kallas en person som gör anspråk på att vara påve men inte erkänns av kyrkan? | 0) Vicepåve / 1) Skuggpåve / 2) Halvpåve / 3) Motpåve
+kunf-0025 [Överfullt på påvestolen] Hur många rivaliserande påvar fanns det samtidigt under slutet av västliga schismen, omkring 1410? | 0) Två / 1) Sju / 2) Tre / 3) Fem
+kunf-0026 [Berömd förfalskning] Vad var den så kallade Konstantinska donationen? | 0) En påves testamente till de fattiga / 1) En skatt funnen i Istanbul / 2) Ett förfalskat kejserligt edikt / 3) En stulen kejsarkrona
+kunf-0027 [Påvens land] Vad kallades den stat i mellersta Italien som påvarna styrde fram till 1870? | 0) Lateranstaten / 1) Ligurien / 2) Heliga förbundet / 3) Kyrkostaten
+kunf-0028 [Trippelkrona] Hur många kronringar hade den påvliga tiaran från 1300-talet? | 0) Två / 1) Fyra / 2) Tre / 3) Sju
+kunf-0029 [Fånge hos kejsaren] Vilken härskare höll påven Pius VII fången? | 0) Fredrik den store / 1) Napoleon / 2) Viktor Emanuel II / 3) Karl V
+kunf-0030 [Ödmjuk titel] Vad kallade sig påven Gregorius den store? | 0) Roms förste medborgare / 1) Himlens portvakt / 2) Konungarnas konung / 3) Guds tjänares tjänare
+kunf-0031 [Från Polen till Rom] Vad hette påven Johannes Paulus II innan han blev påve? | 0) Józef Glemp / 1) Stefan Wyszyński / 2) Lech Wałęsa / 3) Karol Wojtyła
+kunf-0032 [Kyrkomöte] Vilken påve sammankallade Andra Vatikankonciliet, som inleddes 1962? | 0) Pius XII / 1) Paulus VI / 2) Johannes XXIII / 3) Johannes Paulus I
+kunf-0033 [Skör kung] Vad trodde den franske kungen Karl VI, kallad den galne, att han var gjord av? | 0) Guld / 1) Trä / 2) Is / 3) Glas
+kunf-0034 [Tjocke Karl] Vad betyder det franska tillnamnet le gros, som den karolingiske kejsaren Karl III bar? | 0) Den tjocke / 1) Den enfaldige / 2) Den skallige / 3) Den haltande
+kunf-0035 [Hårlös härskare?] Vilken frankisk kung, sonson till Karl den store, har fått tillnamnet den skallige? | 0) Ludvig II / 1) Lothar I / 2) Karl II / 3) Pippin III
+kunf-0036 [Hammarhårt] Vad betyder Martell, binamnet på den frankiske ledaren Karl Martell? | 0) Muren / 1) Svärdet / 2) Lejonet / 3) Hammaren
+kunf-0037 [Prinsen utan arv] Varför fick Englands kung Johan tillnamnet utan land? | 0) Han föddes ombord på ett skepp / 1) Han förlorade allt på tärningsspel / 2) Hans far hade redan delat ut sin jord / 3) Han sålde sin mark till Frankrike
+kunf-0038 [Rött i kinderna] Vad betyder Rufus, tillnamnet på Vilhelm Erövrarens son Vilhelm II av England? | 0) Den fromme / 1) Den långe / 2) Den röde / 3) Den grymme
+kunf-0039 [Ordlek på engelska] Vad syftade tillnamnet the Unready på när det gällde kung Ethelred II av England? | 0) Att han alltid kom för sent / 1) Att han blev kung som spädbarn / 2) Att han inte hade någon armé / 3) Att han saknade goda råd
+kunf-0040 [Kung på sju hav] Vilket smeknamn fick Vilhelm IV av Storbritannien? | 0) Soldatkungen / 1) Bondekungen / 2) Solkungen / 3) Sjömanskungen
+kunf-0041 [Den bekännande kungen] Varför kallas den engelske kungen Edvard Bekännaren just bekännare? | 0) Han var ett helgon som dog naturligt / 1) Han bekände sin tro på dödsbädden / 2) Han erkände ett mord / 3) Han skrev sina memoarer
+kunf-0042 [Snabb som blixten] Vilken osmansk sultan fick tillnamnet Blixten? | 0) Mehmet II / 1) Süleyman I / 2) Osman I / 3) Beyazit I
+kunf-0043 [Sultan med två namn] Süleyman kallades den magnifike i Europa. Vad kallades han hemma i Osmanska riket? | 0) Lejonet / 1) Lagstiftaren / 2) Stjärnan / 3) Muren
+kunf-0044 [Mot bulgarerna] Mot vilket folk krigade den bysantinske kejsaren Basileios II så hårt att han fick sitt tillnamn? | 0) Normanderna / 1) Bulgarerna / 2) Perserna / 3) Araberna
+kunf-0045 [Järnkungen] Vilken fransk kung, även kallad den sköne, fick heta Järnkungen för sitt hårda styre? | 0) Filip IV / 1) Frans I / 2) Karl V / 3) Ludvig IX
+kunf-0046 [Fågelkungen] Med vilket tillnamn är den tyske 900-talskungen Henrik I känd? | 0) Falkögat / 1) Vargen / 2) Fågelfängaren / 3) Björnjägaren
+kunf-0047 [Björnen i Brandenburg] Vilket djur gav markgreven Albrekt I av Brandenburg hans tillnamn? | 0) Vargen / 1) Lejonet / 2) Björnen / 3) Örnen
+kunf-0048 [Orädd hertig] Över vilket område var Johan den orädde hertig på 1400-talet? | 0) Bayern / 1) Savojen / 2) Normandie / 3) Burgund
+kunf-0049 [Djärv till slutet] I vilket slag stupade Burgunds siste stridbare hertig, Karl den djärve, 1477? | 0) Poitiers / 1) Azincourt / 2) Nancy / 3) Crécy
+kunf-0050 [Tappre Boleslav] Vilket lands förste kung var Boleslav den tappre, på 1000-talet? | 0) Kroatiens / 1) Rumäniens / 2) Bulgariens / 3) Polens
+kunf-0051 [Liten men kung] Vad syftar den polske kungen Vladislav I:s tillnamn Łokietek på? | 0) Hans svaga hörsel / 1) Hans korta växt / 2) Hans röda skägg / 3) Hans stora rikedom
+kunf-0052 [Avfällingen] Varför kallade de kristna den romerske kejsaren Julianus för avfällingen? | 0) Han lämnade kristendomen / 1) Han bytte sida i ett inbördeskrig / 2) Han flydde från ett slag / 3) Han avgick frivilligt
+kunf-0053 [Stark i nyporna] Vad sägs August den starke ha kunnat räta ut med bara händerna? | 0) Kanonkulor / 1) Svärd / 2) Mynt / 3) Hästskor
+kunf-0054 [Drakens son] Vad betyder tillnamnet Dracul, som Vlad III Draculas far bar? | 0) Vampyren / 1) Greven / 2) Vargen / 3) Draken
+kunf-0055 [Rangordning] Vilken titel ligger i rang mellan hertig och greve? | 0) Vicomte / 1) Friherre / 2) Markis / 3) Furste
+kunf-0056 [Härföraren] Vad betydde det gamla ord som titeln hertig kommer av? | 0) Skattmästare / 1) Rådgivare / 2) Jordägare / 3) Härförare
+kunf-0057 [Vid kejsarens sida] Vad betydde det latinska ordet comes, som blev greve på andra språk? | 0) Domare / 1) Riddare / 2) Kompanjon / 3) Granne
+kunf-0058 [Brödets väktare] Vilket livsmedel gömmer sig i ursprunget till det engelska ordet lord? | 0) Salt / 1) Kött / 2) Bröd / 3) Mjölk
+kunf-0059 [Vikingarnas släkting] Vilken brittisk adelstitel har samma ursprung som det nordiska ordet jarl? | 0) Viscount / 1) Lord / 2) Baronet / 3) Earl
+kunf-0060 [Bara för Habsburg] Vilken kunglig ätt använde titeln ärkehertig för sina prinsar? | 0) Habsburg / 1) Bourbon / 2) Romanov / 3) Hohenzollern
+kunf-0061 [Större än hertig] Vilken italiensk ätts överhuvud blev 1569 den förste som fick titeln storhertig? | 0) Medici / 1) Este / 2) Gonzaga / 3) Sforza
+kunf-0062 [Prinsens ursprung] Vad betydde det latinska ordet princeps, som gett oss ordet prins? | 0) Den förnämste / 1) Den unge / 2) Den ärvande / 3) Den vackre
+kunf-0063 [Svansarnas språk] Vad visade i Osmanska riket vilken rang en pascha hade? | 0) Antalet hästsvansar på hans baner / 1) Antalet fjädrar i hans turban / 2) Längden på hans skägg / 3) Färgen på hans tofflor
+kunf-0064 [Rikets rikaste?] Vilken indisk furstestat styrdes av en härskare med titeln nizam? | 0) Jaipur / 1) Udaipur / 2) Hyderabad / 3) Mysore
+kunf-0065 [Nabobar] Från vilken indisk furstetitel kommer ordet nabob, om en mycket rik person? | 0) Emir / 1) Sultan / 2) Radja / 3) Nawab
+kunf-0066 [Gammalt namn på kejsaren] Vilken titel, som egentligen betyder höga porten, har västerlänningar kallat Japans kejsare? | 0) Daimyo / 1) Shogun / 2) Samuraj / 3) Mikado
+kunf-0067 [Gift till vänster] Vad kallas ett kungligt äktenskap där den lägre rankade makens titel och arv begränsas? | 0) Dynastiskt äktenskap / 1) Morganatiskt äktenskap / 2) Konkubinat / 3) Konvenansparti
+kunf-0068 [Makten bakom tronen] Vad kallades de rikshovmästare som i praktiken styrde åt de frankiska merovingerkungarna? | 0) Pontifex / 1) Maior domus / 2) Praefectus urbi / 3) Camerarius
+kunf-0069 [Regency-tiden] Vilken blivande brittisk kung var prinsregent när hans far Georg III var sinnessjuk? | 0) Georg IV / 1) Vilhelm IV / 2) Edvard VII / 3) Georg V
+kunf-0070 [Majestät eller höghet?] Hur tilltalas en prins eller prinsessa i ett kungahus? | 0) Ers nåd / 1) Ers kungliga höghet / 2) Ers excellens / 3) Ers majestät
+kunf-0071 [Fritt översatt] Vad betydde det tyska ord som titeln friherre kommer av? | 0) Främste herre / 1) Fredens herre / 2) Fri herre / 3) Fjärran herre
+kunf-0072 [Tronanspråk] Vad kallas en person som gör anspråk på en tron som någon annan sitter på eller som avskaffats? | 0) Regent / 1) Diktator / 2) Pretendent / 3) Usurpator
+kunf-0073 [Kupphärskaren] Vad kallas en härskare som har tagit makten med våld och utan laglig rätt? | 0) Protektor / 1) Usurpator / 2) Pretendent / 3) Prinsgemål
+kunf-0074 [Palatsets översättare] Vilket arbete utförde en dragoman i Osmanska riket? | 0) Tolk / 1) Livvakt / 2) Läkare / 3) Kock
+kunf-0075 [Kosackernas ledare] Vad var en hetman i det polsk-litauiska riket? | 0) En hovpoet / 1) En domare / 2) En överbefälhavare / 3) En skatteindrivare
+kunf-0076 [Lägst i ärvd rang] Vilken ärftlig brittisk titel ger inte plats bland pärerna trots att den liknar baron? | 0) Earl / 1) Viscount / 2) Baronet / 3) Markis
+kunf-0077 [Kronan på vift] I vilket land förvarades Ungerns kungakrona från 1951 till 1978? | 0) Schweiz / 1) USA / 2) Storbritannien / 3) Sovjetunionen
+kunf-0078 [Spiken i kronan] Vad ska järnet i den langobardiska Järnkronan enligt legenden komma från? | 0) Hannibals sköld / 1) En meteorit / 2) En spik från Kristi kors / 3) Excaliburs klinga
+kunf-0079 [Julaftonens kupp] Vilka stal Sconestenen från Westminster Abbey julen 1950? | 0) Skotska studenter / 1) Irländska munkar / 2) Walesiska gruvarbetare / 3) Ett känt juvelligagäng
+kunf-0080 [Stenen i stolen] Vilken kung har gett namn åt den stol där brittiska monarker kröns? | 0) Vilhelm Erövraren / 1) Rikard Lejonhjärta / 2) Alfred den store / 3) Edvard Bekännaren
+kunf-0081 [Gruvägarens namne] Efter vem fick den enorma Cullinandiamanten sitt namn? | 0) Slipmästaren i Amsterdam / 1) Gruvans ägare / 2) Mannen som hittade den / 3) Sydafrikas premiärminister
+kunf-0082 [Kungarnas blomma] Vilken blomma tros ha stått modell för den franska liljan, fleur-de-lis? | 0) Tulpan / 1) Liljekonvalj / 2) Svärdslilja / 3) Vit näckros
+kunf-0083 [Lyxig present] Till vilken älskarinna gav kung Henrik II av Frankrike slottet Chenonceau? | 0) Agnès Sorel / 1) Diane de Poitiers / 2) Madame du Barry / 3) Gabrielle d'Estrées
+kunf-0084 [Blänkande väggar] Varifrån importerades de 357 speglarna till Spegelsalen i Versailles? | 0) Prag / 1) Venedig / 2) London / 3) Delft
+kunf-0085 [Slott i lågor] Vilket kungligt slott drabbades av en stor brand den 20 november 1992? | 0) Balmoral Castle / 1) Holyrood / 2) Buckingham Palace / 3) Windsor Castle
+kunf-0086 [Kungens racketsport] Vilken sport utövade Henrik VIII i en egen anläggning på Hampton Court? | 0) Real tennis / 1) Fäktning / 2) Squash / 3) Badminton
+kunf-0087 [Vid havet] I vilken engelsk badort står det orientaliskt inspirerade palatset Royal Pavilion? | 0) Bournemouth / 1) Torquay / 2) Blackpool / 3) Brighton
+kunf-0088 [Victorias sommar] På vilken ö lät drottning Viktoria och prins Albert bygga Osborne House? | 0) Jersey / 1) Skye / 2) Isle of Wight / 3) Isle of Man
+kunf-0089 [Slottet på klippan] Vad heter den gamla borg som reser sig på Castle Rock mitt i Skottlands huvudstad? | 0) Urquhart Castle / 1) Glamis Castle / 2) Edinburgh Castle / 3) Stirling Castle
+kunf-0090 [Prins i Wales] I vilken walesisk borg blev Charles högtidligt insatt som prins av Wales 1969? | 0) Harlech Castle / 1) Cardiff Castle / 2) Conwy Castle / 3) Caernarfon Castle
+kunf-0091 [Utan sorger] Vad betyder slottsnamnet Sanssouci? | 0) Utan bekymmer / 1) Min glädje / 2) Utan slut / 3) Hundra solar
+kunf-0092 [Sagoslottets väggar] Vems operor inspirerade väggmålningarna i Neuschwanstein? | 0) Giuseppe Verdis / 1) Carl Maria von Webers / 2) Richard Wagners / 3) Wolfgang Amadeus Mozarts
+kunf-0093 [Kopian på ön] Vilket slott var förebild för Ludvig II:s Herrenchiemsee på en ö i en bayersk sjö? | 0) Schönbrunn / 1) Fontainebleau / 2) Versailles / 3) Windsor
+kunf-0094 [Luthers gömställe] Vad gjorde Martin Luther medan han höll sig gömd på borgen Wartburg 1521? | 0) Skrev sina 95 teser / 1) Gifte sig med en nunna / 2) Komponerade psalmer på latin / 3) Översatte Nya testamentet
+kunf-0095 [Störst i Guinness] I vilken stad ligger borgen som Guinness rekordbok kallar det största historiska slottet? | 0) Prag / 1) Kraków / 2) Budapest / 3) Salzburg
+kunf-0096 [Polska kungars kulle] I vilken stad ligger Wawel, där många polska kungar är begravda? | 0) Warszawa / 1) Kraków / 2) Gdańsk / 3) Poznań
+kunf-0097 [Kungens residens?] I vilket palats bosatte sig den spanska kungafamiljen när monarkin återinfördes 1975? | 0) Alcázaren i Sevilla / 1) Alhambra / 2) Zarzuelapalatset / 3) El Escorial
+kunf-0098 [Napolis svar på Versailles] I vilket italienskt slott, norr om Neapel, finns omkring 1 200 rum? | 0) Slottet i Caserta / 1) Castel Nuovo / 2) Dogepalatset / 3) Palazzo Pitti
+kunf-0099 [Bankir med palats] Vilken familj köpte 1539 Palazzo Pitti av en bankirfamilj i Florens? | 0) Borgia / 1) Este / 2) Sforza / 3) Medici
+kunf-0100 [Tre sorters husbönder] Vilket palats i Rom har varit bostad åt både påvar, kungar och presidenter? | 0) Palazzo Farnese / 1) Palazzo Venezia / 2) Kvirinalpalatset / 3) Villa Borghese
+kunf-0101 [Belgiska växter] Vad kan allmänheten besöka några veckor varje vår vid Laekens slott i Bryssel? | 0) De kungliga växthusen / 1) Hovstallet / 2) Kronjuvelerna / 3) Kungens vinkällare
+kunf-0102 [Försvunnet palats] Vad hände med det kungliga palatset Tuilerierna i Paris 1871? | 0) Det brändes ned / 1) Det gjordes om till sjukhus / 2) Det såldes till Italien / 3) Det blev museum
+kunf-0103 [Kanonport] Vad betyder namnet på Topkapıpalatset i Istanbul ordagrant? | 0) Sultanens trädgård / 1) Den gyllene kupolen / 2) Kanonportspalatset / 3) Månskenspalatset
+kunf-0104 [Vid Bosporen] Vilket palats i Istanbul med en berömd kristalltrappa var de sista sultanernas residens? | 0) Dolmabahçepalatset / 1) Golestanpalatset / 2) Alhambra / 3) Topkapıpalatset
+kunf-0105 [Osedda åskådare] Vad skulle de över 950 fönstren i Hawa Mahal i Jaipur göra möjligt för hovets kvinnor? | 0) Att skjuta på fiender / 1) Att mata palatsets duvor / 2) Att se ut utan att synas / 3) Att fly vid brand
+kunf-0106 [Rum för nästan alla] Hur många rum påstås Förbjudna staden i Peking ha enligt en gammal uppgift? | 0) 9 999 ½ / 1) 1 001 / 2) 88 888 / 3) 4 444
+kunf-0107 [Kejserlig gåva] Vilken preussisk kung gav Bärnstensrummet till Peter den store? | 0) Fredrik I / 1) Fredrik den store / 2) Vilhelm I / 3) Fredrik Vilhelm I
+kunf-0108 [Tretton våningar] På vilken höjd över havet ligger ungefär Potalapalatset i Tibet? | 0) 5 500 meter / 1) 2 200 meter / 2) 1 200 meter / 3) 3 700 meter
+kunf-0109 [Vampyrturism] I vilket land ligger slottet Bran, som brukar marknadsföras som Draculas slott? | 0) Slovakien / 1) Bulgarien / 2) Ungern / 3) Rumänien
+kunf-0110 [Först på posten] Vad blev Agnès Sorel historisk som, vid Karl VII:s franska hov på 1400-talet? | 0) Första kvinnliga hovläkaren / 1) Första krönta drottningen / 2) Första kvinnliga riddaren / 3) Frankrikes första officiella mätress
+kunf-0111 [Från hov till kloster] Vad gjorde Solkungens mätress Louise de La Vallière när hon lämnade hovet 1674? | 0) Gick i kloster / 1) Gifte sig med en general / 2) Flydde till England / 3) Öppnade en teater
+kunf-0112 [Apelsinflickan] Vad sålde Nell Gwyn utanför en Londonteater innan hon blev Karl II:s älskarinna? | 0) Teaterbiljetter / 1) Blommor / 2) Tobak / 3) Apelsiner
+kunf-0113 [Skandaldansösen] Vilken bayersk kung hade dansösen Lola Montez som mätress på 1840-talet? | 0) Maximilian II / 1) Ludvig II / 2) Ludvig I / 3) Otto I
+kunf-0114 [Polsk kärlek] Vilken kejsare hade den polska adelsdamen Maria Walewska ett förhållande med? | 0) Frans II av Österrike / 1) Alexander I av Ryssland / 2) Vilhelm I / 3) Napoleon I
+kunf-0115 [Porslinsvän] Vilken mätress hjälpte porslinsindustrin i Sèvres att blomstra på 1700-talet? | 0) Madame de Pompadour / 1) Madame de Maintenon / 2) Madame de Montespan / 3) Diane de Poitiers
+kunf-0116 [Halsbandsaffären] För vem beställdes från början halsbandet i skandalen som drabbade Marie-Antoinette? | 0) Madame de Pompadour / 1) Katarina den stora / 2) Joséphine de Beauharnais / 3) Madame du Barry
+kunf-0117 [Förgiftat hov] Vad hette skandalen kring gifter och svartkonst som skadade Madame de Montespan? | 0) Dreyfusaffären / 1) Halsbandsaffären / 2) Krutkonspirationen / 3) Giftmordsaffären
+kunf-0118 [Ett vackert porträtt] Vilken konstnär skickade Henrik VIII för att måla av Anna av Kleve före frieriet? | 0) Albrecht Dürer / 1) Lucas Cranach den äldre / 2) Hans Holbein den yngre / 3) Tizian
+kunf-0119 [Drottningens spionchef] Vilken roll hade Francis Walsingham hos Elisabet I? | 0) Hovpoet / 1) Amiral / 2) Livläkare / 3) Underrättelsechef
+kunf-0120 [Drottningens gunstling] Vilken gunstling till Elisabet I väckte skandal när hans hustru dog i en trappa 1560? | 0) Robert Dudley / 1) Walter Raleigh / 2) William Cecil / 3) Francis Drake
+kunf-0121 [Lordkansler med idé] Vilket av dessa ämbeten hade författaren Thomas More under Henrik VIII? | 0) Ärkebiskop / 1) Amiral / 2) Lordkansler / 3) Borgmästare i Paris
+kunf-0122 [Alla regimers man] Vilket yrke var Talleyrand berömd för under och efter Napoleons tid? | 0) Diplomat / 1) General / 2) Kompositör / 3) Arkitekt
+kunf-0123 [Kongressens värd] Vilken österrikisk statsman var en centralfigur på Wienkongressen 1814–1815? | 0) Klemens von Metternich / 1) Otto von Bismarck / 2) Franz von Papen / 3) Engelbert Dollfuss
+kunf-0124 [Kungens kassör] Vilket ansvarsområde hade Colbert hos Ludvig XIV? | 0) Jakten / 1) Hovmusiken / 2) Utrikesresorna / 3) Finanserna
+kunf-0125 [Kosackernas falske tsar] Vem påstod sig upprorsledaren Pugatjov vara i 1770-talets Ryssland? | 0) Boris Godunov / 1) Peter den store / 2) Tsar Peter III / 3) Ivan den förskräcklige
+kunf-0126 [Från tron till köket] Vilket straff fick pojken Lambert Simnel, som utgett sig för att ha rätt till Englands tron? | 0) Förvisning till Irland / 1) Livstids fängelse / 2) Tjänst som soldat i Skottland / 3) Arbete i kungens kök
+kunf-0127 [Falsk prins] Vem låtsades bedragaren Perkin Warbeck vara på 1490-talet? | 0) En son till Jeanne d'Arc / 1) Den döde Rikard III / 2) Skottlands kung / 3) En av prinsarna i Towern
+kunf-0128 [Urmakaren som blev prins] Vilken försvunnen tronföljare påstod sig den tyske urmakaren Naundorff vara? | 0) Ludvig XVII av Frankrike / 1) Karl II av Spanien / 2) Ivan VI av Ryssland / 3) Napoleon II
+kunf-0129 [Kejsare av Amerika] I vilken stad utropade sig Joshua Norton till USA:s kejsare 1859? | 0) Boston / 1) San Francisco / 2) New Orleans / 3) Chicago
+kunf-0130 [Den unge pretendenten] Vad kallades Karl Edvard Stuart, som försökte ta tillbaka Storbritanniens tron 1745? | 0) Bonnie Prince Charlie / 1) Prince Hal / 2) Farmer George / 3) Good Old Rowley
+kunf-0131 [Örnungen] Vad kallades Napoleon I:s ende son inom äktenskapet? | 0) Örnungen / 1) Lille korpralen / 2) Solprinsen / 3) Lejonungen
+kunf-0132 [Kung i vaggan] Hur länge levde den franske kungen Johan I, född i november 1316? | 0) Fyra år / 1) Fyra månader / 2) Fyra dagar / 3) Fyra veckor
+kunf-0133 [Spädbarn på tronen] Hur gammal var Ivan VI när han blev Rysslands tsar 1740? | 0) Två år / 1) Två månader / 2) Tolv år / 3) Fem år
+kunf-0134 [Till högstbjudande] Hur blev Didius Julianus romersk kejsare år 193? | 0) Han köpte titeln av livvakterna / 1) Han lottades fram i senaten / 2) Han vann ett vagnlopp / 3) Han gifte sig med en änka
+kunf-0135 [Solens präst] Vilken roll hade den blivande kejsar Elagabalus redan som barn i Syrien? | 0) Gladiator på arenan / 1) Överstepräst för en solgud / 2) Slav i ett palats / 3) Guide för karavaner
+kunf-0136 [En sommar som kung] På vilken ö blev den tyske äventyraren Theodor von Neuhoff kung 1736? | 0) Korsika / 1) Sicilien / 2) Kreta / 3) Malta
+kunf-0137 [Den vite rajan] På vilken ö grundade britten James Brooke sitt eget kungarike, Sarawak? | 0) Madagaskar / 1) Java / 2) Sri Lanka / 3) Borneo
+kunf-0138 [Kung och premiärminister] Vilket lands kung som barn återkom 2001 som vald premiärminister? | 0) Greklands / 1) Rumäniens / 2) Albaniens / 3) Bulgariens
+kunf-0139 [Rökande majestät] Hur många cigaretter om dagen ska Albaniens kung Zog ha rökt under en period? | 0) 150 / 1) 60 / 2) 40 / 3) 300
+kunf-0140 [Kejsare i Haiti] Vad gjorde Haitis president Faustin Soulouque 1849? | 0) Utropade sig till kejsare / 1) Bytte landets namn till Kuba / 2) Avgick för att bli munk / 3) Sålde landet till Spanien
+kunf-0141 [Kejsare i Mexiko] Vilken titel tog den mexikanske generalen Agustín de Iturbide 1822? | 0) Kejsare / 1) Vicekung / 2) Kung / 3) Storhertig
+kunf-0142 [Kärlekens skönhet] Vilket lands kejsare var fångad av konkubinen Yang Guifei, en av de fyra skönheterna? | 0) Vietnams / 1) Kinas / 2) Japans / 3) Koreas
+kunf-0143 [Palatsets utvalda] Hur många barn fick stormogulen Shah Jahan och Mumtaz Mahal tillsammans? | 0) Tre / 1) Sex / 2) Fjorton / 3) Nio
+kunf-0144 [Slav blev regent] Vilken titel hade Kösem i Osmanska riket när hon styrde åt sin son och sonson? | 0) Paschahustru / 1) Förmyndarregent / 2) Storvesir / 3) Kalif
+kunf-0145 [Upproret på hippodromen] Vem övertalade kejsar Justinianus att inte fly under Nikaupproret 532? | 0) Hustrun Theodora / 1) Fältherren Narses / 2) Hans mor Vigilantia / 3) Påven Vigilius
+kunf-0146 [Doger på livstid] Hur länge satt en doge i Venedig från början på sin post? | 0) Tio år / 1) Fyra år / 2) Hela livet / 3) Ett år
+kunf-0147 [Adjö till dogen] Vems trupper gjorde slut på republiken Venedig och dess doger 1797? | 0) Karl XII:s / 1) Suleymans / 2) Fredrik den stores / 3) Napoleons
+kunf-0148 [Inte bara Venedig] Vilken annan italiensk stadsstat styrdes också av doger, med start 1339? | 0) Siena / 1) Florens / 2) Milano / 3) Genua
+kunf-0149 [Dogen som ville för mycket] Vad hände med dogen Marino Faliero 1355, när han försökte gripa mer makt? | 0) Han kröntes till kung / 1) Han valdes till påve / 2) Han förvisades till Kreta / 3) Han avrättades
+kunf-0150 [Lång tsar] Hur lång var Peter den store ungefär? | 0) Drygt 2,30 meter / 1) Drygt två meter / 2) 165 centimeter / 3) 178 centimeter
+kunf-0151 [Tsar som byggde] Vilken tsar lät bygga Vasilijkatedralen i Moskva? | 0) Boris Godunov / 1) Peter I / 2) Ivan IV / 3) Alexander I
+kunf-0152 [Överraskning i ägget] Vad gömde sig inuti den gyllene gulan i Fabergés första påskägg, från 1885? | 0) En förgylld höna / 1) Ett miniatyrtåg / 2) En liten ängel / 3) En kaninfamilj
+kunf-0153 [Kanon för syns skull] Hur har den 39 ton tunga Tsarkanonen i Kreml använts i strid? | 0) Mot Napoleon 1812 / 1) Mot svenskarna 1709 / 2) Aldrig / 3) Mot mongolerna 1380
+kunf-0154 [Operans tsar] Vilken rysk kompositör skrev en opera om tsaren Boris Godunov? | 0) Pjotr Tjajkovskij / 1) Sergej Prokofjev / 2) Modest Musorgskij / 3) Igor Stravinskij
+kunf-0155 [Ivans domstol] Mot vilka riktades Ivan den förskräckliges specialdomstol opritjninan? | 0) Köpmännen / 1) Bojarerna / 2) Munkarna / 3) Bönderna
+kunf-0156 [Hovets smeknamn på makten] Vad menade europeiska diplomater när de talade om Höga porten? | 0) Den ryska flottan / 1) Kejsarpalatset i Peking / 2) Den osmanska regeringen / 3) Påvens hov i Rom
+kunf-0157 [Sultanens autograf] Vad var en tugra i Osmanska riket? | 0) Sultanens namnchiffer / 1) En skatt på salt / 2) En ceremoniell dolk / 3) En huvudbonad
+kunf-0158 [Sultan för Karl XII] Vilken sultan gav Karl XII asyl efter nederlaget vid Poltava? | 0) Mehmet II / 1) Süleyman I / 2) Abdülhamid II / 3) Ahmed III
+kunf-0159 [Sultan mot elitsoldater] Vilken kår upplöste sultan Mahmud II efter ett uppror 1826? | 0) Beduinerna / 1) Kosackerna / 2) Janitsjarerna / 3) Mamlukerna
+kunf-0160 [Sista sultanen] Vad hände med Osmanska rikets siste sultan, Mehmet VI, efter avsättningen 1922? | 0) Han dog i exil i Italien / 1) Han flydde till Japan / 2) Han blev professor i Kairo / 3) Han blev president i Turkiet
+kunf-0161 [Fången i fortet] Var tillbringade Taj Mahals byggherre Shah Jahan sina sista år? | 0) Som bonde i Punjab / 1) Som fånge i Agra / 2) Som munk i Tibet / 3) Som sändebud i London
+kunf-0162 [Tsarens hustru] Vad kallas en tsars hustru? | 0) Tsaritsa / 1) Tsarevitj / 2) Babusjka / 3) Tsarevna
+kunf-0163 [Tsarens dotter] Vad kallas en tsars dotter? | 0) Tsaritsa / 1) Tsarevna / 2) Infanta / 3) Sultana
+kunf-0164 [Emirens land] Vad kallas ett land eller område som styrs av en emir? | 0) Sultanat / 1) Kalifat / 2) Protektorat / 3) Emirat
+kunf-0165 [Drottning på egen hand] Vad kallas mannen till en regerande drottning? | 0) Änkekung / 1) Kungamake / 2) Prinsgemål / 3) Vicekung
+kunf-0166 [Blått i ådrorna] Från vilket språk tros uttrycket blått blod, om adel, komma? | 0) Latin / 1) Ryska / 2) Tyska / 3) Spanska
+kunf-0167 [Tappat på balen] Vilket plagg ska en kvinna enligt legenden ha tappat när en brittisk riddarorden fick sitt namn? | 0) En hatt / 1) En handske / 2) Ett strumpeband / 3) En sko
+kunf-0168 [Snabel på bröstet] Vilket djur har gett namn åt Danmarks förnämsta kungliga orden? | 0) Lejonet / 1) Elefanten / 2) Svanen / 3) Björnen
+kunf-0169 [Gyllene orden] Vilken hertig instiftade Gyllene skinnets orden 1429? | 0) Filip den gode av Burgund / 1) Cosimo den store av Florens / 2) Vilhelm Erövraren av Normandie / 3) Karl den djärve av Burgund
+kunf-0170 [Två födelsedagar] Vad firar britterna med paraden Trooping the Colour? | 0) Parlamentets öppnande / 1) Kronprinsens dop / 2) Monarkens officiella födelsedag / 3) Segern vid Waterloo
+kunf-0171 [Evig sorg] Vilken färg klädde sig drottning Viktoria i resten av livet efter prins Alberts död 1861? | 0) Vitt / 1) Lila / 2) Svart / 3) Grått
+kunf-0172 [Kunglig släkt] Hur var drottning Viktoria och hennes man Albert släkt med varandra? | 0) De var kusiner / 1) De var tremänningar / 2) De var fosterbarn i samma familj / 3) De var inte släkt alls
+kunf-0173 [Låt dem äta kakor] Vilken drottning har felaktigt fått äran för uttalandet ”Låt dem äta kakor”? | 0) Katarina av Medici / 1) Kristina / 2) Marie-Antoinette / 3) Katarina den stora
+kunf-0174 [Staten, det är jag] Vilken kung sägs ha yttrat ”Staten, det är jag”, även om historiker tvivlar? | 0) Karl XII / 1) Henrik VIII / 2) Fredrik den store / 3) Ludvig XIV
+kunf-0175 [Lilla stöveln] Vad betyder den romerske kejsaren Caligulas smeknamn? | 0) Lilla lejonet / 1) Lilla soldatstöveln / 2) Lilla guldkronan / 3) Lilla svärdet
+kunf-0176 [Klädd i sitt namn] Vad var en caracalla, som gav den romerske kejsaren hans smeknamn? | 0) En sköld / 1) En sandal / 2) En hjälm / 3) En lång kappa
+kunf-0177 [Pensionerad kejsare] Vad gjorde kejsar Diocletianus år 305, ovanligt för en romersk kejsare? | 0) Han blev kristen präst / 1) Han avskaffade slaveriet / 2) Han flyttade till Britannien / 3) Han abdikerade frivilligt
+kunf-0178 [Stad för en springare] Hur hedrade Alexander den store sin döda häst Bukefalos? | 0) Han gjorde den till gud / 1) Han fastade i ett år / 2) Han döpte en stad efter den / 3) Han lät bygga en pyramid
+kunf-0179 [Glad monark] Vilken engelsk kung kallades Merry Monarch, den glade monarken? | 0) Karl II / 1) Georg III / 2) Jakob II / 3) Henrik VIII
+kunf-0180 [Lön för kungligheter] Vad kallas pengarna som staten betalar för kungafamiljens underhåll och representation? | 0) Tionde / 1) Apanage / 2) Prebende / 3) Traktamente
+kunf-0181 [Guds utvalda] Vad menas med att en kung är kung av Guds nåde? | 0) Att makten kommer från Gud / 1) Att han också är präst / 2) Att han är omyndig / 3) Att han är krönt av folket
+kunf-0182 [Upplysta härskare] Vad utmärkte en så kallad upplyst despot på 1700-talet? | 0) Helt utan hov och adel / 1) Vald men maktlös / 2) Enväldig men reformvänlig / 3) Styrd av ett parlament
+kunf-0183 [Två på samma tron] Vad kallas det när två eller fler regenter delar på makten samtidigt? | 0) Samregentskap / 1) Maktbalans / 2) Personalunion / 3) Interregnum
+kunf-0184 [Tjänare i livré] Vad kallas en betjänt i uniformsliknande dräkt hos en furste? | 0) Adjutant / 1) Page / 2) Lakej / 3) Härold
+kunf-0185 [Kocken hos kungen] Vilken yrkeskår kan få hederstiteln hovtraktör av Sveriges monark? | 0) Hovmästare / 1) Krögare och kockar / 2) Vinhandlare / 3) Bagare och konditorer
+kunf-0186 [Hästar och bilar] Vad ansvarar ett kungligt hovstall för i modern tid, förutom hästarna? | 0) Bilarna / 1) Köket / 2) Vakten / 3) Trädgårdarna
+kunf-0187 [Musik på slottet] Vad var ett hovkapell från början? | 0) En orkester hos en furste / 1) En kör av munkar / 2) En skräddarverkstad / 3) En kyrka i ett slott
+kunf-0188 [Tronens ord] Från vilket språk kommer ordet tron, ursprungligen med betydelsen säte? | 0) Grekiska / 1) Ryska / 2) Keltiska / 3) Arabiska
+kunf-0189 [Tak över tronen] Från vilken stad har baldakinen, taket över en tron, fått sitt namn? | 0) Kairo / 1) Damaskus / 2) Bagdad / 3) Venedig
+kunf-0190 [Barnkungen i Frankrike] Hur gammal var Ludvig XIV när han blev kung av Frankrike 1643? | 0) Tjugoett år / 1) Sexton år / 2) Tolv år / 3) Fyra år
+kunf-0191 [Första av sitt slag] Från vilket land kom påven Franciskus, som valdes 2013? | 0) Argentina / 1) Brasilien / 2) Spanien / 3) Mexiko
+kunf-0192 [Kungens hobby] Vilket hantverk ägnade sig Ludvig XVI hellre åt än att regera? | 0) Glasblåsning / 1) Skomakeri / 2) Låssmide / 3) Urmakeri
+kunf-0193 [Förklädd kung] Vad var Ludvig XVI utklädd till när han greps under flykten till Varennes 1791? | 0) Munk / 1) Bonde / 2) Soldat / 3) Lakej
+kunf-0194 [Fruktig kung] Vilken frukt fick ge Frankrikes kung Ludvig Filip ett öknamn? | 0) Päron / 1) Citron / 2) Äpple / 3) Melon
+kunf-0195 [Tacksam grav] Vad brukar besökare lägga på Fredrik den stores grav i Potsdam? | 0) Äpplen / 1) Mynt / 2) Potatisar / 3) Flöjter
+kunf-0196 [Ingen sax, tack] Vad lovade Harald Hårfager att inte göra förrän han hade samlat hela Norge? | 0) Gifta sig / 1) Klippa håret / 2) Dricka mjöd / 3) Sova i säng
+kunf-0197 [Drottning i overall] Vad utbildade sig den blivande Elizabeth II till under andra världskriget? | 0) Journalist / 1) Fordonsmekaniker / 2) Radiotelegrafist / 3) Flygplanspilot
+kunf-0198 [Alltid dagsljus] I vilken härskares rike sades solen aldrig gå ned, på 1500-talet? | 0) Karl V:s / 1) Henrik VIII:s / 2) Frans I:s / 3) Ivan IV:s
+kunf-0199 [Dolt på bild] Vad försökte den tyske kejsaren Vilhelm II dölja på fotografier? | 0) Sin flint / 1) Sina glasögon / 2) Ett ärr i pannan / 3) En skadad vänsterarm
+kunf-0200 [Jazzkungen] Vilket instrument spelade Thailands kung Bhumibol, som hade en egen jazzorkester? | 0) Trumpet / 1) Trummor / 2) Kontrabas / 3) Saxofon
+kunf-0201 [Överraskningsvapen] Vilka djur hjälpte kung Pyrrhus att besegra romarna år 280 f.Kr.? | 0) Lejon / 1) Elefanter / 2) Krigshundar / 3) Kameler
+kunf-0202 [Rädd för gift] Vad var kung Mithridates VI av Pontos så rädd för att han blivit berömd för det? | 0) Att träffas av blixten / 1) Att bli förgiftad / 2) Att drunkna / 3) Att bli blind
+kunf-0203 [Guldmakare vid hovet] Vilket udda intresse gjorde kejsar Rudolf II:s hov i Prag berömt? | 0) Alkemi / 1) Boxning / 2) Bergsklättring / 3) Trolleri med kort
+kunf-0204 [Lärde sig sent] Vad lärde sig Karl den store först som vuxen? | 0) Att äta med gaffel / 1) Att simma / 2) Att rida / 3) Att läsa
+kunf-0205 [Prinsessans första jobb] Var arbetade Diana Spencer före bröllopet med prins Charles? | 0) På en modetidning / 1) På en förskola / 2) På ett sjukhus / 3) På ett bibliotek
+kunf-0206 [Filmande kung] Vad sysslade Kambodjas kung Norodom Sihanouk också med? | 0) Filmregi / 1) Racerbilar / 2) Fallskärmshoppning / 3) Arkeologi
+kunf-0207 [Egyptens sista kungar] Vad hette kungen som styrde Egypten fram till 1952? | 0) Idris / 1) Hussein / 2) Faruq / 3) Zog
+kunf-0208 [Familjesmeknamn] Vad kallades Edvard VII av sin familj och sina nära vänner? | 0) Bertie / 1) Jack / 2) Harry / 3) Teddy
+kunf-0209 [Svanslottets saga] Vilken tonsättare lät Bayerns kung Ludvig II hämta till München som en av sina första åtgärder? | 0) Johannes Brahms / 1) Franz Liszt / 2) Anton Bruckner / 3) Richard Wagner
+kunf-0210 [Rosens färg] Vilken blomma hade både ätten Lancaster och ätten York som märke? | 0) En tulpan / 1) En tistel / 2) En ros / 3) En lilja
+kunf-0211 [En kyrka för en krona] Vad menade Henrik IV med orden ”Paris är väl värt en mässa”? | 0) Att han skulle gifta sig i kyrkan / 1) Att han ångrade ett krig / 2) Att han bytte tro för tronen / 3) Att han ville bygga en ny katedral
+kunf-0212 [De långhåriga kungarna] Vad kännetecknade de frankiska merovingerkungarna enligt gamla krönikor? | 0) Långt hår / 1) Rakade huvuden / 2) Enögdhet / 3) Röda kläder
+kunf-0213 [Makten bakom kulisserna] Vad menas med en kungamakare? | 0) En som avgör vem som får makten / 1) En som tillverkar kronor / 2) En som syr kungliga kläder / 3) En som skriver kungens tal
+kunf-0214 [Fången utan ansikte] Vad bar den berömde fången Mannen med järnmasken egentligen för ansiktet? | 0) En sammetsmask / 1) En silverslöja / 2) Ett halmflätat nät / 3) En lädermask
+kunf-0215 [Mystiskt hittebarn] Vilket tyskt furstehus trodde man att hittebarnet Kaspar Hauser var arvinge till? | 0) Baden / 1) Bayern / 2) Hannover / 3) Sachsen
+kunf-0216 [Purpurfödd] Vad visade tillnamnet Porfyrogennetos, den purpurfödde, hos bysantinska kejsare? | 0) Att de hade rött hår / 1) Att de var tvillingar / 2) Att de handlade med färgämnen / 3) Att de var födda till tronarvingar
+kunf-0217 [Kung i tjugo minuter] Vad är ovanligt med den regeringstid som Ludvig XIX av Frankrike sägs ha haft 1830? | 0) Han delade tronen med sin syster / 1) Han var bara två år gammal / 2) Den pågick helt utomlands / 3) Den varade i tjugo minuter
+kunf-0218 [Från Napoleon till kung] Vem hade tidigare ägt sängen som Ludvig XVIII av Frankrike dog i? | 0) Voltaire / 1) Napoleon / 2) Ludvig XIV / 3) Marie-Antoinette
+kunf-0219 [Jorden runt] Vad var Hawaiis kung Kalākaua först i världen med bland statschefer? | 0) Att resa jorden runt / 1) Att bestiga en vulkan / 2) Att tala i radio / 3) Att flyga flygplan
+kunf-0220 [Nationalsångens kung] Vad skrev Hawaiis kung Kalākaua texten till? | 0) Boken om James Cook / 1) Delstatens nationalsång / 2) Hawaiis första kokbok / 3) Operan Aida
+kunf-0221 [Nästa i raden] Hur letar tibetanska munkar fram en ny dalai lama? | 0) De söker efter en reinkarnation / 1) De ordnar en brottningsmatch / 2) De röstar bland de äldsta / 3) De väljer den lärdaste munken
+kunf-0222 [Sju år var nog] Hur gammal var Edvard VI när han efterträdde sin far Henrik VIII? | 0) Tjugoett år / 1) Nio år / 2) Femton år / 3) Tre månader
+kunf-0223 [Prinsarnas ben] Var placerade Karl II resterna som ansågs vara prinsarna i Towern? | 0) I Windsor Castle / 1) I Bosworth / 2) I Westminster Abbey / 3) I Canterbury Cathedral
+kunf-0224 [Född till kung] När blev Alfons XIII kung av Spanien? | 0) Samma dag som han föddes / 1) När han fyllde sju / 2) På sin bröllopsdag / 3) Dagen efter ett folkval
+kunf-0225 [Vatten utan pump] Vad drivs de 176 fontänerna vid Peterhofs palats av? | 0) Trampande hästar / 1) Ångmaskiner / 2) Vattnets självtryck / 3) Väderkvarnar
+kunf-0226 [Från sommarslott till möte] Vem ägde sommarslottet där Jaltakonferensen senare hölls 1945? | 0) Josef Stalin / 1) Sultan Abdülhamid II / 2) Kung Carol II / 3) Tsar Nikolaj II
+kunf-0227 [Palats i Persien] Vad betyder namnet på Teherans kungapalats Golestan? | 0) Lejonborgen / 1) Solens hus / 2) Rosengården / 3) Guldporten
+kunf-0228 [Koreas hjärta] I vilken stad ligger det koreanska kungapalatset Gyeongbokgung? | 0) Seoul / 1) Pyongyang / 2) Incheon / 3) Busan
+kunf-0229 [Underjordisk väg] Vad band samman slottet i Amboise med huset där Leonardo da Vinci bodde? | 0) En hängbro / 1) En kanal / 2) En lång allé / 3) En underjordisk gång
+kunf-0230 [Granne med sagan] Vilket äldre slott, där Ludvig II växte upp, ligger mitt emot Neuschwanstein? | 0) Herrenchiemsee / 1) Nymphenburg / 2) Linderhof / 3) Hohenschwangau
+kunf-0231 [Dansk på grekisk tron] Hur gammal var danske prins Vilhelm när han valdes till Greklands kung Georg I 1863? | 0) 8 år / 1) 41 år / 2) 29 år / 3) 17 år
+kunf-0232 [Bluff med pjäs] I vilken film om Mozart är den österrikiske kejsaren Josef II en av rollfigurerna? | 0) Barry Lyndon / 1) Kungens tal / 2) Amadeus / 3) Farinelli
+kunf-0233 [Påvens första gång] Vilken orden tillhörde Franciskus, som den förste av alla påvar? | 0) Franciskanorden / 1) Jesuitorden / 2) Benediktinorden / 3) Dominikanorden
+kunf-0234 [Mest berest] Vilken påve besökte Sverige 1989, som en av sina 129 olika länder? | 0) Johannes Paulus II / 1) Paulus VI / 2) Johannes Paulus I / 3) Benedictus XVI
+kunf-0235 [Kungens tal] Vem valde den blivande kung Georg VI att lära av för att bli av med stamningen? | 0) En fransk läkare / 1) En italiensk operasångare / 2) En irländsk poet / 3) En australisk talterapeut
+kunf-0236 [Namnbyte vid tronen] Vad hette Georg VI i förnamn innan han blev kung 1936? | 0) Henrik / 1) Edvard / 2) Vilhelm / 3) Albert
+kunf-0237 [Äldst vid start] Vilken brittisk monark var äldst av alla när han eller hon tillträdde? | 0) Edvard VII / 1) Vilhelm IV / 2) Viktoria / 3) Charles III
+kunf-0238 [Påvens land] Vilket statsskick har Vatikanstaten? | 0) Republik / 1) Förbundsstat / 2) Parlamentarisk demokrati / 3) Absolut monarki
+kunf-0239 [Kärlek före rang] Vad förlorade Franz Ferdinands barn eftersom han 1900 gifte sig med grevinnan Sophie Chotek? | 0) Sina förnamn / 1) Rätten att ärva tronen / 2) Rätten att bo i Wien / 3) Österrikiskt medborgarskap
+kunf-0240 [Kejsarens tunga kropp] Vilket rekord fick Tongas kung Tāufaʻāhau Tupou IV 1976? | 0) Världens längste monark / 1) Världens tyngste monark / 2) Världens yngste kung / 3) Världens rikaste furste
+kunf-0241 [Skeppet med prinsen] Vad förlorade Englands kung Henrik I när Vita skeppet sjönk 1120? | 0) Hela sin skattkammare / 1) Halva sin här / 2) Sin ende son och arvinge / 3) Sin krona
+kunf-0242 [Kungens krigare] Vad kallades en nordisk härskares personliga skara av krigare? | 0) Leidang / 1) Gille / 2) Ting / 3) Hird
+kunf-0243 [Ung vid hovet] Vad kallades en yngre manlig tjänare vid ett kungligt hov? | 0) Page / 1) Narr / 2) Lakej / 3) Hetman
+kunf-0244 [Lager på hjässan] Vad bar de romerska kejsarna på huvudet som tecken på sin värdighet? | 0) En hjälm med horn / 1) En röd turban / 2) En krans av lagerblad / 3) En fjäderkrona
+kunf-0245 [Drottning på engelska] Vilket svenskt ord är släkt med engelskans queen? | 0) Kvick / 1) Kvinna / 2) Kvist / 3) Kunna
+kunf-0246 [Delstat med kunganamn] Vilken amerikansk delstat är uppkallad efter en brittisk kung Georg? | 0) Alabama / 1) Georgia / 2) Virginia / 3) Tennessee
+kunf-0247 [Skämtare på lön] Vad kallades en gycklare som var anställd för att roa en furste? | 0) Hovnarr / 1) Page / 2) Härold / 3) Trubadur
+kunf-0248 [Tack vare radion] I vilken sorts radioprogram gjorde den blivande Elizabeth II sitt första framträdande 1940? | 0) Ett barnprogram / 1) En sportsändning / 2) En frågesport / 3) En gudstjänst
+kunf-0249 [Kung bland gudar] I vilken antik byggnad i Rom är det enade Italiens förste kung begravd? | 0) Pantheon / 1) Colosseum / 2) Maxentiusbasilikan / 3) Saturnustemplet
+kunf-0250 [Ett sjukligt styre] Vilken sjukdom har i efterhand föreslagits bakom Georg III:s sinnessjukdom? | 0) Malaria / 1) Porfyri / 2) Diabetes / 3) Kolera

@@ -1,0 +1,116 @@
+{
+ "duplicates": [
+  {
+   "keep": "fore-0180",
+   "drop": "forf-0181",
+   "note": "Båda: bemanningsföretag (Manpower) hyr ut personal"
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "forf-0132",
+   "because_of": "forb-0101",
+   "note": "Nämner Erling Persson tillsammans med H&M"
+  },
+  {
+   "reword": "forf-0233",
+   "because_of": "forb-0161",
+   "note": "Nämner pantbanken"
+  },
+  {
+   "reword": "forf-0091",
+   "because_of": "ford-0175",
+   "note": "Nämner tandkrämen Stomatol"
+  },
+  {
+   "reword": "forf-0211",
+   "because_of": "sam-0082",
+   "note": "Nämner deflation med definition"
+  },
+  {
+   "reword": "forf-0160",
+   "because_of": "forf-0159",
+   "note": "Nämner Enron och skandalen"
+  },
+  {
+   "reword": "forf-0065",
+   "because_of": "forf-0064",
+   "note": "Skriver ut verkställande direktören"
+  },
+  {
+   "reword": "forf-0240",
+   "because_of": "forb-0040",
+   "note": "Nämner tjugolappen med Astrid Lindgren"
+  },
+  {
+   "reword": "forf-0248",
+   "because_of": "forf-0143",
+   "note": "Nämner Le Bon Marché i Paris"
+  },
+  {
+   "reword": "forf-0152",
+   "because_of": "forb-0273",
+   "note": "Nämner börsindexet OMXS30"
+  },
+  {
+   "reword": "forf-0173",
+   "because_of": "forb-0192",
+   "note": "Nämner logotyp"
+  },
+  {
+   "reword": "forf-0192",
+   "because_of": "sam-0033",
+   "note": "Nämner Ray Kroc och McDonalds"
+  },
+  {
+   "reword": "forf-0036",
+   "because_of": "forb-0225",
+   "note": "Nämner Bankomat"
+  },
+  {
+   "reword": "forf-0052",
+   "because_of": "forb-0168",
+   "note": "Nämner mäklaren vid aktieköp"
+  },
+  {
+   "reword": "forf-0030",
+   "because_of": "forf-0029",
+   "note": "Nämner grisen som sparsymbol"
+  },
+  {
+   "reword": "forf-0031",
+   "because_of": "forf-0029",
+   "note": "Nämner spargrisar"
+  },
+  {
+   "reword": "fore-0018",
+   "because_of": "fora-0075",
+   "note": "Nämner spanska koncernen bakom Zara"
+  },
+  {
+   "reword": "fore-0064",
+   "because_of": "fore-0065",
+   "note": "Nämner sminkmärket Maybelline"
+  },
+  {
+   "reword": "fore-0086",
+   "because_of": "fore-0085",
+   "note": "Nämner Singers symaskin"
+  },
+  {
+   "reword": "fore-0105",
+   "because_of": "fora-0237",
+   "note": "Kallar Miele vitvarumärke"
+  },
+  {
+   "reword": "fore-0129",
+   "because_of": "mat-0120",
+   "note": "Nämner Kellogg och frukostflingor"
+  },
+  {
+   "reword": "fore-0219",
+   "because_of": "ford-0055",
+   "note": "Nämner danska Pandora"
+  }
+ ]
+}

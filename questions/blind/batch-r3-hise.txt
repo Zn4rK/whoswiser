@@ -1,0 +1,250 @@
+hise-0001 [Hyresgäster i Rom] Vad var en insula i antikens Rom? | 0) En vattenledning / 1) Ett badhus / 2) Ett hyreshus / 3) En gladiatorskola
+hise-0002 [Hyresgäster i Rom] Varför var de översta våningarna billigast i det antika Roms hyreshus? | 0) De användes som duvslag och förråd / 1) De saknade både fönster och dörrar / 2) De var osäkra och krävde många trappor / 3) De fick bara hyras ut till soldater
+hise-0003 [Hemlighuset] Vad betyder det latinska ordet lavatrina, som har gett oss ordet latrin? | 0) Grop / 1) Stank / 2) Avlopp / 3) Badrum
+hise-0004 [Småpengar] Hur många oboler gick det på en drachme i antikens Grekland? | 0) Sex / 1) Tio / 2) Tolv / 3) Hundra
+hise-0005 [På väg till skolan] Vad var en pedagog i antikens Aten? | 0) En slav som följde barnen till skolan / 1) En präst som skrev läroböcker / 2) En domare i skoltävlingar / 3) En ämbetsman som betalade lärarna
+hise-0006 [Hemma hos grekerna] Vad var gynaikeion i ett antikt grekiskt hem? | 0) Familjens gravkammare / 1) Kvinnornas och barnens avdelning / 2) Slavarnas matsal / 3) Männens festsal
+hise-0007 [Byn i öknen] Vilka bodde i den fornegyptiska byn Deir el-Medineh? | 0) Köpmännen som sålde papyrus / 1) Soldaterna som vaktade Nildeltat / 2) Prästerna som mumifierade faraoner / 3) Hantverkarna som byggde kungagravarna
+hise-0008 [I sminkväskan] Vad ansågs det svarta ögonsminket kajal kunna skydda mot, utöver ögonsjukdom? | 0) Åska / 1) Onda ögat / 2) Ormbett / 3) Mardrömmar
+hise-0009 [Vid Nilens strand] Vad mätte man med en nilometer i det gamla Egypten? | 0) Strömmens hastighet / 1) Nilens vattenstånd / 2) Nilens längd / 3) Vattnets temperatur
+hise-0010 [Vid Nilens strand] Vad för bönderna i det gamla Egypten påverkades av hur högt Nilen stod? | 0) Deras semester / 1) Deras efternamn / 2) Deras rösträtt / 3) Deras skatt
+hise-0011 [Hantverkare förr] Vad betydde ordet skrå från början? | 0) Stängd dörr / 1) Vass kniv / 2) Berett skinn / 3) Hemlig ed
+hise-0012 [Hantverkare förr] Vilket år avskaffades skråväsendet i Sverige? | 0) 1720 / 1) 1809 / 2) 1846 / 3) 1905
+hise-0013 [Medeltidens klubbar] Vilken trygghet kunde ett medeltida gille ge sina medlemmar? | 0) Pension från sextio års ålder / 1) Befrielse från skatt / 2) Sjuk- och begravningskassa / 3) Fri skolgång för barnen
+hise-0014 [Lärling och mästare] Vad var förbjudet för svenska gesäller fram till 1720? | 0) Att gifta sig / 1) Att bära hatt / 2) Att äga egna skor / 3) Att lära sig läsa
+hise-0015 [Lärling och mästare] Varför gav sig nyutbildade gesäller förr ut på långa vandringar? | 0) För att driva in mästarens skulder / 1) För att lära sig nya arbetsmetoder / 2) För att slippa militärtjänst / 3) För att samla in pengar till kyrkan
+hise-0016 [Lärling och mästare] Hur kunde en vandrande gesäll ofta få en egen verkstad? | 0) Genom att lotta med andra gesäller / 1) Genom att be kungen om ett lån / 2) Genom att vinna en tävling i hantverk / 3) Genom att gifta sig med en mästares änka
+hise-0017 [Under kniven] Hur tilltalas engelska kirurger ofta, som ett minne från tiden då de var hantverkare? | 0) Master / 1) Professor / 2) Mister / 3) Doctor
+hise-0018 [Munkar på vandring] Vad levde medeltidens franciskaner och dominikaner av? | 0) Hyra från kungen / 1) Gåvor och allmosor / 2) Skatt från bönderna / 3) Handel med vin
+hise-0019 [Klosterliv light] Vad fick medeltidens beginer göra, till skillnad från vanliga nunnor? | 0) Döma i kyrkans domstolar / 1) Viga brudpar i kyrkan / 2) Lämna gemenskapen och gifta sig / 3) Bära vapen i strid
+hise-0020 [Medeltidens omsorg] Vad var ett helgeandshus i en medeltida stad? | 0) Ett härbärge för kungens budbärare / 1) En skola för blivande präster / 2) En domstol för kyrkans folk / 3) Ett vårdhem för fattiga, gamla och sjuka
+hise-0021 [I pestens tid] Vad använde pestläkare en lång stav till? | 0) Hålla de sjuka på avstånd / 1) Mäta patientens längd / 2) Slå ihjäl råttor / 3) Röra om i medicinkitteln
+hise-0022 [Skatt till kyrkan] Vem tog över två tredjedelar av kyrkans tionde i Sverige vid reformationen? | 0) Adeln / 1) Staten / 2) Städerna / 3) Bönderna själva
+hise-0023 [Skatt till kyrkan] Vilket nordiskt land införde först kyrkoskatten tionde i lag, år 1096? | 0) Island / 1) Sverige / 2) Danmark / 3) Norge
+hise-0024 [Livet på torpet] Hur betalade många svenska torpare för marken de brukade? | 0) Med en kalv varje jul / 1) Med krigstjänst för kungen / 2) Med guldmynt i förskott / 3) Med arbetsdagar åt markägaren
+hise-0025 [På åkern] Vad gjorde man med en tredjedel av åkern varje år i medeltidens tresäde? | 0) Gav skörden till kungen / 1) Satte den under vatten / 2) Planterade skog på den / 3) Lät den vila i träda
+hise-0026 [Där säden mals] Vad kallas en enkel vattenkvarn med litet, vågrätt hjul under kvarnhuset? | 0) Skvaltkvarn / 1) Holländare / 2) Hjulkvarn / 3) Stubbkvarn
+hise-0027 [Brott och straff] Vilken gata i Gamla stan har fått sitt namn efter skampålen på Stortorget? | 0) Prästgatan / 1) Köpmangatan / 2) Kindstugatan / 3) Kåkbrinken
+hise-0028 [Brott och straff] Vad var förbjudet för den som stod vid skampålen? | 0) Att tala med prästen / 1) Att äta och dricka / 2) Att dölja ansiktet / 3) Att stå barfota
+hise-0029 [Brott och straff] Vad innebar straffet gatlopp? | 0) Att springa mellan två rader män med spön / 1) Att bära en tung sten genom staden / 2) Att jagas ut ur staden av hundar / 3) Att sopa stadens gator i kedjor
+hise-0030 [Brott och straff] Vad fick ofta avgöra om någon var skyldig vid medeltidens så kallade gudsdomar? | 0) Ett brev från påven / 1) Ett farligt prov / 2) En omröstning i kyrkan / 3) En lottdragning
+hise-0031 [Stadens rättigheter] Vad hade svenska stapelstäder ensamrätt på? | 0) Att hålla slavar / 1) Att handla med utlandet / 2) Att ha en biskop / 3) Att bygga stadsmur
+hise-0032 [Yrken som försvann] Vad ingick ibland i nattväktarens arbete förr, utöver att hålla ordning? | 0) Att väcka stadens präst / 1) Att baka morgonens bröd / 2) Att meddela tid och väder / 3) Att dela ut posten
+hise-0033 [Vid skilsmässa] Vad måste en man göra vid skilsmässa enligt Hammurabis lagar? | 0) Lämna tillbaka hemgiften / 1) Flytta från staden / 2) Ge kungen sin åker / 3) Gifta sig med svägerskan
+hise-0034 [Hedern på spel] Vilka mätte upp avståndet inför en duell? | 0) Duellanterna / 1) Domarna / 2) Prästerna / 3) Sekundanterna
+hise-0035 [Hedern på spel] I vilket nuvarande land uppstod den moderna duellen på 1500-talet? | 0) Tyskland / 1) Frankrike / 2) Italien / 3) Spanien
+hise-0036 [Under gatorna i Rom] Vad är Cloaca Maxima i Rom? | 0) Ett kungligt badhus / 1) En avloppskanal / 2) En triumfbåge / 3) En gladiatorarena
+hise-0037 [Romersk komfort] Hur värmde romarna golven i sina badhus? | 0) Heta stenar lades ut varje timme / 1) Slavar gick runt med glödpannor / 2) Golven målades svarta mot solen / 3) Varm rök leddes under golvet
+hise-0038 [Antikens anteckningsblock] Hur raderade man det som skrivits på antikens vaxtavlor? | 0) Man målade över med krita / 1) Man skrapade bort träet / 2) Man gnuggade ut vaxet / 3) Man tvättade med mjölk
+hise-0039 [Larm i Rom] Vilka två uppgifter hade kåren vigiles i antikens Rom? | 0) Brandmän och poliser / 1) Läkare och barnmorskor / 2) Domare och bödlar / 3) Brevbärare och vägvakter
+hise-0040 [Hemma hos romarna] Vad gjorde man i rummet triclinium i ett romerskt hem? | 0) Badade / 1) Åt middag / 2) Offrade till gudarna / 3) Tog emot kunder
+hise-0041 [Romersk fest] Vad var ovanligt för slavarna under den romerska festen Saturnalia? | 0) De slapp allt arbete ett helt år / 1) De passades upp av sina herrar / 2) De fick byta namn / 3) De fick välja kejsare
+hise-0042 [Bevingade ord] Vilken romersk diktare myntade uttrycket bröd och skådespel? | 0) Juvenalis / 1) Vergilius / 2) Horatius / 3) Ovidius
+hise-0043 [Romarnas garderob] Varför slutade romarna att bära toga i krig? | 0) Den var opraktisk under rustning / 1) Den syntes för bra på natten / 2) Den var för dyr att tvätta / 3) Den var förbjuden för officerare
+hise-0044 [Vatten till Rom] Hur gick större delen av akvedukternas sträckning till det antika Rom? | 0) I öppna kanaler på hustak / 1) På höga valv av sten / 2) I ledningar på flodens botten / 3) I täckta diken i marken
+hise-0045 [Pappas makt] När blev en romersk son fri från sin fars makt enligt de tolv tavlornas lag? | 0) När han hade gift sig / 1) När han hade fyllt arton år / 2) När fadern hade sålt honom tre gånger / 3) När han hade tjänat som soldat
+hise-0046 [Roms hamn] Vilken stad var det antika Roms hamn vid Tibern? | 0) Ravenna / 1) Brindisi / 2) Pompeji / 3) Ostia
+hise-0047 [Mat som håller] Varför var torkad fisk vanligare än saltad i Norden på medeltiden? | 0) Saltet var förbjudet / 1) Salt var dyrt / 2) Kyrkan ogillade salt mat / 3) Torkad fisk gav styrka i strid
+hise-0048 [Nödår] Vad kokade många gröt på i Tornedalen under svältåret 1867? | 0) Ekollon / 1) Kottar / 2) Lavar / 3) Tång
+hise-0049 [Nödår] Vad stoppade båtarna med mat till Norrland under den iskalla våren 1867? | 0) Ryssland hade stängt havet / 1) Pirater härjade i Bottenhavet / 2) Isen låg kvar / 3) Hamnarna var i strejk
+hise-0050 [Nödår] Vilket träds bark var mest eftertraktad till barkbröd? | 0) Björkens / 1) Almens / 2) Tallens / 3) Aspens
+hise-0051 [På smörgåsen] Vilken händelse gav margarinet dess stora genombrott? | 0) Paris belägring 1870–1871 / 1) Eiffeltornets invigning 1889 / 2) Slaget vid Waterloo 1815 / 3) Krimkriget 1853–1856
+hise-0052 [Folkrörelser] I vilket land har den moderna nykterhetsrörelsen sina rötter? | 0) Tyskland / 1) Sverige / 2) Finland / 3) USA
+hise-0053 [Motbokens tid] Var kunde svenskar köpa starköl under motbokens tid? | 0) På torget om lördagar / 1) På posten, mot legitimation / 2) På järnvägsstationer / 3) På apoteket, mot recept
+hise-0054 [Motbokens tid] Vad avgjorde hur mycket sprit en svensk fick köpa på sin motbok? | 0) Antalet barn i hemmet / 1) Personens sociala status / 2) Personens kroppsvikt / 3) Lottning en gång per år
+hise-0055 [Kuponger och köer] Vilken vara ransonerades först i Sverige under andra världskriget? | 0) Skor / 1) Smör / 2) Kaffe / 3) Ägg
+hise-0056 [På godset] Vad kallades veckan i slutet av oktober då statare kunde byta arbetsgivare? | 0) Slankveckan / 1) Dimveckan / 2) Stugveckan / 3) Slaktveckan
+hise-0057 [På godset] Vilket år försvann statarsystemet i Sverige? | 0) 1914 / 1) 1926 / 2) 1945 / 3) 1968
+hise-0058 [På godset] Vad bekostade adliga arbetsgivare ofta åt sina pigor? | 0) Skolgången / 1) Begravningen / 2) Bröllopet / 3) Utlandsresor
+hise-0059 [På godset] Vad kunde hända en svensk piga eller dräng som lämnade sin tjänst i förtid på 1800-talet? | 0) Polisen hämtade tillbaka dem / 1) De förlorade sitt efternamn / 2) De tvingades gå i kloster / 3) De utvisades till Finland
+hise-0060 [Uppror mot maskiner] Vem var Ned Ludd, som gav ludditerna deras namn? | 0) En domare i York / 1) En troligen påhittad person / 2) En skotsk vävstolsbyggare / 3) En fabriksägare i Manchester
+hise-0061 [Tråd på löpande band] Hur många trådar kunde den första spinning jenny spinna samtidigt? | 0) Två / 1) Åtta / 2) Fyrtio / 3) Hundra
+hise-0062 [Arbetstid] Vilket år beslutade riksdagen att införa åtta timmars arbetsdag i Sverige? | 0) 1890 / 1) 1919 / 2) 1938 / 3) 1971
+hise-0063 [Folket kräver] Vad var den brittiska chartiströrelsens viktigaste krav på 1830-talet? | 0) Allmän rösträtt / 1) Gratis järnvägsresor / 2) Förbud mot alkohol / 3) En ny kung
+hise-0064 [Folkrörelser] Vilken rörelse räknar den engelska staden Rochdale som sin födelseplats? | 0) Röda Korset / 1) Scouterna / 2) Frälsningsarmén / 3) Kooperationen
+hise-0065 [Yrken som försvann] Varifrån hämtade sotarmästare förr ofta sina lärlingar? | 0) Universitet / 1) Barnhem / 2) Kloster / 3) Fängelser
+hise-0066 [Yrken som försvann] Vad gjorde lykttändaren med sin långa käpp när gaslyktorna kom? | 0) Putsade lyktans glas / 1) Mätte upp lyktornas höjd / 2) Skrämde bort hundar / 3) Öppnade och stängde gasen
+hise-0067 [Mörka gator] Vad kallades de svaga oljelyktorna på Stockholms gator på 1700-talet? | 0) Kattklor / 1) Månskivor / 2) Vargögon / 3) Eldflugor
+hise-0068 [Fattig i England] Vilken princip styrde de engelska arbetshusen från 1834? | 0) Alla fick en egen trädgård / 1) Livet där skulle vara sämre än en arbetares / 2) Arbetet skulle ge full lön / 3) Bara barn fick bo där
+hise-0069 [Socknens fattiga] Vad visade förr att en fattig svensk hade rätt till mat och husrum på gårdarna? | 0) En träklubba / 1) Ett silvermynt / 2) En kyrknyckel / 3) En röd mössa
+hise-0070 [Socknens fattiga] Vem vann budet när socknen höll fattigauktion? | 0) Den som krävde minst betalt / 1) Den som betalade mest / 2) Den som hade flest barn / 3) Den som ägde störst gård
+hise-0071 [Fröken och magistern] Vad fick en svensk folkskollärare 1842 som lön, utöver pengar och bostad? | 0) Kaffe och tobak / 1) Ved och kläder / 2) Spannmål och kofoder / 3) Fisk och salt
+hise-0072 [Prästen frågar] Varför förbjöds 1743 kalasen i samband med de svenska husförhören? | 0) De hölls på fel veckodag / 1) De kostade kyrkan för mycket / 2) De ledde till många bränder / 3) De tog uppmärksamheten från förhöret
+hise-0073 [Skola förr] Vilka skötte mycket av undervisningen i 1800-talets lancasterskolor? | 0) De duktigaste eleverna / 1) Elevernas mödrar / 2) Stadens präster / 3) Pensionerade soldater
+hise-0074 [Medeltida schema] Vilket av dessa ämnen hörde till medeltidens sju fria konster? | 0) Kemi / 1) Medicin / 2) Historia / 3) Musik
+hise-0075 [Medeltida schema] Varför kallades ämnena i antiken de fria konsterna? | 0) De var gratis att studera / 1) De passade en fri man / 2) De hölls utomhus / 3) De saknade läroböcker
+hise-0076 [Medeltida studentliv] Vad skilde studenterna i medeltidens Bologna från dem i Paris? | 0) De var oftast soldater / 1) De var oftast kvinnor / 2) De var oftast slavar / 3) De var oftast äldre män
+hise-0077 [Kampen mot slaveriet] Vilken tidigare slav gav ut den amerikanska veckotidningen The North Star? | 0) Nat Turner / 1) Booker T. Washington / 2) Frederick Douglass / 3) Dred Scott
+hise-0078 [Kampen mot slaveriet] Vem höll 1851 det berömda talet Ain't I a Woman? | 0) Harriet Tubman / 1) Sojourner Truth / 2) Susan B. Anthony / 3) Rosa Parks
+hise-0079 [Frihet för vissa] Vilken av dessa slavstater omfattades inte när Lincoln förklarade slavar fria 1863? | 0) Kentucky / 1) Mississippi / 2) Georgia / 3) Alabama
+hise-0080 [Frihetens dag] I vilken delstat fick slavarna sin frihet den 19 juni 1865, dagen som firas som Juneteenth? | 0) Virginia / 1) Louisiana / 2) Texas / 3) Florida
+hise-0081 [På flykt i Brasilien] Vad var en quilombo i det koloniala Brasilien? | 0) Ett portugisiskt handelsfartyg / 1) En marknad för guld / 2) En bosättning för förrymda slavar / 3) En plantage för socker
+hise-0082 [På flykt i Brasilien] Vem ledde det brasilianska Palmares, en fristad för förrymda slavar, på 1600-talet? | 0) Tiradentes / 1) Zumbi / 2) Atahualpa / 3) Simón Bolívar
+hise-0083 [Kampen mot slaveriet] Hur blev 1700-talsförfattaren Olaudah Equiano fri från slaveriet? | 0) Han bytte plats med en matros / 1) Han benådades av kungen / 2) Han köpte sig fri / 3) Han vann ett lotteri
+hise-0084 [Inför rätta] Vad ville Dred Scott att domstolarna skulle slå fast i sitt berömda mål på 1850-talet? | 0) Att han fick gifta sig / 1) Att han var en fri man / 2) Att han fick ärva en gård / 3) Att han hade uppfunnit ångbåten
+hise-0085 [Slavhandelns platser] I vilket nuvarande land ligger det europeiska fortet Elmina från 1482? | 0) Ghana / 1) Kenya / 2) Marocko / 3) Sydafrika
+hise-0086 [Svenska kolonier] Vilken svensk exportvara användes som betalning när slavar köptes i Afrika? | 0) Tjära / 1) Timmer / 2) Koppar / 3) Järn
+hise-0087 [Fria bönder] I vilket av dessa länder fanns aldrig livegenskap? | 0) Sverige / 1) Ryssland / 2) Tyskland / 3) Polen
+hise-0088 [Stadsluft] Hur kunde en livegen bonde i medeltidens Tyskland bli fri? | 0) Genom att döpa om sig / 1) Genom att plantera ett träd / 2) Genom att lära sig latin / 3) Genom att bo ett år i en stad
+hise-0089 [Slav eller livegen?] Vad skilde i regel en livegen från en slav? | 0) Den livegne fick rösta / 1) Den livegne betalade ingen avgift / 2) Den livegne ägde själv godset / 3) Den livegne såldes bara med godset
+hise-0090 [Delat samhälle] Vad upprätthöll de så kallade Jim Crow-lagarna i USA? | 0) Tullar / 1) Dödsstraff / 2) Rassegregering / 3) Alkoholförbud
+hise-0091 [Delat samhälle] Var satte sig Homer Plessy 1892 för att utmana segregationen i Louisiana? | 0) I en tågvagn för vita / 1) I en domstol för vita / 2) På en teater för vita / 3) På ett hotell för vita
+hise-0092 [Slaveriets slut] Vilket land förbjöd slaveriet i lag så sent som 1981? | 0) Etiopien / 1) Marocko / 2) Mauretanien / 3) Tunisien
+hise-0093 [Slaveriets slut] Vem återinförde slaveriet i de franska kolonierna efter revolutionen? | 0) Robespierre / 1) Napoleon / 2) Ludvig XVI / 3) Lafayette
+hise-0094 [Fritt fram på havet] Vad skyddade så kallade turkiska sjöpass svenska handelsfartyg mot? | 0) Pest i hamnarna / 1) Nordafrikanska pirater / 2) Brittisk värvning / 3) Rysk tull
+hise-0095 [Vid årorna] Vilka rodde oftast antikens krigsfartyg, tvärtemot vad många tror? | 0) Fria män / 1) Dömda brottslingar / 2) Slavar / 3) Krigsfångar
+hise-0096 [Fingrar som läser] Hur blev punktskriftens skapare Louis Braille blind? | 0) Genom ett åsknedslag / 1) Genom ett misslyckat experiment / 2) Genom en skada i kriget / 3) Genom en olycka i pappans verkstad
+hise-0097 [De första bokstäverna] Vad använde sumererna de tidigaste skrivtecknen till? | 0) Skriva kärleksbrev / 1) Skriva ned recept / 2) Hålla reda på skördar och affärer / 3) Rita kartor över stjärnorna
+hise-0098 [Rösträtt nu!] Vad satte de brittiska suffragetterna ibland eld på i sin kamp för rösträtt? | 0) Polishästar / 1) Tåg / 2) Broar / 3) Brevlådor
+hise-0099 [Rösträtt nu!] Vilka färger använde de brittiska suffragetterna på band och banér? | 0) Lila, vitt och grönt / 1) Rosa, blått och orange / 2) Rött, vitt och blått / 3) Svart, gult och rött
+hise-0100 [Rösträtt nu!] Hur protesterade många suffragetter när de satt i fängelse? | 0) De klippte av sig håret / 1) De sjöng dygnet runt / 2) De hungerstrejkade / 3) De rev upp sina kläder
+hise-0101 [Fjäder i posten] Vilka män riskerade att få en vit fjäder av kvinnor i Storbritannien under första världskriget? | 0) De som tillhörde flottan / 1) De som inte bar uniform / 2) De som skilde sig / 3) De som skrev dikter
+hise-0102 [Rösträtt nu!] Vad gjorde den amerikanska kvinnokämpen Susan B. Anthony 1872, trots att det var olagligt? | 0) Hon predikade i kyrkan / 1) Hon försökte rösta / 2) Hon körde bil / 3) Hon klädde ut sig till soldat
+hise-0103 [Tyst i salen] Vad fick kvinnorna göra på den internationella kongressen mot slaveri i London 1840? | 0) Bara rösta / 1) Bara servera te / 2) Bara föra protokoll / 3) Bara lyssna
+hise-0104 [Rösträtt nu!] Vilken rösträttskämpe avbildas på Nya Zeelands tiodollarsedel? | 0) Kate Sheppard / 1) Millicent Fawcett / 2) Susan B. Anthony / 3) Emily Davison
+hise-0105 [Rösträtt nu!] Vilket land införde kvinnlig rösträtt så sent som 2015? | 0) Saudiarabien / 1) Egypten / 2) Turkiet / 3) Indien
+hise-0106 [Rösträtt före sin tid] Under vilken period kunde vissa svenska kvinnor rösta, långt före 1900-talet? | 0) Vasatiden / 1) Medeltiden / 2) Stormaktstiden / 3) Frihetstiden
+hise-0107 [Revolutionens kvinnor] Vad skrev fransyskan Olympe de Gouges 1791 en deklaration om? | 0) Barnens skolgång / 1) Kungens avgång / 2) Jordens indelning / 3) Kvinnans rättigheter
+hise-0108 [Ensam mot alla] Mot vad röstade Jeannette Rankin 1941, som enda ledamot i USA:s kongress? | 0) Atombomben / 1) Kvinnlig rösträtt / 2) Krig mot Japan / 3) Lägre skatter
+hise-0109 [Klädkrig] Vilket plagg för kvinnor fick på 1850-talet namn efter amerikanskan Amelia Bloomer? | 0) Strumpor / 1) Handskar / 2) Byxor / 3) En hatt
+hise-0110 [Klädkrig] Vilket plagg kritiserades hårdast av dem som ville göra 1800-talets damkläder sundare? | 0) Schalen / 1) Korsetten / 2) Handskarna / 3) Hatten
+hise-0111 [Först av alla] Vad blev gotländskan Betty Pettersson 1871 den första svenska kvinnan att göra? | 0) Ta studenten / 1) Köra tåg / 2) Bli präst / 3) Sitta i riksdagen
+hise-0112 [I pestens tid] Vad gjorde invånarna i den engelska pestbyn Eyam 1665 för att skydda andra? | 0) De förgiftade brunnarna / 1) De stannade kvar i byn / 2) De flyttade till en ö / 3) De brände ned sina hus
+hise-0113 [I pestens tid] Vad trodde man länge hade gjort slut på pesten i London 1666? | 0) Ett kraftigt snöfall / 1) En ny medicin / 2) Den stora branden / 3) Stormfloden i Themsen
+hise-0114 [Farsoter] Vilka drabbades ovanligt hårt av spanska sjukan 1918, till skillnad från vanlig influensa? | 0) Spädbarn / 1) Husdjur / 2) Gamla människor / 3) Unga vuxna
+hise-0115 [Farsoter] Hur trodde de flesta läkare på 1850-talet att kolera smittade? | 0) Genom blickar / 1) Genom dålig luft / 2) Genom musik / 3) Genom kyligt väder
+hise-0116 [Farsoter] Vad lät läkaren John Snow ta bort från en vattenpump i London under kolerautbrottet 1854? | 0) Skylten / 1) Handtaget / 2) Locket / 3) Taket
+hise-0117 [Längs handelsvägen] Hur kom de flesta varor hela vägen längs Sidenvägen? | 0) De drogs på släde om vintern / 1) De skickades med kejsarens post / 2) De fraktades av kinesiska soldater / 3) De såldes vidare flera gånger
+hise-0118 [Längs handelsvägen] Vad gjorde att Europas handel via Sidenvägen nästan upphörde kring år 1500? | 0) Man hittade sjövägen till Indien / 1) Öknen svämmade över / 2) Siden gick ur modet / 3) Kina byggde sin mur
+hise-0119 [Längs handelsvägen] Vad kallades bärnstenen från Östersjön i romartidens handel? | 0) Guldet från norr / 1) Kungens glas / 2) Havets tårar / 3) Vinterns honung
+hise-0120 [Längs handelsvägen] Vilket djur bar lasten längs den antika Rökelsevägen genom Arabien? | 0) Oxen / 1) Elefanten / 2) Kamelen / 3) Renen
+hise-0121 [Längs handelsvägen] Vid vilken klippstad i dagens Jordanien delade sig den antika Rökelsevägen? | 0) Jerusalem / 1) Babylon / 2) Petra / 3) Palmyra
+hise-0122 [Mäktiga bolag] Vad hade Nederländska Ostindiska kompaniet rätt att göra, trots att det var ett företag? | 0) Utse nya påvar / 1) Föra krig och prägla mynt / 2) Skriva om kalendern / 3) Krona kungar i Europa
+hise-0123 [Mäktiga bolag] Hur höll nederländarna uppe priset på kryddnejlikor på 1600-talet? | 0) De gömde skörden i Amsterdam / 1) De blandade ut dem med sand / 2) De sålde dem bara till kungar / 3) De förstörde plantager på andra öar
+hise-0124 [Oväntat anbud] Vilka erbjöd sig på Karl XII:s tid att ordna svensk handel med Asien? | 0) Samurajer från Japan / 1) Spioner från Kina / 2) Pirater vid Madagaskar / 3) Munkar från Portugal
+hise-0125 [Mäktiga bolag] Vilken vara handlade Hudson Bay-kompaniet främst med från starten 1670? | 0) Socker / 1) Päls / 2) Bomull / 3) Te
+hise-0126 [Tunga pengar] Ungefär hur mycket vägde Sveriges största plåtmynt av koppar? | 0) Knappt 20 kilo / 1) Knappt 1 kilo / 2) Knappt 5 kilo / 3) Knappt 100 kilo
+hise-0127 [Banken som sprack] Varför måste banken som gav ut Europas första sedlar stänga på 1660-talet? | 0) Sedlarna löstes upp i regn / 1) Pappret tog slut / 2) Bankhuset brann ned / 3) Alla ville ta ut sina pengar
+hise-0128 [Blommor för en förmögenhet] Hur kunde nederländarna handla med tulpanlökar på vintern under tulpanmanin? | 0) De köpte och sålde kontrakt / 1) De torkade lökarna i ugn / 2) De odlade i växthus / 3) De hämtade lökar från Turkiet
+hise-0129 [Dyrt bröd] Vad kunde en limpa bröd kosta under Tysklands hyperinflation på 1920-talet? | 0) 201 miljarder mark / 1) 201 miljoner mark / 2) 201 mark / 3) 201 000 mark
+hise-0130 [Böter i stället för hämnd] Vad avgjorde hur hög boten blev när man dräpt någon i det gamla Norden? | 0) Årstiden då det skedde / 1) Den dödes ställning i samhället / 2) Den dödes ålder / 3) Vapnet som använts
+hise-0131 [Debet och kredit] Vad beskrev den italienske munken Luca Pacioli i en berömd bok 1494? | 0) Buddhismen / 1) Dubbel bokföring / 2) Solens fläckar / 3) Fallskärmen
+hise-0132 [Revolutionens sedlar] Vad skulle garantera värdet på franska revolutionens sedlar, assignaterna? | 0) Kyrkans indragna egendom / 1) Slottet i Versailles / 2) Skörden i Champagne / 3) Kungens guldkrona
+hise-0133 [Pengar i nödens tid] Vad behövde Karl XII pengar till när Sverige gav ut nödmynt 1715–1719? | 0) En resa till Paris / 1) Nya kyrkor / 2) Ett nytt slott / 3) En ny armé
+hise-0134 [Gudomliga slantar] Vid vilken romersk gudinnas tempel låg myntverket som gett oss ordet mynt? | 0) Venus / 1) Dianas / 2) Junos / 3) Minervas
+hise-0135 [Hit eller dit] Vad innehöll 1800-talets billiga skillingtryck? | 0) Byggritningar / 1) Lagtexter / 2) Visor / 3) Matrecept
+hise-0136 [Dag för dag] Vad gav äldre tiders almanackor ofta råd om, utöver dagar och datum? | 0) Vem man skulle rösta på / 1) Hur man reparerade ångmaskiner / 2) Var man hittade billig hyra / 3) När man skulle åderlåta och slakta
+hise-0137 [Hemligheter från Kina] Hur lärde sig araberna att göra papper på 700-talet? | 0) Genom en stulen bok / 1) Av tillfångatagna kineser / 2) Genom ett skeppsvrak / 3) Av grekiska munkar
+hise-0138 [Hemligheter från Kina] Varför fick tryckning med lösa typer inget stort genomslag i det gamla Kina? | 0) Skriften har tusentals tecken / 1) Det fanns inget bläck / 2) Kejsaren kunde inte läsa / 3) Papper var förbjudet
+hise-0139 [Före Gutenberg] Vad användes för att trycka text och bilder i 1400-talets blockböcker? | 0) Snidade träblock / 1) Lösa blybokstäver / 2) Stämplar av potatis / 3) Heta järnstänger
+hise-0140 [All världens kunskap] Vem ledde arbetet med det stora franska uppslagsverket Encyclopédie på 1700-talet? | 0) Blaise Pascal / 1) Montesquieu / 2) Victor Hugo / 3) Denis Diderot
+hise-0141 [Doppa och skriv] Vilken fågels vingpennor gjorde man förr oftast skrivpennor av? | 0) Ugglans / 1) Skatans / 2) Gåsens / 3) Tuppens
+hise-0142 [Under peruken] Hur kunde 1600-talets perukbärare bli av med löss om vintern? | 0) Pudra peruken med salt / 1) Bada peruken i öl / 2) Klippa peruken kort / 3) Ställa ut peruken i kylan
+hise-0143 [Shogunens regler] Vilka måste stanna i Edo när länsherrarna i Japan reste hem till sina län? | 0) Deras hästar / 1) Deras familjer / 2) Deras munkar / 3) Deras kockar
+hise-0144 [Shogunens regler] Vad visade de så kallade trampbrädena, som skulle avslöja kristna i 1600-talets Japan? | 0) Drakar och demoner / 1) Shogunens familj / 2) Kristus och helgon / 3) Europeiska skepp
+hise-0145 [Tentaångest] Vad krävdes länge för att bli ämbetsman i det kejserliga Kina? | 0) Vinna en hästkapplöpning / 1) Kunna fem språk / 2) Gifta in sig i hovet / 3) Klara skriftliga prov
+hise-0146 [Tentaångest] Hur länge kunde ett prov till ämbetsman vara i det gamla Kina? | 0) Från soluppgång till middag / 1) Exakt en månad / 2) Upp till tre dygn / 3) Högst två timmar
+hise-0147 [Samhällets toppar] Vilken grupp stod högst i det gamla indiska kastväsendet? | 0) Krigarna / 1) Bönderna / 2) Prästerna / 3) Köpmännen
+hise-0148 [Märkliga skatter] Varför tog flera länder förr ut skatt efter hur många fönster ett hus hade? | 0) Det visade husets storlek utifrån / 1) Fönster var krigsmateriel / 2) Glas ansågs vara farligt / 3) Solljuset ägdes av kungen
+hise-0149 [Märkliga skatter] Vad lät Peter den store beskatta i Ryssland 1698? | 0) Katter / 1) Skor / 2) Böcker / 3) Skägg
+hise-0150 [Röst efter plånbok] Vad angav fyrktalet på den svenska landsbygden på 1800-talet? | 0) Hur många barn man hade / 1) Hur många röster man hade / 2) Hur långt man hade till kyrkan / 3) Hur många hästar man ägde
+hise-0151 [Belöning utlovas] Vad kunde man förr få så kallade skottpengar för i Sverige? | 0) Att skjuta rovdjur / 1) Att fira nyår / 2) Att gripa rymlingar / 3) Att vinna skyttetävlingar
+hise-0152 [På resande fot] Vem hade i det medeltida Sverige rätt att kräva mat och husrum hos vem som helst? | 0) Pilgrimen / 1) Kungen / 2) Köpmannen / 3) Prästen
+hise-0153 [Soppa åt folket] Vilka var greve Rumfords billiga soppa från 1790-talet tänkt för? | 0) Hovet / 1) Sjömännen / 2) Hästarna / 3) De fattiga
+hise-0154 [Vett och etikett] Vilket bestick förbjöds förr i vissa franska och skotska kloster som en lyxartikel? | 0) Kniven / 1) Ätpinnarna / 2) Gaffeln / 3) Skeden
+hise-0155 [Vett och etikett] Hur många spetsar hade gafflar oftast fram till 1700-talet? | 0) Fyra / 1) Fem / 2) Tre / 3) Två
+hise-0156 [Yrken som försvann] Vilken yrkesgrupp behövdes i telefonins barndom för att varje samtal skulle kopplas fram? | 0) Telefonister / 1) Radiotekniker / 2) Brevbärare / 3) Telegrafister
+hise-0157 [Arbetare i kamp] Vad strejkade arbetarna för i Chicago när en bomb kastades på Haymarket 1886? | 0) Fria måltider / 1) Åtta timmars arbetsdag / 2) Egna fackliga flaggor / 3) Billigare tågbiljetter
+hise-0158 [Arbetare i kamp] I vilken stad angrep ryttare en fredlig folkmassa vid Peterloo 1819? | 0) Liverpool / 1) Manchester / 2) Glasgow / 3) London
+hise-0159 [Snäll fabriksägare] Vad förbjöd fabriksägaren Robert Owen i sin skola för arbetarbarn i Skottland? | 0) Läxor och aga / 1) Böcker och kartor / 2) Lek och raster / 3) Sång och dans
+hise-0160 [Arbetare i kamp] Vad fick sågverksägarna i Sundsvall 1879 låna pengar av staten till, kort före den stora strejken? | 0) Att bygga ett slott / 1) Att köpa en järnväg / 2) Att hålla produktionen uppe / 3) Att höja lönerna
+hise-0161 [Barn som protesterade] Hos vem klagade sexton barn från Stora Barnhuset i Stockholm 1647 på att de måste tigga? | 0) Gustav Vasa / 1) Karl XII / 2) Heliga Birgitta / 3) Drottning Kristina
+hise-0162 [Yrken som försvann] Vilken uppfinning bidrog på 1800-talet till att ammans yrke försvann? | 0) Nappflaskan / 1) Blöjan / 2) Barnvagnen / 3) Symaskinen
+hise-0163 [Damen med lampan] Varför blev Florence Nightingales familj upprörd när hon ville bli sjuksköterska? | 0) Yrket krävde att man var gift / 1) Hon tålde inte blod / 2) Hon var för ung / 3) Yrket hade dåligt rykte
+hise-0164 [Frisk luft] Var byggdes sanatorier helst? | 0) I bergen eller vid havet / 1) Mitt i storstäderna / 2) Nära järnvägsstationer / 3) Intill fabriker
+hise-0165 [Tågtider] Varför hade stationsklockor på 1800-talet ibland två minutvisare? | 0) Den ena var reserv / 1) Den ena visade väderstreck / 2) De visade lokal tid och tågtid / 3) De visade sommartid och vintertid
+hise-0166 [Tågtider] Hur mycket skilde sig klockan mellan Stockholm och Göteborg före 1879? | 0) 2 minuter / 1) 24 minuter / 2) 1 timme / 3) 3 timmar
+hise-0167 [Revolutionär tid] Vilken händelse 1792 räknades som början på år ett i den franska revolutionskalendern? | 0) Ludvig XVI flydde / 1) Bastiljen stormades / 2) Republiken infördes / 3) Napoleon kröntes
+hise-0168 [Revolutionär tid] Hur många timmar hade ett dygn enligt den franska revolutionens decimaltid? | 0) Tjugo / 1) Tio / 2) Hundra / 3) Tolv
+hise-0169 [På resande fot] Vad måste svenskar ha med sig på längre resor inom landet fram till 1860? | 0) Ett inrikespass / 1) En psalmbok / 2) Ett vapen / 3) En vit flagga
+hise-0170 [Utan fast punkt] Vad kunde man dömas till i Sverige 1885 om man saknade både bostad och arbete? | 0) Landsförvisning / 1) Husarrest / 2) Böter i guld / 3) Tvångsarbete
+hise-0171 [Stockholms öar] Vad låg på ön Långholmen i Stockholm fram till 1975? | 0) Ett kungaslott / 1) Ett fängelse / 2) En flygplats / 3) Ett kärnkraftverk
+hise-0172 [Skulder] Vad kunde förr hända den som inte betalade sina skulder? | 0) Man fick byta efternamn / 1) Man förlorade rätten att gifta sig / 2) Man skickades ut som sjörövare / 3) Man låstes in tills man betalat
+hise-0173 [Bing bång] Vad användes kyrkklockor ofta till förr, förutom i kyrkans tjänst? | 0) Visa vägen för flyttfåglar / 1) Locka hem korna / 2) Samla folket vid katastrofer / 3) Mäta vindens styrka
+hise-0174 [Tiden rinner] Varför fanns det i äldre kyrkor ofta timglas på predikstolen? | 0) Prästen skulle inte predika för länge / 1) De var gåvor från sjömän / 2) De visade antalet besökare / 3) De skyddade mot blixten
+hise-0175 [Yrken som försvann] Vad kallades bödelns medhjälpare förr? | 0) Väpnare / 1) Rackare / 2) Nissar / 3) Lakejer
+hise-0176 [Pressen] Vem grundade Aftonbladet 1830? | 0) August Strindberg / 1) Hjalmar Branting / 2) Lars Johan Hierta / 3) Carl Jonas Love Almqvist
+hise-0177 [Goda pengar] Vad använde mayafolket som betalningsmedel? | 0) Kakaobönor / 1) Majskolvar / 2) Vaniljstänger / 3) Kaktusar
+hise-0178 [Förbjuden dryck] Varför drev ett av riksdagens stånd igenom ett kaffeförbud i Sverige 1756? | 0) Som hämnd för förbudet mot hembränning / 1) För att rädda teodlarna / 2) Som protest mot Turkiet / 3) För att kaffe ansågs giftigt
+hise-0179 [Sött och dyrt] Vad användes socker till på medeltiden, innan det blev vanligt i bakverk? | 0) Målarfärg / 1) Djurfoder / 2) Tvål / 3) Medicin
+hise-0180 [Sött och dyrt] Ur vilken växt lyckades en kemist kring år 1800 framställa socker som alternativ till sockerrör? | 0) Majsen / 1) Betan / 2) Moroten / 3) Potatisen
+hise-0181 [Renlighet förr] Vad antas ha gett tvålen i det medeltida Norden en vidrig lukt? | 0) Surmjölk / 1) Vitlök / 2) Fiskolja / 3) Tjära
+hise-0182 [Mörka gator] Vilken stad blev 1667 först i Europa med offentlig gatubelysning? | 0) Wien / 1) Rom / 2) Paris / 3) London
+hise-0183 [Långväga hälsningar] Vad krävdes mellan två stationer i den optiska telegrafen? | 0) En koppartråd / 1) Ett vattendrag / 2) En järnväg / 3) Fri sikt
+hise-0184 [Till Amerika] Vad började många unga, ogifta svenskor arbeta som när de kom till USA:s städer på 1800-talet? | 0) Fabrikschefer / 1) Hembiträden / 2) Lärarinnor / 3) Skådespelare
+hise-0185 [Vida kjolar] Vad slapp kvinnor bära när krinolinen med stålringar kom 1855? | 0) Stora hattar / 1) Många tunga underkjolar / 2) Höga klackar / 3) Hårda korsetter
+hise-0186 [Palats av glas] Vilket yrke hade Joseph Paxton haft innan han ritade Crystal Palace i London? | 0) Sjökapten / 1) Trädgårdsmästare / 2) Urmakare / 3) Bokhandlare
+hise-0187 [Shopping på 1800-talet] Vad kunde kvinnor ur borgerskapet göra i 1800-talets nya varuhus? | 0) Öppna egna butiker / 1) Låna pengar utan ränta / 2) Rösta i kommunala val / 3) Röra sig utan manligt sällskap
+hise-0188 [Byn sprängs] Vad hände med många svenska gårdar vid 1800-talets laga skifte? | 0) De slogs ihop till slott / 1) De såldes till kyrkan / 2) De blev statliga skolor / 3) De flyttades ut ur byn
+hise-0189 [En, två, tre…] Hur ofta räknade romarna regelbundet sina medborgare? | 0) Vart femte år / 1) Bara vid krig / 2) Vart hundrade år / 3) Varje månad
+hise-0190 [Förbjuden lyx] Vilket tyg fick enligt gamla lyxlagar i Europa ofta bara adeln bära? | 0) Bomull / 1) Linne / 2) Siden / 3) Vadmal
+hise-0191 [På arenan] Vilka var ungefär en tredjedel av gladiatorerna i antikens Rom? | 0) Fria medborgare / 1) Präster / 2) Utländska furstar / 3) Pensionerade senatorer
+hise-0192 [På arenan] Vad skilde de fyra lagen åt vid kapplöpningarna på Circus Maximus i Rom? | 0) Djurnamn / 1) Siffror / 2) Färger / 3) Hattar
+hise-0193 [Alla vägar bär till Rom] Hur blev de fina romerska vägarna till slut en nackdel för riket? | 0) Hästarna vägrade gå på dem / 1) Fiender kunde också använda dem / 2) De blev för hala om vintern / 3) De ledde bort allt regnvatten
+hise-0194 [Prästinnor med makt] Vad hade de romerska vestalerna rätt att göra för dömda brottslingar? | 0) Benåda dem / 1) Skicka dem i krig / 2) Köpa dem som slavar / 3) Gifta sig med dem
+hise-0195 [Spel vid Nilen] Vad använde de gamla egyptierna i stället för tärningar i spelet senet? | 0) Torkade bönor / 1) Runda mynt / 2) Små snäckor / 3) Halva träpinnar
+hise-0196 [Antikens idrott] Vilka fick delta i antikens olympiska spel? | 0) Alla från Medelhavet / 1) Bara slavar / 2) Bara grekiska män / 3) Bara soldater
+hise-0197 [Spartanskt liv] Vad måste alla spartanska män göra tillsammans för att bli mer jämlika? | 0) Bada i havet / 1) Äta enkla måltider / 2) Sjunga varje morgon / 3) Sy sina egna kläder
+hise-0198 [Kejserlig färg] Varför var purpurfärgat tyg så dyrt under antiken? | 0) Bara kejsaren fick sälja det / 1) Tyget vävdes av guldtråd / 2) Färgen hämtades från Kina / 3) Det gick åt väldigt många snäckor
+hise-0199 [Slätrakad] Varför beordrade Alexander den store sina soldater att raka sig? | 0) För att se yngre ut / 1) För att hjälmen skulle passa / 2) För att slippa löss och ohyra / 3) För att hedra hans mor
+hise-0200 [I sminkväskan] Vilket giftigt ämne fanns i det vita puder som romarna strök i ansiktet? | 0) Bly / 1) Svavel / 2) Arsenik / 3) Kvicksilver
+hise-0201 [Tornerspelens expert] Vad höll medeltidens härolder reda på vid tornerspel? | 0) Prinsessornas klänningar / 1) Hästarnas matsäckar / 2) Riddarnas vapensköldar / 3) Publikens biljetter
+hise-0202 [Lärling i rustning] Hur gamla kunde adelspojkar vara när de började läras upp till riddare? | 0) Tre år / 1) Sju år / 2) Femton år / 3) Tjugo år
+hise-0203 [Hedern på spel] Vad betydde det förr att kasta en handske framför någon? | 0) En inbjudan till middag / 1) En ursäkt / 2) En utmaning till duell / 3) Ett frieri
+hise-0204 [Sägner] Vad ska pojken som ledde barnkorståget 1212 ha lovat att havet skulle göra? | 0) Dela sig / 1) Bli till vin / 2) Frysa till is / 3) Torka ut helt
+hise-0205 [Tyg som pengar] Vad var länge det viktigaste betalningsmedlet på vikingatidens Island? | 0) Hästar / 1) Guldmynt / 2) Honung / 3) Ylletyg
+hise-0206 [Havets silver] Vilken fisk var en av den medeltida Hansans viktigaste inkomstkällor? | 0) Gäddan / 1) Sillen / 2) Ålen / 3) Laxen
+hise-0207 [Törst på medeltiden] Varför drack nordborna på medeltiden så mycket öl? | 0) Ölet var gratis / 1) Kungen krävde det / 2) Mjölk var förbjudet / 3) Vattnet var ofta dåligt
+hise-0208 [Heliga bryggare] Var utvecklades mycket av den moderna ölbryggningen under medeltiden? | 0) I kloster / 1) I universitet / 2) På slagfält / 3) På fartyg
+hise-0209 [I medeltidens bagarstuga] Varifrån kunde medeltidens bagare få jäst till sitt bröd? | 0) Från honung / 1) Från ölbryggning / 2) Från getmjölk / 3) Från havsvatten
+hise-0210 [Renlighet förr] Vad var vanligt i Mellaneuropas städer på medeltiden men förbjöds ofta senare? | 0) Hundar på torget / 1) Vita kläder / 2) Offentliga bastur / 3) Ringa i klockor
+hise-0211 [Ihopknäppt] Vad höll ofta ihop kläderna i Europa innan knapparna slog igenom på 1300-talet? | 0) Blixtlås / 1) Säkerhetsnålar / 2) Kardborreband / 3) Spännen och hakar
+hise-0212 [I pestens tid] Vilken krydda troddes på 1600-talet skydda mot pesten? | 0) Senap / 1) Vanilj / 2) Paprika / 3) Muskot
+hise-0213 [Klädd för hovet] Vilken färg på skoklackarna visade hög status på Ludvig XIV:s tid? | 0) Rött / 1) Gult / 2) Svart / 3) Grönt
+hise-0214 [Jul i Tyskland] Vilken frukt hängde man gärna i de tidiga julgranarna? | 0) Bananer / 1) Äpplen / 2) Citroner / 3) Ananas
+hise-0215 [Kaffepaus] Vad roade sig gästerna med på 1600-talets persiska kaféer? | 0) Schack och backgammon / 1) Golf och tennis / 2) Bowling och biljard / 3) Kortspel och dart
+hise-0216 [Ljus i mörkret] Vad lyste i de flesta fyrar ännu i slutet av 1700-talet? | 0) En elektrisk lampa / 1) En gaslåga / 2) En öppen koleld / 3) Ett stort vaxljus
+hise-0217 [Hem ljuva hem] Vad saknade en gammaldags rökstuga? | 0) Tak / 1) Skorsten / 2) Eldstad / 3) Dörr
+hise-0218 [Märkliga skatter] Vilket husdjur fick svenska ägare betala skatt för ända till 1990-talet? | 0) Katt / 1) Kanin / 2) Hund / 3) Höna
+hise-0219 [Stockholms tullar] Vad har namnen Hornstull, Norrtull och Skanstull i Stockholm att göra med? | 0) Gamla badplatser / 1) Avgift på varor in till staden / 2) Kungens stall / 3) Platser för fyrverkerier
+hise-0220 [Kungligt experiment] Vad fick den ena av två tvillingar dricka i sägnen om Gustav III:s kaffeexperiment? | 0) Te / 1) Öl / 2) Vin / 3) Mjölk
+hise-0221 [I amerikakofferten] Vilken bok packade många svenska emigranter ned vid sidan av Bibeln och psalmboken? | 0) Hemmets kokbok / 1) Robinson Crusoe / 2) Kalevala / 3) Bondepraktikan
+hise-0222 [Slavhandelns varor] Vad betalade europeiska köpmän ofta med när de köpte slavar i Västafrika? | 0) Socker, tobak och bomull / 1) Te, siden och porslin / 2) Tyg, pärlor och sprit / 3) Guld, silver och elfenben
+hise-0223 [Efter slaveriet] Varifrån hämtades många plantagearbetare till Västindien när slaveriet hade avskaffats? | 0) Norge och Island / 1) Ryssland och Polen / 2) Australien och Japan / 3) Indien och Kina
+hise-0224 [Resa utan retur] Varför började Storbritannien på 1780-talet sända straffångar till Australien? | 0) USA tog inte längre emot dem / 1) De skulle jaga kängurur / 2) Kungen ville ha ett sommarslott / 3) Fängelserna hade brunnit ned
+hise-0225 [Eld i berget] Hur gjorde man oftast upp eld innan tändstickorna kom? | 0) Med stål, flinta och fnöske / 1) Med förstoringsglas / 2) Med krut och papper / 3) Med två heta spikar
+hise-0226 [Eld i berget] Vad följde med i asken till de första strykstickorna från 1827? | 0) En sax / 1) En flaska vatten / 2) Ett sandpapper / 3) En liten hammare
+hise-0227 [Vilda västern] Från vilket land kom cowboykulturen till USA? | 0) Kanada / 1) Australien / 2) Irland / 3) Mexiko
+hise-0228 [Torrlagt land] Vad var faktiskt tillåtet i USA under förbudstiden 1920–1933? | 0) Att brygga starköl / 1) Att dricka alkohol / 2) Att importera vin / 3) Att sälja whisky
+hise-0229 [Knacka på tangenter] Vilka skulle många av de tidigaste skrivmaskinerna hjälpa? | 0) Barn / 1) Soldater / 2) Blinda / 3) Präster
+hise-0230 [Smärtsamt ideal] I vilket land band man förr flickors fötter för att de skulle förbli små? | 0) Persien / 1) Indien / 2) Japan / 3) Kina
+hise-0231 [Jakt för de fina] Vad använde medeltidens kungar och adel falkar till? | 0) Jakt / 1) Spådom / 2) Vakthållning / 3) Brevbärning
+hise-0232 [På logen] Vad använde bönder för att få loss säden innan tröskverket kom? | 0) Räfsa / 1) Slaga / 2) Lie / 3) Spade
+hise-0233 [På logen] När ville bönderna förr gärna vara klara med tröskningen? | 0) Till jul / 1) Till Lucia / 2) Till påsk / 3) Till midsommar
+hise-0234 [Hemlighuset] Var stod pottan oftast förr i tiden? | 0) På köksbordet / 1) I kakelugnen / 2) Under sängen / 3) I trädgården
+hise-0235 [Sista festen] Vad börjar direkt efter den traditionella karnevalen? | 0) Advent / 1) Fastan / 2) Ramadan / 3) Skörden
+hise-0236 [Slavhandelns varor] Vad började slavskeppen användas som sedan slavhandeln förbjudits på 1800-talet? | 0) Postfartyg / 1) Fyrskepp / 2) Smugglingsskepp / 3) Valfångstfartyg
+hise-0237 [Farsoter] Vad tros ha hjälpt spanska sjukan att spridas så snabbt 1918? | 0) Flyttfåglar från Afrika / 1) Trupper som flyttades i kriget / 2) De första flygresorna / 3) Smutsiga sedlar
+hise-0238 [Tiden rinner] Vad användes i antikens domstolar för att hålla koll på tiden? | 0) Vattenur / 1) Gökur / 2) Fickur / 3) Stearinljus
+hise-0239 [Trälarnas tid] Varför frigav en del svenskar sina trälar i sina testamenten på medeltiden? | 0) Det gav lägre skatt / 1) Trälarna hade betalat / 2) Kungen köpte ut dem / 3) Det ansågs glädja Gud
+hise-0240 [Under kniven] Vad gjorde att fältskärer behövdes så mycket på 1500–1800-talen? | 0) Alla skeppsbrott / 1) Alla bröllop / 2) Alla dueller / 3) Alla krig
+hise-0241 [Hemlighuset] Från vilket land importerade Sverige sina första vattenklosetter på 1870-talet? | 0) Storbritannien / 1) Italien / 2) Ryssland / 3) Frankrike
+hise-0242 [Hemlighuset] Vad fanns det gott om i USA och använde därför många i stället för toalettpapper? | 0) Sågspån / 1) Siden / 2) Hö / 3) Bomull
+hise-0243 [Vilda västern] Vilket krav ställdes på ryttarna i den amerikanska Ponnyexpressen? | 0) De fick inte ha skägg / 1) De fick inte väga för mycket / 2) De måste vara gifta / 3) De måste kunna simma
+hise-0244 [Längs handelsvägen] Varför hade karavanserajer, gamla härbärgen längs handelsvägar, så stor port? | 0) Den skulle synas på långt håll / 1) Den skulle släppa in solljus / 2) Lastade kameler skulle få plats / 3) Kungar red in på elefanter
+hise-0245 [I pestens tid] Hur spreds digerdöden från Asien mot Europa på 1300-talet? | 0) Genom förorenade floder / 1) Med kryddor från Amerika / 2) Med flyttfåglar / 3) Längs handelsvägarna
+hise-0246 [Skam den som ger sig] Hur många skolor sökte Elizabeth Blackwell till innan hon fick börja studera till läkare? | 0) 28 / 1) 100 / 2) 3 / 3) 7
+hise-0247 [Romersk fest] Vad hände när kejsar Augustus ville förkorta festen Saturnalia? | 0) Senaten avsatte honom / 1) Folket gjorde uppror / 2) Festen förbjöds helt / 3) Slavarna rymde från Rom
+hise-0248 [Hemliga anteckningar] Hur gjorde Samuel Pepys sin dagbok från 1660-talet svårläst för andra? | 0) Han skrev med mjölk / 1) Han skrev på kinesiska / 2) Han skrev i kod / 3) Han skrev baklänges
+hise-0249 [Små händer] Hur unga kunde de yngsta barnarbetarna vara i 1700- och 1800-talens brittiska fabriker? | 0) Åtta år / 1) Fyra år / 2) Elva år / 3) Femton år
+hise-0250 [Hår på modet] I vilken stad utvecklades frisör till ett eget yrke på 1600-talet? | 0) Madrid / 1) Venedig / 2) Paris / 3) London

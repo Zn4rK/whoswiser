@@ -1,0 +1,15 @@
+{
+ "duplicates": [
+  {
+   "keep": "natc-0147",
+   "drop": "geof-0166",
+   "note": "Reversed: the Nile flows north."
+  },
+  {
+   "keep": "hisa-0081",
+   "drop": "ryme-0064",
+   "note": "Both: Lutetia is Paris."
+  }
+ ],
+ "giveaways": []
+}

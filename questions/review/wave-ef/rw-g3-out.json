@@ -1,0 +1,322 @@
+[
+ {
+  "id": "forf-0031",
+  "question": "Vad var pygg i gammal engelska, ett ord som enligt en teori gett sparbössan dess vanliga form?"
+ },
+ {
+  "id": "forf-0036",
+  "question": "Vad hette sparbankernas egna uttagsautomater, som konkurrerade med affärsbankernas?"
+ },
+ {
+  "id": "forf-0052",
+  "question": "Vad kallas avgiften man betalar till banken när man köper aktier?"
+ },
+ {
+  "id": "forf-0065",
+  "question": "Vem utser vd:n i ett aktiebolag?"
+ },
+ {
+  "id": "forf-0091",
+  "question": "Vid vilken trafikplats i Stockholm lyser den gamla ljusreklamen för Stomatol?"
+ },
+ {
+  "id": "forf-0132",
+  "question": "Vilken butikskedja startade mannen bakom H&M redan 1943?"
+ },
+ {
+  "id": "forf-0152",
+  "question": "Vad syftar siffran 30 på i OMXS30?"
+ },
+ {
+  "id": "forf-0160",
+  "question": "Vad hände med revisionsfirman Arthur Andersen efter redovisningsskandalen i början av 2000-talet?"
+ },
+ {
+  "id": "forf-0173",
+  "question": null
+ },
+ {
+  "id": "forf-0192",
+  "question": "Vad sålde försäljaren som kom till bröderna McDonalds restaurang och sedan byggde upp kedjan?"
+ },
+ {
+  "id": "forf-0211",
+  "question": "Vem tjänar mest på att priserna i hela ekonomin oväntat faller?"
+ },
+ {
+  "id": "forf-0233",
+  "question": "Vad händer med en sak som lämnats som säkerhet för ett lån, om lånet inte betalas tillbaka?"
+ },
+ {
+  "id": "forf-0240",
+  "question": "Vilken färg har dagens svenska tjugokronorssedel?"
+ },
+ {
+  "id": "forf-0248",
+  "question": "Vad finns i La Grande Epicerie, en del av varuhuset Le Bon Marché?"
+ },
+ {
+  "id": "geoa-0024",
+  "question": null
+ },
+ {
+  "id": "geoa-0212",
+  "question": "Vilken stäppsjö ligger i östra Österrike?"
+ },
+ {
+  "id": "geob-0022",
+  "question": "SKIP"
+ },
+ {
+  "id": "geoe-0017",
+  "question": "Vad heter den vita basilikan som tronar på en kulle i norra Paris?"
+ },
+ {
+  "id": "geoe-0034",
+  "question": "Vad betyder stadsnamnet Anchorage på svenska?"
+ },
+ {
+  "id": "geoe-0045",
+  "question": "Vad visar den berömda Weltzeituhr i Berlin?"
+ },
+ {
+  "id": "geoe-0081",
+  "question": "Vad har man brutit i berget vid Hallstatt i nästan 3 000 år?"
+ },
+ {
+  "id": "geoe-0086",
+  "question": "Vilken huvudstad bildades 1873 när tre städer slogs samman?"
+ },
+ {
+  "id": "geoe-0095",
+  "question": "På vilken sida av Istanbul ligger stadsdelen Üsküdar?"
+ },
+ {
+  "id": "geoe-0102",
+  "question": "Vad hette Volgograd under tsartiden?"
+ },
+ {
+  "id": "geoe-0139",
+  "question": "Vad kallas det tunna molntäcket som ibland lägger sig över Taffelberget?"
+ },
+ {
+  "id": "geoe-0201",
+  "question": "Vad har sedan 1800-talet sålts längs en del av La Rambla och gett den delen namn?"
+ },
+ {
+  "id": "geoe-0233",
+  "question": "Vad räknas från torget Puerta del Sol?"
+ },
+ {
+  "id": "geoe-0247",
+  "question": "Vad betyder stadsnamnet Chiang Mai?"
+ },
+ {
+  "id": "geof-0086",
+  "question": null
+ },
+ {
+  "id": "geof-0130",
+  "question": "Mellan vilka två länder är Baskien uppdelat?"
+ },
+ {
+  "id": "geof-0207",
+  "question": "Ungefär hur bred är Doverkanalen där den är som smalast?"
+ },
+ {
+  "id": "geof-0232",
+  "question": "I vilken bergskedja rinner floden Rhen upp?"
+ },
+ {
+  "id": "hisb-0031",
+  "question": "Vilket krig utlöstes av ett protestantiskt uppror i Prag 1618?"
+ },
+ {
+  "id": "hisb-0045",
+  "question": "Vilket kompani ägde lasten som förstördes vid protesten i Bostons hamn 1773?"
+ },
+ {
+  "id": "hisc-0233",
+  "question": "Vilket brittiskt jaktplan sattes in i större antal än Spitfire sommaren 1940?"
+ },
+ {
+  "id": "hisd-0197",
+  "question": "Vilket krigsfartyg sänktes av en brittisk ubåt under Falklandskriget?"
+ },
+ {
+  "id": "hise-0010",
+  "question": "Vad för bönderna i det gamla Egypten berodde på hur stor årets översvämning blev?"
+ },
+ {
+  "id": "hise-0060",
+  "question": "Vem var Ned Ludd?"
+ },
+ {
+  "id": "hise-0097",
+  "question": "Vad användes de tidigaste skrivtecknen i Mesopotamien till?"
+ },
+ {
+  "id": "hise-0128",
+  "question": "Hur kunde man handla med tulpanlökar på vintern under tulpanmanin?"
+ },
+ {
+  "id": "hise-0146",
+  "question": "Hur länge kunde ett prov i det gamla Kinas statliga examenssystem pågå?"
+ },
+ {
+  "id": "hise-0186",
+  "question": "Vilket yrke hade Joseph Paxton haft innan han ritade sitt berömda jättelika glashus?"
+ },
+ {
+  "id": "hise-0224",
+  "question": "Varför behövde Storbritannien på 1780-talet en ny plats att skicka straffångar till?"
+ },
+ {
+  "id": "hise-0245",
+  "question": "Hur spreds digerdöden västerut från Asien?"
+ },
+ {
+  "id": "hisf-0017",
+  "question": "Vilket djur från Kenya väckte stor uppståndelse vid Kinas kejserliga hov på 1400-talet?"
+ },
+ {
+  "id": "hisf-0028",
+  "question": "Vad letade Columbus egentligen efter när han kom till Amerika?"
+ },
+ {
+  "id": "hisf-0053",
+  "question": "Vad begärde Francisco Pizarro i lösen för den härskare han tagit till fånga 1532?"
+ },
+ {
+  "id": "hisf-0059",
+  "question": "I vilken berömd sal undertecknades fredsfördraget med Tyskland 1919?"
+ },
+ {
+  "id": "hisf-0063",
+  "question": "Vad gjorde Franz Ferdinands chaufför strax före de dödliga skotten 1914?"
+ },
+ {
+  "id": "hisf-0067",
+  "question": "Vad började en amerikansk pilot släppa till barnen under luftbron 1948?"
+ },
+ {
+  "id": "hisf-0076",
+  "question": null
+ },
+ {
+  "id": "hisf-0077",
+  "question": "Varför byggde Östtyskland Berlinmuren?"
+ },
+ {
+  "id": "hisf-0086",
+  "question": "Hur länge varade hundraårskriget?"
+ },
+ {
+  "id": "hisf-0087",
+  "question": "Vad fick kriget mellan Israel och dess grannländer i juni på 1960-talet sitt namn efter?"
+ },
+ {
+  "id": "hisf-0094",
+  "question": "Vilka låg begravda i det praktfulla Osebergsskeppet?"
+ },
+ {
+  "id": "hisf-0095",
+  "question": "Vad greps Guy Fawkes tillsammans med 1605?"
+ },
+ {
+  "id": "hisf-0096",
+  "question": "Vad förstörde en stor del av den spanska armadan på vägen hem?"
+ },
+ {
+  "id": "hisf-0097",
+  "question": "Vad betyder namnet Mayflower?"
+ },
+ {
+  "id": "hisf-0098",
+  "question": "Vad fick Napoleon att vänta med anfallet på morgonen vid Waterloo?"
+ },
+ {
+  "id": "hisf-0099",
+  "question": null
+ },
+ {
+  "id": "hisf-0100",
+  "question": null
+ },
+ {
+  "id": "hisf-0101",
+  "question": "Vad rev Pariskommunen eftersom det hyllade Napoleons segrar?"
+ },
+ {
+  "id": "hisf-0115",
+  "question": "Vilken uppgift hade La Malinche under erövringen av Mexiko?"
+ },
+ {
+  "id": "hisf-0118",
+  "question": "Vad betyder namnet Cusco på quechua?"
+ },
+ {
+  "id": "hisf-0120",
+  "question": "Vad gjorde många länder på 1700-talet för att slippa barbareskstaternas sjörövare?"
+ },
+ {
+  "id": "hisf-0121",
+  "question": "Vad rullade osmanerna över land på stockar under belägringen av Konstantinopel?"
+ },
+ {
+  "id": "hisf-0122",
+  "question": "Vad byggde ingenjören Urban åt sultanen inför angreppet på Konstantinopel?"
+ },
+ {
+  "id": "hisf-0154",
+  "question": null
+ },
+ {
+  "id": "hisf-0160",
+  "question": "Vad hade Sovjetunionen placerat på Kuba som utlöste Kubakrisen?"
+ },
+ {
+  "id": "hisf-0164",
+  "question": "Vilken tidigare president blev vicepresident när Nelson Mandela tog över?"
+ },
+ {
+  "id": "hisf-0188",
+  "question": "Vad sades 1857 års nya gevärspatroner vara insmorda med, till soldaternas stora ilska?"
+ },
+ {
+  "id": "hisf-0205",
+  "question": null
+ },
+ {
+  "id": "hisf-0209",
+  "question": "Vad hällde arkeologer i hålrummen i askan efter Vesuvius offer för att få fram deras former?"
+ },
+ {
+  "id": "hisf-0212",
+  "question": "Vad hände med Nansens polarskepp när isen klämde åt om skrovet?"
+ },
+ {
+  "id": "hisf-0213",
+  "question": "På vilket korallrev gick James Cooks skepp på grund 1770?"
+ },
+ {
+  "id": "hisf-0223",
+  "question": "Vad var så fruktat med vapnet grekisk eld?"
+ },
+ {
+  "id": "hisf-0227",
+  "question": "Vad hade Tutankhamon omkring 130 av med sig i döden, kanske för att han hade ont när han gick?"
+ },
+ {
+  "id": "hisf-0234",
+  "question": null
+ },
+ {
+  "id": "hisf-0250",
+  "question": "Vilken tro hade hugenotterna?"
+ },
+ {
+  "id": "kona-0225",
+  "question": "Av vilket material är det berömda verket Tänkaren gjort?"
+ }
+]

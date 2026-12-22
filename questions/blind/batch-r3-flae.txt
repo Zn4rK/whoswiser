@@ -1,0 +1,250 @@
+flae-0001 [Lärda ord] Vad heter läran om flaggor, fanor och standar? | 0) Numismatik / 1) Heraldik / 2) Vexillologi / 3) Filateli
+flae-0002 [Flaggans delar] Vad kallas fältet i flaggans övre hörn, närmast stången? | 0) Kvarter / 1) Kommun / 2) Kanton / 3) Kartusch
+flae-0003 [Flaggord] Vad kallas en flagga som bara har två färgfält? | 0) Trikolor / 1) Standar / 2) Monokrom / 3) Bikolor
+flae-0004 [Till sjöss] Vad heter den flagga som förs på en stake i fören på örlogsfartyg? | 0) Gös / 1) Banderoll / 2) Standar / 3) Stormflagga
+flae-0005 [Blåsigt värre] Hur skiljer sig en stormflagga från en vanlig flagga? | 0) Den är mindre / 1) Den är längre / 2) Den är enfärgad / 3) Den är utan lina
+flae-0006 [Tumregeln] Hur lång bör en flagga vara jämfört med sin flaggstång, enligt en vanlig tumregel? | 0) Hälften / 1) En fjärdedel / 2) Två tredjedelar / 3) En tiondel
+flae-0007 [I sorg] Hur gör man först när en flagga ska hissas på halv stång? | 0) Viker den dubbel / 1) Fäster ett svart band / 2) Hissar den till hälften / 3) Hissar den i topp
+flae-0008 [Seden till sjöss] Var har seden att flagga på halv stång sitt ursprung? | 0) Vid hovet / 1) Till sjöss / 2) I kyrkan / 3) På slott
+flae-0009 [Flaggvakten] Vilken tid på morgonen hissas flaggan i svenska Försvarsmakten under sommarhalvåret? | 0) Klockan 7 / 1) Klockan 8 / 2) Klockan 6 / 3) Klockan 9
+flae-0010 [Dygnet runt] Vad krävs enligt amerikansk sed för att flaggan ska få vara hissad hela natten? | 0) Att den vaktas av soldater / 1) Att det är krig / 2) Att den är halvt nedhalad / 3) Att den är upplyst
+flae-0011 [Kiruna] Varför halas flaggan ned redan före lunch under midvintern i Kiruna, enligt Försvarsmaktens regler? | 0) Vinden är för stark / 1) Personalen har lov / 2) Solen går inte upp / 3) Det är för kallt
+flae-0012 [Flaggkung] Vilken svensk grosshandlare skänkte bort tusentals flaggor 1916? | 0) Johan Petter Åhlén / 1) Lars Magnus Ericsson / 2) Ivar Kruger / 3) Josef Sachs
+flae-0013 [Riddarnas tid] Vad visade ett medeltida baner vanligtvis? | 0) Kyrkans kors / 1) Kungens porträtt / 2) Ägarens vapen / 3) Landets karta
+flae-0014 [På tvären] Hur hänger tyget på ett standar? | 0) Från en vågrät stång / 1) Från en lansspets / 2) Från en lodrät stång / 3) Från en lina
+flae-0015 [Fyrkantigt] Vilken form har de svenska landskapens officiella flaggor? | 0) Avlång / 1) Kvadratisk / 2) Trekantig / 3) Tretungad
+flae-0016 [Vapen på duk] Vad kallas en flagga vars motiv helt och hållet är en sköld ur ett heraldiskt vapen? | 0) Korsflagga / 1) Signalflagga / 2) Statsflagga / 3) Vapenflagga
+flae-0017 [Vimplar] Vilken färg har den traditionella vimpeln i Nederländerna? | 0) Grön / 1) Vit / 2) Orange / 3) Blå
+flae-0018 [Hemma hos] Vad visar man i Finland genom att hissa husbondsvimpeln? | 0) Att huset är till salu / 1) Att man är hemma / 2) Att man är bortrest / 3) Att man fyller år
+flae-0019 [Kors och tvärs] Vad utmärker ett grekiskt kors? | 0) Det har tre tvärslåar / 1) Armarna är snedställda / 2) Alla armar är lika långa / 3) Nedre armen är längst
+flae-0020 [Nordiska kors] Åt vilket håll är korset förskjutet i de nordiska ländernas flaggor? | 0) Uppåt / 1) Bort från flaggstången / 2) Nedåt / 3) Mot flaggstången
+flae-0021 [Norden i norr] Vilken brittisk ögrupp har ett vitt nordiskt kors på blå botten i sin flagga? | 0) Shetlandsöarna / 1) Hebriderna / 2) Scillyöarna / 3) Kanalöarna
+flae-0022 [Orkney] Vilka två rikens symboler har gett rött och gult till Orkneyöarnas flagga? | 0) England och Danmark / 1) Skottland och Norge / 2) Irland och Spanien / 3) Wales och Sverige
+flae-0023 [Kalmarunionen] Hur såg flaggan ut som förknippas med Kalmarunionen? | 0) Rött kors på gul botten / 1) Gult kors på blå botten / 2) Vitt kors på röd botten / 3) Blått kors på vit botten
+flae-0024 [Unionstiden] Vad kallades det svensk-norska unionsmärket i flaggan i folkmun? | 0) Köttbullen / 1) Smörgåsbordet / 2) Fruktsalladen / 3) Sillsallaten
+flae-0025 [Sorgkanten] Vilket land tog 1899 bort unionsmärket ur sin handelsflagga? | 0) Finland / 1) Sverige / 2) Danmark / 3) Norge
+flae-0026 [Tretungat] Vilka använder den tretungade svenska flaggan? | 0) Försvarsmakten / 1) Kommunerna / 2) Kyrkan / 3) Skolorna
+flae-0027 [Bevarad skatt] I vilken stad förvaras den äldsta kända bevarade svenska flaggan? | 0) Stockholm / 1) Moskva / 2) Köpenhamn / 3) Amsterdam
+flae-0028 [Legenden] Vilken kung såg enligt legenden ett gult kors på himlen och skapade Sveriges flagga? | 0) Magnus Ladulås / 1) Gustav Vasa / 2) Erik den helige / 3) Olof Skötkonung
+flae-0029 [Unionen slut] När blev den svenska flaggans blå färg ljusare enligt en ny lag? | 0) 1906 / 1) 1974 / 2) 1945 / 3) 1814
+flae-0030 [Pest ombord] Vilket folkligt namn hade förr den flagga som visade att ett fartyg låg i karantän? | 0) Nödflagga / 1) Pestflagga / 2) Råttflagga / 3) Dödsflagga
+flae-0031 [Signalbokstäver] Vilka två bokstäver har signalflaggor med kluvna tungor i stället för rektangulär form? | 0) M och N / 1) A och B / 2) X och Y / 3) S och O
+flae-0032 [Nöd till sjöss] Vad betyder det när ett fartyg hissar signalflaggorna N och C tillsammans? | 0) Trevlig resa / 1) Jag har lots ombord / 2) Jag är i nöd / 3) Välkommen ombord
+flae-0033 [Fest i hamnen] Vad hissas från för till akter när ett fartyg har så kallad stor flaggning? | 0) Alla signalflaggor / 1) En jättelik nationsflagga / 2) Vita lakan / 3) Alla nordiska flaggor
+flae-0034 [Svarsvimpeln] Var hissas svarsvimpeln när ett fartyg har sett en signal men ännu inte tolkat den? | 0) I topp / 1) Under vattenlinjen / 2) I fören / 3) På halv stång
+flae-0035 [Flaggskeppet] Varför fick ett flaggskepp sitt namn? | 0) Det fraktade flaggor / 1) Det hade landets största flagga / 2) Befälhavarens flagga vajade där / 3) Det var målat i flaggans färger
+flae-0036 [Krigslist] Från vilken miljö kommer uttrycket att gå ”under falsk flagg”? | 0) Teatern / 1) Sjökriget / 2) Hästsporten / 3) Bergsbestigningen
+flae-0037 [Rederier] Vad menas med att ett rederi flaggar ut ett fartyg? | 0) Det säljs som skrot / 1) Det målas om i nya färger / 2) Det lämnar hamnen / 3) Det registreras i ett annat land
+flae-0038 [Pirater] Vad betydde det när sjörövare hissade en blodröd flagga i stället för en svart? | 0) De gav upp / 1) De hade sjukdom ombord / 2) Ingen skulle skonas / 3) De ville förhandla
+flae-0039 [Ord från havet] Vilken fransk färgbeteckning kan ligga bakom namnet Jolly Roger? | 0) Rouge, röd / 1) Noir, svart / 2) Blanc, vit / 3) Bleu, blå
+flae-0040 [Rättvisa åt alla] Hur valdes färgerna på den olympiska flaggan? | 0) De är Greklands antika färger / 1) Minst en finns i varje lands flagga / 2) De kommer från Paris stadsvapen / 3) De lottades fram
+flae-0041 [Världskartan] Från vilken punkt på jorden ses världskartan i FN:s emblem? | 0) New York / 1) Nordpolen / 2) Ekvatorn / 3) Sydpolen
+flae-0042 [Försvarsalliansen] Vilket navigationsmotiv finns på Natos flagga? | 0) Kompassros / 1) Fyr / 2) Sextant / 3) Ankare
+flae-0043 [Alliansens hav] Vad symboliserar den mörkblå bakgrunden på Natos flagga? | 0) Atlanten / 1) Natthimlen / 2) Östersjön / 3) Medelhavet
+flae-0044 [Nordiskt samarbete] Vilken fågel finns på Nordiska rådets flagga? | 0) Trana / 1) Örn / 2) Uggla / 3) Svan
+flae-0045 [EU:s ursprung] Vilken organisation tog ursprungligen fram den flagga som EU använder? | 0) FN / 1) Nato / 2) Europarådet / 3) Europeiska centralbanken
+flae-0046 [Förkastat förslag] Vilken symbol ratades till Europaflaggan efter invändningar från Turkiet? | 0) En örn / 1) En krona / 2) En duva / 3) Ett kors
+flae-0047 [På resande fot] Vad finns i mitten av den romska flaggan? | 0) En häst / 1) Ett hjul / 2) En sol / 3) En fiol
+flae-0048 [Pride] Vem skapade regnbågsflaggan som blev symbol för hbtq-rörelsen? | 0) Elton John / 1) Keith Haring / 2) Gilbert Baker / 3) Andy Warhol
+flae-0049 [Regnbågen] Hur många färger har den regnbågsflagga som blivit standard i prideparader sedan 1979? | 0) Åtta / 1) Fem / 2) Sex / 3) Sju
+flae-0050 [Borttagen färg] Varför försvann den rosa färgen tidigt från prideflaggan? | 0) Den bleknade i solen / 1) Den var svår att trycka på tyg / 2) Den förbjöds i lag / 3) Den liknade rött för mycket
+flae-0051 [Pastell] Vilka färger har transflaggan? | 0) Ljusblått, rosa och vitt / 1) Gult, vitt och lila / 2) Lila, vitt och grönt / 3) Orange, vitt och rosa
+flae-0052 [Italiensk regnbåge] Vad betyder ordet PACE, som står på den italienska regnbågsflaggan? | 0) Påsk / 1) Fart / 2) Vänskap / 3) Fred
+flae-0053 [Anderna] Vilka representeras av den kvadratiska regnbågsrutiga flaggan wiphala? | 0) Chiles fiskare / 1) Patagoniens fårherdar / 2) Amazonas gummiarbetare / 3) Andernas ursprungsfolk
+flae-0054 [Handla tillsammans] Vilken rörelse använde regnbågsflaggan som officiell symbol mellan 1921 och 2001? | 0) Röda Korset / 1) Kooperationen / 2) Scouterna / 3) Nykterhetsrörelsen
+flae-0055 [På racerbanan] Vad måste en racerförare göra när svart flagga visas? | 0) Öka farten / 1) Köra om till höger / 2) Köra in i depån / 3) Släcka lyktorna
+flae-0056 [Flaggor i spel] Vad gör man i flaggfotboll i stället för att tackla bollbäraren? | 0) Rycker loss en flagga / 1) Kastar en flagga / 2) Springer runt en flagga / 3) Viftar med en flagga
+flae-0057 [Efter matchen] Vad betyder det när Chicago Cubs hissar en flagga med bokstaven W? | 0) Biljetterna är slut / 1) Matchen är inställd / 2) Laget har vunnit / 3) Laget har förlorat
+flae-0058 [Skolans flagga] Vad arbetar en skola med som har fått certifieringen Grön Flagg? | 0) Skolmat / 1) Idrott / 2) Hållbar utveckling / 3) Trafiksäkerhet
+flae-0059 [Neutral form] Vilken neutral symbol finns vid sidan av röda korset och röda halvmånen? | 0) Röda kristallen / 1) Röda cirkeln / 2) Röda hjärtat / 3) Röda stjärnan
+flae-0060 [Ombytta färger] Vilket lands flagga med ombytta färger är förebild för Röda Korsets märke? | 0) Georgien / 1) Schweiz / 2) England / 3) Danmark
+flae-0061 [Kristen symbol] Vilket djur bär segerfanan på många kristna bilder? | 0) Ett lejon / 1) Ett lamm / 2) En duva / 3) En åsna
+flae-0062 [Arbetare och bönder] Vilka symboliserar hammaren i Sovjetunionens flagga? | 0) Soldaterna / 1) Bönderna / 2) Studenterna / 3) Arbetarna
+flae-0063 [Oväntad plats] Vilket land i Alperna har en örn med hammare och skära i sitt statsvapen? | 0) Österrike / 1) Schweiz / 2) Italien / 3) Slovenien
+flae-0064 [Moskva 1991] Vilken byggnad i Moskva halades Sovjetunionens flagga ned från i december 1991? | 0) Varuhuset GUM / 1) Bolsjojteatern / 2) Lomonosovuniversitetet / 3) Kreml
+flae-0065 [Berlin 1945] Vad var flaggan sydd av i den berömda bilden av en sovjetisk soldat på Riksdagshuset 1945? | 0) Lakan / 1) Bordsdukar / 2) Uniformer / 3) Gardiner
+flae-0066 [Slitna flaggor] Hur gör sig scouter i USA av med uttjänta amerikanska flaggor? | 0) De skickas till Vita huset / 1) De klipps i remsor / 2) De grävs ned i skogen / 3) De bränns under en ceremoni
+flae-0067 [Sömmerskan] Vem sydde enligt traditionen den första amerikanska flaggan? | 0) Abigail Adams / 1) Harriet Tubman / 2) Betsy Ross / 3) Martha Washington
+flae-0068 [Trikoloren] Under vilken händelse fick Frankrike sin blå-vit-röda trikolor? | 0) Hundraårskriget / 1) Franska revolutionen / 2) Krimkriget / 3) Första världskriget
+flae-0069 [Belgiskt djur] Vilket djur i Brabants vapen har gett Belgiens flagga dess färger? | 0) Ett lejon / 1) En björn / 2) En tupp / 3) En örn
+flae-0070 [Färgsaknad] Vilket av dessa länder har ingen blå färg i sin nationsflagga? | 0) Tyskland / 1) Frankrike / 2) Ryssland / 3) Nederländerna
+flae-0071 [Kejsartiden] Vilka färger hade Nordtyska förbundets flagga på Bismarcks tid? | 0) Rött, gult och blått / 1) Svart, gult och grönt / 2) Svart, vitt och rött / 3) Vitt, blått och rött
+flae-0072 [Delat Tyskland] Vilka två verktyg fanns på Östtysklands flagga? | 0) Plog och yxa / 1) Hammare och skära / 2) Spade och tång / 3) Hammare och passare
+flae-0073 [Spanska färger] Vilka två färger dominerar Spaniens flagga? | 0) Rött och gult / 1) Blått och gult / 2) Rött och vitt / 3) Rött och grönt
+flae-0074 [Portugisiska färger] Vilka två färger har fälten i Portugals flagga? | 0) Gult och rött / 1) Svart och gult / 2) Blått och vitt / 3) Grönt och rött
+flae-0075 [Alpfärger] Vilka två färger har Österrikes flagga? | 0) Svart och gult / 1) Rött och vitt / 2) Blått och vitt / 3) Grönt och vitt
+flae-0076 [Överst] Vilken färg är överst i Ukrainas flagga? | 0) Vitt / 1) Gult / 2) Rött / 3) Blått
+flae-0077 [Överst i väst] Vilken färg är överst i Nederländernas flagga? | 0) Blått / 1) Vitt / 2) Rött / 3) Orange
+flae-0078 [Nästan tvillingar] Vilket land har en flagga som liknar Nederländernas men med ljusare blå färg? | 0) Slovenien / 1) Luxemburg / 2) Paraguay / 3) Kroatien
+flae-0079 [Upp och ned] Vilket land har en flagga som är Polens upp och ned? | 0) Indonesien / 1) Peru / 2) Österrike / 3) Danmark
+flae-0080 [Prag] Varför fick Tjeckoslovakien en blå triangel på sin flagga 1920? | 0) Kungen önskade det / 1) Den röda färgen tog slut / 2) Den var lik Polens flagga / 3) Man firade Donau
+flae-0081 [Slaviska färger] Vilka tre färger kallas de panslaviska? | 0) Rött, gult och grönt / 1) Blått, gult och vitt / 2) Rött, vitt och blått / 3) Svart, vitt och rött
+flae-0082 [Aposteln till sjöss] Vilka använder den vita Andreasflaggan med ett blått kryss? | 0) Grekiska kyrkan / 1) Ryska flottan / 2) Skotska parlamentet / 3) Finska posten
+flae-0083 [Hål i mitten] Vad gjorde ungrare med flaggan under upproret 1956? | 0) Sydde på en krona / 1) Vände den upp och ned / 2) Klippte hål i den / 3) Målade den svart
+flae-0084 [Bukarest] Vilket land har Rumäniens färger blått, gult och rött men med ett statsvapen i mitten? | 0) Ungern / 1) Moldavien / 2) Bulgarien / 3) Slovakien
+flae-0085 [Grekiska färger] Vilka två färger har Greklands flagga? | 0) Blått och vitt / 1) Rött och vitt / 2) Grönt och vitt / 3) Blått och gult
+flae-0086 [I hörnet] Vad finns i det övre hörnet på Greklands flagga? | 0) En gul sol / 1) En olivkvist / 2) En vit stjärna / 3) Ett vitt kors
+flae-0087 [Fredens ö] Vilka kvistar finns under kartan på Cyperns flagga? | 0) Olivkvistar / 1) Ekkvistar / 2) Lagerkvistar / 3) Granris
+flae-0088 [Metallisk karta] Vilken metall står kartans färg för på Cyperns flagga? | 0) Brons / 1) Järn / 2) Guld / 3) Koppar
+flae-0089 [Balkan] Vad står de sex stjärnorna på Kosovos flagga för? | 0) Landets floder / 1) Fallna hjältar / 2) Grannländerna / 3) Landets största folkgrupper
+flae-0090 [Grannfejd] Vilket grannland protesterade mot solen på Nordmakedoniens första flagga? | 0) Serbien / 1) Albanien / 2) Grekland / 3) Bulgarien
+flae-0091 [Kronan på verket] Vad lade Liechtenstein till på sin flagga 1937, efter förväxlingen vid OS? | 0) En krona / 1) En stjärna / 2) Ett lejon / 3) Ett kors
+flae-0092 [Medelhavsporten] Vilket föremål hänger under borgen på Gibraltars flagga? | 0) En klocka / 1) Ett ankare / 2) En nyckel / 3) Ett svärd
+flae-0093 [Påvens färger] Vilka två färger har Vatikanstatens flagga? | 0) Rött och vitt / 1) Gult och vitt / 2) Rött och gult / 3) Blått och vitt
+flae-0094 [Tre i en] Vilka tre helgon representeras av korsen i den brittiska unionsflaggan? | 0) Georg, Edvard och Andreas / 1) Georg, Andreas och Patrik / 2) Andreas, David och Johannes / 3) Georg, David och Patrik
+flae-0095 [Smeknamnet] Vad är egentligen en ”jack”, som gett Union Jack dess namn? | 0) En flagga i fartygets för / 1) En flaggstångsknopp / 2) En sjömansjacka / 3) En kunglig budbärare
+flae-0096 [Drakfärg] Vilken färg har draken på Wales flagga? | 0) Grön / 1) Guld / 2) Svart / 3) Röd
+flae-0097 [Korsets innebörd] Hur många små kors omger det stora korset på Georgiens flagga? | 0) Två / 1) Åtta / 2) Fyra / 3) Tre
+flae-0098 [Kaukasus] Vilket kaukasiskt land har en halvmåne och en åttauddig stjärna på flaggan? | 0) Armenien / 1) Georgien / 2) Abchazien / 3) Azerbajdzjan
+flae-0099 [Vävt mönster] Varifrån kommer mönstret närmast stången på Belarus flagga? | 0) Traditionella textilier / 1) Sovjetiska frimärken / 2) Kyrkfönster / 3) Gamla mynt
+flae-0100 [Nordiskt undantag] Vilken av dessa nordiska flaggor saknar kors? | 0) Ålands / 1) Färöarnas / 2) Grönlands / 3) Islands
+flae-0101 [Grönländska färger] Vilka två färger har Grönlands flagga? | 0) Blått och vitt / 1) Rött och vitt / 2) Grönt och vitt / 3) Blått och gult
+flae-0102 [Finska färger] Vad brukar det blå i Finlands flagga sägas stå för? | 0) Friheten / 1) Sjöarna / 2) Himlen / 3) Tsaren
+flae-0103 [Sagofarbrorn] Vilken finländsk författare skrev tidigt om blått och vitt som Finlands färger? | 0) Elias Lönnrot / 1) Johan Ludvig Runeberg / 2) Tove Jansson / 3) Zacharias Topelius
+flae-0104 [Eld och is] Vilka tre element sägs färgerna i Islands flagga stå för? | 0) Eld, is och vatten / 1) Snö, fisk och himmel / 2) Lava, gräs och moln / 3) Jord, luft och eld
+flae-0105 [Republiken Island] Vad hände på Island 1944, samma år som flaggan blev officiell nationsflagga? | 0) Landet blev republik / 1) Andra världskriget tog slut / 2) Landet gick med i Nato / 3) Reykjavik blev huvudstad
+flae-0106 [Danskt namn] Vad betyder efterleden ”brog” i det danska flaggnamnet Dannebrog? | 0) Bro / 1) Kors / 2) Broder / 3) Tygstycke
+flae-0107 [Slagdagen] Vilken dansk festdag firar att flaggan sägs ha fallit från himlen? | 0) Mårtensafton / 1) Grundlagsdagen / 2) Absalonsdagen / 3) Valdemarsdagen
+flae-0108 [Tretungat eller ej] Hur ser den danska statsflaggan ut i den fria änden? | 0) Den har tre tungor / 1) Den är helt rak / 2) Den har två tungor / 3) Den är rundad
+flae-0109 [Öarna i Atlanten] Vilket land ville 1940 att färöiska båtar skulle ha egen flagga, för att skilja dem från danska? | 0) Island / 1) Norge / 2) Storbritannien / 3) USA
+flae-0110 [Havets skum] Vad står den vita färgen i Färöarnas flagga för? | 0) Fårens ull / 1) Havets skum och himlen / 2) Snön på fjällen / 3) Seglen på båtarna
+flae-0111 [Finsk högtid] Vilken helgdag är också Finlands flaggas dag? | 0) Midsommardagen / 1) Nyårsdagen / 2) Trettondagen / 3) Påskdagen
+flae-0112 [Sjätte juni] Vad kallades 6 juni i Sverige innan dagen blev nationaldag 1983? | 0) Sommarens dag / 1) Svenska flaggans dag / 2) Kungadagen / 3) Gustav Vasas dag
+flae-0113 [Bohuslän] Vad står det röda korset för i den nya bohuslänska flaggan från 1996? | 0) Solnedgången / 1) Hummern / 2) Graniten / 3) Sjöbodarna
+flae-0114 [Nordligt] Vilka färger har Tornedalens flagga? | 0) Rött, vitt och grönt / 1) Grönt, vitt och gult / 2) Blått, vitt och rött / 3) Gult, vitt och blått
+flae-0115 [Vita stjärnor] Vad representerar stjärnorna på USA:s flagga? | 0) Presidenterna / 1) Delstaterna / 2) Krigen / 3) De stora städerna
+flae-0116 [Gammalt smeknamn] Vilket av dessa är ett smeknamn på USA:s flagga? | 0) Big Ben / 1) Old Glory / 2) Old Faithful / 3) Old Ironsides
+flae-0117 [För många ränder] Hur många ränder hade USA:s flagga mellan 1795 och 1818? | 0) 48 / 1) 20 / 2) 10 / 3) 15
+flae-0118 [Kanada] Vilka två färger har Kanadas flagga? | 0) Rött och vitt / 1) Rött och gult / 2) Blått och vitt / 3) Grönt och vitt
+flae-0119 [Taggigt] Vad sitter örnen på i Mexikos flagga? | 0) En kaktus / 1) En palm / 2) En sten / 3) En pyramid
+flae-0120 [Lika men olika] Vilket lands flagga liknar Mexikos så mycket att vapnet i mitten behövdes? | 0) Frankrikes / 1) Irlands / 2) Italiens / 3) Portugals
+flae-0121 [Mellan två hav] Vad visar de blå fälten på många centralamerikanska flaggor? | 0) Floderna / 1) Kungahusets färg / 2) Haven på båda sidor / 3) Himlen
+flae-0122 [Helig bok] Vilken bok ligger uppslagen i vapnet på Dominikanska republikens flagga? | 0) Don Quijote / 1) Bibeln / 2) Grundlagen / 3) En psalmbok
+flae-0123 [Fågelperspektiv] Vilken sorts fågel finns i mitten av Dominicas flagga? | 0) En pelikan / 1) En flamingo / 2) En örn / 3) En papegoja
+flae-0124 [Reggaeön] Vilka tre färger har Jamaicas flagga? | 0) Blått, gult och svart / 1) Rött, vitt och grönt / 2) Svart, grönt och gult / 3) Rött, gult och grönt
+flae-0125 [Karibisk sand] Vad står det gula bandet i Bahamas flagga för? | 0) Bananerna / 1) Solen och stränderna / 2) Sjörövarnas skatter / 3) Guldgruvorna
+flae-0126 [Avbrutet skaft] Varför syns bara överdelen av treudden på Barbados flagga? | 0) Den visar brytningen med kolonialtiden / 1) Skaftet blev för dyrt att sy / 2) Den ska likna en krona / 3) Resten är under vattnet
+flae-0127 [Skogen] Vilka två redskap bär männen på Belizes flagga? | 0) Ett spjut och en sköld / 1) En såg och ett nät / 2) En spade och en hacka / 3) En yxa och en åra
+flae-0128 [Karibiska juveler] Vad brukar de tre gröna romberna på Saint Vincent och Grenadinernas flagga kopplas till? | 0) Smeknamnet Antillernas juveler / 1) Tre sockerplantager / 2) Tre vulkaner / 3) Den heliga treenigheten
+flae-0129 [Dold betydelse] Vilket ordenssällskap använder triangeln på Kubas flagga som symbol? | 0) Frimurarna / 1) Tempelriddarna / 2) Odd Fellow / 3) Rotary
+flae-0130 [Två partier] Vad står det röda och det blå fältet i Panamas flagga för? | 0) Två provinser / 1) Två politiska partier / 2) Två hav / 3) Två floder
+flae-0131 [Argentinska färger] Vilka två färger har ränderna i Argentinas flagga? | 0) Rött och vitt / 1) Ljusblått och vitt / 2) Grönt och gult / 3) Mörkblått och gult
+flae-0132 [Solen från fickan] Varifrån kopierades solen på Argentinas flagga? | 0) Landets första mynt / 1) Ett frimärke / 2) En spansk altartavla / 3) Inkafolkets tempel
+flae-0133 [Stjärnor över Rio] Vad representerar varje stjärna på Brasiliens flagga? | 0) En president / 1) En flod / 2) En fotbollstitel / 3) En delstat eller ett område
+flae-0134 [Regnskog] Vad brukar den gröna färgen i Brasiliens flagga sägas stå för? | 0) Fotbollsplanerna / 1) Kaffet / 2) Regnskogen / 3) Havet
+flae-0135 [Ensam stjärna] Vilket av dessa länder har en stjärna på sin nationsflagga? | 0) Argentina / 1) Colombia / 2) Chile / 3) Peru
+flae-0136 [Hästen vänder] Åt vilket håll springer hästen på Venezuelas flagga sedan 2006? | 0) Rakt fram / 1) Åt höger / 2) Uppåt / 3) Åt vänster
+flae-0137 [Självständighet] Från vilket lands flagga hämtades idén till Uruguays ränder? | 0) Frankrikes / 1) USA:s / 2) Storbritanniens / 3) Greklands
+flae-0138 [Förebilden] Varför blev Etiopien en förebild för andra afrikanska länders flaggor? | 0) Det hade inte koloniserats / 1) Det låg vid ekvatorn / 2) Det hade flest invånare / 3) Det hade de rikaste guldgruvorna
+flae-0139 [Jamaicansk länk] Vilken rörelse från Jamaica har tagit till sig Etiopiens flaggfärger? | 0) Rastafari / 1) Hare Krishna / 2) Kväkarna / 3) Baptisterna
+flae-0140 [Svart stjärna] Vad kan ha gett Ghana idén till den svarta stjärnan på flaggan? | 0) En romanfigur / 1) Ett fotbollslag / 2) En solförmörkelse / 3) Ett rederi
+flae-0141 [Mot varandra] Vad symboliserar de svarta och vita ränderna på Botswanas flagga? | 0) Zebror på savannen / 1) Kol och salt / 2) Svarta och vita i fred / 3) Natt och dag
+flae-0142 [Bortplockad trumma] Vilken symbol för kungamakten togs bort från Burundis flagga 1966? | 0) En tron / 1) En krona / 2) En spira / 3) En trumma
+flae-0143 [Sköld och spjut] Vad finns mitt på Swazilands (Eswatinis) flagga? | 0) Ett lejon och en krona / 1) En sköld och två spjut / 2) En elefant / 3) En hydda och en palm
+flae-0144 [Stenfågeln] Vad föreställer den gula figuren på Zimbabwes flagga? | 0) En krokodil / 1) En leopard / 2) En fågel / 3) En antilop
+flae-0145 [Bok och hacka] Vad ligger tillsammans med en hacka och ett gevär på Moçambiques flagga? | 0) En hammare / 1) En nyckel / 2) En fisk / 3) En bok
+flae-0146 [Två blir ett] Vilka två områden gick ihop och blandade sina flaggor när Tanzania bildades? | 0) Rwanda och Burundi / 1) Zanzibar och Kenya / 2) Tanganyika och Zanzibar / 3) Tanganyika och Uganda
+flae-0147 [Snett band] I vilken riktning löper de färgade fälten på Seychellernas flagga? | 0) I cirklar / 1) I ett rutmönster / 2) Som strålar från ett hörn / 3) Lodrätt sida vid sida
+flae-0148 [Tio öar] Vad står de tio stjärnorna på Kap Verdes flagga för? | 0) Öarna / 1) Vindarna / 2) Städerna / 3) Upptäcktsresande
+flae-0149 [Två stjärnor] Vad representerar de två svarta stjärnorna på São Tomé och Príncipes flagga? | 0) Sol och måne / 1) Två floder / 2) Två upptäckare / 3) Landets två öar
+flae-0150 [Orange skiva] Vad finns mitt på Nigers orange, vita och gröna flagga? | 0) En svart stjärna / 1) En orange cirkel / 2) En grön palm / 3) Ett blått hjul
+flae-0151 [Nya ränder] Vad lades till på Mauretaniens grön-gula flagga 2017? | 0) Två röda band / 1) En blå cirkel / 2) Tre stjärnor / 3) Ett vitt kors
+flae-0152 [Sjöfararnas arv] Från vilken världsdel har troligen de röda och vita färgerna i Madagaskars flagga kommit? | 0) Australien / 1) Asien / 2) Sydamerika / 3) Europa
+flae-0153 [Färre uddar] Hur många uddar hade stjärnan på Marockos flagga innan den ändrades till fem 1915? | 0) Fyra / 1) Sju / 2) Åtta / 3) Sex
+flae-0154 [Månlandet] Vilket av dessa länder har en halvmåne på sin flagga? | 0) Marocko / 1) Sudan / 2) Algeriet / 3) Egypten
+flae-0155 [Soligt] Vilket av dessa afrikanska länder har en gul sol på sin flagga? | 0) Ghana / 1) Botswana / 2) Kenya / 3) Namibia
+flae-0156 [Kapstaden] Varför valdes en provisorisk ny flagga i Sydafrika 1994? | 0) De första fria valen skulle hållas / 1) Man ordnade OS / 2) En ny kung kröntes / 3) Landet bytte namn
+flae-0157 [Ung nation] Vilken flod symboliserar det blå på Sydsudans flagga? | 0) Kongo / 1) Nilen / 2) Niger / 3) Zambezi
+flae-0158 [Kopparland] Var på flaggan sitter örnen och ränderna i Zambias ovanliga flagga? | 0) I mitten / 1) Längst från stången / 2) Längs nederkanten / 3) Närmast stången
+flae-0159 [Arabiska färger] Vilka fyra färger kallas de panarabiska? | 0) Rött, vitt, svart och grönt / 1) Grönt, gult, vitt och blått / 2) Svart, gult, rött och vitt / 3) Rött, vitt, blått och gult
+flae-0160 [Vår flagga vajar] Mot vilket rike riktades upproret 1916 vars flagga gav de panarabiska färgerna? | 0) Persien / 1) Brittiska imperiet / 2) Osmanska riket / 3) Ryssland
+flae-0161 [Inga pirater här] Varför fick Bahrains röda flagga ett vitt fält 1820? | 0) För att synas i öknen / 1) För att hedra en vit häst / 2) För att likna Danmarks / 3) För att inte tas för sjörövare
+flae-0162 [Solblekt] Vad sägs ligga bakom den vinröda färgen i Qatars flagga? | 0) Rött färgämne i stark sol / 1) Kungens favoritvin / 2) Dadlar i färgbadet / 3) Rost från fartyg
+flae-0163 [Text på duken] Vad står det på Iraks flagga? | 0) Bagdad för evigt / 1) Leve republiken / 2) Fred åt alla / 3) Gud är större
+flae-0164 [Rätt sida] På vilken sida ska flaggstången vara när man ser framsidan av Iraks flagga? | 0) Till höger / 1) Till vänster / 2) Det spelar ingen roll / 3) Ovanför
+flae-0165 [Före revolutionen] Vad fanns i mitten av Irans flagga före revolutionen 1979? | 0) En krona och ett svärd / 1) En påfågel / 2) Ett lejon och en sol / 3) En ros och en måne
+flae-0166 [Helig färg] Vilken färg förknippas särskilt med islam och finns därför på många muslimska länders flaggor? | 0) Lila / 1) Grön / 2) Gul / 3) Blå
+flae-0167 [Neutralt träd] Varför valdes ett träd till Libanons flagga? | 0) Det var en kunglig gåva / 1) Landet lever på virke / 2) Det är religiöst neutralt / 3) Det var lätt att sy
+flae-0168 [Röda fanor] Vilken politisk rörelse förknippas den röda färgen i Kinas flagga med? | 0) Monarkismen / 1) Socialismen / 2) Anarkismen / 3) Liberalismen
+flae-0169 [Taipei] Vad finns i det blå hörnet på Taiwans flagga? | 0) En vit sol / 1) En gul drake / 2) En röd stjärna / 3) En vit måne
+flae-0170 [Kinesisk visdom] Från vilken bok kommer de svarta strecken i hörnen på Sydkoreas flagga? | 0) Tao te ching / 1) Mahabharata / 2) Koranen / 3) I Ching
+flae-0171 [Balans] Vilken välkänd kinesisk symbol liknar cirkeln på Sydkoreas flagga? | 0) Den tama draken / 1) Yin och yang / 2) Fu, lycka / 3) Den gyllene lotusen
+flae-0172 [Upp och ned-varning] Vad betyder det när Filippinerna visar sin flagga med den röda delen överst? | 0) Det är nationaldag / 1) En storm närmar sig / 2) Presidenten är bortrest / 3) Landet är i krig
+flae-0173 [Tre stjärnor] Vad står de tre stjärnorna på Filippinernas flagga för? | 0) Tre vulkaner / 1) Tre kungar / 2) Tre öområden / 3) Tre religioner
+flae-0174 [Krigsallierade] Varför lade Thailand till blått i flaggan 1917? | 0) För att likna de allierades färger / 1) För att det röda bleknade / 2) För att fira en flod / 3) För att visa landets hav
+flae-0175 [Buddhas träd] Från vilket träd kommer de fyra löven i hörnen på Sri Lankas flagga? | 0) Tebusken / 1) Bodhiträdet / 2) Kokospalmen / 3) Kanelträdet
+flae-0176 [Tricolor på hindi] Vad betyder Tiranga, som Indiens flagga också kallas? | 0) Frihet / 1) Tiger / 2) Trikolor / 3) Hjul
+flae-0177 [Nytt för gammalt] Vad hade solen och månen på Nepals flagga före 1962? | 0) Människoansikten / 1) Svansar / 2) Vingar / 3) Kronor
+flae-0178 [Blå bård] Vilken färg har kanten runt Nepals röda flagga? | 0) Blå / 1) Vit / 2) Grön / 3) Gul
+flae-0179 [Stjärnlöst] Vad är ovanligt med Laos flagga för att vara ett kommunistiskt land? | 0) Den är kvadratisk / 1) Den har ett kors / 2) Den saknar rött / 3) Den saknar stjärna
+flae-0180 [Zodiaken] Vad kan de tolv stjärnorna på Uzbekistans flagga stå för? | 0) Muserna / 1) Stjärntecknen / 2) Timmarna / 3) Apostlarna
+flae-0181 [Olivgrenar i öknen] Vad visar olivkvistarna på Turkmenistans flagga? | 0) Landets oljeexport / 1) Öknens oaser / 2) Landets neutralitet / 3) OS-segrar
+flae-0182 [Krona med stjärnor] Vad finns under de sju stjärnorna på Tadzjikistans flagga? | 0) En båt / 1) En örn / 2) En krona / 3) Ett berg
+flae-0183 [Halvmåne utan islam] Vad ska halvmånen på Singapores flagga stå för i dag? | 0) Fiskelyckan / 1) Ebb och flod / 2) Handeln till sjöss / 3) En ung nation som växer
+flae-0184 [Södern] Vad brukar stjärnbilden Södra korset på en flagga visa? | 0) Att landet är en ö / 1) Att landet ligger på södra halvklotet / 2) Att landet är katolskt / 3) Att landet har fyra delstater
+flae-0185 [Folkets röst] Hur gick det när Nya Zeeland folkomröstade om att byta flagga 2016? | 0) Det blev oavgjort / 1) Den gamla behölls / 2) En ny ormbunke vann / 3) En ny kiwifågel vann
+flae-0186 [Konstnärens spiral] Vilken österrikisk konstnär ritade 1983 en flagga med ormbunksspiral för Nya Zeeland? | 0) Egon Schiele / 1) Friedensreich Hundertwasser / 2) Gustav Klimt / 3) Oskar Kokoschka
+flae-0187 [Commonwealth] Vad heter den stora stjärnan under Union Jack på Australiens flagga? | 0) Kangaroo Star / 1) Captain's Star / 2) Sydney Star / 3) Commonwealth Star
+flae-0188 [Brittiskt arv] Varför har Australien den brittiska flaggan i hörnet av sin egen? | 0) Den köptes på auktion / 1) Landet vann den i krig / 2) Britterna vann en omröstning / 3) Landet var brittisk koloni
+flae-0189 [Union Jack i Stilla havet] Vilket av dessa länder har Union Jack på sin flagga? | 0) Tuvalu / 1) Vanuatu / 2) Samoa / 3) Kiribati
+flae-0190 [Karta i stjärnor] Vad motsvarar stjärnornas placering på Tuvalus flagga? | 0) Kungens födelsetimme / 1) Södra korset / 2) Öarnas lägen / 3) Karlavagnen
+flae-0191 [Krock med korset] Varför bytte Tonga ut sin vita flagga med rött kors på 1860-talet? | 0) Röda Korset fick en likadan / 1) Den syntes dåligt till sjöss / 2) Kungen bytte religion / 3) England protesterade
+flae-0192 [Två identiska] Vad var märkligt med vinnarna i Fijis flaggtävling? | 0) De var båda barn / 1) De bodde i London / 2) Två lämnade in samma förslag / 3) De hade aldrig sett Fiji
+flae-0193 [Ung designer] Vem ritade Papua Nya Guineas flagga? | 0) En brittisk drottning / 1) En 15-årig flicka / 2) En tysk general / 3) En pensionerad pilot
+flae-0194 [Rikedomens tecken] Vad föreställer den krökta gula figuren på Vanuatus flagga? | 0) En vildsvinsbete / 1) En snäcka / 2) En halvmåne / 3) En banan
+flae-0195 [Tolv uddar] Vad står de tolv uddarna i stjärnan på Naurus flagga för? | 0) Lagar / 1) Korallrev / 2) Årets månader / 3) Ursprungliga folkstammar
+flae-0196 [Fyra ögrupper] Varifrån är den ljusblå nyansen i Mikronesiska federationens flagga hämtad? | 0) Bretagnes vapen / 1) Argentinas flagga / 2) FN:s flagga / 3) Italienska flottan
+flae-0197 [Barrträd i havet] Vad finns avbildat på Norfolköns flagga? | 0) En kokospalm / 1) En rumsgran / 2) En eukalyptus / 3) Ett brödfruktträd
+flae-0198 [Skotten på Cooköarna] Hur många stjärnor bildar ringen på Cooköarnas flagga? | 0) 50 / 1) 12 / 2) 7 / 3) 15
+flae-0199 [Bermuda] Vilken bakgrundsfärg gör Bermudas flagga ovanlig bland brittiska områden? | 0) Gul / 1) Lila / 2) Röd / 3) Svart
+flae-0200 [Karibiska djur] Vilka djur bildar en cirkel på Anguillas flagga? | 0) Delfiner / 1) Flygfiskar / 2) Hajar / 3) Sköldpaddor
+flae-0201 [Irländska spår] Vilket musikinstrument på Montserrats flagga visar banden till Irland? | 0) En trumma / 1) En fiol / 2) En harpa / 3) En säckpipa
+flae-0202 [Toppmössa] Vilket plagg blev en symbol för frihet under franska revolutionen och finns i flera länders vapen? | 0) Trekantig hatt / 1) Frygisk mössa / 2) Hög hatt / 3) Vit peruk
+flae-0203 [Nelsons ord] Vad förväntade sig England av varje man, enligt Nelsons berömda flaggsignal vid Trafalgar? | 0) Att han kommer hem / 1) Att han håller tyst / 2) Att han gör sin plikt / 3) Att han aldrig ger upp
+flae-0204 [Armarnas språk] Vad är flaggsemaforering? | 0) Att signalera bokstäver med flaggor / 1) Att vika en flagga / 2) Att väva flaggor för hand / 3) Att samla på flaggor
+flae-0205 [Öst och väst] Vilken färg står för guld när man beskriver flaggor och vapen? | 0) Orange / 1) Vitt / 2) Brunt / 3) Gult
+flae-0206 [Stången] Av vilket material görs de flesta moderna flaggstänger, vid sidan av trä? | 0) Betong / 1) Glasfiber / 2) Koppar / 3) Gjutjärn
+flae-0207 [Toppen] Vad kallas den lilla prydnaden högst upp på en flaggstång? | 0) Krage / 1) Knape / 2) Krona / 3) Knopp
+flae-0208 [Fast lina] Vad kallas beslaget som man virar flagglinan runt på en flaggstång? | 0) Knap / 1) Krok / 2) Kil / 3) Klamp
+flae-0209 [Repslagarens verk] Av vilken växt tillverkades flagglinor förr i tiden? | 0) Halm / 1) Hampa / 2) Bambu / 3) Vass
+flae-0210 [Droppen] Vilken form har knoppen på svenska flaggstänger normalt? | 0) Stjärna / 1) Kub / 2) Droppe / 3) Lökkupol
+flae-0211 [Reklamvind] Varför har många företag flaggor som står på högkant? | 0) De är billigare att trycka / 1) De syns bättre på natten / 2) Lagen kräver det / 3) De vajar lättare i svag vind
+flae-0212 [Hela natten] Vad får sitta uppe i flaggstången dygnet runt, till skillnad från en flagga? | 0) En stormflagga / 1) Ett standar / 2) En gös / 3) En vimpel
+flae-0213 [Dansk sommar] Hur ser den vanliga danska vimpeln ut? | 0) Röd med vitt kors / 1) Vit med rött kors / 2) Röd- och vitrandig / 3) Blå med gult kors
+flae-0214 [Kungens närvaro] Vad visar kungens flagga på Stockholms slott att kungen är? | 0) På semester / 1) I landet / 2) Upptagen i möte / 3) Vid god hälsa
+flae-0215 [Korsets mening] Vad symboliserar korset i de nordiska ländernas flaggor? | 0) Kristendomen / 1) Freden / 2) Handeln / 3) De fyra väderstrecken
+flae-0216 [Engelskt kors] Vilken färg har korset på Englands flagga? | 0) Vitt / 1) Gult / 2) Rött / 3) Blått
+flae-0217 [Gemensam nämnare] Vilka tre färger delar USA, Storbritannien och Frankrike i sina flaggor? | 0) Svart, vitt och rött / 1) Rött, vitt och blått / 2) Grönt, vitt och rött / 3) Rött, gult och blått
+flae-0218 [Mexikanskt] Vilka tre färger har banden i Mexikos flagga? | 0) Gult, blått och rött / 1) Rött, vitt och blått / 2) Grönt, vitt och rött / 3) Svart, rött och gult
+flae-0219 [Snöigt] Vad sägs den vita färgen i Kanadas flagga stå för? | 0) Molnen / 1) Snön / 2) Isbjörnen / 3) Freden
+flae-0220 [Före lönnlövet] Vad hade Kanadas flagga i hörnet innan lönnlövet infördes? | 0) Union Jack / 1) En älg / 2) En bäver / 3) En fransk lilja
+flae-0221 [Europas ring] Vilken färg har stjärnorna på EU:s flagga? | 0) Röda / 1) Silver / 2) Vita / 3) Gula
+flae-0222 [Skräckens duk] Vad var syftet med dödskallar och skelett på sjörövarnas flaggor? | 0) Att hedra döda vänner / 1) Att dölja skeppets namn / 2) Att skrämma offren / 3) Att varna för smitta
+flae-0223 [Vid sidlinjen] Vad har de assisterande domarna i handen under en fotbollsmatch? | 0) Ett måttband / 1) En visselpipa / 2) En megafon / 3) En flagga
+flae-0224 [Månfotot] Vad gör Buzz Aldrin framför USA:s flagga på ett berömt foto från månen? | 0) Honnör / 1) Tummen upp / 2) En bugning / 3) Ett höjdhopp
+flae-0225 [Statens namne] Vems porträtt finns på den amerikanska delstaten Washingtons flagga? | 0) George Washington / 1) Abraham Lincoln / 2) Thomas Jefferson / 3) Benjamin Franklin
+flae-0226 [Ö för ö] Vad står de åtta ränderna på Hawaiis flagga för? | 0) Kungarna / 1) Gudarna / 2) Öarna / 3) Vulkanerna
+flae-0227 [Prärien] Vad är korslagt med en olivkvist på delstaten Oklahomas flagga? | 0) En tomahawk / 1) En pilbåge / 2) En trumpinne / 3) En fredspipa
+flae-0228 [Jordbruksstaten] Vilket redskap finns i tre exemplar på New Jerseys flagga? | 0) Räfsa / 1) Plog / 2) Spade / 3) Lie
+flae-0229 [Turordning] Varför har Missouris flagga 24 stjärnor? | 0) Den bildades den 24 mars / 1) Den har 24 städer / 2) Den blev delstat nummer 24 / 3) Den har 24 floder
+flae-0230 [Rebus på spanska] Vad föreställer åttan i gåtan NO8DO på Sevillas flagga? | 0) En gitarr / 1) Två ringar / 2) En orm / 3) Ett garnnystan
+flae-0231 [Skyddshelgonet] Vilket helgon finns på Dubrovniks flagga? | 0) Sankt Blasius / 1) Sankt Kristoffer / 2) Sankt Markus / 3) Sankt Nikolaus
+flae-0232 [Bretagne] Vad betyder det bretonska namnet på Bretagnes flagga, Gwenn-ha-du? | 0) Vår flagga / 1) Vit och svart / 2) Hav och himmel / 3) Land vid havet
+flae-0233 [Före regnbågen] Vilken symbol använde hbtq-rörelsen ofta innan regnbågsflaggan kom? | 0) En rosa triangel / 1) En lila cirkel / 2) En vit ros / 3) Ett rött hjärta
+flae-0234 [Rätt nyans] Vilken av dessa färger finns inte i den klassiska prideflaggan? | 0) Orange / 1) Grönt / 2) Brunt / 3) Violett
+flae-0235 [Sameland] Vilka fyra färger har den samiska flaggan? | 0) Rött, vitt, blått och svart / 1) Rött, grönt, gult och blått / 2) Blått, vitt, gult och rött / 3) Grönt, vitt, gult och svart
+flae-0236 [Litauiska fält] Vad står den gula färgen i Litauens flagga för? | 0) Guldmynt / 1) Solen / 2) Jordbruksfälten / 3) Bärnsten
+flae-0237 [Studentmössor] Vilka började använda Estlands blå-svart-vita färger på 1800-talet? | 0) Köpmän i Tallinn / 1) Studenter i Tartu / 2) Fiskare på Ösel / 3) Soldater i Narva
+flae-0238 [Lettisk legend] I vad sveptes den sårade hövdingen in, enligt legenden om Lettlands flagga? | 0) Ett vitt lakan / 1) Ett björnskinn / 2) En röd mantel / 3) Ett fisknät
+flae-0239 [Balkandjur] Vilka två djur finns i vapnet på Montenegros flagga? | 0) En björn och en varg / 1) Två gaseller / 2) En häst och en falk / 3) En dubbelörn och ett lejon
+flae-0240 [Peruanskt] Vilket djur är avbildat i vapnet på Perus statsflagga? | 0) Marsvin / 1) Jaguar / 2) Kondor / 3) Vikunja
+flae-0241 [Åländskt] Vad skiljer främst Ålands flagga från Sveriges? | 0) Ett rött kors / 1) En grön rand / 2) Ett ankare / 3) En vit stjärna
+flae-0242 [Elva ränder] Hur många stjärnor finns på Liberias flagga, som annars liknar USA:s? | 0) Elva / 1) Fem / 2) Tretton / 3) En
+flae-0243 [Fjädrar i pannan] Vilket slags djur är en flaggbärare? | 0) En fjäril / 1) En paradisfågel / 2) En korallfisk / 3) En antilop
+flae-0244 [Jätteduk] I vilken huvudstad vid Kaspiska havet finns det Nationella flaggtorget? | 0) Teheran / 1) Astana / 2) Baku / 3) Tbilisi
+flae-0245 [Ainufolket] I vilket land lever ainufolket, som har en egen blå flagga med en röd pil? | 0) Kina / 1) Filippinerna / 2) Mongoliet / 3) Japan
+flae-0246 [Karibisk sol] Vad ska solen på Antigua och Barbudas flagga symbolisera? | 0) Självständigheten / 1) Sommaren / 2) Sockerskörden / 3) Turismen
+flae-0247 [Fabeldjur] Vilket djurs huvud finns på Skånes officiella vapenflagga? | 0) Hjortens / 1) Gripens / 2) Örnens / 3) Lejonets
+flae-0248 [Blommans stjärnor] Vilket lands flagga anspelar stjärnorna i Hongkongs flagga på? | 0) Singapores / 1) Vietnams / 2) Kinas / 3) Australiens
+flae-0249 [Två bokstäver] Vad står bokstäverna V och I för på Amerikanska Jungfruöarnas flagga? | 0) Victory Isles / 1) Virgin Islands / 2) Vivat Imperium / 3) Volcanic Islands
+flae-0250 [Till havs] Vad är huvudmotivet på flaggan för de franska öarna Saint-Pierre och Miquelon? | 0) En fyr / 1) En torsk / 2) Ett segelfartyg / 3) En val

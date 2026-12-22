@@ -1,0 +1,250 @@
+fdne-0001 [Under huven] Vilken del av bilen ändrar utväxlingen mellan motorn och hjulen? | 0) Ljuddämparen / 1) Generatorn / 2) Förgasaren / 3) Växellådan
+fdne-0002 [Motorn går] Vad blandar förgasaren i en äldre bensinmotor? | 0) Bränsle och luft / 1) Olja och vatten / 2) Luft och avgaser / 3) Bensin och glykol
+fdne-0003 [Bilens delar] Vilken metall är plattorna i ett vanligt startbatteri gjorda av? | 0) Koppar / 1) Aluminium / 2) Bly / 3) Zink
+fdne-0004 [Bilens delar] Vad har bilens kardanaxel fått sitt namn efter? | 0) En tysk industristad / 1) En fransk biltillverkare / 2) En italiensk matematiker / 3) Ett grekiskt ord för hjärta
+fdne-0005 [Bilens delar] Vad heter det runda locket som täcker mitten av en bilfälg? | 0) Tändlock / 1) Fläktkåpa / 2) Navkapsel / 3) Oljetråg
+fdne-0006 [Folkvagnar] Vad användes trycket i reservdäcket till på Volkswagens klassiska Bubbla? | 0) Handbromsen / 1) Stolsfjädringen / 2) Vindrutespolaren / 3) Signalhornet
+fdne-0007 [Tre bokstäver] Vilken förkortning brukar bilens antisladdsystem gå under? | 0) ESP / 1) GPS / 2) SUV / 3) LPG
+fdne-0008 [Bilar och ord] Vilket gammalt sätt att färdas har gett biltypen sedan dess namn? | 0) Bärstolen / 1) Hästsläden / 2) Kamelsadeln / 3) Gondolen
+fdne-0009 [Ombyggda bilar] Vilken gammal bil var från början det vanligaste att bygga om till hot rod? | 0) T-Forden / 1) Jeepen / 2) Folkvagnsbubblan / 3) Cadillacen
+fdne-0010 [Amerikanska bilar] Vilken händelse på 1970-talet satte stopp för många törstiga amerikanska muskelbilar? | 0) Månlandningen / 1) Watergateaffären / 2) Vietnamkrigets slut / 3) Oljekrisen
+fdne-0011 [Säkert på vägen] Vad använder forskare i stället för människor när de krockar bilar på prov? | 0) Skelettmodeller / 1) Krockdockor / 2) Sandsäckar / 3) Vaxfigurer
+fdne-0012 [Lampor på bilen] Vilken färg lyser backlampan på en bil med? | 0) Rött / 1) Vitt / 2) Grönt / 3) Orange
+fdne-0013 [Under huven] Hur många cylindrar har en V8-motor? | 0) Åtta / 1) Tjugofyra / 2) Sexton / 3) Fyra
+fdne-0014 [Däck i alla former] Vilket företag tog fram det moderna radialdäcket för bilar 1946? | 0) Goodyear / 1) Trelleborg / 2) Dunlop / 3) Michelin
+fdne-0015 [Däck i alla former] Varför är Michelingubben vit fast bildäck är svarta? | 0) Däckgummi var ljust när han skapades / 1) Han skulle likna en snögubbe / 2) Svart tryckfärg var för dyr / 3) Han var klädd som en kock
+fdne-0016 [Vita duken] Vilken bilmodell är Herbie, bilen med egen vilja i Disneys filmer? | 0) Fiat 500 / 1) Citroën 2CV / 2) Mini Cooper / 3) Volkswagen Typ 1, Bubblan
+fdne-0017 [Märkliga modellnamn] Vad är scirocco, som har gett namn åt en Volkswagenmodell? | 0) En kaktus / 1) En stormby till havs / 2) En öken / 3) En ökenvind
+fdne-0018 [Italienska bilar] Vilken italiensk region gömmer sig i förkortningen A.L.F.A. i Alfa Romeo? | 0) Ligurien / 1) Lazio / 2) Lombardiet / 3) Latium-Umbrien
+fdne-0019 [Märkliga modellnamn] Vad betyder namnet på sportbilen Lamborghini Diablo? | 0) Drake / 1) Diamant / 2) Djävul / 3) Blixt
+fdne-0020 [Italienska bilar] Vad firade Ferrari med modellen F40, som visades upp 1987? | 0) Den 40:e fabriken / 1) 40 år som biltillverkare / 2) Grundarens 40-årsdag / 3) 40 segrar i Formel 1
+fdne-0021 [Italienska bilar] Vad gick pengarna till när Ferrari auktionerade ut det 400:e exemplaret av modellen Enzo? | 0) Ett museum i Maranello / 1) Grundarens gravmonument / 2) Offren för tsunamin 2004 / 3) Ett stall i Formel 1
+fdne-0022 [Italienska bilar] I vilket land föddes Horacio Pagani, som skapade det italienska sportbilsmärket Pagani? | 0) Schweiz / 1) Mexiko / 2) Argentina / 3) Portugal
+fdne-0023 [Bilar på film] Vilket material hade karossen på DeLorean, bilen från Tillbaka till framtiden? | 0) Borstad koppar / 1) Vitmålad glasfiber / 2) Olackerat rostfritt stål / 3) Kromad mässing
+fdne-0024 [Dollargrin och krom] Vilket ord blev synonymt med Edsel i USA efter bilmärkets korta liv 1958–1960? | 0) Fiasko / 1) Lyx / 2) Rekord / 3) Sparsamhet
+fdne-0025 [Le Mans] Vilket bilmärke försökte Ford köpa på 1960-talet för att kunna vinna Le Mans? | 0) Jaguar / 1) Porsche / 2) Maserati / 3) Ferrari
+fdne-0026 [Amerikanska bilar] Vad är Bel Air, som har gett namn åt en klassisk Chevrolet? | 0) En stadsdel i Los Angeles / 1) En park i New York / 2) En strand i Miami / 3) En flygplats i Detroit
+fdne-0027 [Dollargrin och krom] Vilken detalj på bilar nådde sin höjdpunkt med Cadillac Eldorado 1959? | 0) Kylarfiguren / 1) Fenorna / 2) Vinylthaket / 3) Stegbrädorna
+fdne-0028 [Bilmärken] Vilket djur ser man i märket på sportbilen Dodge Viper? | 0) En orm / 1) En puma / 2) En örn / 3) En tjur
+fdne-0029 [Amerikanska bilar] Vad syftade bilmärket Plymouth på med sitt namn? | 0) Ägarens hemstad i England / 1) Fabriken i Detroit / 2) Klippan där Mayflowers resenärer landsteg / 3) Ett känt slagskepp
+fdne-0030 [Dollargrin och krom] Vem var Pontiac, som gav namn åt ett amerikanskt bilmärke? | 0) En hövding / 1) En uppfinnare / 2) En guvernör / 3) En racerförare
+fdne-0031 [Amerikanska bilar] Vad var speciellt med den mellersta av de tre strålkastarna på Tucker 48? | 0) Den gick att ta loss som ficklampa / 1) Den blinkade i takt med hornet / 2) Den lyste rött i dimma / 3) Den följde med när man rattade
+fdne-0032 [Brittiska bilar] Vilket gammaldags material används i karossens stomme på sportbilar från Morgan? | 0) Sten / 1) Läder / 2) Bambu / 3) Trä
+fdne-0033 [Brittiska bilar] Vad är det brittiska märket Reliant mest känt för att ha byggt? | 0) Bilar som kunde flyta / 1) Bilar utan ratt / 2) Bilar med tre hjul / 3) Bilar med sex dörrar
+fdne-0034 [Lyxmärken] Vilken biltillverkare står bakom lyxmärket Infiniti? | 0) Nissan / 1) Mazda / 2) Mitsubishi / 3) Subaru
+fdne-0035 [Lyxmärken] Vilken japansk biltillverkare lanserade lyxmärket Acura i USA 1986? | 0) Isuzu / 1) Suzuki / 2) Toyota / 3) Honda
+fdne-0036 [Japanska bilar] I vilken stad har Mazda sin bas? | 0) Osaka / 1) Hiroshima / 2) Yokohama / 3) Nagoya
+fdne-0037 [Märket på huven] I vilket land hade det nedlagda bilmärket Holden sin hemmamarknad? | 0) Irland / 1) Australien / 2) Kanada / 3) Sydafrika
+fdne-0038 [Tunga fordon] Vilket djur är symbol för de amerikanska Mack-lastbilarna? | 0) En mustang / 1) En björn / 2) En bulldogg / 3) En buffel
+fdne-0039 [Tunga fordon] Från vilket land kommer lastbilsmärket DAF? | 0) Danmark / 1) Nederländerna / 2) Belgien / 3) Finland
+fdne-0040 [Tunga fordon] Vilket land hör lastbilsmärket Iveco hemma i? | 0) Spanien / 1) Polen / 2) Italien / 3) Frankrike
+fdne-0041 [Märkliga modellnamn] Vad har småbilen Seat Ibiza fått sitt namn efter? | 0) En tjurfäktare / 1) En dans / 2) En ö / 3) En maträtt
+fdne-0042 [Franska bilar] Vilket franskt ord låter det som när man säger bilnamnet Citroën DS högt? | 0) Frihet / 1) Gudinna / 2) Drottning / 3) Blixt
+fdne-0043 [Franska bilar] Vilket djur liknade svenskarna Citroën DS vid när de gav den ett smeknamn? | 0) En säl / 1) En sköldpadda / 2) En mört / 3) En padda
+fdne-0044 [Märkliga modellnamn] Vilka tre ord har Renault satt ihop till modellnamnet Twingo? | 0) Twist, swing och tango / 1) Twitter, swing och go / 2) Tweed, wing och tango / 3) Twin, go och bingo
+fdne-0045 [På cykeln] Vad vinner man på att cykla liggande på en liggcykel? | 0) Kedjan håller längre / 1) Luftmotståndet blir mindre / 2) Däcken punkteras aldrig / 3) Bromssträckan blir kortare
+fdne-0046 [Med pedaler] Vad kallas det nedåtböjda styret på en racercykel? | 0) Svanstyre / 1) Bockstyre / 2) Bygelstyre / 3) Hornstyre
+fdne-0047 [Cykelfrågan] Hur lite får en racercykel väga enligt Internationella cykelunionens regler? | 0) 9,5 kilo / 1) 3,2 kilo / 2) 6,8 kilo / 3) 12 kilo
+fdne-0048 [Med pedaler] Vad kallas de riktigt höga enhjulingarna som man ser på cirkus? | 0) Strutsar / 1) Raketer / 2) Giraffer / 3) Stolpar
+fdne-0049 [På cykeln] Vad gör att cykeln kan rulla vidare fast man slutar trampa? | 0) Styrstången / 1) Frihjulet / 2) Pakethållaren / 3) Vevlagret
+fdne-0050 [Cykelfrågan] Från vilket land kommer Shimano, känt för sina cykelväxlar? | 0) Japan / 1) Sydkorea / 2) Italien / 3) Taiwan
+fdne-0051 [Svenska idéer] Vad gör det svenska cykelskyddet Hövding vid en krasch? | 0) Lossar fötterna från pedalerna / 1) Blåser upp sig runt huvudet / 2) Ringer efter ambulans / 3) Bromsar cykeln
+fdne-0052 [På cykeln] Från vilket land kommer vikcyklarna Brompton? | 0) Danmark / 1) England / 2) Nederländerna / 3) USA
+fdne-0053 [Med pedaler] Hur långt ska ett varv vara på en velodrom vid OS? | 0) 100 meter / 1) 250 meter / 2) 400 meter / 3) 800 meter
+fdne-0054 [Svenska idéer] Vilket material var den svenska cykeln Itera från 1980-talet gjord av? | 0) Papp / 1) Plast / 2) Bambu / 3) Rostfritt stål
+fdne-0055 [På två hjul] Var sitter passageraren när en motorcykel har sidovagn? | 0) I en hytt ovanför motorn / 1) I en vagn bredvid motorcykeln / 2) I en kärra bakom motorcykeln / 3) På en plattform framför styret
+fdne-0056 [Hojar och mopeder] Vad betyder det engelska ord som gett motorcykeln chopper dess namn? | 0) Skina / 1) Hugga av / 2) Flyga / 3) Muttra
+fdne-0057 [På två hjul] Vilken del är ofta extra lång på en motorcykel av typen chopper? | 0) Framgaffeln / 1) Kedjan / 2) Bakljuset / 3) Avgasröret
+fdne-0058 [Hojar och mopeder] Hur fort får en EU-moped, moped klass I, köra? | 0) 70 km/h / 1) 30 km/h / 2) 25 km/h / 3) 45 km/h
+fdne-0059 [Vinterfordon] Vad glider en sparkstötting på? | 0) Ett larvband / 1) Fyra hjul / 2) En köl / 3) Två medar
+fdne-0060 [Ånglokens tid] Vad har ett ånglok med sig i den lilla vagnen närmast bakom loket, tendern? | 0) Post och paket / 1) Mat till personalen / 2) Reservräls / 3) Vatten och bränsle
+fdne-0061 [På rälsen] Vad har järnvägsfordonet dressin fått sitt namn efter? | 0) En fransk stad / 1) En tysk uppfinnare / 2) Ett norskt bruk / 3) Ett ord för fri väg
+fdne-0062 [På stationen] Vad betyder det franska ord som blev svenskans perrong? | 0) Trappa / 1) Väntan / 2) Avsked / 3) Golv
+fdne-0063 [Längs spåret] Vad kan göra rälsen så hal på hösten att tågen har svårt att bromsa? | 0) Kastanjer / 1) Svampar / 2) Spindelväv / 3) Löv
+fdne-0064 [På rälsen] Vad är en boggi på en järnvägsvagn? | 0) En lucka för bagage / 1) Kopplingen mellan två vagnar / 2) Ett vridbart underrede med hjul / 3) Förarens säte
+fdne-0065 [Längs spåret] I vilket land togs världens första restaurangvagn i bruk 1868? | 0) Frankrike / 1) Ryssland / 2) USA / 3) Schweiz
+fdne-0066 [I miniatyr] Vilken skala har de vanligaste modelljärnvägarna, de som kallas H0? | 0) 1:87 / 1) 1:10 / 2) 1:500 / 3) 1:24
+fdne-0067 [Tågbolag] I vilket land kör tågbolaget Amtrak sina fjärrtåg? | 0) Australien / 1) Sydafrika / 2) Storbritannien / 3) USA
+fdne-0068 [Tågbolag] Vilket lands statliga järnväg heter ÖBB? | 0) Österrikes / 1) Ungerns / 2) Belgiens / 3) Tysklands
+fdne-0069 [Tågbolag] I vilket land kör det privata lyxtåget Rovos Rail? | 0) Peru / 1) Sydafrika / 2) Skottland / 3) Indien
+fdne-0070 [Snabba tåg] I vilket land kör höghastighetstågen AVE? | 0) Italien / 1) Frankrike / 2) Portugal / 3) Spanien
+fdne-0071 [Snabba tåg] Vad betyder det japanska tågnamnet Shinkansen? | 0) Vit blixt / 1) Nya stambanan / 2) Snabb som pilen / 3) Kejsarens väg
+fdne-0072 [Snabba tåg] Mellan vilka städer går det amerikanska snabbtåget Acela? | 0) Boston och Washington / 1) Chicago och Detroit / 2) Los Angeles och San Diego / 3) Dallas och Houston
+fdne-0073 [Tunnelbanor] Vad använde Londonborna tunnelbanan till under andra världskriget, förutom att resa? | 0) Parkeringshus / 1) Vapenfabrik / 2) Skyddsrum / 3) Fängelse
+fdne-0074 [Metro] Vad kallades stationerna i Östberlin där västtågen körde förbi utan att stanna? | 0) Sovstationer / 1) Nollstationer / 2) Spökstationer / 3) Frysstationer
+fdne-0075 [Tunnelbanor] Vad står U:et för i det tyska ordet U-Bahn? | 0) Union / 1) Under jorden / 2) Universitet / 3) Utan stopp
+fdne-0076 [Metro] Vilken stadsdel i New York saknar tunnelbana? | 0) Staten Island / 1) Queens / 2) Brooklyn / 3) Bronx
+fdne-0077 [Tunnelbanor] Vilken form har tunnelbanan i Glasgow? | 0) En åtta / 1) En rak linje / 2) En stjärna / 3) En cirkel
+fdne-0078 [Metro] Vilken latinamerikansk stad var först med att få en tunnelbana, 1913? | 0) Rio de Janeiro / 1) Mexico City / 2) Buenos Aires / 3) Havanna
+fdne-0079 [Tunnelbanor] Vilken amerikansk stads tunnelbana heter BART? | 0) Seattles / 1) Bostons / 2) San Franciscos / 3) Atlantas
+fdne-0080 [Metro] Vad är ovanligt med hjulen på Montréals tunnelbanetåg? | 0) De är dubbelt så stora / 1) De går att fälla in / 2) De har gummidäck / 3) De är av aluminium
+fdne-0081 [Tunnelbanor] Vad saknas i tunnelbanetågen i Dubai? | 0) Luftkonditionering / 1) Säten / 2) Förare / 3) Fönster
+fdne-0082 [Metro] I vilket land ligger Karlsruhe, där spårvagnar först började köra ut på vanlig järnväg? | 0) Tyskland / 1) Österrike / 2) Schweiz / 3) Nederländerna
+fdne-0083 [Spårvagnar] Vilken svensk stad är ensam om att ha trådbussar? | 0) Borås / 1) Umeå / 2) Eskilstuna / 3) Landskrona
+fdne-0084 [Vid övergångsstället] Vad har de östtyska trafikljusgubbarna på huvudet? | 0) Krona / 1) Hjälm / 2) Hatt / 3) Keps
+fdne-0085 [Vägskyltar] Vad står det på stoppskyltarna i Frankrike? | 0) ARRÊT / 1) STOP / 2) PAUSE / 3) HALTE
+fdne-0086 [Vägskyltar] Vilken färg hade amerikanska stoppskyltar i bakgrunden fram till 1954? | 0) Blå / 1) Gul / 2) Orange / 3) Grön
+fdne-0087 [Vägskyltar] Vilken form har varningsskyltarna i nästan hela Europa? | 0) Cirkel / 1) Trekant / 2) Femhörning / 3) Oval
+fdne-0088 [Vägskyltar] Vilken fördel sägs svenska varningsskyltars gula botten ha framför en vit? | 0) De syns bättre mot snö / 1) De bleks inte av solen / 2) De drar till sig mindre smuts / 3) De blir billigare att trycka
+fdne-0089 [Rondeller] I vilken engelsk stad byggdes på 1970-talet den första Magic Roundabout, en rondell med flera små runt om? | 0) Brighton / 1) Swindon / 2) Leeds / 3) Oxford
+fdne-0090 [Säkert på vägen] Vad ska man ställa ut på vägen bakom bilen vid ett motorstopp på en farlig plats? | 0) Brandsläckare / 1) Varningstriangel / 2) Reservdäck / 3) Domkraft
+fdne-0091 [Säkert på vägen] Hur många sekunder ska man ligga bakom bilen framför, enligt en vanlig tumregel? | 0) En halv / 1) Tre / 2) Tio / 3) Tjugo
+fdne-0092 [Till vänster] Vilket av dessa sydamerikanska länder har vänstertrafik? | 0) Bolivia / 1) Ecuador / 2) Uruguay / 3) Surinam
+fdne-0093 [Till vänster] Varför bytte Kanada från vänster- till högertrafik? | 0) För att det skulle gå lättare att köra till och från USA / 1) För att Frankrike krävde det / 2) För att älgarna höll till vänster / 3) För att bussarna hade dörren till höger
+fdne-0094 [Till vänster] Vilket brittiskt område kör på höger sida trots att Storbritannien har vänstertrafik? | 0) Jersey / 1) Isle of Man / 2) Gibraltar / 3) Guernsey
+fdne-0095 [Nummerplåtar] Vilken färg har registreringsskylten baktill på brittiska bilar? | 0) Gul / 1) Vit / 2) Svart / 3) Blå
+fdne-0096 [På hjul] Vilken färg har de flesta skolbussar i USA? | 0) Röda / 1) Gula / 2) Vita / 3) Blå
+fdne-0097 [På hjul] Från vilket land kom Eric Wickman, som 1914 startade bussbolaget Greyhound i USA? | 0) Irland / 1) Tyskland / 2) Sverige / 3) Polen
+fdne-0098 [Tunga fordon] I vilket land är man van att se jättelånga lastbilar med flera släp, så kallade vägtåg? | 0) Australien / 1) Irland / 2) Japan / 3) Schweiz
+fdne-0099 [Taxi] Vad användes 1800-talsvagnen hansom cab främst som? | 0) Postvagn / 1) Taxi / 2) Brandvagn / 3) Likvagn
+fdne-0100 [Taxi] Vad betyder namnet på det amerikanska taximärket Checker? | 0) Gul / 1) Rutig / 2) Snabb / 3) Ledig
+fdne-0101 [Till sjöss] Hur rör sig en segelbåt som kryssar? | 0) Baklänges ut ur hamnen / 1) I cirklar runt en boj / 2) I sicksack mot vinden / 3) Rakt fram med vinden i ryggen
+fdne-0102 [Ute på havet] Åt vilket håll svänger båten när man för rorkulten åt babord? | 0) Den backar / 1) Den går rakt fram / 2) Åt babord / 3) Åt styrbord
+fdne-0103 [Till sjöss] Vad är det för vits med tung barlast längst ner i en båt? | 0) Den håller råttor borta / 1) Den gör båten snabbare / 2) Den kyler motorn / 3) Den gör båten stabil
+fdne-0104 [På sjön] Vad driver en trampbåt framåt när man trampar? | 0) En vattenstråle / 1) Ett par åror / 2) Ett skovelhjul / 3) Ett larvband
+fdne-0105 [Stora fartyg] Vad är det som startar och landar på ett hangarfartyg? | 0) Luftballonger / 1) Rymdraketer / 2) Torpedbåtar / 3) Flygplan
+fdne-0106 [Nödläge] Vilken färg lyser en nödraket till sjöss oftast med? | 0) Grön / 1) Blå / 2) Röd / 3) Lila
+fdne-0107 [Båtliv] Hur får en vattenskoter fart? | 0) Den dras av en drake / 1) Den har en propeller i luften / 2) Den har skovelhjul på sidorna / 3) Den sprutar ut en vattenstråle
+fdne-0108 [Ombord] Vad gjorde man när man slog glas ombord på ett örlogsfartyg? | 0) Skålade för kungen / 1) Angav tiden med skeppsklockan / 2) Putsade fönstren i akterkajutan / 3) Krossade flaskor vid sjösättning
+fdne-0109 [Stora fartyg] Var sitter en bogpropeller? | 0) I fartygets för / 1) I fartygets akter / 2) Uppe på däck / 3) Mitt under kölen
+fdne-0110 [Sjömärken] Vilken färg är de flesta fyrskepp i världen målade i? | 0) Blå / 1) Röd / 2) Grön / 3) Vit
+fdne-0111 [Sjömärken] Vad saknar en båk jämfört med en fyr? | 0) Färg / 1) Ljus / 2) Dörr / 3) Tak
+fdne-0112 [Segel och mast] Hur många master har en brigg? | 0) Två / 1) Tre / 2) Fem / 3) En
+fdne-0113 [Segel och mast] Vem uppfann förseglet genua, som är döpt efter en kappsegling i Italien 1927? | 0) Dansken Paul Elvstrøm / 1) Svensken Sven Salén / 2) Norrmannen Colin Archer / 3) Britten Thomas Lipton
+fdne-0114 [Segel och mast] För vilka konstruerades optimistjollen i Florida 1947? | 0) Sjömän / 1) Turister / 2) Barn / 3) Fiskare
+fdne-0115 [Under ytan] Vad fylls ballasttankarna med när en ubåt ska dyka? | 0) Luft / 1) Vatten / 2) Sand / 3) Olja
+fdne-0116 [Titanic] Vad var konstigt med Titanics fjärde skorsten? | 0) Den var mest till för syns skull / 1) Den var gjord av trä / 2) Den gick att fälla ihop / 3) Den satt i fören
+fdne-0117 [På sjön] Vart vänder man ansiktet när man ror en vanlig roddbåt? | 0) Åt vänster / 1) Framåt, mot fören / 2) Åt höger / 3) Bakåt, mot aktern
+fdne-0118 [Båtliv] Hur ser botten ut på en vanlig eka? | 0) Den är platt / 1) Den har två kölar / 2) Den är helt rund / 3) Den är V-formad
+fdne-0119 [På sjön] Vad är durken i en båt? | 0) Dörren / 1) Golvet / 2) Taket / 3) Bänken
+fdne-0120 [Båtliv] Vad är mantåget runt kanten på en båt till för? | 0) Att mäta vattendjupet / 1) Att hålla fåglar borta / 2) Att ingen ska falla överbord / 3) Att hissa seglen
+fdne-0121 [Kanot] Vilken sorts paddel använder man i en öppen kanadensare? | 0) En med ett blad / 1) En med två blad / 2) En med tre blad / 3) En med årtull
+fdne-0122 [Bo på vatten] Vilken holländsk stad är känd för alla husbåtar längs kanalerna? | 0) Amsterdam / 1) Eindhoven / 2) Rotterdam / 3) Haag
+fdne-0123 [Straff ombord] Vad gjorde man med en sjöman som straffades med kölhalning? | 0) Lät honom skura däcket / 1) Lämnade honom på en öde ö / 2) Satte honom i masttoppen / 3) Drog honom under fartyget
+fdne-0124 [Nödläge] Hur många gånger i rad säger man mayday i ett nödanrop på radio? | 0) En / 1) Tio / 2) Tre / 3) Sju
+fdne-0125 [Stora fartyg] Vad var det första containerfartyget, Ideal-X, innan det byggdes om 1956? | 0) Ett valfångstfartyg / 1) En passagerarfärja / 2) Ett tankfartyg / 3) En isbrytare
+fdne-0126 [Ute på havet] Vad mätte man från början med loggen som gett loggboken dess namn? | 0) Farten / 1) Vindstyrkan / 2) Temperaturen / 3) Djupet
+fdne-0127 [Skepp i sagan] Vilken norsk kung ägde vikingaskeppet Ormen Långe? | 0) Haakon VII / 1) Harald Hårfager / 2) Olav Tryggvason / 3) Håkon Håkonsson
+fdne-0128 [Vattensport] Vad behöver den som åker vattenskidor för att komma fram? | 0) Stark medvind / 1) En båt som drar / 2) Två stavar / 3) En brant strand
+fdne-0129 [Vattensport] Varför stryker surfare vax på ovansidan av brädan? | 0) För att skrämma hajar / 1) För att glida snabbare / 2) För att brädan ska flyta / 3) För att stå stadigare
+fdne-0130 [På sjön] Vad utmärker en ribbåt? | 0) Hårt skrov med luftfyllda sidor / 1) Vingar under vattnet / 2) Segel av ribbad plast / 3) Två skrov med nät emellan
+fdne-0131 [Till sjöss] Vad brukar man göra med ett nytt fartyg när det sjösätts för första gången? | 0) Måla det / 1) Döpa det / 2) Sälja det / 3) Väga det
+fdne-0132 [Vita duken] Vad färdas huvudpersonerna på genom USA i filmen Easy Rider? | 0) Motorcyklar / 1) Hästar / 2) Cyklar / 3) Ett godståg
+fdne-0133 [Bilar på film] Vilket slags fordon var spökjägarnas bil Ecto-1 i Ghostbusters från början? | 0) En ambulans / 1) En polisbil / 2) En glassbil / 3) En brandbil
+fdne-0134 [Tv-bilar] Vilket bilmärke kör kommissarie Columbo i tv-serien? | 0) Peugeot / 1) Volvo / 2) Citroën / 3) Fiat
+fdne-0135 [Vita duken] Vilken bil kan roboten Bumblebee förvandla sig till i filmen Transformers? | 0) En röd Ferrari / 1) En gul Chevrolet Camaro / 2) En svart Ford Mustang / 3) En vit Porsche
+fdne-0136 [Barnens fordon] Vad kan bilen Chitty Chitty Bang Bang göra som vanliga bilar inte kan? | 0) Bli osynlig / 1) Flyga / 2) Prata / 3) Krympa
+fdne-0137 [Bilar på film] Vad ska hjältarna smuggla med lastbil i filmen Nu blåser vi snuten med Burt Reynolds? | 0) Guld / 1) Öl / 2) Cigaretter / 3) Apelsiner
+fdne-0138 [Vita duken] Vilken udda bil kör Stig-Helmer i Lasse Åbergs filmer? | 0) En rosa Trabant / 1) En trehjulig Messerschmitt / 2) En grön Isetta / 3) En ombyggd traktor
+fdne-0139 [Bilmärken] Varifrån kommer det blå och vita i BMW:s märke? | 0) Münchens tidiga spårvagnar / 1) Bayerns flagga / 2) Alpernas snö / 3) En propeller mot himlen
+fdne-0140 [Bilar och ord] Vad har en Audi som det står quattro på? | 0) Fyra dörrar / 1) Fyra växlar / 2) Fyra säten / 3) Fyrhjulsdrift
+fdne-0141 [Märket på huven] Från vilket land kommer elbilstillverkaren Rimac? | 0) Portugal / 1) Slovakien / 2) Estland / 3) Kroatien
+fdne-0142 [Bilmärken] Vad var Wartburg innan det blev ett östtyskt bilmärke? | 0) En tågtyp / 1) En ölsort / 2) En medeltida borg / 3) En fotbollsklubb
+fdne-0143 [Franska bilar] Vad skulle man enligt en seglivad historia kunna ha på huvudet när man körde Citroën 2CV över en åker? | 0) En störthjälm / 1) Hög hatt / 2) En vattenkanna / 3) En korg med ägg
+fdne-0144 [Franska bilar] Vilken nyhet i plast hade Renault 5 både fram och bak när den kom på 1970-talet? | 0) Stötfångare / 1) Hjul / 2) Säten / 3) Rutor
+fdne-0145 [Svenska bilar] Vilka var skåpbilen Tjorven från Kalmar framtagen för? | 0) Skolbarn / 1) Brevbärare / 2) Bönder / 3) Läkare
+fdne-0146 [Svenska bilar] Vad syftar namnet Duett på i Volvo Duett? | 0) Två dörrar / 1) Arbete och fritid / 2) Man och hustru / 3) Fram- och bakhjul
+fdne-0147 [Svenska bilar] Varför fick Volvo Amazon heta 121 och 122 utomlands? | 0) Ett brittiskt rederi hette så / 1) Namnet var svårt att uttala / 2) En tysk mopedtillverkare hade namnet / 3) Siffror ansågs lyxigare
+fdne-0148 [Märkliga fordon] Varför har påven ofta åkt i en bil med stora rutor, en så kallad påvemobil? | 0) För att kunna predika stående / 1) För att synas bra / 2) För att tåla starkt solljus / 3) För att få plats med kardinalerna
+fdne-0149 [Med familjen] Vad ser man på när man åker till en drive-in-biograf? | 0) Teater på en båt / 1) Djur genom bilfönstret / 2) Tävlingsbilar på en bana / 3) Film från bilen
+fdne-0150 [Med familjen] Vad var den första takboxen, från Strängnäs 1968, i första hand tänkt för? | 0) Kanoter / 1) Fiskespön / 2) Skidor / 3) Barnvagnar
+fdne-0151 [Vinterkörning] Vad sätter man utanpå däcken för att komma fram i djup snö på fjällvägar? | 0) Snökedjor / 1) Filtskydd / 2) Järnskor / 3) Gummimattor
+fdne-0152 [På två hjul] Vilket skydd måste man enligt svensk lag ha på sig när man kör motorcykel? | 0) Knäskydd / 1) Ryggskydd / 2) Hjälm / 3) Skinnställ
+fdne-0153 [Hur många får plats?] Hur många personer får det högst finnas plats för i en personbil i Sverige, föraren inräknad? | 0) Femton / 1) Fem / 2) Nio / 3) Tolv
+fdne-0154 [Gula lappar] Vem får betala om en bil är felparkerad på kommunal mark i Sverige? | 0) Kommunen / 1) Den som sitter fram / 2) Markägaren / 3) Bilens ägare
+fdne-0155 [På rälsen] Varför byggdes gamla lokstall ofta i halvcirkel? | 0) För att dämpa ljudet / 1) För att spara tegel / 2) För att följa stadsmuren / 3) Runt en vändskiva
+fdne-0156 [Elbilar] Vad är en frunk? | 0) Hyttens tak på en lastbil / 1) En hållare för kaffemuggen / 2) Bagageutrymmet fram på en elbil / 3) En extra växel för backar
+fdne-0157 [Spelbilar] Vilket företag ligger bakom racingspelen Mario Kart? | 0) Sega / 1) Microsoft / 2) Sony / 3) Nintendo
+fdne-0158 [Barnens fordon] Vilken färg hade banorna som Mattel tillverkade till de små bilarna Hot Wheels? | 0) Orange / 1) Lila / 2) Gröna / 3) Rosa
+fdne-0159 [Bilar i musiken] Vem sjöng om en liten röd Corvette 1983? | 0) Prince / 1) Michael Jackson / 2) Lionel Richie / 3) David Bowie
+fdne-0160 [Bilar i musiken] Vilken artist slog igenom 1988 med låten Fast Car? | 0) Suzanne Vega / 1) Whitney Houston / 2) Sade / 3) Tracy Chapman
+fdne-0161 [Stora stationer] I vilken stad ligger järnvägsstationen Termini? | 0) Rom / 1) Neapel / 2) Milano / 3) Venedig
+fdne-0162 [Stora stationer] Vad växer i den gamla stationshallen på Atocha i Madrid? | 0) En apelsinlund / 1) En tropisk trädgård / 2) En vingård / 3) En rosengård
+fdne-0163 [Stora stationer] I vilken huvudstad ligger Gare du Nord? | 0) Luxemburg / 1) Paris / 2) Bern / 3) Bryssel
+fdne-0164 [Stora stationer] I vilken stad ligger stationerna Paddington, Victoria och Waterloo? | 0) London / 1) Edinburgh / 2) Manchester / 3) Birmingham
+fdne-0165 [Till åkern] Vilka två länder kom traktorföretagen ifrån som blev Massey Ferguson 1953? | 0) Sverige och Norge / 1) Frankrike och Belgien / 2) Kanada och Storbritannien / 3) USA och Tyskland
+fdne-0166 [På bygget] Vad rullar de allra största grävmaskinerna oftast på? | 0) Gummihjul / 1) Larvband / 2) Medar / 3) Räls
+fdne-0167 [På lagret] Vad lyfter en gaffeltruck oftast? | 0) Lastpallar / 1) Människor / 2) Husgavlar / 3) Bilmotorer
+fdne-0168 [Skyltar] Vad är det för speciellt med en återvändsgata? | 0) Den går i en cirkel / 1) Man får bara köra bakåt / 2) Den är stängd nattetid / 3) Man kommer bara in från ett håll
+fdne-0169 [Trafikljus] Vilka färger lyser samtidigt på svenska trafikljus precis innan det blir grönt? | 0) Bara gult / 1) Rött och grönt / 2) Rött och gult / 3) Gult och grönt
+fdne-0170 [Trafikljus] Vilket årtionde sattes de första trafikljusen med rött, gult och grönt upp i USA? | 0) 1970-talet / 1) 1950-talet / 2) 1880-talet / 3) 1920-talet
+fdne-0171 [Gamla bilar] Hur gammalt måste ett fordon vara för att räknas som veteranfordon i Sverige? | 0) 30 år / 1) 15 år / 2) 50 år / 3) 75 år
+fdne-0172 [Ombyggda bilar] Vad kan en lowrider göra som vanliga bilar inte kan? | 0) Fälla ihop sig / 1) Höja och sänka sig vid varje hjul / 2) Köra under vatten / 3) Köra i sidled
+fdne-0173 [Tävla med traktor] Vad går ut på att dra en tung släde så långt som möjligt med en starkt trimmad maskin? | 0) Tractor pulling / 1) Speedway / 2) Drifting / 3) Folkrace
+fdne-0174 [Dela på bilen] Vad är en bilpool? | 0) En tävling för gamla bilar / 1) En förening som delar på bilar / 2) Ett parkeringshus under vatten / 3) En bassäng för biltvätt
+fdne-0175 [Upp i luften] Vad är det som får en varmluftsballong att lyfta? | 0) Helium / 1) Solceller / 2) En propeller / 3) Uppvärmd luft
+fdne-0176 [Vinterfordon] Vilket djur drar släden när man åker hundspann? | 0) Hästar / 1) Oxar / 2) Renar / 3) Slädhundar
+fdne-0177 [Märkliga ord] Vad använder spårvagnar oftast för att varna folk? | 0) En siren / 1) En trumpet / 2) En klocka / 3) En ångvissla
+fdne-0178 [Spårvagnar] Vilken färg har spårvagnarna i Norrköping alltid haft? | 0) Röd / 1) Grön / 2) Gul / 3) Blå
+fdne-0179 [Östtyska bilar] Hur länge kunde en östtysk få vänta på att köpa en ny Trabant? | 0) Upp till en månad / 1) Upp till 50 år / 2) Upp till 15 år / 3) Upp till 15 dagar
+fdne-0180 [Märkliga modellnamn] Vad betyder det latinska ord som ligger bakom bilnamnet Toyota Prius? | 0) Framtid / 1) Snabb / 2) Först / 3) Ren
+fdne-0181 [Tv och film] Var landar den flygande bilen som Harry och Ron åker i Harry Potter och Hemligheternas kammare? | 0) I Hagrids trädgård / 1) I ett träd / 2) På tågtaket / 3) I sjön
+fdne-0182 [Långa vägar] I vilket land slutar Europaväg 1, som börjar på Nordirland? | 0) Italien / 1) Spanien / 2) Frankrike / 3) Grekland
+fdne-0183 [Långa vägar] I vilken stad i Skåne slutar E4? | 0) Kristianstad / 1) Helsingborg / 2) Malmö / 3) Trelleborg
+fdne-0184 [Tunnlar] I vilket land går Seikantunneln, en 54 kilometer lång järnvägstunnel delvis under havet? | 0) Norge / 1) Kina / 2) Japan / 3) Sydkorea
+fdne-0185 [Tunnlar] Under vilken bergskedja går Gotthardbastunneln, 57 kilometer lång och invigd 2016? | 0) Apenninerna / 1) Karpaterna / 2) Pyrenéerna / 3) Alperna
+fdne-0186 [Tunnelbanor] I vilken stad går den lilla underjordiska banan Tünel, öppnad 1875? | 0) Budapest / 1) Istanbul / 2) Aten / 3) Wien
+fdne-0187 [Taxi] Vad räknar en taxameter ut? | 0) Vägens längd på kartan / 1) Bilens bensinförbrukning / 2) Förarens arbetstid / 3) Priset för resan
+fdne-0188 [Längs spåret] Vad orsakade det klassiska dunkandet när man förr åkte tåg? | 0) Lösa sliprar / 1) Trasiga hjul / 2) Lokets kolvar / 3) Skarvarna mellan rälerna
+fdne-0189 [Motorn går] Vilket bilmärke har använt boxermotor i nästan alla sina modeller? | 0) Renault / 1) Honda / 2) Ford / 3) Subaru
+fdne-0190 [Hojar och mopeder] Från vilket land kommer motorcykelmärket Aprilia? | 0) Spanien / 1) Brasilien / 2) Italien / 3) Portugal
+fdne-0191 [På två hjul] Vad tillverkade Triumph innan företaget började med motorcyklar? | 0) Gevär / 1) Grammofoner / 2) Paraplyer / 3) Cyklar
+fdne-0192 [Hojar och mopeder] Varför behöver en Vespa varken kedja eller kardanaxel? | 0) Motorn sitter vid bakhjulet / 1) Hjulen drivs med tryckluft / 2) Den drivs av en rem till framhjulet / 3) Motorn sitter i styret
+fdne-0193 [Bilar och länder] Vilket av dessa bilmärken är japanskt? | 0) Skoda / 1) Tata / 2) Isuzu / 3) Buick
+fdne-0194 [Bilar och länder] Vilket av dessa bilmärken är indiskt? | 0) Lexus / 1) Tata / 2) Kia / 3) Lancia
+fdne-0195 [Tunga fordon] Från vilket land kommer lastbilarna Kamaz, som har vunnit Dakarrallyt många gånger? | 0) Finland / 1) Ryssland / 2) Kanada / 3) Brasilien
+fdne-0196 [Tunga fordon] Vilket land kommer lastbilsmärket MAN från? | 0) Tyskland / 1) USA / 2) Danmark / 3) Storbritannien
+fdne-0197 [Med husvagn] Vad gör man med en husvagn för att den ska komma till campingen? | 0) Skjuter den på räls / 1) Lyfter den med kran / 2) Kör den själv med ratt / 3) Drar den efter en bil
+fdne-0198 [Sopor och bilar] Vad händer med soporna inne i en modern sopbil? | 0) De bränns / 1) De fryses ner / 2) De mals till pulver / 3) De pressas ihop
+fdne-0199 [Tankat och klart] Vad kan man förutom bensin frakta i en tankbil? | 0) Mjölk / 1) Glasrutor / 2) Möbler / 3) Hästar
+fdne-0200 [Mackar och pumpar] Varför kallas en bensinstation mack på svenska? | 0) Efter ett företag som gjorde pumpar / 1) Efter en skotsk oljeägare / 2) Efter en smörgås som såldes där / 3) Efter engelskans machine
+fdne-0201 [På två hjul] Hur många hjul har en flakmoped? | 0) Fyra / 1) Sex / 2) Två / 3) Tre
+fdne-0202 [Cykelfrågan] Vad syftar ordet tandem på i en tandemcykel? | 0) Att två personer uppfann den / 1) Att sadlarna sitter efter varandra / 2) Att den har två styren / 3) Att den väger dubbelt
+fdne-0203 [Med pedaler] Var satt pedalerna på en gammal höghjuling? | 0) Mitt på ramen / 1) Direkt på framhjulet / 2) På styret / 3) På bakhjulet
+fdne-0204 [På cykeln] Vad händer med pedalerna på en fixie, en cykel med fast nav, så länge den rullar? | 0) De fälls in / 1) De lossnar / 2) De snurrar hela tiden / 3) De låser sig
+fdne-0205 [Cykelfrågan] Vilken svensk stad har lånecyklarna Styr & ställ? | 0) Helsingborg / 1) Linköping / 2) Göteborg / 3) Västerås
+fdne-0206 [På fyra hjul] Var brukar man köra en fyrhjuling av typen ATV? | 0) På motorvägen / 1) På isbana inomhus / 2) I terrängen / 3) På järnvägsspår
+fdne-0207 [Trafikstockning] Vad är det som skapar en bilkö? | 0) För breda vägar / 1) För få trafikljus / 2) Fler bilar än vägen klarar av / 3) För låga bensinpriser
+fdne-0208 [Fråga konduktören] Vad drar man i när ett tåg måste stanna i en nödsituation? | 0) Växeln / 1) Nödbromsen / 2) Signalhornet / 3) Dörrhandtaget
+fdne-0209 [På nattåget] När på dygnet brukar ett nattåg komma fram? | 0) Sent på kvällen / 1) Vid midnatt / 2) På morgonen / 3) Mitt på dagen
+fdne-0210 [På rälsen] Vad finns i ett biltåg förutom vagnar för passagerare? | 0) Vagnar för djur / 1) Vagnar med bensintankar / 2) Vagnar för deras bilar / 3) Vagnar med bilverkstad
+fdne-0211 [Längs spåret] Mellan vilka platser i Europa åker persontåg fortfarande färja över ett sund? | 0) Frankrike och England / 1) Spanien och Marocko / 2) Italienska fastlandet och Sicilien / 3) Danmark och Sverige
+fdne-0212 [Under huven] Var sitter motorn på en Porsche 911? | 0) Under framsätet / 1) Längst bak / 2) På taket / 3) Längst fram
+fdne-0213 [Ute på havet] Hur bromsar en motorbåt? | 0) Kölen fälls upp / 1) Propellern körs baklänges / 2) Båten släpper ner en bromskloss / 3) Ankaret kastas i
+fdne-0214 [I bilen] Vilken broms ska vara åtdragen när bilen står parkerad? | 0) Motorbromsen / 1) Nödbromsen / 2) Handbromsen / 3) Färdbromsen
+fdne-0215 [Mini på väg] Vem var Cooper, som gett namn åt Mini Cooper? | 0) En filmstjärna / 1) En däckfabrikör / 2) En engelsk premiärminister / 3) En racingstallsägare
+fdne-0216 [Mini på väg] Vilket berömt rally vann Mini Cooper tre gånger på 1960-talet? | 0) Monte Carlo-rallyt / 1) Finska rallyt / 2) Safarirallyt / 3) Svenska rallyt
+fdne-0217 [Tyska bilar] Hur skickade Opel sin 500 000:e bil till Rio de Janeiro på 1930-talet? | 0) Med ett segelfartyg / 1) Med postflyg / 2) Med en ubåt / 3) Med ett luftskepp
+fdne-0218 [Tyska bilar] Vad hette staden där bilmärket Borgward hade sina fabriker? | 0) Dresden / 1) Nürnberg / 2) Bremen / 3) Frankfurt
+fdne-0219 [Japanska bilar] Vilket krig ledde till att Toyota tog fram terrängbilen Land Cruiser? | 0) Andra världskriget / 1) Gulfkriget / 2) Vietnamkriget / 3) Koreakriget
+fdne-0220 [Dollargrin och krom] Vad fick mannen som kom på namnet Ford Thunderbird som belöning? | 0) En kostym / 1) En egen bil / 2) En resa till Paris / 3) En båt
+fdne-0221 [Metro] Varför grävdes delar av Moskvas tunnelbana extra djupt på 1950-talet? | 0) För att bli skyddsrum vid kärnvapenkrig / 1) För att undvika jordbävningar / 2) För att hålla värmen på vintern / 3) För att slippa gamla kyrkogårdar
+fdne-0222 [Vid bryggan] Vad har man fendrar till på en båt? | 0) Mäta vattendjupet / 1) Styra i mörker / 2) Hålla båten på rätt köl / 3) Skydda sidorna mot stötar
+fdne-0223 [Vid bryggan] Vad brukar en vanlig pråm sakna? | 0) Egen motor / 1) Plats för last / 2) Botten / 3) Fören
+fdne-0224 [Vid bryggan] Vad är det för skillnad mellan en brygga och en pir? | 0) Piren går bara att nå med båt / 1) Piren är alltid av trä / 2) Under bryggan är det öppet / 3) Bryggan ligger alltid i en sjö
+fdne-0225 [Djur ombord] Vad har en skeppskatt fler av än andra katter? | 0) Tår / 1) Tänder / 2) Svansar / 3) Morrhår
+fdne-0226 [Till sjöss] Vilken bokstav har folkbåten i seglet? | 0) N / 1) S / 2) B / 3) F
+fdne-0227 [Äldre skepp] Vilka två länder seglade främst karaveller på 1400- och 1500-talen? | 0) Grekland och Turkiet / 1) England och Skottland / 2) Portugal och Spanien / 3) Sverige och Danmark
+fdne-0228 [Äldre skepp] Vad skulle jagaren från början skydda de stora slagskeppen mot? | 0) Torpedbåtar / 1) Pirater / 2) Flygplan / 3) Isberg
+fdne-0229 [Cykelns historia] Vad var det ont om när Karl Drais byggde cykelns föregångare 1817? | 0) Trä till vagnar / 1) Järn till hästskor / 2) Mat till hästarna / 3) Folk som kunde gå
+fdne-0230 [På cykeln] Vad håller ekrarna i ett cykelhjul ihop? | 0) Navet och fälgen / 1) Däcket och slangen / 2) Kedjan och pedalen / 3) Ramen och styret
+fdne-0231 [Med pedaler] Var sitter pakethållaren på de flesta cyklar? | 0) Bak / 1) På framgaffelns ena sida / 2) På ramen under sadeln / 3) På styret
+fdne-0232 [Vid pumpen] Vilket ämne är det mest av i bilbränslet E85? | 0) Etanol / 1) Vatten / 2) Diesel / 3) Fotogen
+fdne-0233 [Bakom ratten] Vad händer när man trampar ner kopplingspedalen i en manuellt växlad bil? | 0) Bromsarna släpper / 1) Motorn skiljs från växellådan / 2) Tändningen bryts / 3) Bränslet stängs av
+fdne-0234 [Småbilar] Hur många sittplatser har bilen Smart Fortwo? | 0) Fem / 1) Två / 2) En / 3) Fyra
+fdne-0235 [Sladda på riktigt] Vad försöker förarna göra i motorsporten drifting? | 0) Sladda med full kontroll / 1) Hoppa över andra bilar / 2) Köra på två hjul / 3) Köra så sakta som möjligt
+fdne-0236 [Stopp på vägen] Vad är en rastplats till för? | 0) Att lämna skrot / 1) Att besikta bilen / 2) Att betala vägtull / 3) Att stanna och vila
+fdne-0237 [På rälsen] Varför behöver en rälsbuss oftast inte vändas vid slutstationen? | 0) Den har förarplats i båda ändar / 1) Den kör alltid baklänges hem / 2) Rälsen går i en ring / 3) Den kan köra på två hjul
+fdne-0238 [Nummerplåtar] Hur känner man lätt igen en finländsk registreringsskylt utomlands? | 0) Den saknar bokstäver / 1) Den är rund / 2) Den har röda siffror / 3) Den är kortare än andra
+fdne-0239 [Nummerplåtar] Vilken färg har kanten på danska registreringsskyltar för personbilar? | 0) Blå / 1) Röd / 2) Gul / 3) Grön
+fdne-0240 [Motorn går] Vilka hjul är det motorn driver på en framhjulsdriven bil? | 0) Alla fyra / 1) De främre / 2) Bara det vänstra fram / 3) De bakre
+fdne-0241 [Ånglokens tid] Vad eldade man många svenska ånglok med under andra världskriget, när kolet inte räckte? | 0) Papper och trasor / 1) Ved och torv / 2) Halm och hö / 3) Olja och bensin
+fdne-0242 [Under jord] Vilken stad fick 1995 Polens första tunnelbana? | 0) Warszawa / 1) Kraków / 2) Gdańsk / 3) Łódź
+fdne-0243 [I förarhytten] Vad gjorde Ulla-Brita Neibig som första kvinna i Sverige 1972? | 0) Körde buss i linjetrafik / 1) Seglade ensam över Atlanten / 2) Blev lokförare / 3) Vann ett rally
+fdne-0244 [Dela på bilen] Vad innebär det att samåka? | 0) Att flera reser i samma bil / 1) Att två bilar kör bredvid varandra / 2) Att byta bil på halva vägen / 3) Att följa efter en buss
+fdne-0245 [Säkert på vägen] Vad har man på sig för att synas när man går längs en mörk väg? | 0) Dykarväst / 1) Flytväst / 2) Reflexväst / 3) Skyddsväst
+fdne-0246 [Hjälp på vägen] Vad behöver man om bilen har gått sönder och måste fraktas till verkstan? | 0) En stadsjeep / 1) En bärgningsbil / 2) En gaffeltruck / 3) En skåpbil
+fdne-0247 [Cykelfrågan] Varför är cykelkorgar på styret inte lika vanliga på nyare cyklar? | 0) Styret är för högt / 1) Slangar till bromsar och växlar är i vägen / 2) Korgarna skymmer lyktan / 3) De är förbjudna i lag
+fdne-0248 [Segel och mast] Vad gör man med ett fall på en segelbåt? | 0) Mäter farten / 1) Styr båten / 2) Hissar seglet / 3) Lägger ut ankaret
+fdne-0249 [Längs spåret] Vad kallas ett eget litet rum med säten eller sängar i en tågvagn? | 0) Kupé / 1) Hytt / 2) Box / 3) Ruff
+fdne-0250 [Hjälp på vägen] Vilket fordon använder trafikpoliser ofta när de övervakar trafiken? | 0) Traktor / 1) Snöskoter / 2) Moped / 3) Motorcykel

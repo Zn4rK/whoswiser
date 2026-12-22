@@ -1,0 +1,250 @@
+djuf-0001 [Maskotar] Vilket slags djur var Wojtek, maskot för ett polskt kompani under andra världskriget? | 0) Get / 1) Brunbjörn / 2) Varg / 3) Åsna
+djuf-0002 [Djur på film] Vad hette späckhuggaren som spelade huvudrollen i filmen Rädda Willy? | 0) Shamu / 1) Keiko / 2) Tilikum / 3) Hvaldimir
+djuf-0003 [Hästar i historien] Vilket slag överlevde den amerikanska kavallerihästen Comanche 1876? | 0) Alamo / 1) Gettysburg / 2) Wounded Knee / 3) Little Bighorn
+djuf-0004 [Hästar i historien] Vem red den vita arabhästen Marengo i flera stora slag? | 0) Wellington / 1) Karl XII / 2) George Washington / 3) Napoleon
+djuf-0005 [Djuriska spåmän] Vilket slags djur var Paul, som tippade rätt vinnare i åtta matcher under fotbolls-VM 2010? | 0) Hamster / 1) Papegoja / 2) Elefant / 3) Bläckfisk
+djuf-0006 [Smarta djur] Vilket slags djur var Alex, vars intelligens Irene Pepperberg studerade i 30 år? | 0) Hund / 1) Delfin / 2) Schimpans / 3) Papegoja
+djuf-0007 [Smarta djur] Vad blev schimpansen Washoe det första djuret att lära sig? | 0) Teckenspråk / 1) Att måla tavlor / 2) Att spela schack / 3) Att cykla
+djuf-0008 [Kungliga gåvor] Vilket ovanligt djur fick Karl den store i gåva av kalifen i Bagdad? | 0) Noshörning / 1) Elefant / 2) Lejon / 3) Giraff
+djuf-0009 [Djur i konsten] Vilket djur avbildade Albrecht Dürer 1515 utan att någonsin ha sett det i verkligheten? | 0) Krokodil / 1) Flodhäst / 2) Noshörning / 3) Giraff
+djuf-0010 [Hundhjältar] Mot vilken sjukdom kördes serum med hundspann till en isolerad stad i Alaska 1925? | 0) Polio / 1) Kolera / 2) Difteri / 3) Smittkoppor
+djuf-0011 [Hundhjältar] Efter vem fick den berömda slädhunden Togo sitt namn? | 0) En rysk tsar / 1) En japansk amiral / 2) En afrikansk kung / 3) En norsk polarforskare
+djuf-0012 [Presidentens husdjur] Vilken amerikansk president hade katten Socks i Vita huset? | 0) Bill Clinton / 1) George W. Bush / 2) Ronald Reagan / 3) Barack Obama
+djuf-0013 [Kändiskatter] Under vilket namn blev den amerikanska katten Tardar Sauce känd på internet? | 0) Grumpy Cat / 1) Lil Bub / 2) Keyboard Cat / 3) Nyan Cat
+djuf-0014 [Djur på film] Vad var speciellt med hunden Pal, som spelade tiken Lassie i den första filmen 1943? | 0) Den var en varg / 1) Den var blind / 2) Den var en pudel / 3) Den var en hane
+djuf-0015 [Hundliv] Varför fick hunden på His Master's Voices skivetiketter namnet Nipper? | 0) Han kom från Nippon / 1) Han åt nypon / 2) Han var mycket liten / 3) Han nafsade folk i benen
+djuf-0016 [Berömda elefanter] Vilken cirkusman köpte elefanten Jumbo från London Zoo 1882? | 0) John Ringling / 1) P.T. Barnum / 2) Philip Astley / 3) Buffalo Bill
+djuf-0017 [Misstänkta spioner] Vilken valart tillhörde Hvaldimir, som 2019 misstänktes vara en rysk spion i Norge? | 0) Späckhuggare / 1) Tumlare / 2) Vitval / 3) Narval
+djuf-0018 [Gamla djur] Till vilken ö i Atlanten fördes sköldpaddan Jonathan år 1882? | 0) Bermuda / 1) Madeira / 2) Island / 3) Sankt Helena
+djuf-0019 [Hästar i historien] Vilken ovanligt stor kroppsdel av kapplöpningshästen Phar Lap finns på museum i Canberra? | 0) Hjärnan / 1) Hjärtat / 2) Tungan / 3) Lungorna
+djuf-0020 [Hästar i historien] Vilket brittiskt hinderlopp vann hästen Red Rum tre gånger på 1970-talet? | 0) Epsom Derby / 1) Ascot Gold Cup / 2) Grand National / 3) Cheltenham Gold Cup
+djuf-0021 [På museum] Vilken valart är den uppstoppade Malmska valen på Göteborgs Naturhistoriska museum? | 0) Blåval / 1) Kaskelot / 2) Vikval / 3) Knölval
+djuf-0022 [Hästar i historien] Vilken spansk hjälte red enligt legenden stridshästen Babieca? | 0) Don Quijote / 1) Hernán Cortés / 2) El Cid / 3) Ferdinand II
+djuf-0023 [Märkliga fynd] Vad är en råttkung? | 0) Flera råttor med hoptrasslade svansar / 1) Den största råttan i en koloni / 2) En hund som jagar råttor / 3) En råtta med helt vit päls
+djuf-0024 [Cirkusdjur] Varför stängde Nordens sista loppcirkus på Tivoli i Köpenhamn 1965? | 0) Lopporna rymde / 1) Den förbjöds av kungen / 2) Lopporna spred sjukdomar / 3) Det var brist på loppor
+djuf-0025 [Djur i arbete] Hur långt brukade en häst i Ponnyexpressen springa innan ryttaren bytte till en ny? | 0) Drygt 60 mil / 1) Ungefär 2 mil / 2) Omkring 500 meter / 3) Ungefär 15 mil
+djuf-0026 [Duvpost] Hur fick det belägrade Paris ut sina brevduvor 1870–1871? | 0) Med luftballonger / 1) I matvagnar / 2) Med ubåtar / 3) Genom kloakerna
+djuf-0027 [Medaljörer] Vilka djur fick 32 av andra världskrigets Dickin-medaljer? | 0) Hundar / 1) Duvor / 2) Hästar / 3) Katter
+djuf-0028 [Hundspann] Vad kallas den som kör ett hundspann? | 0) Musher / 1) Whip / 2) Jockey / 3) Husky
+djuf-0029 [Hundar i tjänst] Vad gör en räddningshund av typen rapporthund när den har hittat en människa? | 0) Springer tillbaka till föraren / 1) Lägger sig bredvid / 2) Gräver fram personen / 3) Skäller oavbrutet
+djuf-0030 [Hundar i tjänst] Vem får hjälp av en signalhund? | 0) En vilsen fjällvandrare / 1) En lokförare / 2) En fåraherde / 3) En hörselskadad person
+djuf-0031 [Fjärilar] På vilken växt lägger amiralfjärilen sina ägg? | 0) Prästkrage / 1) Maskros / 2) Brännässla / 3) Lavendel
+djuf-0032 [Fjärilar] Vilken färg har kanten på sorgmantelns mörkbruna vingar när den nyss har kläckts? | 0) Röd / 1) Ljusgul / 2) Svart / 3) Grön
+djuf-0033 [Vårtecken] Vilken färg har de stora fläckarna på aurorafjärilhanens vita framvingar? | 0) Lila / 1) Orange / 2) Grön / 3) Blå
+djuf-0034 [Fjärilar] Vilka två färger dominerar på den stora makaonfjärilen, som har svansutskott på bakvingarna? | 0) Blått och grönt / 1) Brunt och grått / 2) Gult och svart / 3) Rött och vitt
+djuf-0035 [Fjärilar] Vad har de flesta apollofjärilar på sina vita bakvingar? | 0) Röda ringar / 1) Blå ränder / 2) Gula kors / 3) Gröna prickar
+djuf-0036 [I garderoben] Vilket material är klädesmalens larver mest förtjusta i? | 0) Ylle / 1) Polyester / 2) Bomull / 3) Linne
+djuf-0037 [På led] Hur tar sig ekprocessionsspinnarens larver till bladen de ska äta? | 0) De rullar / 1) De flyger / 2) I ordnade tåg / 3) I silkesfallskärmar
+djuf-0038 [Knaprande gäster] Vad lever larven av skalbaggen husbock av? | 0) Yllekläder / 1) Matrester / 2) Torrt trä / 3) Blod
+djuf-0039 [I badrummet] Vilket slags djur är en silverfisk? | 0) En mask / 1) En insekt / 2) En fisk / 3) Ett kräftdjur
+djuf-0040 [Småkryp] Vad har tvestjärten längst bak på kroppen? | 0) En gadd / 1) En sugkopp / 2) En tång / 3) Ett spinnrör
+djuf-0041 [Småkryp] Till vilken djurgrupp hör gråsuggan? | 0) Insekter / 1) Maskar / 2) Kräftdjur / 3) Spindeldjur
+djuf-0042 [Många ben] Hur många ben hade den tusenfoting som 2021 blev den första kända med fler än tusen? | 0) 2 012 / 1) 1 001 / 2) 1 306 / 3) 5 000
+djuf-0043 [Många ben] Vad har enkelfotingarnas främsta benpar omvandlats till? | 0) Vingar / 1) Känselspröt / 2) Giftklor / 3) Simfötter
+djuf-0044 [Skalbaggsliv] Var tillbringar ollonborren större delen av sitt liv? | 0) I myrstackar / 1) I trädkronor / 2) Under jorden / 3) I vatten
+djuf-0045 [Skalbaggsliv] Var lever noshornsbaggens stora larver gärna i trädgården? | 0) I fågelholken / 1) I komposten / 2) I äppelträdet / 3) I dammen
+djuf-0046 [Smarta ögon] Varför har virvelbaggarna tvådelade ögon? | 0) För att se dag och natt / 1) För att se framåt och bakåt / 2) För att se över och under vattnet / 3) För att se färg och svartvitt
+djuf-0047 [Lömska namn] Vad är den spanska flugan egentligen för slags insekt? | 0) En fjäril / 1) En fluga / 2) En geting / 3) En skalbagge
+djuf-0048 [I trädgården] Vilken färg har den vuxna liljebaggen, som äter upp trädgårdens liljor? | 0) Röd / 1) Grön / 2) Blå / 3) Gul
+djuf-0049 [Insektsnamn] Vad trodde folk förr att vårtbitare var bra på? | 0) Att ta bort vårtor / 1) Att spå väder / 2) Att bota huvudvärk / 3) Att jaga möss
+djuf-0050 [Insektsnamn] Vad har mullvadssyrsan gemensamt med mullvaden? | 0) Lång rosa nos / 1) Svart sammetspäls / 2) Stora framben att gräva med / 3) Saknar ögon
+djuf-0051 [Insektsnamn] Hur försvarar sig många bärfisar mot rovdjur? | 0) De sprutar en stinkande vätska / 1) De blåser upp sig / 2) De spelar döda / 3) De sticks med en gadd
+djuf-0052 [Objudna gäster] När kryper vägglöss fram för att sticka människor? | 0) Mitt på dagen / 1) Bara på vintern / 2) På natten / 3) Vid frukost
+djuf-0053 [Småkryp] Vad saknar loppor som de flesta andra insekter har? | 0) Ögon / 1) Ben / 2) Mun / 3) Vingar
+djuf-0054 [I älgpälsen] Vad gör älgflugan med sina vingar när den har landat på en älg? | 0) Bryter av dem / 1) Äter upp dem / 2) Klistrar fast dem / 3) Byter färg på dem
+djuf-0055 [Snabba flygare] Hur snabbt kan fäbromsen flyga? | 0) 300 km/h / 1) 60 km/h / 2) 5 km/h / 3) 150 km/h
+djuf-0056 [Småkryp] Vad är harkrankar mest kända för? | 0) Smärtsamma bett / 1) Lysande bakkropp / 2) Stark sång / 3) Mycket långa ben
+djuf-0057 [Små plågoandar] Vilken hästras får ofta problem med eksem av svidknott, som saknas på hemön? | 0) Islandshäst / 1) Fjordhäst / 2) Shetlandsponny / 3) Gotlandsruss
+djuf-0058 [Flugfakta] Ungefär hur många ägg kan en husfluga lägga som mest? | 0) 500 / 1) 50 / 2) 5 / 3) 50 000
+djuf-0059 [Flugfakta] Vad gör spyflugor för att lättare kunna suga i sig fast föda? | 0) Lägger den i vatten / 1) Värmer den med vingarna / 2) Tuggar den länge / 3) Spottar matsmältningsvätska på den
+djuf-0060 [Djur i vården] Vad används särskilt uppfödda fluglarver till på sjukhus? | 0) Att mäta feber / 1) Att sy ihop hud / 2) Att tillverka vaccin / 3) Att rengöra sår
+djuf-0061 [I humleboet] Vilka humlor har gadd? | 0) Alla humlor / 1) Bara honorna / 2) Bara hanarna / 3) Inga humlor
+djuf-0062 [Biets språk] Efter vilken himlakropp visar bina riktningen till maten när de dansar? | 0) Venus / 1) Månen / 2) Polstjärnan / 3) Solen
+djuf-0063 [Biodling] Vilket material har gett den gamla runda, flätade bikupan dess namn? | 0) Vass / 1) Bark / 2) Lera / 3) Halm
+djuf-0064 [Myror] Från vilken världsdel kommer eldmyrorna, som har spritt sig till bland annat USA och Australien? | 0) Antarktis / 1) Europa / 2) Afrika / 3) Sydamerika
+djuf-0065 [Myror] Från vilken insektsgrupp utvecklades myrorna en gång? | 0) Kackerlackor / 1) Flugor / 2) Gräshoppor / 3) Getingar
+djuf-0066 [Myror] Vilken pytteliten gul myra är ett besvärligt skadedjur i uppvärmda hus och på sjukhus? | 0) Skogsmyra / 1) Bladskärarmyra / 2) Faraomyra / 3) Hästmyra
+djuf-0067 [Spindlar] Varför heter korsspindeln så? | 0) Den håller benen i kors / 1) Dess nät ser ut som ett kors / 2) Den bor helst i kyrkor / 3) Den har vita prickar i ett kors
+djuf-0068 [Spindlar] Hur ser kroppen ut på getingspindeln, som har spritt sig norrut till bland annat Skåne? | 0) Blå med vita prickar / 1) Gul med svarta märken / 2) Helt genomskinlig / 3) Röd med gröna ränder
+djuf-0069 [Spindlar] Hur långt kan den större husspindeln springa på en sekund? | 0) En centimeter / 1) Fem meter / 2) Tio meter / 3) En halv meter
+djuf-0070 [Spindlar] Hur får vargspindlar tag i sin mat? | 0) De jagar utan nät / 1) De äter bara döda djur / 2) De spinner klibbiga nät / 3) De tigger av andra spindlar
+djuf-0071 [Spindlar] Vad kan krabbspindlar göra, precis som djuret de har namn efter? | 0) Andas under vatten / 1) Nypas med klor / 2) Gå i sidled / 3) Byta skal
+djuf-0072 [Farliga vapen] Var sitter skorpionens gifttagg? | 0) Mellan ögonen / 1) Under tungan / 2) I klorna / 3) Längst ut på bakkroppen
+djuf-0073 [Små åttabeningar] Vilket av dessa djur är ett kvalster? | 0) Bladlus / 1) Loppa / 2) Huvudlus / 3) Fästing
+djuf-0074 [Snäckor] Vad är ovanligt med de vinbergssnäckor som i Tyskland kallas snäckkungar? | 0) De har två skal / 1) Skalet vrider sig åt fel håll / 2) De är helt röda / 3) De har fyra ögon
+djuf-0075 [Snäckor] Vad skiljer i dagligt tal en snigel från en snäcka? | 0) Snigeln har ben / 1) Snigeln saknar skal / 2) Snigeln är giftig / 3) Snigeln lever i havet
+djuf-0076 [Snäckor] Hur parar sig pantersniglar? | 0) Hängande i en slemtråd / 1) Inne i ett tomt snäckskal / 2) Nedgrävda i jorden / 3) Under vatten
+djuf-0077 [I trädgården] Vad är det av mördarsnigeln som oftast överlever den nordiska vintern? | 0) De vuxna djuren / 1) Snigelns slem / 2) Äggen / 3) Inget alls
+djuf-0078 [Maskfakta] Hur länge kan en blodigel klara sig utan mat efter att ha sugit sig mätt? | 0) Upp till nio månader / 1) Högst ett dygn / 2) Cirka tio år / 3) Ungefär en vecka
+djuf-0079 [Glupska larver] Vad kallas guldögonsländans larv, som gör nytta i trädgården? | 0) Mygghaj / 1) Myrvarg / 2) Spindeltiger / 3) Bladluslejon
+djuf-0080 [Djur på palett] Av vad framställs det mörkröda färgämnet karmin? | 0) Rostigt järn / 1) Torkade sköldlöss / 2) Röda koraller / 3) Krossade snäckor
+djuf-0081 [Lömska namn] Från vilken del av världen tros den tyska kackerlackan egentligen komma? | 0) Sydostasien / 1) Sydafrika / 2) Alaska / 3) Tyskland
+djuf-0082 [Insektsliv] Vilket stadium saknas när en gräshoppa växer upp? | 0) Ägg / 1) Puppa / 2) Vuxen / 3) Nymf
+djuf-0083 [Från larv till siden] Vad kan den vuxna silkesfjärilen inte göra efter årtusenden av avel? | 0) Lägga ägg / 1) Flyga / 2) Gå / 3) Se
+djuf-0084 [Annorlunda mat] Vad innebär entomofagi? | 0) Att samla på insekter / 1) Att äta jord / 2) Att äta insekter / 3) Att vara rädd för spindlar
+djuf-0085 [I trädgården] Vad är ett insektshotell till för? | 0) Att odla honung / 1) Att skrämma bort myggor / 2) Att fånga getingar / 3) Att ge insekter en bostad
+djuf-0086 [Fjärilar] När på dygnet är de flesta av världens fjärilsarter aktiva? | 0) På natten / 1) Mitt på dagen / 2) I gryningen / 3) På morgonen
+djuf-0087 [Småkryp i samhälle] Vem lever vid termitdrottningens sida och får ungar med henne? | 0) En soldat / 1) En arbetare / 2) En drönare / 3) En kung
+djuf-0088 [Kroppen utanpå] Vad måste en insekt göra med sitt hårda yttre skelett för att kunna växa? | 0) Byta ut det / 1) Äta mer kalk / 2) Laga sprickorna / 3) Mjuka upp det i vatten
+djuf-0089 [Kroppen utanpå] Vilket av dessa djur har både ett inre och ett yttre skelett? | 0) Groda / 1) Sköldpadda / 2) Bläckfisk / 3) Skalbagge
+djuf-0090 [Djurens sinnen] Vilket sinne sitter hos insekter till stor del i antennerna? | 0) Smärtan / 1) Synen / 2) Luktsinnet / 3) Balansen
+djuf-0091 [Sländor] Hur håller en egentlig trollslända vingarna när den vilar? | 0) Invikta under kroppen / 1) Hopslagna över ryggen / 2) Hoprullade / 3) Utfällda åt sidorna
+djuf-0092 [Fågelnamn] Vilken frukt syftar gulsparvens latinska namn citrinella på? | 0) Persika / 1) Citron / 2) Banan / 3) Mango
+djuf-0093 [Näbbar] Vilken kroppsdel är fågeln stenknäck känd för? | 0) Den långa stjärten / 1) De stora öronen / 2) Den kraftiga näbben / 3) De långa benen
+djuf-0094 [Fågelnamn] Vilken blåskimrande fågel som dyker efter fisk kallades förr isfågel på svenska? | 0) Lunnefågel / 1) Blåmes / 2) Kungsfiskare / 3) Nötskrika
+djuf-0095 [Fågelnamn] Vad har härfågeln på huvudet som den kan fälla upp? | 0) En fjäderplym / 1) En hudsäck / 2) Ett horn / 3) Två öron
+djuf-0096 [Fågelskrock] Vad trodde folk förr att nattskärran stal om natten? | 0) Barnens drömmar / 1) Ägg från hönshus / 2) Honung ur bikupor / 3) Mjölk från getter
+djuf-0097 [Fågelnamn] Vad äter storskarven gärna, enligt sitt gamla namn ålkråka? | 0) Musslor / 1) Ål / 2) Gräs / 3) Möss
+djuf-0098 [Fågelnamn] Vad syftar knarr på i fågelnamnet kornknarr? | 0) Gången / 1) Boet / 2) Fjäderdräkten / 3) Lätet
+djuf-0099 [Vattenfåglar] Vad är vitt på den annars sotsvarta sothönan? | 0) Vingspetsarna / 1) Stjärten / 2) Näbben och pannan / 3) Benen
+djuf-0100 [Vattenfåglar] Vad symboliserar mandarinanden i kinesisk folktro? | 0) Trohet i äktenskapet / 1) Visdom / 2) Krigslycka / 3) Rikedom
+djuf-0101 [Vattenfåglar] I vilken världsdel lever den svarta svanen naturligt? | 0) Afrika / 1) Australien / 2) Sydamerika / 3) Europa
+djuf-0102 [Fåglar vid havet] Varför heter gravanden så? | 0) Den ser sorgsen ut / 1) Den häckar i hålor i marken / 2) Den är helt svart / 3) Den bor på kyrkogårdar
+djuf-0103 [Fåglar vid havet] Vad har gett den tretåiga måsen dess engelska namn, kittiwake? | 0) Dess färg / 1) Dess läte / 2) En amerikansk forskare / 3) En ö i Skottland
+djuf-0104 [Fågelskrock] Vad är en mås enligt en vanlig sägen om havet? | 0) En förtrollad fiskare / 1) En drunknad sjömans själ / 2) En förklädd häxa / 3) En havsguds öga
+djuf-0105 [Fågelmat] Vilka djur äter taltrasten regelbundet, trots deras hårda skal? | 0) Kräftor / 1) Sköldpaddor / 2) Ostron / 3) Snäckor
+djuf-0106 [Fågelbon] Vilken form har stjärtmesens konstfulla bo? | 0) Platt som ett fat / 1) Fyrkantig / 2) Rund som en boll / 3) Lång som en strumpa
+djuf-0107 [Fågelbon] Ungefär hur mycket kan ett havsörnsbo väga? | 0) Mer än ett ton / 1) Över hundra ton / 2) Högst ett kilo / 3) Omkring tio kilo
+djuf-0108 [I trädgården] Varför har många fågelholkar en metallplatta runt hålet? | 0) Så att katter blir bländade / 1) Så att hackspettar inte kan vidga det / 2) Så att fåglarna hittar hem / 3) Så att holken hålls varm
+djuf-0109 [Vid fågelbordet] Vilka frön är vanliga i fågelmat om vintern? | 0) Vaniljfrön / 1) Vallmofrön / 2) Morotsfrön / 3) Solrosfrön
+djuf-0110 [Ordspråk om djur] Vad gör en kråka aldrig mot en annan, enligt ett latinskt ordspråk? | 0) Ljuger / 1) Hackar ut ögat / 2) Stjäl maten / 3) Lånar pengar
+djuf-0111 [Smarta fåglar] Vad händer om en korp i ett par försvinner? | 0) Partnern tystnar för gott / 1) Partnern flyttar söderut / 2) Partnern bygger ett nytt bo / 3) Partnern härmar dess läten
+djuf-0112 [Skogens fåglar] Var lever vadarfågeln morkulla, till skillnad från de flesta av sina släktingar? | 0) I skogen / 1) Inne i städer / 2) I öknen / 3) Ute till havs
+djuf-0113 [Landskapsfåglar] Vilken rovfågel med kluven stjärt är Skånes landskapsfågel? | 0) Tornfalk / 1) Kungsörn / 2) Pilgrimsfalk / 3) Röd glada
+djuf-0114 [Näbbar] Vad är ovanligt med flamingons näbb? | 0) Undernäbben är störst / 1) Den är rak som ett spjut / 2) Den har riktiga tänder / 3) Den fälls varje höst
+djuf-0115 [Fåglar på loggor] Varför försvann storken från Marabous choklad på 1960-talet? | 0) Den liknade en pelikan / 1) Barn var rädda för den / 2) Den äter döda djur / 3) Arten hade dött ut
+djuf-0116 [Udda fåglar] Vad lever den sydamerikanska fågeln hoatzin främst av? | 0) Blad / 1) Blod / 2) Fisk / 3) Ägg
+djuf-0117 [Udda fåglar] Vilken kroppsdel är ljusblå hos en känd art av havsfågeln sula? | 0) Näbben / 1) Fötterna / 2) Vingarna / 3) Tungan
+djuf-0118 [Smarta fåglar] Vad har gjort beostaren till en populär burfågel? | 0) Den lyser i mörkret / 1) Den lägger blå ägg / 2) Den kan simma / 3) Den härmar tal
+djuf-0119 [Amerikanska symboler] Vilken röd fågel är symbol för hela sju amerikanska delstater? | 0) Kolibri / 1) Röd kardinal / 2) Vandringstrast / 3) Domherre
+djuf-0120 [I bokhyllan] Vilken bok gjorde den utdöda dronten världskänd? | 0) Peter Pan / 1) Djungelboken / 2) Det susar i säven / 3) Alice i Underlandet
+djuf-0121 [Släktband] Vilken fågelfamilj hörde den utdöda dronten till? | 0) Duvor / 1) Pingviner / 2) Höns / 3) Strutsar
+djuf-0122 [Utdöda djur] Vad hade den utdöda garfågeln gemensamt med pingvinerna? | 0) Den levde i sötvatten / 1) Den dök men kunde inte flyga / 2) Den levde vid Sydpolen / 3) Den ruvade på fötterna
+djuf-0123 [Utdöda djur] Vilket land förlorade sin karolinaparakit, en vild papegoja, i början av 1900-talet? | 0) USA / 1) Australien / 2) Spanien / 3) Kanada
+djuf-0124 [Rovfåglar] Vilka fåglar jagade den gigantiska moaörnen på Nya Zeeland? | 0) Strutsar / 1) Moafåglar / 2) Pingviner / 3) Kivier
+djuf-0125 [Forntida jättar] Vad för slags djur var de upp till tre meter höga terrorfåglarna i Sydamerika? | 0) Fiskätare med simhud / 1) Blodsugare med vassa näbbar / 2) Köttätare som inte kunde flyga / 3) Växtätare med horn
+djuf-0126 [Utdöda djur] Vilken halva av den utdöda kvaggan hade zebraränder? | 0) Den vänstra / 1) Den bakre / 2) Den främre / 3) Den undre
+djuf-0127 [Utdöda djur] Vilket mönster hade den utdöda pungvargen på ryggen? | 0) Rutor / 1) Prickar / 2) Ringar / 3) Ränder
+djuf-0128 [Utdöda djur] Vad var speciellt med den utdöda falklandsräven på Falklandsöarna? | 0) Den saknade svans / 1) Den var öarnas enda landdäggdjur / 2) Den levde i havet / 3) Den kunde klättra i träd
+djuf-0129 [Istidens djur] Vad levde den stora utdöda grottbjörnen troligen mest av? | 0) Växter / 1) Mammutar / 2) Människor / 3) Fisk
+djuf-0130 [Istidens djur] Varför kan forskare undersöka både kött och päls från mammutar? | 0) Hela djur har bevarats i is / 1) Stenåldersfolk mumifierade dem / 2) De levde kvar till 1800-talet / 3) De har återskapats i labb
+djuf-0131 [Istidens djur] Vilken kroppsdel har gett den utdöda mastodonten dess namn? | 0) Snabeln / 1) Fötterna / 2) Tänderna / 3) Öronen
+djuf-0132 [Istidens djur] Vad var speciellt med den utdöda katten Smilodons hörntänder? | 0) De satt i pannan / 1) De var av järn / 2) De var giftiga / 3) De var extremt långa
+djuf-0133 [Forntidens hav] Vad trodde folk på renässansen att fossila tänder från jättehajen megalodon var? | 0) Bitar av månen / 1) Trollens naglar / 2) Tungor från drakar / 3) Änglavingar
+djuf-0134 [Forntidens hav] Vad hade den utdöda jättefisken Dunkleosteus i stället för tänder? | 0) Giftiga taggar / 1) Vassa benplattor / 2) Långa barder / 3) Sugkoppar
+djuf-0135 [Forntida jättar] Vilket nu levande djur är nära släkt med det utdöda jättepungdjuret Diprotodon? | 0) Noshörning / 1) Näbbdjur / 2) Struts / 3) Vombat
+djuf-0136 [Forntida jättar] Vad var den utdöda jätten Gigantopithecus? | 0) En apa / 1) En krokodil / 2) En sengångare / 3) En orm
+djuf-0137 [Lömska namn] Vad var Basilosaurus egentligen, trots att namnet låter som en dinosaurie? | 0) En fågel / 1) En val / 2) En krokodil / 3) En sköldpadda
+djuf-0138 [Vilddjur i Rom] Vilka tvingades möta berberlejonet från Nordafrika på arenan? | 0) Tjurfäktarna i Sevilla / 1) Samurajerna i Japan / 2) Gladiatorerna i Rom / 3) Riddarna i England
+djuf-0139 [Flygödlor] Ungefär hur stort vingspann hade flygödlan Pterodactylus? | 0) Tjugo meter / 1) Tio meter / 2) Under en meter / 3) Fem meter
+djuf-0140 [Dinosaurier] Var satt de flesta av dinosaurien Styracosaurus horn? | 0) På nackkragen / 1) På knäna / 2) På svansen / 3) Under hakan
+djuf-0141 [Dinosaurier] Vilken fågel påminde den snabba dinosaurien Gallimimus om? | 0) Pingvin / 1) Uggla / 2) Papegoja / 3) Struts
+djuf-0142 [Fossil] Varför heter trilobiterna så? | 0) De hade tre ben / 1) De hade tre ögon / 2) Skalet består av tre flikar / 3) De levde i tre miljoner år
+djuf-0143 [Under ytan] Vilken oväntad färg har näbbgäddans ben? | 0) Gröna / 1) Röda / 2) Svarta / 3) Lila
+djuf-0144 [Hajar] Hur förökar sig den småfläckiga rödhajen, som är vanlig vid Sveriges västkust? | 0) Den delar sig i två / 1) Den lägger ägg / 2) Den föder levande ungar / 3) Den lägger yngel i munnen
+djuf-0145 [Hajar] Vad kan vithajen göra som de flesta fiskar inte kan? | 0) Sova på land / 1) Simma baklänges / 2) Blunda / 3) Hålla kroppen varmare än vattnet
+djuf-0146 [Hajar] Var kan man stöta på tjurhajen, till skillnad från de flesta andra hajar? | 0) Under Arktis is / 1) Långt upp i floder / 2) I öknens oaser / 3) I svenska skogssjöar
+djuf-0147 [Hajar] Vilken kroppsdel är ovanligt lång hos rävhajen? | 0) Stjärtfenan / 1) Tänderna / 2) Nosen / 3) Ögonen
+djuf-0148 [Fiskfakta] Vad händer med en berggylta någon gång mellan 5 och 14 års ålder? | 0) Den blir blind / 1) Den tappar fjällen / 2) Den byter kön / 3) Den går upp på land
+djuf-0149 [Sällskap till havs] Vilka stora djur brukar den randiga lotsfisken simma tillsammans med? | 0) Isbjörnar / 1) Pingviner / 2) Hajar / 3) Krokodiler
+djuf-0150 [Sällskap till havs] Vad anklagades sugfisken för i antikens Rom? | 0) Att släcka fyrar / 1) Att hålla fast skepp / 2) Att stjäla ankare / 3) Att välta öar
+djuf-0151 [I akvariet] Vilken färg har vilda guldfiskar? | 0) Knallröd / 1) Guldgul / 2) Gråaktig / 3) Himmelsblå
+djuf-0152 [I akvariet] Vilken fisk är akvariefisken slöjstjärt en avelsform av? | 0) Guppy / 1) Guldfisk / 2) Neontetra / 3) Piraya
+djuf-0153 [Bättre än sitt rykte] Vad lever en del pirayor av, tvärtemot sitt rykte? | 0) Människor / 1) Växter / 2) Fåglar / 3) Boskap
+djuf-0154 [Under ytan] Hur kan fyrögonfiskar se både över och under vattenytan samtidigt? | 0) De snurrar runt / 1) De har fyra ögon / 2) Ögonen är delade i två halvor / 3) Ögonen sitter på skaft
+djuf-0155 [Fiskfakta] Vad händer om klätterfisken inte får komma upp till ytan? | 0) Den drunknar / 1) Den somnar / 2) Den byter färg / 3) Den växer snabbare
+djuf-0156 [Djurens sinnen] Var sitter malens smaklökar, som hjälper den att hitta mat i mörkret? | 0) På skäggtömmarna / 1) På stjärten / 2) I magen / 3) På gälarna
+djuf-0157 [Åldersfrågan] Var på en fisk kan man räkna årsringar för att se hur gammal den är? | 0) På gällocken / 1) På ögonen / 2) På tungan / 3) På rommen
+djuf-0158 [Kroppsdelar] Vilken fena är viktigast för att en fisk ska ta sig framåt? | 0) Ryggfenan / 1) Bukfenan / 2) Stjärtfenan / 3) Bröstfenan
+djuf-0159 [Fiskfakta] Vilken av dessa fiskar saknar simblåsa? | 0) Mört / 1) Makrill / 2) Abborre / 3) Gädda
+djuf-0160 [Skaldjur] Vad saknar langusten, till skillnad från hummern? | 0) Antenner / 1) Ben / 2) Skal / 3) Stora klor
+djuf-0161 [Skaldjur] Vilken kroppsdel saknar musslan? | 0) Huvud / 1) Mun / 2) Skal / 3) Muskler
+djuf-0162 [Maneter] Vad heter den vanligaste maneten i Sverige, känd för sina fyra ringar? | 0) Kubmanet / 1) Röd brännmanet / 2) Lungmanet / 3) Öronmanet
+djuf-0163 [Maneter] Vad består en manet till stor del av? | 0) Vatten / 1) Muskler / 2) Kalk / 3) Fett
+djuf-0164 [Djur i badrummet] Vad är en äkta tvättsvamp? | 0) Skelettet av ett havsdjur / 1) En sorts mossa / 2) Ett pressat sjögräs / 3) En torkad skogssvamp
+djuf-0165 [Kroppsdelar] Vilken är den enda primaten som helt saknar morrhår? | 0) Schimpansen / 1) Lemuren / 2) Människan / 3) Gorillan
+djuf-0166 [Hästkunskap] Vad på hästens kropp motsvarar människans naglar? | 0) Tänderna / 1) Öronen / 2) Hovarna / 3) Manen
+djuf-0167 [På gården] Hur är trynet på en frisk och vaken gris? | 0) Iskallt / 1) Torrt / 2) Hårigt / 3) Vått
+djuf-0168 [Simmare] Vad använder bävern och krokodilen sin svans till i vattnet? | 0) Att hålla värmen / 1) Att simma / 2) Att andas / 3) Att fånga fisk
+djuf-0169 [Djurens sinnen] Vad gör spegellagret tapetum lucidum längst bak i många djurs ögon? | 0) Producerar tårar / 1) Kastar tillbaka ljuset / 2) Styr ögonlocken / 3) Filtrerar färger
+djuf-0170 [Kroppsdelar] Vad kallas ofta blinkhinnan, som fåglar och hajar kan dra över ögat? | 0) Inre pupillen / 1) Falska ögat / 2) Lilla näthinnan / 3) Tredje ögonlocket
+djuf-0171 [Material från djur] Vad användes förr till både biljardkulor och pianotangenter, innan plasten fanns? | 0) Elfenben / 1) Bärnsten / 2) Ebenholts / 3) Porslin
+djuf-0172 [Material från djur] Vad tillverkades förr av valrav, ett vaxartat ämne ur kaskelotens huvud? | 0) Ljus / 1) Knappar / 2) Segel / 3) Papper
+djuf-0173 [Material från djur] Vad har kaskelotens ambra, en vaxartad klump från tarmarna, använts till? | 0) Parfym / 1) Läder / 2) Målarfärg / 3) Tändstickor
+djuf-0174 [Material från djur] Från vilket slags djur kom parfymämnet mysk ursprungligen? | 0) Hjortdjur / 1) Mås / 2) Fisk / 3) Skalbagge
+djuf-0175 [Material från djur] Från vilken del av hästen kommer tagel? | 0) Öronen / 1) Magen / 2) Hovarna / 3) Man och svans
+djuf-0176 [Material från djur] Vad är guano, som var en viktig handelsvara på 1800-talet? | 0) Fågelspillning / 1) Valolja / 2) Torkad fisk / 3) Krossade snäckor
+djuf-0177 [Fjädrar] Vilka fjädrar växer ut först på en fågelunge? | 0) Dun / 1) Vingpennor / 2) Tofsar / 3) Stjärtfjädrar
+djuf-0178 [Djur i språket] Vad betyder det att någon gråter krokodiltårar? | 0) Sorgen är spelad / 1) Personen är hungrig / 2) Gråten tar aldrig slut / 3) Tårarna är av glädje
+djuf-0179 [Djur i krig] Hur kunde man skrämma stridselefanter på flykten? | 0) Med röda flaggor / 1) Med vatten / 2) Med möss / 3) Med eld och oljud
+djuf-0180 [Året runt] Vilket helgon firas samma dag som Djurens dag, den 4 oktober? | 0) Sankt Nikolaus / 1) Franciskus av Assisi / 2) Sankta Lucia / 3) Sankt Patrick
+djuf-0181 [Hundsport] Vad jagar hundarna runt banan vid hundkapplöpning? | 0) Sin husse på cykel / 1) En boll / 2) En riktig katt / 3) En låtsashare
+djuf-0182 [Kända hundar] Var brukar seriehunden Snobben ligga? | 0) På taket till sin koja / 1) I en hängmatta / 2) I ett badkar / 3) Under köksbordet
+djuf-0183 [Hundar i tjänst] Vad ska man inte göra med en ledarhund som har selen på sig? | 0) Hålla upp dörren åt den / 1) Klappa den / 2) Gå förbi den / 3) Titta på den
+djuf-0184 [Hundar i tjänst] Vilken hundras är vanligast bland svenska polishundar? | 0) Tax / 1) Pudel / 2) Schäfer / 3) Dalmatiner
+djuf-0185 [Djurens sinnen] Varför fladdrar ormen med tungan? | 0) Den smakar på solljuset / 1) Den gör sig redo att bita / 2) Den kyler sig / 3) Den samlar in dofter
+djuf-0186 [Djurens sinnen] Vad kan vissa ormar känna i mörkret med ett organ i nosen? | 0) Vattnets smak / 1) Jordbävningar / 2) Bytets kroppsvärme / 3) Månens läge
+djuf-0187 [Kräldjur] Vad har de flesta ödlor som ormar saknar? | 0) Fjäll / 1) En lång svans / 2) Tänder / 3) Ögonlock de kan blunda med
+djuf-0188 [Kräldjur] Vad gör snoken som ingen annan svensk orm gör? | 0) Sover i träd / 1) Sprutar gift / 2) Byter skinn / 3) Lägger ägg
+djuf-0189 [Kräldjur] Vilken giftig orm förväxlas den ofarliga hasselsnoken ofta med? | 0) Skallerorm / 1) Svart mamba / 2) Huggorm / 3) Kobra
+djuf-0190 [Kräldjur] Hur gammal blev en dansk kopparödla i fångenskap? | 0) 154 år / 1) 54 år / 2) 14 år / 3) 4 år
+djuf-0191 [Kräldjur] Hur ruvas sandödlans ägg? | 0) Av hanen / 1) Av honan / 2) Av en annan ödlas kropp / 3) Av värmen i sanden
+djuf-0192 [Kräldjur] När kan en sköldpadda lämna sitt skal? | 0) När den lägger ägg / 1) Aldrig / 2) När den sover / 3) När den ömsar
+djuf-0193 [Grodor och paddor] Hur fångar en vanlig padda sina byten? | 0) Med en klibbig tunga / 1) Med svansen / 2) Med giftiga klor / 3) Med ett nät
+djuf-0194 [Grodor och paddor] Vad kan man inte få av att röra vid en padda, trots vad många tror? | 0) Lera på fingrarna / 1) Ont i magen / 2) Vårtor / 3) Slem på händerna
+djuf-0195 [Grodor och paddor] Vad förlorar grodynglet när det växer upp till en groda? | 0) Svansen / 1) Munnen / 2) Ögonen / 3) Benen
+djuf-0196 [Husdjur] Vad kallas en glasbehållare utan vattendel där man håller ormar, ödlor och spindlar? | 0) Planetarium / 1) Terrarium / 2) Akvarium / 3) Voljär
+djuf-0197 [Ut och titta] Vilken vetenskap är ordet zoo en förkortning av? | 0) Ornitologi / 1) Zonterapi / 2) Zoologi / 3) Biologi
+djuf-0198 [Djur i arenan] Vad betyder det spanska ordet matador bokstavligen? | 0) Röd duk / 1) Dödare / 2) Hjälte / 3) Dansare
+djuf-0199 [Burfåglar] Varför sålde spanjorerna förr bara kanariefågelhanar? | 0) För att honorna rymde / 1) För att hanarna åt mindre / 2) För att honorna var giftiga / 3) För att ha monopol på aveln
+djuf-0200 [Burfåglar] Vilket mönster på vingarna har gett undulaten dess namn? | 0) Prickar / 1) Vågor / 2) Stjärnor / 3) Rutor
+djuf-0201 [Bättre än sitt rykte] Vad gör strutsen i verkligheten när den vill gömma sig? | 0) Täcker sig med löv / 1) Sticker huvudet i sanden / 2) Klättrar upp i ett träd / 3) Lägger sig platt på marken
+djuf-0202 [Fåglar i trädgården] Vilken färg har koltrasthanens näbb? | 0) Svart / 1) Blå / 2) Gul / 3) Röd
+djuf-0203 [Föräldraskap] Var sitter kungspingvinens unge de första veckorna? | 0) Under vatten / 1) I ett bo av is / 2) På föräldrarnas fötter / 3) På en flytande planka
+djuf-0204 [Ugglor] Vad har berguven på huvudet som ser ut som öron? | 0) Hårbollar / 1) Små horn / 2) Fjädertofsar / 3) Hudflikar
+djuf-0205 [Nattflygare] Vad är fladdermusens vingar gjorda av? | 0) Tunna fjädrar / 1) Hud mellan långa fingrar / 2) Brosk från revbenen / 3) Hårda fjäll
+djuf-0206 [Djurkunskap] Vad får alla däggdjursungar av sin mamma? | 0) Fisk / 1) Mjölk / 2) Honung / 3) Frön
+djuf-0207 [Djurkunskap] Vad betyder det latinska ord som har gett reptilerna deras namn? | 0) Krypande / 1) Giftig / 2) Fjällig / 3) Kallblodig
+djuf-0208 [Kroppsdelar] Vilket av dessa djur har en näbb, fast det inte är en fågel? | 0) Bläckfisk / 1) Groda / 2) Hummer / 3) Krokodil
+djuf-0209 [Fågelsång] Vad heter det organ som fåglar sjunger med? | 0) Pharynx / 1) Larynx / 2) Syrinx / 3) Lynx
+djuf-0210 [Hästens historia] Ungefär hur stor var urhästen Eohippus för 50 miljoner år sedan? | 0) Som en mus / 1) Som en hund / 2) Som en giraff / 3) Som en elefant
+djuf-0211 [Getingar] Vad matar getingar sina larver med? | 0) Vatten / 1) Trämassa / 2) Tuggade insekter / 3) Nektar
+djuf-0212 [Skalbaggsliv] Vilken färg har den sjuprickiga nyckelpigans ägg? | 0) Blå / 1) Röda / 2) Gula / 3) Svarta
+djuf-0213 [Spindlar] Vad använder spindlar sitt silke till förutom att spinna nät? | 0) Att polera benen / 1) Att vira in byten / 2) Att dricka genom / 3) Att laga tänder
+djuf-0214 [Skaldjur] Vilken färg får en flodkräfta när den kokas? | 0) Grön / 1) Svart / 2) Röd / 3) Vit
+djuf-0215 [Kattliv] Vad är vanlig kattsand ofta gjord av? | 0) Salt / 1) Torkad lera / 2) Riven kokos / 3) Krossat glas
+djuf-0216 [Ormar] Hur tjock är en nykläckt majsorm? | 0) Som en läskburk / 1) Som ett hårstrå / 2) Som en underarm / 3) Som en blyertspenna
+djuf-0217 [Husdjur] Vilket slags djur är en leguan? | 0) Fågel / 1) Fisk / 2) Orm / 3) Ödla
+djuf-0218 [Burfåglar] Varifrån kommer zebrafinken, en vanlig burfågel? | 0) Kenya och Tanzania / 1) Australien och Indonesien / 2) Brasilien och Peru / 3) Spanien och Portugal
+djuf-0219 [Fågelnamn] Varför slutade tornseglaren att heta tornsvala i Sverige? | 0) Den bor inte i torn / 1) Den kan inte segla / 2) Den är ingen svala / 3) Namnet var upptaget
+djuf-0220 [Lömska namn] Till vilken djurfamilj hör honungsgrävlingen? | 0) Myrslokar / 1) Björnar / 2) Hunddjur / 3) Mårddjur
+djuf-0221 [Burfåglar] Vad kallas en fågelbur som är så stor som ett hus? | 0) Terrarium / 1) Veranda / 2) Paviljong / 3) Voljär
+djuf-0222 [Fjärilslarver] Vilken färg har den gula citronfjärilens larv? | 0) Grön / 1) Gul / 2) Svart / 3) Röd
+djuf-0223 [Fåglar vid havet] Vad öppnar strandskatan med sin kraftiga, orangeröda näbb? | 0) Nötter / 1) Musslor / 2) Ägg / 3) Kottar
+djuf-0224 [Hajar] Vilken kroppsdel har gett hammarhajen dess namn? | 0) Huvudet / 1) Ryggfenan / 2) Stjärten / 3) Tänderna
+djuf-0225 [Vattenfåglar] Vilken färg har gräsandshanens skimrande huvud på våren? | 0) Orange / 1) Rött / 2) Grönt / 3) Vitt
+djuf-0226 [På gården] Vad är ällingar? | 0) Ankungar / 1) Kycklingar / 2) Hönsfjädrar / 3) Småfiskar
+djuf-0227 [Hundar på uppdrag] Var arbetar lavinhundar? | 0) I fjällen / 1) I gruvor / 2) Till havs / 3) I öknen
+djuf-0228 [Långa ben] Vilken färg har den vita storkens näbb och ben? | 0) Gul / 1) Röd / 2) Svart / 3) Blå
+djuf-0229 [Vattenfåglar] Vilken fågelhane kallas guding? | 0) Tjäderns / 1) Örnens / 2) Ejderns / 3) Svanens
+djuf-0230 [Släktband] Till vilken grupp av fåglar hör påfågeln? | 0) Svanar / 1) Rovfåglar / 2) Hönsfåglar / 3) Papegojor
+djuf-0231 [Åtta ben] Vad är de flesta spindlars viktigaste mat? | 0) Insekter / 1) Blad / 2) Fågelägg / 3) Pollen
+djuf-0232 [Åtta ben] Hur många huvuddelar har en spindels kropp? | 0) Två / 1) Tre / 2) Fyra / 3) Åtta
+djuf-0233 [Fjärilsliv] Under vilket stadium av sitt liv växer fjärilen? | 0) Som larv / 1) Som färdig fjäril / 2) Som puppa / 3) Som ägg
+djuf-0234 [Grodor och paddor] Hur är en grodas hud jämfört med en paddas? | 0) Torrare och vårtigare / 1) Hårdare och fjälligare / 2) Tjockare och hårigare / 3) Slätare och fuktigare
+djuf-0235 [Hundar i tjänst] Vilket sinne har en narkotikahund störst nytta av i sitt arbete? | 0) Synen / 1) Luktsinnet / 2) Hörseln / 3) Smaken
+djuf-0236 [Hundar i tjänst] Var brukar en terapihund arbeta? | 0) På polisstationen / 1) Hos tullen / 2) I vården och skolan / 3) På flygplatsen
+djuf-0237 [Djur i arbete] Vad gör ett djur som används till att klövja? | 0) Plöjer åkern / 1) Drar en släde / 2) Bär last på ryggen / 3) Vaktar får
+djuf-0238 [Kroppsdelar] Vad kallas den mjuka foten hos hundar och katter? | 0) Tass / 1) Klöv / 2) Hov / 3) Vrist
+djuf-0239 [Skalbaggsliv] Vad är det som ser ut som horn på en ekoxhane? | 0) Vingfodral / 1) Förstorade käkar / 2) Framben / 3) Två antenner
+djuf-0240 [Släktband] Vilka nu levande djur är krokodilernas närmaste släktingar? | 0) Ormar / 1) Ödlor / 2) Grodor / 3) Fåglar
+djuf-0241 [Fiskfakta] Vilken välkänd matfisk är sardinen släkt med? | 0) Ål / 1) Gädda / 2) Abborre / 3) Sill
+djuf-0242 [Farliga vapen] Till vilken djurgrupp hör skorpionen? | 0) Spindeldjur / 1) Kräldjur / 2) Insekter / 3) Kräftdjur
+djuf-0243 [Biodling] Ungefär hur mycket honung går det åt för bina att göra ett kilo vax? | 0) 80 kilo / 1) 8 kilo / 2) 1 hekto / 3) 1 kilo
+djuf-0244 [Småkryp] Var lever de flesta mygglarver? | 0) I träd / 1) I vatten / 2) I mänsklig hud / 3) I snö
+djuf-0245 [Långa ben] I vilken världsdel lever strutsen vilt? | 0) Sydamerika / 1) Afrika / 2) Australien / 3) Asien
+djuf-0246 [Landskapsfåglar] I vilket landskap finns ungefär nio av tio svenska råkor? | 0) Skåne / 1) Lappland / 2) Bohuslän / 3) Dalarna
+djuf-0247 [Sakta i backarna] Varför rör sig sköldpaddor så långsamt på land? | 0) Skalet är tungt / 1) De ser dåligt / 2) De sover medan de går / 3) De saknar knän
+djuf-0248 [Insektsliv] Vad äter gräshoppor framför allt? | 0) Fiskar / 1) Blod / 2) Andra insekter / 3) Växter
+djuf-0249 [Hajar] Var på kroppen är blåhajen klarast blå? | 0) På tänderna / 1) På tungan / 2) På magen / 3) På ryggen
+djuf-0250 [Husdjur] Ungefär hur lång blir terrarieormen kungspyton? | 0) 10 meter / 1) 5 meter / 2) 120 cm / 3) 20 cm

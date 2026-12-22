@@ -1,0 +1,250 @@
+mate-0001 [Pasta på bordet] Vilken pastasort kallas ofta pastaskruvar på svenska? | 0) Fusilli / 1) Rigatoni / 2) Farfalle / 3) Penne
+mate-0002 [Pasta på bordet] Vad gör man med pastarören cannelloni innan de gratineras i ugnen? | 0) Flätar dem / 1) Friterar dem / 2) Fyller dem / 3) Maler dem
+mate-0003 [Svenska matminnen] Vilket ord var länge samlingsnamnet för all pasta i Sverige? | 0) Vermiceller / 1) Makaroner / 2) Nudlar / 3) Spagetti
+mate-0004 [Vardagsmat] Vad stuvar man makaroner i, enligt svensk tradition? | 0) Filmjölk / 1) Tomatjuice / 2) Buljong / 3) Mjölk
+mate-0005 [Pasta på bordet] Vad skiljer pastan bucatini från vanlig spagetti? | 0) Den är fylld med ost / 1) Den är ihålig / 2) Den är platt / 3) Den är krusig
+mate-0006 [Matlegender] Vad ska enligt en legend ha inspirerat formen på pastan tortellini? | 0) En påvlig ring / 1) En kyrkklocka / 2) En vacker kvinnas navel / 3) En snäcka på stranden
+mate-0007 [Pasta på bordet] Vilken av dessa pastasorter har formen av långa, platta band? | 0) Penne / 1) Fusilli / 2) Bucatini / 3) Tagliatelle
+mate-0008 [På italienska] Vilka två ingredienser har gett pastarätten aglio e olio dess namn? | 0) Vitlök och olja / 1) Tomat och lök / 2) Ägg och skinka / 3) Ost och peppar
+mate-0009 [Tröstmat] Vilken ost ingår oftast i såsen till amerikansk mac and cheese? | 0) Cheddar / 1) Fetaost / 2) Brie / 3) Mozzarella
+mate-0010 [Pasta på bordet] Varför kortades standardspagettin till 25 centimeter? | 0) Den långa blev aldrig genomkokt / 1) Gafflarna var för korta / 2) Den långa var svår att förvara / 3) Durumvetet tog slut under kriget
+mate-0011 [Såsrännan] Vilket bär ingår i den engelska cumberlandsåsen? | 0) Lingon / 1) Vinbär / 2) Blåbär / 3) Hallon
+mate-0012 [Hett om tungan] Vad gör den asiatiska kryddpastan sambal oelek stark? | 0) Ingefära / 1) Pepparrot / 2) Svartpeppar / 3) Chili
+mate-0013 [Hett om tungan] Vad får chilimassan till Tabasco göra i tre år innan såsen blir klar? | 0) Jäsa på ektunnor / 1) Torka i solen / 2) Ligga i olja / 3) Frysas i salt is
+mate-0014 [Såsrännan] Vilken av dessa råvaror har man också gjort ketchup på? | 0) Ost / 1) Havregryn / 2) Potatis / 3) Valnötter
+mate-0015 [Såsrännan] Vilken mörk, söt sås serveras alltid till pekinganka? | 0) Ostronsås / 1) Ponzusås / 2) Hoisinsås / 3) Fisksås
+mate-0016 [Såsrännan] Vilken av dessa asiatiska såser görs på ett skaldjur? | 0) Hoisinsås / 1) Ostronsås / 2) Teriyakisås / 3) Sojasås
+mate-0017 [Såsrännan] Vad är basen i den svalkande indiska såsen raita? | 0) Linser / 1) Kokosmjölk / 2) Tomat / 3) Yoghurt
+mate-0018 [Sås på maten] Vilken inlagd grönsak hackar man ner i remouladsås? | 0) Gurka / 1) Rödbeta / 2) Blomkål / 3) Pumpa
+mate-0019 [Tillbehör] Vilken maträtt gav senapen ett uppsving i Sverige på 1950-talet? | 0) Julskinka / 1) Rostbiff / 2) Varmkorv / 3) Ärtsoppa
+mate-0020 [Vid grillen] Vilken grönsak är basen i coleslaw? | 0) Purjolök / 1) Vitkål / 2) Isbergssallat / 3) Broccoli
+mate-0021 [Hett om tungan] Från vilket land kommer den heta dippsåsen ajika? | 0) Ungern / 1) Georgien / 2) Marocko / 3) Kroatien
+mate-0022 [På spanska] Vad betyder pico de gallo, namnet på Mexikos vanligaste tomatsalsa? | 0) Åsnans öra / 1) Kattens tunga / 2) Tjurens horn / 3) Tuppens näbb
+mate-0023 [På mezebordet] Vilken grönsak är grunden i röran baba ganush? | 0) Aubergine / 1) Morot / 2) Rödbeta / 3) Blomkål
+mate-0024 [På kinesiska] Vilka två ingredienser nämns i det kinesiska namnet på sötsur sås? | 0) Ananas och soja / 1) Honung och citron / 2) Socker och vinäger / 3) Plommon och salt
+mate-0025 [Sött på bordet] Vad får man om man gör vaniljsås med mindre vätska och mer smak? | 0) Vaniljglass / 1) Kolasås / 2) Vaniljkräm / 3) Maräng
+mate-0026 [Till teet] Vilka tre ingredienser består lemon curd traditionellt av? | 0) Citronskal, gelatin och mjölk / 1) Citronsaft, mjöl och vatten / 2) Citronsaft, honung och ost / 3) Citronsaft, ägg och socker
+mate-0027 [Sås på maten] Till vilket skaldjur serverades Rhode Island-såsen från början? | 0) Ostron / 1) Hummer / 2) Krabba / 3) Musslor
+mate-0028 [Salladsskålen] Vilka två vätskor är basen i en vinägrett? | 0) Olja och vinäger / 1) Buljong och vin / 2) Mjölk och citronsaft / 3) Grädde och vatten
+mate-0029 [Uppfunnet i köket] Varför uppfann Felix bostongurkan 1952? | 0) För att gurkorna inte fick plats i burken / 1) För att hamburgare krävde det / 2) För att ta vara på gurksnuttar / 3) För att fira en USA-resa
+mate-0030 [Till pepparkakorna] Vad innehåller kristyr som vanlig glasyr klarar sig utan? | 0) Mjölk / 1) Äggvita / 2) Mjöl / 3) Smör
+mate-0031 [I bageriet] Vilka kärnor kan ersätta en del av mandeln i mandelmassa? | 0) Aprikoskärnor / 1) Solroskärnor / 2) Pumpakärnor / 3) Körsbärskärnor
+mate-0032 [Ordet på bordet] Vad betyder det latinska ordet farina, som farinsocker har fått sitt namn av? | 0) Honung / 1) Brun / 2) Sand / 3) Mjöl
+mate-0033 [Sås på maten] Vilken grönsak serveras gärna med hollandaisesås? | 0) Rödkål / 1) Gurka / 2) Sparris / 3) Kålrot
+mate-0034 [Kungligt på bordet] Vid vilken kungs hov arbetade hovmästaren som gett béchamelsåsen dess namn? | 0) Fredrik den store / 1) Ludvig XIV / 2) Karl XII / 3) Henrik VIII
+mate-0035 [Pålägg] Vad är smörgåsgurka ett annat namn på? | 0) Ättiksgurka / 1) Saltgurka / 2) Slanggurka / 3) Bostongurka
+mate-0036 [På fastebordet] Vad byts yoghurten i tzatziki ofta ut mot under den grekiska fastan? | 0) Mandelmjölk / 1) Olivolja / 2) Potatismos / 3) Sesampasta
+mate-0037 [Ostbrickan] I vilket land steks provoloneost som förrätt under namnet provoleta? | 0) Argentina / 1) Mexiko / 2) Schweiz / 3) Portugal
+mate-0038 [I ostdisken] Vilka började tillverka osten Port Salut i mitten av 1800-talet? | 0) Soldater / 1) Munkar / 2) Herdar / 3) Fiskare
+mate-0039 [Ostvagnen] Hur lurade bönderna i Savoie förr sina markägare, enligt historien om osten reblochon? | 0) De blandade vatten i mjölken / 1) De visade upp grannens kor / 2) De mjölkade inte korna klart / 3) De gömde ostarna i kyrkan
+mate-0040 [Ostbrickan] I vilken italiensk alpdal har osten fontina sitt ursprung? | 0) Arnodalen / 1) Podalen / 2) Tiberdalen / 3) Aostadalen
+mate-0041 [I ostdisken] Vad heter staden Tilsit, som gett namn åt tilsiterosten, i dag? | 0) Gdańsk / 1) Sovetsk / 2) Vyborg / 3) Klaipėda
+mate-0042 [Ostvagnen] Vad är osten limburger mest känd för? | 0) Sin söta smak / 1) Sin blå färg / 2) Sina stora hål / 3) Sin starka lukt
+mate-0043 [På grekiska] Vad betyder det italienska ord som gett fetaosten dess namn? | 0) Skiva / 1) Vit / 2) Salt / 3) Får
+mate-0044 [Ostbrickan] I vad förvaras fetaost traditionellt? | 0) Aska / 1) Bivax / 2) Saltlag / 3) Rödvin
+mate-0045 [I ostdisken] Vad betyder namnet på osten Svecia? | 0) Söt / 1) Sverige / 2) Svale / 3) Sommar
+mate-0046 [Ostvagnen] Vilken utländsk ost försökte man efterlikna när herrgårdsosten togs fram? | 0) Schweizerost / 1) Gouda / 2) Parmesan / 3) Cheddar
+mate-0047 [Ostbrickan] Varför fick hushållsosten sitt namn? | 0) Den gjordes hemma i köket / 1) Den såldes av hushållsskolor / 2) Den var lagom stor för en familj / 3) Den smakade som vardagsmat
+mate-0048 [I ostdisken] Hur äter man den schweiziska osten tête de moine? | 0) Smält på potatis / 1) Inbakad i deg / 2) Med sked direkt ur asken / 3) Skavd i tunna rosetter
+mate-0049 [Uppfunnet i köket] I vilket land uppfanns smältosten 1912? | 0) Schweiz / 1) Danmark / 2) USA / 3) Norge
+mate-0050 [Vågar du smaka?] Vad innehåller den sardiska osten casu marzu? | 0) Snigelägg / 1) Torkade myror / 2) Levande larver / 3) Krossade snäckskal
+mate-0051 [Vid grillen] Varför passar halloumi så bra på grillen? | 0) Den är nästan fettfri / 1) Den är redan rökt / 2) Den innehåller mjöl / 3) Den smälter inte så lätt
+mate-0052 [Smält ost] Vad betyder det franska verbet racler, som gett osträtten raclette dess namn? | 0) Smälta / 1) Skrapa / 2) Droppa / 3) Vända
+mate-0053 [Ostvagnen] Varför sticker man långa nålar i ädelost under lagringen? | 0) För att tillsätta salt / 1) För att släppa in luft till möglet / 2) För att tömma ut vattnet / 3) För att mäta temperaturen
+mate-0054 [Matlegender] Vad glömde pojken i grottan när roquefortosten upptäcktes, enligt legenden? | 0) Sin lunch / 1) Sin lampa / 2) Sina skor / 3) Sin hund
+mate-0055 [I kylskåpet] Från vilket land kommer philadelphiaosten? | 0) Frankrike / 1) Danmark / 2) England / 3) USA
+mate-0056 [På franska] Vad betyder det franska ostnamnet chèvre? | 0) Vit / 1) Mjuk / 2) Get / 3) Kloster
+mate-0057 [Ostbrickan] Vilken känd ost förväxlas grana padano ofta med? | 0) Gorgonzola / 1) Parmigiano-Reggiano / 2) Mozzarella / 3) Taleggio
+mate-0058 [Brödkorgen] Vad består det indiska brödet chapati av, förutom mjöl och vatten? | 0) Jäst / 1) Yoghurt / 2) Salt / 3) Ägg
+mate-0059 [Brödkorgen] Vad betyder ordet naan på persiska? | 0) Bröd / 1) Platt / 2) Ugn / 3) Smör
+mate-0060 [Brödkorgen] Från vilket lands kök anses tunnbrödet lavash härstamma? | 0) Marocko / 1) Mexiko / 2) Etiopien / 3) Armenien
+mate-0061 [Brödkorgen] Vad gör det franska brödet brioche så mjukt och rikt? | 0) Olivolja och vin / 1) Kokt potatis / 2) Mycket honung / 3) Mycket smör
+mate-0062 [Franskt i påsen] Vad heter en chokladfylld bit wienerdeg i en fransk brödbutik? | 0) Pain au chocolat / 1) Mille-feuille / 2) Éclair / 3) Profiterole
+mate-0063 [Matlegender] Vem tog enligt berättelsen med sig croissantens föregångare till det franska hovet? | 0) Madame de Pompadour / 1) Katarina av Medici / 2) Marie-Antoinette / 3) Napoleon
+mate-0064 [Brittisk frukost] Vad är en engelsk muffin? | 0) En chokladkaka i pappersform / 1) Ett litet platt jästbröd / 2) En söt bulle med russin / 3) En paj med köttfyllning
+mate-0065 [Brödkorgen] Vad betyder det latinska ord som ligger bakom ordet toast? | 0) Skiva / 1) Frukost / 2) Dela / 3) Bränna
+mate-0066 [Varma mackor] Vilken frukt ligger på en Toast Hawaii? | 0) Apelsin / 1) Banan / 2) Ananas / 3) Mango
+mate-0067 [Varma mackor] Vad består fyllningen i en croque monsieur av? | 0) Champinjoner och lök / 1) Skinka och ost / 2) Bacon och tomat / 3) Tonfisk och ägg
+mate-0068 [Varma mackor] Vad lägger man ovanpå en croque monsieur för att den ska bli en croque madame? | 0) Ett stekt ägg / 1) En klick senap / 2) En tomatskiva / 3) Stekt svamp
+mate-0069 [Mackor med namn] Vad kallas en jättelik smörgås med många brödskivor, efter en figur i serien Blondie? | 0) Landgång / 1) Knasenmacka / 2) Dagobertmacka / 3) Karl-Alfredmacka
+mate-0070 [Mackor med namn] Vad kallas en stor smörgås på en enda brödskiva med flera sorters pålägg? | 0) Klämma / 1) Snitt / 2) Dubbelmacka / 3) Landgång
+mate-0071 [Ordet på bordet] Vad syftade ”gås” på i det gamla ordet smörgås? | 0) En klump smör / 1) En träkniv / 2) En rökt gåsbringa / 3) En skiva bröd
+mate-0072 [Tapas och tilltugg] Vad pressar man in i brödet när man gör katalansk pa amb tomàquet? | 0) Avokado / 1) Tomat / 2) Fikon / 3) Vitlöksost
+mate-0073 [Snabbmat] I vilken svensk stad invigde prins Bertil en hamburgerbar 1956? | 0) Göteborg / 1) Norrköping / 2) Helsingborg / 3) Malmö
+mate-0074 [Snabbmat] Vad tros ha fått amerikanska krogar att börja servera hamburgare på 1920-talet? | 0) Spanska sjukan / 1) Oljekrisen / 2) Den allmänna rösträtten / 3) Alkoholförbudet
+mate-0075 [I korvkiosken] Vad innehåller gatukökets ”luffare” i Sverige? | 0) Bara korvbröd och mos / 1) Korv i tunnbröd / 2) Hamburgare med ägg / 3) Två korvar utan bröd
+mate-0076 [Japanskt i skafferiet] Vad är panko? | 0) Inlagd rättika / 1) Japanska brödflingor till panering / 2) Torkade bonitoflingor / 3) Tjocka vetenudlar
+mate-0077 [På italienska] Vad är italienska grissini? | 0) Tunna skinkskivor / 1) Knapriga brödpinnar / 2) Marinerade oliver / 3) Små ostbollar
+mate-0078 [Turkiskt på gatan] Vad är det turkiska ringbrödet simit täckt av? | 0) Sesamfrön / 1) Vallmofrön / 2) Pärlsocker / 3) Grovt salt
+mate-0079 [Brödkorgen] Vad betyder pain riche, som baguetten också kallas på svenska? | 0) Långt bröd / 1) Dagens bröd / 2) Hårt bröd / 3) Rikt bröd
+mate-0080 [Ordet på bordet] Vad betyder det jiddischord som gett bageln dess namn? | 0) Lördag / 1) Liten kudde / 2) Liten ring / 3) Kokt deg
+mate-0081 [Svenskt bröd] Hur säljs hönökakan oftast i svenska butiker? | 0) Som halvcirklar / 1) Som små trekanter / 2) Som hårda ringar / 3) Som smala limpor
+mate-0082 [Ur bageriets historia] Vad firade bagarna i Wien enligt myten när de uppfann giffeln? | 0) Ett kejserligt bröllop / 1) Den första veteskörden / 2) En seger över osmanerna / 3) Slutet på en pest
+mate-0083 [Mackor med namn] Varför används ordet räksmörgås ibland för att testa datorer? | 0) Det kan läsas baklänges / 1) Det innehåller å, ä och ö / 2) Det är Sveriges längsta ord / 3) Det saknar vokaler
+mate-0084 [I snacksskålen] Vilket annat salt bakverk är salta pinnar en utveckling av? | 0) Skorpor / 1) Pannkakor / 2) Knäckebröd / 3) Kringlor
+mate-0085 [Söndagssteken] Vad skiljer fransk rostbiff från engelsk? | 0) Den kokas i vin / 1) Den är jämnt rosa rakt igenom / 2) Den görs på fläsk / 3) Den är helt genomstekt
+mate-0086 [Norska eller svenska?] Vad får man om man beställer kavring i Norge? | 0) Skorpor / 1) Mörkt rågbröd / 2) Fårost / 3) Torkad fisk
+mate-0087 [Salladsskålen] Vad är krutonger? | 0) Inlagda kapris / 1) Torkade tomater / 2) Friterade lökringar / 3) Rostade brödtärningar
+mate-0088 [Bullspråk] Vad kallas en fralla ofta i Göteborg? | 0) Bagge / 1) Kuse / 2) Rundstycke / 3) Vresling
+mate-0089 [Mjukt och sött] Vilken ny vara i köken hjälpte bananbrödet att slå igenom i USA på 1930-talet? | 0) Gelatin / 1) Torrjäst / 2) Majssirap / 3) Bakpulver
+mate-0090 [Sydstatsmat] Från vilken del av USA kommer det gula majsbrödet? | 0) Alaska / 1) Hawaii / 2) Södern / 3) New England
+mate-0091 [Högtidsmat] Under vilken judisk högtid äter man det ojästa brödet matza? | 0) Pesach / 1) Jom kippur / 2) Chanukka / 3) Purim
+mate-0092 [Kakfatet] Vad trodde man att digestivekexen var bra för när de var nya? | 0) Hårväxten / 1) Matsmältningen / 2) Nattsömnen / 3) Tänderna
+mate-0093 [Kakfatet] I vilken stad bakades det första Oreo-kexet 1912? | 0) Boston / 1) New York / 2) Chicago / 3) London
+mate-0094 [Till teet] Vad innehåller engelska teacakes ofta, till skillnad från svenska tekakor? | 0) Nötter / 1) Choklad / 2) Riven ost / 3) Torkad frukt
+mate-0095 [Snabbmat] Vilken svensk stad har utsett sig till falafelns huvudstad? | 0) Malmö / 1) Borås / 2) Uppsala / 3) Göteborg
+mate-0096 [Kinesiska köket] Varför heter det vårrulle? | 0) Den görs på vårlök / 1) Den är grön inuti / 2) Den äts på våren i Kina / 3) Den fjädrar när man biter
+mate-0097 [Franska desserter] Vad har crème brûlée ovanpå? | 0) En skiva marsipan / 1) Ett knäckigt lager bränt socker / 2) Riven choklad / 3) Ett täcke av maräng
+mate-0098 [Söndagsdessert] Vad gör man med brylépudding innan den serveras? | 0) Stjälper upp den på ett fat / 1) Vispar den till skum / 2) Bränner den med låga / 3) Steker den i smör
+mate-0099 [Glassbaren] Vilka tre glassmaker hör till en klassisk banana split? | 0) Choklad, mint och kola / 1) Jordgubb, hallon och päron / 2) Vanilj, choklad och jordgubb / 3) Vanilj, pistage och citron
+mate-0100 [Glassbaren] Vilket misstag gjorde en kopierande glassförsäljare från Boston med sin banana split? | 0) Han friterade bananen / 1) Han glömde glassen / 2) Han använde salt i stället för socker / 3) Han skalade inte bananen
+mate-0101 [Brittisk jul] Vad kallas julens christmas pudding på svenska? | 0) Plumpudding / 1) Fruktkaka / 2) Blodpudding / 3) Risgrynspudding
+mate-0102 [Wienkonditoriet] Vad är fyllningen i en apfelstrudel? | 0) Körsbär / 1) Vallmofrön / 2) Äpple / 3) Aprikos
+mate-0103 [Wienkonditoriet] Vilken dynasti styrde riket där strudeln blev populär? | 0) Bourbon / 1) Hohenzollern / 2) Romanov / 3) Habsburg
+mate-0104 [Tårtfatet] Vad täcker den ungerska dobostårtan på toppen? | 0) Gelé / 1) Karamell / 2) Kokos / 3) Marsipan
+mate-0105 [Sött från Sicilien] Vad fylls sicilianska cannoli traditionellt med? | 0) Vispgrädde / 1) Hallonsylt / 2) Sötad ricotta / 3) Mörk choklad
+mate-0106 [Konditoriet] Vad kallas en avlång petit-chou med fyllning? | 0) Madeleine / 1) Macaron / 2) Croissant / 3) Éclair
+mate-0107 [Konditoriet] Vilken form har den franska madeleinekakan? | 0) Ett hjärta / 1) En mussla / 2) En stjärna / 3) En ring
+mate-0108 [Konditoriet] Vilka bakade financierkakan från början, enligt en teori? | 0) Nunnor / 1) Studenter / 2) Sjömän / 3) Soldater
+mate-0109 [Konditoriet] Vad heter savoiardikex på engelska, efter sin form? | 0) Moonbars / 1) Catbiscuits / 2) Ladyfingers / 3) Baby spoons
+mate-0110 [Mjukt och sött] Vad skiljer en cupcake från en vanlig muffin? | 0) Den friteras / 1) Den äts med soppa / 2) Den bakas utan ägg / 3) Smörkräm eller glasyr på toppen
+mate-0111 [Mjukt och sött] Under vilken händelse blev morotskakan populär i Storbritannien? | 0) Kung Edward VII:s kröning / 1) Andra världskriget / 2) OS i London 1908 / 3) Krimkriget
+mate-0112 [Mjukt och sött] Vad lade amerikanerna till på morotskakan på 1960-talet? | 0) Glasyr / 1) Riven morot / 2) Chokladströssel / 3) Marsipan
+mate-0113 [Tårtfatet] Vad ser man när man skär upp en brittisk battenbergkaka? | 0) En röd spiral / 1) Fyra rutor i rosa och gult / 2) En stjärna av sylt / 3) Svarta och vita ränder
+mate-0114 [Amerikansk mat] Till vilken högtid äter amerikanerna gärna pumpapaj? | 0) Nationaldagen 4 juli / 1) Alla hjärtans dag / 2) Påsk / 3) Thanksgiving
+mate-0115 [Glassbaren] Vad är speciellt med den turkiska glassen dondurma? | 0) Den är så seg att man får tugga / 1) Den innehåller levande jäst / 2) Den är alltid salt / 3) Den serveras varm
+mate-0116 [Japanskt sött] Vad är den klassiska fyllningen i den japanska kakan dorayaki? | 0) Vispad grädde / 1) Grönt te / 2) Söt bönpasta / 3) Inlagd ingefära
+mate-0117 [I ugnen] Vad gör att en sufflé reser sig i ugnen? | 0) Vispade äggvitor / 1) Färsk jäst / 2) Kolsyrat vatten / 3) Riven potatis
+mate-0118 [Fikabordet] Hur skiljer man en arraksboll från en chokladboll på utsidan? | 0) Den är rullad i kokos / 1) Den är täckt av marsipan / 2) Den har brunt strössel / 3) Den är randig
+mate-0119 [Fikabordet] Vad ligger i mitten av en hallongrotta? | 0) Hallonglass / 1) Ett helt hallon / 2) En hallonkaramell / 3) Hallonsylt
+mate-0120 [Fikabordet] Vad har troligen gett toscakakan dess namn? | 0) En svensk prinsessa / 1) En opera av Puccini / 2) Ett tåg till Rom / 3) Landskapet Toscana
+mate-0121 [Fikabordet] Vad strös ovanpå en silviakaka? | 0) Kokosflingor / 1) Kakao / 2) Florsocker / 3) Hackade nötter
+mate-0122 [Fikabordet] Vad är bottnen i en chokladbiskvi gjord av? | 0) Rågmjöl, honung och jäst / 1) Kokos, ägg och grädde / 2) Mandel, äggvita och socker / 3) Havregryn, smör och sirap
+mate-0123 [Till kaffet] Vad är höljet på en punschrulle gjort av? | 0) Choklad / 1) Marsipan / 2) Smördeg / 3) Kokos
+mate-0124 [Till kaffet] Vad är vaniljhjärtat fyllt med? | 0) Mandelmassa / 1) Vaniljglass / 2) Hallonsylt / 3) Vaniljkräm
+mate-0125 [Till kaffet] Vilka lär ha tagit med sig kokostoppens föregångare till Frankrike på 1500-talet? | 0) Portugisiska sjömän / 1) Turkiska köpmän / 2) Italienska munkar / 3) Spanska soldater
+mate-0126 [Världens pannkakor] Vad är nederländska poffertjes? | 0) Friterade ostpinnar / 1) Inlagda sillbitar / 2) Tunna chokladrån / 3) Små tjocka, luftiga plättar
+mate-0127 [Världens pannkakor] Varför blir amerikanska pannkakor tjockare än svenska? | 0) De innehåller potatis / 1) Det är bakpulver i smeten / 2) De gräddas i ugn / 3) De steks utan fett
+mate-0128 [Världens pannkakor] Vad serveras traditionellt till ålandspannkaka? | 0) Sviskonkräm / 1) Lingonsylt / 2) Stekt fläsk / 3) Vaniljglass
+mate-0129 [Världens pannkakor] Vad blandas ner i smeten till en fläskpannkaka? | 0) Fläskkorv / 1) Malen skinka / 2) Tärnat sidfläsk / 3) Flottyr
+mate-0130 [Glassbaren] Vad innehåller chokladglassen rocky road? | 0) Marshmallows och nötter / 1) Banan och kokos / 2) Mint och lakrits / 3) Kex och jordgubbar
+mate-0131 [Glassbaren] Vad betyder det franska ordet parfait, som också är en dessert? | 0) Doftande / 1) Perfekt / 2) Frusen / 3) Krämig
+mate-0132 [Svenska desserter] Vilket land har gett marängsviss dess namn? | 0) Österrike / 1) Sverige / 2) Frankrike / 3) Schweiz
+mate-0133 [Något kallt] Vad blandas in i glassen för att mjukglass ska bli så mjuk? | 0) Varm mjölk / 1) Luft / 2) Majsmjöl / 3) Sirap
+mate-0134 [Glassens historia] Vad lät kejsar Nero slavar hämta från bergen för att göra frysta efterrätter? | 0) Källvatten / 1) Honung / 2) Vilda bär / 3) Snö
+mate-0135 [Glassens historia] Vem påstås ofta, utan bevis, ha tagit med sig glassen från Kina till Italien? | 0) Marco Polo / 1) Djingis khan / 2) Vasco da Gama / 3) Christofer Columbus
+mate-0136 [Något kallt] Vad hette GB:s första isglass i Sverige när den lanserades 1961? | 0) Isbiten / 1) Igloo / 2) Dubbelpinne / 3) Piggelin
+mate-0137 [Något kallt] Varför fick glassen 88:an sitt namn? | 0) Den vägde 88 gram / 1) Den kostade 88 öre / 2) Den var fabrikens 88:e produkt / 3) Den uppfanns 1988
+mate-0138 [Tårtfatet] Vilka två länder gör anspråk på att ha skapat pavlovatårtan? | 0) Australien och Nya Zeeland / 1) USA och Kanada / 2) Ryssland och Ukraina / 3) Frankrike och Belgien
+mate-0139 [Italienska desserter] Vad doppas kexen i när man gör tiramisu? | 0) Honungsvatten / 1) Kaffe / 2) Mjölk / 3) Apelsinjuice
+mate-0140 [Julens kakor] Hur länge får den italienska julkakan panettone jäsa innan den gräddas? | 0) En månad / 1) En vecka / 2) En timme / 3) Tre dygn
+mate-0141 [Tårtfatet] Vilken frukt hör till en tysk schwarzwaldtårta? | 0) Plommon / 1) Körsbär / 2) Aprikos / 3) Hallon
+mate-0142 [Söta österländska] Vad hälls över baklava när den kommer ut ur ugnen? | 0) Smält choklad / 1) Vispad äggvita / 2) Kall yoghurt / 3) Honungs- och sockerlag
+mate-0143 [Rester blir fest] Vad kallas fattiga riddare i Frankrike? | 0) Brioche / 1) Pain riche / 2) Pain perdu / 3) Croque madame
+mate-0144 [Rester blir fest] Vad heter fattiga riddare i USA, där de är en vanlig frukost? | 0) French toast / 1) English muffin / 2) Spanish bread / 3) Danish pastry
+mate-0145 [Till kaffet] Hur får tigerkakan sina ränder? | 0) Den grillas på galler / 1) Den varvas med lakrits / 2) En del av smeten blandas med kakao / 3) Den penslas med kaffe
+mate-0146 [Till kaffet] Vilken ingrediens är viktigast i småkakan bondkaka? | 0) Russin / 1) Riven kokos / 2) Havregryn / 3) Hackad mandel
+mate-0147 [Till kaffet] Vilket gryn är basen i chokladbollar? | 0) Mannagryn / 1) Havregryn / 2) Risgryn / 3) Korngryn
+mate-0148 [Konditoriet] Vilken italiensk stad ligger troligen bakom napoleonbakelsens namn? | 0) Neapel / 1) Turin / 2) Milano / 3) Venedig
+mate-0149 [Julens kakor] Hur tillagas klenäter? | 0) De grillas / 1) De ångkokas / 2) De friteras / 3) De kallrörs
+mate-0150 [Till frukost] Vad äter nederländare ofta strössel på? | 0) Smörgåsar / 1) Sallad / 2) Stekt fisk / 3) Pommes frites
+mate-0151 [Godispåsen] Varför är Kinderägg förbjudna i USA? | 0) Namnet är för tyskt / 1) De innehåller för mycket socker / 2) Chokladen smälter för lätt / 3) Barn kan sätta leksaken i halsen
+mate-0152 [Godispåsen] Vad finns under chokladen i en Daim? | 0) Rån / 1) Mandelknäck / 2) Pepparmint / 3) Nougat
+mate-0153 [Godispåsen] Från vilket land kom idén med lösviktsgodis till Sverige på 1980-talet? | 0) Danmark / 1) Tyskland / 2) Finland / 3) USA
+mate-0154 [Godispåsen] Vem hittade på halstabletten Fisherman's Friend 1865? | 0) En fiskhandlare / 1) En skeppskock / 2) En präst / 3) En apotekare
+mate-0155 [Godispåsen] Vad är basen i engelsk konfekt, godiset med randiga och prickiga bitar? | 0) Lakrits / 1) Kola / 2) Marsipan / 3) Vit choklad
+mate-0156 [Julmarknaden] Vad steker man mandlarna i när man gör brända mandlar? | 0) Smör / 1) Socker / 2) Olja / 3) Honung och salt
+mate-0157 [I snacksskålen] Vad säger man ofta i norra Sverige i stället för ostbågar? | 0) Ostpinnar / 1) Ostkrokar / 2) Ostkulor / 3) Ostpuffar
+mate-0158 [I snacksskålen] Hur åt man potatischips på restaurang i början? | 0) Inrullade i tunnbröd / 1) Doppade i kaffe / 2) Med kniv och gaffel / 3) Med sked ur en skål
+mate-0159 [I snacksskålen] Vad fick man förr med i chipspåsen, så att man kunde krydda själv? | 0) En tub senap / 1) En flaska vinäger / 2) En klyfta lime / 3) En liten saltpåse
+mate-0160 [I snacksskålen] Vad kallas potatischips i Storbritannien? | 0) Crisps / 1) Chips / 2) Fries / 3) Wedges
+mate-0161 [Krispigt och salt] Vad strör man ofta på popcorn i Tyskland och Nederländerna i stället för salt? | 0) Kanel / 1) Peppar / 2) Riven ost / 3) Socker
+mate-0162 [Soppskålen] Vilken grönsak är viktigast i den ryska soppan sjtji? | 0) Kål / 1) Pumpa / 2) Rödbeta / 3) Gurka
+mate-0163 [Soppskålen] Hur serveras den balkanska gurk- och yoghurtsoppan tarator? | 0) Gratinerad / 1) Rykande het / 2) Kall / 3) Frusen
+mate-0164 [Soppskålen] Vad kokas den franska soppan bisque traditionellt på? | 0) Lök / 1) Skaldjur / 2) Svamp / 3) Linser
+mate-0165 [Soppskålen] Vad är nudlarna i vietnamesisk phở gjorda av? | 0) Durumvete / 1) Sötpotatis / 2) Ris / 3) Bovete
+mate-0166 [Japanskt i skålen] Vad kännetecknar japanska udonnudlar? | 0) De är tjocka och görs på vete / 1) De är genomskinliga / 2) De är svarta av bläck / 3) De är gjorda av alger
+mate-0167 [Kinesiska köket] Hur serveras wonton klassiskt? | 0) I tunnbröd / 1) Med vaniljsås / 2) På grillspett / 3) I soppa
+mate-0168 [Japanskt i skålen] Hur äter man oftast misosoppa på traditionellt vis? | 0) Med sugrör / 1) Dricker den direkt ur skålen / 2) Över riset / 3) Med gaffel
+mate-0169 [Soppskålen] Vilken gröda är huvudingrediens i den mexikanska soppan pozole? | 0) Quinoa / 1) Ris / 2) Majs / 3) Potatis
+mate-0170 [Vågar du smaka?] Vad är den dyra kinesiska svalbosoppan gjord på? | 0) En svamp som liknar ett bo / 1) En fågels rede / 2) Inlagda svalvingar / 3) Svalors ägg
+mate-0171 [Frukostbordet] Var serverades müsli från början, omkring år 1900? | 0) På ett fartyg / 1) I ett fängelse / 2) I en skola / 3) På ett sanatorium
+mate-0172 [Frukostbordet] Varför fanns citronsaft med i den ursprungliga müslin? | 0) För att äpplet inte skulle bli brunt / 1) För att mjölken skulle surna / 2) För att nötterna skulle mjukna / 3) För att döda bakterier
+mate-0173 [Frukostbordet] Av vilket sädesslag görs Rice Krispies? | 0) Vete / 1) Havre / 2) Ris / 3) Majs
+mate-0174 [Frukostbordet] Hur ser Weetabix ut i skålen? | 0) Som små ringar / 1) Som stjärnor / 2) Som runda kulor / 3) Som små kakor
+mate-0175 [Frukostbordet] Vad ligger äggen på i den mexikanska frukosten huevos rancheros? | 0) Tortilla / 1) Rostat rågbröd / 2) Ris / 3) Pannkaka
+mate-0176 [Sydstatsmat] Vad är grits, en vanlig frukost i den amerikanska södern? | 0) Friterad potatis / 1) Majsgröt / 2) Stekt fläsk / 3) Söta bullar
+mate-0177 [Morgonmål] Vad är den egyptiska frukosträtten ful medames gjord på? | 0) Kikärter / 1) Couscous / 2) Bondbönor / 3) Linser
+mate-0178 [Morgonmål] Vad ingår ibland i en skotsk frukost men sällan i en engelsk? | 0) Stekt ägg / 1) Haggis / 2) Rostat bröd / 3) Vita bönor
+mate-0179 [Morgonmål] Varför blev engelsk frukost populär bland arbetare under industriella revolutionen? | 0) Den gick fort att laga / 1) Den kunde ätas kall / 2) Den var gratis på fabriken / 3) Den gav energi till tungt arbete
+mate-0180 [Ägg i pannan] Vad händer om värmen är för hög när man gör äggröra? | 0) Den blir grynig / 1) Den stelnar aldrig / 2) Den blir grön / 3) Den jäser
+mate-0181 [Ägg i pannan] Hur kan man testa om ett rått ägg är färskt? | 0) Väga det / 1) Lysa på det med blått ljus / 2) Knacka på toppen / 3) Lägga det i vatten
+mate-0182 [Grötfatet] Vad gick det åt i julgröten innan man började koka den på risgryn på 1800-talet? | 0) Potatismjöl / 1) Majsgryn / 2) Korn- eller rågmjöl / 3) Havregryn
+mate-0183 [Vid grillen] Vad gör man med köttet när pulled pork är färdiglagat? | 0) Drar isär det med gafflar / 1) Skär det i tärningar / 2) Fryser det till skivor / 3) Maler det till färs
+mate-0184 [Husmanskost] Vilken uppfinning gjorde köttfärslimpa till vardagsmat i Sverige i mitten av 1800-talet? | 0) Konservburken / 1) Köttkvarnen / 2) Vedspisen / 3) Kylskåpet
+mate-0185 [Festmat] Vad är köttet i en biff Wellington inbakat i? | 0) Pizzadeg / 1) Mördeg / 2) Saltdeg / 3) Smördeg
+mate-0186 [Amerikansk mat] Vad är buffalo wings? | 0) Friterade kycklingvingar / 1) Strimlor av kalkon / 2) Panerade fiskfiléer / 3) Biffar av bison
+mate-0187 [Amerikansk mat] Vilken grönsak serveras traditionellt i stavar till buffalo wings? | 0) Gurka / 1) Selleri / 2) Rättika / 3) Paprika
+mate-0188 [Snabbmat] Hur mycket tjänade forskaren Robert C. Baker på att uppfinna chicken nuggets? | 0) Ett livslångt lager nuggets / 1) Hundra miljoner dollar / 2) Ingenting / 3) En dollar per ton
+mate-0189 [Tex-mex] Vad betyder det spanska ordet fajita? | 0) Litet bälte / 1) Litet lamm / 2) Liten eld / 3) Liten låga
+mate-0190 [Tex-mex] Vad täcker man de rullade tortillorna med i en enchilada? | 0) Äggstanning / 1) Potatismos / 2) Filodeg / 3) Salsa
+mate-0191 [Tex-mex] Vilket årtionde introducerades tacos och tex-mex i Sverige? | 0) 1950-talet / 1) 1980-talet / 2) 2000-talet / 3) 1960-talet
+mate-0192 [Amerikansk mat] Vad är en corn dog? | 0) Majskolv inlindad i bacon / 1) Hundmat gjord på majs / 2) Friterad korv på pinne i majssmet / 3) Korv i tortilla
+mate-0193 [Tyskt på tallriken] Vad heter rimmad fläsklägg i Tyskland, där den är en klassiker? | 0) Maultaschen / 1) Leberkäse / 2) Sauerbraten / 3) Eisbein
+mate-0194 [Husmanskost] Vad användes i stället för kål i de dolmar som var förebild för kåldolmarna? | 0) Spenat / 1) Fikonblad / 2) Vinblad / 3) Lagerblad
+mate-0195 [Japanskt i skålen] Vad doppar man köttet i när man äter japansk sukiyaki? | 0) Rått ägg / 1) Senap / 2) Smält ost / 3) Vinäger
+mate-0196 [Kinesiska köket] Vad är huvudingrediensen i den heta kinesiska rätten mapo doufu, vid sidan av köttfärs? | 0) Räkor / 1) Tofu / 2) Aubergine / 3) Nudlar
+mate-0197 [Kinesiska köket] Vad betyder chow mein på kinesiska? | 0) Stekta nudlar / 1) Kokt ris / 2) Gul soppa / 3) Blandade bitar
+mate-0198 [Indiskt på menyn] Hur smakar en indisk korma jämfört med vindaloo? | 0) Surt / 1) Eldigt hett / 2) Beskt / 3) Milt
+mate-0199 [Indiskt på menyn] Vilken grönsak färgar den indiska rätten palak paneer grön? | 0) Broccoli / 1) Spenat / 2) Gröna bönor / 3) Ärtor
+mate-0200 [Indiskt på menyn] Vad är pappadam? | 0) En mild ost / 1) En söt yoghurtdryck / 2) Ett tunt, knaprigt flatbröd / 3) En linsgryta
+mate-0201 [Japanskt i skålen] Vilken form har japanska onigiri ofta? | 0) Ring / 1) Stjärna / 2) Kub / 3) Triangel
+mate-0202 [På sushibaren] Vad ersatte sushikocken den feta tonfisken med när california roll uppfanns? | 0) Avokado / 1) Ägg / 2) Gurka / 3) Mango
+mate-0203 [På sushibaren] Vad heter sushi där fisken ligger på en avlång risboll? | 0) Sashimi / 1) Nigiri / 2) Temaki / 3) Maki
+mate-0204 [Potatis på tusen sätt] Hur skärs en hasselbackspotatis? | 0) I små tärningar / 1) I tjocka stavar / 2) I tunna skivor nästan rakt igenom / 3) I en lång spiral
+mate-0205 [Potatis på tusen sätt] Vad doppar belgarna och nederländarna helst sina pommes frites i? | 0) Ketchup / 1) Vinäger / 2) Majonnäs / 3) Senap
+mate-0206 [Potatis på tusen sätt] Hur ser pommes allumettes ut? | 0) Som kulor / 1) Som tändstickor / 2) Som tärningar / 3) Som halvmånar
+mate-0207 [Potatis på tusen sätt] Hur serveras potatissalladen till en wienerschnitzel i Österrike? | 0) Varm / 1) Friterad / 2) Fryst / 3) Mosad
+mate-0208 [Potatis på tusen sätt] Vilken potatis ska man undvika när man gör potatismos? | 0) Gammal vinterpotatis / 1) Mjölig potatis / 2) Stor potatis / 3) Färskpotatis
+mate-0209 [Salladsskålen] Vilken ost hör till en grekisk sallad? | 0) Fetaost / 1) Brie / 2) Parmesan / 3) Mozzarella
+mate-0210 [På pizzerian] Vad är pizzasallad gjord av? | 0) Blomkål / 1) Isbergssallat / 2) Vitkål / 3) Kinakål
+mate-0211 [På pizzerian] Vilken rätt räknar man som pizzans förmodade föregångare? | 0) Polenta / 1) Lasagne / 2) Risotto / 3) Focaccia
+mate-0212 [På pizzerian] Vilken ingrediens saknas på en klassisk pizza marinara? | 0) Olivolja / 1) Ost / 2) Vitlök / 3) Tomat
+mate-0213 [Pasta på bordet] Vilken pasta äter man traditionellt till köttfärssås i Bologna? | 0) Spagetti / 1) Penne / 2) Makaroner / 3) Tagliatelle
+mate-0214 [Barnfavoriter] Vad är fiskpinnar vanligen gjorda av? | 0) Lax och räkor / 1) Tonfisk och sill / 2) Vit fisk som torsk eller kummel / 3) Krabba och musslor
+mate-0215 [Vågar du smaka?] Vad toppas en råbiff vanligen med? | 0) Lingon / 1) Äggula / 2) Vispgrädde / 3) Smält ost
+mate-0216 [Tyskt på tallriken] Vad skiljer tysk knödel från svenska kroppkakor? | 0) Knödel har inget kött i sig / 1) Knödel görs av ris / 2) Knödel är alltid söt / 3) Knödel friteras
+mate-0217 [Snabbmat] Hur tillagas köttet till en döner kebab? | 0) På ett lodrätt snurrande spett / 1) Under grytlock i ånga / 2) I en lergryta / 3) På en flat sten i solen
+mate-0218 [I charken] Vilka två köttslag är den nordafrikanska korven merguez gjord på? | 0) Kanin och anka / 1) Nöt och lamm / 2) Gris och kyckling / 3) Häst och get
+mate-0219 [Sydstatsmat] Vilken folkgrupp i USA har skapat matlagningen soul food? | 0) Kineser / 1) Italienare / 2) Afroamerikaner / 3) Tyskar
+mate-0220 [Vid läskautomaten] Vilken dryck var läsken Portello tänkt att ersätta? | 0) Porter / 1) Portugisiskt kaffe / 2) Påskmust / 3) Portvin
+mate-0221 [Vid läskautomaten] Vilket är Sveriges äldsta colamärke, från 1953? | 0) Jolly Cola / 1) Julmust Cola / 2) Cuba Cola / 3) Pepsi Cola
+mate-0222 [Vid läskautomaten] I vilket land ligger staden som gett namn åt vichyvatten? | 0) Tyskland / 1) Schweiz / 2) Belgien / 3) Frankrike
+mate-0223 [I glaset] Vilken juice blandas med mousserande vin i en mimosa? | 0) Äppeljuice / 1) Apelsinjuice / 2) Ananasjuice / 3) Tomatjuice
+mate-0224 [Med kniv och gaffel] Vad är en spork? | 0) Sked och gaffel i ett / 1) En ostkniv med piggar / 2) Ett salladsbestick av trä / 3) En grillgaffel
+mate-0225 [Ordet på bordet] Vilket svenskt ord rekommenderar språkvårdare i stället för brunch? | 0) Förmat / 1) Frunch / 2) Lukost / 3) Morgonlunch
+mate-0226 [Krispigt och salt] Vilket vilt djur fick ge namn åt en omtalad brittisk chipssmak 1981? | 0) Räv / 1) Grävling / 2) Igelkott / 3) Ekorre
+mate-0227 [Franskt i påsen] Varför kallas savoiardikex ibland champagnekex i Frankrike? | 0) De doppades i champagne / 1) De bakades på druvor / 2) De bubblade i ugnen / 3) De såldes i glasflaskor
+mate-0228 [Amerikansk mat] Vad är amerikanska Jell-O? | 0) Jordnötssmör / 1) Tuggummi / 2) Bubbelläsk / 3) Gelédessert
+mate-0229 [Ägg i pannan] Vad fyller man en omelett med när den ska vara dessert? | 0) Ost och skinka / 1) Sylt eller frukt / 2) Rökt lax / 3) Stekt svamp
+mate-0230 [Tyskt på tallriken] Vilken dryck skulle tysk bockwurst från början serveras till? | 0) Bocköl / 1) Kaffe / 2) Äppelvin / 3) Glühwein
+mate-0231 [Tillbehör] Hur blir kroketter knapriga på utsidan? | 0) De torkas i ugn över natten / 1) De röks över eld / 2) De paneras och friteras / 3) De rullas i socker
+mate-0232 [Smält ost] Vad händer enligt traditionen den som tappar sin brödbit i fonduen? | 0) Man får dubbel portion / 1) Man får önska sig något / 2) Man blir gift inom ett år / 3) Man får ett straff
+mate-0233 [Grötfatet] Hur samlades äkta mannagryn in förr, enligt uppgift? | 0) Med nät i träden / 1) Med lie på torra ängar / 2) Med händerna i skogen / 3) Med håv över vattnet
+mate-0234 [Morgonmål] Vad hette Havrefras de första tio åren? | 0) Guldhavre / 1) Havrerutor / 2) Fraskuddar / 3) Knaperkorn
+mate-0235 [I fiskdisken] Vad heter den mest exklusiva sorten av rysk kaviar? | 0) Beluga / 1) Tarama / 2) Sevruga / 3) Osetra
+mate-0236 [Vid lägerelden] Vilka engelska ord har troligen dragits ihop till lägereldsgodiset s'more? | 0) Summer smore / 1) Some more / 2) Smoke more / 3) Sweet more
+mate-0237 [Svenska klassiker] Vad är vaniljsåsen Marsán uppkallad efter? | 0) En fransk stad / 1) Grundarens dotter / 2) Ett spanskt vin / 3) En sort vanilj
+mate-0238 [Världens julbord] Hur många rätter består den traditionella julmiddagen i Litauen av? | 0) Tjugofyra / 1) Sju / 2) Tre / 3) Tolv
+mate-0239 [Barnfavoriter] Vad lägger man mellan lagren i en pannkakstårta? | 0) Gelé och marsipan / 1) Ost och skinka / 2) Vispad grädde och sylt / 3) Smörkräm och nötter
+mate-0240 [Tex-mex] Vad betyder det spanska ordet tostada? | 0) Fylld / 1) Rostad / 2) Tunn / 3) Rullad
+mate-0241 [I ostdisken] Vad gör mozzarella segare än andra färskostar? | 0) Den knådas i kokande vatten / 1) Den innehåller äggvita / 2) Den fryses två gånger / 3) Den lagras i ett år
+mate-0242 [Ostvagnen] Var lagrades cheddarosten från början? | 0) I vinfat / 1) I kyrktorn / 2) Under vatten / 3) I grottor
+mate-0243 [Potatisfatet] Vad blir det om man byter råriven potatis mot mos i en råraka? | 0) Klyftpotatis / 1) Potatisbullar / 2) Pitepalt / 3) Kroppkakor
+mate-0244 [Mackor med namn] Vilken fågel ligger traditionellt på en club sandwich? | 0) Gås / 1) Anka / 2) Kalkon / 3) Struts
+mate-0245 [Soppskålen] Vilka var den franska löksoppan från början avsedd för? | 0) Kungligheter / 1) Småbarn / 2) Fattiga / 3) Soldater
+mate-0246 [Mjukt och sött] Vad saknar en smulpaj som andra pajer har? | 0) Fyllning / 1) En botten av pajdeg / 2) Socker / 3) Smör i degen
+mate-0247 [Julens kakor] Vilken svensk kung sägs ha varit förtjust i klenäter? | 0) Karl XII / 1) Oscar II / 2) Gustav III / 3) Gustav Vasa
+mate-0248 [Potatisfatet] Vad kallas kroppkakans släkting i Jämtland och Medelpad? | 0) Kams / 1) Raggmunk / 2) Pölsa / 3) Kalops
+mate-0249 [Ordet på bordet] Från vilken del av Storbritannien kommer ordet dumpling egentligen? | 0) Cornwall / 1) Nordirland / 2) Skottland / 3) Wales
+mate-0250 [Tårtfatet] Vad brukar stå överst på en klassisk bröllopstårta? | 0) Ett litet brudpar / 1) Ett hjärta av is / 2) En duva av smör / 3) En krona av bröd

@@ -1,0 +1,250 @@
+spre-0001 [På stranden] Vad har badplagget bikini fått sitt namn efter? | 0) En badort i Italien / 1) En modetidning / 2) En baddrottning / 3) En atoll
+spre-0002 [Korta byxor] Vilka byxor är uppkallade efter ett brittiskt territorium i Atlanten? | 0) Chinos / 1) Knickers / 2) Jeans / 3) Bermudas
+spre-0003 [Under brättet] Vad syftar namnet på hatten sombrero på, via spanskans sombra? | 0) Halm / 1) Skugga / 2) Sol / 3) Huvud
+spre-0004 [Festklädd] Vad betydde det fornfranska ordet froc, som gett oss ordet frack? | 0) Bröllop / 1) Munkkåpa / 2) Svans / 3) Livvakt
+spre-0005 [I byrålådan] Vilken kroppsdel gömmer sig i ordet kalsong, via latinets calx? | 0) Knät / 1) Hälen / 2) Höften / 3) Låret
+spre-0006 [På jobbet] Vad kännetecknar ett så kallat manschettyrke? | 0) Man slipper kroppsarbete / 1) Man bär uniform / 2) Man syr skjortor / 3) Man arbetar på natten
+spre-0007 [I skohyllan] Vad anger ändelsen -ett i ordet stövlett? | 0) Att något är av läder / 1) Att något är litet / 2) Att något är gammalt / 3) Att något är för damer
+spre-0008 [I garderoben] Byxorna chinos har troligen fått namn av ett spanskt ord. Vad står det för? | 0) Smutsig / 1) Sandfärgad / 2) Kinesisk / 3) Kort
+spre-0009 [I garderoben] Vad var den brittiske earlen av Cardigan, som gett namn åt koftan cardigan? | 0) Skådespelare / 1) Officer / 2) Upptäcktsresande / 3) Skräddare
+spre-0010 [Under brättet] Vad är det en svensk keps har men som en engelsk ”cap” kan sakna? | 0) Foder / 1) Knapp / 2) Öronlappar / 3) Skärm
+spre-0011 [Uttryckt i ord] Vad gör den som ”har både hängslen och livrem”? | 0) Äter för mycket / 1) Tar till överdriven säkerhet / 2) Klär sig omodernt / 3) Skryter om sina kläder
+spre-0012 [Namn blev ord] Vad är jacuzzi egentligen, som många använder för alla bubbelbad? | 0) En italiensk badort / 1) Ett varumärke / 2) En romersk gud / 3) En japansk badsed
+spre-0013 [Efter en person] Vad var nylon från början? | 0) En förkortning / 1) Ett varumärke / 2) Ett efternamn / 3) Ett stadsnamn
+spre-0014 [Därhemma] Hur kan man översätta franskans garde-robe, som blivit vår garderob? | 0) Finkläder / 1) Skåpdörr / 2) Klädskydd / 3) Kungens rum
+spre-0015 [Under kjolen] Vad betyder det latinska ord som korsetten har fått sitt namn av? | 0) Kropp / 1) Snöre / 2) Val / 3) Midja
+spre-0016 [I fickan] Vad betyder sudarium, romarnas ord för en duk att torka ansiktet med? | 0) Brudslöja / 1) Svetteduk / 2) Handduk / 3) Tåreduk
+spre-0017 [Tyg och tråd] Vad syftar tygnamnet flanell på, via ett keltiskt ord? | 0) Lin / 1) Värme / 2) Skjorta / 3) Ull
+spre-0018 [I skafferiet] Vad betyder franskans vin aigre, som gett oss ordet vinäger? | 0) Surt vin / 1) Rent vin / 2) Gammalt vin / 3) Vitt vin
+spre-0019 [Runt grytan] Vad gör osten i en fondue, enligt det franska ord som rätten är uppkallad efter? | 0) Smälter / 1) Jäser / 2) Bryns / 3) Stelnar
+spre-0020 [I köket] Hur ska ingredienserna i pesto behandlas, enligt det italienska namnet? | 0) De ska hackas / 1) De ska kokas / 2) De ska stötas / 3) De ska silas
+spre-0021 [I pastahyllan] Vad betyder pastanamnet vermicelli ordagrant? | 0) Små maskar / 1) Små hår / 2) Små rör / 3) Små trådar
+spre-0022 [På konditoriet] Vad liknas den franska bakelsen petit-chou vid i sitt namn? | 0) Ett kålhuvud / 1) En hatt / 2) En sko / 3) Ett moln
+spre-0023 [På konditoriet] Vilket naturfenomen heter strudel på tyska, precis som bakverket? | 0) Snöstorm / 1) Regnbåge / 2) Strömvirvel / 3) Jordskalv
+spre-0024 [I matlådan] Vad betyder namnet på den italienska kalvrätten ossobuco? | 0) Ben med hål i / 1) Kött i gryta / 2) Kalv från Milano / 3) Långsam mat
+spre-0025 [Vid gatuköket] Vad betyder pommes de terre, som pommes frites är en förkortning av, ordagrant? | 0) Gula knölar / 1) Franska stavar / 2) Jordäpplen / 3) Varma rötter
+spre-0026 [På tallriken] Vad betyder namnet på den japanska rätten sashimi ordagrant? | 0) Stucket kött / 1) Tunn skiva / 2) Färskt hav / 3) Rå fisk
+spre-0027 [I köket] Vilken smak syftar ordet sushi ursprungligen på? | 0) Sur / 1) Salt / 2) Besk / 3) Söt
+spre-0028 [I matlådan] Vilket kokkärl avser det kantonesiska ord som blivit wok på svenska? | 0) Kittel / 1) Stekpanna / 2) Gryta / 3) Tekanna
+spre-0029 [I grönsakslandet] Vad syftar namnet broccoli på, via latinets branchium? | 0) Kål eller rot / 1) Arm eller gren / 2) Moln eller rök / 3) Blomma eller knopp
+spre-0030 [I grönsakslandet] Hur åt man grönsaken enligt det indianska ord som gett squash dess namn? | 0) Kokt / 1) Torkad / 2) Rå / 3) Rostad
+spre-0031 [I grönsakslandet] Vilka två grönsaker nämns i ordet kålrabbi, via italienskan? | 0) Kål och rova / 1) Kål och rabarber / 2) Kål och morot / 3) Kål och rädisa
+spre-0032 [I fruktskålen] Vad kallade romarna persikan i äldre tid? | 0) Persiskt äpple / 1) Kinesisk aprikos / 2) Luddigt plommon / 3) Solens päron
+spre-0033 [I fruktskålen] Vad var fransmannen Clément Rodier, som clementinen är uppkallad efter? | 0) Ordensbroder / 1) Sjökapten / 2) Kung / 3) Bagare
+spre-0034 [I fruktskålen] Vad tros mandarinen ha fått sitt namn efter? | 0) Språket mandarin / 1) En kejsares namn / 2) En kinesisk stad / 3) Färgen på ämbetsmäns dräkter
+spre-0035 [I kryddhyllan] Vilken annan grönsak finns med i persiljans grekiska namn? | 0) Lök / 1) Spenat / 2) Selleri / 3) Sallad
+spre-0036 [I grönsakslandet] Vilken grönsak har på svenska även kallats jordpäron? | 0) Rödbeta / 1) Morot / 2) Kålrot / 3) Potatis
+spre-0037 [I glaset] Vad betyder de gaeliska orden uisce beatha, som blivit whisky? | 0) Livets vatten / 1) Kornets guld / 2) Vinterns värme / 3) Eldens dryck
+spre-0038 [På tallriken] Vad är aqua marina, orden som gett oss marinad? | 0) Saltlag / 1) Regnvatten / 2) Fiskbuljong / 3) Surt vin
+spre-0039 [I köket] Vad avsåg det gamla ordet bolle, som köttbullens ”bulle” kommer av? | 0) En rundad skål / 1) En stekpanna / 2) En fast boll / 3) En vetedeg
+spre-0040 [Vid gatuköket] Vad menades förr på svenska med en hamburgare? | 0) En skinksmörgås / 1) En tysk korv / 2) En person från Hamburg / 3) En köttkvarn
+spre-0041 [På krogen] Vad har maträtten biff Rydberg fått sitt namn efter? | 0) En by i Småland / 1) En slaktare / 2) Ett hotell / 3) En författare
+spre-0042 [På konditoriet] Vad var Tatin, som gett namn åt den franska äppelpajen tarte Tatin? | 0) En kunglig kock / 1) Två hotellägande systrar / 2) En by vid Loire / 3) En äppelsort
+spre-0043 [I chokladasken] Vad syftade ordet pralin på från början? | 0) Kakaobönor / 1) Kanderade mandlar / 2) Rostat kaffe / 3) Torkade körsbär
+spre-0044 [Ord med historia] Vem har gett namn åt plastburkarna Tupperware? | 0) Staden Tupper Lake / 1) Tillverkaren Earl Tupper / 2) Filmstjärnan Tuppence Hall / 3) En tupp på locket
+spre-0045 [Namn blev ord] Vad har dieseln fått sitt namn efter? | 0) Ett motorljud / 1) En oljekälla / 2) En tysk uppfinnare / 3) En fransk hamnstad
+spre-0046 [I rabatten] Vem uppkallade Linné blomstersläktet rudbeckia efter? | 0) Sin hustru / 1) Sin kung / 2) Sin lärare / 3) Sin trädgårdsmästare
+spre-0047 [I rabatten] Vilken titel passar på Pierre Magnol, som magnolian är uppkallad efter? | 0) Biskop / 1) Botaniker / 2) Amiral / 3) Målare
+spre-0048 [I rabatten] Vad hette botanikern som blomman gardenia är uppkallad efter? | 0) Marie Gardin / 1) William Gardiner / 2) Alexander Garden / 3) Paul Gardner
+spre-0049 [I rabatten] Vem döpte begonian efter sin bekant Michel Bégon? | 0) Charles Plumier / 1) Joseph Banks / 2) Charles Darwin / 3) Carl von Linné
+spre-0050 [I rabatten] Var arbetade William Forsyth, mannen bakom blomman forsythia? | 0) På ett sjukhus / 1) Vid ett teatersällskap / 2) I kungliga trädgårdar / 3) I en gruva
+spre-0051 [Efter en person] Vem har gett mausoleet dess namn? | 0) Guden Mars / 1) Härskaren Mausollos / 2) Kejsar Maximianus / 3) Filosofen Mausonios
+spre-0052 [Ord med historia] Från vilket land kom fysikern som har gett namn åt enheten ampere? | 0) Frankrike / 1) Storbritannien / 2) Italien / 3) Tyskland
+spre-0053 [Upp på taket] Vilket yrke hade François Mansart, som brukar kopplas till ordet mansardtak? | 0) Astronom / 1) Skådespelare / 2) Arkitekt / 3) Smed
+spre-0054 [Namn blev ord] Vilka var vandalerna, som har gett oss ordet vandalism? | 0) Ett romerskt gatugäng / 1) Ett germanskt folk / 2) En sjörövarklubb / 3) En munkorden
+spre-0055 [Efter en person] Vilket område syftar ordet bohem egentligen på? | 0) Bayern / 1) Bosnien / 2) Bretagne / 3) Böhmen
+spre-0056 [Ord med historia] Vad var Palatium, som ordet palats kommer av? | 0) En sorts marmor / 1) En kejsares dotter / 2) En grekisk ö / 3) En kulle i Rom
+spre-0057 [Från arabiskan] Från vilket språk kommer ordet alkohol? | 0) Grekiska / 1) Latin / 2) Ryska / 3) Arabiska
+spre-0058 [Ord på resa] Från vilket språk kommer ordet yoghurt? | 0) Turkiska / 1) Finska / 2) Grekiska / 3) Japanska
+spre-0059 [Inlånat] Från vilket språk har vi fått ordet kalabalik? | 0) Polska / 1) Italienska / 2) Turkiska / 3) Ungerska
+spre-0060 [Från arabiskan] Vad betyder det arabiska uttryck som gett oss ordet amiral? | 0) Flottans öga / 1) Havets herre / 2) Vindens vän / 3) Skeppets kung
+spre-0061 [Från arabiskan] Vad betyder det arabiska ord som gett oss madrass egentligen? | 0) Plats där man drömmer / 1) Plats dit något kastas / 2) Mjuk säck / 3) Fylld matta
+spre-0062 [Från arabiskan] Vad betyder det arabiska ord som har blivit karaff på svenska? | 0) Glasblåsare / 1) Dryckeskärl / 2) Gästfrihet / 3) Vingård
+spre-0063 [Från Indien] Vad syftar ordet bungalow på? | 0) Hus vid havet / 1) Hus på pålar / 2) Hus i bengalisk stil / 3) Hus utan fönster
+spre-0064 [Från Indien] Vilken kroppsdel syftar ordet pyjamas ursprungligen på? | 0) Benen / 1) Axlarna / 2) Armarna / 3) Magen
+spre-0065 [Från Indien] Vad betyder det ord på hindi som är släkt med vårt djungel? | 0) Ödemark / 1) Tiger / 2) Regn / 3) Mörker
+spre-0066 [Från Indien] Hur beskrivs maten i det tamilska ord som gett oss curry? | 0) Kryddad sås / 1) Kokt ris / 2) Stekt fisk / 3) Varm soppa
+spre-0067 [Från Indien] Vad betyder sanskritordet guru ordagrant? | 0) Gammal / 1) Ljus / 2) Tung / 3) Klok
+spre-0068 [Långväga ord] Från vilket språk kommer ordet sjal? | 0) Portugisiska / 1) Ryska / 2) Hebreiska / 3) Persiska
+spre-0069 [Ord på resa] Från vilket land kommer det ortnamn som gett oss ordet kusk? | 0) Ungern / 1) Skottland / 2) Rumänien / 3) Polen
+spre-0070 [På dansgolvet] Vad syftar det tjeckiska ordet pulka på, som gett dansen polka dess namn? | 0) Snabba hjul / 1) Runda kjolar / 2) Halva steg / 3) Polska flickor
+spre-0071 [Inlånat] Från vilket språk kommer kanonnamnet haubits, via tyskan? | 0) Finska / 1) Turkiska / 2) Danska / 3) Tjeckiska
+spre-0072 [Från japanskan] Vad betyder riksha ordagrant på originalspråket? | 0) Människokraftsvagn / 1) Snabb häst / 2) Tvåhjulig stol / 3) Gatans båt
+spre-0073 [Långväga ord] Från vilket språk kommer amok, som i uttrycket att löpa amok? | 0) Arabiska / 1) Isländska / 2) Malajiska / 3) Zulu
+spre-0074 [Ord på resa] Vad betyder koala, enligt vad som brukar sägas om det australiska ordet? | 0) Djuret som aldrig dricker / 1) Den lilla björnen / 2) Den som klättrar / 3) Djuret som aldrig sover
+spre-0075 [Från spanskan] Vad är lazo, det spanska ord som gett oss lasso? | 0) Läder / 1) Snara / 2) Häst / 3) Kast
+spre-0076 [Från italienskan] Vilket djur döljer sig i ordet porslin? | 0) Katt / 1) Svan / 2) Gris / 3) Snigel
+spre-0077 [Från italienskan] Vad betyder graffito, singularformen av graffiti? | 0) Ristning / 1) Vägg / 2) Protest / 3) Färgfläck
+spre-0078 [Från italienskan] Vad trodde man förr styrde sjukdomen som fick namnet influensa? | 0) Himlakropparna / 1) Årstiderna / 2) Människans humör / 3) Onda drömmar
+spre-0079 [Inlånat] Från vilket språk kommer ordet paradis ytterst? | 0) Finska / 1) Kinesiska / 2) Norska / 3) Persiska
+spre-0080 [Andrahandsfynd] Varifrån kommer enligt en teori ordet loppmarknad? | 0) En fransman hette Loup / 1) Man hoppade över avgiften / 2) Man fick skynda sig / 3) Varorna sades ha loppor
+spre-0081 [Från franskan] Vilket yrke syftade franskans chauffeur på innan det gällde bilförare? | 0) Smed / 1) Vägvisare / 2) Eldare / 3) Kusk
+spre-0082 [Från latinet] Vad betyder latinets omnibus, som ordet buss är en förkortning av? | 0) Stor vagn / 1) På väg / 2) Många hjul / 3) För alla
+spre-0083 [Från franskan] Vad betydde ordet boulevard ursprungligen? | 0) Kungsväg / 1) Fästningsvall / 2) Hästbana / 3) Blomsteräng
+spre-0084 [På galleriet] Vad betyder franskans vernissage ordagrant? | 0) Välkomst / 1) Avtäckning / 2) Inramning / 3) Fernissning
+spre-0085 [Från franskan] Vad betyder det franska uttrycket au pair ungefär? | 0) I utlandet / 1) Hos familjen / 2) Jämlik med / 3) På prov
+spre-0086 [Därhemma] Vad för slags stol var det germanska ord som blivit fåtölj? | 0) En trebent pall / 1) En kunglig tron / 2) En gungande stol / 3) En hopfällbar stol
+spre-0087 [Från italienskan] Vad betyder det italienska verb som gett oss ordet charlatan? | 0) Bota / 1) Resa / 2) Prata / 3) Stjäla
+spre-0088 [Från italienskan] Vad gör en karikatyrtecknare, om man utgår från ordets italienska ursprung? | 0) Överdriver / 1) Förminskar / 2) Härmar / 3) Retas
+spre-0089 [På latin] Vem är amatören ursprungligen, enligt latinets amator? | 0) En som älskar / 1) En som ser på / 2) En som försöker / 3) En som är ung
+spre-0090 [Vid makten] Vad ägnar man sig åt i ett parlament, enligt det franska ordet bakom? | 0) Lagar / 1) Samtal / 2) Omröstning / 3) Fest
+spre-0091 [Vid makten] Vad kan ordet senat översättas med ordagrant? | 0) Lagbok / 1) Kungahus / 2) Folkmöte / 3) Äldsteråd
+spre-0092 [Vid makten] Vad betyder det latinska ord som ligger bakom ordet kandidat? | 0) Mångordig / 1) Rik på vänner / 2) Rakryggad / 3) Skinande vit
+spre-0093 [I bokhyllan] Vilket brott syftade latinets plagium ursprungligen på? | 0) Kidnappning / 1) Mord / 2) Mordbrand / 3) Mened
+spre-0094 [Från latinet] Vilket yrke syftade latinets doctor på? | 0) Präst / 1) Domare / 2) Läkare / 3) Lärare
+spre-0095 [På latin] Vad syftar aqua på i ordet akvarium? | 0) Blå / 1) Vatten / 2) Fisk / 3) Glas
+spre-0096 [Från latinet] Vad står terra för i ordet terrarium? | 0) Värme / 1) Glas / 2) Djur / 3) Jord
+spre-0097 [Från grekiskan] Vilken egenskap beskriver grekiskans thermos, som gett termosen dess namn? | 0) Varm / 1) Tom / 2) Tät / 3) Tung
+spre-0098 [I deckaren] Vad betyder alibi på latin? | 0) På annat ställe / 1) I god tid / 2) Utan bevis / 3) Jag är oskyldig
+spre-0099 [På kontoret] Vilket längre ord är fax en förkortning av? | 0) Faksimil / 1) Fackspråk / 2) Faxodont / 3) Faktura
+spre-0100 [Från grekiskan] Vad står förleden dia- för i ordet dialog? | 0) Tala / 1) Två / 2) Mellan / 3) Genom
+spre-0101 [På latin] Vad betyder det latinska ord som ligger bakom duell? | 0) Två / 1) Krig / 2) Svärd / 3) Heder
+spre-0102 [Från grekiskan] Vad handlar demografi om? | 0) Jordens inre / 1) En befolkning / 2) Språkets regler / 3) Politiska tal
+spre-0103 [Sista ordet] Vad är ett ultimatum? | 0) Ett hemligt avtal / 1) Ett slutgiltigt krav / 2) En medalj / 3) En ursäkt
+spre-0104 [På årsmötet] Vad är det för mening med ett kvorum? | 0) Att beslut kan fattas / 1) Att talaren hörs / 2) Att mötet är hemligt / 3) Att ingen kan rösta två gånger
+spre-0105 [Eld upphör] Vad betyder latinets salus, som gett oss ordet salut? | 0) Krut / 1) Ljud / 2) Hälsa / 3) Seger
+spre-0106 [Från latinet] Vad betyder det latinska verb som gett oss ordet propaganda? | 0) Övertala / 1) Ljuga / 2) Utbreda / 3) Ropa
+spre-0107 [Från grekiskan] Vilken kroppsvätska trodde man förr låg bakom melankoli, enligt ordet? | 0) Salta tårar / 1) Gult slem / 2) Svart galla / 3) Kallt blod
+spre-0108 [Dags att fira] På vad blåstes det signal inför de festår som gett ordet jubileum? | 0) Snäckskal / 1) Silverlur / 2) Vädurshorn / 3) Benflöjt
+spre-0109 [Klokt folk] Vad menas med en polyhistor? | 0) En månglärd person / 1) En som samlar kartor / 2) En historielärare / 3) En sagoberättare
+spre-0110 [Klokt folk] Vad betyder det grekiska ord som gett oss ordet eremit? | 0) From / 1) Tyst / 2) Skäggig / 3) Ensam
+spre-0111 [Klokt folk] Vad anser en agnostiker? | 0) Gud finns i naturen / 1) Det finns ingen gud / 2) Det finns många gudar / 3) Man kan inte veta om Gud finns
+spre-0112 [I djurens värld] Vad syftar hundnamnet spaniel troligen på? | 0) Hängande öra / 1) Spansk / 2) Språngsteg / 3) Spanare
+spre-0113 [I djurens värld] Vilket latinskt ord för något under våra fötter finns i hundnamnet terrier? | 0) Sten / 1) Gräs / 2) Jord / 3) Sand
+spre-0114 [I djurens värld] Vilket djur på berget är murmeldjuret, enligt sitt latinska ursprung? | 0) Hare / 1) Mus / 2) Get / 3) Björn
+spre-0115 [I djurens värld] Vad gör prärievargen enligt sitt latinska namn, Canis latrans? | 0) Ylar / 1) Jagar / 2) Skäller / 3) Smyger
+spre-0116 [I grönsakslandet] Vad betyder sativus, som i gurkans latinska namn Cucumis sativus? | 0) Grön / 1) Saftig / 2) Odlad / 3) Avlång
+spre-0117 [Gamla yrken] Vad var en skarprättares uppgift? | 0) Att döma i tävlingar / 1) Att avrätta dömda / 2) Att slipa knivar / 3) Att smaka på maten
+spre-0118 [I hattbutiken] Vad tillverkar en modist? | 0) Smycken / 1) Möbler / 2) Skor / 3) Damhattar
+spre-0119 [Hantverkarna] Vad arbetar en körsnär med? | 0) Körsbär / 1) Päls / 2) Glas / 3) Vagnar
+spre-0120 [Rätt ord] Vad gör en tapetserare till yrket? | 0) Väver mattor / 1) Sätter upp tapeter / 2) Klär om möbler / 3) Målar tak
+spre-0121 [Skråets tid] Vad tillverkade en laggare? | 0) Stekpannor / 1) Skosulor / 2) Pilbågar / 3) Trätunnor
+spre-0122 [På perrongen] Vad är ordet stins en kortform av? | 0) Stationsinspektor / 1) Stationstjänsteman / 2) Stinsbiträde / 3) Stickspårsingenjör
+spre-0123 [Gamla yrken] Vad gjorde en mursmäcka på bygget? | 0) Ritade huset / 1) Skötte lönerna / 2) Bar murbruk / 3) Kokade kaffe
+spre-0124 [Gamla titlar] Vem kunde kallas mamsell i 1700-talets Sverige? | 0) En prästänka / 1) En ogift borgardotter / 2) En kunglig amma / 3) En gift adelsdam
+spre-0125 [Hantverkarna] Vad var en Geselle på tyska, det ord som blev vårt gesäll? | 0) Verktyg / 1) Kamrat / 2) Tjänare / 3) Hantverk
+spre-0126 [Skråets tid] Vad gjorde den ursprunglige kalfaktorn, elev eller munk i Tyskland? | 0) Eldade / 1) Ringde i klockor / 2) Bar post / 3) Skötte kalvar
+spre-0127 [I kyrkan] Vad betyder det latinska ord som gett oss titeln kantor? | 0) Sångare / 1) Organist / 2) Klocka / 3) Präst
+spre-0128 [Gamla yrken] Vad var en lakej? | 0) En kunglig livvakt / 1) En hovnarr / 2) En stallpojke / 3) En tjänare i livré
+spre-0129 [Husets folk] Vad var det gamla franska ordet bouteiller, som gett oss butler? | 0) Trädgårdsmästare / 1) Dörrvakt / 2) Munskänk / 3) Kusk
+spre-0130 [Hantverkarna] Vad var en ackuschörska? | 0) En lärarinna / 1) En åklagare / 2) En skådespelerska / 3) En barnmorska
+spre-0131 [Skråets tid] Vilken metall arbetade en gelbgjutare med? | 0) Tenn / 1) Silver / 2) Järn / 3) Mässing
+spre-0132 [Gamla titlar] Vilket djur döljer sig i ordet marskalk? | 0) Falk / 1) Hund / 2) Häst / 3) Oxe
+spre-0133 [På turné] Vad betyder italienskans impresa, som gett oss impressario? | 0) Publik / 1) Intryck / 2) Scen / 3) Företag
+spre-0134 [Gamla yrken] Vad arbetade en sjåare med? | 0) Fånga säl / 1) Spela teater / 2) Lasta fartyg / 3) Köra taxi
+spre-0135 [I kyrkan] Vem var kaplanen medhjälpare åt i Svenska kyrkan? | 0) Biskopen / 1) Organisten / 2) Kyrkoherden / 3) Klockaren
+spre-0136 [På luffen] Vad var en luffare? | 0) En hemlös vandrare / 1) En nattvakt / 2) En sotarlärling / 3) En fågeljägare
+spre-0137 [I släkten] Vad är din mosters barn till dig? | 0) Syssling / 1) Kusin / 2) Svåger / 3) Brorson
+spre-0138 [I släkten] Vad kallas en tremänning också? | 0) Brylling / 1) Svägerska / 2) Kusinbarn / 3) Syssling
+spre-0139 [I släkten] Vad kallas en fyrmänning också? | 0) Svärson / 1) Halvkusin / 2) Syssling / 3) Brylling
+spre-0140 [I släkten] Vad är en måg? | 0) En styvson / 1) En farbror / 2) En brorson / 3) En svärson
+spre-0141 [I släkten] Vad betydde styv- ursprungligen i ord som styvmor? | 0) Ny / 1) Sträng / 2) Berövad / 3) Stark
+spre-0142 [Hemma ensam] Vad är en gräsänka? | 0) En kvinna på landet / 1) En trädgårdsmästare / 2) En vars partner är bortrest / 3) En nyskild kvinna
+spre-0143 [Vid dopfunten] Vad är en fadder vid ett dop? | 0) En släktforskare / 1) En kyrkvaktmästare / 2) En präst / 3) En gudfar eller gudmor
+spre-0144 [Räkna rätt] Vilken kroppsdel har gett namn åt det gamla längdmåttet aln? | 0) Foten / 1) Armen / 2) Tummen / 3) Benet
+spre-0145 [Tidens ord] Hur många månader är ett tertial? | 0) Två / 1) Sex / 2) Fyra / 3) Tre
+spre-0146 [På landet förr] Vad användes en fäbod till? | 0) Att torka fisk / 1) Att ha djur på bete / 2) Att smida järn / 3) Att samla skatt
+spre-0147 [I bondbyn] Vad är ett härbre? | 0) Ett härbärge / 1) En hölada / 2) Ett förrådshus / 3) En öppen spis
+spre-0148 [Gamla redskap] Vad förvarade man i en visthusbod? | 0) Mat / 1) Kläder / 2) Vapen / 3) Pengar
+spre-0149 [På landet förr] Vad gjorde man med en stånka? | 0) Lyste med den / 1) Drack ur den / 2) Satt på den / 3) Klippte får med den
+spre-0150 [I bondbyn] Vad använde bonden en lie till? | 0) Mjölka kor / 1) Gräva diken / 2) Tröska säd / 3) Slå gräs
+spre-0151 [Gamla redskap] Vad använde bonden en slaga till? | 0) Slakta grisar / 1) Slå gräs / 2) Hugga ved / 3) Tröska säd
+spre-0152 [På landet förr] Vad saknar ett årder, till skillnad från en plog? | 0) Dragdjur / 1) Handtag / 2) Spets / 3) Vändskiva
+spre-0153 [I sovrummet] Vad träs ett örngott över? | 0) Ett täcke / 1) En lampa / 2) En madrass / 3) En kudde
+spre-0154 [Vinterkläder] Vad kan ordet vante ursprungligen ha betytt? | 0) Det man tappar / 1) Det som är av ull / 2) Det som virats om handen / 3) Det som värmer
+spre-0155 [I sovrummet] Vad användes ett nattkärl till? | 0) Till dricksvatten / 1) Som lampa / 2) Till ved / 3) Som toalett
+spre-0156 [I påskveckan] Vad var dymlarna, som gett namn åt dymmelonsdagen? | 0) Trästavar / 1) Svarta tyger / 2) Ljusstumpar / 3) Risknippen
+spre-0157 [På gården] Vad var ett hemlighus? | 0) Ett utedass / 1) En lönnkrog / 2) En lekstuga / 3) Ett bankvalv
+spre-0158 [Folk är folk] Vad menas med en besserwisser? | 0) En som sover länge / 1) En som aldrig är nöjd / 2) En som är klädd i nytt / 3) En som tror sig veta bäst
+spre-0159 [Personer och typer] Vad kännetecknar en eldsjäl? | 0) Hett humör / 1) Rött hår / 2) Brinnande engagemang / 3) Rädsla för eld
+spre-0160 [Folk är folk] Vad står u:et i yuppie för? | 0) Useful / 1) Urban / 2) Ultra / 3) United
+spre-0161 [Personer och typer] Vad är en virtuos? | 0) En sträng domare / 1) En nybörjare / 2) En skicklig konstnär / 3) En dygdig person
+spre-0162 [Folk är folk] Vad ägnar sig en kvacksalvare åt? | 0) Tvivelaktiga botemedel / 1) Falska pengar / 2) Fågelskådning / 3) Tråkiga tal
+spre-0163 [Till sjöss] Vad behövde en kapare för att lagligen få ta fientliga skepp? | 0) Kaparbrev / 1) Kunglig besättning / 2) Svart flagga / 3) Adelstitel
+spre-0164 [Personer och typer] Vad är ett maskrosbarn? | 0) Ett barn som klarar sig trots svår uppväxt / 1) Ett barn som älskar naturen / 2) Ett barn som är yngst av många / 3) Ett barn fött på våren
+spre-0165 [Högt i tak] Vad skrapar en skyskrapa vid, enligt ordet? | 0) Solen / 1) Himlen / 2) Taken / 3) Molnen
+spre-0166 [Vad menas?] Var i en berättelse står prologen? | 0) På baksidan / 1) I början / 2) Mitt i / 3) I slutet
+spre-0167 [Ordkollen] Vilken känsla beskriver ordet eufori? | 0) Svår hunger / 1) Stark lycka / 2) Djup sorg / 3) Plötslig rädsla
+spre-0168 [Svåra ord] Vad är ett epitafium? | 0) En minnestavla över en död / 1) En dikt vid ett bröllop / 2) Ett citat först i en bok / 3) Ett hånfullt smeknamn
+spre-0169 [Lätt att förväxla] Vad är ett epigram? | 0) En hemlig kod / 1) En kort, uddig dikt / 2) En gravsten / 3) Ett långt brev
+spre-0170 [Rätt ord] Vad är motsatsen till altruism? | 0) Pessimism / 1) Egoism / 2) Realism / 3) Optimism
+spre-0171 [Vad menas?] Vad är motsatsen till netto? | 0) Brutto / 1) Debet / 2) Kredit / 3) Saldo
+spre-0172 [Ordkollen] Vad betyder latinets brutus, som gett oss ordet brutto? | 0) Hel / 1) Rå / 2) Vacker / 3) Stor
+spre-0173 [Svåra ord] När på dygnet hörde en serenad ursprungligen hemma? | 0) På morgonen / 1) Mitt på dagen / 2) I gryningen / 3) På natten
+spre-0174 [Lätt att förväxla] Vad gör den som emigrerar? | 0) Byter religion / 1) Flyttar ut ur ett land / 2) Flyttar in i ett land / 3) Byter efternamn
+spre-0175 [Rätt ord] Vad är en antidot? | 0) En rolig historia / 1) Ett motgift / 2) Ett frö / 3) En förmögen släkting
+spre-0176 [Vad menas?] Vad har den gjort som begår bigami? | 0) Ljugit i vittnesbåset / 1) Stulit två gånger / 2) Bytt land två gånger / 3) Gift sig med två
+spre-0177 [Ordkollen] I vilken situation befinner sig den som har ett dilemma? | 0) Måste göra ett svårt val / 1) Är nykär / 2) Har för lite pengar / 3) Har gått vilse
+spre-0178 [Svåra ord] Vad har en kleptoman svårt att låta bli? | 0) Att äta sött / 1) Att ljuga / 2) Att tända eld / 3) Att stjäla
+spre-0179 [Lätt att förväxla] Vad saknas på ett anonymt brev? | 0) Datumet / 1) Hälsningsfrasen / 2) Avsändarens namn / 3) Frimärket
+spre-0180 [Rätt ord] Vad är en pacifist emot? | 0) Religion / 1) Teknik / 2) Handel / 3) Krig
+spre-0181 [Folk är folk] Vad är en dubbelgångare? | 0) En som alltid går om / 1) En som har två jobb / 2) En som är väldigt lik en annan / 3) En som går i sömnen
+spre-0182 [Yrkeslivet] Vad gör en vikarie? | 0) Letar efter nya kunder / 1) Utbildar chefer / 2) Arbetar bara på natten / 3) Ersätter någon som är borta
+spre-0183 [Vid matbordet] Var sitter en haklapp? | 0) På händerna / 1) Runt halsen / 2) Runt magen / 3) På huvudet
+spre-0184 [Bland djuren] Vilka djur föds upp på en kennel? | 0) Hästar / 1) Kaniner / 2) Katter / 3) Hundar
+spre-0185 [Dagens yrke] Vad säljer en florist? | 0) Blommor / 1) Glass / 2) Fåglar / 3) Mattor
+spre-0186 [På jobbet] Vad hittar en koreograf på? | 0) Körsånger / 1) Kostymer / 2) Kartor / 3) Danser
+spre-0187 [Yrkeslivet] Vad gör en kurir? | 0) Levererar bud / 1) Säljer smycken / 2) Botar sjuka / 3) Vaktar fångar
+spre-0188 [Dagens yrke] Vad gör en herde? | 0) Vallar djur / 1) Hugger ved / 2) Släcker eld / 3) Leder en kör
+spre-0189 [På jobbet] Vad gör en livvakt? | 0) Skyddar en person / 1) Vaktar ett fängelse / 2) Räddar badande / 3) Bevakar en bank
+spre-0190 [I föreningen] Vad ansvarar kassören för i en förening? | 0) Lokalen / 1) Protokollet / 2) Kaffet / 3) Pengarna
+spre-0191 [I föreningen] Vad är revisorns uppgift? | 0) Värva medlemmar / 1) Skriva protokoll / 2) Leda mötet / 3) Granska räkenskaperna
+spre-0192 [Yrkeslivet] Vad arbetar en guldsmed med, förutom guld? | 0) Trä och läder / 1) Silver och platina / 2) Glas och porslin / 3) Tegel och betong
+spre-0193 [Dagens yrke] Vad gör en bokbindare? | 0) Läser korrektur / 1) Fogar ihop sidor till en bok / 2) Lånar ut böcker / 3) Säljer gamla böcker
+spre-0194 [På paraden] Vad gör en tamburmajor? | 0) Går först i en musikkår / 1) Tar hand om rockar / 2) Delar ut medaljer / 3) Spelar tamburin
+spre-0195 [I trädgården] Vad är en hammock? | 0) Ett litet växthus / 1) En gunga med soltak / 2) En utomhusgrill / 3) Ett badkar på tassar
+spre-0196 [Hem och härd] Vad skiljer sambor från ett gift par? | 0) De är vänner / 1) De bor isär / 2) De är ogifta / 3) De är syskon
+spre-0197 [Personer och typer] Vad har du gemensamt med din namne? | 0) Föräldrarna / 1) Födelsedagen / 2) Namnet / 3) Arbetsplatsen
+spre-0198 [Förr i tiden] Vad gjorde en gycklare på medeltiden? | 0) Smidde vapen / 1) Underhöll folk / 2) Kokade medicin / 3) Vaktade porten
+spre-0199 [I bondbyn] Vad var typiskt för en backstuga? | 0) Den hade två våningar / 1) Den låg i en park / 2) Den låg på annans mark / 3) Den var byggd av is
+spre-0200 [I julgranen] Vad består en smällkaramell av? | 0) En glaskula / 1) En ihålig sockerbit / 2) En pepparkaka / 3) Ett rör i papper
+spre-0201 [På krogen] Vad är det man ger när man ger dricks? | 0) En blomma / 1) Beröm till kocken / 2) Pengar utöver räkningen / 3) Ett glas till värden
+spre-0202 [I brevlådan] Vad är en faktura? | 0) Ett kvitto / 1) Ett lånekort / 2) En räkning / 3) En reklamlapp
+spre-0203 [Sista viljan] Vad reglerar man i ett testamente? | 0) Vad barnen ska heta / 1) Vem som får ärva / 2) Vem som får rösta / 3) Hur huset byggs
+spre-0204 [I rätten] Vad gör den som begår häleri? | 0) Köper stulna saker / 1) Ljuger under ed / 2) Förfalskar pengar / 3) Rymmer ur häktet
+spre-0205 [I rätten] Vem är målsägande i en rättegång? | 0) Den som skriver protokoll / 1) Den som utsatts för brottet / 2) Den som är åtalad / 3) Den som dömer
+spre-0206 [I rätten] Vem för samhällets talan mot den misstänkte i ett brottmål? | 0) Åklagaren / 1) Notarien / 2) Vittnet / 3) Väktaren
+spre-0207 [I trängseln] Vad är en ficktjuv ute efter? | 0) Cyklar på gatan / 1) Frukt i trädgårdar / 2) Bilar på parkeringen / 3) Saker folk bär på sig
+spre-0208 [I deckaren] Vad är en mullvad i spionvärlden? | 0) En avlyssnad telefon / 1) En hemlig tunnel / 2) En kodad karta / 3) En infiltratör
+spre-0209 [På handduken] Vad består ett monogram av? | 0) Initialer / 1) Siffror / 2) Blommor / 3) Noter
+spre-0210 [I bokhyllan] Vad har en bok gjort som är en bestseller? | 0) Vunnit ett pris / 1) Sålts i stora upplagor / 2) Filmats i Hollywood / 3) Skrivits på kort tid
+spre-0211 [I tidningen] Vad är typiskt för en följetong? | 0) Den saknar slut / 1) Den är på vers / 2) Den publiceras i avsnitt / 3) Den handlar om musik
+spre-0212 [På tivoli] Vad syftade ordet karusell på när korsfararna använde det? | 0) Hästmarknader / 1) Processioner / 2) Stridsövningar / 3) Dansfester
+spre-0213 [I bygden] Vad värnar en hembygdsförening om? | 0) Vilda djur / 1) Nya bostäder / 2) Ortens traditioner / 3) Hemlösa katter
+spre-0214 [Vad menas?] Vad kan en analfabet inte göra? | 0) Simma och dyka / 1) Räkna och mäta / 2) Sjunga och dansa / 3) Läsa och skriva
+spre-0215 [I deckaren] Vad betyder kid- i ordet kidnappning? | 0) Pengar / 1) Natt / 2) Get / 3) Barn
+spre-0216 [Vid gränsen] Vad gör en smugglare? | 0) Säljer mat utan tillstånd / 1) Räknar resenärer / 2) Gräver efter guld / 3) För varor olagligt över gränsen
+spre-0217 [I plånboken] Vad händer med priserna vid inflation? | 0) De sjunker / 1) De avskaffas / 2) De står still / 3) De stiger
+spre-0218 [På jobbet] Vad var en kollega förr i den svenska skolan? | 0) En skolsköterska / 1) En lärare / 2) En elev / 3) En vaktmästare
+spre-0219 [Vid makten] Vad menas med att någon får en taburett i politiken? | 0) Blir statsråd / 1) Får sparken / 2) Blir landshövding / 3) Får vila
+spre-0220 [Ordkollen] Vad heter yrkestiteln med femårig utbildning på ett apotek? | 0) Receptarie / 1) Dietist / 2) Apotekare / 3) Kemist
+spre-0221 [Yrkeslivet] Vad gör en tolk? | 0) Rättar uppsatser / 1) Översätter muntligt / 2) Skriver ordböcker / 3) Undervisar i språk
+spre-0222 [På universitetet] Vad har en professor emeritus gjort? | 0) Gått i pension / 1) Fått sparken / 2) Bytt ämne / 3) Fått Nobelpriset
+spre-0223 [Genom öknen] Vad är en karavan ursprungligen? | 0) Ett tält av skinn / 1) En husvagn med tak / 2) En grupp resande med packdjur / 3) En ökenstad
+spre-0224 [I matlådan] Vad förvarar man i ett skafferi? | 0) Verktyg / 1) Sänglinne / 2) Matvaror / 3) Skor
+spre-0225 [Vid förhandlingsbordet] Vad gör de som kompromissar? | 0) Röstar i hemlighet / 1) Bryter förhandlingen / 2) Ger båda efter lite / 3) Låter slumpen avgöra
+spre-0226 [Peppar, peppar] Vad förväntas en talisman ge sin ägare? | 0) Långt hår / 1) Tur / 2) Hunger / 3) Sömn
+spre-0227 [Från arabiskan] Vad betyder det arabiska ord som gett oss fakir? | 0) Helig / 1) Modig / 2) Smärtfri / 3) Fattig
+spre-0228 [Från franskan] Vad gör den som ”gör toalett” i ordets gamla betydelse? | 0) Går hem tidigt / 1) Klär sig fin / 2) Städar badrummet / 3) Gräver ett dike
+spre-0229 [Hantverkarna] När på dygnet arbetade en brandvakt i städerna förr? | 0) På eftermiddagen / 1) På natten / 2) På morgonen / 3) Mitt på dagen
+spre-0230 [Dagens yrke] Vad gör en stuntman? | 0) Kaffe till skådespelarna / 1) Farliga moment på film / 2) Kulisser till teatern / 3) Ljud till tecknad film
+spre-0231 [I soffan] Vad är en pläd? | 0) En fåtölj / 1) En duk / 2) En kudde / 3) En filt
+spre-0232 [På krogen] Vad är kypare ett annat ord för? | 0) Servitör / 1) Bartender / 2) Diskare / 3) Vinodlare
+spre-0233 [På stan] Vilka är trottoaren till för? | 0) Bilister / 1) Ryttare / 2) Cyklister / 3) Gående
+spre-0234 [På finlandssvenska] Vad menar en finlandssvensk med en skvär? | 0) En spårvagn / 1) Ett litet torg / 2) En gränd / 3) En kvadratmeter
+spre-0235 [På finlandssvenska] Vad kallas en dirigent på finlandssvenska? | 0) Musikdirektör / 1) Kapellmästare / 2) Taktpinne / 3) Orkesterfar
+spre-0236 [På mötet] Vad behöver den som ska vara någon annans ombud? | 0) En fullmakt / 1) En medalj / 2) Ett pass / 3) En examen
+spre-0237 [På scenen] Hur många musiker spelar i en kvartett? | 0) Fyra / 1) Tre / 2) Åtta / 3) Fem
+spre-0238 [På stan] Vilken del av en riddares utrustning är ordet skylt släkt med? | 0) Sporren / 1) Hjälmen / 2) Skölden / 3) Svärdet
+spre-0239 [I förbandslådan] Vad har gasbindan fått sitt namn av? | 0) En fransk läkare / 1) Lukten av gas / 2) En tunn tygsort / 3) En stad i Indien
+spre-0240 [Gamla ting] Vad lades ofta i botten på en spottkopp förr? | 0) Salt / 1) Tidningspapper / 2) Granris / 3) Sågspån
+spre-0241 [I trädgården] Vad var en colonus på latin, det ord som ligger bakom vår kolonilott? | 0) Trädgård / 1) Soldat / 2) Granne / 3) Odlare
+spre-0242 [I skolan] Vad gör den som skolkar? | 0) Håller sig borta från skolan / 1) Pratar under lektionen / 2) Fuskar på provet / 3) Skvallrar på andra
+spre-0243 [I släkten] Vad kunde syskonbarn betyda i äldre svenska? | 0) Dopbarn / 1) Halvsyskon / 2) Fosterbarn / 3) Kusin
+spre-0244 [I skogen] Vad ska veden i en kolmila göra när allt går rätt? | 0) Pyra / 1) Ruttna / 2) Frysa / 3) Brinna klart
+spre-0245 [Folk är folk] Vad är typiskt för en snobb? | 0) Glömmer allt / 1) Skrattar högt / 2) Sparar på allt / 3) Ser ner på andra
+spre-0246 [I talarstolen] Vad försöker en demagog vädja till hos publiken? | 0) Känslor och fördomar / 1) Humor och självironi / 2) Minnen från barndomen / 3) Logik och fakta
+spre-0247 [Gamla titlar] Vad kallades den kvinnliga motsvarigheten till en ungkarl? | 0) Amma / 1) Ungmö / 2) Husfru / 3) Hovdam
+spre-0248 [Från spanskan] Vad gjorde man med boskapen, enligt det spanska ord som troligen gett oss rodeo? | 0) Tämjde den / 1) Samlade in den / 2) Sålde den / 3) Jagade bort den
+spre-0249 [Därhemma] Vad betydde det latinska ord som de tidigaste kakelugnarna fick sitt namn efter? | 0) Värme / 1) Rök / 2) Vägg / 3) Kruka
+spre-0250 [På latin] Vad betyder latinets pessimus, som ligger bakom ordet pessimist? | 0) Mörk / 1) Ledsen / 2) Värst / 3) Rädd

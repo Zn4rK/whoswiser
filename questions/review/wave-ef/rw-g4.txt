@@ -1,0 +1,240 @@
+REWORD konb-0139: Vilket år fick Levi Strauss och Jacob Davis patent på nitförstärkta byxor? | options: 1873 / 1849 / 1901 / 1920 | correct: 1873
+   GIVES AWAY konf-0163: Varför sattes det nitar på jeans? → För att förstärka sömmarna
+   note: "nitförstärkta byxor" förklarar nitarna
+REWORD kone-0010: Inför vems besök prydde Vincent van Gogh sitt gula hus i Arles med blomstertavlor? | options: Edgar Degas / Claude Monets / Paul Gauguins / Paul Cézannes | correct: Paul Gauguins
+   GIVES AWAY kona-0076: I vilken stad i södra Frankrike hade van Gogh sin mest fruktbara period 1888? → Arles
+   note: van Goghs gula hus i Arles
+REWORD kone-0031: Varför målades fresken Yttersta domen i Sixtinska kapellet uppifrån och ned? | options: För att påven krävde det / För att han var höjdrädd / För att väggen var fuktig nedtill / För att slippa stänka på det färdiga | correct: För att slippa stänka på det färdiga
+   GIVES AWAY kona-0143: Vilken fresk målade Michelangelo på altarväggen i Sixtinska kapellet 1536–1541? → Yttersta domen
+   note: nämner fresken Yttersta domen i Sixtinska kapellet
+REWORD kone-0043: Vilken konstnär fick låna ut sina drag åt den grubblande Herakleitos i fresken Skolan i Aten? | options: Donatello / Botticelli / Michelangelo / Tizian | correct: Michelangelo
+   GIVES AWAY kona-0151: Vilka slags personer syns främst på freskon Skolan i Aten? → Grekiska filosofer
+   note: Herakleitos i Skolan i Aten ger grekiska filosofer
+REWORD kone-0044: Åt vilket håll pekar Platon i fresken Skolan i Aten? | options: Mot dörren / Mot sig själv / Nedåt / Uppåt | correct: Uppåt
+   GIVES AWAY kona-0151: Vilka slags personer syns främst på freskon Skolan i Aten? → Grekiska filosofer
+   note: Platon i Skolan i Aten ger grekiska filosofer
+REWORD kone-0054: Vad händer flera gånger i veckan med Bryssels lilla kissande staty Manneken Pis? | options: Den får sjunga / Den flyttas till ett nytt torg / Den kläs i kostym / Den målas om | correct: Den kläs i kostym
+   GIVES AWAY kona-0224: I vilken stad står den lilla bronsfontänen Manneken Pis? → Bryssel
+   note: nämner Bryssels Manneken Pis
+REWORD kone-0060: Vilket större verk var skulpturen Tänkaren först tänkt som en del av? | options: Borgarna i Calais / Triumfbågen / Helvetets portar / Livsfrisen | correct: Helvetets portar
+   GIVES AWAY kone-0223: Vilket av dessa berömda verk är en skulptur? → Tänkaren
+   note: kallar Tänkaren skulptur
+REWORD kone-0066: Vem sitter till häst mitt i Carl Milles Folkungabrunnen i Linköping? | options: Karl Knutsson / Gustav Vasa / Folke Filbyter / Birger jarl | correct: Folke Filbyter
+   GIVES AWAY kone-0230: Vad är Carl Milles särskilt känd för att ha skapat? → Fontäner
+   note: nämner Carl Milles Folkungabrunnen
+REWORD kone-0125: Vad kallas väggen med ikoner som avskiljer koret i en ortodox kyrka? | options: Ikonostas / Mandorla / Predikstol / Altarskåp | correct: Ikonostas
+   GIVES AWAY kona-0193: Vad kallas den kultbild som främst används inom de östortodoxa kyrkorna? → Ikon
+   note: "väggen med ikoner ... ortodox kyrka" ger Ikon
+REWORD kone-0193: Vilket rum i sitt hus i Arles gjorde Vincent van Gogh till motiv för tre berömda tavlor? | options: Badrummet / Vinkällaren / Köket / Sovrummet | correct: Sovrummet
+   GIVES AWAY kona-0076: I vilken stad i södra Frankrike hade van Gogh sin mest fruktbara period 1888? → Arles
+   note: van Goghs hus i Arles
+REWORD kone-0197: Vem målade Hipp, hipp, hurra!, där konstnärerna i Skagen firar runt ett bord? | options: Vilhelm Hammershøi / L.A. Ring / Christen Købke / P.S. Krøyer | correct: P.S. Krøyer
+   GIVES AWAY kul-0184: Vid vilken dansk ort samlades en känd konstnärskoloni kring bland andra P.S. Krøyer? → Skagen
+   note: konstnärerna i Skagen
+REWORD kone-0198: Vad dolde Anthonis van Dyck genom att måla den engelske kungen Karl I snett nedifrån? | options: Att kungen skelade / Att kungen haltade / Att kungen var kort / Att kungen var flintskallig | correct: Att kungen var kort
+   GIVES AWAY kona-0038: Vilken flamländsk målare blev hovmålare hos den engelske kungen Karl I? → Anthonis van Dyck
+   note: van Dyck målade Karl I
+REWORD kone-0199: Vad gör de fattiga kvinnorna i Jean-François Millets berömda målning från 1857? | options: Bakar bröd / Tvättar kläder i en å / Samlar kvarlämnad säd / Mjölkar kor | correct: Samlar kvarlämnad säd
+   GIVES AWAY kona-0052: Vem målade Axplockerskorna 1857? → Jean-François Millet
+   note: Axplockerskorna av Millet 1857 ger motivet
+REWORD kone-0202: Vad heter Carl Larssons bok från 1899 med akvareller av familjens hus i Sundborn? | options: Vår gård / Solsidan / Mitt liv / Ett hem | correct: Ett hem
+   GIVES AWAY kul-0177: I vilken by ligger Carl Larssons hem Lilla Hyttnäs? → Sundborn
+   note: Carl Larssons hus i Sundborn
+REWORD kone-0227: Hur omkom sagokonstnären John Bauer 1918? | options: Vid en fartygsolycka / I en hotellbrand / Vid en jaktolycka / I en tågkrasch | correct: Vid en fartygsolycka
+   GIVES AWAY kul-0179: Vilken svensk konstnär är känd för sina illustrationer till Bland tomtar och troll? → John Bauer
+   note: "sagokonstnären John Bauer"
+REWORD kone-0232: Vad gör graffitimålare oftast sina verk med? | options: Tuschpennor / Akvarellpenslar / Vaxkritor / Sprejburkar | correct: Sprejburkar
+   GIVES AWAY konc-0086: Vad kallas text och bilder som sprayas på murar, väggar och tåg, ofta olagligt? → Graffiti
+   note: "sprayas på murar" ger sprejburkar
+REWORD kone-0239: Vad betyder det franska ordet point, som gett pointillismen dess namn? | options: Pensel / Ljus / Poäng i spel / Punkt | correct: Punkt
+   GIVES AWAY kona-0069: Vad kallas Georges Seurats teknik att måla med små, nästan runda färgprickar? → Pointillism
+   note: nämner pointillismen och ordet point
+REWORD konf-0014: Vad skiljer ett helt valmat tak från ett vanligt sadeltak? | options: Det är täckt med gräs / Det saknar takpannor / Det sluttar åt alla fyra håll / Det är runt som en kupol | correct: Det sluttar åt alla fyra håll
+   GIVES AWAY konf-0015: Vilken takform är vanligast i traditionell svensk arkitektur? → Sadeltak
+   note: "vanligt sadeltak"
+REWORD konf-0047: Vad saknas helt på fasaden till Gaudís bostadshus Casa Milà? | options: Fönster / Plana ytor / Balkonger / Dörrar | correct: Plana ytor
+   GIVES AWAY konb-0026: Vad heter Gaudís bostadshus i Barcelona som också kallas La Pedrera? → Casa Milà
+   note: nämner Gaudís Casa Milà
+REWORD konf-0133: Vad liknar Oscar Niemeyers katedral i Brasília? | options: En tältduk / Ett ägg / En båt / En blomkrona | correct: En blomkrona
+   GIVES AWAY konb-0015: Vilken arkitekt ritade de flesta offentliga byggnaderna i Brasília? → Oscar Niemeyer
+   note: nämner Oscar Niemeyers katedral i Brasília
+REWORD konf-0159: Var i en jurta brinner elden? | options: Vid dörren / På taket / Längs väggen / Mitt i | correct: Mitt i
+   GIVES AWAY konb-0236: Vad kallas det slags tält som nomadfolk i bland annat Mongoliet använder som bostad? → Jurta
+   note: nämner jurta under Nomadliv
+REWORD konf-0169: Vad får manchestertyget sina ränder av? | options: Tryckt färg / Isydda snören / Pressade veck / Skuren lugg | correct: Skuren lugg
+   GIVES AWAY kond-0094: Vilken engelsk stad har på svenska gett namn åt ett bomullstyg med upphöjda ränder? → Manchester
+   note: nämner manchestertyget och dess ränder
+REWORD konf-0175: Vad finns i glaspyramiden på Louvrens gård i Paris? | options: Mona Lisas original / En fontän / Presidentens kontor / Entrén till museet | correct: Entrén till museet
+   GIVES AWAY konc-0130: I vilken stad ligger Louvren? → Paris
+   note: Louvrens gård i Paris
+REWORD konf-0186: Vad är en stilett, som har gett namn åt den höga smala klacken? | options: En sorts penna / En fågel / Ett stickvapen / Ett musikinstrument | correct: Ett stickvapen
+   GIVES AWAY konb-0238: Vad kallas en lång, smal skoklack på damskor? → Stilettklack
+   note: stilett gav namn åt smala klacken
+REWORD konf-0189: Var ska manchestertyget först ha tillverkats, trots sitt namn? | options: Birmingham / Leeds / Liverpool / Glasgow | correct: Leeds
+   GIVES AWAY kond-0094: Vilken engelsk stad har på svenska gett namn åt ett bomullstyg med upphöjda ränder? → Manchester
+   note: nämner manchestertyget
+REWORD konf-0227: Vad heter vävtekniken som ger ett fiskbensmönster i själva tyget? | options: Spetskypert / Damast / Satin / Tuskaft | correct: Spetskypert
+   GIVES AWAY kond-0088: Vad kallas mönstret som är vanligt i parkettgolv och påminner om skelettet av ett havsdjur? → Fiskbensmönster
+   note: nämner fiskbensmönster
+REWORD konf-0228: Vad är speciellt med en Polaroidkamera? | options: Den saknar lins / Den tar bara svartvitt / Bilden framkallas direkt / Den fungerar under vatten | correct: Bilden framkallas direkt
+   GIVES AWAY konb-0229: Vilket varumärke har blivit synonymt med direktbildskameror? → Polaroid
+   note: nämner Polaroidkamera
+REWORD konf-0245: Vad betyder det franska uttrycket haute couture ordagrant? | options: Snabb nål / Ny klänning / Hög sömnad / Dyrt tyg | correct: Hög sömnad
+   GIVES AWAY konb-0150: Vad kallas den högsta formen av sömnadskonst, med måttsydda plagg från exklusiva modehus? → Haute couture
+   note: nämner haute couture
+REWORD kop-0120: Vilken av kroppens funktioner hör gåshud egentligen till? | options: Temperaturregleringen / Matsmältningen / Balanssinnet / Immunförsvaret | correct: Temperaturregleringen
+   GIVES AWAY kope-0146: Vilken fågel har gett namn åt knottrorna man får på huden när man fryser? → Gåsen
+   note: nämner gåshud
+REWORD kopa-0039: Vilket protein svarar tillsammans med aktin för att musklerna kan dra ihop sig? | options: Myosin / Insulin / Elastin / Keratin | correct: Myosin
+   GIVES AWAY kope-0230: Vad gör en muskel när den arbetar? → Den drar ihop sig
+   note: "musklerna kan dra ihop sig"
+REWORD kopa-0107: Vad kallas de rör som för urinen från njurarna till urinblåsan? | options: Gallgångarna / Urinledarna / Urinrören / Lymfkärlen | correct: Urinledarna
+   GIVES AWAY kope-0233: Var samlas urinen innan man går på toaletten? → I urinblåsan
+   note: urin till urinblåsan (alternativt stryk kope-0233)
+REWORD kope-0021: Vad heter örats tredje hörselben, förutom hammaren och stigbygeln? | options: Städet / Sadeln / Tången / Filen | correct: Städet
+   GIVES AWAY vet-0012: Var i kroppen sitter stigbygeln? → I örat
+   note: örats hörselben, stigbygeln
+REWORD kope-0079: Vad betyder appendix vermiformis, namnet på blindtarmens bihang? | options: Dold tarm / Maskformigt bihang / Blind ficka / Böjt finger | correct: Maskformigt bihang
+   GIVES AWAY kope-0078: Vad är det egentligen som är inflammerat vid blindtarmsinflammation? → Blindtarmens bihang
+   note: "blindtarmens bihang"
+REWORD kope-0134: Hur många båggångar finns i vart och ett av balansorganen i innerörat? | options: Tre / En / Fem / Åtta | correct: Tre
+   GIVES AWAY kopb-0034: Vilken del av innerörat registrerar huvudets rörelser och ger yrsel när man snurrat länge? → Båggångarna
+   note: båggångar som balansorgan i innerörat
+REWORD kope-0140: Vad betyder det latinska namnet på skenbenet, tibia? | options: Stav / Spjut / Pelare / Flöjt | correct: Flöjt
+   GIVES AWAY kopa-0020: Vilket ben heter tibia på latin? → Skenbenet
+   note: säger att skenbenet heter tibia
+REWORD kope-0145: Vilken nytta har djur med päls av det som hos människan blir gåshud? | options: De blir svårare att se / De ser större ut / De svettas mindre / De springer snabbare | correct: De ser större ut
+   GIVES AWAY kope-0146: Vilken fågel har gett namn åt knottrorna man får på huden när man fryser? → Gåsen
+   note: nämner gåshud
+REWORD kope-0161: Vilken funktion har pigmentet melanin i huden? | options: Det dödar bakterier / Det läker sår / Det skyddar mot solens strålar / Det håller huden torr | correct: Det skyddar mot solens strålar
+   GIVES AWAY kop-0043: Vilket pigment är viktigast för att bestämma hudens färg? → Melanin
+   note: pigmentet melanin i huden
+REWORD kope-0163: Vad betyder det latinska ord som ligger bakom molar, namnet på de bakre kindtänderna? | options: Kvarn / Hammare / Kniv / Mur | correct: Kvarn
+   GIVES AWAY kopa-0201: Vad kallas de bakre kindtänderna med ett fackord? → Molarer
+   note: molar = bakre kindtänderna
+REWORD kope-0219: Vad finns i vardera näsborren som hjälper till att värma luften? | options: Näsklaffar / Näsband / Näsmusslor / Näskörtlar | correct: Näsmusslor
+   GIVES AWAY kope-0248: Vad händer med luften när man andas in genom näsan i stället för munnen? → Den värms och fuktas mer
+   note: näsan värmer luften
+REWORD kope-0222: Vilken uppgift har fontanellerna, öppningarna mellan skallbenen, när ett barn föds? | options: Skallen kan ändra form / Huvudet blir tyngre / Barnet kan höra bättre / Hjärnan får luft | correct: Skallen kan ändra form
+   GIVES AWAY kopa-0009: Vad kallas de mjuka, bindvävstäckta luckorna i ett nyfött barns kranium? → Fontaneller
+   note: nämner fontanellerna, öppningarna i skallen
+REWORD kopf-0020: Vad betyder det latinska ordet cras, som gömmer sig i prokrastinering? | options: Soffa / Aldrig / Långsam / I morgon | correct: I morgon
+   GIVES AWAY kopb-0240: Vad kallas vanemässigt uppskjutande av planerade uppgifter och beslut? → Prokrastinering
+   note: nämner prokrastinering
+REWORD kopf-0062: Vilket smärtstillande medel brukar man jämföra endorfin med? | options: Morfin / Penicillin / Paracetamol / Koffein | correct: Morfin
+   GIVES AWAY kop-0049: Vilket smärtlindrande ämne tillverkar kroppen själv, bland annat vid skratt och motion? → Endorfin
+   note: smärtstillande jämfört med endorfin
+REWORD kopf-0078: Vilken film med Robert De Niro och Robin Williams bygger på en bok av neurologen Oliver Sacks? | options: Rain Man / A Beautiful Mind / Gökboet / Uppvaknanden | correct: Uppvaknanden
+   GIVES AWAY kopb-0120: Vilken neurolog skrev boken Mannen som förväxlade sin hustru med en hatt? → Oliver Sacks
+   note: nämner neurologen Oliver Sacks
+REWORD kopf-0097: Hur många bröstkompressioner ger man mellan inblåsningarna vid hjärt-lungräddning på vuxna? | options: 100 / 5 / 15 / 30 | correct: 30
+   GIVES AWAY kopf-0098: Vad står förkortningen HLR för? → Hjärt-lungräddning
+   note: skriver ut hjärt-lungräddning
+REWORD kopf-0111: Var är barn med selektiv mutism oftast helt tysta? | options: I badkaret / Utanför hemmet / Hemma hos föräldrarna / När de leker ensamma | correct: Utanför hemmet
+   GIVES AWAY kopf-0112: Vad betyder det latinska ordet mutus, som finns i mutism? → Tyst
+   note: mutism = helt tysta
+REWORD kopf-0180: Vilken svensk läkare myntade begreppet Stockholmssyndromet? | options: Nils Bejerot / Lars Leksell / Johan Cullberg / Axel Munthe | correct: Nils Bejerot
+   GIVES AWAY kop-0044: Vilket psykologiskt begrepp fick sitt namn efter gisslandramat vid Norrmalmstorg 1973? → Stockholmssyndromet
+   note: nämner Stockholmssyndromet
+REWORD kopf-0234: Under vilka krig började man sortera skadade med triage? | options: Punska krigen / Napoleonkrigen / Korstågen / Världskrigen | correct: Napoleonkrigen
+   GIVES AWAY kopd-0143: Vad betyder det franska ord som gett namn åt triage? → Sortera
+   note: "sortera skadade med triage"
+REWORD kul-0026: Vem skapade skulpturen Tänkaren? | options: Michelangelo / Henry Moore / Auguste Rodin / Carl Milles | correct: Auguste Rodin
+   GIVES AWAY kone-0223: Vilket av dessa berömda verk är en skulptur? → Tänkaren
+   note: kallar Tänkaren skulptur (alternativt stryk kone-0223)
+REWORD kuna-0056: Vilken mätress fick från 1745 stort politiskt inflytande över Ludvig XV? | options: Madame du Barry / Madame de Pompadour / Madame de Maintenon / Diane de Poitiers | correct: Madame de Pompadour
+   GIVES AWAY kune-0083: Vilken kung fick Madame de Pompadour Élyséepalatset av 1753? → Ludvig XV
+   note: Says Madame de Pompadour was mistress of Ludvig XV, the answer of kune-0083.
+REWORD kund-0181: Vad heter det polska kröningssvärdet som visas på Wawel i Kraków? | options: Joyeuse / Curtana / Szczerbiec / Durendal | correct: Szczerbiec
+   GIVES AWAY kunf-0096: I vilken stad ligger Wawel, där många polska kungar är begravda? → Kraków
+   note: Mentions Wawel i Kraków
+REWORD kund-0236: I vilken amerikansk stad bosatte sig Golda Meirs familj när hon var barn? | options: Milwaukee / Chicago / Boston / New York | correct: Milwaukee
+   GIVES AWAY kune-0157: I vilket land växte Israels premiärminister Golda Meir upp från åtta års ålder? → USA
+   note: Says Golda Meir's family moved to an American city
+REWORD kune-0018: Vem blev USA:s president när William McKinley mördades 1901? | options: William Howard Taft / Grover Cleveland / Theodore Roosevelt / Woodrow Wilson | correct: Theodore Roosevelt
+   GIVES AWAY kunb-0160: Vilken amerikansk president mördades i Buffalo 1901? → William McKinley
+   note: States McKinley was assassinated 1901
+REWORD kune-0029: Hur beskrev Abraham Lincoln folkstyret i Gettysburgtalet? | options: Frihet, jämlikhet och broderskap / Bröd, fred och jord / Av folket, genom folket, för folket / Liv, frihet och lycka | correct: Av folket, genom folket, för folket
+   GIVES AWAY kunb-0154: Efter vilket slag höll Abraham Lincoln sitt berömda tal 1863? → Gettysburg
+   note: Names the Gettysburg speech
+REWORD kune-0078: Vad var premiärministern Edward Heath så skicklig på att han fick ett stipendium i Oxford? | options: Rodd / Schack / Orgelspel / Boxning | correct: Orgelspel
+   GIVES AWAY kund-0101: Vilken brittisk premiärminister var även seglare, musiker och författare? → Edward Heath
+   note: Names PM Edward Heath and his musicianship
+REWORD kune-0088: Vad avskaffades i Frankrike 1981, strax efter att François Mitterrand blivit president? | options: Francen / Värnplikten / Dödsstraffet / Adeln | correct: Dödsstraffet
+   GIVES AWAY kunb-0252: Vem var Frankrikes president 1981–1995? → François Mitterrand
+   note: States Mitterrand became president 1981
+REWORD kune-0090: Vilken sångerska och fotomodell gifte sig president Nicolas Sarkozy med 2008? | options: Françoise Hardy / Vanessa Paradis / Carla Bruni / Patricia Kaas | correct: Carla Bruni
+   GIVES AWAY kune-0227: Vem var Frankrikes president 2007–2012? → Nicolas Sarkozy
+   note: States Sarkozy was president in 2008
+REWORD kune-0098: Vad införde järnkanslern Bismarcks Tyskland på 1880-talet? | options: Allmän rösträtt för kvinnor / Sjukförsäkring / Sommartid / Fri universitetsutbildning | correct: Sjukförsäkring
+   GIVES AWAY kunb-0206: Vilken tysk statsman kallades järnkanslern? → Otto von Bismarck
+   note: Calls Bismarck järnkanslern
+REWORD kune-0100: Hur gammal var Konrad Adenauer när han blev Västtysklands förste förbundskansler? | options: 73 år / 53 år / 43 år / 63 år | correct: 73 år
+   GIVES AWAY kunb-0207: Vem blev Västtysklands förste förbundskansler 1949? → Konrad Adenauer
+   note: States Adenauer was West Germany's first chancellor
+REWORD kune-0114: Vilken fisk är det i maträtten Bismarckshering, uppkallad efter järnkanslern? | options: Torsk / Ål / Lax / Sill | correct: Sill
+   GIVES AWAY kunb-0206: Vilken tysk statsman kallades järnkanslern? → Otto von Bismarck
+   note: Says Bismarckshering is named after järnkanslern, giving Bismarck
+REWORD kune-0119: Vad blev Eleanor Roosevelt efter att hennes make, presidenten, hade dött 1945? | options: FN-delegat / Guvernör / Biskop / Domare i högsta domstolen | correct: FN-delegat
+   GIVES AWAY kund-0219: Vad hette Franklin D. Roosevelts hustru, som själv blev en känd politisk gestalt? → Eleanor
+   note: Eleanor Roosevelt, husband was president, died 1945
+REWORD kune-0141: Vad handlade Jawaharlal Nehrus fängelsebrev till dottern Indira om? | options: Astronomi / Världshistoria / Trädgårdsskötsel / Matlagning | correct: Världshistoria
+   GIVES AWAY kund-0225: Vilket efternamn hade Indira Gandhi när hon föddes? → Nehru
+   note: Calls Indira Nehru's daughter
+REWORD kune-0165: Vilken anrik institution valde in Senegals förre president, poeten Senghor, 1983? | options: Svenska Akademien / Franska akademien / Royal Society / Vatikanens bibliotek | correct: Franska akademien
+   GIVES AWAY kunb-0133: Vilket land fick poeten Léopold Sédar Senghor som sin förste president 1960? → Senegal
+   note: States Senghor was Senegal's president
+REWORD kune-0167: Vilket vapen ingår i betydelsen av Jomo Kenyattas antagna namn, Kenyas flammande …? | options: Båge / Spjut / Svärd / Sköld | correct: Spjut
+   GIVES AWAY kunb-0123: Vem betraktas som Kenyas landsfader och var landets förste president? → Jomo Kenyatta
+   note: Links Jomo Kenyatta's name to Kenya
+REWORD kune-0168: I vilken sport var Ugandas diktator Idi Amin mästare? | options: Boxning / Friidrott / Rugby / Simning | correct: Boxning
+   GIVES AWAY kunb-0128: Vem var Ugandas president och diktator 1971–1979? → Idi Amin
+   note: States Idi Amin was Uganda's dictator
+REWORD kune-0169: I vilket land levde Ugandas diktator Idi Amin efter sin flykt fram till sin död? | options: Frankrike / Saudiarabien / Kuba / Sydafrika | correct: Saudiarabien
+   GIVES AWAY kunb-0128: Vem var Ugandas president och diktator 1971–1979? → Idi Amin
+   note: States Idi Amin was Uganda's dictator
+REWORD kune-0172: Vad arbetade Hosni Mubarak som innan han blev Egyptens president? | options: Lärare / Pilot / Ingenjör / Domare | correct: Pilot
+   GIVES AWAY kunb-0251: Vem var Egyptens president från 1981 till 2011? → Hosni Mubarak
+   note: States Mubarak was Egypt's president
+REWORD kune-0180: Från vilket land hade den peruanske presidenten Alberto Fujimoris föräldrar utvandrat? | options: Filippinerna / Kina / Sydkorea / Japan | correct: Japan
+   GIVES AWAY kund-0161: Vem var Perus president mellan 1990 och 2000? → Alberto Fujimori
+   note: States Fujimori was Peru's president
+REWORD kune-0185: Vad är Juscelino Kubitschek, Brasiliens president 1956–1961, mest känd för att ha låtit bygga? | options: Huvudstaden Brasília / Kristusstatyn i Rio / Maracanãstadion / Panamakanalen | correct: Huvudstaden Brasília
+   GIVES AWAY kund-0160: Vem var Brasiliens president 1956–1961? → Juscelino Kubitschek
+   note: States Kubitschek was president 1956–1961
+REWORD kune-0190: Vad var Haitis diktator François Duvalier, kallad Papa Doc, till yrket? | options: Präst / Advokat / Läkare / Skådespelare | correct: Läkare
+   GIVES AWAY kund-0157: Vilken haitisk president kallades Papa Doc? → François Duvalier
+   note: Duvalier called Papa Doc
+REWORD kune-0193: Vad arbetade Eva Perón, Evita, med innan hon gifte sig med Juan Perón? | options: Flygvärdinna / Sjuksköterska / Lärare / Skådespelare | correct: Skådespelare
+   GIVES AWAY kunb-0184: Vilken argentinsk president var gift med Eva Perón, kallad Evita? → Juan Perón
+   note: States Evita married Juan Perón
+REWORD kune-0198: Vilket yrke hade Lech Wałęsa innan han blev Polens president? | options: Lokförare / Elektriker / Lärare / Skomakare | correct: Elektriker
+   GIVES AWAY kunb-0262: Vilken fackföreningsledare från varvet i Gdańsk blev Polens president 1990? → Lech Wałęsa
+   note: States Wałęsa became Poland's president
+REWORD kune-0202: Vad har Italiens presidentpalats i Rom, Quirinalpalatset, fått sitt namn efter? | options: En kulle / En kejsare / En påve / En flod | correct: En kulle
+   GIVES AWAY kunf-0100: Vilket palats i Rom har varit bostad åt både påvar, kungar och presidenter? → Kvirinalpalatset
+   note: States Quirinal is the presidential palace in Rome
+REWORD kune-0213: Vem efterträdde Angela Merkel som Tysklands förbundskansler 2021? | options: Joachim Gauck / Franz Josef Strauss / Olaf Scholz / Gerhard Schröder | correct: Olaf Scholz
+   GIVES AWAY kune-0212: Vem var Tysklands förbundskansler 2005–2021? → Angela Merkel
+   note: States Merkel was chancellor until 2021
+REWORD kune-0225: Vem tog över som brittisk premiärminister efter Tony Blair 2007? | options: David Cameron / James Callaghan / Gordon Brown / John Major | correct: Gordon Brown
+   GIVES AWAY kund-0103: Vilken Labourpolitiker var Storbritanniens premiärminister 1997–2007? → Tony Blair
+   note: States Blair was PM until 2007
+REWORD kune-0228: Vem vann det franska presidentvalet 2012 över Nicolas Sarkozy? | options: François Hollande / Lionel Jospin / Jacques Chirac / Dominique de Villepin | correct: François Hollande
+   GIVES AWAY kune-0227: Vem var Frankrikes president 2007–2012? → Nicolas Sarkozy
+   note: Shows Sarkozy was president until 2012
+REWORD kunf-0016: Vid vilken händelse 1527 försvarade påvens schweizergardister Peterskyrkan? | options: Slaget vid Pavia / Siciliens uppror / Roms skövling / Turkarnas belägring av Wien | correct: Roms skövling
+   GIVES AWAY kunf-0015: Från vilket land kommer soldaterna i påvens livgarde? → Schweiz
+   note: Says the pope's guard are Swiss
+REWORD kunf-0043: Süleyman kallades den magnifike i Europa. Vad kallades han hemma i Osmanska riket? | options: Lejonet / Lagstiftaren / Stjärnan / Muren | correct: Lagstiftaren
+   GIVES AWAY kunb-0039: Vilken osmansk sultan kallas ofta den magnifike? → Süleyman I
+   note: States Süleyman was called the magnificent
+REWORD kunf-0139: Hur många cigaretter om dagen ska Albaniens kung Zog ha rökt under en period? | options: 150 / 60 / 40 / 300 | correct: 150
+   GIVES AWAY kuna-0153: Vilket land styrde kung Zog I 1928–1939? → Albanien
+   note: Text says 'Albaniens kung Zog'.
+REWORD kunf-0146: Hur länge satt en doge i Venedig från början på sin post? | options: Tio år / Fyra år / Hela livet / Ett år | correct: Hela livet
+   GIVES AWAY kund-0062: Vilken titel bar statschefen i republiken Venedig? → Doge
+   note: Says Venice had a doge
+REWORD kunf-0147: Vems trupper gjorde slut på republiken Venedig och dess doger 1797? | options: Karl XII:s / Suleymans / Fredrik den stores / Napoleons | correct: Napoleons
+   GIVES AWAY kund-0062: Vilken titel bar statschefen i republiken Venedig? → Doge
+   note: Says Venice had doges

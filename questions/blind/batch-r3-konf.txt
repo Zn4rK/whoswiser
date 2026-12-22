@@ -1,0 +1,250 @@
+konf-0001 [Husets delar] Vad är en pilaster på en byggnad? | 0) En rund takkupol / 1) En platt väggpelare / 2) Ett spetsigt torn / 3) En utbyggd balkong
+konf-0002 [Under kyrkgolvet] Vad användes kyrkornas kryptor ursprungligen till? | 0) Matförråd / 1) Dop / 2) Gravar / 3) Bokförvaring
+konf-0003 [På italienska] Vad är en kampanil? | 0) Ett klocktorn / 1) En vinkällare / 2) En kyrkogård / 3) Ett dopkapell
+konf-0004 [Ur kyrkans historia] Vilken kyrklig handling var baptisterier byggda för? | 0) Vigsel / 1) Dop / 2) Begravning / 3) Bikt
+konf-0005 [Uppe på taket] Varifrån kommer namnet lanternin, det lilla fönstertornet på ett tak eller en kupol? | 0) Från ett ord för fågelbo / 1) Från ett ord för hatt / 2) Från ett ord för krona / 3) Från ett ord för lykta
+konf-0006 [Husets delar] Vad är ett burspråk? | 0) En sluttande källartrappa / 1) En öppning i ett innertak / 2) En gång mellan två hus / 3) En utbyggnad på en fasad
+konf-0007 [Husets delar] Vad saknar en så kallad fransk balkong? | 0) Räcke / 1) Golv att stå på / 2) Dörr / 3) Utsikt
+konf-0008 [Husets delar] Från vilken världsdel kommer ordet veranda? | 0) Australien / 1) Sydamerika / 2) Afrika / 3) Asien
+konf-0009 [Förr i Sverige] Vilken dryck har gett namn åt de snirkliga verandor som byggdes på svenska villor under 1800-talet? | 0) Punsch / 1) Champagne / 2) Saft / 3) Glögg
+konf-0010 [I trädgården] Vad ska helst växa över en klassisk pergola? | 0) Klängväxter / 1) Fruktträd / 2) Gräs / 3) Mossa
+konf-0011 [I romarnas hem] Vad fanns mitt i taket över atriet i ett fornromerskt hus? | 0) En öppning / 1) En skorsten / 2) En klocka / 3) En kupol av glas
+konf-0012 [På taket] Hur ser ett mansardtak ut? | 0) Det är helt platt / 1) Det lutar bara åt ett håll / 2) Det är format som en kon / 3) Det är brutet på mitten
+konf-0013 [På taket] Vilken möbel har gett namn åt taktypen som bara lutar åt ett håll? | 0) Spegelbordet / 1) Skrivpulpeten / 2) Vaggan / 3) Vilstolen
+konf-0014 [På taket] Vad skiljer ett helt valmat tak från ett vanligt sadeltak? | 0) Det är täckt med gräs / 1) Det saknar takpannor / 2) Det sluttar åt alla fyra håll / 3) Det är runt som en kupol
+konf-0015 [På taket] Vilken takform är vanligast i traditionell svensk arkitektur? | 0) Mansardtak / 1) Sadeltak / 2) Platt tak / 3) Pulpettak
+konf-0016 [Vid templet] Vad betyder det grekiska ordet tympanon, som är namnet på gavelfältet över en portal? | 0) Trumma / 1) Sköld / 2) Öga / 3) Panna
+konf-0017 [Rått och hugget] Vad kännetecknar en rusticerad fasad? | 0) Tunna träspån / 1) Grovt huggna, utskjutande stenar / 2) Målade landskap / 3) Blankt glaserat tegel
+konf-0018 [Vackra tak] Vad är stuck, som ofta pryder tak i gamla våningar, huvudsakligen gjort av? | 0) Bivax / 1) Papper / 2) Skiffer / 3) Gips
+konf-0019 [På borgen] Vad blev en vindbrygga när den hissades upp? | 0) En bur för fångar / 1) En båt / 2) En extra port / 3) En utkikspost
+konf-0020 [Räcken] Vilken blomma ligger bakom ordet balustrad, namnet på ett räcke med svarvade stolpar? | 0) Vallmons / 1) Liljans / 2) Granatäpplets / 3) Rosens
+konf-0021 [I klostret] Vad gjorde munkarna i klostrets refektorium? | 0) Skrev av böcker / 1) Tvättade sig / 2) Sov / 3) Åt
+konf-0022 [I kyrkan] Vad gör prästen i sakristian? | 0) Ringer i klockorna / 1) Klär om / 2) Håller predikan / 3) Döper barn
+konf-0023 [I kyrkan] Hur lång skulle en predikan vara enligt en svensk förordning från 1500-talet? | 0) Ungefär en halv dag / 1) Ungefär tre timmar / 2) Ungefär en timme / 3) Ungefär tio minuter
+konf-0024 [I moskén] Vad visar nischen som kallas mihrab i en moské? | 0) Tiden på dygnet / 1) Vägen ut / 2) Imamens ålder / 3) Bönens riktning
+konf-0025 [Längs Sidenvägen] Vad erbjöd en karavanseraj? | 0) Vård av sjuka soldater / 1) Mat och logi åt resande köpmän / 2) Teater för hovet / 3) Utbildning för präster
+konf-0026 [Stilsäkert] Vilken byggnadsstil kallas ibland spetsbågestil? | 0) Gotiken / 1) Funktionalismen / 2) Renässansen / 3) Rokokon
+konf-0027 [Svenska borgar] Vilken skånsk borg är känd för sin trappgavel? | 0) Trolleholm / 1) Malmöhus / 2) Glimmingehus / 3) Sofiero
+konf-0028 [Snirkligt] Vad liknar en volut, ornamentet på joniska kolonner? | 0) Ett kors / 1) En sköld / 2) En stjärna / 3) En spiral
+konf-0029 [Små änglar] Vad är putti i konsten? | 0) Flätade kransar / 1) Gyllene skålar / 2) Nakna små barn / 3) Vingade lejon
+konf-0030 [Sista biten] Var sitter slutstenen i en valvbåge? | 0) Under golvet / 1) Utanför bågen / 2) I mitten / 3) Längst ner till höger
+konf-0031 [Raka valv] Hur är ett tunnvalv format? | 0) Som en halv cylinder / 1) Som en uppochnedvänd trappa / 2) Som en halv kub / 3) Som en spetsig kon
+konf-0032 [Tak med fönster] Hur sitter fönstret i en takkupa? | 0) Under takfoten / 1) I takets lutning / 2) Lodrätt / 3) Liggande på nocken
+konf-0033 [Brittisk stil] Vilket kungahus har gett namn åt den engelska arkitekturstil som är vanlig i hus från 1500-talet? | 0) Windsor / 1) Tudor / 2) Hannover / 3) Stuart
+konf-0034 [Stilsäkert] I vilken stil är parlamentshuset i London byggt? | 0) Nygotik / 1) Jugend / 2) Barock / 3) Brutalism
+konf-0035 [Betong] Vem anses ha myntat uttrycket nybrutalism, i en skämtsam kommentar 1950? | 0) Ralph Erskine / 1) Gunnar Asplund / 2) Sven Markelius / 3) Hans Asplund
+konf-0036 [Stilsäkert] Vilken tids byggnader ville nyklassicismens arkitekter efterlikna? | 0) Medeltidens / 1) Stenålderns / 2) Vikingatidens / 3) Antikens
+konf-0037 [Runt om kyrkan] I vilken del av världen är fristående klockstaplar av trä mest typiska? | 0) Sydamerika / 1) Sydeuropa / 2) Skandinavien / 3) Indien
+konf-0038 [Vid ytterdörren] Vad är en farstukvist? | 0) En liten täckt utbyggnad vid ytterdörren / 1) En krok för ytterkläder / 2) En krans på dörren / 3) En trädgren över taket
+konf-0039 [I parken] Vilket slags lusthus blev populärt i romantikens engelska parker på 1700-talet? | 0) Egyptiska / 1) Isländska / 2) Kinesiska / 3) Mexikanska
+konf-0040 [På Manhattan] Vad gör många på Rockefeller Centers torg i New York på vintern? | 0) Kör hundspann / 1) Pimplar fisk / 2) Åker skridskor / 3) Bygger snöslott
+konf-0041 [Högt över staden] Vad gör företaget Petronas, som har gett namn åt två berömda tvillingtorn i Asien? | 0) Säljer olja / 1) Bygger hissar / 2) Flyger passagerare / 3) Tillverkar mobiler
+konf-0042 [Högt över staden] Var i Dubai ligger lyxhotellet Burj Al Arab? | 0) Ovanpå en flygplats / 1) På en konstgjord ö / 2) I en gammal hamnborg / 3) Mitt i öknen
+konf-0043 [Smeknamn på hus] Vilket smeknamn har skyskrapan Shanghai World Financial Center, med ett stort hål i toppen? | 0) Tandborsten / 1) Nyckelhålet / 2) Rivjärnet / 3) Kapsylöppnaren
+konf-0044 [Tempelruiner] Av vilken bergart är templet Angkor Vats synliga delar byggda? | 0) Granit / 1) Sandsten / 2) Skiffer / 3) Marmor
+konf-0045 [Kejsarens böner] Vad bad Kinas kejsare om i det runda bönehuset i Himmelens tempel i Peking? | 0) Seger i krig / 1) Ett långt liv / 2) En manlig arvinge / 3) Goda skördar
+konf-0046 [Gaudís Barcelona] Vad kallas Gaudís hus Casa Batlló i folkmun för fasadens skull? | 0) Huset av socker / 1) Huset av sand / 2) Huset av ben / 3) Huset av is
+konf-0047 [Gaudís Barcelona] Vad saknas helt på fasaden till Gaudís bostadshus Casa Milà? | 0) Fönster / 1) Plana ytor / 2) Balkonger / 3) Dörrar
+konf-0048 [I Barcelona] Vad var parken Parc Güell i Barcelona tänkt att bli från början? | 0) En kyrkogård / 1) En djurpark / 2) Ett bostadsområde / 3) Ett sjukhus
+konf-0049 [I Rom] Vad har det antika templet Pantheon i Rom använts som sedan 600-talet? | 0) Badhus / 1) Kyrka / 2) Fängelse / 3) Marknadshall
+konf-0050 [I Rom] Hur lång skulle den spiralformade reliefen på Trajanuskolonnen i Rom bli om den rullades ut? | 0) 200 meter / 1) 5 kilometer / 2) 20 meter / 3) 1 kilometer
+konf-0051 [Toppfigurer] Vem står staty högst upp på Trajanuskolonnen i Rom sedan 1588? | 0) Kejsar Augustus / 1) Aposteln Paulus / 2) Aposteln Petrus / 3) Kejsar Trajanus
+konf-0052 [Katedraler] I vilken italiensk stad står en gotisk katedral med 135 torn och omkring 3 500 statyer? | 0) Genua / 1) Neapel / 2) Milano / 3) Bologna
+konf-0053 [I Venedig] I vilken stil är Dogepalatset i Venedig byggt? | 0) Romansk / 1) Barock / 2) Gotisk / 3) Nyklassisk
+konf-0054 [Slott vid Loire] Vad är ovanligt med slottet Chenonceaus läge i Frankrike? | 0) En del av det går som en bro över floden / 1) Det är insprängt i en grotta / 2) Det står på en vulkan / 3) Det ligger under havsnivån
+konf-0055 [I Paris] Från vilket land kom arkitekten bakom Grande Arche i Paris? | 0) Brasilien / 1) Danmark / 2) USA / 3) Japan
+konf-0056 [I Paris] Vilket äldre monument är Grande Arche i Paris tänkt som en modern motsvarighet till? | 0) Eiffeltornet / 1) Notre-Dame / 2) Bastiljen / 3) Triumfbågen
+konf-0057 [I Paris] För vilka lät Ludvig XIV bygga det stora komplexet Les Invalides i Paris? | 0) Föräldralösa barn / 1) Hovets musiker / 2) Utländska sändebud / 3) Gamla och sjuka soldater
+konf-0058 [Vetenskap i kyrkan] Vad visade Léon Foucault upp i Panthéon i Paris 1851? | 0) Ett teleskop / 1) En luftballong / 2) En pendel / 3) En ångmaskin
+konf-0059 [Scen och spöken] Vilken berömd berättelse utspelar sig i det gamla operahuset i Paris, Palais Garnier? | 0) Ringaren i Notre-Dame / 1) Fantomen på Operan / 2) Mannen med järnmasken / 3) Skönheten och odjuret
+konf-0060 [Ebb och flod] Vad gör klosterberget Mont-Saint-Michel i Normandie till en ö då och då? | 0) Floden Seine / 1) Tidvattnet / 2) Snösmältningen / 3) En damm som öppnas
+konf-0061 [Broar] Vilken brittisk arkitekt var med och skapade den jättehöga Millaubron? | 0) David Chipperfield / 1) Richard Rogers / 2) Norman Foster / 3) James Stirling
+konf-0062 [Broar] Vad betyder namnet på bron Pont Neuf i Paris? | 0) Gamla bron / 1) Nya bron / 2) Kungens bron / 3) Nionde bron
+konf-0063 [Kapell med skatt] Vilken relik lät Ludvig IX bygga Sainte-Chapelle i Paris för? | 0) Den heliga gral / 1) Petrus nycklar / 2) Kristi törnekrona / 3) Noas ark
+konf-0064 [Kungligt] Vart ledde tunneln som den impopuläre prins George lät bygga från Royal Pavilion? | 0) Till stallet / 1) Till kyrkan / 2) Till stranden / 3) Till en krog
+konf-0065 [Kungligt] Vilken härskare påbörjade bygget av domkyrkan i Aachen och ligger begravd där? | 0) Karl den store / 1) Napoleon / 2) Otto von Bismarck / 3) Fredrik Barbarossa
+konf-0066 [Barock] I vilken tysk stad lät August den starke bygga barockpalatset Zwinger? | 0) Leipzig / 1) Hamburg / 2) München / 3) Dresden
+konf-0067 [I Wien] I vilken stad står den gotiska Stefansdomen? | 0) Wien / 1) Zürich / 2) Berlin / 3) Warszawa
+konf-0068 [I Portugal] I vilket land ligger det färgglada sagoslottet Pena, högt ovanför staden Sintra? | 0) Italien / 1) Portugal / 2) Spanien / 3) Kroatien
+konf-0069 [I Köpenhamn] Vem hedrar tegelkyrkan Grundtvigs Kirke i Köpenhamn? | 0) En polarforskare / 1) En drottning / 2) En präst och diktare / 3) En sjöhjälte
+konf-0070 [I Stockholm] Hur hög är Katarinahissen i Stockholm? | 0) 120 meter / 1) 85 meter / 2) 38 meter / 3) 12 meter
+konf-0071 [I Stockholm] Vem ritade Engelbrektskyrkan på Östermalm i Stockholm? | 0) Ferdinand Boberg / 1) Ragnar Östberg / 2) Lars Israel Wahlman / 3) Carl Westman
+konf-0072 [Försvarsverk] Vilken titel har landshövdingen i Kalmar län på köpet? | 0) Borgmästare i Kalmar / 1) Hertig av Småland / 2) Greve av Öland / 3) Ståthållare på Kalmar slott
+konf-0073 [I London] Vilket vardagligt föremål är pariserhjulet London Eye byggt som? | 0) En vattenkvarn / 1) Ett paraply / 2) En spinnrock / 3) Ett cykelhjul
+konf-0074 [I Berlin] Vad användes Brandenburger Tor i Berlin till när den byggdes? | 0) Teaterscen / 1) Stadsport / 2) Gravkammare / 3) Klocktorn
+konf-0075 [Broar] Vad var Karlsbron i Prag ensam om fram till 1841? | 0) Att ha gatlyktor / 1) Att leda över floden / 2) Att kräva inträde / 3) Att vara byggd av sten
+konf-0076 [Chicago] Vad kan besökare göra i attraktionen Tilt på 94:e våningen i Chicagos John Hancock Center? | 0) Åka rutschkana till gatan / 1) Hoppa i ett nät / 2) Gå på lina mellan två torn / 3) Luta sig ut från byggnaden
+konf-0077 [På Manhattan] Vilket hushållsredskap har gett namn åt skyskrapan Flatiron Building i New York? | 0) Strykjärnet / 1) Saxen / 2) Osthyveln / 3) Brödkniven
+konf-0078 [Höghus i Barcelona] Vilken form har kontorsskrapan Torre Glòries, tidigare Torre Agbar, i Barcelona? | 0) Pyramid / 1) Spiral / 2) Cylinder / 3) Kub
+konf-0079 [Tegel och tro] Vilken arkitekt ritade tegelkyrkorna Markuskyrkan i Björkhagen och Sankt Petri i Klippan? | 0) Peter Celsing / 1) Gunnar Asplund / 2) Sigurd Lewerentz / 3) Ragnar Östberg
+konf-0080 [Vinterkläder] Vad har snorkelparkasen fått sitt namn av? | 0) Den uppfanns vid havet / 1) Den tål att läggas i vatten / 2) Huvan går att stänga till ett litet rör / 3) Den bars av dykare
+konf-0081 [Byxor med historia] Vilka var chinosbyxorna sydda för när de först tillverkades på 1800-talet? | 0) Soldater / 1) Golfspelare / 2) Guldgrävare / 3) Sjömän
+konf-0082 [Förr under kjolen] Vilken del av kjolen skulle turnyren få att puta ut på 1870- och 1880-talen? | 0) Baksidan / 1) Fållen / 2) Höfterna / 3) Framsidan
+konf-0083 [Litet men viktigt] Vad är funktionen hos manschettknappar? | 0) Håller uppe strumporna / 1) Fäster slipsen vid skjortan / 2) Knäpper ihop kavajen / 3) Håller ihop skjortärmens ände
+konf-0084 [Mönstrat] Vilken kroppsdel hos ett djur har gett namn åt det svartvita tygmönstret som på engelska heter houndstooth? | 0) Hundens tand / 1) Kattens öga / 2) Hästens hov / 3) Tuppens klo
+konf-0085 [Fötterna först] Vad saknar en äkta tubsocka? | 0) Resår / 1) Tå / 2) Häl / 3) Färg
+konf-0086 [Skotskt] Hur hålls en kilt ihop? | 0) Med knappar / 1) Med hängslen / 2) Med ett spänne / 3) Med blixtlås
+konf-0087 [Festklädsel] Varför drog frackklädda herrar enligt traditionen på sig en rökrock, som gav smokingen dess namn? | 0) För att slippa frysa ute / 1) För att gömma tobaken / 2) För att fracken inte skulle lukta rök / 3) För att skydda mot glöd
+konf-0088 [Festklädsel] Varför har fracken kluvna skört baktill? | 0) Den var ett plagg för ryttare / 1) Den skulle svalka vid dans / 2) Den skulle spara tyg / 3) Den gömde ett svärd
+konf-0089 [Ur skyttegraven] Vilket krig är trenchcoatens namn, skyttegravsrock, knutet till? | 0) Andra världskriget / 1) Krimkriget / 2) Första världskriget / 3) Koreakriget
+konf-0090 [Hattparad] Varför heter panamahatten som den gör? | 0) Den liknar Panamas karta / 1) Den flätas i Panama / 2) Den bars av Panamas president / 3) Den fraktades via Panama
+konf-0091 [Hattparad] Vilket plagg kallas knall på finlandssvenska? | 0) Sockor / 1) Hängslen / 2) Plommonstop / 3) Gummistövlar
+konf-0092 [Med stela halsar] Vilka bar på 1500-talet de stora, veckade pipkragarna? | 0) Bara barn / 1) Bara kvinnor / 2) Både män och kvinnor / 3) Bara soldater
+konf-0093 [Accessoarer] Vad stoppade man in i en muff, den cylinderformade modeaccessoaren? | 0) Händerna / 1) Fötterna / 2) Pengarna / 3) Håret
+konf-0094 [På film] I vilken film kallas huvudpersonen Calvin Klein, eftersom namnet står på hans kalsonger? | 0) Pretty Woman / 1) Tillbaka till framtiden / 2) Top Gun / 3) Forrest Gump
+konf-0095 [Modeskapare] Vilken modeskapare gav Jean-Paul Gaultier hans första jobb, som assistent 1970? | 0) Christian Dior / 1) Pierre Cardin / 2) Hubert de Givenchy / 3) Paco Rabanne
+konf-0096 [Modeskapare] Vilken science fiction-film från 1997 med Bruce Willis har kostymer av Jean-Paul Gaultier? | 0) Armageddon / 1) Die Hard / 2) Det femte elementet / 3) Starship Troopers
+konf-0097 [Modeskapare] För vilket modehus var John Galliano länge chefsdesigner? | 0) Chanel / 1) Dior / 2) Prada / 3) Armani
+konf-0098 [Modeskapare] Vilken teknik experimenterade den japanske modeskaparen Issey Miyake särskilt med? | 0) Batik / 1) Plissering / 2) Virkning / 3) Läderarbete
+konf-0099 [Skor med hål] Efter vilken svensk idrottare fick tofflorna Crocs ett smeknamn i Sverige? | 0) Zlatan Ibrahimović / 1) Peter Forsberg / 2) Ingemar Stenmark / 3) Björn Borg
+konf-0100 [På catwalken] Vilken sorts klänningar är modeskaparen Vera Wang främst känd för? | 0) Dopklänningar / 1) Sommarklänningar / 2) Brudklänningar / 3) Isdansklänningar
+konf-0101 [Skofantaster] Vad är märket Jimmy Choo mest känt för? | 0) Skor / 1) Klockor / 2) Parfymer / 3) Slipsar
+konf-0102 [Skofantaster] På vilka öar är skodesignern Manolo Blahnik född? | 0) Balearerna / 1) Kanarieöarna / 2) Azorerna / 3) Kanalöarna
+konf-0103 [På catwalken] För vilken sport skapade den italienske markisen Emilio Pucci en uppmärksammad overall? | 0) Skidåkning / 1) Tennis / 2) Fäktning / 3) Segling
+konf-0104 [På catwalken] Vad heter Rei Kawakubos modemärke, med ett franskt namn som betyder som pojkar? | 0) Enfants Terribles / 1) Comme des Garçons / 2) Petit Bateau / 3) Prêt-à-Porter
+konf-0105 [Rutigt] Var satt det berömda rutmönstret från Burberry när det först användes 1924? | 0) På paraplyer / 1) Inuti trenchcoaten / 2) På handväskor / 3) På halsdukar
+konf-0106 [Ovanligt material] Varifrån kom gummit till de första sulorna från skomärket Dr. Martens? | 0) Gamla traktordäck / 1) Den brittiska flottan / 2) Det tyska flygvapnet / 3) En leksaksfabrik
+konf-0107 [Klart för start] Vilken sorts tröjor gjorde Lacoste till en början? | 0) Tenniströjor / 1) Cykeltröjor / 2) Badtröjor / 3) Skidtröjor
+konf-0108 [Modeskapare] Vad ville Christian Diors familj att han skulle bli? | 0) Diplomat / 1) Präst / 2) Officer / 3) Läkare
+konf-0109 [Tyg och tråd] Av vad är klassiskt tweedtyg gjort? | 0) Ylle / 1) Lin / 2) Silke / 3) Bomull
+konf-0110 [Kort och öppen] Vilket yrkes jacka är förebild för damplagget bolero? | 0) Sjömannens / 1) Piccolons / 2) Kockens / 3) Tjurfäktarens
+konf-0111 [Skor i höjden] Varför hade mongoliska ryttare klackar på sina skor? | 0) För bättre grepp i stigbygeln / 1) För att sparka hästen / 2) För att slippa snö i skorna / 3) För att se längre ut
+konf-0112 [I fokus] Vad reflekteras blixtljuset mot när någon får röda ögon på ett foto? | 0) Ögonlocket / 1) Näthinnan / 2) Tårvätskan / 3) Hornhinnan
+konf-0113 [Kamerateknik] Vilket djur har gett namn åt objektivet som ger en extremt vid, rund bild? | 0) Örnen / 1) Katten / 2) Grodan / 3) Fisken
+konf-0114 [Utan kamera] Hur gör man ett fotogram, en fotografisk bild helt utan kamera? | 0) Lägger föremål på fotopapper / 1) Håller linsen mot solen / 2) Fryser en filmrulle / 3) Målar på en spegel
+konf-0115 [Tidiga foton] På vilket material framträdde bilden i en dagerrotypi? | 0) En sten / 1) En träskiva / 2) En silverplåt / 3) Ett pergament
+konf-0116 [Bakom kameran] I vilket krig omkom fotografen Gerda Taro 1937? | 0) Vinterkriget / 1) Första världskriget / 2) Boerkriget / 3) Spanska inbördeskriget
+konf-0117 [Bakom kameran] Vilket kameramärke höll fotografen Henri Cartier-Bresson fast vid? | 0) Leica / 1) Canon / 2) Kodak / 3) Hasselblad
+konf-0118 [Från rymden] Från vilken omloppsbana togs den berömda bilden Jorduppgång 1968? | 0) Runt Venus / 1) Runt solen / 2) Runt månen / 3) Runt Mars
+konf-0119 [Lunchrast] Vad sitter de elva männen på i det berömda fotot Lunch atop a Skyscraper från 1932? | 0) En taknock / 1) En stege / 2) En hisskorg / 3) En stålbalk
+konf-0120 [Bakom kameran] Vad var fotografen Martin Parr känd för att skildra med starka färger och ironi? | 0) Gamla slott / 1) Massturism / 2) Vilda djur / 3) Krigets offer
+konf-0121 [Bakom kameran] Vilken actionfilm från 1971 regisserades av fotografen Gordon Parks? | 0) French Connection / 1) Dirty Harry / 2) Mitt namn är Shaft / 3) Bullitt
+konf-0122 [Bakom kameran] Vilken stads gator och hus tog Eugène Atget drygt 10 000 fotografier av? | 0) London / 1) Wien / 2) Paris / 3) New York
+konf-0123 [Vrid och luta] Vad gör man med kameran när man panorerar? | 0) Håller den upp och ner / 1) Vrider den i sidled / 2) Lägger den på marken / 3) Zoomar in
+konf-0124 [Djup i bilden] Vad krävs för att ett stereofoto ska ge djup i bilden? | 0) En bild för vart öga / 1) Extra tjockt papper / 2) Dubbel blixt / 3) Två olika färger
+konf-0125 [Kända symboler] Vad symboliserade ringarna på Michelingubben ursprungligen? | 0) Snöbollar / 1) Ostar / 2) Badringar / 3) Cykelslangar
+konf-0126 [Kända symboler] Vilket teckensystem ligger bakom formen på fredsmärket? | 0) Semafor / 1) Blindskrift / 2) Hieroglyfer / 3) Morse
+konf-0127 [Affischer] Vad betyder det latinska ord som ligger bakom ordet affisch? | 0) Ropa ut / 1) Fästa vid / 2) Måla stort / 3) Rulla ihop
+konf-0128 [Pocket] Hur mycket kostade en av förlaget Penguins första pocketböcker på 1930-talet? | 0) En guinea / 1) Fem pund / 2) En farthing / 3) Sixpence
+konf-0129 [Arkitekter] På vilken ö i Östersjön föddes den amerikanske arkitekten Louis Kahn? | 0) Bornholm / 1) Ösel / 2) Gotland / 3) Rügen
+konf-0130 [Arkitekter] Vilken stads fredscentrum blev den japanske arkitekten Kenzo Tanges genombrott? | 0) Hiroshima / 1) Nagasaki / 2) Kyoto / 3) Osaka
+konf-0131 [Arkitekter] Vad betyder det påhittade efternamnet Hundertwasser på svenska? | 0) Hundra väggar / 1) Hundvatten / 2) Hundra drömmar / 3) Hundra vatten
+konf-0132 [Arkitekter] Vilket smeknamn fick arkitekten Zaha Hadid för sina böljande byggnader? | 0) Linjens lejon / 1) Betongens moder / 2) Vindens dotter / 3) Kurvans drottning
+konf-0133 [Arkitekter] Vad liknar Oscar Niemeyers katedral i Brasília? | 0) En tältduk / 1) Ett ägg / 2) En båt / 3) En blomkrona
+konf-0134 [Kupoler] Vilken sorts byggnader blev Buckminster Fuller berömd för? | 0) Underjordiska bunkrar / 1) Flytande hotell / 2) Roterande torn / 3) Geodetiska kupoler
+konf-0135 [Nya Paris] Vad är baron Haussmann känd för att ha gjort med Paris på 1800-talet? | 0) Rivit och byggt om staden / 1) Målat stadens kyrkor / 2) Ritat Eiffeltornet / 3) Belägrat staden
+konf-0136 [Arkitekter] Vilket rikes store arkitekt var Mimar Sinan? | 0) Kejsardömet Kina / 1) Mogulriket / 2) Osmanska riket / 3) Romarriket
+konf-0137 [Svenska arkitekter] Hur kom den brittiske arkitekten Ralph Erskine till Sverige 1939, enligt berättelsen? | 0) Med cykel och sovsäck / 1) Med luftballong / 2) I egen segelbåt / 3) Till fots från Trelleborg
+konf-0138 [Svenska arkitekter] Vilken saluhall i Stockholm ritade Isak Gustaf Clason tillsammans med Kasper Salin? | 0) Östermalms saluhall / 1) Söderhallarna / 2) Hötorgshallen / 3) Teatern i Ringen
+konf-0139 [Svenska arkitekter] Vad blev den svenske officeren och arkitekten Fredrik Blom känd för på 1800-talet? | 0) Kyrkor av is / 1) Flyttbara trähus / 2) Undervattenstunnlar / 3) Skyskrapor av stål
+konf-0140 [I skyn] I vilken amerikansk stad grundades arkitektbyrån som ritade Burj Khalifa? | 0) Houston / 1) New York / 2) Los Angeles / 3) Chicago
+konf-0141 [I skyn] Vad uppfann Elisha Otis som gjorde hissar trygga att åka i? | 0) En broms som stoppar fallande hissar / 1) En hissknapp med ljus / 2) En nödtelefon / 3) En hiss av glas
+konf-0142 [Kyrktorn] Vilken kyrka tog 2025 över titeln världens högsta efter tyska Ulmer Münster? | 0) Kölnerdomen / 1) Peterskyrkan / 2) Sagrada Família / 3) Notre-Dame
+konf-0143 [Lerhus] Vad händer med den västafrikanska staden Djenné, känd för sina lerhus, under regnperioden? | 0) Den blir en ö / 1) Den täcks av tält / 2) Den målas om / 3) Den överges helt
+konf-0144 [Trappor] Vilket lands pengar betalade bygget av Spanska trappan på 1720-talet? | 0) Österrikes / 1) Spaniens / 2) Portugals / 3) Frankrikes
+konf-0145 [Nio runt] Hur många klot består monumentet Atomium i Bryssel av? | 0) Tolv / 1) Tre / 2) Nio / 3) Fem
+konf-0146 [Nio runt] Vilken religion har byggt det blomformade indiska Lotustemplet? | 0) Bahá'í / 1) Hinduismen / 2) Buddhismen / 3) Sikhismen
+konf-0147 [Runda hus] I vilket land hittar man trulli, runda stenhus med kägelformat tak? | 0) Italien / 1) Grekland / 2) Irland / 3) Marocko
+konf-0148 [Stora ord] Vad ville barockens byggherrar framför allt att deras hus skulle göra med betraktaren? | 0) Skrämma bort / 1) Lugna / 2) Roa / 3) Överväldiga
+konf-0149 [Stilsäkert] Vad betyder det tyska ordet Jugend, som har gett namn åt en konststil? | 0) Frihet / 1) Ungdom / 2) Skönhet / 3) Blomma
+konf-0150 [Stilsäkert] Vad är art déco en förkortning av? | 0) Art découpé / 1) Art décomposé / 2) Art décontracté / 3) Art décoratif
+konf-0151 [Kolonner] Vilken av de grekiska kolonnerna har det enklaste kapitälet? | 0) Den komposita / 1) Den korintiska / 2) Den doriska / 3) Den joniska
+konf-0152 [Kolonner] Vad är entasis hos antika kolonner? | 0) En svag utbuktning / 1) En röd bemålning / 2) En lutning inåt / 3) En lodrät springa
+konf-0153 [Tempel] Vad kämpar lapiterna mot på några av reliefplattorna från Parthenon? | 0) Kentaurer / 1) Lejon / 2) Drakar / 3) Cykloper
+konf-0154 [Tempel] Vilken form har en klassisk fronton, gaveln ovanför ett grekiskt tempels kolonner? | 0) Kvadrat / 1) Triangel / 2) Halvmåne / 3) Cirkel
+konf-0155 [Kyrkans ord] Vad betyder det grekiska ordet cathedra, som ligger bakom ordet katedral? | 0) Klocka / 1) Himmel / 2) Lärostol / 3) Kors
+konf-0156 [Kyrkans ord] Vad är det ofta tolv av i en synagoga, för de tolv judiska stammarnas skull? | 0) Dörrar / 1) Trappsteg / 2) Fönster / 3) Kolonner
+konf-0157 [Kyrkans ord] Vad betyder det latinska ord som gett oss ordet kloster? | 0) Högt berg / 1) Gudomlig boning / 2) Inhägnat område / 3) Tyst hus
+konf-0158 [Tornhus] Vad är ovanligt med antalet våningar i kinesiska pagoder? | 0) Det är alltid jämnt / 1) Det är oftast udda / 2) Det är hemligt / 3) Det är alltid tio
+konf-0159 [Nomadliv] Var i en jurta brinner elden? | 0) Vid dörren / 1) På taket / 2) Längs väggen / 3) Mitt i
+konf-0160 [Naturliga tak] Vilket material används ofta till stråtak, förutom halm? | 0) Läder / 1) Vass / 2) Kork / 3) Bark
+konf-0161 [Naturliga tak] Vilken sorts växt är vanlig på moderna gröna tak? | 0) Bambu / 1) Solrosor / 2) Sedum / 3) Tulpaner
+konf-0162 [Fönster] Varför behövde fönster förr i tiden ha spröjs? | 0) Man behövde fästa gardiner / 1) Man ville hålla tjuvar ute / 2) Man trodde att det gav tur / 3) Man kunde inte göra stora rutor
+konf-0163 [Tåliga byxor] Varför sattes det nitar på jeans? | 0) För att visa priset / 1) För att hålla fast hängslen / 2) För att göra dem tyngre / 3) För att förstärka sömmarna
+konf-0164 [Badmode] Var har man hittat 1 700 år gamla mosaiker av kvinnor i något som liknar bikini? | 0) På Kreta / 1) På Sicilien / 2) I Egypten / 3) I Pompeji
+konf-0165 [Kortkort] Vilken frukt var artisten Joséphine Bakers berömda minikjol gjord av i plyschversion? | 0) Körsbär / 1) Apelsiner / 2) Vindruvor / 3) Bananer
+konf-0166 [Platådansen] Vad är utmärkande för platåskor? | 0) Hög snörning / 1) Spetsig tå / 2) Tjock sula / 3) Öppen häl
+konf-0167 [Accessoarer] Vad kunde ordet halsduk också betyda i början av 1900-talet? | 0) Hängslen / 1) Halsband / 2) Slips / 3) Krage
+konf-0168 [Accessoarer] Vad saknar en vanlig cape? | 0) Fåll / 1) Ärmar / 2) Halsöppning / 3) Baksida
+konf-0169 [Randigt] Vad får manchestertyget sina ränder av? | 0) Tryckt färg / 1) Isydda snören / 2) Pressade veck / 3) Skuren lugg
+konf-0170 [Arbetarjacka] Vad var kavajen från början? | 0) En arbetsjacka / 1) En krigsrustning / 2) Ett underplagg / 3) En nattdräkt
+konf-0171 [På film] Vad ersatte på 1990-talet allt oftare tecknade bilder på filmaffischer? | 0) Kartor / 1) Abstrakta mönster / 2) Bara text / 3) Fotografier av skådespelarna
+konf-0172 [Affischkonst] Vilken tryckteknik gjorde Jules Chéret till pionjär för den färgstarka reklamaffischen? | 0) Screentryck / 1) Litografi / 2) Träsnitt / 3) Kopparstick
+konf-0173 [Affischer] Vad skulle den amerikanska affischen We Can Do It! från 1943 göra? | 0) Locka turister / 1) Värva soldater / 2) Sälja symaskiner / 3) Stärka arbetsmoralen
+konf-0174 [Berömda skyltar] Vad gjorde Hollywoodskylten reklam för när den restes 1923? | 0) Bostäder / 1) En restaurang / 2) En biograf / 3) Solkräm
+konf-0175 [Glas och metall] Vad finns i glaspyramiden på Louvrens gård i Paris? | 0) Mona Lisas original / 1) En fontän / 2) Presidentens kontor / 3) Entrén till museet
+konf-0176 [Slott på låtsas] Hur var det första Kina slott i Drottningholm byggt? | 0) I järn, gjutet i Kina / 1) I glas, blåst i Småland / 2) I sten, huggen på plats / 3) I trä, och monterat i förväg
+konf-0177 [Ljus i natten] Vad var flygfyrar till för i flygets barndom? | 0) Att lysa upp hangarer / 1) Att märka ut luftleder / 2) Att värma upp motorer / 3) Att skrämma fåglar
+konf-0178 [I trädgården] Vad gjorde man i ett orangeri på slotten förr? | 0) Spelade kammarmusik / 1) Skyddade växter från vintern / 2) Målade porträtt / 3) Lagrade vin
+konf-0179 [Steg för steg] Vad kallas den lodräta delen mellan två trappsteg? | 0) Plansteg / 1) Mellansteg / 2) Vangstycke / 3) Sättsteg
+konf-0180 [Upp med byxorna] När uppfanns de moderna hängslena, enligt historien av Albert Thurston? | 0) 1820 / 1) 1620 / 2) 1720 / 3) 1920
+konf-0181 [Hattparad] Vilket djur gav filten till de första Stetsonhattarna? | 0) Prärievargen / 1) Bisonoxen / 2) Bävern / 3) Kaninen
+konf-0182 [Sommarskor] Vad gjordes de forntida egyptiska flip-flopsen av? | 0) Kork och läder / 1) Lera och halm / 2) Papyrus och palmblad / 3) Bomull och vax
+konf-0183 [Underkläder] Vilken sport har gett boxershortsen deras namn? | 0) Rodd / 1) Fäktning / 2) Boxning / 3) Brottning
+konf-0184 [Knuten rätt] Hur knyts en fluga? | 0) Som en pålstek / 1) Som en skoknut / 2) Som en slipsknut / 3) Som en råbandsknop
+konf-0185 [På dansgolvet] Vad är en balettdansares tutu gjord av? | 0) Tyll / 1) Läder / 2) Sammet / 3) Ylle
+konf-0186 [Vassa skor] Vad är en stilett, som har gett namn åt den höga smala klacken? | 0) En sorts penna / 1) En fågel / 2) Ett stickvapen / 3) Ett musikinstrument
+konf-0187 [Arbetskläder] Vilken metall finns i förkläden som skyddar mot röntgenstrålning? | 0) Bly / 1) Silver / 2) Koppar / 3) Aluminium
+konf-0188 [Morgonstund] Vilka bar redan på medeltiden plagg som påminner om dagens huvtröja? | 0) Riddare / 1) Kockar / 2) Sjömän / 3) Munkar
+konf-0189 [Mönstrat] Var ska manchestertyget först ha tillverkats, trots sitt namn? | 0) Birmingham / 1) Leeds / 2) Liverpool / 3) Glasgow
+konf-0190 [Minnen] Vad brukar det finnas plats för bredvid bilderna i ett klassiskt fotoalbum? | 0) Pressade blommor / 1) Frimärken / 2) Negativ / 3) Text
+konf-0191 [Skyltat] Var brukar en skyltdocka stå? | 0) I provhytten / 1) I omklädningsrummet / 2) I skyltfönstret / 3) I skolbänken
+konf-0192 [Runda ord] Vilken form har en klassisk kupol? | 0) Prisma / 1) Halvklot / 2) Kon / 3) Kub
+konf-0193 [Högt i tak] I vilket land uppstod den gotiska stilen? | 0) Frankrike / 1) Italien / 2) Sverige / 3) Spanien
+konf-0194 [Bitar av bild] Hur gamla är de äldsta kända mosaikerna, minst? | 0) 500 år / 1) 50 000 år / 2) 5 000 år / 3) 1 000 år
+konf-0195 [Bågar] Vilka utvecklade den murade valvbron, föregångaren till dagens bågbroar? | 0) Fenicierna / 1) Romarna / 2) Inkafolket / 3) Vikingarna
+konf-0196 [Mjuk start] Vad ersatte slottet när kungar och furstar inte längre behövde försvara sig bakom tjocka murar? | 0) Katedralen / 1) Klostret / 2) Borgen / 3) Rådhuset
+konf-0197 [Fri från vägg] Vad händer med ett hus om man tar bort en vanlig balkong? | 0) Grunden rubbas / 1) Det förlorar sitt stöd / 2) Det står lika stadigt / 3) Taket sjunker
+konf-0198 [Broar] Vilken typ av bro är den höga Millaubron? | 0) Klaffbro / 1) Bågbro / 2) Pontonbro / 3) Snedkabelbro
+konf-0199 [Stilsäkert] Vad var ordet rokoko när det först användes om 1700-talets konst? | 0) Religiöst / 1) Kungligt / 2) Hemligt / 3) Nedsättande
+konf-0200 [Kända symboler] Vad vill Onkel Sam på den berömda affischen från 1917 med orden I want you? | 0) Sälja läsk / 1) Värva soldater / 2) Vinna presidentvalet / 3) Samla in skrot
+konf-0201 [Modedockor] Varför skickades små modedockor i trä mellan Europas hov förr i tiden? | 0) För att roa prinsessorna / 1) För att visa det senaste modet / 2) För att fira bröllop / 3) För att smuggla brev
+konf-0202 [Kunglig ombyggnad] Vilket lands arkitektur gjorde starkt intryck på Isak Gustaf Clason under en resa 1883? | 0) Skottlands / 1) Spaniens / 2) Rysslands / 3) Egyptens
+konf-0203 [Kontorslandskap] Vad är arkitekten Santiago Calatrava utbildad till, förutom arkitekt? | 0) Pianist / 1) Ingenjör / 2) Jurist / 3) Läkare
+konf-0204 [Kungligt] Vilken orden håller sina ceremonier i Windsor Castle? | 0) Hederslegionen / 1) Gyllene skinnets orden / 2) Strumpebandsorden / 3) Serafimerorden
+konf-0205 [Vems hus?] Vad ägde familjen Kaufmann, som lät Frank Lloyd Wright rita huset Fallingwater? | 0) Ett varuhus / 1) Ett filmbolag / 2) En bank / 3) En cirkus
+konf-0206 [Fönsterputsning] Ungefär hur lång tid tar det att putsa alla fönster på Transamerica-pyramiden i San Francisco? | 0) En dag / 1) En vecka / 2) Tre år / 3) En månad
+konf-0207 [Miljonärens borg] Vad hade William Randolph Hearst, som lät bygga Hearst Castle i Kalifornien, tjänat sina pengar på? | 0) Tidningar / 1) Järnvägar / 2) Olja / 3) Tuggummi
+konf-0208 [Kolsvart förr] Vad eldade man med i det jättelika Battersea Power Station i London? | 0) Ved / 1) Olja / 2) Torv / 3) Kol
+konf-0209 [Present med haken] Vilket land gav Kulturpalatset i Warszawa i gåva till polackerna på 1950-talet? | 0) Frankrike / 1) Sovjetunionen / 2) Kina / 3) USA
+konf-0210 [Träkyrkor] Vad är friluftsmuseet på ön Kizji i sjön Onega berömt för? | 0) Kyrkor av trä / 1) Hus av is / 2) Tält av skinn / 3) Slott av sten
+konf-0211 [Vilken form!] Hur många hörn har Fredrik II:s märkliga slott Castel del Monte i Italien? | 0) Tolv / 1) Fyra / 2) Åtta / 3) Sex
+konf-0212 [Teater under tak] Vilken arkitekt ritade Teatro Olimpico i Vicenza som sitt sista verk? | 0) Michelangelo / 1) Francesco Borromini / 2) Andrea Palladio / 3) Filippo Brunelleschi
+konf-0213 [Billigt boende] Vad betalar hyresgästerna i Fuggeriet, det tyska bostadsområdet från 1516, fortfarande per år? | 0) Mindre än en euro / 1) Tusen euro / 2) Hundra euro / 3) En månadslön
+konf-0214 [Hästskon] Vilken form har det kända bostadshuset Hufeisensiedlung i Berlin? | 0) Kors / 1) Hästsko / 2) Hjärta / 3) Stjärna
+konf-0215 [Mitt på torget] Vilken sorts butiker är Place Vendôme i Paris känt för? | 0) Leksaksaffärer / 1) Juvelerare / 2) Fiskhandlare / 3) Bokhandlar
+konf-0216 [Skulpturer ute] Vad föreställer nästan alla skulpturer i den norska Vigelandsparken? | 0) Djur / 1) Människor / 2) Båtar / 3) Träd
+konf-0217 [Ute på taket] Vad finns på taket till köpcentret Emporia i Malmö? | 0) En landningsbana / 1) En skidbacke / 2) En djurpark / 3) En park
+konf-0218 [Lyxhem] Vem samlade de 50 000 föremålen i Hallwylska palatset i Stockholm? | 0) Hedvig Eleonora / 1) Wilhelmina von Hallwyl / 2) Selma Lagerlöf / 3) Karin Larsson
+konf-0219 [Is och ljus] Vilken geometrisk form bildar den norska Ishavskatedralen med sina betongelement? | 0) Cirkel / 1) Kvadrat / 2) Triangel / 3) Spiral
+konf-0220 [Rester blir fest] Vad var lapptekniken från början ett sätt att göra? | 0) Ta vara på tygrester / 1) Lära sig alfabetet / 2) Räkna släktingar / 3) Dölja fattigdom
+konf-0221 [Uniformer] Var på en uniform sitter epåletterna? | 0) På mössan / 1) På axlarna / 2) På knäna / 3) Runt midjan
+konf-0222 [Randiga byxor] Var sitter revärerna på ett par frackbyxor? | 0) Runt midjan / 1) Längs byxbenens sidor / 2) På bakfickorna / 3) Nedtill vid skorna
+konf-0223 [Breda axlar] Under vilket årtionde var stora axelvaddar på modet? | 0) 1980-talet / 1) 1960-talet / 2) 1920-talet / 3) 2010-talet
+konf-0224 [Smink] Vad användes som läppstift i det gamla Egypten? | 0) Röd ockra / 1) Krossade rubiner / 2) Rött vin / 3) Rödbetssaft
+konf-0225 [Smycken] Vad behöver man inte ha för att kunna bära clips? | 0) Långt hår / 1) Hål i öronen / 2) Tillstånd / 3) Örsnibbar
+konf-0226 [Upptäckt!] Var upptäcktes supermodellen Kate Moss när hon var 14 år? | 0) På en konsert / 1) På en flygplats / 2) I en simhall / 3) I en skoaffär
+konf-0227 [Fiskben] Vad heter vävtekniken som ger ett fiskbensmönster i själva tyget? | 0) Spetskypert / 1) Damast / 2) Satin / 3) Tuskaft
+konf-0228 [Gammaldags glas] Vad är speciellt med en Polaroidkamera? | 0) Den saknar lins / 1) Den tar bara svartvitt / 2) Bilden framkallas direkt / 3) Den fungerar under vatten
+konf-0229 [Leksakskameror] Vad uppskattar lomografer med sina enkla plastkameror? | 0) Felen i bilderna / 1) Den tysta slutaren / 2) Den perfekta skärpan / 3) Den långa zoomen
+konf-0230 [Lampor] Vad ska en lampskärm hindra, förutom att man bränner sig på lampan? | 0) Att man bländas / 1) Att lampan surrar / 2) Att glaset blir dammigt / 3) Att strömmen bryts
+konf-0231 [Lampor] Vad skulle medeltida ljuskronor i kyrkor föreställa? | 0) Betlehemsstjärnan / 1) Noas ark / 2) Det himmelska Jerusalem / 3) Solen
+konf-0232 [Kontorsliv] Vad kan man göra med sitsen på en kontorsstol men inte på en vanlig stol? | 0) Vika ihop den / 1) Snurra den / 2) Vända den upp och ner / 3) Värma den
+konf-0233 [Stilrent] I vilket land ligger Mies van der Rohes berömda Villa Tugendhat? | 0) Nederländerna / 1) Tjeckien / 2) Tyskland / 3) Schweiz
+konf-0234 [Vid vattnet] Vad har det sagolika slottet i tyska Schwerin använts som sedan 1990? | 0) Fängelse / 1) Lyxhotell / 2) Delstatsparlament / 3) Spelkasino
+konf-0235 [Skotska borgar] Vad var kullen som Stirling Castle i Skottland står på en gång i tiden? | 0) En vulkan / 1) En ö i havet / 2) En soptipp / 3) En gravhög
+konf-0236 [Trädgårdskonst] I vilken stad nära Rom ligger renässanspalatset Villa d'Este med sin världsberömda trädgård? | 0) Ostia / 1) Tivoli / 2) Siena / 3) Frascati
+konf-0237 [Sitt så här] Varför har skosnören hårda dubbar i ändarna? | 0) För att hålla värmen / 1) För att låta när man går / 2) För att lättare träs i hålen / 3) För att väga ned rosetten
+konf-0238 [Knäpp!] Vilket är det äldsta sättet att fästa en knapp i tyget? | 0) Med fyra hål / 1) Med lim / 2) Med ett magnetlås / 3) Med en ögla på baksidan
+konf-0239 [Hel eller delad] Vad skiljer en klänning från en kjol? | 0) Klänningen är alltid längre / 1) Klänningen täcker också överkroppen / 2) Klänningen saknar söm / 3) Klänningen har alltid ärmar
+konf-0240 [Högt och varmt] Vad skiljer stövlar från vanliga skor? | 0) Tjock sula / 1) Höga skaft / 2) Vaxat läder / 3) Rund tå
+konf-0241 [Vita kläder] Vilken uppfinning gjorde det gamla strumpebandet nästan onödigt? | 0) Tryckknappen / 1) Blixtlåset / 2) Resåren / 3) Säkerhetsnålen
+konf-0242 [Utan slutstation] På vilken gata på Manhattan ligger järnvägsstationen Grand Central Terminal? | 0) Canal Street / 1) 125th Street / 2) Wall Street / 3) 42nd Street
+konf-0243 [Raka linjer] Hur ser taket ut på ett typiskt funkishus? | 0) Spetsigt / 1) Platt / 2) Kupolformat / 3) Trappformat
+konf-0244 [Svensk stil] Vilken tids dekorationer inspirerade den gustavianska stilen? | 0) Barockens / 1) Vikingatidens / 2) Antikens / 3) Medeltidens
+konf-0245 [På franska] Vad betyder det franska uttrycket haute couture ordagrant? | 0) Snabb nål / 1) Ny klänning / 2) Hög sömnad / 3) Dyrt tyg
+konf-0246 [På franska] I vilken stad grundades haute couturen på 1800-talet? | 0) Paris / 1) London / 2) Milano / 3) New York
+konf-0247 [Regnigt] Vilka har särskilt stor nytta av en regnponcho? | 0) Löpare / 1) Simmare / 2) Skidåkare / 3) Cyklister
+konf-0248 [Tätt och töjbart] Vad betyder det engelska ord som har gett plagget tights dess namn? | 0) Tätt åtsittande / 1) Lätt som luft / 2) Mjuk och varm / 3) Snabb och stark
+konf-0249 [På naglarna] Vad kräver gellack på naglarna för att torka? | 0) Mörker / 1) UV-ljus / 2) Isvatten / 3) Olja
+konf-0250 [Kungligt pannband] Vilket djur prydde faraonernas gyllene pannband i det forna Egypten? | 0) En falk / 1) En kobra / 2) En krokodil / 3) En katt

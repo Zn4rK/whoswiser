@@ -1,0 +1,250 @@
+rymf-0001 [Hitta rätt] Vilket slags mycket noggranna klockor finns inbyggda i GPS-satelliterna? | 0) Stämgaffelur / 1) Atomur / 2) Kvartsur / 3) Pendelur
+rymf-0002 [Var är vi?] Hur många ordinarie satelliter behövs för att GPS-systemet ska vara fullt utbyggt? | 0) 6 / 1) 24 / 2) 100 / 3) 12
+rymf-0003 [Pionjärer] Vad räknade Gladys West på, matematikern vars arbete lade grunden för GPS? | 0) Solens ljusstyrka / 1) Raketers bränslebehov / 2) Jordens exakta form / 3) Månens massa
+rymf-0004 [Hitta rätt] Vad skickar din GPS-mottagare till satelliterna när den räknar ut var du är? | 0) En radarpuls / 1) Ett foto av platsen / 2) Din adress / 3) Ingenting, den bara lyssnar
+rymf-0005 [Rymdhistoria] Vilken satellits radiosignaler gav 1957 idén till att bestämma positioner med satelliter? | 0) Explorer 1 / 1) Landsat / 2) Sputnik / 3) Telstar
+rymf-0006 [Var är vi?] Hur många satelliter måste en navigator normalt höra samtidigt för att räkna ut läge, höjd och tid? | 0) Minst tolv / 1) Minst en / 2) Minst fyra / 3) Minst två
+rymf-0007 [Hitta rätt] Varför fungerar satellitnavigering dåligt inomhus? | 0) Mottagaren behöver fri sikt till satelliterna / 1) Satelliterna sänder bara dagtid / 2) Väggarna är magnetiska / 3) Klockan i mottagaren stannar
+rymf-0008 [Var är vi?] Var på jorden har ryska Glonass bättre täckning än amerikanska GPS? | 0) I nordliga trakter / 1) I storstäder / 2) Ute på haven / 3) Vid ekvatorn
+rymf-0009 [Skattjakt] Vad letar man efter med hjälp av GPS när man ägnar sig åt geocaching? | 0) Gömda behållare med loggbok / 1) Nedfallna meteoriter / 2) Sällsynta fåglar / 3) Borttappade mobiltelefoner
+rymf-0010 [Skattjakt] Var placerade Richard Garriott 2008 en gömma för GPS-leken geocaching? | 0) På Mount Everest / 1) På havets botten / 2) På Internationella rymdstationen / 3) På månen
+rymf-0011 [Skattjakt] Varför kunde GPS-leken geocaching uppstå just i maj 2000? | 0) GPS blev exaktare för allmänheten / 1) Mobilkameran uppfanns / 2) Det blev gratis att ringa / 3) Den första satelliten sköts upp
+rymf-0012 [Hallå, rymden] Varför blev det en märkbar fördröjning i de första telefonsamtalen via satellit? | 0) Rösterna måste översättas / 1) Signalen gick via 36 000 km höjd / 2) Satelliten roterade för långsamt / 3) Telefonisten lyssnade av samtalet
+rymf-0013 [Hallå, rymden] Mellan Stockholm och vilken stad kopplades Sveriges första satellitsamtal 1965? | 0) London / 1) Washington, D.C. / 2) Tokyo / 3) Moskva
+rymf-0014 [På taket] Varför lutar moderna parabolantenner för satellit-tv brantare än äldre modeller? | 0) Snö och is fastnar inte lika lätt / 1) De tål blåst bättre / 2) De tar mindre plats på väggen / 3) De väger mindre
+rymf-0015 [Amatörer i rymden] Vad sände amatörradiosatelliten OSCAR 1 år 1961 till jorden, om och om igen? | 0) Hi på morse / 1) Exakt klockslag / 2) SOS på morse / 3) En nationalsång
+rymf-0016 [Hemliga ögon] Hur fick man förr hem bilderna från spionsatelliter till jorden? | 0) Filmen släpptes ned i fallskärm / 1) De faxades via månen / 2) Astronauter hämtade dem / 3) Satelliten landade på havet
+rymf-0017 [Skräp i skyn] Vad varnar det så kallade Kesslersyndromet för? | 0) En kedjereaktion av krockande rymdskrot / 1) Att astronauter får hemlängtan / 2) Att solstormar slår ut elnät / 3) Att månen glider bort från jorden
+rymf-0018 [Skräp i skyn] Vad tappade Christer Fuglesang under en rymdpromenad, så att det blev rymdskrot? | 0) En del till en bultdragare / 1) Sin vigselring / 2) En kamerahållare / 3) En vattenflaska
+rymf-0019 [Skräp i skyn] Ungefär hur snabbt far rymdskrotet runt jorden? | 0) 280 000 km/h / 1) 280 km/h / 2) 28 000 km/h / 3) 2 800 km/h
+rymf-0020 [Skräp i skyn] Vad gör man med rymdstationen ISS om ett större stycke rymdskrot är på väg mot den? | 0) Skjuter sönder skrotet / 1) Flyttar den till en annan höjd / 2) Vänder solpanelerna mot det / 3) Släcker all belysning
+rymf-0021 [På skärmen] Vad är Google Earth? | 0) En satellitkamera / 1) En virtuell jordglob / 2) Ett internet via satellit / 3) En klimatmodell
+rymf-0022 [Högt däruppe] Varför kan en parabolantenn för tv peka åt samma håll hela tiden? | 0) Signalen studsar mot månen / 1) Satelliten följer jordens rotation / 2) Antennen vrids av vinden / 3) Satelliten står helt stilla i rymden
+rymf-0023 [Högt däruppe] Vad kallas banan där uttjänta tv-satelliter parkeras för att inte vara i vägen? | 0) Begravningsbana / 1) Vilobana / 2) Skrotbana / 3) Dvalbana
+rymf-0024 [Väder från ovan] Vad från vulkanen Mount St. Helens hjälpte vädersatelliter till att övervaka? | 0) Lavaströmmarna / 1) Jordskalven / 2) Askmolnet / 3) Magmans temperatur
+rymf-0025 [Väder från ovan] Vad var Tiros 1, som sköts upp på aprilskämtsdagen 1960? | 0) Den första spionsatelliten / 1) Den första lyckade vädersatelliten / 2) Den första tv-satelliten / 3) Den första satelliten med hund
+rymf-0026 [Pip pip] Varför tystnade Sputnik 1 efter bara 22 dygn i rymden 1957? | 0) Den brann upp / 1) Den träffades av en meteor / 2) Batterierna tog slut / 3) USA störde ut signalen
+rymf-0027 [Pip pip] Med vilket föremål brukar NASA jämföra storleken på Sputnik 1? | 0) En tennisboll / 1) En badboll / 2) En luftballong / 3) En golfboll
+rymf-0028 [Rymden på skiva] Vad var popgruppen The Tornados stora instrumentalhit Telstar från 1962 uppkallad efter? | 0) En raket / 1) En elgitarr / 2) En satellit / 3) En stjärna
+rymf-0029 [Rymdmode] Vad har astronauter under rymddräkten för att inte bli överhettade? | 0) Ispåsar i fickorna / 1) Kylda stövlar / 2) Underställ med vattenslangar / 3) En liten fläkt i hjälmen
+rymf-0030 [Rymdmode] Ungefär hur mycket vägde Christer Fuglesangs rymddräkt med all utrustning? | 0) 14 kilo / 1) 40 kilo / 2) 400 kilo / 3) 140 kilo
+rymf-0031 [Rymdmode] Vilken inre del av en rymddräkt kallas ”blåsan”? | 0) Påsen med dricksvatten / 1) Hjälmens guldbelagda visir / 2) Gummilagret som håller trycket / 3) Ryggsäcken med syrgas
+rymf-0032 [Lätt som en fjäder] Hur kan man träna tyngdlöshet i ett vanligt flygplan? | 0) Genom att cirkla runt en bergstopp / 1) Genom att flyga rakt uppåt / 2) Genom att flyga i höga bågar / 3) Genom att stänga av motorerna helt
+rymf-0033 [Lätt som en fjäder] Hur stark är jordens dragningskraft vid rymdstationen ISS, jämfört med på marken? | 0) Cirka 90 procent / 1) Cirka 50 procent / 2) Cirka 1 procent / 3) Cirka 10 procent
+rymf-0034 [Lätt som en fjäder] Vad finns i Bremen för forskare som vill studera tyngdlöshet? | 0) En simbassäng på 100 meter / 1) En jättelik vindtunnel / 2) Ett högt falltorn / 3) En djup saltgruva
+rymf-0035 [Tryckt mot sätet] Hur ligger kroppen när en människa tål som mest g-krafter under en längre stund? | 0) Sittande / 1) Stående på huvudet / 2) På rygg / 3) På mage
+rymf-0036 [Tryckt mot sätet] Vad försvinner först för en sittande pilot som utsätts för alltför starka g-krafter? | 0) Synen / 1) Minnet / 2) Hörseln / 3) Luktsinnet
+rymf-0037 [Ute på tur] Vad står den engelska förkortningen EVA för inom rymdfarten? | 0) Aktivitet utanför farkosten / 1) Europas rymdfartsorgan / 2) En nödsignal från rymden / 3) Landning på annan planet
+rymf-0038 [Ute på tur] Vad gjorde astronauten Steve Robinson under en rymdpromenad 2005, som aldrig prövats förut? | 0) Bytte farkost utan lina / 1) Spelade in en musikvideo / 2) Planterade en flagga på ISS / 3) Lagade rymdfärjan utifrån
+rymf-0039 [Toalett i rymden] Vad händer till slut med avföringen från toaletten på rymdstationen ISS? | 0) Den brinner upp i atmosfären / 1) Den skickas till månen / 2) Den blir gödsel ombord / 3) Den landar i fallskärm i Sibirien
+rymf-0040 [Rymdord] I vilken sorts bok användes ordet astronaut redan på 1880-talet? | 0) En science fiction-roman / 1) En reseguide / 2) En lärobok i navigation / 3) En kokbok
+rymf-0041 [Ord från skyn] Vilket land kallar sina rymdfarare för vyomanauter? | 0) Israel / 1) Indien / 2) Japan / 3) Brasilien
+rymf-0042 [Rymdord] Vad betyder egentligen kosmonaut, om man går till grekiskan? | 0) Resenär med eldvagn / 1) Väktare av himlen / 2) Son av stjärnorna / 3) Seglare i universum
+rymf-0043 [Hälsa i rymden] Vad förlorar astronauter under en lång tid i tyngdlöshet, om de inte tränar? | 0) Tänder och hud / 1) Hörsel och luktsinne / 2) Muskler och kalcium i skelettet / 3) Hår och naglar
+rymf-0044 [Framtidsbyggen] Vad är det svåraste problemet med att bygga en rymdhiss från jorden? | 0) Det finns ingen plats vid ekvatorn / 1) Hissen skulle gå för fort / 2) Åskan skulle bryta strömmen / 3) Ingen kabel är stark och lätt nog
+rymf-0045 [Sista resan] Vad skickas upp vid en rymdbegravning? | 0) Ett fotografi och en ring / 1) Hela kistan / 2) En gravsten av titan / 3) Några gram aska
+rymf-0046 [Rymdmat] Varför äter astronauter hellre tortillabröd än vanligt bröd? | 0) Det smular inte / 1) Det mättar bättre / 2) Det möglar aldrig / 3) Det är nyttigare
+rymf-0047 [Rymdkocken] Vad smugglade John Young med sig ut i rymden på Gemini 3 år 1965? | 0) En smörgås med salt kött / 1) En chokladkaka / 2) Ett paket cigaretter / 3) En flaska whisky
+rymf-0048 [Rymdmat] Varifrån åt Jurij Gagarin sin lunch i rymden 1961? | 0) Tuber som liknar tandkrämstuber / 1) En termos med soppa / 2) En konservburk / 3) En lunchlåda av trä
+rymf-0049 [Rymdkocken] Varför är kolsyrad läsk ingen bra idé i tyngdlöshet? | 0) Bubblorna smakar metall / 1) Sockret kristalliseras / 2) Man rapar upp vätskan också / 3) Flaskan exploderar
+rymf-0050 [Rymdmat] Varför uppskattar många astronauter stark och kryddig mat i rymden? | 0) Den håller längre / 1) Kryddor skyddar mot strålning / 2) Smak- och luktsinnet försvagas / 3) De blir varmare av den
+rymf-0051 [Rymdkocken] Vilket torkat kött fick Christer Fuglesang inte ta med sig på rymdfärjan? | 0) Älgkött / 1) Renkött / 2) Vildsvin / 3) Hästkött
+rymf-0052 [Rymdmat] Vilken nationalrätt tog Yi So-yeon med sig i en specialversion till rymdstationen 2008? | 0) Pekinganka / 1) Pho / 2) Sushi / 3) Kimchi
+rymf-0053 [Rymdkocken] Vilken vanlig köksapparat fanns för första gången i rymden på Kinas station Tiangong? | 0) Riskokare / 1) Mikrovågsugn / 2) Brödrost / 3) Diskmaskin
+rymf-0054 [Rymdmat] Varför hade matbordet på rymdstationen Skylab tre sidor? | 0) Ingen skulle sitta vid bordsändan / 1) Det skulle likna NASA:s märke / 2) Det fanns bara tre tallrikar / 3) Det gick lättare att vika ihop
+rymf-0055 [Rymdkocken] Hur har den mesta rymdmaten gjorts lätt och hållbar? | 0) Den är inkokt med socker / 1) Den är inlagd i ättika / 2) Den är friterad / 3) Den är frystorkad
+rymf-0056 [Skriva i rymden] Varför kan bläcket rinna ut ur en rymdpenna även när den hålls upp och ned? | 0) Det trycks ut av gas / 1) Det kokar i patronen / 2) Det sugs ut av papperet / 3) Det är magnetiskt
+rymf-0057 [Skriva i rymden] Varför ville NASA slippa vanliga blyertspennor ombord på rymdfarkoster? | 0) De frös sönder i kylan / 1) Grafitdamm kan skada elektroniken / 2) Trä drar till sig fukt / 3) De gick för lätt att sudda ut
+rymf-0058 [Månens trädgård] Vad är ett ”månträd”? | 0) Ett träd planterat på månen / 1) Ett träd som bara blommar vid fullmåne / 2) Ett träd vars frö åkt runt månen / 3) En bonsai odlad på ISS
+rymf-0059 [Månens trädgård] Hur skilde sig träden från Apollo 14:s frön från vanliga träd efter 40 år? | 0) De fick blåaktiga barr / 1) De saknade årsringar / 2) De blev dubbelt så höga / 3) Inte alls
+rymf-0060 [Djur i rymden] Vilka smådjur med åtta ben var Arabella och Anita, som fick bo på Skylab 1973? | 0) Kvalster / 1) Spindlar / 2) Fästingar / 3) Skorpioner
+rymf-0061 [Fyrbenta astronauter] Vad kläcktes ombord på rymdstationen Mir 1990? | 0) Ankägg / 1) Krokodilägg / 2) Sköldpaddsägg / 3) Vaktelägg
+rymf-0062 [Djur i rymden] Vilka djur var Fee, Fi, Fo, Fum och Phooey, som åkte runt månen med Apollo 17? | 0) Kackerlackor / 1) Kaniner / 2) Möss / 3) Grodor
+rymf-0063 [Fyrbenta astronauter] Vad gjorde schimpansen Enos 1961, som ingen annan schimpans har gjort? | 0) Bodde på en rymdstation / 1) Åkte i bana runt jorden / 2) Åkte runt månen / 3) Gick på månen
+rymf-0064 [Djur i rymden] Varför skickades två oxgrodor upp i en egen satellit 1970? | 0) För att fånga flugor ombord / 1) För att testa en ny fallskärm / 2) För att se om de kunde simma / 3) För att studera åksjuka i rymden
+rymf-0065 [Flaggan i topp] Hur fick NASA flaggorna på månen att se ut att vaja, trots att det inte finns någon vind? | 0) Med magneter i tyget / 1) Med en vågrät stång upptill / 2) Med stärkt papper / 3) Med en liten fläkt
+rymf-0066 [Uppfinningar] Vilka får ofta en tunn, glänsande rymdfilt över axlarna efter målgång? | 0) Formel 1-förare / 1) Kapplöpningshästar / 2) Maratonlöpare / 3) Slalomåkare
+rymf-0067 [Månbilen] Med vad lagade Apollo 17:s astronauter månbilens trasiga stänkskärm? | 0) Matlådor och lim / 1) En flagga och ett rep / 2) Tuggummi och ståltråd / 3) Kartor och silvertejp
+rymf-0068 [Månbilen] Hur fick man med sig en bil till månen 1971? | 0) Den skickades i förväg / 1) Den bogserades i ett rep / 2) Den fälldes ihop på månlandarens sida / 3) Den byggdes av reservdelar på plats
+rymf-0069 [Månbilen] Vad var speciellt med månbilens hjul? | 0) De var fyllda med vatten / 1) De var av järnplåt / 2) De var av massivt gummi / 3) De var gjorda av trådnät
+rymf-0070 [På månens yta] Vilken sport utövade Alan Shepard på månen 1971? | 0) Baseball / 1) Bowling / 2) Tennis / 3) Golf
+rymf-0071 [Ett litet steg] Varför sattes de första månfararna i karantän när de kom hem? | 0) De hade fått strålsjuka / 1) Pressen skulle hållas borta / 2) De skulle vänja sig vid dagsljus / 3) Man var rädd för månbakterier
+rymf-0072 [Månlandningen] Varför syns inga stjärnor på bilderna från månlandningarna? | 0) De är för ljussvaga för kameran / 1) De skymdes av jorden / 2) NASA retuscherade bort dem / 3) Månens moln var i vägen
+rymf-0073 [På månens yta] Vad släppte David Scott samtidigt på månen för att visa att allt faller lika fort där? | 0) En sten och en ballong / 1) En sko och ett papper / 2) En hammare och en fjäder / 3) En golfboll och en flagga
+rymf-0074 [Ett litet steg] Vilken filmregissör påstås i en seglivad myt ha spelat in månlandningen i studio? | 0) Steven Spielberg / 1) Alfred Hitchcock / 2) Stanley Kubrick / 3) George Lucas
+rymf-0075 [Månlandningen] Vad använde Buzz Aldrin för att trycka in den trasiga strömbrytaren i månlandaren 1969? | 0) En tandborste / 1) En tuschpenna / 2) En hårnål / 3) Ett tuggummi
+rymf-0076 [På månens yta] Vad hände med Apollo 11:s flagga när månlandaren lyfte från månen? | 0) Den följde med upp / 1) Den begravdes i damm / 2) Den blåste omkull / 3) Den fattade eld
+rymf-0077 [Ett litet steg] Vilken växt lämnade Apollo 11 en liten kopia av i guld på månen, som fredssymbol? | 0) En olivkvist / 1) En fyrklöver / 2) En vit lilja / 3) Ett lagerblad
+rymf-0078 [Månlandningen] Vad hade president Nixons talskrivare förberett inför månlandningen 1969, i hemlighet? | 0) En lista på nya månnamn / 1) En ny nationalsång / 2) En krigsförklaring / 3) Ett tal ifall astronauterna dog
+rymf-0079 [Hund i rymden] Vilka seriefigurer gav namn åt Apollo 10:s båda farkoster? | 0) Tom och Jerry / 1) Kalle Anka och Musse Pigg / 2) Snobben och Karl / 3) Tintin och Milou
+rymf-0080 [Hälsning till rymden] Vilken rocklåt finns med på guldskivan som följer med Voyagersonderna? | 0) Rock Around the Clock / 1) Hound Dog / 2) Johnny B. Goode / 3) Satisfaction
+rymf-0081 [Hälsning till rymden] Vilka djurs sång finns med på guldskivan ombord på rymdsonden Voyager? | 0) Valars / 1) Elefanters / 2) Vargars / 3) Syrsors
+rymf-0082 [Hälsning till rymden] Vilken Beatleslåt hade man gärna velat ha med på Voyagers guldskiva, enligt Carl Sagan? | 0) Yellow Submarine / 1) Let It Be / 2) Here Comes the Sun / 3) Across the Universe
+rymf-0083 [Okänt på himlen] Vad visade sig ligga bakom ”ufot” i Roswell 1947? | 0) En meteorit / 1) En hemlig ballong / 2) En väderraket / 3) En sovjetisk satellit
+rymf-0084 [Ufon och rykten] I vilken svensk stad finns ett ufomonument, efter Gösta Carlssons påstådda möte 1946? | 0) Kiruna / 1) Borlänge / 2) Ängelholm / 3) Karlskrona
+rymf-0085 [Okänt på himlen] Vad låg enligt en rapport från USA:s flygvapen oftast bakom iakttagelser av ufon? | 0) Rena påhitt / 1) Fågelflockar / 2) Hemliga robotar / 3) Himlakroppar och liknande
+rymf-0086 [Ufon och rykten] Vad menas med närkontakt av tredje graden? | 0) Att man blir bortförd / 1) Att man ser ett ljus på himlen / 2) Att man hittar spår på marken / 3) Att man möter utomjordingar
+rymf-0087 [Okänt på himlen] Vad beskrev piloten Kenneth Arnold 1947, som gav upphov till uttrycket flygande tefat? | 0) Ljudet när de kraschade / 1) En dukning på ett rymdskepp / 2) Föremålens porslinsvita färg / 3) Föremålens sätt att röra sig
+rymf-0088 [Ufon och rykten] I vilken amerikansk delstat ligger den mytomspunna militärbasen Area 51? | 0) Nevada / 1) Texas / 2) New Mexico / 3) Alaska
+rymf-0089 [Okänt på himlen] Vad har man egentligen provat ut på Area 51? | 0) Hemliga spionplan / 1) Månbilar / 2) Vädersatelliter / 3) Rymddräkter
+rymf-0090 [Ufon och rykten] I vilken svensk stad finns världens största arkiv om ufon? | 0) Uppsala / 1) Gävle / 2) Norrköping / 3) Halmstad
+rymf-0091 [Okänt på himlen] Vad påstod Erich von Däniken i sina bästsäljande böcker? | 0) Att utomjordingar besökt forntiden / 1) Att dinosaurierna lever kvar / 2) Att solen kretsar runt jorden / 3) Att månen är ihålig
+rymf-0092 [Ufon och rykten] Vilken svensk 1700-talsforskare och mystiker sade sig ha talat med varelser från andra planeter? | 0) Carl von Linné / 1) Anders Celsius / 2) Emanuel Swedenborg / 3) Christopher Polhem
+rymf-0093 [Fyrbenta astronauter] Vilka pyttesmå djur har överlevt en vistelse utomhus i rymden? | 0) Husflugor / 1) Rödmyror / 2) Vattenloppor / 3) Björndjur
+rymf-0094 [Djur i rymden] Vad fick president Kennedys dotter 1961 av Sovjetledaren Chrusjtjov? | 0) En bit av månen / 1) En rysk rymddräkt / 2) En modell av Sputnik / 3) En valp till en rymdhund
+rymf-0095 [Fyrbenta astronauter] Vad betyder namnet på den sovjetiska rymdhunden Lajka? | 0) Stjärnan / 1) Lilla vännen / 2) Skällaren / 3) Den modiga
+rymf-0096 [Djur i rymden] Varför valde sovjeterna en gatuhund till den första rymdfärden med en hund i bana? | 0) Den kunde konster / 1) Den var billigast / 2) Den hade rätt färg / 3) Den ansågs extra tålig
+rymf-0097 [Fyrbenta astronauter] Var landade rymdschimpansen Ham efter sin färd 1961? | 0) På ett hangarfartyg / 1) I Stilla havet / 2) I Atlanten / 3) I Nevadaöknen
+rymf-0098 [God morgon] Hur väcks astronauter traditionellt av NASA:s markkontroll? | 0) Med en siren / 1) Med utvald musik / 2) Med en väderrapport / 3) Med trumpetsignaler
+rymf-0099 [Konst på månen] Vad är Fallen Astronaut, som Apollo 15 lämnade på månen 1971? | 0) En liten skulptur / 1) En krater med namnskylt / 2) En gravsten / 3) En dagbok
+rymf-0100 [Rymdmode] Vad var nytt med rymddräkten som testades under Apollo 9 år 1969? | 0) Den var genomskinlig / 1) Den hade eget syre och kylning / 2) Den gick att tvätta / 3) Den hade radio i hjälmen
+rymf-0101 [På månens yta] Varför tog Neil Armstrong över styrningen för hand strax före landningen på månen? | 0) Månlandaren välte / 1) Buzz Aldrin hade blivit åksjuk / 2) Datorn styrde mot en stenig krater / 3) Radion slutade fungera
+rymf-0102 [Efter månen] Vad arbetade Neil Armstrong som under 1970-talet, efter tiden på NASA? | 0) Senator / 1) Lärare på universitet / 2) Flygkapten / 3) Filmregissör
+rymf-0103 [Först på plats] Vilka ord yttrade Neil Armstrong när han satte ned månlandaren 1969? | 0) Ground control to Major Tom / 1) We are the champions / 2) To infinity and beyond / 3) The Eagle has landed
+rymf-0104 [Efter månen] Vad påstod månfararen Edgar Mitchell om Roswell i en intervju 2008? | 0) Att han själv låg bakom / 1) Att staden borde evakueras / 2) Att det var en rysk kapsel / 3) Att utomjordingarna var på riktigt
+rymf-0105 [På vita duken] Vad händer med astronauten Mark Watney i filmen The Martian från 2015? | 0) Han krockar med en asteroid / 1) Han blir ensam kvar på Mars / 2) Han fastnar i ett svart hål / 3) Han kidnappas av utomjordingar
+rymf-0106 [I bokhyllan] Hur kom Andy Weirs succéroman Ensam på Mars först ut? | 0) Som e-bok / 1) Som serietidning / 2) Som teaterpjäs / 3) Som radioteater
+rymf-0107 [Rymden på bio] Vilken nobelpristagare i fysik bidrog med teorier till filmen Interstellar från 2014? | 0) Peter Higgs / 1) Kip Thorne / 2) Stephen Hawking / 3) Roger Penrose
+rymf-0108 [Popcorn i rymden] Vad motsvarar en timme på vattenplaneten i filmen Interstellar? | 0) Tusen år på jorden / 1) Sju år på jorden / 2) En vecka på jorden / 3) En sekund på jorden
+rymf-0109 [Filmkväll] Genom vad reser astronauterna till en annan del av rymden i filmen Interstellar? | 0) Ett maskhål / 1) En komets svans / 2) En tidsmaskin / 3) En vulkan på Mars
+rymf-0110 [Framtiden på film] Vad förstör rymdfärjan i filmen Gravity från 2013? | 0) En komet / 1) En explosion i motorn / 2) En solstorm / 3) Ett moln av rymdskrot
+rymf-0111 [I biomörkret] Var spelade man in de tyngdlösa scenerna i filmen Apollo 13 från 1995? | 0) Ombord på ett flygplan / 1) I en vattentank / 2) På rymdstationen Mir / 3) I en öken om natten
+rymf-0112 [På vita duken] Vilket yrke har hjältarna som skickas ut i rymden i filmen Armageddon från 1998? | 0) Gruvarbetare / 1) Stridspiloter / 2) Brandmän / 3) Oljeborrare
+rymf-0113 [Rymden på bio] Vem upptäcker först kometen som hotar jorden i filmen Deep Impact från 1998? | 0) En präst / 1) En pilot / 2) USA:s president / 3) En tonårspojke
+rymf-0114 [Popcorn i rymden] Vilken astronoms roman bygger filmen Kontakt med Jodie Foster på? | 0) Edwin Hubble / 1) Carl Sagan / 2) Patrick Moore / 3) Fred Hoyle
+rymf-0115 [Filmkväll] Från vilken klar stjärna kommer signalen i filmen Kontakt från 1997? | 0) Vega / 1) Sirius / 2) Rigel / 3) Polstjärnan
+rymf-0116 [Framtiden på film] Vad utvinner den ensamme gruvarbetaren på månen i filmen Moon från 2009? | 0) Vatten / 1) Helium-3 / 2) Guld / 3) Uran
+rymf-0117 [I biomörkret] Vem letar Brad Pitts astronaut efter i rymdfilmen Ad Astra från 2019? | 0) Sin far / 1) Sin dotter / 2) Sin fru / 3) Sin tvillingbror
+rymf-0118 [På vita duken] Vilken astronaut spelar Ryan Gosling i filmen First Man från 2018? | 0) John Glenn / 1) Alan Shepard / 2) Neil Armstrong / 3) Buzz Aldrin
+rymf-0119 [Rymden på bio] Vad tvingas astronauterna göra i thrillern Capricorn One från 1977? | 0) Spränga en komet / 1) Spionera på Sovjet / 2) Spela upp en falsk marsresa / 3) Stanna kvar på månen
+rymf-0120 [Popcorn i rymden] Vad byggde Tim Burtons film Mars Attacks! från 1996 på? | 0) Ett brädspel / 1) En sann händelse / 2) En roman av Jules Verne / 3) Samlarkort från 1960-talet
+rymf-0121 [Filmkväll] Vad är kometen i filmen Don't Look Up från 2021 tänkt att symbolisera? | 0) Arbetslösheten / 1) Kärnvapenkrig / 2) Alkoholism / 3) Klimatkrisen
+rymf-0122 [Framtiden på film] Vilken fransk filmregissör spelar ufoforskare i Närkontakt av tredje graden? | 0) Jacques Tati / 1) Jean-Luc Godard / 2) François Truffaut / 3) Claude Chabrol
+rymf-0123 [I biomörkret] Vilken filmserie driver Mel Brooks främst med i Det våras för rymden? | 0) Jurassic Park / 1) Star Wars / 2) James Bond / 3) Alien
+rymf-0124 [På vita duken] Vad vill skurkarna stjäla från grannplaneten i filmen Det våras för rymden? | 0) Guldet / 1) Luften / 2) Vattnet / 3) Solljuset
+rymf-0125 [Rymden på bio] Vad tror utomjordingarna om en gammal tv-serie i filmen Galaxy Quest från 1999? | 0) Att den är på riktigt / 1) Att den är reklam / 2) Att den är en skattkarta / 3) Att den är farlig
+rymf-0126 [Popcorn i rymden] Över vilken stad stannar utomjordingarnas skepp i filmen District 9 från 2009? | 0) Johannesburg / 1) Tokyo / 2) New York / 3) London
+rymf-0127 [Filmkväll] I vilket land hittas portalen till andra världar i science fiction-sviten Stargate? | 0) Egypten / 1) Grekland / 2) Mexiko / 3) Peru
+rymf-0128 [Framtiden på film] I vilken del av Sverige landar monstret i en svensk-amerikansk B-film från 1959? | 0) Skåne / 1) Lappland / 2) Gotland / 3) Småland
+rymf-0129 [I biomörkret] Vad får rymdskeppet att hamna ur kurs i den svenska filmen Aniara från 2019? | 0) Ett uppror ombord / 1) En väjning för rymdskrot / 2) En trasig dator / 3) En solstorm
+rymf-0130 [På vita duken] Vilken klassisk äventyrsbok flyttades ut i rymden i en Disneyfilm från 2002? | 0) De tre musketörerna / 1) Skattkammarön / 2) Robinson Crusoe / 3) Moby Dick
+rymf-0131 [Rymden på bio] Vad får brödernas hus att sväva ut i rymden i filmen Zathura från 2005? | 0) En magisk nyckel / 1) Ett sällskapsspel / 2) En jordbävning / 3) En trollformel
+rymf-0132 [Popcorn i rymden] Vad ska fyra åldrade piloter ut och rädda i filmen Space Cowboys från 2000? | 0) En rymdhund / 1) Ett teleskop / 2) En strandad astronaut / 3) En rysk satellit
+rymf-0133 [Filmkväll] Vad finns ombord på rymdskeppet i filmen Den tysta flykten från 1972? | 0) Jordens sista växter / 1) Sovande soldater / 2) Jordens guldreserv / 3) Världens bibliotek
+rymf-0134 [Framtiden på film] Vad upptäcker apmänniskorna i början av filmen År 2001 – ett rymdäventyr? | 0) En kraschad satellit / 1) Ett människospår / 2) En gyllene ring / 3) En svart stenpelare
+rymf-0135 [I biomörkret] Var träffar rymdkapseln gubben i månen i stumfilmen Resan till månen från 1902? | 0) I pannan / 1) I ögat / 2) I munnen / 3) I näsan
+rymf-0136 [I tv-rutan] Vilket land landar först på månen i tv-serien For All Mankind? | 0) Storbritannien / 1) Kina / 2) Tyskland / 3) Sovjetunionen
+rymf-0137 [I tv-rutan] Vad händer med månen i den brittiska 70-talsserien Månbas Alpha? | 0) Den slungas ut ur sin bana / 1) Den krockar med Mars / 2) Den får en egen atmosfär / 3) Den blir ett fängelse
+rymf-0138 [I tv-rutan] Vilka gör uppror mot människorna i tv-serien Battlestar Galactica? | 0) Gasvarelser / 1) Apor / 2) Robotar / 3) Marsmänniskor
+rymf-0139 [I bokhyllan] Från vilken delstat skjuts månfararna i väg i Jules Vernes roman från 1865, precis som i verkligheten? | 0) Texas / 1) Kalifornien / 2) Florida / 3) New York
+rymf-0140 [I bokhyllan] Vilket namn hade kanonen i Jules Vernes månroman, likt Apollo 11:s kommandomodul? | 0) Nautilus / 1) Challenger / 2) Eagle / 3) Columbiad
+rymf-0141 [I bokhyllan] Från vilket påhittat land reser Tintin till månen? | 0) San Theodoros / 1) Bordurien / 2) Syldavien / 3) Ruritanien
+rymf-0142 [I bokhyllan] Hur slår man på tyngdkraften i Tintins månraket? | 0) Med en röstsignal / 1) Med en spak / 2) Med magnetskor / 3) Med en nyckel
+rymf-0143 [Ord från skyn] Vad är en rymdopera? | 0) Operasång på en rymdstation / 1) Ljud från planeter / 2) Ett planetarium med orkester / 3) Ett äventyr i rymdmiljö
+rymf-0144 [I bokhyllan] Vilken svensk astronom blev känd för både en galaxkatalog och romaner som Arken? | 0) Hannes Alfvén / 1) Knut Lundmark / 2) Bengt Edlén / 3) Peter Nilson
+rymf-0145 [I bokhyllan] Vad heter Stephen Hawkings Kosmos: en kort historik på engelska? | 0) The Theory of Everything / 1) The Universe Explained / 2) A Short Trip to Space / 3) A Brief History of Time
+rymf-0146 [Kosmiska toner] Vilken Sinatrasång spelades ombord på Apollo 11 på väg till månen? | 0) Blue Moon / 1) Fly Me to the Moon / 2) My Way / 3) Moon River
+rymf-0147 [Rymden på skiva] Vilken ABBA-medlem spelade in Bowies Life on Mars? på svenska 1975? | 0) Agnetha Fältskog / 1) Björn Ulvaeus / 2) Benny Andersson / 3) Anni-Frid Lyngstad
+rymf-0148 [Kosmiska toner] Varifrån kommer David Bowies rollfigur Ziggy Stardust? | 0) Från rymden / 1) Från havets botten / 2) Från det gamla Egypten / 3) Från framtidens London
+rymf-0149 [Rymden på skiva] Vad misstar militären ballongerna för i Nenas hit 99 Luftballons? | 0) Fåglar / 1) Meteorer / 2) Missiler / 3) Väderballonger
+rymf-0150 [Kosmiska toner] Vad syftar titeln på Pink Floyds The Dark Side of the Moon egentligen på? | 0) Ensamhet i rymden / 1) Månens baksida / 2) Galenskap / 3) En solförmörkelse
+rymf-0151 [Rymden på skiva] Vem vann den svenska Melodifestivalen 1979 med låten Satellit? | 0) Jerry Williams / 1) Tomas Ledin / 2) Björn Skifs / 3) Ted Gärdestad
+rymf-0152 [Kikare och kupoler] Vad kostar inträdet på Griffith Observatory i Los Angeles, enligt grundarens testamente? | 0) Lika mycket som en biobiljett / 1) En dollar / 2) En dags arbete / 3) Ingenting
+rymf-0153 [I observatoriet] Vilken berömd skylt ser man från Griffith Observatory? | 0) Las Vegas-skylten / 1) Broadwayskylten / 2) Route 66-skylten / 3) Hollywoodskylten
+rymf-0154 [Rymdens ögon] Vad övade blivande månfarare på i ett planetarium i Los Angeles på 1960-talet? | 0) Att reparera kikare / 1) Att navigera efter stjärnorna / 2) Att tala i radio / 3) Att gå i tyngdlöshet
+rymf-0155 [Kikare och kupoler] Vilken form har Kinas jättelika radioteleskop FAST från 2016? | 0) En nål / 1) En skål / 2) En ring av master / 3) En pyramid
+rymf-0156 [I observatoriet] Vad byggdes högst upp i Rundetårn i Köpenhamn på 1600-talet? | 0) En kyrkklocka / 1) Ett observatorium / 2) Ett fängelse / 3) En fyr
+rymf-0157 [Rymdens ögon] Vad är rekordstort på det nya Rubinobservatoriet i Chile? | 0) Digitalkameran / 1) Radioantennen / 2) Linsen av glas / 3) Kupolen
+rymf-0158 [Kikare och kupoler] Varför byggs stora teleskop ofta på höga berg i Chile? | 0) Luften där är lugn och stabil / 1) Där är tyngdkraften svagast / 2) Där är det alltid mörkt / 3) Där är närmast till månen
+rymf-0159 [I observatoriet] Varför ligger moderna forskningsobservatorier sällan i städer? | 0) Tomterna är för små / 1) Stadsljuset stör / 2) Husen är för låga / 3) Elen är för dyr
+rymf-0160 [Rymdens ögon] Vad är den stora fördelen med att ha ett teleskop ute i rymden? | 0) Det behöver inga speglar / 1) Atmosfären är inte i vägen / 2) Det kommer närmare stjärnorna / 3) Det blir billigare
+rymf-0161 [Kikare och kupoler] Vad letade Karl Jansky egentligen efter när han fångade upp radiovågor från Vintergatan? | 0) Störningar i telefonsamtal / 1) Utomjordingar / 2) Åskväder på Jupiter / 3) Ubåtar
+rymf-0162 [I observatoriet] Hur kunde Karl Jansky veta att radiobruset kom från stjärnorna och inte från solen? | 0) Det lät som musik / 1) Det hördes bara på vintern / 2) Det var starkast mitt på dagen / 3) Det återkom var 23:e timme och 56:e minut
+rymf-0163 [Rymdens ögon] Hur flyttar man de jättelika parabolerna på Very Large Array i New Mexico? | 0) På järnvägsspår / 1) På larvfötter / 2) På pråmar / 3) Med helikopter
+rymf-0164 [Kikare och kupoler] Vilken filmhjälte besöker astronomernas hotell vid Paranalobservatoriet i Chile? | 0) Indiana Jones / 1) Batman / 2) James Bond / 3) Jason Bourne
+rymf-0165 [I observatoriet] Vad betyder ordet teleskop, om man går till grekiskan? | 0) Stjärnrör / 1) Fånga ljus / 2) Stort öga / 3) Se på långt håll
+rymf-0166 [Rymdens ögon] Vad kallas ett teleskop som samlar ljuset med speglar i stället för linser? | 0) Kollektor / 1) Refraktor / 2) Projektor / 3) Reflektor
+rymf-0167 [Kikare och kupoler] Varför behövde Hubbleteleskopets bana höjas av rymdfärjor då och då? | 0) Det sjönk sakta av luftmotstånd / 1) Jorden rör sig inåt mot solen / 2) Månen drog det ur läge / 3) Satellittrafiken störde sikten
+rymf-0168 [Svarta hål och ljusår] Vad skulle hända med en astronaut som faller mot mitten av ett svart hål? | 0) Den krymper till en kula / 1) Den studsar tillbaka / 2) Den fryser till is / 3) Den dras ut på längden
+rymf-0169 [Tid och rum] Hur ser det ut på avstånd när någon faller mot ett svart hål? | 0) Som på snabbspolning / 1) Som i slow motion / 2) Som en virvlande spiral / 3) Som en ljusexplosion
+rymf-0170 [Kosmiska gåtor] Vad menar fysiker när de säger att svarta hål ”inte har något hår”? | 0) De slukar all strålning / 1) De är helt släta och kalla / 2) De saknar magnetfält / 3) De har nästan inga särdrag
+rymf-0171 [Svarta hål och ljusår] Vad kunde svarta hål kallas innan namnet slog igenom på 1960-talet? | 0) Mörka månar / 1) Tomma solar / 2) Himmelska brunnar / 3) Frusna stjärnor
+rymf-0172 [Tid och rum] Vad är ett maskhål inom fysiken? | 0) En tänkt genväg genom rymden / 1) En krater på Mars / 2) En utbrunnen stjärna / 3) En läcka i en rymddräkt
+rymf-0173 [Kosmiska gåtor] Vilket annat namn har maskhål, efter två fysiker? | 0) Hawking–Penrose-vägar / 1) Einstein–Rosen-broar / 2) Newton–Halley-portar / 3) Bohr–Planck-tunnlar
+rymf-0174 [Svarta hål och ljusår] Vad skulle ett vitt hål göra, om det fanns? | 0) Lysa upp hela galaxen / 1) Bara släppa ut saker / 2) Suga in bara ljus / 3) Frysa tiden helt
+rymf-0175 [Tid och rum] Vad händer mycket långsamt med svarta hål, enligt Stephen Hawkings teori? | 0) De kokar bort / 1) De blir vita / 2) De börjar rotera baklänges / 3) De delar sig
+rymf-0176 [Kosmiska gåtor] Vad kan få en avlägsen galax att se ut som en ring på himlen? | 0) Jordens norrsken / 1) En tung massa som böjer ljuset / 2) Damm på teleskopets lins / 3) Ett hål i galaxens mitt
+rymf-0177 [Svarta hål och ljusår] Var går en klocka långsammast, enligt Einsteins allmänna relativitetsteori? | 0) Där det är vindstilla / 1) Där det är kallast / 2) Högst upp på ett berg / 3) Där gravitationen är starkast
+rymf-0178 [Tid och rum] Vad har hänt när en tvilling kommer hem från en rymdresa i nästan ljusets hastighet? | 0) Tvillingen på jorden är äldre / 1) Båda har slutat åldras / 2) Rymdtvillingen har krympt / 3) Rymdtvillingen är äldre
+rymf-0179 [Kosmiska gåtor] Vilket mått är bättre än ljusår inom solsystemet, eftersom avstånden där är så korta? | 0) Parsec / 1) Sjömil / 2) Decibel / 3) Ljusminuter
+rymf-0180 [Svarta hål och ljusår] Hur gammalt är ljuset vi ser från Andromedagalaxen, ungefär? | 0) 250 000 år / 1) 2,5 miljarder år / 2) 2 500 år / 3) 2,5 miljoner år
+rymf-0181 [Tid och rum] Vilken enhet föredrar astronomer ofta framför ljusår? | 0) Sjömil / 1) Parsec / 2) Ångström / 3) Lux
+rymf-0182 [Kosmiska gåtor] Vad innebär teorin om universums slut som kallas Big Crunch? | 0) Allt slits i stycken / 1) Alla stjärnor exploderar / 2) Allt fryser fast / 3) Allt dras ihop igen
+rymf-0183 [Stjärnskådare] Vad kallas dagarna då solen går ned precis i linje med tvärgatorna i New York? | 0) Big Apple Glow / 1) Broadway Sun / 2) Skyscraper Day / 3) Manhattanhenge
+rymf-0184 [Astronomernas värld] Varför fick astronomen Neil deGrasse Tyson hatbrev från barn? | 0) Han sade att tomten inte finns / 1) Han räknade inte Pluto som planet / 2) Han stängde ett planetarium / 3) Han avfärdade Star Wars
+rymf-0185 [Snillen och stjärnor] Vilken planets växthuseffekt skrev den unge Carl Sagan sin doktorsavhandling om? | 0) Jupiter / 1) Mars / 2) Venus / 3) Merkurius
+rymf-0186 [Himlens kartläggare] I vilken tv-serie spelade Stephen Hawking kort mot Einstein och Newton? | 0) Futurama / 1) The Big Bang Theory / 2) Doctor Who / 3) Star Trek: The Next Generation
+rymf-0187 [Stjärnskådare] Varför fick Stephen Hawking aldrig Nobelpriset? | 0) Han tackade nej / 1) Han skrev populärt / 2) Han var för ung / 3) Hans främsta teori gick inte att bekräfta
+rymf-0188 [Astronomernas värld] Vad stoppade astronomen Le Gentil från att se Venus passera solen 1769, efter åtta års väntan? | 0) En solförmörkelse / 1) Moln / 2) En trasig kikare / 3) Ett krig
+rymf-0189 [Snillen och stjärnor] Vad möttes astronomen Le Gentil av när han kom hem till Frankrike efter elva år? | 0) Han fick guldmedalj / 1) Han blev utnämnd till minister / 2) Han kastades i fängelse / 3) Han var dödförklarad
+rymf-0190 [Himlens kartläggare] Vad av Plutos upptäckare Clyde Tombaugh följde med sonden New Horizons? | 0) Hans teleskop / 1) Hans glasögon / 2) En del av hans aska / 3) Hans dagbok
+rymf-0191 [Stjärnskådare] Vilken datorpionjär undervisades av astronomen Mary Somerville? | 0) Ada Lovelace / 1) Alan Turing / 2) Charles Babbage / 3) Grace Hopper
+rymf-0192 [Astronomernas värld] Vad skrev astronomen Fred Hoyle vid sidan av sin forskning? | 0) Deckare / 1) Science fiction / 2) Operor / 3) Kokböcker
+rymf-0193 [Svenskar i rymden] Vad kastade Christer Fuglesang ombord på rymdstationen ISS 2006, i direktsänd tv? | 0) En pilbågspil / 1) En frisbee / 2) En snöboll / 3) En bumerang
+rymf-0194 [Svenskar i rymden] Vilken ABBA-låt väckte Christer Fuglesang en morgon i rymden 2006? | 0) Waterloo / 1) Mamma Mia / 2) Dancing Queen / 3) Fernando
+rymf-0195 [Svenskar i rymden] Vilka spelade Christer Fuglesang schack mot under sin andra rymdfärd 2009? | 0) En schackdator i Houston / 1) Kungen / 2) En tidnings läsare / 3) Ryska kosmonauter
+rymf-0196 [Svenskar i rymden] I vilken svensk stad ligger Rymdgymnasiet? | 0) Kiruna / 1) Linköping / 2) Östersund / 3) Luleå
+rymf-0197 [Rymdens regler] Vad får inget land placera i omloppsbana, enligt 1967 års rymdfördrag? | 0) Reklamskyltar / 1) Kärnvapen / 2) Husdjur / 3) Solceller
+rymf-0198 [Rymdens regler] Vad är länder skyldiga att göra med främmande rymdfarare i nöd, enligt ett avtal från 1968? | 0) Skicka dem till FN / 1) Ge dem medborgarskap / 2) Hjälpa dem och skicka hem dem / 3) Förhöra dem först
+rymf-0199 [Drömmar om Mars] Vad var speciellt med biljetten i projektet Mars One, som gick i konkurs 2019? | 0) Den gällde i hundra år / 1) Den var bara enkel resa / 2) Den var gratis för barn / 3) Den lottades ut på tv
+rymf-0200 [Resor i rymden] Vad är det som främst trycker på ett solsegel i rymden? | 0) Kosmiskt damm / 1) Värmen / 2) Ljuset / 3) Månens dragningskraft
+rymf-0201 [Resor i rymden] Vad är den stora fördelen med ett rymdskepp som drivs av solsegel? | 0) Det kan landa på solen / 1) Det skyddar mot meteorer / 2) Det behöver inget bränsle / 3) Det är osynligt
+rymf-0202 [Resor i rymden] Vad är speciellt med dem som når fram i science fictions generationsskepp? | 0) De är ättlingar till dem som reste / 1) De är robotar / 2) De har blivit yngre / 3) De har sovit hela vägen
+rymf-0203 [Framtidsbyggen] Vad skulle en dysonsfär byggas runt? | 0) En rymdstation / 1) En stjärna / 2) Ett svart hål / 3) En måne
+rymf-0204 [Drömmar om Mars] Vad skulle man släppa ut för att värma upp Mars, enligt idéer om att göra planeten beboelig? | 0) Glödande lava / 1) Vattenånga från kometer / 2) Växthusgaser / 3) Syrgas från alger
+rymf-0205 [Seglivade myter] Vad trodde lärda européer på medeltiden om jordens form? | 0) Att den var ihålig / 1) Att den var fyrkantig / 2) Att den var platt / 3) Att den var rund
+rymf-0206 [Finns det liv?] Vilken svensk nobelpristagare trodde att livet kom till jorden från rymden? | 0) Svante Arrhenius / 1) The Svedberg / 2) Hannes Alfvén / 3) Manne Siegbahn
+rymf-0207 [Finns det liv?] Vilken himlakropp hör till dem där forskare tror att det kan finnas eller ha funnits liv? | 0) Saturnus måne Enceladus / 1) Jordens måne / 2) Mars måne Deimos / 3) Planeten Merkurius
+rymf-0208 [Finns det liv?] Vad kallas det tänkta hinder som får civilisationer i rymden att dö ut eller aldrig uppstå? | 0) Det stora filtret / 1) Den kalla barriären / 2) Den svarta gränsen / 3) Den tysta muren
+rymf-0209 [Finns det liv?] Hur kunde vanliga datorägare hjälpa till i jakten på utomjordingar med SETI@home? | 0) Med webbkameran / 1) Med högtalarna på max / 2) Med ett tangentbordsspel / 3) Med en skärmsläckare
+rymf-0210 [Hälsning till rymden] Ungefär när kommer Voyagersonderna i närheten av en annan stjärna? | 0) Om 4 miljarder år / 1) Om 400 år / 2) Om 4 miljoner år / 3) Om 40 000 år
+rymf-0211 [På rymdstationen] Vad skyddar egentligen ISS från att falla ned på jorden? | 0) Solvinden / 1) Den höga farten i sidled / 2) Magneter / 3) Ständigt brinnande motorer
+rymf-0212 [På rymdstationen] Vad innehåller rymdstationens modul Quest, som astronauterna ibland sover i före rymdpromenader? | 0) En biograf / 1) En luftsluss / 2) Ett växthus / 3) Ett gym
+rymf-0213 [På rymdstationen] Vad fick Skylabs första besättning fälla ut 1973 för att det inte skulle bli för hett ombord? | 0) Ett parasoll / 1) Ett par vingar / 2) En fläkt / 3) En markis av papper
+rymf-0214 [På rymdstationen] Vad krockade med rymdstationen Mir 1997, så att en modul blev trycklös? | 0) En vädersatellit / 1) En lastfarkost / 2) En rymdfärja / 3) En meteorit
+rymf-0215 [Rymdpionjärer] Varför passade det bra att Jurij Gagarin bara var omkring 157 cm lång? | 0) Kapseln var trång / 1) Stolen var redan byggd / 2) Raketen klarade högst 60 kilo / 3) Maten räckte längre
+rymf-0216 [Kosmonauter] Vilken sports SM-final såg Jurij Gagarin på Stockholms stadion 1964? | 0) Bandy / 1) Friidrott / 2) Ishockey / 3) Fotboll
+rymf-0217 [Rymdpionjärer] Vilket trädslag var Jurij Gagarins kodnamn under rymdfärden 1961? | 0) Ek / 1) Björk / 2) Ceder / 3) Gran
+rymf-0218 [Kosmonauter] Vad var unikt med Valentina Teresjkovas dotter, född 1964? | 0) Hon döptes av Gagarin / 1) Hon föddes på en rymdbas / 2) Hon föddes i tyngdlöshet / 3) Båda föräldrarna hade varit i rymden
+rymf-0219 [Rymdpionjärer] Vad gav kosmonauten Aleksej Leonov sina amerikanska kollegor vid mötet i rymden 1975? | 0) Var sin medalj / 1) Egna porträtt av dem / 2) En schackpjäs / 3) Ryska pälsmössor
+rymf-0220 [Drömmar om Mars] Varför måste marshelikoptern Ingenuitys rotorblad snurra så mycket fortare än en vanlig helikopters? | 0) Det blåser alltid storm / 1) Batteriet laddas av farten / 2) Luften på Mars är så tunn / 3) Dragningskraften är starkare där
+rymf-0221 [Snillen och stjärnor] Vad blev Caroline Herschel den första kvinnan att få för sitt arbete med vetenskap? | 0) En adelstitel / 1) Lön / 2) En universitetsplats / 3) Nobelpriset
+rymf-0222 [Himlens kartläggare] Vad försörjde sig syskonen Caroline och William Herschel på innan de blev astronomer? | 0) Boktryckeri / 1) Klockor / 2) Bageri / 3) Musik
+rymf-0223 [Stjärnskådare] Vad gjorde Jocelyn Bell med de tre miljoner dollar hon fick i pris 2018? | 0) Tackade nej till dem / 1) Grundade ett förlag / 2) Köpte ett teleskop / 3) Gav dem till fysikstudenter
+rymf-0224 [Astronomernas värld] Vad har astronomen Nancy Roman kallats, för sin roll på NASA? | 0) Månens drottning / 1) Mars gudmor / 2) Hubbles mor / 3) Satellitdamen
+rymf-0225 [Snillen och stjärnor] Varför fick Vera Rubin inte läsa astronomi vid Princeton på 1940-talet? | 0) Utbildningen hade lagts ned / 1) Betygen var för låga / 2) Kvinnor antogs inte / 3) Hon var utländsk
+rymf-0226 [Himlens kartläggare] Vad visade astronomen Harlow Shapley om solens plats i Vintergatan? | 0) Den ligger inte i mitten / 1) Den ligger utanför galaxen / 2) Den ligger mitt i centrum / 3) Den byter plats varje år
+rymf-0227 [Stjärnskådare] På vilket byggnadsverk i Paris står astronomen Lalandes namn inristat? | 0) Notre-Dame / 1) Triumfbågen / 2) Eiffeltornet / 3) Louvrepyramiden
+rymf-0228 [Rymdord] Vad är terminatorn på månen? | 0) Den djupaste kratern / 1) Månens rotationsaxel / 2) Gränsen mellan ljus och mörker / 3) Punkten närmast jorden
+rymf-0229 [Ord från skyn] Vad ägnar sig en selenograf åt? | 0) Att väga meteoriter / 1) Att skriva horoskop / 2) Att kartlägga månen / 3) Att fotografera solen
+rymf-0230 [Rymdord] Vad var kosmos motsats hos de gamla grekerna? | 0) Kaos / 1) Eros / 2) Logos / 3) Hades
+rymf-0231 [Ord från skyn] Vilket grundämne har fått sitt namn efter himlakroppen Ceres? | 0) Cesium / 1) Curium / 2) Cerium / 3) Krom
+rymf-0232 [Rymdord] Vad kallas den punkt där månen är längst bort från jorden? | 0) Apogeum / 1) Zenit / 2) Perigeum / 3) Nadir
+rymf-0233 [På väg upp] Vilken del av rymdfärjan fick man bygga ny till varje resa? | 0) Startraketerna / 1) Huvudmotorerna / 2) Vingarna / 3) Den stora bränsletanken
+rymf-0234 [Kosmonauter] Vad skrev astronauten Sally Ride böcker om för barn? | 0) Hästar / 1) Naturvetenskap / 2) Spöken / 3) Matlagning
+rymf-0235 [Semester i rymden] Vad trodde många på 1960-talet att man skulle kunna semestra på kring år 2000? | 0) Flygande fartyg / 1) Rymdhotell / 2) Solens yta / 3) Havsbottnen
+rymf-0236 [Semester i rymden] Varför fick Wally Funk inte bli astronaut på 1960-talet, trots godkända tester? | 0) Medborgarskapet var fel / 1) NASA tog bara män / 2) Åldern var för hög / 3) Synen var för dålig
+rymf-0237 [I tv-rutan] Vad har mänskligheten gjort sig av med i Star Treks framtid? | 0) Barn och skolor / 1) Rymdskepp / 2) Krig och fattigdom / 3) Musik och konst
+rymf-0238 [I tv-rutan] Vad är hushållerskan Rosie i den tecknade framtidsserien Jetsons? | 0) En robot / 1) Ett hologram / 2) En katt / 3) En utomjording
+rymf-0239 [Högt däruppe] Vad är en naturlig satellit? | 0) En komets svans / 1) En fågel / 2) En planet utan sol / 3) En måne
+rymf-0240 [Hitta rätt] Vad kostar det en privatperson att använda GPS-signalen? | 0) Några ören per minut / 1) En årsavgift till USA / 2) Ingenting / 3) En skatt på varje mobil
+rymf-0241 [Rymdmat] Vad finns på undersidan av astronauternas matbrickor? | 0) Remmar att spänna fast dem med / 1) Sugproppar / 2) Hjul / 3) En värmeplatta
+rymf-0242 [Ett litet steg] Vad av månlandaren står fortfarande kvar på månen efter Apollo 11? | 0) Landningsstället / 1) Raketspetsen / 2) Hytten / 3) Fallskärmen
+rymf-0243 [Hallå, rymden] Var har man särskild nytta av en satellittelefon? | 0) Under vattnet / 1) I ödemarken utan mobilmaster / 2) I en källare / 3) I tunnelbanan
+rymf-0244 [Svarta hål och ljusår] Varför kan vi inte se hela universum, ens med perfekta teleskop? | 0) Rymddamm är i vägen / 1) Solen bländar oss / 2) Stjärnorna har slocknat / 3) Ljuset har inte hunnit hit
+rymf-0245 [Astronomernas värld] Hur talade fysikern Stephen Hawking under större delen av sin karriär? | 0) Genom en tolk / 1) Med morsesignaler / 2) Med teckenspråk / 3) Med en datorröst
+rymf-0246 [Semester i rymden] Vem blev 2006 den första kvinnliga rymdturisten? | 0) Samantha Cristoforetti / 1) Yi So-yeon / 2) Helen Sharman / 3) Anousheh Ansari
+rymf-0247 [Tid och rum] Hur gick det till när man 2019 kunde visa en bild av ett svart hål? | 0) Radioteleskop runt jorden samarbetade / 1) En rymdsond flög nära hålet / 2) En kamera sattes på månen / 3) Hubbleteleskopet zoomade in
+rymf-0248 [Kosmiska gåtor] Vad är gravitationsvågor? | 0) Stormar på gasplaneter / 1) Ljud från solen / 2) Tidvatten på månen / 3) Krusningar i rumtiden
+rymf-0249 [På vita duken] Vilken roll har den riktige astronauten Jim Lovell i filmen Apollo 13? | 0) Tv-reporter / 1) Präst / 2) Läkare på NASA / 3) Befälhavare på ett fartyg
+rymf-0250 [Ord från skyn] Vad får den som i USA har nått minst 80 kilometers höjd? | 0) Livslång pension / 1) Ett särskilt astronautmärke / 2) En egen asteroid / 3) Diplomatpass

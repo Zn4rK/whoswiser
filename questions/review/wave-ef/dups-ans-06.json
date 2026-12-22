@@ -1,0 +1,30 @@
+{
+ "duplicates": [
+  {
+   "keep": "spre-0096",
+   "drop": "spre-0113",
+   "note": "Båda: latinets terra = jord."
+  },
+  {
+   "keep": "natb-0190",
+   "drop": "natf-0206",
+   "note": "Båda: kalksten löses upp och ger karst (grottor/slukhål)."
+  },
+  {
+   "keep": "djue-0073",
+   "drop": "djue-0038",
+   "note": "Båda: lamadjur hör till familjen kameldjur."
+  },
+  {
+   "keep": "kopb-0239",
+   "drop": "fdnf-0060",
+   "note": "Båda: Hippokrates koppling till Kos."
+  },
+  {
+   "keep": "geod-0245",
+   "drop": "tvsf-0218",
+   "note": "Båda: Christianshavn ligger i Köpenhamn."
+  }
+ ],
+ "giveaways": []
+}

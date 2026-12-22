@@ -1,0 +1,250 @@
+tekf-0001 [Dammbyggen] Efter vilken amerikansk president är vattenmagasinet bakom Grand Coulee-dammen uppkallat? | 0) Woodrow Wilson / 1) Harry S. Truman / 2) Franklin D. Roosevelt / 3) Herbert Hoover
+tekf-0002 [Dammbyggen] På gränsen mellan vilka två delstater ligger Hooverdammen? | 0) Texas och New Mexico / 1) Kalifornien och Oregon / 2) Nevada och Arizona / 3) Utah och Colorado
+tekf-0003 [Dammbyggen] I vilket land ligger den 32 kilometer långa dammvallen Afsluitdijk, som har motorväg ovanpå? | 0) Tyskland / 1) Danmark / 2) Nederländerna / 3) Belgien
+tekf-0004 [Brobyggen] Vad hände med Akashi Kaikyō-brons fästen vid jordbävningen i Kobe 1995, mitt under bygget? | 0) De flyttades ungefär en meter / 1) De sjönk nästan tio meter / 2) De slogs ihop till ett enda / 3) De rasade ned i sundet
+tekf-0005 [Brobyggen] Vad fick den nybyggda Tacoma Narrows-bron i USA att rasa i november 1940? | 0) Vinden satte den i svängning / 1) En lavin drog med sig den / 2) En jordbävning skakade loss den / 3) Ett fartyg körde på den
+tekf-0006 [Sista handen] Vad var speciellt med den sista niten i skotska Forth Bridge, som prinsen av Wales slog in 1890? | 0) Den hade använts i Eiffeltornet / 1) Den var guldfärgad / 2) Den vägde ett halvt ton / 3) Den var gjord av trä
+tekf-0007 [Brobyggen] Vilket material byggdes Forth Bridge helt i, som första bro i Storbritannien? | 0) Betong / 1) Gjutjärn / 2) Stål / 3) Tegel
+tekf-0008 [Brobyggen] Vad händer med stålbågen i Sydney Harbour Bridge på riktigt varma dagar? | 0) Den höjs med upp till 18 cm / 1) Den byter färg från grått till rött / 2) Den sjunker med upp till 18 cm / 3) Den böjs en meter åt sidan
+tekf-0009 [Skenet bedrar] Vilken uppgift har de höga stentornen vid Sydney Harbour Bridges ändar? | 0) De ventilerar en tunnel under bron / 1) De är främst till för utseendet / 2) De bär upp hela bågen / 3) De håller spänningen i vajrarna
+tekf-0010 [Londons broar] Vad drev de öppningsbara klaffarna på Tower Bridge från början? | 0) Hästar / 1) Dieselmotorer / 2) Vattenhjul / 3) Ångmaskiner
+tekf-0011 [Londons broar] Vart flyttades den gamla London Bridge efter att en amerikan hade köpt den 1968? | 0) Till Kalifornien / 1) Till New York / 2) Till Arizona / 3) Till Florida
+tekf-0012 [Londons broar] Vad fanns uppe på London Bridge under medeltiden? | 0) Stadens kyrkogård / 1) Kungens fruktträdgård / 2) En rad väderkvarnar / 3) Affärer, kyrkor och värdshus
+tekf-0013 [Jämviktskonst] Vilken tänkares princip gör att båtlyften Falkirkhjulets två behållare alltid väger lika mycket? | 0) Pythagoras / 1) Arkimedes / 2) Euklides / 3) Aristoteles
+tekf-0014 [Lagom till festen] Till vilket evenemang stod Vasco da Gama-bron i Lissabon klar våren 1998? | 0) Eurovision Song Contest / 1) Fotbolls-EM / 2) Världsutställningen / 3) Sommar-OS
+tekf-0015 [Längs kanalen] Vilken sägenomspunnen sjö ingår i Kaledoniska kanalen tvärs genom Skottland? | 0) Loch Lomond / 1) Windermere / 2) Loch Leven / 3) Loch Ness
+tekf-0016 [Längs kanalen] Vad kallas den rad av åtta slussar vid Banavie som hör till Kaledoniska kanalen? | 0) Drakens rygg / 1) Jättens trappa / 2) Poseidons port / 3) Neptuns trappa
+tekf-0017 [Brobyggen] Varför började man bygga Karlsbron i Prag år 1357? | 0) Påven skulle komma på besök / 1) En ny borg behövde vindbrygga / 2) Staden hade brunnit / 3) Den förra bron hade rasat
+tekf-0018 [Höga torn] Vilken teknisk bedrift 1957 bidrog till det rymdinspirerade utseendet på Berlins tv-torn? | 0) Den första kommunikationssatelliten / 1) Jurij Gagarins rymdfärd / 2) Den första månlandningen / 3) Uppskjutningen av Sputnik 1
+tekf-0019 [Höga torn] I vilken stad står det 540 meter höga tv-tornet Ostankino? | 0) Minsk / 1) Warszawa / 2) Moskva / 3) Kiev
+tekf-0020 [Färgkoder] Varför är Tokyo Tower målat i orange och vitt? | 0) För att likna den japanska flaggan / 1) Det är stadens officiella färger / 2) För att det inte ska rosta / 3) För flygsäkerhetens skull
+tekf-0021 [Skyskrapor] Vad syftar "Empire State" på i namnet Empire State Building? | 0) Delstaten New Yorks smeknamn / 1) Ett försäkringsbolag / 2) Det brittiska imperiet / 3) En gammal biograf på tomten
+tekf-0022 [Skyskrapor] Ungefär hur lång tid tog det att uppföra Empire State Building? | 0) Tre månader / 1) Drygt tio år / 2) Knappt fem år / 3) Drygt ett år
+tekf-0023 [Skyskrapor] Vad oroade myndigheterna så att bygget av Chicagos Home Insurance Building stoppades på 1880-talet? | 0) Hissarna gick för fort / 1) Tomten låg på sankmark / 2) Fönstren släppte in för mycket sol / 3) Huset var ovanligt lätt
+tekf-0024 [Skyskrapor] Vilken skyskrapa i New York var världens högsta mellan 1913 och 1930? | 0) Woolworth Building / 1) Flatiron Building / 2) Empire State Building / 3) Chrysler Building
+tekf-0025 [Skyskrapor] Vilken byggnad tog 1998 över titeln som världens högsta från Sears Tower i Chicago? | 0) Shanghai Tower / 1) Taipei 101 / 2) Burj Khalifa / 3) Petronas Towers
+tekf-0026 [Rekordhöga hus] Vilken traditionell sorts byggnad påminner skyskrapan Taipei 101 om? | 0) En jurta / 1) En minaret / 2) En pyramid / 3) En pagod
+tekf-0027 [Höga torn] Vilket material är det 18 våningar höga norska huset Mjøstårnet känt för att vara byggt av? | 0) Sandsten / 1) Trä / 2) Glas / 3) Is
+tekf-0028 [Under floden] Vilken ny uppfinning använde Marc Brunel när tunneln under Themsen började grävas 1825? | 0) Tryckluftsborren / 1) Ångvälten / 2) Dynamiten / 3) Tunnelskölden
+tekf-0029 [Under floden] Vilken trafik var Themsentunneln från 1843 ursprungligen tänkt för? | 0) Pråmar / 1) Ånglok / 2) Fotgängare / 3) Hästdragna vagnar
+tekf-0030 [I tunneln] Varför byggde man tre stora bergssalar inne i den norska Lærdalstunneln? | 0) Så att förarna inte ska somna / 1) Så att vägsalt kan lagras / 2) Så att bilar kan tankas / 3) Så att konserter kan hållas där
+tekf-0031 [Från strand till strand] Varför fick hängbron över Menaisundet i Wales inte byggas för låg? | 0) Ångtåg skulle gå under den / 1) Tidvattnet kunde dränka den / 2) Flottans segelskepp skulle fram / 3) Isen kunde krossa den
+tekf-0032 [Före tornet] Vilken berömd konstruktör ritade järnvägsbron Garabit-viadukten i Frankrike på 1880-talet? | 0) Ferdinand de Lesseps / 1) John Roebling / 2) Gustave Eiffel / 3) Isambard Kingdom Brunel
+tekf-0033 [Från strand till strand] Vilka två delstater förbinds av George Washington Bridge? | 0) New York och Connecticut / 1) New York och New Jersey / 2) Pennsylvania och Delaware / 3) Virginia och Maryland
+tekf-0034 [Svenska broar] Vilken bro över Ångermanälven rasade 1939, medan den höll på att byggas? | 0) Almöbron / 1) Sandöbron / 2) Hammarsbron / 3) Högakustenbron
+tekf-0035 [Hur funkar det?] Vad gör att det krävs så lite kraft för att fälla upp en klaffbro? | 0) Vattnets strömning / 1) Tryckluft i brobanan / 2) Magneter i fästena / 3) En motvikt
+tekf-0036 [Brotyper] Vilken brotyp är den äldsta, enklaste och vanligaste? | 0) Klaffbro / 1) Snedkabelbro / 2) Balkbro / 3) Hängbro
+tekf-0037 [Brotyper] Vad är det som håller ihop bågarna i en bågbro? | 0) Brons egen tyngd / 1) Vindens tryck / 2) Spända stålvajrar / 3) Vattnets lyftkraft
+tekf-0038 [Romarnas ingenjörer] Vad saknas mellan granitblocken i den romerska akvedukten i Segovia? | 0) Mellanrum / 1) Tyngd / 2) Friktion / 3) Murbruk
+tekf-0039 [Rostfrågan] Vad är det som skyddar cortenstål, det rödbruna stålet på många fasader, mot att rosta sönder? | 0) Ett tätt lager av rost / 1) Inblandat guld / 2) En tunn hinna av olja / 3) Ett lager klarlack
+tekf-0040 [Metallkunskap] Vad består duraluminium av förutom aluminium, framför allt? | 0) Bly / 1) Tenn / 2) Silver / 3) Koppar
+tekf-0041 [Plastkunskap] Vilken seg och genomskinlig plast används till bland annat visir, flygplansfönster och cd-skivor? | 0) Polykarbonat / 1) Bakelit / 2) Cellofan / 3) Polystyren
+tekf-0042 [Ett bra par] Vilken likhet mellan stål och betong är viktig för att armerad betong ska fungera? | 0) De rostar lika långsamt / 1) De väger lika mycket / 2) De leder ström lika bra / 3) De utvidgas nästan lika av värme
+tekf-0043 [I betongblandaren] Vad är det enda material som människan använder ännu mer av än betong? | 0) Vatten / 1) Olja / 2) Trä / 3) Stål
+tekf-0044 [Plastkunskap] Vilket starkt doftande ämne gjorde den tidiga plasten celluloid mjuk och formbar? | 0) Mentol / 1) Terpentin / 2) Ammoniak / 3) Kamfer
+tekf-0045 [Tygkunskap] Vad är så kallad krossad sammet egentligen för slags tyg? | 0) Flanell / 1) Manchester / 2) Frotté / 3) Velour
+tekf-0046 [Jeansdetektiven] Varför är insidan av ett par nya blåjeans mycket ljusare än utsidan? | 0) Bara varptrådarna är blå / 1) Insidan har blekts med klor / 2) Insidan är fodrad med linne / 3) Färgen har målats på utanpå
+tekf-0047 [Tygkunskap] Vad är den grova växtfibern jute mest känd för att bli till? | 0) Säckar / 1) Segel / 2) Sytråd / 3) Fisknät
+tekf-0048 [Tygkunskap] Vad är det man ser på ytan av ett tyg som är vävt i kypert? | 0) Sneda linjer / 1) Små hål / 2) Lösa öglor / 3) Upphöjda cirklar
+tekf-0049 [Tygkunskap] Vad kallas ett tyg i den enkla bindningen tuskaft när det är vävt av silke? | 0) Damast / 1) Taft / 2) Lärft / 3) Domestik
+tekf-0050 [I badrummet] Vad består ytan på en frottéhandduk av, som gör att den suger upp så bra? | 0) Små luftbubblor / 1) Hårt spänd silkestråd / 2) Små öglor / 3) Kardad ull
+tekf-0051 [Tygkunskap] Vad gör man med yllet i en vadmalsstamp? | 0) Trycker mönster på det / 1) Valkar ihop det till ett tätare tyg / 2) Färgar det med växtfärger / 3) Klipper det i smala remsor
+tekf-0052 [I köket] Vad var vaxdukar gjorda av från början? | 0) Flätat och vaxat gräs / 1) Tyg bestruket med vax / 2) Gummi från bildäck / 3) Tunt läder med lack
+tekf-0053 [I tygaffären] Vad är det gamla svenska ordet för kanvas, det tåliga tyget i tält och tygskor? | 0) Madrassvar / 1) Segelduk / 2) Vaxduk / 3) Säckväv
+tekf-0054 [I krigets tjänst] Vilket material kunde nylon ersätta i fallskärmar under andra världskriget? | 0) Sammet / 1) Gummi / 2) Läder / 3) Siden
+tekf-0055 [Seglivad skröna] Vilka två städer har enligt en seglivad men falsk historia gett nylon dess namn? | 0) New York och London / 1) New Delhi och London / 2) Nice och Lyon / 3) New Orleans och Lyon
+tekf-0056 [I återvinningen] Ungefär hur många gånger kan en pappersfiber återvinnas innan den är utsliten? | 0) 20–25 gånger / 1) 1–2 gånger / 2) 5–7 gånger / 3) Över 100 gånger
+tekf-0057 [I återvinningen] Varför bör kuvert inte läggas bland returpapperet? | 0) Frimärkena är giftiga / 1) Limmet ställer till problem / 2) Papperet är för vitt / 3) De kan innehålla hemligheter
+tekf-0058 [Äkta vara] Hur gör man enklast för att se en vattenstämpel i ett papper? | 0) Lägger det i frysen / 1) Håller upp det mot ljuset / 2) Doppar det i vatten / 3) Skrapar på ytan
+tekf-0059 [Pappersexercis] Vad avgör om en pappersprodukt räknas som papper, kartong eller papp? | 0) Hur många gånger den vikts / 1) Vilken färg den har / 2) Hur mycket den väger per kvadratmeter / 3) Vilket träslag den är gjord av
+tekf-0060 [På väggen] Vilken praktisk nytta gjorde de vävda tapeterna på medeltidens stenväggar? | 0) De skrämde bort råttor / 1) De fångade upp regnvatten / 2) De höll kvar värmen / 3) De dolde hemliga dörrar
+tekf-0061 [Pengar i handen] Vilken växtfiber används ofta till sedelpapper i stället för trä? | 0) Bomull / 1) Sockerrör / 2) Vass / 3) Bambu
+tekf-0062 [Spegel, spegel] Vad speglade människor sig i innan metallspeglarna kom? | 0) Polerad bärnsten / 1) Hopfogade snäckskal / 2) Svart vulkaniskt glas / 3) Genomskinlig bergkristall
+tekf-0063 [Glas och kristall] Vilket mineral skulle kristallglas likna, när namnet uppstod? | 0) Diamant / 1) Topas / 2) Bergkristall / 3) Fältspat
+tekf-0064 [Glas och kristall] Varifrån kom de glasblåsare som Gustav Vasa lät hämta till Sverige på 1550-talet? | 0) Paris / 1) Lübeck / 2) Böhmen / 3) Venedig
+tekf-0065 [Namnet lever kvar] Vad utvecklade skotten John Loudon McAdam, som har gett oss ordet makadam? | 0) En vattentät regnrock / 1) En sorts nötkaka / 2) En räfflad gevärspipa / 3) Ett sätt att bygga vägar
+tekf-0066 [På golvet] Vad är de små färgade prickarna i ett blankslipat terrazzogolv? | 0) Luftbubblor / 1) Snäckor och ben / 2) Målarstänk / 3) Krossad sten
+tekf-0067 [Sten för sten] Vad betyder latinets granum, som har gett bergarten granit dess namn? | 0) Berg / 1) Korn / 2) Grå / 3) Hårdhet
+tekf-0068 [I smedjan] Vad är det som gör smidesjärn mjukt och lätt att smida? | 0) Det innehåller mycket tenn / 1) Det innehåller mycket lite kol / 2) Det har kylts i olja / 3) Det är blandat med lera
+tekf-0069 [Sten för sten] Hur skiljer sig adobe, eller lersten, från vanligt tegel? | 0) Leran är blandad med järn / 1) Leran är inte bränd / 2) Stenen är glaserad / 3) Stenen är sexkantig
+tekf-0070 [På vägen] Vilket klibbigt ämne höll förr ofta ihop stenarna i asfalt, innan bitumen tog över? | 0) Bivax / 1) Fiskolja / 2) Stenkolstjära / 3) Naturgummi
+tekf-0071 [Sten för sten] Vilken egenskap gör skiffer så användbart som takmaterial? | 0) Det leder bort blixten / 1) Det smälter snö av sig självt / 2) Det går lätt att klyva i skivor / 3) Det flyter på vatten
+tekf-0072 [Dubbla namn] Vilken svensk uppfinnare har gett kardanknuten dess andra svenska namn? | 0) Alfred Nobel / 1) Christopher Polhem / 2) John Ericsson / 3) Gustaf de Laval
+tekf-0073 [Namnet lever kvar] Vilken italienare från renässansen har gett kardanknuten dess namn? | 0) Gerolamo Cardano / 1) Evangelista Torricelli / 2) Luigi Galvani / 3) Filippo Brunelleschi
+tekf-0074 [I labbet] Vilken britt hade konstruerat en gasbrännare som bunsenbrännaren bygger på? | 0) Humphry Davy / 1) Isaac Newton / 2) Michael Faraday / 3) John Dalton
+tekf-0075 [I labbet] Varför fick petriskålen ett lock tio år efter att den hade införts? | 0) För att tåla att tappas / 1) För att hålla smuts borta / 2) För att hålla värmen inne / 3) För att kunna staplas högt
+tekf-0076 [I labbet] Vad är fördelen med att en E-kolv har så smal hals? | 0) Den går lättare att blåsa / 1) Den blir varm snabbare / 2) Mindre vätska dunstar bort / 3) Den rymmer mer vätska
+tekf-0077 [Namnet lever kvar] Vad är det spektakulära som en teslaspole kan göra? | 0) Skjuta ut blixtar / 1) Få folk att sväva / 2) Frysa vatten direkt / 3) Göra saker osynliga
+tekf-0078 [Hårresande teknik] Vilken sorts elektricitet alstrar en Van de Graaff-generator med sitt löpande band? | 0) Växelström / 1) Solel / 2) Statisk elektricitet / 3) Trefasström
+tekf-0079 [Namnet lever kvar] Varför behöver en bilradio antennen på utsidan av bilen? | 0) Karossen skärmar av radiovågorna / 1) Motorn låter för mycket / 2) Antennen måste kylas av fartvinden / 3) Radion skulle bli för varm
+tekf-0080 [Laddat namn] Vilken uppfinning från år 1800 är italienaren Alessandro Volta känd för? | 0) Telegrafen / 1) Glödlampan / 2) Batteriet / 3) Åskledaren
+tekf-0081 [Laddat namn] Vilka två metaller varvades i Alessandro Voltas första batteri? | 0) Silver och zink / 1) Guld och bly / 2) Aluminium och krom / 3) Järn och tenn
+tekf-0082 [Vattnets kraft] Vad sitter runt kanten på hjulet i en peltonturbin, där vattenstrålarna träffar? | 0) Propellerblad / 1) Skålar / 2) Magneter / 3) Borstar
+tekf-0083 [Vattnets kraft] Vad liknar en kaplanturbin mest? | 0) Ett kvarnhjul med skopor / 1) En båtpropeller / 2) En vindsnurra av papper / 3) En korkskruv
+tekf-0084 [Oväntade uppfinnare] Vilket yrke hade skotten Robert Stirling, som uppfann stirlingmotorn 1816? | 0) Barberare / 1) Läkare / 2) Klocksmed / 3) Präst
+tekf-0085 [Läsa i mörkret] Vad byggde den unge Louis Braille bland annat sin punktskrift på? | 0) Notskrift för orgel / 1) Ett hemligt diplomatspråk / 2) Egyptiska hieroglyfer / 3) Ett militärt skriftsystem
+tekf-0086 [Gummi och plast] Vad händer med gummi om man vulkaniserar det alltför mycket? | 0) Det blir genomskinligt / 1) Det börjar jäsa / 2) Det blir hårt / 3) Det blir rinnande
+tekf-0087 [I badrumsskåpet] Vad är vaselin tillverkat av? | 0) Petroleum / 1) Fårtalg / 2) Bivax / 3) Kokosfett
+tekf-0088 [Gummi och plast] Av vilket livsmedel gjordes den tidiga plasten galalit? | 0) Ägg / 1) Potatis / 2) Mjölk / 3) Honung
+tekf-0089 [Gummi och plast] Vilket träslag har gett namn åt det svarta, hårda materialet ebonit? | 0) Ek / 1) Valnöt / 2) Mahogny / 3) Ebenholts
+tekf-0090 [Namnet lever kvar] Vad är ordet silhuett bildat av? | 0) Namnet på ett tyskt slott / 1) Latinets ord för skugga / 2) Italienskans ord för sax / 3) En fransmans efternamn
+tekf-0091 [Uppkallat efter någon] Var på en cykel brukar man hitta en bowdenkabel, en vajer som löper i ett böjligt rör? | 0) I sadelstolpen / 1) Inuti däcket / 2) Till handbromsen / 3) I ringklockan
+tekf-0092 [Uppkallat efter någon] Vem har gett namn åt galvanisering, metoden att täcka stål med zink? | 0) Alessandro Volta / 1) Luigi Galvani / 2) Guglielmo Marconi / 3) Galileo Galilei
+tekf-0093 [I köket] Vad hade Tuppers företag som första tillverkare börjat använda i hushållsvaror 1938? | 0) Plasten polyeten / 1) Naturgummi / 2) Rostfritt stål / 3) Härdat glas
+tekf-0094 [Lekfull forskning] Vad hade bröderna Montgolfier lekt med, upp och ned, innan de byggde varmluftsballonger? | 0) Papperspåsar / 1) Fallskärmar / 2) Såpbubblor / 3) Svinblåsor
+tekf-0095 [Kraftverk] Vad är det som bolmar ut ur de stora kyltornen vid många kraftverk? | 0) Vattenånga / 1) Radioaktiv gas / 2) Avgaser från diesel / 3) Rök från kol
+tekf-0096 [Kraftverk] Hur kan ett solkraftverk göra el utan solceller? | 0) Ljuset skickas genom fiberkabel / 1) Speglar samlar solljuset till hetta / 2) Svarta segel fångar solvinden / 3) Växter förbränns i solen
+tekf-0097 [Svenska landmärken] Vilket vattentorn från 1958 har blivit förebild för många moderna svenska vattentorn? | 0) Skansen Kronan i Göteborg / 1) Kaknästornet i Stockholm / 2) Svampen i Örebro / 3) Kärnan i Helsingborg
+tekf-0098 [Över ytan] Vad har gett fyrar deras namn på bland annat franska, italienska och spanska? | 0) Namnet på en havsgud / 1) En fransk fyrbyggare / 2) Ön där fyren i Alexandria stod / 3) Ett ord för stjärna
+tekf-0099 [Höga torn] Ungefär hur höga kan de högsta industriskorstenarna vara? | 0) 1 000 meter / 1) 1 600 meter / 2) 400 meter / 3) 100 meter
+tekf-0100 [Industriminnen] Vad förvarades i en gasklocka, en syn som var vanlig i städer förr? | 0) Dricksvatten / 1) Stadsgas / 2) Tändstickor / 3) Spannmål
+tekf-0101 [Med dunder och brak] Vad är de tunga mattorna gjorda av som läggs över berget vid sprängning nära hus? | 0) Gamla däck / 1) Våta filtar / 2) Flätad koppar / 3) Pressad halm
+tekf-0102 [På bygget] Vad drog upp skopan på en grävmaskin innan hydrauliken tog över på 1960-talet? | 0) Magneter / 1) Stålvajrar och vinschar / 2) Kedjor av trä / 3) Tryckluft
+tekf-0103 [Ordens rötter] Vilket ord är ordet tunnel släkt med? | 0) Dunkel / 1) Tumla / 2) Tunna / 3) Tunn
+tekf-0104 [Längs kanalen] Ungefär hur högt över havet lyfts fartygen när de passerar Panamakanalen? | 0) 90 meter / 1) 2 meter / 2) 26 meter / 3) 260 meter
+tekf-0105 [Smart lösning] Vad händer med broarna i ändarna av Korinthkanalen när ett fartyg ska fram? | 0) De sänks ned under vattnet / 1) De lyfts av en kran / 2) De dras in i berget / 3) De flyter ut i havet
+tekf-0106 [Längs kanalen] Efter vem var Kielkanalen tidigare uppkallad? | 0) Karl den store / 1) Otto von Bismarck / 2) Kejsar Wilhelm / 3) Fredrik den store
+tekf-0107 [Nytt namn] Vad hette Canal du Midi innan franska revolutionärer döpte om den 1789? | 0) Canal Royal de Languedoc / 1) Canal des Pyrénées / 2) Canal de Louis XIV / 3) Canal de la Bastille
+tekf-0108 [I Kina] Vilka två stora floder binder Stora kanalen i Kina samman, bland annat? | 0) Amur och Indus / 1) Mekong och Ganges / 2) Röda floden och Mekong / 3) Gula floden och Yangtze
+tekf-0109 [Långt före sin tid] Vilken härskare lät år 793 gräva en föregångare till kanalen mellan Rhen och Donau? | 0) Julius Caesar / 1) Djingis khan / 2) Karl den store / 3) Fredrik Barbarossa
+tekf-0110 [Svenska kanaler] Vilka varor byggdes Strömsholms kanal på 1700-talet framför allt för att frakta? | 0) Timmer från Lappland / 1) Fisk från Vättern / 2) Produkter från järnbruken / 3) Glas från Småland
+tekf-0111 [Svenska kanaler] Vilken ingenjör, bror till skaparen av Monitor, ledde bygget av Dalslands kanal? | 0) Göran Fredrik Göransson / 1) Claes Adelsköld / 2) Nils Ericson / 3) Baltzar von Platen
+tekf-0112 [Svenska kanaler] Vilken stad i Östergötland passerar Kinda kanal? | 0) Vadstena / 1) Linköping / 2) Motala / 3) Norrköping
+tekf-0113 [Svenska kanaler] Vilken utländsk kanal brukar räknas som Göta kanals systerkanal? | 0) Eriekanalen / 1) Canal du Midi / 2) Kielkanalen / 3) Kaledoniska kanalen
+tekf-0114 [I Amsterdam] I vilken form är Amsterdams huvudkanaler från 1600-talet anlagda runt stadskärnan? | 0) I halvcirklar / 1) I ett rutnät / 2) Som ett kors / 3) I en åtta
+tekf-0115 [Romarnas ingenjörer] Vad låg vid varje romersk mil längs Hadrianus mur? | 0) Tempel åt Mars / 1) Små befästningar med portar / 2) Milstenar av brons / 3) Varma badhus
+tekf-0116 [Forntidens byggare] Vad var Cheopspyramiden täckt med när den var ny? | 0) Rödmålad lera / 1) Vitpolerad kalksten / 2) Tunna guldplåtar / 3) Svart basalt
+tekf-0117 [Plastkunskap] Hur får man PET-flaskor att bli genomskinliga när plasten tillverkas? | 0) Den blandas med glaspulver / 1) Den bleks i solljus / 2) Plasten kyls ned snabbt / 3) Den poleras med diamanter
+tekf-0118 [Lyckliga misstag] Vad hade Eduard Simon destillerat 1839 när han av misstag upptäckte plasten polystyren? | 0) Harts från ett träd / 1) Olja från en val / 2) Vatten från en svavelkälla / 3) Saft från sockerbetor
+tekf-0119 [Plastkunskap] Vad i ett hus är ofta gjort av styv PVC? | 0) Avloppsrör / 1) Diskbänkar / 2) Takpannor / 3) Element
+tekf-0120 [Plastkunskap] Vad händer med plasten polypropen när det blir minusgrader? | 0) Den blir spröd / 1) Den byter färg / 2) Den krymper till hälften / 3) Den smälter
+tekf-0121 [Plastigt värre] Vilken gröda kan man göra bioplast av? | 0) Rabarber / 1) Majs / 2) Lök / 3) Gurka
+tekf-0122 [Plastigt värre] Hur tillverkas de flesta detaljer av plast? | 0) Smält plast pressas in i en form / 1) Plasten hyvlas ur stora block / 2) Plasten vävs av tunna trådar / 3) Plasten blåses som såpbubblor
+tekf-0123 [I virkestraven] Varför är limträ starkare än vanligt virke av samma storlek? | 0) Limmet innehåller stål / 1) Alla årsringar har tagits bort / 2) Kvistar och fel sprids ut / 3) Träet har kokats i olja
+tekf-0124 [I virkestraven] Vad blandas träull med för att bli ljuddämpande plattor i tak? | 0) Flytande glas / 1) Honung / 2) Cement / 3) Sågspån
+tekf-0125 [På bygget] Till vad används starka och lätta bambustammar ofta på byggen? | 0) Takpannor / 1) Murbruk / 2) Byggnadsställningar / 3) Elledningar
+tekf-0126 [Tak över huvudet] Vilken är troligen den äldsta sortens tak? | 0) Stråtak / 1) Tegeltak / 2) Skiffertak / 3) Plåttak
+tekf-0127 [På bygget] Hur gör man för att tömma en vanlig trumma som blandar betong? | 0) Trumman får snurra åt andra hållet / 1) Trumman skruvas isär / 2) Trumman fylls med tryckluft / 3) Trumman värms upp underifrån
+tekf-0128 [Glas och kristall] Hur kunde glasblåsare förr göra platt fönsterglas? | 0) En blåst cylinder klipptes upp / 1) Glaset fick frysa på is / 2) Glaset hamrades ut på sten / 3) En kula sågades i skivor
+tekf-0129 [Glas och kristall] Varför används ibland fönster av blyglas på sjukhus? | 0) De dämpar allt ljud / 1) De går inte att repa / 2) De håller bakterier borta / 3) De stoppar röntgenstrålning
+tekf-0130 [I sylådan] Vad gjorde man av nötter från elfenbenspalmen fram till 1930-talet? | 0) Nålar / 1) Knappar / 2) Sytråd / 3) Fingerborgar
+tekf-0131 [Från strand till strand] Vilken väg kom stålet från USA:s östkust till bygget av Golden Gate-bron? | 0) Runt Kap Horn / 1) Genom Panamakanalen / 2) Med tåg hela vägen / 3) Genom Suezkanalen
+tekf-0132 [Färgkoder] Varför passar den rödorange färgen på Golden Gate-bron så bra just där den står? | 0) Färgen reflekterar värmen / 1) Färgen skrämmer bort måsar / 2) Bron syns i dimman / 3) Färgen var billigast
+tekf-0133 [Från strand till strand] Vad utlöste panik bland folk på Brooklyn Bridge en vecka efter invigningen 1883? | 0) En brand i ett av tornen / 1) Ett rykte om att bron skulle rasa / 2) En oväntad solförmörkelse / 3) En ångbåt som körde på bron
+tekf-0134 [Rekordhöga hus] Vad byggdes i hemlighet inne i Chrysler Building för att vinna höjdkampen 1930? | 0) Ett uppblåsbart tak / 1) En radiosändare / 2) Spiran / 3) Ett extra hisschakt
+tekf-0135 [Hantverk på hög höjd] Vilket redskap använder målarna när hela Eiffeltornet målas om? | 0) Färgspruta / 1) Pensel / 2) Svamp / 3) Roller
+tekf-0136 [Höga torn] Vilket slags företag har gett namn åt CN Tower i Toronto? | 0) En tv-kanal / 1) Ett järnvägsbolag / 2) En bank / 3) En tidning
+tekf-0137 [Ordens rötter] Vad kunde ordet skyskrapa betyda innan det började användas om höga hus? | 0) En sorts drake av papper / 1) En kikare för stjärnor / 2) En mycket lång person / 3) Ett segel högt upp i masten
+tekf-0138 [I skyn] Vad skiljer egentligen en mast från ett torn? | 0) Masten är gjord av trä / 1) Masten är alltid högre / 2) Masten saknar belysning / 3) Masten hålls upp av vajrar
+tekf-0139 [I etern] Vilken svensk stad fick 1927 en berömd långvågssändare för radio? | 0) Karlsborg / 1) Lidköping / 2) Motala / 3) Katrineholm
+tekf-0140 [I etern] Vad är det för slags anläggning som är världsarv i Grimeton utanför Varberg? | 0) En ubåtshamn / 1) En radiostation / 2) Ett observatorium / 3) Ett järnbruk
+tekf-0141 [Mot stormen] Varför har den stora översvämningsbarriären Oosterscheldekering i Nederländerna portar som brukar stå öppna? | 0) Portarna rostar om de stängs / 1) Djurlivet och fisket ska skyddas / 2) Portarna är för tunga att stänga / 3) Vattnet behövs till odlingar
+tekf-0142 [Metallkunskap] Vad är snabbstål extra bra på, jämfört med vanligt verktygsstål? | 0) Att leda ström / 1) Att vara hårt trots hetta / 2) Att smälta fort / 3) Att aldrig kunna rosta
+tekf-0143 [Oväntade uppfinnare] Vad sålde Ed Cox, som 1917 kom på stålullen för att locka kunder? | 0) Mattor / 1) Böcker / 2) Grytor / 3) Tvål
+tekf-0144 [Från strand till strand] Vilken liten ö passerar man mitt på Stora Bältbron? | 0) Sprogø / 1) Fanø / 2) Langeland / 3) Samsø
+tekf-0145 [Forntidens byggare] Varför fick Hagia Sofia en ny kupol redan efter drygt tjugo år? | 0) Den gamla var för mörk / 1) Blixten hade slagit ned / 2) En jordbävning fällde den gamla / 3) Kejsaren ville ha guldtak
+tekf-0146 [Romarnas ingenjörer] Vad gjorde man av mycket av marmorn från Colosseum, förutom att bygga nya hus? | 0) Brände den till kalk / 1) Krossade den till glas / 2) Målade om den till altare / 3) Sålde den som tvål
+tekf-0147 [Svenska kanaler] Vad fick varje soldat som hade grävt på Göta kanal som minne? | 0) En silvermedalj / 1) En förgylld spade / 2) Fri resa på kanalen / 3) Ett eget torp
+tekf-0148 [I skyn] Hur mycket vrider sig Turning Torso i Malmö från botten till toppen? | 0) Ett halvt varv / 1) Ett kvarts varv / 2) Tre fjärdedels varv / 3) Ett helt varv
+tekf-0149 [Längs kanalen] Vad gick det åt omkring 200 miljoner liter av för varje fartyg genom de gamla slussarna i Panama? | 0) Smörjolja / 1) Sötvatten / 2) Tryckluft / 3) Havsvatten
+tekf-0150 [Heta fakta] Vad är en solkurva på järnvägen? | 0) En skugga över en växel / 1) Ett diagram över tågtider / 2) Räls som böjts av värme / 3) Ett spår som följer solen
+tekf-0151 [Heta fakta] Vilken metall blandas som pulver med järnoxid vid termitsvetsning av räls? | 0) Koppar / 1) Nickel / 2) Zink / 3) Aluminium
+tekf-0152 [Bland jättar] Vad är Bagger 293, som är 225 meter lång och väger 14 200 ton? | 0) En grävmaskin / 1) En oljetanker / 2) En rymdraket / 3) En bandvagn för raketer
+tekf-0153 [Luftigt värre] Vilka har glädje av vindtunnlar där luften blåser rakt uppåt? | 0) Fallskärmshoppare / 1) Segelbåtsbyggare / 2) Cykelfabriker / 3) Glasblåsare
+tekf-0154 [Mal på] Vad är det man vrider på en stubbkvarn när vinden byter riktning? | 0) Hela kvarnhuset / 1) Marken runt kvarnen / 2) Bara taket / 3) Kvarnstenen
+tekf-0155 [Mal på] Var träffar vattnet ett överfallshjul? | 0) På undersidan / 1) På ovansidan / 2) Mitt på navet / 3) Bakifrån, längst ned
+tekf-0156 [I virkestraven] Vad är stavarna som har gett stavkyrkorna deras svenska namn? | 0) Snidade runstavar / 1) Läktarens räcke / 2) Biskopens kräklor / 3) Stående plankor i väggarna
+tekf-0157 [Färgkoder] Vad är de vita, segelformade taken på operahuset i Sydney täckta av? | 0) Klinkerplattor / 1) Marmorskivor / 2) Segelduk / 3) Målad plåt
+tekf-0158 [I betongblandaren] Vad är skillnaden mellan cement och betong? | 0) Cement är en ingrediens i betong / 1) Cement är betong som torkat / 2) Betong är en ingrediens i cement / 3) Det är två namn på samma sak
+tekf-0159 [Laddat namn] Vad gör en generator? | 0) Lagrar el till senare / 1) Gör om rörelse till el / 2) Gör om el till ljus / 3) Höjer spänningen i elnätet
+tekf-0160 [Mjukare tider] Vad skröt en tillverkare 1935 med att toalettpapperet inte längre innehöll? | 0) Stickor och flisor / 1) Tryckt text / 2) Giftigt klor / 3) Stärkelse
+tekf-0161 [På väggen] Varför kunde vackra tapeter från 1800-talet vara farliga? | 0) De var indränkta med bly / 1) De fattade eld av solljus / 2) Papperet drog till sig löss / 3) Färgerna innehöll arsenik
+tekf-0162 [Uppkallat efter någon] Vad liknade Marco Polo det kinesiska porslinet vid, vilket gav det dess namn? | 0) En nymåne / 1) En istapp / 2) Ett snäckskal / 3) En äggula
+tekf-0163 [Glas och kristall] Vad är det som gör enkelt flaskglas grönt? | 0) Järn i glasmassan / 1) Alger i sanden / 2) Inblandad färg från gräs / 3) För låg värme i ugnen
+tekf-0164 [I kökslådan] Vad betyder märkningen 18/8 på rostfria bestick? | 0) Längd och bredd i cm / 1) Procent krom och nickel / 2) Hårdhet och vikt / 3) År och månad för tillverkning
+tekf-0165 [Ordens rötter] Vad kallades en fönsteröppning i Norden förr, ett ord som lever kvar i engelskans window? | 0) Vindöga / 1) Husnäsa / 2) Ljushål / 3) Solport
+tekf-0166 [Rekordhöga hus] Vilken uppfinning behövdes innan det blev vettigt att bygga skyskrapor? | 0) Hissen / 1) Telefonen / 2) Glödlampan / 3) Dammsugaren
+tekf-0167 [Luftigt värre] Hur många blad har de flesta stora vindkraftverk? | 0) Sex / 1) Fyra / 2) Tre / 3) Ett
+tekf-0168 [Luftigt värre] Hur mycket mer effekt finns i vinden när vindhastigheten fördubblas? | 0) 2 gånger så mycket / 1) 16 gånger så mycket / 2) 8 gånger så mycket / 3) 4 gånger så mycket
+tekf-0169 [Längs kanalen] Vad händer i slussen när en båt som ska uppåt har kört in och porten har stängts? | 0) En kran lyfter båten / 1) Båten dras upp på räls / 2) Vattnet pumpas ut / 3) Vatten släpps in
+tekf-0170 [Rostfrågan] Varför rostar järn normalt inte när det är ingjutet i betong? | 0) Betongen är basisk / 1) Betongen är magnetisk / 2) Betongen är helt lufttom / 3) Betongen är saltad
+tekf-0171 [Med dunder och brak] Varför var ren nitroglycerin så farlig att arbeta med före dynamiten? | 0) Den frätte hål i stål / 1) Den drog till sig åskan / 2) Den tappade snabbt sin kraft / 3) Den kunde explodera av ett slag
+tekf-0172 [Hårt mot hårt] Vad händer med en djurhud som inte garvas till läder? | 0) Den ruttnar / 1) Den blir till glas / 2) Den blir självlysande / 3) Den växer
+tekf-0173 [Äkta eller falskt] Vad ska materialet skai likna? | 0) Läder / 1) Siden / 2) Marmor / 3) Ull
+tekf-0174 [Mjukisdecennium] Vilket decennium förknippas mjuka dräkter i velour ofta med? | 0) 1940-talet / 1) 1920-talet / 2) 2010-talet / 3) 1970-talet
+tekf-0175 [På repet] Vad kallas änden på ett rep? | 0) Tamp / 1) Skaft / 2) Tåt / 3) Klo
+tekf-0176 [På gatan] Vad skiljer kullersten från vanlig gatsten? | 0) Stenarna är svartmålade / 1) Stenarna är runda / 2) Stenarna är av tegel / 3) Stenarna är ihåliga
+tekf-0177 [På bygget] Vad har en bulldozer längst fram? | 0) En roterande borr / 1) En lång kran / 2) En sugslang / 3) Ett stort schaktblad
+tekf-0178 [På bygget] Vilka uppfann troligen skottkärran för omkring 2 000 år sedan? | 0) Vikingarna / 1) Kineserna / 2) Aztekerna / 3) Egyptierna
+tekf-0179 [Över ytan] Varför lade man ut fyrskepp i stället för att bygga en fyr? | 0) Skeppen syntes bättre / 1) Det var för djupt / 2) Fyrar var förbjudna till havs / 3) Det var billigare
+tekf-0180 [Under glas] Varför trivs växter så bra i växthus, förutom att det är varmt där? | 0) Luften har mer koldioxid / 1) Regnet är renare där / 2) Där är det alltid vindstilla / 3) Luften har mer syre
+tekf-0181 [Under gatan] Var kommer så kallat gråvatten i ett hus ifrån? | 0) Dusch, disk och tvätt / 1) Toaletten / 2) Regn på taket / 3) Varmvattenberedaren
+tekf-0182 [På torget] Vad hade fontänerna i gamla tiders städer för nytta? | 0) Folk hämtade dricksvatten där / 1) De drev stadens kvarnar / 2) De mätte tiden / 3) De varnade för eldsvådor
+tekf-0183 [I virkestraven] Vad vann man på att bygga hus i korsvirke i stället för med hela stockar? | 0) Husen höll värmen bättre / 1) Husen blev helt brandsäkra / 2) Man slapp använda verktyg / 3) Man sparade virke
+tekf-0184 [Gummi och plast] Hur får skumgummi alla sina bubblor? | 0) Det fryses ned snabbt / 1) Det sticks med nålar / 2) Latexet vispas till skum / 3) Det bakas med jäspulver
+tekf-0185 [Olympiskt järn] Vad fanns inbyggt i medaljerna vid sommar-OS i Paris 2024? | 0) Järn från Eiffeltornet / 1) Glas från Notre-Dame / 2) Sten från Bastiljen / 3) Guld från Versailles
+tekf-0186 [Forntidens byggare] Vad är delar av Kinesiska muren byggda av, förutom sten och tegel? | 0) Is / 1) Bambu / 2) Stockar av teak / 3) Packad jord
+tekf-0187 [I skyn] När började tornet i Pisa att luta? | 0) Under andra världskriget / 1) Hundra år efter invigningen / 2) Medan det byggdes / 3) När Napoleon sköt på det
+tekf-0188 [Bland jättar] Vilken metall är Frihetsgudinnans yta gjord av? | 0) Aluminium / 1) Koppar / 2) Bly / 3) Silver
+tekf-0189 [Upp och ned] Vad är speciellt med en paternosterhiss? | 0) Den stannar aldrig / 1) Den har plats för bilar / 2) Den går bara nedåt / 3) Den drivs av vatten
+tekf-0190 [I fikarummet] Vad har pappersmuggar på insidan för att inte bli blöta och mjuka? | 0) Lite talk / 1) Ett lager äggvita / 2) En hinna av tenn / 3) Ett tunt lager plast eller vax
+tekf-0191 [I mjölkbutiken] Hur fick man hem mjölken från butiken på 1930-talet? | 0) I plastpåsar / 1) I små träfat / 2) I sin egen medhavda flaska / 3) I pappkartonger
+tekf-0192 [I pantautomaten] Vad måste sitta fast i petflaskan sedan ett EU-krav trädde i kraft 2024? | 0) Korken / 1) Etiketten / 2) Sugröret / 3) Kvittot
+tekf-0193 [I kassakön] Vad satte handlaren Walter Deubener på papperspåsarna i sin butik 1912? | 0) Blixtlås / 1) Snören och handtag / 2) Reklam för kaffe / 3) Namnlappar
+tekf-0194 [I badkaret] Vilket material tillverkas badankor vanligen av? | 0) Trä / 1) Kork / 2) Frigolit / 3) Vinylplast
+tekf-0195 [I ljuset av] Vad var spetsarna i en båglampa oftast gjorda av, där ljuset bildades? | 0) Glas / 1) Kol / 2) Koppar / 3) Guld
+tekf-0196 [I ljuset av] Vad används neonrör oftast till? | 0) Strålkastare på bilar / 1) Nattlampor för barn / 2) Reklamskyltar / 3) Läslampor
+tekf-0197 [På gatan] Vad brann i de flesta gatlyktor i städerna innan elektriciteten tog över? | 0) Gas / 1) Bensin / 2) Ved / 3) Torv
+tekf-0198 [Vägar på vatten] Varför blir isen tjockast just där en isväg har plogats? | 0) Avgaserna gör den hårdare / 1) Plogen sprutar ut vatten / 2) Bilarna pressar ihop den / 3) Kylan når isen bättre
+tekf-0199 [Vägar på vatten] Ungefär hur tjock bör god is vara för att bära en vanlig personbil? | 0) 20–25 cm / 1) 2–3 cm / 2) 8–10 cm / 3) 90–100 cm
+tekf-0200 [I hobbyrummet] Varför är balsaträ så populärt när man bygger modellflygplan? | 0) Det tål eld / 1) Det väger så lite / 2) Det är självlysande / 3) Det doftar gott
+tekf-0201 [I fönsterkarmen] Vad består vanligt glasmästarkitt till fönster av, tillsammans med linolja? | 0) Aska / 1) Mjöl / 2) Sågspån / 3) Krita
+tekf-0202 [I krigets tjänst] Vilka fick tidigt använda László Bírós kulspetspenna i stället för att kladda med bläck? | 0) Franska sjömän / 1) Schweiziska urmakare / 2) Amerikanska skolbarn / 3) Brittiska flygare
+tekf-0203 [Uppkallat efter någon] Vad heter kemisten som har gett bakeliten dess namn? | 0) John Wesley Hyatt / 1) Leo Baekeland / 2) Fritz Haber / 3) Otto Bayer
+tekf-0204 [Naturens idéer] Vad i naturen gav idén till kardborrbandet? | 0) En bläckfisks sugkoppar / 1) Fjällen på en fjäril / 2) En spindels nät / 3) En växt som fastnar i kläder
+tekf-0205 [Ordens rötter] Vilket lands stad Tivoli har gett nöjesparkerna deras svenska namn? | 0) Österrike / 1) Frankrike / 2) Italien / 3) Danmark
+tekf-0206 [I skyn] I vilken svensk stad reser sig skyskrapan Karlatornet? | 0) Malmö / 1) Göteborg / 2) Karlstad / 3) Västerås
+tekf-0207 [Smarta former] Hur hög är bågen Gateway Arch i Saint Louis, jämfört med hur bred den är? | 0) Dubbelt så hög som bred / 1) Precis lika hög som bred / 2) Hälften så hög som bred / 3) Tre gånger så hög som bred
+tekf-0208 [Under glas] Vad fanns på platsen där Edenprojektets jättelika växthus står i dag? | 0) En lertäkt / 1) En fotbollsarena / 2) En kungaborg / 3) En flygplats
+tekf-0209 [På löparbanan] Vad täcktes många löparbanor med förr? | 0) Kolstybb / 1) Salt / 2) Marmorkross / 3) Torv
+tekf-0210 [Supermaterial] Hur tjockt är supermaterialet grafen? | 0) Ett hårstrå / 1) En atom / 2) Tusen atomer / 3) En millimeter
+tekf-0211 [Supermaterial] Vilken sorts västar armeras ofta med starka aramidfibrer, som kevlar? | 0) Frackvästar / 1) Flytvästar för barn / 2) Stickade västar / 3) Skyddsvästar
+tekf-0212 [I blomsteraffären] Vad används den prasslande folien cellofan ofta till? | 0) Baka bröd i / 1) Slå in blommor / 2) Isolera hus / 3) Laga cykeldäck
+tekf-0213 [Paket på posten] Vad har silkespapper främst för uppgift i ett paket? | 0) Lysa i mörkret / 1) Hålla värmen / 2) Skydda ömtåliga saker / 3) Suga upp lukt
+tekf-0214 [I verktygslådan] Vad kan man göra med en skiftnyckel men inte med en fast nyckel? | 0) Slå i spik / 1) Mäta temperatur / 2) Skruva i mörker / 3) Ändra gapets storlek
+tekf-0215 [Pinsamt läge] Vad fick läkaren René Laënnec att hitta på stetoskopet 1816? | 0) Han fick inte plats i sjukrummet / 1) Han hade blivit döv av en kanon / 2) Han hade glömt sin hörlur hemma / 3) Han skämdes för att lägga örat mot bröstet
+tekf-0216 [Fel förutspått] Vad hoppades Richard Gatling att hans kulspruta skulle leda till? | 0) Bättre jakt på bufflar / 1) Snabbare byggen av tunnlar / 2) Säkrare järnvägar / 3) Kortare krig med färre soldater
+tekf-0217 [Lättare än luft] Vad saknar luftskeppet som kallas blimp, till skillnad från en zeppelinare? | 0) En motor / 1) En förare / 2) Ett skelett av metall / 3) Gas
+tekf-0218 [Dammbyggen] Ungefär hur många människor fick flytta när De tre ravinernas damm byggdes i Kina? | 0) 14 miljoner / 1) 1,4 miljoner / 2) 14 000 / 3) 140 000
+tekf-0219 [Dammbyggen] Vad skulle Assuandammen i Egypten skydda mot, förutom att ge el och vatten till åkrarna? | 0) Sandstormar / 1) Krokodiler / 2) Gräshoppor / 3) Översvämningar
+tekf-0220 [Tornkunskap] Vad är speciellt med restaurangen uppe i kulan på Berlins tv-torn? | 0) Den har bara stående gäster / 1) Den är helt mörk / 2) Den serverar bara frukost / 3) Den snurrar
+tekf-0221 [Tornkunskap] Vad kan modiga besökare gå på högt uppe i CN Tower i Toronto? | 0) En isbana / 1) Ett rullband utomhus / 2) Ett golv av glas / 3) En slak lina
+tekf-0222 [Rekordhöga hus] Vad förbinder de två Petronastornen i Kuala Lumpur högt över marken? | 0) En gångbro / 1) En rulltrappa / 2) En tunnelbana / 3) En linbana
+tekf-0223 [I tunneln] Hur upptäckte man att tätningsmedlet i Hallandsåstunneln var giftigt 1997? | 0) Kor och fiskar for illa / 1) Skogen på åsen vissnade / 2) Arbetarna såg att vattnet blev rött / 3) Brunnarna sinade
+tekf-0224 [I ljuset av] Vad är märkvärdigt med glödlampan på en brandstation i Livermore i Kalifornien? | 0) Den är världens starkaste / 1) Den har lyst sedan 1901 / 2) Den drivs av solceller / 3) Den tänds av brandlarmet
+tekf-0225 [På gatan] Vad används en betongsugga till? | 0) Samla regnvatten / 1) Stoppa eller bromsa trafik / 2) Blanda betong / 3) Vakta ett gruvhål
+tekf-0226 [På varvet] Vad gör man när fartyget har kört in i en torrdocka och porten har stängts? | 0) Hissar upp det med ballonger / 1) Pumpar ut vattnet / 2) Fyller på mer vatten / 3) Fryser vattnet till is
+tekf-0227 [Vattnets kraft] I vilken älv byggdes Porjus kraftverk 1910–1915? | 0) Stora Luleälven / 1) Dalälven / 2) Indalsälven / 3) Klarälven
+tekf-0228 [Dammbyggen] Vad ingick området för Suorvadammen i innan den fick byggas? | 0) En kunglig jaktmark / 1) Ett gruvsamhälle / 2) En nationalpark / 3) Ett militärt skjutfält
+tekf-0229 [I tygaffären] Vad från hästen fanns invävt i det styva tyg som först kallades krinolin? | 0) Hovar / 1) Tagel / 2) Senor / 3) Hud
+tekf-0230 [Svart och klibbigt] Vad kallas det som blir kvar när tjära destilleras? | 0) Beck / 1) Sot / 2) Koks / 3) Kåda
+tekf-0231 [I virkestraven] Vad håller ihop en skiva av masonit, där inget lim har tillsatts? | 0) Magnetism / 1) Tusentals små spikar / 2) Träets eget ämne lignin / 3) Ett lager bivax
+tekf-0232 [Supermaterial] Varför görs många tävlingscyklar och tennisracketar av kolfiber? | 0) Det är billigt och mjukt / 1) Det är magnetiskt / 2) Det är lätt och starkt / 3) Det är genomskinligt
+tekf-0233 [I återvinningen] Vad kan gammalt returglas bli, förutom nya flaskor? | 0) Matlagningsolja / 1) Bomullstyg / 2) Isolering till hus / 3) Bensin
+tekf-0234 [Forntidens byggare] Vilken form har spetsen på en obelisk? | 0) En rund kula / 1) En platt skiva / 2) En halvmåne / 3) En liten pyramid
+tekf-0235 [I tygaffären] Varifrån kommer namnet på den mjuka kashmirullen? | 0) En persisk drottning / 1) Turkiskans ord för moln / 2) En skotsk vävare / 3) En region i norra Indien
+tekf-0236 [Brotyper] Vad är det som bär upp vägbanan i en hängbro? | 0) Valv av tegel / 1) Kablar / 2) Flytande tunnor / 3) Luftballonger
+tekf-0237 [I byggvaruhuset] Vad kan bränd gips ta upp så att den hårdnar, i till exempel ett gipsbandage? | 0) Solljus / 1) Vatten / 2) Olja / 3) Syre
+tekf-0238 [Över sundet] Vad kan en tågfärja ta ombord som en vanlig bilfärja saknar plats för? | 0) Luftballonger / 1) Flygplan / 2) Järnvägsvagnar / 3) Ubåtar
+tekf-0239 [I regnet] Vem gjorde gröna gummistövlar moderna efter ett fotografi från 1980? | 0) Sophia Loren / 1) Agneta Fältskog / 2) Margaret Thatcher / 3) Diana, senare prinsessa
+tekf-0240 [Kraftverk] Vad är det som får turbinerna i ett kolkraftverk att snurra? | 0) Magnetism / 1) Ånga / 2) Rök / 3) Smält kol
+tekf-0241 [Under gatan] Varför är dräneringsrör fulla av små hål? | 0) Vattnet ska rinna in i dem / 1) Maskar ska komma ut / 2) De ska väga mindre / 3) De ska inte spricka av frost
+tekf-0242 [På landet] Vad förvaras ofta i en hög silo på landet? | 0) Mjölk / 1) Ved / 2) Säd / 3) Traktorer
+tekf-0243 [På campingen] Vad kallas förtältet, utrymmet vid ingången som bara täcks av yttertältet? | 0) Portal / 1) Altan / 2) Atrium / 3) Absid
+tekf-0244 [På repet] Vad är en vajer tvinnad av? | 0) Metalltråd / 1) Hampa / 2) Läderremmar / 3) Plastband
+tekf-0245 [I tygaffären] Vilket ämne består bomull av i nästan ren form? | 0) Cellulosa / 1) Kalk / 2) Stärkelse / 3) Keratin
+tekf-0246 [På gatan] Varför ligger trottoaren lite högre än gatan? | 0) Snön ska smälta fortare / 1) Fotgängare ska synas bättre / 2) Bilar ska inte köra upp där / 3) Kablarna tar så stor plats
+tekf-0247 [Strid på bron] Vilket lands armé stred på Karlsbron i Prag 1648? | 0) Osmanska rikets / 1) Frankrikes / 2) Rysslands / 3) Sveriges
+tekf-0248 [Rekordhöga hus] Vilket nordamerikanskt ursprungsfolk kom många av nitarna vid bygget av Empire State Building från? | 0) Siouxerna / 1) Navajoerna / 2) Mohawkerna / 3) Apacherna
+tekf-0249 [Paket på posten] Vad var det man började skydda med wellpapp redan 1871? | 0) Klockor / 1) Böcker / 2) Flaskor / 3) Ägg
+tekf-0250 [I skogen] Varför går det breda gator utan träd genom skogen under kraftledningar? | 0) Löven leder bort regnet / 1) Älgar behöver betesmark / 2) Stolparna kräver solljus / 3) Träd får inte stå för nära

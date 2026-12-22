@@ -1,0 +1,240 @@
+REWORD spee-0002: Vad ville Elizabeth Magie visa med The Landlord's Game, spelet som låg till grund för Monopol? | options: Baksidan av privat markägande / Hur en stad planeras / Hur man blir miljonär / Nyttan med banklån | correct: Baksidan av privat markägande
+   GIVES AWAY spo-0069: Vem patenterade 1904 The Landlord's Game, som Monopol bygger på? → Elizabeth Magie
+   note: Magie och The Landlord's Game
+REWORD spee-0003: Vilket av de här föremålen är ett av mordvapnen i Cluedo? | options: Stekpannan / Yxan / Hammaren / Ljusstaken | correct: Ljusstaken
+   GIVES AWAY spo-0173: I vilket sällskapsspel ska man lista ut mördare, mordvapen och mordplats? → Cluedo
+   note: nämner mordvapen i Cluedo
+REWORD spee-0004: Vad betyder det latinska ordet ludo, som utgör andra halvan av spelnamnet Cluedo? | options: Jag dödar / Jag spelar / Jag anklagar / Jag letar | correct: Jag spelar
+   GIVES AWAY spo-0073: Namnet på det klassiska mordgåtespelet kommer av engelskans clue och vilket latinskt ord? → Ludo
+   note: nämner latinska ludo i namnet Cluedo
+REWORD spee-0100: Hur gör stormästaren i en simultanuppvisning i schack? | options: Ropar ut dragen i högtalare / Går från bord till bord / Spelar med ögonbindel / Spelar mot en dator | correct: Går från bord till bord
+   GIVES AWAY spea-0039: Vad kallas det när en schackspelare möter många motståndare samtidigt? → Simultanschack
+   note: nämner simultanuppvisning
+REWORD spee-0125: Vad heter patiensen Klondike, eller Solitaire, i svenska Windows? | options: Harpan / Idioten / Frisören / Napoleon | correct: Harpan
+   GIVES AWAY spee-0128: Vad heter patiens ofta på amerikansk engelska, efter det latinska ordet för ensam? → Solitaire
+   note: nämner namnet Solitaire
+REWORD spee-0144: Vad händer i spelet Kasta gris om de två grisarna rör vid varandra? | options: Alla poäng stryks / Man får kasta igen / Man vinner direkt / Poängen dubblas | correct: Alla poäng stryks
+   GIVES AWAY sped-0212: Hur många små grisar används som tärningar i sällskapsspelet Kasta gris? → Två
+   note: säger att grisarna är två
+REWORD spee-0180: Vad får man inte använda när man ritar i sällskapsspelet Pictionary? | options: Bokstäver och siffror / Pilar och streck / Cirklar och kryss / Ansikten och händer | correct: Bokstäver och siffror
+   GIVES AWAY spea-0241: Vilket sällskapsspel går ut på att lagkamraterna ska gissa vad en i laget ritar? → Pictionary
+   note: ritar i Pictionary
+REWORD spee-0210: Vilken färg spelar stormästaren vanligen vid alla bord i simultanschack? | options: Varannan / Svart / Röd / Vit | correct: Vit
+   GIVES AWAY spea-0039: Vad kallas det när en schackspelare möter många motståndare samtidigt? → Simultanschack
+   note: nämner simultanschack
+REWORD spee-0225: Varför hade Chris Haney köpt sex askar Scrabble innan han kom på Trivial Pursuit? | options: Han samlade på spel / Askarna gick sönder / Brickorna försvann / Han sålde dem vidare | correct: Brickorna försvann
+   GIVES AWAY spea-0130: Vilket spel spelade uppfinnarna av Trivial Pursuit när de fick idén? → Scrabble
+   note: Scrabble när Trivial Pursuit kom till
+REWORD spee-0229: I vilken världsdel har mancalaspel som oware och bao sin starkaste ställning? | options: Afrika / Europa / Sydamerika / Oceanien | correct: Afrika
+   GIVES AWAY spea-0110: Vad kallas spelfamiljen där man flyttar kulor eller frön mellan gropar i ett bräde? → Mancala
+   note: nämner mancalaspel
+REWORD spee-0233: Hur många bonuspoäng får man i skandinaviskt Yatzy om övre halvan ger minst 63? | options: 25 / 50 / 100 / 35 | correct: 50
+   GIVES AWAY spea-0208: Hur många poäng måste man minst ha på övre delen av Yatzyprotokollet för att få bonus? → 63
+   note: anger 63 som bonusgräns
+REWORD spee-0239: Hur många ord får spionchefen använda som ledtråd i Codenames? | options: Ett / Två / Fem / Tre | correct: Ett
+   GIVES AWAY sped-0195: Vad kallas spelaren som ger ledtrådar i ordspelet Codenames? → Spionchef
+   note: nämner spionchefen i Codenames
+REWORD spee-0249: Var i huset hittades mordoffret i Cluedo, enligt spelets historia? | options: Källaren / Köket / Vinden / Biblioteket | correct: Källaren
+   GIVES AWAY spo-0173: I vilket sällskapsspel ska man lista ut mördare, mordvapen och mordplats? → Cluedo
+   note: nämner mordoffret i Cluedo
+REWORD spef-0007: Vad är Marios bror Luigi fruktansvärt rädd för? | options: Höjder / Spöken / Åska / Spindlar | correct: Spöken
+   GIVES AWAY var-0065: Vad heter Marios bror i Nintendos spel? → Luigi
+   note: Marios bror Luigi
+REWORD spef-0008: Vad är Luigi bättre på än sin bror Mario i Nintendos spel? | options: Att bromsa / Att simma / Att hoppa / Att kasta | correct: Att hoppa
+   GIVES AWAY var-0065: Vad heter Marios bror i Nintendos spel? → Luigi
+   note: Luigi och brodern Mario
+REWORD spef-0027: Vilket djur liknar skurken Ganon oftast i Zelda-spelen? | options: Ett vildsvin / En varg / En björn / En tjur | correct: Ett vildsvin
+   GIVES AWAY speb-0051: Vem är skurken som spelaren ska besegra i det första The Legend of Zelda? → Ganon
+   note: kallar Ganon skurken
+REWORD spef-0062: Vad betalade Microsoft för Mojang och Minecraft 2014? | options: 250 miljoner dollar / 2,5 miljarder dollar / 800 miljoner dollar / 12 miljarder dollar | correct: 2,5 miljarder dollar
+   GIVES AWAY var-0012: Vilket spel såldes tillsammans med sin svenska utvecklare till Microsoft 2014? → Minecraft
+   note: Microsoft köpte Minecraft 2014
+REWORD spef-0090: Vilket företag snuvade Sony på samarbetet med Nintendo före Playstation? | options: Panasonic / Philips / Sega / Toshiba | correct: Philips
+   GIVES AWAY var-0066: Med vilket företag samarbetade Sony från början kring det som blev Playstation? → Nintendo
+   note: Sony samarbetade med Nintendo
+REWORD spef-0105: Hur fungerar Microsofts tjänst Xbox Game Pass? | options: Som en pantbank för spel / Som ett kreditkort / Som ett spelabonnemang / Som ett bonussystem för konsolköp | correct: Som ett spelabonnemang
+   GIVES AWAY spo-0151: Vilket företag lanserade spelkonsolen Xbox 2001? → Microsoft
+   note: Xbox är Microsofts
+REWORD spef-0119: Vad kallas den hållare som man ställer Nintendo Switch i för att spela på tv:n? | options: Garage / Docka / Vagga / Hylla | correct: Docka
+   GIVES AWAY speb-0236: Vilken Nintendo-konsol är en hybrid som går att spela både bärbart och via tv:n? → Nintendo Switch
+   note: Switch spelas på tv via dockan
+REWORD spef-0134: Hur kom Shigeru Miyamoto fram till ordet Donkey i Donkey Kong, enligt honom själv? | options: Ett fax var suddigt / Hans son hittade på det / Han slog i en ordbok / Han hade en åsna | correct: Han slog i en ordbok
+   GIVES AWAY spo-0204: Vilken spelutvecklare fick sin första chans hos Nintendo och skapade Donkey Kong? → Shigeru Miyamoto
+   note: Miyamoto och Donkey Kong
+REWORD spef-0137: Var arbetade Aleksej Pazjitnov när han uppfann Tetris? | options: På Kremls postkontor / På Vetenskapsakademin i Moskva / På KGB:s datorcentral / På ett spelbolag i Tokyo | correct: På Vetenskapsakademin i Moskva
+   GIVES AWAY spec-0217: Vem skapade det klassiska pusselspelet Tetris? → Aleksej Pazjitnov
+   note: Pazjitnov uppfann Tetris
+REWORD spef-0165: Vilken är den lägsta åldern i spelmärkningen PEGI? | options: 9 år / 3 år / 7 år / 5 år | correct: 3 år
+   GIVES AWAY speb-0216: Vad anger den europeiska PEGI-märkningen på datorspel? → Rekommenderad ålder
+   note: PEGI anges vara en åldersmärkning
+REWORD spef-0170: Vad får Sonic när han har samlat 100 ringar i det första spelet? | options: Ett par vingar / Ett extraliv / En ny färg / En genväg till slutet | correct: Ett extraliv
+   GIVES AWAY speb-0061: Vad samlar Sonic på för att klara sig när han nuddar en fiende? → Ringar
+   note: Sonic samlar ringar
+REWORD spef-0184: Vilken actionstjärnas kropp inspirerade figuren Solid Snake i Metal Gear Solid? | options: Jackie Chans / Bruce Lees / Dolph Lundgrens / Jean-Claude Van Dammes | correct: Jean-Claude Van Dammes
+   GIVES AWAY speb-0131: Vad heter huvudpersonen i Metal Gear Solid från 1998? → Solid Snake
+   note: Solid Snake i Metal Gear Solid
+REWORD spef-0191: Vilken färg har grisarna i Angry Birds? | options: Lila / Blå / Rosa / Grön | correct: Grön
+   GIVES AWAY speb-0185: Vilka djur har stulit fåglarnas ägg i Angry Birds? → Grisar
+   note: nämner grisarna i Angry Birds
+REWORD spef-0244: Vilken färg har pungdjuret Crash Bandicoot? | options: Orange / Grå / Blå / Grön | correct: Orange
+   GIVES AWAY speb-0105: Vilken sorts djur är Crash Bandicoot? → Ett pungdjur
+   note: kallar Crash pungdjur
+REWORD spef-0246: Vad betyder namnet på DICE:s spelserie Battlefield? | options: Slagfält / Vapenvila / Sköldborg / Stridsvagn | correct: Slagfält
+   GIVES AWAY var-0040: Vilken spelserie är svenska spelstudion DICE mest känd för? → Battlefield
+   note: Battlefield är DICE:s serie
+REWORD spo-0176: Vad kallas det i golf när bollen går i hål på första slaget från tee? | options: Birdie / Eagle / Hole-in-one / Albatross | correct: Hole-in-one
+   GIVES AWAY spoe-0169: Vad kallas platsen där golfspelaren slår sitt första slag på ett hål? → Tee
+   note: Säger att första slaget slås från tee
+REWORD spoa-0155: I vilken engelsk stad bildades 1895 den utbrytarliga som blev rugby league? | options: Liverpool / Leeds / Manchester / Huddersfield | correct: Huddersfield
+   GIVES AWAY spof-0169: Vad kallas poängen i cricket? → Runs
+   note: '100 runs i cricket' ger att poängen heter runs
+REWORD spoa-0170: Vad kallas en cricketslagman som blir utslagen utan att ha gjort en enda run? | options: Dot / Duck / Century / Maiden | correct: Duck
+   GIVES AWAY spof-0169: Vad kallas poängen i cricket? → Runs
+   note: 'en enda run' ger att poängen i cricket heter runs
+REWORD spoe-0099: Vad kallades den tjeckiske storvakten Dominik Hašek i NHL? | options: The Octopus / The Magician / The Wall / The Dominator | correct: The Dominator
+   GIVES AWAY spoe-0100: Vilket land förde målvakten Dominik Hašek till OS-guld i ishockey 1998? → Tjeckien
+   note: Kallar Hašek den tjeckiske storvakten
+REWORD spoe-0114: På vad hamnade Peter Forsbergs berömda straff i OS-finalen 1994? | options: Ett frimärke / Ett mjölkpaket / En tågvagn / En sedel | correct: Ett frimärke
+   GIVES AWAY var-0063: Vem avgjorde OS-finalen i ishockey 1994 med en berömd straff? → Peter Forsberg
+   note: Nämner Peter Forsbergs straff i OS-finalen 1994
+REWORD spoe-0158: Hur ofta spelas golfens Ryder Cup? | options: Vart fjärde år / Vart tredje år / Vartannat år / Varje år | correct: Vartannat år
+   GIVES AWAY var-0206: I vilken sport möts Europa och USA i Ryder Cup? → Golf
+   note: 'golfens Ryder Cup' ger sporten
+REWORD spof-0073: Vad förklädde slavarna i Brasilien enligt sägnen sin kampkonst capoeira till? | options: Dans / Barnlek / Teater / Bön | correct: Dans
+   GIVES AWAY spob-0712: I vilket land utvecklade afrikanska slavar kampkonsten capoeira? → Brasilien
+   note: Säger att capoeira utvecklades av slavarna i Brasilien
+REWORD spof-0205: Vad kallas travtävlingar där man rider hästen i stället för att sitta i sulky? | options: Monté / Passage / Steeplechase / Voltige | correct: Monté
+   GIVES AWAY spob-1016: I vilken hästsport kör kusken en tvåhjulig vagn som kallas sulky? → Trav
+   note: Säger att man i trav sitter i sulky
+REWORD sprf-0002: Vilken försvarsgren har mottot Per ardua ad astra, ”genom svårigheter mot stjärnorna”? | options: Royal Navy / Royal Air Force / USA:s marinkår / Franska främlingslegionen | correct: Royal Air Force
+   GIVES AWAY sprb-0091: Vart når man genom svårigheter, enligt talesättet per aspera ad astra? → Till stjärnorna
+   note: Översätter 'ad astra' till 'mot stjärnorna'
+REWORD sprf-0170: Varför fick en walesisk by sitt 58 bokstäver långa namn på 1860-talet? | options: För att vinna en vadslagning / För att hedra en kung / För att reta engelsmännen / För att locka turister | correct: För att locka turister
+   GIVES AWAY sprf-0169: I vilket land ligger orten Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch? → Wales
+   note: Säger att byn med det långa namnet är walesisk
+REWORD teke-0008: Vad får man fram genom att knappa in *#06# på en mobiltelefon? | options: Telefonens IMEI-nummer / Kvarvarande surfmängd / Senaste samtalets längd / Avståndet till närmaste mast | correct: Telefonens IMEI-nummer
+   GIVES AWAY teke-0007: Vad är det som identifieras av ett IMEI-nummer? → En mobiltelefon
+   note: Svaret säger att IMEI-numret hör till telefonen.
+REWORD teke-0022: Vad skulle skärmsläckaren ursprungligen skydda datorskärmen från? | options: Inbränning / Statisk elektricitet / Överspänning / Damm | correct: Inbränning
+   GIVES AWAY teke-0103: Vad för slags program visar rörliga bilder på en dator som står oanvänd? → Skärmsläckare
+   note: Nämner skärmsläckaren och vad den skyddar.
+REWORD teke-0067: Vad skapar tändstiftet för att antända bränslet i en bensinmotor? | options: En gnista / Ett vakuum / En tryckvåg / En ljusstråle | correct: En gnista
+   GIVES AWAY teka-0097: Vad saknar en dieselmotor, till skillnad från en bensinmotor? → Tändstift
+   note: Säger att bensinmotorn har tändstift.
+REWORD teke-0092: Varför är papperet varmt när det kommer ut ur en laserskrivare? | options: Bläcket torkas med varmluft / Pulvret smälts fast / Lasern bränner in texten / Motorn blir överhettad | correct: Pulvret smälts fast
+   GIVES AWAY teke-0091: Vad används i en laserskrivare i stället för bläck? → Pulver
+   note: Svaret säger att laserskrivaren använder pulver.
+REWORD teke-0099: Vad ville barägaren James Ritty hindra när han uppfann kassaapparaten? | options: Att växeln tog slut / Att de anställda stal / Att ölen såldes för billigt / Att gästerna smet | correct: Att de anställda stal
+   GIVES AWAY teka-0121: Vilket yrke hade amerikanen James Ritty, som uppfann kassaapparaten? → Barägare
+   note: Säger att barägaren James Ritty uppfann kassaapparaten.
+REWORD teke-0234: Vad använde man ultraljud till i industrin när läkare i Lund 1953 började undersöka hjärtan med det? | options: Skrämma bort råttor från lager / Räkna fisk i trålar / Blanda målarfärg / Kontrollera svetsar i fartygsskrov | correct: Kontrollera svetsar i fartygsskrov
+   GIVES AWAY sam-0059: I vilken stad gjordes världens första medicinska ultraljudsundersökning 1953? → Lund
+   note: Säger att läkare i Lund 1953 började med ultraljud.
+REWORD teke-0249: Varför behövde man skaffa fler lampor när vedspisen ersatte den öppna spisen på 1800-talet? | options: Spisen sotade ner fönstren / Matlagningen flyttade ut / Veden räckte bara på dagen / Eldens ljus försvann | correct: Eldens ljus försvann
+   GIVES AWAY tekc-0051: Vilken sorts spis infördes i hemmen vid 1800-talets mitt och revolutionerade matlagningen? → Vedspisen
+   note: Säger att vedspisen kom in i hemmen på 1800-talet.
+REWORD tekf-0006: Vad var speciellt med den sista niten i skotska Forth Bridge, som prinsen av Wales slog in 1890? | options: Den hade använts i Eiffeltornet / Den var guldfärgad / Den vägde ett halvt ton / Den var gjord av trä | correct: Den var guldfärgad
+   GIVES AWAY tekb-0100: I vilket land ligger den röda järnvägsbron Forth Bridge från 1890? → Skottland
+   note: Kallar bron skotska Forth Bridge.
+REWORD tekf-0010: Vad drev de öppningsbara klaffarna på Tower Bridge från början? | options: Hästar / Dieselmotorer / Vattenhjul / Ångmaskiner | correct: Ångmaskiner
+   GIVES AWAY tekb-0106: Vilken typ av bro är Tower Bridge i London? → Klaffbro
+   note: Nämner klaffarna på Tower Bridge.
+REWORD tekf-0014: Till vilket evenemang stod Vasco da Gama-bron i Lissabon klar våren 1998? | options: Eurovision Song Contest / Fotbolls-EM / Världsutställningen / Sommar-OS | correct: Världsutställningen
+   GIVES AWAY tekb-0105: Vilken bro i Portugal blev 1998 Europas längsta och tog över titeln från Ölandsbron? → Vasco da Gama-bron
+   note: Nämner Vasco da Gama-bron i Lissabon 1998.
+REWORD tekf-0028: Vilken ny uppfinning använde Marc Brunel när tunneln under Themsen började grävas 1825? | options: Tryckluftsborren / Ångvälten / Dynamiten / Tunnelskölden | correct: Tunnelskölden
+   GIVES AWAY tekb-0159: Under vilken flod byggdes världens första undervattenstunnel på 1800-talet? → Themsen
+   note: Säger att Brunels tunnel grävdes under Themsen.
+REWORD tekf-0029: Vilken trafik var Themsentunneln från 1843 ursprungligen tänkt för? | options: Pråmar / Ånglok / Fotgängare / Hästdragna vagnar | correct: Hästdragna vagnar
+   GIVES AWAY tekb-0159: Under vilken flod byggdes världens första undervattenstunnel på 1800-talet? → Themsen
+   note: Nämner Themsentunneln från 1843.
+REWORD tekf-0030: Varför byggde man tre stora bergssalar inne i den norska Lærdalstunneln? | options: Så att förarna inte ska somna / Så att vägsalt kan lagras / Så att bilar kan tankas / Så att konserter kan hållas där | correct: Så att förarna inte ska somna
+   GIVES AWAY tekb-0111: I vilket land ligger Lærdalstunneln, den 24,5 kilometer långa vägtunneln från år 2000? → Norge
+   note: Kallar den den norska Lærdalstunneln.
+REWORD tekf-0038: Vad saknas mellan granitblocken i den romerska akvedukten i Segovia? | options: Mellanrum / Tyngd / Friktion / Murbruk | correct: Murbruk
+   GIVES AWAY tekb-0169: Vad kallas en vattenledning som leds över dalar på bågar, som romarna byggde? → Akvedukt
+   note: Nämner den romerska akvedukten.
+REWORD tekf-0070: Vilket klibbigt ämne höll förr ofta ihop stenarna i asfalt, innan bitumen tog över? | options: Bivax / Fiskolja / Stenkolstjära / Naturgummi | correct: Stenkolstjära
+   GIVES AWAY tekc-0163: Vilket bindemedel håller ihop stenmaterialet i asfalt? → Bitumen
+   note: Säger att bitumen håller ihop stenarna i asfalt.
+REWORD tekf-0081: Vilka två metaller varvades i Alessandro Voltas första batteri? | options: Silver och zink / Guld och bly / Aluminium och krom / Järn och tenn | correct: Silver och zink
+   GIVES AWAY vet-0118: Vem räknas som uppfinnaren av det elektriska batteriet? → Alessandro Volta
+   note: Nämner Alessandro Voltas första batteri.
+REWORD tekf-0092: Vem har gett namn åt galvanisering, metoden att täcka stål med zink? | options: Alessandro Volta / Luigi Galvani / Guglielmo Marconi / Galileo Galilei | correct: Luigi Galvani
+   GIVES AWAY teka-0160: Vilken metall beläggs stål med vid galvanisering, för att skydda mot rost? → Zink
+   note: Säger att galvanisering täcker stål med zink.
+REWORD tekf-0111: Vilken ingenjör, bror till skaparen av Monitor, ledde bygget av Dalslands kanal? | options: Göran Fredrik Göransson / Claes Adelsköld / Nils Ericson / Baltzar von Platen | correct: Nils Ericson
+   GIVES AWAY sam-0048: Vilket amerikanskt pansarfartyg i inbördeskriget konstruerades av svensken John Ericsson? → USS Monitor
+   note: Nils Ericson anges som bror till Monitors skapare.
+REWORD tekf-0141: Varför har den stora översvämningsbarriären Oosterscheldekering i Nederländerna portar som brukar stå öppna? | options: Portarna rostar om de stängs / Djurlivet och fisket ska skyddas / Portarna är för tunga att stänga / Vattnet behövs till odlingar | correct: Djurlivet och fisket ska skyddas
+   GIVES AWAY tekb-0115: Vilket land byggde det enorma översvämningsskyddet Deltaprojektet efter stormfloden 1953? → Nederländerna
+   note: Säger att den stora stormflodsbarriären ligger i Nederländerna.
+REWORD tekf-0147: Vad fick varje soldat som hade grävt på Göta kanal som minne? | options: En silvermedalj / En förgylld spade / Fri resa på kanalen / Ett eget torp | correct: En silvermedalj
+   GIVES AWAY tekd-0236: Vilka utförde största delen av grävarbetet när Göta kanal byggdes? → Indelta soldater
+   note: Säger att soldater grävde Göta kanal.
+REWORD tekf-0169: Vad händer i slussen när en båt som ska uppåt har kört in och porten har stängts? | options: En kran lyfter båten / Båten dras upp på räls / Vattnet pumpas ut / Vatten släpps in | correct: Vatten släpps in
+   GIVES AWAY tekb-0241: Vad kallas vattenbassängen som lyfter och sänker båtar mellan olika vattennivåer i en kanal? → Sluss
+   note: Nämner slussen som lyfter båten.
+REWORD tekf-0172: Vad händer med en djurhud som inte garvas till läder? | options: Den ruttnar / Den blir till glas / Den blir självlysande / Den växer | correct: Den ruttnar
+   GIVES AWAY tekc-0204: Vad kallas processen där djurhud omvandlas till läder? → Garvning
+   note: Säger att djurhud garvas till läder.
+REWORD tekf-0202: Vilka fick tidigt använda László Bírós kulspetspenna i stället för att kladda med bläck? | options: Franska sjömän / Schweiziska urmakare / Amerikanska skolbarn / Brittiska flygare | correct: Brittiska flygare
+   GIVES AWAY sam-0057: Vem skapade 1938 den första användbara kulspetspennan? → László Bíró
+   note: Nämner László Bírós kulspetspenna.
+REWORD tekf-0223: Hur upptäckte man att tätningsmedlet i Hallandsåstunneln var giftigt 1997? | options: Kor och fiskar for illa / Skogen på åsen vissnade / Arbetarna såg att vattnet blev rött / Brunnarna sinade | correct: Kor och fiskar for illa
+   GIVES AWAY tekb-0112: Genom vilken ås går den järnvägstunnel som invigdes 2015 efter 23 års bygge? → Hallandsåsen
+   note: Nämner Hallandsåstunneln.
+REWORD tvsd-0026: Från vilket århundrade kommer polisen Alfhildr i den norska serien Beforeigners? | options: 1800-talet / 2200-talet / 1000-talet / 1600-talet | correct: 1000-talet
+   GIVES AWAY tvsf-0216: Varifrån kommer de mystiska främlingarna i norska tv-serien Beforeigners? → Från det förflutna
+   note: Visar att Beforeigners-gestalterna kommer från det förflutna.
+REWORD tvse-0023: Vilken komediserie spelade Bryan Cranston pappan Hal i, före Breaking Bad? | options: Tummen mitt i handen / Huset fullt / Malcolm – Ett geni i familjen / Alla älskar Raymond | correct: Malcolm – Ett geni i familjen
+   GIVES AWAY tvsa-0065: Vem spelar Walter White i Breaking Bad? → Bryan Cranston
+   note: Kopplar Bryan Cranston till Breaking Bad.
+REWORD tvse-0135: Vilken skådespelare, känd från 24, har huvudrollen i Designated Survivor? | options: Dennis Haysbert / Kiefer Sutherland / Martin Sheen / Matthew Perry | correct: Kiefer Sutherland
+   GIVES AWAY tvsa-0073: Vem spelar agenten Jack Bauer i 24? → Kiefer Sutherland
+   note: Kiefer Sutherland anges som känd från 24.
+REWORD tvse-0195: Vem äger kärnkraftverket där Homer Simpson arbetar? | options: Ned Flanders / Montgomery Burns / Seymour Skinner / Waylon Smithers | correct: Montgomery Burns
+   GIVES AWAY tvsa-0164: Var arbetar Homer Simpson? → På ett kärnkraftverk
+   note: Säger att Homer arbetar på ett kärnkraftverk.
+REWORD tvse-0205: Under vilket årtionde utspelar sig reklamserien Mad Men till största delen? | options: 1940-talet / 1920-talet / 1960-talet / 1980-talet | correct: 1960-talet
+   GIVES AWAY tvsa-0067: Inom vilken bransch utspelar sig Mad Men? → Reklambranschen
+   note: Kallar Mad Men reklamserien.
+REWORD tvse-0214: Vad hade Piper gjort i sin ungdom som leder till fängelse i Orange Is the New Black? | options: Rånat en bank / Förfalskat konst / Smugglat knarkpengar / Stulit en bil | correct: Smugglat knarkpengar
+   GIVES AWAY tvsa-0107: Var utspelar sig Orange Is the New Black huvudsakligen? → I ett kvinnofängelse
+   note: Säger att Orange Is the New Black handlar om fängelse.
+REWORD tvse-0217: Vilket yrke har Matthew Crawley när han blir arvtagare till Downton Abbey? | options: Läkare / Präst / Bankir / Jurist | correct: Jurist
+   GIVES AWAY tvsc-0112: Vad heter den aristokratiska familjen i Downton Abbey? → Crawley
+   note: Nämner Matthew Crawley och Downton Abbey.
+REWORD tvse-0227: I vilken form dyker vännen Al upp för tidsresenären Sam i Quantum Leap? | options: Som en hund / Som ett hologram / Som en röst i radion / Som en spegelbild | correct: Som ett hologram
+   GIVES AWAY tvsc-0213: Vad gör forskaren Sam Beckett i tv-serien Quantum Leap? → Hoppar i tiden in i andra människors kroppar
+   note: Kallar Sam i Quantum Leap tidsresenär.
+REWORD tvse-0230: Vad har hänt Fox Mulders syster i Arkiv X (The X-Files)? | options: Hon har blivit spion / Hon har drunknat i en sjö / Hon har gått med i en sekt / Hon har rövats bort av utomjordingar | correct: Hon har rövats bort av utomjordingar
+   GIVES AWAY tvsa-0084: Vad heter FBI-agenterna i Arkiv X (The X-Files)? → Mulder och Scully
+   note: Nämner Fox Mulder i Arkiv X.
+REWORD tvse-0246: Vilken komiker var med och skapade Unbreakable Kimmy Schmidt, efter succén med 30 Rock? | options: Amy Poehler / Kristen Wiig / Tina Fey / Mindy Kaling | correct: Tina Fey
+   GIVES AWAY tvsa-0036: Vem skapade 30 Rock och spelade själv huvudförfattaren Liz Lemon? → Tina Fey
+   note: Kopplar Tina Fey till 30 Rock.
+REWORD tvse-0249: Vad är Ragnar Lodbroks hustru Lagertha i tv-serien Vikings? | options: Völva / Skald / Nunna / Sköldmö | correct: Sköldmö
+   GIVES AWAY tvsa-0223: Vilken sagoomspunnen viking är huvudperson i tv-serien Vikings från 2013? → Ragnar Lodbrok
+   note: Nämner Ragnar Lodbrok i Vikings.
+REWORD tvsf-0033: Vilket färdmedel slutade östtyska John Blund använda efter ett berömt flyktförsök 1979? | options: Raket / Ubåt / Helikopter / Luftballong | correct: Luftballong
+   GIVES AWAY tvsf-0031: I vilket land skapades 1959 den kändaste tv-versionen av Sandmännchen, tyskarnas John Blund? → Östtyskland
+   note: Kallar John Blund östtysk.
+REWORD tvsf-0051: Vad gör det rika paret Hart på fritiden i 1980-talsserien Par i hjärter? | options: Tävlar i bridge / Löser brott / Bygger båtar / Samlar konst | correct: Löser brott
+   GIVES AWAY tvse-0242: Vad är Jonathan och Jennifer Hart i Par i hjärter (Hart to Hart)? → Gifta
+   note: Kallar dem det rika paret Hart i Par i hjärter.
+REWORD tvsf-0062: Från vilket land kommer Lorne Michaels, som skapade Saturday Night Live? | options: Storbritannien / Australien / Kanada / Irland | correct: Kanada
+   GIVES AWAY tvsf-0061: Vilken veckodag sänds humorprogrammet SNL, känt sedan 1975? → Lördag
+   note: Skriver ut Saturday Night Live, så lördag framgår.
+REWORD tvsf-0063: Med vilka ord avslutas den första sketchen i Saturday Night Live? | options: Ladies and gentlemen, Saturday Night / Wake up, America, it's Saturday Night / Good evening, this is Saturday Night / Live from New York, it's Saturday Night | correct: Live from New York, it's Saturday Night
+   GIVES AWAY tvsf-0061: Vilken veckodag sänds humorprogrammet SNL, känt sedan 1975? → Lördag
+   note: Saturday Night Live i fråga och svar avslöjar lördag.
+REWORD tvsf-0105: Vad fick krokodiljägaren Steve Irwin i present när han fyllde sex år? | options: En krokodil / En pytonorm / En koala / En skallerorm | correct: En pytonorm
+   GIVES AWAY tvsb-0122: Vilken australisk naturprofil var känd som Krokodiljägaren? → Steve Irwin
+   note: Kallar Steve Irwin krokodiljägaren.
+REWORD tvsf-0122: Vad får segraren i brittiska Bäst i test (Taskmaster) för pris? | options: En jättelik pokal / En gyllene byst / En kunglig krona / En silverklocka | correct: En gyllene byst
+   GIVES AWAY tvsf-0121: Vad heter det brittiska originalet till Bäst i test? → Taskmaster
+   note: Skriver ut Taskmaster.
+REWORD tvsf-0175: I vilken sorts byggnad håller radiokanalen till i Killinggängets NileCity 105,6? | options: En järnvägsstation / Ett sjukhus / En kyrka / En brandstation | correct: En brandstation
+   GIVES AWAY tvsd-0104: Vad försöker Percy Nilegård driva i Killinggängets tv-serie NileCity 105,6? → En radiokanal
+   note: Säger att NileCity 105,6 har en radiokanal.

@@ -1,0 +1,126 @@
+{
+ "duplicates": [
+  {
+   "keep": "kopa-0205",
+   "drop": "kope-0070",
+   "note": "korsbanden sitter i knät, omvänd fråga"
+  },
+  {
+   "keep": "kopa-0105",
+   "drop": "kope-0116",
+   "note": "bihålorna är det som inflammeras vid sinuit"
+  },
+  {
+   "keep": "kopb-0074",
+   "drop": "kopf-0154",
+   "note": "barndomsamnesi; dessutom olika svar (3 år mot 4–5 år)"
+  },
+  {
+   "keep": "kopd-0214",
+   "drop": "kopf-0189",
+   "note": "grekiska cheir = hand (kiropraktik/kirurgi)"
+  },
+  {
+   "keep": "kopb-0023",
+   "drop": "kope-0238",
+   "note": "iris = färgade delen av ögat, omvänd fråga"
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "kope-0140",
+   "because_of": "kopa-0020",
+   "note": "säger att skenbenet heter tibia"
+  },
+  {
+   "reword": "kope-0222",
+   "because_of": "kopa-0009",
+   "note": "nämner fontanellerna, öppningarna i skallen"
+  },
+  {
+   "reword": "kopa-0107",
+   "because_of": "kope-0233",
+   "note": "urin till urinblåsan (alternativt stryk kope-0233)"
+  },
+  {
+   "reword": "kopf-0078",
+   "because_of": "kopb-0120",
+   "note": "nämner neurologen Oliver Sacks"
+  },
+  {
+   "reword": "kope-0021",
+   "because_of": "vet-0012",
+   "note": "örats hörselben, stigbygeln"
+  },
+  {
+   "reword": "kope-0161",
+   "because_of": "kop-0043",
+   "note": "pigmentet melanin i huden"
+  },
+  {
+   "reword": "kopf-0062",
+   "because_of": "kop-0049",
+   "note": "smärtstillande jämfört med endorfin"
+  },
+  {
+   "reword": "kope-0079",
+   "because_of": "kope-0078",
+   "note": "\"blindtarmens bihang\""
+  },
+  {
+   "reword": "kopf-0111",
+   "because_of": "kopf-0112",
+   "note": "mutism = helt tysta"
+  },
+  {
+   "reword": "kope-0145",
+   "because_of": "kope-0146",
+   "note": "nämner gåshud"
+  },
+  {
+   "reword": "kop-0120",
+   "because_of": "kope-0146",
+   "note": "nämner gåshud"
+  },
+  {
+   "reword": "kope-0134",
+   "because_of": "kopb-0034",
+   "note": "båggångar som balansorgan i innerörat"
+  },
+  {
+   "reword": "kopf-0234",
+   "because_of": "kopd-0143",
+   "note": "\"sortera skadade med triage\""
+  },
+  {
+   "reword": "kopa-0039",
+   "because_of": "kope-0230",
+   "note": "\"musklerna kan dra ihop sig\""
+  },
+  {
+   "reword": "kope-0163",
+   "because_of": "kopa-0201",
+   "note": "molar = bakre kindtänderna"
+  },
+  {
+   "reword": "kope-0219",
+   "because_of": "kope-0248",
+   "note": "näsan värmer luften"
+  },
+  {
+   "reword": "kopf-0020",
+   "because_of": "kopb-0240",
+   "note": "nämner prokrastinering"
+  },
+  {
+   "reword": "kopf-0097",
+   "because_of": "kopf-0098",
+   "note": "skriver ut hjärt-lungräddning"
+  },
+  {
+   "reword": "kopf-0180",
+   "because_of": "kop-0044",
+   "note": "nämner Stockholmssyndromet"
+  }
+ ]
+}

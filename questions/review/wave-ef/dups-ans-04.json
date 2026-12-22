@@ -1,0 +1,36 @@
+{
+ "duplicates": [
+  {
+   "keep": "barc-0214",
+   "drop": "fdne-0096",
+   "note": "Skolbussarnas gula färg i USA/Nordamerika"
+  },
+  {
+   "keep": "vard-0131",
+   "drop": "flae-0166",
+   "note": "Grönt förknippas med islam"
+  },
+  {
+   "keep": "speb-0150",
+   "drop": "litf-0003",
+   "note": "Tetra betyder fyra"
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "flae-0068",
+   "because_of": "flaa-0087",
+   "note": "Säger att Frankrikes trikolor är blå-vit-röd"
+  },
+  {
+   "reword": "natf-0210",
+   "because_of": "natb-0213",
+   "note": "Säger att Fuji är en vulkan"
+  },
+  {
+   "reword": "spef-0191",
+   "because_of": "speb-0185",
+   "note": "Säger att det finns grisar i Angry Birds"
+  }
+ ]
+}

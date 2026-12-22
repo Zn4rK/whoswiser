@@ -1,0 +1,76 @@
+{
+ "duplicates": [
+  {
+   "keep": "mat-0074",
+   "drop": "matf-0043",
+   "note": "Båda testar att kapsaicin ger chilins hetta"
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "matb-0066",
+   "because_of": "mate-0061",
+   "note": "Säger att briochedeg binder stora mängder smör"
+  },
+  {
+   "reword": "matf-0140",
+   "because_of": "matb-0157",
+   "note": "Säger att vitkål blir surkål"
+  },
+  {
+   "reword": "matf-0165",
+   "because_of": "mat-0044",
+   "note": "Säger att tonic innehåller kinin"
+  },
+  {
+   "reword": "matc-0229",
+   "because_of": "matf-0004",
+   "note": "Säger att citronsyra utvinns ur citronsaft"
+  },
+  {
+   "reword": "matf-0151",
+   "because_of": "matb-0062",
+   "note": "Säger att knäckebrödet hängde på stänger"
+  },
+  {
+   "reword": "matf-0069",
+   "because_of": "var-0019",
+   "note": "Säger att saffran fås från krokusar"
+  },
+  {
+   "reword": "matf-0248",
+   "because_of": "var-0200",
+   "note": "Säger att worcestershiresåsen kom till England"
+  },
+  {
+   "reword": "mate-0165",
+   "because_of": "var-0107",
+   "note": "Säger att phở är vietnamesisk"
+  },
+  {
+   "reword": "mate-0054",
+   "because_of": "mat-0147",
+   "note": "Nämner grottan i samband med roquefort"
+  },
+  {
+   "reword": "mate-0104",
+   "because_of": "matf-0185",
+   "note": "Kallar dobostårtan ungersk"
+  },
+  {
+   "reword": "mate-0218",
+   "because_of": "matf-0103",
+   "note": "Kallar merguez nordafrikansk"
+  },
+  {
+   "reword": "matf-0110",
+   "because_of": "matb-0244",
+   "note": "Nämner parmaskinka"
+  },
+  {
+   "reword": "matf-0104",
+   "because_of": "mata-0197",
+   "note": "Visar att bratwurst är ett tyskt namn"
+  }
+ ]
+}

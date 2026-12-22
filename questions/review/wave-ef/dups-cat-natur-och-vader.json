@@ -1,0 +1,186 @@
+{
+ "duplicates": [
+  {
+   "keep": "nate-0141",
+   "drop": "nate-0217",
+   "note": "halm är torkad"
+  },
+  {
+   "keep": "natb-0152",
+   "drop": "natf-0231",
+   "note": "cirrus är trådlika fjädermoln"
+  },
+  {
+   "keep": "natb-0157",
+   "drop": "natf-0232",
+   "note": "lenticularis är linsformade, omvänt"
+  },
+  {
+   "keep": "natb-0041",
+   "drop": "natf-0237",
+   "note": "jordskorpans tjocklek under hav och kontinent"
+  },
+  {
+   "keep": "dju-0086",
+   "drop": "natf-0250",
+   "note": "sommarmonsunen ger regn, omvänt"
+  },
+  {
+   "keep": "natf-0221",
+   "drop": "natf-0163",
+   "note": "varför blåst känns kallare"
+  },
+  {
+   "keep": "natf-0062",
+   "drop": "natf-0214",
+   "note": "vilande vulkan kan vakna"
+  },
+  {
+   "keep": "natd-0164",
+   "drop": "nate-0142",
+   "note": "slåtter ger djurfoder"
+  },
+  {
+   "keep": "nata-0200",
+   "drop": "nate-0197",
+   "note": "socker ur sockerbetans rot"
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "natf-0170",
+   "because_of": "dju-0072",
+   "note": "tundran saknar träd"
+  },
+  {
+   "reword": "nate-0028",
+   "because_of": "dju-0058",
+   "note": "rafflesia kallas jätteblomma"
+  },
+  {
+   "reword": "natf-0027",
+   "because_of": "natb-0247",
+   "note": "halo är ring runt solen"
+  },
+  {
+   "reword": "natf-0031",
+   "because_of": "natf-0161",
+   "note": "meteorer ses som stjärnfall"
+  },
+  {
+   "reword": "nate-0163",
+   "because_of": "nat-0048",
+   "note": "lönnens näsor"
+  },
+  {
+   "reword": "natc-0091",
+   "because_of": "natf-0206",
+   "note": "slukhål i kalkberg"
+  },
+  {
+   "reword": "nata-0112",
+   "because_of": "nate-0189",
+   "note": "torv av delar som inte multnat"
+  },
+  {
+   "reword": "natb-0112",
+   "because_of": "natf-0153",
+   "note": "millimeter nederbörd"
+  },
+  {
+   "reword": "natf-0136",
+   "because_of": "dju-0135",
+   "note": "Kruger i Sydafrika"
+  },
+  {
+   "reword": "natf-0147",
+   "because_of": "dju-0100",
+   "note": "nämner Eldringen"
+  },
+  {
+   "reword": "nate-0089",
+   "because_of": "natd-0101",
+   "note": "årsringar i stammen"
+  },
+  {
+   "reword": "natb-0067",
+   "because_of": "natf-0113",
+   "note": "rubin är röd"
+  },
+  {
+   "reword": "natf-0075",
+   "because_of": "natb-0068",
+   "note": "smaragd är beryll"
+  },
+  {
+   "reword": "natf-0180",
+   "because_of": "natb-0228",
+   "note": "fossil i sedimentära bergarter"
+  },
+  {
+   "reword": "natf-0053",
+   "because_of": "dju-0090",
+   "note": "Krakatau 1883"
+  },
+  {
+   "reword": "natf-0054",
+   "because_of": "dju-0092",
+   "note": "Mount St. Helens 1980"
+  },
+  {
+   "reword": "natf-0024",
+   "because_of": "dju-0145",
+   "note": "Gudrun 2005"
+  },
+  {
+   "reword": "natf-0229",
+   "because_of": "natb-0219",
+   "note": "smog i storstäder"
+  },
+  {
+   "reword": "nate-0223",
+   "because_of": "natd-0158",
+   "note": "rötter tar upp vatten"
+  },
+  {
+   "reword": "natb-0143",
+   "because_of": "natf-0167",
+   "note": "orkaner i Atlanten"
+  },
+  {
+   "reword": "natb-0127",
+   "because_of": "natf-0223",
+   "note": "harmattan är dammig"
+  },
+  {
+   "reword": "natd-0200",
+   "because_of": "natf-0169",
+   "note": "milda vintrar vid kusten"
+  },
+  {
+   "reword": "dju-0091",
+   "because_of": "natf-0052",
+   "note": "året utan sommar och vulkanutbrott"
+  },
+  {
+   "reword": "natf-0148",
+   "because_of": "dju-0096",
+   "note": "superkontinenten Pangea"
+  },
+  {
+   "reword": "natf-0150",
+   "because_of": "natd-0136",
+   "note": "ombytligt aprilväder"
+  },
+  {
+   "reword": "nate-0001",
+   "because_of": "nate-0038",
+   "note": "saffranskrokus"
+  },
+  {
+   "reword": "dju-0126",
+   "because_of": "nate-0233",
+   "note": "tusenårig ek"
+  }
+ ]
+}

@@ -1,0 +1,250 @@
+kope-0001 [Fem på handen] Vilket finger heter pollex på latin? | 0) Ringfingret / 1) Tummen / 2) Pekfingret / 3) Lillfingret
+kope-0002 [Fem på handen] Vilken sorts smycke har gett handens fjärde finger dess namn? | 0) Ringen / 1) Klockan / 2) Armbandet / 3) Berlocken
+kope-0003 [Ett litet tecken] Vad betyder tummen upp när en dykare visar tecknet under vattnet? | 0) Jag har ont om luft / 1) Titta ditåt / 2) Gå till ytan / 3) Allt är bra
+kope-0004 [Kalla det vid namn] Vad kallas foten i den tredelning där andra tån är längst? | 0) Romersk fot / 1) Egyptisk fot / 2) Persisk fot / 3) Grekisk fot
+kope-0005 [Under foten] Vad kallas insidan av fotens undersida, delen mellan hälen och tåvalken? | 0) Vristen / 1) Hälkappan / 2) Hålfoten / 3) Ankeln
+kope-0006 [Säg det på latin] Vilken kroppsdel heter manus på latin? | 0) Foten / 1) Munnen / 2) Handen / 3) Halsen
+kope-0007 [Kroppslatin] Vilken kroppsdel heter genu på latin? | 0) Axeln / 1) Knät / 2) Armbågen / 3) Höften
+kope-0008 [Kroppens former] Vad är kobent motsatsen till? | 0) Låghalt / 1) Plattfotad / 2) Långbent / 3) Hjulbent
+kope-0009 [Kroppens former] Vilken bokstav brukar beskriva formen på ben som är hjulbenta? | 0) O / 1) S / 2) X / 3) V
+kope-0010 [Säg det på latin] Vilken kroppsdel heter lingua på latin? | 0) Läppen / 1) Tanden / 2) Gommen / 3) Tungan
+kope-0011 [I munnen] Av hur många muskler består tungan? | 0) Åtta / 1) Sexton / 2) Fyra / 3) Två
+kope-0012 [I munnen] Vad heter munhålans tak? | 0) Tandköttet / 1) Svalget / 2) Gommen / 3) Struplocket
+kope-0013 [Ansiktet i detalj] Vad heter fåran mellan näsan och överläppen på latin? | 0) Fibula / 1) Uvula / 2) Patella / 3) Philtrum
+kope-0014 [Ansiktet i detalj] Efter vilket vapens form har läpparnas amorbåge fått sitt namn? | 0) Bumerangen / 1) Pilbågen / 2) Kroksabeln / 3) Slungan
+kope-0015 [Ansiktet i detalj] Vad kallas väggen som delar näshålan i två halvor? | 0) Näsbryggan / 1) Nässkiljeväggen / 2) Näsvingen / 3) Näsroten
+kope-0016 [Var sitter det?] Var på kroppen sitter tinningen? | 0) Mellan ögat och örat / 1) Bakom örat / 2) Mitt på hjässan / 3) Mellan näsan och munnen
+kope-0017 [Gamla mått] Vilken gammal måttenhet är släkt med ordet armbåge? | 0) Tum / 1) Aln / 2) Skålpund / 3) Famn
+kope-0018 [Kroppslatin] Vilken kroppsdel heter auris på latin? | 0) Näsan / 1) Armen / 2) Örat / 3) Ögat
+kope-0019 [Lyssna noga] Vilken del av ytterörat saknar brosk? | 0) Öronmusslans kant / 1) Öronmusslans mitt / 2) Hörselgångens mynning / 3) Örsnibben
+kope-0020 [Hör upp] Varför har människan lättare att avgöra varifrån ett ljud kommer med två öron? | 0) Ljudet når öronen vid olika tid / 1) Ljudet studsar mellan öronen / 2) Öronen turas om att lyssna / 3) Öronen hör olika tonhöjder
+kope-0021 [Lyssna noga] Vad heter örats tredje hörselben, förutom hammaren och stigbygeln? | 0) Städet / 1) Sadeln / 2) Tången / 3) Filen
+kope-0022 [Hör upp] Vad är hörselbenens uppgift? | 0) Att föra över trumhinnans vibrationer / 1) Att stänga ute höga ljud / 2) Att hålla örat upprätt / 3) Att bilda öronvax
+kope-0023 [Kroppens kemi] Vad heter öronvax på latin? | 0) Saliva / 1) Cerumen / 2) Sebum / 3) Mucus
+kope-0024 [Säg det på latin] Vilken kroppsdel heter oculus på latin? | 0) Munnen / 1) Ögat / 2) Örat / 3) Näsan
+kope-0025 [Ögonblick] Vad gör pupillen när det blir mörkt? | 0) Den krymper / 1) Den byter färg / 2) Den stänger sig / 3) Den vidgas
+kope-0026 [Titta noga] Vad är ögonsten ett äldre ord för? | 0) Hornhinnan / 1) Tårsäcken / 2) Ögonlocket / 3) Pupillen
+kope-0027 [Ögonblick] Vad händer med ögats lins när den fokuserar på något nära? | 0) Den vrider sig ett halvt varv / 1) Den blir rundare / 2) Den fylls med tårar / 3) Den blir plattare
+kope-0028 [Titta noga] Vart rinner tårvätskan när den lämnar ögat genom tårkanalen? | 0) Till örat / 1) Till svettkörtlarna / 2) Till munnen / 3) Till näsan
+kope-0029 [Ögonblick] Vilken är den vanligaste ögonfärgen i världen? | 0) Brun / 1) Grön / 2) Blå / 3) Grå
+kope-0030 [Titta noga] Vilken ögonfärg har bara ungefär en till två procent av världens befolkning? | 0) Brun / 1) Grön / 2) Blå / 3) Svart
+kope-0031 [Från dag ett] Vilken ögonfärg har många barn som nyfödda, innan ögonen blir bruna? | 0) Röd / 1) Grön / 2) Blå / 3) Gul
+kope-0032 [Ögonblick] Varför används näthinnan ibland för att identifiera människor? | 0) Den lyser i mörker / 1) Den har en personlig färg / 2) Den ändras varje dag / 3) Dess blodkärl bildar ett unikt mönster
+kope-0033 [Titta noga] Vad heter den genomskinliga vätskan mellan hornhinnan och linsen? | 0) Bukspott / 1) Kammarvatten / 2) Ledvätska / 3) Fruktvatten
+kope-0034 [Hårt på ända] Vad kallas den ljusa halvmånen vid nagelns rot? | 0) Kutikula / 1) Lunula / 2) Papilla / 3) Lanugo
+kope-0035 [Hårt på ända] Vad kallas en svart eller blåsvart rand av smuts under nageln? | 0) Sorgkant / 1) Nagelband / 2) Lunula / 3) Nageltrång
+kope-0036 [Hår och där] Vad kallas det tunna, bleka fjun som täcker nästan hela kroppen från barndomen? | 0) Vellushår / 1) Flimmerhår / 2) Lanugohår / 3) Morrhår
+kope-0037 [Hår och där] Ungefär hur många hårsäckar finns det i genomsnitt i en människas hårbotten? | 0) 10 000 / 1) 1 000 / 2) 10 miljoner / 3) 100 000
+kope-0038 [Hår och där] Vilken del av ett hårstrå är levande? | 0) Toppen / 1) Det yttersta skalet / 2) Hela strået / 3) Den nedersta delen i hårsäcken
+kope-0039 [Kroppslatin] Vilken kroppsdel heter umbilicus på latin? | 0) Armhålan / 1) Ljumsken / 2) Stjärten / 3) Naveln
+kope-0040 [Säg det på latin] Vilken kroppsdel heter dorsum på latin? | 0) Ryggen / 1) Halsen / 2) Magen / 3) Bröstet
+kope-0041 [Myt eller sanning?] Har kvinnor fler revben än män? | 0) Ja, ett par till / 1) Nej, lika många / 2) Ja, ett par färre / 3) Ja, dubbelt så många
+kope-0042 [Benbyggnad] Vilken bokstav liknar nyckelbenet till formen? | 0) U / 1) O / 2) S / 3) Y
+kope-0043 [Ben i kroppen] Vilket är det enda långsmala benet i kroppen som ligger vågrätt? | 0) Nyckelbenet / 1) Strålbenet / 2) Lårbenet / 3) Vadbenet
+kope-0044 [Nyfödd] Vad har ett nyfött barn i stället för färdiga knäskålar av ben? | 0) Brosk / 1) Vätska / 2) Senor / 3) Fett
+kope-0045 [Från dag ett] Ungefär hur stor del av ett nyfött barns längd utgör huvudet? | 0) Hälften / 1) En fjärdedel / 2) En åttondel / 3) En tiondel
+kope-0046 [Nyfödd] Vad kallas ett nyfött barns allra första, grönsvarta avföring? | 0) Mjölkskorv / 1) Barnbeck / 2) Råmjölk / 3) Fostertalg
+kope-0047 [Från dag ett] Vid ungefär vilken ålder har ett spädbarn i regel fördubblat sin födelsevikt? | 0) 6 månader / 1) 2 år / 2) 3 veckor / 3) 18 månader
+kope-0048 [Nyfödd] Vad kallas det vita, feta skikt som täcker huden på ett nyfött barn? | 0) Mjölkskorv / 1) Fostertalg / 2) Lanugo / 3) Barnbeck
+kope-0049 [Från dag ett] Ungefär hur mycket väger ett fullgånget nyfött barn i genomsnitt? | 0) Drygt 7 kilo / 1) Drygt 3 kilo / 2) Drygt 5 kilo / 3) Knappt 1 kilo
+kope-0050 [Åldrar i livet] I vilken ålder brukar trotsåldern infalla? | 0) Tioårsåldern / 1) Femtonårsåldern / 2) Sjuårsåldern / 3) Treårsåldern
+kope-0051 [Växa upp] Vad växer så att rösten blir djupare i målbrottet? | 0) Tungan / 1) Lungorna / 2) Struphuvudet / 3) Luftstrupen
+kope-0052 [Livets gång] Ungefär hur mycket sjunker en pojkes röst i målbrottet? | 0) En oktav / 1) Fyra oktaver / 2) En halvton / 3) Två toner
+kope-0053 [Två av samma sort] Hur många ägg har befruktats när tvåäggstvillingar blir till? | 0) Ett / 1) Tre / 2) Fyra / 3) Två
+kope-0054 [Två av samma sort] Vilket lands gamla namn har gett siamesiska tvillingar deras namn? | 0) Burmas / 1) Vietnams / 2) Indonesiens / 3) Thailands
+kope-0055 [I magen] Ungefär hur lång är navelsträngen när ett barn föds? | 0) 60 centimeter / 1) 5 meter / 2) 10 centimeter / 3) 2 meter
+kope-0056 [I magen] Var sker befruktningen av ägget oftast? | 0) I moderkakan / 1) I livmodern / 2) I äggledaren / 3) I äggstocken
+kope-0057 [Mitt i prick?] Ungefär hur stor andel av alla barn föds på den beräknade dagen? | 0) 25 procent / 1) 75 procent / 2) 5 procent / 3) 50 procent
+kope-0058 [Växa på sig] När på dygnet har barn oftast växtvärk? | 0) På kvällen eller natten / 1) Mitt på dagen / 2) Tidigt på morgonen / 3) Direkt efter lunch
+kope-0059 [Medicinska ord] Vad betyder takykardi? | 0) Att blodtrycket är lågt / 1) Att hjärtat slår för långsamt / 2) Att hjärtat slår för snabbt / 3) Att hjärtat är förstorat
+kope-0060 [I journalen] Vad kallas ett blåmärke med ett medicinskt ord? | 0) Hematom / 1) Trombos / 2) Eksem / 3) Ödem
+kope-0061 [Fråga doktorn] Vad har den som drabbats av dyspné svårt med? | 0) Att höra / 1) Att somna / 2) Att få luft / 3) Att svälja
+kope-0062 [På fackspråk] Vad kallas svankrygg med ett medicinskt ord? | 0) Skolios / 1) Kyfos / 2) Artros / 3) Lordos
+kope-0063 [Skavsår] Vad har oftast orsakat en vanlig blåsa på hälen? | 0) För lite salt / 1) Gnidning mot huden / 2) En insekt i skon / 3) Brist på vitaminer
+kope-0064 [Hud och knopp] Vad kallas det när fingertopparna skrynklas av ett långt bad? | 0) Plommonfingrar / 1) Russinfingrar / 2) Badfingrar / 3) Tvålfingrar
+kope-0065 [Muskelspel] Var på kroppen sitter den största muskelgruppen? | 0) På underbenets baksida / 1) På underarmens insida / 2) På lårets framsida / 3) I nacken
+kope-0066 [Muskelspel] Var i kroppen sitter soleus, den djupa muskeln som fäster vid hälsenan? | 0) I underarmen / 1) I ryggen / 2) I låret / 3) I vaden
+kope-0067 [Muskelspel] I vilken riktning vänds handflatan när en framåtsträckt underarm supineras? | 0) Inåt / 1) Bakåt / 2) Nedåt / 3) Uppåt
+kope-0068 [Glid och slid] Vad är ledvätskans viktigaste uppgift? | 0) Att smörja leden / 1) Att bilda blod / 2) Att kyla ned leden / 3) Att bryta ned benet
+kope-0069 [Glid och slid] Vad kallas de små vätskefyllda säckar som minskar friktionen mellan senor och ben? | 0) Slemsäckar / 1) Tårsäckar / 2) Lungsäckar / 3) Hårsäckar
+kope-0070 [Glid och slid] Vad heter de två ledband som korsar varandra inne i knät? | 0) Hälsenorna / 1) Korsbanden / 2) Sidobanden / 3) Knäskålsbanden
+kope-0071 [Glid och slid] Vad är en senknuta? | 0) En muskel i kramp / 1) En vätskefylld utbuktning vid en led / 2) En avsliten sena / 3) En förkalkad nerv
+kope-0072 [Benbyggnad] Vad bildar höftbenen, korsbenet och svansbenet tillsammans? | 0) Bäckenet / 1) Skuldergördeln / 2) Kraniet / 3) Bröstkorgen
+kope-0073 [Ben i kroppen] Hur många ländkotor har människan? | 0) Tre / 1) Fem / 2) Tolv / 3) Sju
+kope-0074 [Benbyggnad] Vad vilar i den lilla gropen i skallen som kallas turksadeln? | 0) Hörselsnäckan / 1) Ögat / 2) Hypofysen / 3) Lillhjärnan
+kope-0075 [Ben i kroppen] Vilket ord för en hård stomme kommer av ett grekiskt ord för förtorkad kropp? | 0) Skelett / 1) Kadaver / 2) Kranium / 3) Fossil
+kope-0076 [Inälvor] Hur stor är en frisk mjälte ungefär? | 0) Som en vindruva / 1) Som en knytnäve / 2) Som en fotboll / 3) Som en ärta
+kope-0077 [Inuti kroppen] Vilket är människokroppens näst största organ? | 0) Levern / 1) Magsäcken / 2) Hjärnan / 3) Hjärtat
+kope-0078 [Inälvor] Vad är det egentligen som är inflammerat vid blindtarmsinflammation? | 0) Bukhinnan / 1) Hela tjocktarmen / 2) Tolvfingertarmen / 3) Blindtarmens bihang
+kope-0079 [Inuti kroppen] Vad betyder appendix vermiformis, namnet på blindtarmens bihang? | 0) Dold tarm / 1) Maskformigt bihang / 2) Blind ficka / 3) Böjt finger
+kope-0080 [Inälvor] På vilken sida av bukhålan ligger större delen av magsäcken? | 0) Längst bak vid ryggen / 1) Längst ned i mitten / 2) Vänster / 3) Höger
+kope-0081 [Inuti kroppen] Vad betyder det grekiska ursprunget till ordet pankreas, bukspottkörteln? | 0) Söt saft / 1) Helt av kött / 2) Dold gåva / 3) Bakom magen
+kope-0082 [Inälvor] Vad kallas de små utskott som klär tunntarmens insida och tar upp näring? | 0) Tarmkäx / 1) Flimmerhår / 2) Smaklökar / 3) Tarmludd
+kope-0083 [Inuti kroppen] Vad heter hinnan i buken som håller tarmarna på plats? | 0) Mellangärdet / 1) Lungsäcken / 2) Hjärtsäcken / 3) Tarmkäxet
+kope-0084 [Inälvor] Vad kallas den hinna som omger de flesta organen i buken? | 0) Bukhinnan / 1) Hornhinnan / 2) Benhinnan / 3) Bindhinnan
+kope-0085 [Luft] Ungefär hur lång är en vuxen människas luftstrupe? | 0) 10 centimeter / 1) 30 centimeter / 2) 2 centimeter / 3) 50 centimeter
+kope-0086 [Luft] Vilket rör går från struphuvudet ned mot lungorna? | 0) Luftstrupen / 1) Aortan / 2) Örontrumpeten / 3) Matstrupen
+kope-0087 [Benbyggnad] Vilken form har knäskålen? | 0) Trekantig / 1) Halvmånformad / 2) Fyrkantig / 3) Ringformad
+kope-0088 [Hjärtslag] Vad betyder det latinska ord som gett kapillärerna, kroppens minsta blodkärl, deras namn? | 0) Hår / 1) Tråd / 2) Droppe / 3) Nät
+kope-0089 [Hjärtslag] Ungefär hur länge efter befruktningen börjar ett embryos hjärta att slå? | 0) Tre veckor / 1) Tre månader / 2) Tre dagar / 3) Fem månader
+kope-0090 [Hjärtslag] Vilka delar av hjärtat hindrar blodet från att rinna baklänges? | 0) Hjärtsäcken / 1) Förmaken / 2) Klaffarna / 3) Kranskärlen
+kope-0091 [Hjärtslag] Varför bör man inte använda tummen när man tar någon annans puls? | 0) Tummen är för kall / 1) Tummen stoppar blodflödet / 2) Tummen saknar känsel / 3) Tummen har en egen tydlig puls
+kope-0092 [Hjärtslag] Vad heter hjärtmuskulaturen på fackspråk? | 0) Perikardium / 1) Endometrium / 2) Myokardium / 3) Kranium
+kope-0093 [Blodigt allvar] Vad är det i de röda blodkropparna som ger blodet dess färg? | 0) Keratin / 1) Hemoglobin / 2) Melanin / 3) Insulin
+kope-0094 [Blodigt allvar] Ungefär hur stor del av kroppsvikten är blod? | 0) 40–50 procent / 1) 7–8 procent / 2) 20–25 procent / 3) 1–2 procent
+kope-0095 [Blodigt allvar] Vilka är blodets minsta blodkroppar? | 0) De vita blodkropparna / 1) De röda blodkropparna / 2) Blodplättarna / 3) Alla är lika stora
+kope-0096 [Försvaret] Vad brukar hända med lymfknutorna när kroppen bekämpar en infektion? | 0) De faller av / 1) De svullnar / 2) De försvinner / 3) De krymper
+kope-0097 [Försvaret] Vad händer med brässen, tymus, efter puberteten? | 0) Den krymper / 1) Den blir till en muskel / 2) Den fördubblas / 3) Den flyttar sig
+kope-0098 [Huvudsaken] Vilken del av hjärnan styr sådant vi inte tänker på, som andning och hjärtrytm? | 0) Lillhjärnan / 1) Nackloben / 2) Hjärnbarken / 3) Hjärnstammen
+kope-0099 [Huvudsaken] Vad betyder det grekiska ord som gett hjärnans talamus dess namn? | 0) Liten bro / 1) Grå klump / 2) Inre kammare / 3) Yttre skal
+kope-0100 [Huvudsaken] Vilken kota gör tillsammans med den allra översta att vi kan skaka på huvudet? | 0) Tappkotan / 1) Svanskotan / 2) Ländkotan / 3) Korskotan
+kope-0101 [Ögonblick] Vad heter hinnan som täcker ögonvitan och ögonlockets insida? | 0) Hornhinnan / 1) Näthinnan / 2) Bindhinnan / 3) Regnbågshinnan
+kope-0102 [Titta noga] Vad skiljer människans ögon från de flesta andra däggdjurs? | 0) Pupillen är vit / 1) Linsen saknas / 2) Ögonlocken saknas / 3) Mer av ögonvitan syns
+kope-0103 [Tårdrypande] Vilket djur gråter falska tårar enligt en gammal myt? | 0) Schakalen / 1) Räven / 2) Krokodilen / 3) Kobran
+kope-0104 [Tårdrypande] Hur många typer av tårar brukar man skilja på hos människan? | 0) Sju / 1) Tre / 2) Fem / 3) Två
+kope-0105 [Snorkig] Var i näsan sitter de sinnesceller som registrerar lukter? | 0) Högst upp i nästaket / 1) I hårstråna / 2) I näsborrarnas kant / 3) På nästippen
+kope-0106 [Snorkig] Vilken nytta gör hårstråna i näsan? | 0) De fångar upp skräp i luften / 1) De bildar snor / 2) De känner av lukter / 3) De värmer hjärnan
+kope-0107 [Unikt avtryck] Var på kroppen finns mönster som liknar fingeravtryck, förutom på händerna? | 0) På ryggen / 1) Under fötterna / 2) På öronen / 3) På knäna
+kope-0108 [I väntrummet] Vad betyder det latinska ord som ligger bakom ordet patient? | 0) Vila / 1) Lida / 2) Betala / 3) Sova
+kope-0109 [Diagnosdags] Vad menas med att en tumör är benign? | 0) Att den växer snabbt / 1) Att den är godartad / 2) Att den är ärftlig / 3) Att den sitter i skelettet
+kope-0110 [Vad fattas mig?] Vad betyder det att en sjukdom är kronisk? | 0) Att den är medfödd / 1) Att den är dödlig / 2) Att den är smittsam / 3) Att den är långvarig
+kope-0111 [Hos doktorn] Vad betyder det att en sjukdom är idiopatisk? | 0) Att den drabbar hjärnan / 1) Att den smittar lätt / 2) Att den går över av sig själv / 3) Att orsaken är okänd
+kope-0112 [Medicinska ord] Vad betyder kongenital, när läkare beskriver ett tillstånd? | 0) Smittsam / 1) Tillfällig / 2) Obotlig / 3) Medfödd
+kope-0113 [I journalen] Vad betyder det grekiska ord som gett reumatismen dess namn? | 0) Gnissel / 1) Kyla / 2) Rost / 3) Flöde
+kope-0114 [Fråga doktorn] I vilken kroppsdel känns smärtan vid ischias främst? | 0) Armen / 1) Benet / 2) Magen / 3) Huvudet
+kope-0115 [På fackspråk] Vad är rinit i vardagligt tal? | 0) Halsont / 1) Snuva / 2) Hosta / 3) Feber
+kope-0116 [I väntrummet] Vad är inflammerat när man har sinuit? | 0) Bihålorna / 1) Tandköttet / 2) Lederna / 3) Hjärtsäcken
+kope-0117 [Diagnosdags] Vad är inflammerat vid laryngit? | 0) Struphuvudet / 1) Örat / 2) Ögonlocket / 3) Tandköttet
+kope-0118 [Vad fattas mig?] Vad kallas blåskatarr på fackspråk? | 0) Dermatit / 1) Cystit / 2) Rinit / 3) Gastrit
+kope-0119 [Hos doktorn] Vad är inflammerat vid dermatit? | 0) Hjärnan / 1) Musklerna / 2) Huden / 3) Levern
+kope-0120 [Medicinska ord] Var på kroppen får man en vagel? | 0) På ögonlocket / 1) På tungan / 2) I örat / 3) Under foten
+kope-0121 [Hud och knopp] Vad ger en öppen pormask dess svarta färg? | 0) Små hårstrån / 1) Smuts utifrån / 2) Pigment som har oxiderat / 3) Levrat blod
+kope-0122 [I journalen] Vilken färg får huden vid cyanos? | 0) Röd / 1) Blå / 2) Gul / 3) Vit
+kope-0123 [Fråga doktorn] Vad är obstipation? | 0) Förstoppning / 1) Sömnlöshet / 2) Diarré / 3) Heshet
+kope-0124 [På fackspråk] Vad heter yrsel på fackspråk? | 0) Afasi / 1) Vertigo / 2) Struma / 3) Tremor
+kope-0125 [I väntrummet] Vad menar läkaren med tremor? | 0) Skakningar / 1) Hörselnedsättning / 2) Utslag / 3) Andnöd
+kope-0126 [Diagnosdags] Vad är förlamat hos den som har hemiplegi? | 0) Båda benen / 1) Båda armarna / 2) Ansiktet / 3) Ena kroppshalvan
+kope-0127 [Vad fattas mig?] Vad upplever den som har diplopi? | 0) Ringningar i öronen / 1) Hjärtklappning / 2) Dubbelseende / 3) Klåda
+kope-0128 [Hos doktorn] Vad kallas sepsis ofta i dagligt tal? | 0) Blodförgiftning / 1) Kallbrand / 2) Hjärnhinneinflammation / 3) Lunginflammation
+kope-0129 [I munnen] Vad är afte? | 0) En tandställning / 1) Blåsor i munnen / 2) En rest av mjölktanden / 3) En fläck på läppen
+kope-0130 [I munnen] Vilket virus ligger ofta bakom munsår på läpparna? | 0) Mässling / 1) Polio / 2) Herpes / 3) Influensa
+kope-0131 [Nyfödd] Vilken kroppsdel gör ont vid kolik? | 0) Öronen / 1) Tänderna / 2) Magen / 3) Huvudet
+kope-0132 [Växa på sig] Vad är orsaken till gigantism, extrem längdtillväxt hos barn? | 0) För lite insulin / 1) För mycket tillväxthormon / 2) För lite sömn / 3) För mycket kalcium
+kope-0133 [Känn efter] Vad kallas de sinnesorgan i musklerna som känner av hur sträckta de är? | 0) Muskelspindlar / 1) Muskelgivare / 2) Muskelknutar / 3) Muskelspolar
+kope-0134 [Känn efter] Hur många båggångar finns i vart och ett av balansorganen i innerörat? | 0) Tre / 1) En / 2) Fem / 3) Åtta
+kope-0135 [Känn efter] Vilket sinne hjälper till med balansen, så att det blir svårare att stå på ett ben om man stänger av det? | 0) Hörseln / 1) Smaken / 2) Lukten / 3) Synen
+kope-0136 [Kroppens karta] Var på kroppen sitter halsgropen? | 0) Mellan strupen och bröstbenet / 1) Under hakan / 2) Vid örsnibben / 3) I nacken
+kope-0137 [Var sitter det?] Vad kallas vecket mellan låret och buken? | 0) Midjan / 1) Vaden / 2) Ljumsken / 3) Länden
+kope-0138 [Kroppens karta] Var sitter solarplexus? | 0) Bakom knät / 1) Mellan skulderbladen / 2) Strax under bröstbenet / 3) I handflatan
+kope-0139 [Var sitter det?] Vad heter leden mellan underbenet och foten? | 0) Höften / 1) Handleden / 2) Knogen / 3) Vristen
+kope-0140 [Ben i kroppen] Vad betyder det latinska namnet på skenbenet, tibia? | 0) Stav / 1) Spjut / 2) Pelare / 3) Flöjt
+kope-0141 [Benbyggnad] Hur många ben finns det inuti låret? | 0) Två / 1) Ett / 2) Tre / 3) Fyra
+kope-0142 [Ben i kroppen] Vilka två ben finns i underarmen? | 0) Armbågsbenet och strålbenet / 1) Tarmbenet och sittbenet / 2) Nyckelbenet och skulderbladet / 3) Skenbenet och vadbenet
+kope-0143 [Muskelspel] Var sitter större delen av musklerna som böjer fingrarna? | 0) I överarmen / 1) I fingertopparna / 2) I handryggen / 3) I underarmen
+kope-0144 [Kvar från förr] Vad kallas kroppsdelar som är rester från tidigare i evolutionen? | 0) Mutationer / 1) Rudiment / 2) Fossil / 3) Relikter
+kope-0145 [Kvar från förr] Vilken nytta har djur med päls av det som hos människan blir gåshud? | 0) De blir svårare att se / 1) De ser större ut / 2) De svettas mindre / 3) De springer snabbare
+kope-0146 [Kvar från förr] Vilken fågel har gett namn åt knottrorna man får på huden när man fryser? | 0) Ankan / 1) Gåsen / 2) Tuppen / 3) Kalkonen
+kope-0147 [Doktorns ord] Vad kallas läran om kroppens vävnader? | 0) Osteologi / 1) Kardiologi / 2) Histologi / 3) Fysiologi
+kope-0148 [Två av samma sort] Ungefär hur vanligt är det att en förlossning ger tvillingar? | 0) En på 5 000 / 1) En på 80 / 2) En på 1 000 / 3) En på 8
+kope-0149 [Två av samma sort] Vilken forskare kom på 1800-talet på att tvillingar kan visa vad som är arv och miljö? | 0) Charles Darwin / 1) Gregor Mendel / 2) Louis Pasteur / 3) Francis Galton
+kope-0150 [I magen] I ungefär vilken graviditetsvecka börjar den gravida ofta känna fostret röra sig? | 0) Vecka 28–30 / 1) Vecka 5–6 / 2) Vecka 18–20 / 3) Vecka 36–38
+kope-0151 [I magen] Hur brukar fostret lägga sig mot slutet av graviditeten? | 0) På tvären / 1) Med fötterna nedåt / 2) Med huvudet nedåt / 3) Raklång på rygg
+kope-0152 [I magen] Vad andas fostret in och ut när det tränar sina lungor i magen? | 0) Blod / 1) Mjölk / 2) Luft / 3) Fostervatten
+kope-0153 [Åldrar i livet] I vilken ålder brukar flickor få sin första mens? | 0) 20–22 år / 1) 6–8 år / 2) 11–14 år / 3) 17–19 år
+kope-0154 [Växa upp] Ungefär hur mycket längre var mönstrande svenska män 2004 än på 1850-talet? | 0) 5 centimeter / 1) 2 centimeter / 2) 30 centimeter / 3) 13 centimeter
+kope-0155 [Livets gång] Hur många uppsättningar tänder får en människa under livet? | 0) Två / 1) En / 2) Fyra / 3) Tre
+kope-0156 [Riktning] Vilken sida av kroppen menas med dexter i en läkarjournal? | 0) Baksidan / 1) Höger / 2) Framsidan / 3) Vänster
+kope-0157 [Riktning] Vad innebär det att något sitter distalt på en arm? | 0) På insidan / 1) Närmare axeln / 2) Närmare handen / 3) Djupt inne
+kope-0158 [Hud och knopp] Var på kroppen är överhuden allra tunnast? | 0) På ryggen / 1) På knäna / 2) På hälarna / 3) På ögonlocken
+kope-0159 [Hud och knopp] Vad kallas en hudförhårdnad som uppstått av långvarig nötning? | 0) Vårta / 1) Kvissla / 2) Vagel / 3) Valk
+kope-0160 [Hud och knopp] Vad kallas märket som kan bli kvar för alltid efter ett djupt sår? | 0) Finne / 1) Valk / 2) Ärr / 3) Eksem
+kope-0161 [Hud och knopp] Vilken funktion har pigmentet melanin i huden? | 0) Det dödar bakterier / 1) Det läker sår / 2) Det skyddar mot solens strålar / 3) Det håller huden torr
+kope-0162 [Tandvård] Hur många hörntänder har en vuxen människa? | 0) Åtta / 1) Fyra / 2) Sex / 3) Två
+kope-0163 [Tandvård] Vad betyder det latinska ord som ligger bakom molar, namnet på de bakre kindtänderna? | 0) Kvarn / 1) Hammare / 2) Kniv / 3) Mur
+kope-0164 [Tandvård] Vad är en sexårstand? | 0) En extra framtand / 1) Den sista mjölktanden / 2) Den första permanenta kindtanden / 3) En tand som sitter i sex år
+kope-0165 [Tandvård] Vad heter tänder på latin? | 0) Labia / 1) Digiti / 2) Dentes / 3) Costae
+kope-0166 [Känn efter] Var finns det smaklökar, förutom på tungan? | 0) På läpparna / 1) I näsan / 2) På tänderna / 3) I gommen och svalget
+kope-0167 [Känn efter] Ungefär hur brett är människans synfält när båda ögonen används? | 0) 90 grader / 1) 300 grader / 2) 180 grader / 3) 45 grader
+kope-0168 [Känn efter] Vad är det som skadas i hörselsnäckan av höga ljud? | 0) Öronvaxet / 1) Stigbygeln / 2) Trumhinnan / 3) Hörselhåren
+kope-0169 [Titta noga] Vad betyder mouches volantes, de små prickar man kan se flyta förbi mot en ljus himmel? | 0) Små moln / 1) Flygande flugor / 2) Dansande damm / 3) Svarta stjärnor
+kope-0170 [Rekordmänniskor] Hur lång blev amerikanen Robert Wadlow, som anses vara historiens längsta människa? | 0) 2,72 meter / 1) 2,21 meter / 2) 3,14 meter / 3) 2,45 meter
+kope-0171 [Rekordmänniskor] Hur gammal blev fransyskan Jeanne Calment, som dog 1997? | 0) 115 år / 1) 110 år / 2) 131 år / 3) 122 år
+kope-0172 [I halsen] Vilken form har tungbenet i halsen? | 0) Som ett kryss / 1) Som en stjärna / 2) Som en hästsko / 3) Som en kub
+kope-0173 [I halsen] Vilken väg stänger gomspenen och mjuka gommen när vi sväljer? | 0) Vägen till lungorna / 1) Vägen till örat / 2) Vägen till näsan / 3) Vägen till magsäcken
+kope-0174 [I halsen] Vad brukar hända med halsmandlarna efter barndomen? | 0) De flyttar på sig / 1) De faller ut / 2) De blir mindre / 3) De blir större
+kope-0175 [I halsen] Vad är skillnaden när man viskar i stället för att tala? | 0) Stämbanden vibrerar inte / 1) Tungan rör sig inte / 2) Ljudet kommer från näsan / 3) Man andas in i stället för ut
+kope-0176 [Huvudsaken] Vad heter den mellersta hjärnhinnan? | 0) Bindhinnan / 1) Spindelvävshinnan / 2) Bukhinnan / 3) Trumhinnan
+kope-0177 [Huvudsaken] Varför är hjärnbarken så veckad? | 0) För att dämpa stötar / 1) För att hålla hjärnan varm / 2) För att skydda blodkärlen / 3) För att få plats med större yta
+kope-0178 [Huvudsaken] Vilken del av hjärnan innehåller flest nervceller, trots att den bara utgör en tiondel av volymen? | 0) Storhjärnan / 1) Lillhjärnan / 2) Hypotalamus / 3) Hjärnstammen
+kope-0179 [Huvudsaken] Ungefär hur stor del av hjärnans volym utgörs av storhjärnan? | 0) 70 procent / 1) 90 procent / 2) 30 procent / 3) 50 procent
+kope-0180 [Nerver av stål] Varför heter ansiktets största känselnerv trillingnerven? | 0) Den är tre centimeter lång / 1) Den finns i tre par / 2) Den upptäcktes av trillingar / 3) Den delar sig i tre grenar
+kope-0181 [Nerver av stål] Vad kännetecknar det autonoma nervsystemet? | 0) Det saknar nervceller / 1) Det fungerar bara i sömnen / 2) Det finns bara i hjärnan / 3) Det styrs inte av viljan
+kope-0182 [Nerver av stål] Vilken del av ögat räknas till det centrala nervsystemet? | 0) Glaskroppen / 1) Hornhinnan / 2) Linsen / 3) Näthinnan
+kope-0183 [Inuti kroppen] Hur många fingrars bredd motsvarar längden på den del av tarmen som kommer direkt efter magsäcken? | 0) Tjugo / 1) Tolv / 2) Fem / 3) Tio
+kope-0184 [Inälvor] Vilket av dessa organ kan en människa klara sig utan? | 0) Hjärnan / 1) Levern / 2) Hjärtat / 3) Gallblåsan
+kope-0185 [Inuti kroppen] Vid vilket större organ sitter gallblåsan? | 0) Hjärtat / 1) Levern / 2) Njuren / 3) Lungan
+kope-0186 [Inälvor] Ungefär hur mycket vätska filtrerar njurarna på ett dygn? | 0) 1 000 liter / 1) 180 liter / 2) 20 liter / 3) 2 liter
+kope-0187 [På fackspråk] Vad är en cysta? | 0) En förkalkad led / 1) Ett litet benbrott / 2) En vätskefylld blåsa / 3) En svullen nerv
+kope-0188 [På fackspråk] Vad är ett lipom? | 0) En inflammerad muskel / 1) En utslagen tand / 2) En ofarlig fettknöl / 3) Ett sprucket blodkärl
+kope-0189 [Fråga doktorn] Vad har hänt när någon har fått ljumskbråck? | 0) Höften har hoppat ur led / 1) Lårbenet har knäckts / 2) En del av bukväggen har gett efter / 3) En nerv har kommit i kläm
+kope-0190 [På mottagningen] Vad har hjärnan för ont om när man svimmar? | 0) Socker och salt / 1) Värme / 2) Vatten / 3) Blod och syre
+kope-0191 [Fråga doktorn] Vad orsakar oftast en hjärtinfarkt? | 0) En sprucken hjärtklaff / 1) En kramp i lungan / 2) Ett virus / 3) En blodpropp
+kope-0192 [På mottagningen] Var på kroppen är åderbråck vanligast? | 0) På halsen / 1) På underbenen / 2) På händerna / 3) På ryggen
+kope-0193 [På fackspråk] Vad är örsprång ett äldre ord för? | 0) Öronvax / 1) Tinnitus / 2) Dövhet / 3) Öroninflammation
+kope-0194 [På fackspråk] Vad kallas ålderssynthet på fackspråk? | 0) Myopi / 1) Presbyopi / 2) Diplopi / 3) Astigmatism
+kope-0195 [På fackspråk] Vad har den som är hyperop svårt med? | 0) Att se på långt håll / 1) Att se på nära håll / 2) Att se i mörker / 3) Att skilja på färger
+kope-0196 [På fackspråk] Vad kallas sjukligt överdriven törst? | 0) Anorexi / 1) Dyspepsi / 2) Polydipsi / 3) Polyuri
+kope-0197 [På fackspråk] Vad har den som lider av dysfagi svårt med? | 0) Att höra / 1) Att sova / 2) Att svälja / 3) Att gå
+kope-0198 [Fråga doktorn] Vad bildas njursten av? | 0) Blod / 1) Salter / 2) Fett / 3) Brosk
+kope-0199 [Doktorns ord] Vilket organ gällde Sveriges första organtransplantation, 1964? | 0) Hjärta / 1) Njure / 2) Lunga / 3) Lever
+kope-0200 [Doktorns ord] Vilken del av ögat kan man få från en organdonator? | 0) Tårkörteln / 1) Ögonvitan / 2) Hornhinnan / 3) Pupillen
+kope-0201 [Nyfödd] Vad kan en nyfödd göra direkt tack vare en medfödd reflex? | 0) Le / 1) Suga / 2) Krypa / 3) Vinka
+kope-0202 [Nyfödd] Ungefär hur långt bort kan ett nyfött barn se klart? | 0) 2–3 meter / 1) 2–5 centimeter / 2) 20–25 centimeter / 3) 10 meter
+kope-0203 [Nyfödd] Hur länge räknas ett barn som nyfött inom medicinen? | 0) Det första dygnet / 1) De första fyra veckorna / 2) De första sex månaderna / 3) Det första året
+kope-0204 [Åldrar i livet] Vid vilken ålder börjar man vara tonåring? | 0) 13 år / 1) 11 år / 2) 15 år / 3) 10 år
+kope-0205 [Växa upp] Vad kallas läran om det friska åldrandet? | 0) Pediatrik / 1) Gerontologi / 2) Geriatrik / 3) Genetik
+kope-0206 [Muskelspel] Vad är speciellt med muskelfibrer jämfört med de flesta andra celler? | 0) De har många cellkärnor / 1) De är runda / 2) De lever bara en dag / 3) De saknar cellmembran
+kope-0207 [Energi] Var lagrar kroppen sin största energireserv? | 0) I hjärnan / 1) I skelettet / 2) I fettvävnaden / 3) I blodet
+kope-0208 [Fram och bak] I vilka organ hos kvinnan bildas ägg och könshormoner? | 0) Äggledarna / 1) Äggstockarna / 2) Binjurarna / 3) Bröstkörtlarna
+kope-0209 [Fram och bak] Varför sitter testiklarna utanför kroppen? | 0) De skulle klämma lungorna / 1) Det är svalare där / 2) Det är ljusare där / 3) De måste få luft
+kope-0210 [Fram och bak] Vilken nöt brukar man jämföra prostatans storlek med? | 0) En valnöt / 1) En pistagenöt / 2) En kokosnöt / 3) En pinjenöt
+kope-0211 [Blodigt allvar] Hur tjock är kroppens största artär, aortan, ungefär? | 0) 12 centimeter / 1) 2,5 centimeter / 2) 2,5 millimeter / 3) 7 centimeter
+kope-0212 [Titta noga] Ungefär hur ofta blinkar en människa? | 0) Var tjugonde sekund / 1) Tio gånger i sekunden / 2) Var tredje till sjunde sekund / 3) En gång i minuten
+kope-0213 [Kroppslatin] Vad betyder det latinska ordet axilla, som är armhålans namn på fackspråk? | 0) Källa / 1) Grop / 2) Skugga / 3) Vinge
+kope-0214 [Kroppslatin] Vilken del av kroppen heter scapula på latin? | 0) Skulderbladet / 1) Nyckelbenet / 2) Bröstbenet / 3) Höftbenet
+kope-0215 [Kroppslatin] Vilken del av foten syftar ordet plantar på? | 0) Fotryggen / 1) Fotsulan / 2) Hälen / 3) Stortån
+kope-0216 [Hos doktorn] Vad heter rodnad i huden på fackspråk? | 0) Erytem / 1) Eksem / 2) Hematom / 3) Ödem
+kope-0217 [Hos doktorn] Vad är ett aneurysm? | 0) Ett bråck på en artär / 1) En spricka i ett ben / 2) En propp i en ven / 3) En reva i en muskel
+kope-0218 [Snorkig] Varför kan en lukt väcka så starka känslor? | 0) Den stannar kvar i näsan / 1) Den höjer blodtrycket / 2) Den gör att hjärtat slår långsammare / 3) Den går direkt till hjärnans känslocentrum
+kope-0219 [Snorkig] Vad finns i vardera näsborren som hjälper till att värma luften? | 0) Näsklaffar / 1) Näsband / 2) Näsmusslor / 3) Näskörtlar
+kope-0220 [Snorkig] Vad är hostans uppgift? | 0) Att få i gång hjärtat / 1) Att rensa luftvägarna / 2) Att värma halsen / 3) Att öka syret i blodet
+kope-0221 [Ben i kroppen] Vilken stor sena är kroppens starkaste? | 0) Knäskålssenan / 1) Hälsenan / 2) Bicepssenan / 3) Tumsenan
+kope-0222 [Ben i kroppen] Vilken uppgift har fontanellerna, öppningarna mellan skallbenen, när ett barn föds? | 0) Skallen kan ändra form / 1) Huvudet blir tyngre / 2) Barnet kan höra bättre / 3) Hjärnan får luft
+kope-0223 [Ben i kroppen] Vad skyddar bröstkorgen framför allt? | 0) Magsäcken och tarmarna / 1) Njurarna och blåsan / 2) Hjärnan och ryggmärgen / 3) Hjärtat och lungorna
+kope-0224 [Kroppens karta] Vad kallas halsens baksida? | 0) Hjässan / 1) Strupen / 2) Skuldran / 3) Nacken
+kope-0225 [Kroppens karta] Vilken kroppsdel är vanligtvis bålens smalaste del? | 0) Midjan / 1) Bröstkorgen / 2) Skuldrorna / 3) Höften
+kope-0226 [Kroppens karta] Vad kallas underbenets baksida? | 0) Smalbenet / 1) Ljumsken / 2) Vristen / 3) Vaden
+kope-0227 [Kroppens karta] Vilken led sitter mellan överarmen och underarmen? | 0) Armbågen / 1) Handleden / 2) Knogen / 3) Axeln
+kope-0228 [Kroppens karta] Vad heter fotens bakersta del? | 0) Tåvalken / 1) Vristen / 2) Hålfoten / 3) Hälen
+kope-0229 [Kroppens karta] Vilken led förbinder bäckenet med lårbenet? | 0) Knäleden / 1) Höftleden / 2) Fotleden / 3) Axelleden
+kope-0230 [Muskelspel] Vad gör en muskel när den arbetar? | 0) Den bildar blod / 1) Den blir ihålig / 2) Den drar ihop sig / 3) Den stelnar till ben
+kope-0231 [Droppar] Ungefär hur stor del av en vuxen människas kropp består av vatten? | 0) Nästan allt / 1) En fjärdedel / 2) En tiondel / 3) Drygt hälften
+kope-0232 [Droppar] Hur smakar svett? | 0) Salt / 1) Surt / 2) Sött / 3) Beskt
+kope-0233 [Droppar] Var samlas urinen innan man går på toaletten? | 0) I gallblåsan / 1) I njurarna / 2) I urinblåsan / 3) I tjocktarmen
+kope-0234 [Droppar] Vad är saliv? | 0) Spott / 1) Svett / 2) Snor / 3) Öronvax
+kope-0235 [Nyfödd] Vad kallas det när barnet föds genom ett snitt i mammans mage? | 0) Sugklocka / 1) Titthålsoperation / 2) Hemförlossning / 3) Kejsarsnitt
+kope-0236 [Nyfödd] I vilket organ växer barnet under graviditeten? | 0) Urinblåsan / 1) Moderkakan / 2) Äggstocken / 3) Livmodern
+kope-0237 [Hör upp] Vad kallas gången som leder från ytterörat in till trumhinnan? | 0) Hörselgången / 1) Tårkanalen / 2) Båggången / 3) Örontrumpeten
+kope-0238 [Titta noga] Vad är iris i ögat? | 0) Den genomskinliga ytan / 1) Det svarta hålet / 2) Den färgade ringen / 3) Den vita delen
+kope-0239 [Titta noga] Vad har vi ögonfransar till? | 0) Hålla ögonlocken torra / 1) Skydda ögat mot partiklar / 2) Bilda tårar / 3) Känna av värme
+kope-0240 [Hjärtslag] Vem har normalt snabbast vilopuls? | 0) En tonåring / 1) Ett litet barn / 2) En vuxen / 3) En pensionär
+kope-0241 [Hjärtslag] Vilken dryck gör att pulsen ökar? | 0) Saft / 1) Kaffe / 2) Mjölk / 3) Vatten
+kope-0242 [Livets gång] Vilka kommer vanligtvis först i puberteten? | 0) De yngsta syskonen / 1) Pojkarna / 2) De längsta / 3) Flickorna
+kope-0243 [Åldrar i livet] Vad upphör helt efter klimakteriet, övergångsåldern? | 0) Matlusten / 1) Hårväxten / 2) Mensen / 3) Svettningarna
+kope-0244 [Växa upp] Vad förlorar huden med åldern, så att den blir rynkig? | 0) Vikt / 1) Elasticitet / 2) Känsel / 3) Pigment
+kope-0245 [Hos doktorn] Vad är svårt för den som har dyslexi? | 0) Gå och springa / 1) Höra och tala / 2) Lukta och smaka / 3) Läsa och skriva
+kope-0246 [Hos doktorn] Vad innebär det att ett benbrott är öppet? | 0) Benet har börjat läka / 1) Huden har gått sönder / 2) Benet är helt av / 3) Leden har hoppat ur
+kope-0247 [Ansiktet i detalj] Vad beror det oftast på att någon rodnar i ansiktet? | 0) Sömnbrist / 1) Hunger / 2) Törst / 3) Blyghet eller skam
+kope-0248 [Snorkig] Vad händer med luften när man andas in genom näsan i stället för munnen? | 0) Den tappar sitt syre / 1) Den går till magsäcken / 2) Den värms och fuktas mer / 3) Den blir kallare
+kope-0249 [Luft] Vad är det som svänger i halsen när vi talar? | 0) Mandlarna / 1) Gomspenen / 2) Stämbanden / 3) Struplocket
+kope-0250 [Kroppslatin] Vilken del av kroppen heter caput på latin? | 0) Knät / 1) Huvudet / 2) Halsen / 3) Bröstet

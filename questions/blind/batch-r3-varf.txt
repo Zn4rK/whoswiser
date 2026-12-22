@@ -1,0 +1,250 @@
+varf-0001 [I trafiken] Vad ska en förare göra vid en stoppskylt, även om korsningen är helt tom? | 0) Bara sakta ner / 1) Blinka med helljuset / 2) Stanna helt / 3) Tuta en gång
+varf-0002 [I trafiken] Från vilket land kommer den åttkantiga stoppskylten som i dag används i stora delar av världen? | 0) USA / 1) Storbritannien / 2) Tyskland / 3) Schweiz
+varf-0003 [I korsningen] Från vilket håll har trafiken företräde enligt högerregeln? | 0) Från vänster / 1) Rakt framifrån / 2) Bakifrån / 3) Från höger
+varf-0004 [I rondellen] Åt vilket håll kör man runt i en cirkulationsplats i länder med högertrafik? | 0) Medurs / 1) Moturs / 2) Valfritt håll / 3) Beror på avfarten
+varf-0005 [I rondellen] Vad är egentligen själva rondellen i en cirkulationsplats? | 0) Körbanan runt om / 1) Infarten / 2) Avfarten / 3) Navet i mitten
+varf-0006 [Längs vägen] Vad visar en vägvisare med gul bakgrund i Sverige? | 0) Cykelväg / 1) Enskild väg / 2) Motorväg / 3) Turistmål
+varf-0007 [På telefon] Vilka slags namn används för bokstäverna när man bokstaverar på svenska, till exempel för A och B? | 0) Kvinnonamn / 1) Mansnamn / 2) Efternamn / 3) Ortnamn
+varf-0008 [Knopar] Vilken knop kallas ibland kungen bland knopar och ger en ögla som inte löper? | 0) Skotstek / 1) Pålstek / 2) Dubbelt halvslag / 3) Råbandsknop
+varf-0009 [Knopar] Vad får man om man slår råbandsknopens två överhandsknopar åt samma håll? | 0) En käringknut / 1) En pålstek / 2) En timmerstek / 3) En fiskarknop
+varf-0010 [Hos myndigheten] Vad kan man få hjälp med hos en notarius publicus? | 0) Söka bygglov / 1) Få nytt pass / 2) Bestyrka namnunderskrifter / 3) Skriva deklarationen
+varf-0011 [Lag och rätt] Vad måste en jurist i Sverige vara medlem i för att få kalla sig advokat? | 0) Advokatsamfundet / 1) Justitiekanslern / 2) Juristförbundet / 3) Domstolsverket
+varf-0012 [Yrken] Vilket yrke har en dansk jordemoder? | 0) Sjuksköterska / 1) Trädgårdsmästare / 2) Jordbrukare / 3) Barnmorska
+varf-0013 [Yrken] Var arbetar en aktuarie oftast? | 0) På en ambassad / 1) På ett auktionshus / 2) På ett arkiv / 3) På ett försäkringsbolag
+varf-0014 [I verktygslådan] Vad heter skruvspåret i korsform, efter en amerikan? | 0) Torx / 1) Stanley / 2) Allen / 3) Phillips
+varf-0015 [I verktygslådan] Vad kallas den del av hammarhuvudet som man slår med? | 0) Ban / 1) Egg / 2) Klinga / 3) Sula
+varf-0016 [I verktygslådan] Vad används klon i ena änden av en kofot till? | 0) Dra ut spikar / 1) Dra åt muttrar / 2) Mäta vinklar / 3) Skära plåt
+varf-0017 [I garaget] Vilket verktyg lyfter bilen när man ska byta däck? | 0) Kofot / 1) Domkraft / 2) Travers / 3) Spett
+varf-0018 [I verktygslådan] Vad fanns inte på de allra äldsta yxorna, handyxorna? | 0) Spets / 1) Skaft / 2) Sten / 3) Egg
+varf-0019 [På restaurangen] Vad är en sommelier expert på? | 0) Choklad / 1) Kaffe / 2) Vin / 3) Ost
+varf-0020 [Herrgårdsliv] Vad hade butlern enligt ordets franska ursprung hand om? | 0) Hästarna / 1) Vinet / 2) Nycklarna / 3) Silvret
+varf-0021 [Diplomati] Vilka två bokstäver kan visa att en bil tillhör en diplomat? | 0) EX / 1) CD / 2) DP / 3) CC
+varf-0022 [Diplomati] Hur tituleras en ambassadör traditionellt? | 0) Högvördighet / 1) Höghet / 2) Excellens / 3) Eminens
+varf-0023 [Arbetsliv] I vilket land skedde den äldsta kända strejken, för omkring 3 000 år sedan? | 0) Egypten / 1) Kina / 2) Persien / 3) Grekland
+varf-0024 [Snabbskrift] Vad är stenografi? | 0) Snabbskrift / 1) Hemlig skrift / 2) Vacker handstil / 3) Tryck från sten
+varf-0025 [Snabbskrift] Vems slav, Tiro, skapade ett berömt system för snabbskrift i antikens Rom? | 0) Ciceros / 1) Caesars / 2) Senecas / 3) Neros
+varf-0026 [På konferensen] Vad kallas det när en tolk översätter samtidigt som talaren pratar? | 0) Dubbning / 1) Konsekutivtolkning / 2) Simultantolkning / 3) Avistatolkning
+varf-0027 [Går det första] Vilket land har de blomsterauktioner där en budgivning kan vara över på fyra sekunder? | 0) Danmark / 1) Nederländerna / 2) Belgien / 3) Italien
+varf-0028 [I april] Vad säljer svenska skolbarn i april för att hjälpa barn som behöver extra stöd? | 0) Jultidningar / 1) Majblommor / 2) Lotter / 3) Påskris
+varf-0029 [I april] Vilken sjukdom gick pengarna från de första majblommorna 1907 till att bekämpa? | 0) Polio / 1) Difteri / 2) Tuberkulos / 3) Kolera
+varf-0030 [Föreningsliv] Vilken sjukdom har organisationen Rotary som mål att utrota? | 0) Malaria / 1) Polio / 2) Kolera / 3) Mässling
+varf-0031 [Föreningsliv] Vad föreställer Rotarys märke? | 0) En jordglob / 1) Ett segelfartyg / 2) Ett kugghjul / 3) Två händer
+varf-0032 [Föreningsliv] Vilket djur är symbol för välgörenhetsorganisationen Lions? | 0) Örn / 1) Elefant / 2) Lejon / 3) Häst
+varf-0033 [Föreningsliv] Vad heter Frälsningsarméns tidning i Sverige? | 0) Trumpeten / 1) Härolden / 2) Vakttornet / 3) Stridsropet
+varf-0034 [Hjälporganisationer] Vilket yrke hade abbé Pierre, som grundade hjälprörelsen Emmaus i Frankrike 1949? | 0) Präst / 1) Läkare / 2) Lärare / 3) Advokat
+varf-0035 [Hjälporganisationer] I vilket land öppnade den första SOS-barnbyn 1949? | 0) Tyskland / 1) Österrike / 2) Polen / 3) Schweiz
+varf-0036 [I november] Vad uppmanas män att odla under kampanjen Movember? | 0) Polisonger / 1) Mustasch / 2) Skägg / 3) Hår
+varf-0037 [Skogsmulles vänner] Var bor Laxe, Skogsmulles vän? | 0) På fjället / 1) I rymden / 2) I en håla / 3) I vattnet
+varf-0038 [I kyrkbänken] Vad är en kollektomat i en svensk kyrka? | 0) En psalmboksvagn / 1) En automat för kortgåvor / 2) En ljusbärare / 3) En digital orgel
+varf-0039 [På styrelsemötet] Hur fattar en styrelse beslut per capsulam? | 0) Med hemlig röstning / 1) Utan att träffas / 2) Under en rast / 3) Genom lottning
+varf-0040 [På styrelsemötet] Vad anger ett kvorum, till exempel i en förening? | 0) Högsta medlemsavgift / 1) Ordförandens röstvikt / 2) Längsta talartid / 3) Minsta antal närvarande
+varf-0041 [På styrelsemötet] Vad kallas listan över vad som ska tas upp på ett möte? | 0) Stadgar / 1) Kallelse / 2) Dagordning / 3) Protokoll
+varf-0042 [På styrelsemötet] Vad gör man om man ajournerar ett möte? | 0) Tar ett uppehåll / 1) Byter ordförande / 2) Röstar om platsen / 3) Avslutar det för gott
+varf-0043 [På årsmötet] Hur röstar man vid acklamation? | 0) Man ropar ja / 1) Man ställer sig upp / 2) Man skriver lappar / 3) Man räcker upp handen
+varf-0044 [På årsmötet] Vad är valberedningens uppgift i en förening? | 0) Föreslå ny styrelse / 1) Skriva protokoll / 2) Räkna medlemsavgifter / 3) Granska bokföringen
+varf-0045 [På årsmötet] Vad slår ordföranden i bordet när ett beslut är fattat? | 0) En spira / 1) En klubba / 2) En klocka / 3) En stav
+varf-0046 [På årsmötet] Vem lägger normalt fram en proposition på en förenings årsmöte? | 0) Styrelsen / 1) Revisorn / 2) En enskild medlem / 3) Valberedningen
+varf-0047 [Kontorsliv] Vilket ord för mötesanteckningar kommer av grekiskans ord för först och lim? | 0) Protokoll / 1) Agenda / 2) Stenogram / 3) Diarium
+varf-0048 [Omröstning] Hur stor del av rösterna brukar menas med kvalificerad majoritet? | 0) Mer än hälften, till exempel 2/3 / 1) Alla röster / 2) Flest röster av alla förslag / 3) Exakt hälften plus en
+varf-0049 [Kommunen] Vad kan en invånare lämna in till många kommuner för att få en idé prövad? | 0) Ett medborgarförslag / 1) En stämningsansökan / 2) En proposition / 3) En interpellation
+varf-0050 [Upphittat] Vart ska man enligt svensk lag lämna hittegods man tar hand om? | 0) Till posten / 1) Till polisen / 2) Till kommunen / 3) Till länsstyrelsen
+varf-0051 [På kontoret] I vilket land står ett sju meter högt gem, till en påstådd uppfinnares ära? | 0) USA / 1) Norge / 2) Schweiz / 3) Danmark
+varf-0052 [Uppfinningar] Hur mycket pengar fick uppfinnaren för patentet på säkerhetsnålen? | 0) 10 000 dollar / 1) 15 dollar / 2) 400 dollar / 3) En miljon dollar
+varf-0053 [I skolan förr] Vad var hålet i gamla skolbänkar till för? | 0) Bläckhornet / 1) Lampan / 2) Linjalen / 3) Mjölkflaskan
+varf-0054 [I skolan förr] Vad är en pulpet på finlandssvenska? | 0) En lärare / 1) En skolbänk / 2) En griffeltavla / 3) En skolväska
+varf-0055 [Skolliv] Vad betydde det svenska ordet läxa ursprungligen, före 1520? | 0) En skrivtavla / 1) Ett bibelstycke att läsa / 2) En fråga / 3) Ett straff
+varf-0056 [På universitetet] Vad får en nybliven doktor sätta på huvudet vid promotionen? | 0) En doktorshatt / 1) En baskermössa / 2) En peruk / 3) En studentmössa
+varf-0057 [På universitetet] Vad skiljer de finländska doktorshattarna från de svenska? | 0) De saknar brätte / 1) De är gjorda av halm / 2) De har olika färger / 3) De är spetsiga
+varf-0058 [På universitetet] Vad kallas mottagningen av nya studenter, med lekar och upptåg? | 0) Audiens / 1) Promotion / 2) Nollning / 3) Disputation
+varf-0059 [I skolan] Vad betyder latinets rector, som gett oss titeln rektor? | 0) Domare / 1) Lärd man / 2) Styresman / 3) Förälder
+varf-0060 [I skolan] I vilken månad börjar läsåret i Australien? | 0) Augusti / 1) Januari / 2) April / 3) Oktober
+varf-0061 [I pennfodralet] Vad gjorde man traditionellt med en gåspenna för att spetsen skulle bli hård? | 0) Doppade den i vax / 1) Stack den i het sand / 2) Frös ner den / 3) Kokade den i olja
+varf-0062 [På parkeringen] I vilken stad infördes 1957 föregångaren till dagens parkeringsskiva? | 0) Rom / 1) London / 2) Paris / 3) Berlin
+varf-0063 [På parkeringen] Vad visar en parkeringsskiva? | 0) När bilen måste köra / 1) Vem som äger bilen / 2) Hur mycket man betalat / 3) När bilen kom
+varf-0064 [Ute och går] Vad ska en ledarhund göra när den kommer till en trottoarkant? | 0) Stanna / 1) Skälla / 2) Hoppa över / 3) Sätta sig
+varf-0065 [Hjälpmedel] Vem har nytta av en slinga som dragits längs väggarna i en biograf eller kyrka? | 0) Den som ser dåligt / 1) Den som har hörapparat / 2) Den som är allergisk / 3) Den som sitter i rullstol
+varf-0066 [I trafiken] Vem har företräde på ett gångfartsområde? | 0) Den som kom först / 1) De gående / 2) Bilarna / 3) Bussarna
+varf-0067 [I trafiken] Vad saknas på det svenska varningsmärket för annan fara, jämfört med i de flesta länder? | 0) Utropstecknets prick / 1) Det tredje hörnet / 2) Den gula färgen / 3) Den röda ramen
+varf-0068 [Lag och rätt] Vad beror en dagsbots storlek på i Sverige? | 0) Den dömdes inkomst / 1) Den dömdes ålder / 2) Brottsplatsen / 3) Veckodagen
+varf-0069 [I rättssalen] Vad kallas brottet att ljuga i domstol trots att man har svurit att tala sanning? | 0) Jäv / 1) Hädelse / 2) Förtal / 3) Mened
+varf-0070 [I rättssalen] Vad betydde det grekiska ord som ligger bakom amnesti? | 0) Frihet / 1) Glömska / 2) Fred / 3) Förlåtelse
+varf-0071 [Husköp] Vad söker man hos Lantmäteriet när man har köpt ett hus? | 0) Bygglov / 1) Lagfart / 2) Bouppteckning / 3) Taxering
+varf-0072 [På jobbet] Vad kännetecknar lön som betalas in natura? | 0) Den betalas i förskott / 1) Den betalas per timme / 2) Den betalas i varor eller tjänster / 3) Den betalas kontant
+varf-0073 [På jobbet] Hur bestäms lägstalöner i Sverige, som saknar en lag om minimilön? | 0) Av kommunerna / 1) Genom kollektivavtal / 2) Av riksdagen / 3) Genom lottning
+varf-0074 [På jobbet] Vad kallas ersättningen när en säljare får betalt efter hur mycket som säljs? | 0) Traktamente / 1) Dricks / 2) Pension / 3) Provision
+varf-0075 [I skolan] Vad gör svenska högstadieelever på sin prao? | 0) Skriver nationella prov / 1) Är på en arbetsplats / 2) Lär sig första hjälpen / 3) Åker på lägerskola
+varf-0076 [I skolan] Vad innebär det att få kvarsittning? | 0) Att sitta längst fram / 1) Att stanna kvar i skolan / 2) Att gå om en årskurs / 3) Att få extra läxor
+varf-0077 [Hobbyer] Vad samlar en numismatiker på? | 0) Vinetiketter / 1) Mynt och sedlar / 2) Fjärilar / 3) Vykort
+varf-0078 [Hobbyer] Vad har man i ett herbarium? | 0) Gamla kartor / 1) Pressade växter / 2) Levande ormar / 3) Uppstoppade fåglar
+varf-0079 [Hobbyer] I vilket land utvecklades konsten att flyga drake? | 0) Peru / 1) Kina / 2) Egypten / 3) Italien
+varf-0080 [Hobbyer] Vad är skillnaden mellan en leksaksdrake och en sportdrake? | 0) Antalet linor / 1) Åldersgränsen / 2) Antalet svansar / 3) Färgen
+varf-0081 [Handarbete] Vad är det för skillnad på redskapen när man virkar och när man stickar? | 0) Stickorna måste värmas / 1) Virknålen är ihålig / 2) Stickorna är av glas / 3) Virknålen har en krok
+varf-0082 [Handarbete] Vad måste alla överstygn göra i ett snyggt korsstygnsbroderi? | 0) Vara längre än de undre / 1) Sys med dubbel tråd / 2) Luta åt samma håll / 3) Ha en ljusare färg
+varf-0083 [Handarbete] Vilken svensk stad är särskilt känd för sina knypplade spetsar? | 0) Visby / 1) Sigtuna / 2) Falun / 3) Vadstena
+varf-0084 [I bikupan] Vad använder biodlaren för att lugna bina vid arbete med kupan? | 0) Sockerlag / 1) Musik / 2) Parfym / 3) Rök
+varf-0085 [I fickan] Vad användes en pennkniv till förr? | 0) Öppna brev / 1) Skala frukt / 2) Skära till gåspennor / 3) Klippa tråd
+varf-0086 [Friluftsliv] Vad ska yttertältet på ett tält skydda mot? | 0) Regn och vind / 1) Rök / 2) Insekter / 3) Markkyla
+varf-0087 [Samlarnas värld] Vad letade autografsamlare förr efter i kändisars namnteckningar? | 0) Hemliga budskap / 1) Stavfel / 2) Tecken på personligheten / 3) Lyckotal
+varf-0088 [På visit] Vad kunde bokstäverna p.p.c. på ett visitkort betyda? | 0) Att man tar avsked / 1) Att man vill låna pengar / 2) Att man är nygift / 3) Att man beklagar sorgen
+varf-0089 [På familjesidan] Var har dödsannonser traditionellt sin plats? | 0) På första sidan / 1) På anslagstavlan i kyrkan / 2) På tidningens familjesida / 3) I postlådan
+varf-0090 [På vandring] I vilket slags byggnad öppnade världens första vandrarhem 1909? | 0) En borg / 1) Ett fängelse / 2) En järnvägsstation / 3) En kvarn
+varf-0091 [Till kaffet] Vad är en TV-kanna? | 0) En kaffekopp med lock / 1) En vattenkanna för krukväxter / 2) En antenn / 3) En termos med handtag och pip
+varf-0092 [På jobbet] Vad kallas en strejkbrytare nedsättande, efter en färg? | 0) Blåing / 1) Gröning / 2) Guling / 3) Röding
+varf-0093 [Folkbildning] Vilka ville dansken Grundtvig främst ge bildning med sin folkhögskola? | 0) Bönder / 1) Officerare / 2) Präster / 3) Köpmän
+varf-0094 [Folkbildning] Vad kallas det när en liten grupp frivilligt möts för att lära sig något ihop? | 0) Disputation / 1) Kvarsittning / 2) Studiecirkel / 3) Seminarium
+varf-0095 [På brittiska vägar] Vad är en "sleeping policeman" i brittisk slang? | 0) En vägbom / 1) En fartkamera / 2) En parkeringsvakt / 3) Ett fartgupp
+varf-0096 [Mitt i gatan] Vad betyder latinets refugium, som gett oss den vanliga trafikrefugen? | 0) Tillflyktsort / 1) Väntrum / 2) Hinder / 3) Mittpunkt
+varf-0097 [På övningsbana] Vad har en övningsbil extra så att läraren också kan bromsa? | 0) En andra ratt / 1) Ett handtag i taket / 2) En egen uppsättning pedaler / 3) En nödstopp-knapp
+varf-0098 [På cykeln] Upp till vilken ålder kräver svensk lag att man har cykelhjälm? | 0) 18 år / 1) 15 år / 2) 12 år / 3) 10 år
+varf-0099 [På cykeln] Vilket land blev 1990 först i världen med lag på cykelhjälm? | 0) Kanada / 1) Japan / 2) Nederländerna / 3) Australien
+varf-0100 [Betala och kör] Vilken storstad införde 1975 som första stad avgifter mot trängsel i trafiken? | 0) London / 1) Singapore / 2) New York / 3) Tokyo
+varf-0101 [Antikens vägar] Vad kunde en resenär läsa på romarnas milstenar? | 0) Kejsarens lagar / 1) Dagens datum / 2) Avståndet till Rom / 3) Vägtullens pris
+varf-0102 [På valdagen] Vilken färg har valsedlarna i svenska riksdagsval? | 0) Gröna / 1) Blå / 2) Gula / 3) Rosa
+varf-0103 [På valdagen] När måste man ha med sig röstkortet i Sverige? | 0) När man röstar i sin vallokal / 1) När man röstar första gången / 2) När man förtidsröstar / 3) Aldrig
+varf-0104 [Sköldar] Vad har kommunvapen för gamla städer ofta ovanpå skölden? | 0) En örn / 1) En lagerkrans / 2) En murkrona / 3) En hjälm
+varf-0105 [I klassrummet förr] Vad fäste läraren på en flanellograf? | 0) Glasplåtar / 1) Magneter / 2) Figurer med filt på baksidan / 3) Levande blommor
+varf-0106 [Handstil] Vad skiljer skrivstil från textning? | 0) Bokstäverna sitter ihop / 1) Bokstäverna lutar bakåt / 2) Man utelämnar vokaler / 3) Man skriver med vänster hand
+varf-0107 [I gymnastiksalen] Vilken svensk uppfann ribbstolen? | 0) Pehr Henrik Ling / 1) Gustaf Dalén / 2) Viktor Balck / 3) Carl von Linné
+varf-0108 [På hotellet] Vad kan ett hotells concierge hjälpa gästerna med? | 0) Köra taxi / 1) Byta lakan / 2) Laga maten / 3) Boka bord och biljetter
+varf-0109 [Gamla yrken] Varför bodde kolare i en koja ute i skogen bredvid milan? | 0) De saknade eget hem / 1) Träkolet var stöldbegärligt / 2) Kojan värmde milan / 3) Milan måste vaktas dygnet runt
+varf-0110 [Gamla yrken] Vad måste timmerflottare göra med en bröt, det farligaste i deras jobb? | 0) Måla den / 1) Riva den / 2) Elda upp den / 3) Bygga den högre
+varf-0111 [Gamla yrken] Vad skulle brandvakterna i gamla Stockholm ropa varje timme? | 0) Vem som regerade / 1) Vad klockan var / 2) Brandkårens adress / 3) Vilket väder det var
+varf-0112 [På brandstationen] Varför finns det en stång i brandstationer med flera våningar? | 0) För att torka slangar / 1) För att träna klättring / 2) För att snabbt ta sig ner / 3) För att hissa larmflaggan
+varf-0113 [Brandsäkerhet] Hur släcker en brandfilt en liten brand? | 0) Den sprider skum / 1) Den kyler med vatten / 2) Den blåser ut lågorna / 3) Den kväver elden
+varf-0114 [Någon att prata med] Vad står Bris för, organisationen som barn kan ringa till? | 0) Barnens riksorganisation i Stockholm / 1) Barnens röst i Sverige / 2) Barn i riskzonen / 3) Barnens rätt i samhället
+varf-0115 [Skratt för en god sak] Vad säljs i Storbritannien på välgörenhetsdagen Red Nose Day? | 0) Röda rosor / 1) Paraplyer / 2) Röda clownnäsor / 3) Pepparkakor
+varf-0116 [I tvättstugan] Vilken form har symbolen för blekning på en tvättlapp? | 0) En fyrkant / 1) En cirkel / 2) En triangel / 3) En stjärna
+varf-0117 [Uniformer] I vilket av dessa länder har värnplikten gällt både kvinnor och män i många år? | 0) Israel / 1) Iran / 2) Österrike / 3) Finland
+varf-0118 [Matbutik med omtanke] Vad säljer Stadsmissionens butiker Matmissionen? | 0) Hundmat / 1) Militärens matlådor / 2) Mat som annars hade slängts / 3) Mat från hela världen
+varf-0119 [På fyren] Varför finns det nästan inga fyrvaktare kvar? | 0) Båtarna åker inte på natten / 1) Fyrarna är automatiska / 2) Fyrarna har rivits / 3) Jobbet blev förbjudet
+varf-0120 [I garderoben] Vad är en blazer? | 0) En väst med fickor / 1) En kavaj utan matchande byxor / 2) En kort päls / 3) En skjorta utan krage
+varf-0121 [I garderoben] Vilken detalj på kläder har fått namn efter en brittisk general som ville dölja en skada? | 0) Raglanärmen / 1) Sjalkragen / 2) Slaget på byxan / 3) Bröstfickan
+varf-0122 [I regnet] Vad stack ut med londonbon Jonas Hanway på 1750-talet? | 0) Han gick barfota / 1) Han cyklade till jobbet / 2) Han var man och bar paraply / 3) Han bar solglasögon
+varf-0123 [Hemliga signaler] Vad betydde det i solfjäderns språk att gäspa bakom sin solfjäder? | 0) Gå, du tråkar ut mig / 1) Jag är kär i dig / 2) Vi ses i kväll / 3) Min mor ser oss
+varf-0124 [Hemliga signaler] Från vilket land ska den veckade solfjädern ursprungligen ha kommit? | 0) Italien / 1) Indien / 2) Japan / 3) Spanien
+varf-0125 [I affären] Vad är det för skillnad på reklamation och öppet köp? | 0) Reklamation kräver inget kvitto / 1) Reklamation gäller bara mat / 2) Vid reklamation är varan felaktig / 3) Reklamation görs före köpet
+varf-0126 [Hundägare] Vad behövde svenska hundägare betala för sina hundar varje år fram till 1996? | 0) Rastningsavgift / 1) Hundskatt / 2) Valplicens / 3) Koppelavgift
+varf-0127 [Spara pengar] Vad gjorde man traditionellt för att få ut pengarna ur en spargris av keramik? | 0) Skruvade av huvudet / 1) Lade den i vatten / 2) Lämnade in den på banken / 3) Slog sönder den
+varf-0128 [Spara pengar] I vilken forntida stad har man hittat den äldsta kända sparbössan? | 0) Aten / 1) Karthago / 2) Babylon / 3) Jerusalem
+varf-0129 [På lekplatsen] Vad krävs för att en gungbräda ska fungera bra? | 0) Att båda väger ungefär lika / 1) Att någon puttar på / 2) Att det blåser / 3) Att marken lutar
+varf-0130 [I trädgården] Vad gör man med en sekatör? | 0) Vattnar blommor / 1) Krattar löv / 2) Luckrar jord / 3) Klipper kvistar
+varf-0131 [I verktygslådan] Vad gör man när man löder? | 0) Slipar glas / 1) Borrar i betong / 2) Böjer trä med ånga / 3) Fogar ihop metall med smält metall
+varf-0132 [I hyreshuset förr] Vad var portvaktens tyngsta uppgift i gamla hyreshus utan fjärrvärme? | 0) Elda i värmepannan / 1) Bära upp posten / 2) Tvätta fönstren / 3) Vakta cyklarna
+varf-0133 [I hyreshuset] Vilket år fick Sverige sin första moderna gemensamma tvättstuga, i Röda bergen i Stockholm? | 0) 1925 / 1) 1970 / 2) 1885 / 3) 1955
+varf-0134 [Tillsammans] Vad ska grannsamverkan förebygga? | 0) Bränder / 1) Skräp / 2) Brott / 3) Ensamhet
+varf-0135 [I plånboken] Vad är sant om de flesta presentkort? | 0) De gäller för evigt / 1) Man får sällan växel i kontanter / 2) De får bara användas av köparen / 3) De gäller i alla butiker
+varf-0136 [På landet] Vad var en sockenstämma? | 0) En skördefest / 1) En sorts domstol / 2) En kyrkokör / 3) Ett beslutsmöte för sockenborna
+varf-0137 [I regnet] Vad tyckte många engelsmän förr om män som bar paraply? | 0) De var olyckskorpar / 1) De var präster / 2) De var rika / 3) De var omanliga
+varf-0138 [På skoldagen] Vad gör elever under Operation Dagsverke? | 0) Jobbar en dag och skänker lönen / 1) Vandrar för freden / 2) Städar skolan / 3) Byter plats med lärarna
+varf-0139 [På universitetet] Vad ropar publiken på ett studentspex när den vill höra en replik igen, gärna med ny poäng? | 0) Mer ljud / 1) Omstart / 2) Dakapo / 3) Bravo
+varf-0140 [På universitetet] Vad är en studentnation i Lund och Uppsala uppkallad efter? | 0) En professor / 1) En gata / 2) En hembygd / 3) En kung
+varf-0141 [På bröllopet] Vem har till uppgift att presentera talarna på en stor fest? | 0) Bordskavaljeren / 1) Toastmastern / 2) Marskalken / 3) Brudtärnan
+varf-0142 [Hedersbetygelser] Vad behöver en hedersdoktor inte ha gjort? | 0) Tagit doktorsexamen / 1) Fått ett ja från universitetet / 2) Gjort något viktigt / 3) Fått ett diplom
+varf-0143 [Medborgare] Vad avgör medborgarskapet enligt principen som på latin heter jus soli? | 0) Var man är född / 1) Hur gammal man är / 2) Vilka föräldrarna är / 3) Vilket språk man talar
+varf-0144 [Efternamn] Vad betydde ändelsen -ez i spanska namn som González från början? | 0) Den gamle / 1) Från staden / 2) Smed / 3) Son till
+varf-0145 [Sjöräddning] Vilka utgör större delen av besättningarna på Sjöräddningssällskapets båtar? | 0) Värnpliktiga / 1) Poliser / 2) Frivilliga / 3) Fiskeinspektörer
+varf-0146 [Vid gränsen] Till vilken myndighet hörde Kustbevakningen i Sverige fram till 1988? | 0) Tullverket / 1) Fiskeriverket / 2) Marinen / 3) Polisen
+varf-0147 [I siffror] Vad gör SCB? | 0) Prövar patent / 1) Bygger motorvägar / 2) Delar ut studiemedel / 3) Tar fram statistik
+varf-0148 [Hjälporganisationer] Efter vilken engelsk stad är hjälporganisationen Oxfam uppkallad? | 0) Uxbridge / 1) Cambridge / 2) Exeter / 3) Oxford
+varf-0149 [I skogen] Vad visar märket FSC på papper och trävaror? | 0) Att varan är brandsäker / 1) Att träet är minst 100 år / 2) Att träet är svenskt / 3) Att skogen sköts ansvarsfullt
+varf-0150 [Skydd] Vilket nytt hot under 1900-talets början gjorde att man började bygga skyddsrum? | 0) Kärnvapen / 1) Flygbombning / 2) Jordbävningar / 3) Pansarvagnar
+varf-0151 [Hittebarn] Vilken filosof från upplysningstidens Frankrike var själv ett hittebarn? | 0) Montesquieu / 1) Jean le Rond d'Alembert / 2) Voltaire / 3) Denis Diderot
+varf-0152 [Vid gränsen] Vem avgör till slut om en resenär med giltigt visum släpps in i landet? | 0) Ambassaden / 1) Flygbolaget / 2) Gränskontrollen / 3) Reseledaren
+varf-0153 [Kärlek och lag] Vilket år kunde alla i Sverige börja välja en borgerlig vigsel i stället för en kyrklig? | 0) 1908 / 1) 1975 / 2) 1951 / 3) 1809
+varf-0154 [Namn och alias] Vad är motsatsen till ett smeknamn? | 0) Tilltalsnamn / 1) Mellannamn / 2) Artistnamn / 3) Öknamn
+varf-0155 [Gester] Vad betyder tummen upp oftast i västvärlden? | 0) Att man är hungrig / 1) Att man vill tala / 2) Att man ska gå / 3) Att man gillar något
+varf-0156 [Gester] Inom vilken sport sägs den första kända high fiven ha utdelats 1977? | 0) Basket / 1) Tennis / 2) Baseboll / 3) Volleyboll
+varf-0157 [På teatern] Vad gör publiken vid stående ovationer? | 0) Reser sig och applåderar / 1) Går ut i protest / 2) Sjunger med / 3) Kastar blommor
+varf-0158 [I kön] Vad betydde det latinska ord som gett oss ordet kö? | 0) Svans / 1) Kedja / 2) Trappa / 3) Orm
+varf-0159 [På papper] Vad använde man förr ett bomärke till? | 0) Spå väder / 1) Skriva under / 2) Märka färg på hus / 3) Räkna skördar
+varf-0160 [På papper] Vad skulle ett sigill på ett brev från början visa? | 0) Att det var äkta / 1) Att det var hemligt / 2) Att det var betalt / 3) Att det var brådskande
+varf-0161 [Hemliga sällskap] Vilka byggnader reste medeltidens fria murare, som gett frimurarna deras namn? | 0) Fyrtorn / 1) Katedraler / 2) Broar / 3) Värdshus
+varf-0162 [Efter mig] Vad är laglotten i svensk arvsrätt? | 0) Skatten på arv / 1) Arvet till staten / 2) Den del barn alltid har rätt till / 3) Prästens andel
+varf-0163 [Barn och lag] Vilka är vanligen ett omyndigt barns förmyndare? | 0) Socialnämnden / 1) Föräldrarna / 2) Far- och morföräldrarna / 3) Lärarna
+varf-0164 [I tidningen] Vad är en tidningsanka? | 0) En stor rubrik / 1) En falsk nyhet / 2) En serieteckning / 3) En liten annons
+varf-0165 [I tidningen] Vem skriver insändarna i en tidning? | 0) Annonsörerna / 1) Läsarna / 2) Journalisterna / 3) Tryckarna
+varf-0166 [I tidningen] Varför heter det kvällstidning, trots att den säljs redan på morgonen? | 0) Den kom ut på kvällen förr / 1) Den skrivs på kvällen / 2) Den grundades en kväll / 3) Den är tänkt att läsas i sängen
+varf-0167 [I tidningen] I vilken stad kom det som brukar kallas världens första tidning ut 1605? | 0) Leipzig / 1) London / 2) Venedig / 3) Strassburg
+varf-0168 [Skräp i Paris] Vad heter soptunna på franska, efter en man som krävde att Parisborna skulle använda sådana? | 0) Concierge / 1) Poubelle / 2) Guillotine / 3) Silhouette
+varf-0169 [I trappuppgången] I vilken stad fick Sven Wallander idén till det svenska sopnedkastet på 1920-talet? | 0) London / 1) Berlin / 2) New York / 3) Paris
+varf-0170 [Yrken] Vem ringer man om man har låst sig ute? | 0) Vaktmästaren / 1) Låssmeden / 2) Portieren / 3) Glasmästaren
+varf-0171 [På kasinot] Vad gör en croupier? | 0) Parkerar bilar / 1) Serverar drycker / 2) Sjunger på scenen / 3) Leder spelet
+varf-0172 [Modevärlden] Vad visade modehusen upp kläder på innan Charles Frederick Worth började betala levande modeller? | 0) Hovdamer / 1) Dockor / 2) Skådespelare / 3) Statyer av marmor
+varf-0173 [Barberarens historia] Vad kunde en barberare förr hjälpa soldater med i fält, förutom rakning? | 0) Sko hästar / 1) Amputera ben / 2) Laga rustningar / 3) Skriva brev hem
+varf-0174 [I riksdagen] Vem leder debatterna i en riksdag eller ett parlament? | 0) Statsministern / 1) Ombudsmannen / 2) Landshövdingen / 3) Talmannen
+varf-0175 [Arv i maktens hus] Vem tar över i USA om både presidenten och vicepresidenten försvinner? | 0) Utrikesministern / 1) Högsta domaren / 2) Talmannen i representanthuset / 3) Försvarsministern
+varf-0176 [I kyrkan] Vad betyder det grekiska ord som gett diakonen dess titel? | 0) Fader / 1) Tjänare / 2) Lärare / 3) Vandrare
+varf-0177 [I kyrkan] Vad fick klockaren på landet ofta lära barnen på 1600-talet? | 0) Simma / 1) Fäkta / 2) Franska / 3) Läsa och skriva
+varf-0178 [Översättarens skydd] Vilken bibelöversättare är översättarnas skyddshelgon? | 0) Augustinus / 1) Hieronymus / 2) Benedictus / 3) Franciskus
+varf-0179 [I sykorgen] Vad kallas hålet i en synål som man trär tråden genom? | 0) Öra / 1) Öga / 2) Port / 3) Mun
+varf-0180 [I sykorgen] Vad betydde ordet sax ursprungligen, innan det blev ett klippverktyg? | 0) En fårskinnspäls / 1) En sköld / 2) En tång / 3) Ett kort svärd
+varf-0181 [I dörren] Vad använde besökare innan det fanns ringklockor vid dörren? | 0) Trumma / 1) Portklapp / 2) Spegel / 3) Telefon
+varf-0182 [På detektivbyrån] Vilka anlitar ofta privatdetektiver, förutom privatpersoner? | 0) Banker och postkontor / 1) Försäkringsbolag och advokater / 2) Skolor och förskolor / 3) Museer och bibliotek
+varf-0183 [På nummerplåten] Vilka tre vanliga bokstäver finns inte på svenska standardskyltar för bilar? | 0) B, D och P / 1) A, E och O / 2) X, Y och Z / 3) I, Q och V
+varf-0184 [På nummerplåten] Vems Rolls Royce fick 1983 den tillfälliga svenska skylten HMQ 001? | 0) Drottning Elizabeths / 1) Drottning Margrethes / 2) Paul McCartneys / 3) Kung Husseins
+varf-0185 [På nummerplåten] Vilken färg har diplomatbilarnas registreringsskyltar i Sverige? | 0) Röd / 1) Gul / 2) Grön / 3) Blå
+varf-0186 [På nummerplåten] Vad visade den första bokstaven på svenska bilars skyltar före 1973? | 0) Tillverkningsåret / 1) Bilmärket / 2) Länet / 3) Ägarens initial
+varf-0187 [På stora vägar] Vad avslöjar ett udda nummer på en europaväg, som E45? | 0) Den är avgiftsbelagd / 1) Den är yngre än 20 år / 2) Den går i nord–sydlig riktning / 3) Den går genom en tunnel
+varf-0188 [På parkeringen] Vad kallas en parkeringsvakt skämtsamt på svenska? | 0) Lapplisa / 1) Bockfia / 2) Gatukajsa / 3) Vägmaja
+varf-0189 [Äntligen ledigt] Hur många månader syftar latinet bakom ordet semester på? | 0) Sex / 1) Tolv / 2) Tre / 3) En
+varf-0190 [På provet] Vilken är den högsta poängen man kan få på högskoleprovet? | 0) 2,0 / 1) 5,0 / 2) 10,0 / 3) 100
+varf-0191 [I parken] Vilka färger har ofta stadens papperskorgar i både London och Stockholm? | 0) Blått och silver / 1) Rött och svart / 2) Grönt och guld / 3) Gult och vitt
+varf-0192 [På jobbet] Vad ska ett skyddsombud bevaka på arbetsplatsen? | 0) Kassan / 1) Arbetsmiljön / 2) Passersystemet / 3) Semesterlistan
+varf-0193 [Hos barnen] Vad heter förskolan officiellt i Finland, ett ord som svenskar tycker låter gammalt? | 0) Daghem / 1) Barnkrubba / 2) Fritids / 3) Lekskola
+varf-0194 [Skaffa kunder] Varför har butiker kundklubbar? | 0) För att slippa kassörer / 1) För att trogna kunder ska handla mer / 2) För att låna pengar / 3) För att hitta personal
+varf-0195 [Hos polisen] Vad betyder det franska ord som gett polisens piket dess namn? | 0) Snabb / 1) Pik / 2) Trupp / 3) Hund
+varf-0196 [Hos polisen] Vilka hundar kan bli polishundar? | 0) Bara svarta hundar / 1) Bara schäfrar / 2) Hundar av alla raser / 3) Bara hanhundar
+varf-0197 [I städskåpet] Vad gjordes gamla svenska kvastar av? | 0) Granris / 1) Halm / 2) Hästtagel / 3) Björkris
+varf-0198 [På studentfesten] Vad visar färgen på en students festoverall i Sverige och Finland? | 0) Vad studenten läser / 1) Hur gammal studenten är / 2) Om studenten är singel / 3) Vilken stad det är
+varf-0199 [I samlaralbumet] I vilket land har de glansiga bokmärkena med änglar och blommor sitt ursprung? | 0) Polen / 1) Italien / 2) USA / 3) Tyskland
+varf-0200 [På sparken] I vilken stad hölls en tävling på 15 kilometer för sparkstöttingar redan 1889? | 0) Sundsvall / 1) Oslo / 2) Östersund / 3) Stockholm
+varf-0201 [Larma] Vad stod SOS för när den svenska larmtjänsten grundades 1956? | 0) Samhällets olycksfalls- och säkerhetstjänst / 1) Svensk organisation för sjukvård / 2) Statens olycks- och skaderåd / 3) Snabb och säker hjälp
+varf-0202 [Larma] I vilken stad startade Sveriges första SOS-central 1956? | 0) Göteborg / 1) Malmö / 2) Uppsala / 3) Stockholm
+varf-0203 [Vid spåret] Vilken form har vägmärket som står precis vid en järnvägskorsning? | 0) Cirkel / 1) Kryss / 2) Triangel / 3) Åttahörning
+varf-0204 [På stan] I vilken nederländsk stad invigdes 1953 en berömd tidig gågata, Lijnbaan? | 0) Amsterdam / 1) Rotterdam / 2) Haag / 3) Utrecht
+varf-0205 [Första hjälpen] Vilken symbol visar var det finns en hjärtstartare? | 0) Två lungor / 1) Ett hjärta med en blixt / 2) En ambulans / 3) En hand med ett kors
+varf-0206 [Lyktor] Vilken bro i London lystes upp av gaslyktor på nyårskvällen 1813? | 0) Westminsterbron / 1) London Bridge / 2) Tower Bridge / 3) Waterloobron
+varf-0207 [På flaskan] Vad gjorde man flasklock av innan kapsylen kom? | 0) Kork och metalltråd / 1) Läder och snöre / 2) Lera och halm / 3) Vax och papper
+varf-0208 [I simhallen] Vilket simmärke tog en tidning initiativ till 1934? | 0) Järnmärket / 1) Baddaren / 2) Hajen / 3) Simborgarmärket
+varf-0209 [Gatumat] Vad menas med en matbil, food truck? | 0) Ett kök på hjul / 1) En bil som levererar matkassar / 2) En kylbil för grönsaker / 3) En matsal på tåget
+varf-0210 [I skogen] Vad är normalt förbjudet när det råder eldningsförbud? | 0) Att vandra i skogen / 1) Att plocka bär / 2) Öppen eld utomhus / 3) Att köra bil
+varf-0211 [Tur i spel] Vad gör man för att få fram resultatet på en skraplott? | 0) Viker den två gånger / 1) Håller den mot ljus / 2) Doppar den i vatten / 3) Skrapar bort ett skikt
+varf-0212 [Så bor vi] Vad är typiskt för ett radhus? | 0) Det saknar trädgård / 1) Husen sitter ihop på rad / 2) Det ligger vid ett torg / 3) Det har minst tio våningar
+varf-0213 [Så bor vi] Vilken katastrof gjorde att radhus blev populära i England på 1600-talet? | 0) En jordbävning / 1) Branden i London / 2) Översvämningen i Kent / 3) Digerdöden
+varf-0214 [Hantverk] Vad är de få kvarvarande hattmakarnas främsta uppgift i Sverige? | 0) Sy studentmössor / 1) Göra doktorshattar / 2) Göra teaterhattar / 3) Laga cylinderhattar
+varf-0215 [Vid brasan] Varifrån kom de första kakelugnarna till Sverige under medeltiden? | 0) England / 1) Tyskland / 2) Ryssland / 3) Italien
+varf-0216 [I uniform] Hur bär man traditionellt ett sorgband? | 0) Som ett vitt pannband / 1) Runt halsen / 2) Runt hatten / 3) Som en svart armbindel
+varf-0217 [Yrken] Vad kallas den som kör en begravningsbil? | 0) Kusk / 1) Bisättare / 2) Klockare / 3) Marskalk
+varf-0218 [Till sjöss] Vilken plats har en styrman i rang på ett fartyg? | 0) Direkt under kaptenen / 1) Under matroserna / 2) Över kaptenen / 3) Lägst av alla
+varf-0219 [Till sjöss] Vilken av dessa sjömän har minst erfarenhet? | 0) Matros / 1) Lättmatros / 2) Båtsman / 3) Jungman
+varf-0220 [På universitetet] Vad gjorde en lector i det gamla Rom? | 0) Målade porträtt / 1) Dömde i tvister / 2) Bar fram vin / 3) Läste högt för sin herre
+varf-0221 [På jobbet] Vad innebär tystnadsplikt? | 0) Man får inte jobba ensam / 1) Man får inte ringa / 2) Man får inte berätta vidare / 3) Man måste skriva allt
+varf-0222 [Friluftsliv] Vad är sovsäckens fyllning oftast gjord av? | 0) Papper eller bomull / 1) Gummi eller plast / 2) Ull eller halm / 3) Dun eller konstfiber
+varf-0223 [I tvättstugan] Vad händer med en ylletröja som tvättas för varmt? | 0) Den tappar alla maskor / 1) Den krymper och tovas / 2) Den byter färg / 3) Den töjs ut
+varf-0224 [Handarbete] Vad betyder det franska ord som ligger bakom handarbetet frivoliteter? | 0) Lättsinnig / 1) Fin tråd / 2) Fri vilja / 3) Tålmodig
+varf-0225 [På jobbet] Hur jobbar man vid skiftarbete? | 0) Alla slutar samtidigt / 1) Lagen avlöser varandra / 2) Man byter yrke varje dag / 3) Man arbetar hemifrån
+varf-0226 [På kyrkogården] Vad är särskilt med gravarna i en minneslund? | 0) De är äldre än 1800-talet / 1) De är anonyma / 2) De ligger inne i kyrkan / 3) De är bara för kungligheter
+varf-0227 [I telefonboken] Hur tjock var världens första tryckta telefonkatalog från 1878? | 0) En sida / 1) Tio sidor / 2) 100 sidor / 3) 1 000 sidor
+varf-0228 [I växeln] Vad befarade man att halva mänskligheten skulle behöva jobba som, om telefonerna blev fler? | 0) Tolkar / 1) Telefonister / 2) Elektriker / 3) Brevbärare
+varf-0229 [I garderoben] Vad kunde soldater fästa i metallringarna på trenchcoatens skärp? | 0) Kikare / 1) Handgranater / 2) Medaljer / 3) Vattenflaskor
+varf-0230 [Skolliv] I vilket land är hemläxor i teorin förbjudna för de yngsta skolbarnen? | 0) Frankrike / 1) Ungern / 2) Japan / 3) USA
+varf-0231 [I skolan förr] Vad hände med elever som skolkade mycket i Stockholm på 1880-talet? | 0) De fick bo på skolkarhem / 1) De fick böta / 2) De skickades till sjöss / 3) De fick gå i nattskola
+varf-0232 [På fjället] Vad är speciellt med ett stormkök? | 0) Det behöver inget bränsle / 1) Det fungerar under vatten / 2) Det drivs med solljus / 3) Lågan klarar hård vind
+varf-0233 [På fjället] Vad står bokstäverna -ia för i namnet på friluftsköket Trangia? | 0) International AB / 1) I aluminium / 2) I alperna / 3) I Arjeplog
+varf-0234 [På bryggan] Vad kallas en livboj också? | 0) Frälsarkrans / 1) Simdyna / 2) Räddningsring / 3) Badanka
+varf-0235 [I köket] Vad användes ordet bakom mortel om på latin? | 0) En kanon / 1) En kvarnsten / 2) En spann för murbruk / 3) En kastrull
+varf-0236 [I mörkret] Vad är den stora fördelen med en pannlampa? | 0) Den behöver inget batteri / 1) Den värmer pannan / 2) Man har händerna fria / 3) Den lyser i alla färger
+varf-0237 [I trädgården] Vilka små djur hjälper till att göra jord av avfallet i komposten? | 0) Myggor / 1) Grodor / 2) Fjärilar / 3) Maskar
+varf-0238 [På utflykt] Vad är ett vindskydd i skogen? | 0) En hög mur / 1) Ett segel mellan träd / 2) Ett tält med golv / 3) En koja med en öppen sida
+varf-0239 [På utflykt] Vad är det viktigaste inslaget i scouternas lägerbål, förutom elden? | 0) Tal / 1) Allsång / 2) Matlagning / 3) Tävlingar
+varf-0240 [I jaktlaget] Vad krävs i Sverige för att få licens på ett jaktvapen? | 0) Jägarexamen / 1) Militärtjänst / 2) Hund / 3) Egen skog
+varf-0241 [Vid fiskesjön] Vad går pengarna från fiskekort ofta till? | 0) Fiskarnas löner / 1) Badhytter / 2) Att sätta ut ny fisk / 3) Nya båtar
+varf-0242 [I fickan] Vad behövde uppfinnas innan ficklampan kunde komma, förutom små glödlampor? | 0) Fotocellen / 1) Torrbatteriet / 2) Strömbrytaren / 3) Plasten
+varf-0243 [På klädstången] Vad kallas en galge på finlandssvenska? | 0) Krok / 1) Klämma / 2) Bygel / 3) Stång
+varf-0244 [På flyget] När måste flygpassagerare ha säkerhetsbältet på sig? | 0) Vid start, landning och turbulens / 1) Bara över hav / 2) Bara nattetid / 3) Bara vid nödlandning
+varf-0245 [På flaggdagen] Varför är moderna flaggstänger av trä ihåliga? | 0) För att luft ska hindra röta / 1) För att kunna vikas / 2) För att väga mindre i transporten / 3) För att linan ska rymmas
+varf-0246 [Skråtiden] Vad menades med en smedhalva förr? | 0) En smeds fru / 1) Halva lönen / 2) En halv hästsko / 3) En smedlärling
+varf-0247 [På morgonen] Hur stänger man vanligen en morgonrock? | 0) Med kardborre / 1) Med spännen / 2) Med ett skärp / 3) Med dragkedja
+varf-0248 [Barnens rätt] Vilket land skrev under FN:s barnkonvention 1995 men hade ännu 2018 inte ratificerat den? | 0) USA / 1) Brasilien / 2) Japan / 3) Frankrike
+varf-0249 [I barnvagnen] Åt vilket håll ligger ett spädbarn vänt i en liggvagn? | 0) Mot marken / 1) Mot den som kör vagnen / 2) Alltid mot solen / 3) Bort från den som kör
+varf-0250 [I garderoben] Var arbetade de män som den moderna huvtröjan först syddes för på 1930-talet? | 0) I fryslager / 1) I kolgruvor / 2) På bondgårdar / 3) På fiskebåtar

@@ -1,0 +1,36 @@
+{
+ "duplicates": [
+  {
+   "keep": "vard-0224",
+   "drop": "djuf-0005",
+   "note": "Both ask what animal Paul, the 2010 World Cup oracle, was (octopus)."
+  },
+  {
+   "keep": "spr-0121",
+   "drop": "kopf-0039",
+   "note": "Both test that Archimedes is the one who cried Eureka."
+  },
+  {
+   "keep": "natb-0070",
+   "drop": "sprf-0140",
+   "note": "Both test that sapphire is associated with blue (colour of the stone / of its name)."
+  },
+  {
+   "keep": "fdne-0122",
+   "drop": "flaf-0161",
+   "note": "Both ask which Dutch city/capital is known for its canals."
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "flaf-0143",
+   "because_of": "flaa-0057",
+   "note": "Text says Bogotá is Colombia's capital."
+  },
+  {
+   "reword": "geoe-0201",
+   "because_of": "geoa-0130",
+   "note": "Text says La Rambla is in Barcelona."
+  }
+ ]
+}

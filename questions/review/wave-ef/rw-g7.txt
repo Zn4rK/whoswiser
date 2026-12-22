@@ -1,0 +1,244 @@
+REWORD mytf-0194: Vad var Loke förklädd till när Tor klädde ut sig till Freja? | options: Brudtärna / Brudgum / Spelman / Präst | correct: Brudtärna
+   GIVES AWAY mytb-0032: Som vilken gudinna klär Tor ut sig för att få tillbaka sin hammare från jätten Trym? → Freja
+   note: Tor klädde ut sig till Freja
+REWORD mytf-0204: Varför kände sig kung Herodes hotad av ett nyfött barn i Betlehem? | options: Barnet sades ska bli kung / Barnet kunde redan tala / Barnet bar på en sjukdom / Barnet var hans egen son | correct: Barnet sades ska bli kung
+   GIVES AWAY mytb-0223: I vilken stad föddes Jesus enligt Nya testamentet? → Betlehem
+   note: Jesus född i Betlehem
+REWORD mytf-0231: Var på hästen Sleipner har Oden ristat runor? | options: På öronen / På hovarna / På tänderna / På sadeln | correct: På tänderna
+   GIVES AWAY kul-0028: Vad heter Odens åttafotade häst? → Sleipner
+   note: Odens häst heter Sleipner
+REWORD nat-0078: Till vilken grupp av fiskar hör hajar och rockor? | options: Broskfiskar / Benfiskar / Rundmunnar / Lungfiskar | correct: Broskfiskar
+   GIVES AWAY djue-0153: Vilka fiskar är rockorna nära släkt med? → Hajar
+   note: hajar och rockor nämns ihop
+REWORD nata-0112: Vilka mossor bildar torv när de nedre delarna dör utan att multna bort? | options: Björnmossor / Husmossor / Levermossor / Vitmossor | correct: Vitmossor
+   GIVES AWAY nate-0189: Vad består torv av? → Delvis förmultnade växter
+   note: torv av delar som inte multnat
+REWORD natb-0067: Rubin är en röd variant av vilket mineral? | options: Granat / Kvarts / Beryll / Korund | correct: Korund
+   GIVES AWAY natf-0113: Vad betyder det latinska ord som gett ädelstenen rubin dess namn? → Röd
+   note: rubin är röd
+REWORD natb-0112: Hur många liter regn per kvadratmeter motsvarar en millimeter nederbörd? | options: En deciliter / En liter / Tio liter / En centiliter | correct: En liter
+   GIVES AWAY natf-0153: Vilken enhet mäts nederbörd vanligen i? → Millimeter
+   note: millimeter nederbörd
+REWORD natb-0127: I vilken del av Afrika blåser den torra, dammiga vinden harmattan? | options: Södra Afrika / Östafrika / Västafrika / Centralafrika | correct: Västafrika
+   GIVES AWAY natf-0223: Vad för vinden harmattan med sig? → Sand och damm
+   note: harmattan är dammig
+REWORD natb-0143: Vilken skala, utvecklad 1971, används för att klassa orkaner i västra Atlanten? | options: Saffir–Simpsons skala / Fujitaskalan / Mercalliskalan / Beaufortskalan | correct: Saffir–Simpsons skala
+   GIVES AWAY natf-0167: Vad kallas tropiska cykloner som bildas över Atlanten? → Orkaner
+   note: orkaner i Atlanten
+REWORD natd-0200: Varför är vintern ofta mildare vid kusten än inåt land? | options: Snön hindras av saltet / Solen skiner längre där / Det blåser mindre där / Havet lagrar värme | correct: Havet lagrar värme
+   GIVES AWAY natf-0169: Vad är typiskt för kustklimat? → Svala somrar och milda vintrar
+   note: milda vintrar vid kusten
+REWORD nate-0001: Varför måste människor hjälpa saffranskrokusen att föröka sig? | options: Den blommar under jord / Den är steril / Den tål inte sol / Fåglar äter upp fröna | correct: Den är steril
+   GIVES AWAY nate-0038: Vad kunde det grekiska ordet krokos betyda, förutom blomman krokus? → Saffran
+   note: saffranskrokus
+REWORD nate-0028: Vad luktar jätteblomman rafflesia? | options: Mogen banan / Ruttet kött / Nybakat bröd / Färsk mynta | correct: Ruttet kött
+   GIVES AWAY dju-0058: Vilken växt på Sumatra och Borneo har världens största blomma? → Rafflesia
+   note: rafflesia kallas jätteblomma
+REWORD nate-0089: Varför syns årsringar i trädstammar? | options: Höstveden är mörkare än vårveden / Snön pressar ihop stammen / Barken växer inåt varje vinter / Saven fryser till is | correct: Höstveden är mörkare än vårveden
+   GIVES AWAY natd-0101: Vad kan man räkna på en stubbe för att se hur många år trädet levde? → Årsringarna
+   note: årsringar i stammen
+REWORD nate-0163: Vad gör lönnens näsor när de faller från trädet? | options: De spricker med en knall / De faller rakt ner / De snurrar som en propeller / De klibbar fast på stammen | correct: De snurrar som en propeller
+   GIVES AWAY nat-0048: Vilket träds vingade frukter kallas av barn för näsor? → Lönn
+   note: lönnens näsor
+REWORD nate-0223: Vad gör en växts rötter, förutom att ta upp vatten och näring? | options: Skapar pollen / Håller fast växten / Andas ut syre / Lockar till sig bin | correct: Håller fast växten
+   GIVES AWAY natd-0158: Vilken del av växten tar normalt upp vatten och näringsämnen ur jorden? → Roten
+   note: rötter tar upp vatten
+REWORD natf-0024: Vad heter stormen Gudrun från 2005 i Tyskland? | options: Erwin / Per / Helga / Adolf | correct: Erwin
+   GIVES AWAY dju-0145: Vad hette stormen som i januari 2005 fällde väldiga mängder skog i södra Sverige? → Gudrun
+   note: Gudrun 2005
+REWORD natf-0027: Vad består de höga moln av som ger en ljusring, en halo, runt solen? | options: Regndroppar / Rökpartiklar / Saltkorn / Iskristaller | correct: Iskristaller
+   GIVES AWAY natb-0247: Vad kallas ringar och bågar som ibland syns runt solen eller månen? → Halo
+   note: halo är ring runt solen
+REWORD natf-0031: I vilket lager av atmosfären brinner de flesta meteoriter upp, så att vi ser stjärnfall? | options: Stratosfären / Troposfären / Mesosfären / Exosfären | correct: Mesosfären
+   GIVES AWAY natf-0161: Vad kallas en meteor med ett vardagligare ord? → Stjärnfall
+   note: meteorer ses som stjärnfall
+REWORD natf-0053: Ungefär hur långt bort hördes vulkanen Krakataus utbrott 1883? | options: 4 800 kilometer / 480 kilometer / 48 kilometer / 48 000 kilometer | correct: 4 800 kilometer
+   GIVES AWAY dju-0090: Vilken indonesisk vulkanö slets sönder vid ett jätteutbrott i augusti 1883? → Krakatau
+   note: Krakatau 1883
+REWORD natf-0054: Vad hände med toppen på Mount Saint Helens vid utbrottet 1980? | options: Den blev lägre / Den växte 500 meter / Den täcktes av is / Den delades i två toppar | correct: Den blev lägre
+   GIVES AWAY dju-0092: Vilken vulkan i den amerikanska delstaten Washington vaknade och fick ett stort utbrott 1980? → Mount St. Helens
+   note: Mount St. Helens 1980
+REWORD natf-0075: Vilken grön ädelsten är en nära släkting till den blå akvamarinen, eftersom båda är mineralet beryll? | options: Malakit / Smaragd / Peridot / Jade | correct: Smaragd
+   GIVES AWAY natb-0068: Vilket mineral är smaragden en variant av? → Beryll
+   note: smaragd är beryll
+REWORD natf-0136: Ungefär hur stor är Krugerparken i Sydafrika jämfört med Skåne? | options: Nästan dubbelt så stor / Tio gånger så stor / Hälften så stor / Lika stor | correct: Nästan dubbelt så stor
+   GIVES AWAY dju-0135: I vilket land ligger Kruger nationalpark? → Sydafrika
+   note: Kruger i Sydafrika
+REWORD natf-0147: Hur stor andel av jordens jordskalv inträffar i den så kallade Eldringen? | options: Cirka 90 procent / Cirka 30 procent / Cirka 50 procent / Cirka 10 procent | correct: Cirka 90 procent
+   GIVES AWAY dju-0100: Vad kallas ringen av vulkaner och jordbävningsområden runt Stilla havet? → Eldringen
+   note: nämner Eldringen
+REWORD natf-0148: Vad betyder namnet på superkontinenten Pangea ungefär? | options: Brutna klippan / Gamla havet / Första landet / Hela jorden | correct: Hela jorden
+   GIVES AWAY dju-0096: Vad hette den senaste superkontinenten, som delades upp i dagens kontinenter? → Pangea
+   note: superkontinenten Pangea
+REWORD natf-0150: Varför är vädret så ombytligt i april på norra halvklotet? | options: Månen är närmast jorden / Marken värms fort men luften högre upp är kall / Vindarna står helt stilla / Haven är som varmast | correct: Marken värms fort men luften högre upp är kall
+   GIVES AWAY natd-0136: Vad kallas det när vädret snabbt växlar mellan sol, regn och snö på våren? → Aprilväder
+   note: ombytligt aprilväder
+REWORD natf-0170: Varför växer det inga träd på tundran? | options: Djuren äter upp alla frön / Det regnar för mycket / Det blåser salt från havet / Det är för kallt och marken är frusen | correct: Det är för kallt och marken är frusen
+   GIVES AWAY dju-0072: Vad kallas det skoglösa landskapet med permafrost mellan barrskogsbältet och Norra ishavet? → Tundra
+   note: tundran saknar träd
+REWORD natf-0180: Varför kan man hitta fossil i sedimentära bergarter men sällan i andra? | options: De är yngre än människan / De är alltid svarta / De bildas utan stark hetta och högt tryck / De bildas bara i vulkaner | correct: De bildas utan stark hetta och högt tryck
+   GIVES AWAY natb-0228: Vad kallas djur- eller växtdelar som bevarats i sediment eller sedimentära bergarter? → Fossil
+   note: fossil i sedimentära bergarter
+REWORD natf-0210: Hur många större sjöar ligger runt vulkanen Fuji i Japan? | options: En / Tolv / Fem / Tjugo | correct: Fem
+   GIVES AWAY natb-0213: Vilket av dessa berg är en vulkan? → Fuji
+   note: Säger att Fuji är en vulkan
+REWORD natf-0229: Vad är det som ger upphov till smog i soliga storstäder varma dagar? | options: Trafikens avgaser / Havets salt / Tunnelbanans värme / Parkernas växter | correct: Trafikens avgaser
+   GIVES AWAY natb-0219: Vad kallas blandningen av dimma och luftföroreningar som främst förekommer i storstäder? → Smog
+   note: smog i storstäder
+REWORD rymb-0174: Vilken typ av motor drev NASA:s rymdsond Dawn till Vesta och Ceres? | options: Ångmaskin / Solsegel / Jonmotor / Kärnreaktor | correct: Jonmotor
+   GIVES AWAY ryme-0231: Vilka två himlakroppar kretsade rymdsonden Dawn kring, den ena efter den andra? → Vesta och Ceres
+   note: frågan nämner att Dawn for till Vesta och Ceres
+REWORD ryme-0001: Vilket ämne dominerar det som vulkanerna på Jupiters måne Io slungar ut? | options: Metan / Svavel / Järn / Kväve | correct: Svavel
+   GIVES AWAY vet-0061: Vilken av Jupiters månar är känd för sina aktiva vulkaner? → Io
+   note: nämner vulkanerna på Io
+REWORD ryme-0003: Ungefär hur högt nådde utbrottsmolnen som Voyagersonderna fotograferade på Jupiters måne Io? | options: 3 km / 30 km / 300 km / 3 000 km | correct: 300 km
+   GIVES AWAY vet-0061: Vilken av Jupiters månar är känd för sina aktiva vulkaner? → Io
+   note: nämner utbrottsmoln på Io
+REWORD ryme-0010: Vilken sorts vatten tros finnas i havet under isen på Jupiters måne Europa? | options: Saltvatten / Sötvatten / Kolsyrat vatten / Tungt vatten | correct: Saltvatten
+   GIVES AWAY ryma-0069: Vilken av Jupiters månar tros dölja ett hav av flytande vatten under sitt istäcke? → Europa
+   note: havet under isen på Europa
+REWORD ryme-0017: Vilken är Saturnus näst största måne, efter Titan? | options: Phoebe / Rhea / Mimas / Enceladus | correct: Rhea
+   GIVES AWAY vet-0063: Vad heter Saturnus största måne? → Titan
+   note: Titan är Saturnus största måne
+REWORD ryme-0018: Vad löper längs nästan hela ekvatorn på Saturnus tvåfärgade måne Japetus? | options: En hög bergsrygg / En flod av metan / En kedja av vulkaner / En djup kanjon | correct: En hög bergsrygg
+   GIVES AWAY ryma-0086: Vilken av Saturnus månar har en halva som är skinande vit och en som är svart som asfalt? → Iapetus
+   note: kallar Japetus tvåfärgad
+REWORD ryme-0028: Kanjonen Ithaca Chasma ligger på månen Tethys. Vilken hjälte har fått ge namn åt en enorm krater där? | options: Odysseus / Herakles / Akilles / Theseus | correct: Odysseus
+   GIVES AWAY ryme-0027: Vad är Ithaca Chasma, som sträcker sig runt tre fjärdedelar av Saturnus måne Tethys? → En kanjon
+   note: säger att Ithaca Chasma är en kanjon
+REWORD ryme-0033: Vilken sorts farkost har NASA haft planer på att skicka till sjöarna på månen Titan? | options: En ubåt / En segelbåt / En svävare / En isbrytare | correct: En ubåt
+   GIVES AWAY ryma-0083: Vad har man hittat på ytan av månen Titan? → Sjöar av flytande kolväten
+   note: nämner sjöarna på Titan
+REWORD ryme-0039: Hur lång tid efter att Neptunus upptäckts hittades planetens största måne, Triton? | options: 17 år / 17 dagar / 17 timmar / 170 år | correct: 17 dagar
+   GIVES AWAY vrl-0122: Vad heter Neptunus största måne? → Triton
+   note: Triton är Neptunus största måne
+REWORD ryme-0042: Vem anspelade upptäckaren James Christy på när han föreslog namnet Charon på Plutos måne? | options: Kung Charles III / Sin son Charles / Sin fru Charlene / Charles Darwin | correct: Sin fru Charlene
+   GIVES AWAY vrl-0130: Vad heter Plutos största måne? → Charon
+   note: nämner Plutos måne Charon
+REWORD ryme-0043: Hur avslöjade sig månen Charon på förstorade fotografier av Pluto 1978? | options: Som en skugga över Pluto / Som en lång svans / Som en utbuktning på Pluto / Som ett blinkande ljus | correct: Som en utbuktning på Pluto
+   GIVES AWAY vrl-0130: Vad heter Plutos största måne? → Charon
+   note: nämner Charon vid Pluto
+   GIVES AWAY ryma-0109: Vilket år upptäcktes Plutos största måne? → 1978
+   note: anger 1978 för upptäckten av Charon
+REWORD ryme-0044: Vad är speciellt med hur Pluto och månen Charon rör sig? | options: De vänder alltid samma sida mot varandra / De roterar åt motsatta håll / De står helt stilla / De krockar vart hundrade år | correct: De vänder alltid samma sida mot varandra
+   GIVES AWAY vrl-0130: Vad heter Plutos största måne? → Charon
+   note: nämner Pluto och månen Charon
+REWORD ryme-0048: Hur många månar kände man till runt Pluto när rymdsonden New Horizons flög förbi 2015? | options: En / Tre / Fem / Tolv | correct: Fem
+   GIVES AWAY vrl-0129: Vilken rymdsond blev 2015 den första att passera nära Pluto? → New Horizons
+   note: New Horizons flög förbi Pluto 2015
+REWORD ryme-0054: Vilken var den fjärde asteroiden som upptäcktes, efter Ceres, Pallas och Juno? | options: Vesta / Eros / Ida / Psyche | correct: Vesta
+   GIVES AWAY ryma-0113: Vilken var den första asteroiden som upptäcktes, år 1801? → Ceres
+   note: räknar upp Ceres först
+REWORD ryme-0056: Vad visade sig asteroiden Itokawa bestå av när en japansk rymdsond kom dit? | options: Stelnad lava / En ihålig isboll / En samling löst sammansatt grus / Ett enda järnblock | correct: En samling löst sammansatt grus
+   GIVES AWAY ryma-0171: Vad kallas världsbilden där solen står i centrum och planeterna kretsar runt den? → Heliocentrisk
+   note: japansk sond kom till Itokawa
+REWORD ryme-0070: Vad betyder namnet ʻOumuamua, på den första himlakropp från en annan stjärna som man sett? | options: Spejare / Eldsten / Främling / Ensamvarg | correct: Spejare
+   GIVES AWAY ryma-0143: Vad var 'Oumuamua, som upptäcktes 2017? → Det första kända objektet från en annan stjärna
+   note: Oumuamua första kroppen från annan stjärna
+REWORD ryme-0074: Vad var Giuseppe Piazzi, som upptäckte Ceres, vid sidan av astronomin? | options: Präst / Bagare / Läkare / Operasångare | correct: Präst
+   GIVES AWAY ryma-0114: Vem upptäckte på nyårsdagen 1801 ett nytt objekt mellan Mars och Jupiter? → Giuseppe Piazzi
+   note: Piazzi upptäckte Ceres
+REWORD ryme-0077: Vilken himlakropps upptäckt 2005 ledde till att Pluto förlorade sin status som planet? | options: Ceres / Eris / Sedna / Charon | correct: Eris
+   GIVES AWAY vet-0150: Vilken himlakropp omklassificerades 2006 från planet till dvärgplanet? → Pluto
+   note: säger att Pluto förlorade planetstatus
+REWORD ryme-0078: Vad betyder Dysnomia, namnet på dvärgplaneten Eris måne? | options: Köld / Laglöshet / Avundsjuka / Mörker | correct: Laglöshet
+   GIVES AWAY ryma-0112: Vad heter dvärgplaneten Eris måne? → Dysnomia
+   note: Dysnomia är Eris måne
+REWORD ryme-0083: Vad har den enorma dalgången Valles Marineris på Mars fått sitt namn efter? | options: Upptäckaren Marina Valle / Den italienska flottan / Djuphavsgraven Marianergraven / Rymdsonden Mariner 9 | correct: Rymdsonden Mariner 9
+   GIVES AWAY ryma-0052: Vad heter det enorma kanjonsystemet på Mars, över 4 000 km långt? → Valles Marineris
+   note: Valles Marineris dalgång på Mars
+REWORD ryme-0100: Vad betyder det latinska ord som har gett Merkurius jättekrater Caloris dess namn? | options: Mörker / Rost / Hetta / Skål | correct: Hetta
+   GIVES AWAY ryma-0020: Vad heter den största kända nedslagskratern på Merkurius? → Calorisbassängen
+   note: Merkurius jättekrater Caloris
+REWORD ryme-0109: Varför passar gudinnan Theia som namn på planeten som tros ha gett upphov till månen? | options: Hon krossade berg med händerna / Hon bodde på månen / Hon var gift med Jupiter / Hon var mor till mångudinnan | correct: Hon var mor till mångudinnan
+   GIVES AWAY ryma-0035: Vad kallas den himlakropp av Mars storlek som tros ha kolliderat med jorden och gett upphov till månen? → Theia
+   note: Theia gav upphov till månen
+REWORD ryme-0135: Vad är märkligt med Oorts kometmoln, som omger hela solsystemet? | options: Ingen har någonsin sett det / Det kretsar runt månen / Det består av regn / Det försvinner varje vinter | correct: Ingen har någonsin sett det
+   GIVES AWAY vrl-0138: Vad kallas det hypotetiska molnet av isiga objekt längst ut i solsystemet? → Oorts moln
+   note: Oorts moln omger solsystemet
+REWORD ryme-0143: Vad hade hänt med Neptunus stora mörka fläck när Hubbleteleskopet tittade efter 1994? | options: Den var borta / Den hade blivit en måne / Den täckte hela planeten / Den hade blivit röd | correct: Den var borta
+   GIVES AWAY ryma-0099: På vilken planet fanns den stora mörka fläcken som Voyager 2 fotograferade 1989? → Neptunus
+   note: Neptunus stora mörka fläck
+REWORD ryme-0155: Vad liknar Uranus magnetfält till formen, eftersom planeten ligger på sidan? | options: En pyramid / En fyrklöver / En korkskruv / En spindel | correct: En korkskruv
+   GIVES AWAY vrl-0119: Vilken planet roterar med en axellutning på nästan 98 grader? → Uranus
+   note: Uranus ligger på sidan
+REWORD ryme-0172: Vad tros ha gjort att planeten Uranus ligger ner på sidan? | options: En krock / Solens värme / En explosion i dess inre / Kraftiga stormar | correct: En krock
+   GIVES AWAY vrl-0119: Vilken planet roterar med en axellutning på nästan 98 grader? → Uranus
+   note: Uranus ligger på sidan
+REWORD ryme-0177: Vad gjorde Neptunus 2011 för första gången sedan planeten upptäcktes 1846? | options: Bytte färg till grönt / Tappade en av sina månar / Fullbordade ett varv runt solen / Passerade framför solen | correct: Fullbordade ett varv runt solen
+   GIVES AWAY vet-0163: Vilken planet hittades 1846 med hjälp av matematiska beräkningar av dess position? → Neptunus
+   note: Neptunus upptäcktes 1846
+REWORD ryme-0188: Varför fick Mars största vulkan först namnet Olympens snö? | options: Moln fick den att se vit ut / Vulkanen spyr ut is / Upptäckaren hette Snow / Toppen är täckt av snö | correct: Moln fick den att se vit ut
+   GIVES AWAY vet-0165: På vilken planet ligger vulkanen Olympus Mons? → Mars
+   note: Mars största vulkan Olympens snö
+REWORD ryme-0189: Ungefär hur högt är Olympus Mons på Mars jämfört med Mount Everest? | options: Hälften så högt / Hundra gånger så högt / Lika högt / Tre gånger så högt | correct: Tre gånger så högt
+   GIVES AWAY vet-0165: På vilken planet ligger vulkanen Olympus Mons? → Mars
+   note: Olympus Mons på Mars
+REWORD ryme-0192: Vad använder Marsbilen Curiosity för att skala av ytan på stenar? | options: En laser / En högtryckstvätt / En sandblästrare / En yxa | correct: En laser
+   GIVES AWAY rymb-0165: På vilken planet landade NASA:s rover Curiosity år 2012? → Mars
+   note: Marsbilen Curiosity
+REWORD ryme-0193: Hur långt kan Marsbilen Curiosity som mest rulla på en timme? | options: 90 meter / 90 centimeter / 90 kilometer / 9 kilometer | correct: 90 meter
+   GIVES AWAY rymb-0165: På vilken planet landade NASA:s rover Curiosity år 2012? → Mars
+   note: Marsbilen Curiosity
+REWORD ryme-0198: Varför är det fel att kalla månens baksida för den mörka sidan? | options: Solen lyser lika mycket där / Den är täckt av is / Där finns aktiva vulkaner / Den vänds mot jorden ibland | correct: Solen lyser lika mycket där
+   GIVES AWAY ryma-0188: Vad kallas den sida av månen som aldrig syns från jorden? → Baksidan
+   note: nämner månens baksida
+REWORD ryme-0229: Hur höga var vågorna som forskare trodde sig se på sjöar på Saturnus måne Titan? | options: 150 meter / 15 meter / 1,5 centimeter / 1,5 meter | correct: 1,5 centimeter
+   GIVES AWAY ryma-0083: Vad har man hittat på ytan av månen Titan? → Sjöar av flytande kolväten
+   note: nämner sjöar på Titan
+REWORD ryme-0235: Hur slutade rymdsonden Messengers uppdrag vid Merkurius 2015? | options: Den landade mjukt i en krater / Den brann upp i solen / Den flög hem igen / Den kraschades mot ytan | correct: Den kraschades mot ytan
+   GIVES AWAY rymc-0107: Vilken NASA-sond blev 2011 den första att gå i omloppsbana runt Merkurius? → Messenger
+   note: Messenger vid Merkurius
+REWORD ryme-0241: Hur kunde rymdsonden Magellan kartlägga Venus yta trots det täta molntäcket? | options: Med radar / Med en landare som körde runt / Med strålkastare / Med värmekamera på en ballong | correct: Med radar
+   GIVES AWAY rymc-0109: Vilken planet kartlade rymdsonden Magellan, som sköts ut från rymdfärjan Atlantis 1989? → Venus
+   note: Magellan kartlade Venus
+   GIVES AWAY ryma-0238: Varför kan man inte se Venus yta med ett vanligt teleskop från jorden? → Planeten är helt täckt av moln
+   note: nämner täta molntäcket på Venus
+REWORD ryme-0245: Vilken planets dragningskraft gav rymdsonden New Horizons extra fart mot Pluto? | options: Merkurius / Venus / Jupiters / Mars | correct: Jupiters
+   GIVES AWAY vrl-0129: Vilken rymdsond blev 2015 den första att passera nära Pluto? → New Horizons
+   note: New Horizons mot Pluto
+REWORD rymf-0044: Vad är det svåraste problemet med att bygga en rymdhiss från jorden? | options: Det finns ingen plats vid ekvatorn / Hissen skulle gå för fort / Åskan skulle bryta strömmen / Ingen kabel är stark och lätt nog | correct: Ingen kabel är stark och lätt nog
+   GIVES AWAY rymc-0127: Vad kallas det tänkta bygget där last ska färdas längs en kabel från jordytan ut i rymden? → Rymdhiss
+   note: nämner rymdhiss från jorden
+REWORD rymf-0068: Hur fick man med sig en bil till månen 1971? | options: Den skickades i förväg / Den bogserades i ett rep / Den fälldes ihop på månlandarens sida / Den byggdes av reservdelar på plats | correct: Den fälldes ihop på månlandarens sida
+   GIVES AWAY rymb-0202: Vilket fordon hade Apollo 15:s astronauter med sig på månen 1971? → En månbil
+   note: bil till månen 1971
+REWORD rymf-0080: Vilken rocklåt finns med på guldskivan som följer med Voyagersonderna? | options: Rock Around the Clock / Hound Dog / Johnny B. Goode / Satisfaction | correct: Johnny B. Goode
+   GIVES AWAY rymb-0154: Vad skickades med rymdsonderna Voyager 1 och 2 som en flaskpost till eventuella utomjordingar? → En grammofonskiva
+   note: guldskivan på Voyager
+REWORD rymf-0081: Vilka djurs sång finns med på guldskivan ombord på rymdsonden Voyager? | options: Valars / Elefanters / Vargars / Syrsors | correct: Valars
+   GIVES AWAY rymb-0154: Vad skickades med rymdsonderna Voyager 1 och 2 som en flaskpost till eventuella utomjordingar? → En grammofonskiva
+   note: guldskivan på Voyager
+REWORD rymf-0082: Vilken Beatleslåt hade man gärna velat ha med på Voyagers guldskiva, enligt Carl Sagan? | options: Yellow Submarine / Let It Be / Here Comes the Sun / Across the Universe | correct: Here Comes the Sun
+   GIVES AWAY rymb-0154: Vad skickades med rymdsonderna Voyager 1 och 2 som en flaskpost till eventuella utomjordingar? → En grammofonskiva
+   note: Voyagers guldskiva
+REWORD rymf-0095: Vad betyder namnet på den sovjetiska rymdhunden Lajka? | options: Stjärnan / Lilla vännen / Skällaren / Den modiga | correct: Skällaren
+   GIVES AWAY vet-0143: Vad hette hunden som 1957 blev den första levande varelsen i omloppsbana runt jorden? → Lajka
+   note: nämner rymdhunden Lajka
+REWORD rymf-0097: Var landade rymdschimpansen Ham efter sin färd 1961? | options: På ett hangarfartyg / I Stilla havet / I Atlanten / I Nevadaöknen | correct: I Atlanten
+   GIVES AWAY rymc-0128: Vilket djur var Ham, som flög ut i rymden 1961 inom Mercuryprogrammet? → En schimpans
+   note: kallar Ham rymdschimpans
+REWORD rymf-0106: Hur kom Andy Weirs succéroman Ensam på Mars först ut? | options: Som e-bok / Som serietidning / Som teaterpjäs / Som radioteater | correct: Som e-bok
+   GIVES AWAY rymf-0105: Vad händer med astronauten Mark Watney i filmen The Martian från 2015? → Han blir ensam kvar på Mars
+   note: titeln Ensam på Mars ger svaret
+REWORD rymf-0145: Vad heter Stephen Hawkings Kosmos: en kort historik på engelska? | options: The Theory of Everything / The Universe Explained / A Short Trip to Space / A Brief History of Time | correct: A Brief History of Time
+   GIVES AWAY rymb-0099: Vilken bok av Stephen Hawking från 1988 sålde i över tio miljoner exemplar? → Kosmos: en kort historik
+   note: nämner Hawkings Kosmos: en kort historik
+REWORD rymf-0190: Vad av Plutos upptäckare Clyde Tombaugh följde med sonden New Horizons? | options: Hans teleskop / Hans glasögon / En del av hans aska / Hans dagbok | correct: En del av hans aska
+   GIVES AWAY vrl-0131: Vilket år landade de första människorna på månen? → 1969
+   note: Clyde Tombaugh upptäckte Pluto
+REWORD rymf-0220: Varför måste marshelikoptern Ingenuitys rotorblad snurra så mycket fortare än en vanlig helikopters? | options: Det blåser alltid storm / Batteriet laddas av farten / Luften på Mars är så tunn / Dragningskraften är starkare där | correct: Luften på Mars är så tunn
+   GIVES AWAY rymb-0166: Vad för slags farkost var Ingenuity, som följde med rovern Perseverance till Mars? → En helikopter
+   note: kallar Ingenuity marshelikopter
+REWORD spea-0209: Vilken amerikansk spelmakare köpte 1956 rättigheterna till tärningsspelet som blev Yahtzee? | options: Edwin S. Lowe / Milton Bradley / Charles Darrow / Merle Robbins | correct: Edwin S. Lowe
+   GIVES AWAY spee-0031: Vad heter den amerikanska varianten av Yatzy? → Yahtzee
+   note: nämner namnet Yahtzee
+REWORD spea-0221: Vilken är den magiska summan i en normal magisk kvadrat med 3 × 3 rutor? | options: 15 / 12 / 18 / 45 | correct: 15
+   GIVES AWAY spee-0226: Vad är lika vågrätt, lodrätt och diagonalt i en magisk kvadrat? → Summan av talen
+   note: nämner den magiska summan
+REWORD spec-0002: Vad för slags apparat är Poltergust 3000, som Luigi använder i Luigi's Mansion? | options: En ficklampa / En kamera / En dammsugare / En vattenkanon | correct: En dammsugare
+   GIVES AWAY spef-0236: Vad vinner Luigi i en tävling som han inte ens har deltagit i, i ett spel från 2001? → En herrgård
+   note: nämner Luigi's Mansion
+REWORD sped-0082: Vad kallas korsordet utan nycklar, där varje nummer motsvarar en bokstav? | options: Rebus / Ordfläta / Akrostikon / Krypto | correct: Krypto
+   GIVES AWAY spee-0164: Vad kallas korsordets ledtrådar på fackspråk? → Nycklar
+   note: nämner korsordets nycklar

@@ -1,0 +1,55 @@
+{
+ "duplicates": [],
+ "giveaways": [
+  {
+   "reword": "muse-0223",
+   "because_of": "muse-0222",
+   "note": "Nämner Paul McCartneys Wings"
+  },
+  {
+   "reword": "muse-0226",
+   "because_of": "musb-0034",
+   "note": "Nämner Strawberry Field och John Lennon"
+  },
+  {
+   "reword": "muse-0235",
+   "because_of": "mus-0119",
+   "note": "Nämner Nirvanas album Nevermind"
+  },
+  {
+   "reword": "muse-0065",
+   "because_of": "musd-0150",
+   "note": "Kallar The Specials för skaband"
+  },
+  {
+   "reword": "musf-0009",
+   "because_of": "muse-0205",
+   "note": "Nämner dansen lambada"
+  },
+  {
+   "reword": "musf-0026",
+   "because_of": "musf-0027",
+   "note": "Nämner balettdansören Nurejev"
+  },
+  {
+   "reword": "musa-0220",
+   "because_of": "musf-0131",
+   "note": "Säger att Orfeus i underjorden är Offenbachs"
+  },
+  {
+   "reword": "musa-0154",
+   "because_of": "musf-0209",
+   "note": "Kopplar Scott Joplin till ragtime"
+  },
+  {
+   "reword": "musf-0078",
+   "because_of": "musa-0250",
+   "note": "Säger att alt är den låga kvinnostämman"
+  },
+  {
+   "reword": "musf-0208",
+   "because_of": "musf-0187",
+   "note": "Nämner amerikanen Sousa"
+  }
+ ]
+}

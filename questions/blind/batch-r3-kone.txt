@@ -1,0 +1,250 @@
+kone-0001 [Världens leende] Vad visade en specialkamera att Mona Lisa en gång har haft? | 0) Örhängen / 1) Glasögon / 2) Ögonbryn / 3) En hatt
+kone-0002 [Världens leende] Var hängde Napoleon I tavlan Mona Lisa? | 0) I sitt fälttält / 1) I sin matsal / 2) I sitt sovrum / 3) I sin tronsal
+kone-0003 [Under färgen] På vilket underlag är Mona Lisa målad? | 0) Fårskinn / 1) Poppelträ / 2) Kopparplåt / 3) Linneduk
+kone-0004 [Mitt på ljusa dagen] Vad gjorde att en berömd 1600-talstavla på 1800-talet fick namnet Nattvakten? | 0) En målad måne / 1) En tänd lykta / 2) Mörk fernissa / 3) Stearinfläckar
+kone-0005 [Trångt på väggen] Vad hände med Nattvakten när den flyttades till Amsterdams stadshus 1715? | 0) Den målades över / 1) Den delades i tre tavlor / 2) Den beskars i kanterna / 3) Den vändes upp och ned
+kone-0006 [Bakom motivet] Vilken huvudstad ligger vid fjorden i bakgrunden på målningen Skriet? | 0) Köpenhamn / 1) Stockholm / 2) Oslo / 3) Helsingfors
+kone-0007 [Röd himmel] Vilket vulkanutbrott kan ligga bakom den röda himlen i målningen Skriet? | 0) Hekla 1766 / 1) Tambora 1815 / 2) Krakatau 1883 / 3) Vesuvius 1631
+kone-0008 [Utsikt genom ett fönster] Var bodde konstnären när han målade Stjärnenatt 1889? | 0) På en militärbas / 1) På ett fängelse / 2) På ett sanatorium / 3) På ett fartyg
+kone-0009 [En vas full] Vilken blomma målade Vincent van Gogh i en berömd serie tavlor med vaser? | 0) Ros / 1) Liljekonvalj / 2) Solros / 3) Tulpan
+kone-0010 [Väntar gäst] Inför vems besök prydde Vincent van Gogh sitt gula hus i Arles med blomstertavlor? | 0) Edgar Degas / 1) Claude Monets / 2) Paul Gauguins / 3) Paul Cézannes
+kone-0011 [Guld på duken] Vad fyller resten av bilden i målningen Kyssen från 1908, där bara parets ansikten, händer och hennes fötter syns? | 0) Ett snötäckt fält / 1) En stormig himmel / 2) En gyllene väv / 3) En röd ridå
+kone-0012 [Kärlekens strand] Vad faller genom luften omkring gudinnan i målningen Venus födelse? | 0) Fjädrar / 1) Rosor / 2) Snöflingor / 3) Guldmynt
+kone-0013 [Vid spanska hovet] Var skymtar man kungen och drottningen i 1600-talsmålningen Hovdamerna? | 0) I en hästvagn / 1) På en balkong / 2) Genom ett nyckelhål / 3) I en spegel
+kone-0014 [Minnet av en stad] Vad hade drabbat den spanska stad som målningen Guernica handlar om? | 0) En översvämning / 1) En jordbävning / 2) Ett bombanfall / 3) En pestepidemi
+kone-0015 [Sent på kvällen] Var sitter gästerna i den berömda målningen Nattugglor från 1942? | 0) På en diner / 1) På ett tåg / 2) På en strand / 3) I en biosalong
+kone-0016 [Bonden med högaffeln] Vad arbetade mannen som stod modell för bonden i Grant Woods American Gothic med? | 0) Han var präst / 1) Han var skådespelare / 2) Han var tandläkare / 3) Han var sheriff
+kone-0017 [Mjuka klockor] Vad hade konstnären sett smälta i solen när han kom på klockorna i Minnets envishet? | 0) Vaniljglass / 1) Choklad / 2) Camembertost / 3) Stearinljus
+kone-0018 [Leve revolutionen] Vad håller kvinnan i händerna i målningen Friheten på barrikaderna? | 0) Trikoloren och ett gevär / 1) En våg och ett svärd / 2) En fackla och en lagbok / 3) En sköld och ett spjut
+kone-0019 [Hugget i sten] Vilken äldre härförares namn står på en sten i Napoleon korsar Alperna? | 0) Attila / 1) Hannibal / 2) Alexander den store / 3) Djingis khan
+kone-0020 [Död revolutionär] Var ligger huvudpersonen i Jacques-Louis Davids målning Marats död? | 0) I en säng / 1) På en trappa / 2) I ett badkar / 3) I en vagn
+kone-0021 [Sett från sidan] Vad är det förvrängda föremålet i förgrunden på Hans Holbeins Ambassadörerna? | 0) En dödskalle / 1) Ett skepp / 2) En krona / 3) En fisk
+kone-0022 [Italienare på vift] I vilken stad bodde paret Arnolfini troligen när Jan van Eyck porträtterade dem 1434? | 0) Florens / 1) Köln / 2) Paris / 3) Brygge
+kone-0023 [Högt i det blå] Vilken byggnad inspirerade Pieter Bruegel den äldre när han målade Babels torn? | 0) Colosseum / 1) Pantheon / 2) Lutande tornet i Pisa / 3) Hagia Sofia
+kone-0024 [Myllrande by] Vad gestaltar folket i Pieter Bruegel den äldres byscen från 1559 som hänger i Berlin? | 0) Ordspråk / 1) De sju dödssynderna / 2) Tio Guds bud / 3) Årets månader
+kone-0025 [Nya förebilder] Vilken världsdels masker och skulpturer satte spår i Picassos Flickorna i Avignon? | 0) Asiens / 1) Afrikas / 2) Australiens / 3) Sydamerikas
+kone-0026 [Ur dimman] Vad kommer farande i William Turners målning Regn, ånga och fart från 1844? | 0) Ett ånglok / 1) Ett piratskepp / 2) En diligens / 3) En varmluftsballong
+kone-0027 [Sista resan] Vart är krigsskeppet Temeraire på väg i William Turners berömda målning från 1839? | 0) Till en kröning / 1) Till Nordpolen / 2) Till sitt första sjöslag / 3) Till skroten
+kone-0028 [På landet] Var befinner sig hästarna och vagnen i John Constables Höskrindan? | 0) På en marknad / 1) Utanför en kyrka / 2) Mitt i en flod / 3) I en lada
+kone-0029 [Blick över axeln] Vilka två färger har huvudbonaden på målningen Flicka med pärlörhänge? | 0) Blått och gult / 1) Rött och vitt / 2) Svart och silver / 3) Grönt och guld
+kone-0030 [Dold anatomi?] Vad har skyn kring Gud i Michelangelos Adams skapelse ansetts likna? | 0) Ett skepp / 1) En hjärna / 2) En fågelvinge / 3) Ett öra
+kone-0031 [Smart ordning] Varför målades fresken Yttersta domen i Sixtinska kapellet uppifrån och ned? | 0) För att påven krävde det / 1) För att han var höjdrädd / 2) För att väggen var fuktig nedtill / 3) För att slippa stänka på det färdiga
+kone-0032 [På kungens bår] Vem målade Karl XII:s likfärd, där karoliner bär kungen genom snön? | 0) Gustaf Cederström / 1) August Malmström / 2) Carl Larsson / 3) Anders Zorn
+kone-0033 [En gång till] Till vilket land hamnade den första versionen av Karl XII:s likfärd, till svenskarnas förtret? | 0) Norge / 1) Ryssland / 2) Polen / 3) Danmark
+kone-0034 [Omstritt motiv] Vad är det som ska offras i målningen Midvinterblot, som hänger i Nationalmuseum? | 0) En häst / 1) En tjur / 2) En kung / 3) En varg
+kone-0035 [Barn på landsvägen] Vem målade Grindslanten, där barn slåss om ett mynt? | 0) Bruno Liljefors / 1) Ernst Josephson / 2) Carl Larsson / 3) August Malmström
+kone-0036 [Hämnd i kryptan] Vad gör hertig Karl med den döde Klas Fleming på Albert Edelfelts målning, enligt anekdoten bakom? | 0) Stjäl hans svärd / 1) Drar honom i skägget / 2) Kröner honom / 3) Kysser honom på handen
+kone-0037 [Balkongen vid vattnet] Vilken kunglig person stod modell för mannen i Richard Berghs Nordisk sommarkväll? | 0) Oscar II / 1) Prins Eugen / 2) Prins Bertil / 3) Prins Wilhelm
+kone-0038 [Dans till gryningen] Vilken svensk konstnär målade Midsommardans från 1897, med virvlande par i Dalarna? | 0) Bruno Liljefors / 1) Carl Larsson / 2) Anders Zorn / 3) Nils Kreuger
+kone-0039 [Jobba ihop] Hur delade Adolph Tidemand och Hans Gude på arbetet med Brudfärden i Hardanger? | 0) En målade figurerna, en landskapet / 1) En målade dagtid, en nattetid / 2) En skissade, en färglade / 3) En målade höger sida, en vänster
+kone-0040 [Blå fjäll] Vilken norsk konstnär målade Vinternatt i Rondane? | 0) Christian Krohg / 1) Edvard Munch / 2) Harald Sohlberg / 3) Nikolai Astrup
+kone-0041 [Med lyckta dörrar] Vad ser man när luckorna till altarskåpet Lustarnas trädgård är stängda? | 0) Yttersta domen / 1) Världen under skapelsen / 2) Beställarens porträtt / 3) Ett tomt guldfält
+kone-0042 [Från duk till film] Vilken svensk regissör fick en filmtitel av målningen Jägarna i snön från 1565? | 0) Ingmar Bergman / 1) Roy Andersson / 2) Lasse Hallström / 3) Bo Widerberg
+kone-0043 [Hemlig gäst] Vilken konstnär fick låna ut sina drag åt den grubblande Herakleitos i fresken Skolan i Aten? | 0) Donatello / 1) Botticelli / 2) Michelangelo / 3) Tizian
+kone-0044 [Finger i luften] Åt vilket håll pekar Platon i fresken Skolan i Aten? | 0) Mot dörren / 1) Mot sig själv / 2) Nedåt / 3) Uppåt
+kone-0045 [Djur i konsten] Vilket djur står vid fotändan av sängen i Édouard Manets målning Olympia? | 0) En apa / 1) En papegoja / 2) En vit hund / 3) En svart katt
+kone-0046 [Trots mot rivalen] Vilken färg borde inte vara det viktigaste i en tavla, enligt Thomas Gainsboroughs rival Joshua Reynolds? | 0) Brunt / 1) Blått / 2) Gult / 3) Rött
+kone-0047 [Världens frälsare] Vad håller Jesus i vänster hand på den omdiskuterade tavlan Salvator Mundi? | 0) Ett lamm / 1) En duva / 2) En glaskula / 3) En bok
+kone-0048 [Lunch vid Seine] Vad leker Auguste Renoirs blivande hustru med i målningen Roddarnas frukost? | 0) Ett solparasoll / 1) En kattunge / 2) En liten hund / 3) En kortlek
+kone-0049 [Kallt jobb] Var fick modellen ligga till 1850-talets berömda målning av den drunknande Ofelia? | 0) I en damm / 1) I ett badkar / 2) På en flotte / 3) I en säng
+kone-0050 [Pariskafé] Vilken dryck har kvinnan framför sig på Edgar Degas dystra kafébild från 1876? | 0) Champagne / 1) Absint / 2) Rödvin / 3) Kaffe
+kone-0051 [I moderns knä] Vem ligger i Jungfru Marias knä i Michelangelos skulptur Pietà? | 0) Den döde Jesus / 1) En sovande ängel / 2) Johannes döparen / 3) Det nyfödda Jesusbarnet
+kone-0052 [På italienska] Vad betyder konstordet pietà på italienska? | 0) Fromhet, barmhärtighet / 1) Sten, klippa / 2) Moderskap, födelse / 3) Död, begravning
+kone-0053 [Före striden] Vilken motståndare väntar Michelangelos David på? | 0) Herkules / 1) Caesar / 2) Simson / 3) Goliat
+kone-0054 [Full garderob] Vad händer flera gånger i veckan med Bryssels lilla kissande staty Manneken Pis? | 0) Den får sjunga / 1) Den flyttas till ett nytt torg / 2) Den kläs i kostym / 3) Den målas om
+kone-0055 [Öppen famn] Vilket material täcker ytan på den stora Kristusstatyn i Rio de Janeiro? | 0) Brons / 1) Kakel / 2) Marmor / 3) Täljsten
+kone-0056 [Huggna presidenter] Vad hette skulptören bakom de jättelika presidenthuvudena i Mount Rushmore? | 0) Daniel Chester French / 1) Alexander Calder / 2) Gutzon Borglum / 3) Auguste Bartholdi
+kone-0057 [Datum på tavlan] Vilket datum står på tavlan som Frihetsgudinnan håller i vänster hand? | 0) 1 januari 1800 / 1) 4 juli 1776 / 2) 14 juli 1789 / 3) 12 oktober 1492
+kone-0058 [Tusentals soldater] Vad är speciellt med figurerna i den kinesiska terrakottaarmén? | 0) Alla ser olika ut / 1) Alla saknar huvud / 2) Alla är små som tennsoldater / 3) Alla är kvinnor
+kone-0059 [Drottningen i Berlin] Av vilket material är den berömda, målade bysten av drottning Nefertiti gjord? | 0) Brons / 1) Kalksten / 2) Elfenben / 3) Ebenholts
+kone-0060 [Grubblarens hem] Vilket större verk var skulpturen Tänkaren först tänkt som en del av? | 0) Borgarna i Calais / 1) Triumfbågen / 2) Helvetets portar / 3) Livsfrisen
+kone-0061 [Något fattas] Vilka kroppsdelar saknar den antika statyn Venus från Milo? | 0) Öronen / 1) Armarna / 2) Benen / 3) Fötterna
+kone-0062 [Segerns gudinna] Vilken sorts seger firades med skulpturen Nike från Samothrake? | 0) En brottningsmatch / 1) En kappkörning / 2) Ett sjöslag / 3) En belägring
+kone-0063 [Barhuvad kung] Vad fick Karl XII enligt beställningen inte ha på sig på statyn i Kungsträdgården? | 0) Någon huvudbonad / 1) Någon uniform / 2) Någon värja / 3) Några stövlar
+kone-0064 [Brottas i brons] Vilken gammal kampform visar J.P. Molins berömda skulpturgrupp med två brottande män? | 0) Fingerkrok / 1) Glima / 2) Spänna bälte / 3) Fäktning
+kone-0065 [Smeknamn på stan] Vad kallas ryttarstatyn av Karl IX vid Kungsportsplatsen i Göteborg? | 0) Järnhästen / 1) Kopparmärra / 2) Bronskusen / 3) Kungakampen
+kone-0066 [Fontän i Linköping] Vem sitter till häst mitt i Carl Milles Folkungabrunnen i Linköping? | 0) Karl Knutsson / 1) Gustav Vasa / 2) Folke Filbyter / 3) Birger jarl
+kone-0067 [Kritiken sved] Vad gjorde James McNeill Whistler 1878 när kritikern John Ruskin sågade en av hans tavlor? | 0) Brände upp tavlan / 1) Utmanade honom på duell / 2) Målade ett nidporträtt / 3) Stämde honom
+kone-0068 [Innan penseln] Vilken yrkesbana prövade Vincent van Gogh innan han 1880 bestämde sig för konsten? | 0) Predikant / 1) Polis / 2) Läkare / 3) Sjökapten
+kone-0069 [Sen framgång] Hur gick försäljningen av tavlor för Vincent van Gogh medan han levde? | 0) Han sålde alla till en rysk furste / 1) Han sålde hundratals till kungahuset / 2) Han sålde bara några få / 3) Han ville inte sälja någon
+kone-0070 [Från pengar till penslar] Vad arbetade Paul Gauguin med i Paris innan han blev konstnär på heltid? | 0) Teater / 1) Bank / 2) Bokbinderi / 3) Vin
+kone-0071 [Signaturen] Från vem fick Pablo Picasso sitt berömda efternamn? | 0) Sin gudfar / 1) Sin mor / 2) Sin första fru / 3) Sin lärare
+kone-0072 [En dyster tro] Vad trodde Salvador Dalí om sig själv efter ett besök vid en grav som femåring? | 0) Att han kunde flyga / 1) Att han var en kung / 2) Att han var sin döde bror / 3) Att han var odödlig
+kone-0073 [Oväntat samarbete] Med vem samarbetade Salvador Dalí om den tecknade kortfilmen Destino? | 0) Charlie Chaplin / 1) Hergé / 2) Tex Avery / 3) Walt Disney
+kone-0074 [Rödare med åren] Vilken åkomma gav Claude Monets sena tavlor en röd ton? | 0) Grå starr / 1) Färgblindhet / 2) Solsting / 3) Skelning
+kone-0075 [Kämpade vidare] Vad led Auguste Renoir av när han målade med penslarna fastklämda mellan fingrarna? | 0) Ledgångsreumatism / 1) Malaria / 2) Lunginflammation / 3) Epilepsi
+kone-0076 [Berömd son] Vad blev målaren Auguste Renoirs son Jean känd som? | 0) Operasångare / 1) Racerförare / 2) Filmregissör / 3) Kompositör
+kone-0077 [Tavlan i filmen] I vilken fransk film målar Glasmannen gång på gång av Renoirs Roddarnas frukost? | 0) En oväntad vänskap / 1) Chocolat / 2) Amelie från Montmartre / 3) Yrke: polis
+kone-0078 [Nattlivets tecknare] Vad hände Henri de Toulouse-Lautrec i tonåren, så att han blev funktionsnedsatt för livet? | 0) Han förfrös fingrarna / 1) Han förlorade synen på ena ögat / 2) Han bröt båda benen / 3) Han blev skjuten i axeln
+kone-0079 [När synen svek] Vad övergick Edgar Degas till på 1880-talet när hans syn blev sämre? | 0) Miniatyrer och etsning / 1) Mosaik och glasmåleri / 2) Skulptur och pastell / 3) Fotografi och film
+kone-0080 [Bruten vänskap] Vilken författare var Paul Cézannes barndomsvän, tills en roman skilde dem åt? | 0) Émile Zola / 1) Jules Verne / 2) Victor Hugo / 3) Marcel Proust
+kone-0081 [Bytte bana] Vad studerade Henri Matisse i Paris innan han började måla under en sjukdomstid? | 0) Teologi / 1) Kemi / 2) Medicin / 3) Juridik
+kone-0082 [Under kjolen] Varför bar Frida Kahlo ofta långa kjolar? | 0) För att hedra sin farmor / 1) För att skydda sig mot solen / 2) För att hennes lärare krävde det / 3) För att dölja ett smalt ben
+kone-0083 [Målad sorg] Vem fick Edvard Munch att måla Det sjuka barnet? | 0) En granne i Paris / 1) Hans döda syster / 2) Hans dotter / 3) Henrik Ibsens son
+kone-0084 [Guld i släkten] Vad arbetade Gustav Klimts far med? | 0) Bokhandel / 1) Guldgravyr / 2) Bankaffärer / 3) Fiolbygge
+kone-0085 [Surrealistens vardag] Vad försörjde sig René Magritte på under 1920-talet, vid sidan av reklamteckning? | 0) Undervisning i latin / 1) Arbete som lokförare / 2) Försäljning av hattar / 3) Arbete på en tapetfabrik
+kone-0086 [Damm i lungorna] Vad tvingades Amedeo Modigliani ge upp för att dammet skadade hans lungor? | 0) Pastellmåleri / 1) Kolteckning / 2) Skulptur / 3) Mosaik
+kone-0087 [Selfiekungen] Vilket motiv målade Rembrandt över hundra gånger? | 0) Sig själv / 1) Väderkvarnar / 2) Amsterdams hamn / 3) Sin hustru
+kone-0088 [Få men berömda] Ungefär hur många målningar av Johannes Vermeer känner man som mest till? | 0) 180 / 1) 37 / 2) 12 / 3) 450
+kone-0089 [Två jobb] Vad arbetade barockmålaren Peter Paul Rubens som vid sidan av konsten? | 0) Diplomat / 1) Astronom / 2) Läkare / 3) Bryggare
+kone-0090 [Våldsam mästare] Varför lämnade Caravaggio Rom och kunde aldrig komma tillbaka? | 0) Han hade dömts till döden / 1) Han hade fått ett slott på Kreta / 2) Han hade blivit blind / 3) Han hade gått i kloster i Spanien
+kone-0091 [Heliga från gatan] Vilka fick ofta stå modell för helgonen i Caravaggios målningar? | 0) Kungligheter / 1) Munkar / 2) Vanligt folk / 3) Hans egna barn
+kone-0092 [Skissat i förväg] Vilken av dessa uppfinningar beskrev Leonardo da Vinci i sina anteckningsböcker? | 0) En skrivmaskin / 1) En ångmaskin / 2) En dykardräkt / 3) En kompass
+kone-0093 [Rätt titel, tack] Vilken yrkestitel föredrog Michelangelo framför målare? | 0) Arkitekt / 1) Guldsmed / 2) Poet / 3) Skulptör
+kone-0094 [På bålet] Vad gjorde Sandro Botticelli med flera av sina mytologiska tavlor på 1490-talet? | 0) Grävde ner dem / 1) Brände dem / 2) Sålde dem till påven / 3) Målade om dem till landskap
+kone-0095 [Smeknamn i Venedig] Vad betyder målaren Tintorettos smeknamn? | 0) Den tyste munken / 1) Den vänsterhänte / 2) Den lille färgaren / 3) Den store mästaren
+kone-0096 [Tyst värld] Vilket sinne förlorade den spanske målaren Francisco de Goya? | 0) Hörseln / 1) Luktsinnet / 2) Synen / 3) Känseln
+kone-0097 [Hos far i verkstan] Vilket yrke började Albrecht Dürer lära sig av sin far? | 0) Skomakare / 1) Bagare / 2) Apotekare / 3) Guldsmed
+kone-0098 [Mästare på dis] Vad har den engelske målaren William Turner kallats? | 0) Molnens härskare / 1) Hästarnas vän / 2) Ljusets konstnär / 3) Mörkrets furste
+kone-0099 [Aldrig för sent] I vilken ålder började den amerikanska konstnären Grandma Moses måla? | 0) I 40-årsåldern / 1) Som femåring / 2) I 20-årsåldern / 3) I 70-årsåldern
+kone-0100 [Familjens förhoppning] Vad ville Joan Mirós föräldrar att sonen skulle bli? | 0) Officer / 1) Präst / 2) Läkare / 3) Affärsman
+kone-0101 [Tacksam kejsare] Vad fick målaren Tizian av kejsar Karl V efter ett lyckat porträtt? | 0) Ett palats i Rom / 1) En adelstitel / 2) En egen provins / 3) Ett handelsskepp
+kone-0102 [Kritor av pulver] Vilken målarteknik utförs med torra färgkritor av pulver? | 0) Akvarell / 1) Akryl / 2) Pastell / 3) Tempera
+kone-0103 [Vattenfärg med täckning] Vad skiljer gouache från akvarell? | 0) Färgen är täckande / 1) Färgen löses i olja / 2) Färgen är självlysande / 3) Färgen saknar pigment
+kone-0104 [Från ugn till papper] Vilket träd ger oftast grenarna som bränns till konstnärers ritkol? | 0) Björk / 1) Gran / 2) Ek / 3) Pil
+kone-0105 [Snabb som blixten] Vilken egenskap skiljer särskilt akrylfärg från oljefärg? | 0) Den luktar viol / 1) Den blir aldrig torr / 2) Den torkar snabbt / 3) Den kan bara användas på glas
+kone-0106 [Tjockt lager] Vad innebär måleritekniken impasto? | 0) Motivet målas i spegelvänd form / 1) Bilden målas på ett rakat skinn / 2) Färgen läggs på mycket tjockt / 3) Duken viks före målningen
+kone-0107 [Femtio nyanser] Vad kännetecknar en målning i grisailleteknik? | 0) Den saknar ram / 1) Den är målad på siden / 2) Den går i gråtoner / 3) Den lyser i mörkret
+kone-0108 [Skrapa fram] Hur gör man mönstret i tekniken sgraffito? | 0) Klistrar fast glasbitar / 1) Skrapar i det översta färglagret / 2) Häller vax på en duk / 3) Trycker med en potatis
+kone-0109 [På torra väggen] Hur är putsen när man målar en väggmålning al secco? | 0) Glödande het / 1) Frusen / 2) Torr / 3) Fuktig
+kone-0110 [Antikens tavlor] Vilket smält ämne binder färgen i den antika måleritekniken enkaustik? | 0) Vax / 1) Socker / 2) Tenn / 3) Harts från myrra
+kone-0111 [Frätande konst] Vad använder konstnären för att få fram bilden i plåten vid etsning? | 0) Is / 1) Mjölk / 2) Lim / 3) Syra
+kone-0112 [Fett mot vatten] Vilken grafisk teknik bygger på att fett och vatten stöter bort varandra? | 0) Etsning / 1) Kopparstick / 2) Litografi / 3) Träsnitt
+kone-0113 [Bara en gång] Hur många likadana tryck ger grafiktekniken monotypi? | 0) Exakt tio / 1) Ett enda / 2) Hundra / 3) Obegränsat många
+kone-0114 [Från mörker till ljus] Vad är det som arbetas fram ur plåten i grafiktekniken mezzotint? | 0) Ramen / 1) Bokstäverna / 2) De röda tonerna / 3) De ljusa partierna
+kone-0115 [Före första penseldraget] Vad gör en konstnär med gesso? | 0) Limmar fast bladguld på staffliet / 1) Grundar duken / 2) Lackar ramen / 3) Tvättar penslarna
+kone-0116 [Sista lagret] Vad kallas det färglösa lack som skyddar en färdig oljemålning? | 0) Emalj / 1) Fernissa / 2) Betsa / 3) Gesso
+kone-0117 [Slö med flit] Varför har en palettkniv en slö egg? | 0) För att kunna slicka av den / 1) För att färgen ska torka fortare / 2) För att inte skada paletten / 3) För att väga så lite som möjligt
+kone-0118 [Avslappnad pose] Var vilar tyngden på en skulptur som står i kontrapost? | 0) På båda händerna / 1) På ena benet / 2) På en käpp / 3) På knäna
+kone-0119 [Utan huvud och armar] Vad föreställer en skulptur som kallas torso? | 0) Ett par händer / 1) Ett lejon / 2) En krans / 3) En överkropp
+kone-0120 [Mindre variant] Vad kallas en liten skulptur av en person i helfigur? | 0) Byst / 1) Obelisk / 2) Statyett / 3) Relief
+kone-0121 [Förlorat med flit] Vad smälter och rinner ut när man gjuter brons med tekniken cire perdue? | 0) En sockertopp / 1) En vaxmodell / 2) En isbit / 3) En blykula
+kone-0122 [Ålderstecken] Vad kallas den gröna ärgen på gamla kopparstatyer och andra ålderstecken på ytor? | 0) Emalj / 1) Fernissa / 2) Glasyr / 3) Patina
+kone-0123 [Upphöjt] Vad kallas en skulpterad bild som höjer sig från en platt bakgrund? | 0) Fresk / 1) Mosaik / 2) Relief / 3) Byst
+kone-0124 [Hopfällbar konst] Hur många delar består en diptyk av? | 0) Fyra / 1) Sex / 2) Tre / 3) Två
+kone-0125 [Bildväggen] Vad kallas väggen med ikoner som avskiljer koret i en ortodox kyrka? | 0) Ikonostas / 1) Mandorla / 2) Predikstol / 3) Altarskåp
+kone-0126 [Röd, inte liten] Vad syftade ordet miniatyr på från början? | 0) En smal pensel / 1) Ett halvt mått / 2) Ett litet barn / 3) Den röda färgen mönja
+kone-0127 [Klippt och skuret] Vad lät Étienne de Silhouette pryda med svarta profilbilder, så att ordet silhuett föddes? | 0) Sin hatt / 1) Sina mynt / 2) Sitt slott / 3) Sina vagnar
+kone-0128 [Titta och teckna] Vad hade 1800-talets konstnärer en camera lucida till? | 0) Att torka oljefärg / 1) Att belysa en utställning / 2) Att teckna av ett motiv / 3) Att blanda färger
+kone-0129 [Där linjerna möts] Vad kallas platsen i en perspektivteckning där parallella linjer tycks mötas? | 0) Brännvidd / 1) Horisontell nod / 2) Mittaxel / 3) Flyktpunkt
+kone-0130 [Ovanifrån] Vad kallas en bild där man ser motivet snett uppifrån? | 0) Grodperspektiv / 1) Fågelperspektiv / 2) Centralperspektiv / 3) Fiskperspektiv
+kone-0131 [Vått i vått] Hur målar man när man målar alla prima? | 0) Allt i en omgång / 1) Enbart i svartvitt / 2) Med vänster hand / 3) Bara med fingrarna
+kone-0132 [Ångerns spår] Vad är ett pentimento i en målning? | 0) En synlig ändring / 1) En dold signatur / 2) Ett förfalskat datum / 3) En spricka i ramen
+kone-0133 [Småfolk i landskapet] Vad kallas små figurer som är till för att liva upp en landskapsmålning? | 0) Staffage / 1) Kartong / 2) Patina / 3) Predella
+kone-0134 [Runda kinder] Vad är en putto i konsten? | 0) En sovande hund / 1) En gammal vis man / 2) En krigare till häst / 3) Ett naket litet barn
+kone-0135 [Salt i luften] Vad är motivet i ett marinmåleri? | 0) Havet och fartyg / 1) Berg i dimma / 2) Mogen frukt / 3) Soldater till häst
+kone-0136 [Finast i salongen] Vilken genre räknades från 1600- till 1800-talet som den mest prestigefyllda i måleriet? | 0) Djurmåleri / 1) Landskap / 2) Stilleben / 3) Historiemåleri
+kone-0137 [Rund tavla] Vilken form har en målning som kallas tondo? | 0) Rund / 1) Kvadratisk / 2) Hjärtformad / 3) Trekantig
+kone-0138 [Inte för flytten] Vad är en kartong när konsthistoriker talar om Rafaels kartonger? | 0) En låda för penslar / 1) En pappram / 2) En förlaga i full storlek / 3) Ett färgprov på trä
+kone-0139 [Tidig tillgång] Vad kallas en person som med egna pengar stöder konstnärer? | 0) Kurator / 1) Kritiker / 2) Konservator / 3) Mecenat
+kone-0140 [Vårda tavlor] Vad kallas yrkespersonen som lagar och bevarar gamla konstverk? | 0) Kurator / 1) Konservator / 2) Mecenat / 3) Auktionist
+kone-0141 [Var har den varit?] Vad får man veta av ett konstverks proveniens? | 0) Vem som har ägt det / 1) Hur ramen är gjord / 2) Vad det väger / 3) Vilken väg konstnären tog till jobbet
+kone-0142 [I mästarens anda] Vad är en pastisch? | 0) Ett verk utan titel / 1) En ofullbordad skiss / 2) En målning på glas / 3) Ett verk i en äldre stil
+kone-0143 [Smaklöst men älskat] Vilket ord används om sötsliskig, massproducerad konst av dålig kvalitet? | 0) Avantgarde / 1) Pastisch / 2) Kitsch / 3) Vintage
+kone-0144 [Med barnaögon] Vad försöker en konstnär inom naivismen återfå? | 0) Barnets sätt att se / 1) Medeltidens teknik / 2) Förmågan att måla exakt / 3) Minnet av sina drömmar
+kone-0145 [Som ett foto] Vad utgår målare inom fotorealismen oftast från? | 0) Skulpturer / 1) Slumpen / 2) Drömmar / 3) Fotografier
+kone-0146 [Snabb skiss] Vad tecknar man när man tecknar kroki? | 0) En levande modell / 1) En karta / 2) En drömd figur / 3) En skål med frukt
+kone-0147 [Helgonsken] Vad har gett namn åt den spetsiga ljusglorian mandorla? | 0) Mandeln / 1) Månen / 2) Mantelns veck / 3) Flamman
+kone-0148 [På bondens vägg] Vad visade de målade bonaderna från Småland och Halland oftast? | 0) Exotiska djur / 1) Bibliska motiv / 2) Kungaporträtt / 3) Skepp
+kone-0149 [Taket fullt av bilder] Vad är Albertus Pictor känd för att ha målat i Mälardalen på 1400-talet? | 0) Skeppssköldar / 1) Kungliga porträtt / 2) Kyrkor / 3) Vägvisare
+kone-0150 [Profeterna i Paris] Vad betyder namnet på den franska konstnärsgruppen Les Nabis, hämtat från hebreiska? | 0) De fria / 1) Trädgårdsmästarna / 2) Lärlingarna / 3) Profeterna
+kone-0151 [Tunnare än tunnast] Hur gör man metallen när man tillverkar bladguld? | 0) Hamrar ut den / 1) Fryser den / 2) Löser upp den i vin / 3) Maler den till mjöl
+kone-0152 [Hål i väggen] Hur hamnar bilden i en camera obscura, som bland andra Canaletto använde för sina skisser? | 0) Med rött sken / 1) Upp och ned / 2) I dubbel storlek / 3) I svartvitt
+kone-0153 [Bort med strecket] Vem uppfann radergummit på 1770-talet? | 0) James Watt / 1) Isaac Newton / 2) Joseph Priestley / 3) Carl von Linné
+kone-0154 [Blått med många namn] Vilket land har gett ett annat namn åt pigmentet berlinerblått? | 0) Böhmen / 1) Preussen / 2) Bayern / 3) Ryssland
+kone-0155 [Vitast på paletten] Vilket vitt pigment kom på 1900-talet snabbt att ersätta giftigt blyvitt vid utvändig målning? | 0) Pärlvitt / 1) Kalkvitt / 2) Silvervitt / 3) Titanvitt
+kone-0156 [Udda ingrediens] Vad sades färgen indiskt gult vara gjord av, enligt en obekräftad berättelse? | 0) Lejonhår / 1) Mosade bananer / 2) Urin från kor / 3) Pressade bin
+kone-0157 [Svart på vitt] Vad består det svarta pigmentet kimrök av? | 0) Svart sand / 1) Sot / 2) Lakrits / 3) Bläckfiskbläck
+kone-0158 [Namnet ljuger] Vad görs dagens elfenbenssvart av i stället för elefantbetar? | 0) Djurben / 1) Kolsvart marmor / 2) Ebenholts / 3) Musselskal
+kone-0159 [Blått krossat] Vad är det gamla blå pigmentet smalt gjort av? | 0) Fjärilsvingar / 1) Torkade blåbär / 2) Blå lera / 3) Krossat glas
+kone-0160 [Rakt uppifrån] Vad betyder det latinska ordet caelum, som gett konstnärsfärgen coelinblått dess namn? | 0) Hav / 1) Himmel / 2) Blåklint / 3) Is
+kone-0161 [Mannen bakom tuben] Vilken flamländsk porträttmålare har gett namn åt en mörkbrun konstnärsfärg? | 0) Peter Paul Rubens / 1) Frans Snyders / 2) Jan van Eyck / 3) Anthonis van Dyck
+kone-0162 [Kejserlig sten] Vilken färg har gett bergarten porfyr dess namn? | 0) Grönt / 1) Guld / 2) Purpur / 3) Svart
+kone-0163 [På spännramen] Vilka två växtfibrer görs målarduk oftast av? | 0) Bambu och nässla / 1) Jute och kokos / 2) Lin och bomull / 3) Hampa och sisal
+kone-0164 [Puff på färgen] Vad drivs en airbrush av? | 0) Magneter / 1) Tryckluft / 2) En fotpedal / 3) Ånga
+kone-0165 [Omöjliga figurer] Vilket skolämne var M.C. Escher inte särskilt bra i, trots sina matematiska bilder? | 0) Geografi / 1) Matematik / 2) Teckning / 3) Historia
+kone-0166 [Titta upp!] Vem fick först syn på djurmålningarna i taket i grottan Altamira 1879? | 0) En fransk general / 1) En åttaårig flicka / 2) En präst / 3) En herde
+kone-0167 [Hemma vid teven] Vilka oväntade gäster kunde Bob Ross ha med sig i sitt målarprogram? | 0) Papegojor / 1) Ponnyer / 2) Ormar / 3) Ekorrar
+kone-0168 [Klapp för tur] Ungefär hur hög är Stockholms lilla skulptur Järnpojke, som tittar på månen? | 0) En meter / 1) Fem millimeter / 2) En och en halv meter / 3) 15 centimeter
+kone-0169 [Störst av alla] I vilken stad står en 13 meter hög dalahäst av betong? | 0) Västerås / 1) Avesta / 2) Gävle / 3) Karlstad
+kone-0170 [Våga sticka in handen] Vad händer enligt legenden med lögnaren som sticker handen i stenmasken Sanningens mun i Rom? | 0) Det börjar regna / 1) Rösten försvinner / 2) Handen blir till guld / 3) Masken biter av den
+kone-0171 [Sena tillägg] Vad lades till på Roms berömda skulptur av en varghona först omkring år 1500? | 0) Tvillingpojkarna / 1) Ett par vingar / 2) En krona / 3) Vargens svans
+kone-0172 [Inte vad namnet säger] På vilket tyg är den medeltida Bayeuxtapeten broderad? | 0) Linne / 1) Bomull / 2) Siden / 3) Sammet
+kone-0173 [Snäll lieman] Vilken gestalt framställs som välvillig på finländaren Hugo Simbergs målning från 1896? | 0) Vintern / 1) Näcken / 2) Döden / 3) Drottningen
+kone-0174 [Bakom masken] Vad var Rrose Sélavy för Marcel Duchamp? | 0) Hans kvinnliga alter ego / 1) Hans favoritkafé / 2) Hans första tavla / 3) Hans hund
+kone-0175 [Julens tecknare] Vilken författares berättelse om Lille Vigg gav Jenny Nyström chansen att teckna sina första tomtar? | 0) Selma Lagerlöfs / 1) Zacharias Topelius / 2) Viktor Rydbergs / 3) August Strindbergs
+kone-0176 [Med stora öron] Vilken seriefigur återkommer ständigt i Lasse Åbergs konst? | 0) Snobben / 1) Bamse / 2) Kalle Anka / 3) Musse Pigg
+kone-0177 [Kusligt uppdrag] Vad fick Marie Tussaud i uppdrag att göra under franska revolutionen, innan hon blev känd för sina vaxfigurer? | 0) Kungakronor / 1) Falska sedlar / 2) Kanoner / 3) Dödsmasker
+kone-0178 [Vänster blir höger] Varför kan högerhänta konstnärer se vänsterhänta ut på sina självporträtt? | 0) De har bytt hand för skojs skull / 1) Färgen har torkat snett / 2) De har målat av en spegel / 3) Duken har hängts upp och ned
+kone-0179 [En bild av någon] Vad kallas en bild som visar en bestämd person, ofta med tonvikt på ansiktet? | 0) Landskap / 1) Stilleben / 2) Relief / 3) Porträtt
+kone-0180 [Rysk ikonmästare] Vilka gäster hos Abraham visar Andrej Rubljovs mest berömda ikon? | 0) Änglar / 1) Herdar / 2) Apostlar / 3) Kungar
+kone-0181 [Pris på stranden] Vad har man sedan 1983 tävlat om att bygga i Falsterbo? | 0) Lådbilar / 1) Vassbåtar / 2) Sandslott / 3) Drakar
+kone-0182 [Riktig kjol] Vad bar Edgar Degas skulptur av en fjortonårig flicka, något som ansågs mycket realistiskt? | 0) Äkta balettkläder / 1) En vinterkappa / 2) Skridskor / 3) En guldkrona
+kone-0183 [Skottet i ateljén] Vad utsattes Andy Warhol för i sin studio 1968? | 0) Han blev kidnappad / 1) Han blev elchockad / 2) Han blev skjuten / 3) Han blev bestulen på allt
+kone-0184 [Innan popkonsten] Vad försörjde sig Andy Warhol på när han var ny i New York? | 0) Reklamteckning / 1) Boxning / 2) Pianospel / 3) Taxikörning
+kone-0185 [Ny fas, nytt namn] Vad bytte den japanske konstnären Hokusai flera gånger under livet? | 0) Skrivhand / 1) Religion / 2) Hemland / 3) Namn
+kone-0186 [Små båtar, stor våg] Vad syns i bakgrunden på det berömda japanska träsnittet av en jättevåg? | 0) En vulkanö i utbrott / 1) Tokyos slott / 2) En stor drake / 3) Berget Fuji
+kone-0187 [Djurens porträttör] Vad målade 1800-talskonstnären Rosa Bonheur helst? | 0) Skepp / 1) Fruktfat / 2) Djur / 3) Kungligheter
+kone-0188 [Målare vid hovet] Vilken drottning hade Élisabeth Vigée Le Brun som hovmålare? | 0) Marie Antoinette / 1) Drottning Kristina / 2) Anne Boleyn / 3) Katarina av Aragonien
+kone-0189 [Konst på löpande band] Vilket motiv är typiskt för det som kallas hötorgskonst? | 0) En älg i solnedgång / 1) En svart kvadrat / 2) Smältande klockor / 3) En soppburk
+kone-0190 [Första teckningen] Vad kallas barns ritade gubbar där benen sitter direkt på huvudet? | 0) Streckgubbar / 1) Pratbubblor / 2) Huvudfotingar / 3) Tummetottar
+kone-0191 [Värld i en låda] Vad kallas en scen med föremål framför en målad bakgrund, som ofta visas på museer? | 0) Mobil / 1) Kollage / 2) Diorama / 3) Mosaik
+kone-0192 [Lysande pelare] På vilket torg i Stockholm står Edvin Öhrströms 37 meter höga glaspelare? | 0) Sergels torg / 1) Medborgarplatsen / 2) Hötorget / 3) Stureplan
+kone-0193 [Hemma hos Vincent] Vilket rum i sitt hus i Arles gjorde Vincent van Gogh till motiv för tre berömda tavlor? | 0) Badrummet / 1) Vinkällaren / 2) Köket / 3) Sovrummet
+kone-0194 [Mörka vingar] Vilka fåglar flyger över det gula vetefältet i en av Vincent van Goghs allra sista tavlor? | 0) Måsar / 1) Örnar / 2) Kråkor / 3) Svanar
+kone-0195 [Kronan på verket] Vem får kronan av Napoleon i Jacques-Louis Davids jättemålning av kröningen 1804? | 0) Hans hustru / 1) Hans bror / 2) Påven / 3) Hans mor
+kone-0196 [Hjälp på vägen] Vilka bär båren i Hugo Simbergs Den sårade ängeln? | 0) Två munkar / 1) Två änglar / 2) Två soldater / 3) Två pojkar
+kone-0197 [Skål i trädgården] Vem målade Hipp, hipp, hurra!, där konstnärerna i Skagen firar runt ett bord? | 0) Vilhelm Hammershøi / 1) L.A. Ring / 2) Christen Købke / 3) P.S. Krøyer
+kone-0198 [Smickrande vinkel] Vad dolde Anthonis van Dyck genom att måla den engelske kungen Karl I snett nedifrån? | 0) Att kungen skelade / 1) Att kungen haltade / 2) Att kungen var kort / 3) Att kungen var flintskallig
+kone-0199 [Efter skörden] Vad gör de fattiga kvinnorna i Jean-François Millets berömda målning från 1857? | 0) Bakar bröd / 1) Tvättar kläder i en å / 2) Samlar kvarlämnad säd / 3) Mjölkar kor
+kone-0200 [Utsikt med dimma] Hur ser man mannen i den tyska målningen Vandraren över dimhavet? | 0) Som en skugga / 1) Uppifrån / 2) Bakifrån / 3) I spegelbild
+kone-0201 [Tungt på bröstet] Vad sitter på den sovande kvinnans bröst i Johann Heinrich Füsslis målning Nattmaran? | 0) En dödskalle / 1) En liten demon / 2) En svart katt / 3) En uggla
+kone-0202 [Titta in till oss] Vad heter Carl Larssons bok från 1899 med akvareller av familjens hus i Sundborn? | 0) Vår gård / 1) Solsidan / 2) Mitt liv / 3) Ett hem
+kone-0203 [I trapphallen] Vem rider in i Stockholm på Carl Larssons jättelika målning i Nationalmuseum? | 0) Karl XIV Johan / 1) Karl XII / 2) Gustav Vasa / 3) Gustav II Adolf
+kone-0204 [Nere vid ramen] Vilka befinner sig längst ned på Rafaels Sixtinska madonnan? | 0) Tre lamm / 1) En drake och en riddare / 2) Två sovande munkar / 3) Två änglalika småbarn
+kone-0205 [Pojkar emellan] Vad klappar Jesus och Johannes döparen som små på en Madonnamålning av Rafael från 1506? | 0) Ett lamm / 1) En liten fågel / 2) En kattunge / 3) En åsna
+kone-0206 [Räddad av ett misstag] Varför fick den antika ryttarstatyn av Marcus Aurelius i Rom stå kvar när andra förstördes? | 0) Den troddes visa Konstantin / 1) Den var för tung att flytta / 2) Den ansågs bringa tur / 3) Den låg gömd i en källare
+kone-0207 [Liten men uråldrig] Ungefär hur hög är stenåldersfiguren Venus från Willendorf? | 0) Två meter / 1) 80 centimeter / 2) 11 centimeter / 3) Två millimeter
+kone-0208 [Fickornas frånvaro] Vad saknade den japanska herrkimonon, så att män behövde de små skulpterade knapparna netsuke? | 0) Bälte / 1) Fickor / 2) Krage / 3) Ärmar
+kone-0209 [Staty med otur] Vilken fotbollsspelare fick 2019 en tre meter hög staty i Malmö, som snart vandaliserades? | 0) Zlatan Ibrahimović / 1) Markus Rosenberg / 2) Bo Larsson / 3) Henrik Larsson
+kone-0210 [Hugger till] Vad skapar en bildhuggare? | 0) Tapeter / 1) Serietidningar / 2) Skulpturer / 3) Fotografier
+kone-0211 [Första, andra, tredje] Vem får köpa tavlan på en konstauktion? | 0) Den som bjuder högst / 1) Den som drar rätt lott / 2) Den som konstnären väljer / 3) Den som kommer först
+kone-0212 [Cirkeln sluts] Vad betyder ordet mandala, namnet på ett mönster inom hinduism och buddhism? | 0) Himmel / 1) Bön / 2) Cirkel / 3) Blomma
+kone-0213 [Finaste spetsen] Vilket djurs hår används i akvarellpenslar av finaste kvalitet? | 0) Mårdens / 1) Lejonets / 2) Hästens / 3) Kaninens
+kone-0214 [Kristaller på papper] Vad kan akvarellmålare strö på den halvtorra färgen för att få mönster? | 0) Grovt salt / 1) Mjöl / 2) Strösocker / 3) Kaffesump
+kone-0215 [Kanin på väggen] Vad använder man för att forma djuren i den enklaste sortens skuggspel? | 0) Sand / 1) Händerna / 2) Tyg / 3) Speglar
+kone-0216 [Frukten först] Vilken frukt har gett namn åt färgen orange? | 0) Persika / 1) Mango / 2) Aprikos / 3) Apelsin
+kone-0217 [Ljusare än ljusast] Vilken färg är rosa en ljus variant av? | 0) Brun / 1) Gul / 2) Röd / 3) Blå
+kone-0218 [Mellan två färger] Mellan vilka två färger ligger lila? | 0) Rött och gult / 1) Rött och blått / 2) Svart och vitt / 3) Gult och grönt
+kone-0219 [Tant Gredelins ton] Vilket gammalt ord betyder ungefär lila? | 0) Gredelin / 1) Karmosin / 2) Ockra / 3) Beige
+kone-0220 [Fyra vänner i kloaken] Vilken renässanskonstnär har inte gett namn åt någon av Ninja Turtles? | 0) Michelangelo / 1) Donatello / 2) Botticelli / 3) Leonardo da Vinci
+kone-0221 [Smeknamn i Chicago] Vad kallas den blanka skulpturen Cloud Gate i folkmun? | 0) Spegeln / 1) Droppen / 2) Bönan / 3) Ägget
+kone-0222 [Hitta felet] Vilken av dessa berömda tavlor är inte målad av Vincent van Gogh? | 0) Skriet / 1) Stjärnenatt / 2) Solrosor / 3) Potatisätarna
+kone-0223 [Inte på duk] Vilket av dessa berömda verk är en skulptur? | 0) Skriet / 1) Nattvakten / 2) Guernica / 3) Tänkaren
+kone-0224 [En av fyra är skulptör] Vilken av dessa franska konstnärer var framför allt skulptör? | 0) Claude Monet / 1) Paul Cézanne / 2) Auguste Rodin / 3) Auguste Renoir
+kone-0225 [Fritid med pensel] Vilken brittisk premiärminister var en flitig amatörmålare? | 0) Winston Churchill / 1) Clement Attlee / 2) Margaret Thatcher / 3) Tony Blair
+kone-0226 [Kunglig illustratör] Vilken regent illustrerade en dansk utgåva av Sagan om ringen under pseudonym? | 0) Margrethe II / 1) Elizabeth II / 2) Beatrix / 3) Harald V
+kone-0227 [Mörk höst på Vättern] Hur omkom sagokonstnären John Bauer 1918? | 0) Vid en fartygsolycka / 1) I en hotellbrand / 2) Vid en jaktolycka / 3) I en tågkrasch
+kone-0228 [Mer än böcker] Vilken svensk författares målningar kan i dag säljas för miljoner på auktion? | 0) Hjalmar Söderbergs / 1) Selma Lagerlöfs / 2) Verner von Heidenstams / 3) August Strindbergs
+kone-0229 [Över gräset] Hur tar sig kvinnan fram över fältet i den amerikanska målningen Christinas värld? | 0) Hon dansar / 1) Hon släpar sig / 2) Hon rider / 3) Hon cyklar
+kone-0230 [Syskon i konsten] Vad är Carl Milles särskilt känd för att ha skapat? | 0) Glasvaser / 1) Serietidningar / 2) Fontäner / 3) Operor
+kone-0231 [Rätt i det våta] Vad är en fresk målad på? | 0) Pergament / 1) Glas / 2) Siden / 3) Fuktig puts
+kone-0232 [Skrivet i sten] Vad gör graffitimålare oftast sina verk med? | 0) Tuschpennor / 1) Akvarellpenslar / 2) Vaxkritor / 3) Sprejburkar
+kone-0233 [Strålande krona] Hur många pikar har Frihetsgudinnan på sin krona? | 0) Tio / 1) Tolv / 2) Fem / 3) Sju
+kone-0234 [De första strecken] Vad kallas de allra första teckningarna som små barn gör? | 0) Ornament / 1) Skisser / 2) Siluetter / 3) Klotter
+kone-0235 [Konstnärens hemland] Från vilket land kom målaren Vincent van Gogh? | 0) Tyskland / 1) Belgien / 2) Nederländerna / 3) Danmark
+kone-0236 [Konstnärens hemland] Från vilket land kom målaren Edvard Munch? | 0) Sverige / 1) Finland / 2) Norge / 3) Danmark
+kone-0237 [Alldeles ren] Vilken färg har helt ren marmor? | 0) Rosa / 1) Grön / 2) Svart / 3) Vit
+kone-0238 [Bränd lera] Vilket ämne avgör om terrakotta blir röd, brun eller gul? | 0) Silver / 1) Kritpulver / 2) Järnoxid / 3) Salt
+kone-0239 [Prick för prick] Vad betyder det franska ordet point, som gett pointillismen dess namn? | 0) Pensel / 1) Ljus / 2) Poäng i spel / 3) Punkt
+kone-0240 [Färger i ring] Vilken vetenskapsman ordnade 1704 spektrets färger i en cirkel? | 0) Albert Einstein / 1) Charles Darwin / 2) Isaac Newton / 3) Louis Pasteur
+kone-0241 [Hela namnet] Vad hette målaren Rembrandt i efternamn? | 0) van Eyck / 1) van Ruisdael / 2) van Dyck / 3) van Rijn
+kone-0242 [Hela namnet] Vilken renässanskonstnär hette Buonarroti i efternamn? | 0) Michelangelo / 1) Leonardo / 2) Rafael / 3) Donatello
+kone-0243 [Djupt i norska skogen] Vad är den norske konstnären Theodor Kittelsen främst känd för att ha avbildat, förutom natur? | 0) Kungar / 1) Storstäder / 2) Ångbåtar / 3) Sagoväsen
+kone-0244 [Som en låga] Vilket äldre svenskt ord betyder orange? | 0) Karmosin / 1) Blond / 2) Gredelin / 3) Brandgul
+kone-0245 [Mitt i bilden] Vem sitter och målar i mitten av Gustave Courbets jättetavla Ateljén? | 0) Hans dotter / 1) Napoleon III / 2) Courbet själv / 3) Claude Monet
+kone-0246 [Under stormig himmel] I vilken spansk stad bodde målaren El Greco från 1577 till sin död? | 0) Sevilla / 1) Barcelona / 2) Granada / 3) Toledo
+kone-0247 [Ur latinet] Vad betyder det latinska verb som har gett oss ordet skulptur? | 0) Stå stilla / 1) Måla om / 2) Blanda färg / 3) Hugga ut
+kone-0248 [Tre linjer räcker] Vad kallas en enkelt ritad figur där bara huvudet har någon bredd? | 0) Streckgubbe / 1) Silhuett / 2) Pratbubbla / 3) Karikatyr
+kone-0249 [Vackert stulen] Vad heter tavlan Mona Lisa på italienska? | 0) La Gioconda / 1) La Bella / 2) La Primavera / 3) La Fornarina
+kone-0250 [Långt hemifrån] Vad betyder smeknamnet El Greco, som en målare i Spanien fick? | 0) Den grå / 1) Greven / 2) Greken / 3) Den store

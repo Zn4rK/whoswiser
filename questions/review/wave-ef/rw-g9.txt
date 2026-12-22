@@ -1,0 +1,136 @@
+REWORD tvsf-0200: Vad skulle reportern egentligen filma i England när idén till Tipsextra föddes? | options: Rävjakt / Teproduktion / Vaktavlösning / Kapplöpning | correct: Rävjakt
+   GIVES AWAY tvsf-0199: Från vilket land kom fotbollen i det svenska tv-programmet Tipsextra? → England
+   note: Säger att Tipsextra hämtade material i England.
+REWORD tvsf-0228: Vilken westernhjälte var James Arness i 20 år innan han blev Zeb Macahan? | options: Ben Cartwright i Bonanza / Bret Maverick i Maverick / Matt Dillon i Krutrök / Zorro i Zorro | correct: Matt Dillon i Krutrök
+   GIVES AWAY tvsf-0067: Vad heter pionjären som James Arness spelar i westernserien Familjen Macahan? → Zeb
+   note: Skriver ut att James Arness blev Zeb Macahan.
+REWORD var-0036: Vilken nationalitet har Ernő Rubik, som patenterade Rubiks kub 1974? | options: Rysk / Tjeckisk / Ungersk / Polsk | correct: Ungersk
+   GIVES AWAY spee-0243: Under vilket årtionde uppfanns Rubiks kub? → 1970-talet
+   note: anger patentåret 1974
+REWORD vara-0021: Vad bär man ofta på huvudet efter att ha dragit en engelsk smällkaramell? | options: En papperskrona / En tomteluva / En mistelkrans / En ljuskrona | correct: En papperskrona
+   GIVES AWAY vare-0220: Hur öppnar man en brittisk smällkaramell vid julbordet? → Två personer drar i var sin ände
+   note: Avslöjar att man drar i smällkaramellen.
+REWORD vara-0252: Vilken söndag inleder stilla veckan före påsk? | options: Fastlagssöndagen / Palmsöndagen / Midfastosöndagen / Trefaldighetssöndagen | correct: Palmsöndagen
+   GIVES AWAY vare-0191: Vad heter veckan före påskdagen i kyrkans kalender? → Stilla veckan
+   note: Säger "stilla veckan före påsk".
+REWORD vare-0020: Vad betyder det franska uttryck som ligger bakom namnet på den danska julefterrätten risalamande? | options: Julens ris / Ris från Malta / Ris med mandel / Kall risgröt | correct: Ris med mandel
+   GIVES AWAY vara-0226: Vilken efterrätt med körsbärssås äter många danskar på julafton? → Risalamande
+   note: Namnger den danska julefterrätten risalamande.
+REWORD vare-0063: Vilket svenskt landskap förknippas främst med mårtensgåsen? | options: Dalarna / Medelpad / Gotland / Skåne | correct: Skåne
+   GIVES AWAY var-0142: Vilken fågel äter man traditionellt på mårtensafton? → Gås
+   note: Kopplar gåsen till mårtensafton.
+REWORD vare-0068: Vad var oväntat med den första kända lucian med ljus på huvudet, från 1820? | options: Det var i juli / Hon red på en häst / Hon var åttio år / Det var en man | correct: Det var en man
+   GIVES AWAY vara-0230: Vad bär lucian på huvudet i luciatåget? → En ljuskrona
+   note: Säger att lucian har ljus på huvudet.
+REWORD vare-0080: Vem kom på idén med den svenska majblomman 1907? | options: Kerstin Hesselgren / Beda Hallberg / Ellen Key / Elsa Brändström | correct: Beda Hallberg
+   GIVES AWAY varf-0028: Vad säljer svenska skolbarn i april för att hjälpa barn som behöver extra stöd? → Majblommor
+   note: Säger att det som säljs är majblomman.
+REWORD vare-0098: Vilka djur föreställer strutarna av tyg som vajar vid japanska hem på barnens dag den 5 maj? | options: Karpar / Drakar / Rävar / Tranor | correct: Karpar
+   GIVES AWAY vara-0113: Vilket datum firar Japan barnens dag, kodomo no hi? → 5 maj
+   note: Ger datumet 5 maj för barnens dag i Japan.
+REWORD vare-0100: Varför dansar man lejondans på kinesiska högtider? | options: För att lära barn om djur / För att fira en jaktseger / För att driva bort det onda / För att locka fram solen | correct: För att driva bort det onda
+   GIVES AWAY vara-0244: Vilket djur föreställer den kinesiska dansen sing si, som dansas på helgdagar? → Ett lejon
+   note: Säger att man dansar lejondans på kinesiska högtider.
+REWORD vare-0122: Varför blev Rudolfs röda mule plötsligt så användbar för tomten? | options: Polisen stoppade slädar utan lyse / Skorstenarna var släckta / Det var dimma på julafton / Tomten hade tappat glasögonen | correct: Det var dimma på julafton
+   GIVES AWAY vara-0205: Vad heter jultomtens ren med röd mule? → Rudolf
+   note: Nämner Rudolfs röda mule.
+REWORD vare-0123: Vad ställer franska barn av tradition fram till Père Noël i sina skor? | options: Vindruvor / Hö / Morötter / Kakor | correct: Morötter
+   GIVES AWAY vara-0218: Vem delar enligt sägen ut julklapparna i Frankrike? → Père Noël
+   note: Säger att franska barn väntar Père Noël.
+REWORD vare-0127: Hur många sidor har en dreidel, snurran som man spelar med vid chanukka? | options: Åtta / Tre / Sex / Fyra | correct: Fyra
+   GIVES AWAY vara-0154: Vilken leksak hör traditionellt till en judisk vinterhögtid? → En snurra
+   note: Säger att dreideln är en snurra vid chanukka.
+REWORD vare-0135: Vad är pan de muerto, som hör till de dödas dag i Mexiko? | options: Ett sött bröd / Ett vaxljus / En svart gryta / En stark soppa | correct: Ett sött bröd
+   GIVES AWAY vara-0040: I vilket land firas de dödas dag, Día de los Muertos, som en av de största högtiderna? → Mexiko
+   note: Säger att de dödas dag hör till Mexiko.
+REWORD vare-0139: Varför flyttades fars dag i Norden från juni till november? | options: Den krockade med midsommar / Den låg för nära mors dag / Kyrkan krävde det / Papporna jobbade i juni | correct: Den låg för nära mors dag
+   GIVES AWAY vara-0101: När firas fars dag i Sverige och övriga Norden? → Andra söndagen i november
+   note: Säger att fars dag i Norden ligger i november.
+REWORD vare-0146: Vad måste man göra med tomaten innan man kastar den på festivalen Tomatina i Spanien? | options: Mosa den / Skölja den / Skala den / Signera den | correct: Mosa den
+   GIVES AWAY vara-0090: Vad kastar deltagarna på varandra under festivalen Tomatina i Buñol? → Tomater
+   note: Säger att man kastar tomater på Tomatina.
+REWORD vare-0147: Varför flyttade Pamplona 1591 sin San Fermín-fest från oktober till juli? | options: Pesten kom på hösten / Vinet var inte klart / Tjurarna var för trötta / Vädret var för dåligt | correct: Vädret var för dåligt
+   GIVES AWAY vara-0091: I vilken stad springer folk framför tjurar under San Fermín-festivalen? → Pamplona
+   note: Kopplar Pamplona till San Fermín.
+REWORD vare-0189: Vad brukar svenska påskkärringar ge bort när de ber om godis? | options: Hemritade påskkort / Målade stenar / Kaffebönor / Små kvastar | correct: Hemritade påskkort
+   GIVES AWAY vara-0257: Vad klär sig barn i Sverige och Finland ut till vid påsk? → Påskkärringar
+   note: Nämner påskkärringar.
+REWORD vare-0195: Vad brukar danskarna låta brinna överst på bålet vid Sankt Hans? | options: En julgran / En häxa av papper / En halmbock / En gammal båt | correct: En häxa av papper
+   GIVES AWAY vara-0117: Vad kallas midsommar i Danmark och Norge? → Sankthans
+   note: Nämner att danskarna firar Sankt Hans vid midsommar.
+   GIVES AWAY vare-0089: Vad samlas man kring på midsommar i Norge och Danmark, i stället för en stång? → En stor eld
+   note: Säger att danskarna har bål vid Sankt Hans.
+REWORD vare-0216: Vilket djur rider den nederländska Sinterklaas på uppe på hustaken? | options: En svart bock / En vit häst / En grå åsna / En röd ren | correct: En vit häst
+   GIVES AWAY vara-0032: Vilket nederländskt namn är det amerikanska Santa Claus baserat på? → Sinterklaas
+   note: Nämner den nederländska Sinterklaas.
+REWORD vare-0224: Varför var varuhuschefen först skeptisk till Rudolfs röda nos i sagan från 1939? | options: Den kunde tolkas som fylla / Den liknade en konkurrents märke / Den var svår att trycka / Den skrämde hans dotter | correct: Den kunde tolkas som fylla
+   GIVES AWAY vara-0205: Vad heter jultomtens ren med röd mule? → Rudolf
+   note: Nämner Rudolfs röda nos.
+REWORD vare-0238: Vilket traditionellt plagg har många män på sig på Oktoberfest i München? | options: Kilt / Poncho / Träskor / Läderbyxor | correct: Läderbyxor
+   GIVES AWAY vara-0195: I vilken stad hålls Oktoberfest, världens största folkfest? → München
+   note: Säger Oktoberfest i München.
+REWORD vare-0239: När på dygnet springer tjurarna genom Pamplona under San Fermín-festivalen? | options: Vid midnatt / Klockan tolv på dagen / Klockan åtta på morgonen / Klockan sex på kvällen | correct: Klockan åtta på morgonen
+   GIVES AWAY vara-0091: I vilken stad springer folk framför tjurar under San Fermín-festivalen? → Pamplona
+   note: Säger att tjurarna springer genom Pamplona under San Fermín.
+REWORD vare-0241: Vilken tid på dygnet fastar muslimer under ramadan? | options: Från midnatt till klockan tolv / Från solnedgång till gryning / Från gryning till solnedgång / Hela dygnet | correct: Från gryning till solnedgång
+   GIVES AWAY vrl-0085: Under vilken månad i det islamiska året fastar muslimer? → Ramadan
+   note: Säger att muslimer fastar under ramadan.
+REWORD vare-0245: Varför kastar thailändarna vatten på varandra vid nyåret songkran? | options: För att väcka de sovande / För att börja året rena / För att vattna risfälten / För att släcka nyårselden | correct: För att börja året rena
+   GIVES AWAY vara-0058: Vad kastar man på varandra när Thailand firar nyåret Songkran? → Vatten
+   note: Säger att thailändarna kastar vatten vid songkran.
+REWORD vare-0247: Varför ville amerikanskan Sonora Smart Dodd hylla sin pappa med en egen dag 1910? | options: Han hade ensam fostrat sex barn / Han fyllde hundra år / Han var USA:s president / Han hade räddat en stad | correct: Han hade ensam fostrat sex barn
+   GIVES AWAY vara-0102: I vilket land har fars dag sitt ursprung på 1910-talet? → USA
+   note: Säger att en amerikanska tog initiativet till fars dag 1910.
+REWORD varf-0029: Vilken sjukdom gick pengarna från de första majblommorna 1907 till att bekämpa? | options: Polio / Difteri / Tuberkulos / Kolera | correct: Tuberkulos
+   GIVES AWAY varf-0028: Vad säljer svenska skolbarn i april för att hjälpa barn som behöver extra stöd? → Majblommor
+   note: Nämner majblommorna.
+REWORD varf-0057: Vad skiljer de finländska doktorshattarna från de svenska? | options: De saknar brätte / De är gjorda av halm / De har olika färger / De är spetsiga | correct: De har olika färger
+   GIVES AWAY varf-0056: Vad får en nybliven doktor sätta på huvudet vid promotionen? → En doktorshatt
+   note: Nämner doktorshattarna.
+REWORD varf-0093: Vilka ville dansken Grundtvig främst ge bildning med sin folkhögskola? | options: Bönder / Officerare / Präster / Köpmän | correct: Bönder
+   GIVES AWAY varc-0091: I vilket land grundades den första folkhögskolan 1844? → Danmark
+   note: Säger att dansken Grundtvig grundade folkhögskolan.
+REWORD vet-0022: Vad kallas processen där växter omvandlar ljusenergi till kemisk energi? | options: Fotosyntes / Transpiration / Fermentering / Osmos | correct: Fotosyntes
+   GIVES AWAY vete-0173: Vilka av dessa kan göra sin egen mat med hjälp av solljus? → Gröna växter
+   note: Säger att växter omvandlar ljusenergi.
+REWORD vetd-0073: Vilken amerikansk kemist, som också tog fram blyad bensin, syntetiserade freon 1928? | options: Wallace Carothers / Leo Baekeland / Thomas Midgley / Linus Pauling | correct: Thomas Midgley
+   GIVES AWAY vetf-0180: Vilken metall tillsattes förr i bensin för att motorer inte skulle knacka? → Bly
+   note: Säger blyad bensin.
+REWORD vetd-0075: Vilket år förbjöds tillsatsen tetraetylbly i bensin i Sverige? | options: 1975 / 1995 / 1985 / 2005 | correct: 1995
+   GIVES AWAY vetf-0180: Vilken metall tillsattes förr i bensin för att motorer inte skulle knacka? → Bly
+   note: Säger tetraetylbly i bensin.
+REWORD vete-0029: Vilket engelskt ord, som betyder tarvlig, anspelar namnet Ig Nobelpriset på? | options: Igneous / Ignorant / Ignoble / Ignite | correct: Ignoble
+   GIVES AWAY vetc-0100: Vad heter parodin på Nobelpriset som premierar rolig forskning? → Ig Nobelpriset
+   note: Nämner Ig Nobelpriset.
+REWORD vete-0105: Vad kallas det när en doktorand försvarar sin avhandling inför publik? | options: Promotion / Installation / Disputation / Examination | correct: Disputation
+   GIVES AWAY vete-0247: Vad måste man skriva för att bli doktor i till exempel historia eller fysik? → En avhandling
+   note: Säger att doktoranden försvarar sin avhandling.
+REWORD vete-0108: Vad gör en doktorand traditionellt med sin avhandling före disputationen vid svenska universitet? | options: Spikar upp den / Bränner den / Läser upp den i radio / Gräver ner den | correct: Spikar upp den
+   GIVES AWAY vete-0105: Vad kallas det när en doktorand försvarar sin avhandling inför publik? → Disputation
+   note: Nämner disputationen.
+   GIVES AWAY vete-0247: Vad måste man skriva för att bli doktor i till exempel historia eller fysik? → En avhandling
+   note: Säger att doktoranden har en avhandling.
+REWORD vete-0109: Vad kallas den som ska granska avhandlingen kritiskt och fråga ut författaren vid en disputation? | options: Rektor / Dekan / Opponent / Handledare | correct: Opponent
+   GIVES AWAY vete-0105: Vad kallas det när en doktorand försvarar sin avhandling inför publik? → Disputation
+   note: Nämner disputationen.
+REWORD vete-0180: Vad hos en verkningslös placebotablett kan påverka hur bra den tycks hjälpa? | options: Färgen / Vikten på burken / Årstiden / Tillverkningslandet | correct: Färgen
+   GIVES AWAY vete-0248: Vilken verksam medicin innehåller en placebotablett? → Ingen alls
+   note: Säger att placebotabletten är verkningslös.
+REWORD vete-0216: Vilket naturens rike räknade man förr med utöver växtriket och djurriket? | options: Mineralriket / Eldriket / Vattenriket / Himmelriket | correct: Mineralriket
+   GIVES AWAY vete-0078: I vilka två riken delade man länge in allt levande? → Djur och växter
+   note: Säger växtriket och djurriket.
+REWORD vete-0244: Hur många celler blir det av en när den delar sig på vanligt sätt? | options: Tre / Två / Tio / Fem | correct: Två
+   GIVES AWAY vete-0033: Hur förökar sig celler? → Genom att dela sig
+   note: Säger att cellen delar sig.
+REWORD vetf-0043: Vilken fråga ställer den antika berättelsen om Theseus skepp? | options: Kan en gud lyfta alla skepp? / Får man offra en för att rädda många? / Kan ett skepp vara på två platser? / Är det samma skepp när alla delar bytts ut? | correct: Är det samma skepp när alla delar bytts ut?
+   GIVES AWAY vete-0028: Vilket av dessa är ett känt tankeexperiment? → Theseusskeppet
+   note: Nämner Theseus skepp.
+REWORD vetf-0075: Vilket är det näst minsta perfekta talet, efter 6? | options: 28 / 36 / 12 / 24 | correct: 28
+   GIVES AWAY vetb-0098: Vilket är det minsta perfekta talet, lika med summan av sina delare utom sig självt? → 6
+   note: Säger att 6 är det minsta perfekta talet.
+REWORD vetf-0220: Vad kallas den andel som inte svarar på en enkät? | options: Avhopp / Bortfall / Stickprov / Underlag | correct: Bortfall
+   GIVES AWAY vete-0157: Vad kallas en undersökning där många personer får svara på samma frågor? → Enkät
+   note: Nämner ordet enkät.
+REWORD vrl-0052: Vilken aztekisk härskare sände gåvor till den spanske conquistadoren när denne kom till Mexiko? | options: Tízoc / Nezahualcóyotl / Moctezuma II / Itzcóatl | correct: Moctezuma II
+   GIVES AWAY hisf-0198: I vilket nuvarande land hade aztekerna sitt rike? → Mexiko
+   note: Säger att aztekernas härskare fanns i Mexiko.

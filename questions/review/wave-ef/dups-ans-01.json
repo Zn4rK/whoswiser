@@ -1,0 +1,41 @@
+{
+ "duplicates": [
+  {
+   "keep": "myte-0188",
+   "drop": "flaf-0170",
+   "note": "Both ask which date is Rome's birthday (21 April)."
+  },
+  {
+   "keep": "spea-0001",
+   "drop": "spee-0097",
+   "note": "Same fact: 16 chess pieces per player / 32 in total at the start."
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "kunf-0139",
+   "because_of": "kuna-0153",
+   "note": "Text says 'Albaniens kung Zog'."
+  },
+  {
+   "reword": "lite-0072",
+   "because_of": "lita-0285",
+   "note": "Text says Främlingen is Albert Camus's novel."
+  },
+  {
+   "reword": "spee-0233",
+   "because_of": "spea-0208",
+   "note": "Text states the 63-point bonus limit."
+  },
+  {
+   "reword": "vetf-0075",
+   "because_of": "vetb-0098",
+   "note": "Text states that 6 is the smallest perfect number ('näst minsta ... efter 6')."
+  },
+  {
+   "reword": "hisf-0154",
+   "because_of": "geob-0090",
+   "note": "Text names the Egyptian city Alexandria, named after Alexander."
+  }
+ ]
+}

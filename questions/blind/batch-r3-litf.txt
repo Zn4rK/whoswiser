@@ -1,0 +1,250 @@
+litf-0001 [Fortsättning följer] Vad kallas ett slut som lämnar hjälten mitt i faran så att publiken måste följa med i nästa del? | 0) Epilog / 1) Prolog / 2) Ramberättelse / 3) Cliffhanger
+litf-0002 [I bokhyllan] Vad kallas en bok som samlar dikter, noveller eller andra texter från olika håll? | 0) Antologi / 1) Trilogi / 2) Biografi / 3) Monografi
+litf-0003 [Räkna böckerna] Hur många delar har en tetralogi? | 0) Fem / 1) Tre / 2) Tio / 3) Fyra
+litf-0004 [På versfot] Hur många versfötter har en rad på hexameter? | 0) Sex / 1) Åtta / 2) Fyra / 3) Fem
+litf-0005 [På versfot] Vilken kroppsdel betyder det grekiska ord som gett namn åt versfoten daktyl? | 0) Finger / 1) Hjärta / 2) Fot / 3) Tunga
+litf-0006 [På versfot] Vilken versfot går från obetonad till betonad stavelse, som i ordet ”bevis”? | 0) Jamb / 1) Daktyl / 2) Anapest / 3) Troké
+litf-0007 [Känt namn] Vilken härskare handlade det franska versepos om som gav versmåttet alexandrin dess ursprung? | 0) Alexander den store / 1) Karl den store / 2) Ludvig XIV / 3) Julius Caesar
+litf-0008 [Shakespeares rytm] Vad saknas i blankvers, som Shakespeare ofta skrev på? | 0) Rytm / 1) Versrader / 2) Betonade stavelser / 3) Rim
+litf-0009 [Ur poesiboken] Vad kallas en grupp versrader i en dikt, ungefär som ett stycke i en vanlig text? | 0) Fotnot / 1) Kapitel / 2) Strof / 3) Akt
+litf-0010 [Ristat i sten] Var kunde man läsa de ursprungliga epigrammen i antikens Grekland? | 0) På teaterbiljetter / 1) I krigares sköldar / 2) I privata brev / 3) På monument och byggnader
+litf-0011 [Kort och kärnfullt] Vad kallas en kort och kärnfull tanke som formuleras ungefär som ett tänkespråk? | 0) Fabel / 1) Essä / 2) Krönika / 3) Aforism
+litf-0012 [Ur poesiboken] Vad gör poeten oftast i ett ode? | 0) Beskriver en resa / 1) Hyllar något eller någon / 2) Berättar en rolig historia / 3) Ställer en gåta
+litf-0013 [Ur poesiboken] Vilken stämning förknippas en elegi med? | 0) Vemod och sorg / 1) Högtidlig stolthet / 2) Uppsluppen glädje / 3) Ilska och hämnd
+litf-0014 [Litterära genrer] Var utspelar sig en typisk robinsonad? | 0) På en öde ö / 1) I en skola / 2) På en hästrygg / 3) Vid ett hov
+litf-0015 [Litterära genrer] Vad skildrar en bildningsroman? | 0) En ung människas väg till vuxenlivet / 1) Livet på ett universitet / 2) Hur en konstskatt räddas / 3) En lärares kamp mot okunskap
+litf-0016 [Litterära genrer] Vilken sorts maskiner driver tekniken i genren steampunk? | 0) Kärnreaktorer / 1) Ångmaskiner / 2) Dieselmotorer / 3) Kvantdatorer
+litf-0017 [Så berättar man] Vad kallas greppet att skriva som om läsaren befann sig inne i en persons huvud? | 0) Dramatisk ironi / 1) Dialog / 2) Allegori / 3) Inre monolog
+litf-0018 [Så berättar man] Vad kallas en huvudperson som saknar mod, styrka och andra klassiska hjältedrag men ändå väcker sympati? | 0) Antihjälte / 1) Berättare / 2) Statist / 3) Ärkefiende
+litf-0019 [Bakom kulisserna] Vad gör en spökskrivare? | 0) Rättar andras stavfel / 1) Skriver texter i någon annans namn / 2) Skriver bara skräckhistorier / 3) Översätter gamla handskrifter
+litf-0020 [Sant eller påhittat?] Vad kallas genren där författaren blandar sitt eget liv med påhittade inslag? | 0) Metafor / 1) Fanfiction / 2) Autofiktion / 3) Reportage
+litf-0021 [På engelska] Vad betyder egentligen pulp i pulp fiction, det engelska ordet för kiosklitteratur? | 0) Billig / 1) Hjärtslag / 2) Pappersmassa / 3) Fruktkött
+litf-0022 [Mord och mysterier] Vilken sorts berättelse kallas på engelska whodunnit? | 0) Agentthriller / 1) Kärleksroman / 2) Pusseldeckare / 3) Spökhistoria
+litf-0023 [Litterära genrer] Vilken bok av Helen Fielding fick genren chick lit att ta fart på 1990-talet? | 0) Bridget Jones dagbok / 1) Shopaholic / 2) Djävulen bär Prada / 3) Sex and the City
+litf-0024 [Något saknas] Vilken bokstav saknas helt i Georges Perecs roman Försvinna? | 0) E / 1) T / 2) A / 3) S
+litf-0025 [På scen] Vad gör de tävlande i en poetry slam? | 0) Gissar författare / 1) Läser baklänges / 2) Rimmar på engelska / 3) Framför egna dikter
+litf-0026 [På tyska] Vilket väder finns med i namnet på 1700-talsrörelsen Sturm und Drang, där den unge Goethe ingick? | 0) Åska / 1) Solsken / 2) Dimma / 3) Storm
+litf-0027 [Svenska poeter] Vilken svensk konstnär och poet skrev 1954 ett manifest för konkret poesi? | 0) Gunnar Ekelöf / 1) Öyvind Fahlström / 2) Sonja Åkesson / 3) Bengt Emil Johnson
+litf-0028 [Bokens historia] Vilken äldre bokform konkurrerades ut av kodexen, föregångaren till våra inbundna böcker? | 0) Runstaven / 1) Lertavlan / 2) Vaxtavlan / 3) Bokrullen
+litf-0029 [Bokens historia] Vad har man gjort med texten på en palimpsest? | 0) Skrivit den med guldbläck / 1) Skrapat bort den och skrivit en ny / 2) Bränt in den i läder / 3) Kodat den med chiffer
+litf-0030 [På engelska] Vad betyder det engelska ord som gett pocketboken dess namn? | 0) Papper / 1) Ficka / 2) Mjuk / 3) Resa
+litf-0031 [Bokförlag] Vilken fågel har gett namn åt det brittiska förlag som gjorde billiga pocketböcker populära på 1930-talet? | 0) Ugglan / 1) Papegojan / 2) Pingvinen / 3) Svanen
+litf-0032 [I gamla böcker] Var i en gammal bok ska man leta efter kolofonen, med uppgifter om tryckaren? | 0) På första sidan / 1) Mitt i boken / 2) I slutet / 3) På ryggen
+litf-0033 [Ur läroboken] Var på boksidan står en fotnot? | 0) Mitt i texten / 1) Längst upp / 2) I ytterkanten / 3) Längst ner
+litf-0034 [Böcker på nätet] Vad arbetar Project Gutenberg med? | 0) Att översätta Bibeln / 1) Att bygga skolbibliotek / 2) Att lägga ut gamla böcker gratis på nätet / 3) Att restaurera tryckpressar
+litf-0035 [Böcker på nätet] Vid vilket svenskt universitet drivs Projekt Runeberg, som lägger ut äldre nordisk litteratur på nätet? | 0) Lunds universitet / 1) Uppsala universitet / 2) Umeå universitet / 3) Linköpings universitet
+litf-0036 [Förbjudna böcker] Vilken tysk 1800-talspoet varnade för att den som bränner böcker till slut även bränner människor? | 0) Heinrich Heine / 1) Theodor Storm / 2) Friedrich Hölderlin / 3) Eduard Mörike
+litf-0037 [Förbjudna böcker] Vilken institution hade ända till 1966 en egen lista över förbjudna böcker, kallad Index? | 0) Brittiska parlamentet / 1) Oxfords universitet / 2) Franska Akademien / 3) Katolska kyrkan
+litf-0038 [Förbjudna böcker] Vad var samizdat i Sovjetunionen? | 0) En sorts diktläsning på fabriker / 1) Ett pris för unga författare / 2) Statens största bokförlag / 3) Litteratur som spreds i hemlighet
+litf-0039 [Uppslagsverk] I vilken stad gavs den första upplagan av Encyclopædia Britannica ut på 1700-talet? | 0) London / 1) Oxford / 2) Dublin / 3) Edinburgh
+litf-0040 [Uppslagsverk] Vilken fågel har gett smeknamn åt den mest kända upplagan av uppslagsverket Nordisk familjebok? | 0) Ugglan / 1) Svanen / 2) Tranan / 3) Örnen
+litf-0041 [Berömda bibliotek] I vilken stad ligger USA:s kongressbibliotek, ett av världens allra största bibliotek? | 0) Boston / 1) Washington / 2) New York / 3) Philadelphia
+litf-0042 [Berömda bibliotek] Vilket berömt museum hyste Storbritanniens nationalbibliotek fram till 1973? | 0) Science Museum / 1) British Museum / 2) Tate Gallery / 3) National Gallery
+litf-0043 [Berömda bibliotek] Vilket universitet har Bodleian Library som sitt huvudbibliotek? | 0) Oxford / 1) Yale / 2) Cambridge / 3) Edinburgh
+litf-0044 [På biblioteket] Vad är amerikanen Melvil Dewey känd för att ha skapat? | 0) Den första bokbussen / 1) Ett system för att ordna biblioteksböcker / 2) Lånekortet med streckkod / 3) Ett alfabet för blinda
+litf-0045 [Dyrbara handskrifter] I vilken svensk stad förvaras Silverbibeln, skriven på gotiska? | 0) Lund / 1) Uppsala / 2) Skara / 3) Stockholm
+litf-0046 [På latin] Vad betyder Rediviva i namnet på biblioteket Carolina Rediviva i Uppsala? | 0) Den återuppståndna / 1) Den vackra / 2) Den lärda / 3) Den kungliga
+litf-0047 [Bokälskarens resmål] Vad är den lilla walesiska staden Hay-on-Wye känd för att sälja? | 0) Väderkvarnar / 1) Antika klockor / 2) Begagnade böcker / 3) Handgjorda violiner
+litf-0048 [Bokälskarens resmål] I vilken stad ligger den engelskspråkiga bokhandeln Shakespeare and Company? | 0) Berlin / 1) Rom / 2) Wien / 3) Paris
+litf-0049 [Bokälskarens resmål] I vilken tysk stad hålls världens största bokmässa varje år? | 0) Frankfurt / 1) Köln / 2) Hamburg / 3) München
+litf-0050 [På biblioteket] Vad är en bokbuss? | 0) Ett rullande bibliotek / 1) Ett förlags lastbil / 2) En buss som delar ut tidningar / 3) En sightseeingbuss för författare
+litf-0051 [På biblioteket] Varför var böckerna ofta fastkedjade i medeltidens bibliotek? | 0) För att de var heliga / 1) För att skydda dem mot råttor / 2) För att de inte skulle stjälas / 3) För att hålla sidorna platta
+litf-0052 [Ordets ursprung] Vilket musikinstrument har gett namn åt lyriken? | 0) Lyran / 1) Lutan / 2) Luren / 3) Flöjten
+litf-0053 [På japanska] Vad ska det finnas en antydan om i en traditionell haiku? | 0) Ett djur / 1) Poetens namn / 2) Årstiden / 3) En siffra
+litf-0054 [Ordets ursprung] I vilket land ligger staden Limerick, som gett namn åt den skämtsamma diktformen? | 0) Kanada / 1) Wales / 2) Irland / 3) Skottland
+litf-0055 [Bokförlag] Vad har hänt om en författares manus har blivit refuserat? | 0) Det har gått till tryck / 1) Förlaget har tackat nej / 2) Det har översatts / 3) Det har vunnit ett pris
+litf-0056 [Svenska traditioner] Under vilken månad börjar den svenska bokrean? | 0) November / 1) Augusti / 2) Februari / 3) Januari
+litf-0057 [Hos filosoferna] Vad håller gästerna tal om i Platons dialog Gästabudet? | 0) Kriget / 1) Kärleken / 2) Maten / 3) Döden
+litf-0058 [Hos filosoferna] Vilka borde styra i idealstaten, enligt Platons verk Staten? | 0) Köpmännen / 1) Filosoferna / 2) Prästerna / 3) Krigarna
+litf-0059 [Hos filosoferna] Var höll filosofen sitt tal i Platons skrift Sokrates försvarstal? | 0) På ett slagfält / 1) I en domstol / 2) På en teater / 3) I ett tempel
+litf-0060 [Hos filosoferna] Vem tros Aristoteles verk Den nikomachiska etiken ha fått sitt namn efter? | 0) Hans son / 1) Hans kung / 2) Hans lärare / 3) Hans hustru
+litf-0061 [Hos filosoferna] Var satt Boethius när han skrev Filosofins tröst omkring år 524? | 0) I ett kloster / 1) På ett skepp / 2) I en trädgård / 3) I fängelse
+litf-0062 [Hos filosoferna] Vad menas med machiavellism, ordet som bildats efter författaren till Fursten? | 0) Hänsynslös maktpolitik / 1) Kärlek till antiken / 2) Tro på ödet / 3) Överdriven sparsamhet
+litf-0063 [Tankar och idéer] Vad heter verket där kyrkofadern Augustinus berättar om sitt rastlösa liv före omvändelsen? | 0) Bekännelser / 1) Visioner / 2) Självbetraktelser / 3) Tankar
+litf-0064 [Tankar och idéer] Vad heter Thomas Hobbes berömda bok från 1651, där statsmakten får namn av ett bibliskt monster? | 0) Goliat / 1) Behemot / 2) Leviathan / 3) Golem
+litf-0065 [Tankar och idéer] Vad handlar Rousseaus halvt påhittade bok Émile från 1762 om? | 0) Hur barn bör uppfostras / 1) Hur kärleksbrev bör skrivas / 2) Hur trädgårdar bör anläggas / 3) Hur kungar bör styra
+litf-0066 [Naturen i boken] I vilken bok från 1854 skildrar Henry David Thoreau ett enkelt liv nära naturen? | 0) Walden / 1) Skriet från vildmarken / 2) Leaves of Grass / 3) Moby Dick
+litf-0067 [Med pennan som vapen] Vad vägrade Henry David Thoreau göra, vilket gav honom en natt i fängelse och essän Civil olydnad? | 0) Gå i kyrkan / 1) Svära en ed / 2) Bära vapen / 3) Betala skatt
+litf-0068 [Med pennan som vapen] Vems rättegång i Jerusalem fick Hannah Arendt att skriva om den banala ondskan? | 0) Hermann Görings / 1) Albert Speers / 2) Adolf Eichmanns / 3) Klaus Barbies
+litf-0069 [Brev i böcker] Varifrån kommer de fiktiva brevskrivarna som häpnar över Frankrike i Montesquieus succébok från 1721? | 0) Persien / 1) Peru / 2) Egypten / 3) Kina
+litf-0070 [Kunglig penna] På vilket språk skrev den romerske kejsaren Marcus Aurelius sina självbetraktelser? | 0) Etruskiska / 1) Arameiska / 2) Latin / 3) Grekiska
+litf-0071 [Drömmar och djur] Vilket djur drömmer en man att han är, i en berömd berättelse av den kinesiske filosofen Zhuang Zi? | 0) Karp / 1) Fjäril / 2) Trana / 3) Tiger
+litf-0072 [På kinesiska] Vad betyder dao, det första ordet i titeln på den kinesiska klassikern Daodejing? | 0) Vatten / 1) Eld / 2) Väg / 3) Kejsare
+litf-0073 [Kinesiska klassiker] Vad är det äldsta bevarade exemplaret av Sun Zis Krigskonsten skrivet på? | 0) Bambu / 1) Sköldpaddsskal / 2) Siden / 3) Elfenben
+litf-0074 [Romarnas bokhylla] Vilken grekisk filosofs tankar för Lucretius fram i lärodikten Om tingens natur? | 0) Epikuros / 1) Aristoteles / 2) Pythagoras / 3) Platon
+litf-0075 [Kända essäer] Vems påhittade syster använder Virginia Woolf som exempel i essän Ett eget rum? | 0) John Miltons / 1) Isaac Newtons / 2) William Shakespeares / 3) Charles Dickens
+litf-0076 [Japanska klassiker] Vad var Sei Shōnagon, som skrev den japanska klassikern Kuddboken? | 0) Tempelvakt / 1) Hovdam / 2) Kejsarinna / 3) Geisha
+litf-0077 [Persiska poeter] Hur många rader har en rubai, versformen som Omar Khayyam är känd för? | 0) Fjorton / 1) Två / 2) Fyra / 3) Åtta
+litf-0078 [Persiska poeter] Vilken europeisk diktare inspirerades av persern Hafez till samlingen Väst-östlig divan? | 0) Victor Hugo / 1) Johann Wolfgang von Goethe / 2) Friedrich Schiller / 3) Lord Byron
+litf-0079 [Räddad från elden] Vad gjorde en präst med ett exemplar av mayafolkets Popol Vuh som han hittade 1702? | 0) Skrev av och översatte det / 1) Skickade det till påven / 2) Brände det på torget / 3) Murade in det i kyrkan
+litf-0080 [Böcker till bröllop] Vilken libanesisk-amerikansk författare skrev Profeten från 1923, som ofta läses vid bröllop och dop? | 0) Orhan Pamuk / 1) Omar Khayyam / 2) Mahmoud Darwish / 3) Khalil Gibran
+litf-0081 [Japanska klassiker] Vad är huvudpersonen Genji i den japanska klassikern Berättelsen om Genji? | 0) Samuraj / 1) Bonde / 2) Munk / 3) Prins
+litf-0082 [Sagor från hela världen] Vad är märkligt med Aladdin och Ali Baba i den franska översättningen av Tusen och en natt? | 0) De byter namn / 1) De är bröder / 2) De dör redan i första kapitlet / 3) De fanns inte i originalet
+litf-0083 [Japanska författare] Vilken litterär form skrev japanen Akutagawa, som fått ett stort litteraturpris uppkallat efter sig? | 0) Skådespel / 1) Reseskildringar / 2) Romaner / 3) Noveller
+litf-0084 [Dramatiska liv] Vad försökte den japanske författaren Yukio Mishima genomföra dagen han dog 1970? | 0) En hungerstrejk / 1) En världsomsegling / 2) En statskupp / 3) En bergsbestigning
+litf-0085 [Latinamerikas författare] I vilket sydamerikanskt land utspelar sig Jorge Amados romaner om livet i Bahia? | 0) Peru / 1) Venezuela / 2) Brasilien / 3) Argentina
+litf-0086 [Kloka kvinnor] Vad valde den mexikanska 1600-talspoeten Juana Inés de la Cruz att bli, vilket gav henne tid att studera? | 0) Sjuksköterska / 1) Nunna / 2) Guvernant / 3) Skådespelare
+litf-0087 [Afrikanska författare] I vilket land utspelar sig Alan Patons roman Cry, the Beloved Country (På lösan sand) från 1948? | 0) Nigeria / 1) Kenya / 2) Sydafrika / 3) Zimbabwe
+litf-0088 [Litterära rörelser] I vilken europeisk stad uppstod den litterära rörelsen négritude på 1930-talet? | 0) Bryssel / 1) London / 2) Lissabon / 3) Paris
+litf-0089 [Fantastiska platser] Vad liknas hela universum vid i en berömd novell av Jorge Luis Borges? | 0) En ocean / 1) En labyrint av is / 2) Ett schackbräde / 3) Ett bibliotek
+litf-0090 [Författare i politiken] Vilket ämbete försökte nobelpristagaren Mario Vargas Llosa bli vald till i Peru 1990? | 0) President / 1) Överdomare / 2) Borgmästare / 3) Ärkebiskop
+litf-0091 [Latinamerikas författare] Vad var Isabel Allendes roman Andarnas hus från början tänkt att bli? | 0) Ett filmmanus / 1) En kokbok / 2) En barnbok till hennes dotter / 3) Ett brev till hennes morfar
+litf-0092 [Dolda namn] Från vilken namne lånade den chilenske poeten Pablo Neruda sitt efternamn? | 0) Olga Neruda / 1) Roman Neruda / 2) Jan Neruda / 3) Johann Neruda
+litf-0093 [Nationalskalder] Vilket lands nationalepos är den medeltida Riddaren i tigerskrud? | 0) Armeniens / 1) Persiens / 2) Georgiens / 3) Bulgariens
+litf-0094 [Nationalskalder] Vilket lands nationalskald är Taras Sjevtjenko? | 0) Rumäniens / 1) Bulgariens / 2) Ukrainas / 3) Polens
+litf-0095 [Nationalskalder] Vilket lands nationalskald är Adam Mickiewicz, som skrev hjältedikten Pan Tadeusz? | 0) Slovakiens / 1) Polens / 2) Ungerns / 3) Tjeckiens
+litf-0096 [Nationalskalder] I vilket land var poeten Sándor Petőfi en av ledarna för revolutionen 1848? | 0) Österrike / 1) Kroatien / 2) Rumänien / 3) Ungern
+litf-0097 [Bluff i bokhyllan] Vilken populär 1700-talsbok påstods felaktigt vara en ordagrann översättning av tusenåriga gaeliska dikter? | 0) Lyrical Ballads / 1) Ossians sånger / 2) Robinson Crusoe / 3) Persiska brev
+litf-0098 [Hjältedikter] Ungefär hur stor del av Kalevala skrev Elias Lönnrot själv? | 0) 30 procent / 1) 80 procent / 2) 3 procent / 3) 50 procent
+litf-0099 [Hjältedikter] Vem känner först igen Odysseus när han kommer hem efter tjugo år? | 0) Hans far / 1) Hans häst / 2) Hans hustru / 3) Hans gamla hund
+litf-0100 [Hjältedikter] Vilket lands äldsta bevarade hjältedikt handlar om riddaren El Cid? | 0) Spaniens / 1) Portugals / 2) Frankrikes / 3) Italiens
+litf-0101 [Dramatiska liv] Vad drabbade poeten John Milton 1652, många år innan han gav ut Det förlorade paradiset? | 0) Han landsförvisades / 1) Han blev blind / 2) Han förlorade högerhanden / 3) Han blev döv
+litf-0102 [Översättarnas värld] Vilken antik diktare gjorde Alexander Pope rik när han översatte honom till engelska på 1700-talet? | 0) Vergilius / 1) Sofokles / 2) Homeros / 3) Horatius
+litf-0103 [Kungliga titlar] Vilken brittisk hederstitel fick poeterna William Wordsworth och Alfred Tennyson efter varandra? | 0) Poet Laureate / 1) Knight Bachelor / 2) Astronomer Royal / 3) Lord Chancellor
+litf-0104 [Poeter i krig] Vilken blomma blev en symbol för krigets döda tack vare John McCraes dikt In Flanders Fields? | 0) Blåklinten / 1) Vallmon / 2) Förgätmigejen / 3) Vita liljan
+litf-0105 [Dikt på monument] På vilket monument sitter en dikt av Emma Lazarus ingraverad på en bronsplatta? | 0) Eiffeltornet / 1) Lincolnmonumentet / 2) Frihetsgudinnan / 3) Mount Rushmore
+litf-0106 [Romantikens tid] Vilken färg har blomman som Novalis gjorde till symbol för romantikens längtan? | 0) Vit / 1) Röd / 2) Blå / 3) Gul
+litf-0107 [Poesi med utsikt] Vad är Duino, som gett namn åt Rainer Maria Rilkes Duinoelegier? | 0) Ett slott vid Trieste / 1) En rysk by / 2) En gata i Prag / 3) En schweizisk sjö
+litf-0108 [Dramatiska liv] Vad gjorde den italienske poeten Gabriele D'Annunzio med staden Fiume 1919? | 0) Köpte den för sina royalties / 1) Brände ner dess bibliotek / 2) Gjorde den till konstmuseum / 3) Ockuperade den med en frikår
+litf-0109 [Författarens andra jobb] Vilket yrke hade den brittiske poeten Philip Larkin vid sidan av skrivandet? | 0) Brevbärare / 1) Bibliotekarie / 2) Advokat / 3) Mjölkbonde
+litf-0110 [Dramatiska liv] Vilken färg hade klänningen som den tillbakadragna poeten Emily Dickinson blev känd för? | 0) Lila / 1) Svart / 2) Röd / 3) Vit
+litf-0111 [Kära dagbok] Vilken katastrof år 1666 skildrar Samuel Pepys i sin berömda dagbok? | 0) Vesuvius utbrott / 1) Den stora branden i London / 2) Översvämningen i Venedig / 3) Jordbävningen i Lissabon
+litf-0112 [Nobelpriset] Vilket yrke hade Theodor Mommsen, som fick Nobelpriset i litteratur 1902 utan att skriva skönlitteratur? | 0) Kemist / 1) Teolog / 2) Astronom / 3) Historiker
+litf-0113 [Nobelpriset] Vem var 41 år när han fick Nobelpriset i litteratur, yngst av alla pristagare fram till 2025? | 0) Rudyard Kipling / 1) Gabriel García Márquez / 2) Bob Dylan / 3) Albert Camus
+litf-0114 [Nobelpriset] Vad tvingades Boris Pasternak göra med sitt Nobelpris i litteratur 1958? | 0) Dela det med staten / 1) Tacka nej till det / 2) Skänka det till armén / 3) Ta emot det i hemlighet
+litf-0115 [Nobelpriset] På vilket språk skrev nobelpristagaren Elias Canetti, född i Bulgarien med ladino som modersmål? | 0) Engelska / 1) Franska / 2) Tyska / 3) Bulgariska
+litf-0116 [I bokhyllan] Vilken del av boken syns när den står inställd i bokhyllan med titeln utåt? | 0) Snittet / 1) Försättsbladet / 2) Bokryggen / 3) Framsidan
+litf-0117 [Ur poesiboken] Vad kallas vanlig löpande text, till skillnad från vers? | 0) Strof / 1) Prosa / 2) Dramatik / 3) Lyrik
+litf-0118 [På biblioteket] Vad kallas böcker om verkligheten, till skillnad från skönlitteratur? | 0) Fantasy / 1) Triviallitteratur / 2) Epik / 3) Facklitteratur
+litf-0119 [Resor på papper] Var befann sig Marco Polo när berättelsen om hans resor skrevs ned av en medfånge? | 0) I kejsarens palats / 1) I ett kloster i Rom / 2) På ett skepp till Kina / 3) I ett fängelse i Genua
+litf-0120 [Dramatiska liv] Vad sägs ha varit speciellt med den grekiske diktaren Homeros? | 0) Han var kung / 1) Han var jätte / 2) Han var blind / 3) Han kunde inte tala
+litf-0121 [Storebror ser dig] Vad händer hela tiden med ordförrådet i nyspråk i George Orwells roman 1984? | 0) Det kodas / 1) Det rimmas / 2) Det krymper / 3) Det växer
+litf-0122 [Böcker som gjort historia] Vilken ledares citat finns i den lilla röda bok som spreds i enorma upplagor från 1960-talet? | 0) Josef Stalins / 1) Fidel Castros / 2) Mao Zedongs / 3) Ho Chi Minhs
+litf-0123 [Böcker som gjort historia] Vad skildrar Aleksandr Solzjenitsyn i GULAG-arkipelagen? | 0) Livet vid tsarens hov / 1) Kärnkraftsolyckor / 2) En ögrupp i Arktis / 3) Sovjetiska fångläger
+litf-0124 [Familjeband] Vilken berömd skräckförfattare var dotter till feministen Mary Wollstonecraft? | 0) Jane Austen / 1) Mary Shelley / 2) Ann Radcliffe / 3) Emily Brontë
+litf-0125 [Tankar och idéer] I vilken stad, dagens Kaliningrad, levde filosofen Immanuel Kant hela sitt liv? | 0) Riga / 1) Königsberg / 2) Danzig / 3) Breslau
+litf-0126 [Tankar och idéer] Vilken tysk filosof är känd för orden ”Gud är död”? | 0) Immanuel Kant / 1) Martin Heidegger / 2) Friedrich Nietzsche / 3) Karl Marx
+litf-0127 [Kända rader] Vad går runt i Europa i den berömda första meningen i Kommunistiska manifestet? | 0) En varg / 1) En pest / 2) En storm / 3) Ett spöke
+litf-0128 [På biblioteket] Vad lade stålmagnaten Andrew Carnegie en stor del av sin förmögenhet på att bygga runt om i USA? | 0) Slott / 1) Sjukhus / 2) Fyrar / 3) Bibliotek
+litf-0129 [På franska] Vad betyder det franska ord som essän har fått sitt namn av? | 0) Samtal / 1) Tanke / 2) Försök / 3) Brev
+litf-0130 [I tidningen] Vad kallas en kort, lättsam och humoristisk text i en tidning, med ett namn från franskans ord för samtala? | 0) Ledare / 1) Notis / 2) Reportage / 3) Kåseri
+litf-0131 [Litterära genrer] Vilken fråga ställer genren alternativhistoria? | 0) Hur ser andra planeter ut? / 1) Vad händer efter döden? / 2) Tänk om historien gått annorlunda? / 3) Vem var mördaren?
+litf-0132 [Litterära genrer] I vilken genre hör drakar, magi och påhittade världar hemma? | 0) Västern / 1) Fantasy / 2) Deckare / 3) Essä
+litf-0133 [På engelska] Vad betyder science i science fiction? | 0) Vetenskap / 1) Maskin / 2) Framtid / 3) Rymd
+litf-0134 [Vilken genre?] Vilka är typiska huvudpersoner i genren cyberpunk? | 0) Cowboyer / 1) Riddare / 2) Pirater / 3) Hackare
+litf-0135 [Litterära priser] Hur stor är prissumman i det ansedda franska Goncourtpriset? | 0) 1 000 euro / 1) 100 000 euro / 2) En miljon euro / 3) 10 euro
+litf-0136 [Litterära priser] Vad är Strega, som har gett namn åt Italiens främsta litteraturpris? | 0) En tidning / 1) En likör / 2) En vulkan / 3) En biltillverkare
+litf-0137 [Litterära priser] På vilket språk måste en bok vara skriven för att kunna få Bookerpriset? | 0) Valfritt språk / 1) Engelska / 2) Latin / 3) Franska
+litf-0138 [Författarens andra jobb] På vilket bibliotek arbetade den unge August Strindberg som amanuens från 1874? | 0) Göteborgs stadsbibliotek / 1) Lunds universitetsbibliotek / 2) Carolina Rediviva / 3) Kungliga biblioteket
+litf-0139 [Dramatiska liv] Ungefär hur många människor följde Victor Hugos begravning i Paris 1885? | 0) Två miljoner / 1) Tjugo tusen / 2) Två tusen / 3) Femtio tusen
+litf-0140 [I tidningen] Vad kallas en text som bedömer hur bra en ny bok eller film är? | 0) Krönika / 1) Förord / 2) Recension / 3) Synopsis
+litf-0141 [Så berättar man] Vad kallas det när en berättelse plötsligt hoppar bakåt i tiden? | 0) Refräng / 1) Epilog / 2) Cliffhanger / 3) Flashback
+litf-0142 [Vilken genre?] Hur slutar en typisk romance eller kärleksroman? | 0) Olyckligt / 1) Mitt i en mening / 2) Lyckligt / 3) Med ett mord
+litf-0143 [Bokförlag] Vilken sorts böcker är förlaget Harlequin mest känt för? | 0) Kokböcker / 1) Kärleksromaner / 2) Reseguider / 3) Seriealbum
+litf-0144 [Kära dagbok] Vad kallas anteckningar som man för dag för dag om sitt eget liv? | 0) Antologi / 1) Memorandum / 2) Dagbok / 3) Protokoll
+litf-0145 [Vilken genre?] Vilken är den tredje av litteraturens klassiska huvudgenrer, vid sidan av lyrik och epik? | 0) Satir / 1) Essäistik / 2) Dramatik / 3) Biografi
+litf-0146 [Vilken genre?] Vad är epik för slags litteratur? | 0) Rimmad / 1) Berättande / 2) Skriven för scenen / 3) Vetenskaplig
+litf-0147 [Ur folkets mun] Vem har skrivit en äkta folkvisa? | 0) En hovpoet / 1) En kyrkomusiker / 2) Ingen vet / 3) Kungen
+litf-0148 [Ur folkets mun] Vad gjorde man till de medeltida balladerna, utöver att sjunga? | 0) Fäktades / 1) Marscherade / 2) Dansade / 3) Fastade
+litf-0149 [Ordets ursprung] Vilket ord är ordet deckare bildat av? | 0) Diktare / 1) Dekis / 2) Däck / 3) Detektiv
+litf-0150 [Mord och mysterier] Vem skrev 1821 The Spy, som räknas som en pionjär bland spionromaner? | 0) Karl May / 1) Jack London / 2) Washington Irving / 3) James Fenimore Cooper
+litf-0151 [Med pennan som vapen] Vad är ett manifest? | 0) En sorgedikt / 1) En hemlig dagbok / 2) En lista över förbjudna böcker / 3) En skrift med en rörelses grundidéer
+litf-0152 [Med pennan som vapen] Vems små stridsskrifter gav pamfletten dess första stora genombrott? | 0) Voltaires / 1) Karl Marx / 2) Niccolò Machiavellis / 3) Martin Luthers
+litf-0153 [Översättarnas värld] Vad är skillnaden mellan en tolk och en översättare? | 0) Tolken arbetar muntligt / 1) Tolken kan fler språk / 2) Tolken arbetar bara åt domstolar / 3) Tolken skriver för hand
+litf-0154 [Ordets ursprung] Vilken tysk diktare myntade begreppet världslitteratur? | 0) Friedrich Schiller / 1) Heinrich Heine / 2) Thomas Mann / 3) Johann Wolfgang von Goethe
+litf-0155 [I barnkammaren] Vad kallas de tåliga bilderböckerna i kartong för de allra minsta barnen? | 0) Målarböcker / 1) Pocketböcker / 2) Kapitelböcker / 3) Pekböcker
+litf-0156 [I köket] Från vilket antikt rike kommer den äldsta kända kokboken, De re coquinaria? | 0) Grekland / 1) Romarriket / 2) Persien / 3) Egypten
+litf-0157 [Folkets böcker] Vad kunde man läsa om i den gamla folkboken Bondepraktikan? | 0) Regler för schack / 1) Kungars släktträd / 2) Råd för jordbruk och väder / 3) Riddares kärleksäventyr
+litf-0158 [Folkets böcker] Vad vill en självhjälpsbok lära läsaren? | 0) Att stava rätt / 1) Att snickra möbler / 2) Att spela schack / 3) Att lösa sina personliga problem
+litf-0159 [Författarliv] Hur länge satt Voltaire i Bastiljen för sina satiriska dikter om Frankrikes regent? | 0) Elva år / 1) Elva dagar / 2) Tjugo år / 3) Elva månader
+litf-0160 [Författarliv] Vilka tog Don Quijotes författare Miguel de Cervantes till fånga under en båtfärd? | 0) Korsriddare / 1) Pirater / 2) Engelsmän / 3) Vikingar
+litf-0161 [Författarliv] Vid vilket spel förlorade Fjodor Dostojevskij alla sina pengar? | 0) Roulette / 1) Bingo / 2) Poker / 3) Schack
+litf-0162 [Författarliv] Vilken dryck drack den arbetsamme franske författaren Balzac i enorma mängder när han skrev? | 0) Te / 1) Choklad / 2) Absint / 3) Kaffe
+litf-0163 [Författarens andra jobb] I vilken bransch arbetade Franz Kafka om dagarna, medan han skrev på fritiden? | 0) Begravningar / 1) Järnvägen / 2) Bryggeri / 3) Försäkringar
+litf-0164 [Familjeband] Hur många barn fick Lev Tolstoj och hans hustru Sofia? | 0) Tretton / 1) Fem / 2) Två / 3) Tjugoett
+litf-0165 [Tankar och idéer] I vad sägs den fattige filosofen Diogenes ha bott? | 0) En tunna / 1) En båt / 2) En grotta / 3) Ett träd
+litf-0166 [Tänkarnas värld] Vad var den berömde stoikern Epiktetos innan han blev lärare i filosofi? | 0) Kejsare / 1) Gladiator / 2) General / 3) Slav
+litf-0167 [Tänkarnas värld] Vad liknade filosofen John Locke det nyfödda barnets sinne vid? | 0) En stängd bok / 1) Ett rinnande vatten / 2) En låst dörr / 3) Ett oskrivet blad
+litf-0168 [Bokförlag] Vad heter bokförlaget som Virginia Woolf startade med sin man 1917? | 0) Hogarth Press / 1) Penguin Books / 2) The Bodley Head / 3) Faber & Faber
+litf-0169 [Italienska klassiker] Vad var poeten Petrarca ovanligt tidig med att göra, bara för nöjes skull? | 0) Bada i havet / 1) Åka skidor / 2) Samla frimärken / 3) Bestiga berg
+litf-0170 [Kära dagbok] Vad granskade den tyske professorn Victor Klemperer i boken LTI, byggd på hans dagböcker? | 0) Nazisternas språk / 1) Tyska folksagor / 2) Hitlers konstsamling / 3) Berlins arkitektur
+litf-0171 [Berömda bibliotek] Vad var de flesta av de hundratusentals bokrullarna i Alexandrias antika bibliotek gjorda av? | 0) Papyrus / 1) Björknäver / 2) Siden / 3) Pergament
+litf-0172 [Berömda bibliotek] Vem grundade Vatikanens bibliotek år 1448? | 0) Drottning Kristina / 1) En påve / 2) En kardinal från Spanien / 3) En kejsare
+litf-0173 [I bokhyllan] Vad är ett hundöra i en bok? | 0) En fläck av kaffe / 1) Ett invikt hörn på en sida / 2) En bild av en hund / 3) Ett hål efter en bokmal
+litf-0174 [Ur poesiboken] Vad kallas det när rader i en dikt slutar på samma ljud? | 0) Rytm / 1) Rim / 2) Strof / 3) Refräng
+litf-0175 [Ur poesiboken] Vad menas med ett nödrim? | 0) Ett rim om olyckor / 1) Ett dåligt rim som man tar till / 2) Ett rim utan vokaler / 3) Ett rim på julklappar
+litf-0176 [Vers och rim] Vilken sorts ordbok är till hjälp för den som ska skriva julklappsrim? | 0) Etymologisk ordbok / 1) Uttalsordbok / 2) Synonymordbok / 3) Rimlexikon
+litf-0177 [Serier på allvar] Vilka djur är judarna ritade som i Art Spiegelmans serieroman om Förintelsen? | 0) Harar / 1) Fåglar / 2) Möss / 3) Får
+litf-0178 [Vilken genre?] Vilken genre vuxen ur romantiken vimlar av spöken, vansinne och dyster stämning? | 0) Skräckromantik / 1) Robinsonad / 2) Hjältedikt / 3) Herdediktning
+litf-0179 [I bokhyllan] Vad kallas texten i början av en bok som presenterar verket, ofta skriven av någon annan än författaren? | 0) Fotnot / 1) Förord / 2) Epilog / 3) Register
+litf-0180 [I brevlådan] Hur når böckerna medlemmarna i en klassisk bokklubb? | 0) På ett torg / 1) Genom ett bibliotek / 2) Med posten / 3) Via skolan
+litf-0181 [De aderton] Hur lyder Svenska Akademiens valspråk? | 0) Snille och smak / 1) Vett och vilja / 2) Ära och heder / 3) Ljus och frihet
+litf-0182 [Ur folkets mun] Med vilka ord brukar gamla sagor börja? | 0) Det sägs att / 1) Det var en gång / 2) Kära läsare / 3) För länge sedan
+litf-0183 [Svenska poeter] Vem skrev dikten ”Ja visst gör det ont”? | 0) Selma Lagerlöf / 1) Karin Boye / 2) Kristina Lugn / 3) Edith Södergran
+litf-0184 [Svenska poeter] Vilken poet står staty på trottoaren nära Klara kyrka i Stockholm? | 0) Dan Andersson / 1) Gunnar Ekelöf / 2) Evert Taube / 3) Nils Ferlin
+litf-0185 [Svenska poeter] Vem skrev texterna till de älskade psalmerna Blott en dag och Tryggare kan ingen vara? | 0) Anna Maria Lenngren / 1) Fredrika Bremer / 2) Lina Sandell / 3) Betty Ehrenborg
+litf-0186 [Bakom kulisserna] Vad brukar tryckfelsnisse få skulden för? | 0) Försvunna böcker / 1) Dåliga recensioner / 2) Tomma bläckpennor / 3) Felstavningar
+litf-0187 [Med pennan som vapen] Vad kämpar den internationella författarorganisationen PEN för? | 0) Enklare stavning / 1) Billigare papper / 2) Yttrandefrihet / 3) Längre skoldagar
+litf-0188 [Bokälskarens almanacka] Vilken roman hyllas varje år den 16 juni, på Bloomsday? | 0) Ulysses / 1) Mrs Dalloway / 2) Dracula / 3) Gullivers resor
+litf-0189 [Bokälskarens almanacka] Vad ska deltagarna i NaNoWriMo hinna med under november månad? | 0) Översätta en novell / 1) Skriva en roman / 2) Lära sig en dikt om dagen / 3) Läsa trettio böcker
+litf-0190 [Böcker på nätet] Vad delar användarna tips och betyg om på webbplatsen Goodreads? | 0) Recept / 1) Böcker / 2) Skivor / 3) Resmål
+litf-0191 [I bokhyllan] Vad är speciellt med en soloäventyrsbok? | 0) Den läses bakifrån / 1) Bara en person får läsa den / 2) Läsaren väljer vad som ska hända / 3) Den saknar text
+litf-0192 [Bakom kulisserna] Vad kallas det när handen låser sig efter alltför mycket skrivande för hand? | 0) Musarm / 1) Skrivkramp / 2) Läsblindhet / 3) Tennisarmbåge
+litf-0193 [Tänkarnas värld] Vilken filosof har gett namn åt kärlek utan sexuella inslag? | 0) Aristoteles / 1) Epikuros / 2) Platon / 3) Sokrates
+litf-0194 [Tänkarnas värld] Vad skulle filosofin enligt Epikuros hjälpa människan till? | 0) Makt och ära / 1) Ett lugnt och lyckligt liv / 2) Evigt liv / 3) Rikedom
+litf-0195 [Tänkarnas värld] Vad gör den som använder den sokratiska metoden för att få andra att tänka? | 0) Tiger helt / 1) Skriver brev / 2) Håller långa tal / 3) Ställer frågor
+litf-0196 [Tänkarnas värld] På vilken plats utspelar sig Platons mest kända liknelse, om hur vi uppfattar verkligheten? | 0) På en båt / 1) I en grotta / 2) På ett torg / 3) I en skog
+litf-0197 [Kända rader] Hur fortsätter Rousseaus berömda mening ”Människan föds fri och överallt är hon …”? | 0) lycklig / 1) på flykt / 2) ensam / 3) i bojor
+litf-0198 [Förbjudna böcker] Vilken kejsare lät redan 212 f.Kr. bränna historie- och filosofiböcker? | 0) Nero / 1) Augustus / 2) Qin Shi Huangdi / 3) Djingis khan
+litf-0199 [Sagor från hela världen] Vad var fabeldiktaren Aisopos enligt legenden från början? | 0) Orakel / 1) Prins / 2) Sjöman / 3) Slav
+litf-0200 [Uppslagsverk] Vilket stort verk började bröderna Grimm ge ut, vid sidan av sina sagor? | 0) En tysk ordbok / 1) En psalmbok / 2) En världsatlas / 3) En kokbok
+litf-0201 [Svårläst] Hur många kretsar består helvetet av i Dantes Den gudomliga komedin? | 0) Tolv / 1) Sju / 2) Nio / 3) Tre
+litf-0202 [Romarnas bokhylla] Vilken Shakespearepjäs sägs bygga på Ovidius saga om Pyramus och Thisbe? | 0) Hamlet / 1) Kung Lear / 2) Macbeth / 3) Romeo och Julia
+litf-0203 [Romarnas bokhylla] Vilken yrkesgrupps liv hyllar Vergilius i dikten Georgica? | 0) Prästernas / 1) Soldaternas / 2) Böndernas / 3) Sjömännens
+litf-0204 [Litterära rörelser] Vilken fransk författare var den litterära naturalismens ledande gestalt? | 0) Alexandre Dumas / 1) Jules Verne / 2) Émile Zola / 3) Marcel Proust
+litf-0205 [Romantikens tid] Vad satte romantikens författare högre än förnuft och regler? | 0) Kungen / 1) Känslan / 2) Pengarna / 3) Vetenskapen
+litf-0206 [Ordets ursprung] Vad betyder det latinska uttryck som gett oss ordet manuskript? | 0) Första utkast / 1) Hemlig text / 2) Skrivet för hand / 3) Mannens ord
+litf-0207 [Folkets böcker] Var satt de färgglada tryck som i Skandinavien kallades kistebrev? | 0) I brudkronor / 1) På kyrkdörrar / 2) På begravningskransar / 3) På insidan av kistlock
+litf-0208 [På biblioteket] Vad står i centrum i biblioterapi? | 0) Att sova i tystnad / 1) Att städa hyllor / 2) Att läsa böcker / 3) Att skriva brev
+litf-0209 [Tyst i läsesalen] Vad kostar det att låna en bok på ett svenskt folkbibliotek? | 0) Tjugo kronor / 1) Ingenting / 2) En årsavgift / 3) Tio kronor
+litf-0210 [Bokförlag] Vad kallas ett företag som ger ut böcker? | 0) Arkiv / 1) Bibliotek / 2) Förlag / 3) Antikvariat
+litf-0211 [Bokälskarens resmål] Vad säljer ett antikvariat? | 0) Begagnade böcker / 1) Nya skolböcker / 2) Antika möbler / 3) Mediciner
+litf-0212 [Bakom kulisserna] Vilken yrkesgrupp läser ofta in ljudböcker, om inte författaren gör det själv? | 0) Skådespelare / 1) Lärare / 2) Bibliotekarier / 3) Präster
+litf-0213 [Tyst i läsesalen] Vilka är talböcker främst till för? | 0) Personer med läshinder / 1) Bilförare / 2) Skolklasser / 3) Blivande skådespelare
+litf-0214 [I barnkammaren] Vad kallas illustrerade böcker med mer text än bilderboken, för barn på omkring 7–10 år? | 0) Folianter / 1) Pekböcker / 2) Kapitelböcker / 3) Folkböcker
+litf-0215 [I gamla böcker] Vad utmärker en foliant? | 0) Den saknar pärmar / 1) Den är oläst / 2) Den är mycket stor / 3) Den är handskriven
+litf-0216 [Kinesiska klassiker] Vilka är hjältarna i den kinesiska klassikern Berättelser från träskmarkerna? | 0) Fiskare / 1) Rövare / 2) Kejsare / 3) Munkar
+litf-0217 [Poeter i krig] Vad arbetade poeten Walt Whitman som under det amerikanska inbördeskriget? | 0) Kartritare / 1) Sjukskötare / 2) Spion / 3) Trumslagare
+litf-0218 [Romarnas bokhylla] Vad arbetade den antike grekiske skalden Hesiodos med under större delen av sitt liv? | 0) Krigföring / 1) Sjöfart / 2) Vinhandel / 3) Jordbruk
+litf-0219 [Romarnas bokhylla] Vad kallar den romerske poeten Catullus kvinnan i sina kärleksdikter? | 0) Laura / 1) Lesbia / 2) Beatrice / 3) Dulcinea
+litf-0220 [Romarnas bokhylla] Vilken romersk poet myntade uttrycket carpe diem? | 0) Ovidius / 1) Horatius / 2) Seneca / 3) Vergilius
+litf-0221 [Kända rader] Vilken fråga är essäisten Michel de Montaigne särskilt känd för? | 0) Vem är jag? / 1) Vad vet jag? / 2) Vad är sanning? / 3) Varför lever jag?
+litf-0222 [Uppslagsverk] Hur många band fyller den tryckta Oxford English Dictionary från 1989? | 0) 20 / 1) 2 / 2) 100 / 3) 5
+litf-0223 [Dolda namn] Vad kallas ett påhittat namn som en författare använder för att dölja vem hen är? | 0) Synonym / 1) Autograf / 2) Initial / 3) Pseudonym
+litf-0224 [Bokförlag] Vad kallas en ny bok som säljer i mycket stora upplagor? | 0) Långkörare / 1) Bästsäljare / 2) Storpocket / 3) Klassiker
+litf-0225 [Uppslagsverk] I vilken ordning brukar artiklarna i ett uppslagsverk stå? | 0) Slumpvis / 1) Alfabetisk / 2) Efter längd / 3) Kronologisk
+litf-0226 [Ur folkets mun] Vad kallas den lärdom som man ska dra av en fabel eller saga? | 0) Cliffhanger / 1) Epilog / 2) Sensmoral / 3) Intrig
+litf-0227 [Ur ordboken] I vilken bok slår man för att slippa upprepa samma ord och hitta ett med liknande betydelse? | 0) Atlas / 1) Rimlexikon / 2) Psalmbok / 3) Synonymordbok
+litf-0228 [Så berättar man] Vad kallas ett samtal mellan två eller flera personer i en bok eller pjäs? | 0) Dialog / 1) Monolog / 2) Epilog / 3) Prolog
+litf-0229 [Kända dikter] Vad är märkvärdigt med fågeln i Edgar Allan Poes dikt Korpen? | 0) Den är vit / 1) Den kan tala / 2) Den är jättestor / 3) Den är osynlig
+litf-0230 [Kända dikter] Vilken fågel skjuter sjömannen, till sin olycka, i Coleridges Sången om den gamle sjömannen? | 0) En pingvin / 1) En albatross / 2) En svan / 3) En pelikan
+litf-0231 [Kända rader] Vilken månad är ”den grymmaste” enligt första raden i T.S. Eliots Det öde landet? | 0) April / 1) November / 2) Januari / 3) Augusti
+litf-0232 [Kända dikter] Vem får goda råd i Rudyard Kiplings berömda dikt Om… (If)? | 0) En son / 1) En kung / 2) En skolklass / 3) En brevvän
+litf-0233 [Ur Bibelns böcker] Vilken sorts dikter innehåller Höga visan i Bibeln? | 0) Kärleksdikter / 1) Krigssånger / 2) Gåtor / 3) Vaggvisor
+litf-0234 [Kända dikter] Vad är Jabberwocky i Lewis Carrolls nonsensdikt med samma namn? | 0) En magisk dörr / 1) Ett monster / 2) Ett trollspråk / 3) Ett svärd
+litf-0235 [Svenska poeter] Vem skrev dikten om tre trallande jäntor? | 0) Nils Ferlin / 1) Erik Axel Karlfeldt / 2) Dan Andersson / 3) Gustaf Fröding
+litf-0236 [Författarliv] Vad hade hotellrummet sprutats med gift mot, när skalden Dan Andersson omkom där 1920? | 0) Råttor / 1) Vägglöss / 2) Mögel / 3) Kackerlackor
+litf-0237 [Förbjudna böcker] Vilken bok hämtade Salman Rushdie idén till titeln Satansverserna från? | 0) Bibeln / 1) Koranen / 2) Dantes Inferno / 3) Tusen och en natt
+litf-0238 [Författarliv] Vilken egen erfarenhet skildrade Oscar Wilde i Balladen om fängelset i Reading? | 0) Att sitta i fängelse / 1) Att fly ur landet / 2) Att vara fångvaktare / 3) Att försvara en mördare
+litf-0239 [Ut i rymden] Vilken händelse 1953 bidrog till att Harry Martinson började skriva Aniara? | 0) En solförmörkelse / 1) Den första rymdhunden / 2) Sovjets första vätebomb / 3) Stalins begravning
+litf-0240 [Dyrbara handskrifter] Hur lång tid ska det ha tagit att skriva den enorma Djävulsbibeln, enligt sägnen? | 0) En natt / 1) Sju år / 2) Hundra år / 3) En vecka
+litf-0241 [I bokhyllan] Vad kallas en bok som berättar om en verklig persons liv? | 0) Biografi / 1) Antologi / 2) Bibliografi / 3) Fabel
+litf-0242 [Sagor från hela världen] Varför berättar Scheherazade en ny saga för kungen varje natt i Tusen och en natt? | 0) För att vinna ett vad / 1) För att få leva / 2) För att han ska somna / 3) För att få hans krona
+litf-0243 [Serier på allvar] Vad kallas en längre tecknad serie i bokform, på engelska graphic novel? | 0) Dagsstripp / 1) Serieroman / 2) Skämtteckning / 3) Bilderbok
+litf-0244 [Lagar för böcker] Vad kallas det när någon kopierar en annan författares text och låtsas att den är egen? | 0) Plagiat / 1) Parafras / 2) Parodi / 3) Pastisch
+litf-0245 [Lagar för böcker] Vad heter rätten som gör att ingen får ge ut en författares bok utan lov? | 0) Nyttjanderätt / 1) Förköpsrätt / 2) Allemansrätt / 3) Upphovsrätt
+litf-0246 [Förbjudna böcker] Vad kallas det när makthavare granskar böcker och tidningar och stoppar det de ogillar? | 0) Censur / 1) Recension / 2) Korrektur / 3) Refusering
+litf-0247 [Boken som föremål] Vad kallas det lösa pappersomslaget runt pärmen på en inbunden bok? | 0) Skyddsomslag / 1) Smutstitel / 2) Försättsblad / 3) Vinjett
+litf-0248 [Sagor från hela världen] Av vad är Askungens sko i den kinesiska versionen av sagan från 800-talet? | 0) Glas / 1) Guld / 2) Siden / 3) Trä
+litf-0249 [I tidningen] Vad skiljer en tidskrift från en dagstidning? | 0) Den kommer ut mer sällan / 1) Den saknar annonser / 2) Den är alltid gratis / 3) Den säljs bara till bibliotek
+litf-0250 [Resor på papper] Vad kallas en litterär berättelse om en resa som författaren har gjort? | 0) Loggbok / 1) Robinsonad / 2) Kartbok / 3) Reseskildring

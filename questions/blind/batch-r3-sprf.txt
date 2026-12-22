@@ -1,0 +1,250 @@
+sprf-0001 [På latin] Vilken militär styrka har valspråket Semper fidelis, ofta förkortat ”Semper fi”? | 0) Franska främlingslegionen / 1) USA:s marinkår / 2) Schweizergardet / 3) Royal Air Force
+sprf-0002 [Stolta motton] Vilken försvarsgren har mottot Per ardua ad astra, ”genom svårigheter mot stjärnorna”? | 0) Royal Navy / 1) Royal Air Force / 2) USA:s marinkår / 3) Franska främlingslegionen
+sprf-0003 [Stolta motton] Vilket filmbolag har det latinska mottot Ars gratia artis, ”konst för konstens skull”? | 0) Paramount / 1) Metro-Goldwyn-Mayer / 2) Warner Bros. / 3) Universal
+sprf-0004 [På kartan] Vad markerade orden ”Hic sunt leones”, här finns lejon, på medeltida kartor? | 0) Outforskat land / 1) Farliga sjövägar / 2) Fiendens borgar / 3) Kungliga jaktmarker
+sprf-0005 [Romarnas ord] Vilket hav kallade romarna Mare nostrum, ”vårt hav”? | 0) Svarta havet / 1) Medelhavet / 2) Atlanten / 3) Röda havet
+sprf-0006 [På universitetet] När börjar en föreläsning som är utsatt till klockan 10 cum tempore? | 0) Kvart över tio / 1) Exakt klockan tio / 2) Halv elva / 3) Kvart i tio
+sprf-0007 [Kroppsspråk] Vad gör den ena handen med den andra, enligt latinets manus manum lavat? | 0) Fyller den / 1) Håller den / 2) Tvättar den / 3) Gömmer den
+sprf-0008 [I förtroende] Vad menas med att något sägs sub rosa, ”under rosen”? | 0) Att det är en kärleksförklaring / 1) Att det bara är ett skämt / 2) Att det ska hållas hemligt / 3) Att det sägs i vredesmod
+sprf-0009 [Djurens latin] Var sitter giftet, enligt det latinska uttrycket in cauda venenum? | 0) I blicken / 1) I svansen / 2) I tungan / 3) I bägaren
+sprf-0010 [Vad heter du?] Hur slutar det latinska talesättet ”Nomen est …”, om namn som passar sin bärare? | 0) omen / 1) ratio / 2) amen / 3) lumen
+sprf-0011 [Romerska repliker] Vem klagade ”O tempora, o mores!” – o tider, o seder – i ett berömt tal? | 0) Seneca / 1) Caesar / 2) Cicero / 3) Nero
+sprf-0012 [Romerska repliker] Vad skulle förstöras, enligt den mening som Cato den äldre avslutade sina tal med? | 0) Kartago / 1) Troja / 2) Jerusalem / 3) Aten
+sprf-0013 [Romerska repliker] Vilket folks hövding ska ha sagt Vae victis, ”ve de besegrade”, när Rom brandskattades? | 0) Gallernas / 1) Hunnernas / 2) Vandalernas / 3) Goternas
+sprf-0014 [Romerska repliker] Vilken romersk kejsare ska ha sagt att en stor konstnär dog med honom? | 0) Marcus Aurelius / 1) Augustus / 2) Nero / 3) Vespasianus
+sprf-0015 [Romerska repliker] Vilken kejsare ska ha ropat på Varus att ge tillbaka hans legioner? | 0) Tiberius / 1) Augustus / 2) Caligula / 3) Trajanus
+sprf-0016 [Festlatin] Vad är det dags att göra när någon utropar ”Nunc est bibendum”? | 0) Sova / 1) Gå hem / 2) Dricka / 3) Betala notan
+sprf-0017 [Festlatin] Vad gör ingen nykter, enligt Cicero? | 0) Dansar / 1) Håller tal / 2) Friar / 3) Sjunger
+sprf-0018 [Plugga latin] Vad gör en full mage inte gärna, enligt ett latinskt talesätt? | 0) Arbetar / 1) Studerar / 2) Sover / 3) Dansar
+sprf-0019 [Familjelatin] Vad är en svärson in spe? | 0) En före detta svärson / 1) En rik svärson / 2) En blivande svärson / 3) En ingift svärson
+sprf-0020 [I bokhyllan] Vad har du skaffat om du har köpt en författares opera omnia? | 0) Den första boken / 1) Den sista boken / 2) De samlade verken / 3) De förbjudna verken
+sprf-0021 [I deckarhyllan] Vad är ett corpus delicti? | 0) Ett synligt bevis på ett brott / 1) Ett falskt alibi / 2) En lista över misstänkta / 3) En hemlig ledtråd i ett testamente
+sprf-0022 [I deckarhyllan] Vilken fråga ställer den som säger cui bono? | 0) Vem har fördel av det? / 1) Vem bär skulden? / 2) Vem får betala? / 3) Vem såg det hända?
+sprf-0023 [Folkets röst] Hur slutar det latinska talesättet ”Vox populi, vox …”? | 0) Romae / 1) mundi / 2) dei / 3) legis
+sprf-0024 [Romerska gudar] Vem får göra sådant som inte är tillåtet för oxen, enligt ett latinskt talesätt? | 0) Merkurius / 1) Herkules / 2) Mars / 3) Jupiter
+sprf-0025 [Gamla visdomar] Vad ska man inte titta på hos en skänkt häst, enligt latinets equi donati dentes non inspiciuntur? | 0) Tänderna / 1) Svansen / 2) Hovarna / 3) Ryggen
+sprf-0026 [Stolta motton] Vilket universitet har mottot Dominus illuminatio mea, ”Herren är mitt ljus”? | 0) Harvard / 1) Oxford / 2) Bologna / 3) Cambridge
+sprf-0027 [Om livet] Vad uppmanar det latinska uttrycket memento vivere oss att komma ihåg? | 0) Att dö / 1) Att förlåta / 2) Att älska / 3) Att leva
+sprf-0028 [Romerska repliker] Vilken filosof ska ha sagt att han visste att han ingenting visste? | 0) Epikuros / 1) Platon / 2) Aristoteles / 3) Sokrates
+sprf-0029 [Goda råd] Vad ska en lögnare ha gott, enligt ett latinskt ordspråk? | 0) Självförtroende / 1) Samvete / 2) Rykte / 3) Minne
+sprf-0030 [Goda råd] Vad urholkar droppen så småningom, enligt Ovidius? | 0) Stenen / 1) Isen / 2) Muren / 3) Trädet
+sprf-0031 [Skräckfyllt] Vad skräms man av om man har drabbats av horror vacui? | 0) Höjder / 1) Tomrum / 2) Mörker / 3) Döden
+sprf-0032 [På franska] Vad förpliktigar, enligt det franska uttrycket noblesse oblige? | 0) Rikedom / 1) Skönhet / 2) Lärdom / 3) Adelskap
+sprf-0033 [På franska] Vad har något förlorat om det har förlorat sin raison d'être? | 0) Sitt ursprungliga namn / 1) Sitt ekonomiska värde / 2) Sitt goda rykte / 3) Sitt existensberättigande
+sprf-0034 [På fina gatan] Vilka räknas till crème de la crème? | 0) De yngsta / 1) De mest beresta / 2) De allra förnämsta / 3) De nyrika
+sprf-0035 [På franska] Vad kallas den som generar omgivningen med sitt okonventionella uppträdande? | 0) Grandseigneur / 1) Femme fatale / 2) Enfant terrible / 3) Grande dame
+sprf-0036 [Bättre sent] Var kommer man på den perfekta repliken, enligt det franska uttrycket esprit d'escalier? | 0) I vagnen / 1) I badet / 2) I trappan / 3) I sängen
+sprf-0037 [Franska köket] Vilken färg är det som nämns i namnet haricots verts? | 0) Gul / 1) Vit / 2) Grön / 3) Röd
+sprf-0038 [I glaset] Vilket slags vatten är eau-de-vie, en destillerad fruktsprit, enligt namnet? | 0) Eldvatten / 1) Silvervatten / 2) Livsvatten / 3) Änglavatten
+sprf-0039 [I det finstilta] Vad åberopar den som slipper uppfylla ett avtal på grund av krig? | 0) Carte blanche / 1) Fait accompli / 2) Force majeure / 3) Laissez-faire
+sprf-0040 [På scenen] Hur många dansar en pas de deux? | 0) Fyra / 1) Två / 2) Tre / 3) Åtta
+sprf-0041 [Vid pianot] Vad betyder det att ett pianostycke ska spelas à quatre mains? | 0) Fyra gånger i rad / 1) Med korsade händer / 2) På fyra olika pianon / 3) Av två personer vid samma piano
+sprf-0042 [På franska] Vad suckar man om man säger ”c'est la vie”? | 0) Vilken otur / 1) Det gör ingenting / 2) Nu räcker det / 3) Sånt är livet
+sprf-0043 [På kaféet] Vad betyder garçon, som används om kypare på franska, egentligen? | 0) Tjänare / 1) Springare / 2) Pojke / 3) Vän
+sprf-0044 [Kvickt sagt] Vad är en bonmot? | 0) En liten chokladbit / 1) Ett sista ord / 2) En kvick formulering / 3) En artig hälsning
+sprf-0045 [På franska] Vad är en habitué på ett kafé? | 0) En betald pianist / 1) En servitör / 2) En stamgäst / 3) En ägare
+sprf-0046 [På franska] Vad har den för mycket av som drabbas av embarras de richesse? | 0) Skulder / 1) Beundrare / 2) Fritid / 3) Saker att välja på
+sprf-0047 [Utomlands] Vad arbetar en au pair vanligen med? | 0) Undervisning och tolkning / 1) Trädgård och lantbruk / 2) Guidning och turism / 3) Hushåll och barnpassning
+sprf-0048 [Porträttkonst] Hur är en person avbildad om porträttet är en face? | 0) Rakt framifrån / 1) Snett bakifrån / 2) Från sidan / 3) Uppifrån
+sprf-0049 [Utrop!] Vad betyder utropet ”voilà!” ungefär? | 0) Se där! / 1) Så synd! / 2) Kom in! / 3) Skynda på!
+sprf-0050 [På restaurangen] Vad är en chambre séparée på en restaurang? | 0) Ett bord utomhus / 1) En delad dessert / 2) En extra servitör / 3) Ett enskilt rum
+sprf-0051 [Etikett] Vad behärskar den som har savoir-vivre? | 0) Konsten att tjäna pengar / 1) Konsten att uppföra sig / 2) Konsten att föra sig på häst / 3) Konsten att laga mat
+sprf-0052 [På konstmuseet] Vad är ett objet trouvé? | 0) En förfalskad målning / 1) En återfunnen stöldvara / 2) Ett upphittat föremål som blivit konst / 3) En staty utan huvud
+sprf-0053 [Under jorden] Vad är det franska ordet bakom våningstypen suterräng? | 0) Soutien / 1) Soubrette / 2) Souterrain / 3) Sous-chef
+sprf-0054 [Limousine, tack] Vad är den stora personbilen limousine uppkallad efter? | 0) En fransk bilbyggare / 1) En belgisk drottning / 2) En gata i Paris / 3) Ett franskt landskap
+sprf-0055 [Hej på er!] Vad kan det italienska ciao betyda, förutom hej? | 0) Skål / 1) Förlåt / 2) Hej då / 3) Tack
+sprf-0056 [Hallå där!] Vad svarade Alexander Graham Bell med när någon ringde hans nya telefon? | 0) Hello / 1) Present / 2) Good day / 3) Ahoy
+sprf-0057 [Hallå där!] Vilken uppfinnare brukar få äran av att ”hello” blev den vanliga telefonhälsningen? | 0) Samuel Morse / 1) Alexander Graham Bell / 2) Guglielmo Marconi / 3) Thomas Edison
+sprf-0058 [Botten upp] Vad betyder det japanska skålropet kanpai ordagrant? | 0) Till din hälsa / 1) God aptit / 2) Töm glaset / 3) Länge leve kejsaren
+sprf-0059 [Botten upp] I vilket land ropar man ”Na zdrowie!” när man skålar? | 0) Grekland / 1) Polen / 2) Ungern / 3) Finland
+sprf-0060 [Botten upp] Vad önskar man varandra med det spanska skålropet ¡Salud!? | 0) Kärlek / 1) Lycka / 2) Hälsa / 3) Rikedom
+sprf-0061 [Botten upp] Vad härmar det italienska skålropet cin cin? | 0) Ljudet av glas som möts / 1) En fågels sång / 2) Klockor i ett kyrktorn / 3) En droppande tunna
+sprf-0062 [Botten upp] Från vilket språk kommer tyskarnas skålord prost? | 0) Polska / 1) Hebreiska / 2) Latin / 3) Franska
+sprf-0063 [Botten upp] Vad heter skål på skotsk gaeliska? | 0) Beannachd / 1) Madainn / 2) Slàinte / 3) Fàilte
+sprf-0064 [Frid vare] Vad önskar man någon med den arabiska hälsningen as-salamu alaykum? | 0) Rikedom / 1) Ett långt liv / 2) God aptit / 3) Frid
+sprf-0065 [Resefraser] Vad säger man om man lägger till inshallah efter en plan? | 0) Så snart som möjligt / 1) Med största nöje / 2) Om Gud vill / 3) Aldrig i livet
+sprf-0066 [Resefraser] På vilket språk tackar man med orden ”baie dankie”? | 0) Turkiska / 1) Afrikaans / 2) Finska / 3) Esperanto
+sprf-0067 [Resefraser] Vad heter tack på lettiska? | 0) Lūdzu / 1) Labdien / 2) Sveiki / 3) Paldies
+sprf-0068 [Resefraser] I vilket land kan man tacka med ”vielmols merci”? | 0) Luxemburg / 1) Monaco / 2) Liechtenstein / 3) Belgien
+sprf-0069 [Resefraser] Vad betyder det samiska ”buorre beaivi”? | 0) Trevlig resa / 1) God natt / 2) God dag / 3) Tack så mycket
+sprf-0070 [Hälsa på romare] Vad sa en romare som ville säga hej till en enda person? | 0) Vale / 1) Avete / 2) Amen / 3) Ave
+sprf-0071 [Hälsa på romare] Vad betyder det latinska ”amo te”? | 0) Jag saknar dig / 1) Jag tackar dig / 2) Jag hälsar dig / 3) Jag älskar dig
+sprf-0072 [Hej på er!] Varifrån kommer det vardagliga hejordet ”tjena”? | 0) Er ödmjuke tjänare / 1) Tjänstefolkets rop / 2) Det tjänar mig väl / 3) Tjäna pengar
+sprf-0073 [Hej på er!] Varför började medlemmarna i Götiska förbundet hälsa med ”hej” på 1800-talet? | 0) De ville slippa titlar / 1) De förkortade ett psalmord / 2) De ville låta franska / 3) De trodde att det var vikingalikt
+sprf-0074 [Gratulerar!] Vid vilket tillfälle passar det att utropa ”mazel tov!”? | 0) När man säger god natt / 1) När något bra har hänt / 2) När man ber om ursäkt / 3) När någon nyser
+sprf-0075 [Landet heter] Vilket land kallar sig självt för Magyarország? | 0) Georgien / 1) Ungern / 2) Albanien / 3) Bulgarien
+sprf-0076 [Vem bestämmer?] Vilka har makten i en plutokrati? | 0) De äldsta / 1) De lärda / 2) Prästerna / 3) De rika
+sprf-0077 [Vem bestämmer?] Vad betyder ordet teokrati? | 0) Folkstyre / 1) Enmansvälde / 2) Adelsvälde / 3) Gudsvälde
+sprf-0078 [Vem bestämmer?] Vilka har makten i en gerontokrati? | 0) De lärda / 1) De rika / 2) De militära / 3) De gamla
+sprf-0079 [Vem bestämmer?] Vad gör makthavarna i en kleptokrati framför allt? | 0) Stjäl / 1) Sover / 2) Ber / 3) Krigar
+sprf-0080 [Vem bestämmer?] Vad betyder det grekiska oligos, som ingår i ordet oligarki? | 0) Olja / 1) Fåtal / 2) Folkmassa / 3) Guld
+sprf-0081 [Vem bestämmer?] Vilka är det som styr i en aristokrati, om man översätter ordet från grekiskan? | 0) De starkaste / 1) De äldsta / 2) De rikaste / 3) De bästa
+sprf-0082 [Grekiska delar] Vad betyder det grekiska monos, som gett oss ordet monarki? | 0) Alla / 1) Krona / 2) Kung / 3) En
+sprf-0083 [Grekiska delar] Vad står autos för i ord som autograf och automatisk? | 0) Bil / 1) Själv / 2) Äkta / 3) Snabb
+sprf-0084 [Grekiska delar] Vad har en autodidakt gjort? | 0) Kört bil utan körkort / 1) Lärt sig själv / 2) Byggt egna maskiner / 3) Skrivit sin självbiografi
+sprf-0085 [Kärlek och hat] Vilka är det en misantrop avskyr? | 0) Läkare / 1) Människor / 2) Barn / 3) Hundar
+sprf-0086 [Kärlek och hat] Vad är filantropi ordagrant kärlek till? | 0) Visheten / 1) Naturen / 2) Människan / 3) Konsten
+sprf-0087 [Kärlek och hat] Vad betyder telos, som ihop med filos, ”vän”, har bildat ordet filateli? | 0) Avgift / 1) Fjärran / 2) Samling / 3) Brev
+sprf-0088 [Världsvant] Vad är en kosmopolit ordagrant? | 0) Himlavandrare / 1) Stadsvakt / 2) Världsmedborgare / 3) Rymdresenär
+sprf-0089 [Grekiska delar] Vad betyder pan, som i panteism och pandemi? | 0) Sjukdom / 1) Bröd / 2) Allt / 3) Skog
+sprf-0090 [Grekiska delar] Vad betyder det lilla a:et i början av ordet ateist? | 0) Över / 1) Utan / 2) Mot / 3) Alla
+sprf-0091 [Grekiska delar] Vad betyder förleden anti i antibiotika och antiseptisk? | 0) Före / 1) Utan / 2) Mot / 3) Efter
+sprf-0092 [Runt om] Vad betyder amfi i ordet amfiteater? | 0) Runt om / 1) Stor / 2) Utomhus / 3) Dubbel
+sprf-0093 [Fot mot fot] Vilken kroppsdel är grekiskans pous, som avslutar ordet antipod? | 0) Motsats / 1) Jord / 2) Punkt / 3) Fot
+sprf-0094 [Bok och bild] Vilken sorts plats är en theke, det grekiska ord som finns i apotek och bibliotek? | 0) Marknad / 1) Lärosal / 2) Förvaringsrum / 3) Trädgård
+sprf-0095 [Bok och bild] Vad förvaras i ett pinakotek? | 0) Tavlor / 1) Böcker / 2) Viner / 3) Mynt
+sprf-0096 [Dålig klang] Vad betyder kakos i ordet kakofoni? | 0) Hög / 1) Dålig / 2) Sprucken / 3) Kaka
+sprf-0097 [Eldigt] Vad betyder mania, som avslutar både pyromani och kleptomani? | 0) Galenskap / 1) Brott / 2) Längtan / 3) Hemlighet
+sprf-0098 [Lära om läror] Vilka djur är föremålet för iktyologi? | 0) Fåglar / 1) Maskar / 2) Fiskar / 3) Hästar
+sprf-0099 [Lära om läror] Vad handlar antropologi om? | 0) Forntida djur / 1) Tropikerna / 2) Myror / 3) Människan
+sprf-0100 [På sjukhuset] Vad betyder orthos, som i ortopedi och ortoceratit? | 0) Rak / 1) Ben / 2) Gammal / 3) Stark
+sprf-0101 [På sjukhuset] Vad betyder anestesi ordagrant? | 0) Mot smärta / 1) Djup sömn / 2) Utan känsla / 3) Före snittet
+sprf-0102 [Till bords] Vad betydde symposion, som gett oss ordet symposium, för de gamla grekerna? | 0) Lektion / 1) Bönestund / 2) Tävling / 3) Dryckeslag
+sprf-0103 [Historien bakom] Vad betydde det grekiska ordet bakom anekdot? | 0) Kort brev / 1) Icke utgiven / 2) Hemlig vän / 3) Rolig historia
+sprf-0104 [Eftertänksamt] Vilken sagofigur är det grekiska nanos, som har gett oss förleden nano? | 0) Dvärg / 1) Tomte / 2) Älva / 3) Jätte
+sprf-0105 [Hel och hållen] Vad ser man till om man har ett holistiskt synsätt, från grekiskans holos? | 0) Detaljerna / 1) Hälsan / 2) Helheten / 3) Hjärtat
+sprf-0106 [Ur urtiden] Vilken kroppsdel ingår i flygödlenamnet Pterodactylus, förutom vingen? | 0) Finger / 1) Näbb / 2) Klo / 3) Tand
+sprf-0107 [Ur urtiden] Vilken egenskap syftar grekiskans neos på, i ord som neon och neolitisk? | 0) Ny / 1) Gas / 2) Ljus / 3) Sten
+sprf-0108 [Grundämnen] Vad betyder det grekiska ord som gett ädelgasen argon dess namn? | 0) Luktfri / 1) Tung / 2) Lat / 3) Osynlig
+sprf-0109 [Grundämnen] Vad betyder det grekiska ordet fosforos, som gett fosfor dess namn? | 0) Ljusbärare / 1) Nattsol / 2) Rökande / 3) Eldsten
+sprf-0110 [Skivsamlingen] Vad syftar extended play på i skivformatet EP? | 0) Extra högt ljud / 1) Exklusivt tryck / 2) Tidig utgåva / 3) Förlängd speltid
+sprf-0111 [Skivsamlingen] Vad står bandnamnet AC/DC för? | 0) Växelström/likström / 1) Akustiskt/digitalt / 2) Högt/lågt / 3) Före Kristus/efter Kristus
+sprf-0112 [Livsmotton] Vilken livsvisdom gömmer sig i förkortningen YOLO? | 0) Gör det du älskar / 1) Unga lär av de äldre / 2) Man lever bara en gång / 3) Man är så ung som man känner sig
+sprf-0113 [Förkortat] Vad säger den som kallas en nimby? | 0) Inte på min bakgård / 1) Nu är det min tur / 2) Ingen bestämmer över mig / 3) Inte i mitt namn
+sprf-0114 [I datorn] Vad lovar datorförkortningen WYSIWYG? | 0) Det du söker hittar du / 1) Det du köper äger du / 2) Det du ser är det du får / 3) Det du skriver sparas direkt
+sprf-0115 [På vägen] Vad står SUV för, om stora, terrängliknande bilar? | 0) Standard urban van / 1) Special use vehicle / 2) Super utility van / 3) Sport utility vehicle
+sprf-0116 [Snickarglädje] Vad betyder DIY på hantverkssajter? | 0) Designa inomhus / 1) Dagens innovation / 2) Gör det själv / 3) Direkt till dig
+sprf-0117 [Blåljus] Vad står T:et för i den amerikanska insatsstyrkan SWAT? | 0) Tactics / 1) Team / 2) Trained / 3) Terror
+sprf-0118 [Förkortat] Vad står bokstäverna i INRI på korset för på latin? | 0) I Herrens namn vilar Jesus / 1) Jesus, son av Israels Gud / 2) Jesus från Nasaret, judarnas konung / 3) Han är uppstånden
+sprf-0119 [Förkortat] Vad står bokstaven I för i förkortningen IQ? | 0) Intelligens / 1) Individ / 2) Information / 3) Instinkt
+sprf-0120 [I labbet] Från vilket språk kommer förkortningen LSD? | 0) Tyska / 1) Latin / 2) Franska / 3) Engelska
+sprf-0121 [Förkortat] Vad är Gestapo en förkortning av? | 0) Gerechte Strafpolizei / 1) Geheime Staatspolizei / 2) Germanische Staatspost / 3) Gesamte Staatspolitik
+sprf-0122 [Blåljus] Vad var Interpol från början, innan det blev en del av polisens officiella namn? | 0) En tidning / 1) Ett kodord för guld / 2) En telegramadress / 3) En fartygslinje
+sprf-0123 [I datorn] Vad står G:et för i bildformatet GIF? | 0) General / 1) Google / 2) Global / 3) Graphics
+sprf-0124 [Färglära] Vilka tre ord gömmer sig i färgsystemet RGB? | 0) Rött, grönt och blått / 1) Rött, gult och blått / 2) Rosa, guld och beige / 3) Rosa, grått och brunt
+sprf-0125 [Tyska bolag] Vad står mbH för i den tyska bolagsformen GmbH? | 0) Med begränsat ansvar / 1) Med många ägare / 2) Med kunglig tillåtelse / 3) Med statligt stöd
+sprf-0126 [Länder i klump] Vilket lands första bokstav är S:et i Brics? | 0) Sydkorea / 1) Saudiarabien / 2) Spanien / 3) Sydafrika
+sprf-0127 [I datorn] Vilka två ord har bildat datorordet bit? | 0) Binary och digit / 1) Byte och input / 2) Basic och unit / 3) Big och integer
+sprf-0128 [Snabbt på tangenter] Vad heter tyskarnas motsvarighet till tangentbordet Qwerty? | 0) Azerty / 1) Qzerty / 2) Dvorak / 3) Qwertz
+sprf-0129 [Hopslaget] Vilka två universitet har slagits ihop i namnet Oxbridge? | 0) Oxenholme och Cambridge / 1) Oxford och Tonbridge / 2) Oxley och Bridgewater / 3) Oxford och Cambridge
+sprf-0130 [Hopslaget] Vilka två raser har slagits ihop i hundnamnet labradoodle? | 0) Labrador och collie / 1) Labrador och pudel / 2) Labrador och tax / 3) Labrador och pekingese
+sprf-0131 [Hopslaget] Vad betyder mock i mockumentär? | 0) Rolig / 1) Falsk / 2) Hemlig / 3) Kort
+sprf-0132 [Hopslaget] Vilket språk blandas med engelska i det som kallas franglais? | 0) Finska / 1) Frisiska / 2) Franska / 3) Flamländska
+sprf-0133 [Hopslaget] Vilka två länders språk blandas när någon pratar svorska? | 0) Sveriges och Norges / 1) Sveriges och Rysslands / 2) Sveriges och Finlands / 3) Sveriges och Danmarks
+sprf-0134 [Hopslaget] I vilket land talas mest singlish, ett kreolspråk som bygger på engelska? | 0) Singapore / 1) Sri Lanka / 2) Sydkorea / 3) Slovenien
+sprf-0135 [Lovsång] Vad betyder det hebreiska uttrycket halleluja? | 0) Kom tillbaka / 1) Prisa Gud / 2) Fred på jorden / 3) Så är det
+sprf-0136 [Titlar] Vilken titel betyder ”min lärare” på hebreiska? | 0) Rabbi / 1) Imam / 2) Lama / 3) Guru
+sprf-0137 [Bergens folk] Vilket väderstreck ingår i betydelsen av folknamnet sherpa? | 0) Söder / 1) Öster / 2) Norr / 3) Väster
+sprf-0138 [Bergens folk] Vad betyder ordet schaman på det sibiriska språket evenki? | 0) Den som dansar / 1) Den som drömmer / 2) Den som vet / 3) Den som helar
+sprf-0139 [Skarpa tungor] Vad betydde det grekiska ord som sarkasm kommer av? | 0) Skratta högt / 1) Stänga munnen / 2) Slita sönder kött / 3) Hugga ved
+sprf-0140 [Ädla ord] Vilken färg ingår i det grekiska ursprunget till ordet safir? | 0) Vit / 1) Röd / 2) Grön / 3) Blå
+sprf-0141 [Till sjöss] Vad härskade en amiral över, enligt det arabiska ursprunget amir-al-bahr? | 0) Slottet / 1) Vinden / 2) Hamnen / 3) Havet
+sprf-0142 [Till sjöss] Vad var en canoa på det karibiska språk som gett oss ordet kanot? | 0) Flod / 1) Trädstam / 2) Paddel / 3) Båt
+sprf-0143 [Spansk kväll] Vad betyder det spanska ordet fiesta? | 0) Dans / 1) Fest / 2) Vila / 3) Mat
+sprf-0144 [Spansk kväll] Hur skulle man översätta brava i Costa Brava? | 0) Vild / 1) Solig / 2) Vacker / 3) Modig
+sprf-0145 [Bron i Florens] Vilken bros namn är italienska för ”Gamla bron”? | 0) Suckarnas bro / 1) Ponte Sant'Angelo / 2) Rialtobron / 3) Ponte Vecchio
+sprf-0146 [Tidningsstället] Vilken fransk tidning har ett namn som betyder ”Världen”? | 0) Libération / 1) Le Parisien / 2) Le Monde / 3) Le Figaro
+sprf-0147 [I tv-rutan] Vilken tv-kanals namn betyder ”Ön” på arabiska? | 0) Al-Jazira / 1) Al-Arabiya / 2) Al-Mayadeen / 3) Al-Manar
+sprf-0148 [I flygande fläng] Vilket flygplan har fått sitt namn av latinets ord för enighet? | 0) Caravelle / 1) Concorde / 2) Tupolev / 3) Comet
+sprf-0149 [Berget i Afrika] Vad står namnet på Kilimanjaros högsta topp, Uhuru, för på swahili? | 0) Frihet / 1) Snö / 2) Gud / 3) Lejon
+sprf-0150 [Operakväll] Vad får ingen göra, enligt arian Nessun dorma? | 0) Sova / 1) Fly / 2) Sjunga / 3) Gråta
+sprf-0151 [Operakväll] Vad är en diva ursprungligen på latin? | 0) En änka / 1) En sångerska / 2) En drottning / 3) En gudinna
+sprf-0152 [Operakväll] Vad betyder det italienska ordet falso, som gett falsetten dess namn? | 0) Ljus / 1) Falsk / 2) Hög / 3) Svag
+sprf-0153 [Operakväll] Vad betyder det italienska ordet libretto? | 0) Liten bok / 1) Lätt musik / 2) Fri dikt / 3) Lång sång
+sprf-0154 [Neapelsång] Vad är det som är ”mitt” i den neapolitanska sången O sole mio? | 0) Havet / 1) Hjärtat / 2) Vinet / 3) Solen
+sprf-0155 [På dansgolvet] Vilken pardans har ett spanskt namn som betyder ”dubbelsteg”? | 0) Bolero / 1) Rumba / 2) Flamenco / 3) Pasodoble
+sprf-0156 [På dansgolvet] Vad härmar namnet cha-cha-cha, enligt en förklaring? | 0) Ett tåg / 1) En papegoja / 2) En skallra / 3) Ljudet av släpande fötter
+sprf-0157 [På dansgolvet] Vilken betydelse har bossa i namnet bossa nova, ungefär? | 0) Trend / 1) Hav / 2) Dans / 3) Rytm
+sprf-0158 [I soppskålen] Vad betyder molli i āhuacamolli, det aztekiska ordet bakom guacamole? | 0) Mos / 1) Skål / 2) Salt / 3) Sås
+sprf-0159 [I kylen] Vad heter ”färsk grädde” på franska, ett namn som lurar oss lite? | 0) Petit-suisse / 1) Crème brûlée / 2) Fromage blanc / 3) Crème fraiche
+sprf-0160 [Vid sushidisken] Vad betyder sake för en japan? | 0) All alkohol / 1) Rått ris / 2) God hälsa / 3) Varm dryck
+sprf-0161 [Bilden talar] Vad betyder det latinska ordet audio? | 0) Jag spelar / 1) Jag hör / 2) Jag talar / 3) Jag ser
+sprf-0162 [På mötet] Vad betyder agenda egentligen på latin? | 0) Det som bör göras / 1) Det som är hemligt / 2) De som är här / 3) Det som har sagts
+sprf-0163 [Paus] Vad innebär ett moratorium, av latinets ord för dröjande? | 0) En dubblering / 1) Ett uppskov / 2) En begravning / 3) Ett förbud för alltid
+sprf-0164 [På två hjul] Vad betyder velox, som finns i cykelns gamla namn velociped? | 0) Hjul / 1) Snabb / 2) Två / 3) Tyst
+sprf-0165 [Barnens ord] Varifrån har orden mama och papa sitt ursprung? | 0) Latinska verb / 1) Medeltida visor / 2) Romerska gudar / 3) Spädbarnens joller
+sprf-0166 [Ord på resa] Från vilket språk har vi fått ordet kaffe, qahwa? | 0) Persiska / 1) Swahili / 2) Turkiska / 3) Arabiska
+sprf-0167 [Ord på resa] Vad är en kitab, ett ord som liknar sig från arabiska till swahili och turkiska? | 0) Resa / 1) Bok / 2) Skola / 3) Värld
+sprf-0168 [Lyxproblem] Vad kallas ord som ser likadana ut i två språk men betyder olika saker? | 0) Dubbla agenter / 1) Falska vänner / 2) Onda tvillingar / 3) Stumma syskon
+sprf-0169 [Språkrekord] I vilket land ligger orten Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch? | 0) Wales / 1) Skottland / 2) Island / 3) Irland
+sprf-0170 [Språkrekord] Varför fick en walesisk by sitt 58 bokstäver långa namn på 1860-talet? | 0) För att vinna en vadslagning / 1) För att hedra en kung / 2) För att reta engelsmännen / 3) För att locka turister
+sprf-0171 [Språkrekord] Vilken huvudstads fullständiga ceremoniella namn är världens längsta ortnamn? | 0) Wellington / 1) Nuuk / 2) Bangkok / 3) Colombo
+sprf-0172 [Språkrekord] Vad gjorde Tamatea på den nyazeeländska kulle vars namn har 85 bokstäver? | 0) Slogs med en drake / 1) Gifte sig / 2) Planterade ett träd / 3) Spelade flöjt
+sprf-0173 [Språkrekord] I vilket land ligger byn Y, som har landets kortaste ortnamn? | 0) Spanien / 1) Danmark / 2) Frankrike / 3) Belgien
+sprf-0174 [Språkrekord] Vilket dokument är världens mest översatta, enligt Guinness rekordbok? | 0) Versaillesfreden / 1) FN:s deklaration om mänskliga rättigheter / 2) USA:s konstitution / 3) Romfördraget
+sprf-0175 [Långa ord] Ur vilken Disneyfilm kommer ordet supercalifragilisticexpialidocious? | 0) Askungen / 1) Mary Poppins / 2) Peter Pan / 3) Djungelboken
+sprf-0176 [Långa ord] Vad är pneumonoultramicroscopicsilicovolcanoconiosis, ett ord på 45 bokstäver? | 0) Ett mikroskop / 1) En vulkanisk bergart / 2) Ett läkemedel / 3) En lungsjukdom
+sprf-0177 [Långa ord] Vad gör den som ägnar sig åt floccinaucinihilipilification? | 0) Räknar små saker / 1) Talar flytande latin / 2) Avfärdar något som värdelöst / 3) Samlar på udda föremål
+sprf-0178 [Långa ord] Vilken författare fyllde Finnegans Wake med påhittade ord på hundra bokstäver? | 0) Samuel Beckett / 1) Virginia Woolf / 2) James Joyce / 3) Lewis Carroll
+sprf-0179 [Långa ord] Vad beskriver ett 171 bokstäver långt ord i en komedi av greken Aristofanes? | 0) En maträtt / 1) En gudinna / 2) En krigsmaskin / 3) Ett tempel
+sprf-0180 [Utdöda språk] Vad var speciellt med språket ubychiska, som dog ut 1992? | 0) Det saknade verb / 1) Det skrevs bara med siffror / 2) Det talades bara av kvinnor / 3) Det hade bara två vokaler
+sprf-0181 [Svåröversatt] Vad heter det korta ordet från Eldslandet för två som väntar på att den andra ska ta första steget? | 0) Saudade / 1) Ubuntu / 2) Mamihlapinatapai / 3) Ikigai
+sprf-0182 [Svåröversatt] Vilket japanskt ord beskriver det som ger en människas liv mening? | 0) Umami / 1) Kawaii / 2) Ikigai / 3) Origami
+sprf-0183 [Svåröversatt] Vilket portugisiskt ord för hemlängtan och vemod förknippas med fadomusiken? | 0) Samba / 1) Bossa / 2) Saudade / 3) Fiesta
+sprf-0184 [Ljuva livet] Vad ägnar man sig åt om man hänger sig åt dolce far niente? | 0) Heta danser / 1) Långa resor / 2) God mat / 3) Ljuvlig sysslolöshet
+sprf-0185 [Medmänskligt] Från vilken världsdel kommer ordet ubuntu, som ungefär betyder medmänsklighet? | 0) Asien / 1) Sydamerika / 2) Oceanien / 3) Afrika
+sprf-0186 [På danska] Vilket tal menar en dansk som säger halvtreds? | 0) 50 / 1) 150 / 2) 35 / 3) 30
+sprf-0187 [På danska] Hur mycket ska du betala om kassörskan i Köpenhamn säger ni og halvfems? | 0) 49 kronor / 1) 59 kronor / 2) 95 kronor / 3) 99 kronor
+sprf-0188 [På finska] Vilken möbel är en tuoli, ett lån från svenskan? | 0) Bord / 1) Säng / 2) Stol / 3) Skåp
+sprf-0189 [På finska] Vilket svenskt ord har blivit finskans ranta? | 0) Strand / 1) Tant / 2) Ränta / 3) Rand
+sprf-0190 [På isländska] Vad är en tölva, ett isländskt ord bildat av tala och völva? | 0) En präst / 1) En dator / 2) En räv / 3) En vulkan
+sprf-0191 [På isländska] Vad kallar islänningarna sími, ett gammalt ord för tråd? | 0) Fiskelina / 1) Telefon / 2) Internet / 3) Spindel
+sprf-0192 [Dagar i veckan] Vilken veckodag heter Mittwoch på tyska? | 0) Onsdag / 1) Lördag / 2) Tisdag / 3) Torsdag
+sprf-0193 [Grekiska bokstäver] Vilken bokstavs namn betyder ”stort o” på grekiska? | 0) Omikron / 1) Ypsilon / 2) Theta / 3) Omega
+sprf-0194 [Första bokstaven] Vilket djur betyder egentligen det hebreiska bokstavsnamnet alef? | 0) Fisk / 1) Örn / 2) Oxe / 3) Lejon
+sprf-0195 [Bokstavsnamn] Vilken bokstav kallar engelsmännen ”dubbel-u”? | 0) V / 1) Y / 2) W / 3) U
+sprf-0196 [Tecken i tiden] Vad kallas tecknet # på en telefons knappsats? | 0) Kors / 1) Stjärna / 2) Fyrkant / 3) Trappa
+sprf-0197 [A som i Adam] Vilket namn bytte Harald plats med i det svenska bokstaveringsalfabetet 1960? | 0) Hans / 1) Henrik / 2) Helge / 3) Hugo
+sprf-0198 [Esperantokurs] Vilken bokstav slutar alla substantiv i grundform på i esperanto? | 0) E / 1) A / 2) S / 3) O
+sprf-0199 [På thailändska] Hur många toner kan en stavelse ha i thailändskan? | 0) Tre / 1) Två / 2) Tolv / 3) Fem
+sprf-0200 [Stora tal] Vilket tal kallas lakh i Indien? | 0) 10 000 / 1) 1 000 000 / 2) 1 000 / 3) 100 000
+sprf-0201 [Djurläten] Vilket djurs läte återgav de gamla grekerna med ordet koax? | 0) Åsnans / 1) Hundens / 2) Tuppens / 3) Grodans
+sprf-0202 [Hjärtljud] Vad låter dokidoki om man frågar en japan? | 0) Regn mot ett tak / 1) Ett hjärta som slår / 2) En dörrklocka / 3) Ett tåg som rullar
+sprf-0203 [Bara en gång] Hur många gånger förekommer ett hapax legomenon i en text? | 0) Tio / 1) Tre / 2) Två / 3) En
+sprf-0204 [Kärlek på resa] Hur säger en vietnamesisk man ”jag älskar dig” till en kvinna, ordagrant översatt? | 0) Storebror älskar lillasyskon / 1) Jag är din skugga / 2) Solen älskar månen / 3) Hjärtat dricker te
+sprf-0205 [Cockney] Vad måste man kunna höra där man föds för att räknas som äkta cockney? | 0) Big Ben / 1) Kyrkklockor / 2) Hästhovar / 3) Themsens vågor
+sprf-0206 [Äkta uttal] Vilket bakverk avslöjar med hårt eller mjukt uttal varifrån i Sverige man kommer? | 0) Bulle / 1) Semla / 2) Tårta / 3) Kex
+sprf-0207 [Ögruppen] På vilken ö talar man papiamento? | 0) Kreta / 1) Bali / 2) Aruba / 3) Tasmanien
+sprf-0208 [Språkkurs] Vad betyder bahasa i bahasa Indonesia? | 0) Folk / 1) Ö / 2) Språk / 3) Land
+sprf-0209 [Måttligt] Hur stor del är en milli av något, som i millimeter? | 0) En hundradel / 1) En miljondel / 2) En tiondel / 3) En tusendel
+sprf-0210 [Måttligt] Vilken del av en helhet står centi för, som i centimeter? | 0) En fjärdedel / 1) En hundradel / 2) En tiondel / 3) En tusendel
+sprf-0211 [Växtgift] Vad har förgiftats om man har använt en fungicid? | 0) Ogräs / 1) Insekter / 2) Svamp / 3) Råttor
+sprf-0212 [Enfärgat] Vad betyder uniform egentligen på latin? | 0) Välklädd / 1) Tjänstvillig / 2) Likformig / 3) Ensam
+sprf-0213 [God jul!] På vilket språk önskar man god jul med orden Feliz Navidad? | 0) Rumänska / 1) Portugisiska / 2) Italienska / 3) Spanska
+sprf-0214 [Låttitlar] Vad uppmanar Coldplays låttitel Viva la vida lyssnaren att göra? | 0) Älska sin nästa / 1) Leva livet / 2) Dansa mer / 3) Resa bort
+sprf-0215 [Låttitlar] Vilken engelsk fras förklarar det sjungna uttrycket ”que sera, sera”? | 0) All you need is love / 1) Whatever will be, will be / 2) Love me tender / 3) Let it be
+sprf-0216 [Låttitlar] Vilket tal hoppar Bono fram till när han räknar in Vertigo på spanska: uno, dos, tres …? | 0) 4 / 1) 100 / 2) 10 / 3) 14
+sprf-0217 [Låttitlar] Vilken orsak anges i titeln på italienska hiten Sarà perché ti amo? | 0) För att det regnar / 1) För att jag älskar dig / 2) För att natten är ung / 3) För att du gick
+sprf-0218 [På tågstationen] Vilken stad har du kommit till om skylten säger Firenze? | 0) Ferrara / 1) Fiume / 2) Frankfurt / 3) Florens
+sprf-0219 [På tågstationen] Vilken stad kallar invånarna Praha? | 0) Pressburg / 1) Paris / 2) Prag / 3) Pisa
+sprf-0220 [På tågstationen] Vilken schweizisk stad kallar tyskarna för Genf? | 0) Bern / 1) Genua / 2) Genève / 3) Gent
+sprf-0221 [På tågstationen] Vilken huvudstad heter Bruxelles på franska och Brussel på nederländska? | 0) Brygge / 1) Bukarest / 2) Bratislava / 3) Bryssel
+sprf-0222 [På tågstationen] Vilken italiensk stad närmar du dig om vägskylten säger Torino? | 0) Trieste / 1) Trento / 2) Taranto / 3) Turin
+sprf-0223 [Svenska förkortningar] Vad står V, V och S för i VVS, rörmokarens bransch? | 0) Vatten, värme och spillvatten / 1) Vatten, ventiler och slangar / 2) Värme, ventilation och sanitet / 3) Värme, vatten och service
+sprf-0224 [Svenska förkortningar] Vilket gammalt ord ligger bakom sjukhusförkortningen BB? | 0) Barnbädd / 1) Barnsbörd / 2) Babyboende / 3) Barnbord
+sprf-0225 [Förkortat] Vad är HR på ett företag? | 0) Juristerna / 1) Personalavdelningen / 2) Ledningsgruppen / 3) Växeln
+sprf-0226 [Gamla visdomar] Vad är uppfinningarnas moder, enligt det latinska mater artium necessitas? | 0) Nyfikenheten / 1) Fantasin / 2) Nöden / 3) Slumpen
+sprf-0227 [Gamla visdomar] Vem står lyckan bi, enligt det latinska fortes fortuna adiuvat? | 0) Den rike / 1) Den djärve / 2) Den vackre / 3) Den tålmodige
+sprf-0228 [Gamla visdomar] Vad är inlärningens moder, enligt repetitio est mater studiorum? | 0) Stränghet / 1) Nyfikenhet / 2) Upprepning / 3) Tystnad
+sprf-0229 [Inte på en dag] Vilken stad byggdes inte på en dag? | 0) Babylon / 1) Rom / 2) Aten / 3) Paris
+sprf-0230 [Undantagsfall] Vad finns det till varje regel, enligt nulla regula sine exceptione? | 0) Ett undantag / 1) En förklaring / 2) Ett straff / 3) En lucka
+sprf-0231 [Djurens latin] Vilket djur är människan mot människan, enligt det latinska homo homini lupus? | 0) Räv / 1) Lejon / 2) Orm / 3) Varg
+sprf-0232 [Tänkare med skägg] Vad är det som inte gör någon till filosof, enligt ett latinskt talesätt? | 0) Skägget / 1) Tystnaden / 2) Manteln / 3) Boken
+sprf-0233 [Goda råd] Vad är det latinska patientia, som ”övervinner allt” enligt ett talesätt? | 0) Tålamod / 1) Arbete / 2) Smärta / 3) Förnuft
+sprf-0234 [Tysta filosofer] Vad borde du ha gjort för att förbli filosof, enligt latinets si tacuisses? | 0) Hållit tyst / 1) Odlat skägg / 2) Läst mer / 3) Rest till Aten
+sprf-0235 [Stolta motton] Vilken engelsk fotbollsklubb har mottot Nil satis, nisi optimum, endast det bästa är bra nog? | 0) Liverpool / 1) Arsenal / 2) Chelsea / 3) Everton
+sprf-0236 [Stolta motton] Vilket lands devis lyder Nemo me impune lacessit, ingen provocerar mig ostraffat? | 0) Polen / 1) Schweiz / 2) Irland / 3) Skottland
+sprf-0237 [Stolta motton] Vilken svensk institution har devisen Hinc robur et securitas, ”härav styrka och säkerhet”? | 0) Svenska Akademien / 1) Livgardet / 2) Riksbanken / 3) Riksdagen
+sprf-0238 [I medicinskåpet] Vilket varumärke blev det vanliga ordet för värktablett nästan överallt utom i Sverige? | 0) Aspirin / 1) Alvedon / 2) Ipren / 3) Treo
+sprf-0239 [På danska] Vad kallar danskarna en dator? | 0) Datamat / 1) Skærm / 2) Regnemaskin / 3) Computer
+sprf-0240 [På finska] Vilken maträtt på julbordet heter kinkku på finska? | 0) Köttbullar / 1) Skinka / 2) Sill / 3) Korv
+sprf-0241 [På lettiska] Vad heter Carl XVI Gustaf på lettiska? | 0) Karolis XVI Gustav / 1) Kārlis XVI Gustavs / 2) Karol XVI Gustaw / 3) Kaarle XVI Kustaa
+sprf-0242 [På afrikaans] Vilket tal heter sewe på afrikaans? | 0) Nio / 1) Åtta / 2) Sex / 3) Sju
+sprf-0243 [Ord från romarna] Vilket material låg på marken i romarnas amfiteatrar och har gett oss ordet arena? | 0) Halm / 1) Sand / 2) Grus / 3) Marmor
+sprf-0244 [Ord från romarna] Vad är det en kalori har med sig från latinets calor? | 0) Värme / 1) Socker / 2) Vikt / 3) Kött
+sprf-0245 [Ord från romarna] Vilken del av ett vagnshjul kunde romarna kalla radie? | 0) Fälg / 1) Axel / 2) Eker / 3) Nav
+sprf-0246 [På scenen] Vad kommer ordet balett av? | 0) Latin för ”boll” / 1) Italienska för ”liten dans” / 2) Franska för ”tåspets” / 3) Ryska för ”svan”
+sprf-0247 [Frukostfiber] Vilket svenskt ord är besläktat med müsli? | 0) Mjöl / 1) Mysa / 2) Mos / 3) Mussla
+sprf-0248 [I djungeln] Vad syftade det grekiska ordet gorillai på i en antik reseskildring? | 0) Mörka berg / 1) Svarta apor / 2) Starka krigare / 3) Håriga kvinnor
+sprf-0249 [I rabatten] Vilken huvudbonad har gett tulpanen dess namn, via persiskan? | 0) Fezen / 1) Kronan / 2) Slöjan / 3) Turbanen
+sprf-0250 [Till bords] Vilken kroppsdel ingår i de kinesiska tecknen för dim sum? | 0) Hand / 1) Mage / 2) Tunga / 3) Hjärta

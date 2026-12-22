@@ -1,0 +1,36 @@
+{
+ "duplicates": [
+  {
+   "keep": "mat-0018",
+   "drop": "barf-0045",
+   "note": "Both: what Mexican tortillas/taco bread are made of (majs)."
+  },
+  {
+   "keep": "vetd-0167",
+   "drop": "tekf-0121",
+   "note": "Both: which crop/raw material gives bioplastic (PLA from maize)."
+  },
+  {
+   "keep": "veta-0197",
+   "drop": "teke-0141",
+   "note": "Both test that mega = one million."
+  },
+  {
+   "keep": "djuf-0206",
+   "drop": "djue-0140",
+   "note": "Mammal young get milk; whale calves is the same fact."
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "kuna-0056",
+   "because_of": "kune-0083",
+   "note": "Says Madame de Pompadour was mistress of Ludvig XV, the answer of kune-0083."
+  },
+  {
+   "reword": "vrl-0052",
+   "because_of": "hisf-0198",
+   "note": "Says the Aztec ruler's conquistador came to Mexico, so the Aztecs were in Mexico."
+  }
+ ]
+}

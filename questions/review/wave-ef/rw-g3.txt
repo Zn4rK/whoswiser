@@ -1,0 +1,244 @@
+REWORD forf-0031: Vad var pygg, som enligt en teori blev pig och gav England dess spargrisar? | options: En trälåda / Lera / En tygpåse / Ett gammalt mynt | correct: Lera
+   GIVES AWAY forf-0029: Vilket djur brukar en sparbössa se ut som? → En gris
+   note: Nämner spargrisar
+REWORD forf-0036: Vad hette sparbankernas uttagsautomater, som konkurrerade med affärsbankernas Bankomat? | options: Kvicken / Slanten / Sekunden / Minuten | correct: Minuten
+   GIVES AWAY forb-0225: Vad kallas uttagsautomater ofta i vardagligt tal i Sverige? → Bankomat
+   note: Nämner Bankomat
+REWORD forf-0052: Vad kallas avgiften man betalar till banken eller mäklaren när man köper aktier? | options: Amortering / Courtage / Dividend / Moms | correct: Courtage
+   GIVES AWAY forb-0168: Vad kallas den som köper och säljer aktier på uppdrag av investerare? → Börsmäklare
+   note: Nämner mäklaren vid aktieköp
+REWORD forf-0065: Vem utser den verkställande direktören i ett aktiebolag? | options: De anställda / Bolagsverket / Banken / Styrelsen | correct: Styrelsen
+   GIVES AWAY forf-0064: Vad står förkortningen vd för? → Verkställande direktör
+   note: Skriver ut verkställande direktören
+REWORD forf-0091: Vid vilken trafikplats i Stockholm lyser den gamla ljusreklamen för tandkrämen Stomatol? | options: Slussen / Hornstull / Stureplan / Odenplan | correct: Slussen
+   GIVES AWAY ford-0175: Vilken sorts produkt har sålts under det svenska märket Stomatol sedan tidigt 1900-tal? → Tandkräm
+   note: Nämner tandkrämen Stomatol
+REWORD forf-0132: Vilken butikskedja startade Erling Persson 1943, flera år före Hennes & Mauritz? | options: Clas Ohlson / Ur & Penn / Kappahl / Lindex | correct: Ur & Penn
+   GIVES AWAY forb-0101: Vem grundade klädkedjan H&M? → Erling Persson
+   note: Nämner Erling Persson tillsammans med H&M
+REWORD forf-0152: Vad syftar siffran 30 på i börsindexet OMXS30? | options: Dagarna i en månad / Antalet aktier i indexet / Året då det startade / Procenten det får falla | correct: Antalet aktier i indexet
+   GIVES AWAY forb-0273: Vad kallas ett mått som visar hur ett utvalt antal aktier utvecklas, som Dow Jones eller OMXS30? → Aktieindex
+   note: Nämner börsindexet OMXS30
+REWORD forf-0160: Vad hände med Enrons revisorer, företaget Arthur Andersen, efter skandalen? | options: Det fick ett pris / Det upplöstes / Det tog över Enron / Det bytte namn till KPMG | correct: Det upplöstes
+   GIVES AWAY forf-0159: Vilket amerikanskt energibolag gick under 2001 efter en av historiens största bokföringsskandaler? → Enron
+   note: Nämner Enron och skandalen
+REWORD forf-0173: Vad var en logotyp från början, på tryckeriernas tid? | options: En extra stor första bokstav / Ett helt ord gjutet i ett stycke / En stämpel i lack / Tryckarens namnteckning | correct: Ett helt ord gjutet i ett stycke
+   GIVES AWAY forb-0192: Vad kallas ett grafiskt varumärke som gör ett företag lätt att känna igen? → Logotyp
+   note: Nämner logotyp
+REWORD forf-0192: Vad sålde Ray Kroc när han kom in på bröderna McDonalds restaurang? | options: Servetter / Milkshakemaskiner / Potatis / Kassaapparater | correct: Milkshakemaskiner
+   GIVES AWAY sam-0033: Vem byggde från 1955 upp McDonald's till en franchisekedja? → Ray Kroc
+   note: Nämner Ray Kroc och McDonalds
+REWORD forf-0211: Vem tjänar mest på en oväntad deflation, när priserna faller? | options: Den som just köpt hus / Den som är arbetslös / Den som har sparade pengar / Den som har stora lån | correct: Den som har sparade pengar
+   GIVES AWAY sam-0082: Vad kallas en allmän minskning av prisnivån i en ekonomi? → Deflation
+   note: Nämner deflation med definition
+REWORD forf-0233: Vad händer med ett föremål på pantbanken om lånet inte betalas tillbaka? | options: Det skickas hem till ägaren / Det skänks till museum / Det skrotas / Det säljs på auktion | correct: Det säljs på auktion
+   GIVES AWAY forb-0161: Vad kallas en bank som lånar ut pengar mot ett föremål som säkerhet? → Pantbank
+   note: Nämner pantbanken
+REWORD forf-0240: Vilken färg har den svenska tjugolappen med Astrid Lindgren? | options: Lila / Röd / Grön / Blå | correct: Lila
+   GIVES AWAY forb-0040: Vem avbildas på den svenska tjugokronorssedeln från 2015? → Astrid Lindgren
+   note: Nämner tjugolappen med Astrid Lindgren
+REWORD forf-0248: Vad finns i La Grande Epicerie, en del av varuhuset Le Bon Marché i Paris? | options: Mat / Leksaker / Böcker / Möbler | correct: Mat
+   GIVES AWAY forf-0143: I vilken stad grundades 1852 det berömda varuhuset Le Bon Marché? → Paris
+   note: Nämner Le Bon Marché i Paris
+REWORD geoa-0024: Vilken bergskedja utgör gränsen mellan Frankrike och Spanien? | options: Pyrenéerna / Jurabergen / Kantabriska bergen / Alperna | correct: Pyrenéerna
+   GIVES AWAY geof-0238: Vilket av dessa länder gränsar till Frankrike? → Spanien
+   note: Säger att Frankrike och Spanien har gemensam gräns.
+REWORD geoa-0212: Vilken stäppsjö ligger på gränsen mellan Österrike och Ungern? | options: Neusiedlersjön / Balaton / Chiemsee / Wörthersee | correct: Neusiedlersjön
+   GIVES AWAY geof-0241: Vilket av dessa länder gränsar till Österrike? → Ungern
+   note: Säger att Österrike och Ungern har gemensam gräns.
+REWORD geob-0022: Vilken öken breder ut sig över gränsen mellan Indien och Pakistan? | options: Dasht-e Lut / Tharöknen / Karakum / Kyzylkum | correct: Tharöknen
+   GIVES AWAY geof-0146: Vilket land ligger mellan Tunisien och Marocko? → Algeriet
+   note: Säger att Indien och Pakistan har gemensam gräns.
+REWORD geoe-0017: Vad heter den vita basilikan på Montmartrekullen i Paris? | options: Sainte-Chapelle / Notre-Dame / Sacré-Cœur / Saint-Sulpice | correct: Sacré-Cœur
+   GIVES AWAY geoa-0137: Vilken stadsdel i norra Paris ligger på en 129 meter hög kulle? → Montmartre
+   note: Nämner Montmartrekullen i Paris.
+REWORD geoe-0034: Vad betyder Anchorage, namnet på Alaskas största stad? | options: Isvik / Ankarplats / Björnland / Sista utposten | correct: Ankarplats
+   GIVES AWAY geoc-0194: Vilken är Alaskas största stad? → Anchorage
+   note: Säger att Anchorage är Alaskas största stad.
+REWORD geoe-0045: Vad visar den berömda Weltzeituhr på Alexanderplatz i Berlin? | options: Tid och väder i Berlin / Klockslag runt om i världen / Planeternas lägen / Tid sedan murens fall | correct: Klockslag runt om i världen
+   GIVES AWAY geoe-0044: Vid vilket torg i Berlin står det 368 meter höga tv-tornet? → Alexanderplatz
+   note: Nämner Alexanderplatz i Berlin.
+REWORD geoe-0081: Vad har man brutit i berget vid österrikiska Hallstatt i nästan 3 000 år? | options: Marmor / Salt / Guld / Kol | correct: Salt
+   GIVES AWAY geoa-0080: I vilket land ligger den pittoreska sjöbyn Hallstatt? → Österrike
+   note: Säger österrikiska Hallstatt.
+REWORD geoe-0086: Vilken huvudstad bildades 1873 när tre städer vid Donau slogs samman? | options: Budapest / Bratislava / Wien / Belgrad | correct: Budapest
+   GIVES AWAY geo-0010: Vid vilken flod ligger Budapest? → Donau
+   note: Säger att Budapest bildades av städer vid Donau
+REWORD geoe-0095: På vilken sida om Bosporen ligger Istanbuls stadsdel Üsküdar? | options: Den europeiska / Den asiatiska / På en ö mitt i sundet / På båda sidor | correct: Den asiatiska
+   GIVES AWAY geo-0172: Vilket sund delar Istanbul i en europeisk och en asiatisk del? → Bosporen
+   note: Nämner Bosporen som sundet genom Istanbul.
+REWORD geoe-0102: Vilket namn bar Volgograd från 1589 till 1925? | options: Petrograd / Tsaritsyn / Jekaterinodar / Nyen | correct: Tsaritsyn
+   GIVES AWAY geoa-0182: Vilken rysk stad hette Stalingrad mellan 1925 och 1961? → Volgograd
+   note: Säger att Volgograd bytte namn 1925.
+REWORD geoe-0139: Vad kallas det tunna molntäcket som ibland lägger sig över Taffelberget i Kapstaden? | options: Lakanet / Glasyren / Bordsduken / Bröllopsslöjan | correct: Bordsduken
+   GIVES AWAY geob-0137: Över vilken stad reser sig Taffelberget? → Kapstaden
+   note: Säger Taffelberget i Kapstaden.
+REWORD geoe-0201: Vad har sedan 1800-talet sålts längs en del av La Rambla i Barcelona och gett den namn? | options: Fåglar / Böcker / Hattar / Blommor | correct: Blommor
+   GIVES AWAY geoa-0130: I vilken stad ligger boulevarden La Rambla? → Barcelona
+   note: Säger att La Rambla ligger i Barcelona.
+REWORD geoe-0233: Vad räknas från torget Puerta del Sol i Madrid? | options: Höjden över havet / Husnumren i hela Spanien / Rikets tideräkning / Avstånden på riksvägarna | correct: Avstånden på riksvägarna
+   GIVES AWAY geoa-0244: I vilken stad ligger platsen Puerta del Sol? → Madrid
+   note: Säger att Puerta del Sol ligger i Madrid.
+REWORD geoe-0247: Vad betyder Chiang Mai, namnet på en av Thailands största städer? | options: Stora templet / Ny stad / Vit elefant / Norra porten | correct: Ny stad
+   GIVES AWAY geob-0189: I vilket land ligger staden Chiang Mai? → Thailand
+   note: Säger att Chiang Mai ligger i Thailand.
+REWORD geof-0086: Vad är huvudorsaken till att Aralsjön nästan har torkat ut? | options: Vattnet leddes bort till odlingar / Ett jordskred stoppade floderna / Sjön läckte ner i en grotta / En vulkan värmde upp vattnet | correct: Vattnet leddes bort till odlingar
+   GIVES AWAY geo-0145: Vilken sjö i Centralasien har krympt kraftigt sedan 1960-talet? → Aralsjön
+   note: Säger att Aralsjön nästan torkat ut.
+REWORD geof-0130: Baskien ligger vid Biscayabukten. Vilka två länder är det uppdelat mellan? | options: Spanien och Portugal / Frankrike och Belgien / Italien och Schweiz / Spanien och Frankrike | correct: Spanien och Frankrike
+   GIVES AWAY geoa-0158: Vilken bukt i Atlanten ligger i hörnet mellan Frankrike och Spanien? → Biscayabukten
+   note: Nämner Biscayabukten vid Spanien och Frankrike.
+REWORD geof-0207: Ungefär hur långt är det mellan Dover och Calais över Engelska kanalen? | options: 3 kilometer / 120 kilometer / 340 kilometer / 34 kilometer | correct: 34 kilometer
+   GIVES AWAY geoa-0159: Vilken fransk stad ligger vid Doverkanalen, mitt emot Dover? → Calais
+   note: Säger att Calais ligger mitt emot Dover.
+   GIVES AWAY geoc-0148: Vilket sund skiljer Storbritannien från det europeiska fastlandet? → Engelska kanalen
+   note: Nämner Engelska kanalen mellan England och Frankrike.
+REWORD geof-0232: I vilken bergskedja börjar floden Rhen sin resa mot Nordsjön? | options: Alperna / Pyrenéerna / Karpaterna / Vogeserna | correct: Alperna
+   GIVES AWAY geoa-0031: I vilket hav mynnar Rhen? → Nordsjön
+   note: Säger att Rhen rinner till Nordsjön.
+REWORD hisb-0031: Vilket krig fick sin upptakt i defenestrationen i Prag 1618? | options: Spanska tronföljdskriget / Trettioåriga kriget / Åttioåriga kriget / Hussitkrigen | correct: Trettioåriga kriget
+   GIVES AWAY hisf-0015: Vad gjorde rasande protestanter med kejsarens ståthållare i Prag 1618? → Kastade ut dem genom ett fönster
+   note: Defenestrationen i Prag säger att folk kastades ut genom fönster.
+REWORD hisb-0045: Vilket kompani ägde teet som förstördes vid tebjudningen i Boston 1773? | options: Holländska Ostindiska kompaniet / Söderhavskompaniet / Hudson Bay-kompaniet / Brittiska Ostindiska kompaniet | correct: Brittiska Ostindiska kompaniet
+   GIVES AWAY hisf-0166: Vad kastades i havet vid den berömda tebjudningen i Boston 1773? → Te
+   note: Säger att te förstördes vid tebjudningen.
+REWORD hisc-0233: Vilket brittiskt jaktplan deltog i större antal än Spitfire i slaget om Storbritannien? | options: Gloster Gladiator / de Havilland Mosquito / Bristol Beaufighter / Hawker Hurricane | correct: Hawker Hurricane
+   GIVES AWAY hisf-0208: Var utkämpades slaget om Storbritannien 1940? → I luften
+   note: Jaktplan i slaget om Storbritannien avslöjar att det stod i luften.
+REWORD hisd-0197: Vilket argentinskt krigsfartyg sänktes av en brittisk ubåt under Falklandskriget? | options: Veinticinco de Mayo / General Belgrano / Santa Fe / Graf Spee | correct: General Belgrano
+   GIVES AWAY hisf-0207: Mot vilket land krigade Storbritannien om Falklandsöarna 1982? → Argentina
+   note: Säger att Argentina stred i Falklandskriget.
+REWORD hise-0010: Vad för bönderna i det gamla Egypten påverkades av hur högt Nilen stod? | options: Deras semester / Deras efternamn / Deras rösträtt / Deras skatt | correct: Deras skatt
+   GIVES AWAY hise-0009: Vad mätte man med en nilometer i det gamla Egypten? → Nilens vattenstånd
+   note: Säger att man följde hur högt Nilen stod.
+REWORD hise-0060: Vem var Ned Ludd, som gav ludditerna deras namn? | options: En domare i York / En troligen påhittad person / En skotsk vävstolsbyggare / En fabriksägare i Manchester | correct: En troligen påhittad person
+   GIVES AWAY hisb-0166: Vad kallades de engelska arbetare som från 1811 slog sönder textilmaskiner i protest? → Ludditer
+   note: Säger ludditerna.
+REWORD hise-0097: Vad använde sumererna de tidigaste skrivtecknen till? | options: Skriva kärleksbrev / Skriva ned recept / Hålla reda på skördar och affärer / Rita kartor över stjärnorna | correct: Hålla reda på skördar och affärer
+   GIVES AWAY his-0125: Vilket forntida folk förknippas med kilskriftens uppkomst? → Sumererna
+   note: Säger att sumererna hade de tidigaste skrivtecknen.
+REWORD hise-0128: Hur kunde nederländarna handla med tulpanlökar på vintern under tulpanmanin? | options: De köpte och sålde kontrakt / De torkade lökarna i ugn / De odlade i växthus / De hämtade lökar från Turkiet | correct: De köpte och sålde kontrakt
+   GIVES AWAY nat-0089: I vilket land utspelade sig den så kallade tulpanmanin på 1630-talet? → Nederländerna
+   note: Säger att nederländarna hade tulpanmanin.
+REWORD hise-0146: Hur länge kunde ett prov till ämbetsman vara i det gamla Kina? | options: Från soluppgång till middag / Exakt en månad / Upp till tre dygn / Högst två timmar | correct: Upp till tre dygn
+   GIVES AWAY hise-0145: Vad krävdes länge för att bli ämbetsman i det kejserliga Kina? → Klara skriftliga prov
+   note: Säger att man gjorde prov för att bli ämbetsman.
+REWORD hise-0186: Vilket yrke hade Joseph Paxton haft innan han ritade Crystal Palace i London? | options: Sjökapten / Trädgårdsmästare / Urmakare / Bokhandlare | correct: Trädgårdsmästare
+   GIVES AWAY hisb-0168: I vilken byggnad hölls världens första världsutställning i London 1851? → Crystal Palace
+   note: Säger Crystal Palace i London.
+REWORD hise-0224: Varför började Storbritannien på 1780-talet sända straffångar till Australien? | options: USA tog inte längre emot dem / De skulle jaga kängurur / Kungen ville ha ett sommarslott / Fängelserna hade brunnit ned | correct: USA tog inte längre emot dem
+   GIVES AWAY hisb-0122: Vad var den första brittiska bosättningen i Australien, grundad 1788? → En straffkoloni
+   note: Säger att britterna sände straffångar till Australien.
+REWORD hise-0245: Hur spreds digerdöden från Asien mot Europa på 1300-talet? | options: Genom förorenade floder / Med kryddor från Amerika / Med flyttfåglar / Längs handelsvägarna | correct: Längs handelsvägarna
+   GIVES AWAY his-0012: Vilken pandemi drabbade Europa hårt i mitten av 1300-talet? → Digerdöden
+   note: Säger digerdöden på 1300-talet i Europa.
+REWORD hisf-0017: Vilket djur från Kenya väckte uppståndelse när amiral Zheng He förde det till det kinesiska hovet? | options: En pingvin / En noshörning / En giraff / En krokodil | correct: En giraff
+   GIVES AWAY hisa-0093: Vilken kinesisk amiral ledde sju stora expeditioner till Indiska oceanen mellan 1405 och 1433? → Zheng He
+   note: Säger amiral Zheng He.
+REWORD hisf-0028: Vad letade Columbus egentligen efter när han kom till Amerika 1492? | options: En försvunnen bror / Det sjunkna Atlantis / Sjövägen till Indien / Nya fiskevatten | correct: Sjövägen till Indien
+   GIVES AWAY his-0006: Vilket år nådde Columbus Amerika? → 1492
+   note: Säger att Columbus kom till Amerika 1492.
+REWORD hisf-0053: Vad krävde Pizarro i lösen för att släppa inkahärskaren Atahualpa? | options: Ett rum fullt av guld / Hela Machu Picchu / Tusen hästar / Hans dotters hand | correct: Ett rum fullt av guld
+   GIVES AWAY vrl-0053: Vilken inkahärskare tog Francisco Pizarro som gisslan 1532? → Atahualpa
+   note: Säger att Pizarro fångade Atahualpa.
+   GIVES AWAY his-0056: Vilket rike erövrades av Francisco Pizarro på 1530-talet? → Inkariket
+   note: Säger Pizarro och inkahärskaren.
+REWORD hisf-0059: I vilken berömd sal i Versailles inleddes fredsförhandlingarna 1919? | options: Guldsalen / Rikssalen / Spegelsalen / Vita salen | correct: Spegelsalen
+   GIVES AWAY his-0103: I vilket slott undertecknades fredsfördraget med Tyskland 1919? → Versailles
+   note: Säger fredsförhandlingarna i Versailles 1919.
+REWORD hisf-0063: Vad gjorde Franz Ferdinands chaufför strax före skotten i Sarajevo 1914? | options: Somnade vid ratten / Tankade bilen / Hoppade ur bilen / Svängde in på fel gata | correct: Svängde in på fel gata
+   GIVES AWAY his-0102: I vilken stad mördades ärkehertig Franz Ferdinand 1914? → Sarajevo
+   note: Säger att Franz Ferdinand sköts i Sarajevo.
+REWORD hisf-0067: Vad började en amerikansk pilot släppa till barnen under Berlinblockaden 1948? | options: Nallebjörnar / Serietidningar / Russin och choklad / Vantar och mössor | correct: Russin och choklad
+   GIVES AWAY hisd-0001: Vilken stad försörjdes via en luftbro när Sovjetunionen spärrade vägarna dit 1948? → Västberlin
+   note: Nämner Berlinblockaden 1948 och flygpiloter.
+REWORD hisf-0076: Vilket år lyftes regalskeppet Vasa upp till ytan igen? | options: 1988 / 1945 / 1961 / 1928 | correct: 1961
+   GIVES AWAY his-0007: Vilket regalskepp sjönk på sin jungfrufärd i Stockholm 1628? → Vasa
+   note: Säger regalskeppet Vasa.
+REWORD hisf-0077: Varför byggde Östtyskland Berlinmuren 1961? | options: För att hindra turister / För att hålla ute vilda djur / För att slippa buller / För att stoppa flykten västerut | correct: För att stoppa flykten västerut
+   GIVES AWAY hisd-0003: Vilket år började Berlinmuren byggas? → 1961
+   note: Säger att muren byggdes 1961.
+REWORD hisf-0086: Hur länge varade hundraårskriget mellan England och Frankrike? | options: I sjuttiofem år / I exakt hundra år / I mer än hundra år / I trettio år | correct: I mer än hundra år
+   GIVES AWAY hisa-0120: Mellan vilka två länder utkämpades kriget 1337–1453? → England och Frankrike
+   note: Säger att hundraårskriget stod mellan England och Frankrike.
+REWORD hisf-0087: Vad fick kriget mellan Israel och dess grannländer i juni 1967 sitt namn efter? | options: Hur länge det varade / En flod / En helgdag / En general | correct: Hur länge det varade
+   GIVES AWAY hisd-0039: Vilket år utkämpades Sexdagarskriget mellan Israel och dess arabiska grannar? → 1967
+   note: Säger kriget i juni 1967.
+REWORD hisf-0094: Vilka låg begravda i det praktfulla Osebergsskeppet i Norge? | options: En okänd biskop / En kung och hans son / Två kvinnor / Tolv krigare | correct: Två kvinnor
+   GIVES AWAY hisa-0153: I vilket land hittades vikingaskeppet Osebergsskeppet år 1903? → Norge
+   note: Säger Osebergsskeppet i Norge.
+REWORD hisf-0095: Vad greps Guy Fawkes tillsammans med under parlamentet i London 1605? | options: Drottningens smycken / Tolv kanoner / En kista falska mynt / 36 tunnor krut | correct: 36 tunnor krut
+   GIVES AWAY hisb-0033: Vilken byggnad i London planerade Guy Fawkes och hans medsammansvurna att spränga 1605? → Westminsterpalatset
+   note: Säger att Fawkes greps under parlamentet 1605.
+REWORD hisf-0096: Vad förstörde en stor del av den spanska armadan på vägen hem 1588? | options: En jordbävning / En epidemi av pest / En orkan vid Irland / Ett sjöslag vid Island | correct: En orkan vid Irland
+   GIVES AWAY his-0073: Vilket år seglade den spanska armadan mot England? → 1588
+   note: Säger spanska armadan 1588.
+REWORD hisf-0097: Vad betyder Mayflower, namnet på pilgrimernas skepp till Amerika 1620? | options: Majblomma / Vattenlilja / Myrten / Vårsol | correct: Majblomma
+   GIVES AWAY his-0086: Vad hette skeppet som förde pilgrimsfäderna till Amerika 1620? → Mayflower
+   note: Säger att Mayflower var pilgrimernas skepp.
+REWORD hisf-0098: Vad fick Napoleon att vänta med anfallet på morgonen vid Waterloo 1815? | options: Kanonerna hade frusit / Solförmörkelsen skrämde trupperna / Marken var lerig efter regn / Hans häst var borta | correct: Marken var lerig efter regn
+   GIVES AWAY his-0091: Vilket år besegrades Napoleon slutgiltigt vid Waterloo? → 1815
+   note: Säger Waterloo 1815.
+REWORD hisf-0099: Vad sköljde in över Lissabon en halvtimme efter den stora jordbävningen 1755? | options: En lavaström / Ett hagelväder / En tsunami / Ett lerskred | correct: En tsunami
+   GIVES AWAY hisb-0038: Vilken stad drabbades av en förödande jordbävning på allhelgonadagen 1755? → Lissabon
+   note: Säger jordbävningen i Lissabon 1755.
+REWORD hisf-0100: Hur kunde förnäma fångar ha det i Bastiljen i Paris? | options: Eget bibliotek och simbassäng / Egna små hus på gården / Fria kvällar på stan / Fina rum, tjänstefolk och goda måltider | correct: Fina rum, tjänstefolk och goda måltider
+   GIVES AWAY his-0008: Vilket fängelse i Paris stormades den 14 juli 1789? → Bastiljen
+   note: Nämner fängelset Bastiljen i Paris.
+REWORD hisf-0101: Vad rev Pariskommunen 1871, eftersom det hyllade Napoleons segrar? | options: Triumfbågen / Vendômekolonnen / Eiffeltornet / Notre-Dame | correct: Vendômekolonnen
+   GIVES AWAY hisb-0066: Vilket år styrdes Paris av den revolutionära Pariskommunen? → 1871
+   note: Säger Pariskommunen 1871.
+REWORD hisf-0115: Vilken uppgift hade La Malinche hos erövraren Hernán Cortés i Mexiko? | options: Kartritare / Livvakt / Tolk / Skeppskock | correct: Tolk
+   GIVES AWAY his-0053: Vilken spansk conquistador erövrade aztekernas rike? → Hernán Cortés
+   note: Säger erövraren Cortés i Mexiko.
+REWORD hisf-0118: Vad betyder Cusco, namnet på inkarikets huvudstad, på quechua? | options: Örnbo / Navel / Himmel / Guld | correct: Navel
+   GIVES AWAY vrl-0051: Vilken stad var inkarikets huvudstad? → Cusco
+   note: Säger att Cusco var inkarikets huvudstad.
+REWORD hisf-0120: Vad gjorde många länder, även Sverige, för att slippa Nordafrikas sjörövare på 1700-talet? | options: Betalade skatt till dem / Gav dem egna hamnar / Seglade bara i dimma / Bytte flagga på natten | correct: Betalade skatt till dem
+   GIVES AWAY hise-0094: Vad skyddade så kallade turkiska sjöpass svenska handelsfartyg mot? → Nordafrikanska pirater
+   note: Säger att Sverige skyddade sig mot Nordafrikas sjörövare.
+REWORD hisf-0121: Vad rullade osmanerna över land på stockar under belägringen av Konstantinopel 1453? | options: Klockor / Stenblock / Skepp / Vinfat | correct: Skepp
+   GIVES AWAY his-0044: Vilket år erövrades Konstantinopel av osmanerna? → 1453
+   note: Säger att osmanerna belägrade Konstantinopel 1453.
+REWORD hisf-0122: Vad byggde ingenjören Urban åt sultanen inför angreppet på Konstantinopel 1453? | options: En tunnel / En rörlig trähäst / En jättelik kanon / En bro av båtar | correct: En jättelik kanon
+   GIVES AWAY his-0044: Vilket år erövrades Konstantinopel av osmanerna? → 1453
+   note: Säger angreppet på Konstantinopel 1453.
+REWORD hisf-0154: Vem har gett namn åt staden Alexandria i Egypten? | options: Drottning Alexandra / Alexander den store / Påven Alexander VI / Tsar Alexander I | correct: Alexander den store
+   GIVES AWAY geob-0090: Vilken egyptisk stad vid Medelhavet grundades år 332 f.Kr.? → Alexandria
+   note: Text names the Egyptian city Alexandria, named after Alexander.
+REWORD hisf-0160: Vad hade Sovjetunionen placerat på Kuba som utlöste krisen 1962? | options: Spionsatelliter / Jagare / Kärnvapenrobotar / En provstation för raketer | correct: Kärnvapenrobotar
+   GIVES AWAY his-0109: Vilket år inträffade Kubakrisen? → 1962
+   note: Säger Kubakrisen 1962.
+REWORD hisf-0164: Vilken tidigare president blev vicepresident när Nelson Mandela tog över 1994? | options: F.W. de Klerk / Desmond Tutu / P.W. Botha / Thabo Mbeki | correct: F.W. de Klerk
+   GIVES AWAY vrl-0040: Vilket år blev Nelson Mandela Sydafrikas president? → 1994
+   note: Säger att Mandela tog över 1994.
+REWORD hisf-0188: Vad sades soldaternas nya patroner i Indien vara insmorda med före upproret 1857? | options: Honung och olja / Fett från grisar och kor / Aska från tempel / Gift från kobror | correct: Fett från grisar och kor
+   GIVES AWAY hisb-0106: I vilket land bröt sepoyupproret ut 1857? → Indien
+   note: Säger upproret 1857 i Indien.
+REWORD hisf-0205: Varför sjönk regalskeppet Vasa 1628? | options: Det träffades av kanoneld / Det gick på grund / Det var för instabilt / Det började brinna | correct: Det var för instabilt
+   GIVES AWAY his-0007: Vilket regalskepp sjönk på sin jungfrufärd i Stockholm 1628? → Vasa
+   note: Säger regalskeppet Vasa 1628.
+REWORD hisf-0209: Vad hällde arkeologer i hålrummen i Pompejis aska för att se offrens former? | options: Gips / Bly / Glas / Vax | correct: Gips
+   GIVES AWAY his-0001: Vilken romersk stad begravdes vid Vesuvius utbrott år 79? → Pompeji
+   note: Säger att Pompeji täcktes av aska.
+REWORD hisf-0212: Vad hände med polarskeppet Fram när isen klämde åt om skrovet? | options: Det sjönk till botten / Det veks ihop / Det bröts itu / Det trycktes upp på isen | correct: Det trycktes upp på isen
+   GIVES AWAY hisb-0214: Vad hette fartyget som byggdes för den norska polarexpeditionen 1893? → Fram
+   note: Säger polarskeppet Fram.
+REWORD hisf-0213: På vilket korallrev gick James Cooks fartyg Endeavour på grund 1770? | options: Great Blue Hole / Stora Barriärrevet / Belizes barriärrev / Bikiniatollen | correct: Stora Barriärrevet
+   GIVES AWAY hisb-0019: Vad hette fartyget som James Cook seglade på under sin första stora resa 1768–1771? → Endeavour
+   note: Säger Cooks fartyg Endeavour.
+REWORD hisf-0223: Vad var så fruktat med det bysantinska vapnet grekisk eld? | options: Det brann även på vatten / Det luktade rosor / Det brann i flera år / Det var osynligt | correct: Det brann även på vatten
+   GIVES AWAY hisa-0130: Vilket rike använde det fruktade brandvapnet grekisk eld? → Bysantinska riket
+   note: Säger att grekisk eld var bysantinsk.
+REWORD hisf-0227: Vad fanns det omkring 130 av i Tutankhamons grav, kanske för att han hade ont när han gick? | options: Kuddar / Sandaler / Vaxljus / Käppar | correct: Käppar
+   GIVES AWAY his-0009: Vilken faraos grav upptäcktes av Howard Carter 1922? → Tutankhamon
+   note: Säger Tutankhamons grav.
+REWORD hisf-0234: Vilket krig avslutades med Versaillesfreden? | options: Första världskriget / Andra världskriget / Trettioåriga kriget / Krimkriget | correct: Första världskriget
+   GIVES AWAY his-0103: I vilket slott undertecknades fredsfördraget med Tyskland 1919? → Versailles
+   note: Nämner Versaillesfreden.
+REWORD hisf-0250: Vilken tro hade hugenotterna, som förföljdes i Frankrike på 1500-talet? | options: De var katoliker / De var muslimer / De var ortodoxa / De var protestanter | correct: De var protestanter
+   GIVES AWAY hisb-0029: Vilken grupp drabbades av massakern under Bartolomeinatten i Paris 1572? → Hugenotterna
+   note: Säger att hugenotterna förföljdes i 1500-talets Frankrike.
+REWORD kona-0225: Av vilket material är skulpturen Tänkaren gjord? | options: Granit / Marmor / Brons / Trä | correct: Brons
+   GIVES AWAY kone-0223: Vilket av dessa berömda verk är en skulptur? → Tänkaren
+   note: kallar Tänkaren skulptur

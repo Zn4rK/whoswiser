@@ -1,0 +1,31 @@
+{
+ "duplicates": [
+  {
+   "keep": "matf-0004",
+   "drop": "nate-0216",
+   "note": "Citronsyran gör citron/lime sur"
+  },
+  {
+   "keep": "geo-0010",
+   "drop": "fdnf-0237",
+   "note": "Donau rinner genom Budapest"
+  },
+  {
+   "keep": "geob-0115",
+   "drop": "hisf-0191",
+   "note": "Eritrea bröt sig loss från Etiopien"
+  },
+  {
+   "keep": "flaf-0096",
+   "drop": "musf-0159",
+   "note": "Danmarks kungssång vid sidan av nationalsången"
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "geoe-0086",
+   "because_of": "geo-0010",
+   "note": "Säger att Budapest bildades av städer vid Donau"
+  }
+ ]
+}

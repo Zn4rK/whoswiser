@@ -1,0 +1,250 @@
+kopf-0001 [Starka känslor] Vilken av dessa känslor räknas som en av de sju dödssynderna? | 0) Vrede / 1) Nyfikenhet / 2) Rädsla / 3) Blyghet
+kopf-0002 [Stora gapet] Varför gäspar babianer, enligt Charles Darwin? | 0) För att hota sina fiender / 1) För att locka till sig ungar / 2) För att visa att de är trötta / 3) För att kyla ned magen
+kopf-0003 [Säg omelett] Vilka muskler avslöjar ofta ett äkta leende, utöver dem som drar upp mungiporna? | 0) Musklerna i tungan / 1) Musklerna kring öronen / 2) Musklerna i halsen / 3) Musklerna kring ögonen
+kopf-0004 [Hälsa på] Vad tror man att seden att skaka hand ursprungligen skulle visa? | 0) Att man var gift / 1) Att man hade betalat skatt / 2) Att man var frisk / 3) Att man var obeväpnad
+kopf-0005 [Slå till] Vad syftar siffran i uttrycket high five på? | 0) Klockan fem / 1) Fem lagkamrater / 2) Handens fem fingrar / 3) Fem poäng i basket
+kopf-0006 [Gester på resan] Hur kan gesten tummen upp tolkas i Mellanöstern? | 0) Som en önskan om regn / 1) Som en begäran om notan / 2) Som ett tecken på sorg / 3) Som en förolämpning
+kopf-0007 [Två fingrar i luften] Vilken politiker gjorde V-tecknet känt som segergest under andra världskriget? | 0) Josef Stalin / 1) Franklin D. Roosevelt / 2) Charles de Gaulle / 3) Winston Churchill
+kopf-0008 [Två fingrar i luften] Vad kom V-tecknet att betyda i USA under 1960-talet? | 0) Fest / 1) Frihet / 2) Fara / 3) Fred
+kopf-0009 [Utan ord] Vad vill man i västvärlden oftast säga med en axelryckning? | 0) Att man är arg / 1) Att man håller med / 2) Att man inte vet / 3) Att man är stolt
+kopf-0010 [Utan ord] Vad gör man i gesten som på engelska heter facepalm? | 0) Slår handflatan mot ansiktet / 1) Drar sig i örat / 2) Lägger handen på hjärtat / 3) Knackar på hakan
+kopf-0011 [Folktro] Vad kan hända med en grimas om vinden vänder, enligt folktron? | 0) Den smittar grannen / 1) Den ger otur i kärlek / 2) Den ger regn / 3) Den kan fastna
+kopf-0012 [Hälsa på] Hur går hälsningen hongi till hos maorierna på Nya Zeeland? | 0) Man räcker ut tungan / 1) Man slår ihop armbågarna / 2) Man klappar varandra på ryggen / 3) Man trycker näsorna och pannorna mot varandra
+kopf-0013 [Tack så mycket] Hur applåderar man på teckenspråk? | 0) Man knyter näven mot bröstet / 1) Man vrider händerna fram och tillbaka i luften / 2) Man stampar i golvet / 3) Man blinkar med båda ögonen
+kopf-0014 [Tack så mycket] Vilken romersk kejsare lät sig hyllas med applåder efter att ha läst sina egna dikter? | 0) Hadrianus / 1) Nero / 2) Trajanus / 3) Augustus
+kopf-0015 [Pang, pang] Hur många skott består en nationell salut av enligt internationell praxis? | 0) 50 / 1) 21 / 2) 7 / 3) 12
+kopf-0016 [Giv akt] Vad måste en svensk soldat ha på sig för att få göra honnör? | 0) Livrem / 1) Medaljer / 2) Huvudbonad / 3) Handskar
+kopf-0017 [Hälsa på] Vilken är den manliga motsvarigheten till en nigning? | 0) Kindpuss / 1) Bugning / 2) Honnör / 3) Handkyss
+kopf-0018 [Famnen full] Ungefär hur länge varar en genomsnittlig kram? | 0) Tre sekunder / 1) En minut / 2) Trettio sekunder / 3) Femton sekunder
+kopf-0019 [Ovanor] Vad gör den som har onykofagi? | 0) Pillar sig i näsan / 1) Suger på tummen / 2) Biter på naglarna / 3) Knäcker fingrarna
+kopf-0020 [Sen, sen, sen] Vad betyder det latinska ordet cras, som gömmer sig i prokrastinering? | 0) Soffa / 1) Aldrig / 2) Långsam / 3) I morgon
+kopf-0021 [Kom ihåg] Vilka är det vanligen som kan ha så kallat eidetiskt minne? | 0) Nyfödda barn / 1) Personer över 80 år / 2) Gravida kvinnor / 3) Barn mellan 6 och 12 år
+kopf-0022 [Kom ihåg] Vad är en åsnebrygga i skolans värld? | 0) En omöjlig uppgift / 1) En fuskapp / 2) En minnesregel / 3) En extra rast
+kopf-0023 [Kom ihåg] Vilka bokstäver hjälper ramsan "Eken i Ystad är övertänd" svenska elever att minnas? | 0) De romerska siffrorna / 1) De mjuka vokalerna / 2) De tonande konsonanterna / 3) De hårda vokalerna
+kopf-0024 [Smarta sällskap] Hur stor del av befolkningen klarar kravet för att bli medlem i Mensa? | 0) Tjugofem procent / 1) Tio procent / 2) Två procent / 3) En promille
+kopf-0025 [Smarta sällskap] Vad betyder föreningsnamnet Mensa på latin? | 0) Eld / 1) Bord / 2) Hjärna / 3) Snille
+kopf-0026 [Minnesmästaren] Vad saknade Kim Peek, förebilden till Rain Man, i hjärnan? | 0) Hjärnstammen / 1) Synnerven / 2) Lillhjärnan / 3) Hjärnbalken
+kopf-0027 [Bokstäver som dansar] Vad kallades dyslexi förr, när man trodde att felet satt i synen? | 0) Bokskygghet / 1) Läsfeber / 2) Bokstavsyrsel / 3) Ordblindhet
+kopf-0028 [Skolans värld] Vad har den särskilt svårt för som har dyskalkyli? | 0) Att sjunga rent / 1) Stavning / 2) Att rita / 3) Matematik
+kopf-0029 [Förr var det bättre] Vad var den 19-årige schweizare som myntade ordet nostalgi år 1678? | 0) Läkarstudent / 1) Präst / 2) Urmakare / 3) Soldat
+kopf-0030 [Sällsynta syndrom] Vad kan den som har Cotards syndrom vara övertygad om? | 0) Att vara död / 1) Att kunna flyga / 2) Att vara osynlig / 3) Att vara kunglig
+kopf-0031 [Sällsynta syndrom] Vad gör den som har Münchhausens syndrom? | 0) Vägrar lämna hemmet / 1) Hittar på sjukdomssymtom / 2) Samlar på vapen / 3) Rymmer hemifrån
+kopf-0032 [Sällsynta syndrom] Vem kan den som drabbas av Jerusalemsyndromet tro sig vara? | 0) En kamelförare / 1) En person ur Bibeln / 2) En romersk soldat / 3) En utomjording
+kopf-0033 [Sällsynta syndrom] Vad kan plötsligt förändras hos den som får utländskt accentsyndrom? | 0) Handstilen / 1) Ögonens färg / 2) Uttalet av modersmålet / 3) Smaken för mat
+kopf-0034 [På franska] Vad innebär folie à deux? | 0) Att man ser dubbelt / 1) Att man har två personligheter / 2) Att två personer delar samma vanföreställning / 3) Att man är rädd för tvillingar
+kopf-0035 [Klassiska experiment] Vad kan ett djur i en Skinnerbox lära sig att göra för att få mat? | 0) Springa i ett hjul / 1) Röra vid en knapp / 2) Skälla tre gånger / 3) Lägga sig ned
+kopf-0036 [Pionjärer] Vad var tysken Hermann Ebbinghaus först med att utforska i experiment på 1880-talet? | 0) Blodtrycket / 1) Drömmarna / 2) Färgblindheten / 3) Minnet
+kopf-0037 [Pionjärer] I vilken stad öppnade Wilhelm Wundt 1879 det laboratorium som gav psykologin dess start? | 0) Leipzig / 1) Wien / 2) Zürich / 3) Paris
+kopf-0038 [Klassiska experiment] Vad ville schimpansen Sultan nå när han kom på att sätta ihop två käppar? | 0) En spegel / 1) En trumma / 2) En banan / 3) En nyckel
+kopf-0039 [Klassiska experiment] Vilken antik tänkare har genom sitt utrop fått ge ett annat namn åt aha-upplevelsen? | 0) Sokrates / 1) Platon / 2) Arkimedes / 3) Pythagoras
+kopf-0040 [Det slog tillbaka] Vad försökte Barbra Streisand få bort från nätet 2003, vilket gav upphov till Streisandeffekten? | 0) Ett foto på sitt hus / 1) En gammal film / 2) Ett falskt citat / 3) En pinsam låt
+kopf-0041 [Grupparbete] Med vilken aktivitet visade Max Ringelmann att folk tar i mindre när de är i grupp? | 0) Körsång / 1) Stafett / 2) Rodd / 3) Repdragning
+kopf-0042 [Pengar och känslor] Vad känns starkast enligt teorin om förlustaversion? | 0) Att vinna 1 000 kronor / 1) Att spara 1 000 kronor / 2) Att förlora 1 000 kronor / 3) Att låna ut 1 000 kronor
+kopf-0043 [Titt ut!] Vad har ett litet barn förstått när det har utvecklat objektpermanens? | 0) Att saker kan ägas av någon / 1) Att saker finns även när de inte syns / 2) Att saker faller nedåt / 3) Att saker kan gå sönder
+kopf-0044 [Rädda för vad?] Vad är man rädd för om man har coulrofobi? | 0) Clowner / 1) Skyltdockor / 2) Tatueringar / 3) Dockor
+kopf-0045 [Rädda för vad?] Vad är man rädd för om man har kynofobi? | 0) Katter / 1) Getter / 2) Hästar / 3) Hundar
+kopf-0046 [Rädda för vad?] Vad är man rädd för om man har trypanofobi? | 0) Sprutor / 1) Tunnlar / 2) Trappor / 3) Trummor
+kopf-0047 [Rädda för vad?] Vad är man rädd för om man har thanatofobi? | 0) Åska / 1) Att bli gammal / 2) Sin egen död / 3) Djupt vatten
+kopf-0048 [På grekiska] Vad betyder det grekiska ordet xenos, som ingår i xenofobi? | 0) Främling / 1) Djur / 2) Granne / 3) Mörker
+kopf-0049 [Rädda för vad?] Vad är man rädd för om man har hydrofobi? | 0) Snö / 1) Eld / 2) Vind / 3) Vatten
+kopf-0050 [Rena rama fobin] Vad kan den som har svår bacillskräck göra om och om igen? | 0) Låsa dörren / 1) Räkna steg / 2) Tala med sig själv / 3) Tvätta sig
+kopf-0051 [På scenen] Vad är man rädd för när man har rampfeber? | 0) Att stå på scen / 1) Att gå nedför trappor / 2) Att åka hiss / 3) Att gå på hal is
+kopf-0052 [Otursnummer] Vilket husnummer lät paret Reagan byta ut när de flyttade till Bel Air 1989? | 0) 911 / 1) 13 / 2) 666 / 3) 404
+kopf-0053 [Sanning och lögn] Vad kan en mytoman inte låta bli att göra? | 0) Köpa saker / 1) Ljuga / 2) Äta / 3) Tvätta sig
+kopf-0054 [På grekiska] Vad betyder det grekiska ordet pyr, som ingår i pyroman? | 0) Eld / 1) Natt / 2) Aska / 3) Svavel
+kopf-0055 [På grekiska] Vad har den som lider av oniomani svårt att sluta med? | 0) Att dricka vin / 1) Att prata / 2) Att handla / 3) Att hosta
+kopf-0056 [Tankar som krockar] Vad kallas obehaget när man bär på två idéer som säger emot varandra? | 0) Emotionell inflation / 1) Social maskning / 2) Kognitiv dissonans / 3) Mental blockering
+kopf-0057 [På soffan] Vad gör man enligt Freud när man "projicerar"? | 0) Tillskriver andra sina egna svagheter / 1) Härmar sina föräldrar / 2) Drömmer sig bort / 3) Skyller allt på vädret
+kopf-0058 [På soffan] Vad kallas den kvinnliga motsvarigheten till oidipuskomplexet? | 0) Elektrakomplexet / 1) Antigonekomplexet / 2) Helenakomplexet / 3) Medeakomplexet
+kopf-0059 [På soffan] Vem är sonen fixerad vid enligt teorin om oidipuskomplexet? | 0) Mormodern / 1) Fadern / 2) Modern / 3) Systern
+kopf-0060 [På soffan] Vilken del av psyket står för drifterna enligt Freud? | 0) Detet / 1) Jaget / 2) Det kollektiva omedvetna / 3) Överjaget
+kopf-0061 [Må bra-ämnen] Var i kroppen finns ungefär 90 procent av allt serotonin? | 0) I huden / 1) I musklerna / 2) I hjärnan / 3) I magen och tarmarna
+kopf-0062 [Må bra-ämnen] Vilket smärtstillande medel brukar man jämföra endorfin med? | 0) Morfin / 1) Penicillin / 2) Paracetamol / 3) Koffein
+kopf-0063 [När faran hotar] Vilken tredje reaktion brukar läggas till "fight or flight"? | 0) Att frysa till / 1) Att börja sjunga / 2) Att skratta / 3) Att somna
+kopf-0064 [Idékläckning] I vilken bransch arbetade Alex Osborn, som lanserade brainstorming? | 0) Bank / 1) Flyg / 2) Reklam / 3) Teater
+kopf-0065 [Idékläckning] Var på papperet börjar man när man ritar en tankekarta? | 0) I högra kanten / 1) I mitten / 2) Längst ned / 3) Längst upp till vänster
+kopf-0066 [Personlighet i nio delar] Hur många punkter har ett enneagram, figuren bakom ett känt personlighetstest? | 0) Fem / 1) Tolv / 2) Sju / 3) Nio
+kopf-0067 [Sanning och lögn] Vad är en polygraf? | 0) En blodtrycksmätare / 1) En minnesbok / 2) En skrivmaskin / 3) En lögndetektor
+kopf-0068 [Läsa ansikten] Vad trodde anhängare av fysiognomiken att man kunde läsa ut av ansiktsdragen? | 0) Sjukdomarna / 1) Personligheten / 2) Åldern / 3) Framtiden
+kopf-0069 [Förkortat] Vad är EQ ett mått på? | 0) Musikalisk begåvning / 1) Förmågan att räkna snabbt / 2) Fysisk kondition / 3) Förmågan att hantera känslor
+kopf-0070 [Vem är du?] Vilken släktrelation hade de två kvinnorna Briggs och Myers, som skapade personlighetstestet? | 0) Mor och dotter / 1) Systrar / 2) Svägerskor / 3) Kusiner
+kopf-0071 [Puss och kram] Varför vrider ett par ofta på ansiktet när de ska kyssas? | 0) Så att de kan andas / 1) Så att näsorna inte krockar / 2) Så att håret inte fastnar / 3) Så att öronen hamnar rätt
+kopf-0072 [Puss och kram] Vad gör man egentligen när man hälsar med en kindpuss? | 0) Blåser på kinden / 1) Gnider hakorna mot varandra / 2) Kysser den andres hand / 3) Kysser i luften bredvid kinden
+kopf-0073 [Kom ihåg-ramsor] Var går solen ned enligt minnesregeln som jämför den med slipsen? | 0) I öst / 1) I norr / 2) I söder / 3) I väst
+kopf-0074 [Kom ihåg-ramsor] Vad hjälper frasen "Låt Cecilia döda monstret" en att minnas? | 0) Planeternas ordning / 1) Romerska siffror / 2) Norrlands älvar / 3) Regnbågens färger
+kopf-0075 [Kom ihåg-ramsor] Varför lär man sig ramsan "SIV" till kemilektionen? | 0) Man ska värma provröret försiktigt / 1) Man ska skydda ögonen / 2) Man ska hälla syran i vattnet / 3) Man ska vänta på signal
+kopf-0076 [De fyra sinnelagen] Hur är en flegmatisk person? | 0) Livlig och sorglös / 1) Hetlevrad / 2) Lugn och trög / 3) Dyster och känslig
+kopf-0077 [De fyra sinnelagen] Vilken kroppsvätska styrde enligt antikens läkare den livliga och sorglösa sangvinikern? | 0) Slem / 1) Blod / 2) Gul galla / 3) Svart galla
+kopf-0078 [Från boken till bion] Vilken film med Robert De Niro och Robin Williams bygger på en bok av neurologen Oliver Sacks? | 0) Rain Man / 1) A Beautiful Mind / 2) Gökboet / 3) Uppvaknanden
+kopf-0079 [Tänkaren från Wien] Vad måste livet ha enligt titeln på psykiatern Viktor Frankls mest kända bok? | 0) Mening / 1) Mod / 2) Musik / 3) Mål
+kopf-0080 [Ord med historia] Under vilket krig myntade brittiska soldater ordet granatchock? | 0) Krimkriget / 1) Vietnamkriget / 2) Första världskriget / 3) Andra världskriget
+kopf-0081 [Förkortat] Vad kan orsaka PTSD? | 0) En myggburen smitta / 1) Brist på järn / 2) För mycket solljus / 3) En svår upplevelse
+kopf-0082 [Du blir sömnig] Vad låter hypnotisören gärna dingla framför ögonen på den som ska hypnotiseras? | 0) En nyckelknippa / 1) En fjäder / 2) Ett snöre med knutar / 3) En klocka
+kopf-0083 [Du blir sömnig] Vad kallas det när någon hypnotiserar sig själv? | 0) Halvtrans / 1) Hypersomni / 2) Självhypnos / 3) Monohypnos
+kopf-0084 [Tala utan ord] Vilken presidentkandidat sägs ha vunnit tv-debatten mot Nixon tack vare sitt kroppsspråk? | 0) John F. Kennedy / 1) Jimmy Carter / 2) Ronald Reagan / 3) Lyndon B. Johnson
+kopf-0085 [Läkarsnack] Vilken stad har gett namn åt skalan som mäter hur djupt medvetslös en patient är? | 0) Oslo / 1) Boston / 2) Glasgow / 3) Genève
+kopf-0086 [Läkarsnack] Vad är en patient som läkaren kallar somnolent? | 0) Gladlynt / 1) Allergisk / 2) Extremt trött / 3) Uttorkad
+kopf-0087 [De första orden] Vid ungefär vilken ålder brukar barn säga sitt första ord? | 0) Fyra år / 1) Tre månader / 2) Ett år / 3) Två och ett halvt år
+kopf-0088 [De första orden] Vad vill ett litet barn som sträcker upp båda händerna mot en vuxen? | 0) Få mat / 1) Leka tittut / 2) Bli upplyft / 3) Få sova
+kopf-0089 [Barn i det vilda] Vad kallas barn som har vuxit upp utan mänsklig kontakt? | 0) Vargbarn / 1) Gökungar / 2) Grottbarn / 3) Skuggbarn
+kopf-0090 [Gåtan] I vilken tysk stad dök det gåtfulla hittebarnet Kaspar Hauser upp 1828? | 0) Dresden / 1) Hamburg / 2) Köln / 3) Nürnberg
+kopf-0091 [Pionjärer] Vad avskaffade läkaren Philippe Pinel på mentalsjukhus i Paris omkring 1800? | 0) Kedjorna / 1) Besökstiderna / 2) Rökningen / 3) Fönstergallren
+kopf-0092 [Ord med historia] Vilket engelskt ord för kaos kommer från ett mentalsjukhus i London? | 0) Havoc / 1) Mayhem / 2) Turmoil / 3) Bedlam
+kopf-0093 [Bokslukare] Vad är det som bromsar oss mest när vi läser, enligt forskningen? | 0) Ögonen / 1) Bokens tyngd / 2) Hjärnan / 3) Fingrarna
+kopf-0094 [Bokslukare] Vad försöker man enligt en teknik för snabbläsning vänja sig av med? | 0) Att ljuda orden tyst inom sig / 1) Att blinka / 2) Att sitta upprätt / 3) Att vända blad
+kopf-0095 [Gammal vana] Ungefär hur många dagar tog det i en studie att skaffa sig en ny daglig vana? | 0) 21 / 1) 7 / 2) 66 / 3) 365
+kopf-0096 [Tro kan försätta berg] När verkar sockerpiller starkast, enligt studier av placeboeffekten? | 0) När patienten vet att de är falska / 1) När patienten tror att de är dyra / 2) När patienten sover / 3) När patienten är hungrig
+kopf-0097 [Rädda liv] Hur många bröstkompressioner ger man mellan inblåsningarna vid hjärt-lungräddning på vuxna? | 0) 100 / 1) 5 / 2) 15 / 3) 30
+kopf-0098 [Rädda liv] Vad står förkortningen HLR för? | 0) Hastig luftrörsrensning / 1) Hög livräddning / 2) Hjälp, larma, rädda / 3) Hjärt-lungräddning
+kopf-0099 [Rädda liv] Varför läggs en medvetslös person på sidan? | 0) För att luftvägarna ska hållas öppna / 1) För att blodtrycket ska sjunka / 2) För att ryggen ska rätas ut / 3) För att hjärtat ska vila
+kopf-0100 [Rädda liv] Vad används en tourniquet till? | 0) Att stoppa en svår blödning / 1) Att spjälka ett brutet finger / 2) Att ge syrgas / 3) Att mäta feber
+kopf-0101 [Ur förbandslådan] Vad betyder det latinska ord som har gett kompressen dess namn? | 0) Göra ren / 1) Täcka över / 2) Torka upp / 3) Trycka ihop
+kopf-0102 [Ur förbandslådan] Vad höll man förr under näsan på den som hade svimmat? | 0) Vitlök / 1) Luktsalt / 2) Kaffebönor / 3) Senap
+kopf-0103 [Droppar från näsan] Hur bör man hålla huvudet när man blöder näsblod? | 0) Upp och ned / 1) Framåtböjt / 2) Bakåtlutat / 3) Lutat åt vänster
+kopf-0104 [Droppar från näsan] Vilken fruktad härskare sägs ha dött av näsblod? | 0) Djingis khan / 1) Karl den store / 2) Hunnerkungen Attila / 3) Alexander den store
+kopf-0105 [Vid badplatsen] Vilket försäkringsbolag är starkt förknippat med livbojarna längs Sveriges kuster? | 0) Skandia / 1) Trygg-Hansa / 2) Folksam / 3) Länsförsäkringar
+kopf-0106 [Nya skor] Vad är skavsår egentligen för slags skador? | 0) Svampangrepp / 1) Brännskador / 2) Köldskador / 3) Blåmärken
+kopf-0107 [Goda gärningar] Vad invigdes utanför Stockholms stadshus 1960, som den första i Norden? | 0) En blodgivarbuss / 1) En telefonjour / 2) En rullande tandklinik / 3) En ambulanshelikopter
+kopf-0108 [Vem ska jag ringa?] Vilken sorts produkter gäller flest frågor om barn hos svenska Giftinformationscentralen, enligt siffror från 2016? | 0) Rengöringsmedel / 1) Bekämpningsmedel / 2) Kosmetika / 3) Målarfärg
+kopf-0109 [Ur förbandslådan] Hur når medicinen kroppen från ett nikotinplåster? | 0) Genom lungorna / 1) Genom huden / 2) Genom tungan / 3) Genom naglarna
+kopf-0110 [Smaskigt] Vad stör en person med misofoni? | 0) Doften av parfym / 1) Kalla golv / 2) Starkt ljus / 3) Ljud som smackande och tuggande
+kopf-0111 [Tyst som en mus] Var är barn med selektiv mutism oftast helt tysta? | 0) I badkaret / 1) Utanför hemmet / 2) Hemma hos föräldrarna / 3) När de leker ensamma
+kopf-0112 [På latin] Vad betyder det latinska ordet mutus, som finns i mutism? | 0) Mun / 1) Ensam / 2) Blyg / 3) Tyst
+kopf-0113 [Mitt i livet] Vid vilken ålder brukar medelålderskrisen infalla? | 0) 40–60 år / 1) 20–30 år / 2) 30–35 år / 3) 65–75 år
+kopf-0114 [Stort ego] Vilken kejsare brukar det klassiska exemplet på storhetsvansinne tro sig vara? | 0) Wilhelm II / 1) Nero / 2) Karl den store / 3) Napoleon
+kopf-0115 [Stort ego] Vem försökte människan jämföra sig med när hon drabbades av hybris i antikens Grekland? | 0) Djuren / 1) Gudarna / 2) Kejsaren / 3) De döda
+kopf-0116 [Stort ego] Vad stod det på Apollontemplet i Delfi, enligt en berömd inskription? | 0) Ät och var glad / 1) Tiden läker alla sår / 2) Akta dig för hunden / 3) Känn dig själv
+kopf-0117 [Tappa hakan] Vad händer med pupillerna när man blir förvånad? | 0) De krymper / 1) De vidgas / 2) De byter färg / 3) De börjar blinka
+kopf-0118 [Sanning och lögn] Med vilket knep kan man försöka lura en lögndetektor? | 0) Att svara på ett annat språk / 1) Att dricka mycket vatten / 2) Att klippa naglarna / 3) Att bita sig i tungan
+kopf-0119 [Ord med historia] Vilket organ trodde man förr kunde vandra runt i kroppen och orsaka hysteri? | 0) Magsäcken / 1) Mjälten / 2) Livmodern / 3) Levern
+kopf-0120 [Kluvna känslor] Vad är man om man både älskar och hatar samma sak? | 0) Ambivalent / 1) Ambidexter / 2) Ambitiös / 3) Ambulerande
+kopf-0121 [Magkänsla] Vad tror forskare att intuition bygger på? | 0) Nedärvda drömmar / 1) Månens faser / 2) Tarmbakterier / 3) Tidigare erfarenheter
+kopf-0122 [Medfött] Vad är en instinkt? | 0) Ett medfött beteende / 1) Ett inlärt trick / 2) En dålig vana / 3) En plötslig idé
+kopf-0123 [Nytt namn] Vad kallades bipolär sjukdom förr? | 0) Galopperande melankoli / 1) Nervfeber / 2) Splittrat sinne / 3) Manodepressiv sjukdom
+kopf-0124 [Seglivad myt] Vilket är ett vanligt missförstånd om schizofreni? | 0) Att det är en psykossjukdom / 1) Att man har flera personligheter / 2) Att sjukdomen kan ge hallucinationer / 3) Att symtomen kan återkomma
+kopf-0125 [Ordsmeden] Vilket av dessa ord infördes av den schweiziske psykiatern Eugen Bleuler? | 0) Schizofreni / 1) Hypnos / 2) Hysteri / 3) Melankoli
+kopf-0126 [Rätt och fel] Vad delade psykologen Lawrence Kohlberg in i trappsteg? | 0) Hungerns nivåer / 1) Moralens utveckling / 2) Kärlekens stadier / 3) Sorgens faser
+kopf-0127 [Barndomens bästa vän] Vad är en snuttefilt med psykoanalytikern Winnicotts ord? | 0) En ersättningsmamma / 1) Ett tröstsubstitut / 2) En sovsymbol / 3) Ett övergångsobjekt
+kopf-0128 [Barndomens bästa vän] Varför blir många småbarn upprörda när snuttefilten har tvättats? | 0) Den byter färg / 1) Den luktar inte som förut / 2) Den krymper / 3) Den blir för varm
+kopf-0129 [Världen är liten] Vad ville Stanley Milgram ta reda på med experimentet "Världen är liten"? | 0) Hur snabbt rykten dör ut / 1) Hur långt folk reser under livet / 2) Hur många bekanta som skiljer två människor åt / 3) Hur många namn man kan minnas
+kopf-0130 [Tidigt ute] Vilket djur skrev Jean Piaget en uppmärksammad studie om när han var elva år? | 0) En albinosparv / 1) En igelkott / 2) En honungsbi / 3) En gädda
+kopf-0131 [Inåt eller utåt] Vad är en person som är extravert? | 0) Extra begåvad / 1) Utåtriktad / 2) Tystlåten / 3) Lättskrämd
+kopf-0132 [Andra jaget] Vad betyder latinets alter ego? | 0) Alla är vi / 1) Högre än jag / 2) Ett andra jag / 3) Ett gammalt jag
+kopf-0133 [Nytt namn] Vad kallades dissociativ identitetsstörning när diagnosen infördes 1980? | 0) Kronisk dagdröm / 1) Multipel personlighetsstörning / 2) Narcissism / 3) Akut minnesförlust
+kopf-0134 [Känna med andra] Vad är motsatsen till sympati? | 0) Antipati / 1) Apati / 2) Telepati / 3) Empati
+kopf-0135 [Känna ingenting] Vad kännetecknar en apatisk person? | 0) Hunger / 1) Upprymdhet / 2) Ilska / 3) Likgiltighet
+kopf-0136 [Höstkänslor] Vilken svensk låt av Ted Ström brukar förknippas med vemod? | 0) Sommartider / 1) Vintersaga / 2) Var ska vi sova i natt / 3) Den blomstertid nu kommer
+kopf-0137 [Mörka tider] Vilken tid på året drabbar årstidsbunden depression oftast? | 0) Fastan / 1) Vår och sommar / 2) Höst och vinter / 3) Midsommar
+kopf-0138 [Mörka tider] Vad behandlas en patient med i ett ljusrum? | 0) Saltånga / 1) Blinkande lampor / 2) Starkt ljus / 3) Tystnad
+kopf-0139 [Terapi på olika sätt] Vad gör patienten i bildterapi? | 0) Tecknar eller målar / 1) Går på museum / 2) Tittar på film / 3) Fotograferar naturen
+kopf-0140 [Terapi på olika sätt] Vem är instruktör när man ägnar sig åt autogen träning? | 0) En danslärare / 1) En munk / 2) En läkare / 3) Man själv
+kopf-0141 [Trött på jobbet] Vilket är det viktigaste tecknet på utbrändhet? | 0) Hudutslag / 1) Hosta / 2) Utmattning / 3) Övermod
+kopf-0142 [Ordsmeden] Vilket begrepp myntade läkaren Hans Selye 1936? | 0) Neuros / 1) Trauma / 2) Stress / 3) Ångest
+kopf-0143 [Tankens kraft?] Vad blev Uri Geller berömd för att böja, som han påstod, med tankens kraft? | 0) Speglar / 1) Hästskor / 2) Mynt / 3) Skedar
+kopf-0144 [Tankens kraft?] Vad försöker man påvisa med hjälp av Zenerkort? | 0) Spelberoende / 1) Färgblindhet / 2) Övernaturlig förmåga / 3) Dyslexi
+kopf-0145 [Tankens kraft?] Vad säger sig den kunna som påstår sig vara telepatisk? | 0) Tala med döda / 1) Läsa andras tankar / 2) Se in i framtiden / 3) Flytta föremål
+kopf-0146 [Starka känslor] Vad är girighet roten till, enligt ett känt ordspråk? | 0) All rikedom / 1) All oro / 2) Alla krig / 3) Allt ont
+kopf-0147 [Starka känslor] Till vilken grupp av dygder räknas mod? | 0) De teologiska dygderna / 1) De borgerliga dygderna / 2) De nio dygderna / 3) Kardinaldygderna
+kopf-0148 [På japanska] Vad gör unga japaner som kallas hikikomori? | 0) Stänger sig inne hemma / 1) Bor i skogen / 2) Klär ut sig till seriefigurer / 3) Jobbar dygnet runt
+kopf-0149 [På japanska] Vad syftar det japanska ordet karoshi på? | 0) Död av kärlekssorg / 1) Död av överarbete / 2) Död av kyla / 3) Död av giftig fisk
+kopf-0150 [Samlarnas värld] Vad klarar den som har samlarsjuka inte av att göra? | 0) Köpa saker / 1) Räkna saker / 2) Slänga saker / 3) Låna ut pengar
+kopf-0151 [För mycket av det goda] Vad är en person med ortorexi överdrivet fixerad vid? | 0) Att leva hälsosamt / 1) Att hålla ordning / 2) Att vara rik / 3) Att stava rätt
+kopf-0152 [Udda smak] Vad kan ett barn med störningen pica få för sig att äta? | 0) Bara vit mat / 1) Jord / 2) Citroner / 3) Rått kött
+kopf-0153 [Tappat minnet] Vad har man glömt om man lider av retrograd amnesi? | 0) Det som händer från och med nu / 1) Alla siffror / 2) Hur man cyklar / 3) Det som hände före en viss tidpunkt
+kopf-0154 [Tappat minnet] Hur långt tillbaka i barndomen brukar vuxna minnas? | 0) Till 9–10-årsåldern / 1) Till 4–5-årsåldern / 2) Till födseln / 3) Till ettårsdagen
+kopf-0155 [Tappat minnet] Hur länge brukar en transitorisk global amnesi, en plötslig minneslucka, sitta i? | 0) Någon minut / 1) Resten av livet / 2) Ungefär en månad / 3) Högst ett dygn
+kopf-0156 [Jungs idéer] Vad kallade Carl Gustav Jung de nedärvda urbilder som han menade att alla människor bär på? | 0) Stereotyper / 1) Arketyper / 2) Prototoner / 3) Monotyper
+kopf-0157 [Jungs idéer] Vad betydde det latinska ordet persona från början? | 0) Släktnamn / 1) Teatermask / 2) Ansiktsfärg / 3) Skugga
+kopf-0158 [Jungs idéer] Vad är synkronicitet enligt Carl Gustav Jung? | 0) Att två personer andas i takt / 1) En återkommande mardröm / 2) Att minnas i rätt ordning / 3) Ett meningsfullt sammanträffande
+kopf-0159 [Ordsmeden] Vilket vardagligt ord myntades av den österrikiske psykologen Alfred Adler? | 0) Livsstil / 1) Stress / 2) Tonåring / 3) Drömjobb
+kopf-0160 [Klurigt] Vad arbetar man med i intelligenstestet Ravens matriser? | 0) Mönster / 1) Kartor / 2) Huvudräkning / 3) Ordförråd
+kopf-0161 [Underbarnet] Hur gammal var underbarnet William James Sidis när han kom in på Harvard? | 0) 17 år / 1) 15 år / 2) 11 år / 3) 8 år
+kopf-0162 [Ett gott skratt] Vad behövs inte på ett pass med skrattyoga? | 0) Något roligt att skratta åt / 1) Kroppen / 2) Andra deltagare / 3) Rösten
+kopf-0163 [Från boken till bion] Vad ansåg den verklige läkaren Patch Adams var den bästa medicinen? | 0) Kärlek / 1) Frisk luft / 2) Sömn / 3) Humor
+kopf-0164 [Ett gott skratt] Vad heter den svenska förening vars clowner besöker barn på sjukhus? | 0) Clownronden / 1) Röda näsan / 2) Glada akuten / 3) Skrattkliniken
+kopf-0165 [Terapi på olika sätt] Vad skulle patienten göra för att bli fri i 1970-talets primalterapi? | 0) Fasta / 1) Dansa / 2) Skrika / 3) Sova
+kopf-0166 [Tänk om] Flygplan återvänder från strid med skotthål. Var bör de förstärkas enligt logiken bakom överlevnadsbias? | 0) Där de inte har några hål / 1) Bara i cockpit / 2) På vingspetsarna / 3) Där hålen är flest
+kopf-0167 [På jobbet] Till vilken nivå befordras anställda till slut, enligt Peters princip? | 0) Samma som chefens / 1) En de trivs på / 2) Den högsta / 3) En de inte klarar av
+kopf-0168 [På jobbet] Hur lång tid tar en arbetsuppgift enligt Parkinsons lag? | 0) Så lång tid som finns / 1) Kortare än man tror / 2) Dubbelt så lång som planerat / 3) Exakt en vecka
+kopf-0169 [På nätet] Vem dyker enligt Godwins lag förr eller senare upp i långa nätdiskussioner? | 0) Albert Einstein / 1) Adolf Hitler / 2) Donald Trump / 3) Karl Marx
+kopf-0170 [Mellan liv och död] Vad brukar personer som varit nära döden berätta att de såg? | 0) Ett rött hav / 1) En svart fjäril / 2) En tunnel av ljus / 3) En trappa nedåt
+kopf-0171 [Mellan sömn och vaka] När kommer en så kallad hypnagog hallucination? | 0) När man har feber / 1) När man somnar / 2) När man springer / 3) När man fastar
+kopf-0172 [Falsk ton] Vad har den svårt att höra skillnad på som är tondöv? | 0) Starka och svaga ljud / 1) Höger och vänster / 2) Musik och tal / 3) Höga och låga toner
+kopf-0173 [På nätet] Vilken känsla hoppas tittaren få av en video med ASMR? | 0) Plötslig rädsla / 1) Stark hunger / 2) Kittlande välbehag / 3) Ilska
+kopf-0174 [Hör du?] Vad är en öronmask för något när det handlar om musik? | 0) En falsk ton / 1) En låt som fastnar i huvudet / 2) En liten hörsnäcka / 3) Ett surrande öronljud
+kopf-0175 [Vad var det jag sa] Vad lider den av som säger "det visste jag hela tiden" när resultatet är klart? | 0) Förkylning / 1) Fjärrskådning / 2) Förutseende / 3) Efterklokhet
+kopf-0176 [På grekiska] Vilken sorts vingar hade gudinnan Psyche, som har samma namn som psyket? | 0) Örnvingar / 1) Fjärilsvingar / 2) Trollsländevingar / 3) Fladdermusvingar
+kopf-0177 [I tankarna] Vad kan den inte göra som har afantasi? | 0) Känna glädje / 1) Se bilder i sitt inre / 2) Drömma om natten / 3) Hitta på lögner
+kopf-0178 [I tankarna] Vad har den svårt att sätta ord på som har alexitymi? | 0) Namn / 1) Färger / 2) Avstånd / 3) Känslor
+kopf-0179 [Flyt lugnt] Vad är tillsatt i vattnet i en flyttank för att man ska flyta? | 0) Salt / 1) Olja / 2) Klor / 3) Socker
+kopf-0180 [Svenska avtryck] Vilken svensk läkare myntade begreppet Stockholmssyndromet? | 0) Nils Bejerot / 1) Lars Leksell / 2) Johan Cullberg / 3) Axel Munthe
+kopf-0181 [På soffan] Vad ska patienten göra när Freud ber om fri association? | 0) Säga allt hen tänker på / 1) Rita sin familj / 2) Minnas sin första skoldag / 3) Välja mellan två svar
+kopf-0182 [Rätt läkare] Vilket organ är en pulmonolog specialist på? | 0) Njurarna / 1) Levern / 2) Tarmarna / 3) Lungorna
+kopf-0183 [Rätt läkare] Vad är en gastroenterolog specialist på? | 0) Ögon / 1) Hud och hår / 2) Mage och tarmar / 3) Muskler och senor
+kopf-0184 [Rätt läkare] Vad i kroppen är en endokrinolog specialist på? | 0) Blodkärl / 1) Reflexer / 2) Senor / 3) Hormoner
+kopf-0185 [Rätt läkare] Vad försöker en rättsläkare oftast ta reda på? | 0) Hur en operation ska göras / 1) Varför någon har dött / 2) Om ett vittne ljuger / 3) Vem som ärver
+kopf-0186 [Rätt läkare] Vilken kroppsdel tar en podiatriker hand om? | 0) Öronen / 1) Nacken / 2) Händerna / 3) Fötterna
+kopf-0187 [På tjeckiska?] Från vilket språk kommer den första delen av ordet naprapati? | 0) Nederländska / 1) Tjeckiska / 2) Latin / 3) Sanskrit
+kopf-0188 [Rätt hjälp] När har man hjälp av en doula? | 0) Vid ett ryggskott / 1) Vid en skilsmässa / 2) Vid ett tandläkarbesök / 3) Vid en förlossning
+kopf-0189 [Med kniv och tråd] Vilken kroppsdel döljer sig i det grekiska ursprunget till ordet kirurgi? | 0) Hjärta / 1) Hand / 2) Hud / 3) Mage
+kopf-0190 [Snyggt lagat] I vilket land beskrevs operationer av näsor och öron redan 600 år före Kristus? | 0) Egypten / 1) Indien / 2) Grekland / 3) Kina
+kopf-0191 [Rätt hjälp] Vad hjälper en arbetsterapeut patienten med? | 0) Att sluta jobba för mycket / 1) Att få högre lön / 2) Att klara vardagens sysslor / 3) Att hitta ett nytt jobb
+kopf-0192 [Rätt hjälp] Vad provar en ortopedingenjör ut? | 0) Hörapparater / 1) Tandställningar / 2) Glasögon / 3) Proteser
+kopf-0193 [Rätt hjälp] Vad tillverkar en tandtekniker? | 0) Tandborstar / 1) Tandkräm / 2) Kronor och broar till tänder / 3) Tandläkarstolar
+kopf-0194 [Rätt hjälp] Vad arbetar en biomedicinsk analytiker framför allt med? | 0) Att analysera prover / 1) Att hålla samtal / 2) Att ge vaccin / 3) Att köra ambulans
+kopf-0195 [Östersvenska] Vad kallas en sjuksköterska på finlandssvenska? | 0) Hälsovårdare / 1) Sjukskötare / 2) Vårdmor / 3) Sjuksyster
+kopf-0196 [På apoteket] Vad betyder det grekiska ordet apotheke, som har gett oss apotek? | 0) Förråd / 1) Gryta / 2) Bot / 3) Gift
+kopf-0197 [Hur går det?] Vad betyder prognos ordagrant på grekiska? | 0) Förkunskap / 1) Säkert tecken / 2) Långsam väg / 3) God nyhet
+kopf-0198 [Vad är skillnaden?] Vad är en psykiater som en psykolog inte är? | 0) Forskare / 1) Läkare / 2) Lärare / 3) Terapeut
+kopf-0199 [Vem ska jag ringa?] Varför valdes 90 000 som Sveriges gamla nödnummer? | 0) Det var lätt att slå i mörker / 1) Det kostade minst / 2) Det var kungens favorittal / 3) Det var redan känt från radion
+kopf-0200 [Förkortat] Vad står bokstaven P för i vårdförkortningen BUP? | 0) Psykiatri / 1) Pedagogik / 2) Prevention / 3) Pediatrik
+kopf-0201 [Förkortat] Vilken kroppsdel står N för på en ÖNH-mottagning? | 0) Näsa / 1) Nacke / 2) Njure / 3) Nerv
+kopf-0202 [Halvfullt eller halvtomt] Hur beskriver en pessimist ett glas som är fyllt till hälften? | 0) Överfullt / 1) Halvtomt / 2) Halvfullt / 3) Nästan tomt
+kopf-0203 [Ett gott skratt] Vad betydde ordet humor ursprungligen? | 0) Kroppsvätska / 1) Lek / 2) Leende / 3) Lögn
+kopf-0204 [På japanska] Vad betyder det japanska ordet shiatsu? | 0) Lugn hand / 1) Fingertryck / 2) Varm sten / 3) Mjuk rygg
+kopf-0205 [Det doftar] Vad använder man för att må bra i aromaterapi? | 0) Varma stenar / 1) Magneter / 2) Eteriska oljor / 3) Klangskålar
+kopf-0206 [Tveksamma metoder] Var letar en irisdiagnostiker efter tecken på sjukdom? | 0) På fotsulan / 1) I handflatan / 2) På tungan / 3) I ögat
+kopf-0207 [Tveksamma metoder] Vad händer med huden vid koppning? | 0) Den sugs upp i en kopp / 1) Den gnids med salt / 2) Den svalkas med is / 3) Den målas med lera
+kopf-0208 [Små grytor] Till ungefär vilken ålder sträcker sig den kritiska perioden för att lära sig ett språk, enligt Eric Lenneberg? | 0) 3 år / 1) 35 år / 2) 12 år / 3) 20 år
+kopf-0209 [Min osynlige vän] Hur stor andel av sjuåringarna i en studie hade någon gång haft en låtsaskompis? | 0) 65 procent / 1) 5 procent / 2) 25 procent / 3) 99 procent
+kopf-0210 [På grekiska] Vad syftade det grekiska ordet karisma på från början? | 0) En gåva av nåd / 1) En stark arm / 2) En vacker röst / 3) Ett gott namn
+kopf-0211 [Lurad] Vad vill den uppnå som ägnar sig åt gaslighting? | 0) Att offret blir förälskat / 1) Att offret tvivlar på sig själv / 2) Att offret somnar / 3) Att offret skrattar
+kopf-0212 [Lurad] Vad kallas en person som lurar andra med en falsk profil på nätet? | 0) Goldfish / 1) Catfish / 2) Dogwalker / 3) Blackbird
+kopf-0213 [Nyare ord] Vilka två engelska ord är sammansatta i mansplaining? | 0) Man och explain / 1) Mansion och training / 2) Manual och plain / 3) Many och complaining
+kopf-0214 [På tyska] Vad betyder det tyska ordet Weltschmerz ordagrant? | 0) Hemlängtan / 1) Vintersorg / 2) Världssmärta / 3) Världsresa
+kopf-0215 [På fackspråk] Vad är ludomani ett annat ord för? | 0) Köplust / 1) Dansfeber / 2) Sömnsjuka / 3) Spelberoende
+kopf-0216 [Njut!] Vad är viktigast i livet för en hedonist? | 0) Rikedom / 1) Kunskap / 2) Njutning / 3) Plikt
+kopf-0217 [Höger eller vänster] Vad firas den 13 augusti? | 0) Sömnens dag / 1) Vänsterhäntas dag / 2) Tvillingarnas dag / 3) Fobiernas dag
+kopf-0218 [Titta genom bilden] Vad ser man plötsligt om man tittar rätt på en bild i böckerna Magic Eye? | 0) En tredimensionell figur / 1) En rörlig film / 2) Sin egen spegelbild / 3) En hemlig text i ultraviolett
+kopf-0219 [Bättre och bättre] Vad skulle patienterna göra för att bli friskare, enligt fransmannen Émile Coué? | 0) Upprepa en positiv mening / 1) Bada i iskallt vatten / 2) Sova på hårt underlag / 3) Äta en vitlöksklyfta om dagen
+kopf-0220 [Ryck] Vilket av detta är ett vanligt exempel på tics? | 0) Skrattgropar / 1) Blinkningar / 2) Huvudvärk / 3) Fräknar
+kopf-0221 [På grekiska?] Vad betyder ordet bulimi ordagrant? | 0) Oxhunger / 1) Snål tunga / 2) Vargsvält / 3) Tom mage
+kopf-0222 [Vaken!] Vad är den som är alert? | 0) Klarvaken och beredd / 1) Lättstött / 2) På väg att somna / 3) Utvilad men lat
+kopf-0223 [Vad är skillnaden?] Vad handlar självförtroende om, till skillnad från självkänsla? | 0) Vad man äger / 1) Vad man kan / 2) Vem man är / 3) Vad man minns
+kopf-0224 [Starka känslor] Vilken egenskap handlar om att kunna vänta utan att tappa lugnet? | 0) Övermod / 1) Tålamod / 2) Högmod / 3) Vankelmod
+kopf-0225 [Barn förr] Var fick barn stå som straff när de hade varit olydiga? | 0) På skampålen / 1) På skamgreppet / 2) I skamvrån / 3) I skamfilen
+kopf-0226 [Tankens kraft?] Vilket ämne var parapsykologen J. B. Rhine egentligen utbildad i? | 0) Teologi / 1) Musik / 2) Botanik / 3) Astronomi
+kopf-0227 [Ord med historia] Vad betyder det latinska pallium, som ligger bakom uttrycket palliativ vård? | 0) Kudde / 1) Sista resan / 2) Mantel / 3) Lugn
+kopf-0228 [Ord med historia] Var i kroppen trodde man förr att hypokondri uppstod? | 0) Bakom ögonen / 1) I knävecken / 2) Under revbenen / 3) I nacken
+kopf-0229 [Tänk om] Vad kan ett falskt rykte om att en bank ska gå i konkurs leda till? | 0) Att den får fler kunder / 1) Att den köper andra banker / 2) Att räntan sjunker / 3) Att den går i konkurs
+kopf-0230 [Lurad] Vad skiljer en illusion från en hallucination? | 0) Den bygger på något verkligt / 1) Den är alltid obehaglig / 2) Den varar längre / 3) Den syns bara i mörker
+kopf-0231 [Lugn och ro] Vad vill man uppnå när man mediterar? | 0) Stilla sitt sinne / 1) Se in i framtiden / 2) Bygga muskler / 3) Gå ned i vikt
+kopf-0232 [Lugn och ro] Från vilken religion kommer mindfulness ursprungligen? | 0) Judendomen / 1) Kristendomen / 2) Buddhismen / 3) Islam
+kopf-0233 [Middagsvila] Varför tar man siesta mitt på dagen i varma länder? | 0) Skolorna börjar sent / 1) Solen går ned tidigt / 2) Bussarna står stilla / 3) Det är som hetast då
+kopf-0234 [Rädda liv] Under vilka krig började man sortera skadade med triage? | 0) Punska krigen / 1) Napoleonkrigen / 2) Korstågen / 3) Världskrigen
+kopf-0235 [Hjälparen] Hur slutade livet för Röda korsets grundare Henri Dunant 1910? | 0) Som munk i ett kloster / 1) Hyllad på ett slott / 2) Ensam på ett fattighus / 3) Som läkare vid fronten
+kopf-0236 [Rädda liv] Vad bär sankt bernhardshunden kring halsen på den klassiska bilden av en snöräddning? | 0) En lykta / 1) En ylleduk / 2) En konjakskagge / 3) En förbandslåda
+kopf-0237 [Nytt är bäst] Vad är en neofil förtjust i? | 0) Det kalla / 1) Det gamla / 2) Det nya / 3) Det dyra
+kopf-0238 [Stora gapet] Vilka smittades inte av att se någon gäspa på video, enligt en studie? | 0) Vänsterhänta / 1) Pensionärer / 2) Barn under fem år / 3) Lärare
+kopf-0239 [Om och om igen] Vad dämpar en tvångshandling för stunden? | 0) Smärta / 1) Hosta / 2) Hunger / 3) Ångest
+kopf-0240 [Yrken förr] Vad gjorde en jordegumma förr i tiden? | 0) Sålde potatis / 1) Vaktade kor / 2) Hjälpte till vid förlossningar / 3) Grävde gravar
+kopf-0241 [Tveksamma metoder] Var på kroppen trycker en zonterapeut oftast? | 0) På fötterna / 1) I tinningarna / 2) På ryggen / 3) På magen
+kopf-0242 [På japanska] Vad använder man för att behandla någon med reiki? | 0) Händerna / 1) Nålar / 2) Varma stenar / 3) Rökelse
+kopf-0243 [Starka känslor] När blir man frustrerad, i ordets psykologiska mening? | 0) När man har för få mål / 1) När något hindrar ens mål / 2) När man får beröm / 3) När man vaknar utvilad
+kopf-0244 [Vad är skillnaden?] Vad förväxlas social kompetens ofta med? | 0) Att vara allvarlig / 1) Att vara pratglad / 2) Att vara rik / 3) Att vara snäll
+kopf-0245 [Kärlek på tid] Hur länge pratar man oftast med varje person vid speeddejting? | 0) En hel kväll / 1) Två timmar / 2) Tio sekunder / 3) Några minuter
+kopf-0246 [Terapi på olika sätt] Vad står ordet gestalt för i gestaltterapi? | 0) En vålnad / 1) En sträng ledare / 2) En vacker kropp / 3) En meningsfull helhet
+kopf-0247 [Yrken förr] Varför skildes apotekarens yrke från läkarens? | 0) Apotekare var billigare / 1) Läkare skulle inte tjäna på medicinen de skrev ut / 2) Apotekare fick inte se blod / 3) Läkare hade för dålig handstil
+kopf-0248 [Vid badplatsen] Vad kallas de som är anställda för att rädda liv vid badet, till skillnad från ideella livräddare? | 0) Simmästare / 1) Badvakter / 2) Dykledare / 3) Strandväktare
+kopf-0249 [Aj, min hand!] Vilken musiker kan också drabbas av det som kallas skrivkramp? | 0) Dirigenten / 1) Sångaren / 2) Trumpetaren / 3) Pianisten
+kopf-0250 [I bokhyllan] Vad heter Daniel Golemans bästsäljare om att förstå egna och andras känslor? | 0) Själens språk / 1) Hjärtats logik / 2) Känslans intelligens / 3) Tankens kraft

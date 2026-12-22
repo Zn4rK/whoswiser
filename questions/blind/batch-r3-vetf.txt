@@ -1,0 +1,250 @@
+vetf-0001 [Räkna rätt] Vad kallas resultatet av en addition? | 0) Produkt / 1) Differens / 2) Kvot / 3) Summa
+vetf-0002 [Räkna rätt] Vad kallas resultatet av en subtraktion? | 0) Kvot / 1) Summa / 2) Produkt / 3) Differens
+vetf-0003 [Räkna rätt] Vad kallas resultatet av en division? | 0) Summa / 1) Differens / 2) Kvot / 3) Produkt
+vetf-0004 [Ur matteboken] Vad kallas talet ovanför strecket i ett bråk? | 0) Täljare / 1) Rest / 2) Exponent / 3) Nämnare
+vetf-0005 [Ur matteboken] Vad kallas talen som multipliceras med varandra? | 0) Faktorer / 1) Potenser / 2) Nämnare / 3) Termer
+vetf-0006 [Siffror på rad] Vilken siffersumma har talet 694? | 0) 21 / 1) 24 / 2) 19 / 3) 18
+vetf-0007 [Upphöjt till två] Vilket av dessa tal är en jämn kvadrat? | 0) 25 / 1) 30 / 2) 20 / 3) 50
+vetf-0008 [Tal med form] Vad kallas tal som 10, summan av 1 + 2 + 3 + 4? | 0) Triangeltal / 1) Kubiktal / 2) Primtal / 3) Kvadrattal
+vetf-0009 [Upphöjt till tre] Vad blir 3 i kubik? | 0) 81 / 1) 9 / 2) 12 / 3) 27
+vetf-0010 [Som romarna] Vilket tal står den romerska siffran L för? | 0) 500 / 1) 50 / 2) 5 / 3) 100
+vetf-0011 [Som romarna] Vilket av dessa tal kan man inte skriva med romerska siffror? | 0) 1 000 / 1) 4 / 2) 99 / 3) 0
+vetf-0012 [Rakt itu] Vad kallas linjen som delar en vinkel i två lika stora delar? | 0) Korda / 1) Diagonal / 2) Tangent / 3) Bisektris
+vetf-0013 [I alla vinklar] Vad kallas en vinkel som är mindre än 90 grader? | 0) Rät / 1) Rak / 2) Trubbig / 3) Spetsig
+vetf-0014 [Tre hörn] Vad kallas en triangel där precis två sidor är lika långa? | 0) Rätvinklig / 1) Trubbvinklig / 2) Likbent / 3) Liksidig
+vetf-0015 [Fyra hörn] Vad kallas en fyrhörning där två sidor är parallella men de andra två inte behöver vara det? | 0) Parallelltrapets / 1) Romb / 2) Rektangel / 3) Kvadrat
+vetf-0016 [Fyra hörn] Vad gäller alltid för de två diagonalerna i en rektangel? | 0) De korsas aldrig / 1) De är lika långa / 2) De är vinkelräta / 3) De är parallella
+vetf-0017 [Tvärs över cirkeln] Vad kallas en rät linje som förbinder två punkter på en cirkelbåge? | 0) Bisektris / 1) Asymptot / 2) Korda / 3) Tangent
+vetf-0018 [Nära ögat] Vad gör en tangent i geometrin? | 0) Nuddar en kurva i en punkt / 1) Förbinder två hörn / 2) Delar en vinkel mitt itu / 3) Mäter en cirkels omkrets
+vetf-0019 [Kantigt värre] Hur många kanter har en tetraeder, en pyramid av fyra trianglar? | 0) Sex / 1) Fyra / 2) Åtta / 3) Tre
+vetf-0020 [Rulla tärningen] Vad heter den geometriska formen på en åttasidig tärning? | 0) Kub / 1) Oktaeder / 2) Dodekaeder / 3) Tetraeder
+vetf-0021 [Som i Giza] Vilken form har sidoytorna på en pyramid? | 0) Femhörningar / 1) Trianglar / 2) Romber / 3) Kvadrater
+vetf-0022 [Många hörn] Hur många hörn har en dekagon? | 0) Tio / 1) Tolv / 2) Åtta / 3) Nio
+vetf-0023 [Många hörn] Hur många hörn har en dodekagon? | 0) Tio / 1) Tjugo / 2) Tolv / 3) Elva
+vetf-0024 [Uddigt] Hur många uddar har ett pentagram? | 0) Fem / 1) Åtta / 2) Sex / 3) Fyra
+vetf-0025 [Mitt i korset] Vad kallas punkten där axlarna möts i ett koordinatsystem? | 0) Zenit / 1) Epicentrum / 2) Apex / 3) Origo
+vetf-0026 [I diagrammet] Åt vilket håll går y-axeln i ett vanligt koordinatsystem? | 0) Vågrätt / 1) Diagonalt / 2) Inåt i papperet / 3) Lodrätt
+vetf-0027 [Svåra ord i matten] Vad innebär det att addition är kommutativ? | 0) Man får bara använda heltal / 1) Talens ordning spelar ingen roll / 2) Noll får inte vara med / 3) Svaret är alltid positivt
+vetf-0028 [Tecken i matten] Vad betyder tecknet ÷ i engelsktalande länder? | 0) Division / 1) Procent / 2) Subtraktion / 3) Ungefär lika med
+vetf-0029 [Dra roten ur] Vad är kvadratroten ur 16? | 0) 4 / 1) 32 / 2) 2 / 3) 8
+vetf-0030 [Upphöjt till] Vad kallas den lilla femman i uttrycket 4⁵? | 0) Kvot / 1) Exponent / 2) Bas / 3) Faktor
+vetf-0031 [Ur statistikboken] Vad beskriver standardavvikelsen i en mängd mätvärden? | 0) Vilket värde som är vanligast / 1) Hur utspridda värdena är / 2) Hur många värden som saknas / 3) Vilket värde som är störst
+vetf-0032 [Ur statistikboken] Vad kallas det mittersta värdet när alla värden radas upp i storleksordning? | 0) Percentil / 1) Medelvärde / 2) Typvärde / 3) Median
+vetf-0033 [Delat i fyra] Vad kallas de tre punkter som delar ett sorterat datamaterial i fyra lika stora delar? | 0) Kvartiler / 1) Percentiler / 2) Kvintiler / 3) Kvadranter
+vetf-0034 [Dra inga förhastade slut] Vad kan man inte veta bara för att två saker korrelerar? | 0) Hur starkt sambandet är / 1) Om den ena orsakar den andra / 2) Om de har något samband / 3) Åt vilket håll sambandet går
+vetf-0035 [Fråga några få] Vad kallas ett mindre urval som man undersöker för att säga något om en hel grupp? | 0) Median / 1) Histogram / 2) Medelvärde / 3) Stickprov
+vetf-0036 [Staplat och klart] Vad skiljer ett stapeldiagram från ett histogram? | 0) Staplarna är alltid färgade / 1) Staplarna saknar bas / 2) Staplarna är lika höga / 3) Mellanrum mellan staplarna
+vetf-0037 [Söt statistik] Vilket bakverk har gett cirkeldiagrammet ett annat namn på svenska? | 0) Våffla / 1) Bulle / 2) Tårta / 3) Munk
+vetf-0038 [Tomt i mängden] Vilken symbol står för den tomma mängden i matematiken? | 0) ∅ / 1) ∞ / 2) √ / 3) ∑
+vetf-0039 [Ringar i ringar] Vad kallas diagram med överlappande cirklar som visar vad grupper har gemensamt? | 0) Histogram / 1) Linjediagram / 2) Venndiagram / 3) Lådagram
+vetf-0040 [Logiskt] Alla människor är dödliga och Sokrates är en människa. Vad följer av det? | 0) Alla dödliga är människor / 1) Sokrates är dödlig / 2) Alla människor är Sokrates / 3) Sokrates är odödlig
+vetf-0041 [Latin för logiker] Vad visar man i bevismetoden reductio ad absurdum? | 0) Att svaret är sannolikt / 1) Att alla fall är lika / 2) Att en expert håller med / 3) Att motsatsen är orimlig
+vetf-0042 [Runt, runt] Vad kallas ett felaktigt resonemang som använder sitt eget påstående som bevis? | 0) Cirkelresonemang / 1) Tankeexperiment / 2) Överslagsräkning / 3) Syllogism
+vetf-0043 [Filosofens skepp] Vilken fråga ställer den antika berättelsen om Theseus skepp? | 0) Kan en gud lyfta alla skepp? / 1) Får man offra en för att rädda många? / 2) Kan ett skepp vara på två platser? / 3) Är det samma skepp när alla delar bytts ut?
+vetf-0044 [Svårt val] Varför dör Buridans åsna i den kända paradoxen? | 0) Den kan inte välja mellan två håll / 1) Den bär för tung last / 2) Den äter förgiftat hö / 3) Den går vilse i en labyrint
+vetf-0045 [Ett korn i taget] Vad är det man undrar över i den klassiska soritesparadoxen? | 0) Om hönan eller ägget kom först / 1) Om en lögnare talar sanning / 2) Om en flygande pil står still / 3) När en sandhög slutar vara en hög
+vetf-0046 [Oraklets läxa] Vad skulle atenarna enligt oraklet på Delos fördubbla för att bli av med pesten? | 0) Zeus tempel / 1) Skörden / 2) Apollons altare / 3) Stadens murar
+vetf-0047 [I pennfacket] Vad mäter man med en gradskiva? | 0) Temperatur / 1) Vikt / 2) Vinklar / 3) Lufttryck
+vetf-0048 [Oskiljaktiga tal] Vilket av dessa talpar är primtalstvillingar? | 0) 7 och 9 / 1) 13 och 15 / 2) 5 och 7 / 3) 2 och 3
+vetf-0049 [Nollor i mängder] Vad kallas talet som skrivs med en etta följd av en googol nollor? | 0) Googolplex / 1) Centiljon / 2) Triljard / 3) Kvintiljon
+vetf-0050 [Dussinvis] Vilken bas har det duodecimala talsystemet? | 0) 2 / 1) 8 / 2) 12 / 3) 20
+vetf-0051 [Varför just 60?] Vad gör talet 60 så praktiskt för timmar och minuter? | 0) Det är ett perfekt tal / 1) Det kan delas jämnt på många sätt / 2) Det är en jämn kvadrat / 3) Det är ett primtal
+vetf-0052 [Sista siffran] Vad är Luhn-algoritmen bra för? | 0) Att komprimera bilder / 1) Att slumpa fram tal / 2) Att kryptera meddelanden / 3) Att upptäcka felskrivna nummer
+vetf-0053 [Små andelar] Hur stor del av något är en promille? | 0) En hundradel / 1) En tiondel / 2) En tusendel / 3) En miljondel
+vetf-0054 [Små andelar] Vad står förkortningen ppm för när man mäter halter? | 0) Percent per meter / 1) Particles per mass / 2) Points per minute / 3) Parts per million
+vetf-0055 [Lätt att blanda ihop] Arbetslösheten ökar från 5 till 6 procent. Hur stor är ökningen räknat i procentenheter? | 0) 1 / 1) 5 / 2) 20 / 3) 11
+vetf-0056 [Över Atlanten] Vad använder amerikaner som decimaltecken där svenskar skriver komma? | 0) Punkt / 1) Semikolon / 2) Kolon / 3) Bindestreck
+vetf-0057 [Falska vänner] Vad heter en miljard på engelska? | 0) Milliard / 1) Billion / 2) Trillion / 3) Million
+vetf-0058 [Stortusen] Vilket latinskt ord för tusen är grunden till ordet miljon? | 0) Decem / 1) Centum / 2) Multus / 3) Mille
+vetf-0059 [Konst och kvadrat] På vilket kopparstick av Albrecht Dürer finns en känd magisk kvadrat? | 0) Den helige Hieronymus / 1) Melankolin / 2) Adam och Eva / 3) Riddaren, döden och djävulen
+vetf-0060 [Med sinus och cosinus] Vad handlar trigonometrin om? | 0) Sannolikheter och spel / 1) Trianglars vinklar och sidor / 2) Formler för volymer / 3) Primtal och delare
+vetf-0061 [Hela vägen] Vilka tal står i centrum för talteorin? | 0) Heltalen / 1) Decimaltalen / 2) De irrationella talen / 3) De komplexa talen
+vetf-0062 [Fart på matten] Vad beskriver en funktions derivata? | 0) Arean under kurvan / 1) Dess högsta värde / 2) Var den skär x-axeln / 3) Hur snabbt den förändras
+vetf-0063 [Bevisat och klart] Vad kallas ett matematiskt påstående som har bevisats? | 0) Hypotes / 1) Förmodan / 2) Sats / 3) Axiom
+vetf-0064 [Inte bevisat än] Vad kallas ett matematiskt påstående som man tror på men ännu inte har bevisat? | 0) Korollarium / 1) Teorem / 2) Förmodan / 3) Lemma
+vetf-0065 [Självklart] Vad är ett axiom? | 0) Ett bevis i flera steg / 1) En felräkning / 2) Ett tal utan slut / 3) En grundsats som inte bevisas
+vetf-0066 [Lita på mätningen] Vad kännetecknar en mätning med hög reliabilitet? | 0) Den kan bara göras en gång / 1) Den ger samma svar om den upprepas / 2) Den kräver många deltagare / 3) Den är dyr att genomföra
+vetf-0067 [Plattor på golvet] Vad kallas det att täcka en yta med figurer utan mellanrum eller överlapp? | 0) Perforering / 1) Tessellation / 2) Projektion / 3) Triangulering
+vetf-0068 [Ungefär så] Vad är den viktigaste metoden när man gör en överslagsräkning? | 0) Avrundning / 1) Lång division / 2) Slumpning / 3) Bråkräkning
+vetf-0069 [Ungefär så] Vad blir 24 992 avrundat till närmaste tusental? | 0) 25 000 / 1) 24 000 / 2) 24 900 / 3) 30 000
+vetf-0070 [I rätt ordning] Vad räknar man ut först i 2 + 3 · (4 − 1)? | 0) Additionen / 1) Det som står längst till vänster / 2) Parentesen / 3) Multiplikationen
+vetf-0071 [Kartans matte] Vad mäter man i terrängen när man gör kartor med triangulering? | 0) Lufttryck / 1) Vinklar / 2) Ljudnivåer / 3) Temperaturer
+vetf-0072 [Samma igen] Vad kännetecknar en fraktal? | 0) Den saknar mönster / 1) Den har detaljer i alla skalor / 2) Den kan inte ritas av en dator / 3) Den består bara av cirklar
+vetf-0073 [Litet blir stort] Vilket djur har gett namn åt effekten där små förändringar kan ge enorma följder? | 0) Kolibrin / 1) Fjärilen / 2) Myran / 3) Trollsländan
+vetf-0074 [Rätvinkligt] Vad kallas de två sidor som bildar den räta vinkeln i en rätvinklig triangel? | 0) Diagonaler / 1) Radier / 2) Kateter / 3) Kordor
+vetf-0075 [Fullkomliga tal] Vilket är det näst minsta perfekta talet, efter 6? | 0) 28 / 1) 36 / 2) 12 / 3) 24
+vetf-0076 [Bästa vänner] Vad kallas talparet 220 och 284, där vart och ett är summan av det andras delare? | 0) Speglade tal / 1) Perfekta tal / 2) Vänskapliga tal / 3) Primtalstvillingar
+vetf-0077 [Tärningen är kastad] Vad ville man räkna på när sannolikhetsteorin växte fram på 1500- och 1600-talen? | 0) Sjöresor / 1) Hasardspel / 2) Skördar / 3) Stjärnors banor
+vetf-0078 [Med måtten rätt] Vad väger en liter vatten ungefär? | 0) Ett hekto / 1) Ett kilo / 2) Två kilo / 3) Ett halvkilo
+vetf-0079 [I kubik] Hur många liter ryms i en kubikmeter? | 0) 10 000 / 1) 1 000 / 2) 100 / 3) 10
+vetf-0080 [Vid ostdisken] Hur många gram är ett hekto? | 0) 10 / 1) 1 000 / 2) 50 / 3) 100
+vetf-0081 [Kort och gott] Vad betyder prefixet kilo i ord som kilometer och kilowatt? | 0) Tio / 1) En miljon / 2) Hundra / 3) Tusen
+vetf-0082 [Ett helt varv] Hur många grader är ett helt varv? | 0) 360 / 1) 400 / 2) 90 / 3) 180
+vetf-0083 [Alternativt varv] Hur många gon går det på ett helt varv? | 0) 400 / 1) 360 / 2) 100 / 3) 180
+vetf-0084 [Små vinklar] Hur många bågminuter går det på en grad? | 0) 60 / 1) 10 / 2) 360 / 3) 100
+vetf-0085 [Glömd termometer] Vid hur många grader kokar vatten på Réaumurskalan? | 0) 100 / 1) 212 / 2) 80 / 3) 60
+vetf-0086 [Hett i Amerika] Vid hur många grader Fahrenheit kokar vatten? | 0) 180 / 1) 100 / 2) 451 / 3) 212
+vetf-0087 [På grekiska] Vad betyder det grekiska ord som gett metern dess namn? | 0) Käpp / 1) Steg / 2) Sträcka / 3) Mått
+vetf-0088 [Milslångt] Ungefär hur lång var en svensk mil före metersystemet? | 0) 1,6 kilometer / 1) 7,4 kilometer / 2) 10,7 kilometer / 3) 18 kilometer
+vetf-0089 [På landsvägen förr] Hur stor del av en gammal svensk mil var en fjärdingsväg? | 0) En tiondel / 1) En femtedel / 2) En åttondel / 3) En fjärdedel
+vetf-0090 [Kroppsmått] Vilken kroppsdel har troligen gett namn åt längdmåttet tum? | 0) Tummen / 1) Tinningen / 2) Tungan / 3) Tån
+vetf-0091 [Till sjöss] Vad mätte sjömän framför allt i famnar? | 0) Vattendjup / 1) Lastens vikt / 2) Vindstyrka / 3) Fart
+vetf-0092 [Från plogen till banan] Inom vilken sport används längdmåttet furlong fortfarande i Storbritannien? | 0) Rodd / 1) Cricket / 2) Golf / 3) Hästkapplöpning
+vetf-0093 [Tungt eller stort?] Vad mätte man hos ett fartyg i registerton? | 0) Volymen / 1) Vikten / 2) Motorstyrkan / 3) Djupgåendet
+vetf-0094 [Lurigt mått] Vad mäter astronomer i enheten parsec? | 0) Tid / 1) Temperatur / 2) Avstånd / 3) Ljusstyrka
+vetf-0095 [På puben] Vad mäts fortfarande i pint i Storbritannien när det säljs per glas? | 0) Juice och läsk / 1) Vin och sprit / 2) Te och kaffe / 3) Öl och cider
+vetf-0096 [Tidens konst] Vad heter konsten att mäta tid, med ett ord släkt med grekiskans ord för timme? | 0) Topologi / 1) Horologi / 2) Horoskopi / 3) Kosmologi
+vetf-0097 [I skogen] Vad letar en bryolog efter i skogen? | 0) Svampar / 1) Skalbaggar / 2) Bär / 3) Mossor
+vetf-0098 [På sten och bark] Vad studerar en lichenolog? | 0) Ormbunkar / 1) Alger / 2) Lavar / 3) Löss
+vetf-0099 [Runda svar] Vad är oologi läran om? | 0) Öron / 1) Ägg / 2) Ugglor / 3) Ögon
+vetf-0100 [Mjuka fakta] Vilka djur studerar en malakolog? | 0) Kräldjur / 1) Spindeldjur / 2) Kräftdjur / 3) Blötdjur
+vetf-0101 [Stenkoll] Vad studerar man inom petrologin? | 0) Husdjur / 1) Kryddväxter / 2) Bergarter / 3) Bensin
+vetf-0102 [Gnistrande yrke] Vad är en gemmolog specialist på? | 0) Ädelstenar / 1) Spel / 2) Gamla mynt / 3) Tvillingar
+vetf-0103 [Fråga experten] Vad tar en etymolog reda på? | 0) Hur insekter lever / 1) Var ord kommer ifrån / 2) Hur drömmar uppstår / 3) Vad namn kostar
+vetf-0104 [Vad heter du?] Vad forskar man om inom onomastiken? | 0) Drömmar / 1) Namn / 2) Magar / 3) Ljud
+vetf-0105 [Säg det högt] Vad handlar fonetiken om? | 0) Meningars byggnad / 1) Ordens ursprung / 2) Ordens stavning / 3) Talets ljud
+vetf-0106 [Här går gränsen] Vad kallas en gräns på kartan mellan områden där man talar olika? | 0) Isobar / 1) Isohyps / 2) Isoterm / 3) Isogloss
+vetf-0107 [På skölden] Vad är en heraldiker kunnig om? | 0) Växtgifter / 1) Vapensköldar / 2) Antika vaser / 3) Helgonens liv
+vetf-0108 [Avtryck i vax] Vad studerar man inom sfragistiken? | 0) Fossil / 1) Sigill / 2) Fingeravtryck / 3) Dödsmasker
+vetf-0109 [Hugget i sten] Vad är en epigrafiker expert på att tolka? | 0) Sjökort / 1) Stjärntecken / 2) Drömmar / 3) Inskrifter
+vetf-0110 [Svårläst] Vad har man hjälp av en paleograf till? | 0) Att åldersbestämma fossil / 1) Att gräva fram gravar / 2) Att lägga pussel av vaser / 3) Att läsa gamla handskrifter
+vetf-0111 [Vem är vem i släkten?] Vad kallas släktforskning med ett finare ord? | 0) Gerontologi / 1) Generalisering / 2) Geologi / 3) Genealogi
+vetf-0112 [Fråga experten] Vilket lands språk och kultur studerar en sinolog? | 0) Indiens / 1) Rumäniens / 2) Kinas / 3) Japans
+vetf-0113 [Skrift i lera] Vilken skrift användes i de kulturer som en assyriolog studerar? | 0) Kilskrift / 1) Blindskrift / 2) Runor / 3) Hieroglyfer
+vetf-0114 [Titta upp!] Vad ägnar sig en ufolog åt? | 0) Ovanliga molnformer / 1) Militära flygplan / 2) Utdöda fågelarter / 3) Oidentifierade flygande föremål
+vetf-0115 [Vad ska det bli av oss?] Vad försöker en futurolog utforska? | 0) Rymden / 1) Framtiden / 2) Folktron / 3) Forntiden
+vetf-0116 [Topphemligt] Vad arbetar en kryptolog med? | 0) Gamla mynt / 1) Hemliga meddelanden / 2) Underjordiska gravar / 3) Okända djurarter
+vetf-0117 [I skuggan av brottet] Vilka står i centrum inom viktimologin? | 0) Poliserna / 1) Brottsoffren / 2) Vittnena / 3) Domarna
+vetf-0118 [Hur mycket tål du?] Vad är toxikologi läran om? | 0) Gifter / 1) Tropikerna / 2) Textilier / 3) Tumörer
+vetf-0119 [Ben för ben] Vad undersöker en osteolog? | 0) Snäckor / 1) Öron / 2) Ostar / 3) Skelett
+vetf-0120 [Alla tillsammans] Vad undersöker en sociolog? | 0) Samhället / 1) Solsystemet / 2) Sockret / 3) Sömnen
+vetf-0121 [Vad vet vi egentligen?] Vad handlar epistemologin, en gren av filosofin, om? | 0) Kunskap / 1) Skönhet / 2) Moral / 3) Lycka
+vetf-0122 [Rätt eller fel] Vad är etiken läran om? | 0) Logik / 1) Moral / 2) Språk / 3) Skönhet
+vetf-0123 [Ge mig ett tecken] Vad studerar man inom semiotiken? | 0) Seminarier / 1) Halvtoner / 2) Tecken / 3) Frön
+vetf-0124 [Ordet är ditt] Vad är retorik läran om? | 0) Bildkonsten / 1) Skrivkonsten / 2) Talekonsten / 3) Kokkonsten
+vetf-0125 [På grekiska] Vad betyder filologi ordagrant? | 0) Kärlek till visdom / 1) Läran om blad / 2) Vänner av folket / 3) Kärlek till ord
+vetf-0126 [Skål!] Vad är en oenolog expert på? | 0) Ost / 1) Öar / 2) Öron / 3) Vin
+vetf-0127 [Människans bästa vän] Vilket djur handlar kynologi om? | 0) Katten / 1) Hästen / 2) Hunden / 3) Kaninen
+vetf-0128 [Med måtten rätt] Vad är metrologi läran om? | 0) Mätning / 1) Väder / 2) Tunnelbanor / 3) Metaller
+vetf-0129 [Klart som korvspad] Vad handlar optiken om? | 0) Ljud / 1) Värme / 2) Ljus / 3) Magnetism
+vetf-0130 [Genom luften] Vad studerar man inom ballistiken? | 0) Hur projektiler rör sig / 1) Hur bollar tillverkas / 2) Hur dansare hoppar / 3) Hur ballonger stiger
+vetf-0131 [Vinden i håret] Vad har ingenjörer nytta av när de vill minska en bils luftmotstånd? | 0) Aerodynamik / 1) Hydrologi / 2) Astronomi / 3) Metallurgi
+vetf-0132 [Rista och läsa] Vad heter läran om runor och runinskrifter? | 0) Runografi / 1) Runologi / 2) Ruralism / 3) Rhinologi
+vetf-0133 [Från världens ände] Vad handlar eskatologi om? | 0) Världens skapelse / 1) Helgonens liv / 2) De yttersta tingen / 3) Änglarnas rang
+vetf-0134 [Rund om jorden] Vad bestämmer man inom geodesin? | 0) Jordskalvens styrka / 1) Vulkaners ålder / 2) Jordens form och storlek / 3) Havsvattnets salthalt
+vetf-0135 [Ding dong] Vad är kampanologi läran om? | 0) Champagne / 1) Valkampanjer / 2) Tältläger / 3) Klockringning
+vetf-0136 [Nyttig grönska] Vad studerar man inom etnobotaniken? | 0) Hur människor använder växter / 1) Hur träd kommunicerar / 2) Hur växter sprids med vinden / 3) Hur blommor får sin färg
+vetf-0137 [Det var en gång] Vad samlar och studerar en folklorist? | 0) Flaggor och fanor / 1) Folkvagnar / 2) Fjärilar / 3) Sagor och sägner
+vetf-0138 [Magont] Vad är en helmintolog specialist på? | 0) Parasitiska maskar / 1) Giftiga ormar / 2) Vilda hästar / 3) Hjälmar och rustningar
+vetf-0139 [På stranden] Vad studerar en konkyliolog? | 0) Tång och alger / 1) Sandkorn / 2) Snäck- och musselskal / 3) Tidvatten
+vetf-0140 [Utan ett ord] Vad kallas det kinesiken studerar i vardagligt tal? | 0) Kroppsspråk / 1) Kinesiska / 2) Biospråk / 3) Teckenspråk
+vetf-0141 [Inte ambassadörer] Vad undersöker man inom vetenskapen diplomatik? | 0) Ambassaders arbete / 1) Fredsavtals effekt / 2) Kungliga bröllop / 3) Gamla dokument
+vetf-0142 [Mätt på mått] Vad mäter man inom antropometrin? | 0) Djurens fart / 1) Antikviteter / 2) Jordens yta / 3) Människokroppen
+vetf-0143 [På universitetet] Vilket av dessa ämnen räknas till humaniora? | 0) Geologi / 1) Fysik / 2) Kemi / 3) Litteraturvetenskap
+vetf-0144 [Innan fossilen] Vad är tafonomi vetenskapen om? | 0) Hur döda djur och växter bevaras / 1) Hur hav får sin färg / 2) Hur berg vittrar / 3) Hur ringar bildas i träd
+vetf-0145 [Ny form] Vad betyder det att en bergart är metamorf? | 0) Att den flyter på vatten / 1) Att den innehåller guld / 2) Att den kom från rymden / 3) Att den har omvandlats
+vetf-0146 [Kornigt] Vilken av dessa jordarter har de minsta kornen? | 0) Grus / 1) Silt / 2) Sand / 3) Lera
+vetf-0147 [Mjukisstenen] Vad är det som gör täljsten så lätt att tälja i? | 0) Den innehåller mycket talk / 1) Den är genomdränkt av olja / 2) Den består av torkad lera / 3) Den är full av luftbubblor
+vetf-0148 [Stenarnas kalender] Vad har geologer ledfossil till? | 0) Att hitta dricksvatten / 1) Att åldersbestämma berglager / 2) Att mäta bergets hårdhet / 3) Att förutse jordskalv
+vetf-0149 [Ner i gruvan] Vad utvinner man ur malm? | 0) Ädelstenar / 1) Salter / 2) Bränslen / 3) Metaller
+vetf-0150 [Lager på lager] Vad studerar man inom stratigrafin? | 0) Strategier i krig / 1) Lagerföljder i berg och jord / 2) Strömmar i havet / 3) Strålning från rymden
+vetf-0151 [Gammalt som gatan] Vilket av dessa fynd kan åldersbestämmas med kol-14-metoden? | 0) En stenyxa / 1) Ett ben / 2) Ett guldmynt / 3) En glaspärla
+vetf-0152 [Halvvägs] Hur lång är halveringstiden för kol-14, som används för att datera fynd? | 0) 1,2 miljoner år / 1) 573 år / 2) 57 300 år / 3) 5 730 år
+vetf-0153 [Nere i jorden] Vad kallar arkeologer ett jordlager med spår av människor? | 0) Kulturlager / 1) Fornjord / 2) Matjord / 3) Jordmån
+vetf-0154 [Höjdpunkt] Vad är en tell för en arkeolog? | 0) En grav huggen i berg / 1) En brunn i öknen / 2) En skrift på lertavla / 3) En kulle av gamla bosättningar
+vetf-0155 [Stenålderns köksavfall] Vad är en kökkenmödding? | 0) En sorts lerkruka / 1) En avfallshög från stenåldern / 2) En kokgrop för fisk / 3) En grav under en härd
+vetf-0156 [Fynd i lådan] Vad är en artefakt? | 0) En avtryckt fossil / 1) En sten formad av isen / 2) Ett skelett av ett djur / 3) Ett föremål gjort av människor
+vetf-0157 [Utgrävning med simfötter] Var hittar en marinarkeolog sina fynd? | 0) Under vatten / 1) I öknar / 2) På höga berg / 3) I pyramider
+vetf-0158 [Skyddat av lagen] Före vilket år måste en lämning ha tillkommit för att räknas som fornlämning i Sverige? | 0) 1850 / 1) 1523 / 2) 1914 / 3) 1700
+vetf-0159 [Minsta skillnaden] Vad kallas språkljud som skiljer ord åt, som k och l i kuta och luta? | 0) Fonem / 1) Diftonger / 2) Stavelser / 3) Morfem
+vetf-0160 [Ljud på papper] Vad skriver man med det internationella fonetiska alfabetet, IPA? | 0) Hur ord böjs / 1) Musiknoter / 2) Hur ord uttalas / 3) Hemliga koder
+vetf-0161 [Tankarnas struktur] Inom vilket ämne blev schweizaren Ferdinand de Saussure berömd? | 0) Botanik / 1) Statistik / 2) Språkvetenskap / 3) Geologi
+vetf-0162 [Gäst i luften] Vad betyder det grekiska ord som gett ädelgasen xenon dess namn? | 0) Lysande / 1) Sovande / 2) Evig / 3) Främmande
+vetf-0163 [Inne i reaktorn] Vilken metall är vanlig som kapsel runt uranbränslet i kärnreaktorer? | 0) Bly / 1) Silver / 2) Aluminium / 3) Zirkonium
+vetf-0164 [Blommigt] Vilken blomma har gett metallen rodium dess namn? | 0) Violen / 1) Vallmon / 2) Rosen / 3) Liljan
+vetf-0165 [Himmelska namn] Vad är Pallas, som metallen palladium uppkallades efter? | 0) En stad / 1) En flod / 2) En vulkan / 3) En asteroid
+vetf-0166 [Färgstarka ämnen] Vilken färg har gett grundämnet indium dess namn? | 0) Karmin / 1) Indigo / 2) Turkos / 3) Ockra
+vetf-0167 [Färgstarka ämnen] Vilken färg syftar namnet på grundämnet cesium på? | 0) Blodrött / 1) Himmelsblått / 2) Gräsgrönt / 3) Guldgult
+vetf-0168 [Jordnära] Vilket grundämne har fått sitt namn efter det latinska ordet för jord? | 0) Selen / 1) Tellur / 2) Uran / 3) Terbium
+vetf-0169 [På röntgen] Vilket grundämne ingår i det sulfat som ges som kontrastmedel vid röntgen? | 0) Litium / 1) Barium / 2) Strontium / 3) Silver
+vetf-0170 [Doftspår] Vilken metall har fått sitt namn efter det grekiska ordet för lukt? | 0) Vanadin / 1) Rodium / 2) Iridium / 3) Osmium
+vetf-0171 [Alla färger] Vad anspelar namnet på metallen iridium på? | 0) Elden / 1) Regnbågen / 2) Havet / 3) Månen
+vetf-0172 [Guldigt värre] Hur stort blad kan ett enda gram guld hamras ut till? | 0) Ett A4-ark / 1) En tennisplan / 2) En kvadratmeter / 3) Ett frimärke
+vetf-0173 [Hemlandet hedras] Vilket grundämne upptäckte Marguerite Perey 1939 och döpte efter sitt hemland? | 0) Polonium / 1) Francium / 2) Germanium / 3) Americium
+vetf-0174 [På kartan] Vilken amerikansk delstat har ett grundämne uppkallat efter sig? | 0) Nevada / 1) Texas / 2) Kalifornien / 3) Florida
+vetf-0175 [På kartan] Vilken tysk stad har gett namn åt grundämne nummer 110? | 0) Düsseldorf / 1) Dortmund / 2) Dresden / 3) Darmstadt
+vetf-0176 [Vått ursprung] Vad betyder hydrogen, det internationella namnet på väte, ungefär? | 0) Eldtändare / 1) Saltbildare / 2) Luftbärare / 3) Vattenbildare
+vetf-0177 [Rakt på sak] Varför fick gasen kväve sitt svenska namn? | 0) Den gör vatten segt / 1) Den hittades i kvarts / 2) Den luktar kvavt / 3) Den kväver eld
+vetf-0178 [Naturens egen blandning] Vilka två metaller ingår i den naturliga legeringen elektrum? | 0) Koppar och tenn / 1) Järn och nickel / 2) Bly och zink / 3) Guld och silver
+vetf-0179 [Kliande örhängen] Vilken metall är känd för att kunna ge allergi, till exempel av smycken? | 0) Nickel / 1) Titan / 2) Platina / 3) Guld
+vetf-0180 [I tanken] Vilken metall tillsattes förr i bensin för att motorer inte skulle knacka? | 0) Zink / 1) Bly / 2) Tenn / 3) Koppar
+vetf-0181 [Ur havet] I askan av vad upptäcktes grundämnet jod 1811? | 0) Torv / 1) Snäckskal / 2) Björkved / 3) Tång
+vetf-0182 [Med måtten rätt] Hur många kilo går det på ett ton? | 0) 10 000 / 1) 100 / 2) 10 / 3) 1 000
+vetf-0183 [Tidens gång] Hur många sekunder går det på en timme? | 0) 1 440 / 1) 3 600 / 2) 360 / 3) 6 000
+vetf-0184 [På månen] Vad händer med en kropps massa om man tar den med till månen? | 0) Den fördubblas / 1) Den är oförändrad / 2) Den blir noll / 3) Den blir en sjättedel
+vetf-0185 [Runt i ring] Hur lång är en cirkels radie jämfört med diametern? | 0) Dubbelt så lång / 1) En tredjedel så lång / 2) Hälften så lång / 3) Lika lång
+vetf-0186 [Siffror och språk] Från vilket språk kommer ordet siffra? | 0) Arabiska / 1) Grekiska / 2) Persiska / 3) Latin
+vetf-0187 [Räkna till tio] Hur många olika siffror använder vi i vårt vanliga talsystem? | 0) Tio / 1) Åtta / 2) Nio / 3) Tolv
+vetf-0188 [Fråga folket] Vilken amerikan började göra moderna opinionsundersökningar på 1930-talet? | 0) Henry Ford / 1) George Gallup / 2) Alfred Kinsey / 3) Walter Lippmann
+vetf-0189 [Grekiskt lån] Vilket ord började på den bokstav som gav talet pi dess tecken? | 0) Periferi / 1) Pythagoras / 2) Polygon / 3) Proportion
+vetf-0190 [Grunderna] Hur många räknesätt brukar man kalla de grundläggande? | 0) Två / 1) Tre / 2) Sex / 3) Fyra
+vetf-0191 [Odelbart] Vilket av dessa tal är ett primtal? | 0) 93 / 1) 87 / 2) 91 / 3) 97
+vetf-0192 [Bråkiga förkortningar] Vad står förkortningen MGN för i matematiken? | 0) Minsta gemensamma nämnare / 1) Matematikens grundläggande naturlagar / 2) Multiplikation genom nio / 3) Mätning med gradnät
+vetf-0193 [Till salu] Vad mäter man i kvadratmeter? | 0) Area / 1) Volym / 2) Vikt / 3) Avstånd
+vetf-0194 [Fyll på!] Vilken storhet mäts i liter och kubikmeter? | 0) Volym / 1) Tryck / 2) Area / 3) Massa
+vetf-0195 [Lika på båda sidor] Vilket tecken finns alltid i en ekvation? | 0) Plustecken / 1) Rottecken / 2) Likhetstecken / 3) Procenttecken
+vetf-0196 [I diagrammet] Vilken sorts diagram används ofta för att visa hur något förändras med tiden? | 0) Lådagram / 1) Venndiagram / 2) Cirkeldiagram / 3) Linjediagram
+vetf-0197 [En bit av kakan] Vad kallas en del av en cirkel som är formad som en tårtbit? | 0) Cirkelsektor / 1) Cirkelbåge / 2) Cirkelring / 3) Cirkelsegment
+vetf-0198 [Särling i systemet] Vad är unikt för kilogrammet bland SI-systemets grundenheter? | 0) Det saknar förkortning / 1) Namnet har ett prefix / 2) Det är uppkallat efter en person / 3) Det används bara i Europa
+vetf-0199 [Utan hjälpmedel] Vad får man använda när man räknar i huvudet, så kallad huvudräkning? | 0) Bara hjärnan / 1) Papper och penna / 2) Kulram / 3) Fingrarna
+vetf-0200 [Gånger tecknet] Hur ser det multiplikationstecken ut som Språkrådet rekommenderar? | 0) Ett liggande kryss / 1) En asterisk / 2) En halvhög punkt / 3) Ett snedstreck
+vetf-0201 [Högt i skyn] Vilken leksak har gett namn åt en fyrhörning med två par lika långa sidor intill varandra? | 0) Snurra / 1) Studsboll / 2) Drake / 3) Gunga
+vetf-0202 [Räknekonst] Vad kallas den gren av matematiken som handlar om själva räknandet? | 0) Topologi / 1) Statistik / 2) Aritmetik / 3) Geometri
+vetf-0203 [Formsäkert] Vilken form har cellerna i en bikupas vaxkakor ungefär? | 0) Kvadrater / 1) Femhörningar / 2) Sexhörningar / 3) Trianglar
+vetf-0204 [Snabbt räknat] Vad får man fram om man delar en sträcka med tiden den tog? | 0) Accelerationen / 1) Farten / 2) Massan / 3) Kraften
+vetf-0205 [Hårfin skillnad] Vad skiljer hastighet från fart i fysikens språk? | 0) Fart gäller bara fordon / 1) Hastighet mäts bara i knop / 2) Fart kan aldrig vara noll / 3) Hastighet har också en riktning
+vetf-0206 [Hela vägen runt] Vad kallas längden runt en geometrisk figur? | 0) Radie / 1) Omkrets / 2) Diagonal / 3) Area
+vetf-0207 [Högre makter] Vad är teologi läran om? | 0) Tekniken / 1) Jorden / 2) Gud / 3) Teatern
+vetf-0208 [Smak och tycke] Vad intresserar sig estetiken för, som gren av filosofin? | 0) Det rättvisa / 1) Det oändliga / 2) Det sanna / 3) Det sköna
+vetf-0209 [Lyckosjuan] Vad tror en numerolog har en dold innebörd? | 0) Drömmar / 1) Moln / 2) Handens linjer / 3) Tal
+vetf-0210 [Skurkarnas vetenskap] Vad forskar en kriminolog om? | 0) Kryptering / 1) Brott / 2) Kroppsspråk / 3) Kristaller
+vetf-0211 [Fråga experten] Vad studerar en lingvist? | 0) Papper / 1) Fåglar / 2) Språk / 3) Linser
+vetf-0212 [I skolans värld] Vad handlar pedagogiken om? | 0) Handel och pengar / 1) Undervisning och uppfostran / 2) Lagar och straff / 3) Mat och näring
+vetf-0213 [Räkna hörnen] Vad kallas en månghörning med fem hörn? | 0) Hexagon / 1) Heptagon / 2) Oktagon / 3) Pentagon
+vetf-0214 [Skevt och snett] Vad är motsatsen till symmetri? | 0) Asymmetri / 1) Excentricitet / 2) Disharmoni / 3) Ekvivalens
+vetf-0215 [Under nollan] Vad kallas tal som är mindre än noll? | 0) Negativa tal / 1) Imaginära tal / 2) Udda tal / 3) Irrationella tal
+vetf-0216 [Fult knep] Vad angriper man med ett ad hominem-argument? | 0) Personen / 1) Språket / 2) Sakfrågan / 3) Publiken
+vetf-0217 [Fult knep] Vad gör den som använder en halmdocka i en debatt? | 0) Skämtar bort hela frågan / 1) Förvränger motståndarens åsikt / 2) Citerar en känd person / 3) Vägrar att svara
+vetf-0218 [I längden] Vilket talesätt ligger nära de stora talens lag? | 0) Det jämnar ut sig i det långa loppet / 1) Olyckor kommer sällan ensamma / 2) Den som väntar på något gott / 3) Tredje gången gillt
+vetf-0219 [Sticker ut] Vad är en outlier i en mängd mätvärden? | 0) Det vanligaste värdet / 1) Ett värde som saknas / 2) Medelvärdet av alla värden / 3) Ett värde långt från de andra
+vetf-0220 [Inget svar] Vad kallas den andel som inte svarar på en enkät? | 0) Avhopp / 1) Bortfall / 2) Stickprov / 3) Underlag
+vetf-0221 [Ordets ursprung] Vad analyserade man från början i det som på 1700-talet döptes till statistik? | 0) Tärningsspel / 1) Sjukdomars spridning / 2) Stjärnornas rörelser / 3) Data om staten
+vetf-0222 [Antik hemlighet] Vad var en skytale i antikens Grekland? | 0) En karta över stjärnorna / 1) Ett räknebräde av sten / 2) En käpp för hemlig skrift / 3) Ett mått för spannmål
+vetf-0223 [Gömt i det öppna] Vad är tanken med steganografi? | 0) Blinda ska kunna läsa texten / 1) Texten ska gå snabbt att skriva / 2) Ingen ska märka att budskapet finns / 3) Skriften ska hålla för evigt
+vetf-0224 [Knäck koden] Vad räknar en kodknäckare vid en frekvensanalys? | 0) Hur långt papperet är / 1) Hur ofta olika bokstäver används / 2) Hur många språk som blandas / 3) Hur snabbt texten skrevs
+vetf-0225 [Trångt om utrymme] Var skrev Fermat 1637 enligt historien ner sin berömda stora sats? | 0) I marginalen på en bok / 1) I sitt testamente / 2) På en kyrkdörr / 3) På ett spelkort
+vetf-0226 [Snabb förökning] Vilka djur förökade sig i räkneexemplet bakom Fibonaccis berömda talföljd? | 0) Möss / 1) Grisar / 2) Kaniner / 3) Duvor
+vetf-0227 [Lille Gauss] Vad ska den unge Gauss ha svarat när läraren bad klassen summera talen 1 till 100? | 0) 10 100 / 1) 5 000 / 2) 1 000 / 3) 5 050
+vetf-0228 [Falskt namn] Vem var egentligen matematikern Nicolas Bourbaki? | 0) En fransk general / 1) En grupp matematiker / 2) En spion i Berlin / 3) En kvinna med manligt alias
+vetf-0229 [Lång rulle] Vad handlar den över fem meter långa egyptiska Rhindpapyrusen om? | 0) Begravningar / 1) Matlagning / 2) Matematik / 3) Krigföring
+vetf-0230 [Tung sten, vild namne] Vilket djur gömmer sig i namnet på metallen volfram? | 0) Falken / 1) Räven / 2) Vargen / 3) Björnen
+vetf-0231 [Regnbågens metall] Varför uppkallades metallen krom efter grekiskans ord för färg? | 0) Den ändrar färg i solljus / 1) Den hittades i en målning / 2) Dess föreningar är färgstarka / 3) Den gör glas genomskinligt
+vetf-0232 [Farligt letande] Vilken giftig metall använder en del småskaliga guldgrävare för att få fram guldet? | 0) Kadmium / 1) Bly / 2) Kvicksilver / 3) Uran
+vetf-0233 [Livsviktigt] Vilket grundämne bygger allt känt liv på jorden på? | 0) Svavel / 1) Järn / 2) Kisel / 3) Kol
+vetf-0234 [Fast eller flytande] Vad kallas temperaturen där ett ämne går från fast till flytande form? | 0) Flampunkt / 1) Smältpunkt / 2) Kokpunkt / 3) Daggpunkt
+vetf-0235 [Nästan runt] Hur många hörn hade månghörningen som Arkimedes använde för att ringa in talet pi? | 0) 360 / 1) 24 / 2) 12 / 3) 96
+vetf-0236 [Ur statistikboken] Vad kallas det genomsnittliga värdet i en mängd tal? | 0) Gränsvärde / 1) Medelvärde / 2) Typvärde / 3) Median
+vetf-0237 [Invecklade tal] Vad kallas den del av ett komplext tal som inte är realdelen? | 0) Imaginärdelen / 1) Exponenten / 2) Decimaldelen / 3) Komplementet
+vetf-0238 [Bokstavsordning] Vad arbetar en lexikograf med? | 0) Läkemedel / 1) Lagtexter / 2) Ordböcker / 3) Kartor
+vetf-0239 [På ritningen] Vad betyder tecknet ⌀ på en teknisk ritning? | 0) Diameter / 1) Radie / 2) Tjocklek / 3) Vinkel
+vetf-0240 [Ljuset på språng] Ungefär hur långt hinner ljuset på en miljarddels sekund? | 0) 30 centimeter / 1) 3 millimeter / 2) 3 kilometer / 3) 30 meter
+vetf-0241 [Amerikanska avstånd] Ungefär hur lång är en engelsk fot? | 0) 60 centimeter / 1) 30 centimeter / 2) 45 centimeter / 3) 15 centimeter
+vetf-0242 [Vår tid] Vad utmärker kvartär, den geologiska period som vi lever i? | 0) Vidsträckta kolskogar / 1) Återkommande istider / 2) Jättelika dinosaurier / 3) En enda världsdel
+vetf-0243 [Grekisk gröt] Vad betydde det grekiska ordet magma, förutom salva? | 0) Jordens blod / 1) Het sten / 2) Rinnande eld / 3) Knådad massa
+vetf-0244 [Grattis på dagen] Vems födelsedag valde man när grundämne nummer 112 fick sitt namn 2010? | 0) Nicolaus Copernicus / 1) Tycho Brahe / 2) Galileo Galilei / 3) Albert Einstein
+vetf-0245 [Förväxlingsrisk] Vilken annan metall är molybden uppkallad efter, eftersom de liknar varandra? | 0) Silver / 1) Bly / 2) Koppar / 3) Zink
+vetf-0246 [Färgstarka ämnen] Vilken färg syftar det latinska namnet på grundämnet rubidium på? | 0) Djupblå / 1) Mörkröd / 2) Citrongul / 3) Ljusgrön
+vetf-0247 [På kartan] Vilket land är grundämnet germanium uppkallat efter? | 0) Guernsey / 1) Georgien / 2) Grekland / 3) Tyskland
+vetf-0248 [Efter tyskan] Vilken bokstav står för mängden av alla heltal i matematiken? | 0) H / 1) Z / 2) Q / 3) N
+vetf-0249 [Mitt emellan] Vad kallas grundämnen som kisel, på gränsen mellan två stora grupper? | 0) Ädelgaser / 1) Halvmetaller / 2) Halogener / 3) Alkalimetaller
+vetf-0250 [Med måtten rätt] Vilket språk ligger bakom förkortningen SI för det internationella måttsystemet? | 0) Franska / 1) Latin / 2) Tyska / 3) Engelska

@@ -1,0 +1,176 @@
+{
+ "duplicates": [
+  {
+   "keep": "kone-0134",
+   "drop": "konf-0029",
+   "note": "putto/putti = naket litet barn"
+  },
+  {
+   "keep": "kona-0186",
+   "drop": "kone-0231",
+   "note": "fresk målas på fuktig kalkputs, omvänd fråga"
+  },
+  {
+   "keep": "kond-0083",
+   "drop": "konf-0220",
+   "note": "lapptäcken/lappteknik för att ta vara på tygrester"
+  },
+  {
+   "keep": "kond-0196",
+   "drop": "konf-0230",
+   "note": "lampskärm ska hindra bländning"
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "konf-0133",
+   "because_of": "konb-0015",
+   "note": "nämner Oscar Niemeyers katedral i Brasília"
+  },
+  {
+   "reword": "kone-0125",
+   "because_of": "kona-0193",
+   "note": "\"väggen med ikoner ... ortodox kyrka\" ger Ikon"
+  },
+  {
+   "reword": "kul-0026",
+   "because_of": "kone-0223",
+   "note": "kallar Tänkaren skulptur (alternativt stryk kone-0223)"
+  },
+  {
+   "reword": "kona-0225",
+   "because_of": "kone-0223",
+   "note": "kallar Tänkaren skulptur"
+  },
+  {
+   "reword": "kone-0060",
+   "because_of": "kone-0223",
+   "note": "kallar Tänkaren skulptur"
+  },
+  {
+   "reword": "kone-0066",
+   "because_of": "kone-0230",
+   "note": "nämner Carl Milles Folkungabrunnen"
+  },
+  {
+   "reword": "kone-0031",
+   "because_of": "kona-0143",
+   "note": "nämner fresken Yttersta domen i Sixtinska kapellet"
+  },
+  {
+   "reword": "kone-0198",
+   "because_of": "kona-0038",
+   "note": "van Dyck målade Karl I"
+  },
+  {
+   "reword": "kone-0202",
+   "because_of": "kul-0177",
+   "note": "Carl Larssons hus i Sundborn"
+  },
+  {
+   "reword": "konf-0159",
+   "because_of": "konb-0236",
+   "note": "nämner jurta under Nomadliv"
+  },
+  {
+   "reword": "konf-0014",
+   "because_of": "konf-0015",
+   "note": "\"vanligt sadeltak\""
+  },
+  {
+   "reword": "kone-0227",
+   "because_of": "kul-0179",
+   "note": "\"sagokonstnären John Bauer\""
+  },
+  {
+   "reword": "konf-0189",
+   "because_of": "kond-0094",
+   "note": "nämner manchestertyget"
+  },
+  {
+   "reword": "konf-0169",
+   "because_of": "kond-0094",
+   "note": "nämner manchestertyget och dess ränder"
+  },
+  {
+   "reword": "kone-0239",
+   "because_of": "kona-0069",
+   "note": "nämner pointillismen och ordet point"
+  },
+  {
+   "reword": "konf-0245",
+   "because_of": "konb-0150",
+   "note": "nämner haute couture"
+  },
+  {
+   "reword": "kone-0054",
+   "because_of": "kona-0224",
+   "note": "nämner Bryssels Manneken Pis"
+  },
+  {
+   "reword": "konf-0175",
+   "because_of": "konc-0130",
+   "note": "Louvrens gård i Paris"
+  },
+  {
+   "reword": "konf-0047",
+   "because_of": "konb-0026",
+   "note": "nämner Gaudís Casa Milà"
+  },
+  {
+   "reword": "konf-0186",
+   "because_of": "konb-0238",
+   "note": "stilett gav namn åt smala klacken"
+  },
+  {
+   "reword": "kone-0232",
+   "because_of": "konc-0086",
+   "note": "\"sprayas på murar\" ger sprejburkar"
+  },
+  {
+   "reword": "konf-0228",
+   "because_of": "konb-0229",
+   "note": "nämner Polaroidkamera"
+  },
+  {
+   "reword": "konb-0139",
+   "because_of": "konf-0163",
+   "note": "\"nitförstärkta byxor\" förklarar nitarna"
+  },
+  {
+   "reword": "konf-0227",
+   "because_of": "kond-0088",
+   "note": "nämner fiskbensmönster"
+  },
+  {
+   "reword": "kone-0197",
+   "because_of": "kul-0184",
+   "note": "konstnärerna i Skagen"
+  },
+  {
+   "reword": "kone-0199",
+   "because_of": "kona-0052",
+   "note": "Axplockerskorna av Millet 1857 ger motivet"
+  },
+  {
+   "reword": "kone-0193",
+   "because_of": "kona-0076",
+   "note": "van Goghs hus i Arles"
+  },
+  {
+   "reword": "kone-0010",
+   "because_of": "kona-0076",
+   "note": "van Goghs gula hus i Arles"
+  },
+  {
+   "reword": "kone-0044",
+   "because_of": "kona-0151",
+   "note": "Platon i Skolan i Aten ger grekiska filosofer"
+  },
+  {
+   "reword": "kone-0043",
+   "because_of": "kona-0151",
+   "note": "Herakleitos i Skolan i Aten ger grekiska filosofer"
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "duplicates": [
+  {
+   "keep": "vet-0118",
+   "drop": "tekf-0080",
+   "note": "Båda: Volta uppfann batteriet (omvänd form)."
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "tekf-0081",
+   "because_of": "vet-0118",
+   "note": "Nämner Alessandro Voltas första batteri."
+  },
+  {
+   "reword": "tekf-0092",
+   "because_of": "teka-0160",
+   "note": "Säger att galvanisering täcker stål med zink."
+  },
+  {
+   "reword": "teke-0008",
+   "because_of": "teke-0007",
+   "note": "Svaret säger att IMEI-numret hör till telefonen."
+  },
+  {
+   "reword": "teke-0099",
+   "because_of": "teka-0121",
+   "note": "Säger att barägaren James Ritty uppfann kassaapparaten."
+  },
+  {
+   "reword": "teke-0022",
+   "because_of": "teke-0103",
+   "note": "Nämner skärmsläckaren och vad den skyddar."
+  },
+  {
+   "reword": "teke-0092",
+   "because_of": "teke-0091",
+   "note": "Svaret säger att laserskrivaren använder pulver."
+  },
+  {
+   "reword": "teke-0067",
+   "because_of": "teka-0097",
+   "note": "Säger att bensinmotorn har tändstift."
+  },
+  {
+   "reword": "teke-0234",
+   "because_of": "sam-0059",
+   "note": "Säger att läkare i Lund 1953 började med ultraljud."
+  },
+  {
+   "reword": "teke-0249",
+   "because_of": "tekc-0051",
+   "note": "Säger att vedspisen kom in i hemmen på 1800-talet."
+  },
+  {
+   "reword": "tekf-0006",
+   "because_of": "tekb-0100",
+   "note": "Kallar bron skotska Forth Bridge."
+  },
+  {
+   "reword": "tekf-0014",
+   "because_of": "tekb-0105",
+   "note": "Nämner Vasco da Gama-bron i Lissabon 1998."
+  },
+  {
+   "reword": "tekf-0147",
+   "because_of": "tekd-0236",
+   "note": "Säger att soldater grävde Göta kanal."
+  },
+  {
+   "reword": "tekf-0169",
+   "because_of": "tekb-0241",
+   "note": "Nämner slussen som lyfter båten."
+  },
+  {
+   "reword": "tekf-0070",
+   "because_of": "tekc-0163",
+   "note": "Säger att bitumen håller ihop stenarna i asfalt."
+  },
+  {
+   "reword": "tekf-0172",
+   "because_of": "tekc-0204",
+   "note": "Säger att djurhud garvas till läder."
+  },
+  {
+   "reword": "tekf-0202",
+   "because_of": "sam-0057",
+   "note": "Nämner László Bírós kulspetspenna."
+  },
+  {
+   "reword": "tekf-0223",
+   "because_of": "tekb-0112",
+   "note": "Nämner Hallandsåstunneln."
+  },
+  {
+   "reword": "tekf-0030",
+   "because_of": "tekb-0111",
+   "note": "Kallar den den norska Lærdalstunneln."
+  },
+  {
+   "reword": "tekf-0010",
+   "because_of": "tekb-0106",
+   "note": "Nämner klaffarna på Tower Bridge."
+  },
+  {
+   "reword": "tekf-0028",
+   "because_of": "tekb-0159",
+   "note": "Säger att Brunels tunnel grävdes under Themsen."
+  },
+  {
+   "reword": "tekf-0029",
+   "because_of": "tekb-0159",
+   "note": "Nämner Themsentunneln från 1843."
+  },
+  {
+   "reword": "tekf-0111",
+   "because_of": "sam-0048",
+   "note": "Nils Ericson anges som bror till Monitors skapare."
+  },
+  {
+   "reword": "tekf-0038",
+   "because_of": "tekb-0169",
+   "note": "Nämner den romerska akvedukten."
+  },
+  {
+   "reword": "tekf-0141",
+   "because_of": "tekb-0115",
+   "note": "Säger att den stora stormflodsbarriären ligger i Nederländerna."
+  }
+ ]
+}

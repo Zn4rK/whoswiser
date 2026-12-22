@@ -1,0 +1,91 @@
+{
+ "duplicates": [
+  {
+   "keep": "vete-0052",
+   "drop": "vete-0230",
+   "note": "Virus kan inte föröka sig utan värd, samma fakta omvänt."
+  },
+  {
+   "keep": "vete-0002",
+   "drop": "vete-0234",
+   "note": "Kontrollgruppens roll, samma fakta omvänt."
+  },
+  {
+   "keep": "veta-0021",
+   "drop": "vetf-0078",
+   "note": "Vattnets vikt: 1 liter = 1 kg är samma som 1 m³ = 1 000 kg."
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "vetf-0043",
+   "because_of": "vete-0028",
+   "note": "Nämner Theseus skepp."
+  },
+  {
+   "reword": "vetf-0075",
+   "because_of": "vetb-0098",
+   "note": "Säger att 6 är det minsta perfekta talet."
+  },
+  {
+   "reword": "vet-0022",
+   "because_of": "vete-0173",
+   "note": "Säger att växter omvandlar ljusenergi."
+  },
+  {
+   "reword": "vetf-0220",
+   "because_of": "vete-0157",
+   "note": "Nämner ordet enkät."
+  },
+  {
+   "reword": "vete-0244",
+   "because_of": "vete-0033",
+   "note": "Säger att cellen delar sig."
+  },
+  {
+   "reword": "vete-0180",
+   "because_of": "vete-0248",
+   "note": "Säger att placebotabletten är verkningslös."
+  },
+  {
+   "reword": "vetd-0073",
+   "because_of": "vetf-0180",
+   "note": "Säger blyad bensin."
+  },
+  {
+   "reword": "vetd-0075",
+   "because_of": "vetf-0180",
+   "note": "Säger tetraetylbly i bensin."
+  },
+  {
+   "reword": "vete-0029",
+   "because_of": "vetc-0100",
+   "note": "Nämner Ig Nobelpriset."
+  },
+  {
+   "reword": "vete-0216",
+   "because_of": "vete-0078",
+   "note": "Säger växtriket och djurriket."
+  },
+  {
+   "reword": "vete-0108",
+   "because_of": "vete-0105",
+   "note": "Nämner disputationen."
+  },
+  {
+   "reword": "vete-0109",
+   "because_of": "vete-0105",
+   "note": "Nämner disputationen."
+  },
+  {
+   "reword": "vete-0105",
+   "because_of": "vete-0247",
+   "note": "Säger att doktoranden försvarar sin avhandling."
+  },
+  {
+   "reword": "vete-0108",
+   "because_of": "vete-0247",
+   "note": "Säger att doktoranden har en avhandling."
+  }
+ ]
+}

@@ -1,0 +1,250 @@
+kune-0001 [Tassar i Vita huset] Vilken ras tillhörde Barack Obamas hund Bo? | 0) Skotsk terrier / 1) Portugisisk vattenhund / 2) Labrador retriever / 3) Storpudel
+kune-0002 [Presidentens hem] Vilken amerikansk president ritade själv sin herrgård Monticello? | 0) James Madison / 1) George Washington / 2) Thomas Jefferson / 3) Andrew Jackson
+kune-0003 [Presidentens hem] Vid vilken flod ligger George Washingtons herrgård Mount Vernon? | 0) Delaware / 1) Hudson / 2) Potomac / 3) Mississippi
+kune-0004 [Möbler med historia] Vad är skrivbordet Resolute desk, som många amerikanska presidenter använt, tillverkat av? | 0) Trä från Lincolns födelsestuga / 1) Timmer från ett brittiskt fartyg / 2) Ek från Sherwoodskogen / 3) Mahogny från Monticello
+kune-0005 [På Pennsylvania Avenue] Vad används Blair House, tvärs över gatan från Vita huset, till? | 0) Vicepresidentens bostad / 1) Presidentens officiella gästhus / 2) Högsta domstolens bibliotek / 3) Presidentens tryckeri
+kune-0006 [Ledig president] Vad är Camp David i Maryland för USA:s president? | 0) En militärskola / 1) Ett valhögkvarter / 2) Ett fritidsställe / 3) En familjegrav
+kune-0007 [Ledig president] Efter vem fick Camp David sitt namn 1953? | 0) Platsens förste ägare / 1) Kung David i Bibeln / 2) President Eisenhowers sonson / 3) Franklin D. Roosevelts hund
+kune-0008 [Musik för makten] Vilket musikstycke används vid ceremonier för att hylla USA:s president? | 0) Hail, Columbia / 1) Yankee Doodle / 2) Stars and Stripes Forever / 3) Hail to the Chief
+kune-0009 [Mannen i svart kostym] Vad var Secret Services uppgift när den inrättades 1865? | 0) Att spionera på Spanien / 1) Att bevaka järnvägar / 2) Att bekämpa falskmynteri / 3) Att vakta Vita huset
+kune-0010 [Upp i luften] Vad är Marine One? | 0) Presidentens lustjakt / 1) Flottans äldsta hangarfartyg / 2) Helikoptern med presidenten ombord / 3) Presidentens ubåt
+kune-0011 [Minnesmärken] Vilken form har Washingtonmonumentet i USA:s huvudstad? | 0) En ryttarstaty / 1) En pyramid / 2) En obelisk / 3) En triumfbåge
+kune-0012 [Partiernas menageri] Vilket djur är symbol för det demokratiska partiet i USA? | 0) Elefant / 1) Åsna / 2) Björn / 3) Örn
+kune-0013 [Partiernas menageri] Vilket amerikanskt parti har smeknamnet Grand Old Party, GOP? | 0) Federalisterna / 1) Republikanerna / 2) Demokraterna / 3) Whigpartiet
+kune-0014 [Vita husets ungkarl] Vad var ovanligt med James Buchanan, USA:s president 1857–1861? | 0) Han var präst / 1) Han var ungkarl hela livet / 2) Han saknade medborgarskap / 3) Han bodde aldrig i Vita huset
+kune-0015 [Smeknamn på höjden] Vilken amerikansk president fick smeknamnet Old Hickory? | 0) Ulysses S. Grant / 1) Andrew Jackson / 2) Zachary Taylor / 3) Theodore Roosevelt
+kune-0016 [Tidningsanka] Vad påstod en skämtsam tidningsartikel 1917 att president Fillmore hade infört i Vita huset? | 0) Gasbelysning / 1) Tennisbana / 2) Julgran / 3) Badkar
+kune-0017 [Ödesdiger måltid] Vad sägs president Zachary Taylor ha förätit sig på strax före sin död 1850? | 0) Äpplen och cider / 1) Ostron och champagne / 2) Fläsk och bönor / 3) Kall mjölk och körsbär
+kune-0018 [Hastigt uppryckt] Vem blev USA:s president när William McKinley mördades 1901? | 0) William Howard Taft / 1) Grover Cleveland / 2) Theodore Roosevelt / 3) Woodrow Wilson
+kune-0019 [I sadeln] Vad kallades frivilligregementet som Theodore Roosevelt ledde på Kuba 1898? | 0) Buffalo Soldiers / 1) Rough Riders / 2) Minutemen / 3) Green Berets
+kune-0020 [Allt i familjen] Hur var Eleanor Roosevelt släkt med president Theodore Roosevelt? | 0) Hon var hans syster / 1) Hon var hans faster / 2) Hon var hans brorsdotter / 3) Hon var hans dotter
+kune-0021 [Stora ögonblick] I vilken stad svor George Washington presidenteden 1789? | 0) Philadelphia / 1) Boston / 2) New York / 3) Washington
+kune-0022 [Sällsamma sammanträffanden] Vilka två amerikanska presidenter dog samma dag, den 4 juli 1826? | 0) John Adams och James Monroe / 1) John Adams och Thomas Jefferson / 2) James Monroe och Andrew Jackson / 3) George Washington och James Madison
+kune-0023 [Valhistoria] Vem blev 2016 första kvinna att nomineras till president av ett av USA:s stora partier? | 0) Hillary Clinton / 1) Nancy Pelosi / 2) Kamala Harris / 3) Condoleezza Rice
+kune-0024 [Mindre smickrande] Vilken amerikansk president hade öknamnet Tricky Dick? | 0) Lyndon B. Johnson / 1) Gerald Ford / 2) Richard Nixon / 3) Bill Clinton
+kune-0025 [Ordets makt] Vilken president kallas ibland The Great Communicator? | 0) Bill Clinton / 1) Barack Obama / 2) John F. Kennedy / 3) Ronald Reagan
+kune-0026 [Oväntat besök] Vilket djur simmade mot president Jimmy Carters lilla roddbåt 1979 och jagades bort med paddeln? | 0) En kanin / 1) En bäver / 2) En alligator / 3) En björn
+kune-0027 [Genvägen till toppen] Vilken president blev aldrig vald av folket till vare sig president eller vicepresident? | 0) Lyndon B. Johnson / 1) Calvin Coolidge / 2) Harry S. Truman / 3) Gerald Ford
+kune-0028 [Ärliga blå ögon] Vilken amerikansk president blev känd som Honest Abe? | 0) Andrew Jackson / 1) Ulysses S. Grant / 2) Abraham Lincoln / 3) George Washington
+kune-0029 [Berömda ord] Hur beskrev Abraham Lincoln folkstyret i Gettysburgtalet? | 0) Frihet, jämlikhet och broderskap / 1) Bröd, fred och jord / 2) Av folket, genom folket, för folket / 3) Liv, frihet och lycka
+kune-0030 [Under enkla förhållanden] I vilken sorts bostad föddes Abraham Lincoln? | 0) En prästgård / 1) Ett fyrtorn / 2) En herrgård / 3) En timmerkoja
+kune-0031 [Det tyngsta beslutet] Vilken amerikansk president beordrade atombomberna över Japan 1945? | 0) Franklin D. Roosevelt / 1) Herbert Hoover / 2) Dwight D. Eisenhower / 3) Harry S. Truman
+kune-0032 [Mått och presidenter] Vad är James Madison känd som bland USA:s presidenter? | 0) Den äldste / 1) Den rikaste / 2) Den tyngste / 3) Den kortaste
+kune-0033 [Pappersarbete] Vem ritade Vita huset? | 0) Christopher Wren / 1) Pierre L'Enfant / 2) James Hoban / 3) Frank Lloyd Wright
+kune-0034 [Ett namn på dörren] Under vilken president blev namnet Vita huset officiellt? | 0) George Washington / 1) Theodore Roosevelt / 2) Abraham Lincoln / 3) Harry S. Truman
+kune-0035 [Ett namn på dörren] Efter vem är Vita husets pressrum uppkallat? | 0) President John F. Kennedy / 1) Pressekreteraren James Brady / 2) Journalisten Bob Woodward / 3) Tidningsägaren Joseph Pulitzer
+kune-0036 [Årets tal] Vad kallas det tal som USA:s president brukar hålla inför kongressen varje år? | 0) Gettysburg Address / 1) Inaugural Address / 2) Farewell Address / 3) State of the Union
+kune-0037 [Reservplanen] Vem tar över om USA:s president dör i ämbetet? | 0) Utrikesministern / 1) Vicepresidenten / 2) Senatens äldste ledamot / 3) Högsta domstolens ordförande
+kune-0038 [Bakom kulisserna] Vem fick stort inflytande över ämbetet när Woodrow Wilson drabbats av en stroke 1919? | 0) General Pershing / 1) Utrikesminister Lansing / 2) Hans bror Joseph / 3) Hans hustru Edith
+kune-0039 [Fest i Vita huset] Vad gjorde president Grover Cleveland i Vita huset den 2 juni 1886? | 0) Han avgick / 1) Han fyllde 50 år / 2) Han gifte sig / 3) Han brände sina papper
+kune-0040 [Målarens modell] Vilken svensk konstnär målade ett porträtt av president William Howard Taft? | 0) Anders Zorn / 1) Bruno Liljefors / 2) Richard Bergh / 3) Carl Larsson
+kune-0041 [Håll er borta] Vad var budskapet i Monroedoktrinen från 1823? | 0) USA ska köpa Alaska / 1) Slaveriet ska avskaffas / 2) Europa ska inte blanda sig i Amerika / 3) Tullarna ska sänkas
+kune-0042 [Tidernas klipp] Vilken fransk ledare erbjöd USA att köpa Louisianaområdet 1803? | 0) Ludvig XVI / 1) Napoleon III / 2) Napoleon Bonaparte / 3) Maximilien de Robespierre
+kune-0043 [Paradisön] I vilken delstat föddes Barack Obama? | 0) Florida / 1) Hawaii / 2) Illinois / 3) Kalifornien
+kune-0044 [Före Vita huset] I vilken sport var George W. Bush delägare i ett lag innan han blev politiker? | 0) Baseboll / 1) Amerikansk fotboll / 2) Ishockey / 3) Basket
+kune-0045 [Yrkesval] Vilket hantverk lärde sig Andrew Johnson som pojke, långt innan han blev president? | 0) Skräddare / 1) Bokbindare / 2) Snickare / 3) Smed
+kune-0046 [Yrkesval] Vilket yrke hade Woodrow Wilson innan han gick in i politiken? | 0) Professor / 1) Skådespelare / 2) Läkare / 3) Officer
+kune-0047 [Yrkesval] Vilket yrke hade Herbert Hoover innan han blev politiker? | 0) Tidningsman / 1) Ingenjör / 2) Domare / 3) Veterinär
+kune-0048 [Klang av strider] Vilken titel avsade sig Dwight D. Eisenhower innan han installerades som president? | 0) Femstjärnig general / 1) Kapten i flottan / 2) Riddare av Bathorden / 3) Rektor för West Point
+kune-0049 [Avskedsord] Vad varnade president Eisenhower för i sitt avskedstal 1961? | 0) Televisionens makt / 1) De fackliga organisationerna / 2) Det militär-industriella komplexet / 3) Den sura nederbörden
+kune-0050 [Fyrbent försvarsadvokat] Vad har gett namn åt Richard Nixons berömda tv-tal Checkers speech från 1952? | 0) Familjens hund / 1) En rutig kavaj / 2) Ett brädspel / 3) En hamburgerkedja
+kune-0051 [Kalendern] I vilken månad hålls presidentvalet i USA? | 0) Januari / 1) November / 2) Oktober / 3) September
+kune-0052 [Platsannons] Vad krävs enligt USA:s konstitution av den som vill bli president? | 0) Medborgarskap från födseln / 1) Militärtjänst / 2) Universitetsexamen / 3) Att vara gift
+kune-0053 [Tassar på Downing Street] Vilken syssla fick katten Larry på 10 Downing Street år 2011? | 0) Polisens maskot / 1) Regeringens musfångare / 2) Underhusets vaktkatt / 3) Drottningens sällskapskatt
+kune-0054 [Stövel med anor] Vad kallas gummistövlar på brittisk engelska, efter en segerrik hertig och premiärminister? | 0) Churchills / 1) Cardigans / 2) Marlboroughs / 3) Wellingtons
+kune-0055 [Hårda titlar] Vilken brittisk premiärminister och fältherre kallades järnhertigen? | 0) Lord Palmerston / 1) Robert Peel / 2) Hertigen av Wellington / 3) Hertigen av Marlborough
+kune-0056 [Mörk dag i lobbyn] Vad är Spencer Perceval ensam om bland Storbritanniens premiärministrar? | 0) Han var adopterad / 1) Han satt bara en dag / 2) Han avsatte en kung / 3) Han blev mördad i ämbetet
+kune-0057 [Kort karriär] Hur länge var Liz Truss premiärminister innan hon meddelade sin avgång 2022? | 0) 45 dagar / 1) 100 dagar / 2) 9 dagar / 3) Ett halvår
+kune-0058 [Audiens] På vilket slott tog Elizabeth II emot Liz Truss för att utse henne till premiärminister 2022? | 0) Sandringham / 1) Balmoral / 2) Holyrood / 3) Windsor
+kune-0059 [I labbrocken] Vad arbetade Margaret Thatcher med innan hon blev politiker? | 0) Kemist / 1) Postkassör / 2) Sjuksköterska / 3) Flygvärdinna
+kune-0060 [Bakom disken] Vad för slags butik ägde Margaret Thatchers far? | 0) Skoaffär / 1) Speceriaffär / 2) Bokhandel / 3) Järnhandel
+kune-0061 [Dubbla barnvagnar] Vad var speciellt med Margaret Thatchers barn Carol och Mark? | 0) De var tvillingar / 1) De föddes på Downing Street / 2) De var adopterade / 3) De blev båda ministrar
+kune-0062 [Rockdrömmar] Vad hette rockbandet där den unge Tony Blair sjöng och spelade gitarr? | 0) Ugly Rumours / 1) Dire Straits / 2) The Backbenchers / 3) New Labour
+kune-0063 [Trädgårdstomtar] Vad sålde John Majors far? | 0) Livförsäkringar / 1) Begagnade bilar / 2) Trädgårdsprydnader / 3) Dammsugare
+kune-0064 [Krigskorrespondenten] Vad gjorde Winston Churchill i januari 1900 efter en knapp månad i boernas fångenskap? | 0) Han köpte sig fri / 1) Han bytte sida / 2) Han utväxlades mot en general / 3) Han rymde
+kune-0065 [Två länder] Från vilket land kom Winston Churchills mor? | 0) USA / 1) Kanada / 2) Irland / 3) Frankrike
+kune-0066 [Ärofull pension] Vilket land gjorde Winston Churchill till hedersmedborgare 1963? | 0) Australien / 1) Kanada / 2) Frankrike / 3) USA
+kune-0067 [Optimism] Vad lovade Neville Chamberlain när han kom hem från München 1938? | 0) Fred i vår tid / 1) Lägre skatter / 2) Bröd åt alla / 3) Seger före jul
+kune-0068 [Vid skrivbordet] Vad var premiärministern Benjamin Disraeli också känd som? | 0) Operasångare / 1) Porträttmålare / 2) Upptäcktsresande / 3) Romanförfattare
+kune-0069 [Drottningens gunst] Vilken brittisk premiärminister hade judisk bakgrund? | 0) Robert Peel / 1) Harold Macmillan / 2) David Lloyd George / 3) Benjamin Disraeli
+kune-0070 [Släkt på hedersplats] Vilken författare var kusin till premiärministern Stanley Baldwin? | 0) Rudyard Kipling / 1) Arthur Conan Doyle / 2) H.G. Wells / 3) Oscar Wilde
+kune-0071 [Strejkvintern] Vad kallas de stora strejkernas tid i Storbritannien 1978–1979? | 0) Svarta våren / 1) De röda veckorna / 2) Missnöjets vinter / 3) Den stora dimman
+kune-0072 [Goda tider] Vilket smeknamn med superhjälteklang fick premiärminister Harold Macmillan? | 0) Captain Britain / 1) Supermac / 2) Iron Mac / 3) Batmac
+kune-0073 [Adelsman i farten] Vad avsade sig Alec Douglas-Home för att kunna vara premiärminister 1963? | 0) Sin adelstitel / 1) Sin tro / 2) Sitt cricketlag / 3) Sitt slott
+kune-0074 [Dörrskylten] Vilken titel står på mässingsskylten vid 10 Downing Street? | 0) Premiärminister / 1) Hennes majestäts rådgivare / 2) Förste skattkammarlord / 3) Kronans sigillbevarare
+kune-0075 [Ett ord med dålig klang] Hur uppfattades ordet premiärminister i Storbritannien på 1720-talet? | 0) Som ett smeknamn på kungen / 1) Som en kyrklig titel / 2) Som ett adelsnamn / 3) Som ett skällsord
+kune-0076 [Kungligt möte] Vad gör en ny brittisk premiärminister enligt traditionen efter att ha fått uppdraget? | 0) Lägger ner ett svärd / 1) Skriver under en trohetsed / 2) Kysser monarkens hand / 3) Lämnar över en nyckel
+kune-0077 [Granne med makten] Vem har sin tjänstebostad på 11 Downing Street i London? | 0) Finansministern / 1) Talmannen / 2) Drottningens läkare / 3) Londons borgmästare
+kune-0078 [Musik i maktens korridorer] Vad var premiärministern Edward Heath så skicklig på att han fick ett stipendium i Oxford? | 0) Rodd / 1) Schack / 2) Orgelspel / 3) Boxning
+kune-0079 [Statsmän med pistol] Hur försökte utrikesminister George Canning och krigsminister Castlereagh lösa sin konflikt 1809? | 0) Med lottdragning / 1) Med ett parti whist / 2) Med ett hästlopp / 3) Med en duell
+kune-0080 [Ja eller nej] Vad fick David Cameron att avgå som premiärminister 2016? | 0) En spionskandal / 1) Ett förlorat parlamentsval / 2) Omröstningen om Skottland / 3) Folkomröstningen om EU
+kune-0081 [Från Manhattan] I vilken stad föddes den brittiske premiärministern Boris Johnson? | 0) Oxford / 1) Dublin / 2) London / 3) New York
+kune-0082 [Stadens första man] Vilken stad var Boris Johnson borgmästare i innan han blev premiärminister? | 0) Liverpool / 1) Birmingham / 2) London / 3) Manchester
+kune-0083 [Kunglig present] Vilken kung fick Madame de Pompadour Élyséepalatset av 1753? | 0) Ludvig XIV / 1) Henrik IV / 2) Ludvig XV / 3) Ludvig XVI
+kune-0084 [Dubbla uppdrag] Vilket land är Frankrikes president automatiskt medfurste i? | 0) Andorra / 1) Luxemburg / 2) San Marino / 3) Monaco
+kune-0085 [Kortare pass] Hur lång blev den franske presidentens mandatperiod efter en ändring 2002? | 0) Fem år / 1) Fyra år / 2) Sex år / 3) Åtta år
+kune-0086 [Med utrop i Montréal] Vilket slagord ropade Charles de Gaulle i Montréal 1967 så att Kanadas regering blev arg? | 0) Bort med drottningen / 1) Kanada åt fransmännen / 2) Leve det fria Québec / 3) Leve kejsaren
+kune-0087 [Sista ordet till folket] Varför avgick Charles de Gaulle som president 1969? | 0) Han blev dömd för mutbrott / 1) Han avsattes av militären / 2) Han förlorade en folkomröstning / 3) Han förlorade ett presidentval
+kune-0088 [Nya lagar] Vad avskaffades i Frankrike 1981, strax efter att François Mitterrand blivit president? | 0) Francen / 1) Värnplikten / 2) Dödsstraffet / 3) Adeln
+kune-0089 [Dubbelliv] Vilka stod sida vid sida vid president François Mitterrands begravning 1996? | 0) Hans båda exhustrur / 1) Hans hustru och hans älskarinna / 2) Margaret Thatcher och Ronald Reagan / 3) Pompidous och de Gaulles änkor
+kune-0090 [Kärlek på Élysée] Vilken sångerska och fotomodell gifte sig president Nicolas Sarkozy med 2008? | 0) Françoise Hardy / 1) Vanessa Paradis / 2) Carla Bruni / 3) Patricia Kaas
+kune-0091 [Rötter i öst] Från vilket land kom Nicolas Sarkozys far till Frankrike? | 0) Spanien / 1) Ungern / 2) Rumänien / 3) Polen
+kune-0092 [Född utomlands] I vilket land föddes Frankrikes president Valéry Giscard d'Estaing 1926? | 0) Schweiz / 1) Tyskland / 2) Algeriet / 3) Belgien
+kune-0093 [Attentat i vagnen] Vad hände president Sadi Carnot när han besökte Lyon 1894? | 0) Han knivhöggs till döds / 1) Han kidnappades / 2) Han föll av ett tåg / 3) Han fick solsting
+kune-0094 [Segerns fader] Vilken fransk regeringschef fick hedersnamnet Segerns fader efter första världskriget? | 0) Georges Clemenceau / 1) Raymond Poincaré / 2) Léon Blum / 3) Aristide Briand
+kune-0095 [Karriär med krona] Vilken titel hade Napoleon III innan han blev kejsare? | 0) Marskalk / 1) Hertig / 2) Kung / 3) President
+kune-0096 [Veckans timmar] Hur lång blev arbetsveckan i Frankrike genom Léon Blums reform på 1930-talet? | 0) 40 timmar / 1) 48 timmar / 2) 54 timmar / 3) 35 timmar
+kune-0097 [Paris palats] I vilket palats i Paris sammanträder den franska senaten? | 0) Luxembourgpalatset / 1) Versailles / 2) Louvren / 3) Élyséepalatset
+kune-0098 [Välfärdens rötter] Vad införde järnkanslern Bismarcks Tyskland på 1880-talet? | 0) Allmän rösträtt för kvinnor / 1) Sjukförsäkring / 2) Sommartid / 3) Fri universitetsutbildning
+kune-0099 [Avskedad av kejsaren] Vem tvingade Otto von Bismarck att avgå 1890? | 0) Kung Ludvig II av Bayern / 1) Kejsar Vilhelm II / 2) Generalen von Moltke / 3) Kejsar Vilhelm I
+kune-0100 [Sen karriär] Hur gammal var Konrad Adenauer när han blev Västtysklands förste förbundskansler? | 0) 73 år / 1) 53 år / 2) 43 år / 3) 63 år
+kune-0101 [Nytt namn i exil] Vad var namnet Willy Brandt från början? | 0) Ett täcknamn / 1) Ett artistnamn / 2) Ett stavfel i passet / 3) Hans mors flicknamn
+kune-0102 [Flykten norrut] Till vilket land flydde Willy Brandt när nazisterna tog makten i Tyskland? | 0) Norge / 1) Danmark / 2) Schweiz / 3) Storbritannien
+kune-0103 [Musikalisk kansler] Vilket instrument spelade Helmut Schmidt på flera skivinspelningar? | 0) Trumpet / 1) Dragspel / 2) Piano / 3) Fiol
+kune-0104 [Forskaren i kanslihuset] Inom vilket ämne tog Angela Merkel sin doktorsgrad? | 0) Nationalekonomi / 1) Medicin / 2) Statsvetenskap / 3) Kvantkemi
+kune-0105 [Mellan öst och väst] Var växte Angela Merkel upp? | 0) I Österrike / 1) I Västberlin / 2) I Schweiz / 3) I Östtyskland
+kune-0106 [Kanslerns språkgåva] Vilket främmande språk är Angela Merkel känd för att tala flytande? | 0) Italienska / 1) Franska / 2) Svenska / 3) Ryska
+kune-0107 [Husets smeknamn] Vad kallar berlinarna skämtsamt förbundskanslerns ämbetshus, på grund av formen? | 0) Tvättmaskinen / 1) Brödrosten / 2) Sockerskålen / 3) Kylskåpet
+kune-0108 [Presidentens slott] I vilken stad ligger slottet Bellevue, den tyske förbundspresidentens residens? | 0) München / 1) Potsdam / 2) Berlin / 3) Bonn
+kune-0109 [Två kallelser] Vilket arbete hade president Joachim Gauck i Östtyskland? | 0) Läkare / 1) Spion / 2) Simtränare / 3) Präst
+kune-0110 [Hantverkare vid makten] Vilket hantverk hade Friedrich Ebert innan han blev Tysklands president 1919? | 0) Urmakare / 1) Bagare / 2) Sadelmakare / 3) Glasblåsare
+kune-0111 [Sista kapitlet] I vilket land tillbringade DDR-ledaren Erich Honecker sin sista tid? | 0) Chile / 1) Kuba / 2) Ryssland / 3) Nordkorea
+kune-0112 [Kort tid vid makten] Vem blev Tysklands rikspresident efter Adolf Hitlers död 1945? | 0) Heinrich Himmler / 1) Hermann Göring / 2) Karl Dönitz / 3) Albert Speer
+kune-0113 [Örfilen] Vad fick förbundskansler Kiesinger av journalisten Beate Klarsfeld på partistämman 1968? | 0) En örfil / 1) En blombukett / 2) En tårta i ansiktet / 3) Ett tomt kuvert
+kune-0114 [Fisk på tallriken] Vilken fisk är det i maträtten Bismarckshering, uppkallad efter järnkanslern? | 0) Torsk / 1) Ål / 2) Lax / 3) Sill
+kune-0115 [Fisk på tallriken] Vilken rustik maträtt från hemtrakten var Helmut Kohl känd för att älska? | 0) Grodlår i vitlök / 1) Stekt blodpudding / 2) Rökt ål / 3) Suggmage
+kune-0116 [Första damer] Vad grundade presidenthustrun Betty Ford, som själv talat öppet om sina problem? | 0) En beroendeklinik / 1) Ett barnsjukhus / 2) En modetidning / 3) En dansskola
+kune-0117 [Första damer] Vilken liten insekt gav presidenthustrun Lady Bird Johnson hennes smeknamn? | 0) Humlan / 1) Nyckelpigan / 2) Eldflugan / 3) Trollsländan
+kune-0118 [Första damer] Vem visade det sig 1988 att Nancy Reagan ofta rådfrågade? | 0) En spion / 1) En präst / 2) En astrolog / 3) En trollkarl
+kune-0119 [Första damer] Vad blev Eleanor Roosevelt efter att hennes make, presidenten, hade dött 1945? | 0) FN-delegat / 1) Guvernör / 2) Biskop / 3) Domare i högsta domstolen
+kune-0120 [Första damer] Vilken presidentfru var den första att flytta in i Vita huset? | 0) Dolley Madison / 1) Abigail Adams / 2) Mary Todd Lincoln / 3) Martha Washington
+kune-0121 [Första damer] Vilket yrke har Laura Bush, hustru till president George W. Bush, utbildat sig till? | 0) Pilot / 1) Veterinär / 2) Bibliotekarie / 3) Arkitekt
+kune-0122 [Sista vilan] På vilken kyrkogård ligger John F. Kennedy begravd? | 0) Highgate / 1) Père-Lachaise / 2) Gettysburg / 3) Arlingtonkyrkogården
+kune-0123 [En lillebrors hämnd] Vad hände Vladimir Lenins äldre bror Aleksandr 1887? | 0) Han avrättades / 1) Han flyttade till Paris / 2) Han drunknade / 3) Han blev guvernör
+kune-0124 [Yrkesval] Vilket yrke utövade Vladimir Lenin under några veckor och avskydde? | 0) Tandläkare / 1) Bagare / 2) Trädgårdsmästare / 3) Advokat
+kune-0125 [Gravfrid] Vad gjorde man 1961 med Stalins kropp, som legat i mausoleet intill Lenin? | 0) Den skickades till Georgien / 1) Den stals av studenter / 2) Den ställdes ut i Leningrad / 3) Den flyttades och begravdes
+kune-0126 [Bråttom, bråttom] Hur lång tid tog det för arkitekten Sjtjusev att rita Lenins mausoleum 1924? | 0) Tre veckor / 1) Tre månader / 2) Tre år / 3) Tre dagar
+kune-0127 [Oväntad skolgång] Vad utbildade sig Josef Stalin till som ung? | 0) Präst / 1) Musiker / 2) Läkare / 3) Lantmätare
+kune-0128 [Granatlek] Varför saknade Boris Jeltsin två fingrar på ena handen? | 0) Han skadades i en fäktduell / 1) Han lekte med stulna granater / 2) Han förfrös dem i Sibirien / 3) Han fastnade i en skördetröska
+kune-0129 [Överraskning på tolvslaget] Vilken dag överlämnade Boris Jeltsin överraskande makten 1999? | 0) Valborg / 1) Nyårsafton / 2) Midsommarafton / 3) Julafton
+kune-0130 [Torrlagt] Mot vad drev Michail Gorbatjov en kampanj i Sovjetunionen, till mångas förtret? | 0) Rockmusik / 1) Långt hår / 2) Alkohol / 3) Schackspel
+kune-0131 [Degraderad] Vad fick Georgij Malenkov, en gång Sovjets regeringschef, vara chef för efter sitt fall? | 0) Ett kraftverk / 1) En cirkus / 2) En fotbollsklubb / 3) Ett zoo
+kune-0132 [Ding dong] Vad kallas den jättelika klockan som står vid ett torn i Kreml i Moskva? | 0) Patriarkklockan / 1) Segerklockan / 2) Big Boris / 3) Tsarklockan
+kune-0133 [Ägg i skåpet] Vilka kända dyrgripar från tsarernas tid visas i Rustkammaren i Kreml? | 0) De brittiska kronjuvelerna / 1) Tutankhamons mask / 2) Fabergéäggen / 3) Bärnstensrummet
+kune-0134 [Konsten att gissa] Vad kallades konsten att av små tecken gissa vad som hände i Sovjets ledning? | 0) Tsarologi / 1) Kremlologi / 2) Leninografi / 3) Sovjetik
+kune-0135 [Ett rum i New York] I vilken stad dog Aleksandr Kerenskij, som styrde Ryssland före bolsjevikernas kupp 1917? | 0) Paris / 1) Helsingfors / 2) Berlin / 3) New York
+kune-0136 [Tsarens fasad] Vilken färg har fasaden på Vinterpalatset i Sankt Petersburg? | 0) Röd / 1) Gul / 2) Rosa / 3) Grön
+kune-0137 [Före frihetskampen] Vad arbetade Mahatma Gandhi som innan han ledde Indiens frihetskamp? | 0) Präst / 1) Officer / 2) Advokat / 3) Läkare
+kune-0138 [Den stora själen] Vad betyder hederstiteln Mahatma i Mahatma Gandhi? | 0) Tålig vandrare / 1) Stor ande / 2) Folkets röst / 3) Fattig broder
+kune-0139 [Hemvävt] Vad ägnade sig Mahatma Gandhi gärna åt för att tillverka sina egna kläder? | 0) Att odla silkesmaskar / 1) Att garva läder / 2) Att sticka med nål / 3) Att spinna garn
+kune-0140 [Samma namn] Varför hette Indiens premiärminister Indira Gandhi just Gandhi? | 0) Hon var gift med Feroze Gandhi / 1) Hon var dotter till Mahatma Gandhi / 2) Hon adopterades av Mahatma Gandhi / 3) Hon tog namnet som hyllning
+kune-0141 [Brev från fängelset] Vad handlade Jawaharlal Nehrus fängelsebrev till dottern Indira om? | 0) Astronomi / 1) Världshistoria / 2) Trädgårdsskötsel / 3) Matlagning
+kune-0142 [Från Europa till Delhi] I vilket land föddes den indiska partiledaren Sonia Gandhi? | 0) Storbritannien / 1) Italien / 2) Schweiz / 3) Portugal
+kune-0143 [Familjeföretag] Hur var Indiens premiärminister Rajiv Gandhi släkt med Indira Gandhi? | 0) Han var hennes make / 1) Han var hennes bror / 2) Han var hennes son / 3) Han var hennes brorson
+kune-0144 [Turban vid makten] Vilken religion tillhörde Manmohan Singh, Indiens premiärminister 2004–2014? | 0) Sikhismen / 1) Jainismen / 2) Hinduismen / 3) Buddhismen
+kune-0145 [Sällan kalas] Vilket ovanligt födelsedatum hade Indiens premiärminister Morarji Desai? | 0) 1 januari / 1) 24 december / 2) 29 februari / 3) 31 december
+kune-0146 [Titeln på hindi] Vad betyder Rashtrapati, det hindiord som är Indiens presidents titel? | 0) Den valde fadern / 1) Folkets tjänare / 2) Rikets herre / 3) Lagens väktare
+kune-0147 [Kolonialt arv] För vem byggdes palatset i New Delhi där Indiens president nu bor? | 0) Maharajan av Jaipur / 1) Den brittiske vicekungen / 2) Den siste mogulkejsaren / 3) Mahatma Gandhi
+kune-0148 [Instängd hemma] Vad är Aung San Suu Kyi känd för att ha suttit i under sammanlagt nästan 15 år? | 0) Landsflykt / 1) Militärfängelse / 2) Husarrest / 3) Kloster
+kune-0149 [Från gudom till människa] Vad avsade sig kejsar Hirohito efter Japans kapitulation 1945? | 0) Titeln kejsare / 1) Rätten att gifta sig / 2) Sitt medborgarskap / 3) Rollen som levande gud
+kune-0150 [Bland bokhyllorna] Var arbetade den unge Mao Zedong när han kom till Peking? | 0) På ett sjukhus / 1) På ett bibliotek / 2) I en tygaffär / 3) På järnvägen
+kune-0151 [Studieresan] I vilket europeiskt land studerade den kinesiske ledaren Deng Xiaoping på 1920-talet? | 0) Schweiz / 1) Tyskland / 2) Frankrike / 3) Storbritannien
+kune-0152 [Kockens lärling] Var arbetade Ho Chi Minh när han bodde i England, innan han blev Vietnams ledare? | 0) På en teater / 1) I ett kök / 2) I en gruva / 3) På ett tryckeri
+kune-0153 [Dotter i pappas spår] Hur var Megawati Sukarnoputri, Indonesiens president 2001–2004, släkt med Sukarno? | 0) Hon var hans svärdotter / 1) Hon var hans syster / 2) Hon var hans dotter / 3) Hon var hans hustru
+kune-0154 [Nya bokstäver] Vilket alfabet infördes i Turkiet 1928 under Mustafa Kemal Atatürk? | 0) Det latinska / 1) Det grekiska / 2) Det arabiska / 3) Det kyrilliska
+kune-0155 [Nytt namn på kartan] Vad ville Reza Shah Pahlavi 1935 att omvärlden skulle sluta kalla Iran? | 0) Medien / 1) Mesopotamien / 2) Persien / 3) Parthien
+kune-0156 [Tak med färg] Vilket namn har presidentpalatset i Sydkorea fått efter sina takpannor? | 0) Blå huset / 1) Gula huset / 2) Röda huset / 3) Gröna huset
+kune-0157 [Hemma i Milwaukee] I vilket land växte Israels premiärminister Golda Meir upp från åtta års ålder? | 0) Ryssland / 1) Palestina / 2) Storbritannien / 3) USA
+kune-0158 [Lång väntan] Hur länge satt Nelson Mandela i fängelse? | 0) 40 år / 1) 7 år / 2) 17 år / 3) 27 år
+kune-0159 [Ett nytt namn i skolan] Vem gav Nelson Mandela förnamnet Nelson? | 0) En lärare / 1) En brittisk officer / 2) Hans farfar / 3) En fångvaktare
+kune-0160 [Yrkesval] Vilket yrke hade Nelson Mandela innan han fängslades? | 0) Läkare / 1) Advokat / 2) Journalist / 3) Präst
+kune-0161 [Delad ära] Med vem delade Nelson Mandela Nobels fredspris 1993? | 0) F.W. de Klerk / 1) Kofi Annan / 2) Desmond Tutu / 3) Thabo Mbeki
+kune-0162 [Två presidenter] Vilken president gifte sig Graça Machel, änka efter Moçambiques president, senare med? | 0) Nelson Mandela / 1) Kenneth Kaunda / 2) Julius Nyerere / 3) Robert Mugabe
+kune-0163 [Från planen till palatset] Vilken tidigare fotbollsstjärna blev Liberias president 2018? | 0) Didier Drogba / 1) Roger Milla / 2) George Weah / 3) Samuel Eto'o
+kune-0164 [Afrikas första] Vilket land valde 2005 Ellen Johnson Sirleaf till president? | 0) Nigeria / 1) Ghana / 2) Sierra Leone / 3) Liberia
+kune-0165 [Poet i fint sällskap] Vilken anrik institution valde in Senegals förre president, poeten Senghor, 1983? | 0) Svenska Akademien / 1) Franska akademien / 2) Royal Society / 3) Vatikanens bibliotek
+kune-0166 [Kärlek mot alla odds] Varför tvingades Botswanas blivande president Seretse Khama i exil 1951? | 0) Han hade vägrat bli kung / 1) Han hade gift sig med en vit kvinna / 2) Han hade spionerat för USA / 3) Han hade sålt landets diamanter
+kune-0167 [Namn med glöd] Vilket vapen ingår i betydelsen av Jomo Kenyattas antagna namn, Kenyas flammande …? | 0) Båge / 1) Spjut / 2) Svärd / 3) Sköld
+kune-0168 [Slagkraftig diktator] I vilken sport var Ugandas diktator Idi Amin mästare? | 0) Boxning / 1) Friidrott / 2) Rugby / 3) Simning
+kune-0169 [Diktator på flykt] I vilket land levde Ugandas diktator Idi Amin efter sin flykt fram till sin död? | 0) Frankrike / 1) Saudiarabien / 2) Kuba / 3) Sydafrika
+kune-0170 [Tältsemester] Hur ville Libyens ledare Gaddafi gärna bo, även på statsbesök? | 0) På båt / 1) I husvagn / 2) I tält / 3) I kloster
+kune-0171 [Gaddafis vakter] Vad var speciellt med Libyens ledare Gaddafis livvakter, de så kallade amazonerna? | 0) De var dövstumma / 1) De var tvillingar / 2) De red på kameler / 3) De var kvinnor
+kune-0172 [I luften] Vad arbetade Hosni Mubarak som innan han blev Egyptens president? | 0) Lärare / 1) Pilot / 2) Ingenjör / 3) Domare
+kune-0173 [Kartbladet] Var hittade president Hastings Banda namnet Malawi till sitt nya land? | 0) I en dröm / 1) På en gammal karta / 2) I en folkvisa / 3) I Bibeln
+kune-0174 [Svensk koppling] Från vilket land kom Nane, FN-chefen Kofi Annans hustru? | 0) Schweiz / 1) Sverige / 2) Nederländerna / 3) Norge
+kune-0175 [Farbror president] Vad betyder Oom Paul, som boerledaren Paul Kruger kallades? | 0) Store Paul / 1) Kung Paul / 2) Gamle Paul / 3) Farbror Paul
+kune-0176 [Befriaren] Vad betyder Simón Bolívars hederstitel El Libertador? | 0) Den rättvise / 1) Befriaren / 2) Bokälskaren / 3) Erövraren
+kune-0177 [Ögonvittne] Vems kröning till kejsare bevittnade den unge Simón Bolívar i Europa? | 0) Alexander I:s / 1) Frans Josefs / 2) Vilhelm I:s / 3) Napoleon Bonapartes
+kune-0178 [Enkel livsstil] Vilken ledare kallades ibland världens fattigaste president? | 0) Hugo Chávez i Venezuela / 1) José Mujica i Uruguay / 2) Juan Perón i Argentina / 3) Evo Morales i Bolivia
+kune-0179 [Årets värvning] Vad skrev Bolivias president Evo Morales på 2014, fast han var 54 år? | 0) Ett äktenskapsförord / 1) Ett skivkontrakt / 2) En filmroll / 3) Ett fotbollskontrakt
+kune-0180 [Tvärs över havet] Från vilket land hade den peruanske presidenten Alberto Fujimoris föräldrar utvandrat? | 0) Filippinerna / 1) Kina / 2) Sydkorea / 3) Japan
+kune-0181 [Utan soldater] Vad avskaffade Costa Rica efter inbördeskriget 1948? | 0) Dödsstraffet / 1) Skatterna / 2) Presidentposten / 3) Armén
+kune-0182 [Fredsmäklaren] Vilket pris fick Costa Ricas president Óscar Arias 1987? | 0) Guldpalmen / 1) Nobels litteraturpris / 2) Pulitzerpriset / 3) Nobels fredspris
+kune-0183 [Från myntverk till makt] Vad tillverkades från början i La Moneda, Chiles presidentpalats? | 0) Vin / 1) Mynt / 2) Skepp / 3) Vapen
+kune-0184 [Gryning i Brasília] Vad betyder namnet på Brasiliens presidentbostad, Palácio da Alvorada? | 0) Örnpalatset / 1) Fredspalatset / 2) Kaffepalatset / 3) Gryningspalatset
+kune-0185 [En stad på fem år] Vad är Juscelino Kubitschek, Brasiliens president 1956–1961, mest känd för att ha låtit bygga? | 0) Huvudstaden Brasília / 1) Kristusstatyn i Rio / 2) Maracanãstadion / 3) Panamakanalen
+kune-0186 [Irländskt påbrå] Från vilket land kom fadern till Chiles frihetshjälte Bernardo O'Higgins? | 0) Irland / 1) USA / 2) Skottland / 3) Wales
+kune-0187 [Upprorets ledare] Vad ledde Toussaint Louverture på 1790-talet? | 0) Ett bondeuppror i Mexiko / 1) Ett myteri i Brasilien / 2) Ett slavuppror på Haiti / 3) Ett studentuppror i Peru
+kune-0188 [Självkrönt] Vilken titel tog sig Haitis ledare Jean-Jacques Dessalines 1804? | 0) Påve / 1) Kung / 2) Sultan / 3) Kejsare
+kune-0189 [Hund i förföljelse] Vilka djur ska Haitis diktator Papa Doc ha låtit döda, eftersom han trodde på trolldom? | 0) Vita duvor / 1) Röda tuppar / 2) Grå åsnor / 3) Svarta hundar
+kune-0190 [Yrkesval] Vad var Haitis diktator François Duvalier, kallad Papa Doc, till yrket? | 0) Präst / 1) Advokat / 2) Läkare / 3) Skådespelare
+kune-0191 [Revolutionens doktor] Vilket yrke hade Che Guevara utbildat sig till? | 0) Agronom / 1) Flygare / 2) Arkitekt / 3) Läkare
+kune-0192 [Hallå där] Vad betyder Che, det argentinska slangord som Ernesto Guevara fick sitt smeknamn av? | 0) Ungefär kamrat / 1) Ungefär doktor / 2) Ungefär hörru / 3) Ungefär skäggig
+kune-0193 [Från scen till balkong] Vad arbetade Eva Perón, Evita, med innan hon gifte sig med Juan Perón? | 0) Flygvärdinna / 1) Sjuksköterska / 2) Lärare / 3) Skådespelare
+kune-0194 [Kvinna vid makten] Vilket land blev Violeta Chamorro president i 1990? | 0) Guatemala / 1) Honduras / 2) Panama / 3) Nicaragua
+kune-0195 [Rötter på Balkan] Från vilket europeiskt land kom pappan till Brasiliens president Dilma Rousseff? | 0) Portugal / 1) Bulgarien / 2) Grekland / 3) Rumänien
+kune-0196 [Pappas gamla jobb] Vilken släkting till Justin Trudeau hade också varit Kanadas premiärminister? | 0) Hans farfar / 1) Hans mor / 2) Hans far / 3) Hans morbror
+kune-0197 [Ung vid rodret] Vilket land hade Jacinda Ardern som premiärminister 2017–2023? | 0) Australien / 1) Nya Zeeland / 2) Irland / 3) Kanada
+kune-0198 [Elektrikern] Vilket yrke hade Lech Wałęsa innan han blev Polens president? | 0) Lokförare / 1) Elektriker / 2) Lärare / 3) Skomakare
+kune-0199 [Dissidentens pris] Vad satt den blivande presidenten Václav Havel i 1978–1981? | 0) Fängelse / 1) Regeringen / 2) Husvagn / 3) Domstol
+kune-0200 [Räddad av en svensk] Vilken blivande statschef räddades av en svensk missionär i rysk fångenskap? | 0) Josip Broz Tito / 1) Józef Piłsudski / 2) Nicolae Ceaușescu / 3) Ho Chi Minh
+kune-0201 [Ljust i mörkret] Vad arbetade frihetshjälten Garibaldi en tid med i exil i New York? | 0) Ljusstöpning / 1) Operasång / 2) Tidningsförsäljning / 3) Hattmakeri
+kune-0202 [En av sju] Vad har Italiens presidentpalats i Rom, Quirinalpalatset, fått sitt namn efter? | 0) En kulle / 1) En kejsare / 2) En påve / 3) En flod
+kune-0203 [Högt på berget] I vilken stad ligger presidentens borg Hradčany vid floden Moldau? | 0) Kraków / 1) Prag / 2) Bratislava / 3) Budapest
+kune-0204 [Ordets rot] Vad betyder det latinska ursprunget till ordet president ungefär? | 0) Den som bär kronan / 1) Den som sitter främst / 2) Den som talar högst / 3) Den som vandrar ensam
+kune-0205 [Ordets rot] Vad betyder det spanska ordet junta, som ofta används om militärer som tagit makten? | 0) Kommitté / 1) Hot / 2) Armé / 3) Kupp
+kune-0206 [Prat i det oändliga] Vad gör en amerikansk senator som ägnar sig åt filibuster? | 0) Pratar för att förhala ett beslut / 1) Lämnar salen i protest / 2) Byter parti mitt i en debatt / 3) Röstar åt en frånvarande kollega
+kune-0207 [Haltande fågel] Vad kallas en president i slutet av sin sista period, som få vill samarbeta med? | 0) Lame duck / 1) Cold turkey / 2) Paper tiger / 3) Black sheep
+kune-0208 [I kulisserna] Vad kallas oppositionens alternativa regering i till exempel Storbritannien? | 0) Spökregering / 1) Reservregering / 2) Skuggregering / 3) Källarregering
+kune-0209 [Fint främmande] Vem är det som besöker ett annat land vid ett statsbesök i strikt mening? | 0) En statschef / 1) En ambassadör / 2) En talman / 3) En utrikesminister
+kune-0210 [Locks och lagrar] Vad betyder namnet Cincinnatus, buret av en berömd romersk diktator? | 0) Den lockige / 1) Den tyste / 2) Den haltande / 3) Den långe
+kune-0211 [Karriärstegen] Vad var cursus honorum i den romerska republiken? | 0) Senatens ordningsregler / 1) Ämbetsmännens karriärväg / 2) Triumftågets väg / 3) Kapplöpning för adelsmän
+kune-0212 [Mutti] Vem var Tysklands förbundskansler 2005–2021? | 0) Angela Merkel / 1) Helmut Kohl / 2) Olaf Scholz / 3) Gerhard Schröder
+kune-0213 [Efter Merkel] Vem efterträdde Angela Merkel som Tysklands förbundskansler 2021? | 0) Joachim Gauck / 1) Franz Josef Strauss / 2) Olaf Scholz / 3) Gerhard Schröder
+kune-0214 [Två raka vinster] Vem var Tysklands förbundskansler 1998–2005? | 0) Angela Merkel / 1) Willy Brandt / 2) Gerhard Schröder / 3) Helmut Schmidt
+kune-0215 [Historiskt val] Vem blev USA:s första afroamerikanska president? | 0) Jesse Jackson / 1) Colin Powell / 2) Bill Clinton / 3) Barack Obama
+kune-0216 [Från Delaware] Vem var vicepresident när Barack Obama var USA:s president? | 0) Joe Biden / 1) Dick Cheney / 2) Al Gore / 3) Mike Pence
+kune-0217 [Tolv år senare] Vem var USA:s president 2021–2025? | 0) Joe Biden / 1) Barack Obama / 2) George W. Bush / 3) Kamala Harris
+kune-0218 [Dagen som ändrade allt] Vem var USA:s president under terrorattackerna den 11 september 2001? | 0) George W. Bush / 1) George H.W. Bush / 2) Barack Obama / 3) Bill Clinton
+kune-0219 [Nästan president] Vem var Bill Clintons vicepresident 1993–2001? | 0) John Kerry / 1) Dick Cheney / 2) Al Gore / 3) Joe Biden
+kune-0220 [Kennedybröderna] Vilken post fick Robert F. Kennedy i brodern John F. Kennedys regering? | 0) Justitieminister / 1) Försvarsminister / 2) Finansminister / 3) Utrikesminister
+kune-0221 [Kallade sin son efter sig] Hur är USA:s presidenter George H.W. Bush och George W. Bush släkt? | 0) De är bröder / 1) De är far och son / 2) De är farbror och brorson / 3) De är kusiner
+kune-0222 [Muskler i politiken] I vilken delstat var filmstjärnan Arnold Schwarzenegger guvernör 2003–2011? | 0) Kalifornien / 1) Texas / 2) Florida / 3) Nevada
+kune-0223 [Näst på tur i London] Vem efterträdde David Cameron som brittisk premiärminister 2016? | 0) Gordon Brown / 1) Boris Johnson / 2) Liz Truss / 3) Theresa May
+kune-0224 [Avsked till Bryssel] Vem var brittisk premiärminister när landet lämnade EU i januari 2020? | 0) David Cameron / 1) Boris Johnson / 2) Theresa May / 3) Tony Blair
+kune-0225 [Lång väntan i elvan] Vem tog över som brittisk premiärminister efter Tony Blair 2007? | 0) David Cameron / 1) James Callaghan / 2) Gordon Brown / 3) John Major
+kune-0226 [Partifärg] Vilket parti tillhörde Margaret Thatcher? | 0) Konservativa partiet / 1) Scottish National Party / 2) Liberaldemokraterna / 3) Labour
+kune-0227 [Paris nästa] Vem var Frankrikes president 2007–2012? | 0) Jacques Chirac / 1) François Mitterrand / 2) Nicolas Sarkozy / 3) François Hollande
+kune-0228 [Rosens parti] Vem vann det franska presidentvalet 2012 över Nicolas Sarkozy? | 0) François Hollande / 1) Lionel Jospin / 2) Jacques Chirac / 3) Dominique de Villepin
+kune-0229 [Tv-kungen] Vad ägde Italiens premiärminister Silvio Berlusconi, vilket gav honom makt över nyheterna? | 0) Tv-kanaler / 1) Biografer / 2) Telefonbolag / 3) Postkontor
+kune-0230 [Kompromissernas man] Vilken norsk statsminister blev Natos generalsekreterare 2014? | 0) Kåre Willoch / 1) Kjell Magne Bondevik / 2) Jens Stoltenberg / 3) Thorbjørn Jagland
+kune-0231 [Dansk på toppen] Vilken organisation ledde Danmarks statsminister Anders Fogh Rasmussen efter 2009? | 0) FN / 1) EU-kommissionen / 2) Nato / 3) Världsbanken
+kune-0232 [Första danskan] Vem blev 2011 Danmarks första kvinnliga statsminister? | 0) Margrethe Vestager / 1) Mette Frederiksen / 2) Pia Kjærsgaard / 3) Helle Thorning-Schmidt
+kune-0233 [Ung ledare] Vem blev Finlands statsminister 2019, bara 34 år gammal? | 0) Tarja Halonen / 1) Anneli Jäätteenmäki / 2) Sanna Marin / 3) Mari Kiviniemi
+kune-0234 [Tolv år i slottet] Vem var Finlands president 2012–2024? | 0) Mauno Koivisto / 1) Alexander Stubb / 2) Sauli Niinistö / 3) Martti Ahtisaari
+kune-0235 [Norsk järnhand] Vilket smeknamn fick Norges statsminister Erna Solberg av medierna? | 0) Turbo-Erna / 1) Super-Erna / 2) Is-Erna / 3) Jern-Erna
+kune-0236 [De tre stora] Vilka tre ledare möttes i Jalta 1945? | 0) Churchill, Roosevelt och Stalin / 1) Hitler, Mussolini och Stalin / 2) Attlee, Truman och Chrusjtjov / 3) Churchill, Truman och de Gaulle
+kune-0237 [Pistoler i New Jersey] Vem dödade Alexander Hamilton, USA:s förste finansminister, i en duell 1804? | 0) President Thomas Jefferson / 1) President John Adams / 2) Senator Daniel Webster / 3) Vicepresident Aaron Burr
+kune-0238 [Hollywood i hjärtat] Vilket yrke hade båda Ronald Reagans hustrur? | 0) Advokat / 1) Skådespelare / 2) Sångerska / 3) Journalist
+kune-0239 [Unga makthavare] Vem är den yngste som har valts till USA:s president? | 0) Theodore Roosevelt / 1) Barack Obama / 2) Bill Clinton / 3) John F. Kennedy
+kune-0240 [På kullen] Vad menar man ofta när man säger Capitol Hill i amerikansk politik? | 0) Vita huset / 1) Högsta domstolen / 2) Försvarsdepartementet / 3) Kongressen
+kune-0241 [Skolkamrater] Vilken berömd internatskola gick premiärministern David Cameron på? | 0) Rugby / 1) Eton / 2) Harrow / 3) Winchester
+kune-0242 [Ja i ämbetet] Vad gjorde Boris Johnson 2021 som ingen sittande brittisk premiärminister gjort sedan 1822? | 0) Han satt i fängelse / 1) Han gifte sig / 2) Han skrev en opera / 3) Han bytte parti
+kune-0243 [Gamla fiender] På vilket slagfält från första världskriget möttes Helmut Kohl och François Mitterrand 1984? | 0) Ypern / 1) Somme / 2) Verdun / 3) Waterloo
+kune-0244 [Inför domstolen] Vem avslutade sitt försvarstal 1953 med orden Historien kommer att frikänna mig? | 0) Nelson Mandela / 1) Fidel Castro / 2) Che Guevara / 3) Augusto Pinochet
+kune-0245 [Två varv i palatset] Vilket land hade Michelle Bachelet som president i två omgångar? | 0) Argentina / 1) Peru / 2) Chile / 3) Uruguay
+kune-0246 [Oväntad namne] Efter vilken mexikansk president fick Benito Mussolini sitt förnamn? | 0) Porfirio Díaz / 1) Pancho Villa / 2) Emiliano Zapata / 3) Benito Juárez
+kune-0247 [Lånat namn] Från vem lånade revolutionären Trotskij, född Bronstein, sitt kända namn? | 0) Hans lärare / 1) En fransk general / 2) En fångvaktare / 3) En romanhjälte
+kune-0248 [Hårt som järn] Vilket verktyg anspelar den sovjetiske politikern Molotovs antagna namn på? | 0) Såg / 1) Plog / 2) Yxa / 3) Slägga
+kune-0249 [Paret Obama] Vad heter Barack Obamas hustru i förnamn? | 0) Melania / 1) Jill / 2) Hillary / 3) Michelle
+kune-0250 [Mannen bakom förhandlingarna] Vilken regeringspost hade Henry Kissinger i USA 1973–1977? | 0) Utrikesminister / 1) Finansminister / 2) Försvarsminister / 3) Vicepresident

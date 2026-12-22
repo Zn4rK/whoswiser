@@ -1,0 +1,240 @@
+REWORD file-0060: Vem spelar den vackra Tina Carlyle mot Jim Carrey i The Mask från 1994? | options: Sandra Bullock / Cameron Diaz / Kim Basinger / Uma Thurman | correct: Cameron Diaz
+   GIVES AWAY fild-0202: Vem spelar bankmannen Stanley Ipkiss, som förvandlas i The Mask från 1994? → Jim Carrey
+   note: says Jim Carrey stars in The Mask
+REWORD file-0072: Vem spelar en pojke i vuxen kropp i komedin Big från 1988? | options: Robin Williams / Michael Keaton / Steve Martin / Tom Hanks | correct: Tom Hanks
+   GIVES AWAY file-0071: Vad önskar sig pojken Josh av spåmannen i filmen Big från 1988? → Att bli vuxen
+   note: 'boy in an adult body' reveals Josh's wish
+REWORD file-0180: Vilken historisk uppfinnare bygger en maskin åt en trollkarl i The Prestige från 2006? | options: Nikola Tesla / Thomas Edison / Alexander Graham Bell / Guglielmo Marconi | correct: Nikola Tesla
+   GIVES AWAY file-0179: Vilket yrke har de två rivalerna i The Prestige från 2006? → Trollkarlar
+   note: mentions a magician in The Prestige
+REWORD file-0207: Vad hotar stumfilmsstjärnans karriär i The Artist från 2011? | options: Kriget / Ljudfilmen / Televisionen / Färgfilmen | correct: Ljudfilmen
+   GIVES AWAY filb-0076: Vilken film i svartvitt stumfilmsformat vann Oscar för bästa film vid galan 2012? → The Artist
+   note: names The Artist as about a silent-film star
+REWORD file-0219: Vem fruktar den unge trummisen Andrew i Whiplash från 2014? | options: Sin granne / Sin lärare / Sin storebror / Sin far | correct: Sin lärare
+   GIVES AWAY fild-0243: Vilket instrument spelar den unge Andrew i Whiplash från 2014? → Trummor
+   note: calls Andrew a drummer
+REWORD file-0247: Ungefär hur många år efter den första filmen utspelar sig Top Gun: Maverick från 2022? | options: 30 år / 10 år / 15 år / 20 år | correct: 30 år
+   GIVES AWAY filb-0006: Vilket smeknamn har Tom Cruises stridspilot i Top Gun från 1986? → Maverick
+   note: title Top Gun: Maverick gives the pilot's nickname
+REWORD filf-0052: Vilka hedras med en rund platta i stället för en stjärna på Hollywood Walk of Fame? | options: Astronauterna på Apollo 11 / The Beatles / Bröderna Warner / De sju dvärgarna | correct: Astronauterna på Apollo 11
+   GIVES AWAY fila-0222: Vad pryder stenarna i trottoarerna på Hollywood Walk of Fame? → En femuddig stjärna
+   note: states there are stars on the Walk of Fame
+REWORD filf-0053: Vad betyder det att en stjärna på Hollywood Walk of Fame har en grammofonskiva? | options: Personen hedras för musik / Personen föddes i Hollywood / Personen har avlidit / Personen har vunnit en Oscar | correct: Personen hedras för musik
+   GIVES AWAY fila-0222: Vad pryder stenarna i trottoarerna på Hollywood Walk of Fame? → En femuddig stjärna
+   note: states there are stars on the Walk of Fame
+REWORD filf-0069: Vad vill skurken Doktor No störa från sin ö i den första Bondfilmen? | options: Världens tv-sändningar / Brittiska kungabröllopet / Olympiska spelen / Amerikanska rakettester | correct: Amerikanska rakettester
+   GIVES AWAY filf-0068: Vad heter den allra första Bondfilmen, Agent 007 med rätt att döda, i original? → Dr. No
+   note: names Doktor No in the first Bond film, giving its original title
+REWORD filf-0106: Vem dyker upp i en liten cameoroll i film efter film från Marvel, till exempel Iron Man? | options: Stan Lee / Walt Disney / Steven Spielberg / George Lucas | correct: Stan Lee
+   GIVES AWAY filf-0045: Vad har skådespelaren i en cameoroll oftast för sig i filmen? → Syns bara till helt kort
+   note: calls a cameo a small role
+REWORD filf-0158: Vad arbetar luffaren med i början av Chaplins Moderna tider från 1936? | options: Tvättar fönster / Kör buss / Säljer tidningar / Skruvar åt muttrar | correct: Skruvar åt muttrar
+   GIVES AWAY noj-0076: Vem regisserade och spelade huvudrollen i Moderna tider från 1936? → Charlie Chaplin
+   note: names Moderna tider as Chaplin's film
+REWORD filf-0162: Var bor arbetarna i Fritz Langs framtidsstad i filmen Metropolis från 1927? | options: I flygande hus / På havet / I höga torn / Under jorden | correct: Under jorden
+   GIVES AWAY noj-0141: Vem regisserade den tyska science fiction-filmen Metropolis från 1927? → Fritz Lang
+   note: names Fritz Lang as Metropolis director
+REWORD filf-0189: Hur visade Marlon Brando sin protest när han vann en Oscar för Gudfadern 1973? | options: Han smälte ned statyetten / Han skickade en aktivist / Han stod tyst på scenen / Han gav den till sin hund | correct: Han skickade en aktivist
+   GIVES AWAY fil-0109: Vem spelar maffiabossen Vito Corleone i Gudfadern från 1972? → Marlon Brando
+   note: says Brando won an Oscar for Gudfadern
+REWORD filf-0190: Varför var vinnarna ingen överraskning när Oscar delades ut för första gången 1929? | options: Bara en film tävlade / Publiken röstade öppet / Alla fick varsitt pris / Namnen var redan utlysta | correct: Namnen var redan utlysta
+   GIVES AWAY fil-0009: Vilket år delades Oscarspriserna ut för första gången? → 1929
+   note: states first Oscars were 1929
+REWORD filf-0224: Vad hände med collierasen i USA efter den första Lassie-filmen 1943? | options: Den bytte namn till lassie / Den blev mycket populärare / Den dog nästan ut / Den blev förbjuden i städer | correct: Den blev mycket populärare
+   GIVES AWAY fil-0150: Vilken hundras är filmhunden Lassie? → Collie
+   note: reveals Lassie is a collie
+REWORD flaa-0105: Hur breda är de röda fälten i Spaniens flagga jämfört med det gula? | options: En tredjedel så breda / Lika breda / Dubbelt så breda / Hälften så breda | correct: Hälften så breda
+   GIVES AWAY flae-0073: Vilka två färger dominerar Spaniens flagga? → Rött och gult
+   note: states Spain's flag is red and yellow
+REWORD flab-0040: Vad kallas Georgiens vita flagga med fem röda kors? | options: Femkorsflaggan / Korsfanan / Georgsbaneret / Kaukasusflaggan | correct: Femkorsflaggan
+   GIVES AWAY flae-0097: Hur många små kors omger det stora korset på Georgiens flagga? → Fyra
+   note: five crosses gives four small ones
+REWORD flac-0201: Vilka små heraldiska figurer finns i kantonen på Bretagnes svartvita flagga? | options: Liljor / Stjärnor / Hermeliner / Kronor | correct: Hermeliner
+   GIVES AWAY flae-0232: Vad betyder det bretonska namnet på Bretagnes flagga, Gwenn-ha-du? → Vit och svart
+   note: calls Brittany's flag black and white
+REWORD flac-0249: Vilket förbundsland omger helt Tysklands huvudstad Berlin? | options: Mecklenburg-Vorpommern / Brandenburg / Sachsen / Sachsen-Anhalt | correct: Brandenburg
+   GIVES AWAY flaf-0227: Vad heter Tysklands huvudstad? → Berlin
+   note: names Berlin as Germany's capital
+REWORD flae-0068: Under vilken händelse fick Frankrike sin blå-vit-röda trikolor? | options: Hundraårskriget / Franska revolutionen / Krimkriget / Första världskriget | correct: Franska revolutionen
+   GIVES AWAY flaa-0087: Vilket land har en trikolor med lodräta fält i blått, vitt och rött? → Frankrike
+   note: Säger att Frankrikes trikolor är blå-vit-röd
+REWORD flae-0087: Vilka kvistar finns under kartan på Cyperns flagga? | options: Olivkvistar / Ekkvistar / Lagerkvistar / Granris | correct: Olivkvistar
+   GIVES AWAY geo-0237: Vilket land har en karta över sin ö på flaggan? → Cypern
+   note: mentions the map on Cyprus' flag
+REWORD flae-0088: Vilken metall står kartans färg för på Cyperns flagga? | options: Brons / Järn / Guld / Koppar | correct: Koppar
+   GIVES AWAY geo-0237: Vilket land har en karta över sin ö på flaggan? → Cypern
+   note: mentions the map on Cyprus' flag
+REWORD flae-0090: Vilket grannland protesterade mot solen på Nordmakedoniens första flagga? | options: Serbien / Albanien / Grekland / Bulgarien | correct: Grekland
+   GIVES AWAY flaa-0114: Vad föreställer den gula symbolen på Nordmakedoniens röda flagga? → Sol
+   note: mentions the sun on North Macedonia's flag
+REWORD flae-0096: Vilken färg har draken på Wales flagga? | options: Grön / Guld / Svart / Röd | correct: Röd
+   GIVES AWAY geo-0236: Vilket djur finns på Wales flagga? → En drake
+   note: mentions the dragon on Wales' flag
+REWORD flae-0103: Vilken finländsk författare skrev tidigt om blått och vitt som Finlands färger? | options: Elias Lönnrot / Johan Ludvig Runeberg / Tove Jansson / Zacharias Topelius | correct: Zacharias Topelius
+   GIVES AWAY geo-0098: Vilket land har ett blått kors på vit botten i sin flagga? → Finland
+   note: states blue and white are Finland's flag colours
+REWORD flae-0119: Vad sitter örnen på i Mexikos flagga? | options: En kaktus / En palm / En sten / En pyramid | correct: En kaktus
+   GIVES AWAY geo-0235: Vilken fågel finns på Mexikos flagga? → Örn
+   note: mentions the eagle on Mexico's flag
+REWORD flae-0126: Varför syns bara överdelen av treudden på Barbados flagga? | options: Den visar brytningen med kolonialtiden / Skaftet blev för dyrt att sy / Den ska likna en krona / Resten är under vattnet | correct: Den visar brytningen med kolonialtiden
+   GIVES AWAY flaa-0142: Vilket föremål, havsguden Neptunus vapen, finns på Barbados flagga? → Treudd
+   note: names the trident on Barbados' flag
+REWORD flae-0138: Varför blev Etiopien en förebild för andra afrikanska länders flaggor? | options: Det hade inte koloniserats / Det låg vid ekvatorn / Det hade flest invånare / Det hade de rikaste guldgruvorna | correct: Det hade inte koloniserats
+   GIVES AWAY flab-0048: Vilket lands flaggfärger grönt, gult och rött blev förebild för de panafrikanska färgerna? → Etiopien
+   note: names Ethiopia as model for African flags
+REWORD flae-0140: Vad kan ha gett Ghana idén till den svarta stjärnan på flaggan? | options: En romanfigur / Ett fotbollslag / En solförmörkelse / Ett rederi | correct: Ett rederi
+   GIVES AWAY flab-0046: Vilken färg har stjärnan mitt på Ghanas flagga? → Svart
+   note: mentions Ghana's black star
+REWORD flae-0156: Varför valdes en provisorisk ny flagga i Sydafrika 1994? | options: De första fria valen skulle hållas / Man ordnade OS / En ny kung kröntes / Landet bytte namn | correct: De första fria valen skulle hållas
+   GIVES AWAY flab-0057: Vilket år antogs Sydafrikas nuvarande flagga? → 1994
+   note: gives 1994 for South Africa's new flag
+REWORD flae-0174: Varför lade Thailand till blått i flaggan 1917? | options: För att likna de allierades färger / För att det röda bleknade / För att fira en flod / För att visa landets hav | correct: För att likna de allierades färger
+   GIVES AWAY flab-0010: Vilken färg har den breda mittranden i Thailands flagga? → Blå
+   note: says Thailand added blue
+REWORD flae-0177: Vad hade solen och månen på Nepals flagga före 1962? | options: Människoansikten / Svansar / Vingar / Kronor | correct: Människoansikten
+   GIVES AWAY flab-0023: Vilka två himlakroppar finns på Nepals flagga? → Solen och månen
+   note: names sun and moon on Nepal's flag
+REWORD flae-0210: Vilken form har knoppen på svenska flaggstänger normalt? | options: Stjärna / Kub / Droppe / Lökkupol | correct: Droppe
+   GIVES AWAY flae-0207: Vad kallas den lilla prydnaden högst upp på en flaggstång? → Knopp
+   note: uses the word knopp
+REWORD flae-0220: Vad hade Kanadas flagga i hörnet innan lönnlövet infördes? | options: Union Jack / En älg / En bäver / En fransk lilja | correct: Union Jack
+   GIVES AWAY geo-0033: Vad finns mitt på Kanadas flagga? → Ett lönnlöv
+   note: mentions Canada's maple leaf
+REWORD flae-0237: Vilka började använda Estlands blå-svart-vita färger på 1800-talet? | options: Köpmän i Tallinn / Studenter i Tartu / Fiskare på Ösel / Soldater i Narva | correct: Studenter i Tartu
+   GIVES AWAY flaa-0097: Vilket land har en flagga i blått, svart och vitt? → Estland
+   note: states Estonia's colours
+REWORD flae-0242: Hur många stjärnor finns på Liberias flagga, som annars liknar USA:s? | options: Elva / Fem / Tretton / En | correct: En
+   GIVES AWAY flab-0253: Vilket lands flagga har Liberias flagga som förebild, som påminnelse om dess roll i Liberias tillkomst? → USA
+   note: says Liberia's flag resembles the USA's
+REWORD flaf-0021: Varför valde man påhittade broar till eurosedlarna? | options: För att göra dem svårare att förfalska / För att inga broar är tillräckligt vackra / För att inget land skulle gynnas / För att slippa betala för bildrätter | correct: För att inget land skulle gynnas
+   GIVES AWAY flaa-0176: Vad avbildas på baksidan av eurosedlarna? → Broar
+   note: says euro notes show bridges
+REWORD flaf-0037: Vad heter hundradelen av en thailändsk baht? | options: Sen / Satang / Kobo / Agora | correct: Satang
+   GIVES AWAY geo-0242: Vad heter Thailands valuta? → Baht
+   note: names baht as Thai currency
+REWORD flaf-0038: Vad heter hundradelen av en turkisk lira? | options: Para / Fils / Kuruş / Lipa | correct: Kuruş
+   GIVES AWAY flab-0174: Vilken valuta används i Turkiet? → Lira
+   note: names lira as Turkish currency
+REWORD flaf-0039: Vad heter hundradelen av en schweizisk franc på tyska? | options: Heller / Pfennig / Groschen / Rappen | correct: Rappen
+   GIVES AWAY geo-0032: Vilken valuta använder man i Schweiz? → Franc
+   note: names the Swiss franc
+REWORD flaf-0040: Vad heter hundradelen av en indisk rupie? | options: Paisa / Anna / Kobo / Sen | correct: Paisa
+   GIVES AWAY geo-0239: Vad heter Indiens valuta? → Rupie
+   note: names rupee as Indian currency
+REWORD flaf-0041: Vad hette hundradelen av en finsk mark? | options: Öre / Kopek / Penni / Sent | correct: Penni
+   GIVES AWAY flaa-0184: Vilken valuta använde Finland innan euron infördes 2002? → Mark
+   note: names the Finnish mark
+REWORD flaf-0045: I vilka enheter delades den franska francen före euron? | options: Centavos / Centimes / Rappen / Pence | correct: Centimes
+   GIVES AWAY flad-0182: Vilken valuta hade Frankrike före euron? → Franc
+   note: names the French franc before the euro
+REWORD flaf-0048: Vad betyder kuna, namnet på Kroatiens gamla valuta? | options: Björn / Silver / Falk / Mård | correct: Mård
+   GIVES AWAY flaa-0166: Vilken valuta ersattes i Kroatien av euron 2023? → Kuna
+   note: names kuna as Croatia's old currency
+REWORD flaf-0049: Vad betyder pula, namnet på Botswanas valuta? | options: Lejon / Sol / Guld / Regn | correct: Regn
+   GIVES AWAY flab-0189: Vad heter Botswanas valuta? → Pula
+   note: names pula as Botswana's currency
+REWORD flaf-0050: Vad har Ghanas valuta cedi fått sitt namn efter? | options: Ett berg / En kung / En snäcka / En flod | correct: En snäcka
+   GIVES AWAY flab-0185: Vad heter Ghanas valuta? → Cedi
+   note: names cedi as Ghana's currency
+REWORD flaf-0052: Vad betyder ordet tögrög, namnet på Mongoliets valuta? | options: Stäpp / Rund / Häst / Silver | correct: Rund
+   GIVES AWAY flab-0164: Vilket land har valutan tögrög? → Mongoliet
+   note: names tögrög as Mongolia's currency
+REWORD flaf-0053: Vad betyder det grekiska ord som gett drachman dess namn? | options: Ett skepp / En drake / En åker / En handfull | correct: En handfull
+   GIVES AWAY flaa-0181: Vilken valuta hade Grekland innan euron? → Drachma
+   note: Greek drachma
+REWORD flaf-0082: På vilken ö ligger Bahamas huvudstad Nassau? | options: San Salvador / New Providence / Grand Bahama / Andros | correct: New Providence
+   GIVES AWAY flaa-0054: Vad heter Bahamas huvudstad? → Nassau
+   note: names Nassau as Bahamas' capital
+REWORD flaf-0083: Efter vem är Färöarnas huvudstad Tórshavn uppkallad? | options: Helgonet Torlak / Hövdingen Torgeir / Guden Tor / Sjöfararen Torfinn | correct: Guden Tor
+   GIVES AWAY geo-0081: Vad heter Färöarnas huvudstad? → Tórshavn
+   note: names Tórshavn as Faroese capital
+REWORD flaf-0084: Vad hette Grönlands huvudstad Nuuk på danska? | options: Frederikshåb / Thorshavn / Godthåb / Julianehåb | correct: Godthåb
+   GIVES AWAY geo-0082: Vad heter Grönlands huvudstad? → Nuuk
+   note: names Nuuk as Greenland's capital
+REWORD flaf-0086: Vilken växt har gett Madeiras huvudstad Funchal dess namn? | options: Rosmarin / Lager / Vinranka / Fänkål | correct: Fänkål
+   GIVES AWAY geo-0252: Vad heter Madeiras huvudstad? → Funchal
+   note: names Funchal as Madeira's capital
+REWORD flaf-0089: Vad har Isle of Mans huvudstad Douglas fått sitt namn av? | options: En amiral / Ett helgon / Två floder / En skotsk klan | correct: Två floder
+   GIVES AWAY flaa-0040: Vad heter huvudstaden på Isle of Man? → Douglas
+   note: names Douglas as Isle of Man capital
+REWORD flaf-0090: Vilket helgon syftar namnet på Puerto Ricos huvudstad San Juan på? | options: Aposteln Jakob / Johannes döparen / Aposteln Johannes / Jungfru Maria | correct: Johannes döparen
+   GIVES AWAY flaa-0069: Vad heter Puerto Ricos huvudstad? → San Juan
+   note: names San Juan as Puerto Rico's capital
+REWORD flaf-0098: Vilken gammal svensk sång delar melodi med Nederländernas nationalsång Wilhelmus? | options: Du gamla, du fria / Ack, Göta konungarike / Helan går / Kungssången | correct: Ack, Göta konungarike
+   GIVES AWAY flaa-0218: Vilket lands nationalsång, Wilhelmus, räknas som världens äldsta? → Nederländerna
+   note: names Wilhelmus as Dutch anthem
+REWORD flaf-0111: Vilken färg klär man sig i på Irlands nationaldag Saint Patrick's Day? | options: Grönt / Orange / Blått / Rött | correct: Grönt
+   GIVES AWAY flaa-0203: Vilket helgon firas på Irlands nationaldag den 17 mars? → Patrick
+   note: names Saint Patrick's Day
+REWORD flaf-0119: Vad betyder namnet på Bulgariens huvudstad Sofia på grekiska? | options: Skönhet / Visdom / Seger / Ros | correct: Visdom
+   GIVES AWAY flaa-0005: Vad heter Bulgariens huvudstad? → Sofia
+   note: names Sofia as Bulgaria's capital
+REWORD flaf-0126: Vilket djur har gett Ugandas huvudstad Kampala dess namn? | options: Zebra / Leopard / Flodhäst / Impala | correct: Impala
+   GIVES AWAY vrl-0030: Vad heter Ugandas huvudstad? → Kampala
+   note: names Kampala as Uganda's capital
+REWORD flaf-0127: Vad betyder namnet på Madagaskars huvudstad Antananarivo? | options: De tusendes stad / Lemurernas stad / De blå bergens stad / Den stora marknaden | correct: De tusendes stad
+   GIVES AWAY flab-0151: Vad heter Madagaskars huvudstad? → Antananarivo
+   note: names Antananarivo as Madagascar's capital
+REWORD flaf-0130: Vad heter hundradelen av en nigeriansk naira? | options: Pesewa / Piaster / Sen / Kobo | correct: Kobo
+   GIVES AWAY flab-0184: Vad heter Nigerias valuta? → Naira
+   note: names naira as Nigerian currency
+REWORD flaf-0143: I vilken bergskedja ligger Colombias huvudstad Bogotá? | options: Anderna / Himalaya / Klippiga bergen / Alperna | correct: Anderna
+   GIVES AWAY flaa-0057: Vad heter Colombias huvudstad? → Bogotá
+   note: names Bogotá as Colombia's capital
+REWORD flaf-0151: Vid vilken flod ligger Liechtensteins huvudstad Vaduz? | options: Donau / Inn / Rhône / Rhen | correct: Rhen
+   GIVES AWAY flaa-0011: Vad heter Liechtensteins huvudstad? → Vaduz
+   note: names Vaduz as Liechtenstein's capital
+REWORD flaf-0154: Vid vilken flod ligger Laos huvudstad Vientiane? | options: Mekong / Ganges / Yangtze / Irrawaddy | correct: Mekong
+   GIVES AWAY vrl-0004: Vad heter Laos huvudstad? → Vientiane
+   note: names Vientiane as Laos' capital
+REWORD flaf-0155: Vid vilket hav ligger Libanons huvudstad Beirut? | options: Röda havet / Svarta havet / Kaspiska havet / Medelhavet | correct: Medelhavet
+   GIVES AWAY flab-0112: Vad heter Libanons huvudstad? → Beirut
+   note: names Beirut as Lebanon's capital
+REWORD flaf-0156: Vid vilket hav ligger Somalias huvudstad Mogadishu? | options: Röda havet / Indiska oceanen / Atlanten / Medelhavet | correct: Indiska oceanen
+   GIVES AWAY flab-0121: Vad heter Somalias huvudstad? → Mogadishu
+   note: names Mogadishu as Somalia's capital
+REWORD flaf-0213: Vad finns i Elfenbenskustens huvudstad Yamoussoukro som är ovanligt stort? | options: En moské / En flygplats / En damm / En kyrka | correct: En kyrka
+   GIVES AWAY flab-0133: Vilken stad är Elfenbenskustens officiella huvudstad? → Yamoussoukro
+   note: names Yamoussoukro as Ivory Coast's capital
+REWORD flaf-0215: Vad hette hundradelen av den tyska marken? | options: Kopek / Penni / Groschen / Pfennig | correct: Pfennig
+   GIVES AWAY flaa-0178: Vad hette Tysklands valuta närmast före euron? → D-mark
+   note: names the German mark
+REWORD flaf-0216: Vad betyder ordet som gett den spanska peseten dess namn? | options: En kunglig krona / En tung säck / En silverfisk / En liten bit | correct: En liten bit
+   GIVES AWAY flaa-0179: Vilken valuta hade Spanien innan euron infördes? → Peseta
+   note: names the Spanish peseta
+REWORD flaf-0217: Vad heter hundradelen av en brasiliansk real? | options: Fils / Céntimo / Kopek / Centavo | correct: Centavo
+   GIVES AWAY geo-0241: Vad heter Brasiliens valuta? → Real
+   note: names real as Brazilian currency
+REWORD flaf-0219: Vad heter hundradelen av ett egyptiskt pund? | options: Penny / Piaster / Para / Fils | correct: Piaster
+   GIVES AWAY flab-0180: Vad heter Egyptens valuta? → Pund
+   note: names pound as Egyptian currency
+REWORD flaf-0232: Vid vilken ocean ligger Perus huvudstad Lima? | options: Indiska oceanen / Norra ishavet / Stilla havet / Atlanten | correct: Stilla havet
+   GIVES AWAY flaa-0060: Vad heter Perus huvudstad? → Lima
+   note: names Lima as Peru's capital
+REWORD flaf-0233: Vid vilken ocean ligger Angolas huvudstad Luanda? | options: Stilla havet / Norra ishavet / Atlanten / Indiska oceanen | correct: Atlanten
+   GIVES AWAY flab-0141: Vad heter Angolas huvudstad? → Luanda
+   note: names Luanda as Angola's capital
+REWORD flaf-0249: Vem skrev Marseljäsen, Frankrikes nationalsång, natten mellan 24 och 25 april 1792? | options: Victor Hugo / Claude Joseph Rouget de Lisle / Hector Berlioz / Maximilien Robespierre | correct: Claude Joseph Rouget de Lisle
+   GIVES AWAY flaa-0215: Efter vilken stads frivilliga soldater har Frankrikes nationalsång fått sitt namn? → Marseille
+   note: name Marseljäsen gives Marseille
+REWORD fore-0018: Vilken klädkedja ägs av samma spanska koncern som Zara? | options: Desigual / Massimo Dutti / Benetton / Mango | correct: Massimo Dutti
+   GIVES AWAY fora-0075: I vilket land startade klädkedjan Zara? → Spanien
+   note: Nämner spanska koncernen bakom Zara
+REWORD fore-0064: Vem gav namn åt sminkmärket Maybelline? | options: Skådespelerskan Mae West / Grundarens syster Mabel / En fransk markisinna / Grundarens katt | correct: Grundarens syster Mabel
+   GIVES AWAY fore-0065: Hur fortsätter sminkreklamen Maybe she's born with it? → Maybe it's Maybelline
+   note: Nämner sminkmärket Maybelline
+REWORD fore-0086: Vad drev Isaac Singers symaskin från 1850, när äldre modeller hade handvev? | options: En fotpedal / Ett vattenhjul / En ångmaskin / Ett urverk | correct: En fotpedal
+   GIVES AWAY fore-0085: Vad är Singer världsberömt för att tillverka? → Symaskiner
+   note: Nämner Singers symaskin
+REWORD fore-0105: Vad började vitvarumärket Miele tillverka 1911, vid sidan av tvättmaskiner? | options: Bilar / Flygplan / Radioapparater / Orglar | correct: Bilar
+   GIVES AWAY fora-0237: Vad tillverkar det tyska familjeföretaget Miele? → Vitvaror
+   note: Kallar Miele vitvarumärke
+REWORD fore-0129: Var arbetade doktor John Harvey Kellogg när han fick fram sina frukostflingor? | options: På ett fartyg / På ett sanatorium / På ett bryggeri / På ett zoo | correct: På ett sanatorium
+   GIVES AWAY mat-0120: Vilka amerikanska bröder uppfann av en slump frukostflingor år 1894? → Bröderna Kellogg
+   note: Nämner Kellogg och frukostflingor
+REWORD fore-0219: I vilket asiatiskt land tillverkas danska Pandoras smycken? | options: Indien / Thailand / Nepal / Filippinerna | correct: Thailand
+   GIVES AWAY ford-0055: Från vilket land kommer smyckesföretaget Pandora, grundat 1982? → Danmark
+   note: Nämner danska Pandora
+REWORD forf-0030: Vilket djur valde bland annat svenska Föreningsbanken och Dresdner Bank som sparsymbol i stället för grisen? | options: Myran / Elefanten / Björnen / Ugglan | correct: Elefanten
+   GIVES AWAY forf-0029: Vilket djur brukar en sparbössa se ut som? → En gris
+   note: Nämner grisen som sparsymbol

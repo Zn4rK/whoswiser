@@ -1,0 +1,248 @@
+REWORD kunf-0161: Var tillbringade Taj Mahals byggherre Shah Jahan sina sista år? | options: Som bonde i Punjab / Som fånge i Agra / Som munk i Tibet / Som sändebud i London | correct: Som fånge i Agra
+   GIVES AWAY his-0131: Vilken mogulkejsare lät bygga Taj Mahal? → Shah Jahan
+   note: Calls Shah Jahan the builder of Taj Mahal
+REWORD kunf-0235: Vem valde den blivande kung Georg VI att lära av för att bli av med stamningen? | options: En fransk läkare / En italiensk operasångare / En irländsk poet / En australisk talterapeut | correct: En australisk talterapeut
+   GIVES AWAY kuna-0018: Vilket talfel hade kungen i filmen Kungens tal? → Stamning
+   note: States George VI stammered
+REWORD lita-0153: Vad heter huvudpersonen i J.D. Salingers Räddaren i nöden? | options: Billy Pilgrim / Holden Caulfield / Dean Moriarty / Sal Paradise | correct: Holden Caulfield
+   GIVES AWAY lite-0046: Vem gav bara ut en enda roman, Räddaren i nöden? → J.D. Salinger
+   note: Salingers Räddaren i nöden
+REWORD lita-0167: Vad heter huvudpersonen, en amerikansk bombfällare, i Joseph Hellers Moment 22? | options: Billy Pilgrim / Frederic Henry / Milo Minderbinder / Yossarian | correct: Yossarian
+   GIVES AWAY lite-0134: I vilken del av militären tjänstgör soldaterna i Joseph Hellers Moment 22? → Flygvapnet
+   note: Calls Yossarian's book hero a bombfällare (air force)
+REWORD lita-0211: Vilket djur delar Pi en båt med i 227 dagar i Yann Martels Berättelsen om Pi? | options: En bengalisk tiger / En isbjörn / En hyena / En orangutang | correct: En bengalisk tiger
+   GIVES AWAY lite-0103: Vem skrev Berättelsen om Pi, om en pojke och en tiger på havet? → Yann Martel
+   note: States Martel wrote Berättelsen om Pi
+REWORD lita-0300: Vad kallas en kort berättelse med förmänskligade djur och en sensmoral? | options: Myt / Legend / Krönika / Fabel | correct: Fabel
+   GIVES AWAY litf-0226: Vad kallas den lärdom som man ska dra av en fabel eller saga? → Sensmoral
+   note: Uses the word sensmoral
+REWORD lita-0301: Vad kallas en biografi där författaren skildrar sitt eget liv? | options: Monografi / Hagiografi / Självbiografi / Krönika | correct: Självbiografi
+   GIVES AWAY litf-0241: Vad kallas en bok som berättar om en verklig persons liv? → Biografi
+   note: Calls a life story a biografi
+REWORD lite-0010: Vad syftar den engelska titeln Wuthering Heights på i Emily Brontës roman? | options: Ett fartyg / En by / Ett berg / Ett hus | correct: Ett hus
+   GIVES AWAY kul-0087: Vem skrev Svindlande höjder? → Emily Brontë
+   note: Emily Brontë wrote Wuthering Heights
+REWORD lite-0011: På vilken engelsk stads gator hittas den föräldralöse Heathcliff i Svindlande höjder? | options: Manchester / London / Bristol / Liverpool | correct: Liverpool
+   GIVES AWAY lita-0085: Vem har ett tragiskt kärleksförhållande med Catherine Earnshaw i Svindlande höjder? → Heathcliff
+   note: Names Heathcliff in Svindlande höjder
+REWORD lite-0022: Vems vålnad besöker Scrooge först av alla i Dickens En julsaga? | options: Systern Fan / Kompanjonen Jacob Marley / Lille Tim / Bokhållaren Bob Cratchit | correct: Kompanjonen Jacob Marley
+   GIVES AWAY kul-0112: Vad heter huvudpersonen i Charles Dickens En julsaga? → Ebenezer Scrooge
+   note: Scrooge and Dickens' En julsaga
+   GIVES AWAY lita-0294: Vem skrev spökberättelsen En julsaga (A Christmas Carol)? → Charles Dickens
+   note: Scrooge and Dickens' En julsaga
+REWORD lite-0023: Vad heter Scrooges fattige bokhållare i Dickens En julsaga? | options: Bob Cratchit / Joe Gargery / Uriah Heep / Jacob Marley | correct: Bob Cratchit
+   GIVES AWAY kul-0112: Vad heter huvudpersonen i Charles Dickens En julsaga? → Ebenezer Scrooge
+   note: Scrooge and Dickens' En julsaga
+   GIVES AWAY lita-0294: Vem skrev spökberättelsen En julsaga (A Christmas Carol)? → Charles Dickens
+   note: Scrooge and Dickens' En julsaga
+REWORD lite-0025: Vad har valen Moby Dick tagit från kapten Ahab? | options: En son / Ett öga / En arm / Ett ben | correct: Ett ben
+   GIVES AWAY kul-0082: Vad heter kaptenen som jagar valen i Moby Dick? → Ahab
+   note: Captain Ahab and Moby Dick
+REWORD lite-0038: Vad ska Robert Jordan spränga i Hemingways Klockan klämtar för dig? | options: En vapenfabrik / En järnvägstunnel / En bro / En damm | correct: En bro
+   GIVES AWAY lita-0290: Vem skrev romanen Klockan klämtar för dig från 1940? → Ernest Hemingway
+   note: Hemingway wrote Klockan klämtar för dig
+REWORD lite-0039: Vilken engelsk poet har gett Hemingways Klockan klämtar för dig dess titel? | options: Lord Byron / William Blake / John Keats / John Donne | correct: John Donne
+   GIVES AWAY lita-0290: Vem skrev romanen Klockan klämtar för dig från 1940? → Ernest Hemingway
+   note: Hemingway wrote Klockan klämtar för dig
+REWORD lite-0051: Vilken legend spelar en stor roll i Dan Browns Da Vinci-koden? | options: Den heliga graal / Atlantis / Det gyllene skinnet / De vises sten | correct: Den heliga graal
+   GIVES AWAY litb-0297: Vem skrev thrillern Da Vinci-koden? → Dan Brown
+   note: Dan Browns Da Vinci-koden
+REWORD lite-0053: Vad heter monstret i Mary Shelleys roman Frankenstein? | options: Victor / Igor / Det har inget namn / Boris | correct: Det har inget namn
+   GIVES AWAY kul-0089: Vem skrev romanen Frankenstein? → Mary Shelley
+   note: Mary Shelley wrote Frankenstein
+REWORD lite-0058: Vem går grisen Snöboll att jämföra med i George Orwells Djurfarmen? | options: Vladimir Lenin / Karl Marx / Lev Trotskij / Nikita Chrusjtjov | correct: Lev Trotskij
+   GIVES AWAY lita-0259: Vem skrev den satiriska fabeln Djurfarmen från 1945? → George Orwell
+   note: Orwell wrote Djurfarmen
+REWORD lite-0059: Vem gör djuren uppror mot i Orwells Djurfarmen? | options: Kungen / Slaktaren / Bonden / Vargarna | correct: Bonden
+   GIVES AWAY lita-0259: Vem skrev den satiriska fabeln Djurfarmen från 1945? → George Orwell
+   note: Orwell wrote Djurfarmen
+REWORD lite-0060: Hur många förlag sa nej innan William Golding fick ut Flugornas herre? | options: 21 / 47 / 9 / 3 | correct: 21
+   GIVES AWAY lita-0158: Vem skrev romanen Flugornas herre från 1954? → William Golding
+   note: Golding wrote Flugornas herre
+REWORD lite-0064: Vad misstänks Phileas Fogg för under resan jorden runt på 80 dagar? | options: Smuggling / Spioneri / Bortrövande / Bankrån | correct: Bankrån
+   GIVES AWAY kul-0126: Vem slår vad om att han kan resa jorden runt på 80 dagar i Jules Vernes roman? → Phileas Fogg
+   note: Names Phileas Fogg's journey
+REWORD lite-0065: Varför hinner Phileas Fogg i tid fast han tror sig ha förlorat vadet om resan? | options: Han har rest österut och tjänat en dag / Vadet flyttas fram en vecka / Det är skottår / Klockan i klubben går efter | correct: Han har rest österut och tjänat en dag
+   GIVES AWAY kul-0126: Vem slår vad om att han kan resa jorden runt på 80 dagar i Jules Vernes roman? → Phileas Fogg
+   note: Names Phileas Fogg's wager
+REWORD lite-0071: Vilket sagoland hittar Candide i Sydamerika i Voltaires roman? | options: Atlantis / Shangri-La / Utopia / Eldorado | correct: Eldorado
+   GIVES AWAY lita-0069: Vem skrev den satiriska romanen Candide eller Optimismen från 1759? → Voltaire
+   note: Voltaire wrote Candide
+REWORD lite-0072: I vilket land utspelar sig Albert Camus roman Främlingen? | options: Frankrike / Marocko / Algeriet / Egypten | correct: Algeriet
+   GIVES AWAY lita-0285: Vem skrev romanen Främlingen från 1942? → Albert Camus
+   note: Camus wrote Främlingen
+REWORD lite-0073: Vilken dag i sitt liv arresteras Josef K. i Kafkas Processen? | options: Sin trettioårsdag / Sin första arbetsdag / Sin bröllopsdag / Sin pensionsdag | correct: Sin trettioårsdag
+   GIVES AWAY lita-0142: Vad heter banktjänstemannen som häktas utan att få veta varför i Kafkas Processen? → Josef K.
+   note: Josef K. in Kafka's Processen
+   GIVES AWAY lita-0267: Vem skrev romanen Processen, utgiven postumt 1925? → Franz Kafka
+   note: Josef K. in Kafka's Processen
+REWORD lite-0074: Vilka färger har kläderna som Goethes unge Werther är känd för? | options: Rött och svart / Lila och guld / Grönt och vitt / Blått och gult | correct: Blått och gult
+   GIVES AWAY lita-0071: Vem skrev brevromanen Den unge Werthers lidanden från 1774? → Johann Wolfgang von Goethe
+   note: Goethe's Werther
+REWORD lite-0083: Var i klostret finns hemligheten bakom dödsfallen i Umberto Ecos Rosens namn? | options: I vinkällaren / I klocktornet / I biblioteket / I örtagården | correct: I biblioteket
+   GIVES AWAY litb-0029: Vem skrev den historiska deckaren Rosens namn? → Umberto Eco
+   note: Eco wrote Rosens namn
+REWORD lite-0086: Vilken dag försvinner Amy i Gillian Flynns thriller Gone Girl? | options: På nyårsafton / På julafton / På sin födelsedag / På bröllopsdagen | correct: På bröllopsdagen
+   GIVES AWAY litd-0114: Vem skrev thrillern Gone Girl från 2012? → Gillian Flynn
+   note: Gillian Flynn wrote Gone Girl
+REWORD lite-0087: Vad är kvinnorna förbjudna att göra i Margaret Atwoods Tjänarinnans berättelse? | options: Bära färger / Gå utomhus / Läsa / Laga mat | correct: Läsa
+   GIVES AWAY litb-0296: Vem skrev romanen Tjänarinnans berättelse? → Margaret Atwood
+   note: Atwood wrote Tjänarinnans berättelse
+REWORD lite-0091: I vilken stad går Hercule Poirot ombord på Orientexpressen i Agatha Christies deckare? | options: Istanbul / Kairo / Wien / Venedig | correct: Istanbul
+   GIVES AWAY litb-0280: Vem skrev deckaren Mordet på Orientexpressen? → Agatha Christie
+   note: Christie wrote the Orient Express novel
+REWORD lite-0093: Hur får Rachel Verinder månstenen i Wilkie Collins detektivroman från 1868? | options: Hon hittar den på en strand / Hon stjäl den / Hon köper den på auktion / Hon ärver den | correct: Hon ärver den
+   GIVES AWAY litb-0024: Vilken roman av Wilkie Collins räknas som den första engelskspråkiga kriminalromanen? → Månstenen
+   note: Collins' detective novel Månstenen
+REWORD lite-0094: Vad liknar marsvarelserna i H.G. Wells Världarnas krig? | options: Ödlor / Gräshoppor / Bläckfiskar / Maneter | correct: Bläckfiskar
+   GIVES AWAY litb-0290: Vem skrev science fiction-romanen Världarnas krig från 1898? → H.G. Wells
+   note: Wells wrote Världarnas krig
+REWORD lite-0101: Vad ska Allan slippa när han kliver ut genom fönstret i Jonas Jonassons roman? | options: En begravning / Ett läkarbesök / Sitt födelsedagskalas / En flytt | correct: Sitt födelsedagskalas
+   GIVES AWAY kul-0008: Vem skrev Hundraåringen som klev ut genom fönstret och försvann? → Jonas Jonasson
+   note: Names Allan and Jonas Jonasson's novel
+   GIVES AWAY kul-0311: Vad heter huvudpersonen i Hundraåringen som klev ut genom fönstret och försvann? → Allan Karlsson
+   note: Names Allan and Jonas Jonasson's novel
+REWORD lite-0102: Vilket yrke hade luffaren Bolle haft i Harry Martinsons Vägen till Klockrike? | options: Skomakare / Cigarrmakare / Smed / Sotare | correct: Cigarrmakare
+   GIVES AWAY litc-0177: Vem skrev romanen Vägen till Klockrike från 1948? → Harry Martinson
+   note: Martinson wrote Vägen till Klockrike
+REWORD lite-0103: Vem skrev Berättelsen om Pi, om en pojke och en tiger på havet? | options: Paulo Coelho / Michael Ondaatje / Yann Martel / Khaled Hosseini | correct: Yann Martel
+   GIVES AWAY lita-0211: Vilket djur delar Pi en båt med i 227 dagar i Yann Martels Berättelsen om Pi? → En bengalisk tiger
+   note: Mentions the tiger
+REWORD lite-0104: Var drömmer herden i Paulo Coelhos Alkemisten att det finns skatter? | options: Under Alhambra / I Timbuktu / På en öde ö / Vid Egyptens pyramider | correct: Vid Egyptens pyramider
+   GIVES AWAY lita-0214: Vad arbetar Santiago med i Paulo Coelhos Alkemisten? → Herde
+   note: Calls the Alchemist hero a shepherd
+REWORD lite-0111: Ungefär hur många böcker skrev kärleksförfattaren Barbara Cartland? | options: Drygt 700 / Drygt 200 / Drygt 70 / Drygt 2 000 | correct: Drygt 700
+   GIVES AWAY litd-0248: Vilken sorts romaner var Barbara Cartland känd för? → Kärleksromaner
+   note: Calls Cartland a romance writer
+REWORD lite-0115: I vilken fransk stad föddes Jules Verne? | options: Marseille / Bordeaux / Lyon / Nantes | correct: Nantes
+   GIVES AWAY litd-0235: Från vilket land kom äventyrsförfattaren Jules Verne? → Frankrike
+   note: Says Verne was born in a French city
+REWORD lite-0116: Vad försörjde sig Herman Melville på när världen glömt författaren till Moby Dick? | options: Han var tullinspektör / Han drev ett tryckeri / Han fångade valar / Han var skollärare | correct: Han var tullinspektör
+   GIVES AWAY lita-0271: Vem skrev romanen Moby Dick från 1851? → Herman Melville
+   note: Melville wrote Moby Dick
+REWORD lite-0118: Var påbörjade Cervantes sin berättelse om Don Quijote? | options: På ett krigsfartyg / Vid hovet i Madrid / I ett fängelse / I ett kloster | correct: I ett fängelse
+   GIVES AWAY kul-0080: Vem skrev Don Quijote? → Miguel de Cervantes
+   note: Cervantes wrote Don Quijote
+REWORD lite-0123: I vilken amerikansk stad föddes och dog Margaret Mitchell, som skrev Borta med vinden? | options: New Orleans / Charleston / Memphis / Atlanta | correct: Atlanta
+   GIVES AWAY litd-0195: Vilken roman är Margaret Mitchell berömd för? → Borta med vinden
+   note: Mitchell wrote Borta med vinden
+REWORD lite-0126: Vad fick Camilla Läckberg i present, som ledde till debuten Isprinsessan? | options: En detektivlåda / En stuga i Fjällbacka / En skrivkurs / En skrivmaskin | correct: En skrivkurs
+   GIVES AWAY litb-0307: Vilken deckarförfattare debuterade 2003 med romanen Isprinsessan? → Camilla Läckberg
+   note: Läckberg debuted with Isprinsessan
+REWORD lite-0128: Vad hade Peter Høeg arbetat som innan han skrev Fröken Smillas känsla för snö? | options: Dansare / Bagare / Meteorolog / Sjökapten | correct: Dansare
+   GIVES AWAY litb-0066: Vem skrev romanen Fröken Smillas känsla för snö? → Peter Høeg
+   note: Høeg wrote Fröken Smilla
+REWORD lite-0135: Vad låtsas berättaren Bromden vara i Ken Keseys roman Gökboet? | options: Förlamad / Blind / Läkare / Dövstum | correct: Dövstum
+   GIVES AWAY lita-0205: Vem skrev romanen Gökboet (One Flew Over the Cuckoo's Nest)? → Ken Kesey
+   note: Kesey wrote Gökboet
+REWORD lite-0136: Var utspelar sig Ken Keseys roman Gökboet? | options: På en internatskola / I ett fängelse / På en fågelstation / På ett mentalsjukhus | correct: På ett mentalsjukhus
+   GIVES AWAY lita-0205: Vem skrev romanen Gökboet (One Flew Over the Cuckoo's Nest)? → Ken Kesey
+   note: Kesey wrote Gökboet
+REWORD lite-0138: Vilken företagare utgår tideräkningen från i Aldous Huxleys Du sköna nya värld? | options: Henry Ford / John D. Rockefeller / Thomas Edison / Alfred Nobel | correct: Henry Ford
+   GIVES AWAY litb-0301: Vem skrev den dystopiska romanen Du sköna nya värld från 1932? → Aldous Huxley
+   note: Huxley wrote Du sköna nya värld
+REWORD lite-0143: Vilket århundrade utspelar sig Victor Hugos Ringaren i Notre Dame i? | options: 1400-talet / 1600-talet / 1100-talet / 1800-talet | correct: 1400-talet
+   GIVES AWAY lita-0262: Vem skrev den gotiska romanen Ringaren i Notre Dame från 1831? → Victor Hugo
+   note: Hugo wrote Ringaren i Notre Dame
+REWORD lite-0151: Vad driver Rob för slags butik i Nick Hornbys High Fidelity? | options: En bokhandel / En spelbutik / En cykelverkstad / En skivaffär | correct: En skivaffär
+   GIVES AWAY litd-0186: Vem skrev romanerna High Fidelity och Om en pojke? → Nick Hornby
+   note: Hornby wrote High Fidelity
+REWORD lite-0160: Vad heter byn där miss Marple bor? | options: St. Mary Mead / Midsomer / King's Abbot / Cabot Cove | correct: St. Mary Mead
+   GIVES AWAY litb-0284: Vad heter Agatha Christies äldre ogifta detektiv från en liten engelsk by? → Miss Marple
+   note: Names miss Marple and her village
+REWORD lite-0165: I vilket land sårades doktor Watson som militärläkare innan han träffade Sherlock Holmes? | options: Egypten / Afghanistan / Krim / Sydafrika | correct: Afghanistan
+   GIVES AWAY litb-0281: Vad heter Sherlock Holmes följeslagare och levnadstecknare? → Doktor Watson
+   note: Names doktor Watson alongside Holmes
+REWORD lite-0170: Vilket av dessa yrken hann Tarzans skapare Edgar Rice Burroughs med innan han blev författare? | options: Lejontämjare / Tandläkare / Cowboy / Sjökapten | correct: Cowboy
+   GIVES AWAY litb-0169: Vilken djungelhjälte skapade Edgar Rice Burroughs? → Tarzan
+   note: States Burroughs created Tarzan
+REWORD lite-0171: Vad kallade läkaren Anton Tjechov litteraturen, när medicinen var hans äkta hustru? | options: Sin dotter / Sin svärmor / Sin älskarinna / Sin fiende | correct: Sin älskarinna
+   GIVES AWAY lita-0128: Vilket yrke hade dramatikern Anton Tjechov under större delen av sin karriär? → Läkare
+   note: Calls Chekhov a doctor
+REWORD lite-0188: Varför fick Stieg Larsson aldrig uppleva Millenniumböckernas succé? | options: Han hade gått i kloster / Han hade tappat minnet / Han satt i fängelse / Han hann dö | correct: Han hann dö
+   GIVES AWAY litb-0286: Vem skrev deckarserien Millennium? → Stieg Larsson
+   note: Larsson wrote Millennium
+REWORD lite-0191: Vad flyr de tio ungdomarna från i Boccaccios Decamerone? | options: Digerdöden / En vulkan / Tvångsgifte / Inkvisitionen | correct: Digerdöden
+   GIVES AWAY lita-0017: Vem skrev novellsamlingen Decamerone? → Giovanni Boccaccio
+   note: Boccaccio's Decamerone
+REWORD lite-0193: Vem ska lönnmördaren döda i Frederick Forsyths Schakalen? | options: Winston Churchill / John F. Kennedy / Charles de Gaulle / Nikita Chrusjtjov | correct: Charles de Gaulle
+   GIVES AWAY litb-0043: Vilken brittisk författare fick sitt genombrott med thrillern Schakalen? → Frederick Forsyth
+   note: Forsyth wrote Schakalen
+REWORD lite-0196: Vilken berömd fredlös dyker upp i Walter Scotts Ivanhoe? | options: Zorro / Dick Turpin / Rob Roy / Robin Hood | correct: Robin Hood
+   GIVES AWAY lita-0081: Vem skrev den historiska äventyrsromanen Ivanhoe från 1819? → Walter Scott
+   note: Walter Scott wrote Ivanhoe
+REWORD lite-0200: Vad består Winston Smiths jobb i, i romanen 1984? | options: Att ändra historien / Att vakta fångar / Att bygga robotar / Att skriva kärleksbrev | correct: Att ändra historien
+   GIVES AWAY litd-0157: Vad heter huvudpersonen i romanen 1984? → Winston Smith
+   note: Names Winston Smith in 1984
+REWORD lite-0213: Vilket band har gjort låten som gav Haruki Murakamis Norwegian Wood dess titel? | options: The Rolling Stones / The Beach Boys / ABBA / The Beatles | correct: The Beatles
+   GIVES AWAY lita-0217: Vilken japansk författare skrev romanen Norwegian Wood? → Haruki Murakami
+   note: Murakami wrote Norwegian Wood
+REWORD lite-0220: Vilken natt får Scrooge besök av andarna i En julsaga? | options: Natten till nyårsdagen / Natten till påskdagen / Natten till juldagen / Natten till lucia | correct: Natten till juldagen
+   GIVES AWAY kul-0112: Vad heter huvudpersonen i Charles Dickens En julsaga? → Ebenezer Scrooge
+   note: Names Scrooge in En julsaga
+REWORD lite-0222: Vad handlar Harriet Beecher Stowes roman Onkel Toms stuga om? | options: Guldrushen i Alaska / Järnvägsbygget västerut / Livet på en valfångare / Slaveriet i USA | correct: Slaveriet i USA
+   GIVES AWAY lita-0116: Vem skrev romanen Onkel Toms stuga från 1852? → Harriet Beecher Stowe
+   note: Stowe's Onkel Toms stuga
+REWORD lite-0226: Vad gjorde Ian Fleming under andra världskriget, innan han skrev om James Bond? | options: Knäckte koder i Polen / Satt i krigsfångenskap / Flög bombplan / Var underrättelseofficer | correct: Var underrättelseofficer
+   GIVES AWAY kul-0119: Vem skapade James Bond? → Ian Fleming
+   note: States Fleming wrote about James Bond
+REWORD lite-0234: Vad har Steinbeck använt som förlaga för arbetarlivet i Möss och människor? | options: En gammal film / Sin fars dagbok / En tidningsartikel / Egna erfarenheter | correct: Egna erfarenheter
+   GIVES AWAY lita-0287: Vem skrev kortromanen Möss och människor från 1937? → John Steinbeck
+   note: Steinbeck wrote Möss och människor
+REWORD lite-0235: Vad ska mrs Dalloway köpa själv, enligt Virginia Woolfs berömda första mening? | options: Hatten / Vinet / Tårtan / Blommorna | correct: Blommorna
+   GIVES AWAY lita-0139: Vem skrev romanen Mrs Dalloway från 1925? → Virginia Woolf
+   note: Woolf wrote Mrs Dalloway
+REWORD lite-0240: Vilket rovdjur tämjer Ayla i Jean M. Auels böcker om stenåldern? | options: Ett grottlejon / En leopard / En björn / En sabeltandad tiger | correct: Ett grottlejon
+   GIVES AWAY litd-0243: Under vilken tid utspelar sig Jean M. Auels böcker om flickan Ayla? → Stenåldern
+   note: Says Auel's books are set in the Stone Age
+REWORD lite-0250: Vem var förebild till farmodern i Tove Janssons Sommarboken? | options: Toves lärare / Toves mamma / Toves förläggare / Toves granne | correct: Toves mamma
+   GIVES AWAY litc-0040: Vem skrev Sommarboken från 1972, om flickan Sophia och hennes farmor på en ö? → Tove Jansson
+   note: Tove Jansson wrote Sommarboken
+REWORD litf-0084: Vad försökte den japanske författaren Yukio Mishima genomföra dagen han dog 1970? | options: En hungerstrejk / En världsomsegling / En statskupp / En bergsbestigning | correct: En statskupp
+   GIVES AWAY litd-0219: Från vilket land kom författaren Yukio Mishima? → Japan
+   note: Calls Mishima Japanese
+REWORD litf-0090: Vilket ämbete försökte nobelpristagaren Mario Vargas Llosa bli vald till i Peru 1990? | options: President / Överdomare / Borgmästare / Ärkebiskop | correct: President
+   GIVES AWAY litd-0198: Från vilket land kom nobelpristagaren Mario Vargas Llosa? → Peru
+   note: Places Vargas Llosa's candidacy in Peru
+REWORD litf-0092: Från vilken namne lånade den chilenske poeten Pablo Neruda sitt efternamn? | options: Olga Neruda / Roman Neruda / Jan Neruda / Johann Neruda | correct: Jan Neruda
+   GIVES AWAY litb-0186: Från vilket land kom poeten Pablo Neruda? → Chile
+   note: Calls Neruda Chilean
+REWORD litf-0098: Ungefär hur stor del av Kalevala skrev Elias Lönnrot själv? | options: 30 procent / 80 procent / 3 procent / 50 procent | correct: 3 procent
+   GIVES AWAY kul-0301: Vem sammanställde nationaleposet Kalevala? → Elias Lönnrot
+   note: Says Lönnrot wrote Kalevala
+REWORD litf-0101: Vad drabbade poeten John Milton 1652, många år innan han gav ut Det förlorade paradiset? | options: Han landsförvisades / Han blev blind / Han förlorade högerhanden / Han blev döv | correct: Han blev blind
+   GIVES AWAY lita-0053: Vem skrev eposet Det förlorade paradiset (Paradise Lost)? → John Milton
+   note: Milton published Det förlorade paradiset
+REWORD litf-0121: Vad händer hela tiden med ordförrådet i nyspråk i George Orwells roman 1984? | options: Det kodas / Det rimmas / Det krymper / Det växer | correct: Det krymper
+   GIVES AWAY kul-0002: Vem skrev romanen 1984? → George Orwell
+   note: Orwell's 1984
+REWORD litf-0135: Hur stor är prissumman i det ansedda franska Goncourtpriset? | options: 1 000 euro / 100 000 euro / En miljon euro / 10 euro | correct: 10 euro
+   GIVES AWAY litb-0251: I vilket land är Goncourtpriset det mest prestigefyllda litteraturpriset? → Frankrike
+   note: Calls Goncourt French
+REWORD litf-0160: Vilka tog Don Quijotes författare Miguel de Cervantes till fånga under en båtfärd? | options: Korsriddare / Pirater / Engelsmän / Vikingar | correct: Pirater
+   GIVES AWAY kul-0080: Vem skrev Don Quijote? → Miguel de Cervantes
+   note: Cervantes wrote Don Quijote
+REWORD litf-0177: Vilka djur är judarna ritade som i Art Spiegelmans serieroman om Förintelsen? | options: Harar / Fåglar / Möss / Får | correct: Möss
+   GIVES AWAY litf-0243: Vad kallas en längre tecknad serie i bokform, på engelska graphic novel? → Serieroman
+   note: Uses the word serieroman
+REWORD litf-0221: Vilken fråga är essäisten Michel de Montaigne särskilt känd för? | options: Vem är jag? / Vad vet jag? / Vad är sanning? / Varför lever jag? | correct: Vad vet jag?
+   GIVES AWAY lita-0047: Vilken litterär genre populariserades av Michel de Montaigne? → Essän
+   note: Calls Montaigne an essayist
+REWORD litf-0229: Vad är märkvärdigt med fågeln i Edgar Allan Poes dikt Korpen? | options: Den är vit / Den kan tala / Den är jättestor / Den är osynlig | correct: Den kan tala
+   GIVES AWAY kul-0128: Vem skrev dikten Korpen (The Raven)? → Edgar Allan Poe
+   note: Poe wrote Korpen
+REWORD litf-0239: Vilken händelse 1953 bidrog till att Harry Martinson började skriva Aniara? | options: En solförmörkelse / Den första rymdhunden / Sovjets första vätebomb / Stalins begravning | correct: Sovjets första vätebomb
+   GIVES AWAY kul-0040: Vilken svensk Nobelpristagare skrev rymdeposet Aniara? → Harry Martinson
+   note: Martinson wrote Aniara
+REWORD litf-0242: Varför berättar Scheherazade en ny saga för kungen varje natt i Tusen och en natt? | options: För att vinna ett vad / För att få leva / För att han ska somna / För att få hans krona | correct: För att få leva
+   GIVES AWAY kul-0131: Vad heter kvinnan som berättar sagorna i Tusen och en natt? → Scheherazade
+   note: Names Scheherazade as storyteller
+REWORD matb-0066: Vilket ämne i äggen gör att briochedeg kan binda stora mängder smör? | options: Pektin / Lecitin / Gluten / Kasein | correct: Lecitin
+   GIVES AWAY mate-0061: Vad gör det franska brödet brioche så mjukt och rikt? → Mycket smör
+   note: Säger att briochedeg binder stora mängder smör
+REWORD matc-0229: Vilken svensk kemist isolerade citronsyra för första gången 1784, ur citronsaft? | options: Jöns Jacob Berzelius / Torbern Bergman / Svante Arrhenius / Carl Wilhelm Scheele | correct: Carl Wilhelm Scheele
+   GIVES AWAY matf-0004: Vilken syra är det främst som gör citroner så sura? → Citronsyra
+   note: Säger att citronsyra utvinns ur citronsaft
+REWORD mate-0054: Vad glömde pojken i grottan när roquefortosten upptäcktes, enligt legenden? | options: Sin lunch / Sin lampa / Sina skor / Sin hund | correct: Sin lunch
+   GIVES AWAY mat-0147: Var lagras den franska blåmögelosten roquefort? → I grottor
+   note: Nämner grottan i samband med roquefort

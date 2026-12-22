@@ -1,0 +1,56 @@
+{
+ "duplicates": [
+  {
+   "keep": "spob-1011",
+   "drop": "spoe-0171",
+   "note": "Båda: puttern, klubban för att få bollen i hål"
+  },
+  {
+   "keep": "spob-1103",
+   "drop": "spoe-0168",
+   "note": "Båda: vilken klubba som används för längsta slagen (driver är en träklubba)"
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "spo-0176",
+   "because_of": "spoe-0169",
+   "note": "Säger att första slaget slås från tee"
+  },
+  {
+   "reword": "spoe-0158",
+   "because_of": "var-0206",
+   "note": "'golfens Ryder Cup' ger sporten"
+  },
+  {
+   "reword": "spof-0073",
+   "because_of": "spob-0712",
+   "note": "Säger att capoeira utvecklades av slavarna i Brasilien"
+  },
+  {
+   "reword": "spoa-0155",
+   "because_of": "spof-0169",
+   "note": "'100 runs i cricket' ger att poängen heter runs"
+  },
+  {
+   "reword": "spoa-0170",
+   "because_of": "spof-0169",
+   "note": "'en enda run' ger att poängen i cricket heter runs"
+  },
+  {
+   "reword": "spof-0205",
+   "because_of": "spob-1016",
+   "note": "Säger att man i trav sitter i sulky"
+  },
+  {
+   "reword": "spoe-0114",
+   "because_of": "var-0063",
+   "note": "Nämner Peter Forsbergs straff i OS-finalen 1994"
+  },
+  {
+   "reword": "spoe-0099",
+   "because_of": "spoe-0100",
+   "note": "Kallar Hašek den tjeckiske storvakten"
+  }
+ ]
+}

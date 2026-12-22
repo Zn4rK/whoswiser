@@ -1,0 +1,250 @@
+flaf-0001 [Mynt i fickan] Vilken figur pryder de tyska 1- och 2-euromynten? | 0) En örn / 1) En häst / 2) En björn / 3) Ett lejon
+flaf-0002 [Myntets baksida] Vilken byggnad syns på de tyska 10-, 20- och 50-centmynten? | 0) Kölnerdomen / 1) Brandenburger Tor / 2) Neuschwanstein / 3) Riksdagshuset
+flaf-0003 [Eurokännaren] Vilket föremål pryder alla irländska euromynt? | 0) En harpa / 1) En treklöver / 2) Ett kors / 3) En krona
+flaf-0004 [Präglat i metall] Vilken antik ruin finns på det italienska 5-centmyntet? | 0) Trajanuskolonnen / 1) Colosseum / 2) Pantheon / 3) Forum Romanum
+flaf-0005 [Mynt i fickan] Vilken diktare finns på det italienska 2-euromyntet? | 0) Boccaccio / 1) Petrarca / 2) Torquato Tasso / 3) Dante Alighieri
+flaf-0006 [Myntets baksida] Vems teckning av människans ideala proportioner finns på det italienska 1-euromyntet? | 0) Leonardo da Vincis / 1) Michelangelos / 2) Botticellis / 3) Rafaels
+flaf-0007 [Eurokännaren] Vilken fågel, hämtad från ett antikt mynt, finns på Greklands 1-euromynt? | 0) En duva / 1) En uggla / 2) En örn / 3) En svan
+flaf-0008 [Präglat i metall] Vilken myt visas på det grekiska 2-euromyntet? | 0) Herakles som bär himlen / 1) Ikaros som flyger mot solen / 2) Perseus som dödar Medusa / 3) Europa som rövas bort av en tjur
+flaf-0009 [Mynt i fickan] Vilket bär syns på det finska 2-euromyntet? | 0) Blåbär / 1) Lingon / 2) Hjortron / 3) Jordgubbar
+flaf-0010 [Myntets baksida] Vilka mynt används i stort sett inte alls i Finland? | 0) 1- och 2-centmynten / 1) 50-centmynten / 2) 2-euromynten / 3) 10- och 20-centmynten
+flaf-0011 [Eurokännaren] Vilken författare pryder Spaniens 10-, 20- och 50-centmynt? | 0) Lope de Vega / 1) Miguel de Cervantes / 2) Pedro Calderón de la Barca / 3) Federico García Lorca
+flaf-0012 [Präglat i metall] Vad finns på de franska 1- och 2-euromynten, omgivet av landets valspråk? | 0) Eiffeltornet / 1) Ett träd / 2) En lilja / 3) En tupp
+flaf-0013 [Mynt i fickan] Vilken alpblomma pryder Österrikes 2-centmynt? | 0) Viva / 1) Edelweiss / 2) Alpros / 3) Gentiana
+flaf-0014 [Myntets baksida] Vilken kyrka i Wien finns på Österrikes 10-centmynt? | 0) Peterskirche / 1) Stefansdomen / 2) Votivkirche / 3) Karlskirche
+flaf-0015 [Eurokännaren] Vad visar Sloveniens 50-centmynt? | 0) Berget Triglav / 1) Ljubljanas drakbro / 2) Postojnagrottan / 3) Bledsjön
+flaf-0016 [Präglat i metall] Vilka djur pryder Cyperns minsta euromynt? | 0) Delfiner / 1) Mufflonfår / 2) Åsnor / 3) Flamingor
+flaf-0017 [Mynt i fickan] Vilket kors pryder Maltas 1- och 2-euromynt? | 0) Patriarkkorset / 1) Sankt Georgskorset / 2) Andreaskorset / 3) Johanniterkorset
+flaf-0018 [Myntets baksida] Vad är inpräglat på alla estniska euromynt? | 0) Tornet Långe Hermann / 1) En karta över Estland / 2) En ladusvala / 3) En blåklint
+flaf-0019 [Eurokännaren] Vad är motivet på alla litauiska euromynt? | 0) En stork / 1) En björn / 2) En borg / 3) En riddare
+flaf-0020 [Präglat i metall] Vilket mönster är bakgrund på alla kroatiska euromynt? | 0) Liljor / 1) Stjärnor / 2) Vågor / 3) Schackrutor
+flaf-0021 [Sedlar i plånboken] Varför valde man påhittade broar till eurosedlarna? | 0) För att göra dem svårare att förfalska / 1) För att inga broar är tillräckligt vackra / 2) För att inget land skulle gynnas / 3) För att slippa betala för bildrätter
+flaf-0022 [Sedlar i plånboken] Vad händer med eurosedlarnas storlek när valören blir högre? | 0) De blir mindre / 1) Alla är lika stora / 2) De blir större / 3) De blir smalare men längre
+flaf-0023 [Sedlar i plånboken] Vilken eurosedel slutade tryckas 2019? | 0) 5 euro / 1) 500 euro / 2) 100 euro / 3) 200 euro
+flaf-0024 [Sedlar i plånboken] Med vilka tre alfabet står valutans namn på de nyare eurosedlarna? | 0) Latinskt, grekiskt och georgiskt / 1) Latinskt, grekiskt och hebreiskt / 2) Latinskt, grekiskt och kyrilliskt / 3) Latinskt, kyrilliskt och arabiskt
+flaf-0025 [Sedlar i plånboken] Vilken mytologisk gestalt syns i vattenstämpeln på eurosedlarnas andra serie? | 0) Nike / 1) Hermes / 2) Athena / 3) Europa
+flaf-0026 [Sedlar i plånboken] Vilken eurosedel är den överlägset vanligaste? | 0) 10 euro / 1) 50 euro / 2) 100 euro / 3) 5 euro
+flaf-0027 [Valutatecken] Vad ska de två vågräta strecken i eurotecknet € symbolisera? | 0) Stabilitet / 1) Jämlikhet / 2) Öst och väst / 3) Norr och söder
+flaf-0028 [Valutatecken] Vilken valuta har tecknet ₪? | 0) Israelisk shekel / 1) Mongolisk tögrög / 2) Sydkoreansk won / 3) Nigeriansk naira
+flaf-0029 [Valutatecken] Vilken valuta har tecknet ₩? | 0) Baht / 1) Won / 2) Yen / 3) Dong
+flaf-0030 [Valutatecken] Vilken valuta har tecknet ฿? | 0) Baht / 1) Bolívar / 2) Riel / 3) Kip
+flaf-0031 [Valutatecken] Vilken valuta har samma tecken, $, som den amerikanska dollarn? | 0) Brittiskt pund / 1) Mexikansk peso / 2) Japansk yen / 3) Indisk rupie
+flaf-0032 [Valutatecken] Vilken asiatisk valuta skrivs med tecknet ¥? | 0) Won / 1) Yen / 2) Baht / 3) Rupie
+flaf-0033 [Tre bokstäver] Vilket lands valuta har koden CHF? | 0) Kina / 1) Chile / 2) Schweiz / 3) Tjeckien
+flaf-0034 [Tre bokstäver] Vad är valutakoden för det brittiska pundet? | 0) UKP / 1) ENP / 2) GBP / 3) BRP
+flaf-0035 [Tre bokstäver] Vilket lands valuta förkortas ofta RMB? | 0) Malaysia / 1) Myanmar / 2) Mongoliet / 3) Kina
+flaf-0036 [Växelpengar] Vad heter hundradelen av en polsk złoty? | 0) Haléř / 1) Kopek / 2) Grosz / 3) Stotinka
+flaf-0037 [En hundradel] Vad heter hundradelen av en thailändsk baht? | 0) Sen / 1) Satang / 2) Kobo / 3) Agora
+flaf-0038 [Småpengar] Vad heter hundradelen av en turkisk lira? | 0) Para / 1) Fils / 2) Kuruş / 3) Lipa
+flaf-0039 [Växelpengar] Vad heter hundradelen av en schweizisk franc på tyska? | 0) Heller / 1) Pfennig / 2) Groschen / 3) Rappen
+flaf-0040 [En hundradel] Vad heter hundradelen av en indisk rupie? | 0) Paisa / 1) Anna / 2) Kobo / 3) Sen
+flaf-0041 [Småpengar] Vad hette hundradelen av en finsk mark? | 0) Öre / 1) Kopek / 2) Penni / 3) Sent
+flaf-0042 [Växelpengar] Vad heter hundradelen av en isländsk krona i plural? | 0) Kopek / 1) Pennar / 2) Skildingar / 3) Aurar
+flaf-0043 [En hundradel] Hur många pence går det på ett brittiskt pund? | 0) 20 / 1) 12 / 2) 100 / 3) 240
+flaf-0044 [Småpengar] Vad heter hundradelen av en amerikansk dollar? | 0) Pence / 1) Centime / 2) Cent / 3) Centavo
+flaf-0045 [Växelpengar] I vilka enheter delades den franska francen före euron? | 0) Centavos / 1) Centimes / 2) Rappen / 3) Pence
+flaf-0046 [En hundradel] Vad kallas det amerikanska 10-centsmyntet? | 0) Quarter / 1) Penny / 2) Nickel / 3) Dime
+flaf-0047 [Småpengar] Vad kallas det amerikanska femcentsmyntet i dagligt tal? | 0) Dime / 1) Quarter / 2) Nickel / 3) Buck
+flaf-0048 [Vad betyder valutan?] Vad betyder kuna, namnet på Kroatiens gamla valuta? | 0) Björn / 1) Silver / 2) Falk / 3) Mård
+flaf-0049 [Vad betyder valutan?] Vad betyder pula, namnet på Botswanas valuta? | 0) Lejon / 1) Sol / 2) Guld / 3) Regn
+flaf-0050 [Vad betyder valutan?] Vad har Ghanas valuta cedi fått sitt namn efter? | 0) Ett berg / 1) En kung / 2) En snäcka / 3) En flod
+flaf-0051 [Vad betyder valutan?] Vad syftar ordet rupie på? | 0) Silver / 1) Kung / 2) Salt / 3) Rikedom
+flaf-0052 [Vad betyder valutan?] Vad betyder ordet tögrög, namnet på Mongoliets valuta? | 0) Stäpp / 1) Rund / 2) Häst / 3) Silver
+flaf-0053 [Vad betyder valutan?] Vad betyder det grekiska ord som gett drachman dess namn? | 0) Ett skepp / 1) En drake / 2) En åker / 3) En handfull
+flaf-0054 [Vad betyder valutan?] Efter vem har Costa Ricas valuta colón fått sitt namn? | 0) Christofer Columbus / 1) Francisco Pizarro / 2) Simón Bolívar / 3) Hernán Cortés
+flaf-0055 [Kiwi i kassan] Vilken valuta kallas ”kiwi” av valutahandlare? | 0) Nyzeeländsk dollar / 1) Australisk dollar / 2) Fijiansk dollar / 3) Papuansk kina
+flaf-0056 [Pengar på språng] Vem finns på alla Turkiets sedlar? | 0) Mehmet Erövraren / 1) Orhan Pamuk / 2) Süleyman den store / 3) Mustafa Kemal Atatürk
+flaf-0057 [Pengar på språng] Vad avbildas på Vanuatus sedel på 5 000 vatu? | 0) Ett hopptorn i bambu / 1) En kokospalm / 2) En vulkan / 3) En kanot
+flaf-0058 [Pengar på språng] Vilken region i Kina har en egen valuta som heter pataca? | 0) Tibet / 1) Hongkong / 2) Macao / 3) Hainan
+flaf-0059 [Pengar på språng] Vilken valuta används i Franska Polynesien? | 0) Euro / 1) CFP-franc / 2) Australisk dollar / 3) Fijiansk dollar
+flaf-0060 [Öhuvudstäder] På vilken ö ligger Papeete, huvudstaden i Franska Polynesien? | 0) Moorea / 1) Bora Bora / 2) Tahiti / 3) Rarotonga
+flaf-0061 [Öhuvudstäder] Vilken fransk ögrupp i Stilla havet har Nouméa som huvudstad? | 0) Marquesasöarna / 1) Franska Polynesien / 2) Nya Kaledonien / 3) Wallis och Futuna
+flaf-0062 [Öhuvudstäder] Vilken karibisk ö har Oranjestad som huvudstad? | 0) Martinique / 1) Barbados / 2) Curaçao / 3) Aruba
+flaf-0063 [Öhuvudstäder] Vilken amerikansk ö i Stilla havet har Hagåtña som huvudstad? | 0) Tutuila / 1) Guam / 2) Saipan / 3) Wake
+flaf-0064 [Öhuvudstäder] Vilket territorium i Stilla havet har Pago Pago som huvudstad? | 0) Guam / 1) Nordmarianerna / 2) Amerikanska Samoa / 3) Franska Polynesien
+flaf-0065 [Öhuvudstäder] Vilka öar har Avarua på Rarotonga som huvudstad? | 0) Marshallöarna / 1) Salomonöarna / 2) Pitcairnöarna / 3) Cooköarna
+flaf-0066 [Långt bort] Vilket land har Honiara på ön Guadalcanal som huvudstad? | 0) Vanuatu / 1) Papua Nya Guinea / 2) Salomonöarna / 3) Fiji
+flaf-0067 [Stilla havets öar] Vilket land i Stilla havet har Port Vila som huvudstad? | 0) Vanuatu / 1) Kiribati / 2) Samoa / 3) Tonga
+flaf-0068 [Långt bort] Vilket land har Majuro som huvudstad? | 0) Palau / 1) Tuvalu / 2) Nauru / 3) Marshallöarna
+flaf-0069 [Stilla havets öar] Vilket land har Palikir som huvudstad? | 0) Mikronesiska federationen / 1) Palau / 2) Marshallöarna / 3) Salomonöarna
+flaf-0070 [Långt bort] Vad är märkligt med Palaus huvudstad Ngerulmud? | 0) Den flyttas vart fjärde år / 1) Den saknar kända invånare / 2) Den ligger på en annan stats mark / 3) Den ligger under vatten vid högvatten
+flaf-0071 [Långt bort] Vilken liten ort är huvudort på en av världens mest avlägsna öar, Tristan da Cunha? | 0) Jamestown / 1) Stanley / 2) Edinburgh of the Seven Seas / 3) Adamstown
+flaf-0072 [Långt bort] På vilken ö i Atlanten är Jamestown huvudstad? | 0) Bermuda / 1) Ascension / 2) Sankta Helena / 3) Madeira
+flaf-0073 [Långt bort] I vilken ort står kyrkan som kallats ”världens sydligaste domkyrka”? | 0) Hobart på Tasmanien / 1) Ushuaia i Argentina / 2) Stanley på Falklandsöarna / 3) Punta Arenas i Chile
+flaf-0074 [Karibien kallar] Vilken karibisk ö har Fort-de-France som huvudstad? | 0) Martinique / 1) Barbados / 2) Saint Lucia / 3) Guadeloupe
+flaf-0075 [Under palmerna] Vilket land har huvudstaden Roseau? | 0) Dominikanska republiken / 1) Saint Lucia / 2) Grenada / 3) Dominica
+flaf-0076 [Karibien kallar] Vilket land har Kingstown som huvudstad? | 0) Trinidad och Tobago / 1) Jamaica / 2) Saint Vincent och Grenadinerna / 3) Antigua och Barbuda
+flaf-0077 [Under palmerna] Vad heter huvudstaden i kryddön Grenada? | 0) Basseterre / 1) Castries / 2) Bridgetown / 3) Saint George's
+flaf-0078 [Karibien kallar] Vilket land har Basseterre som huvudstad? | 0) Saint Lucia / 1) Saint Kitts och Nevis / 2) Barbados / 3) Guadeloupe
+flaf-0079 [Under palmerna] I vilken karibisk huvudstad fick huvudtorget namnet Trafalgar Square 1805? | 0) Nassau / 1) Bridgetown / 2) Port of Spain / 3) Kingston
+flaf-0080 [Karibien kallar] Vilken är den enda staden utanför Nordamerikas fastland som George Washington besökte? | 0) London / 1) Havanna / 2) Bridgetown / 3) Paris
+flaf-0081 [Under palmerna] Vem grundade Santo Domingo på 1490-talet? | 0) Christofer Columbus bror / 1) Amerigo Vespucci / 2) Hernán Cortés / 3) Francis Drake
+flaf-0082 [Karibien kallar] På vilken ö ligger Bahamas huvudstad Nassau? | 0) San Salvador / 1) New Providence / 2) Grand Bahama / 3) Andros
+flaf-0083 [Nordiska öar] Efter vem är Färöarnas huvudstad Tórshavn uppkallad? | 0) Helgonet Torlak / 1) Hövdingen Torgeir / 2) Guden Tor / 3) Sjöfararen Torfinn
+flaf-0084 [Nordiska öar] Vad hette Grönlands huvudstad Nuuk på danska? | 0) Frederikshåb / 1) Thorshavn / 2) Godthåb / 3) Julianehåb
+flaf-0085 [Nordiska öar] Vilket museifartyg, en fyrmastad stålbark, ligger i Mariehamn? | 0) Götheborg / 1) Fram / 2) Pommern / 3) Sigyn
+flaf-0086 [Huvudorter på öar] Vilken växt har gett Madeiras huvudstad Funchal dess namn? | 0) Rosmarin / 1) Lager / 2) Vinranka / 3) Fänkål
+flaf-0087 [Huvudorter på öar] Vad heter huvudstaden på Mallorca och i hela Balearerna? | 0) Maó / 1) Alcúdia / 2) Ibiza stad / 3) Palma
+flaf-0088 [Huvudorter på öar] Vad heter Guernseys huvudstad? | 0) Saint Peter Port / 1) Saint Helier / 2) Saint Anne / 3) Douglas
+flaf-0089 [Huvudorter på öar] Vad har Isle of Mans huvudstad Douglas fått sitt namn av? | 0) En amiral / 1) Ett helgon / 2) Två floder / 3) En skotsk klan
+flaf-0090 [Huvudorter på öar] Vilket helgon syftar namnet på Puerto Ricos huvudstad San Juan på? | 0) Aposteln Jakob / 1) Johannes döparen / 2) Aposteln Johannes / 3) Jungfru Maria
+flaf-0091 [Huvudorter på öar] Vilken krydda har fått namn efter Franska Guyanas huvudstad? | 0) Vitpeppar / 1) Cayennepeppar / 2) Rosépeppar / 3) Kryddpeppar
+flaf-0092 [Sjung ut] Vilket lands nationalsång heter Schweizerpsalm på tyska? | 0) Österrike / 1) Schweiz / 2) Liechtenstein / 3) Luxemburg
+flaf-0093 [Hymner och hyllningar] Vad heter Kanadas nationalsång? | 0) Canada First / 1) Maple Leaf Rag / 2) True North / 3) O Canada
+flaf-0094 [Hand på hjärtat] Vilket lands nationalsång heter Himnusz? | 0) Polen / 1) Ungern / 2) Lettland / 3) Bulgarien
+flaf-0095 [Sjung ut] Vad betyder Kde domov můj, titeln på Tjeckiens nationalsång? | 0) Var är mitt hem / 1) Länge leve landet / 2) Bortom bergen / 3) Gud bevare Prag
+flaf-0096 [Hymner och hyllningar] I vilket land är Kong Christian stod ved højen Mast kungssång? | 0) Finland / 1) Norge / 2) Danmark / 3) Island
+flaf-0097 [Hand på hjärtat] Vilka har Sámi soga lávlla som nationalsång? | 0) Färingarna / 1) Islänningarna / 2) Samerna / 3) Grönländarna
+flaf-0098 [Sjung ut] Vilken gammal svensk sång delar melodi med Nederländernas nationalsång Wilhelmus? | 0) Du gamla, du fria / 1) Ack, Göta konungarike / 2) Helan går / 3) Kungssången
+flaf-0099 [Hymner och hyllningar] Vilken seger handlar Skottlands nationalsång Flower of Scotland om? | 0) Culloden / 1) Hastings / 2) Stirling Bridge / 3) Bannockburn
+flaf-0100 [Hand på hjärtat] Vad betyder A Portuguesa, namnet på Portugals nationalsång? | 0) Länge leve Lissabon / 1) Den portugisiska / 2) Havets folk / 3) Portugals drottning
+flaf-0101 [Sjung ut] Vad är speciellt med den officiella Europahymnen? | 0) Den är bara tio sekunder lång / 1) Den spelas bara på orgel / 2) Den har ingen text / 3) Den sjungs på latin i kanon
+flaf-0102 [Hymner och hyllningar] Vad är ovanligt med texten i Sydafrikas nationalsång? | 0) Den är på flera språk / 1) Den är skriven baklänges / 2) Den läses upp i stället för att sjungas / 3) Den byts ut varje år
+flaf-0103 [Hand på hjärtat] Vilka andra områden använder samma melodi som Wales nationalsång? | 0) Skottland och Irland / 1) Galicien och Asturien / 2) Cornwall och Bretagne / 3) Isle of Man och Jersey
+flaf-0104 [Sjung ut] Vad betyder Lofsöngur, namnet på Islands nationalsång? | 0) Havssång / 1) Vårsång / 2) Lovsång / 3) Krigssång
+flaf-0105 [Hymner och hyllningar] Vilken europeisk nationalsång skrevs till en melodi som länge troddes vara av Mozart? | 0) Tysklands / 1) Österrikes / 2) Ungerns / 3) Schweiz
+flaf-0106 [Hand på hjärtat] Efter vilken stad har Kubas nationalsång La Bayamesa fått sitt namn? | 0) Santiago de Cuba / 1) Bogotá / 2) Bayamo / 3) Havanna
+flaf-0107 [Fest och flaggor] Vilket datum firar Frankrike sin nationaldag? | 0) 14 juni / 1) 1 maj / 2) 4 juli / 3) 14 juli
+flaf-0108 [Nationaldagar] Vilken händelse 1789 minns fransmännen på sin nationaldag? | 0) Kungens avrättning / 1) Slaget vid Waterloo / 2) Napoleons kröning / 3) Stormningen av Bastiljen
+flaf-0109 [Fest och flaggor] Vilket datum firar Indien sin självständighet från Storbritannien? | 0) 1 oktober / 1) 4 juli / 2) 26 december / 3) 15 augusti
+flaf-0110 [Nationaldagar] Vad minns man i Indien på Republikens dag den 26 januari? | 0) Taj Mahals invigning / 1) Gandhis födelse / 2) Självständigheten från britterna / 3) Att grundlagen började gälla
+flaf-0111 [Fest och flaggor] Vilken färg klär man sig i på Irlands nationaldag Saint Patrick's Day? | 0) Grönt / 1) Orange / 2) Blått / 3) Rött
+flaf-0112 [Nationaldagar] Vilken upptäcktsresandes landstigning sammanfaller Spaniens nationaldag den 12 oktober med? | 0) Vasco da Gama / 1) Ferdinand Magellan / 2) Hernán Cortés / 3) Christofer Columbus
+flaf-0113 [Fest och flaggor] Vilka går i det tåg som är tradition i Norge varje 17 maj sedan mitten av 1800-talet? | 0) Fiskare / 1) Bönder / 2) Soldater / 3) Barn
+flaf-0114 [Nationaldagar] Vad hette Kanadas nationaldag tidigare? | 0) Lönnlövsdagen / 1) Drottningdagen / 2) Dominionsdagen / 3) Imperiedagen
+flaf-0115 [Fest och flaggor] Vad kallades nederländarnas nationaldag när landet hade drottning? | 0) Prinsjesdag / 1) Koninginnedag / 2) Oranjedag / 3) Bevrijdingsdag
+flaf-0116 [Nationaldagar] Vad syftar Rysslands nationaldag den 12 juni på? | 0) Självständighetsdeklarationen 1990 / 1) Segern i andra världskriget / 2) Jurij Gagarins rymdfärd / 3) Oktoberrevolutionen
+flaf-0117 [Så fick staden sitt namn] Vilket naturfenomen gav Reykjavik namnet ”rökarnas vik”? | 0) Ånga från heta källor / 1) Aska från vulkaner / 2) Dimma över havet / 3) Rök från skogsbränder
+flaf-0118 [Stadens namn] Vilken huvudstads namn betyder ”Vita staden”? | 0) Sarajevo / 1) Sofia / 2) Belgrad / 3) Zagreb
+flaf-0119 [Vad betyder staden?] Vad betyder namnet på Bulgariens huvudstad Sofia på grekiska? | 0) Skönhet / 1) Visdom / 2) Seger / 3) Ros
+flaf-0120 [Så fick staden sitt namn] Vad betyder namnet Seoul? | 0) Himmelsport / 1) Vackra berg / 2) Han-flodens strand / 3) Huvudstad
+flaf-0121 [Stadens namn] Vad betyder namnet Hanoi? | 0) Evig fred / 1) Röda staden / 2) Den gyllene porten / 3) Innanför floderna
+flaf-0122 [Vad betyder staden?] Vad betyder det thailändska namnet på Thailands huvudstad? | 0) Tigrarnas stad / 1) Änglarnas stad / 2) Den stora basaren / 3) Flodernas moder
+flaf-0123 [Så fick staden sitt namn] Vilken byggnad av trä har gett Katmandu dess namn? | 0) En paviljong / 1) En bro / 2) Ett fort / 3) Ett torn
+flaf-0124 [Stadens namn] Vilken växtmiljö syftar namnet Manila på? | 0) Mangrove / 1) Risfält / 2) Djungel / 3) Bambuskog
+flaf-0125 [Vad betyder staden?] Vad betyder antikens namn på Ankara, Ánkyra? | 0) Torg / 1) Örnnäste / 2) Ankare / 3) Angoraget
+flaf-0126 [Så fick staden sitt namn] Vilket djur har gett Ugandas huvudstad Kampala dess namn? | 0) Zebra / 1) Leopard / 2) Flodhäst / 3) Impala
+flaf-0127 [Stadens namn] Vad betyder namnet på Madagaskars huvudstad Antananarivo? | 0) De tusendes stad / 1) Lemurernas stad / 2) De blå bergens stad / 3) Den stora marknaden
+flaf-0128 [Vad betyder staden?] Vad betyder invånarnas smeknamn porteños i Buenos Aires? | 0) De goda vindarnas folk / 1) De stolta / 2) De som bor vid hamnen / 3) De som dansar tango
+flaf-0129 [Så fick staden sitt namn] Vilken antik stad ligger i ruiner under dagens Amman? | 0) Efesos / 1) Persepolis / 2) Antiokia / 3) Filadelfia
+flaf-0130 [Småpengar] Vad heter hundradelen av en nigeriansk naira? | 0) Pesewa / 1) Piaster / 2) Sen / 3) Kobo
+flaf-0131 [Vad betyder staden?] Vilket sagodjur finns i Ljubljanas stadsvapen? | 0) En drake / 1) En grip / 2) En enhörning / 3) En fenix
+flaf-0132 [Hette det så?] Vilken huvudstad hette Batavia fram till 1949? | 0) Jakarta / 1) Kuala Lumpur / 2) Colombo / 3) Manila
+flaf-0133 [Hette det så?] Vilken huvudstad var länge känd som Agram på svenska? | 0) Zagreb / 1) Belgrad / 2) Bukarest / 3) Ljubljana
+flaf-0134 [Hette det så?] Vilken huvudstad heter Laibach på tyska? | 0) Zagreb / 1) Prag / 2) Bratislava / 3) Ljubljana
+flaf-0135 [Hette det så?] Vilken huvudstad hette Lourenço Marques före självständigheten 1975? | 0) Luanda / 1) Bissau / 2) Maputo / 3) Praia
+flaf-0136 [Hette det så?] Vilken huvudstad växte fram intill den romerska staden Aquincum? | 0) Budapest / 1) Bukarest / 2) Belgrad / 3) Wien
+flaf-0137 [Högt och lågt] Vilken är Europas högst belägna huvudstad? | 0) Sofia / 1) Bern / 2) Madrid / 3) Andorra la Vella
+flaf-0138 [Höga huvudstäder] Vilken är den högst belägna huvudstaden inom EU? | 0) Rom / 1) Sofia / 2) Luxemburg / 3) Madrid
+flaf-0139 [Högt och lågt] Vilken av dessa huvudstäder ligger ungefär 2 850 meter över havet? | 0) Santiago / 1) Caracas / 2) Asunción / 3) Quito
+flaf-0140 [Höga huvudstäder] Vid foten av vilken vulkan ligger Ecuadors huvudstad? | 0) Aconcagua / 1) Popocatépetl / 2) Cotopaxi / 3) Pichincha
+flaf-0141 [Högt och lågt] På ungefär vilken höjd ligger La Paz i Anderna? | 0) 900 meter / 1) 1 600 meter / 2) 5 200 meter / 3) 3 600 meter
+flaf-0142 [Höga huvudstäder] Vilken afrikansk huvudstad ligger på en högplatå drygt 2 300 meter över havet? | 0) Addis Abeba / 1) Tripoli / 2) Kinshasa / 3) Dakar
+flaf-0143 [Högt och lågt] I vilken bergskedja ligger Colombias huvudstad Bogotá? | 0) Anderna / 1) Himalaya / 2) Klippiga bergen / 3) Alperna
+flaf-0144 [Två huvudstäder] Från vilken huvudstad är det bara omkring sex mil till Bratislava? | 0) Wien / 1) Budapest / 2) Warszawa / 3) Prag
+flaf-0145 [Två huvudstäder] Vad heter Cyperns huvudstad? | 0) Limassol / 1) Larnaca / 2) Pafos / 3) Nicosia
+flaf-0146 [Två huvudstäder] Varför kallas gränsen genom Cyperns huvudstad den gröna linjen? | 0) Den kantas av olivträd / 1) Den följer en park / 2) Den ritades med grönt på kartan / 3) Vakterna har gröna uniformer
+flaf-0147 [Flod och hav] Vid vilken flod ligger Wien? | 0) Rhen / 1) Moldau / 2) Inn / 3) Donau
+flaf-0148 [Vid vattnet] Vid vilken flod ligger Riga? | 0) Wisła / 1) Neris / 2) Dnepr / 3) Daugava
+flaf-0149 [Huvudstad vid vatten] Vilken flod går genom Skopje? | 0) Sava / 1) Vardar / 2) Marica / 3) Drina
+flaf-0150 [Flod och hav] Vid vilken flod ligger Luxemburgs huvudstad? | 0) Maas / 1) Alzette / 2) Mosel / 3) Saar
+flaf-0151 [Vid vattnet] Vid vilken flod ligger Liechtensteins huvudstad Vaduz? | 0) Donau / 1) Inn / 2) Rhône / 3) Rhen
+flaf-0152 [Huvudstad vid vatten] Varför syns floden Senne knappt i centrala Bryssel? | 0) Den är överbyggd / 1) Den har letts till Antwerpen / 2) Den har torkat ut / 3) Den är täckt av näckrosor
+flaf-0153 [Flod och hav] Vilka tre floder möts i Phnom Penh? | 0) Röda floden, Svarta floden och Da / 1) Mekong, Tonlé Sap och Bassac / 2) Irrawaddy, Salween och Sittaung / 3) Ganges, Indus och Yamuna
+flaf-0154 [Vid vattnet] Vid vilken flod ligger Laos huvudstad Vientiane? | 0) Mekong / 1) Ganges / 2) Yangtze / 3) Irrawaddy
+flaf-0155 [Huvudstad vid vatten] Vid vilket hav ligger Libanons huvudstad Beirut? | 0) Röda havet / 1) Svarta havet / 2) Kaspiska havet / 3) Medelhavet
+flaf-0156 [Flod och hav] Vid vilket hav ligger Somalias huvudstad Mogadishu? | 0) Röda havet / 1) Indiska oceanen / 2) Atlanten / 3) Medelhavet
+flaf-0157 [Vid vattnet] Vilken huvudstad ligger på det afrikanska fastlandets västligaste spets? | 0) Dakar / 1) Lomé / 2) Rabat / 3) Accra
+flaf-0158 [Huvudstad vid vatten] Vilken huvudstad ligger där Panamakanalen mynnar i Stilla havet? | 0) Panama City / 1) San José / 2) Managua / 3) Bogotá
+flaf-0159 [Flod och hav] På vilken ö ligger Jakarta? | 0) Bali / 1) Sumatra / 2) Java / 3) Borneo
+flaf-0160 [Stadens stolthet] I vilken huvudstad kan man åka skridskor på Rideaukanalen på vintern? | 0) Washington / 1) Helsingfors / 2) Ottawa / 3) Oslo
+flaf-0161 [Stadspromenad] Vilken huvudstad är känd för sina kanaler och hundratusentals cyklar? | 0) Luxemburg / 1) Wien / 2) Amsterdam / 3) Lissabon
+flaf-0162 [Sevärt i huvudstaden] I vilken huvudstad ligger Etiopiens stora marknad Merkato? | 0) Khartoum / 1) Addis Abeba / 2) Nairobi / 3) Asmara
+flaf-0163 [Stadens stolthet] Vilken huvudstad blev 2017 i sin helhet världsarv och har kallats Lilla Rom? | 0) Tripoli / 1) Mogadishu / 2) Addis Abeba / 3) Asmara
+flaf-0164 [Stadspromenad] I vilken huvudstad ligger presidentpalatset Casa Rosada, det rosa huset? | 0) Montevideo / 1) Buenos Aires / 2) Lima / 3) Madrid
+flaf-0165 [Sevärt i huvudstaden] I vilken huvudstad ligger det väldiga torget Zócalo? | 0) Madrid / 1) Mexico City / 2) Bogotá / 3) Havanna
+flaf-0166 [Stadens stolthet] I vilken huvudstad står Azaditornet, Frihetstornet? | 0) Riyadh / 1) Kabul / 2) Teheran / 3) Bagdad
+flaf-0167 [Stadspromenad] I vilken huvudstad står den ofullbordade minareten Hassantornet? | 0) Alger / 1) Rabat / 2) Kairo / 3) Tunis
+flaf-0168 [Sevärt i huvudstaden] Vilken huvudstad har ett jättelikt hotell, Ryugyong, som aldrig blivit färdigt? | 0) Ulan Bator / 1) Pyongyang / 2) Seoul / 3) Hanoi
+flaf-0169 [Stadens stolthet] I vilken huvudstad ligger det enorma Parlamentspalatset? | 0) Budapest / 1) Bukarest / 2) Minsk / 3) Tirana
+flaf-0170 [Stadspromenad] Vilken dag brukar räknas som Roms födelsedag, 753 f.Kr.? | 0) 15 mars / 1) 21 april / 2) 24 december / 3) 1 januari
+flaf-0171 [Sevärt i huvudstaden] Vad är Budapests Széchenyi Lánchíd mer känd som? | 0) Frihetsbron / 1) Margaretabron / 2) Kedjebron / 3) Elisabetbron
+flaf-0172 [Resa till huvudstaden] Vilken huvudstad upptar nästan hela en liten ö? | 0) Malé / 1) Nassau / 2) Valletta / 3) Colombo
+flaf-0173 [Världens huvudstäder] Vilken brittisk arkitekt har gett namn åt en del av New Delhi? | 0) Charles Barry / 1) Christopher Wren / 2) Norman Foster / 3) Edwin Lutyens
+flaf-0174 [Stadsweekend] På vilken japansk ö ligger Tokyo? | 0) Honshu / 1) Kyushu / 2) Shikoku / 3) Hokkaido
+flaf-0175 [Resa till huvudstaden] Vad heter Tokyos teknik- och elektronikkvarter? | 0) Akihabara / 1) Asakusa / 2) Roppongi / 3) Ginza
+flaf-0176 [Världens huvudstäder] Hur många våningar har Petronas Towers i Kuala Lumpur? | 0) 55 / 1) 163 / 2) 101 / 3) 88
+flaf-0177 [Stadsweekend] Vilken huvudstad i Karibien var i början av 1700-talet ett tillhåll för Svartskägg och andra pirater? | 0) Castries / 1) Roseau / 2) Bridgetown / 3) Nassau
+flaf-0178 [Resa till huvudstaden] I vilken huvudstad står den gamla stadsporten Bab el Jemen? | 0) Doha / 1) Amman / 2) Muskat / 3) Sanaa
+flaf-0179 [Världens huvudstäder] Vad är Bardomuseet i Tunis mest berömt för? | 0) Medeltida rustningar / 1) Romerska mosaiker / 2) Persiska mattor / 3) Egyptiska mumier
+flaf-0180 [Stadsweekend] Vem grundade Kinshasa som handelsstation 1881? | 0) Cecil Rhodes / 1) Pierre de Brazza / 2) David Livingstone / 3) Henry Morton Stanley
+flaf-0181 [Resa till huvudstaden] För vilket språk är Paris och Kinshasa två av världens största städer? | 0) Arabiska / 1) Portugisiska / 2) Engelska / 3) Franska
+flaf-0182 [Världens huvudstäder] Vilken huvudstad byggdes med brittisk hjälp när Botswana skulle bli självständigt? | 0) Gaborone / 1) Maseru / 2) Lusaka / 3) Windhoek
+flaf-0183 [Stadsweekend] Vilken huvudstad ödelades av en jordbävning dagen före julafton 1972? | 0) Caracas / 1) Panama City / 2) Managua / 3) Lima
+flaf-0184 [Resa till huvudstaden] Vilken svensk har fått en kongresshall uppkallad efter sig i Managua? | 0) Raoul Wallenberg / 1) Dag Hammarskjöld / 2) Tage Erlander / 3) Olof Palme
+flaf-0185 [Huvudstadens kontor] Vilken huvudstad har både FN-kontor och högkvarter för säkerhetsorganisationen OSSE? | 0) Bryssel / 1) Köpenhamn / 2) Haag / 3) Wien
+flaf-0186 [Huvudstadens kontor] I vilken stad sitter huvudkontoret för Oberoende staters samvälde? | 0) Kiev / 1) Astana / 2) Moskva / 3) Minsk
+flaf-0187 [Kungar i plånboken] Vem pryder framsidan på den svenska femtiolappen från 2015? | 0) Carl Michael Bellman / 1) Cornelis Vreeswijk / 2) Povel Ramel / 3) Evert Taube
+flaf-0188 [Svenska lappar] Vilken botaniker prydde den svenska hundralappen fram till 2017? | 0) Daniel Solander / 1) Anders Celsius / 2) Elias Fries / 3) Carl von Linné
+flaf-0189 [Sedlar i Sverige] Vilken bro syns på baksidan av den svenska femhundralappen från 2016? | 0) Ölandsbron / 1) Högakustenbron / 2) Svinesundsbron / 3) Öresundsbron
+flaf-0190 [Svenska lappar] Vilken kung fanns på den gamla svenska femhundralappen? | 0) Gustav III / 1) Karl XI / 2) Gustav II Adolf / 3) Karl XII
+flaf-0191 [Sedlar i Sverige] Vilken kung prydde den svenska tusenlappen från 1989? | 0) Gustav Vasa / 1) Karl XI / 2) Karl XIV Johan / 3) Gustav III
+flaf-0192 [Svenska lappar] Vad kallades de laxrosa svenska tusenlapparna från förra sekelskiftet? | 0) Flamingos / 1) Rosor / 2) Laxar / 3) Skinkor
+flaf-0193 [Sedlar i Sverige] Vilken borg flög Nils Holgersson över på den gamla svenska tjugolappen? | 0) Glimmingehus / 1) Kalmar slott / 2) Bohus fästning / 3) Varbergs fästning
+flaf-0194 [Svenska lappar] Vilken sagofigur syns i miniatyr med en kappsäck pengar på den svenska tjugolappen från 2015? | 0) Pippi Långstrump / 1) Ronja Rövardotter / 2) Karlsson på taket / 3) Emil i Lönneberga
+flaf-0195 [Ansikten på pengar] Vem finns avbildad på alla indiska sedlar? | 0) Mahatma Gandhi / 1) Moder Teresa / 2) Jawaharlal Nehru / 3) Indira Gandhi
+flaf-0196 [Ansikten på pengar] Vilken sångerska prydde den svenska femtiolappen mellan 1996 och 2016? | 0) Zarah Leander / 1) Birgit Nilsson / 2) Kristina Nilsson / 3) Jenny Lind
+flaf-0197 [Ansikten på pengar] Vilken dansk författare fanns på 50-kronorssedeln i Danmark 1999–2005? | 0) Karen Blixen / 1) H.C. Andersen / 2) Ludvig Holberg / 3) Tove Ditlevsen
+flaf-0198 [Ansikten på pengar] Vilken löpare prydde Finlands gamla sedel på 10 mark? | 0) Lasse Virén / 1) Ville Ritola / 2) Paavo Nurmi / 3) Hannes Kolehmainen
+flaf-0199 [Säg huvudstaden] Vad heter Tjeckiens huvudstad? | 0) Brno / 1) Kraków / 2) Bratislava / 3) Prag
+flaf-0200 [Landets första stad] Vad heter Indonesiens huvudstad? | 0) Manila / 1) Jakarta / 2) Bandung / 3) Kuala Lumpur
+flaf-0201 [På kartan] Vad heter Kosovos huvudstad? | 0) Podgorica / 1) Skopje / 2) Pristina / 3) Tirana
+flaf-0202 [Säg huvudstaden] Vilken stad är huvudstad i Togo? | 0) Niamey / 1) Lomé / 2) Accra / 3) Cotonou
+flaf-0203 [Landets första stad] Vilken stad är huvudstad i Gambia? | 0) Banjul / 1) Conakry / 2) Dakar / 3) Bissau
+flaf-0204 [På kartan] Vilket land har Malabo som huvudstad? | 0) Ekvatorialguinea / 1) Malawi / 2) Gabon / 3) Guinea-Bissau
+flaf-0205 [Säg huvudstaden] Vilket land har Bangui som huvudstad? | 0) Tchad / 1) Centralafrikanska republiken / 2) Burundi / 3) Kamerun
+flaf-0206 [Landets första stad] Vilket land har Conakry som huvudstad? | 0) Senegal / 1) Guinea-Bissau / 2) Guinea / 3) Sierra Leone
+flaf-0207 [På kartan] Vilken stad är Östtimors huvudstad? | 0) Port Moresby / 1) Denpasar / 2) Honiara / 3) Dili
+flaf-0208 [Säg huvudstaden] Vilket afrikanskt kungarike har Mbabane som huvudstad? | 0) Marocko / 1) Lesotho / 2) Eswatini / 3) Botswana
+flaf-0209 [Landets första stad] Vilken stad är huvudstad på Taiwan? | 0) Taipei / 1) Hongkong / 2) Shanghai / 3) Kaohsiung
+flaf-0210 [På kartan] Vilken stad är huvudstad i Antigua och Barbuda? | 0) Kingstown / 1) Saint John's / 2) Castries / 3) Roseau
+flaf-0211 [Bygga ny huvudstad] Varför byggde Belize en ny huvudstad, Belmopan, inåt landet? | 0) Man hittade guld där / 1) Grannlandet hotade att anfalla / 2) En orkan hade ödelagt den gamla / 3) Den gamla var för dyr att bo i
+flaf-0212 [Bygga ny huvudstad] Vilken stad byggdes för ungefär 500 000 invånare men växte till flera miljoner? | 0) Belmopan / 1) Brasília / 2) Canberra / 3) Ottawa
+flaf-0213 [Bygga ny huvudstad] Vad finns i Elfenbenskustens huvudstad Yamoussoukro som är ovanligt stort? | 0) En moské / 1) En flygplats / 2) En damm / 3) En kyrka
+flaf-0214 [Bygga ny huvudstad] I vilken stad ligger nöjescentret Khan Sjatyr, som kallats världens största tält? | 0) Tasjkent / 1) Ulan Bator / 2) Baku / 3) Astana
+flaf-0215 [Minns du valutan?] Vad hette hundradelen av den tyska marken? | 0) Kopek / 1) Penni / 2) Groschen / 3) Pfennig
+flaf-0216 [Minns du valutan?] Vad betyder ordet som gett den spanska peseten dess namn? | 0) En kunglig krona / 1) En tung säck / 2) En silverfisk / 3) En liten bit
+flaf-0217 [Pengar i världen] Vad heter hundradelen av en brasiliansk real? | 0) Fils / 1) Céntimo / 2) Kopek / 3) Centavo
+flaf-0218 [Pengar i världen] Vilket lands dollar är giltig även i Brunei? | 0) Kanadas / 1) Australiens / 2) Hongkongs / 3) Singapores
+flaf-0219 [Pengar i världen] Vad heter hundradelen av ett egyptiskt pund? | 0) Penny / 1) Piaster / 2) Para / 3) Fils
+flaf-0220 [Pengar i världen] Vilken valuta används i Hongkong? | 0) Pataca / 1) Brittiskt pund / 2) Renminbi / 3) Hongkongdollar
+flaf-0221 [Pengar i världen] Vilka småstater använder euro trots att de inte är med i EU? | 0) Malta och Cypern / 1) Liechtenstein och Island / 2) Gibraltar och Jersey / 3) Monaco och San Marino
+flaf-0222 [Eurokunskap] Hur många olika euromynt finns det? | 0) Sex / 1) Sju / 2) Tio / 3) Åtta
+flaf-0223 [Eurokunskap] Vilka euromynt får användas som minnesmynt? | 0) 50-centmynt / 1) 1-centmynt / 2) 2-euromynt / 3) Alla utom 1 cent
+flaf-0224 [Säg huvudstaden] Vilken stad är huvudstad i Italien? | 0) Milano / 1) Rom / 2) Neapel / 3) Venedig
+flaf-0225 [Landets första stad] Vad heter Litauens huvudstad? | 0) Kaunas / 1) Vilnius / 2) Riga / 3) Minsk
+flaf-0226 [På kartan] Vad heter Luxemburgs huvudstad? | 0) Trier / 1) Luxemburg / 2) Liège / 3) Metz
+flaf-0227 [Säg huvudstaden] Vad heter Tysklands huvudstad? | 0) München / 1) Hamburg / 2) Frankfurt / 3) Berlin
+flaf-0228 [Landets första stad] Vilket land har Libreville som huvudstad? | 0) Togo / 1) Kamerun / 2) Angola / 3) Gabon
+flaf-0229 [Inte huvudstaden!] Vilken av dessa storstäder är inte sitt lands huvudstad? | 0) Lima / 1) Istanbul / 2) Bangkok / 3) Kairo
+flaf-0230 [Inte huvudstaden!] Vilken av dessa afrikanska städer är störst i sitt land men inte huvudstad? | 0) Harare / 1) Accra / 2) Tunis / 3) Abidjan
+flaf-0231 [Vid vattnet] Vad heter floden som rinner genom Moskva? | 0) Volga / 1) Don / 2) Neva / 3) Moskvafloden
+flaf-0232 [Huvudstad vid vatten] Vid vilken ocean ligger Perus huvudstad Lima? | 0) Indiska oceanen / 1) Norra ishavet / 2) Stilla havet / 3) Atlanten
+flaf-0233 [Flod och hav] Vid vilken ocean ligger Angolas huvudstad Luanda? | 0) Stilla havet / 1) Norra ishavet / 2) Atlanten / 3) Indiska oceanen
+flaf-0234 [Stadens stolthet] Vad heter bergsmassivet som reser sig strax intill Sofia? | 0) Tatra / 1) Vitosja / 2) Olympos / 3) Rila
+flaf-0235 [Stadspromenad] Vad drabbade Skopje 1963 och ödelade en stor del av staden? | 0) Ett vulkanutbrott / 1) En jordbävning / 2) En storbrand / 3) En översvämning
+flaf-0236 [Sevärt i huvudstaden] Vilken färg har de dubbeldäckare som blivit en symbol för London? | 0) Blå / 1) Gul / 2) Röd / 3) Svart
+flaf-0237 [Stadens stolthet] Vad kallades Phnom Penh under den franska kolonialtiden? | 0) Asiens pärla / 1) Mekongs drottning / 2) Orientens port / 3) Österns Venedig
+flaf-0238 [Eurokunskap] Vad är valutakoden för euro? | 0) ECU / 1) EUR / 2) EUS / 3) EUO
+flaf-0239 [Tre bokstäver] Vilken valuta har koden USD? | 0) Uruguayansk peso / 1) Ugandisk shilling / 2) Ukrainsk hryvnia / 3) Amerikansk dollar
+flaf-0240 [Tre bokstäver] Vad står bokstaven K för i valutakoden SEK? | 0) Kapital / 1) Krona / 2) Konungarike / 3) Kassa
+flaf-0241 [Eurokännaren] Vem syns på Luxemburgs första euromynt? | 0) Jean-Claude Juncker / 1) Victor Hugo / 2) Storhertig Henri / 3) Robert Schuman
+flaf-0242 [Eurokännaren] Vilken påve fanns på Vatikanstatens första euromynt? | 0) Franciskus / 1) Johannes Paulus II / 2) Benedictus XVI / 3) Johannes XXIII
+flaf-0243 [Präglat i metall] Vilket djur pryder Andorras minsta euromynt? | 0) Brunbjörn / 1) Alpmurmeldjur / 2) Kungsörn / 3) Pyreneisk gems
+flaf-0244 [Antikt i börsen] Vad visar de tre minsta grekiska euromynten? | 0) Filosofer / 1) Olivkvistar / 2) Fartyg / 3) Tempel
+flaf-0245 [Myntets baksida] Vilken fågel pryder Sloveniens encentsmynt? | 0) Svan / 1) Stork / 2) Svala / 3) Örn
+flaf-0246 [Småpengar] Vad kallas det amerikanska encentsmyntet? | 0) Nickel / 1) Penny / 2) Dime / 3) Quarter
+flaf-0247 [Småpengar] Vilken är den högsta valören på de dollarsedlar som USA fortfarande trycker? | 0) 1 000 dollar / 1) 50 dollar / 2) 100 dollar / 3) 500 dollar
+flaf-0248 [Hymner och hyllningar] Vad heter Danmarks folkliga nationalsång? | 0) Kongernes Konge / 1) Der er et yndigt land / 2) Ja, vi elsker dette landet / 3) Danmark, nu blunder den lyse nat
+flaf-0249 [Nationens melodi] Vem skrev Marseljäsen, Frankrikes nationalsång, natten mellan 24 och 25 april 1792? | 0) Victor Hugo / 1) Claude Joseph Rouget de Lisle / 2) Hector Berlioz / 3) Maximilien Robespierre
+flaf-0250 [Nationens melodi] Vilket lands nationalsång heter Dievs, svētī Latviju? | 0) Slovakien / 1) Estland / 2) Lettland / 3) Litauen

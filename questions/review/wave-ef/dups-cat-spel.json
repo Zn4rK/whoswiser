@@ -1,0 +1,186 @@
+{
+ "duplicates": [
+  {
+   "keep": "sped-0204",
+   "drop": "spee-0184",
+   "note": "de första pusslen var kartor för geografiundervisning"
+  },
+  {
+   "keep": "spea-0001",
+   "drop": "spee-0097",
+   "note": "antal pjäser vid partiets start (16 per spelare, 32 totalt)"
+  },
+  {
+   "keep": "spec-0080",
+   "drop": "spef-0245",
+   "note": "Diablo finns under katedralen"
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "spef-0165",
+   "because_of": "speb-0216",
+   "note": "PEGI anges vara en åldersmärkning"
+  },
+  {
+   "reword": "spee-0004",
+   "because_of": "spo-0073",
+   "note": "nämner latinska ludo i namnet Cluedo"
+  },
+  {
+   "reword": "spee-0003",
+   "because_of": "spo-0173",
+   "note": "nämner mordvapen i Cluedo"
+  },
+  {
+   "reword": "spee-0249",
+   "because_of": "spo-0173",
+   "note": "nämner mordoffret i Cluedo"
+  },
+  {
+   "reword": "spec-0002",
+   "because_of": "spef-0236",
+   "note": "nämner Luigi's Mansion"
+  },
+  {
+   "reword": "spef-0119",
+   "because_of": "speb-0236",
+   "note": "Switch spelas på tv via dockan"
+  },
+  {
+   "reword": "spef-0170",
+   "because_of": "speb-0061",
+   "note": "Sonic samlar ringar"
+  },
+  {
+   "reword": "spea-0209",
+   "because_of": "spee-0031",
+   "note": "nämner namnet Yahtzee"
+  },
+  {
+   "reword": "spee-0233",
+   "because_of": "spea-0208",
+   "note": "anger 63 som bonusgräns"
+  },
+  {
+   "reword": "spef-0191",
+   "because_of": "speb-0185",
+   "note": "nämner grisarna i Angry Birds"
+  },
+  {
+   "reword": "spee-0002",
+   "because_of": "spo-0069",
+   "note": "Magie och The Landlord's Game"
+  },
+  {
+   "reword": "spee-0144",
+   "because_of": "sped-0212",
+   "note": "säger att grisarna är två"
+  },
+  {
+   "reword": "spef-0244",
+   "because_of": "speb-0105",
+   "note": "kallar Crash pungdjur"
+  },
+  {
+   "reword": "spee-0100",
+   "because_of": "spea-0039",
+   "note": "nämner simultanuppvisning"
+  },
+  {
+   "reword": "spee-0210",
+   "because_of": "spea-0039",
+   "note": "nämner simultanschack"
+  },
+  {
+   "reword": "var-0036",
+   "because_of": "spee-0243",
+   "note": "anger patentåret 1974"
+  },
+  {
+   "reword": "spee-0225",
+   "because_of": "spea-0130",
+   "note": "Scrabble när Trivial Pursuit kom till"
+  },
+  {
+   "reword": "spee-0125",
+   "because_of": "spee-0128",
+   "note": "nämner namnet Solitaire"
+  },
+  {
+   "reword": "spea-0221",
+   "because_of": "spee-0226",
+   "note": "nämner den magiska summan"
+  },
+  {
+   "reword": "sped-0082",
+   "because_of": "spee-0164",
+   "note": "nämner korsordets nycklar"
+  },
+  {
+   "reword": "spee-0180",
+   "because_of": "spea-0241",
+   "note": "ritar i Pictionary"
+  },
+  {
+   "reword": "spee-0229",
+   "because_of": "spea-0110",
+   "note": "nämner mancalaspel"
+  },
+  {
+   "reword": "spee-0239",
+   "because_of": "sped-0195",
+   "note": "nämner spionchefen i Codenames"
+  },
+  {
+   "reword": "spef-0007",
+   "because_of": "var-0065",
+   "note": "Marios bror Luigi"
+  },
+  {
+   "reword": "spef-0008",
+   "because_of": "var-0065",
+   "note": "Luigi och brodern Mario"
+  },
+  {
+   "reword": "spef-0027",
+   "because_of": "speb-0051",
+   "note": "kallar Ganon skurken"
+  },
+  {
+   "reword": "spef-0062",
+   "because_of": "var-0012",
+   "note": "Microsoft köpte Minecraft 2014"
+  },
+  {
+   "reword": "spef-0090",
+   "because_of": "var-0066",
+   "note": "Sony samarbetade med Nintendo"
+  },
+  {
+   "reword": "spef-0137",
+   "because_of": "spec-0217",
+   "note": "Pazjitnov uppfann Tetris"
+  },
+  {
+   "reword": "spef-0246",
+   "because_of": "var-0040",
+   "note": "Battlefield är DICE:s serie"
+  },
+  {
+   "reword": "spef-0134",
+   "because_of": "spo-0204",
+   "note": "Miyamoto och Donkey Kong"
+  },
+  {
+   "reword": "spef-0184",
+   "because_of": "speb-0131",
+   "note": "Solid Snake i Metal Gear Solid"
+  },
+  {
+   "reword": "spef-0105",
+   "because_of": "spo-0151",
+   "note": "Xbox är Microsofts"
+  }
+ ]
+}

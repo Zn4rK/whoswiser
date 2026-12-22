@@ -1,0 +1,322 @@
+[
+ {
+  "id": "mytf-0194",
+  "question": "Vad var Loke förklädd till när han och Tor for till Trym för att hämta hammaren?"
+ },
+ {
+  "id": "mytf-0204",
+  "question": "Varför kände sig kung Herodes hotad av ett nyfött barn?"
+ },
+ {
+  "id": "mytf-0231",
+  "question": "Var på sin häst har Oden ristat runor?"
+ },
+ {
+  "id": "nat-0078",
+  "question": "Till vilken grupp av fiskar hör hajarna?"
+ },
+ {
+  "id": "nata-0112",
+  "question": "Vilka mossor är kända för att bilda torv?"
+ },
+ {
+  "id": "natb-0067",
+  "question": "Rubin är en variant av vilket mineral?"
+ },
+ {
+  "id": "natb-0112",
+  "question": null
+ },
+ {
+  "id": "natb-0127",
+  "question": "I vilken del av Afrika blåser den torra vinden harmattan?"
+ },
+ {
+  "id": "natb-0143",
+  "question": "Vilken skala, utvecklad 1971, används för att klassa orkaner?"
+ },
+ {
+  "id": "natd-0200",
+  "question": null
+ },
+ {
+  "id": "nate-0001",
+  "question": null
+ },
+ {
+  "id": "nate-0028",
+  "question": "Vad luktar blomman rafflesia?"
+ },
+ {
+  "id": "nate-0089",
+  "question": "Varför har en avsågad trädstam omväxlande ljusa och mörka band?"
+ },
+ {
+  "id": "nate-0163",
+  "question": "Vad gör de frukter som barn kallar näsor när de faller från trädet?"
+ },
+ {
+  "id": "nate-0223",
+  "question": "Vilken av de här uppgifterna har en växts rötter?"
+ },
+ {
+  "id": "natf-0024",
+  "question": null
+ },
+ {
+  "id": "natf-0027",
+  "question": "Vad består de höga moln av som kan ge en ljusring runt solen?"
+ },
+ {
+  "id": "natf-0031",
+  "question": "I vilket lager av atmosfären brinner de flesta meteorer upp?"
+ },
+ {
+  "id": "natf-0053",
+  "question": null
+ },
+ {
+  "id": "natf-0054",
+  "question": null
+ },
+ {
+  "id": "natf-0075",
+  "question": "Vilken grön ädelsten är en nära släkting till den blå akvamarinen?"
+ },
+ {
+  "id": "natf-0136",
+  "question": "Ungefär hur stor är Krugerparken jämfört med Skåne?"
+ },
+ {
+  "id": "natf-0147",
+  "question": "Hur stor andel av jordens jordskalv inträffar i bältet runt Stilla havet?"
+ },
+ {
+  "id": "natf-0148",
+  "question": "Vad betyder namnet Pangea ungefär?"
+ },
+ {
+  "id": "natf-0150",
+  "question": "Varför är vädret så ombytligt på våren på norra halvklotet?"
+ },
+ {
+  "id": "natf-0170",
+  "question": null
+ },
+ {
+  "id": "natf-0180",
+  "question": "Varför kan man hitta rester av forntida liv i sedimentära bergarter men sällan i andra?"
+ },
+ {
+  "id": "natf-0210",
+  "question": "Hur många större sjöar ligger runt berget Fuji i Japan?"
+ },
+ {
+  "id": "natf-0229",
+  "question": null
+ },
+ {
+  "id": "rymb-0174",
+  "question": "Vilken typ av motor drev NASA:s rymdsond Dawn?"
+ },
+ {
+  "id": "ryme-0001",
+  "question": "Vilket ämne dominerar det som vulkanerna på en av Jupiters månar slungar ut?"
+ },
+ {
+  "id": "ryme-0003",
+  "question": "Ungefär hur högt nådde utbrottsmolnen som Voyagersonderna fotograferade på en av Jupiters månar?"
+ },
+ {
+  "id": "ryme-0010",
+  "question": "Vilken sorts vatten tros finnas i havet under isen på en av Jupiters månar?"
+ },
+ {
+  "id": "ryme-0017",
+  "question": "Vilken är Saturnus näst största måne?"
+ },
+ {
+  "id": "ryme-0018",
+  "question": "Vad löper längs nästan hela ekvatorn på Saturnus måne Japetus?"
+ },
+ {
+  "id": "ryme-0028",
+  "question": "Vilken hjälte har fått ge namn åt en enorm krater på Saturnus måne Tethys?"
+ },
+ {
+  "id": "ryme-0033",
+  "question": "Vilken sorts farkost har NASA haft planer på att skicka ner i en sjö på en av Saturnus månar?"
+ },
+ {
+  "id": "ryme-0039",
+  "question": "Hur lång tid efter att Neptunus upptäckts hittades planetens största måne?"
+ },
+ {
+  "id": "ryme-0042",
+  "question": "Vem anspelade James Christy på när han föreslog namnet Charon på en nyupptäckt måne?"
+ },
+ {
+  "id": "ryme-0043",
+  "question": "Hur avslöjade sig Plutos största måne på förstorade fotografier?"
+ },
+ {
+  "id": "ryme-0044",
+  "question": "Vad är speciellt med hur Pluto och dess största måne rör sig?"
+ },
+ {
+  "id": "ryme-0048",
+  "question": "Hur många månar kände man till runt Pluto 2015?"
+ },
+ {
+  "id": "ryme-0054",
+  "question": "Vilken var den fjärde asteroiden som upptäcktes?"
+ },
+ {
+  "id": "ryme-0056",
+  "question": "SKIP"
+ },
+ {
+  "id": "ryme-0070",
+  "question": "Vad betyder namnet ʻOumuamua ungefär?"
+ },
+ {
+  "id": "ryme-0074",
+  "question": "Vad var Giuseppe Piazzi vid sidan av astronomin?"
+ },
+ {
+  "id": "ryme-0077",
+  "question": "Vilken himlakropps upptäckt 2005 fick astronomerna att omdefiniera vad en planet är?"
+ },
+ {
+  "id": "ryme-0078",
+  "question": "Vad betyder månnamnet Dysnomia?"
+ },
+ {
+  "id": "ryme-0083",
+  "question": "Vad har Valles Marineris fått sitt namn efter?"
+ },
+ {
+  "id": "ryme-0100",
+  "question": "Vad betyder det latinska ordet caloris?"
+ },
+ {
+  "id": "ryme-0109",
+  "question": null
+ },
+ {
+  "id": "ryme-0135",
+  "question": "Vad är märkligt med det så kallade Oorts moln?"
+ },
+ {
+  "id": "ryme-0143",
+  "question": "Vad hade hänt med den stora mörka fläck som Voyager 2 fotograferade när Hubbleteleskopet tittade efter 1994?"
+ },
+ {
+  "id": "ryme-0155",
+  "question": "Vad liknar Uranus magnetfält till formen?"
+ },
+ {
+  "id": "ryme-0172",
+  "question": "Vad tros ha gjort att en av solsystemets planeter ligger ner på sidan?"
+ },
+ {
+  "id": "ryme-0177",
+  "question": "Vad gjorde Neptunus 2011 för första gången sedan planeten upptäcktes?"
+ },
+ {
+  "id": "ryme-0188",
+  "question": "Varför fick en jättevulkan på en annan planet först namnet Olympens snö?"
+ },
+ {
+  "id": "ryme-0189",
+  "question": "Ungefär hur högt är Olympus Mons jämfört med Mount Everest?"
+ },
+ {
+  "id": "ryme-0192",
+  "question": "Vad använder rovern Curiosity för att skala av ytan på stenar?"
+ },
+ {
+  "id": "ryme-0193",
+  "question": "Hur långt kan rovern Curiosity som mest rulla på en timme?"
+ },
+ {
+  "id": "ryme-0198",
+  "question": "Varför är det fel att tala om månens mörka sida?"
+ },
+ {
+  "id": "ryme-0229",
+  "question": "Hur höga var vågorna som forskare trodde sig se på sjöar på en av Saturnus månar?"
+ },
+ {
+  "id": "ryme-0235",
+  "question": "Hur slutade uppdraget 2015 för NASA:s rymdsond vid Merkurius?"
+ },
+ {
+  "id": "ryme-0241",
+  "question": "Hur kunde rymdsonden Magellan kartlägga en planets yta trots det täta molntäcket?"
+ },
+ {
+  "id": "ryme-0245",
+  "question": "Vilken planets dragningskraft gav den första sonden till Pluto extra fart på vägen?"
+ },
+ {
+  "id": "rymf-0044",
+  "question": null
+ },
+ {
+  "id": "rymf-0068",
+  "question": null
+ },
+ {
+  "id": "rymf-0080",
+  "question": "Vilken rocklåt skickades ut i rymden med Voyagersonderna?"
+ },
+ {
+  "id": "rymf-0081",
+  "question": "Vilka djurs sång skickades ut i rymden med rymdsonden Voyager?"
+ },
+ {
+  "id": "rymf-0082",
+  "question": "Vilken Beatleslåt hade man gärna skickat med Voyager, enligt Carl Sagan?"
+ },
+ {
+  "id": "rymf-0095",
+  "question": "Vad betyder det ryska hundnamnet Lajka?"
+ },
+ {
+  "id": "rymf-0097",
+  "question": "Var landade Ham efter sin rymdfärd 1961?"
+ },
+ {
+  "id": "rymf-0106",
+  "question": "Hur kom Andy Weirs succéroman The Martian först ut?"
+ },
+ {
+  "id": "rymf-0145",
+  "question": "Vad heter Stephen Hawkings storsäljare från 1988 på engelska?"
+ },
+ {
+  "id": "rymf-0190",
+  "question": "SKIP"
+ },
+ {
+  "id": "rymf-0220",
+  "question": "Varför måste en helikopters rotorblad snurra mycket fortare på Mars än på jorden?"
+ },
+ {
+  "id": "spea-0209",
+  "question": "Vilken amerikansk spelmakare köpte 1956 rättigheterna till den amerikanska versionen av Yatzy?"
+ },
+ {
+  "id": "spea-0221",
+  "question": "Vad är den magiska konstanten i en normal magisk kvadrat med 3 × 3 rutor?"
+ },
+ {
+  "id": "spec-0002",
+  "question": "Vad för slags apparat är Luigis Poltergust 3000?"
+ },
+ {
+  "id": "sped-0082",
+  "question": "Vad kallas korsordet utan ledtrådar, där varje nummer motsvarar en bokstav?"
+ }
+]

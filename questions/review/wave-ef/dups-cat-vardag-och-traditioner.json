@@ -1,0 +1,156 @@
+{
+ "duplicates": [
+  {
+   "keep": "varf-0122",
+   "drop": "varf-0137",
+   "note": "Båda testar att en man med paraply förr sågs som avvikande/omanlig."
+  },
+  {
+   "keep": "vare-0097",
+   "drop": "varf-0216",
+   "note": "Svart armbindel = sorgband, samma fakta omvänt."
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "vare-0245",
+   "because_of": "vara-0058",
+   "note": "Säger att thailändarna kastar vatten vid songkran."
+  },
+  {
+   "reword": "vare-0189",
+   "because_of": "vara-0257",
+   "note": "Nämner påskkärringar."
+  },
+  {
+   "reword": "vare-0020",
+   "because_of": "vara-0226",
+   "note": "Namnger den danska julefterrätten risalamande."
+  },
+  {
+   "reword": "vare-0195",
+   "because_of": "vara-0117",
+   "note": "Nämner att danskarna firar Sankt Hans vid midsommar."
+  },
+  {
+   "reword": "vare-0195",
+   "because_of": "vare-0089",
+   "note": "Säger att danskarna har bål vid Sankt Hans."
+  },
+  {
+   "reword": "vare-0135",
+   "because_of": "vara-0040",
+   "note": "Säger att de dödas dag hör till Mexiko."
+  },
+  {
+   "reword": "vare-0098",
+   "because_of": "vara-0113",
+   "note": "Ger datumet 5 maj för barnens dag i Japan."
+  },
+  {
+   "reword": "vare-0147",
+   "because_of": "vara-0091",
+   "note": "Kopplar Pamplona till San Fermín."
+  },
+  {
+   "reword": "vare-0239",
+   "because_of": "vara-0091",
+   "note": "Säger att tjurarna springer genom Pamplona under San Fermín."
+  },
+  {
+   "reword": "varf-0093",
+   "because_of": "varc-0091",
+   "note": "Säger att dansken Grundtvig grundade folkhögskolan."
+  },
+  {
+   "reword": "vare-0238",
+   "because_of": "vara-0195",
+   "note": "Säger Oktoberfest i München."
+  },
+  {
+   "reword": "vare-0241",
+   "because_of": "vrl-0085",
+   "note": "Säger att muslimer fastar under ramadan."
+  },
+  {
+   "reword": "vare-0063",
+   "because_of": "var-0142",
+   "note": "Kopplar gåsen till mårtensafton."
+  },
+  {
+   "reword": "vare-0080",
+   "because_of": "varf-0028",
+   "note": "Säger att det som säljs är majblomman."
+  },
+  {
+   "reword": "varf-0029",
+   "because_of": "varf-0028",
+   "note": "Nämner majblommorna."
+  },
+  {
+   "reword": "vare-0216",
+   "because_of": "vara-0032",
+   "note": "Nämner den nederländska Sinterklaas."
+  },
+  {
+   "reword": "vare-0122",
+   "because_of": "vara-0205",
+   "note": "Nämner Rudolfs röda mule."
+  },
+  {
+   "reword": "vare-0224",
+   "because_of": "vara-0205",
+   "note": "Nämner Rudolfs röda nos."
+  },
+  {
+   "reword": "vare-0100",
+   "because_of": "vara-0244",
+   "note": "Säger att man dansar lejondans på kinesiska högtider."
+  },
+  {
+   "reword": "vare-0123",
+   "because_of": "vara-0218",
+   "note": "Säger att franska barn väntar Père Noël."
+  },
+  {
+   "reword": "vare-0247",
+   "because_of": "vara-0102",
+   "note": "Säger att en amerikanska tog initiativet till fars dag 1910."
+  },
+  {
+   "reword": "vare-0139",
+   "because_of": "vara-0101",
+   "note": "Säger att fars dag i Norden ligger i november."
+  },
+  {
+   "reword": "varf-0057",
+   "because_of": "varf-0056",
+   "note": "Nämner doktorshattarna."
+  },
+  {
+   "reword": "vare-0068",
+   "because_of": "vara-0230",
+   "note": "Säger att lucian har ljus på huvudet."
+  },
+  {
+   "reword": "vare-0146",
+   "because_of": "vara-0090",
+   "note": "Säger att man kastar tomater på Tomatina."
+  },
+  {
+   "reword": "vare-0127",
+   "because_of": "vara-0154",
+   "note": "Säger att dreideln är en snurra vid chanukka."
+  },
+  {
+   "reword": "vara-0252",
+   "because_of": "vare-0191",
+   "note": "Säger \"stilla veckan före påsk\"."
+  },
+  {
+   "reword": "vara-0021",
+   "because_of": "vare-0220",
+   "note": "Avslöjar att man drar i smällkaramellen."
+  }
+ ]
+}

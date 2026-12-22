@@ -1,0 +1,146 @@
+{
+ "duplicates": [
+  {
+   "keep": "djue-0073",
+   "drop": "djue-0038",
+   "note": "lamans familj är kameldjur"
+  },
+  {
+   "keep": "djue-0188",
+   "drop": "djuf-0226",
+   "note": "älling = ankunge"
+  },
+  {
+   "keep": "djuc-0076",
+   "drop": "djue-0043",
+   "note": "tamåsnans ursprung i Afrika"
+  },
+  {
+   "keep": "djub-0093",
+   "drop": "djuf-0187",
+   "note": "ögonlock, ormar mot ödlor"
+  },
+  {
+   "keep": "djuf-0206",
+   "drop": "djue-0140",
+   "note": "däggdjursungar/valungar får mjölk"
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "djue-0177",
+   "because_of": "djuf-0119",
+   "note": "röda fågeln kardinal nämns"
+  },
+  {
+   "reword": "djua-0176",
+   "because_of": "djue-0073",
+   "note": "laman kallas kameldjur"
+  },
+  {
+   "reword": "djue-0242",
+   "because_of": "dju-0015",
+   "note": "jättepandan äter bambu"
+  },
+  {
+   "reword": "djue-0250",
+   "because_of": "djua-0037",
+   "note": "näsapan på Borneo"
+  },
+  {
+   "reword": "djue-0051",
+   "because_of": "dju-0006",
+   "note": "tasmanska djävulen nämns"
+  },
+  {
+   "reword": "djuf-0026",
+   "because_of": "djuc-0203",
+   "note": "brevduvor nämns"
+  },
+  {
+   "reword": "djue-0198",
+   "because_of": "djue-0247",
+   "note": "rävens valpar"
+  },
+  {
+   "reword": "djue-0196",
+   "because_of": "djue-0195",
+   "note": "ordet rede nämns"
+  },
+  {
+   "reword": "djuf-0115",
+   "because_of": "djue-0030",
+   "note": "marabou kallas stork"
+  },
+  {
+   "reword": "djue-0030",
+   "because_of": "djuf-0115",
+   "note": "marabou äter as"
+  },
+  {
+   "reword": "djue-0120",
+   "because_of": "djua-0230",
+   "note": "säl som isbjörnens byte"
+  },
+  {
+   "reword": "djuf-0132",
+   "because_of": "djub-0160",
+   "note": "Smilodon kallas katt"
+  },
+  {
+   "reword": "djue-0190",
+   "because_of": "djue-0186",
+   "note": "bockar och getter nämns ihop"
+  },
+  {
+   "reword": "djue-0115",
+   "because_of": "djua-0212",
+   "note": "påfågelns långa stjärttäckare"
+  },
+  {
+   "reword": "djue-0001",
+   "because_of": "djua-0147",
+   "note": "gnuns väldiga hjordar"
+  },
+  {
+   "reword": "djue-0156",
+   "because_of": "djub-0002",
+   "note": "jättelika klumpfisken"
+  },
+  {
+   "reword": "djue-0056",
+   "because_of": "djua-0118",
+   "note": "skrattande kokaburran"
+  },
+  {
+   "reword": "djue-0175",
+   "because_of": "dju-0039",
+   "note": "skunk sprutar stinkande vätska"
+  },
+  {
+   "reword": "djuf-0183",
+   "because_of": "djuc-0160",
+   "note": "ledarhund nämns"
+  },
+  {
+   "reword": "djue-0114",
+   "because_of": "djuf-0174",
+   "note": "myskhjorten"
+  },
+  {
+   "reword": "djuf-0124",
+   "because_of": "djua-0077",
+   "note": "moafåglar på Nya Zeeland"
+  },
+  {
+   "reword": "djue-0144",
+   "because_of": "dju-0032",
+   "note": "knölvalens sång"
+  },
+  {
+   "reword": "nat-0078",
+   "because_of": "djue-0153",
+   "note": "hajar och rockor nämns ihop"
+  }
+ ]
+}

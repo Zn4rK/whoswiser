@@ -1,0 +1,191 @@
+{
+ "duplicates": [
+  {
+   "keep": "kunb-0178",
+   "drop": "kune-0186",
+   "note": "O'Higgins had an Irish father (reversed)"
+  },
+  {
+   "keep": "kund-0180",
+   "drop": "kunf-0028",
+   "note": "Papal tiara has three crowns"
+  },
+  {
+   "keep": "kunb-0148",
+   "drop": "kune-0120",
+   "note": "John and Abigail Adams first into the White House"
+  },
+  {
+   "keep": "kund-0184",
+   "drop": "kunf-0138",
+   "note": "Bulgarian ex-tsar became PM 2001 (reversed)"
+  },
+  {
+   "keep": "kund-0133",
+   "drop": "kunf-0207",
+   "note": "Faruq, Egypt's king until 1952"
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "kune-0018",
+   "because_of": "kunb-0160",
+   "note": "States McKinley was assassinated 1901"
+  },
+  {
+   "reword": "kunf-0043",
+   "because_of": "kunb-0039",
+   "note": "States Süleyman was called the magnificent"
+  },
+  {
+   "reword": "kunf-0161",
+   "because_of": "his-0131",
+   "note": "Calls Shah Jahan the builder of Taj Mahal"
+  },
+  {
+   "reword": "kune-0029",
+   "because_of": "kunb-0154",
+   "note": "Names the Gettysburg speech"
+  },
+  {
+   "reword": "kune-0119",
+   "because_of": "kund-0219",
+   "note": "Eleanor Roosevelt, husband was president, died 1945"
+  },
+  {
+   "reword": "kune-0098",
+   "because_of": "kunb-0206",
+   "note": "Calls Bismarck järnkanslern"
+  },
+  {
+   "reword": "kune-0114",
+   "because_of": "kunb-0206",
+   "note": "Says Bismarckshering is named after järnkanslern, giving Bismarck"
+  },
+  {
+   "reword": "kune-0213",
+   "because_of": "kune-0212",
+   "note": "States Merkel was chancellor until 2021"
+  },
+  {
+   "reword": "kune-0228",
+   "because_of": "kune-0227",
+   "note": "Shows Sarkozy was president until 2012"
+  },
+  {
+   "reword": "kune-0090",
+   "because_of": "kune-0227",
+   "note": "States Sarkozy was president in 2008"
+  },
+  {
+   "reword": "kune-0225",
+   "because_of": "kund-0103",
+   "note": "States Blair was PM until 2007"
+  },
+  {
+   "reword": "kune-0141",
+   "because_of": "kund-0225",
+   "note": "Calls Indira Nehru's daughter"
+  },
+  {
+   "reword": "kune-0193",
+   "because_of": "kunb-0184",
+   "note": "States Evita married Juan Perón"
+  },
+  {
+   "reword": "kune-0180",
+   "because_of": "kund-0161",
+   "note": "States Fujimori was Peru's president"
+  },
+  {
+   "reword": "kune-0185",
+   "because_of": "kund-0160",
+   "note": "States Kubitschek was president 1956–1961"
+  },
+  {
+   "reword": "kune-0172",
+   "because_of": "kunb-0251",
+   "note": "States Mubarak was Egypt's president"
+  },
+  {
+   "reword": "kune-0168",
+   "because_of": "kunb-0128",
+   "note": "States Idi Amin was Uganda's dictator"
+  },
+  {
+   "reword": "kune-0169",
+   "because_of": "kunb-0128",
+   "note": "States Idi Amin was Uganda's dictator"
+  },
+  {
+   "reword": "kune-0190",
+   "because_of": "kund-0157",
+   "note": "Duvalier called Papa Doc"
+  },
+  {
+   "reword": "kune-0167",
+   "because_of": "kunb-0123",
+   "note": "Links Jomo Kenyatta's name to Kenya"
+  },
+  {
+   "reword": "kune-0165",
+   "because_of": "kunb-0133",
+   "note": "States Senghor was Senegal's president"
+  },
+  {
+   "reword": "kune-0100",
+   "because_of": "kunb-0207",
+   "note": "States Adenauer was West Germany's first chancellor"
+  },
+  {
+   "reword": "kune-0088",
+   "because_of": "kunb-0252",
+   "note": "States Mitterrand became president 1981"
+  },
+  {
+   "reword": "kune-0078",
+   "because_of": "kund-0101",
+   "note": "Names PM Edward Heath and his musicianship"
+  },
+  {
+   "reword": "kund-0236",
+   "because_of": "kune-0157",
+   "note": "Says Golda Meir's family moved to an American city"
+  },
+  {
+   "reword": "kune-0202",
+   "because_of": "kunf-0100",
+   "note": "States Quirinal is the presidential palace in Rome"
+  },
+  {
+   "reword": "kune-0198",
+   "because_of": "kunb-0262",
+   "note": "States Wałęsa became Poland's president"
+  },
+  {
+   "reword": "kunf-0016",
+   "because_of": "kunf-0015",
+   "note": "Says the pope's guard are Swiss"
+  },
+  {
+   "reword": "kund-0181",
+   "because_of": "kunf-0096",
+   "note": "Mentions Wawel i Kraków"
+  },
+  {
+   "reword": "kunf-0146",
+   "because_of": "kund-0062",
+   "note": "Says Venice had a doge"
+  },
+  {
+   "reword": "kunf-0147",
+   "because_of": "kund-0062",
+   "note": "Says Venice had doges"
+  },
+  {
+   "reword": "kunf-0235",
+   "because_of": "kuna-0018",
+   "note": "States George VI stammered"
+  }
+ ]
+}

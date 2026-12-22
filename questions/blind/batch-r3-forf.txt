@@ -1,0 +1,250 @@
+forf-0001 [Myntets sidor] Vad kallas ett mynts framsida med ett fackord? | 0) Rand / 1) Åtsida / 2) Klave / 3) Frånsida
+forf-0002 [I romarnas tid] Vilket motiv fanns på andra sidan av de mynt med ett huvud som romarna singlade slant med? | 0) En lagerkrans / 1) Ett skepp / 2) Ett svärd / 3) En örn
+forf-0003 [I plånboken] Vilken metall ger den svenska enkronan från 2016 dess färg? | 0) Mässing / 1) Koppar / 2) Guld / 3) Nickel
+forf-0004 [Allt som glimmar] Vad kallas den guldfärgade legeringen i den svenska tiokronan? | 0) Kronguld / 1) Nordiskt guld / 2) Vitt guld / 3) Riksguld
+forf-0005 [Prat som säljer] Vilken brukar räknas som den äldsta formen av reklam? | 0) Skyltar i neon / 1) Att folk pratar med varandra / 2) Annonser i tidningen / 3) Affischer på husväggar
+forf-0006 [Vad saknas?] Vad saknar femkronan från 1976 och framåt, till skillnad från andra svenska mynt på minst en krona? | 0) Årtal / 1) Valör / 2) Landets namn / 3) Kungens porträtt
+forf-0007 [Före tv-tiden] Var visades de första reklamfilmerna, långt innan de kom till tv? | 0) I skolor / 1) På tåg / 2) I kyrkor / 3) På bio
+forf-0008 [Stora sedlar] Vilken är den högsta valör som har getts ut på en svensk sedel? | 0) 5 000 kronor / 1) 1 000 kronor / 2) 100 000 kronor / 3) 10 000 kronor
+forf-0009 [Snäll men modig] Vad lovar den som går i borgen för någon annans lån? | 0) Att vakta låntagarens hus / 1) Att sänka låntagarens ränta / 2) Att betala om låntagaren inte gör det / 3) Att aldrig själv ta ett lån
+forf-0010 [Billig metall] Vad kännetecknar ett nödmynt? | 0) Det är värt mer än sin metall / 1) Det är präglat i guld / 2) Det gäller bara utomlands / 3) Det saknar helt valör
+forf-0011 [Nästan som pengar] Vad kallas en myntliknande bricka som bara gäller för en viss vara eller tjänst? | 0) Medalj / 1) Pollett / 2) Plakett / 3) Kapsyl
+forf-0012 [Gjort i utlandet] I vilket land har svenska mynt präglats sedan 2008? | 0) Finland / 1) Norge / 2) Danmark / 3) Tyskland
+forf-0013 [Nattjobb] Hur hann Pressbyrån från 1932 få ut Stockholms morgontidningar i landet till öppningsdags? | 0) De lästes upp i radio / 1) De skickades med brevduvor / 2) De trycktes i varje stad / 3) De sorterades ombord på nattåg
+forf-0014 [Svenska premiärer] I vilken stad präglades de första svenska mynten, på 990-talet? | 0) Uppsala / 1) Sigtuna / 2) Visby / 3) Lund
+forf-0015 [Ordets rötter] Vad betyder det latinska ordet pecus, som ligger bakom pekuniär, det vill säga ekonomisk? | 0) Marknad / 1) Skuld / 2) Boskap / 3) Guld
+forf-0016 [Ordets rötter] Vad betyder det latinska ord som gett myntet cent dess namn? | 0) Hundra / 1) Rund / 2) Liten / 3) Tio
+forf-0017 [Brittisk slang] Vad kallar britterna ofta ett pund i vardagligt tal? | 0) Quid / 1) Buck / 2) Dime / 3) Bob
+forf-0018 [Stängda dörrar] Vad drabbar ett land som utsätts för en handelsblockad? | 0) Gränserna ritas om / 1) Handeln med andra länder stoppas / 2) All turism förbjuds / 3) Valutan byts ut
+forf-0019 [Kluriga tecken] Vilken bokstav var länge valutatecken för den brittiska pennyn? | 0) s / 1) d / 2) q / 3) c
+forf-0020 [Valutornas namn] Vad betyder det japanska ord som gett valutan yen dess namn? | 0) Silver / 1) Sol / 2) Cirkel / 3) Risskål
+forf-0021 [Bjud in en vän] Hur tjänar man pengar i nätverksförsäljning, förutom på det man själv säljer? | 0) På statligt bidrag / 1) På att värva nya säljare / 2) På att hyra ut lokaler / 3) På ränta från banken
+forf-0022 [Arv från Rom] Vilken nordisk myntenhet har fått sitt namn från det romerska guldmyntet aureus? | 0) Krona / 1) Skilling / 2) Öre / 3) Mark
+forf-0023 [Medeltida växel] Vad var en örtug i medeltidens Sverige? | 0) Ett silvermynt / 1) Ett rymdmått / 2) En tullavgift / 3) En köpman
+forf-0024 [Tyngre än man tror] Ungefär hur mycket väger en guldtacka av normal svensk standard? | 0) 12,5 kilo / 1) 2,5 kilo / 2) 5 kilo / 3) 25 kilo
+forf-0025 [Känt brottsfall] Vad hette banken där Norrmalmstorgsdramat utspelade sig 1973? | 0) Kreditbanken / 1) Sparbanken / 2) Götabanken / 3) Handelsbanken
+forf-0026 [Till det gemensamma] Vad är det främsta syftet med att staten tar in skatt? | 0) Att straffa slarviga / 1) Att betala offentlig verksamhet / 2) Att göra varor dyrare / 3) Att fylla på guldreserven
+forf-0027 [På semester förr] Vad behövde man göra när man betalade med en resecheck? | 0) Skriva under den en gång till / 1) Visa upp flygbiljetten / 2) Lämna fingeravtryck / 3) Ringa hem till sin bank
+forf-0028 [Borttappat] Var måste man annonsera om man tappat bort sin svenska bankbok? | 0) Riksbankens årsbok / 1) Dagens industri / 2) Post- och Inrikes Tidningar / 3) Svensk Bokhandel
+forf-0029 [Spara slantar] Vilket djur brukar en sparbössa se ut som? | 0) En ko / 1) En hund / 2) En gris / 3) En ekorre
+forf-0030 [Bankens symbol] Vilket djur valde bland annat svenska Föreningsbanken och Dresdner Bank som sparsymbol i stället för grisen? | 0) Myran / 1) Elefanten / 2) Björnen / 3) Ugglan
+forf-0031 [Missförstånd?] Vad var pygg, som enligt en teori blev pig och gav England dess spargrisar? | 0) En trälåda / 1) Lera / 2) En tygpåse / 3) Ett gammalt mynt
+forf-0032 [I bankvalvet] Vad har man ett bankfack till? | 0) Förvara värdesaker / 1) Betala räkningar / 2) Växla valuta / 3) Ta ut kontanter
+forf-0033 [Pengar i mobilen] Vilka äger företaget bakom den svenska betalappen Swish? | 0) Riksbanken / 1) Skatteverket / 2) Flera banker / 3) Mobiloperatörerna
+forf-0034 [Nordiska appar] Från vilket land kommer betalappen Vipps? | 0) Norge / 1) Danmark / 2) Finland / 3) Island
+forf-0035 [Dyra laster] Vilka varor hör till dem som längst har haft punktskatt i Sverige? | 0) Tobak och alkohol / 1) Kläder och skor / 2) Mjölk och bröd / 3) Böcker och papper
+forf-0036 [Konkurrenter] Vad hette sparbankernas uttagsautomater, som konkurrerade med affärsbankernas Bankomat? | 0) Kvicken / 1) Slanten / 2) Sekunden / 3) Minuten
+forf-0037 [Skrivet på en lapp] Vad står bokstäverna IOU för på en skriven skuldlapp? | 0) Interest on use / 1) I owe you / 2) Invest only US dollars / 3) Income of use
+forf-0038 [Kort historia] Vilken bank gav ut det första Visakortet 1958, då under ett annat namn? | 0) Bank of England / 1) Deutsche Bank / 2) Bank of America / 3) Wells Fargo
+forf-0039 [Lån med hake] Vad menar man med ocker? | 0) Att gömma pengar utomlands / 1) Att stjäla från en bank / 2) Lån med oskäligt hög ränta / 3) Lån helt utan ränta
+forf-0040 [I mataffären] Vad har en del nyare kundkorgar fått, så att man slipper bära dem? | 0) En motor / 1) Hjul / 2) En lång rem / 3) En ballong
+forf-0041 [I jämvikt] Vad kallas läget där köpare vill köpa precis så mycket som säljare vill sälja? | 0) Bytesbalans / 1) Marknadsandel / 2) Högkonjunktur / 3) Marknadsjämvikt
+forf-0042 [Ekonomernas ord] Vad kallar ekonomer värdet av det man går miste om när man väljer bort ett alternativ? | 0) Fast kostnad / 1) Merkostnad / 2) Omkostnad / 3) Alternativkostnad
+forf-0043 [Staten bestämmer] Vad är ett pristak? | 0) Ett högsta tillåtna pris / 1) En rabatt för stamkunder / 2) Ett lägsta tillåtna pris / 3) En extra skatt på lyxvaror
+forf-0044 [Förr i ekonomin] Vad ville 1600-talets merkantilister att landet skulle göra? | 0) Dela ut gratis mark / 1) Avskaffa alla tullar / 2) Sluta använda mynt / 3) Sälja mer utomlands än det köpte
+forf-0045 [Lite i taget] Vad kallas det när man köper en vara och betalar den i flera mindre delar? | 0) Avskrivning / 1) Pantsättning / 2) Förskott / 3) Avbetalning
+forf-0046 [Bil på lån] Hur har man skaffat bilen om man leasar den? | 0) Man hyr den under en längre tid / 1) Man har lånat den av en vän / 2) Man äger den ihop med grannar / 3) Man har köpt den kontant
+forf-0047 [Planera pengarna] Vad kallas en plan över framtida inkomster och utgifter? | 0) Bokslut / 1) Budget / 2) Faktura / 3) Kvitto
+forf-0048 [I kassaboken] Vad kallas de två sidorna i dubbel bokföring? | 0) Debet och kredit / 1) Brutto och netto / 2) Moms och skatt / 3) Plus och minus
+forf-0049 [Bokslutsdags] Vad visar ett företags balansräkning? | 0) Kunder och leverantörer / 1) Löner och pensioner / 2) Priser och rabatter / 3) Tillgångar och skulder
+forf-0050 [Ekonomernas ord] Vad kan ett företag som är likvidt göra? | 0) Betala sina skulder i tid / 1) Låna ut pengar till staten / 2) Flytta utan tillstånd / 3) Undvika all skatt
+forf-0051 [På förpackningen] Vad har man räknat bort när man anger en varas nettovikt? | 0) Fettet i varan / 1) Förpackningen / 2) Momsen / 3) Vattnet i varan
+forf-0052 [Aktieaffärer] Vad kallas avgiften man betalar till banken eller mäklaren när man köper aktier? | 0) Amortering / 1) Courtage / 2) Dividend / 3) Moms
+forf-0053 [Aktieaffärer] Vad händer när ett företag gör en aktiesplit? | 0) Aktien tas bort från börsen / 1) Vinsten delas ut kontant / 2) Varje aktie delas i flera mindre / 3) Företaget delas i två bolag
+forf-0054 [På börsen] Vad kallas ett avtal om att köpa något vid ett framtida datum till ett redan bestämt pris? | 0) Fond / 1) Faktura / 2) Termin / 3) Obligation
+forf-0055 [Djur på börsen] Vilket djur får ge namn åt en börs där kurserna stiger? | 0) Björnen / 1) Hajen / 2) Tjuren / 3) Örnen
+forf-0056 [Lat sparform] Vad försöker en indexfond göra? | 0) Följa ett visst marknadsindex / 1) Slå alla andra fonder / 2) Undvika alla aktier / 3) Bara köpa guld
+forf-0057 [Spara med spänning] Vad hände med räntan på statens premieobligationer? | 0) Den skänktes bort / 1) Den lottades ut bland spararna / 2) Den växte för varje år / 3) Den betalades i guld
+forf-0058 [Bolag i bolag] Vad ägnar sig ett rent holdingbolag åt? | 0) Att lagra andras varor / 1) Att äga andra bolag / 2) Att hyra ut personal / 3) Att sälja försäkringar
+forf-0059 [Sällsynta djur] Vilket sagodjur får ge namn åt ett nystartat bolag värt över en miljard dollar? | 0) Fågel Fenix / 1) Draken / 2) Pegasus / 3) Enhörningen
+forf-0060 [Gott rykte] Vad betyder goodwill för ett företag? | 0) Låga löner / 1) Gratis reklam / 2) Stora lager / 3) Gott anseende
+forf-0061 [Grön yta] Vad försöker företag som ägnar sig åt greenwashing framstå som? | 0) Svenska / 1) Billiga / 2) Miljövänliga / 3) Moderna
+forf-0062 [På hotellet] Vad i hotellrummen fick Jay Westervelt att mynta ordet greenwashing 1986? | 0) Gröna sängkläder / 1) Reklam för ekologisk frukost / 2) Skyltar om att återanvända handduken / 3) Plastblommor i fönstret
+forf-0063 [Mellan led] Vilka säljer en grossist främst till? | 0) Turister / 1) Banker / 2) Butiker / 3) Enskilda hushåll
+forf-0064 [På chefsstolen] Vad står förkortningen vd för? | 0) Verksamhetsdirektör / 1) Vice direktör / 2) Verkställande direktör / 3) Varuhusdirektör
+forf-0065 [Vem bestämmer?] Vem utser den verkställande direktören i ett aktiebolag? | 0) De anställda / 1) Bolagsverket / 2) Banken / 3) Styrelsen
+forf-0066 [Vem bestämmer?] Vad kallas mötet som är det högsta beslutande organet i ett aktiebolag? | 0) Börsmötet / 1) Bolagsstämman / 2) Styrelsemötet / 3) Ledningsgruppen
+forf-0067 [Danska bolag] Vad visar bokstäverna A/S efter ett danskt företagsnamn? | 0) Att det är statligt / 1) Att det är hovleverantör / 2) Att det grundades före 1900 / 3) Att det är ett aktiebolag
+forf-0068 [Shoppa hemifrån] Hur valde man oftast varorna när man handlade på postorder på 1900-talet? | 0) Man gissade / 1) Man gick till ett lager / 2) Man bläddrade i en katalog / 3) Man såg dem på tv
+forf-0069 [På lönebeskedet] Vad kallas den del av lönen som är kvar när skatten är dragen? | 0) Grundlön / 1) Ackordslön / 2) Nettolön / 3) Bruttolön
+forf-0070 [Mjuk landning] Vad kallas ett stort avgångsvederlag för chefer i vardagligt tal? | 0) Säkerhetsbälte / 1) Livboj / 2) Fallskärm / 3) Madrass
+forf-0071 [Lite latin] Vad betyder ordet bonus på latin? | 0) Mer / 1) God / 2) Gåva / 3) Vinst
+forf-0072 [Gömda pengar] Vad lockar företag och rika personer till ett skatteparadis? | 0) Låg eller ingen skatt / 1) Gratis mark / 2) Fina stränder / 3) Låga elpriser
+forf-0073 [Från krig till affärer] Vad var en entreprenör i medeltidens Frankrike? | 0) Ledare för ett teatersällskap / 1) Befälhavare över legosoldater / 2) Uppköpare av spannmål / 3) Kungens skatteindrivare
+forf-0074 [På flygplatsen] Vad slipper man betala när man handlar taxfree? | 0) Skatt / 1) Växlingsavgift / 2) Ränta / 3) Frakt
+forf-0075 [När olyckan är framme] Vad kallas den del av skadan som man själv får betala trots att man är försäkrad? | 0) Premie / 1) Självrisk / 2) Skadestånd / 3) Egenavgift
+forf-0076 [Säkert kort] Vem tecknar en återförsäkring? | 0) En hyresgäst / 1) En pensionär / 2) En bilägare / 3) Ett försäkringsbolag
+forf-0077 [Bokstavskombinationer] Vad står bokstaven W för i företagens SWOT-analys? | 0) Weaknesses / 1) World / 2) Wealth / 3) Work
+forf-0078 [Bokstavskombinationer] Vad menas med B2B i affärsvärlden? | 0) Köp av begagnade varor / 1) Handel mellan företag / 2) Två för en-rabatt / 3) Handel mellan länder
+forf-0079 [I butiken] Vad hoppas butiken på när den säljer en vara till lockpris? | 0) Att varan blir en klassiker / 1) Att slippa betala moms / 2) Att kunden köper mer än så / 3) Att kunden betalar kontant
+forf-0080 [Kort och gott] Vad är ordet rea en förkortning av? | 0) Reduktion / 1) Realisation / 2) Reaktion / 3) Reservation
+forf-0081 [Efter julen] Vad kallas den stora rean som traditionellt följer direkt på julhandeln? | 0) Höstrea / 1) Black Friday / 2) Trettondagsrea / 3) Mellandagsrea
+forf-0082 [Shopping på nätet] Vad kallas måndagen efter thanksgiving, då julhandeln på nätet drar igång? | 0) Cyber Monday / 1) Click Monday / 2) Super Monday / 3) Blue Monday
+forf-0083 [Slut i luften] Vilket lands stora nationella flygbolag försvann 2002 efter 71 år i luften? | 0) Portugal / 1) Danmark / 2) Schweiz / 3) Österrike
+forf-0084 [I butiken] Vad innebär öppet köp? | 0) Att man kan ångra köpet / 1) Att butiken har öppet dygnet runt / 2) Att man betalar i efterhand / 3) Att priset kan prutas
+forf-0085 [I butiken] Vad får man ibland i stället för pengar när man lämnar tillbaka en vara? | 0) Garantibevis / 1) Rabattkod / 2) Tillgodokvitto / 3) Faktura
+forf-0086 [Bra att veta] Hur länge gäller ett svenskt presentkort om inget slutdatum står på det? | 0) 10 år / 1) För alltid / 2) 3 år / 3) 1 år
+forf-0087 [Klaga på latin] Vad betyder det latinska ordet bakom reklamation, att klaga på en vara? | 0) Skicka tillbaka / 1) Ropa mot / 2) Be om hjälp / 3) Visa upp
+forf-0088 [Fyndläge] Vad är speciellt med en outlet? | 0) Man får bara titta, inte köpa / 1) Företag säljer sina varor billigare där / 2) Allt som säljs är begagnat / 3) Den är bara öppen på natten
+forf-0089 [Fynda ute] Var säljer man sina saker på en bakluckeloppis? | 0) I ett växthus / 1) I källaren / 2) Vid bilen / 3) På en båt
+forf-0090 [Svensk klassiker] Vad löste Axel Karlson upp för att få fram Karlsons klister? | 0) Stearinljus / 1) Fiskben / 2) Potatismjöl / 3) Gamla filmrester
+forf-0091 [Lyser än] Vid vilken trafikplats i Stockholm lyser den gamla ljusreklamen för tandkrämen Stomatol? | 0) Slussen / 1) Hornstull / 2) Stureplan / 3) Odenplan
+forf-0092 [Tvål i rutan] Vad för slags produkter gjordes det reklam för i de amerikanska serier som gav oss ordet tvålopera? | 0) Disktrasor / 1) Tvål och såpa / 2) Operabiljetter / 3) Tandkräm
+forf-0093 [Premiär i rutan] Vilken sorts produkt gjorde Storbritanniens första tv-reklam 1955 reklam för? | 0) Tandkräm / 1) Choklad / 2) Bilar / 3) Te
+forf-0094 [Reklam i bakhåll] Vad kännetecknar gerillamarknadsföring? | 0) Reklam riktad till soldater / 1) Reklam som bara visas i krig / 2) Överraskande reklam med små medel / 3) Mycket dyr tv-reklam
+forf-0095 [Kända ansikten] Vad är merchandise från en film eller artist? | 0) Gratisbiljetter / 1) Recensioner i tidningen / 2) Prylar med filmens eller artistens motiv / 3) Musikens upphovsrätt
+forf-0096 [På tunnelbanan] Vad var ovanligt med dagstidningen Metro när den startade i Stockholm 1995? | 0) Den kom bara på helger / 1) Den innehöll bara bilder / 2) Den var tryckt på gult papper / 3) Den var gratis
+forf-0097 [På reklambyrån] Vad ansvarar en copywriter på en reklambyrå främst för? | 0) Texten / 1) Musiken / 2) Bilderna / 3) Fakturorna
+forf-0098 [Mer i kassan] Vad gör ett företag vid en nyemission? | 0) Ger ut nya aktier / 1) Byter ut hela styrelsen / 2) Öppnar en ny fabrik / 3) Köper tillbaka sina aktier
+forf-0099 [Snabba affärer] Hur länge behåller en så kallad daytrader sina aktier som längst? | 0) En månad / 1) Tills nästa utdelning / 2) Till börsen stänger samma dag / 3) En vecka
+forf-0100 [Rund kändis] Vad kunde man se Michelingubben göra i äldre tider? | 0) Cykla / 1) Spela dragspel / 2) Laga mat / 3) Röka cigarr
+forf-0101 [På tändsticksasken] Vilken sagofigur föreställde teckningen som gjordes om till pojken på Solstickans tändsticksask? | 0) Tummelisa / 1) Askungen / 2) Törnrosa / 3) Rödluvan
+forf-0102 [Till kaffet] I vilket land lanserades mintchokladen After Eight 1962? | 0) Belgien / 1) Storbritannien / 2) Schweiz / 3) USA
+forf-0103 [Dyra misstag] Vilket känt företag bytte 1985 smak på sin dryck och ångrade sig efter några månader? | 0) Coca-Cola / 1) Schweppes / 2) Pepsi / 3) Fanta
+forf-0104 [Skrämmande nymodighet] Vilken nyhet i England kunde kunderna prova på varuhuset Harrods 1898? | 0) Rabattkort / 1) Skyltdocka / 2) Rulltrappa / 3) Kassaapparat
+forf-0105 [Hemlighet på latin] Vad betyder det latinska uttryck som gett den tyska läsken Sinalco dess namn? | 0) Ren natur / 1) God hälsa / 2) Utan alkohol / 3) Med bubblor
+forf-0106 [Hallå där!] Vad sålde man vid den första organiserade telefonförsäljningen i USA 1908? | 0) Livförsäkringar / 1) Prenumerationer på tidningar / 2) Dammsugare / 3) Annonser i telefonkataloger
+forf-0107 [Vems ord?] Vilket av dessa ord var från början ett varumärke? | 0) Tekanna / 1) Kastrull / 2) Termos / 3) Karaff
+forf-0108 [Vems ord?] Vilket av dessa ord började som ett registrerat varumärke? | 0) Piano / 1) Trumpet / 2) Grammofon / 3) Fiol
+forf-0109 [Upp med händerna] Vad har gjort bankrån svårare sedan 1970-talet? | 0) Större sedlar / 1) Färre helgdagar / 2) Kameror och tidlås / 3) Högre skatter
+forf-0110 [Säg det enklare] Vad är det varumärkesfria ordet för eternit? | 0) Mineralull / 1) Rostfritt stål / 2) Plywood / 3) Asbestcement
+forf-0111 [Gurkstrid] Vilket ord för en kryddig inläggning slogs två svenska livsmedelsföretag om i domstol? | 0) Smörgåsgurka / 1) Saltgurka / 2) Västeråsgurka / 3) Bostongurka
+forf-0112 [Skyddat namn] Hur länge gäller en varumärkesregistrering i Sverige innan den måste förnyas? | 0) 1 år / 1) 10 år / 2) 25 år / 3) 70 år
+forf-0113 [Konst eller kladd] Vem har upphovsrätt till en tavla som en schimpans har målat? | 0) Schimpansen / 1) Ingen / 2) Staten / 3) Djurparken
+forf-0114 [Udda bank] Vad är speciellt med en svensk sparbank jämfört med en vanlig bank? | 0) Den lånar aldrig ut pengar / 1) Den har bara barn som kunder / 2) Den saknar ägare / 3) Den ägs av kungen
+forf-0115 [I fickan] Vad smörjer man in med Lypsyl? | 0) Händerna / 1) Läpparna / 2) Fötterna / 3) Håret
+forf-0116 [Passar den?] Vad kallas det lilla båset i klädaffären där man testar kläder? | 0) Kabyss / 1) Provhytt / 2) Loge / 3) Garderob
+forf-0117 [Rikast i världen] Vilken amerikansk affärstidning är känd för sin årliga lista över världens rikaste personer? | 0) Time / 1) National Geographic / 2) Forbes / 3) Vogue
+forf-0118 [Vem skrev det?] Vad är ovanligt med artiklarna i den brittiska tidskriften The Economist? | 0) De har inga rubriker / 1) De är skrivna på vers / 2) De är osignerade / 3) De är högst en sida långa
+forf-0119 [Aktiehysteri] Vilken butikskedjas aktie rusade i början av 2021 när användare på Reddit gick samman? | 0) Toys R Us / 1) Gamestop / 2) Blockbuster / 3) Best Buy
+forf-0120 [På skämt] Vilken hundras syns på kryptovalutan Dogecoins logotyp? | 0) Pudel / 1) Tax / 2) Shiba / 3) Mops
+forf-0121 [Digitala pengar] Vilket land blev 2021 först med att göra bitcoin till officiell valuta? | 0) Singapore / 1) Japan / 2) Estland / 3) El Salvador
+forf-0122 [Digitala pengar] Vilken kryptovaluteplattform skapades av programmeraren Vitalik Buterin? | 0) Dogecoin / 1) Bitcoin / 2) Litecoin / 3) Ethereum
+forf-0123 [Smart godis] Vilken pryl liknade den första PEZ-automaten från slutet av 1940-talet? | 0) En nyckel / 1) En ficklampa / 2) En tändare / 3) En penna
+forf-0124 [Smart godis] Varför fick chokladgodiset M&M's sitt sockerskal? | 0) För att det var billigare / 1) För att inte smälta i handen / 2) För att likna knappar / 3) För att barn inte skulle äta för mycket
+forf-0125 [Söt affär] Vad var den allra första produkten med Hello Kitty på? | 0) En plånbok / 1) En klocka / 2) En mössa / 3) En cykel
+forf-0126 [Fest och bus] Vad sålde Buttericks från början, långt innan det blev en butik för festprylar? | 0) Fyrverkerier / 1) Trolleritrick / 2) Hattar / 3) Mönster till kläder
+forf-0127 [Inget dyrt] Vad var speciellt med varorna i F.W. Woolworths första lyckade butik 1879? | 0) Ingen kostade mer än tio cent / 1) Alla var importerade / 2) Alla var begagnade / 3) Alla såldes på kredit
+forf-0128 [Billigt varuhus] Vad stod namnet på varuhuskedjan Epa för? | 0) Ekonomiska prisavdelningen / 1) Enhetsprisaktiebolaget / 2) Europas prisallians / 3) Extra prisvärda artiklar
+forf-0129 [Lite latin] Vad betyder det latinska ord som gav varuhuskedjan Domus dess namn? | 0) Vänskap / 1) Pengar / 2) Handel / 3) Hus
+forf-0130 [Dold hälsning] Vad påminner de två röda L:en i Willys logotyp om? | 0) Grundarens två döttrar / 1) Staden Lund / 2) Butikerna LL:s Livs / 3) Orden låga löften
+forf-0131 [Utan krusiduller] Vilken vara blev 1975 den första i Konsums märkeslösa serie Blåvitt? | 0) Knäckebröd / 1) Toalettpapper / 2) Kaffe / 3) Tandkräm
+forf-0132 [Före storfavoriten] Vilken butikskedja startade Erling Persson 1943, flera år före Hennes & Mauritz? | 0) Clas Ohlson / 1) Ur & Penn / 2) Kappahl / 3) Lindex
+forf-0133 [Oväntad start] Vad sålde Sven-Axel Svensson i sin butik i Söderköping innan han grundade smyckeskedjan Glitter? | 0) Skor / 1) Fisk / 2) Tobak / 3) Blommor
+forf-0134 [Andra chansen] Vilken organisation äger secondhandkedjan Myrorna? | 0) Svenska kyrkan / 1) Röda Korset / 2) Rädda Barnen / 3) Frälsningsarmén
+forf-0135 [Kunglig belöning] Vad hade Göteborgsapotekaren Luth gjort 1718 för att få kalla sitt apotek Kronan? | 0) Uppfunnit en ny salva / 1) Botat kungens hosta / 2) Levererat till en kungs balsamering / 3) Lånat ut pengar till kriget
+forf-0136 [Lagt kort ligger] Hur kan ett avtal slutas, förutom på papper? | 0) Bara inför domstol / 1) Bara på banken / 2) Muntligt / 3) Det går inte alls
+forf-0137 [Så handlade man] Hur fick man sina varor i äldre tiders butiker? | 0) Personalen hämtade dem bakom disken / 1) De kom på ett rullband / 2) Man drog en lott / 3) Man plockade själv från hyllorna
+forf-0138 [I mataffären] Varför måste man i många butiker stoppa ett mynt i kundvagnen? | 0) För att skänka till välgörenhet / 1) För att betala för slitaget / 2) För att bromsen ska lossna / 3) För att den ska lämnas tillbaka
+forf-0139 [I mataffären] Varför är kundvagnar smalare framtill än baktill? | 0) För att varorna ska ligga stilla / 1) För att kunna skjutas in i varandra / 2) För att gå lättare i svängar / 3) För att barnen ska se bättre
+forf-0140 [I mataffären] Vilket företag, mest känt för porslin, tog 1970 fram den svenska kundkorgen i plast? | 0) Kosta Boda / 1) Höganäs / 2) Rörstrand / 3) Gustavsberg
+forf-0141 [Doftande knep] Vilken avdelning placerade varuhuset Selfridges nära ingången, ett knep som många kopierat? | 0) Möbler / 1) Matvaror / 2) Leksaker / 3) Parfym
+forf-0142 [Långt från torget] Var ligger stormarknader oftast? | 0) I utkanten av staden / 1) På flygplatser / 2) Mitt på torget / 3) I tunnelbanan
+forf-0143 [Shoppa i Paris] I vilken stad grundades 1852 det berömda varuhuset Le Bon Marché? | 0) Paris / 1) New York / 2) Bryssel / 3) London
+forf-0144 [Shoppa i Moskva] Vid vilket torg ligger det berömda Moskvavaruhuset Gum? | 0) Pusjkintorget / 1) Teatertorget / 2) Manegetorget / 3) Röda torget
+forf-0145 [Shoppa i Berlin] I vilken stad ligger lyxvaruhuset KaDeWe? | 0) Zürich / 1) München / 2) Berlin / 3) Wien
+forf-0146 [Stor familj] Vad kallas ett moderbolag tillsammans med sina dotterbolag? | 0) Filial / 1) Koncern / 2) Kooperativ / 3) Kartell
+forf-0147 [Shoppa i Milano] Vilken poet hittade på namnet på den italienska varuhuskedjan La Rinascente? | 0) Eugenio Montale / 1) Gabriele D'Annunzio / 2) Dante Alighieri / 3) Giacomo Leopardi
+forf-0148 [Barnens favorit] Vad säljer den anrika Londonbutiken Hamleys på Regent Street? | 0) Hattar / 1) Leksaker / 2) Böcker / 3) Te
+forf-0149 [Shoppa i öknen] Vad har Dubai Mall inne i gallerian, förutom över tusen butiker? | 0) Akvarium och isbana / 1) Fotbollsstadion / 2) Skidbacke och simhall / 3) Djurpark med elefanter
+forf-0150 [Namnbråk] Vilket företag tvingade West Edmonton Mall att byta namn på nöjesparken Fantasyland? | 0) Disney / 1) Legoland / 2) Warner Bros. / 3) Universal
+forf-0151 [Shoppa inne] Vad finns mitt inne i det amerikanska köpcentrumet Mall of America? | 0) En galoppbana / 1) En nöjespark / 2) Ett planetarium / 3) En regnskog
+forf-0152 [Trettio i topp] Vad syftar siffran 30 på i börsindexet OMXS30? | 0) Dagarna i en månad / 1) Antalet aktier i indexet / 2) Året då det startade / 3) Procenten det får falla
+forf-0153 [Överens] Vad har man av tradition kunnat bekräfta med bara ett handslag? | 0) En betalning / 1) En lön / 2) Ett avtal / 3) En semester
+forf-0154 [Fredagsmys förr] Vad kunde man hyra hos kedjan Blockbuster? | 0) Smokingar / 1) Filmer / 2) Bilar / 3) Skidor
+forf-0155 [Krångligt för jurister] Vad betyder ordet firma i lagens mening? | 0) Företagets namn / 1) Företagets lokal / 2) Företagets kassa / 3) Företagets ägare
+forf-0156 [Olyckligt efternamn] Vad var familjen bakom Lidl rädd att folk skulle tänka på om butiken fick heta Schwarz? | 0) Svarta marknaden / 1) Digerdöden / 2) Svartsjuka / 3) Svarta magin
+forf-0157 [Tid är pengar] Vad sålde Richard Sears på postorder när han startade det företag som blev Sears? | 0) Cyklar / 1) Gevär / 2) Klockor / 3) Symaskiner
+forf-0158 [Krogens slantlåda] Vad kunde gästen ta ur de lådor med myntinkast som fanns på engelska krogar från 1600-talet? | 0) Tobak / 1) Papper / 2) Sytråd / 3) Salt
+forf-0159 [Stora krascher] Vilket amerikanskt energibolag gick under 2001 efter en av historiens största bokföringsskandaler? | 0) Texaco / 1) Enron / 2) Chevron / 3) Lehman Brothers
+forf-0160 [Stora krascher] Vad hände med Enrons revisorer, företaget Arthur Andersen, efter skandalen? | 0) Det fick ett pris / 1) Det upplöstes / 2) Det tog över Enron / 3) Det bytte namn till KPMG
+forf-0161 [Stora krascher] Vad sålde främst det italienska företaget Parmalat, som kraschade i en jätteskandal 2003? | 0) Mejerivaror / 1) Bildelar / 2) Resor / 3) Kläder
+forf-0162 [Stora krascher] I vilket land avslöjades 2020 att det saknades 1,9 miljarder euro i bolaget Wirecards kassa? | 0) Österrike / 1) Irland / 2) Tyskland / 3) Frankrike
+forf-0163 [It-bubblan] Vad sålde Boo.com, den svenskledda nätbutik som kraschade i maj 2000? | 0) Böcker / 1) Resor / 2) Kläder / 3) Musik
+forf-0164 [Andra chansen] Vad kallades en second hand-butik ofta förr i Sverige? | 0) Lumpboden / 1) Bättre begagnat / 2) Gammalt och gott / 3) Fattigboden
+forf-0165 [Räkningen sköter sig] Hur betalas en räkning som man har på autogiro? | 0) Pengarna dras automatiskt från kontot / 1) Man betalar kontant på posten / 2) Den betalas en gång om året / 3) Arbetsgivaren betalar den
+forf-0166 [Glömd räkning] Vad vill den som skickar ett inkassokrav? | 0) Sälja en försäkring / 1) Få en vara reparerad / 2) Få en skuld betald / 3) Låna ut mer pengar
+forf-0167 [Dyra slantar] Varför kallades vissa snabba smålån för sms-lån? | 0) De var korta som ett sms / 1) Man ansökte via mobilen / 2) De gavs bara till teleföretag / 3) Banken hette SMS
+forf-0168 [På hyllkanten] Vad visar jämförpriset på en förpackning med ris? | 0) Priset per kilo / 1) Förra veckans pris / 2) Priset utan moms / 3) Priset i grannbutiken
+forf-0169 [Gratis är gott] Varför delar företag ut varuprover gratis? | 0) För att bli av med skräp / 1) För att slippa skatt / 2) För att locka folk att köpa varan / 3) För att lagen kräver det
+forf-0170 [Ring inte hit] Vad slipper man om man anmäler sitt nummer till Nix-registret? | 0) Dyra samtalsavgifter / 1) Telefonförsäljare / 2) Felringningar / 3) Skräppost
+forf-0171 [På brevlådan] Vad händer om man sätter ”Ingen reklam, tack” på brevlådan? | 0) Man får reklam på mejl i stället / 1) Man slipper all post / 2) Man slipper alla räkningar / 3) Man slipper oadresserad reklam
+forf-0172 [Läs allt om det!] Vad är en löpsedel till för? | 0) Att sälja tidningar / 1) Att visa vägen i ett lopp / 2) Att varna för halka / 3) Att räkna röster
+forf-0173 [Från tryckeriet] Vad var en logotyp från början, på tryckeriernas tid? | 0) En extra stor första bokstav / 1) Ett helt ord gjutet i ett stycke / 2) En stämpel i lack / 3) Tryckarens namnteckning
+forf-0174 [Många bäckar små] Hur får man ihop pengar genom crowdfunding? | 0) Många bidrar med lite var / 1) Staten ger ett bidrag / 2) Banken lånar ut allt / 3) En rik person betalar allt
+forf-0175 [Jobb för jobb] Från vilken bransch är ordet gig i gigekonomi hämtat? | 0) Filmen / 1) Musiken / 2) Sjöfarten / 3) Idrotten
+forf-0176 [Mitt är ditt] Vad går delningsekonomi ut på? | 0) Att låna och hyra i stället för att äga / 1) Att staten äger allt / 2) Att dela notan på restaurang / 3) Att alla får samma lön
+forf-0177 [På jobbet] Vad saknas mellan skrivborden i ett kontorslandskap? | 0) Datorer / 1) Fasta väggar / 2) Lampor / 3) Mattor
+forf-0178 [På jobbet] Vad får man göra på jobbet när det är casual Friday? | 0) Gå hem före lunch / 1) Ta med sin hund / 2) Klä sig ledigare / 3) Jobba hemifrån
+forf-0179 [Fri som fågeln] Vad var en frilans från början, enligt ordets ursprung? | 0) En vandrande präst / 1) En sjökapten / 2) En legosoldat / 3) En rymling
+forf-0180 [Banken hemma] När kan man oftast använda sin internetbank? | 0) Dygnet runt / 1) Bara när kontoret har öppet / 2) Bara före klockan 15 / 3) Bara på vardagar
+forf-0181 [Inhopp] Vad hyr ett bemanningsföretag ut? | 0) Maskiner / 1) Kontor / 2) Personal / 3) Bilar
+forf-0182 [Otur i spel] Vad är en nitlott? | 0) En lott utan vinst / 1) En förfalskad lott / 2) En lott med högsta vinsten / 3) En lott som ger ny lott
+forf-0183 [Hoppsan!] Vad skyddar en så kallad drulleförsäkring mot? | 0) Dåligt väder / 1) Höjda priser / 2) Sådant man själv råkar förstöra / 3) Att bli av med jobbet
+forf-0184 [Mycket gammalt] Vad byggde det japanska företaget Kongō Gumi i över 1 400 år? | 0) Vattenkvarnar / 1) Krigsfartyg / 2) Broar / 3) Tempel
+forf-0185 [Mycket gammalt] Vad har det italienska familjeföretaget Beretta tillverkat sedan 1500-talet? | 0) Klockor / 1) Glas / 2) Violiner / 3) Vapen
+forf-0186 [Lyckat misstag] Vad försökte Avedis Zildjian göra när han i stället kom på metallen till sina cymbaler? | 0) Krut / 1) Spegelglas / 2) Porslin / 3) Guld
+forf-0187 [Kunglig present] Under vilken helg har Englands monark av tradition delat ut särskilda silvermynt till fattiga? | 0) Påsk / 1) Pingst / 2) Jul / 3) Allhelgona
+forf-0188 [Kreativa skatter] Vad räknade man i 1700-talets Sverige för att bestämma skatten på ett hus? | 0) Boende och husdjur / 1) Skorstenar och ugnar / 2) Dörrar och fönster / 3) Rum och trappor
+forf-0189 [På resande fot] Vad är företaget Forex mest känt för att sälja? | 0) Kartor / 1) Utländska pengar / 2) Tågbiljetter / 3) Resväskor
+forf-0190 [Smart idé] Vad klippte Sara Blakely sönder när hon fick idén till underklädesföretaget Spanx? | 0) En baddräkt / 1) Ett par strumpbyxor / 2) Ett par jeans / 3) En T-tröja
+forf-0191 [Från plast till kaffe] Vilket svenskt företag arbetade Howard Schultz för innan han gjorde Starbucks till en världskedja? | 0) Hammarplast / 1) Perstorp / 2) Ikea / 3) Electrolux
+forf-0192 [Rätt man på rätt plats] Vad sålde Ray Kroc när han kom in på bröderna McDonalds restaurang? | 0) Servetter / 1) Milkshakemaskiner / 2) Potatis / 3) Kassaapparater
+forf-0193 [Engångstänk] Vad sålde företaget där King Camp Gillette arbetade innan han kom på sin rakhyvel? | 0) Symaskiner / 1) Kapsyler / 2) Tandborstar / 3) Biblar
+forf-0194 [Snål miljardär] Vilken miljardär är känd för att ha bott kvar i den villa i Omaha som han köpte 1957? | 0) Warren Buffett / 1) Bill Gates / 2) George Soros / 3) Michael Bloomberg
+forf-0195 [Dyrt papper] Varför kostar en A-aktie i Warren Buffetts bolag Berkshire Hathaway hundratusentals dollar? | 0) Det finns bara tio stycken / 1) Den är tryckt på guld / 2) Den har aldrig delats upp / 3) Den ger rätt till en bil
+forf-0196 [Tidig start] Vad startade Richard Branson redan som elev på Stowe School? | 0) En cykelverkstad / 1) En tidning / 2) Ett café / 3) Ett flygbolag
+forf-0197 [Nya i klassen] Varför fick skivaffären som blev Virgin-koncernen ett namn som betyder jungfru? | 0) De kom från Jungfruöarna / 1) De sålde bara oanvända skivor / 2) Grundarna var födda i Jungfruns tecken / 3) Grundarna var nybörjare i affärer
+forf-0198 [Ensam i sällskapet] Vilken företagare var enda kvinna på Times lista över 1900-talets tjugo främsta affärsgenier? | 0) Helena Rubinstein / 1) Coco Chanel / 2) Oprah Winfrey / 3) Estée Lauder
+forf-0199 [Namnlek] Hur kom Oprah Winfrey på namnet Harpo till sitt produktionsbolag? | 0) Det är namnet på hennes hemby / 1) Det är hennes hunds namn / 2) Det är Oprah baklänges / 3) Det betyder harpa på spanska
+forf-0200 [Rik på samtal] Inom vilken bransch blev mexikanen Carlos Slim en av världens rikaste? | 0) Guldgruvor / 1) Olja / 2) Telefoni / 3) Tequila
+forf-0201 [Varm start] Vad sålde den blivande mediemagnaten Jan Stenbeck som student i Uppsala? | 0) Mopeder / 1) Skoltröjor / 2) Kurslitteratur / 3) Studentmössor
+forf-0202 [Före Barbie] Vad tillverkade leksaksjätten Mattel bland annat i början? | 0) Tennsoldater / 1) Möbler till dockskåp / 2) Drakar / 3) Gungor
+forf-0203 [Mitt hem?] Vem äger egentligen lägenheten när man har köpt en bostadsrätt? | 0) Bostadsrättsföreningen / 1) Den som bor där / 2) Kommunen / 3) Banken
+forf-0204 [Nordiska appar] Vilken bank skapade den danska betalappen Mobilepay? | 0) Handelsbanken / 1) Jyske Bank / 2) Nordea / 3) Danske Bank
+forf-0205 [Kalla nerver] Hur går en holländsk auktion till? | 0) Alla bjuder i hemlighet / 1) Varan lottas ut / 2) Lägsta budet vinner / 3) Priset sänks tills någon slår till
+forf-0206 [Vilda västern] Vilken berömd postservice med ryttare köpte banken Wells Fargo 1866? | 0) Orientexpressen / 1) Pacific Mail / 2) Texas Rangers / 3) Ponnyexpressen
+forf-0207 [Bokstavskombinationer] Vad gör organisationen IMF? | 0) Delar ut Nobelpris / 1) Trycker eurosedlar / 2) Lånar ut pengar till länder i kris / 3) Bestämmer oljepriset
+forf-0208 [Flyttade verk] I vilken stad ligger Konsumentverket sedan 2007? | 0) Karlstad / 1) Norrköping / 2) Borås / 3) Sundsvall
+forf-0209 [Runt hörnet] Vad kan gömma sig inne i vissa rundade annonspelare? | 0) En hiss / 1) En brunn / 2) En toalett / 3) En telefonväxel
+forf-0210 [På jobbet] Vad innebär det att bli permitterad? | 0) Man får högre lön / 1) Man flyttas till en annan stad / 2) Man är anställd men får inget arbete / 3) Man får sparken direkt
+forf-0211 [När priserna sjunker] Vem tjänar mest på en oväntad deflation, när priserna faller? | 0) Den som just köpt hus / 1) Den som är arbetslös / 2) Den som har sparade pengar / 3) Den som har stora lån
+forf-0212 [Tryck på knappen] Vad fick besökaren ur den första kända varuautomaten, byggd i Alexandria på 000-talet? | 0) Bröd / 1) Rökelse / 2) Vin / 3) Heligt vatten
+forf-0213 [Tryck på knappen] I vilket land finns flest varuautomater per invånare? | 0) Brasilien / 1) Island / 2) Japan / 3) Indien
+forf-0214 [Burken tillbaka] Varför betalar man pant när man köper en burk läsk? | 0) För att ersätta momsen / 1) För att stödja idrotten / 2) För att betala butikens kyl / 3) För att burken ska lämnas in
+forf-0215 [Trogen kund] Vad samlar man oftast på sig när man visar sitt bonuskort i kassan? | 0) Poäng / 1) Frimärken / 2) Ränta / 3) Aktier
+forf-0216 [Konflikt på jobbet] Vad gör arbetare som går i strejk? | 0) Byter jobb med chefen / 1) Arbetar dubbelt så länge / 2) Lägger ned arbetet / 3) Arbetar gratis
+forf-0217 [Överens] Vilka är det som sluter ett kollektivavtal? | 0) Två grannländer / 1) Facket och arbetsgivaren / 2) Banken och kunden / 3) Köparen och säljaren
+forf-0218 [På jobbet] Var sitter man oftast när man arbetar på distans? | 0) På kafé / 1) Hemma / 2) På hotell / 3) Hos kunden
+forf-0219 [Bara nästan rätt] Vad gör en falskmyntare? | 0) Fuskar i kortspel / 1) Byter ut pengar i utlandet / 2) Samlar på gamla mynt / 3) Tillverkar falska pengar
+forf-0220 [Hemmatryckeri] Med vilken vanlig apparat gjorde Albert Talton falska dollarsedlar för sju miljoner? | 0) En laminator / 1) En skrivmaskin / 2) En symaskin / 3) En bläckstråleskrivare
+forf-0221 [Tomma tankar] Vad gjorde flera arabländer 1973 så att priset på olja sköt i höjden? | 0) Minskade oljeproduktionen / 1) Bytte till en gemensam valuta / 2) Började sälja kol i stället / 3) Gick över till kärnkraft
+forf-0222 [Digitala pengar] Vad är bitcoin? | 0) Ett kreditkort / 1) En digital valuta / 2) Ett datorspel / 3) En börs i New York
+forf-0223 [Störst och finast] Vad menas med en butikskedjas flaggskeppsbutik? | 0) Den som ligger vid hamnen / 1) Den största eller mest kända / 2) Den som snart ska stänga / 3) Den allra äldsta
+forf-0224 [Klubban faller] I vilken nordisk stad grundades 1674 ett av världens äldsta auktionshus? | 0) Köpenhamn / 1) Stockholm / 2) Bergen / 3) Helsingfors
+forf-0225 [Dela på ansvaret] Vad riskerar delägarna i ett handelsbolag, till skillnad från aktieägare? | 0) Att själva få betala bolagets skulder / 1) Att aldrig få sälja bolaget / 2) Att förlora rösträtten / 3) Att inte få ta ut någon lön
+forf-0226 [I värsta fall] Hur mycket kan man förlora som mest på en aktie man har köpt? | 0) Ingenting alls / 1) Det man betalade för den / 2) Allt man äger / 3) Dubbelt så mycket
+forf-0227 [Ordets rötter] Från vilket språk kom ordet aktie, som användes av tidens stora handelskompanier? | 0) Nederländska / 1) Italienska / 2) Grekiska / 3) Engelska
+forf-0228 [Du får, jag får] Vad får en sponsor oftast i utbyte när den ger pengar till ett idrottslag? | 0) Medaljer / 1) Ränta / 2) Rätt att spela / 3) Reklam
+forf-0229 [Hus på kredit] Vad är det oftast som är säkerhet för ett bolån? | 0) Bilen / 1) Sparkontot / 2) Möblerna / 3) Själva bostaden
+forf-0230 [Spara lappen] Vad bör man spara för att enkelt kunna bevisa att man har köpt en vara? | 0) Kvittot / 1) Reklambladet / 2) Kassen / 3) Prislappen
+forf-0231 [Före momsen] Vad kallades den svenska omsättningsskatten på 1960-talet, innan den hette moms? | 0) Toms / 1) Tull / 2) Oms / 3) Accis
+forf-0232 [Koll på kunden] Vad vill banken veta när den tar en kreditupplysning på dig? | 0) Om du kan betala tillbaka / 1) Om du har körkort / 2) Om du har bytt namn / 3) Om du är frisk
+forf-0233 [Pant och lån] Vad händer med ett föremål på pantbanken om lånet inte betalas tillbaka? | 0) Det skickas hem till ägaren / 1) Det skänks till museum / 2) Det skrotas / 3) Det säljs på auktion
+forf-0234 [Nytt på marknaden] Hos vilken svensk myndighet registrerar man ett nytt aktiebolag? | 0) Finansinspektionen / 1) Kommerskollegium / 2) Bolagsverket / 3) Konkurrensverket
+forf-0235 [Låt någon annan göra det] Vad innebär outsourcing? | 0) Personalen får bestämma själv / 1) Alla anställda jobbar utomhus / 2) Företaget säljer bara utomlands / 3) Ett annat företag får sköta en del av arbetet
+forf-0236 [Dyrt och fint] Vilka av dessa räknades som lyxvaror i medeltidens Europa? | 0) Ved och kol / 1) Lera och halm / 2) Rovor och kål / 3) Kryddor och siden
+forf-0237 [Ny på banan] Vad är en startup? | 0) En aktiefond / 1) Ett datorprogram / 2) Ett nystartat företag / 3) En kampanjvecka
+forf-0238 [På prislappen] Vad betyder strecket i ett pris som skrivs 99:–? | 0) Ungefär / 1) Noll öre / 2) Halva priset / 3) Extrapris
+forf-0239 [Skepp i plånboken] Vilket skepp fanns på baksidan av den svenska hundralappen från 1965? | 0) Kronan / 1) Amphion / 2) Götheborg / 3) Vasa
+forf-0240 [Färgglada pengar] Vilken färg har den svenska tjugolappen med Astrid Lindgren? | 0) Lila / 1) Röd / 2) Grön / 3) Blå
+forf-0241 [Tindrande ögon] Vilket varuhus i Stockholm är känt för sin årliga julskyltning? | 0) Åhléns / 1) NK / 2) Gekås / 3) Gina Tricot
+forf-0242 [Shoppa i Göteborg] I vilken stad ligger det stora köpcentrumet Nordstan? | 0) Malmö / 1) Umeå / 2) Stockholm / 3) Göteborg
+forf-0243 [Bakom glaset] Vad måste en svensk butik visa för varorna i skyltfönstret? | 0) Tillverkningsåret / 1) Garantitiden / 2) Vikten / 3) Priset
+forf-0244 [Trasig pryl] Vad kan man räkna med om en vara med garanti går sönder av sig själv? | 0) Att priset höjs / 1) Att den lagas eller ersätts / 2) Att man får dubbla pengarna / 3) Att butiken måste stänga
+forf-0245 [Barnens lön] Vad är veckopeng till för? | 0) Att betala barnets skatt / 1) Att barn ska få välja vad de köper / 2) Att köpa julklappar till läraren / 3) Att betala skolmaten
+forf-0246 [Bjällerklang igen] Vad i varuhusen har många anställda klagat på under julhandeln? | 0) Tomtedräkterna / 1) Glöggen / 2) Granarna / 3) Julmusiken
+forf-0247 [Stort på arenan] Vad är en jumbotron, ett varumärke som blivit ett vanligt ord? | 0) En storbildsskärm / 1) En rökmaskin / 2) En högtalare / 3) En strålkastare
+forf-0248 [Shoppa i Paris] Vad finns i La Grande Epicerie, en del av varuhuset Le Bon Marché i Paris? | 0) Mat / 1) Leksaker / 2) Böcker / 3) Möbler
+forf-0249 [Upp i det blå] Vad föreställde flygbolaget Pan Ams berömda logotyp? | 0) En röd örn / 1) En gul sol / 2) En vit svan / 3) En blå jordglob
+forf-0250 [Ny start] Vad betyder det att någon får skuldsanering? | 0) Bilen måste skrotas / 1) Räntan fördubblas / 2) En del eller alla skulder stryks / 3) Skulderna flyttas till barnen

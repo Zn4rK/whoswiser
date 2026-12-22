@@ -1,0 +1,20 @@
+{
+ "duplicates": [
+  {
+   "keep": "nate-0024",
+   "drop": "flae-0209",
+   "note": "Båda: hampa som råvara till rep/linor."
+  },
+  {
+   "keep": "flaa-0100",
+   "drop": "flae-0079",
+   "note": "Båda: Indonesiens röd-vita flagga, via Monaco resp. Polen."
+  },
+  {
+   "keep": "flaa-0231",
+   "drop": "flaf-0003",
+   "note": "Båda: harpan som Irlands statssymbol (riksvapen/euromynt)."
+  }
+ ],
+ "giveaways": []
+}

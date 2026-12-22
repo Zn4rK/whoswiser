@@ -1,0 +1,250 @@
+geoe-0001 [Londonkvarter] Vad var Londonstadsdelen Covent Garden från början? | 0) En hästmarknad / 1) En köksträdgård / 2) En kunglig jaktpark / 3) En kyrkogård
+geoe-0002 [Londonkvarter] I vilken stadsdel i London ligger marknadsgatan Portobello Road? | 0) Soho / 1) Camden Town / 2) Notting Hill / 3) Brixton
+geoe-0003 [Londonkvarter] Vilken stadsdel i norra London är känd för sin marknad och för subkulturer som punk och goth? | 0) Chelsea / 1) Mayfair / 2) Camden Town / 3) Canary Wharf
+geoe-0004 [Skyskrapor och kajer] Vad fanns på platsen där Londons finansdistrikt Canary Wharf ligger i dag? | 0) En kapplöpningsbana / 1) En flygplats / 2) Hamndockor / 3) Ett gasverk
+geoe-0005 [Gatunamn] Vilket klädesplagg har gett namn åt Piccadilly i London? | 0) En kort väst / 1) En styv spetskrage / 2) En knäppt damask / 3) En hög hatt
+geoe-0006 [Gator med rykte] Vilken bransch förknippas Fleet Street i London med? | 0) Tidningar / 1) Juveler / 2) Teater / 3) Skrädderi
+geoe-0007 [På gatan] Vad är Oxford Street i London framför allt känd för? | 0) Shopping / 1) Universitet / 2) Ambassader / 3) Antikvariat
+geoe-0008 [Platsens namn] Vad syftar namnet Electric Avenue i Londonstadsdelen Brixton på? | 0) En lampfabrik / 1) En spårvagnslinje / 2) Elektriska gatlyktor / 3) Ett kraftverk
+geoe-0009 [Torg i världen] Vad betyder namnet på Paristorget Place de la Concorde? | 0) Segertorget / 1) Kungstorget / 2) Frihetstorget / 3) Endräktstorget
+geoe-0010 [På torget] Från vilket land kom den över 3 000 år gamla obelisken på Place de la Concorde i Paris? | 0) Egypten / 1) Grekland / 2) Turkiet / 3) Italien
+geoe-0011 [I Paris] Vilket monument står mitt på platsen i Paris där avenyerna strålar ut som en stjärna? | 0) Bastiljkolonnen / 1) Triumfbågen / 2) Eiffeltornet / 3) Panthéon
+geoe-0012 [Skyskrapor och kajer] Vilken del av Parisområdet är känd för sina kontorsskyskrapor väster om innerstaden? | 0) Quartier Latin / 1) Montmartre / 2) La Défense / 3) Le Marais
+geoe-0013 [Mitt i floden] Vilken ö i Seine är Paris historiska stadskärna? | 0) Île d'Yeu / 1) Île de Ré / 2) Île de la Cité / 3) Belle-Île
+geoe-0014 [I Paris] Vad är Père-Lachaise i Paris? | 0) En saluhall / 1) En begravningsplats / 2) En järnvägsstation / 3) Ett universitet
+geoe-0015 [Gatunamn] Efter vilket grekiskt berg är Parisstadsdelen Montparnasse uppkallad? | 0) Olympos / 1) Parnassos / 2) Ida / 3) Athos
+geoe-0016 [I Paris] Hur många arrondissement är Paris indelat i? | 0) 12 / 1) 16 / 2) 32 / 3) 20
+geoe-0017 [I Paris] Vad heter den vita basilikan på Montmartrekullen i Paris? | 0) Sainte-Chapelle / 1) Notre-Dame / 2) Sacré-Cœur / 3) Saint-Sulpice
+geoe-0018 [New York, New York] Vilken stad i Nederländerna har gett namn åt en stadsdel på norra Manhattan? | 0) Delft / 1) Haarlem / 2) Leiden / 3) Utrecht
+geoe-0019 [New York, New York] Vad syftar namnet på Staten Island i New York på? | 0) En engelsk släkt / 1) Delstaten New York / 2) Nederländernas generalstater / 3) Förenta staterna
+geoe-0020 [New York, New York] Vilken av New Yorks fem stadsdelar ligger på fastlandet? | 0) Brooklyn / 1) Queens / 2) Staten Island / 3) Bronx
+geoe-0021 [New York, New York] Vad kallas gatorna som löper i nord-sydlig riktning på Manhattan? | 0) Boulevards / 1) Lanes / 2) Avenues / 3) Streets
+geoe-0022 [New York, New York] Vad är stadsdelsnamnet Tribeca i New York en förkortning av? | 0) Trinity Beach Canal / 1) Triangle Below Canal Street / 2) Three Bridges Canal Street / 3) Tribune Center Avenue
+geoe-0023 [New York, New York] Vad står stadsdelsnamnet SoHo i New York för? | 0) South of Hoboken / 1) Southern Homesteads / 2) South of Houston Street / 3) South Hollywood
+geoe-0024 [Stadsdelar] I vilken amerikansk stad ligger French Quarter? | 0) Boston / 1) Miami / 2) San Francisco / 3) New Orleans
+geoe-0025 [Platsens namn] Efter vad är partygatan Bourbon Street i New Orleans uppkallad? | 0) En ö i Indiska oceanen / 1) En whiskeysort / 2) En fransk upptäckare / 3) Ett franskt kungahus
+geoe-0026 [Gator med rykte] Vad heter den exklusiva shoppinggatan i Beverly Hills? | 0) Fifth Avenue / 1) Bourbon Street / 2) Rodeo Drive / 3) Lombard Street
+geoe-0027 [Stadens namn] Vilket grekiskt ord ingår i stadsnamnet Minneapolis? | 0) Ordet för sol / 1) Ordet för stad / 2) Ordet för högt berg / 3) Ordet för flod
+geoe-0028 [Smeknamn] Varför kallas Denver The Mile High City? | 0) Dess tv-torn syns en mil bort / 1) Den har en milslång huvudgata / 2) Den ligger en engelsk mil över havet / 3) Den ligger en mil från Klippiga bergen
+geoe-0029 [Stadsdelar] Vad är stadsdelen Venice i Los Angeles känd för, precis som sin italienska namne? | 0) Glasblåsning / 1) Klocktorn / 2) Kanaler / 3) Karnevalsmasker
+geoe-0030 [På gatan] Varför är Lombard Street i San Francisco berömd? | 0) Den är mycket krokig / 1) Den saknar husnummer / 2) Den går under vatten / 3) Den är mycket smal
+geoe-0031 [Djur i stan] Vilka djur brukar ligga och sola vid Pier 39 i San Francisco? | 0) Sjölejon / 1) Pelikaner / 2) Havssköldpaddor / 3) Alligatorer
+geoe-0032 [Stad och vatten] Vilken amerikansk stad ligger delvis under havsytans nivå och skyddas av stora vallar? | 0) New Orleans / 1) Boston / 2) San Diego / 3) Seattle
+geoe-0033 [Bakom namnet] Hur avgjordes det att staden Portland i Oregon skulle heta just så? | 0) Med slantsingling / 1) Med ett armbrytarparti / 2) Med lottdragning / 3) Med folkomröstning
+geoe-0034 [Ord på kartan] Vad betyder Anchorage, namnet på Alaskas största stad? | 0) Isvik / 1) Ankarplats / 2) Björnland / 3) Sista utposten
+geoe-0035 [Ortnamn] Från vilket språk kommer stadsnamnet Detroit, som betyder sund? | 0) Nederländska / 1) Tyska / 2) Franska / 3) Spanska
+geoe-0036 [Namn med historia] Efter vilken fransk kung är Saint Louis i Missouri uppkallat? | 0) Ludvig XIII / 1) Ludvig XIV / 2) Ludvig IX / 3) Ludvig XVI
+geoe-0037 [Kopior i världen] I vilken amerikansk stad står en kopia i full skala av det grekiska templet Parthenon? | 0) Nashville / 1) Memphis / 2) Dallas / 3) Atlanta
+geoe-0038 [Landmärken] I vilken stad i Texas ligger den gamla missionsstationen Alamo? | 0) Austin / 1) Houston / 2) San Antonio / 3) Dallas
+geoe-0039 [Dansant geografi] Vilken 1920-talsdans är uppkallad efter en hamnstad i South Carolina? | 0) Charleston / 1) Foxtrot / 2) Shimmy / 3) Quickstep
+geoe-0040 [Städer som bytt namn] Vilken kanadensisk storstad hette York fram till 1834? | 0) Vancouver / 1) Calgary / 2) Toronto / 3) Montréal
+geoe-0041 [Hette förr] Vad hette den kanadensiska staden Kitchener fram till 1916? | 0) Wien / 1) Berlin / 2) Potsdam / 3) Hamburg
+geoe-0042 [Innanför murarna] Vilken kanadensisk stads gamla stadskärna har bevarade stadsmurar och är världsarv? | 0) Halifax / 1) Montréal / 2) Toronto / 3) Québec
+geoe-0043 [Kärt barn] Vilken kanadensisk stad kallas Hollywood North för sina många filminspelningar? | 0) Québec / 1) Vancouver / 2) Ottawa / 3) Winnipeg
+geoe-0044 [Berlin, Berlin] Vid vilket torg i Berlin står det 368 meter höga tv-tornet? | 0) Pariser Platz / 1) Potsdamer Platz / 2) Alexanderplatz / 3) Gendarmenmarkt
+geoe-0045 [Berlin, Berlin] Vad visar den berömda Weltzeituhr på Alexanderplatz i Berlin? | 0) Tid och väder i Berlin / 1) Klockslag runt om i världen / 2) Planeternas lägen / 3) Tid sedan murens fall
+geoe-0046 [Berlin, Berlin] Vilken shoppinggata i västra Berlin kallas Ku'damm i dagligt tal? | 0) Kurfürstendamm / 1) Friedrichstrasse / 2) Unter den Linden / 3) Karl-Marx-Allee
+geoe-0047 [Berlin, Berlin] Vad var Brandenburger Tor ursprungligen en del av? | 0) En kunglig ridskola / 1) En tullmur runt staden / 2) En kyrka som revs / 3) En bro över Spree
+geoe-0048 [Gatunamn] Vilka hantverkare har gett nöjesgatan Reeperbahn i Hamburg dess namn? | 0) Smeder / 1) Repslagare / 2) Bryggare / 3) Segelmakare
+geoe-0049 [Skyskrapor och kajer] Vad består världsarvet Speicherstadt i Hamburg av? | 0) Arbetarbostäder / 1) Kasinon / 2) Fiskebodar / 3) Lagerhus
+geoe-0050 [Torg i världen] I vilken tysk stad är Marienplatz det centrala torget? | 0) Hamburg / 1) München / 2) Stuttgart / 3) Leipzig
+geoe-0051 [Stad och vatten] Vilken oväntad sport utövas mitt i parken Englischer Garten i München? | 0) Bergsklättring / 1) Fallskärmshoppning / 2) Alpin skidåkning / 3) Surfing
+geoe-0052 [Även kallad] Vilken tysk stad kallas skämtsamt Mainhattan? | 0) Mainz / 1) Mannheim / 2) Frankfurt / 3) Stuttgart
+geoe-0053 [Smeknamn] Vilken tysk stads gamla stadsdel kallas världens längsta bardisk? | 0) Dortmund / 1) Bremen / 2) Düsseldorf / 3) Köln
+geoe-0054 [Romarnas städer] Vilken stad hette Colonia Agrippina under romartiden? | 0) Koblenz / 1) Kiel / 2) Konstanz / 3) Köln
+geoe-0055 [Nytt namn] Vad hette den östtyska staden Chemnitz mellan 1953 och 1990? | 0) Stalinstadt / 1) Karl-Marx-Stadt / 2) Leninstadt / 3) Friedrich-Engels-Stadt
+geoe-0056 [Lärda städer] I vilken stad ligger Tysklands äldsta universitet, grundat 1386? | 0) Tübingen / 1) Heidelberg / 2) Göttingen / 3) Freiburg
+geoe-0057 [Tillsammans blev de en stad] Vilken tysk stad bildades 1929 när bland annat Barmen och Elberfeld slogs ihop? | 0) Duisburg / 1) Dortmund / 2) Wuppertal / 3) Bochum
+geoe-0058 [Innanför murarna] Vad revs på 1800-talet för att ge plats åt paradgatan Ringstrasse i Wien? | 0) Stadens befästningar / 1) En kunglig djurpark / 2) Ett judiskt kvarter / 3) En romersk arena
+geoe-0059 [Romarnas städer] Vilken huvudstad hette Vindobona på romartiden? | 0) Budapest / 1) Wien / 2) Ljubljana / 3) Bryssel
+geoe-0060 [Romarnas städer] Vilken italiensk storstad kallade romarna Mediolanum? | 0) Palermo / 1) Genua / 2) Milano / 3) Bologna
+geoe-0061 [I Rom] Hur många kullar är Rom enligt traditionen byggt på? | 0) Nio / 1) Sju / 2) Tolv / 3) Fem
+geoe-0062 [I Rom] Vad betyder Trastevere, namnet på en av Roms äldsta stadsdelar? | 0) Under kullen / 1) På andra sidan Tibern / 2) Tre broar / 3) Fiskarnas strand
+geoe-0063 [I Rom] Vad låg under antiken där torget Piazza Navona i Rom ligger i dag? | 0) En hamn / 1) Ett stadion / 2) Ett badhus / 3) En teater
+geoe-0064 [I Rom] Vad syftar namnet på Fontana di Trevi på? | 0) Tre floder / 1) Tre gator / 2) En påve / 3) En havsgud
+geoe-0065 [På torget] Vad brukar det sluttande torget Piazza del Campo i Siena liknas vid till formen? | 0) Ett snäckskal / 1) En stjärna / 2) En hästsko / 3) Ett hjärta
+geoe-0066 [Landmärken] Vilken italiensk stad är känd för de två lutande tornen Asinelli och Garisenda? | 0) Verona / 1) Siena / 2) Ravenna / 3) Bologna
+geoe-0067 [Annorlunda bostäder] Vad är de berömda Sassi i den italienska staden Matera? | 0) Grottor / 1) Kanaler / 2) Pålhus / 3) Vindtorn
+geoe-0068 [Annorlunda bostäder] Vilken form har taken på de vita trullihusen i italienska Alberobello? | 0) Kupolformade / 1) Pagodformade / 2) Helt platta / 3) Konformade
+geoe-0069 [Stadens symboler] Vad är La Lanterna, den italienska hamnstaden Genuas symbol? | 0) En domkyrka / 1) Ett skepp / 2) En hängbro / 3) En fyr
+geoe-0070 [Gator med rykte] I vilken huvudstad ligger den stora gatan Gran Vía, känd för sina biografer? | 0) Mexico City / 1) Lissabon / 2) Madrid / 3) Rom
+geoe-0071 [Stadsdelar] I vilken stad ligger Barri Gòtic, de gotiska kvarteren? | 0) Palermo / 1) Valencia / 2) Lissabon / 3) Barcelona
+geoe-0072 [Parker i stan] Vilken arkitekt ritade den färgstarka parken Parc Güell i Barcelona? | 0) Antoni Gaudí / 1) Oscar Niemeyer / 2) Le Corbusier / 3) Santiago Calatrava
+geoe-0073 [Vad namnet säger] Vilken spansk stad heter Donostia på baskiska? | 0) Pamplona / 1) San Sebastián / 2) Bilbao / 3) Santander
+geoe-0074 [Romarnas städer] Vilken spansk stad fick sitt namn efter kejsar Augustus, som grundade den för sina veteraner? | 0) Zaragoza / 1) Córdoba / 2) Málaga / 3) Salamanca
+geoe-0075 [Platsens namn] Efter vilken stad i Bibeln är Lissabons stadsdel Belém uppkallad? | 0) Nasaret / 1) Betlehem / 2) Jeriko / 3) Jerusalem
+geoe-0076 [Kartans ord] Vad har gett Rotterdam dess namn? | 0) En hertig vid namn Rutger / 1) En handelsväg till Rom / 2) En damm på floden Rotte / 3) Ett rött fyrtorn
+geoe-0077 [På marknaden] Vad säljs på den berömda marknaden i nederländska Alkmaar? | 0) Sill / 1) Diamanter / 2) Tulpaner / 3) Ost
+geoe-0078 [Under husen] Vad står de gamla husen i Amsterdam på, eftersom marken är så blöt? | 0) Sänkta skepp / 1) Halmbalar / 2) Träpålar / 3) Korkplattor
+geoe-0079 [Stadens namn] Vad kastades i floden enligt legenden om hur Antwerpen fick sitt namn? | 0) En munks klocka / 1) En jättes hand / 2) En kungs krona / 3) En skeppares ring
+geoe-0080 [På marknaden] Vilken handel är den belgiska hamnstaden Antwerpen ett centrum för? | 0) Siden / 1) Diamanter / 2) Orientaliska mattor / 3) Elfenben
+geoe-0081 [Under husen] Vad har man brutit i berget vid österrikiska Hallstatt i nästan 3 000 år? | 0) Marmor / 1) Salt / 2) Guld / 3) Kol
+geoe-0082 [Vid floden] Vilken flod rinner ut ur Zürichsjön genom Zürichs centrum? | 0) Limmat / 1) Salzach / 2) Aare / 3) Inn
+geoe-0083 [Bakom namnet] Vad betyder namnet på den polska staden Łódź på polska? | 0) Lodjur / 1) Glädje / 2) Båt / 3) Spinnrock
+geoe-0084 [Vintersport] Vilken polsk stad i Tatrabergen är landets klassiska vintersportort? | 0) Katowice / 1) Zakopane / 2) Lublin / 3) Toruń
+geoe-0085 [Planerade städer] Vilken industri byggdes Kraków-stadsdelen Nowa Huta upp kring på 1950-talet? | 0) Ett stålverk / 1) Ett varv / 2) En bilfabrik / 3) Ett oljeraffinaderi
+geoe-0086 [Tillsammans blev de en stad] Vilken huvudstad bildades 1873 när tre städer vid Donau slogs samman? | 0) Budapest / 1) Bratislava / 2) Wien / 3) Belgrad
+geoe-0087 [Städer som bytt namn] Vilken kroatisk kuststad kallades Ragusa på äldre svenska? | 0) Split / 1) Dubrovnik / 2) Pula / 3) Zadar
+geoe-0088 [Ord på kartan] Den kroatiska hamnstaden Rijeka heter Fiume på italienska. Vad betyder båda namnen? | 0) Flod / 1) Hamn / 2) Rök / 3) Klippa
+geoe-0089 [Hette förr] Vilken ledare fick den bulgariska badorten Varna bära namnet efter 1949–1956? | 0) Stalin / 1) Marx / 2) Tito / 3) Lenin
+geoe-0090 [Nytt namn] Vilken huvudstad hette Titograd 1946–1992? | 0) Skopje / 1) Sarajevo / 2) Ljubljana / 3) Podgorica
+geoe-0091 [Ortnamn] Vem är den grekiska staden Thessaloniki uppkallad efter? | 0) En atensk drottning / 1) Alexander den stores halvsyster / 2) Platons mor / 3) En havsnymf hos Homeros
+geoe-0092 [Hamnar] Vilken stad har varit Atens hamn sedan antiken? | 0) Pireus / 1) Rafina / 2) Korinth / 3) Patras
+geoe-0093 [Städer som bytt namn] Vilken storstad kallade vikingarna Miklagård? | 0) Kiev / 1) Bagdad / 2) Rom / 3) Istanbul
+geoe-0094 [Torg i världen] I vilken stad ligger Taksimtorget? | 0) Ankara / 1) Istanbul / 2) Teheran / 3) Kairo
+geoe-0095 [I två världsdelar] På vilken sida om Bosporen ligger Istanbuls stadsdel Üsküdar? | 0) Den europeiska / 1) Den asiatiska / 2) På en ö mitt i sundet / 3) På båda sidor
+geoe-0096 [Romarnas städer] Efter vilken romersk kejsare fick Adrianopel, dagens Edirne, sitt namn? | 0) Hadrianus / 1) Nero / 2) Augustus / 3) Trajanus
+geoe-0097 [På torget] Vad betydde ordet röd i Röda torget från början? | 0) Helig / 1) Blodig / 2) Vacker / 3) Öppen
+geoe-0098 [På gatan] Vad är Arbat i Moskva? | 0) En gågata / 1) En badstrand / 2) Ett varuhus / 3) En flygplats
+geoe-0099 [Hette förr] Vilken rysk stad hette Sverdlovsk under större delen av sovjettiden? | 0) Tjeljabinsk / 1) Jekaterinburg / 2) Omsk / 3) Kazan
+geoe-0100 [Kallt i stan] Vilken rysk stad räknas till världens kallaste? | 0) Volgograd / 1) Jakutsk / 2) Samara / 3) Sotji
+geoe-0101 [Vid kusten] Vilken rysk badort sträcker sig 145 kilometer längs kusten och har kallats världens längsta stad? | 0) Vladivostok / 1) Archangelsk / 2) Murmansk / 3) Sotji
+geoe-0102 [Nytt namn] Vilket namn bar Volgograd från 1589 till 1925? | 0) Petrograd / 1) Tsaritsyn / 2) Jekaterinodar / 3) Nyen
+geoe-0103 [Torg i världen] I vilken stad ligger Majdan, torget som blev känt genom den orangea revolutionen 2004? | 0) Kiev / 1) Tbilisi / 2) Moskva / 3) Minsk
+geoe-0104 [Städer som bytt namn] Vilken ukrainsk stad kallades länge Lemberg på svenska? | 0) Charkiv / 1) Odessa / 2) Lviv / 3) Dnipro
+geoe-0105 [Hette förr] Vilken ukrainsk industristad hette Stalino mellan 1924 och 1961? | 0) Donetsk / 1) Mariupol / 2) Luhansk / 3) Cherson
+geoe-0106 [Namn med historia] Vilket folk tros ha gett Tallinn dess namn? | 0) Ryssarna / 1) Danskarna / 2) Svenskarna / 3) Tyskarna
+geoe-0107 [Gatunamn] Vad betyder namnet på Via Dolorosa, vägen genom Jerusalems gamla stad? | 0) Kungens väg / 1) Smärtans väg / 2) Ljusets väg / 3) Tystnadens väg
+geoe-0108 [Tillsammans blev de en stad] Vilken uråldrig hamnstad är i dag en del av Tel Aviv? | 0) Akko / 1) Jaffa / 2) Haifa / 3) Ashdod
+geoe-0109 [Stad på berg] På vilket berg är den israeliska hamnstaden Haifa byggd? | 0) Oljeberget / 1) Karmelberget / 2) Sinaiberget / 3) Hermonberget
+geoe-0110 [Vad namnet säger] Vad betyder det arabiska namnet på Medina, islams näst heligaste stad? | 0) Källan / 1) Fristaden / 2) Templet / 3) Staden
+geoe-0111 [Kärt barn] Vilken huvudstad vid östra Medelhavet har kallats Medelhavets pärla? | 0) Valletta / 1) Beirut / 2) Aten / 3) Tripoli
+geoe-0112 [Vin och städer] Vilken iransk stad var förr känd för sina viner och delar namn med en blå druva? | 0) Tabriz / 1) Shiraz / 2) Isfahan / 3) Mashhad
+geoe-0113 [Planerade städer] Vilken form fick Bagdad när kalifen al-Mansur lät bygga staden på 700-talet? | 0) Rund / 1) Trekantig / 2) Kvadratisk / 3) Stjärnformad
+geoe-0114 [Kartans ord] Vad har gett Georgiens huvudstad Tbilisi dess namn? | 0) En helig vinranka / 1) Snöklädda toppar / 2) Varma källor / 3) En modig prinsessa
+geoe-0115 [Stadens namn] Vilken frukt syftar namnet på Kazakstans största stad Almaty på? | 0) Druva / 1) Päron / 2) Granatäpple / 3) Äpple
+geoe-0116 [Bakom namnet] Vad betyder stadsnamnet Astana på kazakiska? | 0) Nya staden / 1) Vita graven / 2) Stäppens stjärna / 3) Huvudstaden
+geoe-0117 [I Tokyo] Vilken metall har gett Tokyos lyxiga shoppingkvarter Ginza dess namn? | 0) Guld / 1) Silver / 2) Tenn / 3) Koppar
+geoe-0118 [I Tokyo] Vad är Tokyodistriktet Harajuku ett centrum för? | 0) Sumobrottning / 1) Bankväsen / 2) Fiskhandel / 3) Ungdomsmode
+geoe-0119 [I Tokyo] Vad har man traditionellt handlat med på marknaden i Tokyodistriktet Tsukiji? | 0) Siden / 1) Fisk / 2) Pärlor / 3) Bonsaiträd
+geoe-0120 [Djur i stan] Vilka djur går fritt i den stora parken i den japanska staden Nara? | 0) Makaker / 1) Påfåglar / 2) Hjortar / 3) Tranor
+geoe-0121 [Mitt i vattnet] Vad var speciellt med ön Dejima i Nagasaki, där holländare fick handla med Japan? | 0) Den låg i en vulkan / 1) Den var konstgjord / 2) Den flöt på pontoner / 3) Den syntes bara vid ebb
+geoe-0122 [Stadsdelar] Vad betyder Gangnam, namnet på den rika stadsdelen i Seoul? | 0) Den gyllene porten / 1) Nya staden / 2) Kejsarens kulle / 3) Söder om floden
+geoe-0123 [Skyskrapor och kajer] Vilken stad har skyskrapsdistriktet Pudong som sitt finanscentrum? | 0) Taipei / 1) Hongkong / 2) Shanghai / 3) Peking
+geoe-0124 [Gator med rykte] Vad är en hutong i Peking? | 0) Ett vakttorn / 1) En stor marknadshall / 2) En trädgård vid ett tempel / 3) En smal gränd
+geoe-0125 [Stadsdelar] Vilka fantasidjur syftar namnet på Hongkongs område Kowloon på? | 0) Enhörningar / 1) Havsormar / 2) Drakar / 3) Fenixfåglar
+geoe-0126 [Tillsammans blev de en stad] Vilken kinesisk miljonstad bildades av de tre städerna Wuchang, Hankou och Hanyang? | 0) Nanjing / 1) Wuhan / 2) Chengdu / 3) Chongqing
+geoe-0127 [Kanaler och trädgårdar] Vilken kinesisk stad är berömd för sina klassiska trädgårdar, kanaler och pagoder? | 0) Ürümqi / 1) Harbin / 2) Suzhou / 3) Shenzhen
+geoe-0128 [Grundade av andra] Vilka grundade 1898 den nordkinesiska storstaden Harbin som järnvägsknut? | 0) Britter / 1) Ryssar / 2) Mongoler / 3) Japaner
+geoe-0129 [Ord på kartan] Vilken kinesisk stads namn betyder södra huvudstaden? | 0) Shanghai / 1) Tianjin / 2) Nanjing / 3) Xi'an
+geoe-0130 [Även kallad] Vad har gett Chongqing, Wuhan och Nanjing smeknamnet Kinas tre masugnar? | 0) Rök från kolkraftverk / 1) De många stålverken / 2) Det heta klimatet / 3) Den heta maten
+geoe-0131 [På gatan] Vilka resenärer är gatan Khaosan Road i Bangkok särskilt känd bland? | 0) Pilgrimer / 1) Kryssningsgäster / 2) Backpackers / 3) Golfspelare
+geoe-0132 [Gamla stan] Vilken stormogul byggde den stad som i dag är Gamla Delhi? | 0) Babur / 1) Aurangzeb / 2) Akbar den store / 3) Shah Jahan
+geoe-0133 [Nytt namn] Vilken indisk storstad heter sedan 2001 officiellt Kolkata? | 0) Bangalore / 1) Bombay / 2) Calcutta / 3) Madras
+geoe-0134 [Ortnamn] Vem är Mumbai uppkallat efter? | 0) En helig flod / 1) En engelsk drottning / 2) En gudinna / 3) En portugisisk sjöfarare
+geoe-0135 [Namn med historia] Vilken mat sägs i en populär anekdot ha gett Bangalore dess namn? | 0) Stekt bröd / 1) Kokta bönor / 2) Mangochutney / 3) Ris med mjölk
+geoe-0136 [Färgstarka städer] Vilken färg har de flesta hus runt fortet i den indiska staden Jodhpur? | 0) Grön / 1) Blå / 2) Gul / 3) Rosa
+geoe-0137 [Stadsdelar] Vad är namnet Soweto, förstaden till Johannesburg, en förkortning av? | 0) Social Workers' Town / 1) South West Tobacco / 2) Southern Welfare Towns / 3) South-Western Townships
+geoe-0138 [Grundade av en slump] Vilket fynd fick Johannesburg att växa fram i slutet av 1800-talet? | 0) Koppar / 1) Guld / 2) Diamanter / 3) Olja
+geoe-0139 [Över staden] Vad kallas det tunna molntäcket som ibland lägger sig över Taffelberget i Kapstaden? | 0) Lakanet / 1) Glasyren / 2) Bordsduken / 3) Bröllopsslöjan
+geoe-0140 [Vad namnet säger] Vad betyder Bloemfontein, namnet på en av Sydafrikas huvudstäder? | 0) Blodröd flod / 1) Blomkälla / 2) Bondby / 3) Blåberg
+geoe-0141 [Gamla stan] Vad kallas den gamla, ofta muromgärdade stadskärnan i nordafrikanska städer som Marrakech? | 0) Minaret / 1) Riad / 2) Souk / 3) Medina
+geoe-0142 [På marknaden] Vad är en souk i en arabisk stad? | 0) En moské / 1) En marknad / 2) Ett badhus / 3) En stadsport
+geoe-0143 [Innanför murarna] Vad är en kasbah? | 0) En offentlig fontän / 1) En öppen marknadsplats / 2) En karavanväg / 3) En befäst stadsdel eller borg
+geoe-0144 [Forntida städer] Vilken forntida stad låg där det egyptiska Luxor ligger i dag? | 0) Troja / 1) Babylon / 2) Thebe / 3) Memfis
+geoe-0145 [I två världsdelar] Vilken egyptisk hamnstad ligger i både Afrika och Asien? | 0) Assuan / 1) Alexandria / 2) Luxor / 3) Port Said
+geoe-0146 [Kartans ord] Vilka smådjur syftar namnet på Ghanas huvudstad Accra på? | 0) Myror / 1) Skorpioner / 2) Bin / 3) Ödlor
+geoe-0147 [Stadens namn] Vad ska kvinnan Buktu ha grävt på platsen för ökenstaden Timbuktu? | 0) En brunn / 1) En tunnel / 2) En skatt / 3) En gravkammare
+geoe-0148 [Grundade av en slump] Vad byggdes 1899 på den plats som blev Kenyas huvudstad Nairobi? | 0) En guldgruva / 1) Ett sjukhus / 2) En järnvägsstation / 3) En hamn
+geoe-0149 [Annorlunda byggnader] Vilket lands koloniala arkitekter satte prägel på Eritreas huvudstad Asmara? | 0) Portugal / 1) Tyskland / 2) Frankrike / 3) Italien
+geoe-0150 [Vid kusten] Vilket europeiskt land hade den namibiska badorten Swakopmund som kolonialhamn? | 0) Spanien / 1) Tyskland / 2) Belgien / 3) Nederländerna
+geoe-0151 [Stadsdelar] Vad kallas kåkstäderna som klättrar runt Brasiliens storstäder? | 0) Favelor / 1) Barrios / 2) Gauchos / 3) Haciendor
+geoe-0152 [Bakom namnet] Efter vilken biblisk gestalt är Brasiliens största stad uppkallad? | 0) Paulus / 1) Johannes döparen / 2) Petrus / 3) Mose
+geoe-0153 [Planerade städer] Vilket fordon brukar Brasílias stadsplan liknas vid? | 0) Ett segelfartyg / 1) Ett ånglok / 2) Ett flygplan / 3) En cykel
+geoe-0154 [Gator med rykte] Vad täckte man gatorna med runt operahuset i Manaus för att dämpa ljudet av vagnar? | 0) Palmblad / 1) Gummi / 2) Sågspån / 3) Halm
+geoe-0155 [På torget] Vilka samlades 1977 på Plaza de Mayo i Buenos Aires för att protestera mot diktaturen? | 0) Studenter och präster / 1) Hamnarbetare i strejk / 2) Mödrar till försvunna / 3) Bönder med traktorer
+geoe-0156 [Längst i söder] Vilken argentinsk stad på Eldslandet är en av världens sydligaste? | 0) Córdoba / 1) Mendoza / 2) Rosario / 3) Ushuaia
+geoe-0157 [Hamnar] Vilken händelse 1914 gjorde att hamnen i chilenska Punta Arenas tappade sin betydelse? | 0) En stor gruvstrejk / 1) Panamakanalen öppnade / 2) Ett vulkanutbrott / 3) Titanics förlisning
+geoe-0158 [Svårt att nå] Hur tar man sig till Perus djungelstad Iquitos från resten av landet? | 0) Med buss på motorväg / 1) Med flyg eller båt / 2) Med linbana / 3) Med tåg genom en tunnel
+geoe-0159 [Högt upp] Vilken boliviansk stad intill La Paz ligger på hela 4 150 meters höjd? | 0) Cochabamba / 1) Sucre / 2) Santa Cruz / 3) El Alto
+geoe-0160 [Uttryck med städer] Vad menar man på spanska när något är värt en Potosí, efter gruvstaden i Bolivia? | 0) Värt en förmögenhet / 1) Omöjligt att bära / 2) Farligt att röra / 3) Helt värdelöst
+geoe-0161 [Stad och vatten] Vad har gett stadsdelen Xochimilco i Mexico City smeknamnet Mexikos Venedig? | 0) Kanalerna / 1) Glasbruken / 2) Karnevalen / 3) Duvorna
+geoe-0162 [Industristäder] I vilket land rullade den allra sista Volkswagen Bubblan av bandet 2003? | 0) Brasilien / 1) Sydafrika / 2) Tyskland / 3) Mexiko
+geoe-0163 [Städer som bytt namn] Vad hette Santo Domingo 1936–1961, då diktatorn döpt staden efter sig själv? | 0) Ciudad Bolívar / 1) Ciudad Batista / 2) Ciudad Somoza / 3) Ciudad Trujillo
+geoe-0164 [Ord på kartan] Vad betyder La Paz, namnet på Bolivias regeringsstad? | 0) Pärlan / 1) Freden / 2) Platån / 3) Passet
+geoe-0165 [På räls] Vilken australisk storstad är känd för sitt enorma spårvägsnät? | 0) Melbourne / 1) Perth / 2) Hobart / 3) Darwin
+geoe-0166 [Ortnamn] Vilken australisk stad är uppkallad efter mannen bakom evolutionsteorin? | 0) Cairns / 1) Adelaide / 2) Darwin / 3) Brisbane
+geoe-0167 [Smeknamn] Vilka byggnader har gett Adelaide i Australien ett av dess smeknamn? | 0) Kyrkor / 1) Pubar / 2) Fängelser / 3) Fyrar
+geoe-0168 [Under jorden] Vilken ädelsten har gjort den australiska ökenorten Coober Pedy berömd? | 0) Rubin / 1) Topas / 2) Smaragd / 3) Opal
+geoe-0169 [Mitt i öknen] Vilken stad ligger mitt i Australien och är en vanlig utgångspunkt för resor till Uluru? | 0) Adelaide / 1) Canberra / 2) Alice Springs / 3) Cairns
+geoe-0170 [Äventyrsstäder] Vilken sorts hopp började man sälja till turister i nyzeeländska Queenstown? | 0) Fallskärmshopp / 1) Klippdykning / 2) Skärmflygning / 3) Bungyjump
+geoe-0171 [Namn med historia] Vilken europeisk stad har gett den nyzeeländska staden Dunedin dess namn? | 0) Köpenhamn / 1) Dundee / 2) Dublin / 3) Edinburgh
+geoe-0172 [Djur i stan] Vilka djur har gjort det lilla kanadensiska samhället Churchill berömt? | 0) Isbjörnar / 1) Valrossar / 2) Myskoxar / 3) Vargar
+geoe-0173 [Vad namnet säger] Vad liknade de vita hästmanar som gett Whitehorse i Yukon dess namn? | 0) Forsar i floden / 1) Snötäckta granar / 2) Moln över bergen / 3) Isflak på en sjö
+geoe-0174 [Hette förr] Vad hette den kanadensiska staden Regina ursprungligen? | 0) Moose Jaw / 1) Buffalo Jump / 2) Pile o' Bones / 3) Medicine Hat
+geoe-0175 [Stadsord] Vad kallas en kinesiskt präglad stadsdel i till exempel New York eller London? | 0) Little Tokyo / 1) Koreatown / 2) Little Italy / 3) Chinatown
+geoe-0176 [Urbana begrepp] Vilket engelskt ord används för en stads siluett mot himlen? | 0) Streetline / 1) Skyline / 2) Cityscope / 3) Skybox
+geoe-0177 [Stadsord] Vad är en drabantstad? | 0) En stad på en gräns / 1) En stad nära en större stad / 2) En stad utan bilar / 3) En stad med egen kung
+geoe-0178 [Urbana begrepp] Vad kallas ett samhälle som övergetts av sina invånare, till exempel när en gruva stängt? | 0) Skuggstad / 1) Spökstad / 2) Sovstad / 3) Kåkstad
+geoe-0179 [Stadsord] Vad kallas en utländsk ort som en kommun samarbetar med för att skapa kontakter? | 0) Fadderort / 1) Vänort / 2) Kranskommun / 3) Residensort
+geoe-0180 [Urbana begrepp] Vad kallas det när ett slitet område rustas upp och får rikare invånare? | 0) Gentrifiering / 1) Segregering / 2) Kommunalisering / 3) Urbanisering
+geoe-0181 [Stadsord] Hur många invånare krävs minst för att en ort ska räknas som tätort i Sverige? | 0) 1 000 / 1) 50 / 2) 5 000 / 3) 200
+geoe-0182 [Urbana begrepp] Vilken engelsk stadsplanerare lade fram idén om trädgårdsstaden 1898? | 0) Joseph Paxton / 1) Christopher Wren / 2) John Nash / 3) Ebenezer Howard
+geoe-0183 [Kärt barn] Vad har gett Liverpoolborna smeknamnet scousers? | 0) En stickad mössa / 1) En hamnkran / 2) En fotbollsramsa / 3) En maträtt
+geoe-0184 [Vikingarnas städer] Vilken engelsk stad kallade vikingarna Jórvík? | 0) Chester / 1) Durham / 2) Lincoln / 3) York
+geoe-0185 [Vid floden] Vid vilken flod ligger universitetsstaden Oxford? | 0) Severn / 1) Mersey / 2) Trent / 3) Themsen
+geoe-0186 [Kartans ord] Vilken färg finns gömd i stadsnamnet Dublin? | 0) Röd / 1) Svart / 2) Vit / 3) Grön
+geoe-0187 [Även kallad] Vilken skotsk hamnstad kallas Granitstaden efter sina grå hus? | 0) Dundee / 1) Perth / 2) Inverness / 3) Aberdeen
+geoe-0188 [Vid floden] Vilken stad ligger där floden från Loch Ness når havet? | 0) Inverness / 1) Glasgow / 2) Stirling / 3) Dundee
+geoe-0189 [Innanför murarna] Vad är den sydfranska staden Carcassonne mest känd för? | 0) En romersk akvedukt / 1) En enorm sanddyn / 2) En medeltida fästningsstad / 3) En påvlig katedral
+geoe-0190 [Stadens namn] Vad betydde det ursprungliga namnet på den nordfranska staden Lille? | 0) Kvarnen / 1) Den lilla / 2) Liljan / 3) Ön
+geoe-0191 [Bakom namnet] Vad betyder Monte Carlo? | 0) Kasinokullen / 1) Månens berg / 2) Karls berg / 3) Guldberget
+geoe-0192 [Vanliga varor] Vilken vardagsvara är Marseille känt för sedan mer än 600 år? | 0) Ljus / 1) Tändstickor / 2) Tvål / 3) Papper
+geoe-0193 [Ord på kartan] Vad har gett Maltas huvudstad Valletta dess namn? | 0) En fågelart / 1) En dal med vinrankor / 2) En riddarledare / 3) Ett skyddshelgon
+geoe-0194 [Ortnamn] Efter vilken kung hette bulgariska Plovdiv Filippopolis under antiken? | 0) Alexander den stores far / 1) Kung Midas / 2) Kleopatras bror / 3) Perserkungen Dareios
+geoe-0195 [Romarnas städer] Vad betyder namnet på Porta Nigra, den romerska stadsporten i Trier? | 0) Nya porten / 1) Porten mot norr / 2) Svarta porten / 3) Höga porten
+geoe-0196 [Namn med historia] Varför heter den tyska kurorten Baden-Baden Baden två gånger? | 0) Den har två badhus / 1) Två städer slogs ihop / 2) För att skilja den från andra Baden / 3) Den ligger vid två floder
+geoe-0197 [Vad namnet säger] Vilken handelsvara har gett Salzburg dess namn? | 0) Salt / 1) Socker / 2) Silver / 3) Säd
+geoe-0198 [Kartans ord] Mellan vilka slags naturformationer ligger Interlaken i Schweiz, att döma av namnet? | 0) Dalar / 1) Sjöar / 2) Glaciärer / 3) Vattenfall
+geoe-0199 [Medeltida skyline] Vad är den toskanska småstaden San Gimignano berömd för? | 0) Underjordiska kanaler / 1) Ett lutande rådhus / 2) Barockträdgårdar / 3) Medeltida torn
+geoe-0200 [Innanför murarna] Vilken spansk stad omges av en hel medeltida ringmur med 88 torn? | 0) Bilbao / 1) Murcia / 2) Ávila / 3) Málaga
+geoe-0201 [På gatan] Vad har sedan 1800-talet sålts längs en del av La Rambla i Barcelona och gett den namn? | 0) Fåglar / 1) Böcker / 2) Hattar / 3) Blommor
+geoe-0202 [Djur i stan] Vilken sorts attraktion är San Diego i Kalifornien särskilt berömt för? | 0) Berg-och-dalbana / 1) Djurpark / 2) Vulkankrater / 3) Isslott
+geoe-0203 [Vilda västern] I vilken ort i Arizona stod revolverstriden vid O.K. Corral? | 0) Phoenix / 1) Tucson / 2) Tombstone / 3) Flagstaff
+geoe-0204 [Stadens namn] Vad syftar stadsnamnet Palo Alto i Silicon Valley på? | 0) En hög lön / 1) En vit häst / 2) En gammal bro / 3) Ett högt träd
+geoe-0205 [Parker i stan] I vilken stad ligger USA:s äldsta offentliga park, som kallas The Common? | 0) Boston / 1) Chicago / 2) New York / 3) Philadelphia
+geoe-0206 [Norska städer] Vilken norsk stad hette Nidaros på medeltiden? | 0) Oslo / 1) Trondheim / 2) Stavanger / 3) Bergen
+geoe-0207 [Norska städer] Vad låg på platsen för Aker Brygge i Oslo innan området fick butiker och restauranger? | 0) Ett fängelse / 1) En flygplats / 2) Ett varv / 3) Ett bryggeri
+geoe-0208 [Smeknamn] Vad kallas den nedsänkta delen av Sergels torg i Stockholm i folkmun? | 0) Gropen / 1) Plattan / 2) Bottnen / 3) Scenen
+geoe-0209 [Kärt barn] Vilken svensk stad kallas skämtsamt Peking? | 0) Norrköping / 1) Gävle / 2) Linköping / 3) Göteborg
+geoe-0210 [Även kallad] Vad har Malmö sedan början av 1900-talet kallats för sina grönområden? | 0) Skånes trädgård / 1) Parkernas stad / 2) Bokarnas stad / 3) Lilla Holland
+geoe-0211 [Nytt namn] Vilken svensk stad kallades från början Östra Aros? | 0) Västerås / 1) Örebro / 2) Norrköping / 3) Uppsala
+geoe-0212 [Gamla stan] Vad var ursprungligen speciellt med gatorna i Hanois gamla stan? | 0) Alla gator slutade vid en sjö / 1) Varje gata sålde sin sorts vara / 2) Gatorna saknade namn / 3) Bara kvinnor fick handla där
+geoe-0213 [Smeknamn] Vilken japansk stad kallas i dag fredens stad? | 0) Yokohama / 1) Osaka / 2) Sapporo / 3) Hiroshima
+geoe-0214 [I Tokyo] Vad är Tokyodistriktet Shinjuku känt för att ha världens mest trafikerade av? | 0) Hamn / 1) Järnvägsstation / 2) Gågata / 3) Flygplats
+geoe-0215 [Städer i fest] Vilken brittisk stad är känd för sin stora kulturfestival varje augusti? | 0) Edinburgh / 1) Cardiff / 2) Belfast / 3) Leeds
+geoe-0216 [Makt och pengar] Varför beslöt Nigeria 1976 att flytta huvudstaden från Lagos till Abuja? | 0) För att avlasta Lagos / 1) Lagos saknade hamn / 2) Lagos hade förstörts av brand / 3) Lagos höll på att sjunka
+geoe-0217 [Makt och pengar] Vilken schweizisk stad är landets stora finanscentrum, fast den inte är huvudstad? | 0) Bern / 1) Lugano / 2) Luzern / 3) Zürich
+geoe-0218 [Makt och pengar] I vilken stad ligger Chiles nationalkongress, trots att huvudstaden är Santiago? | 0) Arica / 1) Antofagasta / 2) Valparaíso / 3) Concepción
+geoe-0219 [Makt och pengar] Vilken italiensk stad är landets modecentrum, med hus som Prada och Versace? | 0) Neapel / 1) Milano / 2) Turin / 3) Venedig
+geoe-0220 [Vanliga varor] Vad tillverkade den nederländska oststaden Gouda, som gjorde den känd bland rökare? | 0) Cigarrlådor / 1) Askkoppar / 2) Kritpipor / 3) Tändstickor
+geoe-0221 [Stadsbor] Vad kallas en person från Newcastle i norra England? | 0) Manc / 1) Brummie / 2) Cockney / 3) Geordie
+geoe-0222 [Stadsbor] Vad kallas invånarna i Los Angeles? | 0) Hollywooders / 1) Losangelites / 2) Angelinas / 3) Angelenos
+geoe-0223 [Berlin, Berlin] Vad hände med torget Potsdamer Platz i Berlin i augusti 1961? | 0) Det brann ner / 1) Det döptes om / 2) Det blev flygfält / 3) Det delades av muren
+geoe-0224 [Platsens namn] Vilket yrke hade mannen som gett nöjeskvarteret Pigalle i Paris dess namn? | 0) Kock / 1) Skulptör / 2) Kompositör / 3) General
+geoe-0225 [Vid floden] Vad gör pilgrimerna vid trapporna, ghats, i den indiska staden Varanasi? | 0) Badar i floden / 1) Fiskar i floden / 2) Korsar floden till häst / 3) Målar floden
+geoe-0226 [Stängda städer] Vad innebar det att Vladivostok var en stängd stad 1958–1991? | 0) Butikerna höll stängt / 1) Hamnen var igenfrusen / 2) Bara sovjetmedborgare fick bo där / 3) Portarna låstes om natten
+geoe-0227 [Kärt barn] Vilken stad byggdes för att bli Rysslands fönster mot väst? | 0) Moskva / 1) Novosibirsk / 2) Kazan / 3) Sankt Petersburg
+geoe-0228 [Bakom namnet] Vem är den amerikanska storstaden Seattle uppkallad efter? | 0) En sjökapten / 1) En guldgrävare / 2) En hövding / 3) En president
+geoe-0229 [Ord på kartan] Vad betyder Las Vegas på spanska? | 0) Stjärnorna / 1) Kasinona / 2) Ängarna / 3) Lyktorna
+geoe-0230 [Stad och vatten] Varför kallas den franska staden Annecy ibland Alpernas Venedig? | 0) För sina kanaler / 1) För sina palats / 2) För sin glasblåsning / 3) För sin karneval
+geoe-0231 [Stad och vatten] Hur binds husen ihop i den nederländska kanalbyn Giethoorn? | 0) Med linbanor / 1) Med små broar / 2) Med underjordiska gångar / 3) Med vallar av sten
+geoe-0232 [Övergivet] Vad är Kolmanskop i Namibias öken? | 0) En jättelik sanddyn / 1) En fågelkoloni / 2) En nationalpark / 3) En spökstad
+geoe-0233 [Vägarnas mitt] Vad räknas från torget Puerta del Sol i Madrid? | 0) Höjden över havet / 1) Husnumren i hela Spanien / 2) Rikets tideräkning / 3) Avstånden på riksvägarna
+geoe-0234 [Delade städer] Vilken stad fortsätter på andra sidan gränsen som polska Zgorzelec? | 0) Görlitz / 1) Zwickau / 2) Passau / 3) Cottbus
+geoe-0235 [Delade städer] Mellan vilka två länder är dubbelstaden Valga och Valka delad? | 0) Estland och Lettland / 1) Lettland och Litauen / 2) Polen och Litauen / 3) Finland och Ryssland
+geoe-0236 [Delade städer] Varför fick staden Nova Gorica i Slovenien ordet ny i sitt namn? | 0) Den gamla låg under en damm / 1) Den gamla blev militärbas / 2) Den gamla hamnade i Italien / 3) Den gamla förstördes av skred
+geoe-0237 [Delade städer] Vilken rysk stad ligger mitt emot estniska Narva, på andra sidan floden? | 0) Ivangorod / 1) Pskov / 2) Kronstadt / 3) Vyborg
+geoe-0238 [Grundade av andra] Varifrån kom nybyggarna som grundade argentinska Puerto Madryn 1865? | 0) Irland / 1) Norge / 2) Island / 3) Wales
+geoe-0239 [Flaggans födelse] Vad visades upp för första gången i argentinska Rosario år 1812? | 0) En fotboll / 1) Landets valuta / 2) Landets flagga / 3) Tangon
+geoe-0240 [Annorlunda byggnader] Vad är många hus i den peruanska staden Arequipa byggda av? | 0) Snäckskal / 1) Rödtegel / 2) Vulkansten / 3) Skeppsvrak
+geoe-0241 [Långt ut i havet] Vad byggde man av de orkanskadade järnvägsbroarna ut till Key West i Florida? | 0) En landsväg / 1) En vattenledning / 2) En hamnpir / 3) En flygplats
+geoe-0242 [Ortnamn] Från vilken italiensk hamnstad kom många av de första invånarna i La Boca, Buenos Aires? | 0) Genua / 1) Ancona / 2) Venedig / 3) Bari
+geoe-0243 [Även kallad] Vad kallade holländarna Göteborg på 1600-talet, på grund av stadsplanen? | 0) Nya Amsterdam / 1) Nya Haag / 2) Lilla Delft / 3) Nordens Rotterdam
+geoe-0244 [Norska städer] Vilken norsk dramatiker hade stambord på Grand Café på Karl Johans gate i Oslo? | 0) Bjørnstjerne Bjørnson / 1) Henrik Ibsen / 2) Knut Hamsun / 3) Ludvig Holberg
+geoe-0245 [Londonkvarter] Vad är Piccadilly Circus i London mest känt för? | 0) Bokstånd / 1) Neonreklam / 2) Akrobater / 3) Lejonburar
+geoe-0246 [Stadsdelar] I vilken stad ligger stadsdelen Kreuzberg? | 0) Zürich / 1) Berlin / 2) Hamburg / 3) Wien
+geoe-0247 [Namn med historia] Vad betyder Chiang Mai, namnet på en av Thailands största städer? | 0) Stora templet / 1) Ny stad / 2) Vit elefant / 3) Norra porten
+geoe-0248 [Smeknamn] Vilken serbisk stad har kallats det serbiska Aten för sitt kulturliv? | 0) Novi Sad / 1) Subotica / 2) Niš / 3) Kragujevac
+geoe-0249 [Vid floden] Vilken flod slingrar sig runt den spanska staden Toledo? | 0) Garonne / 1) Guadalquivir / 2) Tajo / 3) Ebro
+geoe-0250 [Vid kusten] Vad är badorten Miami Beach byggd på? | 0) En gammal vulkan / 1) Pålar i ett träsk / 2) En ö utanför kusten / 3) En nedlagd flygbas

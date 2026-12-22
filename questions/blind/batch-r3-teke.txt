@@ -1,0 +1,250 @@
+teke-0001 [Ring så det ryker] Ungefär hur mycket vägde de första svenska mobiltelefonerna från 1950-talet, som satt fast i bilar? | 0) 120 kilo / 1) 4 kilo / 2) 15 kilo / 3) 40 kilo
+teke-0002 [Smarta ord] Vilket företag myntade 1997 begreppet smartphone? | 0) Motorola / 1) Ericsson / 2) Siemens / 3) Nokia
+teke-0003 [Fel kod] Hur många försök har man normalt på sig att skriva rätt PIN-kod till SIM-kortet innan det låses? | 0) Två / 1) Tio / 2) Tre / 3) Fem
+teke-0004 [Utelåst ur mobilen] Vilken kod låser upp ett SIM-kort som har låst sig efter för många felaktiga PIN-koder? | 0) IMEI-koden / 1) QR-koden / 2) PUK-koden / 3) CVV-koden
+teke-0005 [Sista chansen] Vad händer om man skriver fel PUK-kod tio gånger i följd? | 0) Telefonen raderas / 1) Numret får en ny ägare / 2) Polisen får ett larm / 3) SIM-kortet spärras permanent
+teke-0006 [Ombord på planet] Vad stängs av när man sätter mobilen i flygplansläge? | 0) Kameran / 1) Radioförbindelsen / 2) Skärmen / 3) Högtalaren
+teke-0007 [Femton siffror] Vad är det som identifieras av ett IMEI-nummer? | 0) Ett bankkonto / 1) En mobiltelefon / 2) En webbplats / 3) Ett flygplan
+teke-0008 [Hemliga knappar] Vad får man fram genom att knappa in *#06# på en mobiltelefon? | 0) Telefonens IMEI-nummer / 1) Kvarvarande surfmängd / 2) Senaste samtalets längd / 3) Avståndet till närmaste mast
+teke-0009 [Bra täckning] Vad kallas området som täcks av en enda basstation i mobilnätet? | 0) Krets / 1) Sektor / 2) Zon / 3) Cell
+teke-0010 [På resande fot] Vad betyder det engelska ordet roaming, som används när mobilen kopplar upp sig via ett utländskt nät? | 0) Att låna / 1) Att vandra / 2) Att hälsa / 3) Att viska
+teke-0011 [Lämna ett meddelande] Vad spelades meddelandena ofta in på i 1980-talets telefonsvarare? | 0) Mikrokassetter / 1) Minneskort / 2) Disketter / 3) Hålkort
+teke-0012 [Vem är det som ringer?] Vilken telefonpryl blev populär i svenska hem i mitten av 1990-talet efter en stor reklamkampanj från Telia? | 0) Nummerpresentatören / 1) Bildtelefonen / 2) Personsökaren / 3) Faxen
+teke-0013 [Slut på småmynten] Vilket år togs Telias sista telefonkiosk ur bruk? | 0) 1999 / 1) 2005 / 2) 2015 / 3) 2021
+teke-0014 [Utlandssamtal] Vilket tecken kan man slå på mobilen i stället för 00 före ett landsnummer? | 0) + / 1) & / 2) # / 3) *
+teke-0015 [Ring hem] Vilken siffra utelämnar man i det svenska riktnumret när man ringer hem från utlandet? | 0) Sista siffran / 1) Ettan / 2) Nollan / 3) Fyran
+teke-0016 [Ett, två, ett, två] Vad omvandlar en mikrofon ljud till? | 0) Elektricitet / 1) Värme / 2) Ljus / 3) Tryckluft
+teke-0017 [Högt och lågt] Vad är det som får membranet i en vanlig högtalare att röra sig? | 0) En stråle av ljus / 1) En liten fläkt / 2) En spole i ett magnetfält / 3) En tråd som värms upp
+teke-0018 [Händerna fria] Vad kallas hörlurar med inbyggd mikrofon? | 0) Hörsnäckor / 1) Monitorer / 2) Hörselkåpor / 3) Headset
+teke-0019 [Säg omelett] Vilket fototillbehör räknade tidskriften Time till 2014 års bästa uppfinningar? | 0) Fjällstativet / 1) Ringlampan / 2) Fiskögelinsen / 3) Selfiepinnen
+teke-0020 [Fritt fall] Vad visar en accelerometer, en sensor som finns i många mobiler, medan den faller fritt? | 0) 9,8 m/s² / 1) Höjden över marken / 2) Fallhastigheten / 3) Noll
+teke-0021 [Snurrigt instrument] Vilken fransk fysiker lanserade 1852 namnet gyroskop? | 0) André-Marie Ampère / 1) Blaise Pascal / 2) Pierre Curie / 3) Léon Foucault
+teke-0022 [Vilande dator] Vad skulle skärmsläckaren ursprungligen skydda datorskärmen från? | 0) Inbränning / 1) Statisk elektricitet / 2) Överspänning / 3) Damm
+teke-0023 [Kom in, över] Hur bar man den första radion som fick smeknamnet walkie-talkie, Motorolas SCR-300 från 1940? | 0) Runt handleden / 1) I en ryggsäck / 2) Som en hjälm / 3) I en axelväska
+teke-0024 [Litet kort] Hur stora var de allra första SIM-korten? | 0) Som ett kreditkort / 1) Som en tumnagel / 2) Som ett vykort / 3) Som ett frimärke
+teke-0025 [Dubbla lås] Vilket av dessa är ett exempel på tvåfaktorsautentisering? | 0) PIN-kod och födelsedatum / 1) Två olika lösenord / 2) Användarnamn och lösenord / 3) Bankkort och PIN-kod
+teke-0026 [Utan lins] Vilken sorts kamera saknar objektiv? | 0) Mellanformatskameran / 1) Hålkameran / 2) Kompaktkameran / 3) Lådkameran
+teke-0027 [Klick!] Vilken del av kameran avgör hur länge ljuset får nå filmen eller sensorn? | 0) Bländaren / 1) Blixten / 2) Slutaren / 3) Sökaren
+teke-0028 [Lång exponering] Vad innebär läget B på en kameras skala för slutartider? | 0) Blixten avfyras två gånger / 1) Bilden blir svartvit / 2) Slutaren är öppen så länge man trycker / 3) Batteriet sparas
+teke-0029 [Puff och rök] Vad gav extra ljus när man fotograferade inomhus, innan blixtlampan kom på 1920-talet? | 0) En brinnande gasballong / 1) En spegel av silver / 2) Ett pulver som antändes / 3) En vevad gnistmaskin
+teke-0030 [Engångslampa] Hur många gånger kunde man använda en av de gamla blixtlamporna av glas med en metalltråd inuti? | 0) Tio gånger / 1) En gång / 2) Hundra gånger / 3) Tills batteriet tog slut
+teke-0031 [Fotografens hjälpreda] Vad ställer kamerans autofokus in på egen hand? | 0) Skärpan / 1) Slutartiden / 2) Ljusstyrkan / 3) Färgerna
+teke-0032 [Fotobutiken] Vad är det som skiljer en systemkamera från en kompaktkamera? | 0) Den har alltid film / 1) Den saknar batteri / 2) Man kan byta objektiv / 3) Den tar bara svartvita bilder
+teke-0033 [Film utan film] Vilken del av digitalkameran har tagit över den fotografiska filmens uppgift? | 0) Processorn / 1) Minneskortet / 2) Bildsensorn / 3) Sökaren
+teke-0034 [Komprimerat] Vad står P:et för i bildformatet JPEG? | 0) Picture / 1) Printed / 2) Pixel / 3) Photographic
+teke-0035 [Osynliga uppgifter] Vad kallas den information om kamera, slutartid och datum som sparas i en digital bild? | 0) Codec / 1) Cache / 2) Ascii / 3) Exif
+teke-0036 [Live från Cambridge] Vad kunde man se genom den första webbkameran, som kopplades upp på nätet 1993? | 0) En kaffebryggare / 1) En myrstack / 2) En gatukorsning / 3) Ett akvarium
+teke-0037 [Glittrande kort] Varför har kreditkort ofta ett hologram? | 0) Det laddar chippet / 1) Det skyddar mot repor / 2) Det är svårt att förfalska / 3) Det lagrar PIN-koden
+teke-0038 [Hela bilden] Vad betyder det grekiska förledet holo i hologram? | 0) Hel / 1) Rum / 2) Spegel / 3) Ljus
+teke-0039 [Semesterbilder] Vad visar man diabilder med? | 0) En mikroskoplampa / 1) En projektor / 2) En skrivare / 3) En kikare
+teke-0040 [Rörliga bilder] Vilket bildformat är särskilt känt för korta animationer på webben? | 0) BMP / 1) GIF / 2) JPEG / 3) TIFF
+teke-0041 [Begränsad palett] Hur många färger kan en GIF-bild som mest innehålla? | 0) 16 / 1) 256 / 2) 1 024 / 3) 65 536
+teke-0042 [I minnet] Vad står SD för i namnet SD-kort? | 0) Storage Device / 1) Super Disk / 2) Small Drive / 3) Secure Digital
+teke-0043 [Platt skärm] Vad är bilden på en lcd-skärm uppbyggd av? | 0) Magnetiskt pulver / 1) Flytande kristaller / 2) Glödande gas / 3) Lysande plastfilmer
+teke-0044 [Stor-tv] Vilka två ädelgaser fanns i pixlarna på en plasma-tv? | 0) Krypton och radon / 1) Argon och krypton / 2) Neon och xenon / 3) Helium och argon
+teke-0045 [Före telefonen] Vilken av dessa tekniker fanns som kommersiell tjänst redan 1865, elva år före telefonen? | 0) Grammofon / 1) Radio / 2) Fax / 3) Television
+teke-0046 [Pixelräkning] Hur många pixlar bred är tv-bilden i formatet 4K UHD? | 0) 1 920 / 1) 2 560 / 2) 3 840 / 3) 7 680
+teke-0047 [Bakom tv:n] Vad överförs i en HDMI-kabel mellan till exempel en dator och en tv? | 0) Enbart bild / 1) Både ljud och bild / 2) Enbart ljud / 3) Nätström till tv:n
+teke-0048 [Läsa på stranden] Var är det lättare att läsa på e-papper än på en vanlig bildskärm? | 0) Under vatten / 1) I starkt solsken / 2) I ett mörkt rum / 3) I stark kyla
+teke-0049 [Strömsnål bokmal] Varför räcker batteriet så länge i en läsplatta med elektroniskt papper? | 0) Den laddas av fingrarnas värme / 1) Skärmen släcks mellan raderna / 2) Bara ändringar av bilden drar ström / 3) Den drivs av solceller
+teke-0050 [Videokriget] Vilket videoformat förlorade på 1980-talet kampen om hemmen mot VHS? | 0) Blu-ray / 1) Betamax / 2) Laserdisc / 3) Super 8
+teke-0051 [Spola tillbaka] Vad står H:et för i VHS? | 0) Home / 1) Hertz / 2) High / 3) Hybrid
+teke-0052 [Japansk video] Vilket företag lanserade VHS 1976? | 0) Panasonic / 1) Toshiba / 2) Sony / 3) JVC
+teke-0053 [Film på skiva] Vilket föremål var en vanlig laserdisc lika stor som? | 0) Ett kreditkort / 1) En LP-skiva / 2) En cd-skiva / 3) En diskett
+teke-0054 [Premiärfilmen] Vilken film blev 1978 den första som släpptes på laserdisc i Nordamerika? | 0) Rocky / 1) Gudfadern / 2) Hajen / 3) Stjärnornas krig
+teke-0055 [Blank skiva] Hur bred är en vanlig cd-skiva? | 0) 8 cm / 1) 12 cm / 2) 15 cm / 3) 18 cm
+teke-0056 [Under ytan] Hur är musiken på en cd-skiva lagrad? | 0) Som gropar av olika längd / 1) Som magnetiska fält / 2) Som små hål rakt igenom / 3) Som en vågformad skåra
+teke-0057 [Och nu till nyheterna] Vad har nyhetsuppläsaren för nytta av en teleprompter? | 0) Rösten förstärks / 1) Svettningarna minskar / 2) Ljuset i ansiktet blir jämnare / 3) Manuset syns framför kameran
+teke-0058 [Gör en kopia] Vad betyder latinets fac simile, som ligger bakom ordet fax? | 0) Rita av / 1) Läs högt / 2) Gör lik / 3) Skicka snabbt
+teke-0059 [En ljusstråle] Vem konstruerade den första användbara lasern 1960? | 0) Guglielmo Marconi / 1) Dennis Gabor / 2) Wilhelm Conrad Röntgen / 3) Theodore Maiman
+teke-0060 [Pip pip] Vad hette Televerkets personsökarsystem som startade 1985 och slog igenom bland privatpersoner 1993? | 0) Datex / 1) Minicall / 2) Mobitex / 3) Telepoint
+teke-0061 [På sjukhuset] Varför passar personsökare bra på till exempel sjukhus? | 0) De är helt ljudlösa / 1) De tål kokning / 2) De sänder inga radiosignaler / 3) De behöver inget batteri
+teke-0062 [Vinter och mobil] Varför är det svårt att använda en mobilskärm med vanliga vantar på? | 0) Tyget påverkar skärmen för svagt / 1) Vantarna skymmer ljuset / 2) Trycket blir för hårt / 3) Fingret blir för varmt
+teke-0063 [Nyp och zooma] Vad kallas tekniken som låter en pekskärm känna av flera fingrar samtidigt? | 0) Multicast / 1) Splitscreen / 2) Dual core / 3) Multitouch
+teke-0064 [I tvättstugan] Vilken av dessa hushållsapparater behöver en elmotor för att göra sitt jobb? | 0) Brödrosten / 1) Strykjärnet / 2) Tvättmaskinen / 3) Vattenkokaren
+teke-0065 [Extra kraft] Vad är det som driver turbon i en bilmotor? | 0) Kylvattnet / 1) Fartvinden / 2) Bilbatteriet / 3) Avgaserna
+teke-0066 [Latin i motorn] Vad betyder det latinska ordet turbo? | 0) Eld / 1) Kraft / 2) Snabb / 3) Virvel
+teke-0067 [Under motorhuven] Vad skapar tändstiftet för att antända bränslet i en bensinmotor? | 0) En gnista / 1) Ett vakuum / 2) En tryckvåg / 3) En ljusstråle
+teke-0068 [Kall morgon] Vad används i en dieselmotor för att hjälpa bränslet att antändas vid kallstart? | 0) Förgasare / 1) Tändkabel / 2) Tändspole / 3) Glödstift
+teke-0069 [Lägga i ettan] Varför behöver en bil med bensinmotor en växellåda? | 0) Motorn klarar bara vissa varvtal / 1) Bensinen måste blandas / 2) Ratten blir lättare / 3) Motorn måste kylas
+teke-0070 [Runt kurvan] Vad gör differentialväxeln att en bils drivhjul kan göra i en kurva? | 0) Byta plats / 1) Bromsa växelvis / 2) Luta inåt / 3) Snurra olika fort
+teke-0071 [Pang i ratten] Var i bilen satt krockkudden från början? | 0) I taket / 1) I ratten / 2) I ryggstödet / 3) I säkerhetsbältet
+teke-0072 [Säker bil] Vad skyddar bilens krockgardin mot? | 0) Skador på knäna vid frontalkrock / 1) Bländning av låg sol / 2) Buller från vägen / 3) Skador på huvudet vid sidokrock
+teke-0073 [Lånad teknik] För vilket slags fordon utvecklades låsningsfria bromsar ursprungligen? | 0) Bussar / 1) Motorcyklar / 2) Flygplan / 3) Tåg
+teke-0074 [Dåligt läge] Vad kan hända i många bilmotorer om kamremmen går av? | 0) Tanken börjar läcka / 1) Batteriet kokar / 2) Kolvarna slår i ventilerna / 3) Bromsarna låser sig
+teke-0075 [Frost på rutan] Vilken vätska värmer många elektriska motorvärmare upp i bilen? | 0) Bensinen / 1) Bromsvätskan / 2) Spolarvätskan / 3) Kylarvätskan
+teke-0076 [Lätt på handen] Vad blir lättare i en bil med servostyrning? | 0) Att trampa på bromsen / 1) Att lägga i växlarna / 2) Att vrida på ratten / 3) Att öppna dörrarna
+teke-0077 [Tvärnit] Vad pressas mot den roterande skivan i en skivbroms? | 0) Bromsljus / 1) Bromsklossar / 2) Bromsbackar / 3) Bromstrummor
+teke-0078 [Visa vägen] Hur kunde äldre bilar visa att de skulle svänga, innan de blinkande lamporna slog igenom? | 0) Med en vissla / 1) Med dubbla tutsignaler / 2) Med en flagga på taket / 3) Med en pil som fälldes ut
+teke-0079 [Tick tick tick] Vad brukar det betyda om bilens blinkers plötsligt blinkar snabbare än vanligt? | 0) Farten är för hög / 1) En lampa är trasig / 2) Dörren är öppen / 3) Bensinen är slut
+teke-0080 [Fickparkering] Vad sänder parkeringssensorer av den typ som syns som små knappar i stötfångaren ut? | 0) Ultraljud / 1) Laserljus / 2) Varmluft / 3) Röntgenstrålar
+teke-0081 [Människa mot maskin] Ungefär hur många människors uthålliga arbete motsvarar en hästkraft? | 0) Femtio / 1) Hundra / 2) Två / 3) Tio
+teke-0082 [Bromsa smart] Vad kan en elbil göra med rörelseenergin när den bromsar med hjälp av motorn? | 0) Värma däcken / 1) Rena luften / 2) Ladda batteriet / 3) Kyla kupén
+teke-0083 [Tungt hjul] Vad är ett svänghjul till för att lagra? | 0) Rörelseenergi / 1) Smörjolja / 2) Tryckluft / 3) Vatten
+teke-0084 [Varken båt eller bil] Vad bär upp en svävare? | 0) En magnetisk kraft / 1) Flytande pontoner / 2) En kudde av luft / 3) Skidor av aluminium
+teke-0085 [Hur djupt är det?] Vad mäter ett ekolod för att räkna ut hur djupt vattnet är? | 0) Tiden tills ekot kommer tillbaka / 1) Hur mycket ljus som når botten / 2) Vattnets temperatur / 3) Vattnets tryck mot båten
+teke-0086 [Kliv på i farten] Vad saknar korgarna i en paternosterhiss, jämfört med en vanlig hiss? | 0) Tak / 1) Dörrar / 2) Belysning / 3) Golv
+teke-0087 [Från kyrkan till kontoret] Vad har gett paternosterhissen dess namn? | 0) Att den byggdes i Vatikanen / 1) Att en präst uppfann den / 2) Att den liknar ett radband / 3) Att den låter som en bön
+teke-0088 [Exakt på sekunden] I vilket land står den sändare vars radiosignal räcker till radiostyrda klockor i södra Sverige? | 0) Finland / 1) Frankrike / 2) Tyskland / 3) Schweiz
+teke-0089 [Telefonsuccé] Vilken svensk telefontjänst fick fler än 28 000 samtal om dygnet sin första vecka 1934? | 0) Fröken Ur / 1) Telefonväckningen / 2) Väderrapporten / 3) Nummerbyrån
+teke-0090 [Visa tiden] Vad kallas en klocka med visare, till skillnad från en digital? | 0) Mekanisk / 1) Manuell / 2) Akustisk / 3) Analog
+teke-0091 [Kontorsrutin] Vad används i en laserskrivare i stället för bläck? | 0) Pulver / 1) Folie / 2) Vax / 3) Olja
+teke-0092 [Varmt papper] Varför är papperet varmt när det kommer ut ur en laserskrivare? | 0) Bläcket torkas med varmluft / 1) Pulvret smälts fast / 2) Lasern bränner in texten / 3) Motorn blir överhettad
+teke-0093 [Skrammel på kontoret] Vad kallas den bullriga skrivartypen där små nålar trycker mot ett färgband? | 0) Matrisskrivare / 1) Laserskrivare / 2) Plotter / 3) Bläckstråleskrivare
+teke-0094 [Från papper till dator] Vad gör en skanner? | 0) En digital bild av ett papper / 1) En utskrift i tre dimensioner / 2) En ljudfil av en text / 3) En papperskopia av en skärmbild
+teke-0095 [Historisk text] Vad står det på världens första fotokopia? | 0) Hello, World! / 1) What hath God wrought / 2) 10-22-38 Astoria / 3) Mary had a little lamb
+teke-0096 [Pip i kassan] Vilken kod inspirerade uppfinnarna till streckkoden på 1940-talet? | 0) Blindskriften / 1) Morsealfabetet / 2) Tidtabellen / 3) Notskriften
+teke-0097 [Rund idé] Vilket smeknamn hade den första streckkoden, patenterad 1952, som var formad som cirklar? | 0) Årsringen / 1) Solrosen / 2) Månen / 3) Piltavlan
+teke-0098 [I livsmedelsaffären] Vilket varumärke var först i Sverige med streckkoder på varorna, år 1978? | 0) Blåvitt / 1) Findus / 2) Arla / 3) ICA
+teke-0099 [Vid disken] Vad ville barägaren James Ritty hindra när han uppfann kassaapparaten? | 0) Att växeln tog slut / 1) Att de anställda stal / 2) Att ölen såldes för billigt / 3) Att gästerna smet
+teke-0100 [Under musen] Vad rullade på undersidan av de äldre, mekaniska datormössen? | 0) En kula / 1) En vals / 2) Ett gummiband / 3) Ett kugghjul
+teke-0101 [Pinsamt på krogen] Vad hade Frank McNamara glömt på restaurangen, vilket gav honom idén till det moderna kreditkortet? | 0) Bordsbokningen / 1) Plånboken / 2) Glasögonen / 3) Paraplyet
+teke-0102 [Dra kortet] Vilken del av ett bankkort är gjord av samma material som bandet i en videokassett? | 0) Signaturfältet / 1) Magnetremsan / 2) Hologrammet / 3) Chippet
+teke-0103 [När datorn vilar] Vad för slags program visar rörliga bilder på en dator som står oanvänd? | 0) Kompilator / 1) Brandvägg / 2) Skärmsläckare / 3) Drivrutin
+teke-0104 [Husdjur på vift] Vilken teknik använder det lilla märkchip som kan sättas under huden på ett djur? | 0) Bluetooth / 1) Infrarött ljus / 2) RFID / 3) GPS
+teke-0105 [På väg ut ur butiken] Vad reagerar larmbågarna vid utgången i en klädbutik på? | 0) Metall i fickorna / 1) Kundernas vikt / 2) Larmbrickor på varorna / 3) Prislapparnas streckkod
+teke-0106 [Skattjakt] Vad skapar en metalldetektor kring sig för att upptäcka dold metall? | 0) Ett magnetfält / 1) Röntgenstrålning / 2) Ultraljud / 3) Ett vakuum
+teke-0107 [Minsökare] Vid vilket slag användes den polske ingenjören Józef Kosackis metalldetektor för första gången i större skala? | 0) Midway / 1) Stalingrad / 2) Dunkerque / 3) El-Alamein
+teke-0108 [Dimma till havs] Vad skulle tysken Christian Hülsmeyers radarliknande apparat från 1904 främst förhindra? | 0) Att gruvor rasade / 1) Att fartyg krockade / 2) Att tåg spårade ur / 3) Att bomber föll
+teke-0109 [Släkt med radarn] Vad skickar tekniken lidar ut i stället för radarns radiovågor? | 0) Värme / 1) Ljud / 2) Neutroner / 3) Ljus
+teke-0110 [Bakom busken] Vad mäter polisen när de använder dopplerradar vid vägkanten? | 0) Avgasernas innehåll / 1) Däckens mönster / 2) Bilarnas vikt / 3) Bilarnas hastighet
+teke-0111 [Prognos] Vad är det som syns på bilderna från en väderradar? | 0) Temperatur / 1) Nederbörd / 2) Lufttryck / 3) Pollen
+teke-0112 [Klick vid vägen] Vem ställs till svars i Sverige när en bil har fastnat i en fartkamera? | 0) Föraren / 1) Bilens ägare / 2) Försäkringsbolaget / 3) Alla i bilen
+teke-0113 [Titta in] Vad sitter längst ut på det instrument som läkare för in i kroppen vid en endoskopi? | 0) En magnet och en spole / 1) En termometer / 2) En våg / 3) En lampa och en kamera
+teke-0114 [Sanning eller lögn] Vilket av dessa registrerar en lögndetektor? | 0) Blodgruppen / 1) Kroppsvikten / 2) Blodsockret / 3) Handsvetten
+teke-0115 [Innan du kör] Vad måste man göra för att starta en bil med alkolås? | 0) Lämna ett blodprov / 1) Blåsa / 2) Räkna baklänges / 3) Visa körkortet
+teke-0116 [Uppfinningsrik läkare] Vad fick en misstänkt person blåsa upp när en engelsk polisläkare testade nykterheten 1927? | 0) En fotboll / 1) En ballong / 2) En papperspåse / 3) En gummihandske
+teke-0117 [Va sa?] Vad använde människor för att höra bättre innan det fanns elektriska hörapparater? | 0) Trummor / 1) Stämgafflar / 2) Glaskulor / 3) Trattar
+teke-0118 [Fel namn] Varför är ordet magnetröntgen egentligen missvisande för en magnetkameraundersökning? | 0) Den uppfanns inte av Röntgen / 1) Den ger inga bilder / 2) Den använder ingen röntgenstrålning / 3) Den saknar magneter
+teke-0119 [Blinkande låda] Vad heter apparaten som förmedlar trafiken mellan hemmets nätverk och internetleverantören? | 0) Router / 1) Processor / 2) Skanner / 3) Server
+teke-0120 [Klicka här] Vad är en URL? | 0) Ett lösenord / 1) En webbläsare / 2) Ett datorvirus / 3) En webbadress
+teke-0121 [I adressfältet] Vad står S:et för i https? | 0) Server / 1) Secure / 2) Speed / 3) Standard
+teke-0122 [Före Google] Vad hette den första sökmotorn på internet, skapad 1990? | 0) Altavista / 1) Lycos / 2) Archie / 3) Yahoo
+teke-0123 [Snabbare surf] Vilka ledningar använde det bredband som kallades ADSL? | 0) Telefonledningar / 1) Vattenledningar / 2) Tv-kablar / 3) Kraftledningar
+teke-0124 [Oj då!] Vad betyder felkoden 404 på webben? | 0) Lösenordet är fel / 1) Sidan hittades inte / 2) Servern är överbelastad / 3) Datorn har virus
+teke-0125 [Oönskad post] Vad betydde det engelska ordet spam innan det började användas om skräppost? | 0) Billigt papper / 1) Torkad fisk / 2) Konserverad skinka / 3) Ett tuggummi
+teke-0126 [Nära till hands] Varför sparar datorn saker i en cache? | 0) För att radera dem säkert / 1) För att kunna skriva ut dem / 2) För att skydda dem mot virus / 3) För att slippa hämta dem igen
+teke-0127 [Genom mellanhand] Vad betyder det engelska ordet proxy, som gett namn åt proxyservern? | 0) Tunnel / 1) Ombud / 2) Brevlåda / 3) Vakt
+teke-0128 [Många bäckar små] Vad betyder torrent, som i filöverföringstekniken Bittorrent? | 0) Gnista / 1) Virvelvind / 2) Störtflod / 3) Lavin
+teke-0129 [I lurarna] Vilken apparat har gett namn åt podden? | 0) Tripod / 1) Ipad / 2) Walkman / 3) Ipod
+teke-0130 [Lager på lager] Vilken grönsak har gett namn åt tekniken bakom det anonyma nätverket Tor? | 0) Sallaten / 1) Kronärtskockan / 2) Löken / 3) Vitkålen
+teke-0131 [Bara för betalande] Vad kallas det hinder som gör att man måste betala för att läsa en tidnings artiklar på webben? | 0) Paywave / 1) Betalvägg / 2) Brandvägg / 3) Tullport
+teke-0132 [Lampor på instrumentbrädan] Vilken färg har kontrollampan som visar föraren att blinkersen är på? | 0) Grön / 1) Blå / 2) Vit / 3) Röd
+teke-0133 [Trångt på nätet] Varför behövde internetprotokollet IPv4 en efterföljare, IPv6? | 0) Det fungerade bara i USA / 1) Det gick inte att kryptera / 2) Adresserna höll på att ta slut / 3) Bilderna laddades för långsamt
+teke-0134 [Trådlös ordlek] Vilket begrepp från ljudvärlden är namnet Wi-Fi en ordlek på? | 0) Hi-fi / 1) Stereo / 2) Sci-fi / 3) Lo-fi
+teke-0135 [Efter punkten] Vilken del av adressen sv.wikipedia.org är toppdomänen? | 0) wikipedia.org / 1) wikipedia / 2) sv / 3) org
+teke-0136 [Å, ä och ö] Varför räckte den gamla teckenkoden ASCII dåligt till för att skriva svenska på datorn? | 0) Mellanslag gick inte att göra / 1) Texten blev spegelvänd / 2) Å, ä och ö saknades / 3) Alla ord blev versala
+teke-0137 [Alla världens tecken] Vad är målet med datorstandarden Unicode? | 0) Att mäta datorers hastighet / 1) Att rymma alla skriftsystem / 2) Att ena alla programspråk / 3) Att kryptera all e-post
+teke-0138 [Tål ett dopp] Vad anger den sista siffran i en märkning som IP67 på till exempel en mobil? | 0) Skärmens storlek / 1) Skyddet mot stötar / 2) Skyddet mot vatten / 3) Batteriets livslängd
+teke-0139 [Prickar på papper] Vilken längdenhet ingår i måttet dpi, som anger hur skarp en utskrift är? | 0) Tum / 1) Yard / 2) Fot / 3) Millimeter
+teke-0140 [På elräkningen] Hur länge kan en spisplatta på 1 000 watt vara på innan den har förbrukat en kilowattimme? | 0) En minut / 1) En timme / 2) Ett dygn / 3) Tio timmar
+teke-0141 [Surffart] Hur många bitar är en megabit? | 0) Tusen / 1) Hundra tusen / 2) En miljon / 3) En miljard
+teke-0142 [På rätt våglängd] Vad är det som varierar i radiovågen när man sänder på AM? | 0) Riktningen / 1) Frekvensen / 2) Styrkan / 3) Hastigheten
+teke-0143 [Storebror ser dig] Vad används den engelska förkortningen CCTV om? | 0) Övervakningskameror / 1) Text-tv för döva / 2) Bredbildsfilm / 3) Kinesisk satellit-tv
+teke-0144 [När ljuset slocknar] Vad gör en UPS som är kopplad till en dator? | 0) Skickar paket / 1) Ger ström vid strömavbrott / 2) Kyler processorn / 3) Snabbar upp nätet
+teke-0145 [Fast minne] Vad kan man normalt inte göra med ett datorminne av typen ROM? | 0) Koppla det till en processor / 1) Använda det i en telefon / 2) Skriva ny information till det / 3) Läsa information från det
+teke-0146 [Tidig elscooter?] Vad drev autopeden, en föregångare till elsparkcykeln som patenterades i USA 1916? | 0) Pedaler / 1) En bensinmotor / 2) En uppvridbar fjäder / 3) En ångmaskin
+teke-0147 [Cykla i mörker] Var sitter generatorn till en del cykellampor, om den inte ligger an mot däcket? | 0) I sadeln / 1) I pedalerna / 2) I navet / 3) I styret
+teke-0148 [Till brevlådan] Vad tar man reda på med hjälp av en brevvåg? | 0) Leveranstiden / 1) Avståndet / 2) Postnumret / 3) Portot
+teke-0149 [Räkna i solen] Vad driver många miniräknare, i stället för batterier? | 0) En fjäder / 1) Solceller / 2) Fingrarnas värme / 3) En vev
+teke-0150 [Inuti hårddisken] Hur sparar en hårddisk sina ettor och nollor? | 0) Genom att bränna små hål / 1) Genom att färga punkter / 2) Genom att rista spår / 3) Genom att magnetisera ytan
+teke-0151 [Familjen dator] Vad heter det stora kretskortet som binder samman datorns delar? | 0) Moderkortet / 1) Stamkortet / 2) Ljudkortet / 3) Faderkortet
+teke-0152 [Läsa bilder] Vad gör tekniken OCR med ett inskannat dokument? | 0) Gör om bilden till text / 1) Gör om texten till tal / 2) Gör filen hemlig / 3) Gör bilden svartvit
+teke-0153 [Konstgjord röst] Vad kallas tekniken när en dator läser upp en text med konstgjord röst? | 0) Talsyntes / 1) Taligenkänning / 2) Röstbrevlåda / 3) Dubbning
+teke-0154 [Hemliga brev] Hur gjorde Julius Caesar sina meddelanden svårlästa? | 0) Texten skrevs med mjölk / 1) Varannan rad var falsk / 2) Orden översattes till egyptiska / 3) Bokstäverna flyttades i alfabetet
+teke-0155 [Bättre säkert än osäkert] Vad gör man när man tar backup på sina filer? | 0) Raderar gamla versioner / 1) Sparar en extra kopia / 2) Gör filerna mindre / 3) Söker efter virus
+teke-0156 [Länk till länk] Vilken teknik använder kryptovalutor för att hålla reda på vem som äger vad? | 0) Streckkod / 1) Hålkort / 2) Magnetremsa / 3) Blockkedja
+teke-0157 [I knät] Vad ersätter styrplattan på en bärbar dator? | 0) Högtalaren / 1) Skärmen / 2) Tangentbordet / 3) Musen
+teke-0158 [Moped och motorsåg] Vad blandas i bensinen till de flesta tvåtaktsmotorer? | 0) Sprit / 1) Vatten / 2) Socker / 3) Olja
+teke-0159 [Tankstopp] Vad tankar man en bränslecellsbil med? | 0) Flytande kväve / 1) Biodiesel / 2) Vätgas / 3) Metanol
+teke-0160 [Spänn fast er] I vilket slags fordon infördes ett säkerhetsbälte redan 1913? | 0) Ett flygplan / 1) En spårvagn / 2) En motorcykel / 3) En racerbil
+teke-0161 [Klick på macken] Vad känner bensinpumpen av när den själv stänger av eftersom tanken är full? | 0) En ändring i trycket / 1) Ljudet i tanken / 2) Bensinens färg / 3) Bilens vikt
+teke-0162 [Regn på rutan] Hur gjorde många bilister i regn innan de hade börjat använda vindrutetorkare? | 0) De tog bort vindrutan / 1) De hissade ett segel / 2) De bytte till häst / 3) De körde baklänges
+teke-0163 [Startklar] Vad är den viktigaste uppgiften för det vanliga batteriet i en bensinbil? | 0) Att värma kupén / 1) Att ladda tändstiften / 2) Att driva hjulen / 3) Att starta motorn
+teke-0164 [Het motor] Vad är det som kyler vattnet i bilens kylare när man kör? | 0) Avgaserna / 1) Bensinen / 2) Vindrutespolaren / 3) Fartvinden
+teke-0165 [Friktionsfritt] Vad tjänar ett tåg på att sväva på magnetfält i stället för att rulla på räls? | 0) Friktionen försvinner nästan / 1) Luftmotståndet försvinner / 2) Tåget väger mindre / 3) Biljetterna behövs inte
+teke-0166 [Katedralbygge] Vad drev de lyftkranar som användes när medeltidens katedraler byggdes? | 0) Åsnor som drog i rep / 1) Vatten som rann över ett hjul / 2) Segel som fångade vinden / 3) Människor som sprang i ett hjul
+teke-0167 [På åkern] Vad betyder det latinska ord som har gett traktorn dess namn? | 0) Dra / 1) Bära / 2) Plöja / 3) Rulla
+teke-0168 [Ut i det gröna] Var i kylväskan håller sig maten kallast? | 0) Längst ned / 1) I mitten / 2) Närmast handtaget / 3) Högst upp
+teke-0169 [Fyrkantigt] Vad står QR för i QR-kod? | 0) Quality Reader / 1) Quiet Radio / 2) Quick Response / 3) Quad Raster
+teke-0170 [Mitt ute på havet] Vad kopplar en satellittelefon upp sig mot, i stället för en mast på marken? | 0) Månens yta / 1) En satellit i rymden / 2) En väderballong / 3) Ett flygplan
+teke-0171 [Snubbeltråd] Vad kallas givaren som tänder lampan när någon går förbi? | 0) Rörelsedetektor / 1) Barometer / 2) Kopplingsur / 3) Termostat
+teke-0172 [Upprullad fara] Varför bör en kabelvinda rullas ut helt innan man kopplar in något som drar mycket ström? | 0) Strömmen går annars åt fel håll / 1) Den kan bli farligt varm / 2) Stickproppen lossnar annars / 3) Sladden blir annars statisk
+teke-0173 [Enkelriktat] Vilken elektronisk komponent fungerar som en backventil och släpper bara fram ström åt ena hållet? | 0) Motståndet / 1) Transformatorn / 2) Dioden / 3) Kondensatorn
+teke-0174 [Rull rull] Vad stod ibland på kullager av trä redan hos romarna? | 0) Tiggarnas vagnar / 1) Tempelportar / 2) Vridbara statyer / 3) Stridsvagnar
+teke-0175 [Under tryck] Vad är det som överför kraften i ett pneumatiskt system? | 0) Olja / 1) Elektricitet / 2) Tryckluft / 3) Stålvajrar
+teke-0176 [Slangar och kolvar] Vad är det som strömmar under högt tryck i ett hydraulsystem, som i en grävmaskin? | 0) Ånga / 1) Sand / 2) Gas / 3) Vätska
+teke-0177 [På dansgolvet] Vad är en discokula klädd med? | 0) Lysdioder / 1) Silverpapper / 2) Små speglar / 3) Glaspärlor
+teke-0178 [Stillastående dans] Vad kallas lampan som med snabba ljusblixtar kan få en rörelse att se hackig ut? | 0) Kaleidoskop / 1) Stroboskop / 2) Spotlight / 3) Halogenlampa
+teke-0179 [Dimma på scenen] Hur bildas röken i en rökmaskin på en konsert? | 0) Pulver blåses ut / 1) En vätska förångas / 2) Papper glöder / 3) Olja brinner
+teke-0180 [Vän eller fiende?] Vad har militära flygplan nytta av en transponder till? | 0) Att tanka i luften / 1) Att bli osynliga för radar / 2) Att landa i mörker / 3) Att skilja egna plan från fiendens
+teke-0181 [Ut ur planet] Vad drev de äldre katapultstolarna i militärflygplan? | 0) Tryckvatten / 1) En bensinmotor / 2) En stålfjäder / 3) En krutladdning
+teke-0182 [Hopp i Paris] Vad hoppade André-Jacques Garnerin ut från vid sitt fallskärmshopp i Paris 1797? | 0) Ett kyrktorn / 1) En luftballong / 2) Ett flygplan / 3) En klippa
+teke-0183 [Styra i vinden] Hur kan en ballongfarare påverka åt vilket håll luftballongen flyger? | 0) Genom att byta höjd / 1) Genom att vrida ett roder / 2) Genom att luta korgen / 3) Genom att öppna en propeller
+teke-0184 [Runt, runt] Vilken av dessa räknas som ett tidigt exempel på en turbin? | 0) Väderkvarnen / 1) Spinnrocken / 2) Vävstolen / 3) Blåsbälgen
+teke-0185 [Över molnen] Vad skyddar kabinen i ett passagerarplan resenärerna från på hög höjd? | 0) Stark tyngdkraft / 1) Lågt lufttryck / 2) Starkt magnetfält / 3) Hög luftfuktighet
+teke-0186 [Under ytan] Varför kan man andas inne i en öppen dykarklocka trots att den saknar botten? | 0) Vattnet pumpas bort / 1) En lucka stängs av trycket / 2) Luften håller vattnet ute / 3) Klockan är full av syrgastuber
+teke-0187 [En i taget] Vad har vändkorset fått sitt namn av? | 0) Uppfinnaren hette Kors / 1) De första stod i kyrkor / 2) Ribborna sitter i ett kors / 3) Det stod vid vägkorsningar
+teke-0188 [Röd skylt vid vägen] Vad visar siffran på den röda skylten vid en svensk brandpost? | 0) Slangens längd / 1) Brandstationens nummer / 2) Avståndet till brandposten / 3) Vattnets tryck
+teke-0189 [Mannen från elbolaget] Hur ofta brukade elbolagets personal förr läsa av hushållens elmätare i Sverige? | 0) En gång i månaden / 1) En gång om året / 2) En gång i veckan / 3) Vart femte år
+teke-0190 [Slow motion] Vad gör filmkameran när man ska spela in en slowmotionscen? | 0) Går baklänges / 1) Zoomar långsammare / 2) Tar fler bilder per sekund / 3) Tar färre bilder per sekund
+teke-0191 [Minst i bilen] Åt vilket håll bör små barn sitta vänd i bilbarnstolen för att åka säkrast? | 0) Framåt / 1) Åt sidan / 2) Bakåt / 3) Det spelar ingen roll
+teke-0192 [Rostigt ljud] Vilket vardagligt ämne belades de första ljudbanden till bandspelare med? | 0) Rost / 1) Socker / 2) Krita / 3) Salt
+teke-0193 [Radions barndom] Vad klarade sig 1920-talets kristallmottagare utan? | 0) Hörlurar / 1) Strömförsörjning / 2) Antenn / 3) Radiovågor
+teke-0194 [Bortrest?] Vad gör ett kopplingsur som sitter i ett vägguttag? | 0) Mäter hur mycket el som går åt / 1) Stänger av strömmen vid åska / 2) Tänder och släcker på bestämda tider / 3) Visar tiden i olika länder
+teke-0195 [Tick tack] Vilken del håller takten i ett pendelur? | 0) Urtavlan / 1) Loden / 2) Minutvisaren / 3) Pendeln
+teke-0196 [Dra upp klockan] Varför måste man dra upp loden i ett gammalt golvur? | 0) De får klockan att slå / 1) De driver klockan när de sjunker / 2) De håller klockan upprätt / 3) De skyddar mot damm
+teke-0197 [Tryck på en knapp] Hur valde man låt på en klassisk jukebox? | 0) Med en streckkod / 1) Med en knappsats / 2) Med en vev / 3) Med rösten
+teke-0198 [Utan frimärke] Vad gör ett företags frankeringsmaskin? | 0) Trycker visitkort / 1) Klipper upp kuvert / 2) Viker brevpapper / 3) Stämplar porto på breven
+teke-0199 [Stoppa i en tia] Vad kallas maskinen som ger en läsk eller chokladbit när man stoppat i pengar? | 0) Kassaapparat / 1) Varuautomat / 2) Bankomat / 3) Matberedare
+teke-0200 [Farten hålls] Vad händer med bilens farthållare när föraren trampar på bromsen? | 0) Den kopplas ur / 1) Den ökar farten / 2) Den stänger av motorn / 3) Den låser ratten
+teke-0201 [Rakt upp] Vad kan en helikopter göra i luften som ett vanligt flygplan inte kan? | 0) Stå stilla / 1) Flyga över hav / 2) Flyga i regn / 3) Svänga åt vänster
+teke-0202 [Vid tröskeln] Vad kallas dosan som gör att man utifrån gatan kan prata med någon uppe i lägenheten? | 0) Porttelefon / 1) Brevinkast / 2) Dörrspion / 3) Snabbkassa
+teke-0203 [SKRIK INTE] Vad händer med texten när caps lock är påslaget på tangentbordet? | 0) Den blir fet / 1) Den blir osynlig / 2) Den blir versal / 3) Den blir kursiv
+teke-0204 [Rymningsväg] Var på ett datortangentbord sitter escapetangenten? | 0) Mitt i översta raden / 1) Längst upp till vänster / 2) Längst ned till höger / 3) Bredvid mellanslaget
+teke-0205 [Äpplets kringla] Vilken symbol finns på kommandotangenten på Apples Mac-datorer? | 0) § / 1) ⌥ / 2) ⌫ / 3) ⌘
+teke-0206 [Fånga skärmen] Vad får man när man trycker på tangenten Print Screen i Windows? | 0) En bild av skärmen / 1) En större text / 2) En ny flik / 3) En ljudinspelning
+teke-0207 [Snabbast i klassen] Hur blir moderna superdatorer så snabba? | 0) De har tusentals processorer / 1) De drivs med kärnkraft / 2) De kyls i rymden / 3) De räknar utan ettor och nollor
+teke-0208 [Räkna med kvanta] Vad kallas kvantdatorns motsvarighet till den vanliga datorns bitar? | 0) Fotoner / 1) Kvarkar / 2) Kvantbitar / 3) Nanobyte
+teke-0209 [Het processor] Varför har en kylfläns i en dator så många tunna flikar? | 0) För att dämpa ljudet / 1) För att samla upp damm / 2) För att bli lättare att lyfta / 3) För att få stor yta mot luften
+teke-0210 [Trimma datorn] Vad gör en datorentusiast som överklockar sin dator? | 0) Låter datorn vara på dygnet runt / 1) Ställer om klockan till sommartid / 2) Kopplar ihop två datorer / 3) Kör processorn snabbare än avsett
+teke-0211 [Doktorn på datorn] Vad jämför ett antivirusprogram filerna med för att hitta kända virus? | 0) Andra användares filer / 1) Användarens lösenord / 2) En lista på fingeravtryck / 3) Datorns fabriksinställningar
+teke-0212 [Smittsamt] Hur sprider sig ett datorvirus i ordets egentliga mening? | 0) Det kopierar sig in i andra program / 1) Det följer med elnätet / 2) Det hoppar mellan skärmar / 3) Det smittar via tangentbordet
+teke-0213 [Levande döda datorer] Vad brukar man kalla de kapade datorerna i ett så kallat botnet? | 0) Vampyrer / 1) Spöken / 2) Zombier / 3) Gengångare
+teke-0214 [Trafikstockning] Vad försöker den som gör en överbelastningsattack mot en webbplats uppnå? | 0) Att den laddas snabbare / 1) Att den byter utseende / 2) Att den slutar fungera / 3) Att den visar mer reklam
+teke-0215 [Lite mer än verkligt] Vad står AR för inom datortekniken? | 0) Active recording / 1) Audio response / 2) Augmented reality / 3) Artificial robot
+teke-0216 [Hemmaexperiment] Vad kan man linda isolerad koppartråd runt för att göra en enkel elektromagnet? | 0) Ett stearinljus / 1) En blyertspenna / 2) En glasflaska / 3) En spik
+teke-0217 [Stafett i elskåpet] Vad kunde det franska ordet relais, som gett oss ordet relä, betyda? | 0) Budbärare / 1) Hästbyte / 2) Tornväktare / 3) Vindbrygga
+teke-0218 [I hagen] Varför är ett elstängsel ofarligt trots en spänning på flera tusen volt? | 0) Stötarna är extremt korta / 1) Strömmen går bara nattetid / 2) Trådarna är av gummi / 3) Djurens päls isolerar
+teke-0219 [Hårt eller mjukt?] Vilket av detta är hårdvara i en dator? | 0) Webbläsaren / 1) Operativsystemet / 2) Grafikkortet / 3) Ordbehandlaren
+teke-0220 [Välkommen till hotellet] Vad har ersatt den vanliga rumsnyckeln på många hotell? | 0) En visselpipa / 1) En magnetisk ring / 2) En streckkod på väggen / 3) Ett plastkort
+teke-0221 [Tryck ihop] Varför komprimerar man en fil på datorn? | 0) Den ska få bättre kvalitet / 1) Den ska gå att skriva ut / 2) Den ska bli hemlig / 3) Den ska ta mindre plats
+teke-0222 [Känns i magen] Vilka ljud är en subwoofer gjord för? | 0) Fågelkvitter / 1) De ljusaste tonerna / 2) Bara tal / 3) De djupaste basljuden
+teke-0223 [Hör upp!] Vilken form har en megafon? | 0) Tratt / 1) Kub / 2) Skiva / 3) Kula
+teke-0224 [Under granen] Vad utsåg Handelns utredningsinstitut till årets julklapp i Sverige 2006? | 0) Läsplattan / 1) Spikmattan / 2) Surfplattan / 3) Ljudboken
+teke-0225 [Rutigt] Vad kallas en ruta i ett kalkylprogram som Excel? | 0) Pixel / 1) Cell / 2) Fack / 3) Modul
+teke-0226 [Elektriskt förråd] Vad kan den elektroniska komponenten kondensator lagra? | 0) Värme / 1) Data / 2) Elektrisk laddning / 3) Ljus
+teke-0227 [Död bil] Vad behövs för att en bil med urladdat batteri ska kunna få starthjälp av en annan bil? | 0) Startkablar / 1) Domkraft / 2) Bogserlina / 3) Fälgkors
+teke-0228 [Punka] Vilken högsta hastighet är det smala nödhjul som finns i många bilar ofta märkt med? | 0) 30 km/h / 1) 50 km/h / 2) 80 km/h / 3) 110 km/h
+teke-0229 [Håll i!] Vad händer med ett tåg om föraren släpper dödmansgreppet? | 0) Lamporna släcks / 1) Det tutar / 2) Dörrarna öppnas / 3) Det bromsar
+teke-0230 [Pys!] Vad släpper en säkerhetsventil ut? | 0) Övertryck / 1) Avgaser / 2) Statisk el / 3) Kondens
+teke-0231 [Heta spetsar] Vad är det som smälter vid lödning, till skillnad från vid svetsning? | 0) Bara arbetsstyckena / 1) Allting / 2) Ingenting / 3) Bara tillsatsmetallen
+teke-0232 [Från länk till länk] Vad kallas text som innehåller klickbara länkar? | 0) Hypertext / 1) Klartext / 2) Undertext / 3) Metatext
+teke-0233 [Vem levererar nätet?] Vad är en ISP? | 0) En internetleverantör / 1) En trådlös hörlur / 2) En krypteringsmetod / 3) En skärmtyp
+teke-0234 [På varvet] Vad använde man ultraljud till i industrin när läkare i Lund 1953 började undersöka hjärtan med det? | 0) Skrämma bort råttor från lager / 1) Räkna fisk i trålar / 2) Blanda målarfärg / 3) Kontrollera svetsar i fartygsskrov
+teke-0235 [Tiotusen steg] Var på kroppen ska en klassisk stegräknare helst sitta för att räkna rätt? | 0) Runt halsen / 1) Under foten / 2) Vid midjan / 3) På överarmen
+teke-0236 [Hemdatorns barndom] På vad levererades de flesta spel och program till 1980-talets hemdatorer? | 0) Cd-skivor / 1) Kassettband / 2) USB-minnen / 3) Hålkort
+teke-0237 [Betala utan kontanter] Vilket betalningsmedel har kontokortet slagit ut i Norden? | 0) Myntet / 1) Sedeln / 2) Checken / 3) Postväxeln
+teke-0238 [Sesam, öppna dig] Vilken ljuskänslig komponent får ofta automatiska dörrar att öppnas? | 0) Fotocell / 1) Solfångare / 2) Termostat / 3) Säkring
+teke-0239 [Första färgbilden] Vilken stumfilmsstjärna syntes på det första färgfotot som sändes per fax, 1924? | 0) Douglas Fairbanks / 1) Rudolph Valentino / 2) Buster Keaton / 3) Charlie Chaplin
+teke-0240 [Vrid om nyckeln] Vad är startmotorn i en bensinbil för slags motor? | 0) En fjädermotor / 1) En tryckluftsmotor / 2) En elmotor / 3) En dieselmotor
+teke-0241 [Framåt!] Vad betyder det latinska ordet propellere, som ligger bakom propeller? | 0) Driva framför sig / 1) Skära genom vatten / 2) Lyfta uppåt / 3) Snurra runt
+teke-0242 [Uppkopplad soffa] Vad är det som skiljer en smart-tv från en äldre tv? | 0) Den styrs med fjärrkontroll / 1) Den är uppkopplad mot internet / 2) Den visar bild i färg / 3) Den har platt skärm
+teke-0243 [Lyfter ur vattnet] Varför går en bärplansbåt snabbare när skrovet lyfts upp ur vattnet? | 0) Vågorna skjuter på / 1) Motorn får mer luft / 2) Friktionen minskar / 3) Båten väger mindre
+teke-0244 [Laddat ord] Vad kan man göra med en laddhybrid men inte med en vanlig hybridbil? | 0) Tanka den med diesel / 1) Ladda den från elnätet / 2) Dra en husvagn / 3) Köra den utan förare
+teke-0245 [Upp och ned blir runt] Vad är vevaxelns uppgift i en bilmotor? | 0) Kyla cylindrarna / 1) Blanda luft och bensin / 2) Tända gnistan / 3) Göra kolvarnas rörelse roterande
+teke-0246 [Hur fort går det?] Vilket år blev det krav på hastighetsmätare i svenska bilar? | 0) 1923 / 1) 1940 / 2) 1955 / 3) 1971
+teke-0247 [Gungande gods] Vad kallades linbanor när de först beskrevs i en svensk tidskrift 1825? | 0) Trådåkare / 1) Hängande vägar / 2) Flygande skottkärror / 3) Luftens järnväg
+teke-0248 [Nätverkskortets namn] Vad är det som har en egen, unik MAC-adress? | 0) Varje datorprogram / 1) Varje webbsida / 2) Varje nätverkskort / 3) Varje e-postkonto
+teke-0249 [Ljus i vardagsrummet] Varför behövde man skaffa fler lampor när vedspisen ersatte den öppna spisen på 1800-talet? | 0) Spisen sotade ner fönstren / 1) Matlagningen flyttade ut / 2) Veden räckte bara på dagen / 3) Eldens ljus försvann
+teke-0250 [Ren bil] Hur torkas bilen i slutet av en vanlig automatisk biltvätt? | 0) Med salt / 1) Med varmluft / 2) Med trasor / 3) Med sågspån

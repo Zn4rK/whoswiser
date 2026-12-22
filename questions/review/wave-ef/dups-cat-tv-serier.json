@@ -1,0 +1,111 @@
+{
+ "duplicates": [
+  {
+   "keep": "tvsb-0074",
+   "drop": "tvsf-0190",
+   "note": "Erlander och värmlandshistorierna i Hylands hörna (omvänd form)."
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "tvse-0217",
+   "because_of": "tvsc-0112",
+   "note": "Nämner Matthew Crawley och Downton Abbey."
+  },
+  {
+   "reword": "tvsf-0062",
+   "because_of": "tvsf-0061",
+   "note": "Skriver ut Saturday Night Live, så lördag framgår."
+  },
+  {
+   "reword": "tvsf-0063",
+   "because_of": "tvsf-0061",
+   "note": "Saturday Night Live i fråga och svar avslöjar lördag."
+  },
+  {
+   "reword": "tvsf-0105",
+   "because_of": "tvsb-0122",
+   "note": "Kallar Steve Irwin krokodiljägaren."
+  },
+  {
+   "reword": "tvse-0230",
+   "because_of": "tvsa-0084",
+   "note": "Nämner Fox Mulder i Arkiv X."
+  },
+  {
+   "reword": "tvsf-0033",
+   "because_of": "tvsf-0031",
+   "note": "Kallar John Blund östtysk."
+  },
+  {
+   "reword": "tvse-0246",
+   "because_of": "tvsa-0036",
+   "note": "Kopplar Tina Fey till 30 Rock."
+  },
+  {
+   "reword": "tvsf-0175",
+   "because_of": "tvsd-0104",
+   "note": "Säger att NileCity 105,6 har en radiokanal."
+  },
+  {
+   "reword": "tvsf-0122",
+   "because_of": "tvsf-0121",
+   "note": "Skriver ut Taskmaster."
+  },
+  {
+   "reword": "tvse-0227",
+   "because_of": "tvsc-0213",
+   "note": "Kallar Sam i Quantum Leap tidsresenär."
+  },
+  {
+   "reword": "tvse-0135",
+   "because_of": "tvsa-0073",
+   "note": "Kiefer Sutherland anges som känd från 24."
+  },
+  {
+   "reword": "tvsf-0051",
+   "because_of": "tvse-0242",
+   "note": "Kallar dem det rika paret Hart i Par i hjärter."
+  },
+  {
+   "reword": "tvse-0205",
+   "because_of": "tvsa-0067",
+   "note": "Kallar Mad Men reklamserien."
+  },
+  {
+   "reword": "tvsf-0228",
+   "because_of": "tvsf-0067",
+   "note": "Skriver ut att James Arness blev Zeb Macahan."
+  },
+  {
+   "reword": "tvsf-0200",
+   "because_of": "tvsf-0199",
+   "note": "Säger att Tipsextra hämtade material i England."
+  },
+  {
+   "reword": "tvse-0195",
+   "because_of": "tvsa-0164",
+   "note": "Säger att Homer arbetar på ett kärnkraftverk."
+  },
+  {
+   "reword": "tvse-0214",
+   "because_of": "tvsa-0107",
+   "note": "Säger att Orange Is the New Black handlar om fängelse."
+  },
+  {
+   "reword": "tvse-0249",
+   "because_of": "tvsa-0223",
+   "note": "Nämner Ragnar Lodbrok i Vikings."
+  },
+  {
+   "reword": "tvse-0023",
+   "because_of": "tvsa-0065",
+   "note": "Kopplar Bryan Cranston till Breaking Bad."
+  },
+  {
+   "reword": "tvsd-0026",
+   "because_of": "tvsf-0216",
+   "note": "Visar att Beforeigners-gestalterna kommer från det förflutna."
+  }
+ ]
+}

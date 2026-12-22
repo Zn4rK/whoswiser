@@ -1,0 +1,250 @@
+mytf-0001 [Syskonbråk] Vad hade Kain för yrke, till skillnad från sin bror herden Abel? | 0) Jägare / 1) Smed / 2) Åkerbrukare / 3) Fiskare
+mytf-0002 [Syndafloden] Hur länge regnade det enligt berättelsen om Noas ark? | 0) 100 dagar och 100 nätter / 1) 12 dagar och 12 nätter / 2) 40 dagar och 40 nätter / 3) 7 dagar och 7 nätter
+mytf-0003 [Byggprojekt] Vad ville människorna att Babels torn skulle nå upp till? | 0) Månen / 1) Bergets topp / 2) Molnen / 3) Himlen
+mytf-0004 [Tvillingar i Bibeln] Vad hette Jakobs ludna tvillingbror i Första Moseboken? | 0) Ruben / 1) Benjamin / 2) Esau / 3) Ismael
+mytf-0005 [Stora barnaskaran] Hur många söner fick patriarken Jakob enligt Första Moseboken? | 0) Tre / 1) Tjugo / 2) Tolv / 3) Sju
+mytf-0006 [Avundsjuka bröder] Varför blev Josefs bröder särskilt avundsjuka på honom i Första Moseboken? | 0) Han utsågs till kung / 1) Han gifte sig före de andra / 2) Fadern gav honom en praktfull dräkt / 3) Han skulle ärva hela boskapen
+mytf-0007 [Drömtydaren] Vilken förmåga var Josef, Jakobs son, känd för i Egypten? | 0) Att bota spetälska / 1) Att tyda drömmar / 2) Att tala med djur / 3) Att väcka döda
+mytf-0008 [I vassen] Vem hittade den lille Mose i en korg i Nilens vass? | 0) En herde / 1) Faraos dotter / 2) Prästen Jetro / 3) En fiskare
+mytf-0009 [Bibliska syskon] Vad hette Moses bror, som göt guldkalven medan Mose var uppe på berget? | 0) Josua / 1) Samuel / 2) Aron / 3) Kaleb
+mytf-0010 [Tio plågor] Vad förvandlades Nilens vatten till i den första av Egyptens tio plågor? | 0) Is / 1) Tjära / 2) Sand / 3) Blod
+mytf-0011 [Tio plågor] Vilket av dessa djur ingår i Egyptens tio plågor? | 0) Skorpioner / 1) Fladdermöss / 2) Gräshoppor / 3) Råttor
+mytf-0012 [Mat från ovan] Vad kallas födan som regnade från himlen över israeliterna i öknen? | 0) Nardus / 1) Nektar / 2) Manna / 3) Ambrosia
+mytf-0013 [Skatten i kistan] Vad förvarades i förbundsarken enligt Bibeln? | 0) Moses korg / 1) Kung Davids krona / 2) Stentavlorna med budorden / 3) Den heliga graal
+mytf-0014 [Högljutt anfall] Hur rasade Jerikos murar enligt Josuas bok? | 0) Av en jordbävning vid nymåne / 1) Av en flodvåg från Jordan / 2) Av en murbräcka i brons / 3) Av hornstötar och krigsrop
+mytf-0015 [Oväntat vapen] Vad använde Simson som vapen när han slog tusen filistéer? | 0) En lejontass / 1) En oxpiska / 2) Käkbenet av en åsna / 3) En stadsport
+mytf-0016 [Frisörhjälp] Vem förrådde Simson genom att låta klippa av hans hår? | 0) Batseba / 1) Delila / 2) Rebecka / 3) Salome
+mytf-0017 [Före kronan] Vilket instrument spelade den unge David för kung Saul? | 0) Horn / 1) Trumma / 2) Harpa / 3) Säckpipa
+mytf-0018 [David mot jätten] Vad tackade David nej till före tvekampen mot jätten Goljat? | 0) En sköldbärare / 1) Kung Sauls rustning / 2) En stridsvagn / 3) Kung Sauls dotter
+mytf-0019 [Folkets kämpe] Vilket folk tillhörde jätten Goljat? | 0) Babylonierna / 1) Assyrierna / 2) Filistéerna / 3) Egyptierna
+mytf-0020 [Kunglig mor] Vem var mor till den vise kung Salomo? | 0) Batseba / 1) Rut / 2) Sara / 3) Isebel
+mytf-0021 [Fel håll] Vart var profeten Jona beordrad att gå, innan han flydde till sjöss? | 0) Nineve / 1) Babylon / 2) Damaskus / 3) Jeriko
+mytf-0022 [Kungens gästabud] Var dök orden ”Mene, mene, tekel” upp vid kung Belsassars gästabud? | 0) På palatsets vägg / 1) I en lertavla / 2) I hans vinbägare / 3) På himlen
+mytf-0023 [Prövningar] Vad drabbades den rättfärdige Job av sedan han mist egendom och barn? | 0) Dövhet / 1) Varbölder / 2) Lungsot / 3) Blindhet
+mytf-0024 [Trogen svärdotter] Med vem flyttade änkan Rut till Betlehem i Bibeln? | 0) Sin svärmor / 1) Sin farbror / 2) Sin syster / 3) Sin dotter
+mytf-0025 [Sista resan] Hur lämnade profeten Elia jorden enligt Bibeln? | 0) I en brinnande vagn / 1) På en örns rygg / 2) På en stege / 3) I en korg
+mytf-0026 [Efter Mose] Vem tog över som israeliternas ledare när Mose dött? | 0) Gideon / 1) Josua / 2) Samuel / 3) Saul
+mytf-0027 [Prutmån] Vad försökte Abraham pruta med Gud om? | 0) Längden på syndafloden / 1) Antalet rättfärdiga som skulle rädda Sodom / 2) Antalet budord på stentavlorna / 3) Priset på en gravplats
+mytf-0028 [Nattligt anfall] Vad hade Gideons 300 män gömt i sina lerkrukor inför nattanfallet? | 0) Olivolja / 1) Vassa stenar / 2) Giftormar / 3) Brinnande facklor
+mytf-0029 [Judisk hjältinna] Vilket rike blev den judiska flickan Ester drottning i? | 0) Grekland / 1) Babylonien / 2) Egypten / 3) Persien
+mytf-0030 [Jägarens namn] Vilken biblisk härskare kallades ”en väldig jägare inför Herren”? | 0) Ahab / 1) Nebukadnessar / 2) Melkisedek / 3) Nimrod
+mytf-0031 [Festens räddning] Vad gjorde Jesus när vinet tog slut på bröllopet i Kana? | 0) Bad gästerna gå hem / 1) Skickade bud efter mer vin / 2) Förvandlade vatten till vin / 3) Lät druvor växa ur golvet
+mytf-0032 [Upp ur graven] Vem fick livet tillbaka av Jesus efter fyra dagar i graven, enligt Johannesevangeliet? | 0) Lasaros / 1) Stefanos / 2) Barabbas / 3) Andreas
+mytf-0033 [Vägen till Jeriko] Vad hade hänt mannen som den barmhärtige samariern hjälpte? | 0) Han hade gått vilse i öknen / 1) Han hade blivit ormbiten / 2) Han hade fallit från en åsna / 3) Han hade överfallits av rövare
+mytf-0034 [Liknelser] Vad hade den förlorade sonen slösat bort i Jesu liknelse? | 0) Faderns skepp / 1) Sitt arv / 2) Broderns hemgift / 3) Templets silver
+mytf-0035 [Tidig morgon] Vad skulle höras när Petrus hade förnekat Jesus tre gånger? | 0) En tupp som gol / 1) Ett horn som blåstes / 2) En åsna som skriade / 3) En åskknall
+mytf-0036 [Apostlarnas yrken] Vilket yrke hade aposteln Petrus och hans bror Andreas? | 0) Herdar / 1) Tullindrivare / 2) Fiskare / 3) Snickare
+mytf-0037 [Eld från himlen] Vad lät Gud regna över Sodom och Gomorra enligt Bibeln? | 0) Eld och svavel / 1) Salt och aska / 2) Grodor och ormar / 3) Stenar och is
+mytf-0038 [Ögonvittnen] Vilken apostel ville inte tro på Jesu uppståndelse förrän han själv fått bevis? | 0) Andreas / 1) Tomas / 2) Matteus / 3) Filippos
+mytf-0039 [Folkets val] Vem valde folkmassan att frige i stället för Jesus? | 0) Simon från Kyrene / 1) Lasaros / 2) Barabbas / 3) Stefanos
+mytf-0040 [Avsvuret ansvar] Vad gjorde Pontius Pilatus innan han sände Jesus till döden i Matteusevangeliet? | 0) Släckte alla lampor / 1) Tog av sig sin krans / 2) Tvättade sina händer / 3) Bröt sin ämbetsstav
+mytf-0041 [Dop i floden] Vid vilken flod höll Johannes Döparen till när han döpte människor? | 0) Jordan / 1) Eufrat / 2) Nilen / 3) Tigris
+mytf-0042 [Tung börda] Vem tvingades hjälpa till att bära Jesu kors? | 0) Nikodemos / 1) Simon från Kyrene / 2) Barabbas / 3) Josef från Arimataia
+mytf-0043 [Platsnamn] Vad betyder namnet Golgata? | 0) Skallen / 1) Olivlunden / 2) Tårarna / 3) Porten
+mytf-0044 [Trädgårdsnatt] I vilken trädgård bad Jesus kvällen före korsfästelsen? | 0) Betania / 1) Getsemane / 2) Kanaan / 3) Eden
+mytf-0045 [Påskmorgon] Vem fann enligt Bibeln Jesu grav tom? | 0) Herodias / 1) Marta / 2) Maria från Magdala / 3) Elisabet
+mytf-0046 [Klädd byggnad] Vilken färg har tyget som täcker Kaba i Mecka? | 0) Svart / 1) Vitt / 2) Rött / 3) Grönt
+mytf-0047 [Dansen] Vem var det Salome dansade för i Bibelns berättelse? | 0) Kejsar Tiberius / 1) Kung Salomo / 2) Sin styvfar Herodes Antipas / 3) Pontius Pilatus
+mytf-0048 [Vargnatt] Vad skulle man enligt Olaus Magnus dricka för att bli varulv? | 0) Vargmjölk / 1) Havsvatten / 2) Ett särskilt öl / 3) Rött vin
+mytf-0049 [Tidig kristendom] Vem brukar räknas som kristendomens förste martyr efter Jesus? | 0) Petrus / 1) Stefanos / 2) Paulus / 3) Markus
+mytf-0050 [Pengar och makt] Vad betyder det arameiska ordet mammon, som Jesus varnar för? | 0) Rikedom / 1) Lögn / 2) Lättja / 3) Svek
+mytf-0051 [Demoner] Vad betyder namnet Beelzebub ordagrant på hebreiska? | 0) Mörkrets furste / 1) Flugornas herre / 2) Ormarnas far / 3) Nattens konung
+mytf-0052 [Fallna änglar] Vad betyder namnet Lucifer på latin? | 0) Mörkrets herre / 1) Den fallne / 2) Ljusbringare / 3) Eldslukare
+mytf-0053 [Slutstriden] Vad är Harmagedon, eller Armageddon, i Uppenbarelseboken? | 0) Platsen för den sista striden / 1) Namnet på en fallen ängel / 2) En stad av guld / 3) En bok med sju sigill
+mytf-0054 [Förbjudna laster] Vem utarbetade listan över de sju dödssynderna som den ser ut i dag? | 0) Martin Luther / 1) Påven Gregorius I / 2) Franciskus av Assisi / 3) Aposteln Paulus
+mytf-0055 [Skräckfilmskväll] Vad brukar mumier i skräckfilmer föra med sig? | 0) En evig natt / 1) En förbannelse / 2) En översvämning / 3) En profetia
+mytf-0056 [Synd som djur] Vilket djur fick symbolisera högmod bland de sju dödssynderna? | 0) Påfågeln / 1) Tuppen / 2) Svanen / 3) Lejonet
+mytf-0057 [Väntrummet] Vad är skärselden enligt katolsk uppfattning? | 0) Ett evigt straff för mördare / 1) En prövning före dopet / 2) En plats där själar renas / 3) Den eld som driver solen
+mytf-0058 [Himmelska väsen] Vad betyder det grekiska ordet bakom vårt ord ängel? | 0) Ljusvarelse / 1) Bevingad / 2) Budbärare / 3) Väktare
+mytf-0059 [Himmelska väsen] Hur många vingar har en seraf? | 0) Två / 1) Fyra / 2) Åtta / 3) Sex
+mytf-0060 [Himmelska väsen] Vad bär ärkeängeln Gabriel ofta i handen i konstens bebådelsescener? | 0) En palmkvist / 1) En vit lilja / 2) Ett flammande svärd / 3) En våg
+mytf-0061 [Väktare] Vad vaktar keruber i Gamla testamentet? | 0) Röda havet / 1) Goljats grav / 2) Paradisets portar / 3) Babels torn
+mytf-0062 [Bärare av profeten] Vad kallas det bevingade riddjur som bar Muhammed på hans nattliga resa? | 0) Buraq / 1) Simurgh / 2) Garuda / 3) Bahamut
+mytf-0063 [Andeväsen] Av vad skapades djinnerna enligt Koranen? | 0) Vatten / 1) Lera / 2) Månljus / 3) Eld
+mytf-0064 [Vallfärden] Hur många varv går pilgrimerna runt Kaba under vallfärden? | 0) Sju / 1) Fem / 2) Tolv / 3) Tre
+mytf-0065 [Helig byggnad] Vad betyder namnet Kaba, helgedomen i Mecka? | 0) Stjärnan / 1) Kuben / 2) Källan / 3) Hemmet
+mytf-0066 [Paradiset] Vad gjorde Adam och Eva höftskynken av när de upptäckte att de var nakna? | 0) Palmblad / 1) Fikonlöv / 2) Vinrankor / 3) Fårskinn
+mytf-0067 [Paradiset] Av vad skapade Gud Eva enligt Bibelns andra skapelseberättelse? | 0) En klump lera / 1) En gren från livets träd / 2) Ett revben från Adam / 3) Havets skum
+mytf-0068 [Efter regnet] Vilket tecken satte Gud på att syndafloden aldrig skulle upprepas? | 0) Regnbågen / 1) Polstjärnan / 2) Fullmånen / 3) Olivträdet
+mytf-0069 [Ökensyn] Vad var märkligt med busken där Gud talade till Mose? | 0) Den växte mitt i en flod / 1) Den brann utan att brinna upp / 2) Den hade löv av guld / 3) Den gav aldrig någon skugga
+mytf-0070 [Så nära] Vad hände med Mose innan israeliterna nådde det utlovade landet? | 0) Han dog strax innan / 1) Han drunknade i Jordan / 2) Han förvisades till Egypten / 3) Han blev kung i Moab
+mytf-0071 [Faraos mardröm] Vad gjorde de sju magra korna i faraos dröm, som Josef tydde? | 0) Åt upp sju feta kor / 1) Förvandlades till lejon / 2) Drack Nilen torr / 3) Dansade på pyramiderna
+mytf-0072 [Grottan] Var fick Muhammed enligt traditionen sina första uppenbarelser? | 0) På ett tak i Medina / 1) I en grotta utanför Mecka / 2) Vid ett vattenfall i Jemen / 3) I en båt på Röda havet
+mytf-0073 [Helig sten] Varför är den svarta stenen i Kaba svart, enligt sägnen? | 0) Den doppades i olja / 1) Den brändes av solen / 2) Den har sugit åt sig synder / 3) Den kom från en vulkan
+mytf-0074 [Källsprång] Vem letade förtvivlat efter vatten när källan Zamzam i Mecka sprang fram? | 0) Fatima / 1) Sara / 2) Hagar / 3) Rebecka
+mytf-0075 [Halvbröder] Vem var Abrahams son med tjänstekvinnan Hagar? | 0) Isak / 1) Ismael / 2) Esau / 3) Levi
+mytf-0076 [Utanför palatset] Vilka mötte den unge Siddhartha när han först lämnade palatset? | 0) En tiger, en apa och en elefant / 1) Tre av hans tidigare liv / 2) En gammal, en sjuk och en död man / 3) En kung, en krigare och en tiggare
+mytf-0077 [Under trädet] Vem försökte hindra Buddha från att nå upplysning under trädet? | 0) Yama / 1) Mara / 2) Ravana / 3) Indra
+mytf-0078 [Framtidens buddha] Vad heter den som enligt buddhismen ska komma som nästa buddha? | 0) Nagarjuna / 1) Bodhidharma / 2) Avalokiteshvara / 3) Maitreya
+mytf-0079 [Tibetansk ledare] Vilken egenskap anses Dalai lama förkroppsliga inom tibetansk buddhism? | 0) Tapperhet / 1) Tystnad / 2) Rättvisa / 3) Medlidande
+mytf-0080 [Vis gammal man] Vad red Lao Zi på när han enligt legenden lämnade Kina västerut? | 0) En tiger / 1) En drake / 2) En kamel / 3) En oxe
+mytf-0081 [Försvunnen i floden] Vad hände med Guru Nanak när han badade i en flod, enligt sikhernas berättelse? | 0) Han försvann i tre dagar / 1) Han hittade en gyllene bok / 2) Han räddade en drunknande kung / 3) Han förvandlades till en fisk
+mytf-0082 [Fem K] Vilket av dessa hör till sikhernas fem K? | 0) Oklippt hår / 1) En trumma / 2) Bara fötter / 3) En fjäder
+mytf-0083 [Icke-våld] Vilken indisk religion räknar profeten Mahavira som sin grundare? | 0) Jainismen / 1) Buddhismen / 2) Sikhismen / 3) Parsismen
+mytf-0084 [Persisk profet] Vad är heligt för zoroastrier och vaktades förr av särskilda präster? | 0) Skuggan / 1) Vinet / 2) Elden / 3) Hästen
+mytf-0085 [Sista vilan] Vilka djur tog hand om de döda i zoroastrismens tystnadens torn? | 0) Myror / 1) Hundar / 2) Fåglar / 3) Råttor
+mytf-0086 [På Jamaica] Vad kallas frisyren som rastafarier fick när de slutade klippa och kamma håret? | 0) Tuppkam / 1) Cornrows / 2) Afro / 3) Dreadlocks
+mytf-0087 [Guldplåtar] Vad sade ängeln Moroni till Joseph Smith att det fanns gömt i marken? | 0) En bok på plåtar av guld / 1) En relik från Golgata / 2) En karta över himlen / 3) Noas ark
+mytf-0088 [Andar och ritualer] Vad betyder ordet voodoo på det västafrikanska språket fon? | 0) Natt / 1) Trumma / 2) Ande / 3) Docka
+mytf-0089 [Gäst hos kungen] Vad kallades drottningen av Saba i de etiopiska berättelserna? | 0) Zenobia / 1) Makeda / 2) Bilqis / 3) Nefertiti
+mytf-0090 [Utdöd världsreligion] Vilken numera försvunnen världsreligion grundade profeten Mani på 200-talet? | 0) Mandeismen / 1) Manikeismen / 2) Monofysitismen / 3) Mithraismen
+mytf-0091 [Vampyrkunskap] Vad måste en vampyr enligt filmer och böcker få för att kunna gå in i ett hus? | 0) En inbjudan / 1) Fullmåne / 2) En nyckel / 3) En droppe blod
+mytf-0092 [Vampyrkunskap] Varför strödde man förr frön i en misstänkt vampyrs grav? | 0) Fröna växte till en grind / 1) Fröna brände som syra / 2) Vampyren måste räkna dem / 3) Vampyren blev mätt av dem
+mytf-0093 [Vampyrkunskap] Vad brukar vampyrer i filmer ha med sig i kistan när de reser? | 0) Guldmynt / 1) Is och salt / 2) Torkade rosor / 3) Jord från graven
+mytf-0094 [Vargnatt] Vad betyder troligen förledet var- i ordet varulv? | 0) Natt / 1) Månen / 2) Vild / 3) Man
+mytf-0095 [Vargnatt] Vilken son riskerade enligt tysk tradition att bli varulv? | 0) Den sjunde sonen till en sjunde son / 1) Den yngste sonen till en smed / 2) Den son som föddes utan tänder / 3) Den förstfödde i en tvillingfamilj
+mytf-0096 [Vargnatt] Vad växte enligt rysk folktro under tungan på en varulv i människogestalt? | 0) En klo / 1) Svarta fläckar / 2) Borst / 3) En extra tand
+mytf-0097 [Odöda] Vilken vanlig smaksättare kunde enligt vissa berättelser väcka en zombie ur sitt tillstånd? | 0) Socker / 1) Vinäger / 2) Peppar / 3) Salt
+mytf-0098 [På slottet] Vad sägs den Vita frun förebåda när hon visar sig på gamla slott? | 0) En rik skörd / 1) Ett krigsslut / 2) Ett dödsfall i släkten / 3) Ett bröllop
+mytf-0099 [Spökhistorier] Vad kallas ett osaligt spädbarn som går igen i svensk folktro? | 0) Draug / 1) Lyktgubbe / 2) Myling / 3) Vätte
+mytf-0100 [Nattligt besök] Var satte sig maran när hon plågade sovande enligt folktron? | 0) På fönsterbrädan / 1) På fötterna / 2) På hästen / 3) På bröstet
+mytf-0101 [Moderna myter] Vad är en klintbergare? | 0) Ett troll i en kalkgruva / 1) En klippklättrare från Gotland / 2) En vandringssägen / 3) En sorts hårdbröd
+mytf-0102 [Sinbads äventyr] Vad matade den väldiga fågel Rock sina ungar med? | 0) Elefanter / 1) Drakar / 2) Skepp / 3) Moln
+mytf-0103 [Sagofåglar] Vilken utdöd fågel kan ha inspirerat berättelserna om den jättelika fågel Rock? | 0) Dronten på Mauritius / 1) Garfågeln på Island / 2) Moan på Nya Zeeland / 3) Elefantfågeln på Madagaskar
+mytf-0104 [Farliga blandningar] Vad har monstret mantikora för ansikte? | 0) En örns / 1) En människas / 2) En getabocks / 3) En orms
+mytf-0105 [Farliga blandningar] Vad är speciellt med ormen Amphisbaena i grekisk mytologi? | 0) Den har ett huvud i varje ände / 1) Den har fjädrar i stället för fjäll / 2) Den sjunger innan den biter / 3) Den andas under vatten
+mytf-0106 [Uråldrig symbol] Vad gör ormen Ouroboros? | 0) Spyr eld mot solen / 1) Biter sig själv i svansen / 2) Ruvar på ett gyllene ägg / 3) Ringlar sig runt en stav
+mytf-0107 [Medeltida djurbok] Vad är ett bestiarium? | 0) En trollkarls arbetsrum / 1) En samling ormgifter / 2) Ett slakteri i Rom / 3) En medeltida bok om djur
+mytf-0108 [Fångstmetod] Hur kunde man enligt medeltida berättelser fånga en enhörning? | 0) Genom att spela på harpa / 1) Med ett nät av silver / 2) Med ett äpple av guld / 3) Med hjälp av en ung jungfru
+mytf-0109 [Vapendjur] Vad var fabeldjuret grip förr särskilt känt för att samla på? | 0) Guld / 1) Spegelglas / 2) Honung / 3) Benknotor
+mytf-0110 [Takdroppar] Vilken praktisk uppgift har gotikens gargouiller, stenmonstren på katedralerna? | 0) Skrämma duvor / 1) Visa vindriktningen / 2) Bära upp taket / 3) Leda bort regnvatten
+mytf-0111 [Gruvspöken] Vad hade de tyska kobolderna enligt sägnen med sig för att skrämma människor? | 0) En klocka / 1) En flöjt / 2) En piska / 3) En trumma
+mytf-0112 [I träsket] I vilket lands folktro lurar vattenmonstret bunyip i träsk och vattenhål? | 0) Brasilien / 1) Sydafrika / 2) Australien / 3) Indonesien
+mytf-0113 [I den ryska skogen] Vad kunde skogsanden lesjy göra med den som skadade skogen? | 0) Förvandla personen till ved / 1) Bränna personens hus / 2) Få personen att gå vilse / 3) Göra personen stum
+mytf-0114 [Skrik i natten] Vad betyder ordet banshee ordagrant på iriska? | 0) Dödens röst / 1) Nattens drottning / 2) Kvinnlig fe / 3) Svart häst
+mytf-0115 [Naturens väsen] Vilket element är sylfen förknippad med bland elementarandarna? | 0) Vattnet / 1) Jorden / 2) Luften / 3) Elden
+mytf-0116 [Drakar i ord] Vad betydde det grekiska ordet drakon från början? | 0) Eldslåga / 1) Hög vakt / 2) Bevingad häst / 3) Stor orm
+mytf-0117 [Moderna myter] Vad innebar bluffen om bonsaikatterna, som spreds på nätet år 2000? | 0) Att katter tränas att klippa träd / 1) Att katter kan leva på ris / 2) Att katter föds upp i glasburkar / 3) Att katter krymper av te
+mytf-0118 [Jackpot] Vilket djur med horn är varelsen jackalope till hälften, förutom hare? | 0) Noshörning / 1) Tjur / 2) Antilop / 3) Get
+mytf-0119 [Museidjuret] Vilka två djur är fantasidjuret skvader sammansatt av? | 0) Grävling och tupp / 1) Hare och tjäder / 2) Räv och uv / 3) Ekorre och gås
+mytf-0120 [Bayerskt skämt] I vilken del av Tyskland hittar man uppstoppade exemplar av fantasidjuret Wolpertinger? | 0) Sachsen / 1) Hessen / 2) Bayern / 3) Holstein
+mytf-0121 [Okända djur] Vad studerar en kryptozoolog? | 0) Djur som lever i grottor / 1) Djur som är giftiga / 2) Djur på gamla mynt / 3) Djur som inte är bevisade
+mytf-0122 [I den skotska sjön] Vad kan folk ha sett i Loch Ness på 1930-talet, enligt en teori om ett cirkusbesök? | 0) Uppblåsta sjölejon / 1) Snablar från badande elefanter / 2) En båt med drakhuvud / 3) En simmande giraff
+mytf-0123 [Fridlyst fabeldjur] Vad förbjöd länsstyrelsen i Jämtland 1986 folk att göra med Storsjöodjuret? | 0) Fotografera det / 1) Döda eller fånga det / 2) Mata det från bryggor / 3) Skriva böcker om det
+mytf-0124 [Jakten på odjuret] Vilken kung satsade pengar i bolaget som skulle fånga Storsjöodjuret 1894? | 0) Karl XV / 1) Gustav V / 2) Oscar I / 3) Oscar II
+mytf-0125 [Snömannens skalp] Av vilket djurs hud visade sig den påstådda yetiskalpen från 1960 vara gjord? | 0) Get / 1) Björn / 2) Apa / 3) Yak
+mytf-0126 [Skogens jätte] Vilken egenskap hos Bigfoot har gett den namnet skunk-ape i sydstaterna? | 0) Den har en vit rand / 1) Den sprutar gift / 2) Den går på fyra ben / 3) Den luktar illa
+mytf-0127 [Nessies kusiner] I vilket land sägs sjöodjuret Ogopogo leva? | 0) Irland / 1) Argentina / 2) Kanada / 3) Japan
+mytf-0128 [Nessies kusiner] Vad sägs Brosnodraken i Ryssland ha svalt under andra världskriget? | 0) Ett tyskt flygplan / 1) En pansarvagn / 2) Ett ammunitionståg / 3) En ubåt
+mytf-0129 [Förväxlat fossil] Vad var fossilet Hydrarchos, som visades upp 1845 som en sjöorm, egentligen? | 0) Ben från forntida valar / 1) En jättelik ål / 2) Ryggraden av en mammut / 3) Ett gipsavtryck av en krokodil
+mytf-0130 [Blodsugande best] På vilken karibisk ö började ryktena om chupacabra spridas på 1990-talet? | 0) Aruba / 1) Puerto Rico / 2) Jamaica / 3) Barbados
+mytf-0131 [Nattfjärilsmannen] Vilken amerikansk delstat förknippas med monstret Mothman, som sades ha setts 1966? | 0) Florida / 1) Alaska / 2) West Virginia / 3) Texas
+mytf-0132 [Franskt odjur] Hur stort sades monstret från Gévaudan vara av den flicka som överlevde det? | 0) Som ett hus / 1) Som en räv / 2) Som en ko / 3) Som en katt
+mytf-0133 [Tomt skepp] Vad var borta från Mary Celeste, förutom besättningen, när skeppet bordades? | 0) Livbåten / 1) Ankaret / 2) Lasten / 3) Seglen
+mytf-0134 [Tomt skepp] Var sågs det övergivna spökskeppet Baychimo driva omkring i flera decennier? | 0) I Karibien / 1) I Röda havet / 2) I Arktis / 3) I Medelhavet
+mytf-0135 [Djävulens triangel] Vad försvann den 5 december 1945 och gav fart åt myten om Bermudatriangeln? | 0) En rysk ubåt / 1) Fem amerikanska stridsplan / 2) Tre valfångstbåtar / 3) Ett lyxfartyg
+mytf-0136 [Den försvunna ön] Hur gick det enligt Platon med det mäktiga riket Atlantis? | 0) Det täcktes av is / 1) Det sjönk i havet / 2) Det begravdes i sand / 3) Det brändes av Alexander
+mytf-0137 [Svensk stormaktsdröm] Var låg Atlantis enligt den svenske 1600-talsprofessorn Olof Rudbeck? | 0) På Island / 1) I Egypten / 2) I Sverige / 3) På Kreta
+mytf-0138 [Sjunkna kontinenter] I vilket hav sägs den påhittade kontinenten Mu ha sjunkit? | 0) Medelhavet / 1) Atlanten / 2) Stilla havet / 3) Indiska oceanen
+mytf-0139 [Sjunkna kontinenter] Vilka djur fick en zoolog att gissa att det funnits en sjunken kontinent, Lemurien? | 0) Elefanter / 1) Kameler / 2) Koalor / 3) Lemurer
+mytf-0140 [Gömda riken] Var ska det mytiska riket Agartha ligga? | 0) På havets botten / 1) Uppe bland molnen / 2) På månens baksida / 3) Inne i jorden
+mytf-0141 [Gömda riken] I vilken religions tradition finns det dolda idealriket Shambhala? | 0) Islam / 1) Shintoismen / 2) Buddhismen / 3) Judendomen
+mytf-0142 [Lyckligt folk] Var trodde grekerna att det mytiska folket hyperboréerna bodde? | 0) Bortom nordanvinden / 1) På solens baksida / 2) Vid Nilens källor / 3) Under jorden
+mytf-0143 [Öknens hemlighet] I vilket ökenområde sägs den försvunna staden Ubar ha legat? | 0) Gobiöknen / 1) Arabiska öknen / 2) Atacamaöknen / 3) Kalahari
+mytf-0144 [Guldfeber] Hur många städer av guld letade spanjorerna efter i norra Mexiko på 1500-talet? | 0) Tolv / 1) Tre / 2) Sju / 3) Fyrtio
+mytf-0145 [Evig ungdom] Vad sägs Ponce de León ha letat efter när han kom till Florida 1513? | 0) Ungdomens källa / 1) Den heliga graal / 2) Paradisets portar / 3) Salomos gruvor
+mytf-0146 [Skattjakt] Vilken blivande amerikansk president letade skatter på Oak Island 1909? | 0) Woodrow Wilson / 1) Franklin D. Roosevelt / 2) Harry S. Truman / 3) Herbert Hoover
+mytf-0147 [Skattjakt] Vad skulle kapten Kidd göra när han sändes till Indiska oceanen, innan han själv blev pirat? | 0) Köpa kryddor / 1) Jaga pirater / 2) Rita sjökort / 3) Transportera slavar
+mytf-0148 [Faraos hämnd] Vad i gamla gravar kan på riktigt göra besökare sjuka, helt utan förbannelser? | 0) Mögel och sporer / 1) Kvarlämnade ormägg / 2) Radioaktiv sand / 3) Guldförgiftning
+mytf-0149 [Avslöjad karta] Vad i Vinlandskartan väckte misstanken om att den var en förfalskning? | 0) Spår av modernt pigment i bläcket / 1) Vattenstämpel från 1950-talet / 2) Amerikas västkust var inritad / 3) Ett stavfel i ordet Vinland
+mytf-0150 [Mystisk relik] I vilken italiensk stad förvaras duken som sägs vara Jesu liksvepning? | 0) Turin / 1) Siena / 2) Venedig / 3) Milano
+mytf-0151 [Mystiska skallar] Vad visade undersökningar om de påstått uråldriga kristalldödskallarna från Mexiko? | 0) De är äldre än pyramiderna / 1) De har fallit från rymden / 2) De gjordes på 1800-talet eller senare / 3) De är av vanligt fönsterglas
+mytf-0152 [Mystisk riddarorden] Vad låg på den plats i Jerusalem som gav tempelherreorden dess namn? | 0) Jesu födelsekyrka / 1) Venustemplet / 2) Kung Davids grav / 3) Kung Salomos tempel
+mytf-0153 [Den odödlige] Hur gammal lät äventyraren greven av Saint-Germain folk tro att han var? | 0) Exakt hundra år / 1) Äldre än pyramiderna / 2) Jämnårig med Jesus / 3) Yngre än tjugo
+mytf-0154 [Dränkt stad] Vad förstörde den frisiska staden Rungholt år 1362, så att den länge ansågs vara en legend? | 0) En jordbävning / 1) En vulkan / 2) En stormflod / 3) En stadsbrand
+mytf-0155 [Blind dejt] Vad fick jättinnan Skade se av gudarna när hon skulle välja make? | 0) Bara fötterna / 1) Bara skuggan / 2) Bara händerna / 3) Bara ryggen
+mytf-0156 [Olyckligt äktenskap] Varför trivdes inte gudaparet Njord och Skade ihop? | 0) Han sov på dagen, hon på natten / 1) Han ville ha barn, inte hon / 2) Han ville bo vid havet, hon i fjällen / 3) Han åt fisk, hon bara kött
+mytf-0157 [Smaklig dryck] Av vad skapades den vise Kvaser när asar och vaner slöt fred? | 0) Gudarnas saliv / 1) Smält guld / 2) Aska från ett bål / 3) Morgondagg
+mytf-0158 [Smaklig dryck] Vilken gåva får den som dricker av skaldemjödet i nordisk mytologi? | 0) Styrka som tio män / 1) Diktarkonst och visdom / 2) Osynlighet / 3) Evigt liv
+mytf-0159 [Dyr förälskelse] Vad fick guden Frej avstå från för att vinna jättekvinnan Gerd? | 0) Sin galt / 1) Sitt skepp / 2) Sin syn / 3) Sitt svärd
+mytf-0160 [Bygglov] Vad krävde jätten i lön för att bygga muren runt Asgård? | 0) Freja, solen och månen / 1) En fjärdedel av Midgård / 2) Tors hammare och Odens spjut / 3) Iduns äpplen och ett skepp
+mytf-0161 [Fiskelycka] Vad använde Tor som bete när han försökte fiska upp Midgårdsormen? | 0) Ett oxhuvud / 1) En hel val / 2) Sin egen handske / 3) Ett fårlår
+mytf-0162 [Omöjlig tävling] Vad fanns egentligen i hornet som Tor inte lyckades tömma hos Utgårdaloke? | 0) Tjära / 1) Tidens gång / 2) Havet / 3) Regnmolnen
+mytf-0163 [Omöjlig tävling] Vem var Lokes motståndare egentligen i ättävlingen hos Utgårdaloke? | 0) Elden / 1) Vinden / 2) Havet / 3) Hungern
+mytf-0164 [Håll tyst] Hur straffade dvärgen Brokk Loke när denne förlorat vadet om sitt huvud? | 0) Klippte av hans hår / 1) Högg av hans tumme / 2) Stal hans skor / 3) Sydde ihop hans läppar
+mytf-0165 [Naturen förklaras] Vad orsakar Loke när han vrider sig av smärta i sin fångenskap? | 0) Åska / 1) Jordbävningar / 2) Tidvatten / 3) Norrsken
+mytf-0166 [Tandhandel] Vad bad svenska barn förr ”Locke” om när de kastade en mjölktand i elden? | 0) En ny tand / 1) En silverslant / 2) Vackert väder / 3) En önskedröm
+mytf-0167 [Fångad fisk] I vilken skepnad levde dvärgen Andvare när Loke fångade honom? | 0) En groda / 1) En utter / 2) En ål / 3) En gädda
+mytf-0168 [Drakdödaren] Vad kunde Sigurd plötsligt förstå när han smakat drakblod? | 0) Stjärnornas gång / 1) Runornas innebörd / 2) Hästarnas drömmar / 3) Fåglarnas tal
+mytf-0169 [Drakdödaren] Vad heter det förnämliga svärdet som smeden Regin ger åt Sigurd? | 0) Durendal / 1) Gungner / 2) Gram / 3) Tirfing
+mytf-0170 [Brinnande rum] Vad gjorde Oden med sköldmön Brynhild när hon trotsat honom? | 0) Stängde in henne bakom eld / 1) Förvandlade henne till en svan / 2) Skickade henne till Hel / 3) Gjorde henne stum
+mytf-0171 [Första paret] Av vad skapade gudarna de första människorna, Ask och Embla? | 0) Två trädstammar / 1) Två fiskar / 2) Lera och is / 3) Två stenar
+mytf-0172 [Samhällsbygge] Vad gav guden Rig, som egentligen var Heimdall, upphov till? | 0) De fyra årstiderna / 1) De nio världarna / 2) De olika samhällsklasserna / 3) De tolv månaderna
+mytf-0173 [Gudaleende] Vad var guden Heimdalls tänder gjorda av? | 0) Silver / 1) Guld / 2) Elfenben / 3) Is
+mytf-0174 [Stor familj] Hur många mödrar sägs guden Heimdall ha haft? | 0) Tolv / 1) Nio / 2) Fem / 3) Två
+mytf-0175 [Larmet går] Vad gör Heimdall med Gjallarhornet när Ragnarök närmar sig? | 0) Kastar det i havet / 1) Fyller det med mjöd / 2) Blåser i det som varning / 3) Krossar det mot en sten
+mytf-0176 [Flygande spejare] Vad gör Odens korpar åt honom varje dag? | 0) Bär hans vapen / 1) Drar hans vagn / 2) Hämtar nyheter från världen / 3) Vaktar hans skatt
+mytf-0177 [På havets botten] Med vilket redskap fångar havsgudinnan Ran dem som drunknar? | 0) En krok / 1) En tina / 2) En harpun / 3) Ett nät
+mytf-0178 [Havets döttrar] Vad är havsjätten Ägirs nio döttrar uppkallade efter? | 0) Olika fiskar / 1) Olika vindar / 2) Olika vågor / 3) Olika stjärnor
+mytf-0179 [Efter slaget] Vem delar de stupade krigarna lika med Oden? | 0) Balder / 1) Freja / 2) Frigg / 3) Tor
+mytf-0180 [Ordets rötter] Vad betyder ordet valkyria ungefär? | 0) Hon som rider på vinden / 1) Hon som vaktar porten / 2) Hon som utser de stupade / 3) Hon som bär vingar
+mytf-0181 [Moderns kamp] Varför hade Frigg inte bett misteln att lova att inte skada Balder? | 0) Den växte i en annan värld / 1) Den kunde inte tala / 2) Den verkade för ung / 3) Den var redan giftig
+mytf-0182 [Moderns hemlighet] Vad vet gudinnan Frigg men berättar inte gärna? | 0) Vägen till Jotunheim / 1) Alla människors öden / 2) Hur gudarna kan dö / 3) Var Odens öga ligger
+mytf-0183 [Tungt skepp] Vad red jättinnan Hyrrokkin på när hon kom för att skjuta ut Balders skepp? | 0) En galt / 1) En varg / 2) En val / 3) En björn
+mytf-0184 [Ny början] Vilken av gudarna kommer tillbaka från dödsriket efter Ragnarök? | 0) Frej / 1) Balder / 2) Tor / 3) Oden
+mytf-0185 [Trädvård] Hur hindrar nornorna att världsträdet Yggdrasil vissnar? | 0) De binder guldband om grenarna / 1) De gräver om jorden runt det / 2) De sjunger för det varje natt / 3) De öser vatten och sand över det
+mytf-0186 [Självpåfyllande mat] Vad händer med Tors bockar på morgonen efter att gudarna ätit upp dem? | 0) De blir levande igen / 1) De blir till guld / 2) De ersätts av killingar / 3) De blir till moln
+mytf-0187 [Åskgudens stil] Vilken färg har Tors skägg i de isländska sagorna? | 0) Vitt / 1) Gyllenblont / 2) Rött / 3) Svart
+mytf-0188 [Hela varvet runt] Vad gör Midgårdsormen med sin svans, där den ligger runt världen? | 0) Knyter en knut på den / 1) Gräver ner den i sanden / 2) Piskar upp vågor med den / 3) Biter i den
+mytf-0189 [Glad get] Vad rinner ur geten Heidruns juver i Valhall? | 0) Blod / 1) Honung / 2) Mjöd / 3) Mjölk
+mytf-0190 [Praktfullt tak] Vad är taket på Valhall gjort av? | 0) Sköldar / 1) Fjädrar / 2) Skeppssegel / 3) Ben
+mytf-0191 [Snillrik räddning] Vad förvandlade Loke gudinnan Idun till när han räddade henne från jätten Tjatse? | 0) En svala / 1) Ett äpple / 2) En sten / 3) En nöt
+mytf-0192 [Urkons läte] Hur kom gudarnas stamfar Bure till i nordisk mytologi? | 0) En örn kläckte honom / 1) En ko slickade fram honom / 2) Han steg upp ur havet / 3) Han växte på ett träd
+mytf-0193 [Vindens väg] Hur uppstår vinden enligt nordisk mytologi? | 0) En häst fnyser / 1) En orm väser / 2) En örn slår med vingarna / 3) En jätte snarkar
+mytf-0194 [Bröllopssvindel] Vad var Loke förklädd till när Tor klädde ut sig till Freja? | 0) Brudtärna / 1) Brudgum / 2) Spelman / 3) Präst
+mytf-0195 [Ledtråd i ordet] Vad har spåkvinnan völvan fått sitt namn efter? | 0) Sin mantel / 1) Sin brunn / 2) Sin stav / 3) Sin sång
+mytf-0196 [Vikingasmycke] Vad jämförs torshammaren med som hängsmycke under vikingatiden? | 0) Davidsstjärnan / 1) Den romerska lagerkransen / 2) Det kristna korset / 3) Romarnas örn
+mytf-0197 [Uppspärrat gap] Vad satte gudarna i Fenrisulvens gap så att den inte kunde bita? | 0) Ett svärd / 1) En ekstam / 2) En sten / 3) En kedja
+mytf-0198 [Dygnets jakt] Vilka förföljer Natt och Dag över himlen i nordisk mytologi? | 0) En jätte / 1) Två korpar / 2) Två vargar / 3) En drake
+mytf-0199 [Stormig natt] Vad trodde lärjungarna först att Jesus var när han kom gående på vattnet? | 0) En fiskare / 1) En ängel / 2) Ett sjöodjur / 3) Ett spöke
+mytf-0200 [Läses på julafton] Vad handlar julevangeliet om? | 0) Moses uppväxt / 1) Jesu dop / 2) Jesu födelse / 3) Noas ark
+mytf-0201 [Gåta i öknen] Hur gjordes de jättelika Nascalinjerna i Perus öken? | 0) Mörka stenar plockades bort från ljus sand / 1) Spår brändes med eld och olja / 2) Djupa diken fylldes med snäckskal / 3) Sanden målades med växtfärg
+mytf-0202 [Vägvisaren] Vad ledde de vise männen till Jesusbarnet? | 0) En duva / 1) En stjärna / 2) En karta / 3) En herdehund
+mytf-0203 [På flykt] Till vilket land flydde Josef och Maria med Jesusbarnet? | 0) Egypten / 1) Persien / 2) Grekland / 3) Etiopien
+mytf-0204 [Rädd om tronen] Varför kände sig kung Herodes hotad av ett nyfött barn i Betlehem? | 0) Barnet sades ska bli kung / 1) Barnet kunde redan tala / 2) Barnet bar på en sjukdom / 3) Barnet var hans egen son
+mytf-0205 [Glatt besked] Vem berättade för Maria att hon skulle föda Jesus? | 0) Ängeln Gabriel / 1) Johannes Döparen / 2) En av herdarna / 3) Profeten Elia
+mytf-0206 [Hantverkaren] Vilket yrke hade Josef, Jungfru Marias make, enligt traditionen? | 0) Snickare / 1) Fiskare / 2) Skräddare / 3) Bagare
+mytf-0207 [Kända ord] Vem lärde enligt Bibeln ut bönen Fader vår? | 0) Jesus / 1) Petrus / 2) Kung David / 3) Mose
+mytf-0208 [Hungrig i öknen] Vad försökte djävulen få Jesus att förvandla stenar till i öknen? | 0) Vatten / 1) Bröd / 2) Soldater / 3) Guld
+mytf-0209 [Tomma graven] På vilken dag efter begravningen sägs Jesus ha uppstått? | 0) Den tredje / 1) Den sjunde / 2) Den första / 3) Den fyrtionde
+mytf-0210 [Lång vandring] Hur länge vandrade israeliterna i öknen efter uttåget ur Egypten? | 0) 40 år / 1) 100 år / 2) 12 år / 3) 4 år
+mytf-0211 [Kunglig diktare] Vilken bok i Bibeln sägs kung David ha skrivit stora delar av? | 0) Uppenbarelseboken / 1) Romarbrevet / 2) Psaltaren / 3) Jobs bok
+mytf-0212 [Första i raden] Vem blev enligt Bibeln Israels förste kung? | 0) David / 1) Mose / 2) Salomo / 3) Saul
+mytf-0213 [Sent föräldraskap] Vad hette Abrahams hustru, som fick sonen Isak på sin ålderdom? | 0) Sara / 1) Rakel / 2) Mirjam / 3) Rebecka
+mytf-0214 [Två träd] Vad gav frukten från livets träd i Edens trädgård? | 0) Oändlig rikedom / 1) Förmågan att flyga / 2) All världens kunskap / 3) Evigt liv
+mytf-0215 [Vad heter staden] Vad betyder stadsnamnet Betlehem på hebreiska? | 0) Herdarnas kulle / 1) Stjärnporten / 2) Fredens stad / 3) Brödhuset
+mytf-0216 [Dubbelnamn] Vad kallades aposteln Paulus på hebreiska? | 0) Samuel / 1) Josef / 2) Saul / 3) Simon
+mytf-0217 [Grundpelare] Vilken av dessa är en av islams fem pelare? | 0) Tystnad på fredagar / 1) Dop i rinnande vatten / 2) Allmosor till de fattiga / 3) Vegetarisk kost
+mytf-0218 [Nytt liv] Vad kallas tron att själen efter döden föds på nytt i en annan kropp? | 0) Uppståndelse / 1) Reinkarnation / 2) Transformation / 3) Inkarnation
+mytf-0219 [Under trädet] Hur födde drottning Maya sin son Buddha enligt legenden? | 0) Sittande, på en tron av guld / 1) Stående, med handen om en trädgren / 2) Sovande, i en flytande lotus / 3) Ridande, på en vit elefant
+mytf-0220 [Drakar i öst] Vad brukar en kinesisk drake inte kunna, till skillnad från en europeisk? | 0) Spruta eld / 1) Simma / 2) Flyga / 3) Trolla
+mytf-0221 [Den onde i bild] Vilket djurs vingar brukar djävlar ha i västerländska bilder? | 0) Korpens / 1) Fladdermusens / 2) Örnens / 3) Fjärilens
+mytf-0222 [Den onde i ord] Vad betyder det grekiska ordet bakom vårt ord djävul? | 0) Förtalare / 1) Bockfot / 2) Eldmakare / 3) Natthärskare
+mytf-0223 [Häxjaktens tid] Vem hade häxorna gett sig i lag med, enligt teologer i det gamla Europa? | 0) Djävulen / 1) Vättarna / 2) Månguden / 3) Kungen
+mytf-0224 [Buller i huset] Hur märks det enligt spöktroende att man har en poltergeist hemma? | 0) Klockor går baklänges / 1) Speglar blir svarta / 2) Föremål kastas och dörrar slår / 3) Husdjur börjar tala
+mytf-0225 [Skräckfilmskväll] Vad är zombier i skräckfilmer kända för att vilja äta? | 0) Fladdermöss / 1) Människor / 2) Jord / 3) Guld
+mytf-0226 [Hornets form] Hur ser enhörningens horn vanligen ut? | 0) Krökt bakåt / 1) Spiralvridet / 2) Förgrenat / 3) Platt och brett
+mytf-0227 [Sjömanstro] Vad varslade en sjöjungfru om i brittisk folktro? | 0) Land i sikte / 1) God fiskelycka / 2) Vindstilla / 3) Oväder
+mytf-0228 [Djupets skräck] Vad kunde dra ner fiskebåtar när havsmonstret Kraken dök igen? | 0) En isvind / 1) En giftig dimma / 2) En vattenvirvel / 3) En elektrisk stöt
+mytf-0229 [Spår i snön] Vad är det bergsbestigare oftast sagt sig ha hittat av yetin? | 0) Tänder / 1) Fotspår / 2) Bon / 3) Pälstussar
+mytf-0230 [Vardag i Valhall] Vad gör krigarna i Valhall om dagarna i väntan på Ragnarök? | 0) Sover / 1) Skriver runor / 2) Övar strid / 3) Bygger skepp
+mytf-0231 [Hästens hemlighet] Var på hästen Sleipner har Oden ristat runor? | 0) På öronen / 1) På hovarna / 2) På tänderna / 3) På sadeln
+mytf-0232 [Storväxta] Vad tros ordet jätte från början ha betytt? | 0) Träklubba / 1) Långben / 2) Storätare / 3) Bergsbo
+mytf-0233 [Spökslott] Vilken gammal svensk borg sägs hemsökas av den gråa frun, den inmurade flickan och vita hästar? | 0) Gripsholms slott / 1) Kalmar slott / 2) Läckö slott / 3) Torpa stenhus
+mytf-0234 [Osynlig krock] Vad sades den ha blivit som insjuknade efter att ha gått rakt på ett osynligt spöke? | 0) Gastkramad / 1) Älvablåst / 2) Trollskjuten / 3) Bergtagen
+mytf-0235 [Jul i Tyskland] Vad har Tomtens skrämmande medhjälpare Rupert knekt med sig till barnen i Tyskland? | 0) En klocka / 1) En spegel / 2) En yxa / 3) Ett ris
+mytf-0236 [Skattsökare] Vad hände enligt berättelsen när skattletarna på Oak Island tog bort en inristad sten? | 0) En klocka ringde på land / 1) Hålet fylldes med vatten / 2) Marken började brinna / 3) En skelettarm föll fram
+mytf-0237 [Trollens hem] Vad är trollen ofta rika på enligt nordisk folktro? | 0) Guld / 1) Barn / 2) Fisk / 3) Böcker
+mytf-0238 [Farliga farvatten] I vilket världshav ligger Bermudatriangeln? | 0) Stilla havet / 1) Indiska oceanen / 2) Atlanten / 3) Norra ishavet
+mytf-0239 [Ryttare i Bibeln] Hur många är ryttarna i Uppenbarelsebokens vision om världens undergång? | 0) Tolv / 1) Tre / 2) Sju / 3) Fyra
+mytf-0240 [Arken inifrån] Hur många våningar hade Noas ark enligt Bibeln? | 0) Sju / 1) Tre / 2) Tolv / 3) En
+mytf-0241 [Bergspredikan] Vad ska man göra enligt Jesus om någon slår en på kinden? | 0) Räkna till tio / 1) Gå till domaren / 2) Vända andra kinden till / 3) Slå tillbaka hårdare
+mytf-0242 [Goda andar] Vad är en skyddsängels uppgift? | 0) Sjunga inför Gud / 1) Straffa syndare / 2) Beskydda en viss människa / 3) Vakta himlens portar
+mytf-0243 [Ärkeänglar] Vilken av dessa brukar räknas som en ärkeängel? | 0) Samuel / 1) Daniel / 2) Joel / 3) Rafael
+mytf-0244 [Sju synder till] Vilken av dödssynderna handlar om att äta och dricka för mycket? | 0) Vrede / 1) Frosseri / 2) Högmod / 3) Lättja
+mytf-0245 [Ute till havs] Vad saknas ombord på ett så kallat spökskepp som hittas till sjöss? | 0) Besättning / 1) Namnskylt / 2) Segel / 3) Botten
+mytf-0246 [Man överbord] Varför kastade sjömännen Jona i havet? | 0) För att han stulit lasten / 1) För att han var sjuk / 2) För att stormen skulle lägga sig / 3) För att locka till sig fisk
+mytf-0247 [Utkastade] Hur straffades Adam och Eva för att de ätit av den förbjudna frukten? | 0) De drevs ut ur Eden / 1) De förlorade synen / 2) De blev till djur / 3) De skildes åt
+mytf-0248 [Förrädaren] Hur visade Judas vakterna vem som var Jesus? | 0) Med en fackla / 1) Med en kyss / 2) Med en pekpinne / 3) Med ett rop
+mytf-0249 [Goda och onda] Vad är motsatsen till en ängel i kristen tradition? | 0) En demon / 1) En gnom / 2) Ett helgon / 3) En nymf
+mytf-0250 [Magiska ord] Vilket trolleriord är känt ända sedan senantiken? | 0) Filiokus / 1) Simsalabim / 2) Abrakadabra / 3) Hokuspokus

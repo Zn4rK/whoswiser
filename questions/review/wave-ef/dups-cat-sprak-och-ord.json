@@ -1,0 +1,36 @@
+{
+ "duplicates": [
+  {
+   "keep": "spre-0060",
+   "drop": "sprf-0141",
+   "note": "Amiral av arabiska: havets herre"
+  },
+  {
+   "keep": "spre-0113",
+   "drop": "spre-0096",
+   "note": "Latinets terra betyder jord"
+  },
+  {
+   "keep": "sprd-0037",
+   "drop": "sprf-0075",
+   "note": "Magyar = ungersk/Ungern"
+  },
+  {
+   "keep": "spra-0179",
+   "drop": "spre-0199",
+   "note": "Backstugan/backstugusittaren saknade egen jord"
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "sprf-0002",
+   "because_of": "sprb-0091",
+   "note": "Översätter 'ad astra' till 'mot stjärnorna'"
+  },
+  {
+   "reword": "sprf-0170",
+   "because_of": "sprf-0169",
+   "note": "Säger att byn med det långa namnet är walesisk"
+  }
+ ]
+}

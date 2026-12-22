@@ -1,0 +1,250 @@
+spee-0001 [Gatan är din] Vilka två verk kan man köpa i Monopol? | 0) Stålverket och tegelverket / 1) Gasverket och sågverket / 2) Kraftverket och reningsverket / 3) Elverket och vattenverket
+spee-0002 [Gatan är din] Vad ville Elizabeth Magie visa med The Landlord's Game, spelet som låg till grund för Monopol? | 0) Baksidan av privat markägande / 1) Hur en stad planeras / 2) Hur man blir miljonär / 3) Nyttan med banklån
+spee-0003 [Mord på herrgården] Vilket av de här föremålen är ett av mordvapnen i Cluedo? | 0) Stekpannan / 1) Yxan / 2) Hammaren / 3) Ljusstaken
+spee-0004 [Mord på herrgården] Vad betyder det latinska ordet ludo, som utgör andra halvan av spelnamnet Cluedo? | 0) Jag dödar / 1) Jag spelar / 2) Jag anklagar / 3) Jag letar
+spee-0005 [Mord på herrgården] Vilken titel har Plommon i sällskapsspelet Cluedo? | 0) Professor / 1) Överste / 2) Pastor / 3) Kapten
+spee-0006 [Mord på herrgården] Vilken titel har den misstänkte som heter Grön i den svenska versionen av Cluedo? | 0) Direktör / 1) Kapten / 2) Professor / 3) Pastor
+spee-0007 [Mord på herrgården] Var utspelar sig handlingen i det klassiska sällskapsspelet Cluedo? | 0) På ett engelskt gods / 1) På ett tåg genom Europa / 2) På ett skotskt slott / 3) På en ångbåt på Nilen
+spee-0008 [Världsherravälde] Vilket brädspel fick först det franska namnet La Conquête du Monde? | 0) Stratego / 1) Risk / 2) Diplomacy / 3) Axis & Allies
+spee-0009 [Världsherravälde] Hur många tärningar får anfallaren högst slå med i Risk? | 0) Två / 1) Tre / 2) Fyra / 3) Fem
+spee-0010 [Världsherravälde] "Den som kontrollerar … kontrollerar spelet." Vilken världsdel åsyftas i det kända Risk-tipset? | 0) Sydamerika / 1) Europa / 2) Afrika / 3) Asien
+spee-0011 [Två yrken] Vad var Albert Lamorisse, som uppfann brädspelet Risk, mest känd som? | 0) General / 1) Filmregissör / 2) Romanförfattare / 3) Kartritare
+spee-0012 [Vet du svaret?] Vad betyder namnet Trivial Pursuit ungefär? | 0) Lättsamt tidsfördriv / 1) Allmän bildning / 2) Vardagens gåtor / 3) Jakten på sanningen
+spee-0013 [Vet du svaret?] Vilket svenskt leksaksföretag sålde Trivial Pursuit i Norden fram till 1993? | 0) Alga / 1) Stiga / 2) Brio / 3) Micki
+spee-0014 [Lägg ett ord] Vilken typ av spel är Scrabble? | 0) Korsordsspel / 1) Kortspel / 2) Frågespel / 3) Tärningsspel
+spee-0015 [Lägg ett ord] Vilken bokstav har en egen bricka i nya Alfapet men saknas i den svenska Scrabble-uppsättningen? | 0) X / 1) Q / 2) Z / 3) Å
+spee-0016 [Blottor och bon] Vad kallas en ensam bricka som riskerar att slås ut i backgammon? | 0) Offer / 1) Spion / 2) Bonde / 3) Blotta
+spee-0017 [Blottor och bon] Vilket är det högsta talet på dubbleringstärningen i backgammon? | 0) 64 / 1) 100 / 2) 128 / 3) 32
+spee-0018 [Blottor och bon] Vad händer när man slår två lika i backgammon? | 0) Man får slå en gång till / 1) Man står över ett kast / 2) Motståndaren väljer drag / 3) Slaget räknas dubbelt
+spee-0019 [Spader kung] Vad står bokstaven J för på en engelsk kortlek? | 0) Judge / 1) Junior / 2) Jack / 3) Joker
+spee-0020 [Spader kung] Vilket kort betecknas med bokstaven B i en tysk kortlek? | 0) Esset / 1) Knekten / 2) Damen / 3) Kungen
+spee-0021 [Spader kung] Vad började man trycka i hörnen på spelkorten på 1860-talet? | 0) Tryckeriets namn / 1) Siffra och svitmärke / 2) Kungens ansikte / 3) Skatteverkets stämpel
+spee-0022 [Spader kung] Vilka två färger i kortleken är röda? | 0) Hjärter och klöver / 1) Ruter och spader / 2) Hjärter och ruter / 3) Klöver och ruter
+spee-0023 [Spader kung] Vilken färg brukar klöver ha i en kortlek där alla fyra sviterna har egna kulörer? | 0) Lila / 1) Gul / 2) Blå / 3) Grön
+spee-0024 [Kortlekens ABC] Vad heter kortfärgen som på franska kallas cœur? | 0) Spader / 1) Hjärter / 2) Ruter / 3) Klöver
+spee-0025 [Kortlekens ABC] Vilket extrakort tillkom i kortleken 1857? | 0) Esset / 1) Jokern / 2) Damen / 3) Knekten
+spee-0026 [Öga mot öga] Hur många prickar finns det sammanlagt på den högsta brickan i en vanlig dominouppsättning? | 0) 18 / 1) 6 / 2) 10 / 3) 12
+spee-0027 [Öga mot öga] Vad saknar en kinesisk dominouppsättning som en västerländsk har? | 0) Brickor med sex ögon / 1) Prickar på brickorna / 2) Dubbelbrickor / 3) Brickor med blanka fält
+spee-0028 [Öga mot öga] Hur brukar man lägga dubbelbrickorna i domino? | 0) I en egen hög / 1) På tvären / 2) På högkant / 3) Upp och ner
+spee-0029 [Fem lika] Hur många poäng ger yatzy, alltså fem lika? | 0) 100 / 1) 30 / 2) 50 / 3) 40
+spee-0030 [Fem lika] Var brukade paret spela tärningsspelet som blev Yatzy, innan de sålde rättigheterna 1956? | 0) På sin yacht / 1) På ett kasino / 2) På en tågresa / 3) På ett sjukhus
+spee-0031 [Fem lika] Vad heter den amerikanska varianten av Yatzy? | 0) Yahtzee / 1) Yacht Club / 2) Crag / 3) Farkle
+spee-0032 [Fem lika] Vilken är den lägsta poängsumma man kan få i ett helt parti vanligt Yatzy? | 0) 15 / 1) 30 / 2) 5 / 3) 0
+spee-0033 [Fem lika] Hur många poäng ger den lilla stegen i skandinaviskt Yatzy? | 0) 20 / 1) 30 / 2) 25 / 3) 15
+spee-0034 [Hokus pokus] Vilka behållare står på bordet i det klassiska trolleritricket bägarspelet, förutom själva bollarna? | 0) Askar / 1) Korgar / 2) Hattar / 3) Bägare
+spee-0035 [Hokus pokus] Från vilket forntida land kommer de äldsta nedtecknade beskrivningarna av trolleritricks? | 0) Grekland / 1) Indien / 2) Egypten / 3) Kina
+spee-0036 [Hokus pokus] Vad syftade namnet taskspelare på från början? | 0) Bältet runt magen / 1) Fickan med rekvisitan / 2) Lyckotassen i handen / 3) Tasken mot publiken
+spee-0037 [Hokus pokus] Vilket yrke var den franske trollkarlen Robert-Houdin utbildad till? | 0) Snickare / 1) Urmakare / 2) Läkare / 3) Apotekare
+spee-0038 [Hokus pokus] Vad gör en trollkarl som utför en levitation? | 0) Delar något på mitten / 1) Får något att försvinna / 2) Läser någons tankar / 3) Får något att sväva
+spee-0039 [Magiska konster] Vilken trollkarl tog sitt artistnamn från fransmannen Robert-Houdin? | 0) Harry Houdini / 1) Dai Vernon / 2) James Randi / 3) David Copperfield
+spee-0040 [Magiska konster] Vad kallas trolleri som utförs med publiken alldeles intill trollkarlen? | 0) Open mic / 1) Backstage / 2) Close-up / 3) Freestyle
+spee-0041 [Magiska konster] I vilket sammanhang är nekromantiker ett slags trollkarl som väcker upp döda? | 0) Gatumagi / 1) Cirkus / 2) Fantasy / 3) Bordstrolleri
+spee-0042 [Utbrytarkungen] Vilket stort djur trollade Houdini bort på scenen i New York 1918? | 0) En elefant / 1) En tiger / 2) En giraff / 3) En flodhäst
+spee-0043 [Utbrytarkungen] Vilka avslöjade Harry Houdini gärna som bluffmakare under 1920-talet? | 0) Falska läkare / 1) Konstförfalskare / 2) Kortspelare / 3) Spiritistiska medier
+spee-0044 [Utbrytarkungen] Vad kom Harry Houdini överens om med sin fru innan han dog? | 0) En gravplats på scenen / 1) Ett sista framträdande / 2) Ett hemligt kodord / 3) En efterträdare
+spee-0045 [Utbrytarkungen] Vad dog Harry Houdini av 1926? | 0) Drunkning / 1) En bilolycka / 2) Blindtarmsinflammation / 3) En elstöt
+spee-0046 [Utbrytarkungen] Vad gör en utbrytarkung på scenen? | 0) Tar sig loss ur bojor / 1) Går på glödande kol / 2) Hypnotiserar publiken / 3) Sväljer svärd
+spee-0047 [Mästartrick] Vad blev Dai Vernon känd som, efter att ha visat ett korttrick åtta gånger 1919? | 0) Mannen med guldhanden / 1) Mannen som lurade Houdini / 2) Den osynlige mannen / 3) Kortens konung
+spee-0048 [Mästartrick] Vilket känt landmärke fick illusionisten David Copperfield att försvinna? | 0) Big Ben / 1) Golden Gate-bron / 2) Frihetsgudinnan / 3) Eiffeltornet
+spee-0049 [Mästartrick] Varifrån lånade illusionisten David Kotkin sitt artistnamn David Copperfield? | 0) Från sin farfar / 1) Från en roman / 2) Från en gata / 3) Från en film
+spee-0050 [Mästartrick] Vilken känd kinesisk sevärdhet såg David Copperfield ut att gå rakt igenom? | 0) Förbjudna staden / 1) Kinesiska muren / 2) Terrakottaarmén / 3) Himmelska fridens port
+spee-0051 [Mästartrick] Vilka djur gjorde illusionisterna Siegfried & Roy berömda i Las Vegas? | 0) Delfiner / 1) Vita hästar / 2) Vita tigrar / 3) Svarta pantrar
+spee-0052 [Stora illusioner] Från vilket land kom illusionisterna Siegfried & Roy ursprungligen? | 0) Nederländerna / 1) Schweiz / 2) Österrike / 3) Tyskland
+spee-0053 [Stora illusioner] Vad är Teller i illusionistduon Penn & Teller känd för att nästan aldrig göra på scenen? | 0) Stå upp / 1) Titta på publiken / 2) Prata / 3) Le
+spee-0054 [Stora illusioner] Hur länge satt illusionisten David Blaine i en upphängd glasbox i London? | 0) 44 dygn / 1) 7 dygn / 2) 100 dygn / 3) 14 dygn
+spee-0055 [Stora illusioner] Vilken huvudbonad förknippas den brittiske komikern och trollkarlen Tommy Cooper med? | 0) En basker / 1) En röd fez / 2) Ett plommonstop / 3) En hög hatt
+spee-0056 [Stora illusioner] Vad skulle den få som bevisade något övernaturligt för trollkarlen James Randi? | 0) En resa till månen / 1) En miljon dollar / 2) En egen tv-show / 3) Hans trollstav
+spee-0057 [Magiska konster] Vilka ljud är svårast för en buktalare, eftersom läpparna måste röras? | 0) S, r och l / 1) A, o och e / 2) B, p och m / 3) K, g och h
+spee-0058 [Trollkarlar] Vad bygger Joe Laberos artistnamn på? | 0) En trollformel / 1) Hans farfars cirkus / 2) En stad i Spanien / 3) Bokstäver ur hans egna namn
+spee-0059 [Trollkarlar] Vilken svensk illusionist och komiker har haft artistnamnet Wic Mack? | 0) Tobbe Trollkarl / 1) Joe Labero / 2) Lennart Green / 3) Carl-Einar Häckner
+spee-0060 [Kalasdags] Vad brukar ha hänt med meningen när viskleken är slut? | 0) Den har översatts / 1) Den har förvanskats / 2) Den har blivit en sång / 3) Den har kortats till ett ord
+spee-0061 [Kalasdags] Vad får brevbäraren välja att dela ut i leken ryska posten, förutom handtag, famntag och klapp? | 0) En örfil / 1) En dans / 2) Ett brev / 3) En kyss
+spee-0062 [Kalasdags] Vad händer i leken hela havet stormar när musiken tystnar? | 0) Alla ska stå helt stilla / 1) Alla ska hitta en stol / 2) Alla ska byta partner / 3) Alla ska lägga sig ner
+spee-0063 [Kalasdags] Vilka två tekniker använder man i säcklöpning? | 0) Hopp på ett ben eller hjulning / 1) Sidosteg eller baklängesgång / 2) Jämfotahopp eller löpning i säcken / 3) Rullning eller krypning
+spee-0064 [Kalasdags] Vid vilken högtid leker man traditionellt äggpickning, där två ägg slås mot varandra? | 0) Pingst / 1) Påsk / 2) Jul / 3) Midsommar
+spee-0065 [Lekar] Från vilken Disneyfilm har leken Följa John fått sitt svenska namn? | 0) Djungelboken / 1) Pinocchio / 2) Bambi / 3) Peter Pan
+spee-0066 [Lekar] När ska man låta bli att lyda i leken Simon säger? | 0) När ledaren blundar / 1) När ledaren viskar / 2) När ledaren står på ett ben / 3) När ledaren inte sagt Simon säger
+spee-0067 [Lekar] Vad har bocken på sig i leken blindbock? | 0) Ett förkläde / 1) En ögonbindel / 2) Ett par horn / 3) En bjällra
+spee-0068 [Lekar] Vad kallas det när man hoppar med två långa rep som vevas av andra? | 0) Triple Turn / 1) Double Dutch / 2) Twin Jump / 3) Chinese Wheel
+spee-0069 [Lekar] Varför började flickor i USA hoppa mer hopprep i slutet av 1800-talet? | 0) Skolorna krävde det / 1) En berömd film visade det / 2) Repen blev billigare / 3) Städerna hade släta trottoarer
+spee-0070 [Lek och skratt] Hur många pinnar med namnet Mikado finns det i spelet med samma namn? | 0) En / 1) Tio / 2) Fem / 3) Tre
+spee-0071 [Lek och skratt] I vilken tv-serie från 2021 blir en variant av leken röda lyktan stopp livsfarlig? | 0) Stranger Things / 1) La casa de papel / 2) Black Mirror / 3) Squid Game
+spee-0072 [Lek och skratt] Vilken häxa tittar på barnen i den polska varianten av röda lyktan stopp? | 0) Medea / 1) Kirke / 2) Baba Jaga / 3) Morgan le Fay
+spee-0073 [Tidlösa klassiker] Vad har tjuvarna för uppgift i brädspelet Tjuv och polis från 1943? | 0) Smuggla diamanter / 1) Råna banker och postkontor / 2) Gräva tunnlar ur fängelset / 3) Stjäla konst ur museer
+spee-0074 [Tidlösa klassiker] I vilket land kom brädspelet Den försvunna diamanten ut först, år 1951? | 0) Sverige / 1) Tyskland / 2) Finland / 3) Danmark
+spee-0075 [Tidlösa klassiker] Från vilken stad kan man starta i Den försvunna diamanten, förutom Tanger? | 0) Kairo / 1) Zanzibar / 2) Kapstaden / 3) Dakar
+spee-0076 [Tidlösa klassiker] Vad äger alla spelare från början i Bondespelet? | 0) En ko / 1) En herrgård / 2) En traktor / 3) Ett torp
+spee-0077 [Tidlösa klassiker] Hur mycket kontanter ska man ha för att vinna Algas brädspel Finans? | 0) Tio miljoner / 1) Tiotusen / 2) En miljon / 3) En miljard
+spee-0078 [Slå en sexa] Vad måste tärningen visa för att man ska få ut en pjäs på planen i Fia med knuff? | 0) Ett jämnt tal / 1) En femma eller en sexa / 2) En trea eller en fyra / 3) En sexa eller en etta
+spee-0079 [Slå en sexa] Vad kallas brädspelet Fia på engelska? | 0) Lotto / 1) Ludo / 2) Halma / 3) Risk
+spee-0080 [Slå en sexa] Vad händer om man hamnar på ett ormhuvud i spelet ormar och stegar? | 0) Man åker ner till svansen / 1) Man står över ett kast / 2) Man byter plats med ledaren / 3) Man börjar om från start
+spee-0081 [Slå en sexa] Vad stod stegarna för i den indiska förlagan till ormar och stegar? | 0) Långt liv / 1) Rikedom / 2) Vänskap / 3) Goda gärningar
+spee-0082 [Slå en sexa] Hur många rutor har ett vanligt bräde till ormar och stegar? | 0) 81 / 1) 64 / 2) 144 / 3) 100
+spee-0083 [Hoppa över] Hur tar man motståndarens brickor i damspel? | 0) Man ställer sig på dem / 1) Man ringar in dem / 2) Man byter plats med dem / 3) Man hoppar över dem
+spee-0084 [Hoppa över] Vad händer när en bricka når sista raden i damspel? | 0) Den tas ur spel / 1) Den blir dam / 2) Den måste stanna där / 3) Den byter färg
+spee-0085 [Hoppa över] Vad har man fått i kvarnspel när man har tre pjäser i rad? | 0) Patt / 1) Stege / 2) Kvarn / 3) Dam
+spee-0086 [Hoppa över] Vad kallas det i kvarnspel när en pjäs går fram och tillbaka mellan två kvarnar? | 0) Klappkvarn / 1) Vattenkvarn / 2) Väderkvarn / 3) Dubbelkvarn
+spee-0087 [Hoppa över] Vad får pjäserna göra i en vanlig variant av kvarnspel när man bara har tre kvar? | 0) Gå på diagonalen / 1) Flyga vart som helst / 2) Gå två steg / 3) Slå utan kvarn
+spee-0088 [Svart eller vit] Vad gör man med motståndarens brickor när man fångar dem i Othello? | 0) Staplar dem / 1) Flyttar dem ett steg / 2) Vänder dem / 3) Tar bort dem
+spee-0089 [Svart eller vit] Från vilket land kom Goro Hasegawa, som skapade det moderna Othellospelets regler 1971? | 0) USA / 1) Japan / 2) Sydkorea / 3) Kina
+spee-0090 [Gamla brädspel] Vad händer den som hamnar på en gås i det gamla gåsspelet från 1500-talet? | 0) Måste börja om / 1) Står över två kast / 2) Får betala till potten / 3) Får flytta en gång till
+spee-0091 [Gamla brädspel] I vilket land uppfanns gåsspelet, urtypen för många brädspel med tärning och bana? | 0) Nederländerna / 1) Italien / 2) Portugal / 3) Polen
+spee-0092 [Schack och matt] Vad innebär schackregeln rörd är förd? | 0) Klockan stannar vid beröring / 1) Pjäsen man rör måste flyttas / 2) Kungen får inte röra sig två gånger / 3) Man får inte prata under draget
+spee-0093 [Schack och matt] Hur många ur består en schackklocka av? | 0) Tre / 1) Ett / 2) Två / 3) Fyra
+spee-0094 [Schack och matt] Vad händer i ett tävlingsparti i schack om en spelares tid tar slut för tidigt? | 0) Motståndaren drar två gånger / 1) Spelaren förlorar / 2) Spelaren får strafftid / 3) Partiet blir remi
+spee-0095 [Schack och matt] Varför kan en ensam löpare i schack aldrig nå hela brädet? | 0) Den stannar på en färg / 1) Den går bara framåt / 2) Den går högst fem steg / 3) Den får inte slå bönder
+spee-0096 [Schack och matt] Vilken pjäs väljer man oftast när en bonde når sista raden i schack? | 0) Torn / 1) Dam / 2) Löpare / 3) Kung
+spee-0097 [Vid schackbrädet] Hur många pjäser står det sammanlagt på brädet när ett schackparti börjar? | 0) 24 / 1) 16 / 2) 32 / 3) 64
+spee-0098 [Vid schackbrädet] Vilka schackpjäser kallas med ett gemensamt namn för tunga? | 0) Torn och löpare / 1) Löpare och springare / 2) Dam och torn / 3) Kung och dam
+spee-0099 [Vid schackbrädet] Hur kan man vinna en match i schackboxning? | 0) Med poäng eller lottning / 1) Med matt eller knockout / 2) Med remi eller domslut / 3) Med kast eller patt
+spee-0100 [Vid schackbrädet] Hur gör stormästaren i en simultanuppvisning i schack? | 0) Ropar ut dragen i högtalare / 1) Går från bord till bord / 2) Spelar med ögonbindel / 3) Spelar mot en dator
+spee-0101 [Moderna klassiker] Vad är Catan i brädspelet med samma namn? | 0) En ö / 1) Ett berg / 2) En kung / 3) Ett skepp
+spee-0102 [Moderna klassiker] Vilken av de här råvarorna finns inte i grundspelet Catan? | 0) Malm / 1) Lera / 2) Spannmål / 3) Guld
+spee-0103 [Moderna klassiker] Vad har brädspelet Carcassonne fått sitt namn efter? | 0) Ett belgiskt slott / 1) En spansk riddare / 2) En fransk stad / 3) En italiensk maträtt
+spee-0104 [Moderna klassiker] Vad är en meeple, som finns i bland annat brädspelet Carcassonne? | 0) Ett frågekort / 1) En liten träfigur / 2) En tolvsidig tärning / 3) En spelregel
+spee-0105 [Moderna klassiker] Vad får vinnaren av det tyska priset Spiel des Jahres pris för? | 0) Ett sällskapsspel / 1) Ett fotbollsmål / 2) Ett datorspel / 3) En teaterpjäs
+spee-0106 [Runt köksbordet] Vilket livsfarligt spel jämför skaparna själva kortspelet Exploding Kittens med? | 0) Minröj / 1) Rysk roulette / 2) Svarte Petter / 3) Poker
+spee-0107 [Runt köksbordet] Vilken amerikansk president var en känd spelare av brädspelet Diplomacy? | 0) Harry S. Truman / 1) John F. Kennedy / 2) Richard Nixon / 3) Ronald Reagan
+spee-0108 [Runt köksbordet] Vilket krigs Europa är spelplanen i brädspelet Diplomacy? | 0) Första världskrigets / 1) Krimkrigets / 2) Andra världskrigets / 3) Trettioåriga krigets
+spee-0109 [Runt köksbordet] Under vilket krig utspelar sig brädspelet Axis & Allies? | 0) Koreakriget / 1) Andra världskriget / 2) Kalla kriget / 3) Första världskriget
+spee-0110 [Runt köksbordet] Vilken pjäs kan röja undan bomber i Stratego? | 0) Löjtnanten / 1) Spionen / 2) Minören / 3) Spejaren
+spee-0111 [Runt köksbordet] Vad föreställer de två spärrade zonerna mitt på planen i Stratego? | 0) Minfält / 1) Berg / 2) Sjöar / 3) Fästningar
+spee-0112 [Stångspel] Vilket smeknamn har bordshockey fått för sin blandning av fart och taktik? | 0) Schack i 100 km/h / 1) Tennis med spakar / 2) Poker på is / 3) Vinterns flipper
+spee-0113 [Stångspel] Vilken svensk hockeystjärna samarbetade Stiga med kring sina bordshockeyspel på 1950-talet? | 0) Börje Salming / 1) Ulf Sterner / 2) Sven Tumba / 3) Leif Holmqvist
+spee-0114 [Stångspel] Vad kallas bordsfotboll ofta på engelska? | 0) Foosball / 1) Handball / 2) Stickball / 3) Footpool
+spee-0115 [Stångspel] Hur många rader med spelare styr varje lag i vanlig bordsfotboll? | 0) Tre / 1) Fyra / 2) Sex / 3) Två
+spee-0116 [Knäck koden] Vad ska kodbrytaren lista ut i brädspelet Mastermind? | 0) Ett femsiffrigt tal / 1) Ett schackdrag / 2) En rad färger / 3) Ett hemligt ord
+spee-0117 [I spelhyllan] Vad händer i brädspelet Drakborgen om ingen hjälte hinner ut ur borgen? | 0) Rikaste hjälten vinner / 1) Spelet börjar om / 2) Alla förlorar / 3) Draken vinner poäng
+spee-0118 [Kom ihåg] Hur många kort får man vända per tur i vanligt Memory? | 0) Två / 1) Fyra / 2) Tre / 3) Ett
+spee-0119 [Vem ljuger?] Vilka ersätter maffian i en annan känd variant av sällskapsleken Maffia? | 0) Spioner / 1) Pirater / 2) Vampyrer / 3) Varulvar
+spee-0120 [Vem ljuger?] Vad gör alla spelare under natten i sällskapsleken Maffia? | 0) Skriver lappar / 1) Röstar / 2) Byter platser / 3) Blundar
+spee-0121 [Dra ett kort] Vilket kort vill man inte sitta kvar med i kortspelet dam, även kallat Svarta Maja? | 0) Spader ess / 1) Spader dam / 2) Hjärter dam / 3) Klöver kung
+spee-0122 [Dra ett kort] Vad var ordet ess från början namnet på? | 0) En medeltida riddare / 1) Ett grekiskt vapen / 2) En fransk drottning / 3) Ett romerskt mynt
+spee-0123 [Dra ett kort] Vilken figur brukar jokern i kortleken föreställa? | 0) En riddare / 1) En kung / 2) En djävul / 3) En narr
+spee-0124 [Dra ett kort] I vilket land uppfanns jokern som spelkort? | 0) Frankrike / 1) Italien / 2) USA / 3) England
+spee-0125 [Ensam vid bordet] Vad heter patiensen Klondike, eller Solitaire, i svenska Windows? | 0) Harpan / 1) Idioten / 2) Frisören / 3) Napoleon
+spee-0126 [Ensam vid bordet] Vilket kort får läggas på en tom plats i patiensen Harpan? | 0) En tvåa / 1) Ett ess / 2) En kung / 3) Vilket som helst
+spee-0127 [Ensam vid bordet] Hur många högar läggs ut från början i patiensen Harpan? | 0) Tio / 1) Sju / 2) Åtta / 3) Fem
+spee-0128 [Ensam vid bordet] Vad heter patiens ofta på amerikansk engelska, efter det latinska ordet för ensam? | 0) Lonely / 1) Monopoly / 2) Single / 3) Solitaire
+spee-0129 [Vrid och vänd] Vad hade Ernő Rubik för syfte när han uppfann sin kub? | 0) Att bli rik / 1) Undervisning i design / 2) Att testa en ny plast / 3) Att träna händerna
+spee-0130 [Vrid och vänd] Vad kallas sporten att lösa Rubiks kub så fort som möjligt? | 0) Cubathlon / 1) Speedcubing / 2) Rubikrace / 3) Quicktwist
+spee-0131 [Vrid och vänd] Vilken sida är det vanligt att börja med när man löser Rubiks kub? | 0) Den gula / 1) Den svarta / 2) Den röda / 3) Den vita
+spee-0132 [Bönder och kungar] Hur slår en bonde i schack en annan pjäs? | 0) Snett bakåt / 1) Snett framåt / 2) Rakt framåt / 3) Rakt åt sidan
+spee-0133 [Bönder och kungar] Vad kallas två bönder av samma färg som står på samma linje i schack? | 0) Tvillingbönder / 1) Dubbelbönder / 2) Kantbönder / 3) Fribönder
+spee-0134 [Bönder och kungar] Vad kallas en schackbonde som inte har några fientliga bönder i vägen? | 0) Sprinter / 1) Storbonde / 2) Fribonde / 3) Kantbonde
+spee-0135 [Bönder och kungar] Vilken är den starkaste pjäsen i schack? | 0) Löparen / 1) Damen / 2) Kungen / 3) Tornet
+spee-0136 [Bönder och kungar] Vad kallades damen i de ursprungliga asiatiska varianterna av schack? | 0) Budbäraren / 1) Prinsessan / 2) Rådgivaren / 3) Trollkarlen
+spee-0137 [Schackpjäser] Vad är kungens startruta för den som spelar vitt i schack? | 0) c1 / 1) e1 / 2) e8 / 3) d1
+spee-0138 [Schackpjäser] Vad kallas schackpjäsen springaren ofta i vardagligt tal? | 0) Hästen / 1) Riddaren / 2) Åsnan / 3) Hunden
+spee-0139 [Schackpjäser] Hur skrivs lång rockad i schacknotation? | 0) 0-0 / 1) K-T / 2) L-R / 3) 0-0-0
+spee-0140 [Schackpjäser] Hur testade Alan Turing sitt schackprogram 1952, när ingen dator klarade av det? | 0) Han byggde en robot / 1) Han använde Enigma / 2) Han hyrde en telefonväxel / 3) Han räknade med penna
+spee-0141 [Höger hand blå] Vad används som spelpjäser i sällskapsspelet Twister? | 0) Plastringar / 1) Träklossar / 2) Spelarna själva / 3) Färgade kulor
+spee-0142 [Höger hand blå] Vad hette partyspelet Twister innan tillverkaren bytte namn på det? | 0) Tangle / 1) Spaghetti / 2) Octopus / 3) Pretzel
+spee-0143 [Höger hand blå] Vad gjorde att Twister plötsligt blev en succé i USA? | 0) Det visades i en talkshow / 1) Det förbjöds i skolor / 2) Det blev gratis / 3) Det spelades i rymden
+spee-0144 [Höger hand blå] Vad händer i spelet Kasta gris om de två grisarna rör vid varandra? | 0) Alla poäng stryks / 1) Man får kasta igen / 2) Man vinner direkt / 3) Poängen dubblas
+spee-0145 [Andarnas alfabet] Vad finns inpräntat på en ouija-bräda? | 0) En labyrint / 1) Alfabetets bokstäver / 2) Stjärntecken / 3) Tarotkort
+spee-0146 [Kom tillbaka!] Vad gjorde inte de ursprungliga jaktbumerangerna, trots vad många tror? | 0) Flög rakt / 1) Var böjda / 2) Kom tillbaka / 3) Träffade bytet
+spee-0147 [Kom tillbaka!] I vilken egyptisk faraos grav hittades en samling bumeranger? | 0) Kleopatras / 1) Cheops / 2) Ramses II:s / 3) Tutankhamuns
+spee-0148 [Kom tillbaka!] I vilket land har den äldsta kända bumerangen hittats? | 0) Australien / 1) Indien / 2) Egypten / 3) Polen
+spee-0149 [Dra ett kort] Vad får man inte använda när man bygger ett riktigt korthus? | 0) Handskar / 1) Lim / 2) Klädda kort / 3) Jokrar
+spee-0150 [Kortspel] Hur många nummerkort finns det i varje färg i en vanlig kortlek? | 0) Nio / 1) Åtta / 2) Tio / 3) Tolv
+spee-0151 [Kortspel] Vad kallas kortspelet löjliga familjerna också, efter antalet kort i varje familj? | 0) Trio / 1) Kvartett / 2) Duett / 3) Kvintett
+spee-0152 [Kortspel] Vad kallas korten som ligger utspridda på bordet i kortspelet finns i sjön? | 0) Båten / 1) Fisken / 2) Havet / 3) Sjön
+spee-0153 [Kortspel] Vad krävs det för skicklighet för att vinna i kortspelet svälta räv? | 0) Snabba händer / 1) Ingen alls / 2) Huvudräkning / 3) Gott minne
+spee-0154 [Kortspel] Vad kallas korten som en spelare har fått och håller dolda för de andra? | 0) Näven / 1) Handen / 2) Potten / 3) Leken
+spee-0155 [Korten på bordet] Vad betyder kortspelsnamnet bridge på svenska? | 0) Bricka / 1) Brygd / 2) Bro / 3) Brud
+spee-0156 [Korten på bordet] Hur sitter partnerna vid ett bridgebord? | 0) I samma soffa / 1) Bredvid varandra / 2) Vid olika bord / 3) Mitt emot varandra
+spee-0157 [Korten på bordet] Vilket djur finns på det högsta kortet i den italienska förlagan till kortspelet kille? | 0) En uggla / 1) En katt / 2) En häst / 3) En gök
+spee-0158 [Bäst av tre] Vad slår påsen i sten, sax, påse? | 0) Båda två / 1) Saxen / 2) Ingen av dem / 3) Stenen
+spee-0159 [Bäst av tre] Hur visar man saxen i sten, sax, påse? | 0) Öppen handflata / 1) Knuten näve / 2) Tummen upp / 3) Pek- och långfinger ut
+spee-0160 [Bäst av tre] Vilken är den bästa taktiken i sten, sax, påse enligt spelteorin? | 0) Att härma motståndaren / 1) Att alltid ta sten / 2) Att växla i tur och ordning / 3) Att välja slumpmässigt
+spee-0161 [Bäst av tre] Vad kallas sten, sax, påse i Japan? | 0) Kendama / 1) Jan-ken-pon / 2) Sugoroku / 3) Pachinko
+spee-0162 [Siffror i rad] Vad betyder det japanska namnet sudoku ungefär? | 0) Ensam siffra / 1) Snabb tanke / 2) Dold ordning / 3) Tomma rutor
+spee-0163 [Siffror i rad] Hur många rutor har ett vanligt sudoku sammanlagt? | 0) 81 / 1) 100 / 2) 72 / 3) 64
+spee-0164 [Vågrätt och lodrätt] Vad kallas korsordets ledtrådar på fackspråk? | 0) Lås / 1) Trådar / 2) Nycklar / 3) Krokar
+spee-0165 [Vågrätt och lodrätt] Vad heter den svenska korsordstidningen som kom ut första gången 1957? | 0) Ordflätan / 1) Rutan / 2) Lodrätt / 3) Krysset
+spee-0166 [Vågrätt och lodrätt] Vilken form hade rutnätet i det första moderna korsordet från 1913? | 0) En cirkel / 1) En stjärna / 2) Ett kors / 3) En diamant
+spee-0167 [Ut i skogen] Vad är en utslagsfråga till för på en tipspromenad? | 0) Värma upp deltagarna / 1) Stoppa fuskare / 2) Utse vem som får börja / 3) Skilja lag på samma poäng
+spee-0168 [Ut i skogen] Vad ska en geocachare skriva i när hen har hittat gömman? | 0) En dagstidning / 1) Ett vykort / 2) En karta / 3) En loggbok
+spee-0169 [Rätt svar!] Vad hette det svenska radioprogrammet som 1938 gav oss ordet frågesport? | 0) Vem vet mest? / 1) Vem vet vad? / 2) Kvitt eller dubbelt / 3) Tjugo frågor
+spee-0170 [Höger hand blå] Hur styr man kulan i det klassiska labyrintspelet från Brio? | 0) Man drar i snören / 1) Man flyttar en magnet / 2) Man lutar planen med rattar / 3) Man blåser på kulan
+spee-0171 [Partyspel] Vad är det som ska undvikas i det klassiska labyrintspelet med kula? | 0) Hålen / 1) Spikarna / 2) Klockorna / 3) Väggarna
+spee-0172 [I spelhyllan] Var måste spelaren stå för att få köpa aktier i brädspelet Finans? | 0) I banken / 1) På slottet / 2) På stationen / 3) I fängelset
+spee-0173 [I spelhyllan] Vad är spelföretaget Algas namn bildat av? | 0) Ett grönt vattendjur / 1) En fabriksort / 2) En grekisk bokstav / 3) Två fruars initialer
+spee-0174 [I spelhyllan] Vad sålde Alga innan företaget började göra brädspel 1938? | 0) Cyklar / 1) Vykort / 2) Klockor / 3) Symaskiner
+spee-0175 [I spelhyllan] Vad betyder slutet -bro i spelföretaget Hasbros namn? | 0) Browning / 1) Bronx / 2) Brothers / 3) Broker
+spee-0176 [Regnig kväll] Vilka tecken ritar man vanligen i luffarschack? | 0) Streck och prickar / 1) Hjärtan och stjärnor / 2) Kryss och ringar / 3) Plus och minus
+spee-0177 [Regnig kväll] Vilket rimmande namn har tre i rad på svenska? | 0) Hipp som happ / 1) Snipp snapp snut / 2) Tripp trapp trull / 3) Huller om buller
+spee-0178 [Regnig kväll] Hur många rutor har spelplanen i tre i rad? | 0) 6 / 1) 12 / 2) 16 / 3) 9
+spee-0179 [Regnig kväll] När slutar spelet Fyra i rad oavgjort? | 0) När båda får fyra / 1) När tiden är ute / 2) När någon gör ett felaktigt drag / 3) När alla platser är fulla
+spee-0180 [Partyspel] Vad får man inte använda när man ritar i sällskapsspelet Pictionary? | 0) Bokstäver och siffror / 1) Pilar och streck / 2) Cirklar och kryss / 3) Ansikten och händer
+spee-0181 [Partyspel] Vad byggs det av i sällskapsspelet Jenga? | 0) Tändstickor / 1) Spelkort / 2) Träklossar / 3) Pappmuggar
+spee-0182 [Partyspel] Vad betyder det afrikanska ord som gett klosspelet Jenga dess namn? | 0) Torn / 1) Fall! / 2) Akta! / 3) Bygg!
+spee-0183 [Ut i skogen] Vad betydde kurra ursprungligen i ordet kurragömma? | 0) Räkna högt / 1) Sitta hopkrupen / 2) Springa fort / 3) Spinna som en katt
+spee-0184 [Bit för bit] Vilket skolämne var de första pusslen gjorda för att lära ut? | 0) Matematik / 1) Biologi / 2) Historia / 3) Geografi
+spee-0185 [Bit för bit] Vad ska man ange när man skjuter i Sänka skepp? | 0) En färg / 1) En vindriktning / 2) Ett datum / 3) En ruta
+spee-0186 [Tärningen är kastad] Vilken summa har två motstående sidor på en tjugosidig tärning? | 0) 20 / 1) 25 / 2) 19 / 3) 21
+spee-0187 [Tärningen är kastad] Vad förekommer på en fudgetärning i stället för siffror? | 0) Plus, minus och blankt / 1) Stjärntecken / 2) Kortfärger / 3) Djur och växter
+spee-0188 [Tärningen är kastad] Vad liknas den fyrsidiga tärningen vid, eftersom den är så otrevlig att trampa på? | 0) En fotangel / 1) En mina / 2) En igelkott / 3) En kaktus
+spee-0189 [Klick klack] Vad hette Legos första plastklossar från 1949? | 0) Billund Building Bits / 1) Plastic Play Bricks / 2) Automatic Binding Bricks / 3) Magic Stacking Blocks
+spee-0190 [Klick klack] Vilken detalj lade Lego till 1960, så att man kunde bygga bilar? | 0) Motorn / 1) Hjulet / 2) Dörren / 3) Ratten
+spee-0191 [Klick klack] Vad förstörde Legos fabrik tre gånger mellan 1924 och 1942? | 0) Översvämningar / 1) Bombanfall / 2) Stormar / 3) Bränder
+spee-0192 [Klick klack] Vad heter den svenska föreningen för vuxna Legobyggare? | 0) Klossarna / 1) Legosvea / 2) Swebrick / 3) Bitklubben
+spee-0193 [Klick klack] Hur passar Duplo ihop med vanliga Legobitar? | 0) De går att kombinera / 1) Bara hjulen passar / 2) De passar inte alls / 3) De kräver en adapter
+spee-0194 [Bygg med Lego] Vad utmärker modellerna i serien Lego Technic? | 0) Extra stora klossar / 1) Kugghjul och motorer / 2) Självlysande bitar / 3) Figurer med tal
+spee-0195 [Bygg med Lego] I vilken stad utanför London öppnade det andra Legoland 1996? | 0) Windsor / 1) Oxford / 2) Brighton / 3) Cambridge
+spee-0196 [Bygg med Lego] Vilken känd tysk fotbollsarena finns byggd i miniatyr på Legoland Deutschland? | 0) Signal Iduna Park / 1) Allianz Arena / 2) Olympiastadion / 3) Volksparkstadion
+spee-0197 [Vrid och vänd] Vad skiljer Rubiks orm från Rubiks kub? | 0) Den har ingen lösning / 1) Den går på batteri / 2) Den saknar rörliga delar / 3) Den är gjord av tyg
+spee-0198 [Vrid och vänd] Vad brukar man göra med bitarna i ett tangram? | 0) Skriva ord / 1) Lägga figurer / 2) Bygga torn / 3) Räkna poäng
+spee-0199 [Sista kortet] Vad händer när någon lägger ett vändkort i UNO? | 0) Spelordningen byter håll / 1) Alla lägger ett kort till / 2) Alla byter kort / 3) Korten räknas om
+spee-0200 [Sista kortet] Hur många kort tvingar det värsta specialkortet i UNO nästa spelare att ta upp? | 0) Två / 1) Sex / 2) Tre / 3) Fyra
+spee-0201 [Sista kortet] Vad betyder spelnamnet UNO, och på vilket språk? | 0) Ett på spanska / 1) Först på latin / 2) Sist på franska / 3) Slut på finska
+spee-0202 [Sista kortet] Vart ska man flytta alla sina kulor i kinaschack? | 0) Till motsatt stjärnudd / 1) Till närmaste stjärnudd / 2) Runt hela brädet / 3) Till brädets mitt
+spee-0203 [Sista kortet] Vad kan en pjäs göra i kinaschack, förutom att gå ett steg till ett tomt hål? | 0) Hoppa över andra pjäser / 1) Byta plats med en pjäs / 2) Gå hur långt som helst / 3) Slå ut en motståndare
+spee-0204 [Svart och vitt] Vad går det gamla kinesiska brädspelet go ut på? | 0) Att få fem i rad / 1) Att tömma brädet / 2) Att behärska störst yta / 3) Att fånga kungen
+spee-0205 [Svart och vitt] Vilka bokstäver används för linjerna på ett schackbräde? | 0) A till J / 1) A till H / 2) K till R / 3) A till F
+spee-0206 [Svart och vitt] Vilken schackpjäs saknar egen bokstav när man skriver ner dragen? | 0) Kungen / 1) Bonden / 2) Löparen / 3) Springaren
+spee-0207 [Svart och vitt] Vad kan man aldrig göra när det är ens tur i schack? | 0) Stå över / 1) Flytta kungen / 2) Slå en bonde / 3) Offra damen
+spee-0208 [Svart och vitt] Vem kan ha störst glädje av att ett schackparti slutar med patt? | 0) Den som leder klart / 1) Den som ligger under / 2) Den som har vitt / 3) Den som drog sist
+spee-0209 [Svart eller vit] Vad betyder det italienska ordet patta, som har gett schacktermen patt? | 0) Likhet / 1) Vila / 2) Stopp / 3) Fälla
+spee-0210 [Svart eller vit] Vilken färg spelar stormästaren vanligen vid alla bord i simultanschack? | 0) Varannan / 1) Svart / 2) Röd / 3) Vit
+spee-0211 [Simsalabim] Vilken färg har ändarna på en illusionists klassiska svarta trollstav? | 0) Guld / 1) Röd / 2) Silver / 3) Vit
+spee-0212 [Simsalabim] Vad tros trollformeln hokus pokus vara en förvrängning av? | 0) En fransk visa / 1) En arabisk saga / 2) Den latinska mässan / 3) Ett grekiskt recept
+spee-0213 [Simsalabim] Vad händer i trolleritrickets tredje akt, som gett filmen The Prestige dess namn? | 0) Det försvunna kommer tillbaka / 1) Något försvinner / 2) Rekvisitan visas upp / 3) Publiken väljer kort
+spee-0214 [Simsalabim] Vilken sorts artist var Edgar Bergen, som fick en special-Oscar 1937 för sin figur Charlie McCarthy? | 0) Buktalare / 1) Trollkarl / 2) Jonglör / 3) Clown
+spee-0215 [Simsalabim] Från vilket land kom illusionisten Truxa, en av pionjärerna i svensk tv? | 0) Finland / 1) Norge / 2) Ungern / 3) Danmark
+spee-0216 [Med korten på bordet] Hur läggs korten ut i kortspelet bluffstopp? | 0) Under bordet / 1) Med baksidan upp / 2) Med bildsidan upp / 3) Två och två
+spee-0217 [Med korten på bordet] Vad är en kung värd i det svenska kortspelet tjugoett? | 0) 11 / 1) 13 / 2) 14 / 3) 10
+spee-0218 [Med korten på bordet] Vad säger man att man har gjort när man fått mer än 21 i kortspelet tjugoett? | 0) Sjunkit / 1) Svämmat över / 2) Kraschat / 3) Spruckit
+spee-0219 [Med korten på bordet] Vad är ett ess värt i kortspelet kasino? | 0) 1 eller 14 / 1) 0 eller 20 / 2) 10 eller 15 / 3) 1 eller 11
+spee-0220 [Med korten på bordet] Vilket kort kallas lillan i kortspelet kasino? | 0) Ruter fem / 1) Spader två / 2) Klöver tre / 3) Hjärter ess
+spee-0221 [Pyssel] Vilket material täcker vanligen de dolda fälten på en skraplott? | 0) Vax / 1) Silver / 2) Lera / 3) Latex
+spee-0222 [Rätt svar!] Från vilket land kommer frågespelet Bezzerwizzer? | 0) Nederländerna / 1) Danmark / 2) Sverige / 3) Tyskland
+spee-0223 [Rätt svar!] Hos vem får man gåtor i sällskapsspelet Fångarna på fortet? | 0) Kapten Krok / 1) Fader Fouras / 2) Herr Kapris / 3) Fader Gustaf
+spee-0224 [Rätt svar!] Vad kallas ett stort evenemang där folk träffas för att spela brädspel, som Gothcon i Göteborg? | 0) Spelting / 1) Spelkonvent / 2) Speljury / 3) Spelkarusell
+spee-0225 [Vet du svaret?] Varför hade Chris Haney köpt sex askar Scrabble innan han kom på Trivial Pursuit? | 0) Han samlade på spel / 1) Askarna gick sönder / 2) Brickorna försvann / 3) Han sålde dem vidare
+spee-0226 [Siffror i rad] Vad är lika vågrätt, lodrätt och diagonalt i en magisk kvadrat? | 0) Antalet jämna tal / 1) Det högsta talet / 2) Summan av talen / 3) Avståndet mellan talen
+spee-0227 [Vindar och drakar] Vilken av de här grupperna finns bland brickorna i mahjong? | 0) Vindar / 1) Frukter / 2) Planeter / 3) Djur
+spee-0228 [Vindar och drakar] Vilket djur syns på brickan bambu ett i mahjong? | 0) En panda / 1) En tiger / 2) En fisk / 3) En fågel
+spee-0229 [Vindar och drakar] I vilken världsdel har mancalaspel som oware och bao sin starkaste ställning? | 0) Afrika / 1) Europa / 2) Sydamerika / 3) Oceanien
+spee-0230 [Lek och skratt] Vad kallas en vanlig sorts glaskula, efter ett djur? | 0) Kattöga / 1) Grodyngel / 2) Räv / 3) Hundnos
+spee-0231 [Maxat] Hur många tärningar används i Maxi-Yatzy? | 0) Sju / 1) Fem / 2) Åtta / 3) Sex
+spee-0232 [Maxat] Vad skriver man in på raden chans i Yatzy? | 0) Bara sexorna / 1) Alltid tio poäng / 2) Det högsta paret / 3) Alla tärningars summa
+spee-0233 [Maxat] Hur många bonuspoäng får man i skandinaviskt Yatzy om övre halvan ger minst 63? | 0) 25 / 1) 50 / 2) 100 / 3) 35
+spee-0234 [Maxat] I vilket land fick dominospelet sin nuvarande form i början av 1700-talet? | 0) Italien / 1) Tyskland / 2) Spanien / 3) England
+spee-0235 [Papper och bläck] Vilken känd deckarförfattare hade låtit sig förbluffas av ett medium som Houdini avslöjade? | 0) G.K. Chesterton / 1) Edgar Allan Poe / 2) Arthur Conan Doyle / 3) Agatha Christie
+spee-0236 [Papper och bläck] Vad kallade sig trollkarlen James Randi på scenen? | 0) The Magic Canadian / 1) The Amazing Randi / 2) Doctor Randi / 3) Randi the Great
+spee-0237 [Papper och bläck] Vilken tävling i TV4 vann illusionisten Charlie Caper 2009? | 0) Fångarna på fortet / 1) Idol / 2) Let's Dance / 3) Talang
+spee-0238 [Runt spelbordet] Vad försöker spelarna tillsammans stoppa i brädspelet Pandemic? | 0) Vulkanutbrott / 1) Bankrånare / 2) En rymdinvasion / 3) Sjukdomar
+spee-0239 [Runt spelbordet] Hur många ord får spionchefen använda som ledtråd i Codenames? | 0) Ett / 1) Två / 2) Fem / 3) Tre
+spee-0240 [Runt spelbordet] Vilken pjäs i Stratego får gå hur många steg som helst rakt fram, som ett torn i schack? | 0) Spejaren / 1) Spionen / 2) Minören / 3) Generalen
+spee-0241 [Runt spelbordet] Vad belönas man med i Risk om man håller en hel världsdel? | 0) En extra tur / 1) En ny tärning / 2) Extra trupper / 3) En skattkista
+spee-0242 [Runt spelbordet] Vilken svensk stad fick en egen version av Monopol 2008? | 0) Lund / 1) Göteborg / 2) Uppsala / 3) Malmö
+spee-0243 [Spelregler] Under vilket årtionde uppfanns Rubiks kub? | 0) 1950-talet / 1) 1970-talet / 2) 1960-talet / 3) 1990-talet
+spee-0244 [Spelregler] Vilket äldre spel med papper och penna liknar Mastermind? | 0) Ducks and Hawks / 1) Cats and Mice / 2) Foxes and Geese / 3) Bulls and Cows
+spee-0245 [Schackpjäser] Vilken färg har rutan som den svarta damen står på när ett schackparti börjar? | 0) Vit / 1) Svart / 2) Den saknar färg / 3) Den varierar
+spee-0246 [Stångspel] Hur många ben har figurerna i den internationella formen av bordsfotboll? | 0) Inget / 1) Tre / 2) Ett / 3) Två
+spee-0247 [Papper och bläck] Var i Lund hittades en fransk kortlek från 1560-talet? | 0) I en igenmurad brunn / 1) Under ett krogbord / 2) I en professors grav / 3) Under kyrkans korbänkar
+spee-0248 [Trollkarlar] Vad heter det brittiska trollkarlssällskap där Tommy Cooper var medlem? | 0) The Secret Hand / 1) The Wizard Club / 2) The Magic Circle / 3) The Silver Wand
+spee-0249 [Mord på herrgården] I vilken del av huset hittas mordoffret i Cluedo? | 0) Källaren / 1) Köket / 2) Vinden / 3) Biblioteket
+spee-0250 [Svart eller vit] Vilken färg börjar i brädspelet Othello? | 0) Grön / 1) Den som lottas / 2) Vit / 3) Svart

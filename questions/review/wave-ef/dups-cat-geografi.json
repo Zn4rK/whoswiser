@@ -1,0 +1,141 @@
+{
+ "duplicates": [
+  {
+   "keep": "geof-0175",
+   "drop": "geoe-0181",
+   "note": "Båda frågar minsta invånarantal för tätort i Sverige (200)."
+  },
+  {
+   "keep": "geo-0041",
+   "drop": "geof-0229",
+   "note": "Svinesund och gränsen Sverige–Norge, omvänd fråga."
+  },
+  {
+   "keep": "geoa-0047",
+   "drop": "geof-0231",
+   "note": "Donaus huvudstäder; den gamla täcker samma faktum."
+  },
+  {
+   "keep": "geoa-0223",
+   "drop": "geof-0132",
+   "note": "Gränsen Danmark–Tyskland, omvänd fråga."
+  },
+  {
+   "keep": "geoa-0190",
+   "drop": "geof-0214",
+   "note": "Medelhavet mellan Europa, Afrika och Asien, omvänd fråga."
+  },
+  {
+   "keep": "geo-0198",
+   "drop": "geof-0148",
+   "note": "Ryssland har exklaven Kaliningrad vid Östersjön."
+  },
+  {
+   "keep": "geo-0135",
+   "drop": "geof-0215",
+   "note": "Kaspiska havet räknas som en sjö."
+  },
+  {
+   "keep": "geob-0201",
+   "drop": "geoe-0145",
+   "note": "Port Said som egyptisk hamnstad vid Suezkanalen."
+  },
+  {
+   "keep": "geof-0099",
+   "drop": "geof-0244",
+   "note": "Bergspass som lägsta vägen över bergen."
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "geoe-0034",
+   "because_of": "geoc-0194",
+   "note": "Säger att Anchorage är Alaskas största stad."
+  },
+  {
+   "reword": "geoe-0247",
+   "because_of": "geob-0189",
+   "note": "Säger att Chiang Mai ligger i Thailand."
+  },
+  {
+   "reword": "geoe-0095",
+   "because_of": "geo-0172",
+   "note": "Nämner Bosporen som sundet genom Istanbul."
+  },
+  {
+   "reword": "geoe-0081",
+   "because_of": "geoa-0080",
+   "note": "Säger österrikiska Hallstatt."
+  },
+  {
+   "reword": "geoe-0102",
+   "because_of": "geoa-0182",
+   "note": "Säger att Volgograd bytte namn 1925."
+  },
+  {
+   "reword": "geoe-0233",
+   "because_of": "geoa-0244",
+   "note": "Säger att Puerta del Sol ligger i Madrid."
+  },
+  {
+   "reword": "geoe-0201",
+   "because_of": "geoa-0130",
+   "note": "Säger att La Rambla ligger i Barcelona."
+  },
+  {
+   "reword": "geoe-0017",
+   "because_of": "geoa-0137",
+   "note": "Nämner Montmartrekullen i Paris."
+  },
+  {
+   "reword": "geoe-0139",
+   "because_of": "geob-0137",
+   "note": "Säger Taffelberget i Kapstaden."
+  },
+  {
+   "reword": "geoe-0045",
+   "because_of": "geoe-0044",
+   "note": "Nämner Alexanderplatz i Berlin."
+  },
+  {
+   "reword": "geof-0207",
+   "because_of": "geoa-0159",
+   "note": "Säger att Calais ligger mitt emot Dover."
+  },
+  {
+   "reword": "geof-0207",
+   "because_of": "geoc-0148",
+   "note": "Nämner Engelska kanalen mellan England och Frankrike."
+  },
+  {
+   "reword": "geof-0232",
+   "because_of": "geoa-0031",
+   "note": "Säger att Rhen rinner till Nordsjön."
+  },
+  {
+   "reword": "geof-0086",
+   "because_of": "geo-0145",
+   "note": "Säger att Aralsjön nästan torkat ut."
+  },
+  {
+   "reword": "geof-0130",
+   "because_of": "geoa-0158",
+   "note": "Nämner Biscayabukten vid Spanien och Frankrike."
+  },
+  {
+   "reword": "geob-0022",
+   "because_of": "geof-0146",
+   "note": "Säger att Indien och Pakistan har gemensam gräns."
+  },
+  {
+   "reword": "geoa-0212",
+   "because_of": "geof-0241",
+   "note": "Säger att Österrike och Ungern har gemensam gräns."
+  },
+  {
+   "reword": "geoa-0024",
+   "because_of": "geof-0238",
+   "note": "Säger att Frankrike och Spanien har gemensam gräns."
+  }
+ ]
+}

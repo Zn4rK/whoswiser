@@ -1,0 +1,250 @@
+vete-0001 [Säkra försök] Vad kallas en studie där varken deltagarna eller personalen vet vem som får vilken behandling? | 0) Kontrollerad / 1) Dubbelblind / 2) Slumpmässig / 3) Öppen
+vete-0002 [I försöket] Vad har kontrollgruppen för uppgift i ett experiment? | 0) Att vara jämförelse / 1) Att upprepa hela försöket / 2) Att övervaka forskarna / 3) Att räkna ut resultatet
+vete-0003 [Vasst tänkt] Vad ska man enligt principen Ockhams rakkniv skala bort från en förklaring? | 0) Alla siffror / 1) Egna åsikter / 2) Svåra ord / 3) Onödiga antaganden
+vete-0004 [Mannen bakom kniven] Vad var William Ockham, som gett namn åt den vetenskapliga principen Ockhams rakkniv? | 0) Barberare / 1) Smed / 2) Matematiker / 3) Munk
+vete-0005 [Tål att prövas] Vad måste enligt filosofen Karl Popper gå att göra med en vetenskaplig teori? | 0) Skriva den som en formel / 1) Motbevisa den / 2) Använda den i vardagen / 3) Bevisa den för alltid
+vete-0006 [Nya glasögon] Vilket ord använde Thomas Kuhn för när vetenskapen byter ett helt tankemönster mot ett annat? | 0) Paradigmskifte / 1) Konsensus / 2) Falsifiering / 3) Serendipitet
+vete-0007 [Tur i forskningen] Vad kallas en lycklig upptäckt som görs medan man letar efter något helt annat? | 0) Induktion / 1) Empiri / 2) Serendipitet / 3) Placebo
+vete-0008 [Farfar blev ju 95] Vad kallas det när någon försöker bevisa en tes med enstaka fall ur egen erfarenhet? | 0) Deduktiv bevisföring / 1) Vetenskaplig konsensus / 2) Anekdotisk bevisföring / 3) Statistisk signifikans
+vete-0009 [Lägga ihop] Vad är en metaanalys? | 0) En studie av andra studier / 1) En studie av bara en person / 2) En studie som aldrig publiceras / 3) Ett försök som görs i rymden
+vete-0010 [Latin i labbet] Vad betyder det latinska uttrycket in vitro, som används om försök i laboratorium? | 0) I mörker / 1) I glas / 2) I livet / 3) I hemlighet
+vete-0011 [Latin i labbet] Var görs ett försök som forskare beskriver som in vivo? | 0) I en dator / 1) I ett provrör / 2) I en frysbox / 3) I en levande organism
+vete-0012 [Nutidslatin] Var sker ett biologiskt försök som görs in silico? | 0) I en dator / 1) I en silo / 2) I en sandlåda / 3) I ett växthus
+vete-0013 [Arkeologens latin] Vad betyder det latinska uttrycket in situ, som används i flera vetenskaper? | 0) Från början / 1) I delar / 2) På plats / 3) I jorden
+vete-0014 [Godkänt för tryck] Vilka granskar en vetenskaplig artikel vid så kallad peer review? | 0) Tidningens läsare / 1) Andra forskare i ämnet / 2) Forskarens egna chefer / 3) En domstol
+vete-0015 [Smakprov] Vad får den som provsmakar läsk i ett blindtest inte veta? | 0) Var provet görs / 1) Hur många som deltar / 2) Att det är läsk / 3) Vilken sort det är
+vete-0016 [I byrålådan] Vad är den vanligaste orsaken till att en studie aldrig publiceras, så kallad publikationsbias? | 0) Den var för billig / 1) Den fann inga tydliga samband / 2) Den blev alltför kort / 3) Forskaren har bytt jobb
+vete-0017 [Bluff i gruset] Från vilket djur kom käken i det förfalskade urmänniskofossilet Piltdownmannen? | 0) Gris / 1) Schäfer / 2) Orangutang / 3) Björn
+vete-0018 [Etiska regler] Vad ger Helsingforsdeklarationen från 1964 regler för? | 0) Forskning på människor / 1) Handel med hotade djur / 2) Skydd av Östersjön / 3) Användning av atomkraft
+vete-0019 [Provflygning] Vad kallas en liten provstudie som görs före den riktiga undersökningen? | 0) Tvillingstudie / 1) Metaanalys / 2) Fallstudie / 3) Pilotstudie
+vete-0020 [Forskarord] Vad gör en forskare med en hypotes? | 0) Säljer den / 1) Hemlighåller den / 2) Prövar den / 3) Röstar om den
+vete-0021 [Forskarord] Vad bygger empirisk kunskap på? | 0) Tro / 1) Erfarenhet / 2) Logik / 3) Gissningar
+vete-0022 [Går solen upp?] Solen har gått upp varje morgon, alltså går den upp i morgon. Vad kallas en sådan slutledning? | 0) Induktion / 1) Definition / 2) Falsifiering / 3) Deduktion
+vete-0023 [Falsk matta] Vad betyder det grekiska förledet pseudo- i ordet pseudovetenskap? | 0) Farlig / 1) Halv / 2) Gammal / 3) Skenbar
+vete-0024 [Igen och igen] Vad innebär det att ett försök är reproducerbart? | 0) Det kostar nästan inget / 1) Det handlar om fortplantning / 2) Det kan bara göras en gång / 3) Andra får samma resultat
+vete-0025 [Krona eller klave] Hur avgörs vem som hamnar i vilken grupp i en randomiserad studie? | 0) Slumpen avgör / 1) Läkaren bestämmer / 2) Deltagarna väljer själva / 3) Den äldsta väljer först
+vete-0026 [Ordets rötter] Vad var Akademeia, som gett namn åt våra akademier, från början utanför Aten? | 0) En hamn / 1) En olivlund / 2) Ett fängelse / 3) En badplats
+vete-0027 [Fult i forskningen] Vad gör den forskare som plagierar? | 0) Hemlighåller sina resultat / 1) Låter bli att göra försök / 2) Använder andras arbete utan källa / 3) Hittar på egna siffror
+vete-0028 [Bara i huvudet] Vilket av dessa är ett känt tankeexperiment? | 0) Theseusskeppet / 1) Pavlovs hundar / 2) Stanfordexperimentet / 3) Magdeburgska halvkloten
+vete-0029 [Roligt pris] Vilket engelskt ord, som betyder tarvlig, anspelar namnet Ig Nobelpriset på? | 0) Igneous / 1) Ignorant / 2) Ignoble / 3) Ignite
+vete-0030 [Naturens byggsten] Vad betyder det latinska ord som gett oss ordet cell? | 0) Liten sten / 1) Litet rum / 2) Tomt skal / 3) Tunn vägg
+vete-0031 [Biologi i vardagen] Vad har växternas celler runt sig som djurens celler saknar? | 0) Ett skal av kalk / 1) En cellkärna / 2) Ett cellmembran / 3) En cellvägg
+vete-0032 [Biologi i vardagen] Varför börjar en krukväxt sloka när den får för lite vatten? | 0) Klorofyllet rinner ut / 1) Trycket i cellerna sjunker / 2) Bladen blir för tunga / 3) Rötterna drar sig uppåt
+vete-0033 [Två blir fyra] Hur förökar sig celler? | 0) Genom att lägga ägg / 1) Genom att växa ihop / 2) Genom att dela sig / 3) Genom att smälta
+vete-0034 [Utan kärna] Vad saknar bakteriernas celler, till skillnad från djurens och växternas? | 0) Ribosomer / 1) Arvsmassa / 2) Cellmembran / 3) Cellkärna
+vete-0035 [Gröna gäster] Vilka organismer anses växternas kloroplaster från början ha varit? | 0) Cyanobakterier / 1) Jästsvampar / 2) Kiselalger / 3) Virus
+vete-0036 [I skolans mikroskop] I rötterna på vilken grönsak brukar skolelever titta på kromosomer? | 0) Morot / 1) Lök / 2) Palsternacka / 3) Rödbeta
+vete-0037 [Nära släkt] Vilket av dessa djur delar omkring 99 procent av sitt DNA med människan? | 0) Bananfluga / 1) Delfin / 2) Gris / 3) Schimpans
+vete-0038 [Pojke eller flicka?] Vilken kromosom gör normalt att ett däggdjursfoster utvecklas till en hane? | 0) Kromosom 1 / 1) Z-kromosomen / 2) Y-kromosomen / 3) X-kromosomen
+vete-0039 [Tvärtom hos tuppen] Hos vilka djur är det honan som har två olika könskromosomer? | 0) Fåglar / 1) Hästar / 2) Möss / 3) Hundar
+vete-0040 [För tidigt ute] När blev Gregor Mendels upptäckter om ärftlighet uppmärksammade? | 0) När han var ung student / 1) Samma år som de trycktes / 2) När Darwin läste dem / 3) Efter hans död
+vete-0041 [Syns utanpå] Vad kallas en organisms synliga egenskaper, som storlek och ögonfärg, till skillnad från arvsanlagen? | 0) Genpool / 1) Genotyp / 2) Fenotyp / 3) Allel
+vete-0042 [Starka anlag] Vad kallas ett arvsanlag som visar sig även om det bara kommer från den ena föräldern? | 0) Könsbundet / 1) Dominant / 2) Muterat / 3) Recessivt
+vete-0043 [Runt om generna] Vad studerar epigenetiken? | 0) Hur gener slås av och på / 1) Hur gener stavas på latin / 2) Hur gener flyttas till rymden / 3) Hur gener fossileras
+vete-0044 [Små fabriker] Vilket livsviktigt hormon kan genmodifierade bakterier tillverka åt oss? | 0) Kortisol / 1) Adrenalin / 2) Melatonin / 3) Insulin
+vete-0045 [Får i får] Från vilken kroppsdel kom cellen när det första däggdjuret klonades från ett vuxet djur? | 0) Juvret / 1) Örat / 2) Levern / 3) Svansen
+vete-0046 [Odödliga celler] Vad är det märkliga med HeLa-cellerna, som används i laboratorier över hela världen? | 0) De lyser i mörkret / 1) De kommer från en växt / 2) De förökar sig utan gräns / 3) De saknar arvsmassa
+vete-0047 [Kvinnan bakom cellerna] Mot vilken sjukdom hjälpte celler från Henrietta Lacks till att ta fram ett vaccin? | 0) Rabies / 1) Polio / 2) Smittkoppor / 3) Gula febern
+vete-0048 [I fruktskålen] Vad är de små svarta prickarna inuti en vanlig banan? | 0) Näringskorn / 1) Insektsägg / 2) Rester av fröanlag / 3) Mögelprickar
+vete-0049 [Släktdrag] Vad kallas det när ett drag från avlägsna förfäder plötsligt dyker upp igen hos en individ? | 0) Symbios / 1) Metamorfos / 2) Mimikry / 3) Atavism
+vete-0050 [Räkna tassarna] Vad har en katt med polydaktyli för många av? | 0) Tår / 1) Revben / 2) Morrhår / 3) Tänder
+vete-0051 [Ordets rötter] Vad betyder det grekiska ord som ligger bakom ordet klon? | 0) Tvilling / 1) Kvist / 2) Spegel / 3) Skugga
+vete-0052 [Livets utkant] Varför räknar många biologer inte virus som levande? | 0) De kan inte föröka sig själva / 1) De är för små för att ses / 2) De tål inte solljus / 3) De har ingen färg
+vete-0053 [Ordets rötter] Vad betyder det latinska ordet virus? | 0) Osynlig / 1) Fiende / 2) Feber / 3) Gift
+vete-0054 [Små bakterieätare] Vad betyder slutet av ordet bakteriofag, namnet på virus som angriper bakterier? | 0) Dela / 1) Äta / 2) Fly / 3) Gömma
+vete-0055 [Ordets rötter] Vad betyder det grekiska ord som ligger bakom ordet bakterie? | 0) Litet djur / 1) Levande damm / 2) Liten stav / 3) Smuts
+vete-0056 [Bakom namnet] Varför heter coronavirus just så? | 0) De upptäcktes av doktor Corona / 1) De upptäcktes i en ölflaska / 2) De ser ut att ha en krans / 3) De kommer från solen
+vete-0057 [Baklänges] Vad gör ett retrovirus med sin arvsmassa inne i cellen? | 0) Omvandlar RNA till DNA / 1) Delar den med grannceller / 2) Bryter ner den helt / 3) Omvandlar protein till fett
+vete-0058 [Tre domäner] Allt liv delas in i tre domäner: bakterier, eukaryoter och vilka mer? | 0) Alger / 1) Prioner / 2) Svampar / 3) Arkéer
+vete-0059 [Hett om öronen] Vad är många arkéer kända för? | 0) Att orsaka förkylning / 1) Att trivas i extrema miljöer / 2) Att lysa i mörkret / 3) Att ge ost dess smak
+vete-0060 [Under luppen] Vad liknar stafylokocker i mikroskop, vilket har gett dem deras namn? | 0) Ett pärlhalsband / 1) En druvklase / 2) En korkskruv / 3) En stjärna
+vete-0061 [Liten men seg] Vilket stort djur har gett den millimeterlilla trögkryparen dess andra namn? | 0) Björn / 1) Val / 2) Elefant / 3) Flodhäst
+vete-0062 [Liten men seg] Var har de små trögkryparna klarat sig levande i ett experiment? | 0) I solens inre / 1) I kokande lava / 2) I rymden / 3) I en mikrovågsugn
+vete-0063 [Räkna rätt] Hur många celler består ett toffeldjur av? | 0) Två / 1) Ungefär hundra / 2) Ungefär en miljon / 3) En
+vete-0064 [Smart utan hjärna] Vad har slemsvampar visat sig kunna göra, trots att de saknar nervsystem? | 0) Räkna till tio / 1) Hitta ut ur labyrinter / 2) Bygga nät / 3) Härma ljud
+vete-0065 [I köket] Vad för slags organism är jäst? | 0) Alg / 1) Bakterie / 2) Virus / 3) Svamp
+vete-0066 [Bäst före] Vad är det gröna luddet på en gammal brödskiva för något? | 0) Svamp / 1) Mossa / 2) Alger / 3) Bakterier
+vete-0067 [Hett bad] I vilken amerikansk nationalpark hittades bakterien vars enzym används i PCR-tester? | 0) Everglades / 1) Grand Canyon / 2) Yellowstone / 3) Yosemite
+vete-0068 [Tuffast i världen] Vad tål bakterien Deinococcus radiodurans i enorma mängder? | 0) Alkohol / 1) Strålning / 2) Salt / 3) Buller
+vete-0069 [Svenskt utbrott] I vilken svensk stad spreds legionella från ett kyltorn på ett köpcentrum år 1979? | 0) Västerås / 1) Borås / 2) Norrköping / 3) Gävle
+vete-0070 [Bakteriens propeller] Vad betyder det latinska ordet flagellum, namnet på utskottet som en bakterie simmar med? | 0) Åra / 1) Propeller / 2) Piska / 3) Fena
+vete-0071 [Ny planta] Vad är en stickling, arvsmässigt sett, i förhållande till sin moderplanta? | 0) En kusin / 1) En hybrid / 2) En ny art / 3) En klon
+vete-0072 [Tack för luften] Vilka organismer tros ha spelat störst roll när jordens atmosfär först fick syre? | 0) Dinosaurier / 1) Svampar / 2) Ormbunkar / 3) Cyanobakterier
+vete-0073 [Bakterier i magen] Var lever bakterien E. coli hos människor och djur? | 0) I lungorna / 1) I håret / 2) I tarmen / 3) I blodet
+vete-0074 [Spår i brunnen] Vad tyder det på om man hittar kolibakterier i en brunn? | 0) Brunnen är nyborrad / 1) Avföring har nått vattnet / 2) Vattnet är för salt / 3) Vattnet är för kallt
+vete-0075 [Stubbens dagbok] Vad berättar en ovanligt bred årsring om trädets liv det året? | 0) Det växte bra / 1) Det brann i skogen / 2) Det fällde alla barr / 3) Det var sjukt
+vete-0076 [Evolution] Vad är det som styr genetisk drift, en av evolutionens mekanismer? | 0) Slumpen / 1) Djurens vilja / 2) Vädret / 3) Styrkan
+vete-0077 [Samma ben] Vad hos fåglarna motsvarar människans armar, eftersom de har samma ursprung? | 0) Näbben / 1) Stjärten / 2) Benen / 3) Vingarna
+vete-0078 [Uppdelat] I vilka två riken delade man länge in allt levande? | 0) Djur och svampar / 1) Djur och växter / 2) Land och hav / 3) Stora och små
+vete-0079 [Dubbelnamn] Vad anger ordet Homo i artnamnet Homo sapiens? | 0) Upptäckaren / 1) Rasen / 2) Släktet / 3) Familjen
+vete-0080 [Vi själva] Vad betyder ordet sapiens i människans latinska namn Homo sapiens? | 0) Stark / 1) Vis / 2) Ny / 3) Upprätt
+vete-0081 [Gå på] På hur många ben går ett djur som är bipedalt? | 0) Sex / 1) Åtta / 2) Två / 3) Fyra
+vete-0082 [Ändelsen avslöjar] Vilken ändelse har de vetenskapliga namnen på djurfamiljer? | 0) -idae / 1) -saurus / 2) -aceae / 3) -logia
+vete-0083 [Längst ner] Vilka hittar man oftast längst ner i en näringspyramid? | 0) Gräsätarna / 1) Asätarna / 2) Rovdjuren / 3) Växterna
+vete-0084 [Livets legobitar] Vad är alla levande varelser uppbyggda av? | 0) Ben / 1) Blod / 2) Blad / 3) Celler
+vete-0085 [Darwins sista bok] Vilka djur handlade Charles Darwins allra sista bok om? | 0) Daggmaskar / 1) Finkar / 2) Elefanter / 3) Bin
+vete-0086 [Darwin som ung] Vad ville Charles Darwins far att sonen skulle bli när läkarstudierna gick dåligt? | 0) Advokat / 1) Präst / 2) Sjökapten / 3) Bonde
+vete-0087 [Tur och retur] Hur lång blev resan jorden runt som gjorde den unge Charles Darwin känd som naturforskare? | 0) Fem månader / 1) Tolv år / 2) Fem år / 3) Ett år
+vete-0088 [Darwin till bords] Vad gjorde besättningen på Darwins resa med sköldpaddorna de tog ombord? | 0) Tränade dem som husdjur / 1) Gav dem till drottningen / 2) Sålde dem i Chile / 3) Åt upp dem
+vete-0089 [Livet från ovan] Vad går hypotesen panspermi ut på? | 0) Livet kom till jorden från rymden / 1) Livet uppstod i en vulkan / 2) Alla djur härstammar från fiskar / 3) Växterna var först på land
+vete-0090 [Flest arter] Till vilken djurstam hör omkring 80 procent av alla beskrivna djurarter? | 0) Blötdjur / 1) Leddjur / 2) Ryggradsdjur / 3) Nässeldjur
+vete-0091 [Ordets rötter] Vad betyder det grekiska ordet oikos, som ligger bakom ordet ekologi? | 0) Balans / 1) Skog / 2) Hushåll / 3) Vatten
+vete-0092 [Vem äter vem?] Vad bildas av flera näringskedjor som hänger ihop? | 0) En näringsväv / 1) En nisch / 2) En art / 3) En näringslösning
+vete-0093 [Goda grannar] Vad kallas det när två arter lever nära ihop och båda tjänar på det? | 0) Predation / 1) Konkurrens / 2) Mutualism / 3) Parasitism
+vete-0094 [Objudna gäster] Vad kunde en så kallad parasit vara i antikens Grekland? | 0) En läkare / 1) En skådespelare / 2) En fånge / 3) En middagsgäst
+vete-0095 [Gift på tallriken] Vilka djur drabbas oftast värst när miljögifter samlas i kroppen? | 0) Insekter / 1) Rovdjur / 2) Maskar / 3) Gräsätare
+vete-0096 [Miljöklassiker] Varför är det tyst i miljöboken Tyst vår från 1962? | 0) Fabrikerna står stilla / 1) Snön ligger kvar / 2) Människorna har flyttat / 3) Fåglarna har dött
+vete-0097 [Jorden som en kropp] Vem lade fram gaiahypotesen, att jorden fungerar som ett självreglerande system? | 0) Jacques Cousteau / 1) James Lovelock / 2) Stephen Hawking / 3) Richard Dawkins
+vete-0098 [Instängda] Vad började snart ta slut för de åtta som 1991 stängdes in i den konstgjorda världen Biosphere 2? | 0) Syret / 1) Vattnet / 2) Värmen / 3) Ljuset
+vete-0099 [Pang i luften] Vilket väderfenomen hjälper till att göra luftens kväve användbart för växter? | 0) Hagel / 1) Dimma / 2) Åskväder / 3) Regnbåge
+vete-0100 [I köttaffären] Vad lade Francesco Redi i glaskolvarna i sitt berömda experiment från 1668? | 0) Kött / 1) Jord / 2) Mjölk / 3) Frukt
+vete-0101 [Så trodde man förr] Vad trodde man länge uppstod av sig självt i ruttnande kött? | 0) Råttor / 1) Ormar / 2) Fluglarver / 3) Svampar
+vete-0102 [Bland skelett] Vad heter skydds- och bärverket som insekter och kräftor har på utsidan av kroppen? | 0) Kapsid / 1) Kloroplast / 2) Endoskelett / 3) Exoskelett
+vete-0103 [Ring klocka] Vad började Pavlovs hundar göra så fort de hörde klockan? | 0) Skälla / 1) Dregla / 2) Somna / 3) Springa
+vete-0104 [På gården] Vilka på 1700-talets gårdar sades slippa smittkoppor, något som ledde till det första vaccinet? | 0) Barnmorskorna / 1) Fåraherdarna / 2) Smederna / 3) Mjölkpigorna
+vete-0105 [På universitetet] Vad kallas det när en doktorand försvarar sin avhandling inför publik? | 0) Promotion / 1) Installation / 2) Disputation / 3) Examination
+vete-0106 [Ogräs med karriär] Vad är det lilla ogräset backtrav mest känt för? | 0) Forskarnas favoritväxt / 1) Den dyraste kryddan / 2) Världens giftigaste växt / 3) Den högsta örten
+vete-0107 [Genomskinligt] Varför är zebrafiskens embryon så användbara i forskningen? | 0) De lyser rött / 1) De är genomskinliga / 2) De behöver inget vatten / 3) De är mycket stora
+vete-0108 [På universitetet] Vad gör en doktorand traditionellt med sin avhandling före disputationen vid svenska universitet? | 0) Spikar upp den / 1) Bränner den / 2) Läser upp den i radio / 3) Gräver ner den
+vete-0109 [På universitetet] Vad kallas den som ska granska avhandlingen kritiskt och fråga ut författaren vid en disputation? | 0) Rektor / 1) Dekan / 2) Opponent / 3) Handledare
+vete-0110 [Rätt klädd] Varför har forskare labbrock på sig i laboratoriet? | 0) Den visar deras titel / 1) Den håller dem varma / 2) Den gör dem osynliga för djur / 3) Den skyddar hud och kläder
+vete-0111 [Evigt liv] Vad gör en taxidermist? | 0) Undersöker hud / 1) Stoppar upp djur / 2) Sköter växthus / 3) Räknar skatt
+vete-0112 [Biologilektion] Vad betyder de latinska orden bakom ordet dissektion? | 0) Sova djupt / 1) Titta noga / 2) Skära isär / 3) Rita av
+vete-0113 [I labbet] Vilket av dessa djur används allra mest i djurförsök? | 0) Hästar / 1) Katter / 2) Apor / 3) Möss
+vete-0114 [Hoprullat] Ungefär hur lång blir människans DNA-molekyl om man sträcker ut den? | 0) 2 millimeter / 1) 2 meter / 2) 2 centimeter / 3) 200 meter
+vete-0115 [Livets trappa] Vilken del av DNA liknar trappstegen om man tänker sig molekylen som en spiraltrappa? | 0) Kvävebaserna / 1) Sockret / 2) Proteinerna / 3) Fosfatet
+vete-0116 [Cellens kokbok] Vad är en gen ett slags recept på? | 0) Fett / 1) Protein / 2) Vitamin / 3) Socker
+vete-0117 [Runt och runt] Vad är det som driver vattnets kretslopp? | 0) Solen / 1) Vinden / 2) Jordens rotation / 3) Månen
+vete-0118 [Släktens vetenskap] Vad kallas vetenskapen om hur egenskaper går i arv? | 0) Genealogi / 1) Geografi / 2) Geologi / 3) Genetik
+vete-0119 [Varm eller kall?] Vilka av dessa djur är jämnvarma och håller samma kroppstemperatur året om? | 0) Grodor / 1) Ödlor / 2) Fåglar / 3) Hajar
+vete-0120 [Farliga färger] Varför är getingar randiga i gult och svart? | 0) För att gömma sig / 1) För att varna fiender / 2) För att hålla värmen / 3) För att locka blommor
+vete-0121 [I trädgården] Vad handlar pomologi om? | 0) Frukt / 1) Potatis / 2) Tomtar / 3) Rosor
+vete-0122 [Åtta ben] Vilka djur är föremål för araknologi? | 0) Skalbaggar / 1) Bläckfiskar / 2) Spindeldjur / 3) Kräftdjur
+vete-0123 [Kryp för kryp] Vad studerar en forskare inom myrmekologi? | 0) Myrar / 1) Maskar / 2) Musslor / 3) Myror
+vete-0124 [Är vi ensamma?] Vad letar astrobiologer efter kunskap om? | 0) Växter i öknen / 1) Stjärntecken / 2) Djur på nätterna / 3) Liv i universum
+vete-0125 [Årets gång] Vad studerar man inom fenologi? | 0) Skallens form / 1) Naturens årstidsväxlingar / 2) Fåglars ägg / 3) Fönens historia
+vete-0126 [Tidens biologi] Vad undersöker kronobiologer hos levande varelser? | 0) Hörselns gränser / 1) Släktskap / 2) Inre rytmer / 3) Hudens färg
+vete-0127 [På djupt vatten] Var lever de organismer som en marinbiolog forskar om? | 0) I havet / 1) I öknen / 2) I grottor / 3) I trädkronor
+vete-0128 [Pyttesmått] Vad är minst av dessa? | 0) Ett virus / 1) En jästcell / 2) En äggcell / 3) En bakterie
+vete-0129 [I en nypa jord] Ungefär hur många bakterier finns det i genomsnitt i ett gram jord? | 0) 4 000 / 1) 400 / 2) 40 miljoner / 3) 40 000
+vete-0130 [Bränsle] Vad behöver våra celler tillsammans med druvsocker för att få energi i cellandningen? | 0) Kväve / 1) Helium / 2) Koldioxid / 3) Syre
+vete-0131 [Dubbelt upp] Hur uppstår enäggstvillingar? | 0) Ett ägg befruktas två gånger / 1) Ett befruktat ägg delar sig / 2) Två ägg befruktas / 3) Två ägg växer ihop
+vete-0132 [Hårstrå på brottsplatsen] Vilket ämne från kroppen används för att ta fram ett genetiskt fingeravtryck? | 0) Fett / 1) Keratin / 2) Svett / 3) DNA
+vete-0133 [Bättre skörd] Vad kallas det när människan förbättrar odlade växter på samma sätt som man avlar djur? | 0) Växtpressning / 1) Växelbruk / 2) Växtförädling / 3) Växtföljd
+vete-0134 [Liten flygare] Vad betyder namnet Drosophila, bananflugornas släkte, på grekiska? | 0) Snabbvinge / 1) Daggälskare / 2) Bananvän / 3) Fruktätare
+vete-0135 [En millimeter kändis] Vad är C. elegans, som flera nobelpristagare har forskat på? | 0) En rundmask / 1) En orkidé / 2) En fjäril / 3) En apa
+vete-0136 [Stort fotavtryck] Vad mäter ett ekologiskt fotavtryck? | 0) Hur tungt vi trampar på växter / 1) Hur mycket vi går / 2) Hur mycket resurser vi förbrukar / 3) Hur många djur vi har
+vete-0137 [Efter branden] Vad kallas det när växter och djur steg för steg kommer tillbaka efter en skogsbrand? | 0) Evolution / 1) Succession / 2) Migration / 3) Erosion
+vete-0138 [Fel ingen annan ser] Vad kallas det när en forskare hittar på eller förvränger sina resultat? | 0) Forskningsfusk / 1) Forskningsbias / 2) Forskningsfel / 3) Forskningsfusion
+vete-0139 [Linnés trädgård] Vad kunde man se på Carl von Linnés särskilda blomsterrabatt i Uppsala? | 0) Vilken månad det var / 1) Vart norr låg / 2) Hur varmt det var / 3) Vad klockan var
+vete-0140 [Modell för en art] Vem anses vara typexemplaret, själva förebilden, för arten Homo sapiens? | 0) Charles Darwin / 1) Aristoteles / 2) Carl von Linné / 3) Leonardo da Vinci
+vete-0141 [Kärlek i släkten] Vad var Emma Wedgwood för Charles Darwin innan hon blev hans fru? | 0) Hans granne / 1) Hans kusin / 2) Hans lärare / 3) Hans sekreterare
+vete-0142 [Stort ord] Vilket ord för den som inte tar ställning i gudsfrågan myntade biologen Thomas Henry Huxley? | 0) Humanism / 1) Ateism / 2) Deism / 3) Agnosticism
+vete-0143 [Tyg och linser] Vad handlade Antonie van Leeuwenhoek med innan han blev berömd för sina mikroskop? | 0) Tyger / 1) Tulpaner / 2) Ost / 3) Fisk
+vete-0144 [Skarpa ögon] Vad är ett elektronmikroskop bättre på än ett vanligt mikroskop? | 0) Att visa mindre saker / 1) Att visa färger / 2) Att väga prover / 3) Att filma levande djur
+vete-0145 [Lägg under linsen] Vad kallas den lilla glasskivan som man lägger provet på i ett mikroskop? | 0) Okular / 1) Prisma / 2) Objektglas / 3) Brännglas
+vete-0146 [Livets lära] Vad handlar biologi om? | 0) Gamla språk / 1) Levande organismer / 2) Jordens inre / 3) Stjärnor
+vete-0147 [Hör dit] Vilket av dessa ämnen är en naturvetenskap? | 0) Lingvistik / 1) Historia / 2) Juridik / 3) Kemi
+vete-0148 [I flock] Vilken är den främsta fördelen för små fiskar med att simma i stim? | 0) De hör bättre / 1) De håller sig varma / 2) De äts mer sällan upp / 3) De simmar rakare
+vete-0149 [Hårda fakta] Varför hittar man så ofta skal och ben men sällan hud bland fossilen? | 0) Mjuka delar förstenas sällan / 1) Urtidsdjuren saknade hud / 2) Huden äts av maskar i berget / 3) Hud löses upp av solljus
+vete-0150 [På matbordet] Vad består den levande kulturen i en surdeg av, förutom jäst? | 0) Alger / 1) Mjölksyrabakterier / 2) Mögel / 3) Virus
+vete-0151 [På matbordet] Vad förvandlar mjölk till yoghurt? | 0) Löpe / 1) Mögel / 2) Jäst / 3) Bakterier
+vete-0152 [Pensel i osten] Vad betyder det latinska ord som har gett penicillinet och dess mögelsvamp namn? | 0) Räddning / 1) Bröd / 2) Pensel / 3) Medicin
+vete-0153 [Farsot] Vad betyder de grekiska orden bakom epidemi? | 0) Stor feber / 1) Bland folket / 2) Över natten / 3) Dålig luft
+vete-0154 [Smittad men frisk] Vad kallas tiden från att man smittas tills man blir sjuk? | 0) Inkubationstid / 1) Halveringstid / 2) Reaktionstid / 3) Karantän
+vete-0155 [Uppvärmning] Varför pastöriserar man mjölk? | 0) För att göra den vitare / 1) För att den ska skumma / 2) För att ta bort fettet / 3) För att döda bakterier
+vete-0156 [Sjuka kor] Vad är det som orsakar galna ko-sjukan? | 0) Ett virus / 1) Ett felveckat protein / 2) En svamp / 3) En parasit
+vete-0157 [Många svar] Vad kallas en undersökning där många personer får svara på samma frågor? | 0) Enkät / 1) Experiment / 2) Fallstudie / 3) Intervju
+vete-0158 [Ord för ord] Vad kallas ett exakt återgivande av vad någon annan har sagt eller skrivit? | 0) Sammanfattning / 1) Referat / 2) Citat / 3) Recension
+vete-0159 [Samma art?] Vad ska två djur kunna få tillsammans för att räknas till samma art, enligt den vanligaste regeln? | 0) Samma läte / 1) Tvillingar / 2) Samma päls / 3) Fertil avkomma
+vete-0160 [Tack, gröna vänner] Vad ger växterna oss som djur och människor inte skulle klara sig utan? | 0) Syre / 1) Koldioxid / 2) Salt / 3) Kväve
+vete-0161 [Gammal metod] Varför håller sig saltat kött länge? | 0) Saltet stänger ute ljuset / 1) Saltet gör köttet kallt / 2) Saltet dödar flugor / 3) Bakterier trivs inte i salt
+vete-0162 [Från A till K] Varför måste vi få i oss vitaminer genom maten? | 0) De ger maten färg / 1) De gör maten mjuk / 2) Kroppen kan inte göra nog själv / 3) De smakar gott
+vete-0163 [Lånat organ] Från vilket djur kom njuren som kirurger i New York 2021 lät arbeta i en människa? | 0) Hund / 1) Gris / 2) Får / 3) Schimpans
+vete-0164 [För gammalt] Ungefär hur gamla fynd klarar kol-14-metoden som mest? | 0) 6 miljoner år / 1) 60 000 år / 2) 600 år / 3) 600 miljoner år
+vete-0165 [Bakteriegelé] Vad utvinner man agar ur, gelén som bakterier odlas på i laboratorier? | 0) Ben / 1) Potatis / 2) Kåda / 3) Alger
+vete-0166 [Blått eller rött?] Från vilket land kom Hans Christian Gram, som lärde världen att sortera bakterier genom att färga dem? | 0) Finland / 1) Tyskland / 2) Danmark / 3) Norge
+vete-0167 [Kroppsvarmt] Vid vilken temperatur växer de flesta sjukdomsalstrande bakterier bäst? | 0) 37 grader / 1) 4 grader / 2) 20 grader / 3) 80 grader
+vete-0168 [Naturens egna vakter] Vad menas med biologisk bekämpning? | 0) Gift sprutas från flygplan / 1) Djur jagas med hund / 2) Ogräs dras upp för hand / 3) Skadegörare hejdas av andra levande varelser
+vete-0169 [Pappalösa] Vilka hos bin och myror kommer ur ägg som inte har befruktats? | 0) Hanarna / 1) Drottningarna / 2) Soldaterna / 3) Arbetarna
+vete-0170 [Som ny] Vilket av dessa djur kan återskapa förlorade delar av sin kropp? | 0) Mus / 1) Geting / 2) Plattmask / 3) Skata
+vete-0171 [Snorigt] Vad är det som gör att man blir förkyld? | 0) Kalla fötter / 1) Ett virus / 2) En bakterie / 3) Drag från fönstret
+vete-0172 [Bästa skyddet] Vad är det främsta sättet att skydda sig mot förkylning? | 0) Tvätta händerna / 1) Dricka te / 2) Ha varm mössa / 3) Äta vitlök
+vete-0173 [Egen mat] Vilka av dessa kan göra sin egen mat med hjälp av solljus? | 0) Daggmaskar / 1) Svampar / 2) Fåglar / 3) Gröna växter
+vete-0174 [Dammbyggare] Vilket djur kallas en ekosystemingenjör för att det formar om hela naturen runt sig? | 0) Ekorre / 1) Igelkott / 2) Bäver / 3) Räv
+vete-0175 [Långt innan djuren] Hur såg livet på jorden ut för tre miljarder år sedan? | 0) Det fanns bara träd / 1) Det var bara mikroskopiskt / 2) Det fanns små dinosaurier / 3) Det fanns stora fiskar
+vete-0176 [Oväntad släkting] Vilka är svamparna närmast släkt med? | 0) Växterna / 1) Algerna / 2) Bakterierna / 3) Djuren
+vete-0177 [Näbb på räls] Vilken fågels näbb inspirerade formen på det japanska snabbtåget Shinkansen? | 0) Kungsfiskarens / 1) Tranans / 2) Tukanens / 3) Hackspettens
+vete-0178 [Lära av naturen] Vilka fåglar studerade bröderna Wright när de skulle bygga flygplan? | 0) Måsar / 1) Svanar / 2) Duvor / 3) Örnar
+vete-0179 [Ingen slump] Vad betyder det att ett forskningsresultat är statistiskt signifikant? | 0) Det är fel uträknat / 1) Det beror troligen inte på slumpen / 2) Det är helt säkert sant / 3) Det är mycket viktigt
+vete-0180 [Färgglad verkan] Vad hos en verkningslös placebotablett kan påverka hur bra den tycks hjälpa? | 0) Färgen / 1) Vikten på burken / 2) Årstiden / 3) Tillverkningslandet
+vete-0181 [Alla varianter] Vad kallas alla genvarianter som finns i en population tillsammans? | 0) Genom / 1) Genkarta / 2) Genpool / 3) Genbank
+vete-0182 [Få kvar] Vad händer med arvsmassan i en art där nästan alla individer har dött? | 0) Den slutar gå i arv / 1) Den byts ut helt / 2) Den blir längre / 3) Den blir mindre varierad
+vete-0183 [Starkast överlever] Vad har en bakterie som är antibiotikaresistent? | 0) Förmåga att flyga / 1) Motståndskraft mot medicinen / 2) Extra många celler / 3) En ovanlig färg
+vete-0184 [Träningsläger] Vad i kroppen tränas upp av ett vaccin? | 0) Immunförsvaret / 1) Hörseln / 2) Matsmältningen / 3) Musklerna
+vete-0185 [Lite av varje] Vad kallas med ett gemensamt ord djur som mulan, som har föräldrar av två olika arter? | 0) Mutanter / 1) Parasiter / 2) Hybrider / 3) Kloner
+vete-0186 [Kort signatur] Vilken bokstav efter ett växtnamn visar att det var Carl von Linné som namngav arten? | 0) S / 1) V / 2) C / 3) L
+vete-0187 [Ett otåligt barn] Vad fick Carl von Linné i handen som liten när ingenting annat kunde trösta honom? | 0) En fjäril / 1) En blomma / 2) En sten / 3) En sockerbit
+vete-0188 [Resekassan] Hur betalade Alfred Russel Wallace en del av sina forskningsresor? | 0) Han målade porträtt / 1) Han spelade kort / 2) Han skrev deckare / 3) Han sålde exotiska djur
+vete-0189 [Äcklig guldgruva] Var fann en ung schweizisk forskare de celler ur vilka DNA utvanns för första gången? | 0) I en myrstack / 1) På använda bandage / 2) På en gammal ost / 3) I sitt eget hår
+vete-0190 [Två i ett] Vad utmärker en hermafrodit? | 0) Den är både hona och hane / 1) Den föds två gånger / 2) Den har två huvuden / 3) Den lever både på land och i vatten
+vete-0191 [Inuti skalet] Vad är det levande lilla anlaget inuti ett frö? | 0) En spor / 1) En zygot / 2) Ett embryo / 3) En pollenslang
+vete-0192 [Dåliga grannar] Varför bör affärer inte ställa snittblommor bredvid äpplen? | 0) Äpplena avger en gas / 1) Doften gör äpplena sura / 2) Äpplena drar till sig bin / 3) Blommorna färgar äpplena
+vete-0193 [Utan frön] Vad sprider sig mossor med? | 0) Lökar / 1) Kottar / 2) Frön / 3) Sporer
+vete-0194 [I fickan på biologen] Vad kallas det lilla starka förstoringsglas som biologer ofta har med sig ut i fält? | 0) Kikare / 1) Prisma / 2) Lupp / 3) Okular
+vete-0195 [På universitetet] Vilken titel har de högst utbildade lärarna vid ett universitet? | 0) Lektor / 1) Professor / 2) Doktorand / 3) Adjunkt
+vete-0196 [På universitetet] Vad betyder det latinska universitas, som ordet universitet kommer från? | 0) Högsta / 1) Helhet / 2) Lärdom / 3) Stjärnhimmel
+vete-0197 [Vanligast av alla] Vilken är den vanligaste infektionssjukdomen hos människor? | 0) Halsfluss / 1) Malaria / 2) Förkylning / 3) Mässling
+vete-0198 [Mätbar berömmelse] Vad räknar man för att mäta hur inflytelserik en vetenskaplig tidskrift är? | 0) Hur ofta artiklarna citeras / 1) Hur gammal den är / 2) Hur dyr den är / 3) Hur många sidor den har
+vete-0199 [Möss och människor] Varför kan försök på flugor och möss lära oss något om människan? | 0) De äter samma mat som vi / 1) De bor i våra hus / 2) De blir lika gamla som vi / 3) Allt liv har samma ursprung
+vete-0200 [År efter år] Vad utmärker en longitudinell studie? | 0) Samma personer följs länge / 1) Den har mycket långa frågor / 2) Den görs på flera språk / 3) Deltagarna är långa
+vete-0201 [På djupet] Vad kallas det när forskare undersöker ett enda fall mycket noga? | 0) Blindtest / 1) Metaanalys / 2) Fallstudie / 3) Stickprov
+vete-0202 [Släktforskning] Vad visar ett kladogram? | 0) Hur snabbt celler växer / 1) Hur arter är släkt / 2) Hur växter doftar / 3) Hur djur låter
+vete-0203 [Från stort till smått] Vilken av dessa grupper i djurens och växternas systematik är minst? | 0) Familj / 1) Ordning / 2) Klass / 3) Släkte
+vete-0204 [Rak i ryggen] Vad betyder namnet på människoarten Homo erectus? | 0) Den lilla människan / 1) Den starka människan / 2) Den kloka människan / 3) Den upprätta människan
+vete-0205 [Första kockarna] Vad började Homo erectus använda när de lagade mat? | 0) Eld / 1) Kokkärl / 2) Ugn av lera / 3) Salt
+vete-0206 [Vad heter det?] Vad betyder släktnamnet Australopithecus? | 0) Trädklättrare / 1) Australiensare / 2) Sydapa / 3) Gammal människa
+vete-0207 [Djupt fynd] Var i Sydafrika upptäcktes den utdöda människoarten Homo naledi år 2013? | 0) På en strand / 1) I en grotta / 2) I en gruva / 3) I en öken
+vete-0208 [Sista måltiden] Vad har man hittat i magarna på infrusna mammutar? | 0) Bär / 1) Fisk / 2) Gräs / 3) Bark från ekar
+vete-0209 [Överlevnadskonst] Vad kan vissa bakterier omvandla sig till för att klara torka och hetta? | 0) Sporer / 1) Kristaller / 2) Virus / 3) Frön
+vete-0210 [Utan mun] Hur äter en amöba? | 0) Den suger genom ett rör / 1) Den tuggar med tänder / 2) Den slickar i sig / 3) Den omsluter maten
+vete-0211 [Jättar i havet] Ungefär hur långa kan de största brunalgerna bli? | 0) 600 meter / 1) 60 meter / 2) 60 centimeter / 3) 6 meter
+vete-0212 [Med strömmen] Vad betyder det grekiska ordet planktos, som gett oss ordet plankton? | 0) Mycket liten / 1) Kringdrivande / 2) Havets mat / 3) Osynlig
+vete-0213 [Stort men viljelöst] Vilka djur räknas oftast som plankton, trots att man kan se dem tydligt? | 0) Krabbor / 1) Sälar / 2) Maneter / 3) Sjöstjärnor
+vete-0214 [Slemmigt samarbete] Vad kallas den skyddande hinna som bakterier bygger upp tillsammans? | 0) Biofilm / 1) Biomassa / 2) Biotop / 3) Biosfär
+vete-0215 [Tillaga väl] Vad klarar salmonellabakterier inte av? | 0) Att djupfrysas / 1) Att vara i en djurtarm / 2) Att ligga på en skärbräda / 3) Mer än 70 graders värme
+vete-0216 [Riken i naturen] Vilket naturens rike räknade man förr med utöver växtriket och djurriket? | 0) Mineralriket / 1) Eldriket / 2) Vattenriket / 3) Himmelriket
+vete-0217 [Pris till andra] Vilket svenskt vetenskapspris belönar ämnen som Nobelpriset inte täcker, som ekologi och astronomi? | 0) Augustpriset / 1) Crafoordpriset / 2) Abelpriset / 3) Polarpriset
+vete-0218 [Koll på läget] Vad är den stora skillnaden mellan att tämja och att domesticera ett djur? | 0) Domesticering gäller bara fiskar / 1) Tämjning tar längre tid / 2) Tämjning görs bara i djurparker / 3) Domesticering ändrar hela arten
+vete-0219 [Borta här, kvar där] Vad menas med att en art är nationellt utdöd? | 0) Den finns bara i djurparker / 1) Den är utrotad i hela världen / 2) Den finns kvar i andra länder / 3) Den är nationaldjur
+vete-0220 [Mamma och pappa] Hur stor del av sina kromosomer får ett barn från sin mamma? | 0) En fjärdedel / 1) Alla / 2) En tiondel / 3) Hälften
+vete-0221 [Det sitter i generna] Vilken av dessa saker bestäms av de gener man ärver? | 0) Ögonfärgen / 1) Efternamnet / 2) Frisyren / 3) Modersmålet
+vete-0222 [Exakt likadan] Vad är en klon? | 0) En blandning av två arter / 1) Ett utdött djur / 2) En genetisk kopia / 3) En ovanlig sjukdom
+vete-0223 [Sakta men säkert] Vad kallas det när arter förändras och utvecklas under många generationer? | 0) Migration / 1) Evolution / 2) Revolution / 3) Rotation
+vete-0224 [Småttingar] Vad har alla mikroorganismer gemensamt? | 0) De syns inte utan hjälpmedel / 1) De lever bara i vatten / 2) De har sex ben / 3) De gör oss alltid sjuka
+vete-0225 [Objuden gäst] Vilket av dessa djur är en parasit? | 0) Humlan / 1) Gräshoppan / 2) Daggmasken / 3) Loppan
+vete-0226 [Mikroskopiska byggare] Vad är ett korallrev uppbyggt av? | 0) Gamla snäckor / 1) Stelnad lava / 2) Skelett av små djur / 3) Hårdnad sand
+vete-0227 [Prickig en gång] Varför får man oftast vattkoppor bara en gång i livet? | 0) Viruset dör ut varje år / 1) Kroppen blir immun / 2) Vuxna har för få celler / 3) Huden blir tjockare
+vete-0228 [Under jorden] Vilka två uppgifter har en växts rot? | 0) Andas och lukta / 1) Hålla fast och suga upp / 2) Lysa och värma / 3) Blomma och sätta frö
+vete-0229 [Från vilt till tamt] Vilket av dessa djur har människan gjort till husdjur genom avel under tusentals år? | 0) Häst / 1) Giraff / 2) Flodhäst / 3) Zebra
+vete-0230 [Levande eller död?] Vilket av dessa måste ha hjälp av en värd för att kunna föröka sig? | 0) Jäst / 1) Maskros / 2) Alg / 3) Virus
+vete-0231 [Kryp i nätet] Vilken nytta gör spindlar för oss människor? | 0) De renar vatten / 1) De pollinerar äppelträd / 2) De äter mygg och flugor / 3) De gör jorden lucker
+vete-0232 [Testa själv] Vad kallas det när en forskare prövar om en idé stämmer under ordnade former? | 0) Föreläsning / 1) Diskussion / 2) Konferens / 3) Experiment
+vete-0233 [Mikrober på jobbet] Vad studerar en mikrobiolog? | 0) Bakterier och andra småliv / 1) Människans öron / 2) Små stenar / 3) Små fåglar
+vete-0234 [Jämför och se] Vad behöver ett bra test av en ny medicin förutom en grupp som får medicinen? | 0) En åldersgrupp / 1) En arbetsgrupp / 2) En kontrollgrupp / 3) En yrkesgrupp
+vete-0235 [Rovdjur på vego] Vilket djur räknas som rovdjur men äter nästan bara växter? | 0) Vargen / 1) Jättepandan / 2) Uttern / 3) Tigern
+vete-0236 [Vad trodde folk?] Vad trodde man före bakteriernas upptäckt ofta spred sjukdomar som pest? | 0) För mycket sömn / 1) Dålig luft / 2) Månens faser / 3) Kallt vatten
+vete-0237 [Forskarstaden] I vilken stad ligger Pasteurinstitutet? | 0) Paris / 1) Genève / 2) Wien / 3) Bryssel
+vete-0238 [Trädgårdstrick] Hur kan man få flera sorters äpplen på ett och samma träd? | 0) Genom gödsling / 1) Genom gallring / 2) Genom ympning / 3) Genom beskärning
+vete-0239 [Rädd för vatten] Varför kallades rabies förr vattuskräck? | 0) Den botas med bad / 1) Den smittar genom brunnar / 2) Den drabbar bara sjömän / 3) Den sjuke kan inte svälja
+vete-0240 [Yrkesval] Vad är en zoologs forskningsområde? | 0) Djur / 1) Sömn / 2) Solen / 3) Zoner
+vete-0241 [Vem är vem?] Vad skiljer djur från både växter och svampar? | 0) De består av celler / 1) De behöver vatten / 2) De har arvsmassa / 3) De har muskler och nerver
+vete-0242 [Till toasten] Vad är fiskrom egentligen? | 0) Lever / 1) Mjölke / 2) Ägg / 3) Små räkor
+vete-0243 [Fem sinnen räcker inte] Med vilket instrument kan man se en enskild cell? | 0) Periskop / 1) Mikroskop / 2) Stetoskop / 3) Teleskop
+vete-0244 [Räkna celler] Hur många celler blir det av en när den delar sig på vanligt sätt? | 0) Tre / 1) Två / 2) Tio / 3) Fem
+vete-0245 [Ensam i början] Hur många celler består en ny människa av precis efter befruktningen? | 0) En / 1) Två / 2) Tusen / 3) Hundra
+vete-0246 [Isolerad] Varför sätts människor eller djur i karantän? | 0) De har fyllt fyrtio år / 1) De ska vila sig / 2) De kan bära på smitta / 3) De ska vägas
+vete-0247 [På universitetet] Vad måste man skriva för att bli doktor i till exempel historia eller fysik? | 0) En dagbok / 1) En krönika / 2) En roman / 3) En avhandling
+vete-0248 [Tomt piller] Vilken verksam medicin innehåller en placebotablett? | 0) En dubbel dos / 1) Lite penicillin / 2) Ingen alls / 3) Bara värktablett
+vete-0249 [På bondgården] Vilket av dessa djur är allätare, precis som människan? | 0) Fåret / 1) Hästen / 2) Kon / 3) Grisen
+vete-0250 [När två blir ett] Vad är det som förenas vid en befruktning? | 0) Två nervceller / 1) Två könsceller / 2) Två blodceller / 3) Två hudceller

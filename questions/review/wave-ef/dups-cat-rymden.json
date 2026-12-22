@@ -1,0 +1,271 @@
+{
+ "duplicates": [
+  {
+   "keep": "rymd-0125",
+   "drop": "rymf-0222",
+   "note": "Herschel musiker före astronomin"
+  },
+  {
+   "keep": "rymc-0241",
+   "drop": "rymf-0029",
+   "note": "vattenkylt underställ i rymddräkten"
+  },
+  {
+   "keep": "ryma-0026",
+   "drop": "ryme-0157",
+   "note": "lufttrycket vid Venus yta"
+  },
+  {
+   "keep": "rymc-0004",
+   "drop": "rymf-0027",
+   "note": "storleken på Sputnik 1"
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "rymb-0174",
+   "because_of": "ryme-0231",
+   "note": "frågan nämner att Dawn for till Vesta och Ceres"
+  },
+  {
+   "reword": "ryme-0042",
+   "because_of": "vrl-0130",
+   "note": "nämner Plutos måne Charon"
+  },
+  {
+   "reword": "ryme-0043",
+   "because_of": "vrl-0130",
+   "note": "nämner Charon vid Pluto"
+  },
+  {
+   "reword": "ryme-0044",
+   "because_of": "vrl-0130",
+   "note": "nämner Pluto och månen Charon"
+  },
+  {
+   "reword": "ryme-0043",
+   "because_of": "ryma-0109",
+   "note": "anger 1978 för upptäckten av Charon"
+  },
+  {
+   "reword": "ryme-0056",
+   "because_of": "ryma-0171",
+   "note": "japansk sond kom till Itokawa"
+  },
+  {
+   "reword": "ryme-0074",
+   "because_of": "ryma-0114",
+   "note": "Piazzi upptäckte Ceres"
+  },
+  {
+   "reword": "ryme-0054",
+   "because_of": "ryma-0113",
+   "note": "räknar upp Ceres först"
+  },
+  {
+   "reword": "ryme-0077",
+   "because_of": "vet-0150",
+   "note": "säger att Pluto förlorade planetstatus"
+  },
+  {
+   "reword": "ryme-0078",
+   "because_of": "ryma-0112",
+   "note": "Dysnomia är Eris måne"
+  },
+  {
+   "reword": "ryme-0048",
+   "because_of": "vrl-0129",
+   "note": "New Horizons flög förbi Pluto 2015"
+  },
+  {
+   "reword": "ryme-0245",
+   "because_of": "vrl-0129",
+   "note": "New Horizons mot Pluto"
+  },
+  {
+   "reword": "rymf-0190",
+   "because_of": "vrl-0131",
+   "note": "Clyde Tombaugh upptäckte Pluto"
+  },
+  {
+   "reword": "ryme-0001",
+   "because_of": "vet-0061",
+   "note": "nämner vulkanerna på Io"
+  },
+  {
+   "reword": "ryme-0003",
+   "because_of": "vet-0061",
+   "note": "nämner utbrottsmoln på Io"
+  },
+  {
+   "reword": "ryme-0010",
+   "because_of": "ryma-0069",
+   "note": "havet under isen på Europa"
+  },
+  {
+   "reword": "ryme-0018",
+   "because_of": "ryma-0086",
+   "note": "kallar Japetus tvåfärgad"
+  },
+  {
+   "reword": "ryme-0028",
+   "because_of": "ryme-0027",
+   "note": "säger att Ithaca Chasma är en kanjon"
+  },
+  {
+   "reword": "ryme-0033",
+   "because_of": "ryma-0083",
+   "note": "nämner sjöarna på Titan"
+  },
+  {
+   "reword": "ryme-0229",
+   "because_of": "ryma-0083",
+   "note": "nämner sjöar på Titan"
+  },
+  {
+   "reword": "ryme-0039",
+   "because_of": "vrl-0122",
+   "note": "Triton är Neptunus största måne"
+  },
+  {
+   "reword": "ryme-0070",
+   "because_of": "ryma-0143",
+   "note": "Oumuamua första kroppen från annan stjärna"
+  },
+  {
+   "reword": "ryme-0083",
+   "because_of": "ryma-0052",
+   "note": "Valles Marineris dalgång på Mars"
+  },
+  {
+   "reword": "ryme-0100",
+   "because_of": "ryma-0020",
+   "note": "Merkurius jättekrater Caloris"
+  },
+  {
+   "reword": "ryme-0109",
+   "because_of": "ryma-0035",
+   "note": "Theia gav upphov till månen"
+  },
+  {
+   "reword": "ryme-0135",
+   "because_of": "vrl-0138",
+   "note": "Oorts moln omger solsystemet"
+  },
+  {
+   "reword": "ryme-0143",
+   "because_of": "ryma-0099",
+   "note": "Neptunus stora mörka fläck"
+  },
+  {
+   "reword": "ryme-0241",
+   "because_of": "rymc-0109",
+   "note": "Magellan kartlade Venus"
+  },
+  {
+   "reword": "ryme-0241",
+   "because_of": "ryma-0238",
+   "note": "nämner täta molntäcket på Venus"
+  },
+  {
+   "reword": "ryme-0235",
+   "because_of": "rymc-0107",
+   "note": "Messenger vid Merkurius"
+  },
+  {
+   "reword": "ryme-0155",
+   "because_of": "vrl-0119",
+   "note": "Uranus ligger på sidan"
+  },
+  {
+   "reword": "ryme-0172",
+   "because_of": "vrl-0119",
+   "note": "Uranus ligger på sidan"
+  },
+  {
+   "reword": "ryme-0189",
+   "because_of": "vet-0165",
+   "note": "Olympus Mons på Mars"
+  },
+  {
+   "reword": "ryme-0188",
+   "because_of": "vet-0165",
+   "note": "Mars största vulkan Olympens snö"
+  },
+  {
+   "reword": "ryme-0198",
+   "because_of": "ryma-0188",
+   "note": "nämner månens baksida"
+  },
+  {
+   "reword": "rymf-0044",
+   "because_of": "rymc-0127",
+   "note": "nämner rymdhiss från jorden"
+  },
+  {
+   "reword": "rymf-0097",
+   "because_of": "rymc-0128",
+   "note": "kallar Ham rymdschimpans"
+  },
+  {
+   "reword": "rymf-0095",
+   "because_of": "vet-0143",
+   "note": "nämner rymdhunden Lajka"
+  },
+  {
+   "reword": "rymf-0068",
+   "because_of": "rymb-0202",
+   "note": "bil till månen 1971"
+  },
+  {
+   "reword": "rymf-0080",
+   "because_of": "rymb-0154",
+   "note": "guldskivan på Voyager"
+  },
+  {
+   "reword": "rymf-0081",
+   "because_of": "rymb-0154",
+   "note": "guldskivan på Voyager"
+  },
+  {
+   "reword": "rymf-0082",
+   "because_of": "rymb-0154",
+   "note": "Voyagers guldskiva"
+  },
+  {
+   "reword": "rymf-0106",
+   "because_of": "rymf-0105",
+   "note": "titeln Ensam på Mars ger svaret"
+  },
+  {
+   "reword": "rymf-0145",
+   "because_of": "rymb-0099",
+   "note": "nämner Hawkings Kosmos: en kort historik"
+  },
+  {
+   "reword": "ryme-0017",
+   "because_of": "vet-0063",
+   "note": "Titan är Saturnus största måne"
+  },
+  {
+   "reword": "rymf-0220",
+   "because_of": "rymb-0166",
+   "note": "kallar Ingenuity marshelikopter"
+  },
+  {
+   "reword": "ryme-0192",
+   "because_of": "rymb-0165",
+   "note": "Marsbilen Curiosity"
+  },
+  {
+   "reword": "ryme-0193",
+   "because_of": "rymb-0165",
+   "note": "Marsbilen Curiosity"
+  },
+  {
+   "reword": "ryme-0177",
+   "because_of": "vet-0163",
+   "note": "Neptunus upptäcktes 1846"
+  }
+ ]
+}

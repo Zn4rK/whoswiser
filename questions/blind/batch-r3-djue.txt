@@ -1,0 +1,250 @@
+djue-0001 [På savannen] Till vilken grupp av djur hör gnun, som drar fram i väldiga hjordar i Afrika? | 0) Kameldjur / 1) Antiloper / 2) Hästdjur / 3) Svindjur
+djue-0002 [Randigt] Vilken djurfamilj tillhör zebran? | 0) Hjortdjur / 1) Hästdjur / 2) Kameldjur / 3) Oxdjur
+djue-0003 [Långa halsar] Vad äter giraffen helst? | 0) Rötter och knölar / 1) Kort gräs / 2) Löv från träd / 3) Nedfallen frukt
+djue-0004 [Nyfödda] Ungefär hur hög är en nyfödd giraffkalv? | 0) 100 centimeter / 1) 180 centimeter / 2) 60 centimeter / 3) 300 centimeter
+djue-0005 [Stora djur] Hur försvarar sig en struts som blivit inträngd? | 0) Den sparkas / 1) Den spottar / 2) Den nyps med näbben / 3) Den sprutar vätska
+djue-0006 [Äggrekord] Vilka fåglar lägger de största äggen av alla nu levande fåglar? | 0) Pelikaner / 1) Strutsar / 2) Albatrosser / 3) Pingviner
+djue-0007 [Kungligt] Vad har den vuxna lejonhanen men inte honan? | 0) Horn / 1) Fläckar / 2) En man / 3) Kindpåsar
+djue-0008 [Hyenan] Vilka rovdjur är hyenorna närmast släkt med, trots att de liknar hundar? | 0) Björnar och järvar / 1) Kattdjur och manguster / 2) Vargar och rävar / 3) Mårdar och uttrar
+djue-0009 [Överraskande matvanor] Vad lever jordvargen främst av, fast den räknas till hyenorna? | 0) Termiter / 1) Antiloper / 2) As / 3) Fågelägg
+djue-0010 [Målade djur] Vilket afrikanskt djur har ett vetenskapligt namn som betyder målad varg? | 0) Fläckig hyena / 1) Schabrakschakal / 2) Honungsgrävling / 3) Afrikansk vildhund
+djue-0011 [Vilka är släkt?] Vilken djurfamilj hör schakaler till? | 0) Hunddjur / 1) Hyenor / 2) Kattdjur / 3) Mårddjur
+djue-0012 [Jägare] När på dygnet jagar geparden oftast? | 0) Mitt i natten / 1) På dagen / 2) Före gryningen / 3) I skymningen
+djue-0013 [Se upp för ormen] Vilken är Afrikas största giftorm? | 0) Puffadder / 1) Gabonhuggorm / 2) Svart mamba / 3) Egyptisk kobra
+djue-0014 [Farligt möte] Vilken sorts djur är en puffadder? | 0) En rovfågel / 1) En giftorm / 2) En skorpion / 3) En jätteödla
+djue-0015 [Snabel och betar] Vad kallas en vuxen elefanthane? | 0) Hingst / 1) Tjur / 2) Bock / 3) Galt
+djue-0016 [Snabel och betar] Vilket av dessa djur får ungar som kallas kalvar? | 0) Elefant / 1) Lejon / 2) Schimpans / 3) Zebra
+djue-0017 [Noshörningar] Var sitter noshörningens horn fast? | 0) I huden / 1) I överkäken / 2) I näsbenet / 3) I skallbenet
+djue-0018 [Noshörningar] Vad syftar ordet spets på i namnet spetsnoshörning? | 0) Öronens form / 1) Hornens form / 2) Svansens form / 3) Mulens form
+djue-0019 [Övertaget bo] I vilket djurs övergivna bo söker vårtsvinet gärna skydd på natten? | 0) Jordsvinets / 1) Strutsens / 2) Lejonets / 3) Surikatens
+djue-0020 [På menyn] Vad äter det afrikanska jordsvinet mest? | 0) Fågelägg och as / 1) Termiter och myror / 2) Ormar och ödlor / 3) Rötter och frukt
+djue-0021 [Små rovdjur] Vilken familj av smidiga rovdjur tillhör surikaten? | 0) Manguster / 1) Hunddjur / 2) Mårddjur / 3) Halvbjörnar
+djue-0022 [Aporna] Vilken sorts djur är en markatta? | 0) En apa / 1) En vildkatt / 2) En mård / 3) En papegoja
+djue-0023 [Aporna] I vilket lands bergsområden lever apan gelada? | 0) Etiopien / 1) Sydafrika / 2) Marocko / 3) Kamerun
+djue-0024 [Svans eller inte?] Vilket av dessa djur saknar svans? | 0) Schimpans / 1) Giraff / 2) Babian / 3) Surikat
+djue-0025 [Snabba apor] Vad har husarapan troligen fått sitt namn efter? | 0) Sin röda rygg, lik en husarjacka / 1) En husar som upptäckte den / 2) Sitt sätt att rida på zebror / 3) Sitt hårda trumpetande läte
+djue-0026 [Gråa ryggar] Var får gamla gorillahanar grå päls? | 0) På ryggen / 1) På fötterna / 2) På magen / 3) På händerna
+djue-0027 [Hoppare] Den afrikanska springharen hoppar som en känguru. Vilken djurgrupp hör den till? | 0) Hardjur / 1) Pungdjur / 2) Gnagare / 3) Insektsätare
+djue-0028 [Från Madagaskar] Vilka färger har ringarna på ringsvanslemurens svans? | 0) Grått och orange / 1) Rött och svart / 2) Brunt och gult / 3) Svart och vitt
+djue-0029 [Från Madagaskar] Hur har lemurerna sifakor fått sitt namn? | 0) Efter sin favoritfrukt / 1) Efter en by på ön / 2) Efter en fransk forskare / 3) Efter sitt varningsläte
+djue-0030 [Långbenta fåglar] Till vilka fåglar hör maraboun, som ofta äter as på Afrikas savanner? | 0) Storkar / 1) Pelikaner / 2) Gamar / 3) Tranor
+djue-0031 [Fel namn?] Vilka fåglar är nilgåsen närmast släkt med, trots sitt namn? | 0) Tranor / 1) Svanar / 2) Gravänder / 3) Skarvar
+djue-0032 [Antiloper] Vem har thomsongasellen fått sitt namn efter? | 0) Kompositören Virgil Thomson / 1) Upptäcktsresanden Joseph Thomson / 2) Fysikern J.J. Thomson / 3) Poeten James Thomson
+djue-0033 [Antiloper] Från vilket språk kommer namnet impala? | 0) Portugisiska / 1) Zulu / 2) Arabiska / 3) Swahili
+djue-0034 [Antiloper] Vilken antilop kallas också gerenuk, ett somaliskt ord för giraffhalsad? | 0) Springbock / 1) Impala / 2) Giraffgasell / 3) Klippspringare
+djue-0035 [Horn och klövar] Vilken form har hornen hos antilopen större kudu? | 0) Platta som skovlar / 1) Raka som spjut / 2) Vridna som en spiral / 3) Grenade som en gren
+djue-0036 [Horn och klövar] I vilken miljö lever den stora antilopen bongo? | 0) Ovanför trädgränsen / 1) I täta skogar / 2) I sandöknar / 3) På öppna savanner
+djue-0037 [Hopp i det gröna] Vad betyder spring i springbock, ett ord på afrikaans? | 0) Källa / 1) Hoppa / 2) Springa / 3) Vår
+djue-0038 [Horn och klövar] Vad kallas dromedarer, kameler och lamor med ett gemensamt familjenamn? | 0) Slidhornsdjur / 1) Kameldjur / 2) Hästdjur / 3) Oxdjur
+djue-0039 [I öknen] Vad har kameler i stället för hovar? | 0) Trampdynor av horn / 1) Simhud / 2) Klor / 3) Naglar
+djue-0040 [I öknen] Vilket är världens minsta hunddjur? | 0) Fjällräv / 1) Guldschakal / 2) Fennek / 3) Prärievarg
+djue-0041 [I öknen] Hur får ökenspringråttan i sig nästan allt vatten den behöver? | 0) Genom att gräva brunnar / 1) Genom att slicka dagg / 2) Genom maten / 3) Genom huden
+djue-0042 [Grymma tricks] Vad gör hyraxen så bra på att klättra uppför branta klippor? | 0) Den har krokiga klor / 1) Den har gripsvans / 2) Den hoppar mellan avsatser / 3) Fötterna suger sig fast
+djue-0043 [Nyttiga åsnor] På vilken kontinent har tamåsnan sitt ursprung? | 0) Afrika / 1) Asien / 2) Sydamerika / 3) Europa
+djue-0044 [Prickigt] Vilken fågel från Afrika har gråsvart fjäderdräkt full av små vita prickar? | 0) Hjälmpärlhöna / 1) Sekreterarfågel / 2) Näshornsfågel / 3) Gycklarörn
+djue-0045 [Städpatrullen] Ungefär hur stor del av Afrikas döda djurkroppar beräknas gamarna äta upp? | 0) 5 procent / 1) 40 procent / 2) 20 procent / 3) 70 procent
+djue-0046 [Hopp och skutt] Vad kallas de mindre arterna bland kängurudjuren? | 0) Koalor / 1) Vallabyer / 2) Dingor / 3) Vombater
+djue-0047 [Hopp och skutt] Vad äter kängurur? | 0) Smågnagare / 1) Växter / 2) Insekter / 3) Fisk
+djue-0048 [Fel namn?] Vad har koalan tidigare kallats på svenska? | 0) Buskapa / 1) Gråbäver / 2) Pungbjörn / 3) Trädvarg
+djue-0049 [Lånade delar] Vilket djurs svans liknar näbbdjurets? | 0) Ekorrens / 1) Bäverns / 2) Rävens / 3) Råttans
+djue-0050 [På engelska] Vilket djur kallas echidna på engelska? | 0) Jordsvin / 1) Myrpiggsvin / 2) Näbbdjur / 3) Igelkott
+djue-0051 [Djävulskt] Vilken färg har den tasmanska djävulens päls? | 0) Gulbrun / 1) Vit / 2) Röd / 3) Svart
+djue-0052 [Vad är det för djur?] Vilken sorts djur är quokkan från västra Australien? | 0) En papegoja / 1) En jätteödla / 2) En vildhund / 3) Ett litet kängurudjur
+djue-0053 [Sött namn] Varför heter korthuvad flygpungekorre sugar glider på engelska? | 0) Den är vit som socker / 1) Den säljs i godisaffärer / 2) Den gillar sötsaker / 3) Den bor i sockerrör
+djue-0054 [Jägare] Vilket är Australiens största landlevande rovdjur? | 0) Tasmansk djävul / 1) Dingo / 2) Pungmård / 3) Rödräv
+djue-0055 [Invandrare i öknen] I vilket land lever stora flockar av förvildade dromedarer? | 0) USA / 1) Australien / 2) Turkiet / 3) Spanien
+djue-0056 [Skratt i skogen] Vilken fågelgrupp tillhör den skrattande kokaburran? | 0) Papegojor / 1) Kungsfiskare / 2) Ugglor / 3) Kråkfåglar
+djue-0057 [Papegojfest] Vilka två färger saknas i kakaduornas fjäderdräkt? | 0) Grönt och blått / 1) Rött och gult / 2) Rosa och orange / 3) Svart och vitt
+djue-0058 [Papegojfest] Vilken papegoja kallas ibland ugglepapegoja? | 0) Kakapo / 1) Gråjako / 2) Undulat / 3) Kea
+djue-0059 [Rena bluffen] Vad gör kragagamen när den blir hotad? | 0) Tappar svansen / 1) Skiftar till vitt / 2) Fäller ut en stor krage / 3) Rullar ihop sig
+djue-0060 [Från Nya Zeeland] Vad är en weta? | 0) En stor insekt / 1) En fladdermus / 2) En nattfågel / 3) En sötvattensfisk
+djue-0061 [Från Nya Zeeland] Hur har fågeln kivi fått sitt namn? | 0) Efter sitt läte / 1) Efter frukten / 2) Efter sin långa näbb / 3) Efter en maorihövding
+djue-0062 [Näbbar] Vad har fåglarna grodmunnar fått sitt namn av? | 0) Sina långa hopp / 1) Sin gröna färg / 2) Sitt breda gap / 3) Sitt kväkande läte
+djue-0063 [Ormar] Vilket djur har gett namn åt en randig giftorm i Australien? | 0) Zebran / 1) Getingen / 2) Bältdjuret / 3) Tigern
+djue-0064 [Namnkunnigt] Vilket djur kallade nybyggarna i Nordamerika för bergslejon? | 0) Lodjuret / 1) Jaguaren / 2) Järven / 3) Puman
+djue-0065 [Vad är det för djur?] Vilken sorts djur är en ozelot? | 0) En antilop / 1) Ett kattdjur / 2) En apa / 3) En papegoja
+djue-0066 [Tandlöst] Vad saknar myrslokar helt? | 0) Öron / 1) Svans / 2) Tänder / 3) Klor
+djue-0067 [Vilka är släkt?] Vilka djur är myrslokens närmaste släktingar? | 0) Sengångare / 1) Myrkottar / 2) Näbbmöss / 3) Igelkottar
+djue-0068 [I slow motion] Var i världen lever sengångare vilt? | 0) Australien / 1) Sydostasien / 2) Centralafrika / 3) Central- och Sydamerika
+djue-0069 [I slow motion] Varför växer sengångarens päls från magen mot ryggen? | 0) Så att regnet rinner av / 1) Så att insekter trillar bort / 2) Så att den värmer ungen / 3) Så att den känns mjukare
+djue-0070 [På engelska] Vilket djur heter armadillo på engelska? | 0) Skorpion / 1) Igelkott / 2) Myrkott / 3) Bältdjur
+djue-0071 [Vilka är släkt?] Vilket vanligt husdjur är den stora gnagaren kapybara nära släkt med? | 0) Kanin / 1) Marsvin / 2) Guldhamster / 3) Iller
+djue-0072 [Anderna] I vilken bergskedja lever chinchillor vilt? | 0) Klippiga bergen / 1) Alperna / 2) Anderna / 3) Himalaya
+djue-0073 [Anderna] Vilken djurfamilj tillhör laman? | 0) Kameldjur / 1) Hästdjur / 2) Getter och får / 3) Hjortdjur
+djue-0074 [Anderna] Varför föder man främst upp alpackor? | 0) För ridning / 1) För jakt / 2) För mjölkens skull / 3) För ullens skull
+djue-0075 [Anderna] Vilka är Sydamerikas enda två vilda kameldjur? | 0) Mara och paka / 1) Guanaco och vikunja / 2) Tapir och pekari / 3) Lama och alpacka
+djue-0076 [Udda utseende] Vilka färger har den asiatiska tapiren? | 0) Brun och gul / 1) Grå och röd / 2) Rosa och grå / 3) Svart och vit
+djue-0077 [Aporna] Vad använder spindelapan som ett extra grepp när den klättrar? | 0) Armbågarna / 1) Svansen / 2) Tänderna / 3) Öronen
+djue-0078 [Aporna] Ungefär hur mycket väger en vuxen dvärgsilkesapa? | 0) Omkring 100 gram / 1) Omkring 3 kilo / 2) Omkring 1 kilo / 3) Omkring 10 kilo
+djue-0079 [Aporna] Vilken kejsare tyckte zoologerna att den skäggiga apan kejsartamarin liknade? | 0) Napoleon av Frankrike / 1) Vilhelm II av Tyskland / 2) Frans Josef av Österrike / 3) Nikolaj II av Ryssland
+djue-0080 [Örnens lunch] Vilket djur är den stora örnen harpyjans favoritmat? | 0) Kapybara / 1) Sengångare / 2) Pirayor / 3) Kolibrier
+djue-0081 [Gå på vatten] Hur kan fåglarna jassanor gå på flytande växter? | 0) De flaxar hela tiden / 1) De har mycket långa tår / 2) De har luft i fötterna / 3) De har simhud mellan tårna
+djue-0082 [Ormar] Till vilken grupp av ormar hör anakondan? | 0) Boaormar / 1) Giftsnokar / 2) Huggormar / 3) Pytonormar
+djue-0083 [Vad är det för djur?] Vilken sorts djur är en kajman? | 0) En sköldpadda / 1) Ett krokodildjur / 2) En rovfisk / 3) En jätteorm
+djue-0084 [Vegetarianen] Vad äter den gröna leguanen? | 0) Växter / 1) Smågnagare / 2) Fisk / 3) Insekter
+djue-0085 [Vad är det för djur?] Vilken sorts djur är en arapaima? | 0) En trädödla / 1) En liten hjort / 2) En regnskogsfågel / 3) En stor sötvattensfisk
+djue-0086 [Grälla färger] Varför har många pilgiftsgrodor så starka färger? | 0) För att varna att de är giftiga / 1) För att smälta in i lövverket / 2) För att locka till sig insekter / 3) För att hålla sig svala
+djue-0087 [Vilka är släkt?] Vilken djurfamilj tillhör både näsbjörnen och tvättbjörnen? | 0) Björnar / 1) Halvbjörnar / 2) Hunddjur / 3) Mårddjur
+djue-0088 [Blodigt] Vad kan vampyrfladdermusen göra på marken, till skillnad från många andra fladdermöss? | 0) Sova / 1) Gräva gångar / 2) Simma / 3) Gå och hoppa
+djue-0089 [Pälsverk] Vilken stor gnagare från Sydamerika ger pälsen som kallas nutria? | 0) Kapybara / 1) Chinchilla / 2) Sumpbäver / 3) Bisam
+djue-0090 [Skärp blicken] Vad har jaguaren inne i sina fläckringar, till skillnad från leoparden? | 0) Röda ränder / 1) Svarta prickar / 2) Vita stjärnor / 3) Kal hud
+djue-0091 [Tigern] Vilka djur äter tigern allra mest? | 0) Apor och papegojor / 1) Hjortar och vildsvin / 2) Ormar och ödlor / 3) Fiskar och krabbor
+djue-0092 [Tigern] Vad anses ordet tiger ursprungligen ha med att göra? | 0) En flod / 1) En flamma / 2) En rand / 3) En pil
+djue-0093 [Tigern] Vilken är den minsta av tigerns underarter? | 0) Sibirisk tiger / 1) Bengalisk tiger / 2) Indokinesisk tiger / 3) Sumatratiger
+djue-0094 [Bergens katt] Vad fungerar snöleopardens stora, pälsklädda tassar som? | 0) Spadar / 1) Klätterkrokar / 2) Paddlar / 3) Snöskor
+djue-0095 [Bergens katt] Vad kan trädleoparden göra som andra stora kattdjur inte klarar? | 0) Hänga i svansen / 1) Klättra nedåt med huvudet först / 2) Springa på två ben / 3) Sova under vatten
+djue-0096 [Bergens katt] Vad har pallaskatten fått sitt namn efter? | 0) Ett kungligt palats / 1) En grekisk gudinna / 2) Ett berg i Kina / 3) En tysk naturforskare
+djue-0097 [Våta tassar] Vad är särskilt med fiskarkattens päls? | 0) Den är vattentät / 1) Den lyser i mörker / 2) Den saknas på magen / 3) Den byter färg i vatten
+djue-0098 [Snabel och betar] Vilka asiatiska elefanter får långa betar? | 0) Bara ledaren / 1) Bara hanarna / 2) Alla vuxna djur / 3) Bara honorna
+djue-0099 [Röda pälsar] Vilken färg har orangutangens päls? | 0) Vit / 1) Silvergrå / 2) Svart / 3) Rödbrun
+djue-0100 [Djungelgym] Hur tar sig gibboner helst fram mellan träden? | 0) De glidflyger / 1) De svingar sig i armarna / 2) De klättrar ned och springer / 3) De hänger i svansen
+djue-0101 [Djungelgym] Vad brukar gibbonen siamangs hane och hona göra tillsammans? | 0) Bygga dammar / 1) Sjunga duett / 2) Gräva gångar / 3) Jaga fisk
+djue-0102 [Heliga djur] Inom vilken religion ses de sydasiatiska aporna hulmaner som heliga? | 0) Judendomen / 1) Hinduismen / 2) Sikhismen / 3) Islam
+djue-0103 [Stora ögon] Vad är mest iögonfallande hos det lilla spökdjuret från Sydostasien? | 0) De vita vingarna / 1) Den långa snabeln / 2) Den tjocka svansen / 3) De enorma ögonen
+djue-0104 [Apa på utflykt] Vilken är den enda apan, bortsett från människan, som lever vilt i Europa? | 0) Mandrill / 1) Berberapa / 2) Rhesusapa / 3) Gibbon
+djue-0105 [Svart på vitt] Vilken färg har jättepandans öron? | 0) Vita / 1) Grå / 2) Svarta / 3) Bruna
+djue-0106 [Björnar] Varför går malajbjörnen inte i ide? | 0) Den har mat året om / 1) Den saknar päls / 2) Den kan inte gräva / 3) Den är rädd för mörker
+djue-0107 [Björnar] Vad har gett malajbjörnen dess andra namn, solbjörn? | 0) Att den vaknar vid soluppgången / 1) Den runda, gula svansen / 2) En gul fläck på bröstet / 3) Att den solar på stenar
+djue-0108 [Björnar] Hur stor är en björns svans? | 0) Lång och yvig / 1) Lika lång som benen / 2) Den saknas helt / 3) Bara en liten stump
+djue-0109 [Arbetsdjur] Vad används tama vattenbufflar i Asien bland annat till? | 0) Som dragdjur / 1) Som spårdjur / 2) Som jaktdjur / 3) Som vaktdjur
+djue-0110 [Tungviktare] Vilket är det största av alla vilda oxdjur? | 0) Vattenbuffel / 1) Afrikansk buffel / 2) Gaur / 3) Bison
+djue-0111 [Prickigt] Vilket mönster har den indiska axishjorten på pälsen hela livet? | 0) Gula ringar / 1) Mörka rutor / 2) Svarta ränder / 3) Vita prickar
+djue-0112 [Vad är det för djur?] Vilken sorts djur är argalin i Centralasiens berg? | 0) En antilop / 1) Ett vildfår / 2) En stor mård / 3) En vildhäst
+djue-0113 [Udda utseende] Vad betyder babirusa, namnet på ett grislikt djur med krökta betar i Indonesien? | 0) Regnman / 1) Havsgris / 2) Skogskung / 3) Hjortsvin
+djue-0114 [Udda utseende] Vad har myskhjortens hane i stället för horn? | 0) Sporrar på benen / 1) Långa hörntänder / 2) Taggar på ryggen / 3) En benklubba
+djue-0115 [Praktfull dräkt] Vad liknar fläckarna på påfågelhanens långa stjärttäckare? | 0) Blad / 1) Stjärnor / 2) Ögon / 3) Hjärtan
+djue-0116 [Praktfull dräkt] Vilken färg har påfågelhonan mest? | 0) Klarblå / 1) Brungrå / 2) Smaragdgrön / 3) Vit
+djue-0117 [Praktfull dräkt] Var bygger den färggranna mandarinanden sitt bo? | 0) I hål i träd / 1) På klippavsatser / 2) Under vattenytan / 3) I sandgropar
+djue-0118 [Kottar som går] Vad liknar myrkotten, som har gett den dess svenska namn? | 0) En igelkott / 1) En grankotte / 2) En snigel / 3) En kaktus
+djue-0119 [I kylan] Varför räknas isbjörnen som ett marint däggdjur? | 0) Den kan andas under vatten / 1) Den föder ungar i vattnet / 2) Den äter bara fisk / 3) Den är beroende av havsisen
+djue-0120 [I kylan] Vilken säl anses vara isbjörnens viktigaste byte? | 0) Munksäl / 1) Vikare / 2) Sjöelefant / 3) Sjöleopard
+djue-0121 [I kylan] Till vilken djurgrupp hör valrossen? | 0) Valar / 1) Sirendjur / 2) Sälar / 3) Uttrar
+djue-0122 [I kylan] Var lever valrossar? | 0) I Arktis / 1) I Medelhavet / 2) I Röda havet / 3) Vid Antarktis
+djue-0123 [Havets enhörning] I vilket hav lever narvalen? | 0) Södra ishavet / 1) Indiska oceanen / 2) Medelhavet / 3) Norra ishavet
+djue-0124 [Vita valar] Vilken val är nästan helt vit som vuxen men föds grå eller brun? | 0) Vitval / 1) Narval / 2) Sillval / 3) Vikval
+djue-0125 [Tuffa djur] Vilken färg har polarharens päls på vintern? | 0) Grå / 1) Svart / 2) Vit / 3) Brun
+djue-0126 [Vad är det för djur?] Vilken sorts djur är en klappmyts? | 0) En säl / 1) En mård / 2) En fågel / 3) En fisk
+djue-0127 [Musikaliskt] Vilket instrument har gett grönlandssälen dess engelska namn? | 0) Harpa / 1) Flöjt / 2) Fiol / 3) Trumma
+djue-0128 [Följeslagare] Vilket djur följer den vita ismåsen ofta för att äta matresterna? | 0) Renen / 1) Isbjörnen / 2) Fjällugglan / 3) Valrossen
+djue-0129 [På menyn] Vad äter fjällugglan mest? | 0) Fisk / 1) Insekter / 2) Bär / 3) Lämlar
+djue-0130 [Pingviner] Vad äter kejsarpingviner framför allt? | 0) Fisk / 1) Fågelägg / 2) Sjögräs / 3) Musslor
+djue-0131 [Pingviner] Vilken är världens minsta pingvinart? | 0) Kungspingvin / 1) Åsnepingvin / 2) Adéliepingvin / 3) Dvärgpingvin
+djue-0132 [Fel namn?] Vad lever krabbätarsälen mest av, trots sitt namn? | 0) Krill / 1) Pingviner / 2) Krabbor / 3) Tång
+djue-0133 [Vilddjur till havs] Vilken sorts djur är en sjöleopard? | 0) En rocka / 1) En säl / 2) En haj / 3) En val
+djue-0134 [Vilddjur till havs] Varför har sjöelefanten fått sitt namn? | 0) Hanens nos liknar en snabel / 1) Den har stora öron / 2) Den har långa betar / 3) Den lever i flodmynningar
+djue-0135 [Fångstmän] Vilken sälart delar namn med ett hav vid Antarktis? | 0) Sjöelefant / 1) Sjöleopard / 2) Weddellsäl / 3) Krabbätarsäl
+djue-0136 [Vad betyder namnet?] Vad betyder pinnipedia, det vetenskapliga namnet på sälar? | 0) Fiskätare / 1) Fenfoting / 2) Havshund / 3) Isfarare
+djue-0137 [I havet] Vad är en sjögurka? | 0) Ett djur / 1) En alg / 2) En frukt / 3) En svamp
+djue-0138 [Svart på vitt] Vilka färger har späckhuggaren? | 0) Grått och blått / 1) Svart och gult / 2) Svart och vitt / 3) Brunt och vitt
+djue-0139 [Svart på vitt] Vem leder en grupp späckhuggare? | 0) Den starkaste hanen / 1) En hona / 2) Den yngsta / 3) Ingen, alla bestämmer lika
+djue-0140 [Valar] Vad äter nyfödda valungar? | 0) Plankton / 1) Tång / 2) Mjölk / 3) Småfisk
+djue-0141 [Valar] Vilken är världens näst största djurart? | 0) Sillval / 1) Knölval / 2) Valhaj / 3) Kaskelot
+djue-0142 [Valar] Vad äter kaskeloten mest? | 0) Sjögräs / 1) Pingviner / 2) Bläckfisk / 3) Krill
+djue-0143 [Valar] Vad kallade man förr valar, innan man ville betona att de är däggdjur? | 0) Vattenhästar / 1) Valfiskar / 2) Havsoxar / 3) Sjömonster
+djue-0144 [Valar] Vilka av knölvalarna är det som sjunger de långa valsångerna? | 0) De äldsta i flocken / 1) Ungarna / 2) Hanarna / 3) Honorna
+djue-0145 [Delfinskola] Vilken delfinart är vanligast i delfinarier? | 0) Grindval / 1) Späckhuggare / 2) Öresvin / 3) Tumlare
+djue-0146 [Delfinskola] Hur skiljer sig tumlarens nos från delfinens? | 0) Den är längre / 1) Den är böjd uppåt / 2) Den är trubbig / 3) Den har ett horn
+djue-0147 [Delfinskola] Hur skyddar vuxna delfiner de små när flocken attackeras? | 0) De bildar en ring runt dem / 1) De gömmer dem i tång / 2) De bär dem på ryggen / 3) De skickar iväg dem
+djue-0148 [Under ytan] Vad är en dugong? | 0) En sjöko / 1) En sköldpadda / 2) En haj / 3) En sälart
+djue-0149 [Paddla lugnt] Vilken form har manatens stjärtfena? | 0) Spetsig som en pil / 1) Rund som en paddel / 2) Kluven som en gaffel / 3) Taggig som en såg
+djue-0150 [Hajar] Vad gäller för de allra flesta hajarter? | 0) De äter bara tång / 1) De är blinda / 2) De är ofarliga för människor / 3) De lever i sötvatten
+djue-0151 [Hajar] Vad händer med de flesta hajar om de slutar simma? | 0) De somnar / 1) De byter färg / 2) De sjunker / 3) De flyter upp
+djue-0152 [Hajar] Vad har den enorma valhajen för mönster på ryggen? | 0) Ljusa prickar / 1) Röda ringar / 2) Svarta ränder / 3) Mörka rutor
+djue-0153 [Släktforskning] Vilka fiskar är rockorna nära släkt med? | 0) Tonfiskar / 1) Plattfiskar / 2) Ålar / 3) Hajar
+djue-0154 [Släktforskning] Till vilken fiskgrupp hör sågfiskarna? | 0) Hajar / 1) Torskfiskar / 2) Ålar / 3) Rockor
+djue-0155 [Släktforskning] Vilken vanlig matfisk är tonfisken släkt med? | 0) Makrill / 1) Gädda / 2) Lax / 3) Torsk
+djue-0156 [Soldyrkare] Varför kallas den jättelika klumpfisken också solfisk? | 0) Den har strålformiga fenor / 1) Den är klargul / 2) Den ligger vid ytan i lugnt väder / 3) Den lyser i mörkret
+djue-0157 [Städpatrullen] Vad gör putsarfiskar åt andra fiskar? | 0) Äter upp deras parasiter / 1) Vaktar deras ägg / 2) Visar dem vägen / 3) Jagar bort hajar
+djue-0158 [I hummertinan] Hur flyr hummern snabbt undan fara? | 0) Den hoppar upp ur vattnet / 1) Den gräver ner sig / 2) Den springer i sidled / 3) Den simmar baklänges
+djue-0159 [I grytan] Vad händer med nordhavsräkan när den blir äldre? | 0) Den byter kön / 1) Den tappar skalet för gott / 2) Den flyttar till sötvatten / 3) Den får vingar
+djue-0160 [Skal och musslor] Hur kan kammusslor ta sig fram i vattnet? | 0) De kryper på armar / 1) De åker på fiskar / 2) De klappar ihop skalen / 3) De har fenor
+djue-0161 [Skal och musslor] Vad lever ostron av? | 0) Sand / 1) Småfisk / 2) Sjögräs / 3) Plankton
+djue-0162 [Bläck] Hur många armar har jättebläckfisken? | 0) Sex / 1) Åtta / 2) Tio / 3) Tolv
+djue-0163 [I fiskdisken] Vad tros torsken ha fått sitt namn av? | 0) Att den är törstig / 1) Att den lever i torv / 2) Att den fångades på torsdagar / 3) Att den torkades
+djue-0164 [I fiskdisken] Under vilket namn säljs den tandförsedda havskatten ofta som matfisk? | 0) Kungsfisk / 1) Kotlettfisk / 2) Rosenfisk / 3) Sjötunga
+djue-0165 [Pansar] Varför har sköldpaddor som lever i vatten släta skal? | 0) De låter mindre / 1) De värms bättre / 2) De simmar snabbare / 3) De syns sämre
+djue-0166 [Pansar] På vilka öar lever jättelika sköldpaddor som kan väga 200 kilo? | 0) Galápagosöarna / 1) Maldiverna / 2) Kanarieöarna / 3) Färöarna
+djue-0167 [Gapet] Vad händer med krokodilens tänder under livet? | 0) De växer ihop / 1) De blir svarta / 2) De byts ut mot nya / 3) De slipas mot stenar
+djue-0168 [Gapet] I vilka två delstater i USA finns flest vilda alligatorer? | 0) Kalifornien och Oregon / 1) Alaska och Maine / 2) Florida och Louisiana / 3) Texas och Nevada
+djue-0169 [Gapet] Vad gör alligatorhonan med sina ägg tills de kläcks? | 0) Rullar dem i vattnet / 1) Vaktar dem / 2) Bär dem i munnen / 3) Lämnar dem åt hanen
+djue-0170 [Ringlande] Vad äter ormar? | 0) Frukt / 1) Gräs och löv / 2) Jord / 3) Andra djur
+djue-0171 [Prärien] Vilket är Nordamerikas största landdjur? | 0) Puma / 1) Vapiti / 2) Grizzlybjörn / 3) Bison
+djue-0172 [Prärien] Vad kallas prärievargen på engelska? | 0) Coyote / 1) Wolverine / 2) Prairie dog / 3) Bobcat
+djue-0173 [Prärien] Var häckar den lilla prärieugglan? | 0) I hålor under marken / 1) I höga tallar / 2) På hustak / 3) På flytande tuvor
+djue-0174 [Björnar] Vad syftar namnet grizzly på? | 0) En delstat / 1) De vassa klorna / 2) Pälsens gråa ton / 3) Björnens vrål
+djue-0175 [Stinkbomb] Hur långt kan en skunk ibland spruta sin stinkande vätska? | 0) Sex meter / 1) En meter / 2) Tjugo centimeter / 3) Trettio meter
+djue-0176 [Hamstrare] Var bär jordekorrar hem sina nötter och frön? | 0) På ryggen / 1) I kindpåsar / 2) Mellan öronen / 3) Under svansen
+djue-0177 [Färgstarkt] Vad har den röda fågeln kardinal fått sitt namn efter? | 0) Ett rött vin / 1) En amerikansk general / 2) Kyrkans män i röda kläder / 3) En röd blomma
+djue-0178 [Färgstarkt] Vad gör att den amerikanska blåskrikan ser blå ut? | 0) Maten den äter / 1) Ett blått färgämne / 2) Hur fjädrarna bryter ljuset / 3) Alger i fjädrarna
+djue-0179 [Bip bip] Vilken tecknad figur är en tuppgök? | 0) Kalle Anka / 1) Hjulben / 2) Pip / 3) Hacke Hackspett
+djue-0180 [Sovplatser] Var sover vilda kalkoner på natten? | 0) I högt gräs / 1) I hålor / 2) I vattnet / 3) Uppe i träd
+djue-0181 [Trumpetande] Vilket instrument påminner vapitihjortens brunstläte om? | 0) Trumma / 1) Gitarr / 2) Trumpet / 3) Triangel
+djue-0182 [Mamma, pappa, barn] Vad kallas älgens unge? | 0) Föl / 1) Killing / 2) Kid / 3) Kalv
+djue-0183 [Mamma, pappa, barn] Vad kallas en älghona? | 0) Hind / 1) Get / 2) Ko / 3) Tacka
+djue-0184 [Mamma, pappa, barn] Vad kallas rådjurets hona? | 0) Sugga / 1) Vaja / 2) Get / 3) Hind
+djue-0185 [Mamma, pappa, barn] Vad kallas en vuxen fårhane? | 0) Bock / 1) Bagge / 2) Galt / 3) Tjur
+djue-0186 [Mamma, pappa, barn] Vad kallas getens hane? | 0) Bock / 1) Bagge / 2) Tjur / 3) Hingst
+djue-0187 [Mamma, pappa, barn] Vad kallas gåsens unge? | 0) Kyckling / 1) Älling / 2) Gässling / 3) Valp
+djue-0188 [I hönsgården] Vad är en älling? | 0) En ankunge / 1) En fårunge / 2) En ung gris / 3) En liten ål
+djue-0189 [På bondgården] Vad kallas grisens svans? | 0) Knorr / 1) Krok / 2) Tofs / 3) Spröt
+djue-0190 [På bondgården] Vad har både bockar och getter, men aldrig får? | 0) Horn / 1) Klövar / 2) Ull / 3) Skägg
+djue-0191 [På bondgården] Vilket djur skriar? | 0) Åsnan / 1) Geten / 2) Hästen / 3) Kon
+djue-0192 [Till sjöss] Varför hade man ofta katter ombord på segelfartyg? | 0) För att värma kojerna / 1) För att varna för storm / 2) För att hitta fisk / 3) För att jaga råttor och möss
+djue-0193 [Katten] Ungefär hur mycket sover en huskatt ofta på ett dygn? | 0) 16 timmar / 1) 8 timmar / 2) 11 timmar / 3) 4 timmar
+djue-0194 [Läten] Hur låter gäss? | 0) De kväker / 1) De snattrar / 2) De hoar / 3) De kuttrar
+djue-0195 [Fågelbon] Vad kallas en fågels bo med ett annat ord? | 0) Kupa / 1) Gryt / 2) Lya / 3) Rede
+djue-0196 [Fågelbon] Vad kallas ett fågelrede som ligger direkt på marken? | 0) Kula / 1) Bale / 2) Stack / 3) Lega
+djue-0197 [Fågelbon] Var brukar storkar bygga sina bon? | 0) I hålor i marken / 1) På flytande vass / 2) I träd och på byggnader / 3) I grottor
+djue-0198 [Fågelbon] Var har räven sina valpar? | 0) I ett ide / 1) I ett rede / 2) I ett gryt / 3) I en stack
+djue-0199 [Rävspel] Hur fångar räven ofta möss? | 0) Den lockar med ljud / 1) Den står still och hoppar till / 2) Den jagar i stor flock / 3) Den gräver fallgropar
+djue-0200 [Vilda hundar] Vilket är det största vilda hunddjuret? | 0) Dingo / 1) Rödräv / 2) Prärievarg / 3) Varg
+djue-0201 [Under gräsmattan] Vad äter mullvaden mest? | 0) Gräsrötter / 1) Daggmaskar / 2) Svampar / 3) Lökar
+djue-0202 [Fel namn?] Vilket djur är näbbmusen närmast släkt med? | 0) Igelkott / 1) Husmus / 2) Hamster / 3) Kanin
+djue-0203 [Taggigt] Vad är jordpiggsvinets långa taggar egentligen? | 0) Hårda fjäll / 1) Utväxter av ben / 2) Gamla klor / 3) Omvandlade hår
+djue-0204 [Bäver i arbete] Hur länge kan en bäver som mest vara under vattnet? | 0) 3 minuter / 1) 1 timme / 2) 1 minut / 3) 15 minuter
+djue-0205 [Bäver i arbete] Vad äter bävern? | 0) Insekter / 1) Fisk / 2) Blad och bark / 3) Musslor
+djue-0206 [I trädtopparna] Vad händer ofta med maten som ekorren gömmer inför vintern? | 0) Den delas med ungarna / 1) Den flyttas varje dag / 2) Den fryser sönder / 3) Den hittas aldrig igen
+djue-0207 [Spöklik uggla] Vilken uggla känns igen på sitt ljusa, hjärtformade ansikte? | 0) Hornuggla / 1) Tornuggla / 2) Slaguggla / 3) Berguv
+djue-0208 [I Alperna] Vilken sorts djur är en gems? | 0) En rovfågel / 1) En gnagare / 2) En forell / 3) Ett bergsdjur med klövar
+djue-0209 [I Alperna] Vilket djur med böjda, meterlånga horn var nära att utrotas i Alperna på 1800-talet? | 0) Kronhjort / 1) Visent / 2) Vildsvin / 3) Stenbock
+djue-0210 [Sömnig typ] Till vilken familj av gnagare hör den lilla hasselmusen? | 0) Ekorrar / 1) Sovmöss / 2) Sorkar / 3) Hamstrar
+djue-0211 [En stor familj] Vilken djurfamilj tillhör både järv, utter och grävling? | 0) Halvbjörnar / 1) Björnar / 2) Mårddjur / 3) Hunddjur
+djue-0212 [En stor familj] Ungefär hur stor andel av alla däggdjursarter är gnagare? | 0) Drygt 40 procent / 1) Ungefär 15 procent / 2) Knappt 5 procent / 3) Nästan 80 procent
+djue-0213 [En stor familj] Vilken världsdel saknar inhemska kattdjur? | 0) Afrika / 1) Asien / 2) Sydamerika / 3) Australien
+djue-0214 [En stor familj] Vilket av dessa djur är hästens släkting bland hovdjuren? | 0) Gris / 1) Noshörning / 2) Kamel / 3) Flodhäst
+djue-0215 [En stor familj] Vilket av dessa djur är en idisslare? | 0) Giraff / 1) Noshörning / 2) Elefant / 3) Häst
+djue-0216 [Matvanor] Vad är en karnivor? | 0) En allätare / 1) En köttätare / 2) En parasit / 3) En växtätare
+djue-0217 [Matvanor] Vad är en herbivor? | 0) En växtätare / 1) En asätare / 2) En insektsätare / 3) En köttätare
+djue-0218 [Matvanor] Vad äter de flesta fladdermöss? | 0) Insekter / 1) Löv / 2) Fisk / 3) Blod
+djue-0219 [Matvanor] Vad äter flyghundar, de stora fladdermössen i tropikerna? | 0) Grodor / 1) Frukt och nektar / 2) Blod / 3) Småfåglar
+djue-0220 [Matvanor] Vad äter orangutanger mest? | 0) Bambu / 1) Fisk / 2) Frukt / 3) Insekter
+djue-0221 [Matvanor] Vad äter valrossen helst? | 0) Sälar / 1) Tång / 2) Pingviner / 3) Musslor
+djue-0222 [Simtur] Ungefär hur långt kan en isbjörn simma i iskallt vatten? | 0) 5 kilometer / 1) 500 mil / 2) 500 meter / 3) 50 mil
+djue-0223 [Simtur] Vad kan flodhästen inte göra, fast den mest håller till i vatten? | 0) Se / 1) Äta gräs / 2) Höra / 3) Simma
+djue-0224 [Snabelkoll] Vad har den afrikanska elefanten två av längst ut på snabeln, men den asiatiska bara en? | 0) Tungor / 1) Tänder / 2) Fingrar / 3) Klor
+djue-0225 [Snabelkoll] Ungefär hur mycket vatten kan en savannelefant dricka på en dag? | 0) 190 liter / 1) 900 liter / 2) 10 liter / 3) 40 liter
+djue-0226 [Långbent vid vattenhålet] Vad måste giraffen göra för att nå ner och dricka? | 0) Stå på bakbenen / 1) Använda snabeln / 2) Lägga sig på rygg / 3) Sära på frambenen
+djue-0227 [Nyfikna nosar] Vad menas med det engelska ordet raccoon, tvättbjörn, från början? | 0) Den som skrapar med händerna / 1) Den som tvättar maten / 2) Den maskerade tjuven / 3) Den lilla björnen
+djue-0228 [Dansgolvet] Vilka stora, långbenta fåglar är kända för sina danslekar under parningstiden? | 0) Pelikaner / 1) Hägrar / 2) Svanar / 3) Tranor
+djue-0229 [Landskapsdjur] Vilket djur är Smålands landskapsdjur? | 0) Uttern / 1) Ekorren / 2) Älgen / 3) Grävlingen
+djue-0230 [Landskapsdjur] Vilket djur är Skånes landskapsdjur? | 0) Kronhjorten / 1) Vildsvinet / 2) Räven / 3) Dovhjorten
+djue-0231 [Gamla namn] Vilket djur kallades förr göpa i västra Sverige? | 0) Grävlingen / 1) Räven / 2) Lodjuret / 3) Järven
+djue-0232 [På engelska] Vad heter älg på amerikansk engelska? | 0) Reindeer / 1) Moose / 2) Elk / 3) Deer
+djue-0233 [Med på resan] Vilken upptäcktsresande har gett namn åt Nya Zeelands vilda svin? | 0) James Cook / 1) Vasco da Gama / 2) Francis Drake / 3) Abel Tasman
+djue-0234 [Nappatag] Vilken färg får hermelinens svansspets på vintern, när resten av pälsen är vit? | 0) Röd / 1) Gul / 2) Svart / 3) Grå
+djue-0235 [Snö och is] Vad använder renen klövarna till på vintern, förutom att gå? | 0) Att gräva fram mat ur snön / 1) Att knacka hål i isen / 2) Att slå mot vargar / 3) Att bygga bo
+djue-0236 [Snö och is] Hur tar sig kejsarpingvinerna till sina häckningsplatser? | 0) De går flera mil över isen / 1) De flyger / 2) De driver på isflak / 3) De simmar uppför floder
+djue-0237 [Gorillans vanor] Hur går gorillor oftast på marken? | 0) Bara på bakbenen / 1) På fingertopparna / 2) På armbågarna / 3) På fötter och knogar
+djue-0238 [Blomman i håret] Vad har hoatzinfågelns ungar på vingarna? | 0) Simhud / 1) Taggar / 2) Sporrar av horn / 3) Klor
+djue-0239 [Stora öron] Vilket sinne är dåligt utvecklat hos noshörningar? | 0) Hörseln / 1) Luktsinnet / 2) Känseln / 3) Synen
+djue-0240 [Randigt] Vad kan zebrans ränder hjälpa den med, enligt en teori? | 0) Att hitta vatten / 1) Att springa fortare / 2) Att hålla värmen / 3) Att gömma sig för lejon
+djue-0241 [Bambuätaren] Vart tar jättepandan ofta vägen när den känner lukten av en vildhund? | 0) Ut i en flod / 1) Högre upp i bergen / 2) Upp i ett träd / 3) Ner i en håla
+djue-0242 [Bambuätaren] Ungefär hur lång tid om dagen kan jättepandan ägna åt att samla och äta bambu? | 0) 3 timmar / 1) 1 timme / 2) 22 timmar / 3) 12 timmar
+djue-0243 [Delfinskola] Hur många ungar får en delfin åt gången? | 0) En / 1) Fyra / 2) Tio / 3) Två
+djue-0244 [Långbenta fåglar] Vilken färg har unga flamingor innan de blir rosa? | 0) Gula / 1) Grå / 2) Svarta / 3) Vita
+djue-0245 [I öknen] Vad har kameler dubbla rader av? | 0) Klövar / 1) Öron / 2) Ögonfransar / 3) Näsborrar
+djue-0246 [Långa halsar] Vad har både giraffhanen och giraffhonan på huvudet? | 0) En benkam / 1) Två små horn / 2) En man av fjädrar / 3) Långa morrhår
+djue-0247 [Rävspel] Vad kallas rävens ungar? | 0) Killingar / 1) Kultingar / 2) Valpar / 3) Kutar
+djue-0248 [Skogens katt] Hur ser lodjurets svans ut? | 0) Kort med svart spets / 1) Lång med vit tofs / 2) Tjock och platt / 3) Lång och randig
+djue-0249 [Äggrekord] Vilken färg har emuns stora ägg? | 0) Ljusrosa / 1) Mörkt blågröna / 2) Kritvita / 3) Gula med prickar
+djue-0250 [Ovanlig simmare] Vad gör näsapan på Borneo gärna, vilket är ovanligt för apor? | 0) Sover i grottor / 1) Går på två ben / 2) Simmar / 3) Äter fisk
