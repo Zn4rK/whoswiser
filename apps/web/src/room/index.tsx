@@ -9,7 +9,7 @@ import { castSounds } from "./sound";
 import { MyVote } from "./ballot";
 import { GuestControls } from "./controls";
 import { listenForRoom } from "./cast";
-import { Board, Entry, Intro, LanguageChoice, Lobby, Stage } from "./views";
+import { Board, Entry, Intro, LanguageChoice, Lobby, OpenRoomInApp, Stage } from "./views";
 import { priorRun } from "./feedback";
 import { DisplayVisible } from "../ui/owl";
 import { TopicModels } from "../ui/topic-art";
@@ -256,9 +256,14 @@ export function Room({ root, mode, code: initial }: RoomProps) {
       <Entry pending={pending?.type === "join"} label={t("Vad heter du?", "What’s your name?")} submit={t("Hoppa in", "Join quiz")} send={name => connection.current?.send({ type: "join", name, ...(language && { language }) })}>
         <LanguageChoice value={language} onChange={choose} disabled={pending?.type === "join"} />
       </Entry>
+      {pending?.type !== "join" && <OpenRoomInApp code={code}/>}
     </Intro>;
   } else if (room.phase === "finished") content = <Board room={room} tv={tv} />;
-  else if (guest && !room.you) content = <Intro><p>{messages.started}</p><a className="sofa-link" href="/play">{t("Välj ett annat rum", "Choose another room")}</a></Intro>;
+  else if (guest && !room.you) content = <Intro code={code}>
+    <p>{messages.started}</p>
+    <OpenRoomInApp code={code}/>
+    <a className="sofa-link" href="/play">{t("Välj ett annat rum", "Choose another room")}</a>
+  </Intro>;
   else if (room.phase === "lobby") content = guest ? <Welcome room={room} cancelled={session.cancelled} /> : <Lobby room={room} />;
   else content = <Stage key={room.code + "-" + room.game + "-" + room.index} room={room} tv={tv}
     deadline={session.deadline} run={session.run} onTick={sounds?.tick ?? noTick}

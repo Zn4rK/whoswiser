@@ -54,9 +54,12 @@ const support: Section[] = [
   {
     id: "soffquiz", label: "Soffquiz", title: "Spela tillsammans på tv",
     body: <>
-      <p>Värden väljer <strong>Soffquiz</strong> i appen och skapar ett rum. Som gäst kan du
-        skanna QR-koden eller <a href="/play">ange rumskoden</a> med sex tecken.
-        Välj språk när du går med. Tv:n följer värdens frågespråk. Du kan rösta på ämnen och antal frågor medan ni väntar.</p>
+      <p>Värden väljer <strong>Soffquiz</strong> i appen och skapar ett rum.
+        På en annan mobil väljer du <strong>Soffquiz</strong> och anger rumskoden med sex tecken.
+        Bekräfta ditt namn så kan du rösta och svara direkt i appen. Du väljer frågespråk under <strong>Profil</strong>.</p>
+      <p>Du kan också skanna QR-koden eller <a href="/play">ange rumskoden på webben</a>.
+        Välj <strong>Öppna i appen</strong> eller skriv ditt namn och välj språk för att spela i webbläsaren.
+        Tv:n följer värdens frågespråk.</p>
       <details>
         <summary>Tv:n syns inte i listan</summary>
         <p>Anslut mobilen och tv:n till samma wifi. Välj Google Cast i appen eller
@@ -65,8 +68,9 @@ const support: Section[] = [
       </details>
       <details>
         <summary>Jag tappade anslutningen</summary>
-        <p>Gå tillbaka till fliken med quizet eller öppna samma rumslänk på samma mobil
-          i samma webbläsare. Om du lämnade rummet kan du gå med igen när värden är i lobbyn.</p>
+        <p>Öppna <strong>Soffquiz</strong> igen på samma mobil om du spelade i appen.
+          Spelade du på webben öppnar du rumslänken i samma webbläsare. Om du lämnade rummet
+          kan du gå med igen när värden är i lobbyn.</p>
       </details>
     </>,
   },
@@ -110,7 +114,7 @@ const privacy: Section[] = [
         profilen, vilka frågor du har sett, dina svar, svarstider, resultat och pågående matcher.
         Vi sparar även ditt språkval för att kunna matcha frågor mellan spelare.
         Det gör att du kan fortsätta spela, få nya frågor, se dina framsteg och jämföra dina resultat med andras.</p>
-      <p><strong>Som gäst i appen</strong> kan du spela Mot alla och leda Soffquiz. Om du senare kopplar
+      <p><strong>Som gäst i appen</strong> kan du spela Mot alla, skapa ett soffquiz eller gå med i ett rum. Om du senare kopplar
         gästprofilen till ett nytt konto följer spelhistoriken med.</p>
       <p><strong>Med Apple eller Google</strong> kan du spela dueller och använda Vänner. Vi ber om en
         identifierare för att känna igen dig och sparar den i omvandlad form tillsammans med ditt val
@@ -125,7 +129,7 @@ const privacy: Section[] = [
     body: <>
       <p><strong>Duell.</strong> Den som har en vanlig duellkod kan se vem som bjuder in.
         Motspelaren ser ditt spelarnamn och hur det går i matchen. En utmaning via Vänner är knuten till just den vänskapen.</p>
-      <p><strong>Soffquiz.</strong> Du kan delta från webben utan konto. Vi sparar namnet du väljer i rummet,
+      <p><strong>Soffquiz.</strong> Du kan delta i appen eller på webben utan konto. Vi sparar namnet du väljer i rummet,
         din röst, dina svar, svarstider och poäng. Den som har rumskoden kan se namn, sammanräknade
         röster och resultat. När frågan stängs ser alla vem som valde vilket svar. Vid avslutningen kan
         den snabbaste spelarens namn och svarstid visas. Välj gärna ett smeknamn.</p>
@@ -163,9 +167,9 @@ const privacy: Section[] = [
         Enligt Googles uppgifter kopplas dessa uppgifter inte till din identitet och används inte för spårning.</p>
       <p>På Android skickar Google Cast anonyma uppgifter om hur Cast-funktionerna används till Google.
         Google sammanställer uppgifterna för att förbättra tjänsten och raderar sedan de enskilda loggarna.</p>
-      <p>Appen sparar en nyckel för din profil på enheten. För Soffquiz sparar webbläsaren en
-        slumpmässig biljett per rum så att du kan återansluta. Biljetten och ditt val av frågespråk kan ligga kvar lokalt
-        efter att rummet har gått ut. Du kan ta bort dem genom att rensa webbplatsens data.
+      <p>Appen sparar en nyckel för din profil på enheten. När du går med i ett soffquiz sparar appen eller
+        webbläsaren en slumpmässig biljett för rummet så att du kan återansluta. Biljetten och ditt val av frågespråk
+        kan ligga kvar lokalt efter att rummet har gått ut. I webbläsaren kan du ta bort dem genom att rensa webbplatsens data.
         Om du väljer språk för webbplatsen sparas det i fliken.</p>
       <p>Vid inloggning använder vi en tillfällig säkerhetskaka i högst tio minuter.
         Vid kontoradering på webben sparas också en tillfällig kontrollkod i fliken.</p>

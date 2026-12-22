@@ -11,7 +11,7 @@ live in the [Android](../android/README.md) and [iOS](../ios/README.md) apps.
 | Path | Behavior |
 | --- | --- |
 | `/` | Join a room or browse game modes, hosting instructions, category counts and FAQs |
-| `/play`, `/play/:code` | Guest entry and voting, questions, answers and results |
+| `/play`, `/play/:code` | Guest entry, an optional app link, voting, questions, answers and results |
 | `/host`, `/host/:code` | Retired links return to the guest entrance and explain how to host in the app |
 | `/tv`, `/tv/:code` | Large-screen display with a QR code and live updates |
 | `/cast` | Web Receiver for Google Cast application `DF92C4B2` |
@@ -30,6 +30,11 @@ The [Worker](../worker/README.md#soffquiz-traffic-and-cost) rejects browser atte
 to create and control a room. Each guest gets a random
 ticket stored per room. Neither the host token nor that ticket appears in the URL or
 QR code. The receiver only gets a room code and a sound preference.
+
+On whoswiser.com a player can choose **Open in app** before joining. The link
+`whoswiser://play/ABC234` fills in the room code. The player confirms a name in
+the app, which uses its own room ticket. A seat already taken in a browser stays
+there. The separate review environments never link into public rooms.
 
 ## Languages
 

@@ -9,7 +9,7 @@ The apps, [Soffquiz website](https://whoswiser.com/) and TV share one [Cloudflar
 - **Duell** pairs two signed-in players for six rounds of three questions. Share a link or a five-character invitation code. Both players need an [Apple or Google login](apps/worker/README.md#auth).
 - **Vänner** lets signed-in players exchange a private friend code, approve requests, chat one-to-one and invite a friend to a duel. [Community rules](https://whoswiser.com/regler) cover consent, reporting, blocking and deletion.
 - **Mot alla** ranks players on a fixed set of ten questions. Choose a category or play a mixed set.
-- **Soffquiz** puts the questions on the TV. Guests scan a QR code and answer in their phone browser without an account or app.
+- **Soffquiz** lets one phone host a room and optionally show questions on TV. Others can vote and answer in the app or their browser without an account.
 
 <p>
   <img src="screens/native/ios.png" width="28%" alt="SwiftUI home on iOS">
@@ -33,7 +33,7 @@ Players can choose their interface and question languages independently in **Pro
 Each question has one id and answer key. In a bilingual duel, each player reads the same
 questions in their own language. Until the opponent joins, and whenever someone plays in English,
 new rounds use the international selection. A Swedish-only match can also include local questions.
-Soffquiz guests choose a language when joining. The TV uses the host's question language.
+Soffquiz guests use their app's question language or choose one when joining on the web. The TV uses the host's question language.
 [How it works](packages/shared/README.md#languages) ·
 [Adding a language](questions/README.md#languages)
 
@@ -318,7 +318,7 @@ npm run build       # TypeScript, Panda CSS, Vite and Worker dry run
 npm run dev:worker  # API and built web client on http://127.0.0.1:8787
 ```
 
-Open **Soffquiz** in either native app to create a room. Guests can enter the code on [the local website](http://127.0.0.1:8787/).
+Open **Soffquiz** in either native app to create a room. Guests can enter the code in another app connected to the same Worker or on [the local website](http://127.0.0.1:8787/).
 Both native apps default to [whoswiser.com](https://whoswiser.com/).
 Use `http://10.0.2.2:8787` in the Android emulator or `http://127.0.0.1:8787`
 in the iOS simulator to connect to a local Worker. See the native guides above for builds,
@@ -328,10 +328,10 @@ For Vite hot reload, run `npm run dev` in another terminal. Soffquiz requires th
 
 ## Play Soffquiz
 
-1. Choose **Soffquiz**. Pick a Google Cast device in the app, or select an AirPlay TV in iOS Control Center under **Skärmdubblering**. When AirPlay has a separate display, the app shows **Egen vy på tv:n**. You can also open the TV page in a browser and enter the room code.
-2. Guests scan the live QR code or enter the code on [the player page](http://127.0.0.1:8787/play). To test locally, open a separate browser profile for each guest.
+1. Choose **Soffquiz → Skapa rum**. Pick a Google Cast device in the app, or select an AirPlay TV in iOS Control Center under **Skärmdubblering**. When AirPlay has a separate display, the app shows **Egen vy på tv:n**. You can also open the TV page in a browser and enter the room code.
+2. On another phone, open **Soffquiz**, enter the six-character room code and confirm a nickname. Guests can also scan the QR code or enter the code on [the player page](http://127.0.0.1:8787/play). The app and browser have separate seats, so reconnect in the same client. To test locally, open a separate browser profile for each guest.
 3. The host plays too by default. Use **Byt namn** to set a room nickname, or turn off **Jag spelar också** to moderate. Up to 100 players can take part.
-4. After **Hoppa in**, guests tap **Rösta på quizet**. A playing host taps **Rösta** in the app. Each player gets one ballot for **Blandat** or up to three topics, a question count, or both. The host's vote has the same weight as a guest's. The most popular count wins. Use a preset or enter a custom number. Without votes the quiz has ten mixed questions. The TV shows how many votes each leading topic received. Guests can change their vote until the quiz starts.
+4. Vote in the lobby from the app or web. Each player gets one ballot for **Blandat** or up to three topics, a question count, or both. The host's vote has the same weight as a guest's. The most popular count wins. Use a preset or enter a custom number. Without votes the quiz has ten mixed questions. The TV shows how many votes each leading topic received. Guests can change their vote until the quiz starts.
 5. The host starts the game. The heading shows the category of each question, including in **Blandat**. Each question closes after 20 seconds or when everyone has answered. Players see their own verdict, source and any available explanation as soon as they lock an answer. At reveal, the TV and phones show who picked each option, who timed out and how many got it right. Each correct answer earns one point.
 6. **Nästa fråga** becomes available as soon as the answers are public. Advance through the questions, then choose **Spela igen** for a fresh vote and another quiz with the same players and TV. **Skapa nytt rum** starts a separate room with a new code. A room expires four hours after creation or the last rematch.
 

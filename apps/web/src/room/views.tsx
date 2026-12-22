@@ -1,10 +1,10 @@
 import { Fragment, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
-import { LANGUAGES, type RoomView } from "@whoswiser/shared";
+import { LANGUAGES, RoomCodeSchema, SITE_ORIGIN, type RoomView } from "@whoswiser/shared";
 import { useLocale, type Localize } from "../locale";
 import type { Preference } from "./language";
 import { invitationQR } from "./qr";
 import { wordmark } from "../ui/brand";
-import { arrow, FeatureHeading } from "../ui/playroom";
+import { arrow, FeatureHeading, phoneIcon } from "../ui/playroom";
 import { Owl, Piece } from "../ui/owl";
 import { arrowOutIcon, checkIcon, crossIcon, lockIcon, stopwatchIcon, svg } from "../ui/dom";
 import { subjectIcon } from "../ui/subjects";
@@ -34,6 +34,16 @@ export const Intro = ({ children, tv, code, lobby, ticket }: {
     <div className="sofa-card">{children}</div>
   </section>;
 };
+
+/** Only the public room code crosses into the app. A browser seat stays in this browser. */
+export function OpenRoomInApp({ code }: { code: string }) {
+  const { t } = useLocale();
+  const room = RoomCodeSchema.safeParse(code);
+  if (location.origin !== SITE_ORIGIN || !room.success) return null;
+  return <a className="sofa-open-app" href={"whoswiser://play/" + room.data}>
+    {phoneIcon}{t("Öppna i appen", "Open in app")}{arrowOutIcon}
+  </a>;
+}
 
 export function Entry({ label, submit, send, code = false, pending = false, children }: {
   label: string; submit: string; send: (text: string) => void; code?: boolean; pending?: boolean; children?: ReactNode;
@@ -135,7 +145,7 @@ export function Lobby({ room }: { room: RoomView }) {
       <h2>{t("Skanna för att spela och rösta", "Scan to join and vote")}</h2>
       <a href={url} target="_blank" rel="noopener"><img src={image} alt={t("Gå med i spelet via QR-kod", "Scan the QR code to join")} /></a>
       <div className="sofa-manual">
-        <p>{t("Eller öppna", "Or visit")} <b>{location.host}/play</b></p>
+        <p>{t("Ange koden i appen eller på", "Enter the code in the app or at")} <b>{location.host}/play</b></p>
         <strong>{room.code}</strong>
       </div>
     </div>

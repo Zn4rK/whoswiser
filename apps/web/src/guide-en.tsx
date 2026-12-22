@@ -46,9 +46,12 @@ export function englishGuides(guide: Guide, contact: ReactNode): Section[] {
     {
       id: "soffquiz", label: "Couch Quiz", title: "Play together on TV",
       body: <>
-        <p>The host selects <strong>Couch Quiz</strong> in the app and creates a room. Guests can scan
-          the QR code or <a href="/play">enter the room code</a> of six characters. Choose your language
-          on your phone when joining. Vote for categories and the number of questions while you wait.</p>
+        <p>The host selects <strong>Couch Quiz</strong> in the app and creates a room.
+          On another phone, choose <strong>Couch Quiz</strong> and enter the six-character room code.
+          Confirm your name to vote and answer in the app. Choose your question language in <strong>Profile</strong>.</p>
+        <p>You can also scan the QR code or <a href="/play">enter the room code on the web</a>.
+          Choose <strong>Open in app</strong> or enter your name and select a language to play in your browser.
+          The TV uses the host’s question language.</p>
         <details>
           <summary>My TV isn’t on the list</summary>
           <p>Connect your phone and TV to the same Wi-Fi network. Select Google Cast in the app,
@@ -57,8 +60,9 @@ export function englishGuides(guide: Guide, contact: ReactNode): Section[] {
         </details>
         <details>
           <summary>I lost my connection</summary>
-          <p>Return to the quiz tab or open the same room link on the same phone in the same browser.
-            If you left the room, you can rejoin when the host is back in the lobby.</p>
+          <p>If you played in the app, open <strong>Couch Quiz</strong> again on the same phone.
+            On the web, reopen the room link in the same browser. If you left the room,
+            you can rejoin when the host is back in the lobby.</p>
         </details>
       </>,
     },
@@ -101,7 +105,7 @@ export function englishGuides(guide: Guide, contact: ReactNode): Section[] {
           your profile, the questions you’ve seen, your answers, response times, results and ongoing matches.
           We also save your language choice to match questions across languages. This lets you resume games,
           see new questions, track your progress and compare your results with other players.</p>
-        <p><strong>As a guest in the app</strong> you can choose Play Everyone and host Couch Quiz. If you later
+        <p><strong>As a guest in the app</strong> you can try Play Everyone. You can also host or join a Couch Quiz. If you later
           link your guest profile to a new account, your game history goes with it.</p>
         <p><strong>Signing in with Apple or Google</strong> lets you play duels and use Friends. We request
           an identifier to recognise you and store a transformed version of it with your sign-in method.
@@ -117,7 +121,7 @@ export function englishGuides(guide: Guide, contact: ReactNode): Section[] {
         <p><strong>Duel.</strong> Anyone with a regular duel code can see who sent the invitation.
           Your opponent sees your player name and how the match is going. A challenge through Friends
           is tied to that friendship.</p>
-        <p><strong>Couch Quiz.</strong> You can join on the web without an account. We store the name you
+        <p><strong>Couch Quiz.</strong> You can join in the app or on the web without an account. We store the name you
           choose in the room, your vote, answers, response times and score. Anyone with the room code can
           see names, vote totals and results. Once a question closes, everyone can see who picked each answer.
           We may show the fastest player’s name and response time at the end. Consider using a nickname.</p>
@@ -154,9 +158,9 @@ export function englishGuides(guide: Guide, contact: ReactNode): Section[] {
           Google, this data is neither linked to your identity nor used for tracking.</p>
         <p>On Android, Google Cast sends anonymous data about how Cast features are used to Google.
           Google aggregates the data to improve the service and then deletes the individual logs.</p>
-        <p>The app stores a key for your profile on your device. For Couch Quiz the browser stores a random
-          ticket per room so you can reconnect. The ticket and your question language preference may remain
-          on your device after the room expires. You can remove them by clearing site data.
+        <p>The app stores a key for your profile on your device. When you join a Couch Quiz, the app or
+          browser stores a random room ticket so you can reconnect. The ticket and your question language preference
+          may remain on your device after the room expires. In a browser, you can remove them by clearing site data.
           If you select a language for the website, we store that choice in the tab.</p>
         <p>During sign-in we use a temporary security cookie for up to ten minutes.
           When you delete an account on the web, the tab also stores a temporary verification code.</p>

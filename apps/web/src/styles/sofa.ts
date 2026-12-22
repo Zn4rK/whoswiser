@@ -133,6 +133,14 @@ export const sofa = defineGlobalStyles({
   ".sofa.phone :is(.sofa-card, .sofa-form)": { textAlign: "left", alignItems: "stretch" },
   ".sofa.phone .sofa-card p": { textWrap: "pretty" },
   ".sofa.phone .sofa-card > a": { alignSelf: "center", padding: space.tight },
+  ".sofa.phone .sofa-card > .sofa-open-app": {
+    ...typography.action, alignSelf: "stretch", display: "flex", gap: space.tight,
+    minHeight: "48px", alignItems: "center", justifyContent: "center",
+    color: "var(--colors-accent)", background: "var(--colors-mist)", borderRadius: radius.action,
+    textDecoration: "none", transition: "transform .14s var(--spring)",
+  },
+  ".sofa-open-app svg": { width: "1.1em", height: "1.1em", flex: "none" },
+  ".sofa-open-app:active": { transform: "scale(.98)" },
   ".sofa-welcome h2": { fontSize: "1.35em" },
   ".sofa-hint": { color: "var(--colors-muted)", fontSize: ".92em" },
   ".sofa.phone main": {

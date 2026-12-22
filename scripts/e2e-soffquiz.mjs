@@ -844,9 +844,13 @@ async function play(browser, client) {
       await page.waitForURL(link);
     } else await page.goto(link);
     await page.getByLabel("Vad heter du?").fill(name);
+    const appLink = page.getByRole("link", { name: "Öppna i appen" });
+    if (hosted) assert.equal(await appLink.getAttribute("href"), "whoswiser://play/" + code);
+    else assert.equal(await appLink.count(), 0, "Never route local or reviewer rooms to the public app");
     if (page === mira) await shot(page, "join");
     await page.getByText("Hoppa in").click();
     await page.getByText("Välkommen, " + name + "!").waitFor();
+    assert.equal(await appLink.count(), 0, "A joined player must keep their browser seat");
   }
   await Promise.all(displays.map((page) => page.getByText("3 i soffan").waitFor()));
   await mira.locator(".sofa-welcome .feature-heading > .piece canvas").waitFor();

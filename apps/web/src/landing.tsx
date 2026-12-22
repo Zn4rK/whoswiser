@@ -68,16 +68,16 @@ const modes = (t: Localize) => [
 
 const faq = (t: Localize) => [
   [t("Kan vi spela på olika språk?", "Can we play in different languages?"),
-    t("Ja. I en duell kan ni få samma frågor på svenska och engelska. I Soffquiz väljer du språk på mobilen när du går med. Tv:n följer värdens språk.",
-      "Yes. In a duel, you can get the same questions in English and Swedish. In Couch Quiz, choose your language on your phone when joining. The TV uses the host’s language.")],
+    t("Ja. Välj frågespråk i din profil eller när du går med på webben. Ni får samma frågor på svenska eller engelska. Tv:n följer värdens språk.",
+      "Yes. Pick your question language in your profile or when joining on the web. You’ll get the same questions in English or Swedish. The TV uses the host’s language.")],
   [t("Behöver alla ladda ner appen?", "Does everyone need the app?"),
-    t("Bara den som startar och leder ett soffquiz behöver appen för iOS eller Android. Gästerna spelar direkt i webbläsaren utan konto. Duell och Mot alla spelar du i appen.", "Only the host needs the iOS or Android app to start and run a Couch Quiz. Guests can play in a browser without an account. Duel and Play Everyone are available in the app.")],
+    t("Bara värden behöver appen. Har du den också? Välj Soffquiz och ange rumskoden. Du kan också skanna QR-koden och spela direkt i webbläsaren. Inget konto behövs för Soffquiz.", "Only the host needs the app. If you have it too, choose Couch Quiz and enter the room code. You can also scan the QR code and play in your browser. Couch Quiz works without an account.")],
   [t("När behöver jag ett konto?", "When do I need an account?"),
     t("För att spela dueller, lägga till vänner och chatta loggar du in med Apple eller Google i appen. Du kan spela Mot alla och Soffquiz som gäst.", "Sign in with Apple or Google in the app to play duels, add friends and chat. You can play Couch Quiz and Play Everyone as a guest.")],
   [t("Hur lägger jag till en vän?", "How do I add a friend?"),
     t("Välj Vänner i appen. Dela din vänkod med åtta tecken eller skriv in din kompis kod och skicka en vänförfrågan. När ni båda har sagt ja kan ni chatta och utmana varandra på duell.", "Open Friends in the app. Share your eight-character friend code or enter your friend’s code and send a friend request. Once you both accept, you can chat and challenge each other to a duel.")],
   [t("Hur hittar jag rumskoden?", "Where can I find the room code?"),
-    t("Välj Soffquiz i appen. Koden med sex tecken syns vid QR-koden på värdens mobil och på tv:n. Har du fått fem tecken är det en duellkod. Välj Duellkod i appen.", "Choose Couch Quiz in the app. The six-character code appears next to the QR code on the host’s phone and on the TV. If your code has five characters, choose Duel code in the app.")],
+    t("De sex tecknen står vid QR-koden på värdens mobil och på tv:n. Skriv in dem under Soffquiz i appen eller här på webben. Har du fått fem tecken? Välj Duellkod i appen.", "Look for six characters next to the QR code on the host’s phone or TV. Enter them under Couch Quiz in the app or here on the website. If you have five characters, choose Duel code in the app.")],
   [t("Kan vi spela utan Chromecast?", "Can we play without Chromecast?"),
     t("Ja. Från iPhone kan ni välja Skärmdubblering i Kontrollcenter och ansluta till en AirPlay-tv. Ni kan också öppna tv-vyn i en webbläsare och ange rumskoden eller spela med bara mobilerna.", "Yes. On iPhone, select Screen Mirroring in Control Centre and connect to an AirPlay TV. You can also open the TV view in a browser and enter the room code, or just use your phones.")],
   [t("Hur väljer vi ämnen och antal frågor?", "How do we choose categories and the number of questions?"),
@@ -207,12 +207,12 @@ function GameInfo() {
       <div className="guide-copy">
         <h2>{t("Så startar du ett soffquiz", "How to host a Couch Quiz")}</h2>
         <ol>
-          <li><h3>{t("Välj Soffquiz i appen", "Choose Couch Quiz in the app")}</h3><p>{t("Öppna appen på iPhone eller Android. Välj om du vill spela själv eller bara leda quizet.", "Open the app on iPhone or Android. Choose whether to play along or just host.")}</p></li>
+          <li><h3>{t("Välj Soffquiz i appen", "Choose Couch Quiz in the app")}</h3><p>{t("Skapa ett rum på iPhone eller Android. Välj om du vill spela själv eller bara leda quizet.", "Create a room on iPhone or Android. Choose whether to play along or just host.")}</p></li>
           <li><h3>{t("Visa frågorna på tv:n", "Show questions on the TV")}</h3><p>{t(
             <>Anslut via Google Cast eller AirPlay. Ni kan också öppna <a href="/tv">tv-vyn</a> på en större skärm.</>,
             <>Connect with Google Cast or AirPlay, or open the <a href="/tv">TV view</a> on a bigger screen.</>,
           )}</p></li>
-          <li><h3>{t("Bjud in och kör!", "Invite your friends")}</h3><p>{t("Gästerna skannar QR-koden och röstar i mobilen. Bara du som är värd behöver appen.", "Guests scan the QR code and vote on their phones. Only the host needs the app.")}</p></li>
+          <li><h3>{t("Bjud in och kör!", "Invite your friends")}</h3><p>{t("Vännerna anger rumskoden i appen eller skannar QR-koden. Alla kan rösta innan ni börjar.", "Friends can enter the room code in the app or scan the QR code. Everyone can vote before you start.")}</p></li>
         </ol>
         <a className="open-app" href="whoswiser://home">{phoneIcon} {t("Öppna appen", "Open the app")} {arrow}</a>
       </div>

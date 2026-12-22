@@ -11,7 +11,7 @@ import { pageLanguage } from "../src/language";
 import { LanguageContext } from "../src/locale";
 import { guestPreference, roomLocale } from "../src/room/language";
 import { Ballot, MyVote, VoteSummary } from "../src/room/ballot";
-import { Board, LanguageChoice, Stage } from "../src/room/views";
+import { Board, LanguageChoice, OpenRoomInApp, Stage } from "../src/room/views";
 
 afterEach(() => vi.unstubAllGlobals());
 
@@ -115,6 +115,19 @@ it("keeps the player name and answer texts intact, using English labels and time
     }
   }
   expect(render(<Board room={{ ...view, phase: "finished" }} tv={false}/>)).toContain("You won!");
+});
+
+it("hands only a valid public room code to the app and keeps review rooms isolated", () => {
+  vi.stubGlobal("location", new URL("https://whoswiser.com/play/abc234?lang=sv#fragment"));
+  const action = <OpenRoomInApp code="abc234"/>;
+  expect(render(action)).toContain('href="whoswiser://play/ABC234"');
+  expect(render(action)).toContain("Open in app");
+  expect(render(action, "sv")).toContain("Öppna i appen");
+  for (const code of ["ABC23", "ABC234?ticket=other", "ABC234/next", "ABC01L"]) {
+    expect(render(<OpenRoomInApp code={code}/>)).toBe("");
+  }
+  vi.stubGlobal("location", new URL("https://whoswiser-review.eagerpatch.workers.dev/play/abc234"));
+  expect(render(action)).toBe("");
 });
 
 it("uses playable English counts on the landing page and preserves the duel link", () => {
