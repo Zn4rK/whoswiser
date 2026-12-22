@@ -33,7 +33,7 @@ internal class CredentialStore(private val settings: SharedPreferences) {
         }.generateKey()
     }
 
-    private fun encrypt(origin: String, credentials: Credentials): String {
+    private inline fun <reified T> encrypt(origin: String, credentials: T): String {
         val cipher = Cipher.getInstance("AES/GCM/NoPadding")
         cipher.init(Cipher.ENCRYPT_MODE, key())
         cipher.updateAAD(origin.toByteArray())
@@ -41,7 +41,7 @@ internal class CredentialStore(private val settings: SharedPreferences) {
         return Base64.getEncoder().encodeToString(cipher.iv + encrypted)
     }
 
-    private fun decrypt(origin: String, encrypted: String): Credentials {
+    private inline fun <reified T> decrypt(origin: String, encrypted: String): T {
         val bytes = Base64.getDecoder().decode(encrypted)
         require(bytes.size >= 28)
         val cipher = Cipher.getInstance("AES/GCM/NoPadding")
@@ -63,7 +63,7 @@ internal class CredentialStore(private val settings: SharedPreferences) {
     suspend fun load(origin: String): Credentials = withContext(Dispatchers.IO) {
         val saved = settings.getString("credentials@$origin", null)
         if (saved != null) return@withContext secure {
-            decrypt(origin, saved).also { require(it.persistable) }
+            decrypt<Credentials>(origin, saved).also { require(it.persistable) }
         }
         val legacy = settings.getString("token@$origin", null) ?: return@withContext Credentials()
         // Migrate the old guest token and remove its plaintext copy in the same commit.
@@ -80,5 +80,24 @@ internal class CredentialStore(private val settings: SharedPreferences) {
         if (value == Credentials()) editor.remove(item)
         else editor.putString(item, secure { encrypt(origin, value) })
         if (!editor.commit()) throw ApiError("credential_store")
+    }
+
+    // Guest tickets have a separate encrypted record. Retiring a ticket on a socket close
+    // cannot overwrite an account change. The authenticated key includes both server and player.
+    suspend fun seats(origin: String, player: String): GuestSeats = withContext(Dispatchers.IO) {
+        if (origin == ReviewAccount.ORIGIN) return@withContext GuestSeats()
+        val key = "seats@$origin/$player"
+        val saved = settings.getString(key, null)
+        val seats = if (saved == null) emptyList() else secure { decrypt<List<GuestSeat>>(key, saved) }
+        GuestSeats(seats) { next ->
+            withContext(Dispatchers.IO) {
+                val value = if (next.isEmpty()) null else secure { encrypt(key, next) }
+                if (!settings.edit().putString(key, value).commit()) throw ApiError("credential_store")
+            }
+        }
+    }
+
+    fun clearSeats(origin: String, player: String) {
+        settings.edit().remove("seats@$origin/$player").apply()
     }
 }

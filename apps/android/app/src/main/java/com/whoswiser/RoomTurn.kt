@@ -8,7 +8,7 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import kotlinx.coroutines.delay
 
-/** The local host and the mirrored screen share one turn. Recomposition never starts a new timer. */
+/** Hosts, guests and mirrored screens use the same turn clock. Recomposition never restarts it. */
 @Stable
 internal class RoomTurn(
     val intro: State<TopicIntro>,
@@ -27,7 +27,7 @@ internal class RoomTurn(
 }
 
 @Composable
-internal fun rememberRoomTurn(page: Screen.Host, q: Question): RoomTurn {
+internal fun rememberRoomTurn(page: Screen.Couch, q: Question): RoomTurn {
     val intro = rememberIntro(page.introStart)
     val deadline = page.deadline
     fun timeLeft() = if (deadline == null) 0L

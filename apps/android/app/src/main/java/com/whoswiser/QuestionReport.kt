@@ -37,7 +37,7 @@ import androidx.compose.ui.unit.sp
 internal fun QuestionActions(game: Game, page: Screen) {
     val bounds = Modifier.widthIn(max = Space.pageLimit).fillMaxWidth()
         .padding(horizontal = pageInset(), vertical = Space.item)
-    if (page is Screen.Host && page.room.phase == "reveal" && page.room.question != null) {
+    if (page is Screen.Couch && page.hosting && page.room.phase == "reveal" && page.room.question != null) {
         Box(bounds) { CTA(page.room.advanceLabel(game.advancing), enabled = !game.busy) { game.advance(page.room) } }
         return
     }

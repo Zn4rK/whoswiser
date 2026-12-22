@@ -36,7 +36,7 @@ import kotlinx.serialization.json.*
 import kotlin.math.floor
 
 @Composable
-internal fun Host(game: Game, page: Screen.Host, cast: HostCast?, points: PointAnchors,
+internal fun Host(game: Game, page: Screen.Couch, cast: HostCast?, points: PointAnchors,
                   receipt: AnswerRuns.Receipt?, present: () -> Unit) {
     val context = LocalContext.current
     val room = page.room
@@ -109,7 +109,7 @@ internal fun Host(game: Game, page: Screen.Host, cast: HostCast?, points: PointA
             Copy(if (room.players.isEmpty()) txt(R.string.same_code) else txt(R.string.new_questions),
                 centered = true, size = 14)
             TextButton(enabled = !game.busy, onClick = { game.sofa(fresh = true) }) { Text(txt(R.string.new_room)) }
-        } else if (q != null && turn != null) HostQuestion(game, page, q, turn, wide, points, receipt)
+        } else if (q != null && turn != null) RoomQuestion(game, page, q, turn, wide, points, receipt)
         RoomInfo(room, shared = false)
         if (room.phase == "finished") ScreenControls(cast) { instructions = true }
     }
@@ -163,7 +163,7 @@ internal fun RoomInfo(room: Room, shared: Boolean = true) {
 }
 
 @Composable
-internal fun RoomStandings(room: Room, host: Game? = null) {
+internal fun RoomStandings(room: Room, host: Game? = null, personal: Boolean = host != null) {
     if (room.players.isEmpty()) return
     val finished = room.phase == "finished"
     val stacked = room.phase != "lobby" && compactWidth()
@@ -175,7 +175,7 @@ internal fun RoomStandings(room: Room, host: Game? = null) {
         }, 20)
         room.players.forEachIndexed { index, player ->
             if (!finished && index > 0) HorizontalDivider(color = Edge)
-            val me = host != null && player.name == room.you
+            val me = personal && player.name == room.you
             // The server sorts by descending score. Use each score's first place for ties.
             val place = if (finished) room.rank(player) else null
             val row = if (!finished) Modifier else {
@@ -271,7 +271,7 @@ internal fun CancelQuiz(game: Game, room: Room, mirrored: Boolean = false) {
 }
 
 @Composable
-private fun HostQuestion(game: Game, page: Screen.Host, q: Question, turn: RoomTurn, wide: Boolean,
+internal fun RoomQuestion(game: Game, page: Screen.Couch, q: Question, turn: RoomTurn, wide: Boolean,
                          points: PointAnchors, receipt: AnswerRuns.Receipt?) {
     val room = page.room
     val compact = wide || LocalConfiguration.current.screenHeightDp < 720 || LocalDensity.current.fontScale > 1.15f

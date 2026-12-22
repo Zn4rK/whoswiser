@@ -36,11 +36,11 @@ class PlayingHostTest : SwedishTextTest() {
         assertNull(revealed.copy(choice = null).feedback(shared = false)?.time)
         assertNull(revealed.copy(yourElapsedMs = null).feedback(shared = false)?.time)
         assertNull(revealed.copy(phase = "finished").feedback(shared = false))
-        assertNull(Screen.Host(revealed, null).tab)
+        assertNull(Screen.Couch(revealed, null).tab)
     }
 
     @Test fun onlyAParticipatingHostCanAnswerAndRetryTheSamePick() {
-        val page = Screen.Host(room, deadline = 100L)
+        val page = Screen.Couch(room, deadline = 100L)
         assertTrue(page.accepts(1, 50L))
         assertFalse(page.accepts(1, 100L))
         assertFalse(page.accepts(4, 50L))
@@ -55,7 +55,7 @@ class PlayingHostTest : SwedishTextTest() {
     @Test fun oneStartSurvivesFreshCountsPrivateFeedbackReconnectAndReveal() {
         val q = requireNotNull(room.question).copy(startsAt = 4750L)
         val opening = room.copy(question = q)
-        val page = Screen.Host(opening, opening.deadline(1_000L))
+        val page = Screen.Couch(opening, opening.deadline(1_000L))
         assertEquals(1650L, page.start)
         assertEquals(1650L, page.introStart)
         assertFalse(page.accepts(1, 1649L))
@@ -82,13 +82,13 @@ class PlayingHostTest : SwedishTextTest() {
         assertEquals(page.start, closed.start)
         assertNull(closed.deadline)
         assertEquals(0L, closed.introStart)
-        assertEquals(0L, Screen.Host(revealed, null).introStart)
+        assertEquals(0L, Screen.Couch(revealed, null).introStart)
         val next = opening.copy(index = 2, serverNow = 5500L, question = q.copy(index = 2, startsAt = 6150L, serverNow = 5500L))
         assertEquals(3050L, closed.updated(next, 2400L).start)
     }
 
     @Test fun reconnectingToAnAlreadyRunningQuestionNeverBuysAFreshIntro() {
-        val page = Screen.Host(room, room.deadline(10_000L))
+        val page = Screen.Couch(room, room.deadline(10_000L))
         assertEquals(7900L, page.introStart)
         assertEquals(1f, TopicIntro(10_000L - page.introStart, true).reveal(3))
         assertTrue(page.accepts(0, 10_000L))
@@ -106,10 +106,10 @@ class PlayingHostTest : SwedishTextTest() {
 
     @Test fun aPresenterCanCancelButAnOldDialogCannotCancelTheNextQuestionOrGame() {
         val presenting = room.copy(you = null)
-        val page = Screen.Host(presenting, deadline = 100L)
+        val page = Screen.Couch(presenting, deadline = 100L)
         assertTrue(page.canCancel(presenting))
         assertTrue(page.copy(room = presenting.copy(phase = "reveal")).canCancel(presenting))
-        assertTrue(Screen.Host(room.copy(choice = 2), 100L).canCancel(room))
+        assertTrue(Screen.Couch(room.copy(choice = 2), 100L).canCancel(room))
         assertFalse(page.canCancel(presenting.copy(phase = "lobby")))
         assertFalse(page.copy(room = presenting.copy(phase = "finished")).canCancel(presenting))
         assertFalse(page.copy(room = presenting.copy(index = 2)).canCancel(presenting))
@@ -118,7 +118,7 @@ class PlayingHostTest : SwedishTextTest() {
     }
 
     @Test fun cancellationDiscardsTheOldTimerPendingChoiceAndLateReveal() {
-        val page = Screen.Host(room, deadline = 100L, pendingChoice = 2)
+        val page = Screen.Couch(room, deadline = 100L, pendingChoice = 2)
         val counts = page.updated(room.copy(answered = 1), 90L)
         assertEquals(2, counts.pendingChoice)
         assertEquals(100L, counts.deadline)
@@ -139,7 +139,7 @@ class PlayingHostTest : SwedishTextTest() {
     @Test fun onlyAnExistingGuestCanBeRemovedFromTheCurrentHostView() {
         for (phase in listOf("lobby", "question", "reveal", "finished")) {
             val active = room.copy(phase = phase)
-            val host = Screen.Host(active, deadline = null)
+            val host = Screen.Couch(active, deadline = null)
             assertTrue(host.canKick(active, "Agnes"))
             assertFalse(host.canKick(active, "Mia"))
             assertFalse(host.canKick(active, "agnes"))
@@ -148,13 +148,13 @@ class PlayingHostTest : SwedishTextTest() {
             assertFalse(host.canKick(active.copy(code = "DEF567"), "Agnes"))
             assertFalse(host.copy(room = active.copy(players = active.players.drop(1))).canKick(active, "Agnes"))
             val presenter = active.copy(you = null)
-            assertTrue(Screen.Host(presenter, null).canKick(presenter, "Agnes"))
+            assertTrue(Screen.Couch(presenter, null).canKick(presenter, "Agnes"))
         }
     }
 
     @Test fun removingAGuestMayDecreaseTheAnswerCountWithoutResettingTheClock() {
         val active = room.copy(answered = 1)
-        val page = Screen.Host(active, deadline = 100L)
+        val page = Screen.Couch(active, deadline = 100L)
         val impossible = active.copy(answered = 0, serverNow = 4150)
         assertSame(page, page.updated(impossible, 70L))
         val smaller = impossible.copy(players = active.players.drop(1))

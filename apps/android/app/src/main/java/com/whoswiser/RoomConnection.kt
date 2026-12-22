@@ -27,7 +27,7 @@ internal class RoomConnection(
     private val open: () -> RoomSocket,
     private val read: suspend () -> Room,
     private val post: suspend (String, JsonObject) -> Room,
-    private val current: () -> Screen.Host?,
+    private val current: () -> Screen.Couch?,
     private val accept: (Room) -> Unit,
     private val interrupted: () -> Unit,
     private val now: () -> Long = SystemClock::elapsedRealtime,
@@ -71,7 +71,7 @@ internal class RoomConnection(
                 return
             } catch (e: Exception) {
                 if (e !is IOException && e !is SerializationException) throw e
-                if (e is ApiError && e.code == "not_found") throw e
+                if (e is ApiError && e.endsRoom()) throw e
             } finally {
                 live = null
             }
@@ -87,7 +87,7 @@ internal class RoomConnection(
                     fresh.value++
                 } catch (e: Exception) {
                     if (e !is IOException && e !is SerializationException) throw e
-                    if (e is ApiError && e.code in listOf("not_found", "unauthorized")) throw e
+                    if (e is ApiError && (e.endsRoom() || e.code == "unauthorized")) throw e
                 }
             }
             if (now() - started > 30_000L) failures = 0
@@ -98,7 +98,7 @@ internal class RoomConnection(
     private fun outstanding(turn: Room, choice: Int?): Boolean {
         val page = current() ?: return false
         if (!active || !page.room.sameTurn(turn)) return false
-        return if (choice == null) page.room.phase == turn.phase &&
+        return if (choice == null) page.hosting && page.room.phase == turn.phase &&
             (turn.phase == "lobby" || turn.phase == "reveal") && page.room.players.isNotEmpty()
         else page.accepts(choice, now())
     }

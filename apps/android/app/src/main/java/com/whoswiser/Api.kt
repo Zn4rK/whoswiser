@@ -78,6 +78,8 @@ internal class Api(context: Context, private val review: ReviewAccount? = null) 
         private set
     // A token and room are always bound to one origin, including when switching debug servers.
     private val store = CredentialStore(settings)
+    suspend fun seats(player: String) = store.seats(origin, player)
+    fun clearSeats(player: String) = store.clearSeats(origin, player)
     private var credentials by mutableStateOf(Credentials())
     private val roomKey get() = "room@$origin"
     val token get() = review?.token ?: credentials.token
@@ -171,8 +173,10 @@ internal suspend fun postAnswer(url: URL, bearer: String?, body: JsonObject, ver
 
 internal suspend fun <T> exchange(
     url: URL, bearer: String?, body: JsonObject?, streamAnswer: Boolean = false,
+    roomTicket: String? = null,
     read: suspend (HttpURLConnection) -> T,
 ): T = withContext(Dispatchers.IO) {
+    require(roomTicket == null || (bearer == null && roomTicketPattern.matches(roomTicket)))
     ReviewAccount.checkRoute(url, bearer)
     val http = url.openConnection() as HttpURLConnection
     try {
@@ -183,6 +187,7 @@ internal suspend fun <T> exchange(
         http.connectTimeout = 7000
         http.readTimeout = 10000
         if (bearer != null) http.setRequestProperty("Authorization", "Bearer $bearer")
+        if (roomTicket != null) http.setRequestProperty("X-Room-Ticket", roomTicket)
         if (streamAnswer) {
             http.setRequestProperty("Accept", NDJSON)
             http.setRequestProperty("Accept-Encoding", "identity")
@@ -199,7 +204,11 @@ internal suspend fun <T> exchange(
                 wire.parseToJsonElement(response.orEmpty()).jsonObject["error"]
                     ?.jsonObject?.get("code")?.jsonPrimitive?.content
             }.getOrNull()
-            throw ApiError(code ?: "unknown")
+            throw ApiError(code ?: when {
+                roomTicket != null && http.responseCode == 401 -> "seat_lost"
+                roomTicket != null && http.responseCode == 404 -> "not_found"
+                else -> "unknown"
+            })
         }
         read(http)
     } finally {

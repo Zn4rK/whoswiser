@@ -127,6 +127,80 @@ it("requires a signed-in app for room creation and controls while web guests sti
   expect(await read(await post(path + "/answer", guest, { index: 0, choice: 1 }))).toMatchObject({ choice: 1 });
 });
 
+it("keeps an iOS guest's seat and private answer across retries in an Android-hosted room", async () => {
+  const host = await Player.signUp("Alma");
+  const room = await read(await host.raw("POST", "/rooms", { play: true }));
+  const path = "/rooms/" + room.code;
+  const post = (action: string, body: unknown) => host.raw("POST", path + action, body).then(read);
+  const ticket = "ab".repeat(32);
+  const guest = (action = "", body?: unknown) => exports.default.fetch("http://test/api" + path + action, {
+    method: body ? "POST" : "GET",
+    headers: { "X-WhosWiser-Client": "ios", "X-Room-Ticket": ticket, "X-Question-Language": "en" },
+    body: JSON.stringify(body),
+  });
+  const { open } = sockets(room.code);
+  const identify = { type: "guest", ticket };
+  const seat = { you: "Amy", language: "en" };
+  const start = { game: 1, index: -1 };
+  const hostVote = { categories: [], count: 1 };
+  const guestVote = { categories: [MIXED_CATEGORY], count: null };
+  expect(await read(await guest("/join", { name: "Amy" }))).toMatchObject(seat);
+  await post("/vote", { game: 1, ...hostVote });
+  const voted = await read(await guest("/vote", { game: 1, ...guestVote }));
+  expect(voted).toMatchObject({ ...seat, total: 1, voting: { voters: 2, mine: guestVote } });
+  expect(await read(await host.raw("GET", path))).toMatchObject({ you: "Alma", voting: { voters: 2, mine: hostVote } });
+  await failed(await guest("/next", start), 401);
+
+  let phone = await open("guest");
+  try {
+    phone.send(identify);
+    expect(await phone.read()).toMatchObject({ ...seat, voting: { mine: guestVote } });
+    phone.send({ type: "next", ...start });
+    expect(await phone.read()).toMatchObject({ error: { code: "unauthorized" } });
+    const first = await post("/next", start);
+    expect(await phone.read()).toMatchObject({
+      ...seat, phase: "question", index: 0, total: 1, question: { startsAt: first.question!.startsAt },
+    });
+    await waitForIntro();
+    const answer = { game: 1, index: 0, choice: 2 };
+    phone.send({ type: "answer", ...answer });
+    const locked = RoomViewSchema.parse(await phone.read());
+    expect(locked).toMatchObject({
+      ...seat, ...answer, answered: 1, phase: "question", correctChoice: null, yourAnswerCorrect: expect.any(Boolean),
+    });
+    phone.close();
+    expect(await read(await host.raw("GET", path))).toMatchObject({
+      language: "sv", you: "Alma", answered: 1, choice: null, yourAnswerCorrect: null, correctChoice: null,
+    });
+
+    // A mobile handoff can replay a join or an unacknowledged answer over HTTP before the next socket opens.
+    const resumed = {
+      ...seat, ...answer, answered: 1, yourAnswerCorrect: locked.yourAnswerCorrect,
+      yourElapsedMs: locked.yourElapsedMs, details: locked.details, players: locked.players,
+    };
+    expect(await read(await guest("/join", { name: "Amy" }))).toMatchObject(resumed);
+    expect(await read(await guest("/answer", answer))).toMatchObject(resumed);
+    expect(await read(await guest())).toMatchObject(resumed);
+    phone = await open("guest");
+    phone.send(identify);
+    expect(await phone.read()).toMatchObject(resumed);
+    const reveal = await post("/answer", { game: 1, index: 0, choice: 1 });
+    expect(reveal).toMatchObject({ phase: "reveal", you: "Alma", choice: 1, answered: 2 });
+    expect(locked.yourAnswerCorrect).toBe(reveal.correctChoice === answer.choice);
+    expect(await phone.read()).toMatchObject({
+      ...seat, phase: "reveal", choice: 2, yourAnswerCorrect: locked.yourAnswerCorrect, players: reveal.players,
+    });
+    await post("/next", { game: 1, index: 0 });
+    expect(await phone.read()).toMatchObject({ ...seat, phase: "finished" });
+    await post("/rematch", { game: 1 });
+    expect(await phone.read()).toMatchObject({ ...seat, phase: "lobby", game: 2 });
+    await failed(await guest("/leave", { game: 1 }), 409);
+    expect(await read(await guest("/leave", { game: 2 }))).toMatchObject({ you: null, players: [{ name: "Alma" }] });
+    await phone.closedWith(4002);
+    await failed(await guest(), 401);
+  } finally { phone.close(); }
+});
+
 it("runs a complete room for two QR guests, keeps secrets off the display and expires it", { timeout: 20_000 }, async () => {
   const host = await Player.signUp("Hedda");
   const other = await Player.signUp("Gustav");

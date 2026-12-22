@@ -1,7 +1,8 @@
 # Who’s Wiser? för Android
-Från version 0.3.0 skapar och styr du soffquiz i appen. Webben används av gäster och för
-att visa quizet på en skärm. Länken `whoswiser://home` öppnar appen. Välj **Soffquiz**
-för att skapa eller återuppta ett rum. Uppdatera äldre testbyggen innan du startar ett rum.
+I Android-bygge 44 kan du både leda och delta i ett soffquiz direkt i appen.
+Öppna **Soffquiz** och välj **Skapa rum** på den ena telefonen. På den andra väljer du
+**Gå med i rum** och anger de sex tecknen som värden visar. Ni kan båda spela med gästprofiler.
+Länken `whoswiser://home` öppnar appen.
 
 Native Kotlin och Jetpack Compose, Android 8 (API 26) eller senare. Appen använder samma Worker och frågor som iOS och webbklienten. Appnamnet finns i `app/src/main/res/values/styles.xml`. Gradle paketerar spelgrafik, inloggningsikoner, typsnitten Familjen Grotesk och Google Sans samt deras licenser från `../../brand`. Typsnitten finns lokalt i appen.
 
@@ -37,7 +38,7 @@ Lägg de två separata demokontonas uppgifter i **Play Console → App content �
 
 1. Starta en ny installation utan aktiv profil. Välj **Demo account** (svenska **Demokonto**) på välkomstskärmen. Fyll i **Username** och **Password** från Play Console och välj **Sign in**. Ingen Apple- eller Google-inloggning behövs.
 2. Öppna **Friends** för att chatta med det andra demokontot och starta en duell. Använd det andra kontot på en annan testenhet eller växla konto via **Profile → Account settings → Sign out**. Kontoradering finns under **Delete account** i samma meny.
-3. I **Couch Quiz** kan en annan spelare skanna rummets QR-kod med mobilen och delta på demowebben. För att prova Google Cast, logga ut från demot och välj **Play as a guest**. Cast-mottagaren tar endast emot rum på den publika servern.
+3. I **Couch Quiz** väljer du **Create room**. En spelare med det andra demokontot på en annan Android-enhet kan välja **Join a room** och skriva in koden. Det går också att skanna QR-koden och delta på demowebben. För att prova Google Cast, logga ut från demot och välj **Play as a guest**. Cast-mottagaren tar endast emot rum på den publika servern.
 
 Android använder en egen Worker på `https://whoswiser-play-review.eagerpatch.workers.dev`. Demoinloggningen skickas till `POST /api/review/login` där. Appen behåller demosessionen enbart i minnet och håller demots anrop, chatt, inbjudningar och rum åtskilda från ordinarie spelare och iOS-demot. En aktiv gästprofil eller annan inloggning kan inte ersättas med ett demokonto.
 
@@ -66,7 +67,7 @@ På välkomstskärmen, under **Profil** och vid inloggning för dueller eller v�
 
 **Mot alla** och **Soffquiz** är öppna för gäster. **Vänner** och **Duell** kräver ett konto, även när du har fått en inbjudan. Välj Apple eller Google på välkomstskärmen för att skapa ett konto eller logga in. Första gången väljer du ett spelarnamn. Bara aktiverade inloggningssätt visas. Appen läser tillgängligheten från `GET /api/auth/providers`.
 
-Välj **Profil → Byt namn** för att ändra ditt spelarnamn som gäst eller inloggad spelare. Ange 1–16 tecken och tryck på **Spara**. Ditt nya namn visas på startsidan och i nya soffquiz. Du behåller dina resultat och din samling. I ett befintligt rum ändrar du namnet separat i lobbyn.
+Välj **Profil → Byt namn** för att ändra ditt spelarnamn som gäst eller inloggad spelare. Ange 1–16 tecken och tryck på **Spara**. Ditt nya namn visas på startsidan och i nya soffquiz. Du behåller dina resultat och din samling. Värden kan också byta namn i lobbyn. Som deltagare väljer du namn när du går med.
 
 Öppna **Profil** och välj **Konto och inloggning** som gäst för att spara profilen med Apple eller Google. Om du redan har ett konto med den inloggningen får du välja om du vill byta till det kontot. I så fall sparas gästprofilen separat på telefonen. Du kommer tillbaka till gästen när du loggar ut från kontot. Du hittar **Radera konto** under **Kontoinställningar** och **Radera profil** under **Konto och inloggning**. Båda kräver en bekräftelse.
 
@@ -93,7 +94,7 @@ Kör den lokala utvecklingsservern med `npm run dev:worker`. För varje emulator
 
 ## Design
 
-På startsidan öppnar **Mot alla** listan med ämnen. Under ugglan delar **Soffquiz** och **Ny duell** på en rad. Med stor text på smala skärmar får de varsin rad. Välj **Skapa rum** på det rosa kortet **Soffquiz** för att spela på tv. Från det mintgröna kortet **Ny duell** kan du logga in eller utmana en vän. Välj **Duellkod** vid spelarnamnet för att gå med i en duell. I menyn längst ner tar **Spela** dig till sidans början. **Vänner** visar förfrågningar och chattar. Tryck på ett ämne under **Profil** för att öva. Där kan du också öppna **Konto och inloggning** som gäst eller **Kontoinställningar** som inloggad.
+På startsidan öppnar **Mot alla** listan med ämnen. Under ugglan delar **Soffquiz** och **Ny duell** på en rad. Med stor text på smala skärmar får de varsin rad. På det rosa kortet **Soffquiz** väljer du om du vill skapa ett rum eller gå med i någon annans. Från det mintgröna kortet **Ny duell** kan du logga in eller utmana en vän. Välj **Duellkod** vid spelarnamnet för att gå med i en duell. I menyn längst ner tar **Spela** dig till sidans början. **Vänner** visar förfrågningar och chattar. Tryck på ett ämne under **Profil** för att öva. Där kan du också öppna **Konto och inloggning** som gäst eller **Kontoinställningar** som inloggad.
 
 `Design.kt` samlar paletten, `Space` och `ShapeSize`. Sidmarginal och panelernas inre marginal är 20 dp. Använd 16 dp mellan avsnitt, 12 dp mellan närliggande element och 8 eller 4 dp för detaljer. Paneler, mindre kort och fält har hörnradier på 26, 18 respektive 16 dp. QR-koden har minst fyra fria moduler runt om, utöver kortets marginal. På smala skärmar visas koden ovanför texten.
 
@@ -143,11 +144,14 @@ De 24 ämnena, **Blandat** och reservsymbolen har var sin transparent PNG på 19
 
 * **Ny duell** skapar en duell. Dela länken eller ange koden under **Duellkod**. Appen delar exempelvis `https://whoswiser.com/join/ABCDE`. Både den adressen och djuplänken `whoswiser://join/ABCDE` fyller i koden när de öppnas i appen. Android verifierar webbdomänens koppling till den signerade appen med `/.well-known/assetlinks.json`. Utan verifiering öppnas delade webblänkar normalt i webbläsaren. Spelarna väljer kategori varannan rond. Efter sex ronder kan de begära revansch.
 * **Mot alla** ger en omgång med tio frågor. Välj samma kategori igen för att fortsätta en pausad omgång. Efter varje svar går det att läsa källan och rapportera frågan.
-* **Soffquiz** låter dig leda och spela samtidigt. Nya rum har **Jag spelar också** aktiverat med ditt profilnamn. Slå av reglaget i lobbyn om du bara vill leda spelet. Du kan även slå på det när du återvänder till ett äldre rum som ännu inte startat. Tryck på **Visa på tv** för helskärm med skärmspegling eller **Välj tv** om Google Cast är konfigurerat. Gästerna skannar QR-koden med mobilkameran och svarar i webbläsaren på en adress som `https://whoswiser.com/play/ABC234`. På en separat skärm går det också att visa `https://whoswiser.com/tv/ABC234`. Tryck på start när alla är med. Öppna Soffquiz igen för att återvända till det senaste rummet.
+* **Soffquiz → Skapa rum** låter dig leda och spela samtidigt. Nya rum har **Jag spelar också** aktiverat med ditt profilnamn. Slå av reglaget i lobbyn om du bara vill leda spelet. Tryck på **Visa på tv** för helskärm med skärmspegling eller **Välj tv** om Google Cast är konfigurerat. På en separat skärm går det också att visa `https://whoswiser.com/tv/ABC234`. Tryck på start när alla är med. Välj **Fortsätt som värd** för att återvända till ditt rum.
+* **Soffquiz → Gå med i rum** öppnar ett formulär med ditt namn ifyllt. Skriv rumskoden eller klistra in en länk som `https://whoswiser.com/play/ABC234`. Du kan byta namn för just den här omgången innan du trycker på **Gå med**. Djuplänken `whoswiser://play/ABC234` fyller i rumskoden. Om du redan spelar väljer du själv om du vill öppna inbjudan. Den som vill spela på webben kan skanna värdens QR-kod med mobilkameran.
+
+Som gäst kan du rösta, svara, se ditt resultat och stanna kvar för omspel. Du får frågorna på det frågespråk du hade när du gick med. Värden styr när spelet börjar och går vidare. Använd bakåtknappen eller krysset för att gå till startsidan med platsen kvar. Välj **Soffquiz → Tillbaka till** och din rumskod för att fortsätta, även efter en omstart. Om du hellre vill ge upp platsen och poängen väljer du **Lämna rummet** och bekräftar.
 
 I lobbyn kan du välja **Byt namn** för att spela under ett annat namn i rummet. Profilnamnet är oförändrat. Välj **Rösta** för att föreslå antal frågor, ämnen eller båda. Välj ett förslag eller skriv ett eget antal inom intervallet som visas. Du kan välja upp till tre ämnen eller **Blandat**. Tryck på **Spara röst** för att skicka ditt val. Ändra en sparad röst med **Ändra** eller välj **Rensa** och sedan **Ta bort röst**. Lobbyn och helskärmsvyn visar löpande vilket antal och vilka ämnen som leder. Utan röster blir det tio blandade frågor.
 
-När du spelar som värd trycker du på ett av de fyra svaren i appen. Du ser genast om du svarade rätt. Cast-tv:n visar bara antal svar tills alla svarat eller tiden gått ut. Efter ditt svar kan du läsa en förklaring, se svårighetsgrad och öppna källan om den finns.
+Tryck på ett av de fyra svaren i appen. Både värden och gästerna får direkt se om de svarade rätt. Cast-tv:n visar bara antal svar tills alla svarat eller tiden gått ut. Efter ditt svar kan du läsa en förklaring, se svårighetsgrad och öppna källan om den finns.
 
 När frågan stängs får varje spelare en egen rundad namnetikett under sitt svar. På värdens telefon fortsätter etiketterna på nästa rad om de inte ryms. Ditt namn får en violett etikett med **(du)**. De som inte hann svara står under **Inget svar**. På en delad skärm visas alla namn på samma sätt. Är ni många växlar skärmen mellan grupper av namn var tredje sekund. Välj **Allas svar** för hela listan med svar, uteblivna svar och poäng. Du styr när nästa fråga börjar.
 
@@ -169,7 +173,7 @@ Vid spegling ser alla din skärm. Du kan svara direkt i helskärm. Vyn döljer d
 
 ## Google Cast och distribution
 
-Mottagaren `DF92C4B2` är publicerad utan kataloglistning. Appens mottagarsida finns på `https://whoswiser.com/cast`. Anslut mobilen och en tv med Google Cast till samma wifi. Välj **Soffquiz → Välj tv**. Du behöver inte registrera tv:ns serienummer.
+Mottagaren `DF92C4B2` är publicerad utan kataloglistning. Appens mottagarsida finns på `https://whoswiser.com/cast`. Anslut mobilen och en tv med Google Cast till samma wifi. Skapa ett rum i **Soffquiz** och tryck på **Välj tv**. Du behöver inte registrera tv:ns serienummer.
 
 När du är ansluten visas **Stoppa cast** högst upp i värdvyn. Tryck där för att stänga quizet på tv:n. Spelet fortsätter på mobilen och alla deltagare är kvar. Du kan också avsluta via Androids Cast-dialog. För skärmspegling som startades i Google Home använder du fortfarande Google Home.
 
@@ -187,7 +191,9 @@ För en egen mottagare går det också att ange dessa två parametrar med `:app:
 
 Appen skapar och återupptar rum via HTTP. När spelledaren visar rummet använder `RoomSocket.kt` en WebSocket till `/api/rooms/:code/ws` med värdens token i Authorization-huvudet. Servern skickar aktuellt läge och ändringar. Värdens egna svar och kommandot för nästa fråga använder samma anslutning. Deltagande, namnbyte, sparade röster, borttagning av spelare, avbrott och omspel skickas via HTTP. Vid anslutningsfel kan appen skicka samma svar över HTTP med värdens token. Nedräkningen sker på telefonen.
 
-Anslutningen hålls öppen genom resultatvisning och omspel. När en gäst lämnar försvinner namnet från listan även efter sista frågan. I en stilla lobby och på resultatskärmen skickas inga återkommande anrop. Sena uppdateringar från tidigare omgångar ignoreras. Anslutningen stängs när appen går till bakgrunden eller värden lämnar rummet.
+Som deltagare får du en separat biljett för varje server, profil och rum. `GuestSeat.kt` skapar 32 slumpbyte och sparar biljetten krypterad före första anslutningen. Demot håller biljetterna i minnet. Appen skickar biljetten i `X-Room-Ticket` vid HTTP-anrop och i första meddelandet på `/api/rooms/:code/ws?role=guest`. Kontots token används bara i värdflödet. Den egna rösten och svaren visas i deltagarvyn. Värden får dessutom löpande uppdateringar av röster och antal svar. Om värden tar bort en gäst döljs genvägen och den spärrade biljetten behålls. När en gäst själv lämnar raderas biljetten. En utgången biljett påverkar bara rummet.
+
+Anslutningen hålls öppen genom resultatvisning och omspel. När en gäst lämnar försvinner namnet från listan även efter sista frågan. I en stilla lobby och på resultatskärmen skickas inga återkommande anrop. Sena uppdateringar från tidigare omgångar ignoreras. Anslutningen stängs när appen går till bakgrunden eller du stänger rumsvyn.
 
 När appen blir aktiv igen eller telefonen byter nät ansluter den direkt och hämtar aktuellt rumsläge. Vid ett avbrott försöker den igen efter 250 ms och därefter efter 2, 4, 8, 16 och som mest 32 sekunder. Om en ny WebSocket inte kan öppnas används HTTP för att hämta rumsläget. Det går att styra quizet via HTTP under avbrottet.
 

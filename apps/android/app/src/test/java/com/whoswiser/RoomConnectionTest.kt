@@ -19,7 +19,7 @@ class RoomConnectionTest : SwedishTextTest() {
         Question(1, 0, 2, "Djur", "Ugglor", "Vilken?", listOf("A", "B", "C", "D"), 1000, 15000, 1000))
 
     private class Visit(val server: MockWebServer, initial: Room) {
-        private var page = Screen.Host(initial, initial.deadline(1000L))
+        private var page = Screen.Couch(initial, initial.deadline(1000L))
         private val path = "/api/rooms/" + initial.code
         val commands = Channel<String>(Channel.UNLIMITED)
         val snapshots = Channel<Room>(Channel.UNLIMITED)

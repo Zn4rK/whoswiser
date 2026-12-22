@@ -316,7 +316,7 @@ private fun MultiplayerModes(game: Game, height: Dp, gap: Dp) {
         // Keep both actions legible when the player increases the system text size.
         val stack = (maxWidth - gap) / 2 < 132.dp * LocalDensity.current.fontScale.coerceAtLeast(1f)
         val side = minOf(height - 86.dp, (maxWidth - gap) / 2 - Space.group)
-        val sofaLabel = if (game.pendingHome == HomeAction.Sofa) txt(R.string.opening) else txt(R.string.create_room)
+        val sofaLabel = txt(R.string.create_or_join)
         val duelLabel = when {
             game.guest -> txt(R.string.sign_in)
             game.pendingHome == HomeAction.Duel -> txt(R.string.creating)
@@ -324,7 +324,7 @@ private fun MultiplayerModes(game: Game, height: Dp, gap: Dp) {
         }
         @Composable fun sofa(modifier: Modifier) {
             MultiplayerMode(modifier, txt(R.string.couch_quiz), sofaLabel, Pink, R.drawable.sofa, R.drawable.scene_sofa,
-                height, side, stack, false, 40) { game.sofa() }
+                height, side, stack, false, 40, game::chooseSofa)
         }
         @Composable fun duel(modifier: Modifier) {
             MultiplayerMode(modifier, txt(R.string.new_duel), duelLabel, Mint, R.drawable.duel, R.drawable.scene_duel,

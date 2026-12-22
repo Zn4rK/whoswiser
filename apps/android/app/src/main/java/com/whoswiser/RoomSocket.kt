@@ -28,10 +28,15 @@ private fun parseRoom(text: String): Room = try {
  * Parse each snapshot once on OkHttp's reader thread, away from Compose and touch input.
  * The caller's coroutine handles snapshots and acknowledges commands in order.
  */
-internal class RoomSocket(origin: String, private val code: String, token: String) {
-    init { ReviewAccount.checkRoute(URL("$origin/api/rooms/$code/ws"), token) }
-    private val request = Request.Builder().url("$origin/api/rooms/$code/ws")
-        .header(QuestionLanguage.HEADER, QuestionLanguage.current).header("Authorization", "Bearer $token").build()
+internal class RoomSocket(origin: String, private val code: String, token: String?, private val ticket: String? = null) {
+    init {
+        require((token == null) != (ticket == null))
+        require(ticket == null || roomTicketPattern.matches(ticket))
+        ReviewAccount.checkRoute(URL("$origin/api/rooms/$code/ws"), token)
+    }
+    private val request = Request.Builder().url("$origin/api/rooms/$code/ws" + if (ticket != null) "?role=guest" else "")
+        .header(QuestionLanguage.HEADER, QuestionLanguage.current)
+        .apply { if (token != null) header("Authorization", "Bearer $token") }.build()
     private val messages = Channel<Result<Room>>(capacity = 128)
     private var socket: WebSocket? = null
     private class Pending(val game: Int, val index: Int, val answering: Boolean) {
@@ -42,6 +47,13 @@ internal class RoomSocket(origin: String, private val code: String, token: Strin
     private var pending: Pending? = null
 
     private val listener = object : WebSocketListener() {
+        override fun onOpen(webSocket: WebSocket, response: Response) {
+            if (ticket != null) webSocket.send(buildJsonObject {
+                put("type", "guest")
+                put("ticket", ticket)
+            }.toString())
+        }
+
         override fun onMessage(webSocket: WebSocket, text: String) {
             val result = runCatching { parseRoom(text) }
             if (messages.trySend(result).isFailure) messages.close(IOException("Room updates overflow"))
@@ -49,13 +61,21 @@ internal class RoomSocket(origin: String, private val code: String, token: Strin
 
         override fun onClosing(webSocket: WebSocket, code: Int, reason: String) {
             webSocket.close(1000, null)
-            messages.close(if (code == 4004) ApiError("not_found") else IOException("Room closed"))
+            messages.close(when {
+                code == 4004 -> ApiError("not_found")
+                ticket != null && code == 4002 -> ApiError("seat_left")
+                ticket != null && code == 4003 -> ApiError("seat_removed")
+                else -> IOException("Room closed")
+            })
         }
 
         override fun onFailure(webSocket: WebSocket, t: Throwable, response: Response?) {
             // An expired room, or a code reassigned to another host, cannot be resumed.
-            val closed = response?.code == 404 || response?.code == 403
-            messages.close(if (closed) ApiError("not_found") else IOException("Room disconnected", t))
+            messages.close(when {
+                ticket != null && response?.code in listOf(401, 403) -> ApiError("seat_lost")
+                response?.code == 404 || response?.code == 403 -> ApiError("not_found")
+                else -> IOException("Room disconnected", t)
+            })
         }
     }
 
@@ -64,6 +84,7 @@ internal class RoomSocket(origin: String, private val code: String, token: Strin
 
     /** False means the command was never queued and it is safe to use the HTTP fallback. */
     private suspend fun send(index: Int, choice: Int?, game: Int): Boolean {
+        if (ticket != null && choice == null) return false
         val active = socket ?: return false
         check(pending == null)
         val move = Pending(game, index, choice != null)
@@ -73,7 +94,7 @@ internal class RoomSocket(origin: String, private val code: String, token: Strin
                 put("type", if (choice == null) "next" else "answer")
                 put("index", index)
                 if (choice != null) put("choice", choice)
-                if (game > 1) put("game", game)
+                if (ticket != null || game > 1) put("game", game)
             }
             if (!active.send(command.toString())) return false
             // A stale connection can accept a write locally without ever delivering it.
@@ -100,11 +121,14 @@ internal class RoomSocket(origin: String, private val code: String, token: Strin
                 val next = try {
                     snapshot.getOrThrow()
                 } catch (e: ApiError) {
+                    if (ticket != null && e.code == "unauthorized") throw ApiError("seat_lost")
+                    if (ticket != null && e.endsRoom()) throw e
                     val command = pending ?: throw e
                     command.ack.completeExceptionally(e)
                     continue
                 }
                 if (next.code != code) throw IOException("Wrong room")
+                if (ticket != null && !next.playing) throw ApiError("seat_lost")
                 socket = active
                 onRoom(next)
                 pending?.let {

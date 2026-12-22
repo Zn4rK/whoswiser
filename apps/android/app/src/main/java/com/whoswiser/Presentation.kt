@@ -31,7 +31,7 @@ import androidx.core.view.WindowInsetsControllerCompat
 
 /** A second layout for the current host state, with no network or separate session. */
 @Composable
-fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
+fun Presentation(game: Game, page: Screen.Couch, close: () -> Unit) {
     val room = page.room
     val q = room.question
     val turn = q?.let { rememberRoomTurn(page, it) }
@@ -224,7 +224,7 @@ internal fun stageColumns(width: Float, height: Float): Int =
 
 @Composable
 private fun ColumnScope.StageQuestion(
-    game: Game, page: Screen.Host, q: Question, turn: RoomTurn, columns: Int, wide: Boolean, big: Boolean, short: Boolean,
+    game: Game, page: Screen.Couch, q: Question, turn: RoomTurn, columns: Int, wide: Boolean, big: Boolean, short: Boolean,
 ) {
     val room = page.room
     val haptic = LocalHapticFeedback.current

@@ -101,7 +101,7 @@ private fun LeadingTopics(voting: Voting) {
 
 /** Keep the local draft intact while votes from other phones arrive. */
 @Composable
-private fun Ballot(game: Game, room: Room, voting: Voting, close: () -> Unit) {
+internal fun Ballot(game: Game, room: Room, voting: Voting, close: () -> Unit) {
     val initial = voting.mine
     var topics by rememberSaveable { mutableStateOf(initial?.categories.orEmpty()) }
     var preset by rememberSaveable { mutableStateOf(initial?.count?.takeIf { it in voting.counts }) }

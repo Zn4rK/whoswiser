@@ -30,9 +30,10 @@ sealed interface Screen {
     data class Ready(val ticket: Ticket) : Screen
     data class Result(val result: PoolResult, val fromHome: Boolean = false) : Screen
     data class PlayerProfile(val profile: Profile, val nameIssue: Int? = null) : Screen
-    data class Host(
+    data class Couch(
         val room: Room, val deadline: Long?, val pendingChoice: Int? = null,
         val start: Long? = room.question?.let { deadline?.minus(it.timeLimitMs) },
+        val hosting: Boolean = true,
     ) : Screen {
         // A reveal can be the first snapshot after a reconnect. Never replay its entrance.
         val introStart get() = start?.takeIf { room.phase == "question" } ?: 0L
@@ -41,11 +42,11 @@ sealed interface Screen {
             deadline != null && now < deadline &&
             index in 0..3 && (pendingChoice == null || pendingChoice == index)
 
-        fun canCancel(request: Room) = request.canCancel && room.canCancel && room.sameTurn(request)
+        fun canCancel(request: Room) = hosting && request.canCancel && room.canCancel && room.sameTurn(request)
         fun canKick(request: Room, name: String) =
-            room.sameTurn(request) && request.canRemove(name) && room.canRemove(name)
+            hosting && room.sameTurn(request) && request.canRemove(name) && room.canRemove(name)
 
-        fun updated(next: Room, now: Long): Host {
+        fun updated(next: Room, now: Long): Couch {
             if (!room.acceptsUpdate(next)) return this
             // Neither a pending answer nor its timer belongs to a later question or game.
             val same = room.sameTurn(next)
@@ -53,8 +54,8 @@ sealed interface Screen {
                 if (same && deadline != null) minOf(time, deadline) else time
             }
             // A new count may shorten the remaining deadline, never shift an ongoing entrance.
-            if (!same) return Host(next, clock)
-            return Host(next, clock, pendingChoice.takeIf { next.canAnswer }, start)
+            if (!same) return Couch(next, clock, hosting = hosting)
+            return copy(room = next, deadline = clock, pendingChoice = pendingChoice.takeIf { next.canAnswer })
         }
     }
     data class Play(
@@ -123,6 +124,15 @@ class Game(app: Application) : AndroidViewModel(app) {
 
     var inviteCode by mutableStateOf("")
         private set
+    internal var sofaPrompt by mutableStateOf<String?>(null)
+        private set
+    private var seats by mutableStateOf<GuestSeats?>(null)
+    internal val lastGuestRoom get() = seats?.recent?.code
+    internal val lastHostRoom get() = api.room
+    internal fun guestName(code: String) = seats?.get(code)?.name
+
+    internal fun chooseSofa() { if (!busy) sofaPrompt = "" }
+    internal fun dismissSofa() { if (!busy) sofaPrompt = null }
     val hasSession get() = api.token != null
     val savedGuest get() = api.hasGuest
     val guest get() = !provider.isPlayerAccount()
@@ -158,6 +168,13 @@ class Game(app: Application) : AndroidViewModel(app) {
         if (reviewing) return
         val result = uri?.let { parseBrowserResult(it.toString()) }
         val invite = uri?.takeIf { it.isHierarchical }?.let { inviteCodeFrom(it.scheme, it.host, it.pathSegments) }
+        uri?.let { roomDeepLink(it.toString()) }?.let { code ->
+            // Prefill only. Keep an active quiz on screen until the player confirms.
+            if ((screen as? Screen.Couch)?.room?.code != code) {
+                if (name.isEmpty()) inviteCode = ""
+                sofaPrompt = code
+            }
+        }
         if (!opened) {
             opened = true
             if (invite != null) receiveInvite(invite)
@@ -175,6 +192,8 @@ class Game(app: Application) : AndroidViewModel(app) {
         social?.close()
         social = null
         roomConnection = null
+        seats = null
+        sofaPrompt = null
         if (reviewing) {
             inviteCode = ""
             api = regularApi
@@ -219,6 +238,7 @@ class Game(app: Application) : AndroidViewModel(app) {
         if (reviewing) return
         val code = input.uppercase()
         if (!code.matches(invitationCode)) return
+        sofaPrompt = null
         inviteCode = code
         if (!busy && name.isNotEmpty()) join()
     }
@@ -250,6 +270,7 @@ class Game(app: Application) : AndroidViewModel(app) {
         if (!canUseDemo) throw ApiError("demo_failed")
         // Discard any production invitation, including links received during sign-in.
         inviteCode = ""
+        sofaPrompt = null
         api = Api(getApplication(), review)
         enter(review.user)
     }
@@ -257,6 +278,8 @@ class Game(app: Application) : AndroidViewModel(app) {
     private suspend fun enter(user: User, destination: AfterLogin = AfterLogin.Home) {
         if (reviewing != (user.provider == ReviewAccount.PROVIDER)) throw ApiError("auth_failed")
         if (profileId != user.id) {
+            // A damaged room record must not prevent login or affect other game modes.
+            seats = try { api.seats(user.id) } catch (_: IOException) { null }
             answerRuns.clear()
             cachedPool = null
             progress = null
@@ -462,7 +485,10 @@ class Game(app: Application) : AndroidViewModel(app) {
         val result = api.call<Acknowledgement>(if (delete) "auth/delete" else "auth/logout", emptyBody)
         if (!result.ok) throw ApiError("auth_failed")
         if (!reviewing) {
-            if (delete) cosmetics.edit().remove("$styleKey/avatar").remove("$styleKey/hat").apply()
+            if (delete) {
+                cosmetics.edit().remove("$styleKey/avatar").remove("$styleKey/hat").apply()
+                profileId?.let(api::clearSeats)
+            }
             api.replaceSession(null)
         }
         inviteCode = ""
@@ -772,11 +798,11 @@ class Game(app: Application) : AndroidViewModel(app) {
 
     private var roomConnection: RoomConnection? = null
 
-    private fun host(room: Room) {
+    private fun showRoom(room: Room, hosting: Boolean) {
         // A slower fallback request can finish after a newer server push.
-        val current = (screen as? Screen.Host)?.takeIf { it.room.code == room.code }
+        val current = (screen as? Screen.Couch)?.takeIf { it.room.code == room.code && it.hosting == hosting }
         val now = SystemClock.elapsedRealtime()
-        val next = current?.updated(room, now) ?: Screen.Host(room, room.deadline(now))
+        val next = current?.updated(room, now) ?: Screen.Couch(room, room.deadline(now), hosting = hosting)
         if (next === current) return
         if (room.playing && room.question != null && room.choice != null) {
             val correct = room.yourAnswerCorrect ?: if (room.phase == "reveal") room.choice == room.correctChoice else null
@@ -786,32 +812,102 @@ class Game(app: Application) : AndroidViewModel(app) {
             }
         }
         // Keep the podium resumable so leaving the app never forces a new QR code.
-        if (api.room != room.code) api.room = room.code
+        if (hosting && api.room != room.code) api.room = room.code
+        if (!hosting && current != null && current.room.game != room.game && room.you != null) {
+            val book = seats
+            val seat = book?.get(room.code)
+            if (seat != null) viewModelScope.launch {
+                try {
+                    book.confirm(seat, room.you)
+                } catch (_: IOException) {
+                    if (seats === book) error = txt(R.string.credential_store)
+                }
+            }
+        }
         show(next)
     }
 
-    private fun hosting(code: String) = (screen as? Screen.Host)?.room?.code == code
+    internal fun joinRoom(code: String, nickname: String, issue: (Int) -> Unit) = perform(HomeAction.Sofa) {
+        if (screen != Screen.Home || !roomCodePattern.matches(code)) return@perform
+        if (code == lastHostRoom) return@perform issue(R.string.own_room)
+        val book = seats ?: throw ApiError("credential_store")
+        val nick = ProfileName(nickname)
+        if (nick.issue != null) return@perform issue(nick.issue)
+        val seat = book.acquire(code)
+        val room = try {
+            if (seat.name == null) seat.join(origin, nick.text) else seat.request(origin)
+        } catch (e: ApiError) {
+            if (e.endsRoom() || e.code in listOf("bad_request", "duel_full", "not_your_turn"))
+                book.retire(seat, e)
+            return@perform issue(roomIssue(e.code))
+        } catch (_: IOException) {
+            return@perform issue(R.string.connection_failed)
+        }
+        book.confirm(seat, requireNotNull(room.you))
+        sofaPrompt = null
+        showRoom(room, hosting = false)
+    }
+
+    private fun endGuestRoom(seat: GuestSeat, reason: ApiError? = null) {
+        val book = seats ?: return
+        val current = screen as? Screen.Couch ?: return
+        if (current.hosting || current.room.code != seat.code || !seat.matches(book[seat.code])) return
+        show(Screen.Home)
+        if (reason != null && reason.code != "seat_left") error = txt(roomIssue(reason.code))
+        viewModelScope.launch {
+            try {
+                book.retire(seat, reason)
+            } catch (_: IOException) {
+                if (seats === book) error = txt(R.string.credential_store)
+            }
+        }
+    }
+
+    internal fun leaveRoom(room: Room) = perform {
+        val page = screen as? Screen.Couch ?: return@perform
+        if (page.hosting || !page.room.sameTurn(room)) return@perform
+        val seat = seats?.get(room.code) ?: return@perform
+        try {
+            seat.request(origin, "leave", buildJsonObject { put("game", room.game) })
+            endGuestRoom(seat)
+        } catch (e: IOException) {
+            // The socket may have confirmed the departure before the HTTP response.
+            if (!onTurn(room)) return@perform
+            if (e is ApiError && e.endsRoom()) endGuestRoom(seat, e)
+            else {
+                roomConnection?.reconnect()
+                throw e
+            }
+        }
+    }
 
     fun roomNetworkChanged() { roomConnection?.reconnect() }
 
     suspend fun watchRoom(code: String) {
-        if (!hosting(code)) return
+        val page = screen as? Screen.Couch ?: return
+        if (page.room.code != code) return
         val client = api
-        val token = client.token ?: return
+        val server = client.origin
+        val seat = if (page.hosting) null else seats?.get(code) ?: return
         val path = "rooms/$code"
-        val link = RoomConnection(
-            open = { RoomSocket(client.origin, code, token) },
-            read = { client.call(path) },
-            post = { action, body -> client.call("$path/$action", body) },
-            current = { (screen as? Screen.Host)?.takeIf { api === client && it.room.code == code } },
-            accept = { if (api === client && hosting(code) && it.code == code) host(it) },
-            interrupted = { if (api === client && hosting(code)) disconnected = true },
+        lateinit var link: RoomConnection
+        fun current() = (screen as? Screen.Couch)?.takeIf {
+            roomConnection === link && api === client && it.room.code == code && it.hosting == page.hosting
+        }
+        link = RoomConnection(
+            open = { seat?.socket(server) ?: RoomSocket(server, code, requireNotNull(client.token)) },
+            read = { seat?.request(server) ?: client.call(path) },
+            post = { action, body -> seat?.request(server, action, body) ?: client.call("$path/$action", body) },
+            current = ::current,
+            accept = { if (current() != null && it.code == code) showRoom(it, page.hosting) },
+            interrupted = { if (current() != null) disconnected = true },
         )
         roomConnection = link
         try {
             link.watch()
         } catch (e: ApiError) {
-            if (api === client && hosting(code)) {
+            if (current() != null && seat != null) endGuestRoom(seat, e)
+            else if (current() != null) {
                 client.room = null
                 show(Screen.Home)
                 error = if (e.code == "not_found") txt(R.string.room_closed) else e.message
@@ -822,27 +918,40 @@ class Game(app: Application) : AndroidViewModel(app) {
     }
 
     fun sofa(fresh: Boolean = false) = perform(HomeAction.Sofa) {
+        if (screen != Screen.Home && (screen as? Screen.Couch)?.hosting != true) return@perform
         val last = api.room
         if (!fresh && last != null) {
             try {
-                host(api.call("rooms/$last"))
+                showRoom(api.call("rooms/$last"), hosting = true)
+                sofaPrompt = null
                 return@perform
             } catch (e: ApiError) {
                 if (e.code != "not_found") throw e
+                api.room = null
+                error = txt(R.string.room_closed)
+                return@perform
             }
         }
-        host(api.call("rooms", buildJsonObject { put("play", true) }))
+        showRoom(api.call("rooms", buildJsonObject { put("play", true) }), hosting = true)
+        sofaPrompt = null
     }
 
-    private fun onTurn(room: Room) = (screen as? Screen.Host)?.room?.sameTurn(room) == true
+    private fun onTurn(room: Room) = (screen as? Screen.Couch)?.room?.sameTurn(room) == true
 
     private suspend fun roomPost(room: Room, action: String, body: JsonObject): Boolean {
         val path = "rooms/${room.code}"
+        val page = screen as? Screen.Couch ?: return false
+        if (!page.hosting && action != "vote") return false
+        val seat = if (page.hosting) null else seats?.get(room.code) ?: return false
         val updated = try {
-            api.call<Room>("$path/$action", body)
+            seat?.request(origin, action, body) ?: api.call<Room>("$path/$action", body)
         } catch (e: IOException) {
             // A reset may already have arrived over the socket while HTTP was in flight.
             if (!onTurn(room)) return false
+            if (seat != null && e is ApiError && e.endsRoom()) {
+                endGuestRoom(seat, e)
+                return false
+            }
             if (!e.refreshRoom()) throw e
             // The refreshed room will settle the outcome. Never replay a
             // vote, name change, removal or reset on a transport error.
@@ -851,12 +960,12 @@ class Game(app: Application) : AndroidViewModel(app) {
             return false
         }
         if (!onTurn(room) || updated.code != room.code) return false
-        host(updated)
+        showRoom(updated, page.hosting)
         return true
     }
 
     fun participate(room: Room, play: Boolean, nickname: String? = null, saved: () -> Unit = {}) = perform {
-        val current = (screen as? Screen.Host)?.room ?: return@perform
+        val current = (screen as? Screen.Couch)?.room ?: return@perform
         if (!current.sameTurn(room) || current.phase != "lobby" || (current.playing == play && nickname == null)) return@perform
         try {
             if (roomPost(room, "participation", buildJsonObject {
@@ -881,13 +990,13 @@ class Game(app: Application) : AndroidViewModel(app) {
     }
 
     fun cancelQuiz(room: Room) = perform {
-        val current = screen as? Screen.Host ?: return@perform
+        val current = screen as? Screen.Couch ?: return@perform
         if (!current.canCancel(room)) return@perform
         roomPost(room, "cancel", buildJsonObject { put("game", room.game) })
     }
 
     fun kick(room: Room, player: String) = perform {
-        val current = screen as? Screen.Host ?: return@perform
+        val current = screen as? Screen.Couch ?: return@perform
         if (!current.canKick(room, player)) return@perform
         try {
             roomPost(room, "kick", buildJsonObject {
@@ -897,23 +1006,31 @@ class Game(app: Application) : AndroidViewModel(app) {
         } catch (e: ApiError) {
             if (e.code != "not_found") throw e
             // The guest may have left independently while this command was in flight.
-            if ((screen as? Screen.Host)?.canKick(room, player) == true) {
+            if ((screen as? Screen.Couch)?.canKick(room, player) == true) {
                 val latest = api.call<Room>("rooms/${room.code}")
-                if (onTurn(room)) host(latest)
+                if (onTurn(room)) showRoom(latest, hosting = true)
             }
         }
     }
 
     fun answerRoom(room: Room, choice: Int) {
-        val current = screen as? Screen.Host ?: return
+        val current = screen as? Screen.Couch ?: return
         if (busy || !current.room.sameTurn(room) ||
             !current.accepts(choice, SystemClock.elapsedRealtime())) return
         screen = current.copy(pendingChoice = choice)
-        perform { roomConnection?.move(room, choice) }
+        perform {
+            try {
+                roomConnection?.move(room, choice)
+            } catch (e: ApiError) {
+                val seat = if (current.hosting) null else seats?.get(room.code)
+                if (seat == null || !e.endsRoom()) throw e
+                endGuestRoom(seat, e)
+            }
+        }
     }
 
     fun advance(room: Room) = perform {
-        if (!onTurn(room) || room.phase !in listOf("lobby", "reveal")) return@perform
+        if ((screen as? Screen.Couch)?.hosting != true || !onTurn(room) || room.phase !in listOf("lobby", "reveal")) return@perform
         advancing = true
         try {
             roomConnection?.move(room)

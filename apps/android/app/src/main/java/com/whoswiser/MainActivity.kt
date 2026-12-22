@@ -111,7 +111,7 @@ private fun Quiz(game: Game) {
         is Screen.Chat -> "chat-${page.id}"
         is Screen.Match -> "match-${page.duel.id}"
         is Screen.Play -> "${page.route}-${page.question.round}-${page.question.index}"
-        is Screen.Host -> "host-${page.room.code}-${page.room.game}-${page.room.index}"
+        is Screen.Couch -> "couch-${page.hosting}-${page.room.code}-${page.room.game}-${page.room.index}"
         else -> page::class
     }
     val poll = when (page) {
@@ -120,15 +120,16 @@ private fun Quiz(game: Game) {
         else -> null
     }
     // The same room stays live on the podium and through a reset or rematch.
-    val roomCode = (page as? Screen.Host)?.room?.code
-    val hostQuestion = page is Screen.Host && page.room.question != null
-    val compactHost = hostQuestion && LocalConfiguration.current.screenHeightDp < 720
+    val roomCode = (page as? Screen.Couch)?.room?.code
+    val hosting = page is Screen.Couch && page.hosting
+    val roomQuestion = page is Screen.Couch && page.room.question != null
+    val compactRoom = roomQuestion && LocalConfiguration.current.screenHeightDp < 720
     val social = game.social?.takeIf { tab != null || page is Screen.Chat }
     LaunchedEffect(social, owner) {
         if (social != null) owner.lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED) { social.watch() }
     }
     val networks = LocalContext.current.getSystemService(ConnectivityManager::class.java)
-    LaunchedEffect(roomCode, owner, networks) {
+    LaunchedEffect(roomCode, hosting, owner, networks) {
         if (roomCode != null) owner.lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
             // Foregrounding always creates a fresh connection. During a network
             // handoff, bypass any ongoing backoff as soon as a new route exists.
@@ -162,12 +163,13 @@ private fun Quiz(game: Game) {
         }
     }
     // Presentation is local UI state. The visible room owns one connection in either layout.
-    var presenting by rememberSaveable(page is Screen.Host) { mutableStateOf(false) }
+    var mirror by rememberSaveable(hosting) { mutableStateOf(false) }
+    val presenting = hosting && mirror
     // The receiver resolves codes against its own origin. Never send local test codes to it.
-    val cast = if (page is Screen.Host && !game.reviewing && BuildConfig.CAST_ID.isNotEmpty() && game.origin == BuildConfig.ORIGIN)
-        hostCast(page.room.code) else null
+    val cast = if (hosting && roomCode != null && !game.reviewing && BuildConfig.CAST_ID.isNotEmpty() && game.origin == BuildConfig.ORIGIN)
+        hostCast(roomCode) else null
     BackHandler(enabled = pick != null || (page != Screen.Welcome && page != Screen.Home)) {
-        if (presenting) presenting = false else game.back()
+        if (presenting) mirror = false else game.back()
     }
     val chrome = when {
         presenting -> Modifier
@@ -189,7 +191,7 @@ private fun Quiz(game: Game) {
     val points = remember(route) { PointAnchors() }
     val receipt = when {
         page is Screen.Play && page.answer?.correct == true -> game.answerRuns[page.route]
-        page is Screen.Host && !presenting && page.room.choice != null &&
+        page is Screen.Couch && !presenting && page.room.choice != null &&
             page.room.yourAnswerCorrect == true -> game.answerRuns[page.room.runKey]
         else -> null
     }
@@ -203,8 +205,8 @@ private fun Quiz(game: Game) {
                     } else scroll.animateScrollTo(0)
                 }
             }) {
-                if (presenting && page is Screen.Host) {
-                    Presentation(game, page) { presenting = false }
+                if (presenting) {
+                    Presentation(game, page) { mirror = false }
                 } else if (page is Screen.Result) {
                     key(page.result.setId) { Results(game, page.result) }
                 } else if (page == Screen.Home) {
@@ -214,20 +216,20 @@ private fun Quiz(game: Game) {
                 } else key(route) {
                     // Timed controls stay anchored from the first frame. The Home tiles enter individually.
                     val entrance = when (page) {
-                        Screen.Welcome, is Screen.Play, is Screen.Host, is Screen.Browse,
+                        Screen.Welcome, is Screen.Play, is Screen.Couch, is Screen.Browse,
                         is Screen.PlayerProfile, is Screen.Match -> Modifier
                         else -> Modifier.arrive()
                     }
                     Column(
-                        Modifier.widthIn(max = if (hostQuestion) 940.dp else Space.pageLimit).fillMaxSize()
+                        Modifier.widthIn(max = if (roomQuestion) 940.dp else Space.pageLimit).fillMaxSize()
                             .then(entrance).then(if (page is Screen.Browse) Modifier else Modifier.verticalScroll(scroll))
-                            .padding(horizontal = if (compactHost) Space.group else pageInset(),
-                                vertical = if (compactHost) Space.tight else Space.panel),
+                            .padding(horizontal = if (compactRoom) Space.group else pageInset(),
+                                vertical = if (compactRoom) Space.tight else Space.panel),
                         horizontalAlignment = Alignment.CenterHorizontally,
                         verticalArrangement = Arrangement.spacedBy(when (page) {
                             is Screen.Play -> Space.item
-                            is Screen.Host -> when {
-                                compactHost -> Space.tight
+                            is Screen.Couch -> when {
+                                compactRoom -> Space.tight
                                 page.room.phase == "lobby" -> Space.group
                                 else -> Space.item
                             }
@@ -247,7 +249,8 @@ private fun Quiz(game: Game) {
                                 is Screen.Play -> Play(game, page, points, receipt)
                                 is Screen.Result -> Unit // Owns a scrolling list and safe-area actions.
                                 is Screen.PlayerProfile -> Profile(game, page)
-                                is Screen.Host -> Host(game, page, cast, points, receipt) { presenting = true }
+                                is Screen.Couch -> if (page.hosting) Host(game, page, cast, points, receipt) { mirror = true }
+                                    else GuestRoom(game, page, points, receipt)
                                 Screen.Friends, is Screen.Chat -> Unit
                             }
                         }
@@ -257,6 +260,11 @@ private fun Quiz(game: Game) {
             }
             PointFlight(points, receipt)
             if (pick != null) CategoryOpening(pick) { game.dismissPick(pick) }
+            game.sofaPrompt?.let { code ->
+                if (page == Screen.Home && pick == null) SofaMenu(game, code)
+                else if (page != Screen.Welcome && code.isNotEmpty() && !game.busy)
+                    ConfirmRoomInvitation(game, code)
+            }
             if (game.disconnected && pick == null) {
                 // Skip the banner on quick Wi-Fi handoffs.
                 var visible by remember { mutableStateOf(false) }
