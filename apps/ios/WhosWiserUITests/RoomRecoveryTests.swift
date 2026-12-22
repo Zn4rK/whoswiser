@@ -207,3 +207,112 @@ final class RoomDisplayTests: XCTestCase {
         XCTAssertEqual(tv.details?.explanation, "År 1991")
     }
 }
+
+final class RoomGuestTests: XCTestCase {
+    let origin = URL(string: "https://whoswiser.com")!
+
+    func testRoomLinksNeverSupplyTheOriginOrSelectADuel() {
+        for input in [" abc234 ", "https://whoswiser.com/play/abc234", "whoswiser://play/ABC234"] {
+            XCTAssertEqual(RoomLink.parse(input, origin: origin), "ABC234")
+        }
+        for input in ["ABC23", "ABC2345", "ABC23O", "ABC231", "ABC23L", "ABC23I", "ABC2ß", "ABC/234",
+                      "whoswiser://join/ABC234", "whoswiser://play/a/ABC234", "whoswiser://play/ABC234?ticket=x",
+                      "https://elsewhere.invalid/play/ABC234", "https://user@whoswiser.com/play/ABC234",
+                      "https://whoswiser.com:8080/play/ABC234", "http://whoswiser.com/play/ABC234",
+                      "https://whoswiser.com/play/ABC234#anything", "https://whoswiser.com/join/ABC234"] {
+            XCTAssertNil(RoomLink.parse(input, origin: origin), input)
+        }
+        XCTAssertNil(RoomLink.parse("https://whoswiser.com/play/ABC234", origin: ReviewAccount.origin))
+    }
+
+    @MainActor
+    func testGuestTicketsArePrivateToEachRoomAndSurviveKicks() throws {
+        let seats = RoomSeats(origin: origin, player: "guest", persistent: false)
+        XCTAssertNil(seats.recent)
+        let first = try seats.seat(for: "ABC234")
+        XCTAssertEqual(first, try seats.seat(for: first.code))
+        seats.update(first, .joined)
+        XCTAssertEqual(seats.recent, first.code)
+        let second = try seats.seat(for: "DEF567")
+        let otherPlayer = RoomSeats(origin: origin, player: "other", persistent: false)
+        let ticket = try first.request(.snapshot).value(forHTTPHeaderField: "X-Room-Ticket")
+        XCTAssertNotNil(try XCTUnwrap(ticket).range(of: "^[0-9a-f]{64}$", options: .regularExpression))
+        XCTAssertNotEqual(ticket, try second.request(.snapshot).value(forHTTPHeaderField: "X-Room-Ticket"))
+        XCTAssertNotEqual(first, try otherPlayer.seat(for: first.code))
+        seats.update(second, .joined)
+        XCTAssertEqual(seats.recent, second.code)
+        seats.update(second, .removed)
+        XCTAssertEqual(seats.recent, first.code)
+        XCTAssertEqual(try seats.seat(for: second.code), second)
+        seats.update(first, .left)
+        XCTAssertNil(seats.recent)
+        XCTAssertNotEqual(try seats.seat(for: first.code), first)
+        XCTAssertThrowsError(try seats.seat(for: "../AAA"))
+        seats.clear()
+        XCTAssertNotEqual(try seats.seat(for: second.code), second)
+    }
+
+    @MainActor
+    func testOlderShortcutsDisappearWithoutResettingTheSeatAndHistoryIsBounded() throws {
+        let seats = RoomSeats(origin: origin, player: "guest", persistent: false)
+        let original = try seats.seat(for: "ABC234")
+        seats.update(original, .joined, at: Date().addingTimeInterval(-4 * 3600 - 1))
+        XCTAssertNil(seats.recent)
+        XCTAssertTrue(seats.canResume(original.code))
+        XCTAssertEqual(try seats.seat(for: original.code), original)
+        seats.update(original, .joined)
+        XCTAssertEqual(seats.recent, original.code)
+        for character in "ABCDEFGHJKMNPQRSTUVWXYZ23456789" {
+            _ = try seats.seat(for: "XYZ23\(character)")
+        }
+        XCTAssertEqual(try seats.seat(for: original.code), original)
+        _ = try seats.seat(for: "DEF567")
+        XCTAssertNil(seats.recent)
+        XCTAssertNotEqual(try seats.seat(for: original.code), original)
+    }
+
+    @MainActor
+    func testOnlyTheSocketIdentificationFrameCarriesTheGuestTicketOnUpgrade() throws {
+        let seats = RoomSeats(origin: ReviewAccount.origin, player: "review", persistent: false)
+        let guest = try seats.seat(for: "ABC234")
+        let socket = try guest.socketRequest()
+        XCTAssertEqual(socket.url?.absoluteString, "wss://whoswiser-review.eagerpatch.workers.dev/api/rooms/ABC234/ws?role=guest")
+        XCTAssertNil(socket.value(forHTTPHeaderField: "Authorization"))
+        XCTAssertNil(socket.value(forHTTPHeaderField: "X-Room-Ticket"))
+        XCTAssertEqual(socket.value(forHTTPHeaderField: QuestionLanguage.header), QuestionLanguage.current)
+        guard case .string(let text) = try guest.identify() else { return XCTFail("Expected a text frame") }
+        let fields = try JSONDecoder().decode([String: String].self, from: Data(text.utf8))
+        let ticket = try XCTUnwrap(guest.request(.snapshot).value(forHTTPHeaderField: "X-Room-Ticket"))
+        XCTAssertEqual(fields, ["type": "guest", "ticket": ticket])
+    }
+
+    @MainActor
+    func testGuestCommandsUseTheSameTicketAndNeverTheAccountCredential() throws {
+        let seats = RoomSeats(origin: origin, player: "user", persistent: false)
+        let guest = try seats.seat(for: "ABC234")
+        let get = try guest.request(.snapshot)
+        let ticket = try XCTUnwrap(get.value(forHTTPHeaderField: "X-Room-Ticket"))
+        XCTAssertNil(get.value(forHTTPHeaderField: "Authorization"))
+        XCTAssertEqual(get.httpMethod, "GET")
+        let answer = RoomMove(code: guest.code, game: 3, index: 4, choice: 2)
+        let commands: [(RoomGuest.Action, String, [String: Any])] = [
+            (.join("Nora"), "join", ["name": "Nora"]),
+            (.vote(game: 3, categories: ["Musik"], count: nil), "vote",
+             ["game": 3, "categories": ["Musik"], "count": NSNull()]),
+            (.answer(answer), "answer", answer.fields),
+            (.leave(game: 3), "leave", ["game": 3])
+        ]
+        for (command, path, expected) in commands {
+            let post = try guest.request(command)
+            XCTAssertEqual(post.httpMethod, "POST")
+            XCTAssertNil(post.value(forHTTPHeaderField: "Authorization"))
+            XCTAssertEqual(post.value(forHTTPHeaderField: "X-Room-Ticket"), ticket)
+            XCTAssertEqual(post.value(forHTTPHeaderField: QuestionLanguage.header), QuestionLanguage.current)
+            XCTAssertEqual(post.url?.absoluteString, "https://whoswiser.com/api/rooms/ABC234/\(path)")
+            let body = try JSONSerialization.jsonObject(with: XCTUnwrap(post.httpBody))
+            XCTAssertEqual(body as? NSDictionary, expected as NSDictionary)
+        }
+        XCTAssertThrowsError(try guest.request(.answer(RoomMove(code: guest.code, game: 3, index: 4))))
+        XCTAssertThrowsError(try guest.request(.answer(RoomMove(code: "XYZ234", game: 3, index: 4, choice: 2))))
+    }
+}

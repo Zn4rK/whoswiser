@@ -233,7 +233,7 @@
     <string name="ten_questions">10 frågor</string>
     <string name="play">Spela</string>
     <string name="create_room">Skapa rum</string>
-    <string name="create_or_join">Skapa eller gå med</string>
+    <string name="create_or_join">Värd eller gäst</string>
     <string name="resume_host">Fortsätt som värd</string>
     <string name="host_hint">Bjud in och led quizet.</string>
     <string name="join_room">Gå med i rum</string>

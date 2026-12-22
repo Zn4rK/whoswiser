@@ -1,7 +1,8 @@
 # Who’s Wiser? för iOS
-Från version 0.3.0 skapar och styr du soffquiz i appen. Webben används av gäster och för
-att visa quizet på en skärm. Länken `whoswiser://home` öppnar appen. Välj **Soffquiz**
-för att skapa eller återuppta ett rum. Uppdatera äldre testbyggen innan du startar ett rum.
+I **Soffquiz** kan en person leda quizet och de andra svara i sina egna appar.
+Välj **Skapa rum** på värdens mobil. På nästa mobil väljer du **Gå med i rum**,
+skriver in de sex tecknen som värden visar och trycker på **Gå med**.
+Det går också att delta via webben. Tv är valfritt.
 
 SwiftUI för iPhone och iPad från iOS 17. Öppna `WhosWiser.xcodeproj` i Xcode 16.2 eller senare för lokal utveckling och välj schemat `WhosWiser`. Projektet hämtar [Google Cast för iOS](https://developers.google.com/cast/docs/ios_sender) via Swift Package Manager. Appens identifierare är `com.eagerpatch.whoswiser` och utvecklarteamet är Eagerpatch AB (`SRR7QG7L5Z`). Namnet i gränssnittet följer `CFBundleDisplayName`.
 
@@ -33,7 +34,7 @@ Apptexter och kategorinamn finns i [svenska](WhosWiser/sv.lproj/Localizable.stri
 
 ## Konton och gästspel
 
-Välj **Spela som gäst** för att spela Mot alla eller leda ett soffquiz. Dueller, vänner och chatt kräver ett konto. Du kan fortsätta med Apple eller Google direkt från välkomstvyn eller spara en gästprofil från **Profil**. Om du öppnar en duellinbjudan före inloggningen följer koden med. När du skapar ett nytt konto väljer du ett spelarnamn. Nästa gång loggar du in med samma leverantör. I profilen kan du logga ut eller bekräfta att kontot ska raderas.
+Välj **Spela som gäst** för att spela Mot alla, leda ett soffquiz eller gå med i någon annans rum. Dueller, vänner och chatt kräver ett konto. Du kan fortsätta med Apple eller Google direkt från välkomstvyn eller spara en gästprofil från **Profil**. Om du öppnar en duellinbjudan före inloggningen följer koden med. När du skapar ett nytt konto väljer du ett spelarnamn. Nästa gång loggar du in med samma leverantör. I profilen kan du logga ut eller bekräfta att kontot ska raderas.
 
 Appen hämtar tillgängliga inloggningsalternativ från `GET /api/auth/providers`. [Apples systemknapp](https://developer.apple.com/documentation/authenticationservices/asauthorizationappleidbutton) och [Googles inloggningsknapp](https://developers.google.com/identity/branding-guidelines) öppnar [ASWebAuthenticationSession](https://developer.apple.com/documentation/authenticationservices/aswebauthenticationsession). Workern hanterar leverantörernas OAuth-inställningar och nycklar. Appen öppnar bara HTTPS-adresser på samma server under `/api/auth/` och kontrollerar att svaret på `whoswiser://auth` har rätt engångsvärde. Den lokala verifieraren finns bara i minnet. Avbryts inloggningen kan spelaren försöka igen.
 
@@ -73,11 +74,11 @@ CAST_APP_ID =
 - Utmana en vän, dela webblänken `https://whoswiser.com/join/ABCDE` eller ange en femteckenskod. Formuläret tar också emot en inklistrad länk. En installerad app kan öppnas direkt med `whoswiser://join/ABCDE`.
 - I **Mot alla** kan du spela blandade frågor eller välja ämne. Välj samma ämne igen för att fortsätta en påbörjad omgång.
 - Tryck på din avatar för att se statistiken och öva på ett ämne.
-- I **Soffquiz** leder du spelet. Gästerna använder sina kameror och svarar i webbläsaren. QR-koden och delningsknappen går båda till `https://whoswiser.com/play/ABCDEF`. Mottagaren finns på `https://whoswiser.com/cast` och tv-vyn på `https://whoswiser.com/tv/ABCDEF`.
+- I **Soffquiz** väljer du att vara värd eller spelare. QR-koden och delningsknappen går båda till `https://whoswiser.com/play/ABCDEF`. Du kan klistra in länken i appens fält **Rumskod** eller spela i webbläsaren. Mottagaren finns på `https://whoswiser.com/cast` och tv-vyn på `https://whoswiser.com/tv/ABCDEF`.
 
 ## Utseende och rörelse
 
-På startsidan öppnar **Mot alla** listan med ämnen. Under ugglan delar **Soffquiz** och **Ny duell** på en rad. Välj **Skapa rum** på det rosa kortet **Soffquiz** för att spela på tv. Från det mintgröna kortet **Ny duell** kan du logga in eller utmana en vän. Välj **Duellkod** vid spelarnamnet för att gå med i en duell.
+På startsidan öppnar **Mot alla** listan med ämnen. Under ugglan delar **Soffquiz** och **Ny duell** på en rad. Tryck på det rosa kortet **Soffquiz** för att skapa, återuppta eller gå med i ett rum. Från det mintgröna kortet **Ny duell** kan du logga in eller utmana en vän. Välj **Duellkod** vid spelarnamnet för att gå med i en duell.
 
 Flikarna **Spela**, **Vänner** och **Profil** ligger kvar längst ned när du byter mellan de tre huvudvyerna. Ett extra tryck på **Spela** tar dig till sidans början. Kategorival, chatt och pågående spel får hela skärmen. I **Vänner** ser du förfrågningar och chattar. Som gäst kan du logga in där eller byta flik direkt. Tryck på ett ämne under **Profil** för att öva. Där kan du också öppna **Konto och inloggning** som gäst eller **Kontoinställningar** som inloggad.
 
@@ -125,11 +126,21 @@ Varje kort visar frågans kategori och rätt svar. Vid en miss ser du också dit
 
 Tryck på ett kort med pil för att fälla ut förklaringen, källan och andelen rätt när uppgifterna finns. Appen läser allt från det hämtade resultatet. **Byt ämne** och **Spela igen** ligger kvar längst ned när du rullar. Om alla omgångar är spelade kan du välja ett annat ämne.
 
+## Spela i någon annans rum
+
+Välj **Soffquiz → Gå med i rum**. Kontrollera koden och ditt namn innan du trycker på **Gå med**. Du får använda ett eget namn på 1–16 tecken för just det här rummet. Om någon redan har samma namn kan du ändra det direkt. Ditt profilnamn förblir detsamma.
+
+I lobbyn kan du rösta och se dina egna val. När värden startar kommer frågorna automatiskt till din telefon. Svara på skärmen för att få din egen återkoppling. Efter varje fråga ser du facit och poängställningen. Stanna kvar vid slutresultatet om ni ska spela igen.
+
+**Tillbaka** tar dig till startsidan med platsen kvar. Välj **Soffquiz** och tryck på genvägen med rumskoden för att fortsätta, även efter en omstart. Genvägen döljs efter fyra timmar. Du kan skriva in koden igen för att återuppta ett aktivt rum bland dina 32 senaste. **Lämna rummet** tar bort din plats och dina poäng efter att du bekräftat.
+
+Länken `whoswiser://home` öppnar appen. `whoswiser://play/ABC234` fyller i rumskoden när appen öppnas på startsidan. Om du saknar profil följer koden med när du väljer spelarnamn. En länk ersätter aldrig ett pågående parti med ett nytt soffquiz. Duellinbjudningar har fem tecken och använder `whoswiser://join/ABCDE`.
+
 ## Visa Soffquiz på tv
 
-Du leder quizet och spelar med ditt profilnamn i samma app. Välj **Byt namn** i lobbyn för att använda ett annat namn på 1–16 tecken i just det här rummet. Namnet följer med vid omspel och din profil behåller sitt vanliga namn. Vill du enbart vara spelledare kan du slå av **Jag spelar också** i lobbyn. Valet går att ändra tills du startar. Låt de andra spelarna skanna QR-koden med sina mobilkameror.
+Som värd leder du quizet och spelar med ditt profilnamn i samma app. Välj **Byt namn** i lobbyn för att använda ett annat namn på 1–16 tecken i just det här rummet. Namnet följer med vid omspel och din profil behåller sitt vanliga namn. Vill du enbart vara spelledare kan du slå av **Jag spelar också** i lobbyn. Valet går att ändra tills du startar. Visa rumskoden för appspelarna eller låt vännerna skanna QR-koden med sina mobilkameror.
 
-I lobbyn kan alla spelare rösta på antal frågor, ämnen eller båda. Välj ett förslag eller ange **Eget antal** inom intervallet som visas. Välj upp till tre ämnen eller **Blandat** för hela frågebanken. Tryck på **Spara min röst** för att skicka valen. Du kan ändra rösten eller välja **Rensa** och **Ta bort min röst** fram till start. Lobbyn visar löpande vilket antal och vilka ämnen som leder. Utan röster får ni tio blandade frågor.
+I lobbyn kan alla spelare rösta på antal frågor, ämnen eller båda. Välj ett förslag eller ange **Eget antal** inom intervallet som visas. Välj upp till tre ämnen eller **Blandat** för hela frågebanken. Tryck på **Spara min röst** för att skicka valen. Du kan ändra rösten eller välja **Rensa** och **Ta bort min röst** fram till start. Värdens lobby visar löpande vilket antal och vilka ämnen som leder. Utan röster får ni tio blandade frågor.
 
 Ämnesbilden, kategorin och rubriken flyttar upp ovanför frågan och ligger kvar under facit även i Soffquiz. Det gäller både när du spelar själv och när du bara leder quizet. I liggande helskärm delar kategori och rubrik en rad på mindre skärmar. Med **Minska rörelse** visas rubriken direkt på sin slutliga plats.
 
@@ -166,6 +177,10 @@ Om tv:n visar exakt samma bild som mobilen kan du välja **Helskärm** och vrida
 Knappen uppe till vänster återgår till värdvyn i samma rum. Appen håller skärmen vaken i helskärm tills du lämnar vyn eller går till en annan app. Tänk på att skärmdubblering visar hela mobilskärmen, även tryck och aviseringar.
 
 ## Uppdateringar i Soffquiz
+
+Appgäster använder samma protokoll som webbgäster. `RoomSeats` sparar en slumpmässig biljett på 32 byte som 64 hextecken i nyckelringen per server, profil och rum. Demoprofiler har bara biljetten i minnet. Gästanrop skickar `X-Room-Ticket` och `X-Question-Language` via HTTP. Varje ny anslutning till `/api/rooms/:code/ws?role=guest` identifierar platsen i första meddelandet. Varken URL:en eller gästanropen innehåller kontots token. En borttagen gäst förlorar genvägen och behåller den spärrade biljetten. En bekräftad utgång eller ett stängt rum rensar platsen. När en profil raderas rensas dess biljetter.
+
+`LiveRoom` delar frågevy, omröstning, återanslutning och resultat mellan rollerna. Gäster får egna bekräftelser, fasbyten och utträden. Enbart värdens vy hanterar skärmar, rumsinställningar, nästa fråga och omspel.
 
 Värden skapar eller återupptar ett rum via HTTP. När vyn är aktiv öppnar appen en WebSocket mot `/api/rooms/:code/ws` med spelsessionen i Authorization-huvudet. Över samma anslutning kommer rumsuppdateringar och värden skickar både svar och kommandot för nästa fråga. Om bekräftelsen saknas efter 1,2 sekunder försöker appen via HTTP med samma spelnummer, frågenummer och eventuella svarsval. Efter 45 sekunder utan uppdateringar går nästa sådant tryck direkt via HTTP medan appen förnyar anslutningen. Ett rum som står still skickar inga periodiska frågor till servern.
 
@@ -209,6 +224,8 @@ Kör hela sviten utan ansluten extraskärm för att testa helskärm och AirPlay-
 `SmokeTests` verifierar namnet på välkomstvyn och startsidan och skapar en lokal spelare. I Mot alla kontrollerar det att svarstiden och en eventuell förklaring visas mellan frågan och svaren när facit kommer. Det öppnar rapportformuläret, väljer en orsak, sparar en skärmbild och stänger utan att skicka. Därefter provar det nästa fråga, växlar mellan de tre flikarna och kontrollerar att en duell startar direkt efter kategorivalet.
 
 I Soffquiz provar testet att slå av och på värdens deltagande, rösta på eget antal och Blandat, ta bort rösten och välja ett ämne med två frågor. Det ansluter två gäster, provar ett upptaget namn och byter sedan värdens namn. Det besvarar frågor i både liggande helskärm och stående värdvy. Testet kontrollerar att namnen grupperas vid rätt svarsalternativ först när frågan stängts och att värdens privata återkoppling hålls borta från helskärmen.
+
+`CouchQuizGuestTests` använder en separat värd på den lokala servern och går med från appen med gästprofil. Testet täcker namnkonflikt, röstning, återgång till startsidan, en fråga som startar när appen är i bakgrunden, svar, facit, omspel och aktivt utträde. `RoomGuestTests` kontrollerar koder, länkar, biljetter, meddelanden och anropshuvuden.
 
 När en gäst lämnar rummet kontrollerar testet att slutresultatet uppdateras direkt. Värden startar ett omspel med fem blandade frågor och den kvarvarande gästen. Testet jämför kategorin med serverns svar, avbryter quizet som både deltagande och icke deltagande värd och tar bort gästen.
 

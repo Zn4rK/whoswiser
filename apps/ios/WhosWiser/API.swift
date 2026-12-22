@@ -62,25 +62,24 @@ struct Failure: LocalizedError {
     }
 }
 
-// One credential per Worker origin. A local development build never reuses a production token.
-enum Credential {
-    static private let query: [String: Any] = [
+struct DeviceSecret {
+    let account: String
+    private var query: [String: Any] { [
         kSecClass as String: kSecClassGenericPassword,
         kSecAttrService as String: Bundle.main.bundleIdentifier!,
-        kSecAttrAccount as String: Settings.origin.absoluteString
-    ]
-    static func load() -> SessionTokens? {
-        guard !Settings.testing else { return nil }
+        kSecAttrAccount as String: account
+    ] }
+    func load() throws -> Data? {
         var parameters = query
         parameters[kSecReturnData as String] = true
         var item: CFTypeRef?
-        guard SecItemCopyMatching(parameters as CFDictionary, &item) == errSecSuccess,
-              let data = item as? Data else { return nil }
-        return SessionTokens.read(data)
+        let status = SecItemCopyMatching(parameters as CFDictionary, &item)
+        if status == errSecItemNotFound { return nil }
+        guard status == errSecSuccess, let data = item as? Data else { throw Failure("keychain") }
+        return data
     }
-    static func save(_ value: SessionTokens) throws {
-        guard !Settings.testing else { return }
-        let data = [kSecValueData as String: try JSONEncoder().encode(value)] as [String: Any]
+    func save(_ bytes: Data) throws {
+        let data = [kSecValueData as String: bytes] as [String: Any]
         let status = SecItemUpdate(query as CFDictionary, data as CFDictionary)
         if status == errSecSuccess { return }
         var values = query.merging(data) { _, rhs in rhs }
@@ -88,9 +87,20 @@ enum Credential {
         guard status == errSecItemNotFound, SecItemAdd(values as CFDictionary, nil) == errSecSuccess
         else { throw Failure("keychain") }
     }
-    static func clear() {
-        if !Settings.testing { SecItemDelete(query as CFDictionary) }
+    func clear() { SecItemDelete(query as CFDictionary) }
+}
+
+// One credential per Worker origin. A local development build never reuses a production token.
+enum Credential {
+    private static let secret = DeviceSecret(account: Settings.origin.absoluteString)
+    static func load() -> SessionTokens? {
+        guard !Settings.testing, let data = try? secret.load() else { return nil }
+        return SessionTokens.read(data)
     }
+    static func save(_ value: SessionTokens) throws {
+        if !Settings.testing { try secret.save(JSONEncoder().encode(value)) }
+    }
+    static func clear() { if !Settings.testing { secret.clear() } }
 }
 
 /// Keep preassigned demo accounts on their own Worker. Never reuse cookies,
@@ -238,7 +248,7 @@ struct API {
         Self.request(origin: origin, token: token, path: path, body: body)
     }
 
-    fileprivate static func request(origin: URL, token: String?, path: String, body: Data?) -> URLRequest {
+    static func request(origin: URL, token: String?, path: String, body: Data?) -> URLRequest {
         let endpoint = origin.appendingPathComponent("api").appendingPathComponent(path)
         var request = URLRequest(url: endpoint, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 12)
         request.httpMethod = body == nil ? "GET" : "POST"

@@ -5,6 +5,8 @@ struct RoomBallot: View {
     let code: String
     let gameNumber: Int
     let voting: Room.Voting
+    let guest: RoomGuest?
+    let onDeparture: (Error) -> Bool
     let didSave: (Room) -> Void
     @Environment(Game.self) private var game
     @Environment(\.dismiss) private var dismiss
@@ -17,10 +19,13 @@ struct RoomBallot: View {
     @FocusState private var typing: Bool
     private let mixed = "Blandat"
 
-    init(code: String, gameNumber: Int, voting: Room.Voting, didSave: @escaping (Room) -> Void) {
+    init(code: String, gameNumber: Int, voting: Room.Voting, guest: RoomGuest?,
+         onDeparture: @escaping (Error) -> Bool, didSave: @escaping (Room) -> Void) {
         self.code = code
         self.gameNumber = gameNumber
         self.voting = voting
+        self.guest = guest
+        self.onDeparture = onDeparture
         self.didSave = didSave
         _selected = State(initialValue: voting.mine?.categories ?? [])
         let saved = voting.mine?.count
@@ -201,11 +206,17 @@ struct RoomBallot: View {
         defer { saving = false }
         let number: Any = count.map { $0 as Any } ?? NSNull()
         do {
-            let update: Room = try await game.api.post("rooms/\(code)/vote",
-                                                       ["game": gameNumber, "categories": selected, "count": number])
+            let update: Room
+            if let guest {
+                update = try await guest.send(.vote(game: gameNumber, categories: selected, count: count))
+            } else {
+                update = try await game.api.post("rooms/\(code)/vote",
+                                                 ["game": gameNumber, "categories": selected, "count": number])
+            }
             didSave(update)
             dismiss()
         } catch {
+            if onDeparture(error) { return }
             self.error = String(localized: "Din röst kunde inte sparas. Försök igen.")
         }
     }

@@ -232,6 +232,7 @@ final class SmokeTests: XCTestCase {
         XCTAssertEqual(button("profile").label, "Din profil, Saga")
         XCTAssertTrue(button("resume-set").isEnabled)
         button("host").tap()
+        button("room-host").tap()
         XCTAssertTrue(app.staticTexts["Samla gänget!"].waitForExistence(timeout: 10))
         let qr = app.images["room-qr"].firstMatch
         XCTAssertTrue(qr.waitForExistence(timeout: 5))
@@ -571,6 +572,7 @@ final class ExternalDisplayTests: XCTestCase {
         field.tap()
         field.typeText("Mira\n")
         button("host").tap()
+        button("room-host").tap()
         let room = app.staticTexts["room-code"].firstMatch
         XCTAssertTrue(room.waitForExistence(timeout: 8))
         guard XCUIScreen.screens.count > 1 else {
@@ -745,7 +747,7 @@ final class PoolReviewTests: XCTestCase {
         let play = button("pool")
         XCTAssertEqual(play.label, "Play Everyone, 10 questions")
         XCTAssertEqual(button("profile").label, "Your profile, Sam")
-        XCTAssertEqual(button("host").label, "Couch Quiz, play on TV")
+        XCTAssertEqual(button("host").label, "Couch Quiz, create or join")
         let home = XCTAttachment(screenshot: XCUIScreen.main.screenshot())
         home.name = "English home"
         home.lifetime = .keepAlways
@@ -872,5 +874,105 @@ final class PoolReviewTests: XCTestCase {
         XCTAssertTrue(button("mixed").isEnabled)
         button("Tillbaka").tap()
         XCTAssertTrue(button("home-play").isSelected)
+    }
+}
+
+/// The other phone is a local HTTP host. The app under test has only a guest profile.
+final class CouchQuizGuestTests: XCTestCase {
+    @MainActor
+    func testNativePlayerJoinsVotesAnswersRejoinsAndLeaves() async throws {
+        continueAfterFailure = false
+        var token: String?
+        func host<T: Decodable>(_ path: String, _ body: [String: Any]? = nil) async throws -> T {
+            let url = try XCTUnwrap(URL(string: "http://127.0.0.1:8787/api/\(path)"))
+            var request = URLRequest(url: url)
+            request.setValue("ios", forHTTPHeaderField: "X-WhosWiser-Client")
+            if let token { request.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization") }
+            if let body {
+                request.httpMethod = "POST"
+                request.httpBody = try JSONSerialization.data(withJSONObject: body)
+                request.setValue("application/json", forHTTPHeaderField: "Content-Type")
+            }
+            let (data, reply) = try await URLSession.shared.data(for: request)
+            XCTAssertEqual((reply as? HTTPURLResponse)?.statusCode, 200, path)
+            return try JSONDecoder().decode(T.self, from: data)
+        }
+        let profile: Session = try await host("users", ["name": "Mira"])
+        token = profile.token
+        let first: Room = try await host("rooms", ["play": true])
+        let path = "rooms/\(first.code)"
+        XCUIDevice.shared.orientation = .portrait
+        let app = XCUIApplication()
+        app.launchArguments = ["--local-smoke-test", "-AppleLanguages", "(sv)", "-questionLanguage", "sv"]
+        app.launch()
+        func button(_ id: String) -> XCUIElement {
+            let item = app.buttons[id].firstMatch
+            XCTAssertTrue(item.waitForExistence(timeout: 10), id)
+            return item
+        }
+        func enter(_ id: String, _ text: String) {
+            let field = app.textFields[id].firstMatch
+            XCTAssertTrue(field.waitForExistence(timeout: 5), id)
+            field.tap()
+            field.typeText(text)
+        }
+        button("play-guest").tap()
+        enter("nickname", "Mira\n")
+        button("host").tap()
+        XCTAssertTrue(button("room-host").exists)
+        XCTAssertFalse(app.images["room-qr"].exists)
+        button("room-join").tap()
+        XCTAssertFalse(button("guest-submit").isEnabled)
+        enter("guest-code", first.code.lowercased())
+        XCTAssertEqual(app.textFields["guest-name"].value as? String, "Mira")
+        button("guest-submit").tap()
+        XCTAssertTrue(app.staticTexts["Namnet är upptaget. Välj ett annat."].waitForExistence(timeout: 5))
+        button("guest-clear").tap()
+        enter("guest-name", "Liv\n")
+        let code = app.staticTexts["room-code"].firstMatch
+        XCTAssertTrue(code.waitForExistence(timeout: 8))
+        XCTAssertEqual(code.label, "Rum \(first.code)")
+        for id in ["room-next", "present-room", "airplay-help", "room-kick-Mira", "room-cancel"] {
+            XCTAssertFalse(app.buttons[id].exists, id)
+        }
+        XCTAssertFalse(app.switches["room-participate"].exists)
+        button("room-vote").tap()
+        button("vote-custom").tap()
+        enter("vote-number", "1")
+        button("vote-save").tap()
+        let voted = XCTNSPredicateExpectation(predicate: NSPredicate(format: "label == 'Din röst är sparad'"),
+                                              object: app.staticTexts["room-voting-result"])
+        await fulfillment(of: [voted], timeout: 5)
+        // Back keeps the same seat. Returning must not create another player.
+        button("Tillbaka").tap()
+        XCTAssertEqual(button("profile").label, "Din profil, Mira")
+        button("host").tap()
+        button("room-resume").tap()
+        XCTAssertTrue(code.waitForExistence(timeout: 5))
+        let lobby: Room = try await host(path)
+        XCTAssertEqual(lobby.players.count, 2)
+        XCTAssertEqual(lobby.total, 1)
+        XCUIDevice.shared.press(.home)
+        let _: Room = try await host(path + "/next", ["game": 1, "index": -1])
+        app.activate()
+        button("room-answer-0").tap()
+        XCTAssertTrue(app.staticTexts["room-verdict"].waitForExistence(timeout: 5))
+        XCTAssertFalse(button("room-answer-1").isEnabled)
+        let _: Room = try await host(path + "/answer", ["game": 1, "index": 0, "choice": 1])
+        XCTAssertTrue(app.staticTexts["room-correct-count"].waitForExistence(timeout: 5))
+        XCTAssertFalse(app.buttons["room-next"].exists)
+        let _: Room = try await host(path + "/next", ["game": 1, "index": 0])
+        XCTAssertTrue(app.staticTexts["room-winner"].waitForExistence(timeout: 5))
+        XCTAssertFalse(app.buttons["room-rematch"].exists)
+        let _: Room = try await host(path + "/rematch", ["game": 1])
+        _ = button("room-vote")
+        button("room-leave").tap()
+        app.alerts.buttons["Lämna rummet"].tap()
+        _ = button("host")
+        let after: Room = try await host(path)
+        XCTAssertEqual(after.players.map(\.name), ["Mira"])
+        button("host").tap()
+        _ = button("room-host")
+        XCTAssertFalse(app.buttons["room-resume"].exists)
     }
 }

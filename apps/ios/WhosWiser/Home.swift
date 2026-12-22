@@ -209,6 +209,7 @@ struct HomeView: View {
     let scrollRequest: Int
     @State private var duels: [Duel]?
     @State private var unavailable = false
+    @State private var roomDestination: Screen?
     @Environment(Game.self) private var game
     @Environment(\.scenePhase) private var phase
 
@@ -253,6 +254,19 @@ struct HomeView: View {
         .refreshable {
             await game.refreshProgress()
             if game.signedIn { await load() }
+        }
+        .sheet(isPresented: Bindable(game).showRoomMenu, onDismiss: {
+            // Wait for UIKit to finish dismissing before pushing the live room.
+            game.pendingRoomCode = ""
+            if let roomDestination, game.path.isEmpty, game.player?.id == player.id {
+                game.path = [roomDestination]
+            }
+            roomDestination = nil
+        }) {
+            RoomMenu(code: game.pendingRoomCode, name: player.name) { destination in
+                roomDestination = destination
+                game.showRoomMenu = false
+            }
         }
         .task(id: phase) {
             guard phase == .active else { return }
@@ -396,8 +410,8 @@ struct HomeView: View {
         SoloMode(height: height * 0.46, accessory: game.accessory) { game.path.append(.pool) }
         let gap = compact ? Space.item : Space.section
         HStack(spacing: gap) {
-            MultiplayerMode(sofa: true, height: height * 0.54, label: String(localized: "Skapa rum")) {
-                game.path.append(.host)
+            MultiplayerMode(sofa: true, height: height * 0.54, label: String(localized: "Värd eller gäst")) {
+                game.showRoomMenu = true
             }.arrive(delay: 0.04)
             MultiplayerMode(sofa: false, height: height * 0.54,
                             label: !game.signedIn ? String(localized: "Logga in") : game.busy ? String(localized: "Skapar …") : String(localized: "Utmana"),
@@ -488,7 +502,8 @@ private struct MultiplayerMode: View {
                         Text(sofa ? String(localized: "Soffquiz") : String(localized: "Ny duell"))
                             .font(.heading(compact ? 23 : 26)).tracking(-0.55)
                         HStack(spacing: Space.detail) {
-                            Text(label).font(.gameLabel(16))
+                            Text(label).font(.gameLabel(sofa ? (compact ? 14 : 15) : 16))
+                                .minimumScaleFactor(sofa ? 0.75 : 0.8)
                             Spacer(minLength: 0)
                             Image(systemName: locked ? "lock.fill" : "arrow.up.right")
                                 .font(.system(size: locked ? 14 : 16, weight: .semibold))
@@ -501,7 +516,7 @@ private struct MultiplayerMode: View {
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
                 .feature(sofa ? .rose : .sea, source: .center)
             }
-            .accessibilityLabel(sofa ? String(localized: "Soffquiz, spela på tv") : String(localized: "Ny duell, utmana en vän"))
+            .accessibilityLabel(sofa ? String(localized: "Soffquiz, skapa eller gå med") : String(localized: "Ny duell, utmana en vän"))
             .accessibilityHint(locked ? String(localized: "Logga in för att utmana en vän") : label)
             .accessibilityIdentifier(sofa ? "host" : "challenge")
         }

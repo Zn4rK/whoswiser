@@ -46,6 +46,7 @@ extension Game {
         guard canUseDemo else { throw Failure("auth_failed") }
         // A demo lives only in this process and never replaces a Keychain entry.
         pendingCode = ""
+        pendingRoomCode = ""
         tokens = SessionTokens(active: session.token, savedGuest: nil)
         player = session.user
     }
@@ -79,6 +80,7 @@ extension Game {
     }
 
     func resetSession() {
+        showRoomMenu = false
         UserDefaults.standard.removeObject(forKey: roomKey)
         let previousGuest = tokens?.afterLogout
         if let previousGuest {
@@ -162,7 +164,10 @@ extension Game {
         perform {
             let reply: Reply = try await self.api.post(delete ? "auth/delete" : "auth/logout")
             guard reply.ok else { throw Failure("network") }
-            if delete { self.clearAppearance() }
+            if delete {
+                self.clearAppearance()
+                self.roomSeats?.clear()
+            }
             self.resetSession()
         }
     }

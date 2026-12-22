@@ -174,7 +174,6 @@
 "%lld av %lld rätt" = "%lld of %lld correct";
 "%lld i soffan" = "%lld on the couch";
 "%lld spelare" = "Players · %lld";
-"Eller öppna" = "Or open";
 "Skanna för att\nspela och rösta" = "Scan to join\nand vote";
 "SOFFQUIZ" = "COUCH QUIZ";
 "Vem tar första platsen?" = "Who’s joining first?";
@@ -275,7 +274,6 @@
 "Skapar …" = "Creating…";
 "Skriv in de fem tecknen eller klistra in länken från din vän." = "Enter the five characters or paste your friend’s link.";
 "Soffquiz" = "Couch Quiz";
-"Soffquiz, spela på tv" = "Couch Quiz, play on TV";
 "Som gäst kan du spela Mot alla och Soffquiz." = "Guests can try Play Everyone and Couch Quiz.";
 "Spela" = "Play";
 "Spela som gäst" = "Play as a guest";
@@ -532,7 +530,6 @@
 "Rösta" = "Vote";
 "Samla gänget" = "Get together";
 "Samla gänget!" = "Get together!";
-"Skanna för att gå med och rösta." = "Scan to join and vote.";
 "Skapa nytt rum" = "Create new room";
 "Skriv ett namn med 1–16 tecken." = "Enter a name with 1–16 characters.";
 "Slå på tv-ljud" = "Unmute TV";
@@ -559,3 +556,39 @@
 
 /* TelevisionSounds */
 "Ljud i Mot alla och dueller" = "Sound in Play Everyone and duels";
+
+/* Couch Quiz room selection and guests */
+"Värd eller gäst" = "Create or join";
+"Soffquiz, skapa eller gå med" = "Couch Quiz, create or join";
+"Ange koden i appen eller på" = "Enter the code in the app or at";
+"Skanna eller ange koden i appen." = "Scan or enter the code in the app.";
+"Du är värd för det här rummet. Välj Fortsätt som värd." = "You host this room. Choose Resume as host.";
+"Kontrollera rumskodens sex tecken." = "Check the six characters in the room code.";
+"Gå med i rum" = "Join a room";
+"Tillbaka till %@" = "Back to %@";
+"Fortsätt som spelare" = "Resume as a player";
+"Fortsätt som värd" = "Resume as host";
+"Bjud in vänner och led quizet." = "Invite friends and host the quiz.";
+"Ange värdens kod och spela på mobilen." = "Use the host’s code to play on your phone.";
+"Rumskod" = "Room code";
+"Kod eller länk" = "Code or link";
+"Skriv de sex tecknen eller klistra in länken från värden." = "Enter the six characters or paste the host’s link.";
+"Du behåller ditt namn och dina poäng i rummet." = "You’ll keep your name and score in this room.";
+"Namn i rummet" = "Name in this room";
+"Ansluter …" = "Connecting…";
+"Rummet hittades inte. Kontrollera koden." = "Room not found. Check the code.";
+"Quizet har redan börjat. Vänta tills värden startar en ny omgång." = "The quiz has already started. Wait for the host to start a new game.";
+"Rummet är fullt." = "The room is full.";
+"Du är inte längre med i rummet." = "You’re no longer in this room.";
+"Lämna rummet?" = "Leave the room?";
+"Lämna rummet" = "Leave room";
+"Du försvinner från poänglistan. Gå tillbaka till startsidan om du vill behålla din plats." = "You’ll be removed from the scoreboard. Go back to the home screen to keep your spot.";
+"Stanna kvar om ni vill spela igen. Värden startar nästa omgång." = "Stay here to play again. The host starts the next game.";
+"Väntar på värden …" = "Waiting for the host…";
+"Lämna" = "Leave";
+"Du är med, %@!" = "You’re in, %@!";
+"Frågorna dyker upp här när värden startar quizet." = "Questions will appear here when the host starts the quiz.";
+"Din röst är sparad" = "Vote saved";
+"Kunde inte lämna rummet. Försök igen." = "Couldn’t leave the room. Try again.";
+"Rummet har stängts." = "The room has closed.";
+"Värden tog bort dig från quizet." = "The host removed you from the quiz.";

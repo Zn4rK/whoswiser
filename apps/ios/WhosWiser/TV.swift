@@ -22,7 +22,12 @@ private struct Removal {
     }
 }
 
-struct HostView: View {
+/// Shared question, feedback and recovery flow. Only a host may attach a
+/// television, drive the game or use the signed-in room endpoints.
+struct LiveRoom: View {
+    var guest: RoomGuest? = nil
+    var initial: Room? = nil
+    private var hosting: Bool { guest == nil }
     @Environment(Game.self) private var game
     @Environment(\.accessibilityReduceMotion) private var reduced
     @Environment(\.scenePhase) private var phase
@@ -54,8 +59,11 @@ struct HostView: View {
     @State private var preferredName: String?
     @State private var cancelTarget: Room?
     @State private var removal: Removal?
+    @State private var leaveTarget: Room?
+    @State private var leaving = false
+    @State private var departure: String?
 
-    private var external: Bool { television.connected && television.channel === channel }
+    private var external: Bool { hosting && television.connected && television.channel === channel }
     private var keepAwake: Bool {
         phase == .active && room != nil && (presenting || (external && !channel.paused))
     }
@@ -87,11 +95,11 @@ struct HostView: View {
     private var phone: some View {
         // Keep the Cast sender and WebSocket independent of toolbar and board layout.
         ZStack {
-            host
+            board
                 .opacity(presenting ? 0 : 1)
                 .accessibilityHidden(presenting)
                 .allowsHitTesting(!presenting)
-            if presenting, let room {
+            if hosting, presenting, let room {
                 SofaScreen(room: room, qr: qr, clock: clock, started: started, expired: expired,
                            reconnecting: reconnecting, advancing: advancing,
                            canAdvance: canAdvance(room), sending: pick != nil,
@@ -104,6 +112,16 @@ struct HostView: View {
         .statusBarHidden(presenting)
         .persistentSystemOverlays(presenting ? .hidden : .automatic)
         .toolbar(.hidden, for: .navigationBar)
+        .disabled(leaving)
+        .alert("Lämna rummet?", isPresented: Binding(
+            get: { leaveTarget != nil },
+            set: { if !$0 { leaveTarget = nil } }
+        ), presenting: leaveTarget) { previous in
+            Button("Avbryt", role: .cancel) {}
+            Button("Lämna rummet", role: .destructive) { leave(previous) }
+        } message: { _ in
+            Text("Du försvinner från poänglistan. Gå tillbaka till startsidan om du vill behålla din plats.")
+        }
         .alert("Avbryt quizet?", isPresented: Binding(
             get: { cancelTarget != nil },
             set: { if !$0 { cancelTarget = nil } }
@@ -125,7 +143,8 @@ struct HostView: View {
         .sheet(isPresented: $displayOptions) { televisionOptions }
         .sheet(isPresented: $showVote) {
             if let room, let voting = room.voting {
-                RoomBallot(code: room.code, gameNumber: room.gameNumber, voting: voting) { updated in
+                RoomBallot(code: room.code, gameNumber: room.gameNumber, voting: voting,
+                           guest: guest, onDeparture: handleDeparture) { updated in
                     if updated.code == self.room?.code { apply(updated) }
                 }
             }
@@ -143,14 +162,15 @@ struct HostView: View {
     var body: some View {
         phone
             .task(id: room?.code) {
-                guard game.api.castAvailable else { return }
+                guard hosting, game.api.castAvailable else { return }
                 if let room { cast.attach(code: room.code, sound: castSound) }
                 else { cast.detach() }
             }
             .onChange(of: castSound) {
-                if game.api.castAvailable, let room { cast.update(code: room.code, sound: castSound) }
+                if hosting, game.api.castAvailable, let room { cast.update(code: room.code, sound: castSound) }
             }
             .onAppear {
+                guard hosting else { return }
                 channel.active = phase == .active
                 channel.reconnecting = reconnecting
                 television.show(channel)
@@ -165,9 +185,10 @@ struct HostView: View {
             .onChange(of: reconnecting) { channel.reconnecting = reconnecting }
             .onChange(of: keepAwake, initial: true) { maintainDisplay(keepAwake) }
             .onDisappear {
+                pauseConnection()
+                guard hosting else { return }
                 television.end(channel)
                 maintainDisplay(false)
-                pauseConnection()
                 if !Settings.castID.isEmpty { cast.detach() }
             }
             .onChange(of: phase) {
@@ -205,11 +226,11 @@ struct HostView: View {
     }
 
     private func canAdvance(_ room: Room) -> Bool {
-        !game.busy && !room.players.isEmpty && pending == nil &&
+        hosting && !game.busy && !room.players.isEmpty && pending == nil &&
             (room.phase == .lobby || room.phase == .reveal)
     }
 
-    @ViewBuilder private var host: some View {
+    @ViewBuilder private var board: some View {
         if let room, let question = room.question, let clock {
             if !presenting {
                 playing(room, question, clock)
@@ -219,33 +240,44 @@ struct HostView: View {
                 if let room {
                     controls(room)
                     if room.phase == .lobby {
-                        lobby(room)
+                        if hosting { lobby(room) }
+                        else { guestLobby(room) }
                         if let voting = room.voting { ballotSummary(room, voting) }
                     } else if room.phase == .finished {
                         RoomFinaleHeader(room: room)
                         ScorePodium(room: room)
                         RoomAwards(room: room)
-                        Button { returnToLobby(room, action: .rematch) } label: { ActionLabel(String(localized: "Spela igen"), "arrow.clockwise") }
-                            .accessibilityIdentifier("room-rematch")
-                        if !room.players.isEmpty {
-                            Text("Alla spelare stannar kvar i samma rum.")
-                                .font(.gameCaption).foregroundStyle(Color.muted)
-                                .frame(maxWidth: .infinity)
+                        if hosting {
+                            Button { returnToLobby(room, action: .rematch) } label: { ActionLabel(String(localized: "Spela igen"), "arrow.clockwise") }
+                                .accessibilityIdentifier("room-rematch")
+                            if !room.players.isEmpty {
+                                Text("Alla spelare stannar kvar i samma rum.")
+                                    .font(.gameCaption).foregroundStyle(Color.muted)
+                                    .frame(maxWidth: .infinity)
+                            }
+                        } else {
+                            waiting(String(localized: "Stanna kvar om ni vill spela igen. Värden startar nästa omgång."))
                         }
                     }
-                    ranking(room)
-                    if room.phase == .finished {
+                    if hosting || room.phase != .lobby { ranking(room) }
+                    if hosting && room.phase == .finished {
                         Button { create() } label: {
                             Label("Skapa nytt rum", systemImage: "plus.circle").font(.gameLabel(17)).padding(12)
                         }.accessibilityIdentifier("room-new")
                     }
+                } else if let departure {
+                    FeatureHeading(title: departure, icon: .sofa, color: .rose)
+                    Button { dismiss() } label: { ActionLabel(String(localized: "Till startsidan"), "house") }
+                        .accessibilityIdentifier("guest-home")
+                } else if !hosting {
+                    ProgressView("Ansluter …")
                 } else if !failed {
                     FeatureHeading(title: reconnecting ? String(localized: "Återansluter …") : String(localized: "Samla gänget"),
                                    icon: .sofa, color: .rose,
                                    detail: reconnecting ? String(localized: "Rummet öppnas automatiskt när du har kontakt igen.") :
                                     String(localized: "När rummet är klart kan vännerna skanna koden med mobilkameran och rösta på ämnen."))
                 }
-                if failed {
+                if failed && hosting {
                     RetryView { failed = false }
                 }
             }
@@ -266,7 +298,10 @@ struct HostView: View {
                 .scrollDisabled(!started)
                 .safeAreaInset(edge: .bottom, spacing: 0) {
                     if room.phase == .reveal {
-                        AnswerActions { nextButton(room) }
+                        AnswerActions {
+                            if hosting { nextButton(room) }
+                            else { waiting(String(localized: "Väntar på värden …")) }
+                        }
                     }
                 }
                 .id(clock.start)
@@ -295,7 +330,13 @@ struct HostView: View {
             }
             roomCode(room).layoutPriority(1)
             Spacer(minLength: 0)
-            if room.phase == .question || room.phase == .reveal {
+            if !hosting {
+                Button { leaveTarget = room } label: {
+                    Label("Lämna", systemImage: "rectangle.portrait.and.arrow.right")
+                        .font(.gameLabel(15)).padding(.horizontal, Space.item).frame(minHeight: Layout.target)
+                        .panel(.white, radius: 22)
+                }.accessibilityLabel("Lämna rummet").accessibilityIdentifier("room-leave")
+            } else if room.phase == .question || room.phase == .reveal {
                 Button { requestCancel(room) } label: {
                     ViewThatFits(in: .horizontal) {
                         Text("Avbryt quiz").font(.gameLabel(15)).fixedSize().padding(.horizontal, 10)
@@ -306,7 +347,7 @@ struct HostView: View {
                 .accessibilityIdentifier("room-cancel")
                 .disabled(game.busy || advancing)
             }
-            if game.api.castAvailable && !external {
+            if hosting && game.api.castAvailable && !external {
                 CastButton()
                     .frame(width: Layout.target, height: Layout.target)
                     .disabled(cast.state == .stopping)
@@ -318,7 +359,7 @@ struct HostView: View {
                         .frame(width: Layout.target, height: Layout.target)
                         .panel(channel.paused ? .lavender : .sea, radius: 22)
                 }.accessibilityLabel("Tv-visning").accessibilityIdentifier("external-settings")
-            } else {
+            } else if hosting {
                 fullscreenButton(iconOnly: true)
             }
         }
@@ -326,9 +367,9 @@ struct HostView: View {
 
     private func controls(_ room: Room) -> some View {
         VStack(spacing: Space.item) {
-            if room.phase != .lobby { gameToolbar(room) }
-            if game.api.castAvailable && cast.state != .idle { connectedTV }
-            if room.phase == .lobby {
+            if !hosting || room.phase != .lobby { gameToolbar(room) }
+            if hosting && game.api.castAvailable && cast.state != .idle { connectedTV }
+            if hosting && room.phase == .lobby {
                 VStack(alignment: .leading, spacing: Space.compact) {
                     if game.api.isReview && !external {
                         Text("Vill du testa Google Cast? Logga ut från demokontot och spela som gäst.")
@@ -510,11 +551,34 @@ struct HostView: View {
         .feature(.rose, source: UnitPoint(x: 0.72, y: 0.5))
     }
 
+    // Guest sockets only receive changes of phase, departures and private
+    // acknowledgements. Show the guest's own ballot instead of a stale tally.
+    @ViewBuilder private func guestLobby(_ room: Room) -> some View {
+        FeatureHeading(title: String(localized: "Du är med, \(room.you ?? "")!"), icon: .friends, color: .sea,
+                       detail: String(localized: "Frågorna dyker upp här när värden startar quizet."))
+        waiting(String(localized: "Väntar på värden …"))
+    }
+
+    private func waiting(_ message: String) -> some View {
+        Label(message, systemImage: "hourglass").font(.gameLabel(16)).foregroundStyle(Color.accentPlum)
+            .fixedSize(horizontal: false, vertical: true).frame(maxWidth: .infinity, minHeight: Layout.target)
+            .accessibilityIdentifier("guest-waiting")
+    }
+
+    private func guestVote(_ voting: Room.Voting) -> String {
+        guard let mine = voting.mine else { return String(localized: "Välj antal frågor, ämnen eller båda.") }
+        var choices = mine.categories.map { CategoryArtwork.label(for: $0) }
+        if let count = mine.count {
+            choices.insert(count == 1 ? String(localized: "1 fråga") : String(localized: "\(count) frågor"), at: 0)
+        }
+        return choices.joined(separator: " · ")
+    }
+
     private func invitation(_ room: Room, centered: Bool = false) -> some View {
         VStack(alignment: centered ? .center : .leading, spacing: Space.compact) {
             Text("Samla gänget!").font(.sectionHeading).lineLimit(1).minimumScaleFactor(0.78)
                 .accessibilityAddTraits(.isHeader)
-            Text("Skanna för att gå med och rösta.").font(.gameCaption)
+            Text("Skanna eller ange koden i appen.").font(.gameCaption)
             roomCode(room)
             ShareLink(item: game.api.guest(room.code)) {
                 Label("Dela länk", systemImage: "square.and.arrow.up").font(.gameLabel(15))
@@ -530,11 +594,17 @@ struct HostView: View {
     private func ballotSummary(_ room: Room, _ voting: Room.Voting) -> some View {
         HStack(spacing: Space.item) {
             VStack(alignment: .leading, spacing: Space.compact) {
-                Text(String(localized: "\(room.questionCount) · \(voting.voters) har röstat"))
-                    .font(.heading(18)).accessibilityIdentifier("room-voting-result")
-                HStack(spacing: Space.compact) {
-                    CategoryIcon(category: voting.leaders.first?.category, size: 24).pop(on: voting.voters)
-                    Text(voting.summary).font(.gameCaption).foregroundStyle(Color.muted)
+                if hosting {
+                    Text(String(localized: "\(room.questionCount) · \(voting.voters) har röstat"))
+                        .font(.heading(18)).accessibilityIdentifier("room-voting-result")
+                    HStack(spacing: Space.compact) {
+                        CategoryIcon(category: voting.leaders.first?.category, size: 24).pop(on: voting.voters)
+                        Text(voting.summary).font(.gameCaption).foregroundStyle(Color.muted)
+                    }
+                } else {
+                    Text(voting.mine == nil ? String(localized: "Din röst") : String(localized: "Din röst är sparad"))
+                        .font(.heading(18)).accessibilityIdentifier("room-voting-result")
+                    Text(guestVote(voting)).font(.gameCaption).foregroundStyle(Color.muted)
                 }
             }
             Spacer(minLength: 0)
@@ -557,7 +627,7 @@ struct HostView: View {
 
     @ViewBuilder private func ranking(_ room: Room) -> some View {
         if room.phase == .lobby || room.phase == .reveal {
-            if room.phase == .lobby { nextButton(room) }
+            if hosting && room.phase == .lobby { nextButton(room) }
             if room.phase == .reveal { RoomFact(room: room, showExplanation: captured || presenting) }
             let missed = room.names(for: nil)
             if !missed.isEmpty {
@@ -602,7 +672,7 @@ struct HostView: View {
                         }
                         Spacer(minLength: 0)
                         if room.phase != .lobby { Text(String(localized: "\(guest.score) p")).fixedSize().pop(on: guest.score) }
-                        if guest.name != room.you {
+                        if hosting && guest.name != room.you {
                             Button {
                                 removal = Removal(code: room.code, game: room.gameNumber, name: guest.name)
                             } label: {
@@ -648,10 +718,12 @@ struct HostView: View {
             (room.you != nil && room.choice != nil && room.yourAnswerCorrect != nil))
         return VStack(spacing: spacing) {
             HStack {
-                Label("\(room.answered)/\(room.players.count)", systemImage: "person.2.fill")
-                    .accessibilityLabel(String(localized: "\(room.answered) av \(room.players.count) svar"))
-                    .font(.gameLabel(15)).foregroundStyle(Color.accentPlum)
-                    .lineLimit(1).minimumScaleFactor(0.76).pop(on: room.answered)
+                if hosting || room.phase == .reveal {
+                    Label("\(room.answered)/\(room.players.count)", systemImage: "person.2.fill")
+                        .accessibilityLabel(String(localized: "\(room.answered) av \(room.players.count) svar"))
+                        .font(.gameLabel(15)).foregroundStyle(Color.accentPlum)
+                        .lineLimit(1).minimumScaleFactor(0.76).pop(on: room.answered)
+                }
                 Spacer()
                 RoomTime(room: room, clock: clock, size: compact ? 40 : 46)
             }
@@ -761,6 +833,10 @@ struct HostView: View {
     }
 
     private func apply(_ value: Room) {
+        if let guest {
+            guard departure == nil, game.guestRoom?.seat == guest, value.code == guest.code else { return }
+            guard value.you != nil else { expire(); return }
+        }
         // A rematch resets the question index, but old HTTP replies may still be in flight.
         if let room, room.code == value.code {
             guard value.gameNumber >= room.gameNumber else { return }
@@ -769,6 +845,8 @@ struct HostView: View {
                 if value.index == room.index && room.phase == .reveal && value.phase == .question { return }
             } else {
                 showVote = false
+                leaveTarget = nil
+                if let guest { game.roomSeats?.update(guest, .joined) }
             }
         }
         if let correct = value.yourAnswerCorrect, let choice = value.choice, value.question != nil {
@@ -789,7 +867,7 @@ struct HostView: View {
             pending = nil
             needsRetry = false
         }
-        if value.code != room?.code {
+        if hosting && value.code != room?.code {
             pauseConnection()
             reconnecting = false
             cast.error = nil
@@ -815,18 +893,66 @@ struct HostView: View {
             started = false
             expired = false
         }
-        if value.code != room?.code || value.gameNumber != room?.gameNumber {
+        if hosting && (value.code != room?.code || value.gameNumber != room?.gameNumber) {
             UserDefaults.standard.set(value.code, forKey: game.roomKey)
         }
         if let target = cancelTarget, value.code != target.code || value.gameNumber != target.gameNumber ||
             value.phase == .lobby || value.phase == .finished { cancelTarget = nil }
         if let target = removal, !target.isValid(in: value) { removal = nil }
         room = value
-        channel.publish(value, qr: qr, clock: clock, origin: game.api.origin)
+        if hosting { channel.publish(value, qr: qr, clock: clock, origin: game.api.origin) }
         failed = false
     }
 
+    private func leave(_ previous: Room) {
+        guard let guest, previous.gameNumber == room?.gameNumber, !leaving else { return }
+        leaving = true
+        Task {
+            defer { leaving = false }
+            do {
+                _ = try await guest.send(.leave(game: previous.gameNumber))
+                finishGuest(.left)
+            } catch {
+                guard game.guestRoom?.seat == guest, departure == nil, !handleDeparture(error) else { return }
+                // A concurrent rematch must never turn a stale leave into a new one.
+                if let latest = try? await guest.send(.snapshot) { apply(latest) }
+                if game.guestRoom?.seat == guest, departure == nil {
+                    game.error = String(localized: "Kunde inte lämna rummet. Försök igen.")
+                }
+            }
+        }
+    }
+
+    private func finishGuest(_ status: RoomSeats.Status, _ message: String? = nil) {
+        guard let guest, game.guestRoom?.seat == guest, departure == nil else { return }
+        game.roomSeats?.update(guest, status)
+        pauseConnection()
+        leaveTarget = nil
+        showVote = false
+        pending = nil
+        room = nil
+        clock = nil
+        failed = true
+        departure = message
+        if message == nil { game.path = [] }
+    }
+
+    private func handleDeparture(_ error: Error) -> Bool {
+        guard !hosting else { return false }
+        switch (error as? Failure)?.code {
+        case "not_found": expire()
+        case "guest_removed", "unauthorized":
+            finishGuest(.removed, String(localized: "Du är inte längre med i rummet."))
+        default: return false
+        }
+        return true
+    }
+
     private func expire() {
+        guard hosting else {
+            finishGuest(.left, String(localized: "Rummet har stängts."))
+            return
+        }
         UserDefaults.standard.removeObject(forKey: game.roomKey)
         room = nil
         channel.clear()
@@ -842,6 +968,11 @@ struct HostView: View {
     }
 
     private func load() async {
+        if let guest {
+            guard let initial, guest.code == initial.code else { expire(); return }
+            receiveSnapshot(initial, socket: false)
+            return
+        }
         guard let code = UserDefaults.standard.string(forKey: game.roomKey) else {
             failed = false
             create()
@@ -873,6 +1004,7 @@ struct HostView: View {
     }
 
     private func create() {
+        guard hosting else { return }
         game.perform {
             do {
                 let created: Room = try await game.api.post("rooms", ["play": true])
@@ -882,7 +1014,7 @@ struct HostView: View {
     }
 
     private func kick(_ target: Removal) {
-        guard let current = room, target.isValid(in: current), !advancing else { return }
+        guard hosting, let current = room, target.isValid(in: current), !advancing else { return }
         game.perform {
             let path = "rooms/\(target.code)"
             do {
@@ -909,7 +1041,7 @@ struct HostView: View {
     }
 
     private func returnToLobby(_ previous: Room, action: LobbyAction) {
-        guard let current = room, previous.code == current.code, previous.gameNumber == current.gameNumber,
+        guard hosting, let current = room, previous.code == current.code, previous.gameNumber == current.gameNumber,
               !advancing else { return }
         switch action {
         case .cancel: guard current.phase == .question || current.phase == .reveal else { return }
@@ -945,14 +1077,20 @@ struct HostView: View {
         reconnecting = false
     }
 
+    private func snapshot(_ code: String) async throws -> Room {
+        if let guest { return try await guest.send(.snapshot) }
+        return try await game.api.roomSnapshot(code)
+    }
+
     // One foreground connection. Its first frame is a fresh snapshot after a resume.
     // HTTP snapshots are only needed while recovering from a failed socket.
     private func watch(_ code: String) async {
         var failures = 0
         while !Task.isCancelled && activeCode == code {
             var receivedFrame = false
+            var closeCode = 0
             do {
-                let task = try game.api.roomSocket(code)
+                let task = try guest?.socket() ?? game.api.roomSocket(code)
                 let began = ContinuousClock.now
                 let handshake = Task {
                     try await Task.sleep(for: .seconds(5))
@@ -960,12 +1098,14 @@ struct HostView: View {
                 }
                 defer {
                     handshake.cancel()
+                    closeCode = task.closeCode.rawValue
                     task.cancel(with: .normalClosure, reason: nil)
                     if socket === task { socket = nil }
                     if receivedFrame && began.duration(to: .now) > .seconds(30) { failures = 0 }
                 }
                 task.resume()
                 try await withTaskCancellationHandler {
+                    if let guest { try await task.send(guest.identify()) }
                     while !Task.isCancelled {
                         let message = try await task.receive()
                         guard !Task.isCancelled, activeCode == code else { return }
@@ -995,6 +1135,14 @@ struct HostView: View {
                 }
             } catch {
                 guard !Task.isCancelled, activeCode == code else { return }
+                if !hosting {
+                    switch closeCode {
+                    case 4002: finishGuest(.left); return
+                    case 4003: finishGuest(.removed, String(localized: "Värden tog bort dig från quizet.")); return
+                    case 4004: expire(); return
+                    default: if handleDeparture(error) { return }
+                    }
+                }
                 reconnecting = true
                 try? await Task.sleep(for: RoomRecovery.delay(after: failures))
                 guard !Task.isCancelled, activeCode == code else { return }
@@ -1003,21 +1151,22 @@ struct HostView: View {
                 // round trip unless even the new handshake failed.
                 if receivedFrame { continue }
                 do {
-                    let update = try await game.api.roomSnapshot(code)
+                    let update = try await snapshot(code)
                     guard !Task.isCancelled, activeCode == code else { return }
                     guard update.code == code else { continue }
                     receiveSnapshot(update, socket: false)
                 } catch {
                     guard !Task.isCancelled, activeCode == code else { return }
+                    if handleDeparture(error) { return }
                     if (error as? Failure)?.code == "not_found" { expire(); return }
-                    if (error as? Failure)?.code == "unauthorized" { game.handle(error); return }
+                    if hosting && (error as? Failure)?.code == "unauthorized" { game.handle(error); return }
                 }
             }
         }
     }
 
     private func participate(_ play: Bool, in room: Room) {
-        guard room.phase == .lobby, play != (room.you != nil), !advancing else { return }
+        guard hosting, room.phase == .lobby, play != (room.you != nil), !advancing else { return }
         game.perform {
             var body: [String: Any] = ["game": room.gameNumber, "play": play]
             if play, let preferredName { body["name"] = preferredName }
@@ -1095,17 +1244,20 @@ struct HostView: View {
         for attempt in 0...1 {
             guard awaiting(move) else { return }
             do {
-                let update = try await game.api.send(move)
+                let update: Room
+                if let guest { update = try await guest.send(.answer(move)) }
+                else { update = try await game.api.send(move) }
                 guard !Task.isCancelled, pending == move else { return }
                 guard update.code == move.code else { throw Failure("network") }
                 apply(update)
                 break
             } catch {
                 guard !Task.isCancelled, pending == move else { return }
+                if handleDeparture(error) { return }
                 if (error as? Failure)?.code == "not_found" { expire(); return }
-                // The command might already have succeeded. Check the host's
+                // The command might already have succeeded. Check the player's
                 // current seat, answer and game before a single automatic retry.
-                let latest = try? await game.api.roomSnapshot(move.code)
+                let latest = try? await snapshot(move.code)
                 guard !Task.isCancelled, pending == move else { return }
                 if let latest, latest.code == move.code { apply(latest) }
                 else if socket == nil && isTransient(error) {

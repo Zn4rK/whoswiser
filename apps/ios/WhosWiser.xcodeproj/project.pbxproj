@@ -21,6 +21,7 @@
 		2A402479222DF651F341E367 /* Cast.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2863E70EC79F2AF02C1EA0E0 /* Cast.swift */; };
 		C6F648CD8044892F2AF391CC /* SofaScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA3312869213F05448F31999 /* SofaScreen.swift */; };
 		B3F648CD8044892F2AF39B9B /* RoomBallot.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC4412869213F05448F31213 /* RoomBallot.swift */; };
+		B1A7FFAA56FF889919AA43BB /* RoomMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1A7FFAA56FF889919AA43BA /* RoomMenu.swift */; };
 		47F648CD8044892F2AF391EB /* TV.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE3492869213F05448F31881 /* TV.swift */; };
 		52194543FEC52EED1BC77935 /* owl.png in Resources */ = {isa = PBXBuildFile; fileRef = 8EDF4873850F476F56269279 /* owl.png */; };
 		42394543FEC52EED1CC77098 /* owl.bin in Resources */ = {isa = PBXBuildFile; fileRef = 89DA4873850F476F56269098 /* owl.bin */; };
@@ -69,10 +70,12 @@
 		C06AB00A1010101010101021 /* CategoryArtwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = C06AB00A1010101010101020 /* CategoryArtwork.swift */; };
 		C06AB00A1010101010101051 /* TopicMotion.swift in Sources */ = {isa = PBXBuildFile; fileRef = C06AB00A1010101010101050 /* TopicMotion.swift */; };
 		C067CC791155668AFACE7751 /* RoomRecovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = C067CC791155668AFACE7750 /* RoomRecovery.swift */; };
+		A0E9CD847308411ACA337751 /* RoomGuest.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0E9CD847308411ACA337750 /* RoomGuest.swift */; };
 		C06AB00A1010101010101071 /* Typography.swift in Sources */ = {isa = PBXBuildFile; fileRef = C06AB00A1010101010101070 /* Typography.swift */; };
 		C06AB00A1010101010101022 /* CategoryArtwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = C06AB00A1010101010101020 /* CategoryArtwork.swift */; };
 		C06AB00A1010101010101052 /* TopicMotion.swift in Sources */ = {isa = PBXBuildFile; fileRef = C06AB00A1010101010101050 /* TopicMotion.swift */; };
 		C067CC791155668AFACE7752 /* RoomRecovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = C067CC791155668AFACE7750 /* RoomRecovery.swift */; };
+		A0E9CD847308411ACA337752 /* RoomGuest.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0E9CD847308411ACA337750 /* RoomGuest.swift */; };
 		C06AB00A1010101010101072 /* Typography.swift in Sources */ = {isa = PBXBuildFile; fileRef = C06AB00A1010101010101070 /* Typography.swift */; };
 		C06AB00A1010101010101031 /* CategoryArtworkTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C06AB00A1010101010101030 /* CategoryArtworkTests.swift */; };
 		C06AB00A1010101010101061 /* TopicMotionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C06AB00A1010101010101060 /* TopicMotionTests.swift */; };
@@ -145,12 +148,14 @@
 		95445AFABDA4AF213FE1B111 /* OAuth.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OAuth.swift; sourceTree = "<group>"; };
 		AA3312869213F05448F31999 /* SofaScreen.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SofaScreen.swift; sourceTree = "<group>"; };
 		CC4412869213F05448F31213 /* RoomBallot.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RoomBallot.swift; sourceTree = "<group>"; };
+		B1A7FFAA56FF889919AA43BA /* RoomMenu.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RoomMenu.swift; sourceTree = "<group>"; };
 		DE3492869213F05448F31881 /* TV.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TV.swift; sourceTree = "<group>"; };
 		F713E6FD77AEE0A271008A3E /* WhosWiserUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WhosWiserUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		C06AB00A1010101010101010 /* Categories.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; name = Categories.xcassets; path = ../../brand/Categories.xcassets; sourceTree = "<group>"; };
 		C06AB00A1010101010101020 /* CategoryArtwork.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CategoryArtwork.swift; sourceTree = "<group>"; };
 		C06AB00A1010101010101050 /* TopicMotion.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TopicMotion.swift; sourceTree = "<group>"; };
 		C067CC791155668AFACE7750 /* RoomRecovery.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RoomRecovery.swift; sourceTree = "<group>"; };
+		A0E9CD847308411ACA337750 /* RoomGuest.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RoomGuest.swift; sourceTree = "<group>"; };
 		C06AB00A1010101010101070 /* Typography.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Typography.swift; sourceTree = "<group>"; };
 		C06AB00A1010101010101030 /* CategoryArtworkTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CategoryArtworkTests.swift; sourceTree = "<group>"; };
 		C06AB00A1010101010101060 /* TopicMotionTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TopicMotionTests.swift; sourceTree = "<group>"; };
@@ -236,6 +241,7 @@
 				C06AB00A1010101010101020 /* CategoryArtwork.swift */,
 				C06AB00A1010101010101050 /* TopicMotion.swift */,
 				C067CC791155668AFACE7750 /* RoomRecovery.swift */,
+				A0E9CD847308411ACA337750 /* RoomGuest.swift */,
 				C06AB00A1010101010101070 /* Typography.swift */,
 				B368283C7F682FB8524BCA07 /* Design.swift */,
 				B368283C7F682FB8524BCA0D /* OwlRig.swift */,
@@ -251,6 +257,7 @@
 				A179AA57A581491E8001AB02 /* ExternalBoard.swift */,
 				A179AA57A581491E8001AB04 /* TelevisionSounds.swift */,
 				CC4412869213F05448F31213 /* RoomBallot.swift */,
+				B1A7FFAA56FF889919AA43BA /* RoomMenu.swift */,
 				DE3492869213F05448F31881 /* TV.swift */,
 				BB0DE66B784B4B04EAED7C5D /* Info.plist */,
 				EB73CF009A012AF1770BC012 /* InfoPlist.strings */,
@@ -455,6 +462,7 @@
 				C06AB00A1010101010101021 /* CategoryArtwork.swift in Sources */,
 				C06AB00A1010101010101051 /* TopicMotion.swift in Sources */,
 				C067CC791155668AFACE7751 /* RoomRecovery.swift in Sources */,
+				A0E9CD847308411ACA337751 /* RoomGuest.swift in Sources */,
 				C06AB00A1010101010101071 /* Typography.swift in Sources */,
 				A1E833471ED9F19168436361 /* Design.swift in Sources */,
 				A1E833471ED9F1916843636D /* OwlRig.swift in Sources */,
@@ -470,6 +478,7 @@
 				A179AA57A581491E8001C002 /* ExternalBoard.swift in Sources */,
 				A179AA57A581491E8001C004 /* TelevisionSounds.swift in Sources */,
 				B3F648CD8044892F2AF39B9B /* RoomBallot.swift in Sources */,
+				B1A7FFAA56FF889919AA43BB /* RoomMenu.swift in Sources */,
 				47F648CD8044892F2AF391EB /* TV.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -481,6 +490,7 @@
 				C06AB00A1010101010101022 /* CategoryArtwork.swift in Sources */,
 				C06AB00A1010101010101052 /* TopicMotion.swift in Sources */,
 				C067CC791155668AFACE7752 /* RoomRecovery.swift in Sources */,
+				A0E9CD847308411ACA337752 /* RoomGuest.swift in Sources */,
 				A179AA57A581491E8001C003 /* Models.swift in Sources */,
 				C06AB00A1010101010101072 /* Typography.swift in Sources */,
 				C06AB00A1010101010101031 /* CategoryArtworkTests.swift in Sources */,

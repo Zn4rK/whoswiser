@@ -9,7 +9,7 @@ enum MainTab { case play, friends, profile }
 enum Screen: Hashable {
     case account(AccountIntent)
     case friends, chat(String, challenge: Bool)
-    case duel(String), pool, profile, join(String), host, results(String)
+    case duel(String), pool, profile, join(String), host, guest(String), results(String)
     case play(path: String, opponent: String?, opening: OpeningQuestion?, press: TopicPress?)
 }
 
@@ -20,6 +20,9 @@ final class Game {
     var player: Player? {
         didSet {
             if player?.id != oldValue?.id {
+                guestRoom = nil
+                roomSeats = player.map { RoomSeats(origin: api.origin, player: $0.id,
+                                                   persistent: !api.isReview && !Settings.testing) }
                 answerRuns = AnswerRuns()
                 progress = nil
                 progressFailed = false
@@ -125,6 +128,7 @@ final class Game {
             default: selection = nil
             }
             if let duelPreview, !path.contains(.duel(duelPreview.id)) { self.duelPreview = nil }
+            if let guestRoom, !path.contains(.guest(guestRoom.seat.code)) { self.guestRoom = nil }
         }
     }
     /// Only the root screens share the dock. A guest signing in for Vänner
@@ -143,6 +147,10 @@ final class Game {
     private(set) var selection: TopicPress?
     var duelPreview: Duel?
     var pendingCode = ""
+    var pendingRoomCode = ""
+    var showRoomMenu = false
+    private(set) var roomSeats: RoomSeats?
+    var guestRoom: (seat: RoomGuest, snapshot: Room)?
     var restoring = true
     var busy = false
     var error: String?
@@ -174,6 +182,10 @@ final class Game {
     }
 
     func openInvite() {
+        if player != nil, !pendingRoomCode.isEmpty, path.isEmpty {
+            showRoomMenu = true
+            return
+        }
         guard player != nil, !pendingCode.isEmpty else { return }
         openFeature(.join(pendingCode))
         if signedIn { pendingCode = "" }
@@ -326,7 +338,11 @@ struct WhosWiserApp: App {
                     case .join(let code):
                         if game.signedIn { JoinView(code: code) }
                         else { AccountGate(intent: .join(code)) }
-                    case .host: HostView()
+                    case .host: LiveRoom()
+                    case .guest(let code):
+                        if let guest = game.guestRoom, guest.seat.code == code {
+                            LiveRoom(guest: guest.seat, initial: guest.snapshot)
+                        }
                     case .results(let id): ResultsView(id: id)
                     case .play(let path, let opponent, let opening, let press):
                         if !game.signedIn && path.hasPrefix("duels/") {
@@ -363,12 +379,25 @@ struct WhosWiserApp: App {
             .onOpenURL { url in
                 guard url.scheme?.lowercased() == "whoswiser" else { return }
                 if url.host == "home" {
-                    // Opening the app is safe. Only the Soffquiz button creates a room.
-                    if game.path.isEmpty { game.pendingCode = "" }
+                    if game.path.isEmpty && !game.showRoomMenu {
+                        game.pendingCode = ""
+                        game.pendingRoomCode = ""
+                    }
+                    return
+                }
+                if url.host?.lowercased() == "play" {
+                    guard game.path.isEmpty, game.selection == nil, !game.showRoomMenu,
+                          !game.busy, !game.api.isReview,
+                          let code = RoomLink.parse(url.absoluteString, origin: game.api.origin) else { return }
+                    game.pendingCode = ""
+                    game.pendingRoomCode = code
+                    game.openInvite()
                     return
                 }
                 guard url.host == "join",
+                      !game.showRoomMenu, game.guestRoom == nil, !game.path.contains(.host),
                       let code = inviteCode(url.lastPathComponent) else { return }
+                game.pendingRoomCode = ""
                 game.pendingCode = code
                 game.openInvite()
             }

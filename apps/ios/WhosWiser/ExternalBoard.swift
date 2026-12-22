@@ -84,7 +84,8 @@ struct ExternalBoard: View {
                         .environment(\.displayScale, max(0.1, displayScale * scale))
                 }
                 VStack(spacing: 4) {
-                    if qr != nil { Text("Eller öppna").font(.gameText(23)) }
+                    Text("Ange koden i appen eller på").font(.gameText(23))
+                        .lineLimit(1).minimumScaleFactor(0.8)
                     Text(verbatim: origin.appending(path: "play").formatted(.url.scheme(.never).port(.always)))
                         .font(.heading(25)).lineLimit(2).minimumScaleFactor(0.64).multilineTextAlignment(.center)
                     Text(verbatim: room.code).tracking(7).font(.scoreNumber(49))
