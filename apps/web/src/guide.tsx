@@ -152,6 +152,8 @@ const privacy: Section[] = [
       <p>Google Cast i iOS-appen kan samla in enhets-ID, diagnostik och uppgifter om hur du använder
         funktionen. Google använder dem för att få tjänsten att fungera och för analys.
         Enligt Googles uppgifter kopplas dessa uppgifter inte till din identitet och används inte för spårning.</p>
+      <p>På Android skickar Google Cast anonyma uppgifter om hur Cast-funktionerna används till Google.
+        Google sammanställer uppgifterna för att förbättra tjänsten och raderar sedan de enskilda loggarna.</p>
       <p>Appen sparar en nyckel för din profil på enheten. För Soffquiz sparar webbläsaren en
         slumpmässig biljett per rum så att du kan återansluta. Biljetten kan ligga kvar lokalt efter att
         rummet har gått ut. Du kan ta bort den genom att rensa webbplatsens data.</p>

@@ -6,6 +6,7 @@ struct ExternalBoard: View {
     let room: Room
     let qr: UIImage?
     let clock: RoomQuestionClock?
+    let origin: URL
     let reconnecting: Bool
     @Environment(\.displayScale) private var displayScale
 
@@ -80,8 +81,8 @@ struct ExternalBoard: View {
                 }
                 VStack(spacing: 4) {
                     if qr != nil { Text("Eller öppna").font(.gameText(23)) }
-                    Text(verbatim: Settings.origin.appending(path: "play").formatted(.url.scheme(.never).port(.always)))
-                        .font(.heading(25)).lineLimit(1).minimumScaleFactor(0.64)
+                    Text(verbatim: origin.appending(path: "play").formatted(.url.scheme(.never).port(.always)))
+                        .font(.heading(25)).lineLimit(2).minimumScaleFactor(0.64).multilineTextAlignment(.center)
                     Text(verbatim: room.code).tracking(7).font(.scoreNumber(49))
                         .padding(.leading, 7).padding(.horizontal, 32).frame(height: 68)
                         .background(.white, in: Capsule()).padding(.top, 8)

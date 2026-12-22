@@ -33,7 +33,26 @@ struct Registration {
 }
 
 extension Game {
+    var canUseDemo: Bool {
+        !restoring && !failedRestore && tokens == nil && player == nil && registration == nil
+    }
+
+    func signInToDemo(username: String, password: String) async throws {
+        guard canUseDemo, !busy else { throw Failure("auth_failed") }
+        busy = true
+        defer { busy = false }
+        let session = try await ReviewAccount.login(username: username, password: password)
+        try Task.checkCancellation()
+        guard canUseDemo else { throw Failure("auth_failed") }
+        // A demo lives only in this process and never replaces a Keychain entry.
+        pendingCode = ""
+        tokens = SessionTokens(active: session.token, savedGuest: nil)
+        player = session.user
+    }
+
     func accept(_ session: Session, savingGuest guest: String? = nil) async throws {
+        guard session.user.provider != .review, !session.token.hasPrefix(ReviewAccount.prefix),
+              !api.isReview else { throw Failure("auth_failed") }
         let next = SessionTokens(active: session.token, savedGuest: guest)
         try Credential.save(next)
         tokens = next
@@ -67,7 +86,7 @@ extension Game {
             // the guest. The expired account will fall back to it next launch.
             do { try Credential.save(previousGuest) }
             catch { self.error = Failure("keychain").errorDescription }
-        } else {
+        } else if !api.isReview {
             Credential.clear()
         }
         tokens = previousGuest
@@ -81,7 +100,7 @@ extension Game {
     }
 
     func authenticate(_ provider: Provider, switching: Bool = false) {
-        guard !signedIn, !switching || player != nil else { return }
+        guard provider != .review, !signedIn, !switching || player != nil else { return }
         let guest = player?.id
         let request = LoginRequest(guestToken: api.token, switching: switching)
         let client = API(token: request.bearer)
@@ -145,6 +164,69 @@ extension Game {
             guard reply.ok else { throw Failure("network") }
             if delete { self.clearAppearance() }
             self.resetSession()
+        }
+    }
+}
+
+struct DemoSignIn: View {
+    @Environment(Game.self) private var game
+    @Environment(\.dismiss) private var dismiss
+    @State private var username = ""
+    @State private var password = ""
+    @State private var issue: String?
+    @FocusState private var typingPassword: Bool
+
+    private var name: String { username.trimmingCharacters(in: .whitespacesAndNewlines) }
+    private var ready: Bool { !name.isEmpty && !password.isEmpty && !game.busy && game.canUseDemo }
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: Space.row) {
+                HStack {
+                    Text("Demokonto").font(.sectionHeading)
+                    Spacer()
+                    Button("Avbryt") { dismiss() }
+                        .font(.gameLabel(16)).foregroundStyle(Color.accentPlum).frame(minHeight: Layout.target)
+                }
+                Text("För dig som har fått ett demokonto. Du spelar i en separat miljö med andra demospelare. Du loggas ut när appen stängs.")
+                    .font(.gameBody).foregroundStyle(Color.muted).fixedSize(horizontal: false, vertical: true)
+                VStack(spacing: Space.item) {
+                    TextField("Användarnamn", text: $username)
+                        .textInputAutocapitalization(.never).autocorrectionDisabled()
+                        .submitLabel(.next).onSubmit { typingPassword = true }
+                        .accessibilityIdentifier("demo-username").field()
+                    SecureField("Lösenord", text: $password)
+                        .focused($typingPassword).submitLabel(.go).onSubmit(submit)
+                        .accessibilityIdentifier("demo-password").field()
+                }
+                if let issue {
+                    Text(issue).font(.gameCaption).foregroundStyle(Color(rgb: 0xA12243))
+                }
+                Button(action: submit) {
+                    ActionLabel(game.busy ? "Loggar in …" : "Logga in på demokontot", "arrow.right")
+                }.disabled(!ready).accessibilityIdentifier("demo-submit")
+            }
+            .padding(Space.page).foregroundStyle(Color.ink).buttonStyle(Press())
+        }
+        .scrollDismissesKeyboard(.interactively)
+        .presentationBackground(Color.paper).presentationDetents([.height(460), .large])
+        .presentationDragIndicator(.visible).interactiveDismissDisabled(game.busy)
+        .disabled(game.busy)
+    }
+
+    private func submit() {
+        guard ready else { return }
+        typingPassword = false
+        issue = nil
+        Task {
+            do {
+                try await game.signInToDemo(username: name, password: password)
+                dismiss()
+            } catch {
+                issue = (error as? Failure)?.code == "auth_failed"
+                    ? "Kontrollera användarnamnet och lösenordet för demokontot."
+                    : "Kunde inte nå demomiljön. Försök igen."
+            }
         }
     }
 }
@@ -285,7 +367,9 @@ struct AccountPanel: View {
             .accessibilityValue(expanded ? "Öppen" : "Stängd")
             .accessibilityIdentifier("profile-account")
             if expanded {
-                if let provider {
+                if provider == .review {
+                    Text("Demokonto · Separat spelmiljö").font(.gameBody).foregroundStyle(Color.muted)
+                } else if let provider {
                     Text("Inloggad med \(provider.title)").font(.gameBody).foregroundStyle(Color.muted)
                 } else {
                     Text("Logga in för att spela dueller, chatta med vänner och behålla dina poäng när du byter mobil.")

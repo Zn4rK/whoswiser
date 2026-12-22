@@ -4,6 +4,7 @@ struct WelcomeView: View {
     @Environment(Game.self) private var game
     @State private var name = ""
     @State private var guest = false
+    @State private var demo = false
     private var trimmed: String { name.trimmingCharacters(in: .whitespacesAndNewlines) }
     private var valid: Bool { (1...16).contains(trimmed.utf16.count) }
     private var naming: Bool { guest || game.registration != nil }
@@ -48,7 +49,14 @@ struct WelcomeView: View {
                     .multilineTextAlignment(.center)
                     .padding(Space.card).padding(.vertical, Space.compact)
                     .panel().arrive(delay: 0.06)
-                    HelpLinks()
+                    VStack(spacing: Space.detail) {
+                        if !naming && game.canUseDemo {
+                            Button("Demokonto") { demo = true }
+                                .font(.gameLabel(15)).foregroundStyle(Color.muted)
+                                .frame(minHeight: Layout.target).accessibilityIdentifier("demo-account")
+                        }
+                        HelpLinks()
+                    }
                     Spacer(minLength: 0)
                 }
                 .buttonStyle(Press())
@@ -58,6 +66,7 @@ struct WelcomeView: View {
             .scrollDismissesKeyboard(.immediately)
             .background(LinearGradient.gameBackground.ignoresSafeArea())
         }
+        .sheet(isPresented: $demo) { DemoSignIn() }
     }
 
     private var nickname: some View {

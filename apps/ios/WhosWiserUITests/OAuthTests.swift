@@ -8,6 +8,52 @@ final class OAuthTests: XCTestCase {
         OAuthStart(url: origin.appending(path: "api/auth/authorize"), state: state)
     }
 
+    func testDemoLoginUsesOnlyTypedCredentialsAndIsolatedTransport() throws {
+        let request = try ReviewAccount.request(username: "demo", password: "typed value")
+        XCTAssertEqual(request.url?.absoluteString, "https://whoswiser-review.eagerpatch.workers.dev/api/review/login")
+        XCTAssertEqual(request.httpMethod, "POST")
+        XCTAssertNil(request.value(forHTTPHeaderField: "Authorization"))
+        let body = try JSONDecoder().decode([String: String].self, from: XCTUnwrap(request.httpBody))
+        XCTAssertEqual(body, ["username": "demo", "password": "typed value"])
+        XCTAssertNil(ReviewAccount.network.configuration.urlCredentialStorage)
+        XCTAssertNil(ReviewAccount.network.configuration.httpCookieStorage)
+        XCTAssertFalse(ReviewAccount.network.configuration.httpShouldSetCookies)
+    }
+
+    func testDemoOnlyAcceptsItsOwnProviderAndTokenFormat() throws {
+        let token = "review.ww." + code
+        let player = try JSONDecoder().decode(Player.self, from: Data(#"{"id":"demo","name":"Demo","provider":"review"}"#.utf8))
+        XCTAssertTrue(ReviewAccount.valid(Session(user: player, token: token)))
+        for bad in [code, "review.ww.", String(token.dropLast()), token + "a", token + "\n", "review.ww." + String(repeating: "/", count: 43)] {
+            XCTAssertFalse(ReviewAccount.valid(Session(user: player, token: bad)))
+        }
+        for provider in [Provider.apple, .google, nil] {
+            let other = Player(id: "other", name: "Other", provider: provider)
+            XCTAssertFalse(ReviewAccount.valid(Session(user: other, token: token)))
+        }
+    }
+
+    func testDemoRoutesGameAndSocialTrafficAndInvitesAwayFromProduction() throws {
+        let token = "review.ww." + state
+        let api = API(token: token)
+        let host = "whoswiser-review.eagerpatch.workers.dev"
+        XCTAssertFalse(API(token: nil).isReview)
+        XCTAssertFalse(API(token: state).isReview)
+        XCTAssertFalse(api.castAvailable)
+        XCTAssertEqual(api.invite("ABCDE").absoluteString, "https://\(host)/join/ABCDE")
+        XCTAssertEqual(api.guest("ABCDE").absoluteString, "https://\(host)/play/ABCDE")
+        for path in ["auth/logout", "auth/delete", "duels", "rooms", "friends"] {
+            let request = api.makeRequest(path, body: nil)
+            XCTAssertEqual(request.url?.absoluteString, "https://\(host)/api/\(path)")
+            XCTAssertEqual(request.value(forHTTPHeaderField: "Authorization"), "Bearer \(token)")
+        }
+        let room = try api.roomSocket("ABCDE")
+        let friends = try api.friendsSocket()
+        defer { room.cancel(); friends.cancel() }
+        XCTAssertEqual(room.originalRequest?.url?.absoluteString, "wss://\(host)/api/rooms/ABCDE/ws")
+        XCTAssertEqual(friends.originalRequest?.url?.absoluteString, "wss://\(host)/api/friends/ws")
+    }
+
     func testFreshLoginAndLinkDoNotSaveASecondIdentity() {
         let fresh = LoginRequest(guestToken: nil, switching: false)
         XCTAssertEqual(fresh.intent, "signIn")

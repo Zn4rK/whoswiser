@@ -142,18 +142,18 @@ struct HostView: View {
     var body: some View {
         phone
             .task(id: room?.code) {
-                guard !Settings.castID.isEmpty else { return }
+                guard game.api.castAvailable else { return }
                 if let room { cast.attach(code: room.code, sound: castSound) }
                 else { cast.detach() }
             }
             .onChange(of: castSound) {
-                if let room { cast.update(code: room.code, sound: castSound) }
+                if game.api.castAvailable, let room { cast.update(code: room.code, sound: castSound) }
             }
             .onAppear {
                 channel.active = phase == .active
                 channel.reconnecting = reconnecting
                 television.show(channel)
-                if let room { channel.publish(room, qr: qr, clock: clock) }
+                if let room { channel.publish(room, qr: qr, clock: clock, origin: game.api.origin) }
             }
             .onChange(of: external) {
                 if external {
@@ -309,7 +309,7 @@ struct HostView: View {
                 .accessibilityIdentifier("room-cancel")
                 .disabled(game.busy || advancing)
             }
-            if !Settings.castID.isEmpty && !external {
+            if game.api.castAvailable && !external {
                 CastButton()
                     .frame(width: Layout.target, height: Layout.target)
                     .disabled(cast.state == .stopping)
@@ -330,10 +330,14 @@ struct HostView: View {
     private func controls(_ room: Room) -> some View {
         VStack(spacing: Space.item) {
             if room.phase != .lobby { gameToolbar(room) }
-            if cast.state != .idle { connectedTV }
+            if game.api.castAvailable && cast.state != .idle { connectedTV }
             if room.phase == .lobby {
                 VStack(alignment: .leading, spacing: Space.compact) {
-                    if !Settings.castID.isEmpty && !external && cast.state == .idle {
+                    if game.api.isReview && !external {
+                        Text("Vill du testa Google Cast? Logga ut från demokontot och spela som gäst.")
+                            .font(.gameCaption).foregroundStyle(Color.muted)
+                    }
+                    if game.api.castAvailable && !external && cast.state == .idle {
                         HStack(spacing: 0) {
                             CastButton().frame(width: Layout.target, height: Layout.target)
                             Button {
@@ -473,7 +477,7 @@ struct HostView: View {
 
     private var connectedTV: some View {
         HStack(spacing: 10) {
-            if room?.phase == .lobby && !external && !Settings.castID.isEmpty {
+            if room?.phase == .lobby && !external && game.api.castAvailable {
                 CastButton().frame(width: Layout.target, height: Layout.target)
             }
             Button(action: cast.stop) {
@@ -515,7 +519,7 @@ struct HostView: View {
                 .accessibilityAddTraits(.isHeader)
             Text("Skanna för att gå med och rösta.").font(.gameCaption)
             roomCode(room)
-            ShareLink(item: Settings.guest(room.code)) {
+            ShareLink(item: game.api.guest(room.code)) {
                 Label("Dela länk", systemImage: "square.and.arrow.up").font(.gameLabel(15))
                     .padding(.horizontal, Space.item).padding(.vertical, Space.compact)
                     .background(.white, in: Capsule())
@@ -787,7 +791,7 @@ struct HostView: View {
             cast.error = nil
             preferredName = nil
             let filter = CIFilter.qrCodeGenerator()
-            filter.message = Data(Settings.guest(value.code).absoluteString.utf8)
+            filter.message = Data(game.api.guest(value.code).absoluteString.utf8)
             filter.correctionLevel = "M"
             if let output = filter.outputImage, let image = CIContext().createCGImage(output, from: output.extent) {
                 qr = UIImage(cgImage: image)
@@ -814,7 +818,7 @@ struct HostView: View {
             value.phase == .lobby || value.phase == .finished { cancelTarget = nil }
         if let target = removal, !target.isValid(in: value) { removal = nil }
         room = value
-        channel.publish(value, qr: qr, clock: clock)
+        channel.publish(value, qr: qr, clock: clock, origin: game.api.origin)
         failed = false
     }
 

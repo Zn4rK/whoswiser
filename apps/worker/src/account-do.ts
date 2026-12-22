@@ -48,7 +48,7 @@ export class AccountDO extends SqliteDurableObject<Env> {
   }
 
   session(hash: string): Viewer | null {
-    return this.sql.exec<{ id: string; provider: Provider }>(
+    return this.sql.exec<Required<Viewer>>(
       "SELECT id, provider FROM sessions JOIN accounts ON accounts.id=sessions.user_id WHERE hash=? AND expires>?", hash, Date.now()
     ).toArray()[0] ?? null;
   }

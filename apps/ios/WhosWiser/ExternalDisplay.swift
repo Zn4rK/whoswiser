@@ -9,6 +9,7 @@ final class TelevisionChannel {
         let room: Room
         let qr: UIImage?
         let clock: RoomQuestionClock?
+        let origin: URL
     }
 
     private(set) var frame: Frame?
@@ -17,8 +18,8 @@ final class TelevisionChannel {
     var active = false
     var soundEnabled = true
 
-    func publish(_ room: Room, qr: UIImage?, clock: RoomQuestionClock?) {
-        frame = Frame(room: room.publicDisplay, qr: qr, clock: clock)
+    func publish(_ room: Room, qr: UIImage?, clock: RoomQuestionClock?, origin: URL) {
+        frame = Frame(room: room.publicDisplay, qr: qr, clock: clock, origin: origin)
     }
 
     func clear() {
@@ -55,7 +56,8 @@ struct TelevisionView: View {
     var body: some View {
         ZStack {
             if let channel = television.channel, !channel.paused, let frame = channel.frame {
-                ExternalBoard(room: frame.room, qr: frame.qr, clock: frame.clock, reconnecting: channel.reconnecting)
+                ExternalBoard(room: frame.room, qr: frame.qr, clock: frame.clock, origin: frame.origin,
+                              reconnecting: channel.reconnecting)
                     .televisionSounds(room: frame.room, clock: frame.clock,
                                       enabled: channel.soundEnabled && channel.active && !channel.reconnecting)
             } else {

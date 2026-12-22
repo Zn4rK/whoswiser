@@ -1,0 +1,43 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "whoswiser-review",
+  "main": "src/review.ts",
+  "workers_dev": true,
+  "preview_urls": false,
+  "compatibility_date": "2025-09-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": false },
+  "secrets": { "required": ["AUTH_SECRET", "REVIEW_VERA_DIGEST", "REVIEW_LEO_DIGEST"] },
+  "ratelimits": [
+    { "name": "REVIEW_LOGIN_LIMITER", "namespace_id": "481739", "simple": { "limit": 10, "period": 60 } }
+  ],
+  "build": {
+    "command": "node --import tsx scripts/pack-bank.ts",
+    "watch_dir": ["../../packages/shared/src", "scripts"]
+  },
+  "assets": {
+    "directory": "../web/dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": true
+  },
+  "durable_objects": {
+    "bindings": [
+      { "name": "SOCIAL", "class_name": "SocialDO" },
+      { "name": "ACCOUNTS", "class_name": "ReviewAccountDO" },
+      { "name": "ROOM", "class_name": "RoomDO" },
+      { "name": "USER", "class_name": "UserDO" },
+      { "name": "DUEL", "class_name": "DuelDO" },
+      { "name": "SET", "class_name": "SetDO" },
+      { "name": "DIRECTORY", "class_name": "DirectoryDO" },
+      { "name": "STATS", "class_name": "StatsDO" },
+      { "name": "LADDER", "class_name": "LadderDO" }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "review-v1",
+      "new_sqlite_classes": ["ReviewAccountDO", "SocialDO", "RoomDO", "UserDO", "DuelDO", "SetDO", "DirectoryDO", "StatsDO", "LadderDO"]
+    }
+  ]
+}

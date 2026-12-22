@@ -2,7 +2,9 @@ import { base64url } from "jose";
 import { accountStub, type Env } from "./env";
 import type { Provider } from "@whoswiser/shared";
 
-export type Viewer = { id: string; provider?: Provider };
+// Only the isolated review Worker can issue a review session. Production OAuth
+// inputs and the identity provider enum deliberately remain Apple/Google only.
+export type Viewer = { id: string; provider?: Provider | "review" };
 export const randomKey = () => base64url.encode(crypto.getRandomValues(new Uint8Array(32)));
 export async function digest(value: string) {
   return base64url.encode(new Uint8Array(await crypto.subtle.digest("SHA-256", encoder.encode(value))));

@@ -4,6 +4,7 @@ import app from "./index";
 import { accountStub, type Env } from "./env";
 import { digest, randomKey, authenticate } from "./auth";
 export * from "./index";
+export { ReviewAccountDO } from "./review-account-do";
 
 export default {
   async fetch(request: Request, env: Env, ctx: ExecutionContext) {

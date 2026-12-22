@@ -300,3 +300,11 @@ exercise a fresh constructor against populated storage.
 - Changing `STATS_SHARDS` orphans existing statistics.
 - The admin token is compared as a plain string and there is no review UI.
 - A duel that nobody joins is forfeited after 48 h but never deleted.
+
+## Isolated TestFlight review accounts
+
+The review service has its own Worker and Durable Objects. Production sign-in only supports Apple and Google. The production entry point does not expose a review login route. Test isolation with `npm test -- review-accounts.test.ts` from this directory.
+
+Build the web client first. Use `wrangler.review.jsonc` with a dedicated `AUTH_SECRET`. Set `REVIEW_VERA_DIGEST` and `REVIEW_LEO_DIGEST` as Worker secrets. Each is the unpadded base64url SHA-256 digest of a different randomly generated password with at least 144 bits of entropy. Keep originals in a password manager and share them only via the private review fields. Keep production credentials and all admin and OAuth bindings out of this deployment.
+
+Select **Demokonto** on the iOS welcome screen. The two fictional accounts start with a chat and a pending duel invitation. Each can sign in on a separate device. Sessions live in memory and expire on the server after eight hours. Deleting a profile gives the demo account a fresh identity on its next login. Use a regular guest to test Google Cast because the receiver connects to whoswiser.com.

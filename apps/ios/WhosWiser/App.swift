@@ -42,7 +42,7 @@ final class Game {
     private(set) var progressFailed = false
     private(set) var avatar = Collectibles.avatars[0].0
     private(set) var accessory: String?
-    private var styleKey: String { "style.\(Settings.origin.absoluteString)/\(player?.id ?? "")" }
+    private var styleKey: String { "style.\(api.origin.absoluteString)/\(player?.id ?? "")" }
     @ObservationIgnored private var progressRequest = 0
     @ObservationIgnored var answerRuns = AnswerRuns()
 
@@ -137,7 +137,7 @@ final class Game {
     var busy = false
     var error: String?
     var failedRestore = false
-    var roomKey: String { "room.\(player?.id ?? "")" }
+    var roomKey: String { (api.isReview ? "demo.room." : "room.") + (player?.id ?? "") }
 
     func restore() async {
         let current = api

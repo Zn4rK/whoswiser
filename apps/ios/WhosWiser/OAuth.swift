@@ -3,10 +3,16 @@ import CryptoKit
 import Security
 import UIKit
 
-enum Provider: String, Codable, CaseIterable {
-    case apple, google
+enum Provider: String, Codable {
+    case apple, google, review
 
-    var title: String { self == .apple ? "Apple" : "Google" }
+    var title: String {
+        switch self {
+        case .apple: "Apple"
+        case .google: "Google"
+        case .review: "Demokonto"
+        }
+    }
 }
 
 struct Providers: Decodable {
