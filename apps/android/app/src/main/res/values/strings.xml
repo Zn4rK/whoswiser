@@ -280,6 +280,7 @@
     <string name="confirm_cancel_quiz">End this quiz?</string>
     <string name="cancel_quiz_hint">Everyone goes back to the lobby and scores reset. Players keep their names, the room code stays the same and the TV stays connected.</string>
     <string name="keep_playing">Keep playing</string>
+    <string name="answer_selected">Selected</string>
     <string name="answer_locked">Answer locked</string>
     <string name="times_up">Time’s up</string>
     <string name="unconfirmed">Answer unconfirmed</string>
@@ -376,7 +377,7 @@
     <string name="show_question">Show question</string>
     <string name="everyone_answers">All answers</string>
     <string name="host_locked">"Host’s answer locked  ·  "</string>
-    <string name="busy_prompt">"Sending…  ·  "</string>
+    <string name="busy_prompt">"Selected  ·  "</string>
     <string name="retry_prompt">"Tap the same answer again  ·  "</string>
     <string name="host_prompt">"The host can play too  ·  "</string>
     <string name="answer_progress">%1$s%2$s of %3$s answered</string>

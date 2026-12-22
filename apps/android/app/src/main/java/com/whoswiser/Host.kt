@@ -287,15 +287,15 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question, turn: RoomT
     val paper = Modifier.fillMaxWidth().questionPanel(turn.intro, compact)
         .padding(horizontal = Space.group, vertical = if (compact) Space.tight else Space.group)
     val prompt = questionSize(q.question)
-    Column(paper, verticalArrangement = Arrangement.spacedBy(if (compact) Space.tight else Space.item)) {
+    val gap = if (compact) Space.tight else Space.item
+    Column(paper, verticalArrangement = Arrangement.spacedBy(gap)) {
         MovingTopic(q, turn.intro, Modifier.heightIn(max = if (wide) 48.dp else if (compact) 72.dp else 100.dp),
             originTop = if (wide) 80.dp else 152.dp)
         FitText(q.question, Modifier.fillMaxWidth().heightIn(max = if (wide) 68.dp else if (compact) 80.dp else 116.dp)
             .then(turn.reveal()), prompt, align = androidx.compose.ui.text.style.TextAlign.Start, style = QuizType.question)
-        room.feedback(shared = false)?.let { QuestionFeedback(it) }
+        QuestionFeedback(room.feedback(shared = false), gap)
     }
     val columns = if (wide || LocalConfiguration.current.screenHeightDp < 600) 2 else 1
-    val gap = if (compact) Space.tight else Space.item
     Column(verticalArrangement = Arrangement.spacedBy(gap)) {
         repeat(4 / columns) { row ->
             Row(horizontalArrangement = Arrangement.spacedBy(gap)) {
@@ -326,7 +326,7 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question, turn: RoomT
                 val status = when {
                     room.choice != null -> txt(R.string.answer_locked)
                     revealed || turn.seconds == 0L -> txt(R.string.times_up)
-                    selected != null -> if (game.busy) txt(R.string.sending) else txt(R.string.unconfirmed)
+                    selected != null -> if (game.busy) txt(R.string.answer_selected) else txt(R.string.unconfirmed)
                     else -> txt(R.string.tap_answer)
                 }
                 Copy(status, Muted, centered = true, size = 16,

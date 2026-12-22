@@ -252,6 +252,10 @@ fun Avatar(name: String, color: Color = Lavender, size: Int = 40) {
 }
 
 private data class AnswerStyle(val face: Brush, val stroke: Color, val lip: Color, val badge: Color)
+private val picked = AnswerStyle(
+    Brush.horizontalGradient(listOf(Color(0xFFFAF5FF), Color(0xFFEBD9FC))),
+    Color(0xFFB788D8), Color(0xFFA06AC9), Accent,
+)
 private val hit = AnswerStyle(
     Brush.horizontalGradient(listOf(Color(0xFFF3FAE4), Color(0xFFD9EEB9))),
     Color(0xFFAECF87), Color(0xFF91B46B), Color(0xFF416D1E),
@@ -266,7 +270,7 @@ internal fun Modifier.answerFace(mark: AnswerMark, shape: Shape): Modifier {
         AnswerMark.Right -> hit
         AnswerMark.Wrong -> miss
         AnswerMark.None -> return surfaceFace(Color.White, shape)
-        AnswerMark.Locked -> return surfaceFace(Butter, shape)
+        AnswerMark.Locked -> picked
     }
     return drawWithCache {
         val outline = shape.createOutline(size, layoutDirection, this)
@@ -281,7 +285,7 @@ internal fun Modifier.answerFace(mark: AnswerMark, shape: Shape): Modifier {
 internal fun AnswerBadge(index: Int, mark: AnswerMark, size: Int = 36, animate: Boolean = true) {
     val color = when (mark) {
         AnswerMark.None -> Mist
-        AnswerMark.Locked -> Color.White
+        AnswerMark.Locked -> picked.badge
         AnswerMark.Right -> hit.badge
         AnswerMark.Wrong -> miss.badge
     }
@@ -289,8 +293,8 @@ internal fun AnswerBadge(index: Int, mark: AnswerMark, size: Int = 36, animate: 
         when (mark) {
             AnswerMark.Right -> Icon(Icons.Rounded.Check, txt(R.string.correct), Modifier.size((size * .65f).dp), tint = Color.White)
             AnswerMark.Wrong -> Icon(Icons.Rounded.Close, txt(R.string.incorrect), Modifier.size((size * .65f).dp), tint = Color.White)
-            AnswerMark.Locked -> Box(Modifier.size((size * .33f).dp).background(Ink, CircleShape))
-            AnswerMark.None -> Title(('A' + index).toString(), size / 2, style = QuizType.label)
+            AnswerMark.Locked, AnswerMark.None -> Title(('A' + index).toString(), size / 2,
+                if (mark == AnswerMark.Locked) Color.White else Ink, style = QuizType.label)
         }
     }
 }

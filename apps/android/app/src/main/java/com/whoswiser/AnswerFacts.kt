@@ -1,5 +1,11 @@
 package com.whoswiser
 
+import android.animation.ValueAnimator
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.EnterTransition
+import androidx.compose.animation.ExitTransition
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.expandVertically
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.HorizontalDivider
@@ -12,6 +18,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.text.style.TextDecoration
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 
 internal data class Feedback(val elapsedMs: Long?, val explanation: String?) {
@@ -29,18 +36,25 @@ internal fun Room.feedback(shared: Boolean): Feedback? {
     return Feedback(yourElapsedMs.takeIf { mine }, details?.explanation)
 }
 
+/** Make space for the explanation as the verdict lands, without clipping the topic entrance. */
 @Composable
-internal fun QuestionFeedback(feedback: Feedback) {
-    if (feedback.time == null && feedback.note == null) return
-    HorizontalDivider(color = Ink.copy(alpha = .14f))
-    Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(Space.tight)) {
-        feedback.time?.let { time ->
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
-                HomeIcon(HomeSymbol.Timer, 19, Accent)
-                Title(time, 15, Accent, style = QuizType.action)
+internal fun ColumnScope.QuestionFeedback(feedback: Feedback?, gap: Dp) {
+    AnimatedVisibility(
+        visible = feedback?.time != null || feedback?.note != null,
+        enter = if (ValueAnimator.areAnimatorsEnabled()) expandVertically(tween(160), expandFrom = Alignment.Top)
+            else EnterTransition.None,
+        exit = ExitTransition.None,
+    ) {
+        Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(gap)) {
+            HorizontalDivider(color = Ink.copy(alpha = .14f))
+            feedback?.time?.let { time ->
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
+                    HomeIcon(HomeSymbol.Timer, 19, Accent)
+                    Title(time, 15, Accent, style = QuizType.action)
+                }
             }
+            feedback?.note?.let { Copy(it, Ink, size = 16) }
         }
-        feedback.note?.let { Copy(it, Ink, size = 16) }
     }
 }
 

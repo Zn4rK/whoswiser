@@ -39,36 +39,36 @@ import kotlin.math.sin
  * reads the clock, so the QR code and question never move or need to recompose. */
 @Composable
 internal fun Modifier.mirrorLight(): Modifier {
-    val screen = background(Brush.linearGradient(listOf(
-        Color(0xFFEEE1FA), Color(0xFFFAF7FC), Color(0xFFF8E8EB),
-    )))
+    val screen = background(GameBackground)
     if (!ValueAnimator.areAnimatorsEnabled()) return screen
     val cycle = rememberInfiniteTransition(label = "Tv-bakgrund")
     val time = cycle.animateFloat(0f, (2 * PI).toFloat(),
         infiniteRepeatable(tween(16_000, easing = LinearEasing)), label = "Ljus")
     return screen.drawWithCache {
-        val radius = size.minDimension * .76f
-        fun glow(color: Color) = Brush.radialGradient(
-            listOf(color.copy(alpha = .85f), color.copy(alpha = 0f)), center = Offset.Zero, radius = radius,
+        val radius = size.minDimension * .72f
+        fun glow(color: Color, strength: Float) = Brush.radialGradient(
+            0f to color.copy(alpha = strength), .35f to color.copy(alpha = strength * .73f),
+            .70f to color.copy(alpha = strength * .22f), 1f to color.copy(alpha = 0f),
+            center = Offset.Zero, radius = radius,
         )
-        val lilac = glow(Color(0xFFC5A2E7))
-        val rose = glow(Color(0xFFF8C7D0))
-        val periwinkle = glow(Color(0xFFAEC5FA))
-        val cream = glow(Color(0xFFFFFDF7))
+        val apricot = glow(Color(0xFFFFCA84), .62f)
+        val lilac = glow(Color(0xFFD8B5F0), .55f)
+        val cream = glow(Color(0xFFFFFDF6), .84f)
+        val vanilla = glow(Color(0xFFFFF7DA), .76f)
         onDrawBehind {
             val x = cos(time.value)
             val y = sin(time.value)
-            translate(size.width * (.5f - .42f * x), -radius * .12f) {
-                drawCircle(cream, radius, Offset.Zero)
+            translate(size.width * (.04f + .06f * x), size.height * (.40f + .38f * y)) {
+                drawCircle(apricot, radius, Offset.Zero)
             }
-            translate(-radius * .04f, size.height * (.48f + .46f * y)) {
+            translate(size.width * (.96f - .06f * y), size.height * (.58f + .38f * x)) {
                 drawCircle(lilac, radius, Offset.Zero)
             }
-            translate(size.width + radius * .06f, size.height * (.49f - .43f * y)) {
-                drawCircle(rose, radius, Offset.Zero)
+            translate(size.width * (.5f - .48f * x), size.height * .01f) {
+                drawCircle(cream, radius, Offset.Zero)
             }
-            translate(size.width * (.5f + .40f * x), size.height + radius * .14f) {
-                drawCircle(periwinkle, radius, Offset.Zero)
+            translate(size.width * (.5f + .48f * y), size.height * .99f) {
+                drawCircle(vanilla, radius, Offset.Zero)
             }
         }
     }
@@ -97,11 +97,11 @@ internal fun Modifier.arrive(stagger: Int = 0): Modifier {
 @Composable
 internal fun Modifier.answerMotion(mark: AnswerMark): Modifier {
     if (!ValueAnimator.areAnimatorsEnabled() || mark !in listOf(AnswerMark.Right, AnswerMark.Wrong)) return this
-    val beat = remember(mark) { Animatable(0f) }
+    val beat = remember(mark) { Animatable(.48f) }
     LaunchedEffect(mark) {
         beat.animateTo(0f, keyframes {
-            durationMillis = 350
-            1f at 100; -.45f at 190; .18f at 270
+            durationMillis = 255
+            1f at 52; -.4f at 126; .12f at 192
         })
     }
     return graphicsLayer {

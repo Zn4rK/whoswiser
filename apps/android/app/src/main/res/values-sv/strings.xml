@@ -280,6 +280,7 @@
     <string name="confirm_cancel_quiz">Avbryt quizet?</string>
     <string name="cancel_quiz_hint">Alla kommer tillbaka till lobbyn och poängen nollställs. Spelarna behåller sina namn, rumskoden är densamma och tv:n förblir ansluten.</string>
     <string name="keep_playing">Fortsätt spela</string>
+    <string name="answer_selected">Svar valt</string>
     <string name="answer_locked">Svar låst</string>
     <string name="times_up">Tiden är ute</string>
     <string name="unconfirmed">Svaret är inte bekräftat</string>
@@ -376,7 +377,7 @@
     <string name="show_question">Visa frågan</string>
     <string name="everyone_answers">Allas svar</string>
     <string name="host_locked">"Värdens svar är låst  ·  "</string>
-    <string name="busy_prompt">"Skickar …  ·  "</string>
+    <string name="busy_prompt">"Svar valt  ·  "</string>
     <string name="retry_prompt">"Tryck på samma svar igen  ·  "</string>
     <string name="host_prompt">"Värden kan också svara  ·  "</string>
     <string name="answer_progress">%1$s%2$s av %3$s har svarat</string>

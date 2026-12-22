@@ -6,8 +6,13 @@ import android.os.SystemClock
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.*
+import androidx.compose.foundation.gestures.awaitEachGesture
+import androidx.compose.foundation.gestures.awaitFirstDown
+import androidx.compose.foundation.gestures.waitForUpOrCancellation
+import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -19,16 +24,21 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.graphics.*
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.LiveRegionMode
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.liveRegion
+import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.unit.dp
+import kotlinx.coroutines.CoroutineStart
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
 import kotlin.math.PI
 import kotlin.math.sin
 
@@ -58,14 +68,15 @@ internal fun Play(game: Game, page: Screen.Play, points: PointAnchors, receipt: 
             answer != null -> Box(Modifier.onGloballyPositioned(points::verdict)) {
                 PersonalVerdict(answer.correct, streak = receipt?.count ?: 0)
             }
-            page.locked -> Verdict(if (game.busy) txt(R.string.sending) else txt(R.string.paused), Sun)
+            page.locked && page.choice == null -> Verdict(txt(R.string.times_up), Butter)
+            page.locked -> Verdict(if (game.busy) txt(R.string.answer_selected) else txt(R.string.paused), Mist)
             else -> Box(Modifier.graphicsLayer { alpha = intro.value.reveal() }) {
                 Countdown(q.timeLimitMs) { q.timeLimitMs - elapsed.coerceAtLeast(0) }
             }
         }
     }
 
-    // Tile gives a light tap when a choice is locked. The final effect fires only once,
+    // The button gives a light tap when a choice is locked. The final effect fires only once,
     // even if statistics arrive later or the player rotates the screen.
     var felt by rememberSaveable(page.start) { mutableStateOf(false) }
     if (answer != null) LaunchedEffect(answer.questionId) {
@@ -87,7 +98,7 @@ internal fun Play(game: Game, page: Screen.Play, points: PointAnchors, receipt: 
         MovingTopic(q, intro, originTop = 100.dp, pick = page.pick)
         Title(q.question, if (compact) 22 else questionSize(q.question), modifier = Modifier.fillMaxWidth().then(conceal).reveal(intro),
             style = QuizType.question)
-        if (answer != null) QuestionFeedback(answer.feedback())
+        QuestionFeedback(answer?.feedback(), gap)
     }
     Column(conceal, verticalArrangement = Arrangement.spacedBy(gap)) {
         q.options.forEachIndexed { index, text ->
@@ -137,7 +148,11 @@ internal fun Play(game: Game, page: Screen.Play, points: PointAnchors, receipt: 
 /** A personal reaction only. The owl shares the verdict's slot, never the answer grid. */
 @Composable
 internal fun PersonalVerdict(correct: Boolean, showPoint: Boolean = false, streak: Int = 0) {
-    val label = if (!correct) txt(R.string.wrong) else if (showPoint) txt(R.string.correct_point) else txt(R.string.right)
+    val label = when {
+        !correct -> txt(if (showPoint) R.string.wrong else R.string.incorrect)
+        showPoint -> txt(R.string.correct_point)
+        else -> txt(R.string.right)
+    }
     val tint = if (correct) CorrectTint else ErrorTint
     // Keep room for the centred question counter on narrow phones and at large text sizes.
     if (!showPoint && compactWidth()) {
@@ -145,9 +160,11 @@ internal fun PersonalVerdict(correct: Boolean, showPoint: Boolean = false, strea
         return
     }
     Box(Modifier.semantics { liveRegion = LiveRegionMode.Polite }, contentAlignment = Alignment.CenterStart) {
-        Title(label, 15, verdictText(tint), style = QuizType.action, modifier = Modifier
-            .padding(start = Space.group).background(tint, CircleShape)
-            .padding(start = 30.dp, end = Space.item, top = Space.tight, bottom = Space.tight))
+        val pill = Modifier.padding(start = Space.group).background(tint, CircleShape)
+            .padding(start = 30.dp, end = Space.item, top = Space.tight, bottom = Space.tight)
+        if (showPoint) Title(label, 15, verdictText(tint), style = QuizType.action, modifier = pill)
+        else FitText(label, Modifier.widthIn(max = 132.dp).height(38.dp).then(pill),
+            15, verdictText(tint), style = QuizType.action)
         Owl(42.dp, reaction = if (correct) AnswerMark.Right else AnswerMark.Wrong,
             mood = if (correct && streak >= 3) "cheer" else null)
     }
@@ -180,6 +197,42 @@ private fun AnswerGlints(diameter: Int) {
     }
 }
 
+/** Scrollable parents defer PressInteraction. Observe contact immediately, leaving
+ * cancellation, accessibility and the decision to submit entirely to clickable. */
+@Composable
+private fun Modifier.answerButton(mark: AnswerMark, action: (() -> Unit)?): Modifier {
+    val motion = ValueAnimator.areAnimatorsEnabled()
+    val release = remember { Animatable(1f) }
+    val scope = rememberCoroutineScope()
+    val haptic = LocalHapticFeedback.current
+    var held by remember { mutableStateOf(false) }
+    val touch = if (action == null) Modifier else Modifier
+        .pointerInput(Unit) {
+            awaitEachGesture {
+                awaitFirstDown(requireUnconsumed = false)
+                held = true
+                try { waitForUpOrCancellation() } finally { held = false }
+            }
+        }
+        .clickable(remember { MutableInteractionSource() }, indication = null, role = Role.Button) {
+            // Even a tap shorter than one frame gets a visible release. Never gate the request on it.
+            if (motion) scope.launch(start = CoroutineStart.UNDISPATCHED) {
+                release.snapTo(.97f)
+                release.animateTo(1f, spring(dampingRatio = .62f, stiffness = 710f))
+            }
+            haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+            action()
+        }
+    val selection = if (mark == AnswerMark.Locked) Modifier.semantics(mergeDescendants = true) {
+        selected = true
+    } else Modifier
+    return heightIn(min = 48.dp).then(touch).then(selection).graphicsLayer {
+        scaleX = if (!motion) 1f else if (held) .97f else release.value
+        scaleY = scaleX
+        alpha = if (!motion && held) .85f else 1f
+    }
+}
+
 @Composable
 internal fun Option(
     index: Int, text: String, mark: AnswerMark, voters: List<AnswerVoter> = emptyList(),
@@ -187,7 +240,7 @@ internal fun Option(
     points: PointAnchors? = null, trailing: @Composable () -> Unit = {}, action: (() -> Unit)? = null,
 ) {
     val inset = if (compact || reserveNames || slim) Space.tight else Space.item
-    Box(Modifier.fillMaxWidth().tilePress(action)
+    Box(Modifier.fillMaxWidth().answerButton(mark, action)
         .answerFace(mark, RoundedCornerShape(ShapeSize.action.dp)).padding(inset)) {
         // A single row of names fits without shifting the other answers down on reveal.
         Row(Modifier.heightIn(min = if (reserveNames) 50.dp else if (compact) 32.dp else 40.dp),
