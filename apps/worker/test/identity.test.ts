@@ -60,18 +60,24 @@ async function authorize(provider: Provider, subject: string, guest?: Player, ba
     .setSubject(subject).setIssuer(bad === "issuer" ? "test.invalid" : host)
     .setAudience(bad === "audience" ? "different" : "test-" + provider);
   const jwt = await signer.sign(keys.privateKey);
-  let pkce: string | null = null;
+  const exchanges: Request[] = [];
   vi.stubGlobal("fetch", async (input: string, init?: RequestInit) => {
     if (String(input).endsWith("/token")) {
-      const params = new URLSearchParams(String(init?.body));
-      pkce = params.get("code_verifier");
+      // Exercise workerd's real Request implementation even with provider HTTPS mocked.
+      exchanges.push(new Request(input, init));
       return Response.json({ id_token: jwt, refresh_token: "do-not-store-plaintext" });
     }
     return Response.json({ keys: [{ ...await exportJWK(keys.publicKey), alg: "RS256", kid: "local" }] });
   });
   const result = await callback();
   expect(result.status).toBe(303);
-  if (provider === "google") expect(await digest(pkce!)).toEqual(destination.searchParams.get("code_challenge"));
+  expect(exchanges).toHaveLength(1);
+  const exchange = exchanges[0]!;
+  expect(exchange.redirect).toBe("manual");
+  expect(exchange.headers.get("content-type")).toMatch(/^application\/x-www-form-urlencoded/);
+  const form = new URLSearchParams(await exchange.text());
+  expect(form.get("code")).toBe("provider-code");
+  if (provider === "google") expect(await digest(form.get("code_verifier")!)).toEqual(destination.searchParams.get("code_challenge"));
   const redirect = result.headers.get("location")!;
   expect(redirect.startsWith(deleting ? SITE_ORIGIN + "/account/delete#" : "whoswiser://auth?")).toBe(true);
   expect(redirect).not.toContain("provider-code");
@@ -84,6 +90,15 @@ async function authorize(provider: Provider, subject: string, guest?: Player, ba
   return (name?: string, proof = verifier, token = guest?.session.token) =>
     request("auth/finish", { state, code, verifier: proof, name }, token);
 }
+
+it.each(["google", "apple"] as const)("rejects a redirect from the %s token endpoint", async provider => {
+  const { callback } = await begin(provider);
+  const exchange = vi.fn(async () => Response.redirect("https://example.invalid/", 307));
+  vi.stubGlobal("fetch", exchange);
+  const result = await callback();
+  expect(exchange).toHaveBeenCalledOnce();
+  expect(result.headers.get("location")).toMatch(/^whoswiser:\/\/auth\?state=[\w-]+&error=failed$/);
+});
 
 it("gates every duel operation, including invite acceptance, while guests can play other modes", async () => {
   const guest = await Player.guest("Gäst");

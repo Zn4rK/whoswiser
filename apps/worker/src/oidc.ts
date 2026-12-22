@@ -48,8 +48,10 @@ export async function authorizationUrl(env: Env, state: string, login: Login) {
 export async function redeem(env: Env, login: Login, code: string): Promise<Grant> {
   const { provider } = login;
   const audience = clientId(provider, env);
+  // This Worker's compatibility date predates redirect: "error". Never forward
+  // credentials to a redirect target. The ok check below rejects all 3xx replies.
   const response = await fetch(tokenEndpoint[provider], {
-    method: "POST", redirect: "error", signal: AbortSignal.timeout(9000),
+    method: "POST", redirect: "manual", signal: AbortSignal.timeout(9000),
     body: new URLSearchParams({
       code, client_id: audience, client_secret: await secret(provider, env),
       grant_type: "authorization_code", redirect_uri: callback(provider),
@@ -76,7 +78,7 @@ export async function redeem(env: Env, login: Login, code: string): Promise<Gran
 export async function revokeApple(env: Env, encrypted: string) {
   const { plaintext } = await compactDecrypt(encrypted, await wrapKey(env), { keyManagementAlgorithms: ["dir"], contentEncryptionAlgorithms: ["A256GCM"] });
   const result = await fetch(issuer.apple + "/auth/revoke", {
-    method: "POST", redirect: "error", signal: AbortSignal.timeout(7000),
+    method: "POST", redirect: "manual", signal: AbortSignal.timeout(7000),
     body: new URLSearchParams({
       client_id: clientId("apple", env), client_secret: await secret("apple", env),
       token: new TextDecoder().decode(plaintext), token_type_hint: "refresh_token",
