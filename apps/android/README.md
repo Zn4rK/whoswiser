@@ -5,11 +5,13 @@ för att skapa eller återuppta ett rum. Uppdatera äldre testbyggen innan du st
 
 Native Kotlin och Jetpack Compose, Android 8 (API 26) eller senare. Appen använder samma Worker och frågor som iOS och webbklienten. Appnamnet finns i `app/src/main/res/values/styles.xml`. Gradle paketerar spelgrafik, inloggningsikoner, typsnitten Familjen Grotesk och Google Sans samt deras licenser från `../../brand`. Typsnitten finns lokalt i appen.
 
-Applikations-id och Kotlin-paket är `com.whoswiser`. Gradle-projektet heter `WhosWiser`. När systemets animationer är avstängda ligger ugglan och stjärnorna stilla och konfettin uteblir. Ett svar är alltid spelbart så snart serverns klocka tillåter det.
+Applikations-id för Google Play och Android App Links är `com.eagerpatch.whoswiser`. Kotlin-paketet är `com.whoswiser` och Gradle-projektet heter `WhosWiser`. Android installerar den här versionen som en egen app bredvid tidigare testbyggen med id `com.whoswiser`. Gästprofiler flyttas inte automatiskt. Båda apparna kan hantera samma inloggningslänkar, så välj den nya om Android frågar.
+
+När systemets animationer är avstängda ligger ugglan och stjärnorna stilla och konfettin uteblir. Ett svar är alltid spelbart så snart serverns klocka tillåter det.
 
 ## Bygg och kör lokalt
 
-Öppna `apps/android` i Android Studio med JDK 17 eller 21 och Android SDK 35. Ange sökvägen till SDK med `ANDROID_HOME` eller i `local.properties`. Från repots rot, kör `npm ci`, `npm run build` och `npm run dev:worker`. Kör följande i en annan terminal.
+Öppna `apps/android` i Android Studio med JDK 17 eller 21 och Android SDK 36. Ange sökvägen till SDK med `ANDROID_HOME` eller i `local.properties`. Från repots rot, kör `npm ci`, `npm run build` och `npm run dev:worker`. Kör följande i en annan terminal.
 
 ```sh
 cd apps/android
@@ -17,9 +19,30 @@ cd apps/android
 ./gradlew :app:installDebug
 ```
 
-Appen använder [den publika Workern](https://whoswiser.com/) och Cast-ID `DF92C4B2`. Välj `http://10.0.2.2:8787` i Android-emulatorn för att testa mot utvecklingsdatorn. Vid byte av server döljs Cast-knappen eftersom mottagaren söker rum på den publika adressen. För en fysisk mobil eller spel över flera enheter måste alla nå samma adress. Välj **Byt server** på namnsidan eller under **Profil**. Varje adress har en separat session. Lokal HTTP är tillåten i debugversionen. Använd HTTPS vid distribution.
+Appen använder [den publika Workern](https://whoswiser.com/) och Cast-ID `DF92C4B2`. Välj `http://10.0.2.2:8787` i Android-emulatorn för att testa mot utvecklingsdatorn. Vid byte av server döljs Cast-knappen eftersom mottagaren söker rum på den publika adressen. För en fysisk mobil eller spel över flera enheter måste alla nå samma adress. Välj **Byt server** på namnsidan eller under **Profil**. Varje adress har en separat session. Bara debugversionen läser det sparade servervalet och tillåter lokal HTTP.
+
+## Bygg för Google Play
+
+Från `apps/android` bygger följande kommando en Android App Bundle i `app/build/outputs/bundle/release/app-release.aab` och kör enhetstesterna för release.
+
+```sh
+./gradlew :app:bundleRelease :app:testReleaseUnitTest
+```
+
+Utan miljövariablerna nedan är filen osignerad och avsedd för lokal kontroll. För uppladdning till Google Play tillhandahåller du alla fyra via en hemlighetshanterare när du kör kommandot. Förvara uppladdningsnyckeln och dess säkerhetskopia utanför repot. Bygget avbryts vid ofullständiga uppgifter eller om en signerad release skulle använda HTTP.
+
+| Miljövariabel | Värde |
+| --- | --- |
+| `WW_UPLOAD_STORE_FILE` | Absolut sökväg till nyckellagret |
+| `WW_UPLOAD_STORE_PASSWORD` | Nyckellagrets lösenord |
+| `WW_UPLOAD_KEY_ALIAS` | Uppladdningsnyckelns alias |
+| `WW_UPLOAD_KEY_PASSWORD` | Uppladdningsnyckelns lösenord |
+
+Kontrollera signaturen med `jarsigner -verify app/build/outputs/bundle/release/app-release.aab`. När Google Play signerar appen ska domänens `/.well-known/assetlinks.json` innehålla `package_name` med värdet `com.eagerpatch.whoswiser` och SHA-256-avtrycket från appens signeringscertifikat i Play Console. Uppladdningsnyckeln har ett separat certifikat.
 
 ## Konto och inloggning
+
+På välkomstskärmen, under **Profil** och vid inloggning för dueller eller vänner finns länkar till [integritetspolicyn](https://whoswiser.com/integritet) och [support](https://whoswiser.com/support). Förbered [inloggningen på Workern](../worker/README.md#auth) och verifiera båda leverantörerna mot produktionsadressen inför publicering.
 
 **Mot alla** och **Soffquiz** är öppna för gäster. **Vänner** och **Duell** kräver ett konto, även när du har fått en inbjudan. Välj Apple eller Google på välkomstskärmen för att skapa ett konto eller logga in. Första gången väljer du ett spelarnamn. Bara aktiverade inloggningssätt visas. Appen läser tillgängligheten från `GET /api/auth/providers`.
 

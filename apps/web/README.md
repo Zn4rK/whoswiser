@@ -16,10 +16,14 @@ live in the [Android](../android/README.md) and [iOS](../ios/README.md) apps.
 | `/tv`, `/tv/:code` | Large-screen display with a QR code and live updates |
 | `/cast` | Web Receiver for Google Cast application `DF92C4B2` |
 | `/join/:code` | Validate a duel code locally and offer `whoswiser://join/:code` plus a copy button |
+| `/support` | Get help with accounts, challenges, Soffquiz or reporting and contact Eagerpatch AB |
+| `/integritet` | Read the privacy policy, who can see data, how long we keep it and how to request deletion |
 | `/regler` | Read the in-app friends and chat rules. Link to `#anmal` for reporting and blocking, or `#sparas` for data retention |
 | `/account/delete` | Verify a saved account with its provider, then request explicit confirmation before erasing it |
 
-The landing, invitation and community rules screens make no game API requests. Vite counts the questions
+Vite renders the support and privacy pages to standalone HTML from the same React components used
+in development. Both pages work without JavaScript or a game session. The landing, invitation
+and community rules screens make no game API requests. Vite counts the questions
 in each category at build time and sends only the totals to the client. The app link
 `whoswiser://home` opens the installed app. The host chooses **Soffquiz** in that app.
 The [Worker](../worker/README.md#soffquiz-traffic-and-cost) rejects browser attempts

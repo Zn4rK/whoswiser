@@ -15,7 +15,8 @@ enum Screen: Hashable {
 
 @MainActor @Observable
 final class Game {
-    var api = API(token: Credential.load())
+    var tokens = Credential.load()
+    var api: API { API(token: tokens?.active) }
     var player: Player? {
         didSet {
             if player?.id != oldValue?.id {
@@ -100,6 +101,7 @@ final class Game {
         }
     }
     var registration: Registration?
+    var existingAccount: Provider?
     var signedIn: Bool { player?.provider != nil }
     var path: [Screen] = [] {
         didSet {
@@ -138,15 +140,19 @@ final class Game {
     var roomKey: String { "room.\(player?.id ?? "")" }
 
     func restore() async {
-        defer { restoring = false }
+        let current = api
+        defer { if current.token == api.token { restoring = false } }
         failedRestore = false
-        guard api.token != nil else { return }
+        guard current.token != nil else { return }
         do {
-            player = try await api.get("me")
+            let restored: Player = try await current.get("me")
+            guard api.token == current.token else { return }
+            player = restored
             openInvite()
         } catch {
+            guard api.token == current.token else { return }
             handle(error)
-            failedRestore = api.token != nil
+            failedRestore = api.token == current.token
         }
     }
 
@@ -282,7 +288,7 @@ struct WhosWiserApp: App {
                     if game.restoring {
                         BrandTitle(size: 42)
                     } else if let player = game.player {
-                        HomeView(player: player, scrollRequest: scrollRequest)
+                        HomeView(player: player, scrollRequest: scrollRequest).id(player.id)
                     } else if game.failedRestore {
                         RetryView { await game.restore() }
                     } else {
@@ -306,7 +312,7 @@ struct WhosWiserApp: App {
                         if game.signedIn { DuelView(id: id, preview: game.duelPreview) }
                         else { AccountGate(intent: .existing(id)) }
                     case .pool: PoolView()
-                    case .profile: ProfileView()
+                    case .profile: ProfileView().id(game.player?.id)
                     case .join(let code):
                         if game.signedIn { JoinView(code: code) }
                         else { AccountGate(intent: .join(code)) }
@@ -359,6 +365,15 @@ struct WhosWiserApp: App {
             .alert("Hoppsan!", isPresented: Binding(get: { game.error != nil }, set: { if !$0 { game.error = nil } })) {
                 Button("Okej") { game.error = nil }
             } message: { Text(game.error ?? "") }
+            .alert("Du har redan ett konto", isPresented: Binding(
+                get: { game.existingAccount != nil },
+                set: { if !$0 { game.existingAccount = nil } }
+            ), presenting: game.existingAccount) { provider in
+                Button("Avbryt", role: .cancel) {}
+                Button("Logga in") { game.authenticate(provider, switching: true) }
+            } message: { provider in
+                Text("Vill du logga in på ditt befintliga konto med \(provider.title)? Din gästprofil sparas separat på den här enheten och kommer tillbaka när du loggar ut.")
+            }
         }
     }
 }

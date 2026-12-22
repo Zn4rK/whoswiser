@@ -2,6 +2,7 @@ import { createHash } from "node:crypto";
 import { readFileSync, readdirSync } from "node:fs";
 import { gzipSync } from "node:zlib";
 import { defineConfig } from "vite";
+import { publicGuides } from "./build-guides";
 
 // Publish counts only. The bank and answer keys stay out of browser bundles.
 const questions = JSON.parse(readFileSync(new URL("../../packages/shared/src/questions/bank.sv.json", import.meta.url), "utf8")) as { category: string }[];
@@ -28,7 +29,7 @@ export default defineConfig({
     __CATEGORY_TOTALS__: JSON.stringify(totals),
     __TOPIC_PACK__: JSON.stringify({ url: "/" + fileName, ranges }),
   },
-  plugins: [{
+  plugins: [publicGuides(new URL("../../brand/", import.meta.url)), {
     name: "topic-models",
     configureServer(server) {
       server.middlewares.use("/" + fileName, (_, res) => {

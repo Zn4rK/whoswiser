@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import { APP_NAME, CATEGORIES, RoomCodeSchema, TOPIC_INTRO_MS, type CategoryId } from "@whoswiser/shared";
 import { wordmark } from "./ui/brand";
-import { arrowUpIcon, checkIcon, svg } from "./ui/dom";
+import { checkIcon, svg } from "./ui/dom";
+import { SiteFooter } from "./ui/site-footer";
 import { subjectIcon } from "./ui/subjects";
 import { SubjectModel, TopicModels } from "./ui/topic-art";
 import { arrow, FeatureHeading, ModeArt, phoneIcon, Playroom, tvIcon } from "./ui/playroom";
@@ -198,13 +199,7 @@ function GameInfo() {
       <h2>Vanliga frågor</h2>
       {faq.map(([title, text]) => <details key={title}><summary>{title}</summary><p>{text}</p></details>)}
     </section>
-    <footer><div className="bound">
-      <a href="#start">{wordmark()}</a>
-      <a href="/tv">{tvIcon} Visa på tv</a>
-      <a href="/regler">Regler för vänner och chatt</a>
-      <a href="/account/delete">Radera konto</a>
-      <a href="#start">Till rumskoden {arrowUpIcon}</a>
-    </div></footer>
+    <SiteFooter logo={wordmark()} tv={tvIcon}/>
   </>;
 }
 

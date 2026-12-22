@@ -8,6 +8,33 @@ final class OAuthTests: XCTestCase {
         OAuthStart(url: origin.appending(path: "api/auth/authorize"), state: state)
     }
 
+    func testFreshLoginAndLinkDoNotSaveASecondIdentity() {
+        let fresh = LoginRequest(guestToken: nil, switching: false)
+        XCTAssertEqual(fresh.intent, "signIn")
+        XCTAssertNil(fresh.bearer)
+        XCTAssertNil(fresh.savedGuest)
+        let link = LoginRequest(guestToken: "guest", switching: false)
+        XCTAssertEqual(link.intent, "link")
+        XCTAssertEqual(link.bearer, "guest")
+        XCTAssertNil(link.savedGuest)
+        XCTAssertNil(SessionTokens(active: "linked", savedGuest: link.savedGuest).afterLogout)
+    }
+
+    func testSwitchSignsInWithoutGuestAuthorizationAndRestoresGuestOnce() throws {
+        let guest = try XCTUnwrap(SessionTokens.read(Data("guest".utf8)))
+        let login = LoginRequest(guestToken: guest.active, switching: true)
+        XCTAssertEqual(login.intent, "signIn")
+        XCTAssertNil(login.bearer)
+        XCTAssertEqual(login.savedGuest, guest.active)
+        let tokens = SessionTokens(active: "account", savedGuest: login.savedGuest)
+        let restored = try XCTUnwrap(SessionTokens.read(JSONEncoder().encode(tokens)))
+        XCTAssertEqual(restored.active, "account")
+        XCTAssertEqual(restored.afterLogout, guest)
+        XCTAssertNil(restored.afterLogout?.afterLogout)
+        XCTAssertNil(SessionTokens.read(Data()))
+        XCTAssertNil(SessionTokens.read(Data("{".utf8)))
+    }
+
     func testFreshProofWithURLSafeChallenge() throws {
         let first = try OAuthProof()
         let second = try OAuthProof()

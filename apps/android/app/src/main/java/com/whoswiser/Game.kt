@@ -304,7 +304,7 @@ class Game(app: Application) : AndroidViewModel(app) {
     internal val canTestAccount get() = BuildConfig.DEBUG && guest && hasSession && localTestOrigin(api.origin)
 
     internal fun linkLocalAccount() = perform {
-        if (!canTestAccount) return@perform
+        if (!BuildConfig.DEBUG || !canTestAccount) return@perform
         val destination = (screen as? Screen.Account)?.destination ?: AfterLogin.Home
         val session = api.call<Session>("auth/test-account", emptyBody)
         if (session.user.id != profileId || !session.user.provider.isLoginProvider()) throw ApiError("auth_failed")

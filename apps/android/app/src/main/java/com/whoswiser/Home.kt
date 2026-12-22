@@ -17,7 +17,6 @@ import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.repeatOnLifecycle
 import kotlinx.coroutines.delay
 import androidx.compose.material.icons.rounded.Lock
-import androidx.compose.material.icons.rounded.Settings
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -85,6 +84,7 @@ fun Welcome(game: Game) {
             }
         }
     }
+    AccountLinks()
     if (!game.busy && !game.awaitingName && !game.retryLogin) ServerSettings(game)
 }
 
@@ -105,36 +105,6 @@ private fun PlayerName(game: Game, account: Boolean) {
         keyboardActions = KeyboardActions { if (ready) submit() })
     CTA(if (account) "Skapa konto" else "Spela som gäst", enabled = ready, action = submit)
     if (!account) Copy("Som gäst kan du spela Mot alla och Soffquiz.", centered = true, size = 14)
-}
-
-@Composable
-fun ServerSettings(game: Game) {
-    if (!BuildConfig.DEBUG) return
-    var open by remember { mutableStateOf(false) }
-    var url by remember { mutableStateOf(game.origin) }
-    TextButton(onClick = { url = game.origin; open = true }) {
-        Icon(Icons.Rounded.Settings, null, modifier = Modifier.size(16.dp))
-        Text("  Byt server")
-    }
-    if (open) AlertDialog(
-        onDismissRequest = { open = false },
-        title = { Title("Spelserver", 24) },
-        text = {
-            Column(verticalArrangement = Arrangement.spacedBy(Space.item)) {
-                Copy("Ange en adress som både tv:n och mobilerna når. Varje server har sin egen profil.")
-                OutlinedTextField(url, { url = it }, singleLine = true, label = { Text("Adress utan /api") },
-                    shape = RoundedCornerShape(ShapeSize.field.dp),
-                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Uri))
-            }
-        },
-        confirmButton = {
-            val value = url.trim().trimEnd('/')
-            TextButton(onClick = { open = false; game.switchServer(value) }, enabled = validOrigin(value) && !game.busy) {
-                Text("Använd")
-            }
-        },
-        dismissButton = { TextButton(onClick = { open = false }) { Text("Avbryt") } },
-    )
 }
 
 enum class HomeAction { Profile, Duel, Sofa }

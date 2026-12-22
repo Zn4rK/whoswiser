@@ -154,7 +154,11 @@ function DeleteAccount({ initial }: { initial: Step }) {
         <h2>Spelar du som gäst?</h2>
         <p>Öppna din profil i appen på enheten där du spelar och välj att radera gästprofilen.</p>
       </aside>}
-      {step.phase === "choose" && <a className="deletion-details" href="/regler#sparas">Vad sparas om vänner och chattar?</a>}
+      {step.phase === "choose" && <nav className="deletion-details" aria-label="Hjälp med kontot">
+        <a href="/regler#sparas">Vad sparas om vänner och chattar?</a>
+        <a href="/integritet">Integritetspolicy</a>
+        <a href="/support">Support</a>
+      </nav>}
     </section>
   </main>;
 }

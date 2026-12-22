@@ -48,6 +48,7 @@ struct WelcomeView: View {
                     .multilineTextAlignment(.center)
                     .padding(Space.card).padding(.vertical, Space.compact)
                     .panel().arrive(delay: 0.06)
+                    HelpLinks()
                     Spacer(minLength: 0)
                 }
                 .buttonStyle(Press())

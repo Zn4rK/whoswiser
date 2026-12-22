@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { wordmark } from "./ui/brand";
-import { arrowUpIcon, svg } from "./ui/dom";
+import { svg } from "./ui/dom";
+import { SiteFooter } from "./ui/site-footer";
 import { arrow, phoneIcon, Playroom } from "./ui/playroom";
 
 const guidelines = [
@@ -77,10 +78,6 @@ export function CommunityRules() {
           dina chattar och uppgifter som kopplar anmälningar till dig.</p>
       </section>
     </article>
-    <footer><div className="bound">
-      <a href="/">{wordmark()}</a>
-      <a href="/">Till startsidan</a>
-      <a href="#start">Till toppen {arrowUpIcon}</a>
-    </div></footer>
+    <SiteFooter logo={wordmark()}/>
   </main>;
 }

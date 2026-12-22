@@ -3,13 +3,21 @@ Från version 0.3.0 skapar och styr du soffquiz i appen. Webben används av gäs
 att visa quizet på en skärm. Länken `whoswiser://home` öppnar appen. Välj **Soffquiz**
 för att skapa eller återuppta ett rum. Uppdatera äldre testbyggen innan du startar ett rum.
 
-SwiftUI för iPhone och iPad från iOS 17. Öppna `WhosWiser.xcodeproj` i Xcode 16.2 eller senare och välj schemat `WhosWiser`. Projektet hämtar [Google Cast för iOS](https://developers.google.com/cast/docs/ios_sender) via Swift Package Manager. Appens identifierare är `com.whoswiser.app`. Namnet i gränssnittet följer `CFBundleDisplayName`.
+SwiftUI för iPhone och iPad från iOS 17. Öppna `WhosWiser.xcodeproj` i Xcode 16.2 eller senare för lokal utveckling och välj schemat `WhosWiser`. Projektet hämtar [Google Cast för iOS](https://developers.google.com/cast/docs/ios_sender) via Swift Package Manager. Appens identifierare är `com.eagerpatch.whoswiser` och utvecklarteamet är Eagerpatch AB (`SRR7QG7L5Z`). Namnet i gränssnittet följer `CFBundleDisplayName`.
 
 ## Konton och gästspel
 
 Välj **Spela som gäst** för att spela Mot alla eller leda ett soffquiz. Dueller, vänner och chatt kräver ett konto. Du kan fortsätta med Apple eller Google direkt från välkomstvyn eller spara en gästprofil från **Profil**. Om du öppnar en duellinbjudan före inloggningen följer koden med. När du skapar ett nytt konto väljer du ett spelarnamn. Nästa gång loggar du in med samma leverantör. I profilen kan du logga ut eller bekräfta att kontot ska raderas.
 
 Appen hämtar tillgängliga inloggningsalternativ från `GET /api/auth/providers`. [Apples systemknapp](https://developer.apple.com/documentation/authenticationservices/asauthorizationappleidbutton) och [Googles inloggningsknapp](https://developers.google.com/identity/branding-guidelines) öppnar [ASWebAuthenticationSession](https://developer.apple.com/documentation/authenticationservices/aswebauthenticationsession). Workern hanterar leverantörernas OAuth-inställningar och nycklar. Appen öppnar bara HTTPS-adresser på samma server under `/api/auth/` och kontrollerar att svaret på `whoswiser://auth` har rätt engångsvärde. Den lokala verifieraren finns bara i minnet. Avbryts inloggningen kan spelaren försöka igen.
+
+Om en gäst försöker koppla ett Apple- eller Google-konto som redan har en spelarprofil kan spelaren välja **Logga in** eller **Avbryt**. Vid ett byte verifieras kontot på nytt. Gästprofilen finns kvar separat på enheten och kommer tillbaka vid utloggning. Om inloggningen är ny kopplas den i stället till gästprofilen, som behåller sina resultat.
+
+### Integritet och support
+
+[Integritetspolicy](https://whoswiser.com/integritet) och [Hjälp och support](https://whoswiser.com/support) finns på välkomstsidan och i **Profil**. Appens [integritetsmanifest](WhosWiser/PrivacyInfo.xcprivacy) beskriver användar-id, spelhistorik, interaktioner, vänrelationer i spelet, privata meddelanden och anmälningar. Kontakter avser vänlistan i spelet. Appen läser inte telefonens adressbok. Resultat används bland annat för att föreslå ämnen att öva på.
+
+`UserDefaults` lagrar appens egna val för utseende, ljud och återanslutning till rum. Spelsessionerna ligger i nyckelringen. Vid inlämning ska [integritetsuppgifterna för App Store](https://developer.apple.com/app-store/app-privacy-details/) också omfatta de SDK:er som ingår i det aktuella arkivet. Granska Xcodes sammanställda integritetsrapport för appen, Google Cast och GTMSessionFetcher.
 
 ## Vänner och chatt
 
@@ -150,7 +158,7 @@ API_ORIGIN = https:/$()/quiz.example.org
 CAST_APP_ID = ABCD1234
 ```
 
-Registrera en Custom Web Receiver med adressen `https://quiz.example.org/cast` i [Cast Developer Console](https://cast.google.com/publish/). Bygg om efter ändringen. Med ett Cast-ID visas Cast-knappen i rummet. Den använder [en egen kanal](https://developers.google.com/cast/docs/ios_sender/advanced) med namnrymden `urn:x-cast:com.whoswiser.room`. Bara den publika rumskoden och ljudvalet skickas till tv:n, även vid återanslutning. Helskärmsläget i appen fungerar även utan Cast-ID. Välj ditt utvecklarteam och en egen appidentifierare i Xcode innan du installerar på en fysisk iPhone.
+Registrera en Custom Web Receiver med adressen `https://quiz.example.org/cast` i [Cast Developer Console](https://cast.google.com/publish/). Bygg om efter ändringen. Med ett Cast-ID visas Cast-knappen i rummet. Den använder [en egen kanal](https://developers.google.com/cast/docs/ios_sender/advanced) med namnrymden `urn:x-cast:com.whoswiser.room`. Bara den publika rumskoden och ljudvalet skickas till tv:n, även vid återanslutning. Helskärmsläget i appen fungerar även utan Cast-ID. För en separat installation utanför Eagerpatch anger du ett eget utvecklarteam och en egen appidentifierare i Xcode.
 
 **Stoppa cast** anropar [`endSessionAndStopCasting(true)`](https://developers.google.com/cast/docs/reference/ios/interface_g_c_k_session_manager) för att begära stopp även med flera anslutna avsändare. För Googles egen Cast-dialog aktiverar appen [`stopReceiverApplicationWhenEndingSession`](https://developers.google.com/cast/docs/reference/ios/interface_g_c_k_cast_options). Appen slutar skicka rumskoden så snart stoppet påbörjas. Stoppet gör inga anrop till Workern.
 

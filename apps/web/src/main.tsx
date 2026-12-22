@@ -1,8 +1,10 @@
 import { createRoot } from "react-dom/client";
 import { APP_NAME, SITE_ORIGIN } from "@whoswiser/shared";
-import { duelInvite, isRulesPage, roomPath } from "./site";
+import { duelInvite, guidePath, guides, isRulesPage, roomPath } from "./site";
 import "@fontsource-variable/familjen-grotesk/wght.css";
 import { Landing } from "./landing";
+import logo from "../../../brand/wordmark.svg";
+import owl from "../../../brand/owl.webp";
 import "../styled-system/styles.css";
 
 async function boot() {
@@ -18,6 +20,14 @@ async function boot() {
   if (rules && (path !== "/regler" || location.search)) history.replaceState(null, "", "/regler" + location.hash);
   const root = document.getElementById("app")!;
   const renderer = createRoot(root);
+  // The production build also serves these pages as standalone HTML.
+  const guide = guidePath(path);
+  if (guide) {
+    const { GuidePage } = await import("./guide");
+    document.title = guides[guide].title + " · " + APP_NAME;
+    renderer.render(<GuidePage guide={guide} logo={logo} owl={owl}/>);
+    return;
+  }
   if (deleting || rules) {
     document.title = (rules ? "Regler för vänner och chatt" : "Radera konto") + " · " + APP_NAME;
     const description = rules

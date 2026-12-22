@@ -17,6 +17,7 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
@@ -30,6 +31,36 @@ import kotlinx.coroutines.launch
 @OptIn(ExperimentalTextApi::class)
 private val googleSans = FontFamily(Font(R.font.google_sans, FontWeight.Medium,
     variationSettings = FontVariation.Settings(FontVariation.weight(500))))
+
+private val accountPages = listOf(
+    "Integritetspolicy" to "https://whoswiser.com/integritet",
+    "Support" to "https://whoswiser.com/support",
+)
+
+/** Available before sign-in and even when the provider service is unreachable. */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+internal fun AccountLinks() {
+    val browser = LocalUriHandler.current
+    var unavailable by remember { mutableStateOf<String?>(null) }
+    Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
+        FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(Space.tight, Alignment.CenterHorizontally)) {
+            accountPages.forEach { (title, url) ->
+                TextButton(onClick = {
+                    unavailable = try {
+                        browser.openUri(url)
+                        null
+                    } catch (_: IllegalArgumentException) {
+                        url
+                    }
+                }) {
+                    Text(title, style = QuizType.label, color = Accent)
+                }
+            }
+        }
+        unavailable?.let { Copy("Öppna $it i en webbläsare.", centered = true, size = 14) }
+    }
+}
 
 /** Use the providers' own marks, background colors and type treatments inside the common button footprint. */
 @Composable
@@ -84,9 +115,7 @@ internal fun ProviderOptions(game: Game) {
         }
         else -> Copy("Inloggning är inte tillgänglig just nu.", centered = true, size = 14)
     }
-    if (game.canTestAccount) TextButton(onClick = game::linkLocalAccount, enabled = !game.busy) {
-        Text("Länka lokalt testkonto")
-    }
+    LocalAccountOption(game)
 }
 
 @Composable
@@ -169,6 +198,7 @@ internal fun ProfileAccount(game: Game) {
             ServerSettings(game)
         }
     }
+    AccountLinks()
     if (confirm != null) {
         val delete = confirm == "delete"
         val close = { confirm = null }
@@ -218,6 +248,7 @@ internal fun DuelSignIn(game: Game, destination: AfterLogin) {
         }
     }
     Copy("Du kan spela Mot alla och Soffquiz som gäst.", centered = true, size = 15)
+    AccountLinks()
 }
 
 @Composable

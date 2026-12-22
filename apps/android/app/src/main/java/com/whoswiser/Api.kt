@@ -67,7 +67,9 @@ internal fun RoomVote.payload(game: Int) = buildJsonObject {
 
 class Api(context: Context) {
     private val settings = context.getSharedPreferences("settings", Context.MODE_PRIVATE)
-    var origin: String = settings.getString("origin", null) ?: BuildConfig.ORIGIN
+    var origin: String = if (BuildConfig.DEBUG) {
+        settings.getString("origin", null)?.takeIf(::validOrigin) ?: BuildConfig.ORIGIN
+    } else BuildConfig.ORIGIN
         private set
     // A token and room are always bound to one origin, including when switching debug servers.
     private val store = CredentialStore(settings)

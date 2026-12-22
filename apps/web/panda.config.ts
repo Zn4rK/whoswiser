@@ -6,11 +6,12 @@ import { sofa } from "./src/styles/sofa";
 import { ballot } from "./src/styles/ballot";
 import { deletion } from "./src/styles/deletion";
 import { community } from "./src/styles/community";
+import { guide } from "./src/styles/guide";
 
 // A media query can contain rules from several screens. Spreading the sheets
 // directly would discard every earlier selector in the same query.
 const globalCss = defineGlobalStyles({});
-for (const sheet of [base, sofa, ballot, landing, deletion, community]) {
+for (const sheet of [base, sofa, ballot, landing, deletion, community, guide]) {
   for (const [selector, rules] of Object.entries(sheet)) {
     Object.assign(globalCss[selector] ??= {}, rules);
   }

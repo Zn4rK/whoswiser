@@ -244,7 +244,7 @@ Keep them out of source control, the web bundle and the native clients. Keep the
 | Provider | Console setup | Worker secrets |
 | --- | --- | --- |
 | [Google](https://developers.google.com/identity/openid-connect/reference) | Web application client with redirect URI `https://whoswiser.com/api/auth/callback/google` | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` |
-| [Apple](https://developer.apple.com/help/account/capabilities/configure-sign-in-with-apple-for-the-web) | Enable Sign in with Apple for the primary App ID `com.whoswiser.app` and associate a Services ID. Register `whoswiser.com` and return URL `https://whoswiser.com/api/auth/callback/apple`. Create a Sign in with Apple key for the same app. | `APPLE_SERVICE_ID`, `APPLE_TEAM_ID`, `APPLE_KEY_ID`, `APPLE_PRIVATE_KEY` (the complete PKCS#8 .p8 file, with newlines or escaped `\n`) |
+| [Apple](https://developer.apple.com/help/account/capabilities/configure-sign-in-with-apple-for-the-web) | Enable Sign in with Apple for the primary App ID `com.eagerpatch.whoswiser` and associate Services ID `com.eagerpatch.whoswiser.login`. Register `whoswiser.com` and return URL `https://whoswiser.com/api/auth/callback/apple`. Create a Sign in with Apple key for the same app. | `APPLE_SERVICE_ID`, `APPLE_TEAM_ID`, `APPLE_KEY_ID`, `APPLE_PRIVATE_KEY` (the complete PKCS#8 .p8 file, with newlines or escaped `\n`) |
 
 `GET /api/auth/providers` reports whether each provider has all its settings. Check the
 full login and cancellation flows on both platforms with test accounts after configuration.

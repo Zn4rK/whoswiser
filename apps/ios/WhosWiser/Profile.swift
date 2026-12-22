@@ -47,6 +47,7 @@ struct ProfileView: View {
                 .sheet(isPresented: $customizing) { CollectionView(correct: profile.correct) }
             }
             AccountPanel()
+            HelpLinks()
             if let profile {
                 Text("Din nivå per ämne").font(.sectionHeading).accessibilityAddTraits(.isHeader)
                 if let weakest = profile.weakest, weakest != profile.strongest {

@@ -211,7 +211,7 @@ private final class RigMesh: @unchecked Sendable {
 /// their own resting poses and never enter this queue.
 @MainActor
 private enum PiecePosters {
-    private static let queue = DispatchQueue(label: "com.whoswiser.posters", qos: .userInitiated)
+    private static let queue = DispatchQueue(label: "com.eagerpatch.whoswiser.posters", qos: .userInitiated)
     private static var pending: [GameIcon: Task<UIImage?, Never>] = [:]
     private(set) static var images: [GameIcon: UIImage] = [:]
 

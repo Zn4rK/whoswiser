@@ -1,0 +1,227 @@
+import { useEffect, type ReactNode } from "react";
+import { APP_NAME } from "../../../packages/shared/src/config";
+import { guides, type Guide } from "./site";
+import { SiteFooter } from "./ui/site-footer";
+import { arrowOutIcon } from "./ui/dom";
+
+const address = "support@whoswiser.com";
+const contact = <a href={"mailto:" + address}>{address}</a>;
+
+type Section = { id: string; label: string; title: string; body: ReactNode };
+
+const support: Section[] = [
+  {
+    id: "konto", label: "Konto", title: "Logga in och hitta din profil",
+    body: <>
+      <p>Öppna appen och välj <strong>Fortsätt med Apple</strong> eller <strong>Fortsätt med Google</strong>.
+        Första gången väljer du ett spelarnamn. Har du redan spelat som gäst? Gå till <strong>Profil</strong> och
+        öppna <strong>Konto och inloggning</strong> för att spara dina resultat på ett nytt konto.</p>
+      <details>
+        <summary>Varför saknas mina resultat?</summary>
+        <p>Välj samma inloggningssätt och samma Apple- eller Google-konto som förra gången.
+          Apple och Google ger separata spelkonton även om din e-postadress är densamma.
+          En gästprofil finns bara tillgänglig på enheten där du skapade den.</p>
+      </details>
+      <details>
+        <summary>Jag kommer inte tillbaka till spelet</summary>
+        <p>Öppna appen och börja om med inloggningen. Slutför den i webbläsaren som appen öppnar
+          och godkänn att den får öppna Who’s Wiser? igen. Om du håller på att radera kontot på
+          webben behöver du stanna kvar i samma flik.</p>
+      </details>
+    </>,
+  },
+  {
+    id: "duell", label: "Dueller", title: "Utmana en vän",
+    body: <>
+      <p>Båda behöver vara inloggade. Välj <strong>Ny duell</strong> och dela länken eller koden med
+        fem tecken. Den andra spelaren kan välja <strong>Duellkod</strong> i appen och skriva in koden.</p>
+      <details>
+        <summary>Hur lägger jag till någon som vän?</summary>
+        <p>Öppna <strong>Vänner</strong> och godkänn <a href="/regler">reglerna för vänner och chatt</a>.
+          Dela din vänkod med åtta tecken. När den andra spelaren har skickat en förfrågan
+          och du har godkänt den kan ni chatta och utmana varandra direkt.</p>
+      </details>
+    </>,
+  },
+  {
+    id: "soffquiz", label: "Soffquiz", title: "Spela tillsammans på tv",
+    body: <>
+      <p>Värden väljer <strong>Soffquiz</strong> i appen och skapar ett rum. Som gäst kan du
+        skanna QR-koden eller <a href="/play">ange rumskoden</a> med sex tecken.
+        Du kan rösta på ämnen och antal frågor medan ni väntar.</p>
+      <details>
+        <summary>Tv:n syns inte i listan</summary>
+        <p>Anslut mobilen och tv:n till samma wifi. Välj Google Cast i appen eller
+          öppna Kontrollcenter på iPhone och välj <strong>Skärmdubblering</strong> för AirPlay.
+          Du kan också öppna <a href="/tv">tv-vyn</a> i en webbläsare på en större skärm.</p>
+      </details>
+      <details>
+        <summary>Jag tappade anslutningen</summary>
+        <p>Gå tillbaka till fliken med quizet eller öppna samma rumslänk på samma mobil
+          i samma webbläsare. Om du lämnade rummet kan du gå med igen när värden är i lobbyn.</p>
+      </details>
+    </>,
+  },
+  {
+    id: "anmal", label: "Anmälningar", title: "Anmäl en spelare eller en fråga",
+    body: <>
+      <p>Öppna <strong>Vänner</strong> och tryck på de tre prickarna vid spelaren eller meddelandet.
+        Välj <strong>Anmäl</strong> innan du blockerar någon, eftersom blockeringen raderar er chatt.
+        Läs mer om <a href="/regler#anmal">anmälningar och blockering</a>.</p>
+      <p>Är det fel i en quizfråga? Välj <strong>Rapportera frågan</strong> vid svaret i appen.
+        Beskriv felet och utelämna personuppgifter.</p>
+    </>,
+  },
+  {
+    id: "radera", label: "Radera konto", title: "Radera ditt konto",
+    body: <>
+      <p>Välj <strong>Profil</strong>, öppna <strong>Kontoinställningar</strong> och välj <strong>Radera konto</strong>.
+        Du kan också <a href="/account/delete">radera kontot på webben</a> med samma inloggning.
+        För att radera en gästprofil använder du <strong>Konto och inloggning</strong> på den ursprungliga mobilen.</p>
+      <p>Raderingen är permanent. I <a href="/integritet#radering">integritetspolicyn</a> kan du se vad som tas bort.</p>
+    </>,
+  },
+  {
+    id: "kontakt", label: "Kontakt", title: "Kontakta oss",
+    body: <>
+      <p>Mejla oss på {contact}. Eagerpatch AB hjälper dig med spelet och svarar på frågor om ditt konto
+        och dina personuppgifter.</p>
+      <p>Beskriv gärna vad som hände och om du spelade på iPhone, Android eller i en webbläsare.
+        Skicka aldrig lösenord, inloggningskoder eller privata chattmeddelanden.</p>
+    </>,
+  },
+];
+
+const privacy: Section[] = [
+  {
+    id: "profil", label: "Profil och konto", title: "Det här sparar vi om dig",
+    body: <>
+      <p><strong>Eagerpatch AB</strong> är personuppgiftsansvarig för Who’s Wiser? i apparna och på
+        whoswiser.com. Har du frågor om dina uppgifter kan du skriva till {contact}.</p>
+      <p><strong>I appen</strong> får du ett spelar-ID och väljer ett spelarnamn. Vi sparar när du skapade
+        profilen, vilka frågor du har sett, dina svar, svarstider, resultat och pågående matcher.
+        Det gör att du kan fortsätta spela, få nya frågor, se dina framsteg och jämföra dina resultat med andras.</p>
+      <p><strong>Som gäst i appen</strong> kan du spela Mot alla och leda Soffquiz. Om du senare kopplar
+        gästprofilen till ett nytt konto följer spelhistoriken med.</p>
+      <p><strong>Med Apple eller Google</strong> kan du spela dueller och använda Vänner. Vi ber om en
+        identifierare för att känna igen dig och sparar den i omvandlad form tillsammans med ditt val
+        av inloggning. Vi begär varken ditt namn, din e-postadress eller dina kontakter från leverantören.
+        Ditt lösenord stannar hos Apple eller Google. Spelet läser inte telefonens adressbok.</p>
+      <p>Din inloggning gäller i högst 90 dagar per enhet. Du kan logga ut tidigare.
+        För Apple sparar vi också en krypterad nyckel så att vi kan återkalla kopplingen när du raderar kontot.</p>
+    </>,
+  },
+  {
+    id: "spel", label: "Synligt i spelet", title: "Vad kan andra se?",
+    body: <>
+      <p><strong>Duell.</strong> Den som har en vanlig duellkod kan se vem som bjuder in.
+        Motspelaren ser ditt spelarnamn och hur det går i matchen. En utmaning via Vänner är knuten till just den vänskapen.</p>
+      <p><strong>Soffquiz.</strong> Du kan delta från webben utan konto. Vi sparar namnet du väljer i rummet,
+        din röst, dina svar, svarstider och poäng. Den som har rumskoden kan se namn, sammanräknade
+        röster och resultat. När frågan stängs ser alla vem som valde vilket svar. Vid avslutningen kan
+        den snabbaste spelarens namn och svarstid visas. Välj gärna ett smeknamn.</p>
+      <p>Rummet löper ut efter fyra timmar. När värden väljer <strong>Spela igen</strong> börjar en ny
+        fyratimmarsperiod. Därefter tar vi bort rumsuppgifterna.</p>
+    </>,
+  },
+  {
+    id: "vanner", label: "Vänner och chatt", title: "Vänner, chatt och anmälningar",
+    body: <>
+      <p>Vi sparar din vänkod, vänförfrågningar, vänlista, blockeringar och när du godkände
+        {" "}<a href="/regler">reglerna</a>. Den som får en förfrågan ser ditt spelarnamn.
+        Du och en vän kan skriva till varandra när ni båda godkänt vänskapen.</p>
+      <p>Vi sparar de senaste <strong>200 meddelandena per chatt i högst 90 dagar</strong> och håller
+        reda på vilka du läst. Vi kan läsa meddelandena på servern och filtrerar text automatiskt för att
+        stoppa bland annat kränkningar. Tar någon av er bort vänskapen eller blockerar den andra
+        raderas chatten för er båda.</p>
+      <p>Om du <a href="/regler#anmal">anmäler en spelare eller ett meddelande</a> kan en moderator granska
+        spelarnamnen, anledningen och det anmälda meddelandet. Vi sparar anmälan separat i högst
+        90 dagar från anmälningstillfället, även om chatten raderas.</p>
+      <p>Rapporterar du ett fel i en quizfråga sparar vi orsaken och din eventuella kommentar
+        för att kunna rätta frågan. Ta inte med privata uppgifter i kommentaren.</p>
+    </>,
+  },
+  {
+    id: "teknik", label: "Teknik och lagring", title: "Så fungerar tjänsten",
+    body: <>
+      <p>Vi använder Cloudflare för att leverera webbplatsen, driva spelet och lagra speldata.
+        När du ansluter behandlas tekniska uppgifter som din IP-adress för att trafiken ska nå rätt enhet.
+        Spelet använder krypterade anslutningar till servern.</p>
+      <p>Apple eller Google hanterar den inloggning du väljer. Om du visar spelet på tv med Google Cast
+        eller AirPlay används även den tjänsten. Vi använder inga annonsverktyg i spelet.</p>
+      <p>Google Cast i iOS-appen kan samla in enhets-ID, diagnostik och uppgifter om hur du använder
+        funktionen. Google använder dem för att få tjänsten att fungera och för analys.
+        Enligt Googles uppgifter kopplas dessa uppgifter inte till din identitet och används inte för spårning.</p>
+      <p>Appen sparar en nyckel för din profil på enheten. För Soffquiz sparar webbläsaren en
+        slumpmässig biljett per rum så att du kan återansluta. Biljetten kan ligga kvar lokalt efter att
+        rummet har gått ut. Du kan ta bort den genom att rensa webbplatsens data.</p>
+      <p>Vid inloggning använder vi en tillfällig säkerhetskaka i högst tio minuter.
+        Vid kontoradering på webben sparas också en tillfällig kontrollkod i fliken.</p>
+    </>,
+  },
+  {
+    id: "radering", label: "Radering", title: "Så tar du bort dina uppgifter",
+    body: <>
+      <p>Din profil och spelhistorik finns kvar tills du raderar dem. Gå till <strong>Profil</strong> i
+        appen eller <a href="/account/delete">radera ditt konto på webben</a>.
+        En gästprofil i appen raderas på enheten där den skapades.</p>
+      <p>Vi avslutar alla inloggningar och tar bort profil, spelhistorik, vänner, chattar,
+        anmälningar och frågekommentarer som är kopplade till kontot. Det kan ta en stund
+        att rensa gemensamma matcher och rum. Sammanräknad frågestatistik utan koppling
+        till din profil finns kvar.</p>
+      <p>Vi behåller ditt tidigare spelar-ID för att förhindra att en gammal inloggningsnyckel
+        återaktiverar profilen.</p>
+    </>,
+  },
+  {
+    id: "kontakt", label: "Dina rättigheter", title: "Dina rättigheter och kontakt",
+    body: <>
+      <p>Kontakta Eagerpatch AB på {contact} om du vill få en kopia av dina uppgifter, rätta ett fel,
+        begära radering eller begränsning, invända mot hur vi använder uppgifterna eller flytta dem
+        till en annan tjänst. Vi kan behöva kontrollera att kontot är ditt.</p>
+      <p>Om du mejlar oss använder vi din e-postadress och innehållet i ditt meddelande för att
+        hantera ärendet. Skicka aldrig lösenord eller inloggningskoder.</p>
+      <p>Du kan också lämna klagomål till <a href="https://www.imy.se/">Integritetsskyddsmyndigheten</a>.</p>
+    </>,
+  },
+];
+
+type GuideProps = { guide: Guide; logo: string; owl: string };
+
+export function GuidePage({ guide, logo, owl }: GuideProps) {
+  const help = guide === "support";
+  const sections = help ? support : privacy;
+  const wordmark = <img className="wordmark" src={logo} width={1010} height={177} alt={APP_NAME} />;
+  useEffect(() => {
+    const target = location.hash.slice(1);
+    if (target) document.getElementById(target)?.scrollIntoView();
+  }, []);
+  return <main className={"front guide-page " + guide} id="start">
+    <div className="showtime">
+      <header className="bound">
+        <a href="/">{wordmark}</a>
+        <a className="show-tv" href={help ? "/integritet" : "/support"}>{help ? "Integritet" : "Support"} {arrowOutIcon}</a>
+      </header>
+      <div className="bound guide-cover">
+        <div>
+          <h1>{guides[guide].title}</h1>
+          <p>{guides[guide].description}</p>
+          {help && <a className="guide-contact" href={"mailto:" + address}>{address} {arrowOutIcon}</a>}
+        </div>
+        <div className="guide-owl"><img src={owl} alt="" width="256" height="256"/></div>
+      </div>
+    </div>
+    <div className="bound guide-body">
+      <nav aria-label="På den här sidan">
+        {sections.map(item => <a key={item.id} href={"#" + item.id}>{item.label}</a>)}
+      </nav>
+      <article>
+        {sections.map(item => <section key={item.id} id={item.id}>
+          <h2>{item.title}</h2>
+          {item.body}
+        </section>)}
+      </article>
+    </div>
+    <SiteFooter logo={wordmark}/>
+  </main>;
+}

@@ -45,5 +45,8 @@ export const deletion = defineGlobalStyles({
   },
   ".deletion [role=alert]": { background: "#FFE5D4", color: "#871843" },
   ".deletion-details": { fontSize: "16px" },
+  ".deletion nav": { display: "flex", flexWrap: "wrap", justifyContent: "center", columnGap: space.roomy },
+  ".deletion nav a": { paddingBlock: space.item },
+  ".deletion nav a:first-child": { width: "100%" },
   ".deletion-details strong": { color: "var(--colors-ink)" },
 });

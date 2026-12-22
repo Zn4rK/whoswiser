@@ -11,6 +11,23 @@ val castId = providers.gradleProperty("castAppId").orElse(if (origin == hostedQu
 require(origin.matches(Regex("https?://[a-zA-Z0-9._-]+(:[0-9]+)?")))
 require(castId.isEmpty() || castId.matches(Regex("[0-9A-Fa-f]{8}")))
 
+// A local verification bundle may be unsigned. Never silently fall back to
+// an unsigned release or the debug key when upload signing was requested.
+val uploadStore = providers.environmentVariable("WW_UPLOAD_STORE_FILE").orNull
+val uploadStorePassword = providers.environmentVariable("WW_UPLOAD_STORE_PASSWORD").orNull
+val uploadAlias = providers.environmentVariable("WW_UPLOAD_KEY_ALIAS").orNull
+val uploadKeyPassword = providers.environmentVariable("WW_UPLOAD_KEY_PASSWORD").orNull
+val uploadSettings = listOf(uploadStore, uploadStorePassword, uploadAlias, uploadKeyPassword)
+val signUpload = uploadSettings.any { it != null }
+if (signUpload) {
+    require(uploadSettings.all { !it.isNullOrBlank() }) {
+        "Set all four WW_UPLOAD_* variables for upload signing, or unset them all for an unsigned build."
+    }
+    val store = File(requireNotNull(uploadStore))
+    require(store.isAbsolute && store.isFile) { "WW_UPLOAD_STORE_FILE must point to an existing absolute path." }
+    require(origin.startsWith("https://")) { "A signed release requires an HTTPS origin." }
+}
+
 val prepareBrand = tasks.register<Sync>("prepareBrand") {
     from(rootProject.file("../../brand")) {
         include("owl.png", "wordmark.png", "play-sofa.webp", "play-trophy.webp", "play-duel.webp", "friends.png", "code.png",
@@ -42,16 +59,25 @@ val prepareBrand = tasks.register<Sync>("prepareBrand") {
 
 android {
     namespace = "com.whoswiser"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.whoswiser"
+        applicationId = "com.eagerpatch.whoswiser"
         minSdk = 26
-        targetSdk = 35
-        versionCode = 37
-        versionName = "0.8.10"
+        targetSdk = 36
+        versionCode = 38
+        versionName = "1.0"
         buildConfigField("String", "ORIGIN", "\"$origin\"")
         buildConfigField("String", "CAST_ID", "\"$castId\"")
+    }
+    if (signUpload) {
+        val upload = signingConfigs.create("upload") {
+            storeFile = File(requireNotNull(uploadStore))
+            storePassword = uploadStorePassword
+            keyAlias = uploadAlias
+            keyPassword = uploadKeyPassword
+        }
+        buildTypes.getByName("release").signingConfig = upload
     }
     sourceSets["main"].res.srcDir(layout.buildDirectory.dir("generated/brand"))
     buildFeatures {

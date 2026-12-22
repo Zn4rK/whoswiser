@@ -14,6 +14,33 @@ struct Providers: Decodable {
     var any: Bool { apple || google }
 }
 
+/// A successful link retires the guest on the server. An explicit switch
+/// signs in independently and keeps the original guest on this device.
+struct LoginRequest {
+    let guestToken: String?
+    let switching: Bool
+
+    var bearer: String? { switching ? nil : guestToken }
+    var intent: String { bearer == nil ? "signIn" : "link" }
+    var savedGuest: String? { switching ? guestToken : nil }
+}
+
+/// Store both tokens in a single Keychain item so a failed update can never
+/// leave a signed-in player without their previous guest.
+struct SessionTokens: Codable, Equatable {
+    let active: String
+    let savedGuest: String?
+
+    var afterLogout: Self? { savedGuest.map { Self(active: $0, savedGuest: nil) } }
+
+    static func read(_ data: Data) -> Self? {
+        // Earlier builds wrote the active token as plain UTF-8 in the Keychain.
+        if data.first == UInt8(ascii: "{") { return try? JSONDecoder().decode(Self.self, from: data) }
+        guard let token = String(data: data, encoding: .utf8), !token.isEmpty else { return nil }
+        return Self(active: token, savedGuest: nil)
+    }
+}
+
 /// The app keeps the verifier in memory. Only the challenge goes to the start endpoint.
 struct OAuthProof {
     enum Invalid: Error { case random, origin, callback }

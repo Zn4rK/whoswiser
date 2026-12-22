@@ -156,7 +156,7 @@ private fun DuelInvitation(duel: Duel, origin: String) {
         }
         if (duel.action in listOf("pick", "play")) Copy("Du kan börja spela direkt.", size = 15)
     }
-    if (origin.startsWith("http://10.0.2.2")) Copy("Länken fungerar i emulatorn. Byt server i Profil för att spela över wifi.", size = 13)
+    if (BuildConfig.DEBUG && origin.startsWith("http://10.0.2.2")) Copy("Länken fungerar i emulatorn. Byt server i Profil för att spela över wifi.", size = 13)
 }
 
 @Composable

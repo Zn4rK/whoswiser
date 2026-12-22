@@ -6,3 +6,7 @@ local.properties
 *.iml
 *.jks
 *.keystore
+*.p12
+*.pfx
+*.aab
+keystore.properties

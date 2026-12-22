@@ -30,7 +30,7 @@ struct Failure: LocalizedError {
         case "app_required": "Uppdatera appen för att leda soffquizet."
         case "unauthorized": "Din spelsession har gått ut. Logga in igen."
         case "account_required": "Logga in med Apple eller Google för att spela dueller."
-        case "account_exists": "Kontot har redan en profil. Din gästprofil finns kvar. För att byta konto, gå till Profil och välj Lämna gästprofilen."
+        case "account_exists": "Du har redan ett konto med den inloggningen. Din gästprofil finns kvar."
         case "auth_unavailable": "Den här inloggningen är inte tillgänglig än."
         case "auth_failed": "Inloggningen kunde inte slutföras. Försök igen."
         case "not_found": "Spelet hittades inte. Kontrollera koden."
@@ -54,18 +54,18 @@ enum Credential {
         kSecAttrService as String: Bundle.main.bundleIdentifier!,
         kSecAttrAccount as String: Settings.origin.absoluteString
     ]
-    static func load() -> String? {
+    static func load() -> SessionTokens? {
         guard !Settings.testing else { return nil }
         var parameters = query
         parameters[kSecReturnData as String] = true
         var item: CFTypeRef?
         guard SecItemCopyMatching(parameters as CFDictionary, &item) == errSecSuccess,
               let data = item as? Data else { return nil }
-        return String(data: data, encoding: .utf8)
+        return SessionTokens.read(data)
     }
-    static func save(_ value: String) throws {
+    static func save(_ value: SessionTokens) throws {
         guard !Settings.testing else { return }
-        let data = [kSecValueData as String: Data(value.utf8)] as [String: Any]
+        let data = [kSecValueData as String: try JSONEncoder().encode(value)] as [String: Any]
         let status = SecItemUpdate(query as CFDictionary, data as CFDictionary)
         if status == errSecSuccess { return }
         var values = query.merging(data) { _, rhs in rhs }

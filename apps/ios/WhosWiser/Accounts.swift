@@ -33,11 +33,13 @@ struct Registration {
 }
 
 extension Game {
-    func accept(_ session: Session) async throws {
-        try Credential.save(session.token)
-        api = API(token: session.token)
+    func accept(_ session: Session, savingGuest guest: String? = nil) async throws {
+        let next = SessionTokens(active: session.token, savedGuest: guest)
+        try Credential.save(next)
+        tokens = next
         player = session.user
         registration = nil
+        existingAccount = nil
         failedRestore = false
         if signedIn, case .account(let intent) = path.last {
             // Replace the sign-in screen in one navigation update. An intermediate
@@ -59,43 +61,62 @@ extension Game {
 
     func resetSession() {
         UserDefaults.standard.removeObject(forKey: roomKey)
-        Credential.clear()
-        api = API(token: nil)
+        let previousGuest = tokens?.afterLogout
+        if let previousGuest {
+            // If Keychain is temporarily unavailable the old item still contains
+            // the guest. The expired account will fall back to it next launch.
+            do { try Credential.save(previousGuest) }
+            catch { self.error = Failure("keychain").errorDescription }
+        } else {
+            Credential.clear()
+        }
+        tokens = previousGuest
         player = nil
         registration = nil
+        existingAccount = nil
         path = []
         failedRestore = false
+        restoring = previousGuest != nil
+        if restoring { Task { await restore() } }
     }
 
-    func authenticate(_ provider: Provider) {
-        guard player?.provider == nil else { return }
+    func authenticate(_ provider: Provider, switching: Bool = false) {
+        guard !signedIn, !switching || player != nil else { return }
         let guest = player?.id
-        let client = api
+        let request = LoginRequest(guestToken: api.token, switching: switching)
+        let client = API(token: request.bearer)
         perform {
             do {
                 let proof = try OAuthProof()
                 let start: OAuthStart = try await client.post("auth/start", [
                     "provider": provider.rawValue,
                     "challenge": proof.challenge,
-                    "intent": guest == nil ? "signIn" : "link"
+                    "intent": request.intent
                 ])
                 let url = try start.browserURL(origin: Settings.origin)
                 guard let browser = SignInBrowser(app: .shared) else { throw Failure("auth_failed") }
                 let callback = try await browser.open(url)
                 let attempt = Registration(provider: provider, proof: proof, state: start.state,
                                            code: try start.handoff(callback))
-                guard self.api.token == client.token else { return }
+                guard self.api.token == request.guestToken else { return }
                 let session = try await attempt.finish(using: client)
-                guard self.api.token == client.token else { return }
+                guard self.api.token == request.guestToken else { return }
                 if let session {
                     // Linking must never replace a guest's history with another account.
-                    if let guest, session.user.id != guest { throw Failure("account_exists") }
-                    try await self.accept(session)
+                    if let guest, !switching, session.user.id != guest { throw Failure("auth_failed") }
+                    try await self.accept(session, savingGuest: request.savedGuest)
                 } else if guest == nil {
                     self.registration = attempt
                 } else {
                     throw Failure("auth_failed")
                 }
+            } catch let failure as Failure where failure.code == "account_exists" && request.bearer != nil {
+                guard self.api.token == request.guestToken else { return }
+                self.existingAccount = provider
+            } catch let failure as Failure where failure.code == "unauthorized" && switching && self.api.token == request.guestToken {
+                // This request carried no guest credential, so a failed sign-in
+                // must not send the active guest through the logout path.
+                throw Failure("auth_failed")
             } catch is OAuthProof.Invalid {
                 throw Failure("auth_failed")
             }
@@ -246,6 +267,7 @@ struct AccountPanel: View {
 
     private var provider: Provider? { game.player?.provider }
     private var deleteLabel: String { provider == nil ? "Radera gästprofil" : "Radera konto" }
+    private var guestNotice: String { game.tokens?.savedGuest == nil ? "" : " Du återgår till din tidigare gästprofil." }
 
     var body: some View {
         VStack(alignment: .leading, spacing: Space.item) {
@@ -296,14 +318,31 @@ struct AccountPanel: View {
             Button("Avbryt", role: .cancel) {}
             Button("Logga ut", role: .destructive) { game.endSession(delete: false) }
         } message: {
-            Text("Du kan logga in igen med samma konto.")
+            Text("Du kan logga in igen med samma konto." + guestNotice)
         }
         .alert(deleteLabel + "?", isPresented: $deleting) {
             Button("Avbryt", role: .cancel) {}
             Button("Radera", role: .destructive) { game.endSession(delete: true) }
         } message: {
-            Text("Din profil och dina resultat i Who’s Wiser? tas bort permanent. Det går inte att ångra.")
+            Text("Din profil och dina resultat i Who’s Wiser? tas bort permanent. Det går inte att ångra." + guestNotice)
         }
+    }
+}
+
+struct HelpLinks: View {
+    var body: some View {
+        HStack(spacing: Space.row) {
+            Link(destination: URL(string: "https://whoswiser.com/integritet")!) {
+                Text("Integritetspolicy").frame(minHeight: Layout.target).contentShape(Rectangle())
+            }.accessibilityIdentifier("privacy-policy")
+            Link(destination: URL(string: "https://whoswiser.com/support")!) {
+                Text("Hjälp och support").frame(minHeight: Layout.target).contentShape(Rectangle())
+            }.accessibilityIdentifier("help-support")
+        }
+        .multilineTextAlignment(.center)
+        .font(.gameLabel(15))
+        .foregroundStyle(Color.accentPlum)
+        .frame(maxWidth: .infinity)
     }
 }
 

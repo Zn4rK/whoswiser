@@ -16,7 +16,7 @@ import javax.crypto.KeyGenerator
 import javax.crypto.SecretKey
 import javax.crypto.spec.GCMParameterSpec
 
-private const val KEY_ALIAS = "com.whoswiser.sessions.v1"
+private const val KEY_ALIAS = BuildConfig.APPLICATION_ID + ".sessions.v1"
 
 /** One encrypted record per server. The server address is authenticated alongside the ciphertext. */
 internal class CredentialStore(private val settings: SharedPreferences) {

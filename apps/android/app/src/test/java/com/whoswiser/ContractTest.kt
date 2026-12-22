@@ -5,6 +5,10 @@ import org.junit.Assert.*
 import org.junit.Test
 
 class ContractTest {
+    @Test fun applicationIdMatchesPlayAndAppLinks() {
+        assertEquals("com.eagerpatch.whoswiser", BuildConfig.APPLICATION_ID)
+    }
+
     private val prompt = Question(0, 0, 10, "Film", "Hjältar", "Vem?",
         listOf("A", "B", "C", "D"), 1650, 20000, 1000)
     private val answer = Answer("subject-1", true, false, 1, 1420, "  En förklaring. ", null, null, false)

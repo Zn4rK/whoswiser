@@ -52,6 +52,7 @@
 		95445AFABDA4AF213FE1B113 /* OAuth.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95445AFABDA4AF213FE1B111 /* OAuth.swift */; };
 		79126220AD5E009AE9C36B03 /* Play.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7980DC28BB2EDFE3DB40FDFC /* Play.swift */; };
 		8EA935C4D1CAB1B3834A74B6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 87B67BC2BFC6229B862449FC /* Assets.xcassets */; };
+		891BE79231EACA432A906648 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 891BE79231EACA432A906649 /* PrivacyInfo.xcprivacy */; };
 		974C5ABCC5D39ADE19E88ABD /* Pool.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57F0F477FB4E25A4521831AF /* Pool.swift */; };
 		A1E833471ED9F19168436361 /* Design.swift in Sources */ = {isa = PBXBuildFile; fileRef = B368283C7F682FB8524BCA07 /* Design.swift */; };
 		A1E833471ED9F1916843636D /* OwlRig.swift in Sources */ = {isa = PBXBuildFile; fileRef = B368283C7F682FB8524BCA0D /* OwlRig.swift */; };
@@ -129,6 +130,7 @@
 		B368283C7F682FB8524BCA0D /* OwlRig.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OwlRig.swift; sourceTree = "<group>"; };
 		B368283C7F682FB8524BCA0E /* Owl.metal */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.metal; path = Owl.metal; sourceTree = "<group>"; };
 		BB0DE66B784B4B04EAED7C5D /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		891BE79231EACA432A906649 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		BEAAD8421997B67F3DAD9974 /* App.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
 		CAA870AA711AA01111111031 /* Chat.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Chat.swift; sourceTree = "<group>"; };
 		CAA870AA711AA01111111021 /* Friends.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Friends.swift; sourceTree = "<group>"; };
@@ -243,6 +245,7 @@
 				CC4412869213F05448F31213 /* RoomBallot.swift */,
 				DE3492869213F05448F31881 /* TV.swift */,
 				BB0DE66B784B4B04EAED7C5D /* Info.plist */,
+				891BE79231EACA432A906649 /* PrivacyInfo.xcprivacy */,
 				87B67BC2BFC6229B862449FC /* Assets.xcassets */,
 			);
 			name = WhosWiser;
@@ -381,6 +384,7 @@
 				078AA334396C391403BD9111 /* wordmark.png in Resources */,
 				C06AB00A1010101010101011 /* Categories.xcassets in Resources */,
 				8EA935C4D1CAB1B3834A74B6 /* Assets.xcassets in Resources */,
+				891BE79231EACA432A906648 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -473,7 +477,7 @@
 			buildSettings = {
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 37;
+				CURRENT_PROJECT_VERSION = 38;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -481,8 +485,8 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.8.10;
-				PRODUCT_BUNDLE_IDENTIFIER = com.whoswiser.app.uitests;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.eagerpatch.whoswiser.uitests;
 				SDKROOT = iphoneos;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -498,7 +502,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 37;
+				CURRENT_PROJECT_VERSION = 38;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = WhosWiser/Info.plist;
@@ -507,8 +511,8 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.8.10;
-				PRODUCT_BUNDLE_IDENTIFIER = com.whoswiser.app;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.eagerpatch.whoswiser;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				VALIDATE_PRODUCT = YES;
@@ -522,7 +526,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 37;
+				CURRENT_PROJECT_VERSION = 38;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = WhosWiser/Info.plist;
@@ -531,8 +535,8 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.8.10;
-				PRODUCT_BUNDLE_IDENTIFIER = com.whoswiser.app;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.eagerpatch.whoswiser;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -573,6 +577,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = SRR7QG7L5Z;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
@@ -634,6 +639,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = SRR7QG7L5Z;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
@@ -658,7 +664,7 @@
 			buildSettings = {
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 37;
+				CURRENT_PROJECT_VERSION = 38;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -666,8 +672,8 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.8.10;
-				PRODUCT_BUNDLE_IDENTIFIER = com.whoswiser.app.uitests;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.eagerpatch.whoswiser.uitests;
 				SDKROOT = iphoneos;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";

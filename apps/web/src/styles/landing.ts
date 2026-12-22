@@ -249,7 +249,7 @@ export const landing = defineGlobalStyles({
   ".front .faq summary:hover, .front .faq summary::after": { color: "var(--splash)" },
   ".front .faq p": { marginBottom: space.roomy, paddingRight: space.roomy, maxWidth: "64ch" },
   ".front footer": { background: ink, color: canvas, paddingBlock: `${space.block} max(${space.block},var(--safe-bottom))` },
-  ".front footer .bound": { ...wide, gap: space.block },
+  ".front footer .bound": { ...wide, flexWrap: "wrap", gap: `${space.tight} ${space.card}` },
   ".front footer a": { ...center, fontSize: "16px", ...typography.label, minHeight: "44px" },
   ".front footer .wordmark": { width: "210px" },
   ".front.handoff": { minHeight: "100dvh", display: "grid", placeItems: "center", padding: `${space.block} ${space.gutter}` },
@@ -271,6 +271,10 @@ export const landing = defineGlobalStyles({
   "@media (hover: hover) and (pointer: fine) and (min-width: 821px)": {
     ".front .guide .open-app": { display: "none" },
   },
+  "@media (max-width: 1170px)": {
+    ".front footer .bound": { justifyContent: "center", gap: `${space.tight} ${space.roomy}` },
+    ".front footer a:first-child": { width: "100%" },
+  },
   "@media (max-width: 1030px)": {
     ".front .bound": { width: "92%" },
     ".front .hero": { gridTemplateColumns: "1.22fr 1fr", padding: space.block },
@@ -280,8 +284,6 @@ export const landing = defineGlobalStyles({
     ".front .join-bar label": { paddingInline: space.tight },
     ".front .join-bar input": { fontSize: "21px", letterSpacing: ".08em" },
     ".front .join-bar .sun-button": { paddingInline: space.item, fontSize: "17px" },
-    ".front footer .bound": { justifyContent: "center", flexWrap: "wrap", gap: `${space.tight} ${space.roomy}` },
-    ".front footer a:first-child": { width: "100%" },
   },
   "@media (max-width: 820px)": {
     ".showtime header": { gap: space.item, paddingBlock: `var(--safe-top) ${space.item}` },

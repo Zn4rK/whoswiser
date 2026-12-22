@@ -12,3 +12,22 @@ export function roomPath(path: string) {
 export function isRulesPage(path: string) {
   return /^\/regler\/?$/.test(path);
 }
+
+export const guides = {
+  support: {
+    title: "Hjälp och support",
+    description: "Få hjälp med att logga in, utmana en vän, ansluta till ett soffquiz eller anmäla en spelare.",
+  },
+  integritet: {
+    title: "Integritetspolicy",
+    description: "Så använder vi uppgifter om dig i Who’s Wiser? Läs vad andra spelare ser, hur länge uppgifterna sparas och hur du raderar dem.",
+  },
+} as const;
+
+export type Guide = keyof typeof guides;
+
+export function guidePath(path: string): Guide | undefined {
+  const slug = path.replace(/\/$/, "");
+  if (slug === "/support") return "support";
+  if (slug === "/integritet") return "integritet";
+}

@@ -91,7 +91,7 @@ internal fun Host(game: Game, page: Screen.Host, cast: HostCast?, points: PointA
     if (room.phase == "lobby") {
         ScreenControls(cast) { instructions = true }
         Participation(game, room)
-        if (game.origin.startsWith("http://10.0.2.2")) Copy(
+        if (BuildConfig.DEBUG && game.origin.startsWith("http://10.0.2.2")) Copy(
             "Lokal testserver. Välj en server på ert wifi i Profil för att bjuda in andra.", size = 14)
         Invitation(room, guest) {
             context.share("${context.getString(R.string.app_name)} Hoppa in i vårt soffquiz!\n$guest")
