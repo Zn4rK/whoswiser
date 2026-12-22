@@ -38,7 +38,7 @@ it("invalidates the profile immediately and resumes cleaning shared matches and 
   expect(await user.profile()).toBeNull();
   expect(await user.listDuels()).toEqual([]);
   expect(await user.trackRoom(room.code)).toBe(false);
-  expect(await duelStub(env, duel.id).rematch(bo.id)).toMatchObject({ ok: false, code: "not_found" });
+  expect(await duelStub(env, duel.id).rematch(bo.id, "sv")).toMatchObject({ ok: false, code: "not_found" });
   expect((await bo.raw("GET", `/invites/${open[0]!.code}`)).status).toBe(404);
   expect((await bo.raw("POST", `/invites/${open[0]!.code}/join`)).status).toBe(404);
   await evictDurableObject(user);

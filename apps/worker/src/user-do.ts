@@ -15,7 +15,7 @@ import {
   type SkillRow,
   type User,
 } from "@whoswiser/shared";
-import { bankSv, catalog, catalogIn } from "./catalog";
+import { bankSv, lookupSet, resumable } from "./catalog";
 import { stockholmDate } from "./daily";
 import { directoryStub, duelStub, ladderStub, roomStub, setStub, statsStub, type Env } from "./env";
 import { attempt, type Result } from "./result";
@@ -213,7 +213,7 @@ export class UserDO extends SqliteDurableObject<Env> {
     if (!pending.length) return null;
     const blocked = new Set(await directoryStub(this.env).quarantined());
     for (const run of pending) {
-      const set = catalogIn(language).byId.get(run.id);
+      const set = resumable(run.id, language);
       if (!set || set.questionIds.some(id => blocked.has(id))) continue;
       const answered = run.answered ?? await setStub(this.env, run.id).progress(run.id, userId);
       if (answered >= set.questionIds.length) continue;
@@ -239,7 +239,7 @@ export class UserDO extends SqliteDurableObject<Env> {
       SELECT set_id AS setId, score, time_ms AS timeMs FROM pool_played
       WHERE score >= 0 ORDER BY score DESC, time_ms, finished_at LIMIT 1`).toArray()[0];
     const best = record ? {
-      ...record, questionCount: POOL_SET_SIZE, category: catalog.byId.get(record.setId)?.category ?? null,
+      ...record, questionCount: POOL_SET_SIZE, category: lookupSet(record.setId)?.category ?? null,
     } : null;
     // Both seats and rematches count once. Deleting a duel removes its contribution
     // automatically. The 60-row limit on the visible duel list doesn't apply here.

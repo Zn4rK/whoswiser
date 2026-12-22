@@ -36,7 +36,7 @@ export class ReviewAccountDO extends AccountDO {
       if (!relation || relation === "incoming") await unwrap(social.action(vera.id, leo.id, "accept"));
       if (!other.suspended && !friends.suspended && relation !== "blocked") {
         await unwrap(social.send(leo.id, vera.id, "review-greeting", "Hej Vera! Ska vi spela en duell?"));
-        await unwrap(social.challenge(leo.id, vera.id, "review-invitation"));
+        await unwrap(social.challenge(leo.id, vera.id, "review-invitation", "sv"));
       }
       await this.ctx.storage.put("seeded", pair);
     }

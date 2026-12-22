@@ -36,7 +36,7 @@ import { friends, moderation } from "./social-api";
 import { identity } from "./identity";
 export { AccountDO } from "./account-do";
 import { authenticate, signToken, verifyToken, type Viewer } from "./auth";
-import { catalog, catalogIn, languageList } from "./catalog";
+import { catalogIn, languageList } from "./catalog";
 import { directoryStub, duelStub, roomStub, setStub, STATS_SHARDS, statsShard, statsStub, userStub, type Env } from "./env";
 import { unwrap } from "./result";
 import { ANSWER_STREAM } from "./record";
@@ -312,7 +312,7 @@ app.post("/duels/:id/answer", async (c) => {
 });
 
 app.post("/duels/:id/rematch", async (c) => {
-  return c.json(await unwrap(duelStub(c.env, c.req.param("id")).rematch(c.var.userId)));
+  return c.json(await unwrap(duelStub(c.env, c.req.param("id")).rematch(c.var.userId, c.var.language)));
 });
 
 app.get("/duels/:id/ws", async (c) => {
@@ -349,7 +349,7 @@ app.get("/pool", async (c) => {
   const played = new Set(state.played);
   const sets = catalogIn(c.var.language);
   const overview = poolOverview(sets, played);
-  const pending = state.started.filter(id => !played.has(id) && catalog.byId.get(id)?.category === null);
+  const pending = state.started.filter(id => !played.has(id) && sets.byId.get(id)?.category === null);
   if (pending.length) {
     // Reuse the same quarantine and ordering rules as /pool/next. The player's
     // seen-question history only breaks ties between sets they haven't begun.

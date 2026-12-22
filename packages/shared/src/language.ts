@@ -5,7 +5,7 @@
  * To add a language: add it here, put its texts in `questions/translations/<id>.jsonl` and run
  * `npm run questions`. No game rule, stored match or client needs to change.
  */
-import { mustGet, type Bank, type Question } from "./questions";
+import { mustGet, type Bank, type Question, type QuestionInfo } from "./questions";
 
 export const LANGUAGES = [
   { id: "sv", name: "Svenska" },
@@ -31,10 +31,19 @@ export interface Translation {
   question: string;
   options: string[];
   explanation?: string;
+  /** Retain the translation for old results, even if it is now excluded from new draws. */
+  lookupOnly?: boolean;
 }
 
 export const translate = (question: Question, text: Translation | null | undefined): Question =>
-  text ? { ...question, ...text, explanation: text.explanation } : question;
+  text ? { ...question, topic: text.topic, question: text.question, options: text.options, explanation: text.explanation } : question;
+
+/** The same eligibility rule for in-memory games, compiled indexes and shared sets. */
+export function canDraw(q: QuestionInfo, language: Language, text?: Translation): boolean {
+  if (language === SOURCE_LANGUAGE) return true;
+  if (!text || text.lookupOnly) return false;
+  return language !== "en" || (q.scope === "global" && q.english_ok !== false);
+}
 
 /** How the server hands out questions in every language. */
 export interface Library {
@@ -46,10 +55,10 @@ export interface Library {
 
 /** An in-memory library, for tests and scripts. The Worker has its own that reads packed files. */
 export function createLibrary(source: Bank, texts: Partial<Record<Language, ReadonlyMap<string, Translation>>>): Library {
-  const has = (language: Language, id: string) => language === SOURCE_LANGUAGE || !!texts[language]?.has(id);
   const only = (languages: readonly Language[], byId: Bank["byId"]): Bank => {
-    const keep = ({ id }: { id: string }) => languages.every((language) => has(language, id));
+    const keep = (q: QuestionInfo) => languages.every((language) => canDraw(q, language, texts[language]?.get(q.id)));
     return {
+      conflictSource: source.conflictSource ?? source.all,
       byId, categories: source.categories, all: source.all.filter(keep),
       byCategory: new Map([...source.byCategory].map(([category, questions]) => [category, questions.filter(keep)])),
     };

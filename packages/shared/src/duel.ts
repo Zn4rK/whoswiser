@@ -224,7 +224,7 @@ export function winnerOf(state: DuelState): Seat | "draw" | null {
 }
 
 /** Projects the state for one player, hiding whatever they must not know yet. */
-export function viewFor(state: DuelState, seat: Seat, bank: Bank): DuelView {
+export function viewFor(state: DuelState, seat: Seat, bank: Bank, draw: Bank = bank): DuelView {
   const turn = turnOf(state);
   const finished = turn === null;
   const them = other(seat);
@@ -254,7 +254,7 @@ export function viewFor(state: DuelState, seat: Seat, bank: Bank): DuelView {
     scores,
     winner: winnerOf(state),
     forfeited: state.forfeitBy !== null,
-    categoryChoices: action === "pick" ? offeredCategories(state, bank, turn!.round) : [],
+    categoryChoices: action === "pick" ? offeredCategories(state, draw, turn!.round) : [],
     deadline: state.deadline,
     rematchId: state.rematchId,
     updatedAt: state.updatedAt,

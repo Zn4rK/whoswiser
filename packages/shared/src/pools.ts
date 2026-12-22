@@ -1,9 +1,11 @@
 import { bankSv } from "./bank";
+import { internationalCatalog } from "./international";
 import layout from "./questions/pool-layout.sv.json";
-import { layoutCatalog, type PoolLayout } from "./select";
+import english from "./questions/pool-layout.en.json";
+import { layoutCatalog, type PoolLayout, type PoolSet } from "./select";
+import { internationalBank } from "./translations";
 
-/**
- * The live pool sets. `pool-layout.sv.json` is append-only: `npm run questions`
- * adds sets for new questions and never changes the ones already there.
- */
-export const catalogSv = layoutCatalog(bankSv, layout as PoolLayout);
+/** Retired sets may still have results. Never deal them or reuse their numbers. */
+export const retired: PoolSet[] = [];
+export const catalogSv = layoutCatalog(bankSv, layout as PoolLayout, retired);
+export const catalogEn = internationalCatalog(internationalBank, catalogSv, english as PoolLayout);

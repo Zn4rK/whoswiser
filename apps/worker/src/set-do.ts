@@ -19,7 +19,7 @@ import {
   type QuestionEntry,
   type QuestionView,
 } from "@whoswiser/shared";
-import { bankIn, bankSv, catalog } from "./catalog";
+import { bankIn, bankSv, catalogIn, lookupSet, resumable } from "./catalog";
 import { canRevealDaily, drawDaily } from "./daily";
 import { directoryStub, userStub, type Env } from "./env";
 import { answerResponse, peekStats, recordAnswer } from "./record";
@@ -71,9 +71,11 @@ export class SetDO extends SqliteDurableObject<Env> {
       if (!this.ctx.storage.kv.get("daily")) this.ctx.storage.kv.put("daily", drawDaily(setId, blocked));
     }
     return attempt(() => {
-      const set = this.set(setId);
+      const set = this.set(setId, language);
       let run = this.run(userId);
       if (daily && !canRevealDaily(setId, !!run, Date.now())) throw new GameError("not_found");
+      // A stale ticket or a direct URL cannot start a local-only or retired set.
+      if (!daily && !(run ? resumable(setId, language) : catalogIn(language).byId.has(setId))) throw new GameError("not_found");
       if (!run) {
         run = newPoolRun(set, userId);
         this.ctx.waitUntil(userStub(this.env, userId).startPoolSet(set.id).then((active) => {
@@ -91,7 +93,7 @@ export class SetDO extends SqliteDurableObject<Env> {
   async answer(setId: string, userId: string, request: AnswerRequest, language: Language, stream = false): Promise<Result<Response>> {
     let fresh = false;
     const result = attempt(() => {
-      const set = this.set(setId);
+      const set = this.set(setId, language);
       const run = this.run(userId);
       if (!run) throw new GameError("no_open_question");
       fresh = isPending(run.slots[request.index]);
@@ -110,7 +112,7 @@ export class SetDO extends SqliteDurableObject<Env> {
   /** Only real, finished runs count. A player who is first is simply alone until others play. */
   result(setId: string, userId: string, language: Language): Result<PoolResult> {
     return attempt(() => {
-      const set = this.set(setId);
+      const set = this.set(setId, language);
       // Only a finished result unlocks the review. Keep standings available even without a saved run.
       const row = this.sql.exec<{ score: number; time_ms: number; marks: string; run: string | null }>(
         "SELECT score, time_ms, marks, run FROM results LEFT JOIN runs USING (user_id) WHERE user_id = ?", userId,
@@ -136,8 +138,8 @@ export class SetDO extends SqliteDurableObject<Env> {
     ).toArray()[0] ?? null;
   }
 
-  private set(setId: string): PoolSet {
-    const set = setId.startsWith("daily-") ? this.ctx.storage.kv.get<PoolSet>("daily") : catalog.byId.get(setId);
+  private set(setId: string, language: Language): PoolSet {
+    const set = setId.startsWith("daily-") ? this.ctx.storage.kv.get<PoolSet>("daily") : lookupSet(setId, language);
     if (!set || set.id !== setId) throw new GameError("not_found", "Unknown set");
     return set;
   }

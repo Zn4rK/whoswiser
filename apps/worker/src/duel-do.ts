@@ -178,7 +178,7 @@ export class DuelDO extends SqliteDurableObject<Env> {
   }
 
   /** Both players asking for a rematch end up in the same new duel. */
-  async rematch(userId: string): Promise<Result<DuelView>> {
+  async rematch(userId: string, language: Language): Promise<Result<DuelView>> {
     const seat = attempt(() => this.seat(userId));
     if (!seat.ok) return seat;
     const state = this.loaded();
@@ -195,14 +195,14 @@ export class DuelDO extends SqliteDurableObject<Env> {
       const challenger = state.players[seat.value]!;
       const opponent = state.players[seat.value === 0 ? 1 : 0]!;
       await duelStub(this.env, newId).create(newId, newCode, [challenger, opponent], state.friendLink,
-        [languageOf(state, seat.value), languageOf(state, seat.value === 0 ? 1 : 0)]);
+        [language, languageOf(state, seat.value === 0 ? 1 : 0)]);
       state.rematchId = newId;
       state.updatedAt = Date.now();
       await this.commit();
       return newId;
     });
     if (!rematchId) return unknownDuel;
-    return (await duelStub(this.env, rematchId).view(userId)) as Result<DuelView>;
+    return (await duelStub(this.env, rematchId).view(userId, language)) as Result<DuelView>;
   }
 
   /** WebSocket upgrade (already authenticated by the router). Hibernates between messages. */
@@ -235,7 +235,7 @@ export class DuelDO extends SqliteDurableObject<Env> {
 
   /** The duel as this player sees it, in their own question language. */
   private viewOf(state: DuelState, seat: Seat): DuelView {
-    return viewFor(state, seat, bankIn(languageOf(state, seat)));
+    return viewFor(state, seat, bankIn(languageOf(state, seat)), sharedBank(roundLanguages(state)));
   }
 
   private seat(userId: string): Seat {

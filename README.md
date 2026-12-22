@@ -2,7 +2,7 @@
 
 [![Who’s Wiser?](brand/wordmark.svg)](https://whoswiser.com/)
 
-A Swedish quiz with native clients for [Android](apps/android/README.md) (Kotlin and
+A quiz in Swedish and English with native clients for [Android](apps/android/README.md) (Kotlin and
 Jetpack Compose, Android 8+) and [iOS](apps/ios/README.md) (SwiftUI, iOS 17+).
 The apps, [Soffquiz website](https://whoswiser.com/) and TV share one [Cloudflare Worker](apps/worker/README.md).
 
@@ -26,9 +26,12 @@ from the app. Account deletion is available in Profile and [on the web](https://
 
 ### Question languages
 
-Every question has one id and the same option order in every language. Two players can get the same
-question, one in Swedish and one in English. Players choose **Frågornas språk** in the account settings,
-and Soffquiz guests choose it when they join. [How it works](packages/shared/README.md#languages) ·
+Players can choose their interface and question languages independently in **Profile**.
+Each question has one id and answer key. In a bilingual duel, each player reads the same
+questions in their own language. Until the opponent joins, and whenever someone plays in English,
+new rounds use the international selection. A Swedish-only match can also include local questions.
+Soffquiz guests choose a language when joining. The TV uses the host's question language.
+[How it works](packages/shared/README.md#languages) ·
 [Adding a language](questions/README.md#languages)
 
 ### Daily quiz and progress
@@ -454,9 +457,10 @@ npm run categories                     # after a change to questions/taxonomy.js
 npm test                               # validates the schema and that a duel and a pool set can be filled
 ```
 
-The script ships only what the app reads: `id`, `category`, `topic`, `question`, `options`, `answer`,
-`difficulty`, `explanation`, `scope` and `source` (title and link, shown to the player after they have
-answered). `evidence`, `answer_aliases`, tags and the rest of the editorial data never reach a bundle.
+The Worker bank includes `id`, `category`, `topic`, `question`, `options`, `answer`,
+`difficulty`, `explanation`, `scope`, `avoid_with` and `source` (title and link, shown after answering).
+The server checks `avoid_with` in both directions across a whole duel, room quiz, daily quiz or set.
+Clients never receive those links. Evidence and editorial tags stay in the source files.
 
 The categories live in `packages/shared/src/taxonomy.ts`, a generated copy of `questions/taxonomy.json`;
 the app never reads `questions/` at runtime. Add a model in `scripts/pins.py`,
@@ -483,9 +487,10 @@ Names from older banks ("Djur och natur", "Film & TV", …) are mapped to their 
   are also 5 % of the attempts quarantine a question until a reviewer clears it.
 - **Category sets.** Every category has its own fixed sets of ten next to the mixed ones.
   A player gets the unplayed set with the fewest questions they have already seen.
-  The sets are stored in `pool-layout.sv.json`. `npm run questions` appends sets for new
+  The sets are stored in `pool-layout.sv.json` and `pool-layout.en.json`. `npm run questions` appends sets for new
   questions and leaves existing ones alone, so rankings and history survive a bigger bank.
-- **Mixed scope.** Rounds and pool sets aim for about a third Swedish or Nordic questions.
+- **Mixed scope.** Swedish rounds aim for one local question out of three. International games
+  draw only from translated global questions that pass the [editorial filters](questions/README.md#languages).
 - **Rankings.** Pool rankings count only real, finished runs.
 
 ## Reviewing reported questions

@@ -74,6 +74,18 @@ Each translation carries `of`, a fingerprint of the Swedish text it was made fro
 or explanation changes, the old translation is left out of the game until someone redoes it. A line with `skip` says why
 a question does not work in that language. Questions with `scope: se` or `english_ok: false` are not translated.
 
+New English and mixed-language games require a current translation, `scope: global`,
+`english_ok: true` and no `SE` region. The sync script also checks both versions of the
+topic and prompt for references to Sweden. In [international.json](international.json),
+add a source title to `localSources` for topics that depend on Swedish knowledge, or a
+question id and reason to `exclude` for individual exceptions. Run `npm run questions`
+and `npm test` from the repository root. The optional fifth value `false` in generated
+`text.en.json` keeps a translation available for history only. Automated screening can
+miss cultural references, so review new questions for local assumptions.
+
+Use `avoid_with` when a question reveals another answer. One direction is sufficient.
+The game enforces it in both directions across all rounds in a duel and within each quiz.
+
 To add a language: translate what `todo <language> --all` or `todo <language>` lists, merge it, add the language to `LANGUAGES` in
 `packages/shared/src/language.ts` and `translations.ts`, and run `npm run questions`. Then check it blind: let someone answer the translated
 questions without the key. That finds mistranslations, options that became synonyms, and headings that give the answer away.

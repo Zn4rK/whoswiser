@@ -1,11 +1,11 @@
 import { Hono, type Context } from "hono";
 import { z } from "zod";
-import { GameError, socialRoutes as api, socialAdminRoutes } from "@whoswiser/shared";
+import { type Language, GameError, socialRoutes as api, socialAdminRoutes } from "@whoswiser/shared";
 import { digest, type Viewer } from "./auth";
 import { socialStub, type Env } from "./env";
 import { unwrap } from "./result";
 
-type App = { Bindings: Env; Variables: { userId: string; viewer: Viewer } };
+type App = { Bindings: Env; Variables: { userId: string; viewer: Viewer; language: Language } };
 const service = (c: Context<App>) => socialStub(c.env);
 const peer = (c: Context<App>) => z.uuid().parse(c.req.param("id"));
 const cursor = z.coerce.number().int().positive();
@@ -45,7 +45,7 @@ friends.post("/:id/messages", async c => {
 });
 friends.post("/:id/challenge", async c => {
   const { nonce } = api.inviteFriend.body.parse(await body(c));
-  return c.json(await unwrap(service(c).challenge(c.var.userId, peer(c), nonce)));
+  return c.json(await unwrap(service(c).challenge(c.var.userId, peer(c), nonce, c.var.language)));
 });
 friends.post("/:id/read", async c => {
   const { through } = api.readChat.body.parse(await body(c));

@@ -12,7 +12,7 @@ export const FriendList = z.object({
   code: FriendCode, agreed: z.boolean(), suspended: z.boolean(),
   people: z.array(z.object({
     id: z.uuid(), name: z.string(), relation: z.enum(["friend", "incoming", "outgoing", "blocked"]),
-    unread: z.int().nonnegative(), latest: z.string().optional(), at: z.int(),
+    unread: z.int().nonnegative(), latest: z.string().optional(), latestDuel: z.boolean().optional(), at: z.int(),
   })),
 });
 export type FriendList = z.infer<typeof FriendList>;

@@ -11,7 +11,7 @@ export interface Category {
   id: CategoryId;
   /** Swedish name: what questions carry and what the UI shows. */
   sv: string;
-  /** English name, for a later English edition. Not shown in the Swedish UI. */
+  /** English display name. */
   en: string;
 }
 export const CATEGORIES: readonly Category[] = TAXONOMY;
@@ -50,3 +50,9 @@ export const canonicalCategory = (nameOrId: string): string => findCategory(name
 
 /** The stable id; a name outside the taxonomy gets its slug, so it still works everywhere. */
 export const categoryIdOf = (nameOrId: string): string => findCategory(nameOrId)?.id ?? categorySlug(nameOrId);
+
+/** Only display names change. Picks, votes and artwork keep the canonical category key. */
+export function categoryLabel(name: string, language: import("./language").Language): string {
+  if (name === "Blandat") return language === "en" ? "Mixed" : name;
+  return findCategory(name)?.[language] ?? name;
+}

@@ -20,7 +20,7 @@ const rows = JSON.parse(readFileSync(source, "utf8"));
 if (!Array.isArray(rows) || rows.length === 0) throw new Error(`${source} is not a non-empty array`);
 
 /** Key order of a shipped question. `source` keeps only what the player is shown: title and link. */
-const SHIPPED = ["id", "category", "topic", "question", "options", "answer", "difficulty", "explanation", "scope", "source"];
+const SHIPPED = ["id", "category", "topic", "question", "options", "answer", "difficulty", "explanation", "scope", "source", "avoid_with"];
 const ship = (row) => {
   const out = {};
   for (const key of SHIPPED) {
@@ -37,6 +37,18 @@ writeFileSync(resolve(dir, "bank.sv.json"), json);
 const categories = new Set(rows.map((row) => row.category)).size;
 console.log(`bank.sv.json ← ${source} (${rows.length} questions, ${categories} categories, ${(Buffer.byteLength(json) / 1024).toFixed(0)} kB). Run "npm test" to validate.`);
 
+// A translation alone doesn't make local knowledge fair. Some global rows
+// still ask about Swedish customs or Swedish titles. Keep the text for old
+// games, but exclude those rows from every new international draw.
+const review = JSON.parse(readFileSync(resolve(root, "questions/international.json"), "utf8"));
+const localSources = new Set(review.localSources);
+function international(row, text) {
+  return row.scope === "global" && row.english_ok === true && !row.region?.includes("SE")
+    && !localSources.has(row.source?.title) && !Object.hasOwn(review.exclude, row.id)
+    && !/\b(svensk|sverige|stockholm)/i.test(`${row.topic} ${row.question}`)
+    && !/\b(swedish|sweden|stockholm)\b/i.test(`${text.topic} ${text.question}`);
+}
+
 // Translations: questions/translations/<language>.jsonl → text.<language>.json, id → [topic, question, options, explanation].
 // Each one remembers which Swedish text it was made from. When that text has changed the
 // translation is left out until somebody has looked at it (questions/tools/translate.py).
@@ -47,6 +59,7 @@ const translations = resolve(root, "questions/translations");
 for (const file of existsSync(translations) ? readdirSync(translations).filter((name) => name.endsWith(".jsonl")).sort() : []) {
   const language = file.replace(".jsonl", "");
   const texts = new Map();
+  const counts = Object.create(null);
   let stale = 0;
   let left = 0;
   for (const line of readFileSync(resolve(translations, file), "utf8").split("\n")) {
@@ -56,8 +69,17 @@ for (const file of existsSync(translations) ? readdirSync(translations).filter((
     if (!row) left++;
     else if (text.skip) continue;
     else if (text.of !== fingerprint(row)) stale++;
-    else texts.set(text.id, [text.topic, text.question, text.options, text.explanation ?? ""]);
+    else {
+      if (texts.has(text.id)) throw new Error(`${language}: duplicate translation for ${text.id}`);
+      const fields = [text.topic, text.question, text.options, text.explanation ?? ""];
+      // An optional fifth value flags texts retained for lookup only.
+      if (language === "en" && !international(row, text)) fields.push(false);
+      else counts[row.category] = (counts[row.category] ?? 0) + 1;
+      texts.set(text.id, fields);
+    }
   }
+  writeFileSync(resolve(dir, `counts.${language}.json`), JSON.stringify(counts, null, 2) + "\n");
+  console.log(`${language}: ${Object.values(counts).reduce((a,b) => a + b, 0)} available for new games.`);
   // Bank order, one per line, so a diff shows which texts changed.
   const lines = rows.filter((row) => texts.has(row.id)).map((row) => `${JSON.stringify(row.id)}:${JSON.stringify(texts.get(row.id))}`);
   writeFileSync(resolve(dir, `text.${language}.json`), `{\n${lines.join(",\n")}\n}\n`);

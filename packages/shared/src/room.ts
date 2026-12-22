@@ -1,5 +1,6 @@
 import { ANSWER_TIME_MS, TOPIC_INTRO_MS } from "./config";
 import type { RoomAward, RoomView, RoomVote, User } from "./contract";
+import { conflicts, exclude } from "./conflicts";
 import { GameError } from "./errors";
 import { SOURCE_LANGUAGE, type Language } from "./language";
 import { mustGet, type Bank, type Question } from "./questions";
@@ -55,11 +56,17 @@ function pickQuestions(bank: Bank, blocked: Set<string>, rng: Rng, count: number
   const pools = categories.map((name) =>
     shuffled((bank.byCategory.get(name) ?? []).filter((q) => !blocked.has(q.id)), rng),
   );
+  const graph = conflicts(bank.all);
+  const skipped = new Set<string>();
   const ids: string[] = [];
   while (ids.length < count && pools.some((pool) => pool.length)) {
     for (const pool of pools) {
-      const q = pool.pop();
-      if (q) ids.push(q.id);
+      let q = pool.pop();
+      while (q && skipped.has(q.id)) q = pool.pop();
+      if (q) {
+        ids.push(q.id);
+        exclude(graph, skipped, q.id);
+      }
       if (ids.length === count) break;
     }
   }
@@ -323,7 +330,7 @@ export function roomPersonalView(room: Room, view: RoomView, me?: Participant, b
   }
   const { details: _private, yourElapsedMs: _time, voting, ...common } = view;
   return {
-    ...common, you: me?.name ?? null, choice: me?.choice ?? null,
+    ...common, language: me?.language ?? roomLanguage(room), you: me?.name ?? null, choice: me?.choice ?? null,
     yourAnswerCorrect: me?.choice == null ? null : me.choice === q?.answer,
     ...(me?.choice != null && me.elapsedMs != null ? { yourElapsedMs: me.elapsedMs } : {}),
     ...(voting ? { voting: { ...voting, mine: me?.vote ?? null } } : {}),

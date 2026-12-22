@@ -1,6 +1,6 @@
 import { SqliteDurableObject } from "durable-db/db";
 import {
-  CODE_ALPHABET, GameError, randomCode, type ChatMessage, type FriendAction, type FriendList, type FriendReport,
+  CODE_ALPHABET, GameError, randomCode, type Language, type ChatMessage, type FriendAction, type FriendList, type FriendReport,
 } from "@whoswiser/shared";
 import { directoryStub, duelStub, userStub, type Env } from "./env";
 import { attempt, type Result } from "./result";
@@ -149,14 +149,14 @@ export class SocialDO extends SqliteDurableObject<Env> {
     const result: FriendList = { code: user.code, agreed: !!user.agreed, suspended: !!user.suspended, people: [] };
     if (user.suspended) return result;
     const cutoff = Date.now() - LIFETIME;
-    const rows = this.sql.exec<{id:string;name:string;relation:"friend"|"incoming"|"outgoing";at:number;unread:number;latest:string|null}>(
+    const rows = this.sql.exec<{id:string;name:string;relation:"friend"|"incoming"|"outgoing";at:number;unread:number;latest:string|null;invite:number}>(
       `SELECT m.id,m.name,CASE WHEN l.confirmed THEN 'friend' WHEN l.requester=? THEN 'outgoing' ELSE 'incoming' END AS relation,
-        coalesce(last.at,l.at) AS at,last.text AS latest,
+        coalesce(last.at,l.at) AS at,last.text AS latest,last.duel_code IS NOT NULL AS invite,
         (SELECT count(*) FROM messages x WHERE x.link=l.id AND x.sender=m.id AND x.at>? AND x.id>CASE WHEN l.a=? THEN l.read_a ELSE l.read_b END) AS unread
        FROM links l JOIN members m ON m.id=CASE WHEN l.a=? THEN l.b ELSE l.a END
        LEFT JOIN messages last ON last.id=(SELECT id FROM messages WHERE link=l.id AND at>? ORDER BY id DESC LIMIT 1)
        WHERE l.a=? OR l.b=? ORDER BY at DESC,m.id`, id, cutoff, id, id, cutoff, id, id);
-    for (const { latest, ...p } of rows) result.people.push(latest == null ? p : { ...p, latest });
+    for (const { latest, invite, ...p } of rows) result.people.push(latest == null ? p : { ...p, latest, ...(invite && { latestDuel: true }) });
     for (const p of this.sql.exec<{id:string;name:string;at:number}>(`SELECT m.id,m.name,b.at FROM blocks b
       JOIN members m ON m.id=b.target WHERE b.owner=? ORDER BY b.at DESC`, id)) {
       result.people.push({ ...p, relation: "blocked", unread: 0 });
@@ -301,19 +301,19 @@ export class SocialDO extends SqliteDurableObject<Env> {
     });
   }
 
-  async challenge(id: string, peer: string, nonce: string): Promise<Result<ChatMessage>> {
+  async challenge(id: string, peer: string, nonce: string, language: Language): Promise<Result<ChatMessage>> {
     // Retries while the game is being created share the same operation. Completed
     // retries use the stored nonce, including after hibernation.
     const key = [id, peer, nonce].join(":");
     const pending = this.sending.get(key);
     if (pending) return pending;
-    const job = this.invite(id, peer, nonce);
+    const job = this.invite(id, peer, nonce, language);
     this.sending.set(key, job);
     try { return await job; }
     finally { this.sending.delete(key); }
   }
 
-  private async invite(id: string, peer: string, nonce: string): Promise<Result<ChatMessage>> {
+  private async invite(id: string, peer: string, nonce: string, language: Language): Promise<Result<ChatMessage>> {
     const check = attempt(() => {
       const link = this.friends(id, peer);
       const prior = this.prior(link, id, nonce, null);
@@ -329,7 +329,7 @@ export class SocialDO extends SqliteDurableObject<Env> {
     const duel = duelStub(this.env, duelId);
     let delivered = false;
     try {
-      await duel.create(duelId, code, [{ id, name }], link.id);
+      await duel.create(duelId, code, [{ id, name }], link.id, [language]);
       const result = attempt(() => {
         if (this.friends(id, peer).id !== link.id) throw new GameError("social_conflict");
         const race = this.prior(link, id, nonce, null);

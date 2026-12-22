@@ -30,7 +30,7 @@ by `tools/bank.py` and can always be regenerated.
 | `source` | `{title, url, qid?}` | The article that proves the answer; `qid` is its Wikidata id, which gives the English article. Shown to players after answering. |
 | `evidence` | string | Verbatim passage from the source that contains the answer. Editorial only, never shipped to clients. |
 | `answer_aliases` | string[]? | Other spellings of the answer that occur in the evidence. |
-| `avoid_with` | string[]? | Ids of questions whose answer this question's wording gives away (and that could not be reworded). Don't serve them in the same round. |
+| `avoid_with` | string[]? | Ids of questions whose answers this question gives away. Either direction excludes the pair from an entire duel, set, daily quiz or Soffquiz game. |
 | `status` | `"active"` / `"dropped"` / `"quarantined"` | Only active questions are played. |
 | `status_reason` | string? | Why a question was dropped (duplicate of…, disputed fact…). |
 | `checks.evidence` | `"pass"` | The evidence was found verbatim in the source by `tools/wiki.py check`. |

@@ -61,6 +61,13 @@ describe("turn order", () => {
 });
 
 describe("categories and questions", () => {
+  it("starts the timer 420 ms after a category pick even if a retry arrives after the intro", () => {
+    const state = start();
+    pickCategory(state, 0, viewFor(state, 0, bank).categoryChoices[0]!, bank, new Set(), 3000);
+    expect(revealQuestion(state, 0, bank, 3000, "pick")).toMatchObject({ startsAt: 3420, serverNow: 3000 });
+    expect(revealQuestion(state, 0, bank, 4000)).toMatchObject({ startsAt: 3420, serverNow: 4000 });
+  });
+
   it("never offers the previous category and never repeats a question", () => {
     const state = start();
     let now = 0;

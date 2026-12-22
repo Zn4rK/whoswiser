@@ -20,16 +20,20 @@ export const QuestionSchema = z.object({
   scope: z.enum(["se", "nordic", "global"]).optional(),
   /** True when the question would also work translated to English. */
   english_ok: z.boolean().optional(),
+  /** Directed editorial hints. Either direction excludes a pair from one game. */
+  avoid_with: z.array(z.string().min(1)).optional(),
 });
 export type Question = z.infer<typeof QuestionSchema>;
 
 /** What it takes to draw a question. Selection never reads the text, so a Worker can keep these in memory and look the text up by id. */
-export type QuestionInfo = Pick<Question, "id" | "category" | "difficulty" | "scope">;
+export type QuestionInfo = Pick<Question, "id" | "category" | "difficulty" | "scope" | "avoid_with" | "english_ok">;
 
 /** Swedish and Nordic questions count as local; a question without a scope counts as global. */
 export const isLocal = (q: Pick<Question, "scope">) => q.scope === "se" || q.scope === "nordic";
 
 export interface Bank {
+  /** All editorial links, including questions that a different language may have drawn earlier. */
+  conflictSource?: readonly QuestionInfo[];
   all: readonly QuestionInfo[];
   byId: Pick<ReadonlyMap<string, Question>, "get" | "has">;
   /** Swedish names, sorted for a Swedish reader. */
@@ -66,6 +70,7 @@ function quickQuestion(row: unknown): Question | null {
   if (explanation !== undefined && typeof explanation !== "string") return null;
   if (scope !== undefined && !SCOPES.has(scope)) return null;
   if (english_ok !== undefined && typeof english_ok !== "boolean") return null;
+  if (r.avoid_with !== undefined && (!Array.isArray(r.avoid_with) || !r.avoid_with.every(isText))) return null;
   if (r.evidence !== undefined || r.answer_aliases !== undefined) return null;
   const question: Question = { id: r.id, topic: r.topic, question: r.question, options: [...options], answer, category: canonicalCategory(r.category), difficulty };
   if (explanation !== undefined) question.explanation = explanation;
@@ -77,6 +82,7 @@ function quickQuestion(row: unknown): Question | null {
   }
   if (scope !== undefined) question.scope = scope as Question["scope"];
   if (english_ok !== undefined) question.english_ok = english_ok;
+  if (r.avoid_with !== undefined) question.avoid_with = [...r.avoid_with];
   return question;
 }
 

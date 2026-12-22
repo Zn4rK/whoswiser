@@ -894,3 +894,39 @@ it("reopens the lobby when the final guest leaves a podium with a non-playing ho
   expect(await read(await host.raw("GET", path))).toMatchObject(lobby);
   await failed(await post("/rematch", { game: 1 }), 409);
 });
+
+it("keeps the TV and host in Swedish when the last answer is sent by an English guest", async () => {
+  const host = await Player.signUp("Alva");
+  const room = await host.call<RoomView>("POST", "/rooms");
+  const { open } = sockets(room.code);
+  const remote = await open("display", host.session.token);
+  const tv = await open("display");
+  const guest = await open("guest");
+  try {
+    await Promise.all([tv.read(), remote.read()]);
+    guest.send({ type: "guest", ticket: "b".repeat(64) });
+    await guest.read();
+    guest.send({ type: "join", name: "Amy", language: "en" });
+    expect(await guest.read()).toMatchObject({ language: "en", you: "Amy" });
+    await Promise.all([tv.read(), remote.read()]);
+    remote.send({ type: "next", index: -1 });
+    const first = RoomViewSchema.parse(await tv.read());
+    await remote.read();
+    const translated = RoomViewSchema.parse(await guest.read());
+    expect(first.language).toBe("sv");
+    expect(translated.language).toBe("en");
+    await waitForIntro();
+    guest.send({ type: "answer", index: 0, choice: 1 });
+    const personal = RoomViewSchema.parse(await guest.read());
+    expect(personal).toMatchObject({ language: "en", phase: "reveal", choice: 1 });
+    expect(personal.question!.question).toBe(translated.question!.question);
+    for (const display of [tv, remote]) {
+      const current = checkVisibility(await display.read());
+      expect(current).toMatchObject({ language: "sv", phase: "reveal", you: null, choice: null });
+      expect(current.question!.question).toBe(first.question!.question);
+      expect(current.question!.options).toEqual(first.question!.options);
+    }
+  } finally {
+    for (const client of [remote, tv, guest]) client.close();
+  }
+});

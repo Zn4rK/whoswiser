@@ -178,6 +178,9 @@ describe("friends and chat", () => {
     const nonce = crypto.randomUUID();
     const m = ChatMessage.parse(await a.call("POST",challenge,{nonce}));
     expect(m.duelCode).toBeTruthy();
+    expect((await list(b)).people[0]?.latestDuel).toBe(true);
+    await send(a, b, m.text);
+    expect((await list(b)).people[0]?.latestDuel).toBeUndefined();
     expect(await a.call("POST",challenge,{nonce})).toEqual(m);
     expect((await a.call<DuelView[]>("GET","/duels")).length).toBe(1);
     const invite = "/invites/"+m.duelCode;

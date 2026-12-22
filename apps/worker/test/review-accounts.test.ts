@@ -26,6 +26,7 @@ async function login(username: string, password: string) {
 }
 
 it("keeps reviewer accounts off the production app and rejects other credentials", async () => {
+  expect((await call("languages")).status).toBe(200);
   const credentials = { username: "vera", password: vera };
   const path = "review/login";
   expect((await call(path, undefined, credentials, env)).status).toBe(503);

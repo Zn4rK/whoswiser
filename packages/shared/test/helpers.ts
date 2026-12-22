@@ -15,6 +15,7 @@ export function makeBank(categories = 8, perCategory = 6): LoadedBank {
         answer: 0,
         category: `Cat ${c}`,
         explanation: "Because.",
+        scope: "global",
         difficulty: ((i % 3) + 1) as 1 | 2 | 3,
       });
   return loadBank(rows);

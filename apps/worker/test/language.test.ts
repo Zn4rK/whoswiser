@@ -5,12 +5,12 @@ import {
   type PoolOverview, type PoolResult, type Progress, type QuestionView, type RoomView,
 } from "@whoswiser/shared";
 import { bankSv as source } from "@whoswiser/shared/bank";
-import { translations } from "@whoswiser/shared/translations";
+import { existsEverywhere, translations } from "@whoswiser/shared/translations";
 import { Player } from "./client";
 
 const english = translations.en!;
 const bySwedish = new Map(source.all.map((q) => [q.question, q]));
-const byEnglish = new Map([...english].map(([id, text]) => [text.question, source.byId.get(id)!]));
+const byEnglish = new Map([...english].filter(([id]) => existsEverywhere(id)).map(([id, text]) => [text.question, source.byId.get(id)!]));
 
 /** Calls the API as a player whose app is set to one language. */
 const as = (player: Player, language?: string) => async <T>(method: string, path: string, body?: unknown): Promise<T> => {
@@ -27,7 +27,7 @@ it("lists the languages for the app's picker", async () => {
   const list = LanguagesSchema.parse(await response.json());
   expect(list.map(({ id }) => id)).toEqual(["sv", "en"]);
   expect(list[0]!.questions).toBe(source.all.length);
-  expect(list[1]!.questions).toBe(english.size);
+  expect(list[1]!.questions).toBe(source.all.filter(q => existsEverywhere(q.id)).length);
 });
 
 it("lets a Swedish and an English player meet on the same questions", async () => {
@@ -46,6 +46,7 @@ it("lets a Swedish and an English player meet on the same questions", async () =
         const q = await call<QuestionView>("POST", `/duels/${id}/reveal`);
         const question = find.get(q.question);
         expect(question, `${language}: ${q.question}`).toBeDefined();
+        expect(existsEverywhere(question!.id)).toBe(true);
         const text = language === "sv" ? question! : translate(question!, english.get(question!.id));
         expect([...q.options].sort()).toEqual([...text.options].sort());
         seen[language].push(question!.id);
@@ -95,7 +96,7 @@ it("draws a daily quiz that everyone can read", async () => {
   const amy = as(await Player.guest("Amy"), "en");
   const { daily } = await amy<Progress>("GET", "/progress");
   const q = await amy<QuestionView>("POST", `/pool/sets/${daily.ticket.setId}/reveal`);
-  expect(byEnglish.has(q.question)).toBe(true);
+  expect(existsEverywhere(byEnglish.get(q.question)!.id)).toBe(true);
 });
 
 it("shows guests a Soffquiz question in their own language", async () => {
@@ -115,6 +116,9 @@ it("shows guests a Soffquiz question in their own language", async () => {
   await as(host)("POST", `/rooms/${room.code}/next`, { index: -1, game: 1 });
   const [mine, theirs] = [await siv(""), await amy("")];
   const question = bySwedish.get(mine.question!.question)!;
+  expect(mine.language).toBe("sv");
+  expect(theirs.language).toBe("en");
+  expect(existsEverywhere(question.id)).toBe(true);
   const text = english.get(question.id)!;
   expect(theirs.question!.question).toBe(text.question);
   expect(theirs.question!.options.map((option) => text.options.indexOf(option)))
@@ -132,4 +136,30 @@ it("tells the reviewer which language a report is about", async () => {
   const response = await exports.default.fetch("http://test/api/admin/questions", { headers: { Authorization: `Bearer ${env.ADMIN_TOKEN}` } });
   const rows = await response.json<{ questionId: string; notes: unknown[] }[]>();
   expect(rows.find((row) => row.questionId === questionId)!.notes).toMatchObject([{ note: "Misspelt", language: "en" }]);
+});
+
+
+it("plays and resumes a full international category even without any complete shared sets", async () => {
+  const guest = await Player.guest("Sam");
+  const en = as(guest, "en");
+  const category = "Fordon och resor";
+  const { ticket, question } = await en<PoolNext>("POST", "/pool/next", { category, open: true });
+  expect(ticket?.category).toBe(category);
+  expect(existsEverywhere(byEnglish.get(question!.question)!.id)).toBe(true);
+  const resumed = await en<PoolNext>("POST", "/pool/next", { category, open: true });
+  expect(resumed.ticket).toEqual(ticket);
+  expect(resumed.question?.question).toBe(question!.question);
+  expect(resumed.question?.startsAt).toBe(question!.startsAt);
+  expect((await en<Progress>("GET", "/progress")).resume?.setId).toBe(ticket!.setId);
+});
+
+it("refuses direct access to an untranslated set in English", async () => {
+  const { catalog, catalogIn } = await import("../src/catalog");
+  const set = catalog.mixed.find(s => !catalogIn("en").byId.has(s.id))!;
+  const guest = await Player.guest("Mel");
+  const response = await exports.default.fetch(`http://test/api/pool/sets/${set.id}/reveal`, {
+    method: "POST", headers: { Authorization: `Bearer ${guest.session.token}`, [LANGUAGE_HEADER]: "en" },
+  });
+  expect(response.status).toBe(404);
+  expect((await as(guest, "en")<Progress>("GET", "/progress")).resume).toBeNull();
 });

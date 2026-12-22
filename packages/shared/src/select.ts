@@ -1,5 +1,6 @@
 import { canonicalCategory, categoryIdOf } from "./categories";
 import { CATEGORY_CHOICES, POOL_SET_SIZE, QUESTIONS_PER_ROUND } from "./config";
+import { compatible, conflicts, exclude, separate } from "./conflicts";
 import { isLocal, type Bank, type QuestionInfo } from "./questions";
 import { createRng, shuffled, type Rng } from "./rng";
 
@@ -10,11 +11,17 @@ const inCategory = (q: QuestionInfo, category: string) => category === MIXED_CAT
 
 /** Up to three categories that still have a full round of unused questions, never the previous one. */
 export function categoryChoices(bank: Bank, used: ReadonlySet<string>, previous: string | null, rng: Rng): string[] {
+  const graph = conflicts(bank.conflictSource ?? bank.all);
+  const unavailable = new Set<string>();
+  for (const id of used) exclude(graph, unavailable, id);
   const viable = bank.categories.filter(category => {
     if (category === previous) return false;
+    const skipped = new Set(unavailable);
     let available = 0;
     for (const question of bank.byCategory.get(category) ?? []) {
-      if (!used.has(question.id)) available++;
+      if (skipped.has(question.id)) continue;
+      exclude(graph, skipped, question.id);
+      available++;
       if (available === QUESTIONS_PER_ROUND) return true;
     }
     return false;
@@ -39,7 +46,8 @@ export const LOCAL_SHARE = 1 / 3;
  * it first fills what is missing of the local and the global quota, and only
  * then tops up with whatever scope the tier has left.
  */
-function takeBalanced(tiers: QuestionInfo[][], count: number): QuestionInfo[] {
+function takeBalanced(tiers: QuestionInfo[][], count: number, graph: ReturnType<typeof conflicts>): QuestionInfo[] {
+  const skipped = new Set<string>();
   const localTarget = Math.round(count * LOCAL_SHARE);
   const picked: QuestionInfo[] = [];
   const locals = () => picked.filter(isLocal).length;
@@ -47,7 +55,8 @@ function takeBalanced(tiers: QuestionInfo[][], count: number): QuestionInfo[] {
     const rest = [...tier];
     const take = (wanted: (q: QuestionInfo) => boolean, limit: number) => {
       for (let i = 0; i < rest.length && limit > 0 && picked.length < count; ) {
-        if (wanted(rest[i]!)) {
+        if (wanted(rest[i]!) && !skipped.has(rest[i]!.id)) {
+          exclude(graph, skipped, rest[i]!.id);
           picked.push(...rest.splice(i, 1));
           limit--;
         } else i++;
@@ -67,14 +76,17 @@ function takeBalanced(tiers: QuestionInfo[][], count: number): QuestionInfo[] {
  * to seen questions, then to other categories, before giving up.
  */
 export function selectRound(bank: Bank, category: string, filter: SelectionFilter, rng: Rng, count = QUESTIONS_PER_ROUND): string[] {
-  const fresh = shuffled(bank.all.filter((q) => !filter.used.has(q.id) && !filter.blocked?.has(q.id)), rng);
+  const graph = conflicts(bank.conflictSource ?? bank.all);
+  const blocked = new Set(filter.blocked);
+  for (const id of filter.used) exclude(graph, blocked, id);
+  const fresh = shuffled(bank.all.filter((q) => !blocked.has(q.id)), rng);
   const picked = takeBalanced(
     [
       fresh.filter((q) => inCategory(q, category) && !filter.seen.has(q.id)),
       fresh.filter((q) => inCategory(q, category) && filter.seen.has(q.id)),
       fresh.filter((q) => !inCategory(q, category)),
     ],
-    count,
+    count, graph,
   );
   if (picked.length < count) throw new Error("Question bank is too small for another round");
   return picked.sort((a, b) => a.difficulty - b.difficulty).map((q) => q.id);
@@ -107,10 +119,11 @@ function buildSets(questions: readonly QuestionInfo[], seed: string, category: s
   });
   const fill = [...all.filter((q) => !isLocal(q)), ...leftover];
   let next = 0;
-  return groups.map((group, i) => {
+  const ids = groups.map(group => {
     while (group.length < size) group.push(fill[next++]!);
-    return numberedSet(category, offset + i + 1, shuffled(group, rng).map((q) => q.id));
+    return shuffled(group, rng).map(q => q.id);
   });
+  return separate(questions, ids).map((group, i) => numberedSet(category, offset + i + 1, group));
 }
 
 function numberedSet(category: string | null, number: number, questionIds: string[]): PoolSet {
@@ -166,8 +179,9 @@ export interface PoolLayout {
 export function growPoolLayout(
   bank: Bank, layout: PoolLayout, everywhere: (id: string) => boolean = () => true, size = POOL_SET_SIZE,
 ): PoolLayout {
+  const graph = conflicts(bank.conflictSource ?? bank.all);
   const step = (questions: readonly QuestionInfo[], sets: string[][], seed: string, category: string | null): string[][] => {
-    const used = new Set(sets.filter((ids) => ids.every((id) => bank.byId.has(id))).flat());
+    const used = new Set(sets.filter((ids) => compatible(graph, ids) && ids.every((id) => bank.byId.has(id))).flat());
     const name = sets.length ? `${seed}:from-${sets.length}` : seed;
     const fresh = questions.filter((q) => !used.has(q.id));
     const local = shuffled(fresh.filter((q) => !everywhere(q.id)), createRng(`${name}:local`));
@@ -202,7 +216,7 @@ function dealLocal(questions: QuestionInfo[], everywhere: (id: string) => boolea
   const ordered = [...questions.filter((q) => !everywhere(q.id)), ...questions.filter((q) => everywhere(q.id))];
   const sets: string[][] = Array.from({ length: count }, () => []);
   ordered.slice(0, count * size).forEach((q, i) => sets[i % count]!.push(q.id));
-  return sets.map((ids) => shuffled(ids, rng));
+  return separate(questions, sets.map((ids) => shuffled(ids, rng)));
 }
 
 /** Spreads the shorter list evenly over the longer one, keeping the order within each. */
@@ -212,10 +226,15 @@ function interleave<T>(a: T[], b: T[]): T[] {
 }
 
 /** The catalog of a stored layout. A set with a question that has left the bank is no longer offered; its number stays taken. */
-export function layoutCatalog(bank: Bank, layout: PoolLayout): PoolCatalog {
+export function layoutCatalog(bank: Bank, layout: PoolLayout, retired?: PoolSet[]): PoolCatalog {
+  const graph = conflicts(bank.conflictSource ?? bank.all);
   const sets = (category: string | null, lists: string[][]) => lists
     .map((questionIds, i) => numberedSet(category, i + 1, questionIds))
-    .filter((set) => set.questionIds.every((id) => bank.byId.has(id)));
+    .filter(set => {
+      if (set.questionIds.every(id => bank.byId.has(id)) && compatible(graph, set.questionIds)) return true;
+      retired?.push(set);
+      return false;
+    });
   return toCatalog(
     sets(null, layout.mixed),
     new Map(bank.categories.map((category) => [category, sets(category, layout.categories[categoryIdOf(category)] ?? [])])),

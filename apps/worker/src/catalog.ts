@@ -1,9 +1,10 @@
 import { gunzipSync } from "node:zlib";
 import {
-  ALL_LANGUAGES, catalogFor, LANGUAGES, SOURCE_LANGUAGE, translate,
+  ALL_LANGUAGES, compatible, conflicts, LANGUAGES, SOURCE_LANGUAGE, translate,
   type Bank, type Language, type Library, type PoolCatalog, type PoolSet, type Question, type QuestionInfo,
 } from "@whoswiser/shared";
 import indexText from "../.generated/index.txt";
+import englishPools from "../.generated/pools.en.txt";
 import poolText from "../.generated/pools.txt";
 import packedEn from "../.generated/questions.en.bin";
 import packedSv from "../.generated/questions.sv.bin";
@@ -39,12 +40,12 @@ type Short = [topic: string, question: string, options: string[], explanation?: 
 let readSource: ((index: number) => Question | null) | undefined;
 const readers = new Map<Language, (index: number) => Short | null>();
 
-function questionIn(language: Language, index: number): Question {
-  const question = (readSource ??= reader<Question>(packed[SOURCE_LANGUAGE]))(index)!;
-  if (language === SOURCE_LANGUAGE) return question;
+function questionIn(language: Language, position: number): Question {
+  const question = (readSource ??= reader<Question>(packed[SOURCE_LANGUAGE]))(position)!;
+  if (language === SOURCE_LANGUAGE || position >= index().all.length) return question;
   let read = readers.get(language);
   if (!read) readers.set(language, read = reader<Short>(packed[language]));
-  const text = read(index);
+  const text = read(position);
   return translate(question, text && { topic: text[0], question: text[1], options: text[2], explanation: text[3] });
 }
 
@@ -52,18 +53,23 @@ interface Index {
   all: QuestionInfo[];
   names: string[];
   at: Map<string, number>;
+  retired: Map<string, number>;
   /** "1" per question that exists in the language. */
   languages: Record<string, string>;
 }
 let loaded: Index | undefined;
 function index(): Index {
   if (loaded) return loaded;
-  const { ids, names, category, difficulty, scope, languages } = JSON.parse(indexText);
+  const { ids, names, category, difficulty, scope, languages, avoid, retired } = JSON.parse(indexText);
   const scopes: Record<string, QuestionInfo["scope"]> = { s: "se", n: "nordic", g: "global" };
   const all: QuestionInfo[] = ids.map((id: string, i: number) => ({
     id, category: names[category[i]], difficulty: Number(difficulty[i]), scope: scopes[scope[i]],
+    ...(avoid[id] && { avoid_with: avoid[id] }),
   }));
-  return loaded = { all, names, at: new Map(all.map(({ id }, i) => [id, i])), languages };
+  return loaded = {
+    all, names, at: new Map(all.map(({ id }, i) => [id, i])), languages,
+    retired: new Map(retired.map((id: string, i: number) => [id, all.length + i])),
+  };
 }
 
 /** Whether the question exists in every one of these languages. */
@@ -71,9 +77,9 @@ const exists = (at: number, languages: readonly Language[]) =>
   languages.every((language) => language === SOURCE_LANGUAGE || index().languages[language]?.[at] === "1");
 
 const byId = (language: Language): Bank["byId"] => ({
-  has: (id) => index().at.has(id),
+  has: (id) => index().at.has(id) || index().retired.has(id),
   get: (id) => {
-    const at = index().at.get(id);
+    const at = index().at.get(id) ?? index().retired.get(id);
     return at === undefined ? undefined : questionIn(language, at);
   },
 });
@@ -86,6 +92,7 @@ function bank(key: string, languages: readonly Language[], texts: Language): Ban
     let groups: Map<string, QuestionInfo[]> | undefined;
     result = {
       byId: byId(texts),
+      get conflictSource() { return index().all; },
       get categories() { return index().names; },
       get all() { return all ??= index().all.filter((_, at) => exists(at, languages)); },
       get byCategory() {
@@ -113,27 +120,50 @@ export const { bankIn, sharedBank }: Library = {
 export const bankSv = bankIn(SOURCE_LANGUAGE);
 
 let pools: PoolCatalog | undefined;
+const retired = new Map<string, PoolSet>();
 function readCatalog(): PoolCatalog {
-  const [mixed, entries]: [PoolSet[], [string, PoolSet[]][]] = JSON.parse(poolText);
+  const [mixed, entries, history]: [PoolSet[], [string, PoolSet[]][], PoolSet[]] = JSON.parse(poolText);
+  for (const set of history) retired.set(set.id, set);
   const categories = new Map(entries);
   return { mixed, categories, byId: new Map([mixed, ...categories.values()].flat().map((set) => [set.id, set])) };
 }
-/** Every set. Use it to look up a set that has been started or played. */
+/** Original tickets. English players share rankings on fully translated sets. */
 export const catalog: PoolCatalog = {
   get mixed() { return (pools ??= readCatalog()).mixed; },
   get categories() { return (pools ??= readCatalog()).categories; },
   get byId() { return (pools ??= readCatalog()).byId; },
 };
-const catalogs = new Map<Language, PoolCatalog>();
-/** The sets that can be played from start to finish in this language. */
-export function catalogIn(language: Language): PoolCatalog {
-  if (language === SOURCE_LANGUAGE) return catalog;
-  let result = catalogs.get(language);
-  if (!result) {
-    const { at } = index();
-    catalogs.set(language, result = catalogFor(catalog, (id) => exists(at.get(id)!, [language])));
+let international: PoolCatalog | undefined;
+function readInternational(): PoolCatalog {
+  const mixed: PoolSet[] = [];
+  const categories = new Map<string, PoolSet[]>([...catalog.categories.keys()].map(name => [name, []]));
+  const byId = new Map<string, PoolSet>();
+  for (const item of JSON.parse(englishPools) as (PoolSet | [string, number])[]) {
+    const set = Array.isArray(item) ? { ...catalog.byId.get(item[0])!, number: item[1] } : item;
+    if (set.category === null) mixed.push(set);
+    else categories.get(set.category)!.push(set);
+    byId.set(set.id, set);
   }
-  return result;
+  return { mixed, categories, byId };
+}
+
+export function catalogIn(language: Language): PoolCatalog {
+  return language === SOURCE_LANGUAGE ? catalog : (international ??= readInternational());
+}
+
+/** Results use the original ticket even after a language change or retirement. */
+export function lookupSet(id: string, language: Language = SOURCE_LANGUAGE): PoolSet | undefined {
+  if (id.startsWith("en-")) return catalogIn("en").byId.get(id);
+  return catalogIn(language).byId.get(id) ?? catalog.byId.get(id) ?? retired.get(id);
+}
+
+/** Previously started Swedish runs can finish on the archived questions.
+ * Never reopen a set containing a pair that gives the answer away. */
+export function resumable(id: string, language: Language): PoolSet | undefined {
+  const active = catalogIn(language).byId.get(id);
+  if (active || language !== SOURCE_LANGUAGE) return active;
+  const previous = retired.get(id);
+  return previous && compatible(conflicts(index().all), previous.questionIds) ? previous : undefined;
 }
 
 export const languageList = () => LANGUAGES.map(({ id, name }) => ({ id, name, questions: bankIn(id).all.length }));

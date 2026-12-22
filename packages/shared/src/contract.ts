@@ -388,6 +388,8 @@ const RoomAwardSchema = z.object({
 export type RoomAward = z.infer<typeof RoomAwardSchema>;
 
 export const RoomViewSchema = z.object({
+  /** Language of the questions delivered to this screen. */
+  language: LanguageSchema.optional(),
   code: RoomCodeSchema,
   game: RoomGame.default(1),
   phase: z.enum(["lobby", "question", "reveal", "finished"]),

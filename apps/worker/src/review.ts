@@ -105,6 +105,7 @@ export default {
     }
 
     // Explicit game routes only. No account creation, OAuth, administrator or debug routes.
+    if (path === "/api/languages" && request.method === "GET") return game.fetch(request, env as Env, ctx);
     const accountAction = request.method === "POST" && /^\/api\/auth\/(?:logout|delete)$/.test(path);
     if (!accountAction && !/^\/api\/(?:me|profile|progress|pool|duels|invites|friends|rooms|reports)(?:\/|$)/.test(path)) {
       return missing();

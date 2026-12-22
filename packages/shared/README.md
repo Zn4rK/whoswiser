@@ -8,7 +8,8 @@ Everything the server and every client must agree on. Plain TypeScript, consumed
 | `contract.ts` | zod schemas for every HTTP and WebSocket payload, plus the `routes` table |
 | `taxonomy.ts`, `categories.ts` | the categories (id, Swedish and English name), copied from `questions/taxonomy.json` by `npm run categories`; older category names and what replaced them |
 | `questions.ts`, `bank.ts` | question schema, validation, the active Swedish bank |
-| `language.ts`, `translations.ts` | the languages, the question language of a request, and the translated texts |
+| `language.ts`, `translations.ts`, `international.ts` | question language, translated texts and international sets |
+| `conflicts.ts` | bidirectional exclusions for questions that give each other away |
 | `select.ts` | category choices, round selection (unseen first, mixed scope, never quarantined), fixed pool sets |
 | `slots.ts` | one player's attempt at one question: option order, clock, verdict |
 | `duel.ts` | duel rules: turn order, reveal, answer, timeouts, forfeits, per-player view |
@@ -34,24 +35,24 @@ Two rules shape the payloads:
 
 ## Languages
 
-A question is an id. Its text exists in one or more languages, always with the options in the same order. The game
-stores only ids, option positions and seeds, so two players can get the same question, one in Swedish and one in
-English, and their answers, scores and statistics are the same thing.
+A question has a single id, answer index and canonical option order across languages.
+Duels shuffle options per player. Soffquiz stores a shared permutation so each colour and
+letter refers to the same answer across phones and the TV.
 
 - The client sends `X-Question-Language: en` with its requests. Without it the player gets Swedish. The server ignores
   `Accept-Language`: many Swedes have their phone in English. `GET /api/languages` lists the choices.
-- **Which questions** are drawn follows everyone who may play them. A Swedish duel uses the whole Swedish bank. A duel
-  with an English player draws only questions that exist in both languages. While the opponent is unknown, the round is
-  drawn from the shared ones.
+- A duel between Swedish players uses the whole Swedish bank. Until an opponent joins or if anyone
+  chooses English, rounds use the international selection. This requires a current translation,
+  global scope and the [editorial checks](../../questions/README.md#languages).
 - **Which text** a player sees follows that player. In Soffquiz the TV shows the host's language and a guest may
   pick another one when joining.
-- Pool sets are shared by all languages. An English player is offered the sets where every question is translated, and
-  is ranked against everyone who played that set. The daily quiz always works in every language.
+- The English catalog reuses rankings for identical sets and adds `en-` tickets for extra sets.
+  New daily quizzes use the international selection. Older games keep their original questions
+  and display Swedish where a translated text is unavailable.
 - Category names on the wire stay Swedish. They are keys; `categories.ts` has the English names.
 
-To add a language, add its texts (see [`questions/README.md`](../../questions/README.md#languages)) and one entry in
-`LANGUAGES` and one in `translations.ts`. No game rule changes. The texts are part of the Worker upload,
-about 3 MB per language. Two languages make a 12 MB upload, and [the limit](https://developers.cloudflare.com/workers/platform/limits/#worker-size) is 64 MB.
+Run `node scripts/e2e-language.mjs` from the repository root with a built website and the local
+Worker running to test the Swedish TV and English phone, including a reconnect.
 
 ## Duel rules in one paragraph
 
@@ -130,10 +131,14 @@ A set that contains a quarantined question is skipped.
 `POST /api/pool/next` takes `{ "category": "Geografi" }` (the Swedish name, the id or an older name), or nothing for the mixed sets, and
 `GET /api/pool` returns how many sets exist and are finished, mixed and per category.
 
-The live sets are stored in `questions/pool-layout.sv.json` and exposed as `catalogSv` from
-`@whoswiser/shared/pools`. `npm run questions` calls `growPoolLayout`, which only appends sets
-of questions that are in none yet. Existing sets keep their ids and questions. A set whose
-question has left the bank is no longer offered, and its number stays taken.
+The layouts in `questions/pool-layout.{sv,en}.json` back `catalogSv` and `catalogEn`.
+`npm run questions` appends new sets. A retired set keeps its number and history.
+`retired.sv.json` supplies archived texts for past results and compatible runs already
+in progress. Keep these records when replacing a bank.
+
+An `avoid_with` link blocks the pair in either order. The graph covers earlier rounds
+even after a player changes language. New fixed sets can swap questions to repair conflicts.
+Existing sets with a conflict are withdrawn from play and keep their original ids.
 
 ## Scope balance
 
@@ -156,5 +161,3 @@ npm test -w @whoswiser/shared
   discrimination, and the guessing floor is fixed at 0.25.
 - Thresholds (quarantine, suspicion, label cut-offs) are first guesses to tune on real data.
 - Seen-question history is an exact id set, not the Bloom filter from the design document.
-- Only question texts are translated. Buttons, error messages and category names in the clients are Swedish.
-- `avoid_with` (questions that give each other away) is in the bank but not read by the selection yet.

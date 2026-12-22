@@ -1,0 +1,29 @@
+{
+  "localSources": [
+    "Alfons Åberg",
+    "Astrid Lindgren",
+    "Astrid Lindgren Memorial Award",
+    "Barnen i Bullerbyn",
+    "Brio",
+    "Britt-Mari lättar sitt hjärta",
+    "Bröderna Lejonhjärta",
+    "Emil i Lönneberga",
+    "Ingrid Vang Nyman",
+    "Karlsson på taket",
+    "Linnea i målarens trädgård",
+    "Lotta på Bråkmakargatan",
+    "Madicken",
+    "Mio, min Mio",
+    "Mästerdetektiven Blomkvist",
+    "Nils Holgerssons underbara resa genom Sverige",
+    "Pettson och Findus",
+    "Pippi Långstrump",
+    "Rasmus på luffen",
+    "Ronja rövardotter",
+    "Villa Villekulla"
+  ],
+  "exclude": {
+    "varb-0171": "English duplicate of fdne-0087 on European warning signs",
+    "spee-0145": "English duplicate of vard-0167 on Ouija boards"
+  }
+}

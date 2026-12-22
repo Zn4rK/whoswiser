@@ -2,9 +2,10 @@ import { env, exports } from "cloudflare:workers";
 import { evictDurableObject, runInDurableObject } from "cloudflare:test";
 import { expect, it } from "vitest";
 import {
-  POOL_SET_SIZE, ProgressSchema, type AnswerResult, type DuelView, type PoolResult, type QuestionView,
+  newPoolRun, POOL_SET_SIZE, ProgressSchema, type AnswerResult, type DuelView, type PoolResult, type QuestionView,
 } from "@whoswiser/shared";
-import { catalog } from "../src/catalog";
+import { catalog, resumable } from "../src/catalog";
+import { retired } from "@whoswiser/shared/pools";
 import { canRevealDaily, stockholmDate } from "../src/daily";
 import { directoryStub, setStub, userStub } from "../src/env";
 import { Player } from "./client";
@@ -123,4 +124,20 @@ it("counts each finished duel once from the player's seat, even beyond the home 
   expect((await home(a)).rivals).toEqual([{ id: b.id, wins: 1, draws: 1, losses: 1 }]);
   await user.forgetDuel("next");
   expect((await home(a)).rivals[0]?.losses).toBe(0);
+});
+
+it("finishes a pre-upgrade Swedish run without opening its retired ticket to new players", async () => {
+  const active = await Player.guest("Bea");
+  const set = retired.find(s => resumable(s.id, "sv"))!;
+  const path = "/pool/sets/" + set.id + "/reveal";
+  expect((await active.raw("POST", path)).status).toBe(404);
+  await runInDurableObject(setStub(env, set.id), (_, ctx) => {
+    ctx.storage.sql.exec("INSERT INTO runs (user_id, run) VALUES (?, ?)", active.id, JSON.stringify(newPoolRun(set, active.id)));
+  });
+  const user = userStub(env, active.id);
+  await user.startPoolSet(set.id);
+  expect((await home(active)).resume?.setId).toBe(set.id);
+  expect((await user.progress("en"))?.resume).toBeNull();
+  expect((await active.raw("POST", path)).status).toBe(200);
+  expect(catalog.byId.has(set.id)).toBe(false);
 });

@@ -178,7 +178,10 @@ export class RoomDO extends SqliteDurableObject<Env> {
   }
 
   private broadcast(room: Room, view: RoomView, allGuests: boolean) {
-    const snapshot = roomPersonalView(room, view);
+    // An English guest can trigger a broadcast in a Swedish room (and vice versa).
+    // Always start with the TV text and order, never the sender's translated question.
+    const snapshot = view.language === roomLanguage(room)
+      ? roomPersonalView(room, view) : roomView(room, view.serverNow);
     const screen = JSON.stringify(snapshot);
     // Both receive live counts. Only a verified host may see their own locked answer.
     const player = room.players.find((p) => p.ticket === room.host);
