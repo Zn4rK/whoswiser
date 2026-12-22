@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.eagerpatch.whoswiser",
+      "sha256_cert_fingerprints": [
+        "1A:39:30:FF:26:B1:E8:86:BA:C3:56:D5:BA:5A:AE:C4:72:C3:BC:EB:49:C7:BB:37:4A:DC:F3:01:05:79:70:6F"
+      ]
+    }
+  }
+]
