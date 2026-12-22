@@ -1,7 +1,7 @@
 import { env } from "cloudflare:workers";
 import { evictDurableObject, runDurableObjectAlarm, runInDurableObject } from "cloudflare:test";
-import { poolSets, type AnswerResult, type DuelView, type PoolResult, type QuestionView, type RoomView } from "@whoswiser/shared";
-import { bankSv } from "@whoswiser/shared/bank";
+import { type AnswerResult, type DuelView, type PoolResult, type QuestionView, type RoomView } from "@whoswiser/shared";
+import { catalogSv } from "@whoswiser/shared/pools";
 import { expect, it } from "vitest";
 import { directoryStub, duelStub, ladderStub, roomStub, setStub, statsStub, userStub } from "../src/env";
 import { Player } from "./client";
@@ -55,7 +55,7 @@ it("invalidates the profile immediately and resumes cleaning shared matches and 
 it("removes finished and unfinished runs, private notes and rankings while preserving other players' data", async () => {
   const anna = await Player.signUp("Anna");
   const bo = await Player.signUp("Bo");
-  const sets = poolSets(bankSv);
+  const sets = catalogSv.mixed;
   const set = sets.at(-3)!;
   const partial = sets.at(-4)!;
   const questionId = set.questionIds[0]!;

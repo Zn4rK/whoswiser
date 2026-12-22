@@ -3,7 +3,6 @@ import { describe, expect, it } from "vitest";
 import {
   AdminQuestionSchema,
   AnswerResultSchema,
-  poolSets,
   ProfileViewSchema,
   type AdminQuestion,
   type AnswerResult,
@@ -11,10 +10,11 @@ import {
   type QuestionView,
 } from "@whoswiser/shared";
 import { bankSv } from "@whoswiser/shared/bank";
+import { catalogSv } from "@whoswiser/shared/pools";
 import { Player } from "./client";
 
 // The last set: nothing else in the test suite plays it, so its statistics are ours alone.
-const set = poolSets(bankSv).at(-1)!;
+const set = catalogSv.mixed.at(-1)!;
 const ADMIN = { Authorization: "Bearer dev-only-admin-token" };
 
 /** Answers the next question of the set with the shown option `choice`. */

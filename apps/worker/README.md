@@ -21,7 +21,7 @@ and the frozen list of questions separately, so a vote or answer only updates on
 ## Question data at startup
 
 Wrangler runs `scripts/pack-bank.ts` before local development and deployment.
-It validates the shared bank, generates the same fixed pool sets, and writes
+It validates the shared bank, packs the stored pool sets, and writes
 the sets, ID index and individual question rows to three private text modules
 under `.generated/`. The Worker loads them on demand without a storage request.
 A pool reveal parses just the matching question. Duels and rooms can still

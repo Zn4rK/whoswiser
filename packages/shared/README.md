@@ -108,7 +108,10 @@ A set that contains a quarantined question is skipped.
 `POST /api/pool/next` takes `{ "category": "Geografi" }` (the Swedish name, the id or an older name), or nothing for the mixed sets, and
 `GET /api/pool` returns how many sets exist and are finished, mixed and per category.
 
-The layout is deterministic for a given bank and changes when the bank changes.
+The live sets are stored in `questions/pool-layout.sv.json` and exposed as `catalogSv` from
+`@whoswiser/shared/pools`. `npm run questions` calls `growPoolLayout`, which only appends sets
+of questions that are in none yet. Existing sets keep their ids and questions. A set whose
+question has left the bank is no longer offered, and its number stays taken.
 
 ## Scope balance
 
@@ -127,9 +130,6 @@ npm test -w @whoswiser/shared
 
 ## Known gaps
 
-- Pool sets are a seeded shuffle of the bank cut into tens. If the bank changes, the sets
-  change while their ids stay the same, which invalidates earlier results for those ids.
-  Production should store curated sets.
 - The rating update is Elo-style, not a fitted IRT model: there is no per-question
   discrimination, and the guessing floor is fixed at 0.25.
 - Thresholds (quarantine, suspicion, label cut-offs) are first guesses to tune on real data.

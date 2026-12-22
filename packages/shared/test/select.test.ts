@@ -5,7 +5,8 @@ import { isLocal, loadBank, type Question } from "../src/questions";
 import { createRng } from "../src/rng";
 import { answeredCount, newPoolRun, planNextSet, poolOverview } from "../src/pool";
 import { categorySlug } from "../src/categories";
-import { categoryPoolSets, nextPoolSet, poolCatalog, poolSets, selectRound } from "../src/select";
+import { categoryPoolSets, growPoolLayout, layoutCatalog, nextPoolSet, poolCatalog, poolSets, selectRound, type PoolLayout } from "../src/select";
+import realLayout from "../src/questions/pool-layout.sv.json";
 
 /** One category; the first `locals` questions are Swedish or Nordic. */
 function scoped(total: number, locals: number, category = "Cat"): Question[] {
@@ -175,5 +176,37 @@ describe("category sets", () => {
   it("gives every category of the real bank at least one set", () => {
     const real = poolCatalog(bankSv);
     for (const [category, sets] of real.categories) expect(sets.length, category).toBeGreaterThanOrEqual(1);
+  });
+});
+
+describe("stored pool layout", () => {
+  const empty = { mixed: [], categories: {} };
+  const small = loadBank(scoped(40, 10));
+  const grown = loadBank([...scoped(40, 10), ...scoped(30, 10).map((q) => ({ ...q, id: `new-${q.id}` }))]);
+
+  it("starts out identical to the derived sets", () => {
+    expect([...layoutCatalog(small, growPoolLayout(small, empty)).byId]).toEqual([...poolCatalog(small).byId]);
+  });
+
+  it("only appends sets of unused questions when the bank grows", () => {
+    const before = growPoolLayout(small, empty);
+    const after = growPoolLayout(grown, before);
+    expect(after.mixed.slice(0, before.mixed.length)).toEqual(before.mixed);
+    expect(after.mixed.length).toBeGreaterThan(before.mixed.length);
+    expect(new Set(after.mixed.flat()).size).toBe(after.mixed.flat().length);
+    expect(growPoolLayout(grown, after)).toEqual(after);
+  });
+
+  it("retires a set whose question has left the bank without renumbering the rest", () => {
+    const layout = growPoolLayout(small, empty);
+    const gone = layout.mixed[0]![0]!;
+    const catalog = layoutCatalog(loadBank(small.all.filter((q) => q.id !== gone)), layout);
+    expect(catalog.byId.has("s001")).toBe(false);
+    expect(catalog.byId.get("s002")!.questionIds).toEqual(layout.mixed[1]);
+  });
+
+  it("covers the real bank", () => {
+    const layout = realLayout as PoolLayout;
+    expect(growPoolLayout(bankSv, layout), "run npm run questions").toEqual(layout);
   });
 });

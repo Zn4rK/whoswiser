@@ -442,7 +442,7 @@ Wikipedia source and a verbatim evidence passage that a script verifies, and eac
 second model. The pipeline lives in `questions/`. Refresh the app bank with:
 
 ```sh
-npm run questions -- path/to/sv.json   # default: questions/sv.json, else the seed
+npm run questions -- path/to/sv.json   # default: questions/sv.json, else the seed; also adds pool sets
 npm run categories                     # after a change to questions/taxonomy.json
 npm test                               # validates the schema and that a duel and a pool set can be filled
 ```
@@ -476,8 +476,8 @@ Names from older banks ("Djur och natur", "Film & TV", …) are mapped to their 
   are also 5 % of the attempts quarantine a question until a reviewer clears it.
 - **Category sets.** Every category has its own fixed sets of ten next to the mixed ones.
   A player gets the unplayed set with the fewest questions they have already seen.
-  Swapping `questions/sv.json` and rebuilding is all a bigger bank needs, but the set
-  layout is derived from the bank, so it changes when the bank does (see Known gaps).
+  The sets are stored in `pool-layout.sv.json`. `npm run questions` appends sets for new
+  questions and leaves existing ones alone, so rankings and history survive a bigger bank.
 - **Mixed scope.** Rounds and pool sets aim for about a third Swedish or Nordic questions.
 - **Rankings.** Pool rankings count only real, finished runs.
 
@@ -512,6 +512,4 @@ choose a browser executable and `SOFFQUIZ_SCREENSHOTS` to capture a playthrough.
 ## Known gaps
 
 Identities are tied to the device or browser. There are no push notifications, ads,
-purchases or review UI. Review endpoints return JSON. Pool sets are derived from the
-bank. If the bank grows, a set ID can point to different questions while retaining old
-rankings and play history. Persist these sets before changing a live ranked season.
+purchases or review UI. Review endpoints return JSON.

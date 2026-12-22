@@ -94,7 +94,7 @@ export interface PoolSet {
  * with global ones, so every set gets the mix its source allows and none ends
  * up all-Swedish unless the source is.
  */
-function buildSets(questions: readonly Question[], seed: string, category: string | null, size: number): PoolSet[] {
+function buildSets(questions: readonly Question[], seed: string, category: string | null, size: number, offset = 0): PoolSet[] {
   const rng = createRng(seed);
   const all = shuffled(questions, rng);
   const count = Math.floor(all.length / size);
@@ -109,16 +109,18 @@ function buildSets(questions: readonly Question[], seed: string, category: strin
   let next = 0;
   return groups.map((group, i) => {
     while (group.length < size) group.push(fill[next++]!);
-    const number = i + 1;
-    const serial = String(number).padStart(3, "0");
-    return { id: category === null ? `s${serial}` : `${categoryIdOf(category)}-${serial}`, number, category, questionIds: shuffled(group, rng).map((q) => q.id) };
+    return numberedSet(category, offset + i + 1, shuffled(group, rng).map((q) => q.id));
   });
 }
 
+function numberedSet(category: string | null, number: number, questionIds: string[]): PoolSet {
+  const serial = String(number).padStart(3, "0");
+  return { id: category === null ? `s${serial}` : `${categoryIdOf(category)}-${serial}`, number, category, questionIds };
+}
+
 /**
- * The mixed sets ("Blandat"), derived from the whole bank so the Worker and the
- * local backend agree. The layout changes when the bank changes; production
- * would store curated sets instead.
+ * The mixed sets ("Blandat") of a bank without a stored layout. Production uses
+ * `layoutCatalog`, whose sets survive changes to the bank.
  */
 export const poolSets = (bank: Bank, size = POOL_SET_SIZE): PoolSet[] => buildSets(bank.all, "pool-v2", null, size);
 
@@ -134,10 +136,52 @@ export interface PoolCatalog {
 
 /** Every pool set there is: the mixed ones and each category's. A question is in one mixed set and one category set. */
 export function poolCatalog(bank: Bank, size = POOL_SET_SIZE): PoolCatalog {
-  const mixed = poolSets(bank, size);
-  const categories = new Map(bank.categories.map((category) => [category, categoryPoolSets(bank, category, size)]));
+  return toCatalog(poolSets(bank, size), new Map(bank.categories.map((category) => [category, categoryPoolSets(bank, category, size)])));
+}
+
+function toCatalog(mixed: PoolSet[], categories: Map<string, PoolSet[]>): PoolCatalog {
   const byId = new Map([mixed, ...categories.values()].flat().map((set) => [set.id, set]));
   return { mixed, categories, byId };
+}
+
+/**
+ * The stored sets: question ids per set, in order, for the mixed sets and per
+ * category id. A set's number is its position + 1, so the lists are append-only.
+ */
+export interface PoolLayout {
+  mixed: string[][];
+  categories: Record<string, string[][]>;
+}
+
+/**
+ * Appends sets made of the questions the layout does not use yet. Existing sets
+ * keep their ids and questions, and with them their rankings and history. An
+ * empty layout gets the same sets as `poolCatalog`.
+ */
+export function growPoolLayout(bank: Bank, layout: PoolLayout, size = POOL_SET_SIZE): PoolLayout {
+  const grow = (questions: readonly Question[], sets: string[][], seed: string, category: string | null): string[][] => {
+    const used = new Set(sets.flat());
+    const fresh = questions.filter((q) => !used.has(q.id));
+    const built = buildSets(fresh, sets.length ? `${seed}:from-${sets.length}` : seed, category, size, sets.length);
+    return [...sets, ...built.map((set) => set.questionIds)];
+  };
+  const categories = { ...layout.categories };
+  for (const category of bank.categories) {
+    const id = categoryIdOf(category);
+    categories[id] = grow(bank.byCategory.get(category) ?? [], categories[id] ?? [], `pool-v2:${category}`, category);
+  }
+  return { mixed: grow(bank.all, layout.mixed, "pool-v2", null), categories };
+}
+
+/** The catalog of a stored layout. A set with a question that has left the bank is no longer offered; its number stays taken. */
+export function layoutCatalog(bank: Bank, layout: PoolLayout): PoolCatalog {
+  const sets = (category: string | null, lists: string[][]) => lists
+    .map((questionIds, i) => numberedSet(category, i + 1, questionIds))
+    .filter((set) => set.questionIds.every((id) => bank.byId.has(id)));
+  return toCatalog(
+    sets(null, layout.mixed),
+    new Map(bank.categories.map((category) => [category, sets(category, layout.categories[categoryIdOf(category)] ?? [])])),
+  );
 }
 
 /** The sets for a category (Swedish name, id or an older name), or the mixed ones for null. Undefined for an unknown category. */
