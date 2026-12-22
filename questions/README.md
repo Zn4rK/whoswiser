@@ -20,8 +20,9 @@ enrich/             category and metadata overlays for the first-round questions
 sources/            frozen text of every source article fetched from the live Wikipedia API
 bank/<category>.jsonl  store of record, built by tools/bank.py (active and dropped, with checks)
 sv.json             active questions for the app (built)
+translations/       one file per language: heading, question, options and explanation for each question id
 dist/questions.sqlite  the same as a queryable database with full-text search (built, not committed)
-tools/              wiki.py, corpus.py, dupcheck.py, bank.py, blindq.py, merge.py, snapshot.py
+tools/              translate.py, wiki.py, corpus.py, dupcheck.py, bank.py, blindq.py, merge.py, snapshot.py
 ```
 
 ## The checks
@@ -56,6 +57,26 @@ Building the local corpus once (about 3 GB, 20 minutes): download
 `svwiki-20251215-cirrussearch-content.json.gz` from dumps.wikimedia.org and run
 `python3 tools/corpus.py build <file>`. Wikipedia rate-limits shared IPs, so live fetches go one at a
 time and honour `Retry-After`.
+
+## Languages
+
+Swedish is the source language. `translations/<language>.jsonl` holds the other languages, one line per question id
+with the options **in the same order as in `sv.json`**, so an id and an option number mean the same thing everywhere.
+Evidence, difficulty, category, source and all other metadata live only on the Swedish question.
+
+```sh
+python3 tools/translate.py status            # how many are translated and how many are waiting
+python3 tools/translate.py todo en           # new questions, and those whose Swedish text changed
+python3 tools/translate.py merge en new.jsonl
+```
+
+Each translation carries `of`, a fingerprint of the Swedish text it was made from. If the Swedish question, options, key
+or explanation changes, the old translation is left out of the game until someone redoes it. A line with `skip` says why
+a question does not work in that language. Questions with `scope: se` or `english_ok: false` are not translated.
+
+To add a language: translate what `todo <language> --all` or `todo <language>` lists, merge it, add the language to `LANGUAGES` in
+`packages/shared/src/language.ts` and `translations.ts`, and run `npm run questions`. Then check it blind: let someone answer the translated
+questions without the key. That finds mistranslations, options that became synonyms, and headings that give the answer away.
 
 ## Rules in short
 

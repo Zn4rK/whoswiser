@@ -2,11 +2,12 @@
 // The layout is append-only, so rankings and play history keep pointing at the same questions.
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { bankSv } from "@whoswiser/shared/bank";
+import { existsEverywhere } from "@whoswiser/shared/translations";
 import { growPoolLayout, type PoolLayout } from "@whoswiser/shared";
 
 const file = new URL("../packages/shared/src/questions/pool-layout.sv.json", import.meta.url);
 const old: PoolLayout = existsSync(file) ? JSON.parse(readFileSync(file, "utf8")) : { mixed: [], categories: {} };
-const next = growPoolLayout(bankSv, old);
+const next = growPoolLayout(bankSv, old, existsEverywhere);
 
 // One set per line, so a diff shows exactly which sets were added.
 const list = (sets: string[][]) => `[\n${sets.map((set) => JSON.stringify(set)).join(",\n")}\n]`;

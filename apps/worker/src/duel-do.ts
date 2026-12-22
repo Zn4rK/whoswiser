@@ -4,24 +4,28 @@ import {
   GameError,
   isPending,
   joinDuel,
+  languageOf,
   mustGet,
   newDuel,
   pickCategory,
   revealQuestion,
+  roundLanguages,
   seatOf,
+  setLanguage,
   settle,
   viewFor,
   type AnswerRequest,
   type DuelState,
   type DuelView,
   type InviteInfo,
+  type Language,
   type PickCategoryResult,
   type QuestionView,
   type Seat,
   type ServerMessage,
   type User,
 } from "@whoswiser/shared";
-import { bankSv } from "./catalog";
+import { bankIn, bankSv, sharedBank } from "./catalog";
 import { directoryStub, duelStub, socialStub, userStub, type Env } from "./env";
 import { answerResponse, peekStats, recordAnswer } from "./record";
 import { attempt, type Result } from "./result";
@@ -51,13 +55,14 @@ export class DuelDO extends SqliteDurableObject<Env> {
     this.ctx.setWebSocketAutoResponse(new WebSocketRequestResponsePair('{"type":"ping"}', '{"type":"pong"}'));
   }
 
-  async create(id: string, code: string, players: User[], friendLink?: string): Promise<DuelView> {
+  async create(id: string, code: string, players: User[], friendLink?: string, languages: (Language | null)[] = []): Promise<DuelView> {
     const now = Date.now();
     this.state = newDuel(id, code, players[0]!, now);
     if (friendLink) this.state.friendLink = friendLink;
     if (players[1]) joinDuel(this.state, players[1], now);
+    languages.forEach((language, seat) => { if (language) setLanguage(this.state!, seat as Seat, language); });
     await this.commit();
-    return viewFor(this.state, 0, bankSv);
+    return this.viewOf(this.state, 0);
   }
 
   /** Clear both indexes before discarding the only copy of their addresses. Safe to retry. */
@@ -106,22 +111,26 @@ export class DuelDO extends SqliteDurableObject<Env> {
     });
   }
 
-  async join(user: User): Promise<Result<DuelView>> {
+  async join(user: User, language: Language): Promise<Result<DuelView>> {
     if (!await this.hostActive() || !await this.permits(user.id)) return unknownDuel;
     return this.mutate((state) => {
       joinDuel(state, user, Date.now());
-      return viewFor(state, this.seat(user.id), bankSv);
+      const seat = this.seat(user.id);
+      setLanguage(state, seat, language);
+      return this.viewOf(state, seat);
     });
   }
 
-  async view(userId: string): Promise<Result<DuelView>> {
+  async view(userId: string, language?: Language): Promise<Result<DuelView>> {
     const seat = attempt(() => this.seat(userId));
     if (!seat.ok) return seat;
+    const changed = language !== undefined && setLanguage(this.loaded(), seat.value, language);
     if (settle(this.loaded(), bankSv, Date.now())) await this.commit();
-    return attempt(() => viewFor(this.loaded(), seat.value, bankSv));
+    else if (changed) await this.commit(false, false);
+    return attempt(() => this.viewOf(this.loaded(), seat.value));
   }
 
-  async pick(userId: string, category: string, open = false): Promise<Result<PickCategoryResult>> {
+  async pick(userId: string, category: string, language: Language, open = false): Promise<Result<PickCategoryResult>> {
     if (!this.state) return unknownDuel;
     const [seenLists, quarantined] = await Promise.all([
       Promise.all(this.loaded().players.map((p) => userStub(this.env, p.id).seen())),
@@ -131,27 +140,33 @@ export class DuelDO extends SqliteDurableObject<Env> {
     const result = await this.mutate((state) => {
       const seat = this.seat(userId);
       const now = Date.now();
-      picked = pickCategory(state, seat, category, bankSv, new Set(seenLists.flat()), now, new Set(quarantined));
-      const question = open && revealQuestion(state, seat, bankSv, now, "pick");
-      const view = viewFor(state, seat, bankSv);
+      setLanguage(state, seat, language);
+      // Both players answer the same questions, so draw only what each of them can read.
+      picked = pickCategory(state, seat, category, sharedBank(roundLanguages(state)), new Set(seenLists.flat()), now, new Set(quarantined));
+      const question = open && revealQuestion(state, seat, bankIn(language), now, "pick");
+      const view = this.viewOf(state, seat);
       return question ? { ...view, question } : view;
     });
     if (result.ok) this.ctx.waitUntil(userStub(this.env, userId).addSeen(picked));
     return result;
   }
 
-  async reveal(userId: string): Promise<Result<QuestionView>> {
-    return this.mutate((state) => revealQuestion(state, this.seat(userId), bankSv, Date.now()), false);
+  async reveal(userId: string, language: Language): Promise<Result<QuestionView>> {
+    return this.mutate((state) => {
+      const seat = this.seat(userId);
+      setLanguage(state, seat, language);
+      return revealQuestion(state, seat, bankIn(language), Date.now());
+    }, false);
   }
 
-  async answer(userId: string, request: AnswerRequest, stream = false): Promise<Result<Response>> {
+  async answer(userId: string, request: AnswerRequest, language: Language, stream = false): Promise<Result<Response>> {
     if (!this.state) return unknownDuel;
     const slotOf = () => {
       const seat = seatOf(this.loaded(), userId);
       return seat === null ? undefined : this.loaded().rounds[request.round]?.slots[seat][request.index];
     };
     const fresh = isPending(slotOf());
-    const result = await this.mutate((state) => answerQuestion(state, this.seat(userId), request, bankSv, Date.now()));
+    const result = await this.mutate((state) => answerQuestion(state, this.seat(userId), request, bankIn(language), Date.now()));
     if (!result.ok) return result;
     if (!this.state) return unknownDuel;
     const round = this.loaded().rounds[request.round]!;
@@ -179,7 +194,8 @@ export class DuelDO extends SqliteDurableObject<Env> {
       const newCode = await directoryStub(this.env).claim(newId);
       const challenger = state.players[seat.value]!;
       const opponent = state.players[seat.value === 0 ? 1 : 0]!;
-      await duelStub(this.env, newId).create(newId, newCode, [challenger, opponent], state.friendLink);
+      await duelStub(this.env, newId).create(newId, newCode, [challenger, opponent], state.friendLink,
+        [languageOf(state, seat.value), languageOf(state, seat.value === 0 ? 1 : 0)]);
       state.rematchId = newId;
       state.updatedAt = Date.now();
       await this.commit();
@@ -217,6 +233,11 @@ export class DuelDO extends SqliteDurableObject<Env> {
     return this.state;
   }
 
+  /** The duel as this player sees it, in their own question language. */
+  private viewOf(state: DuelState, seat: Seat): DuelView {
+    return viewFor(state, seat, bankIn(languageOf(state, seat)));
+  }
+
   private seat(userId: string): Seat {
     const seat = seatOf(this.loaded(), userId);
     if (seat === null) throw new GameError("not_found", "Not a player in this duel");
@@ -238,7 +259,7 @@ export class DuelDO extends SqliteDurableObject<Env> {
     this.sql.exec("INSERT OR REPLACE INTO duel (id, state) VALUES (1, ?)", JSON.stringify(state));
     if (reschedule) await this.schedule();
     if (!notify || this.state !== state) return;
-    await Promise.all(state.players.map((p, i) => userStub(this.env, p.id).putDuel(viewFor(state, i as Seat, bankSv))));
+    await Promise.all(state.players.map((p, i) => userStub(this.env, p.id).putDuel(this.viewOf(state, i as Seat))));
     const message: ServerMessage = { type: "changed", duelId: state.id };
     for (const ws of this.ctx.getWebSockets()) ws.send(JSON.stringify(message));
   }

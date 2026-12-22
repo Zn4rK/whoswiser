@@ -23,15 +23,24 @@ export const QuestionSchema = z.object({
 });
 export type Question = z.infer<typeof QuestionSchema>;
 
+/** What it takes to draw a question. Selection never reads the text, so a Worker can keep these in memory and look the text up by id. */
+export type QuestionInfo = Pick<Question, "id" | "category" | "difficulty" | "scope">;
+
 /** Swedish and Nordic questions count as local; a question without a scope counts as global. */
-export const isLocal = (q: Question) => q.scope === "se" || q.scope === "nordic";
+export const isLocal = (q: Pick<Question, "scope">) => q.scope === "se" || q.scope === "nordic";
 
 export interface Bank {
-  all: readonly Question[];
+  all: readonly QuestionInfo[];
   byId: Pick<ReadonlyMap<string, Question>, "get" | "has">;
   /** Swedish names, sorted for a Swedish reader. */
   categories: readonly string[];
   /** Every category's questions, in bank order. */
+  byCategory: ReadonlyMap<string, readonly QuestionInfo[]>;
+}
+
+/** A bank read from JSON, with every text at hand. */
+export interface LoadedBank extends Bank {
+  all: readonly Question[];
   byCategory: ReadonlyMap<string, readonly Question[]>;
 }
 
@@ -72,7 +81,7 @@ function quickQuestion(row: unknown): Question | null {
 }
 
 /** Validates raw JSON and indexes it. Throws on schema errors, duplicate ids or duplicate options. */
-export function loadBank(raw: unknown): Bank {
+export function loadBank(raw: unknown): LoadedBank {
   if (!Array.isArray(raw) || raw.length === 0) z.array(QuestionSchema).min(1).parse(raw);
   const all = (raw as unknown[]).map((row, i) => {
     const quick = quickQuestion(row);

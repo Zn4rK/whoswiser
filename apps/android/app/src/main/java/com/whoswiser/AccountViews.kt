@@ -194,6 +194,7 @@ internal fun ProfileAccount(game: Game) {
                     }
                 }
             }
+            QuestionLanguagePicker(game::languages)
             GameplayAudioToggle()
             ServerSettings(game)
         }

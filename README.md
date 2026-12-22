@@ -24,6 +24,13 @@ provides guest controls and a display. Use native build 0.5.0 or later for accou
 Players can start as guests in Soffquiz and Mot alla, then save their current profile
 from the app. Account deletion is available in Profile and [on the web](https://whoswiser.com/account/delete).
 
+### Question languages
+
+Every question has one id and the same option order in every language. Two players can get the same
+question, one in Swedish and one in English. Players choose **Frågornas språk** in the account settings,
+and Soffquiz guests choose it when they join. [How it works](packages/shared/README.md#languages) ·
+[Adding a language](questions/README.md#languages)
+
 ### Daily quiz and progress
 
 [Today’s result](screens/native/android-daily.png) · [Collection](screens/native/android-collection.png) · [TV podium](screens/native/tv-results.png) · [Shared victory on iPhone](screens/native/ios-results.png)

@@ -90,5 +90,10 @@ Working at scale: there is no need to keep your whole question list in context. 
   enjoy round a table, then find the source. Keep the explanation for the surprising detail.
 - **Explanations are required** with `explanation_evidence` (see above). Write them together with the question,
   while you have the article open.
+- **No joke options.** The full review of 38,800 questions removed many questions where one or two options were
+  silly, from another era or of another kind than the rest. Every option should tempt somebody.
+- **The answer must not stand out.** It should not be the longest option, the only precise one, or repeat a word
+  from the question. Read the four options without the question: can you guess? Then rewrite them.
+- **Check who else fits.** The most common real fault was a second option that is also right, or right in some sources.
 - **The heading must not give the answer away.** Players see `topic` above the question. Name the subject area
   ("Tyska regioner"), never the answer or a clue to it ("Bayerskt" when the answer is Bayern).

@@ -8,6 +8,7 @@ import {
   toStatsView,
   type AdminQuestion,
   type AnswerSample,
+  type Language,
   type Question,
   type QuestionStats,
   type QuestionStatsView,
@@ -30,6 +31,7 @@ export class StatsDO extends SqliteDurableObject<Env> {
     ]] },
     "0002_notes_by_question": { chunks: [["CREATE INDEX IF NOT EXISTS notes_by_question ON report_notes (question_id, at DESC)"]] },
     "0003_note_author": { chunks: [["ALTER TABLE report_notes ADD COLUMN user_id TEXT"]] },
+    "0004_note_language": { chunks: [["ALTER TABLE report_notes ADD COLUMN language TEXT"]] },
   };
 
   constructor(ctx: DurableObjectState, env: Env) {
@@ -49,13 +51,13 @@ export class StatsDO extends SqliteDurableObject<Env> {
     return toStatsView(this.load(questionId), false);
   }
 
-  async report(questionId: string, reason: ReportReason, note: string, userId: string): Promise<void> {
+  async report(questionId: string, reason: ReportReason, note: string, userId: string, language: Language): Promise<void> {
     if (note && !await userStub(this.env, userId).profile()) return;
     const stats = this.load(questionId);
     const was = stats.quarantined;
     recordReport(stats, reason);
     this.save(questionId, stats);
-    if (note) this.sql.exec("INSERT INTO report_notes (question_id, reason, note, at, user_id) VALUES (?, ?, ?, ?, ?)", questionId, reason, note, Date.now(), userId);
+    if (note) this.sql.exec("INSERT INTO report_notes (question_id, reason, note, at, user_id, language) VALUES (?, ?, ?, ?, ?, ?)", questionId, reason, note, Date.now(), userId, language);
     if (stats.quarantined && !was) await directoryStub(this.env).setQuarantined(questionId, true);
   }
 
@@ -103,8 +105,8 @@ export class StatsDO extends SqliteDurableObject<Env> {
 
   private notes(questionId: string): ReportNote[] {
     return this.sql
-      .exec<{ reason: ReportReason; note: string; at: number }>("SELECT reason, note, at FROM report_notes WHERE question_id = ? ORDER BY at DESC LIMIT 50", questionId)
+      .exec<{ reason: ReportReason; note: string; at: number; language: string | null }>("SELECT reason, note, at, language FROM report_notes WHERE question_id = ? ORDER BY at DESC LIMIT 50", questionId)
       .toArray()
-      .map((row) => ({ reason: row.reason, note: row.note, at: row.at }));
+      .map(({ language, ...row }) => ({ ...row, ...(language && { language }) }));
   }
 }

@@ -169,6 +169,8 @@ class Game(app: Application) : AndroidViewModel(app) {
         show(Screen.Welcome)
     }
 
+    internal suspend fun languages() = api.languages()
+
     suspend fun loadProviders() {
         if (checkingProviders) return
         val origin = api.origin

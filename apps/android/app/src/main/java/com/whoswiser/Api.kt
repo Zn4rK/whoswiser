@@ -67,6 +67,7 @@ internal fun RoomVote.payload(game: Int) = buildJsonObject {
 
 class Api(context: Context) {
     private val settings = context.getSharedPreferences("settings", Context.MODE_PRIVATE)
+    init { QuestionLanguage.load(settings) }
     var origin: String = if (BuildConfig.DEBUG) {
         settings.getString("origin", null)?.takeIf(::validOrigin) ?: BuildConfig.ORIGIN
     } else BuildConfig.ORIGIN
@@ -113,6 +114,9 @@ class Api(context: Context) {
         if (!linking && e.code == "unauthorized") throw ApiError("auth_failed")
         throw e
     }
+
+    internal suspend fun languages(): List<LanguageChoice> =
+        request("languages", null, authenticated = false) { wire.decodeFromString<List<LanguageChoice>>(it) }
 
     internal suspend fun providers(): Providers =
         request("auth/providers", null, authenticated = false) { wire.decodeFromString<Providers>(it) }
@@ -163,6 +167,7 @@ internal suspend fun <T> exchange(
         http.instanceFollowRedirects = false
         http.useCaches = false
         http.setRequestProperty("X-WhosWiser-Client", "android")
+        http.setRequestProperty(QuestionLanguage.HEADER, QuestionLanguage.current)
         http.connectTimeout = 7000
         http.readTimeout = 10000
         if (bearer != null) http.setRequestProperty("Authorization", "Bearer $bearer")

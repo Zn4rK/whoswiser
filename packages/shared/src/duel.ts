@@ -6,6 +6,7 @@ import { canonicalCategory } from "./categories";
 import { DUEL_ROUNDS, QUESTIONS_PER_ROUND, TURN_TIME_MS } from "./config";
 import type { AnswerRequest, AnswerResult, DuelView, QuestionView, Seat, User } from "./contract";
 import { GameError } from "./errors";
+import { ALL_LANGUAGES, SOURCE_LANGUAGE, type Language } from "./language";
 import { mustGet, type Bank } from "./questions";
 import { createRng } from "./rng";
 import { categoryChoices, selectRound } from "./select";
@@ -30,6 +31,8 @@ export interface DuelState {
   deadline: number | null;
   forfeitBy: Seat | null;
   rematchId: string | null;
+  /** Question language per seat. Missing in duels from before there was a choice, and until a seat is taken. */
+  languages?: (Language | null)[];
 }
 
 export interface Turn {
@@ -76,6 +79,21 @@ export const seatOf = (state: DuelState, userId: string): Seat | null => {
   return index === 0 || index === 1 ? index : null;
 };
 
+export const languageOf = (state: DuelState, seat: Seat): Language => state.languages?.[seat] ?? SOURCE_LANGUAGE;
+
+/** Remembers which language a player reads. Returns true when it changed. */
+export function setLanguage(state: DuelState, seat: Seat, language: Language): boolean {
+  if (languageOf(state, seat) === language && state.languages?.[seat]) return false;
+  const languages = [state.languages?.[0] ?? null, state.languages?.[1] ?? null];
+  languages[seat] = language;
+  state.languages = languages;
+  return true;
+}
+
+/** The languages a new round must exist in: both players' own, or every language while the opponent is unknown. */
+export const roundLanguages = (state: DuelState): readonly Language[] =>
+  state.players.length < 2 ? ALL_LANGUAGES : [...new Set([languageOf(state, 0), languageOf(state, 1)])];
+
 export function usedQuestionIds(state: DuelState): Set<string> {
   return new Set(state.rounds.flatMap((r) => r.questionIds));
 }
@@ -108,7 +126,7 @@ export function offeredCategories(state: DuelState, bank: Bank, round: number): 
   return categoryChoices(bank, usedQuestionIds(state), previous && canonicalCategory(previous), createRng(`${state.id}:categories:${round}`));
 }
 
-/** Starts a round. `seen` is every question id either player has had before; `blocked` are quarantined ids. */
+/** Starts a round from `bank`, which must hold questions both players can read. `seen` is every question id either player has had before; `blocked` are quarantined ids. */
 export function pickCategory(
   state: DuelState,
   seat: Seat,

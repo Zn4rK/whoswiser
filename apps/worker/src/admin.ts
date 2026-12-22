@@ -4,6 +4,8 @@ export interface ReportNote {
   reason: ReportReason;
   note: string;
   at: number;
+  /** The language the player saw the question in. */
+  language?: string;
 }
 
 /** A question's statistics as a reviewer sees them, key and all. */

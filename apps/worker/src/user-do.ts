@@ -6,6 +6,7 @@ import {
   newSkillRow,
   POOL_SET_SIZE,
   type DuelView,
+  type Language,
   type ProfileView,
   type Progress,
   type ReportRequest,
@@ -14,7 +15,7 @@ import {
   type SkillRow,
   type User,
 } from "@whoswiser/shared";
-import { bankSv, catalog } from "./catalog";
+import { bankSv, catalog, catalogIn } from "./catalog";
 import { stockholmDate } from "./daily";
 import { directoryStub, duelStub, ladderStub, roomStub, setStub, statsStub, type Env } from "./env";
 import { attempt, type Result } from "./result";
@@ -205,14 +206,14 @@ export class UserDO extends SqliteDurableObject<Env> {
       record?.score ?? -1, record?.timeMs ?? 0, setId);
   }
 
-  private async latestRun(userId: string): Promise<Progress["resume"]> {
+  private async latestRun(userId: string, language: Language): Promise<Progress["resume"]> {
     const pending = this.sql.exec<{ id: string; answered: number | null }>(`
       SELECT set_id AS id, answered FROM pool_started WHERE set_id NOT LIKE 'daily-%'
       ORDER BY COALESCE(active_at, started_at) DESC, rowid DESC`).toArray();
     if (!pending.length) return null;
     const blocked = new Set(await directoryStub(this.env).quarantined());
     for (const run of pending) {
-      const set = catalog.byId.get(run.id);
+      const set = catalogIn(language).byId.get(run.id);
       if (!set || set.questionIds.some(id => blocked.has(id))) continue;
       const answered = run.answered ?? await setStub(this.env, run.id).progress(run.id, userId);
       if (answered >= set.questionIds.length) continue;
@@ -222,14 +223,14 @@ export class UserDO extends SqliteDurableObject<Env> {
   }
 
   /** The home only needs aggregate stats, never question history, a ladder read or a room. */
-  async progress(): Promise<Progress | null> {
+  async progress(language: Language): Promise<Progress | null> {
     const user = this.profile();
     if (!user) return null;
     const missing = this.sql.exec<{ id: string }>(
       "SELECT set_id AS id FROM pool_played WHERE score IS NULL LIMIT 1",
     ).toArray()[0];
     if (missing) await this.restoreScore(user.id, missing.id);
-    const resume = await this.latestRun(user.id);
+    const resume = await this.latestRun(user.id, language);
     if (!this.profile()) return null;
     const totals = this.sql.exec<{ answered: number; correct: number }>(
       "SELECT COALESCE(SUM(answers), 0) AS answered, COALESCE(SUM(correct), 0) AS correct FROM skills",

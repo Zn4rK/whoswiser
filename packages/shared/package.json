@@ -8,7 +8,8 @@
   "exports": {
     ".": "./src/index.ts",
     "./bank": "./src/bank.ts",
-    "./pools": "./src/pools.ts"
+    "./pools": "./src/pools.ts",
+    "./translations": "./src/translations.ts"
   },
   "scripts": {
     "test": "vitest run",

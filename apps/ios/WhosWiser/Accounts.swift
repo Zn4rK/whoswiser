@@ -376,6 +376,7 @@ struct AccountPanel: View {
                         .font(.gameBody).lineSpacing(2).foregroundStyle(Color.muted)
                     ProviderChoices()
                 }
+                QuestionLanguagePicker()
                 GameplayAudioToggle()
                 Divider()
                 if provider != nil {
@@ -470,6 +471,25 @@ struct AccountGate: View {
                 }.accessibilityIdentifier("test-account")
             }
             #endif
+        }
+    }
+}
+
+struct QuestionLanguagePicker: View {
+    @AppStorage(QuestionLanguage.key) private var language = QuestionLanguage.standard
+    @State private var languages = QuestionLanguage.builtIn
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: Space.item) {
+            Text("Frågornas språk").font(.gameLabel(16))
+            Picker("Frågornas språk", selection: $language) {
+                ForEach(languages) { Text($0.name).tag($0.id) }
+            }
+            .pickerStyle(.segmented).labelsHidden()
+            .accessibilityIdentifier("question-language")
+        }
+        .task {
+            if let list: [QuestionLanguage] = try? await API(token: nil).get("languages"), !list.isEmpty { languages = list }
         }
     }
 }

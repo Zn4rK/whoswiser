@@ -20,6 +20,20 @@ enum Settings {
     static var isLoopback: Bool { ["127.0.0.1", "localhost", "::1"].contains(origin.host) }
 }
 
+/// The language of questions, answers and explanations. The rest of the app stays in Swedish.
+/// The Worker picks the text per player, so opponents can read the same question in different languages.
+struct QuestionLanguage: Decodable, Hashable, Identifiable {
+    let id: String
+    let name: String
+
+    static let key = "questionLanguage"
+    static let header = "X-Question-Language"
+    static let standard = "sv"
+    /// Shown until the Worker's own list has loaded, or when it can't be reached.
+    static let builtIn = [QuestionLanguage(id: "sv", name: "Svenska"), QuestionLanguage(id: "en", name: "English")]
+    static var current: String { UserDefaults.standard.string(forKey: key) ?? standard }
+}
+
 struct Failure: LocalizedError {
     let code: String
     init(_ code: String) { self.code = code }
@@ -225,6 +239,7 @@ struct API {
         var request = URLRequest(url: endpoint, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 12)
         request.httpMethod = body == nil ? "GET" : "POST"
         request.setValue("ios", forHTTPHeaderField: "X-WhosWiser-Client")
+        request.setValue(QuestionLanguage.current, forHTTPHeaderField: QuestionLanguage.header)
         request.httpBody = body
         if body != nil { request.setValue("application/json", forHTTPHeaderField: "Content-Type") }
         if let token { request.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization") }

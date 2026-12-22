@@ -18,6 +18,8 @@ import {
   RoomVoteRequestSchema,
   GameError,
   HTTP_STATUS,
+  LANGUAGE_HEADER,
+  parseLanguage,
   PickCategoryRequestSchema,
   ReportRequestSchema,
   planNextSet,
@@ -25,6 +27,7 @@ import {
   PoolStartRequestSchema,
   SignUpRequestSchema,
   type ErrorCode,
+  type Language,
   type PoolNext,
   type Session,
   type User,
@@ -33,7 +36,7 @@ import { friends, moderation } from "./social-api";
 import { identity } from "./identity";
 export { AccountDO } from "./account-do";
 import { authenticate, signToken, verifyToken, type Viewer } from "./auth";
-import { catalog } from "./catalog";
+import { catalog, catalogIn, languageList } from "./catalog";
 import { directoryStub, duelStub, roomStub, setStub, STATS_SHARDS, statsShard, statsStub, userStub, type Env } from "./env";
 import { unwrap } from "./result";
 import { ANSWER_STREAM } from "./record";
@@ -47,7 +50,7 @@ export { DuelDO } from "./duel-do";
 export { SetDO } from "./set-do";
 export { UserDO } from "./user-do";
 
-type App = { Bindings: Env; Variables: { userId: string; viewer: Viewer } };
+type App = { Bindings: Env; Variables: { userId: string; viewer: Viewer; language: Language } };
 const fail = (code: ErrorCode, message: string = code) => Response.json({ error: { code, message } }, { status: HTTP_STATUS[code] });
 
 const app = new Hono<App>().basePath("/api");
@@ -68,6 +71,17 @@ app.use("*", bodyLimit({
 app.use("*", async (c, next) => {
   if (!c.env.AUTH_SECRET) return c.json({ error: { code: "bad_request", message: "Missing server configuration" } }, 503);
   await next();
+});
+
+/** Each request says which language this player reads. Apps without the setting get Swedish. */
+app.use("*", async (c, next) => {
+  c.set("language", parseLanguage(c.req.header(LANGUAGE_HEADER)));
+  await next();
+});
+
+app.get("/languages", (c) => {
+  c.header("Cache-Control", "public, max-age=3600");
+  return c.json(languageList());
 });
 
 app.route("/auth", identity);
@@ -148,7 +162,7 @@ app.get("/rooms/:code", async (c) => {
 app.post("/rooms/:code/join", async (c) => {
   const ticket = RoomTicketSchema.parse(c.req.header("X-Room-Ticket"));
   const { name } = SignUpRequestSchema.parse(await c.req.json());
-  return c.json(await unwrap(roomStub(c.env, RoomCodeSchema.parse(c.req.param("code"))).join(ticket, name)));
+  return c.json(await unwrap(roomStub(c.env, RoomCodeSchema.parse(c.req.param("code"))).join(ticket, name, c.req.header(LANGUAGE_HEADER) ? c.var.language : undefined)));
 });
 
 app.post("/rooms/:code/leave", async (c) => {
@@ -227,7 +241,7 @@ app.on("POST", ["/rooms", "/rooms/"], async (c) => {
   const [host, blocked] = await Promise.all([me(c), directoryStub(c.env).quarantined()]);
   for (let attempt = 0; attempt < 5; attempt++) {
     const code = randomCode(CODE_ALPHABET, 6, () => crypto.getRandomValues(new Uint32Array(1))[0]! / 2 ** 32);
-    const room = await roomStub(c.env, code).create(code, host.id, blocked, play ? host.name : undefined);
+    const room = await roomStub(c.env, code).create(code, host.id, blocked, c.var.language, play ? host.name : undefined);
     if (!room) continue;
     if (!await userStub(c.env, host.id).trackRoom(code)) {
       await roomStub(c.env, code).erase(host.id);
@@ -277,24 +291,24 @@ app.use("/invites/:code/join", requireAccount);
 app.post("/duels", async (c) => {
   const id = crypto.randomUUID();
   const code = await directoryStub(c.env).claim(id);
-  return c.json(await duelStub(c.env, id).create(id, code, [await me(c)]));
+  return c.json(await duelStub(c.env, id).create(id, code, [await me(c)], undefined, [c.var.language]));
 });
 
-app.get("/duels/:id", async (c) => c.json(await unwrap(duelStub(c.env, c.req.param("id")).view(c.var.userId))));
+app.get("/duels/:id", async (c) => c.json(await unwrap(duelStub(c.env, c.req.param("id")).view(c.var.userId, c.var.language))));
 
 app.post("/duels/:id/category", async (c) => {
   const { category, open } = PickCategoryRequestSchema.parse(await c.req.json());
-  const picked = await unwrap(duelStub(c.env, c.req.param("id")).pick(c.var.userId, category, open));
+  const picked = await unwrap(duelStub(c.env, c.req.param("id")).pick(c.var.userId, category, c.var.language, open));
   // The slot clock already ran during the commit and RPC back to this Worker.
   if (picked.question) picked.question.serverNow = Math.max(picked.question.serverNow, Date.now());
   return c.json(picked);
 });
 
-app.post("/duels/:id/reveal", async (c) => c.json(await unwrap(duelStub(c.env, c.req.param("id")).reveal(c.var.userId))));
+app.post("/duels/:id/reveal", async (c) => c.json(await unwrap(duelStub(c.env, c.req.param("id")).reveal(c.var.userId, c.var.language))));
 
 app.post("/duels/:id/answer", async (c) => {
   const request = AnswerRequestSchema.parse(await c.req.json());
-  return unwrap(duelStub(c.env, c.req.param("id")).answer(c.var.userId, request, c.req.header("Accept") === ANSWER_STREAM));
+  return unwrap(duelStub(c.env, c.req.param("id")).answer(c.var.userId, request, c.var.language, c.req.header("Accept") === ANSWER_STREAM));
 });
 
 app.post("/duels/:id/rematch", async (c) => {
@@ -310,20 +324,20 @@ app.get("/duels/:id/ws", async (c) => {
 
 app.post("/invites/:code/join", async (c) => {
   const duelId = await duelIdFor(c.env, c.req.param("code"));
-  return c.json(await unwrap(duelStub(c.env, duelId).join(await me(c))));
+  return c.json(await unwrap(duelStub(c.env, duelId).join(await me(c), c.var.language)));
 });
 
 app.post("/reports", async (c) => {
   const request = ReportRequestSchema.parse(await c.req.json());
   const result = await unwrap(userStub(c.env, c.var.userId).report(request));
-  if (result.accepted) await statsStub(c.env, request.questionId).report(request.questionId, request.reason, request.note ?? "", c.var.userId);
+  if (result.accepted) await statsStub(c.env, request.questionId).report(request.questionId, request.reason, request.note ?? "", c.var.userId, c.var.language);
   return c.json(result);
 });
 
 app.get("/profile", async (c) => c.json(await userStub(c.env, c.var.userId).profileView()));
 
 app.get("/progress", async (c) => {
-  const progress = await userStub(c.env, c.var.userId).progress();
+  const progress = await userStub(c.env, c.var.userId).progress(c.var.language);
   if (!progress) throw new GameError("unauthorized");
   c.header("Cache-Control", "private, no-store");
   return c.json(progress);
@@ -333,14 +347,15 @@ app.get("/pool", async (c) => {
   const { userId } = c.var;
   const state = await userStub(c.env, userId).poolSets();
   const played = new Set(state.played);
-  const overview = poolOverview(catalog, played);
+  const sets = catalogIn(c.var.language);
+  const overview = poolOverview(sets, played);
   const pending = state.started.filter(id => !played.has(id) && catalog.byId.get(id)?.category === null);
   if (pending.length) {
     // Reuse the same quarantine and ordering rules as /pool/next. The player's
     // seen-question history only breaks ties between sets they haven't begun.
     const started = new Set(pending);
     const blocked = new Set(await directoryStub(c.env).quarantined());
-    const { ticket } = planNextSet(catalog, null, { played, started, blocked }, () => 0);
+    const { ticket } = planNextSet(sets, null, { played, started, blocked }, () => 0);
     if (ticket && started.has(ticket.setId)) {
       const answered = await setStub(c.env, ticket.setId).progress(ticket.setId, userId);
       if (answered < ticket.questionCount) overview.resumeMixed = { ...ticket, answered };
@@ -359,7 +374,7 @@ app.post("/pool/next", async (c) => {
     userStub(c.env, c.var.userId).poolState().then(value => { record("progress", reads); return value; }),
     directoryStub(c.env).quarantined().then(value => { record("quarantine", reads); return value; }),
   ]);
-  const plan = planNextSet(catalog, category, {
+  const plan = planNextSet(catalogIn(c.var.language), category, {
     played: new Set(state.played), started: new Set(state.started),
     seen: new Set(state.seen), blocked: new Set(quarantined),
   }, () => 0);
@@ -368,7 +383,7 @@ app.post("/pool/next", async (c) => {
     const { setId } = plan.ticket;
     const set = setStub(c.env, setId);
     if (open) {
-      plan.question = await unwrap(set.reveal(setId, c.var.userId, "pick"));
+      plan.question = await unwrap(set.reveal(setId, c.var.userId, c.var.language, "pick"));
       plan.question.serverNow = Math.max(plan.question.serverNow, Date.now());
       plan.ticket.answered = plan.question.index;
     } else {
@@ -381,18 +396,18 @@ app.post("/pool/next", async (c) => {
 
 app.post("/pool/sets/:id/reveal", async (c) => {
   const id = c.req.param("id");
-  return c.json(await unwrap(setStub(c.env, id).reveal(id, c.var.userId)));
+  return c.json(await unwrap(setStub(c.env, id).reveal(id, c.var.userId, c.var.language)));
 });
 
 app.post("/pool/sets/:id/answer", async (c) => {
   const id = c.req.param("id");
   const request = AnswerRequestSchema.parse(await c.req.json());
-  return unwrap(setStub(c.env, id).answer(id, c.var.userId, request, c.req.header("Accept") === ANSWER_STREAM));
+  return unwrap(setStub(c.env, id).answer(id, c.var.userId, request, c.var.language, c.req.header("Accept") === ANSWER_STREAM));
 });
 
 app.get("/pool/sets/:id/result", async (c) => {
   const id = c.req.param("id");
-  return c.json(await unwrap(setStub(c.env, id).result(id, c.var.userId)));
+  return c.json(await unwrap(setStub(c.env, id).result(id, c.var.userId, c.var.language)));
 });
 
 export default app;

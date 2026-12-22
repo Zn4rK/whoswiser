@@ -1,15 +1,19 @@
 import { SqliteDurableObject } from "durable-db/db";
 import {
   ANSWER_TIME_MS, advanceRoom, cancelRoom, createRoom, GameError, joinRoom, rematchRoom, removeRoomGuest, roomAnswer,
-  RoomCommandSchema, roomPersonalView, roomView, setHostParticipation, voteRoom,
-  type Room, type RoomDeparture, type RoomView, type User, type RoomVote,
+  parseLanguage, roomLanguage, roomLanguages, RoomCommandSchema, roomPersonalView, roomView, setHostParticipation, voteRoom,
+  type Bank, type Language, type Room, type RoomDeparture, type RoomView, type User, type RoomVote,
 } from "@whoswiser/shared";
-import { bankSv } from "./catalog";
+import { bankIn, sharedBank } from "./catalog";
 import { verifyToken } from "./auth";
 import { directoryStub, userStub, type Env } from "./env";
 import { attempt, type Result } from "./result";
 
 interface Seat { ticket?: string; host?: string }
+
+/** Draws what everybody in the room can read, with the text for the TV. */
+const textsOf = (room: Room): Bank => ({ ...pick(sharedBank(roomLanguages(room))), byId: bankIn(roomLanguage(room)).byId });
+const pick = ({ all, categories, byCategory }: Bank) => ({ all, categories, byCategory });
 
 /** One writer per code. Hibernation preserves socket attachments, SQLite preserves the game. */
 export class RoomDO extends SqliteDurableObject<Env> {
@@ -53,12 +57,13 @@ export class RoomDO extends SqliteDurableObject<Env> {
     this.room = room;
   }
 
-  async create(code: string, host: string, blocked: string[], playingName?: string): Promise<RoomView | null> {
+  async create(code: string, host: string, blocked: string[], language: Language, playingName?: string): Promise<RoomView | null> {
     return this.ctx.blockConcurrencyWhile(async () => {
       if (this.room || this.disposed) return null;
       await this.ensureMigrations();
       const now = Date.now();
-      const room = createRoom(code, host, bankSv, new Set(blocked), Math.random, now);
+      const room = createRoom(code, host, bankIn(language), new Set(blocked), Math.random, now);
+      room.language = language;
       if (playingName !== undefined) joinRoom(room, host, playingName);
       this.save(room);
       await this.ctx.storage.setAlarm(room.expiresAt);
@@ -76,14 +81,14 @@ export class RoomDO extends SqliteDurableObject<Env> {
     return attempt(() => {
       const room = this.loaded(now);
       if (ticket && ticket !== room.host && this.departureCode(ticket)) throw new GameError("unauthorized");
-      return roomView(room, now, ticket);
+      return roomView(room, now, ticket, bankIn);
     });
   }
 
-  join(ticket: string, name: string) {
+  join(ticket: string, name: string, language?: Language) {
     return this.move(ticket, (room) => {
       if (this.departureCode(ticket)) throw new GameError("unauthorized");
-      return joinRoom(room, ticket, name);
+      return joinRoom(room, ticket, name, language);
     });
   }
 
@@ -100,7 +105,7 @@ export class RoomDO extends SqliteDurableObject<Env> {
       && (actor === active.host || actor === active.players[0]!.ticket);
     const blocked = redraw ? await directoryStub(this.env).quarantined() : [];
     return this.move(actor, (room, now) => {
-      const ticket = removeRoomGuest(room, actor, action, bankSv, new Set(blocked), Math.random, now);
+      const ticket = removeRoomGuest(room, actor, action, bankIn(roomLanguage(room)), new Set(blocked), Math.random, now);
       const code = action.type === "kick" ? 4003 : 4002;
       this.sql.exec("INSERT INTO room_departures VALUES (?, ?)", ticket, code);
       for (const ws of this.ctx.getWebSockets("guest")) {
@@ -120,11 +125,11 @@ export class RoomDO extends SqliteDurableObject<Env> {
   }
 
   rematch(host: string, game: number, blocked: string[]) {
-    return this.move(host, (room, now) => rematchRoom(room, host, game, bankSv, new Set(blocked), Math.random, now));
+    return this.move(host, (room, now) => rematchRoom(room, host, game, bankIn(roomLanguage(room)), new Set(blocked), Math.random, now));
   }
 
   cancel(host: string, game: number, blocked: string[]) {
-    return this.move(host, (room, now) => cancelRoom(room, host, game, bankSv, new Set(blocked), Math.random, now));
+    return this.move(host, (room, now) => cancelRoom(room, host, game, bankIn(roomLanguage(room)), new Set(blocked), Math.random, now));
   }
 
   vote(ticket: string, vote: RoomVote, game: number) {
@@ -137,7 +142,7 @@ export class RoomDO extends SqliteDurableObject<Env> {
 
   next(host: string, index: number, game: number) {
     return this.move(host, (room, now) => {
-      advanceRoom(room, host, index, now, { bank: bankSv, rng: Math.random });
+      advanceRoom(room, host, index, now, { bank: textsOf(room), rng: Math.random });
       return true;
     }, game);
   }
@@ -150,7 +155,7 @@ export class RoomDO extends SqliteDurableObject<Env> {
       if (game !== undefined && game !== (room.game ?? 1)) throw new GameError("wrong_question");
       const previousIndex = room.index;
       const changed = update(room, now);
-      const view = roomView(room, now, ticket);
+      const view = roomView(room, now, ticket, bankIn);
       if (changed) {
         this.save(room);
         // Only a new question needs a deadline. An early reveal is immediate.
@@ -190,7 +195,7 @@ export class RoomDO extends SqliteDurableObject<Env> {
       const ticket = (ws.deserializeAttachment() as Seat).ticket;
       if (!ticket) continue; // wait for the identification frame
       const me = guests.get(ticket);
-      this.send(ws, me ? JSON.stringify(roomPersonalView(room, snapshot, me)) : screen);
+      this.send(ws, me ? JSON.stringify(roomPersonalView(room, snapshot, me, bankIn)) : screen);
     }
   }
 
@@ -228,7 +233,7 @@ export class RoomDO extends SqliteDurableObject<Env> {
         if (code) return this.closeGuest(ws, code);
         ws.serializeAttachment({ ticket: command.ticket });
         const now = Date.now();
-        result = attempt(() => roomView(this.loaded(now), now, command.ticket));
+        result = attempt(() => roomView(this.loaded(now), now, command.ticket, bankIn));
         break;
       }
       case "next":
@@ -238,7 +243,7 @@ export class RoomDO extends SqliteDurableObject<Env> {
         break;
       case "join":
         if (!seat.ticket) return fail("unauthorized");
-        result = this.join(seat.ticket, command.name);
+        result = this.join(seat.ticket, command.name, command.language === undefined ? undefined : parseLanguage(command.language));
         break;
       case "vote": {
         const ticket = seat.host ?? seat.ticket;

@@ -1,5 +1,5 @@
 import { Fragment, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
-import type { RoomView } from "@whoswiser/shared";
+import { LANGUAGES, type RoomView } from "@whoswiser/shared";
 import { invitationQR } from "./qr";
 import { wordmark } from "../ui/brand";
 import { arrow, FeatureHeading } from "../ui/playroom";
@@ -31,8 +31,8 @@ export const Intro = ({ children, tv, code, lobby, ticket }: {
     <div className="sofa-card">{children}</div>
   </section>;
 
-export function Entry({ label, submit, send, code = false, pending = false }: {
-  label: string; submit: string; send: (text: string) => void; code?: boolean; pending?: boolean;
+export function Entry({ label, submit, send, code = false, pending = false, children }: {
+  label: string; submit: string; send: (text: string) => void; code?: boolean; pending?: boolean; children?: ReactNode;
 }) {
   const [value, setValue] = useState("");
   return <form className="sofa-form" aria-busy={pending} onSubmit={event => {
@@ -44,8 +44,19 @@ export function Entry({ label, submit, send, code = false, pending = false }: {
       autoCapitalize={code ? "characters" : "words"} spellCheck={false} enterKeyHint="go"
       placeholder={code ? "Sex tecken" : "Ditt namn"} value={value}
       onChange={event => setValue(code ? event.target.value.toUpperCase().replace(/\s/g, "") : event.target.value)} />
+    {children}
     <button className="sofa-cta" disabled={pending || !value.trim()}>{pending ? "Ansluter …" : <>{submit}{arrow}</>}</button>
   </form>;
+}
+
+/** A guest can read the questions in another language than the TV. Both get the same question and option order. */
+export function LanguageChoice({ value, onChange }: { value: string; onChange: (language: string) => void }) {
+  return <label className="sofa-language">Språk · Language
+    <select value={value} onChange={(event) => onChange(event.target.value)}>
+      <option value="">Som på tv:n</option>
+      {LANGUAGES.map(({ id, name }) => <option key={id} value={id} lang={id}>{name}</option>)}
+    </select>
+  </label>;
 }
 
 // Keep the same colour when the scoreboard changes order, including a reconnect.

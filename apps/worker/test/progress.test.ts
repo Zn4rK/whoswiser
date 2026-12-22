@@ -67,7 +67,7 @@ it("shares a private daily draw, keeps progress after eviction and ranks one ent
   });
   expect(await a.call("GET", "/pool")).toMatchObject({ mixed: { setsPlayed: 0 } });
   await userStub(env, a.id).erase(a.id);
-  expect(await userStub(env, a.id).progress()).toBeNull();
+  expect(await userStub(env, a.id).progress("sv")).toBeNull();
 });
 
 it("resumes the most recently played category and skips quarantined sets", async () => {

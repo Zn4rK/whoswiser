@@ -7,13 +7,14 @@ import { castSounds } from "./sound";
 import { MyVote } from "./ballot";
 import { GuestControls } from "./controls";
 import { listenForRoom } from "./cast";
-import { Board, Entry, Intro, Lobby, Stage } from "./views";
+import { Board, Entry, Intro, LanguageChoice, Lobby, Stage } from "./views";
 import { priorRun } from "./feedback";
 import { DisplayVisible } from "../ui/owl";
 import { TopicModels } from "../ui/topic-art";
 import { css } from "../../styled-system/css";
 
 const storage = safeStorage();
+const languageKey = "whoswiser:question-language";
 const ticketKey = (code: string) => "whoswiser:guest:" + code;
 function ticketFor(code: string) {
   const previous = RoomTicketSchema.safeParse(storage.get(ticketKey(code)));
@@ -78,6 +79,11 @@ export function Room({ root, mode, code: initial }: RoomProps) {
   const [castVisible, setCastVisible] = useState(true);
   const [notice, say] = useState("");
   const [pending, setPending] = useState<Move>();
+  const [language, setLanguage] = useState(() => storage.get(languageKey) ?? "");
+  const choose = (next: string) => {
+    storage.set(languageKey, next);
+    setLanguage(next);
+  };
   const awake = useRef<ReturnType<typeof tvWakeLock> | undefined>(undefined);
   const [sounds] = useState(() => receiver ? castSounds() : undefined);
   const active = useRef<Session | undefined>(undefined);
@@ -220,7 +226,9 @@ export function Room({ root, mode, code: initial }: RoomProps) {
     </Intro>;
   } else if (guest && !room.you && room.phase === "lobby") {
     content = <Intro code={code}>
-      <Entry pending={pending?.type === "join"} label="Vad heter du?" submit="Hoppa in" send={name => connection.current?.send({ type: "join", name })} />
+      <Entry pending={pending?.type === "join"} label="Vad heter du?" submit="Hoppa in" send={name => connection.current?.send({ type: "join", name, ...(language && { language }) })}>
+        <LanguageChoice value={language} onChange={choose} />
+      </Entry>
     </Intro>;
   } else if (room.phase === "finished") content = <Board room={room} tv={tv} />;
   else if (guest && !room.you) content = <Intro><p>Spelet har redan börjat.</p><a className="sofa-link" href="/play">Välj ett annat rum</a></Intro>;

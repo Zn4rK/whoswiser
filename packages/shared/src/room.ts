@@ -1,6 +1,7 @@
 import { ANSWER_TIME_MS, TOPIC_INTRO_MS } from "./config";
 import type { RoomAward, RoomView, RoomVote, User } from "./contract";
 import { GameError } from "./errors";
+import { SOURCE_LANGUAGE, type Language } from "./language";
 import { mustGet, type Bank, type Question } from "./questions";
 import { difficultyLabel, seedDifficulty } from "./rating";
 import { shuffled, type Rng } from "./rng";
@@ -13,6 +14,8 @@ interface Participant {
   /** Guests use 64 hex digits. Only a verified bearer can supply a host UUID. */
   ticket: string;
   name: string;
+  /** The question language on this player's own screen. The room's when missing. */
+  language?: Language;
   score: number;
   choice: number | null;
   vote?: RoomVote;
@@ -26,6 +29,8 @@ export interface Room {
   code: string;
   host: string;
   hostName?: string;
+  /** The question language on the TV and the host's phone. */
+  language?: Language;
   /** Rooms saved before rematches are still playing their first game. */
   game?: number;
   /** Distinguish a retried reset from a stale command for a different action. */
@@ -36,7 +41,10 @@ export interface Room {
   voting?: { categories: string[]; counts: number[]; maxCount: number; blocked: string[] };
   /** A snapshot keeps ongoing games stable across deployments. */
   questions: (Pick<Question, "category" | "question" | "topic" | "options" | "answer">
-    & Pick<RoomView, "details">)[];
+    & Pick<RoomView, "details"> & {
+      /** Finds the same question in a guest's language. Missing in rooms saved before there was a choice. */
+      id?: string; order?: number[];
+    })[];
   index: number;
   startsAt: number;
 }
@@ -63,7 +71,7 @@ function pickQuestions(bank: Bank, blocked: Set<string>, rng: Rng, count: number
     const q = mustGet(bank, id);
     const order = shuffled([0, 1, 2, 3], rng);
     return {
-      category: q.category, topic: q.topic, question: q.question,
+      id, order, category: q.category, topic: q.topic, question: q.question,
       options: order.map((i) => q.options[i]!), answer: order.indexOf(q.answer),
       details: {
         explanation: q.explanation ?? null, source: q.source ?? null,
@@ -122,7 +130,8 @@ function resetRoom(
   const fresh = createRoom(room.code, host, bank, blocked, rng, now);
   fresh.game = game + 1;
   fresh.lastReset = action;
-  fresh.players = room.players.map(({ name, ticket }) => ({ name, ticket, score: 0, choice: null }));
+  if (room.language) fresh.language = room.language;
+  fresh.players = room.players.map(({ name, ticket, language }) => ({ name, ticket, ...(language && { language }), score: 0, choice: null }));
   Object.assign(room, fresh);
   return true;
 }
@@ -134,12 +143,12 @@ function checkName(room: Room, ticket: string, name: string) {
   }
 }
 
-export function joinRoom(room: Room, ticket: string, name: string): boolean {
+export function joinRoom(room: Room, ticket: string, name: string, language?: Language): boolean {
   if (room.players.some((p) => p.ticket === ticket)) return false;
   if (room.index !== -1) throw new GameError("not_your_turn", "Spelet har redan börjat.");
   if (room.players.length >= 100) throw new GameError("duel_full", "Rummet är fullt.");
   checkName(room, ticket, name);
-  room.players.push({ ticket, name, score: 0, choice: null });
+  room.players.push({ ticket, name, ...(language && { language }), score: 0, choice: null });
   return true;
 }
 
@@ -203,6 +212,12 @@ export function voteRoom(room: Room, ticket: string, { categories, count }: Room
   }
   return true;
 }
+
+export const roomLanguage = (room: Room): Language => room.language ?? SOURCE_LANGUAGE;
+
+/** Every language somebody in the room reads. A draw must exist in all of them. */
+export const roomLanguages = (room: Room): Language[] =>
+  [...new Set([roomLanguage(room), ...room.players.flatMap((player) => player.language ?? [])])];
 
 /** Use the same result for the live preview and the final draw. */
 function tally(room: Room): Pick<RoomView, "total" | "voting"> {
@@ -272,7 +287,8 @@ export function advanceRoom(room: Room, host: string, index: number, now: number
   if (current === "lobby" && room.voting) {
     const { total, voting } = tally(room);
     const categories = voting!.leaders.map((entry) => entry.category).filter((name) => name !== MIXED_CATEGORY);
-    if (categories.length || total !== room.questions.length) {
+    // The first draw was made for the host's language alone.
+    if (categories.length || total !== room.questions.length || roomLanguages(room).length > 1) {
       if (!draw) throw new Error("Starting a voted room requires a question bank");
       room.questions = pickQuestions(draw.bank, new Set(room.voting.blocked), draw.rng, total, categories);
     }
@@ -295,8 +311,16 @@ export function advanceRoom(room: Room, host: string, index: number, now: number
 }
 
 /** Reuse the same sorted board for all screens without copying another player's answer. */
-export function roomPersonalView(room: Room, view: RoomView, me?: Participant): RoomView {
-  const q = room.questions[room.index];
+export function roomPersonalView(room: Room, view: RoomView, me?: Participant, bankIn?: (language: Language) => Bank): RoomView {
+  let q = room.questions[room.index];
+  // The view carries the room's language. A guest with another one gets the same question and option order in theirs.
+  const own = me?.ticket !== room.host && me?.language && me.language !== roomLanguage(room) && q?.id && q.order
+    ? bankIn?.(me.language).byId.get(q.id) : undefined;
+  if (own && q && view.question) {
+    const options = q.order!.map((i) => own.options[i]!);
+    q = { ...q, details: q.details && { ...q.details, explanation: own.explanation ?? null } };
+    view = { ...view, question: { ...view.question, topic: own.topic, question: own.question, options } };
+  }
   const { details: _private, yourElapsedMs: _time, voting, ...common } = view;
   return {
     ...common, you: me?.name ?? null, choice: me?.choice ?? null,
@@ -307,7 +331,7 @@ export function roomPersonalView(room: Room, view: RoomView, me?: Participant): 
   };
 }
 
-export function roomView(room: Room, now: number, ticket?: string): RoomView {
+export function roomView(room: Room, now: number, ticket?: string, bankIn?: (language: Language) => Bank): RoomView {
   const current = phase(room, now);
   const q = room.questions[room.index];
   const me = room.players.find((p) => p.ticket === ticket);
@@ -327,5 +351,5 @@ export function roomView(room: Room, now: number, ticket?: string): RoomView {
       timeLimitMs: ANSWER_TIME_MS, serverNow: now,
     } : null,
     correctChoice: current === "reveal" ? q!.answer : null,
-  }, me);
+  }, me, bankIn);
 }

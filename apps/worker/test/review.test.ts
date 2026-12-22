@@ -44,7 +44,7 @@ describe("answer statistics", () => {
     expect(last!.stats!.correctShare).toBeGreaterThanOrEqual(0);
     expect(last!.stats!.correctShare).toBeLessThanOrEqual(1);
     expect(["easy", "medium", "hard"]).toContain(last!.stats!.difficulty);
-  });
+  }, 20_000); // twenty sign-ups, each with a new set of Durable Objects
 
   it("also records duel answers", async () => {
     const anna = await Player.signUp("Anna");

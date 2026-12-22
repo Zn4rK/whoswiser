@@ -1,9 +1,9 @@
 import { answerQuestion, pickCategory, revealQuestion, turnOf, viewFor, type DuelState } from "../src/duel";
-import { loadBank, type Bank, type Question } from "../src/questions";
+import { loadBank, type Bank, type LoadedBank, type Question } from "../src/questions";
 import type { Seat } from "../src/contract";
 
 /** 8 categories × 6 questions; option 0 is always correct. */
-export function makeBank(categories = 8, perCategory = 6): Bank {
+export function makeBank(categories = 8, perCategory = 6): LoadedBank {
   const rows: Question[] = [];
   for (let c = 0; c < categories; c++)
     for (let i = 0; i < perCategory; i++)

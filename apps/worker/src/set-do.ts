@@ -11,6 +11,7 @@ import {
   newPoolRun,
   revealPoolQuestion,
   type AnswerRequest,
+  type Language,
   type PoolEntry,
   type PoolResult,
   type PoolRun,
@@ -18,7 +19,7 @@ import {
   type QuestionEntry,
   type QuestionView,
 } from "@whoswiser/shared";
-import { bankSv, catalog } from "./catalog";
+import { bankIn, bankSv, catalog } from "./catalog";
 import { canRevealDaily, drawDaily } from "./daily";
 import { directoryStub, userStub, type Env } from "./env";
 import { answerResponse, peekStats, recordAnswer } from "./record";
@@ -62,7 +63,7 @@ export class SetDO extends SqliteDurableObject<Env> {
     });
   }
 
-  async reveal(setId: string, userId: string, entry?: QuestionEntry): Promise<Result<QuestionView>> {
+  async reveal(setId: string, userId: string, language: Language, entry?: QuestionEntry): Promise<Result<QuestionView>> {
     const daily = setId.startsWith("daily-");
     if (daily && !this.ctx.storage.kv.get("daily") && canRevealDaily(setId, false, Date.now())) {
       // Pin the draw on the first reveal. The recheck after the RPC handles concurrent starts.
@@ -80,21 +81,21 @@ export class SetDO extends SqliteDurableObject<Env> {
         }));
       }
       try {
-        return revealPoolQuestion(run, set, bankSv, Date.now(), entry);
+        return revealPoolQuestion(run, set, bankIn(language), Date.now(), entry);
       } finally {
         this.save(set, run);
       }
     });
   }
 
-  async answer(setId: string, userId: string, request: AnswerRequest, stream = false): Promise<Result<Response>> {
+  async answer(setId: string, userId: string, request: AnswerRequest, language: Language, stream = false): Promise<Result<Response>> {
     let fresh = false;
     const result = attempt(() => {
       const set = this.set(setId);
       const run = this.run(userId);
       if (!run) throw new GameError("no_open_question");
       fresh = isPending(run.slots[request.index]);
-      const answered = answerPoolQuestion(run, set, request, bankSv, Date.now());
+      const answered = answerPoolQuestion(run, set, request, bankIn(language), Date.now());
       this.save(set, run);
       return { answered, slot: run.slots[request.index]! };
     });
@@ -107,7 +108,7 @@ export class SetDO extends SqliteDurableObject<Env> {
   }
 
   /** Only real, finished runs count. A player who is first is simply alone until others play. */
-  result(setId: string, userId: string): Result<PoolResult> {
+  result(setId: string, userId: string, language: Language): Result<PoolResult> {
     return attempt(() => {
       const set = this.set(setId);
       // Only a finished result unlocks the review. Keep standings available even without a saved run.
@@ -124,7 +125,7 @@ export class SetDO extends SqliteDurableObject<Env> {
       for (const r of this.sql.exec<{ idx: number; players: number }>("SELECT idx, players FROM question_right")) rightCounts[r.idx] = r.players;
       const ahead = this.sql.exec<{ n: number }>("SELECT COUNT(*) AS n FROM results WHERE score > ? OR (score = ? AND time_ms < ?)", mine.score, mine.score, mine.timeMs).one().n;
       const players = distribution.reduce((sum, n) => sum + n, 0);
-      return buildPoolResult(set, mine, { players, distribution, rightCounts, ahead }, bankSv, false, mySlots);
+      return buildPoolResult(set, mine, { players, distribution, rightCounts, ahead }, bankIn(language), false, mySlots);
     });
   }
 

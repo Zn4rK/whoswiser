@@ -10,7 +10,7 @@ by `tools/bank.py` and can always be regenerated.
 | Field | Type | Meaning |
 |---|---|---|
 | `id` | string | Stable id, `<writer>-<nnnn>`. Never reused. |
-| `lang` | `"sv"` | Language of `question`, `options`, `topic`, `explanation`. Translations will live in sibling records or an `i18n` map keyed by language. |
+| `lang` | `"sv"` | Language of `question`, `options`, `topic`, `explanation`. Translations are in `translations/<language>.jsonl` with the same id and option order (see README). |
 | `category` / `category_id` | string | Display name (Swedish) and stable id from `taxonomy.json`. |
 | `topic` | string | The short heading shown before the question ("rubrik"). |
 | `question` | string | One sentence, ends with "?". |

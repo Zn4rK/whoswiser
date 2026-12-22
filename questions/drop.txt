@@ -307,3 +307,1351 @@ mate-0216  # some knödel do contain meat
 flaf-0158  # same fact as flaa-0050
 filf-0121  # they met in Cannes in 1955, after the filming
 filf-0173  # the hall was a studio set inspired by Christ Church
+bard-0201  # quality review, leak: Tsatsiki är självklart en maträtt, inget att veta
+bard-0235  # quality review, wrong: osäker: tveksamt att Hans Peterson (debut senare) fick andrapriset i 1945 års Pippitävling
+bara-0180  # quality review, leak: Nils Holgersson ger direkt Selma Lagerlöf; 'varje år' kan dessutom vara inaktuellt
+barb-0507  # quality review, leak: 'förbundna ögon' pekar rakt på Blindbock
+bard-0151  # quality review, leak: Titeln Vilse i pannkakan avslöjar pannkakan
+barc-0119  # quality review, leak: Enda alternativet med Spider
+bard-0206  # quality review, leak: Knacka på ger dörrar direkt
+bara-0211  # quality review, leak: Blåbär finns i titeln och rubriken
+barc-0201  # quality review, leak: Rubriken Bokstavera och 'spelling' ger stavning
+barf-0085  # quality review, leak: Fågelskrämma säger själv att den håller fåglar borta
+bard-0203  # quality review, leak: En byggare använder grunkor till att bygga
+bare-0140  # quality review, leak: Spegellandet ger 'i en spegel'
+barf-0080  # quality review, leak: Buk betyder mage
+bard-0145  # quality review, leak: Valhall ger nordisk mytologi
+bare-0125  # quality review, leak: Gran i frågan, julgran i svaret
+bare-0113  # quality review, leak: Törnrosa ger törnhäck
+bare-0014  # quality review, leak: Oliver ger Oliver Twist
+barc-0207  # quality review, silly: Alla vet att man drar i ett rep; övriga alternativ absurda
+barc-0196  # quality review, leak: 'elevernas' ger Elevråd
+bara-0250  # quality review, leak: 'pojken och vargen' ger 'Vargen kommer'
+barc-0245  # quality review, leak: 'fritidsverksamhet' och rubriken ger Fritidsgård
+bard-0250  # quality review, leak: En gumma bor med sin gubbe
+barf-0012  # quality review, silly: Lång hals ger giraffen utan någon kunskap
+barc-0248  # quality review, leak: Z följer efter Y; ingen kunskap behövs
+barf-0047  # quality review, wrong: osäker: att strutarna först fylldes med sylt och grädde på utställningen 1904 verkar vara 
+barb-0704  # quality review, leak: Ägg ger äggulan, och barb-0140 säger det redan
+barf-0200  # quality review, silly: Självklart, och 'flaskans propeller' är ett skämt
+barf-0201  # quality review, leak: Ordet tidskapsel säger att den öppnas i framtiden
+bard-0243  # quality review, leak: Tsatsiki är en grekisk maträtt
+barf-0222  # quality review, leak: Crown betyder krona
+barf-0075  # quality review, leak: Skittles börjar på S
+barf-0238  # quality review, leak: Handdocka styrs med handen
+barf-0225  # quality review, silly: Alla vet att linjalen visar cm och mm; övriga absurda
+barf-0130  # quality review, ambiguous: Många svenska simskolor börjar med ryggsim eller crawl
+barf-0083  # quality review, silly: Självklart, och rätt svar är längst
+barf-0224  # quality review, silly: Pyjamasparty ger 'sover över'; övriga absurda
+barc-0178  # quality review, leak: 'tappa ägget' ger Ägg på sked
+barc-0179  # quality review, leak: Säcklöpning innehåller säck
+barc-0195  # quality review, leak: 'lek till en sång' ger Sånglek
+barb-0621  # quality review, leak: 'gömt sig' ger Kurragömma
+barf-0228  # quality review, silly: Självklart; övriga alternativ absurda
+barf-0147  # quality review, silly: Bara sandlådan är rimlig
+barf-0250  # quality review, silly: Bara fallskydd är rimligt
+barf-0051  # quality review, leak: 'smälla' ger Knallpulver
+barc-0246  # quality review, leak: Hornbook ger horn
+barf-0072  # quality review, leak: Kola ger Kolanötter
+barc-0250  # quality review, wrong: I romanen Kim anges ingen tidsgräns; han får titta hur länge han vill
+barc-0153  # quality review, leak: 'hänga gubbe' ger hängd gubbe
+bare-0006  # quality review, leak: Ringaren ger klocktornet
+barf-0114  # quality review, silly: Alla vet svaret; övriga är andra djurs ungar
+barf-0239  # quality review, silly: Tuppen gal; övriga alternativ absurda
+barf-0211  # quality review, silly: Propeller och segel är skämt; svaret självklart
+barf-0163  # quality review, leak: Nordens Ark ger Noas ark
+barc-0181  # quality review, leak: 'ramsa' och 'räkna ut' ger Räkneramsa
+bara-0034  # quality review, leak: Förnamnet Roald står i frågan: Roald Amundsen
+barf-0203  # quality review, leak: 'glansiga' ger Glansbilder
+barf-0204  # quality review, leak: 'filmstjärnor' ger Filmisar
+bard-0227  # quality review, leak: Pingo ger pingvin
+barc-0247  # quality review, leak: Det tyska ordet Realschule ger svaret Tyskland.
+barf-0144  # quality review, leak: Namnet ficklampa ger svaret och övriga alternativ är orimliga.
+barf-0198  # quality review, silly: Dyngbaggar ger direkt elefantbajset; övriga alternativ är orimliga och frågan är krånglig.
+barf-0158  # quality review, silly: Självklar fråga med orimliga alternativ.
+bare-0233  # quality review, leak: Namnet Aquaman ger havets djur.
+bare-0224  # quality review, leak: En joker är ett spelkort, så namnet ger svaret.
+barc-0136  # quality review, leak: London Bridge ger direkt Bro bro breja.
+barc-0161  # quality review, leak: Tonåren förklarar sig självt: tretton till nitton.
+bare-0098  # quality review, leak: En häxa flyger på kvast, svaret kräver ingen kunskap.
+barc-0216  # quality review, ambiguous: Romanen anger inte tydligt vilket hav ön ligger i.
+barc-0194  # quality review, leak: Visa i frågan och självförklarande ord gör svaret givet.
+djua-0223  # quality review, leak: 'Idisslare' i frågan ger svaret.
+djud-0097  # quality review, leak: 'Dygnets mörka timmar' förklarar ordet nattaktiv.
+djua-0208  # quality review, leak: Allätare förklarar sig självt.
+djuf-0206  # quality review, silly: Mjölk är självklart och övriga alternativ orimliga.
+nat-0081  # quality review, leak: Grodornas i frågan ger Grodyngel.
+djuc-0221  # quality review, leak: Tamhäst ger Vildhäst utan kunskap.
+djuc-0222  # quality review, leak: Tamget ger Vildget utan kunskap.
+djuc-0203  # quality review, leak: Meddelanden ger Brevduva direkt.
+djud-0087  # quality review, leak: 'Andas luft' ger Lungfiskar.
+djud-0015  # quality review, leak: Sprutfisken ger att den sprutar vatten.
+djud-0030  # quality review, leak: Munnen i frågan ger Munruvare.
+djua-0232  # quality review, leak: Vampyr ger blod.
+djud-0172  # quality review, leak: Namnet springbock ger skutten och övriga alternativ är orimliga.
+djud-0036  # quality review, leak: Flyttfåglarnas i frågan ger Flyttningsoro.
+djud-0076  # quality review, leak: Skräddarfågeln ger att den syr.
+djuc-0173  # quality review, leak: 'Blågula' ger Blåmes.
+djua-0243  # quality review, leak: 'Hjälper dem att simma' ger Simhud.
+djuf-0092  # quality review, leak: Citrinella ger Citron.
+djuf-0097  # quality review, leak: Ålkråka ger Ål.
+djuf-0098  # quality review, leak: Knarr är uppenbart ett läte.
+djua-0221  # quality review, leak: 'Stannar kvar' ger Stannfågel.
+djud-0075  # quality review, leak: Boskap och kor ger Kohäger.
+djud-0241  # quality review, leak: Vandrande pinnar ger torra kvistar.
+djud-0086  # quality review, leak: Hackspett ger en uthackad håla.
+djub-0184  # quality review, leak: Pigghajen ger tagg.
+djuf-0224  # quality review, leak: Hammarformen sitter uppenbart på huvudet.
+djud-0042  # quality review, boring: Meningslös sifferdetalj om starens puls.
+djud-0228  # quality review, leak: Ordet utdöd förklarar sig självt.
+djuc-0002  # quality review, leak: Pomeranian och Pommern är nästan samma ord.
+djuf-0227  # quality review, leak: Lavinhund ger fjällen.
+djua-0210  # quality review, leak: Gränsområdet (border) ger Border collie.
+djuc-0183  # quality review, leak: Blandrashund förklarar sig självt.
+djuc-0190  # quality review, leak: Honungsbin i frågan ger Biodling.
+djuc-0077  # quality review, leak: Zebra ger Zebroid.
+djuc-0069  # quality review, leak: Hästskon sitter självklart på hoven.
+djuc-0108  # quality review, leak: Delstat och röd färg ger Rhode Island red.
+djub-0061  # quality review, leak: Drottningar i frågan ger Drottninggelé.
+djub-0241  # quality review, leak: Honungsbin ger Honung.
+djud-0154  # quality review, leak: Bläckfiskar ger Bläck.
+djud-0134  # quality review, leak: Namnet ryggsimmare ger buken uppåt.
+djuc-0241  # quality review, leak: Kött och slakt gör svaret självklart.
+djuc-0228  # quality review, leak: Andalusien ligger i Spanien.
+djuf-0085  # quality review, leak: Insektshotell förklarar sig självt.
+djuf-0049  # quality review, leak: Vårtbitare ger vårtor.
+djuf-0050  # quality review, leak: Alla vet att mullvaden gräver, och rätt svar är dessutom längst.
+djuf-0051  # quality review, leak: Bärfis ger en stinkande vätska.
+djuc-0217  # quality review, leak: 'Stående' ger 'står stilla'.
+djuc-0218  # quality review, leak: Apportera betyder att hämta.
+djua-0119  # quality review, leak: 'längst näbb' ger Svärdnäbb direkt
+djuc-0095  # quality review, leak: 'föder en kalv' ger Kalvning
+djub-0039  # quality review, leak: frågan om enorma musslor ger Jättemusslor
+djud-0078  # quality review, leak: 'viftar' ger Vinkarkrabbor
+djub-0232  # quality review, leak: namnet nilkrokodil ger Afrika
+djuf-0238  # quality review, silly: klöv, hov och vrist gör Tass självklart
+djuf-0189  # quality review, silly: bara huggormen av alternativen finns i Sverige
+djud-0166  # quality review, silly: alla vet att lejon ryter; övriga läten är skämt
+djud-0118  # quality review, leak: 'före natten' ger sovplatsen
+djuc-0189  # quality review, leak: 'släpps ut' ger Kosläpp
+djua-0231  # quality review, leak: namnet myrslok ger svaret
+djud-0012  # quality review, leak: 'ser ut som löv' ger Vandrande blad
+djud-0186  # quality review, leak: rubriken 'Nosgrävaren' ger svaret
+djua-0055  # quality review, wrong: förklaringen från boerordet 'wyd' anses vara en obelagd myt
+djub-0231  # quality review, leak: 'skramlande' ger Skallerorm
+djue-0131  # quality review, leak: 'minsta' ger Dvärgpingvin
+djua-0035  # quality review, wrong: Mexiko har fler pungdjur, så 'enda' är fel; namnet läcker dessutom
+djua-0137  # quality review, leak: 'största' ger Röd jättekänguru
+djua-0200  # quality review, leak: pungdjur – pung
+djuc-0087  # quality review, leak: långa horn ger longhorn
+djuf-0037  # quality review, leak: ekprocessionsspinnare – 'tåg' (och rubriken 'På led')
+djue-0059  # quality review, leak: kragagam – fäller ut krage
+djue-0170  # quality review, silly: alla vet att ormar äter djur; jord och gräs är orimliga
+djuc-0148  # quality review, leak: 'fisk' ger Fiskgjuse
+djuf-0124  # quality review, leak: moaörnen – moafåglar
+djud-0147  # quality review, leak: bardvalar – barder
+djud-0224  # quality review, silly: vargar och korp som jaktpartner är skämt
+djub-0102  # quality review, leak: den undre delen är självklart buken: Buksköld
+djuf-0087  # quality review, leak: 'drottning' ger 'En kung'
+djuf-0068  # quality review, leak: getingspindel – gul och svart
+djud-0054  # quality review, leak: 'spotta' ger Spottkobra
+djub-0222  # quality review, leak: 'lilla hjärna' pekar direkt på 'En andra hjärna'
+djue-0103  # quality review, leak: rubriken 'Stora ögon' ger svaret
+djuf-0168  # quality review, silly: alla vet att bäver och krokodil simmar med svansen
+djue-0118  # quality review, leak: myrkott – grankotte
+djuc-0032  # quality review, leak: samer – lapphund
+djud-0112  # quality review, leak: törnskata – taggar
+djub-0182  # quality review, leak: blåsfisk – blåser upp sig
+djuf-0197  # quality review, leak: zoo – zoologi
+djue-0143  # quality review, leak: val – valfiskar
+djue-0124  # quality review, leak: 'nästan helt vit' ger Vitval
+djud-0022  # quality review, leak: 'luftbubblor' ger Bubbelnät
+djud-0110  # quality review, leak: 'strömmande' och rubriken 'Vid forsen' ger Strömstare
+djuf-0109  # quality review, silly: vanilj- och morotsfrön gör solrosfrön självklart
+djuf-0138  # quality review, silly: samurajer, riddare och tjurfäktare är skämtalternativ
+djue-0134  # quality review, leak: elefant ger snabeln
+djud-0184  # quality review, leak: vävarfåglar – flätade strån
+djub-0018  # quality review, leak: 'genomskinliga' ger Glasålar
+filc-0226  # quality review, leak: rubriken 'Anime på bio' är svaret
+filf-0202  # quality review, leak: 'Saruman' ger Tolkien
+filc-0199  # quality review, leak: Berlin – Berlinale
+file-0083  # quality review, leak: Cher är själv en känd sångerska
+file-0135  # quality review, leak: 'grekiska bröllop' ger 'Han är inte grek'
+file-0096  # quality review, leak: titeln Face/Off ger Ansikten
+file-0045  # quality review, leak: förnamnet Peter och Hook ger Peter Pan
+file-0234  # quality review, leak: titeln Baby Driver ger svaret
+fila-0228  # quality review, leak: rätt titel upprepar 'tåg' och 'station'
+filf-0240  # quality review, leak: 'blodisare' förklarar sig självt
+filb-0188  # quality review, wrong: osäker: förklaringen placerar Kirchberg i schweiziska Alperna; Kirchberg i Tyrolen ligger 
+filf-0020  # quality review, leak: road = väg, svaret En resa framgår av ordet
+fila-0040  # quality review, leak: namnet 20th Century Fox innehåller svaret
+filf-0016  # quality review, leak: jump cut betyder självt att bilden hoppar
+filf-0131  # quality review, ambiguous: även spöke och varulv torde saknas i filmen; rätt svar dessutom givet
+filf-0175  # quality review, silly: fängelse och flygplats gör svaret givet; dessutom 'i dag'
+filf-0149  # quality review, leak: bara rätt titel har ett västernord (sheriffen)
+filf-0140  # quality review, leak: spaghetti avslöjar Italien
+filc-0081  # quality review, wrong: osäker: årtalet 2015 i förklaringen, tror att Vatikanens tidning skrev det 2014
+filc-0021  # quality review, boring: vag bildetalj, oklart vilken av filmerna (osäker)
+filf-0199  # quality review, leak: 'trots många skador' plus orimliga alternativ ger stunt
+filf-0250  # quality review, leak: flashback gör flashforward självklart
+fild-0084  # quality review, wrong: osäker: Rathbone lämnade filmrollen före Nigel Bruces död, så förklaringens orsak verkar t
+filf-0112  # quality review, wrong: osäker: att Hitchcock ofta smög in talet 13, särskilt i Psycho, verkar tveksamt
+filc-0164  # quality review, leak: titeln Grabben i graven bredvid avslöjar kyrkogården
+filf-0219  # quality review, leak: Sharknado säger själv att det regnar hajar
+filf-0231  # quality review, leak: Harpo avslöjar harpan
+filf-0041  # quality review, leak: 'västernfilmernas tid' ger bort cowboyer; övriga alternativ orimliga
+fild-0244  # quality review, leak: filmtiteln JFK är själva svaret
+flab-0116  # quality review, leak: Alger står i Algeriet
+flab-0007  # quality review, wrong: osäker: det blå fältet i förklaringen brukar tolkas som den eviga blå himlen, inte folket
+flad-0102  # quality review, leak: Syrien ryms i Assyrien
+flad-0128  # quality review, leak: Albanoi ger sig självt för Albanien
+flae-0188  # quality review, silly: auktion, krig och omröstning är orimliga; svaret självklart
+flaa-0047  # quality review, leak: El Salvador ger San Salvador
+flac-0045  # quality review, wrong: osäker: att Topeka 'nämns ofta' i Stephen Kings romaner verkar överdrivet
+flaa-0161  # quality review, wrong: osäker: förklaringens tolkning att blått är Karibiska havet och vitt Stilla havet verkar f
+flaa-0209  # quality review, leak: 'kungs' och Koningsdag 2014 lämnar bara Willem-Alexander
+flab-0040  # quality review, leak: 'fem röda kors' ger Femkorsflaggan
+flac-0138  # quality review, leak: Belize City står i Belize
+flac-0036  # quality review, leak: Oklahoma City har delstatens namn
+flac-0046  # quality review, leak: Indianapolis har delstatens namn
+flaf-0097  # quality review, leak: 'Sámi' säger samerna
+flaf-0100  # quality review, leak: A Portuguesa förklarar sig självt
+flaf-0106  # quality review, leak: La Bayamesa ger Bayamo
+flac-0120  # quality review, leak: Bremerhaven ger sig självt för Bremen
+flac-0246  # quality review, leak: 'självstyrande' betyder autonoma, och bara rätt svar har 'regioner'
+flad-0233  # quality review, leak: Britannia ger sig självt för Storbritannien
+flac-0194  # quality review, leak: Dalarna ger dalpilar
+flad-0095  # quality review, leak: Zambia ger Zambezi
+flad-0126  # quality review, leak: Portus ger Porto
+flaa-0044  # quality review, leak: Mexico City har landets namn
+flaa-0050  # quality review, leak: Panama City har landets namn
+flab-0113  # quality review, leak: Kuwait är svaret på Kuwaits huvudstad
+flaa-0002  # quality review, leak: Andorra la Vella har landets namn
+flaa-0018  # quality review, leak: San Marino är både land och svar
+flad-0078  # quality review, leak: Libertas betyder självklart frihet
+flaa-0194  # quality review, leak: bolívar ger Simón Bolívar
+flad-0105  # quality review, leak: Gallia Belgica har Belgiens namn
+flad-0129  # quality review, leak: Botswana ger Tswanafolket
+flad-0114  # quality review, leak: Tchad ger Tchadsjön
+flaa-0208  # quality review, leak: 25 maj ger Majrevolutionen
+flad-0239  # quality review, wrong: osäker: att Bismarck själv utnämnde grand danois till nationalras är dåligt belagt
+flad-0046  # quality review, leak: Kuwait Towers har landets namn
+flab-0214  # quality review, leak: Zimbabwefågeln ger Stora Zimbabwe
+flaa-0223  # quality review, leak: 'l'Inno di Mameli' i frågan är svaret
+flab-0223  # quality review, leak: Indonesia Raya har landets namn
+flaf-0250  # quality review, leak: 'Latviju' avslöjar Lettland
+vrl-0031  # quality review, leak: Tunisien ger Tunis
+flaa-0213  # quality review, leak: Ólavsøka ger Olav
+flaa-0214  # quality review, leak: grundlovsdagen betyder grundlagsdagen
+flad-0103  # quality review, leak: Norðrvegr läses direkt som 'vägen mot norr'
+flab-0171  # quality review, leak: Afghanistan ger afghani
+flaf-0220  # quality review, leak: Hongkongdollar har stadens namn
+flad-0144  # quality review, leak: Österreich är uppenbart Österrike
+flaf-0226  # quality review, leak: Luxemburg är både land och svar
+flad-0174  # quality review, leak: Tjeckoslovakiens efterföljare är självklara
+flac-0129  # quality review, leak: Schwyz syns direkt i namnet Schweiz
+flaf-0193  # quality review, wrong: osäker: sedelns baksida visar skånskt landskap, oklart om Glimmingehus verkligen syns
+flaf-0092  # quality review, leak: Schweizerpsalm innehåller svaret
+flaf-0104  # quality review, leak: Lofsöngur är genomskinligt 'lovsång'
+flac-0216  # quality review, leak: Washington, D.C. ger 'Familjen Washingtons'
+flae-0225  # quality review, leak: Delstaten Washington ger George Washington
+flac-0051  # quality review, leak: Colorado börjar på C
+flad-0030  # quality review, boring: Vem som kom tvåa i en omröstning är en meningslös detalj
+flad-0112  # quality review, leak: Buganda innehåller Uganda
+flaf-0126  # quality review, leak: Impala hörs direkt i Kampala
+flae-0184  # quality review, leak: 'Södra' i frågan pekar ut 'södra halvklotet'
+flae-0249  # quality review, leak: Jungfruöarna = Virgin Islands, svaret står i frågan
+flad-0217  # quality review, boring: Inofficiell omröstning i ett radioprogram kan ingen förväntas veta
+flad-0117  # quality review, leak: Séchelles är i princip Seychellerna
+flab-0067  # quality review, leak: 'Gambias' i frågan ger 'Floden Gambia'
+flaf-0125  # quality review, leak: Ánkyra låter som ankare
+flad-0093  # quality review, leak: Maurer syns i Mauretanien
+flad-0107  # quality review, leak: 'agua' står i slutet av Nicaragua
+flad-0113  # quality review, leak: Maliriket innehåller Mali
+flab-0187  # quality review, leak: Sierra Leone innehåller valutans namn
+flae-0016  # quality review, leak: 'vapen' i frågan ger 'Vapenflagga'
+flaf-0231  # quality review, leak: Moskva ger Moskvafloden
+flaa-0164  # quality review, leak: Tjeckien i frågan ger 'Tjeckisk krona'
+flae-0205  # quality review, leak: 'guld' ger 'Gult'
+flab-0249  # quality review, leak: Djiboutis huvudstad heter Djibouti
+fdnb-0158  # quality review, leak: 'Trirem' visar själv att det är tre
+fdnf-0225  # quality review, silly: Kryssningsfartyg har självklart restauranger, livbåtar och hytter
+fdnf-0243  # quality review, leak: 'sovvagn' ger 'Sängar'
+fdnf-0200  # quality review, silly: Att bestämma priset, möblera om och byta portkod är orimliga alternativ
+fdne-0028  # quality review, leak: Viper betyder huggorm, svaret står i namnet
+fdna-0237  # quality review, leak: Volkswagen är i princip 'folkvagn'
+fdna-0174  # quality review, leak: 'vattenfilm' ger 'Vattenplaning'
+fdnf-0228  # quality review, boring: Antalet broar på en tågresa är en slumpmässig siffra
+fdnd-0182  # quality review, leak: 'pontoner' i frågan ger 'Pontonbro'
+fdnc-0111  # quality review, leak: 'Pis' avslöjar pojken som kissar
+fdne-0247  # quality review, boring: Tveksamt och ointressant påstående om cykelkorgar
+fdnd-0032  # quality review, leak: 'högertrafik' ger 'Håll dej till höger, Svensson'
+fdna-0079  # quality review, leak: Tesla står redan i frågan
+fdnb-0101  # quality review, leak: Panamakanalen ger 'Panamax'
+fdnf-0235  # quality review, boring: Krystad fråga med självklart svar
+fdnf-0006  # quality review, silly: Bara Jurassic Park är rimlig som inspelad dinosauriefilm
+fdnd-0080  # quality review, boring: Att ett skotermärke fick namn i en tävling är en obetydlig detalj
+fdnb-0199  # quality review, leak: 'hjulångare' ger 'Skovelhjul'
+fdnd-0225  # quality review, leak: Finland ger 'Finnair'
+fdnd-0226  # quality review, leak: Island heter Iceland, svaret är 'Icelandair'
+fdnb-0191  # quality review, wrong: osäker: förklaringens 'femte hopp' bör kontrolleras, Elsa Andersson uppges ha omkommit vid
+fdnb-0029  # quality review, leak: ARN och LHR i frågan visar att koden har tre bokstäver
+fdnb-0221  # quality review, leak: Koden BOS ger Boston
+fdne-0208  # quality review, leak: 'stanna i en nödsituation' ger 'Nödbromsen'
+fdnc-0147  # quality review, leak: 'ekologiska' ger 'Ekoturism'
+fdnf-0170  # quality review, leak: 'thailändska' ger 'Thailands kung'
+fdne-0250  # quality review, silly: Traktor och snöskoter gör svaret självklart, frågan ger inget
+fdnc-0223  # quality review, leak: 'all inclusive' förklarar sig självt
+fdnc-0242  # quality review, leak: 'helpension' ger 'Pensionat'
+fdnf-0230  # quality review, leak: Ambassad ger 'Ambassadör'
+fdnd-0234  # quality review, leak: 'Västra Götaland' ger 'Västtrafik'
+fdnd-0179  # quality review, leak: 'gupp' och 'farten' ger 'Fartgupp'
+fdnb-0110  # quality review, leak: Rubriken 'I tornet' ger kontrolltornet
+fdnf-0198  # quality review, silly: Självklart svar och skämtsamma alternativ (växellåda)
+fdna-0173  # quality review, leak: 'vägmätare' förklarar sig självt
+fdna-0221  # quality review, leak: 'varvräknare' förklarar sig självt
+fdnd-0202  # quality review, leak: 'hastighet' står i frågan
+fdnb-0208  # quality review, wrong: osäker: Hjälmare kanal brukar anges byggd 1629–1639, inte 1623–1639
+fdnb-0175  # quality review, leak: Hoorn är nästan samma ord som Horn
+fdna-0220  # quality review, leak: 'kombi' står i frågan
+fdnd-0118  # quality review, boring: Reklamslogan där flera alternativ kunde vara smeknamn
+fdnf-0223  # quality review, boring: Självklar och tveksam fråga om vandringsleder på Antarktis
+fdnb-0010  # quality review, leak: Zeppelin står i frågan
+fdnf-0113  # quality review, leak: 'större väg' ger 'Vägkrog'
+fdne-0197  # quality review, silly: Räls, kran och egen ratt är absurda
+fdne-0240  # quality review, leak: 'framhjulsdriven' ger framhjulen
+fdne-0235  # quality review, silly: Alternativen är orimliga, svaret är givet
+fdnf-0248  # quality review, silly: rätt svar självklart, inget att kunna
+fdne-0210  # quality review, leak: ordet biltåg ger svaret
+fdnf-0196  # quality review, leak: restaurangvagn säger att man äter; övriga absurda
+fdna-0156  # quality review, leak: cykel med elmotor = elcykel
+fdna-0234  # quality review, leak: cykel för att frakta gods = lastcykel
+fdne-0055  # quality review, leak: ordet sidovagn ger svaret
+fdnc-0093  # quality review, wrong: resecheckar gavs ut redan 1772 av London Credit Exchange Company, före Thomas Cook
+fdnc-0094  # quality review, stale: högkontoret har flyttats efter ägarbytet (något osäkert var), Australien kan vara inaktuel
+fdnb-0127  # quality review, leak: Appia - Appius
+fdnc-0182  # quality review, leak: Verona står i frågan och i rätta svaret
+fdnf-0120  # quality review, leak: Cinque betyder fem
+fdnf-0104  # quality review, leak: snöglob - snöa
+fdna-0054  # quality review, leak: Lambro - Lambretta
+fdne-0168  # quality review, silly: ordet återvändsgata förklarar sig självt, övriga absurda
+fdne-0234  # quality review, leak: Fortwo ger svaret två
+fdnc-0119  # quality review, leak: Ski Dubai - skidanläggning
+fdnc-0197  # quality review, boring: årtal med fyra närliggande val
+fdnc-0065  # quality review, leak: rubriken jumbojet och namnet Jumbo Stay ger 747
+fdnf-0203  # quality review, leak: Dollywood - Dolly Parton
+fdne-0236  # quality review, leak: rastplats - stanna och vila
+fdne-0105  # quality review, silly: självklart att flygplan startar på hangarfartyg
+fdnf-0202  # quality review, silly: skämtalternativ, och marknadsskälet (få besökare) gör rätta svaret tveksamt
+fdne-0011  # quality review, leak: krockar - krockdockor
+fdnf-0178  # quality review, silly: rost och råttor är absurda, punktering självklart
+fdne-0199  # quality review, silly: bara mjölk går att ha i en tank
+fdne-0187  # quality review, leak: taxameter räknar taxan, övriga orimliga
+fdne-0093  # quality review, wrong: bara delar av Kanada hade vänstertrafik; dessutom skämtalternativ
+fdnf-0108  # quality review, silly: alla vet hur flip-flops sitter
+fdne-0244  # quality review, leak: samåka förklarar sig självt
+fdne-0207  # quality review, silly: självklart svar, inget att kunna
+fdnc-0101  # quality review, boring: datum för en temadag
+fdna-0243  # quality review, leak: Arlanda - Arlanda Express
+fdne-0013  # quality review, leak: V8 ger åtta
+fdne-0175  # quality review, leak: varmluftsballong - uppvärmd luft
+fdnf-0197  # quality review, silly: road trip förklarar sig självt, övriga orimliga
+fdnf-0242  # quality review, leak: autopilot förklarar sig självt
+fdnc-0150  # quality review, leak: turism - Turistföreningen
+fdnd-0123  # quality review, wrong: osäker: kranens höjd brukar anges till 138 m, inte 146 m
+fdne-0128  # quality review, silly: självklart att en båt drar
+fdnb-0238  # quality review, leak: gondol - gondoljär
+fdne-0176  # quality review, leak: hundspann - slädhundar
+fdnd-0114  # quality review, wrong: osäker: Sten A. Olssons Skagenlinje räknas från 1962, inte 1964
+fdnf-0099  # quality review, leak: Havsorgel ger vågorna, övriga absurda
+fdna-0030  # quality review, leak: Toljatti - Togliatti
+fore-0107  # quality review, leak: Weight ger svaret, övriga absurda
+fore-0180  # quality review, leak: Manpower - arbetskraft
+fore-0184  # quality review, leak: Build-A-Bear - stoppa sin egen nalle
+fore-0193  # quality review, leak: Interflora (flora) ger blommor
+forf-0165  # quality review, leak: autogiro - dras automatiskt
+forf-0180  # quality review, silly: självklart att internetbanken går dygnet runt
+forf-0219  # quality review, leak: falskmyntare - falska pengar
+forf-0245  # quality review, silly: självklart, skämtalternativ
+fore-0191  # quality review, leak: Uvex innehåller UV
+ford-0217  # quality review, leak: Systembolaget - Bolaget
+forf-0229  # quality review, leak: bolån - bostaden
+forf-0028  # quality review, boring: föråldrad byråkratisk detalj om bankböcker, ställd i nutid
+forb-0026  # quality review, leak: guinea - Guinea
+forb-0239  # quality review, leak: IT-bubblan - dotcom-bolag, övriga orimliga
+fore-0228  # quality review, leak: Gamestop - spel
+fore-0229  # quality review, leak: Intersport - sportartiklar
+forc-0218  # quality review, leak: Chrome OS - Chromebook
+forc-0120  # quality review, leak: Reddit - Subreddits
+forf-0236  # quality review, silly: övriga alternativ är uppenbart ingen lyx
+forb-0169  # quality review, leak: cent betyder hundradel, alla vet svaret
+fora-0055  # quality review, leak: Nokia - Nokianvirta
+fore-0030  # quality review, leak: klättraren sålde klätterutrustning
+forf-0089  # quality review, leak: bakluckeloppis - vid bilen
+forf-0231  # quality review, leak: omsättningsskatten - oms
+forb-0160  # quality review, leak: 'byter' ger byteshandel
+forb-0072  # quality review, leak: American Express - expresstransporter
+forb-0028  # quality review, leak: florin - Florens
+forf-0169  # quality review, silly: självklart svar och skämtalternativ
+forf-0061  # quality review, leak: greenwashing - miljövänliga
+forf-0072  # quality review, leak: skatteparadis - låg skatt
+fore-0070  # quality review, leak: dove betyder duva
+fore-0109  # quality review, leak: Fanta leder direkt till Fantasi
+forf-0040  # quality review, silly: Självklart; motor och ballong är skämtalternativ
+forb-0212  # quality review, leak: Carnegie i frågan; Carnegie var dessutom industrialist, inte främst finansman
+forf-0136  # quality review, silly: Övriga alternativ orimliga
+fora-0107  # quality review, leak: McDonald's i frågan ger Ronald McDonald
+forf-0199  # quality review, leak: Harpo och Oprah syns i frågan, baklänges är uppenbart
+forf-0237  # quality review, leak: Startup förklarar sig själv (nystartat)
+forb-0264  # quality review, leak: 'påverkar' är samma ord som influera
+forc-0229  # quality review, leak: 'jämföra priser' ger Prisjakt
+forb-0197  # quality review, leak: Aktiebolag i frågan ger Aktie
+forf-0074  # quality review, leak: Taxfree betyder skattefritt
+forf-0005  # quality review, silly: Övriga är moderna medier, svaret självklart
+forc-0248  # quality review, leak: Google i frågan ger Google Assistant
+forf-0068  # quality review, silly: Självklart; 'Man gissade' är skämtalternativ
+forb-0232  # quality review, leak: Frågan innehåller 'ränta även på den ränta'
+forf-0043  # quality review, leak: Pristak förklarar sig självt
+forb-0206  # quality review, leak: 'reserv' och 'valutor' i frågan ger Valutareserv
+forf-0018  # quality review, leak: Handelsblockad ger att handeln stoppas
+forc-0230  # quality review, leak: Operatören 3 pekar ut 3G
+var-0124  # quality review, leak: Tetra ger Tetraeder
+forc-0072  # quality review, leak: Pagerank innehåller Page
+forf-0092  # quality review, leak: Tvålopera ger tvål
+forc-0208  # quality review, leak: Wikipedia ger Wikimedia
+forc-0172  # quality review, leak: Fejjan är uppenbart Facebook
+geoa-0090  # quality review, leak: Salzburg ger Salzach
+geoc-0138  # quality review, leak: Japan i frågan ger Japanska havet
+geoc-0152  # quality review, leak: Sydkorea i frågan ger Koreasundet
+geoc-0162  # quality review, leak: Thailand i frågan ger Thailandviken
+geob-0209  # quality review, leak: Filip II ger Filippinerna
+geoe-0046  # quality review, leak: Ku'damm är en uppenbar förkortning av Kurfürstendamm
+geof-0108  # quality review, leak: Mikro betyder liten, ordet förklarar sig självt
+geof-0174  # quality review, leak: Befolkningstäthet förklarar sig självt
+geo-0053  # quality review, leak: Åre i frågan ger Åreskutan
+geob-0247  # quality review, leak: Transjordanien innehåller svaret Jordanien
+geoe-0015  # quality review, leak: Montparnasse ger Parnassos
+geob-0193  # quality review, leak: Bortre Indien pekar direkt på Indokina
+geof-0081  # quality review, silly: Alla vet svaret och fel alternativ är orimliga
+geof-0224  # quality review, leak: Konstgjord betyder byggd av människor
+geof-0226  # quality review, silly: Fel alternativ är orimliga i Engelska kanalen
+geod-0098  # quality review, leak: Grönland i frågan pekar på Grönlandshavet
+geoa-0110  # quality review, leak: Gejsrar ger Geysir
+geof-0024  # quality review, leak: Bara Ekvatorialguinea har ekvatorn i namnet på svenska
+geof-0106  # quality review, ambiguous: osäker: namnet syftar på formen som ett horn; kopplingen till just noshörning verkar svagt
+geoe-0076  # quality review, leak: Rotterdam innehåller Rotte och dam
+geoe-0198  # quality review, leak: Interlaken förklarar sig själv (mellan sjöar)
+geof-0007  # quality review, leak: Höjdkurva förklarar sig själv
+geof-0011  # quality review, leak: Kompassros förklarar sig själv
+geof-0059  # quality review, leak: 'Tre länders gränser' ger Trelandspunkt
+geoc-0077  # quality review, leak: Karibiska ger Kariberna
+geof-0111  # quality review, leak: Eurasien är Europa plus Asien i ordet
+geoc-0233  # quality review, leak: Scotia betyder uppenbart Skottland
+geob-0177  # quality review, leak: Tanzania syns vara en sammanslagning av namnen
+geoa-0060  # quality review, leak: Amsterdam ger Amstel
+geod-0146  # quality review, silly: Frågan ger nästan svaret och övriga halvöar ligger långt bort
+geod-0009  # quality review, leak: Umeå ger Umeälven
+geoe-0133  # quality review, leak: Kolkata och Calcutta är samma ord
+geof-0042  # quality review, leak: d'Italia ger svaret
+geoe-0034  # quality review, leak: Anchorage förklarar sig själv (anchor)
+geoe-0096  # quality review, leak: Adrianopel ger Hadrianus
+geof-0190  # quality review, leak: Midlands betyder mitt i landet
+geoe-0161  # quality review, leak: Venedig i frågan ger kanaler
+geoe-0230  # quality review, leak: Venedig i frågan ger kanaler
+geoe-0029  # quality review, leak: Venice och italiensk namne ger kanaler
+geoe-0175  # quality review, leak: Kinesiskt präglad ger Chinatown
+geo-0047  # quality review, wrong: Osäker: Hornavans största djup brukar anges till 221 m (ibland 228), inte 212 som i förkla
+geo-0044  # quality review, leak: Rätt svar innehåller 'Dalälven'
+geof-0221  # quality review, silly: Bara pirater passar till ett sund
+geof-0049  # quality review, leak: 'Inlandsstat' förklarar sig självt
+geoe-0140  # quality review, leak: Bloem-fontein låter som blom-källa
+geoe-0197  # quality review, leak: Salz = salt, namnet ger svaret
+geoe-0188  # quality review, leak: Inverness innehåller Ness från frågan
+geod-0152  # quality review, leak: Vänern i frågan ger Vänersborg
+geob-0165  # quality review, wrong: Osäker: Asiens andel av världens befolkning är snarare ca 59 % än 62 % (förklaringen).
+geoe-0243  # quality review, wrong: Osäker: Göteborg brukar kallas 'Lilla Amsterdam'; 'Nya Amsterdam' var dagens New York.
+geod-0241  # quality review, leak: Åland i frågan ger Ålands hav
+geof-0135  # quality review, leak: Sydkorea ger Nordkorea
+hisb-0120  # quality review, leak: Rhodesia ger Cecil Rhodes
+hisa-0054  # quality review, leak: 'Drakoniska' ger Drakon
+hisf-0046  # quality review, leak: Livingstone står redan i frågan
+hisf-0174  # quality review, leak: Volks-wagen förklarar sig självt
+hisa-0200  # quality review, leak: 'Graven' i frågan ger Vallgrav
+hisc-0091  # quality review, leak: 'Sandinisterna' ger Sandino
+hisf-0078  # quality review, leak: Berlinmuren ger Väst- och Östberlin
+hisd-0128  # quality review, leak: Tjeckoslovakien ger Tjeckien och Slovakien
+hisa-0196  # quality review, leak: Anglerna och England ligger för nära
+hisa-0197  # quality review, leak: Frankrike ger Frankerna
+hisb-0049  # quality review, leak: Giljotinen ger Guillotin
+his-0139  # quality review, leak: Bolivia ger Bolívar
+hise-0139  # quality review, leak: 'Blockböcker' ger träblock
+hise-0211  # quality review, ambiguous: Säkerhetsnålar (fibulor) användes också, övriga är absurda
+hisf-0129  # quality review, silly: Gris, dromedar och flodhäst ger bort mammuten; frågan dessutom tvetydig
+hisb-0217  # quality review, leak: Pennsylvania ger William Penn
+hisa-0216  # quality review, leak: 'runor' i frågan ger runsten
+hisa-0082  # quality review, leak: London – Londinium ger sig självt
+hisc-0078  # quality review, leak: 'anglo-afghanska kriget' ger Afghanistan
+hise-0246  # quality review, boring: Antalet ansökningar är en meningslös siffra
+hisd-0220  # quality review, leak: 'gemensamt' ger sambeskattning; Parbeskattning är också försvarbart
+hisa-0211  # quality review, leak: Ordet stenålder förklarar sig självt
+hisa-0232  # quality review, leak: Frågan innehåller jakt och insamling, svaret är självförklarande
+hise-0219  # quality review, leak: '-tull' i namnen ger svaret
+hise-0240  # quality review, silly: Skeppsbrott, bröllop och dueller är skämt; frågan ger sig själv
+hise-0009  # quality review, leak: Nilometer förklarar sig själv
+hisd-0034  # quality review, leak: 'flydde sjövägen' ger båtflyktingar
+hisa-0181  # quality review, leak: 'österut' ger Österled
+hise-0156  # quality review, leak: Koppla telefonsamtal ger telefonist
+hisf-0055  # quality review, leak: Namnet Påskön ger påsken
+hisc-0227  # quality review, leak: Tysk kår i Nordafrika ger Afrikakåren
+konb-0252  # quality review, leak: 'rad av kolonner' ger kolonnad
+konf-0131  # quality review, leak: Tyska Hundert Wasser förstår alla
+kond-0243  # quality review, leak: Flora betyder växter
+kond-0018  # quality review, leak: jaspergods ger jaspis
+konb-0227  # quality review, leak: Alla vet att ett mobilt självporträtt är en selfie
+konc-0081  # quality review, leak: Fredssymbol för en fredskongress ger duvan
+konf-0197  # quality review, boring: Meningslös och självklar fråga
+kond-0236  # quality review, leak: violett – violen
+konf-0206  # quality review, boring: Fönsterputsningstid är en meningslös detalj
+kone-0190  # quality review, leak: Benen på huvudet ger huvudfotingar
+kone-0211  # quality review, boring: Alla vet hur en auktion går till
+kona-0243  # quality review, leak: träblock ger träsnitt
+kone-0113  # quality review, leak: 'mono' i monotypi betyder ett, svaret ges bort
+kone-0210  # quality review, silly: Självklart av ordet, och felalternativen är orimliga
+konf-0074  # quality review, leak: 'Tor' betyder port, namnet ger svaret
+kond-0206  # quality review, boring: Designerns födelsestad är en poänglös detalj
+kona-0234  # quality review, leak: 'Kubismen' ger svaret 'kuben'
+kond-0202  # quality review, leak: Sacco liknar säck och möbeln är en sittsäck
+konb-0192  # quality review, leak: Guldpaviljongen: bladguld är givet
+konb-0246  # quality review, leak: 'Exponeras två gånger' ger 'dubbelexponering'
+kone-0215  # quality review, silly: Alla vet att enkelt skuggspel görs med händerna
+konf-0238  # quality review, wrong: Osäker: tveksamt om ögla på baksidan är äldst; tidiga knappar hade borrade hål
+kona-0247  # quality review, leak: 'Konstverk' och 'falskeligen' ger 'konstförfalskning'
+konc-0102  # quality review, leak: Efternamnet Freud står i frågan
+kona-0240  # quality review, leak: 'Turnerpriset' ger Turner
+konc-0237  # quality review, leak: 'Dator' ger 'digital'
+konc-0238  # quality review, leak: 'Bestämd plats' ger 'platsspecifik'
+konf-0232  # quality review, silly: Poänglöst självklar, felalternativen orimliga
+kona-0221  # quality review, leak: 'da Vinci' ger 'Från Vinci'
+konf-0218  # quality review, leak: 'Hallwylska' ger 'von Hallwyl'
+kone-0250  # quality review, leak: 'Greco' liknar 'grek'
+konf-0190  # quality review, boring: Poänglös och självklar fråga
+konf-0191  # quality review, leak: 'Skyltdocka' ger 'skyltfönstret'
+kone-0135  # quality review, leak: 'Marin' betyder hav
+kond-0184  # quality review, wrong: Osäker: förklaringens förbud mot blyvitt 1860 saknar land och verkar tveksamt
+kond-0140  # quality review, leak: Marmorering ger marmor, alltså sten
+konf-0084  # quality review, leak: 'Houndstooth' översätts direkt till hundens tand
+konc-0119  # quality review, leak: 'The Met' ger Metropolitan
+kone-0165  # quality review, leak: 'Matematiska bilder' i frågan ger svaret Matematik
+konf-0248  # quality review, leak: 'Tights' betyder i sig tätt åtsittande
+kone-0239  # quality review, leak: 'Point' betyder uppenbart punkt
+kone-0164  # quality review, leak: 'Air' i airbrush ger tryckluft
+konf-0077  # quality review, leak: 'Flatiron' betyder strykjärn
+kona-0151  # quality review, leak: 'Skolan i Aten' ger 'grekiska filosofer'
+konc-0071  # quality review, wrong: Osäker: förklaringens antal stulna verk 1993 kan vara för lågt
+konf-0059  # quality review, leak: 'Operahuset' ger 'Fantomen på Operan'
+konf-0237  # quality review, silly: Självklart, felalternativen orimliga
+kone-0232  # quality review, silly: Alla vet att graffiti sprejas
+kona-0191  # quality review, leak: 'Till häst' ger 'ryttarstaty'
+kone-0117  # quality review, leak: 'Palettkniv' pekar ut 'paletten', övriga är skämt
+konf-0225  # quality review, ambiguous: Man behöver inte heller långt hår eller tillstånd
+konc-0208  # quality review, leak: 'Offentlig konst i stadsmiljö' ger 'gatukonst'
+konf-0036  # quality review, leak: 'Nyklassicismen' pekar direkt på antiken
+konf-0150  # quality review, leak: 'Déco' ger 'décoratif'
+kond-0033  # quality review, leak: 'Rör' och 'strand' ger vassrör på stränderna
+kond-0098  # quality review, leak: 'Fingertoppen' ger 'fingerborg'
+kond-0222  # quality review, leak: 'Damasten' ger 'Damaskus'
+kond-0238  # quality review, leak: 'Comic' betyder serie
+konf-0183  # quality review, leak: 'Boxershorts' ger boxning
+konf-0005  # quality review, leak: 'Lanternin' liknar lanterna, alltså lykta
+kone-0026  # quality review, leak: 'Ånga' i titeln ger ånglok
+kone-0145  # quality review, leak: 'Fotorealismen' ger fotografier
+kond-0102  # quality review, leak: 'Tricot' ger trikå
+konc-0181  # quality review, leak: 'Smithsonian' ger Smithson
+kond-0120  # quality review, leak: 'Aqua marina' betyder uppenbart havsvatten
+kopf-0249  # quality review, ambiguous: Även trumpetare kan få fokal dystoni; frågan är dessutom märklig
+kopa-0190  # quality review, leak: 'Allergisk' ger 'allergen'
+kope-0014  # quality review, leak: 'Amorbågen' ger pilbågen
+kope-0015  # quality review, leak: 'Väggen som delar' ger nässkiljeväggen
+kope-0234  # quality review, silly: saliv = spott, ingen kunskap behövs
+kopf-0205  # quality review, leak: 'aroma' och rubriken 'Det doftar' ger eteriska oljor
+kopf-0083  # quality review, leak: 'hypnotiserar sig själv' = självhypnos
+kopf-0172  # quality review, leak: 'tondöv' förklarar sig självt: toner
+kopa-0149  # quality review, leak: 'omger fostret' ger 'Fostervatten'
+kopd-0188  # quality review, leak: medicinen heter mumia, svaret är Mumier
+kopc-0174  # quality review, silly: ultraljud och absurda alternativ gör 'foster' självklart
+kopb-0204  # quality review, leak: 'hjärnan' och 'blodet' i frågan ger 'Blod-hjärnbarriären'
+kopc-0144  # quality review, leak: 'hamnar fel' ger 'Felsväljning'
+kopd-0068  # quality review, leak: febertermometer mäter temperatur, ingen kunskap behövs
+kopb-0231  # quality review, leak: 'synintrycken' ger 'Synnerven'
+kopf-0106  # quality review, wrong: skavsår beror främst på skjuvkrafter, de är inte brännskador
+kopf-0213  # quality review, leak: 'mansplaining' förklarar sig självt
+kop-0165  # quality review, leak: 'fruktsocker' ger 'Fruktos'
+kopb-0200  # quality review, leak: 'felsägning' i frågan finns bara i rätt svar
+kopc-0247  # quality review, leak: 'stålstången' med 'viktskivor' ger 'Skivstång'
+kopa-0179  # quality review, leak: 'skivorna mellan ryggkotorna' = mellankotskivor
+kopb-0140  # quality review, leak: Florence = Florens
+kopc-0213  # quality review, leak: räknar steg = Stegräknare
+kopa-0035  # quality review, wrong: osäker: förklaringen om att muskeln 'håller upp kappan' verkar påhittad; namnet lär komma 
+kopc-0209  # quality review, leak: svettas efter = Eftersvettning
+kopf-0033  # quality review, leak: accentsyndrom - uttalet
+kopc-0212  # quality review, leak: ger sötma = Sötningsmedel; dessutom 'kallas samlingsnamnet'
+kopa-0098  # quality review, wrong: nyare beräkningar (2016) ger ca 0,2 kg och ca 38 biljoner bakterier
+kop-0136  # quality review, leak: Gatorade - Gators
+kopc-0246  # quality review, boring: alla vet vad en gäspning är
+kopf-0206  # quality review, leak: irisdiagnostik - ögat
+kope-0053  # quality review, leak: tvåäggstvillingar = två ägg
+kopd-0200  # quality review, boring: oviktig detalj; uppgiften dessutom osäker
+kopf-0109  # quality review, silly: ett plåster sitter på huden, svaret är givet
+kopf-0010  # quality review, leak: facepalm förklarar sig självt
+kopc-0155  # quality review, leak: musarm förklarar sig självt
+kopc-0248  # quality review, leak: roddare - Roddmaskin
+kopb-0146  # quality review, leak: 'amin' syns i ordet vitamin
+kunc-0187  # quality review, leak: Plogpenning - skatt på plogar
+kunf-0246  # quality review, leak: kung Georg - Georgia
+kune-0153  # quality review, leak: rubriken säger 'Dotter'
+kuna-0178  # quality review, wrong: osäker: att Kristina formellt kröntes som 'kung' 1650 är ifrågasatt, bör källkontrolleras
+kunf-0164  # quality review, leak: emir - Emirat
+kune-0209  # quality review, leak: statsbesök - statschef
+kunf-0071  # quality review, leak: friherre = fri herre
+kunf-0117  # quality review, leak: skandal kring gifter = Giftmordsaffären
+kune-0117  # quality review, leak: Lady Bird betyder nyckelpiga
+kune-0171  # quality review, leak: amazoner = kvinnor
+kunc-0035  # quality review, leak: Gripsholm - Grip
+kunb-0016  # quality review, leak: Julius Caesar - Caesarion
+kunc-0249  # quality review, silly: Islam och judendom i vikingatidens Norge är orimliga; svaret är givet
+kunf-0144  # quality review, leak: Frågan beskriver själva svaret (styrde åt son och sonson); Förmyndarregent är inte heller 
+kunf-0213  # quality review, leak: Ordet kungamakare förklarar sig självt och övriga alternativ är skämt
+kund-0221  # quality review, leak: Konstitution betyder grundlag; ordet förklarar sig självt
+kunc-0213  # quality review, leak: 'väljs' ger Valmonarki
+kunc-0106  # quality review, leak: Levererar till hov = hovleverantör
+litf-0186  # quality review, leak: Tryckfelsnisse säger självt att det gäller fel
+litf-0172  # quality review, leak: Vatikanens bibliotek grundades givetvis av en påve
+litf-0243  # quality review, leak: 'tecknad serie' och 'novel' ger Serieroman
+litf-0224  # quality review, leak: 'säljer' står i frågan och i svaret
+litf-0158  # quality review, leak: Självhjälpsbok förklarar sig självt
+litc-0078  # quality review, leak: Efternamnet Martinson avslöjar svaret
+lita-0275  # quality review, leak: Roman av brev = brevroman, ordet förklarar sig självt
+litf-0098  # quality review, boring: Slumpmässig procentsats som ingen kan förväntas veta
+litf-0059  # quality review, leak: Försvarstal hålls i domstol
+litc-0168  # quality review, wrong: Osäker: att Linn Ullmann var med i Utvandrarna och Nybyggarna (förklaringen) känner jag in
+litf-0007  # quality review, leak: 'Alexandrin' innehåller Alexander
+litb-0250  # quality review, leak: Pulitzerpriset ger Joseph Pulitzer
+litf-0016  # quality review, leak: Steampunk (steam = ånga) förklarar sig självt
+litf-0131  # quality review, leak: Ordet alternativhistoria är svaret
+litf-0144  # quality review, leak: 'Dag för dag' ger ordet dagbok
+litb-0236  # quality review, leak: 'Delades ut i efterhand 2019' går att räkna ut som 2018
+litf-0050  # quality review, leak: Bokbuss förklarar sig självt
+lita-0276  # quality review, leak: 'Ramar in' ger ramberättelse
+lita-0301  # quality review, leak: 'Sitt eget liv' ger självbiografi
+litf-0052  # quality review, leak: Lyrik ger lyra direkt
+litf-0149  # quality review, leak: Deckare av detektiv är självklart, övriga alternativ skämtsamma
+litb-0139  # quality review, leak: Titeln Det skvallrande hjärtat ger hjärtat
+kul-0303  # quality review, boring: Antalet sånger är en poänglös detalj
+litc-0093  # quality review, wrong: Osäker: förklaringens 'stadsdelen Klara i Karlstad' verkar förväxlat med Klarakvarteren i 
+litf-0208  # quality review, leak: Biblio = bok, och övriga alternativ är orimliga
+litf-0025  # quality review, leak: Poetry = poesi ger dikter direkt
+litf-0026  # quality review, leak: Sturm = storm
+litd-0125  # quality review, leak: Kalle Anka ger Ankeborg
+litf-0250  # quality review, leak: Berättelse om en resa = reseskildring
+litc-0122  # quality review, wrong: Andersens sagor brukar räknas till omkring 160, inte över 200
+kul-0239  # quality review, leak: Det italienska namnet commedia dell'arte ger Italien
+lita-0281  # quality review, leak: Mellan novell och roman = kortroman
+lita-0308  # quality review, leak: 'Verklig historisk miljö' ger historisk roman
+litf-0227  # quality review, leak: Frågan beskriver synonymordboken, övriga alternativ är orimliga
+litc-0053  # quality review, leak: 'Hushållerska' pekar direkt på Tjänstekvinnans son
+litf-0017  # quality review, leak: 'Inne i huvudet' ger inre monolog
+litf-0018  # quality review, leak: 'Hjältedrag' ger antihjälte
+litd-0153  # quality review, leak: Titeln Revisorn säger vad han tas för
+litd-0082  # quality review, leak: 'Vägg' finns bara i rätt svar
+litd-0141  # quality review, leak: Improvisation betyder utan manus, övriga alternativ orimliga
+litd-0249  # quality review, leak: Tragikomedi förklarar sig självt
+litf-0147  # quality review, leak: Folkvisa har per definition ingen känd upphovsman
+litf-0033  # quality review, leak: Fotnot förklarar sig självt
+litf-0175  # quality review, leak: Nödrim förklarar sig självt och felsvaren är skämt
+litf-0176  # quality review, leak: 'Julklappsrim' ger rimlexikon
+litf-0178  # quality review, leak: 'Romantiken' och spöken ger skräckromantik
+litf-0190  # quality review, leak: Goodreads (reads = läser) ger böcker
+matb-0103  # quality review, leak: Namnet limoncello avslöjar citron
+mata-0225  # quality review, leak: Bourguignon betyder från Bourgogne
+matb-0099  # quality review, leak: 'Seltersvatten' pekar direkt på Alka-Seltzer
+matc-0028  # quality review, leak: Namnet øllebrød avslöjar öl och bröd
+matf-0236  # quality review, leak: 'Trots namnet' pekar direkt på peppar
+matc-0048  # quality review, leak: 'Karelska steken' pekar direkt på alternativet med karelarna
+matf-0058  # quality review, leak: Alla vet att champinjon är en svamp
+mate-0227  # quality review, leak: 'Champagnekex' ger svaret
+mate-0173  # quality review, leak: Rice betyder ris
+matb-0151  # quality review, leak: Kiwifrukt och fågeln kivi: svaret står i frågan
+matb-0021  # quality review, leak: armeniaca ger Armenien
+matb-0152  # quality review, wrong: Nyare DNA-studier pekar på nordöstra Afrika (Sudan), inte Kalahari
+matb-0127  # quality review, leak: 'Kärnar smör' ger kärnmjölk
+matb-0138  # quality review, leak: Kefirkorn innehåller ordet kefir
+matc-0094  # quality review, boring: Datum för fårikålens dag är en meningslös detalj
+matb-0171  # quality review, wrong: Förklaringen säger att strutarna fylldes med sylt och grädde; premiären 1904 brukar avse g
+matf-0238  # quality review, leak: Vad som saknas i lakrits utan lakrits: svaret står i frågan
+matc-0068  # quality review, ambiguous: Gravlax räknas som nordisk; att den kommer just från Sverige är osäkert
+matc-0238  # quality review, ambiguous: Enbärskvistar används också till gravlax; obskyr detalj
+matb-0033  # quality review, leak: Brysselkål ger Belgien
+matf-0003  # quality review, leak: Tangerin ger Tanger
+var-0184  # quality review, leak: Pilsner ger Pilsen
+matb-0053  # quality review, leak: 'Di bufala' ger vattenbuffel
+matd-0202  # quality review, wrong: Ordet är inte ursprungligen arabiskt; det går tillbaka på akkadiskans tinuru
+matc-0139  # quality review, leak: 'Med alla tillbehör' ger 'En med allt'
+mata-0231  # quality review, leak: Bolognese ger Bologna
+matb-0084  # quality review, leak: Americano ger amerikanska soldater
+matc-0145  # quality review, leak: Zeeuwse ger Zeeland
+mata-0035  # quality review, leak: Bocuse står i tävlingens namn
+mat-0092  # quality review, leak: Muskotnöten ger Muskotblomma
+matc-0116  # quality review, leak: Kräftskiva: bara Havskräfta innehåller 'kräft'
+matc-0181  # quality review, leak: Kräftskiva ger kräfthatt
+mata-0025  # quality review, wrong: Osäker: Carême var anställd av bl.a. Talleyrand; Napoleon I var knappast direkt arbetsgiva
+matb-0094  # quality review, leak: Pepsi finns i ordet Dyspepsi
+mata-0211  # quality review, wrong: Curryrecept fanns i brittiska kokböcker redan 1747 (Hannah Glasse); premissen håller inte
+matb-0030  # quality review, leak: Papaya ger Papain
+matf-0021  # quality review, leak: Fikon ger Fönsterfikus
+matc-0163  # quality review, boring: Försäljningsandel enligt en tidning 2001 är en meningslös detalj
+matb-0147  # quality review, leak: Æble betyder äpple: 'trots namnet' ger svaret
+mata-0075  # quality review, wrong: Osäker: gränsen för bovetehalt i soba brukar anges till 30 procent, inte 35 (förklaringen)
+matc-0230  # quality review, silly: Övriga alternativ är orimliga för ett 'nordiskt kök'
+matb-0048  # quality review, leak: 'Trots namnet' pekar direkt på orten Stilton
+matc-0168  # quality review, leak: sång före snapsen är självklart en snapsvisa
+matc-0088  # quality review, leak: spettekaka bakas på spett
+mate-0232  # quality review, silly: tre belöningar och ett straff: svaret gissas direkt
+matc-0057  # quality review, wrong: lasten 1805 gick enligt Linie-historien till Ostindien, inte Australien
+matc-0246  # quality review, silly: utomhus är givet utan kunskap
+matf-0004  # quality review, leak: citroner ger citronsyra
+matb-0240  # quality review, leak: mazarin ger Kardinal Mazarin
+matb-0192  # quality review, leak: rårörda = rörda råa, utan kokning
+mate-0132  # quality review, leak: 'sviss' betyder schweizisk
+mata-0261  # quality review, wrong: tveksamt påstående att tzatziki kommer från raita; kopplas oftast till turkisk cacık
+mate-0016  # quality review, leak: ostron är det enda skaldjuret bland såsnamnen
+mate-0072  # quality review, leak: tomàquet är uppenbart tomat
+mata-0246  # quality review, leak: tex-mex säger själv Texas och Mexiko
+mate-0124  # quality review, leak: vaniljhjärta fyllt med vaniljkräm
+mate-0230  # quality review, leak: bockwurst ger bocköl
+mate-0250  # quality review, silly: is-, smör- och brödfigurer är skämtalternativ
+mate-0183  # quality review, leak: pulled betyder dragen
+var-0086  # quality review, leak: portvin ger Porto
+mate-0170  # quality review, leak: svalbo säger själv fågelbo
+matc-0208  # quality review, leak: wienerbröd ger Wien
+matc-0237  # quality review, silly: bara ett av orden är danskt
+matb-0214  # quality review, leak: kaiser = kejsare; 'vad betyder rätten' är dessutom konstigt
+mate-0102  # quality review, leak: apfel = äpple
+mate-0229  # quality review, silly: bara ett alternativ är en dessert
+mata-0258  # quality review, leak: wienerschnitzel ger Wien
+musa-0252  # quality review, leak: Ella and Louis ger Louis Armstrong
+musb-0228  # quality review, leak: Moby ger Moby Dick
+musb-0231  # quality review, leak: deadmau5 utläses dead mouse
+musb-0249  # quality review, leak: Måneskin läses direkt som månsken
+musc-0214  # quality review, leak: rätt svar innehåller Eurovision och junior = barn
+musc-0232  # quality review, leak: frågan om Benny Andersson, svaret bär hans namn
+musc-0120  # quality review, leak: spelmän ger spelmansstämma
+musa-0172  # quality review, leak: basfiol och ståbas ger kontrabas
+musf-0241  # quality review, leak: Opéra Bastille och årtalet 1989 ger svaret direkt; dessutom fyllde Eiffeltornet 100 år sam
+muse-0159  # quality review, leak: Bara rätt alternativ har efternamnet Cyrus, som står i frågan
+musb-0241  # quality review, leak: Namnet Grammy kommer av grammofon och avslöjar svaret
+musd-0217  # quality review, silly: Alla vet vad en jukebox är och fel alternativ är orimliga
+musd-0015  # quality review, leak: Kastanj-etter innehåller svaret små kastanjer
+mus-0103  # quality review, leak: Jackson står i frågan och i rätt alternativ
+musf-0226  # quality review, leak: Smeknamnet Barfotadivan förklarar sig självt
+musc-0156  # quality review, leak: Mello är uppenbart en kortform av Melodifestivalen
+musc-0109  # quality review, leak: Bara rätt alternativ har efternamnet Gärdestad
+musf-0012  # quality review, leak: Polonäs avslöjar själv att ordet betyder polsk
+myta-0208  # quality review, leak: Namnet Hyakinthos ger Hyacinten
+myte-0076  # quality review, leak: Centaurea avslöjar Kentaurer
+myte-0077  # quality review, leak: Namnet Minthe ger Mynta
+myte-0224  # quality review, leak: Nymphaea avslöjar Nymferna
+mytd-0204  # quality review, leak: Kwawar är samma namn som Quaoar; dessutom är Quaoar bara kandidat till dvärgplanet
+mytd-0166  # quality review, leak: 'Viggen' i frågan ger svaret åskvigg
+mytf-0132  # quality review, boring: Godtycklig detalj om en flickas storleksjämförelse
+myta-0198  # quality review, leak: Narkissos blir narciss, namnet ger svaret
+mytf-0242  # quality review, leak: 'skyddsängel' förklarar sig själv
+myte-0017  # quality review, leak: 'fobi' i frågan ger svaret Skräck
+myta-0058  # quality review, boring: Floras 'främsta blomma' är en godtycklig detalj och ren gissning
+mytc-0067  # quality review, leak: Botvid ger Botkyrka
+mytc-0219  # quality review, leak: Franciskus ger San Francisco
+myta-0180  # quality review, wrong: Kerberos släpper in alla döda och hindrar dem från att gå ut; urvalet stämmer inte
+mytd-0083  # quality review, leak: 'bambuhuggaren' ger svaret bambuplanta
+mytc-0025  # quality review, leak: 'jättar hade slungat' ger svaret Jättekast
+myte-0028  # quality review, leak: Pelops syns i Peloponnesos
+mytd-0202  # quality review, boring: Vilken Saturnusmåne en viss krater ligger på är ren gissning
+mytd-0167  # quality review, leak: Kannon låter som Canon
+myta-0108  # quality review, leak: Minotauros innehåller Minos
+mytb-0122  # quality review, leak: 'lindormen' innehåller orm
+myta-0071  # quality review, leak: Döttrar till Nereus ger Nereider
+myta-0165  # quality review, leak: 'lotofagerna' ger svaret Lotus
+myta-0046  # quality review, leak: juni och Juno är samma ord
+myta-0053  # quality review, leak: Helios ger Helium
+myta-0234  # quality review, leak: Okeanos ger Ocean
+mytd-0172  # quality review, leak: cerealier ger Ceres
+myte-0019  # quality review, leak: musiken ger Muserna
+myta-0231  # quality review, leak: Hermafroditos innehåller båda föräldrarnas namn
+myta-0247  # quality review, leak: Herakles och Hercules är uppenbart samma namn
+myta-0033  # quality review, leak: Bacchus ger Backanaler
+mytf-0139  # quality review, leak: Lemurien ger Lemurer
+mytd-0238  # quality review, leak: Spindel och väv: namnet ger svaret
+mytb-0238  # quality review, leak: 'älvdansen' ger svaret dansande älvor
+myte-0203  # quality review, leak: Somnus liknar sömn/somna
+myte-0246  # quality review, silly: Att hästen var ihålig är självklart
+mytd-0138  # quality review, leak: Mami Wata låter direkt som mother water; övriga alternativ är skämtsamma
+nata-0124  # quality review, wrong: Arabiskans sahil betyder kust/strand, inte Saharas gräns
+nat-0098  # quality review, leak: Linné ger Linnea
+nate-0136  # quality review, leak: Ordet lejongap förklarar sig självt
+nate-0135  # quality review, leak: Namnet luktärt säger att den doftar
+natd-0035  # quality review, leak: 'snötäcke' i frågan ger Snögräns
+natc-0169  # quality review, leak: 'slätt längs en flod' ger Flodslätt
+natf-0100  # quality review, leak: Zinkblände innehåller svaret
+natb-0059  # quality review, wrong: Det är oftast James Hutton (skotte) som kallas den moderna geologins fader
+natb-0052  # quality review, leak: Perioden jura, svaret Jurabergen
+nata-0247  # quality review, leak: Jordnöt ger 'i jorden'
+natc-0135  # quality review, leak: Enda alternativet som handlar om hav
+natc-0128  # quality review, leak: 'berg' och 'havsbotten' ger Djuphavsberg
+nat-0054  # quality review, leak: Södra halvklotet ger Sydsken
+nate-0220  # quality review, leak: Blåregn ger blå
+natd-0247  # quality review, leak: archangelica betyder uppenbart ärkeängel
+natd-0239  # quality review, leak: Förutsägelse är samma sak som prognos
+nate-0126  # quality review, leak: Näckros ger Näcken
+nat-0011  # quality review, leak: Ekollon ger Ek
+nat-0044  # quality review, leak: Karljohan ger Karl XIV Johan
+natc-0070  # quality review, leak: 'rundad berghäll' ger Rundhäll
+natf-0239  # quality review, leak: Los Glaciares ger Glaciärer
+natb-0225  # quality review, leak: 'skalv som följer efter' ger Efterskalv
+natb-0108  # quality review, leak: 'mellan två istider' ger Mellanistider
+natd-0015  # quality review, leak: Varglaven ger varggift
+natd-0060  # quality review, leak: Enda titeln som nämner Lappland (Lapponica)
+nate-0175  # quality review, boring: Att ett träd är störst är självklart
+nate-0172  # quality review, leak: Ramslök och enda alternativet med 'lök'
+natd-0216  # quality review, leak: 'vinter och vår' ger Vårvinter
+nate-0157  # quality review, silly: Trivialt med orimliga felalternativ
+natf-0236  # quality review, boring: Meningslöst: 'badlands' säger självt att det är svårt
+natf-0073  # quality review, boring: Vilken besättningsman som såg röken är kuriosa ingen kan veta
+natf-0246  # quality review, silly: Tre 'Bara ...' gör 'I alla' självklart
+nate-0201  # quality review, leak: Enda alternativet med 'trädgård'
+natb-0192  # quality review, leak: Maiandros liknar meander så att inget behöver kunnas
+natb-0025  # quality review, leak: Vulkan ger Vulcanus
+nata-0199  # quality review, leak: Papper ger Papyrus
+nata-0144  # quality review, wrong: Etosha brukar översättas 'den stora vita platsen'
+natf-0134  # quality review, leak: Masai Mara ger Massajerna
+nata-0164  # quality review, ambiguous: Osäker: tolkningen av Eryri är omtvistad (ofta 'höglandet' snarare än örnarnas plats)
+nate-0137  # quality review, leak: 'blåklockans' ger Liten klocka
+nate-0188  # quality review, boring: Trivialt: en vattenkanna har en pip
+nate-0235  # quality review, leak: Vildrosor förklarar sig självt
+natd-0148  # quality review, boring: Självklart; falk och gris är skämtalternativ
+natc-0101  # quality review, leak: 'sänker vattenytan i en sjö' ger Sjösänkning
+natc-0137  # quality review, leak: 'krater' ger Kratersjö
+nata-0111  # quality review, leak: 'moln' i frågan ger Molnskog
+natf-0247  # quality review, leak: 'Naturreservat' och rubriken ger svaret; övriga alternativ orimliga
+nata-0270  # quality review, wrong: Osäker: 212 m-punkten på Söderåsen (Magleröd) ligger troligen utanför nationalparken. Kont
+natf-0081  # quality review, leak: Citrin – Citron: namnet ger svaret
+nate-0186  # quality review, leak: Koloniträdgård betyder odling; övriga alternativ orimliga
+natf-0181  # quality review, leak: 'Magmatisk' ger 'Magma stelnar'
+natf-0082  # quality review, leak: Rosenkvarts – rosa
+nate-0165  # quality review, leak: 'Hagtorn' innehåller torn, alltså tagg
+nata-0046  # quality review, ambiguous: Spekulativt; t.ex. honung (mjöd) är också försvarbart
+nata-0175  # quality review, leak: 'Södra Sveriges största mosse' ger Store Mosse
+nata-0200  # quality review, leak: Socker – sockerbeta
+nata-0014  # quality review, leak: Sirap/sött ger sockerlönn
+nate-0179  # quality review, leak: Kaktusfikon – kaktus
+natf-0166  # quality review, leak: Att skum är vitt kräver ingen kunskap
+natb-0139  # quality review, leak: 'Varmt väder' ger värmebölja
+natd-0101  # quality review, leak: 'Hur många år' ger årsringarna
+nate-0185  # quality review, leak: 'Plantskola' säger själv att det är växter
+nata-0005  # quality review, wrong: Uppgiften om 125,7 m-douglasgranen anses obekräftad och omtvistad
+nata-0209  # quality review, leak: Lingarn – linne
+natf-0219  # quality review, leak: Jord är bra för odling; kräver ingen kunskap
+nate-0178  # quality review, leak: Sjögräs – i havet
+nata-0031  # quality review, leak: Dahl – Dahlior
+natd-0062  # quality review, leak: Norrlandsgränsen – Norrlandicus
+natb-0255  # quality review, leak: 'Ökade temperaturen' ger uppvärmning
+natc-0228  # quality review, leak: 'Tillför vatten' ger Bevattning
+natc-0078  # quality review, leak: Glaciärer – glaciologi
+natb-0257  # quality review, leak: 'Vattnets' står i både fråga och svar
+natb-0216  # quality review, leak: Vulkaner – vulkanologi
+natc-0223  # quality review, leak: 'Vågor' ger Vågbrytare
+nate-0194  # quality review, leak: Blomkål – blomställningar, dessutom längst
+natf-0248  # quality review, boring: Pekpinne: trivial detalj med skämtsamma alternativ
+natc-0054  # quality review, leak: El Niño ger La Niña
+nate-0192  # quality review, leak: Olof Bromelius låter uppenbart svensk
+nata-0092  # quality review, leak: 'Nakna' i frågan ger Nakenfröiga
+nata-0098  # quality review, leak: 'Ett hjärtblad' ger Enhjärtbladiga
+natb-0215  # quality review, leak: 'Flygsand' ger Sanddyn
+rymc-0192  # quality review, leak: Canadarm innehåller 'arm'
+ryma-0209  # quality review, leak: Bara Pluto är också en himlakropp
+rymd-0021  # quality review, leak: Köl, akterskepp och segel ger Skeppet Argo
+ryma-0205  # quality review, leak: Ouranos är samma ord som Uranus
+rymf-0243  # quality review, silly: Satellittelefon utan master: övriga platser är orimliga
+ryma-0166  # quality review, boring: Svaret Jorden är självklart
+rymd-0225  # quality review, leak: 'Ekvator' står i både fråga och svar
+rymd-0147  # quality review, leak: Delphinus – delfin
+rymf-0142  # quality review, boring: Obskyr seriedetalj som ingen kan förväntas minnas
+ryma-0240  # quality review, wrong: Istäcke förklarar inte få kratrar (Callisto är isig men kraterfylld); det beror på att yta
+ryme-0200  # quality review, leak: Månen – månaden
+ryma-0120  # quality review, leak: 'Halleys komet' – Halley
+rymb-0171  # quality review, leak: Rosetta – Rosettestenen
+rymf-0234  # quality review, silly: Astronaut ger naturvetenskap; övriga ämnen orimliga
+rymd-0245  # quality review, leak: 'I rymden' ger Rymdväder
+ryma-0234  # quality review, leak: 'Än Neptunus' ger Transneptunska
+rymb-0180  # quality review, leak: Beagle 2 – HMS Beagle
+rymd-0092  # quality review, leak: 'Halvskugga' står i frågan
+rymd-0077  # quality review, leak: Norrskensovalen är enda alternativet med ämnesordet; ringformat område ger ovalen
+rymc-0202  # quality review, wrong: Osäker: Andøya Space ägs såvitt jag vet av norska staten (departement) och Kongsberg, inte
+rymf-0021  # quality review, leak: Google Earth förklarar sig självt (Earth = jorden)
+rymf-0202  # quality review, leak: Ordet generationsskepp ger ättlingarna
+rymc-0162  # quality review, leak: 'Väderprognoser' ger vädersatelliter
+rymf-0235  # quality review, silly: Solens yta och havsbottnen orimliga; vag fråga med givet svar
+ryme-0091  # quality review, leak: Jordbävning på Mars ger 'marsbävning'
+rymd-0202  # quality review, leak: 'Djupt blå' ger Blå timmen
+rymc-0231  # quality review, silly: Övriga alternativ orimliga, rätt svar längst och givet
+ryme-0095  # quality review, leak: Ordet marsmeteorit förklarar sig självt
+ryma-0194  # quality review, leak: 'Slår ned' ger nedslagskrater
+rymb-0038  # quality review, wrong: Osäker: namnet tolkas även som 'karlens (Tors) vagn'; kopplingen till Karl den store är om
+ryma-0187  # quality review, leak: 'Med jämna mellanrum' ger 'periodisk'
+rymc-0064  # quality review, wrong: Osäker premiss om 2011; svaret är dessutom en ren översättning av namnet
+rymd-0060  # quality review, leak: Synvilla + månen ger 'månillusionen'
+rymb-0027  # quality review, leak: Cepheider ger Cepheus
+rymc-0218  # quality review, leak: Sonden Magellan, enda Magellan bland alternativen
+rymd-0040  # quality review, leak: 'Sex stjärnor' ger sexhörningen
+ryma-0196  # quality review, leak: 'Utanför' ger 'yttre'; övriga alternativ påhittade
+spec-0212  # quality review, leak: Namnet Dance Dance Revolution och dansmattan säger sig självt
+spee-0185  # quality review, silly: Alla känner spelet; färg, vindriktning och datum är orimliga
+spea-0244  # quality review, leak: 'Dominobrickor' ger dominoeffekt
+spef-0018  # quality review, leak: 'Maker' i titeln säger att man skapar banor
+spef-0222  # quality review, leak: 'Neopets' innehåller husdjur (pets)
+sped-0156  # quality review, leak: Eiffeltornet ger Paris Las Vegas
+speb-0190  # quality review, wrong: Äldsta kända belägget för 'eSports' är brittiskt, 1999
+spea-0240  # quality review, leak: Rubriken 'Ensamspel' och vardagskunskap ger svaret
+spee-0031  # quality review, wrong: Även chans får normalt strykas, så lägsta summan är inte säkert 5
+spef-0049  # quality review, leak: Vattenpokémon nära vattendrag
+spec-0227  # quality review, silly: Självklart; övriga sätt är orimliga
+spec-0224  # quality review, leak: Enda alternativet med 'Poké'
+speb-0244  # quality review, leak: Frågan beskriver ordagrant en öppen värld
+spec-0220  # quality review, leak: Roguelike innehåller Rogue
+spef-0230  # quality review, silly: Plattformsspel och hopp är självklart
+speb-0143  # quality review, leak: Metroidvania innehåller Metroid
+spec-0127  # quality review, leak: 'Candy' betyder karameller
+spec-0211  # quality review, leak: Guitar Hero ger plastgitarren
+spee-0034  # quality review, leak: Bägarspelet ger Bägare
+spee-0084  # quality review, leak: Damspel ger 'Den blir dam'
+spee-0085  # quality review, leak: Kvarnspel ger Kvarn
+spef-0096  # quality review, leak: Share betyder dela
+spef-0109  # quality review, leak: Power Glove betyder handske
+spef-0140  # quality review, silly: Miniräknare och telefon är orimliga, tv uppenbart
+spef-0061  # quality review, leak: Education Edition ger lärare och elever
+spef-0156  # quality review, leak: Turordningsbaserad förklarar sig självt
+spee-0063  # quality review, silly: Felsvaren går inte att göra i en säck
+spef-0122  # quality review, leak: 'på papper' ger skrivaren
+spee-0155  # quality review, wrong: Spelnamnet bridge tros komma av biritch, inte av ordet för bro; dessutom självklar översät
+spee-0150  # quality review, leak: Ren räkning från tvåan till tian
+spee-0152  # quality review, leak: Finns i sjön ger Sjön
+spea-0239  # quality review, leak: 'tränar minnet' ger Memory
+spef-0228  # quality review, leak: Worms betyder maskar
+sped-0239  # quality review, leak: Flipperspel ger Flipprarna
+sped-0186  # quality review, leak: Lajv uttalas som live
+spee-0066  # quality review, leak: Lekens namn ger svaret
+spee-0067  # quality review, leak: Blindbock ger ögonbindel
+spee-0041  # quality review, silly: Konstig fråga där Fantasy är uppenbart
+spea-0126  # quality review, leak: Senap är gul
+spec-0210  # quality review, leak: 'rytm' i frågan ger Rytmspel
+spef-0105  # quality review, silly: Pantbank och kreditkort är orimliga för Game Pass
+spec-0158  # quality review, leak: Year Walk betyder årsgång
+spec-0236  # quality review, silly: Felsvaren är sådant man uppenbart inte krockar med
+speb-0226  # quality review, leak: 'sjunga' ger mikrofoner
+sped-0124  # quality review, leak: Giv heter dealer, så Dealer button är givet
+spef-0053  # quality review, leak: Snap antyder foto
+spef-0084  # quality review, leak: Football Manager ger tränare
+spef-0206  # quality review, leak: Star Stable betyder stall, alltså hästar
+speb-0250  # quality review, leak: Mario Kart ger Gokart
+spec-0123  # quality review, leak: Raket ger Rocket jumping
+spea-0234  # quality review, leak: Dungeons i frågan ger Dungeon master
+spee-0106  # quality review, leak: Bara rysk roulette är livsfarligt
+spee-0109  # quality review, leak: Axis & Allies betyder axelmakterna och de allierade
+spee-0238  # quality review, leak: Pandemic ger sjukdomar
+spec-0235  # quality review, leak: Space Invaders ger utomjordingar
+spec-0154  # quality review, leak: A Way Out antyder rymning
+spee-0245  # quality review, leak: 'svarta damen' ger svaret Svart
+speb-0241  # quality review, leak: The Sims ger Simlish
+spee-0199  # quality review, leak: Vändkort säger att ordningen vänder
+spef-0114  # quality review, leak: Rumble och rubriken Skaka loss ger vibration
+speb-0137  # quality review, leak: Sub-Zero säger själv kyla
+spec-0045  # quality review, leak: Amy Rose ger Rosa
+speb-0243  # quality review, leak: 'gratis' ger Free-to-play
+speb-0246  # quality review, leak: FIFA är fotbollsförbundet
+spee-0089  # quality review, leak: Namnet Goro Hasegawa avslöjar Japan
+spec-0159  # quality review, wrong: osäker: Frictional Games anges ofta ha sin bas i Malmö (grundat i Helsingborg)
+spef-0246  # quality review, leak: Battlefield förklarar sig självt
+spec-0124  # quality review, leak: Teleportera ger Telefrag
+spec-0132  # quality review, leak: Solrosor ger Solenergi
+spec-0156  # quality review, leak: Yarny betyder garnig
+spee-0046  # quality review, leak: Utbrytarkung förklarar sig självt
+spef-0097  # quality review, silly: Pannlampa och mössa med antenn gör svaret givet
+speb-0205  # quality review, leak: Wii Remote betyder fjärrkontroll
+spef-0171  # quality review, leak: Emerald betyder smaragd
+spof-0229  # quality review, silly: Simglasögon och domare är orimliga; musik är självklart
+spoa-0248  # quality review, silly: Alla vet; platt, rund och fyrkantig är orimliga
+spod-0213  # quality review, leak: Parc des Princes översätter sig självt
+spof-0239  # quality review, leak: Ordet svinrygg beskriver själv formen
+spo-0077  # quality review, leak: 'rysk hockey' i frågan ger svaret Ryssland
+spoa-0180  # quality review, leak: Fyra baser ger självklart en kvadrat
+spoa-0244  # quality review, leak: Catcher betyder den som fångar
+spoa-0126  # quality review, leak: Bengan Boys pekar direkt på Bengt
+spoa-0171  # quality review, leak: Century betyder hundra, ger 100 runs direkt
+spo-0149  # quality review, leak: Vasaloppet innehåller svaret Vasa
+spof-0180  # quality review, leak: 'fotboll' står i frågan; formuleringen är också krånglig
+spof-0217  # quality review, leak: Drakbåt ger drakhuvud
+spof-0247  # quality review, leak: Cykelboll ger cyklar
+spob-1015  # quality review, leak: Rubriken 'En garde' är ett fäktningsuttryck
+spof-0007  # quality review, silly: Knän, öron och armbågar är orimliga
+spoc-0247  # quality review, leak: Jokerit liknar Jokrarna
+spoc-0139  # quality review, leak: Endast 'Flying Finn' syftar på en finländare
+spoe-0068  # quality review, silly: Flygrädd och luftskepp/sövd i plan: bara tåg eller bil är rimligt
+spob-0602  # quality review, leak: Monaco i frågan och tre franska städer ger Monte Carlo
+spoc-0165  # quality review, leak: Schmeichel står i frågan och bara ett alternativ heter så
+spod-0247  # quality review, silly: Alla vet; övriga alternativ är orimliga
+spob-1105  # quality review, leak: 'hinder' i frågan ger Hinderlöpning
+spod-0231  # quality review, leak: Paint betyder färg
+spof-0197  # quality review, leak: Synchro förklarar sig självt
+spof-0117  # quality review, wrong: EM 1891 i Hamburg slutfördes, Oskar Uhlig står som segrare
+spoe-0164  # quality review, leak: Fee betyder avgift
+spoa-0101  # quality review, leak: Super Mario pekar direkt på tv-spelsfiguren
+spof-0137  # quality review, silly: Isscen och hästrygg är orimliga; prispallen är självklar
+spod-0123  # quality review, leak: Halfpipe betyder halvt rör
+spof-0091  # quality review, leak: Parallell ger sida vid sida; övriga är skämtalternativ
+spod-0113  # quality review, leak: Svikt betyder fjädring
+spof-0235  # quality review, silly: Alla vet; ett flygplan utan vingar är orimligt
+spof-0056  # quality review, leak: Uttrycket 'kasta in handduken' betyder redan att ge upp
+spod-0159  # quality review, silly: Kür till musik är självklart
+spof-0031  # quality review, silly: Övriga alternativ är skämtsamma
+spof-0033  # quality review, leak: Vindsurfing ger segel
+spod-0249  # quality review, leak: Fair play betyder i praktiken ärligt spel
+spoc-0121  # quality review, leak: 'idrottsbragd' i frågan ger Bragdguldet
+spod-0071  # quality review, silly: Kylskåp, bastu och frysbox är skämtalternativ
+spof-0070  # quality review, silly: Vind, sol och golvlutning är skämtalternativ
+spoe-0247  # quality review, leak: Bara ett alternativ heter Beckham
+spof-0224  # quality review, leak: Skridskoseglare ger segel
+spof-0193  # quality review, leak: 'fribrottning' i frågan är själva svaret
+spoc-0233  # quality review, leak: Tjejmilen ger 10 kilometer
+spof-0081  # quality review, silly: Domarens händer och motståndarens panna är orimliga
+spob-0908  # quality review, leak: LaserRun säger själv skytte och löpning
+spof-0209  # quality review, silly: Övriga alternativ är orimliga
+spod-0226  # quality review, silly: Fingrar och de fem första grenarna är orimliga
+spof-0249  # quality review, silly: Regn, smälta och fåglar är skämtalternativ
+spof-0154  # quality review, leak: Handcykel ger armarna
+spof-0231  # quality review, leak: e i e-sport är självförklarande
+spof-0160  # quality review, leak: Skate betyder åka skridskor
+spof-0162  # quality review, leak: Kick i kickflip betyder spark
+spo-0176  # quality review, leak: 'i hål på första slaget' översätter hole-in-one
+spof-0085  # quality review, silly: Även herrarna har självklart volter, matta och domare
+spof-0120  # quality review, leak: Kvadrupel betyder fyrdubbel
+spof-0155  # quality review, leak: 'water' i frågan ger Vatten
+spod-0172  # quality review, silly: Alla vet; fackla, flagga och boll är orimliga
+spod-0055  # quality review, silly: Övriga är påhittade ord; alla kan självmål
+spod-0137  # quality review, leak: Formel E ger El
+spod-0238  # quality review, leak: Roller derby ger rullskridskor
+spof-0240  # quality review, leak: Brännboll ger ropet Bränd
+spoc-0193  # quality review, leak: Henke är den självklara kortformen av Henrik.
+spoe-0115  # quality review, leak: 'Petit' betyder liten; svaret ges bort.
+spoe-0151  # quality review, leak: Lefty förklarar sig självt.
+spoe-0178  # quality review, leak: Flo-Jo bildas direkt av namnet i frågan.
+spod-0086  # quality review, leak: Universiaden ger universitetsstudenter.
+spof-0206  # quality review, leak: Western ger cowboys; övriga absurda.
+spoe-0240  # quality review, silly: Meningslös fråga med skämtalternativ.
+spof-0047  # quality review, leak: Flatland betyder platt mark.
+spof-0151  # quality review, leak: Deaf betyder döv.
+spod-0234  # quality review, leak: Footgolf säger att man sparkar.
+spoc-0051  # quality review, leak: 'Enbart kvinnor' ger Tjejvasan.
+spof-0125  # quality review, silly: Svaret är självklart, övriga absurda.
+spr-0189  # quality review, leak: Begynnelsebokstäverna bildar GAIS.
+sprd-0145  # quality review, leak: Pittsburgh ger Pitt.
+sprd-0240  # quality review, leak: Indiana står för indianernas land.
+spre-0080  # quality review, leak: 'Lopp' i loppmarknad ger loppor.
+sprc-0110  # quality review, ambiguous: Osäker grund: tefat kan lika gärna vara te + fat; 'enligt Wikipedia' går inte att veta.
+sprd-0113  # quality review, leak: Angelus betyder uppenbart ängel.
+spra-0194  # quality review, leak: Friggeboden ger Friggebo.
+sprf-0061  # quality review, wrong: Cin cin anses komma från kinesiskans qing qing; att det härmar glas är folklig tolkning.
+sprc-0217  # quality review, boring: Alla modersmålstalande vet att pluralen är hus.
+sprc-0219  # quality review, boring: Trivial böjning, inget att gissa på.
+spre-0193  # quality review, leak: Bokbindare förklarar sig självt.
+sprd-0169  # quality review, leak: Ox-ford ger oxar.
+sprd-0173  # quality review, leak: Odense ger Oden.
+sprd-0174  # quality review, leak: König-berg är genomskinligt Kungsberg.
+sprd-0175  # quality review, leak: Petersburg ger Petrus.
+spra-0205  # quality review, leak: Blingon visar själv blåbär och lingon.
+spr-0102  # quality review, leak: 'Ord som låter som det de betecknar' beskriver ljudhärmande.
+spra-0246  # quality review, leak: Ifö låter som Ivö.
+spra-0193  # quality review, wrong: Osäker: äldre 'kåk' är främst belagt som skampåle; befästning bör kontrolleras.
+sprc-0099  # quality review, ambiguous: Sax blir vanligen sosaxox i rövarspråket; markerat svar är omstritt.
+spre-0196  # quality review, silly: Sambo vs gift är självklart, övriga absurda.
+sprf-0129  # quality review, leak: Oxbridge visar själv Oxford och Cambridge.
+sprf-0130  # quality review, leak: Labradoodle visar själv labrador och pudel.
+sprf-0132  # quality review, leak: Franglais visar själv franska.
+sprf-0133  # quality review, leak: Svorska visar själv svenska och norska.
+sprf-0134  # quality review, leak: Singlish pekar ut Singapore.
+sprc-0109  # quality review, leak: Skaffel visar själv sked och gaffel.
+sprc-0111  # quality review, leak: Faktion visar själv fakta och fiktion.
+spre-0165  # quality review, leak: Skyskrapa skrapar mot skyn.
+sprd-0111  # quality review, leak: Olivia ger olivträdet.
+spre-0210  # quality review, leak: Bestseller förklarar sig självt.
+spre-0213  # quality review, leak: Hembygd ger ortens traditioner; övriga orimliga.
+spre-0207  # quality review, leak: Ficktjuv förklarar sig självt.
+spra-0260  # quality review, leak: Harskramla ger harar.
+sprd-0233  # quality review, leak: Cornwall ger korniska.
+sprc-0030  # quality review, leak: Partikelverb ger betoning på partikeln.
+sprc-0125  # quality review, leak: Svaret 'å' står i frågans exempel.
+spob-1020  # quality review, leak: Skidskytte förklarar sig självt.
+sprd-0134  # quality review, leak: Linda står i Belinda och -lind i frågan
+sprd-0176  # quality review, leak: Antarktis förklarar sig självt (ant-/anti + Arktis); bara rätt svar nämner motsats
+sprc-0053  # quality review, boring: Första belägg för ordet nyord kan ingen veta
+sprf-0152  # quality review, leak: Falso säger självt att det betyder falsk
+spra-0248  # quality review, leak: Sjanghaja ger bort Shanghai
+sprb-0189  # quality review, leak: Chauvin står i chauvinism
+spra-0184  # quality review, leak: Lasaros syns direkt i ordet lasarett
+spr-0182  # quality review, leak: Köpenhamn förklarar sig självt
+spra-0207  # quality review, leak: Köping innehåller köp; handelsplats är självklart
+spre-0197  # quality review, leak: Namne ger bort Namnet
+spre-0189  # quality review, leak: Livvakt förklarar sig självt
+spre-0233  # quality review, boring: Alla vet vad en trottoar är till för
+sprf-0221  # quality review, leak: Brussel och Bruxelles är nästan samma ord som Bryssel
+sprc-0229  # quality review, ambiguous: Osäker ordalydelse; ramsan finns i varianter och alternativen är nästan lika
+sprd-0231  # quality review, leak: Romanska ger bort Rom
+sprb-0170  # quality review, leak: Matrjona syns i matrjosjka
+spr-0083  # quality review, leak: Kyrillos syns i kyrilliska
+spre-0163  # quality review, leak: Kapare ger bort Kaparbrev
+sprf-0142  # quality review, leak: Att ordet bakom kanot betydde båt är självklart
+sprb-0040  # quality review, leak: Manx ger bort Isle of Man
+sprf-0053  # quality review, leak: Souterrain är nästan samma ord som suterräng
+spr-0140  # quality review, leak: Sandwich ger bort earlen av Sandwich
+spr-0141  # quality review, leak: Dahl syns i dahlian
+spr-0143  # quality review, leak: Nikotin i frågan pekar ut Nicot
+spr-0166  # quality review, leak: Sj hörs och syns i början av sju
+spra-0067  # quality review, leak: ”vid” i frågan ger bort Vidöppen
+spre-0183  # quality review, boring: Alla vet var en haklapp sitter
+spre-0192  # quality review, boring: Silver är självklart för alla
+teka-0024  # quality review, wrong: osäker: Cummings patent 1775 gällde främst vattenlåset, inte en högt placerad behållare
+tekc-0186  # quality review, leak: Ljuskronor ger bort Kronljus
+tekc-0225  # quality review, leak: Lysdioder är just LED
+tekd-0121  # quality review, leak: Bruk i frågan ger bort Bruksorter
+tekb-0163  # quality review, leak: Hoover står i Hooverdammen
+teke-0227  # quality review, leak: Starthjälp ger bort Startkablar
+tekb-0184  # quality review, leak: Ebb och flod är tidvatten
+tekc-0244  # quality review, leak: Sot i frågan ger bort Sotare
+teke-0187  # quality review, leak: Kors står i vändkorset
+tekd-0106  # quality review, leak: 'stor skala' säger massproduktion; övriga alternativ är småskaliga
+teka-0191  # quality review, leak: fickur bärs förstås i en (ur)ficka
+teke-0208  # quality review, leak: kvantdator + bitar ger kvantbitar
+tekb-0233  # quality review, leak: 'vattenvågor' ger Vågkraft
+tekc-0087  # quality review, leak: Falu rödfärg ger Falu koppargruva
+tekc-0144  # quality review, leak: Philishave ger Philips
+tekf-0052  # quality review, leak: vaxduk ger 'tyg bestruket med vax'
+tekb-0228  # quality review, leak: minnessticka/minnespinne ger enda alternativet med 'minne'
+tekd-0126  # quality review, leak: 'lukten' i frågan ger 'stanken'
+teke-0076  # quality review, leak: servostyrning säger själv att det är ratten
+teka-0149  # quality review, leak: linoleum ger linolja
+teke-0170  # quality review, leak: satellittelefon kopplar mot satellit
+teka-0142  # quality review, leak: termo- avslöjar föregångaren till termometern
+tekb-0229  # quality review, leak: Mac ger macOS
+tekf-0204  # quality review, leak: kardborre är själv växten som fastnar
+tekd-0182  # quality review, leak: neuronnät säger hjärnan
+tekd-0095  # quality review, leak: 'söka patent' ger Patent- och registreringsverket
+teka-0213  # quality review, leak: skördetröska säger själv skörda och tröska
+teke-0162  # quality review, silly: segel, häst och backning är skämtalternativ
+tekc-0165  # quality review, leak: dammsugarpåsen säger sig själv
+tekb-0217  # quality review, leak: 'Vattenfall' ger Vattenfallsstyrelsen
+tekc-0127  # quality review, leak: rund klinga ger cirkelsåg
+tekc-0106  # quality review, wrong: osäker: Horace H. Day var troligen gummifabrikör, inte kirurg; kontrollera
+tekd-0134  # quality review, leak: robotar ger Robotik
+tekd-0052  # quality review, leak: mikrotelefon = mikrofon och telefon
+teke-0195  # quality review, leak: pendelur ger Pendeln
+tekc-0250  # quality review, leak: barnens ytterkläder ger skolor och förskolor
+tekc-0196  # quality review, leak: 'framtill' ger Frontmatad
+tekf-0092  # quality review, leak: Galvani finns i ordet galvanisering
+teka-0089  # quality review, leak: Tefal och Teflon: namnet ger svaret
+tekd-0172  # quality review, leak: Skeppsvarven och rubriken ger 'Varvskrisen'
+tekc-0151  # quality review, leak: 'vikt' i frågan ger 'Viktband'; 'Vågband' är dessutom nära
+teka-0136  # quality review, leak: 'sex' finns i 'insexnyckel'
+tekc-0027  # quality review, leak: Namnet Phillips står i phillipsskruv
+tekc-0237  # quality review, silly: Gas-, ång- och kalldiskmaskiner är orimliga; poänglös indelning
+tekf-0238  # quality review, leak: 'tågfärja' ger 'Järnvägsvagnar'; övriga alternativ är orimliga
+tvse-0132  # quality review, leak: The Newsroom betyder nyhetsredaktionen
+tvsd-0211  # quality review, leak: Namnet Knyckertz (knycka) ger 'Tjuvar'
+tvse-0093  # quality review, leak: 9-1-1 är larmnumret, vilket ger larmcentralen
+tvse-0097  # quality review, leak: Ghost Whisperer säger att det gäller spöken
+tvsa-0182  # quality review, leak: Titan betyder jätte; rätt svar är dessutom längst
+tvsf-0084  # quality review, leak: 'Luftens hjältar' ger pilot; 'Kapten' ligger dessutom nära
+tvsd-0175  # quality review, leak: Gladiatorerna och American Gladiators
+tvse-0074  # quality review, leak: Lie to Me ger 'Lögner'
+tvsb-0171  # quality review, leak: 'bakar' ger 'Bake Off', övriga är inte bakprogram
+tvse-0048  # quality review, leak: East End i titeln ger London
+tvsf-0150  # quality review, leak: Skrotnisse ger skrotgård
+tvsd-0233  # quality review, wrong: osäker: Bolibompa kan ha hetat så redan från starten 1987, inte 1999; kontrollera
+tvsf-0144  # quality review, leak: Beppes godnattstund utspelas i sängen; övriga alternativ orimliga
+tvsd-0034  # quality review, boring: Inspelningskommun är en poänglös detalj
+tvsc-0244  # quality review, leak: Supernatural betyder övernaturlig
+tvsd-0197  # quality review, leak: Bamse (nalle) och Kylling (kyckling) ger svaret
+tvsd-0039  # quality review, leak: Titeln The Rain ger 'regnskurar'
+tvse-0077  # quality review, leak: Titeln Bones ger 'Skelett'
+tvsc-0243  # quality review, leak: Namnet Lucifer ger 'Helvetets härskare'
+tvsb-0213  # quality review, leak: 'Gift vid första ögonkastet' ger bröllopet
+tvse-0161  # quality review, leak: Fallout betyder radioaktivt nedfall
+tvsc-0031  # quality review, leak: Golden Girls och Golden Palace
+tvsd-0195  # quality review, leak: Lund står i programnamnet Fråga Lund
+tvsf-0178  # quality review, leak: Notknäckarna ger 'Musik'
+tvsf-0155  # quality review, leak: Anki ger 'En anka'
+tvsb-0192  # quality review, leak: Antikrundan ger 'Värderar antikviteter'
+tvse-0168  # quality review, leak: Highway to Heaven och rubriken ger ängel
+tvsf-0086  # quality review, silly: De fyra klassiska elementen kan alla utan att ha sett serien
+tvsf-0088  # quality review, leak: Sailor Moon ger 'Månens'
+tvsf-0089  # quality review, leak: Merkurius, Mars och Jupiter är uppenbart planeter
+tvsf-0167  # quality review, leak: Pistvakt ger skidbacken
+tvsf-0176  # quality review, leak: Ragge ger 'Raggare'
+tvsc-0038  # quality review, leak: Bewitched och rubriken 'Häxkonster' ger häxa
+tvsf-0005  # quality review, leak: Dinosaurie ger 'Dino'
+tvsb-0032  # quality review, leak: Masterchef betyder mästerkock
+tvse-0169  # quality review, leak: Under the Dome ger kupolen
+tvsb-0081  # quality review, wrong: osäker: Weise uppges ofta vara julvärd från 1972, inte första gången 1964; kontrollera
+tvse-0078  # quality review, leak: Cold Case betyder gammalt olöst fall
+tvsf-0137  # quality review, leak: Cartoon Network ger tecknade klassiker
+tvsd-0103  # quality review, leak: Killinggänget ger 'Glenn Killing'
+tvse-0073  # quality review, leak: Numb3rs ger matematik
+tvsb-0247  # quality review, leak: The Crystal Maze ger kristaller
+tvse-0088  # quality review, leak: Chicago Fire ger brandmän
+tvsc-0076  # quality review, leak: Låten Who Are You ger The Who
+tvsd-0147  # quality review, leak: 'Superhjältejul' pekar ut det enda hjältealternativet
+tvsb-0133  # quality review, leak: Lyckohjulet är översättningen av Wheel of Fortune
+tvsf-0054  # quality review, leak: General Hospital ger sjukhus
+tvsf-0055  # quality review, leak: Lagens änglar / L.A. Law ger advokater
+tvsd-0063  # quality review, boring: Bynamn på ett vykort är en poänglös detalj
+tvsb-0135  # quality review, ambiguous: Även den norska tågresan sågs av över en miljon
+tvsd-0165  # quality review, leak: BJ är initialerna i Barnjournalen
+tvsc-0159  # quality review, leak: Piggy betyder gris
+tvsf-0065  # quality review, leak: Hitchcock står i seriens titel
+tvsf-0217  # quality review, leak: Klovn är uppenbart 'Clown'
+tvse-0138  # quality review, leak: Titeln Revenge betyder hämnd
+tvse-0106  # quality review, leak: Titeln Weeds är slang för marijuana
+tvsd-0209  # quality review, leak: Morgonsoffan ger morgonprogram
+tvsd-0177  # quality review, leak: Robins ger Robin Paulsson
+tvsb-0156  # quality review, leak: På spåret ger tåg
+tvsd-0083  # quality review, leak: Robinson står i romantiteln
+tvsf-0193  # quality review, leak: 'filmkritikern' ger Filmkrönikan
+tvsf-0195  # quality review, leak: Måndagsbörsen ger Hamburger Börs
+tvsd-0077  # quality review, leak: Lilla Aktuellt ger nyhetsprogram
+tvsa-0080  # quality review, leak: Ordet Anatomy i titeln ger svaret
+tvsf-0250  # quality review, leak: The Masked Singer: att ta av masken är självklart
+tvsb-0087  # quality review, wrong: osäker: de Wahl var 1897 troligen redan etablerad skådespelare, inte teaterelev (förklarin
+tvse-0066  # quality review, leak: Teen Wolf ger svaret Varulv
+tvsf-0138  # quality review, leak: Eurosport innehåller svaret
+varc-0245  # quality review, leak: 'flaska' i frågan ger Flaskpost
+varc-0246  # quality review, leak: 'brevkontakt' ger Brevvän
+vara-0177  # quality review, leak: Burning Man: att en människofigur bränns är givet
+vard-0226  # quality review, leak: 'födelsehoroskop' ger födelsetid och födelseort
+varf-0032  # quality review, leak: Lions betyder lejon
+varc-0124  # quality review, leak: trasmatta ger svaret tygtrasor
+varb-0184  # quality review, wrong: osäker på året: Unicef anger vanligen 1954 för Danny Kayes utnämning
+varf-0148  # quality review, leak: Ox i Oxfam ger Oxford
+varc-0023  # quality review, leak: fez och Fès är nästan samma ord
+varc-0108  # quality review, leak: basker ger Baskien
+varf-0085  # quality review, leak: pennkniv ger gåspennor
+varf-0003  # quality review, leak: högerregeln ger svaret
+varf-0210  # quality review, leak: eldningsförbud förklarar sig självt
+varc-0139  # quality review, wrong: Charles Hall fick faktiskt patent på sin vattensäng (US 3585356, 1971)
+vare-0118  # quality review, wrong: osäker: att Jingle Bells skrevs för Thanksgiving är en obelagd sägen
+vara-0106  # quality review, leak: månfesten ger månkakor
+vard-0144  # quality review, leak: biblio betyder bok och felalternativen är orimliga
+vara-0251  # quality review, leak: himmelsfärd ger svaret
+varf-0011  # quality review, leak: Advokat står i både frågan och Advokatsamfundet
+vara-0249  # quality review, leak: Rubriken Majstången och frågan ger bort midsommarstången
+varb-0211  # quality review, leak: Energimärkningen visar hur energikrävande: svaret står i frågan
+varb-0001  # quality review, leak: Augusti → Augustus
+varb-0004  # quality review, leak: Februari → Februus
+vard-0198  # quality review, leak: Månad i frågan och rubriken ger Månadssten
+vare-0076  # quality review, leak: Dop → Dopp syns direkt; förklaringen handlar om annat
+varf-0232  # quality review, leak: Stormkök → klarar hård vind
+varf-0244  # quality review, silly: Felalternativen med 'Bara' är orimliga
+varc-0147  # quality review, leak: Skohorn → Djurhorn
+varf-0221  # quality review, leak: Tystnadsplikt förklarar sig själv
+varf-0129  # quality review, silly: Felalternativen är uppenbart orimliga
+varf-0157  # quality review, leak: Stående ovationer → reser sig
+varf-0056  # quality review, leak: Doktor → doktorshatt
+vare-0228  # quality review, leak: Leta efter ägg → Äggjakt
+varf-0037  # quality review, leak: Laxe (lax) bor förstås i vattnet
+varc-0250  # quality review, leak: Gymnastikskor → Gympadojor
+vard-0117  # quality review, leak: Hvede = vete står i frågan
+vara-0090  # quality review, leak: Tomatina → tomater
+varb-0216  # quality review, leak: Monark → Monarki
+varb-0218  # quality review, leak: Saknar majoritet → minoritetsregering
+varc-0249  # quality review, leak: 'utan slips' → antislipströja
+vara-0245  # quality review, leak: Gustav Adolfsdagen → Gustav II Adolf
+vard-0217  # quality review, leak: Buketter med budskap → blomsterspråk
+varc-0216  # quality review, leak: 'Ett enda stycke' → Onepiece
+varf-0212  # quality review, leak: Radhus → hus på rad
+varf-0211  # quality review, leak: Skraplott → skrapar
+vard-0123  # quality review, wrong: osäker: travade bakverk brukar kopplas till medeltidens England; romarna bröt en kaka över
+varc-0046  # quality review, leak: Tops → Topz
+varb-0005  # quality review, leak: Tor → Torsdag
+varb-0007  # quality review, leak: Saturday → Saturnus
+varb-0008  # quality review, leak: Måndag → Månen
+varb-0110  # quality review, leak: Telegraph Union → teleunionen
+veta-0181  # quality review, leak: Tyngdkraftens angreppspunkt → tyngdpunkt
+vetc-0037  # quality review, leak: Nobelinstitutet → Nobelium
+vetc-0232  # quality review, leak: Mendelejev → Mendelevium
+veta-0246  # quality review, leak: Mellan ledare och isolator → halvledare
+veta-0008  # quality review, wrong: Man räknar oftast sex klassiska enkla maskiner; fem var Herons lista
+vetf-0234  # quality review, leak: Fast till flytande = smälta
+vete-0162  # quality review, silly: Orimliga felalternativ och längre rätt svar
+vetf-0015  # quality review, leak: Parallella sidor → parallelltrapets
+vetc-0002  # quality review, leak: Enda alternativet uppkallat efter en person
+vetf-0157  # quality review, leak: Marinarkeolog → under vatten
+vetf-0166  # quality review, leak: Indium → Indigo
+vet-0074  # quality review, leak: Tor ger direkt Torium
+vetc-0180  # quality review, leak: Curie ger Curium; dessutom uppkallat efter både Marie och Pierre
+vetc-0231  # quality review, leak: Amerika ger Americium
+vetb-0016  # quality review, leak: Tantal ger Tantalos
+vetf-0090  # quality review, leak: Tum ger tummen
+veta-0104  # quality review, leak: Bose ger boson
+vetd-0097  # quality review, leak: Härdare är det som får något att stelna
+vetd-0020  # quality review, leak: Fluorescens ger fluorit
+vetf-0209  # quality review, leak: 'Numerolog' och rubriken ger 'Tal'
+vetd-0061  # quality review, leak: Magneter ger magnetit
+vetc-0132  # quality review, leak: Jordmagnetismen ger De Magnete
+veta-0212  # quality review, leak: Magnet och elektrisk ger elektromagnet
+vete-0233  # quality review, leak: 'Mikrobiolog' ger svaret och felalternativen är löjliga
+vetf-0049  # quality review, leak: Googol ger googolplex
+vetb-0013  # quality review, leak: Skandinavien ger skandium
+vetb-0014  # quality review, leak: Gadolinium ger Gadolin
+vetf-0221  # quality review, leak: 'Statistik' ger 'staten'
+vetd-0089  # quality review, leak: Polyeten ger eten
+vetd-0168  # quality review, leak: 'Bioplast' förklarar sig själv
+vetd-0093  # quality review, leak: Cellofan ger cellulosa
+vete-0127  # quality review, leak: 'Marin' betyder hav
+veta-0232  # quality review, leak: Energeia är uppenbart energi
+vetf-0089  # quality review, leak: Fjärdingsväg ger en fjärdedel
+vetd-0233  # quality review, leak: Sockervadd ger socker
+veta-0080  # quality review, leak: Hälften ger halveringstid
+vetf-0177  # quality review, leak: Kväve ger 'kväver'
+veta-0245  # quality review, leak: 'Minskningen i längd' ger längdkontraktion
+vetf-0132  # quality review, leak: Runor ger runologi
+vetf-0199  # quality review, leak: 'I huvudet' ger 'hjärnan'
+vetf-0214  # quality review, leak: Motsatsen till symmetri är ordet med a- framför
+vete-0224  # quality review, leak: 'Mikro' ger att de inte syns
+vete-0183  # quality review, leak: 'Resistent' betyder motståndskraftig
+vetd-0184  # quality review, leak: Vinsyra ger vindruvor
+vetf-0114  # quality review, leak: 'Ufolog' ger ufo
+vetf-0024  # quality review, leak: 'Penta' betyder fem
+vetc-0239  # quality review, leak: Rutherford ger rutherfordium
+vetc-0241  # quality review, leak: Bohr ger bohrium
+vetf-0236  # quality review, leak: 'Genomsnittlig' betyder medel
+vetf-0115  # quality review, leak: 'Futurolog' ger framtiden
+veta-0136  # quality review, leak: Frågan beskriver ordet värmeutvidgning
+vetd-0042  # quality review, leak: 'Fryser spränger' ger frostsprängning
+vete-0240  # quality review, leak: 'Zoolog' ger djur
+vete-0124  # quality review, leak: 'Astrobiolog' betyder liv i rymden
+noj-0057  # quality review, wrong: the first selection was held in 1959
+fdne-0225  # quality review, wrong: ship cats do not have more toes in general
+tvsb-0180  # the question no longer names the series
+barf-0076  # sources differ on the wood
+konb-0035  # same fact as vrl-0026
+mytf-0125
+djuc-0017
+djua-0180
+flae-0246
+mata-0049
+matf-0065
+spea-0092

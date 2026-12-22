@@ -21,10 +21,10 @@ and the frozen list of questions separately, so a vote or answer only updates on
 ## Question data at startup
 
 Wrangler runs `scripts/pack-bank.ts` before local development and deployment.
-It validates the shared bank, packs the stored pool sets, and writes
-the sets, ID index and individual question rows to three private text modules
-under `.generated/`. The Worker loads them on demand without a storage request.
-A pool reveal parses just the matching question. Duels and rooms can still
+It validates the shared bank and its translations, and writes the ID index, the pool sets and
+one compressed file of question texts per language under `.generated/`. The texts are gzipped in
+small blocks. The Worker loads them on demand without a storage request, and a pool reveal
+unpacks just the block with the matching question. Duels and rooms can still
 draw from the entire original list. The Worker test suite runs the same packer
 and compares every question and set against the shared implementation.
 
@@ -290,8 +290,8 @@ exercise a fresh constructor against populated storage.
 
 ## Known gaps
 
-- The question bank, answers included, is bundled into the Worker. Fine for a prototype;
-  a larger bank belongs in D1 or R2.
+- The question bank, answers included, is bundled into the Worker, about 3 MB per language.
+  Two languages make a 12 MB upload, and the limit is 64 MB.
 - No rate limiting, no cheating-suspicion score for players, no device attestation.
 - An answer costs three object calls after the duel or set itself. Fine at prototype
   scale; at volume the statistics should go through a Queue.

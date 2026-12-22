@@ -1,3 +1,4 @@
+import { existsEverywhere } from "../src/translations";
 import { describe, expect, it } from "vitest";
 import { bankSv } from "../src/bank";
 import { POOL_SET_SIZE } from "../src/config";
@@ -211,6 +212,6 @@ describe("stored pool layout", () => {
 
   it("covers the real bank", () => {
     const layout = realLayout as PoolLayout;
-    expect(growPoolLayout(bankSv, layout), "run npm run questions").toEqual(layout);
+    expect(growPoolLayout(bankSv, layout, existsEverywhere), "run npm run questions").toEqual(layout);
   });
 });

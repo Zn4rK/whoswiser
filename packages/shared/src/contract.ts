@@ -4,6 +4,7 @@
  * native Swift and Kotlin clients. See `routes` at the bottom for the endpoints.
  */
 import { z } from "zod";
+import { ALL_LANGUAGES, type Language } from "./language";
 import { socialRoutes, socialAdminRoutes } from "./social";
 
 export const UserSchema = z.object({ id: z.string(), name: z.string() });
@@ -26,6 +27,10 @@ export const ProvidersSchema = z.object({ apple: z.boolean(), google: z.boolean(
 export const AuthStartResultSchema = z.object({ url: z.string().url(), state: FlowKey });
 export const AuthDoneSchema = z.object({ ok: z.literal(true) });
 export const AuthFinishResultSchema = z.union([SessionSchema, z.object({ nameRequired: z.literal(true) }), AuthDoneSchema]);
+
+export const LanguageSchema = z.enum(ALL_LANGUAGES as [Language, ...Language[]]);
+/** The question languages to offer in the app, with how many questions each has. */
+export const LanguagesSchema = z.array(z.object({ id: LanguageSchema, name: z.string(), questions: z.number().int() }));
 
 export const MarkSchema = z.enum(["right", "wrong"]);
 export type Mark = z.infer<typeof MarkSchema>;
@@ -305,7 +310,7 @@ export const AdminQuestionSchema = z.object({
   difficulty: z.number(),
   seedDifficulty: z.number(),
   reports: z.partialRecord(ReportReasonSchema, z.number().int()),
-  notes: z.array(z.object({ reason: ReportReasonSchema, note: z.string(), at: z.number() })),
+  notes: z.array(z.object({ reason: ReportReasonSchema, note: z.string(), at: z.number(), language: z.string().optional() })),
   quarantined: z.boolean(),
   suspicious: z.array(z.enum(["inverted_skill", "popular_distractor"])),
 });
@@ -366,7 +371,8 @@ export const RoomAnswerSchema = InRoom.extend({ index: z.number().int().min(0), 
 /** Hosts authenticate on upgrade. Only guest tickets travel in a socket message. */
 export const RoomCommandSchema = z.discriminatedUnion("type", [
   z.object({ type: z.literal("guest"), ticket: RoomTicketSchema }),
-  SignUpRequestSchema.extend({ type: z.literal("join") }),
+  // An unknown language falls back to the room's, so a newer page can still join an older server.
+  SignUpRequestSchema.extend({ type: z.literal("join"), language: z.string().max(16).optional() }),
   RoomVoteRequestSchema.extend({ type: z.literal("vote") }),
   RoomNextSchema.extend({ type: z.literal("next") }),
   RoomAnswerSchema.extend({ type: z.literal("answer") }),
@@ -438,6 +444,8 @@ export const routes = {
   joinRoom: { method: "POST", path: "/api/rooms/:code/join", body: SignUpRequestSchema, response: RoomViewSchema },
   roomAnswer: { method: "POST", path: "/api/rooms/:code/answer", body: RoomAnswerSchema, response: RoomViewSchema },
   advanceRoom: { method: "POST", path: "/api/rooms/:code/next", body: RoomNextSchema, response: RoomViewSchema },
+  /** Public. Send the chosen id as X-Question-Language on every request. */
+  languages: { method: "GET", path: "/api/languages", response: LanguagesSchema },
   signUp: { method: "POST", path: "/api/users", body: SignUpRequestSchema, response: SessionSchema },
   me: { method: "GET", path: "/api/me", response: PrivateUserSchema },
   authProviders: { method: "GET", path: "/api/auth/providers", response: ProvidersSchema },

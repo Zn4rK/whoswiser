@@ -177,6 +177,13 @@ export const sofa = defineGlobalStyles({
   },
   ".sofa-form": { width: "100%" },
   ".sofa-form label": { ...typography.heading, fontSize: "1.25em" },
+  ".sofa-form .sofa-language": {
+    ...typography.label, fontSize: ".92em", display: "flex", alignItems: "center", gap: space.tight, flexWrap: "wrap"
+  },
+  ".sofa-language select": {
+    flex: "1 1 auto", fontFamily: "inherit", minHeight: "2.75em", padding: `0 ${space.item}`, fontSize: "1em", color: "var(--colors-ink)",
+    background: "var(--colors-canvas)", borderRadius: radius.field, border: edge.light
+  },
   ".sofa-form input": {
     textAlign: "left",
     background: "var(--colors-canvas)",

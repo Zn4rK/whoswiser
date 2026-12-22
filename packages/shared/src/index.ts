@@ -6,6 +6,7 @@ export * from "./rng";
 export * from "./taxonomy";
 export * from "./categories";
 export * from "./questions";
+export * from "./language";
 export * from "./select";
 export * from "./slots";
 export * from "./duel";

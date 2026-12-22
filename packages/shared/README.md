@@ -8,6 +8,7 @@ Everything the server and every client must agree on. Plain TypeScript, consumed
 | `contract.ts` | zod schemas for every HTTP and WebSocket payload, plus the `routes` table |
 | `taxonomy.ts`, `categories.ts` | the categories (id, Swedish and English name), copied from `questions/taxonomy.json` by `npm run categories`; older category names and what replaced them |
 | `questions.ts`, `bank.ts` | question schema, validation, the active Swedish bank |
+| `language.ts`, `translations.ts` | the languages, the question language of a request, and the translated texts |
 | `select.ts` | category choices, round selection (unseen first, mixed scope, never quarantined), fixed pool sets |
 | `slots.ts` | one player's attempt at one question: option order, clock, verdict |
 | `duel.ts` | duel rules: turn order, reveal, answer, timeouts, forfeits, per-player view |
@@ -30,6 +31,27 @@ Two rules shape the payloads:
   and it hides the opponent's marks for rounds the viewer has not finished.
 - `QuestionView` carries the shuffled options but no answer. `AnswerResult` is the only
   payload with the correct option, the explanation and the source.
+
+## Languages
+
+A question is an id. Its text exists in one or more languages, always with the options in the same order. The game
+stores only ids, option positions and seeds, so two players can get the same question, one in Swedish and one in
+English, and their answers, scores and statistics are the same thing.
+
+- The client sends `X-Question-Language: en` with its requests. Without it the player gets Swedish. The server ignores
+  `Accept-Language`: many Swedes have their phone in English. `GET /api/languages` lists the choices.
+- **Which questions** are drawn follows everyone who may play them. A Swedish duel uses the whole Swedish bank. A duel
+  with an English player draws only questions that exist in both languages. While the opponent is unknown, the round is
+  drawn from the shared ones.
+- **Which text** a player sees follows that player. In Soffquiz the TV shows the host's language and a guest may
+  pick another one when joining.
+- Pool sets are shared by all languages. An English player is offered the sets where every question is translated, and
+  is ranked against everyone who played that set. The daily quiz always works in every language.
+- Category names on the wire stay Swedish. They are keys; `categories.ts` has the English names.
+
+To add a language, add its texts (see [`questions/README.md`](../../questions/README.md#languages)) and one entry in
+`LANGUAGES` and one in `translations.ts`. No game rule changes. The texts are part of the Worker upload,
+about 3 MB per language. Two languages make a 12 MB upload, and [the limit](https://developers.cloudflare.com/workers/platform/limits/#worker-size) is 64 MB.
 
 ## Duel rules in one paragraph
 
@@ -134,4 +156,5 @@ npm test -w @whoswiser/shared
   discrimination, and the guessing floor is fixed at 0.25.
 - Thresholds (quarantine, suspicion, label cut-offs) are first guesses to tune on real data.
 - Seen-question history is an exact id set, not the Bloom filter from the design document.
-- Swedish only.
+- Only question texts are translated. Buttons, error messages and category names in the clients are Swedish.
+- `avoid_with` (questions that give each other away) is in the bank but not read by the selection yet.
