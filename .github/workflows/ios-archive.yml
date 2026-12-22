@@ -60,7 +60,7 @@ jobs:
           expected = {
               "CFBundleIdentifier": "com.eagerpatch.whoswiser",
               "CFBundleShortVersionString": "1.0",
-              "CFBundleVersion": "39",
+              "CFBundleVersion": "40",
               "CFBundleSupportedPlatforms": ["iPhoneOS"],
               "APIOrigin": "https://whoswiser.com",
           }
@@ -70,6 +70,11 @@ jobs:
           if info["DTSDKName"] != "iphoneos27.2":
               raise SystemExit("Expected the iOS 27.2 device SDK")
           plistlib.loads((app / "PrivacyInfo.xcprivacy").read_bytes())
+          for lang in ("sv", "en"):
+              for table in ("Localizable.strings", "InfoPlist.strings"):
+                  resource = app / f"{lang}.lproj" / table
+                  if not resource.is_file() or not resource.stat().st_size:
+                      raise SystemExit(f"Missing language resource {lang}/{table}")
 
           # This repository is public. Refuse source, logs, signing material,
           # symlinks and unreviewed resources instead of uploading a build tree.
@@ -94,18 +99,18 @@ jobs:
               if sensitive.search(path.read_bytes()):
                   raise SystemExit("Unexpected credential or local testing marker")
           PY
-          ditto -c -k --norsrc --keepParent WhosWiser.xcarchive WhosWiser-1.0-39-unsigned.xcarchive.zip
+          ditto -c -k --norsrc --keepParent WhosWiser.xcarchive WhosWiser-1.0-40-unsigned.xcarchive.zip
 
       - name: Write a summary without raw logs
         if: ${{ !cancelled() }}
         run: |
-          echo 'Unsigned iOS 1.0 (39) · build ${{ steps.build.outcome }} · validation ${{ steps.validate.outcome }}' \
+          echo 'Unsigned iOS 1.0 (40) · build ${{ steps.build.outcome }} · validation ${{ steps.validate.outcome }}' \
             | tee "$RUNNER_TEMP/ios-summary.txt" >> "$GITHUB_STEP_SUMMARY"
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: ${{ !cancelled() }}
         with:
           archive: false
-          path: ${{ runner.temp }}/${{ steps.validate.outcome == 'success' && 'WhosWiser-1.0-39-unsigned.xcarchive.zip' || 'ios-summary.txt' }}
+          path: ${{ runner.temp }}/${{ steps.validate.outcome == 'success' && 'WhosWiser-1.0-40-unsigned.xcarchive.zip' || 'ios-summary.txt' }}
           if-no-files-found: error
           retention-days: 7
