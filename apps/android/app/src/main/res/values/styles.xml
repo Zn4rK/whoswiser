@@ -1,6 +1,7 @@
 <resources>
     <color name="canvas_color">#FFFAF5</color>
-    <string name="app_name">Who’s Wiser?</string>
+    <color name="launcher_gold">#FECD05</color>
+    <string name="app_name" translatable="false">Who’s Wiser?</string>
     <style name="QuizTheme" parent="Theme.AppCompat.Light.NoActionBar">
         <item name="android:windowBackground">@color/canvas_color</item>
         <item name="android:statusBarColor">@android:color/transparent</item>

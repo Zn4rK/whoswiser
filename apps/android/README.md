@@ -5,6 +5,8 @@ för att skapa eller återuppta ett rum. Uppdatera äldre testbyggen innan du st
 
 Native Kotlin och Jetpack Compose, Android 8 (API 26) eller senare. Appen använder samma Worker och frågor som iOS och webbklienten. Appnamnet finns i `app/src/main/res/values/styles.xml`. Gradle paketerar spelgrafik, inloggningsikoner, typsnitten Familjen Grotesk och Google Sans samt deras licenser från `../../brand`. Typsnitten finns lokalt i appen.
 
+Startikonen byggs av `prepareLauncherIcon` från [samma porträtt som iOS](../ios/WhosWiser/Assets.xcassets/AppIcon.appiconset/Icon.png). Android lägger själv på ikonens form. Den enfärgade varianten för temaikoner finns i `app/src/main/res/drawable/launcher_owl_mono.xml`. Spelet använder fortfarande helfiguren i `brand/owl.png`.
+
 Applikations-id för Google Play och Android App Links är `com.eagerpatch.whoswiser`. Kotlin-paketet är `com.whoswiser` och Gradle-projektet heter `WhosWiser`. Android installerar den här versionen som en egen app bredvid tidigare testbyggen med id `com.whoswiser`. Gästprofiler flyttas inte automatiskt. Båda apparna kan hantera samma inloggningslänkar, så välj den nya om Android frågar.
 
 När systemets animationer är avstängda ligger ugglan och stjärnorna stilla och konfettin uteblir. Ett svar är alltid spelbart så snart serverns klocka tillåter det.

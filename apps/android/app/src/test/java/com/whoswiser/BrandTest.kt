@@ -8,6 +8,17 @@ import org.junit.Assert.*
 import org.junit.Test
 
 class BrandTest : SwedishTextTest() {
+    @Test fun launcherUsesItsOwnAdaptivePortraitAndThemedMask() {
+        val launcher = File("src/main/res/mipmap-anydpi-v26/ic_launcher.xml").readText()
+        assertTrue(launcher.contains("@drawable/launcher_owl\""))
+        assertTrue(launcher.contains("@drawable/launcher_owl_mono\""))
+        val icon = File("build/generated/brand/drawable-nodpi/launcher_owl.png")
+        val header = ByteBuffer.wrap(icon.readBytes())
+        assertEquals(108 * 4, header.getInt(16))
+        assertEquals(108 * 4, header.getInt(20))
+        assertEquals(6, header.get(25).toInt()) // RGBA, so the adaptive background can show.
+    }
+
     @Test fun antiAliasingTriesMultisamplingBeforeIncreasingTheBufferSize() {
         val attempts = mutableListOf<Int>()
         val mode = RigSampling.choose(360, 360) { attempts.add(it.samples); it.samples == 2 }

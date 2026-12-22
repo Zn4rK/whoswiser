@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- A single alpha mask for launchers using the user's wallpaper colours. -->
+    <path android:fillColor="#FFFFFFFF" android:fillType="evenOdd"
+        android:pathData="
+            M54,31 C53,25 45,24 44,28 Q43,30 47,32
+            Q40,33 38,36 Q34,36 30,33 C27,31 26,37 28,41 Q23,40 27,47
+            C19,65 34,76 54,76 C74,76 89,65 81,47 Q85,40 80,41
+            C82,37 81,31 78,33 Q74,36 70,36 Q68,33 61,32
+            C68,26 58,21 54,31 Z
+            M54,53 C49,32 29,39 29,55 C29,66 40,71 47,68
+            Q54,79 61,68 C68,71 79,66 79,55 C79,39 59,32 54,53 Z" />
+    <path android:fillColor="#FFFFFFFF" android:fillType="evenOdd"
+        android:pathData="
+            M35,54 a7,8 0,1 0,14 0 a7,8 0,1 0,-14 0 Z
+            M42,51 a2,2 0,1 0,4 0 a2,2 0,1 0,-4 0 Z
+            M59,54 a7,8 0,1 0,14 0 a7,8 0,1 0,-14 0 Z
+            M62,51 a2,2 0,1 0,4 0 a2,2 0,1 0,-4 0 Z
+            M49,61 Q54,53 59,61 Q54,76 49,61 Z
+            M52,79 Q40,72 41,81 Q41,88 52,82 Q54,84 56,82 Q67,88 67,81 Q68,72 56,79 Q54,77 52,79 Z" />
+</vector>

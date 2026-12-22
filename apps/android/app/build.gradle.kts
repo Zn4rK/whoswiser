@@ -1,3 +1,7 @@
+import java.awt.Image
+import java.awt.image.BufferedImage
+import javax.imageio.ImageIO
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
@@ -28,7 +32,35 @@ if (signUpload) {
     require(origin.startsWith("https://")) { "A signed release requires an HTTPS origin." }
 }
 
+// Share the square store portrait with iOS. Android masks the centre 72 dp of
+// a 108 dp layer. Only the bow at the bottom needs to bleed into the overscan.
+val prepareLauncherIcon = tasks.register("prepareLauncherIcon") {
+    val portrait = rootProject.file("../ios/WhosWiser/Assets.xcassets/AppIcon.appiconset/Icon.png")
+    val output = layout.buildDirectory.file("generated/launcher/launcher_owl.png")
+    inputs.file(portrait)
+    outputs.file(output)
+    doLast {
+        val source = ImageIO.read(portrait)
+        require(source.width == source.height) { "The app icon must be square" }
+        val visible = 72 * 4
+        val margin = 18 * 4
+        val side = visible + 2 * margin
+        val scaled = source.getScaledInstance(visible, visible, Image.SCALE_AREA_AVERAGING)
+        val layer = BufferedImage(side, side, BufferedImage.TYPE_INT_ARGB)
+        val graphics = layer.createGraphics()
+        try {
+            graphics.drawImage(scaled, margin, margin, null)
+            val bottom = margin + visible
+            graphics.drawImage(layer, margin, bottom, bottom, side, margin, bottom - 1, bottom, bottom, null)
+        } finally {
+            graphics.dispose()
+        }
+        ImageIO.write(layer, "png", output.get().asFile)
+    }
+}
+
 val prepareBrand = tasks.register<Sync>("prepareBrand") {
+    from(prepareLauncherIcon) { into("drawable-nodpi") }
     from(rootProject.file("../../brand")) {
         include("owl.png", "wordmark.png", "play-sofa.webp", "play-trophy.webp", "play-duel.webp", "friends.png", "code.png",
             "google.png", "apple.png")
@@ -65,7 +97,7 @@ android {
         applicationId = "com.eagerpatch.whoswiser"
         minSdk = 26
         targetSdk = 36
-        versionCode = 41
+        versionCode = 42
         versionName = "1.0"
         buildConfigField("String", "ORIGIN", "\"$origin\"")
         buildConfigField("String", "CAST_ID", "\"$castId\"")
