@@ -1,24 +1,19 @@
 import type { Language } from "@whoswiser/shared";
+import { guidePath } from "./site";
 
-/** App links can override the browser preference. Browser region is not a game setting. */
-export function preferredLanguage(languages: readonly string[], override?: string | null): Language {
-  if (override === "sv" || override === "en") return override;
-  for (const tag of languages) {
-    const id = tag.toLowerCase().split(/[-_]/)[0];
-    if (id === "sv" || id === "en") return id;
-  }
-  return "en";
-}
+export const DEFAULT_LANGUAGE: Language = "en";
+const isLanguage = (value: unknown): value is Language => value === "sv" || value === "en";
 
-/** Keep explicit language choices through navigation and the sign-in callback in this tab. */
+/** App links take priority over translated guide URLs and the current tab's choice. */
 export function pageLanguage(): Language {
   const query = new URLSearchParams(location.search).get("lang");
-  const explicit = query === "sv" || query === "en" ? query : location.pathname?.startsWith("/en/") ? "en" : null;
+  const prefix = guidePath(location.pathname) ? location.pathname.split("/")[1] : null;
+  const explicit = isLanguage(query) ? query : isLanguage(prefix) ? prefix : null;
   const key = "whoswiser:language";
   let choice: string | null = null;
   try {
-    choice = sessionStorage.getItem(key);
     if (explicit) sessionStorage.setItem(key, explicit);
+    else choice = sessionStorage.getItem(key);
   } catch { /* The current page can still use the app link when storage is disabled. */ }
-  return preferredLanguage(navigator.languages?.length ? navigator.languages : [navigator.language], explicit ?? choice);
+  return explicit ?? (isLanguage(choice) ? choice : DEFAULT_LANGUAGE);
 }

@@ -7,7 +7,7 @@ import { Landing } from "../src/landing";
 import { CommunityRules } from "../src/community";
 import { GuidePage } from "../src/guide";
 import { guideLink, guidePath } from "../src/site";
-import { pageLanguage, preferredLanguage } from "../src/language";
+import { pageLanguage } from "../src/language";
 import { LanguageContext } from "../src/locale";
 import { guestPreference, roomLocale } from "../src/room/language";
 import { Ballot, MyVote, VoteSummary } from "../src/room/ballot";
@@ -25,24 +25,40 @@ const lobby: RoomView = {
   language: "sv",
 };
 
-it("follows the browser’s first supported language, including regional tags, unless the app overrides it", () => {
-  expect(preferredLanguage(["en-GB", "sv-SE"])).toBe("en");
-  expect(preferredLanguage(["da", "SV_FI", "en"])).toBe("sv");
-  expect(preferredLanguage(["fr-FR"])).toBe("en");
-  expect(preferredLanguage(["sv-SE"], "en")).toBe("en");
+it("starts in English even on Swedish devices and remembers only explicit language choices", () => {
   const values = new Map<string, string>();
   vi.stubGlobal("sessionStorage", { setItem: values.set.bind(values), getItem: values.get.bind(values) });
-  vi.stubGlobal("navigator", { languages: ["sv-SE"] });
-  vi.stubGlobal("location", { search: "?lang=en" });
-  expect(pageLanguage()).toBe("en");
-  vi.stubGlobal("location", { search: "" });
-  expect(pageLanguage()).toBe("en");
+  vi.stubGlobal("navigator", { language: "sv-SE", languages: ["sv-SE", "en"] });
+  const visit = (path: string) => {
+    vi.stubGlobal("location", new URL(path, "https://whoswiser.com"));
+    return pageLanguage();
+  };
+  for (const path of ["/", "/?lang=fr", "/play/ABC234", "/support", "/integritet", "/regler", "/cast"]) {
+    expect(visit(path)).toBe("en");
+  }
+  expect(values.size).toBe(0);
+  expect(visit("/support?lang=sv")).toBe("sv");
+  expect(visit("/account/delete#state=test")).toBe("sv");
+  expect(visit("/play/ABC234?lang=invalid")).toBe("sv");
+  expect(visit("/en/privacy")).toBe("en");
+  expect(visit("/sv/support")).toBe("sv");
+  expect(visit("/sv/support?lang=en")).toBe("en");
+  expect(visit("/")).toBe("en");
+  expect(visit("/en/support?lang=sv")).toBe("sv");
+  expect(visit("/")).toBe("sv");
+  vi.stubGlobal("sessionStorage", undefined);
+  expect(visit("/")).toBe("en");
+  expect(visit("/?lang=sv")).toBe("sv");
+  expect(visit("/sv/integritet")).toBe("sv");
 });
 
-it("defaults guests to the phone, keeps follow-TV explicit and trusts a reconnected seat", () => {
+it("defaults guests to the site, keeps follow-TV explicit and trusts a reconnected seat", () => {
   const guest = guestPreference(null, "en");
   expect(guest).toBe("en");
+  expect(guestPreference("sv", "en")).toBe("sv");
   expect(guestPreference("invalid", "sv")).toBe("sv");
+  expect(roomLocale(false, undefined, "sv", "en")).toBe("en");
+  expect(roomLocale(false, { ...lobby, language: undefined }, "sv", "en")).toBe("en");
   expect(roomLocale(true, lobby, guest, "en")).toBe("en");
   expect(roomLocale(true, lobby, guestPreference("", "en"), "en")).toBe("sv");
   expect(roomLocale(false, lobby, guest, "en")).toBe("sv");
@@ -102,7 +118,9 @@ it("keeps the player name and answer texts intact, using English labels and time
 });
 
 it("uses playable English counts on the landing page and preserves the duel link", () => {
-  const html = render(<Landing/>);
+  const html = renderToStaticMarkup(<Landing/>);
+  expect(html).toContain('href="?lang=sv">Svenska</a>');
+  expect(render(<Landing/>, "sv")).toContain('href="?lang=en">English</a>');
   const count = Object.values(englishTotals).reduce((a, b) => a + b, 0);
   expect(html).toContain(count.toLocaleString("en") + " questions in 24 categories");
   for (const { en } of CATEGORIES) expect(html).toContain(">" + en + "</strong>");
@@ -117,6 +135,7 @@ it("preserves help links and section anchors in both sets of standalone guides",
   for (const guide of ["support", "integritet"] as const) {
     const link = guideLink("en", guide);
     expect(guidePath(link)).toBe(guide);
+    expect(guidePath(guideLink("sv", guide))).toBe(guide);
     const page = <GuidePage guide={guide} logo="/logo.svg" owl="/owl.webp"/>;
     const html = render(page);
     const ids = (source: string) => Array.from(source.matchAll(/<section id="([^"]+)"/g), m => m[1]);

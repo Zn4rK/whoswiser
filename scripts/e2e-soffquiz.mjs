@@ -156,7 +156,7 @@ async function checkHeading(page) {
 async function checkTVReveal(browser) {
   const page = await browser.newPage({ locale: "sv-SE", baseURL: base, viewport: { width: 1280, height: 720 }, reducedMotion: "reduce" });
   const room = {
-    code: "ABC234", game: 1, phase: "question", index: 0, total: 7, serverNow: 1,
+    code: "ABC234", language: "sv", game: 1, phase: "question", index: 0, total: 7, serverNow: 1,
     players: ["Alex", "Mira", "Nils", "Elsa"].map(name => ({ name, score: 0 })),
     answered: 0, correctChoice: null, you: null, choice: null, yourAnswerCorrect: null,
     question: {
@@ -574,7 +574,7 @@ async function checkDisconnectTimeout(receiver) {
 // headers to same-site POSTs, which must be rejected even with a valid token.
 const nativeTraffic = { GET: 0, POST: 0, WS: 0, sent: 0, received: 0 };
 async function nativeHost(client) {
-  const headers = { "X-WhosWiser-Client": "android" };
+  const headers = { "X-WhosWiser-Client": "android", "X-Question-Language": "sv" };
   async function post(path, data, browserHeaders) {
     nativeTraffic.POST++;
     const response = await client.post("/api/" + path, {
@@ -675,7 +675,7 @@ async function play(browser, client) {
     });
     assert.ok(new URL(src).pathname.startsWith("/assets/" + name + "-") && src.endsWith(".webp"), src);
   };
-  await mira.goto("/play");
+  await mira.goto("/play?lang=sv");
   await mira.locator(".feature-heading > .piece canvas").waitFor();
   await checkPiecePoster(mira, "code");
   await mira.goto("/join/abc45");
@@ -703,7 +703,7 @@ async function play(browser, client) {
     if (path.endsWith(".bin")) models.push(path);
   };
   tv.on("request", trackModels);
-  await tv.goto("/");
+  await tv.goto("/?lang=sv");
   await tv.getByRole("textbox", { name: "Rumskod" }).waitFor();
   await tv.evaluate(() => document.fonts.ready);
   await shot(tv, "desktop");
@@ -796,7 +796,7 @@ async function play(browser, client) {
 
   for (const [page, name] of guests) {
     if (page === otto) {
-      await page.goto("/");
+      await page.goto("/?lang=sv");
       await page.evaluate(code => localStorage.setItem("whoswiser:guest:" + code, "corrupt"), code);
       const input = page.getByRole("textbox", { name: "Rumskod" });
       await input.fill("AB");
@@ -1181,7 +1181,7 @@ const browser = await chromium.launch({
 const client = await request.newContext({ baseURL: base });
 try {
   const account = await browser.newPage({ locale: "sv-SE", viewport: { width: 320, height: 640 } });
-  await account.goto(base + "/account/delete#state=invalid&code=invalid");
+  await account.goto(base + "/account/delete?lang=sv#state=invalid&code=invalid");
   await account.getByRole("heading", { name: "Radera ditt konto" }).waitFor({ timeout: 8000 });
   assert.match(await account.getByRole("alert").innerText(), /samma flik/);
   assert.equal(new URL(account.url()).hash, "");

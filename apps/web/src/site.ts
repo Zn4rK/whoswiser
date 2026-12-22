@@ -41,10 +41,10 @@ const english = {
 
 export const guideInfo = (language: Language, guide: Guide) => (language === "en" ? english : guides)[guide];
 export const guideLink = (language: Language, guide: Guide) =>
-  language === "en" ? (guide === "support" ? "/en/support" : "/en/privacy") : "/" + guide;
+  language === "en" ? (guide === "support" ? "/en/support" : "/en/privacy") : "/sv/" + guide;
 
 export function guidePath(path: string): Guide | undefined {
   const slug = path.replace(/\/$/, "");
-  if (slug === "/support" || slug === "/en/support") return "support";
-  if (slug === "/integritet" || slug === "/en/privacy") return "integritet";
+  if (slug === "/support" || slug === "/en/support" || slug === "/sv/support") return "support";
+  if (slug === "/integritet" || slug === "/en/privacy" || slug === "/sv/integritet") return "integritet";
 }

@@ -16,8 +16,8 @@ live in the [Android](../android/README.md) and [iOS](../ios/README.md) apps.
 | `/tv`, `/tv/:code` | Large-screen display with a QR code and live updates |
 | `/cast` | Web Receiver for Google Cast application `DF92C4B2` |
 | `/join/:code` | Validate a duel code locally and offer `whoswiser://join/:code` plus a copy button |
-| `/support`, `/en/support` | Get help with accounts, challenges, Soffquiz or reporting and contact Eagerpatch AB |
-| `/integritet`, `/en/privacy` | Read the privacy policy, who can see data, how long we keep it and how to request deletion |
+| `/support`, `/en/support`, `/sv/support` | Get help with accounts, challenges, Soffquiz or reporting and contact Eagerpatch AB |
+| `/integritet`, `/en/privacy`, `/sv/integritet` | Read the privacy policy, who can see data, how long we keep it and how to request deletion |
 | `/regler` | Read the in-app friends and chat rules. Link to `#anmal` for reporting and blocking, or `#sparas` for data retention |
 | `/account/delete` | Verify a saved account with its provider, then request explicit confirmation before erasing it |
 
@@ -33,13 +33,15 @@ QR code. The receiver only gets a room code and a sound preference.
 
 ## Languages
 
-The website uses the browser’s first supported language, Swedish or English. A link with
-`?lang=sv` or `?lang=en` overrides that choice for the tab, including a return from sign-in.
-The language link in the footer switches between them. Both support and privacy guides also
-have separate static HTML documents that keep the same section anchors.
+The website starts in English regardless of the browser language. Choose **Svenska** or
+**English** in the footer to switch languages in the current tab. The choice survives a
+return from sign-in. App links with `?lang=sv` or `?lang=en` take priority over the language
+in a guide URL and any earlier choice. Without JavaScript, the unprefixed support and privacy
+guides are in English. The `/sv/` and `/en/` versions share the same section anchors.
 
-In Couch Quiz a guest chooses a language before joining. The phone remembers that preference,
-including the option to follow the TV. Reconnecting with the same ticket restores the language
+In Couch Quiz a new guest starts with the website's language and can choose another before
+joining. The phone remembers that preference, including the option to follow the TV.
+Reconnecting with the same ticket restores the language
 returned for that seat by the server, even if the player picked another language in another room.
 The Cast receiver and TV follow the host. The server sends question text and options in the
 player’s language. The web client translates category labels only for display and keeps category
@@ -146,8 +148,8 @@ test guests. See [the full guide](../../README.md) for native hosting and deploy
   actions against the next snapshot. After five seconds away or a network change,
   the browser reconnects and restores the same seat. For shorter absences it checks
   the existing connection once. Healthy idle connections have no periodic polling.
-- The guest ballot in `src/room/ballot.tsx` keeps **Blandat** first, followed by
-  topics in Swedish alphabetical order. Only the options scroll. The header and
+- The guest ballot in `src/room/ballot.tsx` keeps **Mixed** first, followed by
+  topics sorted alphabetically in the player's language. Only the options scroll. The header and
   save action stay within the visual viewport when the keyboard opens.
 - The guest score includes a confirmed point while a question is open. At reveal,
   the room score already includes it. Only the host and TV get live answer counts.
@@ -162,6 +164,8 @@ test guests. See [the full guide](../../README.md) for native hosting and deploy
   When someone times out, the TV uses the score row for **Inget svar**.
 - `src/room/cast.ts` loads Google's receiver SDK only on `/cast`. Android and iOS are
   the senders. A browser can display a room using `/tv`.
+- `node scripts/e2e-language.mjs` checks the English default in a Swedish browser, the
+  language switch, static guides, and an English guest playing with a Swedish host.
 - `node scripts/e2e-soffquiz.mjs` uses installed Chrome to test two guests, a TV
   and a Cast receiver against the local Worker. The host uses the native HTTP contract.
   It also checks rejected web hosting, public metadata, voting, scoring, rematches,

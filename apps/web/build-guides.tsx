@@ -4,6 +4,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import type { Plugin } from "vite";
 import { APP_NAME, SITE_ORIGIN } from "../../packages/shared/src/config";
 import { GuidePage } from "./src/guide";
+import { DEFAULT_LANGUAGE } from "./src/language";
 import { LanguageContext } from "./src/locale";
 import { guideInfo, guideLink, guides, type Guide } from "./src/site";
 
@@ -42,7 +43,9 @@ export function publicGuides(brand: URL, languageEntry: URL): Plugin {
               <meta name="description" content={description}/>
               <link rel="canonical" href={canonical}/>
               {languages.map(lang => <link key={lang} rel="alternate" hrefLang={lang} href={SITE_ORIGIN + guideLink(lang, guide)}/>)}
+              <link rel="alternate" hrefLang="x-default" href={SITE_ORIGIN + guideLink(DEFAULT_LANGUAGE, guide)}/>
               <meta property="og:url" content={canonical}/>
+              <meta property="og:locale" content={language === "en" ? "en_GB" : "sv_SE"}/>
               <meta property="og:title" content={title + " · " + APP_NAME}/>
               <meta property="og:description" content={description}/>
               <meta property="og:image" content={SITE_ORIGIN + "/owl.png"}/>
@@ -56,7 +59,10 @@ export function publicGuides(brand: URL, languageEntry: URL): Plugin {
               </LanguageContext>
             </div></body>
           </html>);
-          this.emitFile({ type: "asset", fileName: path.slice(1) + ".html", source: "<!doctype html>" + html });
+          const source = "<!doctype html>" + html;
+          this.emitFile({ type: "asset", fileName: path.slice(1) + ".html", source });
+          // Unprefixed app and store links also need the default language before JavaScript runs.
+          if (language === DEFAULT_LANGUAGE) this.emitFile({ type: "asset", fileName: guide + ".html", source });
         }
       }
     },

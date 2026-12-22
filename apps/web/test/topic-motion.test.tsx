@@ -1,4 +1,6 @@
 import { renderToStaticMarkup } from "react-dom/server";
+import type { ReactNode } from "react";
+import { LanguageContext } from "../src/locale";
 import { describe, expect, it, vi } from "vitest";
 import { ANSWER_TIME_MS, TOPIC_INTRO_MS, type RoomView } from "@whoswiser/shared";
 import { questionPhase, remainingTime, topicPlacement } from "../src/room/topic-motion";
@@ -7,6 +9,7 @@ import { Board, Stage } from "../src/room/views";
 import { playerVerdict, playPoint, pointPath, priorRun } from "../src/room/feedback";
 
 const duration = ANSWER_TIME_MS;
+const renderSwedish = (page: ReactNode) => renderToStaticMarkup(<LanguageContext value="sv">{page}</LanguageContext>);
 const room: RoomView = {
   code: "ABCDEF", game: 1, index: 0, total: 10, phase: "question", serverNow: 0,
   players: [{ name: "Liv", score: 0 }], answered: 0, you: "Liv", choice: null,
@@ -20,7 +23,7 @@ const room: RoomView = {
 
 describe("Soffquiz scores", () => {
   function results(scores: number[], you: string | null) {
-    return renderToStaticMarkup(<Board tv={you === null} room={{ ...room, phase: "finished", question: null,
+    return renderSwedish(<Board tv={you === null} room={{ ...room, phase: "finished", question: null,
       players: scores.map((score, i) => ({ name: "Player" + i, score })), you }} />);
   }
 
@@ -42,7 +45,7 @@ describe("Soffquiz scores", () => {
   });
 
   it("announces real awards, ties and the personal score beyond the podium", () => {
-    const html = renderToStaticMarkup(<Board tv={false} room={{ ...room, phase: "finished", question: null,
+    const html = renderSwedish(<Board tv={false} room={{ ...room, phase: "finished", question: null,
       players: ["Kim", "Mira", "Noel", "Liv"].map((name, score) => ({ name, score: 4 - score })),
       awards: [
         { kind: "fastest", value: 1430, names: ["Kim", "Noel"] },
@@ -58,7 +61,7 @@ describe("Soffquiz scores", () => {
 });
 
 function render(remaining: number, patch: Partial<RoomView> = {}, pending: number | null = null, run = 0) {
-  return renderToStaticMarkup(<Stage room={{ ...room, ...patch }} tv={patch.you === null}
+  return renderSwedish(<Stage room={{ ...room, ...patch }} tv={patch.you === null}
     deadline={performance.now() + remaining} answer={() => {}} onTick={() => {}} pendingAnswer={pending} run={run} />);
 }
 

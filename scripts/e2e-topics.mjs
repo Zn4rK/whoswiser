@@ -23,7 +23,7 @@ try {
     if (/\/assets\/topic-posters-.*\.webp$/.test(pathname)) sheets.push(pathname);
     if (pathname.startsWith("/api/")) api.push(pathname);
   });
-  await page.goto(origin);
+  await page.goto(new URL("/?lang=sv", origin).href);
   // The hero shares its shaders with the topic list. The sofa, gloves and
   // trophy have independent buffers and must not count as owl downloads.
   const owl = page.locator(".owl.playing").first();

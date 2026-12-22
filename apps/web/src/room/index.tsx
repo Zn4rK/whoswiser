@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
-import { LanguageContext, locales, useLocale } from "../locale";
+import { LanguageContext, locales, localizeDocument, useLocale } from "../locale";
 import { guestPreference, roomLocale, type Preference } from "./language";
 import { APP_NAME, RoomCodeSchema, RoomTicketSchema, type RoomView } from "@whoswiser/shared";
 import { safeStorage } from "../backend/storage";
@@ -150,7 +150,7 @@ export function Room({ root, mode, code: initial }: RoomProps) {
   }
 
   useLayoutEffect(() => {
-    document.documentElement.lang = display;
+    localizeDocument(display);
     document.title = t("Soffquiz", "Couch Quiz") + " · " + APP_NAME;
   }, [display, t]);
 

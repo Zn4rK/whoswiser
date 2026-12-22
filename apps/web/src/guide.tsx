@@ -86,7 +86,7 @@ const support: Section[] = [
       <p>Välj <strong>Profil</strong>, öppna <strong>Kontoinställningar</strong> och välj <strong>Radera konto</strong>.
         Du kan också <a href="/account/delete">radera kontot på webben</a> med samma inloggning.
         För att radera en gästprofil använder du <strong>Konto och inloggning</strong> på den ursprungliga mobilen.</p>
-      <p>Raderingen är permanent. I <a href="/integritet#radering">integritetspolicyn</a> kan du se vad som tas bort.</p>
+      <p>Raderingen är permanent. I <a href="/sv/integritet#radering">integritetspolicyn</a> kan du se vad som tas bort.</p>
     </>,
   },
   {

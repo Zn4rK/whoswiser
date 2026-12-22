@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { pageLanguage } from "./language";
-import { LanguageContext, locales } from "./locale";
+import { LanguageContext, locales, localizeDocument } from "./locale";
 import { createRoot } from "react-dom/client";
 import { APP_NAME, SITE_ORIGIN } from "@whoswiser/shared";
 import { duelInvite, guidePath, guideInfo, isRulesPage, roomPath } from "./site";
@@ -17,15 +17,8 @@ async function boot() {
   }
   const path = location.pathname;
   const language = pageLanguage();
-  document.documentElement.lang = language;
+  localizeDocument(language);
   const { t } = locales[language];
-  if (language === "en") {
-    document.querySelector('meta[property="og:locale"]')?.setAttribute("content", "en_GB");
-    document.querySelector('meta[property="og:image:alt"]')?.setAttribute("content", "A purple owl with a yellow bow tie");
-    for (const meta of document.querySelectorAll('meta[name="description"], meta[property="og:description"]')) {
-      meta.setAttribute("content", "Join a Couch Quiz. Scan the QR code on the TV or enter the room code to play on your phone.");
-    }
-  }
   const deleting = /^\/account\/delete\/?$/.test(path);
   const rules = isRulesPage(path);
   const fragment = deleting ? location.hash.slice(1) : "";
