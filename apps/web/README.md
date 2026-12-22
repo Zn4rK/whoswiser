@@ -16,8 +16,8 @@ live in the [Android](../android/README.md) and [iOS](../ios/README.md) apps.
 | `/tv`, `/tv/:code` | Large-screen display with a QR code and live updates |
 | `/cast` | Web Receiver for Google Cast application `DF92C4B2` |
 | `/join/:code` | Validate a duel code locally and offer `whoswiser://join/:code` plus a copy button |
-| `/support` | Get help with accounts, challenges, Soffquiz or reporting and contact Eagerpatch AB |
-| `/integritet` | Read the privacy policy, who can see data, how long we keep it and how to request deletion |
+| `/support`, `/en/support` | Get help with accounts, challenges, Soffquiz or reporting and contact Eagerpatch AB |
+| `/integritet`, `/en/privacy` | Read the privacy policy, who can see data, how long we keep it and how to request deletion |
 | `/regler` | Read the in-app friends and chat rules. Link to `#anmal` for reporting and blocking, or `#sparas` for data retention |
 | `/account/delete` | Verify a saved account with its provider, then request explicit confirmation before erasing it |
 
@@ -30,6 +30,20 @@ The [Worker](../worker/README.md#soffquiz-traffic-and-cost) rejects browser atte
 to create and control a room. Each guest gets a random
 ticket stored per room. Neither the host token nor that ticket appears in the URL or
 QR code. The receiver only gets a room code and a sound preference.
+
+## Languages
+
+The website uses the browser’s first supported language, Swedish or English. A link with
+`?lang=sv` or `?lang=en` overrides that choice for the tab, including a return from sign-in.
+The language link in the footer switches between them. Both support and privacy guides also
+have separate static HTML documents that keep the same section anchors.
+
+In Couch Quiz a guest chooses a language before joining. The phone remembers that preference,
+including the option to follow the TV. Reconnecting with the same ticket restores the language
+returned for that seat by the server, even if the player picked another language in another room.
+The Cast receiver and TV follow the host. The server sends question text and options in the
+player’s language. The web client translates category labels only for display and keeps category
+keys and option positions unchanged for voting, artwork and scoring.
 
 ## Layout
 

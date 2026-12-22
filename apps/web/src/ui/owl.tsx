@@ -1,3 +1,4 @@
+import { useLocale } from "../locale";
 import { createContext, useContext, useEffect, useRef, useState } from "react";
 import still from "../../../../brand/owl.webp";
 import { makeRig, play, type Model, type Motion, type Pose } from "./rig";
@@ -164,6 +165,7 @@ export function playOwl(draw: Rig["draw"], interactive: boolean) {
 }
 
 export function Owl({ interactive = false, reaction }: { interactive?: boolean; reaction?: Pose }) {
+  const { t } = useLocale();
   const { canvas, visible, rig, size } = useRig("owl", reaction && reaction !== "cheer" ? "reaction" : "owl");
   const spin = useRef<(() => void) | null>(null);
   useEffect(() => {
@@ -179,7 +181,7 @@ export function Owl({ interactive = false, reaction }: { interactive?: boolean; 
   return <span className={rig ? "owl playing" : "owl"} data-visible={visible} data-reaction={reaction}>
     <img src={still} alt="" draggable={false} />
     <canvas ref={canvas} width={size} height={size} aria-hidden="true" />
-    {interactive && !reaction && rig && <button type="button" aria-label="Snurra på ugglan" onClick={() => spin.current?.()} />}
+    {interactive && !reaction && rig && <button type="button" aria-label={t("Snurra på ugglan", "Spin the owl")} onClick={() => spin.current?.()} />}
     {!reaction && <><i/><i/><i/></>}
   </span>;
 }

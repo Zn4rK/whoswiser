@@ -2,6 +2,7 @@ import { createHash } from "node:crypto";
 import { readFileSync, readdirSync } from "node:fs";
 import { gzipSync } from "node:zlib";
 import { defineConfig } from "vite";
+import englishTotals from "../../packages/shared/src/questions/counts.en.json";
 import { publicGuides } from "./build-guides";
 
 // Publish counts only. The bank and answer keys stay out of browser bundles.
@@ -26,10 +27,10 @@ const fileName = `assets/topics-${hash}.bin`;
 
 export default defineConfig({
   define: {
-    __CATEGORY_TOTALS__: JSON.stringify(totals),
+    __CATEGORY_TOTALS__: JSON.stringify({ sv: totals, en: englishTotals }),
     __TOPIC_PACK__: JSON.stringify({ url: "/" + fileName, ranges }),
   },
-  plugins: [publicGuides(new URL("../../brand/", import.meta.url)), {
+  plugins: [publicGuides(new URL("../../brand/", import.meta.url), new URL("./src/guide-language.ts", import.meta.url)), {
     name: "topic-models",
     configureServer(server) {
       server.middlewares.use("/" + fileName, (_, res) => {

@@ -1,11 +1,12 @@
 import type { RoomCommand, RoomView } from "@whoswiser/shared";
 
+export type Notice = "" | "reconnect" | "ballot" | "taken" | "full" | "started" | "invalidName";
 interface ConnectionOptions {
   code: string;
   ticket?: string;
   show: (view: RoomView, initial: boolean) => void;
   onPending: (move?: Move) => void;
-  notice: (message: string) => void;
+  notice: (message: Notice) => void;
   expired: () => void;
   unauthorized: () => void;
   removed: (kicked: boolean) => void;
@@ -99,7 +100,7 @@ export function connectRoom({ code, ticket, show, onPending, notice, expired, un
     if (closed || pending || !latest || !canSend(latest, move)) return;
     setPending(move);
     if (ready && socket?.readyState === WebSocket.OPEN) return flush();
-    notice("Återansluter …");
+    notice("reconnect");
     if (!socket || socket.readyState >= WebSocket.CLOSING) reconnect();
   }
 
@@ -146,8 +147,11 @@ export function connectRoom({ code, ticket, show, onPending, notice, expired, un
       clearTimeout(watchdog);
       if (error.code === "not_found") { stop(); expired(); }
       else if (error.code === "unauthorized") { stop(); unauthorized(); }
-      else if (move?.type === "join") notice(error.message);
-      else if (move?.type === "vote" && error.code === "bad_request") notice("Välj upp till tre ämnen eller Blandat och kontrollera antalet frågor.");
+      else if (move?.type === "join") notice(
+        error.code === "duel_full" ? "full" : error.code === "not_your_turn" ? "started"
+          : error.code === "bad_request" && error.message !== error.code ? "taken" : "invalidName",
+      );
+      else if (move?.type === "vote" && error.code === "bad_request") notice("ballot");
       else reconnect();
     };
     ws.onclose = async (event) => {
@@ -164,7 +168,7 @@ export function connectRoom({ code, ticket, show, onPending, notice, expired, un
       }
       if (event.code === 4004) { stop(); expired(); return; }
       if (hiddenAt !== undefined) return;
-      notice("Återansluter …");
+      notice("reconnect");
       if (wasReady) {
         retry = window.setTimeout(reconnect, 180);
         return;
@@ -187,7 +191,7 @@ export function connectRoom({ code, ticket, show, onPending, notice, expired, un
     offline = true;
     retire();
     reconnecting = true;
-    notice("Återansluter …");
+    notice("reconnect");
   }
   function online() {
     offline = false;

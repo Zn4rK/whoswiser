@@ -1,7 +1,9 @@
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
+import { LanguageContext, locales, useLocale } from "../locale";
+import { guestPreference, roomLocale, type Preference } from "./language";
 import { APP_NAME, RoomCodeSchema, RoomTicketSchema, type RoomView } from "@whoswiser/shared";
 import { safeStorage } from "../backend/storage";
-import { connectRoom, type Move } from "./connection";
+import { connectRoom, type Move, type Notice } from "./connection";
 import { tvWakeLock } from "./awake";
 import { castSounds } from "./sound";
 import { MyVote } from "./ballot";
@@ -54,12 +56,13 @@ function fitContent(section: HTMLElement, height: number, width: number) {
 }
 
 function Welcome({ room, cancelled }: { room: RoomView; cancelled: boolean }) {
+  const { t } = useLocale();
   const mine = room.voting?.mine;
   return <Intro lobby code={room.code}>
-    <h2>Välkommen, {room.you}!</h2>
-    <p>{cancelled ? "Värden avbröt quizet. Du är kvar i rummet." : "Första frågan dyker upp här när värden startar."}</p>
+    <h2>{t("Välkommen", "Welcome")}, {room.you}!</h2>
+    <p>{cancelled ? t("Värden avbröt quizet. Du är kvar i rummet.", "The host stopped the quiz. You’re still in the room.") : t("Första frågan dyker upp här när värden startar.", "The first question will appear here when the host starts the quiz.")}</p>
     {mine ? <MyVote vote={mine} /> :
-      <p className="sofa-hint">Rösta på ämnen och antal frågor medan du väntar.</p>}
+      <p className="sofa-hint">{t("Rösta på ämnen och antal frågor medan du väntar.", "Vote for categories and the number of questions while you wait.")}</p>}
   </Intro>;
 }
 
@@ -74,13 +77,17 @@ export function Room({ root, mode, code: initial }: RoomProps) {
   const requestedCode = useRef("");
   const [code, setCode] = useState("");
   const [session, render] = useState<Session>();
-  const [ended, setEnded] = useState("");
+  const [ended, setEnded] = useState<"" | "expired" | "unauthorized" | "kicked" | "left">("");
   const [closed, setClosed] = useState(false);
   const [castVisible, setCastVisible] = useState(true);
-  const [notice, say] = useState("");
+  const [notice, say] = useState<Notice | "code" | "cast" | "leave">("");
   const [pending, setPending] = useState<Move>();
-  const [language, setLanguage] = useState(() => storage.get(languageKey) ?? "");
-  const choose = (next: string) => {
+  const { language: fallback } = useLocale();
+  const [language, setLanguage] = useState(() => guestPreference(storage.get(languageKey), fallback));
+  const room = session?.room;
+  const display = roomLocale(guest, room, language, fallback);
+  const { t } = locales[display];
+  const choose = (next: Preference) => {
     storage.set(languageKey, next);
     setLanguage(next);
   };
@@ -124,7 +131,7 @@ export function Room({ root, mode, code: initial }: RoomProps) {
 
   function open(raw: string) {
     const parsed = RoomCodeSchema.safeParse(raw);
-    if (!parsed.success) return say("Ange de sex tecknen som visas på tv:n.");
+    if (!parsed.success) return say("code");
     // Cast can resend the same code with a sound update before the first snapshot.
     if (parsed.data === requestedCode.current) return;
     disconnect();
@@ -134,7 +141,7 @@ export function Room({ root, mode, code: initial }: RoomProps) {
     if (!receiver) history.replaceState(null, "", "/" + mode + "/" + parsed.data);
   }
 
-  function end(message: string, left = false) {
+  function end(message: typeof ended, left = false) {
     if (left) storage.set(ticketKey(code), "");
     disconnect();
     setCode("");
@@ -143,8 +150,13 @@ export function Room({ root, mode, code: initial }: RoomProps) {
   }
 
   useLayoutEffect(() => {
+    document.documentElement.lang = display;
+    document.title = t("Soffquiz", "Couch Quiz") + " · " + APP_NAME;
+  }, [display, t]);
+
+  useLayoutEffect(() => {
     root.className = "sofa " + (tv ? "tv" : "phone");
-    document.title = "Soffquiz · " + APP_NAME;
+
     if (tv) {
       awake.current = tvWakeLock(root);
       const resize = () => fitTV(root);
@@ -171,7 +183,7 @@ export function Room({ root, mode, code: initial }: RoomProps) {
         sounds?.setEnabled(false);
         awake.current?.dispose();
         setClosed(true);
-      }, () => say("Det gick inte att starta Google Cast."), visible => {
+      }, () => say("cast"), visible => {
         setCastVisible(visible);
         awake.current?.castVisibility(visible);
         connection.current?.castVisibility(visible);
@@ -183,9 +195,9 @@ export function Room({ root, mode, code: initial }: RoomProps) {
     if (closed || !code) return;
     const socket = connectRoom({
       code, ticket: guest ? ticketFor(code) : undefined, show, onPending: setPending, notice: say,
-      expired: () => end("Rummet finns inte längre."),
-      unauthorized: () => end("Kunde inte ansluta till rummet."),
-      removed: kicked => end(kicked ? "Värden tog bort dig från quizet." : "Du har lämnat quizet.", !kicked),
+      expired: () => end("expired"),
+      unauthorized: () => end("unauthorized"),
+      removed: kicked => end(kicked ? "kicked" : "left", !kicked),
     });
     connection.current = socket;
     return socket.stop;
@@ -204,41 +216,56 @@ export function Room({ root, mode, code: initial }: RoomProps) {
       });
       if (!response.ok) throw new Error();
       // The WebSocket may already have confirmed the departure.
-      if (active.current?.room.code === code) end("Du har lämnat quizet.", true);
+      if (active.current?.room.code === code) end("left", true);
     } catch {
-      if (active.current?.room.code === code) say("Kunde inte lämna quizet. Försök igen.");
+      if (active.current?.room.code === code) say("leave");
     }
   }
 
   if (closed) return null;
-  const room = session?.room;
+  const messages = {
+    "": "",
+    expired: t("Rummet finns inte längre.", "This room has expired."),
+    unauthorized: t("Kunde inte ansluta till rummet.", "Couldn’t connect to the room."),
+    kicked: t("Värden tog bort dig från quizet.", "The host removed you from the quiz."),
+    left: t("Du har lämnat quizet.", "You left the quiz."),
+    code: t("Ange de sex tecknen som visas på tv:n.", "Enter the six characters shown on the TV."),
+    cast: t("Det gick inte att starta Google Cast.", "Couldn’t start Google Cast."),
+    leave: t("Kunde inte lämna quizet. Försök igen.", "Couldn’t leave the quiz. Try again."),
+    reconnect: t("Återansluter …", "Reconnecting…"),
+    ballot: t("Välj upp till tre ämnen eller Blandat och kontrollera antalet frågor.", "Choose up to three categories or Mixed and check the number of questions."),
+    taken: t("Namnet är upptaget. Välj ett annat.", "That name is taken. Try another one."),
+    full: t("Rummet är fullt.", "This room is full."),
+    started: t("Spelet har redan börjat.", "The game has already started."),
+    invalidName: t("Ange ett namn med 1–16 tecken.", "Enter a name with 1–16 characters."),
+  };
   let content: ReactNode;
-  if (ended) content = <Intro tv={tv}><h2>{ended}</h2>
-    {receiver ? <p>Välj ett rum på mobilen.</p> : <a className="sofa-link" href={"/" + mode}>Gå till ett annat rum</a>}
+  if (ended) content = <Intro tv={tv}><h2>{messages[ended]}</h2>
+    {receiver ? <p>{t("Välj ett rum på mobilen.", "Choose a room on your phone.")}</p> : <a className="sofa-link" href={"/" + mode}>{t("Gå till ett annat rum", "Join another room")}</a>}
   </Intro>;
   else if (!room) {
-    if (code) content = <Intro tv={tv}><p>Ansluter …</p></Intro>;
-    else if (receiver) content = <Intro tv><p>Välj ett rum på mobilen.</p></Intro>;
+    if (code) content = <Intro tv={tv}><p>{t("Ansluter …", "Connecting…")}</p></Intro>;
+    else if (receiver) content = <Intro tv><p>{t("Välj ett rum på mobilen.", "Choose a room on your phone.")}</p></Intro>;
     else content = <Intro tv={tv} ticket>
-      <p>{tv ? "Ange koden från värdens app för att visa quizet här." : "Hämta rumskoden från tv:n eller den som leder quizet."}</p>
-      <Entry code label="Rumskod" submit={tv ? "Visa på skärmen" : "Gå vidare"} send={open} />
-      <a className="sofa-link" href="/">Till startsidan</a>
+      <p>{tv ? t("Ange koden från värdens app för att visa quizet här.", "Enter the code from the host’s app to show the quiz here.") : t("Hämta rumskoden från tv:n eller den som leder quizet.", "Find the room code on the TV or ask the host.")}</p>
+      <Entry code label={t("Rumskod", "Room code")} submit={tv ? t("Visa på skärmen", "Show quiz") : t("Gå vidare", "Continue")} send={open} />
+      <a className="sofa-link" href="/">{t("Till startsidan", "Back to home")}</a>
     </Intro>;
   } else if (guest && !room.you && room.phase === "lobby") {
     content = <Intro code={code}>
-      <Entry pending={pending?.type === "join"} label="Vad heter du?" submit="Hoppa in" send={name => connection.current?.send({ type: "join", name, ...(language && { language }) })}>
-        <LanguageChoice value={language} onChange={choose} />
+      <Entry pending={pending?.type === "join"} label={t("Vad heter du?", "What’s your name?")} submit={t("Hoppa in", "Join quiz")} send={name => connection.current?.send({ type: "join", name, ...(language && { language }) })}>
+        <LanguageChoice value={language} onChange={choose} disabled={pending?.type === "join"} />
       </Entry>
     </Intro>;
   } else if (room.phase === "finished") content = <Board room={room} tv={tv} />;
-  else if (guest && !room.you) content = <Intro><p>Spelet har redan börjat.</p><a className="sofa-link" href="/play">Välj ett annat rum</a></Intro>;
+  else if (guest && !room.you) content = <Intro><p>{messages.started}</p><a className="sofa-link" href="/play">{t("Välj ett annat rum", "Choose another room")}</a></Intro>;
   else if (room.phase === "lobby") content = guest ? <Welcome room={room} cancelled={session.cancelled} /> : <Lobby room={room} />;
   else content = <Stage key={room.code + "-" + room.game + "-" + room.index} room={room} tv={tv}
     deadline={session.deadline} run={session.run} onTick={sounds?.tick ?? noTick}
     pendingAnswer={pending?.type === "answer" ? pending.choice : null}
     answer={choice => connection.current?.send({ type: "answer", game: room.game, index: room.index, choice })} />;
 
-  return <>
+  return <LanguageContext value={display}>
     <DisplayVisible value={castVisible}>
       <TopicModels active={!!room && room.phase !== "finished" && (tv || !!room.you)}>
         <main>{content}</main>
@@ -246,6 +273,6 @@ export function Room({ root, mode, code: initial }: RoomProps) {
           vote={vote => connection.current?.send({ type: "vote", game: room.game, ...vote })} />}
       </TopicModels>
     </DisplayVisible>
-    <div className={"sofa-notice " + css({ overflowWrap: "anywhere", textAlign: "center" })} role="alert">{notice}</div>
-  </>;
+    <div className={"sofa-notice " + css({ overflowWrap: "anywhere", textAlign: "center" })} role="alert">{messages[notice]}</div>
+  </LanguageContext>;
 }

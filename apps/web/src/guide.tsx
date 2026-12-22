@@ -1,13 +1,15 @@
 import { useEffect, type ReactNode } from "react";
 import { APP_NAME } from "../../../packages/shared/src/config";
-import { guides, type Guide } from "./site";
+import { guideInfo, guideLink, type Guide } from "./site";
+import { useLocale } from "./locale";
+import { englishGuides } from "./guide-en";
 import { SiteFooter } from "./ui/site-footer";
 import { arrowOutIcon } from "./ui/dom";
 
 const address = "support@whoswiser.com";
 const contact = <a href={"mailto:" + address}>{address}</a>;
 
-type Section = { id: string; label: string; title: string; body: ReactNode };
+export type Section = { id: string; label: string; title: string; body: ReactNode };
 
 const support: Section[] = [
   {
@@ -36,6 +38,12 @@ const support: Section[] = [
       <p>Båda behöver vara inloggade. Välj <strong>Ny duell</strong> och dela länken eller koden med
         fem tecken. Den andra spelaren kan välja <strong>Duellkod</strong> i appen och skriva in koden.</p>
       <details>
+        <summary>Kan vi spela på olika språk?</summary>
+        <p>Ja. Välj <strong>Frågornas språk</strong> under <strong>Profil</strong>. Med svenska och engelska i samma
+          duell får ni samma frågor på varsitt språk. Vi väljer frågor som fungerar internationellt.
+          Om du spelar första rundan innan din motståndare går med använder vi också det urvalet.</p>
+      </details>
+      <details>
         <summary>Hur lägger jag till någon som vän?</summary>
         <p>Öppna <strong>Vänner</strong> och godkänn <a href="/regler">reglerna för vänner och chatt</a>.
           Dela din vänkod med åtta tecken. När den andra spelaren har skickat en förfrågan
@@ -48,7 +56,7 @@ const support: Section[] = [
     body: <>
       <p>Värden väljer <strong>Soffquiz</strong> i appen och skapar ett rum. Som gäst kan du
         skanna QR-koden eller <a href="/play">ange rumskoden</a> med sex tecken.
-        Du kan rösta på ämnen och antal frågor medan ni väntar.</p>
+        Välj språk när du går med. Tv:n följer värdens frågespråk. Du kan rösta på ämnen och antal frågor medan ni väntar.</p>
       <details>
         <summary>Tv:n syns inte i listan</summary>
         <p>Anslut mobilen och tv:n till samma wifi. Välj Google Cast i appen eller
@@ -100,6 +108,7 @@ const privacy: Section[] = [
         whoswiser.com. Har du frågor om dina uppgifter kan du skriva till {contact}.</p>
       <p><strong>I appen</strong> får du ett spelar-ID och väljer ett spelarnamn. Vi sparar när du skapade
         profilen, vilka frågor du har sett, dina svar, svarstider, resultat och pågående matcher.
+        Vi sparar även ditt språkval för att kunna matcha frågor mellan spelare.
         Det gör att du kan fortsätta spela, få nya frågor, se dina framsteg och jämföra dina resultat med andras.</p>
       <p><strong>Som gäst i appen</strong> kan du spela Mot alla och leda Soffquiz. Om du senare kopplar
         gästprofilen till ett nytt konto följer spelhistoriken med.</p>
@@ -155,8 +164,9 @@ const privacy: Section[] = [
       <p>På Android skickar Google Cast anonyma uppgifter om hur Cast-funktionerna används till Google.
         Google sammanställer uppgifterna för att förbättra tjänsten och raderar sedan de enskilda loggarna.</p>
       <p>Appen sparar en nyckel för din profil på enheten. För Soffquiz sparar webbläsaren en
-        slumpmässig biljett per rum så att du kan återansluta. Biljetten kan ligga kvar lokalt efter att
-        rummet har gått ut. Du kan ta bort den genom att rensa webbplatsens data.</p>
+        slumpmässig biljett per rum så att du kan återansluta. Biljetten och ditt val av frågespråk kan ligga kvar lokalt
+        efter att rummet har gått ut. Du kan ta bort dem genom att rensa webbplatsens data.
+        Om du väljer språk för webbplatsen sparas det i fliken.</p>
       <p>Vid inloggning använder vi en tillfällig säkerhetskaka i högst tio minuter.
         Vid kontoradering på webben sparas också en tillfällig kontrollkod i fliken.</p>
     </>,
@@ -192,7 +202,9 @@ type GuideProps = { guide: Guide; logo: string; owl: string };
 
 export function GuidePage({ guide, logo, owl }: GuideProps) {
   const help = guide === "support";
-  const sections = help ? support : privacy;
+  const { language, t } = useLocale();
+  const sections = language === "en" ? englishGuides(guide, contact) : help ? support : privacy;
+  const info = guideInfo(language, guide);
   const wordmark = <img className="wordmark" src={logo} width={1010} height={177} alt={APP_NAME} />;
   useEffect(() => {
     const target = location.hash.slice(1);
@@ -202,19 +214,19 @@ export function GuidePage({ guide, logo, owl }: GuideProps) {
     <div className="showtime">
       <header className="bound">
         <a href="/">{wordmark}</a>
-        <a className="show-tv" href={help ? "/integritet" : "/support"}>{help ? "Integritet" : "Support"} {arrowOutIcon}</a>
+        <a className="show-tv" href={guideLink(language, help ? "integritet" : "support")}>{help ? t("Integritet", "Privacy") : "Support"} {arrowOutIcon}</a>
       </header>
       <div className="bound guide-cover">
         <div>
-          <h1>{guides[guide].title}</h1>
-          <p>{guides[guide].description}</p>
+          <h1>{info.title}</h1>
+          <p>{info.description}</p>
           {help && <a className="guide-contact" href={"mailto:" + address}>{address} {arrowOutIcon}</a>}
         </div>
         <div className="guide-owl"><img src={owl} alt="" width="256" height="256"/></div>
       </div>
     </div>
     <div className="bound guide-body">
-      <nav aria-label="På den här sidan">
+      <nav aria-label={t("På den här sidan", "On this page")}>
         {sections.map(item => <a key={item.id} href={"#" + item.id}>{item.label}</a>)}
       </nav>
       <article>
@@ -224,6 +236,6 @@ export function GuidePage({ guide, logo, owl }: GuideProps) {
         </section>)}
       </article>
     </div>
-    <SiteFooter logo={wordmark}/>
+    <SiteFooter logo={wordmark} guide={guide}/>
   </main>;
 }

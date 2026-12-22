@@ -1,3 +1,5 @@
+import type { Language } from "@whoswiser/shared";
+
 // Duel invitations are app links. Only the six-character room code opens a web game.
 export function duelInvite(path: string) {
   return /^\/join\/([A-HJKMNP-Z2-9]{5})\/?$/i.exec(path)?.[1]?.toUpperCase();
@@ -26,8 +28,23 @@ export const guides = {
 
 export type Guide = keyof typeof guides;
 
+const english = {
+  support: {
+    title: "Help and support",
+    description: "Get help signing in, challenging a friend, joining a Couch Quiz or reporting a player.",
+  },
+  integritet: {
+    title: "Privacy policy",
+    description: "How Who’s Wiser? uses your data, what other players can see, how long we keep your data and how to delete it.",
+  },
+} as const;
+
+export const guideInfo = (language: Language, guide: Guide) => (language === "en" ? english : guides)[guide];
+export const guideLink = (language: Language, guide: Guide) =>
+  language === "en" ? (guide === "support" ? "/en/support" : "/en/privacy") : "/" + guide;
+
 export function guidePath(path: string): Guide | undefined {
   const slug = path.replace(/\/$/, "");
-  if (slug === "/support") return "support";
-  if (slug === "/integritet") return "integritet";
+  if (slug === "/support" || slug === "/en/support") return "support";
+  if (slug === "/integritet" || slug === "/en/privacy") return "integritet";
 }

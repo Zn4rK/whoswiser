@@ -12,7 +12,7 @@ const browser = await chromium.launch({
 });
 
 try {
-  const page = await browser.newPage({ viewport: { width: 1440, height: 980 } });
+  const page = await browser.newPage({ locale: "sv-SE", viewport: { width: 1440, height: 980 } });
   page.setDefaultTimeout(10_000);
   const errors = [], models = [], owls = [], sheets = [], api = [];
   page.on("pageerror", e => errors.push(e.message));

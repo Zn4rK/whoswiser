@@ -1,5 +1,7 @@
 import { Fragment, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { LANGUAGES, type RoomView } from "@whoswiser/shared";
+import { useLocale, type Localize } from "../locale";
+import type { Preference } from "./language";
 import { invitationQR } from "./qr";
 import { wordmark } from "../ui/brand";
 import { arrow, FeatureHeading } from "../ui/playroom";
@@ -18,22 +20,25 @@ const playersIcon = <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="tr
   <path d="M1 20a8 7 0 0 1 16 0H1Zm17.5 0c0-2.25-1.08-4.36-2.86-5.86C19.54 12.7 23 15.65 23 20Z"/>
 </svg>;
 
-const Title = () => <h1 className="sofa-title">{wordmark()}<small>Soffquiz</small></h1>;
+const Title = () => <h1 className="sofa-title">{wordmark()}<small>{useLocale().t("Soffquiz", "Couch Quiz")}</small></h1>;
 export const Intro = ({ children, tv, code, lobby, ticket }: {
   children: ReactNode; tv?: boolean; code?: string; lobby?: boolean; ticket?: boolean;
-}) =>
-  <section className={lobby ? "sofa-intro sofa-welcome" : "sofa-intro"}>
+}) => {
+  const { t } = useLocale();
+  return <section className={lobby ? "sofa-intro sofa-welcome" : "sofa-intro"}>
     {tv ? <><Owl/><Title/></> : <>
       {wordmark()}
-      <FeatureHeading mode="sofa" title="Soffquiz" detail={code ? "Rum " + code : undefined}
+      <FeatureHeading mode="sofa" title={t("Soffquiz", "Couch Quiz")} detail={code ? t("Rum ", "Room ") + code : undefined}
         symbol={lobby ? "friends" : ticket ? "code" : undefined}/>
     </>}
     <div className="sofa-card">{children}</div>
   </section>;
+};
 
 export function Entry({ label, submit, send, code = false, pending = false, children }: {
   label: string; submit: string; send: (text: string) => void; code?: boolean; pending?: boolean; children?: ReactNode;
 }) {
+  const { t } = useLocale();
   const [value, setValue] = useState("");
   return <form className="sofa-form" aria-busy={pending} onSubmit={event => {
     event.preventDefault();
@@ -42,18 +47,21 @@ export function Entry({ label, submit, send, code = false, pending = false, chil
     <label htmlFor="entry">{label}</label>
     <input id="entry" type="text" required disabled={pending} maxLength={code ? 6 : 16} autoComplete={code ? "off" : "nickname"}
       autoCapitalize={code ? "characters" : "words"} spellCheck={false} enterKeyHint="go"
-      placeholder={code ? "Sex tecken" : "Ditt namn"} value={value}
+      placeholder={code ? t("Sex tecken", "Six characters") : t("Ditt namn", "Your name")} value={value}
       onChange={event => setValue(code ? event.target.value.toUpperCase().replace(/\s/g, "") : event.target.value)} />
     {children}
-    <button className="sofa-cta" disabled={pending || !value.trim()}>{pending ? "Ansluter …" : <>{submit}{arrow}</>}</button>
+    <button className="sofa-cta" disabled={pending || !value.trim()}>{pending ? t("Ansluter …", "Connecting…") : <>{submit}{arrow}</>}</button>
   </form>;
 }
 
 /** A guest can read the questions in another language than the TV. Both get the same question and option order. */
-export function LanguageChoice({ value, onChange }: { value: string; onChange: (language: string) => void }) {
-  return <label className="sofa-language">Språk · Language
-    <select value={value} onChange={(event) => onChange(event.target.value)}>
-      <option value="">Som på tv:n</option>
+export function LanguageChoice({ value, onChange, disabled }: {
+  value: Preference; onChange: (language: Preference) => void; disabled?: boolean;
+}) {
+  const { t } = useLocale();
+  return <label className="sofa-language">{t("Språk", "Language")}
+    <select value={value} disabled={disabled} onChange={(event) => onChange(event.target.value as Preference)}>
+      <option value="">{t("Som på tv:n", "Same as TV")}</option>
       {LANGUAGES.map(({ id, name }) => <option key={id} value={id} lang={id}>{name}</option>)}
     </select>
   </label>;
@@ -95,14 +103,15 @@ function usePagedRow(tv: boolean, count: number) {
 }
 
 function Players({ room, tv, scores = false }: { room: RoomView; tv: boolean; scores?: boolean }) {
+  const { t } = useLocale();
   const track = usePagedRow(tv, room.players.length);
   if (!room.players.length) return null;
-  return <div className="sofa-player-window" role="group" aria-label={scores ? "Poängställning" : "Spelare"}>
+  return <div className="sofa-player-window" role="group" aria-label={scores ? t("Poängställning", "Scores") : t("Spelare", "Players")}>
     <span className="sofa-guests" ref={track}>
       {room.players.map(({ name, score }) => scores ?
         <span key={name} style={name === room.you ? undefined : playerColor(name)} data-self={name === room.you}>
-          <span className="score-name">{name}{name === room.you && " (du)"}</span>
-          <b key={score}>{score}<span className="sofa-sr-only"> poäng</span></b>
+          <span className="score-name">{name}{name === room.you && t(" (du)", " (you)")}</span>
+          <b key={score}>{score}<span className="sofa-sr-only">{t(" poäng", " points")}</span></b>
         </span> :
         <span className="arriving" style={playerColor(name)} key={name}>{name}</span>)}
     </span>
@@ -110,22 +119,23 @@ function Players({ room, tv, scores = false }: { room: RoomView; tv: boolean; sc
 }
 
 export function Lobby({ room }: { room: RoomView }) {
+  const { t } = useLocale();
   const url = location.origin + "/play/" + room.code;
   const image = useMemo(() => invitationQR(url), [url]);
   const { players, voting } = room;
   return <section className="sofa-lobby">
     <div className="sofa-party"><Owl /><Title />
       <div className="sofa-roster">
-        <p><Piece src={couch} clip="sofa" delay={2000}/>{players.length ? players.length + " i soffan" : "Vem tar första platsen?"}</p>
+        <p><Piece src={couch} clip="sofa" delay={2000}/>{players.length ? players.length + t(" i soffan", " on the couch") : t("Vem tar första platsen?", "Who’s joining first?")}</p>
         <Players room={room} tv/>
         {voting && <VoteSummary voting={voting} total={room.total} />}
       </div>
     </div>
     <div className="sofa-invite">
-      <h2>Skanna för att spela och rösta</h2>
-      <a href={url} target="_blank" rel="noopener"><img src={image} alt="Gå med i spelet via QR-kod" /></a>
+      <h2>{t("Skanna för att spela och rösta", "Scan to join and vote")}</h2>
+      <a href={url} target="_blank" rel="noopener"><img src={image} alt={t("Gå med i spelet via QR-kod", "Scan the QR code to join")} /></a>
       <div className="sofa-manual">
-        <p>Eller öppna <b>{location.host}/play</b></p>
+        <p>{t("Eller öppna", "Or visit")} <b>{location.host}/play</b></p>
         <strong>{room.code}</strong>
       </div>
     </div>
@@ -151,19 +161,22 @@ function FinalCount({ score }: { score: number }) {
 }
 
 function Awards({ awards }: { awards: RoomView["awards"] }) {
+  const { t, language } = useLocale();
   if (!awards?.length) return null;
   return <dl className="sofa-awards">
     {awards.map(({ kind, names, value }) => {
       const speed = kind === "fastest";
-      const detail = speed ? (value / 1000).toFixed(2).replace(".", ",") + " s"
-        : "Ensam rätt " + value + (value === 1 ? " gång" : " gånger");
+      const detail = speed
+        ? (value / 1000).toLocaleString(language, { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " s"
+        : value === 1 ? t("Ensam rätt 1 gång", "Only one to get it right once")
+          : t(`Ensam rätt ${value} gånger`, `Only one to get it right ${value} times`);
       return <div key={kind}>
         <dt>{speed ? svg(<path d="M14 2 4 14h7l-1 8 10-12h-7Z" />)
           : svg(<path d="m12 2 2.8 6.7L22 10l-5.3 5 .9 7-5.6-3.5L6 22l1-7-5-5 7-1.3Z" />)}
-          {speed ? "Snabbast på knappen" : "Kvällens skräll"}</dt>
+          {speed ? t("Snabbast på knappen", "Fastest finger") : t("Kvällens skräll", "Surprise of the night")}</dt>
         <dd>
           <strong title={names.join(", ")} aria-label={names.join(", ")}>
-            {names.length <= 2 ? names.join(" & ") : names.length + " delar priset"}
+            {names.length <= 2 ? names.join(" & ") : names.length + t(" delar priset", " share the prize")}
           </strong>
           <span>{detail}</span>
         </dd>
@@ -175,6 +188,7 @@ function Awards({ awards }: { awards: RoomView["awards"] }) {
 export function Board({ room, tv }: { room: RoomView; tv: boolean }) {
   // Guests can scroll the full standings. Keep the podium still on TV and
   // reserve both rows below it even when the last page has just one player.
+  const { t } = useLocale();
   const pages = tv ? Math.max(1, Math.ceil((room.players.length - 3) / 2)) : 1;
   const [page, setPage] = useState(0);
   useEffect(() => {
@@ -193,48 +207,48 @@ export function Board({ room, tv }: { room: RoomView; tv: boolean }) {
     <div className="sofa-finale">
       <div className="sofa-celebration"><Owl reaction="cheer"/><Piece src={trophy} clip="trophy" delay={1300}/></div>
       <div>
-        <p>Slutresultat</p>
-        <h1>{!first ? "Quizet är slut!" : first.score === second?.score ? "Delad seger!" :
-          first === own ? "Du vann!" : first.name + " vinner!"}</h1>
-        {first && <strong><FinalCount score={first.score}/> av {room.total} rätt</strong>}
+        <p>{t("Slutresultat", "Final scores")}</p>
+        <h1>{!first ? t("Quizet är slut!", "Quiz complete!") : first.score === second?.score ? t("Delad seger!", "It’s a tie!") :
+          first === own ? t("Du vann!", "You won!") : first.name + t(" vinner!", " wins!")}</h1>
+        {first && <strong><FinalCount score={first.score}/>{t(` av ${room.total} rätt`, ` of ${room.total} correct`)}</strong>}
       </div>
     </div>
     <ol data-count={Math.min(top.length, 3)} data-extra={Math.max(0, Math.min(2, room.players.length - 3))}>{top.map((player, index) => <li key={player.name}
       className={player === own ? "mine" : ""} data-step={index < 3 || undefined}
       data-winner={player.score === first?.score} data-place={rank(player.score)}>
       <b>{rank(player.score)}</b>
-      <span>{player.name}</span>{player === own && <small>Du</small>}<strong>{player.score} / {room.total}</strong>
+      <span>{player.name}</span>{player === own && <small>{t("Du", "You")}</small>}<strong>{player.score} / {room.total}</strong>
     </li>)}</ol>
-    {room.players.length > top.length && <p>{room.players.length} spelare</p>}
+    {room.players.length > top.length && <p>{room.players.length}{t(" spelare", " players")}</p>}
     <Awards awards={room.awards} />
   </section>;
 }
 
-function statusText(room: RoomView, correct: boolean | null, expired: boolean) {
-  if (room.choice === null) return expired || room.phase === "reveal" ? "Tiden är ute" : "Välj ditt svar";
-  if (correct == null) return "Svar låst · Väntar på de andra";
-  return correct ? "Rätt! +1 poäng" : "Fel svar";
+function statusText(t: Localize, room: RoomView, correct: boolean | null, expired: boolean) {
+  if (room.choice === null) return expired || room.phase === "reveal" ? t("Tiden är ute", "Time’s up") : t("Välj ditt svar", "Pick your answer");
+  if (correct == null) return t("Svar låst · Väntar på de andra", "Answer locked · Waiting for others");
+  return correct ? t("Rätt! +1 poäng", "Correct! +1 point") : t("Fel svar", "Wrong answer");
 }
 
 function Names({ room, choice, tv }: { room: RoomView; choice: number | null; tv: boolean }) {
+  const { t } = useLocale();
   const names = room.players.filter(player => player.choice === choice);
   const track = usePagedRow(tv, names.length);
   if (!names.length) return null;
   return <span className="sofa-picks">
-    {choice === null && <span className="sofa-missed">Inget svar</span>}
+    {choice === null && <span className="sofa-missed">{t("Inget svar", "No answer")}</span>}
     <span className="sofa-pick-window">
       <span className="sofa-pick-list" ref={track}>
         {names.map(({ name }) => <span className="sofa-pick" key={name} data-self={name === room.you}>
-          {name}{name === room.you && " (du)"}
+          {name}{name === room.you && t(" (du)", " (you)")}
         </span>)}
       </span>
     </span>
   </span>;
 }
 
-const secondsFormat = new Intl.NumberFormat("sv-SE", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
-
 function AnswerNote({ room }: { room: RoomView }) {
+  const { t, time } = useLocale();
   const elapsed = room.choice === null ? undefined : room.yourElapsedMs;
   const explanation = room.details?.explanation?.trim();
   const note = useRef<HTMLDivElement>(null);
@@ -253,19 +267,20 @@ function AnswerNote({ room }: { room: RoomView }) {
   if (elapsed === undefined && !explanation) return null;
   return <div ref={note} className="sofa-answer-note">
     {elapsed !== undefined && <p className="sofa-elapsed">
-      {stopwatchIcon}Din svarstid · {secondsFormat.format(elapsed / 1000)} s
+      {stopwatchIcon}{t("Din svarstid", "Your time")} · {time.format(elapsed / 1000)} s
     </p>}
     {explanation && <p className="sofa-explanation">{explanation}</p>}
   </div>;
 }
 
 function Facts({ room, tv }: { room: RoomView; tv: boolean }) {
+  const { t } = useLocale();
   const { difficulty, source } = room.details ?? {};
   const explanation = tv ? room.details?.explanation?.trim() : undefined;
-  const level = difficulty && { easy: "Lätt", medium: "Medel", hard: "Svår" }[difficulty];
+  const level = difficulty && { easy: t("Lätt", "Easy"), medium: t("Medel", "Medium"), hard: t("Svår", "Hard") }[difficulty];
   const right = room.players.filter(p => p.choice === room.correctChoice).length;
   const share = room.phase === "reveal"
-    ? right + " av " + room.players.length + (tv ? " rätt" : " svarade rätt")
+    ? right + t(" av ", " of ") + room.players.length + (tv ? t(" rätt", " correct") : t(" svarade rätt", " got it right"))
     : null;
   const sourceLink = !tv && source?.url.startsWith("https://") ? source : null;
   if (!explanation && !level && !share && !sourceLink) return null;
@@ -276,7 +291,7 @@ function Facts({ room, tv }: { room: RoomView; tv: boolean }) {
       {level && <strong>{level}</strong>}{share && <span>{share}</span>}
     </div>}
     {sourceLink && <a href={sourceLink.url} target="_blank" rel="noopener noreferrer">
-      Källa · {sourceLink.title} {arrowOutIcon}<span className="sofa-sr-only"> (öppnas i ny flik)</span>
+      {t("Källa", "Source")} · {sourceLink.title} {arrowOutIcon}<span className="sofa-sr-only">{t(" (öppnas i ny flik)", " (opens in a new tab)")}</span>
     </a>}
   </aside>;
 }
@@ -286,6 +301,7 @@ function Facts({ room, tv }: { room: RoomView; tv: boolean }) {
 function Clock({ deadline, duration, onTick, waiting }: {
   deadline: number; duration: number; onTick: (n: number) => void; waiting: boolean;
 }) {
+  const { t } = useLocale();
   const [seconds, setSeconds] = useState(() => Math.ceil(remainingTime(performance.now(), deadline, duration) / 1000));
   const ring = useRef<SVGCircleElement>(null);
   useEffect(() => {
@@ -302,7 +318,7 @@ function Clock({ deadline, duration, onTick, waiting }: {
   }, [deadline, duration, onTick]);
   const urgent = waiting && seconds > 0 && seconds <= 5;
   return <div className={"sofa-timer" + (urgent ? " urgent" : "")} role="timer"
-    aria-label={seconds === 1 ? "1 sekund kvar" : seconds + " sekunder kvar"}>
+    aria-label={seconds === 1 ? t("1 sekund kvar", "1 second left") : seconds + t(" sekunder kvar", " seconds left")}>
     {urgent && <Owl reaction="worry" />}
     <svg viewBox="0 0 40 40" fill="none" strokeWidth="3" aria-hidden="true">
       <circle cx="20" cy="20" r="18" stroke="var(--colors-mist)" fill="white" />
@@ -314,8 +330,9 @@ function Clock({ deadline, duration, onTick, waiting }: {
 }
 
 function QuestionCount({ index, total }: { index: number; total: number }) {
+  const { t } = useLocale();
   return <div className="sofa-count">
-    <span className="sofa-sr-only">Fråga {index + 1} av {total}</span>
+    <span className="sofa-sr-only">{t(`Fråga ${index + 1} av ${total}`, `Question ${index + 1} of ${total}`)}</span>
     <svg viewBox="0 0 32 32" aria-hidden="true" fill="currentColor">
       <rect x="3" y="4" width="19" height="23" rx="4" transform="rotate(-14 13 16)" opacity=".42" />
       <g transform="rotate(8 19 16)">
@@ -328,11 +345,13 @@ function QuestionCount({ index, total }: { index: number; total: number }) {
 }
 
 function TopicHeading({ category, topic, opens }: { category: string; topic: string; opens: number }) {
+  const { category: label } = useLocale();
   const icon = <SubjectModel heading category={category} endsAt={opens}/>;
-  const repeated = category === topic;
+  const title = label(category);
+  const repeated = title === topic;
   return <div className="sofa-heading">
     {!repeated && <strong className="sofa-label">{icon}
-      <span className="sofa-category">{category}</span>
+      <span className="sofa-category">{title}</span>
     </strong>}
     <div className={repeated ? "sofa-topic sofa-category" : "sofa-topic"} role="heading" aria-level={2} aria-label={topic}>
       {repeated && icon}
@@ -346,6 +365,7 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer, run =
   room: RoomView; tv: boolean; deadline: number; answer: (i: number) => void; onTick: (n: number) => void;
   pendingAnswer: number | null; run?: number;
 }) {
+  const { t, language } = useLocale();
   const q = room.question!;
   const revealed = room.phase === "reveal";
   const stage = useRef<HTMLElement>(null);
@@ -364,8 +384,8 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer, run =
   const me = personal && room.players.find(p => p.name === room.you);
   const streak = verdict && run >= 2 ? run + 1 : 0;
   const classes = ["sofa-stage", revealed && "show-picks", choice !== null && "just-picked"];
-  const status = !personal ? room.answered + " av " + room.players.length + " har svarat"
-    : sending ? "Skickar svaret …" : statusText(room, verdict, phase === "expired");
+  const status = !personal ? room.answered + t(" av ", " of ") + room.players.length + t(" har svarat", " answered")
+    : sending ? t("Skickar svaret …", "Sending answer…") : statusText(t, room, verdict, phase === "expired");
 
   // Only a new, checked answer launches a point. A reconnect restores the
   // existing verdict immediately, without replaying it on each room update.
@@ -409,13 +429,13 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer, run =
     <div className="sofa-question">
       <div className="sofa-paper" aria-hidden="true" />
       <header>
-        {me ? <div className="sofa-me" aria-label={"Dina poäng, " + me.name} role="group">
-          <span style={playerColor(me.name)} aria-hidden="true">{Array.from(me.name)[0]?.toLocaleUpperCase("sv")}</span>
-          <b>{me.score + Number(!revealed && verdict)} p</b>
+        {me ? <div className="sofa-me" aria-label={t("Dina poäng, ", "Your score, ") + me.name} role="group">
+          <span style={playerColor(me.name)} aria-hidden="true">{Array.from(me.name)[0]?.toLocaleUpperCase(language)}</span>
+          <b>{me.score + Number(!revealed && verdict)}{t(" p", " pts")}</b>
         </div> : wordmark()}
         <QuestionCount index={q.index} total={q.total} />
         <div className="sofa-clock">
-          {revealed ? <span className="sofa-closed" role="img" aria-label="Frågan är stängd">{lockIcon}</span>
+          {revealed ? <span className="sofa-closed" role="img" aria-label={t("Frågan är stängd", "Question closed")}>{lockIcon}</span>
             : <Clock deadline={deadline} duration={q.timeLimitMs} onTick={onTick} waiting={!locked} />}
         </div>
       </header>
@@ -436,7 +456,7 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer, run =
             stroke="currentColor" strokeWidth="3" strokeLinecap="round" aria-hidden="true">
             <path d="M4 4l5 5M2 17l5 1M17 2l1 5" />
           </svg>}
-          <span className="sofa-sr-only">{state === "right" ? "Rätt svar" : "Fel svar"}</span>
+          <span className="sofa-sr-only">{state === "right" ? t("Rätt svar", "Correct answer") : t("Fel svar", "Wrong answer")}</span>
         </> : "ABCD"[i]}</b>
           <span>{option}{hasPicks && <Names room={room} tv={tv} choice={i} />}</span></>;
         return personal
@@ -448,11 +468,11 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer, run =
     <div className="sofa-summary">
       {(!revealed || personal) && <div className="sofa-response">
         <p className="sofa-status" role="status" data-correct={verdict} aria-hidden={intro}
-          aria-label={streak ? status + ". " + streak + " i rad!" : undefined}>
+          aria-label={streak ? status + ". " + streak + t(" i rad!", " in a row!") : undefined}>
           {verdict != null && <Owl reaction={streak ? "cheer" : verdict ? "wave" : "shy"} />}
           {tv && playersIcon}{status}
         </p>
-        {streak > 0 && <span className="sofa-run" aria-hidden="true">{streak} i rad!</span>}
+        {streak > 0 && <span className="sofa-run" aria-hidden="true">{streak}{t(" i rad!", " in a row!")}</span>}
       </div>}
       {missed && <Names room={room} tv={tv} choice={null} />}
       {showDetails && <Facts room={room} tv={tv} />}

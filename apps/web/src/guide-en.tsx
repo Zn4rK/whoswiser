@@ -1,0 +1,189 @@
+import type { ReactNode } from "react";
+import type { Section } from "./guide";
+import type { Guide } from "./site";
+
+/** Shared section IDs keep bookmarked anchors and links from the apps working in either language. */
+export function englishGuides(guide: Guide, contact: ReactNode): Section[] {
+  if (guide === "support") return [
+    {
+      id: "konto", label: "Account", title: "Sign in and find your profile",
+      body: <>
+        <p>Open the app and choose <strong>Continue with Apple</strong> or <strong>Continue with Google</strong>.
+          On your first visit, choose a player name. Already played as a guest? Go to <strong>Profile</strong> and
+          open <strong>Account and sign-in</strong> to save your results to a new account.</p>
+        <details>
+          <summary>Why are my results missing?</summary>
+          <p>Use the same sign-in method and the same Apple or Google account you used last time.
+            Apple and Google create separate game accounts even if you use the same email address.
+            A guest profile is only available on the device where you created it.</p>
+        </details>
+        <details>
+          <summary>I can’t get back to the game</summary>
+          <p>Open the app and start signing in again. Finish in the browser the app opens and allow it
+            to reopen Who’s Wiser? If you’re deleting your account on the web, stay in the same tab.</p>
+        </details>
+      </>,
+    },
+    {
+      id: "duell", label: "Duels", title: "Challenge a friend",
+      body: <>
+        <p>Both players need to sign in. Choose <strong>New duel</strong> and share the link or the
+          five-character code. The other player can select <strong>Duel code</strong> in the app and enter the code.</p>
+        <details>
+          <summary>Can we play in different languages?</summary>
+          <p>Yes. Choose <strong>Question language</strong> in <strong>Profile</strong>. If one of you plays in
+            Swedish and the other in English, you get the same questions in your own language. We pick questions
+            for an international audience. This also applies if you start before your opponent joins.</p>
+        </details>
+        <details>
+          <summary>How do I add a friend?</summary>
+          <p>Open <strong>Friends</strong> and accept the <a href="/regler">friends and chat rules</a>.
+            Share your eight-character friend code. Once the other player sends a request and you accept,
+            you can chat and challenge each other directly.</p>
+        </details>
+      </>,
+    },
+    {
+      id: "soffquiz", label: "Couch Quiz", title: "Play together on TV",
+      body: <>
+        <p>The host selects <strong>Couch Quiz</strong> in the app and creates a room. Guests can scan
+          the QR code or <a href="/play">enter the room code</a> of six characters. Choose your language
+          on your phone when joining. Vote for categories and the number of questions while you wait.</p>
+        <details>
+          <summary>My TV isn’t on the list</summary>
+          <p>Connect your phone and TV to the same Wi-Fi network. Select Google Cast in the app,
+            or open Control Centre on iPhone and choose <strong>Screen Mirroring</strong> for AirPlay.
+            You can also open the <a href="/tv">TV view</a> in a browser on a bigger screen.</p>
+        </details>
+        <details>
+          <summary>I lost my connection</summary>
+          <p>Return to the quiz tab or open the same room link on the same phone in the same browser.
+            If you left the room, you can rejoin when the host is back in the lobby.</p>
+        </details>
+      </>,
+    },
+    {
+      id: "anmal", label: "Reports", title: "Report a player or question",
+      body: <>
+        <p>Open <strong>Friends</strong> and tap the three dots next to the player or message.
+          Choose <strong>Report</strong> before blocking a player because blocking deletes your chat.
+          Read more about <a href="/regler#anmal">reporting and blocking</a>.</p>
+        <p>Spotted a mistake in a quiz question? Select <strong>Report question</strong> next to the answer in the app.
+          Describe the issue and leave out personal information.</p>
+      </>,
+    },
+    {
+      id: "radera", label: "Delete account", title: "Delete your account",
+      body: <>
+        <p>Go to <strong>Profile</strong>, open <strong>Account settings</strong> and choose <strong>Delete account</strong>.
+          You can also <a href="/account/delete">delete your account on the web</a> using the same sign-in.
+          To delete a guest profile, use <strong>Account and sign-in</strong> on the original phone.</p>
+        <p>Deletion is permanent. See what we delete in our <a href="/en/privacy#radering">privacy policy</a>.</p>
+      </>,
+    },
+    {
+      id: "kontakt", label: "Contact", title: "Get in touch",
+      body: <>
+        <p>Email {contact}. Eagerpatch AB can help with the game and answer questions about your account and personal data.</p>
+        <p>Tell us what happened and whether you were playing on iPhone, Android or in a browser.
+          Never send passwords, sign-in codes or private chat messages.</p>
+      </>,
+    },
+  ];
+
+  return [
+    {
+      id: "profil", label: "Profile and account", title: "What we store about you",
+      body: <>
+        <p><strong>Eagerpatch AB</strong> is the data controller for Who’s Wiser? in the apps and on
+          whoswiser.com. If you have questions about your data, email {contact}.</p>
+        <p><strong>In the app</strong> you get a player ID and choose a player name. We store when you created
+          your profile, the questions you’ve seen, your answers, response times, results and ongoing matches.
+          We also save your language choice to match questions across languages. This lets you resume games,
+          see new questions, track your progress and compare your results with other players.</p>
+        <p><strong>As a guest in the app</strong> you can choose Play Everyone and host Couch Quiz. If you later
+          link your guest profile to a new account, your game history goes with it.</p>
+        <p><strong>Signing in with Apple or Google</strong> lets you play duels and use Friends. We request
+          an identifier to recognise you and store a transformed version of it with your sign-in method.
+          We don’t request your name, email or contacts from the provider. Your password stays with Apple or
+          Google. The game doesn’t read your phone’s address book.</p>
+        <p>You stay signed in for up to 90 days per device. You can sign out sooner.
+          For Apple we also store an encrypted key so we can revoke the link when you delete your account.</p>
+      </>,
+    },
+    {
+      id: "spel", label: "In the game", title: "What can other players see?",
+      body: <>
+        <p><strong>Duel.</strong> Anyone with a regular duel code can see who sent the invitation.
+          Your opponent sees your player name and how the match is going. A challenge through Friends
+          is tied to that friendship.</p>
+        <p><strong>Couch Quiz.</strong> You can join on the web without an account. We store the name you
+          choose in the room, your vote, answers, response times and score. Anyone with the room code can
+          see names, vote totals and results. Once a question closes, everyone can see who picked each answer.
+          We may show the fastest player’s name and response time at the end. Consider using a nickname.</p>
+        <p>The room expires after four hours. When the host chooses <strong>Play again</strong>, a new
+          four-hour period starts. We delete the room data when it expires.</p>
+      </>,
+    },
+    {
+      id: "vanner", label: "Friends and chat", title: "Friends, chat and reports",
+      body: <>
+        <p>We store your friend code, friend requests, friends list, blocks and when you accepted the
+          {" "}<a href="/regler">rules</a>. Players who receive a request can see your player name.
+          You and a friend can message each other once you’ve both accepted the friendship.</p>
+        <p>We keep the latest <strong>200 messages per chat for up to 90 days</strong> and track which
+          messages you’ve read. We can read the messages on the server and automatically filter the text
+          to prevent abuse. If either of you removes or blocks the other, we delete the chat for both of you.</p>
+        <p>If you <a href="/regler#anmal">report a player or message</a>, a moderator can review the player
+          names, reason and reported message. We store the report separately for up to 90 days from
+          the date of the report, even if the chat is deleted.</p>
+        <p>If you report an error in a quiz question, we store the reason and any comment to help us
+          correct the question. Leave private information out of your comment.</p>
+      </>,
+    },
+    {
+      id: "teknik", label: "Technology and storage", title: "How the service works",
+      body: <>
+        <p>We use Cloudflare to deliver the website, run the game and store game data. When you connect,
+          technical data such as your IP address is processed to route traffic to the right device.
+          The game uses encrypted connections to the server.</p>
+        <p>Apple or Google handles your chosen sign-in method. When you show the game on TV using Google Cast
+          or AirPlay, you also use that service. We don’t use advertising tools in the game.</p>
+        <p>Google Cast in the iOS app may collect device IDs, diagnostics and information about how you
+          use the feature. Google uses this data to provide the service and for analytics. According to
+          Google, this data is neither linked to your identity nor used for tracking.</p>
+        <p>On Android, Google Cast sends anonymous data about how Cast features are used to Google.
+          Google aggregates the data to improve the service and then deletes the individual logs.</p>
+        <p>The app stores a key for your profile on your device. For Couch Quiz the browser stores a random
+          ticket per room so you can reconnect. The ticket and your question language preference may remain
+          on your device after the room expires. You can remove them by clearing site data.
+          If you select a language for the website, we store that choice in the tab.</p>
+        <p>During sign-in we use a temporary security cookie for up to ten minutes.
+          When you delete an account on the web, the tab also stores a temporary verification code.</p>
+      </>,
+    },
+    {
+      id: "radering", label: "Deletion", title: "How to delete your data",
+      body: <>
+        <p>We keep your profile and game history until you delete them. Go to <strong>Profile</strong> in
+          the app or <a href="/account/delete">delete your account on the web</a>.
+          Delete a guest profile in the app on the device where you created it.</p>
+        <p>We end all sessions and delete your profile, game history, friends, chats, reports and question
+          comments linked to your account. Clearing shared matches and rooms can take some time.
+          We keep aggregate question statistics with no link to your profile.</p>
+        <p>We keep your previous player ID to prevent an old sign-in key from reactivating your profile.</p>
+      </>,
+    },
+    {
+      id: "kontakt", label: "Your rights", title: "Your rights and how to contact us",
+      body: <>
+        <p>Contact Eagerpatch AB at {contact} to request a copy of your data, correct an error, ask
+          us to delete your data or restrict processing, object to how we use your data, or transfer
+          your data to another service. We may need to verify that the account is yours.</p>
+        <p>When you email us we use your email address and message to handle your request.
+          Never send passwords or sign-in codes.</p>
+        <p>You can also lodge a complaint with the <a href="https://www.imy.se/">Swedish Authority for Privacy Protection</a>.</p>
+      </>,
+    },
+  ];
+}

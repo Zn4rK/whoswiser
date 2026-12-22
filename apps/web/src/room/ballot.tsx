@@ -1,5 +1,6 @@
 import { Fragment, useLayoutEffect, useRef, useState } from "react";
 import { MIXED_CATEGORY, TOPIC_INTRO_MS, type RoomView, type RoomVote } from "@whoswiser/shared";
+import { useLocale } from "../locale";
 import { checkIcon, svg } from "../ui/dom";
 import { Piece } from "../ui/owl";
 import { SubjectModel } from "../ui/topic-art";
@@ -7,28 +8,29 @@ import couch from "../../../../brand/play-sofa.webp";
 
 type Voting = NonNullable<RoomView["voting"]>;
 const plusIcon = svg(<><circle cx="12" cy="12" r="10"/><path d="M7 12h10M12 7v10"/></>);
-const questionCount = (n: number) => n + (n === 1 ? " fråga" : " frågor");
 
 export function VoteSummary({ voting, total }: { voting: Voting; total: number }) {
+  const { t, category: label, questions } = useLocale();
   const leaders = voting.leaders.slice(0, 3);
   return <div className="sofa-poll">
     <div>
       <SubjectModel category={leaders[0]?.category ?? MIXED_CATEGORY}/>
       <span>{leaders.length ? leaders.map(({ category, votes }, i) => <Fragment key={category}>
-        {i > 0 && " · "}<strong>{category}</strong>&nbsp;({votes})
-      </Fragment>) : <strong>{MIXED_CATEGORY}</strong>}</span>
+        {i > 0 && " · "}<strong>{label(category)}</strong>&nbsp;({votes})
+      </Fragment>) : <strong>{label(MIXED_CATEGORY)}</strong>}</span>
     </div>
-    <span>{questionCount(total)} · {voting.voters} har röstat</span>
+    <span>{questions(total)} · {voting.voters}{t(" har röstat", " voted")}</span>
   </div>;
 }
 
 // Only the TV and native host receive every lobby update. Each guest sees their own confirmed vote.
 export function MyVote({ vote }: { vote: RoomVote }) {
+  const { t, category, questions } = useLocale();
   return <div className="sofa-voted" role="status">
-    <strong>{checkIcon}Din röst är sparad</strong>
+    <strong>{checkIcon}{t("Din röst är sparad", "Vote saved")}</strong>
     <div>
-      {vote.count && <span>{questionCount(vote.count)}</span>}
-      {vote.categories.map(name => <span key={name}><SubjectModel category={name}/>{name}</span>)}
+      {vote.count && <span>{questions(vote.count)}</span>}
+      {vote.categories.map(name => <span key={name}><SubjectModel category={name}/>{category(name)}</span>)}
     </div>
   </div>;
 }
@@ -37,6 +39,7 @@ export function MyVote({ vote }: { vote: RoomVote }) {
 export function Ballot({ voting, submit, close }: {
   voting: Voting; submit: (vote: RoomVote) => void; close: () => void;
 }) {
+  const { t, category, language } = useLocale();
   const [selected, setSelected] = useState(() => new Set<string>(voting.mine?.categories));
   const [preview, setPreview] = useState<{ name: string; endsAt: number }>();
   // A number is a preset, a string is a draft in the custom field, null skips this choice.
@@ -51,7 +54,7 @@ export function Ballot({ voting, submit, close }: {
   const empty = !selected.size && count === null;
   const canSave = valid && (!empty || !!voting.mine);
   const names = [...voting.categories].sort((a, b) =>
-    a === MIXED_CATEGORY ? -1 : b === MIXED_CATEGORY ? 1 : a.localeCompare(b, "sv"));
+    a === MIXED_CATEGORY ? -1 : b === MIXED_CATEGORY ? 1 : category(a).localeCompare(category(b), language));
 
   // On phones the software keyboard can cover the bottom of a 100dvh dialog.
   useLayoutEffect(() => {
@@ -89,20 +92,20 @@ export function Ballot({ voting, submit, close }: {
     close();
   }}>
     <header>
-      <button className="sofa-link" type="button" onClick={close}>Avbryt</button>
-      <h2 id="ballot-heading">Din röst</h2>
+      <button className="sofa-link" type="button" onClick={close}>{t("Avbryt", "Cancel")}</button>
+      <h2 id="ballot-heading">{t("Din röst", "Your vote")}</h2>
       <button className="sofa-link" type="button" onClick={() => {
         setSelected(new Set());
         setCount(null);
         setPreview(undefined);
-      }}>Rensa</button>
+      }}>{t("Rensa", "Clear")}</button>
     </header>
     <div className="sofa-vote-body">
       <div className="feature-heading mode-sofa">
-        <div><h3>Flest röster vinner</h3><p>Välj antal frågor, ämnen eller båda.</p></div>
+        <div><h3>{t("Flest röster vinner", "The top choices win")}</h3><p>{t("Välj antal frågor, ämnen eller båda.", "Choose the number of questions, categories or both.")}</p></div>
         <Piece src={couch} clip="sofa"/>
       </div>
-      <h3 id="count-heading">Antal frågor</h3>
+      <h3 id="count-heading">{t("Antal frågor", "Number of questions")}</h3>
       <div className="sofa-counts" role="group" aria-labelledby="count-heading">
         {voting.counts.map(n => <button key={n} type="button" aria-pressed={count === n}
           onClick={() => setCount(count === n ? null : n)}>{n}</button>)}
@@ -111,27 +114,27 @@ export function Ballot({ voting, submit, close }: {
         <button type="button" aria-pressed={custom} onClick={() => {
           setCount(custom ? null : "");
           if (!custom) field.current?.focus();
-        }}>{custom ? checkIcon : plusIcon}Eget antal</button>
+        }}>{custom ? checkIcon : plusIcon}{t("Eget antal", "Custom")}</button>
         <input ref={field} type="text" inputMode="numeric" enterKeyHint="done" autoComplete="off"
-          placeholder={"1–" + voting.maxCount} aria-label="Eget antal frågor" aria-invalid={showError}
+          placeholder={"1–" + voting.maxCount} aria-label={t("Eget antal frågor", "Custom question count")} aria-invalid={showError}
           aria-describedby={showError ? "count-error" : undefined}
           value={custom ? count : ""} onChange={event => setCount(event.target.value)} />
       </div>
-      {showError && <p id="count-error" role="alert">Ange ett heltal mellan 1 och {voting.maxCount}.</p>}
-      <h3 className="sofa-subjects" id="topics-heading">Ämnen
-        <span aria-live="polite">{selected.has(MIXED_CATEGORY) ? MIXED_CATEGORY : selected.size + " av 3 valda"}</span>
+      {showError && <p id="count-error" role="alert">{t(`Ange ett heltal mellan 1 och ${voting.maxCount}.`, `Enter a whole number between 1 and ${voting.maxCount}.`)}</p>}
+      <h3 className="sofa-subjects" id="topics-heading">{t("Ämnen", "Categories")}
+        <span aria-live="polite">{selected.has(MIXED_CATEGORY) ? category(MIXED_CATEGORY) : selected.size + t(" av 3 valda", " of 3 selected")}</span>
       </h3>
-      <p>Blandat ger frågor från alla ämnen.</p>
+      <p>{t("Blandat ger frågor från alla ämnen.", "Mixed includes questions from all categories.")}</p>
       <div className="sofa-categories" role="group" aria-labelledby="topics-heading">{names.map(name =>
-        <button type="button" key={name} onClick={() => toggle(name)} aria-label={name}
+        <button type="button" key={name} onClick={() => toggle(name)} aria-label={category(name)}
           aria-pressed={selected.has(name)} disabled={!selected.has(name) && selected.size === 3 && name !== MIXED_CATEGORY}>
           <SubjectModel category={name} endsAt={preview?.name === name ? preview.endsAt : undefined}/>
-          {name}
+          {category(name)}
           {selected.has(name) && <span className="sofa-check" aria-hidden="true">{checkIcon}</span>}
         </button>)}</div>
     </div>
     <div className="sofa-save">
-      <button className="sofa-cta" disabled={!canSave}>{empty && voting.mine ? "Ta bort min röst" : "Spara min röst"}{checkIcon}</button>
+      <button className="sofa-cta" disabled={!canSave}>{empty && voting.mine ? t("Ta bort min röst", "Remove my vote") : t("Spara min röst", "Save my vote")}{checkIcon}</button>
     </div>
   </form>;
 }

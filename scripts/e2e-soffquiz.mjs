@@ -154,7 +154,7 @@ async function checkHeading(page) {
 // Exercise the real TV renderer with fixed text. Long names and facts in the live
 // game may legitimately require the layout to shrink, so measure a known round.
 async function checkTVReveal(browser) {
-  const page = await browser.newPage({ baseURL: base, viewport: { width: 1280, height: 720 }, reducedMotion: "reduce" });
+  const page = await browser.newPage({ locale: "sv-SE", baseURL: base, viewport: { width: 1280, height: 720 }, reducedMotion: "reduce" });
   const room = {
     code: "ABC234", game: 1, phase: "question", index: 0, total: 7, serverNow: 1,
     players: ["Alex", "Mira", "Nils", "Elsa"].map(name => ({ name, score: 0 })),
@@ -248,7 +248,7 @@ async function checkTVReveal(browser) {
   await page.waitForFunction(() => document.querySelector(".sofa-guests").style.transform.includes("translateY"));
   await shot(page, "crowd-tv-next");
 
-  const phone = await browser.newPage({ baseURL: base, viewport: { width: 320, height: 640 }, reducedMotion: "reduce" });
+  const phone = await browser.newPage({ locale: "sv-SE", baseURL: base, viewport: { width: 320, height: 640 }, reducedMotion: "reduce" });
   const explanation = "Dwight D. Eisenhower var överbefälhavare för de allierade styrkorna i Europa. Han valdes till USA:s president 1952.";
   const personal = {
     ...crowded, you: "Alicia", choice: 0, yourAnswerCorrect: true, yourElapsedMs: 1432,
@@ -624,7 +624,7 @@ async function nativeHost(client) {
 async function play(browser, client) {
   const screen = async (role, width, height) => {
     const context = await browser.newContext({
-      baseURL: base, viewport: { width, height }, reducedMotion: role === "Cast" || role === "Mira" ? "no-preference" : "reduce", hasTouch: width < 500,
+      locale: "sv-SE", baseURL: base, viewport: { width, height }, reducedMotion: role === "Cast" || role === "Mira" ? "no-preference" : "reduce", hasTouch: width < 500,
     });
     const page = await context.newPage();
     observe(page, role);
@@ -1180,7 +1180,7 @@ const browser = await chromium.launch({
 });
 const client = await request.newContext({ baseURL: base });
 try {
-  const account = await browser.newPage({ viewport: { width: 320, height: 640 } });
+  const account = await browser.newPage({ locale: "sv-SE", viewport: { width: 320, height: 640 } });
   await account.goto(base + "/account/delete#state=invalid&code=invalid");
   await account.getByRole("heading", { name: "Radera ditt konto" }).waitFor({ timeout: 8000 });
   assert.match(await account.getByRole("alert").innerText(), /samma flik/);
