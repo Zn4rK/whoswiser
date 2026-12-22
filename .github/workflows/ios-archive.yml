@@ -1,0 +1,112 @@
+name: iOS archive (unsigned)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  archive:
+    runs-on: macos-26
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+        working-directory: apps/ios
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /apps/ios/
+            /brand/
+            /questions/taxonomy.json
+
+      - name: Select Xcode 26 and check the iPhoneOS SDK
+        run: |
+          xcode=$(printf '%s\n' /Applications/Xcode_26.*.app | sort -V | tail -1)
+          export DEVELOPER_DIR="$xcode/Contents/Developer"
+          xcodebuild -version
+          sdk=$(xcrun --sdk iphoneos --show-sdk-version)
+          [[ $(xcodebuild -version) == "Xcode 26."* && "$sdk" == 26.* ]]
+          echo "DEVELOPER_DIR=$DEVELOPER_DIR" >> "$GITHUB_ENV"
+          echo "Using $(basename "$xcode") and iPhoneOS $sdk" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Archive for physical devices without signing
+        id: build
+        run: |
+          xcodebuild -quiet -project WhosWiser.xcodeproj -scheme WhosWiser \
+            -configuration Release -destination 'generic/platform=iOS' \
+            -onlyUsePackageVersionsFromResolvedFile \
+            -archivePath "$RUNNER_TEMP/WhosWiser.xcarchive" \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO DEBUG_INFORMATION_FORMAT=dwarf archive
+
+      - name: Validate the app and check public artifact contents
+        id: validate
+        run: |
+          cd "$RUNNER_TEMP"
+          python3 - <<'PY'
+          import plistlib
+          import re
+          from pathlib import Path
+
+          archive = Path("WhosWiser.xcarchive")
+          app = archive / "Products/Applications/WhosWiser.app"
+          props = plistlib.loads((archive / "Info.plist").read_bytes())["ApplicationProperties"]
+          if props.get("SigningIdentity") or "arm64" not in props["Architectures"]:
+              raise SystemExit("Expected an unsigned arm64 archive")
+          info = plistlib.loads((app / "Info.plist").read_bytes())
+          expected = {
+              "CFBundleIdentifier": "com.eagerpatch.whoswiser",
+              "CFBundleShortVersionString": "1.0",
+              "CFBundleVersion": "38",
+              "CFBundleSupportedPlatforms": ["iPhoneOS"],
+              "APIOrigin": "https://whoswiser.com",
+          }
+          for key, value in expected.items():
+              if info.get(key) != value:
+                  raise SystemExit(f"Unexpected {key}")
+          if not info["DTSDKName"].startswith("iphoneos26."):
+              raise SystemExit("Expected an iOS 26 device SDK")
+          plistlib.loads((app / "PrivacyInfo.xcprivacy").read_bytes())
+
+          # This repository is public. Refuse source, logs, signing material,
+          # symlinks and unreviewed resources instead of uploading a build tree.
+          allowed = {".plist", ".xcprivacy", ".strings", ".nib", ".car", ".mom",
+                     ".omo", ".metallib", ".png", ".bin", ".ttf"}
+          files = {"WhosWiser", "GoogleCast", "PkgInfo", "google_ofl.txt", "familjen_ofl.txt"}
+          metadata = {archive / "Info.plist", archive / "Signatures/GoogleCast.xcframework-ios.signature"}
+          sensitive = re.compile(
+              rb"-----BEGIN [^-]*PRIVATE KEY-----|github_pat_|ghp_[A-Za-z0-9]{36}|"
+              rb"APPLE_PRIVATE_KEY|GOOGLE_CLIENT_SECRET|auth/test-account|--local-smoke-test"
+          )
+          for path in archive.rglob("*"):
+              if path.is_symlink():
+                  raise SystemExit("Symlink in archive")
+              if path.is_dir():
+                  continue
+              if path not in metadata:
+                  if app not in path.parents:
+                      raise SystemExit("Unexpected content outside the application")
+                  if path.suffix not in allowed and path.name not in files:
+                      raise SystemExit("Unreviewed file type in archive")
+              if sensitive.search(path.read_bytes()):
+                  raise SystemExit("Unexpected credential or local testing marker")
+          PY
+          ditto -c -k --norsrc --keepParent WhosWiser.xcarchive WhosWiser-1.0-38-unsigned.xcarchive.zip
+
+      - name: Write a summary without raw logs
+        if: ${{ !cancelled() }}
+        run: |
+          echo 'Unsigned iOS 1.0 (38) · build ${{ steps.build.outcome }} · validation ${{ steps.validate.outcome }}' \
+            | tee "$RUNNER_TEMP/ios-summary.txt" >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: ${{ !cancelled() }}
+        with:
+          archive: false
+          path: ${{ runner.temp }}/${{ steps.validate.outcome == 'success' && 'WhosWiser-1.0-38-unsigned.xcarchive.zip' || 'ios-summary.txt' }}
+          if-no-files-found: error
+          retention-days: 7
