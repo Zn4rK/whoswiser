@@ -25,6 +25,11 @@ export const rays = (origin: string, light = "#ffffff33") =>
 
 // Feedback uses its own colours, separate from player names and votes.
 export const answerFeedback = {
+  picked: {
+    background: "linear-gradient(90deg, #faf5ff, #ebd9fc)",
+    borderColor: "#b788d8", boxShadow: "0 max(2px, .07em) 0 #a06ac9",
+    "--badge": "var(--colors-accent)",
+  },
   right: {
     background: "linear-gradient(90deg, #f3fae4, #d9eeb9)",
     borderColor: "#aecf87", boxShadow: "0 max(2px, .07em) 0 #91b46b",
@@ -138,6 +143,11 @@ export const keyframes = defineKeyframes({
   "podium-rise": {
     from: { transform: "translateY(1em)", opacity: "0" },
     "72%": { transform: "translateY(-.1em)", opacity: "1" },
+  },
+  // Keep the tap target under the verdict as the timer and explanation open above it.
+  "answer-note": {
+    from: { gridTemplateRows: "0fr", opacity: "0" },
+    to: { gridTemplateRows: "1fr", opacity: "1" },
   },
   "answer-hit": {
     "0%": { transform: "scale(.86)" },

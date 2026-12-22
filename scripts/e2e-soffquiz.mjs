@@ -286,6 +286,36 @@ async function checkTVReveal(browser) {
   assert.equal(await phone.locator(".sofa-elapsed").count(), 0);
   assert.equal(await phone.locator(".sofa-question .sofa-explanation").textContent(), explanation);
   assert.equal(await phone.locator("#app").evaluate(root => root.scrollTop), 0);
+
+  // Hold back the reply so a fast local socket cannot conceal missing press feedback.
+  await phone.setViewportSize({ width: 390, height: 844 });
+  const open = {
+    ...room, index: 4, serverNow: 30_000, you: "Alicia",
+    players: names.map(name => ({ name, score: 1 })),
+    question: { ...room.question, index: 4, startsAt: 30_000, serverNow: 30_000 },
+  };
+  const submissions = [];
+  guest.onMessage(data => submissions.push(JSON.parse(data)));
+  guest.send(JSON.stringify(open));
+  const answer = phone.locator("button.sofa-option").nth(1);
+  await phone.locator("button.sofa-option:enabled").first().waitFor();
+  await answer.hover();
+  await phone.mouse.down();
+  const badge = () => answer.locator("b").evaluate(el => getComputedStyle(el).backgroundColor);
+  assert.equal(await badge(), "rgb(118, 52, 166)", "A press should be visible before release");
+  assert.equal(submissions.length, 0);
+  await phone.mouse.up();
+  await phone.locator("button.sofa-option.pending").waitFor();
+  await phone.locator("button.sofa-option").last().click({ force: true });
+  await shot(phone, "phone-pending");
+  assert.equal(await phone.locator(".sofa-option:disabled").count(), 4);
+  assert.equal(await phone.locator(".sofa-option:is(.right,.wrong), .sofa-answer-note").count(), 0);
+  assert.equal(await badge(), "rgb(118, 52, 166)");
+  assert.deepEqual(submissions.map(move => move.choice), [1]);
+  guest.send(JSON.stringify({ ...open, serverNow: 30_800, choice: 1, yourAnswerCorrect: false, yourElapsedMs: 800 }));
+  await phone.locator("button.sofa-option.chosen.wrong").waitFor();
+  assert.equal(await badge(), "rgb(171, 48, 82)");
+  assert.equal(await answer.locator("b").evaluate(el => getComputedStyle(el).animationName), "none");
   await phone.close();
 
   // A receiver without the local video should still have soft lighting, then
@@ -659,9 +689,16 @@ async function play(browser, client) {
         if (button.classList.contains("pending")) {
           window.answerTiming.locked = button.disabled;
           window.answerTiming.local = performance.now() - at;
+          window.answerTiming.pressed = button.getAttribute("aria-pressed") === "true" &&
+            !button.matches(".right, .wrong") && !button.querySelector("svg");
+          window.answerTiming.badge = getComputedStyle(button.querySelector("b")).backgroundColor;
+          window.answerTiming.transition = getComputedStyle(button).transitionProperty;
         }
         if (button.classList.contains("chosen")) {
           window.answerTiming.verdict = performance.now() - at;
+          const badge = getComputedStyle(button.querySelector("b"));
+          window.answerTiming.animation = badge.animationName;
+          window.answerTiming.delay = badge.animationDelay;
           observer.disconnect();
         }
       });
@@ -973,6 +1010,11 @@ async function play(browser, client) {
     await mira.locator(".sofa-option.chosen").waitFor();
     const timing = await mira.evaluate(() => window.answerTiming);
     assert.ok(timing.locked && timing.local <= timing.verdict, "The local lock must precede the verdict");
+    assert.ok(timing.pressed, "Highlight only the selected letter while awaiting the private verdict");
+    assert.equal(timing.badge, "rgb(118, 52, 166)", "The selected letter should be plum immediately");
+    assert.equal(timing.transition, "transform", "Answer colours should never fade in");
+    assert.match(timing.animation, /^answer-(hit|miss)$/);
+    assert.equal(timing.delay, "0s", "Start feedback as soon as the server confirms the choice");
     timings.push(timing);
     assert.equal(await mira.locator(".sofa-category").innerText(), "Musik");
     const privateOutcome = await mira.locator(".sofa-status").innerText();
@@ -1171,6 +1213,7 @@ async function play(browser, client) {
   assert.deepEqual(http, ["Mira POST /api/rooms/" + code + "/leave"]);
   assert.deepEqual(failures, []);
   console.log("Category, cancel, leave, rejoin and host removal checks passed.");
+  await Promise.all(all.map(page => page.context().close()));
 }
 
 if (output) await mkdir(output, { recursive: true });

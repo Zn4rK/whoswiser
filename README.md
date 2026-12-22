@@ -248,9 +248,10 @@ Every question still has 20 seconds of answer time. Reduced motion keeps the hea
 uses the remaining time without replaying the entrance.
 
 Questions use a softer cream panel (`#FFF8E1` to `#FFEBB4`) across subjects. Every answer starts with the same
-background and letter color. A pending answer stays neutral until the server confirms
-it. A white check on a leaf-green badge and a cross on a berry-red badge distinguish
-the two verdicts. Only the badge moves, keeping tap targets still. A single counter shows the current
+background and letter color. A press gives immediate feedback. The selected letter
+stays visible on a plum badge while the server locks the choice. The first verdict
+starts the check or cross animation, even if statistics are still loading.
+A single counter shows the current
 question and total. Screen readers announce the whole phrase, e.g. “Fråga 1 av 10”.
 A ring shows the seconds remaining.
 
@@ -384,7 +385,10 @@ that expose [Samsung AppCommon](https://developer.samsung.com/smarttv/develop/gu
 can also pause their in-app screensaver. A [Cast session's idle timeout](https://developers.google.com/cast/docs/reference/web_receiver/cast.framework.CastReceiverOptions)
 is separate from TV panel protection, which the TV firmware ultimately controls.
 
-During the lobby and game, soft pools of light orbit the edges of the TV.
+During the lobby and game, apricot and lilac lights move around the edges of the
+same cream gradient used on phones. Cast, AirPlay and Android mirroring use the
+same positions, timing and falloff in `scripts/make-tv-background.mjs`,
+`MirroredBackdrop` and `mirrorLight`.
 A silent MP4 loops locally every 16 seconds after a single download.
 CSS keeps the light moving if playback is unsupported, paused or stalled.
 The QR code and text stay still. The native mirrored screens draw their own
@@ -540,7 +544,7 @@ SOFFQUIZ_IDLE_MS=15000 node scripts/e2e-soffquiz.mjs
 ```
 
 The Soffquiz test checks the app handoff and room entry, decodes the rendered QR code, votes for seven questions,
-reloads one guest and starts another game on the same connections. It measures the median time from a click to the local answer lock and the server verdict in the DOM. It checks TV lighting, QR stability, scores, facts, traffic,
+reloads one guest and starts another game on the same connections. It measures the median time from a click to the local answer lock and the server verdict in the DOM. A delayed reply checks that the letter highlights on press, a second tap cannot submit, and the verdict stays private. It checks TV lighting, QR stability, scores, facts, traffic,
 text fit and mute controls. It cancels a round, checks the category in a mixed game,
 stops Cast mid-question, checks the TV releases its socket and wake lock, and completes
 the quiz on the phones. It also checks departures, rejoining and removal. The script runs two guests, a TV and a Cast receiver in Chrome. It simulates the native

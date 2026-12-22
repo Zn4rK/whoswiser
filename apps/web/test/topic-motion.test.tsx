@@ -187,7 +187,10 @@ describe("Soffquiz topic intro", () => {
     expect(intro).toContain('class="sofa-options" aria-hidden="true"');
     expect(intro.match(/<button[^>]+disabled/g)).toHaveLength(4);
     expect(render(-1).match(/<button[^>]+disabled/g)).toHaveLength(4);
-    expect(render(5000, {}, 0)).toContain("Skickar svaret");
+    const picked = render(5000, {}, 0);
+    expect(picked).toContain("Svar valt");
+    expect(picked.match(/aria-pressed="true"/g)).toHaveLength(1);
+    expect(picked).not.toMatch(/answer-hit|sofa-option (right|wrong)|data-correct=/);
     expect(render(5000)).not.toContain("disabled");
   });
 

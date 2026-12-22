@@ -14,31 +14,38 @@ const encoder = spawn("ffmpeg", [
 ], { stdio: ["pipe", "ignore", "inherit"] });
 const done = once(encoder, "close");
 
-// A pearly travelling light keeps the edges moving while the centre stays quiet.
-// Periodic coordinates keep the loop seamless.
+// Match the apps' vertical game gradient and the lights in MirroredBackdrop / mirrorLight.
+const radius = height * .72;
+function weight(d) {
+  if (d < .35) return 1 - .27 * d / .35;
+  if (d < .70) return .73 - .51 * (d - .35) / .35;
+  return .22 * (1 - d) / .30;
+}
+
 function paint(t) {
   const image = Buffer.allocUnsafe(width * height * 3);
+  const x = Math.cos(t), y = Math.sin(t);
   const lights = [
-    [197, 162, 231],
-    [255, 253, 247],
-    [248, 199, 208],
-    [174, 197, 250],
-  ].map(([r, g, b], i) => {
-    const angle = t + i * Math.PI / 2;
-    return {
-      r, g, b,
-      x: .5 + .54 * Math.cos(angle),
-      y: .5 + .56 * Math.sin(angle),
-      spread: 5.2 + 1.2 * Math.cos(2 * angle + t),
-    };
-  });
+    [0xffca84, .62, .04 + .06 * x, .40 + .38 * y],
+    [0xd8b5f0, .55, .96 - .06 * y, .58 + .38 * x],
+    [0xfffdf6, .84, .50 - .48 * x, .01],
+    [0xfff7da, .76, .50 + .48 * y, .99],
+  ].map(([rgb, alpha, cx, cy]) => ({
+    r: rgb >> 16, g: (rgb >> 8) & 255, b: rgb & 255, alpha, x: cx * width, y: cy * height,
+  }));
   for (let j = 0, k = 0; j < height; j++) {
-    for (const light of lights) light.dy = (j / height - light.y) ** 2 * light.spread;
+    // #ffe9d9 → #fffaf5 → #f5e9f1, including when motion is disabled in CSS.
+    const v = 2 * j / (height - 1) - 1;
+    const red = 255 - 10 * Math.max(0, v);
+    const green = 250 - 17 * Math.abs(v);
+    const blue = 245 + (v < 0 ? 28 : -4) * v;
+    for (const light of lights) light.dy = (j - light.y) ** 2;
     for (let i = 0; i < width; i++, k += 3) {
-      let r = 250, g = 247, b = 252;
+      let r = red, g = green, b = blue;
       for (const light of lights) {
-        const d = (i / width - light.x) ** 2 * 1.35 * light.spread + light.dy;
-        const f = .98 * Math.exp(-d);
+        const d2 = (i - light.x) ** 2 + light.dy;
+        if (d2 >= radius * radius) continue;
+        const f = light.alpha * weight(Math.sqrt(d2) / radius);
         r += (light.r - r) * f;
         g += (light.g - g) * f;
         b += (light.b - b) * f;

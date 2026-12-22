@@ -266,10 +266,12 @@ function AnswerNote({ room }: { room: RoomView }) {
 
   if (elapsed === undefined && !explanation) return null;
   return <div ref={note} className="sofa-answer-note">
-    {elapsed !== undefined && <p className="sofa-elapsed">
-      {stopwatchIcon}{t("Din svarstid", "Your time")} · {time.format(elapsed / 1000)} s
-    </p>}
-    {explanation && <p className="sofa-explanation">{explanation}</p>}
+    <div>
+      {elapsed !== undefined && <p className="sofa-elapsed">
+        {stopwatchIcon}{t("Din svarstid", "Your time")} · {time.format(elapsed / 1000)} s
+      </p>}
+      {explanation && <p className="sofa-explanation">{explanation}</p>}
+    </div>
   </div>;
 }
 
@@ -385,7 +387,7 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer, run =
   const streak = verdict && run >= 2 ? run + 1 : 0;
   const classes = ["sofa-stage", revealed && "show-picks", choice !== null && "just-picked"];
   const status = !personal ? room.answered + t(" av ", " of ") + room.players.length + t(" har svarat", " answered")
-    : sending ? t("Skickar svaret …", "Sending answer…") : statusText(t, room, verdict, phase === "expired");
+    : sending ? t("Svar valt", "Answer selected") : statusText(t, room, verdict, phase === "expired");
 
   // Only a new, checked answer launches a point. A reconnect restores the
   // existing verdict immediately, without replaying it on each room update.
@@ -449,7 +451,8 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer, run =
         const state = (revealed && i === room.correctChoice) || (picked && verdict === true) ? "right"
           : picked && verdict === false ? "wrong" : "";
         const hasPicks = revealed && room.players.some(player => player.choice === i);
-        const style = ["sofa-option", hasPicks && "has-picks", picked && "chosen", sending && pendingAnswer === i && "pending", state].filter(Boolean).join(" ");
+        const pending = sending && pendingAnswer === i;
+        const style = ["sofa-option", hasPicks && "has-picks", picked && "chosen", pending && "pending", state].filter(Boolean).join(" ");
         const content = <><b>{state ? <>
           {state === "right" ? checkIcon : crossIcon}
           {state === "right" && (tv || picked) && <svg className="sofa-flash" viewBox="0 0 24 24" fill="none"
@@ -460,7 +463,7 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer, run =
         </> : "ABCD"[i]}</b>
           <span>{option}{hasPicks && <Names room={room} tv={tv} choice={i} />}</span></>;
         return personal
-          ? <button className={style} key={i} disabled={locked}
+          ? <button className={style} key={i} disabled={locked} aria-pressed={pending || picked}
               onClick={() => { if (!locked && questionPhase(performance.now(), deadline, q.timeLimitMs) === "open") answer(i); }}>{content}</button>
           : <div className={style} key={i}>{content}</div>;
       })}
