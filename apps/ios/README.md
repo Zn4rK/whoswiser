@@ -5,6 +5,24 @@ för att skapa eller återuppta ett rum. Uppdatera äldre testbyggen innan du st
 
 SwiftUI för iPhone och iPad från iOS 17. Öppna `WhosWiser.xcodeproj` i Xcode 16.2 eller senare för lokal utveckling och välj schemat `WhosWiser`. Projektet hämtar [Google Cast för iOS](https://developers.google.com/cast/docs/ios_sender) via Swift Package Manager. Appens identifierare är `com.eagerpatch.whoswiser` och utvecklarteamet är Eagerpatch AB (`SRR7QG7L5Z`). Namnet i gränssnittet följer `CFBundleDisplayName`.
 
+## TestFlight via Xcode Cloud
+
+Arbetsflödet **TestFlight** i Xcode Cloud bygger schemat `WhosWiser` från grenen
+`testflight`. En push till den grenen startar ett rent iOS-arkiv. Vanliga pushar
+till `main` startar inga molnbyggen. Kontrollera vilken commit som ska testas
+innan du uppdaterar grenen.
+
+1. Kontrollera nästa byggnummer under **Xcode Cloud → Settings → Build Number**.
+   Apple numrerar molnbyggen separat från projektets lokala byggnummer.
+2. Uppdatera `testflight` med den valda committen utan att skriva över grenens historik.
+   Följ **Archive - iOS** i Xcode Cloud och invänta bearbetningen i **TestFlight → iOS**.
+3. Ange vad som ska testas och tilldela bygget manuellt till **Eagerpatch Internal**.
+   För externa tester används **Eagerpatch Beta** och Apples betagranskning.
+   [Apple granskar ett bygge per appversion åt gången](https://developer.apple.com/help/app-store-connect/test-a-beta-version/invite-external-testers/).
+
+Arbetsflödet har inga automatiska utskick till testare. En offentlig lansering
+kräver ett separat beslut.
+
 ## Svenska och engelska
 
 Appen följer iOS språkval. Under **Profil → Appens språk** öppnas appens inställningar i iOS. Där kan du välja svenska eller engelska om båda språken finns bland enhetens föredragna språk.
