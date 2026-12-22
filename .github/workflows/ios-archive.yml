@@ -8,7 +8,9 @@ permissions:
 
 jobs:
   archive:
-    runs-on: macos-26
+    runs-on: xcode-27
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
     timeout-minutes: 30
     defaults:
       run:
@@ -24,15 +26,12 @@ jobs:
             /brand/
             /questions/taxonomy.json
 
-      - name: Select Xcode 26 and check the iPhoneOS SDK
+      - name: Verify Xcode 27.2 and the iPhoneOS SDK
         run: |
-          xcode=$(printf '%s\n' /Applications/Xcode_26.*.app | sort -V | tail -1)
-          export DEVELOPER_DIR="$xcode/Contents/Developer"
-          xcodebuild -version
+          xcode=$(xcodebuild -version | head -n 1)
           sdk=$(xcrun --sdk iphoneos --show-sdk-version)
-          [[ $(xcodebuild -version) == "Xcode 26."* && "$sdk" == 26.* ]]
-          echo "DEVELOPER_DIR=$DEVELOPER_DIR" >> "$GITHUB_ENV"
-          echo "Using $(basename "$xcode") and iPhoneOS $sdk" >> "$GITHUB_STEP_SUMMARY"
+          echo "Using $xcode and iPhoneOS $sdk" | tee -a "$GITHUB_STEP_SUMMARY"
+          [[ "$xcode" == "Xcode 27.2" && "$sdk" == "27.2" ]]
 
       - name: Archive for physical devices without signing
         id: build
@@ -68,8 +67,8 @@ jobs:
           for key, value in expected.items():
               if info.get(key) != value:
                   raise SystemExit(f"Unexpected {key}")
-          if not info["DTSDKName"].startswith("iphoneos26."):
-              raise SystemExit("Expected an iOS 26 device SDK")
+          if info["DTSDKName"] != "iphoneos27.2":
+              raise SystemExit("Expected the iOS 27.2 device SDK")
           plistlib.loads((app / "PrivacyInfo.xcprivacy").read_bytes())
 
           # This repository is public. Refuse source, logs, signing material,
