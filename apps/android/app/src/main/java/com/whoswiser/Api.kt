@@ -14,21 +14,21 @@ import java.net.HttpURLConnection
 import java.net.URL
 
 class ApiError(val code: String) : IOException(when (code) {
-    "auth_unavailable" -> "Inloggningen är inte aktiverad ännu."
-    "account_required" -> "Logga in med Apple eller Google för att spela dueller."
-    "auth_failed" -> "Inloggningen kunde inte slutföras. Försök igen."
-    "account_exists" -> "Du har redan ett konto med den inloggningen. Din gästprofil är oförändrad."
-    "credential_store" -> "Det gick inte att öppna den skyddade lagringen. Lås upp telefonen och försök igen."
-    "app_required" -> "Uppdatera appen för att leda soffquizet."
-    "unauthorized" -> "Din spelarsession har gått ut."
-    "not_found" -> "Vi hittar ingen match med den koden."
-    "not_your_turn" -> "Det är inte din tur just nu."
-    "duel_full" -> "Duellen är redan full."
-    "duel_finished" -> "Duellen är avslutad."
-    "invalid_category" -> "Välj en annan kategori."
-    "no_open_question", "wrong_question" -> "Frågan har redan stängts."
-    "bad_request" -> "Kontrollera dina uppgifter och försök igen."
-    else -> "Servern svarar inte. Försök igen."
+    "auth_unavailable" -> txt(R.string.auth_unavailable)
+    "account_required" -> txt(R.string.account_required)
+    "auth_failed" -> txt(R.string.auth_failed)
+    "account_exists" -> txt(R.string.account_linked)
+    "credential_store" -> txt(R.string.credential_store)
+    "app_required" -> txt(R.string.update_required)
+    "unauthorized" -> txt(R.string.expired)
+    "not_found" -> txt(R.string.match_missing)
+    "not_your_turn" -> txt(R.string.not_your_turn)
+    "duel_full" -> txt(R.string.duel_full)
+    "duel_finished" -> txt(R.string.duel_finished)
+    "invalid_category" -> txt(R.string.invalid_category)
+    "no_open_question", "wrong_question" -> txt(R.string.wrong_question)
+    "bad_request" -> txt(R.string.bad_request)
+    else -> txt(R.string.offline)
 })
 
 internal val wire = Json { ignoreUnknownKeys = true }
@@ -36,11 +36,11 @@ internal val emptyBody = buildJsonObject {}
 
 internal const val REPORT_LIMIT = 280
 internal val questionReasons = linkedMapOf(
-    "wrong_answer" to "Fel svar i facit",
-    "multiple_correct" to "Flera rätta svar",
-    "outdated" to "Inaktuell fråga",
-    "unclear" to "Otydlig fråga",
-    "typo" to "Skrivfel",
+    "wrong_answer" to R.string.wrong_answer,
+    "multiple_correct" to R.string.multiple_correct,
+    "outdated" to R.string.outdated,
+    "unclear" to R.string.unclear,
+    "typo" to R.string.typo,
 )
 
 internal fun Screen.Play.reportPayload(reason: String, note: String): JsonObject? {
@@ -67,7 +67,6 @@ internal fun RoomVote.payload(game: Int) = buildJsonObject {
 
 class Api(context: Context) {
     private val settings = context.getSharedPreferences("settings", Context.MODE_PRIVATE)
-    init { QuestionLanguage.load(settings) }
     var origin: String = if (BuildConfig.DEBUG) {
         settings.getString("origin", null)?.takeIf(::validOrigin) ?: BuildConfig.ORIGIN
     } else BuildConfig.ORIGIN

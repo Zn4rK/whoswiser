@@ -11,9 +11,9 @@ struct ChatView: View {
             if let person = social.friend(id) {
                 Conversation(social: social, person: person, challenge: challenge)
             } else {
-                Page(title: "Chatt") {
+                Page(title: String(localized: "Chatt")) {
                     Text("Den här chatten är inte längre tillgänglig.").font(.gameBody)
-                    Button { dismiss() } label: { ActionLabel("Till vänner", "arrow.left") }
+                    Button { dismiss() } label: { ActionLabel(String(localized: "Till vänner"), "arrow.left") }
                 }
             }
         }
@@ -82,7 +82,7 @@ private struct Conversation: View {
         .background(LinearGradient.gameBackground.ignoresSafeArea())
         .toolbar(.hidden, for: .navigationBar)
         .safetyPrompts(social: social, prompt: $safety)
-        .alert("Utmana \(person.name)?", isPresented: $challenge) {
+        .alert(String(localized: "Utmana \(person.name)?"), isPresented: $challenge) {
             Button("Avbryt", role: .cancel) {}
             Button("Skicka utmaning") {
                 guard outbox == nil else { return }
@@ -139,7 +139,7 @@ private struct Conversation: View {
                     LazyVStack(spacing: Space.item) {
                         if history.more, let first = history.messages.first {
                             Button { before = first.id } label: {
-                                Text(before != nil ? "Hämtar …" : earlierError ? "Försök igen" : "Visa äldre meddelanden")
+                                Text(before != nil ? String(localized: "Hämtar …") : earlierError ? String(localized: "Försök igen") : String(localized: "Visa äldre meddelanden"))
                                     .font(.gameCaption).foregroundStyle(Color.accentPlum)
                                     .padding(.horizontal, Space.row).frame(minHeight: Layout.target).panel()
                             }.disabled(before != nil).accessibilityIdentifier("chat-older")
@@ -154,8 +154,8 @@ private struct Conversation: View {
                             if loadedRevision == nil {
                                 Text("Öppnar chatten …").font(.gameBody).foregroundStyle(Color.muted)
                             } else {
-                                FeatureHeading(title: "Säg hej till \(person.name)!", icon: .friends, color: .lavender,
-                                               detail: "Skriv ett meddelande eller utmana din vän på en duell.")
+                                FeatureHeading(title: String(localized: "Säg hej till \(person.name)!"), icon: .friends, color: .lavender,
+                                               detail: String(localized: "Skriv ett meddelande eller utmana din vän på en duell."))
                             }
                         }
                         ForEach(history.messages) { message in
@@ -190,7 +190,7 @@ private struct Conversation: View {
                                 reader.scrollTo("tail", anchor: .bottom)
                             }
                         } label: {
-                            Label(person.unread > 0 ? "\(person.unread) nya" : "Senaste", systemImage: "arrow.down")
+                            Label(person.unread > 0 ? String(localized: "\(person.unread) nya") : String(localized: "Senaste"), systemImage: "arrow.down")
                                 .font(.gameCaption).padding(.horizontal, Space.row)
                                 .frame(minHeight: Layout.target).foregroundStyle(Color.white).panel(.ink)
                         }.padding(.bottom, Space.compact)
@@ -206,7 +206,7 @@ private struct Conversation: View {
             if mine { Spacer(minLength: Layout.target) }
             VStack(alignment: mine ? .trailing : .leading, spacing: Space.detail) {
                 if let code = message.duelCode, inviteCode(code) == code {
-                    invitation(message.text, code: code, mine: mine)
+                    invitation(code: code, mine: mine)
                 } else {
                     Text(verbatim: message.text).font(.gameBody)
                         .fixedSize(horizontal: false, vertical: true)
@@ -225,16 +225,16 @@ private struct Conversation: View {
         }
     }
 
-    private func invitation(_ message: String, code: String, mine: Bool) -> some View {
+    private func invitation(code: String, mine: Bool) -> some View {
         VStack(alignment: .leading, spacing: Space.compact) {
             HStack(spacing: Space.item) {
-                Text(verbatim: message).font(.heading(18)).fixedSize(horizontal: false, vertical: true)
+                Text("Duellinbjudan").font(.heading(18)).fixedSize(horizontal: false, vertical: true)
                     .frame(maxWidth: .infinity, alignment: .leading)
                 GameIcon.duel.art(44)
             }
             if mine {
                 HStack(spacing: Space.compact) {
-                    Text("Duellkod \(code)").font(.gameLabel(16)).monospacedDigit()
+                    Text(String(localized: "Duellkod \(code)")).font(.gameLabel(16)).monospacedDigit()
                     Button { game.path.append(.join(code)) } label: {
                         RowIndicator().frame(width: Layout.target, height: Layout.target)
                     }
@@ -257,7 +257,7 @@ private struct Conversation: View {
             if let validation {
                 Text(validation).font(.gameCaption).foregroundStyle(Color(rgb: 0xA12243))
             } else if draft.utf16.count > 400 {
-                Text("\(draft.utf16.count) av 500 tecken").font(.gameCaption).foregroundStyle(Color.muted)
+                Text(String(localized: "\(draft.utf16.count) av 500 tecken")).font(.gameCaption).foregroundStyle(Color.muted)
             }
             HStack(alignment: .bottom, spacing: Space.compact) {
                 TextField("Meddelande", text: $draft, axis: .vertical)

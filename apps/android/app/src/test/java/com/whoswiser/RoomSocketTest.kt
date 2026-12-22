@@ -9,7 +9,7 @@ import okhttp3.mockwebserver.MockWebServer
 import org.junit.Assert.*
 import org.junit.Test
 
-class RoomSocketTest {
+class RoomSocketTest : SwedishTextTest() {
     @Test fun exponentialReconnectIsBounded() {
         assertEquals(listOf(250L, 2000L, 4000L, 8000L, 16000L, 32000L, 32000L), (0..6).map(::retryDelay))
     }

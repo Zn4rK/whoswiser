@@ -15,7 +15,7 @@ struct DuelView: View {
     }
 
     var body: some View {
-        Page(title: "Duell", badge: duel.map { "Rond \($0.round + 1) / \($0.totalRounds)" }) {
+        Page(title: String(localized: "Duell"), badge: duel.map { String(localized: "Rond \($0.round + 1) / \($0.totalRounds)") }) {
             if let duel {
                 scoreboard(duel)
                 if duel.status == "open" { invitation(duel) }
@@ -72,14 +72,14 @@ struct DuelView: View {
                     } else { Text(duel.score).pop(on: duel.score) }
                 }
                 .font(.scoreNumber(42)).monospacedDigit().lineLimit(1).minimumScaleFactor(0.7)
-                seat(duel.opponent, duel.opponent ?? "Vän", .sun)
+                seat(duel.opponent, duel.opponent ?? String(localized: "Vän"), .sun)
             }
             if duel.forfeited {
                 Text("Tiden för turen gick ut.")
             } else if duel.action == .done && duel.scores[0] == duel.scores[1] && duel.winner != .draw {
                 Text("Lika många rätt. Den snabbaste vann.")
             } else if let ms = duel.deadline {
-                Text("Spela senast \(Date(timeIntervalSince1970: ms / 1000).formatted(.dateTime.locale(Locale(identifier: "sv_SE")).day().month().hour().minute()))")
+                Text(String(localized: "Spela senast \(Date(timeIntervalSince1970: ms / 1000).formatted(.dateTime.locale(AppLanguage.current.locale).day().month().hour().minute()))"))
                     .font(.gameText(14))
             }
         }
@@ -109,13 +109,13 @@ struct DuelView: View {
                         }
                         .foregroundStyle(Color.accentPlum)
                         .frame(minHeight: Layout.target).contentShape(Rectangle())
-                    }.accessibilityLabel("Kopiera kod \(duel.code)")
+                    }.accessibilityLabel(String(localized: "Kopiera kod \(duel.code)"))
                 }
                 Spacer(minLength: 0)
                 GameIcon.code.art(76)
             }
-            ShareLink(item: game.api.invite(duel.code), message: Text("Spela med mig i \(Settings.title) Använd duellkod \(duel.code).")) {
-                ActionLabel("Dela inbjudan", "square.and.arrow.up")
+            ShareLink(item: game.api.invite(duel.code), message: Text(String(localized: "Spela med mig i \(Settings.title) Använd duellkod \(duel.code)."))) {
+                ActionLabel(String(localized: "Dela inbjudan"), "square.and.arrow.up")
             }
             if duel.mine {
                 Text("Du kan börja spela direkt.").font(.gameCaption).foregroundStyle(Color.muted)
@@ -126,7 +126,7 @@ struct DuelView: View {
     @ViewBuilder private func controls(_ duel: Duel) -> some View {
         switch duel.action {
         case .pick:
-            Text("Välj kategori för rond \(duel.round + 1)").font(.sectionHeading)
+            Text(String(localized: "Välj kategori för rond \(duel.round + 1)")).font(.sectionHeading)
             CategorySection(items: duel.categoryChoices, category: \.self) { category, side in
                 Button {
                     game.choose(category) {
@@ -141,7 +141,7 @@ struct DuelView: View {
                 } label: {
                     CategoryRow(category: category, side: side) {
                         VStack(alignment: .leading, spacing: Space.detail) {
-                            Text(category).font(.gameLabel(18))
+                            Text(CategoryArtwork.label(for: category)).font(.gameLabel(18))
                             if let record = profile?.categories.first(where: { $0.category == category }) {
                                 Text(record.record).font(.gameCaption).foregroundStyle(Color.muted)
                             }
@@ -156,13 +156,13 @@ struct DuelView: View {
                 let current = duel.rounds[duel.round]
                 let index = current.questions.filter { $0.you != nil }.count + 1
                 QuestionCategory(category: current.category)
-                Button { play(duel) } label: { ActionLabel("Spela fråga \(index) av \(current.questions.count)", "play.fill") }
+                Button { play(duel) } label: { ActionLabel(String(localized: "Spela fråga \(index) av \(current.questions.count)"), "play.fill") }
             } else {
-                Button { play(duel) } label: { ActionLabel("Spela rond \(duel.round + 1)", "play.fill") }
+                Button { play(duel) } label: { ActionLabel(String(localized: "Spela rond \(duel.round + 1)"), "play.fill") }
             }
         case .wait:
             if let name = duel.opponent {
-                Label("\(name) spelar härnäst.", systemImage: "hourglass")
+                Label(String(localized: "\(name) spelar härnäst."), systemImage: "hourglass")
                     .font(.gameBody).frame(maxWidth: .infinity)
             }
         case .done:
@@ -176,7 +176,7 @@ struct DuelView: View {
                             game.showDuel(next)
                         }
                     }
-                } label: { ActionLabel(game.busy ? "Öppnar …" : duel.rematchId == nil ? "Spela revansch" : "Öppna revansch", "arrow.clockwise") }
+                } label: { ActionLabel(game.busy ? String(localized: "Öppnar …") : duel.rematchId == nil ? String(localized: "Spela revansch") : String(localized: "Öppna revansch"), "arrow.clockwise") }
             }
         }
     }
@@ -190,9 +190,9 @@ struct DuelView: View {
             HStack {
                 Text("Du")
                 Spacer()
-                Text("\(duel.totalRounds) ronder").foregroundStyle(Color.muted)
+                Text(String(localized: "\(duel.totalRounds) ronder")).foregroundStyle(Color.muted)
                 Spacer()
-                Text(duel.opponent ?? "Vän").lineLimit(1)
+                Text(duel.opponent ?? String(localized: "Vän")).lineLimit(1)
             }.font(.gameLabel(15))
             ForEach(0..<duel.totalRounds, id: \.self) { i in
                 if i < duel.rounds.count {
@@ -204,7 +204,7 @@ struct DuelView: View {
                             HStack {
                                 MarkView(value: slot.you)
                                 Spacer()
-                                Text(slot.topic ?? "Fråga \(j + 1)").font(.gameCaption)
+                                Text(slot.topic ?? String(localized: "Fråga \(j + 1)")).font(.gameCaption)
                                 Spacer()
                                 MarkView(value: slot.them)
                             }
@@ -214,7 +214,7 @@ struct DuelView: View {
                     HStack {
                         ForEach(0..<3) { _ in MarkView(value: nil) }
                         Spacer()
-                        Text("Rond \(i+1)").font(.gameLabel(15)).foregroundStyle(Color.muted)
+                        Text(String(localized: "Rond \(i+1)")).font(.gameLabel(15)).foregroundStyle(Color.muted)
                         Spacer()
                         ForEach(0..<3) { _ in MarkView(value: nil) }
                     }

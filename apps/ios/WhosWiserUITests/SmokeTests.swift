@@ -4,12 +4,29 @@ import CoreImage
 /// A full-stack simulator smoke test. Use a disposable local Worker on port 8787.
 final class SmokeTests: XCTestCase {
     @MainActor
+    func testWelcomeInBothLanguages() {
+        continueAfterFailure = false
+        let app = XCUIApplication()
+        for (language, guest, prompt) in [("en", "Play as a guest", "What should we call you?"),
+                                           ("sv", "Spela som gäst", "Vad vill du kallas?")] {
+            app.launchArguments = ["--local-smoke-test", "-AppleLanguages", "(\(language))"]
+            app.launch()
+            let button = app.buttons["play-guest"]
+            XCTAssertTrue(button.waitForExistence(timeout: 10))
+            XCTAssertEqual(button.label, guest)
+            button.tap()
+            XCTAssertTrue(app.staticTexts[prompt].waitForExistence(timeout: 5))
+            app.terminate()
+        }
+    }
+
+    @MainActor
     func testGame() async throws {
         try XCTSkipIf(XCUIScreen.screens.count > 1, "Disconnect the simulator TV to test local full screen")
         continueAfterFailure = false
         XCUIDevice.shared.orientation = .portrait
         let app = XCUIApplication()
-        app.launchArguments += ["--local-smoke-test"]
+        app.launchArguments += ["--local-smoke-test", "-AppleLanguages", "(sv)", "-AppleLocale", "sv_SE", "-questionLanguage", "sv"]
         app.launch()
 
         func capture(_ name: String) {
@@ -501,7 +518,7 @@ final class ExternalDisplayTests: XCTestCase {
     func testTelevisionControls() async throws {
         continueAfterFailure = false
         let app = XCUIApplication()
-        app.launchArguments = ["--local-smoke-test"]
+        app.launchArguments = ["--local-smoke-test", "-AppleLanguages", "(sv)", "-AppleLocale", "sv_SE", "-questionLanguage", "sv"]
         XCUIDevice.shared.orientation = .portrait
         app.launch()
 
@@ -646,12 +663,13 @@ final class PoolReviewTests: XCTestCase {
 
     /// The local comparison guest completes the same set. Use its result to
     /// choose three misses deterministically despite each player's shuffle.
-    private func comparisonRound() async throws -> Standing {
+    private func comparisonRound(category: String? = nil, language: String = "sv") async throws -> Standing {
         var token: String?
         func call<T: Decodable>(_ path: String, _ body: [String: Any]? = nil) async throws -> T {
             let url = try XCTUnwrap(URL(string: "http://127.0.0.1:8787/api/\(path)"))
             var request = URLRequest(url: url)
             request.setValue("ios", forHTTPHeaderField: "X-WhosWiser-Client")
+            request.setValue(language, forHTTPHeaderField: "X-Question-Language")
             if let token { request.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization") }
             if let body {
                 request.httpMethod = "POST"
@@ -664,7 +682,7 @@ final class PoolReviewTests: XCTestCase {
         }
         let peer: Session = try await call("users", ["name": "Elias"])
         token = peer.token
-        let plan: PoolNext = try await call("pool/next", [:])
+        let plan: PoolNext = try await call("pool/next", category.map { ["category": $0] } ?? [:])
         let ticket = try XCTUnwrap(plan.ticket)
         let path = "pool/sets/\(ticket.setId)"
         for _ in 0..<ticket.questionCount {
@@ -675,6 +693,65 @@ final class PoolReviewTests: XCTestCase {
     }
 
     @MainActor
+    func testEnglishRound() async throws {
+        continueAfterFailure = false
+        let reference = try await comparisonRound(category: "Djur", language: "en")
+        let first = try XCTUnwrap(reference.questions.first)
+        XCUIDevice.shared.orientation = .portrait
+        let app = XCUIApplication()
+        app.launchArguments = ["--local-smoke-test", "-AppleLanguages", "(en)", "-AppleLocale", "en_GB",
+                               "-questionLanguage", ""]
+        app.launch()
+
+        func button(_ id: String) -> XCUIElement {
+            let item = app.buttons[id].firstMatch
+            XCTAssertTrue(item.waitForExistence(timeout: 12), id)
+            return item
+        }
+        button("play-guest").tap()
+        let field = app.textFields["nickname"]
+        XCTAssertTrue(field.waitForExistence(timeout: 4))
+        field.tap()
+        field.typeText("Sam\n")
+        let play = button("pool")
+        XCTAssertEqual(play.label, "Play Everyone, 10 questions")
+        XCTAssertEqual(button("profile").label, "Your profile, Sam")
+        XCTAssertEqual(button("host").label, "Couch Quiz, play on TV")
+        let home = XCTAttachment(screenshot: XCUIScreen.main.screenshot())
+        home.name = "English home"
+        home.lifetime = .keepAlways
+        add(home)
+        play.tap()
+        let animals = button("pool-djur")
+        XCTAssertTrue(animals.label.contains("Animals"))
+        animals.tap()
+        let option = button("option-0")
+        XCTAssertEqual(app.staticTexts["play-progress"].label, "Question 1 of 10")
+        XCTAssertEqual(app.staticTexts["room-category"].label, "Animals")
+        XCTAssertEqual(app.staticTexts["question-text"].label, first.question)
+        let labels = (0..<4).map { app.buttons["option-\($0)"].firstMatch.label }
+        XCTAssertTrue(labels.contains(first.correctAnswer))
+        // On slower simulators XCUITest may wait for the full timer to go idle.
+        if option.isEnabled { option.tap() }
+        _ = button("continue")
+        let time = app.staticTexts["play-answer-time"]
+        if time.exists {
+            XCTAssertTrue(time.label.hasPrefix("Your time"))
+        } else {
+            XCTAssertEqual(app.staticTexts["verdict"].label, "Time’s up")
+        }
+        if let note = first.note {
+            XCTAssertEqual(app.staticTexts["play-explanation"].label, note)
+        }
+        let answer = XCTAttachment(screenshot: XCUIScreen.main.screenshot())
+        answer.name = "English answer"
+        answer.lifetime = .keepAlways
+        add(answer)
+        button("report-open").tap()
+        XCTAssertTrue(button("report-reason-unclear").label.contains("Unclear question"))
+    }
+
+    @MainActor
     func testMixedRoundReview() async throws {
         continueAfterFailure = false
         let peer = try await comparisonRound()
@@ -682,7 +759,7 @@ final class PoolReviewTests: XCTestCase {
         XCTAssertNil(peer.category)
         let app = XCUIApplication()
         XCUIDevice.shared.orientation = .portrait
-        app.launchArguments += ["--local-smoke-test"]
+        app.launchArguments += ["--local-smoke-test", "-AppleLanguages", "(sv)", "-AppleLocale", "sv_SE", "-questionLanguage", "sv"]
         app.launch()
 
         func button(_ id: String) -> XCUIElement {

@@ -48,11 +48,20 @@ enum CategoryArtwork {
         return (taxonomy.firstIndex { $0.1 == id } ?? 1) % 4
     }
 
-    /// Same initial order as the Swedish question bank. No network request or
-    /// guessed availability is needed to show the first tappable shelves.
-    static let categories = canonical.keys.sorted {
-        $0.compare($1, locale: Locale(identifier: "sv_SE")) == .orderedAscending
+    /// Keep the API value for requests, artwork, animations and saved avatars.
+    /// Only known IDs can select translated labels. Future topics retain their server label.
+    static func label(for category: String, language: AppLanguage = .current) -> String {
+        let id = name(for: category)
+        guard id != "unknown" else { return category }
+        return language.bundle.localizedString(forKey: "category.\(id)", value: category, table: nil)
     }
+
+    static func precedes(_ lhs: String, _ rhs: String) -> Bool {
+        label(for: lhs).compare(label(for: rhs), locale: AppLanguage.current.locale) == .orderedAscending
+    }
+
+    /// Show tappable shelves in display order even before the first network response.
+    static let categories = canonical.keys.sorted(by: precedes)
 
     static func orderedCategories(including server: [String]) -> [String] {
         var known = Set(categories)

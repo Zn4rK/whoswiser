@@ -53,7 +53,7 @@ final class SocialTests: XCTestCase {
         continueAfterFailure = false
         XCUIDevice.shared.orientation = .portrait
         let app = XCUIApplication()
-        app.launchArguments += ["--local-smoke-test"]
+        app.launchArguments += ["--local-smoke-test", "-AppleLanguages", "(sv)", "-AppleLocale", "sv_SE", "-questionLanguage", "sv"]
         app.launch()
 
         func button(_ name: String) -> XCUIElement {

@@ -28,7 +28,7 @@ private fun parseRoom(text: String): Room = try {
  */
 internal class RoomSocket(origin: String, private val code: String, token: String) {
     private val request = Request.Builder().url("$origin/api/rooms/$code/ws")
-        .header("Authorization", "Bearer $token").build()
+        .header(QuestionLanguage.HEADER, QuestionLanguage.current).header("Authorization", "Bearer $token").build()
     private val messages = Channel<Result<Room>>(capacity = 128)
     private var socket: WebSocket? = null
     private class Pending(val game: Int, val index: Int, val answering: Boolean) {

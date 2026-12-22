@@ -33,8 +33,8 @@ private val googleSans = FontFamily(Font(R.font.google_sans, FontWeight.Medium,
     variationSettings = FontVariation.Settings(FontVariation.weight(500))))
 
 private val accountPages = listOf(
-    "Integritetspolicy" to "https://whoswiser.com/integritet",
-    "Support" to "https://whoswiser.com/support",
+    R.string.privacy_policy to "https://whoswiser.com/integritet",
+    R.string.support to "https://whoswiser.com/support",
 )
 
 /** Available before sign-in and even when the provider service is unreachable. */
@@ -48,17 +48,17 @@ internal fun AccountLinks() {
             accountPages.forEach { (title, url) ->
                 TextButton(onClick = {
                     unavailable = try {
-                        browser.openUri(url)
+                        browser.openUri(pageLink(url))
                         null
                     } catch (_: IllegalArgumentException) {
                         url
                     }
                 }) {
-                    Text(title, style = QuizType.label, color = Accent)
+                    Text(txt(title), style = QuizType.label, color = Accent)
                 }
             }
         }
-        unavailable?.let { Copy("Öppna $it i en webbläsare.", centered = true, size = 14) }
+        unavailable?.let { Copy(txt(R.string.open_browser, it), centered = true, size = 14) }
     }
 }
 
@@ -67,7 +67,7 @@ internal fun AccountLinks() {
 private fun LoginButton(game: Game, provider: String) {
     val google = provider == "google"
     val icon = if (google) R.drawable.google else R.drawable.apple
-    val label = if (google) "Fortsätt med Google" else "Fortsätt med Apple"
+    val label = if (google) txt(R.string.continue_google) else txt(R.string.continue_apple)
     Button(
         enabled = !game.busy,
         onClick = { game.startLogin(provider) },
@@ -106,23 +106,23 @@ internal fun ProviderOptions(game: Game) {
                 slow = true
             }
             Box(Modifier.fillMaxWidth().heightIn(min = 20.dp), contentAlignment = Alignment.Center) {
-                if (slow) Copy("Kontrollerar inloggningssätt …", centered = true, size = 14)
+                if (slow) Copy(txt(R.string.sign_in_check), centered = true, size = 14)
             }
         }
         providers == null -> {
-            Copy("Det gick inte att hämta inloggningssätten.", centered = true, size = 14)
-            TextButton(onClick = { scope.launch { game.loadProviders() } }) { Text("Försök igen") }
+            Copy(txt(R.string.sign_in_load_error), centered = true, size = 14)
+            TextButton(onClick = { scope.launch { game.loadProviders() } }) { Text(txt(R.string.retry)) }
         }
-        else -> Copy("Inloggning är inte tillgänglig just nu.", centered = true, size = 14)
+        else -> Copy(txt(R.string.sign_in_off), centered = true, size = 14)
     }
     LocalAccountOption(game)
 }
 
 @Composable
 internal fun RetryLogin(game: Game) {
-    Title("Fortsätt inloggningen", 22, centered = true)
-    CTA("Försök igen", enabled = !game.busy) { game.completeLogin() }
-    TextButton(onClick = game::cancelLogin, enabled = !game.busy) { Text("Avbryt") }
+    Title(txt(R.string.resume_login), 22, centered = true)
+    CTA(txt(R.string.retry), enabled = !game.busy) { game.completeLogin() }
+    TextButton(onClick = game::cancelLogin, enabled = !game.busy) { Text(txt(R.string.cancel)) }
 }
 
 /** Both the invitation and the player's record use the same perforated ticket. */
@@ -163,10 +163,10 @@ internal fun ProfileAccount(game: Game) {
     }
     Tile(padding = Space.tight, horizontalPadding = Space.group, radius = ShapeSize.action) {
         Row(Modifier.fillMaxWidth().tilePress({ expanded = !open }, enabled = !game.retryLogin)
-            .semantics { stateDescription = if (open) "Öppen" else "Stängd" },
+            .semantics { stateDescription = if (open) txt(R.string.expanded) else txt(R.string.collapsed) },
             verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
             HomeIcon(HomeSymbol.Profile, 22, Accent)
-            Title(if (guest) "Konto och inloggning" else "Kontoinställningar", 17,
+            Title(if (guest) txt(R.string.guest_account) else txt(R.string.account_settings), 17,
                 modifier = Modifier.weight(1f), style = QuizType.action)
             Icon(if (open) Icons.Rounded.KeyboardArrowUp else Icons.Rounded.KeyboardArrowDown, null, tint = Ink)
         }
@@ -174,51 +174,54 @@ internal fun ProfileAccount(game: Game) {
             when {
                 game.retryLogin -> RetryLogin(game)
                 guest -> {
-                    Copy("Logga in för att spela dueller, chatta och behålla dina resultat när du byter mobil.")
+                    Copy(txt(R.string.guest_upgrade))
                     ProviderOptions(game)
                 }
                 else -> {
                     Copy(when (game.provider) {
-                        "apple" -> "Inloggad med Apple"
-                        "google" -> "Inloggad med Google"
-                        else -> "Inloggad"
+                        "apple" -> txt(R.string.signed_in_apple)
+                        "google" -> txt(R.string.signed_in_google)
+                        else -> txt(R.string.signed_in)
                     })
                 }
             }
             if (!game.retryLogin) {
                 HorizontalDivider(color = Edge)
                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceEvenly, verticalAlignment = Alignment.CenterVertically) {
-                    if (!guest) TextButton(onClick = { confirm = "logout" }, enabled = !game.busy, modifier = Modifier.weight(1f)) { Text("Logga ut") }
+                    if (!guest) TextButton(onClick = { confirm = "logout" }, enabled = !game.busy, modifier = Modifier.weight(1f)) { Text(txt(R.string.sign_out)) }
                     TextButton(onClick = { confirm = "delete" }, enabled = !game.busy, modifier = Modifier.weight(1.35f)) {
-                        Text(if (guest) "Radera profil" else "Radera konto", color = Color(0xFF942134), textAlign = TextAlign.Center)
+                        Text(if (guest) txt(R.string.delete_profile) else txt(R.string.delete_account), color = Color(0xFF942134), textAlign = TextAlign.Center)
                     }
                 }
             }
-            QuestionLanguagePicker(game::languages)
             GameplayAudioToggle()
             ServerSettings(game)
         }
+    }
+    Tile(padding = Space.item, horizontalPadding = Space.group, radius = ShapeSize.action) {
+        AppLanguagePicker()
+        QuestionLanguagePicker(game)
     }
     AccountLinks()
     if (confirm != null) {
         val delete = confirm == "delete"
         val close = { confirm = null }
-        val label = if (guest) "gästprofilen" else "kontot"
+        val label = if (guest) txt(R.string.guest_profile) else txt(R.string.account)
         AlertDialog(
             onDismissRequest = close,
-            title = { Title(if (delete) "Radera $label?" else "Logga ut?", 24) },
+            title = { Title(if (delete) txt(R.string.confirm_delete, label) else txt(R.string.confirm_sign_out), 24) },
             text = { Copy(when {
-                delete -> "Din profil och dina sparade resultat försvinner permanent. Det går inte att ångra."
-                else -> "Du kan logga in igen och fortsätta där du slutade."
-            } + if (game.savedGuest) " Du återgår till din tidigare gästprofil." else "") },
-            dismissButton = { TextButton(onClick = close) { Text("Avbryt") } },
+                delete -> txt(R.string.delete_warning)
+                else -> txt(R.string.sign_out_info)
+            } + if (game.savedGuest) txt(R.string.restore_guest) else "") },
+            dismissButton = { TextButton(onClick = close) { Text(txt(R.string.cancel)) } },
             confirmButton = {
                 Button(enabled = !game.busy, colors = ButtonDefaults.buttonColors(
                     containerColor = if (delete || guest) Color(0xFFA02332) else Ink
                 ), onClick = {
                     close()
                     game.leaveAccount(delete)
-                }) { Text(if (delete) "Radera" else "Logga ut") }
+                }) { Text(if (delete) txt(R.string.action_delete) else txt(R.string.sign_out)) }
             },
         )
     }
@@ -229,7 +232,7 @@ internal fun DuelSignIn(game: Game, destination: AfterLogin) {
     LaunchedEffect(game.origin) { game.loadProviders() }
     val friends = destination == AfterLogin.Friends
     val joining = destination == AfterLogin.JoinDuel || game.inviteCode.isNotEmpty()
-    if (friends) TabHeading("Vänner") else Header("Duell", game::home)
+    if (friends) TabHeading(txt(R.string.friends)) else Header(txt(R.string.duel), game::home)
     FeatureRow(if (friends) Lavender else Mint, {
         GameArt(when {
             friends -> R.drawable.friends
@@ -237,18 +240,18 @@ internal fun DuelSignIn(game: Game, destination: AfterLogin) {
             else -> R.drawable.duel
         }, it)
     }) {
-        Title(if (friends) "Vänner kräver konto" else "Dueller kräver konto", 26)
+        Title(if (friends) txt(R.string.account_for_friends) else txt(R.string.account_for_duels), 26)
     }
     Tile {
         if (game.retryLogin) RetryLogin(game)
         else {
-            Copy(if (friends) "Logga in för att lägga till vänner, chatta och utmana varandra."
-                else "Logga in för att utmana vänner och fortsätta spela på en annan enhet.", size = 17)
-            if (joining && game.inviteCode.isNotEmpty()) Title("Din duellkod är ${game.inviteCode}", 17, Accent, style = QuizType.label)
+            Copy(if (friends) txt(R.string.friends_login_prompt)
+                else txt(R.string.duels_login_prompt), size = 17)
+            if (joining && game.inviteCode.isNotEmpty()) Title(txt(R.string.invite_code, game.inviteCode), 17, Accent, style = QuizType.label)
             ProviderOptions(game)
         }
     }
-    Copy("Du kan spela Mot alla och Soffquiz som gäst.", centered = true, size = 15)
+    Copy(txt(R.string.play_as_guest_hint), centered = true, size = 15)
     AccountLinks()
 }
 
@@ -257,9 +260,9 @@ internal fun AccountCollision(game: Game) {
     val dismiss = { game.resolveCollision(false) }
     AlertDialog(
         onDismissRequest = dismiss,
-        title = { Title("Du har redan ett konto", 23) },
-        text = { Copy("Vill du logga in på det kontot? Din gästprofil sparas separat på telefonen. Du kommer tillbaka till den när du loggar ut.", Ink) },
-        dismissButton = { TextButton(onClick = dismiss) { Text("Avbryt") } },
-        confirmButton = { Button(onClick = { game.resolveCollision(true) }) { Text("Logga in") } },
+        title = { Title(txt(R.string.account_exists), 23) },
+        text = { Copy(txt(R.string.continue_existing), Ink) },
+        dismissButton = { TextButton(onClick = dismiss) { Text(txt(R.string.cancel)) } },
+        confirmButton = { Button(onClick = { game.resolveCollision(true) }) { Text(txt(R.string.sign_in)) } },
     )
 }

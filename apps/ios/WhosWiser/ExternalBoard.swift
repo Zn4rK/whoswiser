@@ -33,6 +33,7 @@ struct ExternalBoard: View {
             .position(x: screen.size.width / 2, y: screen.size.height / 2)
         }
         .background { MirroredBackdrop() }
+        .environment(\.locale, room.boardLanguage.locale)
         .allowsHitTesting(false)
     }
 
@@ -49,7 +50,10 @@ struct ExternalBoard: View {
                 VStack(spacing: 18) {
                     HStack(spacing: Space.row) {
                         GameIcon.sofa.art(60)
-                        Text(room.players.isEmpty ? "Vem tar första platsen?" : "\(room.players.count) i soffan")
+                        Group {
+                            if room.players.isEmpty { Text("Vem tar första platsen?") }
+                            else { Text("\(room.players.count) i soffan") }
+                        }
                             .font(.heading(32)).lineLimit(1).minimumScaleFactor(0.8)
                     }
                     if !room.players.isEmpty {
@@ -59,10 +63,10 @@ struct ExternalBoard: View {
                         VStack(spacing: 8) {
                             HStack(spacing: 12) {
                                 CategoryIcon(category: voting.leaders.first?.category, size: 40)
-                                Text(voting.summary).font(.heading(26)).foregroundStyle(Color.accentPlum)
+                                Text(voting.summary(in: room.boardLanguage)).font(.heading(26)).foregroundStyle(Color.accentPlum)
                                     .lineLimit(2).minimumScaleFactor(0.64)
                             }
-                            Text("\(room.questionCount) · \(voting.voters) har röstat").font(.gameLabel(24))
+                            Text("\(room.questionCount(in: room.boardLanguage)) · \(voting.voters) har röstat").font(.gameLabel(24))
                         }
                         .multilineTextAlignment(.center)
                         .padding(.horizontal, 12).frame(width: 528, height: 116).panel(.mist)
@@ -128,7 +132,7 @@ struct ExternalBoard: View {
                     }
                 }
             }
-            RoomAwards(room: room, scale: 1.65, wide: true)
+            RoomAwards(room: room, scale: 1.65, wide: true, language: room.boardLanguage)
         }
     }
 }
@@ -147,7 +151,7 @@ private struct ExternalQuestion: View {
         let counterWidth: CGFloat = room.total >= 1000 ? 230 : 154
         let trailingWidth = clockWidth + counterWidth + 2 * 18
         let titleWidth = 1152 - 2 * 32 - trailingWidth
-        let title = TopicHeading(question, content: CGSize(width: titleWidth, height: 648), compact: true, size: 1.8)
+        let title = TopicHeading(question, content: CGSize(width: titleWidth, height: 648), compact: true, size: 1.8, language: room.boardLanguage)
         // Give a third line to longer questions, keeping all four answers at
         // the same positions before and after the names are revealed.
         let font = ReadingType.question.font(53)
@@ -240,7 +244,7 @@ private struct ExternalQuestion: View {
                     }
                     HStack(spacing: 10) {
                         CategoryIcon(category: "Teknik och uppfinningar", size: 40)
-                        if let level = room.details?.level {
+                        if let level = room.details?.level(in: room.boardLanguage) {
                             Text(level).font(.questionText(23)).foregroundStyle(Color.accentPlum)
                                 .padding(.horizontal, 14).padding(.vertical, 5)
                                 .background(Color.mist, in: Capsule())

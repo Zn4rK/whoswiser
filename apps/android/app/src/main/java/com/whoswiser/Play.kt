@@ -52,13 +52,13 @@ internal fun Play(game: Game, page: Screen.Play, points: PointAnchors, receipt: 
             delay(if (elapsed < 0) -elapsed else minOf(65L, q.timeLimitMs - elapsed))
         }
     }
-    QuestionHeader(q.index + 1, q.total, game::back, "Stäng frågan") {
+    QuestionHeader(q.index + 1, q.total, game::back, txt(R.string.close_question)) {
         when {
-            answer?.timedOut == true -> Verdict("Tiden är ute", Butter)
+            answer?.timedOut == true -> Verdict(txt(R.string.times_up), Butter)
             answer != null -> Box(Modifier.onGloballyPositioned(points::verdict)) {
                 PersonalVerdict(answer.correct, streak = receipt?.count ?: 0)
             }
-            page.locked -> Verdict(if (game.busy) "Skickar …" else "Paus", Sun)
+            page.locked -> Verdict(if (game.busy) txt(R.string.sending) else txt(R.string.paused), Sun)
             else -> Box(Modifier.graphicsLayer { alpha = intro.value.reveal() }) {
                 Countdown(q.timeLimitMs) { q.timeLimitMs - elapsed.coerceAtLeast(0) }
             }
@@ -103,7 +103,7 @@ internal fun Play(game: Game, page: Screen.Play, points: PointAnchors, receipt: 
             val dim = answer != null && !selected && !right && !opponentPicked
             val emphasis = animateFloatAsState(if (dim) .7f else 1f, tween(100), label = "Answer emphasis")
             val spoken = if (opponentPicked) Modifier.semantics(mergeDescendants = true) {
-                stateDescription = "${page.opponent ?: "Motståndaren"} valde detta svar"
+                stateDescription = txt(R.string.opponent_choice, page.opponent ?: txt(R.string.the_opponent))
             } else Modifier
             Box(Modifier.reveal(intro, index).graphicsLayer { alpha = emphasis.value }.then(spoken)) {
                 Option(index, text, mark, celebrate = selected && right, slim = compact,
@@ -121,23 +121,23 @@ internal fun Play(game: Game, page: Screen.Play, points: PointAnchors, receipt: 
     }
     if (answer != null) {
         val opponent = answer.opponent?.let { other ->
-            val name = page.opponent ?: "Motståndaren"
-            other.choice?.let { "$name valde ${'A' + it} · ${q.options[it]}" } ?: "$name hann inte svara."
+            val name = page.opponent ?: txt(R.string.the_opponent)
+            other.choice?.let { txt(R.string.opponent_answer, name, 'A' + it, q.options[it]) } ?: txt(R.string.opponent_missed, name)
         }
         val stats = answer.stats
         val share = stats?.let { data ->
-            data.correctShare?.let { "${shareOf(it)} svarade rätt" } ?: "För få svar för statistik"
+            data.correctShare?.let { txt(R.string.correct_share, shareOf(it)) } ?: txt(R.string.no_stats)
         }
         AnswerFacts(answer.source, difficultyLabel(stats?.difficulty), share, opponent)
     } else if (page.locked && !game.busy) {
-        CTA("Skicka svaret igen") { game.answer(page, page.choice) }
+        CTA(txt(R.string.answer_again)) { game.answer(page, page.choice) }
     }
 }
 
 /** A personal reaction only. The owl shares the verdict's slot, never the answer grid. */
 @Composable
 internal fun PersonalVerdict(correct: Boolean, showPoint: Boolean = false, streak: Int = 0) {
-    val label = if (!correct) "Fel svar" else if (showPoint) "Rätt! +1 poäng" else "Rätt!"
+    val label = if (!correct) txt(R.string.wrong) else if (showPoint) txt(R.string.correct_point) else txt(R.string.right)
     val tint = if (correct) CorrectTint else ErrorTint
     // Keep room for the centred question counter on narrow phones and at large text sizes.
     if (!showPoint && compactWidth()) {

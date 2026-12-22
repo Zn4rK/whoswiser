@@ -44,21 +44,21 @@ internal fun QuestionActions(game: Game, page: Screen) {
     if (page !is Screen.Play) return
     val answer = page.answer ?: return
     val label = when {
-        !answer.done -> "Nästa fråga"
-        page.route.startsWith("duels/") -> "Till duellen"
-        else -> "Visa resultat"
+        !answer.done -> txt(R.string.next_question)
+        page.route.startsWith("duels/") -> txt(R.string.return_duel)
+        else -> txt(R.string.see_results)
     }
     var open by rememberSaveable(answer.questionId) { mutableStateOf(false) }
     val reported = page.report != null
     Row(bounds, verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(Space.item)) {
         Box(Modifier.weight(1f)) {
-            val loading = if (answer.done) "Hämtar …" else "Hämtar frågan …"
+            val loading = if (answer.done) txt(R.string.loading) else txt(R.string.loading_question)
             CTA(if (!open && game.busy) loading else label, enabled = !game.busy) { game.next(page) }
         }
         IconButton(onClick = { open = true }, enabled = !reported && !game.busy,
             modifier = Modifier.size(56.dp).background(if (reported) CorrectTint else Mist, CircleShape)
-                .semantics { contentDescription = if (reported) "Frågan är rapporterad" else "Rapportera frågan" }) {
+                .semantics { contentDescription = if (reported) txt(R.string.reported) else txt(R.string.report_question) }) {
             if (reported) Icon(Icons.Rounded.Check, null, tint = Good)
             else HomeIcon(HomeSymbol.Flag, 23, Accent)
         }
@@ -95,10 +95,10 @@ private fun QuestionReport(game: Game, page: Screen.Play, close: () -> Unit) {
                 modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp),
                 colors = ButtonDefaults.buttonColors(containerColor = Accent, contentColor = Color.White)) {
                 Text(when {
-                    result != null -> "Klar"
-                    sending -> "Skickar …"
-                    issue != null -> "Försök igen"
-                    else -> "Skicka rapport"
+                    result != null -> txt(R.string.done)
+                    sending -> txt(R.string.sending)
+                    issue != null -> txt(R.string.retry)
+                    else -> txt(R.string.send_report)
                 }, style = QuizType.action)
                 Spacer(Modifier.width(Space.tight))
                 Icon(if (result != null) Icons.Rounded.Check else Icons.AutoMirrored.Rounded.Send, null, Modifier.size(19.dp))
@@ -116,21 +116,21 @@ private fun QuestionReport(game: Game, page: Screen.Play, close: () -> Unit) {
                         else Icon(Icons.Rounded.Check, null, tint = Good)
                     }
                     val title = when (result?.accepted) {
-                        null -> "Rapportera frågan"
-                        true -> "Tack för hjälpen!"
-                        false -> "Redan rapporterad"
+                        null -> txt(R.string.report_question)
+                        true -> txt(R.string.thanks)
+                        false -> txt(R.string.already_reported)
                     }
                     Title(title, 23, modifier = Modifier.weight(1f).semantics {
                         heading()
                         liveRegion = LiveRegionMode.Polite
                     })
                     IconButton(onClick = close, enabled = !sending, modifier = Modifier.background(Color.White, CircleShape)) {
-                        Icon(Icons.Rounded.Close, "Stäng", tint = Ink)
+                        Icon(Icons.Rounded.Close, txt(R.string.close), tint = Ink)
                     }
                 }
                 if (result != null) {
-                    Copy(if (result.accepted) "Vi har tagit emot din rapport."
-                        else "Du har redan rapporterat den här frågan. Din första rapport finns kvar.", Ink)
+                    Copy(if (result.accepted) txt(R.string.report_received)
+                        else txt(R.string.duplicate_report), Ink)
                 } else {
                     Text(page.question.question, style = QuizType.body, color = Muted, maxLines = 3,
                         overflow = TextOverflow.Ellipsis)
@@ -144,7 +144,7 @@ private fun QuestionReport(game: Game, page: Screen.Play, close: () -> Unit) {
                                 .heightIn(min = 50.dp).padding(horizontal = Space.group, vertical = Space.tight),
                                 verticalAlignment = Alignment.CenterVertically,
                                 horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-                                Title(label, 17, if (chosen) Accent else Ink, style = QuizType.label,
+                                Title(txt(label), 17, if (chosen) Accent else Ink, style = QuizType.label,
                                     modifier = Modifier.weight(1f))
                                 RadioButton(chosen, onClick = null, enabled = !sending)
                             }
@@ -154,22 +154,22 @@ private fun QuestionReport(game: Game, page: Screen.Play, close: () -> Unit) {
                         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
                             Text(buildAnnotatedString {
-                                append("Kommentar ")
-                                withStyle(SpanStyle(color = Muted, fontSize = 15.sp)) { append("(valfritt)") }
+                                append(txt(R.string.comment_heading))
+                                withStyle(SpanStyle(color = Muted, fontSize = 15.sp)) { append(txt(R.string.optional)) }
                             }, Modifier.weight(1f), color = Ink, style = QuizType.label, fontSize = 17.sp)
                             Text("${note.length}/$REPORT_LIMIT", style = QuizType.metadata, color = if (tooLong) ErrorText else Muted)
                         }
                         OutlinedTextField(note, { note = it },
-                            Modifier.fillMaxWidth().semantics { contentDescription = "Kommentar" },
+                            Modifier.fillMaxWidth().semantics { contentDescription = txt(R.string.comment) },
                             enabled = !sending, minLines = 2, maxLines = 5, isError = tooLong,
                             shape = RoundedCornerShape(ShapeSize.field.dp),
                             colors = OutlinedTextFieldDefaults.colors(focusedContainerColor = Color.White,
                                 unfocusedContainerColor = Color.White, unfocusedBorderColor = Color.Transparent),
-                            placeholder = { Text("Vad tycker du behöver ändras?") },
+                            placeholder = { Text(txt(R.string.comment_example)) },
                             keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Sentences,
                                 imeAction = ImeAction.Done),
                             keyboardActions = KeyboardActions(onDone = { focus.clearFocus() }))
-                        if (tooLong) Copy("Korta kommentaren till högst $REPORT_LIMIT tecken.", ErrorText, size = 14)
+                        if (tooLong) Copy(txt(R.string.comment_limit, REPORT_LIMIT), ErrorText, size = 14)
                     }
                 }
                 if (inline) Submit()

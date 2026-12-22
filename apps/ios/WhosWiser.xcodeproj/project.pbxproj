@@ -79,6 +79,9 @@
 		C067CC791155668AFACE7761 /* RoomRecoveryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C067CC791155668AFACE7760 /* RoomRecoveryTests.swift */; };
 		C06AB00A1010101010101081 /* TypographyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C06AB00A1010101010101080 /* TypographyTests.swift */; };
 		C06AB00A1010101010101041 /* taxonomy.json in Resources */ = {isa = PBXBuildFile; fileRef = C06AB00A1010101010101040 /* taxonomy.json */; };
+		EB73CF009A012AF1770BC000 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = EB73CF009A012AF1770BC002 /* Localizable.strings */; };
+		EB73CF009A012AF1770BC001 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = EB73CF009A012AF1770BC002 /* Localizable.strings */; };
+		EB73CF009A012AF1770BC010 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = EB73CF009A012AF1770BC012 /* InfoPlist.strings */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -154,6 +157,10 @@
 		C067CC791155668AFACE7760 /* RoomRecoveryTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RoomRecoveryTests.swift; sourceTree = "<group>"; };
 		C06AB00A1010101010101080 /* TypographyTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TypographyTests.swift; sourceTree = "<group>"; };
 		C06AB00A1010101010101040 /* taxonomy.json */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json; name = taxonomy.json; path = ../../questions/taxonomy.json; sourceTree = SOURCE_ROOT; };
+		EB73CF009A012AF1770BC003 /* sv */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = sv; path = sv.lproj/Localizable.strings; sourceTree = "<group>"; };
+		EB73CF009A012AF1770BC004 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		EB73CF009A012AF1770BC013 /* sv */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = sv; path = sv.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		EB73CF009A012AF1770BC014 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -246,6 +253,8 @@
 				CC4412869213F05448F31213 /* RoomBallot.swift */,
 				DE3492869213F05448F31881 /* TV.swift */,
 				BB0DE66B784B4B04EAED7C5D /* Info.plist */,
+				EB73CF009A012AF1770BC012 /* InfoPlist.strings */,
+				EB73CF009A012AF1770BC002 /* Localizable.strings */,
 				891BE79231EACA432A906649 /* PrivacyInfo.xcprivacy */,
 				87B67BC2BFC6229B862449FC /* Assets.xcassets */,
 			);
@@ -328,6 +337,27 @@
 		};
 /* End PBXNativeTarget section */
 
+/* Begin PBXVariantGroup section */
+		EB73CF009A012AF1770BC002 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				EB73CF009A012AF1770BC003 /* sv */,
+				EB73CF009A012AF1770BC004 /* en */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		EB73CF009A012AF1770BC012 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				EB73CF009A012AF1770BC013 /* sv */,
+				EB73CF009A012AF1770BC014 /* en */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
 /* Begin PBXProject section */
 		941399732C00ACBDC74BC687 /* Project object */ = {
 			isa = PBXProject;
@@ -341,6 +371,7 @@
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				sv,
+				en,
 				Base,
 			);
 			mainGroup = 5FC996DD9431B202E4BB729C;
@@ -364,6 +395,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				EB73CF009A012AF1770BC000 /* Localizable.strings in Resources */,
+				EB73CF009A012AF1770BC010 /* InfoPlist.strings in Resources */,
 				52194543FEC52EED1BC77935 /* owl.png in Resources */,
 				42394543FEC52EED1CC77098 /* owl.bin in Resources */,
 				42394543FEC52EED1CC770A1 /* duel.bin in Resources */,
@@ -394,6 +427,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				C06AB00A1010101010101012 /* Categories.xcassets in Resources */,
+				EB73CF009A012AF1770BC001 /* Localizable.strings in Resources */,
 				C06AB00A1010101010101041 /* taxonomy.json in Resources */,
 				42394543FEC52EED1CC770B6 /* topics in Resources */,
 				42394543FEC52EED1CC770B5 /* code.bin in Resources */,

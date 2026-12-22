@@ -30,10 +30,9 @@ struct RoomBallot: View {
 
     private var count: Int? { Int(countText) }
     private var orderedTopics: [String] {
-        let locale = Locale(identifier: "sv_SE")
         return voting.categories.sorted { lhs, rhs in
             if lhs == mixed || rhs == mixed { return lhs == mixed && rhs != mixed }
-            return lhs.compare(rhs, locale: locale) == .orderedAscending
+            return CategoryArtwork.precedes(lhs, rhs)
         }
     }
 
@@ -46,15 +45,15 @@ struct RoomBallot: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: Space.row) {
-                    FeatureHeading(title: "Flest röster vinner", icon: .sofa, color: .rose,
-                                   detail: "Välj antal frågor, ämnen eller båda.")
+                    FeatureHeading(title: String(localized: "Flest röster vinner"), icon: .sofa, color: .rose,
+                                   detail: String(localized: "Välj antal frågor, ämnen eller båda."))
                     Text("Antal frågor").font(.sectionHeading).accessibilityAddTraits(.isHeader)
                     amountChoices
                     VStack(alignment: .leading, spacing: Space.detail) {
                         HStack(alignment: .firstTextBaseline) {
                             Text("Ämnen").font(.sectionHeading).accessibilityAddTraits(.isHeader)
                             Spacer()
-                            Text(selected.contains(mixed) ? mixed : "\(selected.count) av 3 valda").font(.gameLabel(15))
+                            Text(selected.contains(mixed) ? CategoryArtwork.label(for: mixed) : String(localized: "\(selected.count) av 3 valda")).font(.gameLabel(15))
                                 .foregroundStyle(Color.accentPlum).pop(on: selected)
                         }
                         Text("Blandat ger frågor från alla ämnen.")
@@ -78,7 +77,7 @@ struct RoomBallot: View {
                         saving = true
                         Task { await save() }
                     } label: {
-                        ActionLabel(voting.mine != nil && count == nil && selected.isEmpty ? "Ta bort min röst" : "Spara min röst", "checkmark")
+                        ActionLabel(voting.mine != nil && count == nil && selected.isEmpty ? String(localized: "Ta bort min röst") : String(localized: "Spara min röst"), "checkmark")
                     }
                     .disabled(!valid || saving || (count == nil && selected.isEmpty && voting.mine == nil))
                     .accessibilityIdentifier("vote-save")
@@ -127,7 +126,7 @@ struct RoomBallot: View {
                             .frame(maxWidth: .infinity, minHeight: Layout.target)
                             .panel(active ? .rose : .white, radius: 22, edge: active ? .ink : nil)
                     }
-                    .accessibilityValue(active ? "Valt" : "")
+                    .accessibilityValue(active ? String(localized: "Valt") : "")
                     .accessibilityIdentifier("vote-count-\(value)")
                 }
             }
@@ -157,7 +156,7 @@ struct RoomBallot: View {
                 }
             }.frame(minHeight: Layout.target)
             if !valid && !countText.isEmpty {
-                Text("Ange ett heltal mellan 1 och \(voting.maxCount).")
+                Text(String(localized: "Ange ett heltal mellan 1 och \(voting.maxCount)."))
                     .font(.gameText(13)).foregroundStyle(.red)
             }
         }
@@ -185,16 +184,16 @@ struct RoomBallot: View {
                             .foregroundStyle(Color.accentPlum, Color.white).accessibilityHidden(true)
                     }
                 }
-                Text(category).font(.gameLabel(16)).lineLimit(2, reservesSpace: true).minimumScaleFactor(0.8)
+                Text(CategoryArtwork.label(for: category)).font(.gameLabel(16)).lineLimit(2, reservesSpace: true).minimumScaleFactor(0.8)
                     .multilineTextAlignment(.leading)
                     .frame(maxWidth: .infinity, alignment: .leading)
             }
             .padding(.horizontal, Space.row).padding(.vertical, Space.item)
             .panel(active ? .rose : .white, radius: Layout.buttonRadius, edge: active ? .ink : nil)
         }
-        .accessibilityLabel(category)
+        .accessibilityLabel(CategoryArtwork.label(for: category))
         .disabled(disabled).opacity(disabled ? 0.48 : 1)
-        .accessibilityValue(active ? "Valt" : "")
+        .accessibilityValue(active ? String(localized: "Valt") : "")
         .accessibilityIdentifier("vote-category-\(category)")
     }
 
@@ -207,7 +206,7 @@ struct RoomBallot: View {
             didSave(update)
             dismiss()
         } catch {
-            self.error = "Din röst kunde inte sparas. Försök igen."
+            self.error = String(localized: "Din röst kunde inte sparas. Försök igen.")
         }
     }
 }

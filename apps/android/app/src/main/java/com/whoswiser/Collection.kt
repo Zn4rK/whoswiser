@@ -29,8 +29,8 @@ internal fun CollectionButton(game: Game, correct: Int) {
             horizontalArrangement = Arrangement.spacedBy(Space.item)) {
             ProfileAvatar(game.avatar, 48, avatarPress)
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
-                Title("Min samling", 18)
-                Copy("${10 - correct % 10} rätt till nivå ${Collectibles.level(correct) + 1}", size = 14)
+                Title(txt(R.string.collection), 18)
+                Copy(txt(R.string.next_level, 10 - correct % 10, Collectibles.level(correct) + 1), size = 14)
             }
             RowIndicator()
         }
@@ -45,19 +45,19 @@ internal fun CollectionButton(game: Game, correct: Int) {
         Column(Modifier.fillMaxWidth().background(GameBackground)
             .padding(horizontal = pageInset(), vertical = Space.item)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Title("Min samling", 26, modifier = Modifier.weight(1f).semantics { heading() })
-                TextButton(onClick = { open = false }) { Title("Klar", 17, Accent) }
+                Title(txt(R.string.collection), 26, modifier = Modifier.weight(1f).semantics { heading() })
+                TextButton(onClick = { open = false }) { Title(txt(R.string.done), 17, Accent) }
             }
             Column(Modifier.verticalScroll(rememberScrollState()).padding(vertical = Space.item),
                 verticalArrangement = Arrangement.spacedBy(Space.section)) {
-                Copy("Du har $correct rätt i Mot alla och dueller. Spela vidare för att låsa upp fler val.")
-                Title("Min avatar", 22)
+                Copy(txt(R.string.unlock_hint, correct))
+                Title(txt(R.string.my_avatar), 22)
                 val press = remember { IconPress() }
                 Column(verticalArrangement = Arrangement.spacedBy(Space.item)) {
                     Collectibles.avatars.entries.chunked(3).forEach { choices ->
                         Row(horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
                             choices.forEach { (name, threshold) ->
-                                Collectible(name, threshold, correct, selected = game.avatar == name,
+                                Collectible(topicName(name), threshold, correct, selected = game.avatar == name,
                                     select = { press.play(name); game.customize(name, false) }) {
                                     TopicIcon(name, 44, press.progress(name))
                                 }
@@ -67,17 +67,17 @@ internal fun CollectionButton(game: Game, correct: Int) {
                     }
                 }
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    Title("Min uggla", 22, modifier = Modifier.weight(1f))
+                    Title(txt(R.string.my_owl), 22, modifier = Modifier.weight(1f))
                     key(game.accessory) { Owl(96.dp, accessory = game.accessory) }
                 }
                 Row(horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
                     Collectibles.accessories.forEach { (id, threshold) ->
-                        val label = when (id) { "bloom" -> "Blomma"; "crown" -> "Krona"; else -> "Ingen" }
+                        val label = when (id) { "bloom" -> txt(R.string.flower); "crown" -> txt(R.string.crown); else -> txt(R.string.none) }
                         Collectible(label, threshold, correct, (game.accessory ?: "none") == id,
                             select = { game.customize(id, true) }) { Title(label, 16, centered = true, style = QuizType.action) }
                     }
                 }
-                Copy("Dina val syns på den här enheten.", size = 14)
+                Copy(txt(R.string.device_only), size = 14)
             }
         }
     }
@@ -96,7 +96,7 @@ private fun RowScope.Collectible(
             this.selected = selected
             if (!unlocked) {
                 disabled()
-                stateDescription = "Låses upp vid $threshold rätt"
+                stateDescription = txt(R.string.unlock_at, threshold)
             }
         }
         .surfaceFace(if (selected) SelectedTab else Color.White, shape,
@@ -107,7 +107,7 @@ private fun RowScope.Collectible(
         if (!unlocked) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(2.dp)) {
                 Icon(Icons.Rounded.Lock, null, tint = Accent, modifier = Modifier.size(13.dp))
-                Title("$threshold rätt", 14, Accent, centered = true, style = QuizType.action)
+                Title(txt(R.string.num_correct, threshold), 14, Accent, centered = true, style = QuizType.action)
             }
         } else if (selected) {
             Icon(Icons.Rounded.Check, null, tint = Accent, modifier = Modifier.size(17.dp))

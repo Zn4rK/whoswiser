@@ -8,6 +8,25 @@ final class OAuthTests: XCTestCase {
         OAuthStart(url: origin.appending(path: "api/auth/authorize"), state: state)
     }
 
+    func testLanguageOverrideTravelsOnEveryRequest() throws {
+        let defaults = UserDefaults.standard
+        let key = QuestionLanguage.key
+        let original = defaults.string(forKey: key)
+        defer { defaults.set(original, forKey: key) }
+        let api = API(token: ReviewAccount.prefix + state)
+        for selected in ["sv", "en", QuestionLanguage.automatic] {
+            defaults.set(selected, forKey: key)
+            let expected = selected.isEmpty ? AppLanguage.current.rawValue : selected
+            for path in ["auth/finish", "duels", "duels/1/reveal", "progress", "pool/next", "rooms"] {
+                let request = api.makeRequest(path, body: nil)
+                XCTAssertEqual(request.value(forHTTPHeaderField: "X-Question-Language"), expected)
+            }
+            let socket = try api.roomSocket("ABCDEF")
+            XCTAssertEqual(socket.originalRequest?.value(forHTTPHeaderField: "X-Question-Language"), expected)
+            socket.cancel()
+        }
+    }
+
     func testDemoLoginUsesOnlyTypedCredentialsAndIsolatedTransport() throws {
         let request = try ReviewAccount.request(username: "demo", password: "typed value")
         XCTAssertEqual(request.url?.absoluteString, "https://whoswiser-review.eagerpatch.workers.dev/api/review/login")

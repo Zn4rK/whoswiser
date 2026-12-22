@@ -38,7 +38,6 @@ import java.time.Instant
 import java.time.LocalDate
 import java.time.ZoneId
 import java.time.format.DateTimeFormatter
-import java.util.Locale
 
 private const val rules = "https://whoswiser.com/regler"
 
@@ -58,7 +57,7 @@ internal fun timestamp(millis: Long, includeTime: Boolean = false): String {
         includeTime -> "d MMM · HH:mm"
         else -> "d MMM"
     }
-    return at.format(DateTimeFormatter.ofPattern(pattern, Locale.forLanguageTag("sv-SE")))
+    return at.format(DateTimeFormatter.ofPattern(pattern, gameLocale))
 }
 
 @Composable
@@ -72,24 +71,24 @@ internal fun SocialScreen(game: Game, social: Social, page: Screen, listState: L
         if (page is Screen.Chat && friend != null) {
             ChatHeader(game, social, friend)
         } else {
-            TabHeading("Vänner")
+            TabHeading(txt(R.string.friends))
         }
         val error = social.syncError
         val notice = social.notice
         if (error != null || social.offline || notice != null) {
             Row(Modifier.fillMaxWidth().surfaceFace(if (notice != null) Mist else Butter, RoundedCornerShape(ShapeSize.action.dp))
                 .padding(start = Space.group, end = Space.micro), verticalAlignment = Alignment.CenterVertically) {
-                Copy(notice ?: error ?: "Återansluter till Vänner …", Ink, size = 14,
+                Copy(notice ?: error ?: txt(R.string.friends_reconnecting), Ink, size = 14,
                     modifier = Modifier.weight(1f).semantics { liveRegion = LiveRegionMode.Polite })
                 if (notice != null) {
-                    IconButton(onClick = social::dismiss) { Icon(Icons.Rounded.Close, "Stäng") }
+                    IconButton(onClick = social::dismiss) { Icon(Icons.Rounded.Close, txt(R.string.close)) }
                 } else {
-                    TextButton(onClick = social::retry) { Text("Uppdatera") }
+                    TextButton(onClick = social::retry) { Text(txt(R.string.refresh)) }
                 }
             }
         }
         when {
-            board == null -> if (error == null) Tile { Copy("Hämtar vänner …") }
+            board == null -> if (error == null) Tile { Copy(txt(R.string.friends_loading)) }
             board.suspended -> Column(Modifier.verticalScroll(rememberScrollState()),
                 verticalArrangement = Arrangement.spacedBy(Space.section)) {
                 Tile { Copy(socialError(ApiError("social_suspended"))) }
@@ -118,29 +117,29 @@ private fun ColumnScope.FriendList(game: Game, social: Social, board: Friends, l
         if (!board.agreed) item("rules") { CommunityRules(social, needsConsent = true) }
         if (board.agreed) item("invite") { FriendCodes(social, board.code, adding) { adding = it } }
         if (incoming.isNotEmpty()) {
-            item("incoming") { Title("Vänförfrågningar", 22) }
+            item("incoming") { Title(txt(R.string.requests), 22) }
             items(incoming, key = { it.id }) { PlayerCard(game, social, it, board.agreed) }
         }
         if (friends.isNotEmpty()) {
-            item("list") { Title("Mina vänner", 22, modifier = Modifier.padding(top = Space.tight)) }
+            item("list") { Title(txt(R.string.my_friends), 22, modifier = Modifier.padding(top = Space.tight)) }
             items(friends, key = { it.id }) { PlayerCard(game, social, it, board.agreed) }
         } else if (!adding && board.agreed && incoming.isEmpty() && outgoing.isEmpty()) {
             item("empty") {
                 Column(Modifier.fillMaxWidth().padding(vertical = Space.panel),
                     horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(Space.item)) {
                     Owl(108.dp, accessory = game.accessory)
-                    Title("Vem vill du utmana?", 22, centered = true)
-                    Copy("Dela din kod med en vän eller lägg till någon med deras kod.", centered = true)
+                    Title(txt(R.string.who_challenge), 22, centered = true)
+                    Copy(txt(R.string.share_codes), centered = true)
                 }
             }
         }
         if (outgoing.isNotEmpty()) {
-            item("outgoing") { Title("Skickade förfrågningar", 22, modifier = Modifier.padding(top = Space.tight)) }
+            item("outgoing") { Title(txt(R.string.sent_requests), 22, modifier = Modifier.padding(top = Space.tight)) }
             items(outgoing, key = { it.id }) { PlayerCard(game, social, it, board.agreed) }
         }
         if (blocked.isNotEmpty()) {
             item("blocked") {
-                FriendDisclosure("Blockerade (${blocked.size})", showBlocked, { showBlocked = !showBlocked }) {
+                FriendDisclosure(txt(R.string.blocked, blocked.size), showBlocked, { showBlocked = !showBlocked }) {
                     Icon(Icons.Rounded.Lock, null, Modifier.size(20.dp), tint = Ink)
                 }
             }
@@ -148,7 +147,7 @@ private fun ColumnScope.FriendList(game: Game, social: Social, board: Friends, l
         }
         if (board.agreed) {
             item("rules-toggle") {
-                FriendDisclosure("Regler och sparande", showRules, { showRules = !showRules }) {
+                FriendDisclosure(txt(R.string.rules_storage), showRules, { showRules = !showRules }) {
                     Icon(Icons.Rounded.Check, null, Modifier.size(20.dp), tint = Ink)
                 }
             }
@@ -159,7 +158,7 @@ private fun ColumnScope.FriendList(game: Game, social: Social, board: Friends, l
 
 @Composable
 private fun FriendDisclosure(label: String, open: Boolean, toggle: () -> Unit, icon: @Composable () -> Unit) {
-    Row(Modifier.fillMaxWidth().tilePress(toggle).semantics { stateDescription = if (open) "Öppen" else "Stängd" },
+    Row(Modifier.fillMaxWidth().tilePress(toggle).semantics { stateDescription = if (open) txt(R.string.expanded) else txt(R.string.collapsed) },
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
         icon()
         Title(label, 17, modifier = Modifier.weight(1f), style = QuizType.action)
@@ -172,17 +171,17 @@ private fun CommunityRules(social: Social, needsConsent: Boolean) {
     val uri = LocalUriHandler.current
     if (needsConsent) {
         FeatureRow(Lavender, { GameArt(R.drawable.friends, it) }) {
-            Title("Hitta dina vänner", 26)
-            Copy("Godkänn reglerna för att få din vänkod.", Ink)
+            Title(txt(R.string.find_friends), 26)
+            Copy(txt(R.string.get_code), Ink)
         }
         Spacer(Modifier.height(Space.section))
     }
     Tile {
-        Title("Spela schysst", 18, Accent)
-        Copy("Trakasserier, hot, sexuellt innehåll och spam är förbjudna. Dela inga privata uppgifter.", Ink)
-        Copy("De senaste 200 meddelandena sparas i högst 90 dagar. Om någon tar bort vänskapen eller blockerar den andra raderas chatten. Anmält innehåll kan sparas för granskning.", size = 14)
-        TextButton(onClick = { uri.openUri(rules) }) { Text("Läs alla regler") }
-        if (needsConsent) CTA(if (social.acting) "Sparar …" else "Jag godkänner reglerna", enabled = !social.acting, action = social::agree)
+        Title(txt(R.string.fair_play), 18, Accent)
+        Copy(txt(R.string.conduct), Ink)
+        Copy(txt(R.string.chat_retention), size = 14)
+        TextButton(onClick = { uri.openUri(pageLink(rules)) }) { Text(txt(R.string.read_rules)) }
+        if (needsConsent) CTA(if (social.acting) txt(R.string.saving) else txt(R.string.accept_rules), enabled = !social.acting, action = social::agree)
     }
 }
 
@@ -215,7 +214,7 @@ private fun FriendCodes(social: Social, code: String, adding: Boolean, setAdding
     }
     Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(Space.group)) {
         if (!adding) {
-            PlayerTicket("Din vänkod", R.drawable.friends, identity = {
+            PlayerTicket(txt(R.string.your_friend_code), R.drawable.friends, identity = {
                 FitText(code.chunked(4).joinToString("\u00A0"), Modifier.fillMaxWidth().height(40.dp)
                     .clearAndSetSemantics { contentDescription = code }, 30, Ink, TextAlign.Start, QuizType.code)
             }) {
@@ -230,45 +229,45 @@ private fun FriendCodes(social: Social, code: String, adding: Boolean, setAdding
                             if (copied) Icon(Icons.Rounded.Check, null, Modifier.size(19.dp), tint = Ink)
                             else HomeIcon(HomeSymbol.Copy, 19)
                         }
-                        Title(if (copied) "Kopierad" else "Kopiera", 16, style = QuizType.action, centered = true,
+                        Title(if (copied) txt(R.string.copied) else txt(R.string.copy), 16, style = QuizType.action, centered = true,
                             modifier = Modifier.clearAndSetSemantics {
-                                contentDescription = if (copied) "Kopierad" else "Kopiera vänkod"
+                                contentDescription = if (copied) txt(R.string.copied) else txt(R.string.copy_friend_code)
                             })
                     }
-                    Row(Modifier.weight(1f).tilePress({ context.share("Lägg till mig i Who’s Wiser! Min vänkod är $code") })
+                    Row(Modifier.weight(1f).tilePress({ context.share(txt(R.string.friend_invite, code)) })
                         .background(Color.White, CircleShape).padding(vertical = Space.tight),
                         verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.spacedBy(Space.tight, Alignment.CenterHorizontally)) {
                         if (roomy) Icon(Icons.Rounded.Share, null, Modifier.size(19.dp), tint = Ink)
-                        Title("Dela", 16, style = QuizType.action,
-                            modifier = Modifier.clearAndSetSemantics { contentDescription = "Dela vänkod" })
+                        Title(txt(R.string.share), 16, style = QuizType.action,
+                            modifier = Modifier.clearAndSetSemantics { contentDescription = txt(R.string.share_friend_code) })
                     }
                 }
             }
-            CTA("Lägg till vän") {
+            CTA(txt(R.string.add_friend)) {
                 setAdding(true)
                 focusOnOpen = true
             }
         } else {
-            Title("Lägg till vän", 22, modifier = Modifier.semantics { heading() })
+            Title(txt(R.string.add_friend), 22, modifier = Modifier.semantics { heading() })
             Row(Modifier.fillMaxWidth().arrive(), verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
                 OutlinedTextField(input, { if (it.length <= 20) input = it }, Modifier.weight(1f).focusRequester(field),
-                    label = { Text("En väns kod") }, placeholder = { Text("ABCD 1234") }, singleLine = true,
+                    label = { Text(txt(R.string.friend_code)) }, placeholder = { Text("ABCD 1234") }, singleLine = true,
                     keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Characters, imeAction = ImeAction.Send),
                     keyboardActions = KeyboardActions(onSend = { send() }),
                     colors = OutlinedTextFieldDefaults.colors(unfocusedContainerColor = Color.White, focusedContainerColor = Color.White),
                     shape = RoundedCornerShape(ShapeSize.field.dp))
                 IconButton(onClick = { focus.clearFocus(); setAdding(false) }) {
-                    Icon(Icons.Rounded.Close, "Stäng", tint = Ink)
+                    Icon(Icons.Rounded.Close, txt(R.string.close), tint = Ink)
                 }
             }
             if (focusOnOpen) LaunchedEffect(Unit) {
                 field.requestFocus()
                 focusOnOpen = false
             }
-            Copy("Koden har åtta bokstäver eller siffror. Din vän behöver också godkänna reglerna.", Ink, size = 14)
-            CTA(if (requested && social.acting) "Skickar …" else "Skicka förfrågan", enabled = ready, action = send)
+            Copy(txt(R.string.code_help), Ink, size = 14)
+            CTA(if (requested && social.acting) txt(R.string.sending) else txt(R.string.send_request), enabled = ready, action = send)
         }
     }
 }
@@ -279,7 +278,7 @@ private fun PlayerCard(game: Game, social: Social, person: Person, agreed: Boole
     Tile(padding = Space.group) {
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
             Row(Modifier.weight(1f).heightIn(min = 48.dp)
-                .then(if (canChat) Modifier.clickable(onClickLabel = "Öppna chatt") { game.chat(person.id) } else Modifier),
+                .then(if (canChat) Modifier.clickable(onClickLabel = txt(R.string.open_chat)) { game.chat(person.id) } else Modifier),
                 verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
                 Avatar(person.name, if (canChat) Lavender else Mist)
                 Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
@@ -291,10 +290,10 @@ private fun PlayerCard(game: Game, social: Social, person: Person, agreed: Boole
                     if (canChat && person.latest != null && compactWidth()) Copy(timestamp(person.at), size = 13)
                     if (canChat) Row(verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
-                        Text(person.latest ?: "Skriv ett meddelande", Modifier.weight(1f), color = if (person.unread > 0) Ink else Muted,
+                        Text(if (person.latestDuel) txt(R.string.duel_invite) else person.latest ?: txt(R.string.write_message), Modifier.weight(1f), color = if (person.unread > 0) Ink else Muted,
                             style = if (person.unread > 0) QuizType.label else QuizType.body,
                             fontSize = 15.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
-                        if (person.unread > 0) SocialBadge(person.unread, "olästa meddelanden")
+                        if (person.unread > 0) SocialBadge(person.unread, txt(R.string.unread))
                     }
                 }
             }
@@ -314,19 +313,19 @@ private fun PlayerCard(game: Game, social: Social, person: Person, agreed: Boole
                             HomeIcon(HomeSymbol.Chat, 20)
                             Spacer(Modifier.width(Space.tight))
                         }
-                        Title("Chatta", 16, style = QuizType.action)
+                        Title(txt(R.string.chat), 16, style = QuizType.action)
                     }
                     ChallengeButton(game, social, person, Modifier.weight(if (roomy) 1f else 1.5f))
                 }
                 "incoming" -> {
                     Button(onClick = { social.change(person, "decline") }, modifier = Modifier.weight(1f),
                         colors = ButtonDefaults.buttonColors(containerColor = Mist, contentColor = Ink),
-                        enabled = !social.acting) { Text("Avböj") }
+                        enabled = !social.acting) { Text(txt(R.string.decline)) }
                     if (agreed) Button(onClick = { social.change(person, "accept") }, modifier = Modifier.weight(1f),
-                        colors = inkButtonColors(), enabled = !social.acting) { Text("Acceptera") }
+                        colors = inkButtonColors(), enabled = !social.acting) { Text(txt(R.string.accept)) }
                 }
-                "outgoing" -> TextButton(onClick = { social.change(person, "cancel") }, enabled = !social.acting) { Text("Återkalla") }
-                "blocked" -> TextButton(onClick = { social.change(person, "unblock") }, enabled = !social.acting) { Text("Avblockera") }
+                "outgoing" -> TextButton(onClick = { social.change(person, "cancel") }, enabled = !social.acting) { Text(txt(R.string.withdraw)) }
+                "blocked" -> TextButton(onClick = { social.change(person, "unblock") }, enabled = !social.acting) { Text(txt(R.string.unblock)) }
             }
         }
     }

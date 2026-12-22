@@ -29,8 +29,10 @@ import androidx.compose.ui.semantics.*
 import androidx.compose.ui.unit.Dp
 import kotlinx.coroutines.launch
 import androidx.compose.ui.text.input.*
+import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.dp
 
 @Composable
@@ -57,25 +59,25 @@ fun Welcome(game: Game) {
             when {
                 game.retryLogin -> RetryLogin(game)
                 !game.sessionReady || game.hasSession -> {
-                    if (game.busy) Title("Välkommen!", 25, centered = true)
+                    if (game.busy) Title(txt(R.string.welcome), 25, centered = true)
                     else {
-                        Title("Välkommen tillbaka!", 25, centered = true)
-                        CTA("Anslut igen") { game.resumeSession() }
+                        Title(txt(R.string.welcome_back), 25, centered = true)
+                        CTA(txt(R.string.reconnect)) { game.resumeSession() }
                     }
                 }
                 naming -> {
                     PlayerName(game, account = game.awaitingName)
-                    TextButton(onClick = back, enabled = !game.busy) { Text("Tillbaka") }
+                    TextButton(onClick = back, enabled = !game.busy) { Text(txt(R.string.back)) }
                 }
                 else -> {
-                    Title(if (game.inviteCode.isNotEmpty()) "Du är utmanad!" else "Spela tillsammans", 26, centered = true)
+                    Title(if (game.inviteCode.isNotEmpty()) txt(R.string.challenged) else txt(R.string.play_together), 26, centered = true)
                     if (game.checkingProviders && game.providers == null) {
                         ProviderOptions(game)
-                        CTA("Spela som gäst", enabled = !game.busy) { guest = true }
+                        CTA(txt(R.string.guest_play), enabled = !game.busy) { guest = true }
                     } else if (enabled) {
-                        Copy("Logga in för att spela dueller och spara dina resultat.", centered = true)
+                        Copy(txt(R.string.welcome_sign_in), centered = true)
                         ProviderOptions(game)
-                        CTA("Spela som gäst", enabled = !game.busy) { guest = true }
+                        CTA(txt(R.string.guest_play), enabled = !game.busy) { guest = true }
                     } else {
                         PlayerName(game, account = false)
                         ProviderOptions(game)
@@ -84,6 +86,7 @@ fun Welcome(game: Game) {
             }
         }
     }
+    if (!game.busy && !naming && !game.retryLogin) AppLanguagePicker()
     AccountLinks()
     if (!game.busy && !game.awaitingName && !game.retryLogin) ServerSettings(game)
 }
@@ -94,24 +97,24 @@ private fun PlayerName(game: Game, account: Boolean) {
     val ready = nick.isNotBlank() && !game.busy
     val submit = { if (account) game.completeLogin(nick) else game.register(nick) }
     if (account) {
-        Title("Välj spelarnamn", 26)
-        Copy("Det är namnet som visas för andra spelare.", centered = true)
+        Title(txt(R.string.choose_name), 26)
+        Copy(txt(R.string.name_hint), centered = true)
     }
     OutlinedTextField(nick, { if (it.length <= 16) nick = it }, Modifier.fillMaxWidth(),
-        label = { Text("Spelarnamn") }, shape = RoundedCornerShape(ShapeSize.field.dp), singleLine = true,
+        label = { Text(txt(R.string.player_name)) }, shape = RoundedCornerShape(ShapeSize.field.dp), singleLine = true,
         leadingIcon = if (compactWidth()) null else ({ Icon(Icons.Rounded.Person, null, tint = Accent) }),
         trailingIcon = { Copy("${nick.length}/16", size = 13, modifier = Modifier.padding(end = Space.group)) },
         keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Words, imeAction = ImeAction.Done),
         keyboardActions = KeyboardActions { if (ready) submit() })
-    CTA(if (account) "Skapa konto" else "Spela som gäst", enabled = ready, action = submit)
-    if (!account) Copy("Som gäst kan du spela Mot alla och Soffquiz.", centered = true, size = 14)
+    CTA(if (account) txt(R.string.create_account) else txt(R.string.guest_play), enabled = ready, action = submit)
+    if (!account) Copy(txt(R.string.guest_hint), centered = true, size = 14)
 }
 
 enum class HomeAction { Profile, Duel, Sofa }
 
 /** Matches HomeLayout on iOS. The daily row has a slot even before its snapshot arrives. */
 internal class HomeLayout(height: Dp, hasTurn: Boolean, hasResume: Boolean) {
-    private val short = height < 600.dp
+    private val short = height < 600.dp || (hasTurn || hasResume) && height < 700.dp
     val gap = if (short) Space.item else Space.section
     val inset = if (short) Space.item else Space.screen
     val brand = if (short) 190.dp else 222.dp
@@ -125,7 +128,7 @@ internal class HomeLayout(height: Dp, hasTurn: Boolean, hasResume: Boolean) {
 fun Home(game: Game, scroll: ScrollState) {
     val scope = rememberCoroutineScope()
     val owner = LocalLifecycleOwner.current
-    LaunchedEffect(owner, game) {
+    LaunchedEffect(owner, game, QuestionLanguage.current) {
         owner.lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED) {
             while (true) {
                 game.refreshProgress()
@@ -146,7 +149,7 @@ fun Home(game: Game, scroll: ScrollState) {
                 PlayerHeader(game)
                 if (firstTurn != null) {
                     val press = remember(firstTurn.id) { IconPress() }
-                    Shortcut("Din tur · Rond ${firstTurn.round + 1}", firstTurn.other ?: "Dela kod ${firstTurn.code}",
+                    Shortcut(txt(R.string.turn_round, firstTurn.round + 1), firstTurn.other ?: txt(R.string.share_code, firstTurn.code),
                         { GameArt(R.drawable.duel, 44, press = press) }, SelectedTab) { press.play(); game.match(firstTurn.id) }
                 } else if (resume != null) ResumeSet(game, resume)
                 MainMode(layout.modesHeight * .46f, game.accessory, game::browse)
@@ -154,8 +157,8 @@ fun Home(game: Game, scroll: ScrollState) {
                 if (firstTurn != null && resume != null) ResumeSet(game, resume)
                 val daily = game.progress?.daily
                 val retry = game.progressFailed
-                Shortcut("Dagens utmaning",
-                    if (retry) "Försök hämta dagens quiz igen" else daily?.detail ?: "Nytt quiz varje dag", {
+                Shortcut(txt(R.string.daily_challenge),
+                    if (retry) txt(R.string.daily_retry) else daily?.detail ?: txt(R.string.daily_hint), {
                         Box(Modifier.size(42.dp).background(if (daily?.completed == true) CorrectTint else Butter, CircleShape),
                             contentAlignment = Alignment.Center) {
                             Icon(if (daily?.completed == true) Icons.Rounded.Check else Icons.Rounded.DateRange,
@@ -177,7 +180,7 @@ fun Home(game: Game, scroll: ScrollState) {
 @Composable
 private fun ResumeSet(game: Game, ticket: Ticket) {
     val topic = ticket.category ?: MIXED
-    Shortcut("Fortsätt · $topic", "${ticket.answered} av ${ticket.questionCount} svar",
+    Shortcut(txt(R.string.resume_topic, topicName(topic)), txt(R.string.answer_count, ticket.answered, ticket.questionCount),
         { TopicIcon(topic, 36) }, Mist) { game.openTicket(ticket) }
 }
 
@@ -215,16 +218,16 @@ private fun PlayerHeader(game: Game) {
             Column {
                 Text(game.name, style = QuizType.heading, color = Ink, fontSize = 22.sp,
                     maxLines = 1, overflow = TextOverflow.Ellipsis)
-                val level = game.progress?.let { "Nivå ${Collectibles.level(it.correct)}" }
-                Copy(level ?: if (game.guest) "Gäst" else "Profil", size = 15)
+                val level = game.progress?.let { txt(R.string.level, Collectibles.level(it.correct)) }
+                Copy(level ?: if (game.guest) txt(R.string.guest) else txt(R.string.profile), size = 15)
             }
         }
-        Row(Modifier.tilePress(game::join).semantics { contentDescription = "Ange duellkod" }
+        Row(Modifier.tilePress(game::join).semantics { contentDescription = txt(R.string.enter_code) }
             .background(Color.White, CircleShape).border(1.dp, TintedEdge, CircleShape)
             .padding(horizontal = Space.group), verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
             if (!compactWidth()) HomeIcon(HomeSymbol.Hash, 18)
-            Title("Duellkod", 15, style = QuizType.action)
+            Title(txt(R.string.duel_code), 15, style = QuizType.action)
         }
     }
 }
@@ -240,14 +243,28 @@ private fun MainMode(height: Dp, accessory: String?, play: () -> Unit) {
         val inset = if (compact) Space.group else Space.panel
         val area = maxWidth * (1f - center) * 2f
         val side = minOf(area, height, maxWidth * .47f)
-        Column(Modifier.padding(start = inset, end = (area + side) / 2, top = inset, bottom = inset)) {
-            Title("Mot alla", if (compact) 30 else 36, style = QuizType.welcome)
-            Copy("10 frågor", Ink, size = 17, modifier = Modifier.padding(top = Space.micro))
-            Spacer(Modifier.height(if (compact) Space.item else Space.panel))
+        // The English mode name needs two lines on phones. Fit both lines
+        // inside the reserved card before allowing large accessibility text to grow it.
+        val title = txt(R.string.play_everyone)
+        val nameWidth = with(LocalDensity.current) { (maxWidth - inset - (area + side) / 2).roundToPx() }
+        val twoLines = rememberTextMeasurer().measure(title, QuizType.welcome.copy(
+            fontSize = if (compact) 30.sp else 36.sp
+        )).size.width > nameWidth
+        val vertical = if (twoLines) Space.tight else inset
+        val titleSize = when {
+            twoLines && compact -> 27
+            compact -> 30
+            twoLines && height < 210.dp -> 32
+            else -> 36
+        }
+        Column(Modifier.padding(start = inset, end = (area + side) / 2, top = vertical, bottom = vertical)) {
+            Title(title, titleSize, style = if (twoLines) QuizType.welcome.copy(lineHeight = 1.06.em) else QuizType.welcome)
+            Copy(txt(R.string.ten_questions), Ink, size = 17, modifier = Modifier.padding(top = Space.micro))
+            Spacer(Modifier.height(if (twoLines && compact) Space.tight else if (compact || twoLines) Space.item else Space.panel))
             Row(Modifier.background(Ink, CircleShape).heightIn(min = 46.dp)
                 .padding(horizontal = Space.group, vertical = Space.tight),
                 horizontalArrangement = Arrangement.spacedBy(Space.tight), verticalAlignment = Alignment.CenterVertically) {
-                Title("Spela", 18, Color.White, style = QuizType.action, modifier = Modifier.weight(1f, fill = false))
+                Title(txt(R.string.play), 18, Color.White, style = QuizType.action, modifier = Modifier.weight(1f, fill = false))
                 HomeIcon(HomeSymbol.Arrow, 19, Color.White)
             }
         }
@@ -261,18 +278,18 @@ private fun MultiplayerModes(game: Game, height: Dp, gap: Dp) {
         // Keep both actions legible when the player increases the system text size.
         val stack = (maxWidth - gap) / 2 < 132.dp * LocalDensity.current.fontScale.coerceAtLeast(1f)
         val side = minOf(height - 86.dp, (maxWidth - gap) / 2 - Space.group)
-        val sofaLabel = if (game.pendingHome == HomeAction.Sofa) "Öppnar …" else "Skapa rum"
+        val sofaLabel = if (game.pendingHome == HomeAction.Sofa) txt(R.string.opening) else txt(R.string.create_room)
         val duelLabel = when {
-            game.guest -> "Logga in"
-            game.pendingHome == HomeAction.Duel -> "Skapar …"
-            else -> "Utmana"
+            game.guest -> txt(R.string.sign_in)
+            game.pendingHome == HomeAction.Duel -> txt(R.string.creating)
+            else -> txt(R.string.challenge)
         }
         @Composable fun sofa(modifier: Modifier) {
-            MultiplayerMode(modifier, "Soffquiz", sofaLabel, Pink, R.drawable.sofa, R.drawable.scene_sofa,
+            MultiplayerMode(modifier, txt(R.string.couch_quiz), sofaLabel, Pink, R.drawable.sofa, R.drawable.scene_sofa,
                 height, side, stack, false, 40) { game.sofa() }
         }
         @Composable fun duel(modifier: Modifier) {
-            MultiplayerMode(modifier, "Ny duell", duelLabel, Mint, R.drawable.duel, R.drawable.scene_duel,
+            MultiplayerMode(modifier, txt(R.string.new_duel), duelLabel, Mint, R.drawable.duel, R.drawable.scene_duel,
                 height, side, stack, game.guest, 70, game::create)
         }
         if (stack) Column(verticalArrangement = Arrangement.spacedBy(gap)) {
@@ -353,13 +370,13 @@ internal fun HomeBar(game: Game, current: MainTab, toTop: () -> Unit) {
         .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Bottom))
         .padding(horizontal = Space.group, vertical = Space.item),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
-        HomeItem(HomeSymbol.Play, "Spela", active = current == MainTab.Play) {
+        HomeItem(HomeSymbol.Play, txt(R.string.play), active = current == MainTab.Play) {
             if (current == MainTab.Play) toTop() else game.home()
         }
-        HomeItem(HomeSymbol.Friends, "Vänner", active = current == MainTab.Friends, badge = badge) {
+        HomeItem(HomeSymbol.Friends, txt(R.string.friends), active = current == MainTab.Friends, badge = badge) {
             if (current == MainTab.Friends) toTop() else game.friends()
         }
-        HomeItem(HomeSymbol.Profile, "Profil", active = current == MainTab.Profile) {
+        HomeItem(HomeSymbol.Profile, txt(R.string.profile), active = current == MainTab.Profile) {
             if (current == MainTab.Profile) toTop() else game.profile()
         }
     }
@@ -379,7 +396,7 @@ private fun RowScope.HomeItem(
             Title(text, 14, tint, centered = true, style = QuizType.action)
         }
         if (badge > 0) Box(Modifier.align(Alignment.TopCenter).offset(25.dp, (-4).dp)) {
-            SocialBadge(badge, "olästa meddelanden och förfrågningar")
+            SocialBadge(badge, txt(R.string.unread_badge))
         }
     }
 }
@@ -390,13 +407,13 @@ private fun ActiveDuels(game: Game, priority: Duel?) {
     if (others.isEmpty() && priority != null) return
     val turns = others.count { it.action == "pick" || it.action == "play" }
     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-        Title("Dina dueller", 22, modifier = Modifier.weight(1f))
-        if (turns > 0) Tag("Din tur · $turns", Ink, Mint)
+        Title(txt(R.string.your_duels), 22, modifier = Modifier.weight(1f))
+        if (turns > 0) Tag(txt(R.string.turn_count, turns), Ink, Mint)
     }
     if (game.duels.isEmpty()) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
             GameArt(R.drawable.code, 32)
-            Copy("Här ser du dina matcher när du utmanat en vän.", size = 15)
+            Copy(txt(R.string.first_duel), size = 15)
         }
     }
     others.sortedBy { when (it.action) { "done" -> 2; "wait" -> 1; else -> 0 } }.forEach { duel ->
@@ -404,11 +421,11 @@ private fun ActiveDuels(game: Game, priority: Duel?) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
                 Avatar(duel.other ?: "?", if (duel.action in listOf("pick", "play")) Sun else Mist)
                 Column(Modifier.weight(1f)) {
-                    Title(duel.other ?: "Bjud in en vän", 18, style = QuizType.label)
+                    Title(duel.other ?: txt(R.string.invite_friend), 18, style = QuizType.label)
                     val label = when (duel.action) {
-                        "wait" -> if (duel.other == null) "Väntar på en vän" else "Väntar på svar"
+                        "wait" -> if (duel.other == null) txt(R.string.wait_friend) else txt(R.string.wait_answer)
                         "done" -> duel.verdict
-                        else -> "Din tur · rond ${duel.round + 1}"
+                        else -> txt(R.string.round_up_next, duel.round + 1)
                     }
                     Copy(label, if (duel.action in listOf("pick", "play")) Accent else Muted, size = 14)
                 }
@@ -422,29 +439,29 @@ private fun ActiveDuels(game: Game, priority: Duel?) {
 @Composable
 fun Join(game: Game) {
     var code by rememberSaveable(game.inviteCode) { mutableStateOf(game.inviteCode) }
-    Header("Gå med", game::back)
+    Header(txt(R.string.join), game::back)
     FeatureRow(Mint, { GameArt(R.drawable.code, it) }) {
-        Title("Har du en kod?", 25)
-        Copy("Skriv in de fem tecknen eller klistra in länken från din vän.", Ink)
+        Title(txt(R.string.got_code), 25)
+        Copy(txt(R.string.code_help_duel), Ink)
     }
     OutlinedTextField(code, {
         code = it.substringAfterLast('/').trim().uppercase().filter { c -> c.isLetterOrDigit() }.take(5)
     }, Modifier.fillMaxWidth(), shape = RoundedCornerShape(ShapeSize.field.dp), singleLine = true,
-        label = { Text("Duellkod") },
+        label = { Text(txt(R.string.duel_code)) },
         colors = OutlinedTextFieldDefaults.colors(unfocusedContainerColor = Color.White, focusedContainerColor = Color.White),
         keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Characters, imeAction = ImeAction.Done),
         keyboardActions = KeyboardActions { if (code.length == 5) game.lookup(code) })
-    CTA(if (game.busy) "Söker …" else "Hitta duellen", enabled = code.length == 5 && !game.busy) { game.lookup(code) }
+    CTA(if (game.busy) txt(R.string.searching) else txt(R.string.find_duel), enabled = code.length == 5 && !game.busy) { game.lookup(code) }
 }
 
 @Composable
 fun Challenge(game: Game, invite: Invite) {
-    Header("Inbjudan", game::back)
+    Header(txt(R.string.invite), game::back)
     FeatureRow(Mint, { GameArt(R.drawable.duel, it) }) {
-        Title("${invite.hostName} utmanar dig!", 25)
-        Copy(if (invite.joinable) "Sex ronder med tre frågor i varje. Flest rätt vinner!" else "Duellen är stängd.", Ink)
+        Title(txt(R.string.host_challenges, invite.hostName), 25)
+        Copy(if (invite.joinable) txt(R.string.duel_rules) else txt(R.string.closed_duel), Ink)
     }
-    CTA(if (game.busy) "Ansluter …" else "Anta utmaningen", enabled = invite.joinable && !game.busy) {
+    CTA(if (game.busy) txt(R.string.joining) else txt(R.string.accept_challenge), enabled = invite.joinable && !game.busy) {
         game.accept(invite.code)
     }
 }

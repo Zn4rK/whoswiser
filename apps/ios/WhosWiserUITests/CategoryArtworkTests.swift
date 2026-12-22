@@ -2,6 +2,28 @@ import UIKit
 import XCTest
 
 final class CategoryArtworkTests: XCTestCase {
+    func testLanguageResourcesHaveTheSameKeysAndPlaceholders() throws {
+        let bundle = Bundle(for: Self.self)
+        func strings(_ language: String) throws -> [String: String] {
+            let url = try XCTUnwrap(bundle.url(forResource: "Localizable", withExtension: "strings",
+                                               subdirectory: nil, localization: language))
+            let data = try Data(contentsOf: url)
+            return try PropertyListDecoder().decode([String: String].self, from: data)
+        }
+        let sv = try strings("sv"), en = try strings("en")
+        XCTAssertEqual(Set(sv.keys), Set(en.keys))
+        XCTAssertEqual(en["category.mixed"], "Mixed")
+        XCTAssertEqual(en["Fråga %lld av %lld"], "Question %lld of %lld")
+        let pattern = try Regex("%(?:@|lld|ld|d|%)")
+        for key in sv.keys {
+            let source = try XCTUnwrap(sv[key])
+            let translated = try XCTUnwrap(en[key])
+            XCTAssertFalse(translated.isEmpty)
+            XCTAssertEqual(source.matches(of: pattern).map { String($0.0) },
+                           translated.matches(of: pattern).map { String($0.0) }, key)
+        }
+    }
+
     func testEveryCollectibleHasArtworkAndAnAttainableMilestone() {
         for (category, threshold) in Collectibles.avatars {
             XCTAssertTrue(CategoryArtwork.categories.contains(category), category)
@@ -38,7 +60,7 @@ final class CategoryArtworkTests: XCTestCase {
 
     func testEveryCategoryLoadsFromTheCompiledCatalog() throws {
         struct Taxonomy: Decodable {
-            struct Topic: Decodable { let id, sv: String }
+            struct Topic: Decodable { let id, sv, en: String }
             let categories: [Topic]
         }
 
@@ -46,11 +68,11 @@ final class CategoryArtworkTests: XCTestCase {
         let url = try XCTUnwrap(bundle.url(forResource: "taxonomy", withExtension: "json"))
         let catalog = try JSONDecoder().decode(Taxonomy.self, from: Data(contentsOf: url))
         XCTAssertFalse(catalog.categories.isEmpty)
-        let expected = catalog.categories.map(\.sv).sorted {
-            $0.compare($1, locale: Locale(identifier: "sv_SE")) == .orderedAscending
-        }
+        let expected = catalog.categories.map(\.sv).sorted(by: CategoryArtwork.precedes)
         XCTAssertEqual(CategoryArtwork.categories, expected, "The instant picker must omit aliases and Blandat.")
         for (index, topic) in catalog.categories.enumerated() {
+            XCTAssertEqual(CategoryArtwork.label(for: topic.sv, language: .en), topic.en)
+            XCTAssertEqual(CategoryArtwork.label(for: topic.id, language: .sv), topic.sv)
             XCTAssertEqual(CategoryArtwork.name(for: topic.sv), topic.id)
             XCTAssertEqual(CategoryArtwork.name(for: topic.id), topic.id)
             XCTAssertEqual(CategoryArtwork.paperIndex(for: topic.sv), index % 4)

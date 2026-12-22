@@ -10,7 +10,7 @@ enum Provider: String, Codable {
         switch self {
         case .apple: "Apple"
         case .google: "Google"
-        case .review: "Demokonto"
+        case .review: String(localized: "Demokonto")
         }
     }
 }

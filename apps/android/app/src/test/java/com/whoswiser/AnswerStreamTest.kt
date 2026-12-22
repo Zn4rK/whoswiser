@@ -7,7 +7,7 @@ import org.junit.Assert.*
 import org.junit.Test
 import java.util.concurrent.TimeUnit
 
-class AnswerStreamTest {
+class AnswerStreamTest : SwedishTextTest() {
     private val first = """{"questionId":"abc","correct":true,"timedOut":false,"correctChoice":1,"elapsedMs":3251,"explanation":null,"source":null,"opponent":null,"done":false}"""
     private val second = first.dropLast(1) + ""","stats":{"difficulty":"easy","correctShare":0.84}}"""
 

@@ -39,12 +39,12 @@ internal fun RoomWinner(room: Room, modifier: Modifier = Modifier) {
             GameArt(R.drawable.trophy, 40, Modifier.align(Alignment.BottomEnd))
         }
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
-            Title("Slutresultat", 15, style = QuizType.label)
+            Title(txt(R.string.final_scores), 15, style = QuizType.label)
             Title(room.winnerTitle, 27, modifier = Modifier.semantics { heading() })
             if (first != null) {
-                Copy("${countedScore(first.score)} av ${room.total} rätt", Ink,
+                Copy(txt(R.string.score_of, countedScore(first.score), room.total), Ink,
                     modifier = Modifier.clearAndSetSemantics {
-                        contentDescription = "${first.score} av ${room.total} rätt"
+                        contentDescription = txt(R.string.score_of, first.score, room.total)
                     })
             }
         }
@@ -80,7 +80,7 @@ internal fun ScorePodium(room: Room, modifier: Modifier = Modifier) {
                     alpha = rise.value.coerceIn(0f, 1f)
                 }.clearAndSetSemantics {
                     traversalIndex = rank.toFloat()
-                    contentDescription = "Plats $rank, ${player.name}, ${player.score} av ${room.total} rätt"
+                    contentDescription = txt(R.string.podium_position, rank, player.name, player.score, room.total)
                 }) {
                     Column(
                         Modifier.fillMaxWidth().height((136 - 16 * rank).dp)

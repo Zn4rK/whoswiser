@@ -39,7 +39,7 @@ struct WelcomeView: View {
                             Text("Spela tillsammans").font(.pageHeading).tracking(-0.4)
                             ProviderChoices()
                             Button { guest = true } label: {
-                                ActionLabel("Spela som gäst", "arrow.right")
+                                ActionLabel(String(localized: "Spela som gäst"), "arrow.right")
                             }.accessibilityIdentifier("play-guest")
                             Text("Som gäst kan du spela Mot alla och Soffquiz.")
                                 .font(.gameCaption).foregroundStyle(Color.muted)
@@ -84,7 +84,7 @@ struct WelcomeView: View {
                 .accessibilityLabel("Ditt namn")
                 .accessibilityIdentifier("nickname")
             Button { submitName() } label: {
-                ActionLabel(game.busy ? "Skapar profil …" : guest ? "Nu kör vi!" : "Skapa konto", "arrow.right")
+                ActionLabel(game.busy ? String(localized: "Skapar profil …") : guest ? String(localized: "Nu kör vi!") : String(localized: "Skapa konto"), "arrow.right")
             }.accessibilityIdentifier("signup").disabled(!valid)
             Button {
                 game.registration = nil
@@ -141,20 +141,20 @@ struct GameTabs: View {
         let box = UnevenRoundedRectangle(topLeadingRadius: 28, topTrailingRadius: 28)
         return HStack(spacing: Space.compact) {
             Button { select(.play) } label: {
-                dockLabel("Spela", active == .play ? "house.fill" : "house", active: active == .play)
+                dockLabel(String(localized: "Spela"), active == .play ? "house.fill" : "house", active: active == .play)
             }
-            .accessibilityHint(active == .play ? "Gå till toppen av startsidan" : "Gå till startsidan")
+            .accessibilityHint(active == .play ? String(localized: "Gå till toppen av startsidan") : String(localized: "Gå till startsidan"))
             .accessibilityAddTraits(active == .play ? .isSelected : [])
             .accessibilityIdentifier("home-play")
             Button { select(.friends) } label: {
-                dockLabel("Vänner", active == .friends ? "person.2.fill" : "person.2", active: active == .friends, count: count)
+                dockLabel(String(localized: "Vänner"), active == .friends ? "person.2.fill" : "person.2", active: active == .friends, count: count)
             }
             .accessibilityIdentifier("friends")
             .accessibilityAddTraits(active == .friends ? .isSelected : [])
-            .accessibilityHint(game.signedIn ? "" : "Kräver konto")
-            .accessibilityValue(count == 0 ? "" : "\(count) nya")
+            .accessibilityHint(game.signedIn ? "" : String(localized: "Kräver konto"))
+            .accessibilityValue(count == 0 ? "" : String(localized: "\(count) nya"))
             Button { select(.profile) } label: {
-                dockLabel("Profil", active == .profile ? "person.fill" : "person", active: active == .profile)
+                dockLabel(String(localized: "Profil"), active == .profile ? "person.fill" : "person", active: active == .profile)
             }
             .accessibilityIdentifier("home-profile")
             .accessibilityAddTraits(active == .profile ? .isSelected : [])
@@ -224,8 +224,8 @@ struct HomeView: View {
                         BrandTitle(size: layout.brand / 6.7).frame(maxWidth: .infinity).id("home-header")
                         playerHeader
                         if let firstTurn {
-                            shortcut("Din tur · Rond \(firstTurn.round + 1)",
-                                     firstTurn.opponent ?? "Dela kod \(firstTurn.code)", .selectedTab,
+                            shortcut(String(localized: "Din tur · Rond \(firstTurn.round + 1)"),
+                                     firstTurn.opponent ?? String(localized: "Dela kod \(firstTurn.code)"), .selectedTab,
                                      icon: { GameIcon.duel.art(44) }) {
                                 game.showDuel(firstTurn)
                             }.accessibilityIdentifier("my-turn")
@@ -296,8 +296,8 @@ struct HomeView: View {
     private var dailyButton: some View {
         let daily = game.progress?.daily
         let done = daily?.completed == true
-        let detail = game.progressFailed ? "Försök hämta dagens quiz igen" : daily?.detail ?? "Nytt quiz varje dag"
-        return shortcut("Dagens utmaning", detail, .white, icon: {
+        let detail = game.progressFailed ? String(localized: "Försök hämta dagens quiz igen") : daily?.detail ?? String(localized: "Nytt quiz varje dag")
+        return shortcut(String(localized: "Dagens utmaning"), detail, .white, icon: {
             Image(systemName: done ? "checkmark" : "calendar")
                 .font(.system(size: 21, weight: .semibold)).foregroundStyle(Color.ink)
                 .frame(width: 42, height: 42)
@@ -316,7 +316,7 @@ struct HomeView: View {
 
     private func resumeButton(_ ticket: PoolNext.Ticket) -> some View {
         let topic = ticket.category ?? "Blandat"
-        return shortcut("Fortsätt · \(topic)", "\(ticket.answered) av \(ticket.questionCount) svar", .mist,
+        return shortcut(String(localized: "Fortsätt · \(CategoryArtwork.label(for: topic))"), String(localized: "\(ticket.answered) av \(ticket.questionCount) svar"), .mist,
                         icon: { CategoryIcon(category: topic) }) { game.openTicket(ticket) }
             .accessibilityIdentifier("resume-set")
     }
@@ -329,13 +329,13 @@ struct HomeView: View {
                     VStack(alignment: .leading, spacing: 1) {
                         Text(player.name).font(.heading(22)).tracking(-0.4)
                             .lineLimit(1).minimumScaleFactor(0.75)
-                        Text(game.progress.map { "Nivå \(Collectibles.level($0.correct))" } ?? (game.signedIn ? "Profil" : "Gäst")).font(.gameLabel(15))
+                        Text(game.progress.map { String(localized: "Nivå \(Collectibles.level($0.correct))") } ?? (game.signedIn ? String(localized: "Profil") : String(localized: "Gäst"))).font(.gameLabel(15))
                             .foregroundStyle(Color.muted)
                     }
                 }
                 .contentShape(Rectangle())
             }
-            .accessibilityLabel("Din profil, \(player.name)").accessibilityIdentifier("profile")
+            .accessibilityLabel(String(localized: "Din profil, \(player.name)")).accessibilityIdentifier("profile")
             Spacer(minLength: 0)
             Button { game.openFeature(.join(game.pendingCode)) } label: {
                 Label("Duellkod", systemImage: "number").font(.gameLabel(15))
@@ -344,7 +344,7 @@ struct HomeView: View {
             }
             .fixedSize(horizontal: true, vertical: false)
             .accessibilityLabel("Ange duellkod")
-            .accessibilityHint(game.signedIn ? "" : "Kräver konto")
+            .accessibilityHint(game.signedIn ? "" : String(localized: "Kräver konto"))
             .accessibilityIdentifier("enter-duel-code")
         }
     }
@@ -361,7 +361,7 @@ struct HomeView: View {
             let turns = duels?.filter(\.mine).count ?? 0
             if turns > 0 {
                 Spacer()
-                Text("Din tur · \(turns)").font(.gameLabel(14))
+                Text(String(localized: "Din tur · \(turns)")).font(.gameLabel(14))
                     .padding(.horizontal, Space.item).padding(.vertical, Space.compact)
                     .background(Color.sea, in: Capsule()).pop(on: turns)
             }
@@ -396,11 +396,11 @@ struct HomeView: View {
         SoloMode(height: height * 0.46, accessory: game.accessory) { game.path.append(.pool) }
         let gap = compact ? Space.item : Space.section
         HStack(spacing: gap) {
-            MultiplayerMode(sofa: true, height: height * 0.54, label: "Skapa rum") {
+            MultiplayerMode(sofa: true, height: height * 0.54, label: String(localized: "Skapa rum")) {
                 game.path.append(.host)
             }.arrive(delay: 0.04)
             MultiplayerMode(sofa: false, height: height * 0.54,
-                            label: !game.signedIn ? "Logga in" : game.busy ? "Skapar …" : "Utmana",
+                            label: !game.signedIn ? String(localized: "Logga in") : game.busy ? String(localized: "Skapar …") : String(localized: "Utmana"),
                             locked: !game.signedIn) {
                 game.openFeature(.start)
             }.arrive(delay: 0.07)
@@ -411,8 +411,8 @@ struct HomeView: View {
         HStack(spacing: Space.item) {
             Avatar(name: duel.opponent, color: duel.mine ? .sun : .mist)
             VStack(alignment: .leading, spacing: 3) {
-                Text(duel.opponent ?? "Bjud in en vän").font(.gameLabel(18)).lineLimit(1)
-                Text(duel.mine ? "Din tur · rond \(duel.round + 1)" : duel.statusLine).font(.gameText(14)).foregroundStyle(duel.mine ? Color.accentPlum : .muted)
+                Text(duel.opponent ?? String(localized: "Bjud in en vän")).font(.gameLabel(18)).lineLimit(1)
+                Text(duel.mine ? String(localized: "Din tur · rond \(duel.round + 1)") : duel.statusLine).font(.gameText(14)).foregroundStyle(duel.mine ? Color.accentPlum : .muted)
             }
             Spacer()
             Text(duel.score).font(.scoreNumber(22)).monospacedDigit()
@@ -435,6 +435,7 @@ private struct SoloMode: View {
             Button(action: action) {
                 VStack(alignment: .leading, spacing: Space.detail) {
                     Text("Mot alla").font(.heading(compact ? 30 : 36)).tracking(-0.75)
+                        .minimumScaleFactor(0.58)
                     Text("10 frågor").font(.gameLabel(17))
                     HStack(spacing: Space.compact) {
                         Text("Spela").font(.heading(18))
@@ -447,7 +448,7 @@ private struct SoloMode: View {
                 }
                 .lineLimit(1).minimumScaleFactor(0.82)
                 .padding(.leading, compact ? Space.row : Space.card)
-                .frame(width: geo.size.width * 0.48, alignment: .leading)
+                .frame(width: geo.size.width * 0.52, alignment: .leading)
                 .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
                 .feature(.apricot, source: anchor)
             }
@@ -484,7 +485,7 @@ private struct MultiplayerMode: View {
                             .offset(y: side * (sofa ? 0.07 : -0.02))
                     }.frame(maxHeight: .infinity).accessibilityHidden(true)
                     VStack(alignment: .leading, spacing: Space.detail) {
-                        Text(sofa ? "Soffquiz" : "Ny duell")
+                        Text(sofa ? String(localized: "Soffquiz") : String(localized: "Ny duell"))
                             .font(.heading(compact ? 23 : 26)).tracking(-0.55)
                         HStack(spacing: Space.detail) {
                             Text(label).font(.gameLabel(16))
@@ -500,8 +501,8 @@ private struct MultiplayerMode: View {
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
                 .feature(sofa ? .rose : .sea, source: .center)
             }
-            .accessibilityLabel(sofa ? "Soffquiz, spela på tv" : "Ny duell, utmana en vän")
-            .accessibilityHint(locked ? "Logga in för att utmana en vän" : label)
+            .accessibilityLabel(sofa ? String(localized: "Soffquiz, spela på tv") : String(localized: "Ny duell, utmana en vän"))
+            .accessibilityHint(locked ? String(localized: "Logga in för att utmana en vän") : label)
             .accessibilityIdentifier(sofa ? "host" : "challenge")
         }
         .frame(height: height)
@@ -515,10 +516,10 @@ struct JoinView: View {
     init(code: String) { _code = State(initialValue: code) }
 
     var body: some View {
-        Page(title: "Gå med") {
-            FeatureHeading(title: invite.map { "\($0.hostName) utmanar dig!" } ?? "Har du en kod?",
+        Page(title: String(localized: "Gå med")) {
+            FeatureHeading(title: invite.map { String(localized: "\($0.hostName) utmanar dig!") } ?? String(localized: "Har du en kod?"),
                            icon: invite == nil ? .code : .duel, color: .sea,
-                           detail: invite == nil ? "Skriv in de fem tecknen eller klistra in länken från din vän." : nil)
+                           detail: invite == nil ? String(localized: "Skriv in de fem tecknen eller klistra in länken från din vän.") : nil)
             TextField("Duellkod", text: $code).field().textInputAutocapitalization(.characters)
                 .autocorrectionDisabled().submitLabel(.go).onSubmit(lookup)
                 .onChange(of: code) { invite = nil }
@@ -532,12 +533,12 @@ struct JoinView: View {
                                 game.path = [.duel(invite.duelId)]
                             }
                         }
-                    } label: { ActionLabel(game.busy ? "Öppnar duellen …" : invite.yours ? "Öppna duellen" : "Anta utmaningen", "arrow.right") }
+                    } label: { ActionLabel(game.busy ? String(localized: "Öppnar duellen …") : invite.yours ? String(localized: "Öppna duellen") : String(localized: "Anta utmaningen"), "arrow.right") }
                 } else {
                     Text("Duellen är stängd.")
                 }
             } else {
-                Button(action: lookup) { ActionLabel(game.busy ? "Söker …" : "Hitta duellen", "magnifyingglass") }
+                Button(action: lookup) { ActionLabel(game.busy ? String(localized: "Söker …") : String(localized: "Hitta duellen"), "magnifyingglass") }
                     .disabled(inviteCode(code) == nil)
             }
         }.onAppear { if inviteCode(code) != nil { lookup() } }

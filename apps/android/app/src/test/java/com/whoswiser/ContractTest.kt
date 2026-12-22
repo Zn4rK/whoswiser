@@ -4,7 +4,7 @@ import kotlinx.serialization.json.*
 import org.junit.Assert.*
 import org.junit.Test
 
-class ContractTest {
+class ContractTest : SwedishTextTest() {
     @Test fun applicationIdMatchesPlayAndAppLinks() {
         assertEquals("com.eagerpatch.whoswiser", BuildConfig.APPLICATION_ID)
     }

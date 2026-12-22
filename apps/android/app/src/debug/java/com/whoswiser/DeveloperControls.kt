@@ -14,7 +14,7 @@ import androidx.compose.ui.unit.dp
 @Composable
 internal fun LocalAccountOption(game: Game) {
     if (game.canTestAccount) TextButton(onClick = game::linkLocalAccount, enabled = !game.busy) {
-        Text("Länka lokalt testkonto")
+        Text(txt(R.string.local_link))
     }
 }
 
@@ -24,15 +24,15 @@ internal fun ServerSettings(game: Game) {
     var url by remember { mutableStateOf(game.origin) }
     TextButton(onClick = { url = game.origin; open = true }) {
         Icon(Icons.Rounded.Settings, null, modifier = Modifier.size(16.dp))
-        Text("  Byt server")
+        Text(txt(R.string.switch_server))
     }
     if (open) AlertDialog(
         onDismissRequest = { open = false },
-        title = { Title("Spelserver", 24) },
+        title = { Title(txt(R.string.game_server), 24) },
         text = {
             Column(verticalArrangement = Arrangement.spacedBy(Space.item)) {
-                Copy("Ange en adress som både tv:n och mobilerna når. Varje server har sin egen profil.")
-                OutlinedTextField(url, { url = it }, singleLine = true, label = { Text("Adress utan /api") },
+                Copy(txt(R.string.enter_address))
+                OutlinedTextField(url, { url = it }, singleLine = true, label = { Text(txt(R.string.address)) },
                     shape = RoundedCornerShape(ShapeSize.field.dp),
                     keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Uri))
             }
@@ -40,9 +40,9 @@ internal fun ServerSettings(game: Game) {
         confirmButton = {
             val value = url.trim().trimEnd('/')
             TextButton(onClick = { open = false; game.switchServer(value) }, enabled = validOrigin(value) && !game.busy) {
-                Text("Använd")
+                Text(txt(R.string.use))
             }
         },
-        dismissButton = { TextButton(onClick = { open = false }) { Text("Avbryt") } },
+        dismissButton = { TextButton(onClick = { open = false }) { Text(txt(R.string.cancel)) } },
     )
 }

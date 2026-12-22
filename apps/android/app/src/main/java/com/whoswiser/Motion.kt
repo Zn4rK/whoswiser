@@ -217,9 +217,9 @@ internal fun Owl(
     // Keep consuming taps on the owl while it turns, even inside the Play card.
     val tap = if (interactive) Modifier.clickable(
         interactionSource = remember { MutableInteractionSource() }, indication = null,
-        enabled = enabled, role = Role.Button, onClickLabel = "Snurra",
+        enabled = enabled, role = Role.Button, onClickLabel = txt(R.string.spin),
         onClick = { spin = OwlSpin.request(spin) },
-    ).semantics { contentDescription = "Ugglan" } else Modifier
+    ).semantics { contentDescription = txt(R.string.owl) } else Modifier
     Box(modifier.size(side).then(tap), contentAlignment = Alignment.Center) {
         RigArt(
             R.drawable.owl, R.raw.owl_bin,

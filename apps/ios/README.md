@@ -5,6 +5,14 @@ för att skapa eller återuppta ett rum. Uppdatera äldre testbyggen innan du st
 
 SwiftUI för iPhone och iPad från iOS 17. Öppna `WhosWiser.xcodeproj` i Xcode 16.2 eller senare för lokal utveckling och välj schemat `WhosWiser`. Projektet hämtar [Google Cast för iOS](https://developers.google.com/cast/docs/ios_sender) via Swift Package Manager. Appens identifierare är `com.eagerpatch.whoswiser` och utvecklarteamet är Eagerpatch AB (`SRR7QG7L5Z`). Namnet i gränssnittet följer `CFBundleDisplayName`.
 
+## Svenska och engelska
+
+Appen följer iOS språkval. Under **Profil → Appens språk** öppnas appens inställningar i iOS. Där kan du välja svenska eller engelska om båda språken finns bland enhetens föredragna språk.
+
+**Profil → Frågornas språk** följer appen tills du väljer ett annat språk. Inställningen hör till enheten, även för gäster. Valet sparas i `questionLanguage` och skickas med HTTP-anrop och WebSocket-anslutningar i `X-Question-Language`. Ändringen hämtar nya genvägar till pågående omgångar och dagens quiz. I nya soffquiz väljer värdens frågespråk också tv:ns språk. AirPlay tar emot det språk som servern har sparat för rummet.
+
+Apptexter och kategorinamn finns i [svenska](WhosWiser/sv.lproj/Localizable.strings) och [engelska](WhosWiser/en.lproj/Localizable.strings) språkfiler. Kategorierna sorteras efter visningsnamn i ämneslistorna. Meddelanden, namn och frågetexter visas som de kommer från servern. Kategorier och svarsalternativ skickas alltid tillbaka med sina ursprungliga värden och index.
+
 ## Konton och gästspel
 
 Välj **Spela som gäst** för att spela Mot alla eller leda ett soffquiz. Dueller, vänner och chatt kräver ett konto. Du kan fortsätta med Apple eller Google direkt från välkomstvyn eller spara en gästprofil från **Profil**. Om du öppnar en duellinbjudan före inloggningen följer koden med. När du skapar ett nytt konto väljer du ett spelarnamn. Nästa gång loggar du in med samma leverantör. I profilen kan du logga ut eller bekräfta att kontot ska raderas.
@@ -73,7 +81,7 @@ Frågan ligger på en ljust smörgul panel. Svarsalternativen har samma färg ti
 
 ## Svar i duell och Mot alla
 
-**Mot alla** visar **Blandat** och appens svenska ämnen direkt. Spelhistoriken och en eventuell påbörjad blandad omgång hämtas i ett enda anrop till `GET /pool`. Ämnena behåller sina platser. Nya ämnen läggs sist och ämnen som saknas på servern blir inaktiva. Vid anslutningsfel kan du hämta historiken igen utan att lämna ämneslistan. När du trycker på ett ämne visas bilden och namnet direkt på den plats där frågans introduktion börjar. För **Blandat** visas spelläget tills servern har skickat frågans kategori. Du kan avbryta med krysset medan du väntar. Ett sent svar kan då inte öppna frågan på en annan skärm.
+**Mot alla** visar **Blandat** och appens ämnen direkt. Spelhistoriken och en eventuell påbörjad blandad omgång hämtas i ett enda anrop till `GET /pool`. Ämnena behåller sina platser. Nya ämnen läggs sist och ämnen som saknas på servern blir inaktiva. Vid anslutningsfel kan du hämta historiken igen utan att lämna ämneslistan. När du trycker på ett ämne visas bilden och namnet direkt på den plats där frågans introduktion börjar. För **Blandat** visas spelläget tills servern har skickat frågans kategori. Du kan avbryta med krysset medan du väntar. Ett sent svar kan då inte öppna frågan på en annan skärm.
 
 När servern har bekräftat svaret visas **Din svarstid** direkt under frågan, i sekunder med en decimal. Om tiden tog slut utelämnas svarstiden. En eventuell förklaring står under frågan. Svårighetsgrad, statistik och källänk följer efter svarsalternativen. **Nästa fråga** är alltid inom räckhåll längst ned, även när du rullar genom en längre förklaring. Facit ligger kvar tills nästa fråga kommer.
 

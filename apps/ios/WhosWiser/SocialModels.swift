@@ -31,6 +31,8 @@ struct Friend: Decodable, Identifiable {
     let relation: Relation
     var unread: Int
     let latest: String?
+    var latestDuel: Bool? = nil
+    var preview: String? { latestDuel == true ? String(localized: "Duellinbjudan") : latest }
     let at: Double
 }
 
@@ -43,10 +45,10 @@ enum ReportReason: String, CaseIterable {
 
     var title: String {
         switch self {
-        case .harassment: "Trakasserier eller hot"
-        case .spam: "Spam"
-        case .inappropriate: "Olämpligt innehåll"
-        case .other: "Annat"
+        case .harassment: String(localized: "Trakasserier eller hot")
+        case .spam: String(localized: "Spam")
+        case .inappropriate: String(localized: "Olämpligt innehåll")
+        case .other: String(localized: "Annat")
         }
     }
 }
@@ -58,8 +60,8 @@ struct ChatMessage: Decodable, Equatable, Identifiable {
     let duelCode: String?
 
     static func validation(_ text: String) -> String? {
-        if text.utf16.count > 500 { return "Skriv högst 500 tecken." }
-        if text.components(separatedBy: "\n").count > 5 { return "Skriv högst fem rader." }
+        if text.utf16.count > 500 { return String(localized: "Skriv högst 500 tecken.") }
+        if text.components(separatedBy: "\n").count > 5 { return String(localized: "Skriv högst fem rader.") }
         return nil
     }
 }

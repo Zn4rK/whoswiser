@@ -237,7 +237,7 @@ fun CTA(label: String, enabled: Boolean = true, action: () -> Unit) {
 fun Header(label: String, back: () -> Unit, end: @Composable RowScope.() -> Unit = {}) {
     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(Space.item), verticalAlignment = Alignment.CenterVertically) {
         IconButton(onClick = back, modifier = Modifier.surfaceFace(Color.White, CircleShape)) {
-            Icon(Icons.AutoMirrored.Rounded.ArrowBack, "Tillbaka", tint = Ink)
+            Icon(Icons.AutoMirrored.Rounded.ArrowBack, txt(R.string.back), tint = Ink)
         }
         Title(label, modifier = Modifier.weight(1f).semantics { heading() }, style = QuizType.topBar)
         end()
@@ -287,8 +287,8 @@ internal fun AnswerBadge(index: Int, mark: AnswerMark, size: Int = 36, animate: 
     }
     Box(Modifier.size(size.dp).then(if (animate) Modifier.answerMotion(mark) else Modifier).background(color, CircleShape), contentAlignment = Alignment.Center) {
         when (mark) {
-            AnswerMark.Right -> Icon(Icons.Rounded.Check, "Rätt", Modifier.size((size * .65f).dp), tint = Color.White)
-            AnswerMark.Wrong -> Icon(Icons.Rounded.Close, "Fel", Modifier.size((size * .65f).dp), tint = Color.White)
+            AnswerMark.Right -> Icon(Icons.Rounded.Check, txt(R.string.correct), Modifier.size((size * .65f).dp), tint = Color.White)
+            AnswerMark.Wrong -> Icon(Icons.Rounded.Close, txt(R.string.incorrect), Modifier.size((size * .65f).dp), tint = Color.White)
             AnswerMark.Locked -> Box(Modifier.size((size * .33f).dp).background(Ink, CircleShape))
             AnswerMark.None -> Title(('A' + index).toString(), size / 2, style = QuizType.label)
         }

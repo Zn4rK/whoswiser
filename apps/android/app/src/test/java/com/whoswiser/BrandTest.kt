@@ -7,7 +7,7 @@ import kotlinx.serialization.json.*
 import org.junit.Assert.*
 import org.junit.Test
 
-class BrandTest {
+class BrandTest : SwedishTextTest() {
     @Test fun antiAliasingTriesMultisamplingBeforeIncreasingTheBufferSize() {
         val attempts = mutableListOf<Int>()
         val mode = RigSampling.choose(360, 360) { attempts.add(it.samples); it.samples == 2 }

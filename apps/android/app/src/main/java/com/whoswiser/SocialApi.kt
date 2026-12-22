@@ -13,7 +13,7 @@ import java.util.UUID
 @Serializable
 internal data class Person(
     val id: String, val name: String, val relation: String, val unread: Int,
-    val latest: String? = null, val at: Long,
+    val latest: String? = null, val at: Long, val latestDuel: Boolean = false,
 )
 
 @Serializable
@@ -67,15 +67,15 @@ internal data class Outgoing(val text: String?, val nonce: String = UUID.randomU
 }
 
 internal fun socialError(e: Exception): String = when ((e as? ApiError)?.code) {
-    "account_required", "unauthorized" -> "Logga in igen för att öppna Vänner."
-    "bad_request" -> "Kontrollera uppgifterna och försök igen."
-    "not_found" -> "Koden eller spelaren är inte tillgänglig."
-    "social_conflict" -> "Kontrollera vänlistan. Du kan inte lägga till dig själv eller samma vän två gånger."
-    "social_limit" -> "Du har nått gränsen just nu. Försök igen lite senare."
-    "social_rules" -> "Godkänn spelreglerna först."
-    "social_suspended" -> "Ditt konto har inte tillgång till Vänner och chatt just nu."
-    "social_content" -> "Undvik länkar, mejladresser och telefonnummer i meddelanden och spelarnamn."
-    else -> "Ingen kontakt med Vänner. Försök igen."
+    "account_required", "unauthorized" -> txt(R.string.friends_sign_in)
+    "bad_request" -> txt(R.string.friends_bad_request)
+    "not_found" -> txt(R.string.unknown_player)
+    "social_conflict" -> txt(R.string.social_conflict)
+    "social_limit" -> txt(R.string.social_limit)
+    "social_rules" -> txt(R.string.social_rules)
+    "social_suspended" -> txt(R.string.social_suspended)
+    "social_content" -> txt(R.string.social_content)
+    else -> txt(R.string.friends_offline)
 }
 
 /** Bound to a single verified session. A later account cannot inherit an old pending request. */
@@ -118,7 +118,7 @@ internal class SocialApi(origin: String, private val bearer: String) {
     // No application heartbeat, messages or access tokens in the URL. Each connection starts with
     // a refresh because an invalidation can have been missed while the app was in the background.
     fun changes() = callbackFlow<Unit> {
-        val request = Request.Builder().url("$base/ws").header("Authorization", "Bearer $bearer").build()
+        val request = Request.Builder().url("$base/ws").header(QuestionLanguage.HEADER, QuestionLanguage.current).header("Authorization", "Bearer $bearer").build()
         val socket = liveClient.newWebSocket(request, object : WebSocketListener() {
             override fun onOpen(webSocket: WebSocket, response: Response) { trySend(Unit) }
             override fun onMessage(webSocket: WebSocket, text: String) {

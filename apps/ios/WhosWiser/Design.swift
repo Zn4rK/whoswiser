@@ -227,7 +227,7 @@ struct QuestionCounter: View {
             (Text("\(index + 1)").font(.scoreNumber(25 * scale)).foregroundColor(.ink)
              + Text(" / \(total)").font(.gameLabel(17 * scale)).foregroundColor(.muted))
                 .monospacedDigit().lineLimit(1).minimumScaleFactor(0.72)
-                .accessibilityLabel("Fråga \(index + 1) av \(total)")
+                .accessibilityLabel(Text("Fråga \(index + 1) av \(total)"))
                 .accessibilityIdentifier(room ? "room-progress" : "play-progress")
         }
     }
@@ -256,7 +256,7 @@ struct CountdownRing: View {
                     .rotationEffect(.degrees(-90))
                 Text("\(value.seconds)").font(.scoreNumber(size * 0.41)).monospacedDigit()
                     .foregroundStyle(value.seconds <= 5 ? accent : Color.ink)
-                    .accessibilityLabel(value.seconds == 1 ? "1 sekund kvar" : "\(value.seconds) sekunder kvar")
+                    .accessibilityLabel(value.seconds == 1 ? Text("1 sekund kvar") : Text("\(value.seconds) sekunder kvar"))
                     .accessibilityIdentifier("question-time")
             }
         }.frame(width: size, height: size)
@@ -488,7 +488,7 @@ struct VoterNames: View {
     var colored = false
     var mirrored = false
 
-    private func label(_ name: String) -> String { name == you ? "\(name) (du)" : name }
+    private func label(_ name: String) -> String { name == you ? String(localized: "\(name) (du)") : name }
 
     var body: some View {
         Group {
@@ -661,7 +661,7 @@ struct QuestionCategory: View {
     var body: some View {
         HStack(spacing: Space.compact * scale) {
             CategoryIcon(category: category, size: 27 * scale)
-            Text(category).lineLimit(2).minimumScaleFactor(0.82)
+            Text(CategoryArtwork.label(for: category)).lineLimit(2).minimumScaleFactor(0.82)
                 .multilineTextAlignment(.center).accessibilityIdentifier("room-category")
         }
         .font(.gameLabel(17 * scale)).foregroundStyle(Color.ink)
@@ -676,7 +676,7 @@ struct RetryView: View {
     var body: some View {
         VStack(spacing: Space.row) {
             Text("Kunde inte hämta spelet").font(.heading(17))
-            Button { Task { await action() } } label: { ActionLabel("Försök igen", "arrow.clockwise") }
+            Button { Task { await action() } } label: { ActionLabel(String(localized: "Försök igen"), "arrow.clockwise") }
         }.frame(maxWidth: .infinity).padding(Space.card)
     }
 }
@@ -704,7 +704,7 @@ struct MarkView: View {
                     .font(.system(size: 12, weight: .bold)).foregroundStyle(value.text)
             }
         }.frame(width: 22, height: 22)
-            .accessibilityLabel(value == .right ? "Rätt" : value == .wrong ? "Fel" : "Inget svar")
+            .accessibilityLabel(value == .right ? String(localized: "Rätt") : value == .wrong ? String(localized: "Fel") : String(localized: "Inget svar"))
     }
 }
 
@@ -826,7 +826,7 @@ struct RoomQR: View {
             .contentShape(Rectangle())
             .accessibilityElement(children: .ignore)
             .accessibilityAddTraits(.isImage)
-            .accessibilityLabel("QR-kod för rum \(code)")
+            .accessibilityLabel(Text("QR-kod för rum \(code)"))
             .accessibilityIdentifier("room-qr")
     }
 }

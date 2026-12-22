@@ -17,9 +17,9 @@ internal data class PlayerProgress(
     @Serializable
     data class Daily(val date: String, val ticket: Ticket, val completed: Boolean) {
         val detail get() = when {
-            completed -> "Klar · Visa resultat"
-            ticket.answered > 0 -> "Fortsätt · ${ticket.answered} av ${ticket.questionCount} svar"
-            else -> "${ticket.questionCount} frågor · Nytt quiz varje dag"
+            completed -> txt(R.string.daily_done)
+            ticket.answered > 0 -> txt(R.string.daily_resume, ticket.answered, ticket.questionCount)
+            else -> txt(R.string.daily_new, ticket.questionCount)
         }
     }
 
@@ -29,7 +29,7 @@ internal data class PlayerProgress(
     )
     @Serializable
     data class Rival(val id: String, val wins: Int, val draws: Int, val losses: Int) {
-        val detail get() = "Vinster $wins  ·  Oavgjorda $draws  ·  Förluster $losses"
+        val detail get() = txt(R.string.duel_record, wins, draws, losses)
     }
 
     companion object {

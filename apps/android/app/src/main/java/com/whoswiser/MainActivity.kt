@@ -42,6 +42,9 @@ class MainActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        txt = GameText(resources::getString)
+        QuestionLanguage.load(getSharedPreferences("settings", Context.MODE_PRIVATE))
+        game.languageChanged()
         // The canvas stays light even when Android switches to night mode.
         val lightBars = SystemBarStyle.light(scrim = TRANSPARENT, darkScrim = TRANSPARENT)
         enableEdgeToEdge(statusBarStyle = lightBars, navigationBarStyle = lightBars)
@@ -85,7 +88,7 @@ class MainActivity : AppCompatActivity() {
 
 fun Context.share(text: String) {
     val intent = Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, text)
-    startActivity(Intent.createChooser(intent, "Dela"))
+    startActivity(Intent.createChooser(intent, txt(R.string.share)))
 }
 
 private data class TabPositions(val play: ScrollState, val friends: LazyListState, val profile: ScrollState)
@@ -254,11 +257,11 @@ private fun Quiz(game: Game) {
                 // Skip the banner on quick Wi-Fi handoffs.
                 var visible by remember { mutableStateOf(false) }
                 LaunchedEffect(Unit) { delay(600L); visible = true }
-                if (visible) Snackbar(Modifier.align(Alignment.BottomCenter).padding(Space.item)) { Text("Försöker återansluta …") }
+                if (visible) Snackbar(Modifier.align(Alignment.BottomCenter).padding(Space.item)) { Text(txt(R.string.reconnecting)) }
             }
             game.error?.let { message ->
-                AlertDialog(onDismissRequest = game::clearError, title = { Title("Hoppsan!", 24) },
-                    text = { Copy(message) }, confirmButton = { TextButton(onClick = game::clearError) { Text("Okej") } })
+                AlertDialog(onDismissRequest = game::clearError, title = { Title(txt(R.string.oops), 24) },
+                    text = { Copy(message) }, confirmButton = { TextButton(onClick = game::clearError) { Text(txt(R.string.ok)) } })
             }
             if (game.existingAccount != null) AccountCollision(game)
         }

@@ -98,7 +98,7 @@ final class RoomCast: NSObject, ObservableObject, GCKSessionManagerListener {
             if manager.currentCastSession === session && manager.hasConnectedCastSession() {
                 ending = nil
                 state = .connected
-                error = "Kunde inte stoppa cast. Försök igen."
+                error = String(localized: "Kunde inte stoppa cast. Försök igen.")
             } else {
                 unbind()
                 state = .idle
@@ -139,7 +139,7 @@ final class RoomCast: NSObject, ObservableObject, GCKSessionManagerListener {
     private func reportSendFailure(for session: GCKCastSession) {
         DispatchQueue.main.async { [weak self, weak session] in
             guard let self, let session, self.isCurrent(session) else { return }
-            self.error = "Kunde inte visa rummet. Anslut igen eller prova skärmdubblering."
+            self.error = String(localized: "Kunde inte visa rummet. Anslut igen eller prova skärmdubblering.")
         }
     }
 
@@ -162,7 +162,7 @@ final class RoomCast: NSObject, ObservableObject, GCKSessionManagerListener {
         ending = self.session
         unbind()
         state = .idle
-        self.error = error == nil ? nil : "Anslutningen till tv:n bröts. Kontrollera tv:n."
+        self.error = error == nil ? nil : String(localized: "Anslutningen till tv:n bröts. Kontrollera tv:n.")
     }
 }
 

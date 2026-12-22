@@ -15,7 +15,7 @@ import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.unit.dp
 
 internal data class Feedback(val elapsedMs: Long?, val explanation: String?) {
-    val time = elapsedMs?.takeIf { it >= 0 }?.let { "Din svarstid · ${seconds(it)}" }
+    val time = elapsedMs?.takeIf { it >= 0 }?.let { txt(R.string.answer_time, seconds(it)) }
     val note = explanation?.trim()?.takeIf(String::isNotEmpty)
 }
 
@@ -74,7 +74,7 @@ internal fun AnswerFacts(
             if (hasStats || note != null || opponent != null) HorizontalDivider(color = Edge)
             val links = LocalUriHandler.current
             TextButton(onClick = { links.openUri(link.url) }, contentPadding = PaddingValues(0.dp)) {
-                Text(if (link.title.isBlank()) "Öppna källa" else "Källa · ${link.title}",
+                Text(if (link.title.isBlank()) txt(R.string.open_source) else txt(R.string.source_title, link.title),
                     color = Accent, style = QuizType.label, textDecoration = TextDecoration.Underline)
             }
         }

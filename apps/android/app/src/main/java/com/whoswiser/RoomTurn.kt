@@ -44,15 +44,15 @@ internal fun rememberRoomTurn(page: Screen.Host, q: Question): RoomTurn {
 
 @Composable
 internal fun RoomClock(turn: RoomTurn, room: Room) {
-    if (room.phase == "reveal") Verdict("${room.players.count { it.choice == room.correctChoice }} / ${room.players.size} rätt", Mist)
+    if (room.phase == "reveal") Verdict(txt(R.string.reveal_count, room.players.count { it.choice == room.correctChoice }, room.players.size), Mist)
     else Box(Modifier.graphicsLayer { alpha = turn.intro.value.reveal() }) {
         Countdown(turn.limit) { turn.remaining }
     }
 }
 
 internal fun Room.advanceLabel(loading: Boolean) = when {
-    phase == "lobby" -> if (loading) "Startar …" else "Starta quizet"
-    loading -> "Hämtar …"
-    index == total - 1 -> "Visa resultat"
-    else -> "Nästa fråga"
+    phase == "lobby" -> if (loading) txt(R.string.starting) else txt(R.string.start_quiz)
+    loading -> txt(R.string.loading)
+    index == total - 1 -> txt(R.string.see_results)
+    else -> txt(R.string.next_question)
 }

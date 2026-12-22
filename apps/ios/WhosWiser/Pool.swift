@@ -7,7 +7,7 @@ struct PoolView: View {
     @State private var revision = 0
 
     var body: some View {
-        Page(title: "Mot alla") {
+        Page(title: String(localized: "Mot alla")) {
             shelf(nil, counts: pool?.mixed).accessibilityIdentifier("mixed")
             if failed {
                 Button { revision += 1 } label: {
@@ -51,7 +51,7 @@ struct PoolView: View {
         return Button { game.startSet(category) } label: {
             if let category {
                 CategoryRow(category: category, side: side) {
-                    Text(category).font(.gameLabel(18))
+                    Text(CategoryArtwork.label(for: category)).font(.gameLabel(18))
                         .frame(maxWidth: .infinity, alignment: .leading)
                     // Reserve the same trailing space before and after the network response.
                     Group {
@@ -59,7 +59,7 @@ struct PoolView: View {
                             Text("–").accessibilityLabel("Inte tillgängligt just nu")
                         } else if let counts {
                             Text("\(counts.setsPlayed) / \(counts.setsTotal)").monospacedDigit()
-                                .accessibilityLabel("\(counts.setsPlayed) av \(counts.setsTotal) omgångar klara")
+                                .accessibilityLabel(String(localized: "\(counts.setsPlayed) av \(counts.setsTotal) omgångar klara"))
                         } else { RowIndicator() }
                     }
                     .frame(width: side == 36 ? 48 : 56, alignment: .trailing).lineLimit(1).minimumScaleFactor(0.8)
@@ -73,9 +73,9 @@ struct PoolView: View {
                         if unavailable {
                             Text("Inte tillgängligt just nu")
                         } else if let ticket = pool?.resumeMixed, ticket.answered > 0 {
-                            Text("Fortsätt · \(ticket.answered) av \(ticket.questionCount) besvarade")
+                            Text(String(localized: "Fortsätt · \(ticket.answered) av \(ticket.questionCount) besvarade"))
                         } else if let counts {
-                            Text("\(counts.setsPlayed) av \(counts.setsTotal) omgångar klara")
+                            Text(String(localized: "\(counts.setsPlayed) av \(counts.setsTotal) omgångar klara"))
                         } else {
                             Color.clear.frame(height: 20).accessibilityHidden(true)
                         }
@@ -111,7 +111,7 @@ struct ResultsView: View {
     }
 
     private func page(_ reader: ScrollViewProxy) -> some View {
-        Page(title: daily ? "Dagens utmaning" : "Resultat", badge: best ? "Personbästa" : nil, badgeIcon: "rosette") {
+        Page(title: daily ? String(localized: "Dagens utmaning") : String(localized: "Resultat"), badge: best ? String(localized: "Personbästa") : nil, badgeIcon: "rosette") {
             if let result {
                 RoundHero(result: result, daily: daily)
                 if daily {
@@ -122,7 +122,7 @@ struct ResultsView: View {
                 if result.players > 1 {
                     RoundComparison(result: result)
                 }
-                Button { game.path = [] } label: { ActionLabel("Till startsidan", "house.fill", .white) }
+                Button { game.path = [] } label: { ActionLabel(String(localized: "Till startsidan"), "house.fill", .white) }
             } else if failed { RetryView { await load() } }
             else { Label("Hämtar ditt resultat …", systemImage: "trophy").font(.gameBody) }
         }
@@ -138,7 +138,7 @@ struct ResultsView: View {
             if hasNext {
                 Button { game.startSet(result.category) } label: {
                     HStack(spacing: Space.compact) {
-                        Text(daily ? "Spela Mot alla" : "Spela igen").font(.primaryAction)
+                        Text(daily ? String(localized: "Spela Mot alla") : String(localized: "Spela igen")).font(.primaryAction)
                         Image(systemName: daily ? "arrow.right" : "arrow.clockwise")
                             .font(.system(size: 16, weight: .semibold)).accessibilityHidden(true)
                     }
@@ -181,25 +181,25 @@ private struct RoundHero: View {
     var body: some View {
         HStack(spacing: Space.detail) {
             VStack(alignment: .leading, spacing: Space.detail) {
-                let subject = result.category ?? "Blandat"
-                Text(daily ? subject : "\(subject) · Omgång \(result.number)")
+                let subject = CategoryArtwork.label(for: result.category ?? "Blandat")
+                Text(daily ? subject : String(localized: "\(subject) · Omgång \(result.number)"))
                     .font(.gameLabel(16)).fixedSize(horizontal: false, vertical: true)
                 HStack(alignment: .firstTextBaseline, spacing: Space.compact) {
                     CountedScore(value: result.score).font(.scoreNumber(48))
-                    Text("av \(result.questions.count) rätt").font(.heading(23))
+                    Text(String(localized: "av \(result.questions.count) rätt")).font(.heading(23))
                 }
                 .lineLimit(1).minimumScaleFactor(0.72)
                 .accessibilityElement(children: .ignore)
-                .accessibilityLabel("\(result.score) av \(result.questions.count) rätt")
+                .accessibilityLabel(String(localized: "\(result.score) av \(result.questions.count) rätt"))
                 .accessibilityIdentifier("review-score")
                 HStack(spacing: 5) {
                     Image(systemName: "timer").font(.system(size: 15, weight: .medium))
                         .accessibilityHidden(true)
                     Text(seconds(result.timeMs)).monospacedDigit()
-                        .accessibilityLabel("Total tid \(seconds(result.timeMs))")
+                        .accessibilityLabel(String(localized: "Total tid \(seconds(result.timeMs))"))
                     if result.players > 1 {
                         Text("·").accessibilityHidden(true)
-                        Text("Plats \(result.rank) av \(result.players)")
+                        Text(String(localized: "Plats \(result.rank) av \(result.players)"))
                     }
                 }
                 .font(.gameLabel(15)).fixedSize(horizontal: false, vertical: true)
@@ -234,15 +234,15 @@ private struct RoundReview: View {
                         HStack(spacing: 6) {
                             Image(systemName: missedOnly ? "checkmark" : "line.3.horizontal.decrease")
                                 .font(.system(size: 14, weight: .semibold)).frame(width: 16)
-                            Text("Missade \(missed.count)").font(.gameLabel(16))
+                            Text(String(localized: "Missade \(missed.count)")).font(.gameLabel(16))
                         }
                         .foregroundStyle(missedOnly ? Color.white : .accentPlum)
                         .padding(.horizontal, Space.item).padding(.vertical, Space.compact)
                         .background(missedOnly ? Color.accentPlum : .selectedTab, in: Capsule())
                         .frame(minHeight: Layout.target).contentShape(Rectangle())
                     }
-                    .accessibilityLabel("\(missed.count) missade")
-                    .accessibilityHint(missedOnly ? "Visa hela facit" : "Visa bara missade frågor")
+                    .accessibilityLabel(String(localized: "\(missed.count) missade"))
+                    .accessibilityHint(missedOnly ? String(localized: "Visa hela facit") : String(localized: "Visa bara missade frågor"))
                     .accessibilityAddTraits(missedOnly ? .isSelected : [])
                     .accessibilityIdentifier("review-filter")
                 }
@@ -283,8 +283,8 @@ private struct ReviewCard: View {
                     withAnimation(motion) { expanded.toggle() }
                 } label: { summary }
                 .buttonStyle(.plain)
-                .accessibilityValue(expanded ? "Detaljer visas" : "Detaljer dolda")
-                .accessibilityHint(expanded ? "Dölj detaljer" : "Visa detaljer")
+                .accessibilityValue(expanded ? String(localized: "Detaljer visas") : String(localized: "Detaljer dolda"))
+                .accessibilityHint(expanded ? String(localized: "Dölj detaljer") : String(localized: "Visa detaljer"))
                 .accessibilityIdentifier("review-question-\(number)")
                 if expanded {
                     details.id(detailsID).transition(.opacity)
@@ -307,16 +307,16 @@ private struct ReviewCard: View {
         VStack(alignment: .leading, spacing: Space.compact) {
             HStack(spacing: Space.compact) {
                 CategoryIcon(category: subject, size: 28, press: press)
-                Text("\(number) · \(subject)").font(.gameLabel(15))
+                Text("\(number) · \(CategoryArtwork.label(for: subject))").font(.gameLabel(15))
                     .frame(maxWidth: .infinity, alignment: .leading)
                     .fixedSize(horizontal: false, vertical: true)
-                    .accessibilityLabel("Fråga \(number), \(subject)")
+                    .accessibilityLabel(String(localized: "Fråga \(number), \(CategoryArtwork.label(for: subject))"))
                 if let time = entry.answerTime {
                     HStack(spacing: Space.detail) {
                         Image(systemName: "timer").font(.system(size: 14, weight: .medium))
                             .accessibilityHidden(true)
                         Text(time).font(.gameLabel(15)).monospacedDigit()
-                            .accessibilityLabel("Din svarstid \(time)")
+                            .accessibilityLabel(String(localized: "Din svarstid \(time)"))
                     }.fixedSize()
                 }
                 if hasDetails {
@@ -345,7 +345,7 @@ private struct ReviewCard: View {
                 .fixedSize(horizontal: false, vertical: true)
         }
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel(mark == .right ? "Rätt svar, \(text)" : entry.yourAnswer == nil ? text : "Du svarade \(text)")
+        .accessibilityLabel(mark == .right ? String(localized: "Rätt svar, \(text)") : entry.yourAnswer == nil ? text : String(localized: "Du svarade \(text)"))
     }
 
     private var details: some View {
@@ -357,7 +357,7 @@ private struct ReviewCard: View {
                     .accessibilityIdentifier("review-explanation-\(number)")
             }
             if compare {
-                Label("\(percent(entry.correctShare)) svarade rätt", systemImage: "person.2.fill")
+                Label(String(localized: "\(percent(entry.correctShare)) svarade rätt"), systemImage: "person.2.fill")
                     .font(.gameLabel(15)).foregroundStyle(Color.muted)
                     .accessibilityIdentifier("review-share-\(number)")
             }
@@ -382,7 +382,7 @@ private struct RoundComparison: View {
         VStack(alignment: .leading, spacing: Space.item) {
             Text("Så gick det för alla").font(.sectionHeading).accessibilityAddTraits(.isHeader)
             if let p = result.percentile {
-                Text("Du slog \(Int(p.rounded())) % av de andra spelarna.").font(.gameBody)
+                Text(String(localized: "Du slog \(Int(p.rounded())) % av de andra spelarna.")).font(.gameBody)
             }
             HStack(alignment: .bottom, spacing: 5) {
                 let maximum = max(result.distribution.max() ?? 1, 1)
@@ -400,7 +400,7 @@ private struct RoundComparison: View {
                     }
                     .foregroundStyle(mine ? Color.accentPlum : .muted)
                     .accessibilityElement(children: .ignore)
-                    .accessibilityLabel("\(i) rätt, \(count) spelare\(mine ? ", ditt resultat" : "")")
+                    .accessibilityLabel(String(localized: "\(i) rätt, \(count) spelare\(mine ? String(localized: ", ditt resultat") : "")"))
                 }
             }.padding(.top, Space.compact)
             Text("Antal rätt").font(.gameCaption).foregroundStyle(Color.muted)

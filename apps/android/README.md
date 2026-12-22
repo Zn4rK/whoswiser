@@ -9,6 +9,14 @@ Applikations-id för Google Play och Android App Links är `com.eagerpatch.whosw
 
 När systemets animationer är avstängda ligger ugglan och stjärnorna stilla och konfettin uteblir. Ett svar är alltid spelbart så snart serverns klocka tillåter det.
 
+## Språk
+
+Gränssnittet följer telefonens språk med engelska som reservspråk. Välj **Appens språk** på välkomstskärmen eller i **Profil** för att byta mellan svenska, engelska och systemets språk. AppCompat sparar valet även på Android 8–12.
+
+**Profil → Frågornas språk** följer appens språk tills du själv väljer svenska eller engelska. Ett tidigare val av frågespråk sparas. Välj **Som appen** för att följa gränssnittet igen. Frågor, svar och förklaringar hämtas från Workern med `X-Question-Language`. Kategoriernas svenska namn används i anropen oavsett visningsspråk.
+
+Texterna finns i `app/src/main/res/values/strings.xml` och `values-sv/strings.xml`. Testet `LanguageTest` kontrollerar att nycklar och formatargument stämmer samt att kategorierna följer `questions/taxonomy.json`.
+
 ## Bygg och kör lokalt
 
 Öppna `apps/android` i Android Studio med JDK 17 eller 21 och Android SDK 36. Ange sökvägen till SDK med `ANDROID_HOME` eller i `local.properties`. Från repots rot, kör `npm ci`, `npm run build` och `npm run dev:worker`. Kör följande i en annan terminal.

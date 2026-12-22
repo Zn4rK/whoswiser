@@ -140,7 +140,7 @@ final class Social {
                     let reply: Confirmation = try await api.post("friends/\(id)/report", body)
                     guard active else { return }
                     guard reply.ok else { throw Failure("network") }
-                    notice = SocialNotice(title: "Anmälan skickad", message: "Tack för att du hjälper oss att hålla spelet tryggt.")
+                    notice = SocialNotice(title: String(localized: "Anmälan skickad"), message: String(localized: "Tack för att du hjälper oss att hålla spelet tryggt."))
                     return
                 }
                 guard active else { return }
@@ -151,7 +151,7 @@ final class Social {
                 let description = explain(error)
                 guard active else { return }
                 let code = (error as? Failure)?.code ?? "network"
-                notice = SocialNotice(title: "Det gick inte", message: description, retry: code == "network" ? command : nil)
+                notice = SocialNotice(title: String(localized: "Det gick inte"), message: description, retry: code == "network" ? command : nil)
                 if ["social_conflict", "social_rules", "social_suspended", "not_found"].contains(code) { await refresh() }
             }
         }
@@ -222,16 +222,16 @@ final class Social {
         switch (error as? Failure)?.code {
         case "unauthorized":
             if active { unauthorized() }
-            return "Logga in igen."
-        case "account_required": return "Logga in för att använda Vänner."
-        case "social_rules": return "Du behöver först godkänna reglerna för Vänner."
-        case "social_suspended": return "Ditt konto har inte tillgång till Vänner och chatt."
-        case "social_content": return "Ändra texten. Undvik länkar, kontaktuppgifter och olämpligt innehåll."
-        case "social_conflict": return "Kontrollera vänlistan och koden. Du kan inte lägga till dig själv eller samma vän två gånger."
-        case "social_limit": return "Du har nått gränsen just nu. Försök igen senare."
-        case "not_found": return "Spelaren eller meddelandet är inte tillgängligt. Kontrollera vänkoden."
-        case "bad_request": return "Kontrollera uppgifterna och försök igen."
-        default: return "Kunde inte nå spelet. Kontrollera anslutningen."
+            return String(localized: "Logga in igen.")
+        case "account_required": return String(localized: "Logga in för att använda Vänner.")
+        case "social_rules": return String(localized: "Du behöver först godkänna reglerna för Vänner.")
+        case "social_suspended": return String(localized: "Ditt konto har inte tillgång till Vänner och chatt.")
+        case "social_content": return String(localized: "Ändra texten. Undvik länkar, kontaktuppgifter och olämpligt innehåll.")
+        case "social_conflict": return String(localized: "Kontrollera vänlistan och koden. Du kan inte lägga till dig själv eller samma vän två gånger.")
+        case "social_limit": return String(localized: "Du har nått gränsen just nu. Försök igen senare.")
+        case "not_found": return String(localized: "Spelaren eller meddelandet är inte tillgängligt. Kontrollera vänkoden.")
+        case "bad_request": return String(localized: "Kontrollera uppgifterna och försök igen.")
+        default: return String(localized: "Kunde inte nå spelet. Kontrollera anslutningen.")
         }
     }
 

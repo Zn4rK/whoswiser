@@ -69,14 +69,14 @@ fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
         Column(Modifier.fillMaxSize(), verticalArrangement = Arrangement.spacedBy(spacing),
             horizontalAlignment = Alignment.CenterHorizontally) {
             if (q != null && turn != null) {
-                QuestionHeader(room.index + 1, room.total, close, "Tillbaka till värdvyn", leading = {
+                QuestionHeader(room.index + 1, room.total, close, txt(R.string.host_view), leading = {
                     if (cancelInHeader) CancelQuiz(game, room, mirrored = true)
                 }) { RoomClock(turn, room) }
             } else {
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(spacing)) {
                     IconButton(onClick = close, modifier = Modifier.surfaceFace(Color.White, CircleShape)) {
-                        Icon(Icons.Rounded.Close, "Tillbaka till värdvyn", tint = Ink)
+                        Icon(Icons.Rounded.Close, txt(R.string.host_view), tint = Ink)
                     }
                     Wordmark(Modifier.weight(1f))
                     Tag(room.code, Ink, Mint)
@@ -89,7 +89,7 @@ fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
                 }
                 "finished" -> {
                     Board(room, wide)
-                    StageButton("Spela igen", !game.busy) { game.replay(room) }
+                    StageButton(txt(R.string.play_again), !game.busy) { game.replay(room) }
                 }
                 else -> if (q != null && turn != null) {
                     if (showAnswers && room.phase == "reveal") {
@@ -98,7 +98,7 @@ fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
                         Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()),
                             verticalArrangement = Arrangement.spacedBy(Space.item)) {
                             room.correctChoice?.let { index ->
-                                FitText("Rätt svar · ${q.options[index]}", Modifier.fillMaxWidth(), 24, Good, TextAlign.Start)
+                                FitText(txt(R.string.correct_option, q.options[index]), Modifier.fillMaxWidth(), 24, Good, TextAlign.Start)
                             }
                             UnansweredVoters(room, shared = true)
                             if (wide) {
@@ -117,14 +117,14 @@ fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
                         if (!cancelInHeader) CancelQuiz(game, room, mirrored = true)
                         if (room.phase == "reveal") {
                             if (wide && cancelInHeader) {
-                                val leaders = room.players.take(2).joinToString("    ") { "${it.name}  ${it.score} p" }
+                                val leaders = room.players.take(2).joinToString("    ") { txt(R.string.leader_score, it.name, it.score) }
                                 FitText(leaders, Modifier.weight(1f), 19, Ink, TextAlign.Start, style = QuizType.metadata)
                             }
                             FilledTonalButton(onClick = { showAnswers = !showAnswers },
                                 border = faceBorder(Mist),
                                 modifier = if (wide && cancelInHeader) Modifier.width(137.dp) else Modifier.weight(1f),
                                 contentPadding = PaddingValues(horizontal = Space.tight)) {
-                                FitText(if (showAnswers) "Visa frågan" else "Allas svar",
+                                FitText(if (showAnswers) txt(R.string.show_question) else txt(R.string.everyone_answers),
                                     Modifier.fillMaxWidth().heightIn(max = 36.dp), 16, style = QuizType.action)
                             }
                             StageButton(room.advanceLabel(game.advancing), !game.busy,
@@ -132,11 +132,11 @@ fun Presentation(game: Game, page: Screen.Host, close: () -> Unit) {
                         } else {
                             val prompt = when {
                                 !room.playing -> ""
-                                room.choice != null -> "Värdens svar är låst  ·  "
-                                page.pendingChoice != null -> if (game.busy) "Skickar …  ·  " else "Tryck på samma svar igen  ·  "
-                                else -> "Värden kan också svara  ·  "
+                                room.choice != null -> txt(R.string.host_locked)
+                                page.pendingChoice != null -> if (game.busy) txt(R.string.busy_prompt) else txt(R.string.retry_prompt)
+                                else -> txt(R.string.host_prompt)
                             }
-                            FitText("$prompt${room.answered} av ${room.players.size} har svarat",
+                            FitText(txt(R.string.answer_progress, prompt, room.answered, room.players.size),
                                 Modifier.fillMaxSize().then(turn.reveal()), 21, style = QuizType.metadata)
                         }
                     }
@@ -179,9 +179,9 @@ private fun Party(room: Room, guest: String, wide: Boolean) {
                 val side = minOf(maxWidth, maxHeight, 248.dp)
                 Owl(side)
             }
-            FitText(if (guests.isEmpty()) "Samla gänget!" else "${room.players.size} i soffan",
+            FitText(if (guests.isEmpty()) txt(R.string.gather) else txt(R.string.couch_count, room.players.size),
                 Modifier.fillMaxWidth().heightIn(max = 70.dp), if (wide) 40 else 32)
-            if (guests.isEmpty()) FitText("Svara i mobilen",
+            if (guests.isEmpty()) FitText(txt(R.string.use_phone),
                 Modifier.heightIn(max = 62.dp), 21, Accent, style = QuizType.body)
             else Box(Modifier.fillMaxWidth().heightIn(max = 62.dp)) {
                 MirroredNames(guests, big = true, onColor = false, lobby = true)
@@ -196,7 +196,7 @@ private fun Party(room: Room, guest: String, wide: Boolean) {
             val showCode = maxHeight >= 276.dp
             Column(Modifier.fillMaxSize(), horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.spacedBy(Space.item)) {
-                if (showInstruction) FitText("Skanna för att spela", Modifier.fillMaxWidth().heightIn(max = 42.dp), 26)
+                if (showInstruction) FitText(txt(R.string.scan_play), Modifier.fillMaxWidth().heightIn(max = 42.dp), 26)
                 BoxWithConstraints(Modifier.weight(1f).fillMaxWidth(), contentAlignment = Alignment.Center) {
                     Qr(guest, minOf(maxWidth, maxHeight))
                 }

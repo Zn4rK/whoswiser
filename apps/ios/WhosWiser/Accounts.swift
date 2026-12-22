@@ -203,7 +203,7 @@ struct DemoSignIn: View {
                     Text(issue).font(.gameCaption).foregroundStyle(Color(rgb: 0xA12243))
                 }
                 Button(action: submit) {
-                    ActionLabel(game.busy ? "Loggar in …" : "Logga in på demokontot", "arrow.right")
+                    ActionLabel(game.busy ? String(localized: "Loggar in …") : String(localized: "Logga in på demokontot"), "arrow.right")
                 }.disabled(!ready).accessibilityIdentifier("demo-submit")
             }
             .padding(Space.page).foregroundStyle(Color.ink).buttonStyle(Press())
@@ -224,8 +224,8 @@ struct DemoSignIn: View {
                 dismiss()
             } catch {
                 issue = (error as? Failure)?.code == "auth_failed"
-                    ? "Kontrollera användarnamnet och lösenordet för demokontot."
-                    : "Kunde inte nå demomiljön. Försök igen."
+                    ? String(localized: "Kontrollera användarnamnet och lösenordet för demokontot.")
+                    : String(localized: "Kunde inte nå demomiljön. Försök igen.")
             }
         }
     }
@@ -348,15 +348,15 @@ struct AccountPanel: View {
     @State private var expanded = false
 
     private var provider: Provider? { game.player?.provider }
-    private var deleteLabel: String { provider == nil ? "Radera gästprofil" : "Radera konto" }
-    private var guestNotice: String { game.tokens?.savedGuest == nil ? "" : " Du återgår till din tidigare gästprofil." }
+    private var deleteLabel: String { provider == nil ? String(localized: "Radera gästprofil") : String(localized: "Radera konto") }
+    private var guestNotice: String { game.tokens?.savedGuest == nil ? "" : String(localized: " Du återgår till din tidigare gästprofil.") }
 
     var body: some View {
         VStack(alignment: .leading, spacing: Space.item) {
             Button { expanded.toggle() } label: {
                 HStack(spacing: Space.item) {
                     Image(systemName: "person").foregroundStyle(Color.accentPlum)
-                    Text(provider == nil ? "Konto och inloggning" : "Kontoinställningar")
+                    Text(provider == nil ? String(localized: "Konto och inloggning") : String(localized: "Kontoinställningar"))
                         .font(.questionText(17))
                     Spacer(minLength: 0)
                     Image(systemName: expanded ? "chevron.up" : "chevron.down")
@@ -364,19 +364,18 @@ struct AccountPanel: View {
                 }
                 .frame(maxWidth: .infinity, minHeight: Layout.target).contentShape(Rectangle())
             }
-            .accessibilityValue(expanded ? "Öppen" : "Stängd")
+            .accessibilityValue(expanded ? String(localized: "Öppen") : String(localized: "Stängd"))
             .accessibilityIdentifier("profile-account")
             if expanded {
                 if provider == .review {
                     Text("Demokonto · Separat spelmiljö").font(.gameBody).foregroundStyle(Color.muted)
                 } else if let provider {
-                    Text("Inloggad med \(provider.title)").font(.gameBody).foregroundStyle(Color.muted)
+                    Text(String(localized: "Inloggad med \(provider.title)")).font(.gameBody).foregroundStyle(Color.muted)
                 } else {
                     Text("Logga in för att spela dueller, chatta med vänner och behålla dina poäng när du byter mobil.")
                         .font(.gameBody).lineSpacing(2).foregroundStyle(Color.muted)
                     ProviderChoices()
                 }
-                QuestionLanguagePicker()
                 GameplayAudioToggle()
                 Divider()
                 if provider != nil {
@@ -403,13 +402,13 @@ struct AccountPanel: View {
             Button("Avbryt", role: .cancel) {}
             Button("Logga ut", role: .destructive) { game.endSession(delete: false) }
         } message: {
-            Text("Du kan logga in igen med samma konto." + guestNotice)
+            Text(String(localized: "Du kan logga in igen med samma konto.") + guestNotice)
         }
         .alert(deleteLabel + "?", isPresented: $deleting) {
             Button("Avbryt", role: .cancel) {}
             Button("Radera", role: .destructive) { game.endSession(delete: true) }
         } message: {
-            Text("Din profil och dina resultat i Who’s Wiser? tas bort permanent. Det går inte att ångra." + guestNotice)
+            Text(String(localized: "Din profil och dina resultat i Who’s Wiser? tas bort permanent. Det går inte att ångra.") + guestNotice)
         }
     }
 }
@@ -417,10 +416,10 @@ struct AccountPanel: View {
 struct HelpLinks: View {
     var body: some View {
         HStack(spacing: Space.row) {
-            Link(destination: URL(string: "https://whoswiser.com/integritet")!) {
+            Link(destination: AppLanguage.webPage("integritet")) {
                 Text("Integritetspolicy").frame(minHeight: Layout.target).contentShape(Rectangle())
             }.accessibilityIdentifier("privacy-policy")
-            Link(destination: URL(string: "https://whoswiser.com/support")!) {
+            Link(destination: AppLanguage.webPage("support")) {
                 Text("Hjälp och support").frame(minHeight: Layout.target).contentShape(Rectangle())
             }.accessibilityIdentifier("help-support")
         }
@@ -444,16 +443,16 @@ struct AccountGate: View {
     }
 
     var body: some View {
-        Page(title: intent == .friends ? "Vänner" : "Duell", root: game.activeTab == .friends) {
-            FeatureHeading(title: intent == .friends ? "Vänner kräver konto" : "Dueller kräver konto",
+        Page(title: intent == .friends ? String(localized: "Vänner") : String(localized: "Duell"), root: game.activeTab == .friends) {
+            FeatureHeading(title: intent == .friends ? String(localized: "Vänner kräver konto") : String(localized: "Dueller kräver konto"),
                            icon: illustration,
                            color: intent == .friends ? .lavender : .sea)
             VStack(alignment: .leading, spacing: Space.row) {
-                Text(intent == .friends ? "Logga in för att lägga till vänner, chatta och utmana varandra." :
-                        "Logga in för att utmana vänner och fortsätta spela på en annan enhet.")
+                Text(intent == .friends ? String(localized: "Logga in för att lägga till vänner, chatta och utmana varandra.") :
+                        String(localized: "Logga in för att utmana vänner och fortsätta spela på en annan enhet."))
                     .font(.gameBody).lineSpacing(2).foregroundStyle(Color.muted)
                 if case .join(let code) = intent, !code.isEmpty {
-                    Text("Din duellkod är \(code)").font(.gameLabel(17)).foregroundStyle(Color.accentPlum)
+                    Text(String(localized: "Din duellkod är \(code)")).font(.gameLabel(17)).foregroundStyle(Color.accentPlum)
                 }
                 ProviderChoices()
             }
@@ -476,18 +475,36 @@ struct AccountGate: View {
 }
 
 struct QuestionLanguagePicker: View {
-    @AppStorage(QuestionLanguage.key) private var language = QuestionLanguage.standard
+    @Environment(Game.self) private var game
+    @AppStorage(QuestionLanguage.key) private var language = QuestionLanguage.automatic
     @State private var languages = QuestionLanguage.builtIn
 
     var body: some View {
         VStack(alignment: .leading, spacing: Space.item) {
+            Link(destination: URL(string: UIApplication.openSettingsURLString)!) {
+                HStack {
+                    Label("Appens språk", systemImage: "globe").font(.gameLabel(17))
+                    Spacer()
+                    Text(AppLanguage.current == .sv ? "Svenska" : "English").font(.gameText(16))
+                    Image(systemName: "arrow.up.right").font(.system(size: 16, weight: .semibold))
+                }
+                .frame(minHeight: Layout.target).contentShape(Rectangle())
+            }
+            .accessibilityIdentifier("app-language")
+            Divider()
             Text("Frågornas språk").font(.gameLabel(16))
             Picker("Frågornas språk", selection: $language) {
+                Text("Som appen").tag(QuestionLanguage.automatic)
                 ForEach(languages) { Text($0.name).tag($0.id) }
             }
             .pickerStyle(.segmented).labelsHidden()
             .accessibilityIdentifier("question-language")
+            Text("Du och din motståndare kan läsa samma fråga på olika språk. I Soffquiz väljer värden språket på tv:n.")
+                .font(.gameCaption).foregroundStyle(Color.muted)
+                .fixedSize(horizontal: false, vertical: true)
         }
+        .padding(.horizontal, Space.row).padding(.vertical, Space.item).panel(radius: Layout.buttonRadius)
+        .onChange(of: language) { game.changeQuestionLanguage() }
         .task {
             if let list: [QuestionLanguage] = try? await API(token: nil).get("languages"), !list.isEmpty { languages = list }
         }

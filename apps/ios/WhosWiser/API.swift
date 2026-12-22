@@ -20,7 +20,7 @@ enum Settings {
     static var isLoopback: Bool { ["127.0.0.1", "localhost", "::1"].contains(origin.host) }
 }
 
-/// The language of questions, answers and explanations. The rest of the app stays in Swedish.
+/// Follow the app language until a player explicitly chooses a different question language.
 /// The Worker picks the text per player, so opponents can read the same question in different languages.
 struct QuestionLanguage: Decodable, Hashable, Identifiable {
     let id: String
@@ -28,10 +28,13 @@ struct QuestionLanguage: Decodable, Hashable, Identifiable {
 
     static let key = "questionLanguage"
     static let header = "X-Question-Language"
-    static let standard = "sv"
+    static let automatic = ""
     /// Shown until the Worker's own list has loaded, or when it can't be reached.
     static let builtIn = [QuestionLanguage(id: "sv", name: "Svenska"), QuestionLanguage(id: "en", name: "English")]
-    static var current: String { UserDefaults.standard.string(forKey: key) ?? standard }
+    static var current: String {
+        let saved = UserDefaults.standard.string(forKey: key) ?? automatic
+        return saved == automatic ? AppLanguage.current.rawValue : saved
+    }
 }
 
 struct Failure: LocalizedError {
@@ -39,22 +42,22 @@ struct Failure: LocalizedError {
     init(_ code: String) { self.code = code }
     var errorDescription: String? {
         switch code {
-        case "app_required": "Uppdatera appen för att leda soffquizet."
-        case "unauthorized": "Din spelsession har gått ut. Logga in igen."
-        case "account_required": "Logga in med Apple eller Google för att spela dueller."
-        case "account_exists": "Du har redan ett konto med den inloggningen. Din gästprofil finns kvar."
-        case "auth_unavailable": "Den här inloggningen är inte tillgänglig än."
-        case "auth_failed": "Inloggningen kunde inte slutföras. Försök igen."
-        case "not_found": "Spelet hittades inte. Kontrollera koden."
-        case "duel_full": "Duellen är redan full."
-        case "duel_finished": "Den här duellen är avslutad."
-        case "not_your_turn": "Det är inte din tur just nu."
-        case "set_finished": "Du har spelat alla omgångar här!"
-        case "invalid_category": "Det här ämnet är inte tillgängligt just nu."
-        case "no_open_question", "wrong_question": "Frågan är redan stängd."
-        case "bad_request": "Kontrollera uppgifterna och försök igen."
-        case "keychain": "Kunde inte spara spelaren på din enhet."
-        default: "Kunde inte nå spelet. Kontrollera anslutningen och försök igen."
+        case "app_required": String(localized: "Uppdatera appen för att leda soffquizet.")
+        case "unauthorized": String(localized: "Din spelsession har gått ut. Logga in igen.")
+        case "account_required": String(localized: "Logga in med Apple eller Google för att spela dueller.")
+        case "account_exists": String(localized: "Du har redan ett konto med den inloggningen. Din gästprofil finns kvar.")
+        case "auth_unavailable": String(localized: "Den här inloggningen är inte tillgänglig än.")
+        case "auth_failed": String(localized: "Inloggningen kunde inte slutföras. Försök igen.")
+        case "not_found": String(localized: "Spelet hittades inte. Kontrollera koden.")
+        case "duel_full": String(localized: "Duellen är redan full.")
+        case "duel_finished": String(localized: "Den här duellen är avslutad.")
+        case "not_your_turn": String(localized: "Det är inte din tur just nu.")
+        case "set_finished": String(localized: "Du har spelat alla omgångar här!")
+        case "invalid_category": String(localized: "Det här ämnet är inte tillgängligt just nu.")
+        case "no_open_question", "wrong_question": String(localized: "Frågan är redan stängd.")
+        case "bad_request": String(localized: "Kontrollera uppgifterna och försök igen.")
+        case "keychain": String(localized: "Kunde inte spara spelaren på din enhet.")
+        default: String(localized: "Kunde inte nå spelet. Kontrollera anslutningen och försök igen.")
         }
     }
 }
@@ -218,6 +221,7 @@ struct API {
         var request = URLRequest(url: url, timeoutInterval: 12)
         request.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization")
         request.setValue("ios", forHTTPHeaderField: "X-WhosWiser-Client")
+        request.setValue(QuestionLanguage.current, forHTTPHeaderField: QuestionLanguage.header)
         return network.webSocketTask(with: request)
     }
 

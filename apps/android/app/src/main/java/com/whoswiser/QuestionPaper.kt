@@ -110,7 +110,7 @@ private fun CardStack() {
     }
 }
 
-internal fun questionLabel(current: Int, total: Int) = "Fråga $current av $total"
+internal fun questionLabel(current: Int, total: Int) = txt(R.string.question_number, current, total)
 
 @Composable
 private fun QuestionCount(current: Int, total: Int) {
@@ -150,7 +150,7 @@ internal fun secondsLeft(remaining: Long) = (remaining.coerceAtLeast(0L) + 999L)
 @Composable
 internal fun Countdown(limit: Long, remaining: () -> Long) {
     val seconds by remember(limit, remaining) { derivedStateOf { secondsLeft(remaining().coerceAtMost(limit)) } }
-    Box(Modifier.size(48.dp).clearAndSetSemantics { contentDescription = "$seconds sekunder kvar" },
+    Box(Modifier.size(48.dp).clearAndSetSemantics { contentDescription = if (seconds == 1L) txt(R.string.second_left) else txt(R.string.seconds_left, seconds) },
         contentAlignment = Alignment.Center) {
         Canvas(Modifier.fillMaxSize()) {
             val width = 4.dp.toPx()

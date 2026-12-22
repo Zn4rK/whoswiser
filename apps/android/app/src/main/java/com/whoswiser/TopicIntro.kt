@@ -119,8 +119,8 @@ internal fun CategoryOpening(pick: CategoryPick, dismiss: () -> Unit) {
         }
         if (slow) Column(Modifier.align(Alignment.BottomCenter).padding(Space.group),
             horizontalAlignment = Alignment.CenterHorizontally) {
-            Copy("Väntar på frågan. Tiden kan ha börjat gå.", centered = true, size = 15)
-            TextButton(onClick = dismiss) { Text("Tillbaka") }
+            Copy(txt(R.string.wait_question), centered = true, size = 15)
+            TextButton(onClick = dismiss) { Text(txt(R.string.back)) }
         }
     }
 }
@@ -210,7 +210,8 @@ internal fun MovingTopic(
     originTop: Dp = 116.dp, large: Boolean = false, pick: CategoryPick? = null,
 ) {
     val category = q?.category ?: requireNotNull(pick).category
-    val topic = q?.let { distinctTopic(category, it.topic) }
+    val label = topicName(category)
+    val topic = q?.let { distinctTopic(label, it.topic) }
     val swapping by remember(intro) { derivedStateOf { intro.value.swap < 1f } }
     val outgoing = pick?.category?.takeIf { it != category && swapping }
     val words = remember(topic) { topic?.split(Regex("\\s+")).orEmpty() }
@@ -221,13 +222,13 @@ internal fun MovingTopic(
             TopicIcon(name, icon) {
                 if (pick?.category == name) intro.value.pose else intro.value.questionPose
             }
-            Text(name, style = QuizType.category, color = if (topic == null && pick == null) Ink else Muted,
+            Text(topicName(name), style = QuizType.category, color = if (topic == null && pick == null) Ink else Muted,
                 fontSize = if (large) 19.sp else 15.sp, textAlign = TextAlign.Start)
         }
     }
     Layout(modifier = modifier.fillMaxWidth().clearAndSetSemantics {
         heading()
-        contentDescription = if (topic == null) category else "$category, $topic"
+        contentDescription = if (topic == null) label else "$label, $topic"
     }, content = {
         CategoryLabel(category)
         if (topic != null) TopicChevron(large)

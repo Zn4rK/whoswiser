@@ -121,12 +121,12 @@ internal class Social(
         }
     }
 
-    fun agree() = action("Du har godkänt spelreglerna.") { install(api.agree()) }
+    fun agree() = action(txt(R.string.rules_accepted)) { install(api.agree()) }
 
     fun request(input: String, onSent: () -> Unit = {}) {
         val code = friendCode(input) ?: return
         if (board?.agreed != true) return
-        action("Vänförfrågan skickad.") {
+        action(txt(R.string.request_sent)) {
             install(api.request(code))
             onSent()
         }
@@ -137,12 +137,12 @@ internal class Social(
         if (current.people.none { it.id == person.id && it.relation == person.relation }) return
         if (move == "accept" && !current.agreed) return
         val success = when (move) {
-            "accept" -> "Ni är vänner!"
-            "decline" -> "Förfrågan avböjd."
-            "cancel" -> "Förfrågan återkallad."
-            "remove" -> "Vänskapen är borttagen."
-            "block" -> "Spelaren är blockerad."
-            "unblock" -> "Blockeringen är hävd."
+            "accept" -> txt(R.string.friends_now)
+            "decline" -> txt(R.string.declined)
+            "cancel" -> txt(R.string.withdrawn)
+            "remove" -> txt(R.string.removed)
+            "block" -> txt(R.string.blocked_notice)
+            "unblock" -> txt(R.string.unblocked)
             else -> return
         }
         action(success) { install(api.action(person.id, move)) }
@@ -150,7 +150,7 @@ internal class Social(
 
     fun report(person: Person, message: ChatMessage?, reason: String) {
         if (person.id == viewer || (message != null && message.sender != person.id)) return
-        action("Tack. Din anmälan har skickats för granskning.") {
+        action(txt(R.string.report_sent)) {
             if (!api.report(person.id, message?.id, reason)) throw IOException()
         }
     }

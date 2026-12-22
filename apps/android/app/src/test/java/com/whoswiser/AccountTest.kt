@@ -5,7 +5,7 @@ import kotlinx.serialization.json.jsonPrimitive
 import org.junit.Assert.*
 import org.junit.Test
 
-class AccountTest {
+class AccountTest : SwedishTextTest() {
     private val origin = "https://whoswiser.com"
     private val state = "r".repeat(43)
     private val code = "_".repeat(43)

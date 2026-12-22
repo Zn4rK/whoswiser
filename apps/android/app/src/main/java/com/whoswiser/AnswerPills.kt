@@ -42,7 +42,7 @@ internal fun UnansweredVoters(room: Room, shared: Boolean = false) {
     val voters = room.votersFor(null, shared)
     if (voters.isEmpty()) return
     Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(Space.tight)) {
-        Text("Inget svar", color = Muted, style = QuizType.label)
+        Text(txt(R.string.no_answer), color = Muted, style = QuizType.label)
         VoterPills(voters)
     }
 }

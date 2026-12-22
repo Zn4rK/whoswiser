@@ -23,7 +23,7 @@ internal fun GameplayAudioToggle() {
         on = it
         settings.edit().putBoolean("cues", it).apply()
     }, verticalAlignment = Alignment.CenterVertically) {
-        Title("Ljud i Mot alla och dueller", 16, modifier = Modifier.weight(1f), style = QuizType.label)
+        Title(txt(R.string.game_audio), 16, modifier = Modifier.weight(1f), style = QuizType.label)
         Switch(checked = on, onCheckedChange = null)
     }
 }

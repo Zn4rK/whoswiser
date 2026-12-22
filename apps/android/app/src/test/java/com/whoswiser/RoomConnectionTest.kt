@@ -12,7 +12,7 @@ import okhttp3.mockwebserver.MockWebServer
 import org.junit.Assert.*
 import org.junit.Test
 
-class RoomConnectionTest {
+class RoomConnectionTest : SwedishTextTest() {
     private val lobby = Room("ABC234", "lobby", -1, 2, listOf(Player("Agnes", 0)),
         0, null, null, 1000, you = "Agnes", game = 2)
     private val asking = lobby.copy(phase = "question", index = 0, question =

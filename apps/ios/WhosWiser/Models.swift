@@ -1,5 +1,25 @@
 import Foundation
 
+/// iOS resolves the preferred app language, including the per-app setting.
+/// A TV can use the room language independently of the phone’s interface.
+enum AppLanguage: String {
+    case sv, en
+    static let current = AppLanguage(rawValue: Bundle.main.preferredLocalizations.first ?? "") ?? .sv
+    var locale: Locale { Locale(identifier: self == .sv ? "sv_SE" : "en_GB") }
+
+    private final class ResourceMarker {}
+    private static let resources = Dictionary(uniqueKeysWithValues: [sv, en].map { language in
+        let path = Bundle(for: ResourceMarker.self).path(forResource: language.rawValue, ofType: "lproj")
+        return (language, path.flatMap(Bundle.init(path:)) ?? .main)
+    })
+    var bundle: Bundle { Self.resources[self] ?? .main }
+
+    static func webPage(_ path: String) -> URL {
+        URL(string: "https://whoswiser.com")!.appending(path: path)
+            .appending(queryItems: [URLQueryItem(name: "lang", value: current.rawValue)])
+    }
+}
+
 // Wire types follow packages/shared/src/contract.ts. Scores and winners use the player's seat.
 struct Player: Decodable {
     let id, name: String
@@ -50,13 +70,13 @@ struct Duel: Decodable, Identifiable {
     var mine: Bool { action == .play || action == .pick }
     var statusLine: String {
         switch action {
-        case .pick, .play: "Din tur"
-        case .wait: opponent == nil ? "Väntar på en vän" : "Väntar på svar"
+        case .pick, .play: String(localized: "Din tur")
+        case .wait: opponent == nil ? String(localized: "Väntar på en vän") : String(localized: "Väntar på svar")
         case .done:
             switch winner {
-            case .draw: "Oavgjort"
-            case .seat(let n): n == you ? "Du vann!" : "\(opponent ?? "Din vän") vann"
-            case nil: "Ingen gick med"
+            case .draw: String(localized: "Oavgjort")
+            case .seat(let n): n == you ? String(localized: "Du vann!") : String(localized: "\(opponent ?? String(localized: "Din vän")) vann")
+            case nil: String(localized: "Ingen gick med")
             }
         }
     }
@@ -124,9 +144,9 @@ struct PlayerProgress: Decodable {
         let completed: Bool
         let ticket: PoolNext.Ticket
         var detail: String {
-            if completed { return "Klar · Visa resultat" }
-            if ticket.answered > 0 { return "Fortsätt · \(ticket.answered) av \(ticket.questionCount) svar" }
-            return "\(ticket.questionCount) frågor · Nytt quiz varje dag"
+            if completed { return String(localized: "Klar · Visa resultat") }
+            if ticket.answered > 0 { return String(localized: "Fortsätt · \(ticket.answered) av \(ticket.questionCount) svar") }
+            return String(localized: "\(ticket.questionCount) frågor · Nytt quiz varje dag")
         }
     }
     struct Best: Decodable {
@@ -138,7 +158,7 @@ struct PlayerProgress: Decodable {
     struct Rival: Decodable {
         let id: String
         let wins, draws, losses: Int
-        var detail: String { "Vinster \(wins)  ·  Oavgjorda \(draws)  ·  Förluster \(losses)" }
+        var detail: String { String(localized: "Vinster \(wins)  ·  Oavgjorda \(draws)  ·  Förluster \(losses)") }
     }
     static func untilTomorrow(now: Date = .now) -> TimeInterval {
         var calendar = Calendar(identifier: .gregorian)
@@ -200,8 +220,8 @@ struct Standing: Decodable {
         // does not imply a timeout.
         var mistake: String? {
             guard you == .wrong else { return nil }
-            if timedOut == true { return "Tiden gick ut" }
-            return yourAnswer ?? "Fel svar"
+            if timedOut == true { return String(localized: "Tiden gick ut") }
+            return yourAnswer ?? String(localized: "Fel svar")
         }
 
         var answerTime: String? {
@@ -238,7 +258,7 @@ struct Profile: Decodable {
         let skill, avgMs: Double
         let percentile: Double?
         var record: String {
-            answered == 0 ? "Nytt för dig" : "\(percent(Double(correct) / Double(answered))) rätt • \(answered) svar"
+            answered == 0 ? String(localized: "Nytt för dig") : String(localized: "\(percent(Double(correct) / Double(answered))) rätt • \(answered) svar")
         }
     }
     struct Tally: Decodable { let answered, correct: Int }
@@ -255,14 +275,21 @@ struct Room: Decodable {
         let kind: String
         let names: [String]
         let value: Int
-        var title: String { kind == "fastest" ? "Snabbast på knappen" : "Kvällens skräll" }
-        var detail: String {
-            if kind == "fastest" {
-                return String(format: "%.2f s", locale: Locale(identifier: "sv_SE"), Double(value) / 1000)
-            }
-            return value == 1 ? "Ensam rätt 1 gång" : "Ensam rätt \(value) gånger"
+        func title(in language: AppLanguage) -> String {
+            kind == "fastest" ? String(localized: "Snabbast på knappen", bundle: language.bundle)
+                : String(localized: "Kvällens skräll", bundle: language.bundle)
         }
-        var winners: String { names.count > 2 ? "\(names.count) delar priset" : names.joined(separator: " & ") }
+        func detail(in language: AppLanguage) -> String {
+            if kind == "fastest" {
+                return String(format: "%.2f s", locale: language.locale, Double(value) / 1000)
+            }
+            return value == 1 ? String(localized: "Ensam rätt 1 gång", bundle: language.bundle)
+                : String(localized: "Ensam rätt \(value) gånger", bundle: language.bundle)
+        }
+        func winners(in language: AppLanguage) -> String {
+            names.count > 2 ? String(localized: "\(names.count) delar priset", bundle: language.bundle)
+                : names.joined(separator: " & ")
+        }
     }
     struct Guest: Decodable { let name: String; let score: Int; let choice: Int? }
     struct Voting: Decodable {
@@ -273,17 +300,26 @@ struct Room: Decodable {
         let leaders: [Leader]
         let voters, maxCount: Int
         let mine: Ballot?
-        var summary: String {
-            leaders.isEmpty ? "Blandat" : leaders.prefix(3).map { "\($0.category) (\($0.votes))" }.joined(separator: " · ")
+        var summary: String { summary(in: .current) }
+        func summary(in language: AppLanguage) -> String {
+            if leaders.isEmpty { return CategoryArtwork.label(for: "Blandat", language: language) }
+            return leaders.prefix(3).map {
+                "\(CategoryArtwork.label(for: $0.category, language: language)) (\($0.votes))"
+            }.joined(separator: " · ")
         }
     }
     struct Details: Decodable {
         let explanation: String?
         let source: Verdict.Source?
         let difficulty: String?
-        var level: String? {
-            guard let difficulty else { return nil }
-            return ["easy": "Lätt", "medium": "Medel", "hard": "Svår"][difficulty]
+        var level: String? { level(in: .current) }
+        func level(in language: AppLanguage) -> String? {
+            switch difficulty {
+            case "easy": String(localized: "Lätt", bundle: language.bundle)
+            case "medium": String(localized: "Medel", bundle: language.bundle)
+            case "hard": String(localized: "Svår", bundle: language.bundle)
+            default: nil
+            }
         }
     }
     let code: String
@@ -302,6 +338,8 @@ struct Room: Decodable {
     let voting: Voting?
     let serverNow: Double
     var awards: [Award]? = nil
+    var language: String? = nil
+    var boardLanguage: AppLanguage { language.flatMap(AppLanguage.init(rawValue:)) ?? .current }
 
     /// Never infer personal time from the public clock or from a pending tap.
     var answerTime: Double? {
@@ -328,13 +366,15 @@ struct Room: Decodable {
                     question: hasQuestion ? question : nil, correctChoice: revealed ? correctChoice : nil,
                     you: nil, choice: nil, yourAnswerCorrect: nil, yourElapsedMs: nil, details: revealed ? details : nil,
                     voting: phase == .lobby ? ballot : nil, serverNow: serverNow,
-                    awards: phase == .finished ? awards : nil)
+                    awards: phase == .finished ? awards : nil, language: language)
     }
 
     /// Scores arrive in descending order. Equal scores share a place on both displays.
-    var winnerTitle: String {
-        guard let first = players.first else { return "Quizet är slut!" }
-        return players.dropFirst().first?.score == first.score ? "Delad seger!" : "\(first.name) vinner!"
+    func winnerTitle(in language: AppLanguage) -> String {
+        guard let first = players.first else { return String(localized: "Quizet är slut!", bundle: language.bundle) }
+        return players.dropFirst().first?.score == first.score
+            ? String(localized: "Delad seger!", bundle: language.bundle)
+            : String(localized: "\(first.name) vinner!", bundle: language.bundle)
     }
 
     func rank(at index: Int) -> Int {
@@ -343,10 +383,14 @@ struct Room: Decodable {
     }
 
     var myScore: Int { players.first { $0.name == you }?.score ?? 0 }
-    var questionCount: String { total == 1 ? "1 fråga" : "\(total) frågor" }
+    var questionCount: String { questionCount(in: .current) }
+    func questionCount(in language: AppLanguage) -> String {
+        total == 1 ? String(localized: "1 fråga", bundle: language.bundle)
+            : String(localized: "\(total) frågor", bundle: language.bundle)
+    }
     func advanceTitle(pending: Bool) -> String {
-        if pending { return phase == .lobby ? "Startar …" : "Hämtar …" }
-        return phase == .lobby ? "Starta quizet" : index + 1 == total ? "Visa resultat" : "Nästa fråga"
+        if pending { return phase == .lobby ? String(localized: "Startar …") : String(localized: "Hämtar …") }
+        return phase == .lobby ? String(localized: "Starta quizet") : index + 1 == total ? String(localized: "Visa resultat") : String(localized: "Nästa fråga")
     }
     var numberCorrect: Int { players.filter { $0.choice != nil && $0.choice == correctChoice }.count }
     func names(for choice: Int?) -> [String] {
@@ -357,13 +401,15 @@ struct Room: Decodable {
 
     func answerText(for guest: Guest) -> String {
         guard let choice = guest.choice, let question, question.options.indices.contains(choice) else {
-            return "Inget svar"
+            return String(localized: "Inget svar")
         }
         return "\(["A","B","C","D"][choice]) · \(question.options[choice])"
     }
 }
 
-func percent(_ share: Double) -> String { "\(Int((share * 100).rounded())) %" }
+func percent(_ share: Double) -> String {
+    share.formatted(.percent.locale(AppLanguage.current.locale).precision(.fractionLength(0)))
+}
 func seconds(_ ms: Double) -> String {
-    (ms / 1000).formatted(.number.locale(Locale(identifier: "sv_SE")).precision(.fractionLength(1))) + " s"
+    (ms / 1000).formatted(.number.locale(AppLanguage.current.locale).precision(.fractionLength(1))) + " s"
 }

@@ -80,14 +80,27 @@ final class RoomDisplayTests: XCTestCase {
                            mine: .init(categories: ["Djur"], count: 7)), serverNow: 3000)
     }
 
+    func testAirPlayUsesTheRoomLanguageAndKeepsNamesAndIds() throws {
+        var lobby = host(.lobby)
+        lobby.language = "en"
+        let snapshot = lobby.publicDisplay
+        XCTAssertEqual(snapshot.boardLanguage, .en)
+        XCTAssertEqual(snapshot.voting?.summary(in: snapshot.boardLanguage), "Music (2)")
+        XCTAssertEqual(snapshot.voting?.leaders.first?.category, "Musik")
+        XCTAssertEqual(snapshot.questionCount(in: .en), "7 questions")
+        XCTAssertEqual(host(.finished).winnerTitle(in: .en), "Alex wins!")
+        XCTAssertEqual(host(.finished).winnerTitle(in: .sv), "Alex vinner!")
+        XCTAssertEqual(host(.reveal).details?.level(in: .en), "Easy")
+    }
+
     func testRoomAwardsAreOnlyPublicAtTheEnd() {
         for phase in [Room.Phase.lobby, .question, .reveal, .finished] {
             var room = host(phase)
             room.awards = [.init(kind: "fastest", names: ["Alex", "Mira"], value: 1234)]
             let shown = room.publicDisplay.awards
             if phase == .finished {
-                XCTAssertEqual(shown?.first?.winners, "Alex & Mira")
-                XCTAssertEqual(shown?.first?.detail, "1,23 s")
+                XCTAssertEqual(shown?.first?.winners(in: .sv), "Alex & Mira")
+                XCTAssertEqual(shown?.first?.detail(in: .sv), "1,23 s")
             } else {
                 XCTAssertNil(shown)
             }
@@ -100,11 +113,11 @@ final class RoomDisplayTests: XCTestCase {
             .init(name: "Noel", score: 3, choice: nil)
         ])
         for board in [room, room.publicDisplay] {
-            XCTAssertEqual(board.winnerTitle, "Delad seger!")
+            XCTAssertEqual(board.winnerTitle(in: .sv), "Delad seger!")
             XCTAssertEqual(board.players.indices.map { board.rank(at: $0) }, [1, 1, 3])
         }
-        XCTAssertEqual(host(.finished).winnerTitle, "Alex vinner!")
-        XCTAssertEqual(host(.finished, players: []).winnerTitle, "Quizet är slut!")
+        XCTAssertEqual(host(.finished).winnerTitle(in: .sv), "Alex vinner!")
+        XCTAssertEqual(host(.finished, players: []).winnerTitle(in: .sv), "Quizet är slut!")
     }
 
     func testOnlyAConfirmedPersonalAnswerHasATime() throws {
@@ -112,7 +125,7 @@ final class RoomDisplayTests: XCTestCase {
         XCTAssertEqual(host(.reveal).answerTime, 1410)
         XCTAssertNil(host(.lobby).answerTime)
         XCTAssertNil(host(.finished).answerTime)
-        XCTAssertEqual(seconds(1410), "1,4 s")
+        XCTAssertEqual(seconds(1410), AppLanguage.current == .sv ? "1,4 s" : "1.4 s")
         let fields = """
         {"code":"ABC234","phase":"question","index":0,"total":4,"answered":1,"players":[],
          "serverNow":3000,"you":"Mira","choice":1,"yourAnswerCorrect":false}
@@ -137,7 +150,7 @@ final class RoomDisplayTests: XCTestCase {
             if phase == .lobby {
                 let tally = try XCTUnwrap(tv.voting)
                 XCTAssertEqual(tally.voters, 3)
-                XCTAssertEqual(tally.summary, "Musik (2)")
+                XCTAssertEqual(tally.summary(in: .sv), "Musik (2)")
             } else {
                 XCTAssertNil(tv.voting)
             }

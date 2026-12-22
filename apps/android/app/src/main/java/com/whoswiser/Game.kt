@@ -73,6 +73,19 @@ class Game(app: Application) : AndroidViewModel(app) {
     private val api = Api(app)
     internal val answerRuns = AnswerRuns()
     private var cachedPool: Pool? = null
+    private var questionLanguage = QuestionLanguage.current
+
+    // Counts, resume tickets and which sets can be played depend on the language.
+    // Keep an active timed question and its answer order intact across a locale change.
+    internal fun languageChanged() {
+        if (questionLanguage == QuestionLanguage.current) return
+        questionLanguage = QuestionLanguage.current
+        progressRequest++
+        progress = null
+        cachedPool = null
+        if (screen is Screen.Browse) show(Screen.Browse(null))
+    }
+
     internal var progress by mutableStateOf<PlayerProgress?>(null)
         private set
     internal var progressFailed by mutableStateOf(false)
@@ -272,10 +285,10 @@ class Game(app: Application) : AndroidViewModel(app) {
                 error = e.message
             } catch (_: IOException) {
                 ensureActive()
-                error = "Ingen kontakt med servern. Kontrollera anslutningen och försök igen."
+                error = txt(R.string.connection_failed)
             } catch (_: SerializationException) {
                 ensureActive()
-                error = "Servern skickade ett okänt svar."
+                error = txt(R.string.invalid_response)
             } finally {
                 // A dismissed request may finish after a new pick started.
                 if (isActive) {
@@ -343,7 +356,7 @@ class Game(app: Application) : AndroidViewModel(app) {
         if (!browserOpen) return
         browserOpen = false
         cancelLogin()
-        if (unavailable) error = "Det går inte att öppna webbläsaren på enheten."
+        if (unavailable) error = txt(R.string.browser_missing)
     }
 
     private suspend fun acceptBrowserResult(result: BrowserResult) {
@@ -594,7 +607,7 @@ class Game(app: Application) : AndroidViewModel(app) {
         val plan = api.call<Plan>("pool/next", openRequest(category))
         val ticket = plan.ticket
         if (ticket == null) {
-            error = "Du har spelat alla omgångar här!"
+            error = txt(R.string.pool_finished)
             return@perform
         }
         try {
@@ -679,9 +692,9 @@ class Game(app: Application) : AndroidViewModel(app) {
                 finish(api.call<Report>("reports", body), null)
             } catch (e: IOException) {
                 if (e is ApiError && e.code == "unauthorized") throw e
-                finish(null, "Rapporten kunde inte skickas. Kontrollera anslutningen och försök igen.")
+                finish(null, txt(R.string.report_failed))
             } catch (_: SerializationException) {
-                finish(null, "Vi kunde inte bekräfta rapporten. Försök igen.")
+                finish(null, txt(R.string.report_unconfirmed))
             }
         }
     }
@@ -734,7 +747,7 @@ class Game(app: Application) : AndroidViewModel(app) {
             if (hosting(code)) {
                 api.room = null
                 show(Screen.Home)
-                error = if (e.code == "not_found") "Rummet har stängts." else e.message
+                error = if (e.code == "not_found") txt(R.string.room_closed) else e.message
             }
         } finally {
             if (roomConnection === link) roomConnection = null
@@ -786,7 +799,7 @@ class Game(app: Application) : AndroidViewModel(app) {
             })) saved()
         } catch (e: ApiError) {
             if (e.code != "bad_request" || nickname == null) throw e
-            error = "Namnet gick inte att använda. Prova ett annat namn."
+            error = txt(R.string.invalid_name)
         }
     }
 

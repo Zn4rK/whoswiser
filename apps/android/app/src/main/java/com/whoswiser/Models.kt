@@ -17,10 +17,10 @@ import kotlinx.serialization.json.JsonPrimitive
     val other get() = players.getOrNull(1 - you)?.name
     val score get() = "${scores[you]} – ${scores[1 - you]}"
     val verdict get() = when (winner?.content) {
-        "draw" -> "Oavgjort!"
-        you.toString() -> "Du vann!"
-        "0", "1" -> "$other vann"
-        else -> "Duellen är slut"
+        "draw" -> txt(R.string.draw)
+        you.toString() -> txt(R.string.victory)
+        "0", "1" -> txt(R.string.won, other)
+        else -> txt(R.string.duel_over)
     }
 }
 
@@ -49,8 +49,8 @@ import kotlinx.serialization.json.JsonPrimitive
     val mixed: Shelf, val categories: List<Shelf>, val resumeMixed: Ticket? = null,
 ) {
     val mixedStatus get() = resumeMixed?.takeIf { it.answered > 0 }?.let {
-        "Fortsätt · ${it.answered} av ${it.questionCount} besvarade"
-    } ?: "${mixed.setsPlayed} av ${mixed.setsTotal} omgångar klara"
+        txt(R.string.resume_mixed, it.answered, it.questionCount)
+    } ?: txt(R.string.rounds_done, mixed.setsPlayed, mixed.setsTotal)
 }
 
 // Keep local rows in place as counts arrive. Additional server categories follow the bundled rows.
@@ -74,8 +74,8 @@ internal class PoolChoices(private val overview: Pool?) {
 ) {
     val mistake get() = when {
         you == "right" -> null
-        timedOut -> "Tiden gick ut"
-        else -> yourAnswer?.takeIf { it.isNotBlank() } ?: "Fel svar"
+        timedOut -> txt(R.string.timeout)
+        else -> yourAnswer?.takeIf { it.isNotBlank() } ?: txt(R.string.wrong)
     }
     val time get() = elapsedMs?.takeIf { !timedOut && it >= 0 }?.let(::seconds)
     val note get() = explanation?.trim()?.takeIf(String::isNotEmpty)
@@ -102,16 +102,16 @@ internal class PoolChoices(private val overview: Pool?) {
 )
 @Serializable data class Player(val name: String, val score: Int, val choice: Int? = null)
 @Serializable data class RoomAward(val kind: String, val names: List<String>, val value: Int) {
-    val title get() = if (kind == "fastest") "Snabbast på knappen" else "Kvällens skräll"
-    val winners get() = if (names.size > 2) "${names.size} delar priset" else names.joinToString(" & ")
+    val title get() = if (kind == "fastest") txt(R.string.fastest) else txt(R.string.upset)
+    val winners get() = if (names.size > 2) txt(R.string.shared_award, names.size) else names.joinToString(" & ")
     val detail get() = when {
-        kind == "fastest" -> String.format(swedish, "%.2f s", value / 1000.0)
-        value == 1 -> "Ensam rätt 1 gång"
-        else -> "Ensam rätt $value gånger"
+        kind == "fastest" -> String.format(gameLocale, "%.2f s", value / 1000.0)
+        value == 1 -> txt(R.string.alone_once)
+        else -> txt(R.string.alone_often, value)
     }
 }
 internal data class AnswerVoter(val name: String, val mine: Boolean = false) {
-    val label get() = if (mine) "$name (du)" else name
+    val label get() = if (mine) txt(R.string.player_you, name) else name
 }
 internal const val MIXED = "Blandat"
 
@@ -121,7 +121,7 @@ internal const val MIXED = "Blandat"
     val categories: List<String>, val counts: List<Int>, val maxCount: Int,
     val leaders: List<Leader>, val voters: Int, val mine: RoomVote? = null,
 ) {
-    val summary get() = leaders.take(3).joinToString(" · ") { "${it.category} (${it.votes})" }.ifEmpty { MIXED }
+    val summary get() = leaders.take(3).joinToString(" · ") { "${topicName(it.category)} (${it.votes})" }.ifEmpty { topicName(MIXED) }
     fun validCount(input: String) = input.isEmpty() || input.toIntOrNull()?.let { it in 1..maxCount } == true
 }
 
@@ -139,9 +139,9 @@ internal fun List<String>.toggleCategory(name: String): List<String> = when {
 }
 
 internal fun difficultyLabel(difficulty: String?) = when (difficulty) {
-    "easy" -> "Lätt"
-    "medium" -> "Medel"
-    "hard" -> "Svår"
+    "easy" -> txt(R.string.easy)
+    "medium" -> txt(R.string.medium)
+    "hard" -> txt(R.string.hard)
     else -> null
 }
 
@@ -153,10 +153,10 @@ internal fun difficultyLabel(difficulty: String?) = when (difficulty) {
     val awards: List<RoomAward> = emptyList(),
     val yourElapsedMs: Long? = null,
 ) {
-    val questionCount get() = if (total == 1) "1 fråga" else "$total frågor"
+    val questionCount get() = if (total == 1) txt(R.string.one_question) else txt(R.string.questions, total)
     val winnerTitle: String get() {
-        val first = players.firstOrNull() ?: return "Quizet är slut!"
-        return if (players.getOrNull(1)?.score == first.score) "Delad seger!" else "${first.name} vinner!"
+        val first = players.firstOrNull() ?: return txt(R.string.quiz_over)
+        return if (players.getOrNull(1)?.score == first.score) txt(R.string.tied) else txt(R.string.wins, first.name)
     }
     fun rank(player: Player) = players.indexOfFirst { it.score == player.score } + 1
     fun sameTurn(other: Room) = code == other.code && game == other.game && index == other.index
@@ -178,7 +178,7 @@ internal fun difficultyLabel(difficulty: String?) = when (difficulty) {
 
     val tally: String? get() {
         if (phase != "reveal" || correctChoice == null) return null
-        return "${players.count { it.choice == correctChoice }} av ${players.size} svarade rätt"
+        return txt(R.string.tally, players.count { it.choice == correctChoice }, players.size)
     }
 
     /** A locked personal answer alone is never permission to show the other players' picks. */
@@ -194,9 +194,9 @@ internal fun difficultyLabel(difficulty: String?) = when (difficulty) {
 
     fun playerAnswer(player: Player): String? {
         if (phase != "reveal" || correctChoice == null) return null
-        val choice = player.choice ?: return "Inget svar"
+        val choice = player.choice ?: return txt(R.string.no_answer)
         val option = question?.options?.getOrNull(choice) ?: return null
-        val mark = if (choice == correctChoice) "Rätt" else "Fel"
+        val mark = if (choice == correctChoice) txt(R.string.correct) else txt(R.string.incorrect)
         return "$mark · ${'A' + choice} · $option"
     }
 

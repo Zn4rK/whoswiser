@@ -162,7 +162,7 @@ struct PlayView: View {
                                         failedAnswer = false
                                         submission = UUID()
                                     } label: {
-                                        ActionLabel("Skicka svaret igen", "arrow.clockwise")
+                                        ActionLabel(String(localized: "Skicka svaret igen"), "arrow.clockwise")
                                     }
                                 }
                                 if let result { details(result) }
@@ -216,14 +216,14 @@ struct PlayView: View {
     @ViewBuilder private func status(_ q: Question) -> some View {
         if let result {
             let verdict: Mark? = result.timedOut ? nil : result.correct ? .right : .wrong
-            Text(result.correct ? "Rätt!" : result.timedOut ? "Tiden är ute" : "Fel svar")
+            Text(result.correct ? String(localized: "Rätt!") : result.timedOut ? String(localized: "Tiden är ute") : String(localized: "Fel svar"))
                 .font(.heading(16)).lineLimit(result.timedOut ? 2 : 1)
                 .multilineTextAlignment(.center).minimumScaleFactor(0.78)
                 .frame(maxWidth: 56, minHeight: 46)
                 .verdictBadge(verdict, streak: receipt?.count ?? 0)
                 .accessibilityElement(children: .combine).accessibilityIdentifier("verdict")
         } else if locked {
-            Text(failedAnswer ? "Avbrott" : choice == nil ? "Tiden är ute" : "Svar valt")
+            Text(failedAnswer ? String(localized: "Avbrott") : choice == nil ? String(localized: "Tiden är ute") : String(localized: "Svar valt"))
                 .font(.gameLabel(15)).lineLimit(2).minimumScaleFactor(0.78)
                 .multilineTextAlignment(.center).foregroundStyle(Color.muted)
                 .frame(width: 72, height: 50).panel(.mist, radius: Layout.buttonRadius)
@@ -236,8 +236,8 @@ struct PlayView: View {
         let right = result?.correctChoice == i
         let picked = choice == i
         let opponentPicked = result?.opponent?.choice == i
-        let verdict = right ? "Rätt svar" : picked ? (result == nil ? "Valt" : "Fel svar") : ""
-        let other = opponentPicked ? "\(opponent ?? "Motståndaren") valde detta svar" : ""
+        let verdict = right ? String(localized: "Rätt svar") : picked ? (result == nil ? String(localized: "Valt") : String(localized: "Fel svar")) : ""
+        let other = opponentPicked ? String(localized: "\(opponent ?? String(localized: "Motståndaren")) valde detta svar") : ""
         let mark: Mark? = right ? .right : picked && result != nil ? .wrong : nil
         let pending = picked && result == nil
         return Button {
@@ -279,7 +279,7 @@ struct PlayView: View {
                 game.path = Array(game.path.dropLast()) + [.results(String(id))]
             } else { dismiss() }
         } label: {
-            ActionLabel(openingNext ? "Hämtar frågan …" : result.done ? (pool ? "Visa resultat" : "Till duellen") : "Nästa fråga", "arrow.right")
+            ActionLabel(openingNext ? String(localized: "Hämtar frågan …") : result.done ? (pool ? String(localized: "Visa resultat") : String(localized: "Till duellen")) : String(localized: "Nästa fråga"), "arrow.right")
         }.disabled(openingNext).accessibilityIdentifier("continue")
     }
 
@@ -290,14 +290,14 @@ struct PlayView: View {
                 .frame(width: 56, height: 56).background(reported ? Mark.right.badge : Color.mist, in: Circle()).contentShape(Circle())
         }
         .disabled(reported || openingNext)
-        .accessibilityLabel(reported ? "Frågan är rapporterad" : "Rapportera frågan")
+        .accessibilityLabel(reported ? String(localized: "Frågan är rapporterad") : String(localized: "Rapportera frågan"))
         .accessibilityIdentifier("report-open")
     }
 
     @ViewBuilder private func details(_ result: Verdict) -> some View {
-        let level = result.stats.flatMap { ["easy": "Lätt", "medium": "Medel", "hard": "Svår"][$0.difficulty] }
+        let level = result.stats.flatMap { ["easy": String(localized: "Lätt"), "medium": String(localized: "Medel"), "hard": String(localized: "Svår")][$0.difficulty] }
         let summary = result.stats.map { stats in
-            stats.correctShare.map { "\(percent($0)) svarade rätt" } ?? "För få svar för statistik"
+            stats.correctShare.map { String(localized: "\(percent($0)) svarade rätt") } ?? String(localized: "För få svar för statistik")
         }
         FactPanel(level: level, summary: summary, explanation: nil, source: result.source, prefix: "play")
     }
@@ -493,28 +493,30 @@ struct TopicTimeline<Content: View>: View {
 @MainActor
 struct TopicHeading {
     private let labels: TopicLabels
+    private let categoryLabel: String
     private let words: [String]
     private let layout: TopicLayout
     private let gap, contentWidth: CGFloat
     private let titleFont, categoryFont: Font
     var restingHeight: CGFloat { layout.height }
 
-    init(_ question: Question, content: CGSize, compact: Bool = false, size: CGFloat = 1) {
+    init(_ question: Question, content: CGSize, compact: Bool = false, size: CGFloat = 1, language: AppLanguage = .current) {
         self.init(labels: TopicLabels(category: question.category, topic: question.topic),
-                  content: content, compact: compact, size: size)
+                  content: content, compact: compact, size: size, language: language)
     }
 
-    init(labels: TopicLabels, content: CGSize, compact: Bool, size: CGFloat = 1) {
+    init(labels: TopicLabels, content: CGSize, compact: Bool, size: CGFloat = 1, language: AppLanguage = .current) {
         contentWidth = max(1, content.width)
         self.labels = labels
+        categoryLabel = CategoryArtwork.label(for: labels.category, language: language)
         let font = TopicType.title((compact ? 16 : 17) * max(1, size))
         let caption = TopicType.category((compact ? 15 : 16) * max(1, size))
         titleFont = Font(font)
         categoryFont = Font(caption)
         func width(_ word: String) -> CGFloat { ceil((word as NSString).size(withAttributes: [.font: font]).width) }
-        words = labels.topic.split(separator: " ").map(String.init)
+        words = categoryLabel.caseInsensitiveCompare(labels.topic) == .orderedSame ? [] : labels.topic.split(separator: " ").map(String.init)
         gap = width(" ")
-        let label = (labels.category as NSString).size(withAttributes: [.font: caption]).width
+        let label = (categoryLabel as NSString).size(withAttributes: [.font: caption]).width
         layout = TopicLayout(content: content, size: size, category: ceil(label) + 1,
                              words: words.map(width), gap: gap, lineHeight: ceil(font.lineHeight), compact: compact)
     }
@@ -526,7 +528,7 @@ struct TopicHeading {
             HStack(spacing: Space.compact * size) {
                 CategoryIcon(category: labels.category, size: layout.icon, press: press,
                              progress: preview ? nil : motion.iconProgress)
-                Text(labels.category).font(categoryFont).foregroundStyle(Color.muted)
+                Text(categoryLabel).font(categoryFont).foregroundStyle(Color.muted)
                     .lineLimit(1).minimumScaleFactor(0.65).accessibilityIdentifier("room-category")
             }
             .frame(width: layout.categoryWidth, height: layout.icon, alignment: .leading)
@@ -577,7 +579,7 @@ struct AnswerDetails: View {
                     HStack(spacing: 6) {
                         Image(systemName: "timer").font(.system(size: 15, weight: .medium))
                             .accessibilityHidden(true)
-                        Text("Din svarstid · \(seconds(elapsed))").font(.gameLabel(15)).monospacedDigit()
+                        Text(String(localized: "Din svarstid · \(seconds(elapsed))")).font(.gameLabel(15)).monospacedDigit()
                             .accessibilityIdentifier("\(prefix)-answer-time")
                     }.foregroundStyle(Color.accentPlum)
                 }
@@ -638,7 +640,7 @@ struct FactPanel: View {
                     if summary != nil || level != nil || explanation?.isEmpty == false { Divider() }
                     Link(destination: url) {
                         Text(source.title.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
-                             ? "Öppna källa" : "Källa · \(source.title)").underline()
+                             ? String(localized: "Öppna källa") : String(localized: "Källa · \(source.title)")).underline()
                             .fixedSize(horizontal: false, vertical: true)
                             .foregroundStyle(Color.accentPlum).frame(minHeight: Layout.target)
                     }.accessibilityIdentifier("\(prefix)-source")
@@ -680,14 +682,14 @@ private struct ReportView: View {
     @State private var failed = false
 
     private static let choices = [
-        ("wrong_answer", "Fel svar i facit"), ("multiple_correct", "Flera rätta svar"),
-        ("outdated", "Inaktuell fråga"), ("unclear", "Otydlig fråga"), ("typo", "Skrivfel")
+        ("wrong_answer", String(localized: "Fel svar i facit")), ("multiple_correct", String(localized: "Flera rätta svar")),
+        ("outdated", String(localized: "Inaktuell fråga")), ("unclear", String(localized: "Otydlig fråga")), ("typo", String(localized: "Skrivfel"))
     ]
     private var valid: Bool { reason != nil && note.utf16.count <= 280 }
     private var inlineSubmit: Bool { vertical == .compact && editing }
     private var heading: String {
-        guard reported else { return "Rapportera frågan" }
-        return accepted ? "Tack för hjälpen!" : "Redan rapporterad"
+        guard reported else { return String(localized: "Rapportera frågan") }
+        return accepted ? String(localized: "Tack för hjälpen!") : String(localized: "Redan rapporterad")
     }
 
     var body: some View {
@@ -708,7 +710,7 @@ private struct ReportView: View {
                     .accessibilityLabel("Stäng").accessibilityIdentifier("report-close")
                 }
                 if reported {
-                    Text(accepted ? "Vi har tagit emot din rapport." : "Du har redan rapporterat den här frågan. Din första rapport finns kvar.")
+                    Text(accepted ? String(localized: "Vi har tagit emot din rapport.") : String(localized: "Du har redan rapporterat den här frågan. Din första rapport finns kvar."))
                         .font(.gameText(16)).fixedSize(horizontal: false, vertical: true)
                         .accessibilityIdentifier("report-success")
                 } else {
@@ -789,7 +791,7 @@ private struct ReportView: View {
             Button {
                 if reported { dismiss() } else { send() }
             } label: {
-                ActionLabel(reported ? "Klar" : sending ? "Skickar …" : failed ? "Försök igen" : "Skicka rapport",
+                ActionLabel(reported ? String(localized: "Klar") : sending ? String(localized: "Skickar …") : failed ? String(localized: "Försök igen") : String(localized: "Skicka rapport"),
                             reported ? "checkmark" : "paperplane.fill", .accentPlum)
             }
             .disabled(sending || (!reported && !valid))

@@ -63,6 +63,14 @@ final class Game {
         UserDefaults.standard.removeObject(forKey: styleKey + "/avatar")
     }
 
+    func changeQuestionLanguage() {
+        // An older request may still be in flight. A resumed set or daily
+        // shortcut must belong to the newly selected pool.
+        progressRequest += 1
+        progress = nil
+        Task { await refreshProgress() }
+    }
+
     func refreshProgress() async {
         guard let id = player?.id else { return }
         progressRequest += 1
@@ -344,7 +352,7 @@ struct WhosWiserApp: App {
             .foregroundStyle(Color.ink)
             .tint(.accentPlum)
             .preferredColorScheme(.light)
-            .environment(\.locale, Locale(identifier: "sv_SE"))
+            .environment(\.locale, AppLanguage.current.locale)
             .disabled(game.busy)
             .task { await game.restore() }
             .task(id: phase == .active ? game.social?.session : nil) {
@@ -372,7 +380,7 @@ struct WhosWiserApp: App {
                 Button("Avbryt", role: .cancel) {}
                 Button("Logga in") { game.authenticate(provider, switching: true) }
             } message: { provider in
-                Text("Vill du logga in på ditt befintliga konto med \(provider.title)? Din gästprofil sparas separat på den här enheten och kommer tillbaka när du loggar ut.")
+                Text(String(localized: "Vill du logga in på ditt befintliga konto med \(provider.title)? Din gästprofil sparas separat på den här enheten och kommer tillbaka när du loggar ut."))
             }
         }
     }

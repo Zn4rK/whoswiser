@@ -9,7 +9,7 @@ import okhttp3.mockwebserver.MockWebServer
 import org.junit.Assert.*
 import org.junit.Test
 
-class RoomLobbyTest {
+class RoomLobbyTest : SwedishTextTest() {
     private val lobby = wire.decodeFromString<Room>("""
         {"code":"ABC234","phase":"lobby","index":-1,"total":13,"players":[{"name":"Vera","score":0}],
         "answered":0,"serverNow":200,"question":null,"correctChoice":null,"you":"Vera",

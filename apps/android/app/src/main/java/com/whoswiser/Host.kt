@@ -52,16 +52,16 @@ internal fun Host(game: Game, page: Screen.Host, cast: HostCast?, points: PointA
                 border = faceBorder(Coral),
                 colors = ButtonDefaults.filledTonalButtonColors(containerColor = Color(0xFFFFDFDA)),
                 contentPadding = PaddingValues(horizontal = Space.tight)) {
-                Title(if (cast.target.stopping) "Stoppar …" else "Stoppa cast", 15, Color(0xFF942134))
+                Title(if (cast.target.stopping) txt(R.string.stopping) else txt(R.string.stop_cast), 15, Color(0xFF942134))
             }
         } else if (room.phase == "lobby") GameArt(R.drawable.sofa, 52)
-        else if (room.playing && q == null) Tag("Du · ${room.ownScore} p")
+        else if (room.playing && q == null) Tag(txt(R.string.your_score, room.ownScore))
     }
     if (q != null && turn != null) {
         val singleRow = wide && config.screenWidthDp >= 620 && LocalDensity.current.fontScale <= 1.15f
-        val responses = "${room.answered} av ${room.players.size} svar"
-        val count = if (room.playing) "$responses  ·  Du har ${room.ownScore} p" else responses
-        QuestionHeader(q.index + 1, q.total, game::home, "Till startsidan", leading = {
+        val responses = txt(R.string.answer_count, room.answered, room.players.size)
+        val count = if (room.playing) txt(R.string.responses_score, responses, room.ownScore) else responses
+        QuestionHeader(q.index + 1, q.total, game::home, txt(R.string.go_home), leading = {
             if (singleRow) {
                 CancelQuiz(game, room)
                 FitText(count, Modifier.weight(1f).heightIn(max = 44.dp), 15, Muted, style = QuizType.metadata)
@@ -83,7 +83,7 @@ internal fun Host(game: Game, page: Screen.Host, cast: HostCast?, points: PointA
                 CancelQuiz(game, room)
             }
         }
-    } else Header("Soffquiz", game::home) { accessory() }
+    } else Header(txt(R.string.couch_quiz), game::home) { accessory() }
     if (instructions) MirrorInstructions({ instructions = false }) {
         instructions = false
         present()
@@ -92,22 +92,22 @@ internal fun Host(game: Game, page: Screen.Host, cast: HostCast?, points: PointA
         ScreenControls(cast) { instructions = true }
         Participation(game, room)
         if (BuildConfig.DEBUG && game.origin.startsWith("http://10.0.2.2")) Copy(
-            "Lokal testserver. Välj en server på ert wifi i Profil för att bjuda in andra.", size = 14)
+            txt(R.string.local_server), size = 14)
         Invitation(room, guest) {
-            context.share("${context.getString(R.string.app_name)} Hoppa in i vårt soffquiz!\n$guest")
+            context.share(txt(R.string.share_room, context.getString(R.string.app_name), guest))
         }
         room.voting?.let { VoteSummary(game, room, it) } ?: Copy(room.questionCount)
-        if (room.players.isEmpty()) Copy("Väntar på första spelaren …", size = 15)
+        if (room.players.isEmpty()) Copy(txt(R.string.first_player), size = 15)
         CTA(room.advanceLabel(game.advancing), enabled = room.players.isNotEmpty() && !game.busy) { game.advance(room) }
     } else {
         if (room.phase == "finished") {
             RoomWinner(room)
             ScorePodium(room)
             RoomAwards(room)
-            CTA("Spela igen", enabled = !game.busy) { game.replay(room) }
-            Copy(if (room.players.isEmpty()) "Bjud in nya spelare med samma rumskod." else "Samma spelare och rumskod, nya frågor.",
+            CTA(txt(R.string.play_again), enabled = !game.busy) { game.replay(room) }
+            Copy(if (room.players.isEmpty()) txt(R.string.same_code) else txt(R.string.new_questions),
                 centered = true, size = 14)
-            TextButton(enabled = !game.busy, onClick = { game.sofa(fresh = true) }) { Text("Skapa nytt rum") }
+            TextButton(enabled = !game.busy, onClick = { game.sofa(fresh = true) }) { Text(txt(R.string.new_room)) }
         } else if (q != null && turn != null) HostQuestion(game, page, q, turn, wide, points, receipt)
         RoomInfo(room, shared = false)
         if (room.phase == "finished") ScreenControls(cast) { instructions = true }
@@ -124,14 +124,14 @@ internal fun Host(game: Game, page: Screen.Host, cast: HostCast?, points: PointA
 private fun Invitation(room: Room, guest: String, share: () -> Unit) {
     Column(Modifier.fillMaxWidth().arrive().featurePanel(Pink, artCenter = .72f).padding(Space.group)) {
         val label: @Composable (Boolean) -> Unit = { centered ->
-            Title("Samla gänget!", 20, centered = centered)
-            Copy("Skanna för att gå med och rösta.", Ink, centered = centered, size = 14)
-            Title("Rum ${room.code}", 18, centered = centered)
+            Title(txt(R.string.gather), 20, centered = centered)
+            Copy(txt(R.string.scan_vote), Ink, centered = centered, size = 14)
+            Title(txt(R.string.room_code, room.code), 18, centered = centered)
             Button(onClick = share, colors = ButtonDefaults.buttonColors(containerColor = Color.White, contentColor = Ink),
                 contentPadding = PaddingValues(horizontal = Space.item)) {
                 Icon(Icons.Rounded.Share, null, Modifier.size(18.dp))
                 Spacer(Modifier.width(Space.tight))
-                Title("Dela länk", 15, style = QuizType.action)
+                Title(txt(R.string.share_link), 15, style = QuizType.action)
             }
         }
         BoxWithConstraints(Modifier.fillMaxWidth()) {
@@ -168,9 +168,9 @@ internal fun RoomStandings(room: Room, host: Game? = null) {
     val stacked = room.phase != "lobby" && compactWidth()
     Tile(padding = Space.group) {
         Title(when (room.phase) {
-            "lobby" -> "Redo att spela · ${room.players.size}"
-            "reveal" -> "Så svarade ni"
-            else -> "Poängställning"
+            "lobby" -> txt(R.string.ready_count, room.players.size)
+            "reveal" -> txt(R.string.all_answers)
+            else -> txt(R.string.standings)
         }, 20)
         room.players.forEachIndexed { index, player ->
             if (!finished && index > 0) HorizontalDivider(color = Edge)
@@ -191,14 +191,14 @@ internal fun RoomStandings(room: Room, host: Game? = null) {
                 if (room.phase == "lobby") Avatar(player.name, lobbyColor(player.name), 36)
                 if (place != null) Box(
                     Modifier.defaultMinSize(34.dp, 34.dp).background(if (place == 1) Sun else Color.White, CircleShape)
-                        .padding(Space.micro).clearAndSetSemantics { contentDescription = "Plats $place" },
+                        .padding(Space.micro).clearAndSetSemantics { contentDescription = txt(R.string.place, place) },
                     contentAlignment = Alignment.Center,
                 ) {
                     Title(place.toString(), 16, style = QuizType.number)
                 }
                 Column(Modifier.weight(1f)) {
-                    Title(if (me) "${player.name} (du)" else player.name, 17, if (me) Accent else Ink)
-                    if (stacked) Copy("${player.score} p", Ink, size = 15)
+                    Title(if (me) txt(R.string.player_you, player.name) else player.name, 17, if (me) Accent else Ink)
+                    if (stacked) Copy(txt(R.string.points, player.score), Ink, size = 15)
                     room.playerAnswer(player)?.let { text ->
                         Copy(text, when (player.choice) {
                             null -> Muted
@@ -207,7 +207,7 @@ internal fun RoomStandings(room: Room, host: Game? = null) {
                         }, size = 15)
                     }
                 }
-                if (room.phase != "lobby" && !stacked) Title("${player.score} p", 17, if (finished) Ink else Accent)
+                if (room.phase != "lobby" && !stacked) Title(txt(R.string.points, player.score), 17, if (finished) Ink else Accent)
                 if (host != null && !me) key(room.code, room.game, room.index, player.name) {
                     RemoveGuest(host, room, player.name)
                 }
@@ -221,20 +221,20 @@ private fun RemoveGuest(game: Game, room: Room, name: String) {
     var confirming by rememberSaveable { mutableStateOf(false) }
     TextButton(onClick = { confirming = true }, enabled = !game.busy,
         contentPadding = PaddingValues(horizontal = Space.tight),
-        modifier = Modifier.semantics { contentDescription = "Ta bort $name" }) {
-        Text("Ta bort", color = Color(0xFF942134))
+        modifier = Modifier.semantics { contentDescription = txt(R.string.remove_player, name) }) {
+        Text(txt(R.string.remove), color = Color(0xFF942134))
     }
     if (confirming) AlertDialog(
         onDismissRequest = { confirming = false },
-        title = { Title("Ta bort $name?", 23) },
-        text = { Copy("Spelaren kopplas bort från rummet och försvinner från poängställningen.", Ink) },
-        dismissButton = { TextButton(onClick = { confirming = false }) { Text("Avbryt") } },
+        title = { Title(txt(R.string.confirm_remove, name), 23) },
+        text = { Copy(txt(R.string.remove_warning), Ink) },
+        dismissButton = { TextButton(onClick = { confirming = false }) { Text(txt(R.string.cancel)) } },
         confirmButton = {
             Button(enabled = !game.busy, colors = ButtonDefaults.buttonColors(containerColor = Color(0xFFA02332)),
                 onClick = {
                     confirming = false
                     game.kick(room, name)
-                }) { Text("Ta bort") }
+                }) { Text(txt(R.string.remove)) }
         },
     )
 }
@@ -247,16 +247,16 @@ internal fun CancelQuiz(game: Game, room: Room, mirrored: Boolean = false) {
     var confirming by rememberSaveable { mutableStateOf<String?>(null) }
     TextButton(onClick = { confirming = turn }, enabled = !game.busy,
         contentPadding = PaddingValues(horizontal = Space.tight)) {
-        if (mirrored) FitText("Avbryt quiz", Modifier.width(84.dp).height(32.dp), 15, style = QuizType.action)
-        else Title("Avbryt quiz", 15, Color(0xFF942134))
+        if (mirrored) FitText(txt(R.string.cancel_quiz), Modifier.width(84.dp).height(32.dp), 15, style = QuizType.action)
+        else Title(txt(R.string.cancel_quiz), 15, Color(0xFF942134))
     }
     if (confirming == turn) AlertDialog(
         onDismissRequest = { confirming = null },
-        title = { Title("Avbryt quizet?", 24) },
+        title = { Title(txt(R.string.confirm_cancel_quiz), 24) },
         text = {
-            Copy("Alla kommer tillbaka till lobbyn och poängen nollställs. Spelarna behåller sina namn, rumskoden är densamma och tv:n förblir ansluten.", Ink)
+            Copy(txt(R.string.cancel_quiz_hint), Ink)
         },
-        dismissButton = { TextButton(onClick = { confirming = null }) { Text("Fortsätt spela") } },
+        dismissButton = { TextButton(onClick = { confirming = null }) { Text(txt(R.string.keep_playing)) } },
         confirmButton = {
             Button(enabled = !game.busy, colors = ButtonDefaults.buttonColors(containerColor = Color(0xFFA02332)),
                 onClick = {
@@ -264,7 +264,7 @@ internal fun CancelQuiz(game: Game, room: Room, mirrored: Boolean = false) {
                         confirming = null
                         game.cancelQuiz(room)
                     }
-                }) { Text("Avbryt quiz") }
+                }) { Text(txt(R.string.cancel_quiz)) }
         },
     )
 }
@@ -323,17 +323,17 @@ private fun HostQuestion(game: Game, page: Screen.Host, q: Question, turn: RoomT
             }
             else {
                 val status = when {
-                    room.choice != null -> "Svar låst"
-                    revealed || turn.seconds == 0L -> "Tiden är ute"
-                    selected != null -> if (game.busy) "Skickar …" else "Svaret är inte bekräftat"
-                    else -> "Tryck på ditt svar"
+                    room.choice != null -> txt(R.string.answer_locked)
+                    revealed || turn.seconds == 0L -> txt(R.string.times_up)
+                    selected != null -> if (game.busy) txt(R.string.sending) else txt(R.string.unconfirmed)
+                    else -> txt(R.string.tap_answer)
                 }
                 Copy(status, Muted, centered = true, size = 16,
                     modifier = Modifier.fillMaxWidth().padding(vertical = Space.tight))
             }
         }
         if (page.pendingChoice != null && room.canAnswer && !game.busy && turn.canAnswer)
-            CTA("Skicka samma svar igen") { game.answerRoom(room, page.pendingChoice) }
+            CTA(txt(R.string.resend_answer)) { game.answerRoom(room, page.pendingChoice) }
     }
     UnansweredVoters(room)
 }
@@ -343,15 +343,15 @@ private fun ScreenControls(cast: HostCast?, mirror: () -> Unit) {
     if (cast != null) {
         Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
             CastControl(cast)
-            TextButton(onClick = mirror) { Text("Helskärm för skärmspegling") }
+            TextButton(onClick = mirror) { Text(txt(R.string.fullscreen_mirror)) }
         }
     } else {
         Tile(color = Color.White, action = mirror, padding = Space.item, horizontalPadding = Space.group, radius = ShapeSize.action) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.group)) {
                 Symbol(Emblem.TV, 36, Ink)
                 Column {
-                    Title("Visa på tv", 20)
-                    Copy("Helskärm för skärmspegling", size = 14)
+                    Title(txt(R.string.show_tv), 20)
+                    Copy(txt(R.string.fullscreen_mirror), size = 14)
                 }
             }
         }
@@ -362,17 +362,17 @@ private fun ScreenControls(cast: HostCast?, mirror: () -> Unit) {
 private fun MirrorInstructions(close: () -> Unit, present: () -> Unit) {
     AlertDialog(
         onDismissRequest = close,
-        title = { Title("Spegla på tv:n", 25) },
+        title = { Title(txt(R.string.mirror_tv), 25) },
         text = {
             Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(Space.item)) {
-                Copy("1. Anslut telefonen och tv:n till samma wifi.", Ink)
-                Copy("2. Öppna Google Home och håll inne tv:ns ruta. Välj Casta och sedan Casta skärmen. Välj bara quizappen om det går.", Ink)
-                Copy("3. Gå tillbaka hit, öppna helskärm och vrid telefonen på sidan.", Ink)
-                Copy("Vid spegling ser alla din skärm. Stanna i helskärm så visas ditt resultat först vid facit. Du styr speglingen i Google Home.", size = 14)
+                Copy(txt(R.string.mirror_wifi), Ink)
+                Copy(txt(R.string.mirror_cast), Ink)
+                Copy(txt(R.string.mirror_rotate), Ink)
+                Copy(txt(R.string.mirror_explain), size = 14)
             }
         },
-        confirmButton = { Button(onClick = present) { Text("Öppna helskärm") } },
-        dismissButton = { TextButton(onClick = close) { Text("Avbryt") } },
+        confirmButton = { Button(onClick = present) { Text(txt(R.string.open_fullscreen)) } },
+        dismissButton = { TextButton(onClick = close) { Text(txt(R.string.cancel)) } },
     )
 }
 
@@ -385,7 +385,7 @@ internal fun invitationMatrix(link: String) = QRCodeWriter().encode(
 internal fun Qr(link: String, side: Dp) {
     val matrix = remember(link) { invitationMatrix(link) }
     Canvas(Modifier.size(side).background(Color.White, RoundedCornerShape(ShapeSize.field.dp))
-        .semantics { contentDescription = "QR-kod för att gå med i soffquizet" }) {
+        .semantics { contentDescription = txt(R.string.room_qr) }) {
         val cell = floor(size.width / matrix.width)
         val offset = floor((size.width - matrix.width * cell) / 2)
         for (x in 0 until matrix.width) for (y in 0 until matrix.height) {
@@ -487,7 +487,7 @@ private class RoomListener(val code: String, val sound: Boolean, val cast: HostC
 class HostCast {
     var manager by mutableStateOf<SessionManager?>(null)
     internal val target = CastTarget<CastSession>()
-    val device get() = target.session?.let { it.castDevice?.friendlyName ?: "tv:n" }
+    val device get() = target.session?.let { it.castDevice?.friendlyName ?: txt(R.string.tv) }
     var failed by mutableStateOf(false)
     var stopFailed by mutableStateOf(false)
     var sound by mutableStateOf(true)
@@ -554,24 +554,24 @@ private fun CastControl(cast: HostCast) {
                 }, modifier = Modifier.size(48.dp))
             } else Symbol(Emblem.TV, 36, Ink)
             Column(Modifier.weight(1f)) {
-                Title(if (cast.device == null) "Välj tv" else "Ansluten till ${cast.device}", 20)
-                Copy(if (cast.device == null) "Visa quizet med Google Cast" else "Hantera anslutningen", size = 14)
+                Title(if (cast.device == null) txt(R.string.select_tv) else txt(R.string.connected, cast.device), 20)
+                Copy(if (cast.device == null) txt(R.string.cast_quiz) else txt(R.string.manage_connection), size = 14)
             }
             if (cast.device != null) {
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                    Title("Tv-ljud", 14, style = QuizType.label)
+                    Title(txt(R.string.tv_sound), 14, style = QuizType.label)
                     Switch(checked = cast.sound, enabled = !cast.target.stopping, onCheckedChange = { cast.sound = it },
-                        modifier = Modifier.semantics { contentDescription = "Tv-ljud" })
+                        modifier = Modifier.semantics { contentDescription = txt(R.string.tv_sound) })
                 }
             }
         }
     }
     if (cast.failed) AlertDialog(onDismissRequest = { cast.failed = false },
-        title = { Title("Kunde inte casta", 22) },
-        text = { Copy("Kontrollera att mobilen och tv:n har samma wifi eller välj helskärm för skärmspegling.") },
-        confirmButton = { TextButton({ cast.failed = false }) { Text("Okej") } })
+        title = { Title(txt(R.string.cast_failed), 22) },
+        text = { Copy(txt(R.string.check_wifi)) },
+        confirmButton = { TextButton({ cast.failed = false }) { Text(txt(R.string.ok)) } })
     if (cast.stopFailed) AlertDialog(onDismissRequest = { cast.stopFailed = false },
-        title = { Title("Kunde inte stoppa cast", 22) },
-        text = { Copy("Försök igen eller avsluta anslutningen i Google Home. Quizet fortsätter här.") },
-        confirmButton = { TextButton({ cast.stopFailed = false }) { Text("Okej") } })
+        title = { Title(txt(R.string.stop_failed), 22) },
+        text = { Copy(txt(R.string.stop_retry)) },
+        confirmButton = { TextButton({ cast.stopFailed = false }) { Text(txt(R.string.ok)) } })
 }

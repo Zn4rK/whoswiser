@@ -4,7 +4,7 @@ import org.junit.Assert.*
 import org.junit.Test
 import java.time.ZonedDateTime
 
-class PlayerProgressTest {
+class PlayerProgressTest : SwedishTextTest() {
     @Test fun finishedDailyAndOngoingQuizHaveSeparateDestinations() {
         val progress = wire.decodeFromString<PlayerProgress>("""
             {"answered":14,"correct":10,

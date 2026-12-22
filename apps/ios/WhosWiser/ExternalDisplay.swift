@@ -68,7 +68,7 @@ struct TelevisionView: View {
                     VStack(spacing: size * 0.045) {
                         Owl().frame(width: size * 0.35, height: size * 0.35)
                         BrandTitle(size: size * 0.09)
-                        Text(television.channel?.paused == true ? "Paus på tv:n" : "Öppna Soffquiz i appen")
+                        Text(television.channel?.paused == true ? String(localized: "Paus på tv:n") : String(localized: "Öppna Soffquiz i appen"))
                             .font(.heading(size * 0.05)).foregroundStyle(Color.accentPlum)
                     }.frame(width: geo.size.width, height: geo.size.height)
                 }
@@ -84,7 +84,7 @@ struct TelevisionView: View {
         .foregroundStyle(Color.ink)
         .font(.gameBody)
         .dynamicTypeSize(.large)
-        .environment(\.locale, Locale(identifier: "sv_SE"))
+        .environment(\.locale, AppLanguage.current.locale)
         .preferredColorScheme(.light)
         .allowsHitTesting(false)
         .onAppear { television.connect(screen) }

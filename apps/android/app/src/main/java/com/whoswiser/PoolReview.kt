@@ -50,19 +50,19 @@ internal fun Results(game: Game, result: PoolResult) {
             contentPadding = PaddingValues(horizontal = pageInset(), vertical = Space.screen),
             verticalArrangement = Arrangement.spacedBy(Space.item)) {
             item {
-                Header(if (result.daily) "Dagens utmaning" else "Resultat", game::back) {
+                Header(if (result.daily) txt(R.string.daily_challenge) else txt(R.string.results), game::back) {
                     if (best) PersonalBest()
                 }
             }
             item {
                 RoundHero(result, score)
-                if (result.daily) Copy("Nästa utmaning släpps vid midnatt svensk tid.",
+                if (result.daily) Copy(txt(R.string.tomorrow),
                     modifier = Modifier.padding(top = Space.item))
             }
             item {
                 Row(Modifier.fillMaxWidth().heightIn(min = 48.dp), verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(Space.item)) {
-                    Title("Facit", 22, modifier = Modifier.weight(1f).semantics { heading() })
+                    Title(txt(R.string.review), 22, modifier = Modifier.weight(1f).semantics { heading() })
                     if (misses.isNotEmpty()) MistakeFilter(misses.size, missedOnly) { missedOnly = !missedOnly }
                 }
             }
@@ -74,7 +74,7 @@ internal fun Results(game: Game, result: PoolResult) {
                 TextButton(onClick = game::home, modifier = Modifier.fillMaxWidth(), enabled = !game.busy) {
                     HomeIcon(HomeSymbol.Play, 20, Accent)
                     Spacer(Modifier.width(Space.tight))
-                    Title("Till startsidan", 17, Accent, style = QuizType.action)
+                    Title(txt(R.string.go_home), 17, Accent, style = QuizType.action)
                 }
             }
         }
@@ -98,32 +98,32 @@ private fun PersonalBest() {
                     center + Offset(0f, size.height * .43f), width, StrokeCap.Round)
             }
         }
-        Title("Personbästa", 15, Accent, style = QuizType.label)
+        Title(txt(R.string.personal_best), 15, Accent, style = QuizType.label)
     }
 }
 
 @Composable
 private fun RoundHero(result: PoolResult, score: Int) {
-    val subject = result.category ?: MIXED
+    val subject = topicName(result.category ?: MIXED)
     val compact = compactWidth()
     val won = result.rank == 1 && result.players > 1 || result.score == result.questions.size
     val size = if (compact) 68 else 90
     Row(Modifier.fillMaxWidth().featurePanel(trailingArt = size.dp).padding(Space.panel),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
-            Title(if (result.daily) subject else "$subject · Omgång ${result.number}", 16, style = QuizType.label)
+            Title(if (result.daily) subject else txt(R.string.topic_round, subject, result.number), 16, style = QuizType.label)
             Row(Modifier.clearAndSetSemantics {
-                contentDescription = "${result.score} av ${result.questions.size} rätt"
+                contentDescription = txt(R.string.score_of, result.score, result.questions.size)
             }, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
                 Title("$score", if (compact) 40 else 48, style = QuizType.score,
                     modifier = Modifier.alignByBaseline())
-                Title("av ${result.questions.size} rätt", if (compact) 20 else 23,
+                Title(txt(R.string.of_correct, result.questions.size), if (compact) 20 else 23,
                     modifier = Modifier.alignByBaseline())
             }
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.micro)) {
                 HomeIcon(HomeSymbol.Timer, 17)
                 val time = seconds(result.timeMs)
-                Title(if (result.players > 1) "$time  ·  Plats ${result.rank} av ${result.players}" else time,
+                Title(if (result.players > 1) txt(R.string.rank_time, time, result.rank, result.players) else time,
                     15, style = QuizType.label)
             }
         }
@@ -137,7 +137,7 @@ private fun MistakeFilter(count: Int, active: Boolean, toggle: () -> Unit) {
     Row(Modifier.tilePress(toggle)
         .semantics {
             selected = active
-            onClick(label = if (active) "Visa hela facit" else "Visa bara missade frågor", action = null)
+            onClick(label = if (active) txt(R.string.show_all_answers) else txt(R.string.missed_only), action = null)
         }
         .padding(vertical = Space.micro)
         .background(if (active) Accent else SelectedTab, CircleShape)
@@ -151,7 +151,7 @@ private fun MistakeFilter(count: Int, active: Boolean, toggle: () -> Unit) {
                 drawLine(tint, Offset(edge, y), Offset(size.width - edge, y), 2.dp.toPx(), StrokeCap.Round)
             }
         }
-        Title("Missade $count", 16, tint, style = QuizType.label)
+        Title(txt(R.string.missed, count), 16, tint, style = QuizType.label)
     }
 }
 
@@ -171,8 +171,8 @@ private fun ReviewCard(number: Int, row: ResultRow, result: PoolResult, modifier
         reveal = false
     }
     val toggle = if (!hasDetails) Modifier else Modifier
-        .semantics { stateDescription = if (open) "Detaljer visas" else "Detaljer dolda" }
-        .clickable(role = Role.Button, onClickLabel = if (open) "Dölj detaljer" else "Visa detaljer") {
+        .semantics { stateDescription = if (open) txt(R.string.details_visible) else txt(R.string.details_hidden) }
+        .clickable(role = Role.Button, onClickLabel = if (open) txt(R.string.hide_details) else txt(R.string.show_details)) {
             press.play()
             open = !open
             reveal = open
@@ -183,14 +183,14 @@ private fun ReviewCard(number: Int, row: ResultRow, result: PoolResult, modifier
             verticalArrangement = Arrangement.spacedBy(Space.tight)) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
                 TopicIcon(category, 28, press.progress())
-                Title("$number · $category", 15, Muted, style = QuizType.label,
-                    modifier = Modifier.weight(1f).clearAndSetSemantics { contentDescription = "Fråga $number, $category" })
+                Title("$number · ${topicName(category)}", 15, Muted, style = QuizType.label,
+                    modifier = Modifier.weight(1f).clearAndSetSemantics { contentDescription = txt(R.string.question_category, number, topicName(category)) })
                 row.time?.let { time ->
                     Row(verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.spacedBy(Space.micro)) {
                         HomeIcon(HomeSymbol.Timer, 16, Muted)
                         Title(time, 15, Muted, style = QuizType.label, modifier = Modifier.clearAndSetSemantics {
-                            contentDescription = "Din svarstid $time"
+                            contentDescription = txt(R.string.response_time, time)
                         })
                     }
                 }
@@ -200,8 +200,8 @@ private fun ReviewCard(number: Int, row: ResultRow, result: PoolResult, modifier
                 }
             }
             Title(row.question, 19, style = QuizType.question)
-            row.mistake?.let { ReviewAnswer(it, AnswerMark.Wrong, if (row.yourAnswer == null) it else "Du svarade $it") }
-            ReviewAnswer(row.correctAnswer, AnswerMark.Right, "Rätt svar, ${row.correctAnswer}")
+            row.mistake?.let { ReviewAnswer(it, AnswerMark.Wrong, if (row.yourAnswer == null) it else txt(R.string.your_answer, it)) }
+            ReviewAnswer(row.correctAnswer, AnswerMark.Right, txt(R.string.correct_answer, row.correctAnswer))
         }
         if (open) ReviewDetails(row, result.players, Modifier.bringIntoViewRequester(details))
     }
@@ -225,14 +225,14 @@ private fun ReviewDetails(row: ResultRow, players: Int, modifier: Modifier) {
         if (players > 1) Row(verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
             HomeIcon(HomeSymbol.Friends, 18, Muted)
-            Title("${shareOf(row.correctShare)} svarade rätt", 15, Muted, style = QuizType.label)
+            Title(txt(R.string.correct_share, shareOf(row.correctShare)), 15, Muted, style = QuizType.label)
         }
         row.link?.let { source ->
             val links = LocalUriHandler.current
             TextButton(onClick = { links.openUri(source.url) }, contentPadding = PaddingValues(0.dp)) {
                 Icon(Icons.AutoMirrored.Rounded.ArrowForward, null, Modifier.size(18.dp).rotate(-45f), tint = Accent)
                 Spacer(Modifier.width(Space.tight))
-                Text(source.title.ifBlank { "Öppna källa" }, color = Accent, style = QuizType.label,
+                Text(source.title.ifBlank { txt(R.string.open_source) }, color = Accent, style = QuizType.label,
                     textDecoration = TextDecoration.Underline)
             }
         }
@@ -243,14 +243,14 @@ private fun ReviewDetails(row: ResultRow, players: Int, modifier: Modifier) {
 private fun RoundComparison(result: PoolResult) {
     val highest = result.distribution.maxOrNull()?.coerceAtLeast(1) ?: 1
     Tile(padding = Space.group) {
-        Title("Så gick det för alla", 21, modifier = Modifier.semantics { heading() })
-        result.percentile?.let { Copy("Du slog ${it.roundToInt()} % av de andra spelarna.", Ink) }
+        Title(txt(R.string.all_results), 21, modifier = Modifier.semantics { heading() })
+        result.percentile?.let { Copy(txt(R.string.percentile, it.roundToInt()), Ink) }
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.Bottom,
             horizontalArrangement = Arrangement.spacedBy(Space.micro)) {
             result.distribution.forEachIndexed { score, count ->
                 val mine = score == result.score
                 Column(Modifier.weight(1f).clearAndSetSemantics {
-                    contentDescription = "$score rätt, $count spelare" + if (mine) ", ditt resultat" else ""
+                    contentDescription = (if (count == 1) txt(R.string.single_player_result, score) else txt(R.string.distribution, score, count)) + if (mine) txt(R.string.your_result) else ""
                 }, horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(Space.micro)) {
                     if (count > 0) FitText("$count", Modifier.fillMaxWidth().height(20.dp), 13, if (mine) Accent else Muted)
                     Box(Modifier.fillMaxWidth().height((4f + 70f * count / highest).dp)
@@ -259,7 +259,7 @@ private fun RoundComparison(result: PoolResult) {
                 }
             }
         }
-        Copy("Antal rätt", size = 14)
+        Copy(txt(R.string.total_correct), size = 14)
     }
 }
 
@@ -271,13 +271,13 @@ private fun RoundActions(game: Game, result: PoolResult) {
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
         Box(Modifier.weight(1f).tilePress(game::browse, !game.busy)
             .surfaceFace(Color.White, CircleShape).heightIn(min = 54.dp), Alignment.Center) {
-            Title("Byt ämne", 17, centered = true, style = QuizType.action)
+            Title(txt(R.string.change_topic), 17, centered = true, style = QuizType.action)
         }
         Row(Modifier.weight(if (result.daily) 1.25f else 1f)
             .tilePress({ game.plan(result.category) }, !game.busy)
             .background(Ink, CircleShape).heightIn(min = 54.dp).padding(horizontal = Space.tight),
             verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.Center) {
-            Title(if (result.daily) "Spela Mot alla" else "Spela igen", 17, Color.White, centered = true,
+            Title(if (result.daily) txt(R.string.go_play_everyone) else txt(R.string.play_again), 17, Color.White, centered = true,
                 style = QuizType.action, modifier = Modifier.weight(1f, fill = false))
             if (!small) {
                 Spacer(Modifier.width(Space.tight))

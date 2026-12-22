@@ -102,7 +102,7 @@ struct SofaScreen: View {
                 Spacer(minLength: 0)
                 if reconnecting {
                     Label("Återansluter", systemImage: "wifi.exclamationmark")
-                } else { Text("Rum \(room.code)").foregroundStyle(Color.accentPlum) }
+                } else { Text(String(localized: "Rum \(room.code)")).foregroundStyle(Color.accentPlum) }
             }
         }.font(.gameLabel(17 * scale)).lineLimit(1).minimumScaleFactor(0.72)
         .overlay {
@@ -257,7 +257,7 @@ struct SofaScreen: View {
     @ViewBuilder private func footer(_ scale: CGFloat) -> some View {
         if room.phase == .question {
             HStack(spacing: Space.row) {
-                Label("\(room.answered) av \(room.players.count) svar", systemImage: "person.2.fill")
+                Label(String(localized: "\(room.answered) av \(room.players.count) svar"), systemImage: "person.2.fill")
                     .font(.gameLabel(17 * scale)).foregroundStyle(Color.accentPlum).pop(on: room.answered)
                 if room.you != nil { Spacer(minLength: 0) }
                 if needsRetry && !expired {
@@ -266,7 +266,7 @@ struct SofaScreen: View {
                     }
                 } else if room.you != nil {
                     // Shared screen. Never echo the host's private choice or result.
-                    Text(room.choice != nil ? "Svar låst" : sending ? "Svar valt" : expired ? "Tiden är ute" : "Välj ett svar")
+                    Text(room.choice != nil ? String(localized: "Svar låst") : sending ? String(localized: "Svar valt") : expired ? String(localized: "Tiden är ute") : String(localized: "Välj ett svar"))
                         .font(.gameLabel(16 * scale)).accessibilityIdentifier("shared-answer-status")
                         .opacity(started ? 1 : 0)
                 }
@@ -274,25 +274,25 @@ struct SofaScreen: View {
         } else {
             HStack(spacing: Space.item) {
                 if room.phase == .lobby {
-                    Label("\(room.players.count) i soffan", systemImage: "person.2.fill")
+                    Label(String(localized: "\(room.players.count) i soffan"), systemImage: "person.2.fill")
                         .pop(on: room.players.count)
                 } else if room.phase == .reveal {
                     Button { showAnswers.toggle() } label: {
-                        Label(showAnswers ? "Visa frågan" : "Alla svar", systemImage: showAnswers ? "rectangle.grid.2x2" : "list.bullet")
+                        Label(showAnswers ? String(localized: "Visa frågan") : String(localized: "Alla svar"), systemImage: showAnswers ? "rectangle.grid.2x2" : "list.bullet")
                             .padding(.horizontal, Space.item).frame(height: max(Layout.target, 44 * scale))
                             .panel(radius: 16)
                     }.accessibilityIdentifier("room-review")
                     ViewThatFits(in: .horizontal) {
-                        Text("\(room.numberCorrect) av \(room.players.count) rätt").foregroundStyle(Color.accentPlum).fixedSize()
+                        Text(String(localized: "\(room.numberCorrect) av \(room.players.count) rätt")).foregroundStyle(Color.accentPlum).fixedSize()
                         EmptyView()
                     }
                     if let first = room.players.first {
-                        ViewThatFits(in: .horizontal) { Text("\(first.name) • \(first.score) p").fixedSize(); EmptyView() }
+                        ViewThatFits(in: .horizontal) { Text(String(localized: "\(first.name) • \(first.score) p")).fixedSize(); EmptyView() }
                     }
                 }
                 Spacer(minLength: 0)
                 let end = room.phase == .finished
-                let title = end ? "Spela igen" : room.advanceTitle(pending: advancing)
+                let title = end ? String(localized: "Spela igen") : room.advanceTitle(pending: advancing)
                 Button(action: end ? restart : advance) {
                     HStack {
                         Text(title)
@@ -318,7 +318,7 @@ struct SofaScreen: View {
                         VoterPill(name: guest.name).fixedSize(horizontal: false, vertical: true)
                         Text(room.answerText(for: guest)).font(.gameText(16 * scale))
                         Spacer()
-                        Text("\(guest.score) p").font(.gameLabel(17 * scale)).fixedSize()
+                        Text(String(localized: "\(guest.score) p")).font(.gameLabel(17 * scale)).fixedSize()
                     }.foregroundStyle(Color.ink).padding(10).panel(.white, radius: 15)
                 }
             }.padding(.bottom, 6)
@@ -344,7 +344,7 @@ struct SofaScreen: View {
                             .background(Color.roomPlayer(guest.name), in: Circle())
                         Text(guest.name)
                         Spacer()
-                        Text("\(guest.score) p")
+                        Text(String(localized: "\(guest.score) p"))
                     }.font(.gameLabel(20 * scale)).foregroundStyle(Color.ink)
                         .padding(10).panel(room.rank(at: i) == 1 ? .sun : .white, radius: 17)
                 }
@@ -388,7 +388,7 @@ struct RoomFinaleHeader: View {
             VStack(alignment: tv ? .center : .leading, spacing: 4 * scale) {
                 Text("Slutresultat").font(.gameLabel(15 * scale))
                     .foregroundStyle(tv ? Color(rgb: 0x713D21) : Color.ink)
-                Text(verbatim: room.winnerTitle)
+                Text(verbatim: room.winnerTitle(in: tv ? room.boardLanguage : .current))
                     .font(.heading((tv ? 33 : 27) * scale)).tracking(tv ? -1.6 : -0.5).lineLimit(2).minimumScaleFactor(0.6)
                     .accessibilityAddTraits(.isHeader).accessibilityIdentifier("room-winner")
                 if let first = room.players.first {
@@ -453,7 +453,7 @@ struct ScorePodium: View {
                         .offset(y: (tv ? -12 : -14) * scale)
                 }
                 .accessibilityElement(children: .ignore)
-                .accessibilityLabel("Plats \(rank), \(player.name), \(player.score) av \(room.total) rätt")
+                .accessibilityLabel(Text("Plats \(rank), \(player.name), \(player.score) av \(room.total) rätt"))
                 .accessibilitySortPriority(Double(4 - rank))
                 .offset(y: reduced || raised ? 0 : 16 * scale)
                 .opacity(reduced || raised ? 1 : 0)
@@ -470,6 +470,7 @@ struct RoomAwards: View {
     let room: Room
     var scale: CGFloat = 1
     var wide = false
+    var language: AppLanguage = .current
 
     var body: some View {
         if room.phase == .finished, let awards = room.awards, !awards.isEmpty {
@@ -477,13 +478,13 @@ struct RoomAwards: View {
             layout {
                 ForEach(awards, id: \.kind) { award in
                     VStack(alignment: .leading, spacing: 4 * scale) {
-                        Label(award.title, systemImage: award.kind == "fastest" ? "bolt.fill" : "star.fill")
+                        Label(award.title(in: language), systemImage: award.kind == "fastest" ? "bolt.fill" : "star.fill")
                             .font(.gameLabel(15 * scale)).foregroundStyle(Color.accentPlum)
                         HStack {
-                            Text(verbatim: award.winners).font(.heading(18 * scale)).lineLimit(2).minimumScaleFactor(0.65)
+                            Text(verbatim: award.winners(in: language)).font(.heading(18 * scale)).lineLimit(2).minimumScaleFactor(0.65)
                                 .accessibilityLabel(award.names.joined(separator: ", "))
                             Spacer(minLength: 4)
-                            Text(award.detail).font(.gameLabel(14 * scale)).foregroundStyle(Color.muted)
+                            Text(award.detail(in: language)).font(.gameLabel(14 * scale)).foregroundStyle(Color.muted)
                                 .lineLimit(1).minimumScaleFactor(0.75).layoutPriority(1)
                         }
                     }
