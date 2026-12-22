@@ -149,7 +149,8 @@ private fun DuelInvitation(duel: Duel, origin: String) {
             }
             GameArt(R.drawable.code, featureArtSize())
         }
-        CTA(txt(R.string.share_invite)) {
+        if (origin == ReviewAccount.ORIGIN) Copy(txt(R.string.demo_codes), size = 14)
+        else CTA(txt(R.string.share_invite)) {
             context.share(txt(R.string.invite_text, context.getString(R.string.app_name), duel.code, duelLink(origin, duel.code)))
         }
         if (duel.action in listOf("pick", "play")) Copy(txt(R.string.play_now), size = 15)

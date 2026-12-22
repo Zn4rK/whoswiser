@@ -301,10 +301,17 @@ exercise a fresh constructor against populated storage.
 - The admin token is compared as a plain string and there is no review UI.
 - A duel that nobody joins is forfeited after 48 h but never deleted.
 
-## Isolated TestFlight review accounts
+## Isolated TestFlight and Google Play review accounts
 
-The review service has its own Worker and Durable Objects. Production sign-in only supports Apple and Google. The production entry point does not expose a review login route. Test isolation with `npm test -- review-accounts.test.ts` from this directory.
+Each store runs `src/review.ts` in a separate Worker with its own Durable Objects, secrets and login rate limits. The production entry point only supports Apple and Google sign-in and has no review login route. Test isolation with `npm test -- review-accounts.test.ts` from this directory.
 
-Build the web client first. Use `wrangler.review.jsonc` with a dedicated `AUTH_SECRET`. Set `REVIEW_VERA_DIGEST` and `REVIEW_LEO_DIGEST` as Worker secrets. Each is the unpadded base64url SHA-256 digest of a different randomly generated password with at least 144 bits of entropy. Keep originals in a password manager and share them only via the private review fields. Keep production credentials and all admin and OAuth bindings out of this deployment.
+| Store | Wrangler configuration | Exact HTTPS origin | Rate limit namespace |
+| --- | --- | --- | --- |
+| TestFlight | `wrangler.review.jsonc` | `https://whoswiser-review.eagerpatch.workers.dev` | `481739` |
+| Google Play | `wrangler.play-review.jsonc` | `https://whoswiser-play-review.eagerpatch.workers.dev` | `481740` |
 
-Select **Demokonto** on the iOS welcome screen. The two fictional accounts start with a chat and a pending duel invitation. Each can sign in on a separate device. Sessions live in memory and expire on the server after eight hours. Deleting a profile gives the demo account a fresh identity on its next login. Use a regular guest to test Google Cast because the receiver connects to whoswiser.com.
+Build the web client first. Always pass the store's `--config <filename>` to Wrangler for both secret management and deployment. Keep every Durable Object binding local to its Worker. Each Worker accepts requests only at its configured `REVIEW_ORIGIN`. A browser's `Origin` header must match when present. Native clients can omit it. Login requires a client IP and allows up to ten attempts per minute per IP via the store's own limiter.
+
+Generate a separate `AUTH_SECRET` per Worker and four independent random passwords, one per account per store, each with at least 144 bits of entropy. Set `REVIEW_VERA_DIGEST` and `REVIEW_LEO_DIGEST` as Worker secrets using the unpadded base64url SHA-256 digests of that store's passwords. Keep the originals in a password manager and share them only via that store's private review fields. Keep production credentials and all admin and OAuth bindings out of both deployments.
+
+The demo accounts `vera` and `leo` start with a chat and a pending duel invitation. Each can sign in on a separate device. Sessions expire on the server after eight hours. Deleting a profile gives that store's demo account a fresh identity on its next login. Use a regular guest to test Google Cast because the receiver connects to whoswiser.com.

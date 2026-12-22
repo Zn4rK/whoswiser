@@ -23,6 +23,7 @@ import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.LocalSaveableStateRegistry
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.*
 import androidx.compose.ui.graphics.Color
@@ -63,7 +64,10 @@ class MainActivity : AppCompatActivity() {
                 background = CanvasColor, surface = Color.White, onSurface = Ink, onBackground = Ink,
                 secondary = Accent, secondaryContainer = Mist, onSecondaryContainer = Ink,
                 outline = Muted, onSurfaceVariant = Muted, surfaceVariant = Mist, surfaceContainerHigh = Color.White)) {
-                Quiz(game)
+                // Drop review UI state (chat drafts, codes, etc.) with the in-memory session.
+                if (game.reviewing) {
+                    CompositionLocalProvider(LocalSaveableStateRegistry provides null) { Quiz(game) }
+                } else Quiz(game)
             }
         }
     }
@@ -160,7 +164,7 @@ private fun Quiz(game: Game) {
     // Presentation is local UI state. The visible room owns one connection in either layout.
     var presenting by rememberSaveable(page is Screen.Host) { mutableStateOf(false) }
     // The receiver resolves codes against its own origin. Never send local test codes to it.
-    val cast = if (page is Screen.Host && BuildConfig.CAST_ID.isNotEmpty() && game.origin == BuildConfig.ORIGIN)
+    val cast = if (page is Screen.Host && !game.reviewing && BuildConfig.CAST_ID.isNotEmpty() && game.origin == BuildConfig.ORIGIN)
         hostCast(page.room.code) else null
     BackHandler(enabled = pick != null || (page != Screen.Welcome && page != Screen.Home)) {
         if (presenting) presenting = false else game.back()

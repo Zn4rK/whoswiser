@@ -4,6 +4,16 @@
     <string name="open_browser">Öppna %1$s i en webbläsare.</string>
     <string name="continue_google">Fortsätt med Google</string>
     <string name="continue_apple">Fortsätt med Apple</string>
+    <string name="demo_account">Demokonto</string>
+    <string name="demo_info">Använd uppgifterna du fick med ditt demokonto. Du spelar i en separat miljö med andra demospelare. Du loggas ut när appen stängs.</string>
+    <string name="demo_username">Användarnamn</string>
+    <string name="demo_password">Lösenord</string>
+    <string name="demo_signed_in">Demokonto · Separat spelmiljö</string>
+    <string name="demo_codes">Koderna fungerar bara mellan demokonton.</string>
+    <string name="demo_cast">Vill du testa Google Cast? Logga ut från demokontot och spela som gäst.</string>
+    <string name="demo_failed">Kontrollera demokontots användarnamn och lösenord och försök igen.</string>
+    <string name="demo_wait">För många försök. Vänta en minut och försök igen.</string>
+    <string name="demo_unavailable">Det går inte att logga in på demokontot just nu. Försök igen senare.</string>
     <string name="sign_in_check">Kontrollerar inloggningssätt …</string>
     <string name="sign_in_load_error">Det gick inte att hämta inloggningssätten.</string>
     <string name="retry">Försök igen</string>

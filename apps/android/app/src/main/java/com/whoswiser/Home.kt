@@ -38,6 +38,7 @@ import androidx.compose.ui.unit.dp
 @Composable
 fun Welcome(game: Game) {
     var guest by rememberSaveable(game.origin) { mutableStateOf(false) }
+    var demo by remember { mutableStateOf(false) }
     val showSignIn = game.sessionReady && !game.hasSession && !game.awaitingName && !game.retryLogin
     LaunchedEffect(game.origin, showSignIn) {
         if (showSignIn) game.loadProviders()
@@ -46,11 +47,12 @@ fun Welcome(game: Game) {
     val naming = game.awaitingName || guest
     val back = {
         guest = false
+        demo = false
         if (game.awaitingName) game.cancelLogin()
     }
-    BackHandler(enabled = naming, onBack = back)
+    BackHandler(enabled = naming || demo) { if (!game.busy) back() }
     Wordmark(Modifier.fillMaxWidth().padding(top = Space.tight).arrive(), large = true)
-    Owl(if (compactWidth() || naming) 140.dp else 196.dp, Modifier.background(
+    Owl(if (compactWidth() || naming || demo) 140.dp else 196.dp, Modifier.background(
         androidx.compose.ui.graphics.Brush.radialGradient(listOf(Apricot, Apricot.copy(alpha = 0f))),
     ).arrive(30), interactive = true)
     Tile(Modifier.arrive(65)) {
@@ -65,6 +67,7 @@ fun Welcome(game: Game) {
                         CTA(txt(R.string.reconnect)) { game.resumeSession() }
                     }
                 }
+                demo && game.canUseDemo -> DemoSignIn(game, back)
                 naming -> {
                     PlayerName(game, account = game.awaitingName)
                     TextButton(onClick = back, enabled = !game.busy) { Text(txt(R.string.back)) }
@@ -82,13 +85,48 @@ fun Welcome(game: Game) {
                         PlayerName(game, account = false)
                         ProviderOptions(game)
                     }
+                    if (game.canUseDemo) TextButton(onClick = { demo = true }, enabled = !game.busy) {
+                        Text(txt(R.string.demo_account), style = QuizType.action)
+                    }
                 }
             }
         }
     }
     if (!game.busy && !naming && !game.retryLogin) AppLanguagePicker()
     AccountLinks()
-    if (!game.busy && !game.awaitingName && !game.retryLogin) ServerSettings(game)
+    if (!demo && !game.busy && !game.awaitingName && !game.retryLogin) ServerSettings(game)
+}
+
+@Composable
+private fun DemoSignIn(game: Game, back: () -> Unit) {
+    // Neither field belongs in saved instance state, even on an interrupted sign-in.
+    var username by remember { mutableStateOf("") }
+    var password by remember { mutableStateOf("") }
+    val ready = username.isNotBlank() && password.isNotEmpty() && !game.busy
+    val submit = {
+        if (ready) {
+            game.signInDemo(username, password)
+            password = ""
+        }
+    }
+    Title(txt(R.string.demo_account), 25, centered = true)
+    Copy(txt(R.string.demo_info), centered = true)
+    OutlinedTextField(
+        username, { if (it.length <= 64) username = it }, Modifier.fillMaxWidth(),
+        enabled = !game.busy, singleLine = true, label = { Text(txt(R.string.demo_username)) },
+        shape = RoundedCornerShape(ShapeSize.field.dp),
+        keyboardOptions = KeyboardOptions(autoCorrectEnabled = false, imeAction = ImeAction.Next),
+    )
+    OutlinedTextField(
+        password, { if (it.length <= 256) password = it }, Modifier.fillMaxWidth(),
+        enabled = !game.busy, singleLine = true, label = { Text(txt(R.string.demo_password)) },
+        shape = RoundedCornerShape(ShapeSize.field.dp), visualTransformation = PasswordVisualTransformation(),
+        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Password, autoCorrectEnabled = false,
+            imeAction = ImeAction.Done),
+        keyboardActions = KeyboardActions { submit() },
+    )
+    CTA(txt(R.string.sign_in), enabled = ready, action = submit)
+    TextButton(onClick = back, enabled = !game.busy) { Text(txt(R.string.cancel)) }
 }
 
 @Composable

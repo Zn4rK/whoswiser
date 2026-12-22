@@ -70,7 +70,10 @@ internal fun Screen.canPlan(category: String?) = this is Screen.Browse ||
     (this is Screen.Result && result.category == category)
 
 class Game(app: Application) : AndroidViewModel(app) {
-    private val api = Api(app)
+    // Keep review requests bound to a separate client for its entire lifetime.
+    private val regularApi = Api(app)
+    private var api by mutableStateOf(regularApi)
+    val reviewing get() = api.isReview
     internal val answerRuns = AnswerRuns()
     private var cachedPool: Pool? = null
     private var questionLanguage = QuestionLanguage.current
@@ -122,7 +125,9 @@ class Game(app: Application) : AndroidViewModel(app) {
         private set
     val hasSession get() = api.token != null
     val savedGuest get() = api.hasGuest
-    val guest get() = !provider.isLoginProvider()
+    val guest get() = !provider.isPlayerAccount()
+    internal val canUseDemo get() = sessionReady && screen == Screen.Welcome && profileId == null &&
+        !awaitingName && !retryLogin && !browserOpen && browserUrl == null && api.canReview
     internal var social by mutableStateOf<Social?>(null)
         private set
 
@@ -148,6 +153,8 @@ class Game(app: Application) : AndroidViewModel(app) {
 
     /** Custom Tabs can return to this ViewModel or launch a completely fresh process. */
     fun open(uri: Uri?) {
+        // App links and OAuth callbacks belong to the regular account flow.
+        if (reviewing) return
         val result = uri?.let { parseBrowserResult(it.toString()) }
         val invite = uri?.takeIf { it.isHierarchical }?.let { inviteCodeFrom(it.scheme, it.host, it.pathSegments) }
         if (!opened) {
@@ -166,6 +173,13 @@ class Game(app: Application) : AndroidViewModel(app) {
         answerRuns.clear()
         social?.close()
         social = null
+        roomConnection = null
+        if (reviewing) {
+            inviteCode = ""
+            api = regularApi
+        }
+        avatar = Collectibles.avatars.keys.first()
+        accessory = null
         cachedPool = null
         name = ""
         provider = null
@@ -185,7 +199,7 @@ class Game(app: Application) : AndroidViewModel(app) {
     internal suspend fun languages() = api.languages()
 
     suspend fun loadProviders() {
-        if (checkingProviders) return
+        if (reviewing || checkingProviders) return
         val origin = api.origin
         checkingProviders = true
         try {
@@ -201,6 +215,7 @@ class Game(app: Application) : AndroidViewModel(app) {
     }
 
     fun receiveInvite(input: String) {
+        if (reviewing) return
         val code = input.uppercase()
         if (!code.matches(invitationCode)) return
         inviteCode = code
@@ -208,6 +223,7 @@ class Game(app: Application) : AndroidViewModel(app) {
     }
 
     internal fun resumeSession(result: BrowserResult? = null) = perform {
+        if (reviewing) return@perform
         sessionReady = false
         api.restore()
         sessionReady = true
@@ -226,7 +242,19 @@ class Game(app: Application) : AndroidViewModel(app) {
         if (hasSession) enter(api.call("me"))
     }
 
+    internal fun signInDemo(username: String, password: String) = perform {
+        if (!canUseDemo || username.isBlank() || password.isEmpty()) throw ApiError("demo_failed")
+        val review = ReviewAccount.signIn(username, password)
+        currentCoroutineContext().ensureActive()
+        if (!canUseDemo) throw ApiError("demo_failed")
+        // Discard any production invitation, including links received during sign-in.
+        inviteCode = ""
+        api = Api(getApplication(), review)
+        enter(review.user)
+    }
+
     private suspend fun enter(user: User, destination: AfterLogin = AfterLogin.Home) {
+        if (reviewing != (user.provider == ReviewAccount.PROVIDER)) throw ApiError("auth_failed")
         if (profileId != user.id) {
             answerRuns.clear()
             cachedPool = null
@@ -236,16 +264,18 @@ class Game(app: Application) : AndroidViewModel(app) {
             progressRequest++
         }
         profileId = user.id
-        avatar = cosmetics.getString("$styleKey/avatar", null)?.takeIf { it in Collectibles.avatars }
-            ?: Collectibles.avatars.keys.first()
-        accessory = cosmetics.getString("$styleKey/hat", null)?.takeIf { it in Collectibles.accessories }
+        avatar = (if (reviewing) null else cosmetics.getString("$styleKey/avatar", null))
+            ?.takeIf { it in Collectibles.avatars } ?: Collectibles.avatars.keys.first()
+        accessory = if (reviewing) null else cosmetics.getString("$styleKey/hat", null)
+            ?.takeIf { it in Collectibles.accessories }
         name = user.name
         provider = user.provider
         social?.close()
+        val client = api
         social = if (guest) null else Social(
-            user.id, SocialApi(api.origin, requireNotNull(api.token)), viewModelScope
+            user.id, SocialApi(client.origin, requireNotNull(client.token)), viewModelScope
         ) {
-            if (profileId == user.id && !busy) perform { throw ApiError("unauthorized") }
+            if (client === api && profileId == user.id && !busy) perform { throw ApiError("unauthorized") }
         }
         show(user.nextScreen(inviteCode, destination))
         if (guest) {
@@ -274,9 +304,10 @@ class Game(app: Application) : AndroidViewModel(app) {
             } catch (e: ApiError) {
                 ensureActive()
                 if (e.code == "unauthorized") {
+                    val wasDemo = reviewing
                     resetPlayer()
                     try {
-                        api.replaceSession(null)
+                        if (!wasDemo) api.replaceSession(null)
                     } catch (_: IOException) {
                         error = ApiError("credential_store").message
                         return@launch
@@ -302,7 +333,7 @@ class Game(app: Application) : AndroidViewModel(app) {
     }
 
     fun switchServer(url: String) {
-        if (busy) return
+        if (busy || reviewing) return
         api.configure(url)
         resetPlayer()
         providers = null
@@ -311,7 +342,9 @@ class Game(app: Application) : AndroidViewModel(app) {
     }
 
     fun register(nick: String) = perform {
+        if (reviewing) return@perform
         val session = api.call<Session>("users", buildJsonObject { put("name", nick.trim()) })
+        if (session.user.provider != null) throw ApiError("auth_failed")
         api.replaceSession(session.token)
         enter(session.user)
     }
@@ -328,6 +361,7 @@ class Game(app: Application) : AndroidViewModel(app) {
     }
 
     internal fun startLogin(provider: String, switch: Boolean = false) = perform {
+        if (reviewing) return@perform
         // A previously verified collision can be restored before the provider list has loaded.
         if (!provider.isLoginProvider() || (!switch && providers?.supports(provider) != true)) throw ApiError("auth_unavailable")
         val linking = hasSession && !switch
@@ -416,6 +450,7 @@ class Game(app: Application) : AndroidViewModel(app) {
     }
 
     fun cancelLogin() = perform {
+        if (reviewing) return@perform
         api.saveLogin(null)
         retryLogin = false
         awaitingName = false
@@ -425,8 +460,10 @@ class Game(app: Application) : AndroidViewModel(app) {
     fun leaveAccount(delete: Boolean) = perform {
         val result = api.call<Acknowledgement>(if (delete) "auth/delete" else "auth/logout", emptyBody)
         if (!result.ok) throw ApiError("auth_failed")
-        if (delete) cosmetics.edit().remove("$styleKey/avatar").remove("$styleKey/hat").apply()
-        api.replaceSession(null)
+        if (!reviewing) {
+            if (delete) cosmetics.edit().remove("$styleKey/avatar").remove("$styleKey/hat").apply()
+            api.replaceSession(null)
+        }
         inviteCode = ""
         resetPlayer()
         if (hasSession) enter(api.call("me"))
@@ -535,10 +572,10 @@ class Game(app: Application) : AndroidViewModel(app) {
         if (!Collectibles.available(options, choice, current.correct)) return
         if (hat) {
             accessory = choice.takeUnless { it == "none" }
-            cosmetics.edit().putString("$styleKey/hat", accessory).apply()
+            if (!reviewing) cosmetics.edit().putString("$styleKey/hat", accessory).apply()
         } else {
             avatar = choice
-            cosmetics.edit().putString("$styleKey/avatar", choice).apply()
+            if (!reviewing) cosmetics.edit().putString("$styleKey/avatar", choice).apply()
         }
     }
 
@@ -730,22 +767,24 @@ class Game(app: Application) : AndroidViewModel(app) {
     fun roomNetworkChanged() { roomConnection?.reconnect() }
 
     suspend fun watchRoom(code: String) {
-        val token = api.token ?: return
+        if (!hosting(code)) return
+        val client = api
+        val token = client.token ?: return
         val path = "rooms/$code"
         val link = RoomConnection(
-            open = { RoomSocket(api.origin, code, token) },
-            read = { api.call(path) },
-            post = { action, body -> api.call("$path/$action", body) },
-            current = { (screen as? Screen.Host)?.takeIf { it.room.code == code } },
-            accept = { if (hosting(code) && it.code == code) host(it) },
-            interrupted = { if (hosting(code)) disconnected = true },
+            open = { RoomSocket(client.origin, code, token) },
+            read = { client.call(path) },
+            post = { action, body -> client.call("$path/$action", body) },
+            current = { (screen as? Screen.Host)?.takeIf { api === client && it.room.code == code } },
+            accept = { if (api === client && hosting(code) && it.code == code) host(it) },
+            interrupted = { if (api === client && hosting(code)) disconnected = true },
         )
         roomConnection = link
         try {
             link.watch()
         } catch (e: ApiError) {
-            if (hosting(code)) {
-                api.room = null
+            if (api === client && hosting(code)) {
+                client.room = null
                 show(Screen.Home)
                 error = if (e.code == "not_found") txt(R.string.room_closed) else e.message
             }
@@ -859,22 +898,23 @@ class Game(app: Application) : AndroidViewModel(app) {
     suspend fun refresh() {
         val page = screen
         if (busy || guest) return
+        val client = api
         try {
             when (page) {
                 Screen.Home -> {
-                    val updated = api.call<List<Duel>>("duels")
-                    if (!busy && screen === page) duels = updated
+                    val updated = client.call<List<Duel>>("duels")
+                    if (api === client && !busy && screen === page) duels = updated
                 }
                 is Screen.Match -> {
-                    val updated = api.call<Duel>("duels/${page.duel.id}")
-                    if (!busy && screen === page) show(Screen.Match(updated))
+                    val updated = client.call<Duel>("duels/${page.duel.id}")
+                    if (api === client && !busy && screen === page) show(Screen.Match(updated))
                 }
                 else -> return
             }
-            disconnected = false
+            if (client === api) disconnected = false
         } catch (e: Exception) {
             if (e is CancellationException) throw e
-            if (screen !== page || busy) return
+            if (client !== api || screen !== page || busy) return
             disconnected = true
         }
     }

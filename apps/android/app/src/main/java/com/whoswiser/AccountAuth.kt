@@ -24,14 +24,16 @@ enum class AfterLogin { Home, CreateDuel, JoinDuel, Friends }
 
 internal fun String?.isLoginProvider() = this == "apple" || this == "google"
 
+internal fun String?.isPlayerAccount() = isLoginProvider() || this == ReviewAccount.PROVIDER
+
 internal fun localTestOrigin(origin: String) =
     origin.matches(Regex("http://(?:127\\.0\\.0\\.1|localhost)(?::[0-9]{1,5})?")) && validOrigin(origin)
 
 internal fun User.nextScreen(invite: String, destination: AfterLogin): Screen = when {
     invite.isNotEmpty() || destination == AfterLogin.JoinDuel ->
-        if (provider.isLoginProvider()) Screen.Join else Screen.Account(AfterLogin.JoinDuel)
-    destination == AfterLogin.CreateDuel && !provider.isLoginProvider() -> Screen.Account(AfterLogin.CreateDuel)
-    destination == AfterLogin.Friends -> if (provider.isLoginProvider()) Screen.Friends else Screen.Account(destination)
+        if (provider.isPlayerAccount()) Screen.Join else Screen.Account(AfterLogin.JoinDuel)
+    destination == AfterLogin.CreateDuel && !provider.isPlayerAccount() -> Screen.Account(AfterLogin.CreateDuel)
+    destination == AfterLogin.Friends -> if (provider.isPlayerAccount()) Screen.Friends else Screen.Account(destination)
     else -> Screen.Home
 }
 
@@ -97,6 +99,10 @@ internal data class SavedGuest(val token: String, val room: String?)
 internal data class Credentials(
     val token: String? = null, val pending: PendingLogin? = null, val guest: SavedGuest? = null,
 ) {
+    val canStartDemo get() = token == null && pending == null && guest == null
+    val persistable get() = !ReviewAccount.reserved(token) && !ReviewAccount.reserved(guest?.token) &&
+        (pending == null || pending.provider.isLoginProvider())
+
     // Account switching never merges identities. Logging out restores the previous guest, if any.
     fun replace(newToken: String?, saveGuest: Boolean, room: String?): Credentials {
         if (newToken == null) return Credentials(token = guest?.token)
@@ -109,7 +115,7 @@ internal data class Credentials(
 internal data class AuthReply(val user: User? = null, val token: String? = null, val nameRequired: Boolean = false) {
     fun session(expectedProvider: String): Session {
         if (user == null || !expectedProvider.isLoginProvider() || user.provider != expectedProvider ||
-            token.isNullOrBlank() || nameRequired) {
+            token.isNullOrBlank() || ReviewAccount.reserved(token) || nameRequired) {
             throw ApiError("auth_failed")
         }
         return Session(token, user)

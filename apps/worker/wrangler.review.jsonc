@@ -7,6 +7,7 @@
   "compatibility_date": "2025-09-01",
   "compatibility_flags": ["nodejs_compat"],
   "observability": { "enabled": false },
+  "vars": { "REVIEW_ORIGIN": "https://whoswiser-review.eagerpatch.workers.dev" },
   "secrets": { "required": ["AUTH_SECRET", "REVIEW_VERA_DIGEST", "REVIEW_LEO_DIGEST"] },
   "ratelimits": [
     { "name": "REVIEW_LOGIN_LIMITER", "namespace_id": "481739", "simple": { "limit": 10, "period": 60 } }

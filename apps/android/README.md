@@ -29,6 +29,16 @@ cd apps/android
 
 Appen använder [den publika Workern](https://whoswiser.com/) och Cast-ID `DF92C4B2`. Välj `http://10.0.2.2:8787` i Android-emulatorn för att testa mot utvecklingsdatorn. Vid byte av server döljs Cast-knappen eftersom mottagaren söker rum på den publika adressen. För en fysisk mobil eller spel över flera enheter måste alla nå samma adress. Välj **Byt server** på namnsidan eller under **Profil**. Varje adress har en separat session. Bara debugversionen läser det sparade servervalet och tillåter lokal HTTP.
 
+## Granskaråtkomst i Google Play
+
+Lägg de två separata demokontonas uppgifter i **Play Console → App content → App access**. Spara inga lösenord i repot, butiksbeskrivningen eller skärmbilderna.
+
+1. Starta en ny installation utan aktiv profil. Välj **Demo account** (svenska **Demokonto**) på välkomstskärmen. Fyll i **Username** och **Password** från Play Console och välj **Sign in**. Ingen Apple- eller Google-inloggning behövs.
+2. Öppna **Friends** för att chatta med det andra demokontot och starta en duell. Använd det andra kontot på en annan testenhet eller växla konto via **Profile → Account settings → Sign out**. Kontoradering finns under **Delete account** i samma meny.
+3. I **Couch Quiz** kan en annan spelare skanna rummets QR-kod med mobilen och delta på demowebben. För att prova Google Cast, logga ut från demot och välj **Play as a guest**. Cast-mottagaren tar endast emot rum på den publika servern.
+
+Android använder en egen Worker på `https://whoswiser-play-review.eagerpatch.workers.dev`. Demoinloggningen skickas till `POST /api/review/login` där. Appen behåller demosessionen enbart i minnet och håller demots anrop, chatt, inbjudningar och rum åtskilda från ordinarie spelare och iOS-demot. En aktiv gästprofil eller annan inloggning kan inte ersättas med ett demokonto.
+
 ## Bygg för Google Play
 
 Från `apps/android` bygger följande kommando en Android App Bundle i `app/build/outputs/bundle/release/app-release.aab` och kör enhetstesterna för release.

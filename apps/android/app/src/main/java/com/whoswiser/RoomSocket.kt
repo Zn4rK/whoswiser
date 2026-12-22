@@ -7,9 +7,11 @@ import kotlinx.serialization.SerializationException
 import kotlinx.serialization.json.*
 import okhttp3.*
 import java.io.IOException
+import java.net.URL
 
 // No application-level heartbeat. A quiet lobby should generate no Worker requests.
-internal val liveClient = OkHttpClient.Builder().followRedirects(false).build()
+internal val liveClient = OkHttpClient.Builder().followRedirects(false).followSslRedirects(false)
+    .cookieJar(CookieJar.NO_COOKIES).build()
 
 // Recover quickly from a single radio handoff. Repeated failures use bounded backoff.
 internal fun retryDelay(failures: Int): Long =
@@ -27,6 +29,7 @@ private fun parseRoom(text: String): Room = try {
  * The caller's coroutine handles snapshots and acknowledges commands in order.
  */
 internal class RoomSocket(origin: String, private val code: String, token: String) {
+    init { ReviewAccount.checkRoute(URL("$origin/api/rooms/$code/ws"), token) }
     private val request = Request.Builder().url("$origin/api/rooms/$code/ws")
         .header(QuestionLanguage.HEADER, QuestionLanguage.current).header("Authorization", "Bearer $token").build()
     private val messages = Channel<Result<Room>>(capacity = 128)

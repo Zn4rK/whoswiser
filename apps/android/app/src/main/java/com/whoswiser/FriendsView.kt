@@ -115,7 +115,7 @@ private fun ColumnScope.FriendList(game: Game, social: Social, board: Friends, l
     LazyColumn(Modifier.weight(1f), state = listState, contentPadding = PaddingValues(bottom = Space.panel),
         verticalArrangement = Arrangement.spacedBy(Space.section)) {
         if (!board.agreed) item("rules") { CommunityRules(social, needsConsent = true) }
-        if (board.agreed) item("invite") { FriendCodes(social, board.code, adding) { adding = it } }
+        if (board.agreed) item("invite") { FriendCodes(social, board.code, adding, game.reviewing) { adding = it } }
         if (incoming.isNotEmpty()) {
             item("incoming") { Title(txt(R.string.requests), 22) }
             items(incoming, key = { it.id }) { PlayerCard(game, social, it, board.agreed) }
@@ -187,7 +187,7 @@ private fun CommunityRules(social: Social, needsConsent: Boolean) {
 
 @Suppress("DEPRECATION")
 @Composable
-private fun FriendCodes(social: Social, code: String, adding: Boolean, setAdding: (Boolean) -> Unit) {
+private fun FriendCodes(social: Social, code: String, adding: Boolean, reviewing: Boolean, setAdding: (Boolean) -> Unit) {
     val context = LocalContext.current
     val clipboard = LocalClipboardManager.current
     val focus = LocalFocusManager.current
@@ -234,7 +234,7 @@ private fun FriendCodes(social: Social, code: String, adding: Boolean, setAdding
                                 contentDescription = if (copied) txt(R.string.copied) else txt(R.string.copy_friend_code)
                             })
                     }
-                    Row(Modifier.weight(1f).tilePress({ context.share(txt(R.string.friend_invite, code)) })
+                    if (!reviewing) Row(Modifier.weight(1f).tilePress({ context.share(txt(R.string.friend_invite, code)) })
                         .background(Color.White, CircleShape).padding(vertical = Space.tight),
                         verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.spacedBy(Space.tight, Alignment.CenterHorizontally)) {
@@ -244,6 +244,7 @@ private fun FriendCodes(social: Social, code: String, adding: Boolean, setAdding
                     }
                 }
             }
+            if (reviewing) Copy(txt(R.string.demo_codes), size = 14)
             CTA(txt(R.string.add_friend)) {
                 setAdding(true)
                 focusOnOpen = true

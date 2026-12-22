@@ -14,6 +14,9 @@ import java.net.HttpURLConnection
 import java.net.URL
 
 class ApiError(val code: String) : IOException(when (code) {
+    "demo_failed" -> txt(R.string.demo_failed)
+    "demo_wait" -> txt(R.string.demo_wait)
+    "demo_unavailable" -> txt(R.string.demo_unavailable)
     "auth_unavailable" -> txt(R.string.auth_unavailable)
     "account_required" -> txt(R.string.account_required)
     "auth_failed" -> txt(R.string.auth_failed)
@@ -65,9 +68,11 @@ internal fun RoomVote.payload(game: Int) = buildJsonObject {
     put("count", count)
 }
 
-class Api(context: Context) {
+internal class Api(context: Context, private val review: ReviewAccount? = null) {
+    val isReview get() = review != null
+    private var reviewRoom: String? = null
     private val settings = context.getSharedPreferences("settings", Context.MODE_PRIVATE)
-    var origin: String = if (BuildConfig.DEBUG) {
+    var origin: String = if (isReview) ReviewAccount.ORIGIN else if (BuildConfig.DEBUG) {
         settings.getString("origin", null)?.takeIf(::validOrigin) ?: BuildConfig.ORIGIN
     } else BuildConfig.ORIGIN
         private set
@@ -75,31 +80,38 @@ class Api(context: Context) {
     private val store = CredentialStore(settings)
     private var credentials by mutableStateOf(Credentials())
     private val roomKey get() = "room@$origin"
-    val token get() = credentials.token
+    val token get() = review?.token ?: credentials.token
+    val canReview get() = !isReview && credentials.canStartDemo
     internal val pending get() = credentials.pending
     internal val hasGuest get() = credentials.guest != null
     var room: String?
-        get() = settings.getString(roomKey, null)
-        set(value) { settings.edit().putString(roomKey, value).apply() }
+        get() = if (isReview) reviewRoom else settings.getString(roomKey, null)
+        set(value) {
+            if (isReview) reviewRoom = value
+            else settings.edit().putString(roomKey, value).apply()
+        }
 
     fun configure(url: String) {
-        require(BuildConfig.DEBUG && validOrigin(url))
+        require(!isReview && BuildConfig.DEBUG && validOrigin(url))
         origin = url
         credentials = Credentials()
         settings.edit().putString("origin", origin).apply()
     }
 
     internal suspend fun restore() {
+        check(!isReview)
         credentials = store.load(origin)
     }
 
     internal suspend fun saveLogin(login: PendingLogin?) {
+        check(!isReview)
         val next = credentials.copy(pending = login)
         store.save(origin, next)
         credentials = next
     }
 
     internal suspend fun replaceSession(token: String?, keepRoom: Boolean = false, saveGuest: Boolean = false) {
+        if (isReview || ReviewAccount.reserved(token)) throw ApiError("auth_failed")
         val restored = if (token == null) credentials.guest else null
         val next = credentials.replace(token, saveGuest, room)
         store.save(origin, next, clearRoom = !keepRoom, restoredRoom = restored?.room)
@@ -161,6 +173,7 @@ internal suspend fun <T> exchange(
     url: URL, bearer: String?, body: JsonObject?, streamAnswer: Boolean = false,
     read: suspend (HttpURLConnection) -> T,
 ): T = withContext(Dispatchers.IO) {
+    ReviewAccount.checkRoute(url, bearer)
     val http = url.openConnection() as HttpURLConnection
     try {
         http.instanceFollowRedirects = false
@@ -196,4 +209,7 @@ internal suspend fun <T> exchange(
 
 fun validOrigin(url: String): Boolean =
     url.matches(Regex("https?://[a-zA-Z0-9._-]+(:[0-9]{1,5})?")) &&
-        runCatching { URL(url).port in -1..65535 }.getOrDefault(false)
+        runCatching {
+            val target = URL(url)
+            target.port in -1..65535 && !target.host.equals(URL(ReviewAccount.ORIGIN).host, ignoreCase = true)
+        }.getOrDefault(false)

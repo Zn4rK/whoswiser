@@ -81,6 +81,7 @@ internal fun socialError(e: Exception): String = when ((e as? ApiError)?.code) {
 /** Bound to a single verified session. A later account cannot inherit an old pending request. */
 internal class SocialApi(origin: String, private val bearer: String) {
     private val base = "$origin/api/friends"
+    init { ReviewAccount.checkRoute(URL(base), bearer) }
 
     private suspend inline fun <reified T> fetch(path: String, body: JsonObject? = null): T =
         exchange(URL(base + path), bearer, body) { connection ->

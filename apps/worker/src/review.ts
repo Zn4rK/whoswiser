@@ -11,13 +11,16 @@ export { DirectoryDO, DuelDO, LadderDO, RoomDO, SetDO, SocialDO, StatsDO, UserDO
 export type ReviewEnv = Omit<Env, "ACCOUNTS"> & {
   ACCOUNTS: Env["ACCOUNTS"] | DurableObjectNamespace<ReviewAccountDO>;
   ASSETS?: Fetcher;
+  REVIEW_ORIGIN?: string;
   REVIEW_VERA_DIGEST?: string;
   REVIEW_LEO_DIGEST?: string;
   REVIEW_LOGIN_LIMITER?: RateLimit;
 };
 
-const origin = "https://whoswiser-review.eagerpatch.workers.dev";
-const local = new Set(["127.0.0.1", "localhost", "[::1]", "test"]);
+const reviewOrigins = new Set([
+  "https://whoswiser-review.eagerpatch.workers.dev",
+  "https://whoswiser-play-review.eagerpatch.workers.dev",
+]);
 const credentials = z.strictObject({ username: z.string(), password: z.string() });
 const encodedDigest = /^[\w-]{43}$/;
 const bearer = /^Bearer review\.(ww\.[\w-]{43})$/;
@@ -51,13 +54,11 @@ async function loginBody(request: Request) {
   }
 }
 
-async function login(request: Request, env: ReviewEnv, deployed: boolean) {
-  if (deployed) {
-    const ip = request.headers.get("CF-Connecting-IP");
-    if (!ip || !env.REVIEW_LOGIN_LIMITER) return unavailable();
-    const { success } = await env.REVIEW_LOGIN_LIMITER.limit({ key: ip });
-    if (!success) return failure(429, "rate_limited");
-  }
+async function login(request: Request, env: ReviewEnv) {
+  const ip = request.headers.get("CF-Connecting-IP");
+  if (!ip || !env.REVIEW_LOGIN_LIMITER) return unavailable();
+  const { success } = await env.REVIEW_LOGIN_LIMITER.limit({ key: ip });
+  if (!success) return failure(429, "rate_limited");
   const data = await loginBody(request);
   if (!data) return failure(400, "bad_request");
   const { username, password } = data;
@@ -85,8 +86,10 @@ function publicRoom(request: Request, url: URL) {
 export default {
   async fetch(request: Request, env: ReviewEnv, ctx: ExecutionContext) {
     const url = new URL(request.url);
-    const deployed = url.origin === origin;
-    if (!deployed && !local.has(url.hostname)) return missing();
+    // Native requests omit Origin. Browser requests must stay in the same store's sandbox.
+    const origin = request.headers.get("Origin");
+    if (url.origin !== env.REVIEW_ORIGIN || !reviewOrigins.has(url.origin) ||
+        (origin !== null && origin !== url.origin)) return missing();
     const path = url.pathname;
     if (path !== "/api" && !path.startsWith("/api/")) {
       return env.ASSETS && (request.method === "GET" || request.method === "HEAD") ? env.ASSETS.fetch(request) : missing();
@@ -98,7 +101,7 @@ export default {
     if (path === "/api/review/login") {
       if (request.method !== "POST" || url.search) return missing();
       try {
-        return await login(request, env, deployed);
+        return await login(request, env);
       } catch {
         return unavailable();
       }

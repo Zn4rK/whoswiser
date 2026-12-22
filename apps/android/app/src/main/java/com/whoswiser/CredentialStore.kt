@@ -62,7 +62,9 @@ internal class CredentialStore(private val settings: SharedPreferences) {
 
     suspend fun load(origin: String): Credentials = withContext(Dispatchers.IO) {
         val saved = settings.getString("credentials@$origin", null)
-        if (saved != null) return@withContext secure { decrypt(origin, saved) }
+        if (saved != null) return@withContext secure {
+            decrypt(origin, saved).also { require(it.persistable) }
+        }
         val legacy = settings.getString("token@$origin", null) ?: return@withContext Credentials()
         // Migrate the old guest token and remove its plaintext copy in the same commit.
         val record = Credentials(token = legacy)
@@ -71,6 +73,7 @@ internal class CredentialStore(private val settings: SharedPreferences) {
     }
 
     suspend fun save(origin: String, value: Credentials, clearRoom: Boolean = false, restoredRoom: String? = null) = withContext(Dispatchers.IO) {
+        if (!value.persistable || origin == ReviewAccount.ORIGIN) throw ApiError("credential_store")
         val editor = settings.edit().remove("token@$origin")
         val item = "credentials@$origin"
         if (clearRoom) editor.putString("room@$origin", restoredRoom)

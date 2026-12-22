@@ -90,6 +90,7 @@ internal fun Host(game: Game, page: Screen.Host, cast: HostCast?, points: PointA
     }
     if (room.phase == "lobby") {
         ScreenControls(cast) { instructions = true }
+        if (game.reviewing) Copy(txt(R.string.demo_cast), centered = true, size = 14)
         Participation(game, room)
         if (BuildConfig.DEBUG && game.origin.startsWith("http://10.0.2.2")) Copy(
             txt(R.string.local_server), size = 14)

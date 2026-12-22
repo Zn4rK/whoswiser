@@ -181,6 +181,7 @@ internal fun ProfileAccount(game: Game) {
                     Copy(when (game.provider) {
                         "apple" -> txt(R.string.signed_in_apple)
                         "google" -> txt(R.string.signed_in_google)
+                        ReviewAccount.PROVIDER -> txt(R.string.demo_signed_in)
                         else -> txt(R.string.signed_in)
                     })
                 }
@@ -195,7 +196,7 @@ internal fun ProfileAccount(game: Game) {
                 }
             }
             GameplayAudioToggle()
-            ServerSettings(game)
+            if (!game.reviewing) ServerSettings(game)
         }
     }
     Tile(padding = Space.item, horizontalPadding = Space.group, radius = ShapeSize.action) {

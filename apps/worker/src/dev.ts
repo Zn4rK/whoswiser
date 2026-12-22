@@ -3,8 +3,11 @@
 import app from "./index";
 import { accountStub, type Env } from "./env";
 import { digest, randomKey, authenticate } from "./auth";
+import { ReviewAccountDO } from "./review-account-do";
 export * from "./index";
-export { ReviewAccountDO } from "./review-account-do";
+export { ReviewAccountDO };
+// Model two deployments with distinct account namespaces in the local test Worker.
+export class PlayReviewTestAccountDO extends ReviewAccountDO {}
 
 export default {
   async fetch(request: Request, env: Env, ctx: ExecutionContext) {

@@ -9,6 +9,7 @@
       { "name": "SOCIAL", "class_name": "SocialDO" },
       { "name": "ACCOUNTS", "class_name": "AccountDO" },
       { "name": "REVIEW_ACCOUNTS", "class_name": "ReviewAccountDO" },
+      { "name": "PLAY_REVIEW_ACCOUNTS", "class_name": "PlayReviewTestAccountDO" },
       { "name": "ROOM", "class_name": "RoomDO" },
       { "name": "USER", "class_name": "UserDO" },
       { "name": "DUEL", "class_name": "DuelDO" },
@@ -25,7 +26,8 @@
     { "tag": "v3", "new_sqlite_classes": ["RoomDO"] },
     { "tag": "v4", "new_sqlite_classes": ["AccountDO"] },
     { "tag": "v5", "new_sqlite_classes": ["SocialDO"] },
-    { "tag": "v6", "new_sqlite_classes": ["ReviewAccountDO"] }
+    { "tag": "v6", "new_sqlite_classes": ["ReviewAccountDO"] },
+    { "tag": "v7", "new_sqlite_classes": ["PlayReviewTestAccountDO"] }
   ],
   // Dev defaults only. Production: `wrangler secret put AUTH_SECRET` and `wrangler secret put ADMIN_TOKEN`.
   "vars": { "AUTH_SECRET": "dev-only-secret-change-me", "ADMIN_TOKEN": "dev-only-admin-token" }

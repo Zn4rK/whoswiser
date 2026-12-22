@@ -4,6 +4,16 @@
     <string name="open_browser">Open %1$s in a browser.</string>
     <string name="continue_google">Continue with Google</string>
     <string name="continue_apple">Continue with Apple</string>
+    <string name="demo_account">Demo account</string>
+    <string name="demo_info">Use the details supplied for your demo account. You’ll play in a separate space with other demo players. The session ends when the app closes.</string>
+    <string name="demo_username">Username</string>
+    <string name="demo_password">Password</string>
+    <string name="demo_signed_in">Demo account · Separate game environment</string>
+    <string name="demo_codes">These codes only work with other demo accounts.</string>
+    <string name="demo_cast">To try Google Cast, sign out of the demo account and play as a guest.</string>
+    <string name="demo_failed">Couldn’t sign in. Check your demo username and password.</string>
+    <string name="demo_wait">Too many attempts. Wait a minute and try again.</string>
+    <string name="demo_unavailable">Demo sign-in is temporarily unavailable. Try again later.</string>
     <string name="sign_in_check">Checking sign-in options…</string>
     <string name="sign_in_load_error">Couldn’t load sign-in options.</string>
     <string name="retry">Try again</string>
