@@ -2,6 +2,7 @@ import { SqliteDurableObject } from "durable-db/db";
 import {
   answerQuestion,
   GameError,
+  isFinished,
   isPending,
   joinDuel,
   languageOf,
@@ -81,6 +82,15 @@ export class DuelDO extends SqliteDurableObject<Env> {
         if (ws.readyState === WebSocket.OPEN) ws.close(4004, "Duel removed");
       }
     });
+  }
+
+  /** Update both home lists without changing the order, turn clock or past scores. */
+  async rename(user: User): Promise<void> {
+    const state = this.state;
+    const player = state?.players.find(p => p.id === user.id);
+    if (!state || !player || isFinished(state)) return;
+    player.name = user.name;
+    await this.commit(true, false);
   }
 
   private async hostActive(): Promise<boolean> {
@@ -195,8 +205,9 @@ export class DuelDO extends SqliteDurableObject<Env> {
       if (state.rematchId) return state.rematchId;
       const newId = crypto.randomUUID();
       const newCode = await directoryStub(this.env).claim(newId);
-      const challenger = state.players[seat.value]!;
-      const opponent = state.players[seat.value === 0 ? 1 : 0]!;
+      // Finished duels retain the names used at the time of play.
+      const challenger = players[seat.value]!;
+      const opponent = players[seat.value === 0 ? 1 : 0]!;
       await duelStub(this.env, newId).create(newId, newCode, [challenger, opponent], state.friendLink,
         [language, languageOf(state, seat.value === 0 ? 1 : 0)]);
       state.rematchId = newId;

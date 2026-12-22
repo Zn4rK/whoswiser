@@ -26,6 +26,7 @@ import {
   poolOverview,
   PoolStartRequestSchema,
   SignUpRequestSchema,
+  UpdateProfileSchema,
   type ErrorCode,
   type Language,
   type PoolNext,
@@ -33,6 +34,7 @@ import {
   type User,
 } from "@whoswiser/shared";
 import { friends, moderation } from "./social-api";
+import { permittedText } from "./social-content";
 import { identity } from "./identity";
 export { AccountDO } from "./account-do";
 import { authenticate, signToken, verifyToken, type Viewer } from "./auth";
@@ -335,6 +337,16 @@ app.post("/reports", async (c) => {
 });
 
 app.get("/profile", async (c) => c.json(await userStub(c.env, c.var.userId).profileView()));
+
+app.post("/profile", async (c) => {
+  // The shared store-review identities have fixed names across review sessions.
+  const { id, provider } = c.var.viewer;
+  if (provider === "review") throw new GameError("not_found");
+  const { name } = UpdateProfileSchema.parse(await c.req.json());
+  if (!permittedText(name)) throw new GameError("social_content");
+  const user = await unwrap(userStub(c.env, id).rename(name, !!provider));
+  return c.json({ ...user, provider });
+});
 
 app.get("/progress", async (c) => {
   const progress = await userStub(c.env, c.var.userId).progress(c.var.language);

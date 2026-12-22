@@ -239,6 +239,14 @@ Duels require a verified account for both players, including invitations and rem
 via QR uses a room ticket and never needs an account. Guests can save their progress
 by linking a provider that has no existing account. A successful link retires the guest token.
 
+`POST /api/profile` accepts only `{"name":"Sam"}` from the current guest or account
+and returns the same private player shape as `GET /api/me`. Names use the 1–16
+character signup limit and the friends content filter. Five changes per minute
+are allowed. Retrying the current name is free. The player ID and sessions stay
+the same. The player object queues the friends index and active duels with the
+change, then updates up to eight immediately and retries pending updates by alarm.
+Existing room aliases, completed matches and shared reviewer names stay fixed.
+
 Set the following Worker secrets from `apps/worker` with `npx wrangler secret put NAME`.
 Keep them out of source control, the web bundle and the native clients. Keep the existing
 `AUTH_SECRET` stable. It signs guest tokens and protects stored Apple revocation credentials.

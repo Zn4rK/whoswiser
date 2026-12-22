@@ -46,6 +46,10 @@ export class SocialDO extends SqliteDurableObject<Env> {
       "CREATE TABLE limits(owner TEXT NOT NULL, kind TEXT NOT NULL, until INTEGER NOT NULL, used INTEGER NOT NULL, PRIMARY KEY(owner,kind))",
       "CREATE INDEX limits_until ON limits(until)",
     ]] },
+    "0002_reported_names": { chunks: [[
+      "ALTER TABLE reports ADD COLUMN reported_name TEXT",
+      "UPDATE reports SET reported_name=(SELECT name FROM members WHERE id=reports.target) WHERE message=0",
+    ]] },
   };
   private sending = new Map<string, Promise<Result<ChatMessage>>>();
 
@@ -185,6 +189,15 @@ export class SocialDO extends SqliteDurableObject<Env> {
       }
       return this.snapshot(id);
     });
+  }
+
+  /** Refresh an existing membership without enrolling the player or changing any relationship. */
+  rename(id: string, name: string): void {
+    if (!this.sql.exec("UPDATE members SET name=? WHERE id=? AND name<>?", name, id, name).rowsWritten) return;
+    for (const { peer } of this.sql.exec<{peer:string}>(
+      "SELECT b AS peer FROM links WHERE a=? UNION ALL SELECT a FROM links WHERE b=?", id, id)) {
+      this.notify(peer);
+    }
   }
 
   private capacity(id: string) {
@@ -358,16 +371,16 @@ export class SocialDO extends SqliteDurableObject<Env> {
         "SELECT text FROM messages WHERE link=? AND id=? AND sender=? AND at>?",
         link.id, data.messageId, peer, Date.now() - LIFETIME).toArray()[0] : null;
       if (data.messageId && !row) throw new GameError("not_found");
-      // Copy only the reported text, never an entire conversation or client-supplied evidence.
-      this.sql.exec("INSERT OR IGNORE INTO reports(reporter,target,message,content,reason,at) VALUES(?,?,?,?,?,?)",
-        id, peer, data.messageId ?? 0, row?.text ?? null, data.reason, Date.now());
+      // Preserve the reported message or profile name as it appears on the server at report time.
+      this.sql.exec("INSERT OR IGNORE INTO reports(reporter,target,message,content,reason,at,reported_name) VALUES(?,?,?,?,?,?,?)",
+        id, peer, data.messageId ?? 0, row?.text ?? null, data.reason, Date.now(), row ? null : this.member(peer).name);
       return ok;
     });
   }
 
   reviews(after: number) {
     const rows = this.sql.exec<{id:number;target:string;name:string;content:string|null;reason:FriendReport["reason"];at:number;suspended:number}>(
-      `SELECT r.id,r.target,m.name,r.content,r.reason,r.at,m.suspended FROM reports r JOIN members m ON m.id=r.target
+      `SELECT r.id,r.target,coalesce(r.reported_name,m.name) AS name,r.content,r.reason,r.at,m.suspended FROM reports r JOIN members m ON m.id=r.target
        WHERE r.id>? AND r.at>? ORDER BY r.id LIMIT 50`, after, Date.now() - LIFETIME);
     return rows.toArray().map(r => ({ ...r, suspended: !!r.suspended }));
   }

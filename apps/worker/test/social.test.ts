@@ -61,6 +61,60 @@ describe("friends and chat", () => {
     expect((await list(a)).people).toEqual([]);
   });
 
+  it("updates friends, pending requests and new challenges without changing identity or chat history", async () => {
+    const {a,b} = await two();
+    const c = await Player.signUp("Clara");
+    await agree(c);
+    await request(a,c);
+    const message = await send(a,b,"Hej!");
+    const before = await list(a);
+    const changes = await Promise.all([b,c].map(async player => {
+      const res = await exports.default.fetch("http://test/api/friends/ws", {
+        headers: { Authorization:"Bearer "+player.session.token, Upgrade:"websocket" },
+      });
+      const socket = res.webSocket!;
+      socket.accept();
+      const event = new Promise<string>(resolve => socket.addEventListener("message", e=>resolve(String(e.data)), {once:true}));
+      return {socket,event};
+    }));
+    const name = "Åsa";
+    expect(await a.call("POST","/profile",{name})).toEqual({...a.session.user,name});
+    for (const {socket,event} of changes) {
+      expect(JSON.parse(await event)).toEqual({type:"changed"});
+      socket.close();
+    }
+    expect(await list(a)).toEqual(before);
+    expect((await list(b)).people[0]).toMatchObject({id:a.id,name,relation:"friend",unread:1,latest:message.text});
+    expect((await list(c)).people[0]).toMatchObject({id:a.id,name,relation:"incoming"});
+    expect((await messages(b,a)).messages).toEqual([message]);
+    const invitation = ChatMessage.parse(await a.call("POST",path(b,"challenge"),{nonce:crypto.randomUUID()}));
+    const invite = "/invites/"+invitation.duelCode;
+    expect(await b.call("GET",invite)).toMatchObject({hostName:name});
+    const duel = await b.call<DuelView>("POST",invite+"/join");
+    expect(duel.players[0]).toEqual({id:a.id,name});
+  });
+
+  it("filters renames and retains the reported profile name for moderation", async () => {
+    const {a,b} = await two();
+    const denied = await a.raw("POST","/profile",{name:"Jag ska döda dig"});
+    expect(denied.status).toBe(422);
+    expect(await denied.json()).toMatchObject({error:{code:"social_content"}});
+    expect(await a.call("GET","/me")).toEqual(a.session.user);
+    expect((await list(b)).people[0]?.name).toBe(a.session.user.name);
+    await b.call("POST",path(a,"report"),{reason:"inappropriate"});
+    await a.call("POST","/profile",{name:"Liv"});
+    expect((await reviews()).find(r=>r.target===a.id)).toMatchObject({name:a.session.user.name,content:null});
+  });
+
+  it("does not enroll a renamed account in friends", async () => {
+    const a = await Player.signUp("Alva");
+    await a.call("POST","/profile",{name:"Liv"});
+    await runInDurableObject(socialStub(env), async (_,state) => {
+      expect(state.storage.sql.exec("SELECT id FROM members WHERE id=?", a.id).toArray()).toEqual([]);
+    });
+    expect((await list(a)).agreed).toBe(false);
+  });
+
   it("deduplicates sends and acknowledges only visible messages in that conversation", async () => {
     const {a,b} = await two();
     const c = await Player.signUp("Clara");

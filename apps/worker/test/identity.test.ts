@@ -142,6 +142,15 @@ it("links a guest, preserves their name and progress and revokes old access on a
   expect(await userStub(env, next.user.id).profile()).toBeNull();
 });
 
+it.each(["apple", "google"] as const)("keeps the edited name when signing in again with %s", async provider => {
+  const first = await (await (await authorize(provider, "rename"))("Lou")).json<Session>();
+  const expected = { ...first.user, name: "Liv" };
+  expect(await (await request("profile", { name: "Liv" }, first.token)).json()).toEqual(expected);
+  const again = await (await (await authorize(provider, "rename"))()).json<Session>();
+  expect(again.user).toEqual(expected);
+  expect(await (await request("me", undefined, first.token)).json()).toEqual(expected);
+});
+
 it("requires a nickname only once, namespaces provider subjects and uses a separate delete confirmation", async () => {
   const first = await authorize("apple", "shared");
   expect(await (await first()).json()).toEqual({ nameRequired: true });

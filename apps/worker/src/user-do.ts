@@ -17,7 +17,7 @@ import {
 } from "@whoswiser/shared";
 import { bankSv, lookupSet, resumable } from "./catalog";
 import { stockholmDate } from "./daily";
-import { directoryStub, duelStub, ladderStub, roomStub, setStub, statsStub, type Env } from "./env";
+import { directoryStub, duelStub, ladderStub, roomStub, setStub, socialStub, statsStub, type Env } from "./env";
 import { attempt, type Result } from "./result";
 
 export interface AnswerLog {
@@ -65,6 +65,11 @@ export class UserDO extends SqliteDurableObject<Env> {
       "ALTER TABLE pool_started ADD COLUMN answered INTEGER",
       "ALTER TABLE pool_started ADD COLUMN active_at INTEGER",
     ]] },
+    "0005_display_name": { chunks: [[
+      "ALTER TABLE profile ADD COLUMN name_window INTEGER NOT NULL DEFAULT 0",
+      "ALTER TABLE profile ADD COLUMN name_changes INTEGER NOT NULL DEFAULT 0",
+      "CREATE TABLE name_sync (target TEXT PRIMARY KEY, retry_at INTEGER NOT NULL DEFAULT 0)",
+    ]] },
   };
 
   constructor(ctx: DurableObjectState, env: Env) {
@@ -80,6 +85,63 @@ export class UserDO extends SqliteDurableObject<Env> {
   profile(): User | null {
     const row = this.sql.exec<{ id: string; name: string }>("SELECT id, name FROM profile LIMIT 1").toArray()[0];
     return row ? { id: row.id, name: row.name } : null;
+  }
+
+  async rename(name: string, account: boolean): Promise<Result<User>> {
+    const result = attempt(() => {
+      const owner = this.profile();
+      if (!owner) throw new GameError("unauthorized");
+      if (owner.name === name) return owner;
+      const now = Date.now();
+      this.ctx.storage.transactionSync(() => {
+        // Bound fan-out to friends and active games. Retrying the same save is free.
+        const changed = this.sql.exec(`UPDATE profile SET name=?,
+          name_changes=CASE WHEN name_window<=? THEN 1 ELSE name_changes+1 END,
+          name_window=CASE WHEN name_window<=? THEN ? ELSE name_window END
+          WHERE name_window<=? OR name_changes<5`, name, now, now, now + 60_000, now);
+        if (!changed.rowsWritten) throw new GameError("social_limit");
+        if (account) this.sql.exec("INSERT OR REPLACE INTO name_sync(target) VALUES('friends')");
+        this.sql.exec(`INSERT OR REPLACE INTO name_sync(target)
+          SELECT duel_id FROM duels WHERE json_extract(view,'$.status') IN ('open','active')
+          ORDER BY updated_at DESC`);
+      });
+      return { id: owner.id, name };
+    });
+    if (result.ok && this.hasNameUpdates()) {
+      await this.ctx.storage.setAlarm(Date.now() + 1000);
+      await this.syncNames();
+      // Avoid waking a settled profile. Erasure has its own jobs on the same alarm.
+      if (this.profile() && !this.hasNameUpdates()) await this.ctx.storage.deleteAlarm();
+    }
+    return result;
+  }
+
+  private hasNameUpdates(): boolean {
+    return this.sql.exec("SELECT 1 FROM name_sync LIMIT 1").toArray().length > 0;
+  }
+
+  // Serialize only the outgoing updates. A duel writes back to both UserDOs, so
+  // blocking incoming RPCs here would deadlock. A later edit supersedes any retry.
+  private syncing: Promise<void> = Promise.resolve();
+  private async syncNames(): Promise<void> {
+    const batch = this.syncing.then(async () => {
+      const user = this.profile();
+      if (!user) return;
+      const jobs = this.sql.exec<{ target: string }>(
+        "SELECT target FROM name_sync WHERE retry_at<=? ORDER BY rowid LIMIT 8", Date.now()).toArray();
+      await Promise.all(jobs.map(async ({ target }) => {
+        try {
+          if (target === "friends") await socialStub(this.env).rename(user.id, user.name);
+          else await duelStub(this.env, target).rename(user);
+          if (this.profile()?.name === user.name) this.sql.exec("DELETE FROM name_sync WHERE target=?", target);
+        } catch {
+          if (this.profile()?.name === user.name) this.sql.exec("UPDATE name_sync SET retry_at=? WHERE target=?", Date.now() + 60_000, target);
+        }
+      }));
+    });
+    this.syncing = batch;
+    try { await batch; }
+    finally { if (this.syncing === batch) this.syncing = Promise.resolve(); }
   }
 
   trackRoom(code: string): boolean {
@@ -107,7 +169,7 @@ export class UserDO extends SqliteDurableObject<Env> {
           userId, userId, userId, userId);
         // A Durable Object accepts at most five terms per compound SELECT.
         this.sql.exec("INSERT OR IGNORE INTO erase_queue (kind, target, owner) SELECT 'report', question_id, ? FROM reports WHERE note != ''", userId);
-        for (const table of ["profile", "hosted_rooms", "duels", "pool_started", "pool_played", "seen", "answers", "skills", "reports"]) {
+        for (const table of ["profile", "name_sync", "hosted_rooms", "duels", "pool_started", "pool_played", "seen", "answers", "skills", "reports"]) {
           this.sql.exec(`DELETE FROM ${table}`);
         }
       });
@@ -135,23 +197,31 @@ export class UserDO extends SqliteDurableObject<Env> {
         this.sql.exec("UPDATE erase_queue SET retry_at = ? WHERE kind = ? AND target = ?", Date.now() + 60_000, kind, target);
       }
     }));
-    const next = this.sql.exec<{ retry_at: number }>("SELECT retry_at FROM erase_queue ORDER BY retry_at LIMIT 1").toArray()[0];
+    await this.syncNames();
+    const next = this.sql.exec<{ retry_at: number }>(
+      "SELECT retry_at FROM erase_queue UNION ALL SELECT retry_at FROM name_sync ORDER BY retry_at LIMIT 1").toArray()[0];
     if (next) await this.ctx.storage.setAlarm(Math.max(Date.now() + 1000, next.retry_at));
     else await this.ctx.storage.deleteAlarm();
   }
 
   /** DuelDO pushes the player's view here after every change, so the home screen is one read. */
   async putDuel(view: DuelView): Promise<void> {
-    if (!this.profile()) {
+    const owner = this.profile();
+    if (!owner) {
       // Creation of a duel or rematch may have been in flight when the account was erased.
       this.sql.exec("INSERT OR IGNORE INTO erase_queue (kind, target, owner) VALUES ('duel', ?, ?)", view.id, view.players[view.you]!.id);
       await this.ctx.storage.setAlarm(Date.now() + 1000);
       return;
     }
     // Streamed answers can reach the player while a previous index update is in flight.
-    this.sql.exec(`INSERT INTO duels (duel_id, view, updated_at) VALUES (?, ?, ?)
+    const saved = this.sql.exec(`INSERT INTO duels (duel_id, view, updated_at) VALUES (?, ?, ?)
       ON CONFLICT(duel_id) DO UPDATE SET view = excluded.view, updated_at = excluded.updated_at
       WHERE excluded.updated_at >= duels.updated_at`, view.id, JSON.stringify(view), view.updatedAt);
+    // A duel created concurrently may have read the previous name before it was indexed.
+    if (saved.rowsWritten && view.status !== "finished" && view.players[view.you]!.name !== owner.name) {
+      this.sql.exec("INSERT OR IGNORE INTO name_sync(target) VALUES(?)", view.id);
+      await this.ctx.storage.setAlarm(Date.now() + 1000);
+    }
   }
 
   forgetDuel(duelId: string): void {

@@ -12,6 +12,7 @@ export type User = z.infer<typeof UserSchema>;
 
 export const NameSchema = z.string().trim().min(1).max(16);
 export const SignUpRequestSchema = z.object({ name: NameSchema });
+export const UpdateProfileSchema = z.strictObject({ name: NameSchema.regex(/^[^\r\n\u2028\u2029]+$/u) });
 export const ProviderSchema = z.enum(["apple", "google"]);
 export type Provider = z.infer<typeof ProviderSchema>;
 // Keep the sign-in provider private. Opponents and TV screens only receive User.
@@ -473,6 +474,7 @@ export const routes = {
   poolResult: { method: "GET", path: "/api/pool/sets/:id/result", response: PoolResultSchema },
   reportQuestion: { method: "POST", path: "/api/reports", body: ReportRequestSchema, response: ReportResultSchema },
   profile: { method: "GET", path: "/api/profile", response: ProfileViewSchema },
+  updateProfile: { method: "POST", path: "/api/profile", body: UpdateProfileSchema, response: PrivateUserSchema },
 } as const;
 
 /** Reviewer endpoints. They take `Authorization: Bearer <ADMIN_TOKEN>` instead of a player token. */

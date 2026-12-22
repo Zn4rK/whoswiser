@@ -75,6 +75,7 @@ it("keeps reviewer accounts off the production app and rejects other credentials
   }), env)).ok).toBe(false);
   const a = await login("vera", vera);
   expect(a.user.provider).toBe("review");
+  expect((await call("profile", a.token, { name: "Sam" })).status).toBe(404);
   expect(a.token).toMatch(/^review\.ww\.[\w-]{43}$/);
   for (const token of [a.token, a.token.slice("review.".length)]) {
     expect((await game.fetch(new Request("https://whoswiser.com/api/me", {

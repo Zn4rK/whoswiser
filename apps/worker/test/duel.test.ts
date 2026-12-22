@@ -62,8 +62,12 @@ describe("duel over HTTP", () => {
       expect(list[0]).toMatchObject({ id: created.id, status: "finished" });
     }
 
+    await anna.call("POST", "/profile", { name: "Ann" });
+    const finished = await bo.call<DuelView>("GET", `/duels/${created.id}`);
+    expect(finished.players[0]!.name).toBe("Anna");
     const rematch = await bo.call<DuelView>("POST", `/duels/${created.id}/rematch`);
     expect(rematch).toMatchObject({ status: "active", action: "pick", you: 0 });
+    expect(rematch.players[1]).toEqual({ id: anna.id, name: "Ann" });
     const same = await anna.call<DuelView>("POST", `/duels/${created.id}/rematch`);
     expect(same).toMatchObject({ id: rematch.id, you: 1, action: "wait" });
     expect(await anna.call<DuelView[]>("GET", "/duels")).toHaveLength(2);
