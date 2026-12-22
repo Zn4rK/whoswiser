@@ -505,6 +505,32 @@ The list holds every question that is quarantined, reported or statistically sus
 option pick counts, calibrated difficulty and the reporters' notes. Locally the token is
 `dev-only-admin-token`.
 
+## Store artwork
+
+The App Store and Google Play galleries share the captions, colours, artwork
+and display order in `scripts/store-gallery.mjs`. Capture the app in English
+and Swedish using test profiles. Each language needs `question.png`, `home.png`,
+`categories.png`, `sofa.png` and `results.png`. Use a separate output directory
+to preserve the original captures.
+
+| Input directory | Original portrait dimensions |
+| --- | --- |
+| `captures/ios/iPhone/{sv,en}/` | 1320 × 2868 |
+| `captures/ios/iPad/{sv,en}/` | 2064 × 2752 |
+| `captures/android/{sv,en}/` | 1080 × 2220 |
+
+With Chrome installed, run the following commands from the repository root.
+
+```sh
+node scripts/app-store-listing.mjs ../captures/ios ../store/apple
+node scripts/app-store-header.mjs ../store/apple
+node scripts/play-listing.mjs ../captures/android ../store/play
+```
+
+Upload the individual PNGs in the order shown in each language's preview.
+The existing Play filenames retain their original numbers. The shared Apple
+header is `ww-header.png`. The scripts only render files locally.
+
 ## Verification scripts
 
 With the built app running on port 8787 and Chrome installed, run
