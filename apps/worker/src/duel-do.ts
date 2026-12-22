@@ -166,9 +166,12 @@ export class DuelDO extends SqliteDurableObject<Env> {
       return seat === null ? undefined : this.loaded().rounds[request.round]?.slots[seat][request.index];
     };
     const fresh = isPending(slotOf());
-    const result = await this.mutate((state) => answerQuestion(state, this.seat(userId), request, bankIn(language), Date.now()));
+    // Lock the choice and the turn alarm here. Neither player's home index
+    // should add a remote round trip to the first line of the answer.
+    const result = await this.mutate((state) => answerQuestion(state, this.seat(userId), request, bankIn(language), Date.now()), !stream);
     if (!result.ok) return result;
     if (!this.state) return unknownDuel;
+    if (stream) this.ctx.waitUntil(this.notifyPlayers(this.state));
     const round = this.loaded().rounds[request.round]!;
     const question = mustGet(bankSv, result.value.questionId);
     // A retried answer returns the stored result and is not counted twice.
@@ -249,7 +252,9 @@ export class DuelDO extends SqliteDurableObject<Env> {
     const result = attempt(() => run(this.loaded()));
     if (this.state && (result.ok || settle(this.state, bankSv, Date.now()))) {
       // A pick and a normal reveal keep the existing turn alarm.
-      await this.commit(notify, this.state.deadline !== previousDeadline);
+      // Only a successful move can handle notifications after the commit.
+      // An expired turn settled on an invalid move must still reach both lists.
+      await this.commit(notify || !result.ok, this.state.deadline !== previousDeadline);
     }
     return result;
   }
@@ -258,7 +263,10 @@ export class DuelDO extends SqliteDurableObject<Env> {
     const state = this.loaded();
     this.sql.exec("INSERT OR REPLACE INTO duel (id, state) VALUES (1, ?)", JSON.stringify(state));
     if (reschedule) await this.schedule();
-    if (!notify || this.state !== state) return;
+    if (notify && this.state === state) await this.notifyPlayers(state);
+  }
+
+  private async notifyPlayers(state: DuelState): Promise<void> {
     await Promise.all(state.players.map((p, i) => userStub(this.env, p.id).putDuel(this.viewOf(state, i as Seat))));
     const message: ServerMessage = { type: "changed", duelId: state.id };
     for (const ws of this.ctx.getWebSockets()) ws.send(JSON.stringify(message));

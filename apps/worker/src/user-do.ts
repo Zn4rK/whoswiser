@@ -148,7 +148,10 @@ export class UserDO extends SqliteDurableObject<Env> {
       await this.ctx.storage.setAlarm(Date.now() + 1000);
       return;
     }
-    this.sql.exec("INSERT OR REPLACE INTO duels (duel_id, view, updated_at) VALUES (?, ?, ?)", view.id, JSON.stringify(view), view.updatedAt);
+    // Streamed answers can reach the player while a previous index update is in flight.
+    this.sql.exec(`INSERT INTO duels (duel_id, view, updated_at) VALUES (?, ?, ?)
+      ON CONFLICT(duel_id) DO UPDATE SET view = excluded.view, updated_at = excluded.updated_at
+      WHERE excluded.updated_at >= duels.updated_at`, view.id, JSON.stringify(view), view.updatedAt);
   }
 
   forgetDuel(duelId: string): void {

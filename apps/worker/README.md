@@ -149,7 +149,9 @@ include elapsed RPC time. Other reveals use 650 ms. Existing slots always
 retain their original `startsAt`. Clients sending
 `Accept: application/x-ndjson` on either answer endpoint receive the locked
 `AnswerResult` with `stats: null` first. The same response carries a second line
-with the statistics. The object uses `waitUntil` so leaving after the verdict
+with the statistics. In streamed duels the first line waits for the saved choice
+and turn alarm. The two home lists refresh in the background. Each list rejects
+older snapshots using the duel's `updatedAt`. The object uses `waitUntil` so leaving after the verdict
 does not cancel the history update. Legacy clients get one JSON object with stats.
 Errors before a verdict are regular JSON errors.
 

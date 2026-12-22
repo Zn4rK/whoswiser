@@ -1,7 +1,9 @@
-import { exports } from "cloudflare:workers";
+import { env, exports } from "cloudflare:workers";
+import { runInDurableObject } from "cloudflare:test";
 import { expect, it } from "vitest";
 import { AnswerResultSchema, type AnswerResult, type DuelView, type PoolNext, type QuestionStatsView, type QuestionView } from "@whoswiser/shared";
 import { ANSWER_STREAM, answerResponse } from "../src/record";
+import { userStub } from "../src/env";
 import { Player } from "./client";
 
 it("sends a verdict before stats resolve, and keeps the recording alive after disconnect", async () => {
@@ -21,6 +23,60 @@ it("sends a verdict before stats resolve, and keeps the recording alive after di
   expect(pending).toHaveLength(1);
   finish({ attempts: 1, difficulty: "medium", correctShare: null, simulated: false });
   await Promise.all(pending);
+});
+
+it("streams a locked duel answer while the opponent's home index is blocked", async () => {
+  const anna = await Player.signUp("Anna");
+  const bo = await Player.signUp("Bo");
+  const duel = await anna.call<DuelView>("POST", "/duels");
+  await bo.call("POST", `/invites/${duel.code}/join`);
+  const path = "/duels/" + duel.id;
+  await anna.call("POST", path + "/category", { category: duel.categoryChoices[0], open: true });
+
+  let release!: () => void;
+  const blocked = new Promise<void>((resolve) => { release = resolve; });
+  let ready!: () => void;
+  const started = new Promise<void>((resolve) => { ready = resolve; });
+  let released = false;
+  const busy = runInDurableObject(userStub(env, bo.id), (_, ctx) => ctx.blockConcurrencyWhile(async () => {
+    ready();
+    await blocked;
+    released = true;
+  }));
+  await started;
+  // Bound a regression without relying on a particular request latency.
+  const timeout = setTimeout(release, 2000);
+  try {
+    const response = await exports.default.fetch("http://test/api" + path + "/answer", {
+      method: "POST",
+      headers: { Authorization: "Bearer " + anna.session.token, Accept: ANSWER_STREAM },
+      body: JSON.stringify({ round: 0, index: 0, choice: 1 }),
+    });
+    expect(response.status).toBe(200);
+    const reader = response.body!.getReader();
+    const first = AnswerResultSchema.parse(JSON.parse(new TextDecoder().decode((await reader.read()).value)));
+    expect(first.stats).toBeNull();
+    expect(released).toBe(false);
+    const saved = await anna.call<DuelView>("GET", path);
+    expect(saved.rounds[0]!.questions[0]!.you).toBe(first.correct ? "right" : "wrong");
+    release();
+    const second = AnswerResultSchema.parse(JSON.parse(new TextDecoder().decode((await reader.read()).value)));
+    expect(second.stats?.attempts).toBeGreaterThan(0);
+    for (const player of [anna, bo]) {
+      expect(await player.call("GET", "/duels")).toEqual([await player.call("GET", path)]);
+    }
+  } finally {
+    clearTimeout(timeout);
+    release();
+    await busy;
+  }
+});
+
+it("keeps the newest home view when duel updates arrive out of order", async () => {
+  const player = await Player.signUp("Alva");
+  const duel = await player.call<DuelView>("POST", "/duels");
+  await userStub(env, player.id).putDuel({ ...duel, updatedAt: duel.updatedAt - 1 });
+  expect(await player.call("GET", "/duels")).toEqual([duel]);
 });
 
 for (const mode of ["pool", "duel"]) {

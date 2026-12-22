@@ -98,7 +98,7 @@ export class SetDO extends SqliteDurableObject<Env> {
       if (!run) throw new GameError("no_open_question");
       fresh = isPending(run.slots[request.index]);
       const answered = answerPoolQuestion(run, set, request, bankIn(language), Date.now());
-      this.save(set, run);
+      if (fresh) this.save(set, run);
       return { answered, slot: run.slots[request.index]! };
     });
     if (!result.ok) return result;
