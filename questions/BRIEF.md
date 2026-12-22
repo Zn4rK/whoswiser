@@ -15,7 +15,7 @@ Append one JSON object per line to `parts/<your-slug>.jsonl` (UTF-8, no pretty p
 - `options`: exactly 4 strings, max 60 chars each, one correct. Put the correct one at a random index; `answer` is its index.
 - `category`: the Swedish name ("sv") of one of the 24 categories in `taxonomy.json`; read their "about" texts.
 - `difficulty`: 1 easy (most adults know), 2 medium (a keen quizzer knows), 3 hard. Aim for roughly 35 % / 45 % / 20 %.
-- `explanation`: optional, max ~140 chars, your own words, one extra fact; only state things that are in the source article.
+- `explanation`: required, 25–140 chars, your own words, one extra fact that makes the answer stick (why, where a name comes from, a vivid detail). Never just repeat the question and answer. Only state things that are in the source article, and copy the passage that proves it verbatim into `explanation_evidence`.
 - `source`: a Swedish or English Wikipedia article URL (`https://sv.wikipedia.org/wiki/...` or `https://en.wikipedia.org/wiki/...`). Prefer sv when it states the fact; use en otherwise.
 - `scope`: "se" if answering needs Swedish-specific knowledge (Swedish places, people, history, institutions, traditions, media, Swedish words and idioms); "nordic" if it is about Norway, Denmark, Finland, Iceland, the Faroes, Greenland, Sámi culture or the Nordics broadly; "global" if it is internationally known general knowledge.
 - `english_ok`: true if the question would still be fair in an English-language version for an international audience; false if it depends on the Swedish language itself or is too locally Swedish.

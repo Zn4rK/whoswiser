@@ -203,6 +203,10 @@ def check(paths):
             if it.get("id") in ids:
                 errs.append("duplicate id")
             if it.get("id") not in dropped:
+                if not 15 <= len((it.get("explanation") or "").strip()) <= 140:
+                    errs.append("explanation missing or not 15-140 characters")
+                if it.get("explanation_evidence") and loose(it["explanation_evidence"]) not in loose(article_text(it["source"]["url"])["text"]):
+                    errs.append("explanation_evidence is not a verbatim passage of the article")
                 if norm(it.get("question", "")) in qs:
                     errs.append("duplicate question")
                 qs.add(norm(it.get("question", "")))

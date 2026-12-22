@@ -205,6 +205,10 @@ describe("stored pool layout", () => {
     expect(catalog.byId.get("s002")!.questionIds).toEqual(layout.mixed[1]);
   });
 
+  it("explains every answer in the real bank", () => {
+    expect(bankSv.all.filter((q) => !q.explanation?.trim()).map((q) => q.id)).toEqual([]);
+  });
+
   it("covers the real bank", () => {
     const layout = realLayout as PoolLayout;
     expect(growPoolLayout(bankSv, layout), "run npm run questions").toEqual(layout);

@@ -110,7 +110,7 @@ def main():
         rec = {k: q[k] for k in ("id", "category", "topic", "question", "options", "answer", "difficulty") if k in q}
         rec["category_id"] = cat_id.get(q["category"], slug(q["category"]))
         rec["lang"] = "sv"
-        for k in ("explanation", "scope", "english_ok", "tags", "region", "era", "answer_type", "translation_note",
+        for k in ("explanation", "explanation_evidence", "scope", "english_ok", "tags", "region", "era", "answer_type", "translation_note",
                   "source", "evidence", "answer_aliases", "answer_wiki", "avoid_with"):
             if k in q and q[k] not in (None, [], ""):
                 rec[k] = q[k]

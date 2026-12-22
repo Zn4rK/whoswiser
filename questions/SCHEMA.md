@@ -17,7 +17,8 @@ by `tools/bank.py` and can always be regenerated.
 | `options` | string[4] | Exactly four options, shuffled once at write time; the app shuffles again per player. |
 | `answer` | 0–3 | Index of the correct option. |
 | `difficulty` | 1–3 | Writer's estimate: 1 most adults know, 2 a keen quizzer, 3 hard. The live, calibrated difficulty comes from player answers (see the app's rating model). |
-| `explanation` | string? | One extra fact shown after answering; only facts the source states. |
+| `explanation` | string | One extra fact shown after answering, 15–140 characters; only facts the source states. Every active question has one. |
+| `explanation_evidence` | string? | Verbatim passage of the source article that supports the explanation. Present on explanations written or replaced from 2026-12-22. |
 | `scope` | `"se"` / `"nordic"` / `"global"` | How local the knowledge is. Swedish players can get all three; an English edition takes `global`. |
 | `english_ok` | boolean | Whether the question works when translated for an international audience. |
 | `translation_note` | string? | What a translator must watch (wordplay, Swedish names of things). |
